@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/139"
 title: "Ordinanza del 7 dicembre 1998 sui controlli militari (OCM)"
 short: "OCM"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/139/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-139-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/139/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-139-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sui controlli militari
 
 511.22
 
-(OCoM) 1
-del 7 dicembre 1998 (Stato 7 dicembre 1999)
+(OCoM)1
+del 7 dicembre 1998 (Stato 6 febbraio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 5, 27 capoverso 2, 146 capoverso 4, 147 capoverso 4,
-148 e 150 capoverso 1 della legge militare 2 (LM),
+148 e 150 capoverso 1 della legge militare2 (LM),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -29,7 +29,7 @@ Art. 1
 
 Campo d’applicazione
 
-1 La presente ordinanza è applicabile alle persone soggette all’obbligo militare, ai
+1 La presente ordinanza è applicabile ’alle persone soggette all’obbligo militare, ai
 
 militari donne e al personale del Servizio della Croce Rossa.
 2 Sono fatte salve le disposizioni particolari per:
@@ -75,8 +75,8 @@ al censimento dei militari morti o dispersi.
 
 RU 1999 941
 1
-Nuovo testo giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, in vigore
-dal 1° gen. 2000 (RS 512.21).
+Nuovo testo giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, in
+vigore dal 1° gen. 2000 (RS 512.21).
 2
 RS 510.10
 
@@ -86,9 +86,8 @@ RS 510.10
 
 Obbligo militare
 
-2 La presente ordinanza stabilisce i dati necessari per i controlli militari e ne disci-
+2 La presente ordinanza stabilisce i dati necessari per i controlli militari e ne disciplina il trattamento.
 
-plina il trattamento.
 Art. 3
 
 Definizioni
@@ -313,8 +312,8 @@ h.
 l’emanazione della convocazione scritta per l’adempimento del tiro obbligatorio.
 
 2 Per compiere i compiti secondo il capoverso 1, PISA assicura la fornitura di dati su
-
 supporti per il loro trattamento automatico nonché la stampa di documenti.
+
 Art. 8
 
 Gestione e utilizzazione
@@ -322,9 +321,7 @@ Gestione e utilizzazione
 1 Il sistema PISA è gestito dal Dipartimento federale della difesa, della protezione
 
 della popolazione e dello sport (DDPS).
-2 Il DDPS mette il sistema PISA a disposizione degli utenti mediante un allaccia-
-
-mento diretto o il trasferimento di dati.
+2 Il DDPS mette il sistema PISA a disposizione degli utenti mediante un allacciamento diretto o il trasferimento di dati.
 3 Il modo di utilizzare il sistema PISA è regolato nell’appendice 2.
 
 Art. 9
@@ -346,7 +343,7 @@ la trasmissione dei dati tra i Cantoni e l’impianto centrale di calcolo;
 
 c.
 
-i supporti di dati PISA che ordina di utilizzare e che mette a dispos izione.
+i supporti di dati PISA che ordina di utilizzare e che mette a disposizione.
 
 3 I Cantoni assumono gli ulteriori costi causati dall’utilizzazione del sistema PISA,
 
@@ -417,8 +414,8 @@ Dati del controllo di sezione
 Obbligo militare
 
 3 Se il tenitore del controllo di sezione non è allacciato direttamente al sistema
-PISA, quest’ultimo gli comunica i dati tenuti nel controllo di sezione nonché le modifiche dei dati.
 
+PISA, quest’ultimo gli comunica i dati tenuti nel controllo di sezione nonché le modifiche dei dati.
 Art. 14
 
 Tenitore del controllo di sezione (caposezione)
@@ -474,9 +471,7 @@ Documenti per la stesura del libretto di servizio
 1 Il libretto di servizio è steso sulla scorta di un documento ufficiale; per gli Svizzeri
 
 all’estero, anche sulla scorta del passaporto svizzero o di una conferma della cittadinanza.
-2 Sono considerati documenti ufficiali l’atto di nascita, il libretto di famiglia, il cer-
-
-tificato di domicilio e il certificato individuale di stato civile.
+2 Sono considerati documenti ufficiali l’atto di nascita, il libretto di famiglia, il certificato di domicilio e il certificato individuale di stato civile.
 
 6
 
@@ -498,16 +493,14 @@ Consegna del libretto di servizio
 
 Svizzeri all’estero non ricevono il congedo per l’estero, il libretto di servizio è consegnato prima del reclutamento; i futuri militari donne e il futuro personale del Servizio della Croce Rossa lo ricevono soltanto quando è stabilito che sono obbligati a
 prestare servizio militare.
-2 Gli Svizzeri all’estero, ai quali non è applicabile il capoverso 1, ricevono un li-
-
-bretto di servizio soltanto se si annunciano volontariamente per prestare servizio
+2 Gli Svizzeri all’estero, ai quali non è applicabile il capoverso 1, ricevono un libretto di servizio soltanto se si annunciano volontariamente per prestare servizio
 militare.
 3 Per la stesura e la consegna del libretto di servizio sono responsabili le autorità
 
 militari cantonali; per la stesura e consegna agli Svizzeri all’estero secondo il capoverso 2 è responsabile il Gruppo del personale.
 4 Il libretto di servizio è rilasciato in una delle quattro lingue nazionali, a seconda
-
 della lingua materna della persona interessata.
+
 Art. 20
 
 Foglio militare
@@ -523,9 +516,7 @@ svizzera del domicilio dello Svizzero all’estero.
 
 al comandante di circondario competente per il Comune d’origine dello Svizzero
 all’estero.
-4 Il comandante di circondario del Comune d’origine iscrive la comunicazione nel-
-
-l’elenco degli assoggettati all’obbligo di leva.
+4 Il comandante di circondario del Comune d’origine iscrive la comunicazione nell’elenco degli assoggettati all’obbligo di leva.
 
 Sezione 2:
 Dati del libretto di servizio e del foglio militare e competenza
@@ -571,9 +562,8 @@ Attestazione delle iscrizioni nel libretto di servizio
 1 Le iscrizioni concernenti gli esami medici militari, l’assicurazione militare, le mo-
 
 difiche del grado, le distinzioni, i servizi compiuti, i congedi per l’estero e il Comune, sono attestate con la firma autografa di chi le iscrive.
-2 Le altre iscrizioni che, secondo il modulo nel libretto di servizio esigono l’atte-
+2 Le altre iscrizioni che, secondo il modulo nel libretto di servizio esigono l’attestazione di chi le iscrive, possono essere attestate con una firma in facsimile.
 
-stazione di chi le iscrive, possono essere attestate con una firma in facsimile.
 Art. 24
 
 Controllo delle iscrizioni nel libretto di servizio
@@ -593,8 +583,8 @@ Correzione di dati nel libretto di servizio
 
 zioni errate, inesatte o abusive; le correzioni sono munite della data e del timbro ufficiale o del comando.
 2 Il DDPS emana le istruzioni concernenti la sostituzione del libretto di servizio o di
-
 singole pagine.
+
 Art. 26
 
 Dati del foglio militare
@@ -651,7 +641,6 @@ del controllo di sezione entro 14 giorni dopo averla constatata; gli assoggettat
 all’obbligo di prestare servizio civile comunicano la perdita all’organo regionale
 d’esecuzione.
 2 Il tenitore del controllo di sezione trasmette l’avviso al comando di circondario che
-
 fa stendere un duplicato secondo l’appendice 6 sezione 2. L’organo regionale d’esecuzione trasmette l’avviso al Gruppo del personale, il quale dispone la stesura del
 duplicato presso il comando di circondario competente.
 3 Per la stesura del duplicato è riscossa una tassa. Essa è calcolata in funzione del
@@ -708,9 +697,7 @@ Ripresa di dati nei controlli militari
 1 I dati da iscrivere nel libretto di servizio sono, di principio, ripresi nei controlli mi-
 
 litari soltanto dopo la loro iscrizione. La trascrizione avviene direttamente dal libretto di servizio o in base a un avviso corrispondente del servizio competente.
-2 Se, in casi particolari, i dati non possono essere iscritti prima nel libretto di servi-
-
-zio, per esempio in caso di perdita, è possibile trascrivere i dati nei controlli militari
+2 Se, in casi particolari, i dati non possono essere iscritti prima nel libretto di servizio, per esempio in caso di perdita, è possibile trascrivere i dati nei controlli militari
 unicamente in base all’avviso corrispondente. Il servizio competente per l’iscrizione
 nel libretto di servizio aggiorna in seguito il libretto di servizio.
 
@@ -724,10 +711,8 @@ Campo d’applicazione
 
 dal suo censimento militare fino al proscioglimento dall’obbligo militare; chi è soggetto all’obbligo di prestare servizio civile adempie l’obbligo di notificazione secondo le disposizioni legali sul servizio civile.
 2 I militari che, con il loro consenso, sono mantenuti nell’esercito oltre il limite d’età
-
 sono tenuti alle notificazioni fino a quando lasciano l’esercito.
 3 I militari donne e il personale del Servizio della Croce Rossa sono assoggettati
-
 all’obbligo di notificazione dal momento dell’allestimento del libretto di servizio
 fino al proscioglimento dall’obbligo di prestare servizio militare o dal Servizio della
 Croce Rossa.
@@ -747,7 +732,6 @@ Notificazione dell’arrivo
 controllo di sezione del Comune di domicilio. L’arrivo degli interdetti è notificato al
 tenitore del controllo di sezione competente per la sede dell’autorità tutoria.
 2 Il Comune di domicilio è quello in cui secondo la legge devono essere depositati i
-
 documenti civili di legittimazione; è fatto salvo l’articolo 44 capoverso 4 lettere b-d.
 3 I Comuni sono tenuti a comunicare al tenitore del controllo di sezione competente
 
@@ -757,9 +741,9 @@ all’obbligo militare.
 
 dirizzo di residenza nell’ambito del Comune di un assoggettato all’obbligo militare.
 5 Il tenitore del controllo di sezione trasmette all’organo regionale d’esecuzione le
-
 notificazioni secondo i capoversi 3 e 4, relative alle persone soggette all’obbligo di
 prestare servizio civile.
+
 Art. 35
 
 Cambiamento di sezione militare
@@ -768,10 +752,9 @@ Cambiamento di sezione militare
 
 annunciano la loro partenza, presentando il libretto di servizio, al tenitore del controllo di sezione competente e, entro 14 giorni dalla notifica di partenza, l’arrivo al
 tenitore del controllo di sezione del nuovo Comune di domicilio.
-2 Se il nuovo Comune di domicilio non gli è ancora noto, l’interessato non deve no-
-
-tificare la partenza fintanto che i documenti di legittimazione non siano depositati in
+2 Se il nuovo Comune di domicilio non gli è ancora noto, l’interessato non deve notificare la partenza fintanto che i documenti di legittimazione non siano depositati in
 un altro Comune. Durante questo tempo egli deve rimanere in contatto con il tenitore del controllo di sezione del suo precedente domicilio giusta l’articolo 37.
+
 Art. 36
 
 Cambiamento dell’indirizzo di residenza all’interno
@@ -828,8 +811,8 @@ degli abitanti
 
 vere gli avvisi secondo gli articoli 34-40 e di farli iscrivere nel libretto di servizio.
 2 Esse coordinano l’attività del controllo degli abitanti e la sua collaborazione con il
-
 tenitore del controllo di sezione.
+
 Art. 42
 
 Trattamento dei dati derivanti dall’obbligo di notificazione
@@ -838,9 +821,7 @@ Trattamento dei dati derivanti dall’obbligo di notificazione
 
 ti che derivano dall’obbligo di notificazione se egli stesso non è competente per la
 loro immissione nel PISA.
-2 Ogni nuovo indirizzo e ogni cambiamento della professione esercitata sono comu-
-
-nicati da PISA al comandante di truppa della formazione d’incorporazione dei militari; nel caso di ufficiali, i cambiamenti sono inoltre comunicati al comando della
+2 Ogni nuovo indirizzo e ogni cambiamento della professione esercitata sono comunicati da PISA al comandante di truppa della formazione d’incorporazione dei militari; nel caso di ufficiali, i cambiamenti sono inoltre comunicati al comando della
 Grande Unità.
 3 Nel caso di assoggettati all’obbligo di notificazione esentati dall’obbligo di pre-
 
@@ -860,9 +841,7 @@ Ricerche
 1 Se un assoggettato all’obbligo di notificazione non si annuncia a un’altra sezione
 
 militare entro due mesi dalla notificazione di partenza, il tenitore del controllo matricola dispone che siano effettuate ricerche.
-2 Se, per una ragione qualsiasi, l’indirizzo di residenza in Svizzera di un assogget-
-
-tato all’obbligo di notificazione non è conosciuto, il tenitore del controllo di sezione
+2 Se, per una ragione qualsiasi, l’indirizzo di residenza in Svizzera di un assoggettato all’obbligo di notificazione non è conosciuto, il tenitore del controllo di sezione
 ricerca il suo luogo di soggiorno.
 3 Le unità amministrative effettuano le ricerche presso gli organi o le persone che
 
@@ -896,7 +875,9 @@ b.
 sono membri degli equipaggi delle società svizzere di navigazione sul Reno,
 domiciliati in Svizzera.
 
-2 Gli istruttori inviati in missione all’estero non necessitano di un congedo per l’estero.
+2 Gli istruttori inviati in missione all’estero non necessitano di un congedo per l’e-
+
+stero.
 3 Gli assoggettati all’obbligo di notificazione che non necessitano di un congedo per
 
 l’estero devono rimanere in contatto con il tenitore del controllo di sezione durante
@@ -941,13 +922,10 @@ cazione hanno adempito gli obblighi derivanti dall’obbligo militare e dall’o
 prestare servizio militare fino al momento della loro partenza dalla Svizzera o della
 domanda di congedo presentata successivamente (art. 47).
 2 I militari che sono chiamati personalmente a un servizio ottengono di regola il
-
 congedo per l’estero soltanto dopo aver effettuato detto servizio.
-3 Nel caso di persone assoggettate all’obbligo di pagare la tassa d’esenzione, la con-
-
-cessione del congedo per l’estero è disciplinata dagli articoli 35 della legge federale
+3 Nel caso di persone assoggettate all’obbligo di pagare la tassa d’esenzione, la concessione del congedo per l’estero è disciplinata dagli articoli 35 della legge federale
 del 12 giugno 19593 su la tassa d’esenzione dal servizio militare e 50 dell’ordinanza
-del 30 agosto 1995 4 sulla tassa d’esenzione dall’obbligo militare.
+del 30 agosto 19954 sulla tassa d’esenzione dall’obbligo militare.
 4 Ai membri degli equipaggi delle società svizzere di navigazione sul Reno, il con-
 
 gedo per l’estero è concesso soltanto dopo il loro reclutamento e, se del caso, la
@@ -960,11 +938,8 @@ Presentazione della domanda
 
 petente per la sezione militare dell’assoggettato all’obbligo di notificazione.
 2 Di regola, la domanda è presentata due mesi prima dell’inizio del congedo per
-
 l’estero, in forma scritta e allegando il libretto di servizio; il comandante di circondario può esigere che il richiedente fornisca ulteriori documenti a titolo di prova.
-3 Il Gruppo del personale concede d’ufficio il congedo per l’estero agli Svizzeri al-
-
-l’estero che diventano soggetti all’obbligo di notificazione in occasione del loro
+3 Il Gruppo del personale concede d’ufficio il congedo per l’estero agli Svizzeri all’estero che diventano soggetti all’obbligo di notificazione in occasione del loro
 primo censimento militare.
 
 3
@@ -988,14 +963,12 @@ Domanda presentata successivamente
 giorno all’estero decidono di rimanervi per più di 12 mesi ininterrottamente, presentano una domanda di congedo per l’estero a posteriori; essa vale anche come notifica di partenza presso il tenitore del controllo di sezione, sempre che una notifica
 sia necessaria.
 2 La domanda è presentata per il tramite della rappresentanza svizzera del luogo di
-
 domicilio o di soggiorno dell’assoggettato all’obbligo di notificazione, conformemente all’articolo 46; i militari equipaggiati indicano nella domanda dove si trova il
 loro equipaggiamento.
 3 Gli assoggettati che non adempiono il loro obbligo di notificazione sono avvertiti
 dalla rappresentanza svizzera. Se l’avvertimento rimane senza effetto, la rappresentanza comunica al Gruppo del personale i dati personali dell’inadempiente menzionando, se possibile, il numero AVS, l’ultimo domicilio in Svizzera, l’incorporazione
 e il grado.
 4 Il Gruppo del personale trasmette l’avviso per informazione all’organo incaricato
-
 dell’amministrazione, al tenitore del controllo di corpo, al tenitore del controllo matricola e al tenitore del controllo di sezione.
 
 Art. 48
@@ -1003,9 +976,8 @@ Art. 48
 Decisione e validità
 
 1 Il comandante di circondario decide sulla concessione del congedo per l’estero.
-2 Agli assoggettati all’obbligo di notificazione uomini, il congedo per l’estero è con-
+2 Agli assoggettati all’obbligo di notificazione uomini, il congedo per l’estero è concesso soltanto:
 
-cesso soltanto:
 a.
 
 d’intesa con l’amministrazione della tassa d’esenzione dall’obbligo militare
@@ -1037,20 +1009,19 @@ b.
 inoltre, se si tratta di assoggettati all’obbligo di notificazione uomini, all’amministrazione della tassa d’esenzione dall’obbligo militare del Cantone di
 domicilio;
 
+c.
+
+inoltre, se si tratta di militari, al comandante della formazione nella quale il
+beneficiario del congedo è incorporato;
 RS 513.11
 
 15
 
 511.22
 
-Obbligo militare
-
-c.
-
-inoltre, se si tratta di militari, al comandante della formazione nella quale il
-beneficiario del congedo è incorporato;
-
 d.
+
+Obbligo militare
 
 inoltre, se si tratta di ufficiali, all’organo di comando superiore che tiene lo
 stato di servizio dell’ufficiale, per la via di servizio.
@@ -1065,12 +1036,9 @@ Libretto di servizio e ritiro dell’equipaggiamento
 1 Il libretto di servizio è depositato presso il comando di circondario che ha concesso
 
 il congedo per l’estero.
-2 Il comandante di circondario invia il libretto di servizio agli assoggettati all’ob-
+2 Il comandante di circondario invia il libretto di servizio agli assoggettati all’obbligo di notificazione con l’ordine di restituire il loro equipaggiamento.
+3 Il ritiro dell’equipaggiamento è retto dall’ordinanza del 25 ottobre 19956 sull’equipaggiamento personale.
 
-bligo di notificazione con l’ordine di restituire il loro equipaggiamento.
-3 Il ritiro dell’equipaggiamento è retto dall’ordinanza del 25 ottobre 19956 sull’e-
-
-quipaggiamento personale.
 Art. 51
 
 Avviso sul congedo non utilizzato
@@ -1081,14 +1049,12 @@ mese dalla data di partenza prevista o che, durante questo termine, non annuncia
 la loro partenza secondo il diritto civile presso il Comune, lo comunicano, per
 scritto, al comandante di circondario che ha concesso il congedo per l’estero.
 2 Il comandante di circondario revoca il congedo, a meno che gli assoggettati alle
-
 notificazioni provino che si recheranno all’estero poco dopo il termine stabilito al
 capoverso 1 o che annunciano la loro partenza al Comune giusta il diritto civile.
-3 PISA comunica la revoca ai destinatari della decisione della concessione del con-
-
-gedo per l’estero; se si tratta di ufficiali, il tenitore del controllo di corpo o l’organo
+3 PISA comunica la revoca ai destinatari della decisione della concessione del congedo per l’estero; se si tratta di ufficiali, il tenitore del controllo di corpo o l’organo
 incaricato dell’amministrazione trasmette l’avviso, per la via di servizio, agli organi
 di comando superiori che tengono uno stato di servizio dell’ufficiale.
+
 Art. 52
 
 Congedo per l’estero senza annunciare la partenza al tenitore
@@ -1101,6 +1067,8 @@ rimangono annunciati presso il tenitore del controllo di sezione sino allora com
 2 Essi annunciano la loro partenza al tenitore del controllo di sezione nonché il loro
 
 arrivo alla rappresentanza svizzera competente, se in seguito si rivela che il soggiorno all’estero durerà più di due anni.
+3 Gli assoggettati all’obbligo di notificazione non incorporati, che hanno regolato la
+loro situazione legale circa la tassa d’esenzione per la durata del soggiorno all’estero, rimangono annunciati presso il tenitore del controllo di sezione sino allora
 
 6
 
@@ -1112,9 +1080,6 @@ Ordinanza sui controlli militari
 
 511.22
 
-3 Gli assoggettati all’obbligo di notificazione non incorporati, che hanno regolato la
-
-loro situazione legale circa la tassa d’esenzione per la durata del soggiorno all’estero, rimangono annunciati presso il tenitore del controllo di sezione sino allora
 competente; fatto salvo l’articolo 58 capoverso 3, sono esonerati dall’obbligo di notificazione durante il soggiorno all’estero.
 4 Gli assoggettati all’obbligo di notificazione giusta i capoversi 1 e 3 annunciano la
 loro partenza al tenitore del controllo di sezione; non annunciano il loro arrivo
@@ -1138,10 +1103,10 @@ di congedo per l’estero e lo restituisce all’interessato. Dopo avervi iscrit
 di partenza, invia il libretto di servizio al comandante di circondario superiore per il
 deposito secondo l’articolo 50 capoverso 1.
 3 Il tenitore del controllo matricola sorveglia l’annuncio di partenza presso il tenitore
-
 del controllo di sezione. Se l’annuncio non arriva entro un mese a contare dalla data
 di partenza prevista, egli incarica il tenitore del controllo di sezione della ricerca del
 luogo di soggiorno.
+
 Art. 54
 
 Procedura per i frontalieri e gli assoggettati all’obbligo
@@ -1155,9 +1120,7 @@ sezione provvede alla notificazione d’arrivo presso l’organo competente per 
 nuovo luogo.
 3 Quando lascia il luogo di lavoro o di formazione in Svizzera, il frontaliero chiede
 un congedo per l’estero, mediante il tenitore del controllo di sezione.
-4 I frontalieri e gli assoggettati all’obbligo di notificazione secondo l’articolo 44 ca-
-
-poverso 4 lettere b e c, depositano il loro libretto di servizio presso il tenitore del
+4 I frontalieri e gli assoggettati all’obbligo di notificazione secondo l’articolo 44 capoverso 4 lettere b e c, depositano il loro libretto di servizio presso il tenitore del
 controllo di sezione cui sono notificati e il loro equipaggiamento presso l’arsenale
 incaricato di compiti cantonali più vicino al loro domicilio all’estero.
 
@@ -1176,9 +1139,9 @@ Tenuta dei controlli militari
 un congedo all’estero tiene il controllo dei beneficiari che non possono rimanere notificati militarmente in Svizzera.
 2 I dati del controllo sono stabiliti nell’appendice 8.
 3 In Svizzera, il comandante di circondario competente per l’ultimo domicilio in
-
 Svizzera tiene il controllo dei beneficiari di un congedo per l’estero che non possono
 rimanere notificati militarmente in Svizzera.
+
 Art. 56
 
 Trasmissione degli annunci
@@ -1207,7 +1170,6 @@ Campo d’applicazione
 come personale del Servizio della Croce Rossa fino alla fine dell’anno civile nel
 quale la durata del congedo all’estero raggiunge i tre anni consecutivi.
 2 Sono parimenti assoggettati all’obbligo di notificazione gli Svizzeri all’estero che
-
 devono pagare la tassa d’esenzione dall’obbligo militare o che non ricevono il congedo per l’estero.
 3 Lo Svizzero all’estero esentato dal servizio secondo l’articolo 18 LM o tempora-
 
@@ -1233,8 +1195,8 @@ Ordinanza sui controlli militari
 comunicano subito alla rappresentanza svizzera qualsiasi cambiamento
 d’indirizzo nell’ambito del circondario consolare.
 3 Se sono ancora soggetti all’obbligo di notificazione al momento della partenza dal
-
 circondario consolare, essi notificano, presentando il modulo di congedo per l’estero, la loro partenza alla rappresentanza svizzera e il loro arrivo all’organo competente del nuovo luogo di domicilio o di soggiorno.
+
 Art. 60
 
 Accettazione della notificazione di arrivo
@@ -1294,9 +1256,9 @@ ciano di un congedo per l’estero e che, giusta l’articolo 53 devono annuncia
 loro partenza al tenitore del controllo di sezione, si annunciano al tenitore del controllo di sezione competente di Buchs (SG) entro un mese dalla loro partenza dalla
 Svizzera; l’articolo 59 capoversi 2 e 3 è inoltre applicabile per analogia.
 2 Il tenitore del controllo di sezione competente di Buchs (SG) assume in questi casi,
-
 per analogia, tutti i compiti che sono devoluti alle rappresentanze svizzere in materia
 di controllo militare.
+
 Art. 64
 
 Ricerche
@@ -1313,19 +1275,16 @@ partenza, un avviso d’arrivo, essa inizia le ricerche per il tramite del Grupp
 siasi, l’indirizzo dell’assoggettato all’obbligo di notificazione non è o non è più loro
 noto.
 4 Le ricerche sono eseguite dalle unità amministrative presso gli organi e le persone
-
 che possono eventualmente fornire informazioni sul luogo di soggiorno degli assoggettati all’obbligo di notificazione.
-5 Se le ricerche risultano infruttuose, l’assoggettato all’obbligo di notificazione è se-
-
-gnalato, conformemente alle istruzioni del DDPS, nel sistema RIPOL, a richiesta del
+5 Se le ricerche risultano infruttuose, l’assoggettato all’obbligo di notificazione è segnalato, conformemente alle istruzioni del DDPS, nel sistema RIPOL, a richiesta del
 comandante di circondario dell’ultimo domicilio, allo scopo di ricercare il suo luogo
 di soggiorno; la segnalazione è annotata nel PISA.
 6 Quando l’assoggettato all’obbligo di notificazione ha regolarmente annunciato militarmente il suo arrivo, la segnalazione nel sistema RIPOL è annullata su ordine del
 comandante di circondario dell’ultimo domicilio, secondo le istruzioni del DDPS, e
 cancellata nel PISA.
 7 Finché sono soggette all’obbligo di notificazione, le persone di cui si ricerca il luogo
-di soggiorno possono essere cancellate dai controlli della rappresentanza svizzera soltanto quando è giunto un avviso concernente la loro notificazione d’arrivo altrove.
 
+di soggiorno possono essere cancellate dai controlli della rappresentanza svizzera soltanto quando è giunto un avviso concernente la loro notificazione d’arrivo altrove.
 Art. 65
 
 Assenza dal domicilio all’estero senza cambiamento di domicilio
@@ -1345,11 +1304,10 @@ Avviso di morte all’estero
 1 Le rappresentanze svizzere comunicano al Gruppo del personale per scritto la
 
 morte dei militari assoggettati e non assoggettati all’obbligo di notificazione.
-2 Dopo avere immesso l’avviso di morte nel PISA, il Gruppo del personale la comu-
+2 Il Gruppo del personale dell’esercito trasmette l’avviso di morte al comando di cir-
 
-nica al comandante di circondario e, se la persona morta era assoggettata all’obbligo
-militare, parimenti all’amministrazione della tassa d’esenzione dall’obbligo militare
-dell’ultimo Cantone di domicilio.
+condario e, se la persona morta era assoggettata all’obbligo militare, parimenti
+all’amministrazione della tassa d’esenzione dall’obbligo militare dell’ultimo Cantone di domicilio; il comando di circondario immette l’avviso di morte nel PISA.7
 Art. 67
 
 Soggiorno temporaneo in Svizzera
@@ -1360,9 +1318,7 @@ beneficiari di un congedo per l’estero e gli Svizzeri all’estero assoggettat
 all’obbligo militare che soggiornano in Svizzera per un periodo non superiore a tre
 mesi dopo aver soggiornato all’estero almeno dodici mesi ininterrottamente sono
 esonerati dall’obbligo militare di notificazione; il congedo per l’estero non è revocato e rimane valido.
-2 Se il soggiorno supera i tre mesi, i beneficiari di un congedo per l’estero e gli Sviz-
-
-zeri all’estero assoggettati all’obbligo militare sono tenuti alle notificazioni; il congedo per l’estero è revocato.
+2 Se il soggiorno supera i tre mesi, i beneficiari di un congedo per l’estero e gli Svizzeri all’estero assoggettati all’obbligo militare sono tenuti alle notificazioni; il congedo per l’estero è revocato.
 3 In casi giustificati, il comandante di circondario competente per il luogo di sog-
 
 giorno può, dietro domanda scritta, prolungare un soggiorno secondo il capoverso 1
@@ -1390,24 +1346,27 @@ bili ripetutamente se, nell’intervallo, le persone interessate hanno nuovament
 
 unicamente per compiere il servizio militare, non devono notificare la loro partenza
 alla rappresentanza svizzera né il loro arrivo al tenitore di controllo della sezione.
+
+7
+
+Nuovo testo giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, nel testo
+dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 190).
+
+21
+
+511.22
+
 Art. 68
+
+Obbligo militare
 
 Elezione del domicilio in Svizzera
 
 1 Gli assoggettati all’obbligo militare, i militari donne e il personale del Servizio del-
 
 la Croce Rossa che eleggono domicilio in Svizzera devono notificare il loro arrivo,
-
-21
-
-511.22
-
-Obbligo militare
-
 entro 14 giorni, al tenitore del controllo di sezione competente del Comune di domicilio, presentando il modulo di congedo per l’estero o il foglio militare.
-2 Il tenitore del controllo di sezione trasmette i documenti al comandante di circon-
-
-dario che si procura il libretto di servizio presso il comandante di circondario secondo l’articolo 50 capoverso 1.
+2 Il tenitore del controllo di sezione trasmette i documenti al comandante di circondario che si procura il libretto di servizio presso il comandante di circondario secondo l’articolo 50 capoverso 1.
 3 Il comandante di circondario revoca il congedo degli assoggettati all’obbligo mili-
 
 tare, dei militari donne e del personale del Servizio della Croce Rossa che sono in
@@ -1418,14 +1377,10 @@ Cantone.
 
 servizio nel senso dell’articolo 24 e ordina, se le condizioni sono adempite, la nuova
 incorporazione nonché il ritiro dell’equipaggiamento.
-5 Se l’assoggettato all’obbligo militare non possiede un libretto di servizio, il co-
-
-mandante di circondario gliene allestisce uno e vi riporta i dati sull’adempimento
+5 Se l’assoggettato all’obbligo militare non possiede un libretto di servizio, il comandante di circondario gliene allestisce uno e vi riporta i dati sull’adempimento
 dell’obbligo militare in base ai documenti forniti dal comandante di circondario
 competente per il Comune d’origine.
-6 Il comandante di circondario comunica l’arrivo in Svizzera di assoggettati all’ob-
-
-bligo militare all’amministrazione della tassa d’esenzione dall’obbligo militare
+6 Il comandante di circondario comunica l’arrivo in Svizzera di assoggettati all’obbligo militare all’amministrazione della tassa d’esenzione dall’obbligo militare
 dell’ultimo Cantone di domicilio e, se si tratta di soggetti all’obbligo di notificazione all’estero, alla rappresentanza svizzera presso la quale erano notificati per ultimo. Se gli assoggettati all’obbligo di notificazione non hanno notificato la loro
 partenza alla rappresentanza svizzera, il comandante di circondario iscrive
 un’osservazione in merito nell’avviso concernente l’arrivo.
@@ -1448,9 +1403,6 @@ del DDPS, i cittadini svizzeri uomini entro la fine dell’anno in cui essi comp
 
 di circondario del domicilio del nuovo cittadino l’acquisizione della nazionalità
 svizzera di uomini in età di essere assoggettati all’obbligo militare; se si tratta di
-uomini abitanti all’estero, esse lo comunicano al tenitore del controllo di sezione o
-al comandante di circondario del Comune d’origine.
-3 I dati dell’avviso sono stabiliti nell’appendice 9.
 
 22
 
@@ -1458,6 +1410,9 @@ Ordinanza sui controlli militari
 
 511.22
 
+uomini abitanti all’estero, esse lo comunicano al tenitore del controllo di sezione o
+al comandante di circondario del Comune d’origine.
+3 I dati dell’avviso sono stabiliti nell’appendice 9.
 4 Il tenitore del controllo di sezione trasmette gli avvisi al comandante di circondario
 
 da cui dipende.
@@ -1496,11 +1451,16 @@ bile della preparazione dei documenti necessari all’organizzazione e allo svol
 3 I dati del reclutamento sono immessi nel PISA per il tramite del capo del recluta-
 
 mento.
-4 L’organo incaricato dell’amministrazione prepara i documenti necessari al reclu-
-
-tamento dei futuri militari donne e del futuro personale del Servizio della Croce
+4 L’organo incaricato dell’amministrazione prepara i documenti necessari al reclutamento dei futuri militari donne e del futuro personale del Servizio della Croce
 Rossa.
+
+23
+
+511.22
+
 Art. 73
+
+Obbligo militare
 
 Tenuta dei dati nel PISA
 
@@ -1509,16 +1469,9 @@ Tenuta dei dati nel PISA
 mento comunica al tenitore del controllo di sezione, se quest’ultimo non è allacciato
 direttamente a PISA, i dati del reclutamento o l’esonero dal reclutamento dopo
 averli immessi nel sistema, per la loro iscrizione nei controlli di sezione.
-23
-
-511.22
-
-Obbligo militare
-
-2 PISA comunica al comandante di circondario del Comune d’origine dell’assog-
-
-gettato all’obbligo di leva i dati del reclutamento o l’esonero dal reclutamento degli
+2 PISA comunica al comandante di circondario del Comune d’origine dell’assoggettato all’obbligo di leva i dati del reclutamento o l’esonero dal reclutamento degli
 assoggettati all’obbligo militare, per la loro iscrizione nell’elenco dei cittadini soggetti all’obbligo di leva.
+
 Art. 74
 
 Reclutamento a partire dall’estero in assenza
@@ -1538,10 +1491,8 @@ Reclute non entrate in servizio o licenziate il giorno d’entrata
 alla scuola reclute
 
 1 Il comandante di scuola comunica al Cantone le reclute cantonali non entrate in
-
 servizio o licenziate il giorno d’entrata alla scuola reclute; se si tratta di reclute federali, le comunica all’organo incaricato dell’amministrazione.
 2 Il Cantone procede alle ricerche sul motivo della mancata entrata in servizio di
-
 tutte le persone non entrate alla scuola reclute; se si tratta di reclute federali effettua
 le ricerche per conto dell’organo incaricato dell’amministrazione. Le ricerche, se del
 caso in collaborazione con il comandante di circondario o il tenitore del controllo di
@@ -1552,20 +1503,19 @@ Sezione 1: Dati del controllo di corpo
 Art. 77
 I dati del controllo di corpo sono stabiliti nell’appendice 12.
 
+24
+
+Ordinanza sui controlli militari
+
+511.22
+
 Sezione 2: Dati del controllo di corpo del comando
 Art. 78
 
 Dati
 
 I dati del controllo di corpo del comando sono stabiliti nell’appendice 13.
-
-24
-
-Ordinanza sui controlli militari
-
 Art. 79
-
-511.22
 
 Controllo
 
@@ -1617,19 +1567,19 @@ Art. 82
 Nuova assegnazione di reclute
 
 La nuova assegnazione di reclute è retta dalle disposizioni concernenti il reclutamento degli assoggettati all’obbligo di leva.
-Art. 83
-
-Incorporazione delle reclute in una formazione
-
-Le reclute cantonali sono incorporate in formazioni dal tenitore del controllo di
-corpo; le reclute federali sono incorporate dall’organo incaricato dell’amministrazione.
 
 25
 
 511.22
 
+Art. 83
+
 Obbligo militare
 
+Incorporazione delle reclute in una formazione
+
+Le reclute cantonali sono incorporate in formazioni dal tenitore del controllo di
+corpo; le reclute federali sono incorporate dall’organo incaricato dell’amministrazione.
 Art. 84
 
 Nuova incorporazione di soldati, appuntati e sottufficiali
@@ -1666,36 +1616,33 @@ Nuova incorporazione di soldati, appuntati e sottufficiali
 in occasione di modifiche dell’organizzazione dell’esercito
 
 1 In occasione di modifiche dell’organizzazione dell’esercito, la competenza e la
-
 procedura sono rette dalle disposizioni concernenti l’organizzazione dell’esercito,
 nonché dalle istruzioni complementari del Gruppo del personale.
-2 Gli organi incaricati dell’amministrazione sono competenti per la nuova incorpora-
-
-zione di militari che saranno o sono attribuiti alle formazioni cantonali secondo
+2 Gli organi incaricati dell’amministrazione sono competenti per la nuova incorporazione di militari che saranno o sono attribuiti alle formazioni cantonali secondo
 l’articolo 119 capoverso 3 LM.
+
 Art. 87
 
 Esecuzione delle mutazioni
 
 Il tenitore del controllo di corpo o l’organo incaricato dell’amministrazione che riceve il militare provvede all’esecuzione di nuove incorporazioni e di trasferimenti di
 soldati, appuntati e sottufficiali.
-Art. 88
-
-Incorporazione e trasferimento di ufficiali
-
-1 L’incorporazione e il trasferimento di ufficiali sono regolati dall’ordinanza del 24
-
-agosto 19947 sulle promozioni e mutazioni nell’esercito (OPME); i decreti del Consiglio federale nonché le decisioni del DDPS, degli organi incaricati dell’amministrazione e dei Cantoni valgono come avvisi di mutazione.
-7
 
 26
 
-RS 512.51
-
 Ordinanza sui controlli militari
+
+Art. 88
 
 511.22
 
+Incorporazione e trasferimento di ufficiali
+
+1 L’incorporazione e il trasferimento di ufficiali sono regolati dall’ordinanza del
+
+24 agosto 19948 sulle promozioni e mutazioni nell’esercito (OPME); i decreti del
+Consiglio federale nonché le decisioni del DDPS, degli organi incaricati
+dell’amministrazione e dei Cantoni valgono come avvisi di mutazione.
 2 La nuova unità amministrativa competente per l’ufficiale ritira il libretto di servizio
 
 e procede alle iscrizioni necessarie.
@@ -1721,7 +1668,7 @@ al Cantone;
 
 d.
 
-al tenitore del controllo di sezione per l’iscrizione nel co ntrollo di sezione.
+al tenitore del controllo di sezione per l’iscrizione nel controllo di sezione.
 
 Sezione 5: Procedure particolari
 Art. 90
@@ -1746,7 +1693,18 @@ e sottufficiali superiori
 
 1 I comandanti militari spediscono le qualificazioni di ufficiali e ufficiali specialisti:
 
+8
+
+[RU 1995 290, 1996 399, 1997 347, 1998 1866. RU 1999 2903 art. 120 lett. d]. Vedi ora
+l’O del 20 set. 1999 sui servizi d’istruzione (RS 512.21)
+
+27
+
+511.22
+
 a.
+
+Obbligo militare
 
 il più tardi il giorno del licenziamento dal servizio d’istruzione delle formazioni, nonché dal servizio d’appoggio o dal servizio attivo:
 per la via di servizio, al comando delle Grandi Unità, che trasmette, per informazione, le qualificazioni di ufficiali e ufficiali specialisti cantonali al tenitore del controllo di corpo;
@@ -1755,25 +1713,19 @@ b.
 
 il più tardi il giorno del licenziamento dagli altri servizi d’istruzione:
 direttamente al comando del corpo d’armata o delle Forze aeree, che trasmette la qualificazione al comandante superiore del militare interessato per
-27
-
-511.22
-
-Obbligo militare
-
 la via di servizio e, per gli ufficiali e gli ufficiali specialisti cantonali, per il
 tramite del tenitore del controllo di corpo.
+
 2 La qualificazione degli ufficiali e degli ufficiali specialisti è iscritta nello stato di
 
 servizio; il comando delle Grandi Unità e il comandante superiore diretto conservano l’avviso di qualificazione per un periodo di cinque anni.
 3 I comandanti militari inviano la qualificazione dei sottufficiali superiori, per la via
-
 di servizio, al tenitore del controllo di corpo, il più tardi il giorno del licenziamento
 dal servizio d’istruzione delle formazioni nonché dal servizio d’appoggio o dal servizio attivo. Per gli altri servizi d’istruzione, inviano la qualificazione direttamente
 al tenitore del controllo di corpo, il più tardi il giorno del licenziamento.
 4 Per le formazioni che prestano il servizio per distaccamento, le qualificazioni sono
-
 stese alla fine del servizio di ogni distaccamento.
+
 Art. 92
 
 Atti della giustizia militare
@@ -1800,9 +1752,9 @@ le revoche delle sentenze contumaciali
 concernenti gli assoggettati all’obbligo militare, i militari donne e il personale del
 Servizio della Croce Rossa.
 2 Quando si tratta di decisioni di desistenza, il Gruppo del personale cancella nel
-
 PISA i dati concernenti l’istruzione preparatoria o l’assunzione preliminare delle
 prove.
+
 Art. 93
 
 Ordine concernente l’equipaggiamento in caso di mutazione
@@ -1813,8 +1765,11 @@ zioni di grado, di funzione e d’incorporazione dei militari per quanto riguard
 2 Il Gruppo del personale ordina all’arsenale incaricato di compiti cantonali, com-
 
 petente per il domicilio del militare, di ritirare l’arma o l’equipaggiamento in occasione:
-
 28
+
+Ordinanza sui controlli militari
+
+511.22
 
 a.
 
@@ -1830,13 +1785,9 @@ c.
 
 dell’assegnazione alla categoria dei cittadini con doppia cittadinanza non incorporati;
 
-Ordinanza sui controlli militari
-
-511.22
-
 d.
 
-dell’esclusione dall’esercito secondo il Codice penale militare8 (CPM);
+dell’esclusione dall’esercito secondo il Codice penale militare9 (CPM);
 
 e.
 
@@ -1850,9 +1801,7 @@ dell’ammissione al servizio civile.
 
 Capitolo 7: Proscioglimento dall’obbligo di prestare servizio militare
 Art. 94
-1 Il proscioglimento dall’obbligo di prestare servizio militare è trattato secondo l’ap-
-
-pendice 2 ed effettuato dal comandante di circondario competente per la sezione militare.
+1 Il proscioglimento dall’obbligo di prestare servizio militare è trattato secondo l’appendice 2 ed effettuato dal comandante di circondario competente per la sezione militare.
 2 Il tenitore del controllo di sezione iscrive nel suo controllo il proscioglimento dal-
 
 l’obbligo di prestare servizio militare, sempre che non sia allacciato direttamente a
@@ -1874,13 +1823,20 @@ Protezione civile
 1 Il tenitore del controllo matricola comunica all’ufficio della protezione civile com-
 
 petente per il Comune di domicilio:
-
-8
-
 a.
+
+9
 
 entro il 30 settembre gli assoggettati all’obbligo di prestare servizio militare
 e gli assoggettati all’obbligo militare esentati dall’obbligo di prestare servizio militare secondo l’articolo 18 LM che alla fine dell’anno saranno prosciolti dall’obbligo militare o dall’obbligo di prestare servizio militare;
+
+RS 321.0
+
+29
+
+511.22
+
+Obbligo militare
 
 b.
 
@@ -1892,13 +1848,6 @@ c.
 
 continuamente, gli assoggettati all’obbligo militare che in occasione della
 revoca dell’esenzione dal servizio secondo l’articolo 18 LM non sono rincorporati nell’esercito;
-RS 321.0
-
-29
-
-511.22
-
-Obbligo militare
 
 d.
 
@@ -1926,8 +1875,8 @@ all’obbligo militare che non sono tenuti a prestare servizio militare, eccettu
 LM.
 
 2 Il Gruppo del personale comunica agli organi competenti in materia d’esenzione
-
 dal servizio di protezione civile dei Cantoni e dei dipartimenti federali:
+
 a.
 
 entro il 30 settembre gli esentati dall’obbligo di prestare servizio militare secondo l’articolo 18 LM e i dispensati dal servizio d’appoggio e dal servizio
@@ -1952,15 +1901,15 @@ invii postali e per la comunicazione telefonica di informazioni mediante l’“
 Svizzera” sulla loro raggiungibilità durante il servizio militare.
 2 Essa può chiedere a PISA etichette con indirizzi per la rispedizione di invii postali.
 3 I dati sono stabiliti nell’appendice 16.
-4 L’“Ufficio Svizzera” può comunicare ai richiedenti soltanto l’indirizzo della posta
-
-da campo dei militari o del personale del Servizio della Croce Rossa, nonché il numero di telefono della formazione nella quale essi prestano servizio.
 
 30
 
 Ordinanza sui controlli militari
 
 511.22
+
+4 L’“Ufficio Svizzera” può comunicare ai richiedenti soltanto l’indirizzo della posta
+da campo dei militari o del personale del Servizio della Croce Rossa, nonché il numero di telefono della formazione nella quale essi prestano servizio.
 
 Capitolo 9: Stato di servizio
 Art. 98
@@ -2009,9 +1958,9 @@ Grandi Unità per gli ufficiali e gli ufficiali specialisti loro subordinati per
 
 consegnano gli stati di servizio direttamente agli organi indicati al capoverso 2.
 4 In caso di necessità, le autorità militari cantonali richiedono al comando delle
-
 Grandi Unità una copia dello stato di servizio per i loro ufficiali e ufficiali specialisti
 cantonali.
+
 Art. 100
 
 Competenza
@@ -2021,18 +1970,23 @@ Competenza
 a.
 
 dai comandanti dei corpi d’armata:
-1. per gli ufficiali e gli ufficiali specialisti delle truppe di corpo d’armata,
-comprese le ulteriori truppe subordinate, sempre che per il trattamento
-degli affari concernenti il personale non siano attribuite a una divisione
-o a una brigata,
-2. per i comandanti delle Grandi Unità subordinate, sotto forma di copia;
+
 31
 
 511.22
 
+Obbligo militare
+
+1.
+
+2.
 b.
 
-Obbligo militare
+per gli ufficiali e gli ufficiali specialisti delle truppe di corpo d’armata,
+comprese le ulteriori truppe subordinate, sempre che per il trattamento
+degli affari concernenti il personale non siano attribuite a una divisione
+o a una brigata,
+per i comandanti delle Grandi Unità subordinate, sotto forma di copia;
 
 dai comandanti delle divisioni e delle brigate:
 per gli ufficiali e gli ufficiali specialisti delle truppe della divisione o della
@@ -2076,15 +2030,14 @@ b.
 
 per le truppe delle divisioni e delle brigate:
 
+al comando del corpo d’armata interessato;
+al comando della divisione o della brigata interessata;
 c.
 
 per le truppe d’armata che non sono attribuite a una Grande Unità per il
 trattamento degli affari concernenti il personale:
-
-al comando del corpo d’armata interessato;
-al comando della divisione o della brigata interessata;
-
 all’organo incaricato dell’amministrazione o al Gruppo del personale;
+
 d.
 
 per la riserva di personale, senza quella delle Grandi Unità:
@@ -2094,7 +2047,6 @@ al Gruppo del personale.
 
 militare, di svincolo dalla cittadinanza svizzera o di morte di ufficiali e di ufficiali
 specialisti, il documento originale dello stato di servizio è inviato al Gruppo del personale dall’organo che lo ha tenuto; eventuali copie sono distrutte.
-
 32
 
 Ordinanza sui controlli militari
@@ -2172,7 +2124,6 @@ Sentenze dei tribunali civili
 1 L’Ufficio federale di polizia comunica al Gruppo del personale, in merito ai citta-
 
 dini svizzeri uomini dell’età di 15 a 52 anni, ai militari donne e al personale del Servizio della Croce Rossa:
-
 33
 
 511.22
@@ -2189,9 +2140,8 @@ b.
 la revoca di una sospensione condizionale di una pena.
 
 2 I dati dell’avviso sono stabiliti nell’appendice 18.
-3 Il Gruppo del personale può richiedere al tribunale penale incaricato della sen-
+3 Il Gruppo del personale può richiedere al tribunale penale incaricato della sentenza, per visione, gli atti delle procedure penali eseguite contro i militari:
 
-tenza, per visione, gli atti delle procedure penali eseguite contro i militari:
 a.
 
 per considerare un’esclusione dal servizio militare;
@@ -2209,12 +2159,8 @@ Esecuzione della pena
 1 L’Ufficio
 
 federale di polizia, le amministrazioni dei penitenziari, delle case
-d’internamento e delle case di educazione al lavoro nonché delle istituzioni
-incaricate dell’esecuzione di misure giudiziarie privative della libertà di adolescenti
-comunicano immediatamente al Gruppo del personale l’entrata e l’uscita di un
-assoggettato all’obbligo militare, di un militare donna o di un membro del Servizio
-della Croce Rossa.9
-
+d’internamento e delle case di educazione al lavoro nonché delle istituzioni incaricate dell’esecuzione di misure giudiziarie privative della libertà di adolescenti comunicano immediatamente al Gruppo del personale l’entrata e l’uscita di un assoggettato all’obbligo militare, di un militare donna o di un membro del Servizio della
+Croce Rossa.10
 2 Il libretto di servizio è allegato all’avviso di entrata.
 3 Il Gruppo del personale immette i dati nel PISA e trasmette l’avviso, se si tratta di
 
@@ -2246,12 +2192,12 @@ Decesso
 del Servizio della Croce Rossa domiciliati in Svizzera è comunicata dall’ufficiale di
 stato civile del luogo di morte al tenitore del controllo di sezione dell’ultimo domi-
 
-9
+10
 
 34
 
-Nuovo testo giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, in vigore
-dal 1° gen. 2000 (RS 512.21).
+Nuovo testo giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, in
+vigore dal 1° gen. 2000 (RS 512.21).
 
 Ordinanza sui controlli militari
 
@@ -2262,14 +2208,11 @@ cilio del defunto; per i deceduti domiciliati all’estero, al tenitore del cont
 
 controllo di sezione e trasmette immediatamente l’avviso, con il libretto di servizio,
 al tenitore del controllo matricola da cui dipende.
-3 Egli trasmette l’avviso di morte di uno Svizzero che abitava all’estero, senza il li-
-
-bretto di servizio, al tenitore del controllo matricola da cui dipende.
+3 Egli trasmette l’avviso di morte di uno Svizzero che abitava all’estero, senza il libretto di servizio, al tenitore del controllo matricola da cui dipende.
 
 Sezione 2: Dati civili importanti sul piano militare
 Art. 110
 1 I dati civili importanti sul piano militare sono censiti d’intesa con l’assoggettato
-
 all’obbligo di prestare servizio militare e immessi nel PISA.
 2 Sono importanti sul piano militare i dati civili seguenti:
 
@@ -2308,9 +2251,9 @@ Art. 112
 
 Consegna delle tessere d’identità e della targhetta di riconoscimento
 
-Il DDPS ordina la consegna delle tessere d’identità e della targhetta di riconoscimento militari nell’ambito delle Convenzioni di Ginevra per la protezione delle vittime della guerra10.
+Il DDPS ordina la consegna delle tessere d’identità e della targhetta di riconoscimento militari nell’ambito delle Convenzioni di Ginevra per la protezione delle vittime della guerra11.
 
-10
+11
 
 RS 0.518.11/.12, 0.518.23/.51
 
@@ -2332,12 +2275,11 @@ Trattamento dei dati
 compiere il proprio compito secondo il diritto militare, il diritto della tassa d’esenzione dall’obbligo militare, il diritto dell’assicurazione militare, il diritto penale militare, il diritto dell’indennità per perdita di guadagno e il diritto del servizio civile.
 2 La competenza per trattare i dati è stabilita dettagliatamente nell’appendice 2.
 3 Se un’unità amministrativa o d’organizzazione è citata nell’appendice 2, soltanto la
-
 persona che, in seno a questa unità, ha bisogno dei dati per compiere il suo compito
 secondo il capoverso 1 è autorizzata a trattare i dati.
 4 Il detentore della collezione dei dati deve verificare periodicamente l’elenco delle
-
 persone aventi diritto a trattare i dati e, se del caso, deve adeguarlo.
+
 Art. 114
 
 Sicurezza dei dati
@@ -2349,9 +2291,7 @@ nizzativo e tecnico per garantire segnatamente il carattere confidenziale, la di
 
 essere protetti in modo appropriato contro ogni uso abusivo, conformemente alle
 possibilità tecniche esistenti.
-3 Il rispetto dello scopo stabilito, la comprensione del trattamento dei dati e le mi-
-
-sure di sicurezza devono essere verificati periodicamente e, se del caso, adeguati.
+3 Il rispetto dello scopo stabilito, la comprensione del trattamento dei dati e le misure di sicurezza devono essere verificati periodicamente e, se del caso, adeguati.
 4 Il trattamento dei dati nel PISA è messo a verbale.
 
 Art. 115
@@ -2398,12 +2338,10 @@ Diritto all’informazione
 
 nei controlli militari.
 2 Le domande d’informazione devono essere indirizzate, con prova dell’identità, a
-
 un organo che tratta i dati dei controlli militari.
 3 Competente per l’informazione è il detentore della collezione dei dati.
-4 Se viene richiesta un’informazione su tutti i dati di una persona contenuti nei con-
+4 Se viene richiesta un’informazione su tutti i dati di una persona contenuti nei controlli militari, la competenza d’informare spetta al Gruppo del personale.
 
-trolli militari, la competenza d’informare spetta al Gruppo del personale.
 Art. 117
 
 Obbligo d’informare
@@ -2438,15 +2376,7 @@ scopo del trattamento o il loro trattamento non è autorizzato dalle disposizion
 controlli militari, devono essere immediatamente rettificati, completati, cancellati o
 distrutti dall’organo incaricato del loro trattamento.
 2 Se non è possibile provare l’esattezza o l’inesattezza di dati personali, l’organo
-
 competente deve completare i dati con una pertinente osservazione.
-Art. 119
-
-Protezione giuridica
-
-1 Se l’organo competente non vuole fornire i dati, o lo vuole soltanto parzialmente, o
-
-non vuole rettificare, completare, cancellare o distruggere i dati, trasmette la domanda all’autorità superiore per decisione.
 
 37
 
@@ -2454,6 +2384,13 @@ non vuole rettificare, completare, cancellare o distruggere i dati, trasmette la
 
 Obbligo militare
 
+Art. 119
+
+Protezione giuridica
+
+1 Se l’organo competente non vuole fornire i dati, o lo vuole soltanto parzialmente, o
+
+non vuole rettificare, completare, cancellare o distruggere i dati, trasmette la domanda all’autorità superiore per decisione.
 2 Del resto, sono applicabili le disposizioni sulla procedura federale.
 
 Art. 120
@@ -2467,27 +2404,62 @@ comunicati ad associazioni militari e a società di tiro per l’acquisizione di
 di abbonamenti, nonché per le loro attività fuori del servizio nel senso dell’articolo
 62 LM; qualsiasi trasmissione di dati che non corrisponde allo scopo iniziale è vietata.
 2 Il Gruppo del personale è competente per la comunicazione dei dati e tiene un
-
 elenco dei destinatari.
 3 Ai massmedia possono essere comunicati i dati indicati nell’appendice 20 concer-
 
 nenti gli ufficiali e i sottufficiali nuovamente promossi; il DDPS designa gli organi
 autorizzati a fare le comunicazioni.
 4 Chi non è d’accordo che i suoi dati siano comunicati può esigere, con domanda
-
 scritta al Gruppo del personale, ch’essi vengano bloccati. I comandanti dei corpi di
 truppa e gli alti ufficiali superiori possono chiedere il blocco della comunicazione
 dei dati ai massmedia, soltanto se rendono plausibile un interesse legittimo.
+
+Art. 120a12
+
+Comunicazione di dati ai gestori di simulatori e sistemi d’istruzione
+
+1 Per l’istruzione con simulatori e sistemi tecnici d’istruzione, al comando del Cen-
+
+tro d’istruzione dell’esercito di Lucerna, all’Ufficio federale delle truppe da combattimento, all’Ufficio federale delle truppe di supporto, all’Ufficio federale delle
+truppe della logistica e all’Ufficio federale degli esercizi delle Forze aeree, in quanto
+gestori di tali impianti, possono essere resi noti, al fine di una registrazione uniforme
+e semplice, i dati seguenti:
+a.
+
+cognome e nome;
+
+b.
+
+grado e incorporazione;
+
+c.
+
+numero AVS.
+
+2 I dati devono essere protetti mediante misure tecniche e organizzative adeguate.
+
+Quando non sono più utilizzati, devono essere resi anonimi o distrutti.
+
+12
+
+38
+
+Introdotto dall’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, nel testo
+dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 190).
+
+Ordinanza sui controlli militari
+
 Art. 121
+
+511.22
 
 Durata della tenuta dei dati
 
 1 I dati sono tenuti nei controlli militari soltanto fino a quando non sono più neces-
 
 sari all’adempimento del compito.
-2 Fino al proscioglimento dall’obbligo militare, dall’obbligo di prestare servizio mi-
+2 Fino al proscioglimento dall’obbligo militare, dall’obbligo di prestare servizio militare o dal Servizio della Croce Rossa sono tenuti:
 
-litare o dal Servizio della Croce Rossa sono tenuti:
 a.
 
 i dati del controllo matricola;
@@ -2517,15 +2489,7 @@ anni.
 vati fino all’anno in cui, per ragioni di età, l’interessato sarebbe in ogni caso stato
 prosciolto dall’obbligo militare, dall’obbligo di prestare servizio militare o dal Servizio della Croce Rossa.
 6 I dati civili importanti sul piano militare secondo l’articolo 110 sono tenuti fintanto
-
 che sono valevoli o che le persone assoggettate all’obbligo di notificazione ne chiedono la soppressione.
-
-38
-
-Ordinanza sui controlli militari
-
-511.22
-
 7 I dati dei controlli ausiliari e degli archivi secondo l’articolo 6 lettera m sono te-
 
 nuti, durante cinque anni a contare dalla loro creazione o dalla loro nullità, dalla
@@ -2539,6 +2503,8 @@ Durata della tenuta dei dati concernenti le pene e le misure
 
 1 I dati concernenti le pene o le misure sono tenuti:
 
+13
+
 a.
 
 se la pena o la misura è stata pronunciata con la sospensione condizionale,
@@ -2551,9 +2517,20 @@ se la pena o la misura è stata pronunciata senza la sospensione condizionale,
 fino a quando, dalla fine della durata della pena o della misura stabilita dal
 giudice, sono trascorsi:
 1. 20 anni in caso di condanna alla reclusione o all’internamento secondo
-l’articolo 42 del Codice penale svizzero 11 (CP),
+l’articolo 42 del Codice penale svizzero13 (CP),
 2. 15 anni in caso di condanna alla detenzione o a un’altra misura,
-3. 10 anni in caso di condanna alla detenzione eseguibile secondo le disposizioni sull’arresto, in applicazione dell’articolo 37 bis numero 1 CP;
+
+RS 311.0
+
+39
+
+511.22
+
+Obbligo militare
+
+3.
+
+10 anni in caso di condanna alla detenzione eseguibile secondo le disposizioni sull’arresto, in applicazione dell’articolo 37bis numero 1 CP;
 
 c.
 
@@ -2579,8 +2556,6 @@ la presente ordinanza sono tenuti nel PISA durante cinque anni da quando la sent
 3 Dopo la scadenza del termine specifico, i dati devono essere cancellati o distrutti.
 4 La cancellazione o la distruzione dei dati è effettuata:
 
-11
-
 a.
 
 nel PISA, una volta all’anno in occasione dell’aggiornamento annuale;
@@ -2589,15 +2564,7 @@ b.
 
 nelle altre collezioni di dati, una volta all’anno, dal detentore, in base all’avviso secondo il quale i dati nel PISA sono stati cancellati o distrutti nell’ambito dell’aggiornamento annuale;
 
-RS 311.0
-
-39
-
-511.22
-
 c.
-
-Obbligo militare
 
 nel caso citato al capoverso 1 lettera d, regolarmente nel PISA, da parte del
 Gruppo del personale.
@@ -2620,7 +2587,14 @@ militare, dall’obbligo di prestare servizio militare o dal Servizio della Croc
 
 litare, lo stato di servizio è trasmesso al Gruppo del personale (art. 101 cpv. 2) che
 lo conserva durante cinque anni o, se si tratta di alti ufficiali superiori 20 anni.
+
+40
+
+Ordinanza sui controlli militari
+
 Art. 124
+
+511.22
 
 Comunicazione dei dati conservati
 
@@ -2646,14 +2620,7 @@ degli interessati, secondo l’età, dall’obbligo militare, dall’obbligo di 
 
 mente, dopo la scadenza dei termini giusta l’articolo 123 capoverso 2.
 4 In collaborazione con l’Archivio federale, il DDPS emana le istruzioni sulla forma
-
 e sulle modalità di consegna dei dati.
-
-40
-
-Ordinanza sui controlli militari
-
-511.22
 
 Capitolo 13: Disposizioni penali
 Sezione 1: Disposizioni generali
@@ -2663,7 +2630,7 @@ Rapporto con il Codice penale militare e il Codice penale
 
 1 Se una trasgressione della presente ordinanza o delle sue disposizioni esecutive
 
-costituisce contemporaneamente un’infrazione al CPM12 o al CP13, il colpevole è
+costituisce contemporaneamente un’infrazione al CPM14 o al CP15, il colpevole è
 punito unicamente secondo queste leggi; sono fatti salvi i casi poco gravi nel senso
 dell’articolo 180 capoverso 2 del CPM.
 2 I casi che non possono essere regolati disciplinarmente, devono essere comunicati,
@@ -2675,6 +2642,19 @@ Recidiva
 
 È considerata recidiva la trasgressione delle disposizioni sui controlli militari che è
 commessa meno di due anni dopo l’ultima decisione penale cresciuta in giudicato.
+
+14
+15
+
+RS 321.0
+RS 311.0
+
+41
+
+511.22
+
+Obbligo militare
+
 Art. 128
 
 Prescrizione dell’azione penale
@@ -2685,6 +2665,7 @@ della prescrizione è esclusa.
 2 La prescrizione dell’azione penale è sospesa durante l’assunzione preliminare delle
 
 prove, un’istruzione preparatoria o una procedura davanti al tribunale.
+
 3 La prescrizione decorre:
 
 a.
@@ -2711,17 +2692,7 @@ Libretto di servizio
 
 È punito con una multa da 60 a 240 franchi che, in caso di recidiva, può essere aumentata fino a 400 franchi o con gli arresti fino a tredici giorni:
 
-12
-13
-
-RS 321.0
-RS 311.0
-
-41
-
-511.22
-
-Obbligo militare
+42
 
 a.
 
@@ -2749,7 +2720,11 @@ e.
 chi effettua arbitrariamente iscrizioni nel libretto di servizio, modifica o
 rende illeggibile quelle che già vi figurano (art. 21 e appendice 6).
 
+Ordinanza sui controlli militari
+
 Art. 131
+
+511.22
 
 Trasgressioni dell’obbligo di notificazione
 
@@ -2757,9 +2732,7 @@ Trasgressioni dell’obbligo di notificazione
 recidiva può essere aumentata fino a 300 franchi o con gli arresti fino a dieci giorni,
 l’assoggettato all’obbligo di notificazione che:
 
-14
-
-42
+16
 
 a.
 
@@ -2791,15 +2764,9 @@ l’estero (art. 44 cpv. 1);
 f.
 
 sottostà all’articolo 44 capoverso 4 lettere b, c o d e non ha depositato il suo
-equipaggiamento personale secondo l’ordinanza del 25 ottobre 1995 14
+equipaggiamento personale secondo l’ordinanza del 25 ottobre 199516
 sull’equipaggiamento personale o non ha consegnato il libretto di servizio al
 tenitore del controllo di sezione (art. 54 cpv. 4);
-
-RS 514.10
-
-Ordinanza sui controlli militari
-
-511.22
 
 g.
 
@@ -2832,6 +2799,14 @@ ha ottenuto un congedo per l’estero come membro d’equipaggio delle navi
 di alto mare delle società svizzere di navigazione o delle società svizzere di
 navigazione sul Reno, ma ha omesso di annunciarsi, entro il termine prescritto, al comando di circondario di Basilea Città (art. 62 cpv. 1);
 
+RS 514.10
+
+43
+
+511.22
+
+Obbligo militare
+
 m. ha ottenuto un congedo per il Principato del Liechtenstein, ma ha omesso,
 entro il termine prescritto, di annunciarsi al tenitore del controllo di sezione
 competente di Buchs (SG), dopo la sua partenza dalla Svizzera (art. 63 cpv.
@@ -2860,12 +2835,6 @@ Chi, senza giustificazione, non dà seguito a un ordine o a una convocazione der
 proveniente da un’autorità competente e con riferimento alla pena prevista nel presente articolo, o si comporta in modo scorretto nei confronti di questa autorità, è punito con una multa da 60 a 300 franchi, che in caso di recidiva può essere aumentata
 fino a 400 franchi, o con gli arresti fino a tredici giorni.
 
-43
-
-511.22
-
-Obbligo militare
-
 Sezione 3: Competenza e procedura
 Art. 133
 
@@ -2891,7 +2860,14 @@ agli articoli 130, 131 lettere c, j e k, nonché 132.
 2 Ove sorgano controversie circa la competenza, il DDPS designa l’autorità compe-
 
 tente quando la contestazione non può essere composta da un’autorità superiore comune.
+
+44
+
+Ordinanza sui controlli militari
+
 Art. 134
+
+511.22
 
 Rapporto all’ufficio competente
 
@@ -2899,8 +2875,8 @@ Rapporto all’ufficio competente
 
 rapporto all’organo competente.
 2 Quando il colpevole è all’estero, le rappresentanze svizzere si incaricano delle
-
 azioni conformemente all’articolo 135 e inviano gli atti al Gruppo del personale.
+
 Art. 135
 
 Accertamento dei fatti, diritto di difesa dell’incolpato
@@ -2930,16 +2906,10 @@ o la commutazione di una multa in arresto.
 
 a.
 
-44
-
 contro le decisioni delle unità amministrative dell’amministrazione militare
 cantonale:
-
-Ordinanza sui controlli militari
-
-511.22
-
 all’autorità cantonale superiore;
+
 b.
 
 contro le decisioni dei gruppi e degli uffici federali del DDPS nonché delle
@@ -2957,7 +2927,13 @@ Forma e termine del reclamo; effetto sospensivo
 della decisione.
 2 Il reclamo sospende l’esecuzione della pena.
 
+45
+
+511.22
+
 Art. 139
+
+Obbligo militare
 
 Procedura di reclamo e notificazione della decisione
 
@@ -2967,8 +2943,8 @@ deve udire o far udire oralmente o per scritto chi ha pronunciato la pena nonch�
 ha presentato il reclamo, se questo non è stato motivato.
 2 La decisione del reclamo non può aggravare la pena.
 3 La decisione del reclamo è notificata per scritto agli interessati, con l’indicazione
-
 dei motivi. Devono essere indicati il termine e l’autorità di ricorso.
+
 Art. 140
 
 Ricorso al tribunale
@@ -2976,9 +2952,8 @@ Ricorso al tribunale
 1 La persona punita può ricorrere per scritto contro la decisione del reclamo che in-
 
 fligge arresti presso la sezione del tribunale militare d’appello competente in virtù
-dell’articolo 212 CPM 15.
+dell’articolo 212 CPM17.
 2 I ricorsi contro le decisioni su reclamo prese dal capo del DDPS o dal comandante
-
 in capo dell’esercito sono decisi dal tribunale militare di cassazione.
 3 Il ricorso al tribunale dev’essere presentato entro dieci giorni a contare dalla notifi-
 
@@ -2992,22 +2967,9 @@ Procedura del ricorso al tribunale
 
 1 Alla procedura dinanzi alla sezione del tribunale militare d’appello e dinanzi al
 
-tribunale militare di cassazione si applicano per analogia le disposizioni della procedura penale militare16 (PPM) sui termini (art. 46 segg. PPM), sulla pubblicità e la
+tribunale militare di cassazione si applicano per analogia le disposizioni della procedura penale militare18 (PPM) sui termini (art. 46 segg. PPM), sulla pubblicità e la
 polizia delle sedute (art. 48 segg. PPM), nonché sul dibattimento e sugli atti preparatori del medesimo (art. 124 segg. PPM). Gli articoli 127, 131, 148 capoverso 3,
-149 capoverso 1, 150 e 155 a 158 PPM non sono applic abili.
-
-15
-16
-
-RS 321.0
-RS 322.1
-
-45
-
-511.22
-
-Obbligo militare
-
+149 capoverso 1, 150 e 155 a 158 PPM non sono applicabili.
 2 La decisione disciplinare e la decisione del reclamo sostituiscono l’atto di accusa.
 3 L’uditore non partecipa alla procedura.
 4 Le conseguenze della contumacia sono rette per analogia dall’articolo 179 PPM.
@@ -3023,6 +2985,19 @@ zione della decisione penale o della decisione del reclamo.
 2 Se l’ultimo giorno del termine è un sabato, una domenica o un giorno riconosciuto
 
 come festivo, il termine scade il primo giorno feriale seguente.
+
+17
+18
+
+46
+
+RS 321.0
+RS 322.1
+
+Ordinanza sui controlli militari
+
+511.22
+
 3 Il termine è reputato osservato se il reclamo o il ricorso è stato consegnato all’au-
 
 torità di reclamo o di ricorso oppure, all’indirizzo di questa, alla Posta Svizzera al
@@ -3037,10 +3012,8 @@ Restituzione dei termini
 
 1 I termini di reclamo o di ricorso non possono essere prorogati.
 2 L’autorità di reclamo o di ricorso può restituire un termine, a domanda del punito,
-
 se egli è stato impedito, senza sua colpa, di agire entro il termine stabilito.
 3 La domanda motivata di restituzione dev’essere presentata per scritto all’autorità di
-
 reclamo o di ricorso entro cinque giorni dalla cessazione dell’impedimento. Simultaneamente dev’essere presentato il reclamo o il ricorso omesso.
 4 Sulla domanda di restituzione di un termine decide definitivamente l’autorità di
 
@@ -3050,7 +3023,7 @@ Art. 144
 Tasse e spese
 
 Le decisioni disciplinari, le decisioni che commutano una multa in arresti e le decisioni su ricorso sono esenti da tasse e da spese. Sono fatte salve le disposizioni della
-PPM 17 per i ricorsi al tribunale.
+PPM19 per i ricorsi al tribunale.
 
 Sezione 5: Esecuzione delle pene
 Art. 145
@@ -3060,31 +3033,35 @@ Arresti
 1 Gli arresti sono eseguiti:
 
 a.
-17
-
-46
 
 dal Cantone di domicilio:
-RS 322.1
 
-Ordinanza sui controlli militari
-
-511.22
-
-quando la persona punita ha un domicilio in Svizzera;
 b.
 
 dal Cantone d’origine in cui è stata acquisita la cittadinanza per ultimo dalla
 persona punita o dai suoi antenati:
-quando la persona punita non ha un domicilio in Svizzera.
 
+quando la persona punita ha un domicilio in Svizzera;
+
+quando la persona punita non ha un domicilio in Svizzera.
 2 Gli arresti sono scontati, se possibile, con segregazione.
 3 Ai detenuti può essere assegnato un lavoro. Essi sono autorizzati a procurarsi loro
+
 stessi un lavoro appropriato.
 4 Non è lecito far scontare gli arresti in un penitenziario o in uno stabilimento di de-
 
 tenzione preventiva.
 5 La spese dell’esecuzione sono addossate ai Cantoni.
+
+19
+
+RS 322.1
+
+47
+
+511.22
+
+Obbligo militare
 
 Art. 146
 
@@ -3106,7 +3083,6 @@ colpa loro, nell’impossibilità di pagarla, essa è commutata in arresto. Tren
 di multa sono equiparati a un giorno di arresto: la pena commutata non deve tuttavia
 superare i 13 giorni.
 5 Se la multa, dopo che è stata commutata, è pagata prima degli arresti, si rinuncia
-
 alla loro esecuzione.
 6 Se la multa è pagata durante gli arresti, essi sono ritenuti scontati nella misura in
 
@@ -3117,18 +3093,10 @@ arresto scontato.
 in prima istanza. Per quanto concerne il capoverso 4, i Cantoni possono prevedere
 un’altra attribuzione della competenza. È fatto salvo il reclamo o il ricorso secondo
 gli articoli 137 segg.
-8 Le multe inflitte dalle autorità militari cantonali sono riscosse dai Cantoni e spet-
-
-tano loro.
+8 Le multe inflitte dalle autorità militari cantonali sono riscosse dai Cantoni e spettano loro.
 9 Le multe inflitte dalle autorità militari federali e dalle autorità civili incaricate di
 
 compiti militari sono riscosse dalla Confederazione che ne dispone.
-
-47
-
-511.22
-
-Obbligo militare
 
 Capitolo 14: Disposizioni finali
 Sezione 1: Esecuzione
@@ -3146,6 +3114,9 @@ Autorizzazione a effettuare prove
 1 Il DDPS può, senza dover previamente adeguare la presente ordinanza, effettuare
 
 prove per una durata di al massimo 12 mesi di:
+
+48
+
 a.
 
 modifiche in occasione dell’impiego di PISA;
@@ -3153,6 +3124,10 @@ modifiche in occasione dell’impiego di PISA;
 b.
 
 modifiche sulla scorta di revisioni dell’organizzazione dell’esercito.
+
+Ordinanza sui controlli militari
+
+511.22
 
 2 Il Gruppo del personale tiene un elenco delle prove e delle nuove competenze che
 
@@ -3163,14 +3138,14 @@ Art. 149
 
 Abrogazione
 
-L’ordinanza del 29 ottobre 1986 18 sui controlli militari è abrogata.
+L’ordinanza del 29 ottobre 198620 sui controlli militari è abrogata.
 Art. 150
 
 Modifica
 
 1 L’ordinanza
 
-del 24 agosto 199419 sull’adempimento dei servizi d’istruzione
+del 24 agosto 199421 sull’adempimento dei servizi d’istruzione
 (OASI) è modificata come segue:
 Art. 27 cpv. 2 lett. d
 ...
@@ -3185,30 +3160,29 @@ Obbligo di notificazione all’estero
 1 Gli assoggettati all’obbligo di notificazione che, prima dell’entrata in vigore della
 
 presente ordinanza, ricevono un congedo per l’estero e hanno annunciato la loro
-18
-19
-
-48
-
-[RU 1986 2353, 1991 112, 1992 2394 II 2489, 1997 2779 II 30]
-RS 512.22. Le modificazioni qui appresso sono inserite nell’O menzionata.
-
-Ordinanza sui controlli militari
-
-511.22
-
 partenza al tenitore del controllo di sezione con il libretto di servizio, sono tenuti a
 presentare il libretto di servizio quando annunciano il loro arrivo e la loro partenza
 all’estero. In questi casi, la rappresentanza svizzera competente iscrive l’arrivo e la
 partenza nel libretto di servizio.
-2 Se, prima dell’entrata in vigore della presente ordinanza, gli assoggettati all’ob-
-
-bligo di notificazione hanno ricevuto un congedo per l’estero come membri degli
+2 Se, prima dell’entrata in vigore della presente ordinanza, gli assoggettati all’obbligo di notificazione hanno ricevuto un congedo per l’estero come membri degli
 equipaggi delle navi di alto mare delle società svizzere di navigazione o delle società
 svizzere di navigazione sul Reno e hanno depositato il loro libretto di servizio
 presso il comando di circondario di Basilea Città, quest’ultimo conserva il libretto di
 servizio.
+
+20
+21
+
+[RU 1986 2353, 1991 112, 1992 2394 II 2489, 1997 2779 II 30]
+[RU 1994 2951, 1995 5338, 1997 244 2826, 1999 941 art. 150 1295]
+
+49
+
+511.22
+
 Art. 152
+
+Obbligo militare
 
 Stato di servizio
 
@@ -3224,11 +3198,11 @@ Sezione 4: Entrata in vigore
 Art. 153
 La presente ordinanza entra in vigore il 1° febbraio 1999.
 
-49
+50
+
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 Appendici
 1
@@ -3238,13 +3212,10 @@ Definizioni, abbreviazioni e significato dei segni alfabetici (art. 3)
 3 Dati del controllo matricola (art. 10)
 4 Dati dell’avviso dei preposti al controllo degli abitanti concernenti gli assoggettati all’obbligo di leva (art. 11)
 5 Dati del controllo di sezione (art. 13)
-6 Dati iscritti nel libretto di servizio o inseriti mediante foglietti e avvisi,
-nonché competenza di scrivere o d’inserire e di modificare o di togliere (art.
-21)
+6 Dati iscritti nel libretto di servizio o inseriti mediante foglietti e avvisi, nonché competenza di scrivere o d’inserire e di modificare o di togliere (art. 21)
 7 Dati del foglio militare (art. 26)
 8 Dati dei controlli militari concernenti i cittadini in congedo all’estero assoggettati all’obbligo di notificazione presso la rappresentanza svizzera (art. 55)
-9 Dati dell’avviso dei preposti ai registri delle famiglie concernenti gli
-assoggettati all’obbligo di leva (art. 69)
+9 Dati dell’avviso dei preposti ai registri delle famiglie concernenti gli assoggettati all’obbligo di leva (art. 69)
 
 10 Dati del reclutamento (art. 72)
 11 Dati concernenti la recluta (art. 75)
@@ -3264,11 +3235,11 @@ militari (art. 120)
 22 Dati che sono custoditi permanentemente presso l’Archivio federale
 (art. 125)
 
-50
+51
 
 511.22
 
-Ordinanza sui controlli militari
+Obbligo militare
 
 Appendice 1
 (art. 3)
@@ -3284,6 +3255,7 @@ di notificazione
 Assoggettato all’obbligo
 di prestare servizio
 militare
+
 Autorità civili con
 compiti militari
 Autorità della tassa
@@ -3296,7 +3268,7 @@ B
 
 Cantone
 
-Caposezione
+52
 
 Fare stampare dati dal PISA o registrarli temporaneamente su sistemi al posto di lavoro nonché consultare
 dati nel PISA (soltanto per gli utenti)
@@ -3306,8 +3278,8 @@ Gli assoggettati all’obbligo militare, eccettuati gli assoggettati all’obbli
 prestare servizio militare
 I cittadini svizzeri che hanno superato il reclutamento,
 nonché le cittadine svizzere abili al servizio militare e
-disposte ad assumere la funzione prevista per loro, fino al
-proscioglimento dall’obbligo di prestare servizio militare
+disposte ad assumere la funzione prevista per loro, fino
+al proscioglimento dall’obbligo di prestare servizio militare
 Direzione della posta da campo, Servizio militare delle
 ferrovie e medico capo della Croce Rossa
 Amministrazione federale delle contribuzioni, sezione
@@ -3326,12 +3298,10 @@ del controllo di corpo»
 ausiliari, altri servizi o in stati maggiori di comando,
 come «organo incaricato dell’amministrazione»
 Amministrazione militare del Cantone competente, secondo l’organizzazione dell’esercito, per una formazione (compiti cantonali) o al quale è assegnata la recluta per la chiamata alla scuola reclute
-Persona designata da un’autorità cantonale per gli affari
-militari di una sezione (tenitore del controllo di sezione)
-51
 
-511.22
+Ordinanza sui controlli militari
 
+Caposezione
 Cdt circ
 Circondario consolare
 Comandante di scuola
@@ -3360,12 +3330,11 @@ Equipaggiamento
 Foglio militare
 
 Formazione
-Frontalieri
 
-52
+511.22
 
-Obbligo militare
-
+Persona designata da un’autorità cantonale per gli affari
+militari di una sezione (tenitore del controllo di sezione)
 Comandante di circondario
 Regione all’estero per la quale una rappresentanza
 svizzera è responsabile del servizio consolare
@@ -3383,12 +3352,11 @@ formazione
 Controllo sugli assoggettati all’obbligo di notificazione
 di una sezione militare
 Dati sui militari e sul personale del Servizio della
-Croce Rossa tenuti dall’organo incaricato dell’amministrazione, dal tenitore del controllo di corpo e dal Can tone
+Croce Rossa tenuti dall’organo incaricato dell’amministrazione, dal tenitore del controllo di corpo e dal Cantone
 Dati che occorrono al tenitore del controllo di sezione
 per compiere i suoi compiti secondo gli articoli 146148 LM e secondo l’OCM
-Dati tenuti nel PISA dal tenitore del controllo matricola
-sui cittadini del suo circondario assoggettati all’obbligo
-di notificazione
+Dati tenuti nel PISA dal tenitore del controllo matricola sui cittadini del suo circondario assoggettati
+all’obbligo di notificazione
 Dipartimento federale della difesa, della protezione
 della popolazione e dello sport
 Tutti coloro che possono, giusta l’articolo 147 LM,
@@ -3400,11 +3368,14 @@ Documento sullo statuto militare di uno Svizzero
 all’estero non tenuto all’obbligo di notificazione
 all’estero che non ha ricevuto il libretto di servizio
 Stati maggiori e unità di truppa
-Assoggettati all’obbligo di notificazione senza congedo
-per l’estero che sono domiciliati all’estero, ma il loro
-luogo di lavoro o di formazione si trova in Svizzera
 
-Ordinanza sui controlli militari
+53
+
+511.22
+
+Obbligo militare
+
+Frontalieri
 
 Grandi Unità, GU
 Gr log, DCT
@@ -3429,10 +3400,12 @@ Modulo per il congedo
 all’estero
 
 Numero AVS, N. AVS
-Numero matricola
 
-511.22
+54
 
+Assoggettati all’obbligo di notificazione senza congedo
+per l’estero che sono domiciliati all’estero, ma il loro
+luogo di lavoro o di formazione si trova in Svizzera
 Corpi d’armata, stato maggiore Forze aeree, divisioni e
 brigate
 Gruppo della logistica nello Stato maggiore generale,
@@ -3465,12 +3438,10 @@ Modulo con la decisione relativa alla concessione del
 congedo per l’estero che serve all’assoggettato all’obbligo di notificazione come certificato per il compimento dell’obbligo di notificazione
 Numero personale dell’assicurazione per la vecchiaia, i
 superstiti e l’invalidità
-Numero AVS per l’identificazione di un assoggettato
-all’obbligo militare, di un militare donna o di una appartenente al Servizio della Croce Rossa
 
-53
+Ordinanza sui controlli militari
 
-511.22
+Numero matricola
 
 Org amm/TCC
 «estraneo»
@@ -3493,29 +3464,25 @@ Svizzeri all’estero
 Tenitore del controllo
 di corpo del comando,
 TCC cdo
-Tenitore del controllo
-di corpo, TCC
 
-20
+22
 
-54
+511.22
 
-Obbligo militare
-
+Numero AVS per l’identificazione di un assoggettato
+all’obbligo militare, di un militare donna o di una appartenente al Servizio della Croce Rossa
 Organo competente in caso di prestazioni di servizio
 fuori della formazione d’incorporazione
-Legge federale sull’organizzazione militare20 (abrogata
+Legge federale sull’organizzazione militare22 (abrogata
 il 31.12.1995)
 Gr pers Es o un’autorità civile con compiti militari cui,
-giusta la LM, l’organizzazione dell’esercito e l’organizzazione dell’amministrazione, sono affidati un’Arma,
-un servizio ausiliario, lo Stato maggiore generale, il
-servizio della Croce Rossa, la riserva di personale o
-una funzione secondo l’organizzazione dei corpi di
-truppa e delle formazioni per la messa di picchetto
-delle formazioni federali.
+giusta la LM, l’organizzazione dell’esercito e
+l’organizzazione dell’amministrazione, sono affidati
+un’Arma, un servizio ausiliario, lo Stato maggiore generale, il servizio della Croce Rossa, la riserva di personale o una funzione secondo l’organizzazione dei
+corpi di truppa e delle formazioni per la messa di picchetto delle formazioni federali.
 È fatta salva la competenza delle autorità militari cantonali per le formazioni cantonali e per i militari cantonali secondo la LM e l’organizzazione dell’esercito.
 Cittadine svizzere che, sulla base delle Convenzioni di
-Ginevra del 12 agosto 1949, sono a disposizione del l’esercito per compiti sanitari
+Ginevra del 12 agosto 1949, sono a disposizione dell’esercito per compiti sanitari
 Il sistema di gestione del personale dell’esercito gestito
 dal DDPS secondo l’articolo 146 LM
 Rapporto
@@ -3529,18 +3496,19 @@ Scuola reclute
 Assoggettati all’obbligo militare domiciliati all’estero
 Comandante di truppa
 
-Unità amministrativa della Confederazione o del Cantone alla quale, secondo l’organizzazione dell’esercito,
-è assegnata una formazione, una riserva di personale o
-uno stato maggiore del Consiglio federale per la tenuta
-dei controlli
+[CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2, 1959 2125
+art. 48 cpv. 2 lett. d, 1961 241, 1968 74 n. I, III, 1970 46, 1972 1069 art. 15 n. 3, 1975
+11, 1979 114 art. 72 lett. e, 1984 1324, 1990 1882, 1991 1857 all. n. 10 1412, 1992 288
+all. n. 20 2392 n. I 2 2521 art. 55 n. 3, 1993 901 all. n. 5 3043 , all. n. 2, 1994 1622
+art. 22 cpv. 2. RU 1995 4093 appendice n. 7]. Vedi ora la L militare del 3 feb. 1995
+(RS 510.10).
 
-[CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2, 1961 241,
-1968 74 n. I, III, 1970 46, 1975 11, 1979 114 art. 72 lett. e, 1984 1324, 1990 1882, 1991
-1412, 1992 288 all. n. 20 2392 n. I 2; RS 173.51 all. n. 5, 415.0 art. 15 n. 3, 510.100 art.
-22 cpv. 2, 616.1 all. n. 10, 661 art. 48 cpv. 2 lett. d, 833.1 all. n. 2, 921.0 art. 55 n. 3. RS
-510.10 appendice n. 7]. Vedi ora la L militare del 3 feb. 1995 (RS 510.10).
+55
 
-Ordinanza sui controlli militari
+511.22
+
+Tenitore del controllo
+di corpo, TCC
 
 Tenitore del controllo
 di sezione, TC sez
@@ -3566,8 +3534,14 @@ Unità amministrativa
 Unità di truppa
 Utenti del sistema
 
-511.22
+56
 
+Obbligo militare
+
+Unità amministrativa della Confederazione o del Cantone alla quale, secondo l’organizzazione dell’esercito,
+è assegnata una formazione, una riserva di personale o
+uno stato maggiore del Consiglio federale per la tenuta
+dei controlli
 La persona designata da un’autorità militare cantonale
 (caposezione) o l’organo responsabile per il controllo
 degli assoggettati all’obbligo di notificazione di una
@@ -3581,8 +3555,8 @@ custodia, l’utilizzazione, la modifica, la comunicazione, l’archiviazione o 
 Ufficiali delle formazioni cantonali, eccettuati quelli
 che sono attribuiti dalla Confederazione giusta l’articolo 119 LM
 Ufficiali, che non sono ufficiali cantonali, nonché ufficiali assegnati secondo l’articolo 60 LM
-Soldati, appuntati e sottufficiali ai quali è assegnata una
-funzione d’ufficiale giusta l’articolo 104 LM
+Soldati, appuntati e sottufficiali ai quali è assegnata
+una funzione d’ufficiale giusta l’articolo 104 LM
 Ufficio federale dell’istruzione delle Forze aeree
 Ufficio federale delle intendenze delle Forze terrestri,
 sezione equipaggiamento personale
@@ -3597,13 +3571,11 @@ Formazioni dell’esercito, riserve di personale e stati
 maggiori del Consiglio federale
 Unità amministrative federali e cantonali nonché comandanti di scuola e di truppa allacciati a PISA mediante un terminale
 
-55
+Ordinanza sui controlli militari
 
 511.22
 
-Obbligo militare
-
-Appendice 2
+Appendice 223
 (art. 7 e 113)
 
 Dati nel PISA; utenti, autorizzazione a trattare
@@ -3643,20 +3615,13 @@ La sezione degli affari relativi agli ufficiali del Gr pers Es ha le autorizzazi
 2.2. l’accesso A per tutti gli ufficiali cantonali, sempre che sia indicato un accesso A o B nella colonna 2 della sezione 3 della presente appendice.
 3.
 
-56
+23
 
 Alla sezione delle scuole e dei corsi delle truppe da combattimento, nonché
 delle truppe della logistica del Gr pers Es è accordato l’accesso A ai dati per
-l’allestimento dell’ordine di marcia (numero 35), della proposta per l’istruzione a un grado superiore o per una nuova funzione (numero 48), nonché
-per il differimento e la dispensa di/da un servizio d’istruzione (numero 56),
 
-Ordinanza sui controlli militari
-
-511.22
-
-secondo la sezione 3 della presente appendice, degli aspiranti sottufficiali
-cantonali, dei sottufficiali cantonali e degli aspiranti ufficiali cantonali di
-tutte le truppe del Cantone, per il periodo fino alla conclusione dell’avanzamento, compreso il servizio pratico in o per un nuovo grado.
+Aggiornato giusta l’art. 121 n. 1 dell’O del 20 set. 1999 sui servizi d’istruzione, nel testo
+dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 190).
 
 57
 
@@ -3664,10 +3629,153 @@ tutte le truppe del Cantone, per il periodo fino alla conclusione dell’avanzam
 
 Obbligo militare
 
-Sezione 2
-Utente e autorizzazione a trattare i dati nell’ambito del controllo di sezione e
-del controllo matricola, della tassa d’esenzione dall’obbligo militare e in settori particolari
-Organo interessato 1 = Tenitore del controllo di sezione
+l’allestimento dell’ordine di marcia (numero 35), della proposta per l’istruzione a un grado superiore o per una nuova funzione (numero 48), nonché
+per il differimento e la dispensa di/da un servizio d’istruzione (numero 56),
+secondo la sezione 3 della presente appendice, degli aspiranti sottufficiali
+cantonali, dei sottufficiali cantonali e degli aspiranti ufficiali cantonali di
+tutte le truppe del Cantone, per il periodo fino alla conclusione dell’avanzamento, compreso il servizio pratico in o per un nuovo grado.
+
+58
+
+Cognome
+
+Nome
+
+Professione esercitata
+
+2.
+
+3.
+
+4.
+
+59
+
+N. AVS
+
+1.
+
+Dati
+
+Organo interessato
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+A
+B1
+
+1
+
+B
+
+B
+
+B
+
+B
+
+2
+
+Organo interessato
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+A
+
+4
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+11
+
+1 = Tenitore del controllo di sezione
 7=
 2 = Tenitore del controllo matricola/ Comandante di circondario
 8=
@@ -3679,250 +3787,22 @@ Sezione militare
 11 =
 6 = Gr della sanità servizio medico militare
 12 =
-Dati
+13 =
 
-Gr log, DCT
-UFIFT, DBA
-Dir. PC, servizio di rispedizione e "Ufficio svizzero"
-Gr operazioni, div mob , sic mil, SPAC, SMferr
-UFTC, UFTS, UFTL, UFIFA
-Comandi delle GU
-
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-1.
-
-N. AVS
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Se allacciato direttamente a PISA
-
-2.
-
-Cognome
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-1
-
-Se allacciato direttamente a PISA
-
-3.
-
-Nome
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-1
-
-In caso di più nomi, soltanto il nome
-usuale
-Se allacciato direttamente a PISA
-
-4.
-
-Professione esercitata
-
-A
-B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+511.22
 
 A
 B18
 
-1 Se allacciato direttamente a PISA
-18 In caso di comunicazione del cambia-
-
-mento da parte del cdt trp o cdt scuola
-5.
-
-58
-
-Indirizzo
-
-A
-B1
-
-B
-
 A
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-1
-
-Data e cambiamento d 'indirizzo
-Se allacciato direttamente a PISA
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
 
 12
 
 A
-B1
-
-B
 
 A
 
@@ -3930,342 +3810,459 @@ A
 
 A
 
-A
+13
 
-A
+Se allacciato direttamente a PISA
 
-A
+1
 
-A
+mento da parte del cdt trp o cdt scuola
 
-A
+1 Se allacciato direttamente a PISA
+18 In caso di comunicazione del cambia-
 
-A
+In caso di più nomi, soltanto il nome
+usuale
+1 Se allacciato direttamente a PISA
 
-A
+Se allacciato direttamente a PISA
 
-7.
+1
 
-Indirizzo postale per la distribuzione dei A
-comandanti, dei capitani, degli ufficiali
-superiori e degli ufficiali specialisti
+Osservazioni
 
-A
+Dir. PC, servizio di rispedizione e "Ufficio svizzero"
+Gr operazioni, div mob , sic mil, SPAC, SMferr
+UFTC, UFTS, UFTL, UFIFA
+Comandi delle GU
+Contabilità della truppa
 
-A
+Gr log, DCT
+UFIFT, DBA
 
-8.
+Sezione 2
+Utente e autorizzazione a trattare i dati nell’ambito del controllo di sezione e
+del controllo matricola, della tassa d’esenzione dall’obbligo militare e in settori particolari
 
-Comune(i) d’origine
-
-A
-B1
-
-B
-
-A
-
-9.
+Ordinanza sui controlli militari
 
 Cantone(i) d’origine
 
+9.
+
+60
+
+11. Conoscenze linguistiche
+particolari
+
+10. Lingua materna
+
+Comune(i) d’origine
+
+8.
+
 A
+B1
+
+B1
+
+A
+
+B
+
+B
 
 B
 
 A
 
-6.
+A
+Indirizzo postale per la
+distribuzione dei comandanti,
+dei capitani, degli ufficiali
+superiori e degli ufficiali
+specialisti
+
+7.
+
+A
+B1
+
+B
+
+A
+B1
 
 Comune di domicilio
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B1
-10. Lingua materna
+6.
 
 A
 B1
 
+2
+
+Indirizzo
+
+1
+
+Organo interessato
+
+5.
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+A
+
+A
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
 B
 
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-11. Conoscenze linguistiche particolari
-
-A
-
 B
 
 A
 
 A
 
-1
+12
 
-Data del cambiamento
-Se allacciato direttamente a PISA
+A
 
-1
+A
 
-Se allacciato direttamente a PISA
+A
 
-1
+A
+
+A
+
+A
+
+13
 
 Mutazione soltanto con il Comune
 d’origine
 Se allacciato direttamente a PISA
+Se allacciato direttamente a PISA
 
 1
 
 Se allacciato direttamente a PISA
 
-12. Data della notificazione dell’arrivo
-A
-presso il tenitore del controllo di sezione B1
+Data del cambiamento
+Se allacciato direttamente a PISA
 
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+Data e cambiamento d ’indirizzo
+Se allacciato direttamente a PISA
 
 1
 
-Se allacciato direttamente a PISA
-
-13. Data della notificazione della partenza
-A
-presso il tenitore del controllo di sezione B1
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+1
 
 1
 
-Se allacciato direttamente a PISA
-
-14. Ricerca del luogo di soggiorno in
-Svizzera
-
-B
-
-A
-
-A
-
-A
-
-59
-
-A
-
-A
-
-511.22
-
-Obbligo militare
-
-Dati
-
-15. Comune(i) di domicilio precedente(i)
-
-Organo interessato
+1
 
 Osservazioni
 
-1
+511.22
+
+B
+
+A
+
+A
+
+14. Ricerca del luogo di
+soggiorno in Svizzera
+
+15. Comune(i) di domicilio
+precedente(i)
+
+A
+
+17. Idoneità in occasione del
+A
+reclutamento, con data e
+indicazione sull’idoneità alla
+marcia, a portare e a sollevare
+pesi
+
+61
+
+B
+
+16. Dati per la compilazione
+dell’ordine di marcia per il
+reclutamento
+
+B
+A2
+
+B
+
+13. Data della notificazione della A
+partenza presso il tenitore del B1
+controllo di sezione
 
 2
 
+B
+
+1
+
+Organo interessato
+
+12. Data della notificazione
+A
+dell’arrivo
+B1
+presso il tenitore del controllo
+di sezione
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+A
+
+A
+
+A
+
 3
 
+A
+
+A
+
+A
+
+A
+
 4
+
+A
+
+A
+
+A
+
+A
+
+A
 
 5
 
 A
 
-B
-A2
-
 A
 
 A
 
 A
 
+6
+
 A
 
-16. Dati per la compilazione dell’ordine
-di marcia per il reclutamento
+A
 
 7
 
+A
+
+A
+
 8
+
+A
+
+A
 
 9
 
+A
+
+A
+
 10
 
+A
+
+A
+
+A
+
+A
+
 11
+
+A
+
+A
+
+A
 
 12
 
 A
 
-2
+A
+
+13
 
 Per tutti gli assoggettati all’obbligo
 militare in vista dell’allestimento di un
 duplicato del libretto di servizio
 
-B
+Se allacciato direttamente a PISA
 
-17. Idoneità in occasione del reclutamento,
-con data e indicazione sull'idoneità alla
-marcia, a portare e a sollevare pesi
+1
 
-A
+2
 
-A
+Se allacciato direttamente a PISA
 
-A
+1
 
-A
+Osservazioni
 
-18. Esame della vista superato
-in occasione del reclutamento
+511.22
 
 A
-
-A
-
-A
-
-A
-
-19. Convocazione davanti a una
-commissione per la visita sanitaria
-
-A
-
-A
-
-A
-B33
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
 
 A
 B3
@@ -4274,206 +4271,13 @@ A
 
 A
 
-B
-
-20. Decisione della Commissione per la
-visita sanitaria in merito all'idoneità
-al servizio dopo il reclutamento
-
-A
-
-21. Data del reclutamento
-
-A
-
-A
-
-A
-
-A
-
-22. Zona di reclutamento
-
-A
-
-A
-
-A
-
-23. Circondario di reclutamento
-
-A
-
-A
-
-24. Arma, servizio ausiliario o servizio
-in occasione del reclutamento
-
-A
-
-A
-
-60
-
-6
-
-33 In caso di decisione del medico specia-
-
-lista
-
-A4
-
-A
-
-3
-4
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Per permettere l'incorporazione, se
-prima non idoneo al servizio
-Soltanto in caso di inidoneità di ufficiali
-e ufficiali specialisti
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-25. Cambiamento dell’Arma/del servizio,
-dell’assegnazione o cambiamento del
-servizio ausiliario dopo il reclutamento
-
-A
-
-A
-
-A
-
-A
-
-A
-
-26. Funzione in occasione del reclutamento
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-27. Cambiamento della funzione
-dopo il reclutamento
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-28. Organo incaricato dell’amministrazione A
-(immesso da PISA)
-
-A
-
-A
-
-A
-
-A
-
-A
-
-29. Cantone al quale è stato assegnato
-il reclutato per la chiamata alla SR,
-in occasione del reclutamento
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
-30. Cambiamento del Cantone al quale è
-stato assegnato il reclutato per la
-chiamata alla SR, in occasione del
+20. Decisione della Commissione A
+per la
+visita sanitaria in merito
+all’idoneità
+al servizio dopo il
 reclutamento
 
 A
@@ -4482,6 +4286,41 @@ A
 
 A
 
+19. Convocazione davanti a una
+commissione per la visita
+sanitaria
+
+21. Data del reclutamento
+
+22. Zona di reclutamento
+
+23. Circondario di reclutamento
+
+24. Arma, servizio ausiliario o
+A
+servizio
+in occasione del reclutamento
+
+62
+
+A
+
+18. Esame della vista superato
+A
+in occasione del reclutamento
+
+A
+
+2
+
+Organo interessato
+
+1
+
+Dati
+
+Obbligo militare
+
 A
 
 A
@@ -4490,12 +4329,9 @@ A
 
 A
 
-31. Esonero dal reclutamento secondo
-l'articolo 8 LM
-
 A
 
-B
+3
 
 A
 
@@ -4511,12 +4347,11 @@ A
 
 A
 
-A
+4
 
 A
 
-32. Data della scuola reclute
-33. Attribuzione a una scuola reclute
+A
 
 A
 
@@ -4524,15 +4359,36 @@ A
 
 A
 
-61
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+B33
+
+6
+
+A
+
+A
+
+A
+
+A
 
 7
+
+A4
 
 8
 
 9
-
-A5
 
 A
 
@@ -4540,73 +4396,234 @@ A
 
 10
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+13
+
+Per permettere l’incorporazione, se
+prima non idoneo al servizio
+4 Soltanto in caso di inidoneità di
+ufficiali e ufficiali specialisti
+
+3
+
+lista
+
+33 In caso di decisione del medico specia-
+
+Osservazioni
+
+511.22
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+25. Cambiamento dell’Arma/del A
+servizio, dell’assegnazione o
+cambiamento del servizio
+ausiliario dopo il
+reclutamento
+
+A
+
+27. Cambiamento della funzione A
+dopo il reclutamento
+
+A
+
+A
+
+26. Funzione in occasione del
+reclutamento
+
+28. Organo incaricato
+dell’amministrazione
+(immesso da PISA)
+
+29. Cantone al quale è stato
+assegnato
+il reclutato per la chiamata
+alla SR, in occasione del
+reclutamento
+
+30. Cambiamento del Cantone al A
+quale è stato assegnato il
+reclutato per la chiamata
+alla SR, in occasione del
+reclutamento
+
+63
+
+2
+
+Organo interessato
+
+1
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+4
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+7
+
+A
+
+A5
+
+8
+
+A
+
+9
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
 
 12
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-34. Cambiamento dell'attribuzione
-dopo l'inizio della scuola reclute
-35. Dati per la stesura dell'ordine di marcia
-per la scuola reclute
-
-6
-
-A
-
-A
-
+13
 5
+
+Con data del cambiamento
 
 Soltanto per ufficiali e ufficiali
 specialisti
 
-Con data del cambiamento
+Osservazioni
 
 511.22
 
-Obbligo militare
-
-Dati
-
-Organo interessato
-1
-
-2
-
-3
-
-Osservazioni
-4
-
-5
-
-6
-
-36. Differimento della scuola reclute
+64
 
 A
 
 A
+
+A
+
+A
+
+38. Motivo del licenziamento il
+giorno dell’entrata alla scuola
+reclute
 
 A
 
@@ -4621,31 +4638,73 @@ A
 
 A
 
-A
-
-38. Motivo del licenziamento il giorno dell’entrata alla scuola reclute
+5
 
 A
 
 A
 
-A
-
-A
-
-39. Esonero dall’obbligo di prestare servizio A
-militare secondo l’articolo 49 LM
-
-A
-
-40. Cantone
-(immesso da PISA)
+4
 
 A
 
 A
 
-62
+3
+
+36. Differimento della scuola
+reclute
+
+A
+
+B
+
+2
+
+A
+
+A
+
+1
+
+Organo interessato
+
+35. Dati per la stesura dell’ordine
+di marcia per la scuola reclute
+
+34. Cambiamento
+dell’attribuzione
+dopo l’inizio della scuola
+reclute
+
+33. Attribuzione a una scuola
+reclute
+
+32. Data della scuola reclute
+
+31. Esonero dal reclutamento
+secondo
+l’articolo 8 LM
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+7
 
 8
 
@@ -4653,115 +4712,143 @@ A
 
 10
 
+A
+
+A
+
+A
+
+A
+
+A
+
 11
 
 12
 
-A
+13
 
-Con l’indicazione del motivo e dell’anno
-del differimento
+Con l’indicazione del motivo e
+dell’anno del differimento
 
-A
-A
-
-A
-29 Per i partecipanti, senza il personale di
-
-41. Dati per la stesura
-dell’ordine di marcia
-– secondo O DDPS "Tabella delle
-scuole" (senza SR come recluta)
-– secondo O DDPS "Tabella dei corsi"
-
-42. Istruzione militare speciale
-
-7
-
-A
-
-A
-B36
-A
-B36
-
-A
-
-A
-B29
-A
-B29
-
-A
-B36
-
-A
-
-A
-B29
-
-servizio, di scuole e corsi per i quali le
-GU sono competenti per la chiamata e
-l’esecuzione: per l’immissione diretta
-delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
-36 Per i partecipanti, senza il personale di
-servizio, di scuole e corsi del loro servizio ausiliario, per i quali l'unità amministrativa è competente per la chiamata e
-l'esecuzione: per l'immissione diretta
-delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
+Osservazioni
 
 511.22
 
-Ordinanza sui controlli militari
+A
 
-Dati
+40. Cantone
+(immesso da PISA)
 
-Organo interessato
-1
+65
+
+41. Dati per la stesura
+dell’ordine di marcia
+– secondo O DDPS "Tabella
+delle
+scuole" (senza SR come
+recluta)
+– secondo O DDPS "Tabella
+dei corsi"
+42. Istruzione militare speciale
+
+A
+
+39. Esonero dall’obbligo di
+A
+prestare servizio
+militare secondo l’articolo 49
+LM
+
+A
 
 2
 
+Organo interessato
+
+1
+
+Dati
+
+Ordinanza sui controlli militari
+
 3
 
-Osservazioni
+A
+
 4
+
+A
 
 5
 
-43. Dati destinati all’allestimento della
-licenza di condurre militare, nonché
-all'esclusione dall'acquisizione o dal
-possesso di una licenza di condurre
-militare
+A
 
 6
 
 7
 
-A
-
-B
-
 8
 
 9
 
-44. Certificato militare d'idoneità
-o di capacità
-45. Formazione d'incorporazione
-con la data dell'incorporazione
-– attuale
-– antecedente
+A
+B36
+
+A
+B36
+A
+B36
+
+10
 
 A
 
 A
+
 A
+
+11
+
+A
+B29
+
+A
+B29
+A
+B29
+
+12
 
 A
 
 A
+
+13
+
+servizio, di scuole e corsi del loro servizio ausiliario, per i quali l’unità amministrativa è competente per la chiamata e
+l’esecuzione: per l’immissione diretta
+delle notificazioni di servizio nonché
+dell’istruzione speciale e delle distinzioni
+acquisite in questi servizi
+
+36 Per i partecipanti, senza il personale di
+
+servizio, di scuole e corsi per i quali le
+GU sono competenti per la chiamata e
+l’esecuzione: per l’immissione diretta
+delle notificazioni di servizio nonché
+dell’istruzione speciale e delle distinzioni acquisite in questi servizi
+
+29 Per i partecipanti, senza il personale di
+
+Osservazioni
+
+511.22
+
+1
+
+66
 
 47. Assegnazione alla riserva
 di personale
@@ -4770,16 +4857,129 @@ di personale
 
 A
 
+46. Appartenenza allo Stato
+A
+maggiore generale con la data
+dell’ammissione
+
 A
 A
 
-49. Esame dell'attitudine e del controllo
-di sicurezza delle persone con la
-data dell'esame
+A
 
-63
+A
+A
+
+2
+
+Organo interessato
+
+45. Formazione d’incorporazione
+con la data
+dell’incorporazione
+– attuale
+A
+– antecedente
+
+44. Certificato militare d’idoneità
+o di capacità
+
+43. Dati destinati all’allestimento
+della licenza di condurre
+militare, nonché
+all’esclusione
+dall’acquisizione o dal
+possesso di una licenza di
+condurre militare
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+
+4
+
+A
+A
+
+A
+A
+
+5
+
+A
+
+A
+
+A
+
+6
+
+A
+A
+
+B
+
+7
+
+A
+
+A5
+A
+
+8
+
+A
+
+9
+
+A
+
+A
+A
+
+A
+
+A
+
+10
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 11
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 12
 
@@ -4789,21 +4989,98 @@ A
 
 A
 
-A
+13
 
-A
-
-A
-
-Con l'anno dell'ottenimento o del
-rinnovo
 5
 
-46. Appartenenza allo Stato maggiore
-generale con la data dell'ammissione
+Soltanto per ufficiali e ufficiali
+specialisti
 
-48. Proposta per l'istruzione a un grado
-superiore o per una nuova funzione
+Con l’anno dell’ottenimento o del
+rinnovo
+
+Osservazioni
+
+511.22
+
+67
+
+51. Primo conferimento
+di una distinzione
+
+50. Grado o funzione
+dell’ufficiale
+– attuale
+– antecedente
+
+49. Esame dell’attitudine e del
+controllo
+di sicurezza delle persone con
+la
+data dell’esame
+
+48. Proposta per l’istruzione a un
+grado superiore o per una
+nuova funzione
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+1
+
+B6
+
+A
+A
+
+2
+
+Organo interessato
+
+A
+
+3
+
+A
+A
+
+4
+
+A
+A
+
+5
+
+A
+
+A
+
+6
+
+A
+
+7
+
+A
+
+A5
+
+8
+
+A
+
+9
+
+A
+B36
+
+A
+A
+
+A
 
 10
 
@@ -4812,264 +5089,231 @@ A
 A
 
 A
-A
 
 A
 
-A
+11
 
 A
+B29
 
 A
-A
-
-A
-A
-
-A5
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
 A
 
 A
 B37
 
-A
-A
-A
-
-A
-
-A
-
-Soltanto per ufficiali e ufficiali
-specialisti
-
-Con l'indicazione del genere, della provenienza e della proposta; data dell'avanzamento; scuola/corso; funzione e
-incorporazione nel grado superiore
-37 Per ufficiali della loro GU
-
-511.22
-
-Obbligo militare
-
-Dati
-
-50. Grado o funzione dell’ufficiale
-– attuale
-– antecedente
-51. Primo conferimento
-di una distinzione
-
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
 12
 
 A
 
-A
-A
+13
 
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A5
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-B36
-
-A
-
-B6
-
-A
-B29
-
-5
-
-6
-
-Con la data della promozione o della
 nomina
 Soltanto per ufficiali e ufficiali
 specialisti
 Immissione in occasione del reclutamento
-
 29 Per i partecipanti, senza il personale di
-
 servizio, di scuole e corsi per i quali le
 GU sono competenti per la chiamata e
-l'esecuzione: per l'immissione diretta
+l’esecuzione: per l’immissione diretta
 delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
-36 Per i partecipanti, senza il personale di
-servizio, di scuole e corsi del loro servizio ausiliario, per i quali l'unità amministrativa è competente per la chiamata e
-l'esecuzione: per l'immissione diretta
-delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
+dell’istruzione speciale e delle distinzioni acquisite in questi servizi
+
+6
+
+5
+
+Con la data della promozione o della
+
+Con l’indicazione del genere, della
+provenienza e della proposta; data dell’avanzamento; scuola/corso; funzione
+e incorporazione nel grado superiore
+37 Per ufficiali della loro GU
+
+Osservazioni
+
+511.22
+
+68
+
+A
+
+53. Prestazioni di servizio in
+dettaglio
+
+2
+
+A
+
+1
+
+Organo interessato
+
 52. Equipaggiamento particolare
+
+Dati
+
+Obbligo militare
+
+3
+
+A
+
+4
+
+A
+
+5
+
+A
+
+6
+
+A
+
+7
 
 A7
 
-A
-
-A
-
-A
-
-A
-7
-
-53. Prestazioni di servizio in dettaglio
-
-64
-
-A
-
-A
-
-A
-
-A
-
-A
+8
 
 A8
+
+9
 
 A
 B36
 
 A
 
+10
+
+A
+
+A
+
+11
+
 A
 B29
 
-Con l'indicazione dell'eventuale numero
-dell'oggetto
+A
+
+12
+
+A
+
+13
+
+Con l’indicazione dell’eventuale
+numero dell’oggetto
 Soltanto per equipaggiati con bicicletta
-Con l 'indicazione di: anno, scuola/corso, corso, esercitazione, genere del servizio, numero di giorni, giorni computabili e motivo per i giorni mancati,
-ricupero, servizio anticipato, servizio
-volontario
+Con l ’indicazione di: anno,
+scuola/corso, corso, esercitazione,
+genere del servizio, numero di giorni,
+giorni computabili e motivo per i
+giorni mancati, ricupero, servizio
+anticipato, servizio volontario
+8 Soltanto servizi dell’anno in corso
+29 Per i partecipanti, senza il personale di
+servizio, di scuole e corsi per i quali le
+GU sono competenti per la chiamata e
+l’esecuzione: per l’immissione diretta
+delle notificazioni di servizio nonché
+dell’istruzione speciale e delle distinzioni acquisite in questi servizi
+36 Per i partecipanti, senza il personale di
+servizio, di scuole e corsi del loro
+
+7
+
+servizio, di scuole e corsi del loro
+servizio ausiliario, per i quali l’unità
+amministrativa è competente per la
+chiamata e l’esecuzione: per
+l’immissione diretta delle notificazioni
+di servizio nonché dell’istruzione
+speciale e delle distinzioni acquisite in
+questi servizi
+
+36 Per i partecipanti, senza il personale di
+
+Osservazioni
 
 511.22
 
-Ordinanza sui controlli militari
+69
 
-Dati
+A
 
-Organo interessato
-1
+A
 
-2
-
-3
-
-Osservazioni
 4
+
+A
+
+A
 
 5
 
+A
+
+A
+
 6
+
+A
 
 7
 
 8
 
+A
+
 9
+
+A
 
 10
 
-11
+A
 
-12
-8 Soltanto servizi dell’anno in corso
-29 Per i partecipanti, senza il personale di
+A
 
-servizio, di scuole e corsi per i quali le
-GU sono competenti per la chiamata e
-l’esecuzione: per l’immissione diretta
-delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
-36 Per i partecipanti, senza il personale di
-servizio, di scuole e corsi del loro servizio ausiliario, per i quali l'unità amministrativa è competente per la chiamata e
-l'esecuzione: per l'immissione diretta
-delle notificazioni di servizio nonché
-dell'istruzione speciale e delle distinzioni acquisite in questi servizi
-54. Numero dei giorni di servizio che
-il militare ha già prestato (giorni
-computabili) e che deve ancora
+3
+
+56. Differimento o dispensa
+del/dal
+servizio d’istruzione, senza
+SR come
+recluta (incl. Preavviso del
+servizio)
+
+A
+
+2
+
+A
+
+1
+
+Organo interessato
+
+55. Qualificazione sotto forma di
+nota per soldati, appuntati e
+sottufficiali
+
+54. Numero dei giorni di servizio
+che
+il militare ha già prestato
+(giorni
+computabili) e che deve
+ancora
 prestare
 
-A
+Dati
+
+Ordinanza sui controlli militari
 
 A
 
@@ -5077,112 +5321,60 @@ A
 
 A
 
-55. Qualificazione sotto forma di nota per
-soldati, appuntati e sottufficiali
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+11
 
 A
 
 A32
 
-Soltanto totale
+A
 
-32 Soltanto per sottufficiali superiori della
+12
+
+A
+
+A
+
+13
+
+Con l’indicazione di: motivo e anno
+del differimento o della dispensa,
+scuola, corso, servizio presso un’altra
+formazione
 
 loro GU
 
-56. Differimento o dispensa del/dal
-servizio d'istruzione, senza SR come
-recluta (incl. Preavviso del servizio)
+32 Soltanto per sottufficiali superiori della
 
-A
+Soltanto totale
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l'indicazione di: motivo e anno del
-differimento o della dispensa, scuola,
-corso, servizio presso un'altra formazione
-
-57. Servizio d'istruzione non compiuto
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l'indicazione del genere del servizio
-e del motivo del mancato compimento
-
-65
-
-511.22
-
-Obbligo militare
-
-Dati
-
-Organo interessato
+servizio ausiliario, per i quali l’unità
+amministrativa è competente per la
+chiamata e l’esecuzione: per
+l’immissione diretta delle notificazioni
+di servizio nonché dell’istruzione
+speciale e delle distinzioni acquisite in
+questi servizi
 
 Osservazioni
 
-1
+511.22
 
-2
+A
 
-3
+A
 
-4
-
-5
+A
 
 6
 
-A
+7
 
-B
+A5
 
-A
+8
 
-A
-
-A
-
-A
-
-59. Circondario consolare
-
-A
-B9
+9
 
 A
 
@@ -5190,12 +5382,37 @@ A
 
 A
 
-A
-
-60. Ricerca del luogo di soggiorno
-all’estero
+10
 
 A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+70
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+63. Designazione del
+distaccamento
+di mobilitazione
 
 A
 
@@ -5204,156 +5421,172 @@ l’avviso di mobilitazione
 
 A
 
-58. Congedo per l’estero ad assoggettati all’obbligo di notificazione
-
-7
-
-8
-
-A5
-
-A
-
-9
-
-10
-
-11
-
-12
-
 A
 
 A
 
 A
 
-5
-
-Soltanto per ufficiali e ufficiali
-specialisti
-
-A
-
-A
-
-A
-
-9
-
-In caso di concessione del congedo per
-l’estero
-
-A
-A
-
-Con l’indicazione di: modello, data dell'ordine, attività da esercitare e organo
-responsabile
-
-62. Incorporazione nella sezione
-della formazione d'incorporazione
-
-A
-
-Numero opera
-
-63. Designazione del distaccamento
-di mobilitazione
-
-A
-B10
-
-64. Ispezione fuori del servizio
-
-A
-10 Immettere soltanto "ispezione compiu-
-
-A
-
-ta"
-65. Tiro obbligatorio fuori del servizio
-66. Dispensa dal servizio d'appoggio e dal
-servizio attivo, nonché assegnazione
-dei dispensati alla riserva di personale
-67. Esenzione dall'obbligo di prestare
-servizio militare secondo gli articoli
-4, 18 e 19 LM
-– attuale
-– antecedente
-
-66
+4
 
 A
 
 B
 
-A
+60. Ricerca del luogo del
+soggiorno
+all’estero
 
 A
 
-A
-
-A
-
-Con l'indicazione della data dell'ordine,
-del numero del proponente e dell'attività
-indispensabile
-Con l'indicazione della data della decisione, della disposizione della LM applicata e del numero del richiedente
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-1
-
-68. Esclusione dal servizio militare
-secondo gli articoli 21 - 24 LM
-– attuale
-– antecedente
-69. Rimozione dal comando o dalla
-funzione secondo l'articolo 24 LM
-– attuale
-– antecedente
-70. Degradazione secondo
-il Codice penale militare
-– attuale
-– antecedente
-71. Esclusione dall'esercito
-secondo il Codice penale militare
-– attuale
-– antecedente
-
-A
-
-67
-
-A
 A
 
 3
 
+62. Incorporazione nella sezione
+della formazione
+d’incorporazione
+
+A
+B9
+
+59. Circondario consolare
+
+B
+
 A
 
+58. Congedo per l’estero ad
+assoggettati all’obbligo di
+notificazione
+
+2
+
+A
+
+1
+
+Organo interessato
+
+57. Servizio d’istruzione non
+compiuto
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+13
+
+In caso di concessione del congedo per
+l’estero
+
+9
+
+Numero opera
+
+Con l’indicazione di: modello, data
+dell’ordine, attività da esercitare e
+organo responsabile
+
+Soltanto per ufficiali e ufficiali
+specialisti
+
+5
+
+Con l’indicazione del genere del
+servizio e del motivo del mancato
+compimento
+
 Osservazioni
+
+511.22
+
+71
+
+68. Esclusione dal servizio
+militare
+secondo gli articoli 21 - 24
+LM
+– attuale
+– antecedente
+
+67. Esenzione dall’obbligo di
+prestare
+servizio militare secondo gli
+articoli
+4, 18 e 19 LM
+– attuale
+– antecedente
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+66. Dispensa dal servizio
+d’appoggio e dal
+servizio attivo, nonché
+assegnazione
+dei dispensati alla riserva di
+personale
+
+A
+
+B
+
+65. Tiro obbligatorio fuori del
+servizio
+
+2
+
+B10
+
+1
+
+Organo interessato
+
+64. Ispezione fuori del servizio
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+3
+
 4
+
+A
+A
+
+A
+A
 
 5
 
@@ -5361,144 +5594,133 @@ Osservazioni
 
 7
 
+A5
+
+A
+
 8
-
-A
-A
-
-A5
-
-A
-A
-
-A5
 
 9
 
 10
 
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
 11
+
+A
 
 12
 
-Esclusione in sospeso
-Soltanto per ufficiali e ufficiali
-specialisti
-
-A
-A
+13
 
 5
 
-A
-A
-
-5
-
-Soltanto per ufficiali e ufficiali
-specialisti
-
-5
-
-Soltanto per ufficiali e ufficiali
-specialisti
-
-5
-
-Soltanto per ufficiali e ufficiali
 specialisti
 
 Esclusione in sospeso
-A
-
-A
-
-A
-
-72. Assegnazione alla categoria dei cittadini
-con doppia cittadinanza non incorporati
-– attuale
-A
-– antecedente
-73. Revoca di un'esenzione dal servizio
-secondo l'articolo 18 LM, di un'assegnazione alla categoria dei cittadini con
-doppia cittadinanza non incorporati o
-riammissione a prestare servizio
-
-2
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A5
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A5
-
-A
-A
-
-A5
-
-A
-A
-
-5
-
-A
-
-A5
-
-A
-
-5
-
-A
-A
-Assegnazione in sospeso
 Soltanto per ufficiali e ufficiali
-specialisti
-Soltanto per ufficiali e ufficiali
-specialisti
+
+Con l’indicazione della data della decisione, della disposizione della LM applicata e del numero del richiedente
+
+Con l’indicazione della data
+dell’ordine, del numero del proponente
+e dell’attività indispensabile
+
+ta"
+
+10 Immettere soltanto "ispezione compiu-
+
+Osservazioni
 
 511.22
 
-Obbligo militare
+72
 
-Dati
+72. Assegnazione alla categoria
+dei cittadini
+con doppia cittadinanza non
+incorporati
+– attuale
+– antecedente
 
-Organo interessato
-1
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+70. Degradazione secondo
+il Codice penale militare
+– attuale
+– antecedente
+
+71. Esclusione dall’esercito
+secondo il Codice penale
+militare
+– attuale
+– antecedente
+
+A
+A
+
+69. Rimozione dal comando o
+dalla
+funzione secondo l’articolo 24
+LM
+– attuale
+A
+– antecedente
+
+A
 
 2
 
+Organo interessato
+
+1
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+A
+
+A
+
 3
 
-Osservazioni
 4
+
+A
+A
+
+A
+A
+
+A
+A
 
 5
 
@@ -5506,73 +5728,177 @@ Osservazioni
 
 7
 
+A5
+
+A5
+
+A5
+
+A5
+
 8
 
-74. Azioni della giustizia militare e pene di
-detenzione e di reclusione pronunciate
-dalla giustizia militare e cresciute in
-giudicato
-75. Esonero dal servizio militare
+9
+
+10
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+11
+
+12
+
+13
+
+5
+
+specialisti
+
+Assegnazione in sospeso
+Soltanto per ufficiali e ufficiali
+
+Soltanto per ufficiali e ufficiali
+specialisti
+
+Soltanto per ufficiali e ufficiali
+specialisti
+
+5
+
+5
+
+Soltanto per ufficiali e ufficiali
+specialisti
+
+5
+
+Esclusione in sospeso
+
+Osservazioni
+
+511.22
+
+9
+
+10
+
+A
+
+11
+
+73
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A5
+
+8
+
+77. Assegnazione al servizio
+militare non armato
+
+7
+
+A
+
+A
+
+6
+
+76. Presentazione di una domanda
+per
+l’ammissione al servizio
+militare non
+armato
+
+A
+
+A
+
+5
+
+A
+
+4
+
+A
+
+A
+
+3
+
+75. Esonero dal servizio militare A
 secondo l’articolo 61 LM
 
 A
 
-A
-
-76. Presentazione di una domanda per
-l’ammissione al servizio militare non
-armato
+2
 
 A
 
-77. Assegnazione al servizio militare non
-armato
+1
 
-A
+Organo interessato
 
-78. Presentazione di una domanda per
-l’ammissione al servizio civile
+74. Azioni della giustizia militare
+e pene di
+detenzione e di reclusione
+pronunciate
+dalla giustizia militare e
+cresciute in
+giudicato
 
-A
+73. Revoca di un’esenzione dal
+servizio secondo l’articolo 18
+LM, di un’assegnazione alla
+categoria dei cittadini con
+doppia cittadinanza non
+incorporati o riammissione a
+prestare servizio
 
-79. Ammissione al servizio civile
-secondo l’articolo 10 LSC
+Dati
 
-A
+Ordinanza sui controlli militari
 
-A
+12
 
-80. Preparazione del proscioglimento
-A
-dall’obbligo di prestare servizio militare,
-incluso l’ulteriore mantenimento
-nell’esercito dopo l’adempimento
-dell’obbligo di prestare servizio militare
-81. Proscioglimento dall’obbligo di
-prestare servizio militare
-82. Condanne civili a pene detentive e di
-reclusione, nonché a misure privative
-della libertà
+13
+5
 
-68
+Con la data della decisione
 
-A
+Con la data del ricevimento da parte
+dell’organo di decisione
 
-A
+Con l’indicazione della data della decisione e il numero del richiedente
 
-A
+Assunzione delle prove, istruzione preparatoria; data della sentenza; legge
+violata; misura della pena; Cantone incaricato dell’esecuzione della pena
 
-A
+Soltanto per ufficiali e ufficiali
+specialisti
 
-A
+Osservazioni
 
-A
-
-A
-
-A
-
-A
+511.22
 
 A
 
@@ -5582,75 +5908,75 @@ A
 
 B11
 
-A
+74
+
+82. Condanne civili a pene
+detentive e di
+reclusione, nonché a misure
+privative
+della libertà
+
+81. Proscioglimento dall’obbligo A
+di
+prestare servizio militare
 
 A
 
 A
 
-9
+5
 
-10
-
-11
-
-12
-
-A
-
-Assunzione delle prove, istruzione preparatoria; data della sentenza; legge
-violata; misura della pena; Cantone incaricato dell’esecuzione della pena
-
-A
-
-Con l’indicazione della data della decisione e il numero del richiedente
+80. Preparazione del
+proscioglimento
+dall’obbligo di prestare
+servizio militare,
+incluso l’ulteriore
+mantenimento
+nell’esercito dopo
+l’adempimento
+dell’obbligo di prestare
+servizio militare
 
 A
 
-Con la data del ricevimento da parte
-dell’organo di decisione
+4
 
 A
 
-Con la data della decisione
+3
+
+79. Ammissione al servizio civile A
+secondo l’articolo 10 LSC
+
+2
 
 A
 
-Con la data del ricevimento da parte
-dell’UFSEL
+1
 
-A
+Organo interessato
 
-Con la data della decisione dell’UFSEL
-
-A
-
-A
-
-A
-
-11 Per i lavori di preparazione del proscio-
-
-glimento
-Data della sentenza; legge violata; misura della pena; Cantone incaricato dell'esecuzione della pena
-
-511.22
-
-Ordinanza sui controlli militari
+78. Presentazione di una domanda
+per
+l’ammissione al servizio civile
 
 Dati
 
-Organo interessato
-1
+Obbligo militare
 
-Osservazioni
-4
+A
 
-5
+A
+
+A
 
 6
 
 7
+
+A
+
+A
 
 8
 
@@ -5658,143 +5984,108 @@ Osservazioni
 
 10
 
+A
+
+A
+
+A
+
+A
+
 11
 
 12
-12 Decisioni penali del tenitore del con-
 
-trollo di sezione: del TC matricola
-13 Il cdt circ dell'ultimo domicilio in Sviz-
+13
 
-zera
-A
+Data della sentenza; legge violata; misura della pena; Cantone incaricato
+dell’esecuzione della pena
 
-85. Inizio e fine dell'esecuzione
-di una pena
-86. Modificazione di dati personali
-civili
+proscioglimento
 
-3
+11 Per i lavori di preparazione del
 
-B12
+Con la data della decisione
+dell’UFSEL
 
-83. Sanzioni disciplinari pronunciate dalle
-autorità militari o dalle autorità civili
-incaricate di compiti militari
-84. Segnalazione a RIPOL in caso di
-luogo di soggiorno sconosciuto
-– senza congedo per l'estero
-– con congedo per l'estero
+Con la data del ricevimento da parte
+dell’UFSEL
 
-2
+Osservazioni
 
-B
-B13
-
-B14
-A
-
-A
-A
-
-B
-
-B15
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14 Per gli assoggettati all'obbligo di leva
+511.22
 
 1
 
 A
 
-B1
+88. Morte
+
+75
+
+A
+
 87. Svincolo dalla cittadinanza
 svizzera
 
-A
-
-A
+B1
 
 B
 
 A
 
-A
+B
+
+86. Modificazione di dati
+personali
+civili
 
 A
 
 A
 
-88. Morte
-
-A
+85. Inizio e fine dell’esecuzione
+di una pena
 
 B
+B13
+
+B12
+
+2
+
+Organo interessato
+
+84. Segnalazione a RIPOL in caso
+di
+luogo di soggiorno
+sconosciuto
+– senza congedo per l’estero A
+– con congedo per l’estero
+
+83. Sanzioni disciplinari
+pronunciate dalle
+autorità militari o dalle
+autorità civili
+incaricate di compiti militari
+
+Dati
+
+Ordinanza sui controlli militari
 
 A
 B15
 
-A
-
-A
-
-A
-
-A
-
-89. Istruzione civile speciale
-
-A
-
-15 Per gli Svizzeri all'estero
-
-A
-
-90. Numero del telefono e
-numero del telefax
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
-91. Indirizzo della raggiungibilità
-mediante la posta elettronica
+B15
+
+B14
+A
+
+3
+
+4
 
 A
 
@@ -5805,6 +6096,31 @@ A
 A
 
 A
+A
+
+5
+
+A
+
+A
+
+A
+
+6
+
+A
+
+7
+
+A
+
+A
+
+8
+
+9
+
+10
 
 A
 
@@ -5815,10 +6131,37 @@ A
 A
 
 A
-
 A
 
-B
+11
+
+12
+
+13
+
+Se allacciato direttamente a PISA
+
+15 Per gli Svizzeri all’estero
+
+15 Per gli Svizzeri all’estero
+
+1
+
+14 Per gli assoggettati all’obbligo di leva
+
+Svizzera
+
+13 Il cdt circ dell’ultimo domicilio in
+
+trollo di sezione: del TC matricola
+
+12 Decisioni penali del tenitore del con-
+
+Osservazioni
+
+511.22
+
+76
 
 92. Controllo degli affari
 (con data)
@@ -5828,34 +6171,327 @@ B16
 
 B16
 
+A
+
+91. Indirizzo della raggiungibilità A
+mediante la posta elettronica
 B16
 
-69
-
-Se allacciato direttamente a PISA
-
-15 Per gli Svizzeri all'estero
+A
 
 A
+
+A
+
+4
+
+A
+
+A
+
+5
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+90. Numero del telefono e
+numero del telefax
+
+2
+
+A
+
+1
+
+Organo interessato
+
+89. Istruzione civile speciale
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+7
+
+A
+
+A
+
+8
+
+A
+
+A
+
+9
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+11
+
+B
+
+B
+
+12
+
+A
+
+A
+
+13
 
 1 Se allacciato direttamente a PISA
 16 Per il loro ambito di competenza
 
+Osservazioni
+
 511.22
 
-Obbligo militare
+Cognome
 
-Sezione 3
-Utente e autorizzazione a trattare i dati nell’ambito del reclutamento, della tenuta dei
-controlli, delle prestazioni di servizio, nonché in ambiti particolari dell'obbligo militare
-Organo interessato 1 =
-2=
-3=
-4=
-5=
-6=
-7=
+Nome
+
+Professione esercitata
+
+Indirizzo
+
+Comune di domicilio
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+77
+
+N. AVS
+
+1.
+
 Dati
+
+Organo interessato
+
+A
+
+A
+
+A
+B18
+
+A
+
+A
+
+A
+
+1
+
+A
+
+A
+
+A
+B18
+
+A
+
+A
+
+A
+
+2
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+3
+
+A
+
+A
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
 
 Organo incaricato dell’amministrazione
 Tenitore del controllo di corpo
@@ -5867,6 +6503,41 @@ Gr pers Es, Capo recl
 
 Organo interessato
 
+1=
+2=
+3=
+4=
+5=
+6=
+7=
+
+Sezione 3
+Utente e autorizzazione a trattare i dati nell’ambito del reclutamento, della tenuta dei
+controlli, delle prestazioni di servizio, nonché in ambiti particolari dell’obbligo militare
+
+Ordinanza sui controlli militari
+
+Data del cambiamento
+
+Data e cambiamento d ’indirizzo
+
+mento da parte del cdt trp e del cdt
+scuola
+
+17 Per gli Svizzeri all’estero reclute
+18 In caso di comunicazione del cambia-
+
+17 Per gli Svizzeri all’estero reclute
+
+In caso di più nomi, soltanto il nome
+usuale
+
+17 Per gli Svizzeri all’estero reclute
+
+17 Per gli Svizzeri all’estero reclute
+
+Osservazioni
+
 8 = Gr pers Es , DF
 9 = Gr pers Es, sezione R
 10 = Gr pers Es, sezione BA
@@ -5874,437 +6545,21 @@ Organo interessato
 12 = Gr pers Es, sezione PW
 13 = Gr pers Es, sezione TB
 
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-1.
-
-N. AVS
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all’estero reclute
-
-2.
-
-Cognome
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all’estero reclute
-
-3.
-
-Nome
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-In caso di più nomi, soltanto il nome
-usuale
-17 Per gli Svizzeri all'estero reclute
-
-4.
-
-Professione esercitata
-
-A
-B18
-
-A
-B18
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all'estero reclute
-18 In caso di comunicazione del cambia-
-
-mento da parte del cdt trp e del cdt
-scuola
-5.
-
-Indirizzo
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Data e cambiamento d 'indirizzo
-
-6.
-
-Comune di domicilio
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Data del cambiamento
-
-70
-
 511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-7.
-
-Indirizzo postale per la distribuB
-zione dei comandanti, dei capitani,
-degli ufficiali superiori e degli ufficiali specialisti
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8.
-
-Comune(i) d’origine
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9.
 
 Cantone(i) d’origine
 
-A
+9.
 
 A
 
-A
+14. Ricerca del luogo di soggiorno in
+Svizzera
 
-A
+78
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B17
-10. Lingua materna
-
-A
-
-A
-B18
-
-A
-
-A
-B17
-
-17 Per gli Svizzeri all’estero reclute
-
-Mutazione soltanto con il Comune
-d’origine
-17 Per gli Svizzeri all’estero reclute
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all’estero reclute
-18 In caso di comunicazione del cambia-
-
-mento da parte del cdt trp e del cdt
-scuola
-11. Conoscenze linguistiche particolari B
-
-B
-
-12. Data della notificazione dell’arrivo A
-presso il tenitore del controllo di
-sezione
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+15. Comune(i) di domicilio
+precedente(i)
 
 A
 
@@ -6316,28 +6571,16 @@ A
 
 A
 
+12. Data della notificazione dell’arrivo A
+presso il tenitore del controllo di
+sezione
+
 A
+B18
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14. Ricerca del luogo di soggiorno in
-Svizzera
+B
 
 A
 
@@ -6345,92 +6588,51 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-15. Comune(i) di domicilio precedente(i)
-
-71
-
-A
-
-A
-
-A
-
-A
-
-511.22
-
-Obbligo militare
-
-Dati
-
-Organo interessato
-1
+B
 
 2
 
+11. Conoscenze linguistiche particolari B
+
+10. Lingua materna
+
+Comune(i) d’origine
+
+8.
+
+A
+
+Indirizzo postale per la distribuB
+zione dei comandanti, dei capitani,
+degli ufficiali superiori e degli ufficiali specialisti
+
+1
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 3
 
-Osservazioni
-4
+Organo interessato
 
-5
+7.
 
-6
+Dati
 
-7
-
-8
-
-9
-
-16. Dati per la compilazione dell’ordine
-di marcia per il reclutamento
-
-10
-
-11
-
-12
-
-13
+Obbligo militare
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17. Idoneità in occasione del recluta- A
-mento, con data e indicazione sull'idoneità alla marcia, a portare e a
-sollevare pesi
 
 A
 
@@ -6439,33 +6641,250 @@ A
 A
 B17
 
-A19
+B17
 
-A19
+A
+
+A
+B17
+
+A
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+5
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+6
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+mento da parte del cdt trp e del cdt
+scuola
+
+17 Per gli Svizzeri all’estero reclute
+18 In caso di comunicazione del cambia-
+
+17 Per gli Svizzeri all’estero reclute
+
+Mutazione soltanto con il Comune
+d’origine
+
+17 Per gli Svizzeri all’estero reclute
+
+Osservazioni
+
+511.22
+
+A
+
+A
+
+23. Circondario di reclutamento
+
+24. Arma, servizio ausiliario o servizio A
+in occasione del reclutamento
+
+79
+
+A
+
+A
+
+22. Zona di reclutamento
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+A
+B17
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
 
 B
 
 A
 
-18. Esame della vista superato in occa- A
-sione del reclutamento
-
 A
 
 A
 
 A
-
-A
-
-A
-
-B
-
-A
-
-19. Convocazione davanti a una com- A
-missione per la visita sanitaria
 
 A
 
@@ -6485,9 +6904,7 @@ A
 
 A
 
-20. Decisione della Commissione per laA
-visita sanitaria in merito all'idoneità
-al servizio dopo il reclutamento
+A
 
 A
 
@@ -6513,41 +6930,11 @@ A
 
 A
 
-A
-
-A
-B17
-
-A
-
 B
 
 A
 
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all'estero reclute
-
-22. Zona di reclutamento
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-B
+11
 
 A
 
@@ -6557,190 +6944,168 @@ A
 
 A
 
-A
+10
 
-17 Per gli Svizzeri all'estero reclute
-
-23. Circondario di reclutamento
-
-A
-
-A
-
-A
-
-A
-B17
-
-A
-
-B
+20. Decisione della Commissione per
+la visita sanitaria in merito
+all’idoneità al servizio dopo il
+reclutamento
 
 A
 
 A
 
 A
-
-A
-
-A
-
-17 Per gli Svizzeri all'estero reclute
-
-24. Arma, servizio ausiliario o servizio A
-in occasione del reclutamento
-
-A
-
-A
-
-A
-B17
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all'estero reclute
-
-72
-
-A
-
-A
-
-17 Per gli Svizzeri all'estero reclute
-19 Se abile con restrizioni
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-1
-
-Osservazioni
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
 
 9
 
-25. Cambiamento dell’Arma/del servi- B
-zio, dell’assegnazione o cambiamento del servizio ausiliario dopo il
-reclutamento
-
-A20
-
 A
-
-B21
-
-A
-
-A
-
-A
-
-A
-
-26. Funzione in occasione del recluta- A
-mento
-
-A
-
-A
-
-A
-B17
 
 A
 
 B
+
+8
+
+19. Convocazione davanti a una com- A
+missione per la visita sanitaria
+
+A
+
+A19
+
+7
+
+A
+
+A19
+
+6
+
+18. Esame della vista superato in occa- A
+sione del reclutamento
+
+A
+B17
+
+5
+
+A
+
+A
+
+4
+
+A
+
+3
+
+17. Idoneità in occasione del recluta- A
+mento, con data e indicazione sull’idoneità alla marcia, a portare e a
+sollevare pesi
+
+2
+
+A
+
+1
+
+Organo interessato
+
+16. Dati per la compilazione
+dell’ordine di marcia per il
+reclutamento
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+17 Per gli Svizzeri all’estero reclute
+
+17 Per gli Svizzeri all’estero reclute
+
+17 Per gli Svizzeri all’estero reclute
+
+17 Per gli Svizzeri all’estero reclute
+
+17 Per gli Svizzeri all’estero reclute
+19 Se abile con restrizioni
+
+Osservazioni
+
+511.22
+
+A
+B
+A
+A
+
+A
+
+A
+
+26. Funzione in occasione del
+reclutamento
 
 27. Cambiamento della funzione dopo B
 il reclutamento
 
-B
-
-A
-
-A
-
-A
-
-A
-
 28. Organo incaricato dell’amministra- A
 zione (immesso da PISA)
-
-A
-
-A
-
-A
-
-A
 
 29. Cantone al quale è stato assegnato A
 il reclutato per la chiamata alla SR,
 in occasione del reclutamento
-
-A
-
-A
-B17
 
 30. Cambiamento del Cantone al quale B
 è stato assegnato il reclutato per la
 chiamata alla SR, in occasione del
 reclutamento
 
+80
+
 A
 
 B21
 
-11
-
-12
-
-13
-
-A
-
-A
-
-A
-
-A
-
-20 Per esonero in caso di trasferimento = B
-21 Per le reclute cantonali
-
 A
 
 A
@@ -6751,7 +7116,12 @@ A
 
 A
 
-17 Per gli Svizzeri all’estero reclute
+B22
+
+B
+
+34. Cambiamento dell’attribuzione
+dopo l’inizio della scuola reclute
 
 A
 
@@ -6759,27 +7129,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-Con la data del cambiamento
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+33. Attribuzione a una scuola reclute
 
 A
 
@@ -6789,29 +7139,25 @@ B
 
 A
 
-A
+B
 
 A
 
 A
 
-17 Per gli Svizzeri all'estero reclute
+B
+
+A
+
+7
 
 A
 
 A
 
-A
+B21
 
 A
-
-A
-
-A
-
-A
-
-21 Per le reclute cantonali
 
 A
 
@@ -6819,10 +7165,7 @@ A
 
 A
 
-31. Esonero dal reclutamento secondo
-l'articolo 8 LM
-
-A
+6
 
 32. Data della scuola reclute
 
@@ -6832,9 +7175,8 @@ A
 
 A
 
-B
-
-33. Attribuzione a una scuola reclute
+A
+B17
 
 A
 
@@ -6842,20 +7184,87 @@ A
 
 A
 
-B
+A
 
-34. Cambiamento dell'attribuzione
-dopo l'inizio della scuola reclute
+5
 
-B22
+A
+A
+
+A
 
 A
 
 A
+B17
 
 B21
 
-73
+4
+
+31. Esonero dal reclutamento secondo
+l’articolo 8 LM
+A
+
+A
+
+A20
+
+25. Cambiamento dell’Arma/del
+B
+servizio, dell’assegnazione o
+cambiamento del servizio ausiliario
+dopo il reclutamento
+A
+
+3
+
+1
+
+Organo interessato
+2
+
+Dati
+
+Obbligo militare
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+9
 
 10
 
@@ -6879,192 +7288,98 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-21 Per le reclute cantonali
-22 Per le reclute federali
-
-511.22
-
-Obbligo militare
-
-Dati
-
-Organo interessato
-1
-
-2
-
-35. Dati per la stesura dell’ordine di
-marcia per la scuola reclute
-
-B
-
-A
-
-36. Differimento della scuola reclute
-
-A
-
-A
-
-37. Motivo della mancata entrata alla
-scuola reclute
-
-Osservazioni
 11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 12
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B21
-
-A
-
-A
-
-A
-
-A
-
-A
 
 21 Per le reclute cantonali
 22 Per le reclute federali
+
+21 Per le reclute cantonali
+
+17 Per gli Svizzeri all’estero reclute
+
+Con la data del cambiamento
+
+17 Per gli Svizzeri all’estero reclute
+
+20 Per esonero in caso di trasferimento = B
+21 Per le reclute cantonali
+
+Osservazioni
+
+511.22
+
+B21
+B21
+
+A
 
 38. Motivo del licenziamento il giorno B22
 dell’entrata alla scuola reclute
-
-B21
-
-A
-
-A
-
-A
-
-A
-
-A
-
-21 Per le reclute cantonali
-22 Per le reclute federali
 
 39. Esonero dall’obbligo di prestare
 B22
 servizio militare secondo l’articolo
 49 LM
 
-B21
-
-A
-
-A
-
-A
-
-A
-
-A
-
-21 Per le reclute cantonali
-22 Per le reclute federali
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 40. Cantone
 (immesso da PISA)
 
-6
+81
 
-7
+B
+A23
+B
+A23
 
-8
-
-A
+B
 
 A
 
 B
 
-B22
+42. Istruzione militare speciale
 
 A
 
@@ -7076,23 +7391,70 @@ marcia
 scuole" (senza SR come recluta)
 – secondo O DDPS "Tabella dei A
 corsi"
+B
 
 A
 
-42. Istruzione militare speciale
+A
 
-74
+A
+
+A
+
+B21
 
 B
-A23
+
+B22
+
+A
+
+37. Motivo della mancata entrata alla
+scuola reclute
+
+A
+
+A
+
+4
+
+A
 
 3
 
-4
+36. Differimento della scuola reclute
+
+A
+
+2
+
+B
+
+1
+
+Organo interessato
+
+35. Dati per la stesura dell’ordine di
+marcia per la scuola reclute
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+A
 
 5
 
 A
+
+A
+
+6
+
 A
 
 A
@@ -7103,18 +7465,37 @@ A
 
 A
 
-B
+A
 
-B
+A
 
 A
 
 A
 
-B
-A23
+7
 
-B
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
+
+A
 
 A
 
@@ -7125,298 +7506,219 @@ A
 9
 
 10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+di trasferimento
+
+23 In caso di nuova incorporazione e
+
+21 Per le reclute cantonali
+22 Per le reclute federali
+
+21 Per le reclute cantonali
+22 Per le reclute federali
+
+21 Per le reclute cantonali
+22 Per le reclute federali
 
 Con l’indicazione del motivo e
 dell’anno del differimento
 
-23 In caso di nuova incorporazione e
-
-di trasferimento
+Osservazioni
 
 511.22
 
-Ordinanza sui controlli militari
+B
+A23
 
-Dati
+B
+B
 
-Organo interessato
-
-Osservazioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-43. Dati destinati all’allestimento della A
-licenza di condurre militare, nonché
-all'esclusione dall'acquisizione o
-dal possesso di una licenza di condurre militare
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-44. Certificato militare d'idoneità o di B
+44. Certificato militare d’idoneità o di B
 capacità
 A23
 
-B
-A23
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10
-
-11
-
-12
-
-13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l'anno dell'ottenimento o del rinnovamento
-23 In caso di nuova incorporazione e
-
-di trasferimento
-45. Formazione d'incorporazione con la
-data dell'incorporazione
+45. Formazione d’incorporazione con
+la data dell’incorporazione
 – attuale
 B
 – antecedente
 B
-46. Appartenenza allo Stato maggiore B
-generale con la data dell'ammissione
+
+82
+
+48. Proposta per l’istruzione a un grado B
+superiore o per una nuova funzione
+
 47. Assegnazione alla riserva di personale
 – attuale
 B
 – antecedente
 B
-48. Proposta per l'istruzione a un grado B
-superiore o per una nuova funzione
-
-75
-
 B
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-20 Per esonero in caso di trasferimento = B
 
 A20
 A
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
 
 A
 
 A
 
-A
+43. Dati destinati all’allestimento della A
+licenza di condurre militare,
+nonché all’esclusione
+dall’acquisizione o dal possesso di
+una licenza di condurre militare
 
-A
-
-A
-
-A
-
-Con l'indicazione del genere, della provenienza e della data della proposta;
-data dell'avanzamento; scuola/corso;
-funzione e incorporazione nel grado
-superiore
-
-511.22
-
-Obbligo militare
-
-Dati
-
-Organo interessato
-1
+46. Appartenenza allo Stato maggiore B
+generale con la data dell’ammissione
 
 2
 
-49. Esame dell’attitudine e del controlloA
-di sicurezza delle persone con la
-data dell’esame
+A
+
+A
+
+B
 
 A
 
 3
 
-Osservazioni
+Organo interessato
+
+1
+
+Dati
+
+Obbligo militare
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
 4
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 5
 
+A
+
+A
+
+A
+
 6
+
+A
+
+A
+
+A
 
 7
 
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
 8
 
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
 9
-
-A
-
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-B34
-
-A
-
-A
-
-50. Grado o funzione dell’ufficiale
-– attuale
-– antecedente
-
-B
-B
-
-B
-B
-
-B
-
-A
-A
-
-A
-A
-
-51. Primo conferimento
-di una distinzione
-
-B
-A23
-
-B
-A23
-
-B
-
-A
-
-A
 
 A
 
@@ -7424,51 +7726,182 @@ A
 
 A
 
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
 11
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 12
 
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
 13
 
-A
+Con l’indicazione del genere, della provenienza e della data della proposta;
+data dell’avanzamento; scuola/corso;
+funzione e incorporazione nel grado
+superiore
 
-A
+20 Per esonero in caso di trasferimento = B
 
-A
+di trasferimento
 
-A
-A
+23 In caso di nuova incorporazione e
 
-A
-A
+Con l’anno dell’ottenimento o del
+rinnovamento
 
-A
-A
+Osservazioni
 
-A
+511.22
 
-A
+B
+A23
 
-A
+B
+A23
 
-Con la data della promozione o della
-nomina
-23 In caso di nuova incorporazione e tra-
-
-sferimento
-34 In occasione del reclutamento
+51. Primo conferimento
+di una distinzione
 
 52. Equipaggiamento particolare
 
+A
+
 B
-A23
+
+A
+
+54. Numero dei giorni di servizio che
+il militare ha già prestato (giorni
+computabili) e che deve ancora
+prestare
+
+55. Qualificazione sotto forma di nota B
+per soldati, appuntati e sottufficiali
+
+83
+
+B
+
+53. Prestazioni di servizio in dettaglio B
 
 B
 A23
 
 B
+A23
 
 B
+B
+
+B
+B
+
+50. Grado o funzione dell’ufficiale
+– attuale
+– antecedente
+
+2
+
+A
+B39
+
+1
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+3
+
+Organo interessato
+
+49. Controllo di sicurezza relativo alle A
+persone con la data del controllo
+
+Dati
+
+Ordinanza sui controlli militari
+
+5
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+B40 A
+
+4
+
+A
+
+6
+
+A
 
 A
 
@@ -7476,6 +7909,11 @@ A
 B35
 
 A
+B34
+
+A
+
+7
 
 A
 
@@ -7483,54 +7921,57 @@ A
 
 A
 
-Con l'indicazione dell'eventuale
-numero dell'oggetto
-23 In caso di nuova incorporazione e
+A
 
-trasferimento
-35 In caso d'ammissione al servizio
+A
 
-militare non armato
-53. Prestazioni di servizio in dettaglio B
+A
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+9
+
+A
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+11
+
+A
+A
 
 B
 
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-54. Numero dei giorni di servizio che A
-il militare ha già prestato (giorni
-computabili) e che deve ancora
-prestare
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+13
 
 A
 
@@ -7539,382 +7980,314 @@ B24
 
 A
 
-55. Qualificazione sotto forma di nota B
-per soldati, appuntati e sottufficiali
+A
 
-B
+A
 
-76
+A
 
-Con l'indicazione di: anno, scuola/corso, esercitazione, genere del servizio
-numero di giorni, giorni computabili e
-motivo dei giorni mancati, ricupero,
-servizio anticipato, servizio volontario
+A
+
+A
+
+B38 A
+
+A
+A
+
+A
+
+12
+
 Soltanto il totale
 È immesso da PISA
 24 Per prestazioni di servizio straordinarie
 
-B
+Con l’indicazione di: anno, scuola/corso, esercitazione, genere del servizio
+numero di giorni, giorni computabili e
+motivo dei giorni mancati, ricupero,
+servizio anticipato, servizio volontario
 
-A
+Con l’indicazione dell’eventuale
+numero dell’oggetto
+23 In caso di nuova incorporazione e
+trasferimento
+35 In caso d’ammissione al servizio
+militare non armato
 
-A
+impieghi effettuati all’estero
 
-A
+38 Consegna di distintivi d’impiego per
 
-A
+34 In occasione del reclutamento
 
-A
+sferimento
 
-A
+23 In caso di nuova incorporazione e tra-
 
-511.22
+Con la data della promozione o della
+nomina
 
-Ordinanza sui controlli militari
+Per le reclute
 
-Dati
-
-Organo interessato
+39 Per i militari cantonali
+40
 
 Osservazioni
 
-1
-
-2
-
-3
-
-4
-
-5
-
-7
-
-8
-
-9
-
-11
-
-12
-
-13
+511.22
 
 B
 
 B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l’indicazione di: motivo e anno del
-differimento o della dispensa, scuola,
-corso, servizio presso un’altra formazione
-
-57. Servizio d’istruzione non compiuto B
-
 B
+A
+A
+
+A
+
+A
 
 B
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l’indicazione del genere del servizio
-e del motivo del mancato compimento
-
-58. Congedo per l’estero ad assoggettatiA
-all’obbligo di notificazione
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all’estero reclute
-
-59. Circondario consolare
-
-A
-
-A
-
-A
-B17
-
-A
-
-A
-
-A
-
-A
-
-A
-
-17 Per gli Svizzeri all’estero reclute
 
 60. Ricerca del luogo di soggiorno
 all’estero
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
 61. Ordine speciale che completa
 l’avviso di mobilitazione
 
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con l’indicazione di: modello, data
-dell'ordine, attività da esercitare e
-organo responsabile
-
 62. Incorporazione nella sezione
 A
-della formazione d'incorporazione
-
-B
+della formazione d’incorporazione
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-Numero opera
+59. Circondario consolare
 
 63. Designazione del distaccamento
 di mobilitazione
 
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 64. Ispezione fuori del servizio
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
 
 65. Tiro obbligatorio fuori del servizio A
 
+84
+
 A
+
+A
+
+58. Congedo per l’estero ad
+assoggettati all’obbligo di
+notificazione
+
+A
+
+A
+
+B
+
+57. Servizio d’istruzione non compiuto B
+
+2
+
+B
+
+1
 
 B
 
 A
 
-A
+3
 
-A
+Organo interessato
 
-A
+B
 
 56. Differimento o dispensa del/dal
 servizio d’istruzione, senza SR
 come recluta (incl. preavviso del
 servizio)
 
-77
-
-6
-
-A
-
-10
-
-511.22
+Dati
 
 Obbligo militare
 
-Dati
+B
 
-Organo interessato
-1
-
-2
-
-66. Dispensa dal servizio d’appoggio e A
-dal servizio attivo, nonché assegnazione dei dispensati alla riserva di
-personale
+B
 
 A
 
-67. Esenzione dall'obbligo di prestare
-servizio militare secondo gli articoli
-4, 18 e 19 LM und 19 MG
-– attuale
 A
-– antecedente
+
 A
-68. Esclusione dal servizio militare
-secondo gli articoli 21 - 24 LM
-– attuale
-– antecedente
 
-3
+A
+B17
+A
 
-Osservazioni
+A
+B17
+
+A
+
+A
+
 4
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 5
 
-A
-
-A
-
 6
+
+A
+
+A
+
+A
+
+A
 
 7
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 8
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 9
 
-A
-
-A
-
 10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 11
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 13
 
-A
+Numero opera
 
-B
+Con l’indicazione di: modello, data
+dell’ordine, attività da esercitare e
+organo responsabile
 
-A
+17 Per gli Svizzeri all’estero reclute
 
-Con l'indicazione della data della decisione, della disposizione della LM applicata e del numero del richiedente
-A
-A
+17 Per gli Svizzeri all’estero reclute
 
-A
-A
+Con l’indicazione del genere del
+servizio e del motivo del mancato
+compimento
 
-A
-A
+Con l’indicazione di: motivo e anno del
+differimento o della dispensa, scuola,
+corso, servizio presso un’altra formazione
 
-A
-A
+Osservazioni
 
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-30 Immissione della notificazione di servi-
-
-zio "Esclusione in sospeso"
-A
-A
+511.22
 
 A
 A
@@ -7924,52 +8297,12 @@ A
 
 A
 A
-
-A
-A
-
-B30
-B
-
-A
-A
-
-A
-A
-
-A
-A
-30 Immissione della notificazione di servi-
 
 69. Rimozione dal comando o dalla
-funzione secondo l'articolo 24 LM
+funzione secondo l’articolo 24 LM
 – attuale
 A
 – antecedente
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B30
-B
-
-A
-A
-
-A
-A
-
-A
 A
 
 70. Degradazione giusta il Codice penale militare
@@ -7978,32 +8311,21 @@ A
 – antecedente
 A
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-71. Esclusione dall'esercito giusta il
+71. Esclusione dall’esercito giusta il
 Codice penale militare
+– attuale
+– antecedente
+
+85
+
+A
+A
+
+A
+A
+
+68. Esclusione dal servizio militare
+secondo gli articoli 21 - 24 LM
 – attuale
 – antecedente
 
@@ -8014,84 +8336,221 @@ A
 A
 
 A
-A
 
-A
-A
+66. Dispensa dal servizio d’appoggio e A
+dal servizio attivo, nonché assegnazione dei dispensati alla riserva di
+personale
 
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-78
-
-Con l'indicazione della data dell'ordine,
-del numero del proponente e dell'attività
-indispensabile
-
-A
-A
-
-zio "Esclusione in sospeso"
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-1
-
-72. Esclusione dall’esercito giusta il
-Codice penale militare
+67. Esenzione dall’obbligo di prestare
+servizio militare secondo gli
+articoli
+4, 18 e 19 LM und 19 MG
 – attuale
+A
 – antecedente
+A
 
 2
 
 3
 
-Osservazioni
+Organo interessato
+
+1
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
 4
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
 
 5
 
+6
+
 7
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
 8
+
+B
+B
+
+B
+B
+
+B30
+B
+
+B30
+B
+
+A
+A
+
+A
 
 9
 
 10
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
 11
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
 
 12
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
 13
-31 Immissione della notificazione di servi-
 
-zio "Assegnazione in sospeso"
+zio "Esclusione in sospeso"
+
+30 Immissione della notificazione di servi-
+
+zio "Esclusione in sospeso"
+
+30 Immissione della notificazione di servi-
+
+Con l’indicazione della data della decisione, della disposizione della LM applicata e del numero del richiedente
+
+Con l’indicazione della data
+dell’ordine, del numero del proponente
+e dell’attività indispensabile
+
+Osservazioni
+
+511.22
+
+A
+
 A
 A
-
-A
 A
 
-73. Revoca di un'esenzione dal servizio B25
-secondo l'articolo 18 LM, di un'assegnazione alla categoria dei cittadini con doppia cittadinanza non
-incorporati o riammissione a prestare servizio
+76. Presentazione di una domanda per A
+l’ammissione al servizio militare
+non armato
 
-B25
+A
+
+77. Assegnazione al servizio militare
+non armato
+
+78. Presentazione di una domanda per A
+l’ammissione al servizio civile
+
+79. Ammissione al servizio civile
+secondo l’articolo 10 LSC
+
+86
+
+A
+
+A
+
+75. Esonero dal servizio militare secondo l’articolo 61 LM
+
+A
+
+A
 
 74. Azioni della giustizia militare e
 A
@@ -8100,10 +8559,54 @@ pronunciate dalla giustizia militare
 e passate in giudicato
 
 A
+A
+
+2
+
+B25
+
+A
+A
+
+1
+
+3
+
+Organo interessato
+
+73. Revoca di un’esenzione dal
+B25
+servizio secondo l’articolo 18 LM,
+di un’assegnazione alla categoria
+dei cittadini con doppia
+cittadinanza non incorporati o
+riammissione a prestare servizio
+
+72. Esclusione dall’esercito giusta il
+Codice penale militare
+– attuale
+– antecedente
+
+Dati
+
+Obbligo militare
 
 A
 
-75. Esonero dal servizio militare secondo l'articolo 61 LM
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+4
 
 A
 
@@ -8113,314 +8616,158 @@ A
 
 A
 
-76. Presentazione di una domanda per A
-l'ammissione al servizio militare
-non armato
-
 A
 
 A
-
 A
 
-77. Assegnazione al servizio militare
-non armato
-
-A
-
-A
-
-A
-
-78. Presentazione di una domanda per A
-l'ammissione al servizio civile
-
-A
-
-79. Ammissione al servizio civile
-secondo l'articolo 10 LSC
-
-A
-
-79
+5
 
 6
 
 A
 
 A
+
+B
+
+B
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
 A
 
+8
+
 A
+
+A
+
+A
+
+A
+
+A
+
+B
+
 A
 
 A
 A
 
+9
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 A
+
+11
+
+B
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
 
 B31
 B
 
-A
-A
-
-A
-
-A
-
-B
-
-A
-
-25 Competente per l'immissione secondo i
-
-numeri 45 e 50 della presente appendice
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-Assunzione delle prove, istruzione preparatoria; data della sentenza; legge
-violata; misura della pena; Cantone incaricato dell'esecuzione della pena
-
-A
-
-A
-
-A
-
-B
-
-A
-
-Con l'indicazione della data della decisione e il numero del richiedente
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con la data del ricevimento da parte
-dell'organo di decisione
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Con la data della decisione
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-Con la data della decisione dell'UFSEL
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-Con la data della decisione dell'UFSEL
-
-511.22
-
-Obbligo militare
-
-Dati
-
-Organo interessato
-1
-
-2
-
-80. Preparazione del proscioglimento B26
-dall’obbligo di prestare servizio
-militare, incluso l’ulteriore mantenimento nell’esercito dopo l’adempimento dell’obbligo di prestare
-servizio militare
-
-B26
-
-B27
-
-B27
-
-81. Proscioglimento dall’obbligo di
-prestare servizio militare
-
-Osservazioni
-4
-
-5
-
-A
-
-A
-
-6
-
-7
-
-8
-
-9
-
-A
-
-10
-
-11
-
 12
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
 
 13
 
-A
+Con la data della decisione dell’UFSEL
 
-A
+Con la data della decisione dell’UFSEL
 
-A
+Con la data della decisione
 
-A
+Con la data del ricevimento da parte
+dell’organo di decisione
 
-A
+Con l’indicazione della data della decisione e il numero del richiedente
 
-A
+Assunzione delle prove, istruzione preparatoria; data della sentenza; legge
+violata; misura della pena; Cantone incaricato dell’esecuzione della pena
 
-A
+numeri 45 e 50 della presente
+appendice
 
-A
+25 Competente per l’immissione secondo i
 
-A
+zio "Assegnazione in sospeso"
 
-Il proscioglimento è immesso da PISA
-27 Per cambiamenti
+31 Immissione della notificazione di servi-
 
-A
+Osservazioni
+
+511.22
+
+B27
+
+B28
 
 83. Sanzioni disciplinari pronunciate B28
 dalle autorità militari o dalle autorità civili incaricate di compiti militari
 
-B28
-
-A
-
-B28
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B28
-
-A
-
-A
-
-A
-
 A
 A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-85. Inizio e fine dell'esecuzione di una A
-pena
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
 A
 
 A
@@ -8428,133 +8775,239 @@ A
 86. Modificazione di dati personali
 civili
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 87. Svincolo dalla cittadinanza svizzera A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 88. Morte
 
-A
+87
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Data della sentenza; legge violata; misura della pena; Cantone incaricato dell'esecuzione della pena
-28 Unità amministrativa che ha inflitto la
-
+85. Inizio e fine dell’esecuzione di una A
 pena
 
 A
+
+A
 A
 
-80
+A
+A
 
-26 Militare mantenuto nell’esercito dopo
+84. Segnalazione a RIPOL in caso di
+luogo di soggiorno sconosciuto
+– senza congedo per l’estero
+– con congedo per l’estero
 
-l’adempimento dell’obbligo di prestare
-servizio militare
+A
 
 82. Condanne civili a pene detentive e A
 di reclusione, nonché a misure privative della libertà
 
-84. Segnalazione a RIPOL in caso di
-luogo di soggiorno sconosciuto
-– senza congedo per l'estero
-– con congedo per l'estero
+81. Proscioglimento dall’obbligo di
+prestare servizio militare
 
-3
-
-511.22
-
-Ordinanza sui controlli militari
-
-Dati
-
-Organo interessato
-
-Osservazioni
-
-1
+B27
 
 2
 
+B26
+
+1
+
 3
 
-89. Istruzione civile speciale
+Organo interessato
+
+80. Preparazione del proscioglimento B26
+dall’obbligo di prestare servizio
+militare, incluso l’ulteriore mantenimento nell’esercito dopo l’adempimento dell’obbligo di prestare
+servizio militare
+
+Dati
+
+Ordinanza sui controlli militari
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+B28
+
+A
+
+A
+
+4
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+5
+
+6
+
+A
+
+A
+
+A
+A
+
+A
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+8
+
+A
+
+A
+
+A
+
+B
+
+A
+A
+
+B28
+
+B
+
+A
+
+9
+
+10
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+11
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+12
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+13
+
+pena
+
+28 Unità amministrativa che ha inflitto la
+
+Data della sentenza; legge violata; misura della pena; Cantone incaricato dell’esecuzione della pena
+
+27 Per cambiamenti
+
+Il proscioglimento è immesso da PISA
+
+l’adempimento dell’obbligo di prestare
+servizio militare
+
+26 Militare mantenuto nell’esercito dopo
+
+Osservazioni
+
+511.22
+
+B16
+
+B16
+
+92. Controllo degli affari (con data)
+
+88
 
 B
 
 B
-
-A
-
-90. Numero di telefono e numero del
-telefax
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 91. Indirizzo della raggiungibilità
 mediante la posta elettronica
@@ -8563,7 +9016,16 @@ B
 
 B
 
-A
+90. Numero di telefono e numero del
+telefax
+
+B
+
+2
+
+B
+
+1
 
 A
 
@@ -8571,83 +9033,107 @@ A
 
 A
 
-A
+3
 
-A
+Organo interessato
 
-A
+89. Istruzione civile speciale
 
-92. Controllo degli affari (con data)
+Dati
+
+Obbligo militare
 
 B16
 
-B16
-
 A
 
-B16
-
-81
+A
 
 4
 
+A
+
+A
+
+A
+
 5
 
+A
+
+A
+
 6
+
+A
+
+A
 
 7
 
 A
 
-B16
+A
+
+A
+
+A
 
 8
 
+B16
+
+A
+
+A
+
 9
+
+A
+
+A
 
 10
 
+B16
+
+A
+
+A
+
+A
+
 11
+
+B16
+
+A
+
+A
+
+A
 
 12
 
+A
+
+A
+
+A
+
+A
+
 13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B16
-
-B16
-
-A
-
-A
 
 16 Per il loro ambito di competenza
 
+Osservazioni
+
 511.22
 
-Obbligo militare
+Ordinanza sui controlli militari
+
+511.22
 
 Appendice 3
 (art. 10)
@@ -8660,32 +9146,32 @@ Dati del controllo matricola
 5. Indirizzo di residenza
 6. Comune di domicilio
 7. Comune(i) di domicilio precedente(i)
-8. Comune(i) d’origine; per i nuovi cittadini indicare inoltre la data della
-naturalizzazione
+8. Comune(i) d’origine; per i nuovi cittadini indicare inoltre la data della naturalizzazione
 9. Cantone(i) d’origine
 10. Lingua materna
 11. Data della notificazione dell’arrivo presso il tenitore del controllo di sezione
-12. Data della notificazione della partenza presso il tenitore del controllo di
-sezione
+12. Data della notificazione della partenza presso il tenitore del controllo di sezione
 13. Esonero dal reclutamento secondo l’articolo 8 LM
 14. Congedo per l’estero
 15. Circondario consolare
-16. Pene disciplinari pronunciate giusta l’ordinanza sui co ntrolli
-17. Proscioglimento dall’obbligo militare e dall’obbligo di prestare servizio
-militare
+16. Pene disciplinari pronunciate giusta l’ordinanza sui controlli
+17. Proscioglimento dall’obbligo militare e dall’obbligo di prestare servizio militare
 18. Morte di un assoggettato all’obbligo di notificazione
 
-82
-
-Ordinanza sui controlli militari
+89
 
 511.22
+
+Obbligo militare
 
 Appendice 4
 (art. 11)
 
 Dati dell’avviso dei preposti al controllo degli abitanti
 concernenti gli assoggettati all’obbligo di leva
+
+90
+
 1.
 
 Cognome
@@ -8714,11 +9200,9 @@ Cantone(i) d’origine
 
 Indirizzo di residenza
 
-83
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 Appendice 5
 (art. 13)
@@ -8730,20 +9214,17 @@ Dati del controllo di sezione
 4. Professione esercitata
 5. Indirizzo di residenza
 6. Comune di domicilio
-7. Comune(i) d’origine; per i nuovi cittadini indicare inoltre la data della
-naturalizzazione
+7. Comune(i) d’origine; per i nuovi cittadini indicare inoltre la data della naturalizzazione
 8. Cantone(i) d’origine
 9. Lingua materna
 10. Data della notificazione dell’arrivo presso il tenitore del controllo di sezione
-11. Data della notificazione della partenza presso il tenitore del controllo di
-sezione
+11. Data della notificazione della partenza presso il tenitore del controllo di sezione
 12. Dispensa medica e decisioni sulla modificazione dell’idoneità al servizio da
 parte di una commissione per la visita sanitaria
 13. Dati del reclutamento
 14. Esonero dall’obbligo di prestare servizio militare secondo l’articolo 49 LM
 15. Formazione d’incorporazione con la data dell’incorporazione e il Cantone
-16. Funzione e grado con la data della promozione o funzione d’ufficiale
-(ufficiale specialista) con la data del conferimento
+16. Funzione e grado con la data della promozione o funzione d’ufficiale (ufficiale specialista) con la data del conferimento
 17. Congedo per l’estero
 18. Dispensa dal servizio d’appoggio e dal servizio attivo
 19. Esenzione dall’obbligo di prestare servizio militare secondo gli articoli 4, 18
@@ -8753,15 +9234,14 @@ dell’articolo
 21. Degradazione
 22. Esclusione dall’esercito giusta il Codice penale militare con l’indicazione
 dell’articolo
-23. Assegnazione alla categoria dei cittadini con doppia cittadinanza non
-incorporati
+23. Assegnazione alla categoria dei cittadini con doppia cittadinanza non incorporati
 24. Messa a disposizione in virtù dell’articolo 61 LM
 25. Ammissione al servizio civile secondo l’articolo 10 LSC
-84
-
-Ordinanza sui controlli militari
+91
 
 511.22
+
+Obbligo militare
 
 26. Proscioglimento dall’obbligo militare e dall’obbligo di prestare servizio militare
 27. Mantenimento nell’esercito dopo l’adempimento dell’obbligo di prestare
@@ -8769,96 +9249,72 @@ servizio militare
 28. Pene disciplinari pronunciate in virtù dell’ordinanza sui controlli
 29. Morte di un assoggettato all’obbligo di notificazione
 
-85
+92
 
-511.22
-
-Obbligo militare
-
-Appendice 6
-(art. 21)
-
-Sezione 1:
-Dati iscritti nel libretto di servizio o inseriti mediante foglietti e avvisi, nonché competenza di scrivere
-o d’inserire e di modificare o di togliere
-Colonna n. 1
-
-Colonna n. 2
-
-Dati
-
-Competenza per iscrive, inserire, modificare o togliere
-(cfr. art. 21-25 OCM)
-
-1.
-1.1.
+Per i numeri 1.1. a 1.8.
 
 Dati personali
 Numero AVS
 
-1.2.
-
 Data di nascita
-
-1.3.
-1.4.
-1.5.
-1.6.
-1.7.
-1.8.
 
 Cognome
 Nome
 Professione imparata ed esercitata
 Comune(i) d’origine
 Cantone(i) d’origine
-Comune di domicilio; per gli assoggettati all’obbligo di notificazione all’estero: circondario consolare
 
-86
+1.
+1.1.
 
-Per i numeri 1.1. a 1.8.
-1. Per i cittadini tenuti alle notificazioni in Svizzera e per coloro
-che sottostanno all’articolo 44 capoverso 4 lettere b-d OCM:
-il comandante di circondario o, a seconda dell’ordine delle
-autorità militari cantonali, il tenitore del controllo di sezione
+1.2.
+
+1.3.
+1.4.
+1.5.
+1.6.
+1.7.
+
+93
+
+Competenza per iscrive, inserire, modificare o togliere
+(cfr. art. 21-25 OCM)
+
+Dati
+
+Appendice 6
+(art. 21)
+
+511.22
+
 2. Per gli assoggettati all’obbligo di notificazione all’estero:
 il Gr pers Es. Se i cittadini tenuti alle notificazioni all’estero
 non sono in possesso del certificato di assicurazione
 dell’Assicurazione per la vecchiaia, i superstiti e l’invalidità,
 il numero AVS è iscritto dal Gr pers Es
 
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
+1. Per i cittadini tenuti alle notificazioni in Svizzera e per coloro che sottostanno all’articolo 44 capoverso 4 lettere b-d
+OCM:
+il comandante di circondario o, a seconda dell’ordine delle
+autorità militari cantonali, il tenitore del controllo di sezione
 
 Colonna n. 2
 
-Dati
+Colonna n. 1
 
-Competenza per iscrive, inserire, modificare o togliere
-(cfr. art. 21-25 OCM)
+Sezione 1:
+Dati iscritti nel libretto di servizio o inseriti mediante foglietti e avvisi, nonché competenza di scrivere
+o d’inserire e di modificare o di togliere
 
-Per i numeri 1.9. - 1.11.
-1.9.
+Ordinanza sui controlli militari
 
 Modificazione del numero AVS
 
-1.10.
-
 Cambiamento dei cognomi
-
-1.11.
 
 Cambiamento del Comune d’origine
 
-1.12.
-
 Cambiamento della professione esercitata (soltanto per i cittadini tenuti alle notificazioni in Svizzera e per coloro che sottostanno all’articolo 44 capoverso 4 lettere b-d OCM)
-
-2.
-2.1.
 
 Reclutamento
 Anno del reclutamento, zona di reclutamento, circondario di
@@ -8867,55 +9323,71 @@ Assegnazione alla categoria degli inabili al servizio e esonero
 dal reclutamento in virtù dell’articolo 8 LM
 Trasferimento ulteriore in un’altra Arma, in un servizio ausiliario o in un altro servizio ausiliario, in un altro servizio o in
 un’altra funzione
-L’incorporazione come «non armato» nelle pagine 7 e 19 rispettivamente 5, 28 e 33
 
-2.2.
+1.9.
+
+1.10.
+
+1.11.
+
+1.12.
+
+2.
+2.1.
+
+94
+
 2.3.
 
-2.4.
+2.2.
 
-87
+Comune di domicilio; per gli assoggettati all’obbligo di notificazione all’estero: circondario consolare
 
-1. Per i cittadini tenuti alle notificazioni in Svizzera e per coloro
-che sottostanno all’articolo 44 capoverso 4 lettere b-d OCM:
-il comando di circondario della sezione militare del cittadino
-tenuto alle notificazioni;
-2. Per i cittadini tenuti alle notificazioni all’estero:
-il comando di circondario del Comune d’origine del cittadino
-tenuto alle notificazioni.
-Il tenitore del controllo di sezione o il comandante di circond ario
+511.22
 
-L’ufficiale di reclutamento o il capo del reclutamento
 Il comando di circondario della sezione militare dell’assoggettato all’obbligo di leva
 L’organo incaricato dell’amministrazione competente dopo il
 trasferimento; per i militari cantonali:
 l’autorità militare cantonale
-Il presidente dell’istanza d’autorizzazione; per le decisioni sui
-ricorsi:
-il segretariato della commissione di ricorso
 
-511.22
+L’ufficiale di reclutamento o il capo del reclutamento
 
-Obbligo militare
+2. Per i cittadini tenuti alle notificazioni all’estero:
+il comando di circondario del Comune d’origine del cittadino
+tenuto alle notificazioni.
+Il tenitore del controllo di sezione o il comandante di circondario
 
-Colonna n. 1
+il comando di circondario della sezione militare del cittadino
+tenuto alle notificazioni;
 
-Colonna n. 2
+1. Per i cittadini tenuti alle notificazioni in Svizzera e per coloro che sottostanno all’articolo 44 capoverso 4 lettere b-d
+OCM:
 
-Dati
+Per i numeri 1.9. - 1.11.
 
 Competenza per iscrive, inserire, modificare o togliere
 (cfr. art. 21-25 OCM)
 
-2.5.
+Dati
 
-Esenzione dall’obbligo di prestare servizio militare secondo
-l’articolo 49 LM
+1.8.
 
+Colonna n. 2
+
+Colonna n. 1
+
+Obbligo militare
+
+Il presidente dell’istanza d’autorizzazione; per le decisioni sui
+ricorsi:
+il segretariato della commissione di ricorso
 L’organo incaricato dell’amministrazione per le reclute federali
 e le autorità militari cantonali per le reclute cantonali
 
-3.
+L’incorporazione come «non armato» nelle pagine 7 e 19 rispettivamente 5, 28 e 33
+
+Esenzione dall’obbligo di prestare servizio militare secondo
+l’articolo 49 LM
 
 Incorporazione militare e Cantone secondo l’organizzazione
 dei corpi di truppa e delle formazioni nonché soppressione
@@ -8932,59 +9404,64 @@ Incorporazione di militari a beneficio di un congedo per l’estero
 e soggiornanti all’estero
 Soppressione dell’obbligo di compiere servizio militare e, di
 conseguenza, soppressione dell’incorporazione per i motivi seguenti:
-Esenzione dal servizio giusta gli articoli 4, 18 e 19 LM
 
-Per i numeri 3.1.-3.4.
+2.4.
 
-3.1.
-3.2.
+2.5.
+
+3.
+
+95
+
+3.7.
+
+3.5.
+3.6.
 
 3.3.
 3.4.
-3.5.
-3.6.
-3.7.
 
-3.7.1.
+3.2.
 
-88
+3.1.
 
-L’organo incaricato dell’amministrazione
+Competenza per iscrive, inserire, modificare o togliere
+(cfr. art. 21-25 OCM)
 
 Il Cantone
 Gli organi secondo i numeri 3.1.-3.5. dopo il ritorno in Svizzera
 
-Il Gruppo del personale dell’esercito
+L’organo incaricato dell’amministrazione
 
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
+Per i numeri 3.1.-3.4.
 
 Colonna n. 2
 
 Dati
 
-Competenza per iscrive, inserire, modificare o togliere
-(cfr. art. 21-25 OCM)
+511.22
 
-3.7.2.
+Colonna n. 1
+
+Ordinanza sui controlli militari
 
 Esclusione dall’esercito in virtù del Codice penale militare
-
-3.7.3.
 
 Esclusione dall’obbligo di prestare servizio militare secondo gli
 articoli 21-24 LM
 Degradazione in virtù del Codice penale militare
 
-3.7.4.
+3.7.2.
+
+3.7.3.
+
+96
+
+3.7.7.
+3.7.8.
 
 3.7.5.
 3.7.6.
-3.7.7.
-3.7.8.
 
 Messa a disposizione secondo l’articolo 61 LM
 Compimento dell’obbligo militare come cittadino con la doppia
@@ -8992,57 +9469,66 @@ cittadinanza nell’altro Paese d’origine
 Ammissione al servizio civile secondo l’articolo 10 LSC
 Altri motivi
 
-3.8.
-
-Riammissione all’obbligo di prestare servizio militare mediante:
-
-89
-
-Il tribunale militare che pronuncia l’esclusione; se essa è pronunciata da un tribunale civile:
-l’Uditore in capo dell’esercito
 Il Gruppo del personale dell’esercito
+
+Esenzione dal servizio giusta gli articoli 4, 18 e 19 LM
+
+3.7.1.
+
+3.7.4.
+
+Competenza per iscrive, inserire, modificare o togliere
+(cfr. art. 21-25 OCM)
+
+Dati
+
+511.22
+
+L’UFSEL
+1. Per i militari che non sottostanno al numero 2 qui appresso:
+il Cantone
+2. Per gli ufficiali federali e per gli ufficiali specialisti federali:
+l’organo incaricato dell’amministrazione;
+3. Per gli assoggettati all’obbligo di leva che non sono ancora
+stati reclutati: il comando di circondario competente per il
+domicilio dell’assoggettato all’obbligo di leva
+
 Il tribunale militare che pronuncia la degradazione; se essa è
 pronunciata da un tribunale civile:
 l’Uditore in capo dell’esercito
 Il Gruppo del personale dell’esercito
 Il Gruppo del personale dell’esercito
-L’UFSEL
-1. Per i militari che non sottostanno al numero 2 qui ap presso:
-il Cantone
-2. Per gli ufficiali federali e per gli ufficiali specialisti federali:
-l’organo incaricato dell’amministrazione;
-3. Per gli assoggettati all’obbligo di leva che non sono ancora
-stati reclutati:
-il comando di circondario competente per il domicilio
-dell’assoggettato all’obbligo di leva
 
-511.22
-
-Obbligo militare
-
-Colonna n. 1
+Il tribunale militare che pronuncia l’esclusione; se essa è pronunciata da un tribunale civile:
+l’Uditore in capo dell’esercito
+Il Gruppo del personale dell’esercito
 
 Colonna n. 2
 
-Dati
+Colonna n. 1
 
-Competenza per iscrive, inserire, modificare o togliere
-(cfr. art. 21-25 OCM)
+Obbligo militare
 
-3.8.1.
-3.8.2.
+97
+
+3.10
+
+3.9.4.
+3.9.5.
+
+3.9.2.
+3.9.3.
 
 3.9.
 3.9.1.
 
-Decisione del DDPS o del Gr pers Es, che necessita un’iscrizione particolare nel libretto di servizio
-Revoca di una sentenza con l’esclusione dall’esercito o dal servizio militare
+3.8.2.
 
-3.10
+3.8.1.
 
 Proscioglimento dall’obbligo di prestare servizio militare:
 Gli uomini assoggettati all’obbligo di prestare servizio militare
-che non sottostanno ai numeri 3.9.2. - 3.9.4. e che sono notif icati militarmente presso un tenitore del controllo di sezione
+che non sottostanno ai numeri 3.9.2. - 3.9.4. e che sono notificati militarmente presso un tenitore del controllo di sezione
 Ufficiali cantonali e ufficiali specialisti cantonali
 Ufficiali federali, senza gli alti ufficiali superiori, e gli ufficiali
 specialisti federali
@@ -9051,67 +9537,42 @@ Svizzeri all’estero, che sono notificati militarmente presso una
 rappresentanza svizzera e che non sottostanno ai numeri 3.9.1.3.9.4.
 Proscioglimento dal servizio della Croce Rossa
 
-4.
-4.1.
-4.1.1.
-4.1.2.
-
-Cambiamento del grado
-Promozioni:
-Appuntati, sottufficiali
-Ufficiali cantonali
-
-3.9.2.
-3.9.3.
-3.9.4.
-3.9.5.
-
-90
-
-Il Gruppo del personale dell’esercito
-Il tribunale militare che cassa la sentenza; se la sentenza è cassata da un tribunale civile:
-l’Uditore in capo dell’esercito
-Il comandante di circondario competente per la sezione militare
-della persona da prosciogliere
-L’autorità militare cantonale
-L’organo incaricato dell’amministrazione
-Il Gruppo del personale dell’esercito
-Il proscioglimento dall’obbligo di prestare servizio militare non
-viene scritto
-Il servizio del medico capo della Croce Rossa
-
-Il comandante o il direttore competente per la promozione
-L’autorità militare cantonale
+Riammissione all’obbligo di prestare servizio militare
+mediante:
+Decisione del DDPS o del Gr pers Es, che necessita un’iscrizione particolare nel libretto di servizio
+Revoca di una sentenza con l’esclusione dall’esercito o dal servizio militare
 
 511.22
 
-Ordinanza sui controlli militari
+Il servizio del medico capo della Croce Rossa
 
-Colonna n. 1
+Il Gruppo del personale dell’esercito
+Il proscioglimento dall’obbligo di prestare servizio militare non
+viene scritto
 
-Colonna n. 2
+L’autorità militare cantonale
+L’organo incaricato dell’amministrazione
 
-Dati
+Il comandante di circondario competente per la sezione militare
+della persona da prosciogliere
+
+Il tribunale militare che cassa la sentenza; se la sentenza è cassata da un tribunale civile:
+l’Uditore in capo dell’esercito
+
+Il Gruppo del personale dell’esercito
 
 Competenza per iscrive, inserire, modificare o togliere
 (cfr. art. 21-25 OCM)
 
-4.1.3.
-4.1.4.
-4.2.
+Dati
 
-Ufficiali federali, eccettuati gli alti ufficiali superiori
-Alti ufficiali superiori
-Degradazione giusta il Codice penale militare
+3.8.
 
-5.
-5.1.
-5.2.
-5.3.
-5.4.
-5.4.1.
-5.4.2.
-5.4.3.
+Colonna n. 2
+
+Colonna n. 1
+
+Ordinanza sui controlli militari
 
 Funzione militare
 Assegnazione di una funzione speciale
@@ -9123,59 +9584,76 @@ Sottufficiali
 Ufficiali cantonali
 Ufficiali federali
 
-6.
-
 Formazione militare speciale
 
-7.
-7.1.
+5.
+5.1.
+5.2.
+5.3.
+5.4.
 
-Distinzioni
-Primo conferimento di una distinzione
+5.4.1.
+5.4.2.
+5.4.3.
 
-91
+6.
 
-Il Gruppo del personale dell’esercito
-Il DDPS
-Il presidente del tribunale che pronuncia la degradazione
+98
 
-L’organo incaricato dell’amministrazione
-Il Gruppo del personale dell’esercito
+Cambiamento del grado
+Promozioni:
+Appuntati, sottufficiali
+Ufficiali cantonali
+Ufficiali federali, eccettuati gli alti ufficiali superiori
+Alti ufficiali superiori
+Degradazione giusta il Codice penale militare
+
+511.22
+
+Il comandante competente o un ufficiale incaricato al riguardo,
+oppure l’organo incaricato dell’amministrazione
 
 Il comandante della formazione dove l’interessato è incorporato
 L’autorità militare cantonale
 L’organo incaricato dell’amministrazione
-Il comandante competente o un ufficiale incaricato al riguardo,
-oppure l’organo incaricato dell’amministrazione
 
-L’ufficiale di reclutamento, il comandante competente per il
-conferimento o il tenitore del controllo di corpo o l’unità amministrativa competente per il conferimento
+Il Gruppo del personale dell’esercito
 
-511.22
+L’organo incaricato dell’amministrazione
 
-Obbligo militare
-
-Colonna n. 1
-
-Colonna n. 2
-
-Dati
+Il comandante o il direttore competente per la promozione
+L’autorità militare cantonale
+Il Gruppo del personale dell’esercito
+Il DDPS
+Il presidente del tribunale che pronuncia la degradazione
 
 Competenza per iscrive, inserire, modificare o togliere
 (cfr. art. 21-25 OCM)
 
-7.2.
+Dati
+
+4.
+4.1.
+4.1.1.
+4.1.2.
+4.1.3.
+4.1.4.
+4.2.
+
+Colonna n. 2
+
+Colonna n. 1
+
+Obbligo militare
 
 Revoca del diritto di portare una distinzione
-
-8.
 
 Prestazione di servizio con soldo o pagamento della tassa
 d’esenzione dall’obbligo militare
 Servizi con soldo, con la menzione del genere del servizio, del
 luogo, della data, del numero di giorni di servizio nonché della
-scuola, del corso, della formazione, dell’esercizio o del rapporto
-dove il servizio viene compiuto
+scuola, del corso, della formazione, dell’esercizio o del
+rapporto dove il servizio viene compiuto
 Licenziamento anticipato o differimento del servizio per ragioni
 d’effettivo, di non necessità o per mancanza di possibilità
 d’istruzione
@@ -9183,27 +9661,29 @@ Differimento del servizio a un altro anno e obblighi fuori del
 servizio omessi in seguito a misure di protezione contro le epizoozie e le epidemie
 Prestazioni di servizio senza soldo:
 Servizi nel Corpo della guardia delle fortificazioni o nella squadra di vigilanza
-Pagamento e decisioni concernenti la tassa d’esenzione
-dall’obbligo militare
 
-8.1.
+7.2.
 
-8.2.
+8.
 
-8.3.
+99
 
 8.4.
 
-8.5.
+8.3.
 
-9.
+8.2.
 
-92
+8.1.
 
-Equipaggiamento
+Distinzioni
+Primo conferimento di una distinzione
 
-Il comandante o l’unità amministrativa abilitata a prendere una
-decisione di revoca
+511.22
+
+L’UFTS o il capo Gr op FA
+
+Il tenitore del controllo di corpo
 
 1. Il comandante, il superiore o l’unità amministrativa superiore
 della scuola, del corso, della formazione, dell’esercizio, del
@@ -9211,63 +9691,74 @@ rapporto o del servizio speciale, o l’ufficiale o il funzionario
 incaricato dell’iscrizione
 2. Il Cantone in caso di rinvio della SR delle reclute di 20 anni,
 a causa di mancanza di piazze d’istruzione nelle SR estive
-Il tenitore del controllo di corpo
 
-L’UFTS o il capo Gr op FA
-Secondo l’ordinanza del 30 agosto 1995 sulla tassa d’esenzione
-dall’obbligo militare (RS 661.1)
-L’arsenale incaricato di compiti cantonali competente in base
-alla sezione militare dell’interessato
-
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
-
-Colonna n. 2
-
-Dati
+L’ufficiale di reclutamento, il comandante competente per il
+conferimento o il tenitore del controllo di corpo o l’unità amministrativa competente per il conferimento
+Il comandante o l’unità amministrativa abilitata a prendere una
+decisione di revoca
 
 Competenza per iscrive, inserire, modificare o togliere
 (cfr. art. 21-25 OCM)
 
-10.
-10.1.
+Dati
+
+7.
+7.1.
+
+Colonna n. 2
+
+Colonna n. 1
+
+Ordinanza sui controlli militari
+
+Secondo l’ordinanza del 30 agosto 1995 sulla tassa d’esenzione
+dall’obbligo militare (RS 661.1)
+
+Pagamento e decisioni concernenti la tassa d’esenzione
+dall’obbligo militare
+
+Equipaggiamento
 
 Controllo dell’arma e ispezione fuori del servizio
 Controllo dell’arma
 
-10.2.
-
 Ispezione fuori del servizio per i militari non armati o senza
 arma
 
-11.
-11.1.
-
 Dati medici
 Risultato in occasione del reclutamento e decisione della commissione per la visita sanitaria
-
-11.2.
-11.3.
 
 Esame dell’attitudine fisica in occasione del reclutamento
 Risultati ulteriori e decisioni di commissioni per la visita sanitaria
 Altri dati medici
 Decisioni mediche in occasione dell’entrata in servizio, durante
 il servizio o in occasione del licenziamento
-Assicurazione militare; i giorni di cura ospedaliera come paziente militare
+
+8.5.
+
+9.
+
+10.
+10.1.
+
+10.2.
+
+11.
+11.1.
+
+11.2.
+11.3.
+
+100
 
 11.4.
 11.5.
-11.6.
 
-93
+Competenza per iscrive, inserire, modificare o togliere
+(cfr. art. 21-25 OCM)
 
-Il controllore d’armi, il suo sostituto o l’arsenale incaricato di
-compiti cantonali
-Il comandante di circondario
+Il medico responsabile
+Il medico responsabile
 
 1. Se il reclutamento ha luogo in Svizzera:
 la commissione per la visita sanitaria;
@@ -9275,89 +9766,109 @@ la commissione per la visita sanitaria;
 il Gruppo della sanità nello Stato maggiore generale
 L’esperto
 La commissione per la visita sanitaria
-Il medico responsabile
-Il medico responsabile
-L’Ufficio federale dell’assicurazione militare
 
-511.22
+Il controllore d’armi, il suo sostituto o l’arsenale incaricato di
+compiti cantonali
+Il comandante di circondario
 
-Obbligo militare
-
-Colonna n. 1
+L’arsenale incaricato di compiti cantonali competente in base
+alla sezione militare dell’interessato
 
 Colonna n. 2
 
 Dati
 
-Competenza per iscrive, inserire, modificare o togliere
-(cfr. art. 21-25 OCM)
+511.22
 
-12.
-12.1.
+Colonna n. 1
+
+Obbligo militare
+
+L’Ufficio federale dell’assicurazione militare
+
+Assicurazione militare; i giorni di cura ospedaliera come paziente militare
 
 Congedo per l’estero
 Concessione
 
-12.2.
-
 Abrogazione
-
-13.
-13.1.
 
 Domicilio / Cambiamento
 L’arrivo e la partenza, il Comune di domicilio, l’indirizzo di
 residenza e il loro cambiamento in Svizzera
 Esonero dall’obbligo di notificazione all’estero
 
-13.2.
+Indirizzo di residenza (soltanto per gli obbligati alle notificazioni in Svizzera) e l’indirizzo postale per gli obbligati alle notificazioni assoggettati all’articolo 60 capoverso 4 lettere b-d
+dell’ordinanza sui controlli
 
-Il comando di circondario competente per la sezione militare
-dell’assoggettato all’obbligo di notificazione
-Il comando di circondario competente per il Comune di domicilio o il luogo di soggiorno dell’assoggettato all’obbligo di n otificazione
+Iscrizione da effettuare in virtù di un altro diritto militare, di
+disposizioni relative alla tassa d’esenzione dall’obbligo militare, all’assicurazione militare, al Codice penale militare, al
 
-Il tenitore del controllo di sezione
-Il comando di circondario presso il quale è depositato il libretto
-di servizio
+11.6.
+
+12.
+12.1.
+
+12.2.
+
+13.
+13.1.
 
 14.
 
-Indirizzo di residenza (soltanto per gli obbligati alle notific azioni in Svizzera) e l’indirizzo postale per gli obbligati alle n otificazioni assoggettati all’articolo 60 capoverso 4 lettere b-d
-dell’ordinanza sui controlli
-
-Il comando di circondario o a seconda delle disposizioni delle
-autorità cantonali, il tenitore del controllo di sezione
-
 15.
 
-Iscrizione da effettuare in virtù di un altro diritto militare, di
-disposizioni relative alla tassa d’esenzione dall’obbligo mili tare, all’assicurazione militare, al Codice penale militare, al
-servizio di protezione civile o al servizio civile o conformemente
-alle rubriche del libretto di servizio
+101
 
-Secondo le disposizioni corrispondenti o le rubriche del libretto
-di servizio
-
-94
-
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
-
-Colonna n. 2
-
-Dati
+13.2.
 
 Competenza per iscrive, inserire, modificare o togliere
 (cfr. art. 21-25 OCM)
 
-16.
-16.1.
-16.2.
+Dati
+
+511.22
+
+Secondo le disposizioni corrispondenti o le rubriche del libretto
+di servizio
+
+Il comando di circondario o a seconda delle disposizioni delle
+autorità cantonali, il tenitore del controllo di sezione
+
+Il comando di circondario presso il quale è depositato il libretto
+di servizio
+
+Il tenitore del controllo di sezione
+
+Il comando di circondario competente per la sezione militare
+dell’assoggettato all’obbligo di notificazione
+Il comando di circondario competente per il Comune di domicilio o il luogo di soggiorno dell’assoggettato all’obbligo di notificazione
+
+Colonna n. 2
+
+Colonna n. 1
+
+Ordinanza sui controlli militari
+
+Avviso concernente l’armamento e l’equipaggiamento
+
+Requisizione
+
+Altri avvisi e foglietti
+
+16.6.
+
+16.7.
+
+16.8.
+
+102
 
 16.5.
+
+16.4.
+
+16.3.
 
 Istruzioni, foglietti e avvisi
 Istruzioni al titolare
@@ -9370,26 +9881,11 @@ Avviso concernente la dispensa dal servizio d’appoggio e dal
 servizio attivo
 Avvisi dell’amministrazione e della contabilità
 
-16.6.
+16.
+16.1.
+16.2.
 
-Avviso concernente l’armamento e l’equipaggiamento
-
-16.7.
-
-Requisizione
-
-16.8.
-
-Altri avvisi e foglietti
-
-16.3.
-
-16.4.
-
-95
-
-Il DDPS
-Secondo l’ordinanza sui controlli e gli atti legislativi del DDPS
+511.22
 
 Secondo le disposizioni concernenti la dispensa dal servizio
 d’appoggio e dal servizio attivo
@@ -9401,16 +9897,29 @@ legislativi del DDPS
 Secondo le istruzioni del Gr per Es concernenti i foglietti e gli
 avvisi nel libretto di servizio
 
-511.22
+Il DDPS
+Secondo l’ordinanza sui controlli e gli atti legislativi del DDPS
+
+Competenza per iscrive, inserire, modificare o togliere
+(cfr. art. 21-25 OCM)
+
+Dati
+
+servizio di protezione civile o al servizio civile o conformemente alle rubriche del libretto di servizio
+
+Colonna n. 2
+
+Colonna n. 1
 
 Obbligo militare
+
+Ordinanza sui controlli militari
+
+511.22
 
 Sezione 2:
 Competenze per rilasciare e completare duplicati del libretto
 di servizio nonché per rilasciare copie del libretto di servizio
-
-96
-
 1.
 
 Il duplicato del libretto di servizio per gli assoggettati all’obbligo militare,
@@ -9430,8 +9939,7 @@ con i dati concernenti la cura ospedaliera;
 dell’assoggettato all’obbligo di prestare servizio militare è assegnata
 per compiti cantonali:
 con i dati nonché i foglietti e gli avvisi concernenti la mobilitazione e
-l’equipaggiamento, se del caso, in collaborazione con gli organi
-competenti per l’equipaggiamento;
+l’equipaggiamento, se del caso, in collaborazione con gli organi competenti per l’equipaggiamento;
 2.4. dall’amministrazione cantonale della tassa d’esenzione dall’obbligo
 militare:
 con i dati concernenti la tassa d’esenzione dall’obbligo militare.
@@ -9448,9 +9956,11 @@ diventano obbligati al servizio di protezione civile è rilasciato dal comando
 di circondario competente per il domicilio dell’interessato. Essa è in seguito
 inviata all’organo di protezione civile del Comune di domicilio dell’assoggettato all’obbligo militare.
 
-Ordinanza sui controlli militari
+103
 
 511.22
+
+Obbligo militare
 
 Appendice 7
 (art. 26)
@@ -9480,11 +9990,11 @@ Cantone(i) d’origine
 
 Disposizione secondo cui l’assoggettato all’obbligo militare è esonerato dall’obbligo della tassa d’esenzione dall’obbligo militare
 
-97
+104
 
 511.22
 
-Obbligo militare
+Ordinanza sui controlli militari
 
 Appendice 8
 (art. 55)
@@ -9492,9 +10002,6 @@ Appendice 8
 Dati dei controlli militari concernenti i cittadini in congedo
 all’estero assoggettati all’obbligo di notificazione
 presso la rappresentanza svizzera
-
-98
-
 1.
 
 Tutti i dati secondo il modulo per il congedo all’estero (copia)
@@ -9507,9 +10014,11 @@ Indirizzo all’estero
 
 Arrivo e partenza notificati alla rappresentanza
 
-Ordinanza sui controlli militari
+105
 
 511.22
+
+Obbligo militare
 
 Appendice 9
 (art. 69)
@@ -9536,11 +10045,11 @@ Comune(i) d’origine
 
 Cantone(i) d’origine
 
-99
+106
+
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 Appendice 10
 (art. 72)
@@ -9558,11 +10067,11 @@ con l’indicazione anche dell’idoneità a marciare, a portare e a sollevare p
 9. Cantone al quale il reclutato è assegnato per la chiamata alla scuola reclute
 10. Esonero dal reclutamento giusta l’articolo 8 LM
 
-100
-
-Ordinanza sui controlli militari
+107
 
 511.22
+
+Obbligo militare
 
 Appendice 11
 (art. 75)
@@ -9582,8 +10091,7 @@ Dati per la stesura dell’ordine di marcia
 
 4.
 
-Motivo del differimento della scuola reclute o della dispensa e data della
-decisione
+Motivo del differimento della scuola reclute o della dispensa e data della decisione
 
 5.
 
@@ -9597,11 +10105,11 @@ Motivo del licenziamento il giorno d’entrata alla scuola reclute
 
 Esonero dall’obbligo di prestare servizio militare secondo l’articolo 49 LM
 
-101
+108
 
 511.22
 
-Obbligo militare
+Ordinanza sui controlli militari
 
 Appendice 12
 (art. 77)
@@ -9620,8 +10128,7 @@ Dati del controllo di corpo
 11. Certificati militari d’attitudine e di qualificazione
 12. Formazione d’incorporazione con la data dell’incorporazione e Cantone
 13. Istruzione per un grado superiore o una nuova funzione con l’indicazione
-del genere, della provenienza e della data della proposta nonché, fino a
-conclusione dell’istruzione: data dell’istruzione nonché funzione e incorporazione previste nel nuovo grado
+del genere, della provenienza e della data della proposta nonché, fino a conclusione dell’istruzione: data dell’istruzione nonché funzione e incorporazione previste nel nuovo grado
 14. Grado con la data di promozione o funzione d’ufficiale (ufficiale specialista)
 con data di assegnazione
 15. Primo conferimento di una distinzione
@@ -9636,36 +10143,36 @@ specialisti, quando per quest’ultimi non è tenuto alcun stato di servizio
 23. Dispensa dal servizio d’appoggio e dal servizio attivo con l’indicazione
 della data della decisione, dell’entrata in vigore e del richiedente
 24. Esenzione dal servizio militare secondo gli articoli 4, 18 e 19 LM
-102
 
-Ordinanza sui controlli militari
-
-511.22
-
-25. Rimozione dal comando giusta l’articolo 24 LM
-26. Esclusione dal servizio militare giusta gli articoli 21-24 LM
-27. Degradazione giusta il Codice penale militare21
-28. Esclusione dall’esercito giusta il Codice penale militare
-29. Assegnazione alla categoria dei cittadini con doppia cittadinanza non incorporati
-30. Istruzioni preparatorie militari nonché sentenze della giustizia militare
-cresciute in giudicato con l’indicazione della legge violata, della misura
-della pena, della data della sentenza e del Cantone competente per l’esecuzione della pena
-31. Messa a disposizione in virtù dell’articolo 61 LM
-32. Ammissione al servizio civile secondo l’articolo 10 LSC
-33. Mantenimento nell’esercito dopo l’adempimento dell’obbligo di prestare
-servizio militare
-34. Pene disciplinari secondo il Codice penale militare pronunciate dalle
-autorità militari o dalle autorità civili incaricate di compiti militari
-35. Decisioni delle commissioni per la visita sanitaria
-36. Data dell’esame d’attitudine o del controllo di sicurezza delle persone
-
-21 RS 321.0
-
-103
+109
 
 511.22
 
 Obbligo militare
+
+25. Rimozione dal comando giusta l’articolo 24 LM
+26. Esclusione dal servizio militare giusta gli articoli 21-24 LM
+27. Degradazione giusta il Codice penale militare24
+28. Esclusione dall’esercito giusta il Codice penale militare
+29. Assegnazione alla categoria dei cittadini con doppia cittadinanza non incorporati
+30. Istruzioni preparatorie militari nonché sentenze della giustizia militare cresciute in giudicato con l’indicazione della legge violata, della misura della
+pena, della data della sentenza e del Cantone competente per l’esecuzione
+della pena
+31. Messa a disposizione in virtù dell’articolo 61 LM
+32. Ammissione al servizio civile secondo l’articolo 10 LSC
+33. Mantenimento nell’esercito dopo l’adempimento dell’obbligo di prestare
+servizio militare
+34. Pene disciplinari secondo il Codice penale militare pronunciate dalle autorità militari o dalle autorità civili incaricate di compiti militari
+35. Decisioni delle commissioni per la visita sanitaria
+36. Data dell’esame d’attitudine o del controllo di sicurezza delle persone
+
+24 RS 321.0
+
+110
+
+Ordinanza sui controlli militari
+
+511.22
 
 Appendice 13
 (art. 78)
@@ -9693,8 +10200,7 @@ Cantone
 19. Dispensa dal servizio d’appoggio e dal servizio attivo con l’indicazione
 della data della decisione e della sua entrata in vigore
 20. Ordine speciale che completa l’avviso di mobilitazione con l’indicazione del
-modello, della data di stesura, dell’attività da esercitare e dell’organo
-competente
+modello, della data di stesura, dell’attività da esercitare e dell’organo competente
 21. Designazione del distaccamento di mobilitazione
 22. Prestazioni di servizio (soltanto le sette ultime) in dettaglio, con il numero di
 giorni computabili e la formazione, se non è quella d’incorporazione
@@ -9702,11 +10208,11 @@ giorni computabili e la formazione, se non è quella d’incorporazione
 deve ancora compiere e che ha già compiuto
 24. Certificati militari d’attitudine e di qualificazione
 25. Formazione militare speciale
-104
-
-Ordinanza sui controlli militari
+111
 
 511.22
+
+Obbligo militare
 
 26. Primo conferimento di una distinzione
 27. Licenza di condurre militare
@@ -9721,59 +10227,30 @@ specialisti, quando alcun stato di servizio è tenuto per quest’ultimi
 34. Decisioni delle commissioni per la visita sanitaria
 35. Data dell’esame d’attitudine o del controllo di sicurezza delle persone
 
-105
+112
 
 511.22
-
-Obbligo militare
 
 Appendice 14
 (art. 95)
 
-Avvisi, secondo il diritto della tassa militare, alle autorità della tassa d’esenzione dall’obbligo militare,
-concernenti gli assoggettati all’obbligo militare
-Spiegazione della definizione «Amministrazione competente della tassa d’esenzione dall’obbligo militare»:
-1. Per gli assoggettati all’obbligo militare notificati militarmente in Svizzera – compresi quelli citati all’articolo 44 capoverso 4 lettere b-d OCM:
-Amministrazione della tassa d’esenzione dall’obbligo militare del Cantone dove essi sono notificati
-2. Per gli assoggettati all’obbligo militare domiciliati all’estero – senza quelli citati all’articolo 44 capoverso 4 lettere b-d OCM – o notificati
-militarmente presso di una rappresentanza svizzera:
-Amministrazione della tassa d’esenzione dall’obbligo militare del loro ultimo Cantone di domicilio in Svizzera
-Colonna n. 1
-
-Colonna n. 2
-
-Colonna n. 3
-
-Colonna n. 4
-
-Avviso
-
 Responsabile
 
-Esecuzione
+Tenitore del controllo
+matricola
+Comandante di circondario
+Al reclutamento:
+comandante di circondario,
+dopo il reclutamento:
+Cantone1)
 
-ATEO competente
-secondo numero .....
+Avviso
 
 1. Dati del controllo matricola e loro modificazione degli
 assoggettati alla tassa militare
 
-Tenitore del controllo
-matricola
-
-Tenitore del controllo
-matricola
-
-1o2
-
 2. Notificazione dell’arrivo in Svizzera di uno Svizzero
 all’estero (art. 68 cpv. 6 OCM)
-
-Comandante di circondario
-
-Comandante di circondario
-
-2
 
 3. Idoneità al servizio di un assoggettato all’obbligo di prestare
 servizio militare
@@ -9783,343 +10260,358 @@ comandante di circondario,
 dopo il reclutamento:
 Cantone1)
 
-Al reclutamento:
-comandante di circondario,
-dopo il reclutamento:
-Cantone1)
+Comandante di circondario
 
-1
+Tenitore del controllo
+matricola
 
-1) Se una formazione non è assegnata a un Cantone, l’avviso avviene da parte dell’organo incaricato dell’amministrazione o dal tenitore del controllo di corpo.
-
-106
-
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
-
-Colonna n. 2
+Esecuzione
 
 Colonna n. 3
 
-Colonna n. 4
+1
 
-Avviso
+2
 
-Responsabile
-
-Esecuzione
+1o2
 
 ATEO competente
 secondo numero .....
 
-4. Rinvio del reclutamento di un assoggettato all’obbligo
-militare
+Colonna n. 4
 
-Comandante di circondario
+113
 
-Comandante di circondario
+1) Se una formazione non è assegnata a un Cantone, l’avviso avviene da parte dell’organo incaricato dell’amministrazione o dal tenitore del controllo di corpo.
 
-1
+Colonna n. 2
 
-5. Convocazione davanti a una commissione per la visita
-sanitaria se, per questo motivo, viene mancato il servizio
+Colonna n. 1
 
-Gr della sanità del DDPS
+Spiegazione della definizione «Amministrazione competente della tassa d’esenzione dall’obbligo militare»:
+1. Per gli assoggettati all’obbligo militare notificati militarmente in Svizzera – compresi quelli citati all’articolo 44 capoverso 4 lettere b-d OCM:
+Amministrazione della tassa d’esenzione dall’obbligo militare del Cantone dove essi sono notificati
+2. Per gli assoggettati all’obbligo militare domiciliati all’estero – senza quelli citati all’articolo 44 capoverso 4 lettere b-d OCM – o notificati
+militarmente presso di una rappresentanza svizzera:
+Amministrazione della tassa d’esenzione dall’obbligo militare del loro ultimo Cantone di domicilio in Svizzera
 
-PISA
+Avvisi, secondo il diritto della tassa militare, alle autorità della tassa d’esenzione dall’obbligo militare,
+concernenti gli assoggettati all’obbligo militare
 
-1
-
-6. Esonero dal reclutamento secondo l’articolo 8 LM
-
-Comandante di circondario
-
-Comandante di circondario
-
-1
-
-7. Differimento della scuola reclute al 21° anno di età o più
-tardi
-
-Cantone
-
-PISA
-
-1
-
-8. Mancata entrata o licenziamento il giorno dell’entrata alla
-cuola reclute con l’indicazione del motivo
+Ordinanza sui controlli militari
 
 Organo incaricato dell’amministrazione o Cantone
-
 PISA
-
-1
+Organo incaricato dell’amministrazione o TCC
+Organo incaricato dell’amministrazione o TCC
 
 9. Esenzione dall’obbligo di prestare servizio militare secondo
 l’articolo 49 LM
 
-Organo incaricato dell’amministrazione o Cantone
-
-PISA
-
-1
-
 10. Militari assegnati alla riserva di personale articolo 21b
 OOE, secondo l’articolo 60 LM
-
-PISA
-
-PISA
-
-1
 
 11. Ogni servizio militare che un assoggettato all’obbligo
 di prestare servizio ha nonostante compiuto nell’anno in cui
 il suo servizio era differito
 
-Organo incaricato dell’amministrazione o TCC
-
-PISA
-
-1
-
 12. Ogni servizio militare che un assoggettato all’obbligo di
 prestare servizio ha compiuto durante un congedo all’estero
 
-Organo incaricato dell’amministrazione o TCC
+114
+
+Organo incaricato dell’amministrazione o Cantone
+
+8. Mancata entrata o licenziamento il giorno dell’entrata alla
+cuola reclute con l’indicazione del motivo
+
+Comandante di circondario
+
+Comandante di circondario
+Cantone
+
+6. Esonero dal reclutamento secondo l’articolo 8 LM
+
+Gr della sanità del DDPS
+
+5. Convocazione davanti a una commissione per la visita
+sanitaria se, per questo motivo, viene mancato il servizio
+
+7. Differimento della scuola reclute al 21° anno di età o più
+tardi
 
 PISA
 
-2
+Comandante di circondario
 
-107
+4. Rinvio del reclutamento di un assoggettato all’obbligo
+militare
 
-511.22
+PISA
 
-Obbligo militare
+PISA
 
-Colonna n. 1
+PISA
 
-Colonna n. 2
+PISA
 
-Colonna n. 3
+PISA
 
-Colonna n. 4
+PISA
 
-Avviso
-
-Responsabile
+Comandante di circondario
 
 Esecuzione
 
+Responsabile
+
+Avviso
+
+Colonna n. 3
+
+Colonna n. 2
+
+Colonna n. 1
+
+Obbligo militare
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
 ATEO competente
 secondo numero .....
+
+Colonna n. 4
+
+511.22
+
+Responsabile
+
+Cantone1)
+
+Organo incaricato dell’amministrazione o TCC
+Cantone1)
+
+Unità amministrativa
+che concede il congedo
+per l’estero
+Comandante di circondario
+Gr pers Es
+Gr pers Es
+Gr pers Es
+
+Avviso
 
 13. Ogni servizio militare non compiuto o mancato da un
 assoggettato all’obbligo di prestare servizio a causa di
 differimento del servizio o per altri motivi, con l’indicazione
 del motivo2)
 
-Cantone1)
-
-PISA
-
-1
-
 14. Ricupero di giorni di servizio non compiuti o mancati
-
-Organo incaricato dell’amministrazione o TCC
-
-PISA
-
-1
 
 15. Ogni decisione con la quale un assoggettato all’obbligo
 di prestare servizio militare è dispensato medicalmente
 di compiere un servizio
 
-Cantone1)
+16. Congedo all’estero secondo l’articolo 49 OCM
 
-Cantone1)
+17. Revoca di un congedo per l’estero
+(art. 51 cpv. 3 e 68 cpv. 6 OCM)
+
+18. Esenzione dall’obbligo di prestare servizio militare secondo
+gli articoli 4, 18 e 19 LM
+
+19. Esclusione dal servizio militare giusta la LM
+
+20. Assegnazione di un assoggettato all’obbligo militare alla categoria dei cittadini con la doppia cittadinanza non incorporati
+
+PISA
+
+PISA
+
+PISA
+
+Comandante di circondario
+
+1o2
+
+1o2
+
+1o2
+
+2
+
+2
 
 1
 
-16. Congedo all’estero secondo l’articolo 49 OCM
-
-Unità amministrativa
-che concede il congedo
-per l’estero
+Cantone1)
 
 Pisa - nei casi previsti
 dall’articolo 46 capoverso 3
 OCM, il Gr pers Es
 
-2
+1
 
-17. Revoca di un congedo per l’estero
-(art. 51 cpv. 3 e 68 cpv. 6 OCM)
-
-Comandante di circondario
-
-Comandante di circondario
-
-2
-
-18. Esenzione dall’obbligo di prestare servizio militare secondo
-gli articoli 4, 18 e 19 LM
-
-Gr pers Es
-
-PISA
-
-1o2
-
-19. Esclusione dal servizio militare giusta la LM
-
-Gr pers Es
-
-PISA
-
-1o2
-
-20. Assegnazione di un assoggettato all’obbligo militare alla categoria dei cittadini con la doppia cittadinanza non incorporati
-
-Gr pers Es
-
-PISA
-
-1o2
-
-1) Se una formazione non è assegnata a un Cantone, l’avviso avviene da parte dell’organo incaricato dell’amministrazione o dal tenitore del controllo di corpo.
-2) Sono considerati non compiuti o mancati secondo il diritto della tassa d’esenzione dall’obbligo militare tutti i servizi di cui l’assoggettato non ha compiuto per
-
-più della metà. Se un servizio è compiuto parzialmente, occorre indicare il totale di giorni da compiere e i giorni computabili effettivamente prestati (art. 8 della
-legge federale del 12 giugno 1959 sulla tassa d’esenzione dal servizio militare; RS 661).
-
-108
-
-511.22
-
-Ordinanza sui controlli militari
-
-Colonna n. 1
-
-Colonna n. 2
-
-Colonna n. 3
-
-Colonna n. 4
-
-Avviso
-
-Responsabile
-
-Esecuzione
+1
 
 ATEO competente
 secondo numero .....
 
-21. Revoca dell’esenzione dal servizio secondo l’articolo 18 LM
-
-Organo incaricato dell’amministrazione o TCC
+Colonna n. 4
 
 PISA
 
-1o2
-
-22. Riammissione a prestare servizio militare di un escluso giusta la LM o il Codice penale militare
-
-Organo incaricato dell’amministrazione o TCC
-
 PISA
 
-1
+Esecuzione
+
+Colonna n. 3
+
+511.22
+
+115
+
+più della metà. Se un servizio è compiuto parzialmente, occorre indicare il totale di giorni da compiere e i giorni computabili effettivamente prestati (art. 8 della
+legge federale del 12 giugno 1959 sulla tassa d’esenzione dal servizio militare; RS 661).
+
+1) Se una formazione non è assegnata a un Cantone, l’avviso avviene da parte dell’organo incaricato dell’amministrazione o dal tenitore del controllo di corpo.
+2) Sono considerati non compiuti o mancati secondo il diritto della tassa d’esenzione dall’obbligo militare tutti i servizi di cui l’assoggettato non ha compiuto per
+
+Colonna n. 2
+
+Colonna n. 1
+
+Ordinanza sui controlli militari
+
+Gr pers Es
+Gr pers Es
+Gr pers Es
+Gr pers Es
+Autorità militare
+del Cantone d’origine
+Autorità militare
+del Cantone d’origine
+Autorità militare
+del Cantone di domicilio
 
 23. Revoca di una non incorporazione di un cittadino con la
 doppia cittadinanza
 
-Gr pers Es
-
-PISA
-
-1o2
-
 24. Militari messi a disposizione secondo l’articolo 61 LM
-
-Gr pers Es
-
-PISA
-
-1
 
 25. Ammissione al servizio civile secondo l’articolo 10 LSC
 
-Gr pers Es
-
-PISA
-
-1o2
-
 26. Inizio e fine dell’esecuzione della pena
-
-Gr pers Es
-
-Gr pers Es
-
-1
 
 27. Cambiamento della cittadinanza di assoggettati all’obbligo
 di pagare la tassa d’esenzione notificati presso una rappresentanza svizzera
 
+28. Svincolo dalla cittadinanza svizzera
+
+29. Morte di un assoggettato all’obbligo di pagare la tassa
+d’esenzione, domiciliato in Svizzera
+
+116
+
+31. Invio del libretto di servizio
+
+Il libretto di servizio, se possibile, è allegato agli avvisi.
+
+Rappresentanza svizzera
+
+Gr pers Es
+
+Organo incaricato dell’amministrazione o TCC
+
+22. Riammissione a prestare servizio militare di un escluso giusta la LM o il Codice penale militare
+
+30. Morte di uno Svizzero all’estero (art. 66 cpv. 2 OCM)
+
+PISA
+
+Organo incaricato dell’amministrazione o TCC
+
+21. Revoca dell’esenzione dal servizio secondo l’articolo 18 LM
+
+Rappresentanza svizzera
+e Gr pers Es
+
+Autorità militare
+del Cantone di domicilio
+
 Autorità militare
 del Cantone d’origine
 
 PISA
 
-2
+PISA
 
-28. Svincolo dalla cittadinanza svizzera
+PISA
 
-Autorità militare
-del Cantone d’origine
+PISA
 
-Autorità militare
-del Cantone d’origine
+PISA
+
+Esecuzione
+
+Responsabile
+
+Avviso
+
+Colonna n. 3
+
+Colonna n. 2
+
+Colonna n. 1
+
+Obbligo militare
 
 1o2
-
-29. Morte di un assoggettato all’obbligo di pagare la tassa
-d’esenzione, domiciliato in Svizzera
-
-Autorità militare
-del Cantone di domicilio
-
-Autorità militare
-del Cantone di domicilio
 
 1
 
-Rappresentanza svizzera
+1o2
 
-Rappresentanza svizzera
-e Gr pers Es
+2
+
+1
 
 1o2
 
-30. Morte di uno Svizzero all’estero (art. 66 cpv. 2 OCM)
-31. Invio del libretto di servizio
+1
 
-109
+1o2
 
-Il libretto di servizio, se
-possibile, è allegato agli avvisi.
+1
+
+1o2
+
+ATEO competente
+secondo numero .....
+
+Colonna n. 4
 
 511.22
-Obbligo militare
+
+511.22
+
+Ordinanza sui controlli militari
 
 Appendice 15
 (art. 96)
@@ -10203,11 +10695,11 @@ Esenzione dal servizio con l’indicazione della data della decisione e del nume
 Per le reclute, inoltre:
 i dati del reclutamento secondo l’appendice 10
 
-110
-
-Ordinanza sui controlli militari
+117
 
 511.22
+
+Obbligo militare
 
 Appendice 16
 (art. 97)
@@ -10225,11 +10717,11 @@ della Posta da campo
 9. Grado
 10. Prestazioni di servizio dell’anno in corso
 
-111
+118
+
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 Appendice 17
 (art. 98)
@@ -10255,11 +10747,11 @@ del comandante o del superiore che deve qualificare
 17. Dispensa dal servizio d’appoggio e dal servizio attivo con l’indicazione della
 data della decisione
 
-112
-
-Ordinanza sui controlli militari
+119
 
 511.22
+
+Obbligo militare
 
 Appendice 18
 (art. 106)
@@ -10278,11 +10770,11 @@ Dati concernenti le sentenze dei tribunali civili
 11. Data della sentenza
 12. Cantone incaricato dell’esecuzione della pena
 
-113
+120
+
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 Appendice 19
 (art. 120)
@@ -10314,21 +10806,16 @@ Funzione militare
 Appartenenza a un’Arma, a un servizio ausiliario, a un servizio o allo Stato
 maggiore generale
 
-114
+121
 
 511.22
 
-Ordinanza sui controlli militari
+Obbligo militare
 
 Appendice 20
 (art. 120)
 
 Dati che possono essere comunicati ai mass media
-
-22
-23
-24
-
 1.
 
 Cognome
@@ -10352,25 +10839,29 @@ maggiore generale
 
 6.
 
-Incorporazione22
+Incorporazione25
 
 7.
 
-Funzione23
+Funzione26
 
 8.
 
-Indicazioni sulla carriera civile e militare24
+Indicazioni sulla carriera civile e militare27
+
+25
+26
+27
+
+122
 
 Soltanto per i comandanti di corpi di truppa e per gli alti ufficiali superiori.
 Soltanto per i comandanti di corpi di truppa e per gli alti ufficiali superiori.
 Soltanto per gli alti ufficiali superiori.
 
-115
-
 511.22
 
-Obbligo militare
+Ordinanza sui controlli militari
 
 Appendice 21
 (art. 123)
@@ -10382,7 +10873,7 @@ Sotto forma dell’elenco PISA «L710» con i dati seguenti:
 3. Nome
 4. Indirizzo di residenza
 5. Professione esercitata
-6. Esenzione dal reclutamento secondo gli articoli 1 bis OM e 8 LM
+6. Esenzione dal reclutamento secondo gli articoli 1bis OM e 8 LM
 7. Esenzione dall’obbligo di prestare servizio militare secondo gli articoli 1bis
 OM e 49 LM
 8. Arma, servizio ausiliario, servizio o appartenenza allo Stato maggiore generale
@@ -10406,11 +10897,11 @@ servizio militare
 24. Morte di assoggettati all’obbligo di notificazione
 25. Dati dello stato di servizio (mediante custodia dello stato di servizio)
 
-116
+123
 
 511.22
 
-Ordinanza sui controlli militari
+Obbligo militare
 
 Appendice 22
 (art. 125)
@@ -10437,7 +10928,7 @@ primo matrimonio se esso era diverso
 17. Organo incaricato dell’amministrazione
 18. Cantone al quale è stato assegnato il reclutato in vista della sua chiamata alla
 scuola reclute
-19. Esenzione dal reclutamento giusta gli articoli 1 bis OM e 8 LM
+19. Esenzione dal reclutamento giusta gli articoli 1bis OM e 8 LM
 20. Data della scuola reclute
 21. Assegnazione a una scuola reclute
 22. Esenzione dall’obbligo di prestare servizio militare secondo gli articoli 1bis
@@ -10448,11 +10939,11 @@ OM e 49 LM
 26. Stato maggiore generale con la data dell’ammissione
 27. Funzione con la data della nomina
 28. Istruzione militare speciale
-117
+124
+
+Ordinanza sui controlli militari
 
 511.22
-
-Obbligo militare
 
 29. Licenza di condurre militare
 30. Certificati militari d’idoneità e di qualificazione
@@ -10469,8 +10960,7 @@ Obbligo militare
 41. Assegnazione alla categoria dei cittadini con doppia cittadinanza non incorporati
 42. Messa a disposizione secondo gli articoli 52 OM e 61 LM
 43. Ammissione al servizio civile giusta l’articolo 10 LSC
-44. Mantenimento nell’esercito dopo il compimento dell’obbligo di prestare
-servizio militare
+44. Mantenimento nell’esercito dopo il compimento dell’obbligo di prestare servizio militare
 45. Decisioni delle commissioni per la visita sanitaria
 46. Dati dello stato di servizio (mediante la custodia dello stato di servizio)
 47. Svincolo dalla cittadinanza svizzera
@@ -10486,4 +10976,10 @@ servizio militare
 57. Malattia grave
 58. Avviso di disperso
 
-118
+125
+
+511.22
+
+126
+
+Obbligo militare
