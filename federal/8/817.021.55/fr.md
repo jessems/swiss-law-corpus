@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329"
 title: "Ordonnance du DFI du 26 juin 1995 sur la valeur nutritive (ONutr)"
 short: "ONutr"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20040501-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la valeur nutritive1
 817.021.55
 
 (ONutr)
-du 26 juin 1995 (Etat le 2 mars 2004)
+du 26 juin 1995 (Etat le 29 juin 2004)
 
 Le Département fédéral de l’intérieur,
 vu les art. 6 et 36, al. 3, de l’ordonnance du 1er mars 19952 sur les denrées
@@ -112,6 +112,7 @@ Indications admises
 
 permis de donner des indications sur la valeur énergétique et sur les nutriments d’un
 aliment.
+
 2 Elles peuvent être complétées par des indications relatives à la teneur de l’aliment
 
 en amidon, en polyols et en cholestérol, ainsi qu’en acides gras mono-insaturés ou
@@ -213,10 +214,11 @@ raux ou des substances qui appartiennent à l’un ou à l’autre des groupes d
 
 Police des denrées alimentaires et de divers objets usuels
 
-3 Lorsqu’il est fait mention à des fins publicitaires de la teneur d’un aliment en acides gras mono-insaturés ou polyinsaturés, ou en cholestérol, il y a lieu d’indiquer
+3 Lorsqu’il est fait mention à des fins publicitaires de la teneur d’un aliment en aci-
+
+des gras mono-insaturés ou polyinsaturés, ou en cholestérol, il y a lieu d’indiquer
 également la teneur en acides gras saturés; cette mention n’entraîne toutefois pas
 l’obligation de déclarer la valeur nutritive au sens de l’art. 4, al. 1, let. b.
-
 Art. 75
 
 Calcul de la valeur énergétique
@@ -273,7 +275,6 @@ cholestérol
 milligramme (mg).
 
 2 La valeur énergétique et la teneur en nutriments ou leurs composants doivent être
-
 indiquées par 100 g ou 100 ml. En sus, elles peuvent l’être par ration quantifiée sur
 l’étiquette, ou par portion à condition que le nombre de portions contenues dans
 l’emballage soit indiqué.
@@ -298,9 +299,9 @@ Valeur nutritive
 
 ODAl) ainsi que les préparations à base de céréales et les aliments pour nourrissons
 et enfants en bas âge (art. 183 ODAl), il est permis de renoncer à l’information relative aux vitamines et aux sels minéraux exprimée en pourcentage de l’apport journalier recommandé.7
-5 Concernant les compléments alimentaires (art. 184b ODAl), la valeur nutritive doit
-être indiquée non seulement selon les al. 2 et 3, mais aussi par rapport à la portion
-considérée (p. ex. par comprimé).8
+5 Concernant les compléments alimentaires (art. 184b ODAl), les indications requi-
+
+ses aux al. 2 et 3 doivent être exprimées par ration journalière.8
 
 Section 3:
 Addition aux aliments de substances essentielles ou physiologiquement
@@ -324,12 +325,14 @@ d’augmenter la teneur initiale en vitamines d’une ration quotidienne jusqu�
 de l’apport journalier recommandé. Le surdosage maximal autorisé est de 100 %
 pour la vitamine A, et de 50 % pour la vitamine D.
 4 Pour les aliments spéciaux visés aux art. 184 et 184b ODAl, la teneur en vitamines
+
 peut être augmentée jusqu’au triple de l’apport journalier recommandé. L’adjonction
 des vitamines A et D est régie par l’al. 3.
 5 L’Office fédéral de la santé publique peut, sur demande, autoriser l’adjonction
 
 d’autres substances essentielles ou physiologiquement utiles.12 Il examine l’innocuité, l’utilité de ces additions ainsi que l’étiquetage et les allégations nutritionnelles.
 Les dispositions de l’art. 3, al. 3, 4 et 6 à 8 ODAl sont applicables par analogie.
+
 7
 
 8
@@ -341,8 +344,8 @@ Les dispositions de l’art. 3, al. 3, 4 et 6 à 8 ODAl sont applicables par ana
 Introduit par le ch. I de l’O du DFI du 30 janv. 1998 (RO 1998 294). Nouvelle teneur
 selon le ch. I de l’O du DFI du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 777).
-Introduit par le ch. I de l’O du DFI du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 777).
+Introduit par le ch. I de l’O du DFI du 27 mars 2002 (RO 2002 777). Nouvelle teneur
+selon le ch. I de l'O du DFI du 7 juin 2004 (RO 2004 3043).
 Nouvelle teneur selon le ch. I de l’O du DFI du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 777).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depuis le
@@ -364,11 +367,13 @@ Addition de substances au sel comestible et à l’eau de boisson
 1 L’addition de fluorure, d’iodure ou d’iodate au sel comestible et de fluorure à l’eau
 
 potable est autorisée pour autant qu’elle se justifie au plan de la santé publique.13
+
 2 Le sel comestible au sens de l’al. 1 doit contenir, par kg, 20 à 30 mg d’iodure ou
 
 d’iodate, calculé en iode, ou 250 mg de fluorure calculé en fluor. L’eau potable au
 sens de l’al. 1 doit contenir, par litre, au maximum 1 mg de fluorure calculé en
 fluor.14
+
 3 Pour le sel comestible, les mentions suivantes sont admises:
 
 a.
@@ -386,6 +391,7 @@ Etiquetage
 1 Toute addition de substances essentielles ou physiologiquement utiles doit être si-
 
 gnalée dans la composition d’un aliment.
+
 2 La teneur en vitamines déclarée ne doit pas être supérieure à l’apport journalier
 
 recommandé, même en cas de surdosage au sens de l’art. 9, al. 3. Dans le cas des
@@ -435,13 +441,19 @@ Les denrées alimentaires peuvent encore être fabriquées, importées et étiqu
 selon l’ancien droit jusqu’au 30 avril 2004. Passé ce délai, elles peuvent encore être
 remises au consommateur jusqu’à l’expiration du délai de conservation.
 
+Disposition finale de la modification du 7 juin 200421
+Les denrées alimentaires peuvent encore être remises aux consommateurs selon
+l’ancien droit jusqu’au 31 décembre 2005.
+
 18
 19
 20
+21
 
 RO 1998 294
 RO 1995 3329
 RO 2002 777
+RO 2004 3043
 
 7
 
@@ -449,7 +461,7 @@ RO 2002 777
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 121
+Annexe 122
 (art. 5, al. 2, 8, al. 3 et 9, al. 1 et 2)
 
 Apports journaliers recommandés
@@ -504,7 +516,7 @@ Sélénium
 150
 50
 
-21
+22
 
 8
 
@@ -536,7 +548,7 @@ Nouvelle teneur selon le ch. II de l’O du DFI du 15 déc. 2003, en vigueur dep
 Valeur nutritive
 
 817.021.55
-Annexe 222
+Annexe 223
 (art. 5, al. 2, et 9, al. 2)
 
 Rations quotidiennes
@@ -570,7 +582,7 @@ Articles de confiserie
 Thé, infusions de plantes ou de fruits et
 boissons chaudes analogues
 
-22
+23
 
 Ration quotidienne en g
 
