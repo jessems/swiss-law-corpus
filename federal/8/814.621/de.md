@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/299"
 title: "Verordnung vom 5. Juli 2000 über Getränkeverpackungen (VGV)"
 short: "VGV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-299-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-299-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung
 814.621
 
 (VGV)
-vom 5. Juli 2000 (Stand am 8. August 2000)
+vom 5. Juli 2000 (Stand am 16. Oktober 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30a Buchstabe b, 30b Absatz 2, 30d, 32abis, 39 Absatz 1
 und 46 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19831,
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19952 über die technischen Handelshemmnisse,
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19952 über
+die technischen Handelshemmnisse,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -49,7 +50,10 @@ Begriffe
 1 Als Mehrwegverpackungen gelten Getränkeverpackungen, die zur Wiederbefül-
 
 lung vorgesehen sind.
-2 Als Einwegverpackungen gelten Getränkeverpackungen, die nicht zur Wiederbefüllung vorgesehen sind.
+2 Als
+
+Einwegverpackungen gelten Getränkeverpackungen, die nicht zur Wiederbefüllung vorgesehen sind.
+
 3 Als Verwertung von Getränkeverpackungen gilt die Herstellung neuer Verpackun-
 
 gen oder anderer Produkte aus gebrauchten Verpackungen.
@@ -97,7 +101,8 @@ Pfandpflicht bei Mehrwegverpackungen
 
 1 Händler, Hersteller und Importeure, die Getränke in Mehrwegverpackungen an
 
-Verbraucher abgeben, müssen ein Pfand erheben. Sie müssen Mehrwegverpackungen, die sie in ihrem Sortiment führen, gegen Rückerstattung des Pfandes zurücknehmen.
+Verbraucher abgeben, müssen ein Pfand erheben. Sie müssen Mehrwegverpackungen, die sie in ihrem Sortiment führen, gegen Rückerstattung des Pfandes
+zurücknehmen.
 2 Von diesen Pflichten befreit sind:
 
 a.
@@ -120,7 +125,12 @@ Pfandpflicht bei Einwegverpackungen aus PVC
 Hersteller und Importeure, die Getränke in Einwegverpackungen aus
 PVC an Verbraucher abgeben, müssen ein Pfand erheben. Sie müssen Einwegverpackungen aus PVC, die sie in ihrem Sortiment führen, gegen Rückerstattung des
 Pfandes zurücknehmen und auf eigene Rechnung der Verwertung zuführen.
-2 Von diesen Pflichten befreit sind Inhaber von Restaurationsbetrieben, die das Einsammeln der Einwegverpackungen aus PVC sicherstellen.
+
+2 Von
+
+diesen Pflichten befreit sind Inhaber von Restaurationsbetrieben, die das
+Einsammeln der Einwegverpackungen aus PVC sicherstellen.
+
 3 Das Pfand beträgt für alle Einwegverpackungen aus PVC mindestens 30 Rappen.
 
 2
@@ -153,9 +163,9 @@ c.
 in den Verkaufsstellen an gut sichtbarer Stelle deutlich darauf hinweisen,
 dass sie solche Einwegverpackungen zurücknehmen.
 
-2 Vorbehalten bleiben besondere Massnahmen des Eidgenössischen Departementes
-für Umwelt, Verkehr, Energie und Kommunikation (UVEK) nach Artikel 8.
+2 Vorbehalten bleiben besondere Massnahmen des Eidgenössischen Departements
 
+für Umwelt, Verkehr, Energie und Kommunikation (UVEK) nach Artikel 8.
 Art. 8
 
 Massnahmen bei ungenügender Verwertungsquote
@@ -165,8 +175,9 @@ Massnahmen bei ungenügender Verwertungsquote
 soll je mindestens 75 Prozent betragen. Die Verwertungsquote eines Verpackungsmaterials ist der prozentuale Anteil der während eines Kalenderjahres verwerteten
 Verpackungen am gesamten für die Verwendung im Inland abgegebenen Gewicht
 der Einwegverpackungen aus diesem Material.
-2 Wenn die Verwertungsquote nicht erreicht wird, kann das UVEK Händler, Hersteller und Importeure verpflichten:
+2 Wenn die Verwertungsquote nicht erreicht wird, kann das UVEK Händler, Herstel-
 
+ler und Importeure verpflichten:
 a.
 
 auf Einwegverpackungen aus den betroffenen Materialien ein Mindestpfand
@@ -181,10 +192,15 @@ c.
 
 die zurückgenommenen Verpackungen auf eigene Rechnung der Verwertung zuzuführen.
 
-3 Das UVEK kann die Pfandpflicht auf diejenigen Verpackungen einschränken, welche die wesentliche Ursache für die ungenügende Verwertungsquote bilden. Es kann
-Ausnahmen von der Pfandpflicht festlegen, wenn die Verwertung der Verpackungen
-auf andere Weise sichergestellt ist.
-4 Geben Hersteller und Importeure jährlich mehr als 100 t verwertbare Einwegverpackungen aus einem anderen Verpackungsmaterial als Glas, PET, Aluminium oder
+3 Das
+
+UVEK kann die Pfandpflicht auf diejenigen Verpackungen einschränken,
+welche die wesentliche Ursache für die ungenügende Verwertungsquote bilden. Es
+kann Ausnahmen von der Pfandpflicht festlegen, wenn die Verwertung der Verpackungen auf andere Weise sichergestellt ist.
+
+4 Geben Hersteller und Importeure jährlich mehr als 100 t verwertbare Einwegver-
+
+packungen aus einem anderen Verpackungsmaterial als Glas, PET, Aluminium oder
 PVC ab, so kann das UVEK auch für dieses eine Mindestverwertungsquote und
 Massnahmen nach Absatz 2 festlegen.
 
@@ -200,10 +216,12 @@ Art. 9
 
 Gebührenpflicht
 
-1 Hersteller, die leere Getränkeverpackungen aus Glas für die Verwendung im Inland
+1 Hersteller,
 
-abgeben und Importeure, die solche Verpackungen einführen, müssen für diese einer
-vom Bundesamt für Umwelt, Wald und Landschaft (BUWAL) beauftragten Organisation (Organisation) eine vorgezogene Entsorgungsgebühr (Gebühr) entrichten.
+die leere Getränkeverpackungen aus Glas für die Verwendung im
+Inland abgeben und Importeure, die solche Verpackungen einführen, müssen für
+diese einer vom Bundesamt für Umwelt (BAFU)3 beauftragten Organisation (Organisation) eine vorgezogene Entsorgungsgebühr (Gebühr) entrichten.
+
 2 Die Gebührenpflicht gilt auch für Importeure, die befüllte Getränkeverpackungen
 
 aus Glas einführen.
@@ -215,7 +233,8 @@ Hersteller und Importeure, die Getränkeverpackungen mit einem Füllvolumen von 
 
 b.
 
-Hersteller und Importeure, die pro Kalenderhalbjahr weniger als 1000 Getränkeverpackungen abgeben oder einführen.
+Hersteller und Importeure, die pro Kalenderhalbjahr weniger als 1000
+Getränkeverpackungen abgeben oder einführen.
 
 Art. 10
 
@@ -236,29 +255,39 @@ Mitteilungspflicht und Fälligkeit
 
 1 Gebührenpflichtige müssen der Organisation spätestens 30 Tage nach Ablauf eines
 
-Kalenderhalbjahres die Anzahl der gebührenbelasteten Getränkeverpackungen mitteilen, die sie während dieses Zeitraumes abgegeben oder eingeführt haben. Sie gliedern die Angaben nach den Vorgaben der Organisation und nach der Gebührenhöhe.
+Kalenderhalbjahres die Anzahl der gebührenbelasteten Getränkeverpackungen
+mitteilen, die sie während dieses Zeitraumes abgegeben oder eingeführt haben. Sie
+gliedern die Angaben nach den Vorgaben der Organisation und nach der Gebührenhöhe.
 2 Die
 
-Gebühr für die während eines Kalenderhalbjahres abgegebenen oder eingeführten Verpackungen wird jeweils 60 Tage nach dessen Ablauf fällig. Bei verspäteter Zahlung ist ein Verzugszins geschuldet; auf Vorauszahlungen kann die Organisation einen Vergütungszins gewähren.
+Gebühr für die während eines Kalenderhalbjahres abgegebenen oder eingeführten Verpackungen wird jeweils 60 Tage nach dessen Ablauf fällig. Bei verspäteter Zahlung ist ein Verzugszins geschuldet; auf Vorauszahlungen kann die
+Organisation einen Vergütungszins gewähren.
 
 3 Überträgt die Organisation die Erhebung der Gebühr der Eidgenössischen Zoll-
 
 verwaltung, so gilt für die Erhebung, die Fälligkeit und die Zinsen sinngemäss die
 Zollgesetzgebung.
+
+3
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Getränkeverpackungen
+
 Art. 12
+
+814.621
 
 Verwendung der Gebühr
 
 Die Organisation muss die Gebühr für folgende Tätigkeiten verwenden:
 a.
 
-4
-
 die Sammlung und den Transport von Altglas;
-
-Getränkeverpackungen
-
-814.621
 
 b.
 
@@ -270,10 +299,9 @@ das Reinigen und Aufbereiten von Glasscherben zur Herstellung von Verpackungen u
 
 d.
 
-die Information, insbesondere zur Förderung der Wiederverwendung und
-der Verwertung von Getränkeverpackungen aus Glas; für die Information
-dürfen höchstens 10 Prozent der jährlichen Gebühreneinnahmen verwendet
-werden;
+die Information, insbesondere zur Förderung der Wiederverwendung und der
+Verwertung von Getränkeverpackungen aus Glas; für die Information dürfen
+höchstens 10 Prozent der jährlichen Gebühreneinnahmen verwendet werden;
 
 e.
 
@@ -281,7 +309,7 @@ die Rückerstattung von Gebühren (Art. 14);
 
 f.
 
-ihre eigenen Tätigkeiten im Rahmen des Auftrages des BUWAL.
+ihre eigenen Tätigkeiten im Rahmen des Auftrages des BAFU.
 
 Art. 13
 
@@ -290,9 +318,13 @@ Zahlungen an Dritte
 1 Wer
 
 Zahlungen der Organisation für Tätigkeiten nach Artikel 12 beansprucht,
-muss dieser bis spätestens 31. März des nachfolgenden Jahres ein begründetes Gesuch einreichen. Die Organisation kann die Angaben bestimmen, welche die Gesuche enthalten müssen.
+muss dieser bis spätestens 31. März des nachfolgenden Jahres ein begründetes
+Gesuch einreichen. Die Organisation kann die Angaben bestimmen, welche die
+Gesuche enthalten müssen.
 
-2 Die Organisation leistet Zahlungen an Dritte nur, soweit diese die Tätigkeiten wirtschaftlich und sachgemäss ausführen. Sie kann zu diesem Zweck Abklärungen
+2 Die Organisation leistet Zahlungen an Dritte nur, soweit diese die Tätigkeiten
+
+wirtschaftlich und sachgemäss ausführen. Sie kann zu diesem Zweck Abklärungen
 durchführen.
 3 Die Organisation leistet Zahlungen für Tätigkeiten nach Artikel 12 Buchstaben a–d
 
@@ -305,9 +337,9 @@ Rückerstattung
 1 Wer Getränkeverpackungen, auf denen eine Gebühr entrichtet worden ist, expor-
 
 tiert, hat auf begründetes Gesuch hin Anspruch auf Rückerstattung der Gebühr.
-2 Beträgt der Rückerstattungsanspruch weniger als 25 Franken, so wird er nicht aus-
+2 Beträgt der Rückerstattungsanspruch weniger als 25 Franken, so wird er nicht
 
-bezahlt.
+ausbezahlt.
 3 Gesuche um Rückerstattung der Gebühr können bei der Organisation für jedes
 
 Kalenderhalbjahr eingereicht werden, müssen aber spätestens bis 31. März des nachfolgenden Jahres gestellt werden.
@@ -315,14 +347,9 @@ Art. 15
 
 Organisation
 
-1 Das BUWAL beauftragt eine geeignete private Organisation mit der Erhebung, der
+1 Das BAFU beauftragt eine geeignete private Organisation mit der Erhebung, der
 
 Verwaltung und der Verwendung der Gebühr. Die Organisation darf keine wirtschaftlichen Interessen im Zusammenhang mit der Herstellung, der Ein- oder Ausfuhr, der Abgabe oder der Entsorgung von Getränkeverpackungen wahrnehmen.
-2 Das BUWAL schliesst mit der Organisation jeweils für längstens fünf Jahre einen
-
-Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
-für ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und
-Folgen einer vorzeitigen Vertragsauflösung.
 
 5
 
@@ -330,9 +357,14 @@ Folgen einer vorzeitigen Vertragsauflösung.
 
 Schutz des ökologischen Gleichgewichts
 
-3 Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss ih-
+2 Das BAFU schliesst mit der Organisation jeweils für längstens fünf Jahre einen
 
-nen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
+Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
+für ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und
+Folgen einer vorzeitigen Vertragsauflösung.
+3 Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss
+
+ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
 4 Sie kann mit der Eidgenössischen Zollverwaltung die Erhebung der Gebühr bei der
 
 Einfuhr vereinbaren. Die Eidgenössische Zollverwaltung kann sich dabei verpflichten, der Organisation die Angaben in den Zolldeklarationen sowie weitere Feststellungen im Zusammenhang mit der Ein- oder Ausfuhr von Getränkeverpackungen
@@ -344,13 +376,13 @@ Art. 16
 
 Aufsicht über die Organisation
 
-1 Das BUWAL beaufsichtigt die Organisation. Es kann ihr Weisungen erteilen, ins-
+1 Das BAFU beaufsichtigt die Organisation. Es kann ihr Weisungen erteilen, insbe-
 
-besondere über die Verwendung der Gebühr.
-2 Die Organisation muss dem BUWAL alle erforderlichen Auskünfte erteilen sowie
+sondere über die Verwendung der Gebühr.
+2 Die Organisation muss dem BAFU alle erforderlichen Auskünfte erteilen sowie
 
 Akteneinsicht gewähren.
-3 Sie muss dem BUWAL jährlich bis spätestens am 31. Mai einen Bericht über ihre
+3 Sie muss dem BAFU jährlich bis spätestens am 31. Mai einen Bericht über ihre
 
 Tätigkeiten im Vorjahr einreichen. Dieser Bericht muss insbesondere enthalten:
 a.
@@ -370,7 +402,7 @@ d.
 eine Aufstellung über die Verwendung der Gebühr nach Betrag, Zweck und
 Empfänger.
 
-4 Das BUWAL veröffentlicht den Bericht; vorbehalten sind Angaben, die unter das
+4 Das BAFU veröffentlicht den Bericht; vorbehalten sind Angaben, die unter das
 
 Geschäfts- oder Fabrikationsgeheimnis fallen oder Rückschlüsse darauf ermöglichen.
 Art. 17
@@ -380,26 +412,29 @@ Verfahren und Rechtspflege
 1 Über Gesuche um Rückerstattung der Gebühr (Art. 14) und Zahlungen an Dritte
 
 (Art. 13) entscheidet die Organisation durch Verfügung.
-2 Gegen Verfügungen der Organisation kann beim UVEK Beschwerde geführt wer-
+2 Gegen
 
-den.
+werden.
+
+6
+
+Verfügungen der Organisation kann beim UVEK Beschwerde geführt
+
+Getränkeverpackungen
+
+814.621
 
 5. Abschnitt: Mitteilungspflichten
 Art. 18
 
 Herstellung und Import
 
-Hersteller und Importeure von Getränken müssen dem BUWAL nach dessen Vorgaben jeweils bis Ende Februar mitteilen:
-
-6
-
-Getränkeverpackungen
-
-814.621
-
+Hersteller und Importeure von Getränken müssen dem BAFU nach dessen Vorgaben
+jeweils bis Ende Februar mitteilen:
 a.
 
-das im Vorjahr für den Inlandverbrauch hergestellte oder eingeführte Getränkevolumen, aufgegliedert nach Mehrweg- und Einwegverpackungen,
+das im Vorjahr für den Inlandverbrauch hergestellte oder eingeführte
+Getränkevolumen, aufgegliedert nach Mehrweg- und Einwegverpackungen,
 nach Verpackungsmaterialien und Getränkearten;
 
 b.
@@ -412,15 +447,15 @@ Art. 19
 
 Rücknahme und Verwertung
 
-1 Händler, Hersteller und Importeure, die verpflichtet sind, Einwegverpackungen zu-
+1 Händler, Hersteller und Importeure, die verpflichtet sind, Einwegverpackungen
 
-rückzunehmen (Art. 6 Abs. 1, Art. 7 Abs. 1, Art. 8 Abs. 2), müssen dem BUWAL
+zurückzunehmen (Art. 6 Abs. 1, Art. 7 Abs. 1, Art. 8 Abs. 2), müssen dem BAFU
 jeweils bis Ende Februar für das Vorjahr das Gewicht der zurückgenommenen und
 der verwerteten Verpackungen mitteilen. Die Angaben sind nach den Verpackungsmaterialien aufzugliedern.
 2 Wer
 
 gewerbsmässig Getränkeverpackungen verwertet, zur Verwertung einführt
-oder ausführt, muss dem BUWAL für jedes Verpackungsmaterial jeweils bis Ende
+oder ausführt, muss dem BAFU für jedes Verpackungsmaterial jeweils bis Ende
 Februar für das Vorjahr das Gewicht, die Verwertungsunternehmung und die Art der
 Verwertung mitteilen.
 Art. 20
@@ -430,8 +465,8 @@ Mitteilung an private Meldestellen
 1 Mitteilungspflichtige können die Angaben auch bis Ende Februar privaten Melde-
 
 stellen mitteilen. In diesem Fall müssen sie dafür sorgen, dass die Meldestellen die
-Angaben zusammenfassen und dem BUWAL jeweils bis Ende April mitteilen.
-2 Das BUWAL ist berechtigt, alle Einzelmeldungen einzusehen.
+Angaben zusammenfassen und dem BAFU jeweils bis Ende April mitteilen.
+2 Das BAFU ist berechtigt, alle Einzelmeldungen einzusehen.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -443,19 +478,12 @@ Art. 22
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 22. August 19903 über Getränkeverpackungen wird aufgeho-
+1 Die Verordnung vom 22. August 19904 über Getränkeverpackungen wird aufgeho-
 
 ben.
-2 Der Anhang 4.10 (Batterien und Akkumulatoren) der Stoffverordnung vom 9. Juni
-
-19864 wird wie folgt geändert:
-Ziff. 64 Abs. 4
-Aufgehoben
-3
 4
 
 [AS 1990 1480, 1995 5505, 1998 832]
-SR 814.013. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 7
 
@@ -463,6 +491,11 @@ SR 814.013. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Schutz des ökologischen Gleichgewichts
 
+2 Der Anhang 4.10 (Batterien und Akkumulatoren) der Stoffverordnung vom 9. Juni
+
+19865 wird wie folgt geändert:
+Ziff. 64 Abs. 4
+Aufgehoben
 Ziff. 66a
 ...
 Art. 23
@@ -470,8 +503,22 @@ Art. 23
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2001 in Kraft.
-2 Das UVEK legt das Inkrafttreten der Artikel 9–14, 16 und 17 gleichzeitig mit dem
+2 Das UVEK legt das Inkrafttreten der Artikel 9–14, 16 und 176 gleichzeitig mit dem
 
-Erlass der Verordnung über die Höhe der vorgezogenen Entsorgungsgebühr für Getränkeverpackungen aus Glas (Art. 10 Abs. 2) fest.
+Erlass der Verordnung über die Höhe der vorgezogenen Entsorgungsgebühr für
+Getränkeverpackungen aus Glas (Art. 10 Abs. 2) fest.
+
+5
+
+6
 
 8
+
+[AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678, 1995 1491
+Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697 Ziff. II 1, 1998 2009 2863
+Anhang 5 Ziff. 3, 1999 39 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9, 2001 522 Anhang
+Ziff. 2 1758 3294 Ziff. II 6, 2003 940 Ziff. I, II 1345 5421 Ziff. II 2, 2004 3209 4037 Ziff.
+I 7. AS 2005 2695 Ziff. I 1]
+Gemäss Art. 2 der V über die Höhe der vorgezogenen Entsorgungsgebühr für
+Getränkeverpackungen aus Glas vom 7. Sept. 2001, in Kraft seit 1. Jan. 2002
+(SR 814.621.4).
