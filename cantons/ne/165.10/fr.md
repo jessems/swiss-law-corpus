@@ -1,0 +1,932 @@
+---
+jurisdiction: "NE"
+number: "165.10"
+title: "Loi sur la profession d'avocat ou d'avocate"
+lang: "fr"
+version: "2002-06-01"
+source: "https://www.lexfind.ch/tolv/60887/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11522"
+format: "pdf"
+---
+
+165.10
+19
+juin
+2002
+
+Loi
+sur la profession d'avocat ou d'avocate (LAv)
+
+Le Grand Conseil de la République et Canton de Neuchâtel,
+vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
+du 23 juin 20001);
+vu les articles 26 et 55 de la Constitution de la République et Canton de
+Neuchâtel, du 24 septembre 20002);
+sur la proposition du Conseil d'Etat, du 8 mai 2002,
+décrète:
+
+CHAPITRE PREMIER
+Dispositions générales
+Champ
+d'application
+
+Article premier La présente loi règle l'exercice de la profession d'avocat et
+d'avocate dans le cadre du monopole qu'elle institue dans les limites du droit
+fédéral et international.
+
+Monopole
+
+Art. 2 1Les avocat-e-s titulaires d'un brevet cantonal inscrit-e-s à un registre
+cantonal et les avocat-e-s ressortissant-e-s d'un Etat membre de l'Union
+Européenne (UE) et de l'Association européenne de libre-échange
+(Convention AELE) habilités à exercer dans leur Etat de provenance et
+remplissant les conditions fixées par la LLCA, peuvent seul-e-s recevoir le
+mandat d'assister et de représenter les parties devant les juridictions
+cantonales.
+2
+
+Les exceptions prévues par la loi sont réservées.
+
+Avocat-e au
+barreau
+neuchâtelois
+
+Art. 3 L'avocat-e inscrit-e au rôle officiel du barreau neuchâtelois peut seul-e
+se prévaloir du titre d'avocat-e au barreau neuchâtelois.
+
+Consultation
+
+Art. 4 Le Tribunal cantonal et les avocat-e-s au barreau neuchâtelois par
+leurs associations professionnelles se consultent et s'informent régulièrement.
+
+CHAPITRE 2
+Autorités d'application et de nomination
+Conseil d'Etat
+
+Art. 5 Le Conseil d'Etat est l'autorité compétente pour:
+a) arrêter les dispositions nécessaires à l'exécution de la présente loi;
+
+FO 2002 No 47
+1)
+RS 935.61
+2)
+RSN 101
+
+1
+
+165.10
+b) nommer l'autorité de surveillance des avocates et des avocats (ci-après:
+l'autorité de surveillance);
+c) nommer la commission d'examen des avocates et des avocats (ci-après: la
+commission d'examen);
+d) désigner le département compétent;
+e) délivrer le brevet d'avocat ou d'avocate;
+f) arrêter les divers émoluments et débours de chancellerie résultant de
+l'application de la présente loi;
+g) fixer le tarif des frais de plaideurs et plaideuses.
+Autorité de
+surveillance
+
+Art. 6 1Le Conseil d'Etat nomme, au début de chaque période législative, les
+membres de l'autorité de surveillance et leurs suppléantes ou suppléants.
+2
+
+Elle est composée d'un-e magistrat-e de l'ordre judiciaire qui la préside, d'un-e
+avocat-e inscrit-e au rôle officiel du barreau neuchâtelois et d'un-e
+représentant-e de l'administration cantonale.
+Commission
+d'examen
+
+Art. 7 Le Conseil d'Etat nomme, au début de chaque période législative, le
+président ou la présidente de la commission d'examen et douze membres
+choisis parmi les magistrat-e-s de l'ordre judiciaire, les professeur-e-s de droit
+de l'Université de Neuchâtel et les avocat-e-s inscrit-e-s au rôle officiel du
+barreau neuchâtelois.
+
+Département
+
+Art. 8 Le département désigné par le Conseil d'Etat assume les tâches
+dévolues à l'Etat en matière d'exercice de la profession d'avocat ou d'avocate.
+
+CHAPITRE 3
+Exercice de la profession d'avocat ou d'avocate
+Fonction
+
+Art. 9 L'avocat-e participe à l'administration de la justice.
+
+Mandat
+
+Art. 10
+
+1
+
+L'avocat-e assiste et représente ses client-e-s en justice.
+
+2
+
+En outre, l'avocat-e conseille ses client-e-s et exécute les mandats qu'elles ou
+ils lui confient pour la sauvegarde de leurs intérêts.
+Règles
+professionnelles
+
+Art. 11 L'avocat-e est soumis-e aux règles professionnelles établies par la
+LLCA.
+
+Stagiaire
+
+Art. 12 1L'avocat-e inscrit-e à un registre cantonal des avocates et des
+avocats peut, sous sa responsabilité, se faire représenter devant les tribunaux
+ou les autorités du canton par un avocat-stagiaire ou une avocate-stagiaire.
+2
+
+Cette faculté s'étend à la signature des actes cantonaux de procédure.
+
+Responsabilité
+
+2
+
+Art. 13 La responsabilité de l'avocat-e envers sa cliente ou son client relève
+du droit privé.
+
+165.10
+CHAPITRE 4
+Stage
+Conditions
+d'admission
+
+Art. 14 Pour être admis au stage d'avocat-e, il faut:
+a) être titulaire soit d'une licence ou d'un doctorat en droit d'une université
+suisse, soit d'un diplôme équivalent délivré par une université de l'un des
+Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle
+des diplômes;
+b) ne pas avoir échoué de manière définitive à l'examen du barreau dans un
+autre canton, dans un autre Etat membre de l'UE et de l'AELE, ou dans un
+autre Etat;
+c) avoir l'exercice des droits civils;
+d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits
+incompatibles avec l'exercice de la profession, dont l'inscription n'est pas
+radiée du casier judiciaire;
+e) ne pas se trouver en faillite ou en sursis concordataire et ne pas faire l'objet
+d'un acte de défaut de biens;
+f) justifier d'un maître ou d'une maîtresse de stage pratiquant depuis deux ans
+au moins.
+
+Autorisation de
+stage
+
+Art. 15 L'autorisation de stage est délivrée par le département.
+
+Durée du stage
+
+Art. 16 1En règle générale, le stage dure deux ans sans interruption. En cas
+de nécessité, l'autorité de surveillance peut autoriser l'accomplissement du
+stage à temps partiel en prolongeant sa durée en conséquence. Toutefois, le
+stage ne peut s'accomplir à un taux d'activité inférieur à 50%.
+2
+
+Il s'effectue durant dix-huit mois au moins auprès d'un, d'une ou de plusieurs
+avocat-e-s inscrit-e-s au rôle officiel du barreau neuchâtelois. Pour les six mois
+restants, il peut se faire auprès d'un-e magistrat-e de l'ordre judiciaire, du
+service juridique de l'Etat ou d'une commune, ou d'un autre organisme agréé
+par l'autorité de surveillance.
+3
+
+Celle-ci peut réduire de six mois au plus la durée du stage pour qui a exercé,
+durant une année au moins, une activité juridique utile à la formation de
+l'avocat-e, mais la durée du stage auprès d'un-e avocat-e inscrit-e au rôle
+officiel du barreau ne saurait être inférieure à dix-huit mois.
+Rémunération
+
+Art. 17
+
+1
+
+La rémunération des stagiaires par l'avocat-e relève du droit privé.
+
+2
+
+Le stage auprès de la magistrature de l'ordre judiciaire ou d'une administration
+est rémunéré par l'Etat, le cas échéant par la commune concernée, selon un
+tarif fixé par le Conseil d'Etat ou le Conseil communal, après consultation de
+l'autorité de surveillance.
+Modalités
+
+Art. 18
+stage.
+
+1
+
+Le stage ne commence pas avant la délivrance de l'autorisation de
+
+2
+
+Il est exclusivement consacré à la formation professionnelle d'avocat-e.
+
+3
+
+Il ne peut avoir lieu simultanément avec le stage de notaire.
+
+3
+
+165.10
+Formation
+
+Art. 19 1La ou le stagiaire doit suivre la formation organisée par les avocat-es inscrit-e-s au rôle officiel du barreau neuchâtelois dans les matières arrêtées
+par le Conseil d'Etat, après consultation de la commission d'examen.
+2
+
+Le maître ou la maîtresse de stage veille à ce que la ou le stagiaire reçoive
+une formation pratique aussi complète et diversifiée que possible, notamment
+en lui enseignant les règles et la déontologie professionnelles.
+Discipline
+
+Art. 20 Les dispositions de la LLCA et de la présente loi sur les règles
+professionnelles et sur la surveillance des avocat-e-s s'appliquent par analogie
+aux stagiaires.
+
+CHAPITRE 5
+Examen
+Admission à
+l'examen
+
+Art. 21 1A l'issue du stage, sur présentation des certificats et attestations
+exigés par le règlement, le département admet à l'examen le candidat ou la
+candidate qui remplit les conditions de l'article 14.
+2
+
+L'examen porte sur les connaissances juridiques, théoriques et pratiques, et
+les aptitudes professionnelles du candidat ou de la candidate.
+3
+
+Sur proposition de la commission d'examen, le Conseil d'Etat fixe, par
+règlement, l'admission à l'examen, son programme, son organisation générale
+et la période des sessions.
+Commission
+d'examen
+
+Art. 22 1La commission siège à cinq membres, y compris son président ou sa
+présidente. Elle comporte toujours deux magistrat-e-s de l'ordre judiciaire, un-e
+professeur-e de droit et deux avocat-e-s inscrit-e-s au rôle officiel du barreau.
+2
+
+En cas d'empêchement du président ou de la présidente, la commission lui
+désigne un-e suppléant-e parmi ses membres.
+
+CHAPITRE 6
+Brevet d'avocat ou d'avocate
+Délivrance du
+brevet
+
+Art. 23 1Le brevet d'avocat ou d'avocate est délivré par le Conseil d'Etat sur
+la base de l'attestation délivrée par la commission d'examen.
+2
+
+La délivrance du brevet est publiée dans la Feuille officielle par les soins de la
+chancellerie d'Etat.
+3
+
+L'autorité de surveillance inscrit l'avocat-e, titulaire du brevet neuchâtelois, sur
+la liste des avocates et des avocats.
+
+CHAPITRE 7
+Epreuve ou entretien de vérification des compétences
+professionnelles des avocat-e-s des Etats membres de l'UE et de
+l'AELE en vue de leur inscription au registre cantonal des avocates
+et des avocats
+Epreuve d'aptitude Art. 24
+a) requête
+
+1
+
+L'avocat-e qui remplit les conditions fixées à l'article 31, alinéa 1,
+lettres a et b, LLCA, adresse sa requête écrite au département, accompagnée
+des justificatifs nécessaires.
+
+4
+
+165.10
+2
+
+Après vérifications et compléments éventuels, le département statue et, cas
+échéant, transmet la requête à la commission d'examen.
+b) épreuve
+
+Art. 25 La commission d'examen établit le contenu de l'épreuve
+conformément aux prescriptions de l'article 31, alinéa 3, LLCA, convoque le
+candidat ou la candidate et lui fait passer l'épreuve.
+
+Entretien de
+vérification des
+compétences
+profesionnelles
+a) requête
+
+Art. 26 1Pour l'évaluation de ses compétences professionnelles en vue de
+son inscription au rôle officiel du barreau, l'avocat-e adresse sa requête écrite
+au département, accompagnée des justificatifs nécessaires.
+
+b) entretien
+
+Art. 27 La commission prépare l'entretien, convoque le candidat ou la
+candidate et évalue ses compétences professionnelles conformément aux
+prescriptions de l'article 32, alinéas 2 et 3, LLCA.
+
+2
+
+Après vérifications et compléments éventuels, le département statue et, cas
+échéant, transmet la requête à la commission d'examen.
+
+CHAPITRE 8
+Registres officiels
+Registres officiels
+
+Art. 28
+
+1
+
+L'autorité de surveillance tient à jour:
+
+a) la liste des avocates et des avocats titulaires d'un brevet neuchâtelois;
+b) le rôle officiel du barreau qui constitue le registre cantonal des avocates et
+des avocats (art. 5 LLCA);
+c) le tableau public des avocates et des avocats des Etats membres de l'UE et
+de l'AELE autorisés à pratiquer la représentation en justice en Suisse de
+manière permanente sous leur titre d'origine (art. 28, al. 1, LLCA).
+2
+
+Elle statue sur les inscriptions, leurs modifications et leurs radiations.
+
+Publications
+
+Art. 29 1L'autorité de surveillance fait publier dans la Feuille officielle les
+inscriptions, les modifications et les radiations au rôle officiel du barreau et au
+tableau public des avocates et des avocats.
+2
+
+Elle informe l'autorité compétente de l'Etat de provenance des inscriptions
+dans le tableau public des avocates et des avocats.
+
+CHAPITRE 9
+Inscription au rôle officiel du barreau neuchâtelois
+Requête
+
+Art. 30 1L'avocat-e qui dispose d'une adresse professionnelle dans le canton
+et qui désire pratiquer la représentation en justice doit s'inscrire au rôle officiel
+du barreau neuchâtelois.
+2
+
+L'avocat-e adresse une requête écrite au département, accompagnée des
+pièces justificatives nécessaires, démontrant que les conditions légales
+prévues aux articles 7 et 8, voire 30 LLCA, sont remplies.
+3
+
+Après vérifications et compléments éventuels, le département transmet la
+requête à l'autorité de surveillance qui statue.
+
+5
+
+165.10
+CHAPITRE 10
+Surveillance des avocates et des avocats
+Autorité de
+surveillance
+
+Art. 31 1L'autorité de surveillance veille au respect par les avocat-e-s des
+dispositions de la LLCA et de la présente loi.
+2
+
+Elle agit d'office ou sur requête.
+
+Levée du secret
+professionnel
+
+Art. 32 1Lorsque la révélation paraît indispensable à la protection d'intérêts
+prépondérants, publics ou privés, l'autorité de surveillance peut autoriser par
+écrit un-e avocat-e à révéler un secret.
+2
+
+Le fait d'être délié du secret professionnel n'oblige pas l'avocat-e à divulguer
+des faits qui lui ont été confiés (art. 13, al. 1, LLCA).
+Devoir d'informer
+des autorités
+
+Art. 33 Les autorités judiciaires et administratives communiquent sans retard
+à l'autorité de surveillance les faits susceptibles de constituer une violation des
+règles professionnelles.
+
+Procédure
+disciplinaire
+
+Art. 34 1L'autorité de surveillance est compétente pour ouvrir une procédure
+disciplinaire et pour prononcer les mesures disciplinaires.
+2
+
+Elle procède à l'inscription ou à la radiation des mesures disciplinaires dans le
+rôle officiel du barreau.
+Communications
+
+Art. 35 En cas de procédure disciplinaire dirigée contre un-e avocat-e inscrite dans un autre canton ou dans un Etat membre de l'UE et de l'AELE, l'autorité
+de surveillance veille à transmettre les communications et les informations à
+l'autorité compétente et coopère avec cette dernière conformément aux
+dispositions des articles 15, 16, 26 et 29 LLCA.
+
+Rappel à l'ordre et
+police d'audience
+
+Art. 36 1L'avocat-e qui se comporte de manière inconvenante ou qui recourt à
+des procédés incorrects est rappelé-e à l'ordre par l'autorité saisie de la cause.
+2
+
+Si, en audience, malgré un tel rappel, l'avocat-e persiste dans son attitude,
+l'autorité peut, tout en sauvegardant les droits du client ou de la cliente, retirer
+la parole à l'avocat-e.
+3
+
+Si la gravité du manquement le requiert, l'autorité dénonce l'avocat-e à
+l'autorité de surveillance, sans préjudice des sanctions prévues par d'autres
+lois.
+Dénonciation
+
+Art. 37 Toute personne ayant à se plaindre d'une violation par un-e avocat-e
+de ses devoirs professionnels ou des dispositions de la présente loi peut
+s'adresser à l'autorité de surveillance.
+
+Procédure
+
+Art. 38 1Si la dénonciation n'apparaît pas d'emblée mal fondée, l'autorité de
+surveillance informe l'avocat-e des reproches qui lui sont faits et l'invite à se
+prononcer; s'il y a lieu, elle procède à une enquête.
+2
+
+La décision est rendue par écrit et notifiée à l'avocat-e.
+
+3
+
+L'auteur-e de la dénonciation n'a pas qualité de partie, mais est avisé-e de la
+suite qui lui a été donnée.
+
+6
+
+165.10
+Protection des
+client-e-s
+
+Art. 39 1En cas de retrait provisoire de l'autorisation de pratiquer,
+d'interdiction temporaire ou définitive de pratiquer, l'autorité de surveillance
+prend les mesures nécessaires à la sauvegarde des intérêts des client-e-s.
+2
+
+Elle peut prendre les mêmes mesures lorsqu'un-e avocat-e est empêché-e de
+façon durable d'exercer sa profession sans qu'elle-même, lui-même ou ses
+ayants droit ne soient à même de prendre les mesures commandées par les
+circonstances.
+3
+
+Les frais de ces mesures sont à la charge de l'avocat-e; l'Etat les avance en
+tant que besoin.
+
+CHAPITRE 11
+Honoraires
+Notion
+
+Art. 40 1L'avocat-e a droit à des honoraires et au remboursement de ses
+débours.
+2
+
+Ses honoraires sont fixés en tenant compte du temps nécessaire à la cause,
+de sa nature, de son importance, de sa difficulté, de la valeur litigieuse, du
+résultat obtenu, ainsi que de la responsabilité encourue par l'avocat-e et de la
+situation financière de la cliente ou du client.
+Contestations
+
+Art. 41 Les contestations relatives aux honoraires et débours de l'avocat-e
+peuvent être soumises à l'autorité de surveillance, quel que soit le montant
+litigieux, en vue de tenter une conciliation.
+
+Conciliation
+facultative:
+a) échange
+
+Art. 42 1La procédure s'ouvre par une requête motivée, même simplement,
+adressée à l'autorité de surveillance, en deux exemplaires, avec pièces à
+l'appui.
+2
+
+Le président ou la présidente transmet un double de la requête à l'autre partie
+et lui fixe un délai pour déposer sa réponse par écrit, avec pièces à l'appui, en
+deux exemplaires dont l'un est transmis au requérant ou à la requérante.
+b) audience
+
+Art. 43 L'autorité de surveillance cite les parties à une audience de
+conciliation.
+
+c) défaut
+
+Art. 44 Si l'une ou l'autre des parties fait défaut, la conciliation est réputée
+avoir échoué.
+
+d) conciliation
+
+Art. 45 1A l'audience, l'autorité de surveillance s'efforce d'amener les parties
+à un accord.
+2
+
+Si elle y parvient, l'accord est inscrit au procès-verbal et signé par les parties
+et par les membres de l'autorité.
+3
+
+L'accord vaut transaction judiciaire.
+
+e) échec de la
+conciliation
+
+Art. 46 Si aucun accord n'est trouvé, le procès-verbal constate l'échec de la
+conciliation.
+
+Introduction de
+l'instance
+
+Art. 47 La requête en conciliation n'est pas introductive d'instance.
+
+7
+
+165.10
+CHAPITRE 12
+Procédure et voies de droit
+Procédure
+
+Art. 48 Sous réserve des prescriptions particulières de la présente loi et de
+ses dispositions d'exécution, la procédure est régie par la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 1979.
+
+Voies de droit
+
+Art. 49 Les décisions de la commission d'examen et du département peuvent
+faire l'objet d'un recours au Tribunal administratif, celles de l'autorité de
+surveillance à l'Autorité de recours des avocates, des avocats et du notariat.
+
+CHAPITRE 13
+Dispositions transitoires et finales
+Dispositions
+transitoires
+a) inscription au
+rôle officiel
+
+Art. 50 1Les avocat-e-s, titulaires d'un brevet qui pratiquent en vertu de
+l'ancien droit, dans le cadre du monopole, la représentation en justice dans le
+canton de Neuchâtel où elles et ils ont leur adresse professionnelle, sont tenue-s de se faire inscrire au rôle officiel du barreau neuchâtelois dans un délai de
+trois mois à compter de l'entrée en vigueur de la présente loi.
+2
+
+Les avocat-e-s adressent à cet effet une requête au département,
+conformément aux modalités et instructions fixées par ce dernier.
+b) autorisations de Art. 51
+stage
+
+1
+
+Les autorisations de stage délivrées sous l'empire de l'ancien droit
+demeurent valables à l'entrée en vigueur de la présente loi.
+
+2
+
+Les dispositions du nouveau droit s'appliquent pour le surplus.
+
+c) autorité de
+surveillance et
+commission
+d'examen
+
+Art. 52 1L'autorité de surveillance et la commission d'examen en fonction sont
+dissoutes dès l'entrée en vigueur de la présente loi.
+
+Modification de
+lois
+a) loi sur la
+procédure et la
+juridiction
+administratives
+b) loi
+d'organisation
+judiciaire
+
+Art. 53 La loi sur la procédure et la juridiction administratives (LPJA), du 27
+juin 19793), est modifiée comme suit:
+
+2
+
+Dès l'entrée en vigueur de la présente loi et pour la fin de la législature en
+cours, le Conseil d'Etat nomme l'autorité de surveillance et la commission
+d'examen qui reprennent tous les dossiers et affaires en suspens.
+
+Art. 16, lettre b4)
+Art. 54 La loi sur l'organisation judiciaire (OJN), du 27 juin 19795), est
+modifiée comme suit:
+Art. 17, al. 1, lettres h à j6)
+
+c) loi sur le
+notariat
+
+Art. 55 L'expression "l'Autorité de recours du notariat" figurant à l'article 97,
+alinéa 1, de la loi sur le notariat, du 26 août 19967), est abrogée et remplacée
+par "l'Autorité de recours des avocates, des avocats et du notariat".
+3)
+4)
+5)
+6)
+7)
+
+8
+
+RSN 152.130
+Texte inséré dans ladite L
+RSN 161.1
+Texte inséré dans ladite L
+RSN 166.10
+
+165.10
+d) code de
+Art. 56 Le code de procédure civile, du 30 septembre 19918), est modifié
+procédure civile comme suit:
+
+Art. 459)
+Art. 47, al. 110)
+Art. 144, al. 211)
+Art. 236, al. 2 et 312)
+e) code de
+procédure
+pénale
+
+Art. 57 Le code de procédure pénale, du 19 avril 194513), est modifié comme
+suit:
+Art. 7d, al. 114)
+Art. 54, al. 115)
+Art. 147, chiffre 216)
+Art. 279, al. 217)
+
+Abrogation
+
+Art. 58 La loi sur la profession d'avocat (LAv), du 26 mars 198618), est
+abrogée.
+
+Publication et
+entrée en vigueur
+
+Art. 59
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
+présente loi qui entre en vigueur rétroactivement le 1er juin 2002.
+
+Loi promulguée par le Conseil d'Etat le 21 août 2002.
+L'entrée en vigueur est fixée avec effet rétroactif au 1er juin 2002.
+
+8)
+
+RSN 251.1
+Texte inséré dans ledit code
+10)
+Texte inséré dans ledit code
+11)
+Texte inséré dans ledit code
+12)
+Texte inséré dans ledit code
+13)
+RSN 322.0
+14)
+Texte inséré dans ledit code
+15)
+Texte inséré dans ledit code
+16)
+Texte inséré dans ledit code
+17)
+Texte inséré dans ledit code
+18)
+RLN XI 414
+9)
+
+9
+
+165.10
+Loi sur la profession d'avocat ou d'avocate (LAv)
+TABLE DES MATIERES
+Articles
+
+CHAPITRE PREMIER
+
+Dispositions générales
+
+Champ d'application .............................................................................
+Monopole ..............................................................................................
+Avocat-e au barreau neuchâtelois ........................................................
+Consultation ..........................................................................................
+
+CHAPITRE 2
+
+Autorités d'application et de nomination
+
+Conseil d'Etat ........................................................................................
+Autorité de surveillance .........................................................................
+Commission d'examen .........................................................................
+Département .........................................................................................
+
+CHAPITRE 3
+
+24
+25
+26
+27
+
+Registres officiels
+
+Registres officiels ..................................................................................
+
+10
+
+23
+
+Epreuve ou entretien de vérification des
+compétences professionnelle des avocat-es
+des Etats membres de l'UE et de l'AELE en vue
+de leur inscription au registre cantonal des
+avocates et des avocats
+
+Epreuve d'aptitude
+a) requête .............................................................................................
+b) épreuve ............................................................................................
+Entretien de vérification des compétences professionnelles
+a) requête .............................................................................................
+b) entretien ...........................................................................................
+
+CHAPITRE 8
+
+21
+22
+
+Brevet d'avocat ou d'avocate
+
+Délivrance du brevet .............................................................................
+
+CHAPITRE 7
+
+14
+15
+16
+17
+18
+19
+20
+
+Examen
+
+Admission à l'examen ...........................................................................
+Commission d'examen .........................................................................
+
+CHAPITRE 6
+
+9
+10
+11
+12
+13
+
+Stage
+
+Conditions d'admission .........................................................................
+Autorisation de stage ............................................................................
+Durée du stage .....................................................................................
+Rémunération .......................................................................................
+Modalités ..............................................................................................
+Formation .............................................................................................
+Discipline ..............................................................................................
+
+CHAPITRE 5
+
+5
+6
+7
+8
+
+Exercice de la profession d'avocat ou
+d'avocate
+
+Fonction ................................................................................................
+Mandat ..................................................................................................
+Règles professionnelles ........................................................................
+Stagiaire ...............................................................................................
+Responsabilité ......................................................................................
+
+CHAPITRE 4
+
+1
+2
+3
+4
+
+28
+
+165.10
+Publications ..........................................................................................
+
+CHAPITRE 9
+
+Inscription au rôle officiel du barreau
+neuchâtelois
+
+Requête .................................................................................................
+
+CHAPITRE 10
+
+40
+41
+42
+43
+44
+45
+46
+47
+
+Procédure et voies de droit
+
+Procédure .............................................................................................
+Voies de droit.........................................................................................
+
+CHAPITRE 13
+
+31
+32
+33
+34
+35
+36
+37
+38
+39
+
+Honoraires
+
+Notion ...................................................................................................
+Contestations ........................................................................................
+Conciliation facultative
+a) échange ...........................................................................................
+b) audience ..........................................................................................
+c) défaut ...............................................................................................
+d) conciliation .......................................................................................
+e) échec de la conciliation ....................................................................
+Introduction de l'instance ......................................................................
+
+CHAPITRE 12
+
+30
+
+Surveillance des avocates et des avocats
+
+Autorité de surveillance ........................................................................
+Levée du secret professionnel ..............................................................
+Devoir d'informer des autorités .............................................................
+Procédure disciplinaire .........................................................................
+Communications ...................................................................................
+Rappel à l'ordre et police d'audience ....................................................
+Dénonciation .........................................................................................
+Procédure .............................................................................................
+Protection des client-e-s .......................................................................
+
+CHAPITRE 11
+
+29
+
+48
+49
+
+Dispositions transitoires et finales
+
+Dispositions transitoires
+a) inscription au rôle officiel ..................................................................
+b) autorisations de stage ......................................................................
+c) autorité de surveillance et commission d'examen ............................
+Modification de lois
+a) loi sur la procédure et la juridiction administratives .........................
+b) loi d'organisation judiciaire ...............................................................
+c) loi sur le notariat................................................................................
+d) code de procédure civile ..................................................................
+e) code de procédure pénale ...............................................................
+Abrogation ............................................................................................
+Publication et entrée en vigueur ...........................................................
+
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+
+11
