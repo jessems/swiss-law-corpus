@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20031201-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 14. Oktober 2003)
+vom 13. Dezember 2002 (Stand am 15. März 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -62,6 +62,7 @@ Sessionen.
 
 Rat kann für sich Sondersessionen beschliessen, wenn die ordentlichen
 Sessionen zum Abbau der Geschäftslast nicht ausreichen.
+
 3 Ein Viertel der Mitglieder eines Rates oder der Bundesrat können die Einberufung
 
 der Räte zu einer ausserordentlichen Session verlangen.
@@ -77,7 +78,6 @@ BBl 2001 5428
 1
 
 171.10
-
 Art. 3
 
 Bundesversammlung
@@ -93,8 +93,8 @@ Eid oder ihr Gelübde vor der Vereinigten Bundesversammlung im Anschluss an ihre
 Wahl, sofern das Gesetz nichts anderes bestimmt.
 3 Wer sich weigert, den Eid oder das Gelübde zu leisten, verzichtet auf sein Amt.
 4 Der Eid lautet:
-«Ich schwöre vor Gott dem Allmächtigen, die Verfassung und die Gesetze zu
-beachten und die Pflichten meines Amtes gewissenhaft zu erfüllen.»
+
+«Ich schwöre vor Gott dem Allmächtigen, die Verfassung und die Gesetze zu beachten und die Pflichten meines Amtes gewissenhaft zu erfüllen.»
 5 Das Gelübde lautet:
 
 «Ich gelobe, die Verfassung und die Gesetze zu beachten und die Pflichten meines
@@ -106,8 +106,9 @@ Art. 4
 1 Die Sitzungen der Räte und der Vereinigten Bundesversammlung sind öffentlich.
 
 Die Verhandlungen werden der Öffentlichkeit im Amtlichen Bulletin der Bundesversammlung vollständig zugänglich gemacht. Die Einzelheiten der Veröffentlichung regelt eine Verordnung der Bundesversammlung.
-2 Zum Schutze wichtiger Sicherheitsinteressen oder aus Gründen des Persönlichkeitsschutzes kann die geheime Beratung beantragt werden. Antragsberechtigt sind:
+2 Zum Schutze wichtiger Sicherheitsinteressen oder aus Gründen des Persönlich-
 
+keitsschutzes kann die geheime Beratung beantragt werden. Antragsberechtigt sind:
 a.
 
 ein Sechstel der Mitglieder eines Rates beziehungsweise der Vereinigten
@@ -157,8 +158,8 @@ können zu hängigen Beratungsgegenständen und zum Verfahren Anträge
 stellen.
 
 3 Das Recht auf Wortmeldung und die Redezeit können durch die Ratsreglemente
-eingeschränkt werden.
 
+eingeschränkt werden.
 Art. 7
 
 Informationsrechte
@@ -255,9 +256,9 @@ Mitwirkung in Kommissionen und anderen Organen des Bundes.
 2 Die Parlamentsdienste erstellen ein öffentliches Register über die Angaben der
 
 Ratsmitglieder.
-3 Ratsmitglieder, die durch einen Beratungsgegenstand in ihren persönlichen Inte-
+3 Ratsmitglieder, die durch einen Beratungsgegenstand in ihren persönlichen Interes-
 
-ressen unmittelbar betroffen sind, weisen auf diese Interessenbindung hin, wenn sie
+sen unmittelbar betroffen sind, weisen auf diese Interessenbindung hin, wenn sie
 sich im Rat oder in einer Kommission äussern.
 4 Das Berufsgeheimnis im Sinne des Strafgesetzbuches5 bleibt vorbehalten.
 
@@ -337,7 +338,7 @@ e.
 
 Mitglieder der geschäftsleitenden Organe von Organisationen oder von Personen des öffentlichen oder privaten Rechts, die nicht der Bundesverwaltung
 angehören und die mit Verwaltungsaufgaben betraut sind, sofern dem Bund
-eine beherrschende Stellung zukommt.;
+eine beherrschende Stellung zukommt;
 
 f.
 
@@ -381,17 +382,21 @@ Ermächtigung der Bundesversammlung eingeleitet werden.
 2 Das Gesuch um Aufhebung der Immunität wird von dem Rat zuerst behandelt,
 
 dem das beschuldigte Ratsmitglied angehört.
-3 Die vorberatenden Kommissionen geben dem beschuldigten Ratsmitglied Gelegenheit zur Stellungnahme.
-4 Wo es nach den Umständen des Falls gerechtfertigt erscheint, kann die Bundesversammlung ein beschuldigtes Ratsmitglied auch dann dem Bundesgericht überweisen, wenn der Fall der kantonalen Gerichtsbarkeit untersteht. In diesem Fall bezeichnet die Vereinigte Bundesversammlung eine ausserordentliche Bundesanwältin
-oder einen ausserordentlichen Bundesanwalt.
+3 Die vorberatenden Kommissionen geben dem beschuldigten Ratsmitglied Gele-
 
+genheit zur Stellungnahme.
+4 Wo es nach den Umständen des Falls gerechtfertigt erscheint, kann die Bundesver-
+
+sammlung ein beschuldigtes Ratsmitglied auch dann dem Bundesgericht überweisen, wenn der Fall der kantonalen Gerichtsbarkeit untersteht. In diesem Fall bezeichnet die Vereinigte Bundesversammlung eine ausserordentliche Bundesanwältin
+oder einen ausserordentlichen Bundesanwalt.
 Art. 18
 
 Aufhebung des Post- und Fernmeldegeheimnisses
 sowie weitere Ermittlungsmassnahmen
 
-1 Für die Aufhebung des Post- und Fernmeldegeheimnisses im Sinne von Artikel 321ter des Strafgesetzbuches6 ist eine Ermächtigung der Ratspräsidien erforderlich, wenn:
+1 Für die Aufhebung des Post- und Fernmeldegeheimnisses im Sinne von Arti-
 
+kel 321ter des Strafgesetzbuches6 ist eine Ermächtigung der Ratspräsidien erforderlich, wenn:
 a.
 
 strafbare Handlungen eines Ratsmitgliedes verfolgt werden sollen;
@@ -406,6 +411,7 @@ seines Amtes in Beziehung steht.
 
 eine erste Abklärung des Sachverhalts oder zur Beweissicherung andere Massnahmen der Ermittlung oder Strafuntersuchung gegen ein Ratsmitglied notwendig sind.
 3 Sobald die von den Ratspräsidien bewilligten Massnahmen durchgeführt sind, ist
+
 die Ermächtigung der Bundesversammlung zur Strafverfolgung einzuholen, es sei
 denn, das Verfahren werde eingestellt.
 4 Eine Verhaftung ohne Ermächtigung der Bundesversammlung ist unzulässig.
@@ -429,9 +435,9 @@ Verfahren der Ermächtigung durch die Ratspräsidien
 lung der Ermächtigung nach Artikel 18 bedarf der Zustimmung von mindestens fünf
 Mitgliedern.
 2 Die Ermächtigung zur Aufhebung des Post- und Fernmeldegeheimnisses kann erst
+
 erteilt werden, wenn die zuständige Behörde die Anordnung zur Überwachung
 gemäss Artikel 7 des Bundesgesetzes vom 6. Oktober 20007 betreffend Überwachung des Post- und Fernmeldeverkehrs genehmigt.
-
 Art. 20
 
 Sessionsteilnahmegarantie
@@ -441,6 +447,7 @@ Sessionsteilnahmegarantie
 Strafverfahren gegen ein Ratsmitglied wegen Verbrechen oder Vergehen,
 welche nicht im Zusammenhang mit seiner amtlichen Stellung oder Tätigkeit stehen,
 kann während der Session nur eingeleitet werden mit seiner schriftlichen Zustimmung oder mit Ermächtigung des Rates, dem es angehört.
+
 2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr oder im Fall
 
 des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
@@ -483,14 +490,17 @@ SR 780.1
 Bundesversammlung
 
 2 Sie kann weitere rechtsetzende Bestimmungen in der Form des Bundesgesetzes
+
 oder, soweit sie durch Bundesverfassung oder Gesetz dazu ermächtigt ist, in der
 Form der Verordnung der Bundesversammlung erlassen.
 3 Die zuständigen Kommissionen der Bundesversammlung werden auf Verlangen
+
 vor dem Erlass von rechtsetzenden Bestimmungen des Bundesrates konsultiert,
 sofern die Dringlichkeit der Verordnung es zulässt.
-4 Als rechtsetzend gelten Bestimmungen, die in unmittelbar verbindlicher und generell-abstrakter Weise Pflichten auferlegen, Rechte verleihen oder Zuständigkeiten
-festlegen.
+4 Als rechtsetzend gelten Bestimmungen, die in unmittelbar verbindlicher und gene-
 
+rell-abstrakter Weise Pflichten auferlegen, Rechte verleihen oder Zuständigkeiten
+festlegen.
 Art. 23
 
 Änderungen der Bundesverfassung
@@ -513,8 +523,8 @@ Vertrag zum selbstständigen Vertragsabschluss ermächtigt ist.
 Form eines Bundesbeschlusses. Andere völkerrechtliche Verträge genehmigt sie in
 der Form eines einfachen Bundesbeschlusses.
 4 Sie wirkt in internationalen parlamentarischen Versammlungen mit und pflegt die
-Beziehungen zu ausländischen Parlamenten.
 
+Beziehungen zu ausländischen Parlamenten.
 Art. 25
 
 Finanzen
@@ -620,8 +630,8 @@ bestimmte Ziele anzustreben, Grundsätze und Kriterien zu beachten oder Massnahm
 beschlusses erlassen. Für Grundsatz- und Planungsbeschlüsse von grosser Tragweite
 kann die Form des Bundesbeschlusses gewählt werden.
 4 Weicht der Bundesrat von Aufträgen oder Grundsatz- und Planungsbeschlüssen ab,
-so hat er dies zu begründen.
 
+so hat er dies zu begründen.
 Art. 29
 
 Einzelakte
@@ -691,15 +701,18 @@ Sitz der Bundesversammlung
 
 1 Die Bundesversammlung versammelt sich in Bern.
 2 Sie kann mit einfachem Bundesbeschluss beschliessen, ausnahmsweise an einem
-anderen Ort zu tagen.
 
+anderen Ort zu tagen.
 Art. 33
 
 Einberufung
 
 1 Der Nationalrat und der Ständerat werden von ihren Büros einberufen.
-2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz einberufen.
+2 Die Vereinigte Bundesversammlung wird von der Koordinationskonferenz einbe-
+
+rufen.
 3 Die Präsidentin oder der Präsident des Nationalrates oder, im Verhinderungsfall,
+
 die Präsidentin oder der Präsident des Ständerates ist verpflichtet, die Räte einzuberufen, wenn die Sicherheit der Bundesbehörden gefährdet ist oder der Bundesrat
 nicht in der Lage ist zu handeln.
 
@@ -740,10 +753,9 @@ Art. 37
 
 Koordinationskonferenz
 
-1 Das Büro des
+1 Das Büro des Nationalrates und das Büro des Ständerates bilden die Koordi-
 
-Nationalrates und das Büro des Ständerates bilden die Koordinationskonferenz.
-
+nationskonferenz.
 2 Die Koordinationskonferenz hat folgende Aufgaben:
 
 a.
@@ -780,10 +792,11 @@ mit der absoluten Mehrheit der stimmenden Mitglieder.
 
 Bundesversammlung
 
-5 Die Koordinationskonferenz, erweitert durch die Präsidentinnen oder die Präsidenten der für die Aussenpolitik zuständigen Kommissionen beider Räte, plant und
+5 Die Koordinationskonferenz, erweitert durch die Präsidentinnen oder die Präsiden-
+
+ten der für die Aussenpolitik zuständigen Kommissionen beider Räte, plant und
 koordiniert die parlamentarischen Aussenbeziehungen. Die Präsidentinnen oder
 Präsidenten anderer betroffener Organe der Bundesversammlung werden mit beratender Stimme beigezogen.
-
 Art. 38
 
 Verwaltungsdelegation
@@ -793,7 +806,9 @@ Verwaltungsdelegation
 gewählten Mitgliedern der Büros beider Räte. Die Verwaltungsdelegation bezeichnet eines ihrer Mitglieder als Delegierte oder als Delegierten. Sie konstituiert sich
 selbst.
 2 Der Verwaltungsdelegation obliegt die oberste Leitung der Parlamentsverwaltung.
-3 Die Verwaltungsdelegation beschliesst mit der Mehrheit der stimmenden Mitglieder.
+3 Die Verwaltungsdelegation beschliesst mit der Mehrheit der stimmenden Mitglie-
+
+der.
 
 3. Kapitel: Vereinigte Bundesversammlung
 Art. 39
@@ -810,8 +825,8 @@ beiden Räte.
 Verhinderungsfall, die Präsidentin oder der Präsident des Ständerates.
 3 Das Büro bereitet die Sitzungen der Vereinigten Bundesversammlung vor.
 4 Es kann Kommissionen der Vereinigten Bundesversammlung einsetzen. Sie bestehen
-aus zwölf Mitgliedern des Nationalrates und aus fünf Mitgliedern des Ständerates.
 
+aus zwölf Mitgliedern des Nationalrates und aus fünf Mitgliedern des Ständerates.
 Art. 40
 
 Kommission für Begnadigungen und Zuständigkeitskonflikte
@@ -824,6 +839,7 @@ Bundesbehörden vor.
 
 wählt zu ihrer Präsidentin oder ihrem Präsidenten abwechslungsweise ein
 Mitglied des Nationalrates oder des Ständerates.
+
 3 Sie überweist Begnadigungsgesuche dem Bundesrat zum Bericht und zur Antrag-
 
 stellung.
@@ -854,8 +870,9 @@ enthebung der Vereinigten Bundesversammlung.
 
 fest.
 5 Jede Fraktion hat Anspruch auf mindestens einen Sitz in der Kommission.
-6 Die Geschäftsprüfungskommissionen und die Finanzdelegation bringen Feststellungen, welche die fachliche oder persönliche Eignung von Richterinnen und Richtern ernsthaft in Frage stellen, der Gerichtskommission zur Kenntnis.
+6 Die Geschäftsprüfungskommissionen und die Finanzdelegation bringen Feststel-
 
+lungen, welche die fachliche oder persönliche Eignung von Richterinnen und Richtern ernsthaft in Frage stellen, der Gerichtskommission zur Kenntnis.
 Art. 41
 
 Verfahren in der Vereinigten Bundesversammlung
@@ -889,10 +906,10 @@ Bestellung der Kommissionen
 1 Die Mitglieder der Kommissionen sowie deren Präsidien (Präsidentin oder Präsi-
 
 dent und Vizepräsidentin oder Vizepräsident) werden vom jeweiligen Büro gewählt.
-2 Die Präsidien von gemeinsamen Kommissionen beider Räte und von Kommis-
+2 Die Präsidien von gemeinsamen Kommissionen beider Räte und von Kommissio-
 
-sionen der Vereinigten Bundesversammlung werden von der Koordinationskonferenz gewählt, sofern das Gesetz nichts anderes vorsieht. Die Präsidentin oder der
-9
+nen der Vereinigten Bundesversammlung werden von der Koordinationskonferenz
+gewählt, sofern das Gesetz nichts anderes vorsieht. Die Präsidentin oder der Präsi9
 
 Eingefügt durch Ziff. II des BG vom 13. Dez. 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 2119 2121; BBl 2001 4202, 2002 1181).
@@ -903,10 +920,13 @@ Eingefügt durch Ziff. II des BG vom 13. Dez. 2003, in Kraft seit 1. Aug. 2003
 
 Bundesversammlung
 
-Präsident und die Vizepräsidentin oder der Vizepräsident dürfen nicht dem gleichen
-Rat angehören.
-3 Die Zusammensetzung der Kommissionen und die Zuteilung der Kommissionspräsidien richten sich nach der Stärke der Fraktionen im jeweiligen Rat. Soweit
+dent und die Vizepräsidentin oder der Vizepräsident dürfen nicht dem gleichen Rat
+angehören.
+3 Die
+
+Zusammensetzung der Kommissionen und die Zuteilung der Kommissionspräsidien richten sich nach der Stärke der Fraktionen im jeweiligen Rat. Soweit
 möglich werden die Amtssprachen und Landesgegenden angemessen berücksichtigt.
+
 4 Die
 
 Amtsdauer der Mitglieder der ständigen Kommissionen wird von den
@@ -971,9 +991,8 @@ d.
 
 Besichtigungen vornehmen.
 
-2 Die Kommissionen können aus ihrer Mitte Subkommissionen einsetzen.
+2 Die Kommissionen können aus ihrer Mitte Subkommissionen einsetzen. Diese
 
-Diese
 erstatten der Kommission Bericht und stellen Antrag. Mehrere Kommissionen
 können gemeinsame Subkommissionen einsetzen.
 Art. 46
@@ -990,9 +1009,10 @@ oder das Geschäftsreglement nichts anderes vorsieht.
 
 Parlamentsgesetz
 
-2 Beschlüsse von gemeinsamen Kommissionen beider Räte bedürfen der Zustimmung der Mehrheit der stimmenden Mitglieder aus jedem Rat, sofern das Gesetz
-nichts anderes vorsieht.
+2 Beschlüsse von gemeinsamen Kommissionen beider Räte bedürfen der Zustim-
 
+mung der Mehrheit der stimmenden Mitglieder aus jedem Rat, sofern das Gesetz
+nichts anderes vorsieht.
 Art. 47
 
 Vertraulichkeit
@@ -1002,6 +1022,7 @@ Vertraulichkeit
 Beratungen der Kommissionen sind vertraulich; insbesondere wird nicht
 bekannt gegeben, wie die einzelnen Teilnehmerinnen und Teilnehmer Stellung
 genommen oder abgestimmt haben.
+
 2 Die Kommissionen können beschliessen, Anhörungen öffentlich durchzuführen.
 
 Art. 48
@@ -1049,7 +1070,6 @@ bericht vorzulegen oder können zur Vorberatung zugewiesen werden.
 15
 
 171.10
-
 Art. 51
 
 Bundesversammlung
@@ -1081,6 +1101,7 @@ Aufgaben der Geschäftsprüfungskommissionen
 
 Geschäftsprüfungskommissionen (GPK) üben die Oberaufsicht über die
 Geschäftsführung nach Artikel 26 Absätze 1, 3 und 4 aus.
+
 2 Sie legen den Schwerpunkt ihrer Prüftätigkeit auf die Kriterien der Rechtmässig-
 
 keit, Zweckmässigkeit und Wirksamkeit.
@@ -1153,9 +1174,7 @@ Art. 57
 
 Aufgaben und Verfahren
 
-1 Die Redaktionskommission überprüft den Wortlaut der
-
-Erlasse und legt deren
+1 Die Redaktionskommission überprüft den Wortlaut der Erlasse und legt deren
 
 endgültige Fassung für die Schlussabstimmung fest.
 2 Sie sorgt dafür, dass die Texte verständlich und knapp formuliert sind. Sie prüft, ob
@@ -1168,7 +1187,6 @@ materielle Lücken, Unklarheiten oder Widersprüche, so benachrichtigt sie die R
 17
 
 171.10
-
 Art. 58
 
 Bundesversammlung
@@ -1186,8 +1204,8 @@ sind kenntlich zu machen.
 rechts kann die Redaktionskommission die Berichtigung offensichtlicher Fehler und
 Änderungen gesetzestechnischer Art anordnen. Diese sind kenntlich zu machen.
 3 Über wesentliche Berichtigungen erfolgt eine Mitteilung an die Mitglieder der
-Bundesversammlung.
 
+Bundesversammlung.
 Art. 59
 
 Ausführungsbestimmungen
@@ -1237,9 +1255,9 @@ Aufgaben und Rechte
 
 vorschläge einzureichen.
 3 Die Geschäftsreglemente können weitere Rechte für Fraktionen vorsehen.
-4 Die Fraktionen können Sekretariate einrichten. Diese erhalten dieselben Unterla-
+4 Die Fraktionen können Sekretariate einrichten. Diese erhalten dieselben Unter-
 
-gen wie die Ratsmitglieder und unterstehen dem Amtsgeheimnis gemäss Artikel 8.
+lagen wie die Ratsmitglieder und unterstehen dem Amtsgeheimnis gemäss Artikel 8.
 5 Die Fraktionen erhalten einen Beitrag zur Deckung der Kosten ihrer Sekretariate.
 
 Näheres regelt das Parlamentsressourcengesetz vom 18. März 198811.
@@ -1250,12 +1268,12 @@ Art. 63
 
 können sich zu parlamentarischen Gruppen zusammenschliessen. Die Gruppen
 müssen allen Ratsmitgliedern offen stehen.
-2 Die Gruppen melden ihre Konstituierung und
+2 Die Gruppen melden ihre Konstituierung und ihre Mitglieder den Parlamentsdiens-
 
-ihre Mitglieder den Parlamentsdiensten. Diese führen ein öffentliches Register der parlamentarischen Gruppen.
-3 Die parlamentarischen Gruppen erhalten, soweit möglich, administrative Arbeits-
+ten. Diese führen ein öffentliches Register der parlamentarischen Gruppen.
+3 Die parlamentarischen Gruppen erhalten, soweit möglich, administrative Arbeitser-
 
-erleichterungen und Sitzungszimmer.
+leichterungen und Sitzungszimmer.
 4 Sie können nicht im Namen der Bundesversammlung auftreten.
 
 7. Kapitel: Parlamentsverwaltung
@@ -1347,8 +1365,9 @@ können zur Erfüllung ihrer Aufgaben Dienststellen der Bundesverwaltung beizieh
 2 Der Beizug erfolgt im Einvernehmen mit dem zuständigen Departement oder der
 
 Bundeskanzlei.
-3 Bei Differenzen entscheidet die Verwaltungsdelegation nach Anhörung des Bundesrates.
+3 Bei Differenzen entscheidet die Verwaltungsdelegation nach Anhörung des Bun-
 
+desrates.
 Art. 69
 
 Hausrecht
@@ -1366,8 +1385,7 @@ Parlamentsgesetz
 
 2 Jedes Ratsmitglied kann für je zwei Personen, die für eine bestimmte Dauer Zutritt
 
-zu den nichtöffentlichen Teilen des Parlamentsgebäudes wünschen, eine Zutrittskarte ausstellen lassen. Diese Personen und ihre Funktionen sind in ein öffentlich
-einsehbares Register einzutragen.
+zu den nichtöffentlichen Teilen des Parlamentsgebäudes wünschen, eine Zutrittskarte ausstellen lassen. Diese Personen und ihre Funktionen sind in ein öffentlich einsehbares Register einzutragen.
 Art. 70
 
 Ausführungsbestimmungen
@@ -1454,7 +1472,13 @@ Rückzug von Beratungsgegenständen
 1 Beratungsgegenstände
 
 können von ihren Urheberinnen und Urhebern zurückgezogen werden, bis ein Rat erstmals darüber Beschluss gefasst hat.
-2 Eine parlamentarische Initiative oder eine Standesinitiative kann nicht mehr zurückgezogen werden, sobald eine vorberatende Kommission ihr Folge gegeben hat.
+
+2 Eine
+
+parlamentarische Initiative oder eine Standesinitiative kann nicht mehr
+zurückgezogen werden, sobald eine vorberatende Kommission ihr Folge gegeben
+hat.
+
 3 Beratungsgegenstände, die vom Bundesrat eingebracht wurden, können von ihm
 
 nicht zurückgezogen werden.
@@ -1465,17 +1489,20 @@ Verfahren bei Erlassentwürfen
 1 Jeder Rat berät und beschliesst zunächst, ob er auf einen Erlassentwurf eintreten
 
 will (Eintretensdebatte).
-2 Hat er Eintreten beschlossen, so berät er anschliessend den Erlassentwurf artikelweise (Detailberatung).
+2 Hat er Eintreten beschlossen, so berät er anschliessend den Erlassentwurf artikel-
+
+weise (Detailberatung).
 3 Eintreten ist obligatorisch bei Volksinitiativen, Voranschlägen, Geschäftsberichten,
 
 Rechnungen und bei Gewährleistung kantonaler Verfassungen.
 4 Nach Schluss der ersten Detailberatung findet im Rat eine Gesamtabstimmung
+
 statt. Ist Eintreten obligatorisch, so wird ausser bei Voranschlägen und Rechnungen
 keine Gesamtabstimmung durchgeführt.
 5 Verwirft der Rat einen Erlassentwurf in der Gesamtabstimmung, so kommt dies
+
 einem Nichteintreten gleich. Verwirft der Rat Voranschläge oder Rechnungen in der
 Gesamtabstimmung, so beschliesst er Rückweisung an den Bundesrat.
-
 Art. 75
 
 Rückweisung
@@ -1505,12 +1532,12 @@ Anträge
 
 und in der vorberatenden Kommission einreichen. Es kann bei der zuständigen
 Kommission die Einreichung einer parlamentarischen Initiative oder eines Vorstosses der Kommission beantragen.
-2 Anträge,
+2 Anträge, die das Verfahren betreffen (Ordnungsanträge), müssen in der Regel
 
-die das Verfahren betreffen (Ordnungsanträge), müssen in der Regel
 sofort behandelt werden.
+3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungsan-
 
-3 Bis zur Gesamtabstimmung über einen Erlassentwurf kann mit einem Ordnungsantrag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
+trag auf jede behandelte Frage Rückkommen verlangt werden. Auf den Eintretensbeschluss kann nicht zurückgekommen werden.
 4 Anträge, die von der Kommissionsmehrheit abgelehnt worden sind, können als
 
 Minderheitsanträge eingereicht werden.
@@ -1525,6 +1552,7 @@ die Dringlichkeitsklausel von der Gesamtabstimmung ausgenommen.
 
 die Dringlichkeitsklausel wird erst nach erfolgter Differenzbereinigung
 beschlossen.
+
 3 Wird die Dringlichkeitsklausel verworfen, so steht jedem Ratsmitglied sowie dem
 
 Bundesrat das Recht zu, noch vor der Schlussabstimmung die Abschreibung des
@@ -1607,6 +1635,7 @@ Art. 83
 
 Beschlüsse der Bundesversammlung ist die Übereinstimmung beider Räte
 erforderlich.
+
 2 Kein übereinstimmender Beschluss ist erforderlich zu Petitionen und zu Berichten,
 welche zur Kenntnisnahme unterbreitet werden.
 
@@ -1645,9 +1674,7 @@ Weiterleitung der Beratungsgegenstände an den anderen Rat
 1 Beratungsgegenstände, die von beiden Räten zu beraten sind und über die ein Rat
 
 Beschluss gefasst hat, gehen zur Beratung an den andern Rat.
-2 Der eine Rat darf die Beratung erst
-
-wieder aufnehmen, wenn der andere Rat
+2 Der eine Rat darf die Beratung erst wieder aufnehmen, wenn der andere Rat
 
 Beschluss gefasst hat.
 3 Werden der Bundesversammlung mit einer Botschaft oder einem Bericht Entwürfe
@@ -1720,7 +1747,9 @@ Einsetzung einer Einigungskonferenz
 1 Bestehen nach drei Detailberatungen in jedem Rat Differenzen, so wird eine Eini-
 
 gungskonferenz eingesetzt. Diese hat eine Verständigungslösung zu suchen.
-2 Die vorberatenden Kommissionen entsenden je 13 Mitglieder in die Einigungskonferenz. Zählt die vorberatende Kommission eines Rates weniger als 13 Mitglieder,
+2 Die vorberatenden Kommissionen entsenden je 13 Mitglieder in die Einigungskon-
+
+ferenz. Zählt die vorberatende Kommission eines Rates weniger als 13 Mitglieder,
 so ist sie auf diese Zahl zu ergänzen. Die Zusammensetzung der Delegationen jeder
 Kommission richtet sich nach Artikel 43 Absatz 3.
 3 Die Kommissionspräsidentin oder der Kommissionspräsident des Erstrates führt
@@ -1735,9 +1764,11 @@ Beschlussfassung in der Einigungskonferenz
 der beiden Delegationen anwesend ist. Die Beschlussfähigkeit ist ausdrücklich
 festzustellen.
 2 Die Einigungskonferenz beschliesst mit der Mehrheit ihrer stimmenden Mitglieder.
-Die Präsidentin oder der Präsident nimmt an der Abstimmung teil. Bei Stimmengleichheit gibt sie oder er den Stichentscheid.
-3 Die Einigungskonferenz stellt einen Einigungsantrag, der alle verbliebenen Differenzen gesamthaft bereinigt.
 
+Die Präsidentin oder der Präsident nimmt an der Abstimmung teil. Bei Stimmengleichheit gibt sie oder er den Stichentscheid.
+3 Die Einigungskonferenz stellt einen Einigungsantrag, der alle verbliebenen Diffe-
+
+renzen gesamthaft bereinigt.
 Art. 93
 
 Behandlung des Einigungsantrags in den Räten
@@ -1746,8 +1777,8 @@ Behandlung des Einigungsantrags in den Räten
 
 gungsantrag gesamthaft zustimmt, an den andern Rat.
 2 Wird der Einigungsantrag in einem Rat verworfen, so wird der Erlassentwurf
-abgeschrieben.
 
+abgeschrieben.
 26
 
 171.10
@@ -1765,8 +1796,7 @@ Art. 95
 
 Differenzregelung für besondere Fälle
 
-Wenn sich die abweichenden Beschlüsse der beiden Räte auf einen Beratungsgegenstand als Ganzes beziehen, so ist die zweite Ablehnung durch einen Rat endgültig.
-Dies gilt insbesondere für:
+Wenn sich die abweichenden Beschlüsse der beiden Räte auf einen Beratungsgegenstand als Ganzes beziehen, so ist die zweite Ablehnung durch einen Rat endgültig. Dies gilt insbesondere für:
 a.
 
 das Eintreten auf einen Erlassentwurf;
@@ -1838,21 +1868,20 @@ b.
 spätestens ein Jahr nach Zustimmung des Volkes oder der Bundesversammlung zu einer Initiative in Form der allgemeinen Anregung eine Botschaft
 und den Entwurf eines Bundesbeschlusses für eine Teilrevision der Bundesverfassung.
 
-2 Falls der Bundesrat der Bundesversammlung einen Gegenentwurf oder den Entwurf zu einem mit der Volksinitiative eng zusammenhängenden Erlassentwurf
+2 Falls der Bundesrat der Bundesversammlung einen Gegenentwurf oder den Ent-
+
+wurf zu einem mit der Volksinitiative eng zusammenhängenden Erlassentwurf
 unterbreitet, verlängert sich diese Frist auf 18 Monate.
 3 Die Bundesversammlung kann ihre Beratungen beginnen, bevor der Bundesrat die
-Botschaft und den Entwurf eines Bundesbeschlusses unterbreitet hat.
 
+Botschaft und den Entwurf eines Bundesbeschlusses unterbreitet hat.
 Art. 98
 
 Gültigkeit von Volksinitiativen
 
-1 Die
+1 Die Bundesversammlung erklärt eine Volksinitiative für ganz oder teilweise ungül-
 
-Bundesversammlung erklärt eine Volksinitiative für ganz oder teilweise
-ungültig, wenn sie feststellt, dass die Erfordernisse von Artikel 139 Absatz 3 der
-Bundesverfassung nicht erfüllt sind.
-
+tig, wenn sie feststellt, dass die Erfordernisse von Artikel 139 Absatz 3 der Bundesverfassung nicht erfüllt sind.
 2 Weichen die Beschlüsse der beiden Räte in Bezug auf die Gültigkeit der Volksini-
 
 tiative oder von Teilen derselben voneinander ab und bestätigt der Rat, der die
@@ -1888,9 +1917,10 @@ Volk und Ständen zugleich einen eigenen Gegenentwurf zur gleichen Verfassungsfr
 2 Die Bundesversammlung legt den Titel des Gegenentwurfs fest, der Gegenstand
 
 der Abstimmungsfrage ist.
-3 Der Gegenentwurf ist in den Räten vor dem Beschluss über die Abstimmungsempfehlung zu bereinigen. Die Präsidentinnen oder Präsidenten der Räte machen auf den
-Eventualcharakter der Bereinigung aufmerksam.
+3 Der Gegenentwurf ist in den Räten vor dem Beschluss über die Abstimmungsemp-
 
+fehlung zu bereinigen. Die Präsidentinnen oder Präsidenten der Räte machen auf den
+Eventualcharakter der Bereinigung aufmerksam.
 Art. 102
 
 Beschlussfassung über Abstimmungsempfehlung und Gegenentwurf
@@ -1900,6 +1930,7 @@ Beschlussfassung über Abstimmungsempfehlung und Gegenentwurf
 
 Gegenentwurf.
 3 Empfehlen die Räte die Volksinitiative zur Ablehnung, so haben sie anschliessend
+
 darüber zu beschliessen, ob sie den Gegenentwurf vorlegen wollen.
 
 c. Volksinitiative in der Form der allgemeinen Anregung
@@ -1911,9 +1942,9 @@ Stellungnahme und Volksabstimmung
 
 initiative in der Form der allgemeinen Anregung darüber Beschluss, ob sie der
 Initiative zustimmt.
-2 Lehnt die Bundesversammlung die Volksinitiative ab, so unterbreitet sie die Ini-
+2 Lehnt die Bundesversammlung die Volksinitiative ab, so unterbreitet sie die Initia-
 
-tiative dem Volk zur Abstimmung.
+tive dem Volk zur Abstimmung.
 Art. 104
 
 Ausarbeitung einer Verfassungsänderung
@@ -1924,6 +1955,7 @@ durch die Bundesversammlung
 Volk der Initiative zu, so arbeitet die Bundesversammlung innert zwei Jahren eine
 Teilrevision der Bundesverfassung aus.
 2 Die Bundesversammlung hält sich bei der Ausarbeitung an den Inhalt und die Ziele
+
 der Volksinitiative.
 3 Können sich die Räte bei der Ausarbeitung der Teilrevision über den Entwurf nicht
 
@@ -1977,10 +2009,12 @@ Verfahren der Vorprüfung
 
 Kommission eingereichte Anträge für die Ausarbeitung einer Initiative der Kommission unterliegen einer Vorprüfung.
 2 Die zuständige Kommission des Rates, in dem die Initiative eingereicht wurde,
+
 beschliesst, ob sie der Initiative Folge gibt oder ob sie ihrem Rat beantragt, der
 Initiative sei keine Folge zu geben. Folgt der Rat dem Antrag der Kommission, so ist
 die Initiative erledigt.
 3 Der Beschluss, einer Initiative Folge zu geben oder eine Initiative der Kommission
+
 auszuarbeiten, bedarf der Zustimmung der zuständigen Kommission des anderen
 Rates. Diese Kommission lädt die erstberatende Kommission ein, ihren Beschluss
 durch eine Abordnung zu vertreten. Stimmt sie nicht zu, so wird der Initiative nur
@@ -2034,21 +2068,19 @@ Rates, in dem die Initiative eingereicht wurde, innert zwei Jahren eine Vorlage 
 2 Die Initiantin oder der Initiant kann, wenn sie oder er nicht Kommissionsmitglied
 
 ist, während der Ausarbeitung des Entwurfs mit beratender Stimme an den Sitzungen der Kommission des eigenen Rates teilnehmen.
-3 Der Bericht, der den Kommissionsentwurf für einen Erlass der Bundesversammlung erläutert, entspricht den Anforderungen an eine Botschaft des Bundesrates
-(Art. 141).
+3 Der Bericht, der den Kommissionsentwurf für einen Erlass der Bundesversamm-
 
+lung erläutert, entspricht den Anforderungen an eine Botschaft des Bundesrates
+(Art. 141).
 Art. 112
 
 Zusammenarbeit mit Bundesrat und Bundesverwaltung
 
-1 Die Kommission kann das zuständige Departement beiziehen, um alle für
+1 Die Kommission kann das zuständige Departement beiziehen, um alle für die
 
-die
 Ausarbeitung eines Erlassentwurfs notwendigen Rechts- und Sachauskünfte zu
 erhalten.
-
 2 Sie kann den Bundesrat beauftragen, zum Vorentwurf samt erläuterndem Bericht
-
 ein Vernehmlassungsverfahren durchzuführen.
 3 Sie überweist ihren dem Rat unterbreiteten Bericht und Erlassentwurf gleichzeitig
 
@@ -2071,6 +2103,7 @@ Fristverlängerung und Abschreibung
 
 die Kommission ihren Erlassentwurf nicht innert zwei Jahren, so
 entscheidet der Rat auf Antrag der Kommission oder des Büros, ob die Frist verlängert oder die Initiative abgeschrieben wird.
+
 2 Die Kommission kann dem Rat die Abschreibung der Initiative beantragen, wenn:
 
 a.
@@ -2105,7 +2138,9 @@ Verfahren der Vorprüfung
 
 1 Standesinitiativen unterliegen einer Vorprüfung.
 2 Für die Vorprüfung gilt Artikel 110 sinngemäss.
-3 Der Beschluss, einer Initiative Folge zu geben, bedarf der Zustimmung der zuständigen Kommissionen beider Räte. Stimmt eine Kommission nicht zu, so entscheidet
+3 Der Beschluss, einer Initiative Folge zu geben, bedarf der Zustimmung der zustän-
+
+digen Kommissionen beider Räte. Stimmt eine Kommission nicht zu, so entscheidet
 der Rat. Stimmt der Rat nicht zu, so geht die Initiative an den anderen Rat. Die
 zweite Ablehnung durch einen Rat ist endgültig.
 4 Die Kommission des Erstrates hört bei der Vorprüfung eine Vertretung des Kan-
@@ -2158,8 +2193,11 @@ Anfrage.
 3 Sie richten sich an das Büro des Rates, in dem sie eingereicht wurden, wenn sie
 
 sich auf den Bereich des Parlamentsrechts beziehen.
-4 Sie richten sich an die eidgenössischen Gerichte, wenn sie sich auf deren
+4 Sie
+
+richten sich an die eidgenössischen Gerichte, wenn sie sich auf deren
 Geschäftsführung oder deren Finanzhaushalt beziehen; Motionen sind ausgeschlossen.
+
 5 Bei Vorstössen an die Ratsbüros und an die eidgenössischen Gerichte gelten die
 
 Artikel 120–125 sinngemäss.
@@ -2167,9 +2205,9 @@ Art. 119
 
 Allgemeine Verfahrensbestimmungen für Vorstösse
 
-1 Vorstösse können von der Mehrheit einer Kommission sowie während einer Ses-
+1 Vorstösse können von der Mehrheit einer Kommission sowie während einer Sessi-
 
-sion von einer Fraktion oder einem Ratsmitglied eingereicht werden.
+on von einer Fraktion oder einem Ratsmitglied eingereicht werden.
 2 Ist ein Vorstoss inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten
 
 und abgestimmt werden.
@@ -2208,8 +2246,8 @@ versammlung vorzulegen oder eine Massnahme zu treffen.
 der Bundesversammlung den Entwurf eines Erlasses, mit dem die Motion umgesetzt
 werden kann.
 3 Unzulässig ist eine Motion, die auf eine in gesetzlich geordnetem Verfahren zu
-treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirken will.
 
+treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirken will.
 Art. 121
 
 Behandlung in den Räten
@@ -2218,9 +2256,9 @@ Behandlung in den Räten
 
 Ablehnung der Motion.
 2 Eine Kommissionsmotion oder eine im anderen Rat angenommene Motion muss
+
 vom Rat vor den folgenden Beratungsgegenständen behandelt werden, sofern diese
 nicht mit einem Erlassentwurf oder Bericht in enger sachlicher Beziehung stehen:
-
 a.
 
 andere Vorstösse;
@@ -2232,10 +2270,11 @@ Vorprüfungen der von der vorberatenden Kommission abgelehnten parlamentarischen
 3 Lehnt ein Rat eine Motion ab, so ist diese erledigt. Nimmt der Rat, in dem die
 Motion eingereicht worden ist, diese an, so geht sie an den anderen Rat, ausser sie
 bezieht sich auf Fragen der Organisation und des Verfahrens eines einzelnen Rates.
-4 Eine Motion kann im Zweitrat auf Antrag der Mehrheit der vorberatenden Kommission oder auf Antrag des Bundesrates abgeändert werden. Nimmt der Zweitrat
+4 Eine Motion kann im Zweitrat auf Antrag der Mehrheit der vorberatenden Kom-
+
+mission oder auf Antrag des Bundesrates abgeändert werden. Nimmt der Zweitrat
 eine Änderung vor, so kann der Erstrat in der zweiten Beratung der Änderung
 zustimmen oder die Motion definitiv ablehnen.
-
 Art. 122
 
 Behandlung angenommener Motionen
@@ -2245,9 +2284,12 @@ Behandlung angenommener Motionen
 Bundesversammlung jährlich darüber, was er zur Erfüllung des Auftrages bisher
 unternommen hat und wie er den Auftrag zu erfüllen beabsichtigt. Dieser Bericht
 geht an die zuständigen Kommissionen.
-2 Eine Kommission oder der Bundesrat können die Abschreibung einer Motion
+2 Eine
+
+Kommission oder der Bundesrat können die Abschreibung einer Motion
 beantragen, wenn diese erfüllt ist oder in begründeten Fällen nicht aufrechterhalten
 werden soll.
+
 3 Die Abschreibung einer Motion bedarf der Zustimmung beider Räte, ausser sie
 
 bezieht sich auf Fragen der Organisation und des Verfahrens eines einzelnen Rates.
@@ -2278,7 +2320,9 @@ Ablehnung des Postulates.
 3 Der
 
 Bundesrat erfüllt ein Postulat, indem er in einem separaten Bericht, im
-Geschäftsbericht oder in einer Botschaft zu einem Erlassentwurf der Bundesversammlung Bericht erstattet.
+Geschäftsbericht oder in einer Botschaft zu einem Erlassentwurf der
+Bundesversammlung Bericht erstattet.
+
 4 Ist ein Postulat nach zwei Jahren noch nicht erfüllt, so berichtet der Bundesrat der
 
 Bundesversammlung jährlich darüber, was er zur Erfüllung des Auftrages bisher
@@ -2292,6 +2336,7 @@ Die Abschreibung eines Postulates bedarf der Zustimmung des Rates, der es angeno
 4. Abschnitt: Interpellation und Anfrage
 Art. 125
 1 Mit einer Interpellation oder einer Anfrage wird der Bundesrat aufgefordert, über
+
 Angelegenheiten des Bundes Auskunft zu geben.
 2 Der Bundesrat antwortet in der Regel bis zur nächsten Session.
 3 Eine Interpellation oder Anfrage kann dringlich erklärt werden.
@@ -2321,13 +2366,16 @@ raten. Die Kommissionen erstatten ihren Räten Bericht und stellen Antrag.
 
 sie ihrem Rat eine entsprechende parlamentarische Initiative oder einen entsprechenden Vorstoss.
 3 Lehnt die vorberatende Kommission die Petition ab, so beantragt sie dem Rat, von
+
 der Petition ohne weitere Folge Kenntnis zu nehmen.
 4 Unterstützt der Rat entgegen dem Antrag der Kommission die Petition, so weist er
+
 die Petition mit dem Auftrag an die Kommission zurück, eine parlamentarische Initiative oder einen Vorstoss im Sinne von Absatz 2 auszuarbeiten.
-5 Petitionen, deren Ziel die Bundesversammlung mit einer parlamentarischen Initiative oder mit einem Vorstoss nicht erreichen kann oder die einen offensichtlich
+5 Petitionen, deren Ziel die Bundesversammlung mit einer parlamentarischen Initia-
+
+tive oder mit einem Vorstoss nicht erreichen kann oder die einen offensichtlich
 abwegigen Inhalt aufweisen sowie querulatorische Petitionen können von den Präsidentinnen oder Präsidenten der vorberatenden Kommissionen beider Räte direkt
 beantwortet werden.
-
 Art. 127
 
 Petitionen zu hängigen Beratungsgegenständen
@@ -2405,9 +2453,9 @@ Gesamterneuerung
 1 Die Mitglieder des Bundesrates werden von der Vereinigten Bundesversammlung
 
 in der Session nach der Gesamterneuerung des Nationalrates gewählt.
-2 Die Sitze werden einzeln und nacheinander besetzt, in der Reihenfolge des Amts-
+2 Die Sitze werden einzeln und nacheinander besetzt, in der Reihenfolge des Amtsal-
 
-alters der bisherigen Amtsinhaberinnen oder Amtsinhaber. Sitze, für die bisherige
+ters der bisherigen Amtsinhaberinnen oder Amtsinhaber. Sitze, für die bisherige
 Mitglieder des Bundesrates kandidieren, werden zuerst besetzt.
 3 In den beiden ersten Wahlgängen können alle wählbaren Personen gewählt wer-
 
@@ -2426,7 +2474,6 @@ mehr als eine Person vereinige diese Stimmenzahl auf sich.
 37
 
 171.10
-
 Art. 133
 
 Bundesversammlung
@@ -2437,7 +2484,6 @@ Besetzung von Vakanzen
 
 Rücktrittsschreibens oder nach dem unvorhergesehenen Ausscheiden eines Mitgliedes.
 2 Das neugewählte Mitglied tritt sein Amt spätestens zwei Monate nach seiner Wahl
-
 an.
 3 Sind mehrere Vakanzen zu besetzen, so ist für die Reihenfolge das Amtsalter der
 
@@ -2457,9 +2503,10 @@ Gesamterneuerung
 1 Wahlen in die eidgenössischen Gerichte finden vor Beginn der neuen Amtsdauer
 
 getrennt für die verschiedenen Gerichte und getrennt für die Richterinnen und Richter sowie die nebenamtlichen Richterinnen und Richter statt.
-2 Die Erneuerung geschieht entweder durch die Wiederwahl der sich wieder zur Verfügung stellenden Mitglieder oder, im Falle von Vakanzen oder der Abwahl eines
-Mitglieds, durch eine Ergänzungswahl.
+2 Die Erneuerung geschieht entweder durch die Wiederwahl der sich wieder zur Ver-
 
+fügung stellenden Mitglieder oder, im Falle von Vakanzen oder der Abwahl eines
+Mitglieds, durch eine Ergänzungswahl.
 Art. 136
 
 Wiederwahl
@@ -2474,8 +2521,8 @@ bleiben unberücksichtigt. Wahlzettel, auf denen alle Namen gestrichen sind, ble
 gültig und zählen für die Berechnung des absoluten Mehrs.
 
 3 Es findet nur ein Wahlgang statt. Kandidierende, welche das absolute Mehr nicht
-erreichen, können in der Ergänzungswahl antreten.
 
+erreichen, können in der Ergänzungswahl antreten.
 Art. 137
 
 Ergänzungswahl
@@ -2523,7 +2570,9 @@ Wahlen gemäss den Regeln für die Wahlen in den Bundesrat vor.
 
 5. Kapitel: Bestätigung von Wahlen
 Art. 140
-1 Die Bundesversammlung nimmt die ihr durch das Gesetz übertragenen Bestätigungen von Wahlen vor.
+1 Die Bundesversammlung nimmt die ihr durch das Gesetz übertragenen Bestätigun-
+
+gen von Wahlen vor.
 2 Eine Kommission der Vereinigten Bundesversammlung begutachtet die Wahl, mit
 
 Ausnahme der Wahl der Generalsekretärin oder des Generalsekretärs der Bundesversammlung. Die Kommission kann zu diesem Zweck die zu bestätigende Person
@@ -2626,8 +2675,8 @@ auf.
 Parlamentsgesetz
 
 3 Das Bundesgericht vertritt die Entwürfe für die Voranschläge und die Rechnungen
-
 der eidgenössischen Gerichte vor der Bundesversammlung. Für die Bundesversammlung übernimmt diese Aufgabe die Verwaltungsdelegation der Bundesversammlung, für die Eidgenössische Finanzkontrolle die Finanzdelegation.
+
 Art. 143
 
 Finanzplan
@@ -2637,6 +2686,7 @@ Finanzplan
 Bundesrat unterbreitet der Bundesversammlung zur Kenntnisnahme den
 Bericht zum Finanzplan über die drei dem Voranschlagsjahr folgenden Jahre zwei
 Monate vor Beginn der Session, in der er behandelt werden soll.
+
 2 Die Gliederung des Finanzplans soll die Verbindung von Sach- und Finanzplanung
 
 unterstützen.
@@ -2659,6 +2709,7 @@ abgestimmt.
 Bundesrat unterbreitet der Bundesversammlung die Berichte über seine
 Geschäftsführung im vorhergehenden Jahr zwei Monate vor Beginn der Session, in
 der sie behandelt werden sollen.
+
 3 Der
 
 Geschäftsbericht des Bundesrates orientiert über die Schwerpunkte seiner
@@ -2669,9 +2720,9 @@ Art. 145
 
 Behandlung des Geschäftsberichts
 
-1 Die Bundespräsidentin oder der Bundespräsident vertritt den Bericht des Bundes-
+1 Die Bundespräsidentin oder der Bundespräsident vertritt den Bericht des Bundesra-
 
-rates über seine Geschäftsführung in den Räten.
+tes über seine Geschäftsführung in den Räten.
 2 Die Bundesversammlung genehmigt diesen Bericht in der Form eines einfachen
 
 Bundesbeschlusses.
@@ -2686,7 +2737,6 @@ Bundesbeschluss über die Ziele der Legislaturplanung.
 2 Die Legislaturplanung besteht aus den Richtlinien der Regierungspolitik und dem
 
 Legislaturfinanzplan; sie werden sachlich und zeitlich miteinander verknüpft.
-
 41
 
 171.10
@@ -2694,10 +2744,11 @@ Legislaturfinanzplan; sie werden sachlich und zeitlich miteinander verknüpft.
 Bundesversammlung
 
 3 Die Richtlinien legen die politischen Leitlinien und die wichtigsten Ziele für die
-
 neue Legislaturperiode dar. Den Zielen sind die jeweiligen prioritären Massnahmen
 zugeordnet.
-4 Im Weiteren geben die Richtlinien einen Überblick über die in der neuen Legislaturperiode geplanten Vorlagen und über die bedeutendsten Geschäfte, die in die
+4 Im Weiteren geben die Richtlinien einen Überblick über die in der neuen Legisla-
+
+turperiode geplanten Vorlagen und über die bedeutendsten Geschäfte, die in die
 Entscheidungszuständigkeit des Bundesrates fallen.
 5 Der Legislaturfinanzplan setzt auf Grund der Prioritätenordnung der Richtlinien
 
@@ -2723,14 +2774,18 @@ Weitere Planungen und Berichte
 
 rat der Bundesversammlung weitere Planungen und Berichte zur Information oder
 zur Kenntnisnahme unterbreiten.
-2 Er kann der Bundesversammlung die Ziele oder Schlussfolgerungen wichtiger
+2 Er
+
+kann der Bundesversammlung die Ziele oder Schlussfolgerungen wichtiger
 Planungen oder Berichte in der Form des Entwurfs zu einem einfachen Bundesbeschluss oder zu einem Bundesbeschluss vorlegen.
+
 3 Der Bundesrat unterbreitet der Bundesversammlung periodisch einen Bericht zur
+
 Aussenpolitik der Schweiz.
 4 Die Bundesversammlung kann zu weiteren wichtigen Planungen und Berichten
+
 Grundsatz- und Planungsbeschlüsse in der Form des einfachen Bundesbeschlusses
 oder des Bundesbeschlusses fassen.
-
 Art. 149
 
 Überweisung von Botschaften und Berichten des Bundesrates
@@ -2739,6 +2794,7 @@ Art. 149
 
 vierzehn Tage vor der Sitzung der vorberatenden Kommission zu.
 2 Die Parlamentsdienste leiten die vom Bundesrat und von der Bundesverwaltung an
+
 die Bundesversammlung oder ihre Kommissionen gerichteten Unterlagen den Ratsmitgliedern zu.
 
 42
@@ -2783,13 +2839,16 @@ im Interesse des Staatsschutzes oder der Nachrichtendienste geheim zu halten sin
 
 re vorsehen, dass Informationen, die dem Amtsgeheimnis gemäss Artikel 8 unterstehen, nur einer Subkommission zukommen.
 4 Besteht zwischen einer Kommission und dem Bundesrat Uneinigkeit über den
+
 Umfang der Informationsrechte, so kann die Kommission das Präsidium desjenigen
 Rates anrufen, dem sie angehört. Das Präsidium vermittelt zwischen Kommission
 und Bundesrat.
 5 Das Präsidium entscheidet endgültig, wenn zwischen der Kommission und dem
 
 Bundesrat strittig ist, ob die Informationen der Aufgabenerfüllung der Kommissionen nach Absatz 1 dienen.
-6 Der Bundesrat kann der Kommission, anstatt Einsicht in die Unterlagen zu gewähren, einen Bericht vorlegen, wenn zwischen ihm und der Kommission strittig ist, ob
+6 Der Bundesrat kann der Kommission, anstatt Einsicht in die Unterlagen zu gewäh-
+
+ren, einen Bericht vorlegen, wenn zwischen ihm und der Kommission strittig ist, ob
 die Kommission nach Absatz 2 Anspruch auf die Informationen hat, und wenn die
 Vermittlung des Ratspräsidiums erfolglos bleibt.
 7 Das Ratspräsidium kann zur Vorbereitung der Vermittlung ohne Einschränkungen
@@ -2813,7 +2872,6 @@ nungen in Kenntnis.
 43
 
 171.10
-
 Art. 152
 
 Bundesversammlung
@@ -2823,18 +2881,25 @@ Information und Konsultation im Bereich der Aussenpolitik
 1 Die für die Aussenpolitik zuständigen Kommissionen und der Bundesrat pflegen
 
 den gegenseitigen Kontakt und Meinungsaustausch.
-2 Der Bundesrat informiert die Ratspräsidien und die für die Aussenpolitik zuständigen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpolitische Entwicklungen. Die für die Aussenpolitik zuständigen Kommissionen
+2 Der Bundesrat informiert die Ratspräsidien und die für die Aussenpolitik zuständi-
+
+gen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpolitische Entwicklungen. Die für die Aussenpolitik zuständigen Kommissionen
 leiten diese Informationen an andere zuständige Kommissionen weiter.
 3 Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu
 
 wesentlichen Vorhaben sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er
 informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben
 und über den Fortgang der Verhandlungen.
-4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsidenten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
-umgehend ihre Kommissionen.
-5 Die für die Aussenpolitik zuständigen Kommissionen oder andere zuständige
-Kommissionen können vom Bundesrat verlangen, dass er sie informiert oder konsultiert.
+3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen internationalen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
+vorläufig anwendet.12
+4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsi-
 
+denten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
+umgehend ihre Kommissionen.
+5 Die
+
+für die Aussenpolitik zuständigen Kommissionen oder andere zuständige
+Kommissionen können vom Bundesrat verlangen, dass er sie informiert oder konsultiert.
 Art. 153
 
 Informationsrechte der Aufsichtskommissionen
@@ -2843,32 +2908,41 @@ Informationsrechte der Aufsichtskommissionen
 
 Aufsichtskommissionen haben neben den Informationsrechten nach Artikel 150 das Recht, mit allen Behörden, Amtsstellen und übrigen Trägern von Aufgaben des Bundes direkt zu verkehren und von ihnen zweckdienliche Auskünfte und
 Unterlagen zu erhalten.
-2 Sie können von Personen und Amtsstellen ausserhalb der Bundesverwaltung
+
+2 Sie
+
+können von Personen und Amtsstellen ausserhalb der Bundesverwaltung
 Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der
 Oberaufsicht notwendig ist. Das Recht zur Zeugnisverweigerung nach Artikel 42 des
-Bundesgesetzes vom 4. Dezember 194712 über den Bundeszivilprozess ist sinngemäss anwendbar.
+Bundesgesetzes vom 4. Dezember 194713 über den Bundeszivilprozess ist sinngemäss anwendbar.
+
 3 Sie orientieren den Bundesrat vorgängig über Befragungen von Personen, die ihm
+
 unterstellt sind. Sie hören den Bundesrat auf sein Verlangen vor der Auskunftserteilung von Personen oder der Herausgabe von Unterlagen an.
 4 Sie entscheiden endgültig über die Ausübung ihrer Informationsrechte. Sie haben
 
 keinen Anspruch auf Einsichtnahme in Unterlagen, die der unmittelbaren Entscheidfindung des Bundesratskollegiums dienen oder die im Interesse des Staatsschutzes
 oder der Nachrichtendienste geheim zu halten sind.
-5 Sie treffen geeignete Vorkehrungen für den Geheimnisschutz nach Artikel 150
-
-Absatz 3. Zu diesem Zweck sowie für den Fall, dass ihre Informationsrechte zur
-Wahrnehmung der Oberaufsicht nicht ausreichen, können sie ihre Delegationen mit
-der Abklärung einer konkreten Frage beauftragen.
-
 12
+
+13
 
 44
 
+Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung
+von völkerrechtlichen Verträgen, in Kraft seit 1. April 2005 (AS 2005 1245 1246;
+BBl 2004 761 1017).
 SR 273
 
 171.10
 
 Parlamentsgesetz
 
+5 Sie treffen geeignete Vorkehrungen für den Geheimnisschutz nach Artikel 150
+
+Absatz 3. Zu diesem Zweck sowie für den Fall, dass ihre Informationsrechte zur
+Wahrnehmung der Oberaufsicht nicht ausreichen, können sie ihre Delegationen mit
+der Abklärung einer konkreten Frage beauftragen.
 Art. 154
 
 Informationsrechte der Delegationen der Aufsichtskommissionen
@@ -2907,8 +2981,9 @@ des Zeugnisses verpflichtet.
 nur als Auskunftsperson befragt werden.
 4 Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunfts-
 
-personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194713 über den Bundeszivilprozess..
+personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194714 über den Bundeszivilprozess..
 5 Für die Protokollierung wird die Befragung von Personen auf einem Tonträger
+
 aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung
 vorgelegt.
 6 Für
@@ -2922,14 +2997,8 @@ Stellung von Personen im Dienst des Bundes
 1 Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss
 
 Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
-2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
-
-vom 4. Dezember 194714 über den Bundeszivilprozess ist sinngemäss anwendbar.
-
-13
 14
 
-SR 273
 SR 273
 
 45
@@ -2938,15 +3007,18 @@ SR 273
 
 Bundesversammlung
 
+2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
+
+vom 4. Dezember 194715 über den Bundeszivilprozess ist sinngemäss anwendbar.
 3 Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusse-
 
 rungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von
 Aussagen gegenüber einer Kommission darf gegen sie nur nach Anhörung der
 betreffenden Kommission ein Verfahren eröffnet werden.
 4 Personen im Dienste des Bundes nach diesem Gesetz sind das Bundespersonal
+
 sowie Personen, die unmittelbar mit öffentlich-rechtlichen Aufgaben des Bundes
 betraut sind. Die Art der Beziehung zum Bund ist nicht massgebend.
-
 Art. 157
 
 Stellungnahme der betroffenen Behörde
@@ -2957,14 +3029,14 @@ Art. 158
 
 Empfehlung an die verantwortliche Behörde
 
-1 Eine Aufsichtskommission
+1 Eine Aufsichtskommission oder -delegation kann im Bereich der Oberaufsicht
 
-oder -delegation kann im Bereich der Oberaufsicht
 Empfehlungen an die verantwortliche Behörde richten.
 2 Diese
 
 Behörde informiert die Aufsichtskommission oder -delegation über die
 Umsetzung der Empfehlung.
+
 3 Die Empfehlung und die Stellungnahme der verantwortlichen Behörde werden ver-
 
 öffentlicht, sofern keine schützenswerten Interessen entgegenstehen.
@@ -2979,10 +3051,10 @@ Teilnahme des Bundesrates an den Ratsverhandlungen
 desjenigen Departements teil, in dessen Geschäftsbereich der Beratungsgegenstand
 gehört.
 2 Die Mitglieder des Bundesrats können sich von Personen im Dienst des Bundes
+
 oder von Sachverständigen begleiten lassen. Diesen kann ausnahmsweise auf Antrag
 des Mitgliedes des Bundesrats zu Angelegenheiten, die besondere fachtechnische
 Kenntnisse erfordern, das Wort erteilt werden.
-
 Art. 160
 
 Teilnahme des Bundesrates an den Kommissionssitzungen
@@ -2991,17 +3063,24 @@ Teilnahme des Bundesrates an den Kommissionssitzungen
 
 oder zu welchen er Stellung genommen hat, nimmt in der Regel ein Mitglied des
 Bundesrates an den Kommissionssitzungen teil.
-2 Die Mitglieder des Bundesrates können sich im Einvernehmen mit der Kommissionspräsidentin oder dem Kommissionspräsidenten durch Personen im Dienste des
-Bundes vertreten lassen.
-3 Die Mitglieder des Bundesrates und ihre Vertreterinnen oder Vertreter sind befugt,
-sich von Sachverständigen begleiten zu lassen.
+
+15
 
 46
+
+SR 273
 
 171.10
 
 Parlamentsgesetz
 
+2 Die Mitglieder des Bundesrates können sich im Einvernehmen mit der Kommissi-
+
+onspräsidentin oder dem Kommissionspräsidenten durch Personen im Dienste des
+Bundes vertreten lassen.
+3 Die Mitglieder des Bundesrates und ihre Vertreterinnen oder Vertreter sind befugt,
+
+sich von Sachverständigen begleiten zu lassen.
 Art. 161
 
 Teilnahme der Bundeskanzlerin oder des Bundeskanzlers
@@ -3052,19 +3131,20 @@ Aufgabe und Einsetzung
 
 1 Die Bundesversammlung kann im Rahmen der Oberaufsicht zur Ermittlung der
 
-Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine gemeinsame Parlamentarische Untersuchungskommission (PUK) beider Räte einsetzen,
-wenn Vorkommnisse von grosser Tragweite der Klärung bedürfen.
-2 Die Einsetzung erfolgt nach Anhörung des Bundesrates durch einfachen Bundes-
-
-beschluss. Darin werden der Auftrag und die finanziellen Mittel der Untersuchungskommission festgelegt.
+Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen eine gemein-
 
 47
 
 171.10
 
-Art. 164
-
 Bundesversammlung
+
+same Parlamentarische Untersuchungskommission (PUK) beider Räte einsetzen,
+wenn Vorkommnisse von grosser Tragweite der Klärung bedürfen.
+2 Die Einsetzung erfolgt nach Anhörung des Bundesrates durch einfachen Bundes-
+
+beschluss. Darin werden der Auftrag und die finanziellen Mittel der Untersuchungskommission festgelegt.
+Art. 164
 
 Organisation
 
@@ -3083,7 +3163,9 @@ Verfahren
 
 Untersuchungskommission trifft nach Massgabe des Auftrages und dieses
 Gesetzes die für ihre Ermittlungen erforderlichen verfahrensmässigen Vorkehren.
+
 2 Die Behörden des Bundes und der Kantone haben der Untersuchungskommission
+
 Amts- und Rechtshilfe zu leisten.
 3 Die wesentlichen verfahrensmässigen Vorgänge werden protokolliert.
 
@@ -3100,13 +3182,29 @@ Aufsichtskommissionen (Art. 150 und 153–156).
 die Beweiserhebung einsetzen. Die Untersuchungsbeauftragten arbeiten gemäss
 Auftrag und Weisung der Kommission.
 3 Die Untersuchungskommission kann das Recht zur Zeugeneinvernahme nicht an
+
 die Untersuchungsbeauftragten delegieren.
-4 Die durch Untersuchungsbeauftragte befragten Personen haben das Recht, die
+4 Die
+
+durch Untersuchungsbeauftragte befragten Personen haben das Recht, die
 Aussage sowie die Übergabe von Unterlagen zu verweigern. In diesem Fall werden
 die Personen von der Untersuchungskommission befragt.
-5 Für
 
-die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgesetzes vom 4. Dezember 194715 über den Bundeszivilprozess sinngemäss Anwendung, soweit dieses Gesetz nichts anderes regelt.
+5 Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgeset-
+
+zes vom 4. Dezember 194716 über den Bundeszivilprozess sinngemäss Anwendung,
+soweit dieses Gesetz nichts anderes regelt.
+
+16
+
+48
+
+SR 273
+
+171.10
+
+Parlamentsgesetz
+
 Art. 167
 
 Stellung des Bundesrates
@@ -3117,23 +3215,13 @@ ginnen oder Zeugen beizuwohnen und dabei Ergänzungsfragen zu stellen sowie in
 die herausgegebenen Unterlagen und in die Gutachten und Einvernahmeprotokolle
 der Untersuchungskommission Einsicht zu nehmen.
 2 Er kann sich zum Ergebnis der Untersuchung vor der Untersuchungskommission
+
 und in einem Bericht an die Bundesversammlung äussern.
-
-15
-
-48
-
-SR 273
-
-171.10
-
-Parlamentsgesetz
-
 3 Der Bundesrat bezeichnet ein Mitglied aus seiner Mitte, das ihn gegenüber der
+
 Untersuchungskommission vertritt. Dieses kann seinerseits für die Wahrnehmung
 der Rechte des Bundesrates gemäss Absatz 1 eine geeignete Verbindungsperson
 beauftragen.
-
 Art. 168
 
 Rechte der Betroffenen
@@ -3143,6 +3231,7 @@ Rechte der Betroffenen
 Untersuchungskommission stellt fest, welche Personen durch die Untersuchung in ihren Interessen unmittelbar betroffen sind und informiert diese Personen
 unverzüglich darüber. Ihnen steht das in Artikel 167 Absatz 1 genannte Recht zu,
 soweit sie betroffen sind.
+
 2 Die Untersuchungskommission kann das Recht der betroffenen Person, bei Befra-
 
 gungen anwesend zu sein und Akteneinsicht zu bekommen, einschränken oder ihr
@@ -3155,8 +3244,7 @@ diese verwendet werden.
 4 Die Untersuchungskommission kann Betroffenen auf deren Antrag gestatten, für
 
 das gesamte Verfahren oder für einzelne Sitzungen eine Anwältin oder einen Anwalt
-beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erforderlich erscheint. Die Anwältin oder der Anwalt kann nur Beweisanträge und
-Ergänzungsfragen stellen.
+beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erforderlich erscheint. Die Anwältin oder der Anwalt kann nur Beweisanträge und Ergänzungsfragen stellen.
 5 Nach Abschluss der Ermittlungen und vor der Berichterstattung an die Räte erhal-
 
 ten die Personen, gegen die Vorwürfe erhoben werden, Einsicht in die entsprechenden Teile des Berichtsentwurfs. Sie erhalten Gelegenheit, sich dazu innert einer
@@ -3173,17 +3261,6 @@ Schweigepflicht
 
 der Schweigepflicht, bis der Bericht an die Bundesversammlung veröffentlicht wird.
 Die befragten Personen sind insbesondere gegenüber ihren Vorgesetzten nicht
-befugt, über die Befragungen oder über Dokumentationsbegehren Aussagen zu
-machen.
-2 Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Ver-
-
-traulichkeit der Kommissionssitzungen.
-3 Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des
-Archivierungsgesetzes vom 26. Juni 199816 entscheiden die Präsidentin oder der
-
-16
-
-SR 152.1
 
 49
 
@@ -3191,6 +3268,12 @@ SR 152.1
 
 Bundesversammlung
 
+befugt, über die Befragungen oder über Dokumentationsbegehren Aussagen zu
+machen.
+2 Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
+3 Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des
+
+Archivierungsgesetzes vom 26. Juni 199817 entscheiden die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 Art. 170
@@ -3200,12 +3283,13 @@ Falsches Zeugnis, falsches Gutachten
 1 Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur
 
 Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen
-Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches17 bestraft.
+Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches18 bestraft.
 2 Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen
+
 verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
 3 Die strafbaren Handlungen, einschliesslich der Verletzung der Schweigepflicht
-gemäss Artikel 169 Absatz 1, unterstehen der Bundesgerichtsbarkeit.
 
+gemäss Artikel 169 Absatz 1, unterstehen der Bundesgerichtsbarkeit.
 Art. 171
 
 Wirkung auf andere Verfahren und Abklärungen
@@ -3214,15 +3298,30 @@ Wirkung auf andere Verfahren und Abklärungen
 
 die Bundesversammlung die Einsetzung einer Untersuchungskommission
 beschlossen, so sind weitere Abklärungen der im Auftrag an die Untersuchungskommission genannten Vorkommnisse durch andere Kommissionen ausgeschlossen.
+
 2 Die Einsetzung einer Untersuchungskommission hindert die Durchführung von
 
 zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
 Gerichtsverfahren in Strafsachen nicht.
-3 Personalrechtliche Untersuchungen oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen,
+3 Personalrechtliche Untersuchungen oder Administrativuntersuchungen des Bun-
+
+des, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen,
 bis die Untersuchungskommission die Fortsetzung bewilligt.
 4 Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden
 die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident
 der Geschäftsprüfungsdelegation.
+
+17
+18
+
+50
+
+SR 152.1
+SR 311.0
+
+171.10
+
+Parlamentsgesetz
 
 10. Titel: Schlussbestimmungen
 Art. 172
@@ -3230,17 +3329,6 @@ Art. 172
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
-
-17
-
-50
-
-SR 311.0
-
-171.10
-
-Parlamentsgesetz
-
 Art. 173
 
 Übergangsbestimmungen
@@ -3271,13 +3359,13 @@ Inkrafttreten
 3 Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das
 
 Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in
-Kraft.18 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
-17. Dezember 197619 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
-Datum des Inkrafttretens: 1. Dez. 200320
+Kraft.19 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom
+17. Dezember 197620 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+Datum des Inkrafttretens: 1. Dez. 200321
 
-18
 19
 20
+21
 
 1. Tag der Wintersession 2007
 SR 161.1
@@ -3298,38 +3386,38 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Garantiegesetz vom 26. März 193421
+Garantiegesetz vom 26. März 193422
 
 2.
 
-Dekret der Bundesversammlung vom 15. November 184822 betreffend den
+Dekret der Bundesversammlung vom 15. November 184823 betreffend den
 von den obersten Bundesbehörden zu leistenden Amtseid
 
 3.
 
-Geschäftsverkehrsgesetz vom 23. März 196223. Artikel 8septies bleibt in
+Geschäftsverkehrsgesetz vom 23. März 196224. Artikel 8septies bleibt in
 Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174
 Abs. 3).
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. Dezember 197624 über die politischen Rechte
+1. Bundesgesetz vom 17. Dezember 197625 über die politischen Rechte
 Art. 18
 Aufgehoben
 Art. 59
 ...
 
-2. Verantwortlichkeitsgesetz vom 14. März 195825
+2. Verantwortlichkeitsgesetz vom 14. März 195826
 Art. 1 Abs. 1 Bst.a
 Aufgehoben
 Art. 2 Abs. 2
 ...
-21
 22
 23
 24
 25
+26
 
 52
 
@@ -3348,7 +3436,7 @@ Art. 14 Abs. 1, 3 und 4
 3 Aufgehoben
 
 3. Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 199726
+vom 21. März 199727
 Art. 7a
 ...
 Art. 48a
@@ -3368,7 +3456,7 @@ Gliederungstitel vor Art. 62f
 Art. 62f
 ...
 
-26
+27
 
 SR 172.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
@@ -3378,38 +3466,41 @@ SR 172.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Bundesversammlung
 
-4. Bundesrechtspflegegesetz vom 16. Dezember 194327,
-Bundesgerichtsgesetz28 und Strafgerichtsgesetz vom 4. Oktober 200229
-a. Bundesrechtspflegegesetz vom 16. Dezember 194330
+4. Bundesrechtspflegegesetz vom 16. Dezember 194328,
+Bundesgerichtsgesetz29 und Strafgerichtsgesetz vom 4. Oktober 200230
+a. Bundesrechtspflegegesetz vom 16. Dezember 194331
 Art. 5a
 ...
-b. Ersetzt das Bundesgerichtsgesetz31 der Vorlage Totalrevision Bundesrechtspflege32 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
+b. Ersetzt das Bundesgerichtsgesetz32 der Vorlage Totalrevision Bundesrechtspflege33 das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:
 Art. 10a
 
 Immunität
 
-1 Gegen die Richter und Richterinnen kann während ihrer Amtsdauer wegen Ver-
+1 Gegen
 
-brechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung
+die Richter und Richterinnen kann während ihrer Amtsdauer wegen
+Verbrechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung
 oder Tätigkeit stehen, ein Strafverfahren nur mit ihrer schriftlichen Zustimmung
 oder derjenigen des Gesamtgerichts eingeleitet werden.
+
 2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr oder im Fall
+
 des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
 Verhaftung muss von der anordnenden Behörde innert 24 Stunden direkt beim
 Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person
-nicht ihr schriftliches Einverständnis zur Haft gegeben hat.33
+nicht ihr schriftliches Einverständnis zur Haft gegeben hat.34
 3 Ist ein Strafverfahren wegen den in Absatz 1 genannten Straftaten bei Antritt des
+
 Amtes bereits eingeleitet, so hat die Person das Recht, gegen die Fortsetzung der
 bereits angeordneten Haft sowie gegen Vorladungen zu Verhandlungen den Entscheid des Gesamtgerichts zu verlangen. Die Eingabe hat keine aufschiebende
-Wirkung.34
+Wirkung.35
 4 Gegen eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe, deren Vollzug
 
-vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.35
+vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.36
 5 Wird die Zustimmung zur Strafverfolgung eines Richters oder einer Richterin ver-
 
-weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.36
+weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.37
 
-27
 28
 29
 30
@@ -3419,6 +3510,7 @@ weigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesve
 34
 35
 36
+37
 
 54
 
@@ -3437,33 +3529,33 @@ Parlamentsgesetz
 
 171.10
 
-c. Strafgerichtsgesetz vom 4. Oktober 200237
+c. Strafgerichtsgesetz vom 4. Oktober 200238
 Art. 11a
 ...
 
-5. Schweizerisches Strafgesetzbuch38
+5. Schweizerisches Strafgesetzbuch39
 Art. 340 Ziff. 1 Abs. 1
 ...
 
-6. Militärstrafprozess vom 23. März 197939
+6. Militärstrafprozess vom 23. März 197940
 Art. 15a
 ...
 
-7. Finanzhaushaltgesetz vom 6. Oktober 198940
+7. Finanzhaushaltgesetz vom 6. Oktober 198941
 Art. 23 Abs. 2–4
 Aufgehoben
 Art. 27
 ...
 
-8. Alkoholgesetz vom 21. Juni 193241
+8. Alkoholgesetz vom 21. Juni 193242
 Art. 71 Abs. 3
 ...
 
-37
 38
 39
 40
 41
+42
 
 SR 173.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -3477,11 +3569,11 @@ SR 680. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Bundesversammlung
 
-9. Alpentransit-Beschluss vom 4. Oktober 199142
+9. Alpentransit-Beschluss vom 4. Oktober 199143
 Art. 20 Abs. 3 zweiter Satz
 ...
 
-42
+43
 
 56
 
