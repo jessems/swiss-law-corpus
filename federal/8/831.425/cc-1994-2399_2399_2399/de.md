@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 28. Dezember 1999)
+vom 3. Oktober 1994 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
-und Artikel 99 des Bundesgesetzes über den Versicherungsvertrag 2 (VVG),
+und Artikel 99 des Bundesgesetzes über den Versicherungsvertrag2 (VVG),
 verordnet:
 
 1. Abschnitt: Freizügigkeitsfall
@@ -126,19 +126,26 @@ SR 831.40
 
 Freizügigkeitsverordnung
 
-Art. 74
+Art. 6a4
 
 831.425
 
+Aufnahme in die reglementarischen Leistungen
+
+Für den EInkauf in die vollen reglementarischen Leistungen (Art. 9 Abs. 2 FZG) gilt
+die Einschränkung nach Artikel 60a der Verordnung vom 18. April 19845 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2).
+Art. 76
+
 Verzugszinssatz
 
-Der Verzugszinssatz entspricht dem BVG5-Mindestzinssatz plus einem Viertel Prozent.
+Der Verzugszinssatz entspricht dem BVG7-Mindestzinssatz plus einem Viertel Prozent.
 Art. 8
 
 Technischer Zinssatz
 
 Der Zinsrahmen für den technischen Zinssatz beträgt 3,5–4,5 Prozent.
-Art. 8a6
+Art. 8a8
 
 Zinssatz bei der Teilung der Austrittsleistung infolge Scheidung
 
@@ -146,8 +153,7 @@ Zinssatz bei der Teilung der Austrittsleistung infolge Scheidung
 
 für die Aufzinsung der im Zeitpunkt der Eheschliessung erworbenen Austritts- und
 Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Ehescheidung der im entsprechenden Zeitraum gültige Mindestzinssatz nach Artikel 12 der
-Verordnung vom 18. April 19847 über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVV 2) angewandt.
+BVV 29 angewandt.
 2 Für die Zeit vor dem 1. Januar 1985 gilt der Zinssatz von 4 Prozent.
 
 Art. 9
@@ -169,16 +175,16 @@ gigkeitskonto erhalten.
 
 Vorsorge dienende Kapital- oder Rentenversicherungen, einschliesslich allfälliger
 Zusatzversicherungen für den Todes- oder Invaliditätsfall bei:
-a.
-
 4
 5
 6
 7
+8
+9
 
-einer der ordentlichen Versicherungsaufsicht unterstellten Versicherungseinrichtung oder einer durch diese Versicherungseinrichtungen gebildeten
-Gruppe; oder
-
+Eingefügt durch Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3086).
+SR 831.441.1
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 3604).
 SR 831.40
@@ -190,11 +196,16 @@ SR 831.441.1
 
 831.425
 
-b.
-
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
-einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des Bundesgesetzes vom 25. Juni 19828 über die berufliche Alters-,
+a.
+
+einer der ordentlichen Versicherungsaufsicht unterstellten Versicherungseinrichtung oder einer durch diese Versicherungseinrichtungen gebildeten
+Gruppe; oder
+
+b.
+
+einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des Bundesgesetzes vom 25. Juni 198210 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVG).
 
 3 Als Freizügigkeitskonten gelten besondere, ausschliesslich und unwiderruflich der
@@ -205,26 +216,17 @@ Art. 11
 
 Gesundheitliche Vorbehalte
 
-Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)9 gelten sinngemäss
+Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)11 gelten sinngemäss
 für Freizügigkeitspolicen sowie für Zusatzversicherungen nach Artikel 10 Absatz 3
 zweiter Satz.
-Art. 12
+Art. 1212
 
 Übertragung
 
-1 Die Austrittsleistung darf von der bisherigen Vorsorgeeinrichtung höchstens
-
-an
+1 Die Austrittsleistung darf von der bisherigen Vorsorgeeinrichtung höchstens an
 
 zwei Freizügigkeitseinrichtungen übertragen werden.
-2 Treten die Versicherten innerhalb eines Jahres nach Austritt aus der bisherigen
-
-Vorsorgeeinrichtung in eine neue ein, so haben sie dies ihrer Freizügigkeitseinrichtung mitzuteilen.
-3 Die Freizügigkeitseinrichtung hat das Vorsorgekapital an die neue Vorsorgeein-
-
-richtung zu überweisen, soweit es für die Finanzierung der Eintrittsleistung benötigt
-wird.
-4 Die Versicherten können jederzeit die Freizügigkeitseinrichtung oder die Form der
+2 Die Versicherten können jederzeit die Freizügigkeitseinrichtung oder die Form der
 
 Erhaltung des Vorsorgeschutzes wechseln.
 Art. 13
@@ -237,7 +239,7 @@ Vertrag oder Reglement.
 2 Die Leistungen werden nach Vertrag oder Reglement als Rente oder als Kapitalab-
 
 findung ausbezahlt. Als Leistungen gelten auch die Barauszahlung (Art. 5 FZG) und
-der Vorbezug (Art. 30c BVG10 und Art. 331e OR11).
+der Vorbezug (Art. 30c BVG13 und Art. 331e OR14).
 3 Die
 
 Hinterlassenen- und die Invalidenrenten sind im Umfange der gesetzlichen
@@ -248,10 +250,11 @@ Die gesetzliche Mindestvorsorge wird aufgrund des nach BVG erworbenen Altersguth
 
 a.
 
-8
-9
 10
 11
+12
+13
+14
 
 4
 
@@ -259,6 +262,8 @@ bei der Freizügigkeitspolice dem Deckungskapital;
 
 SR 831.40
 SR 220
+Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3086).
 SR 831.40
 SR 220
 
@@ -289,7 +294,7 @@ im Erlebensfall die Versicherten;
 b.
 
 im Todesfall in nachstehender Reihe:
-1. die Hinterlassenen nach BVG12 , sowie der Witwer,
+1. die Hinterlassenen nach BVG15 , sowie der Witwer,
 2. natürliche Personen, die von den Versicherten in erheblichem Masse
 unterstützt worden sind,
 3. übrige gesetzliche Erben, unter Ausschluss des Gemeinwesens.
@@ -297,14 +302,14 @@ unterstützt worden sind,
 2 Die Versicherten können im Vertrag die Ansprüche der Begünstigten näher be-
 
 zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.
-Art. 1613
+Art. 1616
 
 Auszahlung der Altersleistungen
 
 1 Altersleistungen von Freizügigkeitspolicen und Freizügigkeitskonten dürfen frühe-
 
 stens fünf Jahre vor und spätestens fünf Jahre nach Erreichen des Rentenalters nach
-Artikel 13 Absatz 1 BVG14 ausbezahlt werden.
+Artikel 13 Absatz 1 BVG17 ausbezahlt werden.
 2 Beziehen die Versicherten eine volle Invalidenrente der Eidgenössischen Invali-
 
 denversicherung und wird das Invaliditätsrisiko nach Artikel 10 Absätze 2 und 3
@@ -315,18 +320,18 @@ Art. 17
 Abtretung und Verpfändung
 
 Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
-noch abgetreten werden. Vorbehalten bleiben Artikel 22 FZG sowie die Artikel 30b BVG15 und 331d OR16.
+noch abgetreten werden. Vorbehalten bleiben Artikel 22 FZG sowie die Artikel 30b BVG18 und 331d OR19.
 Art. 18
 
 Finanzierung
 
 1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
 
-12
-13
-14
 15
 16
+17
+18
+19
 
 SR 831.40
 Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1996 3450).
@@ -348,16 +353,16 @@ Art. 19
 
 Anlagevorschriften für Freizügigkeitsstiftungen
 
-1 Die Gelder der Freizügigkeitsstiftungen sind nach Artikel 71 Absatz 1 BVG17 und
+1 Die Gelder der Freizügigkeitsstiftungen sind nach Artikel 71 Absatz 1 BVG20 und
 
-den Artikeln 49–60 der BVV 218 und nur bei oder durch Vermittlung einer dem
-Bundesgesetz über die Banken und Sparkassen (Bankengesetz)19 unterstellten Bank
+den Artikeln 49–60 der BVV 221 und nur bei oder durch Vermittlung einer dem
+Bundesgesetz über die Banken und Sparkassen (Bankengesetz)22 unterstellten Bank
 anzulegen.
 2 Gelder, die eine Stiftung im eigenen Namen bei einer Bank anlegt, gelten als Spar-
 
 einlagen der einzelnen Versicherten im Sinne des Bankengesetzes.
 
-Abschnitt 2a:20 Zentralstelle 2. Säule
+Abschnitt 2a:23 Zentralstelle 2. Säule
 Art. 19a
 
 Register der vergessenen Guthaben
@@ -397,10 +402,10 @@ Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
 
-17
-18
-19
 20
+21
+22
+23
 
 6
 
@@ -428,11 +433,10 @@ Meldepflicht
 1 Vorsorgeeinrichtungen oder Einrichtungen, die Freizügigkeitskonten und -policen
 
 führen, melden Versicherte der Zentralstelle 2. Säule, soweit sie die betreffende Person nicht mehr erreichen können.
-2 Die Vorsorgeeinrichtungen oder Einrichtungen, die Freizügigkeitskonten und -po-
-
-licen führen und die auf die periodische Kontaktaufnahme verzichten, melden der
+2 Die Vorsorgeeinrichtungen oder Einrichtungen, die Freizügigkeitskonten und -policen führen und die auf die periodische Kontaktaufnahme verzichten, melden der
 Zentralstelle 2. Säule ihren gesamten Versichertenbestand mindestens einmal im
 Jahr (Art. 24b Abs. 3 FZG).
+
 Art. 19d
 
 Auskünfte an Versicherte und Begünstigte
@@ -455,7 +459,7 @@ Finanzierung
 
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
-für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der SFV21.
+für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der SFV24.
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
@@ -465,11 +469,9 @@ Art. 20
 
 Wirkungsanalyse
 
-Das Bundesamt für Sozialversicherung führt mit den Fachkreisen eine Analyse über
-die Wirkungen der Freizügigkeit bei den Versicherten, den Vorsorgeeinrichtungen
-und den Freizügigkeitseinrichtungen durch.
+Das BSV führt mit den Fachkreisen eine Analyse über die Wirkungen der Freizügigkeit bei den Versicherten, den Vorsorgeeinrichtungen und den Freizügigkeitseinrichtungen durch.
 
-21
+24
 
 SR 831.432.1
 
@@ -483,15 +485,15 @@ Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. November 198622 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+Die Verordnung vom 12. November 198625 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
 Art. 22
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 18. April 198423 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) wird wie folgt geändert:
+1. Die Verordnung vom 18. April 198426 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) wird wie folgt geändert:
 Art. 11 Abs. 3 Bst. a
 ...
-2. Die Verordnung vom 13. November 198524 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
+2. Die Verordnung vom 13. November 198527 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
 Art. 3 Abs. 2 Bst. d
 ...
 Art. 23
@@ -500,29 +502,29 @@ Art. 23
 
 Die Kantonalbanken, welche Freizügigkeitskonten ausserhalb einer Stiftung führen,
 müssen diese Konten spätestens ein Jahr nach Inkrafttreten dieser Verordnung in eine Stiftung eingebracht haben.
-Art. 23a25
+Art. 23a28
 
 Übergangsbestimmungen zur Änderung des FZG
-vom 18. Dezember 199826
+vom 18. Dezember 199829
 
 1 Die Vorsorgeeinrichtungen sowie die Einrichtungen, die Freizügigkeitskonten und
 -policen führen, müssen ihre Meldepflicht nach den Artikel 24a und 24b Absätze 2
 und 3 FZG erstmals bis 31. Dezember 1999 erfüllt haben.
-2 Die im Zeitpunkt des Inkrafttretens dieser Änderung beim Bundesamt für Sozial-
+2 Die im Zeitpunkt des Inkrafttretens dieser Änderung beim BSV hängigen Anfragen
 
-versicherung hängigen Anfragen von Versicherten und Begünstigten (Art. 19d) sind
-zur weiteren Bearbeitung der Zentralstelle 2. Säule zu übertragen.
+von Versicherten und Begünstigten (Art. 19d) sind zur weiteren Bearbeitung der
+Zentralstelle 2. Säule zu übertragen.
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-22
-23
-24
 25
 26
+27
+28
+29
 
 8
 
