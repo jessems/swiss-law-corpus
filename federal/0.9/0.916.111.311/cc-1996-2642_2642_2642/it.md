@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20010701-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del 1995
 
 0.916.111.311
 
-(Stato 26 marzo 2002)
+(Stato 11 febbraio 2003)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -715,7 +715,6 @@ Depositario
 
 1. Il segretario generale dell’Organizzazione delle Nazioni Unite è designato come
 depositario della presente Convenzione.
-2. Il depositario notifica a tutti i governi firmatari e aderenti ogni firma, ratifica, accettazione, approvazione, applicazione a titolo provvisorio della presente Conven-
 
 14
 
@@ -723,7 +722,7 @@ Acc. internazionale sui cereali
 
 0.916.111.311
 
-zione, nonché ogni adesione, notifica e preavviso ricevuti conformemente alle disposizioni degli articoli 29 e 32.
+2. Il depositario notifica a tutti i governi firmatari e aderenti ogni firma, ratifica, accettazione, approvazione, applicazione a titolo provvisorio della presente Convenzione, nonché ogni adesione, notifica e preavviso ricevuti conformemente alle disposizioni degli articoli 29 e 32.
 Art. 24
 
 Firma
@@ -812,17 +811,19 @@ Art. 32
 Emendamento
 
 1. Il Consiglio può, con votazione speciale, raccomandare ai membri un emendamento della presente Convenzione. L’emendamento ha effetto 100 giorni dopo che il
-depositario ha ricevuto notifiche di accettazione da membri esportatori che dispongono dei due terzi dei voti dei membri esportatori e da membri importatori che de16
+depositario ha ricevuto notifiche di accettazione da membri esportatori che dispongono dei due terzi dei voti dei membri esportatori e da membri importatori che
+16
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
-tengono i due terzi dei voti dei membri importatori o a una data ulteriore che il Consiglio fissa con votazione speciale. Il Consiglio può assegnare ai membri un termine
-per comunicare al depositario che essi accettano l’emendamento; se l’emendamento
-non è entrato in vigore allo scadere di tale termine, si considera ritirato. Il Consiglio
-fornisce al depositario le informazioni necessarie per determinare se il numero delle
-notifiche di accettazione ricevute è sufficiente affinché l’emendamento abbia effetto.
+detengono i due terzi dei voti dei membri importatori o a una data ulteriore che il
+Consiglio fissa con votazione speciale. Il Consiglio può assegnare ai membri un
+termine per comunicare al depositario che essi accettano l’emendamento; se l’emendamento non è entrato in vigore allo scadere di tale termine, si considera ritirato. Il
+Consiglio fornisce al depositario le informazioni necessarie per determinare se il
+numero delle notifiche di accettazione ricevute è sufficiente affinché l’emendamento
+abbia effetto.
 2. Ogni membro in nome del quale non è stata notificata l’accettazione di un emendamento alla data in cui esso ha effetto cessa, a decorrere da tale data, di essere parte
 della presente Convenzione, a meno che detto membro abbia comprovato al Consiglio di non aver potuto far accettare l’emendamento entro il termine fissato a seguito
 di difficoltà di procedura costituzionale e il Consiglio decida di prorogare per tale
@@ -848,28 +849,29 @@ fine alla presente Convenzione a decorrere dalla data e alle condizioni da esso 
 tempo necessario per procedere alla sua liquidazione, e a quel momento dispone dei
 poteri e esercita le funzioni necessarie a tale scopo.
 5. Il Consiglio notifica al depositario qualsiasi decisione adottata ai sensi del paragrafo 2 o paragrafo 3 del presente articolo.
-Art. 34
-
-Rapporti tra il preambolo e la Convenzione
-
-La presente Convenzione comprende il preambolo dell’Accordo internazionale sui
-cereali 1995.
 
 8
 
-Prorogata fino al 30 giugno 2003 dalla decisione del Consiglio internazionale dei cereali
-del 13 giu. 2001 (vedi RU 2002 458).
+Prorogata fino al 30 giu. 1999, 30 giu. 2001 e 30 giu. 2003 dalle decisioni del Consiglio
+internazionale dei cereali del 9 giu. 1999 e del 13 giu. 2001 (vedi RU 2002 4109).
 
 17
 
 0.916.111.311
 
+Art. 34
+
 Produzione, importazione, esportazione e smercio
 
+Rapporti tra il preambolo e la Convenzione
+
+La presente Convenzione comprende il preambolo dell’Accordo internazionale sui
+cereali 1995.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dal proprio governo, hanno firmato la presente Convenzione alla data che figura a fronte della loro
 firma.
 Fatto a Londra, il sette dicembre millenovecentonovantaquattro, i testi della presente
-Convenzione nelle lingue inglese, spagnola, francese e russa facenti ugualmente fede.
+Convenzione nelle lingue inglese, spagnola, francese e russa facenti ugualmente
+fede.
 (Seguono le firme)
 
 18
@@ -1111,63 +1113,37 @@ Convenzione.
 
 Produzione, importazione, esportazione e smercio
 
-Convenzione
-sull’aiuto alimentare del 1995
-Conclusa a Londra il 5 dicembre 1994
-Ratificata dalla Svizzera con strumento depositato il 16 giugno 1995
-Entrata in vigore a titolo provvisorio per la Svizzera il 1° luglio 1995
+Convenzione sull’aiuto alimentare del 1999
+Conclusa a Londra il 13 aprile 1999
+Entrata in vigore a titolo provvisorio per la Svizzera il 1o luglio 1999
 
-Parte I
-Finalità e definizioni
-Art. I
+Preambolo
+Le Parti della presente convenzione,
+avendo riveduto la convenzione sull’aiuto alimentare del 199510, la cui finalità era
+di fornire a titolo di aiuto alimentare almeno 10 milioni di tonnellate annue di cereali
+idonei al consumo umano, e confermando la loro volontà di proseguire la cooperazione internazionale in materia di aiuto alimentare tra i governi aderenti;
+rammentando la dichiarazione sulla sicurezza alimentare e il piano d’azione adottato
+a Roma nel 1996 in occasione del vertice mondiale dell’alimentazione, in particolare
+l’impegno a conseguire la sicurezza alimentare per tutti e ad adoperarsi risolutamente per combattere la fame nel mondo;
+desiderose di potenziare la capacità della comunità internazionale di far fronte a situazioni di emergenza alimentare e di accrescere la sicurezza alimentare a livello
+mondiale grazie alla fornitura garantita di aiuti alimentari indipendentemente dai
+prezzi mondiali delle derrate e dalle fluttuazioni dell’offerta;
+ricordando che, nella decisione di Marrakesh del 1994 sulle misure concernenti i
+Paesi meno sviluppati e i Paesi in via di sviluppo importatori netti di prodotti alimentari, i ministri degli Stati membri dell’OMC hanno convenuto di rivedere il livello dell’aiuto alimentare stabilito dalla convenzione sull’aiuto alimentare, la quale
+è stata oggetto di un riesame approfondito nell’ambito della conferenza ministeriale
+di Singapore del 1996;
+riconoscendo che i membri e i Paesi beneficiari seguono le loro politiche in materia
+di aiuto alimentare e questioni affini e che, in ultima analisi, la finalità dell’aiuto
+alimentare è di ottenere che l’aiuto alimentare stesso non sia più necessario;
+desiderose di migliorare l’efficacia e la qualità dell’aiuto alimentare come mezzo di
+promozione della sicurezza alimentare nei Paesi in via di sviluppo e, in particolare,
+di mitigare la povertà e la fame presso le popolazioni più vulnerabili, nonché di intensificare il coordinamento e la cooperazione tra i membri nel campo dell’aiuto
+alimentare,
+hanno convenuto quanto segue:
 
-Finalità
-
-La presente Convenzione si propone come finalità il conseguimento, grazie a uno
-sforzo collettivo della comunità internazionale, dell’obiettivo stabilito dalla Conferenza mondiale dell’alimentazione, consistente nella fornitura annuale ai Paesi in
-sviluppo – secondo le modalità indicate nella presente Convenzione – di un aiuto
-alimentare pari almeno a 10 milioni di tonnellate di cereali idonei al consumo umano.
-Art. II
-
-Definizioni
-
-1. Ai fini della presente Convenzione:
-a)
-
-la sigla «cif» significa costo, assicurazione e nolo;
-
-b)
-
-per «comitato» s’intende il comitato per l’aiuto alimentare di cui all’articolo
-IX;
-
-c)
-
-il termine «Convenzione» designa la Convenzione relativa all’aiuto alimentare del 1995;
-
-d)
-
-l’espressione «Paese in sviluppo», salvo decisione contraria del comitato,
-designa ogni Paese o territorio riconosciuto dal comitato per l’assistenza allo
-sviluppo dell’OCSE come Paese o territorio in sviluppo;
-
-e)
-
-per «direttore esecutivo» s’intende il direttore esecutivo del Consiglio internazionale dei cereali;
-
-f)
-
-la sigla «fob» significa franco a bordo;
-
-g)
-
-il termine «leguminose» comprende le seguenti specie:
-Cicer arietinum,
-Lens culinaris,
-Lupins angustifolius/albus,
-Phaseolus vulgaris/lunatus,
-Pisum sativum,
-Vicia faba,
+RU 2002 4110
+10
+RU 1996 2664
 
 22
 
@@ -1175,64 +1151,60 @@ Acc. internazionale sui cereali
 
 0.916.111.311
 
-Vigna angularis/sinensis/unguiculata,
-Vigna radiata/mungo,
-e ogni altra varietà che il comitato potrà decidere;
-h)
+Parte I
+Finalità e definizioni
+Art. I
 
-per «membro» s’intende una Parte contraente della presente Convenzione;
+Finalità
 
-i)
+La presente convenzione si propone come finalità il conseguimento della sicurezza
+alimentare nel mondo ed il miglioramento della capacità della comunità internazionale di far fronte a situazioni di emergenza alimentare e di sopperire al fabbisogno
+alimentare dei Paesi in via di sviluppo nei seguenti modi:
+a)
 
-i «prodotti di prima trasformazione» comprendono:
-i) farina di cereali,
-ii) fior di farina, semole,
-iii) grani mondati, perlati, macinati, appiattiti (compresi i fiocchi), eccetto
-il riso sbucciato, glassato, lucidato o in frammenti,
-iv) germi di cereali, anche di farina,
-v) bulgur e
-vi) ogni altro prodotto simile che il comitato potrà decidere;
+rendendo disponibili, in condizioni affidabili e secondo le modalità indicate
+nella presente convenzione, aiuti alimentari di entità appropriata;
 
-j)
+b)
 
-i «prodotti di seconda trasformazione» comprendono:
-i) pasta e prodotti analoghi, e
-ii) ogni altro prodotto la cui fabbricazione richiede l’utilizzazione di un
-prodotto di prima trasformazione che il comitato potrà decidere;
+incoraggiando i membri a provvedere acciocché l’aiuto alimentare fornito sia
+particolarmente diretto ad attenuare la povertà e la fame delle popolazioni
+più vulnerabili e sia compatibile con lo sviluppo dell’agricoltura nei Paesi
+beneficiari;
 
-k)
+c)
 
-il «riso» comprende il riso sbucciato, glassato, lucidato o in frammenti;
+disponendo gli opportuni principi che consentano di massimizzare l’impatto,
+l’efficacia e la qualità dell’aiuto alimentare come mezzo di promozione della
+sicurezza alimentare;
 
-l)
+d)
 
-per «segretariato» s’intende il segretariato del Consiglio internazionale dei
-cereali;
+definendo un quadro idoneo alla cooperazione, al coordinamento e allo
+scambio di informazioni tra i membri in materia di aiuto alimentare, onde
+accrescere l’efficienza delle operazioni di aiuto alimentare sotto tutti gli
+aspetti e renderle più coerenti con gli altri strumenti politici adoperati.
 
-m) il termine «tonnellata» significa una tonnellata metrica di 1000 chilogrammi;
-n)
+Art. II
+a)
 
-l’espressione «importazioni commerciali abituali» (ICH) è quella adottata attualmente dalla FAO e da altre organizzazioni internazionali competenti per
-designare l’impegno di un Paese che ha beneficiato di una transazione preferenziale a mantenere il livello normale di importazioni commerciali della
-merce in questione, oltre alle importazioni fornite nell’ambito della suddetta
-transazione preferenziale;
-
-o)
-
-l’espressione «equivalente in grano» designa l’importo del contributo di un
-membro versato in cereali, prodotti derivati, riso o in denaro, valutato in
-grano conformemente alle disposizioni dell’articolo VI della presente Convenzione;
-
-p)
-
-con il termine «anno» s’intende, salvo indicazione contraria, il periodo compreso tra il 1° luglio e il 30 giugno.
-
-2. Nella presente Convenzione, il termine «governo» o «governi» include anche la
-Comunità europea (appresso denominata CE). Di conseguenza, le espressioni «firma» o «deposito degli strumenti di ratifica, di accettazione, di approvazione» o
-«strumento di adesione» o «dichiarazione di applicazione provvisoria» da parte di un
-governo designano anche la firma dell’autorità competente della CE, ovvero una dichiarazione di applicazione provvisoria in nome della CE da parte di tale autorità,
-ovvero il deposito, da parte della stessa, dello strumento richiesto dalla procedura
-istituzionale comunitaria per la conclusione di un accordo internazionale.
+Definizioni
+Ai fini della presente convenzione, tranne qualora il contesto giustifichi
+un’interpretazione diversa:
+i) per «cif» si intende costo, assicurazione, nolo;
+ii) per «impegno» si intende la quantità minima di aiuto alimentare che
+ciascun membro si impegna a fornire annualmente ai sensi dell’articolo
+III, lettera e) della presente convenzione;
+iii) per «comitato» si intende il comitato per l’aiuto alimentare di cui
+all’articolo XV della presente convenzione;
+iv) per «contributo» si intende la quantità di aiuto alimentare che ciascun
+membro fornisce e notifica al comitato annualmente secondo le disposizioni della presente convenzione;
+v) per «convenzione» si intende la convenzione sull’aiuto alimentare del
+1999;
+vi) la sigla «DAC» designa il comitato di assistenza allo sviluppo (Development Assistance Committee) dell’OSCE;
+vii) per «Paese in via di sviluppo» si intende qualsiasi Paese o territorio
+ammesso a beneficiare dell’aiuto alimentare conformemente all’articolo
+VII della presente convenzione;
 
 23
 
@@ -1240,53 +1212,42 @@ istituzionale comunitaria per la conclusione di un accordo internazionale.
 
 Produzione, importazione, esportazione e smercio
 
-Parte II
-Disposizioni fondamentali
-Art. III
-
-Contributi dei membri
-
-1. I membri della presente Convenzione hanno convenuto di fornire ai Paesi in sviluppo, a titolo di aiuto alimentare, cereali idonei al consumo umano e di tipo e qualità accettabili, oppure il loro equivalente in denaro, per gli importi annui minimi
-precisati nel paragrafo 4. Nella fornitura di cereali conformemente alla presente
-Convenzione deve essere data priorità ai Paesi o territori che hanno bisogno d’importare prodotti alimentari e che sono classificati dal comitato d’assistenza allo sviluppo dell’OCSE come Paesi meno progrediti (PMP), altri Paesi a basso reddito
-(PBR) o Paesi a reddito intermedio della fascia inferiore (PRIFI).
-2. Ai fini del paragrafo 1 del presente articolo, i termini «cereale» o «cereali» designano il grano, l’avena, il granoturco, il miglio, l’orzo, la segala, il sorgo e il riso o
-loro prodotti derivati (compresi i prodotti di prima o seconda trasformazione), come
-pure le leguminose, con riserva delle disposizioni del paragrafo 3 del presente articolo e di ogni altro tipo di cereale o di prodotto idoneo al consumo umano, di tipo e
-qualità accettabili, che il comitato potrà decidere di includere.
-3. Su richiesta dei Paesi beneficiari, i donatori possono fornire una quantità limitata
-di leguminose per coprire i loro obblighi ai sensi della presente Convenzione, a condizione tuttavia che queste siano di tipo e qualità accettabili e che siano idonee al
-consumo umano. Il comitato emanerà una modalità nel regolamento interno per determinare la percentuale massima del contributo minimo annuale dei membri, così
-come previsto nel paragrafo 4 del presente articolo ed espresso in equivalente in
-grano, che potrà essere fornito sotto forma di leguminose.
-4. Il contributo annuo minimo, in equivalente di frumento, che ciascun membro è
-tenuto a fornire per il conseguimento dell’obiettivo enunciato nell’articolo I è il seguente, con riserva del paragrafo 9 del presente articolo:
-Membro
-
-Argentina
-Australia
-Canada
-Comunità europea e singoli Stati membri
-USA
-Giappone
-Norvegia
-Svizzera
-
-Tonnellate
-
-35 000
-300 000
-400 000
-1 755 000
-2 500 000
-300 000
-20 000
-40 000
-
-5. Ai fini dell’applicazione della presente Convenzione, ogni membro che ha aderito
-alla medesima conformemente all’articolo XX paragrafo 2 è da considerarsi indicato
-al paragrafo 4 del presente articolo, unitamente al contributo minimo che gli è stato
-assegnato in conformità con le corrispondenti disposizioni del citato articolo XX.
+viii) per «prodotto ammissibile» si intende uno dei prodotti elencati all’articolo IV, che possono essere forniti dai membri a titolo di aiuto alimentare come contributo ai termini della presente convenzione;
+ix) per «direttore esecutivo» si intende il direttore esecutivo del Consiglio
+internazionale dei cereali;
+x) la sigla «fob» significa franco a bordo;
+xi) i termini «prodotti alimentari» o «aiuto alimentare» comprendono, se
+del caso, le sementi per colture alimentari;
+xii) per «membro» si intende una delle Parti della convenzione.
+xiii) per «oligoelementi» si intendono le vitamine e i minerali forniti a complemento del prodotto oggetto dell’aiuto alimentare e che, ai sensi
+dell’articolo IV, lettera c), possono considerarsi parte del contributo dei
+membri;
+xiv) «OCSE» significa Organizzazione per la cooperazione e lo sviluppo
+economici;
+xv) il termine «prodotti di prima trasformazione» comprende:
+– farine di cereali,
+– semole e semolini di cereali,
+– i granelli mondati, perlati, schiacciati, spezzati (anche in fiocchi),
+ma non preparati ulteriormente), escluso il riso semigreggio, brillato, lucidato o le rotture di riso,
+– germi di cereali, anche in farina,
+– bulgur, e
+– qualsiasi altro prodotto cerealicolo analogo stabilito dal comitato;
+xvi) il termine «prodotti di seconda trasformazione» comprende:
+– maccheroni, spaghetti e prodotti analoghi, e
+– qualsiasi altro prodotto stabilito dal comitato la cui fabbricazione
+comporti l’impiego di un prodotto di prima trasformazione;
+xvii) il termine «riso» comprende il riso semigreggio, brillato, lucidato o le
+rotture di riso;
+xviii) per «segretariato» si intende il segretariato del Consiglio internazionale dei cereali:
+xix) il termine «tonnellata» designa una tonnellata metrica di 1000 kg;
+xx) con i termini «costi di trasporto ed altri costi operativi», elencati nell’allegato A, si intendono dei costi al di là della fase fob o, in caso di
+acquisto sul mercato locale, al di là del punto di acquisto, inerenti ad
+un’operazione di aiuto alimentare, i quali possono essere addebitati in
+tutto o in parte al contributo dei membri;
+xxi) per «valore» si intende l’impegno di ciascun membro espresso in valuta
+convertibile;
+xxii) per «equivalente grano» si intende l’entità dell’impegno o del contributo di ciascun membro valutata conformemente alle disposizioni dell’articolo V;
+xxiii) «OMC» significa Organizzazione mondiale del commercio;
 
 24
 
@@ -1294,371 +1255,1072 @@ Acc. internazionale sui cereali
 
 0.916.111.311
 
-6. I membri forniscono i loro contributi in cereali nella fase fob. Tuttavia, i donatori
-sono incoraggiati ad assumere a proprio carico, ove ciò appaia opportuno, i costi di
-trasporto dei loro contributi in cereali secondo la presente Convenzione oltre la fase
-fob, segnatamente in caso di situazioni critiche o quando il beneficiario è un Paese a
-basso reddito, colpito da penuria alimentare. Il pagamento di questi costi di trasporto
-è debitamente segnalato in sede di esame dell’adempimento, da parte dei membri,
-degli obblighi derivanti dalla presente Convenzione.
-7. I contributi in denaro conformemente al capoverso b) dell’articolo IV:
+xxiv) per «anno» si intende il periodo compreso tra il 1o luglio e il 30 giugno
+dell’anno successivo.
+b)
+
+Nella presente convenzione, il termine «governo(i)» o «membro(i)» include
+anche la Comunità europea (in appresso denominata CE). Di conseguenza,
+le espressioni «firma» o «deposito degli strumenti di ratifica, di accettazione
+o di approvazione» o «strumento di adesione» o «dichiarazione di applicazione provvisoria» da parte di un governo designano anche la firma da parte
+dell’autorità competente della CE, ovvero una dichiarazione di applicazione
+provvisoria in nome della CE da parte di tale autorità, ovvero il deposito, da
+parte della stessa, dello strumento richiesto dalla procedura istituzionale comunitaria per la conclusione di un accordo internazionale.
+
+c)
+
+Nella presente convenzione, il termine «governo(i)» o «membro(i)» include,
+se del caso, ogni singolo territorio doganale ai sensi dell’Accordo generale
+sulle tariffe e il commercio11 o dell’Accordo che istituisce l’Organizzazione
+mondiale del commercio12.
+
+Parte II
+Contributi e fabbisogno
+Art. III
+
+11
+12
+
+Quantità e qualità
+
 a)
 
-sono destinati nella misura del possibile all’acquisto di cereali presso Paesi
-in sviluppo. Sarà data la preferenza ai Paesi in sviluppo membri della Convenzione sul commercio dei cereali e della Convenzione sull’aiuto alimentare, e prioritariamente ai membri in sviluppo di quest’ultima. Tuttavia,
-nell’ambito degli acquisti effettuati con contributi in denaro, per selezionare
-la fonte d’approvvigionamento è accordata un’importanza particolare alla
-qualità del cereale, ai vantaggi in materia di prezzi cif offerti dal ricorso a un
-determinato fornitore, alle possibilità di consegna rapida al Paese beneficiario e alle esigenze specifiche di quest’ultimo;
+I membri convengono di fornire ai Paesi in via di sviluppo aiuti alimentari,
+oppure il loro equivalente in denaro, per i quantitativi annui minimi precisati
+alla lettera e) (in appresso denominati «l’impegno»).
 
 b)
 
-non sono, di principio, utilizzati per acquistare a un Paese un cereale dello
-stesso tipo di quello che il Paese beneficiario fonte dell’approvvigionamento
-ha ricevuto a titolo di aiuto alimentare bilaterale o multilaterale nello stesso
-anno o nel corso degli anni precedenti se la quantità di cereali ricevuta non è
-ancora esaurita.
+L’impegno di ciascun membro è espresso in tonnellate di equivalente grano
+o in valore, oppure in entrambi. I membri che esprimono il loro impegno in
+termini di valore devono anche indicare una quantità annua garantita in tonnellate.
 
-8. Per quanto possibile, i membri forniscono il loro contributo sulla base di una pianificazione preliminare, affinché i Paesi beneficiari possano tener conto, in sede di
-elaborazione dei loro programmi di sviluppo, del flusso probabile di aiuto alimentare che riceveranno annualmente durante il periodo di validità della presente Convenzione. I membri dovrebbero inoltre, nella misura del possibile, indicare l’importo
-dei contributi che intendono versare sotto forma di doni, nonché l’elemento «dono»
-degli aiuti non forniti sotto tale forma.
-9. Se, nel corso di un anno, un membro non è in grado di fornire la quantità stipulata
-nel paragrafo 4 del presente articolo, la differenza è aggiunta alla quantità fissata per
-il suo contributo dell’anno seguente.
-10. I membri sottopongono rapporti periodici al comitato concernenti l’importo, la
-composizione, le modalità di distribuzione e le condizioni dei contributi che forniscono in virtù della presente Convenzione.
-Art. IV
+c)
 
-Forma dei contributi a titolo di aiuto alimentare
+Se l’impegno di un membro viene espresso in valore, oppure in tonnellate e
+valore, quest’ultimo può includere anche il trasporto ed altri costi operativi
+connessi alle operazioni di aiuto alimentare.
 
-L’aiuto alimentare oggetto della presente Convenzione può essere fornito in una
-delle seguenti forme:
-a)
+d)
 
-dono di cereali;
+Nel proprio impegno, sia esso espresso in quantitativi, in valore o in entrambi, un membro può includere anche un valore indicativo che rappresenti il
+costo totale stimato, comprensivo del trasporto e degli altri costi operativi
+connessi alle operazioni di aiuto alimentare.
 
-b)
+e)
 
-dono di cereali o dono in denaro da utilizzare per l’acquisto di cereali a favore del Paese beneficiario;
+Fatte salve le disposizioni dell’articolo VI, l’impegno di ciascun membro è il
+seguente:
+
+RS 0.632.21
+RS 0.632.20
 
 25
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Membro
 
-c)
+Argentina
+Australia
+Canada
+Comunità europea e
+suoi Stati membri
 
-vendita di cereali contro una somma nella moneta del Paese beneficiario,
-non trasferibile né convertibile in valuta o in merci e servizi atti ad essere
-utilizzati dal membro donatore10;
-
-d)
-
-vendita a credito di cereali, contro pagamento di annualità ragionevoli ripartite su venti anni o più, ad un tasso d’interesse inferiore ai tassi commerciali
-in vigore sui mercati mondiali11,
-
-fermo restando che detto aiuto alimentare deve essere fornito per quanto possibile
-sotto forma di doni, in particolare quando i beneficiari siano Paesi fortemente sottosviluppati o Paesi a basso reddito pro capite o altri Paesi in sviluppo colpiti da gravi
-difficoltà economiche.
-Art. V
-
-Distribuzione dei contributi
-
-1. I membri possono designare uno o più Paesi beneficiari dei contributi da essi versati in conformità della presente Convenzione.
-2. I membri possono concedere i loro contributi su base bilaterale o per il tramite di
-organizzazioni intergovernative e/o organizzazioni non governative.
-3. I membri prendono in attenta considerazione il vantaggio di far pervenire una
-proporzione maggiore del loro contributo attraverso circuiti multilaterali, in particolare attraverso il Programma alimentare mondiale.
-Art. VI
-
-Equivalenti in frumento
-
-1. Ai fini della presente Convenzione, tutti i contributi conformemente all’articolo 3
-sono valutati sulla base del loro equivalente in frumento. Se del caso, la valutazione
-tiene conto del tenore di cereali del prodotto in causa e del valore commerciale del
-contributo rispetto al frumento.
-2. I contributi in riso sono valutati sulla base del loro equivalente in frumento calcolato in funzione della relazione esistente tra il prezzo internazionale d’esportazione del riso e quello del frumento. Il comitato stabilirà una modalità nel regolamento interno per la determinazione annuale dell’equivalente in frumento del riso.
-3. I contributi in denaro consentiti ai termini dell’articolo IV lettera b) sono valutati
-ai prezzi praticati sul mercato internazionale del frumento. Il comitato stabilisce una
-modalità nel regolamento interno per la determinazione annuale del «prezzo praticato sul mercato internazionale».
-4. Il comitato stabilisce, nel regolamento interno, modalità per la determinazione
-dell’equivalente in frumento dei contributi effettuati in forma diversa da frumento,
-riso o denaro.
-10
-
-11
+Giappone
+Norvegia
+Stati Uniti d’America
+Svizzera
+1
+2
 
 26
 
-In circostanze eccezionali può essere concessa una dispensa non superiore al 10 per
-cento. Si può tuttavia prescindere da tale limite in caso di transazioni destinate a
-potenziare le attività di sviluppo economico nel Paese beneficiario, a condizione che la
-moneta di tale Paese non sia né trasferibile né convertibile prima della scadenza di un
-termine di dieci anni.
-L’accordo sulle vendite a credito può prevedere il versamento, all’atto della fornitura del
-cereale, di una frazione del totale non superiore al 15 per cento.
+Produzione, importazione, esportazione e smercio
+
+Tonnellate1
+(equivalente grano)
+
+35 000
+250 000
+420 000
+1 320 000
+300 000
+30 000
+2 500 000
+40 000
+
+Valore1
+(milioni)
+
+Valore indicativo totale
+(milioni)
+
+–
+–
+–
+
+–
+A$ 902
+$ 1502
+
+Euro 1302
+–
+–
+
+Euro 4222
+–
+NOK 592
+
+US$ 900–10002
+–
+
+–
+
+I membri devono notificare le loro operazioni d’aiuto alimentare secondo le pertinenti norme del regolamento interno.
+Comprese le spese di trasporto e altri costi operativi.
+
+f)
+
+Le spese di trasporto e gli altri costi operativi, se addebitati all’impegno di
+un membro, devono essere inerenti ad un’operazione di aiuto alimentare che
+sia anch’essa imputabile all’impegno di detto membro.
+
+g)
+
+Relativamente alle spese di trasporto e agli altri costi operativi, un membro
+non può imputare al proprio impegno un importo superiore al costo di acquisto dei prodotti ammissibili, tranne in situazioni di emergenza internazionalmente riconosciute.
+
+h)
+
+Qualsiasi membro che abbia aderito alla presente convenzione ai sensi dell’articolo XXIII, lettera b), si considera automaticamente incluso nell’elenco
+di cui alla lettera e) del presente articolo, unitamente al proprio impegno.
+
+i)
+
+L’impegno di un membro aderente di cui alla lettera h) del presente articolo
+non può essere inferiore a 20 000 tonnellate o ad un congruo valore approvato dal comitato. Questa disposizione si applica a decorrere dal primo anno
+in cui il comitato giudica che il Paese in questione abbia aderito alla convenzione. Tuttavia, per agevolare l’adesione di nuovi Stati, diversi da quelli
+elencati alla lettera e) del presente articolo, il comitato può accettare che
+l’impegno di un membro aderente venga scaglionato su un massimo di tre
+anni, a condizione che l’impegno iniziale per il primo anno sia pari ad almeno 10 000 tonnellate o ad un valore corrispondente e che sia maggiorato di
+almeno 5000 tonnellate l’anno – o di un valore corrispondente – ad ogni anno consecutivo.
+
+j)
+
+Tutti i prodotti forniti a titolo di aiuto alimentare devono essere conformi
+alle norme internazionali di qualità, confacenti alle abitudini alimentari e
+alle esigenze nutrizionali dei beneficiari e, ad eccezione delle sementi, idonei al consumo umano.
 
 Acc. internazionale sui cereali
 
-Art. VII
+Art. IV
 
 0.916.111.311
 
-Incidenza sugli scambi e sulla produzione agricola
-e realizzazione delle operazioni di aiuto alimentare
+Prodotti
 
-1. I membri s’impegnano a effettuare tutte le operazioni d’aiuto conformemente alla
-presente Convenzione in modo da evitare qualsiasi pregiudizio alla normale struttura
-della produzione e degli scambi internazionali.
-2. In particolare i membri fanno in modo che:
 a)
 
-la concessione dell’aiuto alimentare internazionale non sia vincolato direttamente o indirettamente alle esportazioni commerciali di prodotti agricoli destinate ai Paesi beneficiari;
+I seguenti prodotti possono essere forniti a titolo di aiuto alimentare ai sensi
+della presente convenzione, secondo le modalità stabilite dal pertinente regolamento interno:
+i) cereali (frumento, orzo, granturco, miglio, avena, segala, sorgo o triticale) o riso;
+ii) prodotti di prima o seconda trasformazione derivati dai cereali o dal
+riso;
+iii) leguminose;
+iv) olio commestibile;
+v) radici e tuberi commestibili (manioca, patate, patate dolci, igname, colocasia), qualora siano forniti nell’ambito di operazioni triangolari o
+acquistati sul mercato locale;
+vi) latte scremato in polvere;
+vii) zucchero;
+viii) sementi di prodotti ammissibili, e,
+ix) nei limiti fissati alla lettera b) del presente articolo, prodotti che compongono la dieta tradizionale delle popolazioni vulnerabili o che fanno
+parte di un programma di integrazione alimentare, purché rispondano ai
+requisiti di cui all’articolo III, lettera j) della presente convenzione.
 
 b)
 
-le transazioni relative all’aiuto alimentare internazionale, compreso l’aiuto
-alimentare bilaterale monetizzato siano effettuate conformemente ai «principi della FAO in materia di smaltimento delle eccedenze e obblighi consultivi», compreso, se del caso, il sistema delle importazioni commerciali abituali.
+La quantità di aiuti alimentari fornita da un membro nel corso di un anno
+nell’adempimento del proprio impegno, sotto forma di:
+i) tutti i prodotti di cui alla lettera a), punti vi), vii) e viii) del presente articolo, non deve superare complessivamente il 15 per cento e nessuna
+categoria di prodotti può superare singolarmente il 7 per cento dell’impegno, esclusi il trasporto e i costi operativi;
+ii) tutti i prodotti di cui alla lettera a), punto ix) del presente articolo, non
+deve superare complessivamente il 5 per cento e nessun prodotto può
+superare singolarmente il 3 per cento dell’impegno, esclusi il trasporto
+e i costi operativi;
+iii) se l’impegno è espresso sia in tonnellate che in valore, le percentuali di
+cui ai precedenti punti i) e ii) dovranno essere calcolate distintamente
+per la quantità e per il valore, esclusi il trasporto e altri costi operativi.
 
-3. Ove ciò appaia necessario, i membri si conformano alle direttive e ai criteri in
-materia di aiuto alimentare approvati dall’organo direttivo del Programma alimentare mondiale.
-Art. VIII
+c)
 
-Disposizione speciale per i casi di fabbisogno critico
-
-1. Il comitato assicura di seguire regolarmente la situazione alimentare nei Paesi in
-sviluppo.
-2. Se a causa di una situazione fortemente deficitaria nella produzione di cereali alimentari o di ogni altra difficoltà, un determinato Paese, oppure una o più regioni sono confrontate a casi di fabbisogno alimentare critico, il comitato esaminerà la gravità della situazione. Il comitato può raccomandare che i membri pongano rimedio
-alla situazione aumentando il quantitativo di aiuto alimentare disponibile.
-Art. IX
-
-Comitato per l’aiuto alimentare
-
-1. Il comitato per l’aiuto alimentare, istituito dalla Convenzione sull’aiuto alimentare dell’Accordo internazionale sui cereali del 196712 continua ad esistere per amministrare la presente Convenzione; conserva i poteri e le funzioni che gli sono attribuiti conformemente ad essa.
-2. Il comitato si compone di tutte le Parti contraenti della presente Convenzione.
-3. Il comitato designa un presidente e un vicepresidente.
-Art. X
-
-Poteri e funzioni del comitato
-
-1. Il comitato esamina il modo in cui gli obblighi sottoscritti ai termini della presente
-Convenzione sono adempiuti.
-
-12
-
-[RU 1968 663 702]
+Ai fini dell’adempimento dei rispettivi impegni i membri possono fornire
+oligoelementi a complemento dei prodotti ammissibili, possibilmente integratori alimentari arricchiti, in particolare nelle situazioni di emergenza e
+nell’ambito di progetti di sviluppo mirati.
 
 27
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Art. V
 
-2. Il comitato organizza uno scambio regolare di informazioni circa l’applicazione
-dei provvedimenti in materia di aiuto alimentare presi nell’ambito della presente
-Convenzione.
-3. Il comitato può inoltre ricevere informazioni dai Paesi beneficiari e consultare
-questi Paesi.
-4. Il comitato fa rapporto secondo i bisogni.
-5. Il comitato stabilisce nel regolamento interno le modalità necessarie per
-l’applicazione della presente Convenzione.
-6. Oltre ai poteri e alle funzioni specificate nel presente articolo, il comitato detiene
-gli altri poteri ed esercita le altre funzioni necessarie per l’applicazione della presente Convenzione.
-Art. XI
+Equivalenza
 
-Sede, sessioni e numero legale
+a)
 
-1. Il comitato ha sede a Londra.
-2. Il comitato si riunisce almeno due volte all’anno, in occasione delle sessioni statutarie del Consiglio internazionale dei cereali. Il comitato si riunisce inoltre in qualsiasi altra occasione su decisione del presidente, o a richiesta di almeno tre membri,
-o quando lo richiedano le disposizioni della presente Convenzione.
-3. Le sessioni del comitato sono valide soltanto se vi partecipa un numero di delegati
-pari almeno ai due terzi dei membri del comitato stesso.
-Art. XII
+I contributi alimentari dei membri sono valutati come segue in termini di
+equivalente grano:
+i) i cereali per consumo umano equivalgono al frumento;
+ii) i contributi in riso sono valutati in base al rapporto tra i prezzi internazionali all’esportazione per il riso e il frumento, secondo le modalità
+definite nel regolamento interno;
+iii) i prodotti di prima o seconda trasformazione derivati dai cereali o dal
+riso sono valutati in base al rispettivo tenore di cereali o di riso, secondo le modalità stabilite nel regolamento interno;
+iv) le leguminose, le sementi di cereali, di riso o di altre piante alimentari e
+tutti gli altri prodotti ammissibili sono valutati in base al costo di acquisto, secondo le modalità definite nel regolamento interno.
 
-Decisioni
+b)
 
-Le decisioni del comitato sono prese all’unanimità.
-Art. XIII
+Nel caso di contributi sotto forma di composti o miscele di prodotti, verrà
+presa in considerazione soltanto la proporzione del composto o della miscela
+costituita da prodotti ammissibili.
 
-Ammissione di osservatori
+c)
 
-Se del caso, il comitato può invitare a partecipare alle sue sessioni, in qualità di osservatori, i Paesi non membri e i rappresentanti di altre organizzazioni internazionali.
-Art. XIV
+Il comitato adotta un regolamento interno per determinare l’equivalente grano dei prodotti arricchiti e degli oligoelementi.
 
-Disposizioni amministrative
+d)
 
-Il comitato, per i compiti amministrativi di cui può chiedere l’esecuzione, in particolare per la produzione e la distribuzione della documentazione e dei rapporti, si avvale dei servizi del segretariato.
-Art. XV
+I contributi in denaro per l’acquisito di prodotti ammissibili forniti a titolo di
+aiuto alimentare sono valutati in base all’equivalente grano di tali prodotti,
+oppure ai prezzi praticati per il frumento sul mercato internazionale, secondo
+le modalità stabilite nel regolamento interno.
 
-Inosservanza degli impegni e contenzioso
+Art. VI
 
-In caso di controversia relativa all’interpretazione o all’applicazione della presente
-Convenzione o di inosservanza degli obblighi contratti in virtù della stessa, il comitato si riunisce per decidere le misure da adottare.
+Riporti
+
+a)
+
+Ciascun membro provvede affinché le operazioni relative al proprio impegno per un dato anno siano eseguite per quanto possibile nel corso di quell’anno.
+
+b)
+
+Se un membro non è in grado di fornire la quantità indicata all’articolo III,
+lettera e) in un dato anno, ne informa il comitato al più presto possibile e
+comunque non oltre la prima sessione tenuta dopo la fine dell’anno. Salvo
+qualora il comitato decida altrimenti, il quantitativo non fornito viene aggiunto all’impegno del membro per l’anno successivo.
+
+c)
+
+Se il contributo di un membro supera il suo impegno per un dato anno, il
+5 per cento al massimo dell’impegno totale o il quantitativo eccedente – a
+seconda di quale dei due quantitativi è inferiore – viene detratto dall’impegno per l’anno successivo.
+
+Art. VII
+a)
 
 28
+
+Produzione, importazione, esportazione e smercio
+
+Beneficiari
+
+L’aiuto alimentare oggetto della presente convenzione può essere fornito ai
+Paesi e ai territori in via di sviluppo elencati nell’allegato B, segnatamente:
+i) Paesi meno sviluppati;
+ii) Paesi a basso reddito;
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
-Parte III
-Disposizioni finali
-Art. XVI
+iii) Paesi a reddito medio-basso e altri Paesi che figurano nell’elenco
+dell’OMC dei Paesi in via di sviluppo importatori netti di prodotti alimentari al momento della conclusione della presente convenzione, in
+caso di emergenza alimentare o di crisi finanziaria internazionalmente
+riconosciuta e avente come conseguenza una grave penuria alimentare
+oppure nel quadro di operazioni di aiuto alimentare mirate a popolazioni particolarmente vulnerabili.
+b)
 
-Depositario
+Ai fini dell’applicazione della lettera a) del presente articolo, ogni eventuale
+modifica apportata all’elenco del DAC dei Paesi e territori in via di sviluppo, riportato nell’allegato B, lettere a), b) e c), si applica anche all’elenco dei
+beneficiari ai sensi della presente convenzione.
 
-Il Segretario generale dell’Organizzazione delle Nazioni Unite è designato depositario della presente Convenzione.
-Art. XVII
+c)
 
-Firma
+Nella ripartizione dell’aiuto alimentare vanno privilegiati i Paesi meno sviluppati e i Paesi a basso reddito.
 
-La presente Convenzione è aperta alla firma dei governi di cui all’articolo III paragrafo 4 presso la sede dell’Organizzazione delle Nazioni Unite, dal 1° maggio al 30
-giugno 1995 incluso.
-Art. XVIII
+Art. VIII
 
-Ratifica, accettazione o approvazione
+Fabbisogno
 
-La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione di ciascun governo firmatario, conformemente alle rispettive procedure costituzionali. Gli strumenti di ratifica, di accettazione o di approvazione saranno depositati presso il depositario non oltre il 30 giugno 1995, restando tuttavia inteso che il
-comitato può concedere una o più proroghe del termine a ogni governo firmatario
-che non abbia depositato entro tale data il proprio strumento di ratifica, di accettazione o di approvazione.
-Art. XIX
+a)
 
-Applicazione provvisoria
+L’aiuto alimentare deve essere fornito soltanto quando esso rappresenta il
+mezzo di assistenza più efficace ed opportuno.
 
-Ogni governo firmatario può depositare presso il depositario una dichiarazione di
-applicazione provvisoria della presente Convenzione. Il firmatario che deposita tale
-dichiarazione applica la presente Convenzione provvisoriamente ed è considerato
-provvisoriamente parte della stessa.
-Art. XX
+b)
 
-Adesione
+L’aiuto alimentare deve essere basato su una valutazione del fabbisogno dei
+beneficiari, effettuata sia dai membri che dai beneficiari stessi nelle rispettive sfere di competenza, e deve essere finalizzato al potenziamento della sicurezza alimentare nei Paesi beneficiari. Nel sovvenire a tali necessità, i membri prestano particolare attenzione alle esigenze nutrizionali delle donne e
+dei bambini.
 
-1. La presente Convenzione è aperta all’adesione di ciascuno dei governi di cui
-all’articolo III paragrafo 4 che non abbia firmato la Convenzione stessa. Gli strumenti di adesione saranno depositati presso il depositario non oltre il 30 giugno
-1995, restando inteso che il comitato può concedere una o più proroghe del termine
-ad ogni governo che non abbia depositato il proprio strumento entro tale data.
-2. La presente Convenzione, una volta entrata in vigore conformemente alle disposizioni dell’articolo XXI, è aperta all’adesione dei governi diversi da quelli di cui
-all’articolo III paragrafo 4 alle condizioni che il comitato ritiene opportune. Gli
-strumenti d’adesione sono depositati presso il depositario.
-3. Ogni governo aderente alla presente Convenzione in virtù del paragrafo 1 del presente articolo o la cui adesione sia stata approvata dal comitato conformemente al
-paragrafo 2 del suddetto articolo può depositare presso il depositario una dichiarazione di applicazione provvisoria della Convenzione stessa, in attesa di depositare
-il proprio strumento di adesione. Il governo che abbia depositato tale dichiarazione
+c)
+
+L’aiuto alimentare da distribuirsi gratuitamente deve essere destinato alle
+popolazioni vulnerabili.
+
+d)
+
+La fornitura di aiuti alimentari in situazioni di emergenza deve accordarsi
+agli obiettivi di recupero e di sviluppo a lungo termine dei Paesi beneficiari
+e rispettare i principi fondamentali di carattere umanitario. I membri provvederanno per quanto in loro potere acciocché l’aiuto alimentare giunga tempestivamente ai destinatari.
+
+e)
+
+Per quanto possibile, i membri forniscono gli aiuti alimentari non urgenti
+sulla base di una pianificazione preventiva, affinché i Paesi beneficiari possano tener conto, in sede di elaborazione dei loro programmi di sviluppo, del
+flusso probabile di aiuti alimentari che riceveranno annualmente durante il
+periodo di validità della presente convenzione.
+
+f)
+
+Qualora, in conseguenza di un raccolto particolarmente scarso o di altre circostanze, un Paese, una regione o più regioni siano colpite da un’eccezionale penuria alimentare, la situazione verrà esaminata dal comitato, il quale
+potrà raccomandare ai membri di aumentare la quantità di aiuto alimentare
+fornita.
+
+g)
+
+In sede di valutazione del fabbisogno, i membri o i loro partner si consultano
+per quanto possibile su scala regionale o a livello di Paesi beneficiari per
+cercare di definire una metodologia comune di analisi del fabbisogno.
 
 29
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+h)
 
-applica la presente Convenzione provvisoriamente secondo le sue leggi e i suoi regolamenti ed è considerato provvisoriamente parte della stessa.
-Art. XXI
+Nel quadro dei loro programmi di aiuto alimentare, i membri acconsentono
+eventualmente a designare Paesi o regioni prioritari. Essi garantiscono la trasparenza delle loro priorità, politiche e programmi e forniscono informazioni
+agli altri donatori.
 
-Entrata in vigore
+i)
 
-1. La presente Convenzione entra in vigore il 1° luglio 1995, a condizione che, entro
-il 30 giugno 1995, i governi di cui all’articolo III paragrafo 4 rappresentino almeno
-il 75 per cento del totale dei contributi di tutti i governi menzionati nel suddetto paragrafo, abbiano depositato strumenti di ratifica, di accettazione, di approvazione o
-di adesione o dichiarazioni di applicazione provvisoria e che sia in vigore la Convenzione sul commercio dei cereali del 1995.
-2. Se la presente Convenzione non entra in vigore conformemente alle disposizioni
-del paragrafo 1 del presente articolo, i governi che hanno depositato strumenti di ratifica, di accettazione, di approvazione o di adesione, ovvero dichiarazioni di applicazione provvisoria, possono decidere di comune accordo che essa entri in vigore tra
-i governi stessi, a condizione che sia in vigore la Convenzione sul commercio dei
-cereali del 1995.
-Art. XXII
+I membri si consultano, direttamente o tramite i rispettivi partner, circa le
+possibilità di stabilire piani d’azione comuni per i Paesi prioritari, possibilmente su base pluriennale.
 
-Durata, proroga e fine della Convenzione
+Art. IX
 
-1. Salvo che non sia prorogata in applicazione del paragrafo 2 del presente articolo o
-che non vi sia posto fine anticipatamente in applicazione del paragrafo 4 del presente articolo, la presente Convenzione rimane in vigore sino al 30 giugno 199813
-incluso, a condizione che la Convenzione sul commercio dei cereali del 1995 o una
-nuova convenzione sul commercio dei cereali sostitutiva di quest’ultima resti in vigore sino a tale data inclusa.
-2. Il comitato può prorogare la presente Convenzione oltre il 30 giugno 1998 per periodi successivi non superiori a due anni ciascuno, a condizione che la Convenzione
-sul commercio dei cereali del 1995 o una nuova convenzione sul commercio dei cereali sostitutiva di quest’ultima resti in vigore sino alla fine del periodo di proroga.
-3. Se la presente Convenzione è prorogata in virtù del paragrafo 2 del presente articolo, i contributi annui dei membri di cui all’articolo III paragrafo 4 possono essere
-sottoposti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
-proroga. Gli obblighi individuali, nella loro forma così riveduta, rimangono invariati
-per l’intera durata di ciascuna proroga.
-4. Se è posto fine alla presente Convenzione, il comitato continua ad esistere per il
-tempo indispensabile per procedere alla sua liquidazione ed eserciterà i poteri e le
-funzioni necessari a tale scopo.
-Art. XXIII
+Forme e condizioni dell’aiuto
 
-Ritiro e riammissione
+a)
 
-1. Un membro può ritirarsi dalla presente Convenzione alla fine di ciascun anno,
-notificando per iscritto il suo ritiro al depositario almeno tre mesi prima della fine
-dell’anno in causa, ma non è dispensato da alcuno degli obblighi derivanti dalla
+L’aiuto alimentare oggetto della presente convenzione può essere fornito
+sotto una delle forme seguenti:
+i) doni di prodotti alimentari o doni in denaro per l’acquisto di prodotti
+alimentari a favore o da parte del Paese beneficiario;
+ii) vendita di prodotti alimentari contro una somma nella moneta del Paese
+beneficiario, non trasferibile né convertibile in valuta o in merci e servizi atti ad essere utilizzati dal membro donatore;
+iii) vendita di prodotti alimentari a credito, contro pagamento a congrue
+rate annue ripartite su venti anni o più, ad un tasso d’interesse inferiore
+ai tassi commerciali in vigore sul mercato mondiale.
 
-13
+b)
+
+Limitatamente all’aiuto alimentare imputato all’impegno dei membri, l’aiuto
+alimentare fornito ai Paesi meno sviluppati deve essere interamente erogato
+sotto forma di doni.
+
+c)
+
+L’aiuto alimentare erogato sotto forma di doni deve rappresentare almeno
+l’80 per cento del contributo di un membro e, nella misura del possibile, i
+membri si sforzeranno di superare progressivamente questa percentuale.
+
+d)
+
+I membri si impegnano ad effettuare tutte le operazioni di aiuto alimentare
+oggetto della presente convenzione in modo da evitare qualsiasi interferenza
+con le normali strutture della produzione e degli scambi internazionali.
+
+e)
+
+I membri devono garantire in particolare:
+i) che la fornitura di aiuti alimentari non sia collegata – direttamente o indirettamente, in modo formale o informale, esplicitamente o implicitamente – ad esportazioni commerciali di prodotti agricoli o di altri beni e
+servizi verso i Paesi beneficiari;
+ii) che le operazioni di aiuto alimentare, compresi gli aiuti alimentari bilaterali forniti in denaro, vengano realizzate in maniera conforme ai principi della FAO in materia di smaltimento delle eccedenze e agli obblighi dei membri della FAO in materia di consultazioni.
+
+Art. X
+a)
 
 30
 
-Prorogato fino al 30 giugno 1999 (RU 1998 3271).
+Produzione, importazione, esportazione e smercio
+
+Trasporto e consegna
+I costi di trasporto e di consegna dell’aiuto alimentare oltre la fase fob sono,
+per quanto possibile, a carico dei donatori, segnatamente in caso di emergenza o quando il beneficiario è un Paese prioritario.
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
-presente Convenzione non ancora adempiuti alla fine dello stesso anno. Detto membro notifica simultaneamente la propria decisione al comitato.
-2. Il membro che si ritira dalla presente Convenzione può successivamente ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene parte della presente Convenzione.
-Art. XXIV
+b)
 
-Rapporto tra la presente Convenzione e l’Accordo internazionale
-sui cereali del 1995
+Al momento di pianificare le operazioni di aiuto alimentare, va tenuto conto
+delle eventuali difficoltà che possono pregiudicare il trasporto, la trasformazione o il magazzinaggio delle derrate, nonché degli effetti che la consegna
+degli aiuti potrebbe avere sulla commercializzazione della produzione locale
+nel Paese beneficiario.
 
-La presente Convenzione sostituisce la Convenzione sull’aiuto alimentare del 1986,
-successivamente prorogata, e rappresenta uno degli elementi costitutivi dell’Accordo
-sui cereali del 1995.
-Art. XXV
+c)
 
-Notifica da parte del depositario
+Per sfruttare al meglio la capacità logistica disponibile, i membri, di concerto
+con altri donatori, con i Paesi beneficiari e con eventuali altre parti coinvolte
+nella consegna degli aiuti alimentari, stabiliscono per quanto possibile un
+calendario coordinato di consegna dei rispettivi aiuti.
 
-Il segretario generale dell’Organizzazione delle Nazioni Unite, nella sua qualità di
-depositario, notifica a tutti i governi firmatari o aderenti ogni firma, ratifica, accettazione, approvazione, applicazione provvisoria della presente Convenzione e ogni
-adesione alla Convenzione stessa.
-Art. XXVI
+d)
 
-Testi facenti fede
+Qualsiasi resoconto dell’operato dei membri nell’ambito della presente convenzione deve menzionare il pagamento delle spese di trasporto e degli altri
+costi operativi.
 
-I testi della presente Convenzione in lingua inglese, spagnola, francese e russa fanno
-ugualmente fede.
-(Seguono le firme)
+e)
+
+Le spese di trasporto e gli altri costi operativi devono essere inerenti ad
+un’operazione di aiuto alimentare che sia imputabile all’impegno di uno dei
+membri.
+
+Art. XI
+
+Canalizzazione
+
+a)
+
+I membri possono fornire l’aiuto alimentare in forma bilaterale, tramite organizzazioni intergovernative od altri organismi internazionali o non governativi.
+
+b)
+
+I membri prendono in debita considerazione la convenienza di convogliare
+l’aiuto alimentare attraverso canali multilaterali, in particolare attraverso il
+Programma alimentare mondiale.
+
+c)
+
+Nella progettazione ed esecuzione delle operazioni di aiuto alimentare, i
+membri si avvalgono, ove possibile, delle informazione e delle competenze
+disponibili presso le organizzazioni internazionali competenti, intergovernative o non governative, operanti nel campo dell’aiuto alimentare.
+
+d)
+
+I membri sono invitati a coordinare le loro politiche di aiuto alimentare e le
+attività svolte nei confronti delle organizzazioni internazionali che si occupano di aiuto alimentare, al fine di rafforzare la coerenza delle operazioni di
+aiuto alimentare.
+
+Art. XII
+a)
+
+Acquisti sul mercato locale e operazioni triangolari
+
+Al fine di promuovere lo sviluppo agricolo locale, consolidare i mercati regionali e locali e potenziare la sicurezza alimentare a lungo termine dei Paesi
+beneficiari, i membri prenderanno in considerazione l’opportunità di utilizzare o di orientare i doni in denaro per l’acquisto di prodotti alimentari:
+i) destinati al Paese beneficiario e provenienti da altri Paesi in via di sviluppo (cosiddette «operazioni triangolari»), oppure
+ii) destinati ad una regione deficitaria di un Paese in via di sviluppo e provenienti da un’altra regione dello stesso Paese («acquisti sul mercato
+locale»).
 
 31
 
 0.916.111.311
 
+b)
+
+I contributi in denaro non devono di norma servire all’acquisto di prodotti
+alimentari dello stesso tipo di quelli ricevuti dal Paese di provenienza a titolo di aiuto alimentare bilaterale o multilaterale durante lo stesso anno in
+cui ha luogo l’acquisto, o negli anni precedenti se l’aiuto non è ancora esaurito.
+
+c)
+
+Per agevolare l’acquisto di prodotti alimentari nei Paesi in via di sviluppo, i
+membri comunicano al segretariato, nella misura del possibile, tutte le informazioni di cui dispongono sulle eventuali eccedenze alimentari esistenti o
+previste in tali Paesi.
+
+d)
+
+I membri avranno a cuore di evitare che le variazioni di prezzi provocate dagli acquisti sul mercato locale rechino pregiudizio ai consumatori a basso
+reddito.
+
+Art. XIII
+
+32
+
 Produzione, importazione, esportazione e smercio
 
-Campo d’applicazione della convenzione il 1° agosto 199614
-Una conferenza dei Governi, svoltasi a Londra il 6 luglio 1995, ha deciso di mettere
-in vigore la convenzione a partire dal 1° luglio 1995 tra i governi e l’organizzazione
-intergovernativa menzionati qui appresso, che hanno depositato uno strumento di
-ratifica, d’accettazione, d’approvazione, d’adesione o una notifica d’applicazione a
-titolo provvisorio, conformemente al paragrafo 2 dell’articolo XXI della Convenzione:
-Argentina
+Efficacia e impatto
+
+a)
+
+In tutte le operazioni di aiuto alimentare, i membri si adopereranno in particolare per:
+i) evitare effetti deleteri sul raccolto locale e sulle strutture di produzione
+e di commercializzazione del Paese beneficiario, programmando opportunamente la distribuzione degli aiuti alimentari;
+ii) rispettare le abitudini alimentari locali e le esigenze nutrizionali dei beneficiari e minimizzare gli eventuali effetti negativi sulla loro alimentazione;
+iii) favorire la partecipazione delle donne al processo decisionale e alla
+realizzazione delle operazioni di aiuto alimentare, in modo da accrescere la sicurezza alimentare a livello dei nuclei familiari.
+
+b)
+
+I membri sosterranno gli sforzi dei governi dei Paesi beneficiari per elaborare ed attuare programmi di aiuto alimentare conformi alla presente convenzione.
+
+c)
+
+I membri sostengono e, se necessario, contribuiscono a potenziare la competenza e la capacità dei governi e della società civile dei Paesi beneficiari di
+elaborare e porre in essere strategie di sicurezza alimentare che amplifichino
+l’impatto dei programmi di aiuto alimentare.
+
+d)
+
+Se l’aiuto alimentare viene venduto nel Paese beneficiario, la vendita sarà
+effettuata per quanto possibile attraverso il settore privato, in base ad
+un’analisi di mercato. I proventi di tali vendite saranno devoluti di preferenza a favore di progetti intesi a migliorare la sicurezza alimentare dei beneficiari.
+
+e)
+
+Si studierà il modo di integrare l’aiuto alimentare con altri mezzi (contributi
+finanziari, assistenza tecnica, ecc.) in modo da accrescerne l’efficacia ai fini
+della sicurezza alimentare e da potenziare la capacità dei governi e della società civile di elaborare strategie di sicurezza alimentare a tutti i livelli.
+
+Acc. internazionale sui cereali
+
+0.916.111.311
+
+f)
+
+I membri si adoperano affinché la loro politica di aiuto alimentare sia coerente con altre politiche, segnatamente in materia di sviluppo, agricoltura e
+commercio.
+
+g)
+
+I membri convengono di consultarsi il più possibile con tutti i partner interessati nei singoli Paesi beneficiari per controllare il coordinamento dei programmi e delle operazioni di aiuto alimentare.
+
+h)
+
+I membri provvederanno a svolgere valutazioni congiunte dei loro programmi di aiuto alimentare sulla base di criteri internazionalmente riconosciuti.
+
+i)
+
+Nel valutare i loro programmi e le loro operazioni di aiuto alimentare, i
+membri prenderanno in considerazione le disposizioni della convenzione
+relative all’efficacia e all’impatto dell’aiuto alimentare.
+
+j)
+
+I membri sono invitati a valutare l’impatto dei loro programmi di aiuto alimentare – attuati attraverso canali bilaterali o multilaterali o tramite organizzazioni non governative – con l’ausilio di opportuni indicatori, quali la situazione nutrizionale dei beneficiari o altri parametri attinenti alla sicurezza
+alimentare mondiale.
+
+Art. XIV
+
+Informazione e coordinamento
+
+a)
+
+I membri informano regolarmente il comitato della quantità, della natura,
+delle modalità di canalizzazione, dei costi – comprese le spese di trasporto e
+altri costi operativi –, della forma e delle condizioni dei loro contributi, in
+conformità con il regolamento interno.
+
+b)
+
+I membri si impegnano a fornire dati statistici ed altre informazioni utili ai
+fini dell’applicazione della convenzione, con particolare riguardo:
+i) agli aiuti consegnati, compresi i prodotti acquistati grazie ai contributi
+in denaro, gli acquisti effettuati sul mercato locale e le operazioni triangolari, nonché agli aiuti canalizzati tramite organizzazioni internazionali;
+ii) agli accordi conclusi per la fornitura di aiuti alimentari in futuro;
+iii) alle politiche che influiscono sulla fornitura e sulla distribuzione dell’aiuto alimentare. Nella misura del possibile, dette relazioni saranno
+trasmesse per iscritto al direttore esecutivo prima di ogni sessione ordinaria del comitato.
+
+c)
+
+I membri che prestano il loro contributo ai sensi della presente convenzione
+sotto forma di versamenti multilaterali in denaro a favore di organizzazioni
+internazionali devono riferire in merito all’adempimento dei loro obblighi
+conformemente al regolamento interno.
+
+d)
+
+I membri si scambiano informazioni sulle rispettive politiche e programmi di
+aiuto alimentare e sui risultati delle valutazioni condotte in merito a tali politiche e programmi; essi si adoperano affinché i loro programmi di aiuto
+alimentare siano coerenti con le strategie in materia di sicurezza alimentare a
+livello nazionale, regionale, locale e familiare.
+
+33
+
+0.916.111.311
+
+e)
+
+Produzione, importazione, esportazione e smercio
+
+I membri comunicano preventivamente al comitato la proporzione del loro
+impegno che intendono fornire in forma diversa dai doni e le condizioni di
+tale aiuto.
+
+Parte III
+Amministrazione
+Art. XV
+a)
+
+Il comitato per l’aiuto alimentare, istituito dalla convenzione sull’aiuto alimentare dell’accordo internazionale sui cereali del 196713, continua ad esistere ai fini dell’applicazione della presente convenzione, con i poteri e le
+funzioni da questa previsti.
+
+b)
+
+Il comitato è composto di tutte le Parti della presente convenzione.
+
+c)
+
+Ciascun membro designa un rappresentante residente presso la sede del comitato, al quale vengono normalmente indirizzati gli avvisi ed altre comunicazioni del segretariato relative alle attività del comitato. Qualsiasi membro
+può adottare altre disposizioni d’intesa con il direttore esecutivo.
+
+Art. XVI
+
+34
+
+Poteri e funzioni del comitato
+
+a)
+
+Il comitato prende le decisioni ed espleta le funzioni necessarie per attuare le
+disposizioni della presente convenzione. A questo scopo esso adotta un regolamento interno.
+
+b)
+
+Il comitato delibera all’unanimità.
+
+c)
+
+Il comitato verifica il fabbisogno di aiuto alimentare dei Paesi in via di sviluppo e la capacità dei membri di sopperire a tale fabbisogno.
+
+d)
+
+Il comitato verifica i progressi compiuti nella realizzazione degli obiettivi
+enunciati all’articolo I della presente convenzione ed il rispetto delle disposizioni della convenzione.
+
+e)
+
+Il comitato può ottenere informazioni dai Paesi beneficiari e consultare tali
+Paesi.
+
+Art. XVII
+
+13
+
+Comitato per l’aiuto alimentare
+
+Presidente e vicepresidente
+
+a)
+
+Nell’ultima sessione di ogni anno, il comitato designa un presidente e un vicepresidente per l’anno successivo.
+
+b)
+
+Il presidente ha i seguenti compiti:
+i) approvare l’ordine del giorno provvisorio di ciascuna sessione;
+ii) presiedere le sessioni;
+iii) aprire e chiudere le riunioni e le sessioni del comitato;
+
+[RU 1968 655]
+
+Acc. internazionale sui cereali
+
+0.916.111.311
+
+iv) sottoporre l’ordine del giorno provvisorio al comitato, che lo adotta
+all’inizio di ciascuna sessione;
+v) dirigere i dibattiti e assicurare l’osservanza del regolamento interno;
+vi) accordare il diritto di parola e decidere tutte le questioni di procedura
+conformemente al regolamento interno;
+vii) rivolgere domande al comitato e annunciare le decisioni, e
+viii) deliberare sulle eventuali questioni di procedura sollevate dai delegati.
+c)
+
+In caso di assenza del presidente ad una sessione o parte di essa, o in caso di
+impossibilità temporanea dello stesso ad esercitare le proprie funzioni, il vicepresidente lo sostituisce. In caso di assenza sia del presidente che del vicepresidente, il comitato designa un presidente ad interim.
+
+d)
+
+Se, per qualunque motivo, il presidente è impossibilitato ad esercitare ulteriormente il proprio incarico, il vicepresidente gli subentra nell’ufficio, in
+attesa che il comitato nomini un nuovo presidente.
+
+e)
+
+Il vicepresidente facente funzione di presidente o il presidente ad interim
+hanno gli stessi poteri e obblighi del presidente.
+
+Art. XVIII
+
+Sessioni
+
+a)
+
+Il comitato si riunisce almeno due volte all’anno, in occasione delle sessioni
+statutarie del Consiglio internazionale dei cereali. Il comitato si riunisce
+inoltre in qualsiasi altra occasione su decisione del presidente, o a richiesta
+di almeno tre membri, o quando lo richiedano le disposizioni della presente
+convenzione.
+
+b)
+
+Le sessioni del comitato sono valide soltanto se vi partecipa un numero di
+delegati pari almeno ai due terzi dei membri del comitato stesso.
+
+c)
+
+Se del caso, il comitato può invitare a partecipare alle sue sessioni, in qualità
+di osservatori, qualsiasi Stato non membro e i rappresentanti di altre organizzazioni internazionali intergovernative.
+
+d)
+
+Il comitato ha sede a Londra.
+
+Art. XIX
+
+Segretariato
+
+a)
+
+Il comitato, per i compiti amministrativi di cui può chiedere l’esecuzione, in
+particolare per la riproduzione e la distribuzione della documentazione e
+delle relazioni, si avvale dei servizi del segretariato del Consiglio internazionale dei cereali.
+
+b)
+
+Il direttore esecutivo applica le direttive del comitato e adempie gli incarichi
+attribuitigli dalla convenzione e dal regolamento interno.
+
+Art. XX
+a)
+
+Inosservanza degli impegni e contenzioso
+
+In caso di controversia relativa all’interpretazione o all’applicazione della
+presente convenzione o di inadempimento degli obblighi contratti in virtù
+della stessa, il comitato si riunisce per decidere le misure da adottare.
+35
+
+0.916.111.311
+
+b)
+
+Produzione, importazione, esportazione e smercio
+
+In caso di divergenza sull’applicazione delle disposizioni della convenzione,
+i membri convengono di attenersi alle raccomandazioni e alle conclusioni
+adottate all’unanimità dal comitato.
+
+Parte IV
+Disposizioni finali
+Art. XXI
+
+Depositario
+
+Il segretario generale dell’Organizzazione delle Nazioni Unite è designato depositario della presente convenzione.
+Art. XXII
+
+La presente convenzione sarà aperta alla firma dei governi di cui all’articolo
+III, lettera e), dal 1o maggio 1999 al 30 giugno 1999 incluso.
+
+b)
+
+La presente convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione di ciascun governo firmatario, conformemente alle rispettive
+procedure costituzionali. Gli strumenti di ratifica, di accettazione o di approvazione saranno depositati presso il segretario generale dell’Organizzazione
+delle Nazioni Unite non oltre il 30 giugno 1999, restando tuttavia inteso che
+il comitato può concedere una o più proroghe del termine a ogni governo
+firmatario che non abbia depositato entro tale data il proprio strumento di
+ratifica, di accettazione o di approvazione.
+
+c)
+
+Ogni governo firmatario può depositare presso il segretario generale dell’Organizzazione delle Nazioni Unite una dichiarazione di applicazione
+provvisoria della presente convenzione. Il firmatario che depositi tale dichiarazione applica la presente convenzione provvisoriamente, conformemente
+alla sua legislazione, ed è considerato provvisoriamente parte della stessa.
+
+d)
+
+Il depositario notifica a tutti i governi firmatari e aderenti ogni firma, ratifica, accettazione, approvazione e applicazione provvisoria della presente
+convenzione, nonché ogni adesione alla stessa.
+
+Art. XXIII
+
+36
+
+Firma e ratifica
+
+a)
+
+Adesione
+
+a)
+
+La presente convenzione è aperta all’adesione di ciascuno dei governi di cui
+all’articolo III, lettera e), che non abbia firmato la convenzione stessa. Gli
+strumenti di adesione saranno depositati presso il segretario generale
+dell’Organizzazione delle Nazioni Unite non oltre il 30 giugno 1999, restando inteso che il comitato può concedere una o più proroghe del termine ad
+ogni governo che non abbia depositato il proprio strumento entro tale data.
+
+b)
+
+La presente convenzione, quando sarà entrata in vigore conformemente al
+disposto dell’articolo XXIV, sarà aperta all’adesione dei governi diversi da
+quelli di cui all’articolo III, lettera e), alle condizioni che il comitato riterrà
+
+Acc. internazionale sui cereali
+
+0.916.111.311
+
+opportune. Gli strumenti di adesione saranno depositati presso il segretario
+generale dell’Organizzazione delle Nazioni Unite.
+c)
+
+Ogni governo aderente alla presente convenzione in virtù della lettera a) del
+presente articolo o la cui adesione sia stata decisa dal comitato in virtù della
+lettera b) dello stesso può depositare presso il segretario generale dell’Organizzazione delle Nazioni Unite una dichiarazione di applicazione provvisoria della convenzione stessa, in attesa di depositare il proprio strumento di
+adesione. Il governo che abbia depositato tale dichiarazione applica provvisoriamente la convenzione, conformemente alla sua legislazione, ed è considerato provvisoriamente parte della stessa.
+
+Art. XXIV
+
+La presente convenzione entrerà in vigore il 1° luglio 1999 a condizione che,
+entro il 30 giugno 1999, siano stati depositati gli strumenti di ratifica, di accettazione, di approvazione o di adesione o le dichiarazioni di applicazione
+provvisoria da parte di governi la cui somma degli impegni, indicati
+all’articolo III, lettera e), rappresenta almeno il 75 per cento degli impegni
+totali di tutti i governi ivi elencati e a condizione che sia in vigore la convenzione sul commercio dei cereali del 199514.
+
+b)
+
+Qualora la convenzione non entri in vigore conformemente alla lettera a) del
+presente articolo, i governi che avranno depositato strumenti di ratifica, di
+accettazione, di approvazione o di adesione o dichiarazioni di applicazione
+provvisoria potranno decidere all’unanimità che essa entrerà in vigore fra di
+essi, a condizione che sia entrata in vigore la convenzione sul commercio dei
+cereali del 1995.
+
+Art. XXV
+
+14
+15
+
+Entrata in vigore
+
+a)
+
+Durata e recesso dalla convenzione
+
+a)
+
+Salvo che non sia prorogata in applicazione della lettera b) del presente articolo o che non vi sia posto fine anticipatamente in applicazione della lettera f), la presente convenzione resterà in vigore sino al 30 giugno 2002 incluso, a condizione che la convenzione sul commercio dei cereali del 1995 o
+una nuova convenzione sul commercio dei cereali sostitutiva di quest’ultima
+resti in vigore sino a tale data inclusa.
+
+b)
+
+Il comitato potrà prorogare la presente convenzione oltre il 30 giugno
+200215 per periodi successivi non superiori a due anni ciascuno, a condizione che la convenzione sul commercio dei cereali del 1995 o una nuova convenzione sul commercio dei cereali sostitutiva di quest’ultima resti in vigore
+sino alla fine del periodo di proroga.
+
+c)
+
+Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
+impegni dei membri di cui all’articolo III, lettera e), potranno essere sottoposti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
+
+RU 1996 2643
+Prorogato fino al 30 giu. 2003 dalla Dec. del Comitato dell’aiuto alimentare
+(RU 2003 290).
+
+37
+
+0.916.111.311
+
+Produzione, importazione, esportazione e smercio
+
+proroga. Gli impegni individuali, nella loro forma così riveduta, rimarranno
+invariati per l’intera durata di ciascuna proroga.
+d)
+
+L’applicazione delle presente convenzione sarà oggetto di costante verifica,
+in particolare alla luce dei risultati di eventuali negoziati multilaterali concernenti la fornitura di aiuti alimentari, in particolare a condizioni di credito
+agevolate, nonché della necessità di applicare tali risultati.
+
+e)
+
+La situazione di tutte le operazioni di aiuto alimentare e in particolare di
+quelle che prevedono la concessione di credito a condizioni agevolate sarà
+sottoposta a verifica prima di qualsiasi decisione di proroga della presente
+convenzione o di conclusione di una nuova convenzione.
+
+f)
+
+Se verrà posto fine alla presente convenzione, il comitato continuerà ad esistere per il tempo indispensabile per procedere alla sua liquidazione ed eserciterà i poteri e le funzioni all’uopo necessari.
+
+g)
+
+Un membro potrà ritirarsi dalla presente convenzione alla fine di un anno,
+notificando per iscritto il suo recesso al depositario almeno novanta giorni
+prima della fine dell’anno in causa, ma non sarà dispensato da alcuno degli
+obblighi derivanti dalla presente convenzione non ancora adempiuti alla fine
+dello stesso anno. Detto membro notificherà simultaneamente la propria decisione al comitato.
+
+h)
+
+Il membro che si ritira dalla presente convenzione potrà successivamente ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene
+parte della convenzione.
+
+Art. XXVI
+
+Accordo internazionale sui cereali
+
+La presente convenzione sostituisce la convenzione sull’aiuto alimentare del 1995,
+successivamente prorogata, e rappresenta uno degli elementi costitutivi dell’accordo
+internazionale sui cereali del 199516.
+Art. XXVII
+
+Testi facenti fede
+
+I testi della presente convenzione in lingua inglese, francese, russa e spagnola fanno
+ugualmente fede.
+Fatto a Londra, il 13 aprile 1999.
+(Seguono le firme)
+
+16
+
+38
+
+RU 1996 2642
+
+Acc. internazionale sui cereali
+
+0.916.111.311
+
+Allegato A
+
+Trasporto ed altri costi operativi
+I seguenti costi di trasporto e altri costi operativi inerenti ai contributi di aiuto alimentare sono presi in considerazione a norma degli articoli II, lettera a), punto vii),
+III, X e XIV della presente convenzione:
+a)
+
+costi di trasporto:
+– nolo, compresi carico e scarico,
+– constrostallie e premio di acceleramento,
+– trasbordo,
+– imballaggio in sacchi,
+– assicurazione e sorveglianza,
+– tasse portuali e diritti di magazzinaggio in porto,
+– impianti di deposito temporaneo e tasse in porto e durante il viaggio,
+– trasporto stradale, noleggio di veicoli, pedaggi e scorta, tasse di convoglio e dazi,
+– noleggio di attrezzatura,
+– velivoli, ponte aereo;
+
+b)
+
+altri costi operativi:
+– beni non alimentari utilizzati dai beneficiari (attrezzi, utensili, fattori di
+produzione agricoli),
+– beni non alimentari forniti ai partner esecutori (veicoli, infrastrutture
+per magazzinaggio),
+– costi di formazione della controparte locale,
+– costi operativi dei partner locali, non altrimenti classificati come costi
+di trasporto,
+– lavorazione e altri costi specifici,
+– costi delle ONG nel Paese beneficiario,
+– servizi di assistenza tecnica e gestione logistica,
+– allestimento, studio di fattibilità, supervisione e valutazione del progetto,
+– censimento dei beneficiari,
+– servizi tecnici nel Paese beneficiario.
+
+39
+
+0.916.111.311
+
+Produzione, importazione, esportazione e smercio
+
+Allegato B
+
+Beneficiari dell’aiuto alimentare
+I beneficiari dell’aiuto alimentare ai sensi dell’articolo VII della presente convenzione sono i Paesi e territori in via di sviluppo elencati come beneficiari di aiuti dal
+comitato di assistenza allo sviluppo (Development Assistance Committe - DAC) dell’OCSE a decorrere dal 1° gennaio 1997, nonché i Paesi che figurano nell’elenco
+dell’OMC dei Paesi in via di sviluppo importatori netti di prodotti alimentari a decorrere dal 1° marzo 1999.
+a)
+
+Paesi meno sviluppati
+Afghanistan, Angola, Bangladesh, Benin, Bhutan, Burkina Faso, Burundi,
+Cambogia, Capo Verde, Repubblica centrafricana, Ciad, Comore, Repubblica Democratica del Congo, Gibuti, Guinea equatoriale, Eritrea, Etiopia,
+Gambia, Guinea, Guinea-Bissau, Haiti, Kiribati, Laos, Lesotho, Liberia,
+Madagascar, Malawi, Maldive, Mali, Mauritania, Mozambico, Myanmar,
+Nepal, Niger, Ruanda, São Tomé e Príncipe, Sierra Leone, Isole Salomone,
+Somalia, Sudan, Tanzania, Togo, Tuvalu, Uganda, Vanuatu, Samoa occidentale, Yemen, Zambia.
+
+b)
+
+Paesi a basso reddito
+Albania, Armenia, Azerbaigian, Bosnia-Erzegovina, Camerun, Cina, Repubblica del Congo, Costa d’Avorio, Georgia, Ghana, Guyana, Honduras, India,
+Kenia, Kirghizistan, Mongolia, Nicaragua, Nigeria, Pakistan, Senegal, Sri
+Lanka, Tagikistan, Vietnam, Zimbabwe.
+
+c)
+
+Paesi a reddito medio-basso
+Algeria, Belize, Bolivia, Botswana, Colombia, Costa Rica, Cuba, Dominica,
+Repubblica dominicana, Ecuador, Egitto, El Salvador, Figi, Grenada, Guatemala, Indonesia, Iran, Iraq, Giamaica, Giordania, Kazakistan, Repubblica
+democratica di Corea, Libano, Macedonia (ex Repubblica iugoslava), Isole
+Marshall, Stati federati di Micronesia, Moldavia, Marocco, Namibia, Niué,
+Isole Palau, Territori in amministrazione palestinese, Panama, Papua Nuova
+Guinea, Paraguay, Perù, Filippine, Saint-Vincent e Grenadine, Suriname,
+Swaziland, Siria, Tailandia, Timor, Tokelau, Tonga, Tunisia, Turchia, Turkmenistan, Uzbekistan, Venezuela, Wallis e Futuna, Repubblica federale di
+Iugoslavia.
+
+d)
+
+Paesi in via di sviluppo importatori netti di prodotti alimentari (elenco dell’OMC) (non compresi sopra)
+Barbados, Maurizio, Saint Lucia, Trinidad e Tobago.
+
+40
+
+0.916.111.311
+
+Acc. internazionale sui cereali
+
+Campo d’applicazione della Convenzione il 1° marzo 200217
+Conformemente all’articolo XXIV lettera (b) della Convenzione, una Conferenza di
+Governi tenuta a Londra il 2 luglio 1999 ha deciso di mettere in vigore la Convenzione sull’aiuto alimentare del 1999 a decorrere dal 1° luglio 1999 tra i Governi e
+l’organizzazione intergovernativa qui appresso che il 30 giugno 1999 avevano già
+depositato gli strumenti di ratifica, accettazione, approvazione o adesione o dichiarazioni d’applicazione provvisoria della Convenzione medesima:
 Australia
 Belgio
 Canada
 Danimarca
+Comunità Europea
 Finlandia
 Francia
 Germania
 Giappone
-
-14
-
-32
-
 Irlanda
+Italia
+
+17
+
+Lussemburgo
 Norvegia
-Paesi Bassi (Regno in Europa)
+Paesi Bassi
 Regno Unito
 Spagna
+Stati Uniti d’America
 Svezia
 Svizzera
-Comunità europea
 
-Il campo d’applicazione dettagliato sarà pubblicato all’entrata in vigore definitiva della
-Convenzione.
+Il campo d’applicazione dettagliato sarà pubblicato quando la Convenzione sarà entrata
+definitivamente in vigore.
+
+41
+
+0.916.111.311
+
+42
+
+Produzione, importazione, esportazione e smercio
