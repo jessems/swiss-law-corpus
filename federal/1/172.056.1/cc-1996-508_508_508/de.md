@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 28. Dezember 2001)
+vom 16. Dezember 1994 (Stand am 24. Dezember 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -218,9 +218,9 @@ Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.6
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997, in
 Kraft seit 1. Jan. 1998 (SR 783.1).
-Für das Jahr 2002, betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und
+Für das Jahr 2003 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und
 Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei
-Organisationen nach Art. 2 Abs. 2 (Art. 1 der V vom 5. Nov. 2001 – SR 172.056.12).
+Organisationen nach Art. 2 Abs. 2 (Art. 1 der V vom 28. Okt. 2002 – SR 172.056.12).
 
 3
 

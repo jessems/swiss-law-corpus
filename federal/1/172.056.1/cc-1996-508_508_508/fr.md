@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les marchés publics
 
 172.056.1
 
-du 16 décembre 1994 (Etat le 28 décembre 2001)
+du 16 décembre 1994 (Etat le 24 décembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’article 85, chiffre 1, de la constitution fédérale1;
@@ -224,8 +224,8 @@ déral de l’économie7 (DFE) adapte périodiquement ces valeurs seuils aux dis
 
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
 la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Pour l’année 2002, ces valeurs seuils se montent respectivement à 248 950 fr. pour les
-fournitures et les services, 9,575 millions et 766 000 fr. (art. 1 de l’O du 5 nov. 2001 –
+Pour l’année 2003, ces valeurs seuils se montent respectivement à 248 950 fr. pour les
+fournitures et les services, 9,575 millions et 766 000 fr. (art. 1 de l’O du 28 oct. 2002 –
 RS 172.056.12).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
@@ -586,9 +586,10 @@ Droit applicable
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale, à moins que la présente loi n’en dispose autrement.
-2 Les articles 22a, 24 à 28, 30, 30a et 31 de la loi fédérale sur la procédure adminis-
+2 Les articles 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur
 
-trative9 ne sont pas applicables à la procédure de décision selon la section 4.
+la procédure administrative9 ne sont pas applicables à la procédure de décision selon
+la section 4.
 
 9
 
@@ -688,7 +689,7 @@ répondent du dommage qu’ils ont causé en prenant une décision dont la non-c
 ou 33.
 2 La responsabilité selon le 1er alinéa se limite aux dépenses nécessaires engagées
 par le soumissionnaire en relation avec les procédures d’adjudication et de recours.
-3 Pour le reste, la loi sur la responsabilité10 est applicable.
+3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité10 est applicable.
 
 Art. 35
 
@@ -713,7 +714,8 @@ Art. 36
 
 Modification du droit en vigueur
 
-La loi fédérale d’organisation judiciaire11 est modifiée comme suit:
+La loi fédérale d’organisation judiciaire du 16 décembre 194311 est modifiée comme
+suit:
 Art. 100, let. X
 ...
 Art. 37
