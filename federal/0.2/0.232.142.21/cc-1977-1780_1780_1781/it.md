@@ -4,8 +4,8 @@ sr: "0.232.142.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1780_1780_1781"
 title: "Regolamento di esecuzione del 5 ottobre 1973 della convenzione sulla concessione di brevetti europei"
 lang: "it"
-version: "2001-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1780_1780_1781/20010911/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1780_1780_1781-20010911-it-pdf-a.pdf"
+version: "2001-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1780_1780_1781/20011018/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1780_1780_1781-20011018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 29 novembre 19763
 Istrumento di ratificazione depositato dalla Svizzera il 20 aprile 1977
 Entrato in vigore per la Svizzera il 7 ottobre 1977
 
-(Stato 11 settembre 2001)
+(Stato 18 ottobre 2001)
 
 Parte prima
 Disposizioni di applicazione della parte prima della convenzione
@@ -156,6 +156,14 @@ Salvo prova contraria, l’Ufficio europeo dei brevetti può, per determinare se
 il contenuto della domanda quale è stata depositata, presumere che la traduzione di
 cui all’articolo 14 paragrafo 2, è una traduzione esatta del testo originale della domanda.
 
+Capitolo II
+Organizzazione dell’Ufficio europeo dei brevetti
+Regola 8
+
+Classificazione dei brevetti
+
+(1) L’Ufficio europeo dei brevetti utilizza:
+
 11
 
 Nuovo testo giusta l’art. 2 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
@@ -167,13 +175,6 @@ Nuovo testo giusta l’art. 2 della Dec. del 20 ott. 1977, in vigore dal 1° feb
 
 Proprietà industriale
 
-Capitolo II
-Organizzazione dell’Ufficio europeo dei brevetti
-Regola 8
-
-Classificazione dei brevetti
-
-(1) L’Ufficio europeo dei brevetti utilizza:
 a)
 
 fino all’entrata in vigore dell’Accordo di Strasburgo del 24 marzo 197112
@@ -204,44 +205,64 @@ esaminatori qualificati sul piano tecnico o giuridico.
 (4) Il Presidente dell’Ufficio europeo dei brevetti può conferire a uno dei cancellieri
 delle divisioni di opposizione la competenza esclusiva per fissare l’importo delle
 spese di procedura ai sensi dell’articolo 104 paragrafo 2.
-Regola 10
+Regola 1014
 
-Ripartizione delle attribuzioni tra gli organi di secondo grado
-e designazione dei loro membri
+Organo direttivo delle commissioni di ricorso
 
-(1) Prima dell’inizio di ogni anno d’attività, si procede alla ripartizione delle attribuzioni tra le commissioni di ricorso e alla designazione dei membri titolari e supplenti
-di ciascuna di esse e della Commissione allargata di ricorso. Ogni membro di una
-commissione di ricorso può essere designato per più commissioni di ricorso. Queste
-misure possono, all’occorrenza, essere modificate durante l’anno d’attività considerato.
-12
+(1) L’organo autonomo in seno all’unità organizzativa comprendente le commissioni di ricorso (l’«organo direttivo delle commissioni di ricorso») è composto dal
+Vicepresidente incaricato delle commissioni di ricorso, come presidente, e da dodici
+membri di dette commissioni, sei dei quali presidenti.
+(2) Tutti i membri dell’organo direttivo sono eletti dai presidenti e dai membri delle
+commissioni di ricorso per l’anno d’attività considerato. Se l’organo direttivo non
+può essere composto in modo completo, i posti vacanti sono attribuiti per designazione dei presidenti o membri con maggiore anzianità di servizio.
+(3) L’organo direttivo stabilisce il regolamento di procedura delle commissioni di
+ricorso e il regolamento di procedura per l’elezione e la designazione dei suoi membri. Inoltre, l’organo direttivo consiglia il Vicepresidente incaricato delle com12
 13
+14
 
 4
 
 RS 0.232.143.1
 [RU 1967 899. RU 1975 1830]
+Nuovo testo giusta l’art. 1 della Dec. del 18 ott. 2001 (RU 2007 3845).
 
 R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
-(2) Le misure di cui al paragrafo 1 vengono adottate da un organo composto del
-Presidente dell’Ufficio europeo dei brevetti, come presidente, del Vicepresidente
-incaricato delle commissioni di ricorso, dei presidenti delle commissioni di ricorso e
-di tre altri membri delle commissioni di ricorso eletti dal complesso dei membri di
-queste commissioni per l’anno d’attività considerato. Questo organo può validamente deliberare solo se sono presenti almeno cinque dei suoi membri, tra cui il Presidente o un Vicepresidente dell’Ufficio europeo dei brevetti e due presidenti di
-commissioni di ricorso. Le decisioni sono prese a maggioranza dei voti; in caso di
-parità, prevale il voto del presidente.
-(3) L’organo di cui al paragrafo 2 dirime i conflitti d’attribuzione tra più commissioni di ricorso.
-(4) Il Consiglio d’amministrazione può conferire alle commissioni di ricorso le
+missioni di ricorso negli affari che riguardano il funzionamento delle commissioni di
+ricorso in generale.
+(4) Prima dell’inizio di ogni anno d’attività, l’organo direttivo allargato a tutti i
+presidenti ripartisce gli affari tra le commissioni di ricorso. Nella stessa composizione, l’organo direttivo dirime i conflitti d’attribuzione tra più commissioni di
+ricorso. L’organo direttivo allargato designa i membri titolari e i supplenti di ciascuna commissione di ricorso. Ogni membro di una commissione di ricorso può essere
+designato per più commissioni di ricorso. Se necessario, queste misure possono
+essere modificate durante l’anno d’attività considerato.
+(5) L’organo direttivo può validamente deliberare soltanto se sono presenti almeno
+cinque dei suoi membri, tra cui il Vicepresidente incaricato delle commissioni di
+ricorso o il suo supplente e i presidenti di due commissioni di ricorso. Per
+l’attribuzione dei compiti di cui al paragrafo 4 devono essere presenti nove membri,
+tra cui il Vicepresidente incaricato delle commissioni di ricorso o il suo supplente e i
+presidenti di tre commissioni di ricorso. Le decisioni sono prese a maggioranza dei
+voti; in caso di parità, prevale il voto del presidente o del suo supplente.
+L’astensione non è considerata voto.
+(6) Il Consiglio d’amministrazione può conferire alle commissioni di ricorso le
 competenze di cui all’articolo 134 paragrafo 8 lettera c).
-Regola 11
+Regola 1115
 
-Regolamento di procedura degli organi di secondo grado
+Piano di ripartizione delle attribuzioni della Commissione allargata
+di ricorso e adozione del regolamento di procedura
 
-L’organo di cui alla regola 10 paragrafo 2, stabilisce il regolamento di procedura
-delle commissioni di ricorso. La Commissione allargata di ricorso stabilisce essa
-stessa il suo regolamento di procedura.
+(1) Prima dell’inizio di ogni anno d’attività, i membri della Commissione di ricorso
+allargata non nominati ai sensi dell’articolo 160 paragrafo 2 designano i membri
+titolari e supplenti di suddetta Commissione.
+(2) I membri della Commissione di ricorso allargata non nominati ai sensi
+dell’articolo 160 paragrafo 2 stabiliscono il regolamento di procedura di suddetta
+Commissione.
+(3) La Commissione di ricorso allargata può validamente deliberare negli affari di
+cui ai paragrafi 1 e 2 solamente se sono presenti almeno cinque dei suoi membri, tra
+cui il presidente di suddetta Commissione o il suo supplente; in caso di parità di voti,
+prevale il voto del presidente o del suo supplente. L’astensione non è considerata
+voto.
 Regola 12
 
 Struttura amministrativa dell’Ufficio europeo dei brevetti
@@ -251,16 +272,20 @@ amministrativo, in modo da formare delle direzioni il cui numero è fissato dal 
 (2) Le direzioni, la divisione giuridica, le commissioni di ricorso e la Commissione
 allargata di ricorso, come anche i servizi amministrativi dell’Ufficio europeo dei
 brevetti, sono raggruppati, sul piano amministrativo, in modo da formare delle
-direzioni generali. La sezione di deposito e le divisioni di ricerca sono raggruppate,
-sul piano amministrativo, in modo da costituire una direzione generale.
-(3) Ciascuna direzione generale è diretta da un Vicepresidente. La nomina di un
-Vicepresidente a capo di una direzione generale è decisa dal Consiglio di amministrazione, sentito il Presidente dell’Ufficio europeo dei brevetti.
+15
+
+Nuovo testo giusta l’art. 2 della Dec. del 18 ott. 2001 (RU 2007 3845).
 
 5
 
 0.232.142.21
 
 Proprietà industriale
+
+direzioni generali. La sezione di deposito e le divisioni di ricerca sono raggruppate,
+sul piano amministrativo, in modo da costituire una direzione generale.
+(3) Ciascuna direzione generale è diretta da un Vicepresidente. La nomina di un
+Vicepresidente a capo di una direzione generale è decisa dal Consiglio di amministrazione, sentito il Presidente dell’Ufficio europeo dei brevetti.
 
 Parte seconda
 Disposizioni di applicazione della parte seconda della convenzione
@@ -294,12 +319,7 @@ non viene prodotta la prova che una decisione passata in giudicato è stata pron
 (4) Se, nel corso di una procedura di opposizione o durante il termine di opposizione, un terzo fornisce all’Ufficio europeo dei brevetti la prova di aver avviato
 contro il titolare del brevetto europeo, una procedura intesa a stabilire che il diritto al
 brevetto europeo gli appartiene, l’Ufficio europeo dei brevetti sospende la procedura
-di opposizione, a meno che detto terzo non consenta alla prosecuzione della procedura. Questo consenso deve essere dichiarato per iscritto all’Ufficio europeo dei
-brevetti; esso è irrevocabile. La sospensione può tuttavia essere decisa solo quando
-la divisione di opposizione considera l’opposizione ricevibile. Sono applicabili i
-paragrafi 2 e 3.
-(5) La sospensione della procedura implica la sospensione dei termini in corso,
-eccettuati quelli per il pagamento delle tasse annuali. La parte del termine non ancora trascorsa comincia a decorrere dal giorno della ripresa della procedura; tuttavia, la
+di opposizione, a meno che detto terzo non consenta alla prosecuzione della proce-
 
 6
 
@@ -307,6 +327,12 @@ R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+dura. Questo consenso deve essere dichiarato per iscritto all’Ufficio europeo dei
+brevetti; esso è irrevocabile. La sospensione può tuttavia essere decisa solo quando
+la divisione di opposizione considera l’opposizione ricevibile. Sono applicabili i
+paragrafi 2 e 3.
+(5) La sospensione della procedura implica la sospensione dei termini in corso,
+eccettuati quelli per il pagamento delle tasse annuali. La parte del termine non ancora trascorsa comincia a decorrere dal giorno della ripresa della procedura; tuttavia, la
 restante durata del termine a decorrere dal giorno della ripresa della procedura non
 può essere inferiore a due mesi.
 Regola 14
@@ -331,7 +357,7 @@ stata pronunciata o riconosciuta.
 (2) Le tasse di deposito e di ricerca per la nuova domanda di brevetto europeo devono essere pagate entro il termine di un mese a decorrere dal suo deposito. Le tasse di
 designazione devono essere pagate entro sei mesi a decorrere dal giorno in cui nel
 Bollettino europeo dei brevetti viene menzionata la pubblicazione del rapporto di
-ricerca europea relativo alla nuova domanda di brevetto europeo.14
+ricerca europea relativo alla nuova domanda di brevetto europeo.16
 (3) I termini prescritti nell’articolo 77 paragrafi 3 e 5, per la trasmissione delle
 domande di brevetto europeo sono, per la nuova domanda di brevetto europeo, di
 quattro mesi a decorrere dalla data effettiva di deposito di questa domanda.
@@ -344,11 +370,8 @@ una decisione definitiva
 del brevetto europeo ad un terzo per una parte soltanto dell’oggetto della domanda di
 brevetto europeo, l’articolo 61 come anche la regola 15 sono applicabili per questa
 parte.
-(2) All’occorrenza, la domanda iniziale di brevetto europeo conterrà, per gli Stati
-contraenti designati nei quali la decisione è stata pronunciata o riconosciuta, delle
-rivendicazioni, una descrizione e dei disegni diversi da quelli che la domanda contiene per gli altri Stati contraenti designati.
-(3) Se un terzo è stato sostituito, in virtù dell’articolo 99 paragrafo 5, al titolare precedente per uno o più Stati contraenti designati, il brevetto europeo mantenuto nella
-procedura di opposizione può contenere per questi Stati contraenti, delle rivendica14
+
+16
 
 Nuovo testo giusta l’art. 1 n. 1 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
@@ -359,7 +382,11 @@ Nuovo testo giusta l’art. 1 n. 1 della Dec. del 13 ott. 1999, in vigore dal 1�
 
 Proprietà industriale
 
-zioni, una descrizione e dei disegni diversi da quelli che il brevetto contiene per gli
+(2) All’occorrenza, la domanda iniziale di brevetto europeo conterrà, per gli Stati
+contraenti designati nei quali la decisione è stata pronunciata o riconosciuta, delle
+rivendicazioni, una descrizione e dei disegni diversi da quelli che la domanda contiene per gli altri Stati contraenti designati.
+(3) Se un terzo è stato sostituito, in virtù dell’articolo 99 paragrafo 5, al titolare precedente per uno o più Stati contraenti designati, il brevetto europeo mantenuto nella
+procedura di opposizione può contenere per questi Stati contraenti, delle rivendicazioni, una descrizione e dei disegni diversi da quelli che il brevetto contiene per gli
 altri Stati contraenti designati.
 
 Capitolo II
@@ -374,9 +401,9 @@ cui all’articolo 81 e la firma del richiedente o quella del suo mandatario.
 (2) L’Ufficio europeo dei brevetti non verifica l’esattezza della designazione
 dell’inventore.
 (3) Se il richiedente non è l’inventore o l’unico inventore, l’Ufficio europeo dei brevetti informa l’inventore designato delle indicazioni contenute nella designazione e
-delle altre indicazioni previste nell’articolo 128 paragrafo 5.15
+delle altre indicazioni previste nell’articolo 128 paragrafo 5.17
 (4) Il richiedente e l’inventore non possono prevalersi dell’omissione della notificazione di cui al paragrafo 3 né degli errori in essa contenuti.
-Regola 1816
+Regola 1818
 
 Pubblicazione della designazione dell’inventore
 
@@ -387,16 +414,9 @@ di essere pubblicata come tale.
 (2) Se un terzo presenta all’Ufficio europeo dei brevetti una decisione passata in
 giudicato in virtù della quale il richiedente o il titolare di un brevetto è tenuto a
 designarlo come inventore, sono applicabili le disposizioni del paragrafo 1.
-Regola 19
 
-Rettifica della designazione dell’inventore
-
-(1) Una designazione errata dell’inventore può essere rettificata soltanto su istanza
-accompagnata da una dichiarazione di consenso della persona designata a torto e, se
-l’istanza non è presentata dal richiedente o dal titolare del brevetto, una dichiarazione di consenso dell’uno o dell’altro. Sono applicabili le disposizioni della regola 17.
-
-15
-16
+17
+18
 
 8
 
@@ -407,16 +427,23 @@ Nuovo testo giusta l’art. 1 n. 2 della Dec. del 13 ott. 1999, in vigore dal 1�
 
 R d'esecuzione della Conv. sul brevetto europeo
 
+Regola 19
+
 0.232.142.21
 
+Rettifica della designazione dell’inventore
+
+(1) Una designazione errata dell’inventore può essere rettificata soltanto su istanza
+accompagnata da una dichiarazione di consenso della persona designata a torto e, se
+l’istanza non è presentata dal richiedente o dal titolare del brevetto, una dichiarazione di consenso dell’uno o dell’altro. Sono applicabili le disposizioni della regola 17.
 (2) Se una designazione errata dell’inventore è stata trascritta nel Registro europeo
 dei brevetti o pubblicata nel Bollettino europeo dei brevetti, questa trascrizione o
-questa pubblicazione viene rettificata. ...17
+questa pubblicazione viene rettificata. ...19
 (3) Le disposizioni del paragrafo 2 sono applicabili all’annullamento di una designazione errata dell’inventore.
 
 Capitolo III
 Trascrizioni nel Registro di trasferimenti, licenze e altri diritti
-Regola 2018
+Regola 2020
 
 Iscrizione di trasferimenti
 
@@ -441,15 +468,8 @@ richiesta deve essere corredata di documenti dai quali risulti che il diritto è
 di una dichiarazione nella quale il titolare del brevetto consente alla cancellazione
 della trascrizione; la richiesta può essere respinta solo se queste condizioni non sono
 soddisfatte.
-Regola 22
-
-Indicazioni speciali per la trascrizione di una licenza
-
-(1) Una licenza su una domanda di brevetto europeo è trascritta nel Registro europeo dei brevetti come licenza esclusiva se il richiedente e il licenziatario ne fanno
-domanda.
-
-17
-18
+19
+20
 
 Per. 2 abrogato dall’art. 1 n. 5 della Dec. del 7 dic. 1990 (RU 1991 1338).
 Nuovo testo giusta il n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
@@ -458,9 +478,14 @@ Nuovo testo giusta il n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 
 9
 
 0.232.142.21
+Regola 22
 
 Proprietà industriale
 
+Indicazioni speciali per la trascrizione di una licenza
+
+(1) Una licenza su una domanda di brevetto europeo è trascritta nel Registro europeo dei brevetti come licenza esclusiva se il richiedente e il licenziatario ne fanno
+domanda.
 (2) Una licenza su una domanda di brevetto europeo è trascritta nel Registro europeo dei brevetti come sottolicenza quando essa è concessa dal titolare di una licenza
 trascritta in detto registro.
 
@@ -479,7 +504,7 @@ dell’esposizione e, eventualmente, quella della prima divulgazione dell’inve
 se queste due date non coincidono. All’attestato devono essere uniti documenti che
 consentono di identificare l’invenzione, autenticati dal servizio suddetto.
 
-Capitolo V19
+Capitolo V21
 Domande anteriori di brevetto europeo
 Regola 23bis
 
@@ -489,7 +514,7 @@ Una domanda di brevetto europeo è considerata come compresa nello stato della
 tecnica ai sensi dell’articolo 54 paragrafi (3) e (4) soltanto se le tasse di designazione
 sono state validamente pagate conformemente all’articolo 79 paragrafo (2).
 
-Capitolo VI20
+Capitolo VI22
 Invenzioni biotecnologiche
 Regola 23ter
 
@@ -498,12 +523,8 @@ Generalità e definizioni
 (1) Per le domande di brevetto europeo e i brevetti europei che hanno quale oggetto
 invenzioni biotecnologiche, le disposizioni pertinenti della Convenzione devono
 essere applicate e interpretate conformemente alle prescrizioni del presente capitolo.
-La direttiva 98/44/CE del 6 luglio 1998 sulla protezione giuridica delle invenzioni
-biotecnologiche costituisce un mezzo complementare di interpretazione.
-(2) Per «invenzioni biotecnologiche» si intendono le invenzioni che hanno quale
-oggetto un prodotto consistente in materiale biologico o che lo contiene, o un procedimento attraverso il quale viene prodotto, lavorato o impiegato materiale biologico.
-19
-20
+21
+22
 
 10
 
@@ -516,6 +537,10 @@ R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+La direttiva 98/44/CE del 6 luglio 1998 sulla protezione giuridica delle invenzioni
+biotecnologiche costituisce un mezzo complementare di interpretazione.
+(2) Per «invenzioni biotecnologiche» si intendono le invenzioni che hanno quale
+oggetto un prodotto consistente in materiale biologico o che lo contiene, o un procedimento attraverso il quale viene prodotto, lavorato o impiegato materiale biologico.
 (3) Per «materiale biologico» si intende qualsiasi materiale che contiene informazioni genetiche e che si autoriproduce o può essere riproducibile in un sistema
 biologico.
 (4) Per «varietà vegetale» si intende ogni insieme di un taxon botanico del rango
@@ -572,17 +597,15 @@ procedimenti per modificare l’identità genetica germinale dell’essere umano
 c)
 
 l’impiego di embrioni umani a fini industriali o commerciali;
-
-d)
-
-i procedimenti per modificare l’identità genetica degli animali, atti a provocare loro sofferenze senza utilità medica sostanziale per l’uomo o l’animale,
-nonché gli animali risultanti da siffatti procedimenti.
-
 11
 
 0.232.142.21
+d)
 
 Proprietà industriale
+
+i procedimenti per modificare l’identità genetica degli animali, atti a provocare loro sofferenze senza utilità medica sostanziale per l’uomo o l’animale,
+nonché gli animali risultanti da siffatti procedimenti.
 
 Regola 23sexies Il corpo umano e i suoi elementi
 (1) Il corpo umano, nei vari stadi della sua costituzione e del suo sviluppo, nonché
@@ -606,17 +629,15 @@ Disposizioni generali
 (l) Le domande di brevetto europeo possono essere depositate per iscritto, direttamente o a mezzo posta, presso l’autorità di cui all’articolo 75. Il Presidente dell’Ufficio europeo dei brevetti può decidere che le domande di brevetto europeo possono
 essere depositate anche tramite mezzi tecnici di comunicazione, per i quali egli stabilisce le condizioni di utilizzazione. Egli può segnatamente decidere che i documenti riproducenti per iscritto il contenuto delle domande in tal modo depositate e
 conformi alle prescrizioni del presente regolamento debbano essere presentati entro
-un termine assegnato dall’Ufficio europeo dei brevetti.21
+un termine assegnato dall’Ufficio europeo dei brevetti.23
 (2) L’amministrazione presso la quale la domanda di brevetto europeo è depositata
 appone la data di ricevimento sui documenti di questa domanda. Essa rilascia immediatamente al richiedente una ricevuta che indica almeno il numero della domanda,
 la natura e il numero dei documenti e la data del loro ricevimento.
 (3) Se l’amministrazione presso la quale la domanda di brevetto europeo è depositata è quella di cui all’articolo 75 paragrafo 1 lettera b), questa amministrazione
 informa immediatamente l’Ufficio europeo dei brevetti del ricevimento dei documenti della domanda. Essa indica all’Ufficio europeo dei brevetti la natura di questi
 documenti, il giorno del loro ricevimento, il numero assegnato alla domanda e, eventualmente, la data di priorità.
-(4) Qualora l’Ufficio europeo dei brevetti abbia ricevuto una domanda di brevetto
-europeo tramite il servizio centrale della proprietà industriale di uno Stato contraente, ne informa il richiedente indicandogli la data in cui la domanda è pervenuta.
 
-21
+23
 
 12
 
@@ -625,22 +646,24 @@ Nuovo testo giusta l’art. 1 della Dec. del 5 giu. 1987, in vigore dal 1° ott.
 
 R d'esecuzione della Conv. sul brevetto europeo
 
-Regola 25
-
 0.232.142.21
+
+(4) Qualora l’Ufficio europeo dei brevetti abbia ricevuto una domanda di brevetto
+europeo tramite il servizio centrale della proprietà industriale di uno Stato contraente, ne informa il richiedente indicandogli la data in cui la domanda è pervenuta.
+Regola 25
 
 Prescrizioni per il deposito di una domanda divisionale europea
 
 (1) Il richiedente può depositare una domanda divisionale relativa a una domanda
 iniziale di brevetto europeo ancora pendente fino al momento in cui, conformemente
 alla regola 51 paragrafo 4, dà il suo accordo al testo con cui si intende concedere il
-brevetto europeo.22
-...23
+brevetto europeo.24
+...25
 (2) Le tasse di deposito e di ricerca per ogni domanda divisionale europea devono
 essere pagate entro un mese dal suo deposito. Le tasse di designazione devono essere
 pagate entro sei mesi a decorrere dal giorno in cui nel Bollettino europeo dei brevetti
 viene menzionata la pubblicazione del rapporto di ricerca europea relativo alla
-nuova domanda di brevetto europeo.24 25
+nuova domanda di brevetto europeo.26 27
 
 Capitolo II
 Disposizioni disciplinanti le domande
@@ -656,21 +679,19 @@ a)
 
 una istanza per la concessione di un brevetto europeo;
 
-b)26 il titolo dell’invenzione, che deve dare una chiara e concisa designazione
+b)28 il titolo dell’invenzione, che deve dare una chiara e concisa designazione
 tecnica dell’invenzione e non deve contenere nessuna designazione di fantasia;
 c)
 
-22
-23
 24
 25
 26
+27
+28
 
 il nome, l’indirizzo, la cittadinanza, lo Stato del domicilio e della sede del
 richiedente. Le persone fisiche devono essere nominate con nome e cognome, il cognome dovendo precedere il nome. Le persone giuridiche e le società assimilate alle persone giuridiche a norma della legislazione che le disciplina devono essere nominate con la loro designazione ufficiale. Gli indirizzi
 devono essere indicati secondo un rapido recapito della corrispondenza
-all’indirizzo indicato. Essi devono in ogni caso contenere tutte le indicazioni
-amministrative pertinenti, ivi compreso l’eventuale numero di casa. È raccomandata l’indicazione dell’indirizzo telegrafico e telex e del numero telefonico;
 
 Nuovo testo giusta l’art. 2 della Dec. del 10 giu. 1988, in vigore dal 1° ott. 1988
 (RU 1988 1534).
@@ -687,6 +708,8 @@ Nuovo testo giusta l’art. 1 della Dec. dell’11 dic. 1980, in vigore dal 31 g
 
 Proprietà industriale
 
+all’indirizzo indicato. Essi devono in ogni caso contenere tutte le indicazioni
+amministrative pertinenti, ivi compreso l’eventuale numero di casa. È raccomandata l’indicazione dell’indirizzo telegrafico e telex e del numero telefonico;
 d)
 
 se il richiedente ha nominato un mandatario, il nome e l’indirizzo professionale del medesimo indicati secondo le prescrizioni di cui alla lettera c);
@@ -731,9 +754,9 @@ Regola 27
 Contenuto della descrizione
 
 (1) La descrizione deve:
-...27
+...29
 
-27
+29
 
 14
 
@@ -755,20 +778,20 @@ d)
 
 descrivere brevemente le figure contenute nei disegni, se ve ne sono;
 
+Abrogata dall’art. 1 n. 7 della Dec. del 7 dic. 1990 (RU 1991 1338). Le lett. originarie b) a
+g) diventano lettere a) a f).
+
+R d'esecuzione della Conv. sul brevetto europeo
+
+0.232.142.21
+
 e)
 
 indicare dettagliatamente almeno un modo di attuazione dell’invenzione per
 la quale la protezione è richiesta; tale indicazione deve riportare esempi, se
 del caso, e riferimenti ai disegni, se ve ne sono;
 
-Abrogata dall’art. 1 n. 7 della Dec. del 7 dic. 1990 (RU 1991 1338). Le lett. originarie b) a
-g) diventano lettere a) a f).
-
-R d'esecuzione della Conv. sul brevetto europeo
-
 f)
-
-0.232.142.21
 
 indicare esplicitamente, se ciò non risulta in modo evidente dalla descrizione
 o dalla natura dell’invenzione, in qual modo quest’ultima è atta ad avere
@@ -776,7 +799,7 @@ un’applicazione industriale.
 
 (2) La descrizione deve essere presentata nel modo e nell’ordine indicati nel paragrafo 1, a meno che, a motivo della natura dell’invenzione, un modo o un ordine differente non procuri una migliore intelligenza dell’invenzione e una presentazione più
 succinta.
-Regola 27bis 28 Prescrizioni disciplinanti le domande di brevetto europeo concernenti sequenze di nucleotidi e di amminoacidi
+Regola 27bis 30 Prescrizioni disciplinanti le domande di brevetto europeo concernenti sequenze di nucleotidi e di amminoacidi
 (1) Qualora la domanda di brevetto europeo contenga la divulgazione di una
 sequenza di nucleotidi o di amminoacidi, la descrizione deve includere un elenco
 della sequenza, redatto conformemente alle regole stabilite dal Presidente dell’Ufficio europeo dei brevetti ai fini di una raffigurazione normalizzata delle sequenze di
@@ -789,7 +812,7 @@ deposito, il depositante deve produrre una dichiarazione attestante che detto el
 non contiene elementi che esulano dal contenuto della richiesta originaria.
 (4) L’elenco della sequenza prodotto dopo la data di deposito non è parte integrante
 della descrizione.
-Regola 2829
+Regola 2831
 
 Deposito di materiale biologico
 
@@ -798,8 +821,8 @@ pubblico e che non può essere descritto nella domanda di brevetto europeo in mo
 da permettere ad un esperto del ramo di attuare l’invenzione, questa è considerata
 esposta conformemente alle disposizioni dell’articolo 83 unicamente se:
 
-28
-29
+30
+31
 
 a)
 
@@ -811,11 +834,6 @@ b)
 la domanda, quale è stata depositata, contiene le informazioni pertinenti di
 cui il richiedente dispone sulle caratteristiche del materiale biologico;
 
-c)
-
-la domanda indica l’autorità di deposito e il numero di entrata del materiale
-biologico depositato, e
-
 Introdotto dall’art. 1 n. 1 della Dec. del 5 giu. 1992, in vigore dal 1° ott. 1992
 (RU 1992 1781)
 Nuovo testo giusta l’art. 1 della Dec. del 14 giu. 1996, in vigore dal 1° ott. 1996
@@ -824,9 +842,15 @@ Nuovo testo giusta l’art. 1 della Dec. del 14 giu. 1996, in vigore dal 1° ott
 15
 
 0.232.142.21
-d)
 
 Proprietà industriale
+
+c)
+
+la domanda indica l’autorità di deposito e il numero di entrata del materiale
+biologico depositato, e
+
+d)
 
 nel caso in cui il materiale biologico non è stato depositato dal richiedente, il
 nome e l’indirizzo del depositante sono indicati nella domanda e all’Ufficio
@@ -869,17 +893,18 @@ L’obbligo di utilizzare il materiale biologico al solo scopo sperimentale non 
 obbligatoria. L’espressione «licenza obbligatoria» comprende le licenze d’ufficio e
 qualsiasi diritto di utilizzazione nell’interesse pubblico di un’invenzione brevettata.
 (4) Fino al termine dei preparativi tecnici in vista della pubblicazione della domanda, il richiedente può informare l’Ufficio europeo dei brevetti che
-a)
 
 16
 
-fino alla pubblicazione della concessione del brevetto europeo o, eventualmente
-
 R d'esecuzione della Conv. sul brevetto europeo
 
-b)
-
 0.232.142.21
+
+a)
+
+fino alla pubblicazione della concessione del brevetto europeo o, eventualmente
+
+b)
 
 per la durata di venti anni a partire dalla data in cui la domanda è stata depositata, nel caso in cui quest’ultima sia stata respinta o ritirata oppure sia considerata ritirata,
 
@@ -903,7 +928,7 @@ stata respinta o ritirata o sia considerata ritirata, chi fa la richiesta essend
 presenta ancora le caratteristiche del materiale depositato essenziali per l’attuazione
 dell’invenzione. Gli impegni contemplati nel paragrafo 3 non ostano al deposito di
 un materiale biologico derivato se tale deposito è necessario ai fini della procedura
-in materia di brevetti.30
+in materia di brevetti.32
 (7) La richiesta di cui al paragrafo 3 deve essere indirizzata all’Ufficio europeo dei
 brevetti mediante un modulo riconosciuto da questo Ufficio. L’Ufficio europeo dei
 brevetti certifica su questo modulo che una domanda di brevetto europeo accennante
@@ -916,16 +941,11 @@ richiedente o al titolare del brevetto, una copia della richiesta munita della c
 (9) Il Presidente dell’Ufficio europeo dei brevetti pubblica nella Gazzetta ufficiale
 dell’Ufficio europeo dei brevetti l’elenco delle autorità di deposito e degli esperti
 abilitati per l’applicazione di questa regola.
-Regola 28bis 31 Nuovo deposito di materiale biologico
-(1) Se materiale biologico depositato conformemente alla regola 28 paragrafo 1
-cessa di essere accessibile presso l’autorità che ha ricevuto tale deposito:
-30
-31
+
+32
 
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 16 giu. 1999, in vigore dal 1° set. 1999
 (RU 2007 3739).
-Introdotta dall’art. 2 della Dec. del 30 nov. 1979 (RU 1980 642). Nuovo testo giusta
-l’art. 1 della Dec. del 14 giu. 1996, in vigore dal 1° ott. 1996 (RU 1997 1650).
 
 17
 
@@ -933,6 +953,9 @@ l’art. 1 della Dec. del 14 giu. 1996, in vigore dal 1° ott. 1996 (RU 1997 165
 
 Proprietà industriale
 
+Regola 28bis 33 Nuovo deposito di materiale biologico
+(1) Se materiale biologico depositato conformemente alla regola 28 paragrafo 1
+cessa di essere accessibile presso l’autorità che ha ricevuto tale deposito:
 a)
 
 perché il materiale biologico non è più vitale, o
@@ -964,30 +987,34 @@ dell’Ufficio europeo dei brevetti ha menzionato tale evento.
 stesso di quello che era stato depositato inizialmente.
 (5) Se il nuovo deposito è stato effettuato in conformità del Trattato di Budapest sul
 riconoscimento internazionale del deposito di microrganismi ai fini della procedura
-in materia di brevetti del 28 aprile 197732, le disposizioni di tale Trattato prevalgono.
+in materia di brevetti del 28 aprile 197734, le disposizioni di tale Trattato prevalgono.
 Regola 29
 
 Forma e contenuto delle rivendicazioni
 
 (1) Le rivendicazioni devono definire, indicando le caratteristiche tecniche dell’invenzione, l’oggetto della domanda per il quale la protezione è richiesta. Qualora sia
 giustificato, le rivendicazioni devono contenere:
-a)
 
-32
+33
+34
 
 18
+
+Introdotta dall’art. 2 della Dec. del 30 nov. 1979 (RU 1980 642). Nuovo testo giusta
+l’art. 1 della Dec. del 14 giu. 1996, in vigore dal 1° ott. 1996 (RU 1997 1650).
+RS 0.232.145.1
+
+R d'esecuzione della Conv. sul brevetto europeo
+
+0.232.142.21
+
+a)
 
 un preambolo contenente la designazione dell’oggetto dell’invenzione e le
 caratteristiche tecniche necessarie per definire gli elementi rivendicati ma
 che, nel loro complesso, fanno parte dello stato della tecnica;
 
-RS 0.232.145.1
-
-R d'esecuzione della Conv. sul brevetto europeo
-
 b)
-
-0.232.142.21
 
 una parte caratterizzante, preceduta dall’espressione «caratterizzato in»
 oppure «caratterizzato da», che espone le caratteristiche tecniche per le quali, unitamente alle caratteristiche di cui alla lettera a), si richiede la protezione.
@@ -1014,15 +1041,12 @@ figura... dei disegni».
 (7) Se la domanda di brevetto europeo contiene dei disegni, le caratteristiche tecniche menzionate nelle rivendicazioni devono, di regola, se ciò facilita la comprensione della rivendicazione, essere seguite da segni di riferimento relativi a queste
 caratteristiche, messi tra parentesi. I segni di riferimento non possono essere intesi
 come una limitazione della rivendicazione.
-Regola 3033
+Regola 3035
 
 Unità dell’invenzione
 
 (1) Qualora nella domanda di brevetto europeo si rivendicassero più invenzioni, la
-regola dell’unità dell’invenzione di cui all’articolo 82 è osservata unicamente se esiste una relazione tecnica tra tali invenzioni che riguardi uno o più particolari elementi tecnici identici o corrispondenti. L’espressione «particolari elementi tecnici»
-va intesa nel senso di elementi tecnici che determinano un contributo allo stato della
-tecnica di ciascuna delle invenzioni rivendicate, considerate come un tutto.
-33
+regola dell’unità dell’invenzione di cui all’articolo 82 è osservata unicamente se esiste una relazione tecnica tra tali invenzioni che riguardi uno o più particolari ele35
 
 Nuovo testo giusta l’art. 1 n. 8 della Dec. del 7 dic. 1990, in vigore dal 1° giu. 1991
 (RU 1991 1338). Giusta l’art. 3 n. 3 di detta Dec., questa regola si applica alle
@@ -1034,11 +1058,14 @@ domande di brevetto europeo presentate a partire dal 1° giu. 1991.
 
 Proprietà industriale
 
+menti tecnici identici o corrispondenti. L’espressione «particolari elementi tecnici»
+va intesa nel senso di elementi tecnici che determinano un contributo allo stato della
+tecnica di ciascuna delle invenzioni rivendicate, considerate come un tutto.
 (2) Per determinare se un insieme di invenzioni sono collegate fra di loro in modo
 da formare un’unica concezione inventiva generale, è indifferente se le invenzioni
 siano oggetto di rivendicazioni separate o siano presentate come varianti nell’ambito
 di un’unica rivendicazione.
-Regola 3134
+Regola 3136
 
 Rivendicazioni soggette a tassa
 
@@ -1063,18 +1090,17 @@ margine sinistro: 2,5 cm
 margine destro: 1,5 cm
 margine inferiore: 1 cm
 (2) I disegni devono essere eseguiti come segue:
-a)35 I disegni devono essere eseguiti a linee e tratti persistenti, neri, sufficientemente densi e scuri, di larghezza uniforme e con bordi ben delineati, senza
+a)37 I disegni devono essere eseguiti a linee e tratti persistenti, neri, sufficientemente densi e scuri, di larghezza uniforme e con bordi ben delineati, senza
 colori né tinteggiature.
 b)
 
 Le sezioni devono essere indicate con tratteggi che non ostino la lettura dei
 segni di riferimento o delle linee direttrici.
 
-c)36 La scala dei disegni e la chiarezza della loro esecuzione grafica devono essere tali che una riproduzione elettronica o fotografica con riduzione lineare ai
-due terzi permetta di distinguere senza sforzo tutti i dettagli. Nei casi eccezionali, in cui figura su disegno, la scala deve essere rappresentata graficamente.
-34
-35
+c)38 La scala dei disegni e la chiarezza della loro esecuzione grafica devono essere tali che una riproduzione elettronica o fotografica con riduzione lineare ai
 36
+37
+38
 
 20
 
@@ -1088,6 +1114,7 @@ R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+due terzi permetta di distinguere senza sforzo tutti i dettagli. Nei casi eccezionali, in cui figura su disegno, la scala deve essere rappresentata graficamente.
 d)
 
 Le cifre, le lettere e i segni di riferimento che figurano sui disegni devono,
@@ -1109,7 +1136,7 @@ L’altezza delle cifre e delle lettere non deve essere inferiore a 0,32 cm.
 L’alfabeto latino e, se tale è la consuetudine, l’alfabeto greco, devono essere
 usati per le lettere che figurano sui disegni.
 
-h)37 Un foglio di disegno può contenere più figure. Quando le figure disegnate su
+h)39 Un foglio di disegno può contenere più figure. Quando le figure disegnate su
 più fogli sono parti di una figura completa, esse devono essere presentate in
 modo che si possa costituire la figura completa senza che risulti occultata
 alcuna parte delle figure che si trovano sui diversi fogli. Le figure devono
@@ -1138,10 +1165,8 @@ Regola 33
 Forma e contenuto dell’estratto
 
 (1) L’estratto deve contenere il titolo dell’invenzione.
-(2) L’estratto deve comprendere un breve riassunto di ciò che è esposto nella
-descrizione, nelle rivendicazioni e nei disegni; il riassunto deve indicare il ramo
-della tecnica al quale l’invenzione appartiene e deve essere redatto in modo da
-permettere una chiara comprensione del problema tecnico, dell’essenza della soluzione di questo problema mediante l’invenzione e della o delle utilizzazioni princi37
+
+39
 
 Nuovo testo giusta l’art. 3 della Dec. dell’11 dic. 1980, in vigore dal 31 gen. 1981
 (RU 1981 181).
@@ -1152,7 +1177,10 @@ Nuovo testo giusta l’art. 3 della Dec. dell’11 dic. 1980, in vigore dal 31 g
 
 Proprietà industriale
 
-pali dell’invenzione. L’estratto comprenderà eventualmente la formula chimica che,
+(2) L’estratto deve comprendere un breve riassunto di ciò che è esposto nella
+descrizione, nelle rivendicazioni e nei disegni; il riassunto deve indicare il ramo
+della tecnica al quale l’invenzione appartiene e deve essere redatto in modo da
+permettere una chiara comprensione del problema tecnico, dell’essenza della soluzione di questo problema mediante l’invenzione e della o delle utilizzazioni principali dell’invenzione. L’estratto comprenderà eventualmente la formula chimica che,
 fra quelle che figurano nella domanda di brevetto, caratterizza nel miglior modo l’invenzione. Esso non deve contenere dichiarazioni relative ai meriti o al valore attribuiti all’invenzione o alle sue ipotetiche applicazioni.
 (3) L’estratto conterrà, preferibilmente, non più di centocinquanta parole.
 (4) Se la domanda di brevetto europeo comprende dei disegni, il richiedente deve
@@ -1192,29 +1220,25 @@ Disposizioni generali relative alla presentazione dei documenti
 della domanda
 
 (1) Le traduzioni di cui all’articolo 14 paragrafo 2, sono considerate come documenti della domanda.
-(2) I documenti della domanda di brevetto europeo devono essere forniti in tre
-esemplari. Tuttavia il Presidente dell’Ufficio europeo dei brevetti può decidere che
-detti documenti possono essere forniti in meno di tre esemplari.38
-38
 
 22
-
-Nuovo testo giusta l’art. 1 n. 2 della Dec. dell’8 dic. 1988, in vigore dal 1° apr. 1989
-(RU 1989 534).
 
 R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+(2) I documenti della domanda di brevetto europeo devono essere forniti in tre
+esemplari. Tuttavia il Presidente dell’Ufficio europeo dei brevetti può decidere che
+detti documenti possono essere forniti in meno di tre esemplari.40
 (3) I documenti della domanda di brevetto europeo devono essere presentati in
 modo che possano essere riprodotti elettronicamente o direttamente, in particolare
 mediante scansione, fotografia, procedimento elettrostatico, stampa offset e microfilm, in numero illimitato di esemplari. I fogli non devono presentare strappi né
-essere spiegazzati o piegati. Una sola facciata dei fogli deve essere utilizzata.39
+essere spiegazzati o piegati. Una sola facciata dei fogli deve essere utilizzata.41
 (4) I documenti della domanda di brevetto europeo devono essere presentati su carta
 flessibile, forte, bianca, liscia, non lucida e resistente, nel formato A4 (29,7 cm x 21
 cm). Salve le regole 32 paragrafo 2 lettera h) e la presente regola, paragrafo 11, ogni
 foglio deve essere utilizzato in modo che i lati corti si trovino in alto e in basso
-(senso verticale).40
+(senso verticale).42
 (5) Ogni documento della domanda di brevetto europeo (richiesta, descrizione,
 rivendicazioni, disegni, estratto) deve incominciare su un nuovo foglio. Tutti i fogli
 devono essere riuniti in modo da poter essere facilmente sfogliati e facilmente separati e nuovamente riuniti.
@@ -1227,20 +1251,20 @@ sopra sono le seguenti:
 margine superiore: 4 cm
 margine sinistro: 4 cm
 margine destro: 3 cm
-margine inferiore: 3 cm41
+margine inferiore: 3 cm43
 (7) I margini dei fogli devono essere totalmente vergini all’atto del deposito della
 domanda di brevetto europeo.
 (8) Tutti i fogli della domanda di brevetto europeo devono essere numerati progressivamente in cifre arabe. I numeri dei fogli devono essere scritti in cima ai fogli, nel
 mezzo, ma non nel margine superiore.
 (9) Le righe di ogni foglio della descrizione devono di regola essere numerate di
 cinque in cinque. I numeri devono essere scritti sul lato sinistro, a destra del margine.
-(10) La richiesta di concessione del brevetto europeo, la descrizione, le rivendicazioni e l’estratto devono essere dattilografati o stampati. Solo i simboli e caratteri
-grafici, le formule chimiche o matematiche possono essere manoscritti o disegnati,
-ove sia necessario. Per i testi dattilografati è prescritto l’interlinea 11/2. Tutti i testi
-39
 40
 41
+42
+43
 
+Nuovo testo giusta l’art. 1 n. 2 della Dec. dell’8 dic. 1988, in vigore dal 1° apr. 1989
+(RU 1989 534).
 Nuovo testo giusta l’art. 2 n. 2 della Dec. del 10 dic. 1998 (RU 2007 3675).
 Nuovo testo giusta l’art. 4 della Dec. dell’11 dic. 1980, in vigore dal 31 gen. 1981
 (RU 1981 181).
@@ -1253,6 +1277,9 @@ Nuovo testo giusta l’art. 3 della Dec. del 21 dic. 1978, in vigore dal 1° mag
 
 Proprietà industriale
 
+(10) La richiesta di concessione del brevetto europeo, la descrizione, le rivendicazioni e l’estratto devono essere dattilografati o stampati. Solo i simboli e caratteri
+grafici, le formule chimiche o matematiche possono essere manoscritti o disegnati,
+ove sia necessario. Per i testi dattilografati è prescritto l’interlinea 11/2. Tutti i testi
 devono essere scritti con caratteri le cui maiuscole siano alte almeno 0,21 cm, in
 colore scuro e indelebile.
 (11) La richiesta di concessione del brevetto europeo, la descrizione, le rivendicazioni e l’estratto non devono contenere disegni. La descrizione, le rivendicazioni e
@@ -1261,13 +1288,13 @@ l’estratto possono contenere tabelle. Le rivendicazioni possono contenere tabe
 soltanto se il loro oggetto ne fa apparire l’interesse. Le tabelle e le formule matematiche o chimiche possono essere disposte orizzontalmente sul foglio se non possono
 essere presentate convenientemente nel senso verticale; le tabelle o le formule
 matematiche o chimiche, disposte orizzontalmente, devono essere presentate sui
-fogli in modo che le loro parti superiori siano poste sul lato sinistro del foglio.42
+fogli in modo che le loro parti superiori siano poste sul lato sinistro del foglio.44
 (12) Le indicazioni fisiche devono essere espresse nelle unità della pratica internazionale e, se il caso specifico lo giustifica, nel sistema metrico utilizzando le unità
 del Sistema Internazionale. Inoltre, ogni indicazione che non risponda a tale esigenza dovrà essere espressa nelle unità della pratica internazionale. Per le formule
 matematiche, si devono utilizzare i simboli generalmente in uso e per le formule
 chimiche i simboli, pesi atomici e le formule molecolari generalmente in uso. Di
 regola, si devono utilizzare soltanto termini, segni e simboli tecnici generalmente
-accettati nel ramo.43
+accettati nel ramo.45
 (13) La terminologia e i segni della domanda di brevetto europeo devono essere uniformi.
 (14) I fogli non devono presentare cancellature oltre un limite ragionevole né contenere correzioni, ritocchi sovrapposti o aggiunte tra le righe. Deroghe a questa regola
 possono essere ammesse se l’autenticità del contenuto non ne soffre e se esse non
@@ -1278,16 +1305,12 @@ Documenti presentati successivamente
 
 (1) Le disposizioni delle regole 27, 29 e 32 a 35 si applicano ai documenti che sostituiscono documenti della domanda di brevetto europeo. Le disposizioni della regola
 35 paragrafi 2 a 14, si applicano inoltre alle traduzioni delle rivendicazioni di cui
-alla regola 51 paragrafo 6.44 45
-(2) Qualsiasi altro documento che non sia uno di quelli di cui al paragrafo 1 prima
-frase deve, di regola, essere dattilografato o stampato. Un margine di circa 2,5 cm
-deve essere lasciato libero sul lato sinistro del foglio.46
+alla regola 51 paragrafo 6.46 47
 
-42
-43
 44
 45
 46
+47
 
 24
 
@@ -1299,13 +1322,14 @@ Nuovo testo del per. 2 giusta l’art. 3 della Dec. del 10 giu. 1988, in vigore 
 (RU 1988 1534).
 Nuovo testo giusta l’art. 5 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
 (RU 1978 588).
-Nuovo testo giusta l’art. 5 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
-(RU 1978 588).
 
 R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+(2) Qualsiasi altro documento che non sia uno di quelli di cui al paragrafo 1 prima
+frase deve, di regola, essere dattilografato o stampato. Un margine di circa 2,5 cm
+deve essere lasciato libero sul lato sinistro del foglio.48
 (3) Eccettuati i documenti allegati, i documenti da presentare dopo il deposito della
 domanda di brevetto europeo devono essere firmati. Se un documento non è firmato,
 l’Ufficio europeo dei brevetti invita l’interessato a rimediare a questa irregolarità
@@ -1322,7 +1346,7 @@ anche tramite mezzi tecnici di comunicazione, per i quali egli stabilisce le con
 di utilizzazione. Egli può segnatamente decidere che un atto riproducente per iscritto
 il contenuto dei documenti in tal modo inviati e conforme alle prescrizioni del presente regolamento debba essere presentato entro un termine da egli assegnato. Se
 tale atto non viene presentato in tempo utile, i documenti sono considerati non
-ricevuti.47
+ricevuti.49
 
 Capitolo III
 Tasse annuali
@@ -1332,18 +1356,18 @@ Pagamento delle tasse annuali
 
 (1) Il pagamento delle tasse annuali per una domanda di brevetto europeo è esigibile, per ogni anno successivo, l’ultimo giorno del mese omonimo di quello del
 deposito della domanda di brevetto europeo. La tassa può essere validamente pagata
-al più presto un anno prima della sua scadenza. ...48
-...49
+al più presto un anno prima della sua scadenza. ...50
+...51
 (2) Ai sensi dell’articolo 86, paragrafo 2, si considera che la soprattassa sia stata
-versata contemporaneamente alla tassa annuale qualora sia stata pagata entro il termine previsto dalla detta disposizione.50
-(3) Le tasse annue esigibili per una domanda iniziale fino alla data in cui viene
-depositata una domanda divisionale di brevetto europeo devono essere pagate anche
-per la domanda divisionale e sono esigibili quando questa viene depositata. Queste
-tasse, nonché qualsiasi tassa annua esigibile entro quattro mesi a decorrere dal de47
+versata contemporaneamente alla tassa annuale qualora sia stata pagata entro il termine previsto dalla detta disposizione.52
 48
 49
 50
+51
+52
 
+Nuovo testo giusta l’art. 5 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
+(RU 1978 588).
 Nuovo testo giusta l’art. 2 della Dec. del 5 giu. 1987, in vigore dal 1° ott. 1987
 (RU 1987 1499).
 Abrogato dall’art. 1 n. 1 della Dec. del 5 dic. 1986 (RU 1987 759).
@@ -1357,11 +1381,14 @@ Originario n. 2bis. Introdotto dall’art. 6 n. 1 della Dec. del 20 ott. 1977, i
 
 Proprietà industriale
 
-posito della domanda divisionale, possono essere pagate senza soprattassa entro il
+(3) Le tasse annue esigibili per una domanda iniziale fino alla data in cui viene
+depositata una domanda divisionale di brevetto europeo devono essere pagate anche
+per la domanda divisionale e sono esigibili quando questa viene depositata. Queste
+tasse, nonché qualsiasi tassa annua esigibile entro quattro mesi a decorrere dal deposito della domanda divisionale, possono essere pagate senza soprattassa entro il
 termine suddetto. Qualora il pagamento non avviene entro il termine, le tasse annue
 possono essere ancora validamente pagate entro sei mesi a decorrere dalla scadenza,
 fermo restando il contemporaneo pagamento della soprattassa di cui all’articolo 86
-paragrafo 2.51
+paragrafo 2.53
 (4) La tassa annuale per una nuova domanda di brevetto europeo depositata conformemente all’articolo 61, paragrafo 1, lettera b), non è esigibile per l’anno in cui essa
 è stata depositata e per l’intero anno precedente.
 
@@ -1380,20 +1407,17 @@ deposito della domanda di brevetto europeo; il numero del deposito deve essere i
 del sedicesimo mese dalla data di priorità. La copia deve essere autenticata
 dall’amministrazione presso la quale la domanda anteriore è stata depositata; ad essa
 va unito un attestato di questa amministrazione indicante la data di deposito della
-domanda anteriore.52
+domanda anteriore.54
 (4) La copia della domanda anteriore è considerata debitamente prodotta se una
 copia di tale domanda, a disposizione dell’Ufficio europeo dei brevetti, viene allegata all’inserto della domanda di brevetto europeo secondo le modalità stabilite dal
-Presidente dell’Ufficio europeo dei brevetti.53
+Presidente dell’Ufficio europeo dei brevetti.55
 (5) La traduzione della domanda anteriore, richiesta a norma dell’articolo 88 paragrafo 1, deve essere presentata entro il termine stabilito dall’Ufficio europeo dei
 brevetti e, al più tardi, entro il termine previsto dalla regola 51 paragrafo 6. Invece
 della traduzione, può essere presentata una dichiarazione nella quale si attesti che la
-domanda di brevetto europeo è una traduzione integrale della domanda anteriore. È
-applicabile il paragrafo 4.54
 
-51
-52
 53
 54
+55
 
 26
 
@@ -1403,16 +1427,16 @@ Nuovo testo giusta l’art. 1 n. 4 della Dec. del 13 ott. 1999, in vigore dal 1�
 (RU 2007 3743).
 Nuovo testo giusta l’art. 1 n. 4 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
-Nuovo testo giusta l’art. 1 n. 4 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
-(RU 2007 3743).
 
 R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
+domanda di brevetto europeo è una traduzione integrale della domanda anteriore. È
+applicabile il paragrafo 4.56
 (6) Le indicazioni contenute nella dichiarazione di priorità sono menzionate nella
-domanda di brevetto europeo pubblicata e riportate sul fascicolo del brevetto europeo.55
-Regola 38bis 56 Rilascio di documenti di priorità
+domanda di brevetto europeo pubblicata e riportate sul fascicolo del brevetto europeo.57
+Regola 38bis 58 Rilascio di documenti di priorità
 Su richiesta, l’Ufficio europeo dei brevetti rilascia al richiedente una copia certificata conforme della domanda di brevetto europea (documento di priorità). Il Presidente dell’Ufficio europeo dei brevetti stabilisce le modalità richieste, inclusa la
 forma del documento di priorità e i casi in cui è dovuta una tassa amministrativa.
 
@@ -1428,7 +1452,7 @@ Se la domanda di brevetto europeo non soddisfa le esigenze dell’articolo 80, l
 sezione di deposito notifica al richiedente le irregolarità costatate e lo informa che se
 non vi rimedia entro un mese, la domanda non sarà trattata quale domanda di brevetto europeo. Se il richiedente rimedia in tempo utile alle irregolarità costatate, la
 sezione di deposito gli notifica la data di deposito.
-Regola 4057
+Regola 4059
 
 Esame di talune condizioni formali
 
@@ -1440,20 +1464,20 @@ Regola 41
 
 Correzione di irregolarità nei documenti della domanda
 
-(1) Se l’esame di cui all’articolo 91 paragrafo 1 lettere a), b), c) e d), rileva irregolarità della domanda di brevetto europeo, la sezione di deposito ne informa il richiedente e lo invita a rimediare a queste irregolarità entro un termine da essa assegnato.58 La descrizione, le rivendicazioni e i disegni possono essere modificati soltanto nella misura necessaria per rimediare alle irregolarità costatate e conformemente alle osservazioni della sezione di deposito.
+(1) Se l’esame di cui all’articolo 91 paragrafo 1 lettere a), b), c) e d), rileva irregolarità della domanda di brevetto europeo, la sezione di deposito ne informa il richiedente e lo invita a rimediare a queste irregolarità entro un termine da essa asse-
 
-55
 56
 57
 58
+59
 
+Nuovo testo giusta l’art. 1 n. 4 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
+(RU 2007 3743).
 Introdotto dall’art. 1 n. 4 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
 Introdotta dall’art. 1 n. 1 della Dec. dell’11 ott. 2000 (RU 2007 3749).
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 5 giu. 1992, in vigore dal 1° ott. 1992
 (RU 1992 1781).
-Nuovo testo giusta l’art. 8 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
-(RU 1978 588).
 
 27
 
@@ -1461,6 +1485,7 @@ Nuovo testo giusta l’art. 8 della Dec. del 20 ott. 1977, in vigore dal 1° feb
 
 Proprietà industriale
 
+gnato.60 La descrizione, le rivendicazioni e i disegni possono essere modificati soltanto nella misura necessaria per rimediare alle irregolarità costatate e conformemente alle osservazioni della sezione di deposito.
 (2) Le disposizioni del paragrafo 1 non sono applicabili se il richiedente che rivendica la priorità ha omesso di indicare, all’atto del deposito della domanda di brevetto
 europeo, la data o il paese del primo deposito.
 (3) Le disposizioni del paragrafo 1 non sono applicabili neppure qualora l’esame
@@ -1494,7 +1519,12 @@ domanda la cui data sarà quella deposito dei disegni.
 domanda sarà quella del deposito dei disegni o che, se i disegni non vengono depositati in tempo utile, i riferimenti ai disegni figuranti nella descrizione saranno considerati soppressi.
 (3) Ogni nuova data di deposito della domanda è notificata al richiedente.
 
+60
+
 28
+
+Nuovo testo giusta l’art. 8 della Dec. del 20 ott. 1977, in vigore dal 1° feb. 1978
+(RU 1978 588).
 
 R d'esecuzione della Conv. sul brevetto europeo
 
@@ -1516,7 +1546,7 @@ deposito e quelli pubblicati dopo la data di deposito.
 (4) Ogni documento riferentesi a una divulgazione orale, a una utilizzazione o a
 qualsiasi altra divulgazione avvenuta prima della data di deposito della domanda di
 brevetto europeo, è citato nel rapporto di ricerca europea precisando la data di pubblicazione del documento, qualora esista, e quella della divulgazione non scritta.
-(5) Il rapporto di ricerca europea è redatto nella lingua della procedura.59
+(5) Il rapporto di ricerca europea è redatto nella lingua della procedura.61
 (6) Il rapporto di ricerca europea indica la classificazione della domanda di brevetto
 europeo secondo il sistema di classificazione internazionale.
 Regola 45
@@ -1541,7 +1571,7 @@ all’invenzione o alla pluralità di invenzione ai sensi dell’articolo 82, ci
 luogo nelle rivendicazioni. Essa comunica al richiedente che se il rapporto di ricerca
 europea deve coprire le altre invenzioni, una nuova tassa di ricerca deve essere
 pagata per ogni altra invenzione entro un termine da essa assegnato, non inferiore a
-59
+61
 
 Nuovo testo giusta l’art. 1 n. 12 della Dec. del 7 dic. 1990, in vigore dal 1° lug. 1991
 (RU 1991 1338).
@@ -1554,7 +1584,7 @@ Proprietà industriale
 
 due settimane né superiore a sei settimane. La divisione di ricerca redige il rapporto
 di ricerca europea per le parti della domanda di brevetto europeo che si riferiscono
-alle invenzioni per le quali le tasse di ricerca sono state pagate.60
+alle invenzioni per le quali le tasse di ricerca sono state pagate.62
 (2) Ogni tassa pagata a norma del paragrafo 1 viene rimborsata se, nel corso
 dell’esame della domanda di brevetto europeo eseguito dalla divisione di esame, il
 richiedente ne fa domanda e se la divisione di esame costata che la comunicazione di
@@ -1589,7 +1619,7 @@ europeo pubblicata.
 brevetto europeo, le rivendicazioni sono state modificate conformemente alla regola 86 paragrafo 2, la pubblicazione contiene tanto le rivendicazioni iniziali che le
 rivendicazioni nuove o modificate.
 
-60
+62
 
 30
 
@@ -1606,7 +1636,7 @@ Informazioni concernenti la pubblicazione
 
 (1) L’Ufficio europeo dei brevetti è tenuto a notificare al richiedente la data in cui il
 Bollettino europeo dei brevetti ha menzionato la pubblicazione del rapporto di ricerca europea e a richiamare la sua attenzione, in questa notifica, sulle disposizioni
-dell’articolo 94 paragrafi 2 e 3.61
+dell’articolo 94 paragrafi 2 e 3.63
 (2) Il richiedente non può prevalersi dell’omissione della notificazione di cui al
 paragrafo 1. Se la notificazione indica per errore una data posteriore a quella della
 menzione della pubblicazione, la data posteriore è considerata determinante per il
@@ -1630,12 +1660,12 @@ europeo.
 esame notifica al richiedente il testo in cui essa intende concedere il brevetto europeo e lo invita a manifestare il suo accordo con il testo notificato, entro un termine
 da essa assegnato che non può essere inferiore a due mesi né superiore a quattro
 mesi. Tale termine è prorogato una sola volta di due mesi al massimo, a condizione
-che il richiedente lo richieda prima della scadenza.62
+che il richiedente lo richieda prima della scadenza.64
 (5) Se il richiedente non ha manifestato il suo accordo entro il termine previsto dal
 paragrafo 4, la domanda di brevetto europeo è respinta. Se entro tale termine il
 richiedente propone modificazioni delle rivendicazioni, della descrizione o dei disegni, che la divisione d’esame non approva in conformità alla regola 86 paragrafo 3,
-la divisione d’esame, prima di prendere una decisione, invita il richiedente, indican61
-62
+la divisione d’esame, prima di prendere una decisione, invita il richiedente, indican63
+64
 
 Nuovo testo giusta l’art. 1 n. 13 della Dec. del 7 dic. 1990, in vigore dal 1° lug. 1991
 (RU 1991 1338).
@@ -1651,42 +1681,42 @@ alla domanda di brevetto europeo in questione.
 
 Proprietà industriale
 
-dogli i suoi motivi, a presentare le sue osservazioni entro un termine da essa assegnato.63
+dogli i suoi motivi, a presentare le sue osservazioni entro un termine da essa assegnato.65
 (6) Se è accertato che il richiedente è d’accordo con il testo in cui la divisione
 d’esame intende concedere il brevetto europeo, tenendo conto eventualmente delle
 modifiche proposte (regola 86 paragrafo 3), la divisione d’esame lo invita a pagare
 entro un termine improrogabile da essa assegnato, che non può essere inferiore a due
 mesi né superiore a tre mesi, le tasse di concessione e di stampa e a presentare, entro
 lo stesso termine, una traduzione delle rivendicazioni nelle due lingue ufficiali
-dell’Ufficio europeo dei brevetti diverse da quelle della procedura.64
+dell’Ufficio europeo dei brevetti diverse da quelle della procedura.66
 (7) Se il testo in cui la divisione d’esame intende concedere il brevetto europeo
 comporta più di dieci rivendicazioni, la divisione d’esame invita il richiedente a
 pagare entro il termine previsto dal paragrafo 6 delle tasse di rivendicazione per tutte
 le rivendicazioni supplementari, nella misura in cui tali tasse non siano già state
-pagate in virtù della regola 31 paragrafo 1.65
+pagate in virtù della regola 31 paragrafo 1.67
 (8) Se la tassa di concessione, la tassa di stampa o le tasse di rivendicazione non
 sono state pagate in tempo utile o se la traduzione non è stata presentata in tempo
-utile, la domanda di brevetto europeo è considerata ritirata.66
+utile, la domanda di brevetto europeo è considerata ritirata.68
 (8bis) Se le tasse di designazione scadono dopo la notificazione dell’invito di cui al
 paragrafo (6), la menzione della concessione del brevetto europeo viene pubblicata
 soltanto quando le tasse di designazione sono pagate. Il richiedente viene informato
-di tale situazione.67
+di tale situazione.69
 (9) Se una tassa annuale scade dopo la notificazione dell’invito di cui al paragrafo 6
 e prima della data la più vicina possibile di pubblicazione della menzione della concessione del brevetto europeo, tale menzione viene pubblicata soltanto quando la
-tassa annuale è pagata. Il richiedente viene informato di tale situazione.68
+tassa annuale è pagata. Il richiedente viene informato di tale situazione.70
 (10) La notificazione della divisione d’esame di cui al paragrafo 4 deve indicare gli
 Stati contraenti designati che esigono una traduzione in virtù delle disposizioni
-dell’articolo 65 paragrafo 1.69
+dell’articolo 65 paragrafo 1.71
 (11) La decisione di concessione del brevetto europeo indica qual è il testo della
-domanda di brevetto europeo in base al quale il brevetto europeo è concesso.70
-63
-64
+domanda di brevetto europeo in base al quale il brevetto europeo è concesso.72
 65
 66
 67
 68
 69
 70
+71
+72
 
 32
 
@@ -1721,7 +1751,7 @@ esame concede il brevetto europeo, per ciascuno di detti Stati contraenti, al ri
 
 Capitolo V
 Fascicolo del brevetto europeo
-Regola 5371
+Regola 5373
 
 Preparativi tecnici in vista della pubblicazione e forma del fascicolo
 del brevetto europeo
@@ -1747,7 +1777,7 @@ Contenuto dell’atto di opposizione
 
 L’atto di opposizione deve contenere:
 
-71
+73
 
 a)
 
@@ -1784,7 +1814,7 @@ lettera c), oppure non designa il brevetto in causa in modo sufficiente, essa re
 l’opposizione dichiarandola irricevibile, a meno che l’opponente non abbia rimediato a queste irregolarità prima della scadenza del termine di opposizione.
 (2) Se la divisione di opposizione costata che l’opposizione non è conforme a disposizioni diverse da quelle previste nel paragrafo 1, essa ne fa notifica all’opponente
 invitandolo a rimediare alle irregolarità costatate, entro un termine da essa assegnato. Se l’atto di opposizione non è regolarizzato entro tale termine, la divisione
-di opposizione respinge l’opposizione dichiarandola irricevibile.72
+di opposizione respinge l’opposizione dichiarandola irricevibile.74
 (3) Ogni decisione mediante la quale una opposizione è respinta per irricevibilità è
 notificata, unitamente a una copia dell’atto di opposizione, al titolare del brevetto.
 Regola 57
@@ -1792,7 +1822,7 @@ Regola 57
 Misure preparatorie all’esame dell’opposizione
 
 (1) La divisione di opposizione notifica al titolare del brevetto l’opposizione proposta e lo invita a presentare, entro un termine da essa assegnato, le sue deduzioni e, se
-del caso, a proporre modifiche della descrizione, delle rivendicazioni e dei disegni.73
+del caso, a proporre modifiche della descrizione, delle rivendicazioni e dei disegni.75
 (2) Se più opposizioni sono state proposte, la divisione di opposizione notifica,
 contemporaneamente alla notificazione di cui al paragrafo 1, tali opposizioni agli
 altri opponenti.
@@ -1801,15 +1831,15 @@ modifica da questi proposta alle altre parti e, se lo reputa opportuno, invita l
 replicare entro un termine da essa assegnato.
 (4) In caso di domanda di intervento nella procedura di opposizione, la divisione di
 opposizione può esimersi dall’applicare le disposizioni dei paragrafi 1, 2 e 3.
-Regola 57bis 74 Modifica del brevetto europeo
+Regola 57bis 76 Modifica del brevetto europeo
 Impregiudicata la regola 87, la descrizione, le rivendicazioni e i disegni possono
 essere modificati nella misura in cui tali modifiche siano apportate allo scopo di
 poter rispondere ai motivi di opposizione di cui all’articolo 100, anche qualora il
 motivo in questione non sia stato invocato dall’opponente.
 
-72
-73
 74
+75
+76
 
 34
 
@@ -1839,24 +1869,24 @@ brevetto europeo.
 modificata, la divisione di opposizione notifica alle parti che essa intende mantenere
 il brevetto così modificato e le invita a presentare le loro deduzioni entro il termine
 di due mesi qualora non siano d’accordo sul testo nel quale essa intende mantenere il
-brevetto.75
+brevetto.77
 (5) In caso di disaccordo sul testo notificato dalla divisione di opposizione, l’esame
 dell’opposizione può essere proseguito; nel caso contrario, la divisione di opposizione, trascorso il termine di cui al paragrafo 4, invita il titolare del brevetto europeo
 a pagare entro il termine di tre mesi la tassa di stampa di un nuovo fascicolo del brevetto europeo e a presentare una traduzione delle rivendicazioni modificate nelle due
-lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura.76
+lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura.78
 (6) Se gli atti richiesti nel paragrafo 5 non sono adempiuti entro i termini fissati,
 possono esserlo ancora validamente entro un termine di due mesi a decorrere
-dall’invio di una notificazione che indichi l’inosservanza del termine previsto, sempreché sia versata nel detto termine una soprattassa pari a due volte la tassa di stampa di un nuovo fascicolo del brevetto europeo.77
+dall’invio di una notificazione che indichi l’inosservanza del termine previsto, sempreché sia versata nel detto termine una soprattassa pari a due volte la tassa di stampa di un nuovo fascicolo del brevetto europeo.79
 (7) La notificazione della divisione di opposizione di cui al paragrafo 5 deve indicare gli Stati contraenti designati che esigono una traduzione in applicazione delle
-disposizioni dell’articolo 65 paragrafo 1.78
-(8) Nella decisione di mantenimento del brevetto europeo nella sua forma modificata è indicato il testo sulla cui base il brevetto europeo è stato mantenuto.79
+disposizioni dell’articolo 65 paragrafo 1.80
+(8) Nella decisione di mantenimento del brevetto europeo nella sua forma modificata è indicato il testo sulla cui base il brevetto europeo è stato mantenuto.81
 
-75
-76
 77
-
 78
 79
+
+80
+81
 
 Nuovo testo giusta l’art. 6 della Dec. del 10 giu. 1988, in vigore dal 1° ott. 1988
 (RU 1988 1534).
@@ -1872,7 +1902,7 @@ Originario Par. (7).
 35
 
 0.232.142.21
-Regola 5980
+Regola 5982
 
 Proprietà industriale
 
@@ -1898,7 +1928,7 @@ Trasferimento del brevetto europeo
 
 Le disposizioni della regola 20 si applicano al trasferimento del brevetto europeo
 durante il termine di opposizione o durante la procedura di opposizione.
-Regola 61bis 81 Documenti presentati nel corso della procedura di opposizione
+Regola 61bis 83 Documenti presentati nel corso della procedura di opposizione
 Le disposizioni del capitolo II della Parte terza del regolamento d’esecuzione si
 applicano ai documenti presentati nel corso della procedura di opposizione.
 Regola 62
@@ -1908,12 +1938,12 @@ opposizione
 
 Le disposizioni della regola 49 paragrafi 1 e 2, si applicano al nuovo fascicolo del
 brevetto europeo.
-Regola 62bis 82 Nuovo certificato di brevetto europeo
+Regola 62bis 84 Nuovo certificato di brevetto europeo
 Le disposizioni della regola 54 si applicano al nuovo fascicolo del brevetto europeo.
 
-80
-81
 82
+83
+84
 
 36
 
@@ -1986,7 +2016,7 @@ Esame di ricorso
 oggetto del ricorso.
 (2) La decisione è certificata autentica dal presidente della commissione di ricorso e
 dall’agente competente della cancelleria di detta commissione con la firma di
-entrambi o mediante altri accorgimenti adeguati.83 La decisione contiene:
+entrambi o mediante altri accorgimenti adeguati.85 La decisione contiene:
 a)
 
 l’indicazione che essa è stata presa dalla commissione di ricorso;
@@ -2044,7 +2074,7 @@ parti.
 devono essere motivate e contenere l’avvertimento che la decisione in causa può fare
 oggetto di un ricorso. L’avvertimento deve anche richiamare l’attenzione delle parti
 
-83
+85
 
 38
 
@@ -2070,7 +2100,7 @@ al paragrafo 1, richiedere una decisione in materia dell’Ufficio europeo dei b
 Tale decisione è presa solo qualora l’Ufficio europeo dei brevetti non condivida
 l’opinione dell’interessato; in caso contrario, l’Ufficio europeo dei brevetti informa
 l’interessato.
-Regola 7084
+Regola 7086
 
 Firma, nome, sigillo
 
@@ -2089,12 +2119,12 @@ Citazione ad una procedura orale
 (1) La citazione delle parti ad una procedura orale conformemente all’articolo 116
 attira l’attenzione sulla disposizione del paragrafo 2 della presente regola. Salvo che
 le parti non si accordino su un termine più breve, il termine di citazione è di almeno
-due mesi.85
+due mesi.87
 (2) Se una parte regolarmente citata dinanzi all’Ufficio europeo dei brevetti ad una
 procedura orale non è comparsa, la procedura può essere proseguita in sua assenza.
 
-84
-85
+86
+87
 
 Nuovo testo giusta l’art. 7 della Dec. del 10 giu. 1988, in vigore dal 1° ott. 1988
 (RU 1988 1534).
@@ -2107,7 +2137,7 @@ Nuovo testo giusta l’art. 8 della Dec. del 10 giu. 1988, in vigore dal 1° ott
 
 Proprietà industriale
 
-Regola 71bis 86 Preparazione della procedura orale
+Regola 71bis 88 Preparazione della procedura orale
 (1) Nella citazione, l’Ufficio europeo dei brevetti segnala le questioni che ritiene
 necessario esaminare allo scopo di pronunciare la decisione. Allo stesso tempo fissa
 la data fino alla quale possono essere presentati i documenti per la preparazione
@@ -2130,7 +2160,7 @@ giorno, l’ora e il luogo dell’istruzione. Se l’audizione di testimoni odi 
 chiesta da una parte, la decisione dell’Ufficio europeo dei brevetti stabilisce il termine entro il quale la parte che ha fatto la richiesta deve dichiarare a questo Ufficio
 nome e indirizzo dei testimoni ed esperti che essa desidera siano sentiti.
 (2) La citazione delle parti, dei testimoni o degli esperti stabilisce un termine di
-almeno due mesi, salvo che gli interessati si accordino su un termine più breve.87 La
+almeno due mesi, salvo che gli interessati si accordino su un termine più breve.89 La
 citazione deve contenere:
 a)
 
@@ -2152,8 +2182,8 @@ europeo dei brevetti, entro il termine assegnato da questo Ufficio, se è dispos
 l’Ufficio europeo dei brevetti può chiedere alle autorità giudiziarie competenti dello
 Stato sul cui territorio egli risiede di sentirlo nuovamente sotto giuramento o sotto
 un’altra forma egualmente vincolante.
-86
-87
+88
+89
 
 40
 
@@ -2270,10 +2300,10 @@ l’approvazione della persona che ha deposto sono menzionate nel verbale. Qualo
 verbale non sia approvato, le osservazioni formulate sono menzionate.
 (3) Il verbale è certificato autentico dall’agente che lo ha redatto e dall’agente che
 ha condotto la procedura orale o l’istruzione con la firma di entrambi o con altri
-accorgimenti adeguati.88
+accorgimenti adeguati.90
 (4) Le parti ricevono una copia del verbale.
 
-88
+90
 
 42
 
@@ -2292,7 +2322,7 @@ Disposizioni generali relative alla notifica
 (1) Le notifiche previste nelle procedure dinnanzi all’Ufficio europeo dei brevetti
 riguardano l’originale del documento da notificare ovvero una copia di questo documento certificata conforme o provvista del sigillo dell’Ufficio europeo dei brevetti,
 ovvero uno stampato ottenuto con un computer e provvisto di detto sigillo. Le copie
-dei documenti presentate dalle parti non richiedono detta certificazione.89
+dei documenti presentate dalle parti non richiedono detta certificazione.91
 (2) La notifica avviene:
 a)
 
@@ -2309,12 +2339,12 @@ mediante pubblicazione in conformità con la regola 80:
 
 d)
 
-mediante mezzi tecnici di comunicazione determinati dal Presidente dell’Ufficio europeo dei brevetti, che ne decide le condizioni d’utilizzazione.90
+mediante mezzi tecnici di comunicazione determinati dal Presidente dell’Ufficio europeo dei brevetti, che ne decide le condizioni d’utilizzazione.92
 
 (3) La notifica tramite il servizio centrale della proprietà industriale di uno Stato
 contraente è fatta conformemente alle disposizioni applicabili presso detto servizio
 nelle procedure nazionali.
-Regola 7891
+Regola 7893
 
 Notifica per posta
 
@@ -2333,9 +2363,9 @@ considerata effettuata anche se la lettera è stata respinta.
 disposizioni dei paragrafi (1)–(3), alla medesima è applicabile la legislazione dello
 Stato sul cui territorio la notifica è effettuata.
 
-89
-90
 91
+92
+93
 
 Nuovo testo giusta l’art. 10 della Dec. del 10 giu. 1988, in vigore dal 1° ott. 1988
 (RU 1988 1534).
@@ -2361,7 +2391,7 @@ Notifica mediante pubblicazione
 
 (1) Se non è possibile trovare l’indirizzo del destinatario o se la notificazione di cui
 alla regola 78 paragrafo I è risultata impossibile anche dopo un secondo tentativo da
-parte dell’Ufficio europeo dei brevetti, la notificazione è fatta mediante pubblicazione.92
+parte dell’Ufficio europeo dei brevetti, la notificazione è fatta mediante pubblicazione.94
 (2) Il Presidente dell’Ufficio europeo dei brevetti determina le modalità della pubblicazione come anche il giorno da cui decorre il termine di un mese alla scadenza
 del quale il documento è considerato notificato.
 Regola 81
@@ -2393,7 +2423,7 @@ base al quale l’inizio del termine è stabilito, evento che può essere un att
 scadenza di un termine anteriore. Salvo disposizioni contrarie, nel caso in cui l’atto è
 una notifica, l’evento considerato è il ricevimento del documento notificato.
 
-92
+94
 
 44
 
@@ -2421,7 +2451,7 @@ essere assegnato dall’Ufficio europeo dei brevetti, non può essere inferiore 
 mesi né superiore a quattro mesi; in circostanze particolari, essa può essere di sei
 mesi al massimo. In taluni casi speciali, il termine può essere prorogato su richiesta
 presentata prima della sua scadenza.
-Regola 84bis 93 Documenti depositati in ritardo
+Regola 84bis 95 Documenti depositati in ritardo
 (1) I documenti depositati in ritardo all’Ufficio europeo dei brevetti sono considerati
 depositati tempestivamente se, conformemente ai criteri stabiliti dal Presidente
 dell’Ufficio, sono stati consegnati in tempo utile entro la scadenza del termine alla
@@ -2437,13 +2467,13 @@ Proroga dei termini
 (1) Se un termine scade in un giorno in cui uno degli uffici di ricevimento dell’Ufficio europeo dei brevetti ai sensi dell’articolo 75 paragrafo 1 lettera a) non è aperto
 per ricevere il deposito dei documenti o in un giorno in cui la corrispondenza ordinaria non vi è distribuita, per motivi diversi da quelli citati nel paragrafo 2, il termine
 è prorogato fino al primo giorno successivo in cui tutti gli uffici di ricevimento sono
-aperti per ricevere questo deposito e in cui la corrispondenza ordinaria è distribuita.94
+aperti per ricevere questo deposito e in cui la corrispondenza ordinaria è distribuita.96
 (2) Se un termine scade in un giorno in cui la distribuzione della corrispondenza
 subisce un’interruzione generale o in un giorno in cui essa è perturbata in seguito a
 questa interruzione in uno Stato contraente o tra uno Stato contraente e l’Ufficio
 europeo dei brevetti, il termine è prorogato fino al primo giorno successivo alla fine
-93
-94
+95
+96
 
 Introdotta dall’art. 3 della Dec. del 10 dic. 1998 (RU 2007 3675).
 Nuovo testo giusta l’art. 1 della Dec. del 5 giu. 1987, in vigore dal 1° ago. 1987
@@ -2460,58 +2490,59 @@ domicilio o la loro sede in questo Stato o che hanno designato mandatari aventi 
 loro domicilio professionale in questo Stato. Il primo periodo si applica al termine di
 cui all’articolo 77 paragrafo 5. Nel caso in cui lo Stato considerato è lo Stato in cui
 l’Ufficio europeo dei brevetti ha la sua sede, la presente disposizione è applicabile a
-tutte le parti. La durata di questo periodo è indicata dal Presidente dell’Ufficio europeo dei brevetti.95
+tutte le parti. La durata di questo periodo è indicata dal Presidente dell’Ufficio europeo dei brevetti.97
 (3) I paragrafi 1 e 2 sono applicabili ai termini previsti dalla Convenzione per gli
 atti compiuti presso l’amministrazione competente di cui all’articolo 75 paragrafo 1
-lettera b) o paragrafo 2 lettera b).96
+lettera b) o paragrafo 2 lettera b).98
 (4) Qualora il funzionamento normale dell’Ufficio europeo dei brevetti venga interrotto o perturbato da una circostanza eccezionale, quale una catastrofe naturale od
 uno sciopero, e le comunicazioni di tale Ufficio indicanti la scadenza di termini
 siano di conseguenza ritardate, gli atti che devono essere compiuti entro tali termini
 possono venire validamente compiuti entro un mese a decorrere dalla notificazione
-della comunicazione ritardata. L’inizio e la fine dell’interruzione o della perturbazione sono indicati dal Presidente dell’Ufficio europeo dei brevetti.97
+della comunicazione ritardata. L’inizio e la fine dell’interruzione o della perturbazione sono indicati dal Presidente dell’Ufficio europeo dei brevetti.99
 (5) Impregiudicati i paragrafi 1–4, può essere addotta la prova secondo cui, in uno
 dei dieci giorni precedenti la scadenza di un termine, il servizio postale è stato
 interrotto o perturbato da guerre, rivoluzioni, disordini civili, scioperi, calamità
 naturali o da altre cause simili nella località in cui la parte interessata o il suo mandatario hanno la propria sede o il proprio domicilio, svolgono la propria attività commerciale o risiedono abitualmente. Se si prova in modo soddisfacente all’Ufficio
 europeo dei brevetti che tali circostanze si sono verificate, il documento depositato
 tardivamente è considerato ricevuto in tempo utile, sempre che la spedizione sia
-stata effettuata nei cinque giorni seguenti la ripresa del servizio postale.98
-Regola 85bis 99 Termine supplementare per il pagamento delle tasse
+stata effettuata nei cinque giorni seguenti la ripresa del servizio postale.100
+Regola 85bis 101
+
+Termine supplementare per il pagamento delle tasse
+
 (1) Se non viene pagata entro i termini fissati nell’articolo 78 paragrafo 2, nell’articolo 79 paragrafo 2, nella regola 15 paragrafo 2, nella regola 25 paragrafo 2 o nella
 regola 107 paragrafo 1 lettere c)–e), la tassa di deposito, la tassa di ricerca, una tassa
 di designazione o la tassa nazionale di base può venire pagata entro un termine
 
-95
-96
 97
-98
-99
-
-46
 
 Nuovo testo giusta l’art. 1 n. 19 della Dec. del 7 dic. 1990, in vigore dal 1° giu. 1991
 (RU 1991 1338).
+98
 Nuovo testo giusta il n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
 (RU 1995 4187).
+99
 Introdotto dall’art. 1 della Dec. del 14 feb. 1985, in vigore dal 10 dic. 1984
 (RU 1985 599).
-Introdotto dall’art. 1 della Dec. del 18 ott. 2001, in vigore dall'11 set. 2001
+100 Introdotto dall’art. 1 della Dec. del 18 ott. 2001, in vigore dall'11 set. 2001
 (RU 2007 3843).
-Introdotta dall’art. 1 della Dec. del 30 nov. 1979 (RU 1980 641). Nuovo testo giusta
+101 Introdotta dall’art. 1 della Dec. del 30 nov. 1979 (RU 1980 641). Nuovo testo giusta
 l’art. 1 n. 4 della Dec. dell’8 dic. 1988, in vigore dal 1° apr. 1989 (RU 1989 534).
 Giusta l’art. 2 della medesima mod. questa regola è applicabile in tutti i casi in cui la
 costatazione della perdita di un diritto non è ancora definitiva alla da del 1° apr. 1989.
+
+46
 
 R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
 supplementare di un mese a decorrere dall’invio di una notificazione che indichi
-l’inosservanza del termine fissato, versando, entro detto termine, una soprattassa.100
+l’inosservanza del termine fissato, versando, entro detto termine, una soprattassa.102
 (2) Le tasse di designazione per le quali il richiedente ha rinunciato alla notificazione di cui al paragrafo 1 possono essere pagate, con soprattassa, entro un termine
 supplementare di due mesi a decorrere dallo scadere dei termini usuali di cui al
 paragrafo 1.
-Regola 85ter 101Termine supplementare per la richiesta d’esame
+Regola 85ter 103Termine supplementare per la richiesta d’esame
 Se non è stata formulata entro il termine previsto all’articolo 94 paragrafo 2 o alla
 regola 107 paragrafo 1 lettera f, la richiesta d’esame può essere formulata entro un
 termine supplementare di un mese a decorrere dall’invio di una notificazione che
@@ -2536,21 +2567,21 @@ e i disegni a condizione che la modifica e la risposta alla notificazione siano 
 divisione di esame.
 (4) Le rivendicazioni modificate non devono vertere su elementi che non sono stati
 oggetto della ricerca e che non sono legati all’invenzione o alle molteplici invenzioni
-inizialmente rivendicate in modo da formare un unico concetto inventivo generale.102
+inizialmente rivendicate in modo da formare un unico concetto inventivo generale.104
 
-100
+102
 
 Nuovo testo giusta l’art. 1 n. 5 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
-101 Introdotta dall’art. 1 della Dec. del 4 giu. 1981 (RU 1981 1476). Nuovo testo giusta l’art.
+103 Introdotta dall’art. 1 della Dec. del 4 giu. 1981 (RU 1981 1476). Nuovo testo giusta l’art.
 1 n. 6 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000 (RU 2007 3743).
-102 Introdotta dal n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
+104 Introdotta dal n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
 (RU 1995 4187).
 
 47
 
 0.232.142.21
-Regola 87103
+Regola 87105
 
 Proprietà industriale
 
@@ -2601,11 +2632,11 @@ se il richiedente o il titolare del brevetto europeo è giuridicamente impedito
 di proseguire la procedura dinanzi all’Ufficio europeo dei brevetti a causa di
 un’azione intentata contro i suoi beni;
 
-c)104 in caso di decesso o di incapacità del mandatario del richiedente o del mandatario del titolare del brevetto europeo, oppure se il mandatario è giuridi103
+c)106 in caso di decesso o di incapacità del mandatario del richiedente o del mandatario del titolare del brevetto europeo, oppure se il mandatario è giuridi105
 
 Nuovo testo giusta il n. II della Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
 (RU 1995 4187).
-104 Nuovo testo giusta l’art. 1 della Dec. del 5 giu. 1987 (RU 1987 1499).
+106 Nuovo testo giusta l’art. 1 della Dec. del 5 giu. 1987 (RU 1987 1499).
 
 48
 
@@ -2687,11 +2718,11 @@ e)
 
 gli Stati contraenti designati;
 
-f)105 cognome, nomi e indirizzo nonché lo Stato del domicilio o sede del richiedente o del titolare del brevetto europeo;
-g)106 cognome, nomi e indirizzo dell’inventore designato dal richiedente o dal
+f)107 cognome, nomi e indirizzo nonché lo Stato del domicilio o sede del richiedente o del titolare del brevetto europeo;
+g)108 cognome, nomi e indirizzo dell’inventore designato dal richiedente o dal
 titolare del brevetto europeo, a meno che l’inventore non abbia rinunciato,
 secondo la regola 18 paragrafo 1, al diritto di essere pubblicato come tale;
-h)107 cognome, nomi e indirizzo professionale del mandatario del richiedente o
+h)109 cognome, nomi e indirizzo professionale del mandatario del richiedente o
 del titolare del brevetto europeo, contemplato nell’articolo 134; se vi sono
 più mandatari, sono iscritti nel Registro unicamente il cognome, i nomi e
 l’indirizzo professionale del primo mandatario citato, seguiti dalla menzione
@@ -2721,16 +2752,16 @@ la data della pubblicazione della domanda di brevetto europeo e, eventualmente, 
 m) la data di presentazione della richiesta di esame;
 n)
 
-105
+107
 
 la data in cui la domanda di brevetto europeo è respinta, ritirata o considerata
 ritirata;
 
 Nuovo testo giusta l’art. 17 n. 1 della Dec. del 2O ott. 1977, in vigore dal 1° feb. 1978
 (RU 1978 588).
-106 Nuovo testo giusta l’art. 1 n. 7 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
+108 Nuovo testo giusta l’art. 1 n. 7 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
-107 Nuovo testo giusta l’art. 17 n. 1 della Dec. del 2O ott. 1977, in vigore dal 1° feb. 1978
+109 Nuovo testo giusta l’art. 17 n. 1 della Dec. del 2O ott. 1977, in vigore dal 1° feb. 1978
 (RU 1978 588).
 
 50
@@ -2798,9 +2829,9 @@ i progetti di decisione e di pareri, come anche tutti gli altri documenti che
 servono alla preparazione di decisioni e di pareri e non sono comunicati alle
 parti;
 
-c)108 i documenti concernenti la designazione dell’inventore se questi ha rinunciato al diritto di essere pubblicato come tale in virtù della regola 18 paragrafo 1;
+c)110 i documenti concernenti la designazione dell’inventore se questi ha rinunciato al diritto di essere pubblicato come tale in virtù della regola 18 paragrafo 1;
 
-108
+110
 
 Nuovo testo giusta l’art. 1 n. 8 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743).
@@ -2816,7 +2847,7 @@ qualsiasi altro documento che il Presidente dell’Ufficio europeo dei brevetti
 esclude dalla consultazione pubblica perché la consultazione non risponderebbe ai fini d’informazione del pubblico per quanto concerne la domanda di
 brevetto europeo o il brevetto europeo concesso in base ad essa.
 
-Regola 94109
+Regola 94111
 
 Modalità della consultazione pubblica
 
@@ -2830,7 +2861,7 @@ Comunicazione di informazioni contenute negli inserti
 Salve le restrizioni previste dall’articolo 128, paragrafi 1, 2, 3 e 4 e dalla regola 93,
 l’Ufficio europeo dei brevetti può, su richiesta, comunicare informazioni contenute
 negli inserti delle domande di brevetto europeo o dei brevetti europei previo pagamento di una tassa amministrativa. Tuttavia, l’Ufficio europeo dei brevetti può esigere che si faccia uso della possibilità di ricorrere alla consultazione pubblica qualora lo ritenga opportuno in considerazione della quantità di informazioni da fornire.
-Regola 95bis 110
+Regola 95bis 112
 
 Allestimento, gestione e conservazione degli inserti
 
@@ -2858,8 +2889,8 @@ dell’articolo 63 paragrafo (2) è scaduto nell’ultimo degli Stati designati.
 (5) Ferme restando le disposizioni del paragrafo (4), gli inserti relativi alle domande di brevetto europeo che sono state all’origine del deposito di domande divisionali
 ai sensi dell’articolo 76, o di nuove domande ai sensi dell’articolo 61 paragrafo (1)
 lettera b), sono conservati per un periodo che non può essere inferiore al periodo di
-109
-110
+111
+112
 
 52
 
@@ -2984,7 +3015,7 @@ necessario esigere il deposito di una procura. La procura è conferita sia per u
 domande di brevetto europeo, sia per uno o più brevetti. Se la procura è conferita per
 più domande di brevetto o per più brevetti, deve essere presentata in altrettanti
 esemplari. Se le esigenze dell’articolo 133 paragrafo 2 non sono soddisfatte, lo stesso termine è assegnato per la comunicazione della nomina di un mandatario e per il
-deposito della procura.111
+deposito della procura.113
 (2) Ogni persona può conferire una procura generale autorizzante un mandatario a
 rappresentarla per tutti gli affari di brevetto che la concernono. Questa procura può
 essere depositata in un solo esemplare.
@@ -2999,15 +3030,15 @@ della procura generale.
 
 (4) Se la procura non è depositata entro il termine, gli atti compiuti dal mandatario,
 eccettuato il deposito di una domanda di brevetto europeo, sono considerati non
-avvenuti, fatte salve le eventuali conseguenze giuridiche previste nella convenzione.112
+avvenuti, fatte salve le eventuali conseguenze giuridiche previste nella convenzione.114
 (5) Le disposizioni dei paragrafi 1 e 2 sono applicabili alle revoca della procura.
 (6) Il rappresentante il cui mandato è estinto continua ad essere considerato rappresentante finché l’estinzione del mandato non è stata notificata all’Ufficio europeo
 dei brevetti.
-111
+113
 
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 5 lug. 1991, in vigore dal 1° ott. 1991
 (RU 1991 2104).
-112 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 5 lug. 1991, in vigore dal 1° ott. 1991
+114 Nuovo testo giusta l’art. 1 n. 2 della Dec. del 5 lug. 1991, in vigore dal 1° ott. 1991
 (RU 1991 2104).
 
 55
@@ -3020,9 +3051,9 @@ Proprietà industriale
 dell’Ufficio europeo dei brevetti, con la morte del mandante.
 (8) Se una persona designa più mandatari, questi possono agire, malgrado qualsiasi
 disposizione contraria della comunicazione della loro nomina o della procura, sia
-congiuntamente, sia separatamente.113
+congiuntamente, sia separatamente.115
 (9) La designazione di un gruppo di mandatari conferisce la capacità d’agire a ogni
-mandatario che può dimostrare di far parte del gruppo stesso.114
+mandatario che può dimostrare di far parte del gruppo stesso.116
 Regola 102
 
 Modificazione della lista dei mandatari abilitati
@@ -3030,7 +3061,7 @@ Modificazione della lista dei mandatari abilitati
 (1) Ogni mandatario abilitato viene radiato dalla lista dei mandatari abilitati a sua
 richiesta oppure se, malgrado debiti richiami, non ha pagato la sua quota annuale
 all’Istituto dei mandatari abilitati presso l’Ufficio europeo dei brevetti prima della
-fine dell’anno per il quale la quota era dovuta.115
+fine dell’anno per il quale la quota era dovuta.117
 (2) Dopo la scadenza del periodo transitorio di cui all’articolo 163 paragrafo 1, e
 fatti salvi i provvedimenti disciplinari presi in applicazione dell’articolo 134 paragrafo 8 lettera c), ogni mandatario abilitato può essere radiato soltanto:
 a)
@@ -3046,24 +3077,24 @@ all’articolo 134 paragrafo 6;
 
 c)
 
-se non ha più il suo domicilio professionale o il suo posto di lavoro sul territorio di uno degli Stati contraenti.116
+se non ha più il suo domicilio professionale o il suo posto di lavoro sul territorio di uno degli Stati contraenti.118
 
 (3) A sua richiesta, ogni persona radiata viene nuovamente iscritta nella lista dei
 mandatari abilitati qualora i motivi per i quali era stata radiata non sussistono più.
 
 Parte ottava
-Disposizioni di applicazione della parte ottava della convenzione117
+Disposizioni di applicazione della parte ottava della convenzione119
 Regola 103
 
 Informazione del pubblico in caso di trasformazione
 
 (1) I documenti allegati alla richiesta di trasformazione, in applicazione dell’articolo 136, sono messi a disposizione del pubblico dal servizio centrale della proprietà
 
-113
-114
 115
 116
 117
+118
+119
 
 56
 
@@ -3087,8 +3118,8 @@ procedura nazionale.
 domanda di brevetto europeo, questa domanda deve essere indicata.
 
 Parte nona
-Disposizioni di applicazione della parte decima della convenzione118
-Regola 104119 Ufficio europeo dei brevetti quale Ufficio ricevente
+Disposizioni di applicazione della parte decima della convenzione120
+Regola 104121 Ufficio europeo dei brevetti quale Ufficio ricevente
 (1) Quando l’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del
 Trattato di Cooperazione, la domanda internazionale deve essere depositata in tedesco, in inglese o in francese. Essa deve essere depositata in tre esemplari; ciò vale
 anche per qualsiasi documento menzionato nell’elenco previsto alla regola 3.3(a) (ii)
@@ -3096,7 +3127,7 @@ del Regolamento d’esecuzione del Trattato di Cooperazione, ad eccezione della
 ricevuta per le tasse pagate o dell’assegno destinato al pagamento delle tasse. Il
 Presidente dell’Ufficio europeo dei brevetti può tuttavia disporre che la domanda
 internazionale e tutta la pertinente documentazione deve essere depositata in meno
-di tre esemplari.120
+di tre esemplari.122
 (2) Se le disposizioni del paragrafo 1, seconda frase, non vengono osservate, gli
 esemplari mancanti sono preparati dall’Ufficio europeo dei brevetti a carico del
 richiedente.
@@ -3105,18 +3136,18 @@ che funge da Ufficio ricevente, lo Stato contraente deve prendere i provvediment
 utili affinché la domanda pervenga all’Ufficio europeo dei brevetti al più tardi due
 settimane prima della scadenza del tredicesimo mese dal suo deposito oppure, se una
 priorità è rivendicata, dalla data di priorità.
-Regola 105121 L’Ufficio europeo dei brevetti quale amministrazione
+Regola 105123 L’Ufficio europeo dei brevetti quale amministrazione
 incaricata della ricerca internazionale o amministrazione incaricata
 dell’esame preliminare internazionale
-(1) Nel caso di cui all’articolo 17 paragrafo 3 lettera a) del Trattato di Cooperazione122, per ognuna delle altre invenzioni che deve formare oggetto di una ricerca
+(1) Nel caso di cui all’articolo 17 paragrafo 3 lettera a) del Trattato di Cooperazione124, per ognuna delle altre invenzioni che deve formare oggetto di una ricerca
 internazionale deve essere pagata una tassa addizionale uguale all’importo della
 tassa di ricerca.
-118
-
-119
 120
+
 121
 122
+123
+124
 
 Introdotta dall’art. 1 n. 10 della Dec. del 13 ott. 1999, in vigore dal 1° mar. 2000
 (RU 2007 3743). Giusta art. 1 n. 12 di detta modifica, le previgenti reg. 104ter–106bis
@@ -3142,7 +3173,7 @@ l’Ufficio europeo dei brevetti riesamina se l’invito a pagare fosse giustifi
 ritiene ingiustificato, provvede a rimborsare la tassa; se invece lo ritiene giustificato
 ne informa il depositante e esige da lui il pagamento di una tassa di esame della
 riserva («tassa di riserva»). Se la tassa di riserva è pagata entro il termine stabilito, la
-riserva è sottoposta per decisione alla camera dei ricorsi.123
+riserva è sottoposta per decisione alla camera dei ricorsi.125
 Regola 106
 
 Tassa nazionale
@@ -3166,7 +3197,7 @@ di 31 mesi se è applicabile l’articolo 39 paragrafo 1 lettera a) del medesimo
 a decorrere dalla data di deposito della domanda o, se è rivendicata una priorità,
 dalla data di priorità:
 
-123
+125
 
 58
 
@@ -3304,15 +3335,15 @@ R d'esecuzione della Conv. sul brevetto europeo
 
 0.232.142.21
 
-Regolamento relativo alle tasse124
+Regolamento relativo alle tasse126
 
-Campo d’applicazione del Regolamento d’esecuzione125
+Campo d’applicazione del Regolamento d’esecuzione127
 
-124
+126
 
 Il R e le sue modifiche, non é pubblicato nella né RU, né nella RS (vedi anche
 RU 1991 1338, 2007 3743).
-125 Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
+127 Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
 
 61
 
