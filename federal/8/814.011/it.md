@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20000301-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 28 marzo 2000)
+del 19 ottobre 1988 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 39 capoverso 1 e 46 della legge federale del 7 ottobre 19831 sulla
@@ -35,40 +35,39 @@ Art. 2
 
 Modificazione di impianti esistenti
 
-1 La modificazione di un impianto esistente che figura nell'allegato è sottoposta al-
+1 La modificazione di un impianto esistente che figura nell’allegato è sottoposta al-
 
-l'esame se:
+l’esame se:
 a.
 
 la modificazione concerne trasformazioni, ingrandimenti o cambiamenti
-d'esercizio sostanziali e
+d’esercizio sostanziali e
 
 b.
 
 occorre decidere sulla modificazione in una procedura che sarebbe decisiva
-per l'esame di un nuovo impianto (art. 5).
+per l’esame di un nuovo impianto (art. 5).
 
-2 La modificazione di un impianto esistente che non figura nell'allegato è sottoposta
-all'esame se:
+2 La modificazione di un impianto esistente che non figura nell’allegato è sottoposta
 
+all’esame se:
 a.
 
-l'impianto, dopo la modificazione, corrisponde a un impianto che figura nell'allegato e
+l’impianto, dopo la modificazione, corrisponde a un impianto che figura nell’allegato e
 
 b.
 
 occorre decidere sulla modificazione in una procedura che sarebbe decisiva
-per l'esame di un nuovo impianto (art. 5).
+per l’esame di un nuovo impianto (art. 5).
 
 Art. 3
 
-Contenuto e scopo dell'esame
+Contenuto e scopo dell’esame
 
-1 Nell'esame si accerta se il progetto è conforme alle prescrizioni federali in materia
+1 Nell’esame si accerta se il progetto è conforme alle prescrizioni federali in materia
 
-di protezione dell'ambiente. Vi rientrano la LPA e le prescrizioni concernenti la
-protezione della natura e del paesaggio, la protezione delle acque, la salvaguardia
-delle foreste, la caccia e la pesca.
+di protezione dell’ambiente. Vi rientrano la LPA e le prescrizioni concernenti la
+
 RU 1988 1931
 1
 RS 814.01
@@ -77,43 +76,47 @@ RS 814.01
 
 814.011
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
+protezione della natura e del paesaggio, la protezione delle acque, la salvaguardia
+delle foreste, la caccia e la pesca.
 2 Le conclusioni dell’esame costituiscono una base per la decisione d’autorizzazione,
 
 approvazione o concessione nella procedura decisiva (art. 5) nonché per ulteriori
-autorizzazioni in materia di protezione dell'ambiente (art. 21).
+autorizzazioni in materia di protezione dell’ambiente (art. 21).
 Art. 4
 
 Altri impianti
 
-Nel caso di impianti che non sottostanno all'obbligo dell'esame sono applicate le prescrizioni in materia di protezione dell'ambiente (art. 3), senza che venga steso un
-rapporto ai sensi dell'articolo 7.
+Nel caso di impianti che non sottostanno all’obbligo dell’esame sono applicate le
+prescrizioni in materia di protezione dell’ambiente (art. 3), senza che venga steso un
+rapporto ai sensi dell’articolo 7.
 
 Sezione 2: Principi procedurali
 Art. 5
 
 Autorità decisionale e procedura decisiva
 
-1 L'esame è condotto dall'autorità che, nel quadro della procedura d'autorizzazione,
+1 L’esame è condotto dall’autorità che, nel quadro della procedura d’autorizzazione,
 
 approvazione o concessione, decide circa il progetto (autorità decisionale).
 2 La
 
-procedura decisiva per l'esame è determinata nell'allegato. Se durante
+procedura decisiva per l’esame è determinata nell’allegato. Se durante
 l’approvazione a posteriori dei piani di dettaglio, eccezionalmente è presa una decisione riguardo agli effetti considerevoli sull’ambiente di un impianto sottoposto
 all’EIA, un esame verrà effettuato anche in questa fase.2
-3 Se non è determinata nell'allegato, la procedura decisiva è designata dal diritto
+
+3 Se non è determinata nell’allegato, la procedura decisiva è designata dal diritto
+
 cantonale. I Cantoni scelgono una procedura che permetta un esame tempestivo e
 circostanziato. Se per determinati impianti i Cantoni prevedono un piano particolareggiato che permetta un esame circostanziato (piano regolatore di dettaglio), questa
 procedura pianificatoria vale come procedura decisiva.
-
 Art. 6
 
 Esame plurifase
 
-Se l'allegato o il diritto cantonale prevede un esame ripartito in diverse fasi procedurali, in ogni singola fase l'esame si protrae fintanto che l'impatto sull'ambiente non
-sia accertato nella misura necessaria per la decisione corrispondente.
+Se l’allegato o il diritto cantonale prevede un esame ripartito in diverse fasi procedurali, in ogni singola fase l’esame si protrae fintanto che l’impatto sull’ambiente
+non sia accertato nella misura necessaria per la decisione corrispondente.
 
 Capitolo 2:
 Rapporto concernente l’impatto dell’impianto sull’ambiente
@@ -123,17 +126,14 @@ Obbligo di stendere il rapporto
 
 Chi intende costruire o modificare un impianto che deve essere esaminato ai sensi
 della presente ordinanza deve, al momento della progettazione, stendere un rapporto
-concernente l'impatto dell'impianto sull'ambiente.
-
+concernente l’impatto dell’impianto sull’ambiente.
 2
 
 2
 
-Per introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+Per introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 Art. 8
 
@@ -146,43 +146,42 @@ Indagine preliminare
 del servizio della protezione dell’ambiente (art. 10), quali effetti del suo impianto
 potrebbero presumibilmente gravare l’ambiente.
 2 Se non si prevedono effetti notevoli sull’ambiente, il richiedente deve iscrivere nel
-
 rapporto soltanto i risultati dell’indagine preliminare.
-3 Se si prevedono effetti notevoli sull'ambiente, il richiedente sottopone all'autorità
+3 Se si prevedono effetti notevoli sull’ambiente, il richiedente sottopone all’autorità
 
-decisionale (art. 14) un capitolato d'oneri per la stesura del rapporto. L'autorità decisionale trasmette il capitolato al servizio della protezione dell'ambiente (art. 12), il
+decisionale (art. 14) un capitolato d’oneri per la stesura del rapporto. L’autorità decisionale trasmette il capitolato al servizio della protezione dell’ambiente (art. 12), il
 quale si pronuncia in merito e consiglia il richiedente.
-4 Il capitolato d'oneri designa gli effetti che dovranno essere analizzati e fissa i limiti
+4 Il capitolato d’oneri designa gli effetti che dovranno essere analizzati e fissa i limiti
 
 di spazio e tempo per le indagini.
-5 Per i progetti esaminati da un'autorità cantonale, il diritto cantonale fissa il termine
+5 Per i progetti esaminati da un’autorità cantonale, il diritto cantonale fissa il termine
 
-entro il quale il servizio cantonale della protezione dell'ambiente deve pronunciarsi
-in merito al capitolato d'oneri.3
-6 Per i progetti esaminati da un'autorità federale o per i quali, secondo l'allegato,
+entro il quale il servizio cantonale della protezione dell’ambiente deve pronunciarsi
+in merito al capitolato d’oneri.3
+6 Per i progetti esaminati da un’autorità federale o per i quali, secondo l’allegato,
 
-deve essere consultato l'Ufficio federale dell'ambiente, delle foreste e del paesaggio
-(Ufficio federale), questo ufficio si pronuncia in merito al capitolato d'oneri entro
+deve essere consultato l’Ufficio federale dell’ambiente, delle foreste e del paesaggio
+(Ufficio federale), questo ufficio si pronuncia in merito al capitolato d’oneri entro
 due mesi.4
 Art. 9
 
 Contenuto del rapporto
 
-1 Il rapporto deve essere conforme all'articolo 9 capoversi 2 e 4 LPA.
-2 In particolare, deve contenere tutti i dati che servono all'autorità decisionale per
+1 Il rapporto deve essere conforme all’articolo 9 capoversi 2 e 4 LPA.
+2 In particolare, deve contenere tutti i dati che servono all’autorità decisionale per
 
-esaminare il progetto ai sensi dell'articolo 3.
+esaminare il progetto ai sensi dell’articolo 3.
 3 Il rapporto deve determinare e valutare non solo singolarmente, ma anche global-
 
-mente e secondo la loro azione congiunta gli effetti sull'ambiente imputabili all'impianto progettato.
+mente e secondo la loro azione congiunta gli effetti sull’ambiente imputabili all’impianto progettato.
 4 Deve pure tener conto delle indagini effettuate nel quadro della pianificazione del
 
-territorio, se concernono la protezione dell'ambiente.
+territorio, se concernono la protezione dell’ambiente.
 Art. 10
 
-Direttive dei servizi della protezione dell'ambiente
+Direttive dei servizi della protezione dell’ambiente
 
-1 Per il rapporto sono determinanti le direttive dell'Ufficio federale, se:5
+1 Per il rapporto sono determinanti le direttive dell’Ufficio federale, se:5
 
 3
 4
@@ -190,18 +189,17 @@ Direttive dei servizi della protezione dell'ambiente
 
 a.
 
-l'esame è condotto da un'autorità federale;
+l’esame è condotto da un’autorità federale;
 
 b.
 
-il rapporto concerne un impianto per il cui esame va sentito l'Ufficio federale
+il rapporto concerne un impianto per il cui esame va sentito l’Ufficio federale
 (allegato), oppure
 
 c.
 
-il servizio cantonale della protezione dell'ambiente non ha emanato proprie
+il servizio cantonale della protezione dell’ambiente non ha emanato proprie
 direttive.
-
 Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
@@ -210,7 +208,7 @@ Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
 814.011
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Negli altri casi, per la stesura del rapporto valgono le direttive del servizio canto-
 
@@ -219,7 +217,7 @@ Art. 11
 
 Presentazione del rapporto
 
-Il richiedente deve presentare il rapporto, insieme con i documenti, all'autorità decisionale, all'inizio della procedura decisiva.
+Il richiedente deve presentare il rapporto, insieme con i documenti, all’autorità decisionale, all’inizio della procedura decisiva.
 
 Capitolo 3:
 Valutazione del rapporto da parte dei servizi della protezione
@@ -228,15 +226,14 @@ Art. 12
 
 Competenza
 
-1 Il servizio cantonale della protezione dell'ambiente valuta i rapporti dei progetti
+1 Il servizio cantonale della protezione dell’ambiente valuta i rapporti dei progetti
 
-esaminati da un'autorità cantonale. Il diritto cantonale fissa il termine per eseguire la
+esaminati da un’autorità cantonale. Il diritto cantonale fissa il termine per eseguire la
 valutazione.6
-2 L'Ufficio
+2 L’Ufficio federale valuta entro cinque mesi i rapporti sui progetti esaminati da
 
-federale valuta entro cinque mesi i rapporti sui progetti esaminati da
-un'autorità federale. Dopo che i Cantoni hanno dato il loro parere (art. 14 cpv. 2),
-all'Ufficio federale restano ancora almeno due mesi per la valutazione. Se l’autorità
+un’autorità federale. Dopo che i Cantoni hanno dato il loro parere (art. 14 cpv. 2),
+all’Ufficio federale restano ancora almeno due mesi per la valutazione. Se l’autorità
 competente è in disaccordo con la valutazione dell’Ufficio federale, l’articolo 62b
 della legge federale del 21 marzo 19977 sull’organizzazione del Governo e
 dell’Amministrazione è applicabile per eliminare le divergenze.8 9
@@ -246,21 +243,20 @@ Art. 13
 
 Oggetto della valutazione
 
-1 Il servizio della protezione dell'ambiente verifica in base alle direttive se tutti i dati
+1 Il servizio della protezione dell’ambiente verifica in base alle direttive se tutti i dati
 
-necessari per l'esame sono contenuti nel rapporto e sono corretti.
-2 Se rileva lacune o errori, propone all'autorità decisionale di chiedere chiarimenti
+necessari per l’esame sono contenuti nel rapporto e sono corretti.
+2 Se rileva lacune o errori, propone all’autorità decisionale di chiedere chiarimenti
 
 supplementari al richiedente o di ricorrere a periti.
-3 Il servizio della protezione dell'ambiente valuta se l'impianto progettato è conforme
+3 Il servizio della protezione dell’ambiente valuta se l’impianto progettato è confor-
 
-alle prescrizioni concernenti la protezione dell'ambiente (art. 3). Comunica all'autorità decisionale le conclusioni della sua valutazione; se necessario, propone oneri e
-condizioni.
+me alle prescrizioni concernenti la protezione dell’ambiente (art. 3). Comunica all’autorità decisionale le conclusioni della sua valutazione; se necessario, propone
+oneri e condizioni.
 
 6
 7
 8
-
 9
 10
 
@@ -268,66 +264,68 @@ condizioni.
 
 Per. introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 RS 172.010
-Per introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-Nuovo testo giusta il n. I dell'O del 5 set. 1995 (RU 1995 4261).
-Abrogato dal n. I dell'O del 5 set. 1995 (RU 1995 4261).
+Per introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
+Abrogato dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 814.011
 
 Art. 13a11 Consultazione dell’Ufficio federale
-1 Per i progetti per i quali, secondo l’allegato, deve essere consultato l’Ufficio federale, l'autorità competente provvede affinché questo ufficio disponga del rapporto e
-della valutazione del servizio cantonale della protezione dell'ambiente o di un relativo progetto emendato.
-2 Entro tre mesi, l'Ufficio federale valuta in modo sommario se l'impianto progettato
+1 Per i progetti per i quali, secondo l’allegato, deve essere consultato l’Ufficio federa-
 
-è conforme alle prescrizioni sulla protezione dell'ambiente (art. 3).
+le, l’autorità competente provvede affinché questo ufficio disponga del rapporto e
+della valutazione del servizio cantonale della protezione dell’ambiente o di un relativo progetto emendato.
+2 Entro tre mesi, l’Ufficio federale valuta in modo sommario se l’impianto progettato
 
-Capitolo 4: Compiti dell'autorità decisionale
-Sezione 1: Preparazione dell'esame
+è conforme alle prescrizioni sulla protezione dell’ambiente (art. 3).
+
+Capitolo 4: Compiti dell’autorità decisionale
+Sezione 1: Preparazione dell’esame
 Art. 14
 
 Coordinazione
 
-1 L'autorità decisionale provvede alla coordinazione dei lavori preliminari, in parti-
+1 L’autorità decisionale provvede alla coordinazione dei lavori preliminari, in parti-
 
-colare dei compiti del richiedente e del servizio della protezione dell'ambiente.
-2 Provvede affinché il servizio della protezione dell'ambiente disponga del rapporto
+colare dei compiti del richiedente e del servizio della protezione dell’ambiente.
+2 Provvede affinché il servizio della protezione dell’ambiente disponga del rapporto
 
 del richiedente e degli altri atti della procedura decisiva che servono per valutare
-l'impatto del progetto sull'ambiente. Se il progetto viene esaminato da un'autorità
+l’impatto del progetto sull’ambiente. Se il progetto viene esaminato da un’autorità
 federale, fanno parte di tali atti anche i pareri che i Cantoni formulano nella procedura decisiva.12
-3 I Cantoni possono affidare ad un'altra autorità i compiti dell'autorità decisionale ai
-sensi dei capoversi 1 e 2.
+3 I Cantoni possono affidare ad un’altra autorità i compiti dell’autorità decisionale ai
 
+sensi dei capoversi 1 e 2.
 Art. 15
 
 Accessibilità del rapporto
 
-1 L'autorità decisionale provvede affinché il rapporto sia accessibile al pubblico. Re-
+1 L’autorità decisionale provvede affinché il rapporto sia accessibile al pubblico. Re-
 
 stano salvi gli obblighi legali di tutela del segreto.
-2 Se la domanda per l'impianto deve essere pubblicata, nella pubblicazione si menziona che anche il rapporto può essere consultato.
+2 Se la domanda per l’impianto deve essere pubblicata, nella pubblicazione si men-
+
+ziona che anche il rapporto può essere consultato.
 3 Se la domanda non deve essere pubblicata, i Cantoni rendono noto il rapporto se-
 
-condo le modalità previste dal loro diritto. L'autorità federale indica nel Foglio federale o in un'altra pubblicazione idonea dove il rapporto può essere consultato.
+condo le modalità previste dal loro diritto. L’autorità federale indica nel Foglio federale o in un’altra pubblicazione idonea dove il rapporto può essere consultato.
 4 Il rapporto può essere consultato durante 30 giorni; restano salvi i termini deroga-
 
 tori previsti dalla procedura decisiva.
 Art. 16
 
-Disposizioni dell'autorità decisionale
+Disposizioni dell’autorità decisionale
 
-1 L'autorità decisionale prende le disposizioni necessarie all'esecuzione dell'esame.
+1 L’autorità decisionale prende le disposizioni necessarie all’esecuzione dell’esame.
 2 In particolare decide:
 
 a.
 11
 12
 
-sulle proposte del servizio della protezione dell'ambiente;
+sulle proposte del servizio della protezione dell’ambiente;
 Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 Per. introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
@@ -335,7 +333,7 @@ Per. introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
 814.011
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 b.
 
@@ -352,21 +350,24 @@ prima che il rapporto sia reso accessibile al pubblico.
 Sezione 2: Esecuzione dell’esame e decisione sull’impianto
 Art. 17
 
-Basi per l'esame
+Basi per l’esame
 
-L'autorità decisionale svolge l'esame fondandosi sui seguenti atti:
+L’autorità decisionale svolge l’esame fondandosi sui seguenti atti:
 a.
 
 il rapporto del richiedente;
 
-b.13 i pareri delle autorità competenti a rilasciare un'autorizzazione ai sensi dell'articolo 21 o ad assegnare un sussidio ai sensi dell'articolo 22;
+b.13
+
+i pareri delle autorità competenti a rilasciare un’autorizzazione ai sensi dell’articolo 21 o ad assegnare un sussidio ai sensi dell’articolo 22;
+
 c.
 
-la valutazione del rapporto da parte del servizio della protezione dell'ambiente;
+la valutazione del rapporto da parte del servizio della protezione dell’ambiente;
 
 d.
 
-le proposte del servizio della protezione dell'ambiente;
+le proposte del servizio della protezione dell’ambiente;
 
 e.
 
@@ -374,35 +375,33 @@ il risultato di eventuali chiarimenti eseguiti da lei stessa o da periti;
 
 f.
 
-eventuali pareri di altre persone, commissioni, organizzazioni o autorità,
-nella misura in cui servano all'esame.
+eventuali pareri di altre persone, commissioni, organizzazioni o autorità, nella misura in cui servano all’esame.
 
 Art. 18
 
-Oggetto dell'esame
+Oggetto dell’esame
 
-1 L'autorità decisionale esamina se il progetto è conforme alle prescrizioni concer-
+1 L’autorità decisionale esamina se il progetto è conforme alle prescrizioni concer-
 
-nenti la protezione dell'ambiente (art. 3).
-2 Se il progetto non è conforme a tali prescrizioni, l'autorità decisionale chiarisce se
+nenti la protezione dell’ambiente (art. 3).
+2 Se il progetto non è conforme a tali prescrizioni, l’autorità decisionale chiarisce se
 
 lo si possa autorizzare con oneri o condizioni.
 Art. 19
 
-Considerazione delle conclusioni dell'esame
+Considerazione delle conclusioni dell’esame
 
-L'autorità decisionale tiene conto delle conclusioni dell'esame per decidere sulla domanda nella procedura decisiva.
+L’autorità decisionale tiene conto delle conclusioni dell’esame per decidere sulla domanda nella procedura decisiva.
 Art. 20
 
 Accessibilità della decisione
 
-1 L'autorità decisionale rende noto dove possono essere consultati il rapporto, la va-
+1 L’autorità decisionale rende noto dove possono essere consultati il rapporto, la va-
 
-lutazione del servizio della protezione dell'ambiente, i risultati di un'eventuale consultazione dell'Ufficio federale, nonché la decisione, nella misura in cui quest'ultima
-concerne i risultati dell'esame.14 Restano salvi gli obblighi legali di tutela del segreto,
+lutazione del servizio della protezione dell’ambiente, i risultati di un’eventuale consultazione dell’Ufficio federale, nonché la decisione, nella misura in cui quest’ultima
+concerne i risultati dell’esame.14 Restano salvi gli obblighi legali di tutela del segreto,
 come pure il diritto di consultare gli atti spettante alle organizzazioni legittimate a ricorrere
-ai sensi dell'articolo 55 LPA.
-
+ai sensi dell’articolo 55 LPA.
 13
 14
 
@@ -411,7 +410,7 @@ ai sensi dell'articolo 55 LPA.
 Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
 Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 814.011
 
@@ -428,9 +427,9 @@ Coordinazione con altre autorizzazioni
 
 1 Se accerta che la realizzazione del progetto implica una delle seguenti autorizza-
 
-zioni, l'autorità decisionale fa pervenire all'autorità che rilascia l'autorizzazione tutti i
-documenti necessari, la invita ad esprimere il suo parere e trasmette quest'ultimo al
-servizio della protezione dell'ambiente:
+zioni, l’autorità decisionale fa pervenire all’autorità che rilascia l’autorizzazione tutti
+i documenti necessari, la invita ad esprimere il suo parere e trasmette quest’ultimo al
+servizio della protezione dell’ambiente:
 a.15 autorizzazione per il dissodamento secondo la legge forestale del 4 ottobre
 199116;
 b.
@@ -438,28 +437,28 @@ b.
 autorizzazione per la rimozione della vegetazione ripuale secondo la legge
 federale del 1° luglio 196617 sulla protezione della natura e del paesaggio;
 
-c.18 autorizzazione per interventi tecnici sui corsi d'acqua secondo la legge federale del 21 giugno 199119 sulla pesca;
+c.18 autorizzazione per interventi tecnici sui corsi d’acqua secondo la legge federale del 21 giugno 199119 sulla pesca;
 d.20 autorizzazioni secondo la legge del 24 gennaio 199121 sulla protezione delle
 acque;
 e.
 
 autorizzazione per una discarica secondo la legge del 7 ottobre 198322 sulla
-protezione dell'ambiente.
+protezione dell’ambiente.
 
-2 Se il progetto dev'essere sottoposto all'esame dell'impatto sull'ambiente e la sua
+2 Se il progetto dev’essere sottoposto all’esame dell’impatto sull’ambiente e la sua
 
-realizzazione implica un'autorizzazione di cui al capoverso 1, l'autorizzazione è rilasciata solo dopo la conclusione dell'esame (art. 18).
-3 L'autorità che rilascia l'autorizzazione è vincolata al parere che ha espresso all'autorità
+realizzazione implica un’autorizzazione di cui al capoverso 1, l’autorizzazione è rilasciata solo dopo la conclusione dell’esame (art. 18).
+3 L’autorità che rilascia l’autorizzazione è vincolata al parere che ha espresso all’autorità
+
 decisionale a meno che, nel frattempo, siano mutate le premesse per la valutazione.
-
 Art. 2223
 
 Coordinazione con le decisioni in materia di sussidi
 
 1 Se accerta che un progetto può probabilmente essere realizzato soltanto grazie a un
 
-sussidio della Confederazione, l'autorità cantonale competente, prima di decidere,
-chiede il preavviso dell'autorità che accorda il sussidio. Quest'ultima consulta l'Uf-
+sussidio della Confederazione, l’autorità cantonale competente, prima di decidere,
+chiede il preavviso dell’autorità che accorda il sussidio. Quest’ultima consulta l’Uf-
 
 15
 16
@@ -485,32 +484,34 @@ Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
 
 814.011
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
-ficio federale e tiene conto del suo parere nel proprio preavviso. L'Ufficio federale dà
-il suo parere entro tre mesi.
-2 Se un progetto sottostà all'esame dell'impatto sull'ambiente, le autorità che sono
+ficio federale e tiene conto del suo parere nel proprio preavviso. L’Ufficio federale
+dà il suo parere entro tre mesi.
+2 Se un progetto sottostà all’esame dell’impatto sull’ambiente, le autorità che sono
 
-competenti a decidere sui sussidi federali li accordano solo dopo la conclusione dell'esame (art. 18).
-3 Se ha espresso un parere all'attenzione dell'autorità cantonale competente, l'autorità
-che accorda il sussidio è tenuta ad attenervisi nella procedura di sussidio, a meno che
-nel frattempo non siano mutate le premesse per la valutazione.
+competenti a decidere sui sussidi federali li accordano solo dopo la conclusione dell’esame (art. 18).
+3 Se
+
+ha espresso un parere all’attenzione dell’autorità cantonale competente,
+l’autorità che accorda il sussidio è tenuta ad attenervisi nella procedura di sussidio, a
+meno che nel frattempo non siano mutate le premesse per la valutazione.
 
 Capitolo 6: Disposizioni finali
 Art. 23
 
 Modificazione del diritto vigente
 
-L'ordinanza del 14 novembre 197324 sulla navigazione aerea è modificata come segue:
+L’ordinanza del 14 novembre 197324 sulla navigazione aerea è modificata come segue:
 Art. 37 cpv. 2 lett. c
 Abrogata
 Art. 24
 
 Disposizione transitoria
 
-Per gli impianti la cui domanda è ancora pendente al momento dell'entrata in vigore
+Per gli impianti la cui domanda è ancora pendente al momento dell’entrata in vigore
 della presente ordinanza i chiarimenti delle circostanze di fatto valgono come rapporto, nella misura in cui sono sufficienti per esaminare la conformità del progetto
-con le prescrizioni in materia di protezione dell'ambiente (art. 3). Lo stesso vale per
+con le prescrizioni in materia di protezione dell’ambiente (art. 3). Lo stesso vale per
 le singole fasi procedurali nel caso di un esame plurifase.
 Art. 25
 
@@ -526,7 +527,7 @@ RS 748.01
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 Allegato25
 (art. 1, 2, 5, 10 e 13a)
@@ -547,31 +548,23 @@ Procedura
 11.1
 
 Strada nazionale
-(*terza fase)
 
 11.2
 
 * Strada principale, costruita con il
-contributo della Confederazione
-(art. 12 LF del 22 mar. 1985 concernente i dazi sui carburanti,
-RS 725.116.2)
-Altre strade a grande traffico e altre
-strade principali (SGT e SP)
-Posteggio (in edificio o all'aperto) per
-più di 300 veicoli a motore
 
 Esame plurifase:
-I. fase:
-il Consiglio federale propone all’Assemblea federale l’approvazione del tracciato generale e la specie di strada nazionale (art. 11 LF dell’8 mar. 1960
-sulle strade nazionali, RS 725.11)
-II. fase:
+1a fase:
+il Consiglio federale propone all’Assemblea federale l’approvazione del tracciato generale e la specie di strada nazionale (art. 11 LF dell’8 mar. 196026
+sulle strade nazionali)
+2a fase:
 il Consiglio federale approva il progetto
 generale (art. 20 LF dell’8 mar. 1960
-sulle strade nazionali, RS 725.11)
-III. fase:
-il Dipartimento approva i piani (art. 26
-cpv. 1 LF dell’8 mar. 1960 sulle strade
-nazionali, RS 725.11)
+sulle strade nazionali)
+3a fase:
+il Dipartimento federale dell'ambiente,
+dei trasporti, dell'energia e delle comunicazioni approva i piani (art. 26 cpv. 1
+LF dell’8 mar. 1960 sulle strade nazionali)
 Determinata dal diritto cantonale
 
 11.3
@@ -580,21 +573,30 @@ a)
 
 25
 
+26
+27
+
+contributo della Confederazione
+(art. 12 LF del 22 mar. 198527 concernente i dazi sui carburanti)
+Altre strade a grande traffico e altre
+strade principali (SGT e SP)
+Posteggio (in edificio o all’aperto) per
+più di 300 veicoli a motore
+
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 
-Se il progetto concerne un tipo d'impianto contrassegnato con *), nella procedura
-decisiva deve essere sentito anche l'Ufficio federale dell'ambiente, delle foreste e del
-paesaggio (art 12).
+Se il progetto concerne un tipo d’impianto contrassegnato con *), nella procedura decisiva deve essere sentito anche l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (art 12).
 
-Aggiornato giusta l'art. 47 n. 3 dell'O tecnica del 10 dic. 1990 sui rifiuti (RS 814.600),
-l'art. 74 dell'O del 23 nov. 1994 sull'infrastruttura aeronautica (RS 748.131.1), il n. I
-dell'O del 5 set. 1995 (RU 1995 4261), l'art. 32 dell'O del 25 set. 1995 conc. la procedura
-d'autorizzazione per costruzioni e impianti militari (RS 510.51), il n. II 28 dell'O del 25
-nov. 1998 (RU 1999 704), il n. 1 dell'all. 5 dell'O del 25 ago. 1999 sull'impiego confinato
-(RS 814.912) e il n. II 7 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+Aggiornato giusta l’art. 47 n. 3 dell’O tecnica del 10 dic. 1990 sui rifiuti (RS 814.600),
+l’art. 74 dell’O del 23 nov. 1994 sull’infrastruttura aeronautica (RS 748.131.1), il n. I
+dell’O del 5 set. 1995 (RU 1995 4261), l’art. 32 dell’O del 25 set. 1995 conc. la procedura
+d’autorizzazione per costruzioni e impianti militari [RU 1995 4784], il n. II 28 dell’O del
+25 nov. 1998 (RU 1999 704), il n. 1 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato (RS 814.912), il n. II 7 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703) e il
+n. 2 dell'all. 7 all'O del 10 dic. 2004 sull'energia nucleare, in vigore dal 1° feb. 2005
+(RS 732.11).
+RS 725.11
+RS 725.116.2
 
 9
 
@@ -602,7 +604,7 @@ coordinamento e la semplificazione delle procedure d’approvazione dei piani (R
 
 12
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Ferrovie
 
@@ -621,60 +623,67 @@ svizzere e art. 5 e 6 LF del 20 dicembre
 
 12.2
 
-Altri impianti che servono esclusivamente o prevalentemente all'esercizio
+Altri impianti che servono esclusivamente o prevalentemente all’esercizio
 ferroviario (compreso il potenziamento
 di linee ferroviarie)
-– con un preventivo (esclusi gli impianti di sicurezza) superiore a 40
-milioni di franchi
+– con un preventivo (esclusi gli
+impianti di sicurezza) superiore
+a 40 milioni di franchi
 oppure
-– che corrispondono a un tipo d'impianto descritto nel presente allegato.
+– che corrispondono a un tipo
+d’impianto descritto nel presente allegato.
 I binari di raccordo (art. 2 del 5 ott.
-1990 sui binari di raccordo ferroviario
-–RS 742.141.5) con un preventivo
-(esclusi gli impianti di sicurezza)
-superiore a 40 milioni di franchi
+199030 sui binari di raccordo ferroviario) con un preventivo (esclusi gli
+impianti di sicurezza) superiore a 40
+milioni di franchi
 
 Esame plurifase:
-I. fase:
+1a fase:
 a. FFS
 il Consiglio federale propone
 all’Assemblea federale di deliberare
 sulla costruzione di una nuova
 linea (art. 4 cpv. 3 LF del 20 marzo
-1988 sulle Ferrovie federali svizzere,
-RS 742.31)
+198828 sulle Ferrovie federali svizzere)
 b. Imprese ferroviarie concessionarie
 il Consiglio federale delibera in merito
 al rilascio della concessione (art. 6 LF
-del 20 dic. 1957 sulle ferrovie,
-RS 742.101)
-II. fase:
-l'autorità competente b) approva i piani
+del 20 dic. 195729 sulle ferrovie)
+2a fase:
+l’autorità competente b) approva i piani
 (art. 18 cpv. 1 LF del 20 dic. 1957 sulle
-ferrovie, RS 742.101)
+ferrovie)
 L’autorità competente approva i piani
 (art. 18 cpv. 1 LF del 20 dic. 1957 sulle
-ferrovie; RS 742.101)
+ferrovie)
 
 12.3
 
 b)
 
+28
+29
+30
+31
+
 10
 
 Procedura per il piano di utilizzazione o
 per il permesso di costruzione (art. 5 e
-19 LF del 5 ott. 1990 sui binari di raccordo ferroviario –RS 742.141.5; art. 5,
-8 e 9 O del 26 feb. 1992 sui binari di
-raccordo –RS 742.141.51)
+19 LF del 5 ott. 1990 sui binari di raccordo ferroviario; art. 5, 8 e 9 O del 26
+feb. 199231 sui binari di raccordo)
 
-Le procedure decisive per le nuove linee ferroviarie che sottostanno al decreto federale del
-4 ottobre 1991 sul transito alpino (RS 742.104) sono rette dalle disposizioni di questo
-decreto.
+Le procedure decisive per le nuove linee ferroviarie che sottostanno al decreto federale
+del 4 ottobre 1991 sul transito alpino (RS 742.104) sono rette dalle disposizioni di questo decreto.
+
+RS 742.31
+RS 742.101
+RS 742.141.5
+RS 742.141.51
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 13
 
@@ -696,12 +705,12 @@ imprese pubbliche di navigazione
 Porto industriale con dispositivi fissi
 per il carico e lo scarico cantonale
 Porto per battelli da diporto con più di
-100 posti d'ormeggio
+100 posti d’ormeggio
 Nuova via navigabile
 
-L’Ufficio federale dei trasporti approva
-i piani (art. 8 cpv. 1 LF del 3 ott. 1975
-sulla navigazione interna, RS 747.201)
+L’Ufficio federale dei trasporti approva i
+piani (art. 8 cpv. 1 LF del 3 ott. 197532
+sulla navigazione interna)
 Determinata dal diritto cantonale
 
 13.3
@@ -709,10 +718,10 @@ Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
 Esame plurifase:
-I. fase:
+1a fase:
 progettazione generale da parte del
 Consiglio federale
-II. fase:
+2a fase:
 progetto di dettaglio
 
 14
@@ -731,40 +740,41 @@ Aeroporto
 
 14.2
 
-Campo d'aviazione (esclusi gli eliporti)
+Campo d’aviazione (esclusi gli eliporti)
 con più di 15 000 movimenti d)
-all'anno
+all’anno
 
 14.3
 
 Eliporto con più di 1000 movimenti d)
-all'anno
+all’anno
 
 Procedura d’approvazione dei piani
 (art. 37 cpv. 1 della legge del 21 dic.
-1948 sulla navigazione aerea [LNA],
-RS 748.0) e approvazione del regolamento d’esercizio (art. 36c cpv. 1 e 36d
-cpv. 1 LNA c))
+194833 sulla navigazione aerea [LNA]) e
+approvazione del regolamento
+d’esercizio (art. 36c cpv. 1 e 36d cpv. 1
+LNA c))
+Procedura d’approvazione dei piani
+(art. 37 cpv. 1 della LNA) e approvazione del regolamento d’esercizio (art. 36c
+cpv. 1 e 36d cpv. 1 LNA c))
 Procedura d’approvazione dei piani
 (art. 37 cpv. 1 della legge del 21 dic.
-1948 sulla navigazione aerea [LNA],
-RS 748.0) e approvazione del regolamento d’esercizio (art. 36c cpv. 1 e 36d
-cpv. 1 LNA c))
-Procedura d’approvazione dei piani
-(art. 37 cpv. 1 della legge del 21 dic.
-1948 sulla navigazione aerea [LNA],
-RS 748.0) e approvazione del regolamento d’esercizio (art. 36c cpv. 1 e 36d
+1948 LNA) e approvazione del regolamento d’esercizio (art. 36c cpv. 1 e 36d
 cpv. 1 LNA c))
 
 c)
 
 d)
 
-Se la procedura d’approvazione dei piani e la procedura d’approvazione del regolamento
-d’esercizio sono svolte congiuntamente o se viene svolta una sola procedura, lo stesso
-vale anche per l’EIA.
-Per la definizione di «movimenti», cfr. l'O del 15 dic. 1986 contro l'inquinamento fonico
-(RS 814.41), allegato 5, cifra 31, cpv. 3.
+32
+33
+
+Se la procedura d’approvazione dei piani e la procedura d’approvazione del regolamento d’esercizio sono svolte congiuntamente o se viene svolta una sola procedura, lo stesso vale anche per l’EIA.
+Per la definizione di «movimenti», cfr. l’O del 15 dic. 1986 contro l’inquinamento fonico (RS 814.41), allegato 5, cifra 31, cpv. 3.
+
+RS 747.201
+RS 748.0
 
 11
 
@@ -773,7 +783,7 @@ Per la definizione di «movimenti», cfr. l'O del 15 dic. 1986 contro l'inquinam
 2
 21
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Energia
 Produzione d’energia
@@ -786,59 +796,59 @@ Procedura
 
 21.1
 
-Impianto per la produzione di energia
-nucleare o di combustibili nucleari
-radioattivi
+Impianti per l’impiego dell’energia
+nucleare, per l’estrazione, la produzione, l’utilizzazione, il trattamento e il
+deposito di materiali radioattivi
+
+Esame plurifase
 
 21.2
-
-* Impianto termico per la produzione
-di energia, con una potenza superiore
-a 100 MWth
-* Centrale idroelettrica a bacino d’accumulazione, centrale idroelettrica a
-filo d'acqua nonché centrale elettrica
-ad accumulazione/pompaggio di più
-di 3 MW
-
-Esame plurifase:
-I. fase:
-procedura per il rilascio dell’autorizzazione di massima (art. 1 DF del 6 ott.
-1978 concernente la legge sull’energia
-nucleare, RS 732.01)
-II. fase:
-procedura per il rilascio della licenza di
-costruire (art. 4 cpv. 1 lett. a LF del 23
-dic. 1959 su l’uso pacifico dell’energia
-nucleare e la protezione contro le radiazioni (legge sull’energia nucleare),
-RS 732.0)
-Determinata dal diritto cantonale
-
 21.3
 
 21.4
 21.5
 21.6
 21.7
-
 e)
 
+34
+35
+
 12
+
+* Impianto termico per la produzione
+di energia, con una potenza superiore a
+100 MWth
+* Centrale idroelettrica a bacino d’accumulazione, centrale idroelettrica a
+filo d’acqua nonché centrale elettrica
+ad accumulazione/pompaggio di più
+di 3 MW
 
 Impianto geotermico (compresi gli
 impianti che sfruttano il calore delle
 acque sotterranee) di più di 5 MWth
-Officina di produzione del gas, cokeria, impianto per l'idrogenazione del
+Officina di produzione del gas, cokeria, impianto per l’idrogenazione del
 carbone
 * Raffineria di petrolio
-Impianto per l'estrazione di petrolio,
+Impianto per l’estrazione di petrolio,
 gas naturale o carbone
 
+1a fase:
+procedura per il rilascio
+dell’autorizzazione di massima
+(art. 12 segg. legge federale del
+21 marzo 200334 sull’energia
+nucleare)
+2a fase:
+Procedura per il rilascio della licenza di
+costruzione (art. 15 segg. legge federale
+del 21 marzo 2003 sull’energia nucleare)
+Determinata dal diritto cantonale
 Esame plurifase:
-I. fase:
-procedura per il rilascio della concessione e) (art. 38 LF del 22 dic. 1916
-sull'utilizzazione delle forze idriche,
-RS 721.80)
-II. fase:
+1a fase:
+procedura per il rilascio della concessione e) (art. 38 LF del 22 dic. 191635
+sull’utilizzazione delle forze idriche)
+2a fase:
 determinata dal diritto cantonale e)
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
@@ -848,9 +858,12 @@ Determinata dal diritto cantonale
 In caso di impianti nei pressi di acque internazionali: procedura federale in una sola fase
 (art. 62 cpv. 1 LUFI; RS 721.80).
 
+RS 732.1
+RS 721.80
+
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
 
 22
 
@@ -866,31 +879,31 @@ Procedura
 
 Condotta ai sensi dell’articolo 1 della
 legge del 4 ott. 1963 sugli impianti di
-trasporto in condotta (RS 746.1), per
-la quale è necessaria una concessione
+trasporto in condotta (RS 746.1), per la
+quale è necessaria un’approvazione dei
+piani
 Linea aerea ad alta tensione o cavo
-interrato ad alta tensione, dimensionati per tensioni pari a 220 kV e più
+interrato ad alta tensione, dimensionati
+per tensioni pari a 220 kV e più
+Serbatoi per il deposito di gas, combustibili o carburanti, con una capacità
+superiore a 50 000 m3 di gas o 5000
+m3 di liquido in condizioni normali
+Deposito di carbone con una capacità
+superiore a 50 000 m3
 
 L’autorità di vigilanza approva i piani
 (art. 2 cpv. 1 LITC)
 
 22.2
-
 22.3
 
 22.4
 
 3
 
-Serbatoi per il deposito di gas, combustibili o carburanti, con una capacità superiore a 50 000 m3 di gas o
-5000 m3 di liquido in condizioni
-normali
-Deposito di carbone con una capacità
-superiore a 50 000 m3
-
 L’autorità competente approva i piani
 (art. 16 cpv. 1 della LF del 24 giugno
-1902 sugli impianti elettrici; RS 734.0)
+190236 sugli impianti elettrici)
 Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
@@ -907,12 +920,19 @@ Procedura
 
 Opere per regolare il livello o il deflusso delle acque di laghi naturali con
 una superficie media superiore a 0,5
-km2 e relative prescrizioni d'esercizio
-Opere d'ingegneria idraulica come:
+km2 e relative prescrizioni d’esercizio
+Opere d’ingegneria idraulica come:
 sbarramenti con dighe, arginamenti,
 correzioni, opere per il contenimento
 delle piene e di materiale alluvionale,
 con un preventivo superiore a 15 milioni di franchi
+
+Determinata dal diritto cantonale
+
+Riporto di più di 10 000 m3 di materiali in un lago
+Estrazione di più di 50 000 m3
+all’anno di ghiaia, sabbia e altri materiali da corsi d’acqua (esclusa l’estrazione annuale effettuata per motivi di
+sicurezza (piene)
 
 Determinata dal diritto cantonale
 
@@ -921,15 +941,13 @@ Determinata dal diritto cantonale
 30.3
 30.4
 
-Riporto di più di 10 000 m3 di materiali in un lago
-Estrazione di più di 50 000 m3
-all'anno di ghiaia, sabbia e altri materiali da corsi d'acqua (esclusa l'estrazione annuale effettuata per motivi di
-sicurezza (piene)
+36
 
 Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
-Determinata dal diritto cantonale
+
+RS 734.0
 
 13
 
@@ -937,7 +955,7 @@ Determinata dal diritto cantonale
 
 4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Smaltimento dei rifiuti
 
@@ -950,9 +968,16 @@ Procedura
 40.1
 40.2
 
-Impianto destinato al deposito definitivo di scorie radioattive
-Impianto per trattare o rendere innocui
-i combustibili nucleari o i residui radioattivi
+Depositi di scorie radioattive in strati
+geologici profondi
+Impianti nucleari per
+l’immagazzinamento intermedio di
+elementi di combustibile esausti e per
+il condizionamento o
+l’immagazzinamento intermedio di
+scorie radioattive
+
+Esame plurifase
 
 40.3
 
@@ -963,27 +988,16 @@ volume di più di 500 000 m3
 Discarica reattore
 Discarica per sostanze residue
 Impianti per la cernita, il trattamento,
-il riciclaggio o l'incenerimento di
+il riciclaggio o l’incenerimento di
 rifiuti, con una capacità superiore a
-1000 t all'anno
+1000 t all’anno
 Deposito temporaneo per più di 1000 t
 di rifiuti speciali sotto forma liquida o
 più di 5000 t sotto forma solida o
 semiliquida
-Impianto di depurazione delle acque
-di rifiuto con una capacità superiore a
+Impianto di depurazione delle acque di
+rifiuto con una capacità superiore a
 20 000 equivalenti-abitanti
-
-Esame plurifase:
-I. fase:
-procedura per il rilascio dell’autorizzazione di massima (art. 1 DF del 6 ott
-1978 concernente la legge sull’energia
-nucleare, RS 732.01)
-II. fase:
-procedura per il rilascio della licenza di
-costruire (art. 4 LF del 23 dic. 1959
-sull’energia nucleare, RS 732.0)
-Determinata dal diritto cantonale
 
 40.4
 40.5
@@ -996,24 +1010,18 @@ Determinata dal diritto cantonale
 
 5
 
-Tipo d’impianto
-
-50.1
-
-Piazza d'armi, di tiro e d'esercitazione
-dell'esercito
-Parco automobilistico dell'esercito
-(PAEs)
-Aerodromi militari
-Impianti e opere dell'esercito assimilabili a impianti descritti nel presente
-allegato
-Impianto di tiro a 300 m
-con più di 15 bersagli
-
-50.5
-
-14
-
+1a fase:
+procedura per il rilascio
+dell’autorizzazione di massima
+(art. 12 segg. legge federale del
+21 marzo 200337 sull’energia
+nucleare)
+2a fase:
+Procedura per il rilascio della licenza di
+costruzione (art. 15 segg. legge federale
+del 21 marzo 2003 sull’energia nucleare)
+Determinata dal diritto cantonale
+Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
@@ -1026,24 +1034,54 @@ Costruzioni e impianti militari
 
 N.
 
-50.2
-50.3
-50.4
-
-Determinata dal diritto cantonale
+Tipo d’impianto
 
 Procedura
+
+50.1
+
+Piazza d’armi, di tiro e d’esercitazione
+dell’esercito
+Parco automobilistico dell’esercito
+(PAEs)
+Aerodromi militari
+Impianti e opere dell’esercito assimilabili a impianti descritti nel presente
+allegato
 
 Il Dipartimento federale della difesa,
 della protezione della popolazione e
 dello sport approva i piani (art. 126
-cpv. 1 della legge militare; RS 510.10)
+cpv. 1 della legge militare del 3 feb.
+199538)
 
-Determinata dal diritto cantonale
+50.2
+50.3
+50.4
+
+37
+38
+
+14
+
+RS 732.1
+RS 510.10
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell'impatto sull'ambiente
+
+N.
+
+Tipo d’impianto
+
+Procedura
+
+50.5
+
+Impianto di tiro a 300 m
+con più di 15 bersagli
+
+Determinata dal diritto cantonale
 
 6
 
@@ -1053,16 +1091,14 @@ N.
 
 Tipo d’impianto
 
-Procedura
-
 60.1
 
 Funivia o sciovia
 – per la valorizzazione turistica di
 nuove regioni sciistiche e di nuove
-zone all'interno di regioni sciistiche
+zone all’interno di regioni sciistiche
 esistenti;
-– per l'allacciamento fra loro di
+– per l’allacciamento fra loro di
 regioni sciistiche
 
 60.2
@@ -1071,24 +1107,13 @@ Piste per veicoli a motore destinate a
 manifestazioni sportive
 Pista da sci che richiede una modificazione del terreno di più di 2000 m2,
 non valutata nella procedura per funivie o sciovie
-Impianto d'innevamento con superficie innevata superiore a 5 ha
+Impianto d’innevamento con superficie innevata superiore a 5 ha
 Stadio con tribune fisse per più di
 20 000 spettatori
 Parco di divertimenti con una superficie superiore a 75 000 m2 o una
 capacità superiore a 4000 visitatori al
 giorno
 Campi da golf con 9 o più buche
-
-a. Funivia
-Procedura per il rilascio della concessione federale (art. 2 O dell'8 nov.
-1978 sul rilascio della concessione
-agli impianti di trasporto a fune; RS
-743.11)
-b. Sciovia
-Procedura d'autorizzazione (art. 17 O
-del 22 mar. 1972 sulle funivie esenti
-dalla concessione federale e le sciovie, RS 743.21)
-Determinata dal diritto cantonale
 
 60.3
 
@@ -1100,6 +1125,22 @@ Determinata dal diritto cantonale
 
 7
 
+Procedura
+
+a.
+
+Funivia
+Procedura per il rilascio della
+concessione federale (art. 2 O
+dell’8 nov. 197839 sul rilascio
+della concessione agli impianti
+di trasporto a fune)
+b. Sciovia
+Procedura d’autorizzazione (art.
+17 O del 22 mar. 197240 sulle
+funivie esenti dalla concessione
+federale e le sciovie)
+Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
@@ -1123,38 +1164,23 @@ Procedura
 Determinata dal diritto cantonale
 
 70.2
-70.3
-70.4
-70.5
 
-70.6
+39
+40
 
 alluminio
 Acciaieria
-Impianto per la lavorazione di metalli
-non ferrosi
-Impianto per il pretrattamento e la
-fusione di rottami metallici e ferraglia
-Impianto per la sintesi di prodotti chimici, con una superficie d'esercizio
-superiore a 5000 m2 o una capacità di
-produzione superiore a 1000 t all'anno
-Impianto per la lavorazione di prodotti
-chimici, con una superficie d'esercizio
-superiore a 5000 m2 o con una capacità di produzione superiore a 10 000 t
-all'anno
 
 Determinata dal diritto cantonale
-Determinata dal diritto cantonale
-Determinata dal diritto cantonale
-Determinata dal diritto cantonale
 
-Determinata dal diritto cantonale
+RS 743.11
+RS 743.21
 
 15
 
 814.011
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 N.
 
@@ -1162,33 +1188,50 @@ Tipo d’impianto
 
 Procedura
 
-70.7
+70.3
 
+Impianto per la lavorazione di metalli
+non ferrosi
+Impianto per il pretrattamento e la
+fusione di rottami metallici e ferraglia
+Impianto per la sintesi di prodotti chimici, con una superficie d’esercizio
+superiore a 5000 m2 o una capacità di
+produzione superiore a 1000 t all’anno
+Impianto per la lavorazione di prodotti
+chimici, con una superficie d’esercizio
+superiore a 5000 m2 o con una capacità di produzione superiore a 10 000 t
+all’anno
 Deposito di prodotti chimici con una
 capacità di deposito superiore a 1000 t
 Fabbrica di esplosivi e di munizioni
 Macello e azienda per la lavorazione
-delle carni, con una capacità di produzione superiore a 5000 t all'anno
+delle carni, con una capacità di produzione superiore a 5000 t all’anno
 Cementificio
-Vetreria, con una capacità di produzione superiore a 30 000 t all'anno
+Vetreria, con una capacità di produzione superiore a 30 000 t all’anno
 Fabbrica di cellulosa, con una
 capacità di produzione superiore a
-50 000 t all'anno
-Impianto per la produzione e la lavorazione dell'amianto e di prodotti
+50 000 t all’anno
+Impianto per la produzione e la lavorazione dell’amianto e di prodotti
 contenenti amianto
 Fabbrica di pannelli di masonite
 Altri impianti il cui flusso dei gas non
 trattati (in caso di non funzionamento
 del sistema di lavaggio dei gas), con
-regime massimo d'esercizio, superi i
-valori limite dell'ordinanza contro l'inquinamento atmosferico
-a) di più di 20 volte per le sostanze
-secondo la cifra 5 dell'allegato 1
+regime massimo d’esercizio, superi i
+valori limite dell’ordinanza contro l’inquinamento atmosferico
+a) di più di 20 volte per le sostanze secondo la cifra 5
+dell’allegato 1
 b) di più di 100 volte per le altre
-sostanze dell'allegato 1
+sostanze dell’allegato 1
 
 Determinata dal diritto cantonale
 
+70.4
+70.5
+
+70.6
+
+70.7
 70.8
 70.9
 70.10
@@ -1198,6 +1241,13 @@ Determinata dal diritto cantonale
 70.14
 70.15
 
+16
+
+Determinata dal diritto cantonale
+Determinata dal diritto cantonale
+
+Determinata dal diritto cantonale
+
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
@@ -1206,6 +1256,11 @@ Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
+Determinata dal diritto cantonale
+
+814.011
+
+Esame dell'impatto sull'ambiente
 
 8
 
@@ -1219,38 +1274,17 @@ Procedura
 
 80.1
 
-Miglioramento fondiario generale,
-cioè raggruppamento parcellare di più
-di 400 ha o accompagnato da misure
-tecniche a fini agricoli, come l'irrigazione o il drenaggio di più di 20 ha di
+Miglioramento fondiario generale, cioè
+raggruppamento parcellare di più di
+400 ha o accompagnato da misure
+tecniche a fini agricoli, come l’irrigazione o il drenaggio di più di 20 ha di
 terre agricole o accompagnato da modificazioni del terreno di più di 5 ha,
 come pure progetti di bonifica agraria
 generale di più di 400 ha
 Progetti generali di raggruppamento
 forestale e progetti di allacciamento
-forestale che interessano un'area superiore a 400 ha (in base al perimetro
+forestale che interessano un’area superiore a 400 ha (in base al perimetro
 dello studio preliminare)
-
-Determinata dal diritto cantonale
-
-80.2
-
-16
-
-Determinata dal diritto cantonale
-
-814.011
-
-Esame dell’impatto sull’ambiente
-
-N.
-
-Tipo d’impianto
-
-Procedura
-
-80.3
-
 Cava di ghiaia, sabbia o pietre e altre
 aziende d’estrazione di materiali non
 destinati alla produzione di energia,
@@ -1259,7 +1293,8 @@ superiore a 300 000 m3
 Impianto per l’allevamento di bestiame
 da reddito con più di
 – 125 posti per bestiame grosso
-(tranne stalle per alpeggio) oppure
+(tranne stalle per alpeggio)
+oppure
 – 100 posti per vitelli da ingrasso
 oppure
 – 75 posti per scrofe madri
@@ -1270,46 +1305,66 @@ oppure
 – 6000 posti per polli da ingrasso
 oppure
 – 1500 posti per tacchini da ingrasso
-Centro commerciale con una superficie di vendita superiore a 5 000 m2
+Centro commerciale con una superficie
+di vendita superiore a 5 000 m2
 Piazza per il trasbordo di merci e centro di distribuzione, con superficie di
 deposito superiore a 20 000 m2
-Impianti di radiocomunicazioni fissi
-26 (soltanto impianti di trasmissione)
-con una potenza irradiata pari o
-superiore a 500 kW
-Aziende in cui, mediante organismi
-geneticamente modificati o patogeni,
-viene eseguita un’attività della classe
-3 o 4 secondo l’ordinanza del 25 agosto 199927 sull’impiego confinato
 
 Determinata dal diritto cantonale
+
+80.2
+
+80.3
 
 80.4
 
 80.6
-80.7
 
-80.8
+Determinata dal diritto cantonale
 
-26
-27
+Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
 
 Determinata dal diritto cantonale
 Determinata dal diritto cantonale
-Determinata dal diritto cantonale
-
-Secondo il diritto cantonale
-
-Vedi l'O del 6 ott. 1997 sulla gestione delle frequenze e sulle concessioni di
-radiocomunicazione (RS 784.101.2).
-RS 814.912
 
 17
 
 814.011
 
+Protezione dell'equilibrio ecologico
+
+N.
+
+Tipo d’impianto
+
+Procedura
+
+80.7
+
+Impianti di radiocomunicazioni fissi41
+
+Determinata dal diritto cantonale
+
+80.8
+
+41
+42
+
 18
 
-Protezione dell’equilibrio ecologico
+(soltanto impianti di trasmissione) con
+una potenza irradiata pari o superiore a
+500 kW
+Aziende in cui, mediante organismi
+geneticamente modificati o patogeni,
+viene eseguita un’attività della classe 3
+o 4 secondo l’ordinanza del 25 agosto
+199942 sull’impiego confinato
+
+Secondo il diritto cantonale
+
+Per le definizioni vedi l'art. 2 dell’O del 6 ott. 1997 sulla gestione delle frequenze e sulle
+concessioni di radiocomunicazione (RS 784.101.2).
+RS 814.912
