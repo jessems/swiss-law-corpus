@@ -4,8 +4,8 @@ sr: "142.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859"
 title: "Ordonnance du 23 novembre 1994 sur le Registre central des étrangers (Ordonnance RCE)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050101-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le Registre central des étrangers
 142.215
 
 (Ordonnance RCE)
-du 23 novembre 1994 (Etat le 7 décembre 2004)
+du 23 novembre 1994 (Etat le 22 mars 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 22b à 22g, ainsi que 25b et 25c, de la loi fédérale du 26 mars 1931
@@ -63,8 +63,8 @@ RS 142.20
 2
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 3
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du ...
-2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
 modification dans tout le présent texte.
 4
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
@@ -75,8 +75,6 @@ circulation des personnes (RS 142.203).
 RS 0.142.112.681
 7
 RS 0.632.31
-
-1
 
 Amitié. Etablissement. Séjour
 
@@ -235,6 +233,8 @@ courte durée ou de séjour.
 17
 18
 
+3
+
 Introduite par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
 Nouvelle teneur selon l’art. 35 ch. 3 de l’O du 22 mai 2002 sur l’introduction de la libre
 circulation des personnes (RS 142.203).
@@ -245,8 +245,6 @@ RS 823.20
 Introduite par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Introduite par le ch. II 3 de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 1569).
-
-3
 
 Amitié. Etablissement. Séjour
 
@@ -388,6 +386,8 @@ dure d’appel:
 27
 28
 
+5
+
 a.
 
 à la Centrale de compensation de l’assurance-vieillesse et survivants pour la
@@ -407,8 +407,6 @@ RS 823.21
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Abrogée par le ch. 4 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
 (RO 2004 4813).
-
-5
 
 Amitié. Etablissement. Séjour
 
@@ -518,12 +516,12 @@ dans la mesure du possible, la personne concernée sera auparavant invitée à s
 37
 38
 
+7
+
 RS 823.20
 RS 823.201
 Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Abrogés par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-
-7
 
 Amitié. Etablissement. Séjour
 
@@ -654,9 +652,9 @@ fins de planification et à des fins scientifiques.
 
 42
 
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
-
 9
+
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
 
 Amitié. Etablissement. Séjour
 
@@ -772,13 +770,13 @@ ne doivent être accessibles aux utilisateurs du RCE que dans ce but et pour le 
 46
 47
 
+11
+
 Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
 Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194). Nouvelle teneur selon le
 ch. 4 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4813).
-
-11
 
 Amitié. Etablissement. Séjour
 
@@ -874,9 +872,9 @@ La présente ordonnance entre en vigueur le 1er janvier 1995.
 
 54
 
-[RO 1982 1906, 1990 1591 ch. I 2, 1993 2012]
-
 13
+
+[RO 1982 1906, 1990 1591 ch. I 2, 1993 2012]
 
 Amitié. Etablissement. Séjour
 
@@ -893,7 +891,7 @@ A2:
 A3:
 A4:
 
-A5
+A5:
 B:
 B1:
 B2:
@@ -904,16 +902,17 @@ En blanc:
 
 Consulter
 Consulter: limité aux personnes dont les conditions d’entrée et de
-présence en Suisse ont été réglées par les autorités de police des
-étrangers ainsi qu’aux personnes faisant l’objet de rapports de
-contrôle à la frontière
+présence en Suisse ont été réglées par les autorités compétentes en
+matière d’étrangers ainsi qu’aux personnes faisant l’objet de
+rapports de contrôle à la frontière
 Consulter: limité aux personnes sanctionnées d’une mesure
 d’éloignement
 Consulter: limité à la procédure en matière d’octroi de visas
 Consulter: limité aux personnes dont les conditions d’entrée et de
-présence en Suisse ont été réglées par les autorités de police des
-étrangers, aux personnes faisant l’objet d’un rapport de contrôle à la
-frontière ainsi qu’à la procédure en matière d’octroi de visas
+présence en Suisse ont été réglées par les autorités compétentes en
+matière d’étrangers, aux personnes faisant l’objet d’un rapport de
+contrôle à la frontière ainsi qu’à la procédure en matière d’octroi de
+visas
 Questions relatives aux travailleurs détachés
 Traiter
 Consulter. Traiter: exclusivement dans le contexte de rapports de
@@ -955,8 +954,7 @@ Office fédéral des migrations
 Registre central des étrangers
 Collaborateurs spécialisés domaine des étrangers
 
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4813).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1321).
 
 Registre central des étrangers
 
@@ -975,16 +973,19 @@ internationale
 Office fédéral de la police
 Service des étrangers
 Police judiciaire fédérale
-Bureau central national Interpol, Permanence 24h/24h, Centrale
-d’engagement PJF, Section des documents d’identité et des recherches de personnes disparues, AFIS Services
-Section RIPOL
-Autorités cantonales, régionales et communales de police des
-étrangers, police des étrangers de la Principauté de Liechtenstein
+Bureau central national INTERPOL, Centrale d’engagement, Section
+Documents d’identité et recherches de personnes disparues,
+AFIS/DNA Services
+Section Recherches RIPOL
+Autorités cantonales, régionales et communales compétentes en
+matière d’étrangers, police des étrangers de la Principauté de
+Liechtenstein
 Représentations suisses à l’étranger
-Police cantonale de Berne, Service des étrangers et des naturalisations du canton de Berne
+Police cantonale de Berne, Service des étrangers et des
+naturalisations du canton de Berne
 Service des recours du DFJP
 
-OFP:
+Fedpol:
 – I:
 – II:
 – III:
@@ -1216,6 +1217,7 @@ Catalogue des données
 Amitié. Etablissement. Séjour
 
 A4
+A
 
 A4
 A4
@@ -1272,7 +1274,7 @@ A
 
 I
 
-OFP
+Fedpol
 
 A
 A
@@ -1492,10 +1494,6 @@ B
 
 B
 
-* B
-
-B
-
 A
 
 B
@@ -1522,8 +1520,6 @@ B
 
 B
 B
-
-A
 
 B
 B
@@ -1541,8 +1537,6 @@ B
 B
 
 III
-
-A1
 
 B3
 B3
@@ -1563,8 +1557,6 @@ A
 A
 
 IV
-
-B
 
 B
 B
@@ -1594,8 +1586,6 @@ I
 B
 
 B
-
-B
 B
 B
 
@@ -1608,8 +1598,6 @@ B
 
 B
 B
-
-B1
 
 B1
 B1
@@ -1644,10 +1632,6 @@ ODM
 
 Accès et champs de données EVA
 
-3. Documents de voyage
-Genre de la pièce de
-légitimation
-
 2. Adresses
 Adresse en Suisse
 Commune de résidence
@@ -1658,10 +1642,10 @@ Adresse valable à partir du
 Adresse à l’étranger ou en
 Suisse du travailleur détaché
 
-Le conjoint est suisse.
+Le conjoint est suisse
 Permis pour étrangers des
 parents
-L’un des parents est suisse.
+L’un des parents est suisse
 Noms et prénoms des parents
 Nom, prénom, date de
 naissance des enfants
@@ -1676,8 +1660,6 @@ Champ de données du RCE
 Registre central des étrangers
 
 A4
-
-A4
 A4
 A4
 
@@ -1688,8 +1670,6 @@ A4
 A4
 
 CP
-
-B3
 
 B2
 B2
@@ -1706,8 +1686,6 @@ SEN
 Berne
 
 A
-
-A
 A
 A
 
@@ -1719,9 +1697,7 @@ A
 
 I
 
-OFP
-
-A
+Fedpol
 
 A
 A
@@ -1734,8 +1710,6 @@ A
 A
 
 II
-
-A
 
 A
 A
@@ -1760,8 +1734,6 @@ A2
 IV
 
 A
-
-A
 A
 A
 
@@ -1780,8 +1752,6 @@ SR/
 DFJP
 
 A
-
-A
 A
 A
 
@@ -1798,8 +1768,6 @@ CC/
 CSC
 
 B4
-
-B4
 B4
 B4
 
@@ -1810,8 +1778,6 @@ B4
 *
 
 RSE
-
-B4
 
 B4
 B4
@@ -1830,8 +1796,6 @@ A
 A
 
 CRA
-
-A
 
 A
 A
@@ -1856,50 +1820,9 @@ COM
 *
 
 B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-* B
-
-* B
-* B
-
-* B
-* B
-
-B
-
-* B
-
 B
 B
 B
-B
-
-A
-B
-
-B
-B
-B
-B
-
-B
-* B
 
 *
 *
@@ -1907,30 +1830,63 @@ B
 *
 
 A
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+* B
+
+B
+
+B
+* B
+
+* B
+* B
+
+* B
+* B
+
+B
+B
+B
+B
+
+B
+
+* B
+
+A
+A
+
+A
+A
+
+A
+A
 
 A
 
 A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
 
 A
 A
 A
+A
+
 A
 
 III
-
-B3
 
 B3
 
@@ -1944,13 +1900,11 @@ A1
 A1
 A1
 
+A1
+
 IV
 
 B
-
-B
-
-B
 B
 
 B
@@ -1967,6 +1921,8 @@ B
 B
 B
 B
+B
+
 B
 
 *
@@ -1978,8 +1934,6 @@ I
 A
 
 A
-
-A
 A
 
 A
@@ -1992,9 +1946,7 @@ B
 B
 B
 
-A4
-
-B1
+B
 
 B1
 B1
@@ -2013,6 +1965,8 @@ B1
 B1
 B1
 B1
+B1
+
 B1
 
 *
@@ -2040,23 +1994,22 @@ Accès et champs de données EVA
 Pays limitrophe
 Représentation suisse à
 l’étranger
-Décision d’entrée valable à
-partir du/jusqu’au
+Décision d’entrée valable
+à partir du/jusqu’au
 Durée de séjour prévue
-Nombre des membres de la
-famille faisant partie du
-voyage
+Nombre des membres
+de la famille faisant partie
+du voyage
 Profession
-Conditions d’entrée en
-Suisse
+Conditions d’entrée
+en Suisse
 Durée de séjour demandée
-Couverture des frais de
-séjour
-Hôte/partenaire en affaires
-(nom, adresse)
-Déclaration de garantie
-oui/non
+Couverture des frais
+de séjour
 
+3. Documents de voyage
+Genre de la pièce
+de légitimation
 Autorité émettrice
 Date de délivrance
 Durée de validité
@@ -2077,9 +2030,9 @@ A4
 A4
 A4
 
-CP
+A4
 
-B3
+CP
 
 B3
 B3
@@ -2098,12 +2051,12 @@ B3
 B3
 B3
 
+B3
+
 SEN
 Berne
 
 A4
-
-A4
 A4
 
 A4
@@ -2115,13 +2068,13 @@ A4
 A
 A
 A
+A
+
 A
 
 I
 
-OFP
-
-A4
+Fedpol
 
 A4
 A4
@@ -2135,6 +2088,8 @@ A4
 A
 A
 A
+A
+
 A
 
 II
@@ -2150,6 +2105,8 @@ A4
 A
 A
 A
+A
+
 A
 
 III
@@ -2172,6 +2129,8 @@ A
 A
 A
 
+A
+
 SR/
 DFJP
 
@@ -2189,13 +2148,11 @@ A
 A
 A
 
+A
+
 CC/
 CSC
 
-A3
-
-B4
-
 B4
 B4
 
@@ -2212,16 +2169,14 @@ B4
 B4
 B4
 B4
+B4
+
 B4
 
 *
 
 RSE
 
-A3
-
-B4
-
 B4
 B4
 
@@ -2238,6 +2193,8 @@ B4
 B4
 B4
 B4
+B4
+
 B4
 
 *
@@ -2247,8 +2204,6 @@ DFAE
 CRA
 
 A4
-
-A4
 A4
 
 A4
@@ -2260,6 +2215,8 @@ A4
 A
 A
 A
+A
+
 A
 
 OFJ
@@ -2279,48 +2236,27 @@ B
 B
 
 B
-B
-A
-B
 
 * B
 * B
 
 * B
+
+B
+
+B
+
+* B
 * B
 
-*
-*
-*
-*
+B
 
-B
-B
-A
-B
+* B
 
 A
 B
 B
 B
-
-B
-
-B
-
-A
-B
-B
-B
-
-B
-
-* B
-
-*
-*
-*
-*
 
 B
 B
@@ -2329,8 +2265,23 @@ B
 * B
 
 A
-A
-A
+B
+B
+B
+
+B
+
+* B
+
+*
+*
+*
+*
+
+B
+
+B
+
 A
 
 A
@@ -2349,18 +2300,21 @@ A
 A
 
 A
+A
+
+A
+
 A
 
 III
 
 B3
 
+B3
+
 IV
 
 B
-B
-A
-B
 
 B
 B
@@ -2377,6 +2331,10 @@ B
 B
 
 B
+B
+
+B
+
 B
 
 *
@@ -2387,26 +2345,29 @@ I
 
 A
 
+A
+
+B1
+
 B1
 B1
+
+B1
+B1
+
+B1
+B1
+B1
+
+B1
+
+B1
+
+B1
+B1
+
 A4
-B1
 
-B1
-B1
-
-B1
-B1
-
-B1
-B1
-B1
-
-B1
-
-B1
-
-B1
 B1
 
 *
@@ -2430,6 +2391,10 @@ ODM
 
 Accès et champs de données EVA
 
+Hôte/partenaire en affaires
+(nom, adresse)
+Déclaration de garantie
+oui/non
 Garant (nom/adresse)
 Date de délivrance de la
 déclaration de garantie
@@ -2448,21 +2413,14 @@ Numéro du billet d’avion
 Avis temporaire de
 transmission
 Genre de visa
-Subdivision du genre de
-visa
+Subdivision du genre
+de visa
 Type de visa
-But du visa
-Numéro du visa
-Données complémentaires
-concernant le visa
 
 Champ de données du RCE
 
 Registre central des étrangers
 
-A4
-A4
-A4
 A4
 
 A4
@@ -2472,9 +2430,6 @@ A4
 
 CP
 
-B3
-B3
-A3
 B3
 
 B3
@@ -2493,36 +2448,33 @@ B3
 B3
 B3
 
+B3
+
 SEN
 Berne
 
 A4
-A4
+
 A4
 A4
 
-A4
 A4
 
 A4
 
 I
 
-OFP
+Fedpol
+
+A4
 
 A4
 A4
-A4
-A4
 
-A4
 A4
 
 II
 
-A4
-A4
-A4
 A4
 
 A4
@@ -2535,9 +2487,6 @@ III
 IV
 
 A
-A
-
-A
 
 SR/
 DFJP
@@ -2546,25 +2495,26 @@ CC/
 CSC
 
 B4
+
 B4
+B4
+
+B4
+B4
+
+B4
+B4
+B4
+
+B4
+
+B4
+
+B4
+B4
+
 A3
-B4
 
-B4
-B4
-
-B4
-B4
-
-B4
-B4
-B4
-
-B4
-
-B4
-
-B4
 B4
 
 *
@@ -2572,9 +2522,6 @@ B4
 RSE
 
 B4
-B4
-A3
-B4
 
 B4
 B4
@@ -2592,6 +2539,10 @@ B4
 B4
 
 B4
+B4
+
+A3
+
 B4
 
 *
@@ -2601,11 +2552,10 @@ DFAE
 CRA
 
 A4
-A4
+
 A4
 A4
 
-A4
 A4
 
 A4
@@ -2617,6 +2567,8 @@ COM
 142.215
 
 B
+
+B
 B
 
 B
@@ -2626,6 +2578,8 @@ B
 B
 B
 B
+
+* B
 
 * B
 * B
@@ -2647,13 +2601,7 @@ B
 B
 
 B
-B
 
-B
-
-B
-
-B
 B
 
 Accès et champs de données EVA
@@ -2671,21 +2619,9 @@ B
 B
 
 B
+A
+B
 
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
 A
 
 A
@@ -2693,12 +2629,24 @@ A
 A
 A
 
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
 A
 
 III
-
-A
-A
 
 A
 
@@ -2710,9 +2658,6 @@ B3
 IV
 
 B
-B
-
-B
 
 B
 
@@ -2730,6 +2675,10 @@ B
 B
 B
 
+B
+
+B
+A
 B
 
 *
@@ -2739,17 +2688,14 @@ II
 I
 
 A
+
+A
+
+A
 B
 
 A
 
-A
-
-A
-B
-
-A
-
 A4
 A4
 
@@ -2764,6 +2710,10 @@ B1
 B1
 B1
 
+B1
+
+B1
+A4
 B1
 
 *
@@ -2786,19 +2736,23 @@ Partenaires de l’ODM
 ODM
 
 * B
+* A
+* B
 
 5. Séjour en Suisse et départ
 pour l’étranger
 Genre de permis
-Date effective d’entrée en
-Suisse
+Date effective d’entrée
+en Suisse
 Date déterminante pour
 l’autorisation d’établissement
 Date du changement
 d’autorisation
-Motif de la date déterminante
-Date de l’annonce
 
+But du visa
+Numéro du visa
+Données complémentaires
+concernant le visa
 Nombre de jours
 maximum du séjour
 Durée de validité du visa
@@ -2828,6 +2782,10 @@ A4
 
 A4
 
+A4
+A4
+A4
+
 CP
 
 A
@@ -2844,6 +2802,10 @@ B3
 B3
 B3
 
+B3
+
+B3
+A3
 B3
 
 SEN
@@ -2864,9 +2826,13 @@ A4
 
 A4
 
+A4
+A4
+A4
+
 I
 
-OFP
+Fedpol
 
 A
 
@@ -2883,6 +2849,10 @@ A4
 A4
 A4
 
+A4
+
+A4
+A4
 A4
 
 II
@@ -2899,6 +2869,10 @@ A4
 
 A4
 
+A4
+A4
+A4
+
 III
 
 A
@@ -2907,10 +2881,10 @@ A
 IV
 
 A
-A
 
 A
 
+A
 A
 
 A
@@ -2921,9 +2895,6 @@ A
 
 SR/
 DFJP
-
-A
-A
 
 A
 
@@ -2950,6 +2921,10 @@ B4
 
 B4
 
+B4
+A3
+B4
+
 *
 
 RSE
@@ -2967,11 +2942,13 @@ B4
 
 B4
 
+B4
+A3
+B4
+
 *
 
 DFAE
-
-A
 
 A
 
@@ -2998,6 +2975,10 @@ A4
 
 A4
 
+A4
+A4
+A4
+
 OFJ
 
 COM
@@ -3009,10 +2990,6 @@ COM
 *
 
 A
-
-A
-
-A
 A
 A
 A
@@ -3063,6 +3040,8 @@ A
 A
 A
 
+A
+A
 A1
 
 B3
@@ -3075,6 +3054,8 @@ B
 B
 B
 
+A
+A
 A
 
 IV
@@ -3082,14 +3063,16 @@ IV
 A
 
 B
+B
+B
 
+B
+B
 B
 
 III
 
 B
-
-B
 B
 B
 
@@ -3108,6 +3091,8 @@ B
 B
 A
 
+B
+B
 B
 
 *
@@ -3129,9 +3114,12 @@ B
 B
 A
 
+A
+B
 B
 
-A4
+A
+A
 
 A3
 A4
@@ -3159,6 +3147,8 @@ ODM
 
 Accès et champs de données EVA
 
+Motif de la date déterminante
+Date de l’annonce
 Autorisation valable à
 *
 partir du/jusqu’au
@@ -3180,25 +3170,21 @@ Annonce d’une demande
 d’asile (date)
 Date de l’admission provisoire
 Numéro du centre d’accueil
-Indication concernant une
-«Action»
-Mention indiquant que la
-décision d’entrée est valable
-comme autorisation
+Indication concernant
+une «Action»
 
 Champ de données du RCE
 
 Registre central des étrangers
 
-A4
+A
+A
 
 A4
 
 A4
 
 CP
-
-A1
 
 A
 A
@@ -3214,6 +3200,7 @@ SEN
 Berne
 
 A
+A
 
 A
 
@@ -3223,8 +3210,9 @@ A
 
 I
 
-OFP
+Fedpol
 
+A
 A
 
 A
@@ -3235,6 +3223,7 @@ A
 
 II
 
+A
 A
 
 A
@@ -3251,20 +3240,20 @@ A
 IV
 
 A
-
 A
 A
-A
-A
-A
-A
-
-A
-
 A
 A
 A
 
+A
+
+A
+A
+A
+
+A
+A
 A
 
 SR/
@@ -3283,6 +3272,8 @@ A
 A
 A
 
+A
+A
 A
 
 CC/
@@ -3316,9 +3307,9 @@ A
 
 A
 
-CRA
-
 A
+
+CRA
 
 A
 
@@ -3332,160 +3323,7 @@ COM
 
 142.215
 
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-7. Activité lucrative
-Activité exercée
-Position dans la profession
-Prise et cessation d’emploi
-Pays de travail
-Activité lucrative secondaire
-
 22
-
-A
-A
-B
-A
-
-A
-A
-B
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-
-III
-
-B3
-B3
-B3
-A
-B3
-
-IV
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-A
-
-*
-
-II
-
-I
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-B
-A
-
-B
-B
-
-B1
-
-*
-
-OCF
-
-PE
-
-OCT
-
-Partenaires de l’ODM
-*
-
-*
-
-*
-
-*
-
-ODM
 
 6. Décisions préalables en
 fonction du marché du
@@ -3506,34 +3344,66 @@ Etat du traitement
 Motif
 Référence de la firme
 
+Mention indiquant que la
+décision d’entrée est valable
+comme autorisation
+
 Champ de données du RCE
 
 Amitié. Etablissement. Séjour
 
-A4
+B
+B
 
-CP
+A
+A
+B
+A
 
-B2
+B
+B
+B
+B
+B
+B
+B
 
-SEN
-Berne
+A
+A
+B
+A
+
+B
+B
+B
+B
+B
+B
+B
 
 A
 
-I
-
-OFP
+B
+B
 
 A
 
-II
+B
+B
+B
+B
+B
+B
+B
 
+A
+A
+A
+
+A
 A
 
 III
-
-A2
 
 IV
 
@@ -3542,204 +3412,15 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
 A
 A
 
 A
 A
 A
-
 A
-A
-
-SR/
-DFJP
-
-A
-A
-A
-A
-A
-
-CC/
-CSC
-
-B4
-
-*
-
-RSE
-
-B4
-
-*
-
-DFAE
-
-A
-A
-
-A
-A
-
-CRA
-
-A
-
-OFJ
-
-A5
-A5
-A5
-
-COM
-
-142.215
-
-23
-
-9. Mesures de renvoi et
-d’éloignement
-Date de la notification
-Valable à partir du
-Valable jusqu’au
-Abrogée le
-Motifs
-
-8. Entreprises,
-établissements
-Numéro REE
-Nom de la firme
-Adresse
-Agglomération
-Groupe économique
-Commune de travail
-Annoncé à l’OFS
-Dernière mutation (utilisateur,
-date)
-Pays (code)
-Numéro collectif d’entreprise
-Nombre maximum de
-danseuses par établissement
-
-Nombre d’heures de travail
-par semaine
-Lieu de détachement (NPA)
-
-Champ de données du RCE
-
-Registre central des étrangers
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-A
-A
-
-B
-
-A
-B
-B
-B
-B
-B
-B
-A
-
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-III
-
-A
-A
-A
-A
-A
-
-B3
-B3
-
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-
-A
-
-IV
 
 B
-B
-B
-B
-B
-
-B
-B
-A
-
-A
-B
-B
-B
-B
-B
-A
 A
 
 B
@@ -3750,28 +3431,22 @@ II
 
 I
 
-B
-B
+A
+A
+A
+A
+A
+A
 A
 
 A
-B
-B
-B
-B
-B
 A
+B
 A
 
 B
+B
 
-B2
-B2
-B2
-B2
-B2
-
-A4
 A4
 
 *
@@ -3794,17 +3469,9 @@ Partenaires de l’ODM
 ODM
 
 A4
-A4
 
 CP
 
-B2
-B2
-B2
-B2
-B2
-
-A1
 A1
 
 SEN
@@ -3812,32 +3479,17 @@ Berne
 
 A
 
-A
-A
-
 I
 
-OFP
+Fedpol
 
-A
-
-A
 A
 
 II
 
 A
 
-A
-A
-
 III
-
-A2
-A2
-A2
-A2
-A2
 
 IV
 
@@ -3846,6 +3498,279 @@ A
 A
 A
 A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+SR/
+DFJP
+
+CC/
+CSC
+*
+
+RSE
+*
+
+DFAE
+
+CRA
+
+A
+
+OFJ
+
+COM
+
+142.215
+
+23
+
+8. Entreprises,
+établissements
+Numéro REE
+Nom de la firme
+Adresse
+Agglomération
+Groupe économique
+Commune de travail
+Annoncé à l’OFS
+Dernière mutation (utilisateur,
+date)
+Pays (code)
+Numéro collectif d’entreprise
+Nombre maximum de
+danseuses par établissement
+
+7. Activité lucrative
+Activité exercée
+Position dans la profession
+Prise et cessation d’emploi
+Pays de travail
+Activité lucrative secondaire
+Nombre d’heures de travail
+par semaine
+Lieu de détachement (NPA)
+Etat de la procédure d’annonce
+
+Champ de données du RCE
+
+Registre central des étrangers
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+B
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+III
+
+B3
+B3
+
+A
+B3
+B3
+B3
+B3
+B3
+A
+A
+
+B3
+B3
+B3
+A
+B3
+A
+
+IV
+
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+*
+
+II
+
+I
+
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A4
+A4
+
+A
+
+A
+
+A4
+A4
+
+A4
+
+CP
+
+B1
+
+*
+
+OCF
+
+PE
+
+OCT
+
+Partenaires de l’ODM
+*
+
+*
+
+*
+
+*
+
+ODM
+
+A1
+A1
+
+B2
+
+SEN
+Berne
+
+A
+A
+
+A
+
+A
+
+I
+
+Fedpol
+
+A
+A
+
+A
+
+A
+
+II
+
+A
+A
+
+A
+
+A
+
+III
+
+A
+
+A2
+
+IV
 
 A
 A
@@ -3859,6 +3784,11 @@ A
 A
 A
 
+A
+A
+A
+A
+A
 A
 
 SR/
@@ -3877,12 +3807,23 @@ A
 A
 
 A
+A
+A
+A
+A
+A
 
 CC/
 CSC
+
+B4
+
 *
 
 RSE
+
+B4
+
 *
 
 DFAE
@@ -3894,12 +3835,17 @@ A
 A
 
 A
+A
+A
+
+A
+A
 
 CRA
 
 A
-
 A
+
 A
 
 OFJ
@@ -3918,6 +3864,10 @@ A5
 
 A5
 
+A5
+A5
+A5
+
 COM
 
 142.215
@@ -3926,22 +3876,6 @@ COM
 
 *
 
-A
-
-A
-A
-A
-A
-A
-
-B
-
-B
-B
-B
-B
-B
-
 B
 
 B
@@ -3957,6 +3891,16 @@ B
 B
 B
 
+* B
+* B
+
+B
+B
+B
+B
+B
+B
+B
 B
 B
 
@@ -3964,19 +3908,11 @@ B
 B
 B
 B
-
 B
 B
 B
 B
-
-A
-A
-A
-A
-A
-
-A
+B
 
 A
 A
@@ -3987,6 +3923,11 @@ A
 A
 A
 
+A
+A
+A
+A
+A
 A
 A
 A
@@ -3994,11 +3935,6 @@ A
 
 III
 
-A
-A
-
-A
-
 A1
 A1
 
@@ -4008,6 +3944,11 @@ A
 A
 A
 
+A
+A
+A
+A
+A
 A
 A
 A
@@ -4017,14 +3958,6 @@ IV
 
 A
 A
-A
-A
-A
-
-A
-
-A
-A
 
 B
 
@@ -4032,6 +3965,11 @@ B
 B
 B
 
+B
+B
+B
+B
+B
 B
 B
 B
@@ -4048,14 +3986,6 @@ A
 
 B1
 B1
-B1
-B1
-B1
-
-B1
-
-B1
-B1
 
 B2
 
@@ -4063,6 +3993,11 @@ B2
 B2
 B2
 
+B2
+B2
+B2
+B2
+B2
 B2
 B2
 B2
@@ -4089,21 +4024,19 @@ ODM
 
 Accès et champs de données EVA
 
-10. Refoulements à la
-frontière
-Numéro du poste-frontière *
+10. Refoulements à
+la frontière
+Numéro du poste-frontière
 Désignation du poste
-*
 frontière/fonctionnaire
-Lieu du franchissement de la
-frontière
-Entrée/sortie/sur le terrain
-Moyens de transport
-Motifs
-Motif de la rétention
-Franchissement de la frontière
-observé par/non observé
 
+9. Mesures de renvoi et
+d’éloignement
+Date de la notification
+Valable à partir du
+Valable jusqu’au
+Abrogée le
+Motifs
 Branche économique
 Demande du
 Délai de départ
@@ -4122,18 +4055,13 @@ Amitié. Etablissement. Séjour
 A1
 A1
 
-A1
+A
 
-A1
-A1
+A
+A
 
 CP
 
-A1
-A1
-
-A1
-
 A
 A
 
@@ -4143,6 +4071,11 @@ B2
 B2
 B2
 
+B2
+B2
+B2
+B2
+B2
 B2
 B2
 B2
@@ -4155,11 +4088,12 @@ A
 A
 
 A
-
 A
 A
 
 A
+A
+
 A
 
 A
@@ -4167,13 +4101,12 @@ A
 
 I
 
-OFP
+Fedpol
 
 A
 A
 
 A
-
 A
 A
 
@@ -4189,7 +4122,6 @@ A
 A
 
 A
-
 A
 A
 
@@ -4201,6 +4133,13 @@ A
 
 III
 
+A
+
+A2
+A2
+A2
+A2
+A2
 A2
 
 IV
@@ -4212,13 +4151,13 @@ A
 
 A
 A
-
 A
 
 A
 A
 A
-
+A
+A
 A
 A
 A
@@ -4253,14 +4192,11 @@ A
 A
 
 A
-
-A
 A
 
 A
 A
 
-A
 A
 
 OFJ
@@ -4273,14 +4209,9 @@ COM
 
 *
 
-B
-B
+A
 
-B
-
-B
-
-B
+A
 
 B
 
@@ -4293,21 +4224,6 @@ A
 B
 
 B
-B
-
-A
-
-B
-
-B
-B
-
-A
-
-B
-
-B
-B
 
 A
 A
@@ -4319,13 +4235,28 @@ B
 B
 B
 
+B
+B
+
 A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
 
 A
 
-A
+B
 
-A
 A
 
 A
@@ -4340,6 +4271,14 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+A
+
 A
 
 III
@@ -4347,13 +4286,6 @@ III
 A
 
 A
-
-A
-
-A
-A
-
-A
 A
 
 A
@@ -4363,19 +4295,17 @@ A1
 A
 
 A1
+
+A
+A
+
+A
 
 IV
 
 B
 
 B
-
-B
-
-B
-B
-
-B
 B
 
 A
@@ -4387,6 +4317,14 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+A
+
 A
 
 *
@@ -4398,13 +4336,6 @@ I
 A
 
 A
-
-A
-
-A
-B
-
-A
 A
 
 B1
@@ -4416,6 +4347,14 @@ B1
 B1
 B1
 B1
+B1
+
+B1
+B1
+B1
+B1
+B1
+
 B1
 
 *
@@ -4441,18 +4380,18 @@ Accès et champs de données EVA
 
 11. Remarques structurées
 Date du mariage
-Premier séjour en Suisse à
-partir du/jusqu’au
+Premier séjour en Suisse
+à partir du/jusqu’au
 Arrivée de/le
-Assentiment à partir
-du/jusqu’au
-Autorisation d’établissement
-à partir du
-Date de la libération du
-contrôle
-Séjour à l’étranger à partir
-du/jusqu’au
 
+Lieu du franchissement
+de la frontière
+Entrée/sortie/sur le terrain
+Moyens de transport
+Motifs
+Motif de la rétention
+Franchissement de la frontière
+observé par/non observé
 Faits
 Remarques internes
 Description de la falsification
@@ -4460,7 +4399,7 @@ Date et heure du
 *
 refoulement
 Un rapport de police a été
-établi. (Oui/Non)
+établi. (oui/non)
 Motifs du refoulement
 *
 (code)
@@ -4479,6 +4418,11 @@ A1
 
 A1
 
+A1
+A1
+
+A1
+
 CP
 
 A1
@@ -4488,6 +4432,11 @@ A
 A1
 
 A
+
+A1
+A1
+
+A1
 
 SEN
 Berne
@@ -4500,14 +4449,24 @@ A
 
 A
 
+A
+A
+
+A
+
 I
 
-OFP
+Fedpol
 
 A
 
 A
 
+A
+
+A
+
+A
 A
 
 A
@@ -4522,6 +4481,11 @@ A
 
 A
 
+A
+A
+
+A
+
 III
 
 IV
@@ -4529,19 +4493,17 @@ IV
 A
 
 A
-
-A
-
-A
-A
-
-A
 A
 
 A
 
 A
 
+A
+
+A
+
+A
 A
 
 A
@@ -4549,13 +4511,6 @@ A
 SR/
 DFJP
 
-A
-
-A
-
-A
-
-A
 A
 
 A
@@ -4590,38 +4545,70 @@ A
 
 A
 
+A
+A
+
+A
+
 OFJ
 
 COM
 
 142.215
 
-B
-B
-
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-
 26
 
-*
+12. Demandes d’adresses
+Requérant (nom et adresse:
+seulement pour le décompte
+des taxes)
 
-Accès et champs de données EVA
+Assentiment à partir
+du/jusqu’au
+Autorisation d’établissement
+à partir du
+Date de la libération du
+contrôle
+Séjour à l’étranger à partir
+du/jusqu’au
+Motif du séjour à l’étranger
+La décision du …
+est annulée
+Dossier précédent: voir le
+n° de réf.
+Codes d’observation
+Codes d’observation valables
+à partir du/jusqu’au
+Collaborateur spécialisé
+Utilisateur
+Date de la mutation
+
+Champ de données du RCE
+
+Amitié. Etablissement. Séjour
 
 B
 
 B
 
 B
+
 B
+B
+
+B
+
+B
+B
+
+B
+B
+B
+
+B
+
+B
+
 B
 
 B
@@ -4633,6 +4620,36 @@ B
 B
 
 B
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
+B
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+III
 
 A
 A
@@ -4646,27 +4663,27 @@ A
 A
 A
 
-*
-
-B
-
 A
-
-B
-B
-B
-
-B
-B
 
 A
 
 A
+
 A
 
 IV
 
 B
+B
+B
+
+B
+B
+
+B
+
+B
+B
 
 B
 
@@ -4676,13 +4693,218 @@ B
 
 B
 
-B
-B
+*
+
+II
+
+I
+
+A
+A
+A
+
+A
+A
 
 B
+
+A
 B
+
+A
+
+A
+
+A
+
+B
+
+*
+
+OCF
+
+PE
+
+OCT
+
+Partenaires de l’ODM
+*
+
+*
+
+*
+
+*
+
+ODM
+CP
+
+SEN
+Berne
+I
+
+Fedpol
+II
 
 III
+
+IV
+
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+SR/
+DFJP
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+CC/
+CSC
+*
+
+RSE
+*
+
+DFAE
+
+CRA
+
+OFJ
+
+COM
+
+142.215
+
+27
+
+*
+**
+
+Accès et champs de données EVA
+Accès et champs de données EPOS
+
+B
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+A
+A
+A
+A
+
+B
+
+B
+
+A
+A
+A
+A
+A
+
+B
+
+* B
+
+III
+
+A
+B3
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+IV
+
+A
+B
+B
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+B
+
+B
+
+B
+
+*
 
 II
 
@@ -4690,19 +4912,35 @@ I
 
 B
 
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+B
+
 B
 
 A
+
 A
+
+A
+
 A
 
 A
 A
-
-B
-
 A
-B
+A
+A
 
 B1
 
@@ -4725,288 +4963,13 @@ Partenaires de l’ODM
 
 ODM
 
-13. Taxes
-Taxes de la police des
-* B
-étrangers
-Taxes de l’office cantonal du
-B
-travail
-Balance de caisse
-B
-
-12. Demandes d’adresses
-Requérant (nom et adresse:
-seulement pour le décompte
-des taxes)
-
-Motif du séjour à l’étranger
-La décision du …
-est annulée.
-Dossier précédent: voir le
-no de réf.
-Codes d’observation
-Codes d’observation valables
-à partir du/jusqu’au
-Collaborateur spécialisé
-Utilisateur
-Date de la mutation
-
-Champ de données du RCE
-
-Amitié. Etablissement. Séjour
-
-CP
-
-B3
-
-SEN
-Berne
-I
-
-OFP
-II
-
-III
-
-IV
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-SR/
-DFJP
-
-A
-A
-
-A
-
-A
-A
-
-CC/
-CSC
-
-B4
-
-*
-
-RSE
-
-B4
-
-*
-
-DFAE
-
-CRA
-
-OFJ
-
-COM
-
-142.215
-
-27
-
-**
-
-B
-
-B
-
-B
-
-A
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-B
-A
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-III
-
-A
-
-A
-
-A
-B3
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-
-B
-
-B
-
-A
-B
-B
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-*
-
-II
-
-I
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-*
-
-OCF
-
-PE
-
-OCT
-
-Partenaires de l’ODM
-*
-
-*
-
-*
-
-*
-
-ODM
-
-Accès et champs de données EPOS
-
 15. Gestion des dossiers
-Numéro de dossier EPOS **
+Numéro de dossier EPOS ** B
 Numéro de dossier AUPER
+A
 Numéro de référence du
+B
 canton
-Numéro de référence de la
-commune
-Emplacement du dossier
-(lieu/date/du … au …)
-Collaborateur spécialisé
-chargé du dossier
-Catégorie du document
-**
-Désignation du dossier
-**
 
 14. Journal des mutations
 Genres de mutations
@@ -5018,6 +4981,13 @@ document
 Autorité de décision et
 autorité requérante
 Genre de la décision
+
+13. Taxes
+Taxes de la police des
+étrangers
+Taxes de l’office cantonal
+du travail
+Balance de caisse
 
 Champ de données du RCE
 
@@ -5033,11 +5003,11 @@ CP
 
 B2
 
-B2
-
 A
 
 A1
+
+B3
 
 SEN
 Berne
@@ -5050,7 +5020,7 @@ A
 
 I
 
-OFP
+Fedpol
 
 A
 
@@ -5070,18 +5040,9 @@ III
 
 A
 
-A
-
 A2
 
 IV
-
-A
-A
-
-A
-
-A
 
 A
 
@@ -5099,10 +5060,6 @@ A
 
 SR/
 DFJP
-
-A
-
-A
 
 A
 
@@ -5135,6 +5092,8 @@ A3
 A3
 A3
 
+B4
+
 *
 
 RSE
@@ -5153,11 +5112,11 @@ A3
 A3
 A3
 
+B4
+
 *
 
 DFAE
-
-A
 
 A
 
@@ -5181,31 +5140,11 @@ COM
 
 **
 
-B
-B
-A
-B
-B
-B
-B
-A
-A
-
 A
 A
 A
 A
 A
-
-**
-**
-**
-**
-**
-**
-**
-**
-**
 
 **
 **
@@ -5219,6 +5158,8 @@ B
 A
 A
 
+A
+B
 B
 B
 A
@@ -5228,6 +5169,43 @@ B
 B
 B
 B
+
+B
+
+B
+
+B
+B
+B
+B
+A
+B
+B
+B
+B
+A
+A
+
+B
+
+B
+
+**
+**
+**
+**
+**
+**
+**
+**
+**
+**
+**
+
+B
+
+B
+
 A
 A
 A
@@ -5236,15 +5214,27 @@ A
 
 B
 B
-A
-B
-B
 B
 B
 A
+B
+B
+B
+B
 A
+A
+
+B
+
+B
+
+B
 
 III
+
+A
+
+A
 
 IV
 
@@ -5263,12 +5253,24 @@ A
 A
 A
 A
+A
+A
+
+B
+
+B
 
 *
 
 II
 
 I
+
+A
+
+A
+
+A
 
 *
 
@@ -5291,6 +5293,14 @@ ODM
 
 Accès et champs de données EPOS
 
+Numéro de référence
+de la commune
+Emplacement du dossier
+(lieu/date/du … au …)
+Collaborateur spécialisé
+chargé du dossier
+Catégorie du document
+Désignation du dossier
 Date du document
 Date d’annulation
 Détenteur du dossier
@@ -5311,16 +5321,32 @@ Champ de données du RCE
 
 Amitié. Etablissement. Séjour
 
+A
+
 CP
+
+B2
 
 SEN
 Berne
+
+A
+
 I
 
-OFP
+Fedpol
+
+A
+
 II
 
+A
+
 III
+
+A
+
+A
 
 IV
 
@@ -5339,9 +5365,19 @@ A
 A
 A
 A
+A
+A
+
+A
+
+A
 
 SR/
 DFJP
+
+A
+
+A
 
 CC/
 CSC
@@ -5351,6 +5387,8 @@ RSE
 *
 
 DFAE
+
+A
 
 CRA
 
