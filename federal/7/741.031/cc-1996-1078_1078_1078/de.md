@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordnungsbussenverordnung (OBV) vom 4. März 1996"
 short: "OBV"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20030401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Ordnungsbussenverordnung
 741.031
 
 (OBV)
-vom 4. März 1996 (Stand am 24. Dezember 2002)
+vom 4. März 1996 (Stand am 27. Juli 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3, 3a und 12 des Ordnungsbussengesetzes
 vom 24. Juni 19701,
 verordnet:
-
 Art. 1
 
 Bussenliste
@@ -60,7 +59,6 @@ Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Jan. 2002
 1
 
 741.031
-
 Art. 4
 
 Strassenverkehr
@@ -72,8 +70,8 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. März 19725 über Ordnungsbussen im Strassenverkehr
-wird aufgehoben.
+Die Verordnung vom 22. März 19725 über Ordnungsbussen im Strassenverkehr wird
+aufgehoben.
 Art. 6
 
 Inkrafttreten
@@ -102,7 +100,6 @@ AS 2001 1372
 Ordnungsbussenverordnung
 
 741.031
-
 Anhang 17
 (Art. 1)
 
@@ -115,7 +112,7 @@ Fahrzeugführerinnen und -führer; administrative
 Bestimmungen
 
 100.
-100.1.
+100. 1.
 2.
 3.
 4.
@@ -157,7 +154,6 @@ der Kontrollkarte für Taxiführer (Art. 25 Abs. 4 ARV 2)
 1.
 2.
 3.
-
 7
 
 8
@@ -194,8 +190,9 @@ Bereinigt gemäss Ziff. II 1 der V vom 22. Okt. 1997 (AS 1997 2404), Ziff. III d
 Ziff. I der V vom 15. Nov. 2000, Ziff. 312.2 und 312.3 treten am 1. Jan. 2002 in Kraft.
 (AS 2000 2880), Ziff. II der V vom 11. April 2001 (AS 2001 1372), Ziff. I der V vom
 15. Mai 2002 (AS 2002 1928), Art. 29 Abs. 2 Ziff. 1 der V vom 29. Nov. 2002 über die
-Beförderung gefährlicher Güter auf der Strasse (SR 741.621) und Ziff. I der V vom
-3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3210).
+Beförderung gefährlicher Güter auf der Strasse (SR 741.621), Ziff. I der V vom
+3. Juli 2002 (AS 2002 3210) und vom 30. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3517).
 Strassenverkehrsgesetz vom 19. Dezember 1958 (SR 741.01).
 Verkehrsregelnverordnung vom 13. November 1962 (SR 741.11).
 V vom 5. September 1979 über die Strassensignalisation (SR 741.21).
@@ -211,15 +208,12 @@ Strassenverkehr
 
 Fr.
 
-103.1.
-103.2.
+103. 1.
+103. 2.
 3.
 4.
 5.
 104.
-1.
-2.
-3.
 
 Nichtbeschriften des Fahrtschreiber-Einlageblattes
 (Art. 14 Abs. 4 ARV 1 und Art. 16 Abs. 3 und 4 ARV 2)
@@ -229,19 +223,19 @@ Wahrheitswidriges Beschriften des Fahrtschreiber-Einlageblattes
 (Art. 14 Abs. 4 ARV 1 und Art. 16 Abs. 3 und 4 ARV 2)
 Verwenden eines nicht typengeprüften Fahrtschreiber-Einlageblattes (Art. 14 Abs. 7 ARV 1 und Art. 16 Abs. 1 ARV 2)
 Verwenden eines nicht zum Fahrtschreiber passenden Einlageblattes (Art. 14 Abs. 7 ARV 1 und Art. 16 Abs. 1 ARV 2)
-Nichtmitführen
-der SDR-Ausbildungsbescheinigung (Art. 21 Bst. c SDR13)
-des SDR-Beförderungspapiers (Art. 21 Bst. c SDR)
-der schriftlichen Weisung (Unfallmerkblatt) bei SDR-Transporten
-(Art. 21 Bst. c SDR)
 
 40
 40
 40
 40
 40
-20
-140
+
+Nichtmitführen
+der SDR-Ausbildungsbescheinigung (Art. 21 Bst. c SDR13)
+des SDR-Beförderungspapiers (Art. 21 Bst. c SDR)
+der schriftlichen Weisung (Unfallmerkblatt) bei SDR-Transporten
+(Art. 21 Bst. c SDR)
+
 140
 
 105.
@@ -260,13 +254,17 @@ VZV14)
 
 20
 
+2.
+
 Unterlassen der Meldung oder nicht rechtzeitiges Melden eines
 Wohnsitzwechsels am neuen schweizerischen Wohnsitz (Art. 26
 Abs. 2 VZV)
 
 20
 
+1.
 2.
+3.
 
 2.
 
@@ -284,30 +282,34 @@ c. um mehr als 4, aber nicht mehr als 10 Stunden
 1.
 2.
 3.
-4.
 
 13
+
 14
 
 4
+
+20
+140
 
 40
 60
 100
 
 Erneutes Parkieren (Art. 48 SSV)
-innerhalb des gleichen Strassenzuges in der Blauen Zone, ohne
-das Fahrzeug vorher in den Verkehr eingefügt zu haben
+innerhalb des gleichen Strassenzuges in der Blauen Zone, ohne das
+Fahrzeug vorher in den Verkehr eingefügt zu haben
 innerhalb des gleichen Strassenzuges in der Roten Zone, ohne das
 Fahrzeug vorher in den Verkehr eingefügt zu haben
-auf dem gleichen Parkplatz in der Blauen Zone, ohne das Fahrzeug vorher in den Verkehr eingefügt zu haben
-auf dem gleichen Parkplatz in der Roten Zone, ohne das Fahrzeug
+auf dem gleichen Parkplatz in der Blauen Zone, ohne das Fahrzeug
 vorher in den Verkehr eingefügt zu haben
 
-SR 741.621
+[AS 1985 620, 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11
+4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II,
+2002 419 1183. AS 2002 4212 Art. 29 Abs. 1]. Siehe heute die V vom 29. Nov. 2002
+über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621).
 V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (SR 741.51).
 
-40
 40
 40
 40
@@ -318,20 +320,24 @@ Ordnungsbussenverordnung
 
 Fr.
 
+4.
 5.
 6.
-201.7.
+201. 7.
 8.
 202.
 1.
 2.
 3.
-203.1.
+203. 1.
 2.
 3.
 4.
 5.
+204.
 
+auf dem gleichen Parkplatz in der Roten Zone, ohne das Fahrzeug
+vorher in den Verkehr eingefügt zu haben
 innerhalb des gleichen Strassenzuges auf einer Parkfläche mit
 Gebührenpflicht, ohne das Fahrzeug vorher in den Verkehr eingefügt zu haben
 innerhalb des gleichen Strassenzuges auf einer Parkfläche mit
@@ -365,8 +371,7 @@ Zahlen nach abgelaufener Parkzeit (Art. 48 Abs. 8 SSV)
 40
 40
 40
-
-204.
+40
 
 Halten an unübersichtlichen Stellen, namentlich im Bereich von
 Kurven und Kuppen (Art. 18 Abs. 2 Bst. a VRV)
@@ -386,6 +391,8 @@ Bst. b VRV)
 
 80
 
+207. 1.
+
 Parkieren auf einer Einspurstrecke (Art. 18 Abs. 2 Bst. c und 19
 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten auf einer Einspurstrecke (Art. 18 Abs. 2 Bst. c VRV)
@@ -393,11 +400,10 @@ Halten auf einer Einspurstrecke (Art. 18 Abs. 2 Bst. c VRV)
 120
 80
 
-207.1.
 2.
-208.1.
+208. 1.
 2.
-209.1.
+209. 1.
 2.
 
 Parkieren neben einer Sicherheitslinie, wenn nicht eine wenigstens
@@ -417,7 +423,6 @@ wenigstens 3 m breite Durchfahrt frei bleibt
 
 120
 80
-
 5
 
 741.031
@@ -426,17 +431,17 @@ Strassenverkehr
 
 Fr.
 
-210.1.
+210. 1.
 2.
-211.1.
+211. 1.
 2.
-212.1.
+212. 1.
 2.
-213.1.
+213. 1.
 2.
-214.1.
+214. 1.
 2.
-215.1.
+215. 1.
 2.
 
 Parkieren neben einer Doppellinie, wenn nicht eine wenigstens
@@ -449,8 +454,8 @@ und 19 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten auf einer Strassenverzweigung (Art. 18 Abs. 2 Bst. d VRV)
 
 Parkieren nach einer Strassenverzweigung näher als 5 m von der
-Querfahrbahn (Art. 18 Abs. 2 Bst. d und 19 Abs. 2 Bst. a VRV)
-bis 60 Minuten
+Querfahrbahn (Art. 18 Abs. 2 Bst. d und 19 Abs. 2 Bst. a VRV) bis
+60 Minuten
 Halten nach einer Strassenverzweigung näher als 5 m von der
 Querfahrbahn (Art. 18 Abs. 2 Bst. d VRV)
 
@@ -463,7 +468,9 @@ Parkieren seitlich angrenzend an einen Fussgängerstreifen
 (Art. 18 Abs. 2 Bst. e und 19 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten seitlich angrenzend an einen Fussgängerstreifen
 (Art. 18 Abs. 2 Bst. e VRV)
-Halten auf einem Bahnübergang (Art. 18 Abs. 2 Bst. f VRV)
+
+217. 1.
+
 Parkieren näher als 10 m vor einer Haltestellentafel öffentlicher
 Verkehrsbetriebe (Art. 18 Abs. 3 und 19 Abs. 2 Bst. a VRV) bis
 60 Minuten
@@ -472,7 +479,7 @@ Personen näher als 10 m vor einer Haltestellentafel öffentlicher
 Verkehrsbetriebe (Art. 18 Abs. 3 VRV)
 Halten zum Güterumschlag näher als 10 m vor einer Haltestellentafel öffentlicher Verkehrsbetriebe (Art. 18 Abs. 3 VRV)
 
-218.1.
+218. 1.
 2.
 3.
 
@@ -483,18 +490,19 @@ Halten zum Güterumschlag näher als 10 m vor einer Haltestellentafel öffentlic
 
 120
 
-216.
+Halten auf einem Bahnübergang (Art. 18 Abs. 2 Bst. f VRV)
 
 3.
 
 80
 
 Parkieren vor einer Strassenverzweigung näher als 5 m von der
-Querfahrbahn (Art. 18 Abs. 2 Bst. d und 19 Abs. 2 Bst. a VRV)
-bis 60 Minuten
+Querfahrbahn (Art. 18 Abs. 2 Bst. d und 19 Abs. 2 Bst. a VRV) bis
+60 Minuten
 Halten vor einer Strassenverzweigung näher als 5 m von der Querfahrbahn (Art. 18 Abs. 2 Bst. d VRV)
 
-217.1.
+216.
+
 2.
 
 120
@@ -530,9 +538,9 @@ Ordnungsbussenverordnung
 
 Fr.
 
-219.1.
+219. 1.
 2.
-220.1.
+220. 1.
 2.
 3.
 
@@ -552,7 +560,19 @@ Personen vor Feuerwehrlokalen und Löschgerätemagazinen
 Behinderndes Halten zum Güterumschlag neben Fahrzeugen, die
 längs des Strassenrandes parkiert sind (Art. 18 Abs. 4 VRV)
 
-222.1.
+222. 1.
+2.
+223.
+224. 1.
+2.
+225. 1.
+2.
+226. 1.
+2.
+227. 1.
+2.
+228. 1.
+
 2.
 
 Parkieren auf einem Radstreifen (Art. 19 Abs. 2 Bst. d VRV) bis
@@ -569,14 +589,10 @@ behindert wird (Art. 40 Abs. 3 VRV)
 120
 80
 
-223.
-
 Parkieren auf der Fahrbahn neben einem Radstreifen
 (Art. 19 Abs. 2 Bst. d VRV) bis 60 Minuten
 
 120
-
-224.1.
 
 Parkieren auf dem Strassenbahngeleise (Art. 19 Abs. 2 Bst. a und
 25 Abs. 5 VRV) bis 60 Minuten
@@ -584,17 +600,6 @@ Halten auf dem Strassenbahngeleise (Art. 25 Abs. 5 VRV)
 
 120
 80
-
-2.
-225.1.
-2.
-226.1.
-2.
-227.1.
-2.
-228.1.
-
-2.
 
 Parkieren näher als 1,5 m neben der nächsten Strassenbahnschiene
 (Art. 19 Abs. 2 Bst. a und 25 Abs. 5 VRV) bis 60 Minuten
@@ -632,29 +637,28 @@ Strassenverkehr
 
 Fr.
 
-229.1.
+229. 1.
 2.
-230.1.
+230. 1.
 2.
-231.1.
+231. 1.
 2.
-232.1.
+232. 1.
 2.
-233.1.
+233. 1.
 2.
-234.1.
+234. 1.
 2.
-235.1.
-2.
-
-236.1.
-2.
-237.1.
+235. 1.
 2.
 
-238.1.
+236. 1.
+2.
+237. 1.
 2.
 
+238. 1.
+2.
 8
 
 Parkieren auf Längsstreifen für Fussgänger mit Behinderung des
@@ -694,8 +698,7 @@ Parkieren auf der Halteverbotslinie vor einem Fussgängerstreifen
 bis 60 Minuten
 Halten auf der Halteverbotslinie vor einem Fussgängerstreifen
 (Art. 77 Abs. 2 SSV)
-Parkieren auf der Fahrbahn näher als 5 m vor einem
-Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
+Parkieren auf der Fahrbahn näher als 5 m vor einem Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
 (Art. 18 Abs. 2 Bst. e und 19 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten auf der Fahrbahn näher als 5 m vor einem Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
 (Art. 18 Abs. 2 Bst. e VRV)
@@ -704,8 +707,7 @@ einer Halteverbotslinie (Art. 77 Abs. 2 SSV und Art. 19 Abs. 2
 Bst. a VRV) bis 60 Minuten
 Halten auf dem Trottoir vor einem Fussgängerstreifen neben einer
 Halteverbotslinie (Art. 77 Abs. 2 SSV)
-Parkieren auf dem Trottoir näher als 5 m vor einem
-Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
+Parkieren auf dem Trottoir näher als 5 m vor einem Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
 (Art. 18 Abs. 2 Bst. e und 19 Abs. 2 Bst. a VRV) bis 60 Minuten
 Halten auf dem Trottoir näher als 5 m vor einem Fussgängerstreifen, wo keine Halteverbotslinie angebracht ist
 (Art. 18 Abs. 2 Bst. e VRV)
@@ -735,7 +737,7 @@ Ordnungsbussenverordnung
 
 Fr.
 
-239.1.
+239. 1.
 2.
 3.
 
@@ -757,7 +759,7 @@ bis 60 Minuten
 
 120
 
-241.1.
+241. 1.
 
 Parkieren auf einer Halteverbotslinie (Art. 79 Abs. 6 SSV und
 Art. 19 Abs. 2 Bst. A VRV) bis 60 Minuten
@@ -861,7 +863,8 @@ Fr.
 
 254.
 
-255.
+15
+16
 
 10
 
@@ -896,8 +899,8 @@ c. um mehr als 4, aber nicht mehr als 10 Stunden
 60
 100
 
-Parkieren in einer Wohnstrasse an nicht dafür gekennzeichneten
-Stellen (Art. 43 Abs. 1 Bst. a SSV)
+Parkieren in einer Wohnstrasse15 an nicht dafür gekennzeichneten
+Stellen (Art. 43 Abs. 1 Bst. a SSV16)
 a. bis 2 Stunden
 b. um mehr als 2, aber nicht mehr als 4 Stunden
 c. um mehr als 4, aber nicht mehr als 10 Stunden
@@ -936,6 +939,24 @@ c. um mehr als 4, aber nicht mehr als 10 Stunden
 60
 100
 
+Heute: «Begegnungszone»
+Heute: Art. 22b Abs. 3 SSV.
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
+255.
+
+256.
+
+257. 1.
+2.
+258. 1.
+2.
+
 Parkieren auf einer Parkverbotslinie (Art. 79 Abs. 4 SSV)
 a. bis 2 Stunden
 b. um mehr als 2, aber nicht mehr als 4 Stunden
@@ -945,23 +966,14 @@ c. um mehr als 4, aber nicht mehr als 10 Stunden
 60
 100
 
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
-
-256.
-
 Parkieren auf einem Parkverbotsfeld (Art. 79 Abs. 4 SSV)
 a. bis 2 Stunden
 b. um mehr als 2, aber nicht mehr als 4 Stunden
 c. um mehr als 4, aber nicht mehr als 10 Stunden
 
-257.1.
-2.
-258.1.
-2.
+40
+60
+100
 
 Behinderndes Parkieren auf einem Radweg mit darauf nicht
 zugelassenem Fahrzeug (2.60; Art. 37 Abs. 2 und 43 Abs. 2 SVG)
@@ -980,69 +992,60 @@ SSV)
 Motorfahrzeugführerinnen und -führer;
 Verkehrsregeln im Fahrverkehr
 
-300.
+300. 1.
 
-Überschreiten des zulässigen Gewichts (Art. 9 Abs. 6
-und 30 Abs. 2 SVG, Art. 67 Abs. 1 und 3 VRV)
-a. um mehr als 5, aber nicht mehr als 7 Prozent
-(mind. mehr als 100 kg)
-b. um mehr als 7, aber nicht mehr als 9 Prozent
-(mind. mehr als 100 kg)
+Überschreiten des zulässigen Gewichts nach Abzug der vom
+Bundesamt für Strassen (ASTRA) festgelegten Geräte- und Messunsicherheit (Art. 9 Abs. 1 und 30 Abs. 2 SVG, Art. 67 Abs. 1 und
+3 VRV)
+a.
 
-301.
-302.
-303.1.
+um nicht mehr als 100 kg
+
+b. bei Fahrzeugen und Fahrzeugkombinationen mit einem
+Gesamtgewicht bzw. Gesamtzugsgewicht von nicht mehr als
+3500 kg, um mehr als 100 kg, aber nicht mehr als 5 Prozent
+c.
 
 2.
 
-40
-60
-100
-
-120
 80
 
 120
 80
 
 100
+
 200
+
+250
+
+Überschreiten der zulässigen Achslast nach Abzug der vom
+ASTRA festgelegten Geräte- und Messunsicherheit
+(Art. 9 Abs. 2 und 30 Abs. 2 SVG, Art. 67 Abs. 2 und 3 VRV)
+a.
+
+301.
+
+bei Fahrzeugen und Fahrzeugkombinationen mit einem
+Gesamtgewicht bzw. Gesamtzugsgewicht von mehr als
+3500 kg, um mehr als 100 kg, bis 5 Prozent, aber nicht mehr
+als 1000 kg
+
+120
+
+um nicht mehr als 100 kg
+
+100
+
+b. bei Fahrzeugen mit einem Gesamtgewicht von mehr als
+3500 kg, um mehr als 100 kg, aber nicht mehr als 2 Prozent
+
+250
 
 Fahren mit einem Motorrad auf einem Trottoir (Art. 43
 Abs. 2 SVG)
 
 100
-
-Nichtbeibehalten des Platzes durch Motorradfahrer innerhalb der
-Kolonne, wenn der Verkehr angehalten wird (Art. 47 Abs. 2 SVG)
-
-60
-
-Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter
-Höchstgeschwindigkeit nach Abzug der technisch bedingten
-Sicherheitsmarge innerorts (Art. 27 Abs. 1 SVG; Art. 4a Abs. 1
-und Art. 5 VRV; Art. 22 Abs. 1 und 43 Abs. 1 Bst. a SSV)
-a. um 1– 5 km/h
-b. um 6–10 km/h
-c. um 11–15 km/h
-Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter
-Höchstgeschwindigkeit nach Abzug der technisch bedingten
-Sicherheitsmarge ausserorts und auf Autostrassen (Art. 27 Abs. 1
-SVG; Art. 4a Abs. 1 und Art. 5 VRV; Art. 22 Abs. 1 SSV)
-a. um 1– 5 km/h
-b. um 6–10 km/h
-c. um 11–15 km/h
-d. um 16–20 km/h
-
-40
-120
-250
-
-40
-100
-160
-240
-
 11
 
 741.031
@@ -1050,6 +1053,15 @@ d. um 16–20 km/h
 Strassenverkehr
 
 Fr.
+
+302.
+
+Nichtbeibehalten des Platzes durch Motorradfahrer innerhalb der
+Kolonne, wenn der Verkehr angehalten wird (Art. 47 Abs. 2 SVG)
+
+303. 1.
+
+2.
 
 3.
 
@@ -1062,19 +1074,26 @@ Fr.
 6.
 7.
 8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
+
+17
 
 12
 
+Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter
+Höchstgeschwindigkeit nach Abzug der technisch bedingten
+Sicherheitsmarge innerorts (Art. 27 Abs. 1 SVG; Art. 4a Abs. 1
+und Art. 5 VRV; Art. 22 Abs. 1 und 43 Abs. 1 Bst. a17 SSV)
+a. um 1– 5 km/h
+b. um 6–10 km/h
+c. um 11–15 km/h
+Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter
+Höchstgeschwindigkeit nach Abzug der technisch bedingten
+Sicherheitsmarge ausserorts und auf Autostrassen (Art. 27 Abs. 1
+SVG; Art. 4a Abs. 1 und Art. 5 VRV; Art. 22 Abs. 1 SSV)
+a. um 1– 5 km/h
+b. um 6–10 km/h
+c. um 11–15 km/h
+d. um 16–20 km/h
 Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter
 Höchstgeschwindigkeit nach Abzug der technisch bedingten
 Sicherheitsmarge auf Autobahnen (Art. 27 Abs. 1 SVG; Art. 4a
@@ -1101,6 +1120,58 @@ Art. 19 Abs. 1 Bst. E SSV)
 Abs. 1 Bst. F SSV)
 «Vorgeschriebene Fahrtrichtung nach rechts» (2.32; Art. 27 Abs. 1
 SVG und Art. 24 Abs. 1 Bst. A SSV)
+
+Heute: Art. 22b Abs. 2 SSV.
+
+60
+
+40
+120
+250
+
+40
+100
+160
+240
+
+20
+60
+120
+180
+260
+
+100
+100
+100
+100
+100
+100
+100
+100
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+
 «Vorgeschriebene Fahrtrichtung nach links» (2.33; Art. 27 Abs. 1
 SVG und Art. 24 Abs. 1 Bst. a SSV)
 «Hindernis rechts umfahren» (2.34; Art. 27 Abs. 1 SVG und
@@ -1121,49 +1192,10 @@ Art. 25 Abs. 1 SSV)
 Art. 25 Abs. 1 SSV)
 «Wenden verboten» (2.46; Art. 27 Abs. 1 SVG und Art. 27 Abs. 1
 SSV)
-
-20
-60
-120
-180
-260
-
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
-
-19.
-20.
-21.
-22.
-23.
-24.
-
 «Schneeketten obligatorisch» (2.48; Art. 27 Abs. 1 SVG und
 Art. 29 Abs. 1 SSV)
 «Fussgängerzone» (2.59.3; Art. 27 Abs. 1 SVG und Art. 2a
-Abs. 1bis SSV)
+Abs. 1bis 18 SSV)
 «Radweg» (2.60; Art. 27 Abs. 1 und 43 Abs. 2 SVG)
 «Fussweg» (2.61; Art. 27 Abs. 1 SVG und Art. 33 Abs. 2 SSV)
 «Rad- und Fussweg» (2.63, 2.63.1; Art. 27 Abs. 1 und 43 Abs. 2
@@ -1171,18 +1203,11 @@ SVG)
 «Verbot für Anhänger mit Ausnahme von Sattel- und Einachsanhänger» (2.09.1; Art. 27 Abs. 1 SVG und Art. 19 Abs. 1 Bst. fbis
 SSV)
 
-100
-100
-100
-100
-100
-100
-
 305.
 
 Befahren eines Tramtrassees (Art. 27 Abs. 1 und 43 Abs. 1 SVG)
 
-306.1
+306. 1
 
 Widerhandlung gegen die Einspurordnung durch Missachten des
 markierten Richtungspfeils (Art. 27 Abs. 1 SVG und Art. 74
@@ -1194,56 +1219,96 @@ Nichtfortsetzen der Fahrt in Pfeilrichtung (einschliesslich allfälliges Überfa
 in gleicher Richtung voneinander abgrenzt [6.01]; Art. 27 Abs. 1
 SVG, Art. 73 Abs. 6 Bst. a und Art. 74 Abs. 1 und 2 SSV)
 
+2.
+3.
+
+18
+
 100
-
-307.
-
-Befahren eines Busstreifens (Art. 27 Abs. 1 SVG, Art. 34 Abs. 1
-und 74 Abs. 4 SSV)
-
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
 60
 
+100
+100
+
+100
+
+Heute: Art. 22c SSV.
+
+13
+
+741.031
+
+Strassenverkehr
+
+Fr.
+
+307.
 308.
+309. 1.
+2.
+
+310.
+
+60
 
 Nicht vollständiges Anhalten bei Stop-Signalen (Rollstopp)
 (3.01; Art. 27 Abs. 1 SVG und Art. 36 Abs. 1 SSV)
 
 60
 
-309.1.
-
-Nichtbeachten eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 68
-und 69 Abs. 3 SSV)
-Nichtbeachten eines «Wechselblinklichts» (3.20) oder eines
-«Einfachen Blinklichts» (3.21; Art. 28 SVG, Art. 68 Abs. 1 und
-93 Abs. 2 und 3 SSV)
-
-2.
-3.
-
-2.
-
-310.
-
+Nichtbeachten eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 68 und
+69 Abs. 3 SSV)
+Nichtbeachten eines «Wechselblinklichts» (3.20) oder eines «Einfachen Blinklichts» (3.21; Art. 28 SVG, Art. 68 Abs. 1 und 93
+Abs. 2 und 3 SSV)
 Überfahren/Überqueren eines mit ununterbrochener Linie
 markierten Radstreifens (Art. 27 Abs. 1 SVG und Art. 74 Abs. 5
 SSV)
-
-60
-
-100
-100
-
-250
-250
-60
 
 311.
 
 Verwenden eines Telefons ohne Freisprecheinrichtung während
 der Fahrt (Art. 3 Abs. 1 VRV)
 
-312.1.
+312. 1.
+2.
+313.
+314. 1.
+
+2.
+315.
+316.
+
+317.
+318. 1.
+2.
+3.
+4.
+
+14
+
+Befahren eines Busstreifens (Art. 27 Abs. 1 SVG, Art. 34 Abs. 1
+und 74 Abs. 4 SSV)
+
+250
+250
+60
+
+100
 
 Nichttragen der Sicherheitsgurten durch die Fahrzeugführerin oder
 den Fahrzeugführer (Art. 3a VRV)
@@ -1257,36 +1322,20 @@ von Motorrädern und Kleinmotorrädern (Art. 3b VRV)
 
 60
 
-2.
-313.
-
-100
 60
 
-13
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
-314.1.
-
 Nichtbenützen des äussersten Fahrstreifens rechts auf Strassen mit
-mehreren Fahrstreifen, sofern nicht überholt, eingespurt, in parallelen Kolonnen oder innerorts gefahren wird (Art. 8 Abs. 1 VRV)
+mehreren Fahrstreifen, sofern nicht überholt, eingespurt,
+in parallelen Kolonnen oder innerorts gefahren wird (Art. 8 Abs. 1
+VRV)
 Rechtsüberholen durch Ausschwenken und Wiedereinbiegen auf
 Strassen mit mehreren Fahrstreifen innerorts (Art. 8 Abs. 3 VRV)
 
 140
 
-315.
-
 Wechseln auf andern Fahrstreifen zum Überholen auf Einspurstrecke (Art. 13 Abs. 3 VRV)
 
 100
-
-316.
 
 Halten oder Parkieren auf der linken Strassenseite, obwohl rechts
 kein Strassenbahngeleise verläuft, kein Parkverbot oder Halteverbot signalisiert und die Strasse breit ist (Art. 18 Abs. 1 und 19
@@ -1294,15 +1343,10 @@ Abs. 2 Bst. a VRV)
 
 60
 
-317.
-
 Verlassen des Fahrzeuges, ohne den Zündungsschlüssel
 wegzunehmen (Art. 22 Abs. 1 VRV)
 
 60
-
-318.1.
-2.
 
 Nichtaufstellen des Pannensignals (Art. 23 Abs. 2 VRV)
 Vorschriftswidriges Aufstellen des Pannensignals (Art. 23 Abs. 2
@@ -1311,14 +1355,27 @@ Missbräuchliche Verwendung der Warnblinklichter am stehenden
 Fahrzeug (Art. 23 Abs. 3 Bst. a VRV)
 Missbräuchliche Verwendung der Warnblinklichter am fahrenden
 Fahrzeug (Art. 23 Abs. 3 Bst. b VRV)
+
+60
+
+60
+40
+40
+40
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
+5.
+
 Nichtanbringen des Pannensignals an der Rückseite des
 abgeschleppten Fahrzeugs (Art. 23 Abs. 6 VRV)
 
-2.
+40
 
-3.
-4.
-5.
 319.
 
 Anhalten eines schweren Motorwagens ausserorts näher als 100 m
@@ -1327,23 +1384,18 @@ vor einem Bahnübergang, sofern dieser geschlossen ist
 
 60
 
-60
-40
-40
-40
-40
-
-60
-
-320.1.
+320. 1.
 2.
 
 Lernfahrten ohne Anbringen des L-Schildes (Art. 27 Abs. 1 VRV)
 Nichtentfernen des L-Schildes, wenn keine Lernfahrt stattfindet
 (Art. 27 Abs. 1 VRV)
 
-321.1.
-321.2.
+321. 1.
+321. 2.
+
+20
+20
 
 Unterlassen der Richtungsanzeige (Art. 28 Abs. 1 VRV)
 Nichteinstellen der Richtungsanzeige nach erfolgter Richtungsänderung (Art. 28 Abs. 2 VRV)
@@ -1352,13 +1404,10 @@ VRV)
 
 100
 
-322.
-
 Missbräuchliche Abgabe von Warnsignalen (Art. 29 Abs. 1 VRV)
 
 40
 
-323.
 1.
 2.
 
@@ -1380,47 +1429,37 @@ in einem beleuchteten Tunnel
 40
 
 1.
+2.
+3.
+4.
 
 Missbräuchliche Verwendung von (Art. 32 VRV)
 Nebellichtern
+Nebelschlusslichtern
+Suchlampen
+Arbeitslichtern
 
+40
+40
+40
 40
 
 3.
+322.
+323.
 
 324.
 
 325.
 
-14
-
-20
-20
-100
-
-40
-
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
-
-2.
-3.
-4.
-326.1.
+326. 1.
 2.
 327. 1.
 2.
 3.
 4.
-328.1.
-2.
+328. 1.
 
-Nebelschlusslichtern
-Suchlampen
-Arbeitslichtern
 Unnötiges Vorwärmen des Motors eines stillstehenden Fahrzeugs
 (Art. 33 Bst. a VRV)
 Unnötiges Laufenlassen des Motors eines stillstehenden Fahrzeugs
@@ -1436,45 +1475,49 @@ Abschleppen auf Autobahn oder Autostrasse weiter als zur
 nächsten Ausfahrt (Art. 35 Abs. 3 VRV)
 Fahren auf Pannenstreifen von Autobahnen oder Autostrassen
 (Art. 36 Abs. 3 VRV)
+
+100
+
+40
+
+60
+60
+60
+140
+60
+140
+140
+
+15
+
+741.031
+
+Strassenverkehr
+
+Fr.
+
+2.
+
 Benützen des äussersten linken Fahrstreifens auf Autobahnen mit
 mindestens 3 Fahrstreifen in gleicher Richtung durch Motorfahrzeuge, die nicht mehr als 80 km/h erreichen dürfen (Art. 36 Abs. 6
 VRV)
 
-40
-40
-40
 60
-60
-60
-140
-60
-140
-140
-
-60
-
-329.
 
 Behinderndes Befahren von Längsstreifen für Fussgänger
 (Art. 41 Abs. 3 VRV)
 
 60
 
-330.
-
 Fahren mit nicht gut lesbaren Kontrollschildern (Art. 57 Abs. 2
 VRV)
 
 60
 
-331.
-
 Mitführen von mehr Personen als Plätze bewilligt sind (Art. 60
 Abs. 2 VRV)
 
 60
-
-332.
 
 Missachten des Nachtfahrverbots (Art. 91 Abs. 2 und 3 VRV)
 a. bis eine Stunde
@@ -1511,31 +1554,30 @@ Arbeitsgeräte und dergleichen
 60
 60
 
-333.
-
-334.
-
-15
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
 335.
-336.
-4.
 
 Halten auf einem Fussgängerstreifen bei stockendem Verkehr
 (Art. 12 Abs. 3 VRV)
 
 60
 
+336.
+
 Halten bei einer Strassenverzweigung auf der Fahrbahn für den
 Querverkehr bei stockendem Verkehr (Art. 12 Abs. 3 VRV)
 
 60
+
+329.
+330.
+331.
+332.
+
+333.
+
+334.
+
+4.
 
 Motorfahrzeugführerinnen und -führer; Bau- und
 Ausrüstungsvorschriften
@@ -1546,24 +1588,41 @@ Ausrüstungsvorschriften
 3.
 4.
 5.
-401.
+
+19
+
+16
 
 Nichtmitführen
-des Pannensignals (Art. 90 Abs. 2 VTS15)
+des Pannensignals (Art. 90 Abs. 2 VTS19)
 des Unterlegkeils bei schweren Motorwagen (Art. 114 VTS)
 der Bordapotheke bei Gesellschaftswagen (Art. 123 Abs. 4 VTS)
 des Feuerlöschers bei Gesellschaftswagen (Art. 123 Abs. 4 VTS)
 des Unterlegkeils bei Anhängern, deren Gesamtgewicht 750 kg
 übersteigt (Art. 195 Abs. 3 VTS)
-Führen oder Abstellen eines Fahrzeugs mit nicht
-vorschriftsgemäss angebrachten Kontrollschildern (Art. 45 Abs. 2,
-96, 124 Abs. 1, 136 Abs. 4, 162 Abs. 1, 167 und 185 VTS)
 
-402.1.
-2.
-3.
-4.
-5.
+V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
+(SR 741.41).
+
+40
+40
+40
+40
+40
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
+401.
+
+Führen oder Abstellen eines Fahrzeugs mit nicht vorschriftsgemäss
+angebrachten Kontrollschildern (Art. 45 Abs. 2, 96, 124 Abs. 1,
+136 Abs. 4, 162 Abs. 1, 167 und 185 VTS)
+
+402. 1.
 
 Führen eines Motorfahrzeugs mit einem mangelhaften Reifen
 (Art. 58 Abs. 4 VTS)
@@ -1576,11 +1635,10 @@ gestattet sind (Art. 62 Abs. 1 VTS)
 Fahren mit der Geschwindigkeitstafel, obwohl keine Spikes
 verwendet werden (Art. 62 Abs. 3 VTS)
 
-40
-40
-40
-40
-40
+2.
+3.
+4.
+5.
 
 60
 100
@@ -1621,20 +1679,7 @@ Tatsachen, die eine Änderung oder Ersetzung eines Ausweises
 oder einer Bewilligung erfordern (Art. 26, 74 Abs. 5,
 Art. 95 Abs. 3 und 4 VZV)
 
-15
-
-16
-
-V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
-(SR 741.41).
-
 20
-
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
 
 501.
 
@@ -1648,21 +1693,21 @@ c. um mehr als 3, aber nicht mehr als 6 Monate
 100
 200
 
-502.1
-
 Inverkehrbringen eines Motorfahrzeugs mit einem mangelhaften
 Reifen (Art. 58 Abs. 4 VTS)
 
 100
-
-502.2.
 
 Inverkehrbringen eines Anhängers mit einem mangelhaften Reifen
 (Art. 58 Abs. 4 VTS)
 
 100
 
-503.1.
+502. 1
+502. 2.
+503. 1.
+2.
+3.
 
 Nichtanbringen der Geschwindigkeitstafel bei Verwendung eines
 Fahrzeugs mit Spikesreifen (Art. 62 Abs. 2 VTS)
@@ -1672,25 +1717,28 @@ VTS)
 Nichtentfernen der Geschwindigkeitstafel, obwohl keine Spikes
 verwendet werden (Art. 62 Abs. 3 VTS)
 
-2.
-3.
-504.1.
-2.
+20
+20
+20
+17
 
+741.031
+
+Strassenverkehr
+
+Fr.
+
+504. 1.
+2.
 505.
 
 Nichtanbringen des (der) vorgeschriebenen Kontrollschildes(er)
 ausser Händlerschilder (Art. 10 Abs. 1 SVG, Art. 96, 124 Abs. 1,
 136 Abs. 4, 162 Abs. 1, 167 und 185 VTS)
 Nicht vorschriftsgemässes Anbringen der Kontrollschilder (Art. 45
-Abs. 2, 96, 124 Abs. 1, 136 Abs. 4, 162 Abs. 1, 167 und 185
-VTS)
+Abs. 2, 96, 124 Abs. 1, 136 Abs. 4, 162 Abs. 1, 167 und 185 VTS)
 Nichtanbringen des Höchstgeschwindigkeitszeichens (Art. 117
 Abs. 2 und 144 Abs. 6 VTS)
-
-20
-20
-20
 
 140
 60
@@ -1701,7 +1749,7 @@ Abs. 2 und 144 Abs. 6 VTS)
 Radfahrerinnen und Radfahrer, Führerinnen und Führer
 von Motorfahrrädern; Verkehrsregeln
 
-600.1.
+600. 1.
 2.
 
 Loslassen der Lenkvorrichtung (Art. 3 Abs. 3 VRV)
@@ -1733,11 +1781,6 @@ in einem beleuchteten Tunnel
 60
 20
 
-Unerlaubtes Befahren des Trottoirs
-(Art. 43 Abs. 2 SVG und 41 Abs. 2 VRV)
-
-40
-
 601.
 602.
 603.
@@ -1745,24 +1788,23 @@ Unerlaubtes Befahren des Trottoirs
 1.
 2.
 3.
-605.1.
-
-20
-
-17
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
+605. 1.
 2.
-606.1
+606. 1
 2.
 3.
 607.
+1.
+2.
+3.
+608. 1.
+2.
+3.
 
+18
+
+Unerlaubtes Befahren des Trottoirs
+(Art. 43 Abs. 2 SVG und 41 Abs. 2 VRV)
 Behinderndes Befahren von Längsstreifen für Fussgänger (Art. 41
 Abs. 3 VRV)
 Mitführen von Gegenständen, welche die Zeichengebung
@@ -1772,6 +1814,9 @@ VRV)
 Überholen einer wartenden Autokolonne durch Slalomfahren
 (Art. 42 Abs. 3 VRV)
 
+20
+
+40
 40
 20
 20
@@ -1786,10 +1831,6 @@ Fahrrad und Motorfahrrad
 20
 20
 
-608.1.
-2.
-3.
-
 Sich ziehen lassen (Art. 46 Abs. 4 SVG)
 Sich schleppen lassen (Art. 46 Abs. 4 SVG)
 Sich stossen lassen (Art. 46 Abs. 4 SVG)
@@ -1798,19 +1839,16 @@ Sich stossen lassen (Art. 46 Abs. 4 SVG)
 20
 20
 
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
 609.
-
-Mitführen
-einer über 7 Jahre alten Person (Art. 63 Abs. 3 VRV)
-eines höchstens 7jährigen Kindes auf einem nicht sicheren Kindersitz (Art. 63 Abs. 3 VRV)
-
 1.
 2.
-3.
-
-1.
-2.
-610.1.
+610. 1.
 2.
 3.
 611.
@@ -1823,9 +1861,17 @@ eines höchstens 7jährigen Kindes auf einem nicht sicheren Kindersitz (Art. 63 
 7.
 8.
 9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
 
-18
-
+Mitführen
+einer über 7 Jahre alten Person (Art. 63 Abs. 3 VRV)
+eines höchstens 7jährigen Kindes auf einem nicht sicheren Kindersitz (Art. 63 Abs. 3 VRV)
 Stossen eines Fahrzeugs oder Gegenstandes durch die Führerin
 oder den Führer (Art. 71 Abs. 1 VRV)
 Ziehen eines Fahrzeugs oder Gegenstandes durch die Führerin
@@ -1851,6 +1897,19 @@ Art. 24 Abs. 1 Bst. b SSV)
 Art. 24 Abs. 1 Bst. b SSV)
 «Geradeausfahren» (2.36, 2.40, 2.41; Art. 27 Abs. 1 SVG und
 Art. 24 Abs. 1 Bst. c und 3 SSV)
+«Rechtsabbiegen» (2.37, 2.39, 2.40; Art. 27 Abs. 1 SVG und
+Art. 24 Abs. 2 und 3 SSV)
+«Linksabbiegen» (2.38, 2.39, 2.41; Art. 27 Abs. 1 SVG und
+Art. 24 Abs. 2 und 3 SSV)
+«Kreisverkehr» (2.41.1; Art. 27 Abs. 1 SVG und Art. 24 Abs. 4
+SSV)
+«Abbiegen nach rechts verboten» (2.42; Art. 27 Abs. 1 SVG und
+Art. 25 Abs. 1 SSV)
+«Abbiegen nach links verboten» (2.43; Art. 27 Abs. 1 SVG und
+Art. 25 Abs. 1 SSV)
+«Wenden verboten» (2.46; Art. 27 Abs. 1 SVG und Art. 27 Abs. 1
+SSV)
+«Radweg» (2.60; Art. 27 Abs. 1 SVG und Art. 33 Abs. 1 SSV)
 
 20
 40
@@ -1867,52 +1926,34 @@ Art. 24 Abs. 1 Bst. c und 3 SSV)
 30
 30
 30
+30
+30
+30
+30
+30
+30
+30
 
-Ordnungsbussenverordnung
+19
 
 741.031
 
+Strassenverkehr
+
 Fr.
 
-10.
-11.
-12.
-13.
-14.
-15.
-16.
 17.
 18.
 
-«Rechtsabbiegen» (2.37, 2.39, 2.40; Art. 27 Abs. 1 SVG und
-Art. 24 Abs. 2 und 3 SSV)
-«Linksabbiegen» (2.38, 2.39, 2.41; Art. 27 Abs. 1 SVG und
-Art. 24 Abs. 2 und 3 SSV)
-«Kreisverkehr» (2.41.1; Art. 27 Abs. 1 SVG und Art. 24 Abs. 4
-SSV)
-«Abbiegen nach rechts verboten» (2.42; Art. 27 Abs. 1 SVG und
-Art. 25 Abs. 1 SSV)
-«Abbiegen nach links verboten» (2.43; Art. 27 Abs. 1 SVG und
-Art. 25 Abs. 1 SSV)
-«Wenden verboten» (2.46; Art. 27 Abs. 1 SVG und Art. 27 Abs. 1
-SSV)
-«Radweg» (2.60; Art. 27 Abs. 1 SVG und Art. 33 Abs. 1 SSV)
-«Wohnstrasse» (3.11; Art. 27 Abs. 1 SVG und Art. 43 Abs. 1
-SSV)
+«Wohnstrasse»20 (3.11; Art. 27 Abs. 1 SVG und Art. 43 Abs. 1
+SSV)21
 «Fussgängerzone» (2.59.3; Art. 27 Abs. 1 SVG und Art. 2a
-Abs. 1bis SSV)
+Abs. 1bis SSV22)
 
 30
 30
-30
-30
-30
-30
-30
-30
-30
 
-612.1.
+612. 1.
 2.
 
 Benützen eines Fussweges ohne abzusteigen (Art. 33 Abs. 2 SSV)
@@ -1935,20 +1976,19 @@ Nicht vollständiges Anhalten bei Stop-Signalen (Rollstopp)
 
 30
 
-615.1.
+615. 1.
 
-Nichtbeachten eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 68
-und 69 Abs. 3 SSV)
-Nichtbeachten eines «Wechselblinklichts» (3.20) oder eines
-«Einfachen Blinklichts» (3.21; Art. 28 SVG, Art. 68 Abs. 1 und
-93 Abs. 2 und 3 SSV)
-
-2.
-
-616.1.
+Nichtbeachten eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 68 und
+69 Abs. 3 SSV)
+Nichtbeachten eines «Wechselblinklichts» (3.20) oder eines «Einfachen Blinklichts» (3.21; Art. 28 SVG, Art. 68 Abs. 1 und 93
+Abs. 2 und 3 SSV)
 
 2.
-617.1.
+
+616. 1.
+
+2.
+617. 1.
 2.
 3.
 618.
@@ -1956,17 +1996,8 @@ Nichtbeachten eines «Wechselblinklichts» (3.20) oder eines
 Widerhandlung gegen die Einspurordnung durch Missachten des
 markierten Richtungspfeils sowie des Konturpfeils der Lichtsignalanlage (Art. 27 Abs. 1, 36 Abs. 1 SVG, Art. 68 Abs. 1 und
 74 Abs. 2 SSV)
-Nichtfortsetzen der Fahrt in Pfeilrichtung (Art. 27 Abs. 1 SVG
-und Art. 74 Abs. 2 SSV)
-
-30
-
-60
-60
-
-30
-30
-
+Nichtfortsetzen der Fahrt in Pfeilrichtung (Art. 27 Abs. 1 SVG und
+Art. 74 Abs. 2 SSV)
 Unterlassen des Handzeichens beim Rechtsabbiegen
 (Art. 39 Abs. 1 SVG und Art. 28 Abs. 1 VRV)
 Unterlassen des Handzeichens beim Linksabbiegen (Art. 39 Abs. 1
@@ -1974,25 +2005,21 @@ SVG und Art. 28 Abs. 1 VRV)
 Unterlassen des Handzeichens beim Überholen (Art. 28 Abs. 1
 VRV)
 
+30
+
+60
+60
+
+30
+30
+20
+30
 20
 
 Überfahren oder Überqueren einer Sicherheitslinie innerorts
 (Art. 34 Abs. 2 SVG und Art. 73 Abs. 6 Bst. a SSV)
 
 40
-
-20
-30
-
-19
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
-619.
 
 Befahren eines Busstreifens (Art. 27 Abs. 1, 43 Abs. 1 SVG und
 Art. 74 Abs. 4 SSV)
@@ -2016,8 +2043,26 @@ des Radstreifens
 30
 30
 
+619.
+
 1.
 2.
+20
+21
+22
+
+20
+
+Heute: «Begegnungszone»
+Heute: Art. 22b Abs. 1 SSV
+Heute: Art. 22c SSV
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
 622.
 1.
 2.
@@ -2037,7 +2082,7 @@ Radfahrerinnen und Radfahrer, Führerinnen und Führer
 von Motorfahrrädern; Bau- und Ausrüstungsvorschriften
 und administrative Bestimmungen
 
-700.1.
+700. 1.
 
 Benützen eines Fahrrades ohne gültige Fahrradvignette
 (Art. 18 Abs. 1 SVG)
@@ -2055,13 +2100,28 @@ Art. 175 Abs. 5 VTS und Weisungen EJPD vom 14. März 1977)
 3.
 4.
 
-701.1.
+701. 1.
 2.
 
 3.
 4.
 
+702.
+703.
+1.
+2.
+3.
+4.
+
 20
+20
+20
+
+40
+
+60
+80
+120
 
 Überlassen eines Fahrrades – namentlich einem Kind – ohne
 gültige Fahrradvignette zum Fahren (Art. 18 Abs. 1 und 99 Ziff. 4
@@ -2071,45 +2131,17 @@ Kontrollmarke bei bestehender Versicherung zum Gebrauch
 (Art. 90 Abs. 2 und 94 Abs. 6 VZV; Art. 175 Abs. 5 VTS und
 Weisungen EJPD vom 14. März 1977)
 Überlassen eines Motorfahrrades ohne den erforderlichen Fahrzeugausweis zum Gebrauch (Art. 90 Abs. 2 VZV)
-Überlassen eines Motorfahrrades ohne gültiges Kontrollschild
-oder ohne gültige Kontrollmarke zum Gebrauch (Art. 90 Abs. 2
-und 94 Abs. 6 VZV; Art. 175 Abs. 5 VTS und Weisungen EJPD
-vom 14. März 1977)
-
-20
-20
-20
-
-40
-
-60
-80
-120
-
-40
-
-60
-80
+Überlassen eines Motorfahrrades ohne gültiges Kontrollschild oder
+ohne gültige Kontrollmarke zum Gebrauch (Art. 90 Abs. 2 und 94
+Abs. 6 VZV; Art. 175 Abs. 5 VTS und Weisungen EJPD vom
+14. März 1977)
 
 120
-
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
-
-702.
 
 Fahren mit nicht gut lesbarem Kontrollschild (Art. 57 Abs. 2 VRV
 und Art. 175 Abs. 5 VTS)
 
-703.
-1.
-2.
-3.
-4.
-704.
+20
 
 Fahren ohne
 Glocke (Art. 175 Abs. 1 und 218 Abs. 2 VTS)
@@ -2118,41 +2150,53 @@ fest angebrachte Rückstrahler
 (Art. 180 Abs. 1 Bst. b und 217 Abs. 1 VTS)
 den erforderlichen Rückspiegel bei Motorfahrrädern
 (Art. 181 Abs. 1 VTS)
+
+40
+
+60
+80
+
+20
+20
+40
+20
+21
+
+741.031
+
+Strassenverkehr
+
+Fr.
+
+704.
+
 Mangelhafter Zustand des Reifens (Art. 175 Abs. 1 und 214
 Abs. 1 VTS)
 pro Rad
 
 8.
 
+20
+
 Mitfahrerinnen und Mitfahrer
 
 800.
+1.
+2.
+801. 1.
+2.
+3.
 
 Nichttragen
 der Sicherheitsgurten durch die Mitfahrerin oder den Mitfahrer
 (Art. 3a Abs. 1 VRV)
 des Schutzhelmes durch Mitfahrerin oder Mitfahrer auf Motorrädern und Kleinmotorrädern (Art. 3b VRV)
-
-1.
-2.
-801.1.
-2.
-3.
-
 Stossen eines Fahrzeugs oder Gegenstandes durch eine
 Mitfahrerin oder einen Mitfahrer (Art. 71 Abs. 1 VRV)
 Ziehen eines Fahrzeugs oder Gegenstandes durch eine Mitfahrerin
 oder einen Mitfahrer (Art. 71 Abs. 1 VRV)
 Schleppen eines Fahrzeugs oder Gegenstandes durch eine
 Mitfahrerin oder einen Mitfahrer (Art. 71 Abs. 1 VRV)
-
-20
-20
-20
-40
-20
-
-20
 
 60
 60
@@ -2202,6 +2246,14 @@ Nichtbeachten des Signals
 1.
 2.
 
+904.
+1.
+2.
+905.
+906.
+1.
+22
+
 Nichtbeachten
 eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 47 Abs. 6 und
 50a Abs. 1 VRV und Art. 68 SSV)
@@ -2212,18 +2264,6 @@ und 3 SSV und Art. 50a Abs. 1 VRV)
 20
 20
 
-21
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
-904.
-1.
-2.
-
 Betreten von
 Autobahnen (Art. 43 Abs. 3 SVG, Art. 36 Abs. 3 und 50a Abs. 1
 VRV)
@@ -2231,35 +2271,37 @@ Autostrassen (Art. 43 Abs. 3 SVG, Art. 36 Abs. 3 und 50a Abs. 1
 VRV)
 
 20
-20
-
-905.
 
 Umgehen, Übersteigen oder Unterqueren von Schranken oder
 Halbschranken (Art. 24 Abs. 3 und 50a Abs. 1 VRV)
 
 20
 
-906.
-
 Benützen eines Radweges durch Fussgängerinnen und Fussgänger,
 wenn
 ein Trottoir vorhanden ist (Art. 40 Abs. 2 VRV)
-ein Fussweg vorhanden ist (Art. 40 Abs. 2 VRV)
 
 10
-10
 
-1.
+20
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
 2.
-907.1.
+907. 1.
 2.
 3.
 4.
 5.
 6.
 
-22
+ein Fussweg vorhanden ist (Art. 40 Abs. 2 VRV)
+
+10
 
 Fahren ohne Licht (Art. 50a Abs. 4 VRV)
 Behinderndes Benützen der für die Fussgänger bestimmten
@@ -2279,11 +2321,13 @@ Missachten des Vortritts der Fussgänger (Art. 50a Abs. 2 VRV)
 20
 30
 
+23
+
 741.031
 
-Ordnungsbussenverordnung
+Strassenverkehr
 
-Anhang 216
+Anhang 223
 (Art. 3)
 
 Mindestanforderungen für Formulare
@@ -2311,7 +2355,9 @@ Polizeiorgan.
 
 B. Bedenkfrist-Formulare
 
-16
+23
+
+24
 
 1.
 
@@ -2336,11 +2382,3 @@ Buchstabe a als Steckzettel verwendet werden.
 
 Bereinigt gemäss Ziff. II der V vom 11. April 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 1372).
-
-23
-
-741.031
-
-24
-
-Strassenverkehr
