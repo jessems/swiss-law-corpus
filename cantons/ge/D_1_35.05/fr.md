@@ -1,0 +1,84 @@
+---
+jurisdiction: "GE"
+number: "D 1 35.05"
+title: "Règlement relatif à la répartition du produit des amendes"
+lang: "fr"
+version: "1994-01-01"
+source: "https://www.lexfind.ch/tolv/175345/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31412"
+format: "pdf"
+---
+
+Règlement relatif à la répartition du produit des
+amendes(1)
+
+D 1 35.05
+
+Tableau historique
+du 27 février 1951
+(Entrée en vigueur : 8 mars 1951)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+Article unique (3)
+La répartition du produit des amendes relatives aux contraventions est fixée comme suit : (8)
+a) le produit des amendes dont l'encaissement ou le recouvrement est opéré par la commune revient à celle-ci; le produit des amendes dont l'encaissement ou le recouvrement
+est opéré par la police revient à l'Etat; (8)
+b) l'Etat et les communes versent au fonds piscicole un tiers du produit des amendes pour infractions aux lois et règlements sur la pêche et sur la chasse; (8)
+c) le produit des amendes relatives aux infractions aux lois et règlements cantonaux et fédéraux concernant la police des forêts est versé au fonds forestier cantonal;
+d) le produit des amendes infligées par l'office vétérinaire cantonal pour infractions à l'ordonnance fédérale sur le contrôle des viandes, du 11 octobre 1957, et au règlement sur le
+contrôle des viandes, du 6 février 1991, perçu par le département du territoire ou le département des institutions, est versé au fonds cantonal créé par la loi sur le fonds cantonal
+des épizooties, du 18 juin 1938.(7)
+
+RSG
+
+Intitulé
+
+D 1 35.05
+
+R relatif à la répartition du produit des amendes
+
+Date d'adoption
+
+Entrée en vigueur
+
+27.02.1951
+
+08.03.1951
+
+30.12.1958
+
+01.04.1959
+
+11.09.1959
+20.09.1968
+31.08.1983
+20.12.1989
+28.02.1990
+08.01.1992
+27.01.1993
+
+16.09.1959
+24.09.1968
+08.09.1983
+30.12.1989
+08.03.1990
+16.01.1992
+01.01.1993
+
+22.12.1993
+
+01.01.1994
+
+Modifications :
+1. n.t. : intitulé du règlement
+Création du RSG
+2. n.t. : article unique/1d
+3. a. : article unique/2
+4. n.t. : article unique/d
+5. n.t. : dénomination du département (article unique/d)
+6. n.t. : article unique/b phr. 2
+7. n.t. : article unique/d
+8. n.t. : article unique phr. 1,
+article unique/a-b
+9. n.t. : dénomination du département (article unique/d)
