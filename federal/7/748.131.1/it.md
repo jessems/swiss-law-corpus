@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
 short: "OSIA"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000301-it-pdf-a.pdf"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’infrastruttura aeronautica
 748.131.1
 
 (OSIA)
-del 23 novembre 1994 (Stato 28 marzo 2000)
+del 23 novembre 1994 (Stato 6 giugno 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 6a, 8, 12, 36, 40, 41, 42 e 111 della legge federale del 21 dicembre 19481 sulla navigazione aerea (LNA),
@@ -996,27 +996,23 @@ Voli di diporto
 l'aerodromo. Esse vanno utilizzate alternativamente.
 
 Sezione 2: Regolamentazione applicabile ai voli notturni
-Art. 39
+Art. 3917
 
-Voli notturni (dalle ore 22 alle ore 6)
+Principi
 
-1 I decolli e gli atterraggi di aeromobili a motore fra le ore 22 e le ore 6 vanno auto-
+1 I decolli e gli atterraggi di voli non commerciali sono vietati fra le ore 22 e le ore 6.
+2 I decolli e gli atterraggi di voli commerciali sono limitati fra le ore 22 e le ore 6
 
-rizzati con il massimo riserbo, qualunque sia il numero totale di movimenti.17
-2 Sono ammessi:
-
-a.
+conformemente alle prescrizioni degli articoli 39a e 39b.
 
 16
 
 17
 
-senza autorizzazione speciale:
-
 Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
 703).
-RU 2000 186
+Nuovo testo giusta il n. 2 dell'annesso dell'O del 12 apr. 2000 (RU 2000 1388).
 
 15
 
@@ -1024,196 +1020,95 @@ RU 2000 186
 
 Aviazione
 
-1.
+3 L’esercente dell’aerodromo può, in circostanze impreviste e straordinarie, accordare deroghe alle prescrizioni giusta i capoversi 1 e 2. Egli notifica tali deroghe
+all’Ufficio federale.
+4 Non sottostanno a limitazioni gli atterraggi d’emergenza nonché i decolli o gli atterraggi per voli di ricerca e di salvataggio, voli delle aeroambulanze e degli aeromobili adibiti a compiti di polizia, voli per l’aiuto in caso di catastrofe, voli di aeromobili militari svizzeri e voli di aeromobili di Stato autorizzati dall’Ufficio federale.
+5 Il numero di decolli e atterraggi fra le ore 22 e le ore 6, nonché i tipi di aeromobili
 
-i voli del traffico di linea effettuati secondo gli orari approvati dall’ufficio,
-i voli di ricerca e di salvataggio,
-i voli di aeromobili militari svizzeri;
+impiegati, devono figurare nella statistica degli aerodromi.
+6 L’impresa di trasporti aerei adotta la massima cautela nella pianificazione dei voli
+fra le ore 22 e le ore 6.
 
-2.
-3.
+Art. 39a18
+
+Limitazioni relative ai voli commerciali sugli aeroporti nazionali
+di Ginevra e Zurigo
+
+1 I decolli dagli aeroporti nazionali di Ginevra e Zurigo sono:
+
+a.
+
+consentiti fra le ore 22 e le ore 24:
+1.19 per voli commerciali con una distanza di volo non stop di oltre 5000
+km con aeromobili le cui emissioni foniche non superano l’indice di
+rumore 98;
+2. per gli altri voli commerciali con aeromobili le cui emissioni foniche
+non superano l’indice di rumore 96;
+
 b.
 
-con l’autorizzazione dell’ufficio:
-1. i voli commerciali del traffico fuori linea,
-2. i voli di aeromobili di Stato o quelli adibiti a compiti di polizia o sorveglianza,
+vietati fra le ore 24 e le ore 6.
 
-c.
+2 Gli atterraggi di voli commerciali sugli aeroporti nazionali di Ginevra e Zurigo
 
-con l’autorizzazione del capo dell’aerodromo:
-1. i voli privati verso o da un altro aerodromo svizzero, sempreché il capo
-di questo aerodromo li abbia autorizzati,
-2. i voli privati a destinazione o in provenienza dall'estero,
-3. i voli di controllo urgenti,
-4. i voli di allenamento, purché il regolamento d'esercizio dell'aerodromo
-non li escluda di notte.
+sono:
+a.
 
-3 Sono salve le regolamentazioni applicabili ai voli notturni che figurano nelle con-
+consentiti tra le ore 22 e le ore 24 e dopo le ore 5;
 
-cessioni degli aeroporti e le altre restrizioni previste nei regolamenti approvati ufficialmente che disciplinano l'esercizio degli aerodromi.
-4 Il numero di decolli e di atterraggi notturni deve figurare nella statistica degli ae-
+b.
 
-rodromi.
+vietati fra le ore 24 e le ore 5.
 
-Sezione 3: Zone di rumore
-Art. 40
+3 I decolli o gli atterraggi in ritardo rispetto al piano di volo sono consentiti al mas-
 
-Principi
+simo sino alle ore 00.30.
+Art. 39b20
 
-1 Per ogni aeroporto in Svizzera, l'esercente deve stabilire zone di rumore. Per l'ae-
+Limitazioni relative ai voli commerciali sugli altri aerodromi
 
-roporto di Basilea-Mulhouse, le zone di rumore vengono stabilite, se necessario,
-dall'ufficio.
-2 Occorre consultare i governi dei Cantoni interessati, l'ufficio e l'Ufficio federale
+1 I decolli e gli atterraggi di voli commerciali dagli altri aeroporti sono:
 
-dell'ambiente, delle foreste e del paesaggio (UFAFP).
-3 Il deposito pubblico dei piani, la procedura di opposizione, l'approvazione e la
+a.
 
-pubblicazione dei piani di zona nonché l'indennizzo dei proprietari fondiari lesi sono
-disciplinati dagli articoli 43 e 44 della legge sulla navigazione aerea.
-4 Qualora la situazione cambiasse fondamentalmente, in particolare a seguito di mo-
+consentiti fra le ore 22 e le ore 23 con aeromobili le cui emissioni foniche
+non superano l’indice di rumore 87;
 
-difiche all'esercizio di un aeroporto o grazie ad innovazioni tecniche, il dipartimento
-ordina di ridefinire le zone di rumore e fissa un termine per l'esecuzione.
-Art. 41
+b.
 
-Esposizione al rumore
+vietati fra le ore 23 e le ore 6.
 
-1 Le zone di rumore A, B e C sono fissate secondo l'esposizione al rumore nei din-
+2 I decolli e gli atterraggi di voli commerciali sui campi d’aviazione sono vietati fra
 
-torni di ogni aeroporto.
+le ore 22 e le ore 6.
+
+18
+19
+20
 
 16
 
-748.131.1
+Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
+Vedi anche la disp. fin. della modificazione del 12 apr. 2000 alla fine del presente testo.
+Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
 
 Infrastruttura aeronautica
 
-2 D’intesa con il Dipartimento federale dell’interno, il dipartimento emana prescrizioni sul modo di determinare l’esposizione al rumore e stabilisce i valori limite per
-le diverse zone.
-3 Per determinare l’esposizione al rumore in vista di stabilire le zone di rumore, occorre tener conto dello sviluppo prevedibile delle costruzioni e dell’esercizio dell’aeroporto.
-
-Art. 42
-
-Utilizzazione ammissibile
-
-1 Nelle zone di rumore sono ammesse le seguenti utilizzazioni:
-
-Zona A:
-
-Zona B:
-
-Zona C:
-
-1.
-
-agricoltura
-
-2.
-
-depositi
-
-3.
-
-costruzioni e installazioni militari
-
-4.
-
-edifici aeroportuali
-
-1.
-
-utilizzazione secondo la zona A
-
-2.
-
-costruzioni industriali e artigianali
-
-3.
-
-edifici commerciali e uffici insonorizzati
-
-4.
-
-alloggi insonorizzati per i custodi
-
-1.
-
-utilizzazione secondo le zone A e B
-
-2.
-
-edifici commerciali e uffici
-
-3.
-
-case d’abitazione insonorizzate
-
-4.
-
-edifici scolastici insonorizzati
-
-2 Nelle zone di rumore è vietato costruire o ampliare considerevolmente ospedali e
-
-case di cura.
-3 Nelle zone di rumore, le autorità competenti in virtù del diritto cantonale non pos-
-
-sono stabilire nuove zone edificabili riservate alla costruzione di case d'abitazione.
-4 D'intesa con l'UFAFP, l'ufficio può, in singoli casi e per motivi importanti, permet-
-
-tere modi di utilizzazione in deroga ai capoversi 1 e 2.
-5 Un edificio che è stato costruito in una zona di rumore prima dell'esposizione pub-
-
-blica dei piani può continuare ad essere utilizzato allo stesso modo.
-Art. 43
-
-Limiti delle zone
-
-Nell'interesse di una pianificazione locale adeguata, i limiti delle diverse zone seguono in modo appropriato i contorni del terreno (strade, corsi d'acqua, margini di
-boschi, limiti di terreni); tuttavia, non bisogna distanziarsi sensibilmente dalle curve
-di valore del rumore calcolate.
-Art. 44
-
-Insonorizzazione
-
-D'intesa con il Dipartimento federale dell'interno, il dipartimento stabilisce le esigenze minime che devono soddisfare gli edifici insonorizzati.
-17
+Art. 39c21
 
 748.131.1
 
-Art. 45
+Emissione fonica determinante
 
-Aviazione
+L’indice di rumore determinante è la media aritmetica dei due valori d’ammissione
+misurati lateralmente e flyover di un tipo di aeromobile, calcolata secondo la norma
+dell’Organizzazione dell’aviazione civile internazionale ICAO, allegato 16, volume
+1, capitolo 322.
 
-Autorizzazione di costruzione
+Sezione 3:23 ...
+Art. 40 a 47
 
-L'autorità competente di polizia edilizia può rilasciare l'autorizzazione di costruzione per un edificio che si trova in una zona di rumore soltanto se:
-a.
-
-l'edificio è ammesso nella zona di rumore in questione;
-
-b.
-
-i provvedimenti di insonorizzazione prescritti sono realizzati.
-
-Art. 46
-
-Trasformazione di edifici e modifica della destinazione
-
-1 Se, secondo il diritto cantonale, è necessaria un'autorizzazione per la trasformazio-
-
-ne di edifici, l'articolo 45 è applicabile per analogia.
-2 Nelle zone di rumore, gli edifici o parti di essi possono essere destinati ad un altro
-
-uso solo se la nuova destinazione è autorizzata.
-Art. 47
-
-Deposito pubblico dei piani
-
-Il piano di zona è depositato pubblicamente nei Comuni interessati. Per i nuovi aeroporti, il deposito dei piani ha luogo prima dell'inizio dei lavori di costruzione,
-sulla base di una stima del livello probabile di esposizione al rumore approvata dall'ufficio e dall'UFAFP.
-
-Titolo terzo: 18...
+Titolo terzo: 24...
 Art. 48 e 49
 
 Titolo quarto: Atterraggi esterni
@@ -1234,44 +1129,50 @@ utilizzabile. È riservata l'autorizzazione per manifestazioni aeronautiche pubb
 di fuori degli aerodromi.
 4 L'ufficio può emanare direttive sull'utilizzazione delle aree d'atterraggio esterno.
 
-18
-
-18
-
-Abrogato dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-
-Infrastruttura aeronautica
-
 Art. 51
-
-748.131.1
 
 Casi particolari
 
-1 Gli atterraggi su distese d’acqua pubbliche sono autorizzati solo se il richiedente
+1 Gli atterraggi su distese d'acqua pubbliche sono autorizzati solo se il richiedente
 
 può fornire la prova che l'autorità cantonale competente non solleva nessuna obiezione.
 2 Gli atterraggi esterni su aree escluse dalla linea doganale sono autorizzati unica-
 
 mente dopo aver consultato la Direzione generale delle dogane.
+21
+22
+23
+24
+
+Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
+Ottenibile presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
+Abrogata dal n. 2 dell'annesso dell'O del 12 apr. 2000 (RU 2000 1388).
+Abrogato dal n. II 6 dell'O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+17
+
+748.131.1
+
 Art. 52
+
+Aviazione
 
 Protezione delle zone residenziali
 
-L'autorizzazione contempla le istruzioni necessarie a garantire la sicurezza dell'aviazione e a proteggere le zone residenziali. Le traiettorie e le quote di volo vanno fissate in modo tale da non creare inconvenienti troppo gravi per le zone residenziali,
+L’autorizzazione contempla le istruzioni necessarie a garantire la sicurezza dell’aviazione e a proteggere le zone residenziali. Le traiettorie e le quote di volo vanno fissate in modo tale da non creare inconvenienti troppo gravi per le zone residenziali,
 gli ospedali, le scuole e gli stabilimenti analoghi.
 Art. 53
 
 Protezione della natura
 
-1 In collaborazione con l'UFAFP, l'ufficio partecipa all'elaborazione di norme d'eser-
+1 In collaborazione con l’UFAFP, l’ufficio partecipa all’elaborazione di norme d’eser-
 
 cizio facoltative, intese a proteggere la natura ed applicabili a determinate categorie
 di aeromobili.
 2 Allo scopo di proteggere la natura, il dipartimento può prescrivere, per determinate
 
-categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.19
+categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.25
 
 Capitolo 2: Aree d’atterraggio in montagna
 Art. 54
@@ -1281,7 +1182,7 @@ Designazione
 1 Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a
 
 scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal dipartimento, d’intesa con il DDPS e le autorità
-cantonali competenti.20
+cantonali competenti.26
 2 Prima di designare tali aree, occorre consultare la Commissione federale per la
 
 protezione della natura e del paesaggio, il Club alpino svizzero e gli enti turistici
@@ -1289,10 +1190,28 @@ interessati.
 3 Il numero massimo delle aree di atterraggio in montagna è fissato a 48. Gli aero-
 
 dromi situati ad un'altitudine superiore a 1100 m e autorizzati dopo l'entrata in vigore della presente ordinanza sono compresi in questo numero, a meno che non servano esclusivamente al servizio di rifornimento o ritiro di merci.
+Art. 55
 
-19
+Atterraggi fuori delle aeree di atterraggio in montagna
 
-20
+1 Atterraggi esterni a scopo d'istruzione sono autorizzati anche fuori delle aeree di
+
+atterraggio in montagna:
+
+25
+
+26
+
+18
+
+a.
+
+fino ad un'altitudine di 2000 m;
+
+b.
+
+ad un'altitudine superiore a 2000 m, per l'istruzione di piloti d'elicotteri,
+nelle aree che sono state designate dal dipartimento.
 
 Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
@@ -1301,31 +1220,13 @@ Nuovo testo giusta il n. II 6 dell'O del 2 feb. 2000 relativa alla legge federal
 coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
 703).
 
-19
+Infrastruttura aeronautica
 
 748.131.1
 
-Art. 55
-
-Aviazione
-
-Atterraggi fuori delle aeree di atterraggio in montagna
-
-1 Atterraggi esterni a scopo d’istruzione sono autorizzati anche fuori delle aeree di
-
-atterraggio in montagna:
-a.
-
-fino ad un’altitudine di 2000 m;
-
-b.
-
-ad un’altitudine superiore a 2000 m, per l’istruzione di piloti d’elicotteri,
-nelle aree che sono state designate dal dipartimento.
-
 2 Tali atterraggi possono essere eseguiti unicamente da allievi piloti che adempiono
 
-le condizioni fissate dal dipartimento nel regolamento del 25 marzo 197521 concernente le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri a pagamento.
+le condizioni fissate dal dipartimento nel regolamento del 25 marzo 197527 concernente le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri a pagamento.
 3 Per perfezionare l'istruzione di persone al servizio di organizzazioni di salvataggio,
 
 l'ufficio può autorizzare atterraggi al di fuori delle suddette aree per un periodo determinato. A questi voli sono ammesse solo persone istruite per partecipare a operazioni di soccorso.
@@ -1365,16 +1266,6 @@ Diritto privato
 
 È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle turbative del possesso e di chiedere il risarcimento dei danni.
 
-21
-
-20
-
-RS 748.222.1
-
-Infrastruttura aeronautica
-
-748.131.1
-
 Titolo quinto: Ostacoli alla navigazione aerea
 Capitolo 1: Disposizioni generali
 Art. 59
@@ -1382,8 +1273,19 @@ Art. 59
 Servizio cantonale
 
 I Cantoni designano i servizi cantonali incaricati di ricevere le notifiche concernenti
-gli ostacoli alla navigazione aerea e di trasmetterli all’ufficio.
+gli ostacoli alla navigazione aerea e di trasmetterli all'ufficio.
+
+27
+
+RS 748.222.1
+
+19
+
+748.131.1
+
 Art. 60
+
+Aviazione
 
 Lista
 
@@ -1440,16 +1342,10 @@ a.
 raggiunge un'altezza o una distanza dal suolo, misurata perpendicolarmente,
 di 60 m e oltre in una zona edificata;
 
-21
-
-748.131.1
-
-Aviazione
-
 b.
 
-raggiunge un’altezza o una distanza dal suolo, misurata perpendicolarmente,
-di 25 m e oltre in un’altra regione;
+raggiunge un'altezza o una distanza dal suolo, misurata perpendicolarmente,
+di 25 m e oltre in un'altra regione;
 
 c.
 
@@ -1457,7 +1353,13 @@ attraversa una superficie determinante del catasto di limitazione degli ostacoli
 
 2 Il progetto, unitamente ai piani e ai documenti, va notificato al servizio cantonale.
 
+20
+
+Infrastruttura aeronautica
+
 Art. 64
+
+748.131.1
 
 Costruzione e modifica di linee ad alta tensione
 
@@ -1506,14 +1408,7 @@ aerea.
 2 Se si rivela necessario sopprimere del tutto o in parte un impianto, il dipartimento
 
 può far uso del diritto di espropriazione o trasferirlo a terzi.
-
-22
-
-Infrastruttura aeronautica
-
 Art. 68
-
-748.131.1
 
 Ostacoli non più utilizzati
 
@@ -1525,7 +1420,14 @@ Manutenzione
 
 Il proprietario di un ostacolo è responsabile dello stato impeccabile della marcatura
 prescritta e del buon funzionamento dei segnali luminosi.
+
+21
+
+748.131.1
+
 Art. 70
+
+Aviazione
 
 Spese
 
@@ -1581,12 +1483,6 @@ sporre del fondo assoggettato ad un piano delle zone di sicurezza.
 3 In caso di opposizione, è esperita una procedura di conciliazione. Se non è possi-
 
 bile un'intesa, la decisione spetta al dipartimento.
-23
-
-748.131.1
-
-Aviazione
-
 4 Il dipartimento approva il piano della zona di sicurezza che gli è stato trasmesso
 
 dall'esercente dell'aeroporto o dall'ufficio.
@@ -1594,16 +1490,22 @@ dall'esercente dell'aeroporto o dall'ufficio.
 
 negli organi ufficiali cantonali.
 
+22
+
+Infrastruttura aeronautica
+
+748.131.1
+
 Titolo sesto: Disposizioni finali
 Art. 74
 
 Diritto vigente: modificazione
 
-L'ordinanza del 19 ottobre 198822 concernente l'esame dell'impatto sull'ambiente
+L’ordinanza del 19 ottobre 198828 concernente l’esame dell’impatto sull’ambiente
 (OEIA) è modificata come segue:
 Allegato n. 14.1, 14.2 e 14.3
 ...
-Art. 74a23
+Art. 74a29
 
 Disposizioni transitorie
 
@@ -1619,11 +1521,23 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-22
-23
+Disposizione finale della modificazione del 12 aprile 200030
+I decolli di voli commerciali giusta l’articolo 39a capoverso 1 lettera a numero 1
+sono autorizzati sino al 31 marzo 2002 anche con aeromobili le cui emissioni foniche superano l’indice di rumore 98.
 
-24
+28
+29
+30
 
 RS 814.011. Le modificazioni qui appresso sono inserite nell’O menzionata.
 Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+RU 2000 1388
+
+23
+
+748.131.1
+
+24
+
+Aviazione
