@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010301-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 20. Februar 2001)
+vom 7. Dezember 1998 (Stand am 4. September 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -122,10 +122,10 @@ Berechtigten. Als Marktanteil eines Berechtigten gilt sein Anteil an der gesamte
 
 SR 632.10 Anhang
 SR 916.01
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-392).
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-392).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 392).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 392).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -164,12 +164,11 @@ am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum
 oder
 
 c.7 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung (Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 20008).
-2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handels-
-
-stufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
+2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handelsstufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
 Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
 die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
 gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
+
 Art. 8
 
 Besondere Einfuhrtoleranzen bei Sendungen
@@ -199,7 +198,9 @@ Qualitätskontrolle für die Ausfuhr
 1 Die Waren nach Anhang 2 unterstehen der Konformitätskontrolle gemäss den im
 
 selben Anhang aufgeführten Normen des Wirtschaftsausschusses der Vereinten Nationen für Europa (ECE/UNO).
-2 Das Bundesamt passt die Angaben im Anhang 2 dem letzten Stand der ECE/UNONormen an.
+2 Das Bundesamt passt die Angaben im Anhang 2 dem letzten Stand der ECE/UNO-
+
+Normen an.
 
 2. Abschnitt: Tiefkühlgemüse
 Art. 10
@@ -316,12 +317,16 @@ Zuteilung der Zollkontingentsanteile an den Zollkontingenten
 Nummer 29 und 31
 
 1 Die Zollkontingentsanteile am Zollkontingent Nummer 29 werden vom Bundesamt
+
 in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
 Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und können
 ein weiteres Mal zugeteilt werden.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
+
 nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
-3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuchstellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
+3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuch-
+
+stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
 5. Abschnitt: Obstgehölze
 Art. 18
@@ -431,13 +436,21 @@ Art. 25
 Übergangsbestimmungen
 
 Für das Jahr 1999:
-a. verteilt das Bundesamt die Zollkontingentsteilmengen für Tomaten und Salatgurken nach Massgabe des Kriteriums nach Artikel 6 Absatz 1 Buchstabe
-c;
-b. verteilt es die Zollkontingentsteilmengen für Äpfel nach Massgabe ihrer Einfuhren zum KZA und zum AKZA in den drei vorhergegangenen Jahren;
-c. teilt es den Berechtigten die Anteile des Zollkontingents Nummer 13 nach
+a.
+
+verteilt das Bundesamt die Zollkontingentsteilmengen für Tomaten und Salatgurken nach Massgabe des Kriteriums nach Artikel 6 Absatz 1 Buchstabe c;
+
+b.
+
+verteilt es die Zollkontingentsteilmengen für Äpfel nach Massgabe ihrer Einfuhren zum KZA und zum AKZA in den drei vorhergegangenen Jahren;
+
+c.
+
+teilt es den Berechtigten die Anteile des Zollkontingents Nummer 13 nach
 folgenden Kriterien zu:
 1. 80 Prozent nach Massgabe der Einfuhren im Vorjahr;
 2. 20 Prozent nach Massgabe der Inlandleistung des Vorjahres.
+
 Art. 26
 
 Inkrafttreten
@@ -446,9 +459,9 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 8
 
-916.121.10
-
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
 
 Anhang 112
 (Art. 1 und 2)
@@ -528,12 +541,10 @@ Frisches Gemüse und frisches Obst
 Tomaten, frisch oder gekühlt:
 0702.0010/0019
 – Cherry-Tomaten (Kirschentomaten)
-0702.0020/0029
-– Peretti-Tomaten (längliche Form)
 12
 
-Bereinigt durch Ziff. II der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
-(AS 2001 330).
+Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330) und Anhang Ziff. 16 der
+V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
 
 9
 
@@ -546,8 +557,10 @@ Tarifnummer
 
 Warenbezeichnung
 
+0702.0020/0029
 0702.0030/0039
 
+– Peretti-Tomaten (längliche Form)
 – andere Tomaten, mit einem Durchmesser von 80 mm und mehr
 (so genannte Fleischtomaten)
 – andere Tomaten
@@ -601,7 +614,6 @@ gekühlt:
 – – – – anderer
 – – – andere
 – Zichorien:
-– – Witloof-Zichorie (Cichorium intybus var. foliosum)
 
 0702.0090/0099
 0703.
@@ -639,61 +651,21 @@ gekühlt:
 0705.1940/1949
 0705.1950/1959
 0705.1990/1999
-0705.2110/2119
 
 10
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
+916.121.10
+
 Marktordnung
 Tarifnummer
 
-0705.2910/2919
-0705.2920/2929
-0705.2930/2939
-0705.2940/2949
-0705.2950/2959
-0705.2960/2969
-0705.2970/2979
-0706.
-
-0706.1010/1029
-0706.1030/1039
-0706.9011/9019
-0706.9021/9029
-0706.9030/9039
-0706.9040/9049
-0706.9050/9059
-0706.9060/9069
-0707.
-0707.0010/0019
-0707.0020/0029
-0707.0030/0039
-0707.0040/0049
-0708.
-0708.1010/1019
-0708.1020/1029
-0708.2021/2029
-0708.2031/2039
-0708.2041/2049
-0708.2091/2099
-0708.9080/9089
-0709.
-0709.1010/1019
-0709.2010/2019
-0709.3010/3019
-0709.4010/4019
-0709.4020/4029
-0709.4090/4099
-0709.7010/7019
-0709.9011/9019
-0709.9020/9029
-0709.9030/9039
-
-916.121.10
-
 Warenbezeichnung
 
+0705.2110/2119
+
+– – Witloof-Zichorie (Cichorium intybus var. foliosum)
 – – andere:
 – – – Endiviensalat, glatt
 – – – Endiviensalat, gekraust (Frisée)
@@ -748,7 +720,47 @@ Andere Gemüse, frisch oder gekühlt:
 – andere:
 – – Kardy
 – – Fenchel
-– – Rhabarber
+
+0705.2910/2919
+0705.2920/2929
+0705.2930/2939
+0705.2940/2949
+0705.2950/2959
+0705.2960/2969
+0705.2970/2979
+0706.
+
+0706.1010/1029
+0706.1030/1039
+0706.9011/9019
+0706.9021/9029
+0706.9030/9039
+0706.9040/9049
+0706.9050/9059
+0706.9060/9069
+0707.
+0707.0010/0019
+0707.0020/0029
+0707.0030/0039
+0707.0040/0049
+0708.
+0708.1010/1019
+0708.1020/1029
+0708.2021/2029
+0708.2031/2039
+0708.2041/2049
+0708.2091/2099
+0708.9080/9089
+0709.
+0709.1010/1019
+0709.2010/2019
+0709.3010/3019
+0709.4010/4019
+0709.4020/4029
+0709.4090/4099
+0709.7010/7019
+0709.9011/9019
+0709.9020/9029
 
 11
 
@@ -761,12 +773,14 @@ Tarifnummer
 
 Warenbezeichnung
 
+0709.9030/9039
 0709.9040/9049
 0709.9050/9059
 0709.9060/9069
 0709.9070/9079
 0808.
 
+– – Rhabarber
 – – Petersilie
 – – Zucchetti (einschliesslich Zucchettiblüten)
 – – Mangold (Krautstiele, Schnittmangold)
@@ -778,7 +792,10 @@ Warenbezeichnung
 – – andere Birnen und Quitten:
 – – – in offener Packung
 – – – in anderer Packung
-Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und Nektarinen), Pflaumen (einschliesslich Zwetschgen), frisch, ausgenommen zerstampfte oder zufolge des Transports zu Mus gewordene Früchte:
+Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und
+Nektarinen), Pflaumen (einschliesslich Zwetschgen), frisch,
+ausgenommen zerstampfte oder zufolge des Transports zu Mus
+gewordene Früchte:
 – Aprikosen:
 – – in offener Packung
 – – in anderer Packung
@@ -843,9 +860,6 @@ Mostobst und Obsterzeugnisse
 0808.1011/1019
 – – zu Most- und Brennzwecken
 – Birnen:
-ex 0808.2011/2019 – – zu Most- und Brennzwecken
-1302.
-Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate; Agar-
 
 12
 
@@ -854,69 +868,64 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 Marktordnung
 Tarifnummer
 
-1302.2019
-1302.2029
-2009.
-
-2009.7018/7019
-2009.7021/7029
-2009.7031/7039
-2009.8028/8029
-2009.8031/8039
-2009.8041/8049
-2009.9011/9019
-2009.9031/9039
-2009.9041/9049
-2009.9051/9059
-2009.9071/9079
-2009.9081/9089
-2202.
-
-2202.9021/9029
-
-2202.9051/9059
-2202.9071/9079
-2206.
-
-2206.0011/0019
-
 916.121.10
 
 Warenbezeichnung
 
-Agar und andere Schleime und Verdickungsstoffe von Pflanzen, auch
-modifiziert:
+ex 0808.2011/2019 – – zu Most- und Brennzwecken
+1302.
+Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate;
+Agar-Agar und andere Schleime und Verdickungsstoffe von Pflanzen,
+auch modifiziert:
 – Pektinstoffe, Pektinate und Pektate:
 – – Pektin fest:
 – – – zum Amidieren, Hydrolisieren, Verseifen, Standardisieren
+1302.2019
 – – – anderes
 – – Pektin flüssig:
 – – – zum Amidieren, Hydrolisieren, Verseifen, Standardisieren
+1302.2029
 – – – anderes
-Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder anderen Süssstoffen:
+2009.
+Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht
+gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder
+anderen Süssstoffen:
 – Apfelsaft
+2009.7111/7119
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
 von mehr als 3 Liter
+2009.7121/7129
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
 von nicht mehr als 3 Liter
+2009.7910/7990
 – – eingedickt
 – Birnensaft:
+2009.8028/8029
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
 von mehr als 3 Liter
+2009.8031/8039
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
 von nicht mehr als 3 Liter
+2009.8041/8049
 – – eingedickt
 – Mischungen von Säften:
 – – Gemüsesäfte:
+2009.9011/9019
 – – – Kernobstsaft enthaltend
 – – andere:
+2009.9031/9039
 – – – auf der Grundlage von Kernobstsaft, eingedickt
 – – – andere, ohne Zusatz von Zucker oder anderen Süssstoffen:
+2009.9041/9049
 – – – – Kernobstsaft enthaltend, eingedickt
+2009.9051/9059
 – – – – Kernobstsaft enthaltend, nicht eingedickt
 – – – andere, mit Zusatz von Zucker oder anderen Süssstoffen:
+2009.9071/9079
 – – – – Kernobstsaft enthaltend, eingedickt
+2009.9081/9089
 – – – – Kernobstsaft enthaltend, nicht eingedickt
+2202.
 Wasser, einschliesslich Mineralwasser und mit Kohlensäure versetztes
 Wasser, mit Zusatz von Zucker oder anderen Süssstoffen oder
 aromatisiert, und andere nichtalkoholische Getränke, ausgenommen
@@ -924,22 +933,43 @@ Frucht- oder Gemüsesäfte der Nr. 2009:
 – andere
 – – Frucht- oder Gemüsesäfte, mit Wasser verdünnt oder mit
 Kohlensäure versetzt:
+2202.9021/9029
 – – – Kernobstsaft, in Behältnissen mit einem Fassungsvermögen von
 nicht mehr als 2 Liter
 – – – andere, ausgenommen Gemüsesäfte:
 – – – – ohne Zusatz von Zucker oder anderen Süssstoffen:
+2202.9051/9059
 – – – – – Kernobstsaft und kernobstsafthaltige Mischungen
 – – – Gemüsesäfte:
+2202.9071/9079
 – – – – kernobstsafthaltige Mischungen
-Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met); Mischungen von gegorenen Getränken sowie Mischungen von gegorenen Getränken und nichtalkoholischen Getränken, anderweitig weder genannt
-noch inbegriffen:
-– Apfel und Birnenwein
 
 13
 
 916.121.10
 
 Landwirtschaft
+
+Marktordnung
+Tarifnummer
+
+Warenbezeichnung
+
+2206.
+
+Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met);
+Mischungen von gegorenen Getränken sowie Mischungen von
+gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
+weder genannt noch inbegriffen:
+– Apfel und Birnenwein
+
+2206.0011/0019
+
+14
+
+916.121.10
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 Anhang 213
 (Art. 1 und 9)
@@ -949,105 +979,85 @@ Tarifnummer
 ECE/UNO-Normen im Bereich frisches Gemüse und frisches Obst
 Ware
 
-Nummer
-der Norm
-
 Frische Gemüse und frisches Obst
 0702.0010/0099
 Tomaten
-FFV-36
 0703.1020/1079
 Zwiebeln
-FFV-25
 0703.9010/9029
 Lauch
-FFV-21
 0704.1010/1099
 Blumenkohl
-FFV-11
 0704.2010/2019
 Rosenkohl
-FFV-08
 0704.9011/9049
 Kohl
-FFV-09
 0704.9050/9059
 Broccoli
-FFV-48
 0704.9060/9062
 Chinakohl
-FFV-44
 0705.1111/1999 und
 0705.2910/2929
-Salate, Endiviensalate gekraust und glatt FFV-22
+Salate, Endiviensalate gekraust und glatt
 0705.2110/2119
-Witloof-Zichorie (Cichorium intybus var. FFV-38
+Witloof-Zichorie (Cichorium intybus var.
 foliosum)
 0706.1010/1029
 Karotten
-FFV-10
 0706.9021/9029
 Schwarzwurzeln
-FFV-33
 0706.9050/9069
 Rettiche
-FFV-43
 0707.0010/0049
 Gurken
-FFV-15
 0708.1010/1029
 Erbsen
-FFV-27
 0708.2021/2099
 Bohnen
-FFV-06
 0709.2010/2090
 Spargeln
-FFV-04
 0709.3010/3019
 Auberginen
-FFV-05
 0709.4010/4099
 Stangensellerie
-FFV-12
 0709.7010/7019
 Spinat
-FFV-34
 0709.9020/9029
 Fenchel
-FFV-16
 0709.9030/9039
 Rhabarber
-FFV-40
 0709.9050/9059
 Zucchetti
-FFV-41
 0808.1021/1039 und
 0808.2021/2039
 Äpfel und Birnen
-FFV-01
 0809.1011/1099
 Aprikosen
-FFV-02
 0809.2010/2019
 Kirschen
-FFV-13
 0809.4012/4094
 Pflaumen
-FFV-29
 0810.1010/1019
 Erdbeeren
-FFV-35
 0810.2010/2019
 Himbeeren
-FFV-32
 
 13
 
-14
+Nummer
+der Norm
 
 Letzte
 Revision
+
+FFV-36
+FFV-25
+FFV-21
+FFV-11
+FFV-08
+FFV-09
+FFV-48
+FFV-44
 
 2000
 1988
@@ -1057,8 +1067,27 @@ Revision
 2000
 1999
 1991
+
+FFV-22
+FFV-38
+
 1991
 1992
+
+FFV-10
+FFV-33
+FFV-43
+FFV-15
+FFV-27
+FFV-06
+FFV-04
+FFV-05
+FFV-12
+FFV-34
+FFV-16
+FFV-40
+FFV-41
+
 1998
 1996
 1988
@@ -1072,6 +1101,14 @@ Revision
 2000
 1996
 2000
+
+FFV-01
+FFV-02
+FFV-13
+FFV-29
+FFV-35
+FFV-32
+
 2000
 1992
 1988
@@ -1079,5 +1116,13 @@ Revision
 1992
 1988
 
-Fassung gemäss Ziff. I der V des BLW vom 24. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS
-2000 2928).
+Fassung gemäss Ziff. I der V des BLW vom 24. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2928).
+
+15
+
+916.121.10
+
+16
+
+Landwirtschaft
