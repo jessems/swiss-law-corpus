@@ -1,0 +1,230 @@
+---
+jurisdiction: "CH"
+sr: "837.174"
+eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
+title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
+lang: "fr"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20000101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur la prévoyance professionnelle obligatoire
+des chômeurs
+
+837.174
+
+du 3 mars 1997 (Etat le 22 février 2000)
+
+Le Conseil fédéral suisse,
+vu l’article 22a, 3e alinéa, de la loi sur l'assurance-chômage1 (LACI);
+vu l'article 97, 1er alinéa, de la loi fédérale du 25 juin 1982 2 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP),
+arrête:
+
+Art. 1
+
+Personnes assurées
+
+1 Sont soumis à l'assurance obligatoire pour les risques de décès et d'invalidité les
+
+chômeurs qui:
+a.
+
+ont droit aux indemnités journalières de l'assurance-chômage en vertu de
+l'article 8 LACI ou touchent des indemnités conformément à l'article 29
+LACI, et qui
+
+b.
+
+réalisent un salaire journalier coordonné selon l'article 4 ou 5.
+
+2 Ne
+
+sont pas assurées les personnes qui sont déjà assurées selon l'article 47,
+1er alinéa, LPP, au moins dans la même mesure que si elles étaient assurées conformément à la présente ordonnance.
+Art. 2
+
+Couverture d'assurance
+
+1 L'assurance
+
+commence à l'échéance du délai d'attente prévu aux articles 11,
+2e alinéa, 14, 4 e alinéa, et 18, 1 er alinéa, LACI.
+
+2 Les personnes pour lesquelles le droit à l'indemnité est suspendu sont assurées
+
+(art. 30 LACI).
+Art. 3
+
+Principes applicables au calcul du salaire coordonné
+
+1 Les
+
+montants-limites fixés aux articles 2, 7 et 8 LPP sont divisés par 260,4
+(montants-limites journaliers). S'agissant des personnes qui présentent un degré
+d'invalidité de 50 pour cent aux termes de la loi fédérale sur l'assurance-invalidité3,
+les montants-limites sont réduits de moitié.
+2 Les gains intermédiaires (art. 24 LACI) et les salaires provenant d’emplois à temps
+partiel (art. 10, al. 2, let. b, LACI) réalisés durant une période de contrôle sont divi-
+
+RO 1997 1101
+1
+RS 837.0
+2
+RS 831.40
+3
+RS 831.20
+
+1
+
+837.174
+
+Assurance-chômage
+
+sés par le nombre de jours contrôlés au cours de la période de contrôle (salaire journalier).4
+Art. 4
+
+Salaire journalier coordonné
+
+1 Le salaire journalier coordonné doit être assuré.
+2 Le salaire journalier coordonné s'obtient en déduisant de l'indemnité journalière de
+
+chômage le montant de coordination calculé sur une base journalière selon l'article
+3, 1er alinéa.
+3 Si le salaire journalier coordonné n'atteint pas le montant, calculé sur un jour, selon
+
+l'article 8, 2e alinéa, LPP, il doit être arrondi à ce montant.
+Art. 5
+
+Salaire journalier coordonné en cas de gain intermédiaire et d'activité
+à temps partiel5
+
+1 Le salaire journalier coordonné correspond à la somme:
+
+a.6 du salaire journalier provenant d'une activité intermédiaire ou d'une activité
+à temps partiel; et
+b.
+
+de la perte de gain donnant droit à une indemnité calculée par jour par analogie à l'article 3, 2e alinéa;
+
+c.
+
+moins le montant de coordination calculé par jour selon l'article 3, 1 er alinéa.
+
+2 Si le salaire journalier provenant d'un gain intermédiaire ou d'une activité à temps
+
+partiel est assuré selon l'article 2, al. 1, LPP, il faut déduire du salaire coordonné
+journalier selon l'al. 1, le salaire journalier coordonné provenant d'un gain intermédiaire ou d'une activité à temps partiel.7
+Art. 6
+
+Salaire coordonné applicable au calcul des prestations de survivants
+et d'invalidité
+
+1 Les prestations versées en cas de décès ou d'invalidité se calculent sur la base du
+
+salaire coordonné de la période de contrôle au cours de laquelle l'événement assuré
+s'est produit. Si l'assuré ne peut se conformer aux prescriptions de contrôle, en raison de l'événement, les jours de chaque période de contrôle antérieurs à la survenance de l'événement sont considérés comme contrôlés.
+2 Le montant des rentes se calcule sur la base de la somme des bonifications de
+
+vieillesse afférentes aux années manquantes depuis le début de l'assurance jusqu'à
+l'âge ouvrant le droit à la retraite, sans intérêts.
+
+4
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+
+Prévoyance professionnelle obligatoire des chômeurs
+
+Art. 7
+
+837.174
+
+Cessation de l'affiliation des chômeurs à l'assurance obligatoire
+
+En cas de cessation de l'affiliation à l'assurance obligatoire des chômeurs (art. 2,
+al. 1bis, LPP), le maintien de la prévoyance pour les risques décès et invalidité n'est
+possible que si les assurés:
+a.
+
+ne sont pas soumis à l'assurance obligatoire selon l'article 2, alinéa 1 ou 1bis,
+LPP; ou
+
+b.
+
+ne peuvent se faire assurer à titre facultatif selon l'article 44 ou 46 LPP.
+
+Art. 8
+
+Fixation du taux de cotisation
+
+1 Pour les risques de décès et d’invalidité, le taux de cotisation des femmes et des
+
+hommes se monte à:
+a.
+
+3,50 % du salaire journalier coordonné jusqu’à l’âge de 54 ans;
+
+b.
+
+1,74 % du salaire journalier coordonné dès 55 ans. 8
+
+2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
+frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
+une fois par an. Si le taux de cotisation doit être adapté en raison de l’évolution du
+risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.9
+3 La proposition d’adaptation du taux de cotisation doit être transmise à l’organe de
+compensation de l’assurance-chômage au plus tard trois mois avant la date effective
+de l’adaptation. 10
+4 L'institution supplétive établit une statistique des risques de décès et d'invalidité
+
+des chômeurs.
+Art. 9
+
+Cotisations
+
+1 Le chômeur et l'assurance-chômage versent chacun la moitié de la cotisation.
+2 Les jours où le chômeur ne touche pas de prestations, la cotisation est entièrement
+
+à la charge de l'assurance-chômage.
+Art. 10
+
+Dispositions fiscales relatives à la prévoyance des chômeurs
+
+Les cotisations versées par les bénéficiaires d'indemnités journalières de l'assurancechômage sont déductibles des revenus soumis aux impôts directs fédéraux, cantonaux et communaux.
+
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 378).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 2551).
+
+3
+
+837.174
+
+Art. 11
+
+Assurance-chômage
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1 er juillet 1997.
+
+4
