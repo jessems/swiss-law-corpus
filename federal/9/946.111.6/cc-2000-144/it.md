@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-it-pdf-a.pdf"
+version: "2001-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 27 marzo 2001)
+del 15 febbraio 2000 (Stato 19 giugno 2001)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -136,7 +136,7 @@ CO
 5
 7
 7
-6
+5
 3
 6
 7
@@ -177,8 +177,8 @@ CO
 2
 
 Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887), del 30 ago.
-2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22) e del 6 mar. 2001, in vigore dal 1°
-feb. 2001 (RU 2001 963).
+2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22), del 6 mar. 2001 (RU 2001 963) e
+del 15 mag. 2001 (RU 2001 1522).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -513,7 +513,7 @@ Romania
 Ruanda
 Russia, Federazione
 Saint Kitts e Nevis
-Saint Vincent e Grenadine
+San Vincenzo e Grenadine
 Samoa
 Sao Tomé e Principe
 Senegal
@@ -526,7 +526,7 @@ Somalia
 Spagna
 Sri Lanka
 Stati Uniti
-Sudafrica1
+Sudafricaa
 Sudan
 Surinam
 Svezia
@@ -605,7 +605,7 @@ TN
 7
 6
 4
-7
+4
 6
 7
 6
@@ -675,7 +675,7 @@ YE
 ZM
 ZW
 
-5
+6
 7
 6
 7
@@ -684,7 +684,7 @@ ZW
 3
 7
 6
-5
+4
 6
 7
 7
