@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20031001-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ Verordnung
 
 741.53
 
-vom 23. August 2000 (Stand am 23. September 2003)
+vom 23. August 2000 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
 sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes vom
 19. Juni 19923 über den Datenschutz (DSG),4
 verordnet:
-
 Art. 15
 
 Gegenstand
@@ -171,7 +170,6 @@ Beteiligte Behörden und Zuständigkeiten
 kantonalen und liechtensteinischen Behörden erfassen und mutieren alle Daten nach
 Artikel 3 in ihren eigenen Datensystemen und übermitteln sie an das FABER.20
 1bis Die Verkehrspolizeien der Schweiz und des Fürstentums Liechtenstein sowie die
-
 mit verkehrspolizeilichen Aufgaben betrauten Zollorgane tragen die Abnahme eines
 Führerausweises sowie an Ort und Stelle ausgesprochene Fahrverbote (Art. 3 Bst. e
 Ziff. 11 und 12 sowie Bst. f Ziff. 6 und 7) unverzüglich im FABER ein.21
@@ -318,8 +316,9 @@ begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
 
 berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
 schriftlich bei der zuständigen Behörde einreichen.28
-4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Ausland werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.29
+4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
+land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.29
 Art. 730
 
 Wohnsitzänderung
@@ -344,7 +343,6 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 5
 
 741.53
-
 Art. 831
 
 Strassenverkehr
@@ -402,7 +400,8 @@ Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigun
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 SR 235.11
-SR 172.010.58
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 
@@ -416,6 +415,12 @@ Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von im FABER erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
 14. Juni 199336 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199237.
+Art. 11c38
+
+Bekanntgabe von Daten an ausländische Behörden
+
+An ausländische Behörden dürfen Daten bekannt gegeben werden, soweit ein
+Staatsvertrag dies vorsieht und der ausländische Staat Gegenrecht gewährt.
 Art. 12
 
 Inkrafttreten
@@ -425,11 +430,14 @@ Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 35
 36
 37
+38
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 SR 235.11
 SR 431.01
+Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
+(AS 2004 5071).
 
 7
 

@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordonnance du 23 août 2000 sur le registre des autorisations de conduire"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20031001-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ sur le registre des autorisations de conduire1
 
 741.53
 
-du 23 août 2000 (Etat le 23 septembre 2003)
+du 23 août 2000 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 104c de la loi fédérale du 19 décembre 1958 sur la circulation routière2,
 vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992
 sur la protection des données (LPD)3, 4
 arrête:
-
 Art. 15
 
 Objet
@@ -31,15 +30,15 @@ Objet
 sations de conduire (FABER), en collaboration avec les cantons et la Principauté de
 Liechtenstein.
 2 FABER sert à délivrer les permis d’élève conducteur, de conduire et de moniteur
+
 de conduite, à contrôler les autorisations civiles et militaires de conduire ainsi qu’à
 établir la statistique des autorisations de conduire.
-
 Art. 26
 Art. 3
 
 Contenu de FABER7
 
-Les données suivantes sont saisies dans FABER: 8
+Les données suivantes sont saisies dans FABER:8
 a.
 
 Données servant à l’identification principale
@@ -160,17 +159,19 @@ Données relatives à la catégorie
 3. le lieu de l’examen (canton ou Etat),
 4. la date d’échéance,
 5. les restrictions,
-6.18 les actuels retraits, refus et interdictions de faire usage de certaines catégories décidés par les autorités suisses ou liechtensteinoises,
-7.19 les actuels retraits, refus et interdictions de faire usage de certaines catégories prononcés par des autorités étrangères à l’encontre de personnes qui, domiciliées en Suisse et dans la Principauté de Liechtenstein,
-possèdent un permis étranger d’élève conducteur ou de conduire.
+6.18 les actuels retraits, refus et interdictions de faire usage de certaines
+catégories décidés par les autorités suisses ou liechtensteinoises,
+7.19 les actuels retraits, refus et interdictions de faire usage de certaines
+catégories prononcés par des autorités étrangères à l’encontre de personnes qui, domiciliées en Suisse et dans la Principauté de Liechtenstein, possèdent un permis étranger d’élève conducteur ou de conduire.
 
 Art. 4
 
 Autorités participant à la gestion de FABER et compétences
 
-1 Les
+1 Les autorités
 
-autorités cantonales ou liechtensteinoises compétentes en matière de délivrance des permis d’élève conducteur, de conduire et de moniteur de conduite saisissent les données visées à l’art. 3 et effectuent toutes les mutations dans leur système de données puis les transmettent à FABER.20
+cantonales ou liechtensteinoises compétentes en matière de délivrance des permis d’élève conducteur, de conduire et de moniteur de conduite saisissent les données visées à l’art. 3 et effectuent toutes les mutations dans leur système de données puis les transmettent à FABER.20
+
 1bis Les polices de la circulation suisses et liechtensteinoises ainsi que les organes
 douaniers chargés de tâches dans ce domaine inscrivent immédiatement dans
 FABER tout retrait de permis de conduire et toute interdiction de circuler prononcée
@@ -204,25 +205,26 @@ Circulation routière
 
 1ter L’inscription apportée selon l’al. 1bis s’efface automatiquement après dix jours si
 l’autorité compétente en matière de retrait n’a pas procédé à une mutation.22
-2 L'Office de la circulation routière et de la navigation de l'armée23 traite les données
-relatives aux autorisations de conduire militaires.
+2 L’Office de la circulation routière et de la navigation de l’armée23 traite les données relatives aux autorisations de conduire militaires.
 3 L’office fédéral contrôle si les données introduites et les mutations effectuées sont
 
 complètes et plausibles.
 4 Lorsque des inscriptions sont incomplètes ou erronées, l’office fédéral demande au
 
-service de l’administration qui a introduit les données dans le système de les corriger, de les compléter ou de les effacer, ou il procède lui-même aux adaptations nécessaires après concertation avec ledit service.
+service de l’administration qui a introduit les données dans le système de les corriger, de les compléter ou de les effacer, ou il procède lui-même aux adaptations
+nécessaires après concertation avec ledit service.
 Art. 5
 
 Autorisation d’accès et procédure d’appel
 
-1 Seuls sont habilités à consulter les données complètes l’office fédéral, l'Office de
+1 Seuls sont habilités à consulter les données complètes l’office fédéral, l’Office de
 
-la circulation routière et de la navigation de l'armée, les autorités cantonales et
+la circulation routière et de la navigation de l’armée, les autorités cantonales et
 liechtensteinoises compétentes en matière de délivrance et de retrait des permis
 d’élève conducteur, de conduire et de moniteur de conduite ainsi que, dans le cadre
 des procédures visant à évaluer les infractions commises en matière de circulation
-routière, les autorités chargées des poursuites pénales et les autorités judiciaires pénales de Suisse et de la Principauté de Liechtenstein, et ce, d’après:24
+routière, les autorités chargées des poursuites pénales et les autorités judiciaires
+pénales de Suisse et de la Principauté de Liechtenstein, et ce, d’après:24
 
 22
 23
@@ -273,7 +275,7 @@ le nom et le domicile.
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Nouvelle expression selon le ch. I de l'O du 3 sept. 2003 (RO 2003 3375). Il a été tenu
+Nouvelle expression selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Il a été tenu
 compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
@@ -285,18 +287,18 @@ Registre des autorisations de conduire
 741.53
 
 2 Les polices de la circulation et les organes douaniers ont accès, selon les mêmes
+
 critères d’interrogation, aux données nécessaires au contrôle des autorisations de
 conduire. Les données relatives aux contrôles médicaux (art. 3, let. e, ch. 9 et 10)
 n’en font pas partie.26
-
 Art. 5a27
 
 Reprise de données de FABER dans d’autres registres automatisés
 
-Les corps de police de Suisse et de la Principauté de Liechtenstein ainsi que les organes douaniers chargés des tâches de police routière peuvent reprendre des données
-de FABER dans leurs propres systèmes de données, dans la mesure où ils en garantissent la protection et la sécurité et les utilisent exclusivement en vue de dresser des
-rapports ou des procès-verbaux dans le cadre d’une recherche de personnes ou de
-véhicules ou d’une poursuite pénale.
+Les corps de police de Suisse et de la Principauté de Liechtenstein ainsi que les
+organes douaniers chargés des tâches de police routière peuvent reprendre des données de FABER dans leurs propres systèmes de données, dans la mesure où ils en
+garantissent la protection et la sécurité et les utilisent exclusivement en vue de dresser des rapports ou des procès-verbaux dans le cadre d’une recherche de personnes
+ou de véhicules ou d’une poursuite pénale.
 Art. 6
 
 Droit de la personne concernée à obtenir des renseignements
@@ -310,6 +312,7 @@ conféré à leur représentant légal, mais exclusivement au nom de l’intére
 en défendre les intérêts. Le requérant ou son représentant légal doit justifier de son
 identité et présenter une demande écrite.
 2 L’autorité fournit de manière exhaustive, gratuitement et en règle générale par écrit
+
 les renseignements dans les 30 jours à compter de la réception de la demande.
 3 Les personnes visées à l’al. 1 peuvent exiger que les données erronées les concer-
 
@@ -325,7 +328,7 @@ FABER les questions et les demandes de rectification de données émanant de par
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Introduit par le ch. I de l'O du 3 sept. 2003 (RO 2003 3375).
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -334,7 +337,6 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 5
 
 741.53
-
 Art. 730
 
 Circulation routière
@@ -379,6 +381,7 @@ Responsabilité et surveillance
 
 par le service de l’administration qui introduit les données dans le système.
 2 L’Office fédéral de l’informatique et de la télécommunication est responsable de
+
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
 gestion des autorisations d’accès.
 
@@ -394,7 +397,8 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
 RS 235.11
-RS 172.010.58
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58).
 
 Registre des autorisations de conduire
 
@@ -412,7 +416,14 @@ Communication de données à des fins de statistiques
 ou de recherche
 
 La communication, à des fins de statistiques ou de recherche, de données enregistrées dans FABER est soumise aux dispositions de la LPD, de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données36 et de la loi fédérale du 9 octobre 1992 sur la statistique fédérale37.
+14 juin 1993 relative à la loi fédérale sur la protection des données36 et de la loi
+fédérale du 9 octobre 1992 sur la statistique fédérale37.
+Art. 11c38
+
+Communication de données à des autorités étrangères
+
+Il est permis de communiquer des données à des autorités étrangères pour autant
+qu’un accord international le prévoie et que l’Etat étranger accorde la réciprocité.
 Art. 12
 
 Entrée en vigueur
@@ -423,6 +434,7 @@ La présente ordonnance entre en vigueur le 1er octobre 2000.
 35
 36
 37
+38
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
@@ -430,6 +442,8 @@ Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avri
 (RO 2002 3316).
 RS 235.11
 RS 431.01
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5071).
 
 7
 
