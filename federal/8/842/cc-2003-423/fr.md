@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
 title: "Loi fédérale du 21 mars 2003 encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG)"
 short: "LOG"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20031001-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ encourageant le logement à loyer ou à prix modérés
 842
 
 (Loi sur le logement, LOG)
-du 21 mars 2003 (Etat le 2 septembre 2003)
+du 21 mars 2003 (Etat le 6 avril 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 108 de la Constitution1,
@@ -48,8 +48,8 @@ Confédération encourage la construction, la rénovation et l’acquisition de
 logements à loyer ou à prix modérés ainsi que l’activité d’organisations œuvrant à la
 construction de logements d’utilité publique.
 2 Elle soutient des formes novatrices de construction et d’habitation ainsi que la
-rénovation d’ensembles d’habitations.
 
+rénovation d’ensembles d’habitations.
 Art. 3
 
 Champ d’application
@@ -76,11 +76,13 @@ Art. 4
 Définitions
 
 1 Sont des logements tous les espaces destinés durablement à l’habitation.
-2 Sont réputés organisations œuvrant à la construction de logements d’utilité publique les maîtres d’ouvrage s’occupant de la construction de logements d’utilité publique, leurs organisations faîtières, les centrales d’émission ainsi que les établissements de cautionnement hypothécaire et d’autres institutions se consacrant à
+2 Sont réputés organisations œuvrant à la construction de logements d’utilité publi-
+
+que les maîtres d’ouvrage s’occupant de la construction de logements d’utilité publique, leurs organisations faîtières, les centrales d’émission ainsi que les établissements de cautionnement hypothécaire et d’autres institutions se consacrant à
 l’encouragement de l’offre de logements à loyer ou à prix modérés.
 3 Est réputée d’utilité publique toute activité à but non lucratif qui sert à couvrir les
-besoins en logements à loyer ou à prix modérés.
 
+besoins en logements à loyer ou à prix modérés.
 Art. 5
 
 Principes régissant les mesures d’encouragement
@@ -112,8 +114,8 @@ Besoin et priorités
 
 besoin avéré en logements à loyer ou à prix modérés.
 2 Le département fédéral de l’économie (département) peut fixer des priorités en
-fonction des exigences du marché du logement.
 
+fonction des exigences du marché du logement.
 Art. 7
 
 Rénovation de logements existants
@@ -173,7 +175,7 @@ b.
 
 les cautionnements.
 
-Art. 12
+Art. 124
 
 Prêts sans intérêt ou à taux préférentiel
 
@@ -225,11 +227,15 @@ Art. 13
 Frais accessoires
 
 Les frais accessoires peuvent être imputés séparément aux locataires.
+4
+
+L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au
+1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091).
 
 3
 
 842
-
 Art. 14
 
 Habitat
@@ -257,18 +263,18 @@ Détermination des prêts
 de la taille du logement.
 2 L’office fixe les montants forfaitaires.
 3 Pour les logements existants, il est tenu compte de l’importance de la rénovation.
-Les limites maximales sont fixées en fonction des montants forfaitaires, conformément à l’al. 1.
 
+Les limites maximales sont fixées en fonction des montants forfaitaires, conformément à l’al. 1.
 Art. 17
 
 Détermination de la réduction d’intérêts
 
-1 Le montant de la réduction d’intérêts consentie sur les prêts doit être fixé de
+1 Le montant de la réduction d’intérêts consentie sur les prêts doit être fixé de mani-
 
-manière à obtenir la réduction de loyer voulue.
+ère à obtenir la réduction de loyer voulue.
 2 L’office peut adapter le taux d’intérêt en fonction de la situation économique et de
-l’évolution générale des revenus.
 
+l’évolution générale des revenus.
 Art. 18
 
 Cautionnements
@@ -284,8 +290,11 @@ Durée de l’aide fédérale
 
 1 L’aide fédérale est accordée pour 25 ans au maximum.
 2 Si la réduction d’intérêts consentie sur les prêts n’est plus demandée pendant un
+
 certain temps, l’office peut exiger que, dans un délai raisonnable, le mode de financement soit revu et l’aide fédérale supprimée.
-3 Sur demande, l’aide fédérale peut prendre fin avant terme, avec l’accord de
+3 Sur
+
+demande, l’aide fédérale peut prendre fin avant terme, avec l’accord de
 l’office, si les prêts ont été remboursés et que la Confédération, en tant que caution,
 a été libérée.
 
@@ -307,6 +316,7 @@ peuvent être affectés qu’à un usage d’habitation.
 Confédération jouit pendant cette période de droits d’emption et de préemption correspondant au montant de la valeur de rendement qui peut être obtenue par une
 location conforme à l’affectation.
 3 L’interdiction du changement d’affectation ainsi que les droits d’emption et de
+
 préemption procédant de cette interdiction sont mentionnés au registre foncier
 comme restrictions de droit public à la propriété.
 4 Les droits d’emption et de préemption peuvent être cédés aux cantons, aux com-
@@ -342,7 +352,7 @@ b.
 
 les arrière-cautionnements.
 
-Art. 24
+Art. 245
 
 Prêts sans intérêt ou à taux préférentiel
 
@@ -355,6 +365,12 @@ en propriété.
 
 5
 
+L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au
+1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091).
+
+5
+
 842
 
 Habitat
@@ -363,20 +379,21 @@ Art. 25
 
 Détermination de la réduction d’intérêts
 
-1 Le montant de la réduction d’intérêts consentie sur les prêts doit être fixé de
+1 Le montant de la réduction d’intérêts consentie sur les prêts doit être fixé de mani-
 
-manière à permettre de réduire de façon substantielle les coûts du logement des
-groupes d’habitants concernés.
-2 L’office peut adapter le taux d’intérêt en fonction de la conjoncture et de
+ère à permettre de réduire de façon substantielle les coûts du logement des groupes
+d’habitants concernés.
+2 L’office
+
+peut adapter le taux d’intérêt en fonction de la conjoncture et de
 l’évolution générale des revenus.
-
 Art. 26
 
 Arrière-cautionnements
 
-1 L’office peut
+1 L’office peut octroyer des arrière-cautionnements pour garantir des cautionne-
 
-octroyer des arrière-cautionnements pour garantir des cautionnements accordés par des établissements de cautionnement hypothécaire si ces cautionnements servent à garantir le financement de logements en propriété à prix
+ments accordés par des établissements de cautionnement hypothécaire si ces cautionnements servent à garantir le financement de logements en propriété à prix
 modéré.
 2 Si l’établissement de cautionnement hypothécaire cautionne de surcroît des avan-
 
@@ -390,9 +407,9 @@ Bénéficiaires de l’aide fédérale
 
 1 Les bénéficiaires de l’aide fédérale sont les propriétaires de logement.
 2 Sont assimilés aux propriétaires de logement les titulaires d’autres droits réels ou
-
 personnels qui confèrent des prétentions semblables à celles qui découlent du droit
 de propriété.
+
 Art. 28
 
 Conditions d’octroi de l’aide fédérale
@@ -458,8 +475,8 @@ Durée de l’aide fédérale
 
 1 L’aide fédérale est accordée pour 25 ans au maximum.
 2 Sur demande, elle peut prendre fin avant terme, avec l’accord de l’office, si le prêt
-est remboursé et si la Confédération, en tant qu’arrière-caution, a été libérée.
 
+est remboursé et si la Confédération, en tant qu’arrière-caution, a été libérée.
 Art. 31
 
 Maintien de l’affectation
@@ -549,7 +566,10 @@ Arrière-cautionnements
 
 peut octroyer des arrière-cautionnements pour garantir des cautionnements accordés par des établissements de cautionnement hypothécaire si ces cautionnements servent à garantir le financement de logements à loyer modéré qui sont
 propriété de maîtres d’ouvrage d’utilité publique.
-2 L’arrière-cautionnement est octroyé si le maître d’ouvrage s’occupant de la construction de logements d’utilité publique dispose d’un capital propre d’un certain
+
+2 L’arrière-cautionnement est octroyé si le maître d’ouvrage s’occupant de la cons-
+
+truction de logements d’utilité publique dispose d’un capital propre d’un certain
 montant.
 3 Le Conseil fédéral règle la répartition des risques entre la Confédération et les éta-
 
@@ -691,8 +711,8 @@ Compétences
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 L’office est chargé de l’exécution de la présente loi.
 3 Il en coordonne et harmonise l’exécution avec les cantons, les communes et les
-organisations œuvrant à la construction de logements d’utilité publique.
 
+organisations œuvrant à la construction de logements d’utilité publique.
 Art. 47
 
 Délégation de tâches d’exécution, mandats de prestations
@@ -701,25 +721,25 @@ Délégation de tâches d’exécution, mandats de prestations
 
 organisations faîtières, aux centrales d’émission, aux établissements de cautionnement hypothécaire et aux autres institutions concernées.
 2 La délégation de ces tâches d’exécution fait l’objet de mandats de prestations.
+
+10
+
+Loi sur le logement
+
+842
+
 3 Les mandats de prestations établissent:
 
 a.
 
-10
-
-la nature, l’ampleur et la rétribution des prestations que les mandataires
-doivent fournir;
-
-Loi sur le logement
+la nature, l’ampleur et la rétribution des prestations que les mandataires doivent fournir;
 
 b.
 
+les modalités de la présentation du rapport périodique, du contrôle de la qualité, de la présentation du budget et des comptes.
+
 Art. 48
 
-842
-
-les modalités de la présentation du rapport périodique, du contrôle de la
-qualité, de la présentation du budget et des comptes.
 Evaluation
 
 Le Conseil fédéral veille à ce que les mesures prises en vertu de la présente loi fassent l’objet d’une évaluation scientifique. Une fois celle-ci achevée, le département
@@ -761,6 +781,7 @@ Protection des données
 
 l’aide fédérale. Ce système peut contenir des données sensibles concernant les mesures d’aide sociale.
 2 L’office n’est habilité à communiquer des données à d’autres autorités fédérales,
+
 cantonales ou communales, à des hautes écoles et à des établissements financiers
 que si ces données sont nécessaires à l’exécution de la présente loi. Le requérant doit
 apporter la preuve de cette nécessité. Les données sensibles ne peuvent être communiquées sans l’accord de la personne concernée.
@@ -772,6 +793,13 @@ dues accessibles en ligne.
 responsabilité du traitement des données, les catégories de données à saisir ainsi que
 la durée de leur conservation, l’accès aux données, les autorisations de traitement et
 la sécurité des données.
+
+11
+
+842
+
+Habitat
+
 Art. 51
 
 Sanctions administratives
@@ -780,22 +808,16 @@ Sanctions administratives
 
 tente d’induire les autorités en erreur par des indications inexactes ou par l’altération
 ou la dissimulation de faits. Les prestations déjà versées doivent être restituées.
-11
-
-842
-
-Habitat
-
 2 Les personnes coupables d’une infraction visée à l’al. 1 ou aux art. 37 et 38 de la
-loi du 5 octobre 1990 sur les subventions4 peuvent être exclues des aides fédérales
+
+loi du 5 octobre 1990 sur les subventions6 peuvent être exclues des aides fédérales
 accordées en vertu de la présente loi ou d’autres dispositions, ou encore écartées de
 l’adjudication de travaux de la Confédération.
-
 Art. 52
 
 Dispositions pénales
 
-Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions5 s’appliquent aux
+Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions7 s’appliquent aux
 délits, à l’obtention frauduleuse d’un avantage et aux poursuites pénales.
 Art. 53
 
@@ -817,39 +839,40 @@ Contrôle des loyers
 1 Pendant la durée de l’aide fédérale, l’office contrôle les loyers des logements fai-
 
 sant l’objet de mesures d’encouragement relevant de la section 2.
-2 Les locataires peuvent demander un contrôle en tout temps. L’office tente
+2 Les
+
+locataires peuvent demander un contrôle en tout temps. L’office tente
 d’obtenir un accord entre les deux parties. Si aucun accord ne peut être dégagé, il
 rend une décision.
+
 3 La procédure devant l’office est gratuite; en cas de procédure abusive, la partie
+
 responsable peut être contrainte de prendre à sa charge tout ou partie des frais de
 procédure.
-4 Les autorités de conciliation prévues par le code des obligations6 sont compétentes
-
+4 Les autorités de conciliation prévues par le code des obligations8 sont compétentes
 pour contrôler les frais accessoires.
-Art. 55
 
-Traitement des demandes par des tiers mandatés
-
-Si les demandes visées aux art. 24, 26, 36 et 37 sont traitées par des tiers mandatés,
-la procédure est régie par les dispositions de la loi du 5 octobre 1990 sur les subventions7.
-
-4
-5
 6
 7
+8
 
 12
 
 RS 616.1
 RS 616.1
 RS 220
-RS 616.1
 
 Loi sur le logement
 
-Art. 56
+Art. 55
 
 842
+
+Traitement des demandes par des tiers mandatés
+
+Si les demandes visées aux art. 24, 26, 36 et 37 sont traitées par des tiers mandatés,
+la procédure est régie par les dispositions de la loi du 5 octobre 1990 sur les subventions9.
+Art. 56
 
 Voies de droit
 
@@ -858,6 +881,7 @@ Voies de droit
 faîtières et des autres institutions concernées peuvent faire l’objet d’un recours
 devant l’office.
 2 Les décisions et les décisions sur recours de l’office peuvent faire l’objet d’un
+
 recours devant la Commission de recours du DFE.
 3 Pour le reste, les dispositions générales de la procédure fédérale s’appliquent.
 
@@ -879,12 +903,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements8;
+la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements10;
 
 2.
 
 l’arrêté fédéral du 11 mars 1971 relatif à de nouvelles mesures visant à
-encourager la construction de logements9.
+encourager la construction de logements11.
 
 Art. 59
 
@@ -892,24 +916,18 @@ Dispositions transitoires
 
 1 Les demandes d’aide fédérale qui ont été déposées en vertu de la loi fédérale du
 
-4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)10 et qui n’ont pas fait l’objet d’une décision avant l’entrée en vigueur
+4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)12 et qui n’ont pas fait l’objet d’une décision avant l’entrée en vigueur
 de la présente loi sont traitées selon le nouveau droit.
 2 Sur présentation d’une demande, l’aide fédérale prévue par la présente loi peut être
 
 également accordée pour les logements dont les travaux ont commencé à partir du
 1er janvier 2003.
-3 Les mandats de recherche attribués avant l’entrée en vigueur de la présente loi sont
-
-régis par la LCAP.
-4 Dès l’entrée en vigueur de la présente loi, la Commission fédérale pour la cons-
-
-truction de logements prévue à l’art. 55 LCAP est remplacée par la Commission
-fédérale du logement prévue à l’art. 49 de la présente loi.
-
-8
 9
 10
+11
+12
 
+RS 616.1
 [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415,
 1992 288 annexe ch. 40]
 [RO 1971 348]
@@ -921,14 +939,21 @@ RS 843
 
 Habitat
 
+3 Les mandats de recherche attribués avant l’entrée en vigueur de la présente loi sont
+
+régis par la LCAP.
+4 Dès l’entrée en vigueur de la présente loi, la Commission fédérale pour la cons-
+
+truction de logements prévue à l’art. 55 LCAP est remplacée par la Commission
+fédérale du logement prévue à l’art. 49 de la présente loi.
 5 Dès l’entrée en vigueur de la présente loi, les prescriptions sur le contrôle des
+
 loyers fixées à l’art. 54 s’appliquent aux litiges survenant dans le cadre de la LCAP.
 Les litiges portant sur les frais accessoires, qui sont déjà en cours de règlement à
 l’entrée en vigueur de la présente loi, sont réglés par l’office.
-6 Dans le cadre de mesures d’assainissement financier, la Confédération peut hono-
-
-rer avant terme les cautionnements qu’elle a accordés pour des immeubles locatifs
+6 Dans le cadre de mesures d’assainissement financier, la Confédération peut honorer avant terme les cautionnements qu’elle a accordés pour des immeubles locatifs
 en vertu de la LCAP et renoncer à son droit de recours en tant que caution si:
+
 a.
 
 cela permet de réduire globalement les risques qu’elle encourt;
@@ -946,7 +971,7 @@ Art. 60
 Prêts accordés en vertu de l’ancien droit
 
 Dès l’entrée en vigueur de la présente loi, l’office gère les prêts accordés conformément à l’arrêté fédéral du 7 octobre 1947 tendant à encourager la construction de
-logements pour le personnel de la Confédération11.
+logements pour le personnel de la Confédération13.
 Art. 61
 
 Référendum et entrée en vigueur
@@ -954,10 +979,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200312
+Date de l’entrée en vigueur: 1er octobre 200314
 
-11
-12
+13
+14
 
 14
 
