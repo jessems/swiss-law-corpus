@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Ordonnance du 7 décembre 1998 sur les améliorations structurelles dans l'agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-19990101-fr-pdf-a.pdf"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20000301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,32 +16,30 @@ sur les améliorations structurelles dans l’agriculture
 913.1
 
 (Ordonnance sur les améliorations structurelles, OAS)
-du 7 décembre 1998 (Etat le 29 juin 1999)
+du 7 décembre 1998 (Etat le 22 février 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 93, al. 4, 95, al. 2, 96, al. 3, 97, al. 6, 104, al. 3, 105, al. 3, 106, al. 5, 107,
-al. 3, 108, al. 1, et 177, de la loi sur l’agriculture1 (LAgr),
+al. 3, 108, al. 1, et 177, de la loi sur l’agriculture 1 (LAgr),
 arrête:
 
 Chapitre 1: Dispositions générales
 Section 1: Objet
 Art. 1
 1 La présente ordonnance règle l’octroi d’aides financières pour des améliorations
-
 structurelles sous forme d’une aide à l’investissement.
-2 L’aide à l’investissement comprend les contributions fédérales (contributions) et les
-
-crédits d’investissements.
+2 L’aide à l’investissement comprend les contributions fédérales (contributions) et
+les crédits d’investissements.
 
 Section 2: Mesures individuelles
 Art. 2
 
 Définition
 
-Par mesures individuelles, on entend les améliorations structurelles réalisées dans une
-exploitation, une communauté d’exploitation, une communauté d’élevage ou une
-communauté similaire, à l’exception des améliorations structurelles concernant les
-exploitations d’estivage comptant plus de 50 pâquiers normaux.
+Par mesures individuelles, on entend les améliorations structurelles réalisées dans
+une exploitation, une communauté d’exploitation, une communauté d’élevage ou
+une communauté similaire, à l’exception des améliorations structurelles concernant
+les exploitations d’estivage comptant plus de 50 pâquiers normaux.
 Art. 3
 
 Exploitants ayant droit à l’aide à l’investissement
@@ -51,13 +49,12 @@ Exploitants ayant droit à l’aide à l’investissement
 revenu provient de l’activité agricole après l’investissement (entreprises exploitées à
 titre principal).
 2 Les exploitants qui gèrent une entreprise à titre accessoire au sens de l’art. 89, al. 2,
-
 LAgr touchent une aide à l’investissement, si le revenu agricole représente au moins
 un tiers du revenu total après l’investissement.
 3 Le revenu agricole comprend le revenu tiré de l’économie alpestre et forestière.
 4 Lorsque le revenu non agricole dépasse pendant cinq ans au plus les limites fixées
-
 aux al. 1 et 2, les exploitants d’une entreprise paysanne touchent une aide à
+
 RO 1998 3092
 1
 RS 910.1
@@ -89,15 +86,12 @@ Conditions relatives à la personne
 al. 1, let. f, LAgr s’il a suivi la formation de base complète visée à l’art. 128 LAgr ou
 une formation équivalente.
 2 La gestion performante d’une exploitation pendant au moins trois ans, preuve à
-
 l’appui, est assimilée à la formation de base.
-3 S’agissant des exploitants d’une entreprise gérée à titre accessoire, un apprentissage
-
-professionnel complet dans une autre branche est assimilé à la formation de base.
-4 Une aide à l’investissement est accordée aux propriétaires qui n’exploitent pas eux-
-
-mêmes leur entreprise s’ils donnent celle-ci en affermage temporairement, avant
+3 S’agissant des exploitants d’une entreprise gérée à titre accessoire, un apprentissage professionnel complet dans une autre branche est assimilé à la formation de
+base.
+4 Une aide à l’investissement est accordée aux propriétaires qui n’exploitent pas euxmêmes leur entreprise s’ils donnent celle-ci en affermage temporairement, avant
 qu’elle ne soit reprise par un descendant.
+
 Art. 5
 
 Reprise de l’exploitation
@@ -108,21 +102,19 @@ aux conditions suivantes:
 a.
 
 dans le cadre de la famille, aux conditions définies dans la loi fédérale du
-octobre 19912 sur le droit foncier rural;
-
-4
+4 octobre 1991 2 sur le droit foncier rural;
 
 b.
 
 hors de la famille, au maximum à deux fois et demie la valeur de rendement
-pour une entreprise agricole entière et à huit fois la valeur de rendement pour
-les achats de terrains.
+pour une entreprise agricole entière et à huit fois la valeur de rendement
+pour les achats de terrains.
 
 2 Les conditions mentionnées à l’al. 1 ne concernent que les reprises d’exploitations
-
 et les achats de terrains qui ont eu lieu dans les cinq ans précédant la demande. Les
-achats de terrains dépassant les valeurs fixées à l’al. 1 sont tolérés jusqu’à un total de
-50 000 francs.
+achats de terrains dépassant les valeurs fixées à l’al. 1 sont tolérés jusqu’à un total
+de 50 000 francs.
+
 Art. 6
 
 Gestion de l’exploitation
@@ -132,10 +124,8 @@ Gestion de l’exploitation
 disposition ne s’applique pas à l’octroi de l’aide initiale prévue à l’art. 106, al. 1, let.
 a et al. 2, let. a, LAgr.
 2 Lorsque de gros investissements sont prévus, leur utilité doit être démontrée par un
-
 programme d’exploitation. Avant l’octroi d’une aide, il convient de décrire, s’il y a
-
-2
+lieu, la structure des entreprises voisines ainsi que leur situation en matière de suc2
 
 2
 
@@ -145,46 +135,37 @@ Améliorations structurelles
 
 913.1
 
-lieu, la structure des entreprises voisines ainsi que leur situation en matière de succession, et d’étudier des solutions de reconversion appropriées, de même que les
+cession, et d’étudier des solutions de reconversion appropriées, de même que les
 formes de collaboration interentreprises envisageables.
 3 Le requérant doit prouver qu’après l’investissement, il sera à même de fournir les
-
 prestations écologiques requises selon le titre 1, chapitre 3, de l’ordonnance du
 7 décembre 19983 sur les paiements directs (OPD).
+
 Art. 7
 
 Revenu et fortune
 
-1 Le requérant ne touche pas d’aide à l’investissement si son revenu annuel imposable,
+1 Le requérant ne touche pas d’aide à l’investissement si son revenu annuel imposa-
 
-déterminé conformément à la loi fédérale du 14 décembre 19904 sur l’impôt fédéral
-direct, dépasse 120 000 francs.
+ble, déterminé conformément à la loi fédérale du 14 décembre 19904 sur l’impôt fédéral direct, dépasse 120 000 francs.
 2 Si ledit revenu est supérieur à 80 000 francs, l’aide à l’investissement est réduite de
-
-10 % par tranche supplémentaire de 5000 francs. Lorsque le montant résultant de cette
-réduction est inférieur à 20 % de l’aide avant déduction, il n’est pas versé.
+10 % par tranche supplémentaire de 5000 francs. Lorsque le montant résultant de
+cette réduction est inférieur à 20 % de l’aide avant déduction, il n’est pas versé.
 3 Si la fortune épurée du requérant dépasse 500 000 francs avant l’investissement,
-
 l’aide à l’investissement est réduite de 15 000 francs par tranche supplémentaire de
 20 000 francs.
-4 Si, outre l’objet devant bénéficier d’une aide à l’investissement, d’autres investis-
-
-sements dans des constructions nécessaires à la gestion de l’exploitation sont réalisés
-en l’espace de cinq ans, la limite de 500 000 francs est relevée à raison de 50 % de
-l’investissement supplémentaire financièrement avantageux, mais de 250 000 francs
-au plus.
+4 Si, outre l’objet devant bénéficier d’une aide à l’investissement, d’autres investissements dans des constructions nécessaires à la gestion de l’exploitation sont réalisés en l’espace de cinq ans, la limite de 500 000 francs est relevée à raison de 50 %
+de l’investissement supplémentaire financièrement avantageux, mais de 250 000
+francs au plus.
 5 La fortune épurée comprend le total des éléments de la fortune (total de l’actif),
-
 déduction faite du capital fermier, patrimoine financier exclu, et des capitaux empruntés.
 6 Les terrains à bâtir doivent être pris en compte à la valeur vénale usuelle dans la
-
 localité, à l’exception des parcelles de dégagement affectées à l’exploitation agricole.
 7 Lorsque le requérant est une société de personnes, la valeur arithmétique du revenu
-
 imposable ou de la fortune épurée est déterminante.
 8 S’il est alloué aussi bien une contribution qu’un crédit d’investissement, on réduit
-
 d’abord la première et ensuite le deuxième.
+
 Art. 8
 
 Charge supportable
@@ -192,7 +173,8 @@ Charge supportable
 1 Il doit être prouvé avant l’octroi de l’aide que l’investissement prévu peut être fi-
 
 nancé et que la charge en résultant est supportable.
-2 L’investissement prévu est considéré comme supportable, si le requérant est à même:
+2 L’investissement prévu est considéré comme supportable, si le requérant est à
+même:
 
 3
 4
@@ -226,55 +208,48 @@ e.
 
 de rester solvable.
 
-Art. 9
+Art. 95
 
 Exploitations affermées
 
-1 Les fermiers touchent une aide à l’investissement pour les bâtiments d’habitation et
+1 Les fermiers d’exploitations appartenant à des personnes physiques dont le revenu
 
-d’exploitation, aux conditions suivantes:
+et la fortune ne dépassent pas les limites fixées à l’art. 7 touchent:
 a.
 
-ni leur revenu et leur fortune, ni ceux du propriétaire, ne dépassent les limites
-fixées à l’art. 7;
+une aide à l’investissement, à condition qu’un droit de superficie soit établi
+pour au moins vingt ans et qu’un contrat de bail à ferme de même durée soit
+conclu pour le reste de l’exploitation;
 
 b.
 
-l’exploitation est bien structurée, offre de bonnes perspectives et assure un
-revenu agricole équitable à une famille paysanne, et
+un crédit d’investissement, pour autant que le contrat de bail à ferme soit annoté au registre foncier pendant la durée du crédit et que le propriétaire se
+porte garant du crédit en engageant l’objet du bail comme gage immobilier.
 
-c.
+2 Les fermiers d’exploitations appartenant à d’autres propriétaires que ceux visés à
 
-un droit de superficie est établi pour au moins vingt ans et un contrat de bail à
-ferme de même durée a été conclu pour l’ensemble de l’exploitation.
+l’al. 1 touchent une aide à l’investissement si un droit de superficie distinct et permanent est établi pour au moins 50 ans et qu’un bail à ferme agricole de même durée
+est conclu pour le reste de l’exploitation. Le contrat de bail à ferme doit être annoté
+au registre foncier.
+3 Une aide à l’investissement est octroyée conformément aux al. 1 et 2, à condition
 
-2 Lorsque seul un crédit d’investissement est octroyé, un contrat de bail à ferme ré-
-
-pondant aux conditions fixées à l’art. 106, al. 2, let. c, LAgr peut substituer le droit de
-superficie.
-3 Les fermiers d’une exploitation appartenant à une personne morale, à une collectivité
-
-de droit public ou à une institution ne touchent pas d’aide à l’investissement. Cette
-disposition ne s’applique pas aux sociétés de capitaux au sens de l’art. 2, al. 3, OPD5.
+que l’exploitation soit bien structurée, qu’elle offre de bonnes perspectives et qu’elle
+assure un revenu agricole équitable à une famille paysanne.
 Art. 10
 
 Programme déterminant de répartition des volumes
 
-1 L’aide à l’investissement pour les constructions rurales est accordée sur la base d’un
+1 L’aide à l’investissement pour les constructions rurales est accordée sur la base
 
-programme déterminant de répartition des volumes, établi en fonction de la surface
-agricole utile garantie à long terme et du potentiel de production. L’appréciation ne
-porte que sur les surfaces situées à l’intérieur du rayon d’exploitation usuel dans la
-localité. Les possibilités d’estivage dont dispose l’exploitation sont également prises
-en considération.
-2 Il n’est pas tenu compte des contrats de prise en charge des engrais de ferme lors de
-
-l’établissement du programme déterminant de répartition des volumes.
+d’un programme déterminant de répartition des volumes, établi en fonction de la
+surface agricole utile garantie à long terme et du potentiel de production. L’appréciation ne porte que sur les surfaces situées à l’intérieur du rayon d’exploitation
+usuel dans la localité. Les possibilités d’estivage dont dispose l’exploitation sont
+également prises en considération.
+2 Il n’est pas tenu compte des contrats de prise en charge des engrais de ferme lors
+de l’établissement du programme déterminant de répartition des volumes.
 3 La substance bâtie doit être intégrée au projet d’assainissement, dans la mesure où
-
 cela est utile et économique.
 4 Le requérant peut réaliser un programme de répartition des volumes de plus grande
-
 envergure s’il prouve que l’ensemble des investissements peut être financé et que la
 charge en résultant est supportable.
 
@@ -282,7 +257,8 @@ charge en résultant est supportable.
 
 4
 
-RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 382).
 
 Améliorations structurelles
 
@@ -290,13 +266,11 @@ Améliorations structurelles
 
 Section 3: Mesures collectives
 Art. 11
-1 Par mesures collectives, on entend les améliorations foncières qui concernent de près
+1 Par mesures collectives, on entend les améliorations foncières qui concernent de
+près au moins deux exploitations agricoles et les améliorations structurelles réalisées
+dans une exploitation d’estivage comptant au moins 50 pâquiers normaux.
+2 Par mesures collectives d’envergure au sens de l’art. 88 LAgr, on entend les améliorations foncières suivantes:
 
-au moins deux exploitations agricoles et les améliorations structurelles réalisées dans
-une exploitation d’estivage comptant au moins 50 pâquiers normaux.
-2 Par mesures collectives d’envergure au sens de l’art. 88 LAgr, on entend les amé-
-
-liorations foncières suivantes:
 a.
 
 les remaniements parcellaires accompagnés d’un aménagement de l’infrastructure (améliorations intégrales);
@@ -324,13 +298,12 @@ b.
 pour les bâtiments ruraux appartenant à une collectivité de droit public ou à
 une institution, à l’exception des bâtiments alpestres.
 
-2 La Confédération n’octroie pas d’aide à l’investissement pour les mesures indivi-
+2 La Confédération n’octroie pas d’aide à l’investissement pour les mesures individuelles destinées à des entreprises:
 
-duelles destinées à des entreprises:
 a.
 
 appartenant à des personnes morales. Cette disposition ne s’applique pas aux
-sociétés de capitaux au sens de l’art. 2, al. 3, OPD6;
+sociétés de capitaux au sens de l’art. 2, al. 3, OPD 6;
 
 b.
 
@@ -340,15 +313,14 @@ Art. 13
 
 Interdiction de concurrencer les entreprises artisanales
 
-1 Une aide à l’investissement pour des bâtiments communautaires au sens des art. 94,
+1 Une aide à l’investissement pour des bâtiments communautaires au sens des art.
 
-al. 2, let. c et 107, al. 1, let. b, LAgr n’est octroyée que si, dans la zone, aucune
+94, al. 2, let. c et 107, al. 1, let. b, LAgr n’est octroyée que si, dans la zone, aucune
 entreprise artisanale n’est à la fois disposée et apte à accomplir la tâche prévue de
 manière équivalente.
 2 Avant de décider de l’octroi d’une aide à l’investissement, le canton consulte les
-
-entreprises artisanales directement concernées ainsi que leurs organisations locales ou
-cantonales.
+entreprises artisanales directement concernées ainsi que leurs organisations locales
+ou cantonales.
 
 6
 
@@ -389,28 +361,27 @@ de terres cultivées;
 e.
 
 les mesures de réfection et de remplacement au sens de l’art. 18, al. 1ter, de la
-loi fédérale du 1er juillet 19667 sur la protection de la nature et du paysage;
+loi fédérale du 1er juillet 1966 7 sur la protection de la nature et du paysage;
 
 f.
 
 d’autres mesures visant à revaloriser la nature et le paysage ou à remplir
-d’autres exigences posées dans la législation sur la protection de l’environnement, en rapport avec les mesures mentionnées aux let. a à d, notamment la
-promotion de la compensation écologique et la mise en réseau de biotopes;
+d’autres exigences posées dans la législation sur la protection de l’environnement, en rapport avec les mesures mentionnées aux let. a à d, notamment
+la promotion de la compensation écologique et la mise en réseau de biotopes;
 
 g.
 
-la remise à l’état naturel de petits cours d’eau en rapport avec les mesures
-visées aux let. a à d;
+la remise à l’état naturel de petits cours d’eau en rapport avec les mesures visées aux let. a à d;
 
 h.
 
 la documentation et les études réalisées en rapport avec des améliorations
 structurelles.
 
-2 Les contributions pour les adductions d’eau, le raccordement au réseau électrique et
+2 Les contributions pour les adductions d’eau, le raccordement au réseau électrique
+et les lactoducs ne sont allouées que dans la région de montagne et des collines,
+ainsi que dans la région d’estivage.
 
-les lactoducs ne sont allouées que dans la région de montagne et des collines, ainsi
-que dans la région d’estivage.
 Art. 15
 
 Frais imputables aux améliorations foncières
@@ -423,8 +394,7 @@ Frais imputables aux améliorations foncières
 
 a.
 
-les frais de construction, y compris, le cas échéant, les prestations personnelles
-et les livraisons de matériaux;
+les frais de construction, y compris, le cas échéant, les prestations personnelles et les livraisons de matériaux;
 
 b.
 
@@ -433,15 +403,9 @@ le coût de l’étude du projet et de la direction des travaux;
 c.
 
 les frais des travaux géométriques et d’étude de projet pour les remaniements
-parcellaires, y compris les frais de piquetage et d’abornement, dans la mesure
-où ces derniers satisfont aux exigences minimales imposées par la
+parcellaires, y compris les frais de piquetage et d’abornement, dans la mesure où ces derniers satisfont aux exigences minimales imposées par la
 Confédération et où ils sont indispensables pour reconnaître les limites des
 nouvelles parcelles et pour les exploiter;
-
-d.
-
-les frais d’achat de terrains en rapport avec la remise à l’état naturel de petits
-cours d’eau au sens de l’art. 14, let. g, et, s’agissant de mesures collectives
 
 RS 451
 
@@ -449,8 +413,12 @@ Améliorations structurelles
 
 913.1
 
-d’envergure, les frais d’achat de terrains destinés à l’aménagement de réseaux
-écologiques, jusqu’à huit fois la valeur de rendement;
+d.
+
+les frais d’achat de terrains en rapport avec la remise à l’état naturel de petits
+cours d’eau au sens de l’art. 14, let. g, et, s’agissant de mesures collectives
+d’envergure, les frais d’achat de terrains destinés à l’aménagement de réseaux écologiques, jusqu’à huit fois la valeur de rendement;
+
 e.
 
 les frais de mise à jour de la mensuration officielle, lorsqu’elle est liée aux
@@ -462,8 +430,8 @@ les émoluments perçus en vertu de lois fédérales.
 
 2 Les frais mentionnés à l’al. 1, let. a à c, sont déterminés sur la base d’un appel
 
-d’offres régi par le droit cantonal. Les frais imputables sont fixés en fonction de l’offre
-la plus avantageuse économiquement.
+d’offres régi par le droit cantonal. Les frais imputables sont fixés en fonction de
+l’offre la plus avantageuse économiquement.
 3 Ne sont pas imputables notamment:
 
 a.
@@ -492,7 +460,7 @@ les dépenses liées à l’achat de mobilier;
 
 f.
 
-les frais administratifs, les jetons de présence, les intérêts, les primes d’assurance, les émoluments et les frais similaires;
+les frais administratifs, les jetons de présence, les intérêts, les primes d'assurance, les émoluments et les frais similaires;
 
 g.
 
@@ -502,9 +470,9 @@ Art. 16
 
 Taux des contributions allouées pour les améliorations foncières
 
-1 Selon la capacité financière du canton, les taux de contribution maximaux sont fixés
+1 Selon la capacité financière du canton, les taux de contribution maximaux sont
 
-comme suit:
+fixés comme suit:
 a. mesures collectives d’envergure visées à l’art. 11, al. 2:
 1. dans la région de plaine, zone des collines exclue
 2. dans la zone des collines et la zone de montagne I
@@ -515,8 +483,6 @@ b. mesures collectives visées à l’art. 11, al. 1:
 3. dans les zones de montagne II à IV et dans la région d’estivage
 c. mesures individuelles:
 1. dans la région de plaine, zone des collines exclue
-2. dans la zone des collines et la zone de montagne I
-3. dans les zones de montagne II à IV et dans la région d’estivage
 
 en %
 29 à 34
@@ -528,17 +494,24 @@ en %
 31 à 36
 en %
 19 à 22
-22 à 26
-26 à 30
 7
 
 913.1
 
 Agriculture
 
-2 Les contributions effectivement allouées sont calculées pour chaque projet, selon les
+2.
+3.
 
-critères suivants:
+dans la zone des collines et la zone de montagne I
+dans les zones de montagne II à IV et dans la région d’estivage
+
+22 à 26
+26 à 30
+
+2 Les contributions effectivement allouées sont calculées pour chaque projet, selon
+les critères suivants:
+
 a.
 
 intérêt pour l’agriculture;
@@ -557,16 +530,14 @@ Art. 17
 
 Suppléments alloués pour les améliorations foncières
 
-1 Les taux de contribution fixés à l’art. 16 peuvent être relevés de 4 points au plus s’il
+1 Les taux de contribution fixés à l’art. 16 peuvent être relevés de 4 points au plus
 
-s’agit d’améliorations foncières englobant des mesures écologiques particulières.
-2 Lorsque le financement d’améliorations foncières réalisées dans la région de mon-
-
-tagne ou dans celle d’estivage représente une charge extraordinaire, les taux de contribution fixés à l’art. 16 peuvent être relevés de 10 points au plus.
-3 Les taux de contribution ne doivent pas dépasser 40 % dans la région de plaine et 50
-
-% dans la région de montagne et dans celle d’estivage. L’octroi de contributions
+s’il s’agit d’améliorations foncières englobant des mesures écologiques particulières.
+2 Lorsque le financement d’améliorations foncières réalisées dans la région de montagne ou dans celle d’estivage représente une charge extraordinaire, les taux de contribution fixés à l’art. 16 peuvent être relevés de 10 points au plus.
+3 Les taux de contribution ne doivent pas dépasser 40 % dans la région de plaine et
+50 % dans la région de montagne et dans celle d’estivage. L’octroi de contributions
 supplémentaires d’après l’art. 95, al. 3, LAgr, demeure réservé.
+
 Art. 18
 
 Constructions rurales
@@ -576,9 +547,9 @@ Constructions rurales
 contributions sont allouées pour:
 a.
 
-la construction, la transformation et la rénovation de bâtiments d’exploitation
-destinés aux animaux consommant des fourrages grossiers, ainsi que de
-remises;
+la construction, la transformation et la rénovation de bâtiments
+d’exploitation destinés aux animaux consommant des fourrages grossiers,
+ainsi que de remises;
 
 b.
 
@@ -587,14 +558,14 @@ compris les installations connexes;
 
 c.
 
-l’acquisition de bâtiments d’exploitation et de bâtiments alpestres de tiers, au
-lieu d’une mesure de construction.
+l’acquisition de bâtiments d’exploitation et de bâtiments alpestres de tiers,
+au lieu d’une mesure de construction.
 
 2 Dans la région de montagne et dans la région d’estivage, des contributions sont
+allouées pour la construction en commun de bâtiments et d’équipements destinés à
+la transformation et au stockage de produits agricoles régionaux, tels que les installations d’économie laitière et de séchage, ainsi que les locaux de réfrigération et de
+stockage.
 
-allouées pour la construction en commun de bâtiments et d’équipements destinés à la
-transformation et au stockage de produits agricoles régionaux, tels que les installations
-d’économie laitière et de séchage, ainsi que les locaux de réfrigération et de stockage.
 Art. 19
 
 Montant des contributions allouées pour les constructions rurales
@@ -602,53 +573,41 @@ Montant des contributions allouées pour les constructions rurales
 1 Les contributions pour les bâtiments d’exploitation et les bâtiments alpestres sont
 
 octroyées à forfait. Elles sont fixées sur la base d’un programme déterminant de répartition des volumes, par élément, partie de bâtiment ou unité.
-2 Le forfait de base, fixé en fonction de la capacité financière du canton, ne doit pas
-
-dépasser 15 000 francs par cas. Selon la capacité financière du canton, les contributions forfaitaires maximales ci-après sont allouées en plus, par unité de gros bétail
-(UGB), pour la construction:
 
 8
 
 Améliorations structurelles
 
-a.
-
-b.
-
 913.1
 
-de bâtiments d’exploitation destinés aux animaux consommant des fourrages
+2 Le forfait de base, fixé en fonction de la capacité financière du canton, ne doit pas
+dépasser 15 000 francs par cas. Selon la capacité financière du canton, les contributions forfaitaires maximales ci-après sont allouées en plus, par unité de gros bétail
+(UGB), pour la construction:
+a. de bâtiments d’exploitation destinés aux animaux consommant des fourrages
 grossiers, pour un maximum de 40 UGB par exploitation: francs
 1. dans la zone des collines et la zone de montagne I
 3000 à 3550
 2. dans les zones de montagne II à IV
 4500 à 5300
-de bâtiments alpestres
+b. de bâtiments alpestres
 2200 à 2600
-
 3 Les bâtiments d’exploitation visés à l’al. 2, let. a, qui remplissent les conditions
-
 relatives aux systèmes de stabulation particulièrement respectueux des animaux,
 fixées à l’art. 60 OPD8, donnent droit à un supplément de 20 % pour l’élément
 «étable».
-4 L’Office fédéral de l’agriculture (office) fixe par voie d’ordonnance l’échelonne-
-
-ment des contributions par élément, partie de bâtiment ou unité.
+4 L’Office fédéral de l’agriculture (office) fixe par voie d’ordonnance l’échelonnement des contributions par élément, partie de bâtiment ou unité.
 5 Les contributions forfaitaires sont réduites de manière équitable, lorsqu’il s’agit
-
 d’une transformation ou de la réutilisation de substance bâtie.
 6 Un supplément est octroyé en considération de difficultés particulières, telles que
-
 des frais de transport extraordinaires, un terrain de construction difficile, une configuration spéciale du terrain et des exigences liées à la protection du patrimoine. Les
-frais supplémentaires attestés sont pris en compte aux taux prévus à l’art. 16, al. 1, let.
-c. Si le supplément représente plus de 15 % de la contribution forfaitaire, l’avis de
-l’office est requis.
-7 La contribution allouée pour la construction en commun de bâtiments et d’équipe-
-
-ments servant à la transformation et au stockage de produits agricoles régionaux est
+frais supplémentaires attestés sont pris en compte aux taux prévus à l’art. 16, al. 1,
+let. c. Si le supplément représente plus de 15 % de la contribution forfaitaire, l’avis
+de l’office est requis.
+7 La contribution allouée pour la construction en commun de bâtiments et d’équipements servant à la transformation et au stockage de produits agricoles régionaux est
 calculée au taux de 19 à 22 % des frais imputables, selon la capacité financière du
 canton. Il est possible de fixer un montant forfaitaire par unité, par exemple par kilo
 de lait transformé.
+
 Art. 20
 
 Prestation cantonale
@@ -660,19 +619,15 @@ financière du canton. Les contributions de collectivités locales de droit publ
 participant pas directement à l’entreprise peuvent être imputées à l’aide financière
 cantonale.
 2 L’office peut réduire cas par cas la contribution cantonale minimale mentionnée à
-
-l’al. 1 pour les améliorations foncières destinées à remédier aux conséquences particulièrement graves d’événements naturels exceptionnels.
-
-Section 2: Demandes, approbation des projets, paiements
-Art. 21
-
-Demandes
-
-1 Les demandes de contributions doivent être adressées au canton.
+l’al. 1 pour les améliorations foncières destinées à remédier aux conséquences particulièrement graves d’événements naturels exceptionnels, ainsi que pour les mesures
+visées à l'art. 14, al. 1, let. h. 9
 
 8
+9
 
 RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 382).
 
 9
 
@@ -680,10 +635,16 @@ RS 910.13
 
 Agriculture
 
+Section 2: Demandes, approbation des projets, paiements
+Art. 21
+
+Demandes
+
+1 Les demandes de contributions doivent être adressées au canton.
 2 Le canton les examine.
 3 S’il estime que les conditions liées à l’octroi d’une contribution sont remplies, il
-
 présente une demande y relative à l’office.
+
 Art. 22
 
 Coordination des contributions et des crédits d’investissements
@@ -703,8 +664,8 @@ de contributions. L’art. 24 demeure réservé.
 a.
 
 d’un renseignement, s’il ne dispose que d’une étude préliminaire et d’une
-estimation sommaire des frais ou si le calendrier de l’exécution des travaux ne
-peut être déterminé;
+estimation sommaire des frais ou si le calendrier de l’exécution des travaux
+ne peut être déterminé;
 
 b.
 
@@ -714,7 +675,7 @@ d’un avant-projet et d’une estimation des frais;
 c.
 
 d’un co-rapport contraignant, conformément à l’art. 22 de l’ordonnance du
-19 octobre 19889 relative à l’étude de l’impact sur l’environnement (OEIE),
+19 octobre 198810 relative à l’étude de l’impact sur l’environnement (OEIE),
 lorsqu’une telle étude est effectuée.
 
 Art. 24
@@ -723,7 +684,7 @@ Projets ne requérant pas l’avis préalable de l’office
 
 L’avis de l’office n’est pas requis lorsque:
 
-9
+10
 
 10
 
@@ -743,18 +704,18 @@ c.
 
 le projet n’est pas assujetti à l’autorisation d’un office fédéral ni à une obligation légale de coordination ou de participation au plan fédéral, et
 
-d.
-
-le supplément prévu à l’art. 19, al. 6, est inférieur à 15 % de la contribution
-forfaitaire.
-
 RS 814.011
 
 Améliorations structurelles
 
-Art. 25
+d.
 
 913.1
+
+le supplément prévu à l’art. 19, al. 6, est inférieur à 15 % de la contribution
+forfaitaire.
+
+Art. 25
 
 Dossier de la demande
 
@@ -770,7 +731,7 @@ l’aide financière du canton;
 
 b.
 
-la preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 196610 sur la
+la preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 196611 sur la
 protection de la nature et du paysage ;
 
 c.
@@ -804,10 +765,9 @@ Décision concernant l’octroi de la contribution
 1 L’office alloue la contribution à un projet individuel ou aux étapes d’un projet
 
 d’envergure sous la forme d’une décision adressée au canton. Dans le cas de l’aide
-combinée, il approuve par la même occasion le crédit d’investissement s’il dépasse le
-montant limite visé à l’art. 55, al. 2.
+combinée, il approuve par la même occasion le crédit d’investissement s’il dépasse
+le montant limite visé à l’art. 55, al. 2.
 2 L’office détermine les conditions et les charges nécessaires au moment de prendre
-
 la décision relative à l’octroi de la contribution.
 3 Il fixe des délais pour la réalisation du projet et la présentation du décompte.
 
@@ -817,6 +777,8 @@ Décision de principe
 
 1 L’office prend une décision de principe:
 
+11
+
 a.
 
 à la demande du canton;
@@ -825,28 +787,24 @@ b.
 
 lorsque la contribution est supérieure à 500 000 francs;
 
-c.
-
-s’il s’agit d’un projet réalisé par étapes.
-
-2 La décision alloue une contribution sous réserve.
-
-10
-
 RS 451
 
 11
 
 913.1
 
+c.
+
 Agriculture
 
-3 Les décisions de principe portant sur une contribution de plus de 3 millions de francs
+s’il s’agit d’un projet réalisé par étapes.
 
-sont prises d’un commun accord avec l’Administration fédérale des finances.
+2 La décision alloue une contribution sous réserve.
+3 Les décisions de principe portant sur une contribution de plus de 3 millions de
+francs sont prises d’un commun accord avec l’Administration fédérale des finances.
 4 La décision de principe se fonde sur un avant-projet, une estimation des frais et un
-
 programme d’exécution indiquant les crédits annuels qui seront probablement nécessaires.
+
 Art. 29
 
 Contrôle exercé par l’office
@@ -859,7 +817,8 @@ Versement au canton
 1 Pour
 
 chaque projet, le canton peut demander des acomptes en fonction de
-l’avancement des travaux. Le montant minimum par acompte est fixé à 40 000 francs.
+l’avancement des travaux. Le montant minimum par acompte est fixé à 40 000
+francs.
 2 Les acomptes n’excéderont pas 80 % de la contribution allouée.
 3 Le solde de la contribution est versé pour chaque projet, à la demande du canton.
 
@@ -873,21 +832,29 @@ Mise en chantier et acquisitions
 la décision relative à l’octroi de l’aide à l’investissement soit exécutoire et que
 l’autorité cantonale compétente ait accordé l’autorisation requise.
 2 L’autorité cantonale compétente peut accorder une autorisation de mise en chantier
-
-ou d’acquisition anticipées si l’attente de l’entrée en force de la décision comporte de
-graves inconvénients. Cette autorisation ne donne toutefois pas droit à une aide à
-l’investissement.
-3 L’autorité
-
-cantonale ne peut accorder l’autorisation de mise en chantier ou
-d’acquisition anticipées qu’avec l’approbation de l’office, si la contribution ou le
-crédit d’investissement envisagé pour un projet est supérieur au montant limite
-mentionné à l’art. 55, al. 2.
-4 Il
-
-n’est pas octroyé d’aide à l’investissement en cas de mise en chantier ou
+ou d’acquisition anticipées si l’attente de l’entrée en force de la décision comporte
+de graves inconvénients. Cette autorisation ne donne toutefois pas le droit de prétendre à une aide à l’investissement.12
+3 L’autorité cantonale ne peut accorder l’autorisation de mise en chantier ou
+d’acquisition anticipées qu’avec l’approbation de l’office pour les projets bénéficiant d'une contribution ou d'un crédit d’investissement supérieur au montant limite
+mentionné à l’art. 55, al. 2. 13
+4 Il n’est pas octroyé d’aide à l’investissement en cas de mise en chantier ou
 d’acquisition anticipées sans autorisation écrite préalable.
+
+12
+13
+
+12
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le
+1er mars 2000 (RO 2000 382).
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 382).
+
+Améliorations structurelles
+
 Art. 32
+
+913.1
 
 Exécution des projets de construction
 
@@ -895,27 +862,19 @@ Exécution des projets de construction
 
 répartition des volumes sur lequel s’est fondé l’octroi de l’aide à l’investissement.
 2 Les modifications majeures du projet requièrent l’accord préalable de l’office. Sont
-
 considérées comme telles les modifications qui:
-a.
 
-12
+a.
 
 entraînent une modification des données et des critères sur lesquels s’est
 fondée la décision relative à l’octroi de l’aide à l’investissement;
 
-Améliorations structurelles
-
 b.
 
-913.1
-
-concernent des projets touchant un objet enregistré dans un inventaire fédéral
-ou assujetti à une obligation légale de coordination ou de participation sur le
-plan fédéral.
+concernent des projets touchant un objet enregistré dans un inventaire fédéral ou assujetti à une obligation légale de coordination ou de participation
+sur le plan fédéral.
 
 3 Les frais supplémentaires dépassant 50 000 francs et représentant plus de 10 % du
-
 devis approuvé sont soumis à l’approbation de l’office si une contribution est demandée.
 
 Section 4: Préservation des ouvrages
@@ -928,8 +887,8 @@ Surveillance
 des contrôles concernant l’interdiction de désaffecter et de morceler (art. 102 LAgr)
 ainsi que la surveillance de l’entretien et de l’exploitation (art. 103 LAgr).
 2 Ils font rapport à l’office tous les trois ans sur le nombre de contrôles, les résultats
-
 et, le cas échéant, sur les mesures et dispositions qu’ils ont prises.
+
 Art. 34
 
 Haute surveillance
@@ -960,26 +919,24 @@ ayant bénéficié d’une aide après leur destruction par un incendie ou une c
 
 d.
 
-en ce qui concerne les adductions d’eau et le raccordement au réseau électrique: l’abandon de l’utilisation agricole de bâtiments raccordés ou le raccordement de bâtiments non agricoles, si celui-ci n’était pas prévu dans le projet
-sur lequel s’est fondé l’octroi de l’aide.
+en ce qui concerne les adductions d’eau et le raccordement au réseau électrique: l’abandon de l’utilisation agricole de bâtiments raccordés ou le raccor-
 
-2 Ne sont pas assujetties à l’interdiction de désaffecter les parcelles qui, au moment de
-
-l’octroi de l’aide, n’étaient pas affectées à l’exploitation agricole ou qui ont été
-attribuées à une utilisation non agricole dans le cadre du projet.
-3 Il est interdit de morceler des terres ayant fait l’objet d’un remaniement parcellaire.
-4 L’interdiction de désaffecter prend effet au moment de l’octroi d’une contribution,
-
-celle de morceler au moment de la prise de possession des nouveaux immeubles.
 13
 
 913.1
 
 Agriculture
 
-5 L’interdiction de désaffecter et l’obligation de restituer les contributions prennent fin
+dement de bâtiments non agricoles, si celui-ci n’était pas prévu dans le projet sur lequel s’est fondé l’octroi de l’aide.
+2 Ne sont pas assujetties à l’interdiction de désaffecter les parcelles qui, au moment
+de l’octroi de l’aide, n’étaient pas affectées à l’exploitation agricole ou qui ont été
+attribuées à une utilisation non agricole dans le cadre du projet.
+3 Il est interdit de morceler des terres ayant fait l’objet d’un remaniement parcellaire.
+4 L’interdiction de désaffecter prend effet au moment de l’octroi d’une contribution,
+celle de morceler au moment de la prise de possession des nouveaux immeubles.
+5 L’interdiction de désaffecter et l’obligation de restituer les contributions prennent
+fin 20 ans après le versement du solde de la contribution fédérale.
 
-20 ans après le versement du solde de la contribution fédérale.
 Art. 36
 
 Dérogations à l’interdiction de désaffecter et de morceler
@@ -988,13 +945,13 @@ Sont notamment considérés comme motifs importants justifiant l’autorisation 
 désaffecter et de morceler:
 a.
 
-l’assignation exécutoire à une zone à bâtir, une zone de protection ou une autre
-zone d’affectation non agricole;
+l’assignation exécutoire à une zone à bâtir, une zone de protection ou une
+autre zone d’affectation non agricole;
 
 b.
 
-une autorisation de construire exécutoire délivrée en vertu de l’art. 24 de la loi
-sur l’aménagement du territoire11;
+une autorisation de construire exécutoire délivrée en vertu de l’art. 24 de la
+loi sur l’aménagement du territoire14;
 
 c.
 
@@ -1011,21 +968,15 @@ Art. 37
 Remboursement de contributions en raison de désaffectations et de
 morcellements
 
-1 Lorsque le canton autorise la désaffectation ou le morcellement, il décide simulta-
-
-nément de la restitution des contributions.
+1 Lorsque le canton autorise la désaffectation ou le morcellement, il décide simultanément de la restitution des contributions.
 2 Il n’est tenu de notifier à l’office ses décisions relatives à une désaffectation et au
-
 remboursement que s’il renonce entièrement ou en partie à ce dernier.
-3 Lorsque le canton accorde une autorisation en vertu de l’art. 36, let. d, le rembour-
-
-sement des contributions n’est pas requis.
+3 Lorsque le canton accorde une autorisation en vertu de l’art. 36, let. d, le remboursement des contributions n’est pas requis.
 4 Si le canton n’a pas autorisé la désaffectation ou le morcellement, les contributions
-
 doivent être intégralement restituées.
 5 Le montant à rembourser est fixé notamment en fonction:
 
-11
+14
 
 14
 
@@ -1046,7 +997,7 @@ c.
 913.1
 
 du rapport entre la durée d’utilisation effective et celle qui avait été prévue
-(art. 29, al. 1, de la loi du 5 oct. 199012 sur les subventions).
+(art. 29, al. 1, de la loi du 5 oct. 1990 15 sur les subventions).
 
 6 La durée d’affectation prévue est la suivante:
 
@@ -1076,27 +1027,24 @@ Obligation d’entretien et d’exploitation
 1 Les surfaces de compensation écologique délimitées dans le cadre d’une mesure
 
 collective d’envergure doivent être exploitées conformément au titre 3, chapitre 1,
-OPD13.
-2 L’entretien des biotopes doit être conforme aux dispositions de protection applica-
-
-bles à l’objet concerné. Si celles-ci font défaut, le canton édicte les instructions pertinentes.
+OPD16.
+2 L’entretien des biotopes doit être conforme aux dispositions de protection applicables à l’objet concerné. Si celles-ci font défaut, le canton édicte les instructions pertinentes.
 3 Les surfaces agricoles utiles ayant fait l’objet d’une amélioration structurelle sont
-
 assujetties à l’obligation de tolérer l’exploitation des terres en friche inscrite à l’art.
 71 LAgr.
 4 En cas de négligence grave et permanente dans l’exploitation ou dans l’entretien et
-
 en cas d’entretien inadéquat de biotopes, le canton exige la restitution des contributions si un avertissement préalable n’a pas eu de suite. Le montant à rembourser est
-calculé en fonction des contributions versées pour les surfaces non exploitées ou pour
-l’ouvrage mal entretenu.
+calculé en fonction des contributions versées pour les surfaces non exploitées ou
+pour l’ouvrage mal entretenu.
+
 Art. 39
 
 Remboursement pour d’autres motifs
 
 1 Les contributions doivent aussi être restituées notamment:
 
-12
-13
+15
+16
 
 a.
 
@@ -1115,10 +1063,9 @@ des charges;
 
 d.
 
-si des modifications contraires aux conditions liées à l’octroi de l’aide fédérale
-sont apportées après coup, ou que des mesures prises par le propriétaire de
-l’ouvrage ou de l’immeuble compromettent de manière significative l’effet de
-l’amélioration pour laquelle l’aide a été allouée;
+si des modifications contraires aux conditions liées à l’octroi de l’aide fédérale sont apportées après coup, ou que des mesures prises par le propriétaire
+de l’ouvrage ou de l’immeuble compromettent de manière significative
+l’effet de l’amélioration pour laquelle l’aide a été allouée;
 
 RS 616.1
 RS 910.13
@@ -1126,19 +1073,20 @@ RS 910.13
 15
 
 913.1
-e.
 
 Agriculture
 
+e.
+
 en cas d’aliénation avec profit, ce dernier étant calculé selon les art. 31, al. 1,
-32 et 33 de la loi fédérale du 4 octobre 199114 sur le droit foncier rural.
+32 et 33 de la loi fédérale du 4 octobre 1991 17 sur le droit foncier rural.
 
 2 La contribution à restituer est calculée:
 
 a.
 
-d’après les art. 28 et 30 de la loi du 5 octobre 199015 sur les subventions en ce
-qui concerne les let. a à d de l’al. 1;
+d’après les art. 28 et 30 de la loi du 5 octobre 199018 sur les subventions en
+ce qui concerne les let. a à d de l’al. 1;
 
 b.
 
@@ -1152,14 +1100,13 @@ Ordre de restituer les contributions
 1 Le canton ordonne aux propriétaires d’ouvrages ou d’immeubles de restituer les
 
 contributions. Dans une entreprise collective, les propriétaires répondent en proportion de leur participation.
-2 Si dans le cadre de la haute surveillance, l’office constate des désaffectations ou des
-
-morcellements non autorisés, une négligence grave dans l’entretien ou dans
+2 Si dans le cadre de la haute surveillance, l’office constate des désaffectations ou
+des morcellements non autorisés, une négligence grave dans l’entretien ou dans
 l’exploitation, ou d’autres motifs de restitution, il oblige le canton à ordonner la restitution des contributions. Au besoin, l’office ordonne au canton de restituer les
 contributions.
 3 Le recours des propriétaires d’ouvrages ou d’immeubles contre les personnes ayant
-
 provoqué la restitution des contributions par un comportement fautif, demeure réservé.
+
 Art. 41
 
 Décompte des contributions restituées
@@ -1194,13 +1141,11 @@ si la mention entraîne des dépenses excessives;
 
 c.
 
-pour les améliorations foncières non liées à la surface (p. ex. adduction d’eau
-ou raccordement au réseau électrique).
+pour les améliorations foncières non liées à la surface (p. ex. adduction
+d’eau ou raccordement au réseau électrique).
 
-2 Dans les cas visés à l’al. 1, la mention au registre foncier est remplacée par une dé-
-
-claration du propriétaire de l’ouvrage, par laquelle il s’engage à respecter l’inter14
-15
+2 Dans les cas visés à l’al. 1, la mention au registre foncier est remplacée par une déclaration du propriétaire de l’ouvrage, par laquelle il s’engage à respecter l'interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et le rem17
+18
 
 16
 
@@ -1211,24 +1156,16 @@ RS 616.1
 
 Améliorations structurelles
 
-diction de désaffecter et les obligations concernant l’entretien, l’exploitation et le
-remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et
-charges.
-3 Le justificatif de la mention au registre foncier ou de la déclaration doit être transmis
-
-à l’office au plus tard au moment de la première demande de paiement.
+boursement des contributions, ainsi que, le cas échéant, d’autres conditions et charges.
+3 Le justificatif de la mention au registre foncier ou de la déclaration doit être transmis à l’office au plus tard au moment de la première demande de paiement.
 4 Le canton notifie à l’office du registre foncier la date à laquelle prennent fin
-
-l’interdiction de désaffecter et l’obligation de restituer les contributions.16 L’office du
-registre foncier ajoute cette date à la mention.
+l’interdiction de désaffecter et l’obligation de restituer les contributions.19 L’office
+du registre foncier ajoute cette date à la mention.
 5 L’office du registre foncier radie d’office la mention relative à l’interdiction de
-
 désaffecter et à l’obligation de restituer les contributions au moment où celles-ci
 prennent fin.
-6 A la demande du propriétaire grevé et avec l’accord du canton, la mention au registre
-
-foncier peut être radiée en ce qui concerne les surfaces dont la désaffectation ou le
-morcellement a été autorisé, ou pour lesquelles les contributions ont été restituées.
+6 A la demande du propriétaire grevé et avec l’accord du canton, la mention au registre foncier peut être radiée en ce qui concerne les surfaces dont la désaffectation
+ou le morcellement a été autorisé, ou pour lesquelles les contributions ont été restituées.
 
 Chapitre 3: Crédits d’investissements
 Section 1:
@@ -1247,30 +1184,43 @@ Catégorie 1:
 
 0.80–1.19
 
-unité de main-d’œuvre standard dans les
-régions visées à l’art. 89, al. 2, LAgr;
-
 b.
 
 Catégorie 2:
 
 1.20–2.19
 
-unités de main-d’œuvre standard;
-
 c.
 
-Catégorie 3:  2.20
+Catégorie 3: ≥ 2.20
 
+unité de main-d’œuvre standard dans les régions visées à l’art. 89, al. 2, LAgr;
+unités de main-d’œuvre standard;
 unités de main-d’œuvre standard.
 
 4 Le crédit d’investissement maximal au titre de l’aide initiale est fixé à 150 000
-
 francs.
-5 L’office fixe par voie d’ordonnance l’échelonnement de l’aide initiale accordée dans
+5 L’office fixe par voie d’ordonnance l’échelonnement de l’aide initiale accordée
+dans chaque catégorie.
+6 Les pêcheurs et les pisciculteurs exerçant leur profession à titre principal touchent
 
-chaque catégorie.
+une aide initiale unique de 50 000 francs lorsqu’ils reprennent une exploitation en
+propriété ou en affermage.20
+
+19
+20
+
+RO 1999 1726
+Introduit par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO
+2000 382).
+
+17
+
+913.1
+
 Art. 44
+
+Agriculture
 
 Mesures de construction
 
@@ -1279,17 +1229,8 @@ Mesures de construction
 d’investissement pour:
 a.
 
-16
-
-la construction, la transformation et la rénovation de bâtiments d’exploitation
-et de maisons d’habitation agricoles;
-RO 1999 1726
-
-17
-
-913.1
-
-Agriculture
+la construction, la transformation et la rénovation de bâtiments
+d’exploitation et de maisons d’habitation agricoles;
 
 b.
 
@@ -1300,9 +1241,9 @@ c.
 
 l’acquisition de bâtiments d’habitation, de bâtiments d’exploitation et de bâtiments alpestres de tiers, au lieu d’une mesure de construction.
 
-2 Le volume des nouvelles maisons d’habitation destinées à deux générations au moins
-
-(logements du chef d’exploitation et des parents [Stöckli]) est limité à 1200 m3 SIA.
+2 Le volume des nouvelles maisons d’habitation destinées à deux générations au
+moins (logements du chef d’exploitation et des parents [Stöckli]) est limité à
+1200 m3 SIA.
 3 Les fermiers peuvent obtenir un crédit d’investissement pour:
 
 a.
@@ -1322,8 +1263,8 @@ Pêche et pisciculture
 
 pour l’aménagement de locaux servant à la transformation et à la vente de poissons.
 2 Le soutien n’est accordé que pour les locaux servant à la pêche de poissons du pays
-
 et à la production suisse.
+
 Art. 46
 
 Forfaits pour les mesures de construction
@@ -1334,8 +1275,8 @@ l’art. 44 sont fixés comme suit pour:
 a.
 
 les bâtiments d’exploitation et les bâtiments alpestres, par élément, partie de
-bâtiment ou unité, sur la base d’un programme déterminant de répartition des
-volumes;
+bâtiment ou unité, sur la base d’un programme déterminant de répartition
+des volumes;
 
 b.
 
@@ -1343,49 +1284,48 @@ les maisons d’habitation, d’après l’appartement du chef d’exploitation 
 logement des parents [Stöckli], les taux forfaitaires étant réduits de moitié
 dans le cas des entreprises exploitées à titre accessoire.
 
-2 Le
-
-crédit d’investissement maximum pour les nouvelles constructions est fixé
+2 Le crédit d’investissement maximum pour les nouvelles constructions est fixé
 comme suit:
 a. bâtiments d’exploitation destinés aux animaux consommant des fourrages
-grossiers, pour 40 UGB par exploitation au plus, par UGB
 francs
+grossiers, pour 40 UGB par exploitation au plus, par UGB
 1. dans la région de plaine, zone des collines exclue
 9 000
 2. dans la zone des collines et la zone de montagne I
 6 000
 3. dans les zones de montagne II à IV
 6 000
-b. bâtiments d’exploitation destinés aux porcs et à la volaille,
-pour 40 UGB par exploitation au plus, par UGB
-9 000
-c. bâtiments alpestres, par UGB
-3 000
-d. maisons d’habitation
-150 000
-3 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. a, il
 
-bénéficie des taux forfaitaires fixés pour la région de plaine.
 18
 
 Améliorations structurelles
 
+b.
+c.
+d.
+
+bâtiments d’exploitation destinés aux porcs et à la volaille,
+pour 40 UGB par exploitation au plus, par UGB
+bâtiments alpestres, par UGB
+maisons d’habitation
+
 913.1
 
-4 Les bâtiments d’exploitation visés à l’al. 2, let. a et b, qui remplissent les conditions
+9 000
+3 000
+150 000
 
-relatives aux systèmes de stabulation particulièrement respectueux des animaux,
-fixées à l’art. 60 OPD17, donnent droit à un supplément de 20 % pour l’élément
-«étable».
+3 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. a, il
+bénéficie des taux forfaitaires fixés pour la région de plaine.
+4 Les bâtiments d’exploitation visés à l’al. 2, let. a et b, qui remplissent les conditions relatives aux systèmes de stabulation particulièrement respectueux des animaux, fixées à l’art. 60 OPD21, donnent droit à un supplément de 20 % pour
+l’élément «étable».
 5 L’office fixe par voie d’ordonnance l’échelonnement des crédits d’investissements
-
 par élément, partie de bâtiment ou unité.
-6 Les crédits d’investissements forfaitaires sont réduits de manière équitable, lorsqu’il
-
-s’agit d’une transformation ou de la réutilisation de substance bâtie.
+6 Les crédits d’investissements forfaitaires sont réduits de manière équitable,
+lorsqu’il s’agit d’une transformation ou de la réutilisation de substance bâtie.
 7 Le forfait ne doit pas dépasser un tiers de l’investissement ni un tiers des frais
-
 d’installation d’une construction nouvelle, s’agissant:
+
 a.
 
 de bâtiments d’exploitation destinés à la production végétale ainsi qu’au
@@ -1399,10 +1339,9 @@ Art. 47
 
 Crédit d’investissement maximum et minimum
 
-1 Par exploitation, la somme des crédits d’investissements, le cas échéant additionnée
+1 Par exploitation, la somme des crédits d’investissements, le cas échéant addition-
 
-au solde de crédits d’investissements et de prêts au titre de l’aide aux exploitations
-accordés antérieurement, ne doit pas dépasser les montants suivants:
+née au solde de crédits d’investissements et de prêts au titre de l’aide aux exploitations accordés antérieurement, ne doit pas dépasser les montants suivants:
 francs
 
 a.
@@ -1426,28 +1365,35 @@ Délais de remboursement
 
 1 Les crédits d’investissements doivent être remboursés dans les délais suivants:
 
+21
+
 a.
 
 8 à 12 ans en ce qui concerne l’aide initiale;
 
 b.
 
-12 à 20 ans en ce qui concerne l’achat, la construction, la transformation et la
-rénovation de maisons d’habitation et de bâtiments d’exploitation;
+12 à 20 ans en ce qui concerne l’achat, la construction, la transformation et
+la rénovation de maisons d’habitation et de bâtiments d’exploitation;
 
 c.
 
-8 à 15 ans en ce qui concerne les bâtiments d’exploitation destinés aux porcs,
-à la volaille, à la production végétale, au traitement et au perfectionnement de
-produits végétaux et aux mesures visées à l’art. 45;
+8 à 15 ans en ce qui concerne les bâtiments d’exploitation destinés aux
+porcs, à la volaille, à la production végétale, au traitement et au perfectionnement de produits végétaux et aux mesures visées à l’art. 45;
+RS 910.13
+
+19
+
+913.1
+
+Agriculture
 
 d.
 
 indépendamment des délais mentionnés aux let. a à c, le remboursement annuel minimal est fixé à 4000 francs.
 
-2 Dans les limites des délais maximums mentionnés à l’al. 1, let. b et c, le canton peut:
-
-17
+2 Dans les limites des délais maximums mentionnés à l’al. 1, let. b et c, le canton
+peut:
 
 a.
 
@@ -1457,14 +1403,6 @@ b.
 
 accorder un sursis d’un an si les conditions économiques de l’emprunteur se
 détériorent pour des raisons dont il n’est pas responsable.
-
-RS 910.13
-
-19
-
-913.1
-
-Agriculture
 
 Section 2:
 Crédits d’investissements accordés pour des mesures collectives
@@ -1502,13 +1440,11 @@ Montant des crédits d’investissements
 
 des frais après déduction, le cas échéant, des contributions allouées par les pouvoirs
 publics.
-2 Ce taux peut être relevé à 60 % pour les projets particulièrement innovateurs et ceux
-
-dont le financement est à peine supportable, mais dont la réalisation est absolument
-nécessaire.
+2 Ce taux peut être relevé à 60 % pour les projets particulièrement innovateurs et
+ceux dont le financement est à peine supportable, mais dont la réalisation est absolument nécessaire.
 3 Le canton est libre de refuser l’entrée en matière sur des demandes de crédits d’un
-
 montant inférieur à 30 000 francs.
+
 Art. 52
 
 Délais de remboursement
@@ -1517,8 +1453,13 @@ Délais de remboursement
 
 suivants:
 a.
+20
 
 dix ans en ce qui concerne les machines et les équipements;
+
+Améliorations structurelles
+
+913.1
 
 b.
 
@@ -1533,14 +1474,7 @@ d.
 indépendamment des délais mentionnés aux let. a à c, le remboursement annuel minimal est fixé à 6000 francs.
 
 2 Dans les limites du délai maximal, le canton peut différer de deux ans au plus le
-
 remboursement des crédits d’investissements mentionnés à l’al. 1, let. b.
-
-20
-
-Améliorations structurelles
-
-913.1
 
 Section 3: Procédure
 Art. 53
@@ -1549,16 +1483,14 @@ Demandes, examen des demandes et décision
 
 1 Les demandes de crédits d’investissements doivent être adressées au canton.
 2 Le canton examine la demande, évalue l’utilité des mesures prévues, décide de
-
 l’octroi et fixe les conditions et les charges cas par cas.
-3 Lorsque la demande porte sur une somme inférieure au montant limite, il transmet à
-
-l’office la fiche de renseignements, au moment de notifier sa décision au requérant. Il
-notifie sa décision à l’office sur demande uniquement.
+3 Lorsque la demande porte sur une somme inférieure au montant limite, il transmet
+à l’office la fiche de renseignements, au moment de notifier sa décision au requérant.
+Il notifie sa décision à l’office sur demande uniquement.
 4 Lorsque la demande porte sur une somme supérieure au montant limite, le canton
-
 transmet sa décision à l’office, en y joignant les pièces utiles. La décision est notifiée
 au requérant après que l’office l’a approuvée.
+
 Art. 54
 
 Coordination des contributions et des crédits d’investissements
@@ -1573,9 +1505,9 @@ Art. 55
 
 Procédure d’approbation
 
-1 Le délai d’approbation de 30 jours court à compter de la date de réception du dossier
+1 Le délai d’approbation de 30 jours court à compter de la date de réception du dos-
 
-complet par l’office.
+sier complet par l’office.
 2 Le montant limite est fixé comme suit:
 
 a.
@@ -1592,11 +1524,16 @@ c.
 d’investissement).
 
 3 Le solde de crédits d’investissements et de prêts au titre de l’aide aux exploitations
-
 accordés antérieurement doit être pris en compte dans les montants fixés à l’al. 2, let.
 a et c.
-4 Si l’office statue lui-même sur l’affaire, il fixe les conditions et les charges cas par
 
+21
+
+913.1
+
+Agriculture
+
+4 Si l’office statue lui-même sur l’affaire, il fixe les conditions et les charges cas par
 cas.
 
 Section 4: Mise en chantier et acquisitions, réalisation du projet
@@ -1605,13 +1542,7 @@ Art. 56
 Mise en chantier et acquisitions
 
 L’art. 31 s’applique par analogie à la mise en chantier et aux acquisitions.
-
-21
-
-913.1
 Art. 57
-
-Agriculture
 
 Exécution des projets de construction
 
@@ -1626,24 +1557,22 @@ Garanties
 
 1 Les crédits d’investissements sont si possible consentis contre des garanties réelles.
 2 Si l’emprunteur n’est pas en mesure de transférer un gage immobilier au canton, ce
-
 dernier est habilité à ordonner l’établissement d’une hypothèque lors de la décision
-relative à l’octroi d’un crédit. La décision cantonale sert d’attestation pour l’inscription de l’hypothèque au registre foncier.
+relative à l’octroi d’un crédit. La décision cantonale sert d’attestation pour l'inscription de l’hypothèque au registre foncier.
 3 Le canton peut compenser les remboursements annuels avec les prestations de la
-
 Confédération versées à l’emprunteur.
+
 Art. 59
 
 Révocation de crédits d’investissements
 
 Sont considérés comme motifs importants justifiant la révocation d’un crédit
 d’investissement notamment:
-
-18
+a.
 
 22
 
-a.
+22
 
 l’aliénation d’une exploitation ou d’installations achetées ou construites à la
 faveur d’un crédit d’investissement;
@@ -1655,27 +1584,32 @@ la construction de bâtiments ou l’utilisation du sol à des fins non agricole
 c.
 
 la cessation de l’exploitation à titre personnel selon l’art. 9 de la loi fédérale
-du 4 octobre 199118 sur le droit foncier rural, sauf s’il s’agit d’affermage à un
-descendant;
+du 4 octobre 199122 sur le droit foncier rural, sauf s’il s’agit d’affermage à
+un descendant;
 
 d.
 
-l’utilisation permanente de parties essentielles de l’exploitation à des fins non
-agricoles;
+l’utilisation permanente de parties essentielles de l’exploitation à des fins
+non agricoles;
 
 e.
 
 le non-respect des conditions et des charges stipulées dans la décision;
 
+RS 211.412.11
+
+913.1
+
+Améliorations structurelles
+
 f.
 
-la renonciation à utiliser des installations et des objets au sens de l’art. 107, al.
-1, let. b, LAgr;
+la renonciation à utiliser des installations et des objets au sens de l’art. 107,
+al. 1, let. b, LAgr;
 
 g.
 
-le refus de remédier aux conséquences du manquement constaté par le canton
-à l’obligation d’entretien et d’exploitation dans le délai fixé à cet effet;
+le refus de remédier aux conséquences du manquement constaté par le canton à l’obligation d’entretien et d’exploitation dans le délai fixé à cet effet;
 
 h.
 
@@ -1686,27 +1620,17 @@ i.
 
 l’octroi d’un prêt sur la base d’indications fallacieuses.
 
-RS 211.412.11
-
-913.1
-
-Améliorations structurelles
-
 Art. 60
 
 Aliénation avec profit
 
 1 L’aliénation avec profit avant l’échéance du délai de remboursement convenu en-
 
-traîne l’obligation de restituer les crédits d’investissements et de payer rétroactivement un intérêt de 5 %. En cas de remboursement anticipé, l’obligation du versement
-rétroactif des intérêts échoit cinq ans après le remboursement, mais au plus tard au
-terme du délai de remboursement convenu.
+traîne l’obligation de restituer les crédits d’investissements et de payer rétroactivement un intérêt de 5 %. En cas de remboursement anticipé, l’obligation du versement rétroactif des intérêts échoit cinq ans après le remboursement, mais au plus
+tard au terme du délai de remboursement convenu.
 2 Le profit est calculé selon les art. 31, al. 1, 32 et 33 de la loi fédérale du 4 octobre
-
-199119 sur le droit foncier rural.
-3 Additionné au montant de la contribution à rembourser, l’intérêt ne doit pas dépasser
-
-le gain.
+199123 sur le droit foncier rural.
+3 Additionné au montant de la contribution à rembourser, l’intérêt ne doit pas dépasser le gain.
 
 Section 6: Financement et surveillance
 Art. 61
@@ -1715,11 +1639,9 @@ Gestion des fonds fédéraux
 
 1 Le canton doit adresser sa demande de fonds à l’office en fonction de ses besoins.
 2 L’office examine les demandes et transfère les fonds au canton, dans les limites des
-
 crédits approuvés.
-3 Le canton gère les fonds fournis par la Confédération sur un compte séparé et pré-
+3 Le canton gère les fonds fournis par la Confédération sur un compte séparé et présente à l’office les comptes annuels au plus tard à la fin avril.
 
-sente à l’office les comptes annuels au plus tard à la fin avril.
 Art. 62
 
 Restitution et réallocation de fonds fédéraux
@@ -1733,20 +1655,27 @@ les allouer à un autre canton, ou
 
 b.
 
-les transférer à l’aide aux exploitations si le besoin en est prouvé et à condition
-que la prestation cantonale soit fournie.
+les transférer à l’aide aux exploitations si le besoin en est prouvé et à condition que la prestation cantonale soit fournie.
 
 2 Les avoirs minimaux en caisse doivent atteindre les montants mentionnés ci-après,
-
+francs
 soit pour un fonds de roulement de:
 
-francs
-
 a.
+
+23
 
 moins de 50 millions de francs
 
 300 000
+
+RS 211.412.11
+
+23
+
+913.1
+
+Agriculture
 
 b.
 
@@ -1762,39 +1691,30 @@ plus de 150 millions de francs
 
 3 Si les fonds sont alloués à un autre canton, le délai de résiliation est de six mois.
 
-19
-
-RS 211.412.11
-
-23
-
-913.1
-
-Agriculture
-
 Chapitre 4: Dispositions finales
 Art. 63
 
 Dispositions transitoires
 
-1 En ce qui concerne les projets réalisés par étapes, les taux de contribution fixés dans
+1 En ce qui concerne les projets réalisés par étapes, les taux de contribution fixés
 
-l’ancien droit, soit dans l’ordonnance du 14 juin 197120 sur les améliorations
+dans l’ancien droit, soit dans l’ordonnance du 14 juin 1971 24 sur les améliorations
 foncières, sont applicables si une décision de principe a été prise avant l’entrée en
 vigueur de la présente ordonnance.
 2 Des contributions peuvent être allouées selon le droit antérieur, si la Confédération
-
 a donné un préavis avant le 31 décembre 1998 et que le dossier de la demande est
 présenté avant le 1er août 1999.
+
 Art. 64
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 1999.
-
-20
+La présente ordonnance entre en vigueur le 1 er janvier 1999.
 
 24
 
-[RO 1971 997, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1, 1985 685 ch. I 1, 1987 916,
-1994 10 ch. I 2, 1997 2779 ch. II 60; RS 173.31 annexe 3 ch. 22, 613.12 art. 5 ch. 13]
+24
+
+[RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1,
+1985 685 ch. I 1, 1987 916, 1993 879 annexe 3 ch. 22, 1994 10 ch. I 2, 1997 2779 ch. II
+60. RO 1999 295 art. 7 let. b]
