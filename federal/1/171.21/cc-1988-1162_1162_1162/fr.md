@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Loi fédérale du 18 mars 1988 sur les moyens alloués aux membres de l'Assemblée fédérale et sur les contributions allouées aux groupes (Loi sur les moyens alloués aux parlementaires, LMAP)"
 short: "LMAP"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20031201-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur les moyens alloués aux membres de l’Assemblée
 fédérale et sur les contributions allouées aux groupes
 (Loi sur les moyens alloués aux parlementaires, LMAP)1
-du 18 mars 1988 (Etat le 14 octobre 2003)
+du 18 mars 1988 (Etat le 30 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 79 et 83 de la constitution2;3
@@ -32,8 +32,7 @@ Principe
 une indemnité au titre de l’exercice du mandat parlementaire.
 2
 
-Ils perçoivent une contribution destinée à couvrir les coûts qui résultent de leur
-activité parlementaire.
+Ils perçoivent une contribution destinée à couvrir les coûts qui résultent de leur activité parlementaire.
 Art. 26
 
 Indemnité annuelle versée au titre de la préparation des travaux
@@ -66,7 +65,7 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1e
 (RO 2002 3629 3631; FF 2002 3715 3737).
 6
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3629 3631; FF 2002 3715 3737).
+(RO 2002 3629 3631; FF 2002 3715 3737). Voir toutefois l’art. 15a ci-après.
 7
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3629 3631; FF 2002 3715 3737).
@@ -79,13 +78,13 @@ Assemblée fédérale
 
 du président du conseil ou d’une commission, il lui est versé une indemnité journalière de 400 francs.
 2 En cas de maladie ou d’accident entraînant l’incapacité de participer aux séances et
+
 la perte de l’indemnité journalière, le député perçoit une compensation d’un montant
 approprié.8
 3 Toute
 
 députée absente pour cause de congé maternité continue de percevoir
 l’indemnité journalière. L’art. 35a de la loi du 13 mars 1964 sur le travail9 est applicable par analogie à la durée du congé maternité.10
-
 Art. 3a11
 
 Contribution annuelle aux dépenses de personnel et de matériel
@@ -160,8 +159,7 @@ b.
 
 des prestations en cas d’invalidité ou de décès, dans la mesure où il ne peut
 pas toucher d’indemnités équivalentes d’autres institutions de prévoyance
-professionnelle ou, s’il exerce une profession indépendante, de formes
-reconnues de prévoyance individuelle liée (pilier 3a).
+professionnelle ou, s’il exerce une profession indépendante, de formes reconnues de prévoyance individuelle liée (pilier 3a).
 
 2 L’ordonnance de l’Assemblée fédérale17 règle les modalités.
 
@@ -172,28 +170,16 @@ Assurance-maladie et accidents
 1 L’assurance-maladie et accidents relève de la responsabilité du député pour son
 
 activité parlementaire en Suisse.
-2 La Confédération prend en charge les frais causés par la maladie ou l’accident subi
 
+2 La Confédération prend en charge les frais causés par la maladie ou l’accident subi
 durant l’exercice de ses fonctions par un député séjournant à l’étranger, pour autant
 que des frais ne soient pas déjà assumés par l’assurance-maladie et accidents personnelle du député. L’ordonnance de l’Assemblée fédérale19 règle les modalités.
+
 Art. 8a20
 
 Aide transitoire
 
 1 Un député peut demander une aide transitoire:
-
-a.
-
-lorsqu’il quitte le Parlement avant l’âge de 65 ans et ne peut obtenir un
-revenu équivalent aux indemnités qu’il percevait précédemment;
-
-b.
-
-lorsqu’il se trouve dans l’indigence.
-
-2 L’aide transitoire est versée au député durant une période maximale de deux ans, à
-
-titre de revenu de remplacement.
 
 15
 16
@@ -202,6 +188,14 @@ titre de revenu de remplacement.
 18
 19
 20
+
+a.
+
+lorsqu’il quitte le Parlement avant l’âge de 65 ans et ne peut obtenir un revenu équivalent aux indemnités qu’il percevait précédemment;
+
+b.
+
+lorsqu’il se trouve dans l’indigence.
 
 Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003
 (RO 2003 3661 3663; FF 2002 6597 6617).
@@ -221,6 +215,10 @@ Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc.
 
 Assemblée fédérale
 
+2 L’aide transitoire est versée au député durant une période maximale de deux ans, à
+
+titre de revenu de remplacement.
+
 3 La
 
 Délégation administrative de l’Assemblée fédérale se prononce sur les
@@ -234,6 +232,7 @@ Indemnités versées aux présidents de commission et aux rapporteurs
 laquelle ils président une commission parlementaire, une délégation, une section, une
 sous-commission ou un groupe de travail. Cette règle ne s’applique pas aux courtes
 séances qui ont lieu pendant la session.
+
 2 Les députés qui font rapport au conseil sur mandat d’une commission, reçoivent
 
 une demi-indemnité journalière pour chaque rapport oral.
@@ -245,9 +244,9 @@ Indemnité spéciale
 
 ciale pour le compte du président du conseil, des bureaux ou d’une commission
 (examen de questions particulières, de dossiers volumineux, etc.).
-2 Le Bureau du conseil dont fait partie le député se prononce sur l’octroi de l’in-
 
-demnité spéciale et en fixe le montant.
+2 Le Bureau du conseil dont fait partie le député se prononce sur l’octroi de l’indemnité spéciale et en fixe le montant.
+
 Art. 11
 
 Supplément pour les présidents et les vice-présidents
@@ -286,14 +285,15 @@ Loi sur les moyens alloués aux parlementaires
 
 171.21
 
-2 L’Assemblée fédérale édicte une ordonnance prévoyant qu’au début de chaque
+2 L’Assemblée fédérale édicte une ordonnance prévoyant qu’au début de chaque lé-
 
-législature du Conseil national, une compensation adéquate du renchérissement sur
-les indemnités, les défraiements et les contributions soit versée conformément à la
-présente loi.
-3 Lorsqu’il y a doute quant au droit à une indemnité ou à un défraiement, ou lors-
+gislature du Conseil national, une compensation adéquate du renchérissement sur les
+indemnités, les défraiements et les contributions soit versée conformément à la présente loi.
 
-qu’un député conteste l’exactitude d’un compte, la Délégation administrative de
+3 Lorsqu’il
+
+y a doute quant au droit à une indemnité ou à un défraiement, ou
+lorsqu’un député conteste l’exactitude d’un compte, la Délégation administrative de
 l’Assemblée fédérale tranche.
 Art. 15
 
@@ -302,6 +302,13 @@ Abrogation du droit en vigueur
 La loi fédérale du 17 mars 197222 sur les indemnités dues aux membres des conseils
 législatifs et l’arrêté fédéral du 28 juin 197223 relatif à la loi sur les indemnités sont
 abrogés.
+Art. 15a24
+
+Dispositions transitoires relatives à l’art. 2
+
+En raison de restrictions budgétaires, l’indemnité annuelle versée aux députés au titre
+de la préparation des travaux parlementaires est réduite de 3000 francs entre 2004 et
+2007.
 Art. 16
 
 Référendum et entrée en vigueur
@@ -309,21 +316,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er juillet 1988.
 
-Disposition transitoire de la modification du 13 décembre 200224
+Disposition transitoire de la modification du 13 décembre 200225
 Les députés qui, conformément à l’art. 7 de la loi du 18 mars 1988 sur les moyens
-alloués aux parlementaires (version du 4 octobre 1996)25, ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette
-contribution jusqu’à la fin de leur activité parlementaire même après l’entrée en
-vigueur de la présente modification, pour autant qu’ils aient exercé ce mandat de
-manière ininterrompue et qu’ils aient atteint l’âge de 65 ans. Les sommes perçues
-sont assimilées à un revenu et sont à ce titre imposables.
+alloués aux parlementaires (version du 4 octobre 1996)26, ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette
+contribution jusqu’à la fin de leur activité parlementaire même après l’entrée en vigueur de la présente modification, pour autant qu’ils aient exercé ce mandat de manière ininterrompue et qu’ils aient atteint l’âge de 65 ans. Les sommes perçues sont
+assimilées à un revenu et sont à ce titre imposables.
 
 22
 23
 24
 25
+26
 
 [RO 1972 1516, 1981 1602, 1983 1940]
 [RO 1972 1520, 1983 1442 1940 ch. II]
+Introduit par le ch. I de la LF du 19 déc. 2003, en vigueur jusqu'au 31 déc. 2007
+(RO 2003 5007; FF 2003 5091).
 RO 2003 3661 3663; FF 2002 6597 6617
 RO 1997 539 540; FF 1996 III 129 140
 

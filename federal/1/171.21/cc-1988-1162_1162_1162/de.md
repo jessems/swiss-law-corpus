@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20031201-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 der eidgenössischen Räte und über die Beiträge an die
 Fraktionen
 (Parlamentsressourcengesetz, PRG)1
-vom 18. März 1988 (Stand am 14. Oktober 2003)
+vom 18. März 1988 (Stand am 30. Dezember 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 79 und 83 der Bundesverfassung2,
@@ -62,7 +62,7 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
 5
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
+(AS 2002 3629 3631; BBl 2002 4001 4006). Siehe auch Art. 15a hiernach.
 6
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
@@ -77,12 +77,12 @@ Bundesversammlung
 
 nehmen, so hat es Anspruch auf einen angemessenen Ersatz für das entgangene
 Taggeld.7
+
 3 Während
 
 eines Mutterschaftsurlaubs wird der Parlamentarierin das entgangene
 Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs ist Artikel 35a
 des Arbeitsgesetzes vom 13. März 19648 sinngemäss anwendbar.9
-
 Art. 3a10
 
 Jahresentschädigung für Personal- und Sachausgaben
@@ -154,8 +154,10 @@ Leistungen aus anderen Vorsorgeeinrichtungen der beruflichen Vorsorge
 oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle
 von Selbstständigerwerbenden beziehen können.
 
-2 Die Verordnung der Bundesversammlung14 regelt die Einzelheiten.
+2 Die
 
+Verordnung der Bundesversammlung zum Parlamentsressourcengesetz
+(VPRG)14 regelt die Einzelheiten.
 Art. 815
 
 Kranken- und Unfallversicherung
@@ -169,7 +171,7 @@ Tätigkeit in der Schweiz ist Sache des Ratsmitgliedes.
 
 Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von
 der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen
-werden. Die Verordnung der Bundesversammlung16 regelt die Einzelheiten.
+werden. Die VPRG16 regelt die Einzelheiten.
 Art. 8a17
 
 Überbrückungshilfe
@@ -188,6 +190,7 @@ bedürftig ist.
 2 Die Überbrückungshilfe, die als Ersatz für das Einkommen als Ratsmitglied ent-
 
 richtet wird, kann höchstens während zwei Jahren ausbezahlt werden.
+
 3 Zuständig für die Prüfung der Gesuche ist die Verwaltungsdelegation der Bundes-
 
 versammlung.
@@ -234,6 +237,7 @@ Sonderentschädigung
 
 Ratspräsidenten, des Büros oder einer Kommission eine Sonderaufgabe erfüllen
 (Untersuchung von Einzelfragen, Prüfung umfangreicher Akten usw.).
+
 2 Über die Gewährung dieser Sonderentschädigung und deren Höhe entscheidet das
 
 Büro des Rates, dem das Mitglied angehört.
@@ -285,27 +289,36 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 
 Parlamentsressourcengesetz
 
-Art. 16
+Art. 15a21
 
 171.21
+
+Übergangsbestimmung zu Artikel 2
+
+In den Jahren 2004 bis und mit 2007 erhalten die Ratsmitglieder aus Spargründen für
+die Vorbereitung der Ratsarbeit ein um 3000 Franken reduziertes Jahreseinkommen.
+Art. 16
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Juli 1988 in Kraft.
 
-Schlussbestimmung der Änderung vom 13. Dezember 200221
+Schlussbestimmung der Änderung vom 13. Dezember 200222
 Ratsmitglieder, die gemäss Artikel 7 des Parlamentsressourcengesetzes vom
-18. März 1988 in der Fassung vom 4. Oktober 199622 Anspruch auf einen Beitrag an
+18. März 1988 in der Fassung vom 4. Oktober 199623 Anspruch auf einen Beitrag an
 ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
 19
 20
 21
 22
+23
 
 [AS 1972 1488, 1981 1602, 1983 1940]
 [AS 1972 1492, 1983 1442 1940 Ziff. II]
+Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Jan. 2004 bis 31. Dez.
+2007 (AS 2003 5007; BBl 2003 5615).
 AS 2003 3661 3663; BBl 2002 7082 7102
 AS 1997 539 540; BBl 1996 III 129 140
 
