@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2000-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20001003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20001003-fr-pdf-a.pdf"
+version: "2002-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Myanmar
 
 946.208.2
 
-du 2 octobre 2000 (Etat le 14 novembre 2000)
+du 2 octobre 2000 (Etat le 8 octobre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution fédérale1,
@@ -24,7 +24,7 @@ Art. 1
 
 Interdiction de fournir du matériel de guerre
 
-1 La fourniture et la vente ainsi que le courtage à destination du Myanmar d'arme-
+1 La fourniture et la vente ainsi que le courtage à destination du Myanmar d’arme-
 
 ments et de matériel connexe, y compris d’armes, de munitions, d’équipements militaires et de pièces détachées afférentes sont interdits.
 2 La fourniture et la vente ainsi que le courtage à destination du Myanmar du maté-
@@ -82,8 +82,10 @@ Entrée en Suisse et transit
 
 supérieurs du Gouvernement, de l’armée et des forces de sécurité du Myanmar cités
 à l’annexe 2, ainsi qu’à leur famille.
-2 L’Office fédéral des étrangers peut accorder des exceptions pour des motifs humanitaires avérés ou si la protection d’intérêts suisses l’exige.
+2 L’Office fédéral des étrangers peut accorder des exceptions pour des motifs huma-
 
+nitaires avérés, lorsque la personne se déplace pour assister à des réunions d’organismes internationaux, à des conférences internationales ou pour mener un dialogue
+politique concernant le Myanmar ou si la protection d’intérêts suisses l’exige.4
 Art. 5
 
 Définitions
@@ -115,27 +117,29 @@ sera puni des arrêts ou d’une amende de 500 000 francs au plus.
 2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
 3 La tentative est punissable.
 4 L’action pénale se prescrit par cinq ans.
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif 4 est applicable. Le
+5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif 5 est applicable. Le
 seco est chargé de la poursuite et du jugement des infractions.
 6 Il peut notamment saisir ou confisquer les marchandises visées à l’art. 1 ainsi que
 les véhicules ou tout autre moyen de transport servant à leur acheminement.
-7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
-celles de la loi fédérale du 1er octobre 1925 sur les douanes5, de la loi fédérale du
+
 4
 5
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2002 (RO 2002 3126).
 RS 313.0
-RS 631.0
 
 Mesures à l'encontre de Myanmar
 
 946.208.2
 
-13 décembre 1996 sur le matériel de guerre6, ou de la loi du 13 décembre 1996 sur
-le contrôle des biens7, seules les dispositions pénales de la loi en question sont applicables, à l’exception des infractions aux déclarations obligatoires prévues à l’art.
+7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
+celles de la loi fédérale du 1er octobre 1925 sur les douanes6, de la loi fédérale du
+13 décembre 1996 sur le matériel de guerre7, ou de la loi du 13 décembre 1996 sur
+le contrôle des biens8, seules les dispositions pénales de la loi en question sont applicables, à l’exception des infractions aux déclarations obligatoires prévues à l’art.
 3 de la présente ordonnance.
+
 Art. 7
 
 Collaboration avec des autorités étrangères et les Nations Unies
@@ -171,6 +175,7 @@ lorsque l’autorité requérante:
 
 6
 7
+8
 
 a.
 
@@ -192,10 +197,7 @@ d.
 donne l’assurance que les renseignements obtenus seront uniquement utilisés à des fins conformes à celles de la présente ordonnance et ne seront pas
 transmis à des tiers, et
 
-e.
-
-assure la réciprocité.
-
+RS 631.0
 RS 514.51
 RS 946.202
 
@@ -203,11 +205,16 @@ RS 946.202
 
 946.208.2
 
+e.
+
 Commerce extérieur
 
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale8 est réservée. Les violations de l’embargo ne constituent pas des infractions à des mesures monétaires,
-économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
+assure la réciprocité.
 
+2 La loi du 20 mars 1981 sur l’entraide pénale internationale9 est réservée. Les vio-
+
+lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
+économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
 Art. 9
 
 Utilisation des renseignements
@@ -230,14 +237,20 @@ Art. 11
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 3 octobre 2000 et a effet jusqu’au
-3 octobre 2002.
+1 La présente ordonnance entre en vigueur le 3 octobre 2000 et a effet jusqu’au
 
-8
+3 octobre 2002.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 3 octobre
+
+2003.10
+
+9
+10
 
 4
 
 RS 351.1
+Introduit par le ch. I de l’O du 30 sept. 2002 (RO 2002 3126).
 
 Mesures à l'encontre de Myanmar
 
