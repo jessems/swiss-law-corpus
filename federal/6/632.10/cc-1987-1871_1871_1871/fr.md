@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20010701-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 26 juin 2001)
+du 9 octobre 1986 (Etat le 9 octobre 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution fédérale1;
@@ -303,9 +303,9 @@ Application temporaire d’accords et d’autres mesures
 
 1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport semestriel lorsque:
 
-Il applique temporairement des accords (art. 4, 1er al.);
-
 a.
+
+Il applique temporairement des accords (art. 4, al. 1);
 
 b.28 Des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
 c.
@@ -398,7 +398,7 @@ sur le blé.
 Anciennement section 7. Les anciens articles 12 à 15 deviennent les article 14 à 17.
 [RO 1959 1397]
 Art. 1er de l’O du 4 nov. 1987 (RS 632.101).
-Ch. IV de la LF du 24 mars 2000 sur l'abrogation de la loi sur le blé, en vigueur depuis
+Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
 
 Tarif des douanes – LF
@@ -413,14 +413,14 @@ Tarif des douanes suisses33
 
 N’est plus publié au RS (art. 8 al. 2 de l’O du 15 avril 1987 sur les publications
 officielles – RS 170.512.1). Pour l’état actuel de ce tarif, voir RO 1987 1876 2311,
-1988 1067, 1989 139 art. 1er 1124 art. 1er 2389 art. 1er, 1991 1599 art. 1er, 1992 1232
-art. 1er, 1993 955 annexe 2004 art. 1er, 1994 1430 art. 1er 1634 ch. I 9 2785 art. 1er,
-1995 1829 art. 1er 4932 art. 1er et 2 5366 art. 1er, , 1996 3310 art. 1er, 1997 2236 2632
-art. 1er 2633 art. 1er 2831 art. 1er, 1998 1592 art. 1er, 1999 314 art. 1er 1514 art. 1er 1709
-art. 1er 1727 art. 1er; RS 641.51 annexe ch. 1, 641.61 annexe 2 ch. 3. Des tirés à part
-peuvent être obtenus auprès de l’EDMZ, Section Gestion, 3003 Berne. Le tarif général
-dans son état actuel peut néanmoins être consulté et acquis auprès de la Direction
-générale des douanes, 3003 Berne.
+1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
+1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829
+art. 1 4932 art. 1 et 2 5366 art. 1, , 1996 3310 art. 1, 1997 2236 2632 art. 1 2633
+art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1,
+2001 2091 art. 1 2409 art. 1 al. 2; RS 641.51 annexe ch. 1, 641.61 annexe 2 ch. 3.
+Des tirés à part peuvent être obtenus auprès de l’EDMZ, Section Gestion, 3003 Berne.
+Le tarif général dans son état actuel peut néanmoins être consulté et acquis auprès de la
+Direction générale des douanes, 3003 Berne.
 Les modifications seront également insérées dans le tarif d’usage (D.3), édité en vertu de
 l’art. 15 al. 2, du présent texte qui sera publié le 1er janv. 2000 par la Direction générale
 des douanes, 3003 Berne, où il pourra être consulté et acquis.
