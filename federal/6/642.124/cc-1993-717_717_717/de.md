@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 18. Dezember 2001)
+vom 10. Dezember 1992 (Stand am 17. Dezember 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -39,22 +39,20 @@ Erstellung provisorischer Rechnungen mit einem unter 300 Franken liegenden Betra
 und 4 DBG.
 3 Für juristische Personen, bei denen das Geschäftsjahr nicht mit dem Kalenderjahr
 
-übereinstimmt (Steuerperiode nach Art. 79 Abs. 2 DBG), kann die kantonale Verwaltung für die direkte Bundessteuer den Fälligkeitstermin bis frühestens zwei Monate nach dem Abschluss des Geschäftsjahres vorverlegen.
+übereinstimmt (Steuerperiode nach Art. 79 Abs. 2 DBG), kann die kantonale Verwaltung für die direkte Bundessteuer den Fälligkeitstermin bis frühestens zwei
+Monate nach dem Abschluss des Geschäftsjahres vorverlegen.
 Art. 2
 
 Ratenweiser Vorausbezug
 
-1 Die Eidgenössische Steuerverwaltung kann die kantonale Verwaltung für die di-
+1 Die
 
-rekte Bundessteuer auf deren Antrag hin ermächtigen, die direkte Bundessteuer ratenweise im voraus zu beziehen.
+Eidgenössische Steuerverwaltung kann die kantonale Verwaltung für die
+direkte Bundessteuer auf deren Antrag hin ermächtigen, die direkte Bundessteuer
+ratenweise im voraus zu beziehen.
+
 2 Für Ratenzahlungen ist ein Vergütungszins nach Artikel 4 zu gewähren.
 3 Ein Verzugszins ist bei ratenweisem Vorausbezug nicht geschuldet.
-
-Art. 3
-
-Verzugszins
-
-1 Die Zinspflicht beginnt 30 Tage:
 
 AS 1993 717
 1
@@ -70,7 +68,13 @@ Anwendung (Ziff. II der genannten Änd.).
 
 642.124
 
+Art. 3
+
 Steuern
+
+Verzugszins
+
+1 Die Zinspflicht beginnt 30 Tage:
 
 a.
 
@@ -143,17 +147,18 @@ Fälligkeit und Verzinsung der direkten Bundessteuer
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
 
-Für das Kalenderjahr 2002 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2003 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
 Rückerstattungszins
 (in Prozenten)
 
-Vergütungszins für
-Vorauszahlungen
+Vergütungszins
+für Vorauszahlungen
 (in Prozenten)
 
+4,0
 4,0
 4,5
 4,0
@@ -164,6 +169,7 @@ Vorauszahlungen
 5,0
 
 1,5
+1,5
 2,0
 1,5
 1,5
@@ -173,23 +179,21 @@ Vorauszahlungen
 3,5
 
 6,0
-6,5
 
 4,0
-5,0
 
 Kalenderjahr6
-2002
-20017
-20008
-19999
-199810
-199711
-199612
-199513
-Veranlagungsperiode14
-1993/9415
-1991/9216
+2003
+20027
+20018
+20009
+199910
+199811
+199712
+199613
+199514
+Veranlagungsperiode15
+1993/9416
 
 4
 
@@ -204,18 +208,19 @@ Veranlagungsperiode14
 12
 13
 14
-
 15
+
 16
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 28. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3088).
+gemäss Ziff. I der V des EFD vom 19. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4055).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
 Beginnend mit den Steuern des Jahres 1995 gelten die Zinssätze für das Kalenderjahr,
 wogegen sie bis und mit Veranlagungsperiode 1993/94 für die Steuern der betreffenden
 Veranlagungsperiode gültig sind.
+Änderung vom 28. November 2001, AS 2001 3088
 Änderung vom 27. November 2000, AS 2000 2862
 Änderung vom 26. November 1999, AS 1999 3136
 Änderung vom 3. November 1998, AS 1998 2724
@@ -226,8 +231,7 @@ Veranlagungsperiode gültig sind.
 Beginnend mit den Steuern des Jahres 1995 gelten die Zinssätze für das Kalenderjahr,
 wogegen sie bis und mit Veranlagungsperiode 1993/94 für die Steuern der betreffenden
 Veranlagungsperiode gültig sind.
-Verordnung vom 19. März 1993, AS 1993 1264
-Verordnung vom 12. April 1991, AS 1991 980
+Verordnung vom 19. März 1993 [AS 1993 1264]
 
 3
 
