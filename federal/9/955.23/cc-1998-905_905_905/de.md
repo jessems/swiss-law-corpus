@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Verordnung vom 16. März 1998 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2000-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 16. März 1998 (Stand am 6. Juni 2000)
+vom 16. März 1998 (Stand am 22. Januar 2002)
 
 Der Schweizerische Bundesrat,
 in Ausführung von Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 19971
@@ -59,38 +59,38 @@ Art. 3
 
 Zugriff auf andere Datenbanken und Informationsbearbeitung
 
-1
+1 Zur
 
-Zur Erfüllung ihrer gesetzlichen Aufgaben kann die Meldestelle durch ein Abrufverfahren (Online) an folgende Datenbanken angeschlossen werden:
+Erfüllung ihrer gesetzlichen Aufgaben kann die Meldestelle mittels eines
+Online-Abrufverfahrens mit den folgenden Datenbanken vernetzt werden:3
 a.
 
 automatisiertes Fahndungssystem RIPOL;
-
-b.
-
-automatisiertes Personenregistratursystem AUPER (BAP-Daten);
 
 AS 1998 905
 1
 SR 955.0
 2
 SR 360
+3
+Fassung gemäss Art. 19 Ziff. 2 der IPAS-Verordnung vom 21. Nov. 2001, in Kraft seit
+1. Jan. 2002 (SR 361.2).
 
 1
 
 955.23
 
-c.
+b.
 
 Geldwäscherei
 
-zentraler Aktennachweis ZAN;
+automatisiertes Personenregistratursystem AUPER (BAP-Daten);
 
-d.3 Datenverarbeitungssystem der kriminalpolizeilichen Zentralstellen des
-Bundes (JANUS);
+c. 4 informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS);
+d.5 Datenverarbeitungssystem der Bundeskriminalpolizei (JANUS);
 e.
 
-...4
+...6
 
 f.
 
@@ -116,13 +116,13 @@ Massnahmen
 1
 
 Schöpft die Meldestelle aufgrund der Auswertung der gesammelten Informationen
-begründeten Verdacht, dass eine strafbare Handlung nach den Artikeln 260ter Ziffer 1, 305bis oder 305ter des Strafgesetzbuches5 (StGB) vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen
-Strafverfolgungsbehörde an.
+begründeten Verdacht, dass eine strafbare Handlung nach den Artikeln 260ter Ziffer 1, 305bis oder 305ter des Strafgesetzbuches7 (StGB) vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen Strafverfolgungsbehörde an.
 2
 
 Jede Anzeige und jede Meldung wird registriert. Das Register dient der Fristenkontrolle.
 
 3
+
 Die Meldestelle kann, falls dies aufgrund der gesamten Umstände notwendig ist,
 die Weiterleitung an die Strafverfolgungsbehörden dem Finanzintermediär bekanntgeben.
 
@@ -133,9 +133,10 @@ Zweck
 
 Das GEWA dient der Meldestelle:
 
-3
 4
 5
+6
+7
 
 2
 
@@ -147,18 +148,23 @@ b.
 
 bei der Durchführung von Abklärungen in Fällen von Geldwäscherei;
 
-c.
-
-in der Zusammenarbeit mit den kantonalen und eidgenössischen Strafverfolgungsbehörden sowie den spezialgesetzlichen Aufsichtsbehörden und der
-Kontrollstelle für die Bekämpfung der Geldwäscherei nach Artikel 17 GwG
-(Kontrollstelle);
-Fassung gemäss Art. 30 Ziff. 2 der JANUS-Verordnung vom 17. Mai 2000 (SR 360.2).
-Aufgehoben durch Art. 30 Ziff. 2 der JANUS-Verordnung vom 17. Mai 2000 (SR 360.2).
+Fassung gemäss Art. 19 Ziff. 2 der IPAS-Verordnung vom 21. Nov. 2001, in Kraft seit
+1. Jan. 2002 (SR 361.2).
+Fassung gemäss Art. 30 der JANUS-Verordnung vom 30. Nov. 2001, in Kraft seit 1. Jan.
+2002 (SR 360.2).
+Aufgehoben durch Art. 30 Ziff. 2 der JANUS-Verordnung vom 17. Mai 2000 [AS 2000
+1369].
 SR 311.0
 
 955.23
 
 Meldestelle
+
+c.
+
+in der Zusammenarbeit mit den kantonalen und eidgenössischen Strafverfolgungsbehörden sowie den spezialgesetzlichen Aufsichtsbehörden und der
+Kontrollstelle für die Bekämpfung der Geldwäscherei nach Artikel 17 GwG
+(Kontrollstelle);
 
 d. in der Zusammenarbeit mit ausländischen Strafverfolgungsbehörden.
 Art. 6
@@ -218,10 +224,8 @@ Vortaten zur Geldwäscherei;
 
 c.
 
-Personen, gegen die ein begründeter Verdacht besteht, dass sie an einer
-Organisation nach Artikel 260ter StGB6 beteiligt sind, von der vermutet wird,
-dass sie Geldwäscherei vorbereitet, begeht oder unterstützt, oder dass sie
-eine solche Organisation unterstützen.
+Personen, gegen die ein begründeter Verdacht besteht, dass sie an einer Organisation nach Artikel 260ter StGB8 beteiligt sind, von der vermutet wird,
+dass sie Geldwäscherei vorbereitet, begeht oder unterstützt, oder dass sie eine solche Organisation unterstützen.
 
 3
 
@@ -238,7 +242,15 @@ Herkunft der Daten
 
 Die Meldestelle registriert im GEWA Daten aus:
 
-6
+8
+
+SR 311.0
+
+3
+
+955.23
+
+Geldwäscherei
 
 a.
 
@@ -251,14 +263,6 @@ Meldungen der Kontrollstelle;
 c.
 
 Meldungen der Selbstregulierungsorganisationen nach Artikel 27 GwG;
-
-SR 311.0
-
-3
-
-955.23
-
-Geldwäscherei
 
 d.
 
@@ -311,12 +315,12 @@ die spezialgesetzlichen Aufsichtsbehörden;
 
 d.
 
-die auf Geldwäscherei spezialisierten Strafverfolgungsbehörden der Kannntone;
+die auf Geldwäscherei spezialisierten Strafverfolgungsbehörden der Kantone;
 
 e.
 
 der Datenschutzberater oder die Datenschutzberaterin des Bundesamtes für
-Polizeiwesen;
+Polizei9;
 
 f.
 
@@ -337,18 +341,21 @@ der Kontrollstelle und den spezialgesetzlichen Aufsichtsbehörden die notwendige
 Informationen und Unterlagen weitergeben, soweit dies für deren Aufgabenerfüllung
 notwendig ist.
 
-2
-
-Die Meldestelle kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte
-und zur Begründung ihrer Amtshilfeersuchen nötig ist, im GEWA gespeicherte Personendaten, sofern es sich nicht um Daten der internationalen Rechtshilfe handelt,
-folgenden ausländischen Behörden bekanntgeben:
+9
 
 4
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 955.23
 
 Meldestelle
 
+2
+
+Die Meldestelle kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte
+und zur Begründung ihrer Amtshilfeersuchen nötig ist, im GEWA gespeicherte Personendaten, sofern es sich nicht um Daten der internationalen Rechtshilfe handelt,
+folgenden ausländischen Behörden bekanntgeben:
 a.
 
 Behörden, welche die Funktion einer Prüf- und Analysestelle für Geldwäscherei wahrnehmen, sofern die Voraussetzungen nach Artikel 32 Absatz
@@ -408,7 +415,14 @@ Art. 13
 Auskunftsrecht von betroffenen Personen
 
 Das Einsichtsrecht in das GEWA richtet sich nach Artikel 14 ZentG.
+
+5
+
+955.23
+
 Art. 14
+
+Geldwäscherei
 
 Aufbewahrungsdauer
 
@@ -416,13 +430,7 @@ Aufbewahrungsdauer
 
 Die Aufbewahrungsdauer für die im GEWA registrierten personenbezogenen Daten beträgt:
 
-5
-
-955.23
-
 2
-
-Geldwäscherei
 
 a.
 
@@ -441,8 +449,7 @@ letzten Erfassung;
 
 d.
 
-für gesicherte Daten bezüglich Drittpersonen: fünf Jahre nach der letzten
-Erfassung.
+für gesicherte Daten bezüglich Drittpersonen: fünf Jahre nach der letzten Erfassung.
 
 Ein ungesicherter Eintrag kann höchstens ein weiteres Jahr behandelt werden:
 a.
@@ -490,16 +497,11 @@ Datensicherheit und automatische Protokollierung
 1
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-19937 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20008.9
+199310 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200011.12
 
-2
-
-Das Departement regelt in einem Bearbeitungsreglement die organisatorischen und
-technischen Massnahmen gegen unbefugtes Bearbeiten der Daten und die automatische Protokollierung der Datenbearbeitung.
-
-7
-8
-9
+10
+11
+12
 
 6
 
@@ -512,6 +514,10 @@ Fassung gemäss Anhang Ziff. II 18 der Bundesinformatikverordnung vom 23. Febr.
 
 Meldestelle
 
+2
+
+Das Departement regelt in einem Bearbeitungsreglement die organisatorischen und
+technischen Massnahmen gegen unbefugtes Bearbeiten der Daten und die automatische Protokollierung der Datenbearbeitung.
 Art. 18
 
 Chiffrierung

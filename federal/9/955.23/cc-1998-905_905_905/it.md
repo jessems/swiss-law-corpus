@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordinanza del 16 marzo 1998 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2000-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di riciclaggio di denaro
 955.23
 
 (OURD)
-del 16 marzo 1998 (Stato 6 giugno 2000)
+del 16 marzo 1998 (Stato 22 gennaio 2002)
 
 Il Consiglio federale svizzero,
 in applicazione dell’articolo 23 della legge federale del 10 ottobre 19971
@@ -85,15 +85,12 @@ b.
 
 il sistema automatizzato di registrazione delle persone AUPER (dati UFP);
 
-c.
-
-l’indice centrale delle pratiche ZAN;
-
-d. 3 il sistema di trattamento dei dati degli Uffici centrali di polizia giudiziaria
-della Confederazione (JANUS);
+c.3 il sistema informatizzato di gestione e indice informatizzato delle persone e
+dei fascicoli dell’Ufficio federale di polizia (IPAS);
+d. 4 il sistema di trattamento dei dati della Polizia giudiziaria federale (JANUS);
 e.
 
-...4
+...5
 
 f.
 
@@ -113,7 +110,7 @@ Provvedimenti
 
 1 Se, analizzando le informazioni raccolte, ha il sospetto fondato che sia stato commesso un reato ai sensi degli articoli 260ter numero 1, 305bis o 305ter del Codice pe-
 
-nale5 (CP) oppure che i valori patrimoniali provengano da un crimine o sottostiano
+nale6 (CP) oppure che i valori patrimoniali provengano da un crimine o sottostiano
 alla facoltà di disporre di un’organizzazione criminale, l’Ufficio di comunicazione
 denuncia senza indugio il fatto alla competente autorità di perseguimento penale.
 2 Ogni denuncia e ogni comunicazione è registrata. Il registro serve per il controllo
@@ -126,13 +123,16 @@ mare l’intermediario finanziario della denuncia alle autorità preposte al per
 3
 4
 5
+6
 
 2
 
-Nuovo testo giusta l’art. 30 n. 2 dell’O del 17 mag. 2000 sul sistema d’informazione degli
-Uffici centrali di polizia giudiziaria della Confederazione (RS 360.2).
-Abrogata dall’art. 30 n. 2 dell’O del 17 mag. 2000 sul sistema d’informazione degli Uffici
-centrali di polizia giudiziaria della Confederazione (RS 360.2).
+Nuovo testo giusta l’art. 19 n. 2 dell’O IPAS del 21 nov. 2001, in vigore dal 1° gen. 2002
+(RS 361.2).
+Nuovo testo giusta l’art. 30 dell’O del 30 nov. 2001 sul sistema d’informazione
+della Polizia giudiziaria federale, in vigore dal 1° gen. 2002 (RS 360.2).
+Abrogata dall’art. 30 n. 2 dell’O del 17 mag. 2000 sul sistema d’informazione degli
+Uffici centrali di polizia giudiziaria della Confederazione [RU 2000 1369].
 RS 311.0
 
 Ufficio di comunicazione
@@ -217,11 +217,11 @@ riciclaggio di denaro;
 
 c.
 
-le persone, nei riguardi delle quali esiste un sospetto fondato che appartengano a un’organizzazione criminale secondo l’articolo 260ter CP6, che si presume preparino, commettano o favoriscano il riciclaggio di denaro, oppure
+le persone, nei riguardi delle quali esiste un sospetto fondato che appartengano a un’organizzazione criminale secondo l’articolo 260ter CP7, che si presume preparino, commettano o favoriscano il riciclaggio di denaro, oppure
 sostengano una siffatta organizzazione.
 
 3 Può registrare dati che concernono terze persone soltanto se lo scopo secondo l’articolo 5 lo esige.
-6
+7
 
 RS 311.0
 
@@ -471,9 +471,9 @@ Art. 17
 
 Sicurezza dei dati e verbalizzazione automatica
 
-1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 19937 relativa alla
+1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 19938 relativa alla
 
-legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 20008 sull’informatica nell’Amministrazione federale (OIAF).9
+legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 20009 sull’informatica nell’Amministrazione federale (OIAF).10
 2 Il Dipartimento disciplina, in un regolamento sul trattamento, le misure organizza-
 
 tive e tecniche da adottare per evitare il trattamento non autorizzato dei dati nonché
@@ -537,14 +537,14 @@ attinge dati personali per l’adempimento dei suoi compiti legali.
 
 cessari in materia di trattamento dei dati.
 
-7
 8
 9
+10
 
 RS 235.11
 RS 172.010.58
 Nuovo testo giusta il n. II 18 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 
 7
 

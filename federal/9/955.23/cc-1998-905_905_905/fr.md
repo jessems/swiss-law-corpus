@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2000-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,19 +17,22 @@ en matière de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 16 mars 1998 (Etat le 6 juin 2000)
+du 16 mars 1998 (Etat le 22 janvier 2002)
 
 Le Conseil fédéral suisse,
-vu l’article 23 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1;
-vu l’article 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux
+vu l’art. 23 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1;
+vu l’art. 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux
 de police criminelle de la Confédération (LOC)2,
 arrête:
 
-Section 1:
+Section 1
 Tâches du Bureau de communication en matière de blanchiment
 d’argent
-Article premier Tâches du Bureau de communication en matière
-de blanchiment d’argent
+Art. 1
+
+Tâches du Bureau de communication en matière de blanchiment
+d'argent
+
 Les tâches du Bureau de communication en matière de blanchiment d’argent (bureau) sont les suivantes:
 a.
 
@@ -53,14 +56,6 @@ Entrée des communications
 
 Le bureau enregistre l’entrée de la communication et la confirme à l’intermédiaire
 financier.
-Art. 3
-
-Accès aux autres banques de données et traitement de l’information
-
-1
-
-En vue de l’accomplissement de ses tâches légales, le bureau peut être raccordé au
-moyen d’une procédure d’appel (on line) aux banques de données suivantes:
 
 RO 1998 905
 1
@@ -74,6 +69,14 @@ RS 360
 
 Blanchiment d’argent
 
+Art. 3
+
+Accès aux autres banques de données et traitement de l’information
+
+1
+
+En vue de l’accomplissement de ses tâches légales, le bureau peut être raccordé au
+moyen d’une procédure d’appel (on line) aux banques de données suivantes:
 a.
 
 le système de recherches informatisées de police RIPOL;
@@ -81,17 +84,15 @@ le système de recherches informatisées de police RIPOL;
 b.
 
 le système d’enregistrement automatisé des personnes AUPER (données de
-l’OFP);
+l’Office fédéral de la police);
 
-c.
+c.3 le système informatisé de gestion et d’indexation de dossiers et de personnes
+de l’Office fédéral de la police (IPAS);
+d.4 le système informatisé de la police judiciaire fédérale (JANUS;
+e.
 
-l’index central des dossiers ZAN;
+...5
 
-d.3
-
-le système de traitement des données en matière des Offices centraux de police criminelle de la Confédération (JANUS);
-
-e....4
 f.
 
 le casier judiciaire informatisé (VOSTRA).
@@ -102,13 +103,12 @@ Il peut seulement savoir si la personne annoncée par l’intermédiaire financi
 enregistrée dans l’une de ces banques de données.
 
 3
-
 Si la personne est enregistrée dans l’une de ces banques de données, le bureau est
 tenu de s’assurer, après consultation des dossiers de l’organe responsable du traitement des données, que leur contenu justifie l’ouverture d’une procédure pénale.
 4
+
 Il peut en outre traiter toutes les données accessibles au public qui ont un lien avec
 le blanchiment d’argent.
-
 Art. 4
 
 Mesures
@@ -116,29 +116,45 @@ Mesures
 1
 
 Lorsque, sur la base de l’exploitation des informations récoltées, le bureau a des
-motifs de soupçonner qu’une infraction au sens des articles 260ter, chiffre 1, 305bis
-ou 305ter du code pénal5 (CP) a été commise, que des valeurs patrimoniales proviennent d’un crime ou qu’une organisation criminelle exerce un pouvoir de disposition
-sur ces valeurs, il dénonce immédiatement le cas à l’autorité de poursuite pénale
-compétente.
+motifs de soupçonner qu’une infraction au sens des art. 260ter, ch. 1, 305bis ou 305ter
+du code pénal6 (CP) a été commise, que des valeurs patrimoniales proviennent d’un
+crime ou qu’une organisation criminelle exerce un pouvoir de disposition sur ces
+valeurs, il dénonce immédiatement le cas à l’autorité de poursuite pénale compétente.
 2
+
 Chaque dénonciation et chaque communication sont enregistrées. Le registre sert
 au contrôle des délais.
 3
+
 Le bureau peut, lorsque l’ensemble des circonstances l’exige, informer l’intermédiaire financier de la dénonciation aux autorités de poursuite pénale.
-
-Section 2: GEWA
-Art. 5
-
-But
-
-Le bureau utilise GEWA pour:
 
 3
 4
 5
+6
 
 2
 
+Nouvelle teneur selon l’art. 19 ch. 2 de l’O IPAS du 21 nov. 2001, en vigueur depuis le
+1er janv. 2002 (RS 361.2).
+Nouvelle teneur selon l’art. 30 de l’O JANUS du 30 nov. 2001, en vigueur depuis le
+1er janv. 2002 (RS 360.2).
+Abrogée par l’art. 30 ch. 2 de l’O JANUS du 17 mai 2000 [RO 2000 1369].
+RS 311.0
+
+Bureau de communication
+
+Section 2
+
+GEWA
+
+Art. 5
+
+But
+
+955.23
+
+Le bureau utilise GEWA pour:
 a.
 
 accomplir ses tâches d’information et de vérification prévues par la loi;
@@ -151,15 +167,8 @@ c.
 
 collaborer avec les autorités de poursuite pénale de la Confédération et des
 cantons, les autorités de surveillance instituées par des lois spéciales et
-Nouvelle teneur selon l’art. 30 ch. 2 de l’O JANUS du 17 mai 2000 (RS 360.2).
-Abrogée par l'art. 30 ch. 2 de l'O JANUS du 17 mai 2000 (RS 360.2).
-RS 311.0
+l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent prévue à l’art. 17 LBA (autorité de contrôle);
 
-Bureau de communication
-
-955.23
-
-l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent prévue à l’article 17 LBA (autorité de contrôle);
 d.
 
 collaborer avec les autorités de poursuite pénale étrangères.
@@ -223,13 +232,23 @@ des actes préparatoires au blanchiment d’argent;
 c.
 
 les personnes que l’on peut raisonnablement soupçonner d’appartenir ou
-d’apporter leur soutien à une organisation au sens de l’article 260ter CP6
-soupçonnée de préparer, de commettre ou de faciliter le blanchiment d’argent.
+d’apporter leur soutien à une organisation au sens de l’art. 260ter CP7 soupçonnée de préparer, de commettre ou de faciliter le blanchiment d’argent.
 
 3
 
-Les données relatives à des tiers ne peuvent être saisies que si le but défini à
-l’article 5 l’exige.
+Les données relatives à des tiers ne peuvent être saisies que si le but défini à l’art. 5
+l’exige.
+
+7
+
+RS 311.0
+
+3
+
+955.23
+
+Blanchiment d’argent
+
 4
 
 Lors de la saisie des données, le bureau détermine les catégories de cas et d’antécédents et qualifie les antécédents saisis comme étant fiables ou peu fiables en fonction de leur provenance, de leur mode de transmission, de leur contenu et des données déjà disponibles.
@@ -238,18 +257,9 @@ Art. 8
 Provenance des données
 
 Le bureau enregistre dans GEWA des données provenant:
-
-6
-
-RS 311.0
-
-3
-
-955.23
-
 a.
 
-des communications d’intermédiaires financiers au sens de l’article 9 LBA;
+des communications d’intermédiaires financiers au sens de l’art. 9 LBA;
 
 b.
 
@@ -257,13 +267,13 @@ des communications de l’autorité de contrôle;
 
 c.
 
-des communications d’organismes d’autorégulation au sens de l’article 27
+des communications d’organismes d’autorégulation au sens de l’art. 27
 LBA;
 
 d.
 
 des communications des autorités cantonales de poursuite pénale au sens de
-l’article 29, 2e alinéa, LBA;
+l’art. 29, al. 2, LBA;
 
 e.
 
@@ -276,8 +286,7 @@ des enquêtes de police judiciaire des autorités de poursuite pénale et de pol
 
 g.
 
-des communications prévues aux articles 4 et 8, 1er alinéa, LOC, au cas où
-elles présentent un lien avec le blanchiment d’argent;
+des communications prévues aux art. 4 et 8, al. 1, LOC, au cas où elles présentent un lien avec le blanchiment d’argent;
 
 h.
 
@@ -292,15 +301,16 @@ avec le blanchiment d’argent.
 Art. 9
 1
 
-Blanchiment d’argent
-
 Accès
 
 Le personnel du bureau a accès à GEWA.
 
 2
+
 Les services suivants sont raccordés à GEWA au moyen d’une procédure d’appel
 informatique:
+
+3
 
 a.
 
@@ -327,11 +337,16 @@ f.
 
 le chef de projet et les gestionnaires du système.
 
-3
-
 Le département fixe les droits individuels d’accès aux différentes données de
 GEWA dans un catalogue d’accès.
+
+4
+
+Bureau de communication
+
 Art. 10
+
+955.23
 
 Communication des données
 
@@ -344,25 +359,17 @@ des lois spéciales des informations et des documents, pour autant que cela soit
 2
 
 Pour autant que cela soit nécessaire à l’obtention de renseignements dont il a besoin et à la motivation de sa demande d’entraide administrative, le bureau peut
-
-4
-
-Bureau de communication
-
-955.23
-
 transmettre des données personnelles enregistrées dans GEWA, s’il ne s’agit pas de
 données de l’entraide judiciaire internationale, aux autorités étrangères suivantes:
 a.
 
 les autorités qui assument des tâches de surveillance et d’analyse en matière
-de lutte contre le blanchiment d’argent, pour autant que les conditions mentionnées à l’article 32, 2e alinéa, LBA, soient remplies;
+de lutte contre le blanchiment d’argent, pour autant que les conditions mentionnées à l’art. 32, al. 2, LBA, soient remplies;
 
 b.
 
 les autorités qui assument des tâches de poursuite pénale et de police, pour
-autant que les conditions mentionnées à l’article 13, 2e alinéa, LOC, soient
-remplies.
+autant que les conditions mentionnées à l’art. 13, al. 2, LOC, soient remplies.
 
 3
 
@@ -371,13 +378,12 @@ l’accomplissement de leurs tâches légales:
 a.
 
 les autorités qui assument des tâches de surveillance et d’analyse en matière
-de lutte contre le blanchiment d’argent, pour autant que les conditions mentionnées à l’article 32, 2e alinéa, LBA, soient remplies;
+de lutte contre le blanchiment d’argent, pour autant que les conditions mentionnées à l’art. 32, al. 2, LBA, soient remplies;
 
 b.
 
 les autorités qui assument des tâches de poursuite pénale et de police, pour
-autant que les conditions mentionnées à l’article 13, 2e alinéa, LOC, soient
-remplies.
+autant que les conditions mentionnées à l’art. 13, al. 2, LOC, soient remplies.
 
 4
 
@@ -393,9 +399,15 @@ informés de leur fiabilité et de leur actualité. Ils ne doivent les utiliser 
 but en vue duquel elles leur ont été transmises. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger
 des informations sur l’utilisation qui en a été faite.
 2
-
 Les données transmises, ainsi que les destinataires, l’objet et le motif de la demande de renseignements, doivent être enregistrés dans GEWA.
+
+5
+
+955.23
+
 Art. 12
+
+Blanchiment d’argent
 
 Refus de transmission de données
 
@@ -412,13 +424,7 @@ Art. 13
 Renseignement des personnes concernées
 
 Le traitement des demandes de renseignements concernant les données de GEWA
-est régi par l’article 14 LOC.
-5
-
-955.23
-
-Blanchiment d’argent
-
+est régi par l’art. 14 LOC.
 Art. 14
 
 Durée de conservation
@@ -470,10 +476,18 @@ Les données recueillies concernant des personnes sur lesquelles pesaient des so
 après cinq ans.
 3
 
-Les données recueillies concernant une tierce personne au sens de l’article 7, 3e
-alinéa, doivent être immédiatement effacées dès lors qu’elles ne sont plus nécessaires à l’enquête, mais au plus tard au moment de l’effacement des données relatives à
-la personne enregistrée à titre principal.
+Les données recueillies concernant une tierce personne au sens de l’art. 7, al. 3,
+doivent être immédiatement effacées dès lors qu’elles ne sont plus nécessaires à
+l’enquête, mais au plus tard au moment de l’effacement des données relatives à la
+personne enregistrée à titre principal.
+
+6
+
+Bureau de communication
+
 Art. 16
+
+955.23
 
 Remise des données et des documents aux Archives fédérales
 
@@ -487,25 +501,15 @@ un bloc de données, les données et documents qui s’y rapportent.
 Il remet également aux Archives fédérales les données et documents qui ne font pas
 partie d’un dossier personnel, au plus tard lors de l’effacement dans GEWA du dernier antécédent qui s’y rapporte.
 Art. 17
-1
 
 Sécurité des données et journalisation
 
+1
+
 La sauvegarde de la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données7 et le chapitre 3 de
-
-7
-
-6
-
-RS 235.11
-
-Bureau de communication
-
-955.23
-
-l’ordonnance du 23 février 2000 sur l'informatique dans l'administration fédérale
-(OIAF)8.9
+1993 relative à la loi fédérale sur la protection des données8 et le chapitre 3 de
+l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale
+(OIAF)9.10
 2
 
 Le département fixe, dans un règlement sur le traitement des données, les mesures
@@ -547,6 +551,21 @@ de la Confédération.
 
 Le département fixe les détails dans le règlement sur le traitement des données.
 
+8
+9
+10
+
+RS 235.11
+RS 172.010.58
+Nouvelle teneur selon le ch. II 18 de l’annexe à l’O du 23 fév. 2000 sur l’informatique
+dans l’administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
+
+7
+
+955.23
+
+Blanchiment d’argent
+
 Art. 21
 
 Rapport
@@ -576,21 +595,12 @@ de la mention des banques de données auxquelles recourt le bureau pour obtenir 
 Le rapport sert de base à toute adaptation éventuelle des bases légales nécessaires
 au traitement des données.
 
-8
-9
+Section 3
 
-RS 172.010.58
-Nouvelle teneur selon le ch. II 18 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
-dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
+Entrée en vigueur et durée de validité
 
-7
-
-955.23
-
-Blanchiment d’argent
-
-Section 3: Entrée en vigueur et durée de validité
 Art. 22
-La présente ordonnance entre en vigueur le 1er avril 1998 et a effet au plus tard jusqu’au 31 décembre 2002.
+La présente ordonnance entre en vigueur le 1er avril 1998 et a effet au plus tard
+jusqu’au 31 décembre 2002.
 
 8
