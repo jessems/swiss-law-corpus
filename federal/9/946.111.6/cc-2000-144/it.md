@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2001-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-it-pdf-a.pdf"
+version: "2001-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 19 giugno 2001)
+del 15 febbraio 2000 (Stato 28 agosto 2001)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -43,6 +43,7 @@ RS 946.111
 Commercio con l’estero
 
 Allegato3
+
 Paese importatore:
 
 Abbreviazione:
@@ -76,7 +77,7 @@ Bolivia
 Bosnia-Erzegovina
 Botswana
 Brasile
-Bruneia
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -88,7 +89,6 @@ Ciad
 Cile
 Cina
 Cipro
-Colombia
 
 AF
 AL
@@ -129,7 +129,6 @@ TD
 CL
 CN
 CY
-CO
 
 7
 7
@@ -170,15 +169,14 @@ CO
 2
 2
 3
-5
 
 3
 
 2
 
 Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887), del 30 ago.
-2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22), del 6 mar. 2001 (RU 2001 963) e
-del 15 mag. 2001 (RU 2001 1522).
+2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22), del 6 mar. 2001 (RU 2001 963),
+del 15 mag. 2001 (RU 2001 1522) e del 3 ago. 2001 (RU 2001 1976).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -189,6 +187,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Colombia
 Comore
 Congo
 Corea (Nord)
@@ -233,8 +232,8 @@ Haïti
 Honduras
 Hong Kong
 India
-Indonesia
 
+CO
 KM
 CG
 KP
@@ -279,8 +278,8 @@ HT
 HN
 HK
 IN
-ID
 
+5
 7
 7
 7
@@ -306,7 +305,7 @@ ID
 7
 7
 1
-6
+7
 5
 1
 7
@@ -325,7 +324,6 @@ ID
 7
 2
 3
-6
 
 946.111.6
 
@@ -341,6 +339,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Indonesia
 Iraq
 Iran
 Irlanda
@@ -356,7 +355,7 @@ Kirghizistan
 Kiribati
 Kuwait
 Laos
-Lesothoa
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -367,7 +366,7 @@ Macao
 Macedonia
 Madagascar
 Malawi
-Malaysiaa
+Malaysia
 Mali
 Malta
 Marocco
@@ -386,8 +385,8 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda
-Oman
 
+ID
 IQ
 IR
 IE
@@ -433,10 +432,10 @@ NE
 NG
 NO
 NZ
-OM
 
+6
 7
-5
+4
 1
 1
 5
@@ -448,11 +447,11 @@ OM
 6
 7
 7
-3
+2
 7
 6
 4
-5
+6
 7
 7
 5
@@ -474,13 +473,12 @@ OM
 7
 7
 6
-6
+7
 7
 7
 7
 1
 1
-4
 
 4
 
@@ -493,6 +491,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Oman
 Paesi Bassi
 Pakistan
 Panama
@@ -526,7 +525,7 @@ Somalia
 Spagna
 Sri Lanka
 Stati Uniti
-Sudafricaa
+Sudafrica
 Sudan
 Surinam
 Svezia
@@ -534,11 +533,11 @@ Swaziland
 Tagikistan
 Taiwan
 Tanzania
-Thailandiaa
+Thailandia
 Togo
 Trinidad e Tobago
-Tunisia
 
+OM
 NL
 PK
 PA
@@ -583,8 +582,8 @@ TZ
 TH
 TG
 TT
-TN
 
+3
 1
 7
 4
@@ -595,7 +594,7 @@ TN
 2
 1
 2
-4
+3
 2
 7
 5
@@ -629,7 +628,6 @@ TN
 4
 7
 2
-3
 
 946.111.6
 
@@ -645,6 +643,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Tunisia
 Turchia
 Turkmenistan
 Tuvalu
@@ -658,8 +657,9 @@ Venezuela
 Vietnam
 Yemen
 Zambia
-Zimbabwea
+Zimbabwe
 
+TN
 TR
 TM
 TV
@@ -675,6 +675,7 @@ YE
 ZM
 ZW
 
+3
 6
 7
 6
@@ -686,13 +687,8 @@ ZW
 6
 4
 6
+6
 7
 7
-7
-
-a
 
 6
-
-Questi Paesi sono stati classificati in una categoria diversa rispetto alla
-classificazione del 2 agosto 1999.
