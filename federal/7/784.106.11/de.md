@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Verordnung des Bundesamtes für Kommunikation vom 22. Dezember 1997 über Gebühren im Fernmeldebereich"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20000501-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ des Bundesamtes für Kommunikation
 
 784.106.11
 
-vom 22. Dezember 1997 (Stand am 25. April 2000)
+vom 22. Dezember 1997 (Stand am 28. Dezember 2000)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 29 der Verordnung vom 6. Oktober 19971 über Gebühren im
 Fernmeldebereich (GFV)
-und auf Artikel 46 der Verordnung des UVEK vom 22. Dezember 19972 über
-Verwaltungsgebühren im Fernmeldebereich,
+und auf Artikel 46 der Verordnung des UVEK vom 22. Dezember 19972 über Verwaltungsgebühren im Fernmeldebereich,
 verordnet:
 
 Art. 1
@@ -39,8 +38,7 @@ im Bereich Mitbenutzungsrecht
 Für die Einsicht in die Vereinbarungen und Entscheide im Bereich Mitbenutzungsrecht beträgt die Verwaltungsgebühr 100 bis 500 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundensatz von 75 Franken.
 Art. 1b4
 
-Einsicht in Akten im Bereich Ausschreibungen
-(Kriterienwettbewerbe und Auktionen)
+Einsicht in Akten im Bereich Ausschreibungen (Kriterienwettbewerbe und Auktionen)
 
 Für die Einsicht in Akten im Bereich Ausschreibungen (Kriterienwettbewerbe und
 Auktionen) beträgt die Verwaltungsgebühr 200 bis 2000 Franken, berechnet nach
@@ -117,18 +115,11 @@ theoretisches Fach «Abgabe und Aufnahme von GMDSS-Meldungen»
 
 Art. 7
 
-Prüfung zum Erwerb des allgemeinen Betriebszeugnisses
-für Funkerinnen und Funker (General Operators Certificate)
+Prüfung zum Erwerb des Allgemeinen Betriebszeugnisses für die
+Sportschifffahrt (Long Range Certificate)8
 
-1
+1 Die Gebühren für die vollständige Prüfung betragen:
 
-Die Gebühren für die vollständige Prüfung betragen:
-a.
-
-Grundgebühr 110 Franken;
-
-b.8 praktische Prüfung 90 Franken;
-c.
 5
 6
 7
@@ -136,11 +127,21 @@ c.
 
 2
 
-theoretisches Fach «Reglemente und Bestimmungen» 40 Franken;
+a.
+
+Grundgebühr 90 Franken;
+
+b.
+
+praktische Prüfung 100 Franken;
+
+c.
+
+theoretisches Fach „Reglemente und Bestimmungen„ 40 Franken;
 SR 784.102.1
 SR 784.106.12
 Fassung gemäss Ziff. I der V vom 17. April 2000 (AS 2000 1099).
-Fassung gemäss Ziff. I der V vom 17. April 2000 (AS 2000 1099).
+Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
 
 Gebühren im Fernmeldebereich - V des BAKOM
 
@@ -150,12 +151,12 @@ Gebühren im Fernmeldebereich - V des BAKOM
 
 d.
 
-theoretisches Fach «GMDSS-Verfahren, Verbindungsaufnahme» 40 Franken;
+theoretisches Fach „GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung„ 35 Franken;
 
 e.
 
-theoretisches Fach «Verkehrsabwicklung, Abgabe und Aufnahme von
-GMDSS-Meldungen» 35 Franken.
+theoretisches Fach „Abgabe und Aufnahme von GMDSS-Meldungen„
+35 Franken. 9
 
 Die Gebühren für die Zusatzprüfung betragen:
 a.
@@ -172,9 +173,11 @@ Prüfung zum Erwerb des UKW-Sprechfunkausweises
 für den Binnenschiffahrtsfunk
 
 Die Gesamtgebühr beträgt 50 Franken.
-Art. 99
+Art. 910
 
-Prüfung zum Erwerb des Radiotelefonisten- und Radiotelegrafistenausweises für Funkamateurinnen und Funkamateure
+Prüfung zum Erwerb des Einsteiger-, Radiotelefonisten- und
+Radiotelegrafistenausweises für Funkamateurinnen und
+Funkamateure11
 
 Die Grundgebühr beträgt 75 Franken und die Gebühr je Fach 20 Franken.
 Art. 10
@@ -182,7 +185,7 @@ Art. 10
 Ausweisdoppel
 
 Die Gebühr für die Erstellung eines Doppels eines Ausweises nach Artikel 12 Absatz 1 Buchstaben a–f der Verordnung des Bundesamtes für Kommunikation vom 9.
-Dezember 199710 über Frequenzmanagement und Funkkonzessionen beträgt
+Dezember 199712 über Frequenzmanagement und Funkkonzessionen beträgt
 40 Franken.
 Art. 11
 
@@ -197,9 +200,13 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 9
 10
+11
+12
 
+Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
 Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 385).
+Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3034).
 SR 784.102.11
 
 3

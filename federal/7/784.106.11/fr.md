@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Ordonnance de l'Office fédéral de la communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20000501-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dans le domaine des télécommunications
 
 784.106.11
 
-du 22 décembre 1997 (Etat le 25 avril 2000)
+du 22 décembre 1997 (Etat le 28 décembre 2000)
 
 L’Office fédéral de la communication,
 vu l’article 29 de l’ordonnance du 6 octobre 19971 sur les redevances dans le
@@ -58,10 +58,10 @@ RS 784.106
 2
 RS 784.106.12
 3
-Introduit par le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
 1999 (RO 1999 385).
 4
-Introduit par le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
 1999 (RO 1999 385).
 
 1
@@ -118,18 +118,12 @@ e.
 35 francs pour la discipline théorique «Remise et enregistrement de messages SMDSM».
 
 Art. 7
-1
 
 Examen pour l’obtention du certificat général d’opérateur
-en radiocommunications (General Operators Certificate)
+pour la navigation de plaisance (Long Range Certificate)8
 
-Les émoluments pour l’examen complet s’élèvent à:
-a.
+1 Les émoluments pour l’examen complet s’élèvent à:
 
-110 francs au titre de l’émolument de base;
-
-b.8 90 francs pour l’examen pratique;
-c.
 5
 6
 7
@@ -137,11 +131,21 @@ c.
 
 2
 
-40 francs pour la discipline théorique «Règlements et dispositions»;
+a.
+
+90 francs au titre de l’émolument de base;
+
+b.
+
+100 francs pour l’examen pratique;
+
+c.
+
+40 francs pour la discipline théorique „Règlements et dispositions“;
 RS 784.102.1
 RS 784.106.12
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1099).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1099).
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 6 déc. 2000 (RO 2000 3034).
 
 Redevances dans le domaine des télécommunications O de l’OFCOM
 
@@ -151,13 +155,12 @@ Redevances dans le domaine des télécommunications O de l’OFCOM
 
 d.
 
-40 francs pour la discipline théorique «procédure SMDSM, établissement
-d’une liaison»;
+35 francs pour la discipline théorique „Procédure SMDSM, établissement
+d’une liaison, gestion des communications“;
 
 e.
 
-35 francs pour la discipline théorique «Gestion des communications, remise
-et enregistrement de messages SMDSM».
+35 francs pour la discipline théorique „Remise et enregistrement de messages SMDSM“.9
 
 Les émoluments pour l’examen complémentaire s’élèvent à:
 a.
@@ -174,10 +177,10 @@ Examen pour l’obtention du certificat de radiotéléphoniste OUC
 pour les radiocommunications de la navigation intérieure
 
 L’émolument global s’élève à 50 francs.
-Art. 99
+Art. 910
 
-Examen pour l’obtention du certificat de radiotéléphoniste
-et de radiotélégraphiste pour radioamateurs
+Examen pour l’obtention du certificat de radioamateur novice,
+de radiotéléphoniste ou de radiotélégraphiste pour radioamateurs11
 
 L’émolument de base s’élève à 75 francs et l’émolument par discipline à 20 francs.
 Art. 10
@@ -185,7 +188,7 @@ Art. 10
 Duplicata
 
 Un émolument de 40 francs est perçu pour l’établissement d’un duplicata du certificat au sens de l’article 12, 1er alinéa, lettres a à f, de l’ordonnance de l’Office fédéral
-de la communication du 9 décembre 199710 sur la gestion des fréquences et les concessions de radiocommunication.
+de la communication du 9 décembre 199712 sur la gestion des fréquences et les concessions de radiocommunication.
 Art. 11
 
 Remise de documents imprimés
@@ -201,9 +204,13 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 9
 10
+11
+12
 
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 6 déc. 2000 (RO 2000 3034).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueur depuis le
 1er fév. 1999 (RO 1999 385).
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 6 déc. 2000 (RO 2000 3034).
 RS 784.102.11
 
 3
