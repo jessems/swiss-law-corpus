@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Accord intercantonal du 23 octobre 1998 sur l'élimination des entraves techniques au commerce (AIETC)"
 short: "AIETC"
 lang: "fr"
-version: "2003-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030408-fr-pdf-a.pdf"
+version: "2003-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Accord intercantonal
 sur l’élimination des entraves techniques au commerce
 (AIETC)
-du 23 octobre 1998 (Etat le 8 avril 2003)
+du 23 octobre 1998 (Etat le 27 mai 2003)
 
 Section 1
 
@@ -279,7 +279,7 @@ Adopté par la Conférence des gouvernements cantonaux à Berne, le 23 octobre
 1998.
 
 Adhésions
-(Etat le 8 avril 2003)
+(Etat le 22 avril 2003)
 Canton
 
 Date de l’adhésion
@@ -292,6 +292,7 @@ Lucerne
 Uri
 Schwyz
 Obwald
+Nidwald
 Glaris
 Zoug
 Fribourg
@@ -314,6 +315,7 @@ Genève
 01.10.2002
 16.08.2000
 27.10.2000
+13.03.2002
 07.05.2000
 10.04.2001
 01.01.2000
@@ -336,6 +338,7 @@ Genève
 04.02.2003
 04.02.2003
 04.02.2003
+22.04.20036
 04.02.2003
 04.02.2003
 04.02.2003
@@ -346,15 +349,17 @@ Genève
 04.02.2003
 04.02.2003
 04.02.2003
-04.02.2003
-08.04.20036
 04.02.2003
 08.04.20037
+04.02.2003
+08.04.20038
 04.02.2003
 
 6
 7
+8
 
+RO 2003 786 1270
 RO 2003 625
 RO 2003 625
 
