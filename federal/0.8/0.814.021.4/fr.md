@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2002-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20021126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20021126-fr-pdf-a.pdf"
+version: "2004-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20040614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20040614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 23 mars 2004)
+(Etat le 24 août 2004)
 
 Art. 1
 
@@ -192,7 +192,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application de l’amendement le 30 juillet 2003
+Champ d’application de l’amendement le 14 juin 2004
 Etats parties
 
 Ratification
@@ -212,36 +212,36 @@ Communauté européenne
 Comores
 Congo (Brazzaville)
 Corée (Nord)
+Corée (Sud)
 Croatie
+Danemark*
 Espagne
+Estonie
+Etats-Unis
 Finlande
+France
 Gabon
+Grenade
 Guatemala
 Guinée-Bissau
 Hongrie
+Iles Cook
+Iles Marshall
 Inde
+Islande
+Israël
+Jamaïque
 Japon
 Jordanie
+Liechtenstein
+Lituanie
 Luxembourg
 Macédoine
 Madagascar
 Malaisie
 Maldives
-Maurice
-Micronésie
-Monaco
-Norvège
-Nouvelle-Zélande
-Tokelau
-Palaos
-Panama
-Pays-Basa
-République tchèque
-Royaume-Uni
-Sainte-Lucie
-Samoa
-Sao Tomé-et-Principe
-Seychelles
+Mali
+Malte
 
 28 octobre
 10 décembre
@@ -279,141 +279,141 @@ Seychelles
 2 décembre
 19 octobre
 13 décembre
+9 janvier
 25 avril
+24 septembre
 19 février
+22 décembre
+1er octobre
 18 juin
+25 juillet
 4 décembre
+12 janvier
 21 janvier
 12 novembre
 23 avril
+22 décembre
+19 mai
 3 mars
+31 mars
+15 avril
+24 septembre
 30 août
 1er février
+23 décembre
+17 mars
 22 janvier
 23 mai
 16 janvier
 26 octobre
 3 septembre
-24 mars
-27 novembre
-3 avril
-29 novembre
-8 juin
-8 juin
-29 mai
-5 décembre
-13 novembre
-9 mai
-12 octobre
-12 décembre
-4 octobre
-19 novembre
-26 août
+25 mars
+22 décembre
 
 2002
 2002 A
 2001 A
 2001 A
+2004
 2002
+2003
 2002
+2003
+2003
 2001
+2003
 2000 A
+2004 A
 2002 A
 2002 A
 2002
 2003 A
+2004 A
+2003 A
+2004
+2004
+2003 A
 2002
 2001
-2001
-2002 A
-2002 A
-2001
-2002 A
 2003
-2001 A
-2003
+2004
 2001
-2001
-2001
-2001 A
-2001
-2001
-2001
-2001
-2001
-2001
-2001 A
 2002 A
+2002 A
+2001
+2002 A
+2004
+2003
 
 23 juin
 2 mars
 25 février
 13 mars
+8 avril
 24 juillet
+23 décembre
 20 mai
+21 mars
+30 décembre
 25 février
+23 octobre
 25 février
+11 avril
 21 avril
 10 février
 22 juillet
+21 mars
+17 août
 1er juin
+29 juin
+14 juillet
+23 décembre
 28 novembre
 25 février
+22 mars
+15 juin
 25 février
 21 août
 16 avril
 25 février
 2 décembre
-22 juin
-25 février
-2 juillet
-27 février
-25 février
-25 février
-25 février
-5 mars
-25 février
-25 février
-25 février
-12 mars
-25 février
-25 février
-24 novembre
+23 juin
+21 mars
 
 2002
 2003
 2002
 2002
-2002
-2002
-2002
-2002
+2004
 2002
 2003
 2002
+2004
+2003
+2002
+2003
+2002
+2004
+2002
+2003
+2002
+2004
+2004
 0203
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2002
+2004
+2004
 2003
 2002
 2002
+2004
+2004
 2002
 2002
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
+2004
+2004
 5
 
 0.814.021.4
@@ -425,60 +425,187 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Maurice
+Micronésie
+Monaco
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
+Tokelau
+Palaos
+Panama
+Pays-Basa
+République tchèque
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Somalie
+Soudan
 Sri Lanka
 Suède
 Suisse
 Tanzanie
 Togo
+Tonga
+Trinité-et-Tobago
+Turquie
+Uruguay
 
+24 mars
+27 novembre
+3 avril
+24 mai
+22 décembre
+29 novembre
+8 juin
+8 juin
+29 mai
+5 décembre
+13 novembre
+9 mai
+12 octobre
+7 janvier
+12 décembre
+4 octobre
+19 novembre
+8 octobre
+26 août
 29 août
 22 mai
 23 janvier
 1er août
+18 mai
 27 novembre
 28 mars
 28 août
 6 décembre
 26 novembre
+26 novembre
+29 octobre
+24 octobre
+9 septembre
+
+*
 
 a
 
 6
 
-Pour le Royaume en Europe
-
 Entrée en vigueur
 
+2003
+2001 A
+2003
+2004
+2003 A
+2001
+2001
+2001
+2001 A
+2001
+2001
+2001
+2001
+2004 A
+2001
+2001
+2001 A
+2003
+2002 A
 2001 A
 2002
 2003
 2001 A
+2004 A
 2002
 2002
 2002
 2002
 2001
+2003
+2003
+2003
+2003 A
 
+22 juin
+25 février
+2 juillet
+22 août
+21 mars
+27 février
+25 février
+25 février
+25 février
+5 mars
+25 février
+25 février
+25 février
+6 avril
+12 mars
+25 février
+25 février
+6 janvier
+24 novembre
 25 février
 20 août
 23 avril
 25 février
+16 août
 25 février
 26 juin
 26 novembre
 6 mars
 25 février
+24 février
+27 janvier
+24 janvier
+8 décembre
 
+2003
+2002
+2003
+2004
+2004
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2002
+2002
+2002
+2004
+2002
 2002
 2002
 2003
 2002
+2004
 2003
 2002
 2002
 2003
 2002
+2004
+2004
+2004
+2003
+
+Déclarations, voir ci-après.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
