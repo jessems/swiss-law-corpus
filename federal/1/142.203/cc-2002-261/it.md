@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 16 luglio 2002)
+del 22 maggio 2002 (Stato 17 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1, 18 capoverso 4 e 25 capoverso 1 della legge federale
@@ -479,77 +479,9 @@ RS 823.21
 
 Introduzione della libera circolazione delle persone
 
-Art. 30
-
 142.203
 
-Tasse
-(art. 2 par. 3 allegato I e art. 2 e 7 dell’Accordo sulla libera circolazione delle persone nonché
-art. 2 cpv. 3 Allegato K-Appendice 1 e art. 2 e 7 Allegato K della Convenzione AELS)
-
-1 Per le decisioni e le prestazioni qui di seguito i cittadini della CE e dell’AELS de-
-
-vono versare una tassa di 35 franchi:
-a.
-
-assicurazione di rilascio del permesso per dimoranti temporanei CE/AELS e
-del permesso di dimora CE/AELS;
-
-b.
-
-rilascio, proroga e modifica del permesso per dimoranti temporanei
-CE/AELS, del permesso di dimora CE/AELS o del permesso per frontalieri
-CE/AELS;
-
-c.
-
-rilascio del permesso di domicilio CE/AELS e proroga del termine di controllo del permesso di domicilio CE/AELS;
-
-d.
-
-proroga del termine durante il quale il permesso di domicilio può essere
-mantenuto durante un soggiorno all’estero (art. 9 cpv. 3 lett. c LDDS);
-
-e.
-
-decisioni dell’UFDS giusta l’articolo 29;
-
-f.
-
-sostituzione del permesso in caso di perdita.
-
-2 Per i fanciulli fino a 15 anni la tassa secondo il capoverso 1 ammonta a 25 franchi.
-3 Per le seguenti prestazioni, la tassa ammonta a 20 franchi:
-
-a.
-
-cambiamento di indirizzo in caso di trasferimento in un altro Cantone o Comune oppure entro il Comune per i titolari di un permesso per dimoranti
-temporanei CE/AELS, di un permesso di dimora CE/AELS e di un permesso
-di domicilio CE/AELS;
-
-b.
-
-cambiamento di datore di lavoro, di luogo di lavoro o dell’indirizzo all’estero per i titolari di un permesso per frontalieri CE/AELS.
-
-4 L’autorità competente rilascia gratuitamente il permesso per dimoranti temporanei
-
-o il permesso di dimora al cittadino della CE o dell’AELS che presenta un’assicurazione di rilascio del permesso di dimora (art. 8).
-5 La tassa di cui ai capoversi 1-3 comprende una tassa di 5 franchi per l’elaborazione
-dei dati nel Registro centrale degli stranieri.
-6 Sono applicabili gli articoli 1-2, 3 capoversi 3 e 4, 4-11, 12 capoversi 2, 3 e 5, 13
-
-capoverso 1 lettere b ed e nonché capoverso 4 e gli articoli 14-16 dell’ordinanza del
-20 maggio 198720 sulle tasse da riscuotere in applicazione della LDDS.
-
-20
-
-RS 142.241
-
-9
-
-142.203
-
-Cittadinanza. Domicilio. Dimora
+Art. 3020
 
 Sezione 11: Rimedi giuridici
 Art. 31
@@ -575,21 +507,23 @@ Sezione 15: Modifica del diritto vigente
 Art. 35
 Le seguenti ordinanze sono modificate come segue:
 
+20
 21
 22
 23
 24
 
-10
-
+Abrogato dal n. II dell’O del 20 ott. 2002 (RU 2002 3985).
 RS 172.021
 RS 173.110
 RS 823.21
 [RU 2002 1729]
 
-Introduzione della libera circolazione delle persone
+9
 
 142.203
+
+Cittadinanza. Domicilio. Dimora
 
 1. Ordinanza del 19 gennaio 196525 concernente l’assicurazione d’un permesso
 di dimora per l’assunzione d’impiego
@@ -617,16 +551,16 @@ Art. 119 cpv. 1 lett. f
 27
 28
 
+10
+
 RS 142.261. La modifica menzionata è stata inserita nella detta ordinanza.
 RS 142.201. La modifica menzionata è stata inserita nella detta ordinanza.
 RS 142.215. Le modifiche menzionate sono state inserite nella detta ordinanza.
 RS 837.02. Le modifiche menzionate sono state inserite nella detta ordinanza.
 
-11
+Introduzione della libera circolazione delle persone
 
 142.203
-
-Cittadinanza. Domicilio. Dimora
 
 Sezione 16: Disposizioni transitorie
 Art. 36
@@ -669,6 +603,11 @@ ordinanza.
 Sezione 17: Entrata in vigore
 Art. 39
 La presente ordinanza entra in vigore il 1° giugno 2002.
-3460
+
+11
+
+142.203
 
 12
+
+Cittadinanza. Domicilio. Dimora

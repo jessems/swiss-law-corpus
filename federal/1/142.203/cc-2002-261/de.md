@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20020601-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter
 den Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 16. Juli 2002)
+vom 22. Mai 2002 (Stand am 17. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes
@@ -448,11 +448,6 @@ Art. 29
 Zuständigkeit des BFA
 
 Das BFA ist zuständig für:
-
-19
-
-8
-
 a.
 
 Fälle nach Artikel 12 Absatz 1, die nicht an die Höchstzahlen angerechnet
@@ -466,82 +461,19 @@ c.
 
 die Kontrolle der Bewilligungen nach Artikel 28.
 
+Art. 3020
+
+19
+20
+
+8
+
 SR 823.21
+Aufgehoben durch Ziff. II der V vom 20. Nov. 2002 (AS 2002 3985).
 
 Einführung des freien Personenverkehrs
 
-Art. 30
-
 142.203
-
-Gebühren
-(Art. 2 Abs. 3 Anhang I Freizügigkeitsabkommen und Art. 2 und 7 Freizügigkeitsabkommen
-sowie Art. 2 Abs. 3 Anhang K - Anlage 1 EFTA-Übereinkommen und Art. 2 und 7 Anhang K
-EFTA-Übereinkommen)
-
-1 EG- und EFTA-Angehörige haben eine Gebühr von jeweils 35 Franken für folgen-
-
-de Verfügungen und Dienstleistungen zu bezahlen:
-a.
-
-die Zusicherung der Kurzaufenthalts- und Aufenthaltsbewilligung EG/
-EFTA;
-
-b.
-
-die Ausstellung, Verlängerung und Änderung von Kurzaufenthalts- und
-Aufenthaltsbewilligungen EG/EFTA sowie der Grenzgängerbewilligungen
-EG/ EFTA;
-
-c.
-
-die Erteilung der Niederlassungsbewilligung EG/EFTA und die Verlängerung der Kontrollfrist der Niederlassungsbewilligung EG/EFTA;
-
-d.
-
-die Verlängerung der Frist, während derer die Niederlassungsbewilligung
-bei Auslandabwesenheit aufrecht erhalten werden kann (Art. 9 Abs. 3 Bst. c
-ANAG);
-
-e.
-
-Verfügungen und Entscheide des BFA nach Artikel 29;
-
-f.
-
-den Ersatz einer Bewilligung bei Verlust.
-
-2 Für Kinder bis 15 Jahre beträgt die Gebühr nach Absatz 1 25 Franken.
-3 Für folgende Dienstleistungen beträgt die Gebühr jeweils 20 Franken:
-
-a.
-
-Adressänderungen beim Kantons- oder Gemeindewechsel oder beim Wechsel innerhalb der Gemeinde in den Kurzaufenthalts-, Aufenthaltsbewilligungen und Niederlassungsbewilligungen EG/EFTA;
-
-b.
-
-Wechsel des Arbeitgebers, des Arbeitsortes oder der Auslandadresse in den
-Grenzgängerbewilligungen EG/EFTA.
-
-4 Legen EG- und EFTA-Angehörige eine Zusicherung der Aufenthaltsbewilligung
-
-(Art. 8) vor, so stellt ihnen die zuständige Behörde die Kurz- oder Aufenthaltsbewilligung kostenlos aus.
-5 In der Gebühr nach den Absätzen 1–3 ist eine Gebühr von 5 Franken für die Da-
-
-tenbearbeitung im Zentralen Ausländerregister enthalten.
-6 Die Artikel 1–2, 3 Absätze 3 und 4, Artikel 4–11, 12 Absätze 2, 3 und 5, Arti-
-
-kel 13 Absatz 1 Buchstaben b und e sowie Absatz 4 und Artikel 14–16 der Gebührenverordnung ANAG vom 20. Mai 198720 finden Anwendung.
-
-20
-
-SR 142.241
-
-9
-
-142.203
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 11. Abschnitt: Rechtsschutz
 Art. 31
@@ -562,26 +494,25 @@ Das BFA beaufsichtigt den Vollzug dieser Verordnung.
 Art. 34
 Die Verordnung vom 23. Mai 200124 über die Einführung des freien Personenverkehrs wird aufgehoben.
 
-15. Abschnitt: Änderung bisherigen Rechts
-Art. 35
-Die nachstehenden Erlasse werden wie folgt geändert:
-
 21
 22
 23
 24
-
-10
 
 SR 172.021
 SR 173.110
 SR 823.21
 [AS 2002 1729]
 
-Einführung des freien Personenverkehrs
+9
 
 142.203
 
+Bürgerrecht. Niederlassung. Aufenthalt
+
+15. Abschnitt: Änderung bisherigen Rechts
+Art. 35
+Die nachstehenden Erlasse werden wie folgt geändert:
 1. Verordnung vom 19. Januar 196525 über die Zusicherung
 der Aufenthaltsbewilligung zum Stellenantritt
 Art. 1 Abs. 2 und 3
@@ -601,6 +532,22 @@ Art. 20a
 Art. 119 Abs. 1 Bst. f
 ...
 
+25
+26
+27
+28
+
+10
+
+SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Einführung des freien Personenverkehrs
+
+142.203
+
 16. Abschnitt: Übergangsbestimmungen
 Art. 36
 
@@ -613,24 +560,7 @@ datum gültig.
 2 Die Rechte und Pflichten der betroffenen Personen richten sich nach dem Freizü-
 
 gigkeitsabkommen oder dem EFTA-Übereinkommen.
-
-25
-26
-27
-28
-
-SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-11
-
-142.203
-
 Art. 37
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Verfahren
 
@@ -655,4 +585,10 @@ während der ersten fünf Jahre ab Inkrafttreten dieser Verordnung.
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
+11
+
+142.203
+
 12
+
+Bürgerrecht. Niederlassung. Aufenthalt
