@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20020801-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 741.031
 
 (OAO)
-du 4 mars 1996 (Etat le 23 juillet 2002)
+du 4 mars 1996 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 3, 3a et 12 de la loi du 24 juin 19701 sur les amendes d’ordre (LAO),
@@ -187,10 +187,11 @@ OTR 2)
 40
 
 Mise à jour selon le ch. II 1 de l’O du 22 oct. 1997 (RO 1997 2404), le ch. III de l’O
-du 1er avril 1998 (RO 1998 1440), l’art. 1er, ch. 2 de l’O du 22 juin 1998
+du 1er avril 1998 (RO 1998 1440), l’art. 1er ch. 2 de l’O du 22 juin 1998
 (RO 1998 1796), le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), le ch. II de l’O du
-11 avril 2001 (RO 2001 1372) et le ch. I de l’O du 15 mai 2002, en vigueur depuis le
-1er août 2002 (RO 2002 1928).
+11 avril 2001 (RO 2001 1372), le ch. I de l’O du 15 mai 2002 (RO 2002 1928) et l'art. 29
+al. 2 ch. 1 de l'O du 29 nov. 2002 relative au transport des marchandises dangereuses par
+route (SDR), en vigueur depuis le 1er janv. 2003 (RS 741.621).
 LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
 O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation
 routière (RS 741.51).
@@ -243,10 +244,10 @@ homologué (art. 14, al. 7, OTR 1 et art. 16, al. 1, OTR 2)
 utilisation d’un disque d’enregistrement non approprié au
 tachygraphe (art. 14, al. 7, OTR 1 et art. 16, al. 1, OTR 2)
 Ne pas être porteur
-du certificat de formation SDR (art. 31, al. 2, SDR14)
-du document de transport SDR (art. 30, al. 2, SDR)
+du certificat de formation SDR (art. 21, let. c, SDR14)
+du document de transport SDR (art. 21, let. c, SDR)
 des consignes écrites (aide-mémoire en cas d’accident), lors des
-transports SDR (art. 31, al. 2, SDR)
+transports SDR (art. 21, let. c, SDR)
 
 40
 40
@@ -265,7 +266,7 @@ transports SDR (art. 31, al. 2, SDR)
 
 Omettre d’enlever ou de couvrir les panneaux de signalisation
 orange lors d’un transport sans marchandises dangereuses
-(art. 30, al. 2, let. b, SDR)
+(art. 21, let. d, SDR)
 
 60
 
@@ -329,7 +330,6 @@ Fr.
 1.
 2.
 3.
-4.
 203. 1.
 2.
 3.
@@ -359,7 +359,8 @@ le ticket de stationnement sur le véhicule (art. 48, al. 7 et al. 10,
 OSR)
 la carte d’autorisation de parcage pour handicapés sur le véhicule
 (art. 65, al. 5, OSR)
-...
+Indiquer une heure d’arrivée fausse sur le disque de
+stationnement (art. 48, 4e al., OSR)
 Changer l’heure d’arrivée sans quitter la place (art. 48, al. 4,
 OSR)
 Ne pas enclencher le parcomètre (art. 48, al. 6, OSR)
@@ -378,7 +379,6 @@ Payer la taxe lorsque la durée du stationnement est écoulée
 40
 40
 40
-
 40
 40
 40
@@ -545,9 +545,6 @@ Amendes d’ordre
 Fr.
 
 2.
-3.
-
-218. 1.
 
 Gêner les transports publics en s’arrêtant à moins de 10 m avant
 un panneau indiquant un arrêt des transports publics pour laisser
@@ -556,7 +553,6 @@ S’arrêter pour charger ou décharger des marchandises, à moins de
 10 m avant un panneau indiquant un arrêt des transports publics
 (art. 18, al. 3, OCR)
 
-80
 80
 
 Stationner à moins de 10 m après un panneau indiquant un arrêt
@@ -626,6 +622,9 @@ Stationner à moins de 1,5 m du rail de tram le plus proche
 
 120
 
+3.
+
+218. 1.
 2.
 3.
 
@@ -639,6 +638,8 @@ Stationner à moins de 1,5 m du rail de tram le plus proche
 
 2.
 225. 1.
+
+80
 
 80
 80
