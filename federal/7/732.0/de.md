@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/541_585_571"
 title: "Bundesgesetz vom 23. Dezember 1959 über die friedliche Verwendung der Atomenergie (Atomgesetz, AtG)"
 short: "AtG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/541_585_571/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-541_585_571-20030101-de-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/541_585_571/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-541_585_571-20040801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 732.0
 
 (Atomgesetz)1
-vom 23. Dezember 1959 (Stand am 26. November 2002)
+vom 23. Dezember 1959 (Stand am 27. Juli 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24quinquies, 64 und 64bis der Bundesverfassung2,3
@@ -36,9 +36,10 @@ bei Kernumwandlungsvorgängen frei werden.
 im Sinne dieses Gesetzes sind Einrichtungen zur
 Erzeugung von Atomenergie oder zur Gewinnung, Aufbereitung,
 Lagerung oder Unschädlichmachung von radioaktiven Kernbrennstoffen und Rückständen.
-2bis Als Vermittlung gilt ungeachtet des Ortes, wo sich die nuklearen
 
+2bis Als Vermittlung gilt ungeachtet des Ortes, wo sich die nuklearen
 Güter oder die Technologie befinden:
+
 a.
 
 die Schaffung von wesentlichen Voraussetzungen für den
@@ -49,9 +50,10 @@ b.
 
 der Abschluss von Verträgen nach Buchstabe a, wenn die Leistung durch Dritte erbracht werden soll.5
 
-3 Der Bundesrat kann im Verordnungswege die Begriffe Kernbrennstoff und Rückstände sowie weitere in diesem Gesetz verwendete
-Begriffe näher umschreiben.
+3 Der Bundesrat kann im Verordnungswege die Begriffe Kernbrenn-
 
+stoff und Rückstände sowie weitere in diesem Gesetz verwendete
+Begriffe näher umschreiben.
 AS 1960 541
 1
 Fassung gemäss Art. 48 Ziff. 1 des Strahlenschutzgesetzes vom 22. März 1991, in Kraft
@@ -89,11 +91,11 @@ Förderungsbeiträge
 Verwendung der Atomenergie; er unterstützt auch die Ausbildung von
 Fachleuten.6
 2 An die Forschung von Erwerbsunternehmen werden keine Beiträge
-
 ausgerichtet. Wenn das öffentliche Interesse es verlangt, können ausnahmsweise Vorhaben von Erwerbsunternehmungen zur Förderung
 der Forschung und Ausbildung von Fachleuten mit Bundesmitteln
 unterstützt werden. Der Bund kann sich an solchen Unternehmen
 beteiligen.
+
 Art. 3
 Beschaffung
 von Kernbrennstoffen
@@ -169,7 +171,9 @@ b. Voraussetzungen
 Bedingungen oder Auflagen abhängig zu machen, wenn dies notwendig ist zur Wahrung der äusseren Sicherheit der Schweiz, zur Einhaltung der von ihr übernommenen völkerrechtlichen Verpflichtungen
 oder zum Schutz von Menschen, fremden Sachen oder wichtigen
 Rechtsgütern oder wenn der Bundesrat es aus Gründen der Nichtverbreitung von Kernwaffen als notwendig erachtet.10
-2 Die Bewilligung ist zu verweigern, wenn der Gesuchsteller den vorgeschriebenen Versicherungs- oder Sicherstellungsschutz nicht nachweist, wenn in den Fällen des Artikels 4 Absatz 1 Buchstaben a und b
+2 Die Bewilligung ist zu verweigern, wenn der Gesuchsteller den vor-
+
+geschriebenen Versicherungs- oder Sicherstellungsschutz nicht nachweist, wenn in den Fällen des Artikels 4 Absatz 1 Buchstaben a und b
 die für die Leitung und Beaufsichtigung verantwortlichen Personen
 nicht die erforderliche Fachkenntnis besitzen oder wenn sonst keine
 volle Gewähr für die Einhaltung der gesetzlichen Bestimmungen, der
@@ -178,7 +182,6 @@ Bedingungen oder Auflagen besteht.
 
 oder zum Betrieb einer Atomanlage davon abhängig machen, dass der
 Gesuchsteller Schweizerbürger ist und in der Schweiz wohnt. Wird die
-Bewilligung von einer juristischen Person nachgesucht, so kann der
 8
 9
 10
@@ -196,6 +199,7 @@ Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. April 1987
 
 Energie
 
+Bewilligung von einer juristischen Person nachgesucht, so kann der
 Bundesrat verlangen, dass mindestens zwei Drittel der Verwaltung
 Schweizerbürger sein müssen, die in der Schweiz wohnen, und dass
 die juristische Person ihren Sitz in der Schweiz hat.
@@ -223,12 +227,10 @@ Art. 7
 d. Verfahren
 
 1 Ein Gesuch um eine Bewilligung zur Erstellung, zum Betrieb oder
-
-zur Änderung einer Atomanlage muss von einem ausführlichen technischen Bericht begleitet sein. Die Bewilligungsbehörde hat auf Kosten
-des Gesuchstellers ein Gutachten einzuholen, das sich insbesondere
-darüber auszusprechen hat, ob das Projekt alle zumutbaren Massnahmen zum Schutz von Menschen, fremden Sachen und wichtigen
-Rechtsgütern vorsieht. Dem Gesuchsteller ist vom Gutachten Kenntnis
-zu geben.
+zur Änderung einer Atomanlage muss von einem ausführlichen technischen Bericht begleitet sein. Die Bewilligungsbehörde hat auf
+Kosten des Gesuchstellers ein Gutachten einzuholen, das sich insbesondere darüber auszusprechen hat, ob das Projekt alle zumutbaren
+Massnahmen zum Schutz von Menschen, fremden Sachen und wichtigen Rechtsgütern vorsieht. Dem Gesuchsteller ist vom Gutachten
+Kenntnis zu geben.
 2 Ausserdem ist die Stellungnahme des Kantons einzuholen, in dem
 
 die Atomanlage erstellt werden soll.
@@ -242,21 +244,21 @@ stoffen und Rückständen stehen unter der Aufsicht des Bundes.
 2 Der Bundesrat und die von ihm bezeichneten Stellen sind befugt, in
 
 Ausübung ihrer Aufsicht jederzeit alle Anordnungen zu treffen, die
-zum Schutz von Menschen, fremden Sachen und wichtigen Rechtsgütern oder zur Wahrung der äusseren Sicherheit der Schweiz und der
-von ihr übernommenen völkerrechtlichen Verpflichtungen notwendig
-11
+zum Schutz von Menschen, fremden Sachen und wichtigen Rechts11
 12
 
 4
 
 SR 946.231
-Eingefügt durch Art. 17 Ziff. 3 des Embargogesetzes vom 22. März 2002,
-in Kraft seit 1. Jan. 2003 (SR 946.231).
+Eingefügt durch Art. 17 Ziff. 3 des Embargogesetzes vom 22. März 2002, in Kraft
+seit 1. Jan. 2003 (SR 946.231).
 
 732.0
 
 Atomgesetz
 
+gütern oder zur Wahrung der äusseren Sicherheit der Schweiz und der
+von ihr übernommenen völkerrechtlichen Verpflichtungen notwendig
 werden, sowie die Befolgung der Vorschriften und Anordnungen zu
 überwachen.
 3 Jede beabsichtigte Änderung einer Atomanlage ist den zuständigen
@@ -287,24 +289,18 @@ die Gefahrenquellen auf Kosten des Inhabers der widerrufenen Bewilligung beseiti
 Bewilligungsinhaber nicht einzustehen hat, so leistet ihm der Bund
 eine angemessene Entschädigung für den aus dem Widerruf erwachsenen Schaden. ...13
 
-Dritter Abschnitt:14...
-Art. 1011
-
-Vierter Abschnitt:15...
-Art. 12–26
+Dritter Abschnitt:14 ...
+Art. 10
 
 13
 
 14
-15
 
 Zweiter Satz aufgehoben durch Anhang Ziff. 9 der V vom 3. Febr. 1993 über
 Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts
 (SR 173.51).
 Aufgehoben durch Art. 48 Ziff. 1 des Strahlenschutzgesetzes vom 22. März 1991
 (SR 814.50).
-Aufgehoben durch Art. 36 Ziff. 2 des Kernenergiehaftpflichtgesetzes vom 18. März 1983
-(SR 732.44).
 
 5
 
@@ -312,15 +308,16 @@ Aufgehoben durch Art. 36 Ziff. 2 des Kernenergiehaftpflichtgesetzes vom 18. Mär
 
 Energie
 
+Vierter Abschnitt:15 ...
+Art. 12–26
+
 Fünfter Abschnitt:16 ...
 Art. 27–28
 
 Sechster Abschnitt: Strafbestimmungen
 Art. 29
 Gefährdung
-durch Freisetzung von
-Atomenergie
-usw.
+durch Freisetzung von Atomenergie usw.
 
 1 Wer
 
@@ -341,19 +338,32 @@ von Menschen oder fremde Sachen von erheblichem Wert gefährdet,
 wird mit Gefängnis bis zu fünf Jahren bestraft.
 In leichten Fällen kann auf Busse erkannt werden.
 Art. 30
-Gefährdung
+1 Wer vorsätzlich eine Atomanlage fehlerhaft, insbesondere unter AusGefährdung
 durch fehlerhafte
+serachtlassung notwendiger und vorgeschriebener Schutzmassnahmen
 Atomanlagen
 usw.
-
-1 Wer vorsätzlich eine Atomanlage fehlerhaft, insbesondere unter Aus-
-
-serachtlassung notwendiger und vorgeschriebener Schutzmassnahmen
 zur Verhütung von Unfällen, erstellt,
+
 wer vorsätzlich fehlerhafte Bestandteile zur Errichtung oder zum
 Betrieb einer solchen Anlage herstellt oder liefert,
-wer vorsätzlich in einer solchen Anlage eine zur Verhütung von Unfällen bestimmte Vorrichtung beschädigt, zerstört, beseitigt, sonst unbrauchbar macht, ausser Tätigkeit setzt oder vorschriftswidrig nicht
+wer vorsätzlich in einer solchen Anlage eine zur Verhütung von Unfällen bestimmte Vorrichtung beschädigt, zerstört, beseitigt, sonst
+unbrauchbar macht, ausser Tätigkeit setzt oder vorschriftswidrig nicht
 anbringt, und dadurch wissentlich das Leben oder die Gesundheit von
+15
+16
+
+6
+
+Aufgehoben durch Art. 36 Ziff. 2 des Kernenergiehaftpflichtgesetzes vom 18. März 1983
+(SR 732.44).
+Aufgehoben durch Art. 36 Ziff. 2 des Kernenergiehaftpflichtgesetzes vom 18. März 1983
+(SR 732.44).
+
+732.0
+
+Atomgesetz
+
 Menschen oder fremde Sachen von erheblichem Wert in eine Gefahr
 bringt, die mit einem Kernumwandlungsvorgang oder der Strahlung
 eines radioaktiven Stoffes zusammenhängt,
@@ -362,25 +372,13 @@ wird mit Zuchthaus oder mit Gefängnis bestraft.
 
 Jahren.
 In leichten Fällen kann auf Busse erkannt werden.
-
-16
-
-6
-
-Aufgehoben durch Art. 36 Ziff. 2 des Kernenergiehaftpflichtgesetzes vom 18. März 1983
-(SR 732.44).
-
-Atomgesetz
-
-732.0
-
+Art. 31
 Missbrauch
 ionisierender
 Strahlen
 
 1 Wer vorsätzlich einen Menschen einer ionisierenden Strahlung aus-
 
-Art. 31
 setzt oder auszusetzen versucht, in der Absicht, dessen Gesundheit zu
 schädigen, wird mit Zuchthaus oder mit Gefängnis bestraft.
 2 Wer vorsätzlich fremde Sachen von erheblichem Wert einer ionisie-
@@ -393,12 +391,13 @@ Gefängnis bestraft.
 Menschen gefährdet, wird auf Antrag mit Gefängnis oder mit Busse
 bestraft.
 Art. 32
-Strafbare Vorbereitungshandlungen
+Strafbare
+Vorbereitungshandlungen
 
 1 Wer Vorbereitungen trifft, um durch Freisetzung von Atomenergie
 
-das Leben oder die Gesundheit von Menschen oder fremde Sachen
-von erheblichem Wert in Gefahr zu bringen, wird mit Zuchthaus bis zu
+das Leben oder die Gesundheit von Menschen oder fremde Sachen von
+erheblichem Wert in Gefahr zu bringen, wird mit Zuchthaus bis zu
 zehn Jahren oder mit Gefängnis bestraft.
 2 Wer radioaktive Stoffe oder Einrichtungen, die ionisierende Strahlen
 
@@ -414,6 +413,13 @@ Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
 oder Einrichtungen gibt, von dem er weiss oder annehmen muss, dass
 er plant, einen verbrecherischen Gebrauch davon zu machen, wird mit
 Zuchthaus bis zu fünf Jahren oder mit Gefängnis bestraft.
+
+7
+
+732.0
+
+Energie
+
 Art. 33
 Verbindung der
 Freiheitsstrafe
@@ -421,20 +427,14 @@ mit Busse
 
 Neben einer Freiheitsstrafe nach den Artikeln 29, 30, 31 und 32 kann
 der Richter eine Busse bis zu 100 000 Franken aussprechen.
+Art. 34
 
 Verletzung von
 Geheimnissen
 
 1 Wer vorsätzlich Tatsachen, Vorkehren, Verfahren oder Gegenstände
 
-Art. 34
-betreffend die friedliche Verwendung der Atomenergie, die im Interesse der Berechtigten oder mit Rücksicht auf völkerrechtliche Vereinbarungen geheimgehalten werden, auskundschaftet, um sie Unbefugten bekannt oder zugänglich zu machen oder die so erhaltenen Kenntnisse selbst unbefugt zu verwenden,
-7
-
-732.0
-
-Energie
-
+betreffend die friedliche Verwendung der Atomenergie, die im Interesse der Berechtigten oder mit Rücksicht auf völkerrechtliche Vereinbarungen geheim gehalten werden, auskundschaftet, um sie Unbefugten bekannt oder zugänglich zu machen oder die so erhaltenen Kenntnisse selbst unbefugt zu verwenden,
 wer vorsätzlich solche Tatsachen, Vorkehren, Verfahren oder Gegenstände Unbefugten bekannt oder zugänglich macht,
 wird mit Gefängnis oder mit Busse bestraft.
 In schweren Fällen, insbesondere wenn der Täter im Interesse einer
@@ -447,12 +447,13 @@ Art. 34a17
 Widerhandlungen bei nuklearen Gütern oder
 Technologie
 
+17
+
+8
+
 1 Wer vorsätzlich ohne entsprechende Bewilligung oder entgegen den
 
-in einer Bewilligung festgesetzten Bedingungen oder Auflagen
-nukleare Güter oder Technologie im Sinne von Artikel 4 Absatz 1
-Buchstabe c oder Absatz 2 einführt, durchführt, ausführt, vermittelt,
-anbietet oder damit Handel treibt,
+in einer Bewilligung festgesetzten Bedingungen oder Auflagen nukleare Güter oder Technologie im Sinne von Artikel 4 Absatz 1 Buchstabe c oder Absatz 2 einführt, durchführt, ausführt, vermittelt, anbietet oder damit Handel treibt,
 wer in einem Gesuch Angaben, die für die Erteilung einer Bewilligung
 wesentlich sind, unrichtig oder unvollständig macht oder ein von
 einem Dritten verfasstes Gesuch dieser Art verwendet,
@@ -463,6 +464,14 @@ Bewilligung genannten Enderwerber oder Bestimmungsort liefert,
 wer jemandem nukleare Güter oder Technologie zukommen lässt, von
 dem er weiss oder annehmen muss, dass er sie direkt oder indirekt an
 einen Enderwerber weiterleitet, an den dies nicht zulässig wäre,
+
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+
+732.0
+
+Atomgesetz
+
 wer bei der finanziellen Abwicklung eines illegalen Geschäfts mit
 nuklearen Gütern oder Technologie mitwirkt oder dessen Finanzierung
 vermittelt,
@@ -475,18 +484,6 @@ Damit kann eine Busse bis zu 5 Millionen Franken verbunden werden.
 3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs
 
 Monaten oder Busse bis zu 100 000 Franken.
-
-17
-
-8
-
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-
-732.0
-
-Atomgesetz
-
 Art. 3518
 Übertretungen
 
@@ -505,14 +502,14 @@ wird mit Haft oder mit Busse bis zu 100 000 Franken bestraft.
 
 Franken.
 Art. 35a19
-Widerhandlungen in
-Geschäftsbetrieben
+Widerhandlungen in Geschäftsbetrieben
 
 Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes über das Verwaltungsstrafrecht20 anwendbar.
 Art. 3621
 
-Auslandtat, Teilnahme an einer
-Auslandtat
+Auslandtat,
+Teilnahme an
+einer Auslandtat
 
 1 Der Schweizer, der im Ausland ein Verbrechen oder Vergehen nach
 
@@ -520,20 +517,12 @@ diesem Gesetz verübt, ist strafbar, auch wenn die Tat am Begehungsort
 nicht unter Strafe gestellt ist.
 2 Hat der Teilnehmer an einer Auslandtat in der Schweiz gehandelt, so
 
-gilt für die Teilnahme das schweizerische Strafrecht, sofern die
-Haupttat in der Schweiz strafbar wäre, unabhängig vom Recht des
-Staates, wo die Haupttat begangen wurde.
-Art. 36a22
-Verjährung von
-Übertretungen
+gilt für die Teilnahme das schweizerische Strafrecht, sofern die Haupt-
 
 18
 19
 20
 21
-22
-
-Die Verfolgung von Übertretungen verjährt in fünf Jahren. Die Verjährung kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
 
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
 (AS 1995 4954 4958; BBl 1994 I 1361).
@@ -542,8 +531,6 @@ Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
 SR 313.0
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
 (AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
 
 9
 
@@ -551,80 +538,102 @@ Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
 
 Energie
 
+tat in der Schweiz strafbar wäre, unabhängig vom Recht des Staates,
+wo die Haupttat begangen wurde.
+Art. 36a22
+Verjährung von
+Übertretungen
+
+Die Verfolgung von Übertretungen verjährt in fünf Jahren. Die
+Verjährung kann durch Unterbrechung nicht um mehr als die Hälfte
+hinausgeschoben werden.
 Art. 36b23
+
 Einziehung von
 Gegenständen
 
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer
 bestimmten Person die Einziehung der betreffenden Gegenstände,
-wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein allfälliger Verwertungserlös verfallen dem Bund.
-Art. 36c24
+wenn keine Gewähr für eine rechtmässige weitere Verwendung
+geboten wird. Die eingezogenen Gegenstände sowie ein allfälliger
+Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
+19. März 200424 über die Teilung eingezogener Vermögenswerte dem
+Bund.
+Art. 36c25
 
 Einziehung von
 Vermögenswerten oder
 Ersatzforderungen
 
-Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen dem Bund.
-Art. 36d25
+Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 200426 über
+die Teilung eingezogener Vermögenswerte dem Bund.
+Art. 36d27
 
 Verhältnis zum
 Strafgesetzbuch
 
-Im übrigen sind für die Einziehung nach den Artikeln 36b und 36c die
-Artikel 58 und 59 des Schweizerischen Strafgesetzbuches26 anwendbar.
+22
+23
 
+24
+25
+
+26
+27
+28
+
+10
+
+Im Übrigen sind für die Einziehung nach den Artikeln 36b und 36c
+die Artikel 58 und 59 des Schweizerischen Strafgesetzbuches28
+anwendbar.
+
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 4954; BBl 1994 I 1361).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
+eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+SR 312.4
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 4954; BBl 1994 I 1361).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
+eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+SR 312.4
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+SR 311.0
+
+732.0
+
+Atomgesetz
+
+Art. 36e29
 Gerichtsbarkeit,
 Anzeigepflicht
 
 1 Die Verfolgung und Beurteilung der Widerhandlungen unterstehen
 
-Art. 36e27
 der Bundesstrafgerichtsbarkeit.
-2 Die
+2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kan-
 
-Bewilligungs- und Kontrollbehörden, die Polizeiorgane der
-Kantone und Gemeinden sowie die Zollorgane sind verpflichtet, in
-ihrer dienstlichen Tätigkeit wahrgenommene oder zur Kenntnis
-gelangte Widerhandlungen gegen dieses Gesetz der Bundesanwaltschaft anzuzeigen.
+tone und Gemeinden sowie die Zollorgane sind verpflichtet, in ihrer
+dienstlichen Tätigkeit wahrgenommene oder zur Kenntnis gelangte
+Widerhandlungen gegen dieses Gesetz der Bundesanwaltschaft anzuzeigen.
 
 Siebenter Abschnitt: Vollzugs- und Schlussbestimmungen
 Art. 37
 Vollzug
-
-23
-24
-25
-26
-27
-
-10
 
 1 Der
 
 Bundesrat erlässt die erforderlichen Ausführungsvorschriften
 und setzt die zum Vollzug notwendigen Verwaltungsorgane ein.
 
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-
-732.0
-
-Atomgesetz
-
-1bis Beim
-
-Bundesamt für Polizei28 besteht eine Zentralstelle zur
+1bis Beim Bundesamt für Polizei30 besteht eine Zentralstelle zur
 Beschaffung, Bearbeitung und Weitergabe von Daten im Anwendungsbereich dieses Gesetzes zwecks Vollzug, Deliktsverhütung und
-Strafverfolgung.29
+Strafverfolgung.31
+2 Der Bundesrat kann die Kantone und die Organisationen der Wirt-
 
-2 Der Bundesrat kann die Kantone und die Organisationen der Wirtschaft unter seiner Aufsicht zum Vollzug heranziehen.
+schaft unter seiner Aufsicht zum Vollzug heranziehen.
 3 Für
 
 die Erteilung von Bewilligungen und die Durchführung von
@@ -632,40 +641,22 @@ Kontrollen können Gebühren erhoben werden, deren Höhe der Bundesrat festsetzt
 
 4 Der Bundesrat kann, um die Einfuhr oder Ausfuhr von radioaktiven
 
-Kernbrennstoffen sowie von nuklearen Gütern und Daten nach Artikel
-4 Absatz 2 zu ermöglichen, bilaterale völkerrechtliche Verträge
-abschliessen über ihre Wiederausfuhr, Sicherung, Kontrolle und nichtmilitärische Verwendung.30
-Art. 3831
+Kernbrennstoffen sowie von nuklearen Gütern und Daten nach Artikel 4 Absatz 2 zu ermöglichen, bilaterale völkerrechtliche Verträge
+abschliessen über ihre Wiederausfuhr, Sicherung, Kontrolle und nichtmilitärische Verwendung.32
+Art. 3833
 Kommissionen
 
-Der Bundesrat ernennt Kommissionen zum Studium der Fragen der
-Atomenergie.
-Art. 39
-
-Kontrolle,
-Sicherungsmassnahmen
-
-1 Die mit Kontrollaufgaben betrauten Personen sind befugt, jederzeit
-
-die Befolgung des Gesetzes und der darauf gestützten Vorschriften
-und Einzelverfügungen zu überprüfen; sie können zu diesem Zweck
-insbesondere Auskünfte, Meldungen und besondere Aufzeichnungen
-verlangen und Einsicht in alle vorhandenen Unterlagen nehmen; sie
-haben im Rahmen ihrer Aufgabe ungehinderten Zutritt zu allen Anlagen, Geschäftsräumlichkeiten und Lagern.
-2 Nötigenfalls kann die zuständige Stelle gefährliche Stoffe und Ein-
-
-richtungen beschlagnahmen und den Zutritt zu bestimmten Grundstücken, Gebäuden und einzelnen Räumlichkeiten vorübergehend sperren
-lassen sowie auf Kosten des Inhabers alle Schutzmassnahmen treffen
-oder treffen lassen, die dieser trotz Mahnung nicht innert Frist selbst
-ergreift.
-3 Die Kontrollorgane können die Polizei der Kantone und Gemeinden
-
-sowie die Untersuchungsorgane der Zollverwaltung zu ihren Kontrollen beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses
-28
 29
 30
 31
+32
+33
 
+Der Bundesrat ernennt Kommissionen zum Studium der Fragen der
+Atomenergie.
+
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
 (AS 1995 4954 4958; BBl 1994 I 1361).
@@ -680,10 +671,30 @@ seit 1. Okt. 1994 (SR 814.50).
 
 Energie
 
-Gesetz, so können sie bei ihren Kontrollen die zuständigen Polizeiorgane des Bundes beiziehen.32
-4 Die Kontrolle an der Grenze obliegt den Zollorganen.33
+Art. 39
+Kontrolle,
+Sicherungsmassnahmen
 
-Art. 39a34
+1 Die mit Kontrollaufgaben betrauten Personen sind befugt, jederzeit
+
+die Befolgung des Gesetzes und der darauf gestützten Vorschriften
+und Einzelverfügungen zu überprüfen; sie können zu diesem Zweck
+insbesondere Auskünfte, Meldungen und besondere Aufzeichnungen
+verlangen und Einsicht in alle vorhandenen Unterlagen nehmen; sie
+haben im Rahmen ihrer Aufgabe ungehinderten Zutritt zu allen Anlagen, Geschäftsräumlichkeiten und Lagern.
+2 Nötigenfalls kann die zuständige Stelle gefährliche Stoffe und Ein-
+
+richtungen beschlagnahmen und den Zutritt zu bestimmten Grundstücken, Gebäuden und einzelnen Räumlichkeiten vorübergehend
+sperren lassen sowie auf Kosten des Inhabers alle Schutzmassnahmen
+treffen oder treffen lassen, die dieser trotz Mahnung nicht innert Frist
+selbst ergreift.
+3 Die Kontrollorgane können die Polizei der Kantone und Gemeinden
+
+sowie die Untersuchungsorgane der Zollverwaltung zu ihren Kontrollen beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses
+Gesetz, so können sie bei ihren Kontrollen die zuständigen Polizeiorgane des Bundes beiziehen.34
+4 Die Kontrolle an der Grenze obliegt den Zollorganen.35
+
+Art. 39a36
 Amtshilfe in der
 Schweiz
 
@@ -691,23 +702,43 @@ Die zuständigen Bundesstellen sowie die Polizeiorgane der Kantone
 und Gemeinden können einander und den Aufsichtsbehörden Daten
 bekanntgeben, soweit dies für den Vollzug dieses Gesetzes notwendig
 ist.
+Art. 39b37
 
 Amtshilfe mit
 ausländischen
 Behörden
 
+34
+35
+36
+37
+
+12
+
 1 Die für Vollzug, Kontrolle, Deliktsverhütung oder Strafverfolgung
 
-Art. 39b35
 zuständigen Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie internationalen Organisationen und Gremien zusammenarbeiten und die Erhebungen koordinieren, soweit dies
 zum Vollzug dieses Gesetzes oder diesem Gesetz entsprechender ausländischer Vorschriften erforderlich ist und die ausländischen Behörden oder internationalen Organisationen beziehungsweise Gremien an
+
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
+(AS 1995 4954 4958; BBl 1994 I 1361).
+
+732.0
+
+Atomgesetz
+
 das Amtsgeheimnis oder eine entsprechende Verschwiegenheitspflicht
 gebunden sind.
-2 Sie können ausländische Behörden sowie internationale Organisatio-
+2 Sie können ausländische Behörden sowie internationale Organisa-
 
-nen oder Gremien namentlich um Herausgabe der erforderlichen Daten
-ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben
-über:
+tionen oder Gremien namentlich um Herausgabe der erforderlichen
+Daten ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben über:
 a.
 
 Beschaffenheit, Menge, Bestimmungs- und Verwendungsort,
@@ -729,27 +760,6 @@ die finanzielle Abwicklung des Geschäfts.
 nach Absatz 2 zugunsten des Auslandes auch von sich aus oder auf
 Ersuchen hin bekanntgeben, wenn die ausländische Behörde zusichert,
 dass die Daten:
-
-32
-33
-34
-35
-
-12
-
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Dez. 1995
-(AS 1995 4954 4958; BBl 1994 I 1361).
-
-732.0
-
-Atomgesetz
-
 a.
 
 nur für Zwecke bearbeitet werden, die diesem Gesetz entsprechen, und
@@ -759,12 +769,10 @@ b.
 nur dann in einem gerichtlichen Strafverfahren verwendet werden, wenn sie nachträglich nach den Bestimmungen über die
 internationale Rechtshilfe beschafft worden sind.
 
-4 Sie
+4 Sie können die Daten auch internationalen Organisationen oder Gre-
 
-können die Daten auch internationalen Organisationen oder
-Gremien unter den Voraussetzungen von Absatz 3 bekanntgeben,
-wobei auf das Erfordernis des Gegenrechts verzichtet werden kann.
-
+mien unter den Voraussetzungen von Absatz 3 bekanntgeben, wobei
+auf das Erfordernis des Gegenrechts verzichtet werden kann.
 5 Die Bestimmungen über die internationale Rechtshilfe in Strafsachen
 
 bleiben vorbehalten.
@@ -787,6 +795,12 @@ Mahnung nicht erfüllt.
 2 Die Rückerstattung kann insoweit nicht gefordert werden, als der
 
 Empfänger nachweisbar zur Zeit der Rückforderung nicht mehr bereichert ist, es sei denn:
+13
+
+732.0
+
+Energie
+
 a.
 
 er habe zur Erlangung des Beitrages vorsätzlich oder fahrlässig
@@ -803,23 +817,13 @@ c.
 er habe sich der Bereicherung entäussert, obwohl er mit der
 Rückforderung rechnen musste.
 
-3 ...36
-4 Die Ansprüche des Bundes verjähren mit Ablauf eines Jahres, nachdem die zuständigen Organe des Bundes vom Anspruch Kenntnis
+3 ...38
+4 Die Ansprüche des Bundes verjähren mit Ablauf eines Jahres, nach-
+
+dem die zuständigen Organe des Bundes vom Anspruch Kenntnis
 erlangt haben, spätestens jedoch innert fünf Jahren seit dem Entstehen
 des Anspruchs. Wird jedoch der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist
 vorsieht, so gilt diese.
-
-36
-
-Aufgehoben durch Anhang Ziff. 9 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts (SR 173.51).
-
-13
-
-732.0
-
-Energie
-
 5 Die Verjährung wird durch jede Einforderungshandlung unterbro-
 
 chen; sie ruht, solange der Pflichtige in der Schweiz nicht betrieben
@@ -832,16 +836,20 @@ Inkrafttreten
 Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes.
 
-2 Auf den gleichen Zeitpunkt wird der Bundesbeschluss vom 18. De-
+2 Auf
 
-zember 194637 über die Förderung der Forschung auf dem Gebiete der
-Atomenergie aufgehoben.
-Datum des Inkrafttretens: 1. Juli 196038
+den gleichen Zeitpunkt wird der Bundesbeschluss vom
+18. Dezember 194639 über die Förderung der Forschung auf dem
+Gebiete der Atomenergie aufgehoben.
+Datum des Inkrafttretens: 1. Juli 196040
 
-37
 38
+39
+40
 
 14
 
+Aufgehoben durch Anhang Ziff. 9 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts (SR 173.51).
 [BS 4 273]
 BRB vom 13. Juni 1960 (AS 1960 556)
