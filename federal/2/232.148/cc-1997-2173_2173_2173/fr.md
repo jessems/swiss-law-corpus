@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Règlement du 28 avril 1997 sur les taxes de l'Institut Fédéral de la Propriété Intellectuelle (IPI-RT)"
 short: "IPI-RT"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20020101-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Intellectuelle
 232.148
 
 (IPI-RT)
-du 28 avril 1997 (Etat le 2 octobre 2001)
+du 28 avril 1997 (Etat le 28 mai 2002)
 Approuvé par le Conseil fédéral le 17 septembre 1997
 
 L’Institut Fédéral de la Propriété Intellectuelle,
@@ -29,8 +29,9 @@ Art. 1
 
 Champ d’application
 
-Le présent règlement s’applique aux taxes que l’Institut Fédéral de la Propriété Intellectuelle (l’Institut) perçoit pour ses activités relevant de la souveraineté de l’Etat;
-les conventions internationales applicables sont réservées.
+Le présent règlement s’applique aux taxes que l’Institut Fédéral de la Propriété
+Intellectuelle (l’Institut) perçoit pour ses activités relevant de la souveraineté de
+l’Etat; les conventions internationales applicables sont réservées.
 Art. 2
 
 Montant des taxes
@@ -43,14 +44,6 @@ fédérale du 30 mars 19004 sur les dessins et modèles industriels, de la loi d
 2 En cas de demande particulière, l’Institut peut exiger une compensation, qu’il fixe
 en fonction du temps de travail effectif et des frais encourus.
 
-Art. 3
-
-Paiement
-
-1 Les taxes doivent être payées au plus tard à la date indiquée par l’Institut.
-2 Les dispositions de la loi du 9 octobre 19926 sur les topographies, de la loi du
-28 août 19927 sur la protection des marques, de la loi fédérale du 30 mars 19008 sur
-
 RO 1997 2173
 1
 RS 172.010.31
@@ -59,24 +52,28 @@ RS 231.2
 3
 RS 232.11
 4
-RS 232.12
+[RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
+ch. 9, 1995 1784 5050 annexe ch. 3]. Voir actuellement la LF du 5 oct. 2001 sur la
+protection des designs (RS 232.12).
 5
 RS 232.14
-6
-RS 231.2
-7
-RS 232.11
-8
-RS 232.12
 
 1
 
 232.148
 
+Art. 3
+
 Propriété industrielle
 
+Paiement
+
+1 Les taxes doivent être payées au plus tard à la date indiquée par l’Institut.
+2 Les dispositions de la loi du 9 octobre 19926 sur les topographies, de la loi du
+28 août 19927 sur la protection des marques, de la loi fédérale du 30 mars 19008 sur
 les dessins et modèles industriels, de la loi fédérale du 25 juin 19549 sur les brevets
 et des ordonnances s’y rapportant sont réservées.
+
 Art. 4
 
 Modes de paiement
@@ -115,12 +112,31 @@ l’Institut.
 bureau de poste suisse apposé sur le bulletin de versement, sur l’avis de virement ou
 sur le mandat, ou par toute autre preuve équivalente fournie par un bureau de poste
 suisse.
-3 Le 2e alinéa n’est pas applicable lorsqu’un ordre de paiement porte une date de
-valeur postérieure à la date indiquée par l’Institut (art. 3).
+3 L’al. 2 n’est pas applicable lorsqu’un ordre de paiement porte une date de valeur
+postérieure à la date indiquée par l’Institut (art. 3).
 4 Le paiement au moyen d’un chèque n’est valable que si celui-ci est honoré par la
 banque sur laquelle il est tiré.
 
+6
+7
+8
+
+9
+
+2
+
+RS 231.2
+RS 232.11
+[RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
+ch. 9, 1995 1784 5050 annexe ch. 3]. Voir actuellement la LF du 5 oct. 2001 sur la
+protection des designs (RS 232.12).
+RS 232.14
+
+Taxes de l’Institut Fédéral de la Propriété Intellectuelle
+
 Art. 6a10
+
+232.148
 
 Paiement par carte de crédit
 
@@ -133,22 +149,9 @@ carte de crédit, est inscrit au crédit d’un compte de l’Institut.
 de rembourser tout ou partie de la taxe à la société émettrice de la carte de crédit, le
 paiement est réputé non effectué. Si l’Institut accorde au débiteur un nouveau délai
 pour procéder au paiement de la taxe, il peut demander une taxe particulière pour
-
-9
-10
-
-2
-
-RS 232.14
-Introduit par le ch. I de l’O de l’IPI du 22 mai 2001, approuvée par le CF le 5 sept. 2001
-et en vigueur depuis le 1er janv. 2002 (RO 2001 2385).
-
-Taxes de l’Institut Fédéral de la Propriété Intellectuelle
-
-232.148
-
 travaux administratifs; cette dernière s’élèvera à 10 % du montant dû, mais à
 50 francs au moins.
+
 Art. 7
 
 Paiement effectué à temps
@@ -185,36 +188,43 @@ Dispositions transitoires
 1 Le montant et les modalités de paiement des taxes dues en raison d’un événement
 
 qui s’est produit avant l’entrée en vigueur du présent règlement sont réglés par l’ancien droit.
-2 Pour les taxes payées selon l’ancien droit au lieu du nouveau droit dans les six
-mois suivant l’entrée en vigueur du présent règlement, le délai de paiement est réputé observé si le solde à payer a été versé au plus tard à la date indiquée par l’Institut.
-3 Aucune taxe d’examen au sens de l’art. 61a de l’ordonnance du 19 octobre 197712
 
-sur les brevets (OBI) n’est due pour les demandes de brevets déposées avant l’entrée
-en vigueur de la modification du 25 octobre 199513 de ladite ordonnance. L’art. 71,
-al. 3, OBI, n’est pas applicable.
-
+10
 11
-12
-13
 
+Introduit par le ch. I de l’O de l’IPI du 22 mai 2001, approuvée par le CF le 5 sept. 2001
+et en vigueur depuis le 1er janv. 2002 (RO 2001 2385).
 Introduit par le ch. I de l’O de l’IPI du 15 mai 1999, approuvée par le CF le 11 août 1999
 et en vigueur depuis le 1er janv. 2000 (RO 1999 2632).
-RS 232.141
-RO 1995 5164. Cette modification est entrée en vigueur le 1er janv. 1996.
 
 3
 
 232.148
 
-Art. 10
-
 Propriété industrielle
+
+2 Pour les taxes payées selon l’ancien droit au lieu du nouveau droit dans les six
+mois suivant l’entrée en vigueur du présent règlement, le délai de paiement est
+réputé observé si le solde à payer a été versé au plus tard à la date indiquée par
+l’Institut.
+3 Aucune taxe d’examen au sens de l’art. 61a de l’ordonnance du 19 octobre 197712
+
+sur les brevets (OBI) n’est due pour les demandes de brevets déposées avant l’entrée
+en vigueur de la modification du 25 octobre 199513 de ladite ordonnance. L’art. 71,
+al. 3, OBI, n’est pas applicable.
+Art. 10
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 1998.
 
+12
+13
+
 4
+
+RS 232.141
+RO 1995 5164. Cette modification est entrée en vigueur le 1er janv. 1996.
 
 232.148
 
@@ -291,6 +301,15 @@ OPM
 
 200.–
 
+Art. 27
+
+OPM
+
+Taxes pour travaux administratifs en cas de
+restitution de la taxe de prolongation
+
+50.–
+
 Art. 33
 
 OPM
@@ -344,8 +363,9 @@ demandée en même temps
 
 Nouvelle teneur selon le ch. II de l’O de l’IPI du 15 mai 1999, approuvée par le CF le
 11 août 1999 (RO 1999 2632). Mise à jour selon le ch. II de l’O de l’IPI du 22 mai 2001,
-approuvée par le CF le 5 sept. 2001 et en vigueur depuis le 1er janv. 2002
-(RO 2001 2385).
+approuvée par le CF le 5 sept. 2001 (RO 2001 2385) et le ch. I de l’O de l’IPI du
+13 nov. 2001, approuvée par le CF le 8 mars 2002 et en vigueur depuis le 1er juillet 2002
+(RO 2002 1136).
 RS 232.11
 RS 232.111
 
@@ -367,21 +387,19 @@ PA
 
 Art. 41, al. 1
 
-17
-
-OPM
-
 Art. 38, al. 1
-
-OPM
-
 Art. 41, al. 2
-
-OPM
 
 Art. 41, al. 2
 
 Art. 41a
+
+17
+
+OPM
+
+OPM
+OPM
 
 OPM
 
@@ -494,121 +512,120 @@ Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
 232.148
 
-II. Taxes perçues en matière de dessins et modèles
+II. Taxes perçues en matière de designs
 Article
-
-Art. 10
-Art. 15, al. 2,
-ch. 2
-Art. 1, ch. 3
-Art. 20bis
-
-Art. 11
-Art. 8, al. 1
-Art. 20, al. 3
-Art. 21
-Art. 21bis
-
-Art. 13, al. 4
-
-Art. 13, al. 5
 
 Objet
 
-LDMI19
-LDMI
-ODMI20
-ODMI
+Art. 17, al. 1
 
-LDMI
-ODMI
-ODMI
-ODMI
-ODMI
+ODes19
 
-ODMI
+Taxe d’enregistrement
 
-ODMI
+Art. 19, al. 2
+Art. 17, al. 2,
+let. a
 
-Art. 11, al. 2
-Art. 14, al. 7,
-let. b
+LDes20
 
-LDMI
+– Taxe de base pour la première période de
+protection (1re à 5e années)
+– pour un design déposé isolément ou pour
+le premier design d’un dépôt multiple
+– pour chaque design supplémentaire d’un
+dépôt multiple
+mais au maximum
 
-Art. 21bis
+Art. 17, al. 2,
+let. b et al. 3
 
-ODMI
+Art. 17, al. 2,
+let. d et al. 3
 
-Art. 15, al. 2
+ODes
+
+ODes
+
+– Taxe de publication
+– représentations en noir et blanc (jusqu’à
+trois représentations)
+– pour chaque représentation supplémentaire
+– représentations en couleur (par représentation)
+
+Fr.
+
+200.–
+100.–
+700.–
+50.–
+20.–
+50.–
+
+– Taxe d’ajournement de la publication
+
+100.–
+
+– Taxe de description (par description)
+
+200.–
+
+ODes
+
+Art. 19, al. 4
+Art. 17, al. 2,
+let. c
+
+LDes
+
+Art. 21, al. 3
+
+ODes
+
+ODes
+Taxe de prolongation de la protection
+– pour les deuxième (6e à 10e années),
+troisième (11e à 15e années),
+quatrième (16e à 20e années) et
+cinquième périodes (21e à 25e années),
+par période de protection:
+– pour un design déposé isolément ou pour
+le premier design d’un dépôt multiple
+– pour chaque design supplémentaire d’un
+dépôt multiple
+mais au maximum
+
+200.–
+100.–
+700.–
+
+Art. 21, al. 3
+
+ODes
+
+– taxe additionnelle en cas de paiement postérieur au délai de protection
+
+200.–
+
+Art. 32, al. 2
+
+ODes
+
+Taxe de modification ou de rectification d’un
+enregistrement
+– pour chaque dépôt supplémentaire du même
+titulaire si la même modification ou
+rectification est demandée en même temps
+
+100.–
 
 19
 20
 
-ODMI
-
-ODMI
-
-Taxe de dépôt
-– pour la première période de protection
-(1re à 5e année)
-– pour un dessin ou modèle déposé isolément
-ou pour le premier dessin ou modèle d’un
-paquet
-– pour chaque dessin ou modèle supplémentaire contenu dans un paquet
-mais au maximum
-Taxe de prolongation de la protection
-– pour la deuxième (6e à 10e année) et
-la troisième période (11e à 15e année),
-par période
-– pour un dessin ou modèle déposé isolément
-ou pour le premier dessin ou modèle d’un
-paquet
-– pour chaque dessin ou modèle
-supplémentaire contenu dans un paquet
-mais au maximum
-Taxe d’enregistrement d’une modification
-concernant le droit à un dépôt de dessin
-ou de modèle, par dépôt
-– pour chaque dépôt supplémentaire du même
-titulaire si la même modification est
-demandée en même temps
-Taxe de changement de mandataire
-– pour chaque dépôt supplémentaire du
-même titulaire si la même modification est
-demandée en même temps
-Taxe de rétablissement
-– d’une demande de dépôt, d’un dépôt ou
-d’une demande de prolongation de la
-protection rejetée pour non-observation
-d’un délai
-– d’un dépôt tombé en déchéance faute de
-paiement à temps de la taxe due pour
-la prolongation de la protection
-Taxe de déclaration ultérieure relative aux
-droits d’un ayant cause
-
-Fr.
-
-120.–
-80.–
-520.–
-
-120.–
-80.–
-520.–
-
-100.–
-50.–
-100.–
 50.–
 
-200.–
-200.–
-100.–
-
-RS 232.12
 RS 232.121
+RS 232.12
 
 7
 
@@ -618,348 +635,84 @@ Propriété industrielle
 
 Article
 
-Art. 24, al. 1
-
-Art. 24, al. 1
-
-Art. 24, al. 1
-
-Art. 24, al. 2
-
-ODMI
-
-ODMI
-
-ODMI
-
-ODMI
-
 Objet
 
 Fr.
 
-Taxe de renseignement
-– par dépôt
-– montant minimum
-– renseignements par téléphone, la minute
+Art. 31, al. 2
 
-10.–
-100.–
-2.–
-
-Taxe pour les extraits du registre
-– pour chaque droit de protection pour lequel
-un extrait est demandé
-– pour chaque exemplaire supplémentaire du
-même extrait faisant l’objet de la même
-demande
-Taxe de consultation du dossier et des dépôts
-ouverts de dessins ou modèles
-– par dépôt
-– montant minimum
-
-100.–
-10.–
-
-10.–
-100.–
-
-Taxe d’établissement d’un document de priorité
-– pour chaque droit de protection pour lequel
-un document de priorité est demandé
-100.–
-– pour chaque exemplaire supplémentaire du
-même document faisant l’objet de la même
-demande
-10.–
-
-III. Taxes perçues en matière de brevets d’invention
-Article
-
-Art. 138, al. 1,
-let. b
-Art. 17a, al. 1,
-let. a
-Art. 21, al. 3bis,
-let. a
-Art. 47, let. b
-Art. 49, al. 1
-Art. 118, al. 1,
-let. a
-Art. 124, al. 1
-Art. 17a, al. 1,
-let. b
-Art. 21, al. 3bis,
-let. a
-21
-22
-
-8
-
-RS 232.14
-RS 232.141
-
-Objet
-
-Fr.
-
-Taxe de dépôt
-
-200.–
-
-Taxe de revendication
-pour chaque revendication à partir de
-la onzième
-
-50.–
-
-LBI21
-OBI22
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-
-Taxes de l’Institut Fédéral de la Propriété Intellectuelle
-
-232.148
-
-Article
-
-Objet
-
-Fr.
-
-Taxe de recherche
-
-1200.–
-
-Taxe d’examen préalable
-
-600.–
-
-Taxe d’examen
-
-500.–
-
-Annuités
-de la 5e année à compter du dépôt jusqu’à
-la 20e année à compter du dépôt,
-pour chaque année
-
-420.–
-
-– surtaxe
-
-200.–
-
-Art. 47, let. b
-Art. 49
-Art. 51, al. 4
-
-OBI
-OBI
-OBI
-
-Art. 139, al. 2
-Art. 17a, al. 2,
-let. a
-Art. 21, al. 3bis,
-let. b
-Art. 55, al. 1
-Art. 60, al. 1 et 3
-Art. 121
-Art. 125,
-al. 3 et 4
-
-LBI
-
-Art. 17a, al. 2,
-let. b
-Art. 21, al. 3bis,
-let. b
-Art. 61, al. 1
-Art. 17a, al. 1,
-let. c
-Art. 61a
-Art. 17a, al. 1,
-let. e
-Art. 18, al. 1
-Art. 18a, al. 3
-Art. 18b
-Art. 18c
-Art. 18d
-Art. 18, al. 3
-Art. 18a, al. 3
-Art. 18c , al. 3
-Art. 19a, al. 4
-Art. 118, al. 2
-Art. 130,
-al. 2 et 3
-
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-
-Art. 46a, al. 2
-
-LBI
+LDes
 
 Taxe de poursuite de la procédure
 
 200.–
 
-Art. 15, al. 2
+Art. 24, al. 4
 
-OBI
+ODes
 
-Taxe de réintégration en l’état antérieur
+Taxe pour la restitution des représentations et
+des exemplaires de designs
 
-500.–
+50.–
 
-Art. 37, al. 1
+Art. 13
 
-OBI
+ODes
 
-Taxe de rectification de la mention de
-l’inventeur
-
-100.–
-
-Art. 43a
-
-OBI
-
-Taxe d’établissement d’un document
-de priorité
+Taxe d’établissement d’un document de priorité
 – pour chaque droit de protection pour lequel
-un document de priorité est demandé
-
 100.–
-9
-
-232.148
-
-Propriété industrielle
-
-Article
-
-Objet
-
+un document de priorité est demandé
 – pour chaque exemplaire supplémentaire du
+10.–
 même document faisant l’objet de la même
 demande
 
-Fr.
+Art. 23, al. 5
+Art. 26, al. 3
 
-10.–
+ODes
+ODes
 
-Art. 63, al. 2
+Taxe de consultation du dossier et du registre
+– par dépôt
+– montant minimum
 
-OBI
+Art. 26, al. 3
 
-Taxe pour procédure d’examen accélérée
+ODes
 
-200.–
+Taxe pour les extraits du registre
+– pour chaque droit de protection pour lequel
+un extrait est demandé
+– pour chaque exemplaire supplémentaire du
+même extrait faisait l’objet de la même demande
 
-Art. 91, al. 1
+Art. 26, al. 3
 
-OBI
+ODes
 
 Taxe de renseignement
-– pour chaque demande de brevet ou de
-certificat, pour chaque brevet ou certificat
-sur lesquels, dans sa réponse à une
-demande de renseignement, l’Institut
-renseigne de son propre chef ou sur
-enquête
+– par dépôt
 – montant minimum
 – renseignements par téléphone, la minute
 
 10.–
 100.–
+100.–
+10.–
+
+10.–
+100.–
 2.–
 
-Art. 90, al. 1 et 3
-Art. 90, al. 7
-Art. 95, al. 1
+III. Taxes perçues en matière de brevets d’invention
+Article
 
-Art. 95, al. 2
+Objet
 
-Art. 96, al. 3
-Art. 104, al. 2
-Art. 105, al. 5
-Art. 106
-
-OBI
-OBI
-OBI
-
-OBI
-
-OBI
-OBI
-OBI
-OBI
-
-Taxe de consultation du dossier
-– en cas de consultation par la remise
-de copies
-
-200.–
-
-Taxe de consultation du registre des brevets
-– pour chaque demande de brevet,
-pour chaque brevet ou certificat
-– montant minimum
-
-10.–
-100.–
-
-Taxe pour un extrait du registre des brevets
-– pour chaque droit de protection pour lequel
-un extrait est demandé
-– pour chaque exemplaire supplémentaire du
-même extrait faisant l’objet de la même
-demande
-Taxe de traitement d’une déclaration
-de renonciation partielle
-Taxe de modification du dossier ou du
-registre
-– pour chaque demande de brevet, brevet, demande de certificat ou certificat supplémentaire du même titulaire si la même
-modification est demandée en même temps
-
-100.–
-
-100.–
-10.–
-500.–
-100.–
-
-50.–
+Fr.
 
 Art. 140h
 
@@ -996,7 +749,7 @@ Taxe de transmission
 
 100.–
 
-10
+8
 
 Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
@@ -1013,13 +766,13 @@ Fr.
 
 Art. 14, al. 2
 
-LTo23
+LTo21
 
 Taxe de dépôt
 
 Art. 12, al. 2
 
-OTo24
+OTo22
 
 Taxe de modification
 – par topographie
@@ -1100,16 +853,16 @@ Surtaxe pour les mandats urgents
 
 50.–
 
-23
-24
+21
+22
 
 RS 231.2
 RS 231.21
 
-11
+9
 
 232.148
 
-12
+10
 
 Propriété industrielle
