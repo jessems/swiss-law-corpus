@@ -1,0 +1,48 @@
+---
+jurisdiction: "SG"
+number: "331.512.1"
+title: "Regierungsbeschluss zum Tarifvertrag zwischen den Spitalregionen des Kantons St.Gallen und santésuisse - Die Schweizer Krankenversicherer betreffend Taxpunktwerte für nichtärztliche Beratungs- und Pflegeleistungen am Kantonsspital St.Gallen und an den Spitälern Rorschach, Altstätten, Grabs, Walenstadt, Linth, Wattwil, Flawil und Wil"
+lang: "de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/75598/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15060"
+format: "pdf"
+---
+
+331.512.1
+
+Regierungsbeschluss
+zum Tarifvertrag zwischen den Spitalregionen des Kantons St.Gallen
+und santésuisse – Die Schweizer Krankenversicherer betreffend
+Taxpunktwerte für nichtärztliche Beratungs- und Pflegeleistungen
+am Kantonsspital St.Gallen und an den Spitälern Rorschach,
+Altstätten, Grabs, Walenstadt, Linth, Wattwil, Flawil und Wil
+vom 27. April 2004 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19942
+als Beschluss:
+
+Art. 1.
+1 Der zwischen den Spitalregionen des Kantons St.Gallen und santésuisse –
+Die Schweizer Krankenversicherer abgeschlossene Tarifvertrag vom 13. April
+2004 betreffend Taxpunktwerte für nichtärztliche Beratungs- und
+Pflegeleistungen am Kantonsspital St.Gallen und an den Spitälern Rorschach,
+Altstätten, Grabs, Walenstadt, Linth, Wattwil, Flawil und Wil3 wird
+genehmigt.
+Art. 2.
+1 Dieser Beschluss wird ab 1. Januar 2004 angewendet.
+Art. 3.
+1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
+die Krankenversicherung4 Beschwerde an den Bundesrat erhoben werden.
+Der Präsident der Regierung:
+lic. iur. Hans Ulrich Stöckling
+Der Staatssekretär:
+lic. iur. Martin Gehrer
+
+1 Im Amtsblatt veröffentlicht am 3. Mai 2004, ABl 2004, 1047; in Vollzug
+ab 1. Januar 2004.
+2 SR 832.10.
+3 ABl 2004, 1048.
+4 SR 832.10.
