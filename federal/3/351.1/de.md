@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz, IRSG)"
 short: "IRSG"
 lang: "de"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20021101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 351.1
 
 (Rechtshilfegesetz, IRSG)
-vom 20. März 1981 (Stand am 29. Oktober 2002)
+vom 20. März 1981 (Stand am 22. Juli 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 103 und 114bis der Bundesverfassung1,2
@@ -54,11 +54,12 @@ d.
 die Vollstreckung ausländischer Strafentscheide (fünfter Teil).
 
 2 ...5
-3 Dieses Gesetz ist nur auf Strafsachen anwendbar, in denen nach dem Recht des ersuchenden Staates der Richter angerufen werden kann.
+3 Dieses Gesetz ist nur auf Strafsachen anwendbar, in denen nach dem Recht des
+
+ersuchenden Staates der Richter angerufen werden kann.
 4 Aus diesem Gesetz kann kein Anspruch auf zwischenstaatliche Zusammenarbeit in
 
 Strafsachen abgeleitet werden.
-
 AS 1982 846
 1
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 54 Abs. 1, 164 Abs. 1
@@ -84,8 +85,9 @@ Art. 1a6
 
 Begrenzung der Zusammenarbeit
 
-Bei der Anwendung dieses Gesetzes ist den Hoheitsrechten, der Sicherheit, der öffentlichen Ordnung oder anderen wesentlichen Interessen der Schweiz Rechnung zu
-tragen.
+Bei der Anwendung dieses Gesetzes ist den Hoheitsrechten, der Sicherheit, der
+öffentlichen Ordnung oder anderen wesentlichen Interessen der Schweiz Rechnung
+zu tragen.
 
 2. Abschnitt: Ausschluss von Ersuchen
 Art. 2
@@ -119,7 +121,8 @@ Art der Tat
 
 ist, die nach schweizerischer Auffassung vorwiegend politischen Charakter hat, eine
 Verletzung der Pflichten zu militärischen oder ähnlichen Dienstleistungen darstellt
-oder gegen die Landesverteidigung oder die Wehrkraft des ersuchenden Staats gerichtet erscheint.
+oder gegen die Landesverteidigung oder die Wehrkraft des ersuchenden Staats
+gerichtet erscheint.
 2 Die Einrede des politischen Charakters wird keinesfalls berücksichtigt, wenn die
 
 Tat:
@@ -136,16 +139,16 @@ a.
 
 auf die Ausrottung oder Unterdrückung einer Bevölkerungsgruppe aus Gründen ihrer Staatsangehörigkeit, Rasse, Religion oder ihrer ethnischen, sozialen
 oder politischen Zugehörigkeit gerichtet war;
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 SR 0.101
 SR 0.103.2
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -164,7 +167,8 @@ Abkommen vom 12. August 194912 und der Zusatzprotokolle13 darstellt.14
 
 3 Einem Ersuchen wird nicht entsprochen, wenn Gegenstand des Verfahrens eine Tat
 
-ist, die auf eine Verkürzung fiskalischer Abgaben gerichtet erscheint oder Vorschriften über währungs-, handels- oder wirtschaftspolitische Massnahmen verletzt. Jedoch kann einem Ersuchen um Rechtshilfe nach dem dritten Teil des Gesetzes entsprochen werden, wenn Gegenstand des Verfahrens ein Abgabebetrug ist.
+ist, die auf eine Verkürzung fiskalischer Abgaben gerichtet erscheint oder Vorschriften über währungs-, handels- oder wirtschaftspolitische Massnahmen verletzt.
+Jedoch kann einem Ersuchen um Rechtshilfe nach dem dritten Teil des Gesetzes entsprochen werden, wenn Gegenstand des Verfahrens ein Abgabebetrug ist.
 Art. 4
 
 Bagatellfälle15
@@ -190,7 +194,7 @@ oder die Vollstreckung nach schweizerischem Recht wegen absoluter Verjährung au
 
 2 Absatz 1 Buchstaben a und b gelten nicht, wenn der ersuchende Staat Gründe für
 
-eine Revision des rechtskräftigen Urteils im Sinne von Artikel 229 der Bundesstrafrechtspflege19 anführt.20
+eine Revision des rechtskräftigen Urteils im Sinne von Artikel 229 der Bundesstrafrechtspflege vom 15. Juni 193419 anführt.20
 12
 13
 14
@@ -203,19 +207,19 @@ eine Revision des rechtskräftigen Urteils im Sinne von Artikel 229 der Bundesst
 
 SR 0.518.12/.23/.42/.51
 SR 0.518.521/.522
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 SR 312.0
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 3
 
@@ -228,7 +232,9 @@ Art. 6
 Zusammentreffen von Ausschluss und Zulässigkeit der
 Zusammenarbeit
 
-1 Fällt die dem Verfolgten zur Last gelegte Tat unter mehrere schweizerische Strafbestimmungen, so darf dem Ersuchen nur für die Tatbestände entsprochen werden,
+1 Fällt die dem Verfolgten zur Last gelegte Tat unter mehrere schweizerische Straf-
+
+bestimmungen, so darf dem Ersuchen nur für die Tatbestände entsprochen werden,
 für die keine Ausschlussgründe bestehen und wenn gewährleistet ist, dass der ersuchende Staat die gestellten Bedingungen beachtet.
 2 Eine Zusammenarbeit ist unzulässig in Verfahren wegen einer Tat, die unter meh-
 
@@ -257,11 +263,12 @@ Gegenrecht gewährt. Das Bundesamt für Justiz21 des Eidgenössischen Justiz- un
 Polizeidepartements (Bundesamt) holt eine Zusicherung des Gegenrechts ein, wenn
 dies geboten erscheint.
 2 Das Gegenrecht ist insbesondere nicht erforderlich bei Zustellungen oder wenn die
-Ausführung eines Ersuchens
 
+Ausführung eines Ersuchens
 a.
 
-im Hinblick auf die Art der Tat oder die Notwendigkeit der Bekämpfung bestimmter Taten geboten erscheint;
+im Hinblick auf die Art der Tat oder die Notwendigkeit der Bekämpfung
+bestimmter Taten geboten erscheint;
 
 b.22 die Lage des Verfolgten oder die Aussichten für seine soziale Wiedereingliederung verbessern könnte; oder
 c.
@@ -278,8 +285,8 @@ zusichern.
 4
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -296,15 +303,15 @@ Schutz des Geheimbereichs
 
 Bei der Ausführung von Ersuchen richtet sich der Schutz des Geheimbereichs nach
 den Bestimmungen über das Zeugnisverweigerungsrecht. Für die Durchsuchung und
-die Versiegelung von Papieren gelten die Grundsätze des Artikels 69 des Bundesgesetzes über die Bundesstrafrechtspflege25.
+die Versiegelung von Papieren gelten die Grundsätze des Artikels 69 des Bundesgesetzes über die Bundesstrafrechtspflege vom 15. Juni 193425.
 Art. 1026
 Art. 11
 
 Gesetzliche Ausdrücke
 
-1 Verfolgter im Sinne dieses Gesetzes ist jede verdächtigte, in Strafuntersuchung ge-
+1 Verfolgter im Sinne dieses Gesetzes ist jede verdächtigte, in Strafuntersuchung
 
-zogene oder von einer Sanktion betroffene Person.27
+gezogene oder von einer Sanktion betroffene Person.27
 2 Sanktion ist jede Strafe oder Massnahme.
 
 2. Kapitel: Anwendbares Recht
@@ -312,18 +319,13 @@ Art. 12
 
 Im allgemeinen
 
-1 Wenn dieses Gesetz nichts anderes bestimmt, wenden die Bundesverwaltungsbe-
+1 Wenn
 
-hörden das Verwaltungsverfahrensgesetz28, die kantonalen Behörden die für sie geltenden Vorschriften sinngemäss an. Für Prozesshandlungen gilt das in Strafsachen
-massgebende Verfahrensrecht.
+dieses Gesetz nichts anderes bestimmt, wenden die Bundesverwaltungsbehörden das Verwaltungsverfahrensgesetz28, die kantonalen Behörden die für sie
+geltenden Vorschriften sinngemäss an. Für Prozesshandlungen gilt das in Strafsachen massgebende Verfahrensrecht.
 2 Die kantonalen und eidgenössischen Bestimmungen über den Stillstand von Fristen
 
 gelten nicht.29
-Art. 13
-
-Verjährungsunterbrechung. Strafantrag
-
-1 In Verfahren nach diesem Gesetz werden in der Schweiz als wirksam angesehen:
 
 23
 24
@@ -333,22 +335,27 @@ Verjährungsunterbrechung. Strafantrag
 28
 29
 
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Nov. 2002 (AS 2002
-3333 3334; BBl 2001 4687).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3333 3334; BBl 2001 4687).
 SR 0.343
 SR 312.0
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 SR 172.021
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 5
 
 351.1
+Art. 13
 
 Rechtshilfe
+
+Verjährungsunterbrechung. Strafantrag
+
+1 In Verfahren nach diesem Gesetz werden in der Schweiz als wirksam angesehen:
 
 a.
 
@@ -399,7 +406,6 @@ das Auslieferungsersuchen mit den dazugehörigen Unterlagen nicht fristgerecht s
 5 Beim Entscheid über die Herabsetzung oder Verweigerung der Entschädigung nach
 
 Absatz 4 sind die Möglichkeiten des Geschädigten, im ausländischen Staat Schadenersatz zu erhalten, mit in Betracht zu ziehen.33
-
 30
 31
 32
@@ -408,12 +414,12 @@ Absatz 4 sind die Möglichkeiten des Geschädigten, im ausländischen Staat Scha
 6
 
 SR 311.0
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -457,9 +463,10 @@ c.
 
 die Zulässigkeit schweizerischer Ersuchen (Art. 30 Abs. 1).
 
-4 Es kann die Durchführung eines Verfahrens ganz oder teilweise der Bundesbe-
+4 Es kann die Durchführung eines Verfahrens ganz oder teilweise der Bundesbehörde
 
-hörde übertragen, die bei Begehung der Tat in der Schweiz für die Ahndung zuständig wäre.
+übertragen, die bei Begehung der Tat in der Schweiz für die Ahndung zuständig
+wäre.
 5 Es kann auch über die Zulässigkeit der Rechtshilfe und die Ausführung gemäss
 
 Artikel 79a entscheiden.35
@@ -470,18 +477,17 @@ Gebot der raschen Erledigung
 1 Die zuständige Behörde erledigt die Ersuchen beförderlich. Sie entscheidet ohne
 
 Verzug.
-2 Sie informiert das Bundesamt auf dessen Ersuchen über den Stand des Verfahrens,
 
-die Gründe für eine allfällige Verzögerung und die erwogenen Massnahmen. Bei un34
+34
 35
 36
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 7
 
@@ -489,7 +495,10 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (A
 
 Rechtshilfe
 
-gerechtfertigter Verzögerung kann das Bundesamt bei der zuständigen Aufsichtsbehörde intervenieren.
+2 Sie informiert das Bundesamt auf dessen Ersuchen über den Stand des Verfahrens,
+
+die Gründe für eine allfällige Verzögerung und die erwogenen Massnahmen. Bei
+ungerechtfertigter Verzögerung kann das Bundesamt bei der zuständigen Aufsichtsbehörde intervenieren.
 3 Verweigert oder verzögert die zuständige Behörde ohne Grund den Erlass einer
 
 Verfügung, so kommt ihr Verhalten einem ablehnenden, anfechtbaren Entscheid
@@ -500,21 +509,24 @@ Vorläufige Massnahmen
 
 1 Auf ausdrückliches Ersuchen eines anderen Staates kann die zuständige Behörde
 
-vorläufige Massnahmen zur Erhaltung des bestehenden Zustandes, zur Wahrung bedrohter rechtlicher Interessen oder zur Sicherung gefährdeter Beweismittel anordnen,
-wenn ein in diesem Gesetz vorgesehenes Verfahren nicht offensichtlich unzulässig
-oder unzweckmässig erscheint.
-2 Ist Gefahr im Verzug und liegen ausreichende Angaben zur Beurteilung der Voraussetzungen vor, so können diese Massnahmen auch vom Bundesamt angeordnet
+vorläufige Massnahmen zur Erhaltung des bestehenden Zustandes, zur Wahrung
+bedrohter rechtlicher Interessen oder zur Sicherung gefährdeter Beweismittel anordnen, wenn ein in diesem Gesetz vorgesehenes Verfahren nicht offensichtlich unzulässig oder unzweckmässig erscheint.
+2 Ist Gefahr im Verzug und liegen ausreichende Angaben zur Beurteilung der Vor-
+
+aussetzungen vor, so können diese Massnahmen auch vom Bundesamt angeordnet
 werden, sobald ein Ersuchen angekündigt ist. Diese Massnahmen werden aufgehoben, wenn der ausländische Staat nicht innert der gesetzten Frist das Ersuchen einreicht.
 3 Beschwerden gegen Entscheide nach diesem Artikel haben keine aufschiebende
-Wirkung.
 
+Wirkung.
 Art. 18a38
 
 Überwachung des Post- und Fernmeldeverkehrs
 
-1 Das Bundesamt kann auf ausdrückliches Ersuchen eines anderen Staates zur Er-
+1 Das
 
-mittlung des Aufenthaltes des Verfolgten eine Überwachung des Post- und Fernmeldeverkehrs anordnen.
+Bundesamt kann auf ausdrückliches Ersuchen eines anderen Staates zur
+Ermittlung des Aufenthaltes des Verfolgten eine Überwachung des Post- und Fernmeldeverkehrs anordnen.
+
 2 Zur Leistung anderer Rechtshilfe kann die mit dem Ersuchen befasste Behörde des
 
 Bundes oder des Kantons die Überwachung des Post- und Fernmeldeverkehrs anordnen.
@@ -536,8 +548,8 @@ Vorzug gegeben werden das die bessere soziale Wiedereingliederung erwarten läss
 
 8
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 6. Okt. 2000 betreffend die Überwachung
 des Post- und Fernmeldeverkehrs, in Kraft seit 1. Jan. 2002 (SR 780.1).
 SR 780.1
@@ -550,10 +562,10 @@ Art. 20
 
 Aussetzung des Strafverfahrens oder des Strafvollzuges
 
-1 Auf Antrag des Bundesamtes kann die zuständige Behörde einstweilen davon ab-
+1 Auf
 
-sehen, gegen den im Ausland Verfolgten wegen einer andern Tat ein Strafverfahren
-durchzuführen oder eine Sanktion zu vollziehen, wenn
+Antrag des Bundesamtes kann die zuständige Behörde einstweilen davon
+absehen, gegen den im Ausland Verfolgten wegen einer andern Tat ein Strafverfahren durchzuführen oder eine Sanktion zu vollziehen, wenn
 a.
 
 die in der Schweiz verwirkte Sanktion gegenüber der im Ausland zu erwartenden nicht wesentlich ins Gewicht fällt oder
@@ -606,8 +618,8 @@ Interessen erfordert, bei der Durchführung der Rechtshilfehandlung einen Rechts
 durch ihn vertreten lassen.
 40
 
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 9
 
@@ -618,7 +630,8 @@ Rechtshilfe
 3 Personen, gegen die sich das ausländische Strafverfahren richtet, können Verfü-
 
 gungen nur anfechten, wenn eine Rechtshilfemassnahme sie persönlich und direkt
-betrifft und sie ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben.41
+betrifft und sie ein schutzwürdiges Interesse an deren Aufhebung oder Änderung
+haben.41
 4 Die Beschwerde gegen einen Entscheid, der in Anwendung dieses Gesetzes ergan-
 
 gen ist, hat keine aufschiebende Wirkung. Ausgenommen sind Beschwerden gegen
@@ -651,12 +664,16 @@ Verwaltungsgerichtsbeschwerde
 
 1 Verfügungen erstinstanzlicher Bundes- oder letztinstanzlicher kantonaler Behörden
 
-unterliegen, soweit das Gesetz nichts anderes bestimmt, der Verwaltungsgerichtsbeschwerde unmittelbar an das Bundesgericht (Art. 97-114 OG).
+unterliegen, soweit das Gesetz nichts anderes bestimmt, der Verwaltungsgerichtsbeschwerde unmittelbar an das Bundesgericht (Art. 97–114 OG).
 2 Gegen ein schweizerisches Ersuchen an einen anderen Staat ist die Beschwerde nur
+
 zulässig, wenn dieser um Übernahme der Strafverfolgung oder der Urteilsvollstreckung ersucht wird. In diesem Fall ist einzig der Verfolgte, der seinen gewöhnlichen
 Aufenthalt in der Schweiz hat, beschwerdeberechtigt.45
-3 Das Bundesamt kann gegen Verfügungen einer letztinstanzlichen kantonalen Behörde Beschwerde erheben. Der kantonalen Behörde steht gegen den Entscheid des
-Bundesamtes, kein Ersuchen zu stellen, die Beschwerde zu.
+3 Das
+
+Bundesamt kann gegen Verfügungen einer letztinstanzlichen kantonalen
+Behörde Beschwerde erheben. Der kantonalen Behörde steht gegen den Entscheid
+des Bundesamtes, kein Ersuchen zu stellen, die Beschwerde zu.
 
 41
 42
@@ -666,23 +683,25 @@ Bundesamtes, kein Ersuchen zu stellen, die Beschwerde zu.
 
 10
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
 Rechtshilfegesetz
 
-4 Mit der Beschwerde kann auch die unzulässige oder offensichtlich unrichtige An-
+4 Mit
 
-wendung fremden Rechts gerügt werden.
+der Beschwerde kann auch die unzulässige oder offensichtlich unrichtige
+Anwendung fremden Rechts gerügt werden.
+
 5 ...46
 6 Das Bundesgericht ist nicht an die Begehren der Parteien gebunden.
 
@@ -690,9 +709,7 @@ Art. 2647
 
 Verwaltungsbeschwerde
 
-Verfügungen des Departements nach Artikel 17 Absatz 1 unterliegen der Beschwerde an den Bundesrat. Verfügungen des Bundesamtes nach Artikel 17 Absatz 3
-unterliegen der Verwaltungsbeschwerde an das Departement; dieses entscheidet
-endgültig.
+Verfügungen des Departements nach Artikel 17 Absatz 1 unterliegen der Beschwerde an den Bundesrat. Verfügungen des Bundesamtes nach Artikel 17 Absatz 3 unterliegen der Verwaltungsbeschwerde an das Departement; dieses entscheidet endgültig.
 
 4. Kapitel: Zwischenstaatliches Verfahren
 Art. 27
@@ -703,9 +720,9 @@ Allgemeine Vorschriften für Ersuchen
 
 Verfahrensvorschriften der anderen Teile dieses Gesetzes bleiben vorbehalten.48
 2 Ausländische Ersuchen sind unmittelbar an das Bundesamt zu richten.
-3 Ersuchen, die an eine unzuständige Behörde gerichtet sind, werden von Amtes we-
+3 Ersuchen, die an eine unzuständige Behörde gerichtet sind, werden von Amtes
 
-gen weitergeleitet. Die ersuchende Stelle ist zu verständigen.
+wegen weitergeleitet. Die ersuchende Stelle ist zu verständigen.
 4 Ersuchen im Zusammenhang mit einem Haftfall sind ohne Verzug zu behandeln.
 5 Nichtannahme oder Ablehnung eines Ersuchens sind zu begründen.
 
@@ -736,24 +753,26 @@ das Strafverfahren richtet.
 
 3 Für die rechtliche Beurteilung der Tat sind beizufügen:
 
-a.
-
 46
 47
 48
 
-eine kurze Darstellung des wesentlichen Sachverhalts, ausgenommen bei Zustellungsersuchen;
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 11
 
 351.1
 
 Rechtshilfe
+
+a.
+
+eine kurze Darstellung des wesentlichen Sachverhalts, ausgenommen bei
+Zustellungsersuchen;
 
 b.49 der Wortlaut der am Tatort anwendbaren Vorschriften, ausgenommen bei
 Rechtshilfeersuchen nach dem dritten Teil dieses Gesetzes.
@@ -762,9 +781,10 @@ Rechtshilfeersuchen nach dem dritten Teil dieses Gesetzes.
 
 italienischer Sprache oder mit Übersetzung in eine dieser Sprachen einzureichen.
 Übersetzungen müssen amtlich als richtig bescheinigt sein.
-6 Entspricht ein Ersuchen den formellen Anforderungen nicht, so kann verlangt werden, dass es verbessert oder ergänzt wird; die Anordnung vorläufiger Massnahmen
-wird dadurch nicht berührt.
+6 Entspricht ein Ersuchen den formellen Anforderungen nicht, so kann verlangt wer-
 
+den, dass es verbessert oder ergänzt wird; die Anordnung vorläufiger Massnahmen
+wird dadurch nicht berührt.
 Art. 29
 
 Übermittlung
@@ -773,9 +793,9 @@ Art. 29
 
 Staates entgegennehmen.
 2 Für vorläufige Massnahmen oder in dringenden Fällen kann die Vermittlung der
+
 Internationalen Kriminal-Polizeilichen Organisation (IKPO-Interpol) in Anspruch
 genommen oder ein Doppel des schriftlichen Ersuchens unmittelbar der zur Ausführung zuständigen Behörde übermittelt werden.
-
 Art. 30
 
 Schweizerische Ersuchen
@@ -788,28 +808,29 @@ ten, denen sie selbst nach diesem Gesetz nicht entsprechen könnten.
 Vollstreckung ist das Bundesamt zuständig; es handelt auf Antrag der kantonalen
 Behörde.
 3 Bedingungen, die der ersuchte Staat an die Ausführung eines Ersuchens knüpft,
+
 sind von den schweizerischen Behörden zu beachten.
 4 Das Bundesamt kann von einem Ersuchen absehen, wenn die Bedeutung der Tat
-die Durchführung des Verfahrens nicht rechtfertigt.
 
+die Durchführung des Verfahrens nicht rechtfertigt.
 Art. 31
 
 Kosten
 
 1 Ausländische Ersuchen werden in der Regel unentgeltlich ausgeführt.
 2 Der Bundesrat bestimmt die Voraussetzungen, unter denen die Kosten ganz oder
+
 teilweise dem ersuchenden Staat in Rechnung gestellt werden können.
 3 Die Kosten für ein schweizerisches Ersuchen, die einem anderen Staat erstattet
 
 werden, gegen zu Lasten des Verfahrens, das zu dem Ersuchen Anlass gegeben hat.
 4 Der Bundesrat regelt die Kostenteilung zwischen Bund und Kantonen.
-
 49
 
 12
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -830,8 +851,9 @@ Personen unter 20 Jahren
 
 1 Kinder und Jugendliche im Sinne des Schweizerischen Strafgesetzbuches50, deren
 
-Auslieferung verlangt wird, sollen nach Möglichkeit durch die Jugendbehörden zurückgeführt werden. Das gilt auch für Personen im Alter von 18–20 Jahren, wenn die
-Auslieferung ihre Entwicklung oder ihre soziale Wiedereingliederung gefährden
+Auslieferung verlangt wird, sollen nach Möglichkeit durch die Jugendbehörden
+zurückgeführt werden. Das gilt auch für Personen im Alter von 18–20 Jahren, wenn
+die Auslieferung ihre Entwicklung oder ihre soziale Wiedereingliederung gefährden
 könnte.
 2 Die Rückführung hat die Wirkungen einer Auslieferung.
 
@@ -845,7 +867,8 @@ Auslieferungsdelikte
 a.
 
 nach dem Recht sowohl der Schweiz als auch des ersuchenden Staates mit
-einer freiheitsbeschränkenden Sanktion im Höchstmass von mindestens einem Jahr oder mit einer schwereren Sanktion bedroht ist und
+einer freiheitsbeschränkenden Sanktion im Höchstmass von mindestens
+einem Jahr oder mit einer schwereren Sanktion bedroht ist und
 
 b.
 
@@ -864,7 +887,6 @@ Sonderfälle
 
 barkeit unterliegt, ausgeliefert werden, wenn besondere Umstände, namentlich die
 Möglichkeit der besseren sozialen Wiedereingliederung, dies rechtfertigen.
-
 50
 51
 52
@@ -873,8 +895,8 @@ Möglichkeit der besseren sozialen Wiedereingliederung, dies rechtfertigen.
 
 SR 311.0
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-Ausdruck gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 SR 321.0
 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG-SR 171.11).
 
@@ -884,26 +906,32 @@ Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG-SR 171.11).
 
 Rechtshilfe
 
-2 Ist eine von mehreren strafbaren Handlungen ein Auslieferungsdelikt (Art. 35
-Abs. 1), so kann für alle ausgeliefert werden.
+2 Ist
 
+eine von mehreren strafbaren Handlungen ein Auslieferungsdelikt (Art. 35
+Abs. 1), so kann für alle ausgeliefert werden.
 Art. 37
 
 Ablehnung
 
 1 Die Auslieferung kann abgelehnt werden, wenn die Schweiz die Verfolgung der
 
-Tat oder die Vollstreckung des ausländischen Strafentscheides übernehmen kann
-und dies im Hinblick auf die soziale Wiedereingliederung des Verfolgten angezeigt
+Tat oder die Vollstreckung des ausländischen Strafentscheides übernehmen kann und
+dies im Hinblick auf die soziale Wiedereingliederung des Verfolgten angezeigt
 erscheint.
-2 Die Auslieferung wird abgelehnt, wenn dem Ersuchen ein Abwesenheitsurteil zugrundeliegt und im vorausgegangenen Verfahren nicht die Mindestrechte der Verteidigung gewahrt worden sind, die anerkanntermassen jedem einer strafbaren Handlung Beschuldigten zustehen; ausgenommen sind Fälle, in denen der ersuchende
+2 Die
+
+Auslieferung wird abgelehnt, wenn dem Ersuchen ein Abwesenheitsurteil
+zugrundeliegt und im vorausgegangenen Verfahren nicht die Mindestrechte der Verteidigung gewahrt worden sind, die anerkanntermassen jedem einer strafbaren Handlung Beschuldigten zustehen; ausgenommen sind Fälle, in denen der ersuchende
 Staat eine als ausreichend erachtete Zusicherung gibt, dem Verfolgten das Recht auf
 ein neues Gerichtsverfahren zu gewährleisten, in dem die Rechte der Verteidigung
 gewahrt werden.55
-3 Die Auslieferung wird auch abgelehnt, wenn der ersuchende Staat keine Gewähr
-bietet, dass der Verfolgte im ersuchenden Staat nicht zum Tode verurteilt oder dass
-eine bereits verhängte Todesstrafe nicht vollstreckt wird oder der Verfolgte nicht einer Behandlung unterworfen wird, die seine körperliche Integrität beeinträchtigt.56
 
+3 Die Auslieferung wird auch abgelehnt, wenn der ersuchende Staat keine Gewähr
+
+bietet, dass der Verfolgte im ersuchenden Staat nicht zum Tode verurteilt oder dass
+eine bereits verhängte Todesstrafe nicht vollstreckt wird oder der Verfolgte nicht
+einer Behandlung unterworfen wird, die seine körperliche Integrität beeinträchtigt.56
 Art. 38
 
 Bedingungen
@@ -913,14 +941,17 @@ Bedingungen
 chende Staat:
 a.
 
-ihn nicht wegen einer vor der Auslieferung begangenen Handlung, für welche die Auslieferung nicht bewilligt wurde, verfolgt oder bestraft oder an einen dritten Staat weiterliefert;
+ihn nicht wegen einer vor der Auslieferung begangenen Handlung, für welche die Auslieferung nicht bewilligt wurde, verfolgt oder bestraft oder an
+einen dritten Staat weiterliefert;
 
 b.57 ihn nicht aus einem anderen vor der Auslieferung eingetretenen Grund in
 seiner persönlichen Freiheit einschränkt;
 c.58 ihn nicht vor ein Ausnahmegericht stellt; und ausserdem
 d.
 
-den schweizerischen Behörden auf Verlangen eine amtlich als richtig bescheinigte Abschrift des Entscheides übermittelt, der das Strafverfahren abschliesst.
+den schweizerischen Behörden auf Verlangen eine amtlich als richtig
+bescheinigte Abschrift des Entscheides übermittelt, der das Strafverfahren
+abschliesst.
 
 2 Die Bedingungen nach Absatz 1 Buchstaben a und b entfallen:
 
@@ -939,14 +970,14 @@ b.
 
 wenn der Ausgelieferte:
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -963,8 +994,9 @@ Verlassen dieses Gebiets dorthin zurückgekehrt ist; oder
 von einem dritten Staat zurückgebracht worden ist.59
 Ausdehnung
 
-Wird der Ausgelieferte weiterer strafbarer Handlungen bezichtigt, so kann dem Staat,
-an den er ausgeliefert wurde, auf erneutes Ersuchen gestattet werden, auch diese Taten zu ahnden.
+Wird der Ausgelieferte weiterer strafbarer Handlungen bezichtigt, so kann dem
+Staat, an den er ausgeliefert wurde, auf erneutes Ersuchen gestattet werden, auch
+diese Taten zu ahnden.
 Art. 40
 
 Ersuchen mehrerer Staaten
@@ -975,7 +1007,8 @@ Staat ausgeliefert, auf dessen Hoheitsgebiet die Tat begangen worden ist oder da
 Schwergewicht ihrer Ausführung liegt.
 2 Wird die Auslieferung von mehreren Staaten wegen verschiedener Handlungen
 
-verlangt, so ist unter Berücksichtigung alter Umstände zu entscheiden, wobei insbesondere die Schwere der strafbaren Handlungen der Tatort, die Reihenfolge des Eingangs der Ersuchen, die Staatsangehörigkeit des Verfolgten, die bessere soziale
+verlangt, so ist unter Berücksichtigung alter Umstände zu entscheiden, wobei insbesondere die Schwere der strafbaren Handlungen der Tatort, die Reihenfolge des
+Eingangs der Ersuchen, die Staatsangehörigkeit des Verfolgten, die bessere soziale
 Wiedereingliederung und die Möglichkeit der Auslieferung an einen anderen Staat in
 Betracht fallen.
 
@@ -987,7 +1020,8 @@ Unterlagen des Ersuchens
 
 Ausser den Unterlagen nach Artikel 28 Absatz 3 sind dem Ersuchen beizufügen: die
 Urschrift oder eine amtlich als richtig bescheinigte Wiedergabe eines vollstreckbaren
-Strafentscheides, eines Haftbefehls oder einer anderen, nach den Vorschriften des ersuchenden Staates ausgestellten Urkunde mit gleicher Rechtswirkung.
+Strafentscheides, eines Haftbefehls oder einer anderen, nach den Vorschriften des
+ersuchenden Staates ausgestellten Urkunde mit gleicher Rechtswirkung.
 Art. 42
 
 Fahndungs- und Festnahmeersuchen
@@ -1006,13 +1040,12 @@ b.
 
 die Absicht der zuständigen Behörde, ein Auslieferungsersuchen zu stellen.
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 15
 
 351.1
-
 Art. 43
 
 Rechtshilfe
@@ -1047,18 +1080,18 @@ Art. 46
 Vollzugsmeldung. Dauer der Massnahmen
 
 1 Festnahme und Sicherstellung werden dem Bundesamt gemeldet.
-2 Sie bleiben bis zum Entscheid über die Auslieferungshaft aufrechterhalten, läng-
+2 Sie bleiben bis zum Entscheid über die Auslieferungshaft aufrechterhalten, längs-
 
-stens jedoch bis zum dritten Werktag nach der Festnahme.
+tens jedoch bis zum dritten Werktag nach der Festnahme.
 
 3. Abschnitt: Auslieferungshaft und Sicherstellung
 Art. 47
 
 Haftbefehl und andere Verfügungen
 
-1 Das Bundesamt erlässt einen Auslieferungshaftbefehl. Es kann davon absehen, na-
+1 Das Bundesamt erlässt einen Auslieferungshaftbefehl. Es kann davon absehen,
 
-mentlich wenn der Verfolgte:
+namentlich wenn der Verfolgte:
 a.
 
 voraussichtlich sich der Auslieferung nicht entzieht und die Strafuntersuchung nicht gefährdet oder
@@ -1069,14 +1102,15 @@ ohne Verzug nachweisen kann, dass er zur Zeit der Tat nicht am Tatort war.
 
 2 Ist der Verfolgte nicht hafterstehungsfähig oder rechtfertigen es andere Gründe, so
 
-kann das Bundesamt anstelle der Haft andere Massnahmen zu seiner Sicherung anordnen.
+kann das Bundesamt anstelle der Haft andere Massnahmen zu seiner Sicherung
+anordnen.
 
 60
 
 16
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -1111,7 +1145,8 @@ eines Rechtsbeistandes.
 
 2 Gegen diese Verfügungen kann innert zehn Tagen ab der schriftlichen Eröffnung
 
-des Auslieferungshaftbefehls Beschwerde bei der Anklagekammer des Bundesgerichts geführt werden.61 Die Artikel 214ff. des Bundesgesetzes über die Bundesstrafrechtspflege62 gelten sinngemäss.
+des Auslieferungshaftbefehls Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts geführt werden. Die Artikel 214–219 des Bundesgesetzes vom 15. Juni
+193461 über die Bundesstrafrechtspflege gelten sinngemäss.62
 Art. 49
 
 Vollzug
@@ -1132,44 +1167,42 @@ Aufhebung der Haft
 rungsersuchen und die dazugehörigen Unterlagen nicht bei ihm eingetroffen sind.64
 Diese Frist kann aus besonderen Gründen bis auf 40 Tage verlängert werden.
 2 Befindet sich der Verfolgte bereits in Haft, so beginnt die Frist mit der Versetzung
-
 in die Auslieferungshaft.
-3 Die Auslieferungshaft kann in jedem Stande des Verfahrens ausnahmsweise aufge-
+3 Die Auslieferungshaft kann in jedem Stande des Verfahrens ausnahmsweise auf-
 
-hoben werden, wenn dies nach den Umständen angezeigt erscheint. Der Verfolgte
+gehoben werden, wenn dies nach den Umständen angezeigt erscheint. Der Verfolgte
 kann jederzeit ein Haftentlassungsgesuch einreichen.
+4 Im übrigen gelten für die Haftentlassung sinngemäss die Artikel 53–60 des Bundes-
 
+gesetzes über die Bundesstrafrechtspflege vom 15. Juni 193465.
 61
 62
 63
 64
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
 SR 312.0
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Anhang Ziff. 13 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (SR 173.71).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 17
 
 351.1
+Art. 51
 
 Rechtshilfe
 
-4 Im übrigen gelten für die Haftentlassung sinngemäss die Artikel 53-60 des Bundes-
-
-gesetzes über die Bundesstrafrechtspflege65 .
-Art. 51
-
 Fortsetzung und Erneuerung der Haft
 
-1 Gehen Ersuchen und Unterlagen rechtzeitig ein und ist die Auslieferung nicht of-
+1 Gehen Ersuchen und Unterlagen rechtzeitig ein und ist die Auslieferung nicht
 
-fensichtlich unzulässig, so bleibt die Haft ohne besondere Verfügung während des
+offensichtlich unzulässig, so bleibt die Haft ohne besondere Verfügung während des
 ganzen Verfahrens aufrechterhalten.
 2 Wurde der Verfolgte freigelassen, kann die Auslieferungshaft erneut angeordnet
+
 werden.
 
 4. Abschnitt: Vorbereitung des Auslieferungsentscheides
@@ -1183,13 +1216,14 @@ nem Rechtsbeistand vorgelegt. Bei der Eröffnung des Auslieferungshaftbefehls st
 die kantonale Behörde fest, ob der Verfolgte mit der im Ersuchen bezeichneten Person identisch ist. Sie erklärt ihm die Voraussetzungen der Auslieferung sowie der
 vereinfachten Auslieferung und weist ihn auf sein Recht hin, Beschwerde zu erheben, einen Beistand seiner Wahl zu bestellen oder sich amtlich verbeiständen zu lassen.66
 2 Der Verfolgte wird kurz über seine persönlichen Verhältnisse, insbesondere seine
+
 Staatsangehörigkeit und seine Beziehungen zum ersuchenden Staat, einvernommen
 und befragt, ob und aus welchen Gründen er Einwendungen gegen den Haftbefehl
 oder gegen seine Auslieferung erhebe. Sein Rechtsbeistand kann dabei mitwirken.
 3 Soll der Ausgelieferte wegen weiterer Taten verfolgt oder an einen dritten Staat
+
 weitergeliefert werden, so veranlasst das Bundesamt, dass er im Sinne von Absatz 2
 durch eine Justizbehörde des ersuchenden Staates zu Protokoll einvernommen wird.
-
 Art. 53
 
 Alibibeweis
@@ -1198,21 +1232,9 @@ Alibibeweis
 
 Tatort war, so nimmt das Bundesamt die gebotenen Abklärungen vor.
 2 In klaren Fällen wird die Auslieferung verweigert. Andernfalls wird der ersuchende
-Staat unter Vorlage der entlastenden Beweise aufgefordert, innert kurzer Frist zu erklären, ob er das Ersuchen aufrechterhalten will.
 
-65
-66
-
-18
-
-SR 312.0
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-351.1
-
-Rechtshilfegesetz
-
+Staat unter Vorlage der entlastenden Beweise aufgefordert, innert kurzer Frist zu
+erklären, ob er das Ersuchen aufrechterhalten will.
 Art. 5467
 
 Vereinfachte Auslieferung
@@ -1221,6 +1243,22 @@ Vereinfachte Auslieferung
 
 des Auslieferungsverfahrens verzichtet, so bewilligt das Bundesamt die Übergabe,
 wenn keine besonderen Bedenken bestehen.
+65
+66
+67
+
+18
+
+SR 312.0
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+351.1
+
+Rechtshilfegesetz
+
 2 Der Verzicht kann widerrufen werden, solange das Bundesamt die Übergabe nicht
 
 bewilligt hat.
@@ -1237,7 +1275,8 @@ Zuständigkeit
 1 Das Bundesamt entscheidet über die Auslieferung des Verfolgten sowie über die
 
 Aushändigung der beschlagnahmten Gegenstände und Vermögenswerte, nachdem es
-dem Verfolgten und dem Dritten, der sich der Sachauslieferung widersetzt, eine angemessene Frist zur Stellungnahme eingeräumt hat.68
+dem Verfolgten und dem Dritten, der sich der Sachauslieferung widersetzt, eine
+angemessene Frist zur Stellungnahme eingeräumt hat.68
 2 Macht der Verfolgte geltend, er werde eines politischen Deliktes bezichtigt, oder
 
 ergeben sich bei der Instruktion ernsthafte Gründe für den politischen Charakter der
@@ -1260,26 +1299,10 @@ ausdrücklich den sofortigen Vollzug verlangt oder
 
 b.
 
-nicht innert fünf Tagen nach Eröffnung der Verfügung erklärt, er wolle Beschwerde erheben.
+nicht innert fünf Tagen nach Eröffnung der Verfügung erklärt, er wolle
+Beschwerde erheben.
 
 2 Wird die Auslieferung abgelehnt, so hebt das Bundesamt die Auslieferungshaft auf.
-
-67
-68
-69
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-19
-
-351.1
-
-Rechtshilfe
 
 Art. 57
 
@@ -1289,6 +1312,20 @@ Auslieferung
 
 kantonalen Behörden.
 2 Es teilt dem ersuchenden Staat den Entscheid, sowie Ort und Zeit des Vollzugs mit.
+
+68
+69
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+19
+
+351.1
+
+Rechtshilfe
 
 Art. 58
 
@@ -1326,11 +1363,12 @@ b.
 aus der strafbaren Handlung herrühren.
 
 2 Macht ein Dritter, der gutgläubig Rechte erworben hat, eine Behörde oder der in
+
 der Schweiz wohnhafte Geschädigte Rechte an den Gegenständen oder Vermögenswerten geltend, die als Beweismittel dienen können, so werden diese nur ausgehändigt, wenn der ersuchende Staat deren kostenlose Rückgabe nach Abschluss seines
 Verfahrens zusichert.
 3 Gegenstände oder Vermögenswerte, die aus der strafbaren Handlung herrühren,
-umfassen:
 
+umfassen:
 a.
 
 Gegenstände, mit denen die strafbare Handlung begangen wurde;
@@ -1347,22 +1385,17 @@ waren, die strafbare Handlung zu veranlassen oder zu belohnen, sowie deren
 Ersatzwert.
 
 4 Gegenstände oder Vermögenswerte, die aus der strafbaren Handlung herrühren,
-können in der Schweiz zurückbehalten werden, wenn:
 
-a.
+können in der Schweiz zurückbehalten werden, wenn:
 
 70
 
 20
 
+a.
+
 der Geschädigte seinen gewöhnlichen Aufenthalt in der Schweiz hat und sie
 ihm zurückzugeben sind;
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-351.1
-
-Rechtshilfegesetz
 
 b.
 
@@ -1373,9 +1406,16 @@ c.
 eine an der strafbaren Handlung nicht beteiligte Person, deren Ansprüche
 vom ersuchenden Staat nicht sichergestellt sind, glaubhaft macht, sie habe an
 diesen Gegenständen oder Vermögenswerten in der Schweiz oder, sofern sie
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+351.1
+
+Rechtshilfegesetz
+
 ihren gewöhnlichen Aufenthalt in der Schweiz hat, im Ausland gutgläubig
 Rechte erworben.
-
 5 Gegenstände oder Vermögenswerte nach Absatz 1 können ebenfalls in der Schweiz
 
 zurückbehalten werden, solange sie für ein in der Schweiz hängiges Strafverfahren
@@ -1397,8 +1437,9 @@ c.
 die Berechtigung des Anspruchs von einer schweizerischen Gerichtsbehörde
 anerkannt wurde.
 
-7 Die Sachauslieferung ist unabhängig vom Vollzug der Auslieferung des Verfolgten.
+7 Die Sachauslieferung ist unabhängig vom Vollzug der Auslieferung des Verfolg-
 
+ten.
 Art. 60
 
 Fiskalische Pfandrechte
@@ -1406,9 +1447,9 @@ Fiskalische Pfandrechte
 1 Werden
 
 Gegenstände oder Vermögenswerte unter Verzicht auf ihre Rückgabe
-ausgeliefert, so wird das Zollpfandrecht oder eine sonstige dingliche Haftung
-nach schweizerischem Zoll- oder Steuerrecht nicht geltend gemacht, sofern der
-durch die strafbare Handlung geschädigte Eigentümer die Abgabe nicht selbst schuldet.
+ausgeliefert, so wird das Zollpfandrecht oder eine sonstige dingliche Haftung nach
+schweizerischem Zoll- oder Steuerrecht nicht geltend gemacht, sofern der durch die
+strafbare Handlung geschädigte Eigentümer die Abgabe nicht selbst schuldet.
 
 2 Der Verzicht auf ein solches Pfandrecht kann vom Gegenrecht abhängig gemacht
 
@@ -1417,14 +1458,16 @@ Art. 61
 
 Übernahmefrist
 
-Sorgt der ersuchende Staat nicht innert zehn Tagen nach Empfang der Vollzugsanzeige für die Übernahme des Auszuliefernden, so wird dieser freigelassen. Auf begründetes Verlangen des ersuchenden Staates kann die Frist bis auf 30 Tage verlängert werden.
+Sorgt der ersuchende Staat nicht innert zehn Tagen nach Empfang der Vollzugsanzeige für die Übernahme des Auszuliefernden, so wird dieser freigelassen. Auf
+begründetes Verlangen des ersuchenden Staates kann die Frist bis auf 30 Tage verlängert werden.
 Art. 62
 
 Kosten
 
 1 Bei der Auslieferung an das Ausland übernimmt der Bund die Haft- und Transport-
 
-kosten, soweit sie im internationalen Verkehr üblicherweise vom ersuchten Staat getragen werden.
+kosten, soweit sie im internationalen Verkehr üblicherweise vom ersuchten Staat
+getragen werden.
 2 Persönliches Eigentum des Verfolgten kann zur Deckung der Kosten verwendet
 
 werden, soweit es nicht auszuliefern ist.
@@ -1445,7 +1488,8 @@ Grundsatz
 1 Rechtshilfe nach dem dritten Teil dieses Gesetzes umfasst Auskünfte, nach schwei-
 
 zerischem Recht zulässige Prozesshandlungen und andere Amtshandlungen, soweit
-sie für ein Verfahren in strafrechtlichen Angelegenheiten im Ausland erforderlich erscheinen oder dem Beibringen der Beute dienen.71
+sie für ein Verfahren in strafrechtlichen Angelegenheiten im Ausland erforderlich
+erscheinen oder dem Beibringen der Beute dienen.71
 2 Als Rechtshilfemassnahmen kommen namentlich in Betracht:
 
 a.
@@ -1454,8 +1498,7 @@ die Zustellung von Schriftstücken;
 
 b.
 
-die Beweiserhebung, insbesondere die Durchsuchung von Personen und
-Räumen, die Beschlagnahme, der Herausgabebefehl, Gutachten, die Einvernahme und Gegenüberstellung von Personen;
+die Beweiserhebung, insbesondere die Durchsuchung von Personen und Räumen, die Beschlagnahme, der Herausgabebefehl, Gutachten, die Einvernahme und Gegenüberstellung von Personen;
 
 c.
 
@@ -1485,16 +1528,20 @@ d.
 die Wiedergutmachung wegen ungerechtfertigter Haft.73
 
 4 Rechtshilfe kann auch dem Europäischen Gerichtshof für Menschenrechte und der
-Europäischen Kommission für Menschenrechte gewährt werden in Verfahren, welche die Gewährleistung der Menschenrechte und Grundfreiheiten in Strafsachen betreffen.
-5 Rechtshilfe zur Entlastung eines Verfolgten ist auch bei Vorliegen der Ausschlussgründe nach den Artikeln 3–5 zulässig.
 
+Europäischen Kommission für Menschenrechte gewährt werden in Verfahren, welche die Gewährleistung der Menschenrechte und Grundfreiheiten in Strafsachen
+betreffen.
+5 Rechtshilfe zur Entlastung eines Verfolgten ist auch bei Vorliegen der Ausschluss-
+
+gründe nach den Artikeln 3–5 zulässig.
 Art. 64
 
 Zwangsmassnahmen
 
-1 Massnahmen nach Artikel 63, welche die Anwendung prozessualen Zwanges er-
+1 Massnahmen
 
-fordern, dürfen nur angeordnet werden, wenn aus der Darstellung des Sachverhalts
+nach Artikel 63, welche die Anwendung prozessualen Zwanges
+erfordern, dürfen nur angeordnet werden, wenn aus der Darstellung des Sachverhalts
 hervorgeht, dass die im Ausland verfolgte Handlung die objektiven Merkmale eines
 
 71
@@ -1503,12 +1550,12 @@ hervorgeht, dass die im Ausland verfolgte Handlung die objektiven Merkmale eines
 
 22
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -1535,7 +1582,9 @@ b.
 können die für die gerichtliche Zulassung anderer Beweismittel erforderlichen Formen berücksichtigt werden.
 
 2 Die Formen der Bekräftigung und Beschaffung von Beweismitteln nach Absatz 1
-müssen mit dem schweizerischen Recht vereinbar sein, und es dürfen den daran Beteiligten daraus keine wesentlichen Nachteile erwachsen.
+
+müssen mit dem schweizerischen Recht vereinbar sein, und es dürfen den daran
+Beteiligten daraus keine wesentlichen Nachteile erwachsen.
 3 Die Aussage kann auch verweigert werden, soweit das Recht des ersuchenden
 
 Staates es vorsieht oder die Tatsache der Aussage nach dem Recht dieses Staates
@@ -1549,12 +1598,14 @@ sind
 1 Personen, die am ausländischen Prozess beteiligt sind, kann die Anwesenheit bei
 
 Rechtshilfehandlungen sowie die Akteneinsicht gestattet werden, wenn der ersuchende Staat es gestützt auf seine Rechtsordnung verlangt.
-2 Ihre Anwesenheit kann ebenfalls gestattet werden, wenn sie die Ausführung des Er-
+2 Ihre Anwesenheit kann ebenfalls gestattet werden, wenn sie die Ausführung des
 
-suchens oder die Strafverfolgung im Ausland erheblich erleichtern kann.
-3 Ihre Anwesenheit darf nicht zur Folge haben, dass ihnen Tatsachen aus dem Ge-
+Ersuchens oder die Strafverfolgung im Ausland erheblich erleichtern kann.
+3 Ihre
 
-heimbereich zugänglich gemacht werden, bevor die zuständige Behörde über Gewährung und Umfang der Rechtshilfe entschieden hat.
+Anwesenheit darf nicht zur Folge haben, dass ihnen Tatsachen aus dem
+Geheimbereich zugänglich gemacht werden, bevor die zuständige Behörde über
+Gewährung und Umfang der Rechtshilfe entschieden hat.
 Art. 66
 
 Grundsatz «Ne bis in idem»76
@@ -1567,12 +1618,12 @@ aufhält und hier wegen der Tat, auf die sich das Ersuchen bezieht, bereits ein 
 75
 76
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 23
 
@@ -1581,9 +1632,9 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS
 Rechtshilfe
 
 2 Die Rechtshilfe kann jedoch gewährt werden, wenn sich das Verfahren im Ausland
+
 nicht nur gegen den Verfolgten richtet, der sich in der Schweiz aufhält, oder wenn
 die Ausführung des Ersuchens seiner Entlastung dient.77
-
 Art. 6778
 
 Grundsatz der Spezialität
@@ -1593,8 +1644,8 @@ Grundsatz der Spezialität
 den Staat in Verfahren wegen Taten, bei denen Rechtshilfe nicht zulässig ist, weder
 für Ermittlungen benützt noch als Beweismittel verwendet werden.
 2 Eine weitere Verwendung bedarf der Zustimmung des Bundesamtes. Diese ist nicht
-nötig:
 
+nötig:
 a.
 
 wenn die Tat, auf die sich das Ersuchen bezieht, einen anderen Straftatbestand darstellt, für den Rechtshilfe zulässig wäre; oder
@@ -1605,8 +1656,8 @@ wenn sich das ausländische Strafverfahren gegen andere Personen richtet, die
 an der strafbaren Handlung teilgenommen haben.
 
 3 Die Anwesenheit bei den Rechtshilfehandlungen und die Akteneinsicht werden
-unter den gleichen Bedingungen bewilligt (Art. 65a Abs. 1).
 
+unter den gleichen Bedingungen bewilligt (Art. 65a Abs. 1).
 Art. 67a79
 
 Unaufgeforderte Übermittlung von Beweismitteln und Informationen
@@ -1623,8 +1674,12 @@ b.
 
 eine hängige Strafuntersuchung zu erleichtern.
 
-2 Die Übermittlung nach Absatz 1 hat keine Einwirkung auf das in der Schweiz hängige Strafverfahren.
-3 Die Übermittlung von Beweismitteln an einen Staat, mit dem keine staatsvertragliche Vereinbarung besteht, bedarf der Zustimmung des Bundesamtes.
+2 Die Übermittlung nach Absatz 1 hat keine Einwirkung auf das in der Schweiz hän-
+
+gige Strafverfahren.
+3 Die Übermittlung von Beweismitteln an einen Staat, mit dem keine staatsvertrag-
+
+liche Vereinbarung besteht, bedarf der Zustimmung des Bundesamtes.
 4 Die Absätze 1 und 2 gelten nicht für Beweismittel, die den Geheimbereich betref-
 
 fen.
@@ -1640,12 +1695,12 @@ an die Schweiz zu stellen.
 
 24
 
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
 
 351.1
 
@@ -1661,8 +1716,10 @@ Zustellungen. Allgemein
 um deren Zustellung eine schweizerische Behörde ersucht wird,
 können durch einfache Übergabe an den Empfänger oder mit der Post zugestellt
 werden.
-2 Der Bundesrat kann die Zustellung von Schriftstücken aus dem Ausland unmittelbar an
-Empfänger in der Schweiz als zulässig erklären. Er regelt die Voraussetzungen.
+
+2 Der Bundesrat kann die Zustellung von Schriftstücken aus dem Ausland unmittel-
+
+bar an Empfänger in der Schweiz als zulässig erklären. Er regelt die Voraussetzungen.
 3 Die Zustellung gilt als erfolgt, wenn die Annahme der Urkunde oder die Verweige-
 
 rung ihrer Annahme schriftlich bestätigt ist.
@@ -1685,11 +1742,12 @@ Zuführung von Häftlingen
 1 Personen, die sich in der Schweiz in Haft befinden, können einer ausländischen
 
 Behörde für Erhebungen zugeführt werden, wenn ihnen freies Geleit zugesichert und
-gewährleistet ist, dass sie in Haft behalten und auf Anforderung in die Schweiz zurückgeführt werden.
+gewährleistet ist, dass sie in Haft behalten und auf Anforderung in die Schweiz
+zurückgeführt werden.
 2 Personen, die im Ausland nicht angeschuldigt sind, und Schweizer Bürger dürfen
+
 nur mit ihrer schriftlichen Zustimmung zugeführt werden. Diese ist nicht notwendig,
 wenn die Behandlung eines schweizerischen Rechtshilfeersuchens oder eine Gegenüberstellung mit andern Personen im Ausland die Zuführung erfordert.
-
 Art. 7180
 Art. 72
 
@@ -1699,12 +1757,10 @@ Aufrechterhaltung der Haft
 
 zugeführt, so ist der im Ausland gegen ihn erlassene Haftbefehl auch während des
 Aufenthaltes in der Schweiz wirksam.
-2 Während der Durchlieferung bleibt der Verfolgte aufgrund des Durchlieferungsbe-
 
-fehls des Bundesamtes in Haft.
 80
 
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1).
 
 25
 
@@ -1712,8 +1768,12 @@ Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
 
 Rechtshilfe
 
-3 Der Häftling darf in diesen Fällen nur mit Zustimmung der zuständigen ausländischen Behörde freigelassen werden.
+2 Während der Durchlieferung bleibt der Verfolgte aufgrund des Durchlieferungs-
 
+befehls des Bundesamtes in Haft.
+3 Der Häftling darf in diesen Fällen nur mit Zustimmung der zuständigen ausländi-
+
+schen Behörde freigelassen werden.
 Art. 73
 
 Freies Geleit in der Schweiz
@@ -1734,19 +1794,19 @@ Herausgabe von Beweismitteln
 
 1 Gegenstände,
 
-Schriftstücke oder Vermögenswerte, die zu Beweiszwecken beschlagnahmt wurden, sowie Akten und Entscheide werden der zuständigen ausländischen Behörde auf deren Ersuchen nach Abschluss des Rechtshilfeverfahrens
+Schriftstücke oder Vermögenswerte, die zu Beweiszwecken
+beschlagnahmt wurden, sowie Akten und Entscheide werden der zuständigen ausländischen Behörde auf deren Ersuchen nach Abschluss des Rechtshilfeverfahrens
 (Art. 80d) zur Verfügung gestellt.
 
-2 Macht ein Dritter, der gutgläubig Rechte erworben hat, eine Behörde oder der Ge-
+2 Macht ein Dritter, der gutgläubig Rechte erworben hat, eine Behörde oder der
 
-schädigte, der seinen gewöhnlichen Aufenthalt in der Schweiz hat, Rechte an den
+Geschädigte, der seinen gewöhnlichen Aufenthalt in der Schweiz hat, Rechte an den
 Gegenständen, Schriftstücken oder Vermögenswerten nach Absatz 1 geltend, so
 werden diese nur herausgegeben, wenn der ersuchende Staat deren kostenlose Rückgabe nach Abschluss seines Verfahrens zusichert.
-3 Die Herausgabe kann
+3 Die Herausgabe kann aufgeschoben werden, solange die Gegenstände, Schrift-
 
-aufgeschoben werden, solange die Gegenstände, Schriftstücke oder Vermögenswerte für ein in der Schweiz hängiges Strafverfahren benötigt
+stücke oder Vermögenswerte für ein in der Schweiz hängiges Strafverfahren benötigt
 werden.
-
 4 Für die fiskalischen Pfandrechte gilt Artikel 60.
 
 Art. 74a82
@@ -1757,14 +1817,24 @@ Herausgabe zur Einziehung oder Rückerstattung
 
 oder Vermögenswerte, die zu Sicherungszwecken beschlagnahmt
 wurden, können der zuständigen ausländischen Behörde auf Ersuchen am Ende des
-Rechtshilfeverfahrens (Art. 80 d) zur Einziehung oder Rückerstattung an den Berechtigten herausgegeben werden.
-
-2 Gegenstände oder Vermögenswerte nach Absatz 1 umfassen:
+Rechtshilfeverfahrens (Art. 80 d) zur Einziehung oder Rückerstattung an den
+Berechtigten herausgegeben werden.
 
 81
 82
 
 26
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+Rechtshilfegesetz
+
+351.1
+
+2 Gegenstände oder Vermögenswerte nach Absatz 1 umfassen:
 
 a.
 
@@ -1773,15 +1843,6 @@ Gegenstände, mit denen eine strafbare Handlung begangen wurde;
 b.
 
 das Erzeugnis oder den Erlös aus einer strafbaren Handlung, deren Ersatzwert und einen unrechtmässigen Vorteil;
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-351.1
-
-Rechtshilfegesetz
 
 c.
 
@@ -1815,7 +1876,8 @@ gutgläubig Rechte erworben; oder
 d.
 
 die Gegenstände oder Vermögenswerte für ein in der Schweiz hängiges
-Strafverfahren benötigt werden oder für die Einziehung in der Schweiz geeignet sind.
+Strafverfahren benötigt werden oder für die Einziehung in der Schweiz
+geeignet sind.
 
 5 Macht ein Berechtigter an den Gegenständen oder Vermögenswerten Ansprüche
 
@@ -1836,6 +1898,12 @@ anerkannt wurde.
 
 6 Für die fiskalischen Pfandrechte gilt Artikel 60.
 
+27
+
+351.1
+
+Rechtshilfe
+
 2. Kapitel: Verfahren
 1. Abschnitt: Rechtshilfeersuchen
 Art. 75
@@ -1845,19 +1913,13 @@ Berechtigung
 1 Um Rechtshilfe können Behörden ersuchen, die Widerhandlungen zu verfolgen
 
 oder in anderen Verfahren zu entscheiden haben, auf welche dieses Gesetz anwendbar ist.
-2 Schweizerische Behörden können Ersuchen um Vornahme von Prozesshandlun-
+2 Schweizerische Behörden können Ersuchen um Vornahme von Prozesshandlungen,
 
-gen, die nach den Vorschriften des ersuchenden Staates Sache der Parteien sind,
-auch von den dazu legitimierten Parteien entgegennehmen.
+die nach den Vorschriften des ersuchenden Staates Sache der Parteien sind, auch von
+den dazu legitimierten Parteien entgegennehmen.
+3 Das Bundesamt stellt Ersuchen um Rechtshilfe, die ausserhalb eines Strafverfah-
 
-27
-
-351.1
-
-Rechtshilfe
-
-3 Das Bundesamt stellt Ersuchen um Rechtshilfe, die ausserhalb eines Strafverfahrens benötigt wird.83
-
+rens benötigt wird.83
 Art. 75a84
 
 Polizeiliche Ersuchen
@@ -1886,6 +1948,12 @@ Art. 76
 Inhalt und Unterlagen
 
 Ausser den Angaben und Unterlagen nach Artikel 28 sind in einem Ersuchen aufzuführen oder ihm beizufügen:
+
+83
+84
+
+28
+
 a.
 
 in Zustellungsersuchen: Name und Adresse des Empfängers und dessen Stellung im Verfahren sowie die Art des zuzustellenden Schriftstückes;
@@ -1899,6 +1967,15 @@ c.
 den Anträgen auf Durchsuchung von Personen oder Räumen, Beschlagnahme oder Herausgabe von Gegenständen: eine Bestätigung, dass diese
 Massnahmen im ersuchenden Staat zulässig sind.
 
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+351.1
+
+Rechtshilfegesetz
+
 Art. 77
 
 Geschäftsweg85
@@ -1910,25 +1987,6 @@ kantonale Behörde zu richten.
 
 der Identität einer Person sind an das Bundesamt86 zu richten.
 
-83
-84
-85
-86
-
-28
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-
-351.1
-
-Rechtshilfegesetz
-
 2. Abschnitt:87 Behandlung des Ersuchens
 Art. 78
 
@@ -1939,6 +1997,7 @@ Annahme und Weiterleitung
 nale oder eidgenössische Behörde nimmt das Bundesamt die ausländischen Ersuchen
 entgegen.
 2 Das Bundesamt prüft summarisch, ob das Ersuchen den formellen Anforderungen
+
 entspricht, und leitet es an die zuständige ausführende Behörde weiter, sofern es
 nicht offensichtlich unzulässig erscheint.
 3 Es sendet das Ersuchen nötigenfalls zur Verbesserung oder Ergänzung an den ersu-
@@ -1963,18 +2022,33 @@ Bundesbehörde übertragen, die bei Begehung der Tat in der Schweiz für die Ahn
 3 Das Bundesamt kann der beauftragten Behörde auch die Ausführung von Ergän-
 
 zungsersuchen übertragen.
-4 Die Bezeichnung der mit der Leitung beauftragten kantonalen oder eidgenössi-
+4 Die Bezeichnung der mit der Leitung beauftragten kantonalen oder eidgenössischen
 
-schen Behörde ist nicht anfechtbar.
+Behörde ist nicht anfechtbar.
+
+85
+86
+87
+88
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+SR 311.0
+
+29
+
+351.1
+
+Rechtshilfe
+
 Art. 79a
 
 Entscheid des Bundesamtes
 
 Das Bundesamt kann über die Zulässigkeit der Rechtshilfe entscheiden und die Ausführung einer kantonalen Behörde übertragen oder selber über die Ausführung entscheiden, wenn:
-
-87
-88
-
 a.
 
 das Ersuchen Erhebungen in mehreren Kantonen erfordert;
@@ -1987,25 +2061,18 @@ c.
 
 es sich um komplexe oder besonders bedeutende Fälle handelt.
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-SR 311.0
-
-29
-
-351.1
-
-Rechtshilfe
-
 Art. 80
 
 Vorprüfung
 
-1 Das Ersuchen wird von der ausführenden kantonalen oder eidgenössischen Be-
+1 Das Ersuchen wird von der ausführenden kantonalen oder eidgenössischen Behörde
 
-hörde vorgeprüft.
-2 Kann dem Ersuchen nicht entsprochen werden, so sendet es die ausführende Behörde auf demselben Weg, auf dem es ihr zugeleitet wurde, an die ersuchende Behörde zurück.
+vorgeprüft.
+2 Kann
 
+dem Ersuchen nicht entsprochen werden, so sendet es die ausführende
+Behörde auf demselben Weg, auf dem es ihr zugeleitet wurde, an die ersuchende
+Behörde zurück.
 Art. 80a
 
 Eintreten und Ausführung
@@ -2055,6 +2122,13 @@ Vereinfachte Ausführung
 1 Die Berechtigten, insbesondere die Inhaber von Schriftstücken, Auskünften oder
 
 Vermögenswerten, können bis zum Abschluss des Verfahrens einer Herausgabe derselben zustimmen. Die Zustimmung ist unwiderruflich.
+
+30
+
+351.1
+
+Rechtshilfegesetz
+
 2 Willigen alle Berechtigten ein, so hält die zuständige Behörde die Zustimmung
 
 schriftlich fest und schliesst das Verfahren ab.
@@ -2069,12 +2143,6 @@ Abschluss des Rechtshilfeverfahrens
 Erachtet die ausführende Behörde das Ersuchen als ganz oder teilweise erledigt, so
 erlässt sie eine begründete Verfügung über die Gewährung und den Umfang der
 Rechtshilfe.
-
-30
-
-351.1
-
-Rechtshilfegesetz
 
 3. Abschnitt:89 Beschwerde
 Art. 80e
@@ -2091,16 +2159,33 @@ b.
 
 der Schlussverfügung vorangehende Zwischenverfügungen, die einen unmittelbaren und nicht wieder gutzumachenden Nachteil bewirken:
 1. durch die Beschlagnahme von Vermögenswerten und Wertgegenständen; oder
-2. durch die Anwesenheit von Personen, die am ausländischen Prozess beteiligt sind.
+2. durch die Anwesenheit von Personen, die am ausländischen Prozess
+beteiligt sind.
 
 Art. 80f
 
 Beschwerde gegen Verfügungen letztinstanzlicher kantonaler
 Behörden
 
-1 Die Verfügung der letztinstanzlichen kantonalen Behörde, mit der das Rechtshilfeverfahren abgeschlossen wird, unterliegt zusammen mit den vorangehenden Zwischenverfügungen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
-2 Die der Schlussverfügung vorangehende Zwischenverfügung, die einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e Buchstabe b bewirkt, kann selbständig mit Verwaltungsgerichtsbeschwerde angefochten werden.
+1 Die Verfügung der letztinstanzlichen kantonalen Behörde, mit der das Rechtshilfe-
+
+verfahren abgeschlossen wird, unterliegt zusammen mit den vorangehenden Zwischenverfügungen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+2 Die der Schlussverfügung vorangehende Zwischenverfügung, die einen unmittel-
+
+baren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e Buchstabe b
+bewirkt, kann selbständig mit Verwaltungsgerichtsbeschwerde angefochten werden.
 Artikel 80l Absätze 2 und 3 gelten sinngemäss.
+
+89
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+31
+
+351.1
+
+Rechtshilfe
 
 Art. 80g
 
@@ -2109,17 +2194,16 @@ Beschwerde gegen Verfügungen der ausführenden Bundesbehörde
 1 Die Verfügung der ausführenden Bundesbehörde, mit der das Rechtshilfeverfahren
 
 abgeschlossen wird, unterliegt zusammen mit den vorangehenden Zwischenverfügungen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
-2 Die der Schlussverfügung vorangehende Zwischenverfügung, die einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e Buchstabe b bewirkt, kann selbständig mit Verwaltungsgerichtsbeschwerde angefochten werden.
-Artikel 80l Absätze 2 und 3 gelten sinngemäss.
+2 Die der Schlussverfügung vorangehende Zwischenverfügung, die einen unmittel-
 
+baren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e Buchstabe b
+bewirkt, kann selbständig mit Verwaltungsgerichtsbeschwerde angefochten werden.
+Artikel 80l Absätze 2 und 3 gelten sinngemäss.
 Art. 80h
 
 Beschwerdelegitimation
 
 Zur Beschwerdeführung ist berechtigt:
-
-89
-
 a.
 
 das Bundesamt;
@@ -2128,15 +2212,6 @@ b.
 
 wer persönlich und direkt von einer Rechtshilfemassnahme betroffen ist und
 ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat.
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-31
-
-351.1
-
-Rechtshilfe
 
 Art. 80i
 
@@ -2172,8 +2247,15 @@ welche die Übermittlung von Auskünften aus dem Geheimbereich oder die Herausga
 bar.
 3 Die kantonale Rechtsmittelinstanz kann der Beschwerde gegen eine Zwischenver-
 
-fügung nach Absatz 2 die aufschiebende Wirkung erteilen, wenn der Berechtigte einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e
+fügung nach Absatz 2 die aufschiebende Wirkung erteilen, wenn der Berechtigte
+einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80e
 Buchstabe b glaubhaft macht.
+
+32
+
+351.1
+
+Rechtshilfegesetz
 
 4. Abschnitt:90 Besondere Bestimmungen
 Art. 80m
@@ -2198,25 +2280,15 @@ Art. 80n
 
 Informationsrecht
 
-1 Der Inhaber von Schriftstücken ist berechtigt, seinen Mandanten über das Vorlie-
+1 Der Inhaber von Schriftstücken ist berechtigt, seinen Mandanten über das Vor-
 
-gen eines Ersuchens und alle in diesem Zusammenhang stehenden Tatsachen zu in90
-
-32
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-351.1
-
-Rechtshilfegesetz
-
-formieren, sofern die zuständige Behörde dies nicht ausnahmsweise unter Hinweis
+liegen eines Ersuchens und alle in diesem Zusammenhang stehenden Tatsachen zu
+informieren, sofern die zuständige Behörde dies nicht ausnahmsweise unter Hinweis
 auf Artikel 292 des Strafgesetzbuches91 und dessen Strafandrohung ausdrücklich
 untersagt hat.
 2 Tritt der Berechtigte in ein hängiges Verfahren ein, so kann er eine rechtskräftige
-Schlussverfügung nicht mehr anfechten.
 
+Schlussverfügung nicht mehr anfechten.
 Art. 80o
 
 Rückfrage an den ersuchenden Staat
@@ -2246,7 +2318,21 @@ gung über die Gewährung und den Umfang der Rechtshilfe rechtskräftig ist, und
 setzt ihm eine angemessene Frist, um deren Annahme oder Ablehnung zu erklären.
 Nach unbenutztem Ablauf der Frist kann die Rechtshilfe für die Punkte gewährt
 werden, die an keine Auflagen gebunden sind.
+90
+91
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+SR 311.0
+
+33
+
+351.1
+
+Rechtshilfe
+
 3 Das Bundesamt prüft, ob die Antwort des ersuchenden Staates den verlangten
+
 Auflagen genügt.
 4 Die Verfügung des Bundesamtes kann innert zehn Tagen ab der schriftlichen Mit-
 
@@ -2256,9 +2342,6 @@ Art. 80q
 Kosten
 
 Dem ersuchenden Staat werden die Kosten berechnet für:
-
-91
-
 a.
 
 Sachverständige;
@@ -2267,15 +2350,7 @@ b.
 
 die Herausgabe von Gegenständen oder Vermögenswerten zur Rückerstattung an den Berechtigten.
 
-SR 311.0
-
-33
-
-351.1
-
-Rechtshilfe
-
-Art. 81 - 8492
+Art. 81–8492
 
 Vierter Teil: Stellvertretende Strafverfolgung
 1. Kapitel: Voraussetzungen
@@ -2302,11 +2377,26 @@ gewährleistet ist, dass der ersuchende Staat ihn nach einem Freispruch oder
 Strafvollzug in der Schweiz wegen der gleichen Tat nicht weiter verfolgt.
 
 2 Die Strafverfolgung eines Ausländers, der seinen gewöhnlichen Aufenthalt in der
+
 Schweiz hat, kann auch dann übernommen werden, wenn seine Auslieferung sich
 nicht rechtfertigen lässt und die Übernahme der Verfolgung im Hinblick auf seine
 persönlichen Verhältnisse und seine soziale Wiedereingliederung angezeigt erscheint.
 3 Diese Bestimmungen gelten nicht, wenn die Tat aufgrund einer anderen Vorschrift
+
 der schweizerischen Gerichtsbarkeit unterworfen ist.93
+
+92
+93
+
+34
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+351.1
+
+Rechtshilfegesetz
 
 Art. 86
 
@@ -2315,31 +2405,16 @@ Anwendbares Recht
 1 Die Tat wird nach schweizerischem Recht beurteilt, wie wenn sie in der Schweiz
 
 begangen worden wäre.
-2 Das ausländische Recht ist anwendbar, wenn es milder ist. Der Richter kann nur
-die im schweizerischen Recht vorgesehenen Sanktionen verhängen.
+2 Das ausländische Recht ist anwendbar, wenn es milder ist. Der Richter kann nur die
+
+im schweizerischen Recht vorgesehenen Sanktionen verhängen.
 3 Ein Abwesenheitsverfahren ist unzulässig.
 
 Art. 87
 
 Gerichtsstand
 
-Ist nicht bereits ein schweizerischer Gerichtsstand begründet, so wird er nach Artikel
-348 des Strafgesetzbuches94 bestimmt.
-
-92
-93
-94
-
-34
-
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-SR 311.0
-
-351.1
-
-Rechtshilfegesetz
+Ist nicht bereits ein schweizerischer Gerichtsstand begründet, so wird er nach Artikel 348 des Strafgesetzbuches94 bestimmt.
 
 2. Abschnitt: Übertragung an das Ausland
 Art. 8895
@@ -2349,7 +2424,8 @@ Voraussetzungen
 Ein anderer Staat kann um Übernahme der Strafverfolgung wegen einer der schweizerischen Gerichtsbarkeit unterworfenen Tat ersucht werden, wenn seine Gesetzgebung die Verfolgung und die gerichtliche Ahndung der Tat zulässt und wenn:
 a.
 
-der Verfolgte sich dort aufhält und seine Auslieferung an die Schweiz unzweckmässig oder unzulässig ist; oder
+der Verfolgte sich dort aufhält und seine Auslieferung an die Schweiz
+unzweckmässig oder unzulässig ist; oder
 
 b.
 
@@ -2378,7 +2454,21 @@ wenn aufgrund des in diesem Staat ergangenen Entscheides die Voraussetzungen nac
 Verfahren, einschliesslich des Strafvollzuges, hängig ist.
 3 Wurde der Verfolgte wegen anderer Taten an den ersuchten Staat ausgeliefert, so
 
-braucht dieser die Auslieferungsbedingungen nach Artikel 38 nicht zu beachten, soweit er dem Ersuchen um Strafverfolgung entspricht.
+braucht dieser die Auslieferungsbedingungen nach Artikel 38 nicht zu beachten,
+soweit er dem Ersuchen um Strafverfolgung entspricht.
+
+94
+95
+
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+35
+
+351.1
+
+Rechtshilfe
 
 2. Kapitel: Verfahren
 Art. 90
@@ -2398,18 +2488,6 @@ Entscheid über das Ersuchen
 
 verständigt den ersuchenden Staat und den Betroffenen.
 3 Der Entscheid verpflichtet nicht, ein Strafverfahren zu eröffnen.
-
-95
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-
-35
-
-351.1
-
-Rechtshilfe
-
 4 Das Bundesamt kann die Übernahme der Strafverfolgung ablehnen, wenn wichtige
 
 Gründe ihr entgegenstehen oder die Bedeutung der Tat sie nicht rechtfertigt.
@@ -2426,7 +2504,9 @@ Kosten
 1 Die vom ersuchenden Staat festgesetzten Verfahrenskosten werden zu den Kosten
 
 des Verfahrens in der Schweiz geschlagen und eingefordert. Sie werden dem ersuchenden Staat nicht erstattet.
-2 Über bezahlte Geldbussen, eingezogene Gegenstände oder verfallene Beträge verfügen die Kantone.
+2 Über bezahlte Geldbussen, eingezogene Gegenstände oder verfallene Beträge ver-
+
+fügen die Kantone.
 3 Dem
 
 ersuchten Staat werden, wenn er die Verfolgung übernimmt, die in der
@@ -2444,8 +2524,14 @@ Grundsatz
 dessen Ersuchen vollstreckt werden, wenn:
 a.
 
+36
+
 der Verurteilte in der Schweiz seinen gewöhnlichen Aufenthalt hat oder sich
 hier wegen einer schweren Tat verantworten muss;
+
+351.1
+
+Rechtshilfegesetz
 
 b.
 
@@ -2464,17 +2550,6 @@ der im schweizerischen Recht für eine entsprechende Tat vorgesehenen Strafe nic
 übersteigen. Sanktionen, die unter dem schweizerischen Strafrahmen bleiben, dürfen
 vollzogen werden.
 3 ...96
-
-96
-
-36
-
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1 ).
-
-351.1
-
-Rechtshilfegesetz
-
 4 Bussen sowie Kosten aus Verfahren nach Artikel 63 können auch vollstreckt wer-
 
 den, wenn der Verurteilte seinen gewöhnlichen Aufenthalt im Ausland hat, in der
@@ -2487,8 +2562,7 @@ Unzulässigkeit der Vollstreckbarerklärung
 
 a.
 
-die Verurteilung in einem Zeitpunkt erfolgte, in dem bei Anwendung
-schweizerischen Rechts die Strafverfolgung absolut verjährt gewesen wäre;
+die Verurteilung in einem Zeitpunkt erfolgte, in dem bei Anwendung schweizerischen Rechts die Strafverfolgung absolut verjährt gewesen wäre;
 
 b.
 
@@ -2508,6 +2582,9 @@ Art. 96
 Ablehnung der Vollstreckung
 
 Der Richter lehnt die Vollstreckung ganz oder teilweise ab, wenn:
+
+96
+
 a.
 
 der Verurteilte in der Schweiz wegen anderer Taten eine freiheitsbeschränkende Sanktion verwirkt hat und die nachgesuchte Vollstreckung offensichtlich eine schwerere Bestrafung zur Folge hätte, als wenn die Gesamt- Taten
@@ -2523,6 +2600,13 @@ c.
 er der Auffassung ist, dass sich der Verurteilte mit guten Gründen der Vollstreckung eines im Abwesenheitsverfahren ergangenen Entscheids oder
 Strafbefehls widersetzt, gegen den nach dem Recht des ersuchenden Staates
 kein Einspruch oder Rechtsmittel mehr zulässig ist.
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 114; BBl 1995 III 1).
+
+37
+
+351.1
+
+Rechtshilfe
 
 Art. 97
 
@@ -2538,13 +2622,6 @@ Wirkungen der Übernahme
 
 Wenn die Schweiz die Vollstreckung übernimmt, so darf hier gegen den Verurteilten
 wegen derselben Tat kein Strafverfahren eingeleitet oder fortgeführt werden.
-
-37
-
-351.1
-
-Rechtshilfe
-
 Art. 99
 
 Benutzung schweizerischer Anstalten durch das Ausland
@@ -2560,8 +2637,10 @@ werden, wenn der andere Staat sie nicht selbst vollziehen kann.
 der Schweiz ist in diesem Falle der rechtskräftige und vollstreckbare ausländische
 Entscheid.
 3 Werden Personen aufgrund von Absatz 1 der Schweiz zugeführt, so dürfen sie
+
 mangels anderweitiger Vereinbarungen mit den zuständigen Behörden des Staates,
-der sie zugeführt hat, wegen Handlungen, die sie vor ihrer Zuführung begangen haben und die nicht Gegenstand ihrer Verurteilung waren, von den schweizerischen
+der sie zugeführt hat, wegen Handlungen, die sie vor ihrer Zuführung begangen
+haben und die nicht Gegenstand ihrer Verurteilung waren, von den schweizerischen
 Behörden weder verfolgt noch bestraft noch an einen dritten Staat ausgeliefert werden. Diese Wirkungen entfallen zehn Tage nach der bedingten oder endgültigen
 Freilassung aus der Anstalt.
 4 Der Bundesrat regelt die Einzelheiten.
@@ -2573,6 +2652,9 @@ Grundsatz
 
 Ein anderer Staat kann um Übernahme der Vollstreckung eines schweizerischen
 Strafentscheides ersucht werden, wenn:
+
+38
+
 a.
 
 die Beachtung der Verbindlichkeit des Entscheides im Sinne von Artikel 97
@@ -2583,6 +2665,10 @@ b.
 die Übertragung der Vollstreckung eine bessere soziale Wiedereingliederung
 des Verurteilten erwarten lässt oder die Schweiz seine Auslieferung nicht
 erwirken kann.
+
+351.1
+
+Rechtshilfegesetz
 
 Art. 101
 
@@ -2601,12 +2687,6 @@ schweizerische Behörde von der Vollstreckung ab, solange der ersuchte Staat nic
 mitgeteilt hat, dass er sie nicht zu Ende führt.
 2 Zur Sicherstellung seiner Überführung kann der Verurteilte verhaftet werden.
 3 Artikel 89 Absätze 2 und 3 gelten sinngemäss.
-
-38
-
-351.1
-
-Rechtshilfegesetz
 
 2. Kapitel: Verfahren
 1. Abschnitt: Ersuchen
@@ -2642,6 +2722,12 @@ Staat. Artikel 91 Absatz 4 gilt sinngemäss.
 gesprochen worden, die schwerer ist als die nach schweizerischem Recht vorgesehene, so kann anstelle der Vollstreckung die Strafverfolgung übernommen werden,
 wenn der ersuchende Staat es verlangt.
 
+39
+
+351.1
+
+Rechtshilfe
+
 2. Abschnitt: Exequaturverfahren
 Art. 105
 
@@ -2664,27 +2750,19 @@ streckbar und trifft die für die Vollstreckung erforderlichen Anordnungen.
 
 Recht stellt ein Rechtsmittel zur Verfügung.
 
-97
-
-SR 311.0
-
-39
-
-351.1
-
-Rechtshilfe
-
 3. Abschnitt: Vollstreckung
 Art. 107
 
 Vollzug der Sanktion
 
 1 Die vom Richter bestimmte Sanktion wird nach schweizerischem Recht vollzogen.
-2 Der Vollzug ist einzustellen, wenn die Vollstreckbarkeit des Entscheides im ersuchenden Staat erlischt oder aufgehoben wird.
+2 Der Vollzug ist einzustellen, wenn die Vollstreckbarkeit des Entscheides im ersu-
+
+chenden Staat erlischt oder aufgehoben wird.
 3 Wurde nur ein Kostenentscheid vollstreckt, so werden die eingezogenen Beträge
+
 nach Abzug der entstandenen Kosten dem ersuchenden Staat überwiesen, sofern er
 Gegenrecht hält.
-
 Art. 108
 
 Kosten
@@ -2699,9 +2777,22 @@ Aufhebung und Änderung bisherigen Rechts
 1 Das Bundesgesetz vom 22. Januar 189298 betreffend die Auslieferung gegenüber
 
 dem Auslande wird aufgehoben.
-Das Schweizerische Strafgesetzbuch99 wird wie folgt geändert:
+
+97
+98
+
+40
+
+SR 311.0
+[BS 3 509]
+
+351.1
+
+Rechtshilfegesetz
 
 2 a.
+
+Das Schweizerische Strafgesetzbuch99 wird wie folgt geändert:
 
 Art. 75bis
 ...
@@ -2715,25 +2806,6 @@ Die entsprechenden Texte werden als Artikel 56bis und als Übergangsbestimmung d
 
 Art. 100 Bst. f
 ...102
-
-98
-99
-100
-101
-102
-
-40
-
-[BS 3 509]
-SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 321.0
-SR 173.110
-Dieser Bst. hat heute eine neue Fassung.
-
-351.1
-
-Rechtshilfegesetz
-
 Art. 110
 
 Übergangsbestimmungen
@@ -2748,14 +2820,40 @@ die sich das Ersuchen bezieht, nach dem Inkrafttreten dieses Gesetzes begangen
 worden ist.
 3 Ersuchen um Auslieferung oder andere Rechtshilfe wegen Taten, deren Verjährung
 
-nach Artikel 75bis des Strafgesetzbuches104 oder Artikel 56bis des Militärstrafgesetzes105 ausgeschlossen ist, kann der Bundesrat auch dann entsprechen, wenn im Zeitpunkt des Inkrafttretens dieser Bestimmungen die Strafverfolgung oder die Strafe bereits verjährt war.
+nach Artikel 75bis des Strafgesetzbuches104 oder Artikel 56bis des Militärstrafgesetzes105 ausgeschlossen ist, kann der Bundesrat auch dann entsprechen, wenn im Zeitpunkt des Inkrafttretens dieser Bestimmungen die Strafverfolgung oder die Strafe
+bereits verjährt war.
 Art. 110a106
 
 Übergangsbestimmung zur Änderung vom 4. Oktober 1996
 
 Die Bestimmungen der Änderung vom 4. Oktober 1996 dieses Gesetzes gelten für
 alle Verfahren, die bei deren Inkrafttreten hängig sind.
+
+99
+100
+101
+102
+103
+104
+105
+106
+
+SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+SR 321.0
+SR 173.110
+Dieser Bst. hat heute eine neue Fassung.
+[BS 3 509]
+SR 311.0
+SR 321.0
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 114 130; BBl 1995 III 1).
+
+41
+
+351.1
 Art. 111
+
+Rechtshilfe
 
 Vollzug
 
@@ -2772,22 +2870,8 @@ Inkrafttreten und Referendum
 
 Datum des Inkrafttretens: 1. Januar 1983107
 
-103
-104
-105
-106
-
-[BS 3 509]
-SR 311.0
-SR 321.0
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997
-114 130; BBl 1995 III 1).
-107 BRB vom 24. Febr. 1982 (AS 1982 877)
-
-41
-
-351.1
+107
 
 42
 
-Rechtshilfe
+BRB vom 24. Febr. 1982 (AS 1982 877)
