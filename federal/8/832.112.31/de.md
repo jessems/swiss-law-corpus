@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040501-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 20. April 2004)
+vom 29. September 1995 (Stand am 22. Juni 2004)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 33, 38 Absatz 2, 44 Absatz 1 Buchstabe a, 54 Absätze 2–4,
@@ -138,8 +138,10 @@ oder eine Abgabe durch Apotheken und Drogerien (D) bestimmt hat;
 c.
 
 Mittel und Gegenstände:
-1. Produkte der Gruppe 05.12.01. Halskragen der Liste der Mittel und Gegenstände,
-2. Produkte der Gruppe 34. Verbandmaterial der Liste der Mittel und Gegenstände für die Anwendung an der Wirbelsäule;
+1. Produkte der Gruppe 05.12.01. Halskragen der Liste der Mittel und
+Gegenstände,
+2. Produkte der Gruppe 34. Verbandmaterial der Liste der Mittel und
+Gegenstände für die Anwendung an der Wirbelsäule;
 
 d.7 Bildgebende Verfahren:
 1. Röntgen des Skelettes,
@@ -159,7 +161,8 @@ Arzneimittel der Spezialitätenliste enthält;
 
 b.
 
-Ausführung einer ärztlichen Verordnung ausserhalb der ortsüblichen Geschäftszeiten, wenn ein Notfall vorliegt;
+Ausführung einer ärztlichen Verordnung ausserhalb der ortsüblichen
+Geschäftszeiten, wenn ein Notfall vorliegt;
 
 c.
 
@@ -379,7 +382,8 @@ notwendigen Kontrollen;
 b.
 
 Massnahmen der Untersuchung und der Behandlung:
-1. Messung der Vitalzeichen (Puls, Blutdruck, Temperatur, Atem, Gewicht),
+1. Messung der Vitalzeichen (Puls, Blutdruck, Temperatur, Atem,
+Gewicht),
 2. einfache Bestimmung des Zuckers in Blut und Urin,
 3. Entnahme von Untersuchungsmaterial zu Laborzwecken,
 4. Massnahmen zur Atemtherapie (wie O2-Verabreichung, Inhalation, einfache Atemübungen, Absaugen),
@@ -400,8 +404,8 @@ Krankenpflege-Leistungsverordnung
 
 9.
 
-Massnahmen zur Überwachung von Infusionen, Transfusionen und Geräten, die der Behandlung oder der Kontrolle und Erhaltung von vitalen
-Funktionen dienen,
+Massnahmen zur Überwachung von Infusionen, Transfusionen und
+Geräten, die der Behandlung oder der Kontrolle und Erhaltung von vitalen Funktionen dienen,
 10. Spülen, Reinigen und Versorgen von Wunden (inkl. Dekubitus- und
 Ulcus-cruris-Pflege) und von Körperhöhlen (inkl. Stoma- und Tracheostomiepflege) sowie Fusspflege bei Diabetikern,
 11. pflegerische Massnahmen bei Störungen der Blasen- oder Darmentleerung, inkl. Rehabilitationsgymnastik bei Inkontinenz,
@@ -411,7 +415,8 @@ c.
 
 Massnahmen der Grundpflege:
 1. Allgemeine Grundpflege bei Patienten oder Patientinnen, welche die
-Tätigkeiten nicht selber ausführen können, wie Beine einbinden, Kompressionsstrümpfe anlegen; Betten, Lagern; Bewegungsübungen, Mobilisieren; Dekubitusprophylaxe, Massnahmen zur Verhütung oder Behebung von behandlungsbedingten Schädigungen der Haut; Hilfe bei
+Tätigkeiten nicht selber ausführen können, wie Beine einbinden, Kompressionsstrümpfe anlegen; Betten, Lagern; Bewegungsübungen, Mobilisieren; Dekubitusprophylaxe, Massnahmen zur Verhütung oder
+Behebung von behandlungsbedingten Schädigungen der Haut; Hilfe bei
 der Mund- und Körperpflege, beim An- und Auskleiden, beim Essen
 und Trinken,
 2. psychiatrische oder psychogeriatrische Grundpflege.
@@ -715,9 +720,9 @@ Voraussetzungen
 
 zwölf Sitzungen der logopädischen Therapie in einem Zeitraum von längstens drei
 Monaten seit der ärztlichen Anordnung.
-2 Für die Übernahme von weiteren Sitzungen ist eine neue ärztliche Anordnung er-
+2 Für die Übernahme von weiteren Sitzungen ist eine neue ärztliche Anordnung
 
-forderlich.
+erforderlich.
 3 Soll die logopädische Therapie nach einer Behandlung, die 60 einstündigen Sit-
 
 zungen innert einem Jahr entspricht, zu Lasten der Versicherung fortgesetzt werden,
@@ -954,7 +959,8 @@ mammography screening.
 p.47 Vitamin-K-Prophylaxe
 
 2.45 Screening Mammographie: Ab dem
-50. Altersjahr alle zwei Jahre. Im Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss der
+50. Altersjahr alle zwei Jahre.
+Im Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss der
 Verordnung vom 23. Juni 199946 über
 die Qualitätssicherung bei Programmen
 zur Früherkennung von Brustkrebs
@@ -1145,8 +1151,9 @@ In der Risikoschwangerschaft
 Nach einem umfassenden Aufklärungsund Beratungsgespräch, das dokumentiert werden muss. Die Kontrollen
 dürfen nur durch Ärzte oder Ärztinnen
 durchgeführt werden, die über eine
-Zusatzausbildung für diese Untersuchungsmethode, welche auch die kommunikative Kompetenz umfasst, und
-über die nötige Erfahrung verfügen.
+Zusatzausbildung für diese Untersuchungsmethode, welche auch die
+kommunikative Kompetenz umfasst,
+und über die nötige Erfahrung verfügen.
 Ziffer 1 gilt bis zum 31. Dezember 2006
 Untersuchungsintervall nach klinischem
 Ermessen. Die Kontrollen dürfen nur
@@ -1177,7 +1184,7 @@ e.
 
 Kontrolle post-partum eine Untersuchung
 
-Zwischen sechster und zehnter post-partum-Woche: Zwischenanamnese,
+Zwischen sechster und zehnter postpartum-Woche: Zwischenanamnese,
 klinische und gynäkologische Untersuchung inkl. Beratung.
 
 Art. 14
@@ -1245,13 +1252,9 @@ Erkrankungen des Kausystems
 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
 durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG59). Voraussetzung ist, dass das Leiden Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung zu
 übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
-a.
 
 58
 59
-
-Erkrankungen der Zähne:
-1. Idiopathisches internes Zahngranulom,
 
 SR 832.10
 SR 832.10
@@ -1262,9 +1265,11 @@ SR 832.10
 
 Krankenversicherung
 
-2.
+a.
 
-Verlagerung und Überzahl von Zähnen und Zahnkeimen mit Krankheitswert (z. B. Abszess, Zyste);
+Erkrankungen der Zähne:
+1. Idiopathisches internes Zahngranulom,
+2. Verlagerung und Überzahl von Zähnen und Zahnkeimen mit Krankheitswert (z. B. Abszess, Zyste);
 
 b.
 
@@ -1308,13 +1313,12 @@ Allgemeinerkrankungen60
 
 1 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
 
-durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b
+durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen
+bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b
 KVG61):
 a.62 Erkrankungen des Blutsystems:
 1. Neutropenie, Agranulozytose,
 2. Schwere aplastische Anämie,
-3. Leukämien,
-
 60
 61
 62
@@ -1329,11 +1333,13 @@ Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 19
 
 Krankenpflege-Leistungsverordnung
 
+3.
 4.
 5.
 
 832.112.31
 
+Leukämien,
 Myelodysplastische Syndrome (MDS),
 Hämorraghische Diathesen.
 
@@ -1498,7 +1504,8 @@ ist;
 18. Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen oder
 vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne;
 19. Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine apparative Behandlung verlangt;
-20. Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn:
+20. Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden
+behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn:
 – die kephalometrische Beurteilung eine Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB von mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt;
 – bei den bleibenden Zähnen, exklusive Weisheitszähne, eine buccale
 Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt;
@@ -1907,9 +1914,12 @@ Art. 3394
 
 Zweckmässigkeit
 
-1 Die Zweckmässigkeit eines Arzneimittels in Bezug auf seine Wirkung und Zu-
+1 Die
 
-sammensetzung wird nach klinisch-pharmakologischen und galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr missbräuchlicher Verwendung beurteilt.
+Zweckmässigkeit eines Arzneimittels in Bezug auf seine Wirkung und
+Zusammensetzung wird nach klinisch-pharmakologischen und galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr missbräuchlicher
+Verwendung beurteilt.
+
 2 Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen,
 
 die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere
@@ -2000,7 +2010,8 @@ und Personalkosten. Er kann nach der Höhe des Fabrikabgabepreises abgestuft wer
 4 Der Vertriebsanteil für Arzneimittel, die aufgrund der Einteilung der Swissmedic
 
 nicht verschreibungspflichtig sind, besteht aus einem im Verhältnis zur Höhe des
-Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag). Dieser berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten werden.100
+Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag). Dieser
+berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten werden.100
 
 96
 97
@@ -2395,7 +2406,7 @@ eingesehen werden.
 
 Krankenversicherung
 
-Anhang 1
+Anhang 1129
 (Art. 1)
 
 Vergütungspflicht der obligatorischen
@@ -2403,6 +2414,8 @@ Krankenpflegeversicherung für bestimmte ärztliche Leistungen
 Einleitende Bemerkungen
 Dieser Anhang stützt sich auf Artikel 1 der Krankenpflege-Leistungsverordnung. Er
 enthält keine abschliessende Aufzählung der ärztlichen Pflicht- oder Nichtpflichtleistungen. Er enthält:
+
+129
 
 38
 
@@ -2421,6 +2434,9 @@ noch abgeklärt wird, für die jedoch die Kosten unter bestimmten Voraussetzunge
 
 besonders kostspielige oder schwierige Leistungen, die von der obligatorischen Krankenpflegeversicherung nur vergütet werden, wenn sie von hierfür
 qualifizierten Leistungserbringern durchgeführt werden.
+
+Fassung gemäss Ziff. III der V des EDI vom 17. Nov. 2003 (AS 2003 5283). Bereinigt
+durch Ziff. I der V des EDI vom 16. Juni 2004 (AS 2004 2973).
 
 Krankenpflege-Leistungsverordnung
 
@@ -4268,10 +4284,17 @@ Bei Risikosäuglingen auf Anordnung
 Atem- und Herzfreeines Arztes oder einer Ärztin einer
 quenzmonitoring
 regionalen SIDS-Abklärungsstelle.
+Hüftsonographie
+Ja
+Im Alter von 0–6 Wochen, durch speziell
+nach Graf bei
+in dieser Methode ausgebildete Ärzte
+Neugeborenen
+und Ärztinnen.
 5
 Dermatologie
-Ja
 PUVA-Behandlung
+Ja
 dermatologischer
 Affektionen
 Selektive Ultraviolett- Ja
@@ -4288,7 +4311,6 @@ acuminata
 – Keloid
 Klimatherapie am
 Toten Meer
-Ambulante BalneoPhototherapie
 
 Ja
 
@@ -4300,6 +4322,7 @@ gültig ab
 18.1.1979
 25.8.1988/
 1.1.1996
+1.7.2004
 
 15.11.1979
 Sofern unter verantwortlicher Aufsicht
@@ -4326,25 +4349,37 @@ Nein
 
 In Evaluation
 
-Nein
-
-In Evaluation
-
 1.7.2002
 1.1.2004
 1.1.1997/
 1.1.2001
-1.7.2002
 
 57
 
 832.112.31
 
-Massnahmen
-
 Krankenversicherung
 
+Massnahmen
+
 Leistungspflicht
+
+Voraussetzungen
+
+gültig ab
+
+Ambulante BalneoPhototherapie
+
+Nein
+
+In Evaluation
+
+1.7.2002
+
+Sofern vom Arzt oder der Ärztin selbst
+oder unter unmittelbarer ärztlicher Aufsicht durchgeführt.
+
+27.3.1969
 
 6
 Ophthalmologie
@@ -4382,15 +4417,6 @@ Dilatation bei Tränenkanalstenose
 mit Lacri-Cath
 
 58
-
-Voraussetzungen
-
-gültig ab
-
-Sofern vom Arzt oder der Ärztin selbst
-oder unter unmittelbarer ärztlicher Aufsicht durchgeführt.
-
-27.3.1969
 
 Ja
 
@@ -4981,13 +5007,17 @@ Nein
 
 Voraussetzungen
 
+gültig ab
+
 Indikationen:
 – Tumore im Bereich des Schädels:
 Chordome, Chondrosarkome,
 ORL-Tumoren (z.B. Plattenepithelkarzinome, Adenokarzinome,
 Adenoidcystische Karzinome,
-Mukoepidermoidkarzinome, Esthesioneuroblastome, seltene Tumore wie z.
-B. Paragangliome oder Hämangiopericytome)
+Mukoepidermoidkarzinome,
+Esthesioneuroblastome, seltene Tumore
+wie z. B. Paragangliome oder
+Hämangiopericytome)
 – Tumore des Hirns und der Hirnhäute
 (Low Grade Gliome Grad 1 und 2
 sowie Meningiome
@@ -5013,6 +5043,7 @@ Das Zentrum muss eine Betriebsbewilligung des BAG haben und über ausreichende E
 Einheitliches Evaluationsdesign mit
 Kosten- und Mengenstatistik.
 Indikationen:
+1.1.1996
 – Akustikusneurinome
 – Rezidive von Hypophysenadenomen
 oder Kraniopharyngeomen
@@ -5020,13 +5051,8 @@ oder Kraniopharyngeomen
 – arterio-venöse Missbildungen
 – Meningeome.
 In Evaluation
+1.1.1996
 – bei funktionellen Störungen
-
-gültig ab
-
-1.1.1996
-
-1.1.1996
 
 65
 
@@ -5260,28 +5286,28 @@ gültig ab
 Krankenpflege-Leistungsverordnung
 
 832.112.31
-Anhang 2129
+Anhang 2130
 (Art. 20)
 
 Mittel- und Gegenstände-Liste
 
-Anhang 3130
+Anhang 3131
 (Art. 28)
 
 Analysenliste
 
-Anhang 4131
+Anhang 4132
 (Art. 29)
 
 Arzneimittelliste mit Tarif
 
-129
+130
 
 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2004
 (siehe AS 2003 5283 Ziff. III Abs. 2).
-130 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Mai 2004
+131 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Mai 2004
 (siehe AS 2004 2029).
-131 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 2. Juli 2002
+132 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 2. Juli 2002
 (siehe AS 2002 3013).
 
 69

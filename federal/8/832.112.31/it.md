@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040501-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 20 aprile 2004)
+del 29 settembre 1995 (Stato 22 giugno 2004)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
@@ -2470,8 +2470,8 @@ Oftalmologia
 
 126
 
-Nuovo testo giusta il n. III cpv. 1 dell’O del DFI del 17 nov. 2003, in vigore dal
-1° gen. 2004 (RU 2003 5283).
+Nuovo testo giusta il n. III cpv. 1 dell’O del DFI del 17 nov. 2003 (RU 2003 5283).
+Aggiornato giusta il n. I dell'O del DFI del 16 giu. 2004 (RU 2004 2973).
 127 RS 832.112.31
 
 36
@@ -4395,11 +4395,6 @@ Praticata dal medico o sotto la sua
 della pittura per
 sorveglianza diretta.
 fanciulli
-Terapia dell’enuresi
-Sì
-Dai 5 anni compiuti.
-con apparecchio
-avvertitore
 Elettrostimolazione
 Sì
 In caso di disturbi organici della
@@ -4414,6 +4409,17 @@ In caso di lattanti a rischio, previa prerespirazione; monitoscrizione di un med
 raggio della respiraregionale di diagnosi della morte
 zione e della freimprovvisa (SIDS).
 quenza cardiaca
+Terapia dell’enuresi
+Sì
+Dai 5 anni compiuti.
+con apparecchio
+avvertitore
+Ecografia
+Sì
+Tra 0 e 6 settimane d’età, effettuato da
+dell’anca dei neonati
+un medico specialmente formato.
+secondo Graf
 5
 Dermatologia
 Terapia alla luce nera
@@ -4445,23 +4451,15 @@ Mare Morto
 Balneo-fototerapia
 No
 ambulatoriale
-6
-Oftalmologia
-Ortottica
-Sì
-Potenziali evocati
-visuali nell’ambito di
-esami oftalmologici
-speciali
-
-Sì
 
 7.3.1974
-1.1.1993
 16.2.1978
 18.1.1979
 25.8.1988/
 1.1.1996
+
+1.1.1993
+1.7.2004
 
 15.11.1979
 Sotto la responsabilità e il controllo del
@@ -4480,28 +4478,30 @@ In valutazione
 
 In valutazione
 
-Se eseguita dal medico o sotto la sua
-sorveglianza diretta.
-
 1.7.2002
 1.1.2004
 1.1.1997/
 1.1.2001
 1.7.2002
 
-27.3.1969
-15.11.1979
-
 55
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
+
+Assicurazione contro le malattie
 
 Rimunerazione obbligatoria
 
+6
+Oftalmologia
+Ortottica
+Sì
+Potenziali evocati
+visuali nell’ambito di
+esami oftalmologici
+speciali
 Biometria ultrasonica
 dell’occhio, prima di
 un’operazione della
@@ -4531,6 +4531,27 @@ Terapia fotodinamica
 della degenerazione
 maculare con Verteporfin
 
+Dilatazione per stenosi
+del canale lacrimale
+con Lacri-Cath
+
+56
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+Se eseguita dal medico o sotto la sua
+sorveglianza diretta.
+
+27.3.1969
+
+Sì
+
+15.11.1979
+
 Sì
 
 8.12.1983
@@ -4555,18 +4576,8 @@ No
 
 1.3.1995
 
-Dilatazione per stenosi
-del canale lacrimale
-con Lacri-Cath
-Oftalmoscopia a
-scansione laser
-
-56
-
 Sì
 No
-
-Condizioni
 
 Se l’anisometropia non può essere
 corretta con gli occhiali e se esiste
@@ -4577,11 +4588,6 @@ Sì
 Sì
 
 No
-Sì
-
-Decisione
-valida
-a partire dal
 
 1.1.1997
 1.1.2000
@@ -4603,6 +4609,27 @@ In valutazione
 fino al
 31.12.2005
 
+1.1.2003
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Rimunerazione obbligatoria
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+Oftalmoscopia a
+scansione laser
+
+Sì
+
 Indicazioni:
 – controllo della terapia in caso di
 glaucoma dal trattamento difficile,
@@ -4614,27 +4641,11 @@ verrà eseguito l’intervento
 
 1.1.2004
 
-1.1.2003
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Condizioni
-
-Decisione
-valida
-a partire dal
-
 Se eseguita dal medico o sotto la sua
 direzione e sorveglianza diretta
 (v. anche gli art. 10 e 11 OPre).
 
 23.3.1972
-
-Rimunerazione obbligatoria
 
 7
 Otorinolaringoiatria
@@ -4659,6 +4670,10 @@ della sordità delle due
 orecchie con
 resti uditivi
 inutilizzabili
+
+Impianto di un apparecchio uditivo
+mediante ancoraggio
+osseo percutaneo
 
 Sì
 
@@ -4688,15 +4703,7 @@ Sì
 
 Sì
 
-Impianto di un apparecchio uditivo
-mediante ancoraggio
-osseo percutaneo
-
 Sì
-
-Palatoplastica al laser
-
-No
 
 Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
@@ -4713,14 +4720,6 @@ Indicazioni:
 – malattie e malformazioni dell’orecchio medio e del condotto uditivo
 esterno che non possono essere
 corrette chirurgicamente;
-– unica alternativa a un intervento
-chirurgico a rischio sul solo orecchio
-funzionale;
-– intolleranza ad apparecchi a trasmissione aerea;
-– sostituzione di un apparecchio
-convenzionale a trasmissione ossea, a
-seguito dell’insorgenza di turbe, di
-tenuta o funzionalità insufficienti.
 
 1.4.1994/
 1.7.2002/
@@ -4728,15 +4727,13 @@ tenuta o funzionalità insufficienti.
 
 1.1.1996
 
-1.1.1997
-
 57
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
+
+Assicurazione contro le malattie
 
 Rimunerazione obbligatoria
 
@@ -4746,21 +4743,45 @@ Decisione
 valida
 a partire dal
 
+– unica alternativa a un intervento
+chirurgico a rischio sul solo orecchio
+funzionale;
+– intolleranza ad apparecchi a trasmissione aerea;
+– sostituzione di un apparecchio
+convenzionale a trasmissione ossea, a
+seguito dell’insorgenza di turbe, di
+tenuta o funzionalità insufficienti.
+Palatoplastica al laser
 Litotripsia del
 calcolo salivare
 
+8
+Psichiatria
+Terapia della tossicodipendenza
+– ambulatoria
+– ospedaliera
+Terapia sostitutiva in
+caso di dipendenza
+dagli oppiacei
+
+58
+
+No
+Sì
+
+Sì
+Sì
 Sì
 
 Esecuzione in un centro che disponga
 dell’esperienza necessaria (mediamente
 30 primi trattamenti all’anno).
 
+1.1.1997
 1.1.1997/
 1.1.2000/
 1.1.2001/
 1.1.2004
-
-Sì
 
 Ammissibile una riduzione delle prestazioni in caso di colpa grave dell’assicurato.
 
@@ -4794,31 +4815,8 @@ devono figurare nell’Elenco dei
 medicamenti con tariffa (EMT) oppure nell’Elenco delle specialità (ES)
 nel gruppo terapico (IT) approvato
 dall’UICM.
-3. La terapia sostitutiva comprende le
-prestazioni seguenti:
-a. prestazioni mediche:
-– esame d’entrata, inclusa
-l’anamnesi della dipendenza,
-status psichico e somatico con
-attenzione particolare alle turbe
-legate alla dipendenza e alla
-radice prima della dipendenza;
 
 1.1.2001
-
-8
-Psichiatria
-Terapia della tossicodipendenza
-– ambulatoria
-– ospedaliera
-Terapia sostitutiva in
-caso di dipendenza
-dagli oppiacei
-
-58
-
-Sì
-Sì
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -4834,6 +4832,15 @@ Rimunerazione obbligatoria
 
 Condizioni
 
+3. La terapia sostitutiva comprende le
+prestazioni seguenti:
+a. prestazioni mediche:
+– esame d’entrata, inclusa
+l’anamnesi della dipendenza,
+status psichico e somatico con
+attenzione particolare alle turbe
+legate alla dipendenza e alla
+radice prima della dipendenza;
 – richiesta d’informazioni supplementari (famiglia, convivente, servizi terapici precedenti);
 – determinazione della diagnosi e
 dell’indicazione;
@@ -4868,22 +4875,14 @@ destinati alle autorità;
 medico responsabile;
 – consulenza.
 4. La prestazione va fornita dall’istituzione competente secondo la cifra 1.
-5. Per la terapia sostitutiva è convenuta
-una rimunerazione forfettaria.
-Svezzamento ultracorto dagli oppiacei
-(UROD) sotto sedazione
-
-No
-
-1.1.2001
 
 59
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
+
+Assicurazione contro le malattie
 
 Rimunerazione obbligatoria
 
@@ -4893,6 +4892,10 @@ Decisione
 valida
 a partire dal
 
+5. Per la terapia sostitutiva è convenuta
+una rimunerazione forfettaria.
+Svezzamento ultracorto dagli oppiacei
+(UROD) sotto sedazione
 Svezzamento ultracorto dagli oppiacei
 (UROD) sotto anestesia
 Svezzamento ambulatoriale dagli oppiacei
@@ -4905,11 +4908,15 @@ Psicoterapia di gruppo
 
 No
 
+No
+
+1.1.2001
+
 In valutazione
 
-1.1.1998
-
 No
+
+1.1.1998
 
 1.1.1999
 
@@ -4989,6 +4996,23 @@ morbo di Crohn, colite ulcerosa).
 – In caso di iperparatiroidismo primario (se l’indicazione di operare non è
 chiara).
 – In caso di osteogenesis imperfecta.
+
+1.3.1995
+
+1.1.1999
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
 I costi degli esami DEXA sono assunti
 solo per l’esecuzione limitata a una
 regione del corpo.
@@ -4998,22 +5022,6 @@ dell’osteoporosi e al massimo ogni due
 anni.
 
 1.3.1995
-
-1.1.1999
-
-1.3.1995
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Rimunerazione obbligatoria
-
-Decisione
-valida
-a partire dal
 
 – mediante scanner
 Osteodensitometria
@@ -5027,6 +5035,8 @@ dell’attività osteoclastica
 – «Marker» della
 formazione ossea
 
+Rimunerazione obbligatoria
+
 No
 No
 
@@ -5044,8 +5054,6 @@ No
 No
 
 1.1.2003
-
-Condizioni
 
 9.2
 Altri procedimenti di formazione d’immagini
@@ -5077,13 +5085,6 @@ b. in oncologia:
 – in caso di linfomi maligni:
 staging, diagnostica di tumore
 residuo, diagnostica di recidiva;
-– staging di carcinomi polmonari
-non a piccole cellule e del
-melanoma maligno;
-– in caso di tumore alle cellule
-germinative dell’uomo:
-staging, tumore residuo dopo
-terapia;
 
 1.1.1999
 1.1.1994/
@@ -5111,6 +5112,13 @@ No
 
 Condizioni
 
+– staging di carcinomi polmonari
+non a piccole cellule e del
+melanoma maligno;
+– in caso di tumore alle cellule
+germinative dell’uomo:
+staging, tumore residuo dopo
+terapia;
 – in caso di carcinoma colorettale: restaging in caso di recidiva locale, metastasi linfonodali
 o metastasi a distanza in presenza di fondato sospetto (p. es.
 aumento di un marker tumorale); diagnosi di differenziazione
