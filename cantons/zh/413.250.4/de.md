@@ -1,0 +1,266 @@
+---
+jurisdiction: "ZH"
+number: "413.250.4"
+title: "Reglement für die Aufnahme in die Diplommittelschulen"
+lang: "de"
+version: "2000-01-01"
+source: "https://www.lexfind.ch/tolv/131768/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
+format: "pdf"
+---
+
+413.250.4
+Reglement
+für die Aufnahme in die Diplommittelschulen
+(vom 22. April 1986)1
+A. Allgemeine Bestimmungen
+§ 1.5 1 Der Eintritt in die 1. Klasse der Diplommittelschule setzt Vorbildung
+den Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Dreiteiligen
+Sekundarschule oder Gegliederten Sekundarschule oder eine gleichwertige Ausbildung voraus.
+2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, welche Zulassung
+zum Zeitpunkt der Anmeldung:
+– die Abteilung A der Dreiteiligen Sekundarschule besuchen oder
+– in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das erweiterte oder das mittlere Niveau besuchen.
+§ 1 a.5 Für Schüler von Schulen nach bisheriger Oberstufenorga- Vorbildung
+nisation setzt der Eintritt in die 1. Klasse der Diplommittelschule den Bisherige
+Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Sekundarschule Oberstufenorganisation
+oder eine gleichwertige Ausbildung voraus.
+§ 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
+vor dem 1. Mai* des Eintrittsjahres das 18. Altersjahr vollenden. Bei
+einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.5
+2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
+§ 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal Prüfungstermine
+des Schuljahres statt.
+2 Ausserordentliche Prüfungen können auf jedes Semesterende
+angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
+des Wohnortes).
+§ 4. Die Durchführung der Prüfungen obliegt den einzelnen Schu- Durchführung
+len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
+§ 5. Die Prüfungen sind nicht öffentlich.
+
+Ausschluss der
+Öffentlichkeit
+
+* Der Stichtag im Jahr 2000 ist der 1. April.
+
+1
+
+413.250.4
+
+Reglement für die Aufnahme in die Diplommittelschulen
+
+B. Aufnahme in die 1. Klasse
+Anforderungen
+
+§ 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der
+zürcherischen Sekundarschule sowie das vom Erziehungsrat erlassene
+Anschlussprogramm für den Übertritt von der Sekundarschule an
+zürcherische Mittelschulen massgebend.
+
+Prüfungsfächer
+
+§ 7. Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
+
+Schriftliche
+Prüfung
+
+§ 8. 1 Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+Deutsch:
+Verfassen eines Textes
+90 Minuten
+Textverständnis
+und Sprachbetrachtung
+45 Minuten
+Französisch:
+Textverständnis, Schreiben,
+Sprachbetrachtung
+90 Minuten
+Mathematik:
+Arithmetik/Algebra
+und Geometrie
+90 Minuten4
+2 Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse
+von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen.
+Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
+
+Mündliche
+Prüfung
+
+§ 9. 1 Die mündliche Prüfung umfasst alle drei Prüfungsfächer.
+Sie dauert pro Fach und Schüler etwa 15 Minuten.
+2 Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
+
+Prüfungsnote
+schriftlich
+
+§ 10. 1 Die Note der schriftlichen Prüfung ist das Mittel aus den
+Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der
+Note im Fach Deutsch hat die Note für den verfassten Text doppeltes,
+die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.4
+2 Die Note der mündlichen Prüfung ist das Mittel aus den Noten in
+allen drei Fächern.
+3 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
+ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das
+zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
+Mitte, so ist aufzurunden.
+
+mündlich
+allgemein
+
+2
+
+Reglement für die Aufnahme in die Diplommittelschulen
+
+413.250.4
+
+§ 11. 1 Für den Entscheid über die Aufnahme gilt bei Kandidaten Erfahrungsnote
+aus der 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder Berechtigung
+einer entsprechenden ausserkantonalen öffentlichen Schule folgende
+Regelung:
+– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder die Stammklasse mit
+erweiterten Anforderungen sowie mindestens ein mittleres und ein
+erweitertes Niveau der Gegliederten Sekundarschule besuchen,
+wird die Erfahrungsnote berücksichtigt.
+– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in zwei Fächern das
+Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht berücksichtigt.5
+1a Für Schüler von Schulen nach bisheriger Oberstufenorganisation
+wird für den Entscheid über die Aufnahme bei Kandidaten, die im
+Zeitpunkt der Anmeldung die 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder eine entsprechende ausserkantonale öffentliche Schule besuchen, die Erfahrungsnote mitberücksichtigt.5
+2 Massgebend ist das letzte reguläre Zeugnis.
+Zeugnis
+3 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
+das Zeugnis mit der Anmeldung erhält.
+4 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Berechnung
+Französisch (mündlich und schriftlich) und Mathematik.3
+§ 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
+schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
+mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
+abgewiesen. Die übrigen Kandidaten haben in allen drei Fächern eine
+mündliche Prüfung abzulegen.
+2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als
+bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus
+der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt
+nicht erreichen, werden abgewiesen.
+§ 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht Entscheid ohne
+berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
+Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
+Alle übrigen Kandidaten haben in allen drei Fächern eine mündliche
+Prüfung abzulegen.
+
+3
+
+413.250.4
+
+Reglement für die Aufnahme in die Diplommittelschulen
+
+2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen
+Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden
+abgewiesen.
+
+Übertritt aus
+Mittelschulen
+
+§ 14. 1 Schüler kantonalzürcherischer und eidgenössisch anerkannter Maturitätsschulen werden nach Abschluss des reglementarischen
+9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
+2 Schüler kantonalzürcherischer und eidgenössisch anerkannter
+Maturitätsschulen werden nach dem reglementarischen 10. Schuljahr
+prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten.
+3 Schüler dieser Schulen können im 9. oder 10. Schuljahr vorsorglich eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier Übertritt in Frage gestellt ist. Vorbehalten bleibt § 2 (Altersgrenze).
+§ 15. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
+
+Doppelanmeldung und Nachprüfung
+
+§ 16. Schüler, welche sich sowohl an eine Maturitätsschule als
+auch an eine Diplommittelschule anmelden, legen zuerst die Aufnahmeprüfung an der Maturitätsschule ab. Sie werden, wenn das
+Prüfungsergebnis mindestens 3,75 (ohne Erfahrungsnote 3,25) beträgt,
+an der Diplommittelschule zu einer Nachprüfung zugelassen.
+
+Probezeit
+
+§ 17. 1 Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf
+eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende
+November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss
+Promotionsreglement über die endgültige Aufnahme.2
+2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
+bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
+in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
+nicht überschritten haben.
+3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
+Probezeit nur im unmittelbar folgenden Schuljahr.
+
+4
+
+Reglement für die Aufnahme in die Diplommittelschulen
+
+413.250.4
+
+C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
+des Schuljahres
+§ 18. 1 Schüler, die in eine höhere Klasse oder nach Beginn des VorausSchuljahres in die 1. Klasse eintreten wollen, müssen sich über eine setzungen
+entsprechende Vorbildung ausweisen. Dieser Eintritt kann für Schüler
+aus Diplommittelschulen spätestens ein Jahr, für Schüler aus andern
+Mittelschulen in der Regel spätestens zwei Jahre vor dem Diplomabschluss erfolgen.
+2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
+verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
+Mittelschule verweigert werden. Der Präsident der Aufsichtskommission/Schulkommission5 entscheidet darüber auf Antrag der Schulleitung.
+§ 19. 1 Schüler öffentlicher Mittelschulen werden prüfungsfrei Aufnahmeaufgenommen, sofern sie in ihrem letzten Zeugnis in den für die bedingungen
+Diplommittelschule massgebenden Fächern und gemäss Promotionsreglement für die Diplommittelschulen die Bedingungen der definitiven Promotion erfüllt haben. Die Schulleitung kann in schulspezifischen Fächern eine Nachprüfung anordnen.
+2 Alle andern Schüler haben eine Prüfung nach Anordnung der
+Schulleitung abzulegen.
+§ 20. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
+Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
+einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
+gemäss Promotionsreglement über die endgültige Aufnahme.
+§ 21. Schüler, die ausgetreten sind, haben bei ihrem Wiederein- Wiedereintritt
+tritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden angerechnet.
+
+D. Besondere Bestimmungen
+§ 22. Schulleitung oder zuständige Konvente können bei ihren Freie
+Entscheiden über die Aufnahme besonderen Umständen angemessen Würdigung
+Rechnung tragen.
+§ 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fäl- Hospitanten
+len ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen nicht.
+
+5
+
+413.250.4
+
+Reglement für die Aufnahme in die Diplommittelschulen
+
+E. Rechtsmittel
+§ 24.5 1 Der Rekurs ist zulässig
+gegen Aufnahmeentscheide gemäss den Abschnitten B, C und D
+bei der Aufsichtskommission/Schulkommission,
+gegen den Entscheid des Präsidenten der Aufsichtskommission/
+Schulkommission gemäss § 18 Abs. 2 bei der Schulrekurskommission.
+2 Das Rekursrecht steht dem Inhaber der elterlichen Gewalt zu.
+
+Rekursrecht
+
+–
+–
+
+F. Schlussbestimmung
+Gültigkeit
+
+§ 25. Das vorliegende Reglement ersetzt das Reglement für die
+Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987 in Kraft.
+
+Zürich, 22. April 1986
+Im Namen des Erziehungsrats
+Der Präsident:
+Der Sekretär:
+Gilgen
+Hassler
+
+1
+
+OS 62, 229. Vom Erziehungsrat erlassen.
+Fassung gemäss ERB vom 27. Oktober 1987. In Kraft seit 1. Januar 1989.
+3 Fassung gemäss ERB vom 31. August 1993. In Kraft seit 1. Januar 1994.
+4 Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
+5 Fassung gemäss ERB vom 29. Juni 1999. In Kraft ab 1. Januar 2000.
+2
+
+6
