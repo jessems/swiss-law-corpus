@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordinanza del 14 marzo 1994 concernente la costruzione e l'esercizio dei battelli e degli impianti per il trasporto professionale di viaggiatori (Ordinanza sulla costruzione dei battelli, OCB)"
 short: "OCB"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20000301-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di navigazione
 747.201.7
 
 (Ordinanza sulla costruzione dei battelli, OCB)
-del 14 marzo 1994 (Stato 28 marzo 2000)
+del 14 marzo 1994 (Stato 29 agosto 2000)
 
 Il Consiglio federale svizzero,
 visto l’articolo 56 della legge federale del 3 ottobre 19751 sulla navigazione interna;
@@ -36,10 +36,9 @@ zioni delle imprese pubbliche di navigazione.
 2 Per la costruzione, l’attrezzatura e l’esercizio di battelli adibiti al trasporto di pas-
 
 seggeri di imprese di navigazione che non dispongono di concessione federale sono
-applicabili gli articoli 5-12, 17-19, 21-40, 43-49 e 57.
-3 Sono salve le convenzioni internazionali e le prescrizioni che si fondano su di
+applicabili gli articoli 5–12, 17–19, 21–40, 43–49 e 57.
+3 Sono salve le convenzioni internazionali e le prescrizioni che si fondano su di esse.
 
-esse.
 Art. 2
 
 Definizioni
@@ -60,6 +59,7 @@ dei trasporti (Ufficio federale).
 2 Autorità di vigilanza per le imprese di navigazione che non sono titolari di una
 
 concessione federale sono le autorità cantonali competenti.
+
 RU 1994 1011
 1
 RS 747.201
@@ -234,18 +234,15 @@ Obbligo di notifica delle imprese pubbliche di navigazione
 1 Le imprese pubbliche di navigazione presentano regolarmente all'Ufficio federale
 
 un rapporto sullo stato dei loro battelli e delle loro installazioni. Il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni11 (Dipartimento) emana prescrizioni sul genere, sull'ampiezza e sullo scadenzario delle notificazioni da trasmettere.
-2 In caso di infortuni o perturbazioni eccezionali dell'esercizio, l'obbligo di notifica è
-
-retto dall'ordinanza dell'11 novembre 192512 concernente la procedura da seguire in
-casi di messa in pericolo della sicurezza delle ferrovie e della navigazione o d'infortuni accaduti durante l'esercizio.
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200012 concernente le inchieste sugli infortuni.13
 
 Capitolo 2: Approvazione dei piani
-Art. 1613
+Art. 1614
 
 Installazioni per la navigazione
 
-Le disposizioni della legge federale del 20 dicembre 195714 e dell’ordinanza del
-2 febbraio 200015 sulla procedura d’approvazione dei piani di impianti ferroviari
+Le disposizioni della legge federale del 20 dicembre 195715 e dell’ordinanza del
+2 febbraio 200016 sulla procedura d’approvazione dei piani di impianti ferroviari
 sono applicabili per analogia alla procedura d’approvazione dei piani relativi alle
 costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e installazioni di terzi
 (impianti accessori).
@@ -264,15 +261,18 @@ essere approvati dall'autorità competente.
 11
 12
 13
-
 14
+
 15
+16
 
 4
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 RS 742.161
-Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
+Nuovo testo giusta il n. II 4 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
+Nuovo testo giusta il n. II 5 dell'O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
 703).
 RS 742.101
@@ -288,7 +288,7 @@ più volte nello stesso modo e per la medesima funzione l'autorità competente p
 semplificare la procedura d'approvazione dei piani.
 
 Capitolo 3: Autorizzazione d’esercizio
-Art. 1816
+Art. 1817
 
 Principio
 
@@ -306,7 +306,7 @@ bordo possono trovarsi soltanto persone che partecipano direttamente alla costru
 prova ad altre condizioni.
 3 L'ispezione d'ammissione, necessaria in virtù dell'articolo 96 dell'ordinanza dell'8
 
-novembre 197817 sulla navigazione interna ai fini del rilascio della licenza di navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza
+novembre 197818 sulla navigazione interna ai fini del rilascio della licenza di navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza
 e delle disposizioni d'esecuzione.
 Art. 20
 
@@ -324,9 +324,9 @@ Trasformazioni
 nata una nuova prova dei battelli e delle installazioni.
 2 Se del caso, la licenza di navigazione dovrà essere adeguata.
 
-16
-
 17
+
+18
 
 Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
@@ -757,8 +757,8 @@ Art. 52
 Contratto di trasporto
 
 Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre
-198518 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
-198619.
+198519 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
+198620.
 Art. 53
 
 Ricorsi
@@ -766,8 +766,8 @@ Ricorsi
 Contro le decisioni dell'Ufficio federale può essere interposto ricorso. La procedura
 è retta dalle disposizioni generali sulla giurisdizione federale.
 
-18
 19
+20
 
 12
 
@@ -784,7 +784,7 @@ Disposizioni penali
 
 Le infrazioni alle prescrizioni della presente ordinanza e delle relative disposizioni
 d’esecuzione e decisioni sono punite giusta l’articolo 48 della legge federale sulla
-navigazione interna20.
+navigazione interna21.
 
 Capitolo 9: Disposizioni finali
 Art. 55
@@ -796,12 +796,12 @@ Art. 56
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 9 agosto 197221 concernente la navigazione sottoposta a concessione o a permesso è modificata come segue:
+1. L’ordinanza del 9 agosto 197222 concernente la navigazione sottoposta a concessione o a permesso è modificata come segue:
 Art. 1 cpv. 1
 ...
 Art. 29 a 47 e 56 cpv. 2
 Abrogati
-2. L'ordinanza dell'8 novembre 197822 sulla navigazione sulle acque svizzere è modificata come segue:
+2. L'ordinanza dell'8 novembre 197823 sulla navigazione sulle acque svizzere è modificata come segue:
 Art. 42 a Rotta
 ...
 allegato 7, modello 3
@@ -817,9 +817,9 @@ vigore della presente ordinanza restano valevoli.
 
 applicabili ai battelli che sono già in servizio all'entrata in vigore della presente or-
 
-20
 21
 22
+23
 
 RS 747.201
 [RU 1972 1895, 1974 1976, 1987 1052 art. 52 lett. d, 1988 1223 art. 42 cpv. 2, 1996 146

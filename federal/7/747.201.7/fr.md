@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordonnance du 14 mars 1994 sur la construction et l'exploitation des bateaux et des installations pour le transport professionnel de voyageurs (Ordonnance sur la construction des bateaux, OCEB)"
 short: "OCEB"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20000301-fr-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20001001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de navigation
 747.201.7
 
 (Ordonnance sur la construction des bateaux, OCB)
-du 14 mars 1994 (Etat le 28 mars 2000)
+du 14 mars 1994 (Etat le 29 août 2000)
 
 Le Conseil fédéral suisse,
 vu l’article 56 de la loi fédérale du 3 octobre 19751 sur la navigation intérieure;
@@ -235,17 +235,16 @@ de navigation
 
 sur l’état de leurs bateaux et installations. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication11 (département) édicte des
 prescriptions sur le genre, l’ampleur et le calendrier des renseignements à fournir.
-2 En cas d’accident ou de perturbation extraordinaire de l’exploitation, l’obligation
-d’annoncer est régie par l’ordonnance du 11 novembre 192512 sur la procédure à
-suivre en cas d’atteinte à la sécurité des chemins de fer et de la navigation ou d’accidents survenus au cours de l’exploitation.
+2 Pour le reste, l'ordonnance du 28 juin 2000 sur les enquêtes en cas d'accident des
+transports publics12 est applicable.13
 
 Chapitre 2: Approbation des plans
-Art. 1613
+Art. 1614
 
 Installations destinées à la navigation
 
-Les dispositions de la loi du 20 décembre 1957 sur les chemins de fer14 et de
-l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires15 s’appliquent par analogie à la procédure d’approbation des
+Les dispositions de la loi du 20 décembre 1957 sur les chemins de fer15 et de
+l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires16 s’appliquent par analogie à la procédure d’approbation des
 plans des constructions et installations servant exclusivement ou principalement à
 l’exploitation d’une entreprise publique de navigation ainsi qu’à la procédure applicable aux constructions et installations de tiers (installations annexes).
 Art. 17
@@ -265,11 +264,14 @@ tente avant l’acquisition de bateaux construits.
 13
 14
 15
+16
 
 4
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 742.161
+Nouvelle teneur selon le ch. II 4 de l'annexe à l'O du 28 juin 2000 sur les enquêtes en cas
+d'accident des transports publics, en vigueur depuis le 1er oct. 2000 (RS 742.161).
 Nouvelle teneur selon le ch. II 5 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
 RS 742.101
@@ -285,7 +287,7 @@ ments de construction et les objets d’équipement qui sont utilisés plusieurs
 exactement de la même manière et pour la même fonction.
 
 Chapitre 3: Autorisation d’exploiter
-Art. 1816
+Art. 1817
 
 Principe
 
@@ -301,7 +303,7 @@ Bateaux
 des courses d’essai. Ces courses d’essai doivent avoir été autorisées par l’autorité
 compétente. Les bateaux ne peuvent alors transporter que les personnes qui ont participé directement à la construction ou qui participent directement aux essais. L’autorité compétente peut assortir l’autorisation des courses d’essai à d’autres obligations.
 3 L’inspection d’admission, condition sine qua non de la délivrance du permis de
-navigation selon l’article 96 de l’ordonnance du 8 novembre 197817 sur la navigation intérieure, doit montrer que le bateau satisfait aux exigences de la présente ordonnance et de ses dispositions d’exécution.
+navigation selon l’article 96 de l’ordonnance du 8 novembre 197818 sur la navigation intérieure, doit montrer que le bateau satisfait aux exigences de la présente ordonnance et de ses dispositions d’exécution.
 
 Art. 20
 
@@ -319,8 +321,8 @@ Transformations
 bateaux et les installations peuvent être soumis à un nouvel essai pratique.
 2 Le permis de navigation sera adapté le cas échéant.
 
-16
 17
+18
 
 Nouvelle teneur selon le ch. II 5 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
@@ -731,16 +733,16 @@ Art. 52
 
 Contrat de transport
 
-Les prescriptions de la loi fédérale du 4 octobre 198518 sur le transport public et
-l’ordonnance y relative du 5 novembre 198619 sont applicables au contrat de transport.
+Les prescriptions de la loi fédérale du 4 octobre 198519 sur le transport public et
+l’ordonnance y relative du 5 novembre 198620 sont applicables au contrat de transport.
 Art. 53
 
 Recours
 
 Les décisions de l’office fédéral peuvent faire l’objet d’un recours. La procédure est
 régie par les dispositions générales sur la procédure fédérale.
-18
 19
+20
 
 12
 
@@ -757,7 +759,7 @@ Dispositions pénales
 
 Les infractions aux prescriptions de la présente ordonnance et aux dispositions
 d’exécution et décisions y relatives sont réprimées en vertu de l’article 48 de la loi
-fédérale du 3 octobre 1975 20 sur la navigation intérieure.
+fédérale du 3 octobre 197521 sur la navigation intérieure.
 
 Chapitre 9: Dispositions finales
 Art. 55
@@ -769,12 +771,12 @@ Art. 56
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 9 août 197221 sur la navigation soumise à concession et à autorisation est modifiée comme il suit:
+1. L’ordonnance du 9 août 197222 sur la navigation soumise à concession et à autorisation est modifiée comme il suit:
 Art. 1er, 1er al.
 ...
 Art. 29 à 47 et 56, 2e al.
 Abrogés
-2. L’ordonnance du 8 novembre 197822 sur la navigation intérieure est modifiée
+2. L’ordonnance du 8 novembre 197823 sur la navigation intérieure est modifiée
 comme il suit:
 Art. 42a
 ...
@@ -791,9 +793,9 @@ en vigueur de la présente ordonnance restent valables.
 
 plicables aux bateaux qui sont déjà en service au moment de l’entrée en vigueur de
 
-20
 21
 22
+23
 
 RS 747.201
 [RO 1972 1719, 1974 1976, 1987 1052 art. 52 let. d, 1988 1223 art. 42 al. 2, 1996 146
