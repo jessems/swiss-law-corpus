@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20030201-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 28 janvier 2003)
+du 8 octobre 1999 (Etat le 20 avril 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63 et 64 de la Constitution fédérale1;
@@ -65,7 +65,7 @@ a.
 
 permettre aux étudiants d’entreprendre les études de leur choix, sous réserve
 des conditions d’immatriculation et des dispositions y relatives de l’accord
-intercantonal universitaire du 2 février 19973;
+intercantonal universitaire du 20 février 19973;
 
 b.
 
@@ -76,13 +76,12 @@ c.
 faciliter le passage des étudiants entre les hautes écoles universitaires;
 
 RO 2000 948
-RS 101
-FF 1999 271
-RS 414.23
-
 1
+RS 101
 2
+FF 1999 271
 3
+RS 414.23
 
 1
 
@@ -96,7 +95,12 @@ faciliter l’assurance qualité;
 
 e.
 
-assurer la comparabilité des coûts, des prestations et des filières d’études.
+assurer la comparabilité des coûts, des prestations et des filières d’études;
+
+f.4
+
+renforcer le droit de participation des étudiants et du corps intermédiaire
+dans les universités5.
 
 2 Elle applique ce faisant le principe de l’unité de l’enseignement et de la recherche.
 
@@ -109,8 +113,8 @@ Définitions
 nales, les écoles polytechniques fédérales [EPF], les institutions universitaires ayant
 droit aux subventions) et les hautes écoles spécialisées.
 2 On entend par cantons universitaires les cantons qui assument la charge principale
-d’une université ayant droit aux subventions.
 
+d’une université ayant droit aux subventions.
 Art. 4
 
 Participation de la Confédération à la politique universitaire
@@ -144,6 +148,11 @@ domaine des EPF) et des cantons dans le domaine des hautes écoles universitaire
 Le Conseil fédéral est autorisé à conclure cette convention.
 2 La Conférence universitaire suisse est composée:
 
+4
+5
+
+2
+
 a.
 
 de deux représentants de la Confédération;
@@ -155,24 +164,25 @@ d’un représentant de chacun des cantons universitaires;
 c.
 
 de deux représentants des cantons non universitaires.
-
-3 La convention de coopération fixe les principes du règlement, les modalités de la
-prise de décision et la répartition des charges financières.
-
-2
+Introduite par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 2013 2014; FF 2003 2067).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
+RO 1974 1051].
 
 Aide aux universités - Loi
 
-Art. 6
-
 414.20
+
+3 La convention de coopération fixe les principes du règlement, les modalités de la
+
+prise de décision et la répartition des charges financières.
+Art. 6
 
 Attributions
 
-1 La convention
+1 La
 
-de coopération peut déclarer la Conférence universitaire suisse
-
+convention de coopération peut déclarer la Conférence universitaire suisse
 compétente pour:
 a.
 
@@ -224,9 +234,7 @@ qu’elles sont remplies;
 b.
 
 formuler des propositions en vue de mettre en place à l’échelle nationale une
-procédure permettant d’agréer les institutions qui souhaitent obtenir
-l’accréditation soit pour elles-mêmes, soit pour certaines de leurs filières
-d’études;
+procédure permettant d’agréer les institutions qui souhaitent obtenir l’accréditation soit pour elles-mêmes, soit pour certaines de leurs filières d’études;
 
 c.
 
@@ -235,9 +243,9 @@ légitimité de l’accréditation.
 
 3 La convention de coopération fixe les modalités techniques concernant notamment
 l’organisation et le financement.
-4 La Confédération assume au maximum 50 % des dépenses liées à la surveillance de
+4 La Confédération assume au maximum 50 % des dépenses liées à la surveillance
 
-l’assurance qualité et à l’accréditation qui donnent droit à une subvention.
+de l’assurance qualité et à l’accréditation qui donnent droit à une subvention.
 
 3
 
@@ -257,7 +265,8 @@ Art. 9
 Collaboration avec les instances nationales du domaine
 des hautes écoles spécialisées
 
-La Conférence universitaire suisse collabore avec les instances nationales du domaine des hautes écoles spécialisées.
+La Conférence universitaire suisse collabore avec les instances nationales du
+domaine des hautes écoles spécialisées.
 Art. 10
 
 Consultation
@@ -326,13 +335,13 @@ b.
 adhèrent à la répartition des tâches proposée par la Conférence universitaire
 suisse;
 
-Aide aux universités - Loi
-
-414.20
-
 c.
 
 appliquent le principe de la reconnaissance mutuelle des unités de cours;
+
+Aide aux universités - Loi
+
+414.20
 
 d.
 
@@ -374,9 +383,10 @@ c.
 
 contributions supplémentaires liées à des projets.
 
-2 Elle peut allouer des aides financières à des institutions communes des hautes
+2 Elle peut allouer des aides financières à des institutions communes des hautes éco-
 
-écoles universitaires lorsque celles-ci assument des tâches d’intérêt national. Ces aides représentent au plus 50 % des charges d’exploitation.
+les universitaires lorsque celles-ci assument des tâches d’intérêt national. Ces aides
+représentent au plus 50 % des charges d’exploitation.
 3 L’Assemblée fédérale autorise:
 
 a.
@@ -398,27 +408,30 @@ Principe
 
 1 Dans les limites des crédits ouverts, la Confédération alloue aux cantons universi-
 
-taires et aux institutions universitaires ayant droit aux subventions une subvention
-de base au titre de participation à la couverture des frais de fonctionnement.
+taires et aux institutions universitaires ayant droit aux subventions une subvention de
+base au titre de participation à la couverture des frais de fonctionnement.
 2 Elle prévoit chaque année une enveloppe financière à cet effet.
 
-5
-
-414.20
-
 Art. 15
-
-Haute école
 
 Calcul de la subvention
 
 1 L’enveloppe financière est répartie entre les ayants droit essentiellement en fonc-
 
 tion de leurs prestations en matière d’enseignement et de recherche.
+
+5
+
+414.20
+
+Haute école
+
 2 Les subventions pour l’enseignement sont versées selon le nombre d’étudiants.
+
 Elles sont calculées en particulier en fonction de la durée réglementaire des études et
 de la fréquentation de certaines disciplines universitaires par les étudiants.
 3 Les subventions versées pour la recherche sont calculées notamment en fonction
+
 des prestations en matière de recherche et des fonds de tiers (Fonds national suisse
 de la recherche scientifique, projets de l’Union européenne, Commission pour la
 technologie et l’innovation ainsi que de fonds privés et d’autres fonds publics) obtenus par l’université ou l’institution.
@@ -426,11 +439,12 @@ technologie et l’innovation ainsi que de fonds privés et d’autres fonds pub
 
 d’étudiants étrangers inscrits dans une université par rapport au nombre total
 d’étudiants étrangers inscrits dans les universités ayant droit aux subventions.
-5 6 % en moyenne des moyens disponibles pendant l’ensemble de la période de subventionnement peuvent être affectés à des mesures destinées à soutenir et à renforcer
+5 6 % en moyenne des moyens disponibles pendant l’ensemble de la période de sub-
+
+ventionnement peuvent être affectés à des mesures destinées à soutenir et à renforcer
 la compétitivité des petites et moyennes universités afin de leur faciliter le passage
 au système de subventionnement axé sur les prestations. A cet effet, des montants
 forfaitaires peuvent être alloués aux universités concernées.
-
 Art. 16
 
 Dispositions d’exécution
@@ -440,23 +454,13 @@ Dispositions d’exécution
 calcul et définit le poids relatif des critères d’allocation.
 2 Il consulte la Conférence universitaire suisse.
 
-Art. 174
+Art. 176
 
 Contributions forfaitaires allouées aux institutions
 
-Le Groupement de la science et de la recherche peut conclure des contrats de prestations avec les institutions ayant droit à des subventions et leur allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention
-au sens de l’art. 15. La contribution ne peut excéder 45 % des frais d’exploitation
+Le Groupement de la science et de la recherche peut conclure des contrats de prestations avec les institutions ayant droit à des subventions et leur allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au
+sens de l’art. 15. La contribution ne peut excéder 45 % des frais d’exploitation
 effectifs.
-
-4
-
-6
-
-Nouvelle teneur selon le ch. II 3 de l'annexe à la LF du 22 mars 2002 sur l'adaptation des
-dispositions du droit fédéral en matière d'organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-
-Aide aux universités - Loi
 
 Section 4
 
@@ -466,25 +470,39 @@ Art. 18
 
 Principes
 
-414.20
+1 Dans les limites des crédits ouverts, des contributions aux investissements sont
 
-1 Dans les limites des crédits ouverts, des contributions aux investissements sont al-
-
-louées pour l’enseignement, la recherche et d’autres services dans les universités.
+allouées pour l’enseignement, la recherche et d’autres services dans les universités.
 2 Les contributions sont versées pour:
 
 a.
 
+6
+
+6
+
 l’achat, la construction ou la transformation de bâtiments lorsque le montant
 des dépenses dépasse 3 millions de francs;
 
+Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+
+Aide aux universités - Loi
+
 b.
 
-l’acquisition et l’installation d’appareils scientifiques, de machines et
-d’engins et de moyens informatiques lorsque le montant des dépenses dépasse 300 000 francs.
+414.20
 
-3 Les contributions sont versées pour des projets rationnels qui satisfont aux principes de la répartition des tâches et de la collaboration entre les hautes écoles.
+l’acquisition et l’installation d’appareils scientifiques, de machines et
+d’engins et de moyens informatiques lorsque le montant des dépenses
+dépasse 300 000 francs.
+
+3 Les contributions sont versées pour des projets rationnels qui satisfont aux princi-
+
+pes de la répartition des tâches et de la collaboration entre les hautes écoles.
 4 La contribution maximale de la Confédération s’échelonne entre 30 % et 55 % des
+
 dépenses selon la capacité financière du canton; elle ne peut dépasser 45 % lorsqu’il
 s’agit d’une institution ayant droit aux subventions.
 5 Ne donnent pas droit à une contribution, en particulier:
@@ -511,14 +529,9 @@ peut prévoir un mode de calcul forfaitaire pour chaque type d’investissement.
 les constructions, les taux maximaux sont fixés par mètre carré de surface utile.
 2 Il règle les modalités de versement.
 3 Le Département fédéral de l’intérieur (département) statue sur les demandes de
+
 contributions. Il peut déléguer cette compétence à l’office compétent si le montant
 ne dépasse pas 5 millions de francs.
-
-7
-
-414.20
-
-Haute école
 
 Section 5
 
@@ -543,6 +556,12 @@ doivent fournir, en principe, une contribution appropriée.
 
 évalue la contribution que le bénéficiaire est tenu d’apporter en vertu de l’al. 2.
 
+7
+
+414.20
+
+Haute école
+
 Chapitre 4
 
 Compétence pour conclure des accords internationaux
@@ -564,17 +583,14 @@ c.
 la participation à des programmes internationaux.
 
 2 Il tient compte des compétences des cantons et veille à leurs intérêts.
-3 Il consulte les cantons, la Conférence universitaire suisse et les instances dirigeantes des hautes écoles universitaires concernées avant de conclure un accord.
+3 Il consulte les cantons, la Conférence universitaire suisse et les instances dirigean-
+
+tes des hautes écoles universitaires concernées avant de conclure un accord.
 4 Il consulte également les étudiants sur les questions importantes.
 5 Il peut déléguer au département la compétence de conclure des accords quand ils
+
 sont de nature purement technique.
 6 L’Assemblée fédérale vote les crédits par voie d’arrêté fédéral simple.
-
-8
-
-Aide aux universités - Loi
-
-414.20
 
 Chapitre 5
 Section 1
@@ -591,15 +607,27 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 22 mars 1991 sur l’aide aux universités5 est abrogée.
+La loi fédérale du 22 mars 1991 sur l’aide aux universités7 est abrogée.
 Art. 25
 
 Modification du droit en vigueur
 
-La loi fédérale du 9 octobre 1992 sur la statistique fédérale6 est modifiée comme
+La loi fédérale du 9 octobre 1992 sur la statistique fédérale8 est modifiée comme
 suit:
 Art. 10, al. 3ter
 ...
+
+7
+8
+
+8
+
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+Aide aux universités - Loi
+
+414.20
 
 Section 2
 
@@ -615,7 +643,8 @@ de la moitié des partenaires cantonaux pouvant adhérer à la conférence en fo
 et tant que cette condition est remplie.
 2 Lorsque la Conférence universitaire suisse ne peut pas ou ne peut plus accomplir
 
-ses tâches, le Conseil fédéral prend des mesures garantissant l’octroi des aides financières.
+ses tâches, le Conseil fédéral prend des mesures garantissant l’octroi des aides
+financières.
 Art. 27
 
 Calcul des subventions de base
@@ -627,30 +656,15 @@ manière progressive.
 
 troisième année 75 % et la quatrième année 100 % sont versés conformément à
 l’art. 15. La fraction restante est répartie entre les ayants droit conformément aux
-art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités7.
-
-5
-6
-7
-
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-
-9
-
-414.20
-
+art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités9.
 Art. 28
-
-Haute école
 
 Investissements en cours
 
 Les investissements décidés de bonne foi par un canton universitaire avant l’entrée
 en vigueur de la présente loi, en vertu d’un décret voté par un parlement cantonal,
 sont subventionnés pour les années 2000 à 2002 conformément à la loi du 22 mars
-1991 sur l’aide aux universités8.
+1991 sur l’aide aux universités10.
 
 Section 3
 
@@ -661,12 +675,32 @@ Art. 29
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 20009
+Date de l’entrée en vigueur: 1er avril 200011
 
-8
 9
+10
+11
+
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+ACF du 13 mars 2000 (RO 2000 957)
+
+9
+
+414.20
 
 10
 
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-ACF du 13 mars 2000 (RO 2000 957)
+Haute école
+
+Aide aux universités - Loi
+
+414.20
+
+11
+
+414.20
+
+12
+
+Haute école

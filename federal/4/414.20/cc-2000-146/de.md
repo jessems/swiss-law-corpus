@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20030201-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 28. Januar 2003)
+vom 8. Oktober 1999 (Stand am 20. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63 und 64 der Bundesverfassung1,
@@ -29,10 +29,10 @@ Art. 1
 
 Grundsätze und Ziele
 
-1 Der Bund arbeitet mit den Kantonen im Bereich der universitären Hochschulpoli-
+1 Der Bund arbeitet mit den Kantonen im Bereich der universitären Hochschulpolitik
 
-tik partnerschaftlich zusammen; er kann sich an gemeinsamen Einrichtungen der
-universitären Hochschulen beteiligen, wenn sie Aufgaben von gesamtschweizerischer Bedeutung erfüllen.
+partnerschaftlich zusammen; er kann sich an gemeinsamen Einrichtungen der universitären Hochschulen beteiligen, wenn sie Aufgaben von gesamtschweizerischer
+Bedeutung erfüllen.
 2 Um die Qualität von Lehre und Forschung zu fördern, setzt er sich ein für:
 
 a.
@@ -61,25 +61,20 @@ Besondere Förderungsziele des Bundes
 a.
 
 den Studierenden das Studium ihrer Wahl unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in
-der Interkantonalen Universitätsvereinbarung vom 2. Februar 19973 ermöglichen;
+der Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 ermöglichen;
 
 b.
 
 die Gleichstellung zwischen Frauen und Männern auf allen universitären
 Stufen verwirklichen;
 
-c.
-
-den Studierenden den Wechsel der universitären Hochschulen erleichtern;
-
 AS 2000 948
-SR 101
-BBl 1999 297
-SR 414.23
-
 1
+SR 101
 2
+BBl 1999 297
 3
+SR 414.23
 
 1
 
@@ -87,13 +82,21 @@ SR 414.23
 
 Hochschule
 
+c.
+
+den Studierenden den Wechsel der universitären Hochschulen erleichtern;
+
 d.
 
 der Qualitätssicherung dienen;
 
 e.
 
-die Vergleichbarkeit von Kosten, Leistungen und Studiengängen herstellen.
+die Vergleichbarkeit von Kosten, Leistungen und Studiengängen herstellen;
+
+f.4
+
+die Mitwirkungsrechte der Studierenden und des Mittelbaus an den Universitäten verstärken.
 
 2 Er beachtet dabei den Grundsatz der Einheit von Lehre und Forschung.
 
@@ -105,8 +108,9 @@ Begriffe
 
 täten, Eidgenössische Technische Hochschulen [ETH] sowie beitragsberechtigte
 Universitätsinstitutionen) und Fachhochschulen.
-2 Universitätskantone sind Kantone, die Hauptträger einer beitragsberechtigten Universität sind.
+2 Universitätskantone sind Kantone, die Hauptträger einer beitragsberechtigten Uni-
 
+versität sind.
 Art. 4
 
 Beteiligung des Bundes an der Hochschulpolitik
@@ -135,6 +139,10 @@ der Tätigkeiten von Bund (einschliesslich des ETH-Bereichs) und Kantonen im uni
 Vereinbarung abzuschliessen.
 2 Die Schweizerische Universitätskonferenz setzt sich zusammen aus:
 
+4
+
+2
+
 a.
 
 zwei Vertreterinnen oder Vertretern des Bundes;
@@ -146,18 +154,17 @@ je einer Vertreterin oder einem Vertreter jedes Universitätskantons;
 c.
 
 zwei Vertreterinnen oder Vertretern der Nichtuniversitätskantone.
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 2013 2014; BBl 2003 2363).
+
+Universitätsförderungsgesetz
+
+414.20
 
 3 Die Zusammenarbeitsvereinbarung regelt die Grundsätze für das Geschäftsregle-
 
 ment, die Entscheidungsmodalitäten sowie die Aufteilung der Kosten.
-
-2
-
-Universitätsförderungsgesetz
-
 Art. 6
-
-414.20
 
 Zuständigkeiten
 
@@ -190,9 +197,10 @@ f.
 
 den Erlass von Richtlinien zur Umsetzung des Wissens im Forschungsbereich.
 
-2 Die Schweizerische Universitätskonferenz gibt zuhanden des Bundes und der Universitätskantone Empfehlungen zur Zusammenarbeit, zur Mehrjahresplanung sowie
-für eine ausgeglichene Arbeitsteilung im universitären Hochschulbereich ab.
+2 Die Schweizerische Universitätskonferenz gibt zuhanden des Bundes und der Uni-
 
+versitätskantone Empfehlungen zur Zusammenarbeit, zur Mehrjahresplanung sowie
+für eine ausgeglichene Arbeitsteilung im universitären Hochschulbereich ab.
 Art. 7
 
 Akkreditierung und Qualitätssicherung
@@ -224,21 +232,20 @@ nisation und die Finanzierung.
 4 Der Bund trägt höchstens 50 Prozent des beitragsberechtigten Aufwands für die
 
 Überwachung der Qualitätssicherung und für die Akkreditierung.
+
+3
+
+414.20
 Art. 8
+
+Hochschule
 
 Zusammenarbeit mit dem gemeinsamen Organ der Leitungen
 der schweizerischen universitären Hochschulen
 
 Die Schweizerische Universitätskonferenz arbeitet mit dem gemeinsamen Organ der
 Leitungen der schweizerischen universitären Hochschulen zusammen.
-
-3
-
-414.20
-
 Art. 9
-
-Hochschule
 
 Zusammenarbeit mit den gesamtschweizerischen Organen des
 Fachhochschulbereichs
@@ -300,12 +307,17 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 a.
 
-qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz anerkannt sind;
+qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
+anerkannt sind;
 
 b.
 
 sich in die von der Schweizerischen Universitätskonferenz vorgeschlagene
 Arbeitsteilung einfügen;
+
+Universitätsförderungsgesetz
+
+414.20
 
 c.
 
@@ -321,11 +333,7 @@ e.
 
 die notwendigen bildungsstatistischen Daten liefern.
 
-Universitätsförderungsgesetz
-
 Art. 12
-
-414.20
 
 Verfahren
 
@@ -379,7 +387,12 @@ Grundsatz
 chen er die Betriebsaufwendungen der Universitätskantone und der als beitragsberechtigt anerkannten Institutionen unterstützt.
 2 Er stellt dafür jährlich einen Gesamtbetrag zur Verfügung.
 
+5
+
+414.20
 Art. 15
+
+Hochschule
 
 Bemessung
 
@@ -392,19 +405,11 @@ gerichtet. Diese werden insbesondere auf Grund von Regelstudienzeiten sowie der
 Zugehörigkeit der Studierenden zu bestimmten akademischen Disziplinen bemessen.
 3 Für die Bemessung des Anteils Forschung werden namentlich Forschungsleistun-
 
-gen und die Akquisition von Drittmitteln (Gelder aus dem Nationalfonds, den EU-
-
-5
-
-414.20
-
-Hochschule
-
-Projekten, der KTI sowie privaten und weiteren öffentlichen Drittmitteln) berücksichtigt.
+gen und die Akquisition von Drittmitteln (Gelder aus dem Nationalfonds, den EUProjekten, der KTI sowie privaten und weiteren öffentlichen Drittmitteln) berücksichtigt.
 4 Höchstens 10 Prozent des jährlichen Gesamtbetrages sind im Verhältnis der Zahl
 
-der ausländischen Studierenden an den einzelnen Universitäten zur Gesamtzahl
-aller ausländischen Studierenden an den beitragsberechtigten Universitäten zu verteilen.
+der ausländischen Studierenden an den einzelnen Universitäten zur Gesamtzahl aller
+ausländischen Studierenden an den beitragsberechtigten Universitäten zu verteilen.
 5 Durchschnittlich 6 Prozent der in der gesamten Beitragsperiode zur Verfügung
 
 stehenden Mittel können zur Erhaltung und Stärkung der Wettbewerbsfähigkeit der
@@ -414,12 +419,12 @@ Art. 16
 
 Ausführungsbestimmungen
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er legt die notwendigen Be-
+1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er legt die notwendigen
 
-rechnungsgrundlagen sowie die Gewichtung der Bemessungskriterien fest.
+Berechnungsgrundlagen sowie die Gewichtung der Bemessungskriterien fest.
 2 Er hört die Schweizerische Universitätskonferenz an.
 
-Art. 174
+Art. 175
 
 Feste Beiträge an Institutionen
 
@@ -430,9 +435,22 @@ Art. 18
 
 Grundsätze
 
-1 Im Rahmen der bewilligten Kredite werden Beiträge an Investitionen gewährt,
+1 Im Rahmen der bewilligten Kredite werden Beiträge an Investitionen gewährt, die
 
-die der Lehre, Forschung sowie weiteren universitären Einrichtungen zugute kommen.
+der Lehre, Forschung sowie weiteren universitären Einrichtungen zugute kommen.
+
+5
+
+6
+
+Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+
+Universitätsförderungsgesetz
+
+414.20
+
 2 Beiträge werden gewährt für:
 
 a.
@@ -447,18 +465,6 @@ im Einzelfall 300 000 Franken übersteigen.
 3 Beiträge werden gewährt an Vorhaben, die wirtschaftlich sind und die Erforder-
 
 nisse der Arbeitsteilung und Zusammenarbeit unter den Hochschulen erfüllen.
-4
-
-6
-
-Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
-188; BBl 2001 3845).
-
-Universitätsförderungsgesetz
-
-414.20
-
 4 Der vom Bund finanzierte Anteil beträgt höchstens 30 bis 55 Prozent der Aufwen-
 
 dungen, je nach Finanzkraft der Universitätskantone; für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.
@@ -485,9 +491,9 @@ Berechnung und Auszahlungsverfahren
 kann für alle Investitionsarten eine pauschale Berechnungsmethode vorsehen. Für
 Bauten werden die Höchstansätze je Quadratmeter Nutzfläche vorgesehen.
 2 Der Bundesrat regelt das Auszahlungsverfahren.
-3 Das beim Eidgenössischen Departement des Innern (Departement) entscheidet
-über die Gesuche um Investitionsbeiträge. Es kann den Entscheid dem zuständigen
-Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht übersteigt.
+3 Das beim Eidgenössischen Departement des Innern (Departement) entscheidet über
+
+die Gesuche um Investitionsbeiträge. Es kann den Entscheid dem zuständigen Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht übersteigt.
 
 5. Abschnitt: Projektgebundene Beiträge
 Art. 20
@@ -503,10 +509,18 @@ Beitragsregeln und Verfahren
 1 Beiträge werden ausgerichtet an die Kosten für Planung, Aufbau und Betrieb eines
 
 Projektes während einer bestimmten Zeit.
-2 Die an den Projekten beteiligten Universitätskantone, Universitäten oder Institutionen haben grundsätzlich eine angemessene Eigenleistung zu erbringen.
+2 Die an den Projekten beteiligten Universitätskantone, Universitäten oder Institu-
+
+tionen haben grundsätzlich eine angemessene Eigenleistung zu erbringen.
 3 Der Bundesrat regelt die Berechnung der beitragsberechtigten Aufwendungen. Er
 
 bemisst die nach Absatz 2 zu erbringenden Eigenleistungen.
+
+7
+
+414.20
+
+Hochschule
 
 4. Kapitel: Kompetenz zum Abschluss internationaler Verträge
 Art. 22
@@ -524,11 +538,6 @@ die Förderung der grenzüberschreitenden Mobilität;
 c.
 
 die Beteiligung an internationalen Förderungsprogrammen.
-7
-
-414.20
-
-Hochschule
 
 2 Er nimmt Rücksicht auf die Zuständigkeiten der Kantone und wahrt deren Interes-
 
@@ -538,6 +547,7 @@ sen.
 der betroffenen universitären Hochschulen vor dem Vertragsschluss an.
 4 Zu wichtigen Fragen hört er auch die Studierenden an.
 5 Er kann seine Vertragsschlusskompetenz an das Departement delegieren, wenn ein
+
 solches Abkommen ausschliesslich fachtechnische Bestimmungen enthält.
 6 Die Bundesversammlung bewilligt dafür mit einfachem Bundesbeschluss die Kre-
 
@@ -554,14 +564,26 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Das Hochschulförderungsgesetz vom 22. März 19915 wird aufgehoben.
+Das Hochschulförderungsgesetz vom 22. März 19916 wird aufgehoben.
 Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesstatistikgesetz vom 9. Oktober 19926 wird wie folgt geändert:
+Das Bundesstatistikgesetz vom 9. Oktober 19927 wird wie folgt geändert:
 Art. 10 Abs. 3ter
 ...
+
+6
+7
+
+8
+
+[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
+SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+Universitätsförderungsgesetz
+
+414.20
 
 2. Abschnitt: Einführungs- und Übergangsbestimmungen
 Art. 26
@@ -574,35 +596,23 @@ Universitätskonferenz
 ge mehr als die Hälfte der möglichen Vertragspartner auf Seiten der Kantone dem
 Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
+
 oder erfüllen kann, trifft der Bundesrat Massnahmen für die Ausrichtung der Finanzhilfen.
-
-5
-6
-
-8
-
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
-SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Universitätsförderungsgesetz
-
 Art. 27
-
-414.20
 
 Berechnung der Grundbeiträge
 
 1 Die Einführung der Berechnungsart nach diesem Gesetz erfolgt schrittweise.
 2 Im ersten Jahr werden 25 Prozent, im zweiten Jahr 50 Prozent, im dritten Jahr
+75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 19918 verteilt.
 
-75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 19917 verteilt.
 Art. 28
 
 Laufende Investitionen
 
 Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament
 verabschiedeten Erlass eingegangen ist, werden in den Jahren 2000 bis 2002 nach
-dem Hochschulförderungsgesetz vom 22. März 19918 subventioniert.
+dem Hochschulförderungsgesetz vom 22. März 19919 subventioniert.
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
@@ -610,11 +620,11 @@ Art. 29
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 20009
+Datum des Inkrafttretens: 1. April 200010
 
-7
 8
 9
+10
 
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
