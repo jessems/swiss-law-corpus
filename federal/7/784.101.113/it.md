@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000701-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 20 giugno 2000)
+del 9 dicembre 1997 (Stato 22 agosto 2000)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -90,15 +90,13 @@ Allegato 27
 Piani nazionali di numerazione e prescrizioni tecniche
 e amministrative relative agli elementi d’indirizzo8
 1.
-
-Piano di numerazione E.164/1998 (3a edizione)9
-
 2.
 3.
 4.
 5.
 
-Piano di numerazione E.164/2002 (3a edizione)10
+Piano di numerazione E.164/1998 (3a edizione)9
+Piano di numerazione E.164/2002 (4a edizione)10
 Piano di numerazione F.6911
 Piano di numerazione X.12112
 Technische und administrative Vorschriften betreffend die Verwendung von
@@ -112,17 +110,16 @@ Kurznummern ohne formelle Zuteilung / Prescriptions techniques et administrative
 7.
 
 Vorschriften über die Verwaltung der Kommunikationsparameter / Prescriptions de gestion des paramètres de communication (2a edizione)
-
-8.
-
-Technische und administrative Vorschriften für die Aufteilung der E.164
-Nummern / Prescriptions techniques et administratives concernant la répartition des numéros E.164 (3a edizione)
+Prescrizioni tecniche e amministrative concernente la ripartizione dei numeri
+E.164 (4a edizione)
 Prescrizioni tecniche e amministrative relative all'utilizzazione di numeri di
 chiamata senza attribuzione formale
 
+8.
 9.
 
 7
+
 8
 
 9
@@ -131,12 +128,13 @@ chiamata senza attribuzione formale
 12
 
 Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998 (RU 1999 600), del 1° sett. 1999
-(RU 1999 2470), del 5 nov. 1999 (RU 1999 3589) e del 17 apr. 2000 (RU 2000 1056).
+(RU 1999 2470), del 5 nov. 1999 (RU 1999 3589), del 17 apr. 2000 (RU 2000 1056) e
+del 4 ago. 2000 (RU 2000 2066)..
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
-non è pubblicato nella RU. Può essere ottenuto presso l’UFCOM, Rue de l'Avenir 44,
-casella postale, 2501 Bienne.
+non è pubblicato nella RU e nella RS. Può essere ottenuto presso l’UFCOM, Rue de
+l'Avenir 44, casella postale, 2501 Bienne.
 Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
-Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
+Approvato dalla Commissione federale delle comunicazioni il 20 giugno 2000.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 
