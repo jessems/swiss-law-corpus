@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und der Republik Kuba
 Abgeschlossen am 30. März 1954
 Datum des Inkrafttretens: 14. April 1954
 
-(Stand am 1. Oktober 2002)
+(Stand am 12. August 2003)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -72,7 +72,8 @@ werden. Ausgenommen bleiben die Bestimmungen des nachfolgenden Artikels IV.
 
 c.
 
-Verzugszölle, Begünstigungen, besondere Vorteile usw., welche die Republik Kuba ausschliesslich den Vereinigten Staaten von Nordamerika auf allen Gebieten des vorliegenden Abkommens gewährt.
+Verzugszölle, Begünstigungen, besondere Vorteile usw., welche die Republik Kuba ausschliesslich den Vereinigten Staaten von Nordamerika auf
+allen Gebieten des vorliegenden Abkommens gewährt.
 
 Art. IV
 Die Bestimmungen dieses Abkommens sind auch auf das Fürstentum Liechtenstein
@@ -82,7 +83,8 @@ Art. V
 In bezug auf alle den Transit betreffenden Abgaben oder Steuern, Regelungen und
 Formalitäten wird jede der hohen vertragschliessenden Parteien dem Transitverkehr
 für Waren, die aus dem andern Vertragsland stammen oder für dieses bestimmt sind,
-eine nicht weniger günstige Behandlung zugestehen als dem Transitverkehr für Waren, die aus Drittländern herrühren oder für diese bestimmt sind.
+eine nicht weniger günstige Behandlung zugestehen als dem Transitverkehr für
+Waren, die aus Drittländern herrühren oder für diese bestimmt sind.
 Art. VI
 Jeder der hohen vertragschliessenden Parteien verpflichtet sich, soweit dies nicht im
 Widerspruch zu der am Tage der Unterzeichnung dieses Abkommens in Kraft stehenden Fiskalgesetzgebung steht, auf den aus dem andern Vertragsland eingeführten
@@ -126,8 +128,8 @@ Miguel Angel Campa
 
 3
 
-Letzte Verlängerung - bis zum 31. Dez. 2002 - durch Briefwechsel vom 19./24. Dez.
-2001 (AS 2002 3088).
+Letzte Verlängerung - bis zum 31. Dez. 2003 - durch Briefwechsel vom 30. Dez. 2002
+(AS 2003 2569).
 
 3
 
