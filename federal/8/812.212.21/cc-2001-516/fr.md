@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordonnance du 17 octobre 2001 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ sur les médicaments
 812.212.21
 
 (OMéd)
-du 17 octobre 2001 (Etat le 28 décembre 2001)
+du 17 octobre 2001 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 9, al. 3, 11, al. 2, 12, al. 2, 14, al. 3, 23, al. 3, 27, al. 3, 41 et 82
-de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
-en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce2,
+vu les art. 9, al. 3, 11, al. 2, 12, al. 2, 14, al. 3, 23, al. 3, 27, al. 3, 41 et 82 de la loi du
+15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
+vu l’art. 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)2,
+vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+(LETC)3,4
 arrête:
 
 Chapitre 1
@@ -62,14 +63,20 @@ g.
 les principes des bonnes pratiques de laboratoire.
 
 2 La présente ordonnance reprend les définitions figurant à l’art. 2 de l’ordonnance
-du 17 octobre 2001 sur les autorisations dans le domaine des médicaments3.
+
+du 17 octobre 2001 sur les autorisations dans le domaine des médicaments5.
 
 RO 2001 3420
 1
 RS 812.21
 2
-RS 946.51
+RS 814.91
 3
+RS 946.51
+4
+Nouvelle teneur selon le ch. I 1 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+(RO 2003 4793).
+5
 RS 812.212.1
 
 1
@@ -88,7 +95,9 @@ Autorisation de mise sur le marché
 1 L’autorisation de mise sur le marché pour les médicaments prêts à l’emploi est ré-
 
 gie par l’art. 9 LPTh.
-2 Est dispensé de l’autorisation tout médicament prêt à l’emploi, conditionné exclusivement par une officine publique, une pharmacie d’hôpital ou une droguerie destiné à être remis aux clients de l’établissement et préparé à partir de médicaments
+2 Est dispensé de l’autorisation tout médicament prêt à l’emploi, conditionné exclu-
+
+sivement par une officine publique, une pharmacie d’hôpital ou une droguerie destiné à être remis aux clients de l’établissement et préparé à partir de médicaments
 tels que matières premières, thés, teintures ou solutions désinfectantes.
 3 Les médicaments prêts à l’emploi qui contiennent des organismes génétiquement
 
@@ -112,19 +121,19 @@ contenant des organismes génétiquement modifiés
 1 La demande d’autorisation de mise sur le marché d’un médicament contenant des
 
 organismes génétiquement modifiés (OGM) doit remplir, outre les exigences requises par la LPTh, les exigences de l’art. 14 de l’ordonnance du 25 août 1999 sur la
-dissémination dans l’environnement4.
+dissémination dans l’environnement6.
 2 L’autorité compétente dirige et coordonne la procédure d’autorisation de mise sur
-le marché en tenant compte de l’ordonnance sur la dissémination dans l’environnement.
 
+le marché en tenant compte de l’ordonnance sur la dissémination dans l’environnement.
 Art. 5
 
 Procédure rapide d’autorisation de mise sur le marché
 
-Le requérant peut déposer auprès de l’institut une demande de procédure rapide
-pour l’autorisation de mise sur le marché d’un médicament à usage humain ou pour
-une modification y relative, dans les cas suivants:
+Le requérant peut déposer auprès de l’institut une demande de procédure rapide pour
+l’autorisation de mise sur le marché d’un médicament à usage humain ou pour une
+modification y relative, dans les cas suivants:
 
-4
+6
 
 2
 
@@ -156,21 +165,24 @@ Préavis
 1 L’institut communique au requérant l’issue favorable de l’examen du médicament
 
 sous l’angle médical.
-2 Il lui impartit un délai approprié pour envoyer les documents encore requis à l’institut.
+2 Il lui impartit un délai approprié pour envoyer les documents encore requis à l’ins-
 
+titut.
 Art. 7
 
 Autorisation de mise sur le marché
 
 1 L’institut délivre l’autorisation si le médicament satisfait aux exigences de la lé-
 
-gislation sur les produits thérapeutiques. L’avis de décision comprend notamment
-un document récapitulant les principaux aspects matériels et juridiques de l’autorisation (récapitulation des caractéristiques du produit). L’art. 44 est réservé.
+gislation sur les produits thérapeutiques. L’avis de décision comprend notamment un
+document récapitulant les principaux aspects matériels et juridiques de l’autorisation
+(récapitulation des caractéristiques du produit). L’art. 44 est réservé.
 2 L’institut rejette une demande lorsque les conditions fixées dans la législation sur
+
 les produits thérapeutiques ne sont pas remplies ou que la dénomination de la préparation se révèle contraire à l’ordre public et aux bonnes mœurs ou susceptible d’induire en erreur ou de prêter à confusion.
 3 Les conditions fixées dans l’ordonnance du 25 août 1999 sur la dissémination dans
 
-l’environnement5 doivent par ailleurs être remplies pour toute autorisation délivrée
+l’environnement7 doivent par ailleurs être remplies pour toute autorisation délivrée
 par l’institut pour la mise sur le marché d’un médicament contenant des organismes
 génétiquement modifiés.
 Art. 8
@@ -186,6 +198,7 @@ Prolongation de l’autorisation de mise sur le marché,
 révocation et suspension, renonciation à la distribution
 
 1 La durée de validité de l’autorisation court dès l’entrée en force de l’autorisation et
+
 échoit après cinq ans.
 2 Sur demande, elle peut être prolongée par périodes de cinq ans. La demande de
 
@@ -198,14 +211,13 @@ ditions fixées dans la LPTh ne sont plus remplies.
 
 faire part à l’institut. Ce dernier révoque l’autorisation de mise sur le marché.
 
-5
+7
 
 RS 814.911
 
 3
 
 812.212.21
-
 Art. 10
 
 Substances thérapeutiques
@@ -216,6 +228,7 @@ Modifications soumises à approbation
 
 mesure où elles ne remplissent pas les conditions stipulées aux art. 11 et 12. Le titulaire de l’autorisation doit demander l’approbation de l’institut.
 2 Si le titulaire d’une autorisation de mise sur le marché d’un médicament entend la
+
 transmettre à un nouveau titulaire, celui-ci doit demander à l’institut l’approbation
 de la transmission.
 3
@@ -227,11 +240,14 @@ Art. 11
 Modifications soumises à l’obligation d’annoncer
 
 1 Les modifications mineures d’un médicament doivent être annoncées à l’institut.
-2 Le titulaire de l’autorisation annonce la modification envisagée par écrit à
+2 Le
+
+titulaire de l’autorisation annonce la modification envisagée par écrit à
 l’institut. L’institut confirme la date de réception de l’annonce. Si l’institut ne formule aucune objection dans les 30 jours suivant la réception de l’annonce, le médicament est considéré comme modifié à partir du premier jour suivant le délai de 30
 jours. Si l’institut conteste la modification durant le délai imparti, le titulaire de
 l’autorisation doit en tenir compte dans les 30 jours qui suivent. Si tel n’est pas le
 cas, le médicament est considéré comme inchangé.
+
 3 L’institut peut préciser les modifications soumises à l’obligation d’annoncer.
 
 Art. 12
@@ -245,8 +261,8 @@ velle procédure d’autorisation de mise sur le marché.
 
 principes actifs ou à la forme galénique.
 3 Sont dans tous les cas considérées comme essentielles les modifications touchant à
-un organisme génétiquement modifié présent dans un médicament.
 
+un organisme génétiquement modifié présent dans un médicament.
 Art. 13
 
 Réexamen des médicaments autorisés
@@ -255,6 +271,7 @@ Réexamen des médicaments autorisés
 
 réexamine périodiquement les médicaments individuellement ou par
 groupes en vertu de l’art. 16, al. 3, LPTh.
+
 2 Il détermine la périodicité des réexamens de médicaments ou de groupes de médi-
 
 caments, en tenant compte notamment des critères suivants:
@@ -291,8 +308,11 @@ Langues de rédaction
 1 Les textes et les données figurant sur le récipient et le matériel d’emballage doivent
 
 être rédigés dans deux langues officielles au moins.
-2 L’information professionnelle sur le médicament doit être rédigée au moins en allemand et en français.
+2 L’information professionnelle sur le médicament doit être rédigée au moins en al-
+
+lemand et en français.
 3 La notice d’emballage (information destinée aux patients) doit être rédigée dans les
+
 trois langues officielles.
 4
 
@@ -301,17 +321,17 @@ Art. 15
 
 Déclaration des organismes génétiquement modifiés
 
-1 Les médicaments qui sont des organismes génétiquement modifiés (OGM) ou qui
+1 Les médicaments qui sont des OGM ou qui en contiennent doivent être désignés
 
-en contiennent doivent être désignés comme tels.
-2 Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage
+comme tels.
+2 Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage (in-
 
-(information destinée aux patients) doivent porter la remarque «contient du X génétiquement modifié» ou «produit à partir de X génétiquement modifié». Le type
+formation destinée aux patients) doivent porter la remarque «contient du X génétiquement modifié» ou «produit à partir de X génétiquement modifié». Le type
 d’OGM et la modification génétique doivent être indiqués dans l’information professionnelle sur le médicament.
 3 L’étiquetage des substances et des mélanges de substances pouvant entrer dans les
-médicaments et les denrées alimentaires est régi par les dispositions de l’ordonnance
-du 1er mars 1995 sur les denrées alimentaires6.
 
+médicaments et les denrées alimentaires est régi par les dispositions de l’ordonnance
+du 1er mars 1995 sur les denrées alimentaires8.
 Art. 16
 
 Adaptation de l’information sur le médicament
@@ -321,7 +341,7 @@ fonction de l’état des connaissances techniques et scientifiques ainsi que de
 résultats nouveaux. Il doit soumettre au préalable les modifications à l’institut. La
 procédure est régie par les art. 10 et 11.
 
-6
+8
 
 RS 817.02
 
@@ -370,10 +390,14 @@ Section 4
 Procédure visant à faire valoir l’existence d’une protection par brevet
 (art. 14, al. 3, LPTh)
 Art. 18
-1 Si une demande d’autorisation simplifiée au sens de l’art. 14, al. 2, LPTh est déposée auprès de l’institut, celui-ci en informe le titulaire de l’autorisation du médicament déjà autorisé en Suisse (préparation originale) et lui impartit un délai de
+1 Si une demande d’autorisation simplifiée au sens de l’art. 14, al. 2, LPTh est dépo-
+
+sée auprès de l’institut, celui-ci en informe le titulaire de l’autorisation du médicament déjà autorisé en Suisse (préparation originale) et lui impartit un délai de
 30 jours pour faire valoir l’existence d’un éventuel brevet protégeant la préparation
 originale.
-2 Si le titulaire de l’autorisation de la préparation originale rend vraisemblable, documents à l’appui, que la préparation originale est protégée par un brevet, l’institut
+2 Si le titulaire de l’autorisation de la préparation originale rend vraisemblable, do-
+
+cuments à l’appui, que la préparation originale est protégée par un brevet, l’institut
 rejette la demande d’autorisation simplifiée.
 3 Si le titulaire de l’autorisation n’est pas en mesure de rendre vraisemblable, sur la
 
@@ -396,14 +420,14 @@ Autorisation des procédés
 
 Art. 19
 1 Quiconque entend traiter du sang ou des produits sanguins labiles à l’aide d’un
+
 procédé permettant d’inactiver ou d’éliminer des agents pathogènes déterminés doit
 en demander l’autorisation à l’institut.
 2 L’institut délivre l’autorisation s’il est démontré que le procédé inactive ou élimine
+
 les agents pathogènes et que ni l’efficacité, ni la sécurité, ni la qualité du produit
 n’en sont affectées.
-3 Toute modification apportée au procédé doit être soumise au préalable à l’appro-
-
-bation de l’institut.
+3 Toute modification apportée au procédé doit être soumise au préalable à l’approbation de l’institut.
 
 Chapitre 3
 Section 1
@@ -419,8 +443,8 @@ Principes actifs
 
 dent les catégories de remise définies aux art. 23 à 27.
 2 Pour classer les principes actifs dans les listes de substances, l’institut se base en
-particulier sur:
 
+particulier sur:
 a.
 
 l’effet pharmacologique;
@@ -448,28 +472,32 @@ la nécessité d’un diagnostic médical ou vétérinaire ou d’une surveillan
 traitement.
 
 3 L’institut édicte les listes de substances à titre de décision générale. Il peut adapter
+
 la classification en fonction de l’état des connaissances techniques et scientifiques
 ou la modifier sur demande.
 
 7
 
 812.212.21
-
 Art. 21
 
 Substances thérapeutiques
 
 Stupéfiants et substances psychotropes
 
-Les stupéfiants et les substances psychotropes sont soumis aux dispositions particulières de l’ordonnance du 29 mai 1996 sur les stupéfiants7.
+Les stupéfiants et les substances psychotropes sont soumis aux dispositions particulières de l’ordonnance du 29 mai 1996 sur les stupéfiants9.
 
 Section 2
 
 Classification des médicaments en catégories de remise
 
 Art. 22
-1 L’institut attribue à chaque médicament une catégorie de remise donnée; cette classification est spécifiée dans la décision d’autorisation de mise sur le marché.
-2 L’institut adapte la classification en fonction de l’état des connaissances techniques et scientifiques ou la modifie sur demande.
+1 L’institut attribue à chaque médicament une catégorie de remise donnée; cette clas-
+
+sification est spécifiée dans la décision d’autorisation de mise sur le marché.
+2 L’institut adapte la classification en fonction de l’état des connaissances techniques
+
+et scientifiques ou la modifie sur demande.
 
 Section 3
 
@@ -506,7 +534,7 @@ Remise sur ordonnance médicale ou vétérinaire
 Un médicament sera classé dans la catégorie des médicaments soumis à ordonnance
 (catégorie de remise B):
 
-7
+9
 
 8
 
@@ -644,8 +672,8 @@ Conditions d’octroi
 caments doit être au bénéfice d’une autorisation cantonale l’habilitant à tenir une
 officine publique.
 2 De surcroît, le requérant doit, à l’aide d’un système d’assurance-qualité, s’assurer
-que:
 
+que:
 a.
 
 le destinataire du médicament est bien le détenteur de l’ordonnance
@@ -710,8 +738,9 @@ Contrôle ultérieur par les cantons
 1 Le contrôle ultérieur de la légalité de la remise et de l’utilisation des médicaments
 
 mis sur le marché relève de la compétence des cantons.
-2 Sur la base de sondages ou sur demande de l’institut, les cantons contrôlent notamment:
+2 Sur la base de sondages ou sur demande de l’institut, les cantons contrôlent no-
 
+tamment:
 a.
 
 si les prescriptions relatives aux catégories de remise (art. 23 à 27) sont respectées;
@@ -772,16 +801,15 @@ e.
 
 le matériel d’emballage.
 
-3 L’institut peut exiger les documents nécessaires dans le cadre de ces contrôles de
-
-qualité.
-
 11
 
 812.212.21
 
 Substances thérapeutiques
 
+3 L’institut peut exiger les documents nécessaires dans le cadre de ces contrôles de
+
+qualité.
 4 Si, après contrôle, il s’avère que des dispositions de la LPTh ou de la présente or-
 
 donnance ont été violées, l’institut ordonne les mesures qui s’imposent.
@@ -794,8 +822,8 @@ Inspections
 juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont régies par les
 
-art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations
-dans le domaine des médicaments8.
+art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations dans
+le domaine des médicaments10.
 
 Section 2
 
@@ -815,8 +843,8 @@ Obligation d’annoncer de la part du fabricant ou du titulaire de
 l’autorisation
 
 1 Le fabricant ou le titulaire de l’autorisation doivent annoncer tout risque présumé
-constaté en Suisse en relation avec l’emploi de médicaments, soit:
 
+constaté en Suisse en relation avec l’emploi de médicaments, soit:
 a.
 
 tout effet indésirable grave lié à l’emploi d’un médicament;
@@ -842,23 +870,23 @@ toute restriction inhabituelle de la distribution.
 
 dépersonnalisées, comprenant toutes les données importantes à disposition et exposant en particulier si l’effet indésirable du médicament est connu et si des mesures
 visant à réduire les risques sont prévues.
-3 L’annonce des défauts de qualité (art. 35, al. 1, let. d) pour les produits sanguins
-labiles est régie par l’art. 25 de l’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments9.
-8
-9
+
+10
 
 12
 
-RS 812.212.1
 RS 812.212.1
 
 Ordonnance sur les médicaments
 
 812.212.21
 
-4 Le fabricant ou le titulaire de l’autorisation doivent annoncer les risques constatés
-à l’étranger en relation avec l’emploi d’un médicament, soit:
+3 L’annonce des défauts de qualité (art. 35, al. 1, let. d) pour les produits sanguins
 
+labiles est régie par l’art. 25 de l’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments11.
+4 Le fabricant ou le titulaire de l’autorisation doivent annoncer les risques constatés
+
+à l’étranger en relation avec l’emploi d’un médicament, soit:
 a.
 
 tout effet indésirable encore inconnu, pour autant qu’il y ait lieu de prendre
@@ -911,9 +939,13 @@ e.
 dans les 60 jours pour tout effet indésirable mineur, mais encore inconnu, et
 après établissement d’un dossier d’évaluation complet.
 
-2 Dès que le fabricant ou le titulaire de l’autorisation disposent d’informations concernant des risques constatés à l’étranger en relation avec l’emploi d’un médicament
+2 Dès que le fabricant ou le titulaire de l’autorisation disposent d’informations con-
+
+cernant des risques constatés à l’étranger en relation avec l’emploi d’un médicament
 par le biais de leur système international de vigilance, ils doivent respecter les délais
 d’annonce suivants:
+
+11
 
 a.
 
@@ -925,6 +957,14 @@ b.
 immédiatement et en aucun cas au-delà de 15 jours suivant la constatation
 d’un défaut de qualité (art. 35, al. 1, let. d);
 
+RS 812.212.1
+
+13
+
+812.212.21
+
+Substances thérapeutiques
+
 c.
 
 15 jours pour tout autre effet indésirable grave insuffisamment mentionné
@@ -934,13 +974,7 @@ d.
 
 six mois pour tout effet indésirable sans risque grave.
 
-13
-
-812.212.21
-
 Art. 37
-
-Substances thérapeutiques
 
 Obligation d’annoncer des personnes habilitées à remettre ou
 à utiliser des médicaments à titre professionnel
@@ -973,8 +1007,8 @@ Durée de l’obligation d’annoncer
 
 L’obligation d’annoncer les événements et les effets indésirables liés à l’emploi d’un
 médicament ainsi que les défauts de qualité prend naissance au moment du dépôt de
-la demande d’autorisation de mise sur le marché et s’éteint à l’échéance de la date
-de péremption du dernier lot livré.
+la demande d’autorisation de mise sur le marché et s’éteint à l’échéance de la date de
+péremption du dernier lot livré.
 Art. 39
 
 Système d’annonce
@@ -985,23 +1019,22 @@ que toutes les informations soumises à l’obligation d’annoncer sont recueil
 un organe central hébergé par le titulaire de l’autorisation ou le fabricant. Ces informations doivent être évaluées sans délai, et toutes les dispositions visant à réduire
 les risques éventuels doivent être prises.
 2 L’organe visé à l’al. 1 doit garantir que les informations soumises à l’obligation
+
 d’annoncer sont transmises à l’institut conformément aux dispositions en vigueur. Il
 doit fournir à l’institut, dans les délais fixés par ce dernier, des réponses complètes
 sur les risques liés à l’emploi des médicaments concernés.
-3 Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qualifié chargé d’assumer l’obligation d’annoncer les effets indésirables de médicaments. Le titulaire de l’autorisation ou le fabricant peut déléguer cette tâche à une
-tierce personne compétente. Les exigences auxquelles doit satisfaire celle-ci sont
-définies à l’art. 7, al. 3, let. f, de l’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments10.
+3 Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qua-
 
-10
+lifié chargé d’assumer l’obligation d’annoncer les effets indésirables de médicaments. Le titulaire de l’autorisation ou le fabricant peut déléguer cette tâche à une
+tierce personne compétente. Les exigences auxquelles doit satisfaire celle-ci sont
 
 14
-
-RS 812.212.1
 
 Ordonnance sur les médicaments
 
 812.212.21
 
+définies à l’art. 7, al. 3, let. f, de l’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments12.
 4 Les établissements qui utilisent des produits sanguins labiles mettent en place à cet
 
 effet un système d’assurance-qualité conformément à l’état des connaissances techniques et scientifiques. Ils désignent un responsable chargé d’assumer l’obligation
@@ -1020,9 +1053,9 @@ Exigences relatives aux essais non cliniques
 rents essais, les méthodes appliquées ainsi que l’évaluation des résultats répondent à
 l’état des connaissance techniques et scientifiques.
 2 Quiconque soumet à l’institut, dans le cadre d’une procédure d’autorisation de
+
 mise sur le marché, les résultats d’essais non cliniques effectués en laboratoire visant
 à établir les propriétés ou la sécurité de l’objet testé doit:
-
 a.
 
 joindre aux résultats une déclaration écrite de la personne responsable de la
@@ -1031,16 +1064,18 @@ avec les principes des bonnes pratiques de laboratoire, et
 
 b.
 
-produire une liste ou une attestation des autorités compétentes en Suisse ou
-à l’étranger, mentionnant que les installations dans lesquelles les essais ont
-été effectués respectent les principes des bonnes pratiques de laboratoire.
+produire une liste ou une attestation des autorités compétentes en Suisse ou à
+l’étranger, mentionnant que les installations dans lesquelles les essais ont été
+effectués respectent les principes des bonnes pratiques de laboratoire.
 
-3 Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité (pharmacodynamique primaire et pharmacodynamique secondaire).
+3 Les dispositions de l’al. 2 ne sont pas applicables aux essais d’efficacité (pharma-
+
+codynamique primaire et pharmacodynamique secondaire).
 4 Si le requérant ne peut respecter tout ou partie des exigences visées à l’al. 2 pour
+
 certains essais, il le justifie envers l’institut. Dans les cas dûment justifiés, l’institut
 évalue la qualité et la fiabilité de l’essai et vérifie si les exigences visées à l’al. 1
 sont respectées; il décide de la prise en compte des essais non cliniques correspondants pour son examen.
-
 Art. 41
 
 Exigences relatives aux installations
@@ -1050,6 +1085,17 @@ Exigences relatives aux installations
 des essais conformes aux principes des bonnes pratiques de laboratoire, désirant figurer sur la liste nationale avec mention de ses installations d’essais et obtenir une
 attestation, doit en faire la demande à l’institut. L’institut procède à l’inscription sur
 la liste et à la remise de l’attestation après avoir vérifié et confirmé que les installations obéissent aux principes des bonnes pratiques de laboratoire.
+
+12
+
+RS 812.212.1
+
+15
+
+812.212.21
+
+Substances thérapeutiques
+
 2 L’établissement doit signaler sans délai à l’institut:
 
 a.
@@ -1058,19 +1104,13 @@ si les conditions d’une installation d’essais se sont modifiées de manière
 
 b.
 
-si une installation d’essais n’obéit plus aux principes des bonnes pratiques
-de laboratoire.
-
-15
-
-812.212.21
-
-Substances thérapeutiques
+si une installation d’essais n’obéit plus aux principes des bonnes pratiques de
+laboratoire.
 
 3 En accord avec le Département fédéral de l’environnement, des transports, de
+
 l’énergie et de la communication, le Département fédéral de l’intérieur définit, en
 tenant compte des normes internationales harmonisées:
-
 a.
 
 les principes des bonnes pratiques de laboratoire;
@@ -1085,9 +1125,10 @@ l’information relative aux résultats des contrôles, notamment leur résumé
 dans une liste nationale accessible à tous, ne comportant aucune information
 confidentielle, ainsi que la remise de l’attestation.
 
-4 L’institut coordonne ses activités dans le domaine des bonnes pratiques de laboratoire avec celles de l’Office fédéral de la santé publique ainsi que celles de l’Office
-fédéral de l’environnement, des forêts et du paysage.
+4 L’institut coordonne ses activités dans le domaine des bonnes pratiques de labora-
 
+toire avec celles de l’Office fédéral de la santé publique ainsi que celles de l’Office
+fédéral de l’environnement, des forêts et du paysage.
 Art. 42
 
 Vérification de l’exécution des essais non cliniques
@@ -1115,14 +1156,18 @@ Exigences techniques et modalités
 
 L’institut peut préciser les exigences techniques et les modalités nécessaires à
 l’exécution de la présente ordonnance.
+
+16
+
+Ordonnance sur les médicaments
+
 Art. 44
+
+812.212.21
 
 Autorité compétente
 
 L’Office vétérinaire fédéral:
-
-16
-
 a.
 
 exécute les dispositions de la présente ordonnance en ce qui concerne
@@ -1133,11 +1178,7 @@ b.
 
 procède à la libération officielle des lots pour les médicaments immunologiques à usage vétérinaire conformément à l’art. 17 LPTh.
 
-Ordonnance sur les médicaments
-
 Chapitre 9
-
-812.212.21
 
 Entrée en vigueur
 
