@@ -4,8 +4,8 @@ sr: "142.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859"
 title: "Ordinanza del 23 novembre 1994 sul Registro centrale degli stranieri (Ordinanza RCS)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20040601-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro centrale degli stranieri
 142.215
 
 (Ordinanza RCS)
-del 23 novembre 1994 (Stato 30 marzo 2004)
+del 23 novembre 1994 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22b a 22g nonché 25b e 25c della legge federale del 26 marzo 19311
@@ -61,8 +61,8 @@ RS 142.20
 2
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 3
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
 tenuto conto in tutto il presente testo.
 4
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
@@ -112,7 +112,19 @@ all’adempimento dei compiti secondo la legge, o li fa rilevare dalle autorità
 e comunali preposte alla polizia degli stranieri nonché dai posti di frontiera e dalle
 rappresentanze all’estero.
 
+1bis Tratta parimenti i dati personali riguardanti i rifugiati riconosciuti e coloro che
+hanno perso lo statuto di rifugiato nonché i dati personali necessari per il rilascio dei
+documenti d’identità dei richiedenti l’asilo, degli stranieri ammessi provviso riamente nonché delle persone bisognose di protezione.11
 2 Sono rilevati segnatamente i dati personali delle seguenti categorie:
+
+8
+
+9
+10
+11
+12
+
+2
 
 a.
 
@@ -126,7 +138,7 @@ c.
 
 entrata, soggiorno e partenza dalla Svizzera;
 
-d.11
+d.12
 
 dichiarazioni di garanzia e nome e indirizzo dei garanti;
 
@@ -138,40 +150,28 @@ f.
 
 misure d’allontanamento e divieti d’entrata;
 
-g.
-
-osservazioni strutturate;
-
-h.12
-
-genitori affilianti.
-
-3 I dati personali contenuti nel RCS figurano nell’appendice insieme all’indicazione
-
-dell’entità dell’accesso nonché all’autorizzazione di trattare i dati.
-
-8
-
-9
-10
-11
-12
-
-2
-
 Introdotta dall’art. 18 n. 1 dell’O del 21 mag. 2003 sui lavoratori distaccati in Svizzera
 (RS 832.201). Nuovo testo giusta il n. II 3 dell’O del 18 feb. 2004, in vigore dal
 1° giu. 2004 (RU 2004 1569).
 RS 823.201
 RS 142.201
+Introdotto dal n. 4 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
-Introdotta dal n. I dell’O del 4 dic. 1995 (RU 1996 194).
 
 Registro centrale degli stranieri
 
-Art. 4
+g.
 
 142.215
+
+osservazioni strutturate;
+
+h.13 genitori affilianti.
+3 I dati personali contenuti nel RCS figurano nell’appendice insieme all’indicazione
+dell’entità dell’accesso nonché all’autorizzazione di trattare i dati.
+
+Art. 4
 
 Notificazioni dei Cantoni e dei Comuni
 
@@ -194,14 +194,18 @@ d.
 
 i licenziamenti annunciati dai datori di lavoro;
 
-e.13 gli arrivi, i trasferimenti e le partenze degli stranieri;
+e.14
+
+gli arrivi, i trasferimenti e le partenze degli stranieri;
+
 f.
 
 i rilasci di nuovi permessi di domicilio;
 
 g.
 
-la proroga dei termini di controllo dei libretti per stranieri titolari di un permesso di domicilio e gli altri dati che essi contengono;
+la proroga dei termini di controllo dei libretti per stranieri titolari di un
+permesso di domicilio e gli altri dati che essi contengono;
 
 h.
 
@@ -219,30 +223,29 @@ l.
 
 i cambiamenti e le rettifiche d’identità.
 
-m.14 i lavoratori distaccati ai sensi dell’articolo 1 della legge federale dell’8 ottobre 199915 sui lavoratori distaccati in Svizzera;
-n.16 le garanzie relative al permesso di dimora;
-o.17 i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge federale
+m.15 i lavoratori distaccati ai sensi dell’articolo 1 della legge federale dell’8 ottobre 199916 sui lavoratori distaccati in Svizzera;
+n.17
+
+le garanzie relative al permesso di dimora;
+
+o.18 i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge federale
 dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori dipendenti o indipendenti che non necessitano di un permesso per
 dimoranti temporanei o di un permesso di dimora.
 2 Le autorità cantonali e comunali preposte al mercato del lavoro notificano regolar-
 
 mente al RCS:
+a.
 
 13
 14
-
 15
+
 16
 17
-
-a.
+18
 
 gli indirizzi dei datori di lavoro che hanno presentato domanda per un permesso;
-
-b.
-
-le decisioni in merito ai permessi.
-
+Introdotta dal n. I dell’O del 4 dic. 1995 (RU 1996 194).
 Nuovo testo giusta l’art. 35 n. 3 dell’O del 22 mag. 2002 sull’introduzione della libera
 circolazione delle persone ( RS 142.203).
 Introdotta dal n. I dell’O del 17 feb. 1999 (RU 1999 1240). Nuovo testo giusta l’art. 18
@@ -255,35 +258,44 @@ Introdotta dal n. II 3 dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (R
 3
 
 142.215
-Art. 5
+b.
 
 Cittadinanza. Domicilio. Dimora
+
+le decisioni in merito ai permessi.
+
+Art. 5
 
 Notificazioni da parte di altri servizi
 
 1 Al RCS:
 
-a.18 ...
-b.19 l’Ufficio federale dei rifugiati notifica regolarmente i rifugiati riconosciuti e
-la fine dell’asilo nonché i dati personali necessari per il rilascio dei documenti d’identità dei richiedenti l’asilo, degli stranieri ammessi provvisoriamente nonché delle persone bisognose di protezione;
-c.
+a.
+
+...19
+
+b.
 
 ...20
+
+c.
+
+...21
 
 d.
 
 l’Ufficio federale della statistica notifica il numero RIS nonché il ramo
 rispettivo delle imprese e aziende;
 
-e.21 conformemente alle istruzioni dell’Ufficio federale, la Direzione politica del
+e.22 conformemente alle istruzioni dell’Ufficio federale, la Direzione politica del
 Dipartimento federale degli affari esteri e le rappresentanze svizzere all’estero notificano i dati personali relativi al rilascio di visti, nella misura in cui
 tali dati siano necessari per l’adempimento dei compiti secondo la LDDS;
 f.
 
 conformemente alle istruzioni dell’Ufficio federale, i posti di confine notificano i dati personali concernenti il respingimento e il rilascio di visti in via
-eccezionale.
+eccezionale;
 
-g.22 le autorità federali e cantonali competenti notificano gli elenchi di stranieri
+g.23 le autorità federali e cantonali competenti notificano gli elenchi di stranieri
 per i quali è necessario un esame approfondito dell’eventuale domanda d’entrata o di dimora.
 2 L’Ufficio federale può ricevere anche notificazioni concernenti stranieri che non
 
@@ -312,16 +324,17 @@ per scritto (moduli di notificazione).
 notificati in maniera automatizzata e indica i controlli da eseguire prima della loro
 trasmissione (prova di plausibilità).
 
-18
 19
 20
 21
 22
+23
 
 4
 
 Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2001 3184).
-Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
+Abrogata dal n. 4 dell’all. all’O del 3 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4813).
 Abrogata dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 Introdotta dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
@@ -332,7 +345,7 @@ Registro centrale degli stranieri
 
 3 L’Ufficio federale emana istruzioni sulla notificazione dei dati personali da parte
 
-dei servizi federali, Cantoni e Comuni nonché delle rappresentanze svizzere all’estero e dei posti di confine; approva inoltre i moduli di notificazione.23 I servizi federali, i Cantoni e i Comuni sono consultati in merito alla procedura di notificazione.
+dei servizi federali, Cantoni e Comuni nonché delle rappresentanze svizzere all’estero e dei posti di confine; approva inoltre i moduli di notificazione.24 I servizi federali, i Cantoni e i Comuni sono consultati in merito alla procedura di notificazione.
 
 Sezione 3: Comunicazione di dati da parte dell’Ufficio federale
 Art. 7
@@ -351,24 +364,24 @@ b.
 al Servizio dei ricorsi del Dipartimento federale di giustizia e polizia, per
 l’istruzione dei ricorsi;
 
-c.24 alle autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei compiti prescritti dall’ordinanza del 6 ottobre 198625 che limita
+c.25 alle autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei compiti prescritti dall’ordinanza del 6 ottobre 198626 che limita
 l’effettivo degli stranieri;
 d.
 
 ai posti di frontiera, per l’esecuzione dei controlli delle persone alla frontiera
 e il rilascio di visti in via eccezionale;
 
-e.26 alla Direzione politica del Dipartimento federale degli affari esteri e alle rappresentanze svizzere all’estero per il rilascio e il controllo automatizzato dei
+e.27 alla Direzione politica del Dipartimento federale degli affari esteri e alle rappresentanze svizzere all’estero per il rilascio e il controllo automatizzato dei
 visti.
 2 Per altri compiti, l’Ufficio federale comunica dati personali mediante procedura di
 
 richiamo:
 
-23
 24
 25
 26
 27
+28
 
 a.
 
@@ -383,8 +396,7 @@ che spettano loro;
 
 c.
 
-all’Ufficio federale dei rifugiati, per l’adempimento dei compiti secondo la
-legge sull’asilo del 5 ottobre 197927 e la LDDS;
+...28
 
 d.
 
@@ -396,9 +408,8 @@ Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 RS 823.21
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
-[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
-2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262
-art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
+Abrogata dal n. 4 dell’all. all’O del 3 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4813).
 
 5
 
@@ -406,13 +417,13 @@ art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
 
 Cittadinanza. Domicilio. Dimora
 
-e.28 alla Commissione svizzera di ricorso in materia d’asilo per l’incasso delle
+e.29 alla Commissione svizzera di ricorso in materia d’asilo per l’incasso delle
 spese procedurali;
-f.29 all’Ufficio federale di polizia:
+f.30 all’Ufficio federale di polizia:
 1. al Servizio degli stranieri per le indagini della polizia preventiva, segnatamente in merito ai divieti d’entrata e agli allontanamenti decisi per la
 tutela della salvaguardia della sicurezza interna ed esterna della Svizzera,
 2. al servizio incaricato della gestione del RIPOL, esclusivamente per
-l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 19 giugno 199530,
+l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 19 giugno 199531,
 3. ai servizi di permanenza in materia di corrispondenza Interpol, esclusivamente per l’identificazione delle persone in relazione con compiti nel
 settore dello scambio intercantonale e internazionale delle informazioni
 di polizia,
@@ -424,24 +435,24 @@ di persone scomparse, esclusivamente per le ricerche concernenti la
 dimora delle persone,
 6. al servizio incaricato della gestione dell’AFIS, esclusivamente per
 l’identificazione di persone ai sensi dell’ordinanza del 21 novembre
-200131 sul trattamento dei dati segnaletici;
-g.32 alla Divisione dell’assistenza giudiziaria internazionale dell’Ufficio federale
+200132 sul trattamento dei dati segnaletici;
+g.33 alla Divisione dell’assistenza giudiziaria internazionale dell’Ufficio federale
 di giustizia, esclusivamente per l’identificazione delle persone nell’ambito
 del perseguimento in via sostitutiva e dell’esecuzione delle pene, di procedure d’estradizione e dell’assistenza giudiziaria e amministrativa;
-h.33 alle Commissioni tripartite previste all’articolo 7 capoverso 1 lettera b della
-legge federale dell’8 ottobre 199934 sui lavoratori distaccati in Svizzera per
+h.34 alle Commissioni tripartite previste all’articolo 7 capoverso 1 lettera b della
+legge federale dell’8 ottobre 199935 sui lavoratori distaccati in Svizzera per
 lo svolgimento dei loro compiti giusta l’articolo 11 dell’ordinanza del
-21 maggio 200335 sui lavoratori distaccati in Svizzera.
+21 maggio 200336 sui lavoratori distaccati in Svizzera.
 
-28
 29
 30
 31
 32
 33
-
 34
+
 35
+36
 
 6
 
@@ -482,7 +493,7 @@ stranieri alle autorità e a persone o organizzazioni private.
 3 Può notificare in singoli casi, mediante il sistema EVA, i dati personali ad altre
 
 autorità federali nonché alle autorità cantonali di polizia degli stranieri per ottenere
-informazioni su uno straniero che ha depositato una domanda d’entrata.36
+informazioni su uno straniero che ha depositato una domanda d’entrata.37
 Art. 9
 
 Comunicazione nel caso particolare per altri scopi
@@ -501,9 +512,9 @@ l’indirizzo e il tipo di permesso di polizia degli stranieri di uno straniero,
 estere o a persone o organizzazioni private ove il richiedente renda verosimile che la
 persona interessata rifiuti di fornire l’informazione allo scopo di impedirgli l’esecuzione di pretese legali o la tutela di altri interessi degni di protezione; alla persona
 interessata è data prima, nella misura del possibile, l’opportunità di pronunciarsi.
-3 e 4 ...37
+3 e 4 ...38
 
-Art. 9a38
+Art. 9a39
 
 Ripresa di dati immessi nel RCS
 
@@ -514,9 +525,9 @@ per motivi di razionalizzazione, nel proprio sistema d’informazione i dati del
 che lei stessa ha elaborato precedentemente. L’autorità citata può elaborare tali dati
 per adempiere a compiti che esulano dall’ambito della polizia degli stranieri solo se
 il diritto cantonale lo prevede esplicitamente.
-36
 37
 38
+39
 
 Introdotto dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 Abrogati dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
@@ -534,7 +545,7 @@ protezione dei dati. Le istruzioni emanate dalla Confederazione concernenti la s
 scritto.
 3 L’organo di controllo cantonale previsto dall’articolo 37 capoverso 2 della legge
 
-federale del 19 giugno 199239 sulla protezione dei dati (LPD) vigila sul rispetto della
+federale del 19 giugno 199240 sulla protezione dei dati (LPD) vigila sul rispetto della
 protezione dei dati.
 Art. 10
 
@@ -544,7 +555,7 @@ Comunicazione di dati personali per mezzo di liste
 
 dati personali, se tali liste sono direttamente utili all’adempimento dei loro compiti
 legali e se l’impiego che le autorità richiedenti ne fanno è compatibile con lo scopo
-dell’elaborazione secondo la LDDS. È fatto salvo l’articolo 6 capoverso 1 LPD40.
+dell’elaborazione secondo la LDDS. È fatto salvo l’articolo 6 capoverso 1 LPD41.
 2 Non è permesso consegnare, su qualsivoglia supporto di dati, liste nominative di
 stranieri a persone o organizzazioni private.
 
@@ -573,10 +584,11 @@ per rilievi statistici, ai servizi ufficiali svizzeri.
 3 Eccezionalmente possono essere comunicati a tali servizi, d’intesa con l’Incaricato
 
 federale della protezione dei dati, anche dati personali non resi anonimi. In siffatti
-casi la protezione della personalità sarà garantita da oneri; in particolare occorre fissare:
+casi la protezione della personalità sarà garantita da oneri; in particolare occorre
+fissare:
 
-39
 40
+41
 
 8
 
@@ -625,11 +637,12 @@ sono lesi interessi dello straniero degni di protezione.
 
 comunicazione di dati personali del RCS da parte di organi cantonali e comunali,
 nella misura in cui non esistano prescrizioni cantonali sulla protezione dei dati.
-3 Liste nominative di stranieri possono essere consegnate alle autorità svizzere sol-
+3 Liste
 
-tanto se tali dati personali sono direttamente utili all’adempimento dei loro compiti
-legali e se l’impiego che le autorità richiedenti ne fanno è compatibile con lo scopo
-dell’elaborazione secondo la LDDS.
+nominative di stranieri possono essere consegnate alle autorità svizzere
+soltanto se tali dati personali sono direttamente utili all’adempimento dei loro compiti legali e se l’impiego che le autorità richiedenti ne fanno è compatibile con lo
+scopo dell’elaborazione secondo la LDDS.
+
 4 L’articolo 11 capoversi 2 e 3 è applicabile per analogia alla comunicazione di dati
 
 a scopi di pianificazione e scientifici.
@@ -639,7 +652,7 @@ Art. 14
 1 L’Ufficio federale, nella misura in cui sia necessario per adempiere ai compiti pre-
 
 visti dalla LDDS e in collaborazione con l’Ufficio federale di statistica, allestisce
-statistiche periodiche sugli stranieri e in particolare sulle domande di visto rifiutate.41
+statistiche periodiche sugli stranieri e in particolare sulle domande di visto rifiutate.42
 2 L’Ufficio federale trasmette alle autorità della Confederazione, dei Cantoni e dei
 
 Comuni le statistiche di cui questi hanno bisogno per l’adempimento dei compiti
@@ -649,7 +662,7 @@ secondo la LDDS.
 a disposizione di autorità, come pure di persone o organizzazioni private, per le loro
 necessità, dati statistici complementari.
 
-41
+42
 
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 
@@ -684,8 +697,9 @@ Sicurezza dei dati
 
 1 L’Ufficio federale, le autorità cantonali di polizia degli stranieri, i servizi ufficiali
 
-incaricati di tenere per i Comuni il controllo degli stranieri e gli altri servizi che collaborano con il RCS adottano, ciascuno nel proprio settore, le misure d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati. L’Ufficio federale
-emana istruzioni sulle esigenze poste alla sicurezza dei dati e assicura il coordinamento giusta le raccomandazioni dell’Ufficio federale dell’informatica e della telecomunicazione42.
+incaricati di tenere per i Comuni il controllo degli stranieri e gli altri servizi che
+collaborano con il RCS adottano, ciascuno nel proprio settore, le misure d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati. L’Ufficio federale emana istruzioni sulle esigenze poste alla sicurezza dei dati e assicura il coordinamento giusta le raccomandazioni dell’Ufficio federale dell’informatica e della
+telecomunicazione43.
 2 I dati personali, i programmi e la documentazione relativa a tali programmi devono
 
 essere protetti onde impedirne l’accesso, la modificazione o la distruzione da parte
@@ -695,7 +709,7 @@ di persone non autorizzate, come pure la sottrazione.
 dei programmi del RCS deve essere assicurata mediante una copia protetta separatamente. Occorre curare che il Registro possa continuare a essere tenuto in modo
 appropriato anche in caso di disfunzione degli impianti.
 
-42
+43
 
 10
 
@@ -714,7 +728,7 @@ Consulenza in materia di protezione dei dati
 dati. Questi verifica periodicamente esattezza e sicurezza dei dati del RCS.
 2 Stabilisce in un apposito regolamento le misure organizzative e tecniche da adot-
 
-tare allo scopo di evitare l’elaborazione non autorizzata dei dati e disciplina l’aggiornamento automatico dell’elaborazione dei dati.43
+tare allo scopo di evitare l’elaborazione non autorizzata dei dati e disciplina l’aggiornamento automatico dell’elaborazione dei dati.44
 Art. 18
 
 Esattezza dei dati personali
@@ -733,35 +747,35 @@ del RCS.
 anni.
 3 Il nome dei genitori affilianti è sostituito dal nome del figlio, non appena noto; al
 
-più tardi un mese dopo aver ricevuto la notifica dell’adozione, devono essere cancellati nel RCS tutti i dati concernenti l’affiliando e i genitori affilianti.44
-4 I dati personali notificati dall’Ufficio federale dei rifugiati giusta l’articolo 5 capo-
-
-verso 1 lettera b per il rilascio dei documenti d’identità dei richiedenti l’asilo, degli
+più tardi un mese dopo aver ricevuto la notifica dell’adozione, devono essere cancellati nel RCS tutti i dati concernenti l’affiliando e i genitori affilianti.45
+4 I dati personali per il rilascio dei documenti d’identità dei richiedenti l’asilo, degli
 stranieri ammessi provvisoriamente e delle persone bisognose di protezione devono
 essere resi accessibili agli utenti del RCS unicamente per questo scopo e in vista del
-prelievo delle tasse corrispondenti.45
+prelievo delle tasse corrispondenti.46
 5 L’Ufficio federale propone all’Archivio federale tutti i dati destinati alla radia-
 
-zione, conformemente alla legge federale del 26 giugno 199846 sull’archiviazione.
-Esso distrugge i dati che l’Archivio federale giudica senza valore archivistico.47
+zione, conformemente alla legge federale del 26 giugno 199847 sull’archiviazione.
+Esso distrugge i dati che l’Archivio federale giudica senza valore archivistico.48
 
 Sezione 8: Tasse
 Art. 20
 1 L’Ufficio federale riscuote una tassa di 20 franchi per le domande d’informazione
 
 concernenti l’indirizzo da parte di persone o organizzazioni private conformemente
-all’articolo 9 capoverso 2.48
-43
+all’articolo 9 capoverso 2.49
+2 L’Ufficio federale riscuote una tassa che copre le spese per:
+
 44
 45
 46
 47
 48
+49
 
 Introdotto dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 Introdotto dal n. I dell’O del 4 dic. 1995 (RU 1996 194).
-Introdotto dal n. I dell’O del 4 dic. 1995 (RU 1996 194). Nuovo testo giusta il n. I dell’O
-del 17 febbraio 1999 (RU 1999 1240).
+Introdotto dal n. I dell’O del 4 dic. 1995 (RU 1996 194). Nuovo testo giusta il n. 4
+dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4813).
 RS 152.1
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3184).
 Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
@@ -771,8 +785,6 @@ Nuovo testo giusta il n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 142.215
 
 Cittadinanza. Domicilio. Dimora
-
-2 L’Ufficio federale riscuote una tassa che copre le spese per:
 
 a.
 
@@ -785,10 +797,10 @@ procedere a rilievi speciali secondo gli articoli 11 e 14 capoverso 4 per serviz
 
 3 Può eccezionalmente ridurre la tassa o rinunciare a riscuoterla. Disciplina i dettagli
 
-nel quadro di apposite istruzioni.49
-4 Sono applicabili le disposizioni generali dell’ordinanza del 20 maggio 199750 sulle
+nel quadro di apposite istruzioni.50
+4 Sono applicabili le disposizioni generali dell’ordinanza del 20 maggio 199751 sulle
 
-tasse LDDS.51
+tasse LDDS.52
 
 Sezione 9: Ripartizione delle spese ed esigenze d’ordine tecnico
 Art. 21
@@ -807,7 +819,7 @@ Art. 22
 
 Diritto previgente: abrogazione
 
-È abrogata l’ordinanza del 20 ottobre 198252 sul RCS.
+È abrogata l’ordinanza del 20 ottobre 198253 sul RCS.
 Art. 23
 
 Disposizione transitoria
@@ -820,10 +832,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-49
 50
 51
 52
+53
 
 12
 
@@ -832,181 +844,120 @@ RS 142.241
 Introdotto dal n. I dell’O del 17 feb. 1999 (RU 1999 1240).
 [RU 1982 1906, 1990 1591 n. I 2, 1993 2012]
 
-142.215
-
 Registro centrale degli stranieri
 
-Appendice53
+142.215
+Appendice54
 (art. 3 cpv. 3)
 
 Spiegazione dei segni
 Livello d’accesso:
 A:
-
-Consultazione
-
 A1:
 
+Consultazione
 Consultazione limitata a persone con entrata e soggiorno disciplinati
 dalle autorità di polizia degli stranieri nonché persone che sono
 oggetto di rapporti di controllo alla frontiera
-
-A2:
-
 Consultazione limitata a persone colpite da misure di respingimento
-
-A3:
-
 Consultazione limitata alla procedura in materia di rilascio di visti
-
-A4:
-
 Consultazione limitata a persone con entrata e soggiorno disciplinati
 dalle autorità di polizia degli stranieri, a persone che sono oggetto di
 un rapporto di controllo alla frontiera nonché alla procedura in
 materia di rilascio di visti
-
-B:
-
+Domande concernenti lavoratori distaccati
 Trattamento
-
-B1:
-
 Consultazione. Trattamento esclusivamente nel contesto di rapporti
 di controllo alla frontiera e della procedura in materia di rilascio di
 visti
-
-B2:
-
 Consultazione. Trattamento limitato a persone colpite da misure di
 respingimento
-
-B3:
-
 Consultazione. Trattamento limitato ai dati personali per il rilascio
 dei documenti d’identità per richiedenti l’asilo, per stranieri ammessi
 provvisoriamente e per persone bisognose di protezione nonché alla
 procedura in materia di rilascio di visti che rientra nel campo del
 diritto d’asilo
+Trattamento limitato alla procedura in materia di rilascio di visti
+
+A2:
+A3:
+A4:
+
+A5
+B:
+B1:
+B2:
+B3:
 
 B4:
 
-Trattamento limitato alla procedura in materia di rilascio di visti
-
-Vuoto:
-
-Nessun accesso
-
-Unità operazionali:
+Unità organizzative:
 CP:
+CRA:
+COM:
+DFAE:
+OCF:
+PS:
+RSE:
+SR/DFGP:
+SSC Berna:
+UCC/CSC:
+
+54
 
 Comandi cantonali e comunali di polizia
-
-CRA:
-
 Commissione svizzera di ricorso in materia d’asilo
-
-DFAE:
-
+Commissioni tripartite
 Dipartimento federale degli affari esteri, Direzione politica
-
-OCF:
-
 Organi federali e cantonali di controllo alla frontiera
-
-PS:
-
 Autorità cantonali, regionali e comunali di polizia degli stranieri,
 autorità di polizia degli stranieri del Principato del Liechtenstein
+Rappresentanze svizzere all’estero
+Servizio dei ricorsi DFGP
+Polizia cantonale di Berna, Servizio degli stranieri e della cittadinanza del Cantone di Berna
+Ufficio centrale di compensazione e Cassa svizzera di compensazione (AVS/AI)
 
-53
-
-Nuovo testo giusta il n. II dell’O del 17 feb. 1999 (RU 1999 1240). Aggiornato dal
-n. II dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3184).
+Nuovo testo giusta il n. 4 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 
 13
 
 142.215
-
-Cittadinanza. Domicilio. Dimora
-
-RSE:
-
-Rappresentanze svizzere all’estero
-
-SR/DFGP:
-
-Servizio dei ricorsi DFGP
-
-SSC Berna:
-
-Polizia cantonale di Berna, Servizio degli stranieri e della cittadinanza del Cantone di Berna
-
-UCC/CSC:
-
-Ufficio centrale di compensazione e Cassa svizzera di compensazione (AVS/AI)
-
 UCL:
-
-Uffici cantonali e comunali del lavoro
-
-UFDS:
-
-Ufficio federale degli stranieri
-
-–
-
-I:
-
-Registro centrale degli stranieri
-
-–
-
-II:
-
-Collaboratore responsabile
-
-–
-
-III:
-
+UFM:
+– I:
+– II:
+– III:
+– IV:
 UFG:
 UFP:
+– I:
+– II:
+– III:
+– IV:
 
-Ufficio federale di polizia
-
-–
-
-I:
-
-–
-
-II:
-
-Polizia giudiziaria federale
-
-–
-
-III
-
-Ufficio centrale nazionale Interpol, Servizio permanente su 24 ore,
-Centrale d’intervento PGF, Sezione documenti d’identità e ricerche
-di persone scomparse, AFIS Services
-
-–
-
-IV:
-
-UFR:
+55
 
 14
 
-Servizio dei fascicoli
-Divisione assistenza giudiziaria internazionale
-Servizio degli stranieri
+Cittadinanza. Domicilio. Dimora
 
+Uffici cantonali e comunali del lavoro
+Ufficio federale della migrazione
+Registro centrale degli stranieri
+Collaboratore responsabile in materia di stranieri
+Servizio dei fascicoli
+Collaboratore responsabile in materia d’asilo
+Ufficio federale di giustizia, Divisione assistenza giudiziaria internazionale
+Ufficio federale di polizia55
+Servizio degli stranieri
+Polizia giudiziaria federale
+Ufficio centrale nazionale INTERPOL, Servizio permanente su
+24 ore, Centrale d’intervento PGF, Sezione documenti d’identità e
+ricerche di persone scomparse, AFIS Services
 Sezione RIPOL
-Ufficio federale dei rifugiati
+
+Designazione secondo il DCF del 19 dicembre 1997, non pubblicato.
 
 15
 
@@ -1016,26 +967,33 @@ Accesso e campo dati EVA
 
 1. Identità
 N. RCS
-Numero personale UFR
+Numero personale AUPER
 Data della prima registrazione
 Statuto personale (codice)
-Nome ”alias” (codice)
+Nome «appellativo» (codice)
 N. AVS
+N. assicurazione sociale
+straniera
 Cognome, nome
+*
 Data di nascita
+*
 Sesso
+*
 Stato civile
+*
 Cittadinanza
+*
 Paese d’origine
 Luogo d’origine
+Statuto dal profilo del soggiorno nel Paese di distacco
 Cittadinanza del coniuge
+*
 Luogo di nascita
+*
 Nato/a in Svizzera
 Deceduto/a il
 Coniuge svizzero/a
-Libretto per stranieri dei genitori
-Genitore svizzero
-Cognome e nome dei genitori
 
 Campi dati RCS
 
@@ -1043,29 +1001,130 @@ Catalogo dei dati
 
 Registro centrale degli stranieri
 
-*
-*
+A
+A
+B
+A
+
+A
+A
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+A
+A
+A
+B
+B
+B
+
+III
+
+B2
+A
+A
+A
+
+B2
+B2
+B2
+B2
+B2
+A
+A
+
+A
+A
+A
+A
+B3
+A
+
+IV
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+B
+A
+B
 
 *
-*
-*
-*
 
-*
+II
 
+B
+B
+B
 A
-A
-A
-A
 B
-B
-B
-B
-B
-B
-B
-B
-B
+
 B
 B
 B
@@ -1077,112 +1136,28 @@ B
 
 A
 A
-A
 B
 A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-*
-
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
 B
 
 A
 
-UCL
-
+B1
+B1
 A4
-B1
-
-B1
-B1
-A4
 A
 A4
 
+B1
+B1
+B1
+B1
+B1
+
 A
 A
 B1
 A4
-B1
-B1
-B1
-B1
-B1
 
 A
 
@@ -1190,35 +1165,33 @@ A
 
 OCF
 
-PS
-
-II
-
 I
 
-III
+UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
-
 A4
 
 A4
 
 A4
+A4
+A4
+A4
+A4
 
-A4
-A4
-A4
-A4
-A4
 A4
 A4
 A4
@@ -1227,55 +1200,22 @@ A4
 
 CP
 
-A1
-B2
-
-B2
+B3
+B3
 A1
 A
 A1
 
+B3
+B3
+B3
+B3
+B3
+
 A
 A
 B2
 A1
-B2
-B2
-B2
-B2
-B2
-
-A
-
-Berna
-
-SSC
-
-A
-A
-A
-A
-B3
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-B3
-B3
-A
-A
-A
-A
-A
-B3
-
-*
-
-UFR
 
 A
 
@@ -1288,48 +1228,29 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-
-UFG
-
-A
-
-A
-A
-A
 
 A
 A
 A
 A
-A
-A
-A
-A
-A
-A
+
 A
 
 I
 
-UFP
-
-A
-
-A
-A
-A
+SSC UFP
+Berna
 
 A
 A
 A
+
 A
 A
+A
+A
+A
+
 A
 A
 A
@@ -1340,15 +1261,9 @@ A
 II
 
 A
-
-A
 A
 A
 
-A
-A
-A
-A
 A
 A
 A
@@ -1356,78 +1271,23 @@ A
 A
 
 A
-
-IIII
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 A
 A
 
 A
 
-B4
+III
 
-B4
-B4
-A3
+A
 
-B4
-B4
-B4
-B4
-B4
-
-A3
-A3
-A3
-
-A3
-
-*
-
-UCC/ RSE
-
-DFGP CSC
-
-SR/
+A
 
 A
 A
 A
 A
-A A
-A A
-A A
-A A
-A A
 A
-A
-A
-A A
-A
-A A
-A
-A
-A
-A2 A
 
 A
 A
@@ -1436,7 +1296,47 @@ A
 
 IV
 
-B4
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
 
 B4
 B4
@@ -1456,6 +1356,30 @@ A3
 
 *
 
+SR/
+UCC/ RSE
+DFGP CSC
+
+B4
+B4
+A3
+
+B4
+B4
+B4
+B4
+B4
+
+A3
+A3
+A3
+
+A3
+
+*
+
+DFAE
+
 A
 
 A
@@ -1470,68 +1394,94 @@ A
 
 A
 
-DFAE CRA
+CRA
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+UFG
+
+A5
+
+A5
+A5
+A5
+A5
+A5
+A5
+
+A5
+
+A5
+A5
+A5
+
+A5
+
+COM
 
 142.215
-
-*
-
-B
-B
-B
-A
-A
-
-2. Indirizzi
-Indirizzo in Svizzera
-Comune di residenza
-Indirizzo all’estero
-Indirizzo postale
-Indirizzo valido a partire dal
 
 16
 
 *
 
-Accesso e campo dati EVA
-
 B
-* B
 B
-
-4. Entrata
-Paese limitrofo
-Rappr. all’estero responsabile
-Decisione d’entrata valida dal/al
 A
-B
-B
 
 B
 B
 B
-B
 
-*
-*
-*
-*
-
-B
-B
-B
 B
 
 B
 
 * B
 
-3. Documenti di viaggio
-Tipo del documento di legittimazione
-Autorità che lo ha rilasciato
-Data del rilascio
-Durata di validità
-Numero
+A
+
+B
+B
+B
+
+B
+B
+A
+
+B
+B
+B
+
+B
+B
+B
+A
+A
+B
+
+B
+
+B
+
+A
+
+A
 
 B
 B
@@ -1543,39 +1493,38 @@ A
 
 B
 B
-B
-
-A
-A
-
-A
-A
-A
-A
-
-A
 
 B
-B
-B
-
-B
-B
-A
 
 III
 
-B
-B
+A1
+
+A1
+
+B3
+B3
+B2
+B3
+B3
+
+A
+A
+A
+
+A
+B3
+A
+
+A
+
+IV
+
 B
 
 B
-B
-B
-B
 
 B
-
 B
 B
 B
@@ -1585,6 +1534,10 @@ B
 B
 B
 A
+
+B
+B
+B
 
 B
 
@@ -1592,19 +1545,8 @@ B
 
 II
 
-A
-
 B
 
-I
-
-B
-A
-A
-
-B
-B
-B
 B
 
 B
@@ -1617,172 +1559,125 @@ A
 A
 
 B
+B
+B
+
+B
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+A
 
 A4
 B1
-A4
-
-B1
-B1
-B1
-B1
-
-B1
-
-B1
-B1
-B1
-
 A4
 
 *
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+* B
 
-Cognome, nome e data di nascita
-dei figli
+Accesso e campo dati EVA
+
+3. Documenti di viaggio
+Tipo del documento di
+legittimazione
+Autorità che lo ha
+rilasciato
+
+2. Indirizzi
+Indirizzo in Svizzera
+Comune di residenza
+Indirizzo all’estero
+*
+Indirizzo postale
+Indirizzo valido a partire dal
+Indirizzo di contatto in
+Svizzera o all’estero del
+lavoratore distaccato
+
+Libretto per stranieri
+dei genitori
+Genitore svizzero
+Cognome e nome dei genitori
+Cognome, nome e data
+di nascita dei figli
 Famiglia o gruppo (codice)
 N. di famiglia o di gruppo
 N. di controllo del processo
 
 Campi dati RCS
 
-Cittadinanza. Domicilio. Dimora
+142.215
 
-A4
-
-A4
-A4
-A4
 A4
 
 A4
 
 A4
 A4
+A4
+
+A
+
 A4
 
 CP
 
-B2
-A1
+B3
 
-A1
-A1
-A1
-A1
-
-A1
+B3
 
 B2
 B2
+B3
+
+A
+
+A1
 B2
 
 A
 
-Berna
-
-SSC
-
-A
-B3
-A
-
-B3
-B3
-B3
-B3
-
-B3
-
-B3
-B3
-B3
-B3
-B3
-
-A
-A
-A
-
-A
-
-*
-
-UFR
-
-A4
-A4
-
-A
-A
-A
-A
-
 A
 
 A
 A
 A
 
-A
-
-UFG
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-II
-
-A4 A4
-A4 A
-
-A
-A
-A
-
-A
-
-A
-A
 A
 
 A
 
 I
 
-UFP
+SSC UFP
+Berna
 
-A4
-A4
-
-A
-A
-A
 A
 
 A
@@ -1793,28 +1688,10 @@ A
 
 A
 
-IIII
-
-A
-A
 A
 
-A2 A
-A
+II
 
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
 A
 
 A
@@ -1824,138 +1701,123 @@ A
 A
 
 A
-A
-
-B4
-A3
-
-B4
-B4
-B4
-B4
-
-B4
-
-B4
-B4
-B4
-
-B4
-
-*
-
-UCC/ RSE
-
-DFGP CSC
-
-A A
-A A
-A2 A
 
 A
+
+III
+
+A
+A
+A2
+
+A
+
+A2
 
 IV
 
-SR/
-
-B4
-A3
-
-B4
-B4
-B4
-B4
-
-B4
-
-B4
-B4
-B4
+A
 
 A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+B4
+
+B4
+
+B4
+B4
+B4
+
+B4
+
+B4
 
 *
 
+SR/
+UCC/ RSE
+DFGP CSC
+
+B4
+
+B4
+
+B4
+B4
+B4
+
+A
+
+B4
+
+*
+
+DFAE
+
 A
 A
 A
 
-DFAE CRA
+CRA
 
-142.215
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+UFG
+
+A5
+
+COM
+
+Cittadinanza. Domicilio. Dimora
 
 17
 
 *
 
-Accesso e campo dati EVA
-
-Durata probabile del soggiorno
-Numero dei familiari partecipi al *
-viaggio
-Professione
-*
-Condizioni d’entrata
-*
-Durata del soggiorno richiesta
-*
-Copertura delle spese di
-*
-soggiorno
-Ospite / partner d’affari (cognome,
-indirizzo)
-Dichiarazione di garanzia sì/no
-*
-Garante (cognome, indirizzo)
-*
-Data d. rilascio della dichiarazio- *
-ne di garanzia
-Identità e professione dei familiari *
-(solo per visto familiare)
-Categoria di stranieri del coniuge
-Preavviso
-*
-Arrivo da (luogo)
-*
-Paese di destinazione
-*
-Visto del Paese di destinazione
-*
-valido fino al
-Numero del biglietto d’aereo
-*
-Avviso temporaneo di trasmis*
-sione
-Genere di visto
-*
-
-Campi dati RCS
-
-Registro centrale degli stranieri
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
 A
 B
-B
-B
-B
-B
-B
 
 B
-B
-B
+
 B
 
 B
@@ -1967,25 +1829,34 @@ B
 B
 
 B
-A
+
+B
+
+B
+* B
+
+B
+
+B
+
+* B
+
+* B
+* B
+* B
+
+* B
+
+B
+
+* B
+
 B
 B
 B
 
-B
-B
-
-B
-
 A
 
-A
-A
-
-A
-A
-A
-A
 A
 
 A
@@ -1997,75 +1868,52 @@ A
 A
 
 A
-A
-A
+
 A
 
+A
+
+A
 A
 A
 
 III
 
-B
+B3
 
-B
-B
-B1
-
-B1
-B1
-
-B1
-B1
-B1
-
-B
-B
-B
-
-B1
-
-A4
-B1
-B1
-
-B1
-
-B1
-B1
-B1
-B1
-
-B1
-B1
-
-*
-
-B1
-
-A
-A
+B3
 
 A
 
 A
-A
+B2
+
+A1
+A1
+A1
+
+IV
 
 B
 
 B
 
 B
+
+B
 B
 B
 
 B
 
 B
+
 B
+
 B
 B
 
+B
 B
 B
 
@@ -2073,26 +1921,101 @@ B
 
 II
 
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+A
+
+B
 B
 B
 
-I
+A4
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+B1
+
+B1
+
+A4
+
+A4
+B1
+
+B1
+B1
+B1
+
+*
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+* B
+* B
+* B
+
+Accesso e campo dati EVA
+
+4. Entrata
+Paese limitrofo
+Rappresentanza all’estero
+responsabile
+Decisione d’entrata valida
+dal/al
+Durata probabile del
+soggiorno
+Numero dei familiari
+partecipanti al viaggio
+Professione
+Condizioni d’entrata
+Durata del soggiorno
+richiesta
+Copertura delle spese
+di soggiorno
+Ospite/partner d’affari
+(cognome, indirizzo)
+Dichiarazione di garanzia
+sì/no
+
+Data del rilascio
+Durata di validità
+Numero
+
+Campi dati RCS
+
+Registro centrale degli stranieri
 
 A4
 
@@ -2100,72 +2023,66 @@ A4
 
 A4
 
+A4
+A4
 A4
 
 CP
-Berna
 
-SSC
+B3
+
+B3
+
+B3
+B3
+B3
+
+B3
+
+A1
 
 B3
 
 B3
 B3
-
 B3
+
+A4
+
+A4
+A4
+
+A4
+
+A4
+
+A4
+
 A
-B3
-B3
-B3
-
-B3
-
-B3
-B3
-B3
-
-B3
-
-B3
-B3
-B3
-B3
-
-B3
-B3
-
-*
-
-UFR
-
-A4
-
-A4
-
-A4
-
-A4
-A4
-
-A4
-
-UFG
-II
-
-A4 A4
-
-A4
-
-A4 A4
-
-A4 A4
-A4 A4
-
-A4 A4
+A
+A
 
 I
 
-UFP
+SSC UFP
+Berna
+
+A4
+
+A4
+A4
+
+A4
+
+A
+
+A4
+
+A
+A
+A
+
+II
 
 A4
 
@@ -2175,7 +2092,13 @@ A4
 
 A4
 
-IIII
+A
+A
+A
+
+III
+
+A2
 
 IV
 
@@ -2184,16 +2107,33 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
 A
 
 A
 
 A
 A
+A
+
+A3
 
 B4
 
-B4
 B4
 
 B4
@@ -2205,115 +2145,115 @@ B4
 B4
 
 A3
-B4
-B4
 
 B4
 
 B4
-B4
-B4
-B4
-
 B4
 B4
 
 *
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
-
-B4
-
-B4
-B4
-
-B4
-A3
-B4
-B4
-B4
-
-B4
+UCC/ RSE
+DFGP CSC
 
 A3
+
+B4
+
+B4
+
+B4
 B4
 B4
 
 B4
 
 B4
-B4
-B4
+
+A3
+
 B4
 
+B4
 B4
 B4
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
+
+A4
+
+A4
+A4
+
+A4
+
+A4
+
+A4
+
+A
+A
+A
+
+UFG
+
+COM
 
 142.215
 
 18
 
-Accesso e campo dati EVA
+*
+
+B
+
+B
+B
+
+B
+B
+A
+B
+
+* B
+
+* B
+* B
+
+*
+*
+*
+*
+
+B
+B
+A
+B
+
+B
+
+* B
+
+B
+
+B
 
 A
 B
 B
 B
-B
-B
-B
-
-5. Soggiorno e partenza
-Tipo doc. legittimazione
-Data effettiva d’entrata
-Data determinante per il domicilio
-Data cambiamento statuto
-Motivo della data determinante
-Data di notificazione
-Autorizzazione valida dal / al
-*
-
-*
 
 B
-B
-B
-B
-B
-B
-B
-B
 
-B
-B
-B
-B
-B
-B
-B
-B
-
-*
-*
-*
-*
-*
-*
-*
-*
+* B
 
 A
-B
-B
-B
 B
 B
 B
@@ -2327,9 +2267,8 @@ B
 *
 *
 
-A
-A
-A
+B
+
 A
 A
 A
@@ -2337,11 +2276,7 @@ A
 
 A
 A
-A
-A
-A
-A
-A
+
 A
 
 A
@@ -2350,93 +2285,59 @@ A
 A
 A
 A
+
+A
+
+A
+
+A
+
 A
 
 III
 
-A
-B
-B
-B
-B
-B
-B
+B3
 
-B
-B
-B
-B
-B
-B
-B
-B
+IV
 
-B
-
-B
 B
 B
 A
+B
+
+B
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
 B
 
 *
 
 II
 
-I
-
-B
-B
-B
-A
-B
-
-*
-
-A
-B
-A
-A
-A
-B
-B
-
 A
 
-A4
-A4
-
-A4
-
-A4
-
-A4
-A4
-A4
-
-A4
-A4
-
-A4
-
-A4
-A4
-A4
-A4
-A4
-
-CP
-
-A4
-A4
-
-B1
-B1
 B1
 B1
 A4
 B1
+
 B1
+B1
+
 B1
 
 B1
@@ -2444,44 +2345,419 @@ B1
 B1
 B1
 B1
-A4
+
+B1
+
+B1
+
+B1
+
 B1
 
 *
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+* B
 
-B
-B
-B
-A
-B
+Accesso e campo dati EVA
 
-Suddivisione del genere di visto
+Garante (cognome,
+indirizzo)
+Data del rilascio della
+dichiarazione di garanzia
+Identità e professione dei
+familiari (solo per visto
+familiare)
+Categoria di stranieri
+del coniuge
+Preavviso
+Arrivo da (luogo)
+Paese di destinazione
+Visto del Paese di
+destinazione valido fino al
+Numero del biglietto
+d’aereo
+Avviso temporaneo di
+trasmissione
+Genere di visto
+Suddivisione del genere
+di visto
 Tipo del visto
 Scopo del visto
 Numero del visto
-Dati complementari concernenti il
-visto
-Numero massimo di giorni del
-soggiorno
+Dati complementari
+concernenti il visto
+
+Campi dati RCS
+
+142.215
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+CP
+
+B3
+B3
+A3
+B3
+
+B3
+B3
+
+B3
+
+B3
+
+A
+B3
+B3
+B3
+
+B3
+
+B3
+
+B3
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+I
+
+SSC UFP
+Berna
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+
+II
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+III
+
+IV
+
+A
+A
+
+A
+
+B4
+B4
+A3
+B4
+
+B4
+B4
+
+B4
+
+B4
+
+B4
+B4
+B4
+
+B4
+
+B4
+
+B4
+
+B4
+
+*
+
+SR/
+UCC/ RSE
+DFGP CSC
+
+B4
+B4
+A3
+B4
+
+B4
+B4
+
+B4
+
+B4
+
+A3
+B4
+B4
+B4
+
+B4
+
+B4
+
+B4
+
+B4
+
+*
+
+DFAE
+
+CRA
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+UFG
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
+19
+
+*
+
+B
+B
+
+B
+
+B
+B
+B
+B
+B
+
+* B
+* B
+
+* B
+
+*
+*
+*
+*
+*
+
+A
+B
+B
+
+B
+B
+
+B
+B
+
+A
+B
+B
+
+B
+B
+
+B
+* B
+
+B
+B
+B
+B
+B
+
+B
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+III
+
+A
+A1
+
+A
+A
+
+A
+B3
+A
+
+IV
+
+B
+B
+
+B
+B
+
+A
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+
+B
+B
+
+B
+
+*
+
+II
+
+B
+B
+
+A
+A
+
+A
+B
+A
+
+A
+
+A4
+
+A4
+A4
+
+B1
+A4
+B1
+B1
+B1
+
+B1
+
+B1
+B1
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
+
+* B
+
+Accesso e campo dati EVA
+
+5. Soggiorno e partenza
+Tipo doc. legittimazione
+Data effettiva d’entrata
+Data determinante per il
+domicilio
+Data cambiamento status
+Motivo della data
+determinante
+Data di notificazione
+Autorizzazione valida
+dal/al
+
+Numero massimo di giorni
+del soggiorno
 Durata di validità del visto
-Numero di entrate autorizzate
-Notificazione dei visti rilasciati
+Numero di entrate
+autorizzate
+Notificazione dei visti
+rilasciati
 Motivo del rifiuto
 Decisione di rifiuto
 Modo d’annullamento
@@ -2490,76 +2766,41 @@ Motivo dell’annullamento
 
 Campi dati RCS
 
-Cittadinanza. Domicilio. Dimora
+Registro centrale degli stranieri
 
-A1
+A4
+
+A4
+A4
+
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+CP
+
+B3
 
 A
 A
-
-Berna
-
-SSC
-
-A
-B3
-A
-A
-A
-A
-B3
-
-B3
-B3
-B3
-B3
-B3
-B3
-B3
-B3
-
-B3
 
 B3
 B3
 B3
-A3
+B3
 B3
 
-*
+B3
 
-UFR
+B3
+B3
 
-A
-
-A
-A
-
-A4
-A4
-A4
-A4
-A4
-A4
-A4
-A4
-
-A4
-
-A4
-A4
-A4
-A4
-A4
-
-UFG
-II
-
-A4
-A4
-A4
-A4
-A4
+B3
 
 A
 
@@ -2570,59 +2811,54 @@ A4
 A4
 A4
 A4
-A4
-A4
-A4
-A4
-
-IIII
-
-A
-
-A
-
-A
-A
-A
-
-A4
-A4
-A4
-
-A4
-A4
-A4
-A4
-
-A
-A
-
-A4
-A4
 
 A4
 
 A4
 A4
-A4
-A4
-A4
 
-A4
-A4
-A4
-
-A4 A4
-
-A4
-A4
-A4
-A4
 A4
 
 I
 
-UFP
+SSC UFP
+Berna
+
+A
+
+A
+A
+A
+
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+A4
+
+A4
+
+II
+
+A
+
+A
+A
+
+A4
+A4
+A4
+
+A4
+A4
+
+A4
+
+III
 
 A
 A
@@ -2631,8 +2867,10 @@ IV
 
 A
 A
+
 A
 A
+
 A
 A
 A
@@ -2645,8 +2883,7 @@ A
 
 A
 A
-A
-A
+
 A
 A
 A
@@ -2655,9 +2892,6 @@ A
 
 A3
 
-B4
-B4
-B4
 B4
 A3
 B4
@@ -2668,17 +2902,14 @@ B4
 
 B4
 B4
-B4
-A3
+
 B4
 
 *
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
+UCC/ RSE
+DFGP CSC
 
 A3
 
@@ -2687,84 +2918,90 @@ B4
 B4
 B4
 B4
-B4
-B4
-B4
 
 B4
 
 B4
 B4
-B4
-A3
+
 B4
 
 *
 
+DFAE
+
+A
+
+A
 A
 
 A
 A
 A
+
+CRA
+
+A
+
 A
 A
 
-DFAE CRA
+A4
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+A4
+
+A4
+
+UFG
+
+COM
 
 142.215
 
-19
+20
 
 *
 
 Accesso e campo dati EVA
 
-6. Decisioni preliminari in funzione
-del mercato del lavoro
-Riferimento dell’ufficio del lavoro
-Durata di validità della decisione
-Tipo di contingente
-N. del contingente
-
+Tipo dell’ammissione
 *
-Tipo dell’ammissione (codice)
+(codice)
 Scopo del soggiorno
 *
-Approvazione IMES (codice e data)
-Camb. luogo domicilio (codice e
-data)
+Approvazione UFM
+(codice e data)
+Cambiamento luogo domicilio
+(codice e data)
 Condizioni soggiorno
-Indicazione decisione preliminare
+Indicazione decisione
+preliminare
 Tipo di naturalizzazione
 Comune di naturalizzazione
 Data di naturalizzazione
-Data annullamento della decisione
-Notifica domanda d’asilo (data)
+Data annullamento della
+decisione
+Notifica domanda d’asilo
+(data)
 Data ammissione provvisoria
 N. centro d’accoglienza
 Indicazione su «azione»
-Indicazione «La presente decisione
-può essere utilizzata quale permesso
-di dimora»
+Indicazione «La presente decisione può essere utilizzata
+quale permesso di dimora»
 
 Campi dati RCS
 
-Registro centrale degli stranieri
-
-B
-B
-A
-A
-
-B
-B
-A
-A
+142.215
 
 A
 
-B
-B
 A
 A
 A
@@ -2774,13 +3011,6 @@ B
 B
 B
 B
-B
-B
-A
-A
-A
-A
-A
 
 A
 A
@@ -2796,56 +3026,82 @@ A
 
 A
 A
+
+A
+
+B3
+B3
+B3
+
+B
+B
+
+B
+B
+
+A
+
+A1
+A
+
 A
 A
+A
+A
+
+B
+
+B
+
+A
+A
+
+B3
+
+B
+B
+
+B
+B
+
+A
+
+IV
+
+A
+
+B
+
+B
 
 III
 
 B
-A
-A
-A
-
-B
-B
-A
-A
-A
-B
-B
-B
 B
 B
 B
 
 B
+
+A
+A
+A
+B
+
+B
+B
+
+B
+
 B
 A
+
 B
 
 *
 
 II
 
-B
-B
-B
-B
-
-I
-
-B
-B
-B
-B
-
-B
-B
-A
-A
-
-B
-B
 A
 A
 A
@@ -2853,31 +3109,40 @@ B
 
 B
 B
+
 A
+
+B
 A
+
+B
+
+A4
 
 A4
 
 A3
-A4
 
 *
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
-*
+UFM
 
-IMES
+*
 
 A4
 
@@ -2892,39 +3157,9 @@ A
 
 A
 
-A1
-
-Berna
-
-SSC
-
-A
-A
-A
-A
-A
-A
-B3
-B3
-B3
 B3
 
 B3
-B3
-A
-A
-
-*
-
-UFR
-
-A
-
-A
-
-A
-
-UFG
 
 A
 
@@ -2934,7 +3169,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -2950,7 +3186,7 @@ A
 
 A
 
-IIII
+III
 
 A
 A
@@ -2958,7 +3194,17 @@ A
 IV
 
 A
+
 A
+A
+A
+A
+
+A
+A
+
+A
+
 A
 A
 
@@ -2968,76 +3214,85 @@ A
 A
 A
 A
+
 A
 A
 
 A
-A
+
 A
 A
 
 A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
 A3
+
 A3
 
 *
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
+UCC/ RSE
+DFGP CSC
 
 A3
+
 A3
 
 *
 
+DFAE
+
+A
+
+A
+
+A
+A
+
+A
+
+CRA
+
 A
 
 A
 
 A
+
+UFG
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
 A
 A
+B
+A
+B
+B
+B
 
-DFAE CRA
+B
 
-142.215
+B
+B
+B
 
+A
+A
+B
 A
 B
 B
 B
-B
-B
-B
-A
-
-8. Aziende
-N. RIS
-Nome della ditta
-Indirizzo
-Agglomerazione
-Gruppo economico
-Comune di lavoro
-Notificato all’IMES
-Ultima mutazione (utente, data)
-
-20
 
 B
+
+B
+B
+B
+
 B
 B
 B
@@ -3050,18 +3305,13 @@ Posizione professionale
 Inizio e fine dell’impiego
 Paese di lavoro
 Attività lucrativa secondaria
-N. ore di lavoro settimanali
 
-A
-B
-B
-B
-B
-B
-A
-A
+21
 
 B
+
+B
+
 B
 B
 B
@@ -3069,25 +3319,9 @@ B
 B
 
 B
-A
-B
-B
-B
-B
-B
-B
+
 B
 
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -3097,25 +3331,31 @@ A
 B
 B
 B
+
+B
+
 B
 B
 B
-B
+
+A
+A
+A
+
+A
 
 A
 
 III
 
+B3
+B3
+B3
 A
-B
-B
-B
-B
-B
-A
-A
+B3
 
-B
+IV
+
 B
 B
 B
@@ -3125,57 +3365,48 @@ B
 A
 A
 A
+
+A
+
 A
 A
 A
 A
 A
 A
+A
+
+A
+
+B
 
 *
 
 II
 
 B
-A
-B
-B
-B
-B
-B
-B
-B
-
-I
-
-A
-B
-B
-B
-B
-B
-A
-A
-
-B
-B
 B
 B
 B
 B
 
+A
+A
+A
+
+A
+
+A
+A
 B
 A
 A
 A
 A
-A
-A
-A
-A
 
-A4
-A4
+B
+
+B
 
 B1
 
@@ -3183,188 +3414,138 @@ B1
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
-
+6. Decisioni preliminari
+in funzione del mercato
+del lavoro
+Riferimento all’ufficio
+del lavoro
+Durata di validità della
+decisione
+Tipo di contingente
+N. del contingente
 Periodo del contingente
 N. delle unità del contingente
 Data della registrazione
 Data della domanda
-Articolo (richiesto/autorizzato)
-Numero di mesi (massimo/minimo)
+Articolo
+(richiesto/autorizzato)
+Numero di mesi
+(massimo/minimo)
 Stato del trattamento
 Motivazione
-Riferimento della ditta
+Referenze della ditta
 
 Campi dati RCS
 
-Cittadinanza. Domicilio. Dimora
-
-A4
-A4
+Registro centrale degli stranieri
 
 A4
 
 CP
 
-A1
-A1
-
 B2
-
-Berna
-
-SSC
-
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-
-B3
-B3
-B3
-A
-B3
-A
-
-*
-
-UFR
-
-A
-A
-
-A
-
-UFG
-
-A
-A
 
 A
 
 I
 
-UFP
-
-A
-A
+SSC UFP
+Berna
 
 A
 
 II
 
 A
-A
 
-A
+III
 
-IIII
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B4
-
-*
-
-UCC/ RSE
-
-DFGP CSC
-
-A
-
-A2 A
-A
-A
-A
-A
-A
+A2
 
 IV
 
-SR/
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
 
 B4
 
 *
 
-A
+SR/
+UCC/ RSE
+DFGP CSC
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-DFAE CRA
-
-142.215
-
-21
+B4
 
 *
 
-Accesso e campo dati EVA
+DFAE
 
-10. Rapporto di controllo alla
-frontiera
-N. posto di confine
-Designazione posto di confine/funzionario
+A
+A
 
-* B
-* B
+A
+A
+
+CRA
+
+A
+
+UFG
+
+A5
+A5
+A5
+
+COM
+
+142.215
+
+22
 
 B
 B
@@ -3373,15 +3554,35 @@ B
 B
 B
 B
+
+A
 B
 B
 B
+B
+B
+B
+A
 B
 B
 B
 
-9. Misure d’allontanamento e
-di respingimento
+8. Aziende
+N. RIS
+Nome della ditta
+Indirizzo
+Agglomerazione
+Gruppo economico
+Comune di lavoro
+Notificato all’UST
+Ultima mutazione (utente, data)
+Paese (codice)
+N. collettivo delle aziende
+Effettivo mass. ballerine
+per impresa
+
+9. Misure d’allontanamento
+e di respingimento
 Data di notificazione
 Valevole dal
 Valevole fino
@@ -3389,15 +3590,9 @@ Abrogato il
 Motivazione
 Ramo economico
 Domanda del
-Termine di partenza
-Proroga del termine di partenza fino
-Data di partenza
-Proroga del
-Sospensione dal/al
-Osservazione come da decisione
 
-A
-A
+B
+B
 
 B
 B
@@ -3406,26 +3601,22 @@ B
 B
 B
 B
+
+A
 B
 B
 B
+B
+B
+A
+A
 B
 B
 B
 
 B
-B
-B
-
-A
 A
 
-A
-A
-A
-A
-A
-A
 A
 A
 A
@@ -3436,12 +3627,42 @@ A
 
 A
 A
+A
+A
+A
+A
+A
+A
+A
+A
 B
+
+A
 
 III
 
 A
 A
+A
+A
+A
+A
+A
+
+A
+B3
+B3
+B3
+B3
+B3
+A
+A
+B3
+B3
+
+A
+
+IV
 
 B
 B
@@ -3450,36 +3671,40 @@ B
 B
 B
 B
-B
-B
-B
-B
-B
-B
 
+A
+B
+B
+B
 B
 B
 A
+A
+B
+B
+A
+
+B
+B
 
 *
 
 II
 
-B
-B
-B
-
-I
-
 A
-A
-
+B
+B
+B
 B
 B
 A
+A
+B
+B
+A
 
-B1
-B1
+B
+B
 
 B2
 B2
@@ -3488,149 +3713,284 @@ B2
 B2
 B2
 B2
-B2
-B2
-B2
-B2
-B2
-B2
+
+A4
+A4
 
 *
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+N. ore di lavoro settimanali
+Luogo di distacco (NAP)
 
-Paese (codice)
-N. collettivo delle aziende
-Effettivo mass. ballerine per impresa
+Campi dati RCS
+
+142.215
+
+A4
+A4
+
+CP
+
+B2
+B2
+B2
+B2
+B2
+B2
+B2
+
+A1
+A1
+
+A
+
+A
+A
+
+I
+
+SSC UFP
+Berna
+
+A
+
+A
+A
+
+II
+
+A
+
+A
+A
+
+III
+
+A2
+A2
+A2
+A2
+A2
+A2
+
+IV
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+*
+
+SR/
+UCC/ RSE
+DFGP CSC
+*
+
+DFAE
+
+A
+
+A
+A
+A
+
+A
+
+CRA
+
+A
+
+A
+A
+
+UFG
+
+A5
+A5
+A5
+A5
+A5
+A5
+A5
+A5
+A5
+A5
+
+A5
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
+23
+
+*
+
+Accesso e campo dati EVA
+
+10. Rapporto di controllo
+alla frontiera
+N. posto di confine
+*
+Designazione posto
+*
+di confine/funzionario
+Luogo del passaggio
+di frontiera
+Entrata/partenza/sul terreno
+Mezzi di trasporto
+Motivazione
+Motivo del trattenimento
+Passaggio di frontiera
+osservato da/non osservato
+Fatti
+Osservazioni interne
+
+Termine di partenza
+Proroga del termine
+di partenza fino
+Data di partenza
+Proroga del
+Sospensione dal/al
+Osservazione come da
+decisione
 
 Campi dati RCS
 
 Registro centrale degli stranieri
 
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+III
+
+A
+A
+
+A
+
 A1
 A1
 
-CP
-
-A1
-A1
-
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-
-Berna
-
-SSC
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 A
 A
 A
 
-B3
-B3
-
-*
-
-UFR
-
 A
 A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-I
-
-UFP
-
-A
-A
-
-A
-
-UFG
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-II
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-IIII
-
-A2
-A2
-A2
-A2
-A2
-A2
 
 IV
 
@@ -3642,95 +4002,9 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
 
 A
-A
 
-A
-A
-
-A
-A
-
-A3
-A3
-
-*
-
-UCC/ RSE
-
-DFGP CSC
-
-SR/
-
-A3
-A3
-
-*
-
-DFAE CRA
-
-142.215
-
-22
-
-*
-
-Accesso e campo dati EVA
-
-11. Osservazioni strutturate
-Data del matrimonio
-Primo soggiorno in Svizzera dal / al
-Arrivo di / il
-Consenso dal/al
-Permesso di domicilio dal
-Data del rilascio dal controllo
-Soggiorno all’estero dal/al
-Motivo del soggiorno all’estero
-
-Luogo del passaggio di frontiera
-Entrata / partenza / sul terreno
-Mezzi di trasporto
-Motivazione
-Motivo del trattenimento
-Passaggio di frontiera osservato
-da/non osservato
-Fatti
-Osservazioni interne
-Descrizione della falsificazione
-*
-Data e ora del respingimento
-Stesura rapporto di polizia (sì/no)
-Motivi del respingimento (codice) *
-Data e ora della consegna
-dell’interessato/a alla polizia
-
-Campi dati RCS
-
-Cittadinanza. Domicilio. Dimora
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
 A
 A
 
@@ -3738,91 +4012,353 @@ B
 B
 B
 B
-B
-B
-B
 
 B
 B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-III
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
 
 *
 
 II
 
-B
-B
-B
-B
-B
-B
+A
+A
+
+B1
+B1
+
+B1
+B1
+B1
+B1
+B1
+
+B1
+
+B1
+B1
+
+B2
+B2
+B2
+B2
+
+B2
+B2
+
+*
+
+OCF
 
 I
 
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
+
+A1
+A1
+
+A1
+
+A1
+A1
+
+CP
+
+A1
+A1
+
+A1
+
 A
 A
+
+B2
+B2
+B2
+B2
+
+B2
+B2
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+I
+
+SSC UFP
+Berna
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+II
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+III
+
+IV
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A3
+A3
+
+*
+
+SR/
+UCC/ RSE
+DFGP CSC
+
+A3
+A3
+
+*
+
+DFAE
+
+CRA
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+UFG
+
+COM
+
+142.215
+
+24
+
+*
+
+Accesso e campo dati EVA
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+
+11. Osservazioni strutturate
+Data del matrimonio
+Primo soggiorno in Svizzera
+dal/al
+Arrivo di/il
+Consenso dal/al
+Permesso di domicilio dal
+Data di rilascio del controllo
+Soggiorno all’estero dal/al
+Motivo del soggiorno
+all’estero
+Decisione del … è abrogata
+Incarto precedente: cfr. n. rif.
+Codici d’osservazione
+
+A
+
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A1
+
+A
+
+A1
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+*
+
+A
+
+IV
+
+Descrizione della
+B
+falsificazione
+Data e ora del
+* B
+respingimento
+Stesura rapporto di polizia
+B
+(sì/no)
+Motivi del respingimento
+* B
+(codice)
+Data e ora della consegna
+B
+dell’interessato alla polizia
+
+III
+
+II
+
+B
+B
+A
+
 A
 B
 A
@@ -3830,136 +4366,102 @@ A
 A
 A
 
-B1
-B1
-B1
-B1
-B1
-B1
+A
+A
+
 B1
 
 B1
+
 B1
+
 B1
-B1
-B1
+
 B1
 
 *
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+Campi dati RCS
+
+142.215
 
 A1
-A1
-A1
+
 A1
 
 A1
-A1
+
 A1
 
 CP
 
 A1
-A1
-A1
-A1
+
+A
 
 A1
-A1
-A1
 
-Berna
-
-SSC
-
-A
-A
-A
-A
-A
-A
-A
 A
 
 A
-A
-A
+
 A
 
 A
-A
-A
 
-*
-
-UFR
-
-A
-A
-A
-A
-
-A
-A
-A
-
-UFG
-
-A
-A
-A
-A
-
-A
-A
 A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
-A
-A
+
 A
 
 A
-A
+
 A
 
 II
 
-IIII
-
-A
-A
-A
 A
 
 A
+
 A
+
 A
+
+III
 
 IV
 
 A
 A
 A
+
+A
 A
 A
 A
@@ -3968,44 +4470,65 @@ A
 
 A
 A
+
+A
+
+A
+
+A
+
+A
+
 A
 A
 
 A
 A
 A
-
-A
-A
-A
-A
-A
 A
 A
 A
 
-A3
+A
+A
+
 A3
 
 A3
 
 *
-
-DFAE CRA
-
-A3
-
-*
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
+UCC/ RSE
+DFGP CSC
 
-142.215
+A3
 
-23
+A3
+
+*
+
+DFAE
+
+CRA
+
+A
+
+A
+
+A
+
+A
+
+UFG
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
+25
+
+*
 
 Accesso e campo dati EVA
 
@@ -4015,104 +4538,92 @@ A
 A
 A
 
-14. Protocollo delle mutazioni
-Tipo di mutazioni
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+14. Protocollo delle
+mutazioni
+Tipo di mutazione
 Utente
 Data della mutazione
 Data dell’evento
 Data allestimento del doc.
 
+A
+A
+A
+A
+A
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
 *
 
 B
 
-B
-
-A
-A
-A
-A
 A
 
 B
 B
-
 B
-B
-
-13. Tasse
-Tasse della polizia degli stranieri
-Tasse dell’ufficio cantonale del
-lavoro
-Saldo cassa
-
-*
 
 B
 
-12. Domande d’indirizzi
-Richiedente (cognome/indirizzo:
-soltanto per conto finale tasse)
+IV
+
+B
+
+B
 
 B
 B
 B
-B
+
 B
 B
 B
 
-A
-A
-A
-A
-A
+B
 
-A
+B
 
-A
-A
-B
-B
-B
-B
 B
 
 III
 
-A
-A
-A
-A
-A
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-*
-
 II
 
-B
-B
-B
-B
-B
-B
-B
-
-I
-
 A
 A
 A
@@ -4120,14 +4631,13 @@ A
 A
 
 B
-B
 
 B
-B
+
 A
 A
 A
-A
+
 A
 
 A
@@ -4142,24 +4652,40 @@ B1
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+13. Tasse
+Tasse della polizia degli
+* B
+stranieri
+Tasse dell’ufficio cantonale
+B
+del lavoro
+Saldo cassa
+B
 
-Decisione del ... è abrogata
-Incarto precedente: cfr. n. rif.
+12. Domande d’indirizzi
+Richiedente
+(cognome/ indirizzo: soltanto
+per conteggio finale tasse)
+
 Codici d’osservazione
-Codici d’osservazione valevoli dal/al
+valevoli dal/al
 Collaboratore
 Utente
 Data della mutazione
@@ -4169,37 +4695,16 @@ Campi dati RCS
 Registro centrale degli stranieri
 
 CP
-Berna
-
-SSC
-
-A
-A
-A
-A
-A
 
 B3
 
-A
-A
-A
-A
-A
-A
-A
-
-*
-
-UFR
-
-UFG
 I
 
-UFP
+SSC UFP
+Berna
 II
 
-IIII
+III
 
 IV
 
@@ -4212,17 +4717,12 @@ A
 A
 A
 A
-A
-A
-A
+
 A
 
 A
 A
 A
-A
-A
-
 A
 A
 
@@ -4238,12 +4738,10 @@ A3
 B4
 
 *
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
+UCC/ RSE
+DFGP CSC
 
 A3
 A3
@@ -4255,55 +4753,20 @@ B4
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
+
+UFG
+
+COM
 
 142.215
 
-24
+26
 
 **
 
-Accesso e campo dati EPOS
-
-15. Gestione dei fascicoli
-**
-N. fascicolo IMES
-N. fascicolo UFR
-N. rif. cantonale
-N. rif. comunale
-Fascicolo (ubicazione/data/ora dallealle)
-Collaboratore responsabile
-Categoria documento
-**
-Denominazione fascicolo
-**
-Data del documento
-**
-Data di annulamento
-**
-Detentore del fascicolo
-**
-Sigla del collaboratore
-**
-Cognome del collaboratore
-**
-Nome del collaboratore
-**
-Identificazione
-**
-Data di apertura
-**
-Data di riservazione (dal ... al ...) **
-N. di riservazioni
-**
-
-Autorità decisionale e autorità richiedente
-Tipo di decisione
-
-Campi dati RCS
-
-Cittadinanza. Domicilio. Dimora
-
 B
 B
 B
@@ -4311,6 +4774,7 @@ B
 B
 B
 B
+
 B
 A
 B
@@ -4319,11 +4783,11 @@ B
 A
 B
 B
+
 B
 B
 B
 B
-A
 
 B
 B
@@ -4333,9 +4797,14 @@ B
 A
 B
 B
+
 B
 B
 A
+A
+
+B
+B
 A
 A
 
@@ -4347,25 +4816,24 @@ B
 A
 B
 B
-B
-B
-A
-A
-A
-
-B
 
 B
 
 A
 
 B
-A
-B
-B
-B
 
 A
+
+A
+
+A
+
+B
+A
+B
+B
+B
 
 A
 
@@ -4374,10 +4842,22 @@ A
 III
 
 A
+B3
+A
+A
+A
+
+A
+
+A
+
+IV
+
 A
 A
 A
 A
+
 A
 A
 A
@@ -4399,12 +4879,6 @@ A
 *
 
 II
-
-A
-
-A
-
-I
 
 B
 A
@@ -4428,19 +4902,64 @@ A
 
 OCF
 
-PS
+I
 
 UCL
 
-Partner dell’IMES
+PS
 
+*
+
+Partner dell’UFM
 *
 
 *
 
+UFM
+
 *
 
-IMES
+Accesso e campo dati EPOS
+
+15. Gestione dei fascicoli
+N. fascicolo EPOS
+**
+N. fascicolo AUPER
+N. rif. cantonale
+N. rif. comunale
+Fascicolo (ubicazine/
+data/ora dalle-alle)
+Collaboratore responsabile
+Categoria documento
+**
+Denominazione fascicolo **
+Data del documento
+**
+Data di annullamento
+**
+Detentore del fascicolo
+**
+Sigla del collaboratore
+**
+Cognome del
+**
+collaboratore
+Nome del collaboratore
+**
+Identificazione
+**
+Data di apertura
+**
+Data di riservazione
+(dal … al …)
+
+Autorità decisionale e autorità
+richiedente
+Tipo di decisione
+
+Campi dati RCS
+
+142.215
 
 A4
 
@@ -4457,32 +4976,6 @@ A
 
 A1
 
-Berna
-
-SSC
-
-A
-B3
-A
-A
-A
-
-A
-
-A
-
-*
-
-UFR
-
-A
-
-A
-
-A
-
-UFG
-
 A
 
 A
@@ -4491,7 +4984,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -4507,61 +5001,47 @@ A
 
 A
 
-IIII
-
-A
+III
 
 A
 A
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A3
-
-A3
-
-A3
-
-A3
-
-*
-
-UCC/ RSE
-
-DFGP CSC
-
-A
-
-A2 A
+A2
 
 IV
 
-SR/
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
 
 A3
 
@@ -4573,21 +5053,107 @@ A3
 
 *
 
-A
-A
+SR/
+UCC/ RSE
+DFGP CSC
+
+A3
+
+A3
+
+A3
+
+A3
+
+*
+
+DFAE
 
 A
+A
 
-DFAE CRA
+A
 
-142.215
+CRA
 
-25
+A
+
+A
+
+A
+
+UFG
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
+27
+
+*
 
 **
+**
+**
+**
+**
+
+A
+A
+A
+A
+A
+
+A
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+
+III
+
+IV
+
+A
+A
+A
+A
+A
+
+*
+
+II
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
 
 Accesso e campo dati EPOS
 
+N. di riservazioni
 Qualifica
 Accesso fino al
 Classificatore
@@ -4597,68 +5163,14 @@ Campi dati RCS
 
 Registro centrale degli stranieri
 
-A
-A
-A
-A
+CP
+I
+
+SSC UFP
+Berna
+II
 
 III
-
-A
-A
-A
-A
-
-*
-
-II
-
-B
-B
-A
-A
-
-I
-
-A
-** A
-** A
-** A
-
-**
-
-*
-
-OCF
-
-PS
-
-UCL
-
-Partner dell’IMES
-
-*
-
-*
-
-*
-
-IMES
-CP
-Berna
-
-SSC
-*
-
-UFR
-
-UFG
-I
-
-UFP
-II
-
-IIII
 
 IV
 
@@ -4666,23 +5178,27 @@ A
 A
 A
 A
+A
 
 *
-
-UCC/ RSE
-
-DFGP CSC
 
 SR/
-
+UCC/ RSE
+DFGP CSC
 *
 
-DFAE CRA
+DFAE
+
+CRA
+
+UFG
+
+COM
 
 142.215
 
-26
+28
+
+142.215
 
 Cittadinanza. Domicilio. Dimora
-
-142.215
