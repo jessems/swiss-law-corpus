@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT)"
 short: "ORAT"
 lang: "fr"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20020401-fr-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20030301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des télécommunications
 784.104
 
 (ORAT)
-du 6 octobre 1997 (Etat le 26 février 2002)
+du 6 octobre 1997 (Etat le 11 mars 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 62 et 64, al. 2, de la loi du 30 avril 19971
@@ -100,6 +100,8 @@ a.
 
 lorsqu’il a des raisons de supposer que le requérant l’utilisera à des fins illicites;
 
+abis.5 lorsqu’il a des raisons de supposer que le requérant demande l’attribution de
+la ressource dans l’intention d’en empêcher l’attribution à d’autres intéressés;
 b.
 
 lorsque des motifs techniques ou le respect de normes internationales
@@ -121,27 +123,29 @@ Utilisation commune
 
 L’office peut attribuer à plusieurs titulaires des ressources d’adressage à utiliser en
 commun.
+
+3
+4
+5
+
+2
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
+Introduite par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 6
+
+784.104
 
 Ressources d’adressage subordonnées
 
 Si une ressource d’adressage peut être suivie d’éléments subordonnés, par exemple
 un nom ou une adresse subordonnée, l’office peut autoriser le titulaire à fixer et
 attribuer ces derniers en tenant compte des normes internationales.
-
-3
-4
-
-2
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 7
-
-784.104
 
 Durée d’utilisation et réattribution
 
@@ -170,11 +174,11 @@ Informations sur les ressources d’adressage
 1 L’office tient à la disposition du public les informations sur les ressources d’adres-
 
 sage qu’il a attribuées, sur leur affectation et sur le nom et l’adresse de leur titulaire.
-Il peut rendre accessible ces informations par procédure d’appel.5
+Il peut rendre accessible ces informations par procédure d’appel.6
 2 Lorsqu’un usager ayant recouru aux prestations de services du titulaire d’un
 numéro de télékiosque (090x) attribué individuellement parvient à démontrer de
 manière vraisemblable que le titulaire de ce numéro pourrait avoir enfreint le droit
-en vigueur, notamment des dispositions civiles, pénales ou relevant de la concurrence déloyale, ou que le numéro concerné a été d’une autre manière utilisé abusivement, l’office peut, sur demande, révéler l’identité du titulaire.6
+en vigueur, notamment des dispositions civiles, pénales ou relevant de la concurrence déloyale, ou que le numéro concerné a été d’une autre manière utilisé abusivement, l’office peut, sur demande, révéler l’identité du titulaire.7
 
 Art. 10
 
@@ -187,29 +191,26 @@ Révocation
 
 1 L’office peut révoquer l’attribution de ressources d’adressage:
 
-a.
-
-si une modification des plans de numérotation ou des prescriptions de gestion des paramètres de communication l’exige;
-
-b.7 si le titulaire des ressources d’adressage ne respecte pas le droit applicable,
-en particulier les dispositions de la présente ordonnance, les prescriptions de
-l’office ou les dispositions de la décision d’attribution;
-5
 6
 7
 
 Phrase introduite par le ch. I de l’O du 31 oct. 2001 (RO 2001 2726).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Nouvelle teneur selon
 le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002 (RO 2002 273).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
-(RO 2002 273).
 
 3
 
 784.104
 
+a.
+
 Télécommunications
 
+si une modification des plans de numérotation ou des prescriptions de gestion des paramètres de communication l’exige;
+
+b.8 si le titulaire des ressources d’adressage ne respecte pas le droit applicable,
+en particulier les dispositions de la présente ordonnance, les prescriptions de
+l’office ou les dispositions de la décision d’attribution;
 c.
 
 s’il n’utilise plus tout ou partie des ressources attribuées;
@@ -235,11 +236,11 @@ Effet de la révocation
 cation de la décision; la révocation de l’attribution de paramètres de communication,
 trois mois après la notification. Si aucun usager n’est touché par la révocation ou si
 celle-ci a été décidée conformément à l’art. 11, al. 1, let. b à e, ou à l’art. 24b, al. 8,
-ce délai peut être raccourci.8
+ce délai peut être raccourci.9
 2 La révocation des ressources d’adressage entraîne celle des ressources d’adressage
 subordonnées.
 
-Chapitre 1a9
+Chapitre 1a10
 Délégation de la gestion et de l’attribution de ressources d’adressage
 à des tiers
 Section 1
@@ -258,15 +259,10 @@ pour exercer l’activité déléguée ou en lançant un appel d’offres public
 
 obéir aux principes de l’objectivité, de la non-discrimination et de la transparence,
 tout en garantissant la confidentialité des données fournies par les candidats.
-Art. 13a
-
-Forme de la délégation
-
-La délégation de la gestion et de l’attribution de ressources d’adressage à des tiers
-doit revêtir la forme d’une autorisation ou d’un contrat.
 
 8
 9
+10
 
 4
 
@@ -274,12 +270,20 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1
 (RO 2002 273).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
 (RO 2002 273).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
+(RO 2002 273).
 
 Ressources d’adressage dans le domaine des télécommunications
 
-Art. 13b
+Art. 13a
 
 784.104
+
+Forme de la délégation
+
+La délégation de la gestion et de l’attribution de ressources d’adressage à des tiers
+doit revêtir la forme d’une autorisation ou d’un contrat.
+Art. 13b
 
 Durée de la délégation
 
@@ -330,7 +334,14 @@ avec l’attribution de ressources d’adressage, leur révocation et leur mise 
 2 Ils conservent les données consignées et les pièces justificatives correspondantes
 
 pendant dix ans.
+
+5
+
+784.104
+
 Art. 13g
+
+Télécommunications
 
 Obligation d’informer
 
@@ -340,14 +351,8 @@ documents nécessaires à l’exécution de la présente ordonnance et de ses di
 d’application. L’office peut en particulier exiger la liste des ressources d’adressage
 attribuées et une copie du journal des activités.
 2 Les délégataires sont tenus de transmettre gratuitement à l’office les renseignements nécessaires à l’établissement d’une statistique officielle. Pour le surplus, les
+art. 73 à 80 de l’ordonnance du 31 octobre 2001 sur les services de télécommunication11 sont applicables par analogie.
 
-5
-
-784.104
-
-Télécommunications
-
-art. 73 à 80 de l’ordonnance du 31 octobre 2001 sur les services de télécommunication10 sont applicables par analogie.
 Art. 13h
 
 Prix
@@ -387,6 +392,10 @@ Mesures de surveillance
 
 1 S’il s’avère qu’un délégataire ne respecte plus ses obligations, l’office peut:
 
+11
+
+6
+
 a.
 
 le sommer de remédier à ce manquement ou de prendre les mesures propres
@@ -395,6 +404,12 @@ le sommer de remédier à ce manquement ou de prendre les mesures propres
 b.
 
 l’obliger à céder à la Confédération l’avantage financier illicitement acquis;
+
+RS 784.101.1
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 c.
 
@@ -408,17 +423,7 @@ al. 1.
 
 2 L’office peut édicter d’office des mesures provisionnelles.
 
-10
-
-6
-
-RS 784.101.1
-
-Ressources d’adressage dans le domaine des télécommunications
-
 Art. 13k
-
-784.104
 
 Fin de l’activité déléguée
 
@@ -456,8 +461,19 @@ d’exécution ainsi qu’à l’obtention du paiement dû pour leurs prestation
 2 Pour
 
 le surplus, le traitement des informations par les délégataires et la surveillance exercée sur eux sont régis par les dispositions de la loi fédérale du 19 juin
-1992 sur la protection des données11 applicables aux organes fédéraux.
+1992 sur la protection des données12 applicables aux organes fédéraux.
+
+12
+
+RS 235.1
+
+7
+
+784.104
+
 Art. 13m
+
+Télécommunications
 
 Prescriptions techniques et administratives
 
@@ -467,16 +483,6 @@ de
 numérotation ou de prescriptions de gestion des paramètres de communication ou à
 collaborer à leur élaboration.
 2 Il fixe les plans de numérotation et édicte les prescriptions de gestion des paramètres de communication qui sont proposées par les délégataires. Il les rend publics.
-
-11
-
-RS 235.1
-
-7
-
-784.104
-
-Télécommunications
 
 Section 2
 
@@ -495,6 +501,8 @@ Registre
 
 1 L’office désigne le registre. Il conclut avec lui un contrat de droit administratif.
 2 Les tâches du registre sont notamment les suivantes:
+
+8
 
 a.
 
@@ -533,7 +541,11 @@ g.
 veiller, dans le cadre de ses tâches d’attribution et de gestion des domaines
 «.ch», à contribuer à la stabilité du système des noms de domaine.
 
+Ressources d’adressage dans le domaine des télécommunications
+
 Art. 14b
+
+784.104
 
 Obligations du registre
 
@@ -541,27 +553,21 @@ Obligations du registre
 
 naissances professionnelles nécessaires pour remplir les tâches mentionnées à
 l’art. 14a, al. 2. Il désigne un responsable technique.
-2 Il doit attester que les assurances garantissant une couverture suffisante de ses activités de gestion et d’attribution de noms de domaine ont été conclues.
+2 Il doit attester que les assurances garantissant une couverture suffisante de ses acti-
+
+vités de gestion et d’attribution de noms de domaine ont été conclues.
 3 Sous réserve des cas de non-paiement ou de solvabilité douteuse, le registre est
 
 tenu d’offrir ses services à tous les utilisateurs d’Internet. Il peut exiger des sûretés,
-rémunérées au taux d’intérêt appliqué aux comptes d’épargne, dans les cas de non-
-
-8
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
-paiement ou de solvabilité douteuse. Le montant de ces sûretés ne peut excéder la
+rémunérées au taux d’intérêt appliqué aux comptes d’épargne, dans les cas de nonpaiement ou de solvabilité douteuse. Le montant de ces sûretés ne peut excéder la
 couverture du risque vraisemblable auquel s’expose le registre.
 4 Le registre est tenu de fournir aux tiers qui souhaitent devenir agent une offre de
 
 services de gestion et d’attribution de ressources d’adressage.
 5 Sous réserve de dispositions contraires de la loi fédérale du 18 décembre 1987 sur
 
-le droit international privé12 et de la Convention du 16 septembre 1988 concernant
-la compétence judiciaire et l’exécution des décisions en matière civile et commerciale13, il soumet au droit et à la juridiction suisses tout litige relatif à la gestion et à
+le droit international privé13 et de la Convention du 16 septembre 1988 concernant
+la compétence judiciaire et l’exécution des décisions en matière civile et commerciale14, il soumet au droit et à la juridiction suisses tout litige relatif à la gestion et à
 l’attribution des noms de domaine qui lui ont été déléguées.
 Art. 14c
 
@@ -597,15 +603,8 @@ fournit à l’office les indications et documents nécessaires à sa conclusion
 2 Tout changement intervenu dans les conditions ayant justifié la conclusion du
 
 contrat doit être communiqué à l’office.
-3 Toute demande de renouvellement du contrat doit être présentée au moins trois
-
-mois avant l’expiration de celui-ci.
-4 L’office peut résilier le contrat à tout moment, moyennant un délai minimum de
-
-douze mois, à condition que les besoins avérés de la société et du monde économique ou que l’état de la technique l’exigent (art. 14i).
-
-12
 13
+14
 
 RS 291
 RS 0.275.11
@@ -614,9 +613,15 @@ RS 0.275.11
 
 784.104
 
-Art. 14f
-
 Télécommunications
+
+3 Toute demande de renouvellement du contrat doit être présentée au moins trois
+
+mois avant l’expiration de celui-ci.
+4 L’office peut résilier le contrat à tout moment, moyennant un délai minimum de
+
+douze mois, à condition que les besoins avérés de la société et du monde économique ou que l’état de la technique l’exigent (art. 14i).
+Art. 14f
 
 Gestion et attribution des noms de domaine
 
@@ -662,12 +667,15 @@ Données mises à la disposition du public
 
 données suivantes doivent figurer dans la banque de données centralisée
 publique visée à l’art. 14a, al. 2, let. d:
+a.
 
 10
 
-a.
-
 la dénomination du nom de domaine attribué;
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 b.
 
@@ -677,10 +685,6 @@ c.
 
 l’adresse postale du domicile ou du siège du titulaire, indiquant le nom de la
 rue ou un numéro de case postale, la localité, le code postal, l’Etat ou la province (le canton pour la Suisse) et le pays;
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
 
 d.
 
@@ -718,7 +722,7 @@ Art. 15
 abrogé
 
 Chapitre 2
-Ressources d’adressage du plan de numérotation E.16414
+Ressources d’adressage du plan de numérotation E.16415
 Section 1
 Indicatifs
 Art. 16
@@ -734,18 +738,10 @@ Attribution
 1 L’office peut attribuer des indicatifs aux fournisseurs de services de télécommuni-
 
 cation pour:
-
-14
-
 a.
+15
 
 le passage d’un réseau de télécommunication à un autre;
-
-b.
-
-l’accès à des services spéciaux, tels que le trafic frontalier, ou à des services
-fournis à au moins 400 000 clients, tels que la messagerie vocale;
-
 Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
 internationale des télécommunications, Place des Nations, 1211 Genève 20.
 
@@ -753,13 +749,18 @@ internationale des télécommunications, Place des Nations, 1211 Genève 20.
 
 784.104
 
-c.
-
 Télécommunications
+
+b.
+
+l’accès à des services spéciaux, tels que le trafic frontalier, ou à des services
+fournis à au moins 400 000 clients, tels que la messagerie vocale;
+
+c.
 
 assurer l’exploitation interne du réseau par le fournisseur de services;
 
-d.15 les adresses d’acheminement (routing numbers).
+d.16 les adresses d’acheminement (routing numbers).
 2 Les indicatifs ne sont attribués que s’il n’existe pas d’autres solutions pour remplir
 
 les objectifs mentionnés à l’al. 1 ou si celles-ci auraient des conséquences inacceptables pour le fournisseur de services de télécommunication ou pour ses usagers.
@@ -769,7 +770,7 @@ Utilisation d’indicatifs sans attribution formelle
 
 1 L’office détermine les indicatifs qui peuvent ou doivent être utilisés par les four-
 
-nisseurs de services de télécommunication sans attribution formelle.16
+nisseurs de services de télécommunication sans attribution formelle.17
 2 Les fournisseurs de services de télécommunication doivent annoncer annuellement
 
 à l’office les services qu’ils fournissent au moyen des indicatifs utilisés sans attribution formelle.
@@ -816,10 +817,17 @@ Contenu de la demande
 
 La demande doit comporter:
 
-15
 16
+17
 
 12
+
+Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 a.
 
@@ -828,13 +836,6 @@ le genre de service de télécommunication que le requérant entend fournir;
 b.
 
 le nom sous lequel le service sera commercialisé et sa description de l’offre;
-
-Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
 
 c.
 
@@ -874,7 +875,7 @@ le nombre de numéros libres.
 
 1bis L’office peut exiger que des informations soient fournies en sus de celles indi-
 
-quées à l’al. 1.17
+quées à l’al. 1.18
 2 Ces informations doivent être relevées le 20 novembre de chaque année ou le der-
 
 nier jour ouvrable avant cette date.
@@ -898,13 +899,32 @@ c.
 
 lui fournissent les informations requises par l’art. 22.
 
+3 Lorsque le titulaire d’un bloc de numéros de téléphonie mobile attribue des numé-
+
+ros pour des formules à prépaiement, il doit veiller à ce que ces numéros soient utilisés. Si aucune liaison n’a été établie depuis ou vers un tel numéro dans les 24 mois
+au plus tard, il est tenu de mettre le numéro hors service et de le rendre disponible
+pour l’attribution à de nouveaux clients au plus tard douze mois après la mise hors
+service.19
+
+18
+19
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
+Introduit par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+
+13
+
+784.104
+
 Art. 24
+
+Télécommunications
 
 Révocation
 
 L’office peut révoquer l’attribution de blocs de numéros si, sur une période de deux
 années civiles consécutives, moins de 5 pour cent des numéros attribués ont été utilisés par les usagers du fournisseur de services de télécommunication.
-Art. 24a18
+Art. 24a20
 
 Utilisation de numéros d’appel sans attribution formelle
 
@@ -915,19 +935,7 @@ matière.
 2 Aucun émolument n’est prélevé pour la gestion des numéros d’appel utilisés sans
 
 attribution formelle.
-17
-18
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-
-13
-
-784.104
-
-Art. 24b19
-
-Télécommunications
+Art. 24b21
 
 Attribution individuelle de numéros
 
@@ -957,31 +965,23 @@ le numéro souhaité.
 
 5 Pour les six derniers chiffres d’un numéro demandé, un requérant peut annoncer
 
-une désignation alphanumérique selon la recommandation E.16120 de l’UIT-T. Il
+une désignation alphanumérique selon la recommandation E.16122 de l’UIT-T. Il
 doit s’assurer lui-même qu’il a le droit d’utiliser la désignation alphanumérique d’un
 numéro. L’office ne vérifie pas s’il y est autorisé. Le traitement des infractions aux
 droits privés de tiers sur la désignation alphanumérique d’un numéro est régi par les
 dispositions du droit civil.
-6 Le titulaire du numéro peut utiliser uniquement la désignation alphanumérique
-annoncée lors de la demande d’attribution du numéro.
-7 L’office détermine les conditions d’utilisation des numéros attribués. Le fournisseur de services de télécommunication auprès duquel un numéro attribué individuellement est mis en service doit annoncer à l’office la date prévue pour la mise en
-service. Si le numéro n’est pas mis en service 180 jours après l’attribution, il est
-considéré comme révoqué et peut dès lors être immédiatement réattribué par l’office.
-8 Les numéros attribués individuellement sont révoqués si une autorité compétente
-constate une violation de la législation fédérale.
-9 Si le titulaire d’un numéro attribué individuellement est d’accord, ce dernier peut
-être immédiatement réattribué à un autre titulaire.
-10 L’office établit une liste des numéros attribués individuellement. En outre, les
-fournisseurs de services de télécommunication doivent pouvoir savoir auprès de quel
-fournisseur un numéro attribué est en service et quelles sont les modalités à observer
-pour les communications correspondantes. L’office édicte les prescriptions techniques et administratives.
-
-19
+6 Pour les six derniers chiffres, le titulaire du numéro peut utiliser uniquement la désignation alphanumérique annoncée lors de la demande d’attribution du numéro.
+Pour communiquer le numéro, il peut compléter cette désignation en ajoutant à la
+fin d’autres signes alphanumériques. Lors de l’établissement de la communication,
 
 20
+21
+
+22
 
 14
 
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
 Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er sept. 2001
 (RO 2000 1093). L’office peut modifier la date d’entrée en vigueur suite à des retards
 justifiés intervenus lors de l’adaptation de l’infrastructure du réseau.
@@ -990,9 +990,33 @@ télécommunications, Place des Nations, 1211 Genève.
 
 Ressources d’adressage dans le domaine des télécommunications
 
-Art. 24c21
-
 784.104
+
+les fournisseurs de services de télécommunication sont tenus d’ignorer les signes
+ajoutés.23
+7 L’office détermine les conditions d’utilisation des numéros attribués et édicte les
+prescriptions techniques et administratives nécessaires.24
+7bis Le fournisseur de services de télécommunication auprès duquel un numéro attribué individuellement est mis en service doit annoncer à l’office la date prévue pour
+la mise en service. Si le numéro n’est pas mis en service 180 jours après l’attribution, il est considéré comme révoqué et peut dès lors être immédiatement réattribué par l’office. Sur demande fondée, l’office peut prolonger ce délai.25
+7ter Le fournisseur de services de télécommunication auprès duquel un numéro attri-
+
+bué individuellement est mis hors service doit annoncer à l’office la date de la mise
+hors service. Si le numéro n’est pas remis en service par un fournisseur de services
+de télécommunication au plus tard 30 jours après la mise hors service, il est considéré comme révoqué et peut être réattribué par l’office. Cette disposition ne
+s’applique pas aux mises hors service selon l’art. 11, al. 2.26
+8 Les numéros attribués individuellement sont révoqués si une autorité compétente
+constate une violation de la législation fédérale.
+8bis L’office peut révoquer un numéro attribué individuellement lorsqu’il a des rai-
+
+sons de supposer que le titulaire l’utilise à une fin illicite ou qu’il se l’est fait attribuer dans le but d’en empêcher l’attribution à d’autres intéressés.27
+9 Si le titulaire d’un numéro attribué individuellement est d’accord, ce dernier peut
+être immédiatement réattribué à un autre titulaire.
+10 L’office établit une liste des numéros attribués individuellement. En outre, les
+fournisseurs de services de télécommunication doivent pouvoir savoir auprès de quel
+fournisseur un numéro attribué est en service et quelles sont les modalités à observer
+pour les communications correspondantes. L’office édicte les prescriptions techniques et administratives.
+
+Art. 24c28
 
 Numéros gratuits
 
@@ -1002,6 +1026,26 @@ numéros internationaux du type 00800 doivent être gratuites pour l’appelant.
 2 Sont réservées les taxes éventuelles perçues pour l’utilisation d’un raccordement
 
 sans contrat d’abonnement, comme un poste téléphonique payant public ou un raccordement mobile avec prépaiement des frais de communication.
+
+23
+24
+25
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Introduit par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Introduit par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Introduit par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
+
+15
+
+784.104
+
+Télécommunications
 
 Section 3
 
@@ -1014,12 +1058,14 @@ Conditions d’attribution
 1 L’office peut attribuer un numéro court pour un des services cités aux art. 28 à
 
 31a, à condition qu’il soit disponible en tout temps dans toute la Suisse et dans les
-trois langues officielles.22
+trois langues officielles.29
 2 Si plusieurs fournisseurs de services désirent offrir un service semblable, ils doi-
 
 vent utiliser le même numéro court.
 3 L’office peut faire des exceptions lorsque l’obligation de fournir le service en tout
 temps dans toute la Suisse ou l’obligation d’utiliser le même numéro court constituerait une rigueur excessive.
+4 Il peut prévoir un délai pour la mise en service du numéro court. Ce délai est fixé
+dans la décision d’attribution.30
 
 Art. 26
 
@@ -1027,24 +1073,31 @@ Format et exigences techniques
 
 Les numéros courts sont en principe constitués de trois chiffres, dont le premier est
 un 1 (format=1xx). L’office peut ajouter un ou deux chiffres supplémentaires.
-Art. 27
+Art. 2731
 
-Mise à la disposition des clients
+Capacité de communication et offre aux abonnés
 
-Les fournisseurs de services de télécommunication soumis à la concession ou à
-l’obligation de s’annoncer doivent mettre les numéros courts à la disposition de
-leurs clients au plus tard 180 jours après leur publication par l’office.
+1 Il incombe au fournisseur de services de télécommunication par l’intermédiaire
+
+duquel le titulaire du numéro court propose son service d’informer les autres fournisseurs de services de télécommunication, au moins 60 jours à l’avance, de la mise
+en service de nouveaux numéros courts.
+2 Les autres fournisseurs de services de télécommunication doivent offrir l’accès aux
+numéros courts à leurs abonnés au plus tard à la date de mise en service communiquée.
+
 Art. 28
 
 Services d’appel d’urgence
 
 1 Les numéros courts des services d’appel d’urgence, qui doivent être exploités par
 
-des organisations reconnues par les autorités compétentes, sont les suivants:23
+des organisations reconnues par les autorités compétentes, sont les suivants:32
 
-21
-22
-23
+29
+30
+31
+32
+
+16
 
 a.
 
@@ -1062,25 +1115,24 @@ d.
 
 143: main tendue;
 
-Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
+Introduit par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
 
-15
-
-784.104
+Ressources d’adressage dans le domaine des télécommunications
 
 e.
 
-Télécommunications
+784.104
 
 144: ambulances, appel d’urgence;
 
-f.24 147: secours téléphonique pour les enfants et les jeunes.
+f.33 147: secours téléphonique pour les enfants et les jeunes.
 2 Aucun émolument n’est prélevé pour l’attribution et la gestion de ces numéros
 courts.
 
-Art. 2925
+Art. 2934
 
 Services de sauvetage et de dépannage
 
@@ -1115,7 +1167,7 @@ que son service enregistrera au moins 5 millions d’appels par année.
 3 Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécuti-
 
 ves, le numéro court est révoqué.
-Art. 31a26
+Art. 31a35
 
 Services de renseignements sur les annuaires
 
@@ -1127,40 +1179,36 @@ renseignements sur les annuaires suisses des abonnés au service téléphonique 
 que son service enregistrera au moins 3 millions d’appels par année.
 3 Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécuti-
 
-ves, le numéro court est révoqué.
+ves, le numéro court peut être révoqué.36
 4 L’office édicte les prescriptions techniques et administratives nécessaires.
 
-24
-25
-26
-
-16
+33
+34
+35
+36
 
 Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
 Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
 
-Ressources d’adressage dans le domaine des télécommunications
-
-Art. 32
+17
 
 784.104
 
+Art. 32
+
+Télécommunications
+
 Utilisation de numéros courts sans attribution formelle
 
-1 L’office détermine les numéros courts qui peuvent être utilisés, sans attribution
+1 L’office détermine les numéros courts qui peuvent ou doivent être utilisés, sans at-
 
-formelle, par tous les fournisseurs du service téléphonique public pour le soutien à
-leur clientèle.
-2 Il détermine les numéros courts qui peuvent être utilisés, sans attribution formelle,
-
-par tous les fournisseurs du service téléphonique public pour les besoins internes de
-leurs services d’exploitation. Ces numéros ne doivent pas être portés à la connaissance du public.
-3 L’office détermine les numéros courts que les fournisseurs de prestations relevant
-du service universel doivent utiliser pour donner accès aux annuaires d’usagers.
+tribution formelle, par tous les fournisseurs du service téléphonique public.37
+2 et 3 ...38
 4 Aucun émolument n’est prélevé pour la gestion des numéros courts utilisés sans
 attribution formelle.
-5 L’office édicte les prescriptions techniques et administratives concernant les services mentionnés aux al. 1 à 3.
+5 L’office édicte les prescriptions techniques et administratives nécessaires.39
 
 Art. 33
 
@@ -1172,14 +1220,15 @@ Art. 34
 
 Obligation d’informer
 
-1 Les titulaires de numéros courts doivent communiquer à l’office, pour la fin de
+1 Les titulaires de numéros courts, hormis les titulaires de numéros courts permettant
 
-chaque année civile, le nombre annuel d’appels reçus.
+d’identifier le fournisseur (codes de sélection), doivent communiquer à l’office, pour
+la fin de chaque année civile, le nombre annuel d’appels reçus.40
 2 L’office peut exiger du fournisseur de services de télécommunication par l’intermédiaire duquel le titulaire du numéro court propose son service qu’il lui remette
 une attestation du nombre annuel d’appels reçus.
 
 Chapitre 3
-Ressources d’adressage du plan de numérotation X.12127 (DNIC)
+Ressources d’adressage du plan de numérotation X.12141 (DNIC)
 Art. 35
 
 Attribution
@@ -1190,7 +1239,13 @@ national ou régional de transmission de données par paquets interconnecté ave
 services internationaux équivalents selon la recommandation X.75 de l’UIT–T3.
 2 La demande doit contenir les indications suivantes:
 
-27
+37
+38
+39
+40
+41
+
+18
 
 a.
 
@@ -1200,15 +1255,6 @@ b.
 
 l’affectation des numéros;
 
-Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
-internationale des télécommunications, Place des Nations, 1211 Genève 20.
-
-17
-
-784.104
-
-Télécommunications
-
 c.
 
 le nombre d’abonnés effectif et planifié;
@@ -1216,6 +1262,17 @@ le nombre d’abonnés effectif et planifié;
 d.
 
 les divers services offerts.
+
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Abrogés par le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Nouvelle teneur selon le ch. I de l'O du 19 fév. 2003 (RO 2003 397).
+Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
+internationale des télécommunications, Place des Nations, 1211 Genève 20.
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
 
 3 Les neuf dixièmes de DNIC restants sont réservés pour des besoins futurs, en prin-
 
@@ -1225,7 +1282,7 @@ cipe ceux du titulaire du premier dixième.
 du moment où 75 pour cent des DNIC attribués à la Suisse seront occupés.
 5 Il traite les demandes d’attribution de dixièmes de DNIC dans l’ordre d’arrivée et
 
-pour autant que les DNIC attribués à la Suisse soient encore disponibles.28
+pour autant que les DNIC attribués à la Suisse soient encore disponibles.42
 Art. 36
 
 Réattribution
@@ -1271,22 +1328,21 @@ Attribution d’un nom de RDN
 3 Le titulaire d’un nom de RDN définit la structure de la branche du DIT suisse qui
 
 lui est subordonnée.
-
-28
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
-
-Ressources d’adressage dans le domaine des télécommunications
-
-784.104
-
 4 S’il entend exploiter un first level DSA, il est tenu de:
 
 a.
 
+42
+
 garantir la liaison entre les first level DSA en Suisse et ceux d’autres pays;
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
+
+19
+
+784.104
+
+Télécommunications
 
 b.
 
@@ -1310,9 +1366,9 @@ Attribution d’adresses NSAP
 1 L’office peut attribuer au requérant une adresse NSAP selon le format ISO-DCC
 
 ou le format ISO-ICD tels qu’ils sont définis dans la recommandation UIT-T
-X.21329/ISO/IEC 834830.
+X.21343/ISO/IEC 834844.
 2 L’attribution des adresses NSAP selon le format ISO-DCC se fonde sur la norme
-suisse SN 074 02031.
+suisse SN 074 02045.
 3 L’attribution des adresses NSAP selon le format ISO-ICD se fonde sur les prescriptions techniques et administratives de l’office.
 
 Art. 41
@@ -1329,14 +1385,16 @@ domaine d’adresses.
 3 Il ne peut communiquer qu’avec des systèmes dont les adresses NSAP ont été
 
 légitimement attribuées au sein de la hiérarchie d’adresses NSAP mentionnée dans
-la recommandation UIT-T X.21332 ¦ ISO/IEC 834833, annexe A.34
+la recommandation UIT-T X.21346 ¦ ISO/IEC 834847, annexe A.48
 
-29
-30
-31
-32
-33
-34
+43
+44
+45
+46
+47
+48
+
+20
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
 Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
@@ -1347,19 +1405,17 @@ Cette norme peut être obtenue auprès du Secrétariat central de l’Organisati
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
 (RO 1999 378).
 
-19
-
-784.104
+Ressources d’adressage dans le domaine des télécommunications
 
 Art. 42
 
-Télécommunications
+784.104
 
 Attribution d’un ICD
 
-1 Quiconque désire utiliser un code ICD selon la norme 6523 de l’ISO/IEC35 doit en
+1 Quiconque désire utiliser un code ICD selon la norme 6523 de l’ISO/IEC49 doit en
 
-faire la demande à l’office.36
+faire la demande à l’office.50
 2 Si la demande remplit les conditions requises, l’office la transmet à l’organisme
 international compétent pour l’attribution.
 
@@ -1377,13 +1433,13 @@ celui-ci est utilisé conformément aux normes internationales;
 b.
 
 le requérant ne s’est pas vu attribuer un autre identificateur d’objet suisse de
-même type.37
+même type.51
 
 2 Il définit la structure des identificateurs d’objet qui dépendent des branches attri-
 
-buées à la Suisse.38
+buées à la Suisse.52
 3 L’attribution des identificateurs d’objets se fonde sur la recommandation UIT-T
-X.20839 ¦ ISO/IEC 882440 ainsi que sur les prescriptions de l’office.
+X.20853 ¦ ISO/IEC 882454 ainsi que sur les prescriptions de l’office.
 
 Art. 44
 
@@ -1391,11 +1447,11 @@ Attribution d’un IIN
 
 1 Quiconque désire utiliser un code IIN selon la recommandation E.118 de l’UIT-
 
-T41 doit en faire la demande à l’office.42
+T55 doit en faire la demande à l’office.56
 2 Si la demande remplit les conditions requises, l’office la transmet à l’organisme
 international compétent pour l’attribution.
 
-Art. 4543
+Art. 4557
 
 Attribution d’un ISPC
 
@@ -1403,17 +1459,15 @@ Attribution d’un ISPC
 
 munication international public interconnecté avec des services internationaux équivalents.
 
-35
-36
-37
-38
-39
-40
-41
-42
-43
-
-20
+49
+50
+51
+52
+53
+54
+55
+56
+57
 
 Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
@@ -1428,12 +1482,14 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
 (RO 1999 378).
 
-Ressources d’adressage dans le domaine des télécommunications
+21
 
 784.104
 
+Télécommunications
+
 2 Il traite les demandes d’attribution d’ISPC dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des ISPC attribués à la Suisse.
-3 L’attribution des ISPC se fonde sur la recommandation Q.708 de l’UIT-T44.
+3 L’attribution des ISPC se fonde sur la recommandation Q.708 de l’UIT-T58.
 
 Art. 46
 
@@ -1444,45 +1500,47 @@ Attribution d’un NSPC
 (NI=11).
 2 L’exploitant d’une installation de télécommunication gère les points sémaphores
 
-de son propre réseau (NI=10) selon la recommandation Q.705 de l’UIT-T45.
-Art. 4746
+de son propre réseau (NI=10) selon la recommandation Q.705 de l’UIT-T59.
+Art. 4760
 
 Attribution d’un MNC
 
 1 Sur demande, l’office attribue à quiconque offre un service de télécommunication
 
-un Mobile Network Code selon la recommandation E.212 de l’UIT-T47.
+un Mobile Network Code selon la recommandation E.212 de l’UIT-T61.
 2 Il traite les demandes d’attribution de MNC dans l’ordre d’arrivée des requêtes,
 
 jusqu’à épuisement des MNC attribués à la Suisse.
-Art. 47a48
+Art. 47a62
 
 Attribution d’un seizième de code de verrouillage de groupe fermé
 d’utilisateurs (CUG IC)
 
 1 Sur demande, l’office attribue à quiconque offre un service de télécommunication
 
-un seizième de code de verrouillage de groupe fermé d’utilisateurs selon la recommandation Q.763 de l’UIT-T49.
+un seizième de code de verrouillage de groupe fermé d’utilisateurs selon la recommandation Q.763 de l’UIT-T63.
 2 Il traite les demandes d’attribution de seizièmes de codes de verrouillage de groupe
 fermé d’utilisateurs dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des
 codes attribués à la Suisse.
 
-Art. 47b50
+Art. 47b64
 
 Attribution d’un T-MNC pour les réseaux de radiocommunication
 PMR/PAMR
 
 1 Sur demande, l’office attribue à quiconque offre un service de télécommunication
 
-un Tetra Mobile Network Code selon la norme ETS 300 392-1 de l’ETSI51.
-44
-45
-46
-47
-48
-49
-50
-51
+un Tetra Mobile Network Code selon la norme ETS 300 392-1 de l’ETSI65.
+58
+59
+60
+61
+62
+63
+64
+65
+
+22
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
@@ -1496,11 +1554,9 @@ Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
 Cette norme peut être obtenue auprès de l’Institut européen des normes de
 télécommunication, 650, route des Lucioles, 06921 Sophia Antipolis, France.
 
-21
+Ressources d’adressage dans le domaine des télécommunications
 
 784.104
-
-Télécommunications
 
 2 Il traite les demandes d’attribution de T-MNC dans l’ordre d’arrivée des requêtes,
 jusqu’à épuisement des T-MNC attribués à la Suisse.
@@ -1510,12 +1566,12 @@ Art. 48
 Attribution d’un code de prestataire
 
 Sur demande, l’office attribue un code de prestataire selon la recommandation T.35
-de l’UIT-T52.
-Art. 4953
+de l’UIT-T66.
+Art. 4967
 
 Attribution d’un code d’exploitant
 
-1 Quiconque désire utiliser un code d’exploitant selon la recommandation M.140054
+1 Quiconque désire utiliser un code d’exploitant selon la recommandation M.140068
 
 de l’UIT-T doit en faire la demande à l’office.
 2 Si la demande remplit les conditions requises, l’office la transmet à l’organisme
@@ -1550,13 +1606,11 @@ présente ordonnance s’applique en Suisse.
 niques ou administratives relatives à la présente ordonnance.
 3 Le département propose au Conseil fédéral une modification de la présente ordon-
 
-nance pour tenir compte de l’utilisation de nouvelles ressources d’adressage.55
-52
-53
-54
-55
-
-22
+nance pour tenir compte de l’utilisation de nouvelles ressources d’adressage.69
+66
+67
+68
+69
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
@@ -1565,7 +1619,11 @@ télécommunications, Place des Nations, 1211 Genève.
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
 (RO 2002 273).
 
-Ressources d’adressage dans le domaine des télécommunications
+23
+
+784.104
+
+Télécommunications
 
 Section 2
 
@@ -1575,19 +1633,17 @@ Art. 53
 
 Indicatifs et blocs de numéros
 
-784.104
-
 1 D’ici au 31 décembre 1998, l’entreprise fédérale de télécommunications devra ces-
 
 ser l’exploitation des indicatifs interurbains 040, 047, 085 et 048, à l’exception des
-numéros 048 50x xxxx.56
-2 ...57
-3 D’ici au 31 décembre 2000, l’entreprise fédérale de télécommunications devra cesser l’exploitation des indicatifs interurbains 020, 046, 049, 050, 059 et 077.58
+numéros 048 50x xxxx.70
+2 ...71
+3 D’ici au 31 décembre 2000, l’entreprise fédérale de télécommunications devra cesser l’exploitation des indicatifs interurbains 020, 046, 049, 050, 059 et 077.72
 4 D’ici au 31 décembre 2000, l’entreprise fédérale de télécommunications devra cesser l’exploitation des numéros 077 5555, 079 5555 et 089 5555.
 4bis D’ici au 30 septembre 1999, l’entreprise fédérale de télécommunications devra
-cesser l’exploitation du numéro d’accès au COMBOX 0790.59
+cesser l’exploitation du numéro d’accès au COMBOX 0790.73
 5 Dès que les indicatifs mentionnés aux al. 1 et 3 sont mis hors service, l’office peut
-les réattribuer, ainsi que les blocs de numéros correspondants.60
+les réattribuer, ainsi que les blocs de numéros correspondants.74
 
 Art. 54
 
@@ -1607,14 +1663,19 @@ conditions d’attribution des numéros aux services d’appel d’urgence, en p
 s’agissant de la couverture nationale des prestations, ce numéro sera mis hors service.
 6 D’ici au 31 décembre 2006, les fournisseurs de services de télécommunication
 
-devront cesser l’exploitation du numéro 111 et des numéros 115x.61
+devront cesser l’exploitation du numéro 111 et des numéros 115x.75
+7 Lorsque les numéros courts mentionnés aux al. 1 à 6 sont mis hors service, l’office
+peut les réattribuer immédiatement.76
 
-56
-57
-58
-59
-60
-61
+70
+71
+72
+73
+74
+75
+76
+
+24
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 378).
 Abrogé par le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
@@ -1623,17 +1684,13 @@ Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév.
 (RO 1999 378).
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1093).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
+Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
 
-23
+Ressources d’adressage dans le domaine des télécommunications
+
+Art. 54a77
 
 784.104
-
-Télécommunications
-
-7 Lorsque les numéros courts mentionnés aux al. 1 à 6 sont mis hors service, l’office
-peut les réattribuer immédiatement.62
-
-Art. 54a63
 
 Numéros individuels
 
@@ -1644,7 +1701,7 @@ dans les plages de numéros déterminées conformément à l’art. 24b, al. 2, 
 3 Les plages de numéros déterminées en vue de l’attribution de numéros individuels
 
 sont exclus de l’attribution au sens de l’art. 19.
-Art. 5564
+Art. 5578
 
 Paramètres de communication
 
@@ -1659,7 +1716,7 @@ Art. 56
 DNIC
 
 Les DNIC entiers attribués avant l’entrée en vigueur de la présente ordonnance peuvent encore être utilisés pendant cinq ans.
-Art. 56a65
+Art. 56a79
 
 Gestion et attribution des noms de domaine
 
@@ -1672,16 +1729,16 @@ compter de cette même date. L’office peut, pour de justes motifs, accorder un
 
 valables sans approbation préalable au sens de l’art. 14c, al. 1. Elles sont soumises à
 l’approbation ultérieure de l’office.
+3 Les prix des services du registre qui font l’objet de l’accord passé par ce dernier
 
-62
-63
+avec le Surveillant des prix ne sont soumis à aucune approbation de l’office. Ils sont
+soumis à l’approbation de l’office au sens de l’art. 14c, al. 2, à l’échéance de
+l’accord. Les autres prix exigés par le registre au 1er avril 2002 sont valables sans
+77
 
-64
-65
+78
+79
 
-24
-
-Introduit par le ch. I de l’O du 31 oct. 2001(RO 2001 2726).
 Introduit par le ch. I de l’O du 5 avril 2000, en vigueur depuis le 1er sept. 2001
 (RO 2000 1093). L’office peut modifier la date d’entrée en vigueur suite à des retards
 justifiés intervenus lors de l’adaptation de l’infrastructure du réseau.
@@ -1690,15 +1747,12 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002
 (RO 2002 273).
 
-Ressources d’adressage dans le domaine des télécommunications
+25
 
 784.104
 
-3 Les prix des services du registre qui font l’objet de l’accord passé par ce dernier
+Télécommunications
 
-avec le Surveillant des prix ne sont soumis à aucune approbation de l’office. Ils sont
-soumis à l’approbation de l’office au sens de l’art. 14c, al. 2, à l’échéance de
-l’accord. Les autres prix exigés par le registre au 1er avril 2002 sont valables sans
 approbation préalable au sens de l’art. 14c, al. 2. Ils sont soumis à l’approbation
 ultérieure de l’office.
 
@@ -1709,13 +1763,13 @@ Entrée en vigueur
 Art. 57
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-25
+26
+
+Ressources d’adressage dans le domaine des télécommunications
 
 784.104
 
-Télécommunications
-
-Annexe66
+Annexe80
 (art. 1)
 
 Termes et abréviations
@@ -1728,45 +1782,50 @@ noms de domaine.
 Code de prestataire (Herstellercode, codice del fabricante): code utilisé par les procédures de contrôle des télécopieurs du groupe 3 (moyens non normalisés), dont la
 structure est spécifiée dans la recommandation T.35 de l’UIT-Ta.
 CUG Interlock Code (Closed User Group Interlock Code, code de verrouillage de
-groupe fermé d’utilisateur): paramètre de la signalisation numéro 7 selon les
-recommandations Q.700 de l’UIT-Ta.
-DCC (Data Country Code): désignation du format d’une adresse NSAP pour un
-réseau OSI national.
+groupe fermé d’utilisateur): paramètre de la signalisation numéro 7 selon les recommandations Q.700 de l’UIT-Ta.
+DCC (Data Country Code): désignation du format d’une adresse NSAP pour un réseau OSI national.
 DIT (Directory Information Tree): structure de l’annuaire global correspondant à la
 recommandation X.500 de l’UIT-Ta et à la norme 9594 de l’ISOb.
 DNIC (Data Network Identification Code): code permettant d’identifier un réseau de
 transmission de données conformément à la recommandation X.121 de l’UIT-Ta.
-DSA (Directory System Agent)
-– first level DSA: annuaire électronique permettant d’accéder à l’annuaire global
-conformément à la recommandation X.500 de l’UIT-Ta et à la norme 9594 de
-l’ISO/IECb.
-– second level DSA: annuaires électroniques hiérarchiquement subordonnés au first
-level DSA.
+
 a
 b
+
+80
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20
 
-ETSI (European Telecommunications Standard Institute): Institut européen des
-normes de télécommunication.
-66
+Nouvelle teneur selon le ch. II de l'O du 19 fév. 2003 (RO 2003 397).
 
-26
-
-Mise à jour selon le ch. I de l’O du 14 déc. 1998 (RO 1999 378), le ch. II des O du
-31 oct. 2001 (RO 2001 2726) et du 19 déc. 2001, en vigueur depuis le 1er avril 2002
-(RO 2002 273).
-
-Ressources d’adressage dans le domaine des télécommunications
+27
 
 784.104
 
+Télécommunications
+
+DSA (Directory System Agent)
+–
+
+first level DSA: annuaire électronique permettant d’accéder à l’annuaire
+global conformément à la recommandation X.500 de l’UIT-Ta et à la norme
+9594 de l’ISO/IECb.
+
+–
+
+second level DSA: annuaires électroniques hiérarchiquement subordonnés
+au first level DSA.
+
+en service: dans le domaine des numéros attribués individuellement, cette expression
+signifie que le numéro est activé en permanence ou temporairement dans le réseau
+suisse des télécommunications.
+ETSI (European Telecommunications Standard Institute): Institut européen des normes de télécommunication.
+hors service: dans le domaine des numéros attribués individuellement, cette expression signifie que le numéro n’est pas activé dans le réseau suisse des télécommunications.
 ICD (International Code Designator): désignation du format d’une adresse NSAP
 pour un réseau OSI multinational.
 identificateur d’objet (Objektbezeichner, object identifier): valeur numérique permettant d’identifier avec précision un élément d’information utilisé lors d’un processus de communication.
-IEC (International Electrotechnical Commission): Commission électrotechnique
-internationale.
+IEC (International Electrotechnical Commission): Commission électrotechnique internationale.
 IIN (Issuer Identifier Number): numéro identificateur d’entités émettrices de cartes
 internationales de facturation des télécommunications correspondant à la recommandation E.118 de l’UIT-Ta et à la norme 7812-2 de l’ISOb.
 ISO (International Organisation for Standardization): organisation internationale de
@@ -1775,41 +1834,7 @@ ISPC (International Signalling Point Code): code de point sémaphore internation
 selon la recommandation Q.708 de l’UIT-Ta.
 MNC (Mobile Network Code): code identifiant un réseau mobile terrestre public
 selon la recommandation E.212 de l’UIT-Ta.
-NI (Network Indicator): indicateur de réseau servant à distinguer les différents
-réseaux sémaphores.
-Nom de domaine: paramètre de communication alphanumérique qui, associé à une
-adresse IP, permet d’identifier un domaine Internet composé notamment d’ordinateurs ou de serveurs de réseaux, ainsi que les ordinateurs des usagers qui participent
-aux relations de communication sur ce réseau.
-NSAP (Network Service Access Point). Adresse NSAP: information servant à identifier un point d’accès à un réseau OSI.
-NSPC (National Signalling Point Code): code de point sémaphore national.
-OSI (Open Systems Interconnection): ensemble des normes et modèle relatifs à
-l’interconnexion de systèmes ouverts.
-PAMR (Public Access Mobile Radio): services de radiocommunications mobiles
-accessibles au public, comme TETRA (Terrestrial Trunked Radio), qui correspondent à une norme développée par l’ETSI.
-PMR (Private Mobile Radio): services de radiocommunications mobiles privés.
-PRMD (Private Management Domain). Noms de PRMD: noms des exploitants de
-systèmes de messagerie privés X.400a/ISO 10021b.
-a
-b
 
-Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
-Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20
-
-27
-
-784.104
-
-Télécommunications
-
-RDN (Relative Distinguished Name). Noms de RDN: noms des inscriptions dans
-l’annuaire, dont l’identité se rapporte à une inscription précise et qui forment une
-partie d’un nom d’annuaire (Directory name).
-Registre: entité chargée d’assurer la gestion du service du système des noms de
-domaine et de la mise sur pied de l’infrastructure, de l’organisation, de l’administration et de la gestion des domaines «.ch».
-Réseau intermédiaire (Zwischennetz, rete intermedia): réseau utilisé pour le découplage des réseaux de signalisation SS7 (Signalling System Number 7) selon les
-recommandations de la série Q.700 de l’UIT-Tb.
-T-MNC (Tetra Mobile Network Code): code identifiant un réseau de radiocommunication PMR/PAMR selon la norme ETS 300 392-1 de l’ETSI.
-UIT-T: secteur de la normalisation de l’Union internationale des télécommunications.
 a
 b
 
@@ -1817,3 +1842,43 @@ b
 
 Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20
+
+Ressources d’adressage dans le domaine des télécommunications
+
+784.104
+
+NI (Network Indicator): indicateur de réseau servant à distinguer les différents réseaux sémaphores.
+Nom de domaine: paramètre de communication alphanumérique qui, associé à une
+adresse IP, permet d’identifier un domaine Internet composé notamment d’ordinateurs ou de serveurs de réseaux, ainsi que les ordinateurs des usagers qui participent
+aux relations de communication sur ce réseau.
+NSAP (Network Service Access Point). Adresse NSAP: information servant à identifier un point d’accès à un réseau OSI.
+NSPC (National Signalling Point Code): code de point sémaphore national.
+OSI (Open Systems Interconnection): ensemble des normes et modèle relatifs à
+l’interconnexion de systèmes ouverts.
+PAMR (Public Access Mobile Radio): services de radiocommunications mobiles accessibles au public, comme TETRA (Terrestrial Trunked Radio), qui correspondent
+à une norme développée par l’ETSI.
+PMR (Private Mobile Radio): services de radiocommunications mobiles privés.
+PRMD (Private Management Domain). Noms de PRMD: noms des exploitants de
+systèmes de messagerie privés X.400a/ISO 10021b.
+RDN (Relative Distinguished Name). Noms de RDN: noms des inscriptions dans
+l’annuaire, dont l’identité se rapporte à une inscription précise et qui forment une
+partie d’un nom d’annuaire (Directory name).
+Registre: entité chargée d’assurer la gestion du service du système des noms de domaine et de la mise sur pied de l’infrastructure, de l’organisation, de l’administration
+et de la gestion des domaines «.ch».
+Réseau intermédiaire (Zwischennetz, rete intermedia): réseau utilisé pour le découplage des réseaux de signalisation SS7 (Signalling System Number 7) selon les recommandations de la série Q.700 de l’UIT-Ta.
+T-MNC (Tetra Mobile Network Code): code identifiant un réseau de radiocommunication PMR/PAMR selon la norme ETS 300 392-1 de l’ETSI.
+UIT-T: secteur de la normalisation de l’Union internationale des télécommunications.
+
+a
+b
+
+Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
+Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20
+
+29
+
+784.104
+
+30
+
+Télécommunications
