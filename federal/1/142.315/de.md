@@ -4,8 +4,8 @@ sr: "142.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425"
 title: "Verordnung vom 18. November 1992 über das automatisierte Personenregistratursystem AUPER (AUPER-Verordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ AUPER
 142.315
 
 (AUPER-Verordnung)
-vom 18. November 1992 (Stand am 16. Dezember 2003)
+vom 18. November 1992 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54 Absatz 1 des Bürgerrechtsgesetzes vom 29. September 19521
@@ -76,17 +76,13 @@ Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-c.
-
-das Bundesamt für Zuwanderung, Integration und Auswanderung7;
-
+c.7 das Bundesamt für Migration;
 d.
-
-der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartementes
-(EJPD).
 
 Art. 4
 
+der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements
+(EJPD).
 Verantwortung
 
 1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) trägt die Ver-
@@ -115,7 +111,6 @@ Inhalt der AUPER Personendatenbank10
 1 In der AUPER Personendatenbank sind folgende Daten enthalten:11
 
 7
-
 8
 9
 10
@@ -146,8 +141,9 @@ Geburtsdatum und -ort, Todesdatum;
 f.
 
 Zivilstand;
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
+
+Fassung gemäss Anhang Ziff. 6 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1994 2880).
 Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit
 1. Okt. 1999 (SR 142.314).
@@ -297,7 +293,7 @@ insbesondere Rechtsvertreter,
 
 e.
 
-Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartementes:
+Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements:
 1. aktueller Stand der einzelnen Geschäfte,
 2. getroffene Anordnungen/Massnahmen,
 3. beteiligte Personen und Stellen, die wieder kontaktiert werden können,
@@ -308,8 +304,7 @@ insbesondere Rechtsvertreter,
 sowie deren fristgerechten Bezahlung/Rückzahlung,
 7. Soll-Termine für die Geschäftserledigung;
 
-f.17 f. Polizeiwesen (Ausweisschriften und Nachforschungen sowie Fahndungen/
-RIPOL):
+f.17 Polizeiwesen (Ausweisschriften und Nachforschungen sowie Fahndungen/RIPOL):
 16
 17
 
@@ -348,7 +343,8 @@ Bearbeitungsberechtigung
 
 1 Die im AUPER gespeicherten Daten dürfen nur im Rahmen des Beschaffungs-
 
-zweckes bearbeitet werden. Vorbehalten bleibt die Bestimmung von Artikel 9 Absatz 1.
+zweckes bearbeitet werden. Vorbehalten bleibt die Bestimmung von Artikel 9
+Absatz 1.
 2 Das Bundesamt für Justiz und der Beschwerdedienst des EJPD haben Zugriff auf
 
 Daten aus den Geschäftsbereichen Auslandschweizer-Fürsorge und internationale
@@ -356,10 +352,9 @@ Rechtshilfe.
 3 Das Bundesamt für Polizei und der Beschwerdedienst des EJPD haben Zugriff auf
 
 Daten aus dem Geschäftsbereich Polizeiwesen.
-4 Das Bundesamt für Zuwanderung, Integration und Auswanderung und der Be-
+4 Das Bundesamt für Migration und der Beschwerdedienst des EJPD haben Zugriff
 
-schwerdedienst des EJPD haben Zugriff auf die Daten aus dem Geschäftsbereich
-Bürgerrecht.
+auf die Daten aus dem Geschäftsbereich Bürgerrecht.19
 5 Für die Organisationseinheiten des Bundesamtes für Justiz und des Bundesamtes
 
 für Polizei gelten die Bestimmungen von Absatz 1 zweiter Satz sinngemäss.
@@ -374,14 +369,17 @@ Datenbekanntgaben im Einzelfall
 
 1 Die beteiligten Bundesbehörden können im Einzelfall anderen Behörden des Bun-
 
-des, der Kantone und der Gemeinden Daten aus dem AUPER bekanntgeben, wenn
+des, der Kantone und der Gemeinden Daten aus dem AUPER bekannt geben, wenn
 für den Empfänger die Daten für die Erfüllung ihrer gesetzlichen Aufgaben unentbehrlich sind.
-2 ...19
+2 ...20
 
 18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
+Fassung gemäss Anhang Ziff. 6 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 
 5
@@ -390,7 +388,7 @@ Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Art. 1020
+Art. 1021
 
 4. Abschnitt: Schutz und Sicherheit der Daten
 Art. 11
@@ -400,8 +398,8 @@ Rechte der Betroffenen
 1 Die
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
-Löschungsrecht, richten sich nach den Bestimmungen über den Datenschutz21 und
-des Verwaltungsverfahrensgesetzes22.
+Löschungsrecht, richten sich nach den Bestimmungen über den Datenschutz22 und
+des Verwaltungsverfahrensgesetzes23.
 2 Unrichtige Daten sind von Amtes wegen zu löschen.
 3 Will eine betroffene Person Rechte geltend machen, hat sie sich über ihre Identität
 
@@ -418,9 +416,9 @@ Datensicherheit
 
 rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung, Zerstörung und unbefugtes Bearbeiten der
 Daten. Das Departement erlässt in Zusammenarbeit mit dem Informatikstrategieorgan Bund Weisungen über die Anforderungen an die Datensicherheit und sorgt für
-deren Koordination.23
+deren Koordination.24
 2 Der Zugriff zum AUPER wird mit individuellen Benutzerprofilen und Passwörtern
-gesichert.24
+gesichert.25
 3 Beim Transport oder der Weitergabe von Personendaten ist sicherzustellen, dass
 
 diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
@@ -432,12 +430,12 @@ Zutritt unbefugter Personen.
 
 dung oder einem Verlust wiederhergestellt werden können.
 
-20
 21
-
 22
+
 23
 24
+25
 
 6
 
@@ -471,36 +469,38 @@ Grundsatz
 
 1 Die Bearbeitung von im AUPER erfassten Personendaten zu statistischen oder Pla-
 
-nungszwecken richtet sich nach den Bestimmungen über den Datenschutz25.
+nungszwecken richtet sich nach den Bestimmungen über den Datenschutz26.
 2 Für interne Geschäftskontrollen und -planung dürfen nicht anonymisierte Perso-
 
 nendaten bearbeitet werden. Diese sind nach dem Gebrauch zu vernichten.
 3 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen in
 
 einer Weise bearbeitet werden, dass keine Rückschlüsse auf die betreffenden Personen möglich sind.
-Art. 1526
+Art. 1527
 
 6. Abschnitt: Schlussbestimmungen
-Art. 16–1727
-Art. 1828
+Art. 16–1728
+Art. 1829
 
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 1993 in Kraft und gilt bis zum 31. Dezember
 
 2000.
-2 Die
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2003 verlän-
 
-Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2003 verlängert.29
-3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2005 verlängert.30
+gert.30
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2005 verlän-
 
-25
+gert.31
 
 26
+
 27
 28
 29
 30
+31
 
 Bis 1. Juli 1993 Richtlinien vom 16. März 1981 für die Bearbeitung von Personendaten in
 der Bundesverwaltung, BBl 1981 I 413, danach Bundesgesetz vom 19. Juni 1992 über den
@@ -519,7 +519,7 @@ Eingefügt durch Ziff. I der V vom 12. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Anhang 131
+Anhang 132
 
 Zeichenerklärung
 Zugriffstufen
@@ -567,10 +567,22 @@ BD
 
 Beschwerdedienst EJPD
 
-IMES (BR)
+BFM (BR)
 
-Bundesamt für Zuwanderung, Integration und Auswanderung
-(Bürgerrecht)
+Bundesamt für Migration33 (Bürgerrecht)
+
+32
+33
+
+8
+
+Fassung gemäss Ziff. II der V vom 4. Dez. 2000 (AS 2000 2937).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
+
+142.315
+
+AUPER-Verordnung
 
 AUPER Datenfelder
 
@@ -584,124 +596,6 @@ Personennummer
 Geschlecht
 Geb. Datum und Ort, Todesdatum
 Zivilstand
-31
-
-8
-
-Bundesamt für Justiz
-
-Bundesamt
-für Polizei
-
-Beteiligte
-Behörden
-
-I
-
-II
-
-III
-
-IV
-
-I
-
-II
-
-BD
-
-IME
-S
-/BR
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-Fassung gemäss Ziff. II der V vom 4. Dez. 2000 (AS 2000 2937).
-
-A
-A
-A
-A
-
-142.315
-
-AUPER-Verordnung
-
-AUPER Datenfelder
-
 Name und Vorname der Eltern
 Schweiz. Staatsangehörigkeit des Ehegatten
 und der Mutter oder des Vaters
@@ -723,8 +617,15 @@ Heimschaffungskanton
 Dauer der Unterstützungszusage
 Gewährte Unterstützungen und Rückzahlungen
 Sperrung von Fürsorgeleistungen und Aufhebungen
+Art. 7 Bst. c
+Aktueller Stand der einzelnen Geschäfte
+Getroffene Anordnungen/Massnahmen
+Name und Adresse von Beteiligten
 
 Bundesamt für Justiz
+
+Bundesamt
+für Polizei
 
 Beteiligte
 Behörden
@@ -743,79 +644,17 @@ II
 
 BD
 
-IME
-S
+BFM
 /BR
 
 B
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-A
 B
 B
 B
 B
 B
-
-B
-A
 B
 B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-B
-A
-B
-B
-A
 B
 B
 
@@ -830,20 +669,28 @@ B
 B
 B
 
-B
 A
 A
 A
 A
 A
 A
-B
 A
 A
 A
 A
 
 B
+B
+
+A
+A
+
+A
+A
+
+B
+B
 
 B
 B
@@ -852,33 +699,14 @@ B
 B
 B
 B
-B
-B
-B
-B
-B
-B
-B
-
-Art. 7 Bst. c
-Aktueller Stand der einzelnen Geschäfte
-Getroffene Anordnungen/Massnahmen
-Name und Adresse von Beteiligten
-Erledigungskontrolle
-Art. 7 Bst. d
-Aktueller Stand der einzelnen Geschäfte
-Getroffene Anordnungen/Massnahmen
-Name und Adresse von Beteiligten
-Personalien von Zeugen
-
-Bundesamt
-für Polizei
 
 A
 A
 A
 A
 A
+A
+
 A
 A
 A
@@ -894,21 +722,29 @@ A
 A
 A
 A
+A
+A
+A
+
+B
+B
+B
 B
 B
 B
 B
 
 B
+A
+B
+B
 B
 B
 B
 
 B
+A
 B
-B
-B
-
 B
 B
 B
@@ -918,19 +754,111 @@ A
 A
 A
 A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+B
+A
+B
+B
+A
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+A
+A
+A
+A
+A
+A
+B
+A
+A
+A
+A
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
 
 9
 
 142.315
 
 AUPER Datenfelder
-
-Erledigungskontrolle
-Fristenkontrolle
-Vollzugsdaten
-Fahndungsregionen
-Um Rechtshilfe ersuchende Behörden und
-Beteiligte
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
@@ -941,24 +869,6 @@ II
 
 III
 
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-B
-
-B
-B
-B
-B
-B
-
 IV
 
 Bundesamt
@@ -971,8 +881,62 @@ I
 
 BD
 
+BFM
+/BR
+
+A
+
+B
+
 II
 
+Erledigungskontrolle
+Art. 7 Bst. d
+Aktueller Stand der einzelnen Geschäfte
+Getroffene Anordnungen/Massnahmen
+Name und Adresse von Beteiligten
+Personalien von Zeugen
+Erledigungskontrolle
+Fristenkontrolle
+Vollzugsdaten
+Fahndungsregionen
+Um Rechtshilfe ersuchende Behörden und
+Beteiligte
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+A
+A
+A
+A
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
 A
 A
 A
@@ -1038,17 +1002,13 @@ A
 A
 A
 
-IME
-S
-/BR
-
 AUPER-Verordnung
 
 142.315
-Anhang 232
+Anhang 234
 (Art. 10 Abs. 4)
 
-32
+34
 
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 
