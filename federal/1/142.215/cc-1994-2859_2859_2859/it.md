@@ -4,8 +4,8 @@ sr: "142.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859"
 title: "Ordinanza del 23 novembre 1994 sul Registro centrale degli stranieri (Ordinanza RCS)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050101-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro centrale degli stranieri
 142.215
 
 (Ordinanza RCS)
-del 23 novembre 1994 (Stato 7 dicembre 2004)
+del 23 novembre 1994 (Stato 22 marzo 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22b a 22g nonché 25b e 25c della legge federale del 26 marzo 19311
@@ -114,7 +114,7 @@ rappresentanze all’estero.
 
 1bis Tratta parimenti i dati personali riguardanti i rifugiati riconosciuti e coloro che
 hanno perso lo statuto di rifugiato nonché i dati personali necessari per il rilascio dei
-documenti d’identità dei richiedenti l’asilo, degli stranieri ammessi provviso riamente nonché delle persone bisognose di protezione.11
+documenti d’identità dei richiedenti l’asilo, degli stranieri ammessi provvisoriamente nonché delle persone bisognose di protezione.11
 2 Sono rilevati segnatamente i dati personali delle seguenti categorie:
 
 8
@@ -854,6 +854,18 @@ Spiegazione dei segni
 Livello d’accesso:
 A:
 A1:
+A2:
+A3:
+A4:
+
+A5
+B:
+B1:
+B2:
+B3:
+
+B4:
+in bianco:
 
 Consultazione
 Consultazione limitata a persone con entrata e soggiorno disciplinati
@@ -878,30 +890,19 @@ provvisoriamente e per persone bisognose di protezione nonché alla
 procedura in materia di rilascio di visti che rientra nel campo del
 diritto d’asilo
 Trattamento limitato alla procedura in materia di rilascio di visti
-
-A2:
-A3:
-A4:
-
-A5
-B:
-B1:
-B2:
-B3:
-
-B4:
+Nessun accesso
 
 Unità organizzative:
 CP:
 CRA:
 COM:
 DFAE:
+fedpol:
+– I:
+– II:
+– III:
+– IV:
 OCF:
-PS:
-RSE:
-SR/DFGP:
-SSC Berna:
-UCC/CSC:
 
 54
 
@@ -909,20 +910,25 @@ Comandi cantonali e comunali di polizia
 Commissione svizzera di ricorso in materia d’asilo
 Commissioni tripartite
 Dipartimento federale degli affari esteri, Direzione politica
+Ufficio federale di polizia
+Sezione Servizio degli stranieri
+Polizia giudiziaria federale
+Ufficio centrale nazionale INTERPOL, Centrale operativa, Sezione
+Documenti d’identità / Ricerche di persone scomparse, Servizi
+AFIS/DNA
+Sezione Ricerche RIPOL
 Organi federali e cantonali di controllo alla frontiera
-Autorità cantonali, regionali e comunali di polizia degli stranieri,
-autorità di polizia degli stranieri del Principato del Liechtenstein
-Rappresentanze svizzere all’estero
-Servizio dei ricorsi DFGP
-Polizia cantonale di Berna, Servizio degli stranieri e della cittadinanza del Cantone di Berna
-Ufficio centrale di compensazione e Cassa svizzera di compensazione (AVS/AI)
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4813).
+Nuovo testo giusta il n. I dell'O dell'11 mar. 2005 (RU 2005 1321).
 
 13
 
 142.215
+PS:
+RSE:
+SR/DFGP:
+SSC Berna:
+UCC/CSC:
 UCL:
 UFM:
 – I:
@@ -930,34 +936,27 @@ UFM:
 – III:
 – IV:
 UFG:
-UFP:
-– I:
-– II:
-– III:
-– IV:
-
-55
 
 14
 
 Cittadinanza. Domicilio. Dimora
 
+Autorità cantonali, regionali e comunali di polizia degli stranieri,
+autorità di polizia degli stranieri del Principato del Liechtenstein
+Rappresentanze svizzere all’estero
+Servizio dei ricorsi DFGP
+Polizia cantonale di Berna, Servizio degli stranieri e della
+cittadinanza del Cantone di Berna
+Ufficio centrale di compensazione e Cassa svizzera di
+compensazione (AVS/AI)
 Uffici cantonali e comunali del lavoro
 Ufficio federale della migrazione
 Registro centrale degli stranieri
 Collaboratore responsabile in materia di stranieri
 Servizio dei fascicoli
 Collaboratore responsabile in materia d’asilo
-Ufficio federale di giustizia, Divisione assistenza giudiziaria internazionale
-Ufficio federale di polizia55
-Servizio degli stranieri
-Polizia giudiziaria federale
-Ufficio centrale nazionale INTERPOL, Servizio permanente su
-24 ore, Centrale d’intervento PGF, Sezione documenti d’identità e
-ricerche di persone scomparse, AFIS Services
-Sezione RIPOL
-
-Designazione secondo il DCF del 19 dicembre 1997, non pubblicato.
+Ufficio federale di giustizia, Divisione assistenza giudiziaria
+internazionale
 
 15
 
@@ -993,7 +992,6 @@ Luogo di nascita
 *
 Nato/a in Svizzera
 Deceduto/a il
-Coniuge svizzero/a
 
 Campi dati RCS
 
@@ -1025,7 +1023,6 @@ B
 B
 B
 B
-B
 
 B
 B
@@ -1036,7 +1033,6 @@ B
 B
 B
 
-B
 B
 B
 B
@@ -1046,7 +1042,6 @@ B
 B
 B
 A
-B
 
 B
 B
@@ -1073,7 +1068,6 @@ III
 B2
 A
 A
-A
 
 B2
 B2
@@ -1092,7 +1086,6 @@ A
 
 IV
 
-B
 B
 B
 B
@@ -1123,7 +1116,6 @@ B
 B
 B
 A
-B
 
 B
 B
@@ -1146,7 +1138,6 @@ B1
 B1
 A4
 A
-A4
 
 B1
 B1
@@ -1174,6 +1165,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -1183,8 +1175,7 @@ UFM
 *
 
 A4
-
-A4
+A
 
 A4
 A4
@@ -1204,7 +1195,6 @@ B3
 B3
 A1
 A
-A1
 
 B3
 B3
@@ -1219,7 +1209,9 @@ A1
 
 A
 
-A
+SSC
+Berna
+
 A
 A
 
@@ -1238,10 +1230,8 @@ A
 
 I
 
-SSC UFP
-Berna
+fedpol
 
-A
 A
 A
 
@@ -1260,7 +1250,6 @@ A
 
 II
 
-A
 A
 A
 
@@ -1300,7 +1289,6 @@ A
 A
 A
 A
-A
 
 A
 A
@@ -1317,7 +1305,6 @@ A
 
 A
 
-A
 A
 A
 A
@@ -1396,7 +1383,6 @@ A
 
 CRA
 
-A
 A
 A
 
@@ -1440,6 +1426,48 @@ COM
 
 *
 
+Accesso e campo dati EVA
+
+2. Indirizzi
+Indirizzo in Svizzera
+Comune di residenza
+Indirizzo all’estero
+*
+Indirizzo postale
+Indirizzo valido a partire dal
+Indirizzo di contatto in
+Svizzera o all’estero del
+lavoratore distaccato
+
+Coniuge svizzero/a
+Libretto per stranieri
+dei genitori
+Genitore svizzero
+Cognome e nome dei genitori
+Cognome, nome e data
+di nascita dei figli
+Famiglia o gruppo (codice)
+N. di famiglia o di gruppo
+N. di controllo del processo
+
+Campi dati RCS
+
+142.215
+
+B
+B
+A
+
+B
+B
+B
+
+A
+
+B
+B
+B
+
 B
 B
 A
@@ -1449,26 +1477,6 @@ B
 B
 
 B
-
-B
-
-* B
-
-A
-
-B
-B
-B
-
-B
-B
-A
-
-B
-B
-B
-
-B
 B
 B
 A
@@ -1476,12 +1484,10 @@ A
 B
 
 B
-
 B
 
-A
-
-A
+B
+B
 
 B
 B
@@ -1494,13 +1500,10 @@ A
 B
 B
 
+B
 B
 
 III
-
-A1
-
-A1
 
 B3
 B3
@@ -1517,12 +1520,9 @@ B3
 A
 
 A
+A
 
 IV
-
-B
-
-B
 
 B
 B
@@ -1539,6 +1539,7 @@ B
 B
 B
 
+B
 B
 
 *
@@ -1548,10 +1549,6 @@ II
 B
 
 B
-
-B
-
-B
 B
 B
 
@@ -1563,10 +1560,7 @@ B
 B
 
 B
-
-B1
-
-B1
+B
 
 B1
 B1
@@ -1576,6 +1570,8 @@ A
 
 A4
 B1
+A4
+
 A4
 
 *
@@ -1591,6 +1587,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -1598,45 +1595,6 @@ Partner dell’UFM
 UFM
 
 *
-
-* B
-
-Accesso e campo dati EVA
-
-3. Documenti di viaggio
-Tipo del documento di
-legittimazione
-Autorità che lo ha
-rilasciato
-
-2. Indirizzi
-Indirizzo in Svizzera
-Comune di residenza
-Indirizzo all’estero
-*
-Indirizzo postale
-Indirizzo valido a partire dal
-Indirizzo di contatto in
-Svizzera o all’estero del
-lavoratore distaccato
-
-Libretto per stranieri
-dei genitori
-Genitore svizzero
-Cognome e nome dei genitori
-Cognome, nome e data
-di nascita dei figli
-Famiglia o gruppo (codice)
-N. di famiglia o di gruppo
-N. di controllo del processo
-
-Campi dati RCS
-
-142.215
-
-A4
-
-A4
 
 A4
 A4
@@ -1646,11 +1604,9 @@ A
 
 A4
 
+A4
+
 CP
-
-B3
-
-B3
 
 B2
 B2
@@ -1661,12 +1617,15 @@ A
 A1
 B2
 
-A
+A1
+
+SSC
+Berna
 
 A
+A
+A
 
-A
-A
 A
 
 A
@@ -1675,15 +1634,12 @@ A
 
 I
 
-SSC UFP
-Berna
-
-A
-
-A
+fedpol
 
 A
 A
+A
+
 A
 
 A
@@ -1693,11 +1649,9 @@ A
 II
 
 A
+A
+A
 
-A
-
-A
-A
 A
 
 A
@@ -1717,10 +1671,6 @@ A2
 IV
 
 A
-
-A
-
-A
 A
 A
 
@@ -1732,9 +1682,6 @@ A
 A
 
 A
-
-A
-
 A
 
 A
@@ -1748,10 +1695,7 @@ A
 A
 
 A
-
-B4
-
-B4
+A
 
 B4
 B4
@@ -1766,10 +1710,6 @@ B4
 SR/
 UCC/ RSE
 DFGP CSC
-
-B4
-
-B4
 
 B4
 B4
@@ -1790,11 +1730,9 @@ A
 CRA
 
 A
+A
+A
 
-A
-
-A
-A
 A
 
 A
@@ -1813,7 +1751,6 @@ Cittadinanza. Domicilio. Dimora
 
 *
 
-A
 B
 
 B
@@ -1821,19 +1758,8 @@ B
 B
 
 B
-
 B
 B
-B
-
-B
-
-B
-
-B
-
-B
-* B
 
 B
 
@@ -1845,22 +1771,26 @@ B
 * B
 * B
 
+B
+B
+B
+
+* B
+* B
+* B
+
+A
+B
+
+B
+
+* B
+
+B
 * B
 
 B
 
-* B
-
-B
-B
-B
-
-A
-
-A
-
-A
-
 A
 A
 A
@@ -1875,11 +1805,13 @@ A
 
 A
 A
+A
+
+A
+
 A
 
 III
-
-B3
 
 B3
 
@@ -1892,15 +1824,13 @@ A1
 A1
 A1
 
+A1
+
+A1
+
 IV
 
 B
-
-B
-
-B
-
-B
 B
 B
 
@@ -1915,6 +1845,10 @@ B
 
 B
 B
+B
+
+B
+
 B
 
 *
@@ -1929,8 +1863,6 @@ A
 
 A
 
-A
-
 B
 A
 
@@ -1938,11 +1870,9 @@ B
 B
 B
 
-A4
+B
 
-B1
-
-B1
+B
 
 B1
 B1
@@ -1959,6 +1889,10 @@ B1
 
 B1
 B1
+B1
+
+B1
+
 B1
 
 *
@@ -1974,6 +1908,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -1982,8 +1917,6 @@ UFM
 
 *
 
-* B
-* B
 * B
 
 Accesso e campo dati EVA
@@ -2002,13 +1935,12 @@ Professione
 Condizioni d’entrata
 Durata del soggiorno
 richiesta
-Copertura delle spese
-di soggiorno
-Ospite/partner d’affari
-(cognome, indirizzo)
-Dichiarazione di garanzia
-sì/no
 
+3. Documenti di viaggio
+Tipo del documento di
+legittimazione
+Autorità che lo ha
+rilasciato
 Data del rilascio
 Durata di validità
 Numero
@@ -2027,11 +1959,11 @@ A4
 A4
 A4
 
+A4
+
+A4
+
 CP
-
-B3
-
-B3
 
 B3
 B3
@@ -2047,7 +1979,12 @@ B3
 B3
 B3
 
-A4
+B3
+
+B3
+
+SSC
+Berna
 
 A4
 A4
@@ -2060,14 +1997,15 @@ A4
 
 A
 A
+A
+
+A
+
 A
 
 I
 
-SSC UFP
-Berna
-
-A4
+fedpol
 
 A4
 A4
@@ -2080,6 +2018,10 @@ A4
 
 A
 A
+A
+
+A
+
 A
 
 II
@@ -2094,6 +2036,10 @@ A4
 
 A
 A
+A
+
+A
+
 A
 
 III
@@ -2127,29 +2073,35 @@ A
 A
 
 A
+
+A
+
 A
 A
+A
+
+A
+
+A
+
+B4
+B4
+B4
+
+B4
+
+B4
 
 A3
 
 B4
 
 B4
-
 B4
-B4
-B4
-
 B4
 
 B4
 
-A3
-
-B4
-
-B4
-B4
 B4
 
 *
@@ -2158,12 +2110,6 @@ SR/
 UCC/ RSE
 DFGP CSC
 
-A3
-
-B4
-
-B4
-
 B4
 B4
 B4
@@ -2178,6 +2124,10 @@ B4
 
 B4
 B4
+B4
+
+B4
+
 B4
 
 *
@@ -2187,8 +2137,6 @@ DFAE
 CRA
 
 A4
-
-A4
 A4
 
 A4
@@ -2199,6 +2147,10 @@ A4
 
 A
 A
+A
+
+A
+
 A
 
 UFG
@@ -2214,27 +2166,14 @@ COM
 B
 
 B
-B
-
-B
-B
-A
-B
 
 * B
 
-* B
-* B
-
-*
-*
-*
-*
+B
 
 B
-B
-A
-B
+
+* B
 
 B
 
@@ -2244,10 +2183,9 @@ B
 
 B
 
-A
-B
-B
-B
+* B
+
+* B
 
 B
 
@@ -2262,6 +2200,15 @@ B
 
 * B
 
+A
+B
+B
+B
+
+B
+
+B
+
 *
 *
 *
@@ -2270,12 +2217,6 @@ B
 B
 
 A
-A
-A
-A
-
-A
-A
 
 A
 
@@ -2284,6 +2225,12 @@ A
 A
 A
 A
+A
+
+A
+
+A
+
 A
 
 A
@@ -2298,15 +2245,11 @@ III
 
 B3
 
+B3
+
 IV
 
 B
-B
-A
-B
-
-B
-B
 
 B
 
@@ -2314,6 +2257,12 @@ B
 
 B
 B
+B
+
+B
+
+B
+
 B
 
 B
@@ -2330,25 +2279,27 @@ II
 
 A
 
+A
+
+B1
+
+B1
+
+B1
+
 B1
 B1
+B1
+
+B1
+
+B1
+
+B1
+
+B1
+
 A4
-B1
-
-B1
-B1
-
-B1
-
-B1
-
-B1
-B1
-B1
-
-B1
-
-B1
 
 B1
 
@@ -2367,6 +2318,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -2379,6 +2331,12 @@ UFM
 
 Accesso e campo dati EVA
 
+Copertura delle spese
+di soggiorno
+Ospite/partner d’affari
+(cognome, indirizzo)
+Dichiarazione di garanzia
+sì/no
 Garante (cognome,
 indirizzo)
 Data del rilascio della
@@ -2398,36 +2356,17 @@ d’aereo
 Avviso temporaneo di
 trasmissione
 Genere di visto
-Suddivisione del genere
-di visto
-Tipo del visto
-Scopo del visto
-Numero del visto
-Dati complementari
-concernenti il visto
 
 Campi dati RCS
 
 142.215
 
 A4
-A4
-A4
-A4
-
-A4
-A4
 
 A4
 
 CP
 
-B3
-B3
-A3
-B3
-
-B3
 B3
 
 B3
@@ -2445,37 +2384,29 @@ B3
 
 B3
 
-A4
-A4
-A4
-A4
+B3
+
+B3
+
+SSC
+Berna
 
 A4
+
 A4
 
 A4
 
 I
 
-SSC UFP
-Berna
+fedpol
 
 A4
-A4
-A4
-A4
 
-A4
 A4
 
 II
 
-A4
-A4
-A4
-A4
-
-A4
 A4
 
 A4
@@ -2485,29 +2416,26 @@ III
 IV
 
 A
-A
 
-A
+B4
+
+B4
+
+B4
 
 B4
 B4
+B4
+
+B4
+
+B4
+
+B4
+
+B4
+
 A3
-B4
-
-B4
-B4
-
-B4
-
-B4
-
-B4
-B4
-B4
-
-B4
-
-B4
 
 B4
 
@@ -2520,12 +2448,6 @@ UCC/ RSE
 DFGP CSC
 
 B4
-B4
-A3
-B4
-
-B4
-B4
 
 B4
 
@@ -2539,6 +2461,12 @@ B4
 B4
 
 B4
+
+B4
+
+B4
+
+A3
 
 B4
 
@@ -2551,11 +2479,7 @@ DFAE
 CRA
 
 A4
-A4
-A4
-A4
 
-A4
 A4
 
 A4
@@ -2571,6 +2495,8 @@ Cittadinanza. Domicilio. Dimora
 *
 
 B
+
+B
 B
 
 B
@@ -2580,6 +2506,8 @@ B
 B
 B
 B
+
+* B
 
 * B
 * B
@@ -2596,35 +2524,32 @@ A
 B
 B
 
-B
-B
-
-B
-B
-
 A
 B
 B
 
 B
 B
-
-B
-* B
-
-B
-B
-B
-B
-B
-
-B
-
 A
-A
+B
 
+B
+B
 A
-A
+B
+
+*
+*
+*
+*
+
+B
+B
+B
+B
+B
+
+B
 
 A
 A
@@ -2638,6 +2563,13 @@ A
 
 A
 
+A
+A
+
+A
+
+A
+A
 A
 A
 
@@ -2646,23 +2578,11 @@ A
 III
 
 A
-A1
-
-A
-A
-
-A
 B3
 A
 
 IV
 
-B
-B
-
-B
-B
-
 A
 B
 B
@@ -2676,6 +2596,13 @@ B
 B
 
 B
+B
+
+B
+
+B
+B
+A
 B
 
 B
@@ -2684,12 +2611,6 @@ B
 
 II
 
-B
-B
-
-A
-A
-
 A
 B
 A
@@ -2697,8 +2618,6 @@ A
 A
 
 A4
-
-A4
 A4
 
 B1
@@ -2710,6 +2629,13 @@ B1
 B1
 
 B1
+B1
+
+B1
+
+B1
+B1
+A4
 B1
 
 B1
@@ -2727,6 +2653,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -2744,13 +2671,14 @@ Tipo doc. legittimazione
 Data effettiva d’entrata
 Data determinante per il
 domicilio
-Data cambiamento status
-Motivo della data
-determinante
-Data di notificazione
-Autorizzazione valida
-dal/al
 
+Suddivisione del genere
+di visto
+Tipo del visto
+Scopo del visto
+Numero del visto
+Dati complementari
+concernenti il visto
 Numero massimo di giorni
 del soggiorno
 Durata di validità del visto
@@ -2769,14 +2697,19 @@ Campi dati RCS
 Registro centrale degli stranieri
 
 A4
-
-A4
 A4
 
 A4
 A4
 A4
 
+A4
+A4
+
+A4
+
+A4
+A4
 A4
 A4
 
@@ -2784,8 +2717,6 @@ A4
 
 CP
 
-B3
-
 A
 A
 
@@ -2802,7 +2733,15 @@ B3
 
 B3
 
-A
+B3
+B3
+A3
+B3
+
+B3
+
+SSC
+Berna
 
 A
 A
@@ -2814,6 +2753,13 @@ A4
 
 A4
 
+A4
+A4
+
+A4
+
+A4
+A4
 A4
 A4
 
@@ -2821,10 +2767,7 @@ A4
 
 I
 
-SSC UFP
-Berna
-
-A
+fedpol
 
 A
 A
@@ -2837,6 +2780,13 @@ A4
 
 A4
 
+A4
+A4
+
+A4
+
+A4
+A4
 A4
 A4
 
@@ -2845,14 +2795,19 @@ A4
 II
 
 A
-
-A
 A
 
 A4
 A4
 A4
 
+A4
+A4
+
+A4
+
+A4
+A4
 A4
 A4
 
@@ -2867,15 +2822,6 @@ IV
 
 A
 A
-
-A
-A
-
-A
-A
-A
-
-A
 A
 
 A
@@ -2889,8 +2835,6 @@ A
 A
 
 A
-
-A3
 
 B4
 A3
@@ -2901,6 +2845,13 @@ B4
 B4
 
 B4
+B4
+
+B4
+
+B4
+B4
+A3
 B4
 
 B4
@@ -2911,17 +2862,22 @@ SR/
 UCC/ RSE
 DFGP CSC
 
+B4
+B4
+B4
+B4
+B4
+
+B4
+
+B4
+B4
+
+B4
+
+B4
+B4
 A3
-
-B4
-B4
-B4
-B4
-B4
-
-B4
-
-B4
 B4
 
 B4
@@ -2931,19 +2887,12 @@ B4
 DFAE
 
 A
-
-A
-A
-
-A
 A
 A
 
 CRA
 
 A
-
-A
 A
 
 A4
@@ -2954,6 +2903,13 @@ A4
 
 A4
 
+A4
+A4
+
+A4
+
+A4
+A4
 A4
 A4
 
@@ -2971,6 +2927,14 @@ COM
 
 Accesso e campo dati EVA
 
+Data del cambiamento di
+status
+Motivo della data
+determinante
+Data di notificazione
+Autorizzazione valida
+*
+dal/al
 Tipo dell’ammissione
 *
 (codice)
@@ -2992,15 +2956,18 @@ Notifica domanda d’asilo
 (data)
 Data ammissione provvisoria
 N. centro d’accoglienza
-Indicazione su «azione»
-Indicazione «La presente decisione può essere utilizzata
-quale permesso di dimora»
 
 Campi dati RCS
 
 142.215
 
-A
+B
+B
+
+B
+
+B
+B
 
 A
 A
@@ -3009,6 +2976,14 @@ B
 
 B
 B
+
+B
+
+B
+B
+
+B
+B
 B
 B
 
@@ -3019,6 +2994,14 @@ A
 
 A
 A
+
+A
+
+A
+A
+
+A
+
 A
 A
 A
@@ -3026,18 +3009,6 @@ A
 
 A
 A
-
-A
-
-B3
-B3
-B3
-
-B
-B
-
-B
-B
 
 A
 
@@ -3045,23 +3016,37 @@ A1
 A
 
 A
-A
-A
-A
+A1
+
+B3
+B3
 
 B
 
 B
 
 A
+A
+
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+
 A
 
 B3
 
 B
-B
 
-B
 B
 
 A
@@ -3078,8 +3063,6 @@ III
 
 B
 B
-B
-B
 
 B
 
@@ -3095,6 +3078,13 @@ B
 
 B
 A
+
+B
+
+B
+B
+
+B
 
 B
 
@@ -3117,11 +3107,21 @@ A
 
 B
 
-A4
+B
+B
+
+A
+
+A
+
+A
+A
 
 A4
 
 A3
+
+A4
 
 *
 
@@ -3136,6 +3136,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -3144,14 +3145,15 @@ UFM
 
 *
 
+A
+A
+
 A4
 
 A4
 
 CP
 
-A1
-
 A
 A
 
@@ -3160,6 +3162,14 @@ A
 B3
 
 B3
+
+B3
+
+SSC
+Berna
+
+A
+A
 
 A
 
@@ -3169,8 +3179,10 @@ A
 
 I
 
-SSC UFP
-Berna
+fedpol
+
+A
+A
 
 A
 
@@ -3179,6 +3191,9 @@ A
 A
 
 II
+
+A
+A
 
 A
 
@@ -3194,6 +3209,26 @@ A
 IV
 
 A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 A
 A
@@ -3212,18 +3247,13 @@ A
 
 A
 A
-A
-A
-
-A
-A
 
 A
 
 A
-A
 
-A
+A3
+
 A3
 
 A3
@@ -3233,6 +3263,8 @@ A3
 SR/
 UCC/ RSE
 DFGP CSC
+
+A3
 
 A3
 
@@ -3251,6 +3283,12 @@ A
 
 A
 
+A
+
+A
+
+A
+
 CRA
 
 A
@@ -3265,171 +3303,7 @@ COM
 
 Cittadinanza. Domicilio. Dimora
 
-A
-A
-B
-A
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-A
-B
-A
-B
-B
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-7. Attività lucrativa
-Attività esercitata
-Posizione professionale
-Inizio e fine dell’impiego
-Paese di lavoro
-Attività lucrativa secondaria
-
 21
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-
-III
-
-B3
-B3
-B3
-A
-B3
-
-IV
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-B
-
-*
-
-II
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-B
-A
-A
-A
-A
-
-B
-
-B
-
-B1
-
-*
-
-OCF
-
-I
-
-UCL
-
-PS
-
-*
-
-Partner dell’UFM
-*
-
-*
-
-UFM
-
-*
 
 6. Decisioni preliminari
 in funzione del mercato
@@ -3452,169 +3326,72 @@ Stato del trattamento
 Motivazione
 Referenze della ditta
 
-Campi dati RCS
+B
 
-Registro centrale degli stranieri
+B
 
-A4
+A
+A
+B
+A
+B
+B
+B
 
-CP
+B
 
-B2
+B
+B
+B
+
+B
+
+B
+
+A
+A
+B
+A
+B
+B
+B
+
+B
+
+B
+B
+B
 
 A
 
-I
+B
+B
+B
 
-SSC UFP
-Berna
+B
+
+B
+B
+B
 
 A
+A
+A
 
-II
+A
 
 A
 
 III
 
-A2
+B3
 
 IV
 
 A
 A
 A
-A
-A
 
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-B4
-
-*
-
-SR/
-UCC/ RSE
-DFGP CSC
-
-B4
-
-*
-
-DFAE
-
-A
-A
-
-A
-A
-
-CRA
-
-A
-
-UFG
-
-A5
-A5
-A5
-
-COM
-
-142.215
-
-22
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-8. Aziende
-N. RIS
-Nome della ditta
-Indirizzo
-Agglomerazione
-Gruppo economico
-Comune di lavoro
-Notificato all’UST
-Ultima mutazione (utente, data)
-Paese (codice)
-N. collettivo delle aziende
-Effettivo mass. ballerine
-per impresa
-
-9. Misure d’allontanamento
-e di respingimento
-Data di notificazione
-Valevole dal
-Valevole fino
-Abrogato il
-Motivazione
-Ramo economico
-Domanda del
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-A
-A
-B
-B
-B
-
-B
 A
 
 A
@@ -3626,63 +3403,8 @@ A
 A
 
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
-A
-
-III
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-B3
-B3
-
-A
-
-IV
 
 B
-B
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-A
-A
-B
-B
-A
 
 B
 B
@@ -3692,29 +3414,23 @@ B
 II
 
 A
-B
-B
-B
-B
-B
+A
+A
+
+A
+
 A
 A
 B
-B
+A
+A
+A
 A
 
 B
+
 B
 
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-
-A4
 A4
 
 *
@@ -3730,6 +3446,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -3738,66 +3455,48 @@ UFM
 
 *
 
-N. ore di lavoro settimanali
-Luogo di distacco (NAP)
+Indicazione su «azione»
+A
+Indicazione «La presente
+A
+decisione può essere utilizzata
+quale permesso di dimora»
 
 Campi dati RCS
 
-142.215
+Registro centrale degli stranieri
 
-A4
 A4
 
 CP
 
-B2
-B2
-B2
-B2
-B2
-B2
-B2
-
-A1
 A1
 
-A
-
-A
-A
-
-I
-
-SSC UFP
+SSC
 Berna
 
 A
 
-A
+I
+
+fedpol
+
 A
 
 II
 
 A
 
-A
-A
-
 III
-
-A2
-A2
-A2
-A2
-A2
-A2
 
 IV
 
 A
 A
 A
+
 A
+
 A
 A
 A
@@ -3805,25 +3504,9 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
 
 A
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 
 A
@@ -3837,25 +3520,337 @@ DFGP CSC
 
 DFAE
 
+CRA
+
+A
+
+UFG
+
+COM
+
+142.215
+
+22
+
+8. Aziende
+N. RIS
+Nome della ditta
+Indirizzo
+Agglomerazione
+Gruppo economico
+Comune di lavoro
+Notificato all’UST
+Ultima mutazione (utente,
+data)
+Paese (codice)
+N. collettivo delle aziende
+Effettivo mass. ballerine
+per impresa
+
+7. Attività lucrativa
+Attività esercitata
+Posizione professionale
+Inizio e fine dell’impiego
+Paese di lavoro
+Attività lucrativa secondaria
+N. ore di lavoro settimanali
+Luogo di distacco (NAP)
+Stato della procedura di
+notifica
+
+Campi dati RCS
+
+142.215
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+III
+
+B3
+B3
+
+A
+B3
+B3
+B3
+B3
+B3
+A
+A
+
+B3
+B3
+B3
+A
+B3
+A
+
+IV
+
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+*
+
+II
+
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A4
+A4
+
+A
+
+A
+
+A4
+A4
+
+A4
+
+CP
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+
+*
+
+*
+
+UFM
+
+*
+
+A1
+A1
+
+B2
+
+SSC
+Berna
+
+A
+A
+
+A
+
+A
+
+I
+
+fedpol
+
+A
+A
+
+A
+
+A
+
+II
+
+A
+A
+
+A
+
+A
+
+III
+
+A
+
+A2
+
+IV
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B4
+
+*
+
+SR/
+UCC/ RSE
+DFGP CSC
+
+B4
+
+*
+
+DFAE
+
 A
 
 A
 A
 A
 
+A
+A
+A
+
+A
 A
 
 CRA
 
 A
-
 A
+
 A
 
 UFG
 
 A5
 A5
+
 A5
 A5
 A5
@@ -3865,6 +3860,10 @@ A5
 A5
 A5
 
+A5
+
+A5
+A5
 A5
 
 COM
@@ -3875,26 +3874,164 @@ Cittadinanza. Domicilio. Dimora
 
 *
 
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+III
+
+A1
+A1
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+IV
+
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+*
+
+II
+
+A
+A
+
+B1
+B1
+
+B2
+B2
+B2
+B2
+
+B2
+B2
+B2
+B2
+B2
+B2
+B2
+B2
+B2
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+
+*
+
+*
+
+UFM
+
+*
+
+* B
+* B
+
 Accesso e campo dati EVA
 
 10. Rapporto di controllo
 alla frontiera
 N. posto di confine
-*
 Designazione posto
-*
 di confine/funzionario
-Luogo del passaggio
-di frontiera
-Entrata/partenza/sul terreno
-Mezzi di trasporto
-Motivazione
-Motivo del trattenimento
-Passaggio di frontiera
-osservato da/non osservato
-Fatti
-Osservazioni interne
 
+9. Misure d’allontanamento
+e di respingimento
+Data di notificazione
+Valevole dal
+Valevole fino
+Abrogato il
+Motivazione
+Ramo economico
+Domanda del
 Termine di partenza
 Proroga del termine
 di partenza fino
@@ -3908,179 +4045,16 @@ Campi dati RCS
 
 Registro centrale degli stranieri
 
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-III
-
-A
-A
-
-A
-
 A1
 A1
 
 A
-A
-A
-A
 
 A
 A
-
-IV
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-
-*
-
-II
-
-A
-A
-
-B1
-B1
-
-B1
-B1
-B1
-B1
-B1
-
-B1
-
-B1
-B1
-
-B2
-B2
-B2
-B2
-
-B2
-B2
-
-*
-
-OCF
-
-I
-
-UCL
-
-PS
-
-*
-
-Partner dell’UFM
-*
-
-*
-
-UFM
-
-*
-
-A1
-A1
-
-A1
-
-A1
-A1
 
 CP
 
-A1
-A1
-
-A1
-
 A
 A
 
@@ -4091,31 +4065,40 @@ B2
 
 B2
 B2
+B2
+B2
+B2
+B2
+B2
+B2
+B2
 
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-I
-
-SSC UFP
+SSC
 Berna
 
 A
 A
 
 A
+A
+A
 
+A
+A
+
+A
+
+A
+A
+
+I
+
+fedpol
+
+A
+A
+
+A
 A
 A
 
@@ -4131,7 +4114,6 @@ A
 A
 
 A
-
 A
 A
 
@@ -4143,24 +4125,34 @@ A
 
 III
 
+A
+
+A2
+A2
+A2
+A2
+A2
+A2
+
 IV
 
 A
 A
 
 A
-
-A
-A
-
-A
 A
 A
 A
 
 A
 A
-
+A
+A
+A
+A
+A
+A
+A
 A
 A
 
@@ -4186,14 +4178,11 @@ A
 A
 
 A
-
-A
 A
 
 A
 A
 
-A
 A
 
 UFG
@@ -4208,7 +4197,54 @@ COM
 
 Accesso e campo dati EVA
 
+Luogo del passaggio
+di frontiera
+Entrata/partenza/sul terreno
+Mezzi di trasporto
+Motivazione
+Motivo del trattenimento
+Passaggio di frontiera
+osservato da/non osservato
+Fatti
+Osservazioni interne
+Descrizione della
+falsificazione
+Data e ora del
+*
+respingimento
+Stesura rapporto di polizia
+(sì/no)
+Motivi del respingimento *
+(codice)
+Data e ora della consegna
+dell’interessato alla polizia
+
+Campi dati RCS
+
+142.215
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
 B
+
 B
 B
 B
@@ -4220,37 +4256,254 @@ B
 B
 
 B
+
 B
+
+B
+
 B
 
 A
 
 A
 
-B
-B
-B
-B
-B
-B
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+III
+
+A
+
+A1
+
+A
+
+A1
+
+A
+A
+
+A
+
+IV
 
 A
 
 A
 
-B
-B
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+*
+
+II
+
+B1
+
+B1
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+B1
+B1
+B1
+B1
+B1
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+
+*
+
+*
+
+UFM
+
+*
+
+A1
+
+A1
+
+A1
+
+A1
+
+A1
+A1
+
+A1
+
+CP
+
+A1
+
+A
+
+A1
+
+A
+
+A1
+A1
+
+A1
+
+SSC
+Berna
 
 A
 
 A
 
-B
-B
+A
+
+A
+
+A
+A
+
+A
+
+I
+
+fedpol
 
 A
 
 A
+
+A
+
+A
+
+A
+A
+
+A
+
+II
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+III
+
+IV
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A3
+
+A3
+
+*
+
+SR/
+UCC/ RSE
+DFGP CSC
+
+A3
+
+A3
+
+*
+
+DFAE
+
+CRA
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+UFG
+
+COM
+
+Cittadinanza. Domicilio. Dimora
+
+25
+
+12. Domande d’indirizzi
+Richiedente
+(cognome/ indirizzo: soltanto
+per conteggio finale tasse)
 
 11. Osservazioni strutturate
 Data del matrimonio
@@ -4266,44 +4519,27 @@ all’estero
 Decisione del … è abrogata
 Incarto precedente: cfr. n. rif.
 Codici d’osservazione
+Codici d’osservazione
+valevoli dal/al
+Collaboratore
+Utente
+Data della mutazione
 
-A
+Campi dati RCS
 
-A
-A
+Registro centrale degli stranieri
+
+B
+B
+B
+B
+B
 B
 
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A1
-
-A
-
-A1
+B
+B
+B
+B
 
 B
 B
@@ -4318,46 +4554,94 @@ B
 
 B
 B
+B
+B
 
+B
+B
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+B
+B
+
+A
+A
+B
+B
+
+A
+A
+A
+A
+A
 A
 
 A
+A
 
+III
+
+A
+A
 A
 
 A
-
+A
+A
 A
 
-*
+A
+A
+A
+A
+A
+A
 
+A
 A
 
 IV
 
-Descrizione della
 B
-falsificazione
-Data e ora del
-* B
-respingimento
-Stesura rapporto di polizia
 B
-(sì/no)
-Motivi del respingimento
-* B
-(codice)
-Data e ora della consegna
 B
-dell’interessato alla polizia
 
-III
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+
+*
 
 II
 
+A
+A
+A
+
 B
 B
 A
+A
 
 A
 B
@@ -4368,16 +4652,6 @@ A
 
 A
 A
-
-B1
-
-B1
-
-B1
-
-B1
-
-B1
 
 *
 
@@ -4392,6 +4666,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -4400,58 +4675,14 @@ UFM
 
 *
 
-Campi dati RCS
-
-142.215
-
-A1
-
-A1
-
-A1
-
-A1
-
 CP
 
-A1
-
-A
-
-A1
-
-A
-
-A
-
-A
-
-A
-
-A
-
+SSC
+Berna
 I
 
-SSC UFP
-Berna
-
-A
-
-A
-
-A
-
-A
-
+fedpol
 II
-
-A
-
-A
-
-A
-
-A
 
 III
 
@@ -4465,22 +4696,6 @@ A
 A
 A
 A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
 
 A
 A
@@ -4492,63 +4707,94 @@ A
 A
 A
 
-A3
+A
+A
 
-A3
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
 
 *
 
 SR/
 UCC/ RSE
 DFGP CSC
-
-A3
-
-A3
-
 *
 
 DFAE
 
 CRA
 
-A
-
-A
-
-A
-
-A
-
 UFG
 
 COM
 
-Cittadinanza. Domicilio. Dimora
+142.215
 
-25
+26
 
 *
+**
+
+B
+
+B
+B
+
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+
+A
+
+** B
+A
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 Accesso e campo dati EVA
+Accesso e campo dati EPOS
 
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
+15. Gestione dei fascicoli
+N. fascicolo EPOS
+N. fascicolo AUPER
+N. rif. cantonale
+N. rif. comunale
 
 14. Protocollo delle
 mutazioni
@@ -4557,7 +4803,31 @@ Utente
 Data della mutazione
 Data dell’evento
 Data allestimento del doc.
+Autorità decisionale e autorità
+richiedente
+Tipo di decisione
+A
+A
+A
+A
+A
+A
 
+A
+B3
+A
+A
+
+A
+
+A
+B
+B
+B
+
+A
+
+A
 A
 A
 A
@@ -4569,24 +4839,6 @@ B
 B
 
 B
-B
-B
-
-B
-
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
 
 *
 
@@ -4594,27 +4846,7 @@ B
 
 A
 
-B
-B
-B
-
-B
-
 IV
-
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
 
 B
 
@@ -4624,6 +4856,14 @@ III
 
 II
 
+B
+A
+
+A
+
+A
+
+A
 A
 A
 A
@@ -4635,11 +4875,12 @@ B
 B
 
 A
-A
-A
 
 A
 
+A
+
+A
 A
 A
 A
@@ -4661,6 +4902,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -4679,284 +4921,6 @@ del lavoro
 Saldo cassa
 B
 
-12. Domande d’indirizzi
-Richiedente
-(cognome/ indirizzo: soltanto
-per conteggio finale tasse)
-
-Codici d’osservazione
-valevoli dal/al
-Collaboratore
-Utente
-Data della mutazione
-
-Campi dati RCS
-
-Registro centrale degli stranieri
-
-CP
-
-B3
-
-I
-
-SSC UFP
-Berna
-II
-
-III
-
-IV
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A3
-A3
-A3
-A3
-A3
-
-B4
-
-*
-
-SR/
-UCC/ RSE
-DFGP CSC
-
-A3
-A3
-A3
-A3
-A3
-
-B4
-
-*
-
-DFAE
-
-CRA
-
-UFG
-
-COM
-
-142.215
-
-26
-
-**
-
-B
-B
-B
-
-B
-B
-B
-
-B
-A
-B
-B
-B
-A
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-A
-B
-B
-
-B
-B
-A
-A
-
-B
-B
-A
-A
-
-B
-B
-B
-B
-B
-A
-B
-B
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-A
-B
-B
-B
-
-A
-
-A
-
-III
-
-A
-B3
-A
-A
-A
-
-A
-
-A
-
-IV
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-B
-B
-B
-B
-
-A
-
-A
-
-*
-
-II
-
-B
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-*
-
-OCF
-
-I
-
-UCL
-
-PS
-
-*
-
-Partner dell’UFM
-*
-
-*
-
-UFM
-
-*
-
-Accesso e campo dati EPOS
-
-15. Gestione dei fascicoli
-N. fascicolo EPOS
-**
-N. fascicolo AUPER
-N. rif. cantonale
-N. rif. comunale
-Fascicolo (ubicazine/
-data/ora dalle-alle)
-Collaboratore responsabile
-Categoria documento
-**
-Denominazione fascicolo **
-Data del documento
-**
-Data di annullamento
-**
-Detentore del fascicolo
-**
-Sigla del collaboratore
-**
-Cognome del
-**
-collaboratore
-Nome del collaboratore
-**
-Identificazione
-**
-Data di apertura
-**
-Data di riservazione
-(dal … al …)
-
-Autorità decisionale e autorità
-richiedente
-Tipo di decisione
-
 Campi dati RCS
 
 142.215
@@ -4976,6 +4940,11 @@ A
 
 A1
 
+B3
+
+SSC
+Berna
+
 A
 
 A
@@ -4984,8 +4953,7 @@ A
 
 I
 
-SSC UFP
-Berna
+fedpol
 
 A
 
@@ -5012,22 +4980,6 @@ IV
 
 A
 A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
 
 A
 
@@ -5036,11 +4988,22 @@ A
 A
 A
 A
+A
+A
+A
 
+A
 A
 
 A
 
+A
+
+A
+A
+A
+A
+A
 A
 
 A3
@@ -5050,6 +5013,13 @@ A3
 A3
 
 A3
+A3
+A3
+A3
+A3
+A3
+
+B4
 
 *
 
@@ -5064,6 +5034,13 @@ A3
 A3
 
 A3
+A3
+A3
+A3
+A3
+A3
+
+B4
 
 *
 
@@ -5090,21 +5067,41 @@ Cittadinanza. Domicilio. Dimora
 
 27
 
-*
-
-**
-**
-**
-**
 **
 
+B
+
+B
 A
+B
+B
+B
 A
+B
+B
+
+B
+B
+B
+B
+
 A
+B
+B
 A
 A
 
+B
+
+B
+B
+B
+B
+B
 A
+B
+B
+
 B
 B
 A
@@ -5115,8 +5112,32 @@ A
 A
 A
 A
+
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+
+B
+B
+B
+B
+B
+A
+B
+B
+
+B
 
 III
+
+A
 
 IV
 
@@ -5126,9 +5147,28 @@ A
 A
 A
 
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+
 *
 
 II
+
+A
+
+A
 
 *
 
@@ -5143,6 +5183,7 @@ PS
 *
 
 Partner dell’UFM
+
 *
 
 *
@@ -5153,24 +5194,68 @@ UFM
 
 Accesso e campo dati EPOS
 
+Fascicolo (ubicazine/
+data/ora dalle-alle)
+Collaboratore responsabile
+Categoria documento
+**
+Denominazione fascicolo **
+Data del documento
+**
+Data di annullamento
+**
+Detentore del fascicolo
+**
+Sigla del collaboratore
+**
+Cognome del
+**
+collaboratore
+Nome del collaboratore
+**
+Identificazione
+**
+Data di apertura
+**
+Data di riservazione
+(dal … al …)
 N. di riservazioni
+**
 Qualifica
+**
 Accesso fino al
+**
 Classificatore
+**
 Pagine
+**
 
 Campi dati RCS
 
 Registro centrale degli stranieri
 
+A
+
 CP
+
+SSC
+Berna
+
+A
+
 I
 
-SSC UFP
-Berna
+fedpol
+
+A
+
 II
 
+A
+
 III
+
+A
 
 IV
 
@@ -5178,6 +5263,23 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
 A
 
 *
@@ -5197,8 +5299,8 @@ COM
 
 142.215
 
-28
-
 142.215
+
+28
 
 Cittadinanza. Domicilio. Dimora
