@@ -5,24 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20000101-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-291
-
-¶
-
 Bundesgesetz
 über das Internationale Privatrecht
+
+291
+
 (IPRG)
-vom 18. Dezember 1987 (Stand am 16. März 1999)
+vom 18. Dezember 1987 (Stand am 3. Juni 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten und auf
-Artikel 64 der Bundesverfassung1,
-nach Einsicht in eine Botschaft des Bundesrates vom 10. November 19822
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
+und auf Artikel 64 der Bundesverfassung2,
+nach Einsicht in eine Botschaft des Bundesrates vom 10. November 19823,4
 beschliesst:
 
 1. Kapitel: Gemeinsame Bestimmungen
@@ -53,19 +52,19 @@ die Schiedsgerichtsbarkeit.
 
 2 Völkerrechtliche Verträge sind vorbehalten.
 
-2. Abschnitt: Zuständigkeit
-Art. 2
-I. Im allgemeinen
-
-Sieht dieses Gesetz keine besondere Zuständigkeit vor, so sind die
-schweizerischen Gerichte oder Behörden am Wohnsitz des Beklagten
-zuständig.
-
 AS 1988 1776
 1
-SR 101
+Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der neuen
+Bundesverfassung vom 18. April 1999 (SR 101).
 2
+[BS 1 3]. Dieser Bestimmung entspricht Art. 122 der neuen Bundesverfassung vom
+18. April 1999 (SR 101).
+3
 BBl 1983 I 263
+4
+Fassung gemäss Anhang Ziff. 1 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
+(SR 823.20).
 
 1
 
@@ -73,20 +72,26 @@ BBl 1983 I 263
 
 Internationales Privatrecht
 
+2. Abschnitt: Zuständigkeit
+Art. 2
+I. Im allgemeinen
+
+Sieht dieses Gesetz keine besondere Zuständigkeit vor, so sind die
+schweizerischen Gerichte oder Behörden am Wohnsitz des Beklagten zuständig.
 Art. 3
+
 II. Notzuständigkeit
 
-Sieht dieses Gesetz keine Zuständigkeit in der Schweiz vor und ist ein
-Verfahren im Ausland nicht möglich oder unzumutbar, so sind die
-schweizerischen Gerichte oder Behörden am Ort zuständig, mit dem
-der Sachverhalt einen genügenden Zusammenhang aufweist.
+Sieht dieses Gesetz keine Zuständigkeit in der Schweiz vor und ist
+ein Verfahren im Ausland nicht möglich oder unzumutbar, so sind
+die schweizerischen Gerichte oder Behörden am Ort zuständig, mit
+dem der Sachverhalt einen genügenden Zusammenhang aufweist.
 Art. 4
 
 III. Arrestprosequierung
 
-Sieht dieses Gesetz keine andere Zuständigkeit in der Schweiz vor, so
-kann die Klage auf Prosequierung des Arrestes am schweizerischen
-Arrestort erhoben werden.
+Sieht dieses Gesetz keine andere Zuständigkeit in der Schweiz vor,
+so kann die Klage auf Prosequierung des Arrestes am schweizerischen Arrestort erhoben werden.
 Art. 5
 
 IV. Gerichtsstandsvereinbarung
@@ -94,8 +99,8 @@ IV. Gerichtsstandsvereinbarung
 1 Für einen bestehenden oder für einen zukünftigen Rechtsstreit über
 
 vermögensrechtliche Ansprüche aus einem bestimmten Rechtsverhältnis können die Parteien einen Gerichtsstand vereinbaren. Die
-Vereinbarung kann schriftlich, durch Telegramm, Telex, Telefax oder
-in einer anderen Form der Übermittlung, die den Nachweis der
+Vereinbarung kann schriftlich, durch Telegramm, Telex, Telefax
+oder in einer anderen Form der Übermittlung, die den Nachweis der
 Vereinbarung durch Text ermöglicht, erfolgen. Geht aus der Vereinbarung nichts anderes hervor, so ist das vereinbarte Gericht ausschliesslich zuständig.
 2 Die Gerichtsstandsvereinbarung ist unwirksam, wenn einer Partei
 
@@ -104,7 +109,8 @@ ein Gerichtsstand des schweizerischen Rechts missbräuchlich entzogen wird.
 
 a.
 
-wenn eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung im Kanton des vereinbarten Gerichts hat, oder
+wenn eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung im Kanton des vereinbarten
+Gerichts hat, oder
 
 b.
 
@@ -113,23 +119,25 @@ wenn nach diesem Gesetz auf den Streitgegenstand schweizerisches Recht anzuwende
 Art. 6
 V. Einlassung
 
-In vermögensrechtlichen Streitigkeiten begründet die vorbehaltlose
-Einlassung die Zuständigkeit des angerufenen schweizerischen Gerichtes, sofern dieses nach Artikel 5 Absatz 3 seine Zuständigkeit
-nicht ablehnen kann.
-Art. 7
-
-VI. Schiedsvereinbarung
-
-Haben die Parteien über eine schiedsfähige Streitsache eine Schiedsvereinbarung getroffen, so lehnt das angerufene schweizerische Gericht seine Zuständigkeit ab, es sei denn:
-a.
-
 2
 
-der Beklagte habe sich vorbehaltlos auf das Verfahren eingelassen;
+In vermögensrechtlichen Streitigkeiten begründet die vorbehaltlose
+Einlassung die Zuständigkeit des angerufenen schweizerischen
+Gerichtes, sofern dieses nach Artikel 5 Absatz 3 seine Zuständigkeit
+nicht ablehnen kann.
 
 291
 
 Bundesgesetz
+
+Art. 7
+VI. Schiedsvereinbarung
+
+Haben die Parteien über eine schiedsfähige Streitsache eine Schiedsvereinbarung getroffen, so lehnt das angerufene schweizerische
+Gericht seine Zuständigkeit ab, es sei denn:
+a.
+
+der Beklagte habe sich vorbehaltlos auf das Verfahren eingelassen;
 
 b.
 
@@ -160,45 +168,50 @@ die in der Schweiz anerkennbar ist.
 
 worden ist, ist der Zeitpunkt der ersten, für die Klageeinleitung notwendigen Verfahrenshandlung massgebend. Als solche genügt die
 Einleitung des Sühneverfahrens.
-3 Das schweizerische Gericht weist die Klage zurück, sobald ihm eine
+3 Das schweizerische Gericht weist die Klage zurück, sobald ihm
 
-ausländische Entscheidung vorgelegt wird, die in der Schweiz anerkannt werden kann.
+eine ausländische Entscheidung vorgelegt wird, die in der Schweiz
+anerkannt werden kann.
 Art. 10
 IX. Vorsorgliche
 Massnahmen
 
 Die schweizerischen Gerichte oder Behörden können vorsorgliche
-Massnahmen treffen, auch wenn sie für die Entscheidung in der Sache
-selbst nicht zuständig sind.
-Art. 11
+Massnahmen treffen, auch wenn sie für die Entscheidung in der
+Sache selbst nicht zuständig sind.
 
 X. Rechtshilfehandlungen
 
 1 Rechtshilfehandlungen werden in der Schweiz nach dem Recht des
 
+Art. 11
 Kantons durchgeführt, in dem sie vorgenommen werden.
 2 Auf Begehren der ersuchenden Behörde können auch ausländische
 
 Verfahrensformen angewendet oder berücksichtigt werden, wenn es
-für die Durchsetzung eines Rechtsanspruchs im Ausland notwendig
-ist und nicht wichtige Gründe auf Seiten des Betroffenen entgegenstehen.
-3 Die
 
-schweizerischen Gerichte oder Behörden können Urkunden
-nach einer Form des ausländischen Rechts ausstellen oder einem Gesuchsteller die eidesstattliche Erklärung abnehmen, wenn eine Form
-nach schweizerischem Recht im Ausland nicht anerkannt wird und
 3
 
 291
 
 Internationales Privatrecht
 
-deshalb ein schützenswerter Rechtsanspruch dort nicht durchgesetzt
-werden könnte.
+für die Durchsetzung eines Rechtsanspruchs im Ausland notwendig
+ist und nicht wichtige Gründe auf Seiten des Betroffenen entgegenstehen.
+3 Die
+
+schweizerischen Gerichte oder Behörden können Urkunden
+nach einer Form des ausländischen Rechts ausstellen oder einem
+Gesuchsteller die eidesstattliche Erklärung abnehmen, wenn eine
+Form nach schweizerischem Recht im Ausland nicht anerkannt wird
+und deshalb ein schützenswerter Rechtsanspruch dort nicht durchgesetzt werden könnte.
 Art. 12
+
 XI. Fristen
 
-Hat eine Person im Ausland vor schweizerischen Gerichten oder Behörden eine Frist zu wahren, so genügt es für die Wahrung von Fristen, wenn die Eingabe am letzten Tag der Frist bei einer schweizerischen diplomatischen oder konsularischen Vertretung eintrifft.
+Hat eine Person im Ausland vor schweizerischen Gerichten oder
+Behörden eine Frist zu wahren, so genügt es für die Wahrung von
+Fristen, wenn die Eingabe am letzten Tag der Frist bei einer schweizerischen diplomatischen oder konsularischen Vertretung eintrifft.
 
 3. Abschnitt: Anwendbares Recht
 Art. 13
@@ -206,7 +219,9 @@ I. Umfang der
 Verweisung
 
 Die Verweisung dieses Gesetzes auf ein ausländisches Recht umfasst
-alle Bestimmungen, die nach diesem Recht auf den Sachverhalt anwendbar sind. Die Anwendbarkeit einer Bestimmung des ausländischen Rechts ist nicht allein dadurch ausgeschlossen, dass ihr ein öffentlichrechtlicher Charakter zugeschrieben wird.
+alle Bestimmungen, die nach diesem Recht auf den Sachverhalt
+anwendbar sind. Die Anwendbarkeit einer Bestimmung des ausländischen Rechts ist nicht allein dadurch ausgeschlossen, dass ihr ein
+öffentlichrechtlicher Charakter zugeschrieben wird.
 Art. 14
 
 II. Rück- und
@@ -229,6 +244,13 @@ anderen Recht jedoch in viel engerem Zusammenhang steht.
 2 Diese Bestimmung ist nicht anwendbar, wenn eine Rechtswahl vor-
 
 liegt.
+
+4
+
+291
+
+Bundesgesetz
+
 Art. 16
 IV. Feststellung
 ausländischen
@@ -242,12 +264,6 @@ den Parteien überbunden werden.
 2 Ist der Inhalt des anzuwendenden ausländischen Rechts nicht fest-
 
 stellbar, so ist schweizerisches Recht anzuwenden.
-4
-
-291
-
-Bundesgesetz
-
 Art. 17
 V. Vorbehaltsklausel
 
@@ -264,13 +280,13 @@ Rechts
 Vorbehalten bleiben Bestimmungen des schweizerischen Rechts, die
 wegen ihres besonderen Zweckes, unabhängig von dem durch dieses
 Gesetz bezeichneten Recht, zwingend anzuwenden sind.
-Art. 19
 
 VII. Berücksichtigung zwingender Bestimmungen eines ausländischen
 Rechts
 
 1 Anstelle des Rechts, das durch dieses Gesetz bezeichnet wird, kann
 
+Art. 19
 die Bestimmung eines andern Rechts, die zwingend angewandt sein
 will, berücksichtigt werden, wenn nach schweizerischer Rechtsauffassung schützenswerte und offensichtlich überwiegende Interessen
 einer Partei es gebieten und der Sachverhalt mit jenem Recht einen
@@ -282,8 +298,12 @@ nach schweizerischer Rechtsauffassung sachgerechte Entscheidung.
 
 4. Abschnitt: Wohnsitz, Sitz und Staatsangehörigkeit
 Art. 20
-I. Wohnsitz, gewöhnlicher Aufenthalt und Niederlassung einer
-natürlichen Person
+I. Wohnsitz,
+gewöhnlicher
+Aufenthalt und
+Niederlassung
+einer natürlichen
+Person
 
 1 Im Sinne dieses Gesetzes hat eine natürliche Person:
 
@@ -294,21 +314,12 @@ dauernden Verbleibens aufhält;
 
 b.
 
-ihren gewöhnlichen Aufenthalt in dem Staat, in dem sie während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein
-befristet ist;
+ihren gewöhnlichen Aufenthalt in dem Staat, in dem sie während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist;
 
 c.
 
 ihre Niederlassung in dem Staat, in dem sich der Mittelpunkt
 ihrer geschäftlichen Tätigkeit befindet.
-
-2 Niemand kann an mehreren Orten zugleich Wohnsitz haben. Hat ei-
-
-ne Person nirgends einen Wohnsitz, so tritt der gewöhnliche Aufenthalt an die Stelle des Wohnsitzes. Die Bestimmungen des Zivilgesetzbuches3 über Wohnsitz und Aufenthalt sind nicht anwendbar.
-
-3
-
-SR 210
 
 5
 
@@ -316,15 +327,20 @@ SR 210
 
 Internationales Privatrecht
 
+2 Niemand kann an mehreren Orten zugleich Wohnsitz haben. Hat
+
+eine Person nirgends einen Wohnsitz, so tritt der gewöhnliche Aufenthalt an die Stelle des Wohnsitzes. Die Bestimmungen des Zivilgesetzbuches5 über Wohnsitz und Aufenthalt sind nicht anwendbar.
 Art. 21
-II. Sitz und Niederlassung von
-Gesellschaften
+II. Sitz und
+Niederlassung
+von Gesellschaften
 
 1 Bei Gesellschaften gilt der Sitz als Wohnsitz.
 2 Als Sitz einer Gesellschaft gilt der in den Statuten oder im Gesell-
 
-schaftsvertrag bezeichnete Ort. Fehlt eine solche Bezeichnung, so gilt
-als Sitz der Ort, an dem die Gesellschaft tatsächlich verwaltet wird.
+schaftsvertrag bezeichnete Ort. Fehlt eine solche Bezeichnung, so
+gilt als Sitz der Ort, an dem die Gesellschaft tatsächlich verwaltet
+wird.
 3 Die Niederlassung einer Gesellschaft befindet sich in dem Staat, in
 
 dem sie ihren Sitz oder eine Zweigniederlassung hat.
@@ -332,51 +348,55 @@ Art. 22
 III. Staatsangehörigkeit
 
 Die Staatsangehörigkeit einer natürlichen Person bestimmt sich nach
-dem Recht des Staates, zu dem die Staatsangehörigkeit in Frage steht.
-Art. 23
+dem Recht des Staates, zu dem die Staatsangehörigkeit in Frage
+steht.
 
 IV. Mehrfache
 Staatsangehörigkeit
 
 1 Besitzt eine Person neben der schweizerischen eine andere Staats-
 
-angehörigkeit, so ist für die Begründung eines Heimatgerichtsstandes
-ausschliesslich die schweizerische Staatsangehörigkeit massgebend.
+Art. 23
+angehörigkeit, so ist für die Begründung eines Heimatgerichtsstandes ausschliesslich die schweizerische Staatsangehörigkeit massgebend.
 2 Besitzt eine Person mehrere Staatsangehörigkeiten, so ist, soweit
 
 dieses Gesetz nichts anderes vorsieht, für die Bestimmung des anwendbaren Rechts die Angehörigkeit zu dem Staat massgebend, mit
 dem die Person am engsten verbunden ist.
-3 Ist die Staatsangehörigkeit einer Person Voraussetzung für die An-
+3 Ist
 
-erkennung einer ausländischen Entscheidung in der Schweiz, so genügt die Beachtung einer ihrer Staatsangehörigkeiten.
+die Staatsangehörigkeit einer Person Voraussetzung für die
+Anerkennung einer ausländischen Entscheidung in der Schweiz, so
+genügt die Beachtung einer ihrer Staatsangehörigkeiten.
 Art. 24
+
 V. Staatenlose
 und Flüchtlinge
 
-1 Eine Person gilt als staatenlos, wenn ihr diese Eigenschaft im Sinne
-
-des New Yorker Übereinkommens vom 28. September 19544 über die
-Rechtsstellung der Staatenlosen zukommt oder wenn ihre Beziehung
-zum Heimatstaat so gelockert ist, dass dies einer Staatenlosigkeit
-gleichkommt.
-2 Eine Person gilt als Flüchtling, wenn ihr diese Eigenschaft im Sinne
-
-des Asylgesetzes vom 5. Oktober 19795 zukommt.
-3 Ist dieses Gesetz auf Staatenlose oder Flüchtlinge anzuwenden, so
-
-gilt der Wohnsitz an Stelle der Staatsangehörigkeit.
-
-4
 5
+6
 
 6
 
+1 Eine Person gilt als staatenlos, wenn ihr diese Eigenschaft im Sinne
+
+des New Yorker Übereinkommens vom 28. September 19546 über
+die Rechtsstellung der Staatenlosen zukommt oder wenn ihre Beziehung zum Heimatstaat so gelockert ist, dass dies einer Staatenlosigkeit gleichkommt.
+
+SR 210
 SR 0.142.40
-SR 142.31
 
 291
 
 Bundesgesetz
+
+2 Eine
+
+Person gilt als Flüchtling, wenn ihr diese Eigenschaft im
+Sinne des Asylgesetzes vom 5. Oktober 19797 zukommt.
+
+3 Ist dieses Gesetz auf Staatenlose oder Flüchtlinge anzuwenden, so
+
+gilt der Wohnsitz an Stelle der Staatsangehörigkeit.
 
 5. Abschnitt:
 Anerkennung und Vollstreckung ausländischer
@@ -388,7 +408,9 @@ I. Anerkennung
 Eine ausländische Entscheidung wird in der Schweiz anerkannt:
 a.
 
-wenn die Zuständigkeit der Gerichte oder Behörden des Staates, in dem die Entscheidung ergangen ist, begründet war;
+wenn die Zuständigkeit der Gerichte oder Behörden des
+Staates, in dem die Entscheidung ergangen ist, begründet
+war;
 
 b.
 
@@ -398,23 +420,29 @@ ist, und
 
 c.
 
-wenn kein Verweigerungsgrund im Sinne von Artikel 27 vorliegt.
+wenn kein Verweigerungsgrund im Sinne von Artikel 27
+vorliegt.
 
 Art. 26
 2. Zuständigkeit
 ausländischer
 Behörden
 
+7
+
 Die Zuständigkeit ausländischer Behörden ist begründet:
 a.
 
-wenn eine Bestimmung dieses Gesetzes sie vorsieht oder, falls
-eine solche fehlt, wenn der Beklagte seinen Wohnsitz im Urteilsstaat hatte;
+wenn eine Bestimmung dieses Gesetzes sie vorsieht oder,
+falls eine solche fehlt, wenn der Beklagte seinen Wohnsitz
+im Urteilsstaat hatte;
 
 b.
 
-wenn in vermögensrechtlichen Streitigkeiten die Parteien sich
-durch eine nach diesem Gesetz gültige Vereinbarung der Zuständigkeit der Behörde unterworfen haben, welche die Entscheidung getroffen hat;
+wenn in vermögensrechtlichen Streitigkeiten die Parteien
+sich durch eine nach diesem Gesetz gültige Vereinbarung der
+Zuständigkeit der Behörde unterworfen haben, welche die
+Entscheidung getroffen hat;
 
 c.
 
@@ -422,30 +450,37 @@ wenn sich der Beklagte in einer vermögensrechtlichen Streitigkeit vorbehaltlos 
 
 d.
 
-wenn im Falle einer Widerklage die Behörde, die die Entscheidung getroffen hat, für die Hauptklage zuständig war und
-zwischen Haupt- und Widerklage ein sachlicher Zusammenhang besteht.
+wenn im Falle einer Widerklage die Behörde, die die Entscheidung getroffen hat, für die Hauptklage zuständig war
+und zwischen Haupt- und Widerklage ein sachlicher Zusammenhang besteht.
 
-Art. 27
-3. Verweigerungsgründe
-
-1 Eine im Ausland ergangene Entscheidung wird in der Schweiz nicht
-
-anerkannt, wenn die Anerkennung mit dem schweizerischen Ordre
-public offensichtlich unvereinbar wäre.
-2 Eine im Ausland ergangene Entscheidung wird ebenfalls nicht an-
-
-erkannt, wenn eine Partei nachweist:
-a.
-
-dass sie weder nach dem Recht an ihrem Wohnsitz noch nach
-dem am gewöhnlichen Aufenthalt gehörig geladen wurde, es
-sei denn, sie habe sich vorbehaltlos auf das Verfahren eingelassen;
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634
+Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262
+Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (RS 142.31).
 
 7
 
 291
 
 Internationales Privatrecht
+
+Art. 27
+3. Verweigerungsgründe
+
+1 Eine
+
+im Ausland ergangene Entscheidung wird in der Schweiz
+nicht anerkannt, wenn die Anerkennung mit dem schweizerischen
+Ordre public offensichtlich unvereinbar wäre.
+
+2 Eine
+
+im Ausland ergangene Entscheidung wird ebenfalls nicht
+anerkannt, wenn eine Partei nachweist:
+a.
+
+dass sie weder nach dem Recht an ihrem Wohnsitz noch
+nach dem am gewöhnlichen Aufenthalt gehörig geladen
+wurde, es sei denn, sie habe sich vorbehaltlos auf das Verfahren eingelassen;
 
 b.
 
@@ -459,20 +494,22 @@ in der Schweiz entschieden worden ist oder dass er in einem
 Drittstaat früher entschieden worden ist und dieser Entscheid
 in der Schweiz anerkannt werden kann.
 
-3 Im übrigen darf die Entscheidung in der Sache selbst nicht nachge-
+3 Im übrigen darf die Entscheidung in der Sache selbst nicht nach-
 
-prüft werden.
+geprüft werden.
 Art. 28
 II. Vollstreckung
 
-Eine nach den Artikeln 25–27 anerkannte Entscheidung wird auf Begehren der interessierten Partei für vollstreckbar erklärt.
-Art. 29
+Eine nach den Artikeln 25–27 anerkannte Entscheidung wird auf
+Begehren der interessierten Partei für vollstreckbar erklärt.
 
 III. Verfahren
 
-1 Das Begehren auf Anerkennung oder Vollstreckung ist an die zu-
+1 Das
 
-ständige Behörde des Kantons zu richten, in dem die ausländische
+Art. 29
+Begehren auf Anerkennung oder Vollstreckung ist an die
+zuständige Behörde des Kantons zu richten, in dem die ausländische
 Entscheidung geltend gemacht wird. Dem Begehren sind beizulegen:
 a.
 
@@ -485,43 +522,43 @@ dass sie endgültig ist, und
 
 c.
 
-im Falle eines Abwesenheitsurteils eine Urkunde, aus der hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig
-geladen worden ist, dass sie die Möglichkeit gehabt hatte, sich
-zu verteidigen.
+im Falle eines Abwesenheitsurteils eine Urkunde, aus der
+hervorgeht, dass die unterlegene Partei gehörig und so rechtzeitig geladen worden ist, dass sie die Möglichkeit gehabt
+hatte, sich zu verteidigen.
 
 2 Im Anerkennungs- und Vollstreckungsverfahren ist die Partei, die
 
-sich dem Begehren widersetzt, anzuhören; sie kann ihre Beweismittel
-geltend machen.
-3 Wird eine Entscheidung vorfrageweise geltend gemacht, so kann die
-
-angerufene Behörde selber über die Anerkennung entscheiden.
-Art. 30
-IV. Gerichtlicher
-Vergleich
-
+sich dem Begehren widersetzt, anzuhören; sie kann ihre Beweismittel geltend machen.
 8
-
-Die Artikel 25–29 gelten auch für den gerichtlichen Vergleich, sofern
-er in dem Staat, in dem er abgeschlossen worden ist, einer gerichtlichen Entscheidung gleichgestellt wird.
 
 291
 
 Bundesgesetz
 
+3 Wird eine Entscheidung vorfrageweise geltend gemacht, so kann
+
+die angerufene Behörde selber über die Anerkennung entscheiden.
+Art. 30
+IV. Gerichtlicher
+Vergleich
+
+Die Artikel 25–29 gelten auch für den gerichtlichen Vergleich,
+sofern er in dem Staat, in dem er abgeschlossen worden ist, einer
+gerichtlichen Entscheidung gleichgestellt wird.
 Art. 31
+
 V. Freiwillige
 Gerichtsbarkeit
 
 Die Artikel 25–29 gelten sinngemäss für die Anerkennung und Vollstreckung einer Entscheidung oder einer Urkunde der freiwilligen
 Gerichtsbarkeit.
-Art. 32
 
 VI. Eintragung
 in die Zivilstandsregister
 
 1 Eine ausländische Entscheidung oder Urkunde über den Zivilstand
 
+Art. 32
 wird aufgrund einer Verfügung der kantonalen Aufsichtsbehörde in
 die Zivilstandsregister eingetragen.
 2 Die Eintragung wird bewilligt, wenn die Voraussetzungen der Arti-
@@ -539,19 +576,24 @@ I. Grundsatz
 
 che Verhältnisse die schweizerischen Gerichte oder Behörden am
 Wohnsitz zuständig; sie wenden das Recht am Wohnsitz an.
-2 Für
+2 Für Ansprüche aus Persönlichkeitsverletzung gelten die Bestim-
 
-Ansprüche aus Persönlichkeitsverletzung gelten die Bestimmungen dieses Gesetzes über unerlaubte Handlungen (Art. 129ff.).
+mungen dieses Gesetzes über unerlaubte Handlungen (Art. 129ff.).
 Art. 34
 II. Rechtsfähigkeit
 
 1 Die Rechtsfähigkeit untersteht schweizerischem Recht.
-2 Beginn und Ende
+2 Beginn und Ende der Persönlichkeit unterstehen dem Recht des
 
-der Persönlichkeit unterstehen dem Recht des
 Rechtsverhältnisses, das die Rechtsfähigkeit voraussetzt.
-Art. 35
 
+9
+
+291
+
+Internationales Privatrecht
+
+Art. 35
 III. Handlungsfähigkeit
 1. Grundsatz
 
@@ -563,20 +605,16 @@ Art. 36
 
 1 Wer ein Rechtsgeschäft vorgenommen hat, obwohl er nach dem
 
-Recht an seinem Wohnsitz handlungsunfähig war, kann sich auf seine
-Handlungsunfähigkeit nicht berufen, wenn er nach dem Recht des
+Recht an seinem Wohnsitz handlungsunfähig war, kann sich auf
+seine Handlungsunfähigkeit nicht berufen, wenn er nach dem Recht
+des Staates, in dem er das Rechtsgeschäft vorgenommen hat, handlungsfähig gewesen wäre, es sei denn, die andere Partei habe seine
+Handlungsunfähigkeit gekannt oder hätte sie kennen müssen.
+2 Diese
 
-9
-
-291
-
-Internationales Privatrecht
-
-Staates, in dem er das Rechtsgeschäft vorgenommen hat, handlungsfähig gewesen wäre, es sei denn, die andere Partei habe seine Handlungsunfähigkeit gekannt oder hätte sie kennen müssen.
-2 Diese Bestimmung ist auf familien- und erbrechtliche Rechtsge-
-
-schäfte sowie auf Rechtsgeschäfte über dingliche Rechte an Grundstücken nicht anwendbar.
+Bestimmung ist auf familien- und erbrechtliche Rechtsgeschäfte sowie auf Rechtsgeschäfte über dingliche Rechte an
+Grundstücken nicht anwendbar.
 Art. 37
+
 IV. Name
 1. Grundsatz
 
@@ -585,9 +623,9 @@ IV. Name
 schweizerischem Recht; der Name einer Person mit Wohnsitz im
 Ausland untersteht dem Recht, auf welches das Kollisionsrecht des
 Wohnsitzstaates verweist.
-2 Eine Person kann jedoch verlangen, dass ihr Name dem Heimatrecht
+2 Eine Person kann jedoch verlangen, dass ihr Name dem Heimat-
 
-untersteht.
+recht untersteht.
 Art. 38
 2. Namensänderung
 
@@ -603,15 +641,23 @@ schweizerischem Recht.
 Art. 39
 3. Namensänderung im Ausland
 
-Eine im Ausland erfolgte Namensänderung wird in der Schweiz anerkannt, wenn sie im Wohnsitz- oder im Heimatstaat des Gesuchstellers gültig ist.
+Eine im Ausland erfolgte Namensänderung wird in der Schweiz
+anerkannt, wenn sie im Wohnsitz- oder im Heimatstaat des Gesuchstellers gültig ist.
 Art. 40
 
 4. Eintragung in
 die Zivilstandsregister
 
-Der Name wird nach den schweizerischen Grundsätzen über die Registerführung in die Zivilstandsregister eingetragen.
-Art. 41
+10
 
+Der Name wird nach den schweizerischen Grundsätzen über die
+Registerführung in die Zivilstandsregister eingetragen.
+
+291
+
+Bundesgesetz
+
+Art. 41
 1 Für die Verschollenerklärung sind die schweizerischen Gerichte
 V. Verschollenerklärung
 oder Behörden am letzten bekannten Wohnsitz der verschwundenen
@@ -620,16 +666,11 @@ und anwendbares Person zuständig.
 Recht
 2 Die schweizerischen Gerichte oder Behörden sind überdies für eine
 
-Verschollenerklärung zuständig, wenn hierfür ein schützenswertes Interesse besteht.
+Verschollenerklärung zuständig, wenn hierfür ein schützenswertes
+Interesse besteht.
 3 Voraussetzungen und Wirkungen der Verschollenerklärung unter-
 
 stehen schweizerischem Recht.
-10
-
-291
-
-Bundesgesetz
-
 Art. 42
 2. Verschollenund Todeserklärung im Ausland
 
@@ -643,14 +684,12 @@ I. Zuständigkeit
 
 1 Die schweizerischen Behörden sind für die Eheschliessung zustän-
 
-dig, wenn die Braut oder der Bräutigam in der Schweiz Wohnsitz oder
-das Schweizer Bürgerrecht hat.
-2 Ausländischen
+dig, wenn die Braut oder der Bräutigam in der Schweiz Wohnsitz
+oder das Schweizer Bürgerrecht hat.
+2 Ausländischen Brautleuten ohne Wohnsitz in der Schweiz kann
 
-Brautleuten ohne Wohnsitz in der Schweiz kann
-durch die zuständige Behörde die Eheschliessung in der Schweiz auch
-bewilligt werden, wenn die Ehe im Wohnsitz- oder im Heimatstaat
-beider Brautleute anerkannt wird.
+durch die zuständige Behörde die Eheschliessung in der Schweiz
+auch bewilligt werden, wenn die Ehe im Wohnsitz- oder im Heimatstaat beider Brautleute anerkannt wird.
 3 Die Bewilligung darf nicht allein deshalb verweigert werden, weil
 
 eine in der Schweiz ausgesprochene oder anerkannte Scheidung im
@@ -662,24 +701,15 @@ Recht
 1 Die materiell-rechtlichen Voraussetzungen der Eheschliessung in
 
 der Schweiz unterstehen schweizerischem Recht.
-2 Sind die Voraussetzungen nach schweizerischem Recht nicht erfüllt,
+2 Sind
 
-so kann die Ehe zwischen Ausländern geschlossen werden, wenn sie
-den Voraussetzungen des Heimatrechts eines der Brautleute
-entspricht.
+die Voraussetzungen nach schweizerischem Recht nicht
+erfüllt, so kann die Ehe zwischen Ausländern geschlossen werden,
+wenn sie den Voraussetzungen des Heimatrechts eines der Brautleute entspricht.
+
 3 Die Form der Eheschliessung in der Schweiz untersteht schweizeri-
 
 schem Recht.
-Art. 45
-III. Eheschliessung im Ausland
-
-1 Eine im Ausland gültig geschlossene Ehe wird in der Schweiz aner-
-
-kannt.
-2 Sind Braut oder Bräutigam Schweizer Bürger oder haben beide
-
-Wohnsitz in der Schweiz, so wird die im Ausland geschlossene Ehe
-anerkannt, wenn der Abschluss nicht in der offenbaren Absicht ins
 
 11
 
@@ -687,14 +717,22 @@ anerkannt, wenn der Abschluss nicht in der offenbaren Absicht ins
 
 Internationales Privatrecht
 
-Ausland verlegt worden ist, die Vorschriften des schweizerischen
-Rechts über die Eheungültigkeit zu umgehen.6
-Art. 45a7
+Art. 45
+III. Eheschliessung im Ausland
 
+1 Eine im Ausland gültig geschlossene Ehe wird in der Schweiz
+
+anerkannt.
+2 Sind Braut oder Bräutigam Schweizer Bürger oder haben beide
+
+Wohnsitz in der Schweiz, so wird die im Ausland geschlossene Ehe
+anerkannt, wenn der Abschluss nicht in der offenbaren Absicht ins
+Ausland verlegt worden ist, die Vorschriften des schweizerischen
+Rechts über die Eheungültigkeit zu umgehen.8
+Art. 45a9
 IV. Mündigkeit
 
-Unmündige mit Wohnsitz in der Schweiz werden mit der Eheschliessung in der Schweiz oder mit der Anerkennung der im Ausland
-geschlossenen Ehe mündig.
+Unmündige mit Wohnsitz in der Schweiz werden mit der Eheschliessung in der Schweiz oder mit der Anerkennung der im Ausland geschlossenen Ehe mündig.
 
 2. Abschnitt: Wirkungen der Ehe im allgemeinen
 Art. 46
@@ -722,35 +760,38 @@ II. Anwendbares
 Recht
 1. Grundsatz
 
-1 Die
+1 Die ehelichen Rechte und Pflichten unterstehen dem Recht des
 
-ehelichen Rechte und Pflichten unterstehen dem Recht des
 Staates, in dem die Ehegatten ihren Wohnsitz haben.
 2 Haben die Ehegatten ihren Wohnsitz nicht im gleichen Staat, so un-
 
-terstehen die ehelichen Rechte und Pflichten dem Recht des Wohnsitzstaates, mit dem der Sachverhalt in engerem Zusammenhang steht.
+terstehen die ehelichen Rechte und Pflichten dem Recht des Wohn-
+
+8
+9
+
+12
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
+(AS 1995 1126 1131; BBl 1993 I 1169).
+
+291
+
+Bundesgesetz
+
+sitzstaates, mit dem der Sachverhalt in engerem Zusammenhang
+steht.
 3 Sind nach Artikel 47 die schweizerischen Gerichte oder Behörden
 
 am Heimatort zuständig, so wenden sie schweizerisches Recht an.
 Art. 49
 2. Unterhaltspflicht
 
-6
-7
-
-12
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS
-1999 1118 1144; BBl 1996 I 1).
-Eingefügt durch Ziff. II 2 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995
-1126 1131; BBl 1993 I 1169).
-
-291
-
-Bundesgesetz
-
-Für die Unterhaltspflicht zwischen Ehegatten gilt das Haager Übereinkommen vom 2. Oktober 19738 über das auf die Unterhaltspflichten anzuwendende Recht.
+Für die Unterhaltspflicht zwischen Ehegatten gilt das Haager Übereinkommen vom 2. Oktober 197310 über das auf die Unterhaltspflichten anzuwendende Recht.
 Art. 50
+
 III. Ausländische
 Entscheidungen
 oder Massnahmen
@@ -771,7 +812,9 @@ für die güterrechtliche Auseinandersetzung im Falle des Todes eines Ehegatten 
 
 b.
 
-für die güterrechtliche Auseinandersetzung im Falle einer gerichtlichen Auflösung oder Trennung der Ehe die schweizerischen Gerichte, die hierfür zuständig sind (Art. 59, 60, 63, 64);
+für die güterrechtliche Auseinandersetzung im Falle einer
+gerichtlichen Auflösung oder Trennung der Ehe die schweizerischen Gerichte, die hierfür zuständig sind (Art. 59, 60,
+63, 64);
 
 c.
 
@@ -783,23 +826,14 @@ Recht
 1. Rechtswahl
 a. Grundsatz
 
-1 Die güterrechtlichen Verhältnisse unterstehen dem von den Ehegat-
+1 Die güterrechtlichen Verhältnisse unterstehen dem von den Ehe-
 
-ten gewählten Recht.
+gatten gewählten Recht.
 2 Die Ehegatten können wählen zwischen dem Recht des Staates, in
 
-dem beide ihren Wohnsitz haben oder nach der Eheschliessung haben
-werden, und dem Recht eines ihrer Heimatstaaten. Artikel 23 Absatz
-2 ist nicht anwendbar.
-Art. 53
-b. Modalitäten
+dem beide ihren Wohnsitz haben oder nach der Eheschliessung
 
-1 Die Rechtswahl muss schriftlich vereinbart sein oder sich eindeutig
-
-aus dem Ehevertrag ergeben. Im übrigen untersteht sie dem gewählten
-Recht.
-
-8
+10
 
 SR 0.211.213.01
 
@@ -809,70 +843,84 @@ SR 0.211.213.01
 
 Internationales Privatrecht
 
-2 Die Rechtswahl kann jederzeit getroffen oder geändert werden. Wird
+haben werden, und dem Recht eines ihrer Heimatstaaten. Artikel 23
+Absatz 2 ist nicht anwendbar.
+Art. 53
+b. Modalitäten
 
-sie nach Abschluss der Ehe getroffen, so wirkt sie, wenn die Parteien
-nichts anderes vereinbaren, auf den Zeitpunkt der Eheschliessung
-zurück.
-3 Das gewählte Recht bleibt anwendbar, bis die Ehegatten ein anderes
+1 Die Rechtswahl muss schriftlich vereinbart sein oder sich eindeutig
 
-Recht wählen oder die Rechtswahl aufheben.
+aus dem Ehevertrag ergeben. Im übrigen untersteht sie dem gewählten Recht.
+2 Die
+
+Rechtswahl kann jederzeit getroffen oder geändert werden.
+Wird sie nach Abschluss der Ehe getroffen, so wirkt sie, wenn die
+Parteien nichts anderes vereinbaren, auf den Zeitpunkt der Eheschliessung zurück.
+
+3 Das gewählte Recht bleibt anwendbar, bis die Ehegatten ein ande-
+
+res Recht wählen oder die Rechtswahl aufheben.
 Art. 54
 2. Fehlen einer
 Rechtswahl
 a. Grundsatz
 
-1 Haben die Ehegatten keine Rechtswahl getroffen, so unterstehen die
+1 Haben die Ehegatten keine Rechtswahl getroffen, so unterstehen
 
-güterrechtlichen Verhältnisse:
+die güterrechtlichen Verhältnisse:
 a.
 
-dem Recht des Staates, in dem beide gleichzeitig ihren Wohnsitz haben, oder, wenn dies nicht der Fall ist,
+dem Recht des Staates, in dem beide gleichzeitig ihren
+Wohnsitz haben, oder, wenn dies nicht der Fall ist,
 
 b.
 
-dem Recht des Staates, in dem beide Ehegatten zuletzt gleichzeitig ihren Wohnsitz hatten.
+dem Recht des Staates, in dem beide Ehegatten zuletzt
+gleichzeitig ihren Wohnsitz hatten.
 
-2 Hatten die Ehegatten nie gleichzeitig Wohnsitz im gleichen Staat, so
+2 Hatten die Ehegatten nie gleichzeitig Wohnsitz im gleichen Staat,
 
-ist ihr gemeinsames Heimatrecht anwendbar.
+so ist ihr gemeinsames Heimatrecht anwendbar.
 3 Hatten die Ehegatten nie gleichzeitig Wohnsitz im gleichen Staat
 
-und haben sie auch keine gemeinsame Staatsangehörigkeit, so gilt die
-Gütertrennung des schweizerischen Rechts.
+und haben sie auch keine gemeinsame Staatsangehörigkeit, so gilt
+die Gütertrennung des schweizerischen Rechts.
 Art. 55
 b. Wandelbarkeit 1 Verlegen die Ehegatten ihren Wohnsitz von einem Staat in einen
 und Rückwirkung bei Wohn- anderen, so ist das Recht des neuen Wohnsitzstaates rückwirkend auf
 sitzwechsel
-den Zeitpunkt der Eheschliessung anzuwenden. Die Ehegatten können
+den Zeitpunkt der Eheschliessung anzuwenden. Die Ehegatten kön-
 
-durch schriftliche Vereinbarung die Rückwirkung ausschliessen.
+nen durch schriftliche Vereinbarung die Rückwirkung ausschliessen.
 2 Der Wohnsitzwechsel hat keine Wirkung auf das anzuwendende
 
 Recht, wenn die Parteien die Weitergeltung des früheren Rechts
-schriftlich vereinbart haben oder wenn zwischen ihnen ein Ehevertrag
-besteht.
+schriftlich vereinbart haben oder wenn zwischen ihnen ein Ehevertrag besteht.
 Art. 56
 3. Form des Ehevertrages
 
-Der Ehevertrag ist formgültig, wenn er dem auf den Ehevertrag anwendbaren Recht oder dem Recht am Abschlussort entspricht.
-Art. 57
-
-4. Rechtsverhältnisse mit Dritten
-
 14
 
-1 Die Wirkungen des Güterstandes auf das Rechtsverhältnis zwischen
-
-einem Ehegatten und einem Dritten unterstehen dem Recht des Staates, in dem dieser Ehegatte im Zeitpunkt der Entstehung des Rechtsverhältnisses seinen Wohnsitz hat.
+Der Ehevertrag ist formgültig, wenn er dem auf den Ehevertrag
+anwendbaren Recht oder dem Recht am Abschlussort entspricht.
 
 291
 
 Bundesgesetz
 
+Art. 57
+4. Rechtsverhältnisse mit Dritten
+
+1 Die
+
+Wirkungen des Güterstandes auf das Rechtsverhältnis zwischen einem Ehegatten und einem Dritten unterstehen dem Recht des
+Staates, in dem dieser Ehegatte im Zeitpunkt der Entstehung des
+Rechtsverhältnisses seinen Wohnsitz hat.
+
 2 Hat der Dritte im Zeitpunkt der Entstehung des Rechtsverhältnisses
 
-das Recht, dem die güterrechtlichen Verhältnisse unterstanden, gekannt oder hätte er es kennen müssen, so ist dieses anzuwenden.
+das Recht, dem die güterrechtlichen Verhältnisse unterstanden,
+gekannt oder hätte er es kennen müssen, so ist dieses anzuwenden.
 Art. 58
 III. Ausländische 1 Ausländische
 Entscheidungen
@@ -881,30 +929,28 @@ Entscheidungen über güterrechtliche Verhältnisse
 werden in der Schweiz anerkannt:
 a.
 
-wenn sie im Wohnsitzstaat des beklagten Ehegatten ergangen
-sind oder wenn sie dort anerkannt werden;
+wenn sie im Wohnsitzstaat des beklagten Ehegatten ergangen sind oder wenn sie dort anerkannt werden;
 
 b.
 
-wenn sie im Wohnsitzstaat des klagenden Ehegatten ergangen
-sind oder dort anerkannt werden, vorausgesetzt, der beklagte
-Ehegatte hatte seinen Wohnsitz nicht in der Schweiz;
+wenn sie im Wohnsitzstaat des klagenden Ehegatten ergangen sind oder dort anerkannt werden, vorausgesetzt, der beklagte Ehegatte hatte seinen Wohnsitz nicht in der Schweiz;
 
 c.
 
-wenn sie im Staat, dessen Recht nach diesem Gesetz anwendbar ist, ergangen sind oder wenn sie dort anerkannt werden,
-oder
+wenn sie im Staat, dessen Recht nach diesem Gesetz anwendbar ist, ergangen sind oder wenn sie dort anerkannt
+werden, oder
 
 d.
 
-wenn sie Grundstücke betreffen und am Ort der gelegenen Sache ergangen sind oder dort anerkannt werden.
+wenn sie Grundstücke betreffen und am Ort der gelegenen
+Sache ergangen sind oder dort anerkannt werden.
 
-2 Für Entscheidungen über güterrechtliche Verhältnisse, die im Zu-
+2 Für
 
-sammenhang mit Massnahmen zum Schutz der ehelichen Gemeinschaft oder infolge Tod, Nichtigerklärung, Scheidung oder Trennung
-ergangen sind, richtet sich die Anerkennung nach den Bestimmungen
-dieses Gesetzes über das Ehe-, Ehescheidungs- oder Erbrecht (Art. 50,
-65 und 96).
+Entscheidungen über güterrechtliche Verhältnisse, die im
+Zusammenhang mit Massnahmen zum Schutz der ehelichen Gemeinschaft oder infolge Tod, Nichtigerklärung, Scheidung oder
+Trennung ergangen sind, richtet sich die Anerkennung nach den Bestimmungen dieses Gesetzes über das Ehe-, Ehescheidungs- oder
+Erbrecht (Art. 50, 65 und 96).
 
 4. Abschnitt: Scheidung und Trennung
 Art. 59
@@ -918,9 +964,15 @@ die schweizerischen Gerichte am Wohnsitz des Beklagten;
 
 b.
 
-die schweizerischen Gerichte am Wohnsitz des Klägers, wenn
-dieser sich seit einem Jahr in der Schweiz aufhält oder wenn
-er Schweizer Bürger ist.
+die schweizerischen Gerichte am Wohnsitz des Klägers,
+wenn dieser sich seit einem Jahr in der Schweiz aufhält oder
+wenn er Schweizer Bürger ist.
+
+15
+
+291
+
+Internationales Privatrecht
 
 Art. 60
 2. Heimatzuständigkeit
@@ -930,28 +982,22 @@ von ihnen Schweizer Bürger, so sind die Gerichte am Heimatort für
 Klagen auf Scheidung oder Trennung der Ehe zuständig, wenn es
 unmöglich oder unzumutbar ist, die Klage am Wohnsitz eines der
 Ehegatten zu erheben.
-
-15
-
-291
-
-Internationales Privatrecht
-
 Art. 61
+
 II. Anwendbares
 Recht
 
 1 Scheidung und Trennung unterstehen schweizerischem Recht.
-2 Haben die Ehegatten eine gemeinsame ausländische Staatsangehö-
+2 Haben die Ehegatten eine gemeinsame ausländische Staatsange-
 
-rigkeit und hat nur einer von ihnen Wohnsitz in der Schweiz, so ist ihr
-gemeinsames Heimatrecht anzuwenden.
+hörigkeit und hat nur einer von ihnen Wohnsitz in der Schweiz, so ist
+ihr gemeinsames Heimatrecht anzuwenden.
 3 Ist die Scheidung nach dem gemeinsamen ausländischen Heimat-
 
 recht nicht oder nur unter ausserordentlich strengen Bedingungen
 zulässig, so ist schweizerisches Recht anzuwenden, wenn einer der
-Ehegatten auch Schweizer Bürger ist oder sich seit zwei Jahren in der
-Schweiz aufhält.
+Ehegatten auch Schweizer Bürger ist oder sich seit zwei Jahren in
+der Schweiz aufhält.
 4 Sind nach Artikel 60 die schweizerischen Gerichte am Heimatort
 
 zuständig, so wenden sie schweizerisches Recht an.
@@ -961,9 +1007,8 @@ Massnahmen
 
 1 Das schweizerische Gericht, bei dem eine Scheidungs- oder Tren-
 
-nungsklage hängig ist, kann vorsorgliche Massnahmen treffen, sofern
-seine Unzuständigkeit zur Beurteilung der Klage nicht offensichtlich
-ist oder nicht rechtskräftig festgestellt wurde.
+nungsklage hängig ist, kann vorsorgliche Massnahmen treffen,
+sofern seine Unzuständigkeit zur Beurteilung der Klage nicht offensichtlich ist oder nicht rechtskräftig festgestellt wurde.
 2 Die
 
 vorsorglichen Massnahmen unterstehen schweizerischem
@@ -978,21 +1023,13 @@ IV. Nebenfolgen
 
 1 Die für Klagen auf Scheidung oder Trennung zuständigen schwei-
 
-zerischen Gerichte sind auch für die Regelung der Nebenfolgen zuständig.
-2 Die Nebenfolgen der Scheidung oder Trennung unterstehen dem auf
+zerischen Gerichte sind auch für die Regelung der Nebenfolgen
+zuständig.
+2 Die Nebenfolgen der Scheidung oder Trennung unterstehen dem
 
-die Scheidung anzuwendenden Recht. Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des
-Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz
-(Art. 85) sind vorbehalten.
-Art. 64
-1 Die schweizerischen Gerichte sind für Klagen auf Ergänzung oder
-V. Ergänzung
-oder Abänderung
-Abänderung von Entscheidungen über die Scheidung oder die Treneiner Entscheidung
-nung zuständig, wenn sie diese selbst ausgesprochen haben oder wenn
-
-sie nach Artikel 59 oder 60 zuständig sind. Die Bestimmungen dieses
-Gesetzes über den Minderjährigenschutz (Art. 85) sind vorbehalten.
+auf die Scheidung anzuwendenden Recht. Die Bestimmungen dieses
+Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der
+Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
 
 16
 
@@ -1000,29 +1037,39 @@ Gesetzes über den Minderjährigenschutz (Art. 85) sind vorbehalten.
 
 Bundesgesetz
 
+Art. 64
+1 Die schweizerischen Gerichte sind für Klagen auf Ergänzung oder
+V. Ergänzung
+oder Abänderung
+Abänderung von Entscheidungen über die Scheidung oder die Treneiner Entscheidung
+nung zuständig, wenn sie diese selbst ausgesprochen haben oder
+
+wenn sie nach Artikel 59 oder 60 zuständig sind. Die Bestimmungen
+dieses Gesetzes über den Minderjährigenschutz (Art. 85) sind vorbehalten.
 2 Die
 
 Ergänzung oder Abänderung eines Trennungs- oder Scheidungsurteils untersteht dem auf die Scheidung anwendbaren Recht.
-Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die
-Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht
-(Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83)
-und den Minderjährigenschutz (Art. 85) sind vorbehalten.
+Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40),
+die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht
+(Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und
+83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
 Art. 65
+
 VI. Ausländische 1 Ausländische Entscheidungen über die Scheidung oder Trennung
 Entscheidungen
 
 werden in der Schweiz anerkannt, wenn sie im Staat des Wohnsitzes,
 des gewöhnlichen Aufenthalts oder im Heimatstaat eines Ehegatten
 ergangen sind oder wenn sie in einem dieser Staaten anerkannt werden.
-2 Ist jedoch die Entscheidung in einem Staat ergangen, dem kein oder
 
-nur der klagende Ehegatte angehört, so wird sie in der Schweiz nur
-anerkannt:
+2 Ist jedoch die Entscheidung in einem Staat ergangen, dem kein
+
+oder nur der klagende Ehegatte angehört, so wird sie in der Schweiz
+nur anerkannt:
 a.
 
-wenn im Zeitpunkt der Klageeinleitung wenigstens ein Ehegatte in diesem Staat Wohnsitz oder gewöhnlichen Aufenthalt
-hatte und der beklagte Ehegatte seinen Wohnsitz nicht in der
-Schweiz hatte;
+wenn im Zeitpunkt der Klageeinleitung wenigstens ein Ehegatte in diesem Staat Wohnsitz oder gewöhnlichen Aufenthalt hatte und der beklagte Ehegatte seinen Wohnsitz nicht in
+der Schweiz hatte;
 
 b.
 
@@ -1039,19 +1086,8 @@ Art. 66
 I. Zuständigkeit
 1. Grundsatz
 
-Für Klagen auf Feststellung oder Anfechtung des Kindesverhältnisses
-sind die schweizerischen Gerichte am gewöhnlichen Aufenthalt des
-Kindes oder am Wohnsitz der Mutter oder des Vaters zuständig.
-Art. 67
-
-2. Heimatzuständigkeit
-
-Haben die Eltern keinen Wohnsitz und das Kind keinen gewöhnlichen
-Aufenthalt in der Schweiz, so sind die Gerichte am schweizerischen
-Heimatort der Mutter oder des Vaters für Klagen auf Feststellung oder
-Anfechtung des Kindesverhältnisses zuständig, wenn es unmöglich
-oder unzumutbar ist, die Klage am Wohnsitz der Mutter oder des
-Vaters oder am gewöhnlichen Aufenthalt des Kindes zu erheben.
+Für Klagen auf Feststellung oder Anfechtung des Kindesverhältnisses sind die schweizerischen Gerichte am gewöhnlichen Aufenthalt
+des Kindes oder am Wohnsitz der Mutter oder des Vaters zuständig.
 
 17
 
@@ -1059,15 +1095,22 @@ Vaters oder am gewöhnlichen Aufenthalt des Kindes zu erheben.
 
 Internationales Privatrecht
 
+Art. 67
+2. Heimatzuständigkeit
+
+Haben die Eltern keinen Wohnsitz und das Kind keinen gewöhnlichen Aufenthalt in der Schweiz, so sind die Gerichte am schweizerischen Heimatort der Mutter oder des Vaters für Klagen auf Feststellung oder Anfechtung des Kindesverhältnisses zuständig, wenn es
+unmöglich oder unzumutbar ist, die Klage am Wohnsitz der Mutter
+oder des Vaters oder am gewöhnlichen Aufenthalt des Kindes zu
+erheben.
 Art. 68
+
 II. Anwendbares
 Recht
 1. Grundsatz
 
 1 Die Entstehung des Kindesverhältnisses sowie dessen Feststellung
 
-oder Anfechtung unterstehen dem Recht am gewöhnlichen Aufenthalt
-des Kindes.
+oder Anfechtung unterstehen dem Recht am gewöhnlichen Aufenthalt des Kindes.
 2 Haben jedoch weder die Mutter noch der Vater Wohnsitz im Staat
 
 des gewöhnlichen Aufenthaltes des Kindes, besitzen aber die Eltern
@@ -1077,20 +1120,24 @@ Art. 69
 2. Massgeblicher
 Zeitpunkt
 
-1 Für die Bestimmung des auf die Entstehung, Feststellung oder An-
+1 Für
 
-fechtung des Kindesverhältnisses anwendbaren Rechts ist der Zeitpunkt der Geburt massgebend.
+die Bestimmung des auf die Entstehung, Feststellung oder
+Anfechtung des Kindesverhältnisses anwendbaren Rechts ist der
+Zeitpunkt der Geburt massgebend.
+
 2 Bei gerichtlicher Feststellung oder Anfechtung des Kindesverhält-
 
-nisses ist jedoch der Zeitpunkt der Klageerhebung massgebend, wenn
-ein überwiegendes Interesse des Kindes es erfordert.
+nisses ist jedoch der Zeitpunkt der Klageerhebung massgebend,
+wenn ein überwiegendes Interesse des Kindes es erfordert.
 Art. 70
 III. Ausländische
 Entscheidungen
 
-Ausländische Entscheidungen betreffend die Feststellung oder Anfechtung des Kindesverhältnisses werden in der Schweiz anerkannt,
-wenn sie im Staat des gewöhnlichen Aufenthaltes des Kindes, in dessen Heimatstaat oder im Wohnsitz- oder im Heimatstaat der Mutter
-oder des Vaters ergangen sind.
+Ausländische Entscheidungen betreffend die Feststellung oder
+Anfechtung des Kindesverhältnisses werden in der Schweiz anerkannt, wenn sie im Staat des gewöhnlichen Aufenthaltes des Kindes,
+in dessen Heimatstaat oder im Wohnsitz- oder im Heimatstaat der
+Mutter oder des Vaters ergangen sind.
 
 2. Abschnitt: Anerkennung
 Art. 71
@@ -1100,27 +1147,27 @@ I. Zuständigkeit
 
 Behörden am Geburtsort oder am gewöhnlichen Aufenthalt des Kindes, sowie die Behörden am Wohnsitz oder am Heimatort der Mutter
 oder des Vaters zuständig.
-2 Erfolgt die Anerkennung im Rahmen eines gerichtlichen Verfahrens,
-
-in dem die Abstammung rechtserheblich ist, so kann auch der mit der
-Klage befasste Richter die Anerkennung entgegennehmen.
-3 Für die Anfechtung der Anerkennung sind die gleichen Gerichte zu-
-
-ständig wie für die Feststellung oder Anfechtung des Kindesverhältnisses (Art. 66 und 67).
-Art. 72
-II. Anwendbares
-Recht
 
 18
-
-1 Die Anerkennung in der Schweiz kann nach dem Recht am ge-
-
-wöhnlichen Aufenthalt des Kindes, nach dessen Heimatrecht, nach
 
 291
 
 Bundesgesetz
 
+2 Erfolgt die Anerkennung im Rahmen eines gerichtlichen Verfah-
+
+rens, in dem die Abstammung rechtserheblich ist, so kann auch der
+mit der Klage befasste Richter die Anerkennung entgegennehmen.
+3 Für die Anfechtung der Anerkennung sind die gleichen Gerichte
+
+zuständig wie für die Feststellung oder Anfechtung des Kindesverhältnisses (Art. 66 und 67).
+Art. 72
+II. Anwendbares
+Recht
+
+1 Die Anerkennung in der Schweiz kann nach dem Recht am ge-
+
+wöhnlichen Aufenthalt des Kindes, nach dessen Heimatrecht, nach
 dem Recht am Wohnsitz oder nach dem Heimatrecht der Mutter oder
 des Vaters erfolgen. Massgebend ist der Zeitpunkt der Anerkennung.
 2 Die Form der Anerkennung in der Schweiz untersteht schweizeri-
@@ -1134,13 +1181,15 @@ Recht.
 Art. 73
 III. Ausländische 1 Die im Ausland erfolgte Anerkennung eines Kindes wird in der
 Anerkennung
-und Anfechtung Schweiz anerkannt, wenn sie nach dem Recht am gewöhnlichen Aufder Anerkennung enthalt des Kindes, nach dessen Heimatrecht, nach dem Recht am
+und Anfechtung Schweiz anerkannt, wenn sie nach dem Recht am gewöhnlichen
+der Anerkennung Aufenthalt des Kindes, nach dessen Heimatrecht, nach dem Recht
 
-Wohnsitz oder nach dem Heimatrecht der Mutter oder des Vaters
+am Wohnsitz oder nach dem Heimatrecht der Mutter oder des Vaters
 gültig ist.
 2 Ausländische Entscheidungen über die Anfechtung einer Anerken-
 
-nung werden in der Schweiz anerkannt, wenn sie in einem der in Absatz 1 genannten Staaten ergangen sind.
+nung werden in der Schweiz anerkannt, wenn sie in einem der in
+Absatz 1 genannten Staaten ergangen sind.
 Art. 74
 IV. Legitimation
 
@@ -1152,13 +1201,21 @@ Art. 75
 I. Zuständigkeit
 1. Grundsatz
 
-1 Die schweizerischen Gerichte oder Behörden am Wohnsitz der ad-
+1 Die
 
-optierenden Person oder der adoptierenden Ehegatten sind zuständig,
-die Adoption auszusprechen.
+schweizerischen Gerichte oder Behörden am Wohnsitz der
+adoptierenden Person oder der adoptierenden Ehegatten sind zuständig, die Adoption auszusprechen.
+
 2 Für die Anfechtung der Adoption sind die gleichen Gerichte zu-
 
 ständig wie für die Feststellung oder die Anfechtung des Kindesverhältnisses (Art. 66 und 67).
+
+19
+
+291
+
+Internationales Privatrecht
+
 Art. 76
 2. Heimatzuständigkeit
 
@@ -1176,18 +1233,12 @@ Recht
 
 Voraussetzungen der Adoption in der Schweiz unterstehen
 schweizerischem Recht.
-19
-
-291
-
-Internationales Privatrecht
 
 2 Zeigt sich, dass eine Adoption im Wohnsitz- oder im Heimatstaat
 
 der adoptierenden Person oder der adoptierenden Ehegatten nicht anerkannt und dem Kind daraus ein schwerwiegender Nachteil erwachsen würde, so berücksichtigt die Behörde auch die Voraussetzungen
-des Rechts des betreffenden Staates. Erscheint die Anerkennung auch
-dann nicht als gesichert, so darf die Adoption nicht ausgesprochen
-werden.
+des Rechts des betreffenden Staates. Erscheint die Anerkennung
+auch dann nicht als gesichert, so darf die Adoption nicht ausgesprochen werden.
 3 Die Anfechtung einer in der Schweiz ausgesprochenen Adoption
 
 untersteht schweizerischem Recht. Eine im Ausland ausgesprochene
@@ -1199,11 +1250,13 @@ Adoptionen und
 sie im Staat des Wohnsitzes oder im Heimatstaat der adoptierenden
 ähnliche Akte
 
-Person oder der adoptierenden Ehegatten ausgesprochen worden sind.
+Person oder der adoptierenden Ehegatten ausgesprochen worden
+sind.
 
 2 Ausländische Adoptionen oder ähnliche Akte, die von einem Kin-
 
-desverhältnis im Sinne des schweizerischen Rechts wesentlich abweichende Wirkungen haben, werden in der Schweiz nur mit den
+desverhältnis im Sinne des schweizerischen Rechts wesentlich
+abweichende Wirkungen haben, werden in der Schweiz nur mit den
 Wirkungen anerkannt, die ihnen im Staat der Begründung zukommen.
 
 4. Abschnitt: Wirkungen des Kindesverhältnisses
@@ -1211,11 +1264,18 @@ Art. 79
 I. Zuständigkeit
 1. Grundsatz
 
+20
+
 1 Für Klagen betreffend die Beziehungen zwischen Eltern und Kind,
 
 insbesondere betreffend den Unterhalt des Kindes, sind die schweizerischen Gerichte am gewöhnlichen Aufenthalt des Kindes oder am
 Wohnsitz oder, wenn ein solcher fehlt, am gewöhnlichen Aufenthalt
 des beklagten Elternteils zuständig.
+
+291
+
+Bundesgesetz
+
 2 Die Bestimmungen dieses Gesetzes über den Namen (Art. 33, 37–
 
 40), den Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 86–
@@ -1223,30 +1283,25 @@ des beklagten Elternteils zuständig.
 Art. 80
 2. Heimatzuständigkeit
 
-Hat weder das Kind noch der beklagte Elternteil Wohnsitz oder gewöhnlichen Aufenthalt in der Schweiz und ist einer von ihnen
+Hat weder das Kind noch der beklagte Elternteil Wohnsitz oder
+gewöhnlichen Aufenthalt in der Schweiz und ist einer von ihnen
 Schweizer Bürger, so sind die Gerichte am Heimatort zuständig.
 Art. 81
 
 3. Ansprüche
 Dritter
 
-20
-
 Die nach Artikel 79 und 80 zuständigen schweizerischen Gerichte
 entscheiden ebenfalls:
-
-291
-
-Bundesgesetz
-
 a.
 
-über Ansprüche von Behörden, die für den Unterhalt des Kindes Vorschuss geleistet haben;
+über Ansprüche von Behörden, die für den Unterhalt des
+Kindes Vorschuss geleistet haben;
 
 b.
 
-über Ansprüche der Mutter auf Unterhalt und Ersatz der durch
-die Geburt entstandenen Kosten.
+über Ansprüche der Mutter auf Unterhalt und Ersatz der
+durch die Geburt entstandenen Kosten.
 
 Art. 82
 II. Anwendbares
@@ -1261,33 +1316,27 @@ am gewöhnlichen Aufenthalt des Kindes.
 des gewöhnlichen Aufenthaltes des Kindes, besitzen aber die Eltern
 und das Kind die gleiche Staatsangehörigkeit, so ist ihr gemeinsames
 Heimatrecht anzuwenden.
-3 Die
+3 Die Bestimmungen dieses Gesetzes über den Namen (Art. 33, 37–
 
-Bestimmungen dieses Gesetzes über den Namen (Art. 33,
-37–40), den Schutz Minderjähriger (Art. 85) und das Erbrecht
-(Art. 90–95) sind vorbehalten.
+40), den Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 90–
+95) sind vorbehalten.
 Art. 83
 2. Unterhaltspflicht
 
 1 Für die Unterhaltspflicht zwischen Eltern und Kind gilt das Haager
 
-Übereinkommen vom 2. Oktober 19739 über das auf Unterhaltspflichten anzuwendende Recht.
-2 Soweit das Übereinkommen die Ansprüche der Mutter auf Unterhalt
+Übereinkommen vom 2. Oktober 197311 über das auf Unterhaltspflichten anzuwendende Recht.
+2 Soweit das Übereinkommen die Ansprüche der Mutter auf Unter-
 
-und Ersatz der durch die Geburt entstandenen Kosten nicht regelt, gilt
-es sinngemäss.
+halt und Ersatz der durch die Geburt entstandenen Kosten nicht
+regelt, gilt es sinngemäss.
 Art. 84
-III. Ausländische 1 Ausländische Entscheidungen betreffend die Beziehungen zwischen
+III. Ausländische 1 Ausländische
 Entscheidungen
 
-Eltern und Kind werden in der Schweiz anerkannt, wenn sie im Staat
-ergangen sind, in dem das Kind seinen gewöhnlichen Aufenthalt oder
-der beklagte Elternteil seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
-2 Die Bestimmungen dieses Gesetzes über den Namen (Art. 39), den
+Entscheidungen betreffend die Beziehungen zwischen Eltern und Kind werden in der Schweiz anerkannt, wenn sie
 
-Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 96) sind vorbehalten.
-
-9
+11
 
 SR 0.211.213.01
 
@@ -1297,6 +1346,11 @@ SR 0.211.213.01
 
 Internationales Privatrecht
 
+im Staat ergangen sind, in dem das Kind seinen gewöhnlichen Aufenthalt oder der beklagte Elternteil seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
+2 Die Bestimmungen dieses Gesetzes über den Namen (Art. 39), den
+
+Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 96) sind vorbehalten.
+
 5. Kapitel:
 Vormundschaft und andere Schutzmassnahmen
 Art. 85
@@ -1304,9 +1358,9 @@ Art. 85
 
 keit der schweizerischen Gerichte oder Behörden, das anwendbare
 Recht und die Anerkennung ausländischer Entscheidungen oder
-Massnahmen das Haager Übereinkommen vom 5. Oktober 196110
-über die Zuständigkeit der Behörden und das anzuwendende Recht auf
-dem Gebiet des Schutzes von Minderjährigen.
+Massnahmen das Haager Übereinkommen vom 5. Oktober 196112
+über die Zuständigkeit der Behörden und das anzuwendende Recht
+auf dem Gebiet des Schutzes von Minderjährigen.
 2 Das Übereinkommen gilt sinngemäss für Volljährige oder für Per-
 
 sonen, die nur nach schweizerischem Recht minderjährig sind, sowie
@@ -1322,31 +1376,26 @@ Art. 86
 I. Zuständigkeit
 1. Grundsatz
 
-1 Für das Nachlassverfahren und die erbrechtlichen Streitigkeiten sind
+1 Für
 
-die schweizerischen Gerichte oder Behörden am letzten Wohnsitz des
-Erblassers zuständig.
+das Nachlassverfahren und die erbrechtlichen Streitigkeiten
+sind die schweizerischen Gerichte oder Behörden am letzten Wohnsitz des Erblassers zuständig.
+
 2 Vorbehalten ist die Zuständigkeit des Staates, der für Grundstücke
 
 auf seinem Gebiet die ausschliessliche Zuständigkeit vorsieht.
 Art. 87
 2. Heimatzuständigkeit
 
+12
+
+22
+
 1 War
 
 der Erblasser Schweizer Bürger mit letztem Wohnsitz im
 Ausland, so sind die schweizerischen Gerichte oder Behörden am
-Heimatort zuständig, soweit sich die ausländische Behörde mit seinem
-Nachlass nicht befasst.
-2 Sie sind stets zuständig wenn ein Schweizer Bürger mit letztem
-
-Wohnsitz im Ausland sein in der Schweiz gelegenes Vermögen oder
-seinen gesamten Nachlass durch letztwillige Verfügung oder Erbvertrag der schweizerischen Zuständigkeit oder dem schweizerischen
-Recht unterstellt hat. Artikel 86 Absatz 2 ist vorbehalten.
-
-10
-
-22
+Heimatort zuständig, soweit sich die ausländische Behörde mit seinem Nachlass nicht befasst.
 
 SR 0.211.231.01
 
@@ -1354,25 +1403,29 @@ SR 0.211.231.01
 
 Bundesgesetz
 
+2 Sie sind stets zuständig wenn ein Schweizer Bürger mit letztem
+
+Wohnsitz im Ausland sein in der Schweiz gelegenes Vermögen oder
+seinen gesamten Nachlass durch letztwillige Verfügung oder Erbvertrag der schweizerischen Zuständigkeit oder dem schweizerischen
+Recht unterstellt hat. Artikel 86 Absatz 2 ist vorbehalten.
 Art. 88
 3. Zuständigkeit
-am Ort der gelegenen Sache
+am Ort der
+gelegenen Sache
 
 1 War der Erblasser Ausländer mit letztem Wohnsitz im Ausland, so
 
-sind die schweizerischen Gerichte oder Behörden am Ort der gelegenen Sache für den in der Schweiz gelegenen Nachlass zuständig, soweit sich die ausländischen Behörden damit nicht befassen.
-2 Befindet sich Vermögen an mehreren Orten, so sind die zuerst an-
+sind die schweizerischen Gerichte oder Behörden am Ort der gelegenen Sache für den in der Schweiz gelegenen Nachlass zuständig,
+soweit sich die ausländischen Behörden damit nicht befassen.
+2 Befindet sich Vermögen an mehreren Orten, so sind die zuerst
 
-gerufenen schweizerischen Gerichte oder Behörden zuständig.
+angerufenen schweizerischen Gerichte oder Behörden zuständig.
 Art. 89
 4. Sichernde
 Massnahmen
 
-Hinterlässt der Erblasser mit letztem Wohnsitz im Ausland Vermögen
-in der Schweiz, so ordnen die schweizerischen Behörden am Ort der
-gelegenen Sache die zum einstweiligen Schutz der Vermögenswerte
-notwendigen Massnahmen an.
-Art. 90
+Hinterlässt der Erblasser mit letztem Wohnsitz im Ausland Vermögen in der Schweiz, so ordnen die schweizerischen Behörden am Ort
+der gelegenen Sache die zum einstweiligen Schutz der Vermögenswerte notwendigen Massnahmen an.
 
 II. Anwendbares
 Recht
@@ -1380,9 +1433,10 @@ Recht
 Wohnsitz
 in der Schweiz
 
-1 Der Nachlass einer Person mit letztem Wohnsitz in der Schweiz un-
+1 Der Nachlass einer Person mit letztem Wohnsitz in der Schweiz
 
-tersteht schweizerischem Recht.
+Art. 90
+untersteht schweizerischem Recht.
 2 Ein Ausländer kann jedoch durch letztwillige Verfügung oder Erb-
 
 vertrag den Nachlass einem seiner Heimatrechte unterstellen. Diese
@@ -1390,16 +1444,23 @@ Unterstellung fällt dahin, wenn er im Zeitpunkt des Todes diesem
 Staat nicht mehr angehört hat oder wenn er Schweizer Bürger geworden ist.
 Art. 91
 
-2. Letzter Wohnsitz im Ausland
+2. Letzter Wohn- 1 Der Nachlass einer Person mit letztem Wohnsitz im Ausland untersitz im Ausland
 
-1 Der Nachlass einer Person mit letztem Wohnsitz im Ausland unter-
+steht dem Recht, auf welches das Kollisionsrecht des Wohnsitzstaates verweist.
 
-steht dem Recht, auf welches das Kollisionsrecht des Wohnsitzstaates
-verweist.
-2 Soweit nach Artikel 87 die schweizerischen Gerichte oder Behörden
+2 Soweit nach Artikel 87 die schweizerischen Gerichte oder Behör-
 
-am Heimatort zuständig sind, untersteht der Nachlass eines Schweizers mit letztem Wohnsitz im Ausland schweizerischem Recht, es sei
-denn, der Erblasser habe in der letztwilligen Verfügung oder im Erbvertrag ausdrücklich das Recht an seinem letzten Wohnsitz vorbehalten.
+den am Heimatort zuständig sind, untersteht der Nachlass eines
+Schweizers mit letztem Wohnsitz im Ausland schweizerischem
+Recht, es sei denn, der Erblasser habe in der letztwilligen Verfügung
+oder im Erbvertrag ausdrücklich das Recht an seinem letzten Wohnsitz vorbehalten.
+
+23
+
+291
+
+Internationales Privatrecht
+
 Art. 92
 3. Umfang
 des Erbstatuts
@@ -1410,23 +1471,17 @@ und Nachlassabwicklung
 lass gehört, wer in welchem Umfang daran berechtigt ist, wer die
 Schulden des Nachlasses trägt, welche Rechtsbehelfe und Massnahmen zulässig sind und unter welchen Voraussetzungen sie angerufen
 werden können.
-2 Die Durchführung der einzelnen Massnahmen richtet sich nach dem
+2 Die
 
-Recht am Ort der zuständigen Behörde. Diesem Recht unterstehen
-23
-
-291
-
-Internationales Privatrecht
-
-namentlich die sichernden Massnahmen und die Nachlassabwicklung
-mit Einschluss der Willensvollstreckung.
+Durchführung der einzelnen Massnahmen richtet sich nach
+dem Recht am Ort der zuständigen Behörde. Diesem Recht unterstehen namentlich die sichernden Massnahmen und die Nachlassabwicklung mit Einschluss der Willensvollstreckung.
 Art. 93
+
 4. Form
 
 1 Für die Form der letztwilligen Verfügung gilt das Haager Überein-
 
-kommen vom 5. Oktober 196111 über das auf die Form letztwilliger
+kommen vom 5. Oktober 196113 über das auf die Form letztwilliger
 Verfügungen anwendbare Recht.
 2 Dieses Übereinkommen gilt sinngemäss auch für die Form anderer
 
@@ -1437,7 +1492,6 @@ Art. 94
 Eine Person kann von Todes wegen verfügen, wenn sie im Zeitpunkt
 der Verfügung nach dem Recht am Wohnsitz oder am gewöhnlichen
 Aufenthalt oder nach dem Recht eines ihrer Heimatstaaten verfügungsfähig ist.
-Art. 95
 
 6. Erbverträge
 und gegenseitige
@@ -1446,6 +1500,7 @@ von Todes wegen
 
 1 Der Erbvertrag untersteht dem Recht am Wohnsitz des Erblassers
 
+Art. 95
 zur Zeit des Vertragsabschlusses.
 2 Unterstellt ein Erblasser im Vertrag den ganzen Nachlass seinem
 
@@ -1456,18 +1511,24 @@ sitzrecht jedes Verfügenden oder dem von ihnen gewählten gemeinsamen Heimatrec
 4 Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die
 
 Form und die Verfügungsfähigkeit (Art. 93 und 94).
-Art. 96
-III. Ausländische 1 Ausländische Entscheidungen, Massnahmen und Urkunden, die den
-Entscheidungen,
-Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneten
-Massnahmen,
-Urkunden und
-Nachlass werden in der Schweiz anerkannt:
-Rechte
 
-11
+13
 
 24
+
+SR 0.211.312.1
+
+291
+
+Bundesgesetz
+
+Art. 96
+III. Ausländische 1 Ausländische Entscheidungen, Massnahmen und Urkunden, die
+Entscheidungen,
+den Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneMassnahmen,
+Urkunden und
+ten Nachlass werden in der Schweiz anerkannt:
+Rechte
 
 a.
 
@@ -1481,12 +1542,6 @@ b.
 wenn sie Grundstücke betreffen und in dem Staat, in dem sie
 liegen, getroffen, ausgestellt oder festgestellt worden sind
 oder wenn sie dort anerkannt werden.
-
-SR 0.211.312.1
-
-291
-
-Bundesgesetz
 
 2 Beansprucht ein Staat für die in seinem Gebiet liegenden Grund-
 
@@ -1502,17 +1557,16 @@ I. Zuständigkeit
 1. Grundstücke
 
 Für Klagen betreffend dingliche Rechte an Grundstücken in der
-Schweiz sind die Gerichte am Ort der gelegenen Sache ausschliesslich
-zuständig.
+Schweiz sind die Gerichte am Ort der gelegenen Sache ausschliesslich zuständig.
 Art. 98
 
 2. Bewegliche
 Sachen
 
-1 Für Klagen betreffend dingliche Rechte an beweglichen Sachen sind
+1 Für Klagen betreffend dingliche Rechte an beweglichen Sachen
 
-die schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher
-fehlt, diejenigen am gewöhnlichen Aufenthalt des Beklagten zuständig.
+sind die schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen Aufenthalt des Beklagten
+zuständig.
 2 Hat der Beklagte in der Schweiz weder Wohnsitz noch gewöhnli-
 
 chen Aufenthalt, so sind die schweizerischen Gerichte am Ort der
@@ -1525,28 +1579,10 @@ Recht
 1 Dingliche Rechte an Grundstücken unterstehen dem Recht am Ort
 
 der gelegenen Sache.
-2 Für Ansprüche aus Immissionen, die von einem Grundstück ausge-
+2 Für Ansprüche aus Immissionen, die von einem Grundstück aus-
 
-hen, gelten die Bestimmungen dieses Gesetzes über unerlaubte
+gehen, gelten die Bestimmungen dieses Gesetzes über unerlaubte
 Handlungen (Art. 138).
-Art. 100
-2. Bewegliche
-Sachen
-a. Grundsatz
-
-1 Erwerb und Verlust dinglicher Rechte an beweglichen Sachen un-
-
-terstehen dem Recht des Staates, in dem die Sache im Zeitpunkt des
-Vorgangs, aus dem der Erwerb oder der Verlust hergeleitet wird, liegt.
-2 Inhalt und Ausübung dinglicher Rechte an beweglichen Sachen un-
-
-terstehen dem Recht am Ort der gelegenen Sache.
-Art. 101
-b. Sachen
-im Transit
-
-Rechtsgeschäftlicher Erwerb und Verlust dinglicher Rechte an Sachen
-im Transit unterstehen dem Recht des Bestimmungsstaates.
 
 25
 
@@ -1554,95 +1590,119 @@ im Transit unterstehen dem Recht des Bestimmungsstaates.
 
 Internationales Privatrecht
 
-Art. 102
+Art. 100
+2. Bewegliche
+Sachen
+a. Grundsatz
+
+1 Erwerb
+
+und Verlust dinglicher Rechte an beweglichen Sachen
+unterstehen dem Recht des Staates, in dem die Sache im Zeitpunkt
+des Vorgangs, aus dem der Erwerb oder der Verlust hergeleitet wird,
+liegt.
+
+2 Inhalt und Ausübung dinglicher Rechte an beweglichen Sachen
+
+unterstehen dem Recht am Ort der gelegenen Sache.
+Art. 101
+b. Sachen
+im Transit
+
+Rechtsgeschäftlicher Erwerb und Verlust dinglicher Rechte an
+Sachen im Transit unterstehen dem Recht des Bestimmungsstaates.
+
 c. Sachen, die
 in die Schweiz
 gelangen
 
 1 Gelangt eine bewegliche Sache in die Schweiz und ist der Erwerb
 
+Art. 102
 oder der Verlust eines dinglichen Rechts an ihr nicht bereits im Ausland erfolgt, so gelten die im Ausland eingetretenen Vorgänge als in
 der Schweiz erfolgt.
 2 Gelangt eine bewegliche Sache in die Schweiz und ist an ihr im
 
 Ausland ein Eigentumsvorbehalt gültig begründet worden, der den
-Anforderungen des schweizerischen Rechts nicht genügt, so bleibt der
-Eigentumsvorbehalt in der Schweiz noch während drei Monaten
+Anforderungen des schweizerischen Rechts nicht genügt, so bleibt
+der Eigentumsvorbehalt in der Schweiz noch während drei Monaten
 gültig.
 3 Dem gutgläubigen Dritten kann der Bestand eines solchen Eigen-
 
 tumsvorbehalts nicht entgegengehalten werden.
 Art. 103
-d. Eigentumsvorbehalt an Sachen, die ausgeführt werden
+d. Eigentumsvorbehalt an
+Sachen, die
+ausgeführt
+werden
 
 Der Eigentumsvorbehalt an einer zur Ausfuhr bestimmten beweglichen Sache untersteht dem Recht des Bestimmungsstaates.
-Art. 104
 
 e. Rechtswahl
 
 1 Die Parteien können den Erwerb und den Verlust dinglicher Rechte
 
-an beweglichen Sachen dem Recht des Abgangs- oder des Bestimmungsstaates oder dem Recht unterstellen, dem das zugrundeliegende
-Rechtsgeschäft untersteht.
+Art. 104
+an beweglichen Sachen dem Recht des Abgangs- oder des Bestimmungsstaates oder dem Recht unterstellen, dem das zugrundeliegende Rechtsgeschäft untersteht.
 2 Die Rechtswahl kann Dritten nicht entgegengehalten werden.
 
 Art. 105
 3. Besondere
 Regeln
 a. Verpfändung
-von Forderungen, Wertpapieren und anderen
-Rechten
+von Forderungen, Wertpapieren und
+anderen Rechten
+
+26
 
 1 Die
 
 Verpfändung von Forderungen, Wertpapieren und anderen
 Rechten untersteht dem von den Parteien gewählten Recht. Die
 Rechtswahl kann Dritten nicht entgegengehalten werden.
+
+291
+
+Bundesgesetz
+
 2 Fehlt eine Rechtswahl, so untersteht die Verpfändung von Forde-
 
-rungen und Wertpapieren dem Recht am gewöhnlichen Aufenthalt des
-Pfandgläubigers; die Verpfändung anderer Rechte untersteht dem auf
-diese anwendbaren Recht.
+rungen und Wertpapieren dem Recht am gewöhnlichen Aufenthalt
+des Pfandgläubigers; die Verpfändung anderer Rechte untersteht
+dem auf diese anwendbaren Recht.
 3 Dem Schuldner kann nur das Recht entgegengehalten werden, dem
 
 das verpfändete Recht untersteht.
 Art. 106
 b. Warenpapiere
 
-1 Das in einem Warenpapier bezeichnete Recht bestimmt, ob das Pa-
+1 Das in einem Warenpapier bezeichnete Recht bestimmt, ob das
 
-pier die Ware vertritt. Ist im Papier kein Recht bezeichnet, so gilt das
-Recht des Staates, in dem der Aussteller seine Niederlassung hat.
-
-26
-
-291
-
-Bundesgesetz
-
+Papier die Ware vertritt. Ist im Papier kein Recht bezeichnet, so gilt
+das Recht des Staates, in dem der Aussteller seine Niederlassung hat.
 2 Vertritt ein Papier die Ware, so unterstehen die dinglichen Rechte
 
 am Papier und an der Ware dem Recht, das auf das Warenpapier als
 bewegliche Sache anwendbar ist.
 3 Machen verschiedene Parteien dingliche Rechte an der Ware gel-
 
-tend, die einen unmittelbar, die anderen aufgrund eines Warenpapiers,
-so entscheidet über den Vorrang das auf die Ware selbst anwendbare
-Recht.
+tend, die einen unmittelbar, die anderen aufgrund eines Warenpapiers, so entscheidet über den Vorrang das auf die Ware selbst
+anwendbare Recht.
 Art. 107
 c. Transportmittel
 
 Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeugen und anderen Transportmitteln sind vorbehalten.
 Art. 108
 
-III. Ausländische 1 Ausländische Entscheidungen über dingliche Rechte an GrundstücEntscheidungen
+III. Ausländische 1 Ausländische
+Entscheidungen
 
-ken werden in der Schweiz anerkannt, wenn sie im Staat, in dem sie
-liegen, ergangen sind oder wenn sie dort anerkannt werden.
+Entscheidungen über dingliche Rechte an Grundstücken werden in der Schweiz anerkannt, wenn sie im Staat, in dem
+sie liegen, ergangen sind oder wenn sie dort anerkannt werden.
 
-2 Ausländische Entscheidungen über dingliche Rechte an beweglichen
+2 Ausländische
 
-Sachen werden in der Schweiz anerkannt:
+Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt:
 a.
 
 wenn sie im Staat ergangen sind, in dem der Beklagte seinen
@@ -1658,6 +1718,12 @@ c.
 wenn sie im Staat ergangen sind, in dem sich der vereinbarte
 Gerichtsstand befindet.
 
+27
+
+291
+
+Internationales Privatrecht
+
 8. Kapitel: Immaterialgüterrecht
 Art. 109
 I. Zuständigkeit
@@ -1671,19 +1737,12 @@ Gültigkeit oder die Eintragung von Immaterialgüterrechten im Ausland.
 
 zen sich die Ansprüche im wesentlichen auf die gleichen Tatsachen
 und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle
-geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
-
-27
-
-291
-
-Internationales Privatrecht
-
-3 Hat der Beklagte keinen Wohnsitz in der Schweiz, so sind für Klagen
-
-betreffend die Gültigkeit oder die Eintragung von Immaterialgüterrechten in der Schweiz die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters oder, wenn ein
-solcher fehlt, diejenigen am Sitz der schweizerischen Registerbehörde
+geklagt werden; der zuerst angerufene Richter ist ausschliesslich
 zuständig.
+3 Hat der Beklagte keinen Wohnsitz in der Schweiz, so sind für Kla-
+
+gen betreffend die Gültigkeit oder die Eintragung von Immaterialgüterrechten in der Schweiz die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters oder, wenn ein
+solcher fehlt, diejenigen am Sitz der schweizerischen Registerbehörde zuständig.
 Art. 110
 II. Anwendbares
 Recht
@@ -1696,7 +1755,8 @@ der Schutz der Immaterialgüter beansprucht wird.
 die Parteien nach Eintritt des schädigenden Ereignisses stets vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 3 Verträge über Immaterialgüterrechte unterstehen den Bestimmun-
 
-gen dieses Gesetzes über das auf obligationenrechtliche Verträge anzuwendende Recht (Art. 122).
+gen dieses Gesetzes über das auf obligationenrechtliche Verträge
+anzuwendende Recht (Art. 122).
 Art. 111
 III. Ausländische 1 Ausländische
 Entscheidungen
@@ -1713,10 +1773,18 @@ b.
 wenn sie im Staat ergangen sind, für den der Schutz der Immaterialgüter beansprucht wird, und der Beklagte keinen
 Wohnsitz in der Schweiz hat.
 
-Ausländische Entscheidungen betreffend Gültigkeit oder Eintragung
-von Immaterialgüterrechten werden nur anerkannt, wenn sie im Staat
-ergangen sind, für den der Schutz beansprucht wird, oder wenn sie
-dort anerkannt werden.
+2 Ausländische
+
+Entscheidungen betreffend Gültigkeit oder Eintragung von Immaterialgüterrechten werden nur anerkannt, wenn sie im
+
+28
+
+291
+
+Bundesgesetz
+
+Staat ergangen sind, für den der Schutz beansprucht wird, oder wenn
+sie dort anerkannt werden.
 
 9. Kapitel: Obligationenrecht
 1. Abschnitt: Verträge
@@ -1729,32 +1797,28 @@ I. Zuständigkeit
 Klagen aus Vertrag sind die schweizerischen Gerichte am
 Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an
 seinem gewöhnlichen Aufenthalt zuständig.
+
 2 Für
 
 Klagen aufgrund der Tätigkeit einer Niederlassung in der
 Schweiz sind überdies die Gerichte am Ort der Niederlassung zuständig.
-
-28
-
-291
-
-Bundesgesetz
-
 Art. 113
+
 2. Erfüllungsort
 
 Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt,
 noch eine Niederlassung in der Schweiz, ist aber die Leistung in der
-Schweiz zu erbringen, so kann beim schweizerischen Gericht am Erfüllungsort geklagt werden.
-Art. 114
+Schweiz zu erbringen, so kann beim schweizerischen Gericht am
+Erfüllungsort geklagt werden.
 
 3. Verträge mit
 Konsumenten
 
-1 Für die Klagen eines Konsumenten aus einem Vertrag, der den Vor-
+1 Für die Klagen eines Konsumenten aus einem Vertrag, der den
 
-aussetzungen von Artikel 120 Absatz 1 entspricht, sind nach Wahl des
-Konsumenten die schweizerischen Gerichte zuständig:
+Art. 114
+Voraussetzungen von Artikel 120 Absatz 1 entspricht, sind nach
+Wahl des Konsumenten die schweizerischen Gerichte zuständig:
 a.
 
 am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder
@@ -1770,13 +1834,25 @@ seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt verzichten.
 Art. 115
 4. Arbeitsverträge
 
-1 Für Klagen aus Arbeitsvertrag sind die schweizerischen Gerichte am
+1 Für Klagen aus Arbeitsvertrag sind die schweizerischen Gerichte
 
-Wohnsitz des Beklagten oder am Ort zuständig, wo der Arbeitnehmer
-gewöhnlich seine Arbeit verrichtet.
+am Wohnsitz des Beklagten oder am Ort zuständig, wo der Arbeitnehmer gewöhnlich seine Arbeit verrichtet.
 2 Für Klagen des Arbeitnehmers sind überdies die schweizerischen
 
 Gerichte an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt zuständig.
+
+29
+
+291
+
+Internationales Privatrecht
+
+3 Für Klagen bezüglich der auf die Arbeitsleistung anzuwendenden
+
+Arbeits- und Lohnbedingungen sind zudem die Schweizer Gerichte
+am Ort zuständig, an den der Arbeitnehmer für einen begrenzten
+Zeitraum und zur Verrichtung auch nur eines Teils seiner Arbeit aus
+dem Ausland entsandt worden ist.14
 Art. 116
 II. Anwendbares
 Recht
@@ -1784,35 +1860,37 @@ Recht
 a. Rechtswahl
 
 1 Der Vertrag untersteht dem von den Parteien gewählten Recht.
-2 Die Rechtswahl muss ausdrücklich sein oder sich eindeutig aus dem
+2 Die Rechtswahl muss ausdrücklich sein oder sich eindeutig aus
 
-Vertrag oder aus den Umständen ergeben. Im übrigen untersteht sie
-dem gewählten Recht.
-3 Die Rechtswahl kann jederzeit getroffen oder geändert werden. Wird
+dem Vertrag oder aus den Umständen ergeben. Im übrigen untersteht
+sie dem gewählten Recht.
+3 Die
 
-sie nach Vertragsabschluss getroffen oder geändert, so wirkt sie auf
-den Zeitpunkt des Vertragsabschlusses zurück. Die Rechte Dritter
-sind vorbehalten.
+Rechtswahl kann jederzeit getroffen oder geändert werden.
+Wird sie nach Vertragsabschluss getroffen oder geändert, so wirkt
+sie auf den Zeitpunkt des Vertragsabschlusses zurück. Die Rechte
+Dritter sind vorbehalten.
 Art. 117
+
 b. Fehlen einer
 Rechtswahl
 
 1 Bei Fehlen einer Rechtswahl untersteht der Vertrag dem Recht des
 
 Staates, mit dem er am engsten zusammenhängt.
-2 Es wird vermutet, der engste Zusammenhang bestehe mit dem Staat,
+2 Es
 
-in dem die Partei, welche die charakteristische Leistung erbringen
-29
+wird vermutet, der engste Zusammenhang bestehe mit dem
+Staat, in dem die Partei, welche die charakteristische Leistung
+erbringen soll, ihren gewöhnlichen Aufenthalt hat oder, wenn sie den
+Vertrag aufgrund einer beruflichen oder gewerblichen Tätigkeit
+geschlossen hat, in dem sich ihre Niederlassung befindet.
 
-291
-
-Internationales Privatrecht
-
-soll, ihren gewöhnlichen Aufenthalt hat oder, wenn sie den Vertrag
-aufgrund einer beruflichen oder gewerblichen Tätigkeit geschlossen
-hat, in dem sich ihre Niederlassung befindet.
 3 Als charakteristische Leistung gilt namentlich:
+
+14
+
+30
 
 a.
 
@@ -1833,15 +1911,24 @@ bei Verwahrungsverträgen die Leistung des Verwahrers;
 
 e.
 
-bei Garantie- oder Bürgschaftsverträgen die Leistung des Garanten oder des Bürgen.
+bei Garantie- oder Bürgschaftsverträgen die Leistung des
+Garanten oder des Bürgen.
+
+Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
+(SR 823.20).
+
+291
+
+Bundesgesetz
 
 Art. 118
 2. Im besonderen 1 Für den Kauf beweglicher körperlicher Sachen gilt das Haager
-a. Kauf bewegli- Übereinkommen vom 15. Juni 195512 betreffend das auf internationacher körperlicher
+a. Kauf bewegli- Übereinkommen vom 15. Juni 195515 betreffend das auf internatiocher körperlicher
 Sachen
-le Kaufverträge über bewegliche körperliche Sachen anzuwendende
+nale Kaufverträge über bewegliche körperliche Sachen anzuwen-
 
-Recht.
+dende Recht.
 2 Artikel 120 ist vorbehalten.
 
 Art. 119
@@ -1854,15 +1941,11 @@ Recht des Staates, in dem sich die Grundstücke befinden.
 3 Die Form untersteht dem Recht des Staates, in dem sich das Grund-
 
 stück befindet, es sei denn, dieses Recht lasse die Anwendung eines
-anderen Rechts zu. Für ein Grundstück in der Schweiz richtet sich die
-Form nach schweizerischem Recht.
+anderen Rechts zu. Für ein Grundstück in der Schweiz richtet sich
+die Form nach schweizerischem Recht.
 Art. 120
 c. Verträge mit
 Konsumenten
-
-12
-
-30
 
 1 Verträge über Leistungen des üblichen Verbrauchs, die für den per-
 
@@ -1876,16 +1959,10 @@ wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat;
 b.
 
 wenn in diesem Staat dem Vertragsabschluss ein Angebot
-oder eine Werbung vorausgegangen ist und der Konsument in
-
-SR 0.221.211.4
-
-291
-
-Bundesgesetz
-
-diesem Staat die zum Vertragsabschluss erforderlichen
+oder eine Werbung vorausgegangen ist und der Konsument
+in diesem Staat die zum Vertragsabschluss erforderlichen
 Rechtshandlungen vorgenommen hat, oder
+
 c.
 
 wenn der Anbieter den Konsumenten veranlasst hat, sich ins
@@ -1903,25 +1980,35 @@ Arbeitnehmer gewöhnlich seine Arbeit verrichtet.
 
 Staaten, so untersteht der Arbeitsvertrag dem Recht des Staates, in
 dem sich die Niederlassung oder, wenn eine solche fehlt, der Wohnsitz oder der gewöhnliche Aufenthalt des Arbeitgebers befindet.
-3 Die Parteien können den Arbeitsvertrag dem Recht des Staates un-
+15
 
-terstellen, in dem der Arbeitnehmer seinen gewöhnlichen Aufenthalt
-hat oder in dem der Arbeitgeber seine Niederlassung, seinen Wohnsitz
-oder seinen gewöhnlichen Aufenthalt hat.
+SR 0.221.211.4
+
+31
+
+291
+
+Internationales Privatrecht
+
+3 Die
+
+Parteien können den Arbeitsvertrag dem Recht des Staates
+unterstellen, in dem der Arbeitnehmer seinen gewöhnlichen Aufenthalt hat oder in dem der Arbeitgeber seine Niederlassung, seinen
+Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.
 Art. 122
+
 e. Verträge
 über Immaterialgüterrechte
 
-1 Verträge
+1 Verträge über Immaterialgüterrechte unterstehen dem Recht des
 
-über Immaterialgüterrechte unterstehen dem Recht des
-Staates, in dem derjenige, der das Immaterialgüterrecht überträgt oder
-die Benutzung an ihm einräumt, seinen gewöhnlichen Aufenthalt hat.
+Staates, in dem derjenige, der das Immaterialgüterrecht überträgt
+oder die Benutzung an ihm einräumt, seinen gewöhnlichen Aufenthalt hat.
 2 Eine Rechtswahl ist zulässig.
-3 Verträge zwischen Arbeitgebern und Arbeitnehmern über Rechte an
+3 Verträge zwischen Arbeitgebern und Arbeitnehmern über Rechte
 
-Immaterialgütern, die der Arbeitnehmer im Rahmen der Erfüllung des
-Arbeitsvertrages geschaffen hat, unterstehen dem auf den Arbeitsvertrag anwendbaren Recht.
+an Immaterialgütern, die der Arbeitnehmer im Rahmen der Erfüllung
+des Arbeitsvertrages geschaffen hat, unterstehen dem auf den Arbeitsvertrag anwendbaren Recht.
 Art. 123
 3. Gemeinsame
 Bestimmungen
@@ -1929,31 +2016,27 @@ a. Schweigen
 auf einen
 Antrag
 
-Schweigt eine Partei auf einen Antrag zum Abschluss eines Vertrages,
-so kann sie sich für die Wirkungen des Schweigens auf das Recht des
-Staates berufen, in dem sie ihren gewöhnlichen Aufenthalt hat.
-Art. 124
+Schweigt eine Partei auf einen Antrag zum Abschluss eines Vertrages, so kann sie sich für die Wirkungen des Schweigens auf das
+Recht des Staates berufen, in dem sie ihren gewöhnlichen Aufenthalt
+hat.
 
 b. Form
 
-1 Der Vertrag ist formgültig, wenn er dem auf den Vertrag anwendba-
+1 Der Vertrag ist formgültig, wenn er dem auf den Vertrag anwend-
 
-ren Recht oder dem Recht am Abschlussort entspricht.
+Art. 124
+baren Recht oder dem Recht am Abschlussort entspricht.
 2 Befinden sich die Parteien im Zeitpunkt des Vertragsabschlusses in
 
-verschiedenen Staaten, so genügt es, wenn die Form dem Recht eines
-dieser Staaten entspricht.
-3 Schreibt das auf den Vertrag anwendbare Recht die Beachtung einer
+verschiedenen Staaten, so genügt es, wenn die Form dem Recht
+eines dieser Staaten entspricht.
+3 Schreibt
 
-Form zum Schutz einer Partei vor, so richtet sich die Formgültigkeit
-31
-
-291
-
-Internationales Privatrecht
-
-ausschliesslich nach diesem Recht, es sei denn, dieses lasse die Anwendung eines anderen Rechts zu.
+das auf den Vertrag anwendbare Recht die Beachtung
+einer Form zum Schutz einer Partei vor, so richtet sich die Formgültigkeit ausschliesslich nach diesem Recht, es sei denn, dieses lasse
+die Anwendung eines anderen Rechts zu.
 Art. 125
+
 c. Erfüllungsund Untersuchungsmodalitäten
 
 Erfüllungs- und Untersuchungsmodalitäten unterstehen dem Recht
@@ -1962,14 +2045,21 @@ Art. 126
 
 d. Stellvertretung 1 Bei rechtsgeschäftlicher Vertretung untersteht das Verhältnis zwi-
 
-schen dem Vertretenen und dem Vertreter dem auf ihren Vertrag anwendbaren Recht.
-2 Die Voraussetzungen, unter denen eine Handlung des Vertreters den
+schen dem Vertretenen und dem Vertreter dem auf ihren Vertrag
+anwendbaren Recht.
 
-Vertretenen gegenüber dem Dritten verpflichtet, unterstehen dem
-Recht des Staates, in dem der Vertreter seine Niederlassung hat oder,
-wenn eine solche fehlt oder für den Dritten nicht erkennbar ist, dem
-Recht des Staates, in dem der Vertreter im Einzelfall hauptsächlich
-handelt.
+32
+
+291
+
+Bundesgesetz
+
+2 Die Voraussetzungen, unter denen eine Handlung des Vertreters
+
+den Vertretenen gegenüber dem Dritten verpflichtet, unterstehen
+dem Recht des Staates, in dem der Vertreter seine Niederlassung hat
+oder, wenn eine solche fehlt oder für den Dritten nicht erkennbar ist,
+dem Recht des Staates, in dem der Vertreter im Einzelfall hauptsächlich handelt.
 3 Steht der Vertreter in einem Arbeitsverhältnis zum Vertretenen und
 
 besitzt er keine eigene Geschäftsniederlassung, so befindet sich der
@@ -1995,42 +2085,48 @@ Recht
 aus ungerechtfertigter Bereicherung unterstehen dem
 Recht, dem das bestehende oder das vermeintliche Rechtsverhältnis
 unterstellt ist, aufgrund dessen die Bereicherung stattgefunden hat.
+
 2 Besteht kein Rechtsverhältnis, so unterstehen die Ansprüche aus
 
 ungerechtfertigter Bereicherung dem Recht des Staates, in dem die
 Bereicherung eingetreten ist; die Parteien können vereinbaren, dass
 das Recht am Gerichtsort anzuwenden ist.
 
-32
-
-291
-
-Bundesgesetz
-
 3. Abschnitt: Unerlaubte Handlungen
 Art. 129
 I. Zuständigkeit
 1. Grundsatz
 
-1 Für Klagen aus unerlaubter Handlung sind die schweizerischen Ge-
+1 Für
 
-richte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthalt oder am Ort seiner Niederlassung zuständig.
+Klagen aus unerlaubter Handlung sind die schweizerischen
+Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt,
+diejenigen an seinem gewöhnlichen Aufenthalt oder am Ort seiner
+Niederlassung zuständig.
+
 2 Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt,
 
 noch eine Niederlassung in der Schweiz, so kann beim schweizerischen Gericht am Handlungs- oder am Erfolgsort geklagt werden.
 3 Können mehrere Beklagte in der Schweiz belangt werden und stüt-
 
 zen sich die Ansprüche im wesentlichen auf die gleichen Tatsachen
+33
+
+291
+
+Internationales Privatrecht
+
 und Rechtsgründe, so kann bei jedem zuständigen Richter gegen alle
-geklagt werden; der zuerst angerufene Richter ist ausschliesslich zuständig.
+geklagt werden; der zuerst angerufene Richter ist ausschliesslich
+zuständig.
 Art. 130
 2. Im
 besonderen
 
-1 Ist durch eine Kernanlage oder beim Transport vom Kernmaterialien
+1 Ist durch eine Kernanlage oder beim Transport vom Kernmateria-
 
-Schaden verursacht worden, so sind die schweizerischen Gerichte des
-Ortes zuständig, an dem das schädigende Ereignis eingetreten ist.
+lien Schaden verursacht worden, so sind die schweizerischen Gerichte des Ortes zuständig, an dem das schädigende Ereignis eingetreten
+ist.
 2 Kann dieser Ort nicht ermittelt werden, so sind:
 
 a.
@@ -2041,40 +2137,43 @@ gelegen ist;
 b.
 
 wenn der Inhaber einer Transportbewilligung haftet, die
-schweizerischen Gerichte des Ortes zuständig, an dem der Inhaber der Transportbewilligung seinen Wohnsitz oder sein
+schweizerischen Gerichte des Ortes zuständig, an dem der
+Inhaber der Transportbewilligung seinen Wohnsitz oder sein
 Gerichtsdomizil hat.
 
 3 Klagen zur Durchsetzung des Auskunftsrechts gegen den Inhaber
 
-einer Datensammlung können bei den in Artikel 129 genannten Gerichten oder bei den schweizerischen Gerichten am Ort, wo die Datensammlung geführt oder verwendet wird, eingereicht werden.13
+einer Datensammlung können bei den in Artikel 129 genannten
+Gerichten oder bei den schweizerischen Gerichten am Ort, wo die
+Datensammlung geführt oder verwendet wird, eingereicht werden.16
 Art. 131
 3. Unmittelbares
 Forderungsrecht
 
-13
-
-Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen den
-Haftpflichtversicherer sind die schweizerischen Gerichte am Ort der
-Niederlassung des Versicherers oder diejenigen am Handlungs- oder
-am Erfolgsort zuständig.
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft
-seit 1. Juli 1993 (SR 235.1).
-
-33
-
-291
-
-Internationales Privatrecht
-
+Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen
+den Haftpflichtversicherer sind die schweizerischen Gerichte am Ort
+der Niederlassung des Versicherers oder diejenigen am Handlungsoder am Erfolgsort zuständig.
 Art. 132
+
 II. Anwendbares
 Recht
-1. Im allgemeinen
+1. Im
+allgemeinen
 a. Rechtswahl
+
+16
+
+34
 
 Die Parteien können nach Eintritt des schädigenden Ereignisses stets
 vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
+in Kraft seit 1. Juli 1993 (SR 235.1).
+
+291
+
+Bundesgesetz
 
 Art. 133
 b. Fehlen einer
@@ -2088,9 +2187,9 @@ im gleichen Staat, so unterstehen Ansprüche aus unerlaubter Handlung dem Recht 
 nicht im gleichen Staat, so ist das Recht des Staates anzuwenden, in
 dem die unerlaubte Handlung begangen worden ist. Tritt der Erfolg
 nicht in dem Staat ein, in dem die unerlaubte Handlung begangen
-worden ist, so ist das Recht des Staates anzuwenden, in dem der Erfolg
-eintritt, wenn der Schädiger mit dem Eintritt des Erfolges in diesem
-Staat rechnen musste.
+worden ist, so ist das Recht des Staates anzuwenden, in dem der
+Erfolg eintritt, wenn der Schädiger mit dem Eintritt des Erfolges in
+diesem Staat rechnen musste.
 3 Wird durch eine unerlaubte Handlung ein zwischen Schädiger und
 
 Geschädigtem bestehendes Rechtsverhältnis verletzt, so unterstehen
@@ -2100,19 +2199,20 @@ Art. 134
 2. Im besonderen
 a. Strassenverkehrsunfälle
 
-Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197114 über das auf Strassenverkehrsunfälle
+Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 197117 über das auf Strassenverkehrsunfälle
 anwendbare Recht.
-Art. 135
 
 b. Produktemängel
 
 1 Ansprüche
 
+Art. 135
 aus Mängeln oder mangelhafter Beschreibung eines
 Produktes unterstehen nach Wahl des Geschädigten:
 a.
 
-dem Recht des Staates, in dem der Schädiger seine Niederlassung oder, wenn eine solche fehlt, seinen gewöhnlichen Aufenthalt hat, oder
+dem Recht des Staates, in dem der Schädiger seine Niederlassung oder, wenn eine solche fehlt, seinen gewöhnlichen
+Aufenthalt hat, oder
 
 b.
 
@@ -2122,65 +2222,69 @@ Staat ohne sein Einverständnis in den Handel gelangt ist.
 
 2 Unterstehen Ansprüche aus Mängeln oder mangelhafter Beschrei-
 
-bung eines Produktes ausländischem Recht, so können in der Schweiz
-keine weitergehenden Leistungen zugesprochen werden, als nach
-schweizerischem Recht für einen solchen Schaden zuzusprechen
-wären.
-14
-
-34
-
-SR 0.741.31
-
-291
-
-Bundesgesetz
-
+bung eines Produktes ausländischem Recht, so können in der
+Schweiz keine weitergehenden Leistungen zugesprochen werden, als
+nach schweizerischem Recht für einen solchen Schaden zuzusprechen wären.
 Art. 136
 c. Unlauterer
 Wettbewerb
 
+17
+
 1 Ansprüche aus unlauterem Wettbewerb unterstehen dem Recht des
 
 Staates, auf dessen Markt die unlautere Handlung ihre Wirkung entfaltet.
-2 Richtet sich die Rechtsverletzung ausschliesslich gegen betriebliche
 
-Interessen des Geschädigten, so ist das Recht des Staates anzuwenden,
-in dem sich die betroffene Niederlassung befindet.
+SR 0.741.31
+
+35
+
+291
+
+Internationales Privatrecht
+
+2 Richtet
+
+sich die Rechtsverletzung ausschliesslich gegen betriebliche Interessen des Geschädigten, so ist das Recht des Staates anzuwenden, in dem sich die betroffene Niederlassung befindet.
+
 3 Artikel 133 Absatz 3 ist vorbehalten.
 
 Art. 137
 d. Wettbewerbsbehinderung
 
-1 Ansprüche aus Wettbewerbsbehinderung unterstehen dem Recht des
+1 Ansprüche
 
-Staates, auf dessen Markt der Geschädigte von der Behinderung unmittelbar betroffen ist.
+aus Wettbewerbsbehinderung unterstehen dem Recht
+des Staates, auf dessen Markt der Geschädigte von der Behinderung
+unmittelbar betroffen ist.
+
 2 Unterstehen
 
 Ansprüche aus Wettbewerbsbehinderung ausländischem Recht, so können in der Schweiz keine weitergehenden Leistungen zugesprochen werden als nach schweizerischem Recht für
 eine unzulässige Wettbewerbsbehinderung zuzusprechen wären.
 Art. 138
+
 e. Immissionen
 
 Ansprüche aus schädigenden Einwirkungen, die von einem Grundstück ausgehen, unterstehen nach Wahl des Geschädigten dem Recht
-des Staates, in dem das Grundstück liegt, oder dem Recht des Staates,
-in dem der Erfolg einer Einwirkung eintritt.
-Art. 139
+des Staates, in dem das Grundstück liegt, oder dem Recht des Staates, in dem der Erfolg einer Einwirkung eintritt.
 
 f. Persönlichkeitsverletzung
 
 1 Ansprüche aus Verletzung der Persönlichkeit durch Medien, insbe-
 
+Art. 139
 sondere durch Presse, Radio, Fernsehen oder durch andere Informationsmittel in der Öffentlichkeit unterstehen nach Wahl des Geschädigten:
 a.
 
-dem Recht des Staates, in dem der Geschädigte seinen gewöhnlichen Aufenthalt hat, sofern der Schädiger mit dem Eintritt des Erfolges in diesem Staat rechnen musste;
+dem Recht des Staates, in dem der Geschädigte seinen gewöhnlichen Aufenthalt hat, sofern der Schädiger mit dem
+Eintritt des Erfolges in diesem Staat rechnen musste;
 
 b.
 
 dem Recht des Staates, in dem der Urheber der Verletzung
-seine Niederlassung oder seinen gewöhnlichen Aufenthalt hat,
-oder
+seine Niederlassung oder seinen gewöhnlichen Aufenthalt
+hat, oder
 
 c.
 
@@ -2193,25 +2297,25 @@ Erfolges in diesem Staat rechnen musste.
 Gegendarstellungsrecht gegenüber periodisch erscheinenden
 Medien richtet sich ausschliesslich nach dem Recht des Staates, in
 dem das Druckerzeugnis erschienen ist oder von dem aus die Radiooder Fernsehsendung verbreitet wurde
-35
+
+36
 
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 3 Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der
 
 Persönlichkeit durch das Bearbeiten von Personendaten sowie aus
-Beeinträchtigung des Rechts auf Auskunft über Personendaten.15
+Beeinträchtigung des Rechts auf Auskunft über Personendaten.18
 Art. 140
 3. Besondere
 Bestimmungen
 a. Mehrfache
 Haftpflichtige
 
-Sind mehrere Personen an einer unerlaubten Handlung beteiligt, so ist
-für jede von ihnen das anwendbare Recht gesondert zu bestimmen,
-unabhängig von der Art ihrer Beteiligung.
+Sind mehrere Personen an einer unerlaubten Handlung beteiligt, so
+ist für jede von ihnen das anwendbare Recht gesondert zu bestimmen, unabhängig von der Art ihrer Beteiligung.
 Art. 141
 
 b. Unmittelbares
@@ -2227,8 +2331,7 @@ Art. 142
 
 1 Das auf die unerlaubte Handlung anwendbare Recht bestimmt ins-
 
-besondere die Deliktsfähigkeit, die Voraussetzungen und den Umfang
-der Haftung sowie die Person des Haftpflichtigen.
+besondere die Deliktsfähigkeit, die Voraussetzungen und den Umfang der Haftung sowie die Person des Haftpflichtigen.
 2 Sicherheits- und Verhaltensvorschriften am Ort der Handlung sind
 
 zu berücksichtigen.
@@ -2237,44 +2340,44 @@ zu berücksichtigen.
 Art. 143
 I. Mehrheit von
 Schuldnern
-1. Ansprüche gegen mehrere
+1. Ansprüche
+gegen mehrere
 Schuldner
 
 Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechtsfolgen daraus dem Recht, dem das Rechtsverhältnis
-zwischen dem Gläubiger und dem in Anspruch genommenen Schuldner unterstellt ist.
+zwischen dem Gläubiger und dem in Anspruch genommenen
+Schuldner unterstellt ist.
 Art. 144
 
-2. Rückgriff zwi- 1 Ein Schuldner kann auf einen anderen Schuldner unmittelbar oder
-schen Schulddurch Eintritt in die Rechtsstellung des Gläubigers insoweit Rückgriff
-nern
+2. Rückgriff
+zwischen
+Schuldnern
 
-nehmen, als es die Rechte zulassen, denen die entsprechenden
+1 Ein Schuldner kann auf einen anderen Schuldner unmittelbar oder
+
+durch Eintritt in die Rechtsstellung des Gläubigers insoweit Rückgriff nehmen, als es die Rechte zulassen, denen die entsprechenden
 Schulden unterstehen.
+2 Die Durchführung des Rückgriffs untersteht dem gleichen Recht
 
-2 Die Durchführung des Rückgriffs untersteht dem gleichen Recht wie
+wie die Schuld des Rückgriffsverpflichteten. Fragen, die nur das
+Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betref18
 
-die Schuld des Rückgriffsverpflichteten. Fragen, die nur das
-Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betreffen,
-15
+Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
+in Kraft seit 1. Juli 1993 (SR 235.1).
 
-36
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft
-seit 1. Juli 1993 (SR 235.1).
+37
 
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
-unterstehen dem Recht, das auf die Schuld des Rückgriffsberechtigten
-anwendbar ist.
-3 Ob
+fen, unterstehen dem Recht, das auf die Schuld des Rückgriffsberechtigten anwendbar ist.
+3 Ob einer Einrichtung, die öffentliche Aufgaben wahrnimmt, ein
 
-einer Einrichtung, die öffentliche Aufgaben wahrnimmt, ein
 Rückgriffsrecht zusteht, bestimmt sich nach dem auf diese Einrichtung anwendbaren Recht. Für die Zulässigkeit und die Durchführung
 des Rückgriffes gelten die Absätze 1 und 2.
 Art. 145
-II. Uebergang
+II. Übergang
 einer Forderung
 1. Abtretung
 durch Vertrag
@@ -2287,17 +2390,18 @@ dem Schuldner ohne dessen Zustimmung unwirksam.
 2 Für
 
 die Abtretung einer Forderung des Arbeitnehmers ist die
-Rechtswahl nur insoweit wirksam, als Artikel 121 Absatz 3 sie für den
-Arbeitsvertrag zulässt.
-3 Die Form der Abtretung untersteht ausschliesslich dem auf den Ab-
+Rechtswahl nur insoweit wirksam, als Artikel 121 Absatz 3 sie für
+den Arbeitsvertrag zulässt.
 
-tretungsvertrag anwendbaren Recht.
+3 Die Form der Abtretung untersteht ausschliesslich dem auf den
+
+Abtretungsvertrag anwendbaren Recht.
 4 Fragen, die nur das Verhältnis zwischen den Parteien des Abtre-
 
 tungsvertrages betreffen, unterstehen dem Recht, welches auf das der
 Abtretung zugrundeliegende Rechtsverhältnis anwendbar ist.
 Art. 146
-2. Uebergang
+2. Übergang
 kraft Gesetzes
 
 1 Der Übergang einer Forderung kraft Gesetzes untersteht dem Recht
@@ -2313,9 +2417,9 @@ III. Währung
 1 Was unter einer Währung zu verstehen ist, bestimmt das Recht des
 
 Staates, dessen Währung in Frage steht.
-2 Die Wirkungen einer Währung auf die Höhe einer Schuld unterste-
+2 Die Wirkungen einer Währung auf die Höhe einer Schuld unter-
 
-hen dem Recht, das auf die Schuld anwendbar ist.
+stehen dem Recht, das auf die Schuld anwendbar ist.
 3 In welcher Währung zu zahlen ist, richtet sich nach dem Recht des
 
 Staates, in dem die Zahlung zu erfolgen hat.
@@ -2324,22 +2428,23 @@ IV. Verjährung
 und Erlöschen
 einer Forderung
 
+38
+
 1 Verjährung und Erlöschen einer Forderung unterstehen dem auf die
 
 Forderung anwendbaren Recht.
 
-37
-
 291
 
-Internationales Privatrecht
+Bundesgesetz
 
 2 Bei der Verrechnung untersteht das Erlöschen dem Recht der For-
 
 derung, deren Tilgung mit der Verrechnung bezweckt ist.
-3 Die Neuerung, der Erlass- und der Verrechnungsvertrag richten sich
+3 Die Neuerung, der Erlass- und der Verrechnungsvertrag richten
 
-nach den Bestimmungen dieses Gesetzes über das auf Verträge anwendbare Recht (Art. 116ff.).
+sich nach den Bestimmungen dieses Gesetzes über das auf Verträge
+anwendbare Recht (Art. 116ff.).
 
 5. Abschnitt: Ausländische Entscheidungen
 Art. 149
@@ -2366,40 +2471,44 @@ Wohnsitz nicht in der Schweiz hatte;
 b.
 
 wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft
-und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind;
+und am Wohnsitz oder am gewöhnlichen Aufenthalt des
+Konsumenten ergangen ist, und die Voraussetzungen von
+Artikel 120 Absatz 1 erfüllt sind;
 
 c.
 
-wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
+wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am
+Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer
+seinen Wohnsitz nicht in der Schweiz hatte;
 
 d.
 
-wenn sie Ansprüche aus dem Betrieb einer Niederlassung betrifft und am Sitz dieser Niederlassung ergangen ist;
+wenn sie Ansprüche aus dem Betrieb einer Niederlassung
+betrifft und am Sitz dieser Niederlassung ergangen ist;
 
 e.
 
-wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der
-Beklagte seinen Wohnsitz nicht in der Schweiz hatte, oder
+wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und
+der Beklagte seinen Wohnsitz nicht in der Schweiz hatte,
+oder
 
 f.
 
 wenn sie Ansprüche aus unerlaubter Handlung betrifft, am
-Handlungs- oder am Erfolgsort ergangen ist und der Beklagte
-seinen Wohnsitz nicht in der Schweiz hatte.
+Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
+
+39
+
+291
+
+Internationales Privatrecht
 
 10. Kapitel: Gesellschaftsrecht
 Art. 150
 I. Begriffe
 
-38
+1 Als Gesellschaften im Sinne dieses Gesetzes gelten organisierte
 
-291
-
-Bundesgesetz
-
-1 Als
-
-Gesellschaften im Sinne dieses Gesetzes gelten organisierte
 Personenzusammenschlüsse und organisierte Vermögenseinheiten.
 2 Für einfache Gesellschaften, die sich keine Organisation gegeben
 
@@ -2418,16 +2527,18 @@ Verantwortlichkeit haftenden Personen.
 schaftsrechtlicher Verantwortlichkeit haftende Person sind auch die
 schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher fehlt,
 diejenigen am gewöhnlichen Aufenthalt des Beklagten zuständig.
-3 Für Klagen aus Verantwortlichkeit infolge öffentlicher Ausgabe von
+3 Für Klagen aus Verantwortlichkeit infolge öffentlicher Ausgabe
 
-Beteiligungspapieren und Anleihen sind ausserdem die schweizerischen Gerichte am Ausgabeort zuständig. Diese Zuständigkeit kann
-durch eine Gerichtsstandsvereinbarung nicht ausgeschlossen werden.
+von Beteiligungspapieren und Anleihen sind ausserdem die schweizerischen Gerichte am Ausgabeort zuständig. Diese Zuständigkeit
+kann durch eine Gerichtsstandsvereinbarung nicht ausgeschlossen
+werden.
 Art. 152
 2. Haftung für
 ausländische
 Gesellschaften
 
-Für Klagen gegen die nach Artikel 159 haftenden Personen oder gegen die ausländische Gesellschaft, für die sie handeln, sind zuständig:
+Für Klagen gegen die nach Artikel 159 haftenden Personen oder
+gegen die ausländische Gesellschaft, für die sie handeln, sind zuständig:
 a.
 
 die schweizerischen Gerichte am Wohnsitz oder, wenn ein
@@ -2436,36 +2547,32 @@ Beklagten, oder
 
 b.
 
-die schweizerischen Gerichte am Ort, an dem die Gesellschaft
-tatsächlich verwaltet wird.
+die schweizerischen Gerichte am Ort, an dem die Gesellschaft tatsächlich verwaltet wird.
 
 Art. 153
 3. Schutzmassnahmen
 
-Für Massnahmen zum Schutze des in der Schweiz gelegenen Vermögens von Gesellschaften mit Sitz im Ausland sind die schweizerischen
-Gerichte oder Behörden am Ort des zu schützenden Vermögenswertes
-zuständig.
-Art. 154
+40
 
+Für Massnahmen zum Schutze des in der Schweiz gelegenen Vermögens von Gesellschaften mit Sitz im Ausland sind die schweizerischen Gerichte oder Behörden am Ort des zu schützenden Vermögenswertes zuständig.
+
+291
+
+Bundesgesetz
+
+Art. 154
 III. Anwendbares Recht
 1. Grundsatz
 
 1 Gesellschaften
 
 unterstehen dem Recht des Staates, nach dessen
-Vorschriften sie organisiert sind, wenn sie die darin vorgeschriebenen
-Publizitäts- oder Registrierungsvorschriften dieses Rechts erfüllen
-oder, falls solche Vorschriften nicht bestehen, wenn sie sich nach dem
-Recht dieses Staates organisiert haben.
+Vorschriften sie organisiert sind, wenn sie die darin vorgeschriebenen Publizitäts- oder Registrierungsvorschriften dieses Rechts erfüllen oder, falls solche Vorschriften nicht bestehen, wenn sie sich nach
+dem Recht dieses Staates organisiert haben.
+
 2 Erfüllt eine Gesellschaft diese Voraussetzungen nicht, so untersteht
 
 sie dem Recht des Staates, in dem sie tatsächlich verwaltet wird.
-39
-
-291
-
-Internationales Privatrecht
-
 Art. 155
 2. Umfang
 
@@ -2515,57 +2622,56 @@ IV. Sonderanknüpfungen
 und Anleihen
 
 Ansprüche aus öffentlicher Ausgabe von Beteiligungspapieren und
-Anleihen aufgrund von Prospekten, Zirkularen und ähnlichen Bekanntmachungen können nach dem auf die Gesellschaft anwendbaren
-Recht oder nach dem Recht des Staates geltend gemacht werden, in
-dem die Ausgabe erfolgt ist.
-Art. 157
+Anleihen aufgrund von Prospekten, Zirkularen und ähnlichen Bekanntmachungen können nach dem auf die Gesellschaft anwendbaren Recht oder nach dem Recht des Staates geltend gemacht werden,
+in dem die Ausgabe erfolgt ist.
 
 2. Namens- und
 Firmenschutz
 
 1 Wird in der Schweiz der Name oder die Firma einer im schweizeri-
 
+Art. 157
 schen Handelsregister eingetragenen Gesellschaft verletzt, so richtet
 sich deren Schutz nach schweizerischem Recht.
 2 Ist eine Gesellschaft nicht im schweizerischen Handelsregister ein-
 
 getragen, so richtet sich der Schutz ihres Namens oder ihrer Firma
 nach dem auf den unlauteren Wettbewerb (Art. 136) oder nach dem
+
+41
+
+291
+
+Internationales Privatrecht
+
 auf die Persönlichkeitsverletzung anwendbaren Recht (Art. 132, 133
 und 139).
 Art. 158
 3. Beschränkung
 der Vertretungsbefugnis
 
-40
-
 Eine Gesellschaft kann sich nicht auf die Beschränkung der Vertretungsbefugnis eines Organs oder eines Vertreters berufen, die dem
 Recht des Staates des gewöhnlichen Aufenthalts oder der Niederlassung der anderen Partei unbekannt ist, es sei denn, die andere Partei
 habe diese Beschränkung gekannt oder hätte sie kennen müssen.
-
-291
-
-Bundesgesetz
-
 Art. 159
+
 4. Haftung für
-ausländische Gesellschaften
+ausländische
+Gesellschaften
 
 Werden die Geschäfte einer Gesellschaft, die nach ausländischem
-Recht gegründet worden ist, in der Schweiz oder von der Schweiz aus
-geführt, so untersteht die Haftung der für sie handelnden Personen
-schweizerischem Recht.
+Recht gegründet worden ist, in der Schweiz oder von der Schweiz
+aus geführt, so untersteht die Haftung der für sie handelnden Personen schweizerischem Recht.
 Art. 160
 
 V. Zweignieder- 1 Eine Gesellschaft mit Sitz im Ausland kann in der Schweiz eine
 lassung ausländiZweigniederlassung haben. Diese untersteht schweizerischem Recht.
 scher Gesellschaften in der
-2 Die Vertretungsmacht einer solchen Zweigniederlassung richtet sich
+2 Die Vertretungsmacht einer solchen Zweigniederlassung richtet
 Schweiz
 
-nach schweizerischem Recht. Mindestens eine zur Vertretung befugte
-Person muss in der Schweiz Wohnsitz haben und im Handelsregister
-eingetragen sein.
+sich nach schweizerischem Recht. Mindestens eine zur Vertretung
+befugte Person muss in der Schweiz Wohnsitz haben und im Handelsregister eingetragen sein.
 3 Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur
 
 Eintragung in das Handelsregister.
@@ -2580,38 +2686,40 @@ in die Schweiz
 
 ausländische Gesellschaft kann sich ohne Liquidation und
 Neugründung dem schweizerischen Recht unterstellen, wenn das
-ausländische Recht es gestattet, die Gesellschaft die Voraussetzungen
-des ausländischen Rechts erfüllt und die Anpassung an eine schweizerische Rechtsform möglich ist.
+ausländische Recht es gestattet, die Gesellschaft die Voraussetzungen des ausländischen Rechts erfüllt und die Anpassung an eine
+schweizerische Rechtsform möglich ist.
+
 2 Der
 
 Bundesrat kann die Unterstellung unter das schweizerische
-Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es erfordern.
+Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es
+erfordern.
 Art. 162
+
 2. Massgeblicher
 Zeitpunkt
 
-1 Eine
+42
 
-Gesellschaft, die nach schweizerischem Recht eintragungspflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
-dass sie den Mittelpunkt der Geschäftstätigkeit in die Schweiz verlegt
-und sich dem schweizerischen Recht angepasst hat.
-2 Eine
+1 Eine Gesellschaft, die nach schweizerischem Recht eintragungs-
 
-Gesellschaft, die nach schweizerischem Recht nicht eintragungspflichtig ist, untersteht dem schweizerischen Recht, sobald der
-Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar
-ist, eine genügende Beziehung zur Schweiz besteht und die Anpassung an das schweizerische Recht erfolgt ist.
+pflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
+dass sie den Mittelpunkt der Geschäftstätigkeit in die Schweiz verlegt und sich dem schweizerischen Recht angepasst hat.
+
+291
+
+Bundesgesetz
+
+2 Eine Gesellschaft, die nach schweizerischem Recht nicht eintra-
+
+gungspflichtig ist, untersteht dem schweizerischen Recht, sobald der
+Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar ist, eine genügende Beziehung zur Schweiz besteht und die
+Anpassung an das schweizerische Recht erfolgt ist.
 3 Eine Kapitalgesellschaft hat vor der Eintragung durch einen Revisi-
 
 onsbericht einer vom Bundesrat hierzu ermächtigten Revisionsstelle
 nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht
 gedeckt ist.
-
-41
-
-291
-
-Internationales Privatrecht
-
 Art. 163
 VII. Verlegung
 der Gesellschaft
@@ -2624,8 +2732,7 @@ ins Ausland
 Neugründung ausländischem Recht unterstellen, wenn sie nachweist:
 a.
 
-dass die Voraussetzungen nach schweizerischem Recht erfüllt
-sind;
+dass die Voraussetzungen nach schweizerischem Recht erfüllt sind;
 
 b.
 
@@ -2639,7 +2746,7 @@ bestehender Ansprüche aufgefordert hat.
 
 2 Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle
 
-internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes16 sind vorbehalten.
+internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes19 sind vorbehalten.
 Art. 164
 2. Schulden
 der Gesellschaft
@@ -2661,28 +2768,30 @@ che werden in der Schweiz anerkannt, wenn sie im Staat ergangen
 sind:
 a.
 
-in dem die Gesellschaft ihren Sitz hat, oder wenn sie dort anerkannt werden und der Beklagte seinen Wohnsitz nicht in der
-Schweiz hatte, oder
+19
+
+in dem die Gesellschaft ihren Sitz hat, oder wenn sie dort anerkannt werden und der Beklagte seinen Wohnsitz nicht in
+der Schweiz hatte, oder
+
+SR 531
+
+43
+
+291
+
+Internationales Privatrecht
 
 b.
 
 in dem der Beklagte seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.
 
-2 Ausländische Entscheidungen über Ansprüche aus öffentlicher Aus-
+2 Ausländische
 
-gabe von Beteiligungspapieren und Anleihen aufgrund von Prospekten, Zirkularen und ähnlichen Bekanntmachungen werden in der
+Entscheidungen über Ansprüche aus öffentlicher
+Ausgabe von Beteiligungspapieren und Anleihen aufgrund von Prospekten, Zirkularen und ähnlichen Bekanntmachungen werden in der
 Schweiz anerkannt, wenn sie im Staat ergangen sind, in dem der
-Ausgabeort der Beteiligungspapiere oder Anleihen liegt und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
-
-16
-
-42
-
-SR 531
-
-291
-
-Bundesgesetz
+Ausgabeort der Beteiligungspapiere oder Anleihen liegt und der
+Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
 11. Kapitel: Konkurs und Nachlassvertrag
 Art. 166
@@ -2698,7 +2807,8 @@ wenn das Dekret im Staat, in dem es ergangen ist, vollstreckbar ist;
 
 b.
 
-wenn kein Verweigerungsgrund nach Artikel 27 vorliegt, und
+wenn kein Verweigerungsgrund nach Artikel 27 vorliegt,
+und
 
 c.
 
@@ -2708,7 +2818,7 @@ hält.
 2 Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist
 
 ein Verfahren nach Artikel 50 Absatz 1 des Schuldbetreibungs- und
-Konkursgesetzes17 bis zur Rechtskraft des Kollokationsplanes nach
+Konkursgesetzes20 bis zur Rechtskraft des Kollokationsplanes nach
 Artikel 172 dieses Gesetzes zulässig.
 Art. 167
 II. Verfahren
@@ -2728,12 +2838,21 @@ Art. 168
 2. Sichernde
 Massnahmen
 
-Sobald die Anerkennung des ausländischen Konkursdekrets beantragt
-ist, kann das Gericht auf Begehren des Antragstellers die sichernden
-Massnahmen nach den Artikeln 162–165 und 170 des
-Schuldbetreibungs- und Konkursgesetzes18 anordnen.
-Art. 169
+20
 
+44
+
+SR 281.1
+
+Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die si-
+
+291
+
+Bundesgesetz
+
+chernden Massnahmen nach den Artikeln 162–165 und 170 des
+Schuldbetreibungs- und Konkursgesetzes21 anordnen.
+Art. 169
 3. Veröffentlichung
 
 1 Die Entscheidung über die Anerkennung des ausländischen Kon-
@@ -2743,41 +2862,27 @@ kursdekrets wird veröffentlicht.
 
 dem Grundbuchamt und dem Handelsregister am Ort des Vermögens
 sowie gegebenenfalls dem eidgenössischen Institut für geistiges
-Eigentum19 mitgeteilt. Das Gleiche gilt für den Abschluss und die
-17
-18
-19
-
-SR 281.1
-SR 281.1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-43
-
-291
-
-Internationales Privatrecht
-
+Eigentum22 mitgeteilt. Das Gleiche gilt für den Abschluss und die
 Einstellung des Konkursverfahrens sowie für den Widerruf des Konkurses.
 Art. 170
 III. Rechtsfolgen
-1. Im allgemeinen
+1. Im
+allgemeinen
 
 1 Die Anerkennung des ausländischen Konkursdekrets zieht, soweit
 
-dieses Gesetz nichts anderes vorsieht, für das in der Schweiz gelegene
-Vermögen des Schuldners die konkursrechtlichen Folgen des
+dieses Gesetz nichts anderes vorsieht, für das in der Schweiz gelegene Vermögen des Schuldners die konkursrechtlichen Folgen des
 schweizerischen Rechts nach sich.
-2 Die Fristen nach schweizerischem Recht beginnen mit der Veröf-
+2 Die Fristen nach schweizerischem Recht beginnen mit der Ver-
 
-fentlichung der Entscheidung über die Anerkennung.
+öffentlichung der Entscheidung über die Anerkennung.
 3 Es wird weder eine Gläubigerversammlung noch ein Gläubigeraus-
 
 schuss gebildet.
 Art. 171
 2. Anfechtungsklage
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- und Konkursgesetzes20. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten
+Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- und Konkursgesetzes23. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten
 Konkursgläubiger erhoben werden.
 Art. 172
 
@@ -2788,10 +2893,30 @@ Art. 172
 a.
 
 die pfandversicherten Forderungen nach Artikel 219 des
-Schuldbetreibungs- und Konkursgesetzes21, und
+Schuldbetreibungs- und Konkursgesetzes24, und
 
-b.22 die nicht pfandgesicherten, aber privilegierten Forderungen
+b.25 die nicht pfandgesicherten, aber privilegierten Forderungen
 von Gläubigern mit Wohnsitz in der Schweiz.
+
+21
+22
+23
+24
+25
+
+SR 281.1
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+SR 281.1
+SR 281.1
+Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+45
+
+291
+
+Internationales Privatrecht
+
 2 Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes über
 
 Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
@@ -2803,20 +2928,6 @@ Art. 173
 4. Verteilung
 a. Anerkennung
 des ausländischen Kollokationsplanes
-20
-21
-22
-
-44
-
-SR 281.1
-SR 281.1
-Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-291
-
-Bundesgesetz
 
 1 Bleibt nach Befriedigung der Gläubiger gemäss Artikel 172 Ab-
 
@@ -2827,17 +2938,17 @@ zur Verfügung gestellt.
 ausländische Kollokationsplan anerkannt worden ist.
 3 Für die Anerkennung des ausländischen Kollokationsplanes ist das
 
-schweizerische Gericht zuständig, welches das ausländische Konkursdekret anerkannt hat. Es überprüft insbesondere, ob die Forderungen von Gläubigern mit Wohnsitz in der Schweiz im ausländischen
-Kollokationsplan angemessen berücksichtigt worden sind. Diese
-Gläubiger werden angehört.
+schweizerische Gericht zuständig, welches das ausländische Konkursdekret anerkannt hat. Es überprüft insbesondere, ob die Forderungen von Gläubigern mit Wohnsitz in der Schweiz im ausländischen Kollokationsplan angemessen berücksichtigt worden sind.
+Diese Gläubiger werden angehört.
 Art. 174
-b. Nichtanerkennung des ausländischen Kollokationsplanes
+b. Nichtanerkennung des ausländischen
+Kollokationsplanes
 
 1 Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein
 
 Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der
 Schweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes über
-Schuldbetreibung und Konkurs23 zu verteilen.24
+Schuldbetreibung und Konkurs26 zu verteilen.27
 2 Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom
 
 Richter angesetzten Frist zur Anerkennung vorgelegt wird.
@@ -2845,8 +2956,23 @@ Art. 175
 IV. Anerkennung ausländischer Nachlassverträge und
 ähnlicher Verfahren
 
+26
+27
+
+46
+
 Eine von der zuständigen ausländischen Behörde ausgesprochene
-Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 gelten sinngemäss. Die Gläubiger mit Wohnsitz in der Schweiz werden angehört.
+Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 gelten
+sinngemäss. Die Gläubiger mit Wohnsitz in der Schweiz werden
+angehört.
+
+SR 281.1
+Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+291
+
+Bundesgesetz
 
 12. Kapitel: Internationale Schiedsgerichtsbarkeit
 Art. 176
@@ -2862,19 +2988,6 @@ wenigstens eine Partei ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt nicht 
 schriftlich die Anwendung dieses Kapitels ausgeschlossen und die
 ausschliessliche Anwendung der kantonalen Bestimmungen über die
 Schiedsgerichtsbarkeit vereinbart haben.
-23
-24
-
-SR 281.1
-Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-45
-
-291
-
-Internationales Privatrecht
-
 3 Der Sitz des Schiedsgerichts wird von den Parteien oder der von ih-
 
 nen benannten Schiedsgerichtsinstitution, andernfalls von den
@@ -2882,21 +2995,21 @@ Schiedsrichtern bezeichnet.
 Art. 177
 II. Schiedsfähigkeit
 
-1 Gegenstand eines Schiedsverfahrens kann jeder vermögensrechtli-
+1 Gegenstand eines Schiedsverfahrens kann jeder vermögensrecht-
 
-che Anspruch sein.
-2 Ist eine Partei ein Staat, ein staatlich beherrschtes Unternehmen oder
+liche Anspruch sein.
+2 Ist eine Partei ein Staat, ein staatlich beherrschtes Unternehmen
 
-eine staatlich kontrollierte Organisation, so kann sie nicht unter
-Berufung auf ihr eigenes Recht ihre Parteifähigkeit im Schiedsverfahren oder die Schiedsfähigkeit einer Streitsache in Frage stellen, die
-Gegenstand der Schiedsvereinbarung ist.
+oder eine staatlich kontrollierte Organisation, so kann sie nicht unter
+Berufung auf ihr eigenes Recht ihre Parteifähigkeit im Schiedsverfahren oder die Schiedsfähigkeit einer Streitsache in Frage stellen,
+die Gegenstand der Schiedsvereinbarung ist.
 Art. 178
 III. Schiedsvereinbarung
 
 1 Die Schiedsvereinbarung hat schriftlich, durch Telegramm, Telex,
 
-Telefax oder in einer anderen Form der Übermittlung zu erfolgen, die
-den Nachweis der Vereinbarung durch Text ermöglicht.
+Telefax oder in einer anderen Form der Übermittlung zu erfolgen,
+die den Nachweis der Vereinbarung durch Text ermöglicht.
 2 Die Schiedsvereinbarung ist im übrigen gültig, wenn sie dem von
 
 den Parteien gewählten, dem auf die Streitsache, insbesondere dem
@@ -2915,7 +3028,15 @@ IV. Schiedsgericht
 ernannt, abberufen oder ersetzt.
 2 Fehlt eine solche Vereinbarung, so kann der Richter am Sitz des
 
-Schiedsgerichts angerufen werden; er wendet sinngemäss die Bestimmungen des kantonalen Rechts über die Ernennung, Abberufung
+Schiedsgerichts angerufen werden; er wendet sinngemäss die Be-
+
+47
+
+291
+
+Internationales Privatrecht
+
+stimmungen des kantonalen Rechts über die Ernennung, Abberufung
 oder Ersetzung von Schiedsrichtern an.
 3 Ist ein staatlicher Richter mit der Ernennung eines Schiedsrichters
 
@@ -2923,19 +3044,14 @@ betraut, so muss er diesem Begehren stattgeben, es sei denn, eine
 summarische Prüfung ergebe, dass zwischen den Parteien keine
 Schiedsvereinbarung besteht.
 Art. 180
-2. Ablehnung eines Schiedsrichters
-
-46
+2. Ablehnung
+eines Schiedsrichters
 
 1 Ein Schiedsrichter kann abgelehnt werden:
 
 a.
 
 wenn er nicht den von den Parteien vereinbarten Anforderungen entspricht;
-
-291
-
-Bundesgesetz
 
 b.
 
@@ -2947,10 +3063,10 @@ wenn Umstände vorliegen, die Anlass zu berechtigten Zweifeln an seiner Unabhän
 
 2 Eine Partei kann einen Schiedsrichter, den sie ernannt hat oder an
 
-dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von
-denen sie erst nach dessen Ernennung Kenntnis erhalten hat. Vom
-Ablehnungsgrund ist dem Schiedsgericht sowie der anderen Partei
-unverzüglich Mitteilung zu machen.
+dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen,
+von denen sie erst nach dessen Ernennung Kenntnis erhalten hat.
+Vom Ablehnungsgrund ist dem Schiedsgericht sowie der anderen
+Partei unverzüglich Mitteilung zu machen.
 3 Soweit die Parteien das Ablehnungsverfahren nicht geregelt haben,
 
 entscheidet im Bestreitungsfalle der Richter am Sitz des Schiedsgerichts endgültig.
@@ -2960,22 +3076,27 @@ V. Rechtshängigkeit
 Das Schiedsverfahren ist hängig, sobald eine Partei mit einem
 Rechtsbegehren den oder die in der Schiedsvereinbarung bezeichneten Schiedsrichter anruft oder, wenn die Vereinbarung keinen
 Schiedsrichter bezeichnet, sobald eine Partei das Verfahren zur Bildung des Schiedsgerichts einleitet.
-Art. 182
 
 VI. Verfahren
 1. Grundsatz
 
 1 Die Parteien können das schiedsrichterliche Verfahren selber oder
 
-durch Verweis auf eine schiedsgerichtliche Verfahrensordnung regeln; sie können es auch einem Verfahrensrecht ihrer Wahl unterstellen.
-2 Haben die Parteien das Verfahren nicht selber geregelt, so wird die-
-
-ses, soweit nötig, vom Schiedsgericht festgelegt, sei es direkt, sei es
+Art. 182
+durch Verweis auf eine schiedsgerichtliche Verfahrensordnung
+regeln; sie können es auch einem Verfahrensrecht ihrer Wahl unterstellen.
+2 Haben die Parteien das Verfahren nicht selber geregelt, so wird dieses, soweit nötig, vom Schiedsgericht festgelegt, sei es direkt, sei es
 durch Bezugnahme auf ein Gesetz oder eine schiedsgerichtliche Verfahrensordnung.
 3 Unabhängig vom gewählten Verfahren muss das Schiedsgericht in
 
-allen Fällen die Gleichbehandlung der Parteien sowie ihren Anspruch
-auf rechtliches Gehör in einem kontradiktorischen Verfahren gewährleisten.
+allen Fällen die Gleichbehandlung der Parteien sowie ihren An48
+
+291
+
+Bundesgesetz
+
+spruch auf rechtliches Gehör in einem kontradiktorischen Verfahren
+gewährleisten.
 Art. 183
 2. Vorsorgliche
 und sichernde
@@ -2984,18 +3105,10 @@ Massnahmen
 1 Haben die Parteien nichts anderes vereinbart, so kann das Schieds-
 
 gericht auf Antrag einer Partei vorsorgliche oder sichernde Massnahmen anordnen.
-2 Unterzieht
+2 Unterzieht sich der Betroffene nicht freiwillig der angeordneten
 
-sich der Betroffene nicht freiwillig der angeordneten
 Massnahme, so kann das Schiedsgericht den staatlichen Richter um
 Mitwirkung ersuchen; dieser wendet sein eigenes Recht an.
-
-47
-
-291
-
-Internationales Privatrecht
-
 3 Das Schiedsgericht oder der staatliche Richter können die Anord-
 
 nung vorsorglicher oder sichernder Massnahmen von der Leistung
@@ -3007,8 +3120,9 @@ Art. 184
 2 Ist für die Durchführung des Beweisverfahrens staatliche Rechts-
 
 hilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit
-Zustimmung des Schiedsgerichtes den staatlichen Richter am Sitz des
-Schiedsgerichtes um Mitwirkung ersuchen; dieser wendet sein eigenes Recht an.
+Zustimmung des Schiedsgerichtes den staatlichen Richter am Sitz
+des Schiedsgerichtes um Mitwirkung ersuchen; dieser wendet sein
+eigenes Recht an.
 Art. 185
 4. Weitere
 Mitwirkung
@@ -3017,19 +3131,21 @@ Richters
 
 Ist eine weitere Mitwirkung des staatlichen Richters erforderlich, so
 ist der Richter am Sitz des Schiedsgerichts zuständig.
-Art. 186
 
 VII. Zuständigkeit
 
 1 Das Schiedsgericht entscheidet selbst über seine Zuständigkeit.
-2 Die
 
-Einrede der Unzuständigkeit ist vor der Einlassung auf die
+Art. 186
+2 Die Einrede der Unzuständigkeit ist vor der Einlassung auf die
+
 Hauptsache zu erheben.
-3 Das Schiedsgericht entscheidet über seine Zuständigkeit in der Regel
+3 Das
 
-durch Vorentscheid.
+Schiedsgericht entscheidet über seine Zuständigkeit in der
+Regel durch Vorentscheid.
 Art. 187
+
 VIII. Sachentscheid
 1. Anwendbares
 Recht
@@ -3038,9 +3154,16 @@ Recht
 
 Parteien gewählten Recht oder, bei Fehlen einer Rechtswahl, nach
 dem Recht, mit dem die Streitsache am engsten zusammenhängt.
-2 Die Parteien können das Schiedsgericht ermächtigen, nach Billigkeit
+2 Die Parteien können das Schiedsgericht ermächtigen, nach Billig-
 
-zu entscheiden.
+keit zu entscheiden.
+
+49
+
+291
+
+Internationales Privatrecht
+
 Art. 188
 2. Teilentscheid
 
@@ -3054,15 +3177,7 @@ Art. 189
 die Parteien vereinbart haben.
 2 Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit
 
-gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch den Präsidenten des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen,
-
-48
-
-291
-
-Bundesgesetz
-
-zu begründen, zu datieren und zu unterzeichnen. Es genügt die
+gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch den Präsidenten des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen, zu begründen, zu datieren und zu unterzeichnen. Es genügt die
 Unterschrift des Präsidenten.
 Art. 190
 IX. Endgültigkeit, Anfechtung
@@ -3074,8 +3189,7 @@ IX. Endgültigkeit, Anfechtung
 a.
 
 wenn der Einzelschiedsrichter vorschriftswidrig ernannt oder
-das Schiedsgericht vorschriftswidrig zusammengesetzt
-wurde;
+das Schiedsgericht vorschriftswidrig zusammengesetzt wurde;
 
 b.
 
@@ -3098,60 +3212,60 @@ wenn der Entscheid mit dem Ordre public unvereinbar ist.
 
 3 Vorentscheide können nur aus den in Absatz 2, Buchstaben a und b
 
-genannten Gründen angefochten werden; die Beschwerdefrist beginnt
-mit der Zustellung des Vorentscheides.
+genannten Gründen angefochten werden; die Beschwerdefrist beginnt mit der Zustellung des Vorentscheides.
 Art. 191
 2. Beschwerdeinstanz
 
 1 Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht.
 
-Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes25 betreffend staatsrechtliche Beschwerde.
+Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes28 betreffend staatsrechtliche Beschwerde.
 2 Die Parteien können vereinbaren, dass anstelle des Bundesgerichtes
 
-der Richter am Sitz des Schiedsgerichtes entscheidet; dessen Entscheid ist endgültig. Die Kantone bezeichnen hierfür eine einzige Instanz.
+der Richter am Sitz des Schiedsgerichtes entscheidet; dessen Entscheid ist endgültig. Die Kantone bezeichnen hierfür eine einzige
+Instanz.
+28
+
+50
+
+SR 173.110
+
+291
+
+Bundesgesetz
+
 Art. 192
 X. Verzicht auf
 Rechtsmittel
 
-1 Hat keine der Parteien Wohnsitz, gewöhnlichen Aufenthalt oder eine
+1 Hat keine der Parteien Wohnsitz, gewöhnlichen Aufenthalt oder
 
-Niederlassung in der Schweiz, so können sie durch eine ausdrückliche
-Erklärung in der Schiedsvereinbarung oder in einer späteren
-schriftlichen Übereinkunft die Anfechtung der Schiedsentscheide
-vollständig ausschliessen; sie können auch nur einzelne Anfechtungsgründe gemäss Artikel 190 Absatz 2 ausschliessen.
+eine Niederlassung in der Schweiz, so können sie durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren schriftlichen Übereinkunft die Anfechtung der Schiedsentscheide vollständig ausschliessen; sie können auch nur einzelne
+Anfechtungsgründe gemäss Artikel 190 Absatz 2 ausschliessen.
 2 Haben
 
 die Parteien eine Anfechtung der Entscheide vollständig
 ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt
-25
-
-SR 173.110
-
-49
-
-291
-
-Internationales Privatrecht
-
-werden, so gilt das New Yorker Übereinkommen vom 10. Juni 195826
-über die Anerkennung und Vollstreckung ausländischer Schiedssprüche sinngemäss.
+werden, so gilt das New Yorker Übereinkommen vom 10. Juni
+195829 über die Anerkennung und Vollstreckung ausländischer
+Schiedssprüche sinngemäss.
 Art. 193
 XI. Vollstreckbarkeitsbescheinigung
 
 1 Jede Partei kann auf ihre Kosten beim schweizerischen Gericht am
 
 Sitz des Schiedsgerichts eine Ausfertigung des Entscheides hinterlegen.
-2 Auf Antrag einer Partei stellt das Gericht eine Vollstreckbarkeitsbe-
+2 Auf Antrag einer Partei stellt das Gericht eine Vollstreckbarkeits-
 
-scheinigung aus.
+bescheinigung aus.
 3 Auf Antrag einer Partei bescheinigt das Schiedsgericht, dass der
 
-Schiedsspruch nach den Bestimmungen dieses Gesetzes ergangen ist;
-eine solche Bescheinigung ist der gerichtlichen Hinterlegung gleichwertig.
+Schiedsspruch nach den Bestimmungen dieses Gesetzes ergangen
+ist; eine solche Bescheinigung ist der gerichtlichen Hinterlegung
+gleichwertig.
 Art. 194
 XII. Ausländische Schiedssprüche
 
-Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195827 über
+Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195830 über
 die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 
 13. Kapitel: Schlussbestimmungen
@@ -3160,6 +3274,18 @@ Aufhebung und Änderung des geltenden Bundesrechts
 Art. 195
 Die Aufhebung und Änderung des geltenden Bundesrechts stehen im
 Anhang; dieser ist Bestandteil des Gesetzes.
+
+29
+30
+
+SR 0.277.12
+SR 0.277.12
+
+51
+
+291
+
+Internationales Privatrecht
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 196
@@ -3171,23 +3297,11 @@ gen, die vor Inkrafttreten dieses Gesetzes entstanden und abgeschlossen sind, be
 2 Die rechtlichen Wirkungen von Sachverhalten oder Rechtsvorgän-
 
 gen, die vor Inkrafttreten dieses Gesetzes entstanden, aber auf Dauer
-
-26
-27
-
-50
-
-SR 0.277.12
-SR 0.277.12
-
-291
-
-Bundesgesetz
-
-angelegt sind, beurteilen sich nach bisherigem Recht. Mit dem Inkrafttreten dieses Gesetzes richtet sich die Wirkung nach neuem
+angelegt sind, beurteilen sich nach bisherigem Recht. Mit dem
+Inkrafttreten dieses Gesetzes richtet sich die Wirkung nach neuem
 Recht.
 Art. 197
-II. Uebergangsrecht
+II. Übergangsrecht
 1. Zuständigkeit
 
 1 Für Klagen oder Begehren, die beim Inkrafttreten dieses Gesetzes
@@ -3196,11 +3310,10 @@ hängig sind, bleiben die angerufenen schweizerischen Gerichte oder
 Behörden zuständig, auch wenn nach diesem Gesetz ihre Zuständigkeit nicht mehr begründet ist.
 2 Klagen oder Begehren, die vor dem Inkrafttreten dieses Gesetzes
 
-von schweizerischen Gerichten oder Behörden mangels Zuständigkeit
-zurückgewiesen wurden, können nach Inkrafttreten dieses Gesetzes
-erneut erhoben werden, wenn nach diesem Gesetz eine Zuständigkeit
-begründet ist und der Rechtsanspruch noch geltend gemacht werden
-kann.
+von schweizerischen Gerichten oder Behörden mangels Zuständigkeit zurückgewiesen wurden, können nach Inkrafttreten dieses
+Gesetzes erneut erhoben werden, wenn nach diesem Gesetz eine
+Zuständigkeit begründet ist und der Rechtsanspruch noch geltend
+gemacht werden kann.
 Art. 198
 2. Anwendbares
 Recht
@@ -3211,7 +3324,7 @@ diesem Gesetz.
 Art. 199
 
 3. Anerkennung
-und Vollstreckung ausländischer Entscheidungen
+und Vollstrekkung ausländischer Entscheidungen
 
 Für Begehren auf Anerkennung oder Vollstreckung ausländischer
 Entscheide, die beim Inkrafttreten dieses Gesetzes hängig sind, richten sich die Voraussetzungen der Anerkennung oder Vollstreckung
@@ -3222,13 +3335,19 @@ Art. 200
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198928
+52
 
-28
+291
+
+Bundesgesetz
+
+Datum des Inkrafttretens: 1. Januar 198931
+
+31
 
 BRB vom 27. Okt. 1988 (AS 1988 1831)
 
-51
+53
 
 291
 
@@ -3241,11 +3360,11 @@ I. Aufhebung des geltenden Bundesrechts
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 25. Juni 189129 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
+das Bundesgesetz vom 25. Juni 189132 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 
 b.
 
-Artikel 418b Absatz 2 des Obligationenrechts30;
+Artikel 418b Absatz 2 des Obligationenrechts33;
 
 c.
 
@@ -3253,46 +3372,46 @@ Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
 
 d.
 
-Artikel 85 des Strassenverkehrsgesetzes31;
+Artikel 85 des Strassenverkehrsgesetzes34;
 
 e.
 
-Artikel 30 des Bundesgesetzes vom 26. September 189032 betreffend den
+Artikel 30 des Bundesgesetzes vom 26. September 189035 betreffend den
 Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 
 f.
 
-Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190033 betreffend die
+Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190036 betreffend die
 gewerblichen Muster und Modelle;
 
 g.
 
-Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197534 über den Schutz
-von Pflanzenzüchtungen.
+Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197537 über den
+Schutz von Pflanzenzüchtungen.
 
 II. Änderung des geltenden Bundesrechts
-1. Bundesrechtspflegegesetz35
+1. Bundesrechtspflegegesetz38
 Art. 43 Randtitel und Abs. 1
 ...
 Art. 43a
 ...
 Art. 48 Abs. 1bis
 ...
-
-29
-30
-31
 32
 33
 34
 35
+36
+37
+38
 
-52
+54
 
 [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1]
 SR 220
 SR 741.01
-[BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8. SR 232.11 Art. 74].
+[BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8.
+AS 1993 274 Art. 74].
 SR 232.12
 SR 232.16
 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
@@ -3307,35 +3426,35 @@ Art. 50 Abs. 1bis
 ...
 Art. 55 Abs. 1 Bst. c
 ...
-Art. 60 Abs. 1 Bst. c36
+Art. 60 Abs. 1 Bst. c39
 ...
-Art. 61 Abs. 137
+Art. 61 Abs. 140
 ...
 Art. 68 Abs. 1 und 1bis
 ...
 Art. 85 Bst. c
 ...
-2. Bundesgesetz vom 25. Juni 195438 betreffend die Erfindungspatente
+2. Bundesgesetz vom 25. Juni 195441 betreffend die Erfindungspatente
 Art. 75 Abs. 1 Bst. b
 ...
-3. Bundeszivilprozess39
+3. Bundeszivilprozess42
 Art. 2 Abs. 2
 ...
 
-36
-37
-38
 39
+40
+41
+42
 
 Dieser Art. ist heute aufgehoben.
 Dieser Art. ist heute aufgehoben.
 SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
-53
+55
 
 291
 
-54
+56
 
 Internationales Privatrecht
