@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020101-it-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 27 novembre 2001)
+del 26 ottobre 1995 (Stato 26 marzo 2002)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951
@@ -46,9 +46,9 @@ ex
 2010/2090
 3020
 
-14.—
-30.80b
-272.—b
+20.70
+31.30b
+277.20b
 
 0408.1110/1190
 1910/1990
@@ -73,47 +73,33 @@ ex
 ex
 9110/9910
 
-285.90
-405.20
-373.10c
-617.60
-140.30
-129.20c
+361.70
+438.—
+417.60c
+720.60
+151.60
+144.50c
 
 1101.0029
 
-97.20
+98.40
 
 1102.1029
 
-97.20
+98.40
 
 1103.1199
 1919
 
-97.20
-97.20
+98.40
+98.40
 
 ex 1104.1919
 ex
 2919
-ex
-3089
-ex
-3089
-1702.4021
-4029
-6010
-6021
 
-97.20
-97.20
-83.50e
-54.90f
-53.55g
-27.01g
-18.89g
-53.55g
+98.40
+98.40
 
 ex
 
@@ -123,10 +109,55 @@ ex
 1091/1099
 ex
 9010/9090
+a
+b
 
-21.—
-31.50
-31.50
+c
+d
+
+1083.—
+748.— b
+780.80
+
+RS 632.10 allegato
+Per la fabbricazione di gelati commestibili:
+ex 0401.2010/2090
+ex 0401.3020
+ex 0405.1091/1099
+L’interessato rinuncia al suo diritto di importare
+Per la fabbricazione di maionese, salse per insalata e prodotti simili
+ai sensi degli art. 114–117 dell’ordinanza sulle derrate alimentari
+
+Aliquota
+–.—
+–.—
+578.—
+1.05
+
+RU 1995 4665
+1
+RS 632.111.723
+2
+Nuovo testo giusta il n. I dell’O del 19 feb. 2002 (RU 2002 340). Aggiornato dal n. 1
+dell’O del DFF del 13 mar. 2002 (RU 2002 418).
+
+1
+
+632.111.723.1
+
+Tariffa doganale svizzera
+
+Voce di tariffa
+delle dogane
+
+e
+f
+g
+h
+
+Aliquota per 100 kg
+peso effettivo
+Fr.
 
 1701.1100
 1200
@@ -135,27 +166,6 @@ ex
 40.40g
 40.40g
 40.20g
-
-RU 1995 4665
-1
-RS 632.111.723
-2
-Nuovo testo giusta il n. I dell’O del DFF del 22 ago. 2001 (RU 2001 2128).
-Aggiornato giusta il n. I delle O del DFF del 19 ott. 2001 (RU 2001 2557)
-e del 30 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 2752).
-
-1
-
-632.111.723.1
-
-Tariffa doganale svizzera
-
-Voce di tariffaa
-delle dogane
-
-Aliquota per 100 kg
-peso effettivo
-Fr.
 
 1702.1100/1900
 1100/1900
@@ -167,22 +177,10 @@ Fr.
 3042
 3048
 4019
-a
-b
-
-c
-d
-e
-f
-g
-h
-
-Voce di tariffa
-delle dogane
 
 14.65g
 15.95g,h
-18.897
+18.89g
 —.—
 15.40g
 40.40g
@@ -191,6 +189,22 @@ delle dogane
 11.—g
 40.40g
 
+Voce di tariffa
+delle dogane
+
+Aliquota per 100 kg
+peso effettivo
+Fr.
+
+ex
+ex
+
+3089
+3089
+1702.4021
+4029
+6010
+6021
 6028
 9019
 9029
@@ -198,6 +212,12 @@ delle dogane
 9032
 9039
 
+91.80e
+63.10f
+53.55g
+27.01g
+18.89g
+53.55g
 11.—g
 40.40g
 18.89g
@@ -215,13 +235,6 @@ delle dogane
 53.55g
 10.50g
 
-RS 632.10 allegato
-Per la fabbricazione di gelati commestibili:
-ex 0401.2010/2090
-ex 0401.3020
-L’interessato rinuncia al suo diritto di importare
-Per la fabbricazione di maionese, salse per insalata e prodotti simili
-ai sensi degli art. 114–117 dell’ordinanza sulle derrate alimentari
 Per le merci della voce 1904.10 di tariffa
 Per le altre merci dei capitoli 15–22
 Per le merci importate ad un’aliquota ridotta fa stato tale aliquota.
@@ -229,22 +242,11 @@ Allo stato di sciroppo
 
 Art. 2
 
-Aliquota per 100 kg
-peso effettivo
-Fr.
-
-Aliquota
-–.—
-–.—
-1.05
-
 Contributi all’esportazione dei prodotti aventi un altro contenuto
 in grasso di latte
 
 Se la crema fresca, il latte intero in polvere, la crema in polvere, il latte condensato o
-il burro hanno un contenuto in grasso di latte che differisce di oltre l’1 per cento
-rispetto a quello indicato all’articolo 1, i contributi all’esportazione sono adattati
-proporzionalmente alla differenza del contenuto in grasso di latte, tenendo conto dei
+il burro hanno un contenuto in grasso di latte che differisce di oltre l’1 per cento rispetto a quello indicato all’articolo 1, i contributi all’esportazione sono adattati proporzionalmente alla differenza del contenuto in grasso di latte, tenendo conto dei
 prezzi svizzeri e esteri.
 Art. 3
 

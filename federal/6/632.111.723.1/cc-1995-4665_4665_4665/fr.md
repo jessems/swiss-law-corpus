@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020101-fr-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 27 novembre 2001)
+du 26 octobre 1995 (Etat le 26 mars 2002)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-14—
-30.80b
-272.—b
+20.70
+31.30b
+277.20b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-285.90
-405.20
-373.10c
-617.60
-140.30
-129.20c
+361.70
+438. —
+417.60c
+720.60
+151.60
+144.50c
 
 ex 0405.1011/1019
 ex
@@ -74,9 +74,9 @@ ex
 ex
 9010/9090
 
-21—
-31.50
-31.50—
+1083—
+748—b
+780.80
 
 0408.1110/1190
 1910/1990
@@ -98,17 +98,17 @@ Fr.
 
 1101.0029
 
-97.20
+98.40
 
 1102.1029
 
-97.20
+98.40
 
 1103.1199
 1919
 
-97.20
-97.20
+98.40
+98.40
 
 ex 1104.1919
 ex
@@ -118,10 +118,10 @@ ex
 ex
 3089
 
-97.20
-97.20
-83.50e
-54.90f
+98.40
+98.40
+91.80e
+63.10f
 
 1701.1100
 1200
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 30 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 2752).
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 fév. 2002 (RO 2002 340). Mise à jour
+selon le ch. I de l'O du DFF du 13 mars 2002 (RO 2002 418).
 
 1
 
@@ -231,6 +231,8 @@ ex 0401.2010/2090
 –.—
 ex 0401.3020
 –.—
+ex 0405.1091/1099
+578. —
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 1.05
