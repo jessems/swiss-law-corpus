@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040407/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040407-it-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 6 aprile 2004)
+del 2 ottobre 2000 (Stato 25 maggio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
@@ -73,25 +73,26 @@ Commercio con l’estero
 
 Art. 211
 Art. 2a e 2b12
-Art. 3
+Art. 313
 
-Blocco degli averi e del traffico dei pagamenti
+Blocco degli averi e delle risorse economiche
 
-1 Gli averi appartenenti alle persone fisiche e giuridiche, ai gruppi o alle organizza-
+1 Gli averi e le risorse economiche appartenenti alle persone fisiche e giuridiche, ai
 
-zioni menzionati nell’allegato 2 o controllati da questi ultimi sono bloccati.13
+gruppi o alle organizzazioni menzionati nell’allegato 2 o controllati da questi ultimi
+sono bloccati.
 2 È vietato trasferire fondi alle persone fisiche e giuridiche, ai gruppi o alle organiz-
 
-zazioni menzionati nell’allegato 2 o metterne, direttamente o indirettamente, a loro
-disposizione.14
-3 Il Segretariato di Stato d’economia (Seco) può esentare i pagamenti per progetti di
+zazioni menzionati nell’allegato 2 o mettere, direttamente o indirettamente, fondi o
+risorse economiche a loro disposizione.
+3 Il Segretariato di Stato dell’economia (Seco) può esentare i pagamenti per progetti
 
-democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
-4 Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono
+di democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
+4 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri o a prevenire casi di rigore. Il Seco si pronuncia su queste eccezioni dopo aver consultato la
-Direzione politica del Dipartimento federale degli affari esteri (DFAE) e
-l’Amministrazione federale delle finanze.15
+Dipartimento delle finanze, il Seco può eccezionalmente autorizzare prelievi da
+conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione
+delle risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.
 Art. 4
 
 Dichiarazione obbligatoria
@@ -100,9 +101,12 @@ Dichiarazione obbligatoria
 
 siano soggetti al blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza
 indugio al Seco.
-2 Nella dichiarazione devono figurare i nomi dei beneficiari, l’oggetto a l’importo
-degli averi bloccati.
+2 Le persone e le istituzioni che sono a conoscenza di risorse economiche presumi-
 
+bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio al Seco.14
+3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
+
+averi e delle risorse economiche bloccati.15
 Art. 4a16
 
 Entrata in Svizzera e transito
@@ -110,10 +114,6 @@ Entrata in Svizzera e transito
 1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche menzionate nell’allegato 2.17
-2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione18 può,
-
-in conformità con le decisioni del Consiglio di sicurezza delle Nazioni Unite o per
-tutelare interessi svizzeri, accordare deroghe.
 
 11
 12
@@ -122,27 +122,36 @@ tutelare interessi svizzeri, accordare deroghe.
 15
 16
 17
-18
 
 2
 
 Abrogato dal n. I dell’O del 1° mag. 2002 (RU 2002 1646).
 Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n. I dell’O del
 1° mag. 2002 (RU 2002 1646).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
-Art. 5
-
 946.203
+
+2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione18 può,
+
+in conformità con le decisioni del Consiglio di sicurezza delle Nazioni Unite o per
+tutelare interessi svizzeri, accordare deroghe.
+Art. 4b19
+
+Esecuzione del blocco delle risorse economiche
+
+Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari al
+blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
+divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
+lusso.
+Art. 5
 
 Definizioni
 
@@ -153,7 +162,7 @@ Taliban: i «Taliban», «Talibani» o «Islamic Movement of Taliban»,
 compresi società, imprese, stabilimenti, enti e sottogruppi di loro proprietà o
 sotto il loro controllo;
 
-b.19 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+b.20 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
 accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
@@ -161,16 +170,39 @@ c.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
-istituti finanziari.
+istituti finanziari;
 
-Art. 5a20
+d.21 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
+dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
+gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera b;
+e.22 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+
+18
+19
+20
+21
+22
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
+Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+
+3
+
+946.203
+Art. 5a23
+
+Commercio con l’estero
 
 Controllo
 
 1 Il Seco effettua i controlli.
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 
-Art. 621
+Art. 624
 
 Disposizioni penali
 
@@ -185,33 +217,23 @@ all’articolo 10 della legge sugli embarghi.
 3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-19
-20
-21
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
-Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3955).
-
-3
-
-946.203
-
-Commercio con l’estero
-
-Art. 7 a 1022
-Art. 1123
+Art. 7 a 1025
+Art. 1126
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 3 ottobre 2000.
 
-22
 23
+24
+25
+26
 
 4
 
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3955).
 Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3955).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
@@ -221,9 +243,9 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Allegato 124
+Allegato 127
 
-24
+27
 
 Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 
@@ -233,7 +255,7 @@ Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 
 Commercio con l’estero
 
-Allegato 225
+Allegato 228
 (art. 1, 3 cpv. 1 e 2, 4 e 4a)
 
 Persone fisiche e giuridiche, gruppi e organizzazioni
@@ -252,11 +274,11 @@ quale erano note all’epoca in cui i Taliban controllavano l’Afghanistan. Le 
 appartenenti o associate all’organizzazione Al-Qaïda sono elencate in ordine alfabetico secondo il cognome. Gli enti appartenenti o associati ai Taliban e all’organizzazione Al-Qaïda sono elencati in ordine alfabetico. Tutte le località geografiche
 che figurano nell’elenco sono citate a prescindere dal loro statuto politico o giuridico.
 
-25
+28
 
 6
 
-Nuovo testo giusta il n. II dell'O del DFE del 31 mar. 2004 (RU 2004 1721).
+Nuovo testo giusta il n. II dell’O del DFE del 31 mar. 2004 (RU 2004 1721).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
 2 nella sua ultima versione aggiornata, e le modifiche successive, possono essere ottenuti
 presso il Segretariato di Stato dell’economia (Seco), Settore Politica dei controlli
@@ -292,7 +314,7 @@ Designation
 Designazione: funzione ufficiale.
 DOB
 Nato il: data di nascita, compresa ogni altra data possibile.
-POB
+POB0
 Luogo di nascita: luogo di nascita, compreso ogni altro luogo possibile.
 Good quality a.k.a.
 Alias certo: alias (noto anche sotto il nome o i nomi di) sufficiente a identificare con
@@ -313,7 +335,7 @@ N. di passaporto: numero/i di passaporto.
 National identification no.
 N. nazionale d’identificazione: numeri nazionali d’identificazione (p. es., numero di
 carta d’identità, d’assicurazione sociale ecc.).
-Adress
+Address
 Indirizzo: indica il luogo o i luoghi di residenza permanente o temporanea (legale o
 illegale) dell’interessato.
 On the list since
@@ -331,7 +353,7 @@ A.k.a.
 Alias: alias (noto anche sotto il nome o i nomi di).
 F.k.a.
 Nome precedente: precedentemente noto sotto il nome di.
-Adress
+Address
 Indirizzo: indirizzo o indirizzi presso cui l’ente è domiciliato o possiede delle antenne.
 On the list since
 Iscritto dal: data d’iscrizione dell’ente nell’elenco dell’ONU.
@@ -2896,9 +2918,9 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Allegato 326
+Allegato 329
 
-26
+29
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
 n. III al. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
