@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/26/167_163_163"
 title: "Ordonnance du 22 février 1910 sur le registre foncier (ORF)"
 short: "ORF"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20040701-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le registre foncier
 211.432.1
 
 (ORF1)
-du 22 février 1910 (Etat le 1er juin 2004)
+du 22 février 1910 (Etat le 22 mars 2005)
 
 Le Conseil fédéral suisse,
-vu les art. 943, 945, 949, 949a, 953, 954, 956, 967, 977 et art. 18 du tit. fin., du code
-civil suisse2 (CC),
+vu les art. 943, 945, 949, 949a, 953, 954, 956, 967, 970, 970a, 977 et l’art. 18
+du titre final du code civil suisse (CC)2,
 vu l’art. 102 de la loi du 3 octobre 2003 sur la fusion (LFus)3,4
 arrête:
 
@@ -49,6 +49,7 @@ Art. 1a8
 
 un numéro. Si, en matière de registre foncier, la commune est divisée en localités ou
 en quartiers, ceux-ci doivent aussi être indiqués (identification).
+
 RO 26 163 et RS 2 514
 1
 Abréviation introduite par le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
@@ -57,8 +58,7 @@ RS 210
 3
 RS 221.301
 4
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 21 avril 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2669).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 5
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
@@ -1136,9 +1136,7 @@ comme valeur de la charge.
 2 L’inscription d’une servitude au grand livre et dans l’état descriptif peut également
 indiquer une somme déterminée comme valeur de la servitude lorsque les créanciers
 antérieurs n’en ont pas permis la constitution (art. 812, al. 2 et 3, CC).
-3 Lorsque des créanciers antérieurs ont consenti à la constitution d’une charge fon-
 
-cière ou d’une servitude sur un immeuble grevé de droits de gage, le conservateur
 73
 74
 
@@ -1152,6 +1150,9 @@ Registre foncier
 
 211.432.1
 
+3 Lorsque des créanciers antérieurs ont consenti à la constitution d’une charge fon-
+
+cière ou d’une servitude sur un immeuble grevé de droits de gage, le conservateur
 doit mentionner ce consentement dans les «observations» relatives aux inscriptions
 desdits droits de gage, renvoyer à cette observation lors de l’inscription de la servitude, et faire figurer la nouvelle charge sur les titres comme primant les autres droits.
 Art. 38
@@ -1360,9 +1361,7 @@ Art. 51
 
 thécaire ou d’une lettre de rente (art. 860 CC) s’opère dans la colonne des «observations» sur la demande écrite du propriétaire, et à la condition que le fondé de pouvoir
 soit désigné dans le titre constitutif du droit de gage.
-2 L’indication ultérieure ou la radiation d’un fondé de pouvoir ne peut se faire que de
 
-l’assentiment de tous les intéressés ou en vertu d’une décision du juge.
 79
 80
 
@@ -1376,6 +1375,9 @@ Registre foncier
 
 211.432.1
 
+2 L’indication ultérieure ou la radiation d’un fondé de pouvoir ne peut se faire que de
+
+l’assentiment de tous les intéressés ou en vertu d’une décision du juge.
 3 Le conservateur doit biffer d’office l’observation relative au fondé de pouvoir en
 
 cas de radiation de l’inscription du droit de gage correspondant.
@@ -1543,10 +1545,7 @@ qu’avec le consentement écrit du débiteur ou du propriétaire de l’immeubl
 2 Ce consentement peut être donné dans la réquisition d’inscription du droit de gage
 
 au registre foncier.
-Art. 59
-1 Les hypothèques et les cédules hypothécaires émises en garantie d’emprunts par
 
-obligations (art. 875, ch. 1, CC), ainsi que les cédules et les lettres de rente émises en
 88
 89
 90
@@ -1562,6 +1561,10 @@ Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
 
 Dispositions complémentaires et d'exécution du CC
 
+Art. 59
+1 Les hypothèques et les cédules hypothécaires émises en garantie d’emprunts par
+
+obligations (art. 875, ch. 1, CC), ainsi que les cédules et les lettres de rente émises en
 séries (art. 876 et s. CC) sont établies suivant des formulaires prévus pour chaque
 cas particulier.
 2 L’autorité de surveillance doit donner à ce sujet les instructions nécessaires au con-
@@ -1590,17 +1593,12 @@ quelles peuvent s’opérer la modification et la radiation des inscriptions fai
 cause légitime ou ayant perdu toute valeur juridique (art. 975 et 976 CC).
 Art. 6293
 1 Le conservateur opère la radiation d’une inscription en biffant toute l’inscription et
-
 en inscrivant en regard l’observation «radiée». La date de la radiation et la référence
 de la pièce justificative doivent être indiquées.
 2 La
 
 radiation est assortie du code (chiffres ou lettres) que portait l’inscription
 radiée.
-Art. 63
-Lorsqu’un droit de gage antérieur est éteint sans être immédiatement remplacé par
-un autre droit de gage pour la somme totale primitive, et sans que les créanciers
-postérieurs bénéficient du rang devenu libre, il faut, outre la mention de radiation,
 
 91
 92
@@ -1618,6 +1616,10 @@ Registre foncier
 
 211.432.1
 
+Art. 63
+Lorsqu’un droit de gage antérieur est éteint sans être immédiatement remplacé par
+un autre droit de gage pour la somme totale primitive, et sans que les créanciers
+postérieurs bénéficient du rang devenu libre, il faut, outre la mention de radiation,
 inscrire une case libre en conformité de l’art. 48, et donner à cette case la lettre de
 l’inscription radiée.
 Art. 64
@@ -1648,15 +1650,7 @@ modification et la référence de la pièce justificative doivent être indiqué
 2 La modification est assortie du code (chiffres ou lettres) que portait l’inscription
 précédente.
 
-Art. 66
-1 Le transfert des créances garanties par gage immobilier n’est pas inscrit au registre
-
-foncier.
-2 En revanche, il faut désigner dans un registre spécial (art. 108, al. 1, let. b) ou au
-
-feuillet dans la rubrique «droits de gage» la personne (art. 31, al. 2) qui se légitime
-comme créancière hypothécaire ou comme créancière gagiste d’une créance garantie
-par un gage immobilier, lorsqu’elle en fait la demande en rendant son droit vraisem94
+94
 95
 96
 97
@@ -1678,7 +1672,15 @@ Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1e
 
 Dispositions complémentaires et d'exécution du CC
 
-blable. Le registre des créanciers peut aussi consister en un recueil des requêtes numérotées suivant un ordre continu.99
+Art. 66
+1 Le transfert des créances garanties par gage immobilier n’est pas inscrit au registre
+
+foncier.
+2 En revanche, il faut désigner dans un registre spécial (art. 108, al. 1, let. b) ou au
+
+feuillet dans la rubrique «droits de gage» la personne (art. 31, al. 2) qui se légitime
+comme créancière hypothécaire ou comme créancière gagiste d’une créance garantie
+par un gage immobilier, lorsqu’elle en fait la demande en rendant son droit vraisemblable. Le registre des créanciers peut aussi consister en un recueil des requêtes numérotées suivant un ordre continu.99
 3 L’indication des ayants droit sur ce registre a pour conséquence que le conserva-
 
 teur doit leur faire toutes les communications qui lui sont prescrites par la loi ou
@@ -1711,11 +1713,6 @@ des «observations».
 Art. 69
 Les pièces en vertu desquelles s’opèrent les modifications ou les radiations des inscriptions doivent être conservées en conformité des dispositions des art. 28 et 29.
 
-VI. Annotations
-Art. 70
-Les prescriptions relatives aux inscriptions, notamment celles concernant les réquisitions d’inscriptions et la vérification du droit de disposer du requérant (art. 15 à
-17), sont applicables par analogie aux annotations sous réserve des dispositions suivantes.
-
 99
 
 28
@@ -1727,6 +1724,10 @@ Registre foncier
 
 211.432.1
 
+VI. Annotations
+Art. 70
+Les prescriptions relatives aux inscriptions, notamment celles concernant les réquisitions d’inscriptions et la vérification du droit de disposer du requérant (art. 15 à
+17), sont applicables par analogie aux annotations sous réserve des dispositions suivantes.
 Art. 71
 1 Les justifications à fournir pour l’annotation de droits personnels sont:
 
@@ -1753,17 +1754,6 @@ Art. 71b102
 tation des conventions sur l’indemnité concernant les constructions qui font retour
 au propriétaire et sur le rétablissement de l’état primitif après l’extinction du droit de
 superficie (art. 779e CC).
-2 La forme écrite suffit lorsque le droit de superficie n’est pas distinct et permanent.
-3 L’annotation est opérée sur le feuillet de l’immeuble grevé et, le cas échéant, sur le
-
-feuillet du droit de superficie.
-Art. 72
-1 Les annotations de droits personnels doivent être radiées d’office lorsque le délai
-
-fixé dans l’annotation pour leur exercice est expiré.
-2 Les droits de préemption, d’emption ou de réméré annotés au registre doivent être
-
-radiés d’office lorsque l’ayant droit est devenu propriétaire de l’immeuble.
 
 100
 
@@ -1779,6 +1769,17 @@ vigueur depuis le 1er janv. 1994 (RS 211.412.110).
 
 Dispositions complémentaires et d'exécution du CC
 
+2 La forme écrite suffit lorsque le droit de superficie n’est pas distinct et permanent.
+3 L’annotation est opérée sur le feuillet de l’immeuble grevé et, le cas échéant, sur le
+
+feuillet du droit de superficie.
+Art. 72
+1 Les annotations de droits personnels doivent être radiées d’office lorsque le délai
+
+fixé dans l’annotation pour leur exercice est expiré.
+2 Les droits de préemption, d’emption ou de réméré annotés au registre doivent être
+
+radiés d’office lorsque l’ayant droit est devenu propriétaire de l’immeuble.
 Art. 73103
 1 Les pièces justificatives à produire pour l’annotation de restrictions du droit d’alié-
 
@@ -1812,13 +1813,6 @@ tement écrit du propriétaire et des autres intéressés ou en vertu de décisi
 2 Les inscriptions provisoires sont assorties des lettres «I.P.»; elles doivent indiquer
 
 en abrégé l’objet essentiel du droit, l’ayant droit, la date de la réquisition et la référence à la pièce justificative.105
-Art. 76
-1 L’annotation d’une inscription provisoire doit être radié d’office lorsque l’inscrip-
-
-tion définitive correspondante a été effectué, ou lorsque le délai fixé par le conservateur ou par le juge pour requérir cette dernière s’est écoulé sans avoir été utilisée
-2 L’inscription définitive qui remplace l’inscription provisoire prend la date de l’an-
-
-notation radiée.
 
 103
 104
@@ -1835,6 +1829,13 @@ Registre foncier
 
 211.432.1
 
+Art. 76
+1 L’annotation d’une inscription provisoire doit être radié d’office lorsque l’inscrip-
+
+tion définitive correspondante a été effectué, ou lorsque le délai fixé par le conservateur ou par le juge pour requérir cette dernière s’est écoulé sans avoir été utilisée
+2 L’inscription définitive qui remplace l’inscription provisoire prend la date de l’an-
+
+notation radiée.
 Art. 77106
 1 Les annotations doivent être portées au feuillet de l’immeuble grevé dans la rubri-
 
@@ -1877,17 +1878,7 @@ l’état descriptif de l’immeuble en abrégé et avec référence à la pièc
 si, faute de place, les divers accessoires ne peuvent pas être inscrits dans la division
 «mentions» ou dans l’état descriptif de l’immeuble, la liste doit en être conservée
 avec les pièces justificatives.
-3 Le début des travaux (art. 841, al. 3, CC) est mentionné sur réquisition d’un artisan
 
-ou d’un entrepreneur intéressé.
-4 Le règlement d’utilisation et d’administration (art. 647 CC) est mentionné sur ré-
-
-quisition d’un copropriétaire; l’inscription se fait sur la base dudit règlement, signé
-par tous les copropriétaires intéressés.
-5 Le règlement de la communauté des copropriétaires en cas de propriété par étages
-
-(art. 712g CC) est mentionné sur réquisition de l’administrateur ou d’un propriétaire;
-l’inscription se fait sur la base dudit règlement, signé par tous les propriétaires ou
 106
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
@@ -1903,6 +1894,17 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 
 Dispositions complémentaires et d'exécution du CC
 
+3 Le début des travaux (art. 841, al. 3, CC) est mentionné sur réquisition d’un artisan
+
+ou d’un entrepreneur intéressé.
+4 Le règlement d’utilisation et d’administration (art. 647 CC) est mentionné sur ré-
+
+quisition d’un copropriétaire; l’inscription se fait sur la base dudit règlement, signé
+par tous les copropriétaires intéressés.
+5 Le règlement de la communauté des copropriétaires en cas de propriété par étages
+
+(art. 712g CC) est mentionné sur réquisition de l’administrateur ou d’un propriétaire;
+l’inscription se fait sur la base dudit règlement, signé par tous les propriétaires ou
 accompagné d’un extrait certifié conforme du procès-verbal constatant son adoption
 par la communauté des propriétaires.
 6 Le droit de préaffermage (art. 5 de la LF du 4 oct. 1985 sur le bail à ferme agri-
@@ -1936,12 +1938,6 @@ compétente ou sur réquisition du propriétaire.
 109
 110
 111
-112
-113
-114
-115
-
-32
 
 a.
 
@@ -1951,6 +1947,18 @@ b.
 
 Le juge a confisqué l’immeuble en vertu de la procédure pénale fédérale;
 
+RS 221.213.2
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+112 Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
+
+32
+
+Registre foncier
+
+211.432.1
+
 c.
 
 Une autorité a ordonné des mesures provisionnelles conformément à la loi
@@ -1959,19 +1967,6 @@ fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des person
 d.
 
 L’autorité a accordé à l’acquéreur d’un immeuble, lors d’une réalisation forcée, un terme de paiement (art. 137 de la LF du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP114).115
-
-RS 221.213.2
-Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
-RS 211.412.41
-RS 281.1
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
-
-Registre foncier
-
-211.432.1
 
 7 Les dispositions cantonales relatives à la mention de restrictions à la propriété fon-
 
@@ -1986,9 +1981,9 @@ concordat par abandon d’actif (art. 319 LP) et le sursis extraordinaire (art. 
 seront mentionnés au registre foncier sur la base d’une communication du juge.117
 10 La restriction du droit d’aliéner destinée à garantir le but de la prévoyance en cas
 d’encouragement à la propriété du logement (art. 30e, al. 2, de la LF du 25 juin 1982
-sur la prévoyance professionnelle vieillesse, survivants et invalidité118) doit être
-mentionnée au registre foncier, avec le consentement du propriétaire, sur réquisition
-de l’institution de prévoyance ou de la personne habilitée à dresser des actes authentiques.119
+sur la prévoyance professionnelle vieillesse, survivants et invalidité, LPP118) doit
+être mentionnée au registre foncier, avec le consentement du propriétaire, sur réquisition de l’institution de prévoyance ou de la personne habilitée à dresser des actes
+authentiques.119
 
 Art. 80a120
 1 Lorsque la frontière nationale doit être modifiée, le géomètre cantonal en informe
@@ -2000,20 +1995,19 @@ avise les intéressés conformément à l’art. 969 du code civil.
 3 Une fois la modification de frontière en vigueur et le registre foncier mis à jour, le
 
 conservateur radie les mentions d’office.
-Art. 81121
-Sont réservées les autres mentions prévues par la présente ordonnance (art. 24, 24a,
-32, 33c, 47, 80a et 114)122.
-Art. 82123
 
+113
+114
+115
 116
 117
 118
 119
 120
-121
-122
-123
 
+RS 211.412.41
+RS 281.1
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
 Introduit par le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
@@ -2021,17 +2015,17 @@ RS 831.40
 Introduit par le ch. I de l’O du 2 déc. 1996 (RO 1996 3106).
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis
-le 1er janv. 1995 (RO 1995 14).
-Abrogé par le ch. I de l’O du 18 nov. 1987 (RO 1987 1600).
 
 33
 
 211.432.1
 
 Dispositions complémentaires et d'exécution du CC
+
+Art. 81121
+Sont réservées les autres mentions prévues par la présente ordonnance (art. 24, 24a,
+32, 33c, 47, 80a et 114)122.
+Art. 82123
 
 VIII. Observations concernant les inscriptions de gages immobiliers
 Art. 83
@@ -2060,6 +2054,23 @@ doivent être indiquées dans l’état descriptif du feuillet qui est maintenu.
 2 Dans certaines circonstances, le conservateur peut aussi ouvrir un nouveau feuillet
 
 pour chaque parcelle.
+
+121
+
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+122 Nouvelle teneur de la parenthèse selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis
+le 1er janv. 1995 (RO 1995 14).
+123 Abrogé par le ch. I de l’O du 18 nov. 1987 (RO 1987 1600).
+124 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+
+34
+
+Registre foncier
+
+211.432.1
+
 3 Les nouveaux feuillets doivent renvoyer aux anciens numéros.
 4 Le conservateur apporte les modifications au feuillet primitif et procède aux ins-
 
@@ -2069,19 +2080,6 @@ Art. 86125
 Les servitudes constituées en faveur ou à la charge de l’immeuble divisé restent inscrites sur le feuillet qui est maintenu et sont reportées sur tous les nouveaux feuillets,
 pour autant qu’elles ne soient pas radiées conformément aux art. 743 et 744 du code
 civil.
-124
-
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-125 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-
-34
-
-Registre foncier
-
-211.432.1
-
 Art. 87
 1 Les droits de gage restent inscrits sur le feuillet qui est maintenu et sont reportés
 
@@ -2113,22 +2111,13 @@ autres.
 2 Si les mentions sont portées à l’état descriptif de l’immeuble, l’al. 1 s’applique par
 
 analogie.
-Art. 90128
-1 Lorsqu’une parcelle est distraite d’un immeuble sans qu’il ne soit besoin de repor-
-
-ter des droits ou des charges, le conservateur doit, s’il existe des inscriptions de
-droits de gage, inscrire une éventuelle réduction du gage dans la colonne «observations» et sur les titres.
-2 Les indications relatives à la cause de la distraction sont portées dans l’état des-
-
-criptif ou dans une pièce justificative, à laquelle il y a lieu de renvoyer.
-
-126
+125
 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
-127 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+126 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
-128 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+127 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
 
 35
@@ -2137,6 +2126,14 @@ Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1e
 
 Dispositions complémentaires et d'exécution du CC
 
+Art. 90128
+1 Lorsqu’une parcelle est distraite d’un immeuble sans qu’il ne soit besoin de repor-
+
+ter des droits ou des charges, le conservateur doit, s’il existe des inscriptions de
+droits de gage, inscrire une éventuelle réduction du gage dans la colonne «observations» et sur les titres.
+2 Les indications relatives à la cause de la distraction sont portées dans l’état des-
+
+criptif ou dans une pièce justificative, à laquelle il y a lieu de renvoyer.
 Art. 91
 1 La réunion en un seul immeuble, sous un nouveau numéro, de plusieurs immeubles
 
@@ -2173,6 +2170,17 @@ inscrire ces mentions sur les titres comme augmentation du gage.
 3 Les indications relatives à la cause de l’accroissement sont portées dans l’état des-
 
 criptif ou dans une pièce justificative à laquelle il y a lieu de se référer.
+128
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+
+Registre foncier
+
+211.432.1
+
 Art. 94
 1 Les prescriptions des art. 86 à 89 sont applicables par analogie lorsqu’un immeuble
 
@@ -2180,13 +2188,6 @@ est transporté d’un feuillet collectif à un feuillet spécial.
 2 Il en est de même des dispositions des art. 91 et 92, lorsque plusieurs immeubles
 
 sont transportés de feuillets spéciaux à un feuillet collectif.
-
-36
-
-Registre foncier
-
-211.432.1
-
 Art. 95129
 Lorsque les inscriptions occupent toute la place disponible dans une division du
 feuillet ou que ce dernier manque de clarté, le conservateur doit remplacer ce feuillet
@@ -2216,13 +2217,6 @@ section du grand livre, le conservateur doit procéder à sa rectification.
 2 Lorsque le conservateur constate immédiatement l’inexactitude d’une inscription,
 
 il est en droit de procéder à la rectification sans autre formalité.
-3 Lorsque l’erreur commise n’est constatée qu’après que les intéressés ou des tiers
-
-ont eu connaissance de l’inscription inexacte, le conservateur doit en aviser les intéressés en leur demandant de consentir par écrit à la rectification; il y procède lorsqu’il est en possession du consentement de tous les intéressés.
-4 Si l’un des intéressés refuse son assentiment, le conservateur doit demander au
-
-juge d’ordonner la rectification.
-
 129
 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
@@ -2236,6 +2230,12 @@ Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1e
 
 Dispositions complémentaires et d'exécution du CC
 
+3 Lorsque l’erreur commise n’est constatée qu’après que les intéressés ou des tiers
+
+ont eu connaissance de l’inscription inexacte, le conservateur doit en aviser les intéressés en leur demandant de consentir par écrit à la rectification; il y procède lorsqu’il est en possession du consentement de tous les intéressés.
+4 Si l’un des intéressés refuse son assentiment, le conservateur doit demander au
+
+juge d’ordonner la rectification.
 Art. 99
 Si la rectification ne touche pas à la consistance même du droit à inscrire, le conservateur peut en tout temps procéder de son chef à la rectification (art. 977, al. 3, CC).
 Art. 100
@@ -2251,19 +2251,16 @@ Art. 101133
 
 XI. Surveillance, recours134
 Art. 102135
+
+Recours contre la gestion du conservateur du registre foncier136
+
 1 Il y a recours à l’autorité cantonale de surveillance et, en dernier ressort, au Tribu-
 
 nal fédéral contre la gestion du conservateur du registre foncier.
 2 Les décisions rendues en dernière instance cantonale sont notifiées à l’Office fédé-
 
 ral de la justice. Celui-ci peut adresser au Tribunal fédéral un recours de droit
-administratif contre ces décisions.136
-Art. 103137
-1 Lorsque le conservateur rejette une réquisition conformément à l’art. 24, le requé-
-
-rant ainsi que toutes les personnes touchées138 par le rejet sont en droit de recourir
-contre cette décision dans les 30 jours devant l’autorité cantonale de surveillance.139
-2 Le même délai est applicable pour le recours en seconde instance cantonale.140
+administratif contre ces décisions.137
 
 131
 132
@@ -2273,9 +2270,6 @@ contre cette décision dans les 30 jours devant l’autorité cantonale de surve
 135
 136
 137
-138
-139
-140
 
 38
 
@@ -2288,24 +2282,32 @@ Abrogé par le ch. I de l’O du 18 nov. 1987 (RO 1987 1600).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
 Nouvelle teneur selon le ch. I de l’ACF du 29 juin 1965 (RO 1965 471).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’ACF du 29 juin 1965 (RO 1965 471).
-RO 1988 876
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-RO 1988 876
-
-Registre foncier
 
 211.432.1
 
+Registre foncier
+
+Art. 103138
+
+Recours en cas de rejet d’une réquisition139
+
+1 Lorsque le conservateur rejette une réquisition conformément à l’art. 24, le requé-
+
+rant ainsi que toutes les personnes touchées140 par le rejet sont en droit de recourir
+contre cette décision dans les 30 jours devant l’autorité cantonale de surveillance.141
+2 Le même délai est applicable pour le recours en seconde instance cantonale.142
 3 En cas de recours, l’autorité de surveillance décide dans le plus bref délai possible
 si le conservateur doit donner suite à la réquisition incriminée en procédant à l’inscription.
 4 Contre les décisions prises en dernière instance cantonale, un recours de droit
 
 administratif peut être adressé au Tribunal fédéral dans les trente jours.
-Art. 104141
+Art. 104143
+
+Recours dans les autres cas144
+
 1 Toute personne touchée par une décision du conservateur qui n’a pas pour objet le
 
 rejet d’une réquisition peut recourir dans les 30 jours devant l’autorité cantonale de
@@ -2313,68 +2315,86 @@ surveillance.
 2 Un recours peut être interjeté en tout temps pour déni de justice ou retard injustifié
 
 dans l’accomplissement d’un acte officiel.
-Art. 104a142
+Art. 104a145
+
+Haute surveillance de la Confédération
+
 1 L’Office fédéral chargé du droit du registre foncier et du droit foncier exerce la
 
-haute surveillance en matière de registre foncier. Il peut prendre de manière autonome les mesures suivantes notamment:
+haute surveillance sur la tenue du registre foncier par les cantons.
+2 Il peut notamment:
+
+138
+139
+140
+141
+142
+143
+144
+145
+
 a.
 
-édiction de directives à l’intention des offices cantonaux du registre foncier
-et des autorités de surveillance, portant sur l’organisation des registres fonciers, l’ajournement de leur introduction, les institutions en tenant lieu et la
-tenue du registre foncier; le Département fédéral de justice et police peut se
-réserver le droit de prendre certaines décisions lui-même;
+édicter des directives et des recommandations de portée générale concernant
+l’introduction du registre foncier fédéral, l’organisation et la tenue de celuici et l’exécution de la présente ordonnance;
 
 b.
 
-établissement des modèles pour la tenue du registre foncier (feuillet du grand
-livre, cédule hypothécaire, etc.) ainsi qu’un catalogue des données pour la
-tenue du registre foncier informatisé (art. 111 ss);
+établir des modèles obligatoires pour la tenue du registre foncier et pour les
+conventions relatives à l’accès dans la procédure d’appel aux données enregistrées sous forme électronique;
 
 c.
 
-édiction de directives pour l’exécution de la présente ordonnance et pour
-l’épuration des droits réels;
+établir un catalogue des données pour la tenue du registre foncier au moyen
+de l’informatique;
 
 d.
 
-inspection des offices du registre foncier;
+édicter des directives relatives à la sauvegarde à long terme, à la mise en
+dépôt, à la conservation et à l’archivage des données du registre foncier;
 
-e.
-
-exécution des tâches spéciales prévues à la section XIII à l’égard des cantons
-qui tiennent le registre foncier par traitement informatique.143
-
-2 Il peut faire des recommandations sur la sécurité des données et mettre à la dispo-
-
-sition des intéressés une interface pour les données du grand livre tenu par traitement
-informatique.
-
-141
-
+Nouvelle teneur selon le ch. I de l’ACF du 29 juin 1965 (RO 1965 471).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+RO 1988 876
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
-142 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-143 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
-1er fév. 2004 (RO 2004 433).
+RO 1988 876
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Introduit par le ch. I de l’O du 23 nov. 1994 (RO 1995 14). Nouvelle teneur selon le ch. I
+de l’O du 11 mars 2005 (RO 2005 1343).
 
 39
 
 211.432.1
+e.
 
 Dispositions complémentaires et d'exécution du CC
 
-Art. 104b144
+procéder à des inspections des offices du registre foncier.
+
+3 Il accomplit les tâches qui lui ont été confiées en ce qui concerne la tenue du regis-
+
+tre foncier au moyen de l’informatique; il examine notamment les projets, les systèmes informatiques et les concepts, et prépare en particulier l’établissement de modèles de données et d’interfaces uniformes.
+Art. 104b146
+
+Approbation des prescriptions cantonales par la Confédération147
+
 Les prescriptions cantonales sur l’établissement, le système et la tenue du registre
 foncier ainsi que sur le droit d’accès aux données doivent être approuvées par la
 Confédération.
 
-XII. Extraits, forme du grand livre, registres accessoires145
-Art. 105146
-1 Les extraits du grand livre, des pièces justificatives ou des registres accessoires
+XII. Extraits et renseignements148
+Art. 105149
 
-sont délivrés sous forme de transcription, de copie (photocopie ou autres procédés)
-ou, lorsque les données sont informatisées, par impression des passages souhaités.
+Extraits150
+
+1 Les extraits du journal, du grand livre, des pièces justificatives ou des registres
+
+accessoires sont délivrés sous la forme de transcription, de copie ou, lorsque les
+données sont informatisées, par impression des passages souhaités. Les extraits du
+grand livre doivent être présentés de manière synoptique, par rubriques. 151
 2 Les extraits concernant des étages, des droits distincts et permanents ou des parts
 
 de copropriété, dans le cas où des feuillets spéciaux ont été ouverts pour celles-ci,
@@ -2386,6 +2406,16 @@ Lorsque les extraits sont délivrés sous forme de copie du feuillet, les donné
 peuvent être reproduites si rien ne s’y oppose.
 4 Les extraits du grand livre contiennent en outre:
 
+146
+147
+148
+149
+150
+151
+152
+
+40
+
 a.
 
 La référence aux réquisitions portées au journal, mais qui ne sont pas encore
@@ -2393,51 +2423,96 @@ inscrites au grand livre;
 
 b.
 
-L’indication, le cas échéant, qu’il s’agit d’une institution cantonale du registre foncier.147
-
-5 Un extrait du grand livre peut se limiter à certaines rubriques ou à l’indication
-
-qu’une inscription déterminée ne figure pas au grand livre.148
-6 Les extraits doivent être datés et porter la signature du conservateur qui en atteste
-
-ainsi l’exactitude. Celle-ci n’est pas attestée si le destinataire de l’extrait en exprime
-le souhait ou si l’extrait est transmis par voie informatique.149
-
-144
-145
-146
-147
-148
-149
-
-40
+L’indication, le cas échéant, qu’il s’agit d’une institution cantonale du registre foncier.152
 
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-
-Registre foncier
 
 211.432.1
 
-Art. 106
-1 Les règles énoncées à l’art. 105 s’appliquent aussi aux attestations et aux extraits
+Registre foncier
 
-délivrés aux autorités judiciaires ou administratives.150
-2 Le conservateur ne doit pas se dessaisir du grand livre.
-3 La remise de pièces justificatives aux autorités judiciaires ne peut avoir lieu que
+5 Un extrait du grand livre peut se limiter à certaines rubriques ou à l’indication
 
-contre récépissé. Une transcription ou une copie légalisée doit rester dans les dossiers.151
-Art. 107152
+qu’une inscription déterminée ne figure pas au grand livre.153
+6 Les extraits doivent être datés et porter la signature du conservateur qui en atteste
+
+ainsi l’exactitude. Celle-ci n’est pas attestée si le destinataire de l’extrait en exprime
+le souhait ou si l’extrait est transmis par voie informatique.154
+Art. 106155
+
+Extraits pour les autorités judiciaires ou administratives
+
+L’art. 105 s’applique aussi aux attestations et aux extraits délivrés aux autorités
+judiciaires ou administratives.
+Art. 106a156
+
+Publicité du registre foncier
+
+1 Toute personne peut, sans justifier d’un intérêt, exiger un renseignement ou un
+
+extrait des données juridiquement valables suivantes du grand livre:
+a.
+
+la désignation et l’état descriptif de l’immeuble, le nom et l’identification du
+propriétaire, la forme de propriété et la date d’acquisition de l’immeuble
+(art. 970, al. 2, CC);
+
+b.
+
+les servitudes et les charges foncières;
+
+c.
+
+les mentions, à l’exception:
+1. des blocages du registre foncier prévus par l’art. 80, al. 6, et par le droit
+cantonal,
+2. des restrictions du droit d’aliéner dans le cadre de l’encouragement à la
+propriété du logement, destinées à garantir le but de la prévoyance
+selon l’art. 30e, al. 2, LPP157,
+3. des restrictions à la propriété ayant pour but de garantir le maintien de
+la destination selon les dispositions fédérales et cantonales encourageant la construction et la propriété du logement,
+4. des restrictions à la propriété basées sur le droit cantonal et ayant un
+caractère de droit de gage.
+
+2 Un renseignement ou un extrait ne peut être délivré qu’en relation avec un immeu-
+
+ble déterminé.
+
+153
+154
+155
+156
+157
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 14).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 14).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+RS 831.40
+
+41
+
+211.432.1
+
+Dispositions complémentaires et d'exécution du CC
+
+XIIa. Forme du grand livre, pièces justificatives
+et registres accessoires158
+Art. 107159
+
+Feuillet du grand livre160
+
 1 Le feuillet doit contenir les divisions «propriété», «servitudes et charges fonciè-
 
 res», «droits de gage immobilier» (y compris les «observations»), «annotations» et
@@ -2447,11 +2522,15 @@ superflu de prévoir une division correspondante au feuillet.
 3 Si le grand livre est tenu sous forme de registre, le feuillet doit être établi selon une
 
 formule uniforme. Si le grand livre est tenu sous forme de fiches, le modèle de fiche
-prévu par les cantons est soumis à l’approbation de l’Office chargé du droit du registre foncier et du droit foncier.153
+prévu par les cantons est soumis à l’approbation de l’Office chargé du droit du registre foncier et du droit foncier.161
 4 Les cantons doivent prendre toutes les mesures nécessaires pour que la perte d’un
 
 feuillet puisse être immédiatement constatée et son utilisation abusive empêchée.
-Art. 107a154 155
+Art. 107a162 163
+
+Etablissement d’un feuillet de remplacement en cas de perte d’un
+feuillet du grand livre164
+
 1 Lorsqu’un
 
 feuillet a été détruit ou égaré, l’autorité cantonale de surveillance
@@ -2467,32 +2546,36 @@ Ce feuillet doit contenir toutes les inscriptions non radiées.
 
 veillance a attesté qu’il est exact et complet.
 
-150
-151
-152
-153
-154
-155
+158
+159
+160
+161
+162
+163
+164
 
+42
+
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1600).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le
 1er janv. 1995 (RO 1995 14).
 Introduit par le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268). Nouvelle teneur selon le
 ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1600).
 Anciennement art. 107c.
-
-41
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 
 211.432.1
 
-Dispositions complémentaires et d'exécution du CC
+Registre foncier
 
-Art. 107b156 157
+Art. 107b165 166
+
+Sommation publique en cas de feuillet
+de remplacement incomplet167
+
 1 Si les pièces disponibles et les documents subsistant grâce aux mesures de sécurité
 
 qui ont été prises ne permettent pas de reconstituer entièrement le feuillet, le conservateur somme publiquement les intéressés de requérir l’inscription des droits
@@ -2502,12 +2585,18 @@ nouveau document.
 2 A l’expiration du délai, le feuillet de remplacement, éventuellement complété, est
 
 substitué au feuillet disparu.
-Art. 107c158 159
+Art. 107c168 169
+
+Pièces justificatives en cas de feuillet de remplacement170
+
 Lorsqu’un feuillet est remplacé, il y a lieu de constituer une pièce justificative qui
 doit faire état des documents et des mesures de sécurité qui ont permis d’établir le
 feuillet de remplacement. La référence à la pièce justificative doit figurer sur ledit
 feuillet.
-Art. 108160
+Art. 108171
+
+Registres accessoires172
+
 1 Doivent être tenus les registres accessoires suivants:
 
 a.
@@ -2520,7 +2609,7 @@ Registre des créanciers (art. 66);
 
 c.
 
-...161
+...173
 
 2 Les cantons peuvent prescrire l’établissement d’autres registres, en particulier d’un
 
@@ -2528,123 +2617,179 @@ registre des servitudes, registre des morcellements ou registre des réunions pa
 3 Les registres accessoires peuvent être tenus sous forme de livres, de fiches ou avec
 
 l’assistance de l’ordinateur. En règle générale, le feuillet du grand livre renvoie à
-l’inscription faite au registre accessoire correspondant.162
-4 Les adresses des personnes titulaires de droits sur les immeubles peuvent aussi
+l’inscription faite au registre accessoire correspondant.174
 
-figurer dans ces registres. Elles peuvent être reprises par voie informatique des sys-
-
-156
-157
-158
-159
-160
-161
-162
-
-42
-
-Introduit par le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268). Nouvelle teneur selon le
-ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1600).
-Anciennement art. 107e.
-Introduit par le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268). Nouvelle teneur selon le
-ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1995 14).
-Anciennement art. 107f.
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1600).
-Abrogée par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-
-211.432.1
-
-Registre foncier
-
-tèmes d’information cantonaux ou communaux correspondants. Ces registres ne
-peuvent contenir d’autres données que si le droit cantonal le prévoit.163
-5 Les cantons déterminent comment les données des registres accessoires traitées par
-
-voie informatique doivent être maintenues et quelles mesures de sécurité doivent
-être prises.164
-Art. 109
-1 Le registre des propriétaires doit être établi de telle façon que les noms des pro-
-
-priétaires puissent être inscrits dans l’ordre alphabétique.
-2 En regard de chaque nom, il convient d’indiquer les immeubles correspondants,
-
-avec leur identification.165
-3 Les ingénieurs-géomètres peuvent avoir accès aux noms et adresses des propriétai-
-
-res si cela leur est nécessaire pour remplir les tâches de la mensuration officielle
-dont ils sont chargés. Si le registre des propriétaires est tenu avec l’assistance de
-l’ordinateur, le canton fixe les modalités de l’accès à ces données.166
-Art. 110
-1 Les livres et les registres, les feuillets indépendants du grand livre et les fichiers
-
-sont conservés et classés soigneusement et, comme les actes servant de base aux inscriptions dans le registre, ne peuvent pas être détruits.167
-2 Les conservateurs doivent dresser un inventaire des registres existant dans leur
-
-bureau.
-
-XIII.168 Dispositions spéciales sur la tenue du registre foncier
-par traitement informatique (art. 949a CC)
-Art. 111
-
-Définition
-
-Dans le registre foncier tenu par traitement informatique, les données concernant le
-grand livre, le journal, l’état descriptif de l’immeuble et les registres accessoires sont
-tenues conjointement au moyen d’un système automatisé et reliées entre elles.
-
-163
-164
 165
 166
 167
 168
+169
+170
+171
+172
+173
+174
 
-Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1995 14).
-Abrogé par le ch. I de l’O du 18 nov. 1987 (RO 1987 1600).Nouvelle teneur selon le ch. I
-de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1995 14).
-Nouvelle teneur selon le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268).
+Introduit par le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268). Nouvelle teneur selon le
+ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1600).
+Anciennement art. 107e.
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Introduit par le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268). Nouvelle teneur selon le
+ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1995 14).
+Anciennement art. 107f.
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1600).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Abrogée par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 14).
 
 43
 
 211.432.1
-Art. 111a
 
 Dispositions complémentaires et d'exécution du CC
+
+4 Les adresses des personnes titulaires de droits sur les immeubles peuvent aussi
+
+figurer dans ces registres. Elles peuvent être reprises par voie informatique des systèmes d’information cantonaux ou communaux correspondants. Ces registres ne
+peuvent contenir d’autres données que si le droit cantonal le prévoit.175
+5 Les cantons déterminent comment les données des registres accessoires traitées par
+
+voie informatique doivent être maintenues et quelles mesures de sécurité doivent
+être prises.176
+Art. 109177
+
+Registre des propriétaires
+
+1 Le registre des propriétaires doit être établi de telle façon que les noms des proprié-
+
+taires puissent être inscrits dans l’ordre alphabétique.
+2 En regard de chaque nom, il convient d’indiquer les immeubles correspondants,
+
+avec leur identification.
+3 Les ingénieurs-géomètres peuvent avoir accès aux noms et adresses des propriétai-
+
+res si cela leur est nécessaire pour remplir les tâches de la mensuration officielle
+dont ils sont chargés.
+4 Si le registre des propriétaires est tenu avec l’assistance de l’ordinateur, l’art. 111m
+est applicable par analogie à l’accès par procédure d’appel.
+
+Art. 110
+
+Conservation des livres, des registres et des documents du
+registre foncier178
+
+1 Les livres et les registres, les feuillets indépendants du grand livre et les fichiers
+
+sont conservés et classés soigneusement et, comme les actes servant de base aux inscriptions dans le registre, ne peuvent pas être détruits.179
+2 Les conservateurs doivent dresser un inventaire des registres existant dans leur
+
+bureau.
+Art. 110a180
+
+Numérisation des pièces justificatives
+
+1 Les pièces justificatives sur papier peuvent être conservées en lieu sûr en dehors de
+
+l’office du registre foncier lorsque, relativement à une affaire, elles ont été intégralement numérisées et qu’elles ont été enregistrées et sauvegardées de façon que les
+données numérisées ne puissent plus être modifiées.
+2 Les données numérisées n’ont pas les effets juridiques du registre foncier infor-
+
+matisé.
+
+175
+176
+177
+178
+179
+180
+
+44
+
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 14).
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 14).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’ACF du 17 déc. 1965 (RO 1965 1268).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+
+211.432.1
+
+Registre foncier
+
+Art. 110b181
+
+Dessaisissement du grand livre et des pièces justificatives
+
+1 Le conservateur ne doit pas se dessaisir du grand livre.
+2 Les pièces justificatives ne peuvent être remises qu’aux tribunaux et seulement
+contre récépissé. Une transcription ou une copie certifiée conforme par l’office du
+registre foncier doit demeurer dans les actes du registre foncier. Les pièces justificatives doivent être rendues à l’office du registre foncier à la fin de la procédure
+judiciaire.
+
+XIII.182 Dispositions spéciales sur la tenue du registre foncier au moyen
+de l’informatique (art. 942, al. 3, et 4, et 949a CC)183
+Art. 111184
+
+Définition
+
+Dans le registre foncier tenu au moyen de l’informatique (registre foncier informatisé), les données concernant le grand livre, le journal, l’état descriptif de l’immeuble
+et les registres accessoires sont tenues, administrées conjointement, et reliées entre
+elles dans un système.
+Art. 111a185
 
 Rapport avec les sections précédentes
 
 Dans la mesure où la présente section ne prévoit pas de dispositions spéciales sur la
-tenue du registre foncier par traitement informatique, les autres dispositions de la
+tenue du registre foncier au moyen de l’informatique, les autres dispositions de la
 présente ordonnance sont applicables.
-Art. 111b
+Art. 111b186
 
 Grand livre
 
-1 Les données relatives à un immeuble qui sont lisibles en toutes lettres et en chiffres
+1 Les
 
-sur les appareils du bureau du registre foncier ont les effets juridiques du grand livre
-lorsqu’elles ne sont modifiables que par une nouvelle procédure de traitement
-(art. 111g).
-2 Il doit ressortir de leur présentation que ces données concernent un immeuble
+données relatives à un immeuble, qui sont enregistrées et sécurisées de
+manière régulière dans le système (art. 111i) et qui sont lisibles en toutes lettres et en
+chiffres sur les appareils de l’office du registre foncier par des procédés techniques,
+ont les effets juridiques du grand livre. Le système ne doit permettre de modifier ces
+données qu’au moyen d’une procédure de traitement réglementée (art. 111g).
+2 Il doit ressortir de la présentation des données qu’elles concernent un immeuble
 
 déterminé à un moment donné.
+
+181
+182
+183
+184
+185
+186
+
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1995 14).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+
+45
+
+211.432.1
 Art. 111c
+
+Dispositions complémentaires et d'exécution du CC
 
 Immatriculation des immeubles
 
 1 Les parts de copropriété indépendante doivent être immatriculées au registre fon-
 
-cier comme immeubles.
+cier comme des immeubles lorsqu’une part de copropriété est grevée de droits de
+gage.187
 2 Les cantons peuvent édicter des dispositions contraires pour les immeubles qui
 
 sont en copropriété de conjoints, ainsi que pour les places de stationnement pour
@@ -2665,44 +2810,50 @@ s’agit pas des sociétés en nom collectif ou en commandite.
 Leur désignation doit cependant être claire.
 4 Il est possible de faire des remarques sur les inscriptions dans toutes les rubriques.
 
-Art. 111e
+Art. 111e188
 
 Liste des propriétaires
 
 Les noms des propriétaires doivent pouvoir être présentés dans l’ordre alphabétique
-pour tout l’arrondissement du registre foncier.
-Art. 111f
+pour au moins tout l’arrondissement d’un office du registre foncier.
+Art. 111f189
 
-Journal
+Réquisition et journal
 
-1 Les données relatives aux réquisitions et aux procédures engagées d’office qui sont
+1 Les réquisitions par voie électronique ne sont permises que dans la mesure où elles
 
-lisibles en toutes lettres et en chiffres sur les appareils du bureau du registre foncier
-ont les effets juridiques du journal.
-2 Il doit ressortir de leur présentation qu’il s’agit de données du journal à un moment
+sont prévues expressément par la présente ordonnance.
+2 Les données relatives aux réquisitions et aux procédures engagées d’office, qui
 
-déterminé.
-44
+sont enregistrées et sécurisées (art. 111i) dans le système de manière régulière et qui
+sont lisibles en toutes lettres et en chiffres sur les appareils de l’office du registre
+foncier par des procédés techniques, ont les effets juridiques du journal.
+3 Il doit ressortir de la présentation des données qu’il s’agit des données du journal à
+un moment déterminé.
+4 Chaque réquisition doit être portée au journal par mots-clés avec l’identification
+
+des immeubles concernés. Si toutes les données relatives à une réquisition (art. 14,
+al. 1) sont déjà saisies dans un contrôle des affaires, la référence à ce dernier dans le
+journal suffira.
+
+187
+188
+189
+
+46
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 
 211.432.1
 
 Registre foncier
 
-3 Chacune des inscriptions requises doit être portée séparément au journal. Si toutes
+5 Tous les compléments et modifications doivent être verbalisés automatiquement
 
-les données relatives à une réquisition sont déjà saisies dans le système, il suffit
-d’indiquer, pour les données sur le contenu et sur les immeubles concernés, la référence à la réquisition.
-4 Le système doit être aménagé de manière que les données ne puissent plus être
-modifiées une fois leur enregistrement terminé.
-5 Les données du journal doivent pouvoir être appelées:
-
-a.
-
-Dans l’ordre chronologique;
-
-b.
-
-Selon l’identification des immeubles.
+par le système avec l’indication de leur date.
+6 Les données du journal doivent pouvoir être appelées dans l’ordre chronologique.
 
 Art. 111g
 
@@ -2714,10 +2865,10 @@ journal.
 2 Les données du grand livre qui doivent être saisies, modifiées, rectifiées ou radiées
 sur la base d’une inscription faite au journal doivent pouvoir être modifiées à volonté au cours de la procédure de traitement, sans que l’état des données actuelles du
 grand livre en soit affecté.
-3 Les procédures de traitement en cours doivent être indiquées dans les données du
+3 Les inscriptions pendantes au journal doivent être indiquées dans les données du
 
-grand livre. Si cette indication fait ressortir le stade auquel se trouve cette procédure,
-elle équivaut à une mention (art. 24 et 24a).
+grand livre. Si cette indication fait ressortir le stade auquel se trouve la procédure de
+traitement, elle équivaut à une mention (art. 24 et 24a). 190
 4 Le conservateur met fin à la procédure de traitement par un ordre spécial, signi-
 
 fiant:
@@ -2738,118 +2889,131 @@ d.
 
 Qu’une inscription incorrecte portée au journal n’est pas valable.
 
-Art. 111h
+Art. 111h191
 
 Radiations, modifications et rectifications
 
-1 La radiation des données s’opère par le transfert de celles-ci de la couche des don-
+1 La radiation des inscriptions s’opère par le transfert des données concernées de la
 
-nées actuelles dans celles des données historiques.
-2 En cas de modification ou de rectification, les nouvelles données doivent être trai-
+couche des données juridiquement valables dans celle des données qui ne le sont
+plus.
+2 La modification ou la rectification des inscriptions s’opère par le traitement des
 
-tées dans la couche des données actuelles du grand livre et les données modifiées ou
-rectifiées transférées dans la couche des données historiques.
-3 Les données historiques doivent être marquées comme telles.
+nouvelles données dans la couche des données du grand livre juridiquement valables
+et par le transfert des données modifiées ou rectifiées dans la couche de celles qui ne
+le sont plus.
+3 Les données qui ne sont plus juridiquement valables doivent être marquées comme
 
-Art. 111i
+telles.
+Art. 111i192
 
-Sécurité des données
+Disponibilité et sécurité des données
 
-1 Les données du registre foncier informatisé doivent être maintenues de manière
+1 L’ensemble des données juridiquement valables du registre foncier informatisé, y
 
-que leur existence et leur qualité soient préservées. La sécurité des données doit être
-assurée conformément aux normes reconnues.
-45
+compris les données du journal en cours de traitement, doivent pouvoir être consultées immédiatement. Les cantons veillent à ce que les données enregistrées sous
+190
+191
+192
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+
+47
 
 211.432.1
 
 Dispositions complémentaires et d'exécution du CC
 
-2 Les cantons conçoivent un système pour assurer la sécurité des données.
+forme électronique soient disponibles durant les heures d’ouverture des offices du
+registre foncier.
+2 Les données du registre foncier informatisé doivent être maintenues et sauvegar-
 
-Art. 111k
+dées de manière que leur existence et leur qualité soient préservées. La sauvegarde
+des données doit être garantie selon un concept cantonal répondant à des normes
+reconnues et correspondant à l’état actuel de la technique.
+3 Les données tenues dans le registre foncier informatisé doivent être mises en dépôt
 
-Disponibilité des données
+périodiquement dans des formats de données appropriés et conservées de manière
+sûre. Les données archivées doivent pouvoir être lues sans moyens informatiques
+auxiliaires, mais aussi pouvoir être récupérées sous forme numérique de façon
+automatisée. L’Office fédéral chargé du droit du registre foncier et du droit foncier
+édicte des directives sur la sauvegarde à long terme, la mise en dépôt, la conservation et l’archivage des données du registre foncier.
+Art. 111k193
 
-1 Au bureau du registre foncier, on doit pouvoir disposer à court terme:
+Publication des transferts
 
-a.
+1 Les cantons peuvent publier dans des réseaux de données ouverts au public les
 
-Des données actuelles du grand livre concernant les propriétaires, ainsi que
-des données radiées concernant les deux propriétaires précédents, mais en
-tous les cas des données concernant tous les propriétaires des cinq dernières
-années;
+données destinées à la publication conformément à l’art. 970a CC.
+Art. 111l194
 
-b.
+Renseignement et consultation électroniques
 
-Des données actuelles du grand livre concernant les servitudes, les charges
-foncières, les droits de gage, les annotations et les mentions, ainsi que des
-données radiées correspondantes dans l’état existant au moment de leur
-radiation;
+1 Les cantons peuvent diffuser dans des réseaux de données ouverts au public les
 
-c.
+données du grand livre pour lesquelles toute personne peut obtenir un renseignement
+ou un extrait sans justifier d’un intérêt s’ils les tiennent dans un système propre.
+2 Ils doivent garantir que les données ne puissent être appelées qu’en relation avec
 
-Des données du journal concernant toutes les procédures de traitement en
-cours ainsi que de toutes les inscriptions faites durant les trois dernières
-années civiles.
+un immeuble déterminé (art. 106a, al. 2) et que les systèmes d’information soient
+protégés contre les appels en série.
+Art. 111m195 Accès par la procédure d’appel
+1 Les cantons peuvent, dans la procédure d’appel, permettre aux personnes et autori-
 
-2 Les autres données doivent pouvoir être appelées dans un délai utile.
+tés suivantes d’accéder aux données suivantes du registre foncier disponibles selon
+l’art. 111i:
 
-Art. 111l
+193
+194
+195
 
-Extraits
-
-1 Les extraits du grand livre doivent être présentés de manière claire, par rubriques.
-2 Il doit ressortir de chaque page qu’il s’agit d’un extrait portant sur un immeuble
-
-déterminé à un moment donné.
-Art. 111m
-
-Accès par appel des données
-
-1 Les ingénieurs-géomètres peuvent avoir accès aux données du grand livre qui leur
-
-sont nécessaires pour accomplir les tâches de la mensuration officielle dont ils sont
-chargés (propriété, servitudes, mentions). Les cantons fixent les modalités de l’accès
-à ces données.
-2 Les cantons peuvent permettre l’accès direct ou indirect:
+48
 
 a.
 
-Aux personnes habilitées à dresser des actes authentiques et aux autorités
-fiscales, s’agissant des données qui leur sont nécessaires pour accomplir
-leurs tâches;
+aux personnes chargées de l’instrumentation des actes authentiques, ingénieurs-géomètres, autorités fiscales et autres autorités, s’agissant des données dont ils ont besoin pour accomplir leurs tâches légales;
 
 b.
 
-A d’autres autorités, s’agissant des données descriptives et des données
-concernant les rapports de propriété sur les immeubles, si elles leur sont
-nécessaires pour accomplir leurs tâches;
+aux banques, caisses de pensions et assurances, s’agissant des données dont
+elles ont besoin pour accomplir leurs tâches dans le domaine hypothécaire;
 
 c.
 
-A des personnes déterminées, s’agissant des données concernant les immeubles qui leur appartiennent et de données déterminées concernant les im
-meubles sur lesquels ces personnes ont des droits.
+à des personnes déterminées, s’agissant des données d’immeubles qui leur
+appartiennent ou des données, nécessaires à leur activité, d’immeubles sur
+lesquels elles ont des droits.
 
-3 Les interrogations faites par des personnes qui ont un accès direct ou indirect aux
-
-données doivent toutes être enregistrées automatiquement et doivent pouvoir être
-appelées à court terme pendant une année. Ces enregistrements doivent être détruits
-après cinq ans.
-46
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
 
 211.432.1
 
 Registre foncier
 
+2 Tous les accès doivent être enregistrés automatiquement par le système. Ces enre-
+
+gistrements doivent être conservés pendant deux ans.
+3 Le droit d’accès doit être retiré immédiatement si les données sont traitées abusi-
+
+vement. Est en particulier considéré comme abusif le traitement des données à des
+fins de démarchage.
+4 Les cantons concluent des conventions conformes aux modèles obligatoires de
+
+l’Office fédéral chargé du droit du registre foncier et du droit foncier avec les utilisateurs. Ces conventions règlent au moins le type et le mode d’accès, son contrôle, la
+finalité des données obtenues, la protection contre l’accès non autorisé aux données
+par des tiers, les restrictions s’agissant de leur remise à des tiers ainsi que les conséquences du traitement abusif des données.
 Art. 111n
 
 Procédure d’examen préliminaire
 
-1 Lorsqu’un canton entend tenir le registre foncier par traitement informatique, il
+1 Lorsqu’un canton entend tenir le registre foncier au moyen de l’informatique, il
 
-dépose auprès de l’Office chargé du droit du registre foncier et du droit foncier une
-demande d’examen préliminaire.
+dépose auprès de l’Office fédéral chargé du droit du registre foncier et du droit
+foncier une demande d’examen préliminaire.196
 2 La demande doit être accompagnée:
 
 a.
@@ -2861,11 +3025,8 @@ b.
 
 D’un commentaire du système;
 
-c.
-
-D’un calendrier pour l’introduction du registre foncier informatisé dans les
-différents bureaux ou arrondissements du registre foncier.
-
+c.197 D’un calendrier pour l’introduction du registre foncier informatisé dans les
+différents offices ou arrondissements du registre foncier.
 3 Le commentaire porte notamment sur:
 
 a.
@@ -2892,6 +3053,9 @@ Les résultats des tests de fonctionnement effectués.
 
 4 L’Office chargé du droit du registre foncier et du droit foncier:
 
+196
+197
+
 a.
 
 Examine les documents produits;
@@ -2899,6 +3063,15 @@ Examine les documents produits;
 b.
 
 Peut suivre l’avant-projet durant la phase de l’examen préliminaire;
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+
+49
+
+211.432.1
+
+Dispositions complémentaires et d'exécution du CC
 
 c.
 
@@ -2929,30 +3102,44 @@ Le système satisfait aux conditions légales.
 nales d’exécution si celles-ci doivent encore être approuvées.
 3 Pour le reste, la procédure est régie par l’ordonnance du 30 janvier 1991 relative à
 
-l’approbation d’actes législatifs des cantons par la Confédération169.
-169
-
-RS 172.068
-
-47
-
-211.432.1
-
-Dispositions complémentaires et d'exécution du CC
-
+l’approbation d’actes législatifs des cantons par la Confédération198.
 4 Si l’autorisation ne peut pas être accordée parce que le système ne satisfait pas aux
 
 conditions légales ou parce que les dispositions d’exécution ne sont pas complètes
 ou ne peuvent être approuvées que sous réserve, le département renvoie les demandes au canton.
-Art. 111p
+Art. 111p199
 
-Communication des modifications
+Communication des modifications du système
 
-Les cantons autorisés à tenir le registre foncier informatisé doivent communiquer à
-l’Office chargé du droit du registre foncier et du droit foncier les modifications
-importantes du système.
+Les cantons ou, sur mandat des cantons, les fournisseurs de systèmes communiquent, avant leur introduction, à l’Office fédéral chargé du droit du registre foncier
+et du droit foncier les modifications importantes du système, en particulier celles qui
+sont relatives aux concepts selon l’art. 111n ORF ou son évolution.
+Art. 111q200
+
+Identification fédérale des immeubles
+
+1 La Confédération met à la disposition des cantons une identification des immeu-
+
+bles univoque pour l’ensemble du pays (E-GRID).
+2 Les cantons attribuent une identification à chaque immeuble.
+3 Le Département règle les détails dans une ordonnance.
+
 Art. 112
 ...
+
+198
+199
+200
+
+50
+
+RS 172.068
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1343).
+
+Registre foncier
+
+211.432.1
 
 XIV. Dispositions finales et transitoires
 Art. 113
@@ -2967,7 +3154,7 @@ nouvelle (art. 18, al. 2, tit. fin. CC).
 3 Au surplus, les dispositions de la présente ordonnance sont applicables en ce qui
 
 concerne les justifications à produire pour l’inscription de ces obligations.
-Art. 113a170
+Art. 113a201
 1 Le registre foncier fédéral est établi sur la base d’une mensuration officielle ap-
 
 prouvée définitivement ou provisoirement.
@@ -2982,34 +3169,39 @@ colonne «mentions».
 2 Toutefois, les lois cantonales d’application peuvent prescrire ou les intéressés peu-
 
 vent convenir que ces droits seront inscrits d’une manière conforme aux prescriptions relatives au registre foncier et que, par exemple, les droits de propriété sur des
-170
-
-48
-
-Introduit par le ch. I de l’O du 23 nov. 1994 (RO 1995 14). Nouvelle teneur selon le ch. I
-de l’O du 2 déc. 1996 (RO 1996 3106).
-
-Registre foncier
-
-211.432.1
-
 arbres plantés sur le sol d’autrui seront portés au registre foncier comme droit de
 propriété sur le sol, pour l’un des ayants droit, et comme servitude personnelle
-transmissible au sens de l’art. 781 du code civil, pour l’autre ayant droit.171
+transmissible au sens de l’art. 781 du code civil, pour l’autre ayant droit.202
 Art. 115
 1 Les cantons peuvent, sur la base des art. 956 et 957 du code civil, édicter des dis-
 
 positions relatives à la surveillance des bureaux du registre foncier et à la procédure
 en matière disciplinaire.
-2 Ces dispositions sont soumises à la sanction de la Confédération172.
+2 Ces dispositions sont soumises à la sanction de la Confédération203.
 
-Art. 116173
+201
+
+Introduit par le ch. I de l’O du 23 nov. 1994 (RO 1995 14). Nouvelle teneur selon le ch. I
+de l’O du 2 déc. 1996 (RO 1996 3106).
+202 Nouvelle teneur selon le ch. I de l’ACF du 21 avril 1964, en vigueur depuis le
+1er janv. 1965 (RO 1964 409 1001).
+203 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+
+51
+
+211.432.1
+
+Dispositions complémentaires et d'exécution du CC
+
+Art. 116204
 Art. 117
 La présente ordonnance entrera en vigueur le 1er janvier 1912; pour autant qu’il
 s’agit de l’exécution de dispositions du code civil mises en vigueur avant cette date,
 elle entrera en vigueur en même temps que ces dispositions
 
-Dispositions transitoires de la modification du 23 novembre 1994174
+Dispositions transitoires de la modification du 23 novembre 1994205
 1 Les inscriptions au grand livre qui ne sont pas présentées conformément au nou-
 
 veau droit ne seront adaptées que lorsqu’elles seront touchées par une réquisition.
@@ -3030,20 +3222,11 @@ reprises dans le registre foncier informatisé. Les inscriptions radiées et les
 correspondantes des pièces justificatives ne doivent pas être saisies. Les dispositions
 sur la tenue du registre foncier sur papier continuent de s’appliquer aux données qui
 ne sont pas traitées par informatique.
-171
 
-Nouvelle teneur selon le ch. I de l’ACF du 21 avril 1964, en vigueur depuis le
-1er janv. 1965 (RO 1964 409 1001).
-172 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-173 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
-174 RO 1995 14
+204
+205
 
-49
+52
 
-211.432.1
-
-50
-
-Dispositions complémentaires et d'exécution du CC
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1995 14).
+RO 1995 14
