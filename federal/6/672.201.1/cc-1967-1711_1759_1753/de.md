@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Verordnung 1 des EFD vom 6. Dezember 1967 über die pauschale Steueranrechnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20010101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Verordnung 1 des EFD
 
 672.201.1
 
-vom 6. Dezember 1967 (Stand am 24. April 2001)
+vom 6. Dezember 1967 (Stand am 20. November 2001)
 
 Das Eidgenössische Finanz- und Zolldepartement,
-gestützt auf die Artikel 9, 10, 11 und 24 der Verordnung vom 22. August 19672 über
-die pauschale Steueranrechnung (im folgenden Verordnung des Bundesrates genannt),3
+gestützt auf die Artikel 9, 10, 11 und 24 der Verordnung vom 22. August 19672
+über die pauschale Steueranrechnung (im folgenden Verordnung des Bundesrates
+genannt),3
 verordnet:
 
 Art. 1 - 34
@@ -181,11 +182,9 @@ Doppelbesteuerung
 *) Nur zu Lasten der Kantone
 
 II. Liste der Vertragsstaaten10
-(Stand 1. April 1999; gilt für die in den Jahren 1997 und 1998 fällig gewordenen
+(Stand 1. April 2001; gilt für die in den Jahren 1999 und 2000 fällig gewordenen
 Erträgnisse)11
-Die pauschale Steueranrechnung ist zurzeit auf Grund der in der nachstehenden
-Liste genannten Doppelbesteuerungsabkommen anzuwenden und wird für die zu
-jedem Vertragsstaat angeführten Erträgnisse und Steuern gewährt.
+Die pauschale Steueranrechnung ist zurzeit auf Grund der in der nachstehenden Liste genannten Doppelbesteuerungsabkommen anzuwenden und wird für die zu jedem Vertragsstaat angeführten Erträgnisse und Steuern gewährt.
 Vertragsstaaten
 Datum des Abkommens
 
@@ -205,28 +204,33 @@ Dividenden
 Zinsen
 Lizenzgebühren
 Dividenden
-– von Tochtergesellschaften (ab 25%)
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+– für Patente und Know-how
+– Leasinggebühren
+– übrige Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
 Zinsen
 Dividenden
-– von Tochtergesellschaften (ab 25%)
+– von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
 Zinsen
 Dividenden
 Zinsen
 Lizenzgebühren
-Dividenden
-– von Grenzkraftwerken
-– von Tochtergesellschaften (ab 20%)
-– Genussrechte
-– übrige Dividenden
-Einkünfte aus Gewinnobligationen, stillen Beteiligungen und partiarischen Darlehen
 
 15 [3] [18]
 9,75
 [19]
 10
 10
+
+Belarus
+16.4.99
 
 Belgien
 28.8.78
@@ -236,13 +240,6 @@ Bulgarien
 
 China
 6.7.90
-Deutschland
-11.8.71/17.10.89
-
-Ekuador
-28.11.94
-Elfenbeinküste
-23.11.87
 
 10
 11
@@ -250,12 +247,15 @@ Elfenbeinküste
 
 4
 
-Zinsen
-Lizenzgebühren
-Dividenden
-Zinsen
-Lizenzgebühren
+5 [4]
+15 [4]
+5 [3]
 
+[4]
+
+3 [4]
+5 [4]
+10 [4]
 10
 15
 10 [3]
@@ -265,19 +265,9 @@ Lizenzgebühren
 10
 10 [3] [18]
 10 [18] [27]
-5
-5
-25 [16]
-15 [23]
-25 [16]
-10 [3]
-10
-15 [26]
-15 [3] [11]
-10
 
-AS 1999 2075
-Für die 1995 und 1996 fällig gewordenen Erträgnisse siehe AS 1997 984.
+AS 2001 2709
+Für die 1997 und 1998 fällig gewordenen Erträgnisse siehe AS 1999 2075.
 Die Anmerkungen finden sich am Schluss der Liste.
 
 Pauschale Steueranrechnung − V1 des EFD
@@ -285,23 +275,32 @@ Pauschale Steueranrechnung − V1 des EFD
 Vertragsstaaten
 Datum des Abkommens
 
-Erträgnisse [1]12
+Erträgnisse [1]
 
-Finnland
-16.12.91
+Deutschland
+11.8.71/17.10.89
 
 Dividenden
-– von Tochtergesellschaften (ab 20%)
+– von Grenzkraftwerken
+– von Tochtergesellschaften (ab 20 %)
+– Genussrechte
+– übrige Dividenden
+Einkünfte aus Gewinnobligationen, stillen
+Beteiligungen und partiarischen Darlehen
+Zinsen
+Lizenzgebühren
+Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 20 %)
 – übrige Dividenden
 Dividenden
-– von Tochtergesellschaften (ab 20%)
-– von Kapitalanlagegesellschaften
+– von Tochtergesellschaften (ab 10 %)
 – übrige Dividenden
 – mit Steuergutschrift [8]
 – ohne Steuergutschrift
 Zinsen
-– aus vor 1965 ausgegebenen Obligationen
-– übrige Zinsen
 Lizenzgebühren
 Zinsen
 Lizenzgebühren
@@ -316,21 +315,19 @@ Dienstleistungsvergütungen
 – mit Leasing
 – mit Know-how
 Dividenden
-– von Tochtergesellschaften (ab 25%)
+– von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
 Zinsen
 Lizenzgebühren
 Dienstleistungsvergütungen
 Dividenden
-– mit Steuergutschrift [8]
-– ohne Steuergutschrift
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Dividenden [12]
-Zinsen
-Lizenzgebühren
 
+Ecuador
+28.11.94
+Elfenbeinküste
+23.11.87
+Finnland
+16.12.91
 Frankreich
 9.9.66/3.12.69
 
@@ -350,80 +347,140 @@ Island
 3.6.88
 Italien
 9.3.76/28.4.78
-Jamaika
-6.12.94
-
-Japan
-19.1.71
 
 Dividenden
-– von Tochtergesellschaften (ab 10%)
+– von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
+Dividenden [12]
 Zinsen
 Lizenzgebühren
-Dienstleistungsvergütungen
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Zinsen
 
 672.201.1
 
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [2]
 
+5
+5
+25 [16]
+15 [23]
+25 [16]
+10 [3]
+10
+15 [26]
+15 [3] [11]
+10
 0
 5
-5 [5] [6] [40]
-15 [6] [7]
+0 [5]
+
+[40]
+
 15 [6]
+15
+0
 5
-12 [41]
-10
-5
-10 [18]
+10 [18] [41]
 5
 15 [9]
 5 [9]
 15 [29]
 15 [30]
 20 [31]
-20 [31]
-10 [31]
-20 [31]
+20 [31] [42]
+10 [31] [42]
+20 [31] [42]
 10
 15
 10
 12,5 [32]
 5
-15
 0
+
 15 [24]
 15
 15
 12,5
 5
-10
-15
-10 [18]
-10 [18]
-10 [18]
-10
-15
-10 [3]
 
 5
 
 672.201.1
 
+Doppelbesteuerung
+
 Vertragsstaaten
 Datum des Abkommens
+
+Erträgnisse [1]
+
+Jamaika
+6.12.94
+
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dienstleistungsvergütungen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+Zinsen
+Lizenzgebühren
+
+Japan
+19.1.71
 
 Kanada
 5.5.97
 
+Kasachstan
+21.10.99
+
 Korea (Süd)
 12.2.80
+
+Kroatien
+12.3.99
 
 Luxemburg
 21.1.93
@@ -437,8 +494,112 @@ Mexiko
 
 Neuseeland
 6.6.80
+
+6
+
+Nicht rückforderbare
+Steuern der Vertragsstaaten % [2]
+
+10
+15
+10 [18]
+10 [18]
+10 [18]
+10
+15
+10 [3]
+10
+5
+15
+10 [3]
+10
+5 [4] [43]
+15 [4]
+10 [3] [4]
+10 [4] [28]
+10
+15
+10 [3] [13]
+10 [13]
+5 [4]
+15 [4]
+5 [4]
+0 [22]
+15
+10 [14]
+10 [15]
+10 [15]
+7
+15
+10 [18]
+10
+5 [33]
+15
+15 [2] [3] [7]
+10
+15
+10 [25]
+10
+
+Pauschale Steueranrechnung − V1 des EFD
+
+Vertragsstaaten
+Datum des Abkommens
+
+Erträgnisse [1]
+
 Niederlande
 12.11.51/22.6.66
+
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen aus Gewinnobligationen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Dividenden
+Zinsen
+– aus Wandelanleihen und Gewinnobligationen
+– Hypothekarzinsen
+– übrige Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+Zinsen
+Dividenden
+– von Tochtergesellschaften (ab 20 %
+Beteiligung im Mindestwert von
+Fr. 200 000.–)
+– übrige Dividenden
+Zinsen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
 
 Norwegen
 7.9.87
@@ -450,108 +611,6 @@ Polen
 
 Portugal
 26.9.74
-
-6
-
-Doppelbesteuerung
-
-Erträgnisse [1]12
-
-Nicht rückforderbare
-Steuern der Vertragsstaaten % [2]
-
-Lizenzgebühren
-10
-Dividenden
-– von Tochtergesellschaften (ab 10%)
-5 [4] [42]
-– übrige Dividenden
-15
-Zinsen
-10 [3] [4] [43]
-Lizenzgebühren
-10
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-10
-– übrige Dividenden
-15
-Zinsen
-10 [3] [13]
-Lizenzgebühren
-10 [13]
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-0 [22]
-– übrige Dividenden
-15
-Dividenden
-10 [14]
-Zinsen
-10 [15]
-Lizenzgebühren
-10 [15]
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-7
-– übrige Dividenden
-15
-Zinsen
-10 [18]
-Lizenzgebühren
-10
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-5 [33]
-– übrige Dividenden
-15
-Zinsen
-15 [2] [3]
-Lizenzgebühren
-10
-Dividenden
-15
-Zinsen
-10 [25]
-Lizenzgebühren
-10
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-0
-– übrige Dividenden
-15
-Zinsen aus Gewinnobligationen
-5
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-5
-– übrige Dividenden
-15
-Dividenden
-5
-Zinsen
-– aus Wandelanleihen und Gewinnobligationen 5
-– Hypothekarzinsen
-5
-– übrige Zinsen
-0
-Lizenzgebühren
-5
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-5
-– übrige Dividenden
-15
-Zinsen
-10
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-10
-
-Pauschale Steueranrechnung − V1 des EFD
-
-Vertragsstaaten
-Datum des Abkommens
 
 Rumänien
 25.10.93
@@ -570,111 +629,54 @@ Slowenien
 Spanien
 26.4.66
 
-Sri Lanka
-11.1.83
-
-Thailand
-12.2.96
-
-Trinidad und Tobago
-1.2.73
-
 672.201.1
-
-Erträgnisse [1]12
 
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [2]
 
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-Zinsen
-
+0
+15
+5
+5
+15
+5
+5
+5
+0
+5
+5
+15
+10
+10
 15
 10 [18]
 5
 10
 10 [3]
 
-Dividenden
-– von Tochtergesellschaften (ab 20% Beteiligung im Mindestwert von Fr. 200 000.–)
-– übrige Dividenden
-Zinsen
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Zinsen
-– an Banken
-– übrige Zinsen
-Lizenzgebühren
-Dienstleistungsvergütungen
-Dividenden
-– von Tochtergesellschaften (ab 10%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 10%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Geschäftsleitungsvergütungen
+5
+15
+10 [3]
 
-5 [4]
-15 [4]
-10 [3] [4] [34]
+[34]
+
 0
 15
 10 [14]
 10 [15]
 5 [17]
-5 [4]
-15 [4]
-10 [3] [4]
-5 [4]
-5 [4]
-15 [4]
+5
+15
+10 [3]
+5
+5
+15
 10
 15
-10 [3] [18]
+10 [3]
 5
-10
-15
-5
-10
-10
-5
-5 [38]
-15 [38]
-15 [3] [11] [36]
-[38]
-10 [31] [37] [38]
-10
-20 [20]
-10 [18]
-10
-5
+
+[18]
 
 7
 
@@ -685,38 +687,36 @@ Doppelbesteuerung
 Vertragsstaaten
 Datum des Abkommens
 
-Erträgnisse [1]12
+Erträgnisse [1]
+
+Sri Lanka
+11.1.83
+
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+– an Banken
+– übrige Zinsen
+Lizenzgebühren
+Dienstleistungsvergütungen
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+
+Thailand
+12.2.96
+
+Lizenzgebühren
+Trinidad und Tobago
+1.2.73
 
 Tschechische Republik
 4.12.95
 
-Dividenden
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Lizenzgebühren
-
 Tunesien
 10.2.94
-
-Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– an juristische Personen
-– an natürliche Personen
-Zinsen
-Dividenden
-– von Tochtergesellschaften (ab 10%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 50%)
-– von Tochtergesellschaften (ab 25%)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-
 Ungarn
 9.4.81
 
@@ -729,28 +729,71 @@ Vietnam
 
 8
 
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Geschäftsleitungsvergütungen
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Lizenzgebühren
+Zinsen
+Lizenzgebühren
+Dividenden
+– an juristische Personen
+– an natürliche Personen
+Zinsen
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 50 %)
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [2]
 
+10
+15
+5
+10
+10
+5
+5 [38]
+15 [38]
+15 [3] [11]
+[36] [38]
+10 [31] [37]
+[38]
+10
+20 [20]
+10 [18]
+10
+5
 5
 15
 5
-
-10
 10 [18]
 10 [18]
 0
 10
 10 [21]
-5 [28] [35] [44]
-15 [28] [35] [44]
-5 [3] [4]
-5 [4]
-7 [4] [39]
-10 [4] [39]
-15 [4] [39]
-10 [3] [4] [39]
-10 [4] [39]
+5 [35] [44]
+15 [35] [44]
+5 [3]
+5
+7 [39]
+10 [39]
+15 [39]
+10 [3] [39]
+10 [39]
 
 Pauschale Steueranrechnung − V1 des EFD
 
@@ -784,23 +827,22 @@ Anmerkungen
 Bei Dividenden von Tochtergesellschaften wird in Klammern die Mindestbeteiligung
 angegeben.
 Die Steuersätze gelten für den Normalfall. In einigen Fällen sind die effektiv erhobenen
-Steuern niedriger. Einzelne Gesetzgebungen sehen für bestimmte Erträgnisse Steuerermässigungen oder -befreiungen vor; in diesen Fällen wird die pauschale Steueranrechnung nur für die tatsächlich erhobene Steuer gewährt. Ausnahmen gelten für Ägypten,
-China, Deutschland, Griechenland, Indien, Jamaika, Korea, Malaysia,
+Steuern niedriger. Einzelne Gesetzgebungen sehen für bestimmte Erträgnisse Steuerermässigungen oder -befreiungen vor; in diesen Fällen wird die pauschale Steueranrechnung nur für die tatsächlich erhobene Steuer gewährt. Ausnahmen gelten für
+Ägypten, China, Deutschland, Griechenland, Indien, Jamaika, Korea, Malaysia,
 Marokko, Portugal, Singapur, Spanien, Thailand, Trinidad und Tobago, Tunesien und
 Vietnam (s. Anm. [13] [14] [15] [17] [18] [23] [30] [38] [39]).
 Für Zinsen, die unter dem Abkommen von der Steuer im Quellenstaat befreit sind, wird
 keine pauschale Steueranrechnung gewährt.
-Gilt für nach dem 31. Dezember 1997 gezahlte oder gutgeschriebene Erträge.
-Bei wesentlichen ausländischen Interessen an der schweizerischen Gesellschaft allenfalls 15 % (Art. 11 Abs. 2 Bst. a).
+Gilt für nach dem 31. Dezember 1999 gezahlte oder gutgeschriebene Erträge.
+Bei wesentlichen ausländischen Interessen von nicht in der EU ansässigen Personen an
+der schweizerischen Gesellschaft allenfalls 15 % (Art. 11 Abs. 2 Bst. b) (ii)).
 Dieser Satz ist auf den um die Steuergutschrift («avoir fiscal»), die Vorauszahlung
 («précompte») oder die Steueranrechnung («crédits d’impôt») erhöhten Betrag der erklärten Dividende anzuwenden.
-Im seltenen Fall einer französischen Kapitalanlagegesellschaft, deren Fondsvermögen
-sich ausschliesslich aus Obligationen zusammensetzt: 5 % (15 % seit dem 1. August
-1998).
-Wenn der Empfänger eine natürliche Person oder eine Gesellschaft mit einer Beteiligung von weniger als 20 % bzw. von weniger als 10 % seit dem 1. August 1998
-(Frankreich), 10 % (Grossbritannien) oder 25 % (Irland) ist.
+Die mexikanische Quellensteuer auf Bankzinsen beträgt 4,9 %.
+Wenn der Empfänger eine natürliche Person oder eine Gesellschaft mit einer Beteiligung von weniger als 10 % ist.
 Dieser Satz ist auf den um die volle bzw. halbe Steuergutschrift («tax credit») erhöhten
-Betrag der erklärten Dividende anzuwenden.
+Betrag der erklärten Dividende anzuwenden. Pauschale Steueranrechnung von 10 %
+(volle Steuergutschrift) bzw. 5,27 % (halbe Steuergutschrift).
 Gesellschaften mit einer Beteiligung von 10 % oder mehr.
 Anrechnung für 10 % auf 95 % des Bruttobetrages der Zinsen.
 Nach internem italienischem Recht wird dem ausländischen Empfänger der Dividenden die im Wohnsitzstaat auf den Dividenden gezahlte Steuer zurückerstattet; die Rükkerstattung ist auf 20 % des Bruttobetrages der Dividenden begrenzt.
@@ -811,7 +853,7 @@ als Bruttoertrag sind 10/9 des erhaltenen Nettobetrages zu deklarieren.
 Dieser Satz ist auf den vereinnahmten Nettoertrag anzuwenden; als Bruttoertrag sind
 110 % des Nettoertrages zu deklarieren.
 Gilt auch für die (auf Grund genehmigter Verträge gezahlten) Zinsen und Lizenzgebühren, die unter dem Abkommen steuerbefreit sind.
-Zuzüglich 1,875 % (1997) bzw. 1,375 % (1998) Solidaritätszuschlag.
+Zuzüglich 1,375 % Solidaritätszuschlag.
 Anrechnung für 10 %, wenn die Lizenzgebühren unter dem Abkommen von der singapurischen Steuer befreit sind.
 Ohne Rücksicht auf den Betrag der tatsächlich abgezogenen Steuer; der Bruttoertrag
 entspricht stets 10/9 des Nettoertrages.
@@ -831,7 +873,6 @@ Gilt nur für Zinsen, die an juristische Personen gezahlt werden.
 [26]
 [27]
 [28]
-
 [29]
 [30]
 
@@ -849,65 +890,65 @@ Gilt nur für Zinsen, die an juristische Personen gezahlt werden.
 
 [40]
 [41]
+[42]
 
 10
 
 Doppelbesteuerung
 
-Die nicht rückforderbare Steuer beträgt 5%, wenn die Beteiligung, für die die Dividenden ausgerichtet werden, nicht während eines ununterbrochenen Zeitraums von zwei
-Jahren vor der Zahlung der Dividenden gehalten wurde.
-Nicht rückforderbare Steuer 10% und pauschale Steueranrechnung 15%.
-Die nicht rückforderbare Steuer beträgt nur 5%, wenn die Dividenden beim ausschüttenden Unternehmen vom steuerbaren Gewinn nicht abziehbar sind.
+Die nicht rückforderbare Steuer beträgt 5 %, wenn die Beteiligung, für die die Dividenden ausgerichtet werden, nicht während eines ununterbrochenen Zeitraums von
+zwei Jahren vor der Zahlung der Dividenden gehalten wurde.
+Nicht rückforderbare Steuer 10 % und pauschale Steueranrechnung 15 %.
+Die nicht rückforderbare Steuer beträgt nur 5 %, wenn die Dividenden beim ausschüttenden Unternehmen vom steuerbaren Gewinn nicht abziehbar sind.
 Keine pauschale Steueranrechnung, wenn anstelle der Quellensteuer eine «approved
-issuers levy» von 2% erhoben wird.
+issuers levy» von 2 % erhoben wird.
 Keine pauschale Steueranrechnung wird gewährt für die ivorische Quellensteuer von
 18 % auf Dividenden, die aus nicht der Gesellschaftssteuer unterworfenen Gewinnen
 stammen.
-Bei Leasingerträgen Quellensteuer nur auf 60% der Bruttovergütung.
-Gilt für nach dem 31. Januar 1998 gezahlte oder gutgeschriebene Erträge. Steuerpflichtige, die gemäss Artikel 29 Absatz 3 des Abkommens dafür optiert haben, noch während einer zusätzlichen Frist von zwölf Monaten nach den Bestimmungen des früheren
-Abkommens vom 24. Mai 1951 behandelt zu werden, haben für die in den Jahren 1997
-und 1998 bezogenen Einkünfte aus den USA keinen Anspruch auf pauschale Steueranrechnung.
-Bei Dividenden beträgt die pauschale Steueranrechnung 15%.
-Bei Zinsen, für die das Abkommen eine nicht rückforderbare Steuer von 15% vorsieht,
-wird ein Abzug von 5% und die pauschale Steueranrechnung für 10% gewährt. Letzteres gilt, ungeachtet der Höhe der tatsächlich erhobenen Steuer, auch für Zinsen auf als
-entwicklungsfördernd eingestuften Darlehen.
-Bei Leasinggebühren beträgt die pauschale Steueranrechnung generell höchstens 10%.
+Bei Leasingerträgen Quellensteuer nur auf 60 % der Bruttovergütung.
+Für Leasinggebühren Optionsrecht auf Nettobesteuerung. In diesem Fall keine pauschale Steueranrechnung.
+Bei Dividenden beträgt die pauschale Steueranrechnung 15 %.
+Bei Zinsen, für die das Abkommen eine nicht rückforderbare Steuer von 15 % vorsieht,
+wird ein Abzug von 5 % und die pauschale Steueranrechnung für 10 % gewährt. Letzteres gilt, ungeachtet der Höhe der tatsächlich erhobenen Steuer, auch für Zinsen auf
+als entwicklungsfördernd eingestuften Darlehen.
+Bei Leasinggebühren beträgt die pauschale Steueranrechnung generell höchstens 10 %.
 Ansonsten wird bei Lizenzgebühren und Vergütungen für verbundene Dienstleistungen
-je nach Einzelfall ein Abzug von 5, 10 oder 15% und die pauschale Steueranrechnung
-für 5 oder 10% gewährt.
-Es sind 97,5% des Bruttoertrages der Lizenzgebühren zu deklarieren. Die pauschale
-Steueranrechnung beträgt 10% des Bruttoertrages.
-Mexiko erhebt keine Quellensteuer mehr auf Dividenden. Pauschale Steueranrechnung
-für 10% des Bruttoertrages.
-Bei Bankdarlehen 5%.
+je nach Einzelfall ein Abzug von 5, 10 oder 15 % und die pauschale Steueranrechnung
+für 5 oder 10 % gewährt.
+Es sind 97,5 % des Bruttoertrages der Lizenzgebühren zu deklarieren. Die pauschale
+Steueranrechnung beträgt 10 % des Bruttoertrages.
+Seit dem l. Januar 1999 erhebt Mexiko eine Quellensteuer von 5 % auf dem mit dem
+Faktor l,5385 multiplizierten Bruttobetrag von Dividenden. Die pauschale Steueranrechnung ist auf 5 % der Bruttodividende begrenzt.
+Bei Bankdarlehen 5 %.
 Keine pauschale Steueranrechnung für Einkünfte aus den USA, die auf Grund von
 Artikel 10 Absatz 2, von Artikel 11 Absatz 6 oder von Artikel 22 des Abkommens der
-amerikanischen Quellensteuer zum Satz von 30% unterliegen.
-10% für Zinsen auf Darlehen, die durch ein Finanzinstitut oder eine Versicherungsgesellschaft gewährt werden.
-5% bei Lizenzen für literarische, künstlerische oder wissenschaftliche Werke.
+amerikanischen Quellensteuer zum Satz von 30 % unterliegen.
+10 % für Zinsen auf Darlehen, die durch ein Finanzinstitut oder eine Versicherungsgesellschaft gewährt werden.
+5 % bei Lizenzen für literarische, künstlerische oder wissenschaftliche Werke.
 Bei Dividenden, Zinsen und Lizenzgebühren, die nach dem «Investment Promotion
 Act» (B.E. 2520) oder nach dem «Revenue Code» (B.E. 2481) oder nach einer anderen
 besonderen Gesetzgebung zur Förderung der Wirtschaft von der thailändischen Steuer
 befreit sind oder niedriger besteuert werden als zu dem im Abkommen vorgesehenen
-Satz, beträgt die pauschale Steueranrechnung 10%.
+Satz, beträgt die pauschale Steueranrechnung 10 %.
 Bei Dividenden, Zinsen und Lizenzgebühren, die zum Zwecke der Wirtschaftsförderung in Vietnam nicht oder zu einem niedrigeren als im Abkommen vorgesehenen Satz
 besteuert werden, wird die pauschale Steueranrechnung entsprechend den im Abkommen vorgesehenen Sätzen gewährt.
-Seit dem 1. August 1998: 0% bei Beteiligungen von mindestens 10%.
-0% seit dem 1. August 1998.
+Bis zum 31. Juli 1999: 5 % bei Beteiligungen von mindestens 20 %.
+Zinsen auf Staatsanleihen (seit 1. Januar 1999) und Zinsen auf von Gesellschaften
+ausgegebenen Obligationen (seit 1. Januar 2000) unterliegen keiner griechischen
+Quellensteuer. In diesen Fällen wird keine pauschale Steueranrechnung gewährt.
+Ab l. April 2000 beträgt die an der Quelle verbleibende Steuer auf Dienstleistungsvergütungen im Zusammenhang mit Lizenzverträgen sowie Know-how 15 %, für Leasinggebühren 10 %.
 
 Pauschale Steueranrechnung − V1 des EFD
 
-[42]
+[43]
 
 672.201.1
 
-Für im Jahre 1997 gezahlte oder gutgeschriebene Dividenden von Tochtergesellschaften beträgt die nicht rückforderbare kanadische Quellensteuer 15% (Art. 10 Abs. 2 des
-früheren Abkommens vom 20. August 1976).
-Für im Jahre 1997 gezahlte oder gutgeschriebene Zinsen beträgt die nicht rückforderbare kanadische Quellensteuer 15% (Art. 11 Abs. 2 des früheren Abkommens vom
-20. August 1976).
+Keine Quellensteuer für Dividenden aus Beteiligungen ab 50 % und im Mindestwert
+von 1 Mio. US Dollar, sofern die Investition von der Regierung Kasachstans genehmigt
+worden ist und schweizerischerseits vollumgänglich garantiert oder versichert ist.
 Volle Entlastung für Dividendenzahlungen an steuerbefreite anerkannte Pensionseinrichtungen.
 
-[43]
 [44]
 
 III.13 Bisheriger Artikel 9 der Verordnung des Bundesrates
