@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Verordnung des EVD vom 15. Februar 2000 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-de-pdf-a.pdf"
+version: "2001-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 15. Februar 2000 (Stand am 27. März 2001)
+vom 15. Februar 2000 (Stand am 19. Juni 2001)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981 über die
@@ -136,7 +136,7 @@ DJ
 5
 7
 7
-6
+5
 7
 2
 6
@@ -176,8 +176,8 @@ DJ
 2
 
 Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000 (AS 2000 1887), vom 30. Aug.
-2000 (AS 2000 2313), vom 30. Nov. 2000 (AS 2001 22) und vom 6. März 2001, in Kraft
-seit 1. Febr. 2001 (AS 2001 963).
+2000 (AS 2000 2313), vom 30. Nov. 2000 (AS 2001 22), vom 6. März 2001 (AS 2001
+963) und vom 15. Mai 2001 (AS 2001 1522).
 
 946.111.6
 
@@ -615,7 +615,7 @@ UG
 1
 5
 4
-7
+4
 4
 7
 7
@@ -630,7 +630,7 @@ UG
 7
 2
 3
-5
+6
 7
 6
 7
@@ -678,7 +678,7 @@ CY
 1
 7
 6
-5
+4
 6
 7
 7
