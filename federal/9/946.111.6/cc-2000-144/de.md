@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Verordnung des EVD vom 15. Februar 2000 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2000-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20001106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20001106-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 15. Februar 2000 (Stand am 9. Januar 2001)
+vom 15. Februar 2000 (Stand am 27. März 2001)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981 über die
@@ -88,7 +88,6 @@ Demokratische Republik Kongo
 Deutschland
 Dominikanische Republik
 Dschibuti
-Ecuador
 
 AF
 EG
@@ -101,7 +100,7 @@ GQ
 AE
 AR
 AM
-AN
+AW
 AZ
 ET
 AU
@@ -130,7 +129,6 @@ CD
 DE
 DO
 DJ
-EC
 
 7
 4
@@ -161,7 +159,7 @@ EC
 2
 6
 1
-6
+5
 7
 7
 2
@@ -171,7 +169,6 @@ EC
 7
 1
 5
-7
 7
 
 3
@@ -179,7 +176,8 @@ EC
 2
 
 Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000 (AS 2000 1887), vom 30. Aug.
-2000 (RO 2000 2313) und vom 30. Nov. 2000 (AS 2001 22).
+2000 (AS 2000 2313), vom 30. Nov. 2000 (AS 2001 22) und vom 6. März 2001, in Kraft
+seit 1. Febr. 2001 (AS 2001 963).
 
 946.111.6
 
@@ -191,6 +189,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Ecuador
 El Salvador
 Elfenbeinküste
 Eritrea
@@ -236,8 +235,8 @@ Kasachstan
 Katar
 Kenia
 Kirgisien
-Kiribati
 
+EC
 SV
 CI
 ER
@@ -283,8 +282,8 @@ KZ
 QA
 KE
 KG
-KI
 
+7
 4
 7
 7
@@ -330,7 +329,6 @@ KI
 4
 6
 7
-7
 3
 
 946.111.6
@@ -343,6 +341,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Kiribati
 Kolumbien
 Komoren
 Kongo
@@ -388,8 +387,8 @@ Oman
 Österreich
 Pakistan
 Panama
-Papua-Neuguinea
 
+KI
 CO
 KM
 CG
@@ -435,8 +434,8 @@ OM
 AT
 PK
 PA
-PG
 
+7
 5
 7
 7
@@ -482,7 +481,6 @@ PG
 1
 7
 4
-5
 
 4
 
@@ -496,6 +494,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -541,8 +540,8 @@ Türkei
 Turkmenien
 Tuvalu
 Uganda
-Ukraine
 
+PG
 PY
 PE
 PH
@@ -588,11 +587,11 @@ TR
 TM
 TV
 UG
-UA
 
+5
 6
 5
-3
+4
 2
 1
 2
@@ -601,7 +600,7 @@ UA
 6
 7
 6
-6
+7
 7
 7
 3
@@ -634,7 +633,6 @@ UA
 5
 7
 6
-7
 7
 5
 
@@ -648,6 +646,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Ukraine
 Ungarn
 Uruguay
 USA
@@ -660,6 +659,7 @@ Zentralafrikanische Republik
 Zimbabwea
 Zypern
 
+UA
 HU
 UY
 US
@@ -672,6 +672,7 @@ CF
 ZW
 CY
 
+7
 2
 3
 1

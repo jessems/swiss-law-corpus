@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2000-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20001106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20001106-fr-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 9 janvier 2001)
+du 15 février 2000 (Etat le 27 mars 2001)
 
 Le Département fédéral de l’économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -93,7 +93,6 @@ Cap-Vert
 Chili
 Chine
 Chypre
-Colombie
 
 AF
 AL
@@ -106,7 +105,7 @@ AN
 SA
 AR
 AM
-AN
+AW
 AU
 AT
 AZ
@@ -135,7 +134,6 @@ CV
 CL
 CN
 CY
-CO
 
 7
 7
@@ -167,7 +165,7 @@ CO
 2
 6
 1
-6
+5
 7
 7
 7
@@ -177,14 +175,14 @@ CO
 2
 2
 3
-5
 
 3
 
 2
 
 Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887), du 30 août
-2000 (RO 2000 2313) et du 30 nov. 2000 (RO 2001 22).
+2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22) et du 6 mars 2001, en vigueur
+depuis le 1er fév. 2001 (RO 2001 963)..
 
 946.111.6
 
@@ -197,6 +195,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Colombie
 Comores
 Congo
 Corée (Nord)
@@ -241,8 +240,8 @@ Hongrie
 Iles Salomon
 Inde
 Indonésie
-Iran
 
+CO
 KM
 CG
 KP
@@ -287,53 +286,52 @@ HU
 SB
 IN
 ID
-IR
 
-7
-7
-7
-2
-3
-7
-4
-7
-1
-7
-4
-4
-2
-7
-7
-1
-3
-1
-7
-6
-6
-1
-1
-6
-7
-7
-6
-1
-1
-6
-1
-6
-7
-7
-7
-7
-1
-7
-7
-2
-2
-6
-3
-6
 5
+7
+7
+7
+2
+3
+7
+4
+7
+1
+7
+4
+4
+2
+7
+7
+1
+3
+1
+7
+6
+6
+1
+1
+6
+7
+7
+6
+1
+1
+6
+1
+6
+7
+7
+7
+7
+1
+7
+7
+2
+2
+7
+3
+6
 3
 
 946.111.6
@@ -346,6 +344,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Iran
 Irak
 Irlande
 Islande
@@ -393,8 +392,8 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
-Oman
 
+IR
 IQ
 IE
 IS
@@ -440,8 +439,8 @@ NE
 NG
 NO
 NZ
-OM
 
+5
 7
 1
 1
@@ -487,7 +486,6 @@ OM
 7
 1
 1
-4
 
 4
 
@@ -502,6 +500,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Oman
 Ouganda
 Ouzbékistan
 Pakistan
@@ -547,8 +546,8 @@ Tchad
 a
 Thaïlande
 Togo
-Trinité-et-Tobago
 
+OM
 UG
 UZ
 PK
@@ -593,8 +592,8 @@ TZ
 TD
 TH
 TG
-TT
 
+4
 7
 7
 7
@@ -603,7 +602,7 @@ TT
 6
 1
 5
-3
+4
 2
 1
 2
@@ -639,7 +638,6 @@ TT
 7
 3
 7
-2
 5
 
 946.111.6
@@ -652,6 +650,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
@@ -667,6 +666,7 @@ Zambie
 a
 Zimbabwe
 
+TT
 TN
 TM
 TR
@@ -681,6 +681,7 @@ YU
 ZM
 ZW
 
+2
 3
 7
 5
