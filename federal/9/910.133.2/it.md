@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione"
 lang: "it"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20000501-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,10 @@ concernente la gestione di aziende d’estivazione
 
 910.133.2
 
-del 29 marzo 2000 (Stato 25 aprile 2000)
+del 29 marzo 2000 (Stato 16 luglio 2002)
 
 L’Ufficio federale dell’agricoltura,
-visti gli articoli 6 capoverso 5, 7 capoverso 3 e 9 capoverso 1 dell’ordinanza
-del 29 marzo 20001 sui contributi d’estivazione,
+visti gli articoli 4 capoverso 3, 6 capoverso 5, 7 capoverso 3 e 9 capoverso 1 dell’ordinanza del 29 marzo 20001 sui contributi d’estivazione,2
 ordina:
 
 Art. 1
@@ -97,6 +96,8 @@ declivi delle regioni centrali alpine, che non esplicano una funzione protettiva
 RU 2000 1113
 1
 RS 910.133
+2
+Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
 
 1
 
@@ -140,44 +141,106 @@ Superficie di pascolo netta
 La superficie di pascolo netta corrisponde alla superficie totale dedotte le superfici
 su cui gli animali non possono pascolare e le superfici improduttive (rocce, fasce
 detritiche, corsi d’acqua, ecc.).
-Art. 4
+Art. 43
 
-Densità per i pascoli destinati agli ovini
+Densità massima e definizione dei sistemi di pascolo per gli ovini
 
 1 La densità massima per i pascoli destinati agli ovini è fissata nell’allegato.
-2 Per i pascoli da rotazione e le greggi permanentemente sorvegliate dev’essere ga-
-
-rantito un pascolo omogeneo dei singoli parchi o delle superfici di pascolo affinché
-non vi siano superfici sovrasfruttate.
-3 Per il pascolo sono applicabili i seguenti valori indicativi:
+2 Vi è una sorveglianza permanente se:
 
 a.
 
-per i pascoli da rotazione lo stesso parco può essere adibito al pascolo durante due settimane al massimo e riutilizzato a tal fine al più presto dopo
-quattro settimane. La dimensione e il numero dei parchi vanno adattati alla
-grandezza delle greggi;
+la conduzione del gregge è effettuata da un pastore con cani;
 
 b.
 
-le greggi permanentemente sorvegliate possono pascolare sulla stessa superficie durante una settimana al massimo. I rifugi per la notte devono essere
-cintati o sorvegliati da un pastore. Possono essere utilizzati ininterrottamente
-durante una settimana al massimo.
+il gregge è condotto giornalmente ai luoghi di pascolo stabiliti dal pastore;
 
-4 Chi fa valere la densità per pascoli da rotazione o greggi permanentemente sorvegliati deve tenere un giornale.
+c.
 
+l’utilizzo del pascolo è adeguato e omogeneo, senza segni di sovrasfruttamento;
+
+d.
+
+la permanenza sul medesimo pascolo non supera una settimana;
+
+e.
+
+il gregge è sorvegliato ininterrottamente;
+
+f.
+
+i rifugi per la notte sono sorvegliati dal pastore o cintati e utilizzati ininterrottamente per una settimana al massimo e
+
+g.
+
+viene tenuto un registro dei pascoli.
+
+3 Vi è un pascolo da rotazione se:
+
+3
+
+2
+
+a.
+
+il pascolo avviene, per tutta la durata dell’estivazione, in parchi cintati o
+chiaramente delimitati da elementi naturali;
+
+b.
+
+l’utilizzo del pascolo è adeguato e omogeneo, senza segni di sovrasfruttamento;
+
+Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
+
+Gestione di aziende d’estivazione
+
+910.133.2
+
+c.
+
+è effettuata una rotazione regolare tenendo in considerazione la superficie
+dei parchi, il carico di animali e le condizioni locali;
+
+d.
+
+lo stesso parco è adibito al pascolo per due settimane al massimo e riutilizzato a tal fine al più presto dopo quattro settimane;
+
+e.
+
+i parchi sono riportati su un piano e
+
+f.
+
+viene tenuto un registro dei pascoli.
+
+4 In caso di sorveglianza permanente e per i pascoli da rotazione si applica quanto
+
+segue:
+a.
+
+il pascolo può iniziare al più presto 20 giorni dopo lo scioglimento delle nevi;
+
+b.
+
+è autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione dei rifugi per la notte nonché quale supporto, di breve durata, della gestione del pascolo durante il periodo di permanenza consentito.
+
+5 I Cantoni possono rinunciare alla limitazione della durata di pascolo di cui al ca-
+
+poverso 3 lettera d per pascoli circoscritti, situati ad altitudine elevata e caricati dopo il 1o agosto, se sono adempiute le altre esigenze.
 Art. 5
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o maggio 2000.
 
-2
+3
 
 910.133.2
 
-Gestione di aziende d’estivazione
+Agricoltura
 
-Allegato
+Allegato4
 
 Densità massima per i pascoli destinati agli ovini
 Ubicazione:
@@ -185,11 +248,75 @@ altitudine
 topografia
 vegetazione
 
-Organizzazione
-del pascolo
+Organizzazione del
+pascolo
 
-Sistema
-di pascolo
+Sistema di pascolo
+
+Resa in foraggio Densità massima per ha
+sostanza secca
+di superficie di pascolo
+(q per ha)
+netta
+Ovini*
+
+UBG
+
+Buona gestione
+Gregge perma- 36–40
+del gregge, classifi- nentemente
+cazione sistematica sorvegliato o
+Terreni con
+delle superfici
+pascolo da rotadeclività moderata,
+zione
+vegetazione fitta
+con resa elevata
+Gestione insuffiAltri pascoli
+22–24
+ciente del gregge,
+classificazione non
+sistematica delle
+superfici
+
+6–7
+
+0,5–0,6
+
+3–4
+
+0,25–0,35
+
+Sopra il limite del
+bosco:
+
+Gregge perma- 23–25
+nentemente
+sorvegliato o
+pascolo da rotazione
+
+4–5
+
+0,3–0,5
+
+16–18
+
+2–3
+
+0,2–0,3
+
+Gregge perma- 9–11
+nentemente
+sorvegliato o
+pascolo da rotazione
+
+2–3
+
+0,2–0,3
+
+Altri pascoli
+
+0,5–1,8 0,1–0,2
 
 Sotto il limite del
 bosco:
@@ -198,111 +325,32 @@ Buona gestione del
 gregge, classificazione sistematica
 delle superfici
 
-Gregge
-36-40
-permanentemente sorvegliato o pascolo
-da rotazione
-
-6-7
-
-0,5-0,6
-
-Gestione insufficiente del gregge,
-classificazione
-non sistematica
-delle superfici
-
-Pascolo perma- 22-24
-nente
-
-3-4
-
-0,25-0,35
-
-Buona gestione del
-gregge, classificazione sistematica
-delle superfici
-
-Gregge perma- 23-25
-nentemente sorvegliato o pascolo da rotazione
-
-4-5
-
-0,3-0,5
-
-Gestione insufficiente del gregge,
-classificazione non
-sistematica delle
-superfici
-
-Pascolo perma- 16-18
-nente
-
-2-3
-
-0,2-0,3
-
-Buona gestione del
-gregge, classificazione sistematica
-delle superfici
-
-Gregge permanentemente sorvegliato o pascolo da rotazione
-
-9-11
-
-2-3
-
-0,2-0,3
-
-Gestione insufficiente del gregge,
-classificazione non
-sistematica delle
-superfici
-
-Pascolo permanente
-
-3-4
-
-0,5-8
-
-0,1-0,2
-
-Terreni con declività moderata,
-cotico fitto con
-resa elevata
-
-Sopra il limite del
-bosco:
 In zone in cui possono ancora pascolare i bovini,
-terreni con declività moderata,
-cotico fitto con
-resa elevata
+terreni con declività Gestione insuffiAltri pascoli
+moderata, vegeta- ciente del gregge,
+zione fitta con resa classificazione non
+elevata
+sistematica delle
+superfici
+Superfici in altitudine:
 
-Superfici in
-altitudine:
-Sopra le zone in
-cui possono ancora pascolare i
-bovini, terreni con
-declività moderata, cotico fitto
-con resa elevata
-*
+Buona gestione del
+gregge, classificazione sistematica
+Sopra le zone in cui delle superfici
+possono ancora
+pascolare i bovini,
+terreni con declività Gestione insuffimoderata, vegeta- ciente del gregge,
+zione fitta con resa classificazione non
+elevata
+sistematica delle
+superfici
 
-Resa in foraggio
-sostanza secca
-(q per ha)
+3–4
 
-Densità massima
-per ha di superficie
-di pascolo netta
-–––––––––––––––––
-Ovini* UBG
-
-Media ponderata per ovino estivato = 0,0861 UBG
-
-3
-
-910.133.2
+* Media ponderata per ovino estivato = 0,0861 UBG
 
 4
 
-Agricoltura
+4
+
+Nuovo testo giusta il n. II dell'O dell'UFAG del 24 apr. 2002 (RU 2002 1782).
