@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2001-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011201-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 11 décembre 2001)
+du 20 septembre 1999 (Etat le 5 février 2002)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -237,7 +237,8 @@ du 29 juin 2000 (RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 200
 du DFF du 8 janv. 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du
 25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO
 2001 1974), du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29
-oct. 2001 (RO 2001 2556) et du 29 nov. 2001 (RO 2001 2980).
+oct. 2001 (RO 2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001
+(RO 2001 3077) et du 20 déc. 2001 (RO 2002 206).
 
 3
 
@@ -477,7 +478,7 @@ exempt
 
 8.00
 
-11.00
+10.00
 
 Remarques
 
@@ -562,13 +563,13 @@ forme de pellets, de céréales
 11 19 – – fin finot de blé dur
 11 19 – – semoule de blé dur
 11 99 – – autres
-12 90 – – d’avoine
-12 90 – – d’avoine
 13 90 – – de maïs
 13 90 – – de maïs
-14 90 – – de riz
-14 90 – – de riz
-– d’autres céréales
+19 19 – – de seigle, de méteil ou de triticale
+19 19 – – de seigle, de méteil ou de triticale
+19 29 – – d’avoine
+19 29 – – d’avoine
+19 39 – – de riz
 
 *
 
@@ -583,10 +584,6 @@ pour usages techniques
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
 pour la fabrication
 d’alcool ou pour usages
 techniques
@@ -594,6 +591,13 @@ pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 
 Taux du droit
 Fr. par 100
@@ -610,11 +614,12 @@ kg brut
 48.—
 4.50
 40.—
+4.50
+4.50
+40.—
+40.—
 10.—
 10.—
-4.50
-4.50
-4.50
 4.50
 
 Remarques
@@ -630,33 +635,39 @@ No du tarif
 
 Désignation de la marchandise
 
-19 19 – – de seigle, de méteil ou de triticale
-19 19 – – de seigle, de méteil ou de triticale
+19 39 – – de riz
+– d’autres céréales
 19 99 – – – d’autres céréales
 
 Emploi
 
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
+Taux du droit
+Fr. par 100
+kg brut
+
 pour usages techniques
+
+4.50
+
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 pour usages techniques
 
+10.—
+
 19 99 – – – d’autres céréales
 – agglomérés sous forme de pellets
-21 90 – – de froment (blé)
+20 19 – – de froment (blé)
 pour usages techniques
 – – d’autres céréales
-29 19 – – – de seigle, de méteil ou de triticale pour usages techniques
-29 99 – – – d’autres céréales
+20 29 – – – de seigle, de méteil ou de triticale pour usages techniques
+20 99 – – – d’autres céréales
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-29 99 – – – von anderem Getreide
 pour usages techniques
+20 99 – – – von anderem Getreide
 1104.
 Grains de céréales autrement travaillés
 (mondés, aplatis, en flocons, perlés,
@@ -665,15 +676,15 @@ tranchés ou concassés, par exemple),
 de céréales, entiers, aplatis, en flocons
 ou moulus
 – grains aplatis ou en flocons
-11 90 – – d’orge
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
 12 90 – – d’avoine
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 – – d’autres céréales
+19 29 – – d’orge
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 19 99 – – – d’autres céréales
 pour l’alimentation
 humaine sans résidus
@@ -683,15 +694,6 @@ pour usages techniques
 – autres grains travaillés (mondés,
 perlés, tranchés ou concassés,
 par exemple)
-21 20 – – d’orge
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
-l’affouragement
-21 20 – – d’orge
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
 22 20 – – d’avoine
 pour l’alimentation humaine sans résidus pour
 l’affouragement
@@ -700,31 +702,45 @@ pour la fabrication de
 denrées alimentaires
 avec résidus pour
 l’affouragement
+22 20 – – avoine de mouture, décortiquée,
+pour la fabrication de
+contenant environ 10 % de grains
+produits de mouture finon décortiqués
+nis pour l’alimentation
+humaine
+23 90 – – de maïs
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+23 90 – – gruaux de maïs, c.-à-d. grains de
+pour la fabrication de
+maïs grossièrement cassés
+corn-flakes
+(concassés) dégermés et mondés
+23 90 – – grains de maïs concassés
+pour usages techniques
+– – d’autres céréales
 
-Taux du droit
-Fr. par 100
-kg brut
-
+10.—
 40.—
 40.—
 10.—
 10.—
-40.—
-40.—
-10.—
+
 10.—
 
 10.—
 10.—
-
-10.—
 10.—
 
-14.40
-
-10.—
-9.—
+7.80
 15.60
+
+—.60
+
+10.—
+4.50
+1.—
 
 7
 
@@ -736,15 +752,6 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-22 20 – – avoine de mouture, décortiquée,
-contenant environ 10 % de grains
-non décortiqués
-23 90 – – de maïs
-23 90 – – gruaux de maïs, c.-à-d. grains de
-maïs grossièrement cassés
-(concassés) dégermés et mondés
-23 90 – – grains de maïs concassés
-– – d’autres céréales
 29 19 – – – épeautre dépaillé (perlé)
 29 19 – – – de froment (blé), de seigle, de
 méteil ou de triticale, mondé ou
@@ -752,6 +759,9 @@ perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
+29 32 – – d’orge
+
+29 32 – – d’orge
 29 99 – – – d’autres céréales
 29 99 – – – d’autres céréales
 30 89 – germes de céréales, entiers, aplatis,
@@ -769,9 +779,16 @@ Malt, même torréfié
 20 93 – – autre
 1107.
 
-8
-
 Malt
+
+10 12 – non torréfié
+20 12 – torréfié
+1107.
+Malt, même torréfié
+10 12
+20 12
+
+8
 
 Emploi
 
@@ -779,27 +796,19 @@ Taux du droit
 Fr. par 100
 kg brut
 
-pour la fabrication de
-produits de mouture finis pour l’alimentation
-humaine
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour la fabrication de
-corn-flakes
-
-—.60
-
-pour usages techniques
-
-1.—
-
 pour l’alimentation
 humaine
 pour usages techniques
 
 110.—
 
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 pour la fabrication de
 denrées alimentaires
 avec résidus pour
@@ -832,11 +841,14 @@ pour l’alimentation humaine sans résidus pour
 l’affouragement
 pour l’alimentation humaine avec résidus pour
 l’affouragement
-
-10.—
-4.50
+pour la fabrication
+d’extraits de malt pour
+denrées alimentaires
 
 40.—
+
+10.—
+14.40
 
 10.—
 10.—
@@ -851,26 +863,26 @@ l’affouragement
 1.50
 10.—
 
+6.10
+7.15
+1.85
+
 631.146.31
 
 Allégement douanier selon l'emploi
 
 No du tarif
 
+1108.
+
 Désignation de la marchandise
 
-10 12 – non torréfié
-20 12 – torréfié
-1107.
-Malt, même torréfié
-10 12
-20 12
-1108.
 Amidons et fécules
 11 90 – amidon de froment (blé)
 11 90 – amidon de froment (blé)
 12 90 – amidon de maïs
 12 90 – amidon de maïs
+
 13 90 – fécule de pommes de terre
 14 90 – fécule de manioc
 19 99 – autres amidons
@@ -905,9 +917,6 @@ Saindoux, fondus ou pressés
 
 Emploi
 
-pour la fabrication
-d’extraits de malt pour
-denrées alimentaires
 pour la fabrication de
 dextrine et de glucose
 pour autres usages
@@ -945,14 +954,20 @@ auxiliaire pour la production de jambon
 00 19 et graisses de volailles
 00 28
 00 29
+1502.
+Graisses des animaux des espèces
+pour la fabrication de
+00 91 bovine, ovine ou caprine, brutes ou
+graisses alimentaires
+00 99 fondues, même pressées ou extraites
+à l’aide de solvants
+00 91
+pour usages techniques
+00 99
 
 Taux du droit
 Fr. par 100
 kg brut
-
-6.10
-7.15
-1.85
 
 1.—
 1.70
@@ -972,6 +987,10 @@ kg brut
 20.—
 1.––
 
+15.—
+
+1.—
+
 9
 
 631.146.31
@@ -982,15 +1001,8 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-1502.
-
-Graisses des animaux des espèces
-00 91 bovine, ovine ou caprine, brutes ou
-00 99 fondues, même pressées ou extraites
-à l’aide de solvants
-00 91
-00 99
 1503.
+
 Stéarine solaire, huile de saindoux,
 00 91 oléostéarine, oléomargarine et huile de
 00 99 suif, non émulsionnées
@@ -1025,8 +1037,18 @@ Fractions de l’huile de soja, non chimi*90 18 quement modifiées, ayant un poi
 l’huile de soja
 – semi-raffinées
 – raffinées
+1507/
+Graisses et huiles végétales, brutes
+1515
+
+1507/
+1515
+
+Graisses et huiles végétales, raffinées
 
 *
+
+Remarques
 
 1507.
 
@@ -1037,15 +1059,6 @@ Emploi
 Taux du droit
 Fr. par 100
 kg brut
-
-pour la fabrication de
-graisses alimentaires
-
-15.—
-
-pour usages techniques
-
-1.—
 
 pour usages techniques
 
@@ -1074,34 +1087,6 @@ pour usages techniques
 pour la fabrication de
 graisses et d’huiles
 alimentaires
-142.70
-148.—
-
-Remarques
-
-L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
-90 18 fabrication du fait de leur mélange avec d’autres matières de base et substances.
-90 19 Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
-
-631.146.31
-
-Allégement douanier selon l'emploi
-
-No du tarif
-
-Désignation de la marchandise
-
-Emploi
-
-1507/
-1515
-
-Graisses et huiles végétales, brutes
-
-1507/
-1515
-
-Graisses et huiles végétales, raffinées
 
 pour raffinage et fabrication de mayonnaise,
 sauces à salade ou produits similaires au sens
@@ -1115,9 +1100,26 @@ similaires au sens des
 art. 114 à 117 de
 l’ordonnance sur les
 denrées alimentaires
-pour usages techniques
+
+142.70
+148.—
+1.—
+
+1.—
+
+L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
+90 18 fabrication du fait de leur mélange avec d’autres matières de base et substances.
+90 19 Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+
+631.146.31
+
+Allégement douanier selon l'emploi
+
+No du tarif
 
 1508.
+
+Désignation de la marchandise
 
 Huile d’arachide et ses fractions, même
 10 90 raffinées, mais non chimiquement
@@ -1129,13 +1131,6 @@ Huile d’arachide et ses fractions, même
 
 1508.
 
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-
 Fractions de l’huile d’arachide, non
 *90 18 chimiquement modifiées, ayant un point
 *90 19 de fusion situé au-dessus de celui de
@@ -1144,59 +1139,18 @@ l’huile d’arachide
 – raffinées
 1509.
 Huile d’olive et ses fractions, même
-pour usages techniques
 10 91 raffinées, mais non chimiquement
 10 99 modifiées
 90 91
 90 99
 1510.
-Autres huiles et leurs fractions, obtenues pour usages techniques
+Autres huiles et leurs fractions, obtenues
 00 91 exclusivement à partir d’olives, même
 00 99 raffinées, mais non chimiquement
 modifiées et mélanges de ces huiles ou
 fractions avec des huiles ou fractions du
 no 1509
-
-*
-
-1508.
-
-Taux du droit
-Fr. par 100
-kg brut
-
-1.—
-
-1.—
-
-1.—
-
-139.70
-
-142.70
-148.—
-1.—
-
-1.—
-
-Remarques
-
-L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
-90 18 fabrication du fait de leur mélange avec d’autres matières de base et substances.
-90 19 Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
-
-11
-
-631.146.31
-
-No du tarif
-
-Bases de la perception des droits
-
-Désignation de la marchandise
-
 1511.
-
 Huile de palme et ses fractions,
 90 98 semi-raffinées, mais non chimiquement
 modifiées
@@ -1211,7 +1165,74 @@ de fusion situé au-dessus de celui de
 l’huile de palme
 – semi-raffinées
 – raffinées
+*
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+pour usages techniques
+
+1.—
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+
+139.70
+
+pour usages techniques
+
+142.70
+148.—
+1.—
+
+pour usages techniques
+
+1.—
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+pour usages techniques
+
+139.70
+1.—
+
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+142.70
+148.—
+
+Remarques
+
+1508.
+
+L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
+90 18 fabrication du fait de leur mélange avec d’autres matières de base et substances.
+90 19 Une simple refonte dans des récipients plus petits ou dans des formes détermi1511.
+nées pour la vente au détail ne suffit pas.
+9018
+9019
+
+11
+
+631.146.31
+
+No du tarif
+
+Bases de la perception des droits
+
+Désignation de la marchandise
+
 1512.
+
 Huiles de tournesol, de carthame ou de
 19 98 coton et leurs fractions, semi-raffinées,
 29 91 mais non chimiquement modifiées
@@ -1242,6 +1263,25 @@ Huiles de coco (huile de coprah), de
 29 19
 29 98
 29 99
+19 98 – semi-raffinées
+29 98
+*29 18 Fractions de l’huile de babassu, non
+*29 19 chimiquement modifiées, ayant un point
+de fusion situé au-dessus de celui de
+l’huile de babassu
+– semi-raffinées
+– raffinées
+1514.
+Huiles de colza, de navette ou de
+11 90 moutarde et leurs fractions, même
+19 91 raffinées, mais non chimiquement
+19 99
+91 90 modifiées
+99 91
+99 99
+*
+
+1512.
 
 Emploi
 
@@ -1261,16 +1301,11 @@ pour la fabrication de
 graisses et d’huiles
 alimentaires
 
+pour usages techniques
+
 pour la fabrication de
 graisses et d’huiles
 alimentaires
-pour usages techniques
-
-142.70
-148.—
-139.70
-1.—
-
 pour la fabrication de
 graisses et d’huiles
 alimentaires
@@ -1281,18 +1316,20 @@ pour usages techniques
 148.—
 1.—
 
-*
+157.70
+
+142.70
+148.—
+1.—
 
 Remarques
 
-1511. 90 18
-90 19
-1512. 1918
-1919
-
 L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
-fabrication du fait de leur mélange avec d’autres matières de base et substances.
-Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+90 18 fabrication du fait de leur mélange avec d’autres matières de base et substances.
+90 19 Une simple refonte dans des récipients plus petits ou dans des formes détermi1513.
+nées pour la vente au détail ne suffit pas.
+2918
+2919
 
 12
 
@@ -1304,20 +1341,8 @@ No du tarif
 
 Désignation de la marchandise
 
-19 98 – semi-raffinées
-29 98
-*29 18 Fractions de l’huile de babassu, non
-*29 19 chimiquement modifiées, ayant un point
-de fusion situé au-dessus de celui de
-l’huile de babassu
-– semi-raffinées
-– raffinées
-1514.
-Huiles de colza, de navette ou de
-10 90 moutarde et leurs fractions, même
-90 91 raffinées, mais non chimiquement
-90 99 modifiées
-90 91 – semi-raffinées
+19 91 – semi-raffinées
+99 99
 1515.
 
 Autres graisses et huiles végétales
@@ -1334,11 +1359,11 @@ Autres graisses et huiles végétales
 50 19
 50 91
 50 99
-60 91
-60 99
 90 13
 90 18
 90 19
+90 28
+90 29
 90 98
 90 99
 1515.
@@ -1348,31 +1373,32 @@ Autres graisses et huiles végétales
 30 91
 40 91
 50 91
-60 91
 90 18
+90 28
 90 98
+1516.
+Graisses et huiles animales ou végétales
+*10 91 et leurs fractions, partiellement ou
+*10 99 totalement hydrogénées, interestérifiées,
+*20 91 réestérifiées ou élaïdinisées, mais non
+*20 99 autrement préparées, autres que les
+huiles de coco et de palmiste
+– semi-raffinées
+– raffinées
+10 91 Graisses et huiles animales ou végétales
+10 99 et leurs fractions, partiellement ou
+20 91 totalement hydrogénées, interestérifiées,
+20 99 réestérifiées ou élaïdinisées, même
+raffinées, mais non autrement préparées
 *
 
+1516.
+
 Emploi
-
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-
-pour usages techniques
 
 Taux du droit
 Fr. par 100
 kg brut
-
-157.70
-
-142.70
-148.—
-1.—
 
 pour la fabrication de
 graisses et d’huiles
@@ -1388,11 +1414,22 @@ graisses et d’huiles alimentaires
 
 1.—
 
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+
+pour usages techniques
+
+142.70
+148.—
+1.—
+
 Remarques
 
-1513. 29 18 L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
-29 19 fabrication du fait de leur mélange avec d’autres matières de base et substances.
-Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
+10 91 fabrication du fait de leur mélange avec d’autres matières de base et substances.
+10 99 Une simple refonte dans des récipients plus petits ou dans des formes détermi20 91 nées pour la vente au détail ne suffit pas.
+20 99
 
 13
 
@@ -1404,22 +1441,8 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-1516.
-
-Graisses et huiles animales ou végétales
-*10 91 et leurs fractions, partiellement ou
-*10 99 totalement hydrogénées, interestérifiées,
-*20 91 réestérifiées ou élaïdinisées, mais non
-*20 99 autrement préparées, autres que les
-huiles de coco et de palmiste
-– semi-raffinées
-– raffinées
-10 91 Graisses et huiles animales ou végétales
-10 99 et leurs fractions, partiellement ou
-20 91 totalement hydrogénées, interestérifiées,
-20 99 réestérifiées ou élaïdinisées, même
-raffinées, mais non autrement préparées
 1517.
+
 Mélanges ou préparations alimentaires
 90 61/ de graisses ou d’huile animales ou vé90 99 gétales ou de fractions de différentes
 graisses ou huiles, à l’état liquide
@@ -1440,32 +1463,27 @@ Glucose, à l’état solide, chimiquement
 30 38
 1904.
 Grains de céréales, concassés et préparés
-*90 99
+*90 90
 2001.
 1010
 2001.
-2010
+9091
+2002.
+90 10
 
-Cornichons, en récipients excédant
-50 kg
-Oignons perlés, en récipients excédant
-50 kg
+2002.
+90 10
+2005.
+40 10
+51 10
+90 11
+*
 
-Emploi
+14
 
 Taux du droit
 Fr. par 100
 kg brut
-
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-
-pour usages techniques
-
-142.70
-148.—
-1.—
 
 pour usages techniques
 
@@ -1492,40 +1510,60 @@ pour usages techniques
 pour la fabrication de
 corn-flakes et produits
 similaires
+Cornichons, en récipients excédant
 pour la mise en œuvre
+50 kg
 industrielle
+Oignons perlés, en récipients excédant
 pour la mise en œuvre
+50 kg
 industrielle
+Pulpes, purées et concentrés de tomates, pour la mise en œuvre
+en récipients de plus de 5 kg, d’une
+et conditionnement
+teneur en extrait sec de 25 % en poids ou dans des récipients
+plus, composés de tomates et d’eau,
+hermétiquement fermés
+même additionnés de sel ou
+n’excédant pas 5 kg
+d’assaisonnement
+ainsi que fabrication industrielle de poudre de
+tomates
+Pulpes de tomates, d’une teneur en expour la fabrication de
+trait sec de 7 à 10 % en poids
+sauces prêtes à la
+consommation
+Légumes à cosse, écossés, précuits ou
+pour la fabrication de
+étuvés, séchés, en récipients de plus
+soupes et de sauces
+de 5 kg
+prêtes à la cuisson ou à
+la consommation
 
 6.—
 3.—
 3.—
+exempt
 
-*
+exempt
 
 Remarques
 
-1516. 10 91
-10 99
-20 91
-20 99
 1904.
-.
-90 99
-
-L’allégement douanier n’est octroyé que si les fractions subissent un procédé de
-fabrication du fait de leur mélange avec d’autres matières de base et substances.
-Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
-Marchandises de la Communauté européenne, de l’Association européenne
-de libre-échange et des pays bénéficiaires de préférences selon l’ordonnance
-du 27 juin 1995 sur les droits de douane applicables aux marchandises dans
-le trafic avec les Etats ayant conclu des accords de libre-échange9: Fr. 4.80.
 
 9
 
-14
+Emploi
+
+Marchandises de la Communauté européenne, de l’Association européenne
+90 90 de libre-échange et des pays bénéficiaires de préférences selon l’ordonnance
+du 27 juin 1995 sur les droits de douane applicables aux marchandises dans
+le trafic avec les Etats ayant conclu des accords de libre-échange9: Fr. 4.80.
 
 RS 632.319
+
+4.50
 
 631.146.31
 
@@ -1535,39 +1573,12 @@ No du tarif
 
 Désignation de la marchandise
 
-2002.
-
-Pulpes, purées et concentrés de tomates,
-90 10 en récipients de plus de 5 kg, d’une
-teneur en extrait sec de 25 % en poids ou
-plus, composés de tomates et d’eau,
-même additionnés de sel ou
-d’assaisonnement
-
-2002.
-
-Pulpes de tomates, d’une teneur en ex90 10 trait sec de 7 à 10 % en poids
-
 Emploi
 
-Taux du droit
-Fr. par 100
-kg brut
+2008.
 
-pour la mise en œuvre
-et conditionnement
-dans des récipients
-hermétiquement fermés
-n’excédant pas 5 kg
-ainsi que fabrication industrielle de poudre de
-tomates
-pour la fabrication de
-sauces prêtes à la
-consommation
-pour la fabrication de
-soupes et de sauces
-prêtes à la cuisson ou à
-la consommation
+Pulpes
+
 pour la fabrication de
 confitures, de marmelades ou de matières
 premières à base de
@@ -1581,7 +1592,37 @@ substance pharmaceutique de base «Sadenosil-L-metionina
 (SAMe)»
 pour la mise en œuvre
 
-exempt
+20 00
+30 10
+70 10
+70 90
+80 00
+2009.
+
+Jus de raisin, non concentré, non fer61 11 menté, sans addition d’alcool, en récipients d’une contenance excédant 3 l
+2102.
+Suspensions de levures «Metiozim»
+10 99
+
+2103.
+
+Sauce de soja
+
+Taux du droit
+Fr. par 100
+kg brut
+
+10.—
+
+15.—
+1.—
+
+10.—
+
+10 00
+2103.
+
+Sauces
 
 pour la fabrication de
 mayonnaise, sauces à
@@ -1601,46 +1642,30 @@ pour la mise en œuvre,
 autre que pour la
 fabrication de boissons
 contenant de l’alcool
+2207.
+Alcool éthylique non dénaturé d’un titre acheminement direct
+10 00 alcoométrique volumique de 80 % vol
+à alcosuisse, centre de
+ou plus
+profits de la Régie fédérale des alcools, pour
+réserves obligatoires
+2207.
+Alcool éthylique, non dénaturé, d’un
+pour la dénaturation par
+10 00 titre alcoométrique volumique de
+alcosuisse, centre de
+80 % vol ou plus
+profits de la Régie
+fédérale des alcools
+2208.
+Alcool éthylique non dénaturé d’un titre acheminement direct
+90 10 alcoométrique volumique de moins de
+à alcosuisse, centre de
+80 % vol
+profits de la Régie fédérale des alcools, pour
+réserves obligatoires
 
 10.—
-
-2005.
-
-Légumes à cosse, écossés, précuits ou
-40 10 étuvés, séchés, en récipients de plus
-51 10 de 5 kg
-90 11
-2008.
-Pulpes
-20 00
-30 10
-70 10
-70 90
-80 00
-2009.
-Jus de raisin, non concentré, non fer60 18 menté, sans addition d’alcool, en récipients d’une contenance excédant 3 l
-2102.
-Suspensions de levures «Metiozim»
-10 99
-
-2103.
-
-Sauce de soja
-
-exempt
-4.50
-
-10.—
-
-15.—
-1.—
-
-10.—
-
-10 00
-2103.
-
-Sauces
 
 90 00
 
@@ -1649,6 +1674,12 @@ Sauces
 20.—
 
 4.—
+
+18.—
+
+—.70
+
+15.—
 
 Remarques
 
@@ -1661,49 +1692,49 @@ Marchandises provenant des pays de la Communauté européenne Fr. 5.–.
 
 631.146.31
 
-No du tarif
-
 Bases de la perception des droits
+
+No du tarif
 
 Désignation de la marchandise
 
-2207.
-
-Alcool éthylique non dénaturé d’un titre
-10 00 alcoométrique volumique de 80 % vol
-ou plus
-
-2207.
-
-Alcool éthylique, non dénaturé, d’un
-10 00 titre alcoométrique volumique de
-80 % vol ou plus
-
-2208.
-
-Alcool éthylique non dénaturé d’un titre
-90 10 alcoométrique volumique de moins de
-80 % vol
+Emploi
 
 2302.
 
 Sons de froment
-30 10
 
+pour usages diététiques
+pour l’alimentation humaine
+adjuvant de panification
+auxiliaire technique
+pour les aliments pour
+animaux des espèces
+bovine, ovine, caprine,
+porcine et équine ainsi
+que pour les lapins et
+les volailles de bassecour
+pour l’utilisation
+comme solvant, pour
+raffinage ou synthèse
+pour la fabrication de
+produits auxiliaires
+pour l’industrie textile,
+ainsi que pour
+l’enduction de papiers
+dits «autocopiants»
+pour la mise en œuvre
+
+30 10
 2309.
+
+2903.
 
 30 10 Sons de malt de froment, aromatisés
 Préparations d’aliments pour animaux
 *90 81 sans valeur nutritive
 *90 82
 *90 89
-
-2309.
-
-Pop-corn industriel
-90 90
-
-2903.
 
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -1717,66 +1748,55 @@ Acide stéarique
 
 Préparations à base de kaolin (Slurry)
 
-Emploi
-
-acheminement direct
-à alcosuisse, centre de
-profits de la Régie fédérale des alcools, pour
-réserves obligatoires
-pour la dénaturation par
-alcosuisse, centre de
-profits de la Régie
-fédérale des alcools
-acheminement direct
-à alcosuisse, centre de
-profits de la Régie fédérale des alcools, pour
-réserves obligatoires
-pour usages diététiques
-pour l’alimentation humaine
-adjuvant de panification
-auxiliaire technique
-pour les aliments pour
-animaux des espèces
-bovine, ovine, caprine,
-porcine et équine ainsi
-que pour les lapins et
-les volailles de bassecour
-pour l’utilisation
-comme matériel
-d’emballage
-pour l’utilisation
-comme solvant, pour
-raffinage ou synthèse
-pour la fabrication de
-produits auxiliaires
-pour l’industrie textile,
-ainsi que pour
-l’enduction de papiers
-dits «autocopiants»
-pour la mise en œuvre
-
 Taux du droit
 Fr. par 100
 kg brut
-
-18.—
-
-—.70
-
-15.—
 
 70.—
 70.—
 exempt
 
-1.—
 1.50
 1.—
 
 —.03
 
-90 99
+90 98
+3920.
 
+Autres plaques, feuilles et pellicules en
+10 00/ matières plastiques non alvéolaires,
+71 90 autres qu’en fibre vulcanisée, non ren73 00/ forcées ni stratifiées ni pareillement
+99 00 associées à d’autres matières, sans
+support
+
+4104.
+
+Cuirs prétannés humides, présentant
+11 00/ une teneur en poids d’eau de plus de
+19 00 50 %
+
+pour la fabrication de
+films photographiques,
+ou, simplement, application d’une couche
+servant de base à
+l’émulsion sensible; fabrication de feuilles déchargées d’électricité
+statique ou matées pour
+l’industrie des arts
+graphiques
+pour le tannage
+
+10.—
+
+—.30
+
+4105.
+10 00
+4106.
+21 00/
+31 00
+40 00
+91 00
 *
 
 2309.
@@ -1798,49 +1818,8 @@ No du tarif
 
 Désignation de la marchandise
 
-3920.
-
-Autres plaques, feuilles et pellicules en
-10 00/ matières plastiques non alvéolaires,
-71 90 autres qu’en fibre vulcanisée, non ren73 00/ forcées ni stratifiées ni pareillement
-99 00 associées à d’autres matières, sans
-support
-
-4104.
-
-Cuirs prétannés humides, présentant
-10 00/ une teneur en poids d’eau de plus de
-29 00 50 %
-
 Emploi
 
-pour la fabrication de
-films photographiques,
-ou, simplement, application d’une couche
-servant de base à
-l’émulsion sensible; fabrication de feuilles déchargées d’électricité
-statique ou matées pour
-l’industrie des arts
-graphiques
-pour le tannage
-
-Taux du droit
-Fr. par 100
-kg brut
-
-10.—
-
-—.30
-
-4105.
-11 00/
-12 00
-4106.
-11 00/
-12 00
-4107.
-10 00/
-90 00
 4703.
 
 Pâtes chimiques de bois, au sulfate,
@@ -1858,19 +1837,20 @@ Pâtes mi-chimiques de bois, obtenues
 00 00 par traitement chimique, thermique et
 mécanique (CTMP = Chemical ThermoMecanical Pulp)
 4810.
-Carton en cellulose, en rouleaux
-12 00
+Carton en cellulose, en rouleaux, d'un
+13 10 poids au m2 excédant 150 g
 4810.
 
 Papier, lisse, non imprimé, blanchi, sans
-12 00 fibres obtenues par un procédé
-mécanique, couché sur une face de
-kaolin, en rouleaux ou en feuilles
+13 10 fibres obtenues par un procédé
+14 10 mécanique, couché sur une face de
+19 00 kaolin, en rouleaux ou en feuilles,
+d'un poids au m2 excédant 150 g
 
 4810.
 
 Carton Kraft, couché sur une face
-39 00
+39 10
 
 5007.
 
@@ -1879,55 +1859,8 @@ Tissus de soie ou de déchets de soie,
 20 10
 20 20
 90 10
-
-pour la fabrication de
-papiers et cartons,
-couches et similaires
-pour la fabrication de
-découpages pour
-l’emballage de cigarettes (hinge lid/HL)
-recouvrement de
-plaques alvéolaires en
-polystyrène, destinées à
-être utilisées comme
-support d’affichage de
-messages ou comme
-matériel de construction
-de stands pour foires
-pour la fabrication
-d’emballages
-broderie industrielle
-
-—.10
-—.35
-—.10
-
-6.—
-
-6.—
-
-exempt
-150.—
-
-17
-
-631.146.31
-
-No du tarif
-
-Bases de la perception des droits
-
-Désignation de la marchandise
-
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
 90 20
 5007.
-
 Tissus de Honan et autres tissus simi20 10 laires de l’Asie orientale, entièrement en
 soie sauvage, écrus, décreusés ou
 blanchis
@@ -1948,7 +1881,71 @@ Tissus de laine peignée ou de poils fins
 Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids n’excédant pas 60
 g par m2
+
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+pour la fabrication de
+découpages pour
+l’emballage de cigarettes (hinge lid/HL)
+recouvrement de
+plaques alvéolaires en
+polystyrène, destinées à
+être utilisées comme
+support d’affichage de
+messages ou comme
+matériel de construction
+de stands pour foires
+pour la fabrication
+d’emballages
+broderie industrielle
+
+Taux du droit
+Fr. par 100
+kg brut
+
+—.10
+—.35
+—.10
+
+6.—
+
+6.—
+
+exempt
+150.—
+
+pour la teinture ou pour
+l’impression
+
+200.—
+
+tissus de fond pour la
+broderie chimique
+
+25.—
+
+tissus de fond pour la
+broderie chimique
+
+25.—
+
+broderie industrielle
+
+50.—
+
+17
+
+631.146.31
+
+No du tarif
+
+Bases de la perception des droits
+
+Désignation de la marchandise
+
 5208.
+
 Batiste, calicot, cambric, mousseline,
 12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
 par m2
@@ -1983,60 +1980,7 @@ au détail
 Fils de multifilaments, écrus, blanchis
 20 00 ou teints à la buse, d’un titre compris
 de 1100 à 5500 dtex
-
-18
-
-pour la teinture ou pour
-l’impression
-
-200.—
-
-tissus de fond pour la
-broderie chimique
-
-25.—
-
-tissus de fond pour la
-broderie chimique
-
-25.—
-
-broderie industrielle
-
-50.—
-
-broderie industrielle
-
-10.—
-
-broderie industrielle
-
-20.—
-
-pour la fabrication de
-cordes, cordelettes, rubans et sangles
-pour le guipage
-
-40.—
-
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-
-10.—
-
-8.—
-
-631.146.31
-
-Allégement douanier selon l'emploi
-
-No du tarif
-
-Désignation de la marchandise
-
 5402.
-
 Cordura, fils texturés de polyamide,
 31 00 titrant de 180 à 370 dtex
 5402.
@@ -2058,7 +2002,69 @@ blanc
 Monofilaments synthétiques, d’une
 5404. longueur maximale de 1,5 m, même en
 bottes ou mélangés à d’autres fibres
+
+18
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+broderie industrielle
+
+10.—
+
+broderie industrielle
+
+20.—
+
+pour la fabrication de
+cordes, cordelettes, rubans et sangles
+pour le guipage
+
+40.—
+10.—
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour la fabrication de
+tapis
+pour le guipage
+
+8.—
+
+10.—
+
+pour le guipage
+
+10.—
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+
+30.—
+
+55.—
+40.—
+70.—
+
+631.146.31
+
+Allégement douanier selon l'emploi
+
+No du tarif
+
 5407.
+
+Désignation de la marchandise
 
 Tissus de fils de filaments synthétiques,
 41 00 écrus, blanchis, matés en blanc ou teints
@@ -2095,7 +2101,28 @@ Tissus de fibres synthétiques disconti11 00 nues, écrus, blanchis ou teints
 29 10
 91 00
 99 10
-Tissus de fibres synthétiques disconti-
+Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
+poids par m2
+5513.
+– n’excédant pas 170 g
+11 00/
+29 00
+5514.
+– supérieur à 170 g
+11 00/
+29 00
+5515.
+Autres tissus de fibres synthétiques
+11 10 discontinues, écrus, blanchis ou teints
+11 20
+12 10
+12 20
+13 10
+13 20
+19 10
+19 20
+21 10
+21 20
 
 Emploi
 
@@ -2103,32 +2130,7 @@ Taux du droit
 Fr. par 100
 kg brut
 
-pour le retordage ou le
-tissage
-pour le retordage ou le
-tissage
-pour la fabrication de
-tapis
-pour le guipage
-
-55.—
-
-10.—
-
-pour le guipage
-
-10.—
-
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-plumeaux
 broderie industrielle
-
-30.—
-
-40.—
-70.—
 
 100.—
 
@@ -2146,14 +2148,19 @@ broderie industrielle
 50.—
 
 broderie industrielle
+50.—
+50.—
+broderie industrielle
+
+50.—
 
 19
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
@@ -2163,36 +2170,6 @@ Taux du droit
 Fr. par 100
 kg brut
 
-5513.
-
-nues, écrus, blanchis ou teints, d’un
-poids par m2
-– n’excédant pas 170 g
-
-50.—
-
-– supérieur à 170 g
-
-50.—
-
-11 00/
-29 00
-5514.
-11 00/
-29 00
-5515.
-
-Autres tissus de fibres synthétiques
-11 10 discontinues, écrus, blanchis ou teints
-11 20
-12 10
-12 20
-13 10
-13 20
-19 10
-19 20
-21 10
-21 20
 22 10
 22 20
 29 10
@@ -2204,6 +2181,7 @@ Autres tissus de fibres synthétiques
 99 10
 99 20
 5516.
+
 Tissus de fibres artificielles dis11 00 continues, écrus
 21 00
 31 00
@@ -2211,23 +2189,6 @@ Tissus de fibres artificielles dis11 00 continues, écrus
 91 00
 5906.
 Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
-5911.
-
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6309.
-Articles de friperie en matières textiles,
-00 00 portant des traces appréciables d’usage
-et présentés en vrac ou en balles, sacs ou
-conditionnements similaires
-6403.
-Souliers
-19 00
-
-broderie industrielle
-
-50.—
 
 broderie industrielle
 
@@ -2257,67 +2218,48 @@ Véhicules automobiles, usagés, en fer
 pour découpage au
 49 00 ou en acier
 shredder
+7225.
+Tôles magnétiques en acier au silicium, construction de parties
+11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
+19 90 largeur
+et d’appareils
+7226.
+11 11/
+19 90
+7601.
+Aluminium sous forme brute
+pour matriçage, lami20 00
+nage ou étirage
+7605.
+Fils en aluminium
+pour l’étirage et pour
+21 00
+la mise en oeuvre
+industrielle
+
+48.—
+
+5911.
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage
+et présentés en vrac ou en balles, sacs ou
+conditionnements similaires
+6403.
+Souliers
+19 00
 
 20
 
 5. —
 
-48.—
 27.—
 exempt
-
-631.146.31
-
-Allégement douanier selon l'emploi
-
-No du tarif
-
-7225.
-
-Désignation de la marchandise
-
-Tôles magnétiques en acier au silicium,
-11 11/ en feuilles ou en bandes, sans égard à la
-19 90 largeur
-
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
-construction de parties
-électriques de machines
-et d’appareils
-
 —.20
 
-pour matriçage, laminage ou étirage
-pour l’étirage et pour
-la mise en oeuvre
-industrielle
-
 10.—
-
-7226.
-11 11/
-19 90
-7601.
-
-Aluminium sous forme brute
-20 00
-
-7605.
-
-Fils en aluminium
-21 00
-
 —.60
-
-21
-
-631.146.31
-
-22
-
-Bases de la perception des droits
