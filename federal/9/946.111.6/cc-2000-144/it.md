@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2000-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20001106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20001106-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 9 gennaio 2001)
+del 15 febbraio 2000 (Stato 27 marzo 2001)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -89,7 +89,6 @@ Cile
 Cina
 Cipro
 Colombia
-Comore
 
 AF
 AL
@@ -100,7 +99,7 @@ AN
 SA
 AR
 AM
-AN
+AW
 AU
 AT
 AZ
@@ -131,7 +130,6 @@ CL
 CN
 CY
 CO
-KM
 
 7
 7
@@ -161,7 +159,7 @@ KM
 2
 6
 1
-6
+5
 7
 7
 7
@@ -173,14 +171,14 @@ KM
 2
 3
 5
-7
 
 3
 
 2
 
 Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887), del 30 ago.
-2000 (RU 2000 2313) e del 30 nov. 2000 (RU 2001 22).
+2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22) e del 6 mar. 2001, in vigore dal 1°
+feb. 2001 (RU 2001 963).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -191,6 +189,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Comore
 Congo
 Corea (Nord)
 Corea (Sud)
@@ -235,8 +234,8 @@ Honduras
 Hong Kong
 India
 Indonesia
-Iraq
 
+KM
 CG
 KP
 KR
@@ -281,8 +280,8 @@ HN
 HK
 IN
 ID
-IQ
 
+7
 7
 7
 2
@@ -300,7 +299,7 @@ IQ
 7
 7
 6
-3
+4
 1
 1
 6
@@ -327,7 +326,6 @@ IQ
 2
 3
 6
-7
 
 946.111.6
 
@@ -343,6 +341,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Iraq
 Iran
 Irlanda
 Islanda
@@ -388,8 +387,8 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
 
+IQ
 IR
 IE
 IS
@@ -435,13 +434,13 @@ NG
 NO
 NZ
 OM
-NL
 
+7
 5
 1
 1
 5
-6
+7
 3
 1
 7
@@ -482,7 +481,6 @@ NL
 1
 1
 4
-1
 
 4
 
@@ -495,6 +493,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Paesi Bassi
 Pakistan
 Panama
 Papua-Nuova Guinea
@@ -539,8 +538,8 @@ Thailandiaa
 Togo
 Trinidad e Tobago
 Tunisia
-Turchia
 
+NL
 PK
 PA
 PG
@@ -585,8 +584,8 @@ TH
 TG
 TT
 TN
-TR
 
+1
 7
 4
 5
@@ -631,7 +630,6 @@ TR
 7
 2
 3
-5
 
 946.111.6
 
@@ -647,6 +645,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Turchia
 Turkmenistan
 Tuvalu
 Ucraina
@@ -661,6 +660,7 @@ Yemen
 Zambia
 Zimbabwea
 
+TR
 TM
 TV
 UA
@@ -675,6 +675,7 @@ YE
 ZM
 ZW
 
+5
 7
 6
 7
