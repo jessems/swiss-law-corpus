@@ -4,8 +4,8 @@ sr: "531.215.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/975_975_975"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de sucre"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030401-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de sucre
 
 531.215.11
 
-du 6 juillet 1983 (Etat le 25 mars 2003)
+du 6 juillet 1983 (Etat le 22 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 19821
@@ -58,11 +58,9 @@ Autres sucres:
 caramélisés
 – sirop de sucres de betteraves et de canne, caramélisés4
 
-2 L’Office fiduciaire des importateurs suisses de denrées alimentaires (OFIDA) est
-compétent pour octroyer l’autorisation. Il agit sur mandat de l’Office fédéral pour
-l’approvisionnement économique du pays (Office fédéral).
-3 Les quantités de marchandises n’excédant pas 20 kg bruts peuvent être importées
-sans permis.
+2 La réservesuisse est compétente pour octroyer des permis d’importation.5 Il agit
+sur mandat de l’Office fédéral pour l’approvisionnement économique du pays
+(Office fédéral).
 
 RO 1983 975
 1
@@ -74,8 +72,11 @@ SR 632.10 annexe
 4
 Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3280). Mise à jour selon le
 ch. II de l’O du 19 janv. 1998 (RO 1998 478), le ch. 2 de l’annexe à l’O
-du 3 juillet 2001 (RO 2001 2091) et le ch. 1 de l'annexe à l'O du 26 fév. 2003, en vigueur
-depuis le 1er avril 2003 (RO 2003 529).
+du 3 juillet 2001 (RO 2001 2091) et le ch. 1 de l’annexe à l’O du 26 fév. 2003,
+en vigueur depuis le 1er avril 2003 (RO 2003 529).
+5
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 
 1
 
@@ -83,15 +84,17 @@ depuis le 1er avril 2003 (RO 2003 529).
 
 Défense économique
 
+3 Les quantités de marchandises n’excédant pas 20 kg bruts peuvent être importées
+sans permis.
 4 Dans le trafic des voyageurs et le trafic frontalier, les marchandises destinées à
 
-l’usage personnel sont exemptées du permis.5
-Art. 26
+l’usage personnel sont exemptées du permis.6
+Art. 27
 
 Procédure d’autorisation
 
 Des permis d’importation généraux sont octroyés.
-Art. 37
+Art. 38
 
 Conditions dont dépend l’octroi des permis
 
@@ -105,25 +108,27 @@ Confédération.
 non soumises au stockage obligatoire (art. 5) peuvent être octroyés à condition que
 l’importateur s’engage par écrit à assumer les mêmes charges financières que celles
 qui résulteraient pour lui d’un contrat de stockage.
-Art. 48
+Art. 49
 
 Retrait et refus de permis d’importation généraux
 
-L’office fédéral peut, de son propre chef ou sur proposition de l’OFIDA, retirer ou
-refuser des permis d’importation généraux lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation de constituer de telles réserves.
+L’office fédéral peut, de son propre chef ou sur proposition de la réservesuisse, retirer ou refuser des permis d’importation généraux à un importateur lorsque celui-ci
+enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation
+général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
+de constituer de telles réserves.
 Art. 5
 
 Volume et qualité des réserves obligatoires
 
 Après avoir consulté les milieux intéressés de l’économie, le Département fédéral de
-l’économie9 (DFE10) détermine:
+l’économie10 (DFE11) détermine:
 
-5
 6
 7
 8
 9
 10
+11
 
 2
 
@@ -134,24 +139,24 @@ Les marchandises qui doivent être stockées;
 b.
 
 Le volume et la qualité des réserves obligatoires affectées à la défense nationale économique et de celles qui sont destinées à pallier de graves pénuries,
-ainsi que les éléments permettant de calculer le volume des réserves obligatoires de chaque propriétaire.
 
 Introduit par le ch. I 1 de l’O du 7 déc. 1998 (RO 1999 303).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1797).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1797).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1797).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
 Réserves obligatoires de sucre
 
-Art. 6
-
 531.215.11
+
+ainsi que les éléments permettant de calculer le volume des réserves obligatoires de chaque propriétaire.
+Art. 6
 
 Contrats de stockage
 
@@ -170,12 +175,12 @@ Art. 8
 Dispositions finales
 
 1 Le DFE et le Département fédéral des finances sont chargés de l’exécution.
-2 L’arrêté du Conseil fédéral du 16 juillet 196211 sur la constitution de réserves de
+2 L’arrêté du Conseil fédéral du 16 juillet 196212 sur la constitution de réserves de
 
 sucre est abrogé.
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.
 
-11
+12
 
 [RO 1962 886, 1973 1760, 1975 402 ch. I 13, 1977 2325 ch. I 2]
 

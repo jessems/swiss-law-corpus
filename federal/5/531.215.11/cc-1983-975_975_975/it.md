@@ -4,8 +4,8 @@ sr: "531.215.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/975_975_975"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di zucchero"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030401-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di zucchero
 
 531.215.11
 
-del 6 luglio 1983 (Stato 25 marzo 2003)
+del 6 luglio 1983 (Stato 22 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
@@ -57,11 +57,10 @@ Altri zuccheri:
 invertito, non caramellato
 – Sciroppo di zucchero di barbabietola e di canna, caramellato4
 
-2 L’Ufficio fiduciario degli
+2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
 
-importatori svizzeri di derrate alimentari (OFIDA) è
-competente per il rilascio del permesso. Esso decide su mandato dell’Ufficio federale
-per l’approvvigionamento economico del Paese (Ufficio federale).
+dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
+federale).5
 3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
 
 RU 1983 975
@@ -76,6 +75,9 @@ Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3280). Aggiornato d
 dell’O del 19 gen. 1998 concernente la costituzione di scorte obbligatorie di tè
 (RU 1998 478), dal n. 2 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e dal n. 1 dell’all.
 all’O del 26 feb. 2003, in vigore dal 1°apr. 2003 (RU 2003 529).
+5
+Nuovo testo giusta il n. 3 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 
 1
 
@@ -83,14 +85,14 @@ all’O del 26 feb. 2003, in vigore dal 1°apr. 2003 (RU 2003 529).
 
 Difesa economica
 
-4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.5
+4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.6
 
-Art. 26
+Art. 27
 
 Procedura
 
 Sono rilasciati permessi d’importazione generali.
-Art. 37
+Art. 38
 
 Condizioni per il rilascio del permesso
 
@@ -105,19 +107,29 @@ costituzione di scorte obbligatorie (art. 5), possono essere rilasciati permessi
 d’importazione generali qualora l’importatore s’impegni per scritto ad assumere gli
 stessi oneri finanziari di quelli che gli deriverebbero dal contratto per scorte
 obbligatorie.
-Art. 48
+Art. 49
 
 Revoca e rifiuto dei permessi d’importazione generali
 
-L’Ufficio federale può, di moto proprio o su proposta dell’OFIDA, revocare o
-rifiutare permessi d’importazione generali qualora l’importatore violi o non adempia
-le condizioni connesse concernenti la costituzione di scorte obbligatorie o gli
-impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
+L’Ufficio federale può, di moto proprio o su proposta di réservesuisse, revocare o
+rifiutare a un importatore permessi d’importazione generali qualora quest’ultimo
+violi o non adempia le condizioni connesse concernenti la costituzione di scorte
+obbligatorie o gli impegni assunti in connessione con l’esenzione dall’obbligo di
+costituire le scorte.
 Art. 5
 
 Volume e qualità delle scorte obbligatorie
 
-Udite le cerchie economiche interessate, il DFE9 determina:
+Udite le cerchie economiche interessate, il DFE10 determina:
+
+6
+7
+8
+9
+10
+
+2
+
 a.
 
 le merci che devono essere immagazzinate;
@@ -128,35 +140,27 @@ il volume e la qualità delle scorte obbligatorie per la difesa nazionale
 economica e per le situazioni di grave penuria, come anche i criteri per
 determinare il volume delle scorte obbligatorie dei singoli depositari.
 
-Art. 6
-
-Contratti per scorte obbligatorie
-
-I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
-contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
-5
-6
-7
-8
-9
-
-2
-
 Introdotto dal n. I 1 dell’O del 7 dic. 1998 (RU 1999 303).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1797).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1797).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1797).
+Nuovo testo giusta il n. 3 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 Scorte obbligatorie di zucchero
 
-Art. 7
+Art. 6
 
 531.215.11
+
+Contratti per scorte obbligatorie
+
+I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
+contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
+Art. 7
 
 Annuncio obbligatorio
 
@@ -168,12 +172,12 @@ Art. 8
 Disposizioni finali
 
 1 Il DFE e il DFF sono incaricati dell’esecuzione.
-2 Il decreto del Consiglio federale del 16 luglio 196210 concernente la costituzione di
+2 Il decreto del Consiglio federale del 16 luglio 196211 concernente la costituzione di
 
 scorte di zucchero è abrogato.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-10
+11
 
 [RU 1962 891, 1973 1760, 1975 402 I 13, 1977 2325 I 2]
 
