@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° luglio 2003)
+del 7 marzo 2003 (Stato 28 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -36,7 +36,9 @@ a.
 
 contribuisce, con l’esercito, a proteggere la popolazione e lo Stato dalla
 violenza di portata strategica e agli sforzi internazionali per il mantenimento
-della pace. A tale scopo persegue una politica di sicurezza e di difesa a lungo termine e fornisce contributi in campo militare a favore del promovimento della pace in ambito internazionale;
+della pace. A tale scopo persegue una politica di sicurezza e di difesa a lungo
+termine e fornisce contributi in campo militare a favore del promovimento
+della pace in ambito internazionale;
 
 b.
 
@@ -74,23 +76,26 @@ Cancelleria federale e Dipartimenti federali
 
 a.
 
-collabora con i Cantoni e i Comuni, nonché con le associazioni professionali
-e le istituzioni attive negli ambiti dipartimentali di sua competenza;
+collabora con i Cantoni e i Comuni, nonché con le associazioni professionali e
+le istituzioni attive negli ambiti dipartimentali di sua competenza;
 
 b.
 
-fornisce i suoi contributi per la promozione della pace d’intesa con il Dipartimento federale degli affari esteri (DFAE) e coopera, in collaborazione con
-il DFAE, con gli Stati esteri e le organizzazioni internazionali in questioni
+fornisce i suoi contributi per la promozione della pace d’intesa con il
+Dipar-timento federale degli affari esteri (DFAE) e coopera, in collaborazione
+con il DFAE, con gli Stati esteri e le organizzazioni internazionali in questioni
 concernenti la politica di sicurezza e di difesa;
 
 c.
 
-assiste il Dipartimento federale di giustizia e polizia e il Dipartimento federale delle finanze in questioni concernenti la sicurezza interna e, d’intesa con
-essi, coopera in questo ambito con i Cantoni e i Comuni;
+assiste il Dipartimento federale di giustizia e polizia e il Dipartimento federale
+delle finanze in questioni concernenti la sicurezza interna e, d’intesa con essi,
+coopera in questo ambito con i Cantoni e i Comuni;
 
 d.
 
-coopera con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni per quanto attiene alla salvaguardia della sovranità
+coopera con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni per quanto attiene alla salvaguardia della sovranità
 sullo spazio aereo.
 
 Art. 3
@@ -98,13 +103,16 @@ Art. 3
 Obiettivi delle unità amministrative
 
 Gli obiettivi di cui agli articoli 5–15 costituiscono, per le unità amministrative del
-Dipartimento, le linee direttive per l’esecuzione dei compiti e l’esercizio delle competenze stabilite dalla legislazione federale.
+Dipartimento, le linee direttive per l’esecuzione dei compiti e l’esercizio delle
+competenze stabilite dalla legislazione federale.
 Art. 4
 
 Competenze particolari
 
-Il Dipartimento esercita i diritti spettanti alla Confederazione quale azionista nella
+1 Il Dipartimento esercita i diritti spettanti alla Confederazione quale azionista nella
+
 società di partecipazione delle imprese d’armamento della Confederazione.
+2 Il Dipartimento emana prescrizioni per la tutela del segreto militare.3
 
 Capitolo 2:
 Aggruppamenti, uffici e altre unità amministrative
@@ -116,6 +124,8 @@ Obiettivi e funzioni
 La Segreteria generale esercita le funzioni di cui all’articolo 42 LOGA e assume a
 livello dipartimentale le funzioni principali seguenti:
 
+3
+
 2
 
 a.
@@ -125,7 +135,7 @@ nella direzione del Dipartimento;
 
 b.
 
-è incaricata della strategia, della pianificazione, del controlling, del coordinamento e della revisione interna;
+è incaricata della strategia, della pianificazione, del controlling, del coordi-namento e della revisione interna;
 
 c.
 
@@ -137,41 +147,45 @@ d.
 
 assicura la gestione strategica delle risorse;
 
-e.
-
-provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
+Introdotto dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
 
 Organizzazione del DDPS
 
 172.214.1
 
+e.
+
+provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
+
 f.
 
-coordina gli ambiti delle biblioteche, della documentazione e degli archivi
-nel Dipartimento e nell’esercito;
+coordina gli ambiti delle biblioteche, della documentazione e degli archivi nel
+Dipartimento e nell’esercito;
 
 g.
 
-provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica.
+provvede alla legislazione, all’applicazione del diritto e alla consulenza
+giuridica.
 
 Art. 6
 
 Coordinatore della raccolta di informazioni e Ufficio per l’analisi
 della situazione e l’individuazione tempestiva
 
-1 Il coordinatore della raccolta di informazioni e l’Ufficio per l’analisi della situazione e l’individuazione tempestiva provvedono alla cooperazione tra i servizi d’informazione e all’ottimizzazione del supporto al Consiglio federale nella sua attività
-di condotta nell’ambito della sicurezza.
+1 Il coordinatore della raccolta di informazioni e l’Ufficio per l’analisi della situazione
+
+e l’individuazione tempestiva provvedono alla cooperazione tra i servizi d’informazione e all’ottimizzazione del supporto al Consiglio federale nella sua attività di
+condotta nell’ambito della sicurezza.
 2 Sono aggregati amministrativamente alla Segreteria generale e subordinati tecni-
 
 camente al presidente dell’Organo direttivo in materia di sicurezza.
 
 Sezione 2: Direzione della politica di sicurezza
 Art. 7
-1 La Direzione della
+1 La Direzione della politica di sicurezza è al servizio del capodipartimento in quanto
 
-politica di sicurezza è al servizio del capodipartimento in
-quanto stato maggiore per la condotta degli affari principali nei settori della difesa,
-della protezione della popolazione e dell’armamento.
+stato maggiore per la condotta degli affari principali nei settori della difesa, della
+protezione della popolazione e dell’armamento.
 2 Per perseguire l’obiettivo di cui al capoverso 1, la Direzione della politica di sicu-
 
 rezza assume per tali affari le funzioni seguenti:
@@ -186,10 +200,11 @@ degli uffici del Dipartimento;
 b.
 
 crea le premesse politiche per il coordinamento e l’esecuzione delle misure
-civili e militari di competenza del Dipartimento per la sicurezza del Paese e
-la protezione della popolazione.
+civili e militari di competenza del Dipartimento per la sicurezza del Paese e la
+protezione della popolazione.
 
 3 La Direzione della politica di sicurezza assiste inoltre il capodipartimento nel suo
+
 ruolo di membro del Consiglio federale negli affari rilevanti in materia di politica di
 sicurezza di altri Dipartimenti.
 
@@ -201,9 +216,12 @@ Cancelleria federale e Dipartimenti federali
 
 Sezione 3: Direzione del Servizio informazioni strategico
 Art. 8
-1 Conformemente alle opzioni politiche, la Direzione del Servizio informazioni
+1 Conformemente
+
+alle opzioni politiche, la Direzione del Servizio informazioni
 strategico assicura in permanenza il servizio informazioni concernente l’estero
-secondo l’articolo 99 della legge federale militare del 3 febbraio 19953.
+secondo l’articolo 99 della legge federale militare del 3 febbraio 19954.
+
 2 Essa è subordinata, in qualità di stato maggiore, al capodipartimento.
 
 Sezione 4: Ufficio dell’uditore in capo
@@ -250,7 +268,7 @@ Obiettivi e funzioni
 1 L’Aggruppamento Difesa è diretto dal capo dell’esercito.
 2 Persegue, in sintonia con le opzioni politiche, gli obiettivi seguenti:
 
-3
+4
 
 4
 
@@ -342,7 +360,15 @@ g.
 
 la Base logistica dell’esercito:
 adempie compiti trasversali delle Forze terrestri e delle Forze aeree e le
-appoggia nell’istruzione e nell’impiego.
+appoggia nell’istruzione e nell’impiego;
+
+h.5 la Base d’aiuto alla condotta:
+fornisce, per l’insieme dell’aiuto alla condotta dell’esercito e per l’appoggio
+tecnico alla gestione delle crisi a livello nazionale, prestazioni negli ambiti
+delle tecnologie dell’informazione e della comunicazione (TIC), dell’infrastruttura di condotta, dei metodi di condotta, della condotta della guerra elettronica, della crittologia e delle reti radio d’ambasciata; fornisce parimenti
+5
+
+Introdotta dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
 
 5
 
@@ -350,16 +376,26 @@ appoggia nell’istruzione e nell’impiego.
 
 Cancelleria federale e Dipartimenti federali
 
+prestazioni di base nell’ambito delle TIC a favore dell’ amministrazione del
+Dipartimento.
+Art. 11a6
+
+Competenze particolari
+
+L’Aggruppamento Difesa emana prescrizioni di sicurezza per l’uso e la manipolazione di munizioni ed esplosivi nell’esercito, nell’amministrazione e negli esercizi
+dell’esercito.
+
 Sezione 6: Aggruppamento armasuisse
 Art. 12
 
 Obiettivi e funzioni
 
-1 In quanto centro per i sistemi militari e civili, l’Aggruppamento armasuisse assicu-
+1 In quanto centro per i sistemi militari e civili, l’Aggruppamento armasuisse assicura
 
-ra all’esercito, al Dipartimento e a terzi, conformemente alle opzioni politiche, un
+all’esercito, al Dipartimento e a terzi, conformemente alle opzioni politiche, un
 approvvigionamento, tempestivo e fondato su principi economici, con prodotti e
-prestazioni nei settori dei sistemi, dell’informatica, del materiale e delle costruzioni.
+prestazioni nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle
+costruzioni.7
 2 Per
 
 perseguire l’obiettivo di cui al capoverso 1, l’Aggruppamento armasuisse
@@ -388,33 +424,40 @@ Art. 13
 Unità amministrative subordinate e loro funzioni
 
 All’Aggruppamento armasuisse sono subordinati con le funzioni seguenti:
+a.8 l’Ufficio federale dei sistemi di condotta, telematici e d’istruzione:
+assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
+la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
+competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
+di messa fuori servizio;
+b.9 l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
+assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
+la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
+6
+7
+8
+9
 
 6
 
-a.
+Introdotto dal n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
 
-l’Ufficio federale dei sistemi di condotta, telematici e d’istruzione:
-valuta e acquista beni e prestazioni nei settori assegnati ed è responsabile
-della loro gestione economico-aziendale per l’intero ciclo di vita, dalla fase
-di definizione all’eliminazione;
+Organizzazione del DDPS
 
-b.
+172.214.1
 
-l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
-valuta e acquista beni e prestazioni nei settori assegnati ed è responsabile
-della loro gestione economico-aziendale per l’intero ciclo di vita, dalla fase
-di definizione all’eliminazione;
-
+competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
+di messa fuori servizio;
 c.
 
 l’Ufficio federale di topografia (swisstopo):
 esegue la misurazione geodetica e topografica nazionale, allestisce le carte
 nazionali, esercita la direzione generale e l’alta vigilanza sulla misurazione
-ufficiale e fornisce prestazioni commerciali nel suo ambito specifico. Coordina i fabbisogni di dati dell’Amministrazione federale nel settore dei sistemi di informazione geografica mediante la gestione di un centro di competenza; quest’ultimo ha la facoltà di emanare istruzioni.
-
-Organizzazione del DDPS
-
-172.214.1
+ufficiale e fornisce prestazioni commerciali nel suo ambito specifico. Coordina i fabbisogni di dati dell’Amministrazione federale nel settore dei sistemi
+di informazione geografica mediante la gestione di un centro di competenza;
+quest’ultimo ha la facoltà di emanare istruzioni.
 
 Sezione 7: Ufficio federale della protezione della popolazione
 Art. 14
@@ -424,7 +467,8 @@ popolazione persegue gli obiettivi seguenti:
 a.
 
 contribuisce, in collaborazione con i Cantoni e i Comuni, alla protezione
-globale della popolazione, delle sue basi vitali e dei beni culturali dalle conseguenze di catastrofi, situazioni d’emergenza e conflitti armati;
+globale della popolazione, delle sue basi vitali e dei beni culturali dalle
+conseguenze di catastrofi, situazioni d’emergenza e conflitti armati;
 
 b.
 
@@ -442,9 +486,9 @@ alla ricerca e allo sviluppo necessari;
 b.
 
 è responsabile delle misurazioni e dell’allarme in caso di eventi straordinari,
-segnatamente in caso di aumento della radioattività, di incidenti con sostanze chimiche o organismi oppure in caso di inondazioni e, unitamente alla
-Centrale nazionale d’allarme, costituisce il nucleo di un’organizzazione
-centrale d’intervento a livello di Confederazione;
+segnatamente in caso di aumento della radioattività, di incidenti con sostanze
+chimiche o organismi oppure in caso di inondazioni e, unitamente alla Centrale nazionale d’allarme, costituisce il nucleo di un’organizzazione centrale
+d’intervento a livello di Confederazione;
 
 c.
 
@@ -454,19 +498,29 @@ l’edilizia di protezione civile;
 
 d.
 
-sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
+sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali
+concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
 
-e.
+e.10 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+funzionamento dei mezzi civili ordinari.
 
-garantisce l’informazione all’opinione pubblica quando i media civili non
-sono più in grado di adempiere il loro mandato d’informazione.
+10
+
+Nuovo testo giusta il n. I dell'O del 10 dic. 2004 (RU 2004 5257).
+
+7
+
+172.214.1
+
+Cancelleria federale e Dipartimenti federali
 
 Sezione 8: Ufficio federale dello sport
 Art. 15
-1 L’Ufficio federale dello sport promuove, conformemente alle opzioni politiche,
-uno sviluppo multiforme e duraturo dello sport giovanile, dello sport per gli adulti e
-dello sport per gli anziani.
+1 L’Ufficio federale dello sport promuove, conformemente alle opzioni politiche, uno
+
+sviluppo multiforme e duraturo dello sport giovanile, dello sport per gli adulti e dello
+sport per gli anziani.
 2 Per perseguire gli obiettivi di cui al capoverso 1, l’Ufficio federale dello sport
 assume le funzioni seguenti:
 
@@ -478,12 +532,6 @@ b.
 
 elabora le basi per promuovere lo sport in collaborazione con i Cantoni e le
 organizzazioni sportive;
-
-7
-
-172.214.1
-
-Cancelleria federale e Dipartimenti federali
 
 c.
 
@@ -504,7 +552,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 19994 sull’organizzazione del Dipartimento federale
+1 L’ordinanza del 13 dicembre 199911 sull’organizzazione del Dipartimento federale
 
 della difesa, della protezione della popolazione e dello sport è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -515,7 +563,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-4
+11
 
 8
 
@@ -524,15 +572,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 Organizzazione del DDPS
 
 172.214.1
-
 Allegato
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’allegato dell’OLOGA5 è modificato come segue:
+L’allegato dell’OLOGA12 è modificato come segue:
 ...
 
-5
+12
 
 RS 172.010.1. Questa modificazione é stata inserita nell’O menzionata.
 
