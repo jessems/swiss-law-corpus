@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020401-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 26 mars 2002)
+du 26 octobre 1995 (Etat le 25 juin 2002)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-20.70
-31.30b
-277.20b
+21.30
+31.50b
+279. —b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-361.70
-438. —
-417.60c
-720.60
-151.60
-144.50c
+367.90
+444.20
+437.30c
+729.60
+153.80
+151.40c
 
 ex 0405.1011/1019
 ex
@@ -74,9 +74,9 @@ ex
 ex
 9010/9090
 
-1083—
-748—b
-780.80
+1094.20
+755.20b
+794.40
 
 0408.1110/1190
 1910/1990
@@ -98,17 +98,17 @@ Fr.
 
 1101.0029
 
-98.40
+94.70
 
 1102.1029
 
-98.40
+94.70
 
 1103.1199
 1919
 
-98.40
-98.40
+94.70
+94.70
 
 ex 1104.1919
 ex
@@ -118,10 +118,10 @@ ex
 ex
 3089
 
-98.40
-98.40
-91.80e
-63.10f
+94.70
+94.70
+91.30e
+62.90f
 
 1701.1100
 1200
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 19 fév. 2002 (RO 2002 340). Mise à jour
-selon le ch. I de l'O du DFF du 13 mars 2002 (RO 2002 418).
+Nouvelle teneur selon le ch. I de l’O du DFF du 22 mai 2002, en vigueur depuis le
+1er juillet 2002 (RO 2002 1477).
 
 1
 
@@ -232,7 +232,7 @@ ex 0401.2010/2090
 ex 0401.3020
 –.—
 ex 0405.1091/1099
-578. —
+585.20
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 1.05
