@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903"
 title: "Ordinanza del 6 ottobre 1997 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20010801-it-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20020801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radiotelevisione
 784.401
 
 (ORTV)
-del 6 ottobre 1997 (Stato 17 luglio 2001)
+del 6 ottobre 1997 (Stato 23 luglio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 74 capoverso 1 della legge federale del 21 giugno 19911
@@ -291,7 +291,7 @@ b.
 
 nei programmi delle altre emittenti radiotelevisive, la pubblicità non deve
 superare il 15 per cento del tempo d’antenna giornaliero. Se la pubblicità è
-trasmessa sotto forma di emissioni promozionali, tale limite può essere au-
+trasmessa sotto forma di emissioni promozionali, tale limite può essere
 
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1680).
 
@@ -301,7 +301,7 @@ Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001 (RU 2
 
 Telecomunicazioni
 
-mentato fino al 20 per cento; la durata degli inserti pubblicitari non deve
+aumentato fino al 20 per cento; la durata degli inserti pubblicitari non deve
 tuttavia superare il 15 per cento e quella delle emissioni promozionali non
 deve superare un’ora al giorno;
 c.
@@ -425,11 +425,11 @@ b.
 i comandi dei corpi di polizia cantonali e gli stati maggiori istituiti in caso di
 crisi o catastrofi.
 
-3 Tutte le emittenti la cui zona destinataria è minacciata dal pericolo o colpita dal si-
+3 Tutte le emittenti la cui zona destinataria è minacciata dal pericolo o colpita dal
 
-nistro soggiacciono all’obbligo di diffondere comunicati d’allarme durante il tempo
-d’antenna. Sono fatte salve le emittenti radiotelevisive che trasmettono programmi
-internazionali. L’autorità o il servizio d’allarme provvedono affinché tutte le emittenti soggette all’obbligo di diffusione siano informate in modo esauriente e tempestivo.
+sinistro soggiacciono all’obbligo di diffondere comunicati d’allarme durante il tempo d’antenna. Sono fatte salve le emittenti radiotelevisive che trasmettono programmi internazionali. L’autorità o il servizio d’allarme provvedono affinché tutte le
+emittenti soggette all’obbligo di diffusione siano informate in modo esauriente e
+tempestivo.
 
 7
 
@@ -512,7 +512,15 @@ interessate.
 
 19894 sulla televisione transfrontaliera sono vincolanti per le emittenti svizzere per
 quanto concerne la ricezione nello Stato in questione. Le liste possono essere richieste all’Ufficio federale.
-Art. 215
+Art. 20b5
+
+Promozione della cinematografia
+
+Qualora una concessione vincoli un emittente al pagamento di una tassa di promozione cinematografica, conformemente all’articolo 31 capoverso 2 lettera e della
+legge, detta tassa è versata all’Ufficio federale della cultura. La sua destinazione è
+disciplinata dall’articolo 15 capoversi 2 e 3 della legge del 14 dicembre 20016 sul
+cinema.
+Art. 217
 
 Titolo secondo: Ridiffusione
 Capitolo 1: Disposizioni generali
@@ -524,14 +532,7 @@ Domanda di concessione e competenza
 2 Chi desidera ottenere una concessione deve farne domanda scritta all’Ufficio fede-
 
 rale, fornendo tutte le indicazioni necessarie per l’esame della propria richiesta.
-Art. 236
-Art. 24
-
-Obbligo di diffusione e di ridiffusione, interruzione di programmi e
-limitazioni della ridiffusione7
-
-L’Ufficio federale prende le decisioni relative all’obbligo di diffusione e all’interruzione di programmi ai sensi dell’articolo 47 della legge nonché quelle concernenti le
-esenzioni dall’obbligo di ridiffusione ai sensi dell’articolo 42 capoverso 3 della legge. Esso adotta le disposizioni giusta l’articolo 48 capoverso 2 della legge.8
+Art. 238
 
 4
 5
@@ -540,18 +541,25 @@ esenzioni dall’obbligo di ridiffusione ai sensi dell’articolo 42 capoverso 3
 8
 
 RS 0.784.405
+Introdotto dall’art. 20 dell’O del 3 lug. 2002 sulla cinematografia, in vigore dal 1° ago.
+2002 (RS 443.11).
+RS 443.1
 Abrogato dal n. I dell’O del 23 giu. 1999 (RU 1999 1845).
 Abrogato dal n. I dell’O del 23 giu. 1999 (RU 1999 1845).
-Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RU 1999 1845).
-Per. introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RU 1999 1845).
 
 9
 
 784.401
 
+Art. 24
+
 Telecomunicazioni
+
+Obbligo di diffusione e di ridiffusione, interruzione di programmi e
+limitazioni della ridiffusione9
+
+L’Ufficio federale prende le decisioni relative all’obbligo di diffusione e all’interruzione di programmi ai sensi dell’articolo 47 della legge nonché quelle concernenti le
+esenzioni dall’obbligo di ridiffusione ai sensi dell’articolo 42 capoverso 3 della legge. Esso adotta le disposizioni giusta l’articolo 48 capoverso 2 della legge.10
 
 Capitolo 2: Ridiffusione su linee
 Art. 25
@@ -600,21 +608,33 @@ gli orari dei trasporti pubblici.
 deve ridiffondere i programmi di cui all’articolo 42 capoverso 2 della legge sui primi
 venti canali. Ridiffonde i programmi della SSR concepiti per le regioni linguistiche
 sui primi canali.
-Art. 25a9
+Art. 25a11
 
 Durata della concessione
 
 La concessione è di regola rilasciata per una durata di 15 anni.
+
+9
+10
+11
+
+10
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RU 1999 1845).
+Per. introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RU 1999 1845).
+Introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
+
+Radiotelevisione - O
+
 Art. 26
+
+784.401
 
 Collegamenti
 
 Valgono come un solo collegamento (collegamento d’utente) ai sensi dell’articolo 39 capoverso 2 della legge:
-
-9
-
-10
-
 a.
 
 tutti i collegamenti situati in un appartamento o in un monolocale;
@@ -628,19 +648,13 @@ c.
 ogni serie di quattro collegamenti in camere d’albergo, camere private di
 ospedali, istituti e ricoveri nonché nei campeggi.
 
-Introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
-
-Radiotelevisione - O
-
-784.401
-
-Offerta minima di programmi10
-
 Art. 27
+
+Offerta minima di programmi12
 
 1 Nella misura in cui l’articolo 42 capoverso 2 della legge concerne la ridiffusione di
 programmi radiofonici, l’obbligo di ridiffusione riguarda soltanto i programmi diffusi su onde ultracorte.
-2 L’obbligo di ridiffusione di cui all’articolo 42 capoverso 2 della legge non si applica ai programmi prevalentemente composti da parti di altri programmi che sottostanno al medesimo obbligo.11
+2 L’obbligo di ridiffusione di cui all’articolo 42 capoverso 2 della legge non si applica ai programmi prevalentemente composti da parti di altri programmi che sottostanno al medesimo obbligo.13
 
 Capitolo 3: Ridiffusione terrestre senza filo
 Art. 28
@@ -654,9 +668,11 @@ b.
 
 l’altezza del centro di gravità dell’antenna rispetto al suolo;
 
-c.12
+c.14 le frequenze nominali d’emissione o i canali d’emissione;
 
-le frequenze nominali d’emissione o i canali d’emissione;
+12
+13
+14
 
 d.
 
@@ -678,31 +694,25 @@ h.
 
 altre condizioni d’esercizio.
 
-Art. 28a13
+Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
+(RU 2001 1680).
+Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1680).
+Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RU 1999 1845).
+
+11
+
+784.401
+
+Art. 28a15
+
+Telecomunicazioni
 
 Durata della concessione
 
 La concessione è di regola rilasciata per una durata di cinque anni. Rimane in vigore
 per un tempo indeterminato se il concessionario non vi rinuncia dandone disdetta
 scritta almeno un anno prima o se l’autorità concedente non la ritira.
-
-10
-11
-12
-13
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
-(RU 2001 1680).
-Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1680).
-Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RU 1999 1845).
-Introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
-
-11
-
-784.401
-
-Telecomunicazioni
 
 Titolo terzo: Disposizioni comuni per emittenti e ridiffusori
 Capitolo 1: Piani delle reti emittenti e catasto delle linee
@@ -759,24 +769,17 @@ l.
 
 l’elenco dei programmi radiotelevisivi ridiffusi in modo numerico, con indicazione della relativa velocità di trasmissione;
 
-m.14 per tutti i programmi: la rispettiva fonte;
-n.15 per i programmi che sono forniti mediante linee di collegamento interregionali: indicazioni sugli esercenti della linea di collegamento, i fornitori del
+m.16 per tutti i programmi: la rispettiva fonte;
+n.17 per i programmi che sono forniti mediante linee di collegamento interregionali: indicazioni sugli esercenti della linea di collegamento, i fornitori del
 segnale e i luoghi di captazione del segnale;
-o.16 la larghezza della banda riservata per il segnale di ritorno;
-p.17 le modalità del diritto d’accesso ai programmi criptati;
-q.18 disposizioni che permettono di influire sulla sintonizzazione delle reti sui
-canali delle apparecchiature terminali (art. 42 cpv. 6 della legge) o sulla scelta dei programmi (art. 42 cpv. 7 della legge).
-14
+
 15
 16
 17
-18
 
 12
 
-Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
-Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
-Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
+Introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
 Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
 Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
 
@@ -784,6 +787,10 @@ Radiotelevisione - O
 
 784.401
 
+o.18 la larghezza della banda riservata per il segnale di ritorno;
+p.19 le modalità del diritto d’accesso ai programmi criptati;
+q.20 disposizioni che permettono di influire sulla sintonizzazione delle reti sui
+canali delle apparecchiature terminali (art. 42 cpv. 6 della legge) o sulla scelta dei programmi (art. 42 cpv. 7 della legge).
 5 Se l’evoluzione tecnica lo esige, il Dipartimento può ordinare l’iscrizione di ulteriori informazioni nel catasto.
 
 Capitolo 2: Tasse di concessione
@@ -820,7 +827,21 @@ sia il 1° gennaio dell’anno contabile sia il giorno in cui inizia l’eserciz
 2 Per l’anno in cui la concessione si estingue, viene effettuata una rettifica pro rata
 temporis.
 
+18
+19
+20
+
+Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
+Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
+Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
+
+13
+
+784.401
+
 Art. 32
+
+Telecomunicazioni
 
 Titolari di una concessione di ridiffusione terrestre senza filo
 
@@ -832,13 +853,6 @@ dell’anno civile precedente.
 3 Nel primo anno d’esercizio, l’importo della tassa si calcola in base alle entrate ri-
 
 sultanti dalla ridiffusione iscritte nel preventivo. Se l’importo riscosso risulta eccessivo o insufficiente si procede a un rimborso o alla riscossione della differenza.
-
-13
-
-784.401
-
-Telecomunicazioni
-
 4 Quando la concessione si estingue, la tassa dovuta per l’anno in cui l’esercizio è
 
 cessato e per l’anno civile precedente è calcolata in base agli introiti incassati durante questi due anni grazie alla ridiffusione. Se l’importo riscosso per questo periodo fino alla cessazione dell’esercizio risulta eccessivo o insufficiente si procede a
@@ -882,11 +896,15 @@ Emolumenti per l’esame delle domande
 
 modifica delle concessioni, per la limitazione, la sospensione, la revoca o il ritiro di
 una concessione e per l’esame delle domande di autorizzazione nei casi previsti
-dalla legge, dalla presente ordinanza o dalle concessioni vengono riscossi i seguenti
-emolumenti:
 
 14
 
+784.401
+
+Radiotelevisione - O
+
+dalla legge, dalla presente ordinanza o dalle concessioni vengono riscossi i seguenti
+emolumenti:
 a.
 
 emittenze durevoli e prove con nuove tecnologie
@@ -907,13 +925,9 @@ decisioni in materia di diffusione, ridiffusione e sorveglianza franchi
 
 da 200 a 5 000
 
-Radiotelevisione - O
-
-784.401
-
 2 Quando fissa l’emolumento, l’autorità tiene conto dell’importanza della pratica e
-della mole di lavoro che comporta il suo disbrigo.
 
+della mole di lavoro che comporta il suo disbrigo.
 Art. 36
 
 Emolumenti per la ridiffusione su linee
@@ -958,21 +972,21 @@ tivi è di 30 giorni a decorrere dalla fatturazione.
 2 Le tasse di concessione e gli emolumenti amministrativi sono esigibili il giorno se-
 
 guente la scadenza del termine di pagamento.
+
+15
+
+784.401
+
 Art. 39
+
+Telecomunicazioni
 
 Ricupero e rimborso
 
 Se ha omesso di fatturare una tassa, l’ha fatturata indebitamente o ha commesso un
 errore di calcolo, l’Ufficio federale procede al rimborso o al ricupero dell’importo
 dovuto.
-
-15
-
-784.401
-
 Art. 40
-
-Telecomunicazioni
 
 Prescrizione
 
@@ -996,7 +1010,7 @@ s’intendono tutte le apparecchiature idonee alla ricezione privata o professio
 programmi radiofonici e televisivi o produzioni e informazioni presentate in modo
 analogo.
 2 Le modifiche delle fattispecie soggette all’obbligo d’annuncio vanno comunicate
-per iscritto.19
+per iscritto.21
 
 Art. 42
 
@@ -1016,20 +1030,13 @@ Esenzione dall’obbligo di annuncio
 Sono esentati dall’obbligo di annuncio:
 a.
 
-le persone domiciliate all’estero che soggiornano in Svizzera per tre mesi al
-massimo;
-
-b.20 le persone residenti nelle case di cura il cui grado di dipendenza dalle cure
-corrisponde al terzo e quarto livello dei bisogni di cure conformemente agli
-articoli 9 capoverso 4 e 9a capoverso 2 dell’ordinanza del 29 settembre
-
-19
-20
+21
 
 16
 
-Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
-(RU 2001 1680).
+le persone domiciliate all’estero che soggiornano in Svizzera per tre mesi al
+massimo;
+
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
 (RU 2001 1680).
 
@@ -1037,16 +1044,19 @@ Radiotelevisione - O
 
 784.401
 
-199521 sulle prestazioni dell’assicurazione obbligatoria delle cure medicosanitarie;
-c. e d.22...
+b.22 le persone residenti nelle case di cura il cui grado di dipendenza dalle cure
+corrisponde al terzo e quarto livello dei bisogni di cure conformemente agli
+articoli 9 capoverso 4 e 9a capoverso 2 dell’ordinanza del 29 settembre
+199523 sulle prestazioni dell’assicurazione obbligatoria delle cure medicosanitarie;
+c. e d.24...
 e.
 
 le autorità federali per la ricezione di programmi radiotelevisivi in locali di
 servizio e di soggiorno;
 
-f.23 le rappresentanze diplomatiche, le missioni permanenti e i posti consolari
+f.25 le rappresentanze diplomatiche, le missioni permanenti e i posti consolari
 nonché le organizzazioni internazionali che hanno concluso con la Confederazione un accordo di sede;
-g.24 il personale diplomatico, amministrativo e tecnico delle rappresentanze diplomatiche, delle missioni permanenti e dei posti consolari, sempre che non
+g.26 il personale diplomatico, amministrativo e tecnico delle rappresentanze diplomatiche, delle missioni permanenti e dei posti consolari, sempre che non
 si tratti di cittadini svizzeri.
 
 Capitolo 2: Obbligo di pagare la tassa
@@ -1063,11 +1073,12 @@ a.
 
 per la ricezione privata di programmi radiofonici
 
+13.20
+
 b.
 
 per la ricezione professionale di programmi radiofonici
 
-13.20
 17.45
 
 c.
@@ -1080,23 +1091,22 @@ d.
 
 per la ricezione professionale di programmi televisivi
 
-29.10.25
+29.10.27
 
 2 L’obbligo di pagare la tassa inizia il primo giorno del mese seguente la preparazione o la messa in esercizio dell’apparecchio di ricezione. Finisce l’ultimo giorno
 del mese in cui è stata comunicata la cessazione dell’esercizio.
-3 ...26
-4 Per ogni richiamo infruttuoso, l’ufficio di riscossione può esigere da chi non
-adempie l’obbligo di pagare il canone un’indennità forfettaria a copertura dei
-costi.27
+3 ...28
 
-21
 22
 23
 24
 25
 26
 27
+28
 
+Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
+(RU 2001 1680).
 RS 832.112.31
 Abrogate dal n. I dell’O del 27 giu. 2001 (RU 2001 1680).
 Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
@@ -1105,16 +1115,19 @@ Introdotta dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1
 Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2035).
 Abrogato dal n. I dell’o del 27 giu. 2001 (RU 2001 1680).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
-(RU 2001 1680).
 
 17
 
 784.401
 
-Art. 45
-
 Telecomunicazioni
+
+4 Per ogni
+
+richiamo infruttuoso, l’ufficio di riscossione può esigere da chi non
+adempie l’obbligo di pagare il canone un’indennità forfettaria a copertura dei
+costi.29
+Art. 45
 
 Esenzione dalle tasse di ricezione
 
@@ -1123,15 +1136,15 @@ Esenzione dalle tasse di ricezione
 sa di ricezione.
 2 Su richiesta scritta sono pure esentati dall’obbligo di pagare la tassa i beneficiari
 di rendite AVS o AI, che ricevono prestazioni in conformità alla legge federale del
-19 marzo 196528 sulle prestazioni complementari all’assicurazione per la vecchiaia, i
-superstiti e l’invalidità.29
+19 marzo 196530 sulle prestazioni complementari all’assicurazione per la vecchiaia, i
+superstiti e l’invalidità.31
 3 Se la domanda di esenzione è accolta, l’obbligo di pagare la tassa finisce l’ultimo
 
-giorno del mese in cui è stata inoltrata la domanda d’esenzione.30
+giorno del mese in cui è stata inoltrata la domanda d’esenzione.32
 4 Il richiedente deve fornire all’ufficio di riscossione una decisione passata in giudi-
 
-cato relativa al diritto alle prestazioni complementari.31
-Art. 4632
+cato relativa al diritto alle prestazioni complementari.33
+Art. 4634
 Art. 47
 
 Ricupero, rimborso e prescrizione
@@ -1139,10 +1152,10 @@ Ricupero, rimborso e prescrizione
 1 Se ha omesso di fatturare una tassa di ricezione, l’ha fatturata indebitamente o ha
 
 commesso un errore di calcolo, l’ufficio di riscossione procede al rimborso o al ricupero dell’importo dovuto.
-2 ... 33
+2 ... 35
 3 Il termine di prescrizione per le tasse di ricezione è di cinque anni a decorrere
 
-dall’esigibilità.34
+dall’esigibilità.36
 
 Capitolo 3: Riscossione delle tasse di ricezione
 Art. 48
@@ -1153,15 +1166,6 @@ Ufficio di riscossione
 
 federale incaricato di riscuotere le tasse di ricezione. La designazione ufficiale di
 tale ufficio è: «Ufficio svizzero di riscossione dei canoni radiotelevisivi».
-2 L’ufficio di riscossione ha i compiti seguenti:
-
-a.
-
-trattare le comunicazioni;
-
-b.35 informare l’Ufficio federale in merito a eventuali infrazioni all’obbligo di
-annuncio;
-28
 29
 30
 31
@@ -1169,9 +1173,12 @@ annuncio;
 33
 34
 35
+36
 
 18
 
+Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
+(RU 2001 1680).
 RS 831.30
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
 (RU 2001 1680).
@@ -1180,25 +1187,31 @@ Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001 (RU 2
 Abrogato dal n. I dell’O del 27 giu. 2001 (RU 2001 1680).
 Abrogato dal n. I dell’O del 27 giu. 2001 (RU 2001 1680).
 Introdotto dal n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 1845).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
-(RU 2001 1680).
 
 Radiotelevisione - O
 
-c.
-
 784.401
+
+2 L’ufficio di riscossione ha i compiti seguenti:
+
+a.
+
+trattare le comunicazioni;
+
+b.37 informare l’Ufficio federale in merito a eventuali infrazioni all’obbligo di
+annuncio;
+c.
 
 pronunciare le decisioni relative alla riscossione delle tasse di ricezione;
 
-d.36 l’esecuzione contro chiunque abbia infranto l’obbligo d’annuncio o l’obbligo di pagare la tassa;
+d.38 l’esecuzione contro chiunque abbia infranto l’obbligo d’annuncio o l’obbligo di pagare la tassa;
 e.
 
 rimettere i proventi delle tasse alla SSR e all’Ufficio federale.
 
 3 I dettagli relativi al mandato di prestazioni e alla remunerazione dell’ufficio di ri-
 
-scossione sono regolati in un contratto concluso tra il Dipartimento e l’ufficio di riscossione.37
+scossione sono regolati in un contratto concluso tra il Dipartimento e l’ufficio di riscossione.39
 4 L’ufficio di riscossione è autorizzato a riscuotere le indennità per i diritti d’autore
 su mandato delle società di gestione riconosciute. I dettagli sono regolati in un contratto concluso tra l’ufficio di riscossione e le società di gestione.
 
@@ -1209,10 +1222,10 @@ Accesso ai dati
 1 Il trattamento di dati da parte dell’ufficio di riscossione e la sorveglianza su tale
 
 ufficio sono disciplinati dalle disposizioni della legge federale del 19 giugno 1992
-sulla protezione dei dati38 applicabili agli organi della Confederazione.
+sulla protezione dei dati40 applicabili agli organi della Confederazione.
 2 Se l’Ufficio federale o l’organo di riscossione lo richiedono, le autorità comunali e
 cantonali forniscono loro, per controlli puntuali dell’osservanza dell’obbligo di annuncio, informazioni relative al nome e al domicilio o alla sede di persone registrate
-presso di loro.39
+presso di loro.41
 3 Per la riscossione delle indennità per i diritti d’autore e delle tasse per la ridiffusione terrestre senza filo, l’ufficio di riscossione può comunicare alle società di gestione riconosciute i dati trattati nell’ambito delle attività contemplate dall’articolo
 48 capoverso 2.
 4 L’ufficio di riscossione comunica gratuitamente a un eventuale ufficio subentrante
@@ -1225,15 +1238,15 @@ Conti e sorveglianza
 1 L’ufficio di riscossione tiene un conto indipendente dei proventi delle tasse di rice-
 
 zione e delle spese risultanti dall’esame degli annunci e dalla riscossione delle tasse.
-2 L’Ufficio federale esercita la sorveglianza sull’ufficio di riscossione. Nell’ambito
-di tale sorveglianza, l’ufficio di riscossione consente all’Ufficio federale di consultare tutti i documenti importanti, in particolare la contabilità dei conteggi, e gli presenta per approvazione il conteggio annuo della tassa di ricezione.
-3 L’Ufficio federale tratta i ricorsi presentati contro le decisioni dell’ufficio di riscossione.
 
-36
 37
 38
 39
+40
+41
 
+Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
+(RU 2001 1680).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
 (RU 2001 1680).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° ago. 2001
@@ -1247,6 +1260,10 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 199
 784.401
 
 Telecomunicazioni
+
+2 L’Ufficio federale esercita la sorveglianza sull’ufficio di riscossione. Nell’ambito
+di tale sorveglianza, l’ufficio di riscossione consente all’Ufficio federale di consultare tutti i documenti importanti, in particolare la contabilità dei conteggi, e gli presenta per approvazione il conteggio annuo della tassa di ricezione.
+3 L’Ufficio federale tratta i ricorsi presentati contro le decisioni dell’ufficio di riscossione.
 
 Titolo quinto: Sorveglianza
 Capitolo 1: Sorveglianza generale
@@ -1280,6 +1297,9 @@ Raccolta e divulgazione di informazioni
 1 Il Dipartimento può raccogliere informazioni su richiedenti, candidati e concessio-
 
 nari. Le informazioni comprendono le indicazioni necessarie al rilascio delle concessioni e all’esercizio della sorveglianza, vale a dire:
+
+20
+
 a.
 
 l’identità degli azionisti e di altri soci, le loro quote di capitale, i loro diritti
@@ -1318,27 +1338,17 @@ i.
 
 il contenuto dei programmi.
 
-2 Se l’interesse pubblico lo richiede, il Dipartimento può rendere accessibili al pub-
-
-blico le informazioni raccolte. Alle stesse condizioni, il Dipartimento può fornire
-informazioni in merito alle decisioni importanti concernenti gli aspetti giuridici di
-una concessione, quali la sua origine, la sua modifica, la sua limitazione, la sua sospensione, la sua revoca o il suo ritiro, mentre l’autorità di sorveglianza può fornire
-informazioni sulle sue decisioni.40
-
-40
-
-20
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RU 1999 1845).
-
 Radiotelevisione - O
 
 784.401
 
+2 Se l’interesse pubblico lo richiede, il Dipartimento può rendere accessibili al pubblico le informazioni raccolte. Alle stesse condizioni, il Dipartimento può fornire
+informazioni in merito alle decisioni importanti concernenti gli aspetti giuridici di
+una concessione, quali la sua origine, la sua modifica, la sua limitazione, la sua sospensione, la sua revoca o il suo ritiro, mentre l’autorità di sorveglianza può fornire
+informazioni sulle sue decisioni.42
 3 Il Dipartimento può delegare all’Ufficio federale la raccolta e la pubblicazione
 
-delle informazioni di cui al capoverso 1.41
+delle informazioni di cui al capoverso 1.43
 
 Capitolo 2:
 Sorveglianza sui programmi; autorità indipendente di ricorso
@@ -1353,14 +1363,14 @@ Art. 54
 Indennità versate ai membri
 
 I membri dell’autorità di ricorso sono indennizzati conformemente alle disposizioni
-dell’ordinanza del 12 dicembre 199642 sulle diarie e indennità dei membri delle
+dell’ordinanza del 12 dicembre 199644 sulle diarie e indennità dei membri delle
 commissioni extraparlamentari.
 Art. 55
 
 Indennità versate a terzi
 
 La Confederazione indennizza i terzi consultati o incaricati di effettuare perizie
-nell’ambito di una procedura davanti all’autorità di ricorso. Il presidente o il membro dell’autorità di ricorso incaricato dell’istruzione stabiliscono l’importo dell’indennità in analogia con l’articolo 147 della legge federale sull’organizzazione giudiziaria43.
+nell’ambito di una procedura davanti all’autorità di ricorso. Il presidente o il membro dell’autorità di ricorso incaricato dell’istruzione stabiliscono l’importo dell’indennità in analogia con l’articolo 147 della legge federale sull’organizzazione giudiziaria45.
 
 Titolo sesto: Disposizioni finali
 Art. 56
@@ -1370,49 +1380,50 @@ Esecuzione
 1 Il Dipartimento esegue la presente ordinanza ed emana le disposizioni d’esecu-
 
 zione.
+
+42
+43
+44
+45
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RU 1999 1845).
+Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RU 1999 1845).
+RS 172.311
+RS 173.110
+
+21
+
+784.401
+
+Telecomunicazioni
+
 2 Nei limiti d’applicazione della presente ordinanza e previa consultazione dei dipartimenti interessati, il Dipartimento può concludere accordi internazionali concernenti aspetti tecnici e amministrativi.
 
 Art. 57
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 16 marzo 199244 sulla radiotelevisione è abrogata.
-
-41
-42
-43
-44
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RU 1999 1845).
-RS 172.311
-RS 173.110
-[RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152]
-
-21
-
-784.401
-
+L’ordinanza del 16 marzo 199246 sulla radiotelevisione è abrogata.
 Art. 58
-
-Telecomunicazioni
 
 Disposizioni transitorie
 
 1 Dall’entrata in vigore della presente ordinanza, il titolare di una concessione per
 
-reti via cavo ai sensi dell’articolo 39 della legge nella versione del 21 giugno 199145
+reti via cavo ai sensi dell’articolo 39 della legge nella versione del 21 giugno 199147
 ha i diritti e gli obblighi di un ridiffusore su linee.
 2 Dall’entrata in vigore della presente ordinanza, il titolare di una concessione per
 ripetitori ai sensi dell’articolo 43 della legge nella versione del 21 giugno 1991 ha i
 diritti e gli obblighi di un titolare di una concessione di ridiffusione terrestre senza
 filo.
 3 Dall’entrata in vigore della presente ordinanza, si considera che il titolare di un’autorizzazione di ricezione ai sensi degli articoli 79 e seguenti dell’ordinanza del 16
-marzo 199246 sulla radiotelevisione ha adempito l’obbligo di comunicazione ai sensi
+marzo 199248 sulla radiotelevisione ha adempito l’obbligo di comunicazione ai sensi
 dell’articolo 41.
 4 L’ufficio di riscossione ai sensi dell’articolo 48 è gestito, al più tardi fino al 31 dicembre 2002, da Swisscom o da una sua filiale.
-5 I crediti risultanti dall’attività di riscossione esercitata sino ad ora da Telecom PTT
-sono trasferiti all’ufficio di riscossione.
+5 I crediti risultanti dall’attività di riscossione esercitata sino ad ora da Telecom
+PTT49 sono trasferiti all’ufficio di riscossione.
 
 Art. 59
 
@@ -1420,10 +1431,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-45
 46
+47
+48
+49
 
 22
 
+[RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152]
 RU 1992 601
 [RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152]
+Ora: Swisscom
