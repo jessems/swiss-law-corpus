@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordonnance du 11 septembre 1996 relative à la création et à la gestion des hautes écoles spécialisées (Ordonnance sur les hautes écoles spécialisées, OHES)"
 short: "OHES"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des hautes écoles spécialisées
 414.711
 
 (Ordonnance sur les hautes écoles spécialisées, OHES)
-du 11 septembre 1996 (Etat le 11 juin 2002)
+du 11 septembre 1996 (Etat le 11 mai 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 23 de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées
@@ -67,11 +67,10 @@ Langues d’enseignement et culture générale
 
 admis comme langue d’enseignement.
 RO 1996 2598
-RS 414.71
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
 1
+RS 414.71
 2
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 1
 
@@ -79,7 +78,9 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 Haute école
 
-2 Pour les filières d’études qui ne sont proposées que dans une seule haute école spécialisée pour l’ensemble de la Suisse, l’enseignement doit si possible être dispensé
+2 Pour les filières d’études qui ne sont proposées que dans une seule haute école spé-
+
+cialisée pour l’ensemble de la Suisse, l’enseignement doit si possible être dispensé
 en plusieurs langues.
 3 Les branches de culture générale sont complétées par un éventail de cours faculta-
 
@@ -104,9 +105,10 @@ Art. 5
 Titres protégés
 (Art. 7, al. 4, LHES)
 
-1 Dans les domaines des sciences de l’ingénieur, de l’architecture et de l’aménagement du territoire, de la chimie, de l’agriculture et de l’économie forestière, les titres
-protégés cités ci-après sont décernés:
+1 Dans les domaines des sciences de l’ingénieur, de l’architecture et de l’aménage-
 
+ment du territoire, de la chimie, de l’agriculture et de l’économie forestière, les titres
+protégés cités ci-après sont décernés:
 a.
 
 ingénieur HES;
@@ -208,7 +210,6 @@ Recherche appliquée, développement et prestations à des tiers
 
 relevant du domaine de la recherche appliquée et du développement soient, en règle
 générale, réalisés en étroite collaboration avec l’économie, l’administration ou d’autres milieux intéressés. Les résultats des travaux de recherche-développement financés par des fonds publics doivent être rendus publics de manière appropriée.
-
 5
 6
 
@@ -228,9 +229,9 @@ Haute école
 sous la forme de conseils, d’études, d’expertises, de mesures de perfectionnement
 professionnel au sens de l’art. 6, de cours de perfectionnement destinés au personnel
 des entreprises et d’activités dans le domaine de la recherche appliquée et du développement.
-3 Les prestations à des tiers sont facturées aux prix pratiqués sur le marché. Les
+3 Les prestations à des tiers sont facturées aux prix pratiqués sur le marché. Les or-
 
-organes responsables des hautes écoles spécialisées garantissent la transparence dans
+ganes responsables des hautes écoles spécialisées garantissent la transparence dans
 la structure des prix.
 
 Section 2
@@ -251,9 +252,8 @@ régler la répartition des compétences en son sein;
 
 c.
 
-déterminer les domaines de spécialisation en ce qui concerne l’offre en
-matière de formation et les infrastructures et assurer la répartition des tâches
-et la collaboration;
+déterminer les domaines de spécialisation en ce qui concerne l’offre en matière de formation et les infrastructures et assurer la répartition des tâches et la
+collaboration;
 
 d.
 
@@ -270,8 +270,7 @@ Art. 9
 Répartition des tâches et collaboration
 (Art. 14, al. 2, let. e, et art. 5, al. 5, LHES)
 
-La haute école spécialisée assure la répartition des tâches et la collaboration,
-notamment:
+La haute école spécialisée assure la répartition des tâches et la collaboration, notamment:
 
 4
 
@@ -286,14 +285,12 @@ universitaires, la mobilité des enseignants;
 
 c.
 
-en planifiant et en proposant, avec d’autres hautes écoles spécialisées et
-hautes écoles universitaires, des mesures de perfectionnement professionnel
+en planifiant et en proposant, avec d’autres hautes écoles spécialisées et hautes écoles universitaires, des mesures de perfectionnement professionnel
 pour les enseignants;
 
 d.
 
-en prenant les mesures adéquates pour assurer la mobilité des étudiants,
-notamment en ce qui concerne l’harmonisation, à l’échelle nationale, de la
+en prenant les mesures adéquates pour assurer la mobilité des étudiants, notamment en ce qui concerne l’harmonisation, à l’échelle nationale, de la
 
 Hautes écoles spécialisées - O
 
@@ -303,8 +300,8 @@ structure des études et du contenu des différentes phases d’études de fili�
 apparentées;
 e.
 
-en créant, en fonction des besoins, après entente avec les autres hautes écoles spécialisées, des domaines de spécialisation de l’enseignement et de la
-recherche.
+en créant, en fonction des besoins, après entente avec les autres hautes écoles
+spécialisées, des domaines de spécialisation de l’enseignement et de la recherche.
 
 Art. 10
 
@@ -369,7 +366,6 @@ b.
 
 concernant le personnel: notamment les effectifs ainsi que la structure du
 corps enseignant et du personnel en général;
-
 5
 
 414.711
@@ -387,15 +383,18 @@ concernant le financement: y compris les moyens investis par des tiers, ainsi
 que la structure des dépenses et des frais.
 
 2 Le département fixe, d’entente avec l’Office fédéral de la statistique, des modalités
+
 homogènes de relevé en ce qui concerne les listes de variables, les définitions, les
 périodicités et les délais.
 
 Chapitre 2
 Section 1
-Art. 14
 
 Subventions fédérales
 Droit aux subventions7
+
+Art. 14
+
 ...8
 (Art. 15 et art. 18, al. 2 et 3, LHES)
 
@@ -423,6 +422,7 @@ pas considérés comme des coûts d’exploitation.
 propres ou appartenant à des tiers, les intérêts effectifs ou théoriques, ainsi que les
 amortissements sur les investissements, pour autant que ces derniers aient été cofinancés par des indemnités à fonds perdus.
 3 Le département peut prescrire que les frais administratifs ne sont pris en compte
+
 que jusqu’à concurrence d’une part déterminée du total des coûts d’exploitation.
 
 7
@@ -457,8 +457,9 @@ Subventions pour le perfectionnement
 
 1 Le département fixe chaque année un montant destiné au subventionnement du
 
-perfectionnement. Ce montant correspond au maximum à 20 % des coûts d'exploitation des hautes écoles spécialisées pour le perfectionnement.
+perfectionnement. Ce montant correspond au maximum à 20 % des coûts d’exploitation des hautes écoles spécialisées pour le perfectionnement.
 2 Le montant est réparti entre les hautes écoles spécialisées en fonction des diplômes
+
 postgrades décernés au cours de l’année précédente.
 
 Section 310
@@ -466,14 +467,14 @@ Subventions pour la recherche appliquée et le développement
 (Art. 18, al. 1, et art. 19 LHES)
 
 Art. 16b
-1 Le département fixe chaque année le montant
+1 Le
 
-des subventions pour les coûts
+département fixe chaque année le montant des subventions pour les coûts
 d’exploitation de la recherche appliquée et du développement.
-2 Les
 
-subventions octroyées aux hautes écoles spécialisées sont calculées de la
-manière suivante:
+2 Les subventions octroyées aux hautes écoles spécialisées sont calculées de la ma-
+
+nière suivante:
 
 10
 
@@ -485,8 +486,7 @@ développement. Seules les personnes dont l’activité dans ces domaines équiv
 pour autant qu’elles consacrent l’équivalent d’un poste d’au moins 20 % à
 l’enseignement et d’un poste d’au moins 20 % à la recherche appliquée et au
 développement. La subvention octroyée à chaque haute école spécialisée est
-déterminée en fonction de la part de cette dernière dans la somme que totalisent, en points de pourcentage, les postes affectés à l’enseignement, à la
-recherche appliquée et au développement.
+déterminée en fonction de la part de cette dernière dans la somme que totalisent, en points de pourcentage, les postes affectés à l’enseignement, à la recherche appliquée et au développement.
 
 b.
 
@@ -537,13 +537,13 @@ appartenant à des tiers
 
 Art. 16d
 1 Des subventions aux coûts d’exploitation peuvent être allouées pour la location de
-
 locaux ou de bâtiments appartenant à des tiers, pour autant qu’ils n’aient pas déjà été
 cofinancés en tant qu’investissement immobilier.
 2 Le calcul est effectué par m2 de surface utile (forfait par unité de surface) sur la
-base du contrat de location, sans qu’il soit tenu compte du terrain. Le cas échéant,
-les coûts déterminants pour le calcul de la subvention peuvent être limités en raison
-de l’application du forfait par unité de surface.
+
+base du contrat de location, sans qu’il soit tenu compte du terrain. Le cas échéant, les
+coûts déterminants pour le calcul de la subvention peuvent être limités en raison de
+l’application du forfait par unité de surface.
 3 L’office édicte des directives sur la présentation des demandes, le mode de calcul
 
 et la procédure de paiement.
@@ -586,6 +586,7 @@ Montant de la subvention pour les constructions
 
 base du programme des locaux approuvé (forfait par unité de surface). Le département détermine les critères de calcul.
 2 L’office peut exceptionnellement déterminer le montant de la subvention en se
+
 fondant sur les coûts de construction à prendre en compte au vu du projet de construction et du devis.
 3 Il édicte des directives sur la présentation des demandes, le mode de calcul et la
 
@@ -666,12 +667,13 @@ l’office invite la haute école spécialisée à lui soumettre, pour avis, l�
 programme des locaux et l’évaluation des coûts. L’octroi des subventions dépend du
 projet de construction.
 3 Si l’investissement immobilier ne dépasse pas 10 millions de francs, la haute école
+
 spécialisée soumet le programme des locaux à l’approbation de l’office avant
 l’élaboration des plans. Si l’office l’approuve, elle lui transmet ensuite le projet de
 construction, le programme des locaux, la description du projet et un devis.
 4 La demande de la haute école spécialisée doit être accompagnée d’un document
 
-attestant que l’organe responsable a donné son accord de principe pour le financement de sa part. Elle doit également fournir la preuve qu’il n’y a plus d'infrastructures disponibles à l’échelle régionale.
+attestant que l’organe responsable a donné son accord de principe pour le financement de sa part. Elle doit également fournir la preuve qu’il n’y a plus d’infrastructures disponibles à l’échelle régionale.
 Art. 2119
 
 Consultation des organes compétents en matière de politique
@@ -683,6 +685,11 @@ des hautes écoles et de recherche sur des projets d’investissement
 que scientifique, notamment de politique de recherche ou de politique en matière de
 technologie, ou lorsque des problèmes de coordination touchant l’ensemble de la
 Suisse apparaissent, les organes ci-après sont consultés:
+
+19
+
+10
+
 a.
 
 Commission fédérale des hautes écoles spécialisées;
@@ -707,36 +714,105 @@ f.
 
 les services intéressés de la Confédération.
 
-2 Les organes cités à l’al. 1 ne sont en règle générale consultés qu’une seule fois sur
-un projet donné. Une seconde consultation a lieu lorsqu’un projet a subi d’importantes modifications.
-19
-
-10
-
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 
 Hautes écoles spécialisées - O
 
-Chapitre 3
-
 414.711
+
+2 Les organes cités à l’al. 1 ne sont en règle générale consultés qu’une seule fois sur
+
+un projet donné. Une seconde consultation a lieu lorsqu’un projet a subi d’importantes modifications.
+
+Chapitre 3
 
 Filières d’études relevant de la compétence des cantons
 (Art. 20 LHES)
 
-Art. 22
-Pour l’octroi d’aides financières à des filières d’études proposées par des établissements encouragés par la Confédération, conformément à l’art. 1, al. 3, LHES, les
-critères énoncés à l’art. 20, al. 2, LHES, doivent être complétés par la condition suivante: le mandat des établissements, les conditions d’admission à ces filières
-d’études et les objectifs de formation doivent être comparables à ceux des hautes
-écoles spécialisées relevant de la compétence de la Confédération.
+Art. 2220
+1 Des aides financières sont octroyées aux filières d’études des domaines suivants:
+
+a.
+
+santé;
+
+b.
+
+travail social;
+
+c.
+
+musique, arts de la scène et autres arts;
+
+d.
+
+psychologie appliquée;
+
+e.
+
+linguistique appliquée.
+
+2 En plus des conditions posées à l’art. 20, al. 2, LHES, pour l’octroi d’une aide fi-
+
+nancière, le mandat des établissements, les conditions d’admission et les objectifs de
+formation doivent être comparables à ceux des hautes écoles spécialisées relevant de
+la compétence de la Confédération.
+3 Le crédit annuel disponible est réparti comme suit:
+
+a.
+
+90 % au moins des aides financières sont affectés à la couverture des frais
+d’exploitation de l’enseignement, de la recherche appliquée et du développement, et 10 % au plus à des projets de développement et de coopération
+ainsi qu’à des mesures de qualification en faveur du développement de compétences dans le domaine de la recherche;
+
+b.
+
+les contributions à la couverture des frais d’exploitation sont réparties à parts
+égales entre les filières d’études du domaine du travail social des hautes écoles spécialisées d’une part, et entre les filières d’études des hautes écoles
+spécialisées des autres domaines cités à l’al. 1, d’autre part.
+
+4 Les contributions à la couverture des frais d’exploitation sont réparties en fonction
+
+du nombre d’étudiants. Les coefficients de pondération suivants sont appliqués:
+
+20
+
+a.
+
+travail social et psychologie appliquée: coefficient 1;
+
+b.
+
+santé: coefficient 1,5;
+
+c.
+
+musique, arts de la scène et autres arts ainsi que linguistique appliquée: coefficient 2.
+
+Nouvelle teneur selon le ch. I de l'O du 21 avril 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 2349).
+
+11
+
+414.711
+
+Haute école
+
+5 Les aides financières couvrent 20 % au plus des frais moyens d’exploitation, par
+
+domaine, de l’enseignement et de la recherche appliquée et du développement, et
+40 % au plus des coûts des projets et des mesures de qualification.
+6 Les demandes d’aides financières doivent être adressées à l’office.
 
 Chapitre 4
 Section 1
-Art. 23
 
 Exécution
 Commission fédérale des hautes écoles spécialisées
+
+Art. 23
+
 Composition
 (Art. 24, al. 1, LHES)
 
@@ -766,44 +842,41 @@ Création de hautes écoles spécialisées
 
 Art. 25
 1 Le département compétent engage, au plan national, une procédure de soumission
-
 pour la création de hautes écoles spécialisées.
 2 La procédure de soumission est rédigée en fonction des objectifs fixés par la Con-
 
 fédération, lesquels figurent dans le document annexé.
 3 Les candidatures doivent être déposées dans le délai fixé par le département.
 
-11
+12
 
-414.711
-
-Haute école
+Hautes écoles spécialisées - O
 
 Chapitre 5
 
 Dispositions finales
 
-Art. 2620
+Art. 2621
 
 Disposition transitoire
+
+414.711
+
 (Art. 25, al. 1, LHES)
+1 Les personnes qui sont titulaires d’un diplôme d’une école d’ingénieurs ETS, d’une
 
-1 Les personnes qui sont titulaires d’un diplôme d’une école d’ingénieurs
-
-ETS,
-d’une école supérieure de cadres pour l’économie et l’administration ESCEA, d’une
-école supérieure d’arts appliqués ESAA ou d’une école supérieure d’économie
-familiale ESEF reconnues, ou qui ont obtenu dans les années 1998, 1999 ou 2000 le
-diplôme de l’Ecole hôtelière de Lausanne, peuvent demander, dès que les premiers
-diplômes décernés par les hautes écoles spécialisées auront été reconnus, que le titre
-HES correspondant leur soit décerné si elles justifient d’une pratique professionnelle
-reconnue de cinq ans au minimum ou de la fréquentation d’un cours postgrade de
-niveau universitaire. Le département fixe les modalités.
+école supérieure de cadres pour l’économie et l’administration ESCEA, d’une école
+supérieure d’arts appliqués ESAA ou d’une école supérieure d’économie familiale
+ESEF reconnues, ou qui ont obtenu dans les années 1998, 1999 ou 2000 le diplôme
+de l’Ecole hôtelière de Lausanne, peuvent demander, dès que les premiers diplômes
+décernés par les hautes écoles spécialisées auront été reconnus, que le titre HES correspondant leur soit décerné si elles justifient d’une pratique professionnelle reconnue de cinq ans au minimum ou de la fréquentation d’un cours postgrade de niveau
+universitaire. Le département fixe les modalités.
 2 Les personnes qui ont obtenu le titre protégé de «Gestalter FH/Gestalterin FH»
+
 sont autorisées à porter le titre protégé de «Designer FH/Designerin FH».
 3 Les personnes qui ont obtenu le titre protégé de «designer HES, spécialisé(e) en
-conservation et restauration» sont autorisées à porter le titre protégé de «conservateur-restaurateur HES»/«conservatrice-restauratrice HES».
 
+conservation et restauration» sont autorisées à porter le titre protégé de «conservateur-restaurateur HES»/«conservatrice-restauratrice HES».
 Art. 27
 
 Entrée en vigueur
@@ -811,16 +884,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1996.
 
-20
-
-12
+21
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1358).
 
-Hautes écoles spécialisées - O
+13
 
 414.711
+
+Haute école
 
 Annexe
 (art. 11)
@@ -831,6 +904,9 @@ Les objectifs fixés par le Conseil fédéral serviront à définir le développ
 l’échelle nationale, des hautes écoles spécialisées, au sens de l’art. 1, al. 1, LHES, en
 ce qui concerne leur mandat, les domaines de spécialisation de l’enseignement et de
 la recherche ainsi que la politique régionale et de la recherche.
+
+14
+
 1.
 
 Environ une dizaine de hautes écoles spécialisées seront créées en Suisse.
@@ -870,8 +946,7 @@ informatique des machines-outils;
 b. économie et services en général et, en tant que sous-domaines, notamment administration publique/service public, finance ainsi que concepts
 de gestion et de production (y compris production écologique, procédés
 de construction et conditions générales);
-c. arts appliqués en général et, en tant que sous-domaine, notamment
-design industriel;
+c. arts appliqués en général et, en tant que sous-domaine, notamment design industriel;
 d. communication.
 
 7.
@@ -880,11 +955,9 @@ La suppression des places d’études excédentaires dans certains domaines
 permettra de créer les places dans les domaines de formation mentionnés au
 point 6.
 
-13
+Hautes écoles spécialisées - O
 
 414.711
-
-Haute école
 
 8.
 
@@ -902,4 +975,10 @@ organes responsables veilleront à offrir des conditions générales avantageuse
 11. Les hautes écoles spécialisées prendront des mesures visant à promouvoir
 l’égalité de traitement des deux sexes et à augmenter la proportion de femmes.
 
-14
+15
+
+414.711
+
+16
+
+Haute école
