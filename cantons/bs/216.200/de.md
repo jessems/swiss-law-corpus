@@ -1,0 +1,56 @@
+---
+jurisdiction: "BS"
+number: "216.200"
+title: "Gesetz betreffend Änderung des Gerichtsorganisationsgesetzes und des Vollziehungsgesetzes zum Urheberrechtsgesetz sowie betreffend Vollziehung des Bundesgesetzes über den unlauteren Wettbewerb"
+lang: "de"
+version: "1945-05-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/216.200/versions/2870/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3048"
+format: "lexwork"
+---
+
+216.200
+
+Gesetz betreffend Änderung des Gerichtsorganisationsgesetzes und des Vollziehungsgesetzes zum Urheberrechtsgesetz sowie betreffend Vollziehung des Bundesgesetzes über den unlauteren Wettbewerb[^1]
+
+Vom 17. Mai 1945 (Stand 17. Mai 1945)
+
+Der Grosse Rat des Kantons Basel-Stadt,
+
+auf den Antrag des Regierungsrates, in Ausführung des Bundesgesetzes über den unlauteren Wettbewerb vom 30. September 1943[^2] und in der Absicht, die Beurteilung von Streitigkeiten über geistiges Eigentum wieder dem Zivilgericht zu übertragen,
+
+beschliesst:
+
+###### Ziff. I
+
+<sup>1</sup> Zur Behandlung der zivilrechtlichen Streitigkeiten über den Schutz der Erfindungen, der gewerblichen Muster und Modelle, der Fabrik- und Handelsmarken, Herkunftsbezeichnungen und gewerblichen Auszeichnungen oder des Urheberrechts an Werken der Literatur und Kunst wird das Zivilgericht als einzige kantonale Instanz zuständig erklärt.
+
+###### Ziff. III
+
+<sup>1</sup> In Vollziehung des Bundesgesetzes über den unlauteren Wettbewerb vom 30. September 1943[^3] wird folgende Bestimmung erlassen:
+
+Für die im Bundesgesetz über den unlauteren Wettbewerb vorgesehenen vorsorglichen Massnahmen sind der Zivilgerichtspräsident und, wenn Strafantrag gestellt ist, auch die durch die Gesetze über das Strafverfahren bezeichneten Behörden zuständig. Über das Verfahren kann der Regierungsrat durch Verordnung ergänzende Vorschriften erlassen.
+
+###### Ziff. V
+
+<sup>1</sup> Die bereits hängigen Prozesse über geistiges Eigentum werden vom Appellationsgericht beurteilt.
+
+Dieses Gesetz tritt sofort in Wirksamkeit; es ist zu publizieren und unterliegt dem Referendum.
+
+KB 19.05.1945
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.05.1945 | 17.05.1945 | Erlass | Erstfassung | KB 19.05.1945 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.1945 | 17.05.1945 | Erstfassung | KB 19.05.1945 |
+
+[^1]: Abgedruckt werden hier nur Ziff. I Abs. 1, III und V; Ziff. I Abs. 2, II und IV enthalten an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+[^2]: Jetzt BG gegen den unlautern Wettbewerb vom 19. 12. 1986 (SR 241).
+[^3]: Ziff. III: Jetzt BG gegen den unlautern Wettbewerb vom 19. 12. 1986 (SR 241).
