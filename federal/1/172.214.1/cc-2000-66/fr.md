@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Ordonnance du 13 décembre 1999 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org DDPS)"
 short: "OORG DDPS"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20010101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org DDPS)
-du 13 décembre 1999 (Etat le 23 janvier 2001)
+du 13 décembre 1999 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 41, al. 1, 43, al. 2 et 4, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur
@@ -208,7 +208,7 @@ l’étranger.
 
 5
 
-Introduite par l'art. 12 al. 1 de l'O du 4 déc. 2000 sur le renseignement (RS 510.291).
+Introduite par l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement (RS 510.291).
 
 3
 
@@ -281,26 +281,38 @@ Sont subordonnés à l’Etat-major général et exercent les fonctions et comp�
 suivantes:
 a.
 
-le Groupe du personnel de l’armée:
-1. il exploite les ressources en personnel de l’armée et répond de
-l’ensemble des processus de gestion, du recrutement à la libération de
-chaque personne astreinte au service;
-2. il a la compétence de prendre les décisions concernant l’exclusion du
-service militaire et la réintégration prévues aux art. 21 à 23 LAAM;
-3.
+6
 
 4
 
-il a la compétence d’exercer le pouvoir disciplinaire auprès des troupes
-fédérales, en vertu de l’art. 195, al. 2, CPM;
+le Groupe du personnel de l’armée:
+1.6 il exploite les ressources en personnel de l’armée et répond de
+l’ensemble des processus de gestion, du recrutement à la libération des
+conscrits et des personnes qui s'annoncent volontairement pour accomplir du service militaire;
+
+Nouvelle teneur selon le ch. 1 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+(RS 511.11).
 
 Organisation du Département fédéral de la défense, de la protection
 de la population et des sports
 
 172.214.1
 
-b.6 le Renseignement militaire:
+2.
+
+il a la compétence de prendre les décisions concernant l’exclusion du
+service militaire et la réintégration prévues aux art. 21 à 23 LAAM;
+
+3.
+
+il a la compétence d’exercer le pouvoir disciplinaire auprès des troupes
+fédérales, en vertu de l’art. 195, al. 2, CPM;
+
+b.7 le Renseignement militaire:
 il gère les activités de renseignement aux plans opératif et tactique;
+
+7
+
 c.
 
 le Groupe des opérations:
@@ -343,6 +355,15 @@ le Groupe de la promotion de la paix et de la coopération en matière de sécur
 il assure la mise en oeuvre opérationnelle du mandat de l’armée dans le domaine de la promotion de la paix, ainsi que la coopération en matière de sécurité dans les domaines du soutien à la paix, de la maîtrise des armements
 et du désarmement.
 
+Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement
+(RS 510.291).
+
+5
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
+
 Section 3
 
 Les Forces terrestres
@@ -356,21 +377,11 @@ Objectifs et fonctions
 ves fixées par l’Etat-major général:
 a.
 
-6
-
 elles pourvoient, avec le concours des corps d’armée et des Forces aériennes,
 à une instruction uniforme et ciblée sur les missions au sein du groupement
 des Forces terrestres et de l’armée;
-Nouvelle teneur selon l'art. 12 al. 1 de l'O du 4 déc. 2000 sur le renseignement (RS
-510.291).
-
-5
-
-172.214.1
 
 b.
-
-Chancellerie fédérale et départements fédéraux
 
 elles garantissent la préparation matérielle des formations des troupes
 d’armée, des corps d’armée et du Corps des gardes-fortifications.
@@ -429,17 +440,6 @@ le Groupe du personnel enseignant:
 il assure le recrutement, l’instruction, l’engagement, le développement et
 l’assistance du personnel enseignant de l’armée;
 
-e.
-
-le Commandement du Centre d’instruction de l’armée à Lucerne:
-il dirige l’instruction de base des cadres supérieurs de l’armée; il encadre
-l’instruction des commandants d’unités et l’instruction spécialisée des commandants et des aides de commandement;
-
-f.
-
-l’Office fédéral des armes de combat:
-il assure l’instruction de base de l’infanterie et des troupes mécanisées et légères ainsi que l’appui à la troupe dans ce domaine;
-
 3.
 
 6
@@ -450,6 +450,17 @@ Organisation du Département fédéral de la défense, de la protection
 de la population et des sports
 
 172.214.1
+
+e.
+
+le Commandement du Centre d’instruction de l’armée à Lucerne:
+il dirige l’instruction de base des cadres supérieurs de l’armée; il encadre
+l’instruction des commandants d’unités et l’instruction spécialisée des commandants et des aides de commandement;
+
+f.
+
+l’Office fédéral des armes de combat:
+il assure l’instruction de base de l’infanterie et des troupes mécanisées et légères ainsi que l’appui à la troupe dans ce domaine;
 
 g.
 
@@ -478,8 +489,11 @@ Art. 11
 Les unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés aux Forces aériennes et exercent les fonctions suivantes:
-a.7 le Groupe des opérations des Forces aériennes:
+a.8 le Groupe des opérations des Forces aériennes:
 il assure la préparation et l’engagement des Forces aériennes et gère les activités de renseignement;
+
+8
+
 b.
 
 l’Office fédéral de l’instruction des Forces aériennes:
@@ -494,6 +508,15 @@ il assure l’exploitation et la maintenance rapprochée de la troupe des flotte
 aériennes, des installations de conduite aérienne et de transmission, et de
 l’infrastructure nécessaire à l’engagement et à l’instruction.
 
+Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement
+(RS 510.291).
+
+7
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
+
 Section 5
 
 Le Groupement de l’armement
@@ -506,17 +529,6 @@ Objectifs et fonctions
 
 l’armement assure, dans le respect des critères économiques et des exigences de modernité, l’approvisionnement de l’armée en matériel d’armée et sa dotation en infrastructures militaires destinées à la défense, à l’exploitation et à l’instruction.
 2 Dans ce cadre, il exerce les fonctions suivantes:
-
-7
-
-Nouvelle teneur selon l'art. 12 al. 1 de l'O du 4 déc. 2000 sur le renseignement (RS
-510.291).
-
-7
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
 
 a.
 
@@ -574,6 +586,11 @@ des tribunaux militaires.
 
 8
 
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
+172.214.1
+
 a.
 
 il exerce la surveillance sur la justice militaire en respectant l’indépendance
@@ -592,12 +609,7 @@ d.
 il assume des tâches administratives et organisationnelles à l’intention de la
 justice militaire.
 
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
 Section 7
-
-172.214.1
 
 L’Office fédéral de la protection civile
 
@@ -646,6 +658,12 @@ Art. 16
 loppement diversifié et durable du sport pour la jeunesse, les adultes et les aînés.
 2 Dans ce cadre, il exerce les fonctions suivantes:
 
+9
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
+
 a.
 
 il développe des objectifs et des stratégies en faveur de la promotion du
@@ -665,12 +683,6 @@ d.
 
 il fournit des prestations commerciales annexes dans son domaine.
 
-9
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
-
 Chapitre 3
 
 Dispositions finales
@@ -686,53 +698,6 @@ Abrogation et modification du droit en vigueur
 
 1 Sont abrogés:
 
-a.
-
-l’ordonnance du 18 octobre 1995 sur l’organisation militaire8;
-
-b.
-
-l’ordonnance du DDPS du 27 octobre 1995 sur l’organisation militaire9;
-
-c.
-
-l’ordonnance du 24 octobre 1990 concernant l’Office fédéral de la production d’armements10;
-
-d.
-
-l’arrêté du Conseil fédéral du 3 mars 1950 concernant la Feuille officielle
-militaire11;
-
-e.
-
-l’ordonnance du 25 novembre 1991 sur le changement de dénomination
-“ Direction de l’administration militaire fédérale “ en “ Secrétariat général “
-du DMF12;
-
-f.
-
-l’ordonnance du 10 mai 1972 sur les attributions du Service topographique
-fédéral13;
-
-g.
-
-l’ordonnance du DFI du 11 janvier 1989 concernant l’organisation et les tâches de l’Ecole fédérale de sport de Macolin14;
-
-h.
-
-l’ordonnance du 19 décembre 1997 concernant la subordination de l’Office
-central de la défense et de la Centrale nationale d’alarme15.
-
-2 L’ordonnance du 9 mai 1979 réglant les tâches des départements, groupements et
-offices16 est modifiée comme suit:
-
-Art. 8 et 9
-Abrogés
-3 L’annexe de l’OLOGA (Liste des unités de l’administration fédérale) est modifiée
-
-conformément au texte ci-joint.
-
-8
 9
 10
 11
@@ -744,6 +709,43 @@ conformément au texte ci-joint.
 
 10
 
+a.
+
+l’ordonnance du 18 octobre 1995 sur l’organisation militaire9;
+
+b.
+
+l’ordonnance du DDPS du 27 octobre 1995 sur l’organisation militaire10;
+
+c.
+
+l’ordonnance du 24 octobre 1990 concernant l’Office fédéral de la production d’armements11;
+
+d.
+
+l’arrêté du Conseil fédéral du 3 mars 1950 concernant la Feuille officielle
+militaire12;
+
+e.
+
+l’ordonnance du 25 novembre 1991 sur le changement de dénomination
+“ Direction de l’administration militaire fédérale “ en “ Secrétariat général “
+du DMF13;
+
+f.
+
+l’ordonnance du 10 mai 1972 sur les attributions du Service topographique
+fédéral14;
+
+g.
+
+l’ordonnance du DFI du 11 janvier 1989 concernant l’organisation et les tâches de l’Ecole fédérale de sport de Macolin15;
+
+h.
+
+l’ordonnance du 19 décembre 1997 concernant la subordination de l’Office
+central de la défense et de la Centrale nationale d’alarme16.
+
 [RO 1995 5275, 1999 1167 annexe ch. 4]
 [RO 1995 5293]
 [RO 1990 1842, 1996 157, 1997 2016]
@@ -752,18 +754,31 @@ conformément au texte ci-joint.
 [RO 1972 797, 1991 920 art. 3]
 [RO 1989 196, 1996 3116, 1998 1503]
 [RO 1998 668]
-RS 172.010.15
 
 Organisation du Département fédéral de la défense, de la protection
 de la population et des sports
 
-Art. 19
-
 172.214.1
+
+2 L’ordonnance du 9 mai 1979 réglant les tâches des départements, groupements et
+offices17 est modifiée comme suit:
+
+Art. 8 et 9
+Abrogés
+3 L’annexe de l’OLOGA (Liste des unités de l’administration fédérale) est modifiée
+
+conformément au texte ci-joint.
+Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
+
+17
+
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
+31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
+annexe ch. II 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32 let. a]
 
 11
 
@@ -772,9 +787,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 Chancellerie fédérale et départements fédéraux
 
 Annexe
-...17
+...18
 
-17
+18
 
 12
 
