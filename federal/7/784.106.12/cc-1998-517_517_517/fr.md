@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/517_517_517"
 title: "Ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le domaine des télécommunications"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20010101-fr-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20011001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des télécommunications
 
 784.106.12
 
-du 22 décembre 1997 (Etat le 28 décembre 2000)
+du 22 décembre 1997 (Etat le 4 décembre 2001)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication,
@@ -23,7 +23,10 @@ vu l’article 41, 2e alinéa, de la loi du 30 avril 19971 sur les télécommuni
 (LTC),
 arrête:
 
-Chapitre premier Généralités
+Chapitre 1
+
+Généralités
+
 Art. 12
 1 Lorsque les émoluments sont calculés en fonction du temps consacré, le taux ho-
 
@@ -31,16 +34,33 @@ raire indiqué comprend la part des frais globaux imputable à l’objet de l’
 ces derniers incluent, le cas échéant, les frais de la Commission fédérale de la communication (commission) et les frais de l’Office fédéral de la communication (office)
 liés à la gestion des fréquences.
 2 Pour le traitement de demandes, l’autorité compétente perçoit auprès des requérants, sauf dispositions particulières, un émolument calculé en fonction du temps
-consacré selon le taux horaire fixé pour l’acte concerné.
+consacré selon le taux horaire fixé pour l’acte concerné. Si aucun émolument spécifique n’est fixé pour un acte de l’autorité compétente, cette dernière perçoit
+l’émolument en fonction du temps consacré, selon le taux horaire fixé pour le genre
+ou le groupe d’actes analogues à l’acte considéré.3
 3 Si l’émolument représente un montant négligeable, l’autorité compétente peut renoncer à le percevoir.
+
+RO 1998 517
+1
+RS 784.10
+2
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+3
+Phrase introduite par le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+
+1
+
+784.106.12
+
+Télécommunications
 
 Chapitre 2
 Section 1
 
 Services de télécommunication
-Fourniture de services de télécommunication3
+Fourniture de services de télécommunication4
 
-Art. 1a4
+Art. 1a5
 
 Mise au concours de concessions de services de télécommunication
 
@@ -50,22 +70,6 @@ cession de services de télécommunication par adjudication au plus offrant, l�
 concédante perçoit auprès des requérants, à parts égales, un émolument total d’au
 moins 10 000 francs, calculé en fonction du temps consacré, à raison de 280 francs
 par heure. Pour la procédure d’adjudication au plus offrant, l’autorité concédante
-RO 1998 517
-1
-RS 784.10
-2
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-3
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-4
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-1
-
-784.106.12
-
-Télécommunications
-
 perçoit auprès des requérants admis, à parts égales, un émolument calculé en fonction des frais effectifs et en fonction du temps consacré, à raison de 280 francs par
 heure.
 2 Pour le traitement des offres dans le cadre de la mise au concours d’une concession
@@ -78,14 +82,14 @@ cadre de la mise au concours d’une concession de service universel (art. 3).
 3 L’autorité concédante peut réduire l’émolument perçu auprès d’un requérant qui se
 retire de la procédure avant la décision finale d’attribution d’une concession.
 
-Art. 25
+Art. 26
 
 Concessions de services de télécommunication
 
 1 Pour l’octroi d’une concession de services de télécommunication, l’autorité concé-
 
-dante perçoit auprès du requérant un émolument d’au moins 1000 francs, calculé en
-fonction du temps consacré, à raison de 290 francs par heure.
+dante perçoit auprès du requérant un émolument d’au moins 290 francs, calculé en
+fonction du temps consacré, à raison de 290 francs par heure.7
 2 Pour la modification et l’annulation de la concession, l’autorité concédante perçoit
 auprès du concessionnaire un émolument calculé en fonction du temps consacré, à
 raison de 290 francs par heure.
@@ -95,7 +99,25 @@ perçoit un émolument annuel de 1000 francs.
 
 concessionnaire pour offrir des services de télécommunication, l’office perçoit en
 outre les émoluments prévus aux art. 4 à 6b.
-Art. 36
+
+4
+5
+6
+7
+
+2
+
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+
+784.106.12
+
+Emoluments
+
+Art. 38
 
 Concessions de service universel
 
@@ -115,31 +137,22 @@ raison de 260 francs par heure.
 
 concessionnaire pour offrir des services de télécommunication, l’office perçoit en
 outre les émoluments prévus aux art. 4 à 6b.
-
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-784.106.12
-
-Emoluments
-
-Art. 3a7
+Art. 3a9
 
 Fournisseurs soumis à l’obligation d’annoncer
 
 1 Pour l’enregistrement d’un fournisseur de services de télécommunication soumis à
 
-l’obligation d’annoncer ainsi que pour la modification et l’annulation d’un tel enregistrement, l’office perçoit auprès du fournisseur un émolument d’au moins 260
-francs, calculé en fonction du temps consacré, à raison de 260 francs par heure.
-2 Pour la surveillance d’un fournisseur de services de télécommunication enregistré,
+l’obligation d’annoncer, l’office perçoit auprès du fournisseur un émolument d’au
+moins 260 francs, calculé en fonction du temps consacré, à raison de 260 francs par
+heure.
+2 Pour la modification et l’annulation d’un tel enregistrement, l’office perçoit auprès
+du fournisseur un émolument calculé en fonction du temps consacré, à raison de 260
+francs par heure.
+3 Pour la surveillance d’un fournisseur de services de télécommunication enregistré,
 
 l’office perçoit un émolument annuel de 1000 francs.
-Art. 3b8
+Art. 3b10
 
 Décisions d’interconnexion
 
@@ -147,7 +160,7 @@ Pour la prise d’une décision d’interconnexion, la commission perçoit un é
 d’au moins 10 000 francs, calculé en fonction du temps consacré, à raison de 260
 francs par heure. En outre, les débours, tels que des frais d’expertise, peuvent être
 mis à la charge des parties.
-Art. 3c9
+Art. 3c11
 
 Décisions concernant le droit de co-utilisation
 
@@ -155,13 +168,32 @@ Pour la prise d’une décision concernant le droit de co-utilisation (art. 36, 
 LTC), l’office perçoit un émolument d’au moins 1000 francs, calculé en fonction du
 temps consacré, à raison de 200 francs par heure.
 
+8
+9
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036). Nouvelle teneur
+selon le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 2885).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+3
+
+784.106.12
+
+Télécommunications
+
 Section 2
 
-Concessions de radiocommunication10
+Concessions de radiocommunication12
 
-Art. 411
+Art. 413
 
-Concessions pour l'utilisation de liaisons par faisceaux hertziens
+Concessions pour l’utilisation de liaisons par faisceaux hertziens
 
 1 Pour l’octroi d’une concession pour l’utilisation de liaisons par faisceaux hert-
 
@@ -174,12 +206,6 @@ raison de 230 francs par heure. Sont réservés les émoluments prévus à l’a
 3 Pour l’assignation ou la modification d’une liaison par faisceaux hertziens (duplex
 ou simplex), l’office perçoit auprès du concessionnaire un émolument:
 
-7
-8
-9
-10
-11
-
 a.
 
 de 200 francs par liaison appartenant à la classe de fréquences 1;
@@ -191,18 +217,6 @@ de 150 francs par liaison appartenant à la classe de fréquences 2;
 c.
 
 de 50 francs par liaison appartenant à la classe de fréquences 3.
-
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-3
-
-784.106.12
-
-Télécommunications
 
 4 Pour la gestion et le contrôle technique du spectre des fréquences, l’office perçoit
 
@@ -219,7 +233,7 @@ c.
 
 10 francs par liaison appartenant à la classe de fréquences 3.
 
-Art. 4a12
+Art. 4a14
 
 Concessions de boucles locales radio
 
@@ -235,51 +249,48 @@ raison de 290 francs par heure.
 
 auprès du concessionnaire un émolument annuel de 250 francs par station de base,
 mais au minimum de 2000 francs.
+
+12
+13
+14
+
+4
+
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 12 mai 1999 (RO 1999 1844). Nouvelle teneur
+selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+784.106.12
+
+Emoluments
+
 Art. 5
 
 Concessions pour télécommunication mobiles
-et pour services de radiomessagerie13
+et pour services de radiomessagerie15
 
-1 ...14
+1 ...16
 2 Pour l’octroi d’une concession pour télécommunications mobiles ou d’une concession pour services de radiomessagerie, l’autorité concédante perçoit auprès de
 l’attributaire un émolument d’au moins 300 francs, calculé en fonction du temps
-consacré, à raison de 300 francs par heure.15
+consacré, à raison de 300 francs par heure.17
 3 Pour la modification et l’annulation de la concession, l’autorité concédante perçoit
 auprès du concessionnaire un émolument calculé en fonction du temps consacré, à
-raison de 300 francs par heure.16
+raison de 300 francs par heure.18
 4 Pour la gestion et le contrôle technique du spectre de fréquences, l’office perçoit
 
 annuellement auprès des concessionnaires:
 a.
 
-12
-13
-14
-15
-16
-
-4
-
 pour un service national, un émolument de 1125 francs par canal attribué qui
 opère dans une largeur de bande haute fréquence inférieure ou égale à
 25 kHz;
 
-Introduit par le ch. I de l’O du DETEC du 12 mai 1999 (RO 1999 1844). Nouvelle teneur
-selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Abrogé par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-Emoluments
-
 b.
-
-784.106.12
 
 pour un service régional, un émolument de 225 francs par région et par canal
 attribué qui opère dans une largeur de bande haute fréquence inférieure ou
-égale à 25 kHz.17
+égale à 25 kHz.19
 
 5
 
@@ -288,9 +299,9 @@ facteur.
 
 6 Pour un service de télécommunication fourni au moyen du système DECT (Digital
 European Cordless Telecommunications System) opérant dans la bande de 1880 à
-1900 MHz, l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à 100 francs par année et par station de base.18
+1900 MHz, l’émolument pour la gestion et le contrôle technique du spectre des fréquences s’élève à 100 francs par année et par station de base.20
 
-Art. 619
+Art. 621
 
 Concessions pour services de télécommunication fixes par satellites
 
@@ -301,10 +312,34 @@ lites, l’autorité concédante perçoit auprès de l’attributaire un émolum
 2 Pour la modification et l’annulation de la concession, l’autorité concédante perçoit
 auprès du concessionnaire un émolument calculé en fonction du temps consacré, à
 raison de 290 francs par heure.
+
+15
+16
+17
+18
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Abrogé par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+5
+
+784.106.12
+
+Télécommunications
+
 3 Pour la gestion et le contrôle technique du spectre des fréquences et des positions
 
 orbitales des satellites, l’office perçoit auprès du concessionnaire un émolument calculé en fonction du temps consacré, à raison de 290 francs par heure.
-Art. 6a20
+Art. 6a22
 
 Concessions pour services de télécommunication mobiles par satellites
 
@@ -319,26 +354,7 @@ raison de 290 francs par heure.
 3 Pour la gestion et le contrôle technique du spectre des fréquences et des positions
 
 orbitales des satellites, l’office perçoit auprès du concessionnaire un émolument calculé en fonction du temps consacré, à raison de 290 francs par heure.
-
-17
-18
-19
-20
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
-selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-5
-
-784.106.12
-
-Art. 6b21
-
-Télécommunications
+Art. 6b23
 
 Concessions pour services de radiocommunication sur ondes courtes
 
@@ -361,8 +377,23 @@ Les émoluments perçus dans le cadre de l’octroi de concessions au plus offra
 sens de l’article 39, 3e alinéa, LTC ne couvrent pas la surveillance, la modification et
 l’annulation des concessions, ni la gestion et le contrôle technique du spectre des
 fréquences et des positions orbitales des satellites.
-Art. 8 et 922
-Art. 9a23
+
+22
+23
+
+6
+
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
+selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
+selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+784.106.12
+
+Emoluments
+
+Art. 8 et 924
+Art. 9a25
 
 Chapitre 3
 Utilisation des fréquences sans fourniture de services de
@@ -376,7 +407,7 @@ sur le Rhin et installations de radiolocalisation à bord de bateaux
 servant à la navigation intérieure
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
-L’émolument à payer pour la modification de la concession est de 25 francs.24
+L’émolument à payer pour la modification de la concession est de 25 francs.26
 2
 
 L’émolument mensuel est de 6 francs.
@@ -386,33 +417,14 @@ L’émolument mensuel est de 6 francs.
 Pour le contrôle et le contrôle ultérieur d’une installation de radiocommunication
 servant à la navigation rhénane, le concessionnaire doit s’acquitter d’un émolument
 de 250 francs.
-21
-22
-23
-24
-
-6
-
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
-selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Abrogés par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Abrogé par le
-ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-
-784.106.12
-
-Emoluments
-
 Art. 11
 
 Installations de recherche de personnes
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.25
-2 L’émolument mensuel s’élève à 3 francs.26
+L’émolument à payer pour la modification de la concession est de 25 francs.27
+2 L’émolument mensuel s’élève à 3 francs.28
 
 Art. 12
 1
@@ -420,8 +432,16 @@ Art. 12
 Autres concessions de radiocommunication à usage professionnel
 
 L’émolument unique à payer lors de l’octroi de la concession s’élève à:
-a.27 200 francs pour les installations de radiocommunication prévues pour
+a.29 200 francs pour les installations de radiocommunication prévues pour
 l’utilisation sur des fréquences exclusives;
+
+24
+25
+26
+27
+28
+29
+
 b.
 
 150 francs pour les installations de radiocommunication prévues pour
@@ -431,17 +451,32 @@ c.
 
 50 francs pour les installations de radiocommunication prévues pour
 l’utilisation sur des fréquences collectives.
+Abrogés par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Abrogé par le
+ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+7
+
+784.106.12
+
+Télécommunications
 
 1bis L’émolument à payer pour la modification de la concession s’élève à la moitié de
 l’émolument unique mentionné à l’al. 1. Si la concession porte sur une liaison par
 faisceaux hertziens (duplex ou simplex), l’émolument dû s’élève au montant de
-l’émolument unique mentionné à l’al. 1.28
+l’émolument unique mentionné à l’al. 1.30
 2
 
 Si une installation de radiocommunication au sens du 1er alinéa doit être utilisée
 sur des fréquences de différentes classes, l’émolument plus élevé est applicable.
 
-3 L’émolument mensuel pour une installation de radiocommunication émettriceréceptrice s’élève, sous réserve des émoluments prévus à l’al. 7:
+3 L’émolument mensuel pour une installation de radiocommunication émettrice-réceptrice s’élève, sous réserve des émoluments prévus à l’al. 7:
 
 a.
 
@@ -453,55 +488,44 @@ b.
 
 c.
 
-à 2 francs (zone locale) et à 3 francs (zone interurbaine) par installation exploitée dans la classe de fréquences 3.29
+à 2 francs (zone locale) et à 3 francs (zone interurbaine) par installation exploitée dans la classe de fréquences 3.31
 
 4 L’émolument pour un émetteur ou un récepteur seul s’élève à la moitié des émo-
 
-luments prévus l’al. 3.30
+luments prévus l’al. 3.32
 5 Les émoluments prévus à l’al. 3 pour le trafic local et le trafic interurbain se distinguent de la manière suivante en fonction de la puissance apparente rayonnée (ERP)
 de l’émetteur:
 
 a.
 
-25
-26
-27
-28
-29
-30
-
 zone locale: les fréquences jusqu’à 400 MHz avec une ERP supérieure à
 0,25 watt mais inférieure ou égale à 2,5 watts, de même que les fréquences
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
-selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-7
-
-784.106.12
-
-Télécommunications
-
 supérieures à 400 MHz avec une ERP supérieure à 0,25 watt mais inférieure
 ou égale à 25 watts;
+
 b.
 
 zone interurbaine: les fréquences jusqu’à 400 MHz avec une ERP de plus de
 2,5 watts et les fréquences supérieures à 400 MHz avec une ERP de plus de
-25 watts.31
+25 watts.33
 
 6 Pour une installation de radiocommunication ayant une ERP de 0,25 watt au plus,
 
 le concessionnaire acquitte la moitié du montant des émoluments dus pour le trafic
-local.32
+local.34
 7 L’émolument mensuel pour une liaison par faisceaux hertziens (duplex ou sim-
 
 plex) s’élève:
+
+30
+31
+32
+33
+34
+35
+
+8
+
 a.
 
 à 40 francs par liaison appartenant à la classe de fréquences 1;
@@ -512,19 +536,31 @@ b.
 
 c.
 
-à 10 francs par liaison appartenant à la classe de fréquences 3.33
+à 10 francs par liaison appartenant à la classe de fréquences 3.35
 
-Art. 13 et 1434
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Nouvelle teneur
+selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+784.106.12
+
+Emoluments
+
+Art. 13 et 1436
 Art. 15
 
 Concessions de radiocommunication à usage professionnel
 de durée limitée
 
 1
-
 Les redevances perçues pour une concession de radiocommunication à usage professionnel d’une durée ne dépassant pas dix jours s’élèvent à un tiers du montant des
 redevances ordinaires.
 2
+
 Les redevances perçues pour une concession de radiocommunication à usage professionnel d’une durée ne dépassant pas 20 jours s’élèvent aux deux tiers du montant des redevances ordinaires.
 3
 
@@ -540,29 +576,10 @@ Concessions de radioamateur
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.35
+L’émolument à payer pour la modification de la concession est de 25 francs.37
 2
 
 L’émolument mensuel s’élève à 8 francs.
-
-31
-32
-33
-34
-35
-
-8
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Abrogés par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-
-784.106.12
-
-Emoluments
 
 3
 
@@ -573,25 +590,46 @@ Concessions d’essai de radiocommunication
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 150 francs.
 
-L’émolument à payer pour la modification de la concession est de 75 francs.36
+L’émolument à payer pour la modification de la concession est de 75 francs.38
 2
 
-L’émolument mensuel s’élève à 16 francs.37
+L’émolument mensuel s’élève à 16 francs.39
 
 3
 
 Pour une concession d’essai de radiocommunication octroyée aux fins d’évaluation
 d’éventuels services de télécommunication au sens de l’article 32, 3e alinéa, de
-l’ordonnance du 6 octobre 199738 sur la gestion des fréquences et les concessions de
+l’ordonnance du 6 octobre 199740 sur la gestion des fréquences et les concessions de
 radiocommunication (OGC), le mode de calcul des redevances de la concession de
 services en question s’applique.
+
+36
+37
+38
+39
+40
+
+Abrogés par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+RS 784.102.1
+
+9
+
+784.106.12
+
 Art. 18
+
+Télécommunications
 
 Concessions de radiocommunication pour des présentations
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.39
+L’émolument à payer pour la modification de la concession est de 25 francs.41
 2
 
 L’émolument mensuel s’élève à 6 francs.
@@ -602,7 +640,7 @@ Concessions de radiocommunication à usage général
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 30 francs.
 
-L’émolument à payer pour la modification de la concession est de 20 francs.40
+L’émolument à payer pour la modification de la concession est de 20 francs.42
 2
 
 L’émolument mensuel s’élève à 5 francs.
@@ -611,21 +649,13 @@ Chapitre 4
 
 Ressources d’adressage
 
-Art. 19a41
+Art. 19a43
 
 Assujettissement
 
 1 L’assujettissement au paiement de l’émolument prend fin le dernier jour du mois
 
 où:
-
-36
-37
-38
-39
-40
-41
-
 a.
 
 une décision de révocation d’une attribution de ressources d’adressage est
@@ -635,28 +665,44 @@ b.
 
 des ressources d’adressage ont été restituées volontairement par leur titulaire.
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-RS 784.102.1
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-9
-
-784.106.12
-
-Télécommunications
-
 2 Les émoluments périodiques perçus à l’avance sur une base annuelle ne sont pas
 
 remboursés en cas de révocation des ressources d’adressage au sens de l’art. 11,
 al. 1, let. b, c et d, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
-dans le domaine des télécommunications42.
-Art. 2043
+dans le domaine des télécommunications44.
+Art. 19b45
+
+Réattribution immédiate de ressources d’adressage
+
+Pour la réattribution immédiate de ressources d’adressage dans des cas exceptionnels au sens de l’art. 7, al. 2, de l’ordonnance du 6 octobre 1997 sur les ressources
+d’adressage dans le domaine des télécommunications46, l’office perçoit auprès du
+requérant, si les émoluments d’attribution de ressources d’adressage, calculés conformément aux dispositions du présent chapitre, s’avèrent excessifs, un émolument
+calculé en fonction du temps consacré, à raison de 260 francs par heure.
+
+41
+42
+43
+44
+45
+46
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+RS 784.104
+Introduit par le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+RS 784.104
+
+784.106.12
+
+Emoluments
+
+Art. 2047
 
 Indicatifs
 
@@ -670,7 +716,7 @@ de 600 francs.
 3 Pour la révocation d’un indicatif, il perçoit auprès du titulaire un émolument cal-
 
 culé fonction du temps consacré, à raison de 260 francs par heure.
-Art. 2144
+Art. 2148
 
 Blocs de numéros
 
@@ -689,10 +735,9 @@ b.
 
 de 200 francs par bloc de 10 000 numéros.
 
-3 Pour la révocation d’un bloc de numéros, il perçoit auprès du titulaire un émolu-
+3 Pour la révocation d’un bloc de numéros, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.
 
-ment calculé en fonction du temps consacré, à raison de 260 francs par heure.
-Art. 21a45
+Art. 21a49
 
 Numéros d’appel individuels
 
@@ -701,27 +746,10 @@ Numéros d’appel individuels
 rant un émolument de 60 francs.
 2 Pour la gestion d’un numéro d’appel individuel, il perçoit auprès du titulaire un
 émolument annuel de 12 francs.
-3 Pour la révocation d’un numéro d’appel individuel, il perçoit auprès du titulaire un
+3 Pour la révocation d’un numéro d'appel individuel, il perçoit auprès du titulaire un
+
 émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.
-
-42
-43
-44
-45
-
-10
-
-RS 784.104
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100). Nouvelle
-teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-784.106.12
-
-Emoluments
-
-Art. 2246
+Art. 2250
 
 Numéros courts
 
@@ -734,7 +762,25 @@ nuel de 1500 francs.
 3 Pour la révocation d’un numéro court, il perçoit auprès du titulaire un émolument
 
 calculé en fonction du temps consacré, à raison de 260 francs par heure.
-Art. 22a47
+
+47
+48
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100). Nouvelle
+teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+11
+
+784.106.12
+
+Art. 22a51
+
+Télécommunications
 
 Codes CS
 
@@ -744,17 +790,19 @@ d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 2
 par heure.
 2 Pour la gestion d’un code CS, il perçoit auprès du titulaire un émolument annuel
 de 750 francs.
+3 Pour la révocation d’un code CS, il perçoit auprès du titulaire un émolument cal-
 
-Art. 2348
+culé en fonction du temps consacré, à raison de 260 francs par heure.52
+Art. 2353
 
-DNIC49
+DNIC54
 
 1 Pour l’attribution d’un dixième de DNIC, l’office perçoit auprès du requérant un
 émolument calculé en fonction du temps consacré, à raison de 260 francs par
-heure.50
+heure.55
 2 Pour la gestion d’un dixième de DNIC, il perçoit annuellement auprès du titulaire
 un émolument de 1000 francs.
-3 Pour la révocation d’un dixième de DNIC, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.51
+3 Pour la révocation d’un dixième de DNIC, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.56
 
 Art. 24
 
@@ -763,7 +811,7 @@ Noms d’ADMD
 1 Pour l’attribution d’un nom d’ADMD, l’office perçoit auprès du requérant un
 
 émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
-de 260 francs par heure.52
+de 260 francs par heure.57
 2
 
 Pour la gestion d’un nom d’ADMD, il perçoit annuellement auprès du titulaire un
@@ -771,42 +819,46 @@ Pour la gestion d’un nom d’ADMD, il perçoit annuellement auprès du titulai
 
 3 Pour la révocation d’un nom d’ADMD, il perçoit auprès du titulaire un émolument
 
-calculé en fonction du temps consacré, à raison de 260 francs par heure.53
-46
-47
-48
-49
-
-50
-51
-52
-53
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er
-fév. 1999 (RO 1999 386).
-Les termes et abréviations utilisés dans le présent chapitre sont explicités dans l’annexe
-de l’O du 6 oct. 1997 sur les ressources d’adressage dans le domaine des télécommunications (RS 784.104).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-11
-
-784.106.12
-
+calculé en fonction du temps consacré, à raison de 260 francs par heure.58
 Art. 25
-
-Télécommunications
 
 Noms de PRMD
 
 1 Pour l’attribution d’un nom de PRMD, l’office perçoit auprès du requérant un
 
 émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
-de 260 francs par heure.54
+de 260 francs par heure.59
+51
+52
+53
+54
+
+55
+56
+57
+58
+59
+
+12
+
+Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Les termes et abréviations utilisés dans le présent chapitre sont explicités dans l’annexe
+de l’O du 6 oct. 1997 sur les ressources d’adressage dans le domaine des
+télécommunications (RS 784.104).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+784.106.12
+
+Emoluments
+
 2
 
 Pour la gestion d’un nom de PRMD, il perçoit annuellement auprès du titulaire un
@@ -814,7 +866,7 @@ Pour la gestion d’un nom de PRMD, il perçoit annuellement auprès du titulair
 
 3 Pour la révocation d’un nom de PRMD, il perçoit auprès du titulaire un émolument
 
-calculé en fonction du temps consacré, à raison de 260 francs par heure.55
+calculé en fonction du temps consacré, à raison de 260 francs par heure.60
 Art. 26
 
 Noms de RDN
@@ -822,14 +874,14 @@ Noms de RDN
 1 Pour l’attribution d’un nom de RDN, l’office perçoit auprès du requérant un émo-
 
 lument d’au moins 520 francs, calculé en fonction du temps consacré, à raison de
-260 francs par heure.56
+260 francs par heure.61
 2
 Pour la gestion d’un nom de RDN, il perçoit annuellement auprès du titulaire un
 émolument de 100 francs.
 
 3 Pour la révocation d’un nom de RDN, il perçoit auprès du titulaire un émolument
 
-calculé en fonction du temps consacré, à raison de 260 francs par heure.57
+calculé en fonction du temps consacré, à raison de 260 francs par heure.62
 Art. 27
 
 Adresses NSAP
@@ -837,15 +889,15 @@ Adresses NSAP
 1 Pour l’attribution d’une adresse NSAP, l’office perçoit auprès du requérant un
 
 émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
-de 260 francs par heure.58
+de 260 francs par heure.63
 2
 
 Pour la gestion d’une adresse NSAP, il perçoit annuellement auprès du titulaire un
 émolument de 100 francs.
 
-3 Pour la révocation d’une adresse NSAP, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.59
+3 Pour la révocation d’une adresse NSAP, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.64
 
-Art. 2860
+Art. 2865
 
 Codes ICD
 
@@ -855,44 +907,43 @@ ment calculé en fonction du temps consacré, à raison de 260 francs par heure.
 2 Pour la révocation d’un code ICD, il perçoit auprès du titulaire un émolument cal-
 
 culé en fonction du temps consacré, à raison de 260 francs par heure.
-
-54
-55
-56
-57
-58
-59
-60
-
-12
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-784.106.12
-
-Emoluments
-
 Art. 29
 
 Identificateurs d’objet
 
 1 Pour l’attribution d’un identificateur d’objet, l’office perçoit auprès du requérant
 
-un émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 260 francs par heure.61
+un émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 260 francs par heure.66
 2
 Pour la gestion d’un identificateur d’objet, il perçoit annuellement auprès du titulaire un émolument de 100 francs.
+
+60
+61
+62
+63
+64
+65
+66
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+13
+
+784.106.12
+
+Télécommunications
 
 3 Pour la révocation d’un identificateur d’objet, il perçoit auprès du titulaire un
 
 émolument calculé en fonction du temps consacré, à raison de 260 francs par
-heure.62
-Art. 3063
+heure.67
+Art. 3068
 
 Codes IIN
 
@@ -902,7 +953,7 @@ ment d’au moins 520 francs, calculé en fonction du temps consacré, à raison
 francs par heure.
 2 Pour la révocation d’un code IIN, il perçoit auprès du titulaire un émolument calculé fonction du temps consacré, à raison de 260 francs par heure.
 
-Art. 3164
+Art. 3169
 
 Codes ISPC
 
@@ -923,77 +974,22 @@ Codes NSPC
 1 Pour l’attribution d’un code NSPC, l’office perçoit auprès du requérant un émolu-
 
 ment d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 260
-francs par heure.65
+francs par heure.70
 2
 
 Pour la gestion d’un code NSPC, il perçoit annuellement auprès du titulaire un
 émolument de 100 francs.
 3 Pour la révocation d’un code NSPC, il perçoit auprès du titulaire un émolument
 
-calculé en fonction du temps consacré, à raison de 260 francs par heure.66
-
-61
-62
-63
-64
-65
-66
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-13
-
-784.106.12
-
-Art. 32a67
-
-Télécommunications
+calculé en fonction du temps consacré, à raison de 260 francs par heure.71
+Art. 32a72
 
 MNC
 
 1 Pour l’attribution d’un MNC, l’office perçoit auprès du requérant un émolument
 
 d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 260 francs
-par heure.68
-2 Pour la gestion d’un MNC, il perçoit annuellement auprès du titulaire un émolument de 100 francs.
-3 Pour la révocation d’un MNC, il perçoit auprès du titulaire un émolument calculé
-
-en fonction du temps consacré, à raison de 260 francs par heure.69
-Art. 32b70
-
-Code de verrouillage CUG
-
-1 Pour l’attribution d’un seizième de code de verrouillage CUG, l’office perçoit au-
-
-près du requérant un émolument d’au moins 520 francs, calculé en fonction du
-temps consacré, à raison de 260 francs par heure.71
-2 Pour la gestion d’un seizième de code de verrouillage CUG, il perçoit annuelle-
-
-ment auprès du titulaire un émolument de 100 francs.
-3 Pour la révocation d’un seizième de code de verrouillage CUG, il perçoit auprès du
-titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs
-par heure.72
-
-Art. 33
-
-Codes de prestataire
-
-1 Pour l’attribution d’un code de prestataire, l’office perçoit auprès du requérant un
-
-émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
-de 260 francs par heure.73
-2
-Pour la gestion d’un code de prestataire, il perçoit annuellement auprès du titulaire
-un émolument de 100 francs.
-
-3 Pour la révocation d’un code de prestataire, il perçoit auprès du titulaire un émo-
-
-lument calculé en fonction du temps consacré, à raison de 260 francs par heure.74
+par heure.73
 
 67
 68
@@ -1002,42 +998,110 @@ lument calculé en fonction du temps consacré, à raison de 260 francs par heur
 71
 72
 73
-74
 
 14
 
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er fév.
-1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le 1er fév.
-1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 784.106.12
 
 Emoluments
 
-Art. 3475
+2 Pour la gestion d’un MNC, il perçoit annuellement auprès du titulaire un émolument de 100 francs.
+3 Pour la révocation d’un MNC, il perçoit auprès du titulaire un émolument calculé
+
+en fonction du temps consacré, à raison de 260 francs par heure.74
+Art. 32b75
+
+Code de verrouillage CUG
+
+1 Pour l’attribution d’un seizième de code de verrouillage CUG, l’office perçoit au-
+
+près du requérant un émolument d’au moins 520 francs, calculé en fonction du
+temps consacré, à raison de 260 francs par heure.76
+2 Pour la gestion d’un seizième de code de verrouillage CUG, il perçoit annuellement auprès du titulaire un émolument de 100 francs.
+3 Pour la révocation d’un seizième de code de verrouillage CUG, il perçoit auprès du
+titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs
+par heure.77
+
+Art. 32c78
+
+T-MNC
+
+1 Pour l’attribution d’un T-MNC, l’office perçoit auprès du requérant un émolument
+
+d’au moins 520 francs, calculé en fonction du temps consacré, à raison de 260 francs
+par heure.
+2 Pour la gestion d’un T-MNC, il perçoit annuellement auprès du titulaire un émo-
+
+lument de 100 francs.
+3 Pour la révocation d’un T-MNC, il perçoit auprès du titulaire un émolument cal-
+
+culé en fonction du temps consacré, à raison de 260 francs par heure.
+Art. 33
+
+Codes de prestataire
+
+1 Pour l’attribution d’un code de prestataire, l’office perçoit auprès du requérant un
+
+émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
+de 260 francs par heure.79
+2
+
+Pour la gestion d’un code de prestataire, il perçoit annuellement auprès du titulaire
+un émolument de 100 francs.
+3 Pour la révocation d’un code de prestataire, il perçoit auprès du titulaire un émo-
+
+lument calculé en fonction du temps consacré, à raison de 260 francs par heure.80
+
+74
+75
+76
+77
+78
+79
+80
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l'O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+15
+
+784.106.12
+
+Art. 3481
+
+Télécommunications
 
 Code d’exploitant
 
 1 Pour l’attribution d’un code d’exploitant, l’office perçoit auprès du requérant un
 
 émolument d’au moins 520 francs, calculé en fonction du temps consacré, à raison
-de 260 francs par heure.76
+de 260 francs par heure.82
 2 Pour la gestion d’un code d’exploitant, il perçoit auprès du titulaire un émolument
 annuel de 100 francs.
-3 Pour la révocation d’un code d’exploitant, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.77
+3 Pour la révocation d’un code d’exploitant, il perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à raison de 260 francs par heure.83
 
 Chapitre 5
 
 Installations de télécommunication
 
-Art. 3578
+Art. 3584
 
 Homologation d’installations de télécommunication
 
@@ -1053,7 +1117,7 @@ raison de 240 francs par heure.
 
 perçoit auprès du titulaire un émolument calculé en fonction du temps consacré, à
 raison de 240 francs par heure.
-Art. 3679
+Art. 3685
 
 Notification des installations de radiocommunication
 
@@ -1065,32 +1129,32 @@ Modification de la caractérisation
 
 Pour la modification de la caractérisation d’installations de télécommunication homologuées, l’office perçoit auprès du titulaire du certificat d’homologation un émolument de 250 francs.
 
-75
-76
-77
-78
-79
+81
+82
+83
+84
+85
+
+16
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-15
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 784.106.12
 
-Art. 3880
+Emoluments
 
-Télécommunications
+Art. 3886
 
 Autorisation d’essai
 
 Pour l’autorisation de mettre en place et d’exploiter une installation filaire à des fins
 d’essai technique, l’office perçoit auprès du requérant un émolument d’au moins
 120 francs, calculé en fonction du temps consacré, à raison de 240 francs par heure.
-Art. 3981
+Art. 3987
 
 Annonce d’expositions
 
@@ -1098,13 +1162,13 @@ Pour l’enregistrement de l’annonce d’une exposition spécialisée lors de 
 installations terminales de télécommunication filaires font l’objet de démonstrations,
 l’office perçoit auprès de l’organisateur de l’exposition un émolument d’au moins
 120 francs, calculé en fonction du temps consacré, à raison de 240 francs par heure.
-Art. 4082
+Art. 4088
 
 Expertises en vue de déterminer la conformité d’installations de télécommunication
 
 Pour une expertise en vue de déterminer la conformité d’une installation de télécommunication, l’office perçoit auprès du requérant un émolument d’au moins 480
 francs, calculé en fonction du temps consacré, à raison de 240 francs par heure.
-Art. 4183
+Art. 4189
 
 Contrôle ultérieur
 
@@ -1118,7 +1182,7 @@ pas conforme, il perçoit auprès de la personne contrôlée un émolument d’a
 480 francs, calculé en fonction du temps consacré, à raison de 240 francs par heure,
 pour l’examen de la conformité et la décision de non-conformité. L’art. 45b est réservé.
 
-Art. 4284
+Art. 4290
 
 Décision en vue de mettre fin à des perturbations
 
@@ -1126,53 +1190,53 @@ Pour une décision rendue en vue de mettre fin aux perturbations des télécommu
 l’installation de télécommunication qui est à l’origine de la perturbation un émolument d’au moins 560 francs, calculé en fonction du temps consacré, à raison de 280
 francs par heure.
 
-80
-81
-82
-83
-84
+86
+87
+88
+89
+90
 
-16
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
+17
 
 784.106.12
 
-Emoluments
+Art. 4391
 
-Art. 4385
+Télécommunications
 
 Participation à l’évaluation d’organismes accrédités
 
 Pour les activités d’expertise dans le cadre d’une évaluation, l’office perçoit auprès
 du Service d’accréditation suisse un émolument calculé en fonction du temps consacré, à raison de 240 francs par heure.
-Art. 4486
+Art. 4492
 
 Détermination des séries d’essais radio essentielles
 
 Pour la détermination des séries d’essais radio essentielles dans le cadre de la procédure du contrôle interne de la fabrication plus essais spécifiques, l’office perçoit auprès du requérant un émolument calculé en fonction du temps consacré, à raison de
 240 francs par heure.
-Art. 44a87
+Art. 44a93
 
 Examen du dossier de construction technique
 
 Pour l’examen du dossier de construction technique, l’office perçoit auprès du requérant un émolument calculé en fonction du temps consacré, à raison de 240 francs
 par heure.
-Art. 4588
+Art. 4594
 
 Certificat d’assurance qualité complète
 
 Pour la délivrance d’un certificat d’assurance qualité complète, l’office perçoit auprès du requérant un émolument calculé en fonction du temps consacré, à raison de
 240 francs par heure.
 
-Chapitre 5a:89 Renseignements et autres actes administratifs
-Art. 45a90
+Chapitre 5a:95 Renseignements et autres actes administratifs
+Art. 45a96
 
-Renseignements et autres prestations de l'office
+Renseignements et autres prestations de l’office
 
 1 L’office peut percevoir des émoluments calculés en fonction du temps consacré, à
 
@@ -1196,26 +1260,26 @@ l’éventuel surcroît de travail en relation avec l’art. 59 LTC.
 
 2 Si les renseignements nécessitent beaucoup de ressources, l’office informe au préalable le requérant du montant approximatif de l’émolument à payer.
 
-85
-86
-87
-88
-89
-90
+91
+92
+93
+94
+95
+96
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
+18
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100). Nouvelle
-teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
+teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-17
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 784.106.12
 
-Télécommunications
+Emoluments
 
 3 Si l’émolument est à la charge de plusieurs personnes, elles en répondent solidai-
 
@@ -1224,7 +1288,7 @@ rement.
 
 munes sont exonérées du paiement de l’émolument visé à l’al. 1 si la prestation est
 destinée à leur propre usage.
-Art. 45b91
+Art. 45b97
 
 Mesures et sanctions administratives
 
@@ -1249,11 +1313,11 @@ Il fixe le montant des redevances pour:
 a.
 
 la consultation des accords et des décisions en matière d’interconnexion (art.
-42, 2e al., de l’ordonnance du 6 octobre 199792 sur les services de télécommunication);
+42, 2e al., de l’ordonnance du 6 octobre 199798 sur les services de télécommunication);
 
 b.
 
-les frais de recherche en vue de découvrir l’origine de perturbations des télécommunications ou de la radiodiffusion (art. 16, 2e al., OGC93);
+les frais de recherche en vue de découvrir l’origine de perturbations des télécommunications ou de la radiodiffusion (art. 16, 2e al., OGC99);
 
 c.
 
@@ -1263,7 +1327,7 @@ d.
 
 les frais encourus lorsque le concessionnaire ne fournit pas les indications
 nécessaires au calcul des redevances requises (art. 3, 2e al., de l’O du 6 oct.
-199794 sur les redevances dans le domaine des télécommunications);
+1997100 sur les redevances dans le domaine des télécommunications);
 
 e.
 
@@ -1273,28 +1337,28 @@ Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFTCE du 17 septembre 199395 sur les installations d’usagers est
+L’ordonnance du DFTCE du 17 septembre 1993101 sur les installations d’usagers est
 abrogée.
 
-91
-92
-93
-94
-95
+97
+98
+99
+100
+101
 
-18
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 RS 784.101.1
 RS 784.102.1
 RS 784.106
 [RO 1993 2796, 1995 5504]
 
+19
+
 784.106.12
 
-Emoluments
-
 Art. 48
+
+Télécommunications
 
 Dispositions transitoires
 
@@ -1308,10 +1372,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-19
-
-784.106.12
-
 20
-
-Télécommunications
