@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000201-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.81
 
 (Schwerverkehrsabgabegesetz, SVAG)
-vom 19. Dezember 1997 (Stand am 25. Januar 2000)
+vom 19. Dezember 1997 (Stand am 9. Mai 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies, 36quater, 36sexies der Bundesverfassung und
@@ -59,8 +59,8 @@ Die Abgabe wird auf den im In- und Ausland immatrikulierten (in- und ausländisc
 
 AS 2000 98
 [BS 1 3; AS 1971 905, 1994 1096 1101, 1999 741]. Den genannten Bestimmungen
-entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 3 der BV vom 18. April 1999 (SR
-101).
+entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 3 der BV vom 18. April 1999
+(SR 101).
 2
 BBl 1996 V 521
 1
@@ -86,9 +86,9 @@ Art. 5
 
 Abgabepflichtige Personen
 
-1 Abgabepflichtig ist der Halter oder die Halterin, bei ausländischen Fahrzeugen
+1 Abgabepflichtig ist der Halter oder die Halterin, bei ausländischen Fahrzeugen zu-
 
-zusätzlich der Fahrzeugführer oder die Fahrzeugführerin.
+sätzlich der Fahrzeugführer oder die Fahrzeugführerin.
 2 Der Bundesrat kann weitere Personen als solidarisch haftbar erklären.
 
 3. Abschnitt: Bemessungsgrundlage der Abgabe
@@ -103,7 +103,6 @@ ges und den gefahrenen Kilometern.
 
 Bei Fahrzeugkombinationen kann das höchstzulässige Gesamtzugsgewicht des
 Zugfahrzeuges als Bemessungsgrundlage der Abgabe herangezogen werden.
-
 3 Zusätzlich kann die Abgabe emissions- oder verbrauchsabhängig erhoben werden.
 
 Art. 7
@@ -114,11 +113,9 @@ Kostendeckung
 
 der Allgemeinheit nicht übersteigen.
 2 Die Kosten zulasten der Allgemeinheit umfassen den Saldo der externen Kosten
-
 und Nutzen von gemeinwirtschaftlichen Leistungen des Schwerverkehrs.
-3 Die Berechnung der externen Kosten und Nutzen des Schwerverkehrs wird peri-
+3 Die Berechnung der externen Kosten und Nutzen des Schwerverkehrs wird periodisch nachgeführt. Sie muss dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen.
 
-odisch nachgeführt. Sie muss dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen.
 Art. 8
 
 Tarif
@@ -157,8 +154,7 @@ differenzieren. Er kann den höchstzulässigen Abgabesatz nach Absatz 1 ab 1. Ja
 Bundesrat:
 a.
 
-die Berechnungen über die ungedeckten Wegekosten sowie die externen
-Kosten und Nutzen des Schwerverkehrs;
+die Berechnungen über die ungedeckten Wegekosten sowie die externen Kosten und Nutzen des Schwerverkehrs;
 
 b.
 
@@ -166,8 +162,7 @@ die Belastung der Volkswirtschaft;
 
 c.
 
-die raumordnungspolitischen Effekte und die Auswirkungen auf die Güterversorgung in von der Bahn nicht oder nur unzureichend erschlossenen
-Gegenden;
+die raumordnungspolitischen Effekte und die Auswirkungen auf die Güterversorgung in von der Bahn nicht oder nur unzureichend erschlossenen Gegenden;
 
 d.
 
@@ -175,8 +170,7 @@ die Zielsetzung, die Wettbewerbsfähigkeit der Bahn zu fördern;
 
 e.
 
-die Auswirkungen der Abgabe auf den allfälligen Umwegverkehr über
-benachbarte ausländische Strassen.
+die Auswirkungen der Abgabe auf den allfälligen Umwegverkehr über benachbarte ausländische Strassen.
 
 Art. 9
 
@@ -187,9 +181,7 @@ Pauschalierung als Ausnahme
 unverhältnismässigen Aufwand erfordert, kann diese in begründeten Fällen pauschal
 erhoben werden. Der Ertrag der Abgabe darf dadurch nicht geschmälert werden und
 es dürfen keine Wettbewerbsverzerrungen entstehen.
-2 Der Bundesrat regelt die Einzelheiten über die Voraussetzungen und die Ausge-
-
-staltung der Pauschalierung.
+2 Der Bundesrat regelt die Einzelheiten über die Voraussetzungen und die Ausgestaltung der Pauschalierung.
 
 4. Abschnitt: Abgabeerhebung
 Art. 10
@@ -204,9 +196,9 @@ Art. 11
 Ermittlung der abgabepflichtigen Fahrleistung
 
 1 Die abgabepflichtige Person hat bei der Ermittlung der Fahrleistung mitzuwirken.
-2 Der Bundesrat kann den Einbau spezieller Geräte oder andere Hilfsmittel zur
+2 Der Bundesrat kann den Einbau spezieller Geräte oder andere Hilfsmittel zur fäl-
 
-fälschungssicheren Erfassung der Fahrleistung vorschreiben. Die einzubauenden
+schungssicheren Erfassung der Fahrleistung vorschreiben. Die einzubauenden Ge-
 
 3
 
@@ -214,10 +206,11 @@ fälschungssicheren Erfassung der Fahrleistung vorschreiben. Die einzubauenden
 
 Steuern
 
-Geräte sollen nach Möglichkeit mit in der EU vorgeschriebenen Geräten interoperabel sein.
+räte sollen nach Möglichkeit mit in der EU vorgeschriebenen Geräten interoperabel
+sein.
 3 Fehlen taugliche Angaben oder Unterlagen, so kann die Abgabe nach Ermessen
-
 veranlagt werden.
+
 Art. 12
 
 Beginn und Ende der Abgabepflicht
@@ -241,16 +234,12 @@ Besondere Verfahrensbestimmungen
 1
 
 Der Bundesrat kann Vorauszahlungen, Sicherheitsleistungen, Sicherungsmassnahmen und vereinfachte Verfahren vorsehen.
+2 Die Artikel 123 und 124 des Zollgesetzes vom 1. Oktober 19253 betreffend Siche-
 
-2
+rungsmassnahmen sind sinngemäss anwendbar.
+3 Die rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren ge-
 
-Die Artikel 123 und 124 des Zollgesetzes vom 1. Oktober 19253 betreffend
-Sicherungsmassnahmen sind sinngemäss anwendbar.
-
-3
-
-Die rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren
-gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes über Schuldbetreibung und Konkurs 4 gleichgestellt.
+richtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes über Schuldbetreibung und Konkurs4 gleichgestellt.
 Art. 15
 
 Verjährung
@@ -260,10 +249,8 @@ Verjährung
 derjahres, in dem sie fällig geworden ist. Längere strafrechtliche Verjährungsfristen
 bleiben vorbehalten.
 2 Die Rückforderung verjährt innerhalb von fünf Jahren nach der Bezahlung der
-
 Nichtschuld.
 3 Die Verjährung wird durch jede Einforderungshandlung und jede Berichtigung
-
 durch die zuständige Behörde unterbrochen; sie steht still, solange die abgabepflichtige Person in der Schweiz nicht betrieben werden kann.
 4 In jedem Fall verjährt die Abgabeforderung nach 15 Jahren.
 
@@ -288,11 +275,8 @@ Amtshilfe und Anzeigepflicht
 seitig in der Erfüllung ihrer Aufgabe; sie erteilen sich gegenseitig die benötigten
 Auskünfte und gewähren einander auf Verlangen Einsicht in amtliche Akten.
 2 Die Polizei- und Steuerbehörden von Bund, Kantonen und Gemeinden erteilen den
-
 mit dem Vollzug dieses Gesetzes betrauten Behörden auf Ersuchen alle erforderlichen Auskünfte.
-3 Verwaltungsorgane des Bundes und der Kantone, die in ihrer dienstlichen Tätig-
-
-keit eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten,
+3 Verwaltungsorgane des Bundes und der Kantone, die in ihrer dienstlichen Tätigkeit eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten,
 sind verpflichtet, sie der für die Veranlagung zuständigen Behörde anzuzeigen.
 4 Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen
 
@@ -320,10 +304,9 @@ Art. 19
 1 Der Reinertrag wird zu einem Drittel als gebundene Ausgabe den Kantonen zuge-
 
 wiesen und verbleibt zu zwei Dritteln beim Bund.
-2 Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der
+2 Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der Ei-
 
-Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung6 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im
-Zusammenhang mit dem Strassenverkehr.
+senbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung6 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 3 Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der
 
 von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
@@ -340,8 +323,8 @@ SR 313.0
 Steuern
 
 4 Bei der Verteilung des Anteils der Kantone nach Absatz 1 sind die besonderen
-
 Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen. Im übrigen berechnet sich die Verteilung der Beiträge an die Kantone nach:
+
 a.
 
 der Länge der dem Motorfahrzeugverkehr geöffneten Strassen;
@@ -365,13 +348,11 @@ Gefährdung oder Hinterziehung der Abgabe
 
 1 Wer die Abgabe vorsätzlich hinterzieht oder gefährdet, sich oder einer anderen
 
-Person sonstwie einen unrechtmässigen Abgabevorteil verschafft oder die
-gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder
+Person sonstwie einen unrechtmässigen Abgabevorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder
 Rückerstattung erwirkt oder in einem Rückerstattungsgesuch unrichtige Angaben
-macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten
-Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung
-beträgt die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe
-oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes7. Die Mindestbusse beträgt 100 Franken.
+macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung beträgt
+die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe oder des
+unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes7. Die Mindestbusse beträgt 100 Franken.
 2 Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden,
 
 so wird er geschätzt.
@@ -422,7 +403,6 @@ angefochten werden.
 innerhalb von 30 Tagen bei der Eidgenössischen Oberzolldirektion angefochten
 werden.
 3 Der Entscheid der Eidgenössischen Oberzolldirektion unterliegt der Beschwerde
-
 an die Eidgenössische Zollrekurskommission.
 4 Im übrigen richtet sich das Beschwerdeverfahren nach den Bestimmungen über die
 
@@ -437,9 +417,8 @@ Aufhebung bisherigen Rechts
 1 Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfas-
 
 sung12 wird, gestützt auf dessen Absatz 8, verzichtet.
-2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199413 wird mit dem
+2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199413 wird mit dem Inkrafttreten des Gesetzes aufgehoben.
 
-Inkrafttreten des Gesetzes aufgehoben.
 Art. 25
 
 Übergangsbestimmung
@@ -471,15 +450,18 @@ SR 741.71
 7
 
 641.81
-
-Inkrafttreten:
-Artikel 11 Absatz 2 wird auf den 1. Februar 2000 in Kraft gesetzt.15
-Die übrigen Artikel treten zu einem späteren Zeitpunkt in Kraft.
+Datum des Inkrafttretens: 1. Januar 200115
+Artikel 11 Absatz 2: 1. Februar 200016
+Artikel 23: 1. April 200017
 
 15
+16
+17
 
 8
 
+Abs. 1 der V vom 6. März 2000 (AS 2000 1169)
 BRB vom 23. Dez. 1999 (AS 2000 105)
+Abs. 2 der V vom 6. März 2000 (AS 2000 1169)
 
 Steuern
