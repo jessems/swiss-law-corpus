@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Reglement vom 14. Dezember 1978 für das Schweizerische Bundesgericht"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20040401-de-pdf-a.pdf"
+version: "2004-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20041125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20041125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ für das Schweizerische Bundesgericht
 
 173.111.1
 
-vom 14. Dezember 1978 (Stand am 11. Mai 2004)
+vom 14. Dezember 1978 (Stand am 1. Februar 2005)
 
 Das Bundesgericht,
 gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember 19431 (OG),
@@ -433,7 +433,7 @@ die Rekurse und Beschwerden nach Artikel 19 des Bundesgesetzes vom
 
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 SR 742.211
-SR 952.831
+[BS 10 396; AS 52 122, 1971 1176, 1996 2929 3494. AS 2004 3403]
 SR 282.11
 SR 281.1
 
@@ -497,7 +497,7 @@ SR 282.11
 Satzende gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 SR 742.211
 Fassung gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
-SR 952.821
+[AS 1961 693, 1972 821. AS 2004 2779]
 Fassung gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 SR 312.0
@@ -737,7 +737,10 @@ Verwaltungskommission und aller mit Aufgaben der Gerichtsverwaltung betrauten
 Kommissionen stehen den Mitgliedern des Gerichts jederzeit zur Einsicht offen.
 
 Fünfter Abschnitt: Bundesgerichtspräsident55
-Art. 2256 Aufgaben
+Art. 2256
+
+Aufgaben
+
 1 Der Präsident führt den Vorsitz im Gesamtgericht und in der Präsidentenkonferenz.
 2 Der Präsident vertritt in Angelegenheiten des Gesamtgerichts sowie im Einverneh-
 
@@ -751,14 +754,12 @@ deren Sitzungen und denjenigen von Fachkommissionen teilzunehmen.
 Sechster Abschnitt: Präsidentenkonferenz57
 Art. 2358
 
-Zusammensetzung
+Zusammensetzung, Abstimmung
 
-Die Präsidentenkonferenz besteht aus den Präsidenten der öffentlichrechtlichen Abteilungen, der beiden Zivilabteilungen und des Kassationshofes.
-Art. 2459
+1 Die Präsidentenkonferenz besteht aus dem Bundesgerichtspräsidenten, den Präsi-
 
-Zuständigkeit
-
-Der Präsidentenkonferenz stehen zu:
+denten der öffentlichrechtlichen Abteilungen, der beiden Zivilabteilungen und des
+Kassationshofes.
 
 53
 54
@@ -766,7 +767,6 @@ Der Präsidentenkonferenz stehen zu:
 56
 57
 58
-59
 
 12
 
@@ -777,13 +777,22 @@ Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
 Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991
 (AS 1991 378).
-Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
-Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
+Fassung gemäss V des BGer vom 25. Nov. 2004 (AS 2005 483).
 
 Reglement für das Bundesgericht
 
 173.111.1
 
+2 Führt der Bundesgerichtspräsident keinen Abteilungsvorsitz, gilt für Abstimmun-
+
+gen folgende Regelung: Stimmen der Bundesgerichtspräsident und der Präsident der
+Abteilung, welcher der Bundesgerichtspräsident angehört, gleich, zählen ihre Stimmen als eine Stimme. Stimmen sie verschieden und sind die Stimmen gleichgeteilt,
+gibt diejenige des Bundesgerichtspräsidenten den Ausschlag.
+Art. 2459
+
+Zuständigkeit
+
+Der Präsidentenkonferenz stehen zu:
 1.
 
 die Zuteilung der Ersatzrichter an die Abteilungen;
@@ -839,25 +848,16 @@ tung der Rechtsprechung direkt berührenden grundsätzlichen Entscheidungen vorg
 und persönlichen Mitarbeiter an die Abteilungen die Zustimmung der Verwaltungskommission ein.
 3 Die Präsidentenkonferenz unterbreitet der Verwaltungskommission und dem Gene-
 
-ralsekretär die gemeinsamen Bedürfnisse der Abteilungen.61 Auf Verlangen der
-Verwaltungskommission entscheidet die Präsidentenkonferenz, welche geeigneten
-Mitglieder und Mitarbeiter die Abteilungen für Aufgaben des ganzen Gerichts zur
+ralsekretär die gemeinsamen Bedürfnisse der Abteilungen.61 Auf Verlangen der Verwaltungskommission entscheidet die Präsidentenkonferenz, welche geeigneten Mitglieder und Mitarbeiter die Abteilungen für Aufgaben des ganzen Gerichts zur
 Verfügung zu stellen haben.
 
-Siebter Abschnitt: Verwaltungskommission62
-Art. 2663 Bestellung
-1 Die Verwaltungskommission besteht aus drei ordentlichen Richtern, die vom Ge-
-
-samtgericht auf zwei Jahre gewählt und in der Regel zweimal wiedergewählt werden, wobei alle zwei Jahre ein neues Mitglied gewählt werden soll.
+59
 60
 61
-62
-63
 
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
-Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
+Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
 
 13
 
@@ -865,6 +865,14 @@ Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 199
 
 Eidgenössische richterliche Behörden
 
+Siebter Abschnitt: Verwaltungskommission62
+Art. 2663
+
+Bestellung
+
+1 Die Verwaltungskommission besteht aus drei ordentlichen Richtern, die vom Ge-
+
+samtgericht auf zwei Jahre gewählt und in der Regel zweimal wiedergewählt werden, wobei alle zwei Jahre ein neues Mitglied gewählt werden soll.
 2 Den Vorsitz führt der vom Gesamtgericht gewählte Präsident, bei seiner Verhinde-
 
 rung das amtsälteste Mitglied. Der Generalsekretär wohnt den Sitzungen mit beratender Stimme bei.64
@@ -888,6 +896,18 @@ Art. 2867
 Zuständigkeit
 
 Die Verwaltungskommission ist insbesondere zuständig für:
+
+62
+63
+64
+65
+66
+67
+68
+69
+
+14
+
 1.
 
 die Genehmigung von Voranschlag und Jahresrechnung sowie die entsprechenden Anträge zuhanden der Bundesversammlung;
@@ -900,6 +920,20 @@ die Genehmigung von Voranschlag und Jahresrechnung sowie die entsprechenden Antr
 
 alle weiteren Verwaltungsgeschäfte, die nicht anderen Gremien, dem Genralsekretär oder anderen Beamten vorbehalten sind oder an sie delegiert werden.
 
+Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
+Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
+Fassung des zweiten Satzes gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
+Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
+Fassung des zweiten Satzes gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
+Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
+Aufgehoben durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001
+(SR 172.220.114).
+Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
+
+Reglement für das Bundesgericht
+
+173.111.1
+
 Achter Abschnitt:70 Kanzlei und wissenschaftliche Dienste
 Art. 2971
 
@@ -908,32 +942,6 @@ Generalsekretär
 1 Der Generalsekretär gewährleistet das Sekretariat des Gesamtgerichts, der Präsi-
 
 dentenkonferenz und der Verwaltungskommission. Er ist der Vorsteher der Gerichtsverwaltung mit Einschluss der wissenschaftlichen und administrativen Dienste.
-
-64
-65
-66
-67
-68
-69
-70
-71
-
-14
-
-Fassung des zweiten Satzes gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
-Fassung des zweiten Satzes gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
-Aufgehoben durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001
-(SR 172.220.114).
-Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
-Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-
-Reglement für das Bundesgericht
-
-173.111.1
-
 2 Er ist insbesondere zuständig für:
 
 1.
@@ -964,12 +972,42 @@ gelegenheiten.79
 
 –
 
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+
 zusammen mit dem Bundesgerichtspräsidenten, soweit die Angelegenheit in
 die Zuständigkeit des Gesamtgerichts bzw. der Präsidentenkonferenz fällt
 oder der Bundesgerichtspräsident das Gericht nach aussen vertritt (Art. 22
 Abs. 2);
 
+Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
+Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
+Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
+Ursprünglich Ziff. 3
+Ursprünglich Ziff. 4
+Ursprünglich Ziff. 5
+Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
+SR 172.220.114
+Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
+Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
+
+15
+
+173.111.1
 –
+
+Eidgenössische richterliche Behörden
 
 zusammen mit dem Präsidenten der Verwaltungskommission, soweit die
 Angelegenheit in ihre Zuständigkeit fällt.
@@ -983,36 +1021,6 @@ Presse
 welche die Aufgaben eines Gerichtsberichterstatters für in der
 Schweiz erscheinende oder niedergelassene Medien ausüben wollen, werden vom
 Generalsekretär auf Gesuch hin für eine bestimmte Dauer akkreditiert.
-
-72
-73
-74
-75
-76
-77
-78
-79
-80
-
-Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
-Ursprünglich Ziff. 3
-Ursprünglich Ziff. 4
-Ursprünglich Ziff. 5
-Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
-SR 172.220.114
-Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
-Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
-Fassung gemäss Ziff. I der V des BGer vom 14. Jan. 1994, in Kraft seit 1. März 1994
-(AS 1994 294).
-
-15
-
-173.111.1
-
-Eidgenössische richterliche Behörden
 
 2 Akkreditierte Journalisten haben Zugang zu den im Gericht für sie aufgelegten In-
 
@@ -1040,10 +1048,7 @@ Rekurskommission besteht aus drei ordentlichen Richtern. Der Bundesgerichtspräs
 
 27. August 200185 setzt sich die Rekurskommission aus den drei Richtern sowie
 zwei vom Personal gewählten Vertretern zusammen.
-3 Die Rekurskommission instruiert und redigiert ihre Entscheidungen ohne Beizug
-
-eines Gerichtsschreibers.
-
+80
 81
 
 82
@@ -1053,6 +1058,8 @@ eines Gerichtsschreibers.
 
 16
 
+Fassung gemäss Ziff. I der V des BGer vom 14. Jan. 1994, in Kraft seit 1. März 1994
+(AS 1994 294).
 Eingefügt durch V des BGer vom 6. Sept. 1990 (AS 1991 378). Fassung gemäss Art. 88
 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in Kraft seit 1. Jan. 2002
 (SR 172.220.114).
@@ -1065,9 +1072,12 @@ SR 172.220.114
 
 Reglement für das Bundesgericht
 
-Art. 3586
-
 173.111.1
+
+3 Die Rekurskommission instruiert und redigiert ihre Entscheidungen ohne Beizug
+
+eines Gerichtsschreibers.
+Art. 3586
 
 Zuständigkeit
 
@@ -1083,8 +1093,12 @@ vom 20. Dezember 196890 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
 Art. 44ff.).
 
 Schlussbestimmungen91
-Art. 3792 Schlussbestimmung des Reglements vom 14. Dezember 1978
+Art. 3792
+
+Schlussbestimmung des Reglements vom 14. Dezember 1978
+
 1 Das Reglement vom 21. Oktober 194493 für das Schweizerische Bundesgericht
+
 wird aufgehoben.
 2 Dieses Reglement tritt am 1. Februar 1979 in Kraft.
 
@@ -1092,7 +1106,9 @@ Art. 3894
 
 Schlussbestimmung der Änderung vom 6. September 199095
 
-1 Die Artikel 10 und 19–26 des Reglements vom 14. Dezember 197896 sowie das Reglement vom 6. Juli 193297 für die Kanzlei des Schweizerischen Bundesgerichts
+1 Die Artikel 10 und 19–26 des Reglements vom 14. Dezember 197896 sowie das Re-
+
+glement vom 6. Juli 193297 für die Kanzlei des Schweizerischen Bundesgerichts
 werden aufgehoben.
 2 Diese Änderung tritt am 1. Januar 1991 in Kraft.
 
