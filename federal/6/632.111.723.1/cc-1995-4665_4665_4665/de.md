@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20030701-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 8. Juli 2003)
+vom 26. Oktober 1995 (Stand am 30. September 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -38,9 +38,9 @@ ex
 2010/2090
 3020
 
-18.50
-27.50b
-241.90b
+25.80
+25.30b
+221.10b
 
 ex 0402. 1000
 ex
@@ -54,12 +54,12 @@ ex
 ex
 9110/9910
 
-355.90
-410.30
-398.80c
-664.50
-142.—
-138.—c
+368.20
+419.50
+419.80c
+676.50
+145.20
+145.30c
 
 Zolltarifnummer
 
@@ -80,24 +80,30 @@ ex
 
 1101. 0029
 
-93.60
+99.50
 
 1102. 1029
 
-93.60
+99.50
 
 1103. 1199
 1919
 
-93.60
-93.60
+99.50
+99.50
 
 ex 1104. 1919
 ex
 2919
+ex
+3089
+ex
+3089
 
-93.60
-93.60
+99.50
+99.50
+88.40e
+58.40f
 
 ex
 
@@ -113,10 +119,12 @@ b
 
 c
 d
+e
+f
 
-1096.10
-755.10
-793.80
+1099.60
+749.60
+794.70
 
 SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
@@ -124,18 +132,20 @@ ex 0401.2010/2090
 ex 0401.3020
 Bei Importverzicht
 Zur Herstellung von Mayonnaise, Salatsaucen oder ähnlichen Produkten
-im Sinne der Art. 114–117 der Lebensmittelverordnung (SR 817.20)
+im Sinne der Art. 114–117 der Lebensmittelverordnung (SR 817.02)
+Für Waren der Tarif-Nr. 1904.10
+Für andere Waren der Kap. 15–22
 
 Ansatz
-3.60
-21.90
+1.40
+1.10
 1.05
 
 AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 19. Juni 2003 (AS 2003 1880).
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2003 (AS 2003 3487).
 
 1
 
@@ -145,16 +155,12 @@ Schweizerischer Zolltarif
 
 Zolltarifnummera
 
+g
+h
+
 Ansatz je 100 kg
 Eigengewicht
 Fr.
-
-ex 1104. 3089
-ex
-3089
-
-87.80e
-59.30f
 
 1701. 1100
 1200
@@ -189,11 +195,6 @@ ex
 61.61g
 53.55g
 42.90g
-
-e
-f
-g
-h
 
 Zolltarifnummer
 
@@ -237,8 +238,6 @@ Fr.
 53.55g
 10.50g
 
-Für Waren der Tarif-Nr. 1904.10
-Für andere Waren der Kap. 15–22
 Für Waren, die zu einem reduzierten Zollansatz eingeführt worden sind, gilt der reduzierte
 Ansatz.
 In Sirupform
@@ -260,6 +259,7 @@ Art. 4
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1995 in Kraft.
+
 3
 
 2
