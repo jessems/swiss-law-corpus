@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (Loi sur la responsabilité, LRCF)"
 short: "LRCF"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20010101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,18 +17,18 @@ des membres de ses autorités et de ses fonctionnaires
 170.32
 
 (Loi sur la responsabilité)
-du 14 mars 1958 (Etat le 5 décembre 2000)
+du 14 mars 1958 (Etat le 22 juillet 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’article 117 de la constitution fédérale1, 2
+vu l’art. 117 de la constitution fédérale1,2
 vu le message du Conseil fédéral du 29 juin 19563,
 arrête:
 
 Chapitre I. Champ d’application
 Art. 1
 1 Les dispositions de la présente loi s’appliquent à toutes les personnes investies
+d’une fonction publique de la Confédération, à savoir:
 
-d’une fonction publique de la Confédération, savoir:
 a.
 
 Les membres du Conseil national et du Conseil des Etats;
@@ -37,11 +37,8 @@ b.
 
 Les membres du Conseil fédéral et le chancelier de la Confédération;
 
-c.
-
-Les membres et les suppléants du Tribunal fédéral et du Tribunal fédéral des
-assurances;
-
+c.4 les membres et les suppléants du Tribunal fédéral et du Tribunal fédéral des
+assurances ainsi que les membres du Tribunal pénal fédéral;
 d.
 
 Les membres et les suppléants des autorités et commissions fédérales indépendantes des tribunaux fédéraux et de l’administration fédérale;
@@ -54,35 +51,38 @@ f.
 
 Toutes les autres personnes, dans la mesure où elles sont chargées directement de tâches de droit public par la Confédération.
 
-2 Sont exceptées les personnes appartenant à l’armée, pour ce qui concerne leur situation militaire et leurs devoirs de service.
-
-Art. 2
-1 Les dispositions concernant les fonctionnaires sont applicables à toutes les person-
-
-nes mentionnées à l’article premier, en tant que la présente loi ne contient pas de
-dispositions spéciales.
+2 Sont exceptées les personnes appartenant à l’armée, pour ce qui concerne leur
+situation militaire et leurs devoirs de service.
 
 RO 1958 1483
 1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l'art. 146 de la cst. du
-18 avril 1999 (RS 101).
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 146 de la
+constitution du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
 1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 3
 FF 1956 I 1420
+4
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
 
 1
 
 170.32
 
-Loi sur la responsabilité
+Serment et responsabilité
 
+Art. 2
+1 Les dispositions concernant les fonctionnaires sont applicables à toutes les person-
+
+nes mentionnées à l’art. 1, en tant que la présente loi ne contient pas de dispositions
+spéciales.
 2 Les membres du Conseil national, du Conseil des Etats et du Conseil fédéral ne
 
 peuvent être poursuivis pour les opinions qu’ils émettent au sein de l’Assemblée
 fédérale ou de ses commissions.
-3 Sont réservées, pour le surplus, les dispositions de la loi fédérale du 26 mars 19344
+3 Sont réservées, pour le surplus, les dispositions de la loi fédérale du 26 mars 19345
 
 sur les garanties politiques et de police en faveur de la Confédération.
 
@@ -95,26 +95,26 @@ naire dans l’exercice de ses fonctions, sans égard à la faute du fonctionnai
 
 latifs spéciaux, la responsabilité de la Confédération est régie par ces dispositions.
 3 Le lésé n’a aucune action envers le fonctionnaire fautif.
-4 Lorsqu’un tiers réclame des dommages-intérêts à la Confédération, celle-ci en informe immédiatement le fonctionnaire contre lequel elle pourrait exercer un droit de
-recours.
+4 Lorsqu’un tiers réclame des dommages-intérêts à la Confédération, celle-ci en
+informe immédiatement le fonctionnaire contre lequel elle pourrait exercer un droit
+de recours.
 
-Art. 45
+Art. 46
 Lorsque la partie lésée a consenti à la lésion ou lorsque des faits dont elle est responsable ont contribué à créer ou à augmenter le dommage, l’autorité compétente peut
 réduire les dommages-intérêts ou même n’en point allouer.
 Art. 5
 1 En cas de mort d’homme, les dommages-intérêts comprennent les frais, notamment
+
 ceux d’inhumation. Si la mort n’est pas survenue immédiatement, ils comprennent
 en particulier les frais de traitement, ainsi que le préjudice dérivant de l’incapacité
 de travail. Lorsque, par suite de la mort, d’autres personnes ont été privées de leur
 soutien, il y a également lieu de les indemniser de cette perte.
 2 En cas de lésions corporelles, la partie qui en est victime a droit au remboursement
-
 des frais et aux dommages-intérêts qui résultent de son incapacité de travail totale ou
 partielle, ainsi que de l’atteinte portée à son avenir économique.
-3 S’il n’est pas possible, lors de la décision, de déterminer avec une certitude suffisante les suites des lésions corporelles, l’autorité compétente a le droit de réserver
 
-4
 5
+6
 
 2
 
@@ -127,17 +127,22 @@ Loi sur la responsabilité
 
 170.32
 
+3 S’il n’est pas possible, lors de la décision, de déterminer avec une certitude suffi-
+
+sante les suites des lésions corporelles, l’autorité compétente a le droit de réserver
 une révision de la décision pendant un délai de deux ans au plus à compter du jour
-où elle a prononcé.6
+où elle a prononcé.7
 Art. 6
-1 Si le fonctionnaire a commis une faute, l’autorité compétente peut, en tenant
+1 Si
+
+le fonctionnaire a commis une faute, l’autorité compétente peut, en tenant
 compte de circonstances particulières, allouer à la victime de lésions corporelles ou,
 en cas de mort d’homme, à la famille, une indemnité équitable à titre de réparation
-morale.7
+morale.8
 2 Celui qui subit une atteinte illicite à sa personnalité a droit, en cas de faute du
 
 fonctionnaire, à une somme d’argent à titre de réparation morale, pour autant que la
-gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement8 9.
+gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement9 10.
 Art. 7
 Lorsque la Confédération répare le dommage, elle a contre le fonctionnaire qui l’a
 causé intentionnellement ou par une négligence grave une action récursoire même
@@ -145,24 +150,22 @@ après la résiliation des rapports de service.
 Art. 8
 Le fonctionnaire répond envers la Confédération du dommage qu’il lui cause directement en violant ses devoirs de service intentionnellement ou par négligence grave.
 Art. 9
-1 Pour le surplus, les dispositions du code des obligations10 sur la formation des
+1 Pour le surplus, les dispositions du code des obligations11 sur la formation des
 
 obligations résultant d’actes illicites sont applicables par analogie aux réclamations
-de la Confédération résultant des articles 7 et 8.
-2 Lorsque plusieurs fonctionnaires ont causé ensemble un dommage, ils ne répon-
-
-dent envers la Confédération, contrairement à l’article 50 du code des obligations11 ,
+de la Confédération résultant des art. 7 et 8.
+2 Lorsque plusieurs fonctionnaires ont causé ensemble un dommage, ils ne répondent envers la Confédération, contrairement à l’art. 50 du code des obligations12,
 que proportionnellement à leurs fautes.
-
-6
 
 7
 
 8
 
 9
+
 10
 11
+12
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
@@ -173,8 +176,8 @@ en vigueur depuis le 1er janv. 1994 (RS 173.51).
 Dans le texte allemand «... und diese nicht anders wiedergutgemacht worden ist» et dans
 le texte italien «... e questa non sia stata riparata in altro modo...» (... et que le préjudice
 subi n’ait pas été réparé autrement...).
-Nouvelle teneur selon le ch. II 2 de la LF du 16 déc. 1983, en vigueur depuis le 1er juillet
-1985 (RO 1984 778 782; FF 1982 II 661).
+Nouvelle teneur selon le ch. II 2 de la LF du 16 déc. 1983, en vigueur depuis le
+1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 RS 220
 RS 220
 
@@ -182,27 +185,26 @@ RS 220
 
 170.32
 
-Loi sur la responsabilité
+Serment et responsabilité
 
-Art. 1012
-1 L’autorité compétente statue sur les réclamations
+Art. 1013
+1 L’autorité compétente statue sur les réclamations de la Confédération qui sont
 
-de la Confédération qui sont
 contestées ou sur celles qui sont dirigées contre elle. La décision peut faire l’objet
 d’un recours auprès de la commission fédérale de recours compétente conformément
-à la loi fédérale du 20 décembre 1968 sur la procédure administrative13 et, en dernière instance, d’un recours de droit administratif auprès du Tribunal fédéral.14
-2 Le Tribunal fédéral statue en instance unique au sens des articles 116 et suivants de
+à la loi fédérale du 20 décembre 1968 sur la procédure administrative14 et, en dernière instance, d’un recours de droit administratif auprès du Tribunal fédéral.15
+2 Le Tribunal fédéral statue en instance unique au sens des art. 116 et suivants de la
+loi fédérale d’organisation judiciaire du 16 décembre 194316 sur les demandes contestées de dommages-intérêts ou d’indemnité à titre de réparation morale résultant de
+l’activité officielle des personnes énumérées à l’art. 1, al. 1, let. a à c. La Confédération peut être actionnée devant le Tribunal fédéral si l’autorité compétente a laissé
+s’écouler trois mois à compter du jour de la réclamation sans la contester ou sans
+prendre position.
 
-la loi fédérale d’organisation judiciaire du 16 décembre 194315 sur les demandes
-contestées de dommages-intérêts ou d’indemnité à titre de réparation morale résultant de l’activité officielle des personnes énumérées à l’article premier, 1er alinéa,
-lettres a à c. La Confédération peut être actionnée devant le Tribunal fédéral si
-l’autorité compétente a laissé s’écouler trois mois à compter du jour de la réclamation sans la contester ou sans prendre position.
 Art. 11
 1 Dans la mesure où la Confédération agit comme sujet du droit privé, sa responsa-
 
 bilité est régie par les dispositions de ce droit.
 2 Dans ces cas, le lésé n’a pas non plus d’action contre le fonctionnaire fautif.
-3 L’action récursoire de la Confédération est régie par les articles 7 et 9.
+3 L’action récursoire de la Confédération est régie par les art. 7 et 9.
 
 Art. 12
 La légalité des décisions, d’arrêtés et de jugements ayant force de chose jugée ne
@@ -211,16 +213,18 @@ peut pas être revue dans une procédure en responsabilité.
 Chapitre III. La responsabilité pénale
 Art. 13
 1 Les prescriptions spéciales du droit fédéral sont applicables à la poursuite pénale
+
 des crimes et délits commis par des fonctionnaires dans l’exercice de leurs fonctions.
-2 Les dispositions du code pénal militaire16 et la loi fédérale du 28 juin 188917 sur
+2 Les dispositions du code pénal militaire17 et la loi fédérale du 28 juin 188918 sur
+
 l’organisation judiciaire et la procédure pénale pour l’armée fédérale sont applicables aux fonctionnaires soumis à la juridiction militaire.
 
-12
 13
 14
 15
 16
 17
+18
 
 4
 
@@ -252,114 +256,115 @@ suspension provisoire du prévenu lorsqu’il s’agit d’un membre d’une aut
 d’un magistrat élu par l’Assemblée fédérale.
 5 Lorsque des circonstances particulières le justifient, le prévenu peut être renvoyé
 
-devant le Tribunal fédéral même si l’infraction ressortit à la juridiction cantonale.
-6 Lorsque l’autorisation est accordée et l’affaire renvoyée devant le Tribunal fédéral,
+devant le Tribunal pénal fédéral même si l’infraction ressortit à la juridiction cantonale.19
+6 Lorsque l’autorisation est accordée et l’affaire renvoyée devant le Tribunal pénal
+fédéral, l’Assemblée fédérale (Chambres réunies) désigne un procureur général
+extraordinaire.20
 
-l’Assemblée fédérale (Chambres réunies) désigne un procureur général extraordinaire.
-Art. 14bis18
+Art. 14bis21
 1 Une autorisation est en particulier nécessaire pour lever le secret postal ou le secret
-
-des télécommunications au sens de l’article 321ter du code pénal19, à l’égard de l’une
-des personnes mentionnées à l’article 14, lorsqu’il s’agit de poursuivre ou de prévenir une infraction.20 L’autorisation sera toujours nécessaire lorsque de telles mesures
-sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec lequel elle est en relation à raison de ses fonctions officielles.
+des télécommunications au sens de l’art. 321ter du code pénal22, à l’égard de l’une
+des personnes mentionnées à l’article 14, lorsqu’il s’agit de poursuivre ou de prévenir une infraction.23 L’autorisation sera toujours nécessaire lorsque de telles mesures
+sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec
+lequel elle est en relation à raison de ses fonctions officielles.
 2 Dans ce cas, une commission formée des présidents et des vice-présidents des deux
 
 conseils statue sur la délivrance ou le refus de l’autorisation. Celle-ci est refusée
 lorsque sa délivrance n’est pas approuvée par trois membres de la commission au
 moins.
 3 Les délibérations et les décisions de la commission sont secrètes.
-4 Les dispositions précédentes sont également applicables lorsque, pour
-
-une première constatation des faits ou pour assurer les preuves, d’autres mesures d’enquête
-ou d’instruction se révèlent nécessaires à l’égard des personnes mentionnées à
-l’article 14. Aussitôt que les mesures autorisées par la commission seront exécutées,
-
-18
 
 19
 20
-
-Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
-postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
-1er juillet 1973 (RO 1973 925 928; FF 1971 II 373 480).
-RS 311.0
-Nouvelle teneur selon le ch. 2 de l’appendice à la LF du 30 avril 1997 sur la poste, en
-vigueur depuis le 1er janv. 1998 (RS 783.0).
-
-5
-
-170.32
-
-Loi sur la responsabilité
-
-il y aura lieu de requérir l’autorisation des chambres fédérales en vue d’une poursuite pénale, à moins que la procédure ne soit suspendue. Aucune arrestation ne
-pourra avoir lieu sans l’autorisation des chambres fédérales.
-Art. 14ter 21
-Lorsqu’il y a contestation sur le point de savoir si l’autorisation est nécessaire, il
-appartient aux conseils législatifs de décider, ou à la commission s’il s’agit d’un cas
-prévu à l’article 14bis.
-Art. 15
-1 Une autorisation du Département fédéral de justice et police est nécessaire pour
-
-ouvrir une poursuite pénale contre des fonctionnaires en raison d’infractions en rapport avec leur activité ou leur situation officielle, exception faite des infractions en
-matière de circulation routière. Cette autorisation est délivrée par la Délégation administrative de l’Assemblée fédérale pour le personnel des Services du Parlement, la
-Commission administrative du Tribunal fédéral pour le personnel du Tribunal fédéral et la Commission administrative du Tribunal fédéral des assurances pour le personnel du Tribunal fédéral des assurances.22
-2 Les autorités cantonales de poursuite pénale auxquelles de telles infractions sont
-
-dénoncées doivent immédiatement requérir cette autorisation et prendre les mesures
-conservatoires urgentes.
-3 Lorsqu’une infraction et les conditions légales de la poursuite pénale paraissent
-réalisées, l’autorisation ne peut être refusée que dans les cas de peu de gravité et si,
-au vu de toutes les circonstances, une mesure disciplinaire23 du coupable paraît suffisante.
-4 La décision accordant l’autorisation est définitive.
-
-5 Le recours de droit administratif devant le Tribunal fédéral est recevable contre le
-
-refus de l’autorisation. Si l’autorisation est refusée par la Commission administrative
-du Tribunal fédéral, le recours de droit administratif devant le Tribunal fédéral des
-assurances est recevable.24
-5bis Le Tribunal fédéral et le Tribunal fédéral des assurances peuvent également
-
-examiner si la décision est appropriée aux circonstances. Le droit de recours appar-
-
 21
 
 22
 23
 
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
+Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
+postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
+1er juillet 1973 (RO 1973 925 928; FF 1971 II 373 480).
+RS 311.0
+Nouvelle teneur selon le ch. 2 de l’appendice à la LF du 30 avril 1997 sur la poste,
+en vigueur depuis le 1er janv. 1998 (RS 783.0).
+
+5
+
+170.32
+
+Serment et responsabilité
+
+4 Les dispositions précédentes sont également applicables lorsque, pour une première constatation des faits ou pour assurer les preuves, d’autres mesures d’enquête
+ou d’instruction se révèlent nécessaires à l’égard des personnes mentionnées à
+l’article 14. Aussitôt que les mesures autorisées par la commission seront exécutées,
+il y aura lieu de requérir l’autorisation des chambres fédérales en vue d’une poursuite pénale, à moins que la procédure ne soit suspendue. Aucune arrestation ne
+pourra avoir lieu sans l’autorisation des chambres fédérales.
+
+Art. 14ter 24
+Lorsqu’il y a contestation sur le point de savoir si l’autorisation est nécessaire, il
+appartient aux conseils législatifs de décider, ou à la commission s’il s’agit d’un cas
+prévu à l’art. 14bis.
+Art. 15
+1 Une autorisation du Département fédéral de justice et police est nécessaire pour
+
+ouvrir une poursuite pénale contre des fonctionnaires en raison d’infractions en rapport avec leur activité ou leur situation officielle, exception faite des infractions en
+matière de circulation routière. Cette autorisation est délivrée par la Délégation
+administrative de l’Assemblée fédérale pour le personnel des Services du Parlement,
+par la Commission administrative du Tribunal fédéral pour le personnel du Tribunal
+fédéral, par la Commission administrative du Tribunal fédéral des assurances pour le
+personnel du Tribunal fédéral des assurances et par la Direction du Tribunal pénal
+fédéral pour le personnel du Tribunal pénal fédéral.25
+2 Les autorités cantonales de poursuite pénale auxquelles de telles infractions sont
+dénoncées doivent immédiatement requérir cette autorisation et prendre les mesures
+conservatoires urgentes.
+3 Lorsqu’une infraction et les conditions légales de la poursuite pénale paraissent
+réalisées, l’autorisation ne peut être refusée que dans les cas de peu de gravité et si,
+au vu de toutes les circonstances, une mesure disciplinaire26 du coupable paraît suffisante.
+4 La décision accordant l’autorisation est définitive.
+
 24
+
+25
+
+26
 
 6
 
 Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
 postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
 1er juillet 1973 (RO 1973 925 928; FF 1971 II 373 480).
-Phrase introduite par le ch. 2 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Phrase introduite par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 273;
+FF 1999 4471 5299). Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002
+sur le Tribunal pénal fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
 Nouvelle expression selon le ch. 1 de l’appendice à la LF du 19 déc. 1986, en vigueur
 depuis le 1er juillet 1987 (RO 1987 932 939; FF 1986 II 317). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
 Loi sur la responsabilité
 
 170.32
 
-tient au lésé qui requiert la poursuite du fonctionnaire et à l’accusateur public du
-canton où l’infraction a été commise.25
-6 L’article 105 de la loi fédérale du 15 juin 1934 sur la procédure pénale26 et l'article
+5 Le recours de droit administratif devant le Tribunal fédéral est recevable contre le
 
-65 de la loi du 23 mars 1962 sur les rapports entre les conseils27 sont réservés.28
+refus de l’autorisation. Si l’autorisation est refusée par la Commission administrative
+du Tribunal fédéral, le recours de droit administratif devant le Tribunal fédéral des
+assurances est recevable.27
+5bis ...28
+6 L’art. 105 de la loi fédérale du 15 juin 1934 sur la procédure pénale29 et l’art. 65
+
+de la loi du 23 mars 1962 sur les rapports entre les conseils30 sont réservés.31
 Art. 16
 1 Lorsqu’un fonctionnaire commet une infraction contre ses devoirs de fonction, la
 loi suisse lui est aussi applicable si l’acte a été commis à l’étranger.
 2 Lorsqu’un fonctionnaire commet à l’étranger une autre infraction en rapport avec
 son activité ou sa situation officielle, la loi suisse lui est applicable si l’acte est aussi
-
-punissable au lieu où il a été commis; toutefois, l’article 6, chiffre 2, du code pénal
-suisse29 est alors applicable par analogie.
-3 L’article 4 du code pénal suisse30 est réservé.
+punissable au lieu où il a été commis; toutefois, l’art. 6, ch. 2, du code pénal suisse32
+est alors applicable par analogie.
+3 L’art. 4 du code pénal suisse33 est réservé.
 
 Chapitre IV. La responsabilité disciplinaire
 Art. 17
@@ -367,21 +372,27 @@ La responsabilité disciplinaire des personnes soumises à la présente loi est 
 les dispositions particulières qui leur sont applicables.
 Art. 18
 1 Une mesure disciplinaire est sans influence sur la responsabilité découlant d’un
+
 dommage et sur la responsabilité pénale.
 2 Lorsque la même infraction donne lieu à une enquête disciplinaire et à une procé-
 
 dure pénale, la décision relative à la mesure disciplinaire sera, en règle générale,
 ajournée jusqu’à la fin de la procédure pénale.
 
-25
-26
 27
 28
+
 29
 30
+31
+32
+33
 
-Introduit par le ch. 2 de l'annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv.
-2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 273;
+FF 1999 4471 5299). Abrogé par le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le
+Tribunal pénal fédéral (RS 173.71).
 RS 312.0
 RS 171.11
 Nouvelle teneur selon le ch. II de la LF du 6 oct. 1995, en vigueur depuis le 1er mars 1996
@@ -393,71 +404,70 @@ RS 311.0
 
 170.32
 
-Loi sur la responsabilité
+Serment et responsabilité
 
 Chapitre V.
 La responsabilité des organisations spéciales chargées
 d’accomplir des tâches pour la Confédération
 et de leur personnel
 Art. 19
-1 Si un organe ou un employé d’une institution indépendante de l’administration ordinaire qui est chargée d’exécuter des tâches de droit public par la Confédération
+1 Si un organe ou un employé d’une institution indépendante de l’administration
+ordinaire qui est chargée d’exécuter des tâches de droit public par la Confédération
 cause sans droit, dans l’exercice de cette activité, un dommage à un tiers ou à la
 Confédération:
 
 a.
 
-L’institution répond envers le lésé, conformément aux articles 3 à 6, du
-dommage causé à un tiers. La Confédération est responsable envers le lésé
-du dommage que l’institution n’est pas en mesure de réparer. Le droit de recours de la Confédération et de l’institution contre l’organe ou l’employé
-fautif est réglé par les articles 7 et 9;
+L’institution répond envers le lésé, conformément aux art. 3 à 6, du dommage causé à un tiers. La Confédération est responsable envers le lésé du
+dommage que l’institution n’est pas en mesure de réparer. Le droit de
+recours de la Confédération et de l’institution contre l’organe ou l’employé
+fautif est réglé par les art. 7 et 9;
 
 b.
 
 Les organes ou les employés fautifs répondent en premier lieu et l’institution
-à titre subsidiaire du dommage causé à la Confédération. Les articles 8 et 9
-sont applicables.
+à titre subsidiaire du dommage causé à la Confédération. Les art. 8 et 9 sont
+applicables.
 
-2 Les articles 13 et suivants sont applicables par analogie à la responsabilité pénale.
-
+2 Les art. 13 et suivants sont applicables par analogie à la responsabilité pénale.
 3 L’institution statue sur les réclamations contestées de tiers ou de la Confédération
 qui sont dirigées contre elle ainsi que sur les réclamations de l’institution dirigées
 contre les organes ou les employés fautifs. Sa décision peut faire l’objet d’un recours
 auprès de la commission fédérale de recours compétente conformément à la loi fédérale du 20 décembre 1968 sur la procédure administrative et, en dernière instance,
-d'un recours de droit administratif auprès du Tribunal fédéral.31 La procédure de recours est régie par la loi fédérale d’organisation judiciaire du 16 décembre 194332. 33
+d’un recours de droit administratif auprès du Tribunal fédéral.34 La procédure de
+recours est régie par la loi fédérale d’organisation judiciaire du 16 décembre
+194335 36
 
 Chapitre VI. Prescription et péremption
 Art. 20
 1 La responsabilité de la Confédération (art. 3 et s.) s’éteint si le lésé n’introduit pas
+
 sa demande de dommages-intérêts ou d’indemnité à titre de réparation morale dans
 l’année à compter du jour où il a eu connaissance du dommage, et en tout cas dans
 les dix ans à compter de l’acte dommageable du fonctionnaire.
-2 La demande doit être adressée au Département fédéral des finances34.
 
-31
-32
-33
 34
+35
+36
 
 8
 
 Nouvelle teneur de la phrase selon le ch. II 1 de la LF du 23 juin 2000, en vigueur depuis
 le 1er janv. 2001 (RO 2000 2719 2723; FF 1999 8857 8940).
 RS 173.110
-Introduit par le ch. 1 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv.
-1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié).
+Introduit par le ch. 1 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 
 Loi sur la responsabilité
 
 170.32
 
+2 La demande doit être adressée au Département fédéral des finances37.
 3 Si, dans les cas visés à l’article 10, 2e alinéa, la Confédération conteste la demande
 
 ou si elle ne prend pas position dans les trois mois, le lésé doit introduire action dans
-un nouveau délai de six mois sous peine de péremption.35
-Art. 2136
+un nouveau délai de six mois sous peine de péremption.38
+Art. 2139
 Le droit de recours de la Confédération contre le fonctionnaire se prescrit par un an
 à compter de la reconnaissance ou de la constatation exécutoire de la responsabilité
 de la Confédération et en tout cas par dix ans à compter de l’acte dommageable du
@@ -465,12 +475,13 @@ fonctionnaire.
 Art. 22
 1 La prescription de la poursuite pénale est régie par les dispositions du droit pénal.
 2 La responsabilité disciplinaire des fonctionnaires se prescrit conformément aux
+
 dispositions disciplinaires spéciales, mais par un an au plus après la découverte de
 l’acte disciplinairement répréhensible et en tout cas trois ans après la dernière violation des devoirs de service.
 3 La prescription est suspendue pendant la durée de la procédure pénale engagée en
+
 raison du même fait ou jusqu’à droit connu sur les recours exercés dans la procédure
 disciplinaire.
-
 Art. 23
 1 Le droit de la Confédération d’exiger d’un fonctionnaire réparation du dommage
 causé par une violation des devoirs de service (art. 8 et 19) se prescrit par une année
@@ -478,17 +489,18 @@ causé par une violation des devoirs de service (art. 8 et 19) se prescrit par u
 eu connaissance du dommage et dans tous les cas par cinq ans à compter de l’acte
 dommageable du fonctionnaire.
 2 Toutefois, si le droit à des dommages-intérêts dérive d’un acte punissable soumis
+
 par le droit pénal à un délai de prescription de plus longue durée, ce délai s’applique
 également à l’action civile.
 
-Chapitre VII. Dispositions finales et transitoires
-Art. 24
-1 Le Conseil fédéral édicte les prescriptions d’exécution nécessaires.
-2 Il règle notamment la compétence des départements et des divisions pour reconnaître ou contester définitivement les prétentions élevées contre la Confédération, de
+37
 
-35
-36
+38
+39
 
+Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
+des dispositions du droit fédéral aux nouvelles dénominations des départements et des
+offices (non publié).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
@@ -499,23 +511,29 @@ en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
 170.32
 
-Loi sur la responsabilité
+Serment et responsabilité
 
+Chapitre VII. Dispositions finales et transitoires
+Art. 24
+1 Le Conseil fédéral édicte les prescriptions d’exécution nécessaires.
+2 Il règle notamment la compétence des départements et des divisions pour reconnaître ou contester définitivement les prétentions élevées contre la Confédération, de
 même que pour exercer l’action en dommages-intérêts et l’action récursoire contre
-les fonctionnaires et conduire les procès nécessaires (art. 3, 10, 2e al., et 11; art. 7, 8,
+les fonctionnaires et conduire les procès nécessaires (art. 3, 10, al. 2, et 11; art. 7, 8,
 19 et 20).
+
 Art. 25
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 Art. 26
 1 L’ancienne loi est applicable aux demandes d’autorisation de poursuivre pénalement un fonctionnaire qui sont pendantes lors de l’entrée en vigueur de la présente
 loi.
-2 La Confédération répond aussi en vertu des articles 3 et suivants du dommage cau-
+2 La Confédération répond aussi en vertu des art. 3 et suivants du dommage causé
 
-sé avant l’entrée en vigueur de la présente loi, s’il n’y a ni prescription, ni péremption en vertu de l’article 20.
+avant l’entrée en vigueur de la présente loi, s’il n’y a ni prescription, ni péremption
+en vertu de l’art. 20.
 3 Les demandes d’autorisation d’intenter une action civile contre un fonctionnaire,
 qui sont pendantes lors de l’entrée en vigueur de la présente loi, sont traitées comme
-des réclamations au sens de l’article 10, 2e alinéa; elles sont transmises d’office au
-service compétent.
+des réclamations au sens de l’art. 10, al. 2; elles sont transmises d’office au service
+compétent.
 4 Toutefois, si une décision a déjà été rendue sur la demande d’autorisation, l’affaire
 
 est réglée selon l’ancien droit.
@@ -525,30 +543,45 @@ naires et à l’action récursoire de la Confédération contre les fautifs.
 Art. 27
 Toutes les dispositions contraires à la présente loi sont abrogées au moment de son
 entrée en vigueur, notamment:
+
+40
+41
+
+10
+
 a.
 
-La loi fédérale du 9 décembre 185037 sur la responsabilité des autorités et
+La loi fédérale du 9 décembre 185040 sur la responsabilité des autorités et
 des fonctionnaires de la Confédération;
 
 b.
 
-L’article 91 de la loi fédérale du 5 avril 191038 sur les postes suisses;
-
-c.
-
-Les articles 29, 35 et 36 de la loi fédérale du 30 juin 192739 sur le statut des
-fonctionnaires.
-
-Date de l’entrée en vigueur: 1er janvier 195940
-
-37
-38
-39
-40
-
-10
+L’art. 91 de la loi fédérale du 5 avril 191041 sur les postes suisses;
 
 [RS 1 434]
 [RS 7 743, 8 283 art. 128 ch. 3; RO 1997 2452 art. 69 ch. 1. RO 1961 17 art. 19 let. b]
+
+Loi sur la responsabilité
+
+c.
+
+170.32
+
+Les art. 29, 35 et 36 de la loi fédérale du 30 juin 192742 sur le statut des
+fonctionnaires.
+
+Date de l’entrée en vigueur: 1er janvier 195943
+
+42
+43
+
 RS 172.221.10. L’art. 36 a reçu depuis lors une nouvelle teneur.
 ACF du 18 juillet 1958 (RO 1958 1491)
+
+11
+
+170.32
+
+12
+
+Serment et responsabilité
