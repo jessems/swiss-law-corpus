@@ -1,0 +1,549 @@
+---
+jurisdiction: "CH"
+sr: "0.748.127.196.89"
+eli: "https://fedlex.data.admin.ch/eli/cc/1971/1633_1633_1633"
+title: "Abkommen vom 28. Februar 1969 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Singapur über den regelmässigen Luftverkehr zwischen ihren Gebieten und darüber hinaus"
+lang: "de"
+version: "1997-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1633_1633_1633/19971010/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1633_1633_1633-19971010-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.748.127.196.89
+Abkommen
+zwischen der Schweizerischen Eidgenossenschaft und der
+Republik von Singapur über den regelmässigen
+Luftverkehr zwischen ihren Gebieten und darüber hinaus
+Abgeschlossen am 28. Februar 1969
+Von der Bundesversammlung genehmigt am 4. März 19712
+In Kraft getreten durch Notenaustausch am 14. Mai 1971
+
+(Stand am 13. August 2002)
+
+Der Schweizerische Bundesrat
+und
+die Regierung der Republik Singapur,
+in der Erwägung, dass die Schweiz und Singapur Vertragsparteien des Übereinkommens über die internationale Zivilluftfahrt sind,
+vom Wunsch geleitet, für die Errichtung von regelmässigen Luftverkehrsverbindungen zwischen den Gebieten ihrer Staaten und darüber hinaus ein Abkommen zu
+treffen,
+haben zu diesem Zweck ihre gehörig befugten Bevollmächtigten bezeichnet, die folgendes vereinbart haben:
+Art. 1
+Für die Anwendung dieses Abkommens und seines Anhanges bedeuten, sofern nicht
+der Wortlaut etwas anderes verlangt:
+a.
+
+der Ausdruck «Übereinkommen von Chicago» das am 7. Dezember 19443 in
+Chicago zur Unterzeichnung aufgelegte Übereinkommen über die internationale Zivilluftfahrt;
+
+b.
+
+der Ausdruck «Luftfahrtbehörden» mit Bezug auf die Schweiz das Eidgenössische Luftamt und mit Bezug auf die Republik von Singapur den Transportminister oder in beiden Fällen jede Person oder Organisation, welche
+ermächtigt sein wird, die gegenwärtig diesen Behörden obliegenden Aufgaben auszuüben;
+
+c.
+
+der Ausdruck «bezeichnete Unternehmung» eine Luftverkehrsunternehmung, welche eine Vertragspartei durch schriftliche Anzeige an die andere
+Vertragspartei gemäss Artikel 3 dieses Abkommens für den Betrieb der vereinbarten Luftverkehrslinien auf den in dieser Anzeige festgelegten Strecken
+bezeichnet;
+
+AS 1971 1633; BBl 1970 II 277
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+2
+Erster Gegenstand des BB vom 4. März 1971 (AS 1971 1632).
+3
+SR 0.748.0
+
+1
+
+0.748.127.196.89
+
+Luftfahrt
+
+d.
+
+der Ausdruck «Flugzeugwechsel» den Betrieb einer Luftverkehrslinie durch
+eine bezeichnete Unternehmung in der Weise, dass auf einem Streckenabschnitt Luftfahrzeuge eingesetzt werden, die gegenüber den auf einem anderen Abschnitt eingesetzten Luftfahrzeugen ein verschiedenes Beförderungsangebot aufweisen;
+
+e.
+
+der Ausdruck «Gebiet» hat die im Artikel 2 des Übereinkommens von Chicago festgelegte Bedeutung;
+
+f.
+
+die Ausdrücke «Luftverkehrslinie», «internationale Luftverkehrslinie»,
+«Luftverkehrsunternehmung» und «nichtkommerzielle Landung» haben die
+in Artikel 96 des Übereinkommens von Chicago festgelegte Bedeutung.
+
+Art. 2
+1. Jede Vertragspartei gewährt der anderen Vertragspartei die in diesem Abkommen
+festgelegten Rechte für die Errichtung von Luftverkehrslinien auf den im entsprechenden Abschnitt der Linienpläne zu diesem Abkommen aufgeführten Strecken.
+Diese Linien und Strecken werden nachstehend «vereinbarte Linien» und «festgelegte Strecken» genannt.
+2. Unter Vorbehalt der Bestimmungen dieses Abkommens soll die von jeder Vertragspartei bezeichnete Unternehmung beim Betrieb einer vereinbarten Linie auf
+einer aufgeführten Strecke folgende Rechte geniessen:
+a.
+
+das Gebiet der anderen Vertragspartei ohne Landung zu überfliegen;
+
+b.
+
+auf dem genannten Gebiet nichtkommerzielle Landungen vorzunehmen;
+
+c.
+
+im genannten Gebiet an der für diese Strecke im Linienplan zu diesem Abkommen aufgeführten Punkten im internationalen Verkehr Fluggäste, Fracht
+und Post abzusetzen und aufzunehmen.
+
+3. Nichts in Absatz 2 dieses Artikels soll dahin ausgelegt werden, dass der Luftverkehrsunternehmung einer Vertragspartei das Recht eingeräumt wird, im Gebiet der
+anderen Vertragspartei Fluggäste, Fracht oder Post aufzunehmen, welche gegen Bezahlung oder gegen sonstiges Entgelt befördert werden und für einen Punkt im Gebiet dieser Vertragspartei bestimmt sind.
+Art. 3
+1. Jede Vertragspartei hat das Recht, eine Luftverkehrsunternehmung für den Betrieb der vereinbarten Linien auf den festgelegten Strecken zu bezeichnen. Diese Bezeichnung wird zwischen den Luftfahrtbehörden der beiden Vertragsparteien durch
+eine schriftliche Anzeige bekanntgegeben.
+2. Nach Erhalt der Bezeichnung soll die andere Vertragspartei unter Vorbehalt der
+Bestimmungen der Absätze 3 und 4 dieses Artikels der bezeichneten Unternehmung
+ohne Verzug die entsprechende Betriebsbewilligung erteilen.
+3. Die Luftfahrtbehörden einer Vertragspartei können die durch die andere Vertragspartei bezeichnete Unternehmung anhalten, ihnen zu beweisen, dass sie in der
+Lage sei, die Bedingungen zu erfüllen, welche gemäss den von diesen Behörden
+
+2
+
+Regelmässiger Luftverkehr zwischen ihren Gebieten
+und darüber hinaus – Abk. mit Singapur
+
+0.748.127.196.89
+
+üblicher- und vernünftigerweise angewendeten Gesetzen und Verordnungen in
+Übereinstimmung mit den Bestimmungen des Übereinkommens von Chicago für
+den Betrieb internationaler Luftverkehrslinien gestellt werden.
+4. Jede Vertragspartei hat in allen Fällen, in denen sie nicht überzeugt ist, dass ein
+wesentlicher Teil des Eigentums und die tatsächliche Verfügungsgewalt in Händen
+der die Unternehmung bezeichnenden Vertragspartei oder von Staatsangehörigen
+derselben liegen, das Recht, sich zu weigern, die Bezeichnung einer Luftverkehrsunternehmung anzunehmen und die Verleihung der in Absatz 2 des Artikels 2 dieses
+Abkommens festgelegten Rechte an die Luftverkehrsunternehmung vorzuenthalten
+oder zu widerrufen oder Bedingungen aufzuerlegen, die sie für die Ausübung dieser
+Rechte durch die Luftverkehrsunternehmung nötig hält.
+5. Jederzeit nachdem die Vorschriften der Absätze 1 und 2 dieses Artikels erfüllt
+worden sind, kann die so bezeichnete und ermächtigte Unternehmung den Betrieb
+der vereinbarten Linien beginnen, vorausgesetzt jedoch, dass eine Linie nicht betrieben wird, wenn nicht ein in Übereinstimmung mit den Bestimmungen des Artikels
+10 dieses Abkommens geschaffener Tarif für diese Linie in Kraft steht.
+6. Jede Vertragspartei hat in allen Fällen, in denen eine Unternehmung die Gesetze
+und Verordnungen der die Rechte verleihenden Vertragspartei nicht erfüllt oder den
+Betrieb der vereinbarten Linie in anderer Weise nicht gemäss den Bedingungen dieses Abkommens und seines Anhanges gestaltet, das Recht, die Ausübung der in Absatz 2 des Artikels 2 dieses Abkommens festgelegten Rechte durch die Unternehmung aufzuheben oder Bedingungen aufzuerlegen, die sie für die Ausübung dieser
+Rechte durch die Unternehmung nötig hält; jedoch soll, wenn nicht eine unmittelbare Aufhebung oder die Auflage von Bedingungen nötig ist, um weitere Verletzungen
+von Gesetzen und Verordnungen zu verhindern, dieses Recht nur nach Beratung mit
+der anderen Vertragspartei ausgeübt werden.
+Art. 4
+1. Die von der bezeichneten Unternehmung einer Vertragspartei auf internationalen
+Linien eingesetzten Luftfahrzeuge sowie ihre ordentliche Ausrüstung, Ersatzteile,
+ihre Vorräte an Treibstoffen und Schmierstoffen und ihre Bordvorräte, einschliesslich Lebensmittel, Getränke und Tabak, die sich an Bord befinden, sind beim Eintritt
+in das Gebiet der anderen Vertragspartei von allen Zöllen, Revisionsgebühren und
+anderen Abgaben oder Gebühren befreit, vorausgesetzt, dass diese Ausrüstung und
+diese Vorräte an Bord der Luftfahrzeuge bleiben, bis sie wieder ausgeführt werden.
+2. Vorräte an Treibstoffen, Schmierstoffen, Ersatzteilen, die ordentliche Ausrüstung
+und Bordvorräte, die in das Gebiet der einen Vertragspartei durch die bezeichnete Unternehmung der anderen Vertragspartei selbst oder in deren Namen eingeführt werden
+oder die von Luftfahrzeugen dieser bezeichneten Unternehmung an Bord genommen
+und nur für den Betrieb internationaler Linien gebraucht werden, sollen von allen nationalen Abgaben und Gebühren ausgenommen werden, inbegriffen Zölle und Revisionsgebühren, welche im Gebiet der erstgenannten Vertragspartei erhoben werden,
+selbst dann wenn diese Vorräte auf denjenigen Teilen der Reise verbraucht werden
+
+3
+
+0.748.127.196.89
+
+Luftfahrt
+
+müssen, welche über dem Gebiet der Vertragspartei, in welchem sie an Bord genommen worden sind, ausgeführt werden. Es kann verlangt werden, dass die obgenannten
+Sachen der Aufsicht und Prüfung der Zollbehörden unterstellt werden.
+3. Die ordentliche Luftfahrzeugausrüstung, Ersatzteile, Bordvorräte und Vorräte an
+Treibstoffen und Schmierstoffen, welche an Bord der Luftfahrzeuge einer Vertragspartei gehalten werden, können im Gebiet der anderen Vertragspartei nur ausgeladen
+werden im Einverständnis mit den Zollbehörden dieser Vertragspartei, welche verlangen können, dass diese Sachen bis zum Zeitpunkt ihrer Wiederausfuhr oder deren
+anderweitiger Verwendung gemäss den Zollvorschriften ihrer Aufsicht unterstellt
+werden.
+4. Treibstoffe, Schmieröle, Ersatzteile, die ordentliche Flugzeugausrüstung und
+Bordvorräte, die im Gebiet der einen Vertragspartei an Bord der Luftfahrzeuge der
+anderen Vertragspartei genommen werden und die nur auf Flügen zwischen zwei
+Punkten im Gebiet dieser Vertragspartei gebraucht werden, sollen in bezug auf Zölle, Revisionsgebühren und andere ähnliche nationale oder örtliche Gebühren und
+Abgaben nicht weniger günstig behandelt werden als diejenigen der nationalen Unternehmungen oder der meistbegünstigten Unternehmung, die solche Flüge ausführt.
+Art. 5
+Die Fluggäste, das Gepäck und die Fracht, die sich im direkten Durchgangsverkehr
+durch das Gebiet einer Vertragspartei befinden und das ihnen für diesen Zweck vorbehaltene Gebiet des Flughafens nicht verlassen, werden nur einem sehr vereinfachten Zollverfahren unterworfen. Das Gepäck und die Fracht im direkten Durchgangsverkehr sind von Zollgebühren und anderen ähnlichen Abgaben befreit.
+Art. 6
+1. Die Gesetze und Verordnungen einer Vertragspartei, die in ihrem Gebiet den
+Einflug und den Wegflug der in der internationalen Luftfahrt verwendeten Luftfahrzeuge oder die Flüge dieser Luftfahrzeuge über dem genannten Gebiet regeln, sind
+auf die bezeichnete Unternehmung der anderen Vertragspartei anwendbar.
+2. Die Gesetze und Verordnungen einer Vertragspartei, die in ihrem Gebiet die Einreise, den Aufenthalt und die Ausreise von Fluggästen, Besatzungen, Waren oder
+Postsendungen regeln, wie namentlich diejenigen über die Formalitäten für die Einreise, die Ausreise, die Auswanderung und die Einwanderung, über den Zoll und die
+gesundheitspolizeilichen Massnahmen, sind auf die Fluggäste, Besatzungen, Waren
+oder Postsendungen, welche durch die Luftfahrzeuge der bezeichneten Unternehmung der anderen Vertragspartei befördert werden, anwendbar, während diese Personen und Sachen sich in dem genannten Gebiet befinden.
+3. Jede Vertragspartei verpflichtet sich, ihren eigenen Unternehmungen im Vergleich mit der bezeichneten Unternehmung der anderen Vertragspartei bei der
+Anwendung der in diesem Artikel erwähnten Gesetze und Verordnungen keine Vorzugsstellung einzuräumen.
+
+4
+
+Regelmässiger Luftverkehr zwischen ihren Gebieten
+und darüber hinaus – Abk. mit Singapur
+
+0.748.127.196.89
+
+4. Für die Benützung der Flughäfen und anderer durch eine Vertragspartei zur Verfügung gestellter Einrichtungen hat die bezeichnete Unternehmung der anderen
+Vertragspartei keine höheren Gebühren zu bezahlen als diejenigen, die für die Luftfahrzeuge des eigenen Landes, die auf internationalen Linien eingesetzt werden, zu
+entrichten sind.
+Art. 7
+1. Die Lufttüchtigkeitsausweise, die Fähigkeitszeugnisse und Bewilligungen, welche
+von der einen der Vertragsparteien ausgestellt oder anerkannt worden sind, werden
+während der Zeit, in der sie in Kraft sind, von der anderen Vertragspartei als gültig
+anerkannt.
+2. Jede Vertragspartei behält sich indessen das Recht vor, für den Verkehr über ihrem eigenen Gebiet die von der anderen Vertragspartei oder von einem anderen
+Staat ihren eigenen Staatsangehörigen ausgestellten oder zu deren Gunsten anerkannten Fähigkeitszeugnisse und Bewilligungen nicht als gültig anzuerkennen.
+Art. 84
+1. Jede Vertragspartei gewährt dem von der anderen Vertragspartei bezeichneten
+Unternehmen gleiche und gerechte Möglichkeiten, um bei der Zurverfügungstellung
+internationaler Luftverkehrslinien, die von diesem Abkommen erfasst werden, in
+freien Wettbewerb zu treten.
+2. Jede Vertragspartei gestattet dem bezeichneten Unternehmen der anderen Vertragspartei, die Zahl der Flüge und das Beförderungsangebot von internationalen
+Luftverkehrslinien, die es auf der Grundlage wirtschaftlicher, marktorientierter
+Überlegungen anbietet, zu bestimmen. In Übereinstimmung mit diesem Recht darf
+keine Vertragspartei einseitig das Ausmass des Verkehrs, die Zahl der Flüge oder
+die Regelmässigkeit von Leistungen oder den oder die Flugzeugtypen beschränken,
+die vom bezeichneten Unternehmen dieser anderen Vertragspartei eingesetzt werden; ausgenommen davon sind zollbedingte Beschränkungen, technische, operationelle oder umweltschutzbedingte Gründe unter einheitlichen Bedingungen und in
+Übereinstimmung mit Artikel 15 des Übereinkommens von Chikago5.
+3. Keine Vertragspartei verlangt vom bezeichneten Unternehmen der anderen Vertragspartei, Flugpläne oder operationelle Pläne zur Genehmigung zu unterbreiten;
+ausgenommen davon sind Massnahmen, die unter Berücksichtigung des Grundsatzes
+der Nichtdiskriminierung erforderlich sind, um die in Absatz 2 dieses Artikels vorgesehenen einheitlichen Bedingungen durchzusetzen. Wenn eine Vertragspartei
+Vorlagen zum Zwecke der Informationsbeschaffung anfordert, hat sie den Verwaltungsaufwand in Form von Vorlageerfordernissen und Verfahren von Vermittlern
+von Luftverkehrsdiensten und vom bezeichneten Unternehmen der andern Vertragspartei so gering als möglich zu halten.
+
+4
+5
+
+Fassung gemäss Notenaustausch vom 13. Feb./10. Okt. 1997 (AS 2002 2584).
+SR 0.748.0
+
+5
+
+0.748.127.196.89
+
+Luftfahrt
+
+Art. 96
+Jedes bezeichnete Unternehmen kann auf jedem einzelnen Abschnitt oder den Abschnitten auf den im Anhang zu diesem Abkommen festgelegten Strecken internationalen Luftverkehr ohne jede Beschränkung hinsichtlich des Wechsels, an jedem
+Punkt auf der Strecke, des benutzten Luftfahrzeugtypes oder der Flugnummer ausführen. Voraussetzung ist jedoch, dass bei ausgehenden Flügen die Beförderung
+über einen solchen Punkt eine Fortsetzung der Beförderung vom Gebiet der Vertragspartei ist, welche das Unternehmen bezeichnet hat und dass bei ankommenden
+Flügen die Beförderung ins Gebiet der Vertragspartei, die das Unternehmen bezeichnet hat, die Fortsetzung der Beförderung von ausserhalb eines solchen Punktes
+ist.
+Art. 107
+1. Jede Vertragspartei lässt zu, dass die Tarife für den Luftverkehr durch jedes bezeichnete Unternehmen auf der Grundlage von kommerziellen, marktorientierten Erwägungen festgelegt werden. Eingriffe von Seiten der Vertragsparteien beschränken
+sich auf:
+(a) die Verhinderung unvernünftiger, diskriminierender Tarife oder Praktiken;
+und
+(b) den Schutz der Unternehmen vor Preisen, die auf Grund direkter oder indirekter staatlicher Subventionen oder Unterstützung künstlich niedrig gehalten werden.
+2. Jede Vertragspartei kann verlangen, dass die Tarife, die von den Unternehmen
+beider Vertragsparteien von oder nach ihrem Gebiet erhoben werden, ihren Luftfahrtbehörden bekanntgegeben oder unterbreitet werden. Die Bekanntgabe oder das
+Unterbreiten durch die Unternehmen der beiden Vertragsparteien darf nicht mehr als
+zwei Tage, bevor die Tarife in Kraft treten, verlangt werden. In besonderen Fällen
+kann die Bekanntgabe oder das Unterbreiten in einem kürzeren Zeitraum erfolgen.
+Tarife können jederzeit nach der Unterbreitung oder Bekanntgabe erhoben werden,
+sofern sie nicht von beiden Vertragsparteien innerhalb von 14 Tagen nach der Unterbreitung oder Bekanntgabe abgelehnt werden.
+3. Keine Vertragspartei unternimmt einseitige Schritte, um die Einführung oder
+Beibehaltung eines Tarifs zu verhindern, der von einem Unternehmen jeder Vertragspartei für den internationalen Luftverkehr zwischen den Gebieten der Vertragsparteien beantragt wird, erhoben zu werden oder erhoben wird. Wenn eine Vertragspartei glaubt, dass irgendein Tarif nicht mit den in Absatz (1) dieses Artikels
+festgeschriebenen Erwägungen übereinstimmt, kann sie Verhandlungen verlangen
+und der anderen Vertragspartei die Gründe für ihre Ablehnung innerhalb von
+14 Tagen seit Erhalt der Eingabe mitteilen. Solche Verhandlungen finden spätestens
+14 Tage nach Erhalt des Begehrens statt. Kommt eine Einigung nicht zustande, wird
+der Tarif wirksam oder bleibt weiterhin in Kraft.
+
+6
+7
+
+6
+
+Fassung gemäss Notenaustausch vom 13. Feb./10. Okt. 1997 (AS 2002 2584).
+Fassung gemäss Notenaustausch vom 13. Feb./10. Okt. 1997 (AS 2002 2584).
+
+Regelmässiger Luftverkehr zwischen ihren Gebieten
+und darüber hinaus – Abk. mit Singapur
+
+0.748.127.196.89
+
+4. Unbeachtet der Absätze (1) bis (3) dieses Artikels erlaubt jede Vertragspartei:
+a)
+
+jedem Unternehmen einer Vertragspartei mit einem tieferen oder wettbewerbsfähigeren Tarif gleichzuziehen, der von jedem anderen Unternehmen
+für internationalen Luftverkehr zwischen den Gebieten der Vertragsparteien
+vorgeschlagen oder erhoben wird; und
+
+b)
+
+jedem Unternehmen einer Vertragspartei mit einem tieferen oder wettbewerbsfähigeren Preis gleichzuziehen, der von jedem anderen Unternehmen
+für internationalen Luftverkehr zwischen dem Gebiet der anderen Vertragspartei und einem Drittland vorgeschlagen oder erhoben wird. Der Begriff
+«gleichziehen», wie er hier angewandt wird, bedeutet das Recht, für eine
+zeitlich beschränkte Dauer einen gleichen Tarif anzuwenden, unter Anwendung beschleunigter Massnahmen, soweit diese notwendig sind, ungeachtet
+unterschiedlicher Bedingungen bezüglich Linienführung, Anforderungen für
+einen Rückflug, Anschlüssen, Art des Service oder des Flugzeugtyps.
+
+Art. 10bis8
+
+Sicherheit der Luftfahrt
+
+1. Die Vertragsparteien bekräftigen, in Übereinstimmung mit ihren Rechten und
+Pflichten nach internationalem Recht, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt gegen widerrechtliche Eingriffe zu schützen, Bestandteil
+dieses Abkommens bildet. Ohne die Gesamtheit ihrer Rechte und Pflichten nach internationalem Recht zu beschränken, handeln die Vertragsparteien insbesondere in
+Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet
+am 14. September 19639 in Tokio, den Bestimmungen des Übereinkommens zur
+Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet
+am 16. Dezember 197010 in Den Haag, den Bestimmungen des Übereinkommens zur
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt,
+unterzeichnet am 23. September 197111 in Montreal sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden
+Vertragsparteien beitreten.
+2. Die Vertragsparteien gewähren sich gegenseitig auf Ersuchen hin jede erforderliche Unterstützung, um Handlungen zur widerrechtlichen Inbesitznahme von zivilen
+Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, gegen Flughäfen und
+Einrichtungen der Flugsicherung sowie jede andere Bedrohung der Sicherheit der
+Zivilluftfahrt zu verhindern.
+3. Die Vertragsparteien handeln in ihren gegenseitigen Beziehungen in Übereinstimmung mit den von der Internationalen Zivilluftfahrt-Organisation aufgestellten
+und als Anhänge zum Übereinkommen von Chikago bezeichneten Sicherheitsbestimmungen, soweit solche Sicherheitsbestimmungen für die Vertragsparteien
+8
+9
+10
+11
+
+Eingefügt durch Notenaustausch vom 13. Feb./10. Okt. 1997 (AS 2002 2584).
+SR 0.748.710.1
+SR 0.748.710.2
+SR 0.748.710.3
+
+7
+
+0.748.127.196.89
+
+Luftfahrt
+
+anwendbar sind. Sie verlangen, dass bei ihnen eingetragene Luftfahrzeughalter oder
+Luftfahrzeughalter, die den Hauptsitz ihrer geschäftlichen Beziehungen oder ihren
+dauernden Aufenthalt in ihrem Gebiet haben und Flughafenhalter in ihrem Gebiet in
+Übereinstimmung mit solchen Bestimmungen über die Sicherheit der Luftfahrt handeln.
+4. Jede Vertragspartei erklärt sich damit einverstanden, dass solche Luftfahrzeughalter zur Einhaltung der in Absatz 3 dieses Artikels enthaltenen Bestimmungen über
+die Sicherheit der Luftfahrt aufgefordert werden, die von der anderen Vertragspartei
+für die Einreise in ihr Gebiet, die Ausreise oder den Aufenthalt im Gebiet dieser anderen Vertragspartei verlangt werden. Jede Vertragspartei stellt sicher, dass in ihrem
+Gebiet zweckmässige Massnahmen wirkungsvoll angewandt werden, um Luftfahrzeuge zu schützen und Fluggäste, Besatzungsmitglieder, Handgepäck, Gepäck,
+Fracht und Bordvorräte vor und während des Besteigens der Luftfahrzeuge oder der
+Beladung zu kontrollieren. Jede Vertragspartei überprüft des Weitern wohlwollend
+jedes Begehren der anderen Vertragspartei um vernünftige Sondersicherheitsmassnahmen, um eine bestimmte Gefahr abzuwenden.
+5. Bei einem Zwischenfall oder der Gefahr eines Zwischenfalls für eine widerrechtliche Inbesitznahme eines zivilen Luftfahrzeuges oder bei anderen widerrechtlichen
+Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungsmitglieder, der Flughäfen oder Flugsicherungsanlagen unterstützen sich die
+beiden Vertragsparteien, indem sie den gegenseitigen Verkehr und andere zweckmässige Massnahmen erleichtern, die geeignet sind, einen solchen Zwischenfall oder
+eine solche Bedrohung schnell und sicher zu beenden.
+Art. 11
+Jede Vertragspartei gewährt der bezeichneten Unternehmung der anderen Vertragspartei das Recht, alle Einnahmenüberschüsse, welches auch die Währung sei, in der
+sie eingebracht worden sind, zum amtlichen Tageskurs ihrem Hauptsitz zu überweisen. Ist der Zahlungsverkehr zwischen den Vertragsparteien durch ein besonderes
+Abkommen geregelt, so gelangt dieses besondere Abkommen zur Anwendung.
+Art. 12
+Die Luftfahrtbehörden jeder der beiden Vertragsparteien liefern den Luftfahrtbehörden der anderen Vertragspartei auf deren Verlangen diejenigen periodischen oder
+anderen statistischen Unterlagen, welche vernünftigerweise verlangt werden können,
+um das von der bezeichneten Unternehmung der ersten Vertragspartei geschaffene
+Beförderungsangebot auf den vereinbarten Linien zu überprüfen.
+Art. 13
+Zwischen den Luftfahrtbehörden der Vertragsparteien sollen regelmässige und sich
+oft wiederholende Besprechungen stattfinden, um eine enge Zusammenarbeit in allen die Erfüllung dieses Abkommens betreffenden Bereichen sicherzustellen.
+
+8
+
+Regelmässiger Luftverkehr zwischen ihren Gebieten
+und darüber hinaus – Abk. mit Singapur
+
+0.748.127.196.89
+
+Art. 14
+1. Sollte über die Auslegung oder Anwendung dieses Abkommens zwischen den
+Vertragsparteien eine Meinungsverschiedenheit entstehen, so bemühen sich die erwähnten Parteien vorerst, solche Meinungsverschiedenheiten durch Verhandlungen
+beizulegen.
+2. Können die Vertragsparteien durch Verhandlungen keine Einigung erzielen, so
+kann die Meinungsverschiedenheit auf schriftliches Begehren der einen oder anderen Vertragspartei einem Gericht von drei Schiedsrichtern zum Entscheid unterbreitet werden, wobei jeder Vertragsstaat einen Schiedsrichter ernennt und die beiden so
+ernannten Schiedsrichter einen dritten als Vorsitzenden bestimmen. Jede der Vertragsparteien soll innerhalb einer Frist von dreissig Tagen vom Zeitpunkt an, da die
+eine Vertragspartei das Begehren der anderen, es sei die Meinungsverschiedenheit
+einem schiedsgerichtlichen Verfahren zu unterziehen, empfangen hat, einen
+Schiedsrichter ernennen, und der dritte Schiedsrichter soll innerhalb einer weiteren
+Frist von dreissig Tagen bestimmt werden. Unterlässt es eine Vertragspartei, innerhalb der festgesetzten Frist einen Schiedsrichter zu ernennen oder kann der dritte
+Schiedsrichter nicht fristgerecht bestimmt werden, so muss die Ernennung und Bestimmung des Schiedsrichters oder der Schiedsrichter, je nach dem Fall, einer unabhängigen, beiden Parteien genehmen Organisation oder Person übertragen werden.
+3. Die Vertragsparteien verpflichten sich, sich vorbehaltlos jedem in Anwendung
+dieses Artikels gefällten Entscheid zu unterziehen.
+4. Das Schiedsgericht entscheidet über die Verteilung der aus diesem Verfahren entstehenden Kosten.
+Art. 15
+1. Wenn es eine der beiden Vertragsparteien als wünschbar erachtet, irgendeine Bestimmung dieses Abkommens zu ändern, kann sie eine Beratung mit der anderen
+Vertragspartei verlangen. Eine solche Beratung muss innerhalb einer Zeitspanne von
+sechzig Tagen, gerechnet vom Zeitpunkt des Empfangs eines solchen Gesuches an,
+beginnen. Jede Änderung dieses Abkommens tritt in Kraft, sobald die beiden Vertragsparteien einander die Erfüllung ihrer verfassungsrechtlichen Vorschriften angezeigt haben.
+2. Änderungen des Anhanges zu diesem Abkommen können unmittelbar zwischen
+den Luftfahrtbehörden der Vertragsparteien vereinbart werden. Sie treten in Kraft,
+nachdem sie durch einen Austausch diplomatischer Noten bestätigt worden sind.
+3. Wenn ein allgemeines mehrseitiges Übereinkommen über den Luftverkehr in bezug auf die beiden Vertragsparteien in Kraft tritt, muss das vorliegende Abkommen
+so geändert werden, dass es mit den Bestimmungen des mehrseitigen Übereinkommens übereinstimmt.
+
+9
+
+0.748.127.196.89
+
+Luftfahrt
+
+Art. 16
+Jede Vertragspartei kann der anderen jederzeit den Wunsch anzeigen, dieses Abkommen aufzuheben. Die gleiche Anzeige muss gleichzeitig an die Internationale
+Zivilluftfahrt-Organisation gerichtet werden. Ist die Anzeige erfolgt, so geht dieses
+Abkommen zwölf Monate nach dem Empfang dieser Kündigungsanzeige durch die
+andere Vertragspartei zu Ende, es sei denn, die Kündigungsanzeige werde in gegenseitigem Einvernehmen vor Ablauf dieser Frist zurückgezogen. Erfolgt keine Empfangsbestätigung durch die andere Vertragspartei, so gilt die Anzeige vierzehn Tage
+nach ihrem Empfang durch die Internationale Zivilluftfahrt-Organisation als empfangen.
+Art. 17
+1. Dieses Abkommen und alle seine Änderungen werden bei der Internationalen
+Zivilluftfahrt-Organisation eingetragen.
+2. Dieses Abkommen wird vom Tage seiner Unterzeichnung an vorläufig angewendet; es tritt in Kraft, sobald die beiden Vertragsparteien einander die Erfüllung ihrer
+verfassungsrechtlichen Vorschriften angezeigt haben.
+Zu Urkund dessen haben die Bevollmächtigten der beiden Vertragsparteien dieses
+Abkommen unterzeichnet.
+Geschehen zu Singapur, am 28. Februar 1969, im Jahre eintausendneunhundertneunundsechzig, in doppelter Ausfertigung in französischer und englischer Sprache,
+wobei beide Wortlaute gleichermassen verbindlich sind.
+
+Für den Schweizerischen Bundesrat: Für die Regierung von Singapur:
+Etter
+
+Wong Keng Sam
+
+Schweizerischer Geschäftsträger a. i.
+
+Acting Permanent Secretary
+Ministry of Communications
+
+10
+
+0.748.127.196.89
+
+Regelmässiger Luftverkehr zwischen ihren Gebieten
+und darüber hinaus – Abk. mit Singapur
+
+Anhang12
+Linienplan I
+Strecken, auf denen Luftverkehrslinien durch die von der Schweiz bezeichnete
+Unternehmung in beiden Richtungen betrieben werden können:
+Kolonne 1
+
+Kolonne 2
+
+Abflugpunkte
+
+Zwischenlandepunkte
+
+Kolonne 3
+Punkte
+in Singapur
+
+Punkte in
+der Schweiz
+
+Punkte in Europa,
+Ein Punkt
+und Punkte in Asien
+in Singapur
+und in Afrika westlich
+des 60. Längengrades,
+Kandahar, Kabul, Karatschi,
+Lahore, Rawalpindi, Delhi,
+Bombay, Madras, Kalkutta,
+Colombo, Dacca, Rangun,
+Bangkok, Kuala Lumpur
+
+Kolonne 4
+Punkte darüber hinaus
+
+Djakarta,
+ein Punkt auf Bali,
+zwei Punkte
+in Australien,
+ein Punkt
+in Neuseeland
+
+Linienplan II
+Strecken, auf denen Luftverkehrslinien durch die von der Republik von Singapur
+bezeichnete Unternehmung in beiden Richtungen betrieben werden können:
+Kolonne 1
+
+Kolonne 2
+
+Abflugpunkte
+
+Zwischenlandepunkte
+
+Punkte in Sin- Punkte in Asien und Punkte
+gapur
+in Afrika und in Europa
+östlich des 30. Längengrades, Istanbul, Athen,
+Prag, Belgrad, Wien, Rom,
+Mailand
+
+12
+
+Kolonne 3
+Punkte
+in der Schweiz
+
+Kolonne 4
+
+Ein Punkt in
+der Schweiz
+
+Frankfurt, Amsterdam, Paris, London,
+zwei Punkte in den
+Vereinigten Staaten
+von Amerika, zwei
+Punkte in Kanada
+
+Punkte darüber hinaus
+
+Fassung gemäss Notenaustausch vom 24. Mai 1971 (AS 1971 1642).
+
+11
+
+0.748.127.196.89
+
+Luftfahrt
+
+Anmerkungen:
+1.
+
+Jeder Punkt der in den Linienplänen I und II des Anhanges festgelegten
+Strecken kann nach Belieben der bezeichneten Unternehmung bei allen Flügen oder bei einem Teil der Flüge ausgelassen werden, vorausgesetzt, dass
+die Flüge im Gebiet der Vertragspartei beginnen, welche die Unternehmung
+bezeichnet hat.
+
+2.
+
+Die bezeichnete Unternehmung jeder Vertragspartei hat das Recht, ihre
+Dienste auf dem Gebiet der anderen Vertragspartei enden zu lassen.
+
+3.
+
+Unter der Voraussetzung, dass die beflogene Strecke in vernünftigem Masse
+direkt bleibt, müssen die Punkte der festgelegten Strecken nicht notwendigerweise in der aufgeführten Reihenfolge bedient werden.
+Diese Note und die gleichlautende Note, welche das Aussenministerium gebeten wird, an die Botschaft zu richten, bilden zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur die formelle Bestätigung der obigen Ausführungen gemäss Artikel 15 Absatz 2 des Abkommens
+über den regelmässigen Luftverkehr vom 28. Februar 1969. Die vereinbarte
+Änderung tritt mit diesem Notenaustausch in Kraft.
+Die Schweizerischerische Botschaft benützt auch diesen Anlass, um das
+Aussenministerium ihrer ausgezeichneten Hochachtung zu versichern.
+Das Aussenministerium bestätigt die Annahme des vorerwähnten Vorschlages und, dass die Note der Botschaft und diese Antwort, gemäss Artikel 15
+Absatz 2 des Abkommens, das Inkrafttreten des geänderten Anhangs mit
+dem heutigen Tage bewirken.
+Das Aussenministerium benützt auch diesen Anlass, um die Schweizerische
+Botschaft seiner ausgezeichneten Hochachtung zu versichern.
+
+4.13
+
+a. Das von der Republik Singapur bezeichnete Unternehmen kann seine
+Linien über Zürich hinaus nach Kopenhagen und zurück führen, vorausgesetzt, dass keine Verkehrsrechte in 5. Freiheit zwischen Zürich und Kopenhagen ausgeübt werden und die Fluggäste, die auf diesen Linien nach/von
+Kopenhagen reisen, ihre Reise nicht in Zürich unterbrechen.
+b. Das von der Schweiz bezeichnete Unternehmen kann seine Linien über
+Singapur hinaus nach Manila und zurück führen, vorausgesetzt, dass keine
+Verkehrsrechte in 5. Freiheit zwischen Singapur und Manila ausgeübt werden und die Fluggäste, die auf diesen Linien nach/von Manila reisen, ihre
+Reise nicht in Singapur unterbrechen.
+
+13
+
+12
+
+Eingefügt durch Notenaustausch vom 9. Dez. 1983 (AS 1984 166).
