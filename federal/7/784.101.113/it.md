@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20030301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20030301-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 25 febbraio 2003)
+del 9 dicembre 1997 (Stato 9 settembre 2003)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -62,7 +62,7 @@ ai servizi di telecomunicazione5
 1.
 
 Prescrizioni tecniche e amministrative relative agli elenchi degli abbonati al
-servizio telefonico pubblico (1a edizione)
+servizio telefonico pubblico (2a edizione)
 
 2.
 
@@ -93,7 +93,7 @@ chiamante (1a edizione)
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
 RS. È ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44,
-casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226).
+casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226, RU 2003 3246).
 
 Servizi di telecomunicazione e elementi d’indirizzo
 
@@ -106,19 +106,19 @@ Piani nazionali di numerazione e prescrizioni tecniche e
 amministrative relative agli elementi d’indirizzo6
 1.
 
-Piano di numerazione E.164/1998 (3a edizione)7
+...
 
 2.
 
-Piano di numerazione E.164/2002 (4a edizione)8
+Piano di numerazione E.164/2002 (5a edizione)7
 
 3.
 
-Piano di numerazione F.699
+Piano di numerazione F.698
 
 4.
 
-Piano di numerazione X.12110
+Piano di numerazione X.1219
 
 5.
 
@@ -128,7 +128,7 @@ attribuzione formale (3a edizione)
 6.
 
 Prescrizioni tecniche e amministrative relative all’utilizzo di numeri brevi
-senza attribuzione formale (3a edizione)
+senza attribuzione formale (4e edizione)
 
 7.
 
@@ -138,16 +138,17 @@ comunicazione (4a edizione)
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (7a edizione)
+E.164 (8a edizione)
 
 9.
 
 Prescrizioni tecniche e amministrative relative all’utilizzazione di numeri di
 chiamata senza attribuzione formale
 
-10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri individuali (3a edizione)
-11. Prescrizioni tecniche e amministrative relative all’introduzione del piano di
-numerazione E.164/2002 (3a edizione)
+10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri
+individuali (3a edizione)
+11. Prescrizioni tecniche e amministrative relative alla migrazione dei numeri 01
+verso 044 (4a edizione)
 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi
 d’informazione sugli elenchi (2a edizione)
 13. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
@@ -158,14 +159,13 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.ch»
 7
 8
 9
-10
 
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato né nella RU né nella RS. È ottenibile presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 1999 600 2470
-3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368).
-Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
-Approvato dalla Commissione federale delle comunicazioni il 20 giugno 2000.
+3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673,
+2003 276 368 3246).
+Approvato dalla Commissione federale delle comunicazioni il 20 ago. 2003.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 
