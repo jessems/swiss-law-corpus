@@ -1,0 +1,144 @@
+---
+jurisdiction: "AG"
+number: "253.330"
+title: "Dekret über die Organisation der Strafanstalt Lenzburg"
+lang: "de"
+version: "2005-04-01"
+source: "https://www.lexfind.ch/tolv/340/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/71"
+format: "pdf"
+---
+
+253.330
+
+Dekret
+über die Organisation der Strafanstalt Lenzburg
+Vom 27. Oktober 1959
+
+Der Grosse Rat des Kantons Aargau,
+gestützt auf § 20 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958 1),
+beschliesst:
+
+I. Zweck
+§ 1 2)
+§ 1a 3)
+§ 2 4)
+
+II. Organisation
+§ 3 5)
+Die Strafanstalt hat folgende Organe:
+a) ... 1)
+
+1) SAR 251.100
+2) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+3) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. April 2005 (AGS 2004 S. 7).
+4) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+5) Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS
+
+2001 S. 97).
+
+1
+
+253.330
+
+Organisation der Strafanstalt Lenzburg
+
+b)
+c)
+
+... 2)
+... 3)
+
+1) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. April 2005 (AGS 2004 S. 7).
+2) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+3) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+
+2
+
+Organisation der Strafanstalt Lenzburg
+
+253.330
+
+A. Die Strafhauskommission
+§§ 4–6 1)
+
+B. Die Sozialdienstkonferenz 2)
+§ 7 3)
+
+C. Der Direktor
+§§ 8–10 4)
+
+D. Der Verwalter
+§ 11 5)
+
+E. Die übrigen Angestellten 6)
+§ 12 7)
+
+F. Gemeinsame Bestimmungen
+§ 13 1)
+
+1) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. April 2005 (AGS 2004 S. 7).
+2) Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS
+
+2001 S. 97).
+3) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+4) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+5) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+6) Fassung gemäss Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS
+
+2001 S. 97).
+7) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+
+3
+
+253.330
+
+Organisation der Strafanstalt Lenzburg
+
+§ 14 2)3)
+§ 15 4)
+
+III. Schlussbestimmung
+§ 16 5)
+
+Inkrafttreten: 1. Januar 1960
+
+1) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+2) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. März 2004 (AGS 2004 S. 7).
+3) Aufgehoben durch Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS
+
+2001 S. 97).
+4) Aufgehoben durch Dekret vom 27. März 2001, in Kraft seit 1. April 2001 (AGS
+
+2001 S. 97).
+5) Aufgehoben durch § 17 der Verordnung über die Organisation der Strafanstalt
+
+Lenzburg vom 21. Januar 2004, in Kraft seit 1. April 2005 (AGS 2004 S. 7).
+
+4
