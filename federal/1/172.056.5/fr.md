@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2003-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20031202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20031202-fr-pdf-a.pdf"
+version: "2004-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 2 décembre 2003)
+des 25 novembre 1994/15 mars 2001 (Etat le 24 février 2004)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -720,7 +720,9 @@ Canton
 
 Adhésion
 
+Zurich
 Berne
+Obwald
 Fribourg
 Bâle-Ville
 Schaffhouse
@@ -728,7 +730,9 @@ Appenzell Rh.-Ext.
 Saint-Gall
 Valais
 
+11 décembre
 1er janvier
+20 janvier
 1er janvier
 1er janvier
 15 avril
@@ -739,6 +743,8 @@ Valais
 Entrée en vigueur
 
 2003
+2003
+2004
 2002
 2003
 2003
@@ -746,7 +752,9 @@ Entrée en vigueur
 2003
 2003
 
+24 février
 28 janvier
+24 février
 28 janvier
 28 janvier
 6 mai
@@ -754,20 +762,24 @@ Entrée en vigueur
 28 janvier
 5 août
 
+200421
 2003
+200422
 2003
-2003
-200321
-200322
 2003
 200323
+200324
+2003
+200325
 
-Annexes24
+Annexes26
 
 21
 22
 23
 24
+25
+26
 
 10
 
@@ -780,6 +792,8 @@ Valeurs-seuils selon les dispositions des traités internationaux
 Valeurs seuils et procédures applicables aux marchés non soumis aux traités
 internationaux
 
+RO 2004 919
+RO 2004 919
 RO 2003 939
 RO 2003 4119
 RO 2003 2373
@@ -794,12 +808,12 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics25 (OMC)
+Accord relatif aux marchés publics27 (OMC)
 
 Adjudicateurs
 
 Valeurs-seuils en CHF
-(valeur-seuils en DTS)
+(valeurs-seuils en DTS)
 marchés
 de construction
 (valeur totale)
@@ -836,7 +850,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération26,
+En vertu de l’accord entre la Communauté européenne et la Confédération28,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -903,8 +917,8 @@ dans le secteur des télécommunications
 960 000
 (600 000)
 
-25
-26
+27
+28
 
 RS 0.632.231.422
 RS 0.172.052.68
