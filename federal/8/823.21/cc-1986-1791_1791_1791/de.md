@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20021101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 19. November 2002)
+vom 6. Oktober 1986 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -1153,13 +1153,11 @@ e.
 
 die notwendigen finanziellen Mittel hat.
 
-Art. 35
+Art. 3591
 
-Pflege- und Adoptivkinder
+Pflegekinder
 
-Pflege- und Adoptivkindern können Aufenthaltsbewilligungen erteilt werden, wenn
-die zivilrechtlichen Voraussetzungen für die Aufnahme von Pflegekindern oder die
-Adoption erfüllt sind.
+Pflegekindern können Aufenthaltsbewilligungen erteilt werden, wenn die zivilrechtlichen Voraussetzungen für die Aufnahme von Pflegekindern erfüllt sind.
 Art. 36
 
 Andere nichterwerbstätige Ausländer
@@ -1183,23 +1181,26 @@ Grundsatz
 gatten und der ledigen Kinder unter 18 Jahren, für die er zu sorgen hat, bewilligen.
 2 Kurzaufenthalter, Stagiaires, Studenten und Kurgäste dürfen ihre Familien in der
 
-Regel nicht nachziehen lassen.91
+Regel nicht nachziehen lassen.92
 Art. 39
-1 Dem
 
 Voraussetzungen
-Ausländer kann der Familiennachzug ohne Wartefrist bewilligt werden,
 
-wenn:92
+1 Dem
+
+Ausländer kann der Familiennachzug ohne Wartefrist bewilligt werden,
+wenn:93
 a.
 
 90
 91
 92
+93
 
 sein Aufenthalt und gegebenenfalls seine Erwerbstätigkeit gefestigt erscheinen;
-
 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+Fassung gemäss Ziff. II der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4167).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Fassung gemäss Ziff. I der V vom 20. Okt. 1993 (AS 1993 2944).
@@ -1227,7 +1228,7 @@ ist.
 2 Eine Wohnung ist angemessen, wenn sie den Anforderungen entspricht, die für
 Schweizerbürger in der gleichen Gegend gelten.
 
-Art. 4093
+Art. 4094
 
 5. Kapitel: Verfahren und Behörden
 1. Abschnitt: Verfahren der Arbeitsmarktbehörden
@@ -1273,7 +1274,7 @@ verknüpfen.
 
 kann jedoch trotz einem positiven Vorentscheid die Bewilligung aus andern als wirtschaftlichen oder arbeitsmarktlichen Gründen verweigern.
 
-93
+94
 
 18
 
@@ -1284,7 +1285,7 @@ Begrenzung der Zahl der Ausländer
 823.21
 
 5 Vorentscheide zu Jahresbewilligungen nach Artikel 14 und zu Bewilligungen für
-Kurzaufenthalter nach Artikel 20 leitet die kantonale Arbeitsmarktbehörde zur Zustimmung an das BFA weiter.94
+Kurzaufenthalter nach Artikel 20 leitet die kantonale Arbeitsmarktbehörde zur Zustimmung an das BFA weiter.95
 
 Art. 43
 
@@ -1311,13 +1312,13 @@ das Einverständnis zur Erwerbstätigkeit erteilt, falls er in einem andern Kant
 
 e.
 
-...95
+...96
 
-f.96 das Einverständnis zur vorübergehenden Tätigkeit ausserhalb desjenigen
+f.97 das Einverständnis zur vorübergehenden Tätigkeit ausserhalb desjenigen
 Kantons erteilt, von dem er eine Grenzgängerbewilligung besitzt.
 2 Die kantonale Arbeitsmarktbehörde prüft für ihre Stellungnahme in der Regel die
 
-gleichen Voraussetzungen wie für den Vorentscheid zu Bewilligungen. Für eine Erwerbstätigkeit ausserhalb des Bewilligungskantons kann sich die Arbeitsmarktbehörde des Zweitkantons auf den Vorentscheid des Bewilligungskantons stützen.97
+gleichen Voraussetzungen wie für den Vorentscheid zu Bewilligungen. Für eine Erwerbstätigkeit ausserhalb des Bewilligungskantons kann sich die Arbeitsmarktbehörde des Zweitkantons auf den Vorentscheid des Bewilligungskantons stützen.98
 3 Die kantonalen Arbeitsmarktbehörden können im Einvernehmen mit dem BFA an-
 
 stelle von einzelnen Stellungnahmen nach Absatz 1 die Pauschalzustimmung für bestimmte Personen- und Gesuchskategorien erteilen.
@@ -1334,13 +1335,13 @@ Art. 45
 
 Verfahren für Verfügungen des BFA
 
-1 - 2 ...98
+1 - 2 ...99
 
-94
 95
 96
 97
 98
+99
 
 Eingefügt durch Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
@@ -1376,16 +1377,16 @@ ausnahmsweise vor Ablauf der Frist verlängern.
 2. Abschnitt:
 Kontrolle der Bewilligungen durch das Bundesamt für
 Ausländerfragen
-Art. 4799
-1 Das BFA führt nach der Verordnung vom 23. November 1994100 über das Zentrale
+Art. 47100
+1 Das BFA führt nach der Verordnung vom 23. November 1994101 über das Zentrale
 
 Ausländerregister (ZAR) eine automatisierte Kontrolle der Einreiseentscheide und
 Aufenthaltsbewilligungen durch.
-2 Es kontrolliert namentlich die Einhaltung der Höchstzahlen.101
-3 Die Zusicherung der Aufenthaltsbewilligung sowie die Ermächtigung zur Visumerteilung müssen über das ZAR ausgestellt werden.102
+2 Es kontrolliert namentlich die Einhaltung der Höchstzahlen.102
+3 Die Zusicherung der Aufenthaltsbewilligung sowie die Ermächtigung zur Visumerteilung müssen über das ZAR ausgestellt werden.103
 4 Die Zusicherung der Aufenthaltsbewilligung ist nur gültig, wenn sie auf einem
 
-vom BFA bezeichneten Sicherheitspapier ausgedruckt wird.103
+vom BFA bezeichneten Sicherheitspapier ausgedruckt wird.104
 
 3. Abschnitt: Auskunftspflicht
 Art. 48
@@ -1395,16 +1396,16 @@ sischen und kantonalen Behörden auf Verlangen Einblick in ihre Bücher und Korr
 2 Die Behörden können im Einvernehmen mit dem Gesuchsteller auf dessen Kosten
 die nötigen Untersuchungen durch Sachverständige vornehmen lassen.
 
-99
 100
 101
+102
 
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
 SR 142.215
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
-102 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
 103 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+104 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
 
 20
 
@@ -1419,11 +1420,11 @@ Kantonale Arbeitsmarktbehörden
 
 1 Die kantonalen Arbeitsmarktbehörden sind zuständig für:
 
-a.104 Verfügungen zu Lasten der Höchstzahlen des Kantons für Jahresaufenthalter
+a.105 Verfügungen zu Lasten der Höchstzahlen des Kantons für Jahresaufenthalter
 (Art. 14) und Kurzaufenthalter (Art. 20);
-a.bis ... 105
-a.ter ... 106
-b.107 die Festlegung der Höchstzahl pro Betrieb von Cabaret-Tänzerinnen (Art. 20
+a.bis ... 106
+a.ter ... 107
+b.108 die Festlegung der Höchstzahl pro Betrieb von Cabaret-Tänzerinnen (Art. 20
 Abs. 4) im Einvernehmen mit den kantonalen Fremdenpolizeibehörden;
 c.
 
@@ -1452,12 +1453,11 @@ Art. 50
 
 BFA
 
-Das BFA ist zuständig für:108
-a.109 die Genehmigung der Höchstzahlen pro Betrieb von Cabaret-Tänzerinnen
+Das BFA ist zuständig für:109
+a.110 die Genehmigung der Höchstzahlen pro Betrieb von Cabaret-Tänzerinnen
 (Art. 20 Abs. 4);
-b.110 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
+b.111 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
 
-104
 105
 106
 107
@@ -1466,14 +1466,15 @@ b.110 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
 110
 111
 112
+113
 
 c.
 
-...111
+...112
 
 d.
 
-...112
+...113
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234). Fassung gemäss Ziff. I
 der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002 (AS 2002 1769).
@@ -1496,14 +1497,14 @@ Aufgehoben durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-e.113 Verfügungen über die Verlängerung von Stagiaires-Bewilligungen (Art. 22
+e.114 Verfügungen über die Verlängerung von Stagiaires-Bewilligungen (Art. 22
 und 25 Abs. 5);
-...114
+...115
 
 f.
 
-g.115 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
-h. - i. ...116
+g.116 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
+h. - i. ...117
 
 5. Abschnitt: Zuständigkeiten der Ausländerbehörden
 Art. 51
@@ -1511,13 +1512,13 @@ Art. 51
 Kantonale Fremdenpolizeibehörden
 
 Die kantonalen Fremdenpolizeibehörden sind zuständig für die Erteilung und Verlängerung von Bewilligungen. Erwerbstätigen Ausländern erteilen sie Bewilligungen
-erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des BFA.117
+erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des BFA.118
 Art. 52
 
 BFA
 
 Das BFA ist zuständig für:
-a.118 Ausnahmen von der zahlenmässigen Begrenzung nach Artikel 13 Buchstaben b, f und l;
+a.119 Ausnahmen von der zahlenmässigen Begrenzung nach Artikel 13 Buchstaben b, f und l;
 b.
 
 die Zustimmung zu erstmaligen Aufenthaltsbewilligungen und Verlängerungen für
@@ -1534,12 +1535,12 @@ die Kontrolle der Bewilligungen (Art. 47).
 Art. 53
 1 Gegen Verfügungen nach dieser Verordnung kann Beschwerde geführt werden.
 
-113
 114
 115
 116
 117
 118
+119
 
 22
 
@@ -1558,10 +1559,10 @@ Begrenzung der Zahl der Ausländer
 
 2 Erstinstanzliche Verfügungen des BFA können an das Eidgenössische Justiz- und
 
-Polizeidepartement weitergezogen werden.119
+Polizeidepartement weitergezogen werden.120
 3 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht. Das
 
-Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfahrensgesetz120 und dem Bundesrechtspflegegesetz121.
+Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfahrensgesetz121 und dem Bundesrechtspflegegesetz122.
 4 Auch der Arbeitgeber ist zur Beschwerde berechtigt.
 
 7. Kapitel: Strafbestimmungen; Sanktionen
@@ -1585,7 +1586,7 @@ ligung beschäftigt wurden, fallen zulasten des Arbeitgebers. Kommt dieser seine
 Verpflichtung nicht nach und muss die verfügende Behörde die Kosten vorschiessen, bleibt der Rückgriff auf ihn vorbehalten.
 
 8. Kapitel: Schlussbestimmungen
-Art. 56122
+Art. 56123
 
 Aufsicht
 
@@ -1596,21 +1597,21 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
-119
 120
 121
 122
 123
 124
+125
 
 1.
 
-Verordnung des Bundesrates vom 26. Oktober 1983123 über die Begrenzung
+Verordnung des Bundesrates vom 26. Oktober 1983124 über die Begrenzung
 der Zahl der erwerbstätigen Ausländer;
 
 2.
 
-Verordnung des EVD vom 26. Oktober 1983124 über die Begrenzung der
+Verordnung des EVD vom 26. Oktober 1983125 über die Begrenzung der
 Zahl der erwerbstätigen Ausländer;
 
 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
@@ -1628,15 +1629,15 @@ Arbeitsmarkt und Arbeitsbeschaffung
 
 3.
 
-Verordnung des EJPD vom 26. Oktober 1983125 über die Begrenzung der
+Verordnung des EJPD vom 26. Oktober 1983126 über die Begrenzung der
 Zahl der Ausländer;
 
 4.
 
-Verfügung des EJPD vom 21. März 1949126 über den Stellenwechsel ausländischer Arbeitskräfte;
+Verfügung des EJPD vom 21. März 1949127 über den Stellenwechsel ausländischer Arbeitskräfte;
 
-5.127 Bundesratsbeschluss vom 17. Mai 1949128 über den Widerruf von Aufenthaltsbewilligungen von ausländischen Arbeitskräften.
-2 Die Vollziehungsverordnung vom 1. März 1949129 zum ANAG wird wie folgt geändert:
+5.128 Bundesratsbeschluss vom 17. Mai 1949129 über den Widerruf von Aufenthaltsbewilligungen von ausländischen Arbeitskräften.
+2 Die Vollziehungsverordnung vom 1. März 1949130 zum ANAG wird wie folgt geändert:
 
 Streichung eines Begriffs
 Der bisherige Begriff «Toleranz» bzw. «Toleranzbewilligung» wird unter entsprechender grammatikalischer Anpassung der betreffenden Textstellen gestrichen
@@ -1647,10 +1648,10 @@ Aufgehoben
 Art. 13 Abs. 4
 ...
 Art. 18 Abs. 7 sowie 24 Abs. 1 und 2
-Aufgehoben.130
+Aufgehoben.131
 3 ...
 
-Art. 58131
+Art. 58132
 
 Übergangsbestimmungen
 
@@ -1663,13 +1664,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1986 in Kraft.
 
-125
 126
 127
 128
 129
 130
 131
+132
 
 24
 
@@ -1686,7 +1687,7 @@ Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 
 Begrenzung der Zahl der Ausländer
 
-Anhang 1132
+Anhang 1133
 (Art. 14 und 15)
 1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätigkeit
 
@@ -1755,12 +1756,12 @@ Jura
 Höchstzahl für den Bund: 2000
 
 2 Die Höchstzahlen gelten für die Zeit vom 1. November 2002 bis 31. Oktober 2003
-3 Die durch die Änderung vom 22. Mai 2002133 der Verordnung des Bundesrates
+3 Die durch die Änderung vom 22. Mai 2002134 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden den Höchstzahlen des Bundes (Abs. 1 Bst. b) angerechnet.
 
-132
 133
+134
 
 Fassung gemäss Ziff. II der V vom 30. Okt. 2002 (AS 2002 3571).
 AS 2002 1778
@@ -1771,7 +1772,7 @@ AS 2002 1778
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang 2134
+Anhang 2135
 (Art. 20 und 21)
 1 Die Höchstzahlen der Bewilligungen für Kurzaufenthalter werden insgesamt auf
 5000 festgesetzt:
@@ -1840,12 +1841,12 @@ Jura
 Höchstzahl für den Bund: 2500
 
 2 Die Höchstzahlen gelten für die Zeit vom 1. November 2002 bis 31. Oktober 2003.
-3 Die durch die Änderung vom 22. Mai 2002135 der Verordnung des Bundesrates
+3 Die durch die Änderung vom 22. Mai 2002136 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden den Höchstzahlen des Bundes (Abs. 1 Bst. b) angerechnet.
 
-134
 135
+136
 
 26
 
@@ -1856,9 +1857,9 @@ Begrenzung der Zahl der Ausländer
 
 823.21
 
-Anhang 3136
+Anhang 3137
 
-136
+137
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 23. Mai 2001 (AS 2002 1769).
 

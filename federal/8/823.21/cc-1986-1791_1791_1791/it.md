@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20021101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 19 novembre 2002)
+del 6 ottobre 1986 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -157,8 +157,8 @@ una carta d’identità rilasciata dal Dipartimento federale degli affari esteri
 
 RS 0.632.31
 Introdotto dal n. I dell’O del 22 mag. 2002 (RU 2002 1778).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Introdotta dal n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
 Introdotta dal n. I dell’O del 16 ott. 1991 (RU 1991 2236).
 Introdotto dal n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
@@ -234,10 +234,10 @@ Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5243).
 
@@ -313,8 +313,8 @@ che ha notificato il posto vacante presso la competente autorità preposta al
 mercato del lavoro e che detta autorità non ha potuto trovare un lavoratore
 entro un periodo di tempo ragionevole;
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 5 ott. 1987 (RU 1987 1334).
 
 Limitazione dell'effettivo degli stranieri – O
@@ -447,12 +447,12 @@ l’importo del salario versato raggiunge, dopo deduzione dei costi accessori
 lavoro.33
 
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Nuovo testo del per. giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 
 Limitazione dell'effettivo degli stranieri – O
@@ -592,8 +592,8 @@ scuole professionali o specialistiche a tempo pieno con periodo di pratica obbli
 
 Abrogato dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 24 ott. 1990 (RU 1990 1720).
 RU 1987 518
@@ -654,8 +654,8 @@ Abrogato dal n. I dell’O del 5 ott. 1987 (RU 1987 1334).
 Introdotta dal n. I dell’O del 5 ott. 1987 (RU 1987 1334). Nuovo testo giusta il n. I dell’O
 del 25 ott. 1995 (RU 1995 4869).
 Introdotta dal n. I dell’O del 19 ott. 1994 (RU 1994 2310).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 21 apr. 1993 (RU 1993 1460). Nuovo testo giusta il n. I
 dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
@@ -710,19 +710,19 @@ su tale termine e può comportare al massimo un mese.62
 
 10
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 23 mag. 2001 (RU 2001 1472). Abrogato dal n. I dell’O del
 30 ott. 2002 (RU 2002 3571).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 24 ott. 1990 (RU 1990 1720).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869). Nuovo testo giusta il n. I
 dell’O del 30 ott. 2002 (RU 2002 3571).
@@ -779,8 +779,8 @@ certificato di domicilio.
 
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869). Nuovo testo giusta il n. I
 dell’O del 25 feb. 1998 (RU 1998 860).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 Introdotto dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 
@@ -833,15 +833,15 @@ complessiva di 24 mesi.73
 
 12
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 RU 1987 518
 Abrogato dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotto dal n. I dell’O del 20 ott. 1993 (RU 1993 2944).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 
 Limitazione dell'effettivo degli stranieri – O
 
@@ -897,8 +897,8 @@ Art. 2881
 80
 81
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Introdotto dal n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 5 ott. 1987 (RU 1987 1334).
@@ -957,8 +957,8 @@ dopo il primo anno, non necessita di un permesso se il Cantone non lo prescrive.
 
 14
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogata dal n. I dell’O del 21 ott. 1992 (RU 1992 2040).
 Nuovo testo giusta il n. I dell’O del 5 ott. 1987 (RU 1987 1334).
 Nuovo testo giusta il n. I dell’O del 5 ott. 1987 (RU 1987 1334).
@@ -1112,37 +1112,42 @@ e.
 
 dispone dei mezzi finanziari necessari.
 
-Art. 35
+Art. 3596
 
-Affiliati e adottati
+Affiliati
 
-Possono essere rilasciati permessi di dimora ad affiliati e adottati se sono adempiute
-le disposizioni di diritto civile sulla filiazione e l’adozione.
+Possono essere rilasciati permessi di dimora ad affiliati se sono adempiute le
+disposizioni di diritto civile sull’affiliazione.
 Art. 36
 
 Altri stranieri che non esercitano un’attività lucrativa
 
 Per motivi importanti possono essere rilasciati permessi di dimora ad altri stranieri
 che non esercitano un’attività lucrativa.
-Art. 37
 
-Disposizioni cantonali più severe in materia di ammissione
-
-I Cantoni possono imporre condizioni più severe per l’ammissione di stranieri che
-non esercitano un’attività lucrativa.
 93
 94
 95
+96
 
 16
 
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
+Nuovo testo giusta il n. II dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4167).
 
 Limitazione dell'effettivo degli stranieri – O
 
+Art. 37
+
 823.21
+
+Disposizioni cantonali più severe in materia di ammissione
+
+I Cantoni possono imporre condizioni più severe per l’ammissione di stranieri che
+non esercitano un’attività lucrativa.
 
 Capitolo 4: Ricongiungimento familiare
 Art. 38
@@ -1155,14 +1160,14 @@ raggiungere in Svizzera dal coniuge e dai figli sotto i 18 anni, non coniugati, 
 deve prendersi cura.
 2 I dimoranti temporanei, i praticanti, gli studenti e gli ospiti di un luogo di cura non
 
-possono di regola farsi raggiungere dalle famiglie.96
+possono di regola farsi raggiungere dalle famiglie.97
 Art. 39
 
 Condizioni
 
 1 Lo straniero può essere autorizzato a farsi raggiungere dalla famiglia senza termine
 
-d’attesa se:97
+d’attesa se:98
 a.
 
 la sua dimora e, se del caso, la sua attività lucrativa appaiono stabili;
@@ -1182,7 +1187,7 @@ d.
 2 Un alloggio è conveniente se risponde ai requisiti che, nella stessa regione, sono
 
 validi anche per i cittadini svizzeri.
-Art. 4098
+Art. 4099
 
 Capitolo 5: Procedura e autorità
 Sezione 1: Procedura delle autorità preposte al mercato del lavoro
@@ -1197,12 +1202,12 @@ de l’autorità cantonale preposta al mercato del lavoro.
 
 per decisione, all’UFDS.
 
-96
 97
 98
+99
 
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1993 (RU 1993 2944).
 Abrogato dal n. I dell’O del 20 ott. 1993 (RU 1993 2944).
 
@@ -1231,7 +1236,7 @@ una ditta con sede all’estero faccia eseguire, lavori o prestare servizi in Sv
 
 c.
 
-uno straniero eserciti eccezionalmente99 un’attività lucrativa indipendente.
+uno straniero eserciti eccezionalmente100 un’attività lucrativa indipendente.
 
 2 L’autorità preposta al mercato del lavoro dà una decisione di massima anche quando uno straniero ha interrotto la dimora e, per questo motivo, ha bisogno di un nuovo permesso.
 3 Le autorità preposte al mercato del lavoro possono vincolare le proprie decisioni a
@@ -1242,7 +1247,7 @@ condizioni e a obblighi.
 Dette autorità possono però, nonostante la decisione di massima positiva, rifiutare il
 permesso per considerazioni diverse da quelle dell’economia o del mercato del lavoro.
 5 L’autorità cantonale preposta al mercato del lavoro inoltra all’UFDS, per approvazione, le decisioni preliminari relative ai permessi annuali giusta l’articolo 14 e ai
-permessi per dimoranti temporanei giusta l’articolo 20.100
+permessi per dimoranti temporanei giusta l’articolo 20.101
 
 Art. 43
 
@@ -1270,15 +1275,15 @@ permesso di dimora in un altro Cantone (art. 8 cpv. 2 LDDS);
 
 e.
 
-... 101
+... 102
 
-f.102 il consenso ad esercitare un’attività temporanea fuori del Cantone che gli ha
+f.103 il consenso ad esercitare un’attività temporanea fuori del Cantone che gli ha
 rilasciato il permesso per frontalieri.
 
-99
 100
 101
 102
+103
 
 18
 
@@ -1293,7 +1298,7 @@ Limitazione dell'effettivo degli stranieri – O
 
 2 Per dare il loro parere, le autorità cantonali preposte al mercato del lavoro esaminano di regola se sono adempiute le stesse condizioni come per la decisione di massima per il rilascio dei permessi. Per un’attività lucrativa fuori del Cantone che ha
 rilasciato il permesso, le autorità preposte al mercato del lavoro del secondo Cantone
-possono basarsi sulla decisione di massima del Cantone che ha rilasciato il permesso.103
+possono basarsi sulla decisione di massima del Cantone che ha rilasciato il permesso.104
 3 Le autorità cantonali preposte al mercato del lavoro possono, d’intesa con l’UFDS,
 
 dare un’approvazione generale per talune categorie di persone e di domande in luogo
@@ -1312,7 +1317,7 @@ Art. 45
 
 Procedura relativa alle decisioni dell’UFDS
 
-1 e 2 ...104
+1 e 2 ...105
 3 I praticanti devono presentare la domanda alle autorità del mercato del lavoro del
 proprio Paese d’origine. Queste la sottopongono per decisione all’UFDS. Per il rimanente, la procedura è retta dagli accordi bilaterali.
 
@@ -1328,11 +1333,11 @@ validità è di sei mesi al massimo.
 d’assicurazione per un determinato straniero, la decisione decade.
 3 Le competenti autorità preposte al mercato del lavoro possono, su domanda, pro-
 
-rogare eccezionalmente prima della scadenza la validità di una decisione105.
+rogare eccezionalmente prima della scadenza la validità di una decisione106.
 
-103
 104
 105
+106
 
 Nuovo testo giusta il n. I dell’O del 16 ott. 1991 (RU 1991 2236).
 Abrogati dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
@@ -1346,16 +1351,16 @@ Mercato del lavoro e occasioni di lavoro
 
 Sezione 2:
 Controllo dei permessi da parte dell’Ufficio federale degli stranieri
-Art. 47106
-1 L’UFDS107 effettua, conformemente all’ordinanza del 23 novembre 1994108 sul
+Art. 47107
+1 L’UFDS108 effettua, conformemente all’ordinanza del 23 novembre 1994109 sul
 
 Registro centrale degli stranieri (RCS), un controllo automatizzato delle decisioni
 d’entrata e dei permessi di dimora.
-2 Controlla segnatamente il rispetto dei contingenti massimi.109
+2 Controlla segnatamente il rispetto dei contingenti massimi.110
 3 L’assicurazione di rilascio di un permesso di dimora e l’autorizzazione a rilasciare
-un visto devono essere allestite con l’ausilio del RCS.110
+un visto devono essere allestite con l’ausilio del RCS.111
 4 L’assicurazione di rilascio di un permesso di dimora è valida soltanto se allestita su
-carta di sicurezza approvata dall’UFDS.111
+carta di sicurezza approvata dall’UFDS.112
 
 Sezione 3: Obbligo di informare le autorità
 Art. 48
@@ -1370,10 +1375,9 @@ Autorità preposte al mercato del lavoro
 
 1 Le autorità cantonali preposte al mercato del lavoro sono competenti per:
 
-a.112 le decisioni relative ai permessi computati sui contingenti cantonali per dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
-a.bis ...113
+a.113 le decisioni relative ai permessi computati sui contingenti cantonali per dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
+a.bis ...114
 
-106
 107
 108
 109
@@ -1381,14 +1385,15 @@ a.bis ...113
 111
 112
 113
+114
 
 20
 
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 Nuova espressione giusta il n. I 2 dell’O del 25 feb. 1998 (RU 1998 860). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 RS 142.215
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 Introdotta dal n. I dell’O del 18 ott. 1989 (RU 1989 2234). Nuovo testo giusta il n. I
@@ -1399,8 +1404,8 @@ Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-a.ter ...114
-b.115 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
+a.ter ...115
+b.116 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
 con le autorità cantonali di polizia degli stranieri (art. 20 cpv. 4);
 c.
 
@@ -1429,27 +1434,26 @@ Art. 50
 
 UFDS
 
-L’UFDS è competente per:116
-a.117 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
+L’UFDS è competente per:117
+a.118 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
 cpv. 4);
-b.118 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
+b.119 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
 c.
-
-...119
-
-d.
 
 ...120
 
-e.121 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
+d.
+
+...121
+
+e.122 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
 f.
 
-... 122
+... 123
 
-g.123 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
-h. e i. ... 124
+g.124 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
+h. e i. ... 125
 
-114
 115
 116
 117
@@ -1460,6 +1464,7 @@ h. e i. ... 124
 122
 123
 124
+125
 
 Introdotta dal n. I dell’O del 24 ott. 1990 (RU 1990 1720). Abrogata dal n. I dell’O del
 23 mag. 2001 (RU 2002 1769).
@@ -1468,12 +1473,12 @@ del 25 ott. 1995 (RU 1995 4869).
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 Abrogata dal n. I dell’O del 21 apr. 1993 (RU 1993 1460). Nuovo testo giusta n. I dell’O
 del 25 feb. 1998 (RU 1998 860).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogata dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Abrogata dal n. I dell’O del 16 ott. 1991 (RU 1991 2236).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 Abrogata dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 Abrogate dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
@@ -1490,13 +1495,13 @@ Art. 51
 Autorità cantonali di polizia degli stranieri
 
 Le autorità cantonali di polizia degli stranieri sono competenti per il rilascio e la proroga dei permessi. Possono rilasciare permessi a stranieri che esercitano un’attività
-lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFDS.125
+lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFDS.126
 Art. 52
 
 UFDS
 
 L’UFDS è competente per:
-a.126 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
+a.127 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
 b.
 
 l’approvazione per permessi annuali rilasciati la prima volta e le proroghe
@@ -1517,21 +1522,21 @@ Art. 53
 
 corso.
 2 L’autorità di ricorso per le decisioni di prima istanza dell’UFDS è il Dipartimento
-federale di giustizia e polizia.127
+federale di giustizia e polizia.128
 3 La procedura delle autorità cantonali è retta dal diritto cantonale. La procedura
-delle autorità federali è retta dalla legge federale sulla procedura amministrativa128 e
-dalla legge federale sull’organizzazione giudiziaria129.
+delle autorità federali è retta dalla legge federale sulla procedura amministrativa129 e
+dalla legge federale sull’organizzazione giudiziaria130.
 4 Anche il datore di lavoro ha diritto di ricorrere.
 
-125
 126
+127
 
 Nuovo testo del per. giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
-127 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
-128 RS 172.021
-129 RS 173.110
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
+128 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
+129 RS 172.021
+130 RS 173.110
 
 22
 
@@ -1561,7 +1566,7 @@ zioni.
 carico del datore di lavoro. Ove questi non si conformi all’obbligo, l’autorità competente, se anticipa le spese, ha diritto di regresso verso il datore di lavoro.
 
 Capitolo 8: Disposizioni finali
-Art. 56130
+Art. 56131
 
 Vigilanza
 
@@ -1572,30 +1577,30 @@ Abrogazione e modificazioni
 
 1 Sono abrogati:
 
-130
 131
 132
 133
 134
+135
 
 1.
 
-L’ordinanza del 26 ottobre 1983131 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
+L’ordinanza del 26 ottobre 1983132 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 2.
 
-L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983132
+L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983133
 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 3.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 26 ottobre
-1983133 che limita l’effettivo degli stranieri;
+1983134 che limita l’effettivo degli stranieri;
 
 4.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 21 marzo
-1949134 concernente il cambiamento di posto dei lavoratori stranieri;
+1949135 concernente il cambiamento di posto dei lavoratori stranieri;
 
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 [RU 1983 1446, 1985 1590, 1986 4 n. I 7]
@@ -1609,8 +1614,8 @@ Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 
 Mercato del lavoro e occasioni di lavoro
 
-5.135 Il decreto del Consiglio federale del 17 maggio 1949136 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
-2 L’ordinanza d’esecuzione del 1° marzo 1949137 della LDDS è modificata come segue:
+5.136 Il decreto del Consiglio federale del 17 maggio 1949137 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
+2 L’ordinanza d’esecuzione del 1° marzo 1949138 della LDDS è modificata come segue:
 
 Soppressione di un termine
 Il termine «tolleranza» rispettivamente «permesso di tolleranza» è soppresso con
@@ -1621,10 +1626,10 @@ Abrogato
 Art. 13 cpv. 4
 ...
 Art. 18 cpv. 7 e art. 24 cpv. 1 e 2
-Abrogati138
-3...139
+Abrogati139
+3...140
 
-Art. 58140
+Art. 58141
 
 Disposizioni transitorie
 
@@ -1638,12 +1643,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1986.
 
-135
 136
 137
 138
 139
 140
+141
 
 24
 
@@ -1652,14 +1657,14 @@ Introdotto dal n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 RS 142.201. Le modificazioni qui appresso sono inserite nell’O menzionata.
 Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 Abrogati dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002
-1769).
+Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+(RU 2002 1769).
 
 823.21
 
 Limitazione dell'effettivo degli stranieri – O
 
-Allegato 1141
+Allegato 1142
 (art. 14 e 15)
 1 I contingenti dei permessi annuali iniziali per l’esercizio di un’attività lucrativa sono stabiliti complessivamente a 4000:
 
@@ -1727,12 +1732,12 @@ Giura
 Contingente a disposizione della Confederazione: 2000
 
 2 I contingenti sono validi dal 1° novembre 2002 al 31 ottobre 2003.
-3 I contingenti liberati in virtù della modifica del 22 maggio 2002142 dell’ordinanza
+3 I contingenti liberati in virtù della modifica del 22 maggio 2002143 dell’ordinanza
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
-141
 142
+143
 
 Nuovo testo giusta il n. II dell’O del 30 ott. 2002 (RU 2002 3571).
 RU 2002 1778
@@ -1743,7 +1748,7 @@ RU 2002 1778
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato 2143
+Allegato 2144
 (art. 20 e 21)
 1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessivamente a 5000:
 
@@ -1811,12 +1816,12 @@ Giura
 Contingente a disposizione della Confederazione: 2500
 
 2 I contingenti sono validi dal 1° novembre 2002 al 31 ottobre 2003.
-3 I contingenti liberati in virtù della modifica del 22 maggio 2002144 dell’ordinanza
+3 I contingenti liberati in virtù della modifica del 22 maggio 2002145 dell’ordinanza
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
-143
 144
+145
 
 26
 
@@ -1827,10 +1832,10 @@ Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-Allegato 3145
+Allegato 3146
 (art. 20 e 21)
 
-145
+146
 
 Abrogato dal n. II cpv. 2 dell’O del 23 mag. 2001 (RU 2002 1769).
 
