@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/439_459_453"
 title: "Legge federale del 30 giugno 1927 sull'ordinamento dei funzionari (Ordinamento dei funzionari, OF)"
 short: "OF"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20000101-it-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20000801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Ordinamento dei funzionari
 172.221.10
 
 (OF)1
-del 30 giugno 1927 (Stato 29 febbraio 2000)
+del 30 giugno 1927 (Stato 25 luglio 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto il messaggio del Consiglio federale del 18 luglio 1924 2;
-visto l’articolo 85 numeri 1 e 3 della Costituzione federale 3,4
+visto il messaggio del Consiglio federale del 18 luglio 19242;
+visto l’articolo 85 numeri 1 e 3 della Costituzione federale3,4
 decreta:
 
 Parte prima: Rapporto d’impiego dei funzionari
@@ -27,20 +27,19 @@ Capitolo I: Definizione e formazione
 1. Definizione
 Art. 1
 1 È funzionario ai sensi della presente legge qualunque persona nominata in tale
-
 qualità dal Consiglio federale, da un servizio ad esso subordinato, dall’Assemblea
 federale o da un tribunale federale.5
 2 Il Consiglio federale forma l’elenco delle funzioni i cui titolari hanno la qualità di
-
 funzionari. Questo elenco dev’essere approvato dall’Assemblea federale.
 
 2. Eleggibilità
 Art. 2
 1 È eleggibile come funzionario ogni cittadino svizzero incensurato. Chi è interdetto
-
 o dichiarato incapace di esercitare una carica pubblica non può, fintanto che durano
 gli effetti di questo provvedimento, essere nominato.6
-2 In via eccezionale si può rinunciare, col consenso del Consiglio federale, al requisito della cittadinanza svizzera.
+2 In via eccezionale si può rinunciare, col consenso del Consiglio federale, al requi-
+
+sito della cittadinanza svizzera.
 
 RU 43 453 e CS 1 453
 1
@@ -74,7 +73,7 @@ Se il concorso non ha dato un esito soddisfacente, l’autorità eleggente può 
 la riapertura o provvedere al posto mediante assunzione.
 2 Il Consiglio federale designa le funzioni che possono essere occupate senza prece-
 
-dente concorso pubblico. Esso può delegare questa competenza a servizi subordi nati.
+dente concorso pubblico. Esso può delegare questa competenza a servizi subordinati.
 
 4. Requisiti per la nomina
 Art. 4
@@ -122,15 +121,15 @@ Capitolo II: Posizione del funzionario in generale
 1. Periodo amministrativo
 Art. 6
 1 Il periodo amministrativo è di quattro anni. Sono riservate le disposizioni speciali
+del diritto federale che stabiliscono un periodo più lungo.10
+2 Se la nomina avviene durante il periodo amministrativo, il rapporto d’impiego
+cessa alla fine del periodo
 
-del diritto federale che stabiliscono un periodo più lungo. 10
-2 Se la nomina
+3 Il Consiglio federale è autorizzato a far cessare il periodo amministrativo dei funzionari all’entrata in vigore di un nuovo ordinamento legislativo concernente i rapporti di lavoro presso la Confederazione e a disciplinare il passaggio del personale
+federale al regime del nuovo rapporto di lavoro.11
 
-avviene durante il periodo amministrativo, il rapporto d’impiego
-cessa alla fine del periodo.
-
-2. Incompatibilità11
-Art. 712
+2. Incompatibilità12
+Art. 713
 Il Consiglio federale disciplina le incompatibilità della funzione per parentela e affinità.
 
 3. Residenza, domicilio
@@ -142,16 +141,18 @@ competente.
 2 Il funzionario deve depositare nel luogo in cui risiede le sue carte di legittimazione.
 
 Non gli può essere negato il domicilio o la dimora.
-
 9
 10
 11
 12
+13
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
 in vigore dal 1° gen. 1998 (RS 783.1).
 Nuovo testo giusta il n. I della LF del 3 ott. 1958, in vigore dal 1° gen. 1959
 (RU 1959 29 42).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° ago. 2000 (RU 2000 1853
+1854; FF 1999 1343).
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
@@ -171,8 +172,7 @@ attitudini, che non rientra nelle incombenze ordinarie della sua funzione.
 5. Durata del lavoro
 Art. 10
 1 Il Consiglio federale stabilisce la durata e l’orario del lavoro. Il Tribunale federale e
-
-il Tribunale federale delle assicurazioni regolano queste condizioni per i loro funzionari.13
+il Tribunale federale delle assicurazioni regolano queste condizioni per i loro funzionari.14
 2 Quando il servizio lo esiga, il funzionario può essere chiamato a prestare l’opera
 
 sua anche fuori delle ore di servizio ordinarie e oltre la durata del lavoro prescritta.
@@ -193,7 +193,7 @@ al risultato di un esame.
 
 rale, che può delegare questa competenza a servizi subordinati.
 
-13
+14
 
 4
 
@@ -206,12 +206,10 @@ Ordinamento dei funzionari
 
 8. Diritto d’associazione
 Art. 13
-1 È garantito ai funzionari il diritto d’associazione nei limiti stabiliti dalla Costitu-
-
-zione federale14.
+1 È garantito ai funzionari il diritto d’associazione nei limiti stabiliti dalla Costituzione federale15.
 2 Il funzionario non può però far parte di un’associazione che persegue scopi o usa
 
-mezzi illeciti o pericolosi per lo Stato. Questa disposizione è applicata esclusivamente dal Consiglio federale.15
+mezzi illeciti o pericolosi per lo Stato. Questa disposizione è applicata esclusivamente dal Consiglio federale.16
 
 9. Esercizio di cariche pubbliche
 Art. 14
@@ -235,8 +233,8 @@ cedura e determina la posizione del funzionario che l’ha ottenuto. Per i funzi
 del Tribunale federale e del Tribunale federale delle assicurazioni, il permesso è dato
 dal proprio tribunale.
 
-14
 15
+16
 
 RS 101
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
@@ -248,20 +246,19 @@ Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 198
 
 Ordinamento dei funzionari
 
-9a. Incompatibilità16
-Art. 14a17
+9a. Incompatibilità17
+Art. 14a18
 I funzionari federali non possono essere contemporaneamente membri del Consiglio
 nazionale.
 
 10. Occupazioni accessorie
-Art. 1518
+Art. 1519
 1 Il
 
 funzionario non può esercitare un’occupazione accessoria che comprometta
 l’adempimento dei suoi doveri di servizio oppure sia incompatibile con la sua funzione.
 
 2 È incompatibile con la carica di funzionario l’esercizio di un’attività commerciale o
-
 industriale.
 3 Il Consiglio federale può subordinare ad autorizzazione l’esercizio di un’occupa-
 
@@ -277,14 +274,13 @@ Art. 16
 1 Le invenzioni fatte dal funzionario nell’esercizio delle sue funzioni o che hanno
 
 relazione con queste, appartengono alla Confederazione:
+a.
 
-16
 17
 18
+19
 
 6
-
-a.
 
 quando l’invenzione faccia parte dell’attività o degli obblighi di servizio del
 funzionario;
@@ -325,22 +321,14 @@ compensa secondo il libero apprezzamento del servizio competente.
 
 12. Alloggi di servizio
 Art. 17
-1 Il funzionario è obbligato ad abitare nell’alloggio di servizio assegnatogli dall’au-
-
-torità eleggente.
-2 Per l’uso dell’alloggio di servizio il funzionario deve pagare un compenso. Nel de-
-
-terminare questo compenso si deve tener equo conto dei vantaggi e degli inconvenienti cagionati da tale uso.
-3 Le norme per l’assegnazione di alloggi di servizio e per il calcolo dei compensi so-
-
-no stabilite dal Consiglio federale, che può delegare questa competenza a servizi subordinati.
+1 Il funzionario è obbligato ad abitare nell’alloggio di servizio assegnatogli dall’autorità eleggente.
+2 Per l’uso dell’alloggio di servizio il funzionario deve pagare un compenso. Nel determinare questo compenso si deve tener equo conto dei vantaggi e degli inconvenienti cagionati da tale uso.
+3 Le norme per l’assegnazione di alloggi di servizio e per il calcolo dei compensi sono stabilite dal Consiglio federale, che può delegare questa competenza a servizi subordinati.
 
 13. Uniforme
 Art. 18
 1 Il funzionario, tenuto a portare l’uniforme, la riceve gratuitamente.
-2 Le norme per la fornitura e l’uso dell’uniforme sono stabilite dal Consiglio federa-
-
-le, che può delegare questa competenza a servizi subordinati.
+2 Le norme per la fornitura e l’uso dell’uniforme sono stabilite dal Consiglio federale, che può delegare questa competenza a servizi subordinati.
 
 14. Facilitazioni di viaggio
 Art. 19
@@ -363,14 +351,14 @@ Art. 20
 Le norme per la classificazione degli uffici sono stabilite dal Consiglio federale, che
 può delegare questa competenza a servizi subordinati.
 
-16. Funzionari con luogo di servizio all’estero 19
-Art. 20a20
+16. Funzionari con luogo di servizio all’estero20
+Art. 20a21
 Per i rapporti di servizio dei funzionari occupati all’estero, il Consiglio federale disciplina le particolarità connesse con l’attività fuori del Paese, che risultano necessarie per la tutela degli interessi svizzeri nel quadro delle relazioni esterne.
 
 Capitolo III: Doveri del funzionario
 1. Dovere di prestar servizio
 Art. 21
-1 Il funzionario è tenuto a prestare un servizio personale. 21
+1 Il funzionario è tenuto a prestare un servizio personale.22
 2 I funzionari sono tenuti, anche senza esserne richiesti, ad aiutarsi reciprocamente e
 
 a supplirsi nelle loro incombenze di servizio.
@@ -380,9 +368,9 @@ Art. 22
 Il funzionario deve disimpegnare fedelmente e coscienziosamente le incombenze
 della sua funzione facendo tutto quello che possa favorire gli interessi della Confederazione ed evitando tutto ciò che possa pregiudicarli.
 
-19
 20
 21
+22
 
 8
 
@@ -408,8 +396,8 @@ non partecipa ad uno sciopero.
 
 zioni e di cooperative che siano contrarie a questi divieti.
 
-4. Contegno 22
-Art. 2423
+4. Contegno23
+Art. 2424
 1 Il funzionario deve, con il suo contegno, mostrarsi degno della stima e della fiducia
 
 richieste dalla sua posizione ufficiale.
@@ -425,17 +413,16 @@ dei suoi superiori.
 2 Il superiore è responsabile degli ordini da lui dati.
 
 6. Divieto di accettare regali
-Art. 2624
+Art. 2625
 1 È vietato al funzionario di chiedere, accettare o farsi promettere per sé o per altri
-
 dei regali o altri profitti in considerazione della sua posizione ufficiale.
 2 Vi è violazione dei doveri di servizio anche quando un terzo, connivente il funzio-
 
 nario, chiede, accetta o si fa promettere regali o altri profitti.
 
-22
 23
 24
+25
 
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
@@ -456,15 +443,11 @@ proprietà della Confederazione.
 
 7. Segreto d’ufficio
 Art. 27
-1 È vietato al funzionario di divulgare gli affari di servizio che devono rimanere se-
+1 È vietato al funzionario di divulgare gli affari di servizio che devono rimanere segreti per il loro carattere stesso o in virtù di istruzioni speciali.
+2 Il dovere del segreto d’ufficio sussiste anche dopo la cessazione del rapporto d’impiego.
+3 È riservato l’articolo 61 della legge federale del 23 marzo 196226 sui rapporti fra i
 
-greti per il loro carattere stesso o in virtù di istruzioni speciali.
-2 Il dovere del segreto d’ufficio sussiste anche dopo la cessazione del rapporto d’im-
-
-piego.
-3 È riservato l’articolo 61 della legge federale del 23 marzo 196225 sui rapporti fra i
-
-Consigli.26
+Consigli.27
 
 8. Obbligo di testimoniare
 Art. 28
@@ -475,13 +458,12 @@ ai suoi obblighi e che egli abbia fatte in virtù del suo ufficio o nell’eserc
 sue funzioni.
 2 Questo permesso è necessario anche dopo la cessazione del rapporto d’impiego.
 3 Il Consiglio federale stabilisce i criteri secondo i quali l’ufficio competente deve
-
 dare o negare il permesso. Non può essere negato il permesso se non quando lo richiedano gli interessi generali del Paese o quando esso abbia per effetto d’intralciare
 notevolmente l’amministrazione nell’adempimento delle proprie attribuzioni.
 4 Il Consiglio federale designa i servizi a ciò competenti e ne regola la procedura.
 
-25
 26
+27
 
 10
 
@@ -496,13 +478,13 @@ Ordinamento dei funzionari
 
 Capitolo IV: Mancanza ai doveri di servizio e sue conseguenze
 1. Responsabilità per danni cagionati
-Art. 2927
+Art. 2928
 
 2. Responsabilità disciplinare
 Art. 30
 1 Contro i funzionari che intenzionalmente o per negligenza mancano ai loro doveri
 
-di servizio possono essere prese misure disciplinari. 28
+di servizio possono essere prese misure disciplinari.29
 2 Il procedimento disciplinare non ha effetto sull’obbligo di risarcire i danni né sulla
 
 responsabilità penale del funzionario.
@@ -513,25 +495,24 @@ un’inchiesta penale contro il funzionario, la decisione sulla sanzione discipl
 sospesa fino al termine della procedura penale, salvo che le circostanze non siano tali
 da escludere, nell’interesse dell’amministrazione pubblica, che il funzionario sia
 mantenuto nelle sue funzioni.
-
 4 Il procedimento disciplinare può essere continuato anche dopo la fine di un proce-
 
-dimento giudiziario.29
+dimento giudiziario.30
 Art. 31
-1 Le misure disciplinari30 sono:
+1 Le misure disciplinari31 sono:
 
 1.
 
 l’ammonizione;
 
-2.31 la multa fino a 500 franchi;
+2.32 la multa fino a 500 franchi;
 
-27
 28
 29
-
 30
+
 31
+32
 
 3.
 
@@ -571,7 +552,7 @@ Ordinamento dei funzionari
 
 7.
 
-la riduzione o la sospensione dell’aumento ordinario di stip endio;
+la riduzione o la sospensione dell’aumento ordinario di stipendio;
 
 8.
 
@@ -593,10 +574,9 @@ dei doveri di servizio.
 5 Il Consiglio federale determina la condizione del funzionario collocato in posizione
 
 provvisoria in conformità del capoverso 1 numero 8.
-Art. 3232
+Art. 3233
 1 Nessuna misura disciplinare può essere pronunciata senza inchiesta preliminare.
 2 Al funzionario dev’essere data conoscenza dell’accusa mossagli e degli atti che
-
 possono influire sulla decisione disciplinare. Egli deve altresì essere posto in grado
 di chiarire i fatti, di chiedere un complemento d’inchiesta e di difendersi.
 3 Le misure disciplinari inflitte da più di cinque anni non sono considerate per la mi-
@@ -604,20 +584,20 @@ di chiarire i fatti, di chiedere un complemento d’inchiesta e di difendersi.
 sura della nuova misura da infliggere.
 4 Del rimanente, la procedura disciplinare è retta secondo le disposizioni generali
 
-della legge federale del 20 dicembre 196833 sulla procedura amministrativa e le disposizioni complementari.
-Art. 3334
+della legge federale del 20 dicembre 196834 sulla procedura amministrativa e le disposizioni complementari.
+Art. 3335
 Sono autorità disciplinari:
 a.
 
 il Consiglio federale e le autorità subordinate da esso designate, per i loro
 funzionari;
 
-abis.35 la Delegazione amministrativa e il segretario generale dell’Assemblea federale, per i funzionari dei servizi del Parlamento;
+abis.36 la Delegazione amministrativa e il segretario generale dell’Assemblea federale, per i funzionari dei servizi del Parlamento;
 
-32
 33
 34
 35
+36
 
 12
 
@@ -647,11 +627,11 @@ Per quanto concerne la responsabilità disciplinare dei funzionari soggetti alla
 i funzionari del Corpo delle guardie di confine dell’amministrazione doganale, restano riservate le norme del regolamento per il detto Corpo.
 
 3. Responsabilità penale
-Art. 3536
+Art. 3537
 
 Capitolo V: Diritti del funzionario
-1. Stipendio37
-Art. 3638
+1. Stipendio38
+Art. 3639
 1 Gli stipendi dei funzionari sono fissati secondo la scala seguente:
 
 Classe di stipendio
@@ -710,9 +690,9 @@ all’anno Fr.
 79788
 76164
 
-36
 37
 38
+39
 
 Abrogato dall’art. 27 lett. c della L del 14 mar. 1958 sulla responsabilità (RS 170.32).
 Nuovo testo giusta il n. I della LF del 13 mar. 1964, in vigore dal 1° gen. 1964
@@ -785,28 +765,28 @@ all’anno Fr.
 46043
 45173
 44303
-43443. 39
+43443.40
 
 2 Il Consiglio federale fissa lo stipendio annuo per i direttori generali della Posta
 
 svizzera e delle Ferrovie federali, per i capi degli uffici direttamente subordinati ai
 dipartimenti e per altri funzionari equiparabili. Tale stipendio ammonta a 265 298
-franchi al massimo. 40 41
+franchi al massimo. 41 42
 3 Per assumere o mantenere al servizio della Confederazione funzionari di qualità,
 
 l'autorità di nomina può, con il consenso del Consiglio federale, accordare eccezionalmente stipendi che superano fino a un massimo del 10 per cento quelli previsti
-dai capoversi 1 e 2.42 43
+dai capoversi 1 e 2.43 44
 4 Il Consiglio federale può decidere un aumento reale non superiore al 5 per cento
 
 degli importi massimi previsti dai capoversi 1 e 2 tenuto conto dell'evoluzione dei
 salari e della situazione economica. Parte di questo aumento è concessa dopo equa
-valutazione delle prestazioni individuali. 44
-39
+valutazione delle prestazioni individuali.45
 40
 41
 42
 43
 44
+45
 
 14
 
@@ -826,35 +806,34 @@ Ordinamento dei funzionari
 
 172.221.10
 
-2. Indennità di residenza45
-Art. 3746
+2. Indennità di residenza46
+Art. 3747
 1 Allo stipendio è aggiunta un’indennità di residenza graduata in rapporto al costo
 
 della vita e alle imposte nel luogo di servizio, nonché all’importanza e alla situazione
 del medesimo.
 2 Nelle località di servizio in cui è straordinariamente difficile reclutare o mantenere
-
-personale, può essere versata un’indennità complementare47 a tutti i funzionari o a
+personale, può essere versata un’indennità complementare48 a tutti i funzionari o a
 talune loro categorie.
-3 L’indennità di residenza (cpv. 1) e l’indennità complementare48 (cpv. 2) non devono superare complessivamente 6600 franchi.
+3 L’indennità di residenza (cpv. 1) e l’indennità complementare49 (cpv. 2) non devono superare complessivamente 6600 franchi.
 4 Il Consiglio federale disciplina le modalità esecutive.
 
-3. Classificazione delle funzioni 49
-Art. 3850
-1 Ciascuna funzione è assegnata dal Consiglio federale a una classe di stipendio. 51
+3. Classificazione delle funzioni50
+Art. 3851
+1 Ciascuna funzione è assegnata dal Consiglio federale a una classe di stipendio.52
 2 Nella classificazione delle funzioni, si tiene conto segnatamente della preparazione
 
 necessaria, dell’estensione delle attribuzioni, delle esigenze del servizio, come pure
 della responsabilità e dei pericoli. A parità di condizioni, le funzioni di tutti i rami
 dell’amministrazione e delle imprese di trasporto e di comunicazione della Confederazione sono assegnate alla stessa classe di stipendio.
 
-45
 46
 47
 48
 49
 50
 51
+52
 
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1991
 (RU 1991 1372; FF 1990 II 1117).
@@ -874,22 +853,23 @@ Nuovo testo giusta il n. I della LF del 13 mar. 1964, in vigore dal 1° gen. 196
 
 Ordinamento dei funzionari
 
-4. Stipendio iniziale52
-Art. 3953
+4. Stipendio iniziale53
+Art. 3954
 1 Lo stipendio iniziale è fissato all’atto della nomina.
-2 Il Consiglio federale disciplina i particolari. 54
+2 Il Consiglio federale disciplina i particolari.55
 
-5. Aumento ordinario di stipendio55
-Art. 4056
+5. Aumento ordinario di stipendio56
+Art. 4057
 1 Il funzionario ha diritto a un aumento ordinario di stipendio all’inizio di ogni anno civile,
-fino a che abbia raggiunto il massimo. È fatto salvo l’articolo 45 capoverso 2bis.57
-2 Il Consiglio federale disciplina i particolari. 58
+
+fino a che abbia raggiunto il massimo. È fatto salvo l’articolo 45 capoverso 2bis.58
+2 Il Consiglio federale disciplina i particolari.59
 3
 
-e 4 59
+e 4 60
 
-6. Aumento straordinario di stipendio60
-Art. 4161
+6. Aumento straordinario di stipendio61
+Art. 4162
 1 In caso di promozione, il funzionario ha diritto a un aumento straordinario di sti-
 
 pendio.
@@ -898,7 +878,6 @@ pendio.
 aumenti straordinari di stipendio anche senza promozione.
 3 Il Consiglio federale disciplina i particolari.
 
-52
 53
 54
 55
@@ -908,6 +887,7 @@ aumenti straordinari di stipendio anche senza promozione.
 59
 60
 61
+62
 
 16
 
@@ -932,28 +912,26 @@ Ordinamento dei funzionari
 
 172.221.10
 
-7. Indennità di soggiorno all’estero 62
-Art. 4263
+7. Indennità di soggiorno all’estero63
+Art. 4264
 1 Quando le circostanze lo giustifichino, al funzionario di nazionalità svizzera che
 deve dimorare all’estero può essere corrisposta, oltre allo stipendio, un’indennità di
 soggiorno.
 2 Il Consiglio federale determina le circostanze che danno diritto all’indennità di
-
 soggiorno all’estero.
 
-8. Assegni sociali64
-Art. 4365
+8. Assegni sociali65
+Art. 4366
 1 Contraendo il primo matrimonio, il funzionario ha diritto ad un assegno unico di
 
-1950 franchi.66 L’assegno è versato anche al funzionario vedovo o divorziato che si
+1950 franchi.67 L’assegno è versato anche al funzionario vedovo o divorziato che si
 risposa, se non l’ha già ricevuto per un matrimonio precedente. L’assegno dev’essere
 rimborsato in tutto o in parte allorché il funzionario recede, di sua volontà, dal rapporto d’impiego prima del compimento del quinto anno di servizio.
 2 Alla nascita di un figlio, il funzionario ha diritto ad un assegno unico di 530 fran-
 
-chi. Per ogni figlio è pagato un solo assegno. 67
-3 Ha diritto ad un assegno familiare annuo di 1400 franchi il funzionario: 68
+chi. Per ogni figlio è pagato un solo assegno.68
+3 Ha diritto ad un assegno familiare annuo di 1400 franchi il funzionario:69
 
-62
 63
 64
 65
@@ -961,6 +939,7 @@ chi. Per ogni figlio è pagato un solo assegno. 67
 67
 68
 69
+70
 
 a.
 
@@ -972,7 +951,7 @@ il cui coniuge non è in grado di svolgere un’attività lucrativa poiché dure
 
 c.
 
-che adempie un obbligo d’assistenza nei confronti di un parente. 69
+che adempie un obbligo d’assistenza nei confronti di un parente.70
 
 Nuovo testo giusta il n. II della LF del 3 ott. 1958, in vigore dal 1° gen. 1959 (RU 1959 29 42).
 Nuovo testo giusta il n. II della LF del 3 ott. 1958, in vigore dal 1° gen. 1959 (RU 1959 29 42).
@@ -996,20 +975,18 @@ Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 199
 
 Ordinamento dei funzionari
 
-4 Il Consiglio federale disciplina il diritto a tale assegno 70. Può prevedere una sua
+4 Il Consiglio federale disciplina il diritto a tale assegno71. Può prevedere una sua
 
 proroga per un periodo limitato, anche dopo l’estinzione del diritto all’assegno per i
-figli.71
+figli.72
 5 Il diritto dei funzionari a un assegno familiare di 1300 franchi, che si fonda sull'or-
 
-dinamento vigente fino al 31 dicembre 199572 e che conformemente ai capoversi 3 e
+dinamento vigente fino al 31 dicembre 199573 e che conformemente ai capoversi 3 e
 4 non sussiste più, è ridotto progressivamente e sarà soppresso alla fine del 1999. Il
-Consiglio federale disciplina i particolari. 73
-Art. 43a74
+Consiglio federale disciplina i particolari.74
+Art. 43a75
 1 Per ogni figlio, il funzionario ha diritto all’assegno per figli.
-2 L’assegno è pagato sinché il figlio ha 18 anni compiuti. Il diritto all’assegno de-
-
-cade per i figli tra i 16 e i 18 anni esercitanti un’attività lucrativa che consente di
+2 L’assegno è pagato sinché il figlio ha 18 anni compiuti. Il diritto all’assegno decade per i figli tra i 16 e i 18 anni esercitanti un’attività lucrativa che consente di
 provvedere al loro mantenimento.
 3 Il Consiglio federale disciplina:
 
@@ -1021,10 +998,9 @@ b.
 
 l’obbligo di annuncio del funzionario.
 
-Art. 43b75
+Art. 43b76
 1 L’assegno ammonta annualmente a 1820 franchi per i figli sino ai 12 anni e a 2110
-
-franchi per quelli di età superiore.76 Per i funzionari che lavorano a tempo parziale,
+franchi per quelli di età superiore.77 Per i funzionari che lavorano a tempo parziale,
 l’assegno è pagato proporzionalmente al grado d’occupazione. Per i casi speciali, il
 Consiglio federale può prevedere il pagamento dell’assegno intero.
 2 Per ogni figlio è pagato un solo assegno. Se, in virtù della presente legge o di altre
@@ -1032,15 +1008,15 @@ Consiglio federale può prevedere il pagamento dell’assegno intero.
 disposizioni, più persone possono pretendere l’assegno per lo stesso figlio, il diritto
 alle prestazioni spetta nell’ordine seguente:
 
-70
 71
 72
 73
-
 74
-75
 
+75
 76
+
+77
 
 18
 
@@ -1075,12 +1051,10 @@ Ordinamento dei funzionari
 
 172.221.10
 
-3 Il Consiglio federale disciplina le modalità di pagamento dell’assegno a terzi qua-
+3 Il Consiglio federale disciplina le modalità di pagamento dell’assegno a terzi qualora non essere garantita un’utilizzazione dell’assegno conforme allo scopo.
 
-lora non essere garantita un’utilizzazione dell’assegno conforme allo scopo.
-
-9. Rifusione di spese; indennità, premi, ricompense77
-Art. 4478
+9. Rifusione di spese; indennità, premi, ricompense78
+Art. 4479
 1 Il Consiglio federale determina i casi che hanno diritto alla rifusione di spese e alle
 
 indennità:
@@ -1114,23 +1088,23 @@ ferrovie e di altre imprese di trasporto o di comunicazione;
 
 g.
 
-per la supplenza in una funzione assegnata a una classe superiore. 79
+per la supplenza in una funzione assegnata a una classe superiore.80
 
 1bis È messo a disposizione un importo equivalente allo 0,5 per cento al massimo
-della massa salariale destinato a ricompensare prestazioni personali di valore eccezionale. Il Consiglio federale disciplina i particolari. 80
+della massa salariale destinato a ricompensare prestazioni personali di valore eccezionale. Il Consiglio federale disciplina i particolari.81
 2 Per interessare il personale ai miglioramenti tecnici e all’organizzazione economica
 delle amministrazioni e degli esercizi, possono essere istituiti premi, retribuzioni a
 fattura a cottimo e ricompense. Il Consiglio federale ne stabilisce i particolari.
 3 Il Consiglio federale può delegare a servizi subordinati le competenze conferitegli
 
 nei capoversi 1, 1bis e 2, salvo restando il principio della parità di trattamento a pari
-condizioni. 81
+condizioni.82
 
-77
 78
 79
 80
 81
+82
 
 Nuovo testo giusta il n. II della LF del 3 ott. 1958, in vigore dal 1° gen. 1959
 (RU 1959 29 42).
@@ -1150,39 +1124,36 @@ Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 199
 Ordinamento dei funzionari
 
 10. Diritto allo stipendio, all’indennità di residenza, agli assegni
-e alla compensazione del rincaro82
-Art. 4583
-1 Il diritto allo stipendio e, dato il caso, all’indennità di residenza, all’assegno fami-
-
-liare84 e all’assegno per i figli, nasce il giorno stesso dell’entrata in servizio. Esso si
+e alla compensazione del rincaro83
+Art. 4584
+1 Il diritto allo stipendio e, dato il caso, all’indennità di residenza, all’assegno familiare85 e all’assegno per i figli, nasce il giorno stesso dell’entrata in servizio. Esso si
 estingue il giorno della cessazione del rapporto di impiego.
 2 Qualora le condizioni richieste per il diritto all’indennità di residenza, all’assegno
-
-familiare85 o all’assegno per i figli mutino nel corso di un mese, il nuovo diritto
+familiare86 o all’assegno per i figli mutino nel corso di un mese, il nuovo diritto
 all’indennità o all’assegno nasce il primo giorno del mese seguente. Esso si estingue
-l’ultimo giorno del mese in cui queste condizioni cessano di avverarsi. 86
+l’ultimo giorno del mese in cui queste condizioni cessano di avverarsi.87
 2bis In caso di aumento reale degli importi stabiliti nell’articolo 36 e di concessione di
-aumenti ordinari e straordinari dello stipendio secondo gli articoli 40 e 41, dev’essere adeguatamente tenuto conto delle prestazioni del funzionario. 87
+aumenti ordinari e straordinari dello stipendio secondo gli articoli 40 e 41, dev’essere adeguatamente tenuto conto delle prestazioni del funzionario.88
 3 I dodici tredicesimi dello stipendio, l’indennità di residenza e gli assegni sono pa-
 
-gati mensilmente. Il Consiglio federale disciplina le modalità di pagamento della tredicesima parte dello stipendio. 88
+gati mensilmente. Il Consiglio federale disciplina le modalità di pagamento della tredicesima parte dello stipendio.89
 3bis Lo stipendio, l'indennità di residenza, l'assegno per i figli e l'assegno familiare di
 cui all'articolo 43 capoverso 3, nonché le pensioni degli ex agenti federali beneficiano di un'equa compensazione del rincaro. La stessa va stabilita secondo le modificazioni del costo della vita, rispetto ai salari determinanti, e in considerazione della
 situazione economica, della situazione delle finanze federali e degli aspetti sociali. I
-datori di lavoro di cui all'articolo 1 capoverso 2 dell'ordinanza del 24 agosto 199489
+datori di lavoro di cui all'articolo 1 capoverso 2 dell'ordinanza del 24 agosto 199490
 concernente la Cassa pensioni della Confederazione (Statuti della CPC) assumono,
-proporzionalmente, la riserva matematica necessaria al finanziamento della compensazione del rincaro sulle pensioni. Il Consiglio federale disciplina i particolari. 90
+proporzionalmente, la riserva matematica necessaria al finanziamento della compensazione del rincaro sulle pensioni. Il Consiglio federale disciplina i particolari.91
 
-82
 83
 84
 85
 86
 87
-
 88
+
 89
 90
+91
 
 20
 
@@ -1213,44 +1184,33 @@ Ordinamento dei funzionari
 3ter Per i funzionari occupati a tempo parziale, lo stipendio, gli aumenti dello stipen-
 
 dio, l’indennità di residenza e gli assegni di cui agli articoli 42 e 43 sono determinati
-secondo il grado d’occupazione. 91
+secondo il grado d’occupazione.92
 4 Nel caso di invalidità parziale, il funzionario ha diritto per due anni al vecchio sti-
 
 pendio integrale, ove non abbia causato l’infermità intenzionalmente né per grave
-negligenza.92
+negligenza.93
 5 Il Consiglio federale disciplina:
 
 a.
 
 il diritto allo stipendio, all’indennità di residenza e agli assegni in caso di assenza dal servizio;
 
-b.93 il computo delle prestazioni dell'assicurazione per l'invalidità, dell'assicurazione militare, dell'Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) o di un'altra assicurazione obbligatoria contro gli infortuni,
+b.94 il computo delle prestazioni dell'assicurazione per l'invalidità, dell'assicurazione militare, dell'Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) o di un'altra assicurazione obbligatoria contro gli infortuni,
 sullo stipendio, l'indennità di residenza e gli assegni;
-Il calcolo dell’anzianità di servizio, giusta la presente legge. 94
-
 c.
-6...95
 
-11. Compensazione96
-Art. 4697
+Il calcolo dell’anzianità di servizio, giusta la presente legge.95
+
+6...96
+
+11. Compensazione97
+Art. 4698
 1 Lo stipendio, l’indennità di residenza e gli assegni possono, nella misura in cui
-
 siano pignorabili, essere compensati con:
-
-91
-92
-93
-94
-95
-96
-97
-98
-
-99
 
 a.
 
-i contributi a una cassa pensioni 98 della Confederazione;99
+i contributi a una cassa pensioni99 della Confederazione;100
 
 b.
 
@@ -1265,24 +1225,33 @@ d.
 i crediti della Confederazione risultanti dal diritto di regresso e dal diritto di
 risarcimento dei danni, qualora siano incontestati o accertati giudizialmente.
 
+92
+
 Introdotto dal n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987 (RU 1987
 932 939; FF 1986 II 189).
 Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2265; FF 1971 II 1409).
+94
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5061 5066; FF 1993 IV 456).
+95
 Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2265; FF 1971 II 1409).
+96
 Abrogato dal n. I della LF del 28 giu. 1972 (RU 1972 2265; FF 1971 II 1409).
+97
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° gen. 1987
 (RU 1987 932 939; FF 1986 II 189).
+98
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° gen. 1987
 (RU 1987 932 939; FF 1986 II 189).
+99
 Nuova denominazione giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5061 5066; FF 1993 IV 456). Di tale modificazione è tenuto conto in tutto il
 presente testo.
-RS 172.222.1 (Cassa federale d’assicurazione) e 172.222.2 (Cassa pensioni e di soccorso
+100 RS 172.222.1 (Cassa federale d’assicurazione) e 172.222.2 (Cassa pensioni e di soccorso
 delle FFS).
+93
 
 21
 
@@ -1295,14 +1264,14 @@ Ordinamento dei funzionari
 sate con i contributi previsti dagli statuti.
 3 Del rimanente, ai presupposti per la compensazione e ai suoi effetti sono applicabili
 
-per analogia le disposizioni del codice delle obbligazioni 100.
+per analogia le disposizioni del codice delle obbligazioni101.
 
-12. Godimento ulteriore dello stipendio101
-Art. 47102
+12. Godimento ulteriore dello stipendio102
+Art. 47103
 1 Morendo il funzionario, è concesso ai superstiti, oltre alle eventuali prestazioni
 
 d’una cassa pensioni della Confederazione, il godimento ulteriore dello stipendio
-pari ad un sesto dello stipendio annuale. 103
+pari ad un sesto dello stipendio annuale.104
 2 Quando vi sia indigenza, il godimento ulteriore dello stipendio può essere concesso
 
 fino a concorrenza dell’ammontare dello stipendio annuo:
@@ -1313,25 +1282,24 @@ in caso d’invalidità, al funzionario stesso;
 b.
 
 in caso di morte del funzionario, ai superstiti, ove gli interessati provino che
-il funzionario contribuiva in modo essenziale al loro mantenimento. 104
+il funzionario contribuiva in modo essenziale al loro mantenimento.105
 
 3 L'importo complessivo risultante dal godimento ulteriore dello stipendio e dalle
 
 prestazioni annuali dell'assicurazione per l'invalidità o dell'assicurazione per la vecchiaia e i superstiti, di una cassa pensioni della Confederazione, dell'INSAI o di
-un'altra assicurazione obbligatoria contro gli infortuni non deve superare quello dell'ultimo stipendio annuo che il funzionario ha riscosso. 105
+un'altra assicurazione obbligatoria contro gli infortuni non deve superare quello dell'ultimo stipendio annuo che il funzionario ha riscosso.106
 4 Qualunque cessione o costituzione in pegno del diritto al godimento ulteriore dello
 
-stipendio o delle somme versate a questo titolo è nulla. 106
+stipendio o delle somme versate a questo titolo è nulla.107
 5 Il godimento ulteriore dello stipendio si estende anche all’indennità di residenza,
 
-all’indennità di soggiorno all’estero, all’assegno familiare e all’assegno per i figli.107
+all’indennità di soggiorno all’estero, all’assegno familiare e all’assegno per i figli.108
 6 Il Consiglio federale designa gli uffici competenti a concedere il godimento ulte-
 
 riore dello stipendio e determina la cerchia dei superstiti in conformità dei capoversi
 1 e 2. La concessione del godimento ulteriore dello stipendio in caso di morte o
 d’invalidità di funzionari del tribunale federale o del tribunale federale delle assicurazioni è di competenza di questi tribunali.
 
-100
 101
 102
 103
@@ -1339,6 +1307,7 @@ d’invalidità di funzionari del tribunale federale o del tribunale federale de
 105
 106
 107
+108
 
 22
 
@@ -1361,35 +1330,32 @@ Ordinamento dei funzionari
 172.221.10
 
 13. Misure di previdenza in caso d’invalidità, di vecchiaia e di morte,
-come anche di malattia e d’infortunio108
-Art. 48109
+come anche di malattia e d’infortunio109
+Art. 48110
 1 La Confederazione gestisce una propria Cassa pensioni. I funzionari vi sono assi-
 
 curati contro le conseguenze economiche dell'invalidità, della vecchiaia e della
 morte. Si può inoltre prevedere che anche i salariati non funzionari possano essere
-assicurati contro i medesimi rischi presso la stessa o presso un altro istituto di previdenza della Confederazione.110
+assicurati contro i medesimi rischi presso la stessa o presso un altro istituto di previdenza della Confederazione.111
 1bis I principi concernenti la cerchia degli assicurati, la forma assicurativa, il tipo e
 l'estensione della copertura assicurativa e il finanziamento sono disciplinati in un
-decreto federale di obbligatorietà generale che non sottostà al referendum. 111
+decreto federale di obbligatorietà generale che non sottostà al referendum.112
 2 Nell'ambito di tale decreto federale d'obbligatorietà generale, il Consiglio federale
-
 emana gli statuti della Cassa pensioni della Confederazione. Esso può delegare determinate competenze legislative al Dipartimento federale delle finanze. L'applicazione degli statuti e delle loro disposizioni d'esecuzione è affidata all'Ufficio federale
-della cassa di assicurazione.112
+della cassa di assicurazione.113
 2bis Il Consiglio federale stabilisce i principi che vanno osservati in materia di protezione dei dati nell'ambito degli scambi tra la Cassa pensioni della Confederazione e i
-servizi, i centri di calcolo e i datori di lavoro ad essa affiliati. 113
+servizi, i centri di calcolo e i datori di lavoro ad essa affiliati.114
 3 È nulla qualsiasi cessione o costituzione in pegno dei diritti a prestazioni di una
-
 cassa pensioni. Le prestazioni versate alle vedove e agli orfani non possono essere
 gravate di alcuna imposta successoria.
-4...114
+4...115
 5 Rispetto a un terzo responsabile di un evento suscettivo di provocare prestazioni
 
 delle casse, quest’ultime sono surrogate nei diritti del membro e dei suoi superstiti,
 fino a concorrenza delle loro prestazioni.
 5bis Se l’infortunio o la malattia sono stati causati da un terzo, la Confederazione è
-surrogata nei diritti del funzionario e dei suoi superstiti, sino a concorrenza delle prestazioni che essa concede in caso di malattia o di infortunio. 115
+surrogata nei diritti del funzionario e dei suoi superstiti, sino a concorrenza delle prestazioni che essa concede in caso di malattia o di infortunio.116
 
-108
 109
 110
 111
@@ -1397,6 +1363,7 @@ surrogata nei diritti del funzionario e dei suoi superstiti, sino a concorrenza 
 113
 114
 115
+116
 
 Nuovo testo giusta il n. I della LF del 28 giu. 1968, in vigore dal 1° gen. 1969
 (RU 1969 1181; FF 1968 I 209).
@@ -1423,13 +1390,13 @@ Ordinamento dei funzionari
 5ter Qualora un assicurato della Cassa pensioni della Confederazione percepisca una
 
 prestazione d'invalidità e il supplemento fisso conformemente agli statuti, tale supplemento viene conteggiato al momento di un eventuale versamento complementare
-di una rendita d'invalidità ai sensi della legge federale sull'assicurazione per l'invalidità116.117
+di una rendita d'invalidità ai sensi della legge federale sull'assicurazione per l'invalidità117.118
 6 Il Consiglio federale emana le prescrizioni sulle prestazioni in caso di malattia o
 
 d’infortunio del funzionario. Esso può istituire casse malati proprie, oppure obbligare il funzionario ad affiliarsi ad una cassa malati riconosciuta dalla Confederazione. Esso può delegare tali competenze a servizi subordinati.
 
-14. Gratificazioni per anzianità di servizio 118
-Art. 49119
+14. Gratificazioni per anzianità di servizio119
+Art. 49120
 1 Al compimento del 20° anno di servizio presso la Confederazione, come anche alla
 
 fine di ogni consecutivo periodo quinquennale di servizio, l’autorità eleggente, secondo il proprio apprezzamento, può accordare al funzionario una gratificazione pari
@@ -1438,10 +1405,10 @@ a un dodicesimo dello stipendio annuo.
 
 vecchiaia o di morte, oppure ai suoi superstiti, può essere pagato un sessantesimo
 della gratificazione per ogni mese intero d’attività esercitata dopo il compimento del
-quindicesimo anno di servizio o dopo la scadenza dell’ultima gratificazione. 120
+quindicesimo anno di servizio o dopo la scadenza dell’ultima gratificazione.121
 
-15. Vacanze e congedo 121
-Art. 50122
+15. Vacanze e congedo122
+Art. 50123
 1 Ogni anno il funzionario ha diritto a vacanze.
 2 Il Consiglio federale regola:
 
@@ -1449,9 +1416,8 @@ a.
 
 la durata delle vacanze;
 
-b.123 la misura in cui le assenze per malattia, infortunio, servizio militare o servizio civile, congedo o altri motivi sono computate nelle vacanze;
+b.124 la misura in cui le assenze per malattia, infortunio, servizio militare o servizio civile, congedo o altri motivi sono computate nelle vacanze;
 
-116
 117
 118
 119
@@ -1459,6 +1425,7 @@ b.123 la misura in cui le assenze per malattia, infortunio, servizio militare o 
 121
 122
 123
+124
 
 24
 
@@ -1481,14 +1448,14 @@ c.
 
 172.221.10
 
-le condizioni per la concessione di congedi. 124
+le condizioni per la concessione di congedi.125
 
 3 Il Tribunale federale e il Tribunale federale delle assicurazioni disciplinano per i
 
 loro funzionari i casi menzionati nel capoverso 2.
 
-16. Attestato di servizio e valutazione 125
-Art. 51126
+16. Attestato di servizio e valutazione126
+Art. 51127
 1 Il funzionario può chiedere che il servizio competente gli rilasci un attestato indi-
 
 cante esclusivamente il genere e la durata del rapporto di impiego.
@@ -1496,8 +1463,7 @@ cante esclusivamente il genere e la durata del rapporto di impiego.
 
 sue prestazioni e al suo contegno.
 3 L’operato del funzionario dev’essere valutato periodicamente. Il Consiglio federale
-
-disciplina i particolari. 127
+disciplina i particolari.128
 
 Capitolo VI: Modificazione e cessazione del rapporto d’impiego
 1. Esonero provvisorio dal servizio
@@ -1511,18 +1477,17 @@ nei suoi diritti e, se è il caso, gli sono pagati posticipatamente lo stipendio
 
 2. Cessazione del rapporto d’impiego a richiesta del funzionario
 Art. 53
-1 Se il funzionario chiede di lasciar l’impiego prima dello spirare del periodo ammi-
+1 Se il funzionario chiede di lasciar l’impiego prima dello spirare del periodo amministrativo, l’autorità eleggente deve accettare le dimissioni per la fine del terzo mese
 
-nistrativo, l’autorità eleggente deve accettare le dimissioni per la fine del terzo mese
-124
+125
 
 Nuovo testo giusta il n. I della LF del 6 ott. 1966, in vigore dal 1° gen. 1967
 (RU 1967 24; FF 1966 I 288).
-125 Nuovo testo giusta il n. I della LF del l9 dic. 1986, in vigore dal 1° lug. 1987
+126 Nuovo testo giusta il n. I della LF del l9 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
-126 Nuovo testo giusta il n. II della LF del 3 ott. 1958, in vigore dal 1° gen. 1959
+127 Nuovo testo giusta il n. II della LF del 3 ott. 1958, in vigore dal 1° gen. 1959
 (RU 1959 29 42).
-127 Introdotto dal n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
+128 Introdotto dal n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
 
 25
@@ -1531,14 +1496,13 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1966, in vigore dal 1° gen. 1967
 
 Ordinamento dei funzionari
 
-successivo a quello in cui sono state presentate, sempreché ciò non danneggi interessi importanti della Confederazione.128
+successivo a quello in cui sono state presentate, sempreché ciò non danneggi interessi importanti della Confederazione.129
 2 In tempo di guerra o di pericolo di guerra, o quando sia imminente una chiamata in
 
 servizio militare attivo, il Consiglio federale può disporre che nelle amministrazioni
 da esso designate il rapporto d’impiego possa essere sciolto solo con l’espresso consenso del servizio competente. Questa disposizione con cerne specialmente l’amministrazione militare, compresi gli stabilimenti e le officine militari, come pure le imprese pubbliche di trasporto e di comunicazione.
 3 Restano riservate le disposizioni dell’organizzazione militare della Confederazione
-
-Svizzera, del 12 aprile 1907129, segnatamente l’articolo 201, come anche le disposizioni esecutive.130
+Svizzera, del 12 aprile 1907130, segnatamente l’articolo 201, come anche le disposizioni esecutive.131
 
 3. Cessazione del rapporto d’impiego per soppressione
 della funzione
@@ -1549,10 +1513,10 @@ suo titolare possa essere affidato un altro posto adeguato alla sua capacità o 
 attitudine, l’interessato ha diritto a un’indennità, salvo che la soppressione della funzione non sia stata espressamente riservata all’atto della nomina.
 1bis Qualora una ristrutturazione implichi lo scioglimento di rapporti di servizio, il
 Consiglio federale prende le misure necessarie a favore dei funzionari interessati;
-esso può segnatamente prevedere il versamento di un'indennità adeguata.131
-2 Al momento della determinazione dell'indennità giusta i capoversi 1 e 1bis viene tenuto debitamente conto delle prestazioni della Cassa pensioni della Confederazione.132
+esso può segnatamente prevedere il versamento di un'indennità adeguata.132
+2 Al momento della determinazione dell'indennità giusta i capoversi 1 e 1bis viene tenuto debitamente conto delle prestazioni della Cassa pensioni della Confederazione.133
 
-128
+129
 
 Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2265; FF 1971 II 1409).
@@ -1562,13 +1526,13 @@ Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 197
 art. 48 cpv. 2 lett. d, 1972 1069 art. 15 n. 3, 1991 857 app. n. 10, 1992 2521 art. 55 n. 3,
 1993 901 all. n. 5 3043 all. n. 2. RS 1995 4093 all. n. 7]. Vedi ora la LF del 3 feb. 1995
 sull'esercito e sull'amministrazione militare (RS 510.10).
-130 Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 1973
+131 Nuovo testo giusta il n. I della LF del 28 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2265; FF 1971 II 1409).
-131 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
+132 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5061 5066; FF 1993 IV 456).
-132 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
+133 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5061 5066; FF 1993 IV 456).
-129
+130
 
 26
 
@@ -1587,7 +1551,7 @@ iscritto, oppure farlo cessare immediatamente.
 porto d’impiego l’accertata inettitudine al servizio, il fallimento, il pignoramento infruttuoso, la perdita dell’eleggibilità quale è determinata nell’articolo 2 e il sopravvenire di motivi d’incompatibilità giusta l’articolo 7, come pure qualsiasi altra circostanza, data la quale non si può pretendere in buona fede che l’autorità eleggente
 possa continuare il rapporto d’impiego. Anche il matrimonio è considerato grave
 motivo, allorché il funzionario non può più essere occupato in modo corrispondente
-alle esigenze della sua funzione.133
+alle esigenze della sua funzione.134
 3 La modificazione o la cessazione del rapporto d’impiego per ragioni gravi non può
 essere risolta che previa inchiesta e audizione del funzionario. La risoluzione
 dell’autorità eleggente è notificata per iscritto all’interessato con l’indicazione dei
@@ -1596,10 +1560,12 @@ motivi.
 
 cata modificazione o cessazione del rapporto d’impiego. Nel determinare l’indennità
 può essere tenuto conto delle prestazioni eventuali delle casse pensioni della Confederazione.
-5 Nessuna indennità può essere richiesta se la modificazione o la cessazione del rapporto d’impiego è stata pronunciata per invalidità.
+5 Nessuna indennità può essere richiesta se la modificazione o la cessazione del rap-
 
-5. Prestazioni ai funzionari non rieletti o licenziati per loro colpa 134
-Art. 56135
+porto d’impiego è stata pronunciata per invalidità.
+
+5. Prestazioni ai funzionari non rieletti o licenziati per loro colpa135
+Art. 56136
 1 Se il funzionario ha perso i suoi diritti alle prestazioni statutarie di una delle casse
 
 della Confederazione, per non essere stato riconfermato o per essere stato licenziato
@@ -1610,12 +1576,12 @@ data dal funzionario per invito dell’autorità eleggente è parificata al lice
 2 La prestazione volontaria non deve, in nessun caso, superare i tre quarti delle pre-
 
 stazioni statutarie, alle quali il funzionario, o i suoi superstiti, avrebbero avuto diritto
-133
+134
 
 Nuovo testo del per. 2 giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
-134 Nuovo testo giusta il n. III della LF del 3 ott. 1958, in vigore dal 1° gen. 1959 (RU 1959 29 42).
 135 Nuovo testo giusta il n. III della LF del 3 ott. 1958, in vigore dal 1° gen. 1959 (RU 1959 29 42).
+136 Nuovo testo giusta il n. III della LF del 3 ott. 1958, in vigore dal 1° gen. 1959 (RU 1959 29 42).
 
 27
 
@@ -1626,7 +1592,7 @@ Ordinamento dei funzionari
 in caso di mancata riconferma o di licenziamento non cagionati da colpa. Le prestazioni volontarie periodiche sono revocabili in ogni tempo.
 3 Qualunque cessione o costituzione in pegno delle somme concesse a titolo di pre-
 
-stazione volontaria è nulla. 136
+stazione volontaria è nulla.137
 4 Sulla concessione di prestazioni volontarie risolve il Consiglio federale, valutando
 
 liberamente le circostanze che hanno determinato la non riconferma o il licenziamento, nonché le condizioni personali dell’interessato o dei suoi superstiti.
@@ -1649,21 +1615,18 @@ L’autorità eleggente decide secondo il suo prudente criterio se esso debba es
 del servizio di volo, della sicurezza di volo, del corpo d’istruzione del Dipartimento
 militare federale, come pure del Corpo delle guardie di confine. Esso disciplina i
 dettagli e stabilisce le prestazioni finanziarie che la Confederazione deve versare a
-quanti chiedono un pensionamento anticipato ed alla cassa pensioni. 137 138
-2 Qualora non s’intenda riconfermare il funzionario nella sua funzione si deve avver-
-
-tirlo per iscritto al più tardi tre mesi prima della scadenza del periodo amministrativo, indicandogliene le ragioni.
+quanti chiedono un pensionamento anticipato ed alla cassa pensioni.138 139
+2 Qualora non s’intenda riconfermare il funzionario nella sua funzione si deve avvertirlo per iscritto al più tardi tre mesi prima della scadenza del periodo amministrativo, indicandogliene le ragioni.
 3 Se il funzionario non intende continuare il rapporto d’impiego, deve notificare per
-
 iscritto all’autorità eleggente la sua rinunzia al più tardi tre mesi prima della scadenza del periodo amministrativo. Sono applicabili per analogia le disposizioni dei capoversi 2 e 3 dell’articolo 53.
 
-136
+137
 
 Nuovo testo giusta il n. 2 dell'all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227 1307; FF 1991 III 1).
-137 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1991 (RU 1991 1372;
+138 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° lug. 1991 (RU 1991 1372;
 FF 1990 II 1117).
-138 Vedi anche le disp. fin. della mod. del 22 mar. 1991 alla fine del presente testo.
+139 Vedi anche le disp. fin. della mod. del 22 mar. 1991 alla fine del presente testo.
 
 28
 
@@ -1671,15 +1634,13 @@ Ordinamento dei funzionari
 
 172.221.10
 
-Capitolo VII: Ricorsi139
+Capitolo VII: Ricorsi140
 1. ...
-Art. 58140
-1 Nelle vertenze con un’istituzione di previdenza per il personale, la protezione giu-
-
-ridica è regolata dall’articolo 73 della legge federale del 25 giugno 1982141 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+Art. 58141
+1 Nelle vertenze con un’istituzione di previdenza per il personale, la protezione giuridica è regolata dall’articolo 73 della legge federale del 25 giugno 1982142 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 2 Sono istanze di ricorso per altre pretese valutabili in denaro derivanti dai rapporti
 
-di servizio, per pretese non valutabili in denaro e per misure disciplinari: 142
+di servizio, per pretese non valutabili in denaro e per misure disciplinari:143
 a.
 
 i dipartimenti, la Cancelleria federale, la Direzione generale delle dogane e
@@ -1688,21 +1649,20 @@ gli organi di ultima istanza delle aziende o istituti autonomi della Confederazi
 b.
 
 se è ammissibile il ricorso di diritto amministrativo al Tribunale federale:
-1.143 il Tribunale federale, per le decisioni di prima istanza del Consiglio federale e della Delegazione amministrativa dell’Assemblea federale nonché per le decisioni del Tribunale federale delle assicurazioni negli affari inerenti al proprio personale;
-2.144 il Tribunale federale delle assicurazioni, per le decisioni del Tribunale
+1.144 il Tribunale federale, per le decisioni di prima istanza del Consiglio federale e della Delegazione amministrativa dell’Assemblea federale nonché per le decisioni del Tribunale federale delle assicurazioni negli affari inerenti al proprio personale;
+2.145 il Tribunale federale delle assicurazioni, per le decisioni del Tribunale
 federale e le decisioni su ricorso della sua commissione di ricorso in
 materia di personale negli affari inerenti al proprio personale;
-3.145 la Commissione di ricorso in materia di personale federale, per le decisioni su ricorso o di prima istanza dei dipartimenti, della Cancelleria federale, del segretario generale dell’Assemblea federale, della Direzione
+3.146 la Commissione di ricorso in materia di personale federale, per le decisioni su ricorso o di prima istanza dei dipartimenti, della Cancelleria federale, del segretario generale dell’Assemblea federale, della Direzione
 generale delle dogane e degli organi di ultima istanza delle aziende o
 istituti autonomi della Confederazione;
 
-c.146 nella misura in cui il ricorso di diritto amministrativo al Tribunale federale
+c.147 nella misura in cui il ricorso di diritto amministrativo al Tribunale federale
 non è ammissibile:
 1. il Dipartimento cui competono le decisioni di ricorso e le decisioni di
 prima istanza della Direzione generale delle dogane e di ultima istanza
 di istituti o aziende federali autonomi, fatto salvo il numero 3;
 
-139
 140
 141
 142
@@ -1710,6 +1670,7 @@ di istituti o aziende federali autonomi, fatto salvo il numero 3;
 144
 145
 146
+147
 
 Nuovo testo giusta il n. 4 dell’all. LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
@@ -1736,32 +1697,29 @@ Ordinamento dei funzionari
 
 il Consiglio federale per decisioni di prima istanza dei Dipartimenti e
 della Cancelleria federale, fatto salvo il numero 3;
-2bis.147 la Commissione di ricorso in materia di personale federale, per le decisioni della Delegazione amministrativa e del segretario generale dell’Assemblea generale, fatto salvo il numero 3;
+2bis.148 la Commissione di ricorso in materia di personale federale, per le decisioni della Delegazione amministrativa e del segretario generale dell’Assemblea generale, fatto salvo il numero 3;
 3. l'istanza paritetica di ricorso per decisioni di prima istanza giusta l'articolo 61; quest'ultima decide in modo definitivo.
-d.148 il Tribunale federale, per le decisioni della Commissione di ricorso in materia di personale federale giusta il capoverso 2 lettera b numero 3.
-Art. 59149
+d.149 il Tribunale federale, per le decisioni della Commissione di ricorso in materia di personale federale giusta il capoverso 2 lettera b numero 3.
+Art. 59150
 1 Se non è ammissibile il ricorso di diritto amministrativo al Tribunale federale, le
-
 decisioni su ricorso dei dipartimenti e della Cancelleria federale sono definitive.
 2 Le decisioni di prima istanza e le decisioni di ricorso di ultima istanza di istituti o
 
 aziende federali autonomi in questioni non valutabili in denaro sono definitive, nella
-misura in cui il Consiglio federale lo prescriva nei regolamenti dei funzionari150 e in
-quello degli impiegati151; se dichiara definitive le decisioni su ricorso, può prevedere
-due istanze di ricorso in seno agli istituti o aziende. 152
+misura in cui il Consiglio federale lo prescriva nei regolamenti dei funzionari151 e in
+quello degli impiegati152; se dichiara definitive le decisioni su ricorso, può prevedere
+due istanze di ricorso in seno agli istituti o aziende.153
 
 2. ...
-Art. 60153
+Art. 60154
 1 Le commissioni disciplinari esprimono il loro parere, a domanda del ricorrente, sui
 
 ricorsi contro misure disciplinari che non sono impugnabili con ricorso di diritto
 amministrativo al Tribunale federale, ad eccezione dell’ammonizione e della multa
-fino a 20 franchi.154
+fino a 20 franchi.155
 2 Il Consiglio federale disciplina l’organizzazione e la procedura delle commissioni
+disciplinari.156
 
-disciplinari.155
-
-147
 148
 149
 150
@@ -1770,10 +1728,11 @@ disciplinari.155
 153
 154
 155
+156
 
 30
 
-Introdotto dal n. 5 dell'all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000
+Introdotto dal n. 5 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 273 277; FF 1999 4178 4961).
 Nuovo testo giusta il n. 5 dell'all. della LF dell'8 ott. 1999 (RU 2000 273 377;
 FF 1999 4178 4961).
@@ -1796,13 +1755,11 @@ Ordinamento dei funzionari
 
 3 Il presente articolo non si applica alle misure disciplinari disposte da organi del-
 
-l’Assemblea federale.156
-Art. 61157
-Il ricorso all’istanza paritetica di ricorso è ammissibile contro le decisioni di prima
+l’Assemblea federale.157
+Art. 61158
+1 Il ricorso all’istanza paritetica di ricorso è ammissibile contro le decisioni di prima
 istanza dei dipartimenti, della Cancelleria federale, degli organi competenti dell’Assemblea federale e della Direzione generale delle dogane nonché di ultima istanza di
-istituti e aziende federali autonomi o di autorità ad essi subordinate concernenti:158
-
-1
+istituti e aziende federali autonomi o di autorità ad essi subordinate concernenti:159
 
 a.
 
@@ -1811,7 +1768,7 @@ l'articolo 36 capoversi 3 e 4;
 
 b.
 
-riconoscimenti giusta l'articolo 44 capoverso 1 bis;
+riconoscimenti giusta l'articolo 44 capoverso 1bis;
 
 c.
 
@@ -1819,32 +1776,30 @@ premi, indennità e ricompense giusta l'articolo 44 capoverso 2;
 
 d.
 
-la mancata concessione di aumenti reali, ordinari e straordinari dello stipendio giusta l'articolo 45 capoverso 2 bis.
+la mancata concessione di aumenti reali, ordinari e straordinari dello stipendio giusta l'articolo 45 capoverso 2bis.
 
 2 Il Consiglio federale disciplina i particolari.
 
 Parte seconda:
-Rapporti di servizio particolari 159
+Rapporti di servizio particolari160
 Capitolo I:
-Personale della Confederazione senza lo statuto di funzionario 160
-Art. 62161
-1 Il Consiglio federale emana le norme per regolare il rapporto d’impiego delle per-
-
-sone occupate dalla Confederazione senza essere funzionari. 162 La legislazione sulla
+Personale della Confederazione senza lo statuto di funzionario161
+Art. 62162
+1 Il Consiglio federale emana le norme per regolare il rapporto d’impiego delle persone occupate dalla Confederazione senza essere funzionari.163 La legislazione sulla
 durata del lavoro nell’esercizio delle ferrovie ed altre imprese di trasporto e di comunicazione e quella sul lavoro nell’industria, nell’artigianato e nel commercio sono
-
-156
 
 157
 
 158
+
 159
 160
 161
 162
+163
 
 Abrogato dal n. I della LF del 24 mar. 1995 (RU 1995 5061; FF 1993 IV 456).
-Nuovo testo giusta il n. 5 dell'all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000
+Nuovo testo giusta il n. 5 dell’all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 273 277; FF 1999 4178 4961).
 Abrogato dal n. 4 dell'all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
@@ -1866,21 +1821,19 @@ Nuovo testo giusta l’art. 67 della LF del l3 mar. 1964 sul lavoro, in vigore d
 
 Ordinamento dei funzionari
 
-riservate.163 Le disposizioni degli articoli 13, 23, 47, 48, 49 e 53 capoversi 2 e 3
-sono, in tutti i casi, applicabili per analogia. 164
-2 Il rapporto d’impiego dei titolari di funzioni federali nominati dall’Assemblea fede-
-
-rale è regolato dalle disposizioni speciali della legislazione federale.
+riservate.164 Le disposizioni degli articoli 13, 23, 47, 48, 49 e 53 capoversi 2 e 3
+sono, in tutti i casi, applicabili per analogia.165
+2 Il rapporto d’impiego dei titolari di funzioni federali nominati dall’Assemblea federale è regolato dalle disposizioni speciali della legislazione federale.
 3 Il Consiglio federale può delegare a servizi subordinati la competenza prevista nel
 
 capoverso 1.
 
-Capitolo II:165 Personale delle PTT e delle FFS
-Art. 62a 166
+Capitolo II:166 Personale delle PTT e delle FFS
+Art. 62a 167
 Nell’ambito della presente legge e nell’osservanza di una politica unitaria del personale federale, il Consiglio federale può autorizzare la Posta svizzera e le Ferrovie
 federali svizzere (FFS) a disciplinare autonomamente determinati aspetti dei rapporti
 di servizio dei loro funzionari.
-Art. 62b 167
+Art. 62b 168
 Il Consiglio federale può autorizzare la Posta Svizzera e le Ferrovie federali svizzere
 (FFS) a derogare agli articoli 36-38. Può autorizzare l’Azienda delle telecomunicazioni della Confederazione a derogare agli articoli menzionati fintanto che il personale dell’azienda sottostà alla legislazione sui funzionari.
 
@@ -1889,15 +1842,15 @@ Ufficio federale del personale, Commissione paritetica,
 Commissioni del personale, Servizio medico amministrativo
 Capitolo I: Ufficio federale del personale
 Art. 63
-1 La Confederazione istituisce un Ufficio federale del personale, dipendente dal Dipartimento federale delle finanze168.
+1 La Confederazione istituisce un Ufficio federale del personale, dipendente dal Dipartimento federale delle finanze169.
 
-163
 164
 165
 166
 167
-
 168
+
+169
 
 32
 
@@ -1921,10 +1874,10 @@ Ordinamento dei funzionari
 172.221.10
 
 2 Il Consiglio federale disciplina le relazioni dell’Ufficio del personale con gli altri
+uffici della Confederazione.170
 
-uffici della Confederazione.169
 Art. 64
-1 L’Ufficio federale del personale ha in particolare le seguenti attribuzioni: 170
+1 L’Ufficio federale del personale ha in particolare le seguenti attribuzioni:171
 
 a.
 
@@ -1940,29 +1893,28 @@ c.
 
 elabora le misure generali e di massima concernenti la formazione del personale e dà il preavviso su di esse;
 
-d.171 studiare problemi di economia aziendale, specialmente quelli riguardanti
+d.172 studiare problemi di economia aziendale, specialmente quelli riguardanti
 l’organizzazione e la direzione.
-e.172 coordina le disposizioni esecutive degli uffici subordinati al Consiglio federale.173
+e.173 coordina le disposizioni esecutive degli uffici subordinati al Consiglio federale.174
 2 Il Consiglio federale può affidare alcune di queste incombenze ad altri uffici.
 
 Capitolo II: Commissione paritetica
-Art. 65174
-1 È istituita una commissione paritetica come organo consultivo del dipartimento fe-
-
-derale delle finanze per le questioni che si riferiscono all’ordinamento dei rapporti
+Art. 65175
+1 È istituita una commissione paritetica come organo consultivo del dipartimento federale delle finanze per le questioni che si riferiscono all’ordinamento dei rapporti
 d’impiego in generale.
+
 2 La Commissione è costituita tenendo conto dei rami dell’amministrazione. I circondari elettorali sono i seguenti: Amministrazione delle ferrovie federali; Posta
 svizzera; Dipartimento federale della difesa, della protezione della popolazione e
 dello sport; Amministrazione federale delle dogane; il resto dell’Amministrazione
-federale, comprese le cancellerie dei tribunali federali.175
+federale, comprese le cancellerie dei tribunali federali.176
 
-169
 170
 171
 172
 173
 174
 175
+176
 
 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
@@ -1999,7 +1951,7 @@ supplenti quanto il personale.
 Art. 66
 1 La Commissione paritetica può dare il suo parere al Dipartimento federale delle fi-
 
-nanze:176
+nanze:177
 a.
 
 sui disegni di disposizioni esecutive per la presente legge stabiliti dal Consiglio federale;
@@ -2023,7 +1975,6 @@ Art. 67
 sonale e interessare il personale all’organizzazione razionale del servizio, possono
 essere istituite delle commissioni del personale nelle singole amministrazioni, imprese o stabilimenti.
 2 L’attività delle Commissioni del personale è esclusivamente di carattere consultivo;
-
 esse danno il loro parere a destinazione degli organi dirigenti del servizio, per i quali
 sono istituite.
 3 Le Commissioni del personale danno il loro parere per ciò che concerne:
@@ -2032,13 +1983,13 @@ a.
 
 i suggerimenti e le proposte che si riferiscono alla semplificazione e al miglioramento del servizio;
 
-b.177 suggerimenti riguardanti le istituzioni assistenziali in favore del personale,
+b.178 suggerimenti riguardanti le istituzioni assistenziali in favore del personale,
 l’istruzione professionale e gli esami;
-176
+177
 
 Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° gen. 1982
 (RU 1982 31; FF 1981 I 797).
-177 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
+178 Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° lug. 1987
 (RU 1987 932 939; FF 1986 II 189).
 
 34
@@ -2062,14 +2013,14 @@ Il Consiglio federale prende i provvedimenti necessari per l’istituzione e il 
 servizi che gli sono subordinati.
 
 Parte quarta: Disposizioni transitorie e finali
-...178
-Data dell’entrata in vigore: 1° gennaio 1928179
+...179
+Data dell’entrata in vigore: 1° gennaio 1928180
 
-178
+179
 
 Abrogate dal n. III della LF del 24 giu. 1949 (RU 1949 II 1755). Il loro art. 81 stabiliva al
 1° gen. 1928 l’entrata in vigore della legge.
-179 Abrogate dal n. III della LF del 24 giu. 1949 (RU 1949 II 1755). Il loro art. 81 stabiliva al
+180 Abrogate dal n. III della LF del 24 giu. 1949 (RU 1949 II 1755). Il loro art. 81 stabiliva al
 1° gen. 1928 l’entrata in vigore della legge.
 
 35
@@ -2078,39 +2029,39 @@ Abrogate dal n. III della LF del 24 giu. 1949 (RU 1949 II 1755). Il loro art. 81
 
 Ordinamento dei funzionari
 
-Disposizioni finali della modificazione del 28 giugno 1968 180
+Disposizioni finali della modificazione del 28 giugno 1968181
 1 Con riserva del capoverso 2, la presente legge entra in vigore il 1° gennaio 1969.
 
-Alla stessa data è abrogata la legge federale del 30 settembre 1919181 sulla cassa di
+Alla stessa data è abrogata la legge federale del 30 settembre 1919182 sulla cassa di
 assicurazione dei funzionari, impiegati e operai federali ed è modificato come segue
-l’articolo 10 capoverso 2 lettera m della legge federale del 23 giugno 1944182 sulle
+l’articolo 10 capoverso 2 lettera m della legge federale del 23 giugno 1944183 sulle
 ferrovie federali svizzere:
-...183
-2 a 4 184
+...184
+2 a 4 185
 
-Disposizione finale della modificazione del 19 dicembre 1986 185
+Disposizione finale della modificazione del 19 dicembre 1986186
 Le autorità di nomina decidono, entro la fine del 1988, se una parte del reddito proveniente da un’occupazione accessoria, che essi hanno autorizzato prima dell’entrata
 in vigore della presente legge, dev’essere versata alla Confederazione. Se il Consiglio federale è autorità di nomina, decidono i dipartimenti, la Cancelleria federale o
 il Consiglio dei Politecnici. Il Consiglio federale emana le disposizioni esecutive.
 
-Disposizione finale della modificazione del 23 giugno 1988 186
+Disposizione finale della modificazione del 23 giugno 1988187
 L’articolo 45 capoverso 2bis non si applica all’aumento reale degli stipendi per il 1°
-gennaio 1989, bensì previa decisione del Consiglio federale 187.
+gennaio 1989, bensì previa decisione del Consiglio federale188.
 
-Disposizione finale della modificazione del 22 marzo 1991 188
+Disposizione finale della modificazione del 22 marzo 1991189
 Le disposizioni previgenti che prevedono un’età di pensionamento inferiore a quella
-sancita dall’articolo 57 capoverso 1 bis restano valide.
+sancita dall’articolo 57 capoverso 1bis restano valide.
 
-180
 181
 182
-
 183
+
 184
 185
 186
 187
 188
+189
 
 36
 
@@ -2131,12 +2082,12 @@ Ordinamento dei funzionari
 
 172.221.10
 
-Disposizioni finali della modificazione del 24 marzo 1995 189
+Disposizioni finali della modificazione del 24 marzo 1995190
 1 Fino alla fusione della Cassa pensioni e di soccorso delle Ferrovie federali svizzere
 
 con la Cassa pensioni della Confederazione, il Consiglio federale è competente per le
-modificazioni dell'ordinanza del 24 agosto 1994190 concernente la Cassa pensioni
-della Confederazione (statuti della CPC), e le Ferrovie federali svizzere per le modificazioni degli statuti della Cassa pensioni e di soccorso delle Ferrovie federali svizzere del 18 agosto 1994191. È fatta salva l'approvazione da parte dell'Assemblea federale.
+modificazioni dell'ordinanza del 24 agosto 1994191 concernente la Cassa pensioni
+della Confederazione (statuti della CPC), e le Ferrovie federali svizzere per le modificazioni degli statuti della Cassa pensioni e di soccorso delle Ferrovie federali svizzere del 18 agosto 1994192. È fatta salva l'approvazione da parte dell'Assemblea federale.
 2 Il Dipartimento federale delle finanze fissa la data della fusione d'intesa con le Fer-
 
 rovie federali svizzere.
@@ -2147,9 +2098,9 @@ vanno osservati in materia di protezione dei dati nell'ambito degli scambi tra l
 pensioni e di soccorso delle Ferrovie federali svizzere e i servizi, i centri di calcolo e
 i datori di lavori ad essa affiliati.
 
-189
 190
 191
+192
 
 RU 1995 5061; FF 1993 IV 456
 RS 172.222.1

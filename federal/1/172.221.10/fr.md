@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/439_459_453"
 title: "Loi fédérale du 30 juin 1927 sur le statut des fonctionnaires (Statut des fonctionnaires, StF)"
 short: "StF"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20000101-fr-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20000801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Statut des fonctionnaires (StF)1
 
 172.221.10
 
-du 30 juin 1927 (Etat le 29 février 2000)
+du 30 juin 1927 (Etat le 25 juillet 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu le message du Conseil fédéral du 18 juillet 1924 2.
-vu l’article 85, chiffres 1 et 3, de la constitution fédérale 3,4
+vu le message du Conseil fédéral du 18 juillet 19242.
+vu l’article 85, chiffres 1 et 3, de la constitution fédérale3,4
 arrête:
 
 Titre premier: Les rapports de service des fonctionnaires
@@ -27,10 +27,8 @@ Chapitre premier: Définition, formation
 Art. 1
 1 Est fonctionnaire au sens de la présente loi toute personne nommée en cette qualité
 
-par le Conseil fédéral, par un service qui lui est subordonné, par l'Assemblée fédérale, par le Tribunal fédéral ou par le Tribunal fédéral des assurances. 5
-2 Le Conseil fédéral dresse l’état des fonctions dont les titulaires ont qualité de fonc-
-
-tionnaires. Cet état est soumis à l’approbation de l’Assemblée fédérale.
+par le Conseil fédéral, par un service qui lui est subordonné, par l'Assemblée fédérale, par le Tribunal fédéral ou par le Tribunal fédéral des assurances.5
+2 Le Conseil fédéral dresse l’état des fonctions dont les titulaires ont qualité de fonctionnaires. Cet état est soumis à l’approbation de l’Assemblée fédérale.
 
 2. Eligibilité
 Art. 2
@@ -52,11 +50,11 @@ FF 1924 III 1, 1927 I 173
 [RS 1 3]. Aux dispositions mentionnées correspond actuellement l'art. 173, al. 2 de la cst.
 du 18 avril 1999 (RS 101).
 4
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 5
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 6
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
@@ -82,11 +80,8 @@ Art. 4
 
 l’âge, l’aptitude, l’instruction préparatoire, la possession d’un grade dans l’armée
 suisse; elle peut dépendre du résultat d’un examen ou d’un stage.
-2 L’obligation d’accepter encore d’autres fonctions fédérales peut être liée à la no-
-
-mination à un emploi déterminé.
+2 L’obligation d’accepter encore d’autres fonctions fédérales peut être liée à la nomination à un emploi déterminé.
 3 Peut être nommé fonctionnaire l’agent régulièrement affecté à une fonction et qui
-
 est occupé en moyenne à raison d’au moins la moitié de la durée de travail hebdomadaire. Le Conseil fédéral fixe les conditions spéciales que les agents doivent remplir pour être nommé aux différentes fonctions. Il peut déléguer cette compétence
 aux services qui lui sont subordonnés. Le Tribunal fédéral et le Tribunal fédéral des
 assurances fixent ces conditions pour les fonctionnaires qu’ils nomment.7
@@ -94,8 +89,8 @@ assurances fixent ces conditions pour les fonctionnaires qu’ils nomment.7
 5. Autorités investies du pouvoir de nommer
 Art. 5
 1 Le Conseil fédéral nomme les fonctionnaires, sous réserve des alinéas 2 et 3. Il
-
 peut déléguer cette compétence aux services qui lui sont subordonnés.
+
 2 L’Assemblée fédérale, le Tribunal fédéral et le Tribunal fédéral des assurances
 
 nomment leurs fonctionnaires. Ils peuvent déléguer leurs compétences de nomination à certains organes de l’Assemblée fédérale, du Tribunal fédéral ou du Tribunal
@@ -108,8 +103,8 @@ fédéral des assurances.8
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986. en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
 Statut des fonctionnaires
 
@@ -118,27 +113,25 @@ Statut des fonctionnaires
 3 La nomination des fonctionnaires des Chemins de fer fédéraux et
 
 de La Poste
-Suisse ressortit aux organes désignés dans la législation fédérale concernant
-l’organisation des Chemins de fer fédéraux et de La Poste Suisse.9
+Suisse ressortit aux organes désignés dans la législation fédérale concernant l’organisation des Chemins de fer fédéraux et de La Poste Suisse.9
 
 Chapitre II. Situation du fonctionnaire en général
 1. Période administrative
 Art. 6
-1 La période administrative est de quatre ans. Sont réservées les dispositions spécia-
-
-les du droit fédéral fixant une période plus longue. 10
+1 La période administrative est de quatre ans. Sont réservées les dispositions spéciales du droit fédéral fixant une période plus longue.10
 2 Lorsque la nomination a lieu au cours d’une période, l’engagement prend fin à
-
 l’expiration de cette période.
 
-2. Incompatibilités11
-Art. 712
+3 Le Conseil fédéral est autorisé à mettre fin à la période administrative des fonctionnaires à la date où entre en vigueur un nouveau régime légal concernant les rapports de travail au sein de la Confédération, ainsi qu’à régler le passage du personnel
+fédéral des anciens aux nouveaux rapports de travail.11
+
+2. Incompatibilités12
+Art. 713
 Le Conseil fédéral règle les incompatibilités pour cause de parenté ou d’alliance.
 
 3. Lieu de résidence, établissement
 Art. 8
 1 Le fonctionnaire est tenu d’habiter la localité que l’autorité qui nomme lui assigne
-
 pour son service. Il ne peut transférer son domicile dans une autre localité qu’avec
 l’autorisation du service compétent.
 2 Le fonctionnaire est tenu de déposer ses papiers de légitimation au lieu de son do-
@@ -149,11 +142,14 @@ micile. L’établissement ou le séjour ne peuvent lui être refusés.
 10
 11
 12
+13
 
 Nouvelle teneur selon le ch. 4 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 1958, en vigueur depuis le 1er janv. 1959
 (RO 1959 29 41; FF 1958 I 877).
+Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1853 1854; FF 1999 1421).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
@@ -176,7 +172,7 @@ pas dans le cadre de son emploi régulier.
 Art. 10
 1 Le Conseil fédéral fixe la durée du travail et l’horaire. Le Tribunal fédéral et le
 
-Tribunal fédéral des assurances règlent ces conditions pour leurs fonctionnaires. 13
+Tribunal fédéral des assurances règlent ces conditions pour leurs fonctionnaires.14
 2 Lorsque le service l’exige, le fonctionnaire peut être astreint à travailler en dehors
 
 des heures de service ordinaires et au-delà de la durée réglementaire.
@@ -188,16 +184,14 @@ Le Conseil fédéral fixe les règles concernant l’instruction professionnelle
 7. Avancement
 Art. 12
 1 La nomination du fonctionnaire impliquant le passage d’une classe de traitement
-
 dans une classe supérieure est considérée comme avancement.
 2 L’avancement est subordonné aux besoins du service. Il peut dépendre du résultat
-
 d’un examen.
 3 Le Conseil fédéral précise les règles de l’avancement. Il peut déléguer cette compé-
 
 tence aux services qui lui sont subordonnés.
 
-13
+14
 
 4
 
@@ -211,35 +205,29 @@ Statut des fonctionnaires
 8. Droit d’association
 Art. 13
 1 Le droit d’association est garanti au fonctionnaire dans les limites fixées par la
-
-constitution fédérale14.
+constitution fédérale15.
 2 Le fonctionnaire n’est toutefois pas autorisé à faire partie d’une association qui
-
 vice des buts ou emploie des moyens qui sont illicites ou de nature à porter atteinte à
-la sûreté de l’Etat. L’application de cette disposition est du ressort exclusif du Conseil fédéral.15
+la sûreté de l’Etat. L’application de cette disposition est du ressort exclusif du Conseil fédéral.16
 
 9. Exercice de charges publiques
 Art. 14
 1 Le fonctionnaire ne peut revêtir une charge publique que s’il y est autorisé par le
-
 service compétent.
 2 L’autorisation peut être accordée sous conditions ou réserves, refusée, restreinte ou
 
 retirée lorsque l’exercice publique peut porter préjudice à l’accomplissement des
 devoirs de service du fonctionnaire ou est inconciliable avec sa situation officielle.
-3 Aucune sanction de droit public ne peut frapper le fonctionnaire auquel l’autorisa-
-
-tion d’accepter une charge publique est refusée.
+3 Aucune sanction de droit public ne peut frapper le fonctionnaire auquel l’autorisation d’accepter une charge publique est refusée.
 4 L’exercice de charges publiques ne peut motiver une réduction du traitement, une
-
 diminution du nombre des jours de repos ou de vacances que dans la mesure où il
 entraîne au total une absence du service de plus de quinze jours par année. Le fonctionnaire n’a pas droit à la récupération des jours de repos ou de vacances qu’il consacre à l’exercice d’une charge publique.
 5 Le Conseil fédéral désigne les services compétents pour accorder l’autorisation; il
 
 fixe la procédure et définit la situation du fonctionnaire qui bénéficie de l’autorisation. Pour les fonctionnaires du Tribunal fédéral et du Tribunal fédéral des assurances, l’autorisation est donnée par le tribunal.
 
-14
 15
+16
 
 RS 101
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
@@ -252,25 +240,20 @@ modification à la fin du présent texte.
 
 Statut des fonctionnaires
 
-9a.16 Incompatibilité
+9a.17 Incompatibilité
 Art. 14a
 Les fonctionnaires fédéraux ne peuvent pas être simultanément membres du Conseil
 national.
 
-10. Activités accessoires 17
-Art. 1518
+10. Activités accessoires18
+Art. 1519
 1 Le fonctionnaire n’est pas autorisé a exercer une activité accessoire qui compromet
-
 l’accomplissement de ses devoirs de service ou est inconciliable avec sa fonction.
-2 L’exercice
-
-d’une activité commerciale ou industrielle est incompatible avec la
+2 L’exercice d’une activité commerciale ou industrielle est incompatible avec la
 charge de fonctionnaires.
-
 3 Le Conseil fédéral peut subordonner l’exercice d’une activité accessoire à une autorisation. L’autorisation n’est accordée qu’à titre exceptionnel lorsqu’il s’agit d’une
 activité lucrative.
 4 S’il exerce une activité accessoire lucrative qui est liée à sa fonction administrative
-
 ou aux tâches qui sont les siennes, le fonctionnaire est en principe tenu de verser à la
 Confédération une fraction du revenu tiré de cette activité. Le Conseil fédéral règle
 les modalités d’application.
@@ -278,13 +261,12 @@ les modalités d’application.
 11. Inventions faites par le fonctionnaire
 Art. 16
 1 Les inventions faites par le fonctionnaire dans l’exercice de ses fonctions ou qui
-
 sont en rapport avec son activité de service appartiennent à la Confédération.
 
-16
 17
-
 18
+
+19
 
 6
 
@@ -305,8 +287,8 @@ d.
 
 Lorsque l’autorité chargée de la nomination s’en est réservé la propriété.
 
-Introduit par le ch. II de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO
-2000 411; FF 1999 7145).
+Introduit par le ch. II de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 411; FF 1999 7145).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317). Pour l’art. 15, voir aussi les disp. fin. de cette
 modification à la fin du présent texte.
@@ -318,9 +300,7 @@ Statut des fonctionnaires
 
 172.221.10
 
-2 Si l’invention est d’une réelle importance économique ou militaire, le fonction-
-
-naire a droit à une indemnité spéciale qui sera mesurée équitablement.
+2 Si l’invention est d’une réelle importance économique ou militaire, le fonctionnaire a droit à une indemnité spéciale qui sera mesurée équitablement.
 3 Lors de la fixation de cette indemnité, il est tenu compte, le cas échéant, de la col-
 
 laboration d’autres personnes occupées par la Confédération et de l’usage qui a pu
@@ -339,7 +319,6 @@ l’autorité qui nomme.
 vice. Les avantages et les inconvénients résultant de cet usage seront équitablement
 pris en considération lors de la fixation de cette indemnité.
 3 Le Conseil fédéral fixe les règles relatives à l’attribution des logements de service
-
 et au calcul des indemnités. Il peut déléguer cette compétence aux services qui lui
 sont subordonnés.
 
@@ -368,16 +347,17 @@ Art. 20
 Le Conseil fédéral fixe les règles concernant la classification des bureaux. Il peut
 déléguer cette compétence aux services qui lui sont subordonnés.
 
-16.19 Fonctionnaires affectés à l’étranger
-Art. 20a20
+16.20 Fonctionnaires affectés à l’étranger
+Art. 20a21
 Pour les fonctionnaires affectés à l’étranger, le Conseil fédéral règle les modalités
 nécessaires à l’exercice de l’activité hors du pays et propres à sauvegarder les intérêts suisses dans le cadre des relations extérieures.
 
 Chapitre III. Devoirs du fonctionnaire
 1. Devoir de gestion
 Art. 21
-1 Le fonctionnaire est tenu d’exercer personnellement son emploi. 21
+1 Le fonctionnaire est tenu d’exercer personnellement son emploi.22
 2 Les fonctionnaires sont tenus de s’entraider et de se remplacer dans leur service,
+
 même s’ils n’en sont pas spécialement requis.
 
 2. Sauvegarde des intérêts de la Confédération
@@ -385,16 +365,16 @@ Art. 22
 Le fonctionnaire est tenu de remplir fidèlement et consciencieusement ses obligations de service, de faire tout ce qui est conforme aux intérêts de la Confédération et
 de s’abstenir de tout ce qui leur porte préjudice.
 
-19
 20
 21
+22
 
 8
 
-Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
-Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
+Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
+Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 982 939; FF 1986 II 317).
 
@@ -404,20 +384,15 @@ Statut des fonctionnaires
 
 3. Interdiction de la grève
 Art. 23
-1 Il est interdit au fonctionnaire de se mettre en grève et d’y inciter d’autres fonction-
-
-naires.
-2 Il est interdit aux associations et aux sociétés coopératives de priver un fonction-
-
-naire de sa qualité de membre ou de le léser dans ses intérêts économiques, pour
+1 Il est interdit au fonctionnaire de se mettre en grève et d’y inciter d’autres fonctionnaires.
+2 Il est interdit aux associations et aux sociétés coopératives de priver un fonctionnaire de sa qualité de membre ou de le léser dans ses intérêts économiques, pour
 non-participation à une grève.
 3 Les conventions conclues par des associations ou des sociétés coopératives, de
-
 même que les dispositions statutaires ou autres contraires à ces interdictions sont
 nulles.
 
-4. Comportement22
-Art. 2423
+4. Comportement23
+Art. 2424
 1 Par son attitude, le fonctionnaire doit se montrer digne de la considération et de la
 
 confiance que requiert sa situation officielle.
@@ -425,26 +400,25 @@ confiance que requiert sa situation officielle.
 
 rieurs et ses collaborateurs de même qu’avec le public.
 
-5. Exécution des prescriptions de service 24
+5. Exécution des prescriptions de service25
 Art. 25
 1 Le fonctionnaire est tenu d’exécuter consciencieusement et raisonnablement les
-
-prescriptions de service25 de ses supérieurs.
+prescriptions de service26 de ses supérieurs.
 2 Le supérieur est responsable des ordres qu’il donne.
 
-22
 23
 24
 25
+26
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 982 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 982 939; FF 1986 II 317).
-Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er
-juillet 1987 (RO 1987 932 939; FF 1986 II 317).
-Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er
-juillet 1987 (RO 1987 932 939; FF 1986 II 317).
+Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le
+1er juillet 1987 (RO 1987 932 939; FF 1986 II 317).
+Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le
+1er juillet 1987 (RO 1987 932 939; FF 1986 II 317).
 
 9
 
@@ -453,16 +427,12 @@ juillet 1987 (RO 1987 932 939; FF 1986 II 317).
 Statut des fonctionnaires
 
 6. Interdiction d’accepter des dons
-Art. 2626
+Art. 2627
 1 Il est interdit au fonctionnaire de solliciter, d’accepter ou de se faire promettre pour
-
 lui ou pour autrui, en raison de sa situation officielle, des dons ou autres avantages.
 2 Il y a également infraction au devoir de service lorsqu’un tiers, de connivence avec
-
 le fonctionnaire, sollicite, accepte ou se fait promettre des dons ou autres avantages.
-3 Les dons ou autres avantages que le fonctionnaire a acceptés illégalement sont ac-
-
-quis à la Confédération.
+3 Les dons ou autres avantages que le fonctionnaire a acceptés illégalement sont acquis à la Confédération.
 
 7. Secret professionnel
 Art. 27
@@ -472,9 +442,9 @@ secrètes en vertu de leur nature ou d’instructions spéciales.
 2 Le devoir de garder le secret professionnel subsiste même après la cessation des
 
 rapports de service.
-3 L’article 61 de la loi du 23 mars 196327 sur les rapports entre les conseils est ré-
+3 L’article 61 de la loi du 23 mars 196328 sur les rapports entre les conseils est ré-
 
-servé.28
+servé.29
 
 8. Obligation de témoigner en justice
 Art. 28
@@ -490,9 +460,9 @@ refuse cette autorisation. L’autorisation ne peut être refusée que si les in
 mesure l’administration dans l’accomplissement de sa tâche.
 4 Le Conseil fédérale désigne les offices compétents et règle la procédure.
 
-26
 27
 28
+29
 
 10
 
@@ -500,8 +470,8 @@ Nouvelle teneur selon le ch. I de la LF du 3 oct. 1958, en vigueur depuis le 1er
 (RO 1959 29 41; FF 1958 I 877).
 RS 171.11
 Introduit par le ch. II de la LF du 1er juillet 1966 complétant la loi sur les rapports entre
-les conseils, en vigueur depuis le 1er janv. 1967 (RS 171.11 in fine, disp. fin. mod. 1 er
-juillet 1966).
+les conseils, en vigueur depuis le 1er janv. 1967 (RS 171.11 in fine, disp. fin. mod.
+1er juillet 1966).
 
 Statut des fonctionnaires
 
@@ -509,38 +479,37 @@ Statut des fonctionnaires
 
 Chapitre IV. Violation des devoirs de service; ses conséquences
 1. ...
-Art. 2929
+Art. 2930
 
 2. Responsabilité disciplinaire
 Art. 30
 1 Le fonctionnaire qui viole ses devoirs de service, soit intentionnellement soit par
 
-négligence, est passible de mesures disciplinaires.30
+négligence, est passible de mesures disciplinaires.31
 2 L’action disciplinaire est sans effet sur la responsabilité pour dommage causé et sur
 
 la responsabilité pénale du fonctionnaire.
 3 Si, au cours d’une action disciplinaire, une instruction pénale est ouverte contre le
-
 fonctionnaire en raison des mêmes faits, le prononcé disciplinaire est différé jusqu’après la clôture de la poursuite pénale, à moins que les intérêts de
 l’administration ne s’opposent au maintien du fonctionnaire dans ses fonctions.
 4 La procédure disciplinaire peut être poursuivie même au terme d’un procès, quelle
+que soit l’issue de celui-ci.32
 
-que soit l’issue de celui-ci. 31
 Art. 31
-1 Les mesures disciplinaires32 sont:
+1 Les mesures disciplinaires33 sont:
 
 1.
 
 Le blâme;
 
-2.33 L’amende jusqu’à 500 francs;
+2.34 L’amende jusqu’à 500 francs;
 
-29
 30
 31
 32
-
 33
+
+34
 
 3.
 
@@ -565,8 +534,8 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1
 1987 (RO 1987 932 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er
-juillet 1987 (RO 1987 932 939; FF 1986 II 317). Il a été tenu compte de cette
+Nouvelle expression selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le
+1er juillet 1987 (RO 1987 932 939; FF 1986 II 317). Il a été tenu compte de cette
 modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
@@ -598,10 +567,9 @@ rées au premier alinéa. Chaque mesure peut toutefois être accompagnée de la 
 5 Le Conseil fédéral règle la situation des fonctionnaires mis au provisoire à teneur
 
 du premier alinéa, chiffre 8.
-Art. 3234
+Art. 3235
 1 Les mesures disciplinaires ne peuvent être prononcées qu’après enquête.
 2 Le fonctionnaire doit avoir connaissance de l’accusation, ainsi que des pièces sur
-
 lesquelles serait basée la mesure disciplinaire. Il pourra, dans une mesure suffisante,
 s’expliquer, demander un complément d’enquête et se défendre.
 3 Les mesures disciplinaires infligées depuis plus de cinq ans ne sont pas prises en
@@ -609,20 +577,20 @@ s’expliquer, demander un complément d’enquête et se défendre.
 considération pour l’appréciation de la nouvelle mesure disciplinaire à appliquer.
 4 Pour le surplus, la procédure disciplinaire est réglée d’après les dispositions géné-
 
-rales de la loi fédérale du 20 décembre 196835 sur la procédure administrative et les
+rales de la loi fédérale du 20 décembre 196836 sur la procédure administrative et les
 dispositions complémentaires.
-Art. 3336
+Art. 3337
 Sont autorités disciplinaires:
 a.
 
 Le Conseil fédéral et les autorités désignées par lui qui lui sont subordonnées, pour leurs fonctionnaires;
 
-abis.37 La Délégation administrative et le secrétaire général de l’Assemblée fédérale, pour les fonctionnaires des Services du Parlement;
+abis.38 La Délégation administrative et le secrétaire général de l’Assemblée fédérale, pour les fonctionnaires des Services du Parlement;
 
-34
 35
 36
 37
+38
 
 12
 
@@ -637,8 +605,8 @@ Les autorités de recours énumérées à l’article 58 de la présente loi.
 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
 RS 172.021
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 Introduite par le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv.
 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
@@ -653,11 +621,11 @@ militaire; demeurent de même réservées les dispositions du règlement pour le
 fédéral des gardes-frontière en ce qui concerne les fonctionnaires de ce corps.
 
 3. ...
-Art. 3538
+Art. 3539
 
 Chapitre V. Les droits du fonctionnaire
-1. Traitement39
-Art. 3640
+1. Traitement40
+Art. 3641
 1 Les traitements des fonctionnaires sont fixés d’après l’échelle suivante:
 
 Classe de traitement
@@ -713,9 +681,9 @@ Fr.
 83 399
 79 788
 
-38
 39
 40
+41
 
 Abrogé par l’art. 27 let. c de la loi du 14 mars 1958 sur la responsabilité (RS 170.32).
 Nouvelle teneur selon le ch. I de la LF du 13 mars 1964, en vigueur depuis le 1er janv.
@@ -791,26 +759,26 @@ Fr.
 46 043
 45 173
 44 303
-43 443 41
+43 44342
 
 2 Le Conseil fédéral fixe le traitement annuel des directeurs généraux de la Poste
 
-Suisse, des directeurs généraux des CFF, des directeurs des offices directement subordonnés aux départements et des autres agents exerçant des fonctions équivalentes. Ce traitement s'élève au maximum à 265 298 francs.42
+Suisse, des directeurs généraux des CFF, des directeurs des offices directement subordonnés aux départements et des autres agents exerçant des fonctions équivalentes. Ce traitement s'élève au maximum à 265 298 francs.43
 3 Pour recruter et retenir au service de la Confédération des fonctionnaires particu-
 
 lièrement qualifiés, l'autorité de nomination peut décider d'octroyer exceptionnellement, avec l'assentiment du Conseil fédéral, des traitements dépassant de 10 pour
-cent au plus ceux qui sont prévus aux 1 er et 2e alinéas.43
+cent au plus ceux qui sont prévus aux 1er et 2e alinéas.44
 4 Le Conseil fédéral est autorisé à augmenter de cinq pour cent au plus, en valeur
 
 réelle, le montant maximum des traitements indiqués aux 1er et 2e alinéas, afin de
 tenir compte de l'évolution des salaires et de la situation économique. Le versement
 de cette augmentation sera en partie fonction des prestations individuelles, dont il
-sera tenu compte équitablement.44
+sera tenu compte équitablement.45
 
-41
 42
 43
 44
+45
 
 14
 
@@ -828,8 +796,8 @@ Statut des fonctionnaires
 
 172.221.10
 
-2. Indemnité de résidence45
-Art. 3746
+2. Indemnité de résidence46
+Art. 3747
 1 Au traitement s’ajoute une indemnité de résidence échelonnée d’après le coût de la
 vie et les impôts au lieu de service ainsi que d’après l’importance et la situation
 dudit lieu.
@@ -838,30 +806,28 @@ dudit lieu.
 catégories d’entre eux dans les lieux de service où il est extrêmement difficile de
 recruter du personnel ou de le garder.
 3 L’indemnité de résidence visée au 1er alinéa et l’allocation complémentaire prévue
-
 au 2e alinéa ne doivent pas excéder 6600 francs au total.
 4 Le Conseil fédéral fixe les modalités d’application.
 
-3. Classification des fonctions 47
-Art. 3848
-1 Chaque fonction est rangée par le Conseil fédéral dans une classe de traitement. 49
+3. Classification des fonctions48
+Art. 3849
+1 Chaque fonction est rangée par le Conseil fédéral dans une classe de traitement.50
 2 Pour le classement des fonctions, on tiendra compte en particulier de l’instruction
-
 requise, de l’étendue des attributions, des exigences du service, de la responsabilité
 et des dangers. A conditions égales, les fonctions dans toutes les branches de l’administration et des entreprises de transport et de communications de la Confédération
 sont rangées dans la même classe de traitement.
 
-4. Traitement initial50
-Art. 3951
+4. Traitement initial51
+Art. 3952
 1 Le traitement initial est fixé lors de la nomination.
 
-45
 46
 47
 48
 49
 50
 51
+52
 
 Nouvelle teneur selon le ch. I de la LF du 13 mars 1964, en vigueur depuis le 1er janv.
 1964 (RO 1964 577; FF 1964 I 109).
@@ -884,18 +850,18 @@ Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1e
 
 Statut des fonctionnaires
 
-2 Le Conseil fédéral règle les détails.52
+2 Le Conseil fédéral règle les détails.53
 
-5. Augmentation ordinaire de traitement53
-Art. 4054
+5. Augmentation ordinaire de traitement54
+Art. 4055
 1 Jusqu’à l’obtention du maximum, le fonctionnaire a droit à une augmentation ordi-
 
-naire de traitement au début de chaque année civile. L’article 45, alinéa 2bis, est réservé.55
-2 Le Conseil fédéral règle les détails.56
-3 et 4 ...57
+naire de traitement au début de chaque année civile. L’article 45, alinéa 2bis, est réservé.56
+2 Le Conseil fédéral règle les détails.57
+3 et 4 ...58
 
-6. Augmentation extraordinaire de traitement 58
-Art. 4159
+6. Augmentation extraordinaire de traitement59
+Art. 4160
 1 Le fonctionnaire au bénéfice d'un avancement a droit à une augmentation extraor-
 
 dinaire de traitement.
@@ -904,7 +870,6 @@ dinaire de traitement.
 traordinaire de traitement peut être allouée indépendamment d'un avancement.
 3 Le Conseil fédéral règle les détails.
 
-52
 53
 54
 55
@@ -912,6 +877,7 @@ traordinaire de traitement peut être allouée indépendamment d'un avancement.
 57
 58
 59
+60
 
 16
 
@@ -935,8 +901,8 @@ Statut des fonctionnaires
 
 172.221.10
 
-7. Allocations de séjour à l’étranger 60
-Art. 4261
+7. Allocations de séjour à l’étranger61
+Art. 4262
 1 En tant que les circonstances le justifient, une allocation de séjour peut être al-
 
 louée, indépendamment du traitement, au fonctionnaire de nationalité suisse tenu
@@ -945,21 +911,19 @@ d’habiter à l’étranger.
 
 séjour à l’étranger.
 
-8. Allocations sociales 62
-Art. 4363
+8. Allocations sociales63
+Art. 4364
 1 Lors de son premier mariage, le fonctionnaire a droit à une allocation unique de
 
-1950 francs.64 L’allocation est également versée au fonctionnaire veuf ou divorcé
+1950 francs.65 L’allocation est également versée au fonctionnaire veuf ou divorcé
 qui se remarie, s’il ne l’a pas déjà reçue lors d’un mariage précédent. L’allocation
 doit être intégralement ou partiellement remboursée lorsque le fonctionnaire résilie
 volontairement ses rapports de service avant l’accomplissement de cinq années de
 service.
 2 Lors de la naissance d’un enfant, le fonctionnaire a droit à une allocation unique de
+530 francs. Il n’est versé pour le même enfant qu’une seule allocation de naissance.66
+3 A droit à une allocation familiale de 1400 francs par année tout fonctionnaire67
 
-530 francs. Il n’est versé pour le même enfant qu’une seule allocation de naissance.65
-3 A droit à une allocation familiale de 1400 francs par année tout fonctionnaire 66
-
-60
 61
 62
 63
@@ -967,6 +931,7 @@ service.
 65
 66
 67
+68
 
 a.
 
@@ -979,7 +944,7 @@ pour cause de maladie ou d’invalidité;
 
 c.
 
-Qui fournit à un proche les aliments qu’il lui doit. 67
+Qui fournit à un proche les aliments qu’il lui doit.68
 
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
@@ -996,8 +961,8 @@ Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
 Abrogé par le ch. I de la LF du 19 déc. 1986 (RO 1987 932; FF 1986 II 317). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991 (RO
-1991 1372; FF 1990 II 1349).
+teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991
+(RO 1991 1372; FF 1990 II 1349).
 
 17
 
@@ -1005,18 +970,15 @@ teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet
 
 Statut des fonctionnaires
 
-4 Le Conseil fédéral règle les détails du droit à l'allocation selon le 3e alinéa.68 Il
+4 Le Conseil fédéral règle les détails du droit à l'allocation selon le 3e alinéa.69 Il
 peut décider que cette allocation continue d’être versée pour un temps limité après
-l’extinction du droit à l’allocation pour enfant. 69
-5 Le droit des fonctionnaires à l'allocation familiale de 1300 francs, fondé sur le ré-
+l’extinction du droit à l’allocation pour enfant.70
+5 Le droit des fonctionnaires à l'allocation familiale de 1300 francs, fondé sur le régime en vigueur jusqu'au 31 décembre 199571, mais qui n'existe plus en vertu des 3e
+et 4e alinéas, est réduit progressivement et supprimé à la fin de 1999. Le Conseil fédéral règle les détails.72
 
-gime en vigueur jusqu'au 31 décembre 199570, mais qui n'existe plus en vertu des 3e
-et 4e alinéas, est réduit progressivement et supprimé à la fin de 1999. Le Conseil fédéral règle les détails.71
-Art. 43a72
+Art. 43a73
 1 Le fonctionnaire a droit pour chaque enfant à une allocation pour enfant.
-2 L’allocation est versée jusqu’à dix-huit ans révolus. Le droit à l’allocation est sup-
-
-primé pour les enfants entre 16 et 18 ans qui exercent une activité lucrative leur
+2 L’allocation est versée jusqu’à dix-huit ans révolus. Le droit à l’allocation est supprimé pour les enfants entre 16 et 18 ans qui exercent une activité lucrative leur
 permettant d’assurer leur entretien.
 3 Le Conseil fédéral règle:
 
@@ -1028,26 +990,23 @@ b.
 
 L’obligation du fonctionnaire d’informer régulièrement son employeur.
 
-Art. 43b73
+Art. 43b74
 1 L’allocation s’élève à 1820 francs par an pour les enfants de moins de douze ans et
-
-à 2110 francs pour les enfants plus âgés.74 Pour les fonctionnaires travaillant à
+à 2110 francs pour les enfants plus âgés.75 Pour les fonctionnaires travaillant à
 temps partiel, l’allocation est versée au prorata de leur degré d’occupation. Le Conseil fédéral peut prévoir, pour les cas spéciaux, le versement de l’allocation entière.
-2 Le même enfant ne donne droit qu’à une seule allocation. Lorsque plusieurs per-
-
-sonnes peuvent prétendre des allocations pour le même enfant, en vertu de la présente loi et d’autres prescriptions légales, le droit aux prestations appartient dans
+2 Le même enfant ne donne droit qu’à une seule allocation. Lorsque plusieurs personnes peuvent prétendre des allocations pour le même enfant, en vertu de la présente loi et d’autres prescriptions légales, le droit aux prestations appartient dans
 l’ordre suivant:
 
-68
-
 69
+
 70
 71
-
 72
-73
 
+73
 74
+
+75
 
 18
 
@@ -1062,15 +1021,15 @@ Au détenteur de l’autorité parentale;
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520), inséré par la Commission de rédaction de
 l'Ass. féd. (art. 3 LREC - RS 171.11).
-Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991 (RO
-1991 1372; FF 1990 II 1349).
+Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991
+(RO 1991 1372; FF 1990 II 1349).
 Rectifié par la Commission de rédaction de l'Ass. féd. (art. 33 LREC - RS 171.11):
 Introduit par le ch. I de la LF du 22 mars 1991 (RO 1991 1372; FF 1990 II 1349).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
-Introduit par le ch. I de in LF du 19 déc. 1986, en vigueur depuis le 1 er juillet 1987, à
+Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
+Introduit par le ch. I de in LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987, à
 l’exception de l’art. 43b al. 1 première phrase qui est entrée en vigueur le 1er janv. 1988
 (RO 1987 932 939; 1988 3; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet
@@ -1090,8 +1049,8 @@ versement de l’allocation à des tiers
 lorsqu’il n’est pas garanti que l’allocation sera affectée aux fins pour lesquelles elle
 était accordée.
 
-9. Remboursement de frais; indemnités, primes, récompenses75
-Art. 4476
+9. Remboursement de frais; indemnités, primes, récompenses76
+Art. 4477
 1 Le Conseil fédéral détermine les circonstances donnant droit au remboursement de
 
 frais et aux indemnités:
@@ -1125,19 +1084,18 @@ et de communications;
 
 g.
 
-Pour remplacement dans une fonction appartenant à une classe plus élevée. 77
+Pour remplacement dans une fonction appartenant à une classe plus élevée.78
 
 1bis Un montant équivalant à un demi pour cent au plus de la somme des traitements
 
-est débloqué pour récompenser les prestations personnelles d'une valeur exceptionnelle. Le Conseil fédéral règle les détails.78
+est débloqué pour récompenser les prestations personnelles d'une valeur exceptionnelle. Le Conseil fédéral règle les détails.79
 2 Des systèmes de primes, de rémunération aux pièces ou à la tâche, ainsi que des
-
 récompenses peuvent être introduits dans le but d’intéresser le personnel aux améliorations techniques ou à l’organisation économique des administrations et des établissements. Le Conseil fédéral en règle les détails.
 
-75
 76
 77
 78
+79
 
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
@@ -1145,8 +1103,8 @@ Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1e
 1959 (RO 1959 29 41; FF 1958 I 877).
 Nouvelle teneur selon le ch. II de la LF du 29 sept. 1961, en vigueur depuis le 1er janv.
 1962 (RO 1962 19 24; FF 1961 I 1351).
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 
 19
 
@@ -1155,42 +1113,41 @@ Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 
 Statut des fonctionnaires
 
 3 Le Conseil fédéral peut, en veillant au respect du principe de l'égalité de traitement
-
 à conditions égales, déléguer aux services qui lui sont subordonnés les compétences
-prévues aux alinéas 1, 1bis et 2.79
+prévues aux alinéas 1, 1bis et 2.80
 
 10. Droit au traitement, à l’indemnité de résidence, aux allocations
-et à la compensation du renchérissement80
-Art. 4581
+et à la compensation du renchérissement81
+Art. 4582
 1 Le droit au traitement et, le cas échéant, à l’indemnité de résidence, à l’allocation
 
-familiale82 et à l’allocation pour enfants naît le jour de l’entrée en fonctions. Il
+familiale83 et à l’allocation pour enfants naît le jour de l’entrée en fonctions. Il
 s’éteint le jour de la cessation des rapports de service.
-2 Si les conditions ouvrant droit à l’indemnité de résidence, à l’allocation familiale83
+2 Si les conditions ouvrant droit à l’indemnité de résidence, à l’allocation familiale84
 
 ou à l’allocation pour enfants changent au cours d’un mois, le nouveau droit à
 l’indemnité ou à l’allocation prend naissance le premier jour du mois qui suit celui
 au cours duquel le changement a eu lieu. Il s’éteint le dernier jour du mois au cours
-duquel les conditions cessent d’exister.84
+duquel les conditions cessent d’exister.85
 2bis Lors du relèvement réel des montants fixés à l’article 36 et de l’octroi d’augmentations ordinaires ou extraordinaires de traitement selon les articles 40 et 41, il sera
-dûment tenu compte des prestations du fonctionnaire. 85
+dûment tenu compte des prestations du fonctionnaire.86
 3 Douze treizièmes du traitement, l’indemnité de résidence et les allocations sont
-
 payés mensuellement. Le Conseil fédéral règle les modalités du paiement du dernier
-treizième du traitement.86
+treizième du traitement.87
 3bis Le traitement, l'indemnité de résidence, l'allocation pour enfant et l'allocation
+
 familiale selon l'article 43, 3e alinéa, ainsi que les rentes des anciens agents fédéraux
 sont soumis à une compensation équitable du renchérissement. Celle-ci doit être
 
-79
 80
 81
 82
 83
 84
 85
-
 86
+
+87
 
 20
 
@@ -1206,10 +1163,10 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1e
 1991 (RO 1991 1372; FF 1990 II 1349).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-Introduit par le ch. I de la LF du 23 juin 1988, en vigueur depuis le 1 er janv. 1989; pour
-les prestations personnelles du fonctionnaire, en vigueur depuis le 1er mai 1991 (RO
-1988 1680, 1991 1074; FF 1987 III 809). Voir aussi la disp. fin. de cette modification à
-la fin du présent texte.
+Introduit par le ch. I de la LF du 23 juin 1988, en vigueur depuis le 1er janv. 1989; pour
+les prestations personnelles du fonctionnaire, en vigueur depuis le 1er mai 1991
+(RO 1988 1680, 1991 1074; FF 1987 III 809). Voir aussi la disp. fin. de cette
+modification à la fin du présent texte.
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
 
@@ -1217,15 +1174,15 @@ Statut des fonctionnaires
 
 172.221.10
 
-fixée à partir de la modification du coût de la vie en liaison avec les rétributions déterminantes87, ainsi qu'en considération de la situation économique, de l'état des finances fédérales et des aspects sociaux impliqués. Les employeurs au sens de l'article premier, 2e alinéa, de l'ordonnance du 24 août 199488 régissant la Caisse fédérale
-de pensions (statuts de la CFP) prennent à leur charge, chacun pour sa part, la réserve mathématique nécessaire au financement de la compensation du renchérissement versée sur les rentes. Le Conseil fédéral règle les détails.89
+fixée à partir de la modification du coût de la vie en liaison avec les rétributions déterminantes88, ainsi qu'en considération de la situation économique, de l'état des finances fédérales et des aspects sociaux impliqués. Les employeurs au sens de l'article premier, 2e alinéa, de l'ordonnance du 24 août 199489 régissant la Caisse fédérale
+de pensions (statuts de la CFP) prennent à leur charge, chacun pour sa part, la réserve mathématique nécessaire au financement de la compensation du renchérissement versée sur les rentes. Le Conseil fédéral règle les détails.90
 3ter Pour les fonctionnaires occupés à temps partiel, le traitement, les augmentations
 
 de traitement, l’indemnité de résidence et les allocations selon les articles 42 et 43
-sont calculés au prorata de leur degré d’occupation. 90
+sont calculés au prorata de leur degré d’occupation.91
 4 En cas d’invalidité partielle, le fonctionnaire a droit pendant deux ans à son ancien
 
-traitement non réduit, s’il n’a causé l’infirmité ni intentionnellement ni par négligence grave.91
+traitement non réduit, s’il n’a causé l’infirmité ni intentionnellement ni par négligence grave.92
 5 Le Conseil fédéral règle:
 
 a.
@@ -1233,31 +1190,31 @@ a.
 Le droit au traitement, à l’indemnité de résidence et aux allocations en cas
 d’absence du service;
 
-b.92 L'imputation des prestations de l'assurance-invalidité, de l'assurance militaire, de la Caisse nationale suisse en cas d'accidents (CNA) ou d'une autre
+b.93 L'imputation des prestations de l'assurance-invalidité, de l'assurance militaire, de la Caisse nationale suisse en cas d'accidents (CNA) ou d'une autre
 assurance obligatoire en cas d'accidents sur le traitement, l'indemnité de résidence et les allocations;
 c.
 
-Le calcul de l’ancienneté de service au sens de la présente loi. 93
+Le calcul de l’ancienneté de service au sens de la présente loi.94
 
-6...94
+6...95
 
-87
 88
 89
-
 90
+
 91
 92
 93
 94
+95
 
 Rectifié par la Commission de rédaction de l'Ass. féd. (art. 33 LREC - RS 171.11):
 RS 172.222.1
 Introduit par le ch. I de la LF du 19 déc. 1986 (RO 1987 932; FF 1986 II 317). Nouvelle
-teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
+teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
@@ -1272,14 +1229,14 @@ Abrogé par le ch. I de la LF du 28 juin 1972 (RO 1972 2489; FF 1971 II 1921).
 
 Statut des fonctionnaires
 
-11. Compensation95
-Art. 4696
+11. Compensation96
+Art. 4697
 1 Le traitement, l’indemnité de résidence et les allocations peuvent, en tant qu’ils
-
 sont saisissables, être compensés avec:
+
 a.
 
-Les cotisations versées à une caisse de pensions97 de la Confédération;98
+Les cotisations versées à une caisse de pensions98 de la Confédération;99
 
 b.
 
@@ -1298,45 +1255,51 @@ ont été constatées judiciairement.
 2 Les prestations des caisses de pensions de la Confédération peuvent être compen-
 
 sées avec les cotisations prévues par les statuts.
-3 Pour le reste, les dispositions du code des obligations99 s’appliquent par analogie
+3 Pour le reste, les dispositions du code des obligations100 s’appliquent par analogie
 
 aux conditions mises à la compensation et à ses effets.
 
-12. Jouissance du traitement100
-Art. 47101
-1 En cas de décès du fonctionnaire, ses survivants reçoivent un sixième de son traitement annuel, en sus des prestations d’assurance d’une caisse de pensions de la Confédération.102
+12. Jouissance du traitement101
+Art. 47102
+1 En cas de décès du fonctionnaire, ses survivants reçoivent un sixième de son traite-
+
+ment annuel, en sus des prestations d’assurance d’une caisse de pensions de la Confédération.103
 2 Si les intéressés sont dans le besoin, la jouissance du traitement peut être accordée
 
 jusqu’à concurrence du montant du traitement annuel:
 a.
 
-95
+96
+97
+98
+
+99
+100
+101
+102
+103
+
+22
 
 En cas d’invalidité, au fonctionnaire lui-même;
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-96
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-97
 Nouveau terme selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520) et rectifié par la Commission de rédaction
 de l'Ass. féd. (art. 33 LREC - RS 171.11). Il a été tenu compte de cette modification dans
 tout le présent texte.
-98
 RS 172.222.1 (Caisse fédérale de pensions) et 172.222.2 (Caisse de pensions et de
 secours des CFF)
-99
 RS 220
-100 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
+Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
-101 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
+Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
-102 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
+Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
-
-22
 
 Statut des fonctionnaires
 
@@ -1345,18 +1308,18 @@ b.
 172.221.10
 
 En cas de décès, à ses survivants, à condition que les intéressés prouvent que
-le fonctionnaire participait à leur entretien dans une mesure importante. 103
+le fonctionnaire participait à leur entretien dans une mesure importante.104
 
 3 La jouissance du traitement, y compris les prestations annuelles en espèces de l'as-
 
-surance-invalidité ou de l'assurance-vieillesse et survivants, d'une Caisse de pensions104 de la Confédération, de la CNA ou d'une autre assurance obligatoire en cas
-d'accidents, ne dépassera pas le dernier traitement annuel touché par le fonctionnaire.105
+surance-invalidité ou de l'assurance-vieillesse et survivants, d'une Caisse de pensions105 de la Confédération, de la CNA ou d'une autre assurance obligatoire en cas
+d'accidents, ne dépassera pas le dernier traitement annuel touché par le fonctionnaire.106
 4 Est nulle toute cession ou mise en gage du droit à la jouissance du traitement ou
 
-des sommes versées à ce titre.106
+des sommes versées à ce titre.107
 5 L’indemnité de résidence, l’allocation de séjour à l’étranger, l’allocation familiale
 
-et l’allocation pour enfants sont comprises dans la jouissance du traitement. 107
+et l’allocation pour enfants sont comprises dans la jouissance du traitement.108
 6 Le Conseil fédéral désigne les offices compétents pour accorder la jouissance du
 
 traitement et fixe le cercle des survivants au sens des 1er et 2e alinéas. L’octroi de la
@@ -1364,19 +1327,18 @@ jouissance du traitement en cas de décès ou d’invalidité de fonctionnaires 
 tribunaux.
 
 13. Mesures de prévoyance en cas d’invalidité, de vieillesse,
-de décès, de maladie ou d’accident108
-Art. 48109
+de décès, de maladie ou d’accident109
+Art. 48110
 1 La Confédération gère sa propre caisse de pensions. Les fonctionnaires y sont assu-
 
 rés contre les conséquences économiques de l'invalidité, de la vieillesse et du décès.
 En outre, il peut être prévu que les salariés non fonctionnarisés peuvent également
 être assurés contre les mêmes risques auprès de cette caisse ou d'une autre institution
-de prévoyance de la Confédération.110
+de prévoyance de la Confédération.111
 1bis Les principes applicables au cercle des assurés, la forme d'assurance, le type et
-l'étendue des prestations d'assurance et le financement font l'objet d'un arrêté fédéral
-de portée générale qui n'est pas soumis au référendum.111
 
-103
+l'étendue des prestations d'assurance et le financement font l'objet d'un arrêté fédéral
+de portée générale qui n'est pas soumis au référendum.112
 104
 105
 106
@@ -1385,6 +1347,7 @@ de portée générale qui n'est pas soumis au référendum.111
 109
 110
 111
+112
 
 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
@@ -1401,8 +1364,8 @@ Nouvelle teneur selon le ch. I de la LF du 28 juin 1968, en vigueur depuis le 1e
 1969 (RO 1968 1265; FF 1968 I 289).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 
 23
 
@@ -1413,70 +1376,67 @@ Statut des fonctionnaires
 2 Dans le cadre de cet arrêté fédéral de portée générale, le Conseil fédéral établit les
 
 statuts de la Caisse fédérale de pensions. Il peut déléguer certains pouvoirs normatifs
-au Département fédéral des finances. L'application des statuts et de leurs dispositions d'exécution est confiée à l'office Caisse fédérale d'assurance.112
+au Département fédéral des finances. L'application des statuts et de leurs dispositions d'exécution est confiée à l'office Caisse fédérale d'assurance.113
 2bis Le Conseil fédéral fixe les principes de protection des données à respecter dans
+
 les relations entre la Caisse fédérale de pensions et les services, centres de calcul et
-employeurs qui lui sont affiliés.113
+employeurs qui lui sont affiliés.114
 3 Toute cession ou mise en gage de droits à des prestations d’une caisse de pensions
 
 est nulle. Les prestations des caisses aux veuves et aux orphelins ne peuvent être
 grevées d’aucun impôt successoral.
-4...114
+4...115
 5 Envers un tiers responsable d’un événement entraînant le versement de prestations
-
 des caisses, celles-ci sont subrogées aux droits du membre de la caisse et de ses survivants jusqu’à concurrence de leurs prestations.
 5bis Lorsqu’un tiers est responsable d’une maladie ou d’un accident, la Confédération
 est subrogée aux droits du fonctionnaire et de ses survivants jusqu’à concurrence des
-prestations qu’elle alloue en cas de maladie ou d’accident. 115
+prestations qu’elle alloue en cas de maladie ou d’accident.116
 5ter Si un assuré de la Caisse fédérale de pensions touche une prestation d'invalidité
 
 et un supplément fixe conformément aux statuts de cette caisse, ce supplément est
 porté en compte lors du versement complémentaire éventuel d'une rente d'invalidité
-selon la loi fédérale sur l'assurance-invalidité116.117
+selon la loi fédérale du 19 juin 1959 sur l'assurance-invalidité117.118
 6 Le Conseil fédéral édicte les prescriptions relatives aux prestations de la Confédé-
 
 ration en cas de maladie et d’accident du fonctionnaire. Il peut instituer ses propres
 caisses-maladie ou obliger le fonctionnaire à s’assurer à une caisse reconnue par la
 Confédération. Il peut déléguer ces compétences à des services subordonnés.
 
-112
 113
 114
 115
 116
 117
+118
 
 24
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 Abrogé par le ch. I de la LF du 19 déc. 1986 (RO 1987 932; FF 1986 II 317).
-Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
+Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
 RS 831.20
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 
 Statut des fonctionnaires
 
 172.221.10
 
-14. Gratification pour ancienneté de service 118
-Art. 49119
+14. Gratification pour ancienneté de service119
+Art. 49120
 1 Selon l’appréciation de l’autorité qui nomme, le fonctionnaire peut recevoir, après
-
 avoir été vingt ans au service de la Confédération, ainsi que pour chaque période de
 service de cinq ans subséquente, une gratification représentant un douzième du traitement annuel.
-2 Lorsqu’un
-
-fonctionnaire quitte le service de la Confédération pour cause
+2 Lorsqu’un fonctionnaire quitte le service de la Confédération pour cause
 d’invalidité ou de vieillesse ou qu’il vient à décéder, un soixantième de la gratification peut être versé à lui-même ou à ses survivants pour chaque mois entier
-d’activité exercée après 15 ans de service ou depuis l’échéance de la dernière gratification.120
+d’activité exercée après 15 ans de service ou depuis l’échéance de la dernière gratification.121
 
-15. Vacances et congés 121
-Art. 50122
+15. Vacances et congés122
+Art. 50123
 1 Le fonctionnaire a droit chaque année à des vacances.
 2 Le Conseil fédéral fixe:
 
@@ -1484,24 +1444,24 @@ a.
 
 La durée des vacances;
 
-b.123 L'imputation sur la durée des vacances des absences pour cause de maladie,
+b.124 L'imputation sur la durée des vacances des absences pour cause de maladie,
 d’accident, de service militaire, de service civil, de congé ou pour d’autres
 motifs;
 c.
 
-Les conditions auxquelles des congés peuvent être accordés. 124
+Les conditions auxquelles des congés peuvent être accordés.125
 
 3 Le Tribunal fédéral et le Tribunal fédéral des assurances ont la même compétence
 
 en ce qui concerne leurs fonctionnaires.
 
-118
 119
 120
 121
 122
 123
 124
+125
 
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
@@ -1524,17 +1484,13 @@ Nouvelle teneur selon le ch. I de la LF du 6 oct. 1966, en vigueur depuis le 1er
 
 Statut des fonctionnaires
 
-16. Certificat de service et appréciation 125
-Art. 51126
-1 Le fonctionnaire peut exiger du service compétent un certificat indiquant exclusi-
-
-vement la nature et la durée de son engagement.
+16. Certificat de service et appréciation126
+Art. 51127
+1 Le fonctionnaire peut exiger du service compétent un certificat indiquant exclusivement la nature et la durée de son engagement.
 2 A la demande expresse du fonctionnaire, le certificat portera aussi sur la qualité des
-
 services et la conduite de l’intéressé.
 3 Le fonctionnaire fera périodiquement l’objet d’appréciations. Le Conseil fédéral
-
-règle les modalités.127
+règle les modalités.128
 
 Chapitre VI. Modification et résiliation des rapports de service
 1. Suspension du fonctionnaire
@@ -1549,22 +1505,20 @@ dont il a été privé.
 
 2. Résiliation des rapports de service sur la demande du fonctionnaire
 Art. 53
-1 Si le fonctionnaire demande à être licencié avant l’expiration de la période admi-
-
-nistrative, l’autorité qui nomme accédera à sa requête pour la fin du troisième mois
-qui suit celui où il l’a présentée, à condition qu’aucun intérêt important de la Confédération ne s’en trouve lésé. 128
+1 Si le fonctionnaire demande à être licencié avant l’expiration de la période administrative, l’autorité qui nomme accédera à sa requête pour la fin du troisième mois
+qui suit celui où il l’a présentée, à condition qu’aucun intérêt important de la Confédération ne s’en trouve lésé.129
 2 En cas de guerre, de danger de guerre ou dans la perspective d’une mobilisation
 
 pour un service militaire actif, le Conseil fédéral peut subordonner à l’autorisation
-formelle des offices compétents la résiliation des rapports de service des fonction125
+formelle des offices compétents la résiliation des rapports de service des fonction126
 
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
-126 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
+127 Nouvelle teneur selon le ch. II de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (RO 1959 29 41; FF 1958 I 877).
-127 Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987 (RO
-1987 932 939; FF 1986 II 317).
-128 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
+128 Introduit par le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet 1987
+(RO 1987 932 939; FF 1986 II 317).
+129 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1 er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
 
 26
@@ -1575,47 +1529,43 @@ Statut des fonctionnaires
 
 naires relevant des administrations qu’il désignera. Cette disposition est applicable
 en particulier aux fonctionnaires de l’administration militaire, établissements et ateliers militaires compris, et à ceux des entreprises publiques de communications.
-3 Sont
-
-réservées les dispositions de l’organisation militaire de la Confédération
-suisse du 12 avril 1907129, en particulier l’article 201, ainsi que les dispositions
-d’exécution.130
+3 Sont réservées les dispositions de l’organisation militaire de la Confédération
+suisse du 12 avril 1907130, en particulier l’article 201, ainsi que les dispositions
+d’exécution.131
 
 3. Résiliation des rapports de service pour cause de suppression
 de la fonction
 Art. 54
 1 Le fonctionnaire dont l’emploi est supprimé au cours de la période administrative
-
 et pour lequel aucune autre place répondant à ses capacités ou aptitudes n’est disponible, a droit à une indemnité, à moins que la suppression de l’emploi n’ait été expressément réservée lors de la nomination.
 1bis Lorsqu'une restructuration nécessite la résiliation de rapports de service, le Conseil fédéral prend les mesures qui s'imposent en faveur des fonctionnaires concernés;
-il peut notamment prévoir le versement d'une indemnité équitable.131
+il peut notamment prévoir le versement d'une indemnité équitable.132
 2 Lors de la fixation de l'indemnité au sens des alinéas 1 et 1bis, il sera tenu compte
-équitablement des prestations de la Caisse fédérale de pensions. 132
+équitablement des prestations de la Caisse fédérale de pensions.133
 
 4. Modification ou résiliation des rapports de service pour justes motifs
 Art. 55
 1 Avant l’expiration de la période administrative et indépendamment de la mise au
-
 provisoire ou de la révocation (art. 31, 1er al., ch. 8 et 9), l’autorité qui nomme peut,
 pour de justes motifs, modifier ou résilier les rapports de service sous avertissement
 écrit de trois mois, ou les résilier immédiatement.
 2 Sont considérées comme de justes motifs, l’incapacité constatée, la faillite, la saisie
-
 infructueuse, la perte de l’éligibilité prévue à l’article 2, les incompatibilités au sens
 de l’article 7, enfin toutes autres circonstances qui, d’après les règles de la bonne foi,
-129
+
+130
 
 [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10, 1992
 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe
-ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la LF du 3
-fév. 1995 sur l'armée et l'administration militaire (RS 510.10).
-130 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1er janv.
+ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la LF du
+3 fév. 1995 sur l'armée et l'administration militaire (RS 510.10).
+131 Nouvelle teneur selon le ch. I de la LF du 28 juin 1972, en vigueur depuis le 1 er janv.
 1973 (RO 1972 2489; FF 1971 II 1921).
-131 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
-132 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+132 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
+133 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
 
 27
@@ -1625,25 +1575,19 @@ fév. 1995 sur l'armée et l'administration militaire (RS 510.10).
 Statut des fonctionnaires
 
 font admettre que l’autorité qui nomme ne peut plus continuer les rapports de service. Le mariage est aussi considéré comme juste motif lorsque le fonctionnaire ne
-peut plus être occupé conformément aux exigences de sa fonction.133
+peut plus être occupé conformément aux exigences de sa fonction.134
 3 La résiliation ou la modification des rapports de service pour de justes motifs ne
-
 peut être décidée qu’après enquête et audition du fonctionnaire. La décision de
 l’autorité qui nomme est notifiée par écrit à l’intéressé avec indication des motifs.
-4 Le droit du fonctionnaire de demander des dommages-intérêts pour cause de modi-
-
-fication ou de résiliation injustifiées des rapports de service reste réservé. Lors de la
+4 Le droit du fonctionnaire de demander des dommages-intérêts pour cause de modification ou de résiliation injustifiées des rapports de service reste réservé. Lors de la
 fixation de l’indemnité, il pourra être tenu compte des prestations éventuelles des
 caisses de pensions de la Confédération.
-5 Aucune indemnité ne peut être réclamée si la modification ou la résiliation des rap-
-
-ports de service a été prononcée pour cause d’invalidité.
+5 Aucune indemnité ne peut être réclamée si la modification ou la résiliation des rapports de service a été prononcée pour cause d’invalidité.
 
 5. Prestations aux fonctionnaires non réélus ou licenciés par leur
-faute134
-Art. 56135
+faute135
+Art. 56136
 1 Le fonctionnaire déchu de ses droits aux prestations statutaires d’une des caisses de
-
 pensions de la Confédération, parce qu’il n’est pas réélu ou qu’il a été licencié par sa
 faute peut, dans les cas dignes d’intérêt, être mis au bénéfice d’une prestation volontaire, soit unique, soit périodique. Les survivants du fonctionnaire peuvent aussi,
 dans les mêmes circonstances, recevoir une prestation volontaire. Le fonctionnaire
@@ -1653,23 +1597,22 @@ ayant résilié ses rapports de service sur l’invitation de l’autorité qui 
 statutaires auxquelles le fonctionnaire ou ses survivants auraient eu droit en cas de
 non-réélection ou de licenciement non causés par la faute du fonctionnaire. Les prestations volontaires périodiques sont révocables en tout temps.
 3 Est nulle toute cession ou mise en gage de montants accordés à titre de prestations
-
-volontaires.136
+volontaires.137
 4 Le Conseil fédéral accorde les prestations volontaires. Il apprécie librement les cir-
 
 constances ayant motivé la non-réélection ou le licenciement, de même que la situation de l’intéressé ou de ses survivants.
 5 Les prestations volontaires sont à la charge de la caisse de pensions à laquelle le
 
 fonctionnaire a appartenu.
-133
+134
 
 Nouvelle teneur de la deuxième phrase selon le ch. I de la LF du 19 déc. 1986, en vigueur
 depuis le 1er juillet 1987 (RO 1987 932 939; FF 1986 II 317).
-134 Nouvelle teneur selon le ch. III de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
-1959 (R0 1959 29 41; FF 1958 I 877).
 135 Nouvelle teneur selon le ch. III de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
 1959 (R0 1959 29 41; FF 1958 I 877).
-136 Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 16 déc. 1994, en vigueur depuis le
+136 Nouvelle teneur selon le ch. III de la LF du 3 oct. 1958, en vigueur depuis le 1er janv.
+1959 (R0 1959 29 41; FF 1958 I 877).
+137 Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 
 28
@@ -1686,44 +1629,40 @@ tence que lui confère le 4e alinéa.
 des rapports de service
 Art. 57
 1 Les rapports de service prennent fin à l’expiration de la période administrative.
-
 L’autorité qui nomme décide librement du renouvellement de ces rapports.
-1bis Les rapports de service prennent fin au plus tard à 65 ans révolus. Le Conseil fé-
-
-déral peut abaisser jusqu’à 58 ans l’âge donnant droit à la retraite dans le cas des
-membres du service de vol, de la sécurité aérienne et du corps d’instruction du Département fédéral de la défense, de la protection de la population et des sports137,
+1bis Les rapports de service prennent fin au plus tard à 65 ans révolus. Le Conseil fédéral peut abaisser jusqu’à 58 ans l’âge donnant droit à la retraite dans le cas des
+membres du service de vol, de la sécurité aérienne et du corps d’instruction du Département fédéral de la défense, de la protection de la population et des sports138,
 ainsi que dans celui des membres du corps des gardes-frontière. Il règle les dispositions de détail et fixe les prestations financières que la Confédération verse à la
-caisse de pensions et aux affiliés qui prennent une retraite anticipée.138
+caisse de pensions et aux affiliés qui prennent une retraite anticipée.139
 2 La décision portant non-réélection du fonctionnaire est notifiée à l’intéressé au
 
 plus tard trois mois avant l’expiration de la période administrative, avec indication
 des motifs.
 3 Le fonctionnaire qui ne veut pas renouveler ses rapports de service à l’expiration
-
 de la période administrative est tenu d’en informer par écrit l’autorité qui nomme, au
 plus tard trois mois avant l’expiration de la période. Les dispositions de l’article 53,
 2e et 3e alinéas, sont applicables par analogie.
 
-Chapitre VII. Recours139
+Chapitre VII. Recours140
 1. ...
-Art. 58140
+Art. 58141
 1 En cas de litige avec une caisse de pensions, les voies de recours sont régies par
 
-l’article 73 de la loi fédérale du 25 juin 1982141 sur la prévoyance professionnelle
+l’article 73 de la loi fédérale du 25 juin 1982142 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité.
 
-137
 138
+139
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991 (RO
-1991 1372; FF 1990 II 1349). Voir aussi la disp. fin. de cette modification à la fin du
-présent texte.
-139 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-140 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-141 RS 831.40
+Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1991
+(RO 1991 1372; FF 1990 II 1349). Voir aussi la disp. fin. de cette modification à la fin
+du présent texte.
+140 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+141 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+142 RS 831.40
 
 29
 
@@ -1731,10 +1670,9 @@ janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 
 Statut des fonctionnaires
 
-2 Les autorités de recours compétentes pour statuer sur les autres réclamations pécu-
+2 Les autorités de recours compétentes pour statuer sur les autres réclamations pécuniaires découlant des rapports de service, sur les réclamations non pécuniaires et sur
+des mesures disciplinaires sont:143
 
-niaires découlant des rapports de service, sur les réclamations non pécuniaires et sur
-des mesures disciplinaires sont:142
 a.
 
 Les départements, la Chancellerie fédérale, la Direction générale des douanes et les organes de dernière instance des établissements ou entreprises autonomes de la Confédération pour les décisions prises en première instance
@@ -1743,49 +1681,49 @@ par des autorités qui leur sont subordonnées;
 b.
 
 Dans la mesure où le recours de droit administratif devant le Tribunal fédéral
-est recevable:143
-1.144 Le Tribunal fédéral, pour les décisions prises en première instance par
+est recevable:144
+1.145 Le Tribunal fédéral, pour les décisions prises en première instance par
 le Conseil fédéral et par la Délégation administrative de l’Assemblée
 fédérale et pour les décisions du Tribunal fédéral des assurances dans
 les affaires se rapportant à leur personnel;
-2.145 Le Tribunal fédéral des assurances pour les décisions du Tribunal
-fédéral et les décisions sur recours de sa commission de recours en matière de personnel dans les affaires se rapportant à son personnel;
-3.146 La commission de recours en matière de personnel fédéral, pour les décisions prises en première instance ou sur recours par les départements,
+2.146 Le Tribunal fédéral des assurances pour les décisions du Tribunal fédéral et les décisions sur recours de sa commission de recours en matière
+de personnel dans les affaires se rapportant à son personnel;
+3.147 La commission de recours en matière de personnel fédéral, pour les décisions prises en première instance ou sur recours par les départements,
 la Chancellerie fédérale, le secrétaire général de l’Assemblée fédérale,
 la Direction générale des douanes et les organes de dernière instance
 des établissements ou entreprises autonomes de la Confédération;
 
-c.147 Dans la mesure où le recours de droit administratif devant le Tribunal fédéral
+c.148 Dans la mesure où le recours de droit administratif devant le Tribunal fédéral
 n’est pas recevable:
 1. Le département compétent pour les décisions prises en première instance ou sur recours par la Direction générale des douanes et les organes de dernière instance des établissements ou entreprises autonomes de
 la Confédération, sous réserve du chiffre 3;
 2. Le Conseil fédéral pour les décisions prises en première instance par les
 départements et la Chancellerie fédérale, sous réserve du chiffre 3;
-2bis.148 La Commission de recours en matière de personnel, pour les décisions prises par la Délégation administrative et le secrétaire général de
+2bis.149 La Commission de recours en matière de personnel, pour les décisions prises par la Délégation administrative et le secrétaire général de
 l’Assemblée fédérale, sous réserve du ch. 3.
 
-142
 143
 144
 145
 146
 147
 148
+149
 
 30
 
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 En vigueur depuis le 15 fév. 1992 (RS 173.110.0 art. 2 al. 1 let. c).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1 er janv.
+Introduit par le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv.
 2000 (RO 2000 273 277; FF 1999 4471 5299).
 
 Statut des fonctionnaires
@@ -1797,8 +1735,8 @@ Statut des fonctionnaires
 L'instance de recours paritaire pour les décisions de première instance
 selon l'article 61; celle-ci statue définitivement.
 
-d.149 Le Tribunal fédéral pour les décisions de la commission de recours en matière de personnel fédéral selon l'art. 2, let. b, ch. 3.
-Art. 59150
+d.150 Le Tribunal fédéral pour les décisions de la commission de recours en matière de personnel fédéral selon l'art. 2, let. b, ch. 3.
+Art. 59151
 1 Si, en dernière instance, le recours de droit administratif devant le Tribunal fédéral
 
 n’est pas ouvert, les décisions prises sur recours par les départements et la Chancellerie fédérale sont définitives.
@@ -1806,22 +1744,20 @@ n’est pas ouvert, les décisions prises sur recours par les départements et l
 
 mière instance ou sur recours par les organes de dernière instance des établissements
 ou entreprises autonomes de la Confédération sont définitives pour autant que le
-Conseil fédéral le prescrive dans les règlements des fonctionnaires151 et dans le règlement des employés152; s’il prescrit que les décisions prises sur recours sont définitives, il peut prévoir deux instances de recours au sein des établissements ou entreprises.153
+Conseil fédéral le prescrive dans les règlements des fonctionnaires152 et dans le règlement des employés153; s’il prescrit que les décisions prises sur recours sont définitives, il peut prévoir deux instances de recours au sein des établissements ou entreprises.154
 
 2. ...
-Art. 60154
+Art. 60155
 1 Les commissions disciplinaires donnent, à la demande des recourants, leur avis sur
-
 les recours dirigés contre des mesures disciplinaires qui ne peuvent faire l’objet d’un
 recours de droit administratif devant le Tribunal fédéral, à l’exception du blâme et
-de l’amende jusqu’à 20 francs.155
+de l’amende jusqu’à 20 francs.156
 2 Le Conseil fédéral règle l’organisation et la procédure des commissions discipli-
 
-naires.156
+naires.157
 3 Le présent article n’est pas applicable aux mesures disciplinaires décidées par les
 
-organes de l’Assemblée fédérale.157
-149
+organes de l’Assemblée fédérale.158
 150
 151
 152
@@ -1830,23 +1766,24 @@ organes de l’Assemblée fédérale.157
 155
 156
 157
+158
 
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 RS 172.221.101/.102/.103
 RS 172.221.104
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet
 1991 (RO 1991 1372; FF 1990 II 1349).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 5061; FF 1993 IV 520). Nouvelle
-teneur selon ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1 er janv. 2000
+teneur selon ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 273 277; FF 1999 4471 5299).
 
 31
@@ -1855,13 +1792,13 @@ teneur selon ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1
 
 Statut des fonctionnaires
 
-Art. 61158
+Art. 61159
 1 Le recours auprès de l'instance de recours paritaire contre les décisions de première
 
 instance des départements, de la Chancellerie fédérale, des organes compétents de
 l'Assemblée fédérale, de la Direction générale des douanes, ainsi que des organes de
 dernière instance des établissements ou entreprises autonomes de la Confédération
-ou d'autorités qui leur sont subordon nées, est recevable lorsqu'il concerne:159
+ou d'autorités qui leur sont subordonnées, est recevable lorsqu'il concerne:160
 a.
 
 Les augmentations de traitement liées aux prestations au sens de l'article 36,
@@ -1869,7 +1806,7 @@ Les augmentations de traitement liées aux prestations au sens de l'article 36,
 
 b.
 
-Les distinctions au sens de l'article 44, alinéa 1 bis;
+Les distinctions au sens de l'article 44, alinéa 1bis;
 
 c.
 
@@ -1881,38 +1818,38 @@ Le non-octroi d'augmentations réelles, ordinaires ou extraordinaires de traitem
 
 2 Le Conseil fédéral règle les détails.
 
-Titre deuxième: Rapports de service particuliers160
+Titre deuxième: Rapports de service particuliers161
 Chapitre premier:
-Personnel n'ayant pas le statut de fonctionnaire 161
-Art. 62162
+Personnel n'ayant pas le statut de fonctionnaire162
+Art. 62163
 1 Le Conseil fédéral édicte les prescriptions réglant les rapports de service des per-
 
-sonnes occupées par la Confédération, mais qui n’ont pas qualité de fonctionnaires.163 La législation sur la durée du travail dans l’exploitation des chemins de fer et
+sonnes occupées par la Confédération, mais qui n’ont pas qualité de fonctionnaires.164 La législation sur la durée du travail dans l’exploitation des chemins de fer et
 autres entreprises de transport et de communications ainsi que sur la durée du travail
-dans l’industrie, l’artisanat et le commerce (loi sur le travail) est réservée.164 Les
-articles 13, 23, 47, 48, 49 et 53, 2 e et 3e alinéas, sont applicables par analogie.165
-
-158
+dans l’industrie, l’artisanat et le commerce (loi sur le travail) est réservée.165 Les
+articles 13, 23, 47, 48, 49 et 53, 2e et 3e alinéas, sont applicables par analogie.166
 
 159
+
 160
 161
 162
 163
 164
 165
+166
 
 32
 
 Abrogé par le ch. 4 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 273 277; FF 1999 4471 5299).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5061 5066; FF 1993 IV 520).
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 Nouvelle teneur selon le ch. II de la LF du 24 juin 1949, en vigueur depuis le 1er janv.
 1950 (RO 1949 II 1823; FF 1948 III 1213).
 Nouvelle teneur selon l’art. 67 de la loi du 13 mars 1964 sur le travail, en vigueur depuis
@@ -1935,12 +1872,12 @@ fédérale.
 
 tence prévue au premier alinéa.
 
-Chapitre II:166 Personnel des PTT et des CFF
-Art. 62a167
+Chapitre II:167 Personnel des PTT et des CFF
+Art. 62a168
 Le Conseil fédéral peut autoriser La Poste Suisse et les CFF à régler de manière autonome, dans le cadre de la présente loi et dans le respect d'une politique unifiée du
 personnel de la Confédération, certains domaines des rapports de service de leurs
 fonctionnaires.
-Art. 62b168
+Art. 62b169
 Le Conseil fédéral peut autoriser La Poste Suisse ainsi que les Chemins de fer fédéraux (CFF) à déroger aux articles 36 à 38. Il peut autoriser l’entreprise fédérale de
 télécommunications à déroger à ces articles tant que son personnel est soumis à la
 législation sur les fonctionnaires.
@@ -1952,21 +1889,21 @@ Chapitre premier: Office du personnel
 Art. 63
 1 La Confédération institue un Office fédéral du personnel relevant du Département
 
-fédéral des finances169.
+fédéral des finances170.
 2 Le Conseil fédéral règle les rapports de l’office avec les autres offices de la Confé-
 
-dération.170
+dération.171
 
-166
 167
 168
-
 169
 
 170
 
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+171
+
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 Nouvelle teneur selon le ch. 4 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 Introduit par le ch. 4 de l’appendice à la loi du 30 avril 1997 sur l’organisation de la
@@ -2001,14 +1938,13 @@ c.
 
 Etudier les mesures générales ou de principe destinées à la formation du personnel et donner son avis;
 
-d.171 Etudier les questions touchant à l’économie d’entreprise, notamment les problèmes relatifs à la direction et à l’organisation;
-e.172 Coordonner les dispositions d'exécution des services subordonnés au Conseil fédéral.173
+d.172 Etudier les questions touchant à l’économie d’entreprise, notamment les problèmes relatifs à la direction et à l’organisation;
+e.173 Coordonner les dispositions d'exécution des services subordonnés au Conseil fédéral.174
 2 Le Conseil fédéral peut confier certaines de ces attributions à d’autres offices.
 
 Chapitre II. Commission paritaire
-Art. 65174
+Art. 65175
 1 Une commission paritaire est instituée comme organe consultatif du Département
-
 fédéral des finances pour les questions ayant trait à la réglementation des rapports de
 service en général.
 2 La
@@ -2017,26 +1953,24 @@ Commission sera constituée en tenant compte des diverses branches de
 l’administration. Les circonscriptions électorales sont les suivantes: Administration
 des Chemins de fer fédéraux; La Poste Suisse; Département fédéral de la défense, de
 la protection de la population et des sports; Administration des douanes; le reste de
-l’administration fédérale, y compris les chancelleries des tribunaux fédéraux.175
+l’administration fédérale, y compris les chancelleries des tribunaux fédéraux.176
 
-3 Dans chaque circonscription électorale, le personnel désigne un membre et un sup-
-
-pléant par 10 000 agents d’après le principe de la proportionnalité; les fractions supérieures à 5000 agents sont comptées pour 10 000 agents. Dans chaque circonscription, un membre et un suppléant au moins devront être élus. Est déterminant le nombre moyen des fonctionnaires ainsi que celui des agents selon l’article 62 dans
+3 Dans chaque circonscription électorale, le personnel désigne un membre et un suppléant par 10 000 agents d’après le principe de la proportionnalité; les fractions supérieures à 5000 agents sont comptées pour 10 000 agents. Dans chaque circonscription, un membre et un suppléant au moins devront être élus. Est déterminant le nombre moyen des fonctionnaires ainsi que celui des agents selon l’article 62 dans
 l’année précédant l’élection. Le Conseil fédéral règle la procédure électorale et fixe
 le droit de vote.
 
-171
 172
 173
 174
 175
+176
 
 34
 
-Introduite par le ch. II 3 de la LF du 22 juin 1990, en vigueur depuis le 1er oct. 1990 (RO
-1990 1530; FF 1990 I 1029 1056).
-Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
-1995 5061 5066; FF 1993 IV 520).
+Introduite par le ch. II 3 de la LF du 22 juin 1990, en vigueur depuis le 1er oct. 1990
+(RO 1990 1530; FF 1990 I 1029 1056).
+Introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5061 5066; FF 1993 IV 520).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
 Nouvelle teneur selon le ch. II de la LF du 29 sept. 1961, en vigueur depuis le 1er janv.
@@ -2055,8 +1989,8 @@ de suppléants que le personnel.
 
 Art. 66
 1 La Commission paritaire peut donner son avis pour l’information du Département
+fédéral des finances:177
 
-fédéral des finances:176
 a.
 
 Sur les projets des dispositions d’exécution édictées par le Conseil fédéral en
@@ -2077,11 +2011,8 @@ Commission; il en règle les rapports avec le Département fédéral des finance
 
 Chapitre III. Commissions du personnel
 Art. 67
-1 A l’effet de favoriser la collaboration entre les organes dirigeants des administra-
-
-tions et le personnel, et d’intéresser le personnel à l’organisation rationnelle du service, il peut être institué des commissions du personnel dans les divers administrations, entreprises ou établissements.
+1 A l’effet de favoriser la collaboration entre les organes dirigeants des administrations et le personnel, et d’intéresser le personnel à l’organisation rationnelle du service, il peut être institué des commissions du personnel dans les divers administrations, entreprises ou établissements.
 2 L’activité des commissions du personnel est exclusivement de nature consultative;
-
 elles émettent leurs avis à l’intention des organes dirigeants du service auquel elles
 se rattachent.
 3 Les commissions du personnel émettent leurs avis:
@@ -2091,7 +2022,7 @@ a.
 Sur les suggestions et propositions ayant trait à la simplification et à
 l’amélioration du service;
 
-b.177 Sur les suggestions touchant les institutions d’entraide en faveur du personnel, la formation professionnelle et les examens;
+b.178 Sur les suggestions touchant les institutions d’entraide en faveur du personnel, la formation professionnelle et les examens;
 c.
 
 Sur les questions de portée générale intéressant le personnel du service auquel elles se rattachent.
@@ -2100,11 +2031,11 @@ Sur les questions de portée générale intéressant le personnel du service auq
 
 élus suivant le système proportionnel. Le Conseil fédéral édicte les prescriptions de
 
-176
+177
 
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er janv. 1982
 (RO 1982 31; FF 1981 I 869).
-177 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
+178 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1986, en vigueur depuis le 1er juillet
 1987 (RO 1987 932 939; FF 1986 II 317).
 
 35
@@ -2121,25 +2052,25 @@ Art. 68
 Le Conseil fédéral prend les mesures nécessaires concernant l’institution et le fonctionnement du Service médical de l’administration. Il peut déléguer cette compétence aux offices qui lui sont subordonnés.
 
 Titre quatrième: Dispositions transitoires et finales
-...178
-Date de l’entrée en vigueur: 1er janvier 1928 179
+...179
+Date de l’entrée en vigueur: 1er janvier 1928180
 
-Dispositions finales de la modification du 28 juin 1968 180
+Dispositions finales de la modification du 28 juin 1968181
 1 Sous réserve du 2e alinéa, la présente loi entre en vigueur le 1er janvier 1969. A
 
-cette date, la loi fédérale du 30 septembre 1919181 concernant la caisse d’assurance
-des fonctionnaires, employés et ouvriers fédéraux est abrogée et l’article 10, 2e alinéa, lettre m, de la loi fédérale du 23 juin 1944182 sur les Chemins de fer fédéraux
+cette date, la loi fédérale du 30 septembre 1919182 concernant la caisse d’assurance
+des fonctionnaires, employés et ouvriers fédéraux est abrogée et l’article 10, 2e alinéa, lettre m, de la loi fédérale du 23 juin 1944183 sur les Chemins de fer fédéraux
 est modifiée comme il suit:
 ...
-2 à 4 ... 183
+2 à 4 ... 184
 
-178
 179
 180
 181
 182
-
 183
+
+184
 
 36
 
@@ -2150,7 +2081,7 @@ l’entrée en vigueur au 1er janv. 1928.
 RO 1968 1265; FF 1968 I 289
 [RS 1 827; RO 1950 I 57 art. 30]
 [RS 7 195; RO 1962 365, 1968 1265, 1977 2249 ch. I 813, 1978 1034, 1979 114 art. 69
-679, 1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017. RS 1998 2847 annexe
+679, 1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017. RO 1998 2847 annexe
 ch. 1]
 Disp. trans. sans objet.
 
@@ -2158,7 +2089,7 @@ Statut des fonctionnaires
 
 172.221.10
 
-Dispositions finales de la modification du 19 décembre 1986 184
+Dispositions finales de la modification du 19 décembre 1986185
 Il appartient aux autorités qui nomment de décider d’ici à la fin 1988 si le revenu
 provenant d’une activité accessoire autorisée avant l’entrée en vigueur de la présente
 loi doit être partiellement versé à la Confédération. Si l’autorité qui nomme est le
@@ -2166,19 +2097,19 @@ Conseil fédéral, la décision relève des départements, de la Chancellerie f�
 du Conseil des écoles polytechniques. Le Conseil fédéral édicte les dispositions
 d’exécution.
 
-Disposition finale de la modification du 23 juin 1988 185
-L’article 45, alinéa 2bis, ne s’applique pas au relèvement réel des traitements au 1er
-janvier 1989; le Conseil fédéral en fixe l’entrée en vigueur186.
+Disposition finale de la modification du 23 juin 1988186
+L’article 45, alinéa 2bis, ne s’applique pas au relèvement réel des traitements au
+1er janvier 1989; le Conseil fédéral en fixe l’entrée en vigueur187.
 
-Disposition finale de la modification du 22 mars 1991 187
+Disposition finale de la modification du 22 mars 1991188
 Les dispositions de l’ancien droit prévoyant un âge de retraite inférieur à celui qui
 est fixé à l’article 57, alinéa 1bis, sont maintenues.
 
-Disposition finale de la modification du 24 mars 1995 188
+Disposition finale de la modification du 24 mars 1995189
 1 Jusqu'à la fusion de la Caisse de pensions et de secours des CFF avec la Caisse fé-
 
-dérale de pensions, le Conseil fédéral peut modifier l'ordonnance du 24 août 1994 189
-régissant la Caisse fédérale de pensions (statuts de la CFP) et les CFF peuvent modifier les statuts de la Caisse de pensions et de secours des CFF du 18 août 1994190,
+dérale de pensions, le Conseil fédéral peut modifier l'ordonnance du 24 août 1994190
+régissant la Caisse fédérale de pensions (statuts de la CFP) et les CFF peuvent modifier les statuts de la Caisse de pensions et de secours des CFF du 18 août 1994191,
 sous réserve de l'approbation de l'Assemblée fédérale.
 2 Le Département fédéral des finances fixe la date de la fusion en accord avec les
 
@@ -2188,13 +2119,13 @@ CFF.
 protection des données, dans les échanges entre la Caisse de pensions et de secours
 des CFF et les services, centres de calcul et employeurs qui leur sont affiliés.
 
-184
 185
 186
 187
 188
 189
 190
+191
 
 RO 1987 932; FF 1986 II 317
 RO 1988 1680; FF 1987 III 809
