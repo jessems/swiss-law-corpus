@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20031101-fr-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20041101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 28 octobre 2003)
+du 6 octobre 1986 (Etat le 26 octobre 2004)
 
 Le Conseil fédéral suisse,
-vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 19311
-sur le séjour et l’établissement des étrangers (LSEE),
+vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931
+sur le séjour et l’établissement des étrangers (LSEE) 1,
 arrête:
 
 Chapitre 1
@@ -65,7 +65,8 @@ aux étrangers résidant en Suisse mais non titulaires d’une autorisation d’
 
 c.
 
-aux étrangers ayant leur domicile à l’étranger mais exerçant une activité lucrative en Suisse.
+aux étrangers ayant leur domicile à l’étranger mais exerçant une activité
+lucrative en Suisse.
 
 2 Pour les étrangers dont le séjour est régi par l’accord du 21 juin 1999 entre la
 
@@ -121,8 +122,8 @@ les ascendants des ressortissants suisses ainsi que ceux du conjoint qui sont à
 charge.9
 
 2 Pour les stagiaires qui viennent en Suisse en vertu d’accords bilatéraux, les art. 9 à
-11, 22, 25, al. 5, 27, 29, al. 1 et 5, et 38 ainsi que les chap. 5 à 7 sont applicables.
 
+11, 22, 25, al. 5, 27, 29, al. 1 et 5, et 38 ainsi que les chap. 5 à 7 sont applicables.
 Art. 4
 
 Exceptions
@@ -174,7 +175,7 @@ le personnel travaillant pour ces organisations, titulaire d’une pièce de lé
 
 d.
 
-le personnel privé au service des personnes désignées aux lettres a à c du présent article, titulaire d’une pièce de légitimation établie par le Département
+le personnel privé au service des personnes désignées aux let. a à c du présent article, titulaire d’une pièce de légitimation établie par le Département
 fédéral des affaires étrangères;
 
 e.
@@ -186,8 +187,9 @@ f.
 
 les correspondants qui travaillent exclusivement pour des journaux, revues,
 agences de presse et d’information, pour des stations de radio et des chaînes
-de télévision, dont le siège est à l’étranger, s’ils sont accrédités auprès du Département fédéral des affaires étrangères ou de l’Office des Nations Unies à
-Genève;
+de télévision, dont le siège est à l’étranger, s’ils sont accrédités auprès du
+Département fédéral des affaires étrangères ou de l’Office des Nations Unies
+à Genève;
 
 g.
 
@@ -209,9 +211,9 @@ le conjoint, ainsi que les enfants célibataires âgés de moins de 25 ans, qui
 n’exercent pas d’activité lucrative.10
 
 3 Elle ne s’applique pas non plus au conjoint et aux enfants célibataires âgés de
+
 moins de 21 ans des personnes désignées à l’al. 1, let. c, s’ils font ménage commun
 avec le titulaire de la pièce de légitimation et s’ils n’exercent pas d’activité lucrative.11
-
 Art. 5
 
 Population résidante permanente de nationalité étrangère12
@@ -319,11 +321,13 @@ Limitation du nombre des étrangers
 
 823.21
 
-3 Lorsqu’il s’agit de l’exercice d’une première activité, priorité sera donnée aux travailleurs indigènes, aux demandeurs d’emploi étrangers se trouvant déjà en Suisse et
+3 Lorsqu’il s’agit de l’exercice d’une première activité, priorité sera donnée aux tra-
+
+vailleurs indigènes, aux demandeurs d’emploi étrangers se trouvant déjà en Suisse et
 autorisés à travailler.
 4 S’agissant d’une demande pour l’exercice d’une première activité, l’employeur est
-tenu, sur demande, de prouver:
 
+tenu, sur demande, de prouver:
 a.
 
 qu’il a fait tous les efforts possibles pour trouver un travailleur sur le marché
@@ -338,9 +342,10 @@ c.
 que, pour le poste en question, il ne peut pas former ou faire former dans un
 délai raisonnable un travailleur disponible sur le marché du travail.
 
-5 S’agissant de l’exercice d’une première activité, ne sont pas soumises à l’application du principe de la priorité des travailleurs, selon l’al. 3, les demandes pour les
-travailleurs étrangers désirant venir en Suisse:
+5 S’agissant de l’exercice d’une première activité, ne sont pas soumises à l’appli-
 
+cation du principe de la priorité des travailleurs, selon l’al. 3, les demandes pour les
+travailleurs étrangers désirant venir en Suisse:
 a.
 
 en qualité de dirigeants ou de spécialistes qualifiés de sociétés dont l’activité
@@ -351,15 +356,17 @@ b.
 
 en qualité de dirigeants ou de spécialistes hautement qualifiés, indispensables
 pour la réalisation de projets de recherche importants dans des entreprises ou
-des instituts de recherche, ou indispensables pour l’exécution de tâches extraordinaires. 19
+des instituts de recherche, ou indispensables pour l’exécution de tâches extraordinaires.19
 
-5bis S’agissant de demandes pour l’exercice d’une première activité, l’al. 3 ne s’applique pas au conjoint d’un étranger et à leurs enfants s’ils ont reçu une autorisation de
+5bis S’agissant de demandes pour l’exercice d’une première activité, l’al. 3 ne s’appli-
+
+que pas au conjoint d’un étranger et à leurs enfants s’ils ont reçu une autorisation de
 séjour en vertu du regroupement familial (art. 38 et 39).20
 6 S’agissant de demandes pour l’exercice d’une première activité, il est possible de
+
 faire des exceptions au principe de la priorité des travailleurs au sens de l’al. 3 en
 faveur de travailleurs étrangers désirant venir en Suisse pour un temps limité afin de
 se former ou de se perfectionner.21
-
 Art. 8 22
 
 Priorité dans le recrutement
@@ -414,9 +421,11 @@ c.
 lorsqu’il s’agit d’artistes ou de danseuses de cabaret qui résident en Suisse
 pour une durée totale de huit mois au maximum par année civile.
 
-4 ... 26
-5 Une autorisation pour frontaliers ne peut être accordée qu’à des étrangers au bénéfice d’un droit de séjour permanent dans un Etat voisin. 27
-6 ... 28
+4 ...26
+5 Une autorisation pour frontaliers ne peut être accordée qu’à des étrangers au béné-
+
+fice d’un droit de séjour permanent dans un Etat voisin.27
+6 ...28
 
 Art. 9
 
@@ -427,20 +436,22 @@ Conditions d’engagement; contrat de travail
 les mêmes conditions de rémunération et de travail en usage dans la localité et la profession qu’il accorde aux Suisses et que si l’étranger est assuré de manière adéquate
 contre les conséquences économiques d’une maladie.
 2 Pour déterminer les salaires et les conditions de travail en usage dans la localité et
+
 la profession, il y a lieu de tenir compte des prescriptions légales, des salaires et des
 conditions accordés pour un travail semblable dans la même entreprise et dans la
 même branche, ainsi que des conventions collectives et des contrats-types de travail.
 En outre, il importe de prendre en considération le résultat des relevés statistiques sur
 les salaires auxquels procède l’Office fédéral de la statistique tous les deux ans.29
 3 L’employeur est tenu de présenter à l’autorité du marché du travail compétente un
-contrat de travail écrit. 30
+
+contrat de travail écrit.30
 4 Si un étranger vient en Suisse pour exercer une première activité, l’employeur doit
 
 avoir convenu par écrit avec lui à qui incombent les frais de voyage. Ceux-ci sont en
 principe à la charge de l’employeur.
 5 Une autorisation ne peut être accordée à une danseuse de cabaret (art. 20, al. 3) que
-
 lorsque:
+
 26
 27
 28
@@ -510,7 +521,7 @@ les résidents à l’année qui, pour la première fois, viennent exercer une a
 
 b.
 
-... 32
+...32
 
 c.
 
@@ -563,8 +574,9 @@ ou des arts plastiques;
 d.37 les étrangers qui, au total, n’exercent une activité en Suisse que durant quatre
 mois au maximum par année civile, pour autant:
 1. que la durée et le but de leur séjour soient fixés d’avance;
-2.38 qu’ils ne remplacent pas un étranger titulaire d’une autorisation de séjour de courte durée dans la même entreprise (rotation);
-3. et 4. ... 39
+2.38 qu’ils ne remplacent pas un étranger titulaire d’une autorisation de
+séjour de courte durée dans la même entreprise (rotation);
+3. et 4. ...39
 5.40 que la totalité des étrangers occupés durant ces courtes périodes ne dépasse que dans des cas justifiés d’exception, le quart de l’effectif total
 du personnel de l’entreprise;
 e.
@@ -593,7 +605,7 @@ sont autorisés à exercer, à titre temporaire, une activité en qualité de sa
 
 h.
 
-... 42
+...42
 
 Abrogée par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
@@ -611,7 +623,8 @@ Limitation du nombre des étrangers
 823.21
 
 i.43 les étrangers qui ont séjourné provisoirement à l’étranger pour le compte de
-leur employeur ou à des fins de perfectionnement professionnel pour une durée de quatre ans au maximum, si les autorités cantonales de police des
+leur employeur ou à des fins de perfectionnement professionnel pour une
+durée de quatre ans au maximum, si les autorités cantonales de police des
 étrangers, d’entente avec l’office cantonal de l’emploi, leur ont donné, avant
 le départ, l’assurance qu’ils pourraient revenir en Suisse;
 k.
@@ -624,11 +637,11 @@ l.
 
 les élèves et étudiants qui sont inscrits à des écoles supérieures pour y suivre
 un enseignement a plein temps et qui effectuent pendant leur formation un
-travail rémunéré, pour autant que la direction de l’école certifie que cette activité est compatible avec le programme de l’école et ne retarde pas la fin des
-études;
+travail rémunéré, pour autant que la direction de l’école certifie que cette
+activité est compatible avec le programme de l’école et ne retarde pas la fin
+des études;
 
-m.44 les élèves et étudiants des établissements d’enseignement supérieur, des
-écoles professionnelles ou des écoles de métiers qui suivent, en Suisse, un
+m.44 les élèves et étudiants des établissements d’enseignement supérieur, des écoles professionnelles ou des écoles de métiers qui suivent, en Suisse, un
 enseignement à plein temps avec un stage pratique obligatoire, lorsque le
 stage ne représente pas plus de la moitié de la formation totale;
 n.
@@ -683,27 +696,32 @@ Nombres maximums dont disposent les cantons
 1 Pour les séjours d’une durée supérieure à un an, les cantons peuvent délivrer des
 
 autorisations à l’année, dans les limites des nombres maximums mentionnés dans
-l’appendice 1, al. 1, let. a. 49
+l’appendice 1, al. 1, let. a.49
 2 Les autorisations initiales de séjour pour des étrangers qui travaillent dans un autre
+
 canton que leur canton de domicile sont imputées au nombre maximum du canton
 qui donne son accord selon l’art. 8 de la LSEE.
-3 ... 50
+3 ...50
 4 Pour des activités temporaires, les cantons peuvent délivrer une autorisation à
-l’année de durée limitée.51
 
+l’année de durée limitée.51
 Art. 15
 
 Nombre maximum dont dispose la Confédération
 
 1 Le nombre maximum dont dispose la Confédération figure dans l’appendice 1,
 
-al. 1, let. b. 52
-2 Il sert au rééquilibrage des besoins des cantons sur le plan de l’économie et du marché du travail. 53
+al. 1, let. b.52
+2 Il sert au rééquilibrage des besoins des cantons sur le plan de l’économie et du mar-
+
+ché du travail. 53
 3 L’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)54
+
 peut, à la demande, répartir, entre les cantons, le nombre maximum dont dispose la
-Confédération pour des autorisations à l’année. En la matière, il tient compte des besoins des cantons ainsi que des intérêts économiques globaux durant toute la période
-de contingentement. 55
-4 ... 56
+Confédération pour des autorisations à l’année. En la matière, il tient compte des
+besoins des cantons ainsi que des intérêts économiques globaux durant toute la
+période de contingentement.55
+4 ...56
 5 ...57
 
 49
@@ -722,14 +740,15 @@ de contingentement. 55
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944). Nouvelle teneur selon le ch.
-I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002 (RO 2002 1769).
+Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944). Nouvelle teneur selon
+le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
@@ -754,18 +773,20 @@ Art. 2059
 
 Nombres maximums dont disposent les cantons
 
-1 Les cantons peuvent délivrer des autorisations de séjour de courte durée d’une du-
+1 Les cantons peuvent délivrer des autorisations de séjour de courte durée d’une
 
-rée d’un an au plus, dans les limites des nombres maximums fixés dans l’appendice
-2, al. 1, let. a. 60
-2 ... 61
-3 Indépendamment des nombres maximums fixés à l’appendice 2, les cantons peuvent, dans les limites du nombre total fixé selon l’al. 4, accorder des autorisations de
+durée d’un an au plus, dans les limites des nombres maximums fixés dans
+l’appendice 2, al. 1, let. a.60
+2 ...61
+3 Indépendamment des nombres maximums fixés à l’appendice 2, les cantons peu-
+
+vent, dans les limites du nombre total fixé selon l’al. 4, accorder des autorisations de
 séjour, pour une durée de huit mois au maximum par année civile, à des danseuses de
 cabaret qui se produisent dans un spectacle. Le séjour sans activité lucrative en
 Suisse est imputé sur ce délai et ne peut s’élever qu’à un mois au maximum.62
 4 Les cantons fixent, selon les directives du Département fédéral de justice et police,
 
-le nombre maximum de danseuses de cabaret, au sens du 3e alinéa, qui peuvent être
+le nombre maximum de danseuses de cabaret, au sens de l’al. 3, qui peuvent être
 occupées par établissement; ce département détermine les cas qui doivent être soumis à l’approbation de l’IMES, selon l’art. 50, let. a.63
 Art. 2164
 
@@ -779,7 +800,9 @@ al. 1, let. b.
 ché du travail.
 3 L’IMES peut, à la demande, répartir, entre les cantons, le nombre maximum dont
 
-dispose la Confédération pour des autorisations de séjour de courte durée. En la matière, il tient compte des besoins des cantons ainsi que des intérêts économiques globaux durant toute la période de contingentement.
+dispose la Confédération pour des autorisations de séjour de courte durée. En la
+matière, il tient compte des besoins des cantons ainsi que des intérêts économiques
+globaux durant toute la période de contingentement.
 
 58
 59
@@ -813,10 +836,11 @@ Stagiaires
 
 Art. 22
 1 Les nombres maximums d’autorisations sont fixés dans les accords concernant les
-stagiaires et les arrangements bilatéraux entre administrations.
-2 L’IMES peut prendre des décisions valables pour des autorisations servant à des sé-
 
-jours pour un stage de douze mois au maximum, en les imputant sur ces nombres.
+stagiaires et les arrangements bilatéraux entre administrations.
+2 L’IMES peut prendre des décisions valables pour des autorisations servant à des
+
+séjours pour un stage de douze mois au maximum, en les imputant sur ces nombres.
 
 Section 6
 
@@ -828,7 +852,8 @@ Autorisations
 
 1 Quiconque veut exercer une activité lucrative en tant que frontalier doit requérir
 
-une autorisation pour frontalier. La première autorisation est accordée en règle générale pour un an.65
+une autorisation pour frontalier. La première autorisation est accordée en règle
+générale pour un an.65
 1bis Si le frontalier a exercé une activité de manière ininterrompue depuis cinq ans, la
 prolongation de l’autorisation ne pourra lui être refusée que si des perturbations graves du marché du travail l’exigent.66
 2 Une autorisation pour frontalier ne peut être délivrée que si le requérant a, depuis
@@ -838,8 +863,10 @@ une attestation de domicile correspondante.
 3 Les frontaliers peuvent uniquement exercer une activité lucrative dans la zone
 
 frontalière; un retour hebdomadaire à leur domicile est obligatoire. Une activité temporaire hors de la zone frontalière peut être autorisée par le canton concerné (art. 43,
-al. 1, let. f) lorsque le frontalier a un engagement ferme et régulier dans une entreprise sise en zone frontalière. 67
-4 Les cantons règlent la procédure et fixent la compétence pour l’octroi de l’autorisation. Si cette compétence n’est pas attribuée à l’office de l’emploi, celui-ci participera à la procédure en rendant une décision préalable (art. 42) ou un avis en matière
+al. 1, let. f) lorsque le frontalier a un engagement ferme et régulier dans une entreprise sise en zone frontalière.67
+4 Les cantons règlent la procédure et fixent la compétence pour l’octroi de l’autorisa-
+
+tion. Si cette compétence n’est pas attribuée à l’office de l’emploi, celui-ci participera à la procédure en rendant une décision préalable (art. 42) ou un avis en matière
 d’autorisation (art. 43).68
 
 65
@@ -879,18 +906,18 @@ Art. 25
 
 Prolongations
 
-1 ... 69
+1 ...69
 1bis Les autorisations à l’année accordées pour des activités de durée limitée selon
 l’art. 14, al. 4, peuvent être prolongées, sur nouvelle décision de l’office cantonal de
 l’emploi, sans imputation du contingent.70
-2 et 3 ... 71
+2 et 3 ...71
 4 Les autorisations pour des séjours de courte durée selon l’art. 20 peuvent être
 
 exceptionnellement prolongées jusqu’à une durée totale de 24 mois au plus si
 l’employeur reste le même.72
 5 Les autorisations pour stagiaires selon l’art. 22 peuvent exceptionnellement être
-prolongées de six mois au plus sur décision de l’IMES.
 
+prolongées de six mois au plus sur décision de l’IMES.
 Art. 26
 
 Renouvellement
@@ -924,12 +951,13 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 Marché du travail et possibilités de travail
 
 4 L’étranger doit, entre deux autorisations de quatre mois au maximum (art. 13,
+
 let. d), séjourner au moins deux mois dans un autre Etat.74
 5 Lorsqu’une autorisation accordée à une danseuse de cabaret pour un séjour de
+
 courte durée (art. 20, al. 3) porte sur deux années civiles, la durée totale du séjour ne
 peut pas excéder huit mois; l’étrangère doit, entre deux autorisations de huit mois au
 maximum, séjourner au moins deux mois dans un autre Etat.75
-
 Art. 2776
 
 Autorisations successives de catégories différentes
@@ -947,7 +975,7 @@ l’autorisation pour stagiaires;
 
 d.
 
-... 78
+...78
 
 2 L’étranger doit, entre l’une et l’autre de ces autorisations, séjourner au moins deux
 mois dans un autre Etat.79
@@ -963,9 +991,11 @@ Section 9
 Changement de place, de profession et de canton
 
 Art. 29
-1 L’étranger doit obtenir une autorisation de séjour pour changer de place, de profession ou de canton. Celle-ci n’est accordée que sur l’avis de l’autorité du marché du
+1 L’étranger doit obtenir une autorisation de séjour pour changer de place, de profes-
+
+sion ou de canton. Celle-ci n’est accordée que sur l’avis de l’autorité du marché du
 travail compétente. Un avis de l’IMES est requis pour les autorisations de séjour en
-faveur de stagiaires. 81
+faveur de stagiaires.81
 
 74
 75
@@ -994,25 +1024,27 @@ Limitation du nombre des étrangers
 
 2 L’autorisation n’est en règle générale pas accordée:
 
-...82
-
 a.
 
-b. 83 au bénéficiaire d’une autorisation à l’année pour l’exercice d’une activité déterminée de durée limitée;
-c.84
+...82
 
-au bénéficiaire d’une autorisation de courte durée;
+b.83
 
+au bénéficiaire d’une autorisation à l’année pour l’exercice d’une activité
+déterminée de durée limitée;
+
+c.84 au bénéficiaire d’une autorisation de courte durée;
 d.
 
-... 85.
+...85.
 
 3 Des exceptions à l’al. 2 ne peuvent être faites que si d’importants motifs font appa-
 
 raître qu’un refus entraînerait une rigueur excessive.86
 4 Le changement de place, de profession ou de canton sera autorisé lorsque le contrat
 
-de travail a été résilié régulièrement et que rien ne s’oppose à ce que l’étranger occupe un nouvel emploi selon les prescriptions fédérales.87
+de travail a été résilié régulièrement et que rien ne s’oppose à ce que l’étranger
+occupe un nouvel emploi selon les prescriptions fédérales.87
 4bis Si le frontalier a exercé une activité depuis cinq ans, l’autorisation de changer de
 place, de profession et de canton ne pourra lui être refusée que si des perturbations
 graves du marché du travail l’exigent.88
@@ -1043,9 +1075,9 @@ b.
 a quitté la Suisse dans les trente jours suivant son entrée en service.
 
 2 L’employeur doit présenter la demande de remplacement à l’office cantonal de
+
 l’emploi au plus tard deux mois après l’échéance du délai de validité de l’assurance
 d’autorisation de séjour ou de l’autorisation d’entrée en Suisse.
-
 82
 83
 84
@@ -1062,7 +1094,7 @@ Introduite par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334). Abrogée par le 
 du 23 mai 2001 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 21 oct. 1992 (RO 1992 2040).
 Nouvelle teneur selon le ch. I de l’O du 21 oct. 1992 (RO 1992 2040).
-Introduit par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).Nouvelle teneur selon le
+Introduit par le ch. I de l’O du 21 avril 1993 (RO 1993 1460). Nouvelle teneur selon le
 ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
 Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
 
@@ -1073,6 +1105,7 @@ Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
 Marché du travail et possibilités de travail
 
 3 Une demande de remplacement d’une danseuse de cabaret (art. 20, al. 3) par une
+
 autre, venant de l’étranger, ne sera admise que s’il est prouvé que la personne prévue
 a renoncé, avant son entrée en Suisse, à prendre son emploi et si la demande de remplacement a été présentée avant la date prévue pour ladite prise d’emploi.90
 
@@ -1145,9 +1178,6 @@ d.95
 la direction de l’établissement atteste par écrit que le requérant est apte à fréquenter l’école et qu’il dispose de connaissances linguistiques suffisantes
 pour suivre l’enseignement;
 
-e.
-
-le requérant prouve qu’il dispose des moyens financiers nécessaires et
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
@@ -1157,13 +1187,17 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 
 Limitation du nombre des étrangers
 
-f.
+e.
 
-823.21
+le requérant prouve qu’il dispose des moyens financiers nécessaires et
+
+f.
 
 la sortie de Suisse à la fin du séjour d’études paraît assurée.
 
 Art. 3396
+
+823.21
 
 Séjours pour traitement médical
 
@@ -1251,7 +1285,8 @@ Principe
 son conjoint et ses enfants célibataires âgés de moins de 18 ans dont il a la charge.
 2 Les titulaires d’une autorisation de séjour de courte durée, les stagiaires, les étu-
 
-diants et les curistes ne peuvent en général pas faire venir les membres de leur famille. 100
+diants et les curistes ne peuvent en général pas faire venir les membres de leur
+famille.100
 Art. 39
 
 Conditions
@@ -1273,10 +1308,12 @@ lorsqu’il dispose de ressources financières suffisantes pour l’entretenir e
 
 d.
 
-si la garde des enfants ayant encore besoin de la présence des parents est assurée.
+si la garde des enfants ayant encore besoin de la présence des parents est
+assurée.
 
-2 Une habitation est convenable si elle correspond aux normes applicables aux ressortissants suisses dans la région où l’étranger veut habiter.
+2 Une habitation est convenable si elle correspond aux normes applicables aux res-
 
+sortissants suisses dans la région où l’étranger veut habiter.
 Art. 40102
 
 Chapitre 5
@@ -1293,6 +1330,7 @@ Décision concernant l’exercice d’une activité lucrative
 
 l’office cantonal de l’emploi décide en la matière.
 2 En cas de doute, l’office cantonal de l’emploi soumet le cas, pour décision, à
+
 l’IMES.
 
 100
@@ -1334,15 +1372,17 @@ un étranger exerce, à titre exceptionnel, une activité lucrative indépendant
 2 L’office de l’emploi prend une décision préalable également lorsqu’un étranger a
 
 interrompu son séjour et que de ce fait une nouvelle autorisation est nécessaire.
-3 Les offices de l’emploi peuvent assortir leur décision de conditions et d’obligations.
+3 Les offices de l’emploi peuvent assortir leur décision de conditions et d’obliga-
+
+tions.
 4 La décision préalable lie les autorités cantonales de police des étrangers. Celles-ci
 
 peuvent, malgré une décision préalable positive, refuser l’autorisation si des considérations autres que celles qui ont trait à la situation de l’économie ou du marché du
 travail l’exigent.
 5 L’autorité cantonale du marché du travail transmet à l’IMES, pour approbation, les
+
 décisions préalables relatives aux autorisations de séjour à l’année selon l’art. 14 et
 aux autorisations de séjour de courte durée selon l’art. 20.103
-
 Art. 43
 
 Avis en matière d’autorisations
@@ -1370,7 +1410,7 @@ de séjour dans un autre canton (art. 8, al. 2, LSEE);
 
 e.
 
-... 104
+...104
 
 f.105 l’assentiment à l’exercice d’une activité temporaire hors du canton qui lui a
 délivré l’autorisation pour frontalier.
@@ -1389,15 +1429,17 @@ Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 20
 Marché du travail et possibilités de travail
 
 2 Les offices cantonaux de l’emploi examinent en principe, pour donner leur avis, les
+
 mêmes conditions que pour prendre la décision préalable à une autorisation. Pour
 l’exercice d’une activité lucrative hors du canton qui a délivré l’autorisation,
 l’autorité du marché du travail du deuxième canton peut se baser sur la décision préalable du canton qui a délivré l’autorisation.106
 3 Les offices cantonaux de l’emploi peuvent donner, d’entente avec l’IMES, en lieu
+
 et place d’avis sur chaque cas particulier au sens de l’al. 1, une approbation de principe pour certaines catégories de personnes et de demandes.
 4 L’avis lie les autorités cantonales de police des étrangers. Celles-ci peuvent, malgré
+
 un avis favorable, refuser l’autorisation si des considérations autres que celles qui ont
 trait à la situation de l’économie ou du marché du travail l’exigent.
-
 Art. 44
 
 Prescriptions cantonales en matière de procédure
@@ -1408,10 +1450,10 @@ Art. 45
 
 Procédure relative aux décisions de l’IMES
 
-1 et 2 ... 107
+1 et 2 ...107
 3 Les stagiaires doivent présenter leur demande aux services de l’emploi de leur pays
-d’origine. Ceux-ci la transmettront à l’IMES pour décision. Au demeurant, la procédure est fixée dans les accords bilatéraux.
 
+d’origine. Ceux-ci la transmettront à l’IMES pour décision. Au demeurant, la procédure est fixée dans les accords bilatéraux.
 Art. 46
 
 Validité des décisions des offices de l’emploi
@@ -1431,10 +1473,12 @@ Section 2
 Contrôle des autorisations par l’IMES
 
 Art. 47108
-1 L’IMES effectue, conformément à l’ordonnance du 23 novembre 1994109 sur le Re-
+1 L’IMES
 
-gistre central des étrangers (RCE), un contrôle automatisé des décisions d’entrée et
-des autorisations de séjour.
+effectue, conformément à l’ordonnance du 23 novembre 1994 sur le
+Registre central des étrangers (RCE) 109, un contrôle automatisé des décisions
+d’entrée et des autorisations de séjour.
+
 106
 107
 108
@@ -1453,17 +1497,22 @@ Limitation du nombre des étrangers
 
 2 Il contrôle notamment l’observation des nombres maximums.110
 3 L’assurance d’autorisation de séjour et l’autorisation habilitant à délivrer un visa,
+
 doivent être établis à l’aide du RCE.111
-4 L’assurance d’autorisation de séjour n’est valable que si elle a été établie sur un papier de sécurité agréé par l’IMES.112
+4 L’assurance d’autorisation de séjour n’est valable que si elle a été établie sur un
+
+papier de sécurité agréé par l’IMES.112
 
 Section 3
 
 Obligation de renseigner les autorités
 
 Art. 48
-1 Le requérant qui demande des autorisations pour étrangers doit permettre aux au-
+1 Le
 
-torités fédérales et cantonales, si elles l’exigent, de consulter ses livres et sa correspondance.
+requérant qui demande des autorisations pour étrangers doit permettre aux
+autorités fédérales et cantonales, si elles l’exigent, de consulter ses livres et sa correspondance.
+
 2 Les autorités peuvent, avec l’assentiment du requérant et à ses frais, charger des
 
 experts de procéder aux enquêtes nécessaires.
@@ -1476,12 +1525,13 @@ Art. 49
 
 Offices cantonaux de l’emploi
 
-1 Les autorités cantonales du marché du travail sont compétentes en matière de: 113
+1 Les autorités cantonales du marché du travail sont compétentes en matière de:113
 
-a.114 décisions imputables sur les nombres maximums du canton touchant les autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
+a.114 décisions imputables sur les nombres maximums du canton touchant les
+autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
 (art. 20);
-a.bis ... 115
-a.ter ... 116
+a.bis ...115
+a.ter ...116
 b.117 fixation par établissement du nombre maximum de danseuses de cabaret,
 d’entente avec les autorités cantonales de police des étrangers (art. 20, al. 4);
 
@@ -1528,7 +1578,7 @@ avis portant sur des autorisations (art. 43);
 
 f.
 
-prolongations de la durée de validité de leurs décisions (art. 46, 3e al.);
+prolongations de la durée de validité de leurs décisions (art. 46, al. 3);
 
 g.
 
@@ -1547,7 +1597,7 @@ b.120 décisions en matière d’autorisations imputables sur les nombres maximu
 en faveur des stagiaires (art. 22);
 c.
 
-... 121
+...121
 
 d.
 
@@ -1555,12 +1605,12 @@ d.
 
 e.123 décisions relatives à la prolongation d’autorisations pour stagiaires (art. 22 et
 25, al. 5);
-... 124
-
 f.
 
+...124
+
 g.125 décisions relatives à la notion d’activité lucrative (art. 41, al. 2);
-h. et i. ... 126
+h. et i. ...126
 
 Section 5
 
@@ -1574,7 +1624,6 @@ Les autorités cantonales de police des étrangers sont compétentes en matière
 et de prolongation d’autorisations. Elles ne peuvent délivrer des autorisations à des
 étrangers exerçant une activité lucrative qu’au vu de la décision préalable ou de
 l’avis de l’office de l’emploi. Est réservée l’approbation de l’IMES.127
-
 118
 119
 120
@@ -1631,9 +1680,9 @@ Chapitre 6
 Protection juridique
 
 Art. 53
-1 Recours peut être interjeté contre des décisions rendues en vertu de la présente or-
+1 Recours peut être interjeté contre des décisions rendues en vertu de la présente
 
-donnance.
+ordonnance.
 2 Le Département fédéral de justice et police est autorité de recours pour les déci-
 
 sions de première instance de l’IMES.129
@@ -1675,8 +1724,10 @@ Sanctions
 droit des étrangers, l’office cantonal de l’emploi rejettera totalement ou partiellement
 ses demandes, indépendamment de la procédure pénale.
 2 L’office cantonal de l’emploi peut également mettre en garde le contrevenant par
+
 sommation écrite, sous menace d’application de sanctions.
 3 Les frais d’assistance et le rapatriement pour les étrangers qui ont été occupés sans
+
 autorisation seront à la charge de l’employeur. S’il ne s’acquitte pas de son obligation et si l’autorité compétente doit avancer la somme nécessaire pour couvrir les
 frais, elle pourra se retourner contre lui.
 
@@ -1709,7 +1760,8 @@ exercent une activité lucrative;
 
 2.
 
-l’ordonnance du Département fédéral de l’économie du 26 octobre 1983134 limitant le nombre des étrangers qui exercent une activité lucrative;
+l’ordonnance du Département fédéral de l’économie du 26 octobre 1983134
+limitant le nombre des étrangers qui exercent une activité lucrative;
 
 3.
 
@@ -1736,8 +1788,8 @@ autorisations de séjour accordées aux travailleurs étrangers.
 suit:
 
 Suppression d’une expression
-La notion de «tolérance» respectivement «d’autorisation de tolérance» utilisée jusqu’ici est supprimée et les passages y relatifs seront adaptés en conséquence
-(art. 1, al. 1, 2, al. 2, 3, al. 9, 8, al. 2, 9, al. 1 et 2, 13, al. 1, et 14, al. 1, 2 et 5).
+La notion de «tolérance» respectivement «d’autorisation de tolérance» utilisée jusqu’ici est supprimée et les passages y relatifs seront adaptés en conséquence (art. 1,
+al. 1, 2, al. 2, 3, al. 9, 8, al. 2, 9, al. 1 et 2, 13, al. 1, et 14, al. 1, 2 et 5).
 Art. 12
 Abrogé
 Art. 13, al. 4
@@ -1750,30 +1802,33 @@ Art. 58142
 
 Dispositions transitoires
 
-Des autorisations selon l’art. 20, al. 1, peuvent être octroyées à des employés au pair
-en provenance des Etats-Unis, du Canada, d’Australie et de Nouvelle-Zélande, en
-relation avec l’art 8, al. 3, jusqu’à l’entrée en vigueur des réglementations bilatérales
-pertinentes.
-Art. 59
+1 Des autorisations selon l’art. 20, al. 1, peuvent être octroyées à des employés au
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er novembre 1986.
-
+pair en provenance des Etats-Unis, du Canada, d’Australie et de Nouvelle-Zélande,
+en relation avec l’art 8, al. 3, jusqu’à l’entrée en vigueur des réglementations bilatérales pertinentes.
+2 Entre la date de la signature du protocole additionnel à l’accord sur la libre circulation des personnes143 et son entrée en vigueur, mais au plus jusqu’au 31 octobre
+2005, une autorisation de courte durée selon l’art. 20 peut être octroyée aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de Slovénie, de
+Hongrie, de Chypre, de Slovaquie et de la République tchèque en dérogation des
+conditions visées à l’art. 8, al. 3, pour autant qu’il existe un besoin avéré dans les
 136
 137
 138
 139
+140
+141
+142
+143
 
 [RO 1972 204, 1984 ch. I 4]
 Introduit par le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 [RO 1949 456]
-RS 142.201. Les modifications mentionnées ci-dessous ont été insérées dans ledit
-règlement.
-140 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
-141 Abrogé par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
-142 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+RS 142.201. Les modifications mentionnées ci-dessous ont été insérées dans
+ledit règlement.
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
+Abrogé par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
+Pas encore publié.
 
 25
 
@@ -1781,49 +1836,82 @@ règlement.
 
 Marché du travail et possibilités de travail
 
-Appendice 1143
-(art. 14 et 15)
+différentes branches. Dans ces cas, l’exception aux mesures de limitation, en vertu de
+l’art. 13, let. d, ne s’applique pas.144
+3 Les ressortissants des Etats mentionnés à l’al. 2 sont soumis à des nombres maxi-
 
-1 Les nombres maximums des autorisations à l’année initiales permettant d’exercer
-une activité lucrative sont fixés à 4000:
-
+mums fédéraux spéciaux:
 a.
 
-Nombres maximums pour les cantons: 2000
-Zurich
-Berne
-Lucerne
-Uri
-Schwyz
-Obwald
-Nidwald
-Glaris
-Zoug
-Fribourg
-Soleure
-Bâle-Ville
-Bâle-Campagne
+autorisations à l’année initiales (art. 15):
+
+700;
 
 b.
 
+autorisation de courte durée (art. 21):
+
+2500.145
+
+Art. 59
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er novembre 1986.
+
+144
+145
+
+26
+
+Introduit par le ch. I de l'O du 20 oct. 2004 (RO 2004 4389).
+Introduit par le ch. I de l'O du 20 oct. 2004 (RO 2004 4389).
+
+823.21
+
+Limitation du nombre des étrangers
+
+Appendice 1146
+(art. 14 et 15)
+1 Le nombre maximum des autorisations à l’année initiales permettant d’exercer une
+
+activité lucrative est fixé à 4000 au total:
+a.
+
+Nombre maximum pour les cantons: 2000
+Zurich
 352
+Berne
 236
+Lucerne
 101
+Uri
 12
+Schwyz
 36
+Obwald
 12
+Nidwald
 10
+Glaris
 18
+Zoug
 30
+Fribourg
 63
+Soleure
 60
+Bâle-Ville
 77
+Bâle-Campagne
 64
 
+b.
+
 Schaffhouse
-Appenzell Rh.Ext.
-Appenzell Rh. Int.
-Saint-Gall
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
+St-Gall
 Grisons
 Argovie
 Thurgovie
@@ -1848,68 +1936,71 @@ Jura
 124
 19
 
-Nombres maximums pour la Confédération: 2000
+Nombre maximum pour la Confédération: 2000
 
-2 Les nombres maximums sont valables du 1er novembre 2003 au 31 octobre 2004.
-3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 30 octobre 2002144 de l’ordonnance du Conseil fédéral, peuvent encore être utilisés. Ils seront imputés sur les nombres maximums de la Confédération
-(al. 1, let. b).
+2 Les nombres maximums sont valables du 1er novembre 2004 au 31 octobre 2005.
+3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-143
-144
+modification du 22 octobre 2003 de l’ordonnance du Conseil fédéral147 pourront être
+utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
+4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
-26
+Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque, sont
+soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003 (RO 2003 3743).
-RO 2002 3571
+146
+147
+
+Nouvelle teneur selon le ch. II de l'O du 20 oct. 2004 (RO 2004 4389).
+RO 2003 3743
+
+27
 
 823.21
 
-Limitation du nombre des étrangers
+Marché du travail et possibilités de travail
 
-Appendice 2145
+Appendice 2148
 (art. 20 et 21)
+1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé à
 
-1 Les nombres maximums des autorisations pour des séjours de courte durée sont
-fixés à 5000 au total:
-
+5000 au total:
 a.
 
-Nombres maximums pour les cantons: 2500
+Nombre maximum pour les cantons: 2500
 Zurich
+235
 Berne
+294
 Lucerne
+120
 Uri
+27
 Schwyz
+51
 Obwald
+37
 Nidwald
+20
 Glaris
+18
 Zoug
+24
 Fribourg
+69
 Soleure
+35
 Bâle-Ville
+37
 Bâle-Campagne
+38
 
 b.
-
-235
-294
-120
-27
-51
-37
-20
-18
-24
-69
-35
-37
-38
 
 Schaffhouse
 Appenzell Rh.-Ext.
 Appenzell Rh.-Int.
-Saint-Gall
+St-Gall
 Grisons
 Argovie
 Thurgovie
@@ -1934,30 +2025,40 @@ Jura
 120
 18
 
-Les nombres maximums pour la Confédération: 2500
+Nombre maximum pour la Confédération: 2500
 
-2 Les nombres maximums sont valables du 1er novembre 2003 au 31 octobre 2004.
-3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 30 octobre 2002146 de l’ordonnance du Conseil fédéral, peuvent encore être utilisés. Ils seront imputés sur les nombres maximums de la Confédération
-(al. 1, let. b).
+2 Les nombres maximums sont valables du 1er novembre 2004 au 31 octobre 2005.
+3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-145
-146
+modification du 22 octobre 2003 de l’ordonnance du Conseil fédéral149 pourront être
+utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
+4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003 (RO 2003 3743).
-RO 2002 3571
+Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque, sont
+soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
-27
-
-823.21
-
-Marché du travail et possibilités de travail
-
-Appendice 3147
-(art. 20 et 21)
-
-147
+148
+149
 
 28
 
+Nouvelle teneur selon le ch. II de l'O du 20 oct. 2004 (RO 2004 4389).
+RO 2003 3743
+
+Limitation du nombre des étrangers
+
+823.21
+Appendice 3150
+(art. 20 et 21)
+
+150
+
 Abrogée par le ch. II al. 2 de l’O du 23 mai 2001 (RO 2002 1769).
+
+29
+
+823.21
+
+30
+
+Marché du travail et possibilités de travail
