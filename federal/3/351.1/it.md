@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Legge federale del 20 marzo 1981 sull'assistenza internazionale in materia penale (Assistenza in materia penale, AIMP)"
 short: "AIMP"
 lang: "it"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20040801-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assistenza internazionale in materia penale
 351.1
 
 (Assistenza in materia penale, AIMP)
-del 20 marzo 1981 (Stato 27 luglio 2004)
+del 20 marzo 1981 (Stato 21 settembre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 103 e 114bis della Costituzione federale1;2
@@ -62,7 +62,8 @@ RU 1982 846
 [CS 1 3]. A queste disposizioni corrispondono ora gli art. 54 cpv. 1, 164 cpv. 1 lett. g e
 190 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 4 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° gen. 2002
+Nuovo testo giusta il n. 4 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° gen. 2002
 (RS 780.1).
 3
 FF 1976 II 443
@@ -665,6 +666,9 @@ istanza o delle autorità cantonali di ultima istanza possono essere impugnate d
 questo è richiesto di assumere il perseguimento o l’esecuzione penali. In tale caso, è
 legittimata a ricorrere unicamente la persona perseguita che ha dimora abituale in
 Svizzera.43
+2bis È ammissibile il ricorso contro una domanda svizzera volta a far assumere a uno
+Stato estero l’esecuzione di una decisione penale relativa a una consegna ai sensi
+dell’articolo 101 capoverso 2.44
 3 L’Ufficio federale può ricorrere contro le decisioni dell’autorità cantonale di ultima
 
 istanza. L’autorità cantonale può ricorrere contro la decisione dell’Ufficio federale di
@@ -672,8 +676,6 @@ non presentare la domanda.
 4 Il ricorso può vertere anche sull’applicazione inammissibile o manifestamente ine-
 
 satta del diritto straniero.
-5 ...44
-6 Il Tribunale federale non è vincolato dalle conclusioni delle parti.
 
 40
 41
@@ -690,13 +692,17 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
+Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004
+(RU 2004 4161 4162; FF 2002 3864).
 
 Assistenza internazionale in materia penale – LF
 
-Art. 2645
-
 351.1
+
+5 ...45
+6 Il Tribunale federale non è vincolato dalle conclusioni delle parti.
+
+Art. 2646
 
 Ricorso amministrativo
 
@@ -709,10 +715,10 @@ Art. 27
 
 Norme generali per le domande
 
-1 Gli articoli 27-31 si applicano a tutti i procedimenti disciplinati dalla presente
+1 Gli articoli 27–31 si applicano a tutti i procedimenti disciplinati dalla presente
 
 legge. Sono fatte salve le disposizioni procedurali speciali delle altre parti della
-presente legge.46
+presente legge.47
 2 Le domande estere devono essere indirizzate direttamente all’Ufficio federale.
 3 Le domande indirizzate a un’autorità incompetente sono inoltrate d’ufficio. L’uffi-
 
@@ -748,18 +754,14 @@ procedimento penale.
 
 a.
 
-un breve esposto dei fatti essenziali, salvo ove trattasi di una domanda di
-notificazione;
-
-b.47 le disposizioni applicabili nel luogo in cui il reato è stato commesso, salvo
-ove trattasi di una domanda d’assistenza secondo la parte terza della presente
-legge.
 45
 46
 47
 
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
+un breve esposto dei fatti essenziali, salvo ove trattasi di una domanda di
+notificazione;
+
+Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
@@ -771,6 +773,9 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 
 Assistenza giudiziaria
 
+b.48 le disposizioni applicabili nel luogo in cui il reato è stato commesso, salvo
+ove trattasi di una domanda d’assistenza secondo la parte terza della presente
+legge.
 4 I documenti ufficiali esteri non richiedono legalizzazione.
 5 Le domande estere e i documenti a sostegno devono essere presentati in lingua
 
@@ -822,7 +827,12 @@ procedimento che ha occasionato la domanda.
 
 Cantoni.
 
+48
+
 12
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
 
 Assistenza internazionale in materia penale – LF
 
@@ -844,12 +854,12 @@ Minori di 20 anni
 
 1 Se è chiesta l’estradizione di fanciulli o adolescenti a tenore del Codice penale
 
-svizzero48, si deve quanto possibile disporne il rimpatrio ad opera della competente
+svizzero49, si deve quanto possibile disporne il rimpatrio ad opera della competente
 autorità minorile. Ciò vale anche per le persone di 18 a 20 anni se l’estradizione
 potrebbe pregiudicarne lo sviluppo o il reinserimento sociale.
 2 Il rimpatrio ha gli effetti di un’estradizione.
 
-Art. 3449
+Art. 3450
 Art. 35
 
 Reati motivanti l’estradizione
@@ -870,7 +880,7 @@ non soggiace alla giurisdizione svizzera.
 2 La punibilità secondo il diritto svizzero è determinata senza tener conto delle parti-
 
 colari forme di colpa e condizioni di punibilità da questo previste, né del campo
-d’applicazione personale e temporale del Codice penale militare50 riguardo ai reati
+d’applicazione personale e temporale del Codice penale militare51 riguardo ai reati
 contro il diritto delle genti in caso di conflitto armato, al saccheggio e alle rapine di
 guerra.
 Art. 36
@@ -887,9 +897,9 @@ la possibilità di un migliore reinserimento sociale, lo giustifichino.
 
 l’estradizione è ammissibile per tutti.
 
-48
 49
 50
+51
 
 RS 311.0
 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
@@ -913,11 +923,11 @@ al reinserimento sociale della persona perseguita.
 
 procedura giudiziale non ha rispettato i diritti minimi della difesa riconosciuti ad
 ogni persona imputata di reato, eccetto quando lo Stato richiedente offre garanzie
-ritenute sufficienti per assicurare alla persona perseguita il diritto ad un nuovo processo che salvaguardi i diritti della difesa.51
+ritenute sufficienti per assicurare alla persona perseguita il diritto ad un nuovo processo che salvaguardi i diritti della difesa.52
 3 L’estradizione è pure negata se lo Stato richiedente non offre garanzia che la perso-
 
 na perseguita nello Stato richiedente non sarà condannata a morte o giustiziata né
-sottoposta ad un trattamento pregiudizievole per la sua integrità fisica.52
+sottoposta ad un trattamento pregiudizievole per la sua integrità fisica.53
 Art. 38
 
 Condizioni
@@ -930,8 +940,8 @@ a.
 non la persegua, punisca o riestradi a uno Stato terzo per un atto commesso
 prima dell’estradizione e per il quale questa non è stata concessa;
 
-b.53 non ne restringa la libertà personale per un altro motivo antecedente all’estradizione;
-c.54 non la deferisca a un tribunale d’eccezione; e
+b.54 non ne restringa la libertà personale per un altro motivo antecedente all’estradizione;
+c.55 non la deferisca a un tribunale d’eccezione; e
 d.
 
 a richiesta, trasmetta alle autorità svizzere una copia ufficialmente certificata
@@ -939,11 +949,11 @@ conforme della decisione che conchiude il procedimento penale.
 
 2 Le condizioni giusta il capoverso 1 lettere a e b decadono se:
 
-51
 52
 53
 54
 55
+56
 
 14
 
@@ -957,7 +967,7 @@ la persona estradata:
 1. benché resa edotta delle conseguenze e benché ne avesse la possibilità,
 non ha abbandonato il territorio dello Stato richiedente entro 45 giorni
 dalla liberazione condizionale o definitiva o, abbandonatolo, vi è ritornata, o
-2. vi è stata ricondotta da uno Stato terzo.55
+2. vi è stata ricondotta da uno Stato terzo.56
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
@@ -1036,7 +1046,7 @@ Fermo
 
 Gli stranieri possono essere fermati a scopo di estradizione in base a una domanda di
 un ufficio centrale nazionale dell’Interpol o del ministero di giustizia di uno Stato
-estero, o in base a una segnalazione internazionale in un sistema di ricerca dei delinquenti.56 L’articolo 52 capoversi 1 e 2 è applicabile per analogia.
+estero, o in base a una segnalazione internazionale in un sistema di ricerca dei delinquenti.57 L’articolo 52 capoversi 1 e 2 è applicabile per analogia.
 Art. 45
 
 Sequestro conservativo
@@ -1085,7 +1095,7 @@ Contenuto
 1 Le decisioni di cui all’articolo 47 contengono:
 
 a.
-56
+57
 
 16
 
@@ -1112,7 +1122,7 @@ l’indicazione del diritto di interporre reclamo secondo il capoverso 2 e di fa
 2 Contro queste decisioni è ammesso, entro dieci giorni dalla notificazione scritta
 
 dell’ordine di arresto, il reclamo alla Corte dei reclami penali del Tribunale penale
-federale. Gli articoli 214–219 della legge federale del 15 giugno 193457 sulla procedura penale sono applicabili per analogia.58
+federale. Gli articoli 214–219 della legge federale del 15 giugno 193458 sulla procedura penale sono applicabili per analogia.59
 Art. 49
 
 Esecuzione
@@ -1120,7 +1130,7 @@ Esecuzione
 1 Le decisioni di cui all’articolo 47 sono eseguite dalle autorità cantonali.
 2 L’ordine di arresto in vista d’estradizione non è eseguibile fin tanto che la persona
 
-perseguita si trova in carcere preventivo o espiatorio.59
+perseguita si trova in carcere preventivo o espiatorio.60
 3 Senza il consenso dell’Ufficio federale, la persona perseguita non può essere né
 
 messa in libertà né allontanata dalla Svizzera.
@@ -1131,7 +1141,7 @@ Scarcerazione
 1 Diciotto
 
 giorni dopo il fermo, l’Ufficio federale ordina la scarcerazione se la
-domanda d’estradizione e i relativi documenti a sostegno non gli sono pervenuti.60
+domanda d’estradizione e i relativi documenti a sostegno non gli sono pervenuti.61
 Per motivi speciali, il termine può essere prorogato fino a quaranta giorni.
 2 Se la persona perseguita è già incarcerata, il termine decorre dall’inizio del carcere
 
@@ -1142,7 +1152,7 @@ cedura qualora ciò sembri opportuno secondo le circostanze. La persona persegui
 può chiedere in ogni tempo d’essere scarcerata.
 4 Per altro, la scarcerazione è retta dagli articoli 53 a 60 della legge federale del
 
-15 giugno 1934 sulla procedura penale61, applicabile per analogia.
+15 giugno 1934 sulla procedura penale62, applicabile per analogia.
 Art. 51
 
 Prosecuzione della carcerazione e reincarcerazione
@@ -1154,11 +1164,11 @@ la durata della procedura.
 2 Se la persona perseguita è già stata messa in libertà, può essere ordinata la rein-
 
 carcerazione.
-57
 58
 59
 60
 61
+62
 
 RS 312.0
 Nuovo testo giusta il n. 13 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
@@ -1187,7 +1197,7 @@ d’estradizione, l’autorità cantonale accerta se la persona perseguita è id
 quella designata nella domanda. La informa sulle condizioni dell’estradizione e
 dell’estradizione semplificata, avvertendola del suo diritto di interporre ricorso e dei
 suoi diritti di designare un patrocinatore di sua scelta o di farsi patrocinare
-d’ufficio.62
+d’ufficio.63
 2 La persona perseguita è brevemente interrogata sulle sue condizioni personali,
 
 segnatamente sulla cittadinanza e sui rapporti con lo Stato richiedente, e su eventuali
@@ -1207,7 +1217,7 @@ trovava nel luogo di commissione, l’Ufficio federale procede ai chiarimenti ne
 
 comunicate allo Stato richiedente invitandolo a dichiarare entro breve termine se
 intende mantenere la domanda.
-Art. 5463
+Art. 5464
 
 Estradizione semplificata
 
@@ -1222,8 +1232,8 @@ zato la consegna.
 
 medesime condizioni. Lo Stato richiedente dev’esserne reso attento.
 
-62
 63
+64
 
 18
 
@@ -1245,7 +1255,7 @@ Competenza
 
 consegna degli oggetti e dei beni sequestrati dopo che alla persona perseguita e alla
 terza persona che si oppone alla consegna degli oggetti e dei beni è stato accordato
-un termine adeguato per esprimersi in merito.64
+un termine adeguato per esprimersi in merito.65
 2 Se la persona perseguita fa valere d’essere ricercata per un reato politico o se
 
 nell’istruzione appaiono seri motivi per concludere al carattere politico dell’atto, la
@@ -1293,7 +1303,7 @@ Sospensione. Consegna temporanea
 seguito in Svizzera per un altro reato o debba scontarvi una sanzione restrittiva della
 libertà.
 
-64
+65
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
@@ -1316,7 +1326,7 @@ lo Stato richiedente abbia garantito di tener incarcerata la persona perseguita
 durante il soggiorno sul suo territorio e di riconsegnarla indipendentemente
 dalla sua cittadinanza.
 
-Art. 5965
+Art. 5966
 
 Consegna di oggetti e beni
 
@@ -1378,7 +1388,7 @@ consegna allo Stato richiedente viene rimandata fino a quando la situazione giur
 sia chiarita. Gli oggetti o i beni litigiosi possono essere consegnati all’avente diritto
 solo se:
 
-65
+66
 
 20
 
@@ -1407,8 +1417,8 @@ persona perseguita.
 8 Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 lettera b che
 
 spettano alla Svizzera in esecuzione di un accordo di ripartizione in applicazione
-della legge federale del 19 marzo 200466 sulla ripartizione dei valori patrimoniali
-confiscati.67
+della legge federale del 19 marzo 200467 sulla ripartizione dei valori patrimoniali
+confiscati.68
 Art. 60
 
 Diritti di pegno fiscali
@@ -1451,11 +1461,11 @@ Principio
 
 atti processuali e altri atti ufficiali ammessi dal diritto svizzero, in quanto sembrino
 
-66
 67
+68
 
 RS 312.4
-Introdotto dal n. 2 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+Introdotto dal n. 2 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
 patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 
 21
@@ -1465,7 +1475,7 @@ patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 Assistenza giudiziaria
 
 necessari all’estero per un procedimento in materia penale o servano a reperire il
-corpo del reato.68
+corpo del reato.69
 2 Entrano in linea di conto come provvedimenti d’assistenza segnatamente:
 
 a.
@@ -1483,7 +1493,7 @@ la consegna di inserti e documenti;
 
 d.
 
-la consegna di oggetti o beni da confiscare o da restituire agli aventi diritto.69
+la consegna di oggetti o beni da confiscare o da restituire agli aventi diritto.70
 
 3 Sono procedimenti in materia penale segnatamente:
 
@@ -1501,7 +1511,7 @@ l’esecuzione di sentenze penali e la grazia;
 
 d.
 
-la riparazione per il carcere ingiustificatamente sofferto.70
+la riparazione per il carcere ingiustificatamente sofferto.71
 
 4 L’assistenza può essere concessa anche alla Corte europea dei diritti dell’uomo e
 
@@ -1520,7 +1530,7 @@ che l’atto perseguito all’estero denota gli elementi obiettivi di una fattis
 2 A discarico della persona perseguìta, tali provvedimenti sono parimente ammissi-
 
 bili se l’atto perseguito all’estero è impunibile in Svizzera.
-Art. 6571
+Art. 6572
 
 Applicazione del diritto straniero
 
@@ -1528,10 +1538,10 @@ Applicazione del diritto straniero
 
 a.
 
-68
 69
 70
 71
+72
 
 22
 
@@ -1563,7 +1573,7 @@ alle persone coinvolte.
 3 La deposizione può anche essere rifiutata se ciò sia previsto dal diritto dello Stato
 
 richiedente o se, giusta il diritto di questo Stato o dello Stato in cui abita il deponente, il fatto di deporre può implicare sanzioni penali o disciplinari.
-Art. 65a72
+Art. 65a73
 
 Presenza di partecipanti al processo all’estero
 
@@ -1580,7 +1590,7 @@ siano portati a loro conoscenza prima che l’autorità competente abbia deciso 
 concessione e la portata dell’assistenza.
 Art. 66
 
-Ne bis in idem73
+Ne bis in idem74
 
 1 L’assistenza può essere negata se la persona perseguita dimora in Svizzera e quivi è
 
@@ -1589,9 +1599,9 @@ già in corso un procedimento penale per il fatto cui si riferisce la domanda.
 
 giudiziaria può essere tuttavia concessa qualora il procedimento
 all’estero non sia diretto esclusivamente contro la persona perseguita che dimora in
-Svizzera o qualora il disbrigo della domanda serva a sua discolpa.74
+Svizzera o qualora il disbrigo della domanda serva a sua discolpa.75
 
-Art. 6775
+Art. 6776
 
 Principio della specialità
 
@@ -1603,10 +1613,10 @@ nello Stato richiedente né a scopo d’indagine né come mezzi di prova in proc
 necessario se:
 a.
 
-72
 73
 74
 75
+76
 
 il fatto cui si riferisce la domanda costituisce un’altra fattispecie penale per la
 quale l’assistenza giudiziaria è ammissibile, o
@@ -1633,7 +1643,7 @@ il procedimento penale estero è diretto contro un’altra persona che ha partec
 3 L’autorizzazione a presenziare ad operazioni d’assistenza giudiziaria e a consultare
 
 gli atti è subordinata alla stessa condizione (art. 65a cpv. 1).
-Art. 67a76
+Art. 67a77
 
 Trasmissione spontanea di mezzi di prova e di informazioni
 
@@ -1686,7 +1696,7 @@ Notificazione di citazioni. Salvacondotto
 a ottemperarvi.
 2 Le citazioni che contengono comminatorie coercitive non sono notificate.
 
-76
+77
 
 24
 
@@ -1714,7 +1724,7 @@ scopo d’indagini se le è accordato un salvacondotto ed è garantito ch’essa
 tanto se vi acconsentono per scritto. Il consenso non è richiesto se la consegna è
 necessaria per la trattazione di una domanda svizzera d’assistenza o per un confronto
 all’estero con altre persone.
-Art. 7177
+Art. 7178
 Art. 72
 
 Mantenimento della carcerazione
@@ -1743,7 +1753,7 @@ citazione.
 
 più tardi però tre giorni dopo essere stata congedata dall’autorità che l’ha citata.
 
-77
+78
 
 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
 
@@ -1753,7 +1763,7 @@ Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
 
 Assistenza giudiziaria
 
-Art. 7478
+Art. 7479
 
 Consegna di mezzi di prova
 
@@ -1771,7 +1781,7 @@ Stato richiedente ne garantisce la restituzione gratuita dopo la chiusura del su
 necessari per un procedimento penale pendente in Svizzera.
 4 I diritti di pegno fiscali sono retti dall’articolo 60.
 
-Art. 74a79
+Art. 74a80
 
 Consegna a scopo di confisca o di restituzione
 
@@ -1799,6 +1809,11 @@ ricompensare l’autore di un reato e il valore di rimpiazzo.
 decisione passata in giudicato ed esecutiva dello Stato richiedente.
 4 Gli oggetti o i beni possono tuttavia essere trattenuti in Svizzera se:
 
+79
+80
+
+26
+
 a.
 
 il danneggiato cui devono essere restituiti dimora abitualmente in Svizzera;
@@ -1819,15 +1834,6 @@ d.
 gli oggetti o i beni sono necessari per un procedimento penale pendente in
 Svizzera o sono suscettibili di essere confiscati in Svizzera.
 
-5 Se un avente diritto fa valere pretese su oggetti o beni giusta il capoverso 4, la loro
-
-consegna allo Stato richiedente viene rimandata fino a quando la situazione giuridica
-
-78
-79
-
-26
-
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
 Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
@@ -1837,6 +1843,9 @@ Assistenza internazionale in materia penale – LF
 
 351.1
 
+5 Se un avente diritto fa valere pretese su oggetti o beni giusta il capoverso 4, la loro
+
+consegna allo Stato richiedente viene rimandata fino a quando la situazione giuridica
 sia chiarita. Gli oggetti o i beni litigiosi possono essere consegnati all’avente diritto
 solo se:
 a.
@@ -1856,7 +1865,7 @@ svizzera.
 7 Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 che spettano alla
 
 Svizzera in esecuzione di un accordo di ripartizione in applicazione della legge
-federale del 19 marzo 200480 sulla ripartizione dei valori patrimoniali confiscati.81
+federale del 19 marzo 200481 sulla ripartizione dei valori patrimoniali confiscati.82
 
 Capitolo 2: Procedura
 Sezione 1: Domande d’assistenza
@@ -1873,20 +1882,35 @@ prescrizioni dello Stato richiedente sono di spettanza delle parti, anche a doma
 delle parti legittimate a tal fine.
 3 L’Ufficio federale presenta la domanda se l’assistenza è necessaria fuori di un
 
-procedimento penale.82
-Art. 75a83
+procedimento penale.83
+Art. 75a84
 
 Domande della polizia
 
 1 Gli organi supremi di polizia federali e cantonali possono, in proprio nome, presen-
 
 tare domande secondo l’articolo 63 e dar seguito a quelle di autorità estere.
-2 Sono escluse le domande:
 
-80
 81
 82
 83
+84
+
+RS 312.4
+Introdotto dal n. 2 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+
+27
+
+351.1
+
+Assistenza giudiziaria
+
+2 Sono escluse le domande:
 
 a.
 
@@ -1902,19 +1926,7 @@ c.
 
 per la consegna di decisioni o inserti penali.
 
-RS 312.4
-Introdotto dal n. 2 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
-Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
-Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
-
-27
-
-351.1
 Art. 76
-
-Assistenza giudiziaria
 
 Contenuto e documenti a sostegno
 
@@ -1936,16 +1948,16 @@ conferma che questi provvedimenti sono ammissibili nello Stato richiedente.
 
 Art. 77
 
-Iter84
+Iter85
 
 1 Le domande estere sono indirizzate all’autorità cantonale competente per il tramite
 
 dell’Ufficio federale.
 2 Le domande d’informazioni concernenti il casellario giudiziale o d’accertamento
 
-d’identità di una persona sono indirizzate all’Ufficio federale85.
+d’identità di una persona sono indirizzate all’Ufficio federale86.
 
-Sezione 2:86 Disbrigo della domanda
+Sezione 2:87 Disbrigo della domanda
 Art. 78
 
 Accettazione e trasmissione
@@ -1960,20 +1972,7 @@ manifestamente inammissibile.
 3 Se necessario, l’Ufficio federale rinvia la domanda allo Stato richiedente a scopo di
 
 modifica o completamento.
-4 L’accettazione e la trasmissione della domanda all’autorità competente non posso-
 
-no essere impugnate.
-5 Sono fatte salve le disposizioni procedurali giusta l’articolo 18.
-
-Art. 79
-
-Deferimento dell’esecuzione
-
-1 Se il disbrigo della domanda esige indagini in più Cantoni o se essa concerne anche
-
-un’autorità federale, l’Ufficio federale può affidarne l’esecuzione a un’unica autorità.
-Gli articoli 352–355 del Codice penale87 sono applicabili per analogia.
-84
 85
 86
 87
@@ -1986,12 +1985,24 @@ La designazione dell’unità amministrativa è stata adattata giusta l’art. 4
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 114 130; FF 1995 III 1).
-RS 311.0
 
 Assistenza internazionale in materia penale – LF
 
 351.1
 
+4 L’accettazione e la trasmissione della domanda all’autorità competente non posso-
+
+no essere impugnate.
+5 Sono fatte salve le disposizioni procedurali giusta l’articolo 18.
+
+Art. 79
+
+Deferimento dell’esecuzione
+
+1 Se il disbrigo della domanda esige indagini in più Cantoni o se essa concerne anche
+
+un’autorità federale, l’Ufficio federale può affidarne l’esecuzione a un’unica autorità.
+Gli articoli 352–355 del Codice penale88 sono applicabili per analogia.
 2 L’Ufficio federale può deferire l’esecuzione parziale o totale della domanda all’au-
 
 torità federale che sarebbe competente a reprimere se il reato fosse stato commesso
@@ -2046,6 +2057,16 @@ Partecipazione al procedimento ed esame degli atti
 1 Gli aventi diritto possono partecipare al procedimento ed esaminare gli atti sempre-
 
 ché ciò sia necessario alla tutela dei loro interessi.
+88
+
+RS 311.0
+
+29
+
+351.1
+
+Assistenza giudiziaria
+
 2 I diritti giusta il capoverso 1 possono essere limitati soltanto nei seguenti casi:
 
 a.
@@ -2072,12 +2093,6 @@ nell’interesse di un procedimento svizzero.
 3 Il diniego d’esame o di partecipazione al procedimento dev’essere ristretto agli atti
 
 e operazioni soggetti a segreto.
-29
-
-351.1
-
-Assistenza giudiziaria
-
 Art. 80c
 
 Esecuzione semplificata
@@ -2099,12 +2114,17 @@ L’autorità d’esecuzione, qualora ritenga ultimato il disbrigo parziale o to
 domanda, emana una decisione motivata concernente la concessione e la portata
 dell’assistenza giudiziaria.
 
-Sezione 3:88 Ricorso
+Sezione 3:89 Ricorso
 Art. 80e
 
 Ricorso contro le decisioni dell’autorità cantonale d’esecuzione
 
 Sono impugnabili con ricorso:
+
+89
+
+30
+
 a.
 
 la decisione finale congiuntamente a tutte le decisioni incidentali anteriori;
@@ -2115,7 +2135,14 @@ le decisioni incidentali anteriori alla decisione finale che producono un pregiu
 1. mediante il sequestro di beni e valori, o
 2. mediante la presenza di persone che partecipano al processo all’estero.
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+
+Assistenza internazionale in materia penale – LF
+
 Art. 80f
+
+351.1
 
 Ricorso contro le decisioni dell’autorità cantonale di ultima istanza
 
@@ -2135,17 +2162,6 @@ Ricorso contro le decisioni dell’autorità federale d’esecuzione
 
 procedura d’assistenza giudiziaria è ammissibile, congiuntamente alle decisioni
 incidentali anteriori, il ricorso di diritto amministrativo al Tribunale federale.
-88
-
-30
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
-
-Assistenza internazionale in materia penale – LF
-
-351.1
-
 2 La decisione incidentale anteriore alla decisione finale è impugnabile separata-
 
 mente mediante ricorso di diritto amministrativo in caso di pregiudizio immediato e
@@ -2189,6 +2205,13 @@ Termine di ricorso
 
 Il termine di ricorso contro la decisione finale è di trenta giorni o, se si tratta di una
 decisione incidentale, di dieci giorni dalla comunicazione per scritto della decisione.
+
+31
+
+351.1
+
+Assistenza giudiziaria
+
 Art. 80l
 
 Effetto sospensivo
@@ -2205,13 +2228,7 @@ tiva.
 incidentale di cui al capoverso 2 se l’avente diritto rende verosimile un pregiudizio
 immediato e irreparabile ai sensi dell’articolo 80e lettera b.
 
-31
-
-351.1
-
-Assistenza giudiziaria
-
-Sezione 4:89 Disposizioni speciali
+Sezione 4:90 Disposizioni speciali
 Art. 80m
 
 Notificazione di decisioni
@@ -2236,7 +2253,7 @@ Diritto d’informazione
 1 Il detentore di documenti ha il diritto d’informare il suo mandante dell’esistenza di
 
 una domanda e di tutti i fatti a essa connessi, se l’autorità competente non l’ha esplicitamente vietato, a titolo eccezionale, comminandogli le sanzioni penali di cui
-all’articolo 292 del Codice penale90.
+all’articolo 292 del Codice penale91.
 2 Se entra nel merito di un procedimento pendente, l’avente diritto non può più
 
 impugnare le precedenti decisioni finali passate in giudicato.
@@ -2254,7 +2271,20 @@ giudicati.
 3 L’Ufficio federale assegna allo Stato richiedente un termine congruo per la risposta. Scaduto infruttuosamente tale termine, la domanda d’assistenza giudiziaria viene
 esaminata sulla base dello stato degli atti.
 
+90
+91
+
+32
+
+Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+RS 311.0
+
+Assistenza internazionale in materia penale – LF
+
 Art. 80p
+
+351.1
 
 Oneri subordinati ad accettazione
 
@@ -2267,20 +2297,6 @@ inerente alla concessione e alla portata dell’assistenza giudiziaria sia passa
 giudicato, fissandogli un termine congruo per dichiararne l’accettazione o il rifiuto.
 Scaduto inutilizzato tale termine, l’assistenza giudiziaria può essere concessa sui
 punti non subordinati ad alcun onere.
-
-89
-90
-
-32
-
-Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
-RS 311.0
-
-Assistenza internazionale in materia penale – LF
-
-351.1
-
 3 L’Ufficio federale esamina se la risposta dello Stato richiedente soddisfa gli oneri
 richiesti.
 4 La decisione dell’Ufficio federale può essere impugnata entro dieci giorni dalla sua
@@ -2300,7 +2316,7 @@ b.
 
 la consegna di oggetti e di beni a scopo di restituzione agli aventi diritto.
 
-Art. 81 a 8491
+Art. 81 a 8492
 
 Parte quarta: Perseguimento penale in via sostitutiva
 Capitolo 1: Condizioni
@@ -2312,6 +2328,9 @@ Principio
 1 A domanda e in sostituzione dello Stato in cui il reato è stato commesso la Svizzera
 
 può procedere penalmente per un reato commesso all’estero se:
+
+92
+
 a.
 
 l’estradizione è inammissibile;
@@ -2326,27 +2345,7 @@ c.
 in Svizzera, non procederà ulteriormente per lo stesso fatto contro la persona
 perseguita.
 
-2 Il perseguimento penale di uno straniero dimorante abitualmente in Svizzera può
-
-essere assunto anche se l’estradizione non si giustifica e l’assunzione del perseguimento sembra opportuna riguardo alle condizioni personali e al reinserimento sociale
-di costui.
-3 Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato
-
-sottostà alla giurisdizione svizzera.92
-Art. 86
-
-Diritto applicabile
-
-1 Il reato è giudicato secondo il diritto svizzero, come se fosse stato commesso in
-
-Svizzera.
-
-91
-92
-
 Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
 
 33
 
@@ -2354,6 +2353,20 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 
 Assistenza giudiziaria
 
+2 Il perseguimento penale di uno straniero dimorante abitualmente in Svizzera può
+
+essere assunto anche se l’estradizione non si giustifica e l’assunzione del perseguimento sembra opportuna riguardo alle condizioni personali e al reinserimento sociale
+di costui.
+3 Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato
+
+sottostà alla giurisdizione svizzera.93
+Art. 86
+
+Diritto applicabile
+
+1 Il reato è giudicato secondo il diritto svizzero, come se fosse stato commesso in
+
+Svizzera.
 2 Se più favorevole, è applicabile il diritto straniero. Il giudice può infliggere soltanto
 
 le sanzioni previste dal diritto svizzero.
@@ -2364,7 +2377,7 @@ Art. 87
 Foro
 
 Se non già altrimenti costituito, il foro svizzero è stabilito giusta l’articolo 348 del
-Codice penale svizzero93.
+Codice penale svizzero94.
 
 Sezione 2: Delega all’estero
 Art. 88
@@ -2390,6 +2403,12 @@ Effetti
 1 Se uno Stato estero assume il perseguimento penale, le autorità svizzere non pos-
 
 sono prendere altri provvedimenti per lo stesso reato contro la persona perseguita:
+
+93
+94
+
+34
+
 a.
 
 fintanto che lo Stato richiesto non abbia comunicato di non essere in grado di
@@ -2398,6 +2417,14 @@ portare a termine il procedimento, o
 b.
 
 se, in base a una decisione presa in questo Stato, sono adempiute le condizioni di cui all’articolo 5 lettera a o b.
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+RS 311.0
+
+Assistenza internazionale in materia penale – LF
+
+351.1
 
 2 La prescrizione secondo il diritto svizzero è sospesa per tutta la durata del proce-
 
@@ -2413,17 +2440,7 @@ Art. 90
 Documenti a sostegno
 
 Oltre ai documenti di cui all’articolo 28 capoverso 3, la domanda dev’essere corredata dell’inserto penale e degli eventuali elementi di prova.
-93
-
-34
-
-RS 311.0
-
-Assistenza internazionale in materia penale – LF
-
 Art. 91
-
-351.1
 
 Decisione sulla domanda
 
@@ -2452,10 +2469,23 @@ Spese
 procedimento in Svizzera e riscosse. Esse non sono rimborsate allo Stato richiedente.
 2 I Cantoni dispongono circa il ricavo delle multe e, fatta salva l’applicazione della
 
-legge federale del 19 marzo 200494 sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.95
+legge federale del 19 marzo 200495 sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.96
 3 Lo Stato richiesto, se assume il perseguimento, è informato delle spese procedurali
 
 occorse in Svizzera fino a tale momento. Queste spese non sono ripetute.
+
+95
+96
+
+RS 312.4
+Nuovo testo giusta il n. 2 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+
+35
+
+351.1
+
+Assistenza giudiziaria
 
 Parte quinta: Esecuzione di decisioni penali
 Capitolo 1: Condizioni
@@ -2467,10 +2497,6 @@ Principio
 1 Le decisioni penali definitive e esecutive di uno Stato estero possono a sua doman-
 
 da essere eseguite se:
-
-94
-95
-
 a.
 
 il condannato dimora abitualmente in Svizzera o deve rispondervi di un grave reato;
@@ -2484,21 +2510,12 @@ c.
 
 l’esecuzione sembra opportuna in Svizzera, segnatamente per un motivo
 menzionato nell’articolo 85 capoversi 1 e 2, o esclusa nello Stato richiedente.
-RS 312.4
-Nuovo testo giusta il n. 2 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
-
-35
-
-351.1
-
-Assistenza giudiziaria
 
 2 Le sanzioni inflitte all’estero vengono eseguite in quanto non eccedano il massimo
 
 previsto dal diritto svizzero per un reato dello stesso genere. Le sanzioni che non
 raggiungono il minimo previsto dal diritto svizzero possono essere eseguite.
-3 ...96
+3 ...97
 4 Se lo Stato richiedente concede la reciprocità, le multe, come anche le spese dei
 
 procedimenti di cui all’articolo 63, possono essere riscosse anche se il condannato
@@ -2534,8 +2551,18 @@ Rifiuto dell’esecuzione
 Il giudice rifiuta totalmente o parzialmente l’esecuzione se:
 a.
 
+97
+
+36
+
 per altri reati, il condannato è incorso in Svizzera in una sanzione restrittiva
 della libertà o l’esecuzione richiesta importasse manifestamente una punizione più severa di quella che sarebbe inflitta in Svizzera per insieme dei reati, o
+
+Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
+
+Assistenza internazionale in materia penale – LF
+
+351.1
 
 b.
 
@@ -2559,17 +2586,7 @@ Effetti dell’assunzione
 
 Se la Svizzera assume l’esecuzione, nessun procedimento penale per lo stesso reato
 può essere aperto o continuato in Svizzera contro il condannato.
-96
-
-36
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 114; FF 1995 III 1).
-
-Assistenza internazionale in materia penale – LF
-
 Art. 99
-
-351.1
 
 Utilizzazione di stabilimenti svizzeri da parte estera
 
@@ -2605,12 +2622,26 @@ b.
 la delega dell’esecuzione consente verosimilmente un miglior reinserimento
 sociale del condannato o la Svizzera non può ottenerne l’estradizione.
 
+37
+
+351.1
+
+Assistenza giudiziaria
+
 Art. 101
 
 Condizioni della consegna
 
-Il condannato incarcerato in Svizzera può essere consegnato per l’esecuzione secondo l’articolo 100 soltanto se vi acconsente e se vi è motivo di credere che lo Stato
-richiesto osserverà le condizioni stabilite dall’Ufficio federale.
+1 Il
+
+condannato incarcerato in Svizzera può essere consegnato per l’esecuzione
+secondo l’articolo 100 soltanto se vi acconsente e se vi è motivo di credere che lo
+Stato richiesto osserverà le condizioni stabilite dall’Ufficio federale.
+
+2 Se un accordo internazionale ratificato dalla Svizzera lo prevede, il condannato può
+
+essere consegnato senza il suo consenso. In questo caso, le condizioni e gli effetti
+della consegna sono retti esclusivamente dall’accordo.98
 Art. 102
 
 Effetti della delega
@@ -2621,12 +2652,6 @@ si astiene dall’esecuzione fintanto che lo Stato richiesto non abbia comunicat
 portarla a termine.
 2 Il condannato può essere incarcerato per cautelare il suo trasferimento.
 3 L’articolo 89 capoversi 2 e 3 si applica per analogia.
-
-37
-
-351.1
-
-Assistenza giudiziaria
 
 Capitolo 2: Procedura
 Sezione 1: Domanda
@@ -2662,13 +2687,23 @@ questa autorità e ne informa lo Stato richiedente. L’articolo 91 capoverso 4 
 
 quella prevista dal diritto svizzero, a domanda dello Stato richiedente in luogo
 dell’esecuzione può essere assunto il perseguimento penale.
+98
+
+38
+
+Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004
+(RU 2004 4161 4162; FF 2002 3864).
+
+Assistenza internazionale in materia penale – LF
+
+351.1
 
 Sezione 2: Procedura d’exequatur
 Art. 105
 
 Giudice competente
 
-Il giudice competente secondo l’articolo 348 del Codice penale svizzero97 informa il
+Il giudice competente secondo l’articolo 348 del Codice penale svizzero99 informa il
 condannato sulla procedura, lo sente sull’affare in presenza del patrocinatore e
 decide dell’esecuzione.
 Art. 106
@@ -2684,16 +2719,6 @@ le disposizioni necessarie per l’esecuzione.
 3 La decisione è emessa in forma di sentenza motivata. Il diritto cantonale prevede
 
 un rimedio giuridico.
-
-97
-
-38
-
-RS 311.0
-
-Assistenza internazionale in materia penale – LF
-
-351.1
 
 Sezione 3: Esecuzione
 Art. 107
@@ -2719,14 +2744,26 @@ Art. 109
 
 Abrogazione e modificazione del diritto in vigore
 
-1 La legge federale del 22 gennaio 189298 sull’estradizione agli Stati stranieri è abro-
+1 La legge federale del 22 gennaio 1892100 sull’estradizione agli Stati stranieri è
 
-gata.
+abrogata.
+
+99
+100
+
+RS 311.0
+[CS 3 481]
+
+39
+
+351.1
 2
 
 a.
 
-Il Codice penale svizzero99 è modificato come segue:
+Assistenza giudiziaria
+
+Il Codice penale svizzero101 è modificato come segue:
 
 Art. 75bis
 ...
@@ -2734,39 +2771,21 @@ Disposizione transitoria
 ...
 b.
 
-I testi corrispondenti sono inseriti nel Codice penale militare100 come articolo
+I testi corrispondenti sono inseriti nel Codice penale militare102 come articolo
 56bis e come disposizione transitoria.
 
-3 La legge federale sull’organizzazione giudiziaria101 è modificata come segue:
+3 La legge federale sull’organizzazione giudiziaria103 è modificata come segue:
 
-Art. 100 lett. f102
+Art. 100 lett. f104
 ...
-
-98
-99
-100
-101
-102
-
-[CS 3 481]
-RS 311.0. Le modificazioni qui appresso sono inserite nel testo menzionato.
-RS 321.0
-RS 173.110
-Questa disposizione ha ora un nuovo testo.
-
-39
-
-351.1
 Art. 110
-
-Assistenza giudiziaria
 
 Disposizioni transitorie
 
 1 I procedimenti d’estradizione pendenti al momento dell’entrata in vigore della pre-
 
 sente legge sono ultimati secondo le disposizioni procedurali della legge federale del
-22 gennaio 1892103 sull’estradizione agli Stati stranieri.
+22 gennaio 1892105 sull’estradizione agli Stati stranieri.
 2 Il perseguimento penale e l’esecuzione di decisioni penali giusta le parti quarta e
 
 quinta possono essere assunti soltanto se il reato cui si riferisce la domanda è stato
@@ -2774,14 +2793,40 @@ commesso dopo l’entrata in vigore della presente legge.
 3 Il Consiglio federale può dar seguito a una domanda di estradizione o d’altra assi-
 
 stenza a cagione di reati imprescrittibili giusta gli articoli 75bis del Codice penale
-svizzero104 o 56bis del Codice penale militare105 anche se l’azione penale o la pena
+svizzero106 o 56bis del Codice penale militare107 anche se l’azione penale o la pena
 erano già prescritte all’entrata in vigore di queste disposizioni.
-Art. 110a106
+Art. 110a108
 
 Disposizione transitoria relativa alla modifica del 4 ottobre 1996
 
 Le disposizioni della presente legge nel tenore modificato il 4 ottobre 1996 si applicano a tutte le procedure pendenti al momento dell’entrata in vigore.
+
+101
+102
+103
+104
+105
+106
+107
+108
+
+40
+
+RS 311.0. Le modificazioni qui appresso sono inserite nel testo menzionato.
+RS 321.0
+RS 173.110
+Questa disposizione ha ora un nuovo testo.
+[CS 3 481]
+RS 311.0
+RS 321.0
+Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 114 130; FF 1995 III 1).
+
+Assistenza internazionale in materia penale – LF
+
 Art. 111
+
+351.1
 
 Esecuzione
 
@@ -2797,18 +2842,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1983107
+Data dell’entrata in vigore: 1° gennaio 1983109
 
-103
-104
-105
-106
+109
 
-[CS 3 481]
-RS 311.0
-RS 321.0
-Introdotto dal dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 114 130; FF 1995 III 1).
-107 DCF del 24 feb. 1982 (RU 1982 877).
+DCF del 24 feb. 1982 (RU 1982 877).
 
-40
+41
+
+351.1
+
+42
+
+Assistenza giudiziaria
