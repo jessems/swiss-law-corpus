@@ -1,0 +1,216 @@
+---
+jurisdiction: "FR"
+number: "741.83"
+title: "Beschluss über den Unterhalt, die Instandsetzung und die Erneuerung von Über- und Unterführungen von Nationalstrassen"
+lang: "de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/18458/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4318"
+format: "pdf"
+---
+
+741.83
+Beschluss über den Unterhalt, die Instandsetzung und die
+Erneuerung von Über- und Unterführungen von
+Nationalstrassen
+vom 05.06.1979 (Fassung in Kraft getreten am 01.01.2003)
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf das Bundesgesetz vom 8. März 1960 über die Nationalstrassen;
+gestützt auf die Vollziehungsverordnung vom 24. März 1964 zum Bundesgesetz über die Nationalstrassen;
+gestützt auf das Muster-Pflichtenheft für die Überwachung und den Unterhalt der Kunstbauten von National- und Hauptstrassen, März 1979, des Bundesamtes für Strassenbau;
+gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen;
+gestützt auf das Strassengesetz vom 15. Dezember 1967;
+gestützt auf das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen;
+in Erwägung:
+Nach Artikel 1 des Ausführungsgesetzes zum Bundesgesetz über die Nationalstrassen sind die auf Kantonsgebiet liegenden Nationalstrassen öffentliche Sachen des Kantons. Ferner gehören nach Artikel 3 Bst. b die Kunstbauten mit Über- und Unterführungen, welche beim Bau der Nationalstrassen
+erforderlich werden, je nach ihrer Ausbauform und entsprechend den Erfordernissen, zu den Nationalstrassen; ausgenommen sind die Fahrbahn des
+andern Verkehrsweges, Leitungen und ähnliche Anlagen. Nach Artikel 76
+Abs. 1 Bst. b geht bei Kreuzungen auf unterschiedlicher Höhe der Unterhalt
+des Werkes zu Lasten der höher klassierten Strasse. Der Unterhalt der übrigen Kreuzungsteile belastet die Strassen, deren integrierenden Bestandteil
+sie bilden.
+Die Aufgaben des Staates und der Strasseneigentümer, welche die Über- und
+Unterführungen von Nationalstrassen benützen, sind daher genau zu bestim men.
+Auf Antrag der Baudirektion,
+
+beschliesst:
+1
+
+Über- und Unterführungen von Nationalstrassen – B
+
+741.83
+
+Art. 1
+1
+Dieser Beschluss bestimmt die Unterhalts- und Instandsetzungspflicht des
+Staates Freiburg als Eigentümer der Über- und Unterführungen von Nationalstrassen wie auch der andern Strasseneigentümer, welche diese Übergänge benützen (hienach: Kreuzungsstrassen).
+2
+Die Übergänge für Fussgänger oder für die Landwirtschaft werden ebenfalls durch diesen Beschluss geregelt und entsprechen den hienach bezeich neten «Kreuzungsstrassen».
+Art. 2
+1
+Die Über- und Unterführungen einer Nationalstrasse sind innerhalb der öffentlichen Sachen der Nationalstrasse liegende Teile von darüber oder dar unter verlaufenden Kreuzungsstrassen.
+2
+Die Über- und Unterführungen umfassen ein Bauwerk (Brücke, Fussgängersteg, Übergang, usw.) und den dazugehörenden Strassenteil (Teile zwischen den Grenzen der öffentlichen Sachen der Nationalstrasse und dem
+Bauwerk).
+3
+Die Anlagen in, über oder unter den Über- und Unterführungen, welche
+vom Eigentümer der Kreuzungsstrasse oder von Dritten erstellt wurden (wie
+Leitungen, Signalisation, Beleuchtung), werden nicht durch diesen Beschluss geregelt; nach dem Gesetz über die öffentlichen Sachen sind sie Gegenstand einer widerruflichen Bewilligung, die von der Raumplanungs-,
+Umwelt- und Baudirektion mit den zu befolgenden Bedingungen erteilt
+wird.
+4
+Diesem Beschluss ist ein Schema über die Begriffe beigelegt (Anhang 1).
+Art. 3
+1
+Der Staat gewährleistet:
+a) die Aufsicht, den Unterhalt, die Instandsetzung und die Erneuerung
+der Über- und Unterführungen, inbegriffen ihre Isolation und die Teile
+wie Flügelmauern und Übergangsplatten, selbst wenn sie ausserhalb
+der öffentlichen Sachen der Nationalstrasse liegen. Der Oberbau der
+Kreuzungsstrasse nach der SNV-Norm 640302 (hauptsächlich die Fundationsschicht, der Belag und die Banketten) gehört nicht zu den Bauwerken;
+b) die Reinigungsarbeiten von Böschungen und Grünzonen innerhalb der
+Zäune der Nationalstrasse, den Unterhalt und die Erneuerung dieser
+Zäune.
+2
+Es bleibt der Fall vorbehalten, dass die Beibehaltung einer Über- oder Un terführung nicht mehr gerechtfertigt ist.
+2
+
+Über- und Unterführungen von Nationalstrassen – B
+
+741.83
+
+Art. 4
+1
+Die Eigentümer der Kreuzungsstrassen haben folgende Aufgaben:
+a) für die Überführungen: Unterhalt, Instandsetzung und Erneuerung des
+dazugehörenden Strassenteils und des Belags der Fahrbahn, der Trottoirs und der Banketten wie auch der inneren Randabschlüsse auf dem
+Bauwerk;
+b) für die Unterführungen: Unterhalt, Instandsetzung und Erneuerung der
+Kreuzungsstrasse, inbegriffen die unter dem Bauwerk verlaufende
+Strecke;
+c) die Reinigungsarbeiten an Kreuzungsstrassen, und zwar das Reinigen
+der Fahrbahn, der Trottoirs und der Kanalisationen, den Unterhalt der
+Böschungen und Grünzonen bis zur Umzäunung der Nationalstrasse
+wie auch das Reinigen der Brüstungsmauern und Geländer bei den
+Kreuzungsstrassen an der Überführung;
+d) den Winterdienst der Kreuzungsstrassen.
+Art. 5
+1
+Die Instandsetzungs- und Erneuerungsarbeiten nach Artikel 4 können nur
+im Einverständnis mit dem Staat begonnen werden, welcher prüft, ob sie
+dem betroffenen Bauwerk schaden.
+2
+Müssen Isolationsarbeiten an einer Überführung und Belagsarbeiten an der
+Kreuzungsstrasse ausgeführt werden, haben der Staat und der Eigentümer
+der Kreuzungsstrasse ihre Aufgaben so zu koordinieren, dass namentlich jeder rechtzeitig über die erforderlichen finanziellen Mittel verfügt. Ohne ge genteilige Vereinbarung werden diese Arbeiten unter Leitung der staatlichen
+Organe durchgeführt.
+Art. 6
+1
+Der Eigentümer einer Kreuzungsstrasse in Überführungen hat alle erforderlichen Massnahmen zu treffen, damit kein Splitt, kein Schnee oder andere Abfälle auf die Nationalstrasse oder deren Böschungen geworfen werden;
+zu diesem Zwecke erteilt er den Angestellten des Reinigungs- und Winter dienstes verbindliche Weisungen.
+Art. 7
+1
+Führt der Eigentümer der Kreuzungsstrasse die in Artikel 4, 5 und 6 dieses
+Beschlusses vorgesehenen Aufgaben nicht aus, so lässt der Staat Artikel 80
+des Strassengesetzes vom 15. Dezember 1967 anwenden.
+
+3
+
+Über- und Unterführungen von Nationalstrassen – B
+
+741.83
+
+Art. 8
+1
+Wird das Bauwerk einer Über- oder Unterführung beschädigt oder widerrechtlich oder missbräuchlich benützt, so hat der Eigentümer der Kreu zungsstrasse den Staat darüber unverzüglich zu benachrichtigen.
+2
+Der Staat und der Eigentümer einer Kreuzungsstrasse leisten sich Hilfe,
+um den Urheber von Schäden an einer Über- oder Unterführung zu ermit teln.
+Art. 9
+1
+Der Staat und der Eigentümer einer Kreuzungsstrasse können ausnahmsweise durch schriftliche Vereinbarung von den genannten Bestimmungen
+abweichen, wenn dies aus technischen Gründen erforderlich ist.
+Art. 10
+1
+Die Raumplanungs-, Umwelt- und Baudirektion ist dafür besorgt, dass den
+Eigentümern der Kreuzungsstrassen dieser Beschluss mit der Liste und der
+Bezeichnung der fraglichen Kreuzungen übergeben wird.
+Art. 11
+1
+Dieser Beschluss tritt am 15. Juni 1979 in Kraft.
+2
+Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
+aufzunehmen und im Sonderdruck herauszugeben.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Schema über die Begriffe (Art. 2 Abs. 4) 1
+
+4
+
+741.83
+
+Über- und Unterführungen von Nationalstrassen – B
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+05.06.1979
+14.11.2002
+14.11.2002
+
+Berührtes Element
+Erlass
+Art. 2
+Art. 10
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+Inkrafttreten
+15.06.1979
+01.01.2003
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 1979 f 121 / d 125
+2002_120
+2002_120
+
+Inkrafttreten
+15.06.1979
+01.01.2003
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 1979 f 121 / d 125
+2002_120
+2002_120
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+Art. 10
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+Beschluss
+05.06.1979
+14.11.2002
+14.11.2002
+
+5
+
+Über- und Unterführungen von Nationalstrassen – B
+
+ANHANG 1
+Schema über die Begriffe (Art. 2 Abs. 4)
+
+1
+
+741.83
