@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20000801-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 27. Juni 2000)
+vom 10. Mai 2000 (Stand am 4. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -46,8 +46,8 @@ Art. 2
 Grossbetriebe des Detailhandels
 (Art. 9 Abs. 1 Bst. a ArG)
 
-Grossbetriebe des Detailhandels sind Betriebe, die im gleichen Gebäude oder in
-benachbarten Gebäuden insgesamt mehr als 50 Arbeitnehmer oder Arbeitnehmerinnen, einschliesslich das Kassenpersonal, im Detailverkauf beschäftigen.
+Grossbetriebe des Detailhandels sind Betriebe, die im gleichen Gebäude oder in benachbarten Gebäuden insgesamt mehr als 50 Arbeitnehmer oder Arbeitnehmerinnen,
+einschliesslich das Kassenpersonal, im Detailverkauf beschäftigen.
 
 AS 2000 1581
 SR 822.11
@@ -81,9 +81,8 @@ Das Gesetz ist insbesondere anwendbar auf Betriebe des Bundes, der Kantone und
 der Gemeinden:
 a.
 
-zur Herstellung, Verarbeitung oder Behandlung von Gütern sowie zur
-Erzeugung, Umwandlung oder Übertragung von Energie, unter Vorbehalt
-von Artikel 2 Absatz 1 Buchstabe b des Gesetzes;
+zur Herstellung, Verarbeitung oder Behandlung von Gütern sowie zur Erzeugung, Umwandlung oder Übertragung von Energie, unter Vorbehalt von
+Artikel 2 Absatz 1 Buchstabe b des Gesetzes;
 
 b.
 
@@ -92,8 +91,7 @@ Absatz 1 Buchstabe b des Gesetzes;
 
 c.
 
-für die Abfuhr, für die Verbrennung oder Verarbeitung von Kehricht,
-Betriebe der Wasserversorgung und der Abwasserreinigung.
+für die Abfuhr, für die Verbrennung oder Verarbeitung von Kehricht, Betriebe der Wasserversorgung und der Abwasserreinigung.
 
 3. Abschnitt: Ausnahmen vom betrieblichen Geltungsbereich
 Art. 5
@@ -148,8 +146,7 @@ Art. 7
 
 1 Die Arbeits- und Ruhezeitbestimmungen sind nicht anwendbar auf öffentlich-
 
-rechtliche Anstalten ohne Rechtspersönlichkeit sowie Körperschaften des öffentlichen Rechts, sofern die Mehrzahl der in ihnen beschäftigten Arbeitnehmer und
-Arbeitnehmerinnen in einem öffentlich-rechtlichen Arbeitsverhältnis stehen.
+rechtliche Anstalten ohne Rechtspersönlichkeit sowie Körperschaften des öffentlichen Rechts, sofern die Mehrzahl der in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen in einem öffentlich-rechtlichen Arbeitsverhältnis stehen.
 2 Beschäftigt ein Betrieb nach Absatz 1 Arbeitnehmer oder Arbeitnehmerinnen, die
 
 in einem privatrechtlichen Arbeitsverhältnis stehen, dann ist auf diese Arbeitnehmer
@@ -188,16 +185,14 @@ das Personal der ausländischen öffentlichen Verwaltungen und der ausländische
 
 2 Das Staatssekretariat für Wirtschaft (Bundesamt) stellt im Einvernehmen mit der
 
-Direktion für Völkerrecht des Eidgenössischen Departementes für auswärtige Ange-
-
+Direktion für Völkerrecht des Eidgenössischen Departementes für auswärtige Angelegenheiten fest, welche Organisationen die Voraussetzungen nach Absatz 1 Buchstaben b und c erfüllen.
 3
 
 822.111
 
-Arbeitnehmerschutz
-
-legenheiten fest, welche Organisationen die Voraussetzungen nach Absatz 1 Buchstaben b und c erfüllen.
 Art. 9
+
+Arbeitnehmerschutz
 
 Höhere leitende Tätigkeit
 (Art. 3 Bst. d ArG)
@@ -217,9 +212,7 @@ Bezug auf die Zielsetzung der Arbeit, deren Ausführung und Einteilung eine gros
 Freiheit zukommt.
 
 2 Die Forschung umfasst neben der Grundlagenforschung auch die angewandte Forschung, nicht aber deren Umsetzung in die Praxis wie die Entwicklung und die Produktion.
-3 Auf das technische und das administrative Personal in der Forschung sind die
-Arbeits- und Ruhezeitbestimmungen des Gesetzes und seiner Verordnungen
-anwendbar.
+3 Auf das technische und das administrative Personal in der Forschung sind die Arbeits- und Ruhezeitbestimmungen des Gesetzes und seiner Verordnungen anwendbar.
 
 Art. 11
 
@@ -266,13 +259,10 @@ Begriff der Arbeitszeit
 (Art. 6 Abs. 2, 9–31 ArG)
 
 1 Als Arbeitszeit im Sinne des Gesetzes gilt die Zeit, während der sich der Arbeitnehmer oder die Arbeitnehmerin zur Verfügung des Arbeitgebers zu halten hat; der
-Weg zu und von der Arbeit gilt nicht als Arbeitszeit. Vorbehalten bleiben die
-Bestimmungen über die Beschäftigung von schwangeren Frauen und stillenden
-Müttern sowie Artikel 15 Absatz 2.
+Weg zu und von der Arbeit gilt nicht als Arbeitszeit. Vorbehalten bleiben die Bestimmungen über die Beschäftigung von schwangeren Frauen und stillenden Müttern sowie Artikel 15 Absatz 2.
 2 Ist die Arbeit ausserhalb des Arbeitsortes zu leisten, an dem der Arbeitnehmer
 
-normalerweise seine Arbeit verrichtet, und fällt dadurch die Wegzeit länger als
-üblich aus, so stellt die zeitliche Differenz zur normalen Wegzeit Arbeitszeit dar.
+normalerweise seine Arbeit verrichtet, und fällt dadurch die Wegzeit länger als üblich aus, so stellt die zeitliche Differenz zur normalen Wegzeit Arbeitszeit dar.
 3 Durch die Rückreise von einem auswärtigen Arbeitsort im Sinn von Absatz 2 darf
 
 der Zeitraum der täglichen Arbeitszeit oder die wöchentliche Höchstarbeitszeit überschritten werden; dabei beginnt die tägliche Ruhezeit von 11 Stunden erst nach dem
@@ -315,17 +305,15 @@ die Anzahl der tatsächlichen Piketteinsätze im Durchschnitt eines Kalenderjahr
 
 Arbeitnehmerschutz
 
-4 Kurzfristige Änderungen in der Pikettplanung und -einteilung und sich daraus
-ergebende Einsätze dürfen für Arbeitnehmer und Arbeitnehmerinnen mit Familienpflichten nur mit deren Einverständnis vorgenommen werden und soweit eine
-andere Lösung für den Betrieb nicht zumutbar ist.
+4 Kurzfristige Änderungen in der Pikettplanung und -einteilung und sich daraus er-
 
+gebende Einsätze dürfen für Arbeitnehmer und Arbeitnehmerinnen mit Familienpflichten nur mit deren Einverständnis vorgenommen werden und soweit eine andere Lösung für den Betrieb nicht zumutbar ist.
 Art. 15
 
 b. Anrechnung an die Arbeitszeit
 (Art. 6 und 9–31 ArG)
 
-1 Wird der Pikettdienst im Betrieb geleistet, stellt die gesamte zur Verfügung
-gestellte Zeit Arbeitszeit dar.
+1 Wird der Pikettdienst im Betrieb geleistet, stellt die gesamte zur Verfügung gestellte Zeit Arbeitszeit dar.
 2 Wird der Pikettdienst ausserhalb des Betriebes geleistet, so ist die zur Verfügung
 gestellte Zeit soweit an die Arbeitszeit anzurechnen, als der Arbeitnehmer oder die
 Arbeitnehmerin tatsächlich zur Arbeit herangezogen wird. Die Wegzeit zu und von
@@ -338,18 +326,11 @@ Verteilung der Arbeitszeit
 
 1 Die Woche im Sinne des Gesetzes (Arbeitswoche) beginnt mit dem Montag oder
 bei mehrschichtigen Systemen in der Sonntag-/Montagnacht und endet mit dem
-Sonntag. Vorbehalten bleiben die Bestimmungen über den ununterbrochenen
-Betrieb.
-2
-
-Für den einzelnen Arbeitnehmer oder die einzelne Arbeitnehmerin darf die
-Arbeitswoche höchstens 5½ Arbeitstage umfassen. Sie kann auf sechs Arbeitstage
-ausgedehnt werden, sofern die wöchentlichen freien Halbtage im Einverständnis mit
+Sonntag. Vorbehalten bleiben die Bestimmungen über den ununterbrochenen Betrieb.
+2 Für den einzelnen Arbeitnehmer oder die einzelne Arbeitnehmerin darf die Arbeitswoche höchstens 5½ Arbeitstage umfassen. Sie kann auf sechs Arbeitstage ausgedehnt werden, sofern die wöchentlichen freien Halbtage im Einverständnis mit
 dem Arbeitnehmer oder der Arbeitnehmerin für längstens vier Wochen zusammengelegt werden.
-
 3 Die wöchentliche Arbeitszeit kann auf die einzelnen Arbeitstage und die einzelnen
-Arbeitnehmer oder Arbeitnehmerinnen oder Gruppen von Arbeitnehmern und
-Arbeitnehmerinnen gleichmässig oder zeitlich verschieden verteilt werden.
+Arbeitnehmer oder Arbeitnehmerinnen oder Gruppen von Arbeitnehmern und Arbeitnehmerinnen gleichmässig oder zeitlich verschieden verteilt werden.
 
 Art. 17
 
@@ -378,16 +359,14 @@ Verordnung 1 zum Arbeitsgesetz
 
 2 Die Pausen sind um die Mitte der Arbeitszeit anzusetzen. Entsteht vor oder nach
 
-einer Pause eine Teilarbeitszeit von mehr als 5½ Stunden, so ist für diese eine
-zusätzliche Pause gemäss Artikel 15 des Gesetzes zu gewähren.
+einer Pause eine Teilarbeitszeit von mehr als 5½ Stunden, so ist für diese eine zusätzliche Pause gemäss Artikel 15 des Gesetzes zu gewähren.
 3 Pausen von mehr als einer halben Stunde dürfen aufgeteilt werden.
-4 Bei flexiblen Arbeitszeiten, wie etwa bei der gleitenden Arbeitszeit, ist für die
-Bemessung der Pausen die durchschnittliche tägliche Arbeitszeit massgebend.
-5 Arbeitsplatz im Sinne von Artikel 15 Absatz 2 des Gesetzes ist jeder Ort im
+4 Bei flexiblen Arbeitszeiten, wie etwa bei der gleitenden Arbeitszeit, ist für die Be-
 
-Betrieb oder ausserhalb des Betriebes, an dem sich der Arbeitnehmer oder die
-Arbeitnehmerin zur Ausführung der ihm bzw. ihr zugewiesenen Arbeit aufzuhalten
-hat.
+messung der Pausen die durchschnittliche tägliche Arbeitszeit massgebend.
+5 Arbeitsplatz im Sinne von Artikel 15 Absatz 2 des Gesetzes ist jeder Ort im Be-
+
+trieb oder ausserhalb des Betriebes, an dem sich der Arbeitnehmer oder die Arbeitnehmerin zur Ausführung der ihm bzw. ihr zugewiesenen Arbeit aufzuhalten hat.
 Art. 19
 
 Tägliche Ruhezeit
@@ -435,18 +414,16 @@ vier Wochen zwei Kompensationstage eingeräumt werden.
 3 An wöchentlichen freien Halbtagen darf der Arbeitnehmer oder die Arbeitnehme-
 
 rin nicht zur Leistung von Arbeit herangezogen werden; vorbehalten bleibt die Leistung von Arbeit in Sonderfällen nach Artikel 26. In diesen Fällen ist der wöchentliche freie Halbtag innert vier Wochen nachzugewähren.
-4
 
-Vom Gesetz vorgeschriebene Ruhezeiten können nicht an den wöchentlichen
-freien Halbtag angerechnet werden. Der wöchentliche freie Halbtag gilt jedoch als
 7
 
 822.111
 
 Arbeitnehmerschutz
 
-bezogen, wenn der Werktag, an dem er üblicherweise gewährt wird, mit einem
-arbeitsfreien Feiertag im Sinne von Artikel 20a Absatz 1 des Gesetzes zusammenfällt.
+4 Vom Gesetz vorgeschriebene Ruhezeiten können nicht an den wöchentlichen frei-
+
+en Halbtag angerechnet werden. Der wöchentliche freie Halbtag gilt jedoch als bezogen, wenn der Werktag, an dem er üblicherweise gewährt wird, mit einem arbeitsfreien Feiertag im Sinne von Artikel 20a Absatz 1 des Gesetzes zusammenfällt.
 Art. 21
 
 Wöchentlicher Ruhetag sowie Ersatzruhetag für Sonn- und
@@ -467,8 +444,7 @@ die in ihre Ferienzeit fallen, nicht an die gesetzlich vorgeschriebenen freien S
 mit der täglichen Ruhezeit 35 aufeinanderfolgende Stunden auf; er hat in jedem Fall
 den Zeitraum von 6 Uhr bis 20 Uhr zu umfassen.
 6 Der Ersatzruhetag darf nicht auf einen Tag fallen, an dem der Arbeitnehmer oder
-die Arbeitnehmerin üblicherweise seinen bzw. ihren Ruhetag oder freien Tag
-bezieht.
+die Arbeitnehmerin üblicherweise seinen bzw. ihren Ruhetag oder freien Tag bezieht.
 7 Der Freizeitausgleich für geleistete Sonntagsarbeit von bis zu 5 Stunden ist innert
 
 vier Wochen vorzunehmen.
@@ -494,20 +470,19 @@ in Betrieben mit erheblichen saisonalen Schwankungen des Arbeitsanfalles.
 2 Die wöchentliche Höchstarbeitszeit von 45 Stunden kann für Arbeitnehmer und
 
 Arbeitnehmerinnen mit einer im Durchschnitt des Kalenderjahres gewährten FünfTage-Woche verlängert werden:
+a.
 
 8
 
-a.
-
 um 2 Stunden, sofern sie im Durchschnitt von acht Wochen nicht überschritten wird; oder
-
-b.
-
-um 4 Stunden, sofern sie im Durchschnitt von vier Wochen nicht überschritten wird.
 
 Verordnung 1 zum Arbeitsgesetz
 
+b.
+
 822.111
+
+um 4 Stunden, sofern sie im Durchschnitt von vier Wochen nicht überschritten wird.
 
 3 Der Arbeitgeber darf die Verlängerung der wöchentlichen Höchstarbeitszeit nach
 
@@ -522,10 +497,9 @@ Verkürzung der wöchentlichen Höchstarbeitszeit
 
 1 In Wochen, in denen ein oder mehrere den Sonntagen gleichgestellte gesetzliche
 Feiertage auf einen Werktag fallen, an dem der Arbeitnehmer oder die Arbeitnehmerin üblicherweise zu arbeiten hat, wird die wöchentliche Höchstarbeitszeit anteilsmässig verkürzt.
-2
+2 Arbeitnehmern und Arbeitnehmerinnen, die an einem den Sonntagen gleichge-
 
-Arbeitnehmern und Arbeitnehmerinnen, die an einem den Sonntagen gleichgestellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der
-wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
+stellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
 Art. 24
 
 Ausgleich ausfallender Arbeitszeit
@@ -535,15 +509,10 @@ Ausgleich ausfallender Arbeitszeit
 
 bar vor oder nach dem Arbeitsausfall innerhalb von höchstens 14 Wochen vorzunehmen, sofern Arbeitgeber und Arbeitnehmer nicht eine längere Frist vereinbaren,
 die aber zwölf Monate nicht überschreiten darf. Die Arbeitsausfälle über Weihnachten und Neujahr gelten als eine Ausfallperiode.
-2 Ausfallende Arbeitszeit darf nur soweit ausgeglichen werden, als
+2 Ausfallende Arbeitszeit darf nur soweit ausgeglichen werden, als dadurch die zu-
 
-dadurch die
-
-zulässige tägliche Arbeitsdauer nicht überschritten wird.
-3
-
-Gesetzliche Ruhezeiten und Ausgleichsruhezeiten stellen keine ausfallende
-Arbeitszeit dar; diese dürfen weder vor- noch nachgeholt werden.
+lässige tägliche Arbeitsdauer nicht überschritten wird.
+3 Gesetzliche Ruhezeiten und Ausgleichsruhezeiten stellen keine ausfallende Arbeitszeit dar; diese dürfen weder vor- noch nachgeholt werden.
 
 4. Abschnitt: Überzeitarbeit
 Art. 25
@@ -553,21 +522,20 @@ Grundsatz
 
 1 Unter Vorbehalt von Artikel 26 ist Überzeitarbeit nach Artikel 12 Absatz 1 Buch-
 
-staben a und b des Gesetzes nur als Tages- und Abendarbeit nach Artikel 10 des
-Gesetzes und nur an Werktagen zulässig.
-2 Der Ausgleich von Überzeitarbeit durch Freizeit nach Artikel 13 Absatz 2 des Ge-
-
-setzes ist innert 14 Wochen vorzunehmen, sofern Arbeitgeber und Arbeitnehmer
-oder Arbeitnehmerin nicht eine längere Frist vereinbaren, die aber zwölf Monate
-nicht überschreiten darf.
+staben a und b des Gesetzes nur als Tages- und Abendarbeit nach Artikel 10 des Gesetzes und nur an Werktagen zulässig.
 
 9
 
 822.111
 
-Art. 26
-
 Arbeitnehmerschutz
+
+2 Der Ausgleich von Überzeitarbeit durch Freizeit nach Artikel 13 Absatz 2 des Ge-
+
+setzes ist innert 14 Wochen vorzunehmen, sofern Arbeitgeber und Arbeitnehmer
+oder Arbeitnehmerin nicht eine längere Frist vereinbaren, die aber zwölf Monate
+nicht überschreiten darf.
+Art. 26
 
 Sonderfälle
 (Art. 12 Abs. 2 und 26 Abs. 1 ArG)
@@ -601,9 +569,7 @@ Störungen bei der Versorgung mit Energie und Wasser sowie Störungen des
 
 f.
 
-dem unvermeidlichen Verderb von Gütern, namentlich Rohstoffen oder
-Lebensmitteln, vorgebeugt werden muss, und damit keine Steigerung der
-Produktion verbunden ist;
+dem unvermeidlichen Verderb von Gütern, namentlich Rohstoffen oder Lebensmitteln, vorgebeugt werden muss, und damit keine Steigerung der Produktion verbunden ist;
 
 g.
 
@@ -612,6 +578,12 @@ unaufschiebbare Verrichtungen zur Erhaltung des Lebens und der Gesundheit von Me
 2 Überzeitarbeit, die in Überschreitung der zulässigen täglichen Arbeitsdauer geleis-
 
 tet wird, ist innerhalb von sechs Wochen durch Freizeit von gleicher Dauer auszugleichen. Vorbehalten bleibt Artikel 20 Absatz 3 des Gesetzes.
+
+10
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 5. Abschnitt:
 Voraussetzungen für Nacht- und Sonntagsarbeit
@@ -623,8 +595,6 @@ Dringendes Bedürfnis
 
 1 Ein dringendes Bedürfnis liegt vor, wenn:
 
-10
-
 a.
 
 zusätzliche Arbeiten kurzfristig anfallen, deren Erledigung zeitlich nicht aufschiebbar sind und die am Tag und während den Werktagen weder mit planerischen Mitteln noch mit organisatorischen Massnahmen bewältigt werden
@@ -635,18 +605,13 @@ b.
 Arbeiten aus Gründen der öffentlichen Sicherheit oder aus sicherheitstechnischen Gründen nur in der Nacht oder am Sonntag erledigt werden können;
 oder
 
-Verordnung 1 zum Arbeitsgesetz
-
 c.
-
-822.111
 
 Ereignisse kultureller, gesellschaftlicher oder sportlicher Art in Abhängigkeit von den örtlichen Verhältnissen und Gebräuchen oder den spezifischen
 Bedürfnissen von Kunden die Erbringung von zeitlich begrenzten Arbeitseinsätzen in der Nacht oder am Sonntag erfordern.
 
-2 Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des
+2 Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
 
-Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
 a.
 
 aus Gründen der täglichen Auslastung regelmässig auf eine Betriebszeit von
@@ -688,6 +653,12 @@ hohe Zusatzkosten verursachen, die ohne die Leistung von Nacht- oder
 Sonntagsarbeit eine merkliche Schwächung der Wettbewerbsfähigkeit des
 Betriebes gegenüber seinen Konkurrenten zur Folge hat oder haben könnte;
 
+11
+
+822.111
+
+Arbeitnehmerschutz
+
 b.
 
 das angewandte Arbeitsverfahren mit unvermeidlich hohen Investitionskosten verbunden ist, die ohne Nacht- oder Sonntagsarbeit nicht amortisiert
@@ -699,10 +670,9 @@ die Konkurrenzfähigkeit gegenüber Ländern mit vergleichbarem sozialem
 Standard wegen längerer Arbeitszeiten oder anderer Arbeitsbedingungen im
 Ausland erheblich beeinträchtigt ist und durch die Bewilligung die Beschäftigung mit grosser Wahrscheinlichkeit gesichert wird.
 
-3 Der wirtschaftlichen Unentbehrlichkeit gleichgestellt sind die besonderen Kon-
-
-sumbedürfnisse, deren Befriedigung im öffentlichen Interesse liegt und nicht ohne
+3 Der wirtschaftlichen Unentbehrlichkeit gleichgestellt sind die besonderen Konsumbedürfnisse, deren Befriedigung im öffentlichen Interesse liegt und nicht ohne
 Nacht- oder Sonntagsarbeit möglich ist. Solche Konsumbedürfnisse sind:
+
 a.
 
 täglich notwendige und unentbehrliche Waren oder Dienstleistungen, deren
@@ -711,12 +681,6 @@ Fehlen von einem Grossteil der Bevölkerung als wesentlicher Mangel empfunden w�
 b.
 
 bei denen das Bedürfnis dauernd oder in der Nacht oder am Sonntag besonders hervortritt.
-
-11
-
-822.111
-
-Arbeitnehmerschutz
 
 4 Unentbehrlichkeit wird für die im Anhang aufgeführten Produktions- und Arbeits-
 
@@ -733,8 +697,7 @@ Verlängerte Dauer der Nachtarbeit
 
 a.
 
-für den Arbeitnehmer oder die Arbeitnehmerin keine erhöhten Risiken
-bezüglich chemischer, biologischer und physikalischer Einwirkungen bestehen;
+für den Arbeitnehmer oder die Arbeitnehmerin keine erhöhten Risiken bezüglich chemischer, biologischer und physikalischer Einwirkungen bestehen;
 
 b.
 
@@ -759,7 +722,13 @@ die effektiv zu leistende Arbeitszeit innert 24 Stunden 10 Stunden nicht
 von 12 Stunden gemäss Artikel 17a Absatz 2 des Gesetzes zulässig, sofern:
 a.
 
+12
+
 der Arbeitseinsatz so organisiert ist, dass die Leistungsfähigkeit des Arbeitnehmers oder der Arbeitnehmerin erhalten bleibt und dadurch die Entstehung von Gefahrensituationen vermieden werden kann;
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 b.
 
@@ -778,9 +747,6 @@ Nachtarbeit ohne Wechsel mit Tagesarbeit
 1 Nachtarbeit von mehr als sechs Wochen ohne Wechsel mit Tagesarbeit nach Arti-
 
 kel 25 Absatz 3 des Gesetzes ist zulässig, sofern:
-
-12
-
 a.
 
 es aus betrieblichen Gründen notwendig ist;
@@ -793,10 +759,6 @@ c.
 
 innert 24 Wochen die Tagesarbeits-Perioden insgesamt mindestens gleich
 lang sind wie die Nachtarbeits-Perioden.
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 2 Nachtarbeit von mehr als zwölf Wochen ohne Wechsel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:
 
@@ -827,8 +789,7 @@ an ihren freien Tagen keine Überzeitarbeit nach Artikel 25 leisten.
 4 Auf Arbeitnehmer und Arbeitnehmerinnen, die höchstens für eine Randstunde
 
 zwischen 5 Uhr und 6 Uhr oder 23 Uhr und 24 Uhr dauernd Nachtarbeit leisten,
-sind die Voraussetzungen und die Bedingungen nach den Absätzen 1–3 nicht
-anwendbar.
+sind die Voraussetzungen und die Bedingungen nach den Absätzen 1–3 nicht anwendbar.
 
 7. Abschnitt: Lohn- und Zeitzuschlag
 Art. 31
@@ -844,6 +805,12 @@ auf Grund der tatsächlich geleisteten Arbeitszeit.
 3 Stellt sich erst im Verlaufe eines Kalenderjahres heraus, dass ein Arbeitnehmer
 
 wider Erwarten Nachtarbeit in mehr als 25 Nächten pro Kalenderjahr zu leisten hat,
+13
+
+822.111
+
+Arbeitnehmerschutz
+
 so muss der Lohnzuschlag von 25 Prozent für die ersten 25 Nächte nicht in den
 Zeitzuschlag umgewandelt werden.
 Art. 32
@@ -863,20 +830,15 @@ b.
 
 36 Stunden, Pausen abgezogen, im Fall der Vier-Tage-Woche.
 
-2 Betrieblich ist ein Arbeitszeitsystem, wenn dieses für den ganzen Betrieb oder
+2 Betrieblich ist ein Arbeitszeitsystem, wenn dieses für den ganzen Betrieb oder ei-
 
-einen klar davon abgrenzbaren Betriebsteil integral Anwendung findet.
-13
+nen klar davon abgrenzbaren Betriebsteil integral Anwendung findet.
+3 Die Gleichwertigkeit anderer Ausgleichsruhezeiten im Rahmen von
 
-822.111
-
-Arbeitnehmerschutz
-
-3 Die Gleichwertigkeit anderer Ausgleichsruhezeiten im Rahmen von Gesamtarbeitsverträgen oder öffentlich-rechtlicher Vorschriften nach Artikel 17b Absatz 3
+Gesamtarbeitsverträgen oder öffentlich-rechtlicher Vorschriften nach Artikel 17b Absatz 3
 Buchstabe c des Gesetzes liegt vor, wenn der entsprechende Gesamtarbeitsvertrag
 oder der zur Anwendung gelangende öffentlich-rechtliche Erlass Ausgleichsregeln
 aufweist:
-
 a.
 
 die speziell den Nachtarbeit leistenden Arbeitnehmern für die dafür geleistete Arbeit zusätzliche Freizeit einräumen; und
@@ -901,6 +863,12 @@ die Vorschriften der Bundesgesetzgebung über die Alters- und Hinterlassenenvers
 Ausrichtung von Lohnzuschlägen anwendbar, so ist der für den Arbeitnehmer oder
 die Arbeitnehmerin günstigste Zuschlag auszurichten.
 
+14
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 8. Abschnitt: Schichtarbeit
 Art. 34
 
@@ -911,20 +879,16 @@ Schichtarbeit und Schichtwechsel
 
 Arbeitnehmerinnen nach einem bestimmten Zeitplan gestaffelt und wechselweise am
 gleichen Arbeitsplatz zum Einsatz gelangen.
-2 Bei der Gestaltung von Schichtarbeit sind die arbeitsmedizinischen und arbeitswissenschaftlichen Erkenntnisse zu beachten.
+2 Bei der Gestaltung von Schichtarbeit sind die arbeitsmedizinischen und arbeitswis-
+
+senschaftlichen Erkenntnisse zu beachten.
 3 Bei zweischichtiger Tagesarbeit, die nicht in den Nachtzeitraum fällt, darf die ein-
 
 zelne Schichtdauer, Pausen inbegriffen, 11 Stunden nicht überschreiten. Die Leistung von Überzeitarbeit nach Artikel 25 ist nur an sonst arbeitsfreien Werktagen
 zulässig und soweit, als an diesen Tagen nicht gesetzliche Ruhe- oder Ausgleichsruhezeiten bezogen werden.
 4 Bei drei- und mehrschichtigen Arbeitszeitsystemen, bei denen der Arbeitnehmer
+
 oder die Arbeitnehmerin alle Schichten durchläuft, gilt Folgendes:
-
-14
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 a.
 
 die einzelne Schichtdauer darf 10 Stunden, Pausen inbegriffen, nicht überschreiten;
@@ -962,6 +926,13 @@ Begriff
 (Art. 24 ArG)
 
 Als ununterbrochener Betrieb gilt ein Arbeitszeitsystem:
+
+15
+
+822.111
+
+Arbeitnehmerschutz
+
 a.
 
 bei dem während 24 Stunden und an sieben Tage der Woche Schichtarbeit
@@ -983,20 +954,15 @@ Kalenderjahr wenigstens 61 wöchentliche Ruhetage zu gewähren, die zusammen mit
 der täglichen Ruhezeit mindestens 35 aufeinander folgende Stunden umfassen. Davon müssen wenigstens 26 Ruhetage auf einen Sonntag fallen und mindestens die
 Zeit von 6–16 Uhr umfassen.
 2 Unter der Voraussetzung, dass der Sonntag die Zeit von Samstag 23 Uhr bis
-
 Sonntag 23 Uhr umfasst, kann die Zahl der auf einen Sonntag fallenden Ruhetage
 wie folgt herabgesetzt werden:
+
 a.
 
 auf 17, wenn die tägliche Arbeitszeit des einzelnen Arbeitnehmers oder der
 einzelnen Arbeitnehmerin 8 Stunden nicht übersteigt;
-15
-
-822.111
 
 b.
-
-Arbeitnehmerschutz
 
 auf 13, wenn zusätzlich zu der in Buchstabe a genannten Voraussetzung die
 durchschnittliche wöchentliche Arbeitszeit einschliesslich der Pausen nicht
@@ -1021,13 +987,16 @@ kann ausnahmsweise bis auf 20 Wochen verlängert werden.
 2 Die wöchentliche Höchstarbeitszeit kann für einzelne Zeiträume von sieben aufeinander folgenden Tagen auf 52 Stunden verlängert werden. Ausnahmsweise kann
 sie auf 60 Stunden verlängert werden, wenn ein grosser Teil der Arbeitszeit aus reiner Präsenzzeit besteht und der Arbeitnehmer oder die Arbeitnehmerin keinen physisch, psychisch und mental belastenden Tätigkeiten ausgesetzt ist. Die wöchentliche
 Höchstarbeitszeit ist dann im Durchschnitt von 16 Wochen einzuhalten.
-3
-
-Für den einzelnen Arbeitnehmer oder die einzelne Arbeitnehmerin darf die
-Arbeitszeit innert 24 Stunden nicht mehr als 9 Stunden betragen und muss, mit Einschluss der Pausen, innert eines Zeitraumes von 10 Stunden liegen. Wird zwischen
+3 Für den einzelnen Arbeitnehmer oder die einzelne Arbeitnehmerin darf die Arbeitszeit innert 24 Stunden nicht mehr als 9 Stunden betragen und muss, mit Einschluss der Pausen, innert eines Zeitraumes von 10 Stunden liegen. Wird zwischen
 Freitagabend und Montagmorgen in zwei Schichten gearbeitet, so kann die Arbeitszeit bis auf 12 Stunden verlängert werden, doch ist in diesem Falle eine Pause von
-2 Stunden zu gewähren, die innerhalb der Schicht hälftig geteilt und gestaffelt angeordnet werden kann.
 
+16
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
+2 Stunden zu gewähren, die innerhalb der Schicht hälftig geteilt und gestaffelt angeordnet werden kann.
 4 Auf den ununterbrochenen Betrieb sind im Übrigen die Vorschriften dieser Verordnung über die Nacht- und Sonntagsarbeit sowie über die Schichtarbeit anwendbar, sofern die Artikel 37 und 38 nichts anderes bestimmen.
 
 Art. 39
@@ -1044,15 +1013,9 @@ schichten zwischen Donnerstagabend (20 Uhr) und Montagmorgen (5 Uhr bis 7
 Uhr) ist zulässig, sofern:
 a.
 
-16
-
 die Arbeitnehmer oder die Arbeitnehmerinnen – abgesehen von Ausnahmefällen wie Ferienablösungen – in der übrigen Zeit der Woche keiner weiteren Erwerbstätigkeit als Arbeitnehmer oder Arbeitnehmerin nachgehen;
 
-Verordnung 1 zum Arbeitsgesetz
-
 b.
-
-822.111
 
 die Arbeitnehmer oder die Arbeitnehmerinnen in keiner Schicht mehr als
 10 Stunden Arbeitszeit innerhalb von 12 Stunden leisten müssen;
@@ -1088,31 +1051,32 @@ b.
 bei zeitlich befristeten Einsätzen von bis zu sechs Monaten einen einmaligen
 Charakter aufweist. Eine einmalige Verlängerung um sechs Monate ist möglich.
 
-2 Dauernd oder regelmässig wiederkehrend ist Nachtarbeit, wenn diese die in
-Absatz 1 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
+2 Dauernd oder regelmässig wiederkehrend ist Nachtarbeit, wenn diese die in Absatz 1 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
 3 Vorübergehend ist Sonntagsarbeit im Sinne von Artikel 19 des Gesetzes, wenn sie:
 
 a.
 
-bei sporadisch vorkommenden Einsätzen nicht mehr als sechs Sonntage,
-gesetzliche Feiertage inbegriffen, pro Betrieb und Kalenderjahr umfasst;
-oder
+bei sporadisch vorkommenden Einsätzen nicht mehr als sechs Sonntage, gesetzliche Feiertage inbegriffen, pro Betrieb und Kalenderjahr umfasst; oder
+
+17
+
+822.111
 
 b.
+
+Arbeitnehmerschutz
 
 bei zeitlich befristeten Einsätzen von bis zu drei Monaten einen einmaligen
 Charakter aufweist.
 
-4 Dauernd und regelmässig wiederkehrend ist Sonntagsarbeit, wenn diese die in
-Absatz 3 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
+4 Dauernd und regelmässig wiederkehrend ist Sonntagsarbeit, wenn diese die in Absatz 3 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
 
 Art. 41
 
 Gesuch
 (Art. 49 ArG)
 
-Das Gesuch um eine Arbeitszeitbewilligung ist schriftlich einzureichen und hat
-folgende Angaben zu enthalten:
+Das Gesuch um eine Arbeitszeitbewilligung ist schriftlich einzureichen und hat folgende Angaben zu enthalten:
 a.
 
 die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die
@@ -1126,21 +1090,15 @@ Männern, Frauen und Jugendlichen;
 c.
 
 den vorgesehenen Stundenplan, mit Einschluss der Ruhezeit und Pausen
-sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbroche17
+sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
 
-822.111
-
-Arbeitnehmerschutz
-
-nen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
 d.
 
 die vorgesehene Dauer der Bewilligung;
 
 e.
 
-die Bestätigung, dass das Einverständnis des Arbeitnehmers oder der
-Arbeitnehmerin eingeholt worden ist;
+die Bestätigung, dass das Einverständnis des Arbeitnehmers oder der Arbeitnehmerin eingeholt worden ist;
 
 f.
 
@@ -1163,6 +1121,8 @@ Bewilligungserteilung
 
 1 In den Arbeitszeitbewilligungen sind anzuführen:
 
+18
+
 a.
 
 die Rechtsgrundlage;
@@ -1177,9 +1137,7 @@ die Begründung der Bewilligung;
 
 d.
 
-die Zahl der im Ganzen und, bei Schichtarbeit und ununterbrochenem
-Betrieb, der an den einzelnen Schichten beteiligten Arbeitnehmer und
-Arbeitnehmerinnen, getrennt nach Männern, Frauen und Jugendlichen;
+die Zahl der im Ganzen und, bei Schichtarbeit und ununterbrochenem Betrieb, der an den einzelnen Schichten beteiligten Arbeitnehmer und Arbeitnehmerinnen, getrennt nach Männern, Frauen und Jugendlichen;
 
 e.
 
@@ -1191,7 +1149,11 @@ f.
 
 allfällige Auflagen und Bedingungen zum Schutze der Arbeitnehmer;
 
+Verordnung 1 zum Arbeitsgesetz
+
 g.
+
+822.111
 
 der räumliche Geltungsbereich, wenn mehrere Kantone von der Bewilligung
 betroffen sind.
@@ -1204,13 +1166,8 @@ stände regeln, ist der Kanton zuständig, in dem der Betrieb seinen Sitz hat.
 
 Gesetz oder in einer Verordnung vorgesehenen Voraussetzungen abhängig gemacht werden. Sie darf auch keine anderen Auflagen enthalten, als im Gesetz oder in einer Verordnung vorgesehen sind.
 5 Das Bundesamt stellt seine Bewilligungen den Standortkantonen der Betriebe zu;
+
 gleich verfahren die Kantone bei Bewilligungen, die kantonsübergreifende Tatbestände regeln.
-
-18
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 3. Kapitel: Massnahmen bei Nachtarbeit
 1. Abschnitt: Medizinische Untersuchung und Beratung
@@ -1244,12 +1201,19 @@ Art. 44
 Anspruch auf medizinische Untersuchung und Beratung
 (Art. 17c ArG)
 
-1 Arbeitnehmer und Arbeitnehmerinnen, die 25 und mehr Nachteinsätze pro Jahr
+1 Arbeitnehmer und Arbeitnehmerinnen, die 25 und mehr Nachteinsätze pro Jahr lei-
 
-leisten, haben auf Verlangen Anspruch auf medizinische Untersuchung und Beratung.
-2 Der Anspruch auf medizinische Untersuchung und Beratung kann in regelmäs-
+sten, haben auf Verlangen Anspruch auf medizinische Untersuchung und Beratung.
 
-sigen Abständen von zwei Jahren geltend gemacht werden. Nach Vollendung des
+19
+
+822.111
+
+Arbeitnehmerschutz
+
+2 Der Anspruch auf medizinische Untersuchung und Beratung kann in regelmässi-
+
+gen Abständen von zwei Jahren geltend gemacht werden. Nach Vollendung des
 45. Lebensjahres steht den Arbeitnehmern und Arbeitnehmerinnen dieses Recht in
 Zeitabständen von einem Jahr zu.
 Art. 45
@@ -1259,17 +1223,10 @@ Obligatorische medizinische Untersuchung und Beratung
 
 1 Die medizinische Untersuchung und Beratung ist obligatorisch für Jugendliche, die
 
-dauernd oder regelmässig wiederkehrend zwischen 1 Uhr und 6 Uhr Nachtarbeit
-leisten, und für Arbeitnehmer oder Arbeitnehmerinnen, die dauernd oder regelmässig wiederkehrende Nachtarbeit leisten und dabei in erhöhtem Ausmass belastende oder gefährliche Tätigkeiten verrichten oder belastenden oder gefährlichen
-Situationen ausgesetzt sind. Belastende und gefährliche Tätigkeiten oder Situationen
-sind:
-
-19
-
-822.111
-
-Arbeitnehmerschutz
-
+dauernd oder regelmässig wiederkehrend zwischen 1 Uhr und 6 Uhr Nachtarbeit leisten, und für Arbeitnehmer oder Arbeitnehmerinnen, die dauernd oder regel-mässig
+wiederkehrende Nachtarbeit leisten und dabei in erhöhtem Ausmass belastende oder
+gefährliche Tätigkeiten verrichten oder belastenden oder gefährlichen Situationen
+ausgesetzt sind. Belastende und gefährliche Tätigkeiten oder Situationen sind:
 a.
 
 gehörschädigender Lärm, starke Erschütterungen und Arbeit in Hitze oder in
@@ -1290,28 +1247,28 @@ Arbeit als allein arbeitende Person in einem Betrieb oder Betriebsteil;
 
 e.
 
-verlängerte Dauer der Nachtarbeit und Nachtarbeit ohne Wechsel mit
-Tagesarbeit.
+verlängerte Dauer der Nachtarbeit und Nachtarbeit ohne Wechsel mit Tagesarbeit.
 
 2 Die medizinische Untersuchung und Beratung erfolgt erstmals vor Antritt zu einer
 in Absatz 1 genannten Tätigkeit und danach alle zwei Jahre.
-3
+3 Der untersuchende Arzt oder die untersuchende Ärztin teilt dem betroffenen Ar-
 
-Der untersuchende Arzt oder die untersuchende Ärztin teilt dem betroffenen
-Arbeitnehmer oder der Arbeitnehmerin, dem Arbeitgeber und der zuständigen
-Behörde die Schlussfolgerungen hinsichtlich der Eignung oder Nichteignung mit.
+beitnehmer oder der Arbeitnehmerin, dem Arbeitgeber und der zuständigen Behörde
+die Schlussfolgerungen hinsichtlich der Eignung oder Nichteignung mit.
+4 Arbeitnehmer und Arbeitnehmerinnen, die nach Feststellung des Arztes nicht geeignet sind oder sich nicht untersuchen lassen, dürfen für Arbeiten nach Absatz 1
+nicht in der Nacht eingesetzt werden. Eignet sich ein Arbeitnehmer oder eine Arbeitnehmerin nur bedingt, kann die zuständige Behörde nach Rücksprache mit dem
+untersuchenden Arzt oder der Ärztin die Beschäftigung des betroffenen Arbeitnehmers oder der Arbeitnehmerin in der Nacht ganz oder teilweise auf Gesuch hin zulassen, sofern der Betrieb die als notwendig erachteten Massnahmen für die Erhaltung der Gesundheit ergreift.
+5 Bei bedingter Eignung werden die untersuchenden Ärzte von ihrem ärztlichen Be-
 
-4 Arbeitnehmer und Arbeitnehmerinnen, die nach Feststellung des Arztes nicht
-geeignet sind oder sich nicht untersuchen lassen, dürfen für Arbeiten nach Absatz 1
-nicht in der Nacht eingesetzt werden. Eignet sich ein Arbeitnehmer oder eine
-Arbeitnehmerin nur bedingt, kann die zuständige Behörde nach Rücksprache mit
-dem untersuchenden Arzt oder der Ärztin die Beschäftigung des betroffenen Arbeitnehmers oder der Arbeitnehmerin in der Nacht ganz oder teilweise auf Gesuch hin
-zulassen, sofern der Betrieb die als notwendig erachteten Massnahmen für die
-Erhaltung der Gesundheit ergreift.
-5 Bei bedingter Eignung werden die untersuchenden Ärzte von ihrem ärztlichen
+rufsgeheimnis gegenüber dem Arbeitgeber soweit entbunden, als es für das Treffen
+von Massnahmen im Betrieb notwendig ist und der betroffene Arbeitnehmer oder
+die betroffene Arbeitnehmerin einwilligt.
 
-Berufsgeheimnis gegenüber dem Arbeitgeber soweit entbunden, als es für das Treffen von Massnahmen im Betrieb notwendig ist und der betroffene Arbeitnehmer
-oder die betroffene Arbeitnehmerin einwilligt.
+20
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 2. Abschnitt: Weitere Massnahmen
 Art. 46
@@ -1319,9 +1276,6 @@ Art. 46
 (Art. 17e ArG)
 
 Der Arbeitgeber hat als weitere Massnahmen bei Nachtarbeit insbesondere:
-
-20
-
 a.
 
 ein sicheres Transportmittel zur Verfügung zu stellen, wenn die persönliche
@@ -1340,10 +1294,6 @@ d.
 
 Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach Artikel 36 des Gesetzes zu unterstützen, damit sie diese Aufgaben selber oder durch Dritte wahrnehmen können.
 
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 4. Kapitel:
 Sonderschutz der jugendlichen Arbeitnehmer und Arbeitnehmerinnen
 1. Abschnitt: Unzulässige Arbeiten
@@ -1353,12 +1303,14 @@ Für alle Jugendlichen verbotene Arbeiten
 (Art. 29 Abs. 3 ArG)
 
 Jugendliche nach Artikel 29 Absatz 1 ArG dürfen zu folgenden Arbeiten nicht herangezogen werden:
+
+4
+
 a.
 
-Bedienung und Unterhalt von Betriebseinrichtungen, wie Maschinen,
-Antrieben und Transporteinrichtungen, und die Handhabung von Werkzeugen, sofern erfahrungsgemäss damit eine erhebliche Unfallgefahr verbunden
-ist oder die körperliche und geistige Leistungsfähigkeit der Jugendlichen
-dadurch übermässig beansprucht wird;
+Bedienung und Unterhalt von Betriebseinrichtungen, wie Maschinen, Antrieben und Transporteinrichtungen, und die Handhabung von Werkzeugen,
+sofern erfahrungsgemäss damit eine erhebliche Unfallgefahr verbunden ist
+oder die körperliche und geistige Leistungsfähigkeit der Jugendlichen dadurch übermässig beansprucht wird;
 
 b.
 
@@ -1380,18 +1332,20 @@ brand- oder explosionsgefährlichem Inhalt;
 e.
 
 Untertagearbeit im Stollenbau und in Bergwerken.
+SR 832.312.11
+
+21
+
+822.111
 
 Art. 48
+
+Arbeitnehmerschutz
 
 Für Jugendliche unter 16 Jahren verbotene Arbeiten
 (Art. 29 Abs. 3 ArG)
 
-Vor dem vollendeten 16. Altersjahr dürfen Jugendliche zusätzlich ausser zu den
-Arbeiten nach Artikel 47 dieser Verordnung auch zu den folgenden Arbeiten nicht
-herangezogen werden:
-
-4
-
+Vor dem vollendeten 16. Altersjahr dürfen Jugendliche zusätzlich ausser zu den Arbeiten nach Artikel 47 dieser Verordnung auch zu den folgenden Arbeiten nicht herangezogen werden:
 a.
 
 Arbeiten, die mit heftiger Erschütterung verbunden sind;
@@ -1413,15 +1367,7 @@ e.
 
 Heben, Tragen und Fortbewegen schwerer Lasten.
 
-SR 832.312.11
-
-21
-
-822.111
-
 Art. 49
-
-Arbeitnehmerschutz
 
 Verbotene Beschäftigungen für Jugendliche
 (Art. 29 Abs. 3 ArG)
@@ -1431,8 +1377,7 @@ a.
 
 vor dem vollendeten 16. Altersjahr:
 1. in Betrieben der Filmvorführung, in Zirkus- und Schaustellungsbetrieben;
-2. für die Bedienung von Gästen in Betrieben der Beherbergung und
-Bewirtung;
+2. für die Bedienung von Gästen in Betrieben der Beherbergung und Bewirtung;
 
 b.
 
@@ -1450,6 +1395,12 @@ Bundesamt Ausnahmen von den Artikeln 47, 48 Buchstabe b und 49 bewilligt werden.
 
 Buchstabe b dieser Verordnung massgebenden Altersgrenzen bestanden, so gelten
 die darin aufgestellten Beschäftigungsverbote für die Ausübung des erlernten Berufes nicht.
+
+22
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 2. Abschnitt: Ärztliches Zeugnis
 Art. 51
@@ -1474,14 +1425,7 @@ Beschäftigung schulpflichtiger Jugendlicher von mehr als 13 Jahren
 
 1 Sofern Gesundheit und Schulleistung nicht beeinträchtigt werden und die Sittlich-
 
-keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten 13.
-Altersjahr zu Botengängen ausserhalb des Betriebes, zu Handreichungen beim Sport
-22
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
+keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten 13. Altersjahr zu Botengängen ausserhalb des Betriebes, zu Handreichungen beim Sport
 sowie zu leichten Arbeiten in Betrieben des Detailhandels und in Forstbetrieben
 herangezogen werden.
 2 Eine Beschäftigung nach Absatz 1 ist nur zulässig in der Zeit zwischen 6 und
@@ -1509,13 +1453,18 @@ Beschäftigung schulpflichtiger Jugendlicher von mehr als 14 Jahren
 
 1 Sofern Gesundheit und Schulleistung nicht beeinträchtigt werden und die Sittlich-
 
-keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten 14.
-Altersjahr zusätzlich zu Arbeiten nach Artikel 52 oder während längstens der Hälfte
+keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten 14. Altersjahr zusätzlich zu Arbeiten nach Artikel 52 oder während längstens der Hälfte
 von wenigstens drei Wochen dauernden Schulferien mit leichten Arbeiten beschäftigt werden.
 2 Eine Beschäftigung nach Absatz 1 ist nur an Werktagen zulässig und darf höchs-
 
 tens 8 Stunden im Tag und insgesamt höchstens 40 Stunden in der Woche dauern.
 Beginn und Ende der Beschäftigung müssen zwischen 6 und 20 Uhr liegen. Die tägliche Ruhezeit muss mindestens 12 aufeinander folgende Stunden betragen.
+23
+
+822.111
+
+Arbeitnehmerschutz
+
 3 Die Kantone können die Beschäftigung von einer Bewilligung abhängig machen
 
 oder eine Meldepflicht des Arbeitgebers vorschreiben.
@@ -1537,15 +1486,7 @@ tens 8 Stunden im Tag und insgesamt höchstens 40 Stunden in der Woche dauern.
 Beginn und Ende der Beschäftigung müssen zwischen 6 und 20 Uhr liegen. Die tägliche Ruhezeit muss mindestens 12 aufeinander folgende Stunden betragen.
 3 Die Kantone können die Beschäftigung von einer Bewilligung abhängig machen
 
-oder eine Meldepflicht des Arbeitgebers vorschreiben. Mit der Bewilligung von
-Berufswahlpraktika im Sinne von Absatz 1 können besondere Auflagen zum Schutz
-
-23
-
-822.111
-
-Arbeitnehmerschutz
-
+oder eine Meldepflicht des Arbeitgebers vorschreiben. Mit der Bewilligung von Berufswahlpraktika im Sinne von Absatz 1 können besondere Auflagen zum Schutz
 der Jugendlichen verbunden werden, wie namentlich eine ausreichende Sicherstellung für Unfallfolgen.
 Art. 55
 
@@ -1559,9 +1500,7 @@ schulentlassenen Jugendlichen, die das 14. Altersjahr vollendet haben, bewillige
 2 Dem Bewilligungsgesuch ist ein ärztliches Zeugnis beizulegen, das sich darüber
 ausspricht, ob der vorgesehenen Beschäftigung der oder des Jugendlichen nicht
 Krankheiten, Gebrechen oder Entwicklungsstörungen entgegenstehen.
-3 Die kantonale Behörde darf die Bewilligung nur erteilen, wenn der Gesundheitszustand der oder des Jugendlichen die vorzeitige Aufnahme einer regelmässigen
-Beschäftigung erlaubt, die vorgesehene Tätigkeit die Gesundheit der oder des
-Jugendlichen nicht gefährdet und die Sittlichkeit gewahrt wird.
+3 Die kantonale Behörde darf die Bewilligung nur erteilen, wenn der Gesundheitszustand der oder des Jugendlichen die vorzeitige Aufnahme einer regelmässigen Beschäftigung erlaubt, die vorgesehene Tätigkeit die Gesundheit der oder des Jugendlichen nicht gefährdet und die Sittlichkeit gewahrt wird.
 4 Auf schulentlassene Jugendliche, die vorzeitig eine regelmässige Beschäftigung
 
 aufnehmen, sind die Artikel 56–59 anwendbar.
@@ -1575,6 +1514,13 @@ Tägliche Ruhezeit
 1 Jugendlichen von mehr als 15 Jahren ist eine tägliche Ruhezeit von mindestens
 
 12 aufeinanderfolgenden Stunden zu gewähren.
+
+24
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 2 Beträgt die zusammenhängende wöchentliche Ruhezeit mindestens 36 Stunden, so
 
 darf die tägliche Ruhezeit einmal in der Woche auf 11 Stunden herabgesetzt werden.
@@ -1602,14 +1548,9 @@ b.
 soweit die Mitwirkung Jugendlicher zur Behebung einer Betriebsstörung
 infolge höherer Gewalt notwendig ist.
 
-2 Das Bundesamt kann die besonderen Voraussetzungen festsetzen, unter denen weitere Ausnahmen vom Verbot der Nachtarbeit bewilligt werden dürfen.
+2 Das Bundesamt kann die besonderen Voraussetzungen festsetzen, unter denen wei-
 
-24
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
+tere Ausnahmen vom Verbot der Nachtarbeit bewilligt werden dürfen.
 3 Mit der Bewilligung von Nachtarbeit können besondere Auflagen zum Schutz der
 
 Jugendlichen verbunden werden.
@@ -1640,6 +1581,12 @@ gendlichen während der vorhergehenden oder der folgenden Woche im Anschluss
 an die tägliche Ruhezeit eine entsprechende, auf einen Arbeitstag fallende Ersatzruhe gewährt wird. Fällt die Sonntagsarbeit auf den Vormittag und den Nachmittag
 oder dauert sie länger als 5 Stunden, so hat die Ersatzruhe mindestens 24 aufeinander folgende Stunden zu betragen.
 
+25
+
+822.111
+
+Arbeitnehmerschutz
+
 5. Kapitel: Sonderschutz von Frauen
 1. Abschnitt: Beschäftigung bei Mutterschaft
 Art. 60
@@ -1651,9 +1598,9 @@ Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft
 
 liche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über
 9 Stunden hinaus.
-2 Für das Stillen im ersten Lebensjahr ist die Stillzeit wie folgt an die Arbeitszeit
+2 Für das Stillen im ersten Lebensjahr ist die Stillzeit wie folgt an die Arbeitszeit an-
 
-anzurechnen:
+zurechnen:
 a.
 
 Stillzeit im Betrieb gilt als Arbeitszeit;
@@ -1679,12 +1626,6 @@ Beschäftigungserleichterung
 dem vierten Schwangerschaftsmonat eine tägliche Ruhezeit von 12 Stunden und
 nach jeder zweiten Stunde zusätzlich zu den Pausen nach Artikel 15 des Gesetzes
 eine Kurzpause von 10 Minuten zu gewähren.
-25
-
-822.111
-
-Arbeitnehmerschutz
-
 2 Ab dem sechsten Schwangerschaftsmonat sind stehende Tätigkeiten auf insgesamt
 
 4 Stunden pro Tag zu beschränken.
@@ -1704,9 +1645,15 @@ vorliegt, oder wenn eine solche durch geeignete Schutzmassnahmen ausgeschaltet
 werden kann. Vorbehalten bleiben weitere Ausschlussgründe nach Absatz 4.
 2 Kann eine gefährliche gesundheitliche Belastung für Mutter und Kind nur durch
 
-das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei
-heraus, dass das Schutzziel nicht erreicht wird, ist nach den Artikeln 64 Absatz 2
-bzw. 65 zu verfahren.
+das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei heraus, dass das Schutzziel nicht erreicht wird, ist nach den Artikeln 64 Absatz 2 bzw.
+65 zu verfahren.
+
+26
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 3 Als gefährliche und beschwerliche Arbeiten für schwangere Frauen und stillende
 
 Mütter gelten alle Arbeiten, die sich erfahrungsgemäss nachteilig auf die Gesundheit
@@ -1741,23 +1688,14 @@ Arbeiten unter Einwirkung schädlicher Stoffe oder Mikroorganismen;
 
 h.
 
-Arbeiten in Arbeitszeitsystemen, die erfahrungsgemäss zu einer starken
-Belastung führen.
+Arbeiten in Arbeitszeitsystemen, die erfahrungsgemäss zu einer starken Belastung führen.
 
 4 Das Eidgenössische Volkswirtschaftsdepartement legt in einer Verordnung fest,
 
-wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu
-beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf
+wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf
 Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen
 Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden Müttern verboten sind.
-
-26
-
-Verordnung 1 zum Arbeitsgesetz
-
 Art. 63
-
-822.111
 
 Risikobeurteilung und Unterrichtung
 (Art. 35 und 48 ArG)
@@ -1772,8 +1710,11 @@ nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 19835
 in einem Betrieb oder Betriebsteil nach Artikel 62 und bei jeder bedeutenden Änderung der Arbeitsbedingungen.
 3 Das Ergebnis der Risikobeurteilung ist schriftlich festzuhalten, ebenso die vom
 
-Spezialisten der Arbeitssicherheit vorgeschlagenen Schutzmassnahmen. Bei der
-Risikobeurteilung sind zu beachten:
+Spezialisten der Arbeitssicherheit vorgeschlagenen Schutzmassnahmen. Bei der Risikobeurteilung sind zu beachten:
+
+5
+6
+
 a.
 
 die Vorschriften nach Artikel 62 Absatz 4;
@@ -1786,10 +1727,16 @@ c.
 
 die Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen
 und Berufskrankheiten.
+SR 832.30
+SR 822.113
 
-4 Der Arbeitgeber hat dafür zu sorgen, dass Frauen mit beschwerlichen und gefähr-
+27
 
-lichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
+822.111
+
+Arbeitnehmerschutz
+
+4 Der Arbeitgeber hat dafür zu sorgen, dass Frauen mit beschwerlichen und gefährlichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
 
 3. Abschnitt: Beschäftigungseinschränkungen und -verbote
 Art. 64
@@ -1806,23 +1753,11 @@ die ihre Leistungsfähigkeit übersteigen.
 sie ungefährlichen und gleichwertigen Arbeitsplatz zu versetzen, wenn:
 a.
 
-5
-6
-
 die Risikobeurteilung eine Gefahr für die Sicherheit und Gesundheit von
 Mutter oder Kind ergibt und keine geeignete Schutzmassnahme getroffen
 werden kann; oder
 
-SR 832.30
-SR 822.113
-
-27
-
-822.111
-
 b.
-
-Arbeitnehmerschutz
 
 feststeht, dass die betroffene Frau Umgang hat mit Stoffen, Mikroorganismen oder Arbeiten ausführt, die mit einem hohen Gefahrenpotenzial nach
 Artikel 62 Absatz 4 verbunden sind.
@@ -1839,8 +1774,10 @@ Art. 66
 Verbotene Arbeiten
 (Art. 36a ArG)
 
-Frauen dürfen nicht zu Arbeiten auf Untertage-Baustellen herangezogen werden,
-ausser für:
+Frauen dürfen nicht zu Arbeiten auf Untertage-Baustellen herangezogen werden, ausser für:
+
+28
+
 a.
 
 wissenschaftliche Tätigkeiten;
@@ -1857,6 +1794,10 @@ d.
 
 kurzfristige Tätigkeiten nicht handwerklicher Art.
 
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 6. Kapitel:
 Besondere Pflichten der Arbeitgeber und Arbeitnehmer
 1. Abschnitt: Betriebsordnung
@@ -1869,10 +1810,11 @@ Vereinbarte oder erlassene Betriebsordnung
 
 sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 19937 erfolgt
 ist.
-2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf im Betrieb
+2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf
+
+im Betrieb
 gut sichtbar anzuschlagen oder den Arbeitnehmern und Arbeitnehmerinnen auszuhändigen. Innert vier Wochen können die Arbeitnehmer oder Arbeitnehmerinnen
 schriftlich dazu Stellung nehmen oder sie sind vom Arbeitgeber mündlich anzuhören.
-
 Art. 68
 
 Bekanntmachung der Betriebsordnung
@@ -1881,23 +1823,10 @@ Bekanntmachung der Betriebsordnung
 1 Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitneh-
 
 mern oder Arbeitnehmerinnen auszuhändigen.
-
-7
-
-28
-
-SR 822.14
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
-2 Die Betriebsordnung ist der kantonalen Behörde in drei Ausfertigungen zuzustel-
-
-len, von denen eine an das zuständige Eidgenössische Arbeitsinspektorat weiterzuleiten ist.
+2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.8
 
 2. Abschnitt:
-Weitere Pflichten gegenüber Arbeitnehmern und Arbeitnehmerinnnen
+Weitere Pflichten gegenüber Arbeitnehmern und Arbeitnehmerinnen
 Art. 69
 
 Bekanntgabe der Arbeitszeiten und der Schutzvorschriften
@@ -1907,20 +1836,33 @@ Bekanntgabe der Arbeitszeiten und der Schutzvorschriften
 
 satzzeiten, Pikettdienst, Einsatzpläne, bewilligte Stundenpläne und deren Änderungen sind die Arbeitnehmer und Arbeitnehmerinnen beizuziehen. Über den Zeitpunkt
 der konkreten Einführung der massgeblichen Arbeitszeiten sind die Arbeitnehmer
-und Arbeitnehmerinnen möglichst frühzeitig zu informieren, in der Regel zwei
-Wochen vor einem geplanten Einsatz mit neuen Arbeitszeiten.
+und Arbeitnehmerinnen möglichst frühzeitig zu informieren, in der Regel zwei Wochen vor einem geplanten Einsatz mit neuen Arbeitszeiten.
 2 Besondere Schutzvorschriften nach Artikel 47 Absatz 1 Buchstabe b des Gesetzes
 
 sind die Vorschriften des Gesetzes und dieser Verordnung über den Jugendschutz,
 die Mutterschaft und die zu gewährenden Ausgleichsruhezeiten für geleistete Nachtarbeit.
+
+7
+8
+
+SR 822.14
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1347).
+
+29
+
+822.111
+
 Art. 70
+
+Arbeitnehmerschutz
 
 Information und Anleitung der Arbeitnehmer
 (Art. 48 ArG)
 
-1 Der Arbeitgeber muss dafür sorgen, dass alle in seinem Betrieb beschäftigten
+1 Der Arbeitgeber muss dafür sorgen, dass alle in seinem Betrieb beschäftigten Ar-
 
-Arbeitnehmer und Arbeitnehmerinnen, einschliesslich der dort tätigen Arbeitnehmer
+beitnehmer und Arbeitnehmerinnen, einschliesslich der dort tätigen Arbeitnehmer
 und Arbeitnehmerinnen eines andern Betriebes, ausreichend und angemessen informiert und angeleitet werden über die Organisation der Arbeitszeit, die Gestaltung
 der Stundenpläne und die bei Nachtarbeit vorgesehenen Massnahmen im Sinne von
 Artikel 17e des Gesetzes. Diese Anleitung hat im Zeitpunkt des Stellenantritts und
@@ -1938,15 +1880,7 @@ Beizug der Arbeitnehmer
 vorgängig über Besuche der Vollzugsbehörde zu informieren und auf ihren Wunsch
 in geeigneter Form zu Abklärungen und Betriebsbesuchen derselben beizuziehen.
 Bei unangemeldeten Betriebsbesuchen sind die Arbeitnehmer und Arbeitnehmerinnen ebenfalls beizuziehen.
-2 Der Arbeitgeber hat den Arbeitnehmern und Arbeitnehmerinnen oder deren Ver-
-
-tretung im Betrieb von Anordnungen der Vollzugsbehörde Kenntnis zu geben.
-
-29
-
-822.111
-
-Arbeitnehmerschutz
+2 Der Arbeitgeber hat den Arbeitnehmern und Arbeitnehmerinnen oder deren Vertretung im Betrieb von Anordnungen der Vollzugsbehörde Kenntnis zu geben.
 
 3. Abschnitt: Pflichten gegenüber Vollzugs- und Aufsichtsorganen
 Art. 72
@@ -1970,6 +1904,9 @@ Verzeichnisse und andere Unterlagen
 1 Die Verzeichnisse und Unterlagen haben alle Angaben zu enthalten, die für den
 
 Vollzug des Gesetzes notwendig sind, namentlich müssen daraus ersichtlich sein:
+
+30
+
 a.
 
 die Personalien der Arbeitnehmer und der Arbeitnehmerinnen;
@@ -1978,6 +1915,10 @@ b.
 
 die Art der Beschäftigung sowie Ein- und Austritt der Arbeitnehmer oder der
 Arbeitnehmerinnen;
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 c.
 
@@ -2019,16 +1960,9 @@ das Vorliegen von Ausschlussgründen oder die Ergebnisse der Risikobeurteilung b
 3 Die Vollzugs- und Aufsichtsorgane können Einsicht nehmen in weitere Verzeich-
 
 nisse und Unterlagen, soweit das für die Erfüllung ihrer Aufgaben notwendig ist.
-Sofern es für die Ermittlung notwendig ist, kann die zuständige Behörde diese
-Unterlagen und Verzeichnisse mitnehmen. Nach Abschluss der Ermittlungen sind
-diese dem Arbeitgeber zurückzugeben.
-30
-
-Verordnung 1 zum Arbeitsgesetz
-
+Sofern es für die Ermittlung notwendig ist, kann die zuständige Behörde diese Unterlagen und Verzeichnisse mitnehmen. Nach Abschluss der Ermittlungen sind diese
+dem Arbeitgeber zurückzugeben.
 Art. 74
-
-822.111
 
 Altersausweis
 (Art. 29 Abs. 4 ArG)
@@ -2047,12 +1981,20 @@ Art. 75
 Bundesamt
 (Art. 42 Abs. 3 ArG)
 
-1
+1 Das Staatssekretariat für Wirtschaft (Bundesamt) ist die Fachstelle des Bundes für
 
-Das Staatssekretariat für Wirtschaft (Bundesamt) mit seinen eidgenössischen
-Arbeitsinspektoraten und dem Bereich Arbeitsmedizin und Arbeitshygiene ist die
-Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namentlich folgende
-Aufgaben:
+den Arbeitnehmerschutz. Es hat namentlich folgende Aufgaben:9
+9
+
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1347).
+
+31
+
+822.111
+
+Arbeitnehmerschutz
+
 a.
 
 Es beaufsichtigt und koordiniert die Durchführung des Gesetzes durch die
@@ -2074,8 +2016,7 @@ Es beschafft Informationen auf dem Gebiet des Arbeitnehmerschutzes.
 
 e.
 
-Es stellt Fachleute und nötige Infrastrukturen für die Beurteilung und
-Lösung komplexer Fragen, Probleme und Vorfälle bereit.
+Es stellt Fachleute und nötige Infrastrukturen für die Beurteilung und Lösung komplexer Fragen, Probleme und Vorfälle bereit.
 
 f.
 
@@ -2097,44 +2038,37 @@ Es vollzieht das Gesetz und seine Verordnungen in den Betrieben und Verwaltungen
 
 j.
 
-Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
-Gesetzes im koordinierten Bundesverfahren nach Artikel 62a-62c des
+Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199710 durch.
 
-31
-
-822.111
-
-Arbeitnehmerschutz
-
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978
-durch.
-2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu
-allen Betrieben.
+2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu allen Betrieben.
 3 Das Bundesamt kann auf Gesuch hin gegen Ersatz der Kosten ganz oder teilweise
 Aufgaben eines Kantons übernehmen, wenn dieser mangels personeller, fachlicher
 oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
-4 Für Gesuche, Bewilligungen und Genehmigungen kann das Bundesamt einheitliche Formulare vorschreiben.
+4 Für Gesuche, Bewilligungen und Genehmigungen kann das Bundesamt einheitli-
 
-Art. 76
+che Formulare vorschreiben.
+Art. 7611
 
-Kreise und Amtssitze der Eidgenössischen Arbeitsinspektorate
-(Art. 42 Abs. 4 ArG)
+Gebietszuständigkeit der Eidgenössischen Arbeitsinspektion
 
-Für die Eidgenössischen Arbeitsinspektorate werden folgende Kreise gebildet:
-I.
+Das Eidgenössische Volkswirtschaftsdepartement legt die Gebietszuständigkeit der
+Organe der Eidgenössischen Arbeitsinspektion im Sinn von Artikel 42 Absatz 4 des
+Gesetzes fest.
 
-Kreis mit Amtssitz Lausanne: die Kantone Bern (Amtsbezirke Biel, Courtelary, Münster, Neuenstadt), Freiburg, Waadt, Wallis, Neuenburg, Genf und
-Jura;
+10
+11
 
-II.
+32
 
-Kreis mit Amtssitz Aarau: die Kantone Bern (übrige Amtsbezirke), Solothurn, Baselstadt, Baselland und Aargau;
+SR 172.010
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1347).
 
-III. Kreis mit Amtssitz Zürich: die Kantone Zürich, Luzern, Uri, Schwyz,
-Obwalden, Nidwalden, Zug und Tessin;
-IV. Kreis mit Amtssitz St. Gallen: die Kantone Glarus, Schaffhausen, Appenzell
-A. Rh., Appenzell I. Rh., St. Gallen, Graubünden und Thurgau.
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 77
+
+822.111
 
 Verfügungen des Bundesamtes und Ersatzmassnahmen
 (Art. 42, 50, 51 und 53 ArG)
@@ -2149,32 +2083,19 @@ Verfügungen im Sinne vorsorglicher Massnahmen getroffen werden.
 Massnahmen sind nachträglich zu bestätigen und zu begründen. Dem Arbeitgeber ist
 eine Frist anzusetzen, innert der er den gesetzmässigen Zustand herbeizuführen und
 darüber Bericht zu erstatten hat.
-3 Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und
+3 Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und an-
 
-angeordneten Massnahmen nach, so ergreift das Bundesamt die zur Durchsetzung
+geordneten Massnahmen nach, so ergreift das Bundesamt die zur Durchsetzung
 notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 Gegen Verfügungen des Bundesamtes
-
-kann nach dem Verwaltungverfahrensgesetz vom 20. Dezember 19689 Beschwerde bei der Rekurskommission EVD erhoben werden.
-8
-9
-
-32
-
-SR 172.010
-SR 172.021
-
-Verordnung 1 zum Arbeitsgesetz
+4 Gegen Verfügungen des Bundesamtes kann nach dem Verwaltungverfahrensgesetz vom 20. Dezember 196812 Beschwerde bei der Rekurskommission EVD erhoben werden.
 
 Art. 78
-
-822.111
 
 Massnahmen der Oberaufsicht
 (Art. 42 ArG)
 
-Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
-widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen zur
+Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt
+die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen zur
 Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
@@ -2186,6 +2107,9 @@ Aufgaben
 1 Soweit der Vollzug des Gesetzes und der Verordnungen nicht dem Bunde vorbe-
 
 halten ist, nehmen die kantonalen Behörden diesen wahr; insbesondere haben sie:
+
+12
+
 a.
 
 Kontrollen in den Betrieben über die Einhaltung der Vorschriften des Gesetzes und der Verordnungen durchzuführen;
@@ -2198,6 +2122,14 @@ des Arbeitsgesetzes betraute Personen in Fragen der Anwendung des Gesetzes und d
 c.
 
 Arbeitgeber, Arbeitnehmer, deren Organisationen sowie weitere Fachorganisationen und andere interessierte Stellen über aktuelle Fragen und Entwicklungen zu informieren.
+
+SR 172.021
+
+33
+
+822.111
+
+Arbeitnehmerschutz
 
 2 Die Kantone sorgen dafür, dass:
 
@@ -2218,12 +2150,10 @@ werden; und
 d.
 
 das Anstellungsverhältnis der Aufsichtspersonen diesen die nötige Stetigkeit
-bei ihrer Beschäftigung erlaubt und die Wahrung ihrer Unabängigkeit
-gewährleistet.
+bei ihrer Beschäftigung erlaubt und die Wahrung ihrer Unabängigkeit gewährleistet.
 
-3 Das Bundesamt erlässt Richtlinien hinsichtlich des Aus- und Weiterbildungsstandards und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in
-Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben
-sowie ihrer Komplexität.
+3 Das Bundesamt erlässt Richtlinien hinsichtlich des Aus- und Weiterbildungsstandards und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben sowie
+ihrer Komplexität.
 
 Art. 80
 
@@ -2231,12 +2161,6 @@ Mitteilungen und Berichterstattung
 (Art. 41 ArG)
 
 1 Die Kantone haben dem Bundesamt mitzuteilen:
-
-33
-
-822.111
-
-Arbeitnehmerschutz
 
 a.
 
@@ -2263,10 +2187,22 @@ internationale Arbeitsamt sowie die zur Wahrnehmung der Oberaufsicht nötigen
 Angaben.
 3 Die vom Bundesamt verlangten Angaben sind diesem innert drei Monaten nach
 Ablauf des Berichtsjahres einzureichen.
-4 Die kantonale Behörde hat dem zuständigen Eidgenössischen Arbeitsinspektorat
+4 Die
 
-eine Ausfertigung der erteilten Arbeitszeitbewilligungen zuzustellen und ihm
-Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 5l Absätze 2 und 3 sowie 52 und 53 des Gesetzes getroffen hat.
+kantonale Behörde hat dem Bundesamt eine Ausfertigung der erteilten
+Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
+und 53 des Gesetzes getroffen hat.13
+
+13
+
+34
+
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1347).
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 3. Abschnitt: Eidgenössische Arbeitskommission
 Art. 81
@@ -2305,12 +2241,6 @@ len und Sachverständige beiziehen.
 
 nössischen Volkswirtschaftsdepartement erlassen.
 
-34
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 8. Kapitel: Datenschutz und Datenverwaltung
 1. Abschnitt: Schweigepflicht, Datenbekanntgabe und Auskunftsrecht
 Art. 82
@@ -2318,8 +2248,7 @@ Art. 82
 Schweigepflicht
 (Art. 44 ArG)
 
-1 Die Schweigepflicht nach Artikel 44 des Gesetzes erstreckt sich auf die Aufsichtsund Vollzugsbehörden des Arbeitsgesetzes, die Mitglieder der Eidgenössischen
-Arbeitskommission, beigezogene Sachverständige und Fachinspektoren.
+1 Die Schweigepflicht nach Artikel 44 des Gesetzes erstreckt sich auf die Aufsichtsund Vollzugsbehörden des Arbeitsgesetzes, die Mitglieder der Eidgenössischen Arbeitskommission, beigezogene Sachverständige und Fachinspektoren.
 2 Werden Sachverständige und Fachinspektoren beigezogen, sind diese auf die
 Schweigepflicht gegenüber Dritten schriftlich aufmerksam zu machen.
 
@@ -2333,6 +2262,13 @@ wurde oder ihr nicht aus den Umständen ersichtlich ist, muss die betroffene Per
 über die Bekanntgabe und den tatsächlichen Umfang der Personendaten informiert
 werden und es ist ihr Gelegenheit einzuräumen, sich dazu zu äussern.
 2 Auf die Einräumung des rechtlichen Gehörs vor der Datenbekanntgabe kann verzichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
+
+35
+
+822.111
+
+Arbeitnehmerschutz
+
 3 Eine generelle Datenbekanntgabe besonders schützenswerter Personendaten erfolgt
 
 allein zu statistischen Zwecken des Bundesamtes für Statistik, sofern sich dieses für
@@ -2354,12 +2290,6 @@ erfolgt an die Vollzugs- und Aufsichtsbehörden des Arbeits- und Unfallversicher
 
 schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches oder
 ein erhebliches privates Interesse geltend gemacht werden kann.
-
-35
-
-822.111
-
-Arbeitnehmerschutz
 
 2. Abschnitt: Informations- und Dokumentationssysteme
 Art. 85
@@ -2384,10 +2314,11 @@ Betriebe, die im Rahmen des Vollzugs und der Oberaufsicht besucht werden;
 
 d.
 
-Betriebe, die der Plangenehmigungspflicht nach Artikel 7 Absatz 4 des
-Gesetzes unterstehen.
+Betriebe, die der Plangenehmigungspflicht nach Artikel 7 Absatz 4 des Gesetzes unterstehen.
 
 2 Das Betriebsregister enthält folgende Daten:
+
+36
 
 a.
 
@@ -2417,6 +2348,10 @@ g.
 
 Protokolle über Betriebsbesuche;
 
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 h.
 
 Pläne, Planbeschreibungen, Plangenehmigungen, Betriebsbewilligungen,
@@ -2426,10 +2361,9 @@ i.
 
 den Grund des Eintrages.
 
-3 Die kantonale Behörde führt für alle Betriebe des Gesetzes ein kantonales BR,
+3 Die kantonale Behörde führt für alle Betriebe des Gesetzes ein kantonales BR, so-
 
-soweit es zur Aufgabenerfüllung notwendig ist. Das kantonale BR enthält die in
-Absatz 2 genannten Daten.
+weit es zur Aufgabenerfüllung notwendig ist. Das kantonale BR enthält die in Absatz 2 genannten Daten.
 Art. 86
 
 Automatisiertes Informations- und Dokumentationssystem
@@ -2438,8 +2372,6 @@ Automatisiertes Informations- und Dokumentationssystem
 1 Für die Bearbeitung und Verwaltung der Aufsichts- und Vollzugstätigkeiten richtet
 das Bundesamt ein automatisiertes Informations- und Dokumentationssystem ein
 für:
-
-36
 
 a.
 
@@ -2461,11 +2393,7 @@ e.
 
 die arbeitsrechtliche Datenbank (Auskünfte und Kartothek);
 
-Verordnung 1 zum Arbeitsgesetz
-
 f.
-
-822.111
 
 die Vollzugsdatenbank der Eidgenössischen Koordinationskommission für
 Arbeitssicherheit;
@@ -2493,13 +2421,20 @@ Erfüllung des gesetzlichen Auftrages nötig ist.
 
 ligt sind, können uneingeschränkt in nicht besonders schützenswerte Personendaten
 Einsicht nehmen. Das Gleiche gilt umgekehrt für das Bundesamt.
-3 Der Zugriff auf besonders schützenswerte Personendaten muss im Rahmen der
+3 Der Zugriff auf besonders schützenswerte Personendaten muss im Rahmen der ge-
 
-gegenseitigen Rechtshilfe begründet werden.
+genseitigen Rechtshilfe begründet werden.
 4 Das Bundesamt und die Kantone haben die erforderlichen Massnahmen zu ergrei-
 
 fen, damit nicht unbefugte Dritte auf die Daten zugreifen können.
+
+37
+
+822.111
+
 Art. 88
+
+Arbeitnehmerschutz
 
 Eingabe, Mutation und Archivierung von Daten
 (Art. 44b ArG)
@@ -2516,22 +2451,10 @@ Art. 89
 Datenschutz
 (Art. 16 Abs. 2 DSG, Art. 44–46 ArG)
 
-Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
-Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199210 über den Datenschutz, soweit das Gesetz (ArG) keine abweichenden
+Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
+19. Juni 199214 über den Datenschutz, soweit das Gesetz (ArG) keine abweichenden
 Bestimmungen kennt.
-
-10
-
-SR 235.1
-
-37
-
-822.111
-
 Art. 90
-
-Arbeitnehmerschutz
 
 Strafbestimmung
 
@@ -2541,7 +2464,7 @@ richtet sich nach dem Datenschutzgesetz.
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196611 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196615 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2550,17 +2473,28 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
+
+14
+15
+
+38
+
+SR 235.1
+[AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367, 1978
+1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 93
+
+822.111
 
 Einführung des neuen Rechts
 
-1 Betriebe, die für die Einführung der Änderung vom 20. März 199812 des Gesetzes
+1 Betriebe, die für die Einführung der Änderung vom 20. März 199816 des Gesetzes
 
-und dieser Verordnung umfangreiche organisatorische oder vertragliche Anpassungen vornehmen müssen wie namentlich von Gesamtarbeitsverträgen, Betriebshandbüchern oder –reglementen, ISO-Zertifizierungen, Stunden- und Schichtplänen,
-haben ab Inkrafttreten der Änderung vom 20. März 1998 des Gesetzes und dieser
-Verordnung bis zum 31. Januar 2001 Zeit für die betriebliche Umsetzung, sofern
-sich die Anpassungen nicht auf den Zeitpunkt des Inkrafttretens hin verwirklichen
-lassen.
+und dieser Verordnung umfangreiche organisatorische oder vertragliche Anpassungen vornehmen müssen wie namentlich von Gesamtarbeitsverträgen, Betriebshandbüchern oder –reglementen, ISO-Zertifizierungen, Stunden- und Schichtplänen, haben ab Inkrafttreten der Änderung vom 20. März 1998 des Gesetzes und dieser Verordnung bis zum 31. Januar 2001 Zeit für die betriebliche Umsetzung, sofern sich
+die Anpassungen nicht auf den Zeitpunkt des Inkrafttretens hin verwirklichen lassen.
 2 Auf den Umsetzungszeitpunkt hin können die Änderungen vom 20. März 1998 des
 
 Gesetzes und dieser Verordnung nur als Ganzes in den Betrieben eingeführt werden.
@@ -2569,27 +2503,15 @@ Gesetzes und dieser Verordnung nur als Ganzes in den Betrieben eingeführt werde
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
-
-11
-12
-
-38
-
-[AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367, 1978
-1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
-AS 2000 1569
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200013 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200017 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
-13
+16
+17
 
+AS 2000 1569
 BBl 2000 2136. Dieses BG ist noch nicht in Kraft getreten.
 
 39

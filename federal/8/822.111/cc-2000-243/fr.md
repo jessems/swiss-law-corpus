@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20000801-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 27 juin 2000)
+du 10 mai 2000 (Etat le 4 juin 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -561,7 +561,7 @@ Circonstances exceptionnelles
 1 Le travail supplémentaire peut également être effectué de nuit ou le dimanche et
 excéder la durée autorisée du travail quotidien, pour autant qu’il s’agisse d’activités
 temporaires, effectuées dans des cas d’urgence qui sont indépendants de la volonté
-des personnes concernées, et qu' aucune autre solution acceptable ne permette de
+des personnes concernées, et qu’aucune autre solution acceptable ne permette de
 parer à leurs conséquences, notamment dans les cas suivants:
 
 a.
@@ -646,7 +646,7 @@ est régulièrement tributaire d’une durée d’exploitation de 18 heures en r
 
 b.
 
-n’exige pas plus d'une heure de travail située au début ou à la fin du travail
+n’exige pas plus d’une heure de travail située au début ou à la fin du travail
 de nuit; et
 
 c.
@@ -1033,7 +1033,8 @@ Art. 39
 Travail continu atypique
 (art. 10, 17, 19, 25, et 24, al. 5, en relation avec l’art. 26 LTr)
 
-1 Les art. 37 et 38 ne sont pas applicables aux travailleurs qui, occupés dans un système d’exploitation continu, ne participent qu’à certaines équipes ou n’inter-viennent que certains jours.
+1 Les art. 37 et 38 ne sont pas applicables aux travailleurs qui, occupés dans un système d’exploitation continu, ne participent qu’à certaines équipes ou n’interviennent
+que certains jours.
 2 L’occupation de travailleurs en équipes de fin de semaine entre le jeudi soir
 (20 heures) et le lundi matin (de 5 à 7 heures) est admise pour autant:
 
@@ -1298,7 +1299,7 @@ pour autant que l’entreprise prenne les mesures considérées comme nécessair
 sauvegarder la santé du travailleur.
 5 Lorsque le travailleur est déclaré apte à certaines conditions, le médecin chargé de
 l’examen est libéré du secret médical envers l’employeur lorsque la prise de mesures
-au sein de l’entreprise l'exige et que le travailleur y consent.
+au sein de l’entreprise l’exige et que le travailleur y consent.
 
 Section 2
 
@@ -1522,8 +1523,8 @@ semaine. Le repos quotidien est de 12 heures consécutives au moins.
 ger l’employeur à les annoncer.
 Art. 54
 
-Occupation, aux fins de la préparation au choix d’une profession, de
-jeunes gens soumis à la scolarité obligatoire
+Occupation, aux fins de la préparation au choix d’une profession,
+de jeunes gens soumis à la scolarité obligatoire
 (art. 30, al. 2, LTr)
 
 1 Aux fins de se préparer au choix d’une profession, les jeunes gens soumis à la
@@ -1550,7 +1551,9 @@ obligatoire
 
 rité cantonale peut, dans les cas d’espèce, autoriser l’emploi régulier de jeunes gens
 de plus de 14 ans libérés de la scolarité obligatoire.
-2 La demande de permis est assortie d’un certificat médical établissant que l’ado-lescent n’est atteint d’aucune maladie ou infirmité ni d’aucun trouble de croissance qui
+2 La demande de permis est assortie d’un certificat médical établissant que l'adoles-
+
+cent n’est atteint d’aucune maladie ou infirmité ni d’aucun trouble de croissance qui
 s’opposerait à l’emploi prévu.
 3 La délivrance du permis est subordonnée aux conditions que l’état de santé de
 l’adolescent lui permette d’exercer une activité régulière avant l’âge dit normal, que
@@ -1747,9 +1750,8 @@ l’expérience a révélé les fortes contraintes.
 
 4 Le Département fédéral de l’économie définit par voie d’ordonnance les critères
 d’évaluation des activités dangereuses ou pénibles au sens de l’al. 3. Il détermine en
-outre les substances, micro-organismes et activités qui, à la lumière de l'expérience
-et de l'état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de l'enfant, et pour lesquels tout contact
-au cours de la grossesse et de l'allaitement doit être interdit.
+outre les substances, micro-organismes et activités qui, à la lumière de l’expérience
+et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de l’enfant, et pour lesquels tout contact au cours de la grossesse et de l’allaitement doit être interdit.
 
 Art. 63
 
@@ -1886,8 +1888,7 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis en trois exemplaires à l’autorité cantonale, qui
-en transmet un à l’inspection fédérale du travail concernée.
+2 Le règlement d’entreprise est remis à l’autorité cantonale.8
 
 Section 2
 
@@ -1905,12 +1906,14 @@ raires de travail en vigueur dans l’entreprise, tels qu’horaires usuels, ser
 prévue sur la base de nouveaux horaires.
 2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
 loi les prescriptions de la loi et de la présente ordonnance sur la protection des jeunes gens et sur celle de la maternité, ainsi que la fixation de périodes de repos compensatoire pour le travail de nuit.
-
 7
+8
 
 28
 
 RS 822.14
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
 
 O 1 relative à la loi sur le travail
 
@@ -2032,26 +2035,24 @@ de surveillance pour chaque jeune travailleur.
 naissance ou d’origine ou, pour les étrangers nés hors de Suisse, par l’autorité de
 police compétente en la matière.
 
+30
+
+O 1 relative à la loi sur le travail
+
 Chapitre 7
 Section 1
 Art. 75
+
+822.111
 
 Attributions et organisation des autorités
 Confédération
 Office fédéral
 (art. 42, al. 3, LTr)
 
-1 Le Secrétariat d’Etat à l’économie (office fédéral), avec ses inspections fédérales
-du travail et son domaine en charge de la médecine et de l’hygiène du travail, repré-
+1 Le Secrétariat d’Etat à l’économie (office fédéral) représente le service de la Con-
 
-30
-
-O 1 relative à la loi sur le travail
-
-822.111
-
-sente le service de la Confédération auquel ressortit la protection des travailleurs. Il
-est notamment chargé:
+fédération auquel ressortit la protection des travailleurs. Il est notamment chargé:9
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -2103,7 +2104,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la
 loi dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c
 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration8.
+l’administration10.
 
 2 Les entreprises donnent à l’office fédéral accès à leurs locaux, pour autant que
 l’exigent les tâches fixées à l’al. 1.
@@ -2112,17 +2113,11 @@ l’exigent les tâches fixées à l’al. 1.
 tégralement ou partiellement certaines tâches incombant à un canton qui se trouve,
 faute de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire
 face.
-4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les demandes, permis et approbations.
+9
+10
 
-Art. 76
-
-Arrondissements et sièges des inspections fédérales du travail
-(art. 42, al. 4, LTr)
-
-Les inspections fédérales du travail forment les arrondissements suivants:
-
-8
-
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
 RS 172.010
 
 31
@@ -2131,29 +2126,29 @@ RS 172.010
 
 Protection des travailleurs
 
-Ier arrondissement, siège à Lausanne: cantons de Berne (districts de Bienne, Courtelary, Moutier et La Neuveville), de Fribourg, de Vaud, du Valais, de Neuchâtel, de
-Genève et du Jura;
-IIe arrondissement, siège à Aarau: cantons de Berne (moins les districts susmentionnés), de Soleure, de Bâle-Ville, de Bâle-Campagne et d’Argovie;
-IIIe arrondissement, siège à Zurich: cantons de Zurich, de Lucerne, d’Uri, de
-Schwyz, d'Obwald, de Nidwald, de Zoug et du Tessin;
-IVe arrondissement, siège à Saint-Gall: cantons de Glaris, de Schaffhouse, d’Appenzell Rh.-Ext., d’Appenzell Rh.-Int., de Saint-Gall, des Grisons et de Thurgovie.
+4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les demandes, permis et approbations.
+
+Art. 7611
+
+Compétences territoriales des inspections fédérales
+
+Le Département fédéral de l'économie attribue aux inspections fédérales les régions
+qui relèvent de leurs compétences au sens de l'art. 42, al. 4, de la loi.
 Art. 77
 
 Décisions de l’office fédéral et mesures compensatoires
 (art. 42, 50, 51 et 53 LTr)
 
 1 L’office fédéral peut, dans le cadre de ses tâches, prononcer des décisions à
-l’encontre de l’employeur et lui enjoindre de prendre les mesures nécessaires au rétablissement de l’ordre légal. S’il y a péril en la demeure, il peut prendre des décisions à titre de mesures provisionelles.
+l’encontre de l’employeur et lui enjoindre de prendre les mesures nécessaires au rétablissement de l’ordre légal. S’il y a péril en la demeure, il peut prendre des décisions à titre de mesures provisionnelles.
 2 Les décisions prévues à l’al. 1 sont notifiées par écrit; les mesures provisoires sont
 confirmées ultérieurement et motivées. Un délai est imparti à l’employeur pour appliquer la loi et donner confirmation des mesures prises.
-3 Si l’employeur n’a pas appliqué les décisions ou les mesures prescrites à
-l’expiration du délai imparti, l’office fédéral ordonne l’exécution aux frais de
-l’employeur et sous réserve de sanctions pénales.
+3 Si l’employeur n’a pas appliqué les décisions ou les mesures prescrites à l’expiration du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
+sous réserve de sanctions pénales.
 4 Les
 
 décisions de l’office fédéral peuvent, conformément à la loi fédérale du
-20 décembre 1968 sur la procédure administrative9, faire l’objet d’un recours devant
-la Commission fédérale de recours du Département fédéral de l’économie.
+20 décembre 1968 sur la procédure administrative12, faire l’objet d’un recours devant la Commission fédérale de recours du Département fédéral de l’économie.
 Art. 78
 
 Mesures concernant la haute surveillance
@@ -2173,20 +2168,22 @@ Attributions
 1 Pour autant que l’exécution de la loi et des ordonnances ne soit pas réservée à la
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
 
-9
+a
+
+11
+12
 
 32
 
+d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
+l’observation des prescriptions de la loi et des ordonnances;
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
 RS 172.021
 
 O 1 relative à la loi sur le travail
 
 822.111
-
-a
-
-d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
-l’observation des prescriptions de la loi et des ordonnances;
 
 b.
 
@@ -2254,10 +2251,14 @@ les décisions concernant les mesures d’ordre administratif, les décisions p�
 travail et celles qui sont nécessaires à l’exercice de la haute surveillance.
 3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
 qui suivent l’année de référence.
-4 L’autorité cantonale envoie à l’inspection fédérale du travail un exemplaire des
+4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
+la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.13
+13
 
-permis concernant la durée du travail qu’elle a délivrés et l’informe des décisions et
-mesures prises en vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
 33
 
 822.111
@@ -2326,8 +2327,7 @@ Communication de données personnelles sensibles
 1 Lorsque la personne concernée n’a pas été formellement informée ou qu’elle n’a,
 
 compte tenu des circonstances, manifestement pas connaissance de la communication de données la concernant, obligation est faite de lui notifier la communication
-et l’étendue effective de ces données, ainsi que de lui donner la possibilité de se
-prononcer.
+et l’étendue effective de ces données, ainsi que de lui donner la possibilité de se prononcer.
 
 34
 
@@ -2380,7 +2380,7 @@ travail;
 
 c.
 
-les entreprises visitées dans le cadre de la haute surveillance et de l’exé-cution;
+les entreprises visitées dans le cadre de la haute surveillance et de l'exécution;
 
 d.
 
@@ -2520,7 +2520,7 @@ Protection des données
 (art. 16, al. 2, LPD, art. 44 à 46 LTr)
 
 Les droits des personnes concernées, notamment les droits d’information, de rectification et d’effacement des données sont régis par les dispositions de la loi fédérale
-du 19 juin 1992 sur la protection des données10, sous réserve de clauses dérogatoires
+du 19 juin 1992 sur la protection des données14, sous réserve de clauses dérogatoires
 prévues par la loi (LTr).
 Art. 90
 
@@ -2537,10 +2537,10 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail11 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail15 est abrogée.
 
-10
-11
+14
+15
 
 RS 235.1
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977
@@ -2569,7 +2569,7 @@ Application du nouveau droit
 
 1 Les entreprises contraintes, eu égard à l’introduction de la modification du 20 mars
 
-1998 de la loi12 et de la présente ordonnance, d’effectuer des adaptations majeures
+1998 de la loi16 et de la présente ordonnance, d’effectuer des adaptations majeures
 d’ordre organisationnel ou contractuel dans les domaines des conventions collectives de travail, des manuels ou règlements d’entreprise, des certifications ISO, des
 plans horaires ou des plans d’équipes sont, pour autant que ces adaptations soient
 irréalisables à la date de la mise en vigueur, autorisées à différer l’application de la
@@ -2589,10 +2589,10 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles13.
+de données personnelles17.
 
-12
-13
+16
+17
 
 38
 
@@ -2632,7 +2632,7 @@ Travail de nuit et du dimanche pour l’impression de quotidiens et
 d’hebdomadaires, pour autant qu’ils présentent un lien étroit avec l’actualité.
 8. Fabrication de matières plastiques et de feuilles au moyen de moulage par
 injection, soufflage ou extrusion, y compris les procédés d’ennoblissement
-s'y rattachant directement
+s’y rattachant directement
 Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
 
 39
@@ -2648,11 +2648,11 @@ Travail de nuit et du dimanche en rapport avec les animaux de laboratoire et
 pour les activités indispensables dans des serres;
 Travail du dimanche pour prendre soin des animaux de laboratoire.
 10. Industrie textile
-Travail de nuit et du dimanche dans les filatures et le retordage, pour la fabrication de fil et de fils retors, y compris les procédés d’ennoblissement s'y rattachant directement;
+Travail de nuit et du dimanche dans les filatures et le retordage, pour la fabrication de fil et de fils retors, y compris les procédés d’ennoblissement s’y rattachant directement;
 Travail de nuit et du dimanche dans les ateliers de tissage ou de tricotage et dans
 les bonneteries pour fabriquer des tissus ou des tricots, y compris les procédés
-d’ennoblissement s'y rattachant directement;
-Travail de nuit et du dimanche dans les ateliers de broderies, y compris les procédés d’ennoblissement s'y rattachant directement.
+d’ennoblissement s’y rattachant directement;
+Travail de nuit et du dimanche dans les ateliers de broderies, y compris les procédés d’ennoblissement s’y rattachant directement.
 11. Industrie de la chaux et du ciment
 Travail de nuit et du dimanche pour toutes les opérations de mouture et de cuisson, ainsi que pour surveiller les installations d’alimentation en matières premières et d’évacuation des produits finis.
 12. Industrie céramique (tuileries, briqueteries, fabrication de céramique et de
