@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "422.111"
 title: "Verordnung über den Naturschutz"
 lang: "de"
-version: "1982-04-25"
-source: "https://www.lexfind.ch/tolv/186979/de"
+version: "1991-05-06"
+source: "https://www.lexfind.ch/tolv/186978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2121"
 format: "pdf"
 ---
 
-91
+371
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,25 +17,24 @@ Ausserrhodische Gesetzessammlung
 
 Verordnung
 über den Naturschutz
-Änderung vom 25. April 19821)
-Die Landsgemeinde des Kantons Appenzell A.Rh.
+1)
+
+Änderung vom 11. März 1991
+
+Der Kantonsrat des Kantons Appenzell A.Rh.
 beschliesst:
+
 I.
-Die Verordnung vom 8. Juni 1959 über den Naturschutz wird wie folgt geändert:
-Art. 7
-
-Strafverfolgung
-
-Übertretungen dieser Verordnung und der ergänzenden Vorschriften des
-Regierungsrates werden mit Konfiskation der widerrechtlich gepflückten
-Pflanzen sowie mit Busse geahndet.
+Die Verordnung vom 8. Juni 1959 über den Naturschutz wird wie folgt
+geändert:
+Art. 4 Abs. 2 aufgehoben.
 
 II.
-Die geänderte Bestimmung tritt mit der Annahme durch die Landsgemeinde2) in Kraft.
+Die Änderung tritt am 6. Mai 1991 in Kraft.
 
 ————————————
 1)
 
-Änderung gemäss Art. 31 lit. B des Gesetzes vom 25. April 1982 über das kantonale Strafrecht (bGS 311)
-2)
-25. April 1982
+Änderung gemäss Art. 42 lit. C der Verordnung vom 11. März 1991 über Beiträge
+an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung);
+bGS 721.12
