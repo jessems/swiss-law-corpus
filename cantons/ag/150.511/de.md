@@ -1,0 +1,163 @@
+---
+jurisdiction: "AG"
+number: "150.511"
+title: "Verordnung über die Gesetzessammlungen und das Amtsblatt"
+lang: "de"
+version: "1996-01-01"
+source: "https://www.lexfind.ch/tolv/1479/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/554"
+format: "pdf"
+---
+
+150.511
+
+Verordnung
+über die Gesetzessammlungen und das Amtsblatt
+(Publikationsverordnung, PuV)
+Vom 18. Oktober 1995 (Stand 1. Januar 1996)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf § 14 des Gesetzes über die Gesetzessammlungen und das Amtsblatt
+(Publikationsgesetz, PuG) 1),
+beschliesst:
+
+1. Aargauische Gesetzessammlung (AGS)
+§ 1
+Ordentliche Publikation, Erscheinungsweise
+1
+Die Aargauische Gesetzessammlung (AGS) ist das verbindliche Publikationsorgan
+für alle Recht setzenden Erlasse und Verträge des Kantons.
+2
+Sie erscheint in Loseblatt-Form nach Bedarf.
+§ 2
+Publikation in ausserordentlichen Lagen
+Ist eine ordentliche Veröffentlichung vor dem Inkrafttreten infolge
+ausserordentlicher Verhältnisse nicht möglich, so erfolgt die Bekanntmachung durch
+Presse, Radio, Fernsehen oder auf andere zweckmässige Weise.
+
+1
+
+§ 3
+Publikation durch Verweisung
+Die Publikation von Erlassen und Verträgen durch Verweisung wird durch das für
+den Erlass zuständige Organ angeordnet.
+2
+In die Aargauische Gesetzessammlung sind dabei aufzunehmen:
+a)
+Titel und Datum des Erlasses;
+1
+
+1)
+
+SAR 150.500
+
+AGS 1995 S. 180
+
+1
+
+150.511
+b)
+c)
+
+Nummer der Systematischen Sammlung des Aargauischen Rechts (SARNummer);
+Hinweis auf Einsichtsmöglichkeiten und Bezugsquellen.
+
+2. Systematische Sammlung des Aargauischen Rechts (SAR)
+§ 4
+Funktion, Nachführung
+1
+Die Systematische Sammlung des Aargauischen Rechts (SAR) enthält, nach
+Sachgebieten geordnet und in Loseblatt-Form, das an einem bestimmten Stichtag
+geltende kantonale Recht.
+2
+Die SAR wird mehrmals jährlich nachgeführt.
+
+3. Sonderdrucke
+§ 5
+Separatausgaben
+1
+Die Staatskanzlei gibt von den in der AGS veröffentlichten Erlassen in der Regel
+Sonderdrucke (Separata) heraus.
+2
+Sie bestimmt die Verkaufspreise nach Massgabe der Kosten.
+
+4. Gemeinsame Bestimmungen
+§ 6
+Redaktion, Berichtigung
+1
+Gesetzessammlungen und Separatausgaben werden von der Staatskanzlei
+herausgegeben.
+2
+Offensichtliche Versehen werden von der Staatskanzlei berichtigt. Vorbehalten
+bleibt die Berichtigung im ordentlichen Gesetzgebungsverfahren.
+§ 7
+Register
+Die Staatskanzlei gibt jährlich ein Register zu den Gesetzessammlungen heraus.
+
+1
+
+5. Amtsblatt
+§ 8
+Funktion, Herausgabe, Erscheinungsweise
+1
+Das Amtsblatt ist das allgemeine Publikationsorgan für amtliche
+Bekanntmachungen.
+2
+Es wird von der Staatskanzlei herausgegeben und erscheint in der Regel
+wöchentlich.
+
+2
+
+150.511
+§ 9
+Beilagen
+1
+Die Listen der Grossrats- und der Nationalratswahlen sowie die Resultate von
+eidgenössischen und kantonalen Wahlen und Abstimmungen können im Amtsblatt
+als Beilagen veröffentlicht werden.
+
+6. Bezug der Publikation
+§ 10
+Abonnemente
+1
+Die AGS, die Nachlieferungen zur SAR und das Amtsblatt sind im Abonnement
+erhältlich.
+
+7. Übergangs- und Schlussbestimmungen
+§ 11
+Nachpublikation
+1
+Erlasse und Recht setzende Verträge, die bisher nicht in der AGS veröffentlicht
+worden sind, müssen innert zwei Jahren nach Inkrafttreten des
+Publikationsgesetzes 1) nachpubliziert werden, sonst verlieren sie ihre verpflichtende
+Wirkung für Einzelpersonen.
+2
+Nachzupublizierende Erlasse und Verträge werden in ihrer aktuellen Fassung
+veröffentlicht.
+3
+Über die Nachpublikation entscheidet der Regierungsrat.
+4
+Vorbehalten bleibt die Publikation durch Verweisung.
+§ 12
+Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen
+mit dem Gesetz über die Gesetzessammlungen und das Amtsblatt
+(Publikationsgesetz, PuG) 2) am 1. Januar 1996 in Kraft.
+
+1
+
+Aarau, den 18. Oktober 1995
+
+Regierungsrat Aargau
+Landammann
+WERTLI
+Staatsschreiber
+GUT
+
+1)
+2)
+
+SAR 150.500
+AGS 1995 S. 167
+
+3
