@@ -4,8 +4,8 @@ sr: "811.112.242"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/8"
 title: "Ordonnance du 24 octobre 1996 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Lausanne"
 lang: "fr"
-version: "1996-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/8/19961101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-8-19961101-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/8/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-8-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant l’expérimentation d’un modèle spécial
 d’enseignement et d’examens à la Faculté de médecine
 de l’Université de Lausanne
-du 24 octobre 1996 (Etat le 12 janvier 1999)
+du 24 octobre 1996 (Etat le 26 novembre 2002)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 19 de l’ordonnance du 19 novembre 1980 concernant les examens
@@ -51,9 +51,8 @@ examens fédéraux pour les professions médicales (Comité directeur);
 
 b.
 
-qui ont accompli le stage de soins aux malades visé à l’art. 11 de l’ordonnance
-du 19 novembre 1980 concernant les examens de médecin2 ou qui en ont été
-dispensés par le Comité directeur;
+qui ont accompli le stage de soins aux malades visé à l’art. 11 de l’ordonnance du 19 novembre 1980 concernant les examens de médecin2 ou qui en
+ont été dispensés par le Comité directeur;
 
 c.
 
@@ -99,7 +98,7 @@ suivantes:
 a.
 
 système nerveux, système endocrinien, biochimie (membrane transduction,
-« second messengers »),
+«second messengers»),
 
 b.
 
@@ -112,8 +111,7 @@ digestion, métabolisme et nutrition, procréation et développement, biochimie
 
 d.
 
-voies rénales et urinaires, sang et système immunitaire, biochimie (régulation
-des gènes VIH).
+voies rénales et urinaires, sang et système immunitaire, biochimie (régulation des gènes VIH).
 
 Art. 4
 
@@ -125,19 +123,15 @@ chaque épreuve pratique ou écrite.
 
 2 Le candidat a réussi le second examen propédeutique s’il n’a obtenu de note prin-
 
-cipale inférieure à 2 dans aucune discipline, ni plus d’une note principale insuffisante
-dans aucune des deux parties de l’examen et si la moyenne dans les deux parties de
-l’examen est suffisante.
+cipale inférieure à 2 dans aucune discipline, ni plus d’une note principale insuffisante dans aucune des deux parties de l’examen et si la moyenne dans les deux parties de l’examen est suffisante.
 Art. 5
 
 Première partie de l’examen final
 
-1 Sont admis à se présenter à la première partie de l’examen final les étudiants qui ont
+1 Sont admis à se présenter à la première partie de l’examen final les étudiants qui
 
-réussi le second examen propédeutique et suivi les enseignements déclarés obligatoires par la Faculté.
-2 La première partie de l’examen final se compose de deux épreuves, orales ou prati-
-
-ques, et de trois épreuves écrites du type questions à choix multiple.
+ont réussi le second examen propédeutique et suivi les enseignements déclarés obligatoires par la Faculté.
+2 La première partie de l’examen final se compose de deux épreuves, orales ou pratiques, et de trois épreuves écrites du type questions à choix multiple.
 3 Les épreuves orales ou pratiques portent sur les disciplines suivantes:
 
 a.
@@ -183,9 +177,9 @@ Art. 6
 
 Notation
 
-1 Une note entière est attribuée pour chaque épreuve pratique ou orale et pour chaque
+1 Une note entière est attribuée pour chaque épreuve pratique ou orale et pour cha-
 
-épreuve écrite.
+que épreuve écrite.
 2 Le candidat a réussi la première partie de l’examen final s’il n’a obtenu de note
 
 principale inférieure à 2 dans aucune discipline, ni plus d’une note principale insuffisante dans aucune des deux parties de l’examen et si la moyenne dans les deux
@@ -199,7 +193,7 @@ Inscription et admission aux examens
 1 La procédure d’inscription fixée par les articles 18 et 19 de l’ordonnance générale
 
 du 19 novembre 1980 concernant les examens fédéraux des professions médicales
-(OPMéd) 3 est applicable.
+(OPMéd)3 est applicable.
 2 L’admission est indépendante du résultat des tests de l’évaluation formative.
 
 Art. 8
@@ -211,9 +205,9 @@ Art. 9
 
 Exclusion définitive
 
-L’exclusion définitive des examens selon le modèle de la Faculté entraîne l’exclusion
-de tous les examens équivalents des professions médicales (cursus selon le modèle ou
-cursus ordinaire des études de médecine des autres facultés).
+L’exclusion définitive des examens selon le modèle de la Faculté entraîne
+l’exclusion de tous les examens équivalents des professions médicales (cursus selon
+le modèle ou cursus ordinaire des études de médecine des autres facultés).
 Art. 10
 
 Types d’examens
@@ -240,15 +234,13 @@ critères donné.
 
 2 Sauf disposition particulière de la présente ordonnance, la procédure des examens
 
-est régie par l’ordonnance du 9 novembre 1980 concernant les examens de médecin5;
+est régie par l’ordonnance du 9 novembre 1980 concernant les examens de méde-
 
 3
 4
-5
 
 RS 811.112.1
 RS 811.112.1
-RS 811.112.2
 
 3
 
@@ -256,8 +248,13 @@ RS 811.112.2
 
 Professions sanitaires
 
-la Faculté peut déterminer la procédure de chacune des épreuves dans les limites de
-l’ordonnance.
+cin5; la Faculté peut déterminer la procédure de chacune des épreuves dans les limites de l’ordonnance.
+Art. 10a6
+
+Indemnisation des praticiens libéraux
+
+Les praticiens libéraux reçoivent un supplément de 200 % sur les indemnités régies
+par les art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités relatives aux examens fédéraux des professions médicales7.
 Art. 11
 
 Examinateurs, notation
@@ -273,7 +270,8 @@ Art. 12
 
 Communication des résultats
 
-Les résultats de chacun des examens sont communiqués aux candidats dans une décision.
+Les résultats de chacun des examens sont communiqués aux candidats dans une
+décision.
 Art. 13
 
 Organe de surveillance
@@ -281,21 +279,41 @@ Organe de surveillance
 1 Les examens qui se déroulent dans le cadre du modèle sont placés sous la sur-
 
 veillance du Comité directeur.
-2 Les membres du Comité directeur et de la commission des examens de médecine de
+2 Les membres du Comité directeur et de la commission des examens de médecine
 
-Lausanne peuvent assister à n’importe quel examen prévu par le modèle.
+de Lausanne peuvent assister à n’importe quel examen prévu par le modèle.
 Art. 14
 
 Droit de recours
 
-1 Les candidats peuvent former un recours dans les 30 jours auprès du Comité di-
+1 Les candidats peuvent former un recours dans les 30 jours auprès du Comité
 
-recteur contre les décisions concernant l’admission aux examens, les résultats des
-examens, ainsi que contre d’autres dispositions fondées sur la présente ordonnance, et
-auprès du Département fédéral de l’intérieur contre les décisions du Comité directeur.
-2 La procédure de recours est régie par la loi fédérale sur la procédure administrative6
+directeur contre les décisions concernant l’admission aux examens, les résultats des
+examens, ainsi que contre d’autres dispositions fondées sur la présente ordonnance,
+et auprès du Département fédéral de l’intérieur contre les décisions du Comité
+directeur.
+2 La procédure de recours est régie par la loi fédérale sur la procédure administra-
 
-.
+tive8.
+
+5
+6
+
+7
+8
+
+4
+
+RS 811.112.2
+Introduit par le ch. 3 de l'annexe à l'O du DFI du 20 sept. 2002 concernant
+l’expérimentation d’un modèle spécial d’enseignement et d’examens à l’Institut
+de médecine dentaire de la Faculté de médecine de l’Université de Genève
+(RS 811.112.31)
+RS 811.112.11
+RS 172.021
+
+Expérimentation d'un modèle spécial d'enseignement et d'examens
+à la Faculté de médecine de l'Université de Lausanne
 
 Section 4:
 
@@ -305,34 +323,20 @@ Art. 15
 
 Evaluation et rapport
 
+811.112.242
+
 1 La Faculté évalue le modèle de manière continue. L’évaluation doit porter en parti-
 
-culier sur la question de savoir si l’enseignement et les types d’examens expérimentés
-permettent de mieux atteindre les buts de la formation, tels qu’ils sont définis à
-l’article 1 de l’ordonnance du 19 novembre 1980 concernant les examens de médecin7,
-que le cursus ordinaire.
+culier sur la question de savoir si l’enseignement et les types d’examens expérimentés permettent de mieux atteindre les buts de la formation, tels qu’ils sont définis à
+l’article 1 de l’ordonnance du 19 novembre 1980 concernant les examens de médecin9, que le cursus ordinaire.
 2 La Faculté présente au Comité directeur, à l’attention du Département, un rapport
-
 annuel sur les expériences faites avec le modèle.
-6
-7
-
-4
-
-RS 172.021
-RS 811.112.2
-
-Expérimentation d'un modèle spécial d'enseignement et d'examens
-à la Faculté de médecine de l'Université de Lausanne
 
 Art. 16
 
-811.112.242
-
 Annonce des modifications apportées à la présente ordonnance
 
-Toute modification apportée à la présente ordonnance doit être annoncée aux étudiants
-au plus tard avant le début de l’année d’études.
+Toute modification apportée à la présente ordonnance doit être annoncée aux étudiants au plus tard avant le début de l’année d’études.
 Art. 17
 
 Dispositions transitoires
@@ -343,8 +347,7 @@ cursus ordinaire pour les étudiants qui auront commencé la deuxième année d�
 avant l’entrée en vigueur de la présente ordonnance.
 2 La première partie de l’examen final pour médecins aura lieu pour la dernière fois
 
-en 1999 selon le cursus ordinaire pour les étudiants qui auront commencé la troisième
-année d’études avant l’entrée en vigueur de la présente ordonnance.
+en 1999 selon le cursus ordinaire pour les étudiants qui auront commencé la troisième année d’études avant l’entrée en vigueur de la présente ordonnance.
 Art. 19
 
 Entrée en vigueur et durée de validité
@@ -353,9 +356,12 @@ Entrée en vigueur et durée de validité
 
 jusqu’à l’entrée en vigueur d’une nouvelle ordonnance concernant les examens de
 médecin, mais au plus tard jusqu’au 1er novembre 2008.
-2 Le 1er novembre 2006 est la date limite à laquelle des étudiants peuvent être admis à
+2 Le 1er novembre 2006 est la date limite à laquelle des étudiants peuvent être admis
+à la formation selon le modèle.
 
-la formation selon le modèle.
+9
+
+RS 811.112.2
 
 5
 
