@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "861.1"
 title: "Verordnung über den Feuerschutz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/187121/de"
+version: "2002-12-01"
+source: "https://www.lexfind.ch/tolv/187118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1784"
 format: "pdf"
 ---
 
-738
+783
 
 Ausserrhodische Gesetzessammlung
 
@@ -18,25 +18,28 @@ Ausserrhodische Gesetzessammlung
 Verordnung
 über den Feuerschutz
 (Feuerschutzverordnung)
-Änderung vom 21. Mai 2000
-Die Stimmberechtigten des Kantons Appenzell A.Rh.
-beschliessen:1)
+Änderung vom 9. September 2002
+Der Kantonsrat des Kantons Appenzell A.Rh.
+beschliesst:
 
 I.
 Die Verordnung vom 23. Oktober 1995 über den Feuerschutz (Feuerschutzverordnung) wird wie folgt geändert:
-Art. 33 bis
-(Abs. 1 unverändert2))
-Abs. 2 (neu)
-Sie kann die Feuerwehrersatzabgabe der übrigen ersatzabgabepflichtigen
-Personen im Auftrag der Gemeinde beziehen.
+Art. 37
+(Abs. 1 unverändert)
+2
+
+Erstellen mehrere Gemeinden ein Feuerwehrgebäude für den gemeinsamen
+Betrieb oder schaffen mehrere Gemeinden ein Fahrzeug für den gemeinsamen Einsatz an, kann der Kantonsbeitrag1) auf höchstens 75 Prozent erhöht
+werden.
+3
+Der Kantonsbeitrag kann bis auf 25 Prozent herabgesetzt werden, wenn ein
+gemeinsames Feuerwehrgebäude oder -fahrzeug zweckmässiger ist. Die gesuchstellende Gemeinde hat nachzuweisen, dass eine gemeinsame Erstellung oder Beschaffung nicht zweckmässig ist.
 
 II.
-Die Änderung tritt am 1. Januar 2001 in Kraft.
+Der Regierungsrat bestimmt das Inkrafttreten.2)
 
 1)
-
 2)
 
-Vgl. Art. 273 Abs. 3 des Steuergesetzes (StG) vom 21. Mai 2000
-Vgl. Änderung der Verordnung über den Feuerschutz (Feuerschutzverordnung) vom
-15. September 1997 (lf. Nr. 648)
+Art. 38 Abs. 3 und Art. 40 Abs. 3
+1. Dezember 2002 (RRB vom 19. November 2002)
