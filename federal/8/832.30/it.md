@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni [OPI])
-del 19 dicembre 1983 (Stato 4 giugno 2002)
+del 19 dicembre 1983 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
-visto gli articoli 81 a 88 della legge federale del 20 marzo 19811 sull’assicurazione
-contro gli infortuni (legge [LAINF]);
-visto l’articolo 40 della legge federale del 13 marzo 19642 sul lavoro nell’industria,
-nell’artigianato e nel commercio (legge sul lavoro),
+visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
+diritto delle assicurazioni sociali (LPGA);
+visti gli articoli 81–88 della legge federale del 20 marzo 19812 sull’assicurazione
+contro gli infortuni (legge/LAINF);
+visto l’articolo 40 della legge del 13 marzo 19643 sul lavoro (LL),4
 ordina:
 
 Titolo primo:
@@ -36,9 +37,9 @@ Principio
 
 1 Le prescrizioni concernenti la sicurezza sul lavoro sono applicabili a tutte le azien-
 
-de che occupano lavoratori in Svizzera.3
+de che occupano lavoratori in Svizzera.5
 2 La presente ordinanza intende per azienda l’ente formato da un datore di lavoro e
-da uno o più lavoratori, stabilmente o temporaneamente occupati, indipendentemente dall’esistenza di installazioni o di impianti fissi.4
+da uno o più lavoratori, stabilmente o temporaneamente occupati, indipendentemente dall’esistenza di installazioni o di impianti fissi.6
 
 Art. 2
 
@@ -56,15 +57,20 @@ agli impianti e agli equipaggiamenti dell’esercito.
 
 RU 1983 1968
 1
-RS 832.20
+RS 830.1
 2
-RS 822.11
+RS 832.20
 3
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993
-3138).
+RS 822.11
 4
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3921).
+5
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3138).
+6
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 1
 
@@ -75,129 +81,137 @@ Prevenzione degli infortuni e delle malattie professionali
 2 Le prescrizioni sulla prevenzione degli infortuni professionali non sono applica-
 
 bili:
-a.5 ai servizi di circolazione delle ferrovie federali svizzere (FFS) e delle ferrovie concessionarie, delle funicolari e funivie in concessione federale, delle
-imprese automobilistiche e delle imprese filoviarie in concessione e delle
-imprese di navigazione in concessione federale;
-b.6 alle imprese di navigazione aerea, per quanto concerne la sicurezza degli aeromobili e le attività di tali imprese e parti d’impresa riguardanti l’esercizio
-degli aeromobili sull’area di movimento degli aerodromi, compresi l’atterraggio e il decollo;
+...7
+
+a.
+
+b.8 alle imprese di navigazione aerea, per quanto concerne la sicurezza degli
+aeromobili e le attività di tali imprese e parti d’impresa riguardanti l’esercizio degli aeromobili sull’area di movimento degli aerodromi, compresi
+l’atterraggio e il decollo;
 c.
 
 agli impianti nucleari per quanto concerne la sicurezza nucleare la sicurezza
 e la protezione tecnica contro le radiazioni, come anche per la protezione
 tecnica contro le radiazioni alle aziende sottoposte al controllo dell’Ufficio
-federale della sanità pubblica in virtù dell’ordinanza del 30 giugno 19767
+federale della sanità pubblica in virtù dell’ordinanza del 30 giugno 19769
 sulla radioprotezione;
 
 d.
 
-alle imprese che costruiscono o utilizzano impianti giusta la legge del 4 ottobre 19638 sugli impianti di trasporto in condotta, per quanto concerne la sicurezza di tali impianti.
+alle imprese che costruiscono o utilizzano impianti giusta la legge del 4 ottobre 196310 sugli impianti di trasporto in condotta, per quanto concerne la sicurezza di tali impianti.
 
 3 Le prescrizioni concernenti la sicurezza sul lavoro sono invece applicabili:
 
 a.
 
-alle aziende militari in regia e alle attrezzature e agli strumenti tecnici dell’esercito alla cui manutenzione, in tempo di pace, provvedono lavoratori
+alle aziende militari in regia e alle attrezzature e agli strumenti tecnici
+dell’esercito alla cui manutenzione, in tempo di pace, provvedono lavoratori
 delle aziende in regìa;
 
-b.9 alle officine, ai depositi, alle stazioni motrici, ai cantieri navali e ad altri impianti delle imprese indicate nel capoverso 2 lettera a, come anche alle attività che non sono direttamente connesse con i servizi di circolazione;
-c.10 alle aviorimesse, alle officine, agli impianti tecnici, alle attrezzature e agli
+b.
+
+...11
+
+c.12 alle aviorimesse, alle officine, agli impianti tecnici, alle attrezzature e agli
 strumenti per la manutenzione e la prova di aeromobili e veicoli a motore
 appartenenti alle imprese di navigazione aerea, come anche ai depositi di
-carburanti e di lubrificanti, comprese le installazioni di travaso per vagonicisterna e le altre installazioni per il rifornimento di aeromobili con carburante;
+carburanti e di lubrificanti, comprese le installazioni di travaso per vagonicisterna e le altre installazioni per il rifornimento di aeromobili con
+carburante;
+d.
 
-5
-6
 7
 8
 9
 10
+11
+12
 
 2
 
-Nuovo testo giusta il n. II 29 dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
-(RU 1999 704).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+agli impianti di sicurezza aerea situati all’interno e all’esterno degli aerodromi come anche alla preparazione, all’impiego e alla manutenzione del
+materiale ausiliario, delle attrezzature e degli strumenti necessari alle
+imprese di navigazione aerea.
+
+Abrogata dal n. II dell’O del 6 nov. 2002 (RU 2002 4228).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 [RU 1976 1573 1961, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 art. 21 n. 4,
 1988 1561, RU 1991 1459 art. 22 n. 2. RU 1994 1947 art. 140 cpv. 1 n. 1]
 RS 746.1
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Abrogata dal n. II dell’O del 6 nov. 2002 (RU 2002 4228).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 832.30
 
 O
 
-d.
-
-agli impianti di sicurezza aerea situati all’interno e all’esterno degli aerodromi come anche alla preparazione, all’impiego e alla manutenzione del
-materiale ausiliario, delle attrezzature e degli strumenti necessari alle imprese di navigazione aerea.
-
 Capitolo 2: Obblighi del datore di lavoro e del lavoratore in generale
 Sezione 1: Obblighi del datore di lavoro
 Art. 3
 
-Misure e installazioni di protezione11
+Misure e installazioni di protezione13
 
 1 Il datore di lavoro, per garantire la sicurezza sul lavoro, deve prendere ogni dispo-
 
 sizione e provvedimento di protezione, che soddisfino le prescrizioni della presente
 ordinanza e quelle concernenti la sicurezza sul lavoro applicabili alla sua azienda,
-come anche le altre norme riconosciute in materia di tecnica della sicurezza e di medicina del lavoro.
+come anche le altre norme riconosciute in materia di tecnica della sicurezza e di
+medicina del lavoro.
 2 Il datore di lavoro deve provvedere affinché non venga compromessa l’efficacia
 
-delle misure e delle installazioni di protezione.12
+delle misure e delle installazioni di protezione.14
 3 Se vengono eseguite modifiche a costruzioni, parti di edificio, attrezzature di la-
 
-voro (macchina, apparecchio, utensile o impianto usato durante il lavoro) o procedimenti di lavoro, oppure se nell’azienda vengono utilizzate nuove sostanze, il datore di lavoro deve adeguare alle nuove circostanze le misure e le installazioni di
+voro (macchina, apparecchio, utensile o impianto usato durante il lavoro) o procedimenti di lavoro, oppure se nell’azienda vengono utilizzate nuove sostanze, il
+datore di lavoro deve adeguare alle nuove circostanze le misure e le installazioni di
 protezione. È fatto salvo il procedimento d’approvazione dei piani e di permesso
-d’esercizio secondo gli articoli 7 e 8 della legge sul lavoro.13
-Art. 414
+d’esercizio secondo gli articoli 7 e 8 della legge sul lavoro.15
+Art. 416
 
 Sospensione temporanea del lavoro
 
-Qualora la sicurezza del lavoratore non sia più altrimenti garantita, il datore di lavoro deve far sospendere il lavoro negli edifici o nei locali nelle parti di lavoro o
+Qualora la sicurezza del lavoratore non sia più altrimenti garantita, il datore di
+lavoro deve far sospendere il lavoro negli edifici o nei locali nelle parti di lavoro o
 nelle installazioni corrispondenti finché sia stato rimediato al difetto o all’anomalia,
 a meno che l’interruzione non contribuisca ad aumentare il pericolo.
-Art. 515
+Art. 517
 
 Dispositivi di protezione individuale
 
 Se i rischi d’infortunio o di menomazione della salute non possono o possono essere
 eliminati soltanto parzialmente mediante provvedimenti tecnici o amministrativi, il
 datore di lavoro deve mettere a disposizione del lavoratore dispositivi di protezione
-
-11
-12
-13
-14
-15
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-3
-
-832.30
-
-Prevenzione degli infortuni e delle malattie professionali
-
 individuale (DPI) il cui uso può essere ragionevolmente preteso, come elmetti, retine
 per i capelli, occhiali, schermi, respiratori, auricolari, calzature, guanti, indumenti,
 dispositivi di protezione contro le cadute e l’affogamento, mezzi protettivi cutanei,
 come anche, se necessario, capi di biancheria particolari. Deve provvedere affinché
 essi siano sempre in perfetto stato e pronti all’uso.
-Art. 616
+
+13
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+3
+
+832.30
+
+Art. 618
+
+Prevenzione degli infortuni e delle malattie professionali
 
 Informazione e istruzione dei lavoratori
 
@@ -214,7 +228,7 @@ alla sicurezza sul lavoro.
 4 L’informazione e l’istruzione devono svolgersi durante il tempo di lavoro e non
 possono essere a carico del lavoratore.
 
-Art. 6a17
+Art. 6a19
 
 Diritto di essere consultati
 
@@ -236,20 +250,6 @@ chiare competenze ed istruzioni. Il tempo necessario per la formazione e il perf
 2 Il trasferimento di tali compiti al lavoratore non svincola il datore di lavoro dai
 
 suoi obblighi in materia di sicurezza sul lavoro.
-
-16
-17
-
-4
-
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Introdotto dal n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997 2374).
-
-832.30
-
-O
-
 Art. 8
 
 Provvedimenti in caso di lavori connessi con pericoli particolari
@@ -258,25 +258,40 @@ Provvedimenti in caso di lavori connessi con pericoli particolari
 
 ratori adeguatamente formati al riguardo. Deve far sorvegliare ogni lavoratore che
 esegue da solo un lavoro pericoloso.
+
+18
+19
+
+4
+
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Introdotto dal n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997 2374).
+
+832.30
+
+O
+
 2 Nel caso di lavori con pericoli particolari, il numero dei lavoratori, come anche il
 
 numero o la quantità delle installazioni, delle attrezzature di lavoro e delle materie
-presentanti pericoli devono essere limitati allo stretto necessario.18
-Art. 919
+presentanti pericoli devono essere limitati allo stretto necessario.20
+Art. 921
 
 Cooperazione di più aziende
 
-1 Se su un posto di lavoro operano lavoratori di più aziende, i rispettivi datori di la-
+1 Se su un posto di lavoro operano lavoratori di più aziende, i rispettivi datori di
 
-voro devono concordare e adottare i provvedimenti necessari ai fini della tutela della
-sicurezza sul lavoro. Essi devono informarsi reciprocamente e informare i loro lavoratori sui pericoli e sui provvedimenti atti a prevenirli.
+lavoro devono concordare e adottare i provvedimenti necessari ai fini della tutela
+della sicurezza sul lavoro. Essi devono informarsi reciprocamente e informare i loro
+lavoratori sui pericoli e sui provvedimenti atti a prevenirli.
 2 Il datore di lavoro deve esplicitamente avvertire un terzo riguardo alle esigenze
 
 della sicurezza sul lavoro nella sua azienda qualora gli conferisca il mandato, per
 tale azienda, di:
-a.20 pianificare, costruire, modificare o riassestare attrezzature di lavoro nonché
+a.22 pianificare, costruire, modificare o riassestare attrezzature di lavoro nonché
 edifici e altre costruzioni;
-b.21 fornire attrezzature di lavoro oppure sostanze nocive alla salute;
+b.23 fornire attrezzature di lavoro oppure sostanze nocive alla salute;
 c.
 
 pianificare o realizzare procedimenti di lavoro.
@@ -294,20 +309,28 @@ Art. 11
 1 Il lavoratore deve osservare le istruzioni del datore di lavoro in materia di sicurezza
 
 sul lavoro e tener conto delle norme di sicurezza generalmente riconosciute. Deve
+segnatamente utilizzare i DPI e non deve compromettere l’efficacia delle installazioni di protezione.24
+2 Il lavoratore, se constata anomalie compromettenti la sicurezza sul lavoro, deve
 
-18
-19
+immediatamente eliminarle. Se non ne è autorizzato o non può provvedervi, deve
+annunciare senza indugio le anomalie al datore di lavoro.
+
 20
 21
+22
+23
+24
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 5
 
@@ -315,16 +338,12 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 Prevenzione degli infortuni e delle malattie professionali
 
-segnatamente utilizzare i DPI e non deve compromettere l’efficacia delle installazioni di protezione.22
-2 Il lavoratore, se constata anomalie compromettenti la sicurezza sul lavoro, deve
-
-immediatamente eliminarle. Se non ne è autorizzato o non può provvedervi, deve
-annunciare senza indugio le anomalie al datore di lavoro.
 3 Il lavoratore non deve mettersi in uno stato che possa esporre lui stesso od altri la-
 
-voratori a pericolo. Questo divieto vale in particolare per il consumo di bevande alcoliche o di altri prodotti inebrianti.
+voratori a pericolo. Questo divieto vale in particolare per il consumo di bevande
+alcoliche o di altri prodotti inebrianti.
 
-Sezione 2a:23
+Sezione 2a:25
 Appello ai medici del lavoro e agli altri specialisti
 della sicurezza sul lavoro
 Art. 11a
@@ -339,7 +358,8 @@ loro sicurezza lo esigono.
 
 a.
 
-dal rischio d’infortunio e di malattie professionali, come risulta dai dati statistici a disposizione e dalle analisi di rischio,
+dal rischio d’infortunio e di malattie professionali, come risulta dai dati
+statistici a disposizione e dalle analisi di rischio,
 
 b.
 
@@ -353,28 +373,29 @@ all’interno dell’azienda.
 3 L’appello a specialisti della sicurezza sul lavoro non esonera il datore di lavoro
 dalla sua responsabilità in materia di sicurezza sul lavoro.
 
-Art. 11b24
+Art. 11b26
 
 Direttive sull’obbligo di fare appello a specialisti della sicurezza
 sul lavoro
 
 1 La commissione di coordinamento prevista nell’articolo 85 capoverso 2 della legge
 (commissione di coordinamento) emana direttive riguardo all’articolo 11a capoversi
-1 e 2.25
+1 e 2.27
 2 Se il datore di lavoro agisce in base alle direttive menzionate al capoverso 1, si
 
 presume che ha soddisfatto il suo obbligo di fare appello a specialisti della sicurezza
 sul lavoro.
+3 Il datore di lavoro può soddisfare l’obbligo di fare appello a specialisti della sicu-
 
-22
-23
-24
+rezza sul lavoro in un modo diverso da quello previsto dalle direttive, se prova che
+la protezione della salute del lavoratore e della sua sicurezza sono garantite.
+
 25
+26
+27
 
 6
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
 Introdotta dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
 Vedi anche le disp. fin. della modificazione del 1° giu. 1993 alla fine del presente testo.
 Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
@@ -383,28 +404,26 @@ Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli spe
 
 O
 
-3 Il datore di lavoro può soddisfare l’obbligo di fare appello a specialisti della sicu-
-
-rezza sul lavoro in un modo diverso da quello previsto dalle direttive, se prova che
-la protezione della salute del lavoratore e della sua sicurezza sono garantite.
 Art. 11c
 
 Decisione sull’obbligo di fare appello a specialisti della sicurezza
 sul lavoro
 
-1 Se un datore di lavoro non soddisfa l’obbligo di fare appello a specialisti della sicurezza sul lavoro, il competente organo d’esecuzione, previsto agli articoli 47–51,
+1 Se un datore di lavoro non soddisfa l’obbligo di fare appello a specialisti della
+
+sicurezza sul lavoro, il competente organo d’esecuzione, previsto agli articoli 47–51,
 può, per ciò che concerne quest’obbligo, prendere una decisione conformemente all’articolo 64.
 2 Se l’organo d’esecuzione competente in materia di prevenzione degli infortuni pro-
 
 fessionali non è lo stesso che è competente per la prevenzione delle malattie professionali, i due organi si mettono d’accordo sulla decisione che deve essere presa.
-Art. 11d26
+Art. 11d28
 
 Qualifica degli specialisti della sicurezza sul lavoro
 
 1 Sono considerati specialisti della sicurezza sul lavoro i medici del lavoro, gli igie-
 
 nisti del lavoro, gli ingegneri di sicurezza e gli esperti nell’ambito della sicurezza
-che adempiono le esigenze dell’ordinanza del 25 novembre 199627 sulla qualifica
+che adempiono le esigenze dell’ordinanza del 25 novembre 199629 sulla qualifica
 degli specialisti della sicurezza sul lavoro.
 2 Si considera che sia fornita la prova di una formazione sufficiente se il datore di
 
@@ -418,19 +437,23 @@ capoverso 1.
 4 Gli organi di esecuzione esaminano la qualifica degli specialisti della sicurezza sul
 
 lavoro.
-Art. 11dbis28
+Art. 11dbis30
 
 Decisione relativa alla qualifica degli specialisti della sicurezza sul
 lavoro
 
 1 Prima di emanare una decisione, gli organi di esecuzione sentono l’Ufficio federale
 delle assicurazioni sociali (Ufficio federale) e il Segretariato di Stato dell’economia
-(Seco)29.
+(Seco)31.
+2 Le decisioni sono notificate al datore di lavoro e alla persona interessata e sono
 
-26
-27
+comunicate all’Ufficio federale. La persona interessata dispone degli stessi rimedi
+giuridici del datore di lavoro.
+
 28
 29
+30
+31
 
 Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
 RS 822.116
@@ -445,17 +468,13 @@ Nuova denominazione giusta l’art. 22 cpv. 1 n. 15 dell’O del 17 nov. 1999, i
 
 Prevenzione degli infortuni e delle malattie professionali
 
-2 Le decisioni sono notificate al datore di lavoro e alla persona interessata e sono
-
-comunicate all’Ufficio federale. La persona interessata dispone degli stessi rimedi
-giuridici del datore di lavoro.
 Art. 11e
 
 Compiti degli specialisti della sicurezza sul lavoro
 
 1 Gli specialisti della sicurezza sul lavoro hanno, in particolare, le seguenti funzioni:
 
-a.30 procedono, in collaborazione con il datore di lavoro e dopo aver consultato i
+a.32 procedono, in collaborazione con il datore di lavoro e dopo aver consultato i
 lavoratori o i loro rappresentanti nell’azienda nonché i superiori competenti,
 alla valutazione dei pericoli per la sicurezza e la salute dei lavoratori;
 b.
@@ -463,52 +482,27 @@ b.
 consigliano il datore di lavoro sulle questioni relative alla sicurezza sul lavoro e lo informano in particolare su:
 1. i provvedimenti riguardanti l’eliminazione dei difetti e la diminuzione
 dei rischi,
-2.31 l’acquisto di nuove installazioni e nuove attrezzature di lavoro nonché
+2.33 l’acquisto di nuove installazioni e nuove attrezzature di lavoro nonché
 l’introduzione di nuovi metodi di lavoro, di nuovi mezzi d’esercizio,
 materiali e sostanze chimiche,
-3.32 la scelta di installazioni di protezione e di DPI,
-4.33 l’istruzione del lavoratore riguardo ai pericoli professionali ai quali è
+3.34 la scelta di installazioni di protezione e di DPI,
+4.35 l’istruzione del lavoratore riguardo ai pericoli professionali ai quali è
 esposto e all’utilizzazione delle installazioni di protezione e dei DPI
 nonché ad altri provvedimenti da prendere,
 5. l’organizzazione in materia di primo soccorso, dell’assistenza medica in
 caso d’emergenza, di salvataggio e di lotta contro gli incendi;
 
-c.34 sono a disposizione dei lavoratori o dei loro rappresentanti nell’azienda per
+c.36 sono a disposizione dei lavoratori o dei loro rappresentanti nell’azienda per
 le questioni relative alla sicurezza e alla salute sul posto di lavoro e li consigliano.
 2 I medici del lavoro procedono agli esami medici necessari per adempiere ai loro
 
 compiti. Possono inoltre, su incarico dell’Istituto nazionale svizzero di assicurazione
-contro gli infortuni (INSAI), effettuare le visite profilattiche nell’ambito della medicina del lavoro, conformemente agli articoli 71–77.
+contro gli infortuni (INSAI), effettuare le visite profilattiche nell’ambito della
+medicina del lavoro, conformemente agli articoli 71–77.
 3 Il datore di lavoro delimita le competenze dei diversi specialisti della sicurezza sul
 
-lavoro nella sua azienda e fissa per scritto i compiti e le competenze dopo aver consultato i lavoratori o i loro rappresentanti nell’azienda in virtù dell’articolo 6a.35
-
-30
-31
-32
-33
-34
-35
-
-8
-
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-
-832.30
-
-O
-
+lavoro nella sua azienda e fissa per scritto i compiti e le competenze dopo aver
+consultato i lavoratori o i loro rappresentanti nell’azienda in virtù dell’articolo 6a.37
 Art. 11f
 
 Statuto degli specialisti della sicurezza sul lavoro nell’azienda
@@ -516,17 +510,43 @@ Statuto degli specialisti della sicurezza sul lavoro nell’azienda
 1 Il datore di lavoro deve assicurare agli specialisti della sicurezza sul lavoro le con-
 
 dizioni necessarie per adempiere ai loro compiti. Gli specialisti della sicurezza sul
+
+32
+33
+34
+35
+36
+37
+
+8
+
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+
+832.30
+
+O
+
 lavoro devono informare il datore di lavoro sulle loro attività e tenerlo al corrente
 dei loro contatti con gli organi d’esecuzione.
 2 Si deve accordare agli specialisti della sicurezza sul lavoro l’autonomia necessaria
 per adempiere ai loro compiti. L’adempimento dei loro compiti non deve comportare loro alcun pregiudizio.
-3 Gli specialisti della sicurezza sul lavoro devono poter entrare direttamente in con-
+3 Gli
 
-tatto con i lavoratori e avere libero accesso ai posti di lavoro; devono inoltre poter
-consultare i documenti del datore di lavoro che possono essere utili per esercitare la
-loro attività. Il datore di lavoro deve chiamare a consulto gli specialisti prima di
-prendere qualsiasi decisione concernente la sicurezza sul lavoro, in particolare prima
-di prendere decisioni riguardanti la pianificazione.
+specialisti della sicurezza sul lavoro devono poter entrare direttamente in
+contatto con i lavoratori e avere libero accesso ai posti di lavoro; devono inoltre
+poter consultare i documenti del datore di lavoro che possono essere utili per esercitare la loro attività. Il datore di lavoro deve chiamare a consulto gli specialisti prima di prendere qualsiasi decisione concernente la sicurezza sul lavoro, in particolare
+prima di prendere decisioni riguardanti la pianificazione.
 Art. 11g
 
 Statuto degli specialisti della sicurezza sul lavoro nei confronti
@@ -540,7 +560,8 @@ Il datore di lavoro deve esserne informato.
 organi d’esecuzione competenti.
 3 Se esiste un pericolo grave e immediato per la vita e la salute dei lavoratori e se il
 
-datore di lavoro rifiuta di prendere i provvedimenti necessari, gli specialisti della sicurezza sul lavoro devono informare senza indugio l’organo d’esecuzione competente.
+datore di lavoro rifiuta di prendere i provvedimenti necessari, gli specialisti della
+sicurezza sul lavoro devono informare senza indugio l’organo d’esecuzione competente.
 
 Capitolo 3: Esigenze di sicurezza
 Sezione 1: Edifici ed altre opere
@@ -559,32 +580,33 @@ Costruzione e pulizia
 
 sano fissarsi o depositarsi sostanze nocive, infiammabili o esplodibili, in quantità
 pregiudizievole per la vita e la salute dei lavoratori.
+2 Nella misura in cui tali pericoli non possano essere evitati, gli edifici e le altre ope-
+
+re devono essere concepiti in modo da poter essere facilmente puliti. La pulizia
+dev’essere eseguita ad intervalli regolari.
 
 9
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
-
-2 Nella misura in cui tali pericoli non possano essere evitati, gli edifici e le altre ope-
-
-re devono essere concepiti in modo da poter essere facilmente puliti. La pulizia
-dev’essere eseguita ad intervalli regolari.
 Art. 14
+
+Prevenzione degli infortuni e delle malattie professionali
 
 Pavimenti
 
 1 Per quanto possibile, i pavimenti devono essere antisdrucciolevoli e privi di osta-
 
 coli che potrebbero causare incespicamenti.
-2 Gli ostacoli che non possono essere evitati devono essere marcati in modo ben vi-
+2 Gli ostacoli che non possono essere evitati devono essere marcati in modo ben
 
-sibile.36
+visibile.38
 Art. 15
 
 Pareti e porte vetrate
 
-Le pareti, le porte e i parapetti in vetro o in materiali analoghi devono essere concepiti in modo che i lavoratori non possano ferirsi o cadere in caso di rottura del
+Le pareti, le porte e i parapetti in vetro o in materiali analoghi devono essere
+concepiti in modo che i lavoratori non possano ferirsi o cadere in caso di rottura del
 materiale. I pannelli trasparenti di grandi dimensioni devono essere concepiti o marcati in modo che siano ben riconoscibili in ogni momento.
 Art. 16
 
@@ -606,28 +628,14 @@ devono essere concepiti in modo che siano praticabili in tutta sicurezza.
 2 Prima di accedere ad altri tetti, devono essere presi provvedimenti che impediscano
 
 la caduta di lavoratori.
-Art. 1837
+Art. 1839
 
 Scale a pioli fisse
 
 Le scale a pioli fisse devono essere concepite e disposte in modo che possano essere
 praticabili con sicurezza. Se l’altezza di caduta è elevata, devono essere munite di
-una protezione dorsale e, se necessario, di pianerottoli di sosta o di una guida di sicurezza.
-
-36
-37
-
-10
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
+una protezione dorsale e, se necessario, di pianerottoli di sosta o di una guida di
+sicurezza.
 Art. 19
 
 Passaggi
@@ -635,21 +643,38 @@ Passaggi
 1 I passaggi come strade, rampe, binari, corridoi, entrate, uscite e scale, sia all’in-
 
 terno degli edifici, sia nel recinto aziendale, devono essere concepiti e, se necessario,
-marcati, per quanto concerne il numero, la situazione, le dimensioni e la configurazione, in modo che siano percorribili con sicurezza.38
+marcati, per quanto concerne il numero, la situazione, le dimensioni e la configurazione, in modo che siano percorribili con sicurezza.40
+38
+39
+40
+
+10
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
 2 Le parti di edifici o di impianti non situate a livello del suolo devono essere acces-
 
 sibili attraverso scale o rampe. Le scale fisse sono autorizzate se trattasi di parti di
 edifici o d’impianti poco frequentate oppure se le differenze di livello sono deboli.
 3 Se le prescrizioni sulle vie di passaggio non possono essere integralmente attuate
 
-in determinati posti di lavoro, devono essere presi provvedimenti di sicurezza equivalenti.39
+in determinati posti di lavoro, devono essere presi provvedimenti di sicurezza equivalenti.41
 Art. 20
 
 Vie d’evacuazione e uscite d’emergenza
 
 1 In caso di pericolo, i posti di lavoro, i locali e gli edifici, come anche il recinto
 
-aziendale devono poter essere evacuati rapidamente e sicuramente in ogni momento.40 I passaggi che in caso di pericolo servono come vie d’evacuazione devono
+aziendale devono poter essere evacuati rapidamente e sicuramente in ogni momento.42 I passaggi che in caso di pericolo servono come vie d’evacuazione devono
 essere tenuti liberi. Le vie d’evacuazione devono essere marcate adeguatamente.
 2 Di regola, le porte a battenti, se sboccano su una via d’evacuazione, devono aprirsi
 in direzione dell’uscita. Altre porte sono di principio autorizzate soltanto se esiste
@@ -671,87 +696,69 @@ Parapetti e ringhiere
 con davanzale basso, le aperture nelle pareti o nei pavimenti, le scale ed i pianerottoli non circondati da pareti, le gallerie di servizio, i ponti, le passerelle, le piattaforme, i posti di lavoro sovraelevati, i canali aperti, i serbatoi e gli impianti analoghi
 devono essere muniti di parapetti o di ringhiere.
 2 Ai parapetti e alle ringhiere può essere rinunciato oppure la loro altezza può essere
-ridotta qualora tale provvedimento si riveli indispensabile per l’esecuzione di trasporti o di provvedimenti di produzione e sia adottata una soluzione equivalente.
+ridotta qualora tale provvedimento si riveli indispensabile per l’esecuzione di
+trasporti o di provvedimenti di produzione e sia adottata una soluzione equivalente.
 
-38
-39
-40
+Art. 22
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Rampe di carico e rampe d’accesso
+
+1 Le rampe di carico devono disporre di almeno un’uscita sicura.
+2 Le rampe di carico e le rampe d’accesso devono essere sistemate in modo che i
+
+lavoratori possano evitare i veicoli.
+
+41
+42
+
 Nuovo testo giusta l’art. 55 dell’O del 29 mar. 2000 sui lavori di costruzione, in vigore
 dal 1° lug. 2000 (RS 832.311.141).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 11
 
 832.30
 
-Art. 22
+Art. 23
 
 Prevenzione degli infortuni e delle malattie professionali
-
-Rampe di carico e rampe d’accesso
-
-1 Le rampe di carico devono disporre di almeno un’uscita sicura.
-2 Le rampe di carico e le rampe d’accesso devono essere sistemate in modo che i lavoratori possano evitare i veicoli.
-
-Art. 23
 
 Binari
 
 1 I binari, gli scambi e le piattaforme girevoli devono essere sistemati in modo da ga-
 
 rantire un esercizio sicuro.
-2 I binari situati all’interno degli edifici o in luoghi in cui abitualmente è svolto traf-
+2 I binari situati all’interno degli edifici o in luoghi in cui abitualmente è svolto
 
-fico, salvo i binari di cantieri, vanno infossati. Devono essere sistemati in modo che
-i lavoratori possano evitare i veicoli.
+traffico, salvo i binari di cantieri, vanno infossati. Devono essere sistemati in modo
+che i lavoratori possano evitare i veicoli.
 
-Sezione 2: Attrezzature di lavoro41
-Art. 2442
+Sezione 2: Attrezzature di lavoro43
+Art. 2444
 
 Principio
 
 1 Nelle aziende ai sensi nella presente ordinanza è consentito introdurre solo attrez-
 
-zature di lavoro che, se utilizzate conformemente alla loro destinazione e con la debita cura, non mettano in pericolo la vita e la salute dei lavoratori.
+zature di lavoro che, se utilizzate conformemente alla loro destinazione e con la
+debita cura, non mettano in pericolo la vita e la salute dei lavoratori.
 2 Per soddisfare l’esigenza di cui al capoverso 1 occorre segnatamente che il datore
 di lavoro impieghi attrezzature di lavoro conformi alle relative disposizioni per la
 messa in circolazione.
 3 Le attrezzature di lavoro per le quali non esistono disposizioni per la messa in cir-
 
-colazione devono per lo meno soddisfare alle esigenze degli articoli 25-32 e 34 capoverso 2. Lo stesso vale per le attrezzature di lavoro che sono state impiegate per la
-prima volta prima del 31 dicembre 1996 (art. 18 cpv. 1 dell’O del 12 giu. 199543
+colazione devono per lo meno soddisfare alle esigenze degli articoli 25-32 e 34
+capoverso 2. Lo stesso vale per le attrezzature di lavoro che sono state impiegate per
+la prima volta prima del 31 dicembre 1996 (art. 18 cpv. 1 dell’O del 12 giu. 199545
 sulla sicurezza delle installazioni e degli apparecchi tecnici).
-Art. 2544
+Art. 2546
 
 Portata
 
 Le attrezzature di lavoro devono essere concepite in modo che possano sopportare i
 carichi e le sollecitazioni cui sono sottoposte impiegandole secondo il loro scopo. Se
 necessario, la portata deve essere indicata in modo ben visibile.
-
-41
-42
-43
-44
-
-12
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-RS 819.11
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
 Art. 26
 
 Costruzione e pulizia
@@ -759,32 +766,55 @@ Costruzione e pulizia
 1 Le attrezzature di lavoro devono essere concepite in modo che su di esse non pos-
 
 sano fissarsi o depositarsi sostanze nocive, infiammabili o esplodibili, in quantità
-pregiudizievole per la vita e la salute dei lavoratori.45
+pregiudizievole per la vita e la salute dei lavoratori.47
 2 Nella misura in cui tali pericoli non possano essere evitati, le attrezzature e gli
 strumenti tecnici devono essere concepiti in modo da poter essere facilmente puliti.
-
 La pulizia dev’essere eseguita ad intervalli regolari.
-Art. 2746
+43
+44
+45
+46
+47
+
+12
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+RS 819.11
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
+Art. 2748
 
 Accessibilità
 
 Le attrezzature di lavoro devono essere accessibili senza pericolo per l’esercizio
 normale, l’esercizio particolare (art. 43) e la manutenzione; altrimenti, devono essere
 presi i necessari provvedimenti di sicurezza. In merito vanno soddisfatte le esigenze
-relative alla tutela della salute conformemente all’ordinanza 3 del 18 agosto 199347
+relative alla tutela della salute conformemente all’ordinanza 3 del 18 agosto 199349
 concernente la legge sul lavoro (OLL3), e segnatamente per quanto concerne
 l’ergonomia.
-Art. 2848
+Art. 2850
 
 Dispositivi e misure di protezione
 
 1 Le attrezzature di lavoro i cui elementi mobili presentano rischi per i lavoratori de-
 
-vono essere munite di dispositivi di protezione che impediscano di accedere o intervenire nelle zone pericolose degli elementi mobili.
+vono essere munite di dispositivi di protezione che impediscano di accedere o
+intervenire nelle zone pericolose degli elementi mobili.
 2 Se nel tipo di attività lavorativa prevista è necessario entrare con le mani nella zona
 
 di utensili mobili, le attrezzature di lavoro devono essere munite di dispositivi di
-protezione appropriati e devono essere prese le misure di protezione necessarie affinché non si possa penetrare nella zona di pericolo involontariamente.
+protezione appropriati e devono essere prese le misure di protezione necessarie
+affinché non si possa penetrare nella zona di pericolo involontariamente.
 3 Le attrezzature di lavoro che presentano rischi per i lavoratori in caso di contatto
 
 accidentale con loro elementi a temperatura elevata o molto bassa, di proiezione o
@@ -792,38 +822,18 @@ caduta di oggetti oppure di emissione di sostanze o gas devono essere munite di 
 4 Le attrezzature di lavoro munite di dispositivi di protezione possono essere utiliz-
 
 zate soltanto se tali dispositivi sono in posizione di sicurezza oppure se nell’esercizio particolare la sicurezza è garantita in altro modo.
-
-45
-46
-47
-48
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-RS 822.113
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-13
-
-832.30
-
 Art. 29
-
-Prevenzione degli infortuni e delle malattie professionali
 
 Fonti d’accensione
 
 1 Le attrezzature di lavoro situate in zone esposte a pericolo d’incendio o d’esplo-
 
 sione devono essere concepite ed utilizzate in modo che non rappresentino fonti
-d’accensione e che nessuna sostanza possa infiammarsi o decomporsi.49
+d’accensione e che nessuna sostanza possa infiammarsi o decomporsi.51
 2 Per prevenire cariche elettrostatiche devono essere presi i necessari provvedimenti
 
 di sicurezza.
-Art. 3050
+Art. 3052
 
 Dispositivi di comando
 
@@ -831,6 +841,28 @@ Dispositivi di comando
 
 sere munite di dispositivi che consentono di isolarle o disinserirle da ciascuna delle
 loro fonti di alimentazione di energia. L’eventuale energia residua pericolosa deve
+48
+49
+50
+51
+52
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+RS 822.113
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+13
+
+832.30
+
+Prevenzione degli infortuni e delle malattie professionali
+
 poter essere dissipata. I dispositivi devono poter essere assicurati contro un loro reinserimento qualora ne risulti un pericolo per i lavoratori.
 2 I dispositivi di comando per il funzionamento delle attrezzature di lavoro, quando
 
@@ -849,45 +881,29 @@ Serbatoi e condotte
 1 I serbatoi, i recipienti, i sili e le tubature devono essere muniti dei dispositivi di
 
 blocco e di protezione necessari. Tali dispositivi devono essere collocati in modo
-ben visibile. Durante i lavori di riempimento, vuotatura, manutenzione o pulizia devono essere prese le necessarie misure di protezione.51
+ben visibile. Durante i lavori di riempimento, vuotatura, manutenzione o pulizia devono essere prese le necessarie misure di protezione.53
 2 I serbatoi, i recipienti e le tubature devono essere marcati in modo intelligibile e
 
 indelebile se il contenuto, la temperatura, la pressione o rischi di confusione costituiscono un pericolo per i lavoratori. La direzione del flusso, se non è chiaramente
 riconoscibile, dev’essere indicata sulle condotte.
-3 I canali delle condotte devono essere concepiti in modo da garantire una buona di-
+3 I canali delle condotte devono essere concepiti in modo da garantire una buona
 
-sposizione delle medesime. I canali percorribili devono inoltre essere concepiti in
+disposizione delle medesime. I canali percorribili devono inoltre essere concepiti in
 modo che possano essere percorsi senza pericolo.
-
-49
-50
-51
-
-14
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
 Art. 32
 
 Bruciatori per scopi tecnici
 
-1 I bruciatori per scopi tecnici devono essere sistemati ed esercitati in modo da evi-
+1I
 
-tare, segnatamente, qualsiasi incendio, esplosione, ritorno di fiamma e intossicazione. Nel locale in cui sono ubicati dev’essere assicurata una sufficiente immissione
-d’aria.
+bruciatori per scopi tecnici devono essere sistemati ed esercitati in modo da
+evitare, segnatamente, qualsiasi incendio, esplosione, ritorno di fiamma e intossicazione. Nel locale in cui sono ubicati dev’essere assicurata una sufficiente immissione d’aria.
+
 2 Ove s’impieghino combustibili che possono cagionare esplosioni, vanno sistemati,
 
-fuori delle zone di lavoro o di passaggio, dispositivi di compensazione della pressione, in particolare valvole apposite. La loro funzionalità non deve venir compromessa. Se tali dispositivi non possono essere collocati per motivi tecnici, devono essere adottati altri provvedimenti di sicurezza.
-Art. 32a52
+fuori delle zone di lavoro o di passaggio, dispositivi di compensazione della pressione, in particolare valvole apposite. La loro funzionalità non deve venir compromessa. Se tali dispositivi non possono essere collocati per motivi tecnici, devono
+essere adottati altri provvedimenti di sicurezza.
+Art. 32a54
 
 Utilizzazione delle attrezzature di lavoro
 
@@ -895,19 +911,34 @@ Utilizzazione delle attrezzature di lavoro
 
 previste. È consentito segnatamente usarle solo per i lavori e nei luoghi per i quali sono
 idonee. Devono essere osservate le indicazioni del fabbricante in merito al loro uso.
-2 Le attrezzature di lavoro devono essere collocate e integrate nell’ambiente di la-
+53
+54
 
-voro in modo da garantire la sicurezza e la salute dei lavoratori. In merito vanno
-soddisfatte le esigenze relative alla tutela della salute conformemente all’OLL 353,
+14
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1393).
+
+832.30
+
+O
+
+2 Le attrezzature
+
+di lavoro devono essere collocate e integrate nell’ambiente di
+lavoro in modo da garantire la sicurezza e la salute dei lavoratori. In merito vanno
+soddisfatte le esigenze relative alla tutela della salute conformemente all’OLL 355,
 segnatamente per quanto concerne l’ergonomia.
 3 Dopo ogni montaggio occorre controllare che le attrezzature di lavoro impiegabili
 
-in luoghi diversi siano state montate correttamente, funzionino perfettamente e possano essere utilizzate nelle condizioni d’uso previste. Il controllo deve essere documentato.
+in luoghi diversi siano state montate correttamente, funzionino perfettamente e
+possano essere utilizzate nelle condizioni d’uso previste. Il controllo deve essere documentato.
 4 Se le attrezzature di lavoro subiscono modifiche essenziali o vengono usate in
 condizioni non previste dal fabbricante o in modo non conforme alla loro destinazione, i possibili rischi che ne derivano devono essere ridotti in modo da garantire la
 sicurezza e la salute dei lavoratori.
 
-Art. 32b54
+Art. 32b56
 
 Manutenzione delle attrezzature di lavoro
 
@@ -916,22 +947,8 @@ Manutenzione delle attrezzature di lavoro
 cazioni del fabbricante. La manutenzione va eseguita tenendo conto dello scopo
 d’uso e del luogo d’utilizzazione. Essa deve essere documentata.
 2 Le attrezzature di lavoro, quando sono esposte a influssi dannosi quali il caldo e il
-freddo, i gas e le sostanze corrosive, devono essere controllate periodicamente secondo un piano prestabilito. Vanno controllate anche a seguito di eventi straordinari
-che potrebbero pregiudicarne la sicurezza. Il controllo deve essere documentato.
-
-52
-53
-54
-
-Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1393).
-RS 822.113
-Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1393).
-
-15
-
-832.30
-
-Prevenzione degli infortuni e delle malattie professionali
+freddo, i gas e le sostanze corrosive, devono essere controllate periodicamente
+secondo un piano prestabilito. Vanno controllate anche a seguito di eventi straordinari che potrebbero pregiudicarne la sicurezza. Il controllo deve essere documentato.
 
 Sezione 3: Ambiente di lavoro
 Art. 33
@@ -950,11 +967,27 @@ Rumore e vibrazioni
 vibrazioni non pregiudichino la salute o la sicurezza.
 2 Le attrezzature di lavoro devono essere concepite in modo che il rumore o le vibra-
 
-zioni non pregiudichino la salute o la sicurezza.55
+zioni non pregiudichino la salute o la sicurezza.57
 3 I procedimenti di lavoro e di produzione devono essere concepiti e svolti in modo
 
 che il rumore o le vibrazioni non pregiudichino la salute o la sicurezza.
+
+55
+56
+57
+
+RS 822.113
+Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+15
+
+832.30
+
 Art. 35
+
+Prevenzione degli infortuni e delle malattie professionali
 
 Illuminazione
 
@@ -966,33 +999,19 @@ d’emergenza, indipendente dalla rete.
 
 Art. 36
 
-Pericoli d’esplosione e d’incendio56
+Pericoli d’esplosione e d’incendio58
 
 1 Nelle aziende o nelle parti di aziende, in cui sussiste un pericolo d’esplosione o di
-
 incendio, devono essere adottati i provvedimenti necessari per proteggere i lavoratori.
 2 Nelle zone esposte a un pericolo particolare d’incendio o d’esplosione, è vietata la
 
-manipolazione di fonti d’accensione. In tutti gli accessi, devono essere apposti cartelli ben visibili segnalanti il pericolo e indicanti il divieto di fumare. Se la manipolazione di fonti d’accensione non può essere momentaneamente evitata, dev’essere
-preso ogni provvedimento per prevenire le esplosioni o gli incendi.
-3 Devono essere adottati provvedimenti adeguati per impedire che le fonti d’accen-
+manipolazione di fonti d’accensione. In tutti gli accessi, devono essere apposti
+cartelli ben visibili segnalanti il pericolo e indicanti il divieto di fumare. Se la manipolazione di fonti d’accensione non può essere momentaneamente evitata, dev’essere preso ogni provvedimento per prevenire le esplosioni o gli incendi.
+3 Devono
 
-sione possano inserirsi in zone esposte a un pericolo particolare d’esplosione o d’incendio e produrvi i loro effetti.
-
-55
-56
-
-16
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
+essere adottati provvedimenti adeguati per impedire che le fonti
+d’accensione possano inserirsi in zone esposte a un pericolo particolare d’esplosione
+o d’incendio e produrvi i loro effetti.
 Art. 37
 
 Pulizia ed eliminazione dei rifiuti
@@ -1003,7 +1022,7 @@ stato di pulizia tale da non pregiudicare la vita e la salute dei lavoratori.
 2 Durante i lavori di manutenzione e di pulizia devono essere prese le misure di
 
 protezione necessarie. Le attrezzature, gli apparecchi, gli strumenti e gli altri mezzi
-necessari per la manutenzione e la pulizia devono essere tenuti a disposizione.57
+necessari per la manutenzione e la pulizia devono essere tenuti a disposizione.59
 3 I rifiuti devono essere evacuati adeguatamente e depositati o eliminati in modo da
 
 non costituire alcun pericolo per i lavoratori.
@@ -1011,8 +1030,22 @@ non costituire alcun pericolo per i lavoratori.
 
 se sono stati presi i necessari provvedimenti di protezione.
 
+58
+59
+
+16
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
 Sezione 4: Organizzazione del lavoro
-Art. 3858
+Art. 3860
 
 Abiti di lavoro e DPI
 
@@ -1033,9 +1066,11 @@ Art. 40
 
 Lotta contro l’incendio
 
-1 I dispositivi d’allarme e le attrezzature d’estinzione devono essere facilmente ac-
+1I
 
-cessibili, visibilmente segnalati come tali e pronti all’uso.
+dispositivi d’allarme e le attrezzature d’estinzione devono essere facilmente
+accessibili, visibilmente segnalati come tali e pronti all’uso.
+
 2 I lavoratori devono essere istruiti ad intervalli adeguati, di regola durante il tempo
 
 di lavoro, sul comportamento in caso d’incendio.
@@ -1043,37 +1078,41 @@ Art. 41
 
 Trasporto e deposito
 
-1 Gli oggetti e i materiali devono essere trasportati e depositati in modo che non pos-
+1 Gli oggetti e i materiali devono essere trasportati e depositati in modo che non
 
-sano rovesciarsi, cadere o scivolare e costituire pertanto un pericolo.
+possano rovesciarsi, cadere o scivolare e costituire pertanto un pericolo.
+2 Per sollevare, portare, spostare pesi considerevoli o poco maneggevoli, devono
 
-57
-58
+es-sere messe a disposizione attrezzature di lavoro adeguate.61
+3 Per
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-17
-
-832.30
-
-Prevenzione degli infortuni e delle malattie professionali
-
-2 Per sollevare, portare, spostare pesi considerevoli o poco maneggevoli, devono es-
-
-sere messe a disposizione attrezzature di lavoro adeguate.59
-3 Per accatastare colli o per depositare merci alla rinfusa devono essere presi i ne-
-
-cessari provvedimenti per garantire la sicurezza dei lavoratori.
-Art. 4260
+accatastare colli o per depositare merci alla rinfusa devono essere presi i
+necessari provvedimenti per garantire la sicurezza dei lavoratori.
+Art. 4262
 
 Trasporto di persone
 
 Le attrezzature di lavoro destinate esclusivamente al trasporto di merci non possono
 essere utilizzate per il trasporto di persone. Se necessario, devono essere contrassegnate in modo corrispondente.
-Art. 4361
+
+60
+61
+62
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+17
+
+832.30
+
+Art. 4363
+
+Prevenzione degli infortuni e delle malattie professionali
 
 Lavori su attrezzature di lavoro
 
@@ -1096,7 +1135,7 @@ utilizzato al riguardo è considerato tempo di lavoro.
 3 I beni di consumo, come gli alimenti, le bevande e il tabacco, non devono entrare
 
 in contatto con sostanze nocive.
-Art. 4562
+Art. 4564
 
 Protezione dalle radiazioni nocive
 
@@ -1104,32 +1143,13 @@ Nella manipolazione di sostanze radioattive o di attrezzature di lavoro che emet
 radiazioni ionizzanti, come anche in caso d’emissione di radiazioni non ionizzanti
 che presentano un pericolo per la salute, devono essere prese le necessarie misure di
 protezione.
-
-59
-60
-61
-62
-
-18
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
 Art. 46
 
 Liquidi infiammabili
 
-Durante la produzione, la lavorazione, la manipolazione o il deposito di liquidi costituenti un pericolo di incendio dev’essere provvisto affinché tali liquidi o loro vapori non si accumulino o non si diffondano in modo da costituire un pericolo.
+Durante la produzione, la lavorazione, la manipolazione o il deposito di liquidi
+costituenti un pericolo di incendio dev’essere provvisto affinché tali liquidi o loro
+vapori non si accumulino o non si diffondano in modo da costituire un pericolo.
 
 Titolo secondo: Organizzazione
 Capitolo 1: Sicurezza sul lavoro
@@ -1139,55 +1159,57 @@ Art. 47
 Organi cantonali d’esecuzione della legge sul lavoro
 
 Gli organi cantonali d’esecuzione della legge sul lavoro sorvegliano l’applicazione
-delle prescrizioni concernenti la sicurezza sul lavoro nelle aziende e per le attrezzature di lavoro, nella misura in cui nessun altro organo esecutivo sia competente al riguardo.63 La loro competenza in materia d’approvazione dei piani e di permesso
+delle prescrizioni concernenti la sicurezza sul lavoro nelle aziende e per le attrezza63
+64
+
+18
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
+ture di lavoro, nella misura in cui nessun altro organo esecutivo sia competente al riguardo.65 La loro competenza in materia d’approvazione dei piani e di permesso
 d’esercizio risulta dagli articoli 7 e 8 della legge sul lavoro.
 Art. 48
 
 Organi federali d’esecuzione della legge sul lavoro
 
-1 Nelle aziende che ispezionano in applicazione della legge sul lavoro, gli organi fe-
+1 Nelle aziende che ispezionano in applicazione della legge sul lavoro, gli organi
 
-derali d’esecuzione di quest’ultima collaborano alla sorveglianza sull’esecuzione
-delle prescrizioni concernenti la prevenzione degli infortuni nei settori di competenza affidati all’INSAI64 secondo l’articolo 49. La commissione di coordinamento
-stabilisce, su proposta comune dell’INSAI e del Seco, le modalità della collaborazione, in particolare per quanto concerne la competenza decisionale65.
+federali d’esecuzione di quest’ultima collaborano alla sorveglianza sull’esecuzione
+delle prescrizioni concernenti la prevenzione degli infortuni nei settori di competenza affidati all’INSAI66 secondo l’articolo 49. La commissione di coordinamento
+stabilisce, su proposta comune dell’INSAI e del Seco, le modalità della collaborazione, in particolare per quanto concerne la competenza decisionale67.
 2 Gli organi federali d’esecuzione della legge sul lavoro provvedono affinché gli or-
 
 gani cantonali applichino uniformemente le prescrizioni concernenti la sicurezza sul
 lavoro e tale attività sia coordinata con l’esecuzione delle disposizioni della legge
-sul lavoro riguardanti l’igiene e l’approvazione dei piani. Se un organo cantonale disattende le prescrizioni, il Seco lo rende attento della situazione giuridica e lo invita
-all’osservanza. Il Seco può, se necessario, dare istruzioni all’organo cantonale. In
-caso d’inosservanza persistente o reiterata delle prescrizioni, la commissione di coordinamento dev’esserne informata.66
+sul lavoro riguardanti l’igiene e l’approvazione dei piani. Se un organo cantonale disattende le prescrizioni, il Seco lo rende attento della situazione giuridica e lo
+invita all’osservanza. Il Seco può, se necessario, dare istruzioni all’organo cantonale. In caso d’inosservanza persistente o reiterata delle prescrizioni, la commissione
+di coordinamento dev’esserne informata.68
 3 Gli organi federali d’esecuzione della legge sul lavoro sorvegliano l’applicazione
 delle prescrizioni sulla prevenzione degli infortuni professionali nelle amministrazioni, nelle aziende e negli stabilimenti della Confederazione, nella misura in cui
 l’INSAI non sia competente.
 
-63
-64
-65
-66
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Termini sostituiti dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
-Nuovo testo del per. giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti
-della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
-Nuovo testo giusta il n. II 2 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1347).
-
-19
-
-832.30
-
 Art. 49
-
-Prevenzione degli infortuni e delle malattie professionali
 
 Istituto nazionale svizzero d’assicurazione contro gli infortuni.
 a. Prevenzione degli infortuni professionali
 
 1 L’INSAI sorveglia l’applicazione delle prescrizioni sulla prevenzione degli infortuni professionali nelle aziende seguenti:
 
-1.67 aziende che fabbricano o lavorano sostanze esplosive;
+1.69 aziende che fabbricano o lavorano sostanze esplosive;
+
+65
+66
+67
+68
+69
+
 2.
 
 aziende che utilizzano solventi in grandi quantità;
@@ -1204,10 +1226,27 @@ aziende dell’industria chimica;
 
 aziende che fabbricano prodotti in materie sintetiche;
 
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Termini sostituiti dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
+Nuovo testo del per. giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti
+della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
+Nuovo testo giusta il n. II 2 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+19
+
+832.30
+
+Prevenzione degli infortuni e delle malattie professionali
+
 6.
 
-aziende dell’industria delle macchine, della metallurgia e dell’orologeria, eccettuate le autorimesse, le officine meccaniche e le aziende di meccanica di
-precisione;
+aziende dell’industria delle macchine, della metallurgia e dell’orologeria,
+eccettuate le autorimesse, le officine meccaniche e le aziende di meccanica
+di precisione;
 
 7.
 
@@ -1229,44 +1268,49 @@ tipografie;
 15. aziende che fabbricano la pietra artificiale, la calce, il gesso e il cemento;
 16. aziende che ricuperano, neutralizzano o eliminano i rifiuti pericolosi, speciali o industriali;
 17. aziende militari in regìa;
-18. aziende ausiliarie o accessorie delle imprese di trasporti pubblici (art. 2
-cpv. 3 lett. b);
+18.70 Imprese di trasporto che sottostanno alla legge dell’8 ottobre 197171 sulla
+durata del lavoro;
 19. aziende ausiliarie accessorie delle imprese di navigazione aerea (art. 2 cpv. 3
 lett. c);
 20. aziende che fabbricano prodotti contenenti l’amianto;
 21. impianti nucleari e altre aziende nelle quali sono manipolate materie radioattive o sono emesse radiazioni ionizzanti; è riservato l’articolo 2 capoverso
 2 lettera c;
 22. aziende dell’industria tessile;
-
-67
-
-20
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
 23. aziende che producono o distribuiscono gas o elettricità;
 24. aziende che trattano o distribuiscono l’acqua;
 25. aziende dell’industria del legno.
 2 L’INSAI sorveglia inoltre l’applicazione delle prescrizioni sulla prevenzione degli
 
-infortuni professionali per le attrezzature di lavoro seguenti:68
+infortuni professionali per le attrezzature di lavoro seguenti:72
 1.
+
+70
+71
+72
+
+20
 
 impianti di produzione automatici o a comando centrale, come gruppi di fabbricazione e catene d’imballaggio o di riempimento;
 
-2.69 i sistemi di trasporto combinati, comprendenti in particolare trasportatori a
+Nuovo testo giusta il n. II dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4228).
+RS 822.21
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
+2.73 i sistemi di trasporto combinati, comprendenti in particolare trasportatori a
 nastro o a catena, elevatori a tazze, trasportatori sospesi o a rulli, dispositivi
-di rotazione, convogliamento o rovesciamento, montacarichi speciali, piattaforme di sollevamento o gru impilatrici;
+di rotazione, convogliamento o rovesciamento, montacarichi speciali,
+piattaforme di sollevamento o gru impilatrici;
 3.
 
 gru a ponte, gru a portico, gru girevoli e autogru;
 
-4.70 installazioni interne od esterne con navicelle o sedili mobili sospesi liberamente, per lavori di pulizia, intonacatura o altre operazioni;
+4.74 installazioni interne od esterne con navicelle o sedili mobili sospesi liberamente, per lavori di pulizia, intonacatura o altre operazioni;
 5.
 
 ponti mobili con piattaforme o sedili di lavoro innalzabili o orientabili per
@@ -1290,9 +1334,10 @@ teleferiche da cantiere;
 impianti tecnici dell’esercito che, in tempo di pace, sono revisionati od esercitati da lavoratori delle aziende in regìa;
 
 10. impianti della sicurezza aerea (art. 2 cpv. 3 lett. d).
-3 L’INSAI sorveglia in tutte le aziende l’applicazione delle prescrizioni sulla pre-
+3 L’INSAI
 
-venzione dei rischi particolari d’infortunio insiti nella persona del lavoratore.71
+sorveglia in tutte le aziende l’applicazione delle prescrizioni sulla
+prevenzione dei rischi particolari d’infortunio insiti nella persona del lavoratore.75
 4 L’INSAI informa l’organo cantonale d’esecuzione della legge sul lavoro competente circa gli interventi eseguiti in virtù del capoverso 2.
 
 Art. 50
@@ -1302,20 +1347,26 @@ b. Prevenzione delle malattie professionali
 1 L’INSAI sorveglia l’applicazione delle prescrizioni sulla prevenzione delle malat-
 
 tie professionali in tutte le aziende.
+2 Il Dipartimento federale dell’interno (Dipartimento) può, previa consultazione del-
 
-68
-69
-70
-71
+l’INSAI e delle organizzazioni interessate, istituire l’obbligo d’annunciare i lavori
+particolarmente pericolosi per la salute.
+3 L’INSAI può emanare direttive sulle concentrazioni massime ammissibili e sui
+valori limite degli agenti fisici nei posti di lavoro.76
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+73
+74
+75
+76
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 21
 
@@ -1323,14 +1374,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 Prevenzione degli infortuni e delle malattie professionali
 
-2 Il Dipartimento federale dell’interno (Dipartimento) può, previa consultazione del-
-
-l’INSAI e delle organizzazioni interessate, istituire l’obbligo d’annunciare i lavori
-particolarmente pericolosi per la salute.
-3 L’INSAI può emanare direttive sulle concentrazioni massime ammissibili e sui
-valori limite degli agenti fisici nei posti di lavoro.72
-
-Art. 5173
+Art. 5177
 
 Organizzazioni specializzate
 
@@ -1360,7 +1404,7 @@ compiti che un organo cantonale non è in grado di svolgere per mancanza di
 personale o di mezzi materiali o tecnici, fino al momento in cui quest’ultimo
 può provvedervi.
 
-Art. 52a74
+Art. 52a78
 
 Direttive della commissione di coordinamento
 
@@ -1373,28 +1417,18 @@ Essa tiene conto del diritto internazionale in materia.
 
 lavoro in modo diverso da quello previsto dalle direttive se dimostra che la sicurezza
 dei lavoratori è parimenti garantita.
-
-72
-73
-74
-
-22
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Introdotto dal n. I dell’O del 5 mag. 1999 (RU 1999 1752).
-
-832.30
-
-O
-
-Art. 5375
+Art. 5379
 
 Competenze della commissione di coordinamento
 
 La commissione di coordinamento può in particolare:
+
+77
+78
+79
+
+22
+
 a.
 
 determinare la procedura che devono seguire gli organi esecutivi qualora
@@ -1402,14 +1436,24 @@ svolgano controlli, diano istruzioni o adottino provvedimenti esecutivi;
 
 b.
 
-elaborare, per prevenire determinati infortuni e malattie professionali, programmi nazionali o regionali di promozione della sicurezza sul lavoro in determinate categorie di aziende o di professioni (programmi di sicurezza);
+elaborare, per prevenire determinati infortuni e malattie professionali, programmi nazionali o regionali di promozione della sicurezza sul lavoro in
+determinate categorie di aziende o di professioni (programmi di sicurezza);
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Introdotto dal n. I dell’O del 5 mag. 1999 (RU 1999 1752).
+Nuovo testo giusta il n. I dell’O del 5 mag. 1999 (RU 1999 1752).
+
+832.30
+
+O
 
 c.
 
 promuovere l’informazione e l’istruzione dei datori di lavoro e dei lavoratori
 nell’azienda, l’informazione degli organi esecutivi e la formazione e il perfezionamento dei loro collaboratori;
 
-d.76 incaricare gli organi esecutivi della legge sul lavoro di annunciare determinate imprese, installazioni, attrezzature di lavoro e lavori edili rientranti nel
+d.80 incaricare gli organi esecutivi della legge sul lavoro di annunciare determinate imprese, installazioni, attrezzature di lavoro e lavori edili rientranti nel
 settore di competenza dell’INSAI, come anche taluni lavori pericolosi per la
 salute;
 e.
@@ -1433,7 +1477,7 @@ Organizzazione
 
 1 La commissione di coordinamento emana un regolamento interno che sottopone
 
-all’approvazione del Dipartimento. Essa può, secondo il bisogno, incaricare commissioni specializzate dell’esame di questioni particolari e far capo a periti e rappresentanti delle organizzazioni interessate.77
+all’approvazione del Dipartimento. Essa può, secondo il bisogno, incaricare commissioni specializzate dell’esame di questioni particolari e far capo a periti e rappresentanti delle organizzazioni interessate.81
 2 L’INSAI dirige la segreteria della commissione di coordinamento.
 
 Art. 56
@@ -1441,15 +1485,23 @@ Art. 56
 Fornitura di dati
 
 Gli organi esecutivi e gli assicuratori devono fornire alla commissione di coordinamento tutti i dati di cui essa ha bisogno per procurarsi le basi necessarie all’adempimento dei suoi compiti, in particolare per l’allestimento di statistiche e il calcolo del
-premio supplementare per la prevenzione degli infortuni professionali e delle malattie professionali (art. 87 LAINF). Gli assicuratori devono mettere gratuitamente a
-75
-76
-77
+premio supplementare per la prevenzione degli infortuni professionali e delle malattie professionali (art. 87 LAINF). Gli assicuratori devono mettere gratuitamente a disposizione della commissione di coordinamento i dati statistici raccolti per le esigenze dell’assicurazione.
+Art. 57
 
-Nuovo testo giusta il n. I dell’O del 5 mag. 1999 (RU 1999 1752).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Consultazione delle organizzazioni interessate
+
+La commissione di coordinamento deve sentire le organizzazioni interessate prima
+di prendere qualsiasi decisione importante. Sono considerate decisioni importanti
+segnatamente:82
+80
+81
+82
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 23
@@ -1458,15 +1510,7 @@ Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1°
 
 Prevenzione degli infortuni e delle malattie professionali
 
-disposizione della commissione di coordinamento i dati statistici raccolti per le esigenze dell’assicurazione.
-Art. 57
-
-Consultazione delle organizzazioni interessate
-
-La commissione di coordinamento deve sentire le organizzazioni interessate prima
-di prendere qualsiasi decisione importante. Sono considerate decisioni importanti
-segnatamente:78
-a.79 l’emanazione di direttive;
+a.83 l’emanazione di direttive;
 b.
 
 l’elaborazione di programmi di sicurezza;
@@ -1479,7 +1523,8 @@ d.
 
 le proposte inerenti alla determinazione del premio supplementare per la prevenzione degli infortuni professionali e delle malattie professionali;
 
-e.80 il mandato all’INSAI di concludere un contratto con un’organizzazione specializzata (art. 85 cpv. 3 per. 2 LAINF).
+e.84 il mandato all’INSAI di concludere un contratto con un’organizzazione
+specializzata (art. 85 cpv. 3 per. 2 LAINF).
 Art. 58
 
 Rapporti d’attività
@@ -1497,32 +1542,12 @@ Capitolo 2: Prevenzione degli infortuni non professionali
 Art. 59
 1 L’INSAI e gli altri assicuratori gestiscono un’istituzione di diritto privato chiamata
 «Ufficio svizzero di prevenzione degli infortuni» (upi) il cui campo d’attività si
-estende a tutto il territorio nazionale.81
-2 L’upi promuove la prevenzione degli infortuni non professionali, in particolare degli infortuni nella circolazione stradale, nello sport e nell’economia domestica:82
+estende a tutto il territorio nazionale.85
+2 L’upi promuove la prevenzione degli infortuni non professionali, in particolare degli infortuni nella circolazione stradale, nello sport e nell’economia domestica:86
 
 a.
-78
-79
-80
-81
-82
-
-24
 
 informando il pubblico dei pericoli d’infortunio;
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 5 mag. 1999 (RU 1999 1752).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
 
 b.
 
@@ -1532,10 +1557,29 @@ infortuni non professionali.
 3 Collabora con gli enti pubblici e le organizzazioni con scopi analoghi e coordina
 
 gli sforzi compiuti in questo settore.
-4 L’upi presenta annualmente al Consiglio federale, entro la fine di luglio, un rap-
 
-porto sull’attività svolta durante l’anno precedente a carico del premio supplementare per la prevenzione degli infortuni e delle malattie professionali (art. 88 cpv. 2
-LAINF). Il rapporto è reso accessibile al pubblico.83
+83
+84
+85
+86
+
+24
+
+Nuovo testo giusta il n. I dell’O del 5 mag. 1999 (RU 1999 1752).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+832.30
+
+O
+
+4 L’upi presenta annualmente al Consiglio federale, entro la fine di luglio, un
+rapporto sull’attività svolta durante l’anno precedente a carico del premio supplementare per la prevenzione degli infortuni e delle malattie professionali (art. 88 cpv.
+2 LAINF). Il rapporto è reso accessibile al pubblico.87
 
 Titolo terzo:
 Esecuzione delle prescrizioni concernenti la sicurezza sul lavoro
@@ -1548,7 +1592,7 @@ Consulenza
 1 Gli organi d’esecuzione informano adeguatamente i datori di lavoro e i lavoratori o
 
 i loro rappresentanti nell’azienda sui loro obblighi e sulle loro possibilità in materia
-di sicurezza sul lavoro.84
+di sicurezza sul lavoro.88
 2 Il datore di lavoro ha il diritto di chiedere consigli all’organo d’esecuzione competente riguardo ai provvedimenti di sicurezza che deve adottare.
 
 Art. 61
@@ -1563,32 +1607,32 @@ procedere ad accertamenti e di prelevare campioni.
 1bis I lavoratori o i loro rappresentanti nell’azienda devono essere consultati in ma-
 
 niera appropriata, su loro richiesta, in merito alle ispezioni d’aziende e alle indagini
-effettuate dagli organi di esecuzione. Gli organi esecutivi sono autorizzati ad interrogare il datore di lavoro e, anche in esclusione di terzi, i lavoratori occupati nell’azienda riguardo all’applicazione delle prescrizioni concernenti la sicurezza sul lavoro.85
+effettuate dagli organi di esecuzione. Gli organi esecutivi sono autorizzati ad interrogare il datore di lavoro e, anche in esclusione di terzi, i lavoratori occupati nell’azienda riguardo all’applicazione delle prescrizioni concernenti la sicurezza sul lavoro.89
 3 I datori di lavoro e i lavoratori devono fornire agli organi esecutivi ogni informa-
 
-zione di cui essi abbisognano per sorvegliare l’applicazione delle prescrizioni concernenti la sicurezza sul lavoro. Se sono necessarie indagini particolari, l’organo
+zione di cui essi abbisognano per sorvegliare l’applicazione delle prescrizioni
+concernenti la sicurezza sul lavoro. Se sono necessarie indagini particolari, l’organo
 d’esecuzione può esigere dal datore di lavoro una perizia tecnica.
+4 L’organo d’esecuzione competente deve annotare gli accertamenti fatti durante
+l’ispezione e il risultato dell’indagine.
 
-83
-84
-85
+87
+88
+89
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
 Introdotto dal n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997 2374).
 
 25
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
-
-4 L’organo d’esecuzione competente deve annotare gli accertamenti fatti durante
-l’ispezione e il risultato dell’indagine.
-
 Art. 62
+
+Prevenzione degli infortuni e delle malattie professionali
 
 Avvertimento al datore di lavoro
 
@@ -1610,7 +1654,7 @@ prescrizioni concernenti la sicurezza sul lavoro e, qualora siano fondate, proce
 secondo gli articoli 62, 64 a 69.
 
 Sezione 2: Provvedimenti
-Art. 6486
+Art. 6490
 
 Decisione
 
@@ -1624,24 +1668,22 @@ termine per eseguirli.
 sulle disposizioni degli organi d’esecuzione.
 Art. 65
 
-Conferma d’esecuzione da parte del datore di lavoro87
+Conferma d’esecuzione da parte del datore di lavoro91
 
-1 Il datore di lavoro deve annunciare all’organo d’esecuzione che ha preso la deci-
-
-sione, il più tardi alla scadenza del termine impartitogli, l’attuazione dei provvedimenti ordinati.
+1 Il datore di lavoro deve annunciare all’organo d’esecuzione che ha preso la decisione, il più tardi alla scadenza del termine impartitogli, l’attuazione dei provvedimenti ordinati.
 2 Se non può osservare il termine impartitogli deve, prima della scadenza, presentare
 
 una domanda motivata di proroga e informarne i lavoratori interessati.
 
-86
-87
+90
+91
 
 26
 
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 832.30
 
@@ -1656,15 +1698,15 @@ Aumenti di premio
 
 modo le prescrizioni concernenti la sicurezza sul lavoro, la sua azienda può venir
 attribuita a un grado superiore della tariffa dei premi (aumento di premio). In caso
-d’urgenza, verranno adottati i necessari provvedimenti coattivi (art. 67).88
+d’urgenza, verranno adottati i necessari provvedimenti coattivi (art. 67).92
 2 L’aumento di premio è stabilito giusta l’articolo 113 capoverso 2 dell’ordinanza
-del 20 dicembre 198289 sull’assicurazione contro gli infortuni e ordinato dall’organo
+del 20 dicembre 198293 sull’assicurazione contro gli infortuni e ordinato dall’organo
 d’esecuzione competente, che indicherà la data d’inizio e la durata della validità dell’aumento. L’assicuratore deve prendere immediatamente la decisione d’aumento.
 Ne trasmette un esemplare all’organo d’esecuzione.
 3 Se ha luogo un cambiamento di assicuratore durante il periodo di validità dell’au-
 
 mento di premio, il nuovo assicuratore deve riscuotere il sovrappremio. Prima di
-stabilire il premio, deve accertarsi dell’esistenza di un eventuale aumento.90
+stabilire il premio, deve accertarsi dell’esistenza di un eventuale aumento.94
 Art. 67
 
 Provvedimenti coattivi
@@ -1673,7 +1715,7 @@ Provvedimenti coattivi
 
 cuzione competente può, se necessario con l’aiuto dell’autorità cantonale (art. 68),
 prendere i provvedimenti necessari per il ripristino della consonanza con la legge
-(art. 41 della LF sulla procedura amministrativa91; questi provvedimenti possono essere cumulati con un aumento di premio.
+(art. 41 della LF sulla procedura amministrativa95; questi provvedimenti possono essere cumulati con un aumento di premio.
 2 Se la vita o la salute dei lavoratori è direttamente e seriamente minacciata, l’organo
 d’esecuzione competente chiede all’autorità cantonale (art. 68) di adottare le misure
 provvisionali previste nell’articolo 86 capoverso 2 della legge. L’autorità cantonale
@@ -1683,18 +1725,19 @@ Art. 68
 
 Autorità cantonale
 
-I Cantoni designano l’autorità competente per la coazione amministrativa di cui all’articolo 86 della legge ed avvertono la commissione di coordinamento.
+I Cantoni designano l’autorità competente per la coazione amministrativa di cui
+all’articolo 86 della legge ed avvertono la commissione di coordinamento.
 
-88
-89
-90
-91
+92
+93
+94
+95
 
 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 RS 832.202
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 RS 172.021
 
 27
@@ -1717,13 +1760,15 @@ l’applicazione della prescrizione cagioni un rigore eccessivo e la deroga non
 comprometta la protezione dei lavoratori.
 
 2 Prima di presentare la domanda, il datore di lavoro deve consultare i lavoratori interessati o i loro rappresentanti nell’azienda in virtù dell’articolo 6a. Nella domanda
-deve menzionare il risultato di tale consultazione.92
+deve menzionare il risultato di tale consultazione.96
 3 La pronuncia sulla domanda è notificata al datore di lavoro mediante decisione
 formale. Il datore di lavoro deve debitamente comunicare ai lavoratori interessati
 l’autorizzazione accordatagli.
-4 Un organo cantonale d’esecuzione della legge sul lavoro, se è competente per accordare un’autorizzazione, chiede dapprima il rapporto dell’organo d’esecuzione federale e, per il tramite di quest’ultimo, il rapporto dell’INSAI.93
+4 Un organo cantonale d’esecuzione della legge sul lavoro, se è competente per
+accordare un’autorizzazione, chiede dapprima il rapporto dell’organo d’esecuzione
+federale e, per il tramite di quest’ultimo, il rapporto dell’INSAI.97
 
-Capitolo 3:94 Banca dati della Commissione di coordinamento
+Capitolo 3:98 Banca dati della Commissione di coordinamento
 Art. 69a
 1 La banca dati
 
@@ -1732,9 +1777,9 @@ Commissione di coordinamento è gestita dall’INSAI.
 2 Gli organi seguenti possono accedere mediante procedura di richiamo a questa
 banca dati per sorvegliare l’applicazione e l’esecuzione delle prescrizioni concernenti la sicurezza del lavoro e la sicurezza delle attrezzature e degli strumenti tecnici:
 
-92
-93
-94
+96
+97
+98
 
 28
 
@@ -1751,10 +1796,10 @@ c.
 le organizzazioni qualificate se il contratto concluso con l’INSAI in virtù
 dell’articolo 51 accorda loro il diritto d’accesso.
 
-Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2374).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2374).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2917).
 
 832.30
@@ -1766,7 +1811,8 @@ Capitolo 1: Assoggettamento
 Art. 70
 1 Per prevenire malattie professionali, proprie di determinate categorie d’aziende o
 generi di lavoro, come anche per prevenire certi rischi d’infortuni inerenti alla persona del lavoratore, l’INSAI può, mediante decisione, assoggettare un’azienda, una
-parte di essa o un lavoratore alle prescrizioni sulla prevenzione nel settore della medicina del lavoro.
+parte di essa o un lavoratore alle prescrizioni sulla prevenzione nel settore della
+medicina del lavoro.
 2 All’atto dell’assoggettamento, l’INSAI deve tener conto della natura dei lavori eseguiti, dell’esperienza acquisita e dei ritrovati scientifici. Se le condizioni d’esercizio
 non sono state stabilite con sufficiente chiarezza o se l’importanza del rischio non
 può essere prevista, l’assoggettamento può essere deciso a titolo provvisorio per una
@@ -1790,7 +1836,8 @@ zioni sulla prevenzione nel settore della medicina del lavoro vengano sottoposti
 possa provvedervi. L’INSAI può anche eseguirle direttamente o farle eseguire.
 4 Dopo ogni visita, il medico trasmette all’INSAI il rapporto chiestogli, nel quale
 
-comunica il suo parere riguardo all’idoneità del lavoratore (art. 78). Il medico informa senza indugio l’INSAI se sussistono motivi per ritenere che il lavoratore debba cessare immediatamente l’esercizio dell’attività pericolosa.
+comunica il suo parere riguardo all’idoneità del lavoratore (art. 78). Il medico informa senza indugio l’INSAI se sussistono motivi per ritenere che il lavoratore
+debba cessare immediatamente l’esercizio dell’attività pericolosa.
 Art. 72
 
 Visita d’entrata
@@ -1819,7 +1866,7 @@ essere occupato in tali lavori prima che l’INSAI si sia pronunciato sulla sua 
 4 L’INSAI può anche fare effettuare visite d’entrata prima dell’inizio dei lavori per
 altre attività e esposizioni o effettuarle esso stesso, se lavori di corta durata possono
 già mettere in pericolo il lavoratore o se la decisione sulla sua idoneità è rilevante
-per continuare la formazione del lavoratore.95
+per continuare la formazione del lavoratore.99
 
 Art. 73
 
@@ -1827,7 +1874,7 @@ Visita di controllo
 
 1 Secondo il risultato della visita medica e le condizioni di lavoro, l’lNSAI prescrive
 
-visite di controllo periodiche.96
+visite di controllo periodiche.100
 2 I lavoratori che, alla data fissata per una visita di controllo, non esercitano un lavo-
 
 ro sottoposto al controllo obbligatorio, devono essere esaminati soltanto qualora
@@ -1835,7 +1882,7 @@ vengano riassegnati a tali lavori. In questo caso la visita di controllo deve av
 entro 30 giorni dopo la ripresa dell’attività in causa.
 Art. 74
 
-Controlli a esposizione cessata97
+Controlli a esposizione cessata101
 
 Se lo esigono motivi di natura medica, l’INSAI può ordinare che il lavoratore venga
 sottoposto a controlli medici dopo la cessazione dell’attività nociva alla salute.
@@ -1852,31 +1899,29 @@ Libretti di controllo
 
 1 Per i lavoratori cui si applicano le prescrizioni sulle visite profilattiche e che sono
 
-esposti a rischi particolari, l’INSAI può introdurre libretti personali di controllo.98
+esposti a rischi particolari, l’INSAI può introdurre libretti personali di controllo.102
+2 Il datore di lavoro deve iscrivere nel libretto la natura del pericolo e il periodo
 
-95
-96
-97
-98
+durante il quale il lavoratore vi è stato esposto. L’INSAI vi registra le decisioni
 
-30
+99
+100
 
 Introdotto dal n. I dell’O del 1° giu. 1993 (RU 1993 1895).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+101 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+102 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+
+30
 
 832.30
 
 O
 
-2 Il datore di lavoro deve iscrivere nel libretto la natura del pericolo e il periodo du-
-
-rante il quale il lavoratore vi è stato esposto. L’INSAI vi registra le decisioni riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di controllo o
-del prossimo controllo a esposizione cessata. 99
+riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di controllo o del prossimo controllo a esposizione cessata. 103
 3 Il datore di lavoro conserva il libretto di controllo. Allo scioglimento dei rapporti
 
 di lavoro, lo consegna al lavoratore, per il nuovo datore di lavoro.
@@ -1888,12 +1933,12 @@ Inosservanza delle norme concernenti le visite mediche
 
 tore non può essere assegnato a un lavoro pericoloso, né continuare ad esserlo, fintanto che non ha subito la visita e che l’INSAI non si sia pronunciato riguardo alla
 sua idoneità (art. 78).
-2 Se il lavoratore si sottrae ad una visita profilattica e se contrae successivamente la
+2 Se il lavoratore si sottrae a una visita profilattica e contrae successivamente una
 
 corrispondente malattia professionale oppure se questa si aggrava o se il lavoratore
-subisce un infortunio a cagione di un rischio inerente alla sua persona, le prestazioni
-dell’assicurazione sono ridotte o negate giusta l’articolo 37 capoversi 1 e 2 della
-legge.
+subisce un infortunio professionale a causa di un rischio inerente alla sua persona, le
+prestazioni pecuniarie gli sono ridotte o rifiutate giusta l’articolo 21 capoverso 1
+LPGA.104
 
 Capitolo 3: Esclusione di lavoratori in pericolo
 Art. 78
@@ -1910,29 +1955,33 @@ l’INSAI ne informa il lavoratore e il datore di lavoro.
 mente minacciata dalla prosecuzione dell’attività esercitata fino a quel momento.
 Essa può essere temporanea o permanente. La decisione deve richiamare
 l’attenzione del lavoratore sulle possibilità di essere consigliato e indennizzato (art.
-82, 83 e 86).100
-3 ...101
+82, 83 e 86).105
+3 ...106
 
-99
+103
 
-Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU
-2001 1393).
-100 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU
-2001 1393).
-101 Abrogato dall’art. 140 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione (RS 814.510).
+Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+104 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3921).
+105 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+106 Abrogato dall’art. 140 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione (RS 814.510).
 
 31
 
 832.30
 
-Art. 79102
+Art. 79107
 
 Prevenzione degli infortuni e delle malattie professionali
 
 Obbligo d’annunciare
 
-Gli altri organi d’esecuzione, gli assicuratori e i datori di lavoro annunciano all’INSAI i lavoratori ai quali sembrano applicabili le prescrizioni concernenti l’esclusione anche se si tratta di lavoratori di un’azienda non assoggettata alle norme sulla
-prevenzione nel settore della medicina del lavoro.
+Gli altri organi d’esecuzione, gli assicuratori e i datori di lavoro annunciano
+all’INSAI i lavoratori ai quali sembrano applicabili le prescrizioni concernenti
+l’esclusione anche se si tratta di lavoratori di un’azienda non assoggettata alle norme
+sulla prevenzione nel settore della medicina del lavoro.
 Art. 80
 
 Effetti delle decisioni
@@ -1940,44 +1989,53 @@ Effetti delle decisioni
 1 La decisione, se accerta l’idoneità, è valida sino alla data o sino alla scadenza del
 
 termine stabiliti per una nuova visita di controllo (art. 73). La validità cessa però in
-anticipo se nel frattempo l’idoneità è messa in dubbio in seguito a sintomi di malattia o ad infortunio.103 In questo caso, il datore di lavoro deve informare l’INSAI.
+anticipo se nel frattempo l’idoneità è messa in dubbio in seguito a sintomi di malattia o ad infortunio.108 In questo caso, il datore di lavoro deve informare l’INSAI.
 2 Se la decisione accerta un’idoneità condizionale, il lavoratore deve rispettare le
 
 condizioni impostegli per proteggere la salute.
 3 Se la decisione accerta un’inidoneità temporanea o permanente, il lavoratore non
 
-deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stabilito.104 Se è già assegnato a un lavoro di siffatto genere, deve abbandonarlo nel termine stabilito dall’INSAI.
+deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stabilito.109 Se è già assegnato a un lavoro di siffatto genere, deve abbandonarlo nel termine stabilito dall’INSAI.
 4 Il datore di lavoro è solidalmente responsabile dell’esecuzione della decisione.
 
-Art. 81
+Art. 81110
 
 Inosservanza di una decisione
 
-Se il lavoratore disattende una decisione concernente la sua idoneità e se contrae o
-aggrava pertanto la corrispondente malattia professionale oppure se subisce un infortunio a cagione di un rischio inerente alla sua persona, le prestazioni assicurative
-sono ridotte o negate giusta l’articolo 37 capoversi 1 e 2 della legge.
+Se il lavoratore disattende una decisione concernente la sua idoneità e contrae o
+aggrava pertanto la corrispondente malattia professionale oppure se subisce un infortunio professionale a causa di un rischio inerente alla sua persona, le prestazioni
+pecuniarie gli sono ridotte o rifiutate giusta l’articolo 21 capoverso 1 LPGA.
 
 Capitolo 4: Diritti del lavoratore
 Sezione 1: Consulenza personale
 Art. 82
 Il lavoratore, che è durevolmente o temporaneamente escluso da un lavoro, può
 chiedere consiglio all’INSAI. Quest’ultimo deve informarlo esaustivamente sulla
-portata pratica dell’esclusione e indicargli gli organismi cui può rivolgersi per cercarsi un impiego adeguato.
+portata pratica dell’esclusione e indicargli gli organismi cui può rivolgersi per
+cercarsi un impiego adeguato.
 
-102
+107
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-103 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-104 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+108 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+109 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+110 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3921).
 
 32
 
 832.30
 
 O
+
+Art. 82a111
+
+Emolumenti
+
+La regolamentazione conformemente all’articolo 72a dell’ordinanza del 20 dicembre 1982112 sull’assicurazione contro gli infortuni si applica per analogia.
 
 Sezione 2: Indennità giornaliera di transizione
 Art. 83
@@ -2002,16 +2060,16 @@ Art. 85
 Pagamento
 
 1 L’indennità giornaliera di transizione è pagata mensilmente e posticipatamente.
-2 È concessa al datore di lavoro se paga il salario al lavoratore nonostante che quest’ultimo abbia diritto a tale prestazione.
+2 ...113
 
-Sezione 3: Indennità per cambiamento d’occupazione105
+Sezione 3: Indennità per cambiamento d’occupazione114
 Art. 86
 
 Diritto
 
 1 Il lavoratore che è definitivamente o temporaneamente escluso da un lavoro o che è
 
-stato dichiarato soltanto condizionalmente idoneo a svolgerlo riceve dall’assicuratore un’indennità per cambiamento d’occupazione qualora:106
+stato dichiarato soltanto condizionalmente idoneo a svolgerlo riceve dall’assicuratore un’indennità per cambiamento d’occupazione qualora:115
 a.
 
 a cagione della decisione, nonostante la consulenza individuale, l’erogazione
@@ -2019,22 +2077,18 @@ di una indennità giornaliera di transizione e l’impegno che da lui può esser
 ragionevolmente preteso affinché compensi lo svantaggio economico sul
 mercato del lavoro, le sue possibilità di guadagno rimangano considerevolmente ridotte;
 
-b.107 abbia esercitato, presso un datore di lavoro assoggettato all’assicurazione,
-l’attività pericolosa durante almeno 300 giorni nel corso dei due anni immediatamente precedenti l’emanazione della decisione o il cambiamento
-d’occupazione effettivamente avvenuto per motivi medici;
-c.
+111
+112
+113
+114
 
-presenti all’assicuratore del datore di lavoro che l’occupava al momento in
-cui è stata presa la decisione una domanda corrispondente entro un periodo
-
-105
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-106 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-107 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3921).
+RS 832.202
+Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3921).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+115 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 33
 
@@ -2042,16 +2096,25 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 Prevenzione degli infortuni e delle malattie professionali
 
+b.116 abbia esercitato, presso un datore di lavoro assoggettato all’assicurazione,
+l’attività pericolosa durante almeno 300 giorni nel corso dei due anni immediatamente precedenti l’emanazione della decisione o il cambiamento
+d’occupazione effettivamente avvenuto per motivi medici;
+c.
+
+presenti all’assicuratore del datore di lavoro che l’occupava al momento in
+cui è stata presa la decisione una domanda corrispondente entro un periodo
 di due anni a contare dal momento in cui la decisione è cresciuta in giudicato oppure dal momento in cui si è estinto il diritto a un’indennità giornaliera di transizione.
+
 2 Se durante il termine biennale previsto nel capoverso 1 lettera b il lavoratore è
 
 stato impedito di esercitare l’attività pericolosa durante più di un mese a cagione di
-malattia, di maternità, di infortunio, di servizio militare o di disoccupazione, il termine è prolungato di un periodo equivalente a quello dell’impedimento.108
+malattia, di maternità, di infortunio, di servizio militare o di disoccupazione, il
+termine è prolungato di un periodo equivalente a quello dell’impedimento.117
 3 Il lavoratore, se non ha esercitato l’attività pericolosa durante il periodo di 300
 giorni previsto nel capoverso 1 lettera b unicamente poiché il genere di tale lavoro lo
-escludeva praticamente, ha nondimeno diritto all’indennità per cambiamento d’occupazione se ha esercitato regolarmente questa attività.109
+escludeva praticamente, ha nondimeno diritto all’indennità per cambiamento d’occupazione se ha esercitato regolarmente questa attività.118
 
-Art. 87110
+Art. 87119
 
 Importo e durata
 
@@ -2065,27 +2128,35 @@ vamente indennità giornaliere oppure una rendita per i postumi di un infortunio
 una malattia professionali connessi con l’attività costituente oggetto della decisione,
 l’indennità per cambiamento d’occupazione può essere computata, integralmente o
 parzialmente, in tali prestazioni.
-3 L’indennità per cambiamento d’occupazione è pagata durante quattro anni al mas-
+3 L’indennità
 
-simo.
-Art. 88111
+per cambiamento d’occupazione è pagata durante quattro anni al
+
+massimo.
+Art. 88120
 
 Versamento
 
 L’indennità per cambiamento d’occupazione è versata ogni mese in anticipo.
 
-108
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-109 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-110 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-111 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+116
+117
+118
+119
+120
 
 34
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 832.30
 
@@ -2093,12 +2164,14 @@ O
 
 Sezione 4:
 Riduzione dell’indennità giornaliera di transizione o dell’indennità
-per cambiamento d’occupazione112
+per cambiamento d’occupazione121
 Art. 89
-1 L’indennità giornaliera di transizione o l’indennità per cambiamento d’occupazione, se concorrente con le prestazioni di altre assicurazioni sociali, è ridotta giusta
-l’articolo 40 della legge.113
-2 L’indennità per cambiamento d’occupazione è negata o ridotta giusta l’articolo 37
-capoversi 1 e 2 della legge se l’avente diritto ha aggravato la sua situazione sul mercato del lavoro:114
+1 L’indennità giornaliera di transizione o l’indennità per cambiamento d’occupa-
+
+zione, se concorrente con altre prestazioni di assicurazioni sociali, è ridotta giusta
+l’articolo 69 LPGA.122
+2 L’indennità per cambiamento d’occupazione è ridotta o rifiutata giusta l’articolo
+21 capoversi 1 e 4 LPGA se l’avente diritto ha aggravato la sua situazione sul mercato del lavoro:123
 
 a.
 
@@ -2114,11 +2187,12 @@ disattendendo una decisione d’idoneità condizionale.
 
 Titolo quinto: Finanziamento
 Capitolo 1: Sicurezza sul lavoro
-Art. 90115
+Art. 90124
 
 Spese a carico del datore di lavoro
 
-Il datore di lavoro sopporta le spese dei provvedimenti che deve adottare per garantire la sicurezza sul lavoro come anche le spese degli eventuali provvedimenti coattivi.
+Il datore di lavoro sopporta le spese dei provvedimenti che deve adottare per garantire la sicurezza sul lavoro come anche le spese degli eventuali provvedimenti
+coattivi.
 Art. 91
 
 Spese coperte dal premio supplementare
@@ -2130,37 +2204,32 @@ le spese degli organi esecutivi della legge sul lavoro, per la sorveglianza
 esercitata, in virtù della presente ordinanza, sull’applicazione delle prescrizioni di sicurezza sul lavoro nelle aziende, eccettuate le spese causate dalla
 procedura d’approvazione dei piani e di permesso d’esercizio (art. 7 e 8 LL);
 
-b.
+121
 
-le spese dell’INSAI per:
-
-112
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-113 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-114 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-115 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+122 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3921).
+123 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3921).
+124 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 35
 
 832.30
 
+b.
+
 Prevenzione degli infortuni e delle malattie professionali
 
-1.
-2.
-3.
-
-l’attività che svolge, in virtù della presente ordinanza e di altre prescrizioni di diritto federale, nel campo della sicurezza sul lavoro;
-la segreteria della commissione di coordinamento;
-la gestione del premio supplementare per la prevenzione degli infortuni
+le spese dell’INSAI per:
+1. l’attività che svolge, in virtù della presente ordinanza e di altre prescrizioni di diritto federale, nel campo della sicurezza sul lavoro;
+2. la segreteria della commissione di coordinamento;
+3. la gestione del premio supplementare per la prevenzione degli infortuni
 e delle malattie professionali;
 
-c.116 le spese delle organizzazioni specializzate (art. 51) per l’attività svolta nel
+c.125 le spese delle organizzazioni specializzate (art. 51) per l’attività svolta nel
 campo della sicurezza sul lavoro, in virtù del contratto con l’lNSAI;
 d.
 
@@ -2170,8 +2239,8 @@ e.
 
 le spese degli assicuratori per l’esecuzione di mandati speciali della commissione di coordinamento;
 
-f.117 le spese degli organi d’esecuzione per l’applicazione della legge del
-19 marzo 1976118 sulla sicurezza delle installazioni e degli apparecchi tecnici nell’ambito della sicurezza sul lavoro.
+f.126 le spese degli organi d’esecuzione per l’applicazione della legge del
+19 marzo 1976127 sulla sicurezza delle installazioni e degli apparecchi tecnici nell’ambito della sicurezza sul lavoro.
 Art. 92
 
 Destinazione del premio supplementare
@@ -2195,20 +2264,20 @@ di coordinamento allestisce il proprio preventivo.
 4 Il preventivo della commissione di coordinamento serve a determinare la somma e
 
 il pagamento delle indennità agli organi esecutivi e a preparare la proposta al Consiglio federale per un’eventuale modificazione del premio supplementare.
-Art. 94119
+Art. 94128
 
 Fissazione del premio supplementare
 
-Il Consiglio federale fissa il premio supplementare in un’ordinanza speciale. In generale, il premio supplementare è adeguato alle circostanze ogni quinquennio.
-
-116
+Il Consiglio federale fissa il premio supplementare in un’ordinanza speciale. In
+generale, il premio supplementare è adeguato alle circostanze ogni quinquennio.
+125
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
 1393).
-117 Introdotta dal n. II1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 853).
-118 RS 819.1
-119 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+126 Introdotta dal n. II1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 853).
+127 RS 819.1
+128 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 36
 
@@ -2227,7 +2296,7 @@ cessivo al loro incasso.
 
 esterno, la riscossione e il versamento del premio supplementare. Il rapporto di quest’organo deve almeno recare informazioni circa l’ammontare del premio supplementare riscosso e dei corrispondenti premi netti. Esso deve essere consegnato alla
 commissione di coordinamento entro la fine di giugno dell’anno successivo a quello
-dell’esercizio contabile.120
+dell’esercizio contabile.129
 Art. 96
 
 Indennizzo degli organi esecutivi
@@ -2258,15 +2327,15 @@ Calcolo del premio supplementare
 premio supplementare per la prevenzione degli infortuni non professionali
 (art. 88 cpv. 2 LAINF) deve essere calcolato in modo da consentire agli assicuratori
 partecipanti alla gestione dell’assicurazione contro gli infortuni il pagamento almeno
-della loro quota parte annua all’upi (art. 59).121
+della loro quota parte annua all’upi (art. 59).130
 2 L’INSAI e gli altri assicuratori presentano al Consiglio federale proposte concernenti l’entità del premio supplementare. Il Consiglio federale consulta le organizzazioni interessate.
 
-120
+129
 
 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-121 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
+130 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
 
 37
 
@@ -2274,7 +2343,7 @@ Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1°
 
 Prevenzione degli infortuni e delle malattie professionali
 
-Art. 99122
+Art. 99131
 
 Fissazione del premio supplementare
 
@@ -2283,68 +2352,23 @@ generale, il supplemento è adeguato alle circostanze ogni quinquennio.
 Art. 100 Destinazione del premio supplementare
 1 Gli assicuratori possono utilizzare il premio supplementare unicamente per:
 
-a.123 pagare la propria aliquota all’upi;
+a.132 pagare la propria aliquota all’upi;
 b.
 
 finanziare provvedimenti propri o di terzi per la prevenzione degli infortuni
 non professionali;
 
-c.124 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
+c.133 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
 2 Gli
 
 assicuratori tengono un conteggio separato concernente la destinazione del
 premio supplementare.
 
-...125
-Art. 101126
+...134
+Art. 101135
 
-Titolo sesto: Rimedi giuridici127
-Art. 102
-
-Opposizione
-
-1 Le opposizioni (art. 105 cpv. 1 LAINF) contro decisioni degli organi esecutivi de-
-
-vono essere formulate per scritto. Esse devono essere motivate.
-2 La procedura d’opposizione è gratuita. Non sono versate indennità di parte.128
-3 La decisione su opposizione è notificata per scritto all’opponente. Essa deve essere
-
-motivata e deve indicare i rimedi giuridici.
-
-122
-123
-124
-125
-126
-127
-128
-
-38
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-Tit. abrogati dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2917).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001
-1393).
-
-832.30
-
-O
-
-Art. 103129
-
-Ricorso
-
-La procedura di ricorso alla commissione federale di ricorso per l’assicurazione
-contro gli infortuni (art. 109 LAINF) è retta dalla legge federale sulla procedura
-amministrativa130.
+...
+Art. 102 - 103136
 
 Titolo settimo: Disposizioni finali
 Art. 104
@@ -2353,6 +2377,30 @@ Riserva di prescrizioni di polizia
 
 Le prescrizioni federali, cantonali e comunali di polizia, segnatamente quelle della
 polizia edilizia, del fuoco, dell’igiene e delle acque, più esigenti o più particolareggiate di quelle della presente ordinanza, sono fatte salve.
+
+131
+132
+133
+134
+135
+136
+
+38
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+Tit. abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
+Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2913).
+Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3921).
+
+832.30
+
+O
+
 Art. 105
 
 Diritto previgente: abrogazioni
@@ -2360,23 +2408,23 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 a.
 
-l’ordinanza del 23 dicembre 1960131 concernente la prevenzione delle malattie professionali;
+l’ordinanza del 23 dicembre 1960137 concernente la prevenzione delle malattie professionali;
 
 b.
 
-l’ordinanza dell’8 maggio 1968132 sul coordinamento dell’esecuzione della
+l’ordinanza dell’8 maggio 1968138 sul coordinamento dell’esecuzione della
 legge sull’assicurazione in caso di malattia e di infortunio e della legge sul
 lavoro nel campo della prevenzione degli infortuni e delle malattie professionali;
 
 c.
 
-l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970133
+l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970139
 concernente l’esecuzione di misure preventive contro gli infortuni
 nell’agricoltura;
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965134
+l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965140
 concernente composizione e diarie della Commissione tecnica prevista all’articolo 22 dell’O II sull’assicurazione contro gli infortuni e le indennità da
 versare ai suoi membri.
 
@@ -2384,26 +2432,41 @@ Art. 106
 
 Diritto previgente: modificazioni
 
-1 L’ordinanza del 14 novembre 1979135 che disciplina la trasmissione di decisioni
+1 L’ordinanza del 14 novembre 1979141 che disciplina la trasmissione di decisioni
 
 penali prese dalle autorità cantonali è modificata come segue:
 Art. 4 numero 19bis
 ...
-129
-130
-131
-132
-133
-134
-135
+2 L’ordinanza d’esecuzione della legge sul lavoro (OLDL), del 26 gennaio 1972142,
 
-Nuovo testo giusta l’all. 5 all’O del 25 nov. 1996 sulla qualifica degli specialisti della sicurezza del lavoro, in vigore dal 1° gen. 1997 (RS 822.116).
-RS 172.021
+è modificata come segue:
+Art. 24 cpv. 1 lett. a e b
+...
+Art. 107
+
+Disposizioni mantenute in vigore
+
+Permangono provvisoriamente in vigore:
+a.143 l’ordinanza III del 26 marzo 1969144 per l’esecuzione della legge sul lavoro
+(Igiene e prevenzione degli infortuni nelle aziende industriali), per quanto
+concerne la procedura d’approvazione dei piani, la procedura d’autorizzazione d’esercizio e l’igiene;
+137
+138
+139
+140
+141
+142
+143
+144
+
 [RU 1960 1720]
 [RU 1968 641]
 [RU 1970 287]
 [RU 1965 85]
 [RU 1979 1953, 1980 1031; RS 455.1 art. 72 n. 1. RU 1984 1350 art. 6 cpv. 1]
+RS 822.211. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RU 1984 514
+[RU 1969 569, 1970 556. RS 822.113 art. 41 cpv. 1]
 
 39
 
@@ -2411,72 +2474,29 @@ RS 172.021
 
 Prevenzione degli infortuni e delle malattie professionali
 
-2 L’ordinanza d’esecuzione della legge sul lavoro (OLDL), del 26 gennaio 1972136,
-è modificata come segue:
-
-Art. 24 cpv. 1 lett. a e b
-...
-
-Art. 107
-
-Disposizioni mantenute in vigore
-
-Permangono provvisoriamente in vigore:
-a.137 l’ordinanza III del 26 marzo 1969138 per l’esecuzione della legge sul lavoro
-(Igiene e prevenzione degli infortuni nelle aziende industriali), per quanto
-concerne la procedura d’approvazione dei piani, la procedura d’autorizzazione d’esercizio e l’igiene;
-
-136
-137
-138
-139
-140
-
-141
-142
-143
-144
-
-40
-
 b.
 
-le ordinanze concernenti la prevenzione degli infortuni e delle malattie professionali139 che sono state emanate in applicazione della legge federale del
-13 giugno 1911140 sull’assicurazione contro le malattie e gli infortuni;
+le ordinanze concernenti la prevenzione degli infortuni e delle malattie
+professionali145 che sono state emanate in applicazione della legge federale
+del 13 giugno 1911146 sull’assicurazione contro le malattie e gli infortuni;
 
 c.
 
-l’ordinanza del 12 maggio 1971141 concernente le misure di prevenzione degli infortuni relative alla costruzione e trasformazione di edifici rurali;
+l’ordinanza del 12 maggio 1971147 concernente le misure di prevenzione degli infortuni relative alla costruzione e trasformazione di edifici rurali;
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960142
+l’ordinanza del Dipartimento federale dell’interno del 26 dicembre 1960148
 sulle misure tecniche per la prevenzione delle malattie professionali, cagionate da sostanze chimiche;
 
 e.
 
-l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948143 concernente le misure intese a prevenire e a combattere la silicosi;
+l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948149 concernente le misure intese a prevenire e a combattere la silicosi;
 
 f.
 
-l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951144 intese a prevenire e a combattere la silicosi (misure da prendere
+l’ordinanza II del Dipartimento federale dell’economia pubblica del 10 ottobre 1951150 intese a prevenire e a combattere la silicosi (misure da prendere
 nelle fonderie di ferro, di acciaio e di metalli non ferruginosi).
-
-RS 822.211. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RU 1984 514
-[RU 1969 569, 1970 556. RS 822.113 art. 41 cpv. 1]
-RS 832.311.11/.16, 832.311.19/.314.12
-[CS 8 273;1959 876, 1964 981, 1968 65, 1971 n. II art. 6 n. 2, 1977 2249 n. I 611, 1978
-1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412,
-1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1].
-RS 832.311.142
-RS 832.321.11
-RS 832.323.111
-RS 832.323.112
-
-832.30
-
-O
 
 Art. 108
 
@@ -2485,7 +2505,7 @@ Disposizioni transitorie
 1 Serbano validità le direttive tecniche e amministrative emanate prima dell’entrata
 
 in vigore della presente ordinanza come anche le decisioni cresciute in giudicato relative all’assoggettamento di imprese alle prescrizioni su misure d’ordine medico
-dell’ordinanza del 23 dicembre 1960145 concernente la prevenzione delle malattie
+dell’ordinanza del 23 dicembre 1960151 concernente la prevenzione delle malattie
 professionali. Ciò vale anche per le decisioni d’idoneità.
 2 Gli edifici e le altre costruzioni esistenti come anche le istallazioni e gli apparecchi
 
@@ -2501,13 +2521,36 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizione finale della modificazione del 1° giugno 1993146
-La commissione di coordinamento informa il Dipartimento federale dell’Interno, entro un anno a partire dall’entrata in vigore di questa modificazione, dell’elaborazione delle direttive ai sensi dell’articolo 11b.
-
 145
 146
 
+147
+148
+149
+150
+151
+
+40
+
+RS 832.311.11/.16, 832.311.19/.314.12
+[CS 8 273;1959 876, 1964 981, 1968 65, 1971 n. II art. 6 n. 2, 1977 2249 n. I 611, 1978
+1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412,
+1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1].
+RS 832.311.142
+RS 832.321.11
+RS 832.323.111
+RS 832.323.112
 [RU 1960 1720]
+
+832.30
+
+O
+
+Disposizione finale della modificazione del 1° giugno 1993152
+La commissione di coordinamento informa il Dipartimento federale dell’Interno, entro un anno a partire dall’entrata in vigore di questa modificazione, dell’elaborazione delle direttive ai sensi dell’articolo 11b.
+
+152
+
 RU 1993 1895
 
 41
