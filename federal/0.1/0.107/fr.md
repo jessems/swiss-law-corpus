@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2004-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040112-fr-pdf-a.pdf"
+version: "2004-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 10 février 2004)
+(Etat le 24 août 2004)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -28,8 +28,9 @@ Considérant que, conformément aux principes proclamés dans la Charte des Nati
 Unies2, la reconnaissance de la dignité inhérente à tous les membres de la famille
 humaine ainsi que l’égalité et le caractère inaliénable de leurs droits sont le fondement de la liberté, de la justice et de la paix dans le monde,
 Ayant présent à l’esprit le fait que les peuples des Nations Unies ont, dans la Charte,
-proclamé à nouveau leur foi dans les droits fondamentaux de l’homme et dans la dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès
-social et d’instaurer de meilleures conditions de vie dans une liberté plus grande,
+proclamé à nouveau leur foi dans les droits fondamentaux de l’homme et dans la
+dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus
+grande,
 Reconnaissant que les Nations Unies, dans la Déclaration universelle des droits de
 l’homme et dans les Pactes internationaux relatifs aux droits de l’homme, ont proclamé et sont convenues que chacun peut se prévaloir de tous les droits et de toutes
 les libertés qui y sont énoncés, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion,
@@ -37,13 +38,12 @@ d’origine nationale ou sociale, de fortune, de naissance ou de toute autre sit
 Rappelant que, dans la Déclaration universelle des droits de l’homme, les Nations
 Unies ont proclamé que l’enfance a droit à une aide et à une assistance spéciales,
 Convaincus que la famille, unité fondamentale de la société et milieu naturel pour la
-croissance et le bien-être de tous ses membres, et en particulier des enfants, doit recevoir la protection et l’assistance dont elle a besoin pour pouvoir jouer pleinement
-son rôle dans la communauté,
+croissance et le bien-être de tous ses membres, et en particulier des enfants, doit
+recevoir la protection et l’assistance dont elle a besoin pour pouvoir jouer pleinement son rôle dans la communauté,
 Reconnaissant que l’enfant, pour l’épanouissement harmonieux de sa personnalité,
 doit grandir dans le milieu familial, dans un climat de bonheur, d’amour et de compréhension,
 Considérant qu’il importe de préparer pleinement l’enfant à avoir une vie individuelle dans la société, et de l’élever dans l’esprit des idéaux proclamés dans la
 Charte des Nations Unies, et en particulier dans un esprit de paix, de dignité, de tolérance, de liberté, d’égalité et de solidarité,
-
 RO 1998 2055; FF 1994 V 1
 1
 RO 1998 2053
@@ -101,8 +101,10 @@ Droits de l’enfant - conv.
 
 Art. 2
 1. Les Etats parties s’engagent à respecter les droits qui sont énoncés dans la présente Convention et à les garantir à tout enfant relevant de leur juridiction, sans distinction aucune, indépendamment de toute considération de race, de couleur, de
-sexe, de langue, de religion, d’opinion politique ou autre de l’enfant ou de ses parents ou représentants légaux, de leur origine nationale, ethnique ou sociale, de leur
-situation de fortune, de leur incapacité, de leur naissance ou de toute autre situation.
+sexe, de langue, de religion, d’opinion politique ou autre de l’enfant ou de ses
+parents ou représentants légaux, de leur origine nationale, ethnique ou sociale, de
+leur situation de fortune, de leur incapacité, de leur naissance ou de toute autre
+situation.
 2. Les Etats parties prennent toutes les mesures appropriées pour que l’enfant soit
 effectivement protégé contre toutes formes de discrimination ou de sanction motivées par la situation juridique, les activités, les opinions déclarées ou les convictions
 de ses parents, de ses représentants légaux ou des membres de sa famille.
@@ -148,7 +150,8 @@ ses parents et d’être élevé par eux.
 2. Les Etats parties veillent à mettre ces droits en œuvre conformément à leur législation nationale et aux obligations que leur imposent les instruments internationaux
 applicables en la matière, en particulier dans les cas où faute de cela l’enfant se trouverait apatride.
 Art. 8
-1. Les Etats parties s’engagent à respecter le droit de l’enfant de préserver son identité, y compris sa nationalité, son nom et ses relations familiales, tels qu’ils sont reconnus par loi, sans ingérence illégale.
+1. Les Etats parties s’engagent à respecter le droit de l’enfant de préserver son identité, y compris sa nationalité, son nom et ses relations familiales, tels qu’ils sont
+reconnus par loi, sans ingérence illégale.
 2. Si un enfant est illégalement privé des éléments constitutifs de son identité ou de
 certains d’entre eux, les Etats parties doivent lui accorder une assistance et une protection appropriées, pour que son identité soit rétablie aussi rapidement que possible.
 Art. 9
@@ -159,21 +162,24 @@ est nécessaire dans l’intérêt supérieur de l’enfant. Une décision en ce
 nécessaire dans certains cas particuliers, par exemple lorsque les parents maltraitent
 ou négligent l’enfant, ou lorsqu’ils vivent séparément et qu’une décision doit être
 prise au sujet du lieu de résidence de l’enfant.
-2. Dans tous les cas prévus au paragraphe 1 du présent article, toutes les parties intéressées doivent avoir la possibilité de participer aux délibérations et de faire connaître leurs vues.
+2. Dans tous les cas prévus au paragraphe 1 du présent article, toutes les parties
+intéressées doivent avoir la possibilité de participer aux délibérations et de faire connaître leurs vues.
 3. Les Etats parties respectent le droit de l’enfant séparé de ses deux parents ou de
-l’un d’eux d’entretenir régulièrement des relations personnelles et des contacts directs avec ses deux parents, sauf si cela est contraire à l’intérêt supérieur de l’enfant.
+l’un d’eux d’entretenir régulièrement des relations personnelles et des contacts
+directs avec ses deux parents, sauf si cela est contraire à l’intérêt supérieur de
+l’enfant.
 4. Lorsque la séparation résulte de mesures prises par un Etat partie, telles que la
 détention, l’emprisonnement, l’exil, l’expulsion ou la mort (y compris la mort,
 quelle qu’en soit la cause, survenue en cours de détention) des deux parents ou de
 l’un d’eux, ou de l’enfant, l’Etat partie donne sur demande aux parents, à l’enfant
 ou, s’il y a lieu, à un autre membre de la famille les renseignements essentiels sur le
-lieu où se trouvent le membre ou les membres de la famille, à moins que la divulga4
+4
 
 Droits de l’enfant - conv.
 
 0.107
 
-tion de ces renseignements ne soit préjudiciable au bien-être de l’enfant. Les Etats
+lieu où se trouvent le membre ou les membres de la famille, à moins que la divulgation de ces renseignements ne soit préjudiciable au bien-être de l’enfant. Les Etats
 parties veillent en outre à ce que la présentation d’une telle demande n’entraîne pas
 en elle-même de conséquences fâcheuses pour la personne ou les personnes intéressées.
 Art. 10
@@ -292,11 +298,11 @@ et d’assurer son développement incombe au premier chef aux parents ou, le cas
 l’intérêt supérieur de l’enfant.
 2. Pour garantir et promouvoir les droits énoncés dans la présente Convention, les
 Etats parties accordent l’aide appropriée aux parents et aux représentants légaux de
-l’enfant dans l’exercice de la responsabilité qui leur incombe d’élever l’enfant et assurent la mise en place d’institutions, d’établissements et de services chargés de
+l’enfant dans l’exercice de la responsabilité qui leur incombe d’élever l’enfant et
+assurent la mise en place d’institutions, d’établissements et de services chargés de
 veiller au bien-être des enfants.
-3. Les Etats parties prennent toutes les mesures appropriées pour assurer aux enfants
-dont les parents travaillent le droit de bénéficier des services et établissements de
-garde d’enfants pour lesquels ils remplissent les conditions requises.
+3. Les Etats parties prennent toutes les mesures appropriées pour assurer aux
+enfants dont les parents travaillent le droit de bénéficier des services et établissements de garde d’enfants pour lesquels ils remplissent les conditions requises.
 Art. 19
 1. Les Etats parties prennent toutes les mesures législatives, administratives, sociales et éducatives appropriées pour protéger l’enfant contre toute forme de violence,
 d’atteinte ou de brutalités physiques ou mentales, d’abandon ou de négligence, de
@@ -330,7 +336,8 @@ supérieur de l’enfant est la considération primordiale en la matière, et:
 
 a)
 
-Veillent à ce que l’adoption d’un enfant ne soit autorisée que par les autorités compétentes, qui vérifient, conformément à la loi et aux procédures applicables et sur la base de tous les renseignements fiables relatifs au cas
+Veillent à ce que l’adoption d’un enfant ne soit autorisée que par les autorités compétentes, qui vérifient, conformément à la loi et aux procédures
+applicables et sur la base de tous les renseignements fiables relatifs au cas
 considéré, que l’adoption peut avoir lieu eu égard à la situation de l’enfant
 par rapport à ses père et mère, parents et représentants légaux et que, le cas
 échéant, les personnes intéressées ont donné leur consentement à l’adoption
@@ -338,9 +345,10 @@ en connaissance de cause, après s’être entourées des avis nécessaires;
 
 b)
 
-Reconnaissent que l’adoption à l’étranger peut être envisagée comme un autre moyen d’assurer les soins nécessaires à l’enfant, si celui-ci ne peut, dans
-son pays d’origine, être placé dans une famille nourricière ou adoptive ou
-être convenablement élevé;
+Reconnaissent que l’adoption à l’étranger peut être envisagée comme un
+autre moyen d’assurer les soins nécessaires à l’enfant, si celui-ci ne peut,
+dans son pays d’origine, être placé dans une famille nourricière ou adoptive
+ou être convenablement élevé;
 
 c)
 
@@ -370,10 +378,13 @@ et procédures du droit international ou national applicable, qu’il soit seul 
 l’assistance humanitaire voulues pour lui permettre de jouir des droits que lui reconnaissent la présente Convention et les autres instruments internationaux relatifs aux
 droits de l’homme ou de caractère humanitaire auxquels lesdits Etats sont parties.
 2. A cette fin, les Etats parties collaborent, selon qu’ils le jugent nécessaire, à tous
-les efforts faits par l’Organisation des Nations Unies et les autres organisations intergouvernementales ou non gouvernementales compétentes collaborant avec
+les efforts faits par l’Organisation des Nations Unies et les autres organisations
+intergouvernementales ou non gouvernementales compétentes collaborant avec
 l’Organisation des Nations Unies pour protéger et aider les enfants qui se trouvent
-en pareille situation et pour rechercher les père et mère ou autres membres de la famille de tout enfant réfugié en vue d’obtenir les renseignements nécessaires pour le
-réunir à sa famille. Lorsque ni le père, ni la mère, ni aucun autre membre de la famille ne peut être retrouvé, l’enfant se voit accorder, selon les principes énoncés
+en pareille situation et pour rechercher les père et mère ou autres membres de la
+famille de tout enfant réfugié en vue d’obtenir les renseignements nécessaires pour
+le réunir à sa famille. Lorsque ni le père, ni la mère, ni aucun autre membre de la
+famille ne peut être retrouvé, l’enfant se voit accorder, selon les principes énoncés
 dans la présente Convention, la même protection que tout autre enfant définitivement ou temporairement privé de son milieu familial pour quelque raison que ce
 soit.
 Art. 23
@@ -424,7 +435,8 @@ c)
 
 Lutter contre la maladie et la malnutrition, y compris dans le cadre des soins
 de santé primaires, grâce notamment à l’utilisation de techniques aisément
-disponibles et à la fourniture d’aliments nutritifs et d’eau potable, compte tenu des dangers et des risques de pollution du milieu naturel;
+disponibles et à la fourniture d’aliments nutritifs et d’eau potable, compte
+tenu des dangers et des risques de pollution du milieu naturel;
 
 d)
 
@@ -475,18 +487,17 @@ l’enfant.
 nationales et dans la mesure de leurs moyens, pour aider les parents et autres personnes ayant la charge de l’enfant à mettre en œuvre ce droit et offrent, en cas de
 besoin, une assistance matérielle et des programmes d’appui, notamment en ce qui
 concerne l’alimentation, le vêtement et le logement.
-4. Les Etats parties prennent toutes les mesures appropriées en vue d’assurer le recouvrement de la pension alimentaire de l’enfant auprès de ses parents ou des autres
-personnes ayant une responsabilité financière à son égard, que ce soit sur leur territoire ou à l’étranger. En particulier, pour tenir compte des cas où la personne qui a
-une responsabilité financière à l’égard de l’enfant vit dans un Etat autre que celui de
-l’enfant, les Etats parties favorisent l’adhésion à des accords internationaux ou la
+4. Les Etats parties prennent toutes les mesures appropriées en vue d’assurer le
+recouvrement de la pension alimentaire de l’enfant auprès de ses parents ou des
+autres personnes ayant une responsabilité financière à son égard, que ce soit sur leur
+territoire ou à l’étranger. En particulier, pour tenir compte des cas où la personne qui
+a une responsabilité financière à l’égard de l’enfant vit dans un Etat autre que celui
+de l’enfant, les Etats parties favorisent l’adhésion à des accords internationaux ou la
 conclusion de tels accords ainsi que l’adoption de tous autres arrangements appropriés.
 Art. 28
 1. Les Etats parties reconnaissent le droit de l’enfant à l’éducation, et en particulier,
 en vue d’assurer l’exercice de ce droit progressivement et sur la base de l’égalité des
 chances:
-a)
-
-Ils rendent l’enseignement primaire obligatoire et gratuit pour tous;
 
 11
 
@@ -494,11 +505,16 @@ Ils rendent l’enseignement primaire obligatoire et gratuit pour tous;
 
 Droits de l’homme et libertés fondamentales
 
+a)
+
+Ils rendent l’enseignement primaire obligatoire et gratuit pour tous;
+
 b)
 
-Ils encouragent l’organisation de différentes formes d’enseignement secondaire, tant général que professionnel, les rendent ouvertes et accessibles à
-tout enfant, et prennent des mesures appropriées, telles que l’instauration de
-la gratuité de l’enseignement et l’offre d’une aide financière en cas de besoin;
+Ils encouragent l’organisation de différentes formes d’enseignement
+secondaire, tant général que professionnel, les rendent ouvertes et accessibles à tout enfant, et prennent des mesures appropriées, telles que
+l’instauration de la gratuité de l’enseignement et l’offre d’une aide financière
+en cas de besoin;
 
 c)
 
@@ -525,7 +541,8 @@ Art. 29
 1. Les Etats parties conviennent que l’éducation de l’enfant doit viser à:
 a)
 
-Favoriser l’épanouissement de la personnalité de l’enfant et le développement de ses dons et de ses aptitudes mentales et physiques, dans toute la mesure de leurs potentialités;
+Favoriser l’épanouissement de la personnalité de l’enfant et le développement de ses dons et de ses aptitudes mentales et physiques, dans toute la
+mesure de leurs potentialités;
 
 b)
 
@@ -540,7 +557,8 @@ différentes de la sienne;
 
 d)
 
-Préparer l’enfant à assumer les responsabilités de la vie dans une société libre, dans un esprit de compréhension, de paix, de tolérance, d’égalité entre
+Préparer l’enfant à assumer les responsabilités de la vie dans une société
+libre, dans un esprit de compréhension, de paix, de tolérance, d’égalité entre
 les sexes et d’amitié entre tous les peuples et groupes ethniques, nationaux et
 religieux, et avec les personnes d’origine autochtone;
 
@@ -553,7 +571,6 @@ manière qui porte atteinte à la liberté des personnes physiques ou morales de
 de diriger des établissements d’enseignement, à condition que les principes énoncés
 au paragraphe 1 du présent article soient respectés et que l’éducation dispensée dans
 ces établissements soit conforme aux normes minimales que l’Etat aura prescrites.
-
 12
 
 Droits de l’enfant - conv.
@@ -567,7 +584,8 @@ ces minorités ne peut être privé du droit d’avoir sa propre vie culturelle,
 et de pratiquer sa propre religion ou d’employer sa propre langue en commun avec
 les autres membres de son groupe.
 Art. 31
-1. Les Etats parties reconnaissent à l’enfant le droit au repos et aux loisirs, de se livrer au jeu et à des activités récréatives propres à son âge, et de participer librement
+1. Les Etats parties reconnaissent à l’enfant le droit au repos et aux loisirs, de se
+livrer au jeu et à des activités récréatives propres à son âge, et de participer librement
 à la vie culturelle et artistique.
 2. Les Etats parties respectent et favorisent le droit de l’enfant de participer pleinement à la vie culturelle et artistique, et encouragent l’organisation à son intention de
 moyens appropriés de loisirs et d’activités récréatives, artistiques et culturelles, dans
@@ -624,7 +642,8 @@ Que des enfants ne soient exploités aux fins de la production de spectacles
 ou de matériel de caractère pornographique.
 
 Art. 35
-Les Etats parties prennent toutes les mesures appropriées sur les plans national, bilatéral et multilatéral pour empêcher l’enlèvement, la vente ou la traite d’enfants à
+Les Etats parties prennent toutes les mesures appropriées sur les plans national,
+bilatéral et multilatéral pour empêcher l’enlèvement, la vente ou la traite d’enfants à
 quelque fin que ce soit et sous quelque forme que ce soit.
 Art. 36
 Les Etats parties protègent l’enfant contre toutes autres formes d’exploitation préjudiciables à tout aspect de son bien-être.
@@ -650,9 +669,12 @@ durée aussi brève que possible;
 c)
 
 Tout enfant privé de liberté soit traité avec humanité et avec le respect dû à
-la dignité de la personne humaine, et d’une manière tenant compte des besoins des personnes de son âge. En particulier, tout enfant privé de liberté sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le faire
-dans l’intérêt supérieur de l’enfant, et il a le droit de rester en contact avec sa
-famille par la correspondance et par des visites, sauf circonstances exceptionnelles;
+la dignité de la personne humaine, et d’une manière tenant compte des
+besoins des personnes de son âge. En particulier, tout enfant privé de liberté
+sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le
+faire dans l’intérêt supérieur de l’enfant, et il a le droit de rester en contact
+avec sa famille par la correspondance et par des visites, sauf circonstances
+exceptionnelles;
 
 Droits de l’enfant - conv.
 
@@ -666,7 +688,8 @@ de contester la légalité de leur privation de liberté devant un tribunal ou u
 autre autorité compétente, indépendante et impartiale, et à ce qu’une décision rapide soit prise en la matière.
 
 Art. 38
-1. Les Etats parties s’engagent à respecter et à faire respecter les règles du droit humanitaire international qui leur sont applicables en cas de conflit armé et dont la
+1. Les Etats parties s’engagent à respecter et à faire respecter les règles du droit
+humanitaire international qui leur sont applicables en cas de conflit armé et dont la
 protection s’étend aux enfants.
 2. Les Etats parties prennent toutes les mesures possibles dans la pratique pour
 veiller à ce que les personnes n’ayant pas atteint l’âge de quinze ans ne participent
@@ -675,7 +698,8 @@ pas directement aux hostilités.
 n’ayant pas atteint l’âge de quinze ans. Lorsqu’ils incorporent des personnes de plus
 de quinze ans mais de moins de dix-huit ans, les Etats parties s’efforcent d’enrôler
 en priorité les plus âgées.
-4. Conformément à l’obligation qui leur incombe en vertu du droit humanitaire international de protéger la population civile en cas de conflit armé, les Etats parties
+4. Conformément à l’obligation qui leur incombe en vertu du droit humanitaire
+international de protéger la population civile en cas de conflit armé, les Etats parties
 prennent toutes les mesures possibles dans la pratique pour que les enfants qui sont
 touchés par un conflit armé bénéficient d’une protection et de soins.
 Art. 39
@@ -689,7 +713,8 @@ Art. 40
 d’infraction à la loi pénale le droit à un traitement qui soit de nature à favoriser son
 sens de la dignité et de la valeur personnelle, qui renforce son respect pour les droits
 de l’homme et les libertés fondamentales d’autrui, et qui tienne compte de son âge
-ainsi que de la nécessité de faciliter sa réintégration dans la société et de lui faire assumer un rôle constructif au sein de celle-ci.
+ainsi que de la nécessité de faciliter sa réintégration dans la société et de lui faire
+assumer un rôle constructif au sein de celle-ci.
 2. A cette fin, et compte tenu des dispositions pertinentes des instruments internationaux, les Etats parties veillent en particulier:
 a)
 
@@ -773,20 +798,23 @@ un Comité des droits de l’enfant qui s’acquitte des fonctions définies ci-
 élus par les Etats parties parmi leurs ressortissants et siègent à titre personnel,
 compte tenu de la nécessité d’assurer une répartition géographique équitable et eu
 égard aux principaux systèmes juridiques.
-3. Les membres du Comité sont élus au scrutin secret sur une liste de personnes désignées par les Etats parties. Chaque Etat partie peut désigner un candidat parmi ses
-ressortissants.
-4. La première élection aura lieu dans les six mois suivant la date d’entrée en vigueur de la présente Convention. Les élections auront lieu ensuite tous les deux ans.
-Quatre mois au moins avant la date de chaque élection, le Secrétaire général de
+3. Les membres du Comité sont élus au scrutin secret sur une liste de personnes
+désignées par les Etats parties. Chaque Etat partie peut désigner un candidat parmi
+ses ressortissants.
+4. La première élection aura lieu dans les six mois suivant la date d’entrée en
+vigueur de la présente Convention. Les élections auront lieu ensuite tous les deux
+ans. Quatre mois au moins avant la date de chaque élection, le Secrétaire général de
 l’Organisation des Nations Unies invitera par écrit les Etats parties à proposer leurs
 candidats dans un délai de deux mois. Le Secrétaire général dressera ensuite la liste
 alphabétique des candidats ainsi désignés, en indiquant les Etats parties qui les ont
 désignés, et la communiquera aux Etats parties à la présente Convention.
-5. Les élections ont lieu lors des réunions des Etats parties, convoquées par le Secrétaire général au Siège de l’Organisation des Nations Unies. A ces réunions, pour
-lesquelles le quorum est constitué par les deux tiers des Etats parties, les candidats
-élus au Comité sont ceux qui obtiennent le plus grand nombre de voix et la majorité
-absolue des voix des représentants des Etats parties présents et votants.
+5. Les élections ont lieu lors des réunions des Etats parties, convoquées par le
+Secrétaire général au Siège de l’Organisation des Nations Unies. A ces réunions,
+pour lesquelles le quorum est constitué par les deux tiers des Etats parties, les candidats élus au Comité sont ceux qui obtiennent le plus grand nombre de voix et la
+majorité absolue des voix des représentants des Etats parties présents et votants.
 6. Les membres du Comité sont élus pour quatre ans. Ils sont rééligibles si leur candidature est présentée à nouveau. La mandat de cinq des membres élus lors de la
-première élection prend fin au bout de deux ans. Les noms de ces cinq membres seront tirés au sort par le président de la réunion immédiatement après la première
+première élection prend fin au bout de deux ans. Les noms de ces cinq membres
+seront tirés au sort par le président de la réunion immédiatement après la première
 élection.
 17
 
@@ -810,7 +838,8 @@ efficacement des fonctions qui lui sont confiées en vertu de la présente Conve
 avec l’approbation de l’Assemblée générale, des émoluments prélevés sur les ressources de l’Organisation des Nations Unies dans les conditions et selon les modalités fixées par l’Assemblée générale.
 Art. 44
 1. Les Etats parties s’engagent à soumettre au Comité, par l’entremise du Secrétaire
-général de l’Organisation des Nations Unies, des rapports sur les mesures qu’ils auront adoptées pour donner effet aux droit reconnus dans la présente Convention et
+général de l’Organisation des Nations Unies, des rapports sur les mesures qu’ils
+auront adoptées pour donner effet aux droit reconnus dans la présente Convention et
 sur les progrès réalisés dans la jouissance de ces droits:
 a)
 
@@ -845,12 +874,14 @@ a)
 
 Les institutions spécialisées, le Fonds des Nations Unies pour l’enfance et
 d’autres organes des Nations Unies ont le droit de se faire représenter lors de
-l’examen de l’application des dispositions de la présente Convention qui relèvent de leur mandat. Le Comité peut inviter les institutions spécialisées, le
-Fonds des Nations Unies pour l’enfance et tous autres organismes compétents qu’il jugera appropriés à donner des avis spécialisés sur l’application
+l’examen de l’application des dispositions de la présente Convention qui
+relèvent de leur mandat. Le Comité peut inviter les institutions spécialisées,
+le Fonds des Nations Unies pour l’enfance et tous autres organismes compétents qu’il jugera appropriés à donner des avis spécialisés sur l’application
 de la Convention dans les domaines qui relèvent de leurs mandats respectifs.
 Il peut inviter les institutions spécialisées, le Fonds des Nations Unies pour
 l’enfance et d’autres organes des Nations Unies à lui présenter des rapports
-sur l’application de la Convention dans les secteurs qui relèvent de leur domaine d’activité;
+sur l’application de la Convention dans les secteurs qui relèvent de leur
+domaine d’activité;
 
 b)
 
@@ -876,7 +907,8 @@ Troisième Partie
 Art. 46
 La présente Convention est ouverte à la signature de tous les Etats.
 Art. 47
-La présente Convention est sujette à ratification. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+La présente Convention est sujette à ratification. Les instruments de ratification
+seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 19
 
@@ -886,7 +918,8 @@ Droits de l’homme et libertés fondamentales
 
 Art. 48
 La présente Convention restera ouverte à l’adhésion de tout Etat. Les instruments
-d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des
+Nations Unies.
 Art. 49
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtième
@@ -904,16 +937,18 @@ se prononcent en faveur de la convocation d’une telle conférence, le Secréta
 Tout amendement adopté par la majorité des Etats parties présents et votants à la
 conférence est soumis pour approbation à l’Assemblée générale.
 2. Tout amendement adopté conformément aux dispositions du par. 1 du présent
-article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des Nations Unies et accepté par une majorité des deux tiers des Etats parties.
+article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des
+Nations Unies et accepté par une majorité des deux tiers des Etats parties.
 3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats parties qui l’ont accepté, les autres Etats parties demeurant liés par les dispositions de la
 présente Convention et par tous amendements antérieurs acceptés par eux.
 Art. 51
 1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats le texte des réserves qui auront été faites par les Etats au moment de la ratification ou de l’adhésion.
 2. Aucune réserve incompatible avec l’objet et le but de la présente Convention
 n’est autorisée.
-3. Les réserves peuvent être retirées à tout moment par notification adressée au Secrétaire général de l’Organisation des Nations Unies, lequel en informe tous les Etats
-parties à la Convention. La notification prend effet à la date à laquelle elle est reçue
-par le Secrétaire général.
+3. Les réserves peuvent être retirées à tout moment par notification adressée au
+Secrétaire général de l’Organisation des Nations Unies, lequel en informe tous les
+Etats parties à la Convention. La notification prend effet à la date à laquelle elle est
+reçue par le Secrétaire général.
 
 20
 
@@ -930,7 +965,7 @@ Le Secrétaire général de l’Organisation des Nations Unies est désigné com
 Art. 54
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général
 de l’Organisation des Nations Unies.
-En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs gouvernements respectifs, ont signé la présente Convention.
+En foi de quoi, les plénipotentiaires soussignés, dûment habilités par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à New York, le 20 novembre 1989.
 (Suivent les signatures)
 
@@ -1176,14 +1211,9 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Entrée en vigueur
-
 Congo
-République démocratique
-du Congo
-Iles Cook*
 Corée (Nord)
-Corée (Sud) *
+Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -1216,23 +1246,17 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook*
+Iles Marshall
 Inde*
 Indonésie*
 Irak*
 Iran*
 Irlande**
 Islande*
+Israël
 
 14 octobre
-
-1993 A
-
-13 novembre
-
-1993
-
-27 septembre
-6 juin
 21 septembre
 20 novembre
 21 août
@@ -1267,15 +1291,19 @@ Islande*
 8 juin
 10 août
 7 octobre
+6 juin
+4 octobre
 11 décembre
 5 septembre
 15 juin
 13 juillet
 28 septembre
 28 octobre
+3 octobre
 
-1990
-1997 A
+Entrée en vigueur
+
+1993 A
 1990
 1991
 1990
@@ -1310,15 +1338,17 @@ Islande*
 1995
 1990
 1991
+1997 A
+1993
 1992 A
 1990
 1994 A
 1994
 1992
 1992
+1991
 
-27 octobre
-6 juillet
+13 novembre
 21 octobre
 20 décembre
 20 septembre
@@ -1353,15 +1383,17 @@ Islande*
 8 juillet
 9 septembre
 6 novembre
+6 juillet
+3 novembre
 10 janvier
 5 octobre
 15 juillet
 12 août
 28 octobre
 27 novembre
+2 novembre
 
-1990
-1997
+1993
 1990
 1991
 1990
@@ -1396,12 +1428,15 @@ Islande*
 1995
 1990
 1991
+1997
+1993
 1993
 1990
 1994
 1994
 1992
 1992
+1991
 23
 
 0.107
@@ -1414,7 +1449,6 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Israël
 Italie**
 Jamaïque
 Japon*
@@ -1441,7 +1475,6 @@ Maldives*
 Mali*
 Malte
 Maroc*
-Iles Marshall
 Maurice*
 Mauritanie*
 Mexique
@@ -1458,8 +1491,9 @@ Nicaragua
 Niger
 Nigéria
 Nioué
+Norvège**
+Nouvelle-Zélande*
 
-3 octobre
 5 septembre
 14 mai
 22 avril
@@ -1486,7 +1520,6 @@ Nioué
 20 septembre
 30 septembre
 21 juin
-4 octobre
 26 juillet
 16 mai
 21 septembre
@@ -1503,12 +1536,13 @@ Nioué
 30 septembre
 19 avril
 20 décembre
+8 janvier
+6 avril
 
 24
 
 Entrée en vigueur
 
-1991
 1991
 1991
 1994
@@ -1535,7 +1569,6 @@ Entrée en vigueur
 1990
 1990
 1993
-1993
 1990 A
 1991
 1990
@@ -1552,8 +1585,9 @@ Entrée en vigueur
 1990
 1991
 1995 A
+1991
+1993
 
-2 novembre
 5 octobre
 13 juin
 22 mai
@@ -1580,7 +1614,6 @@ Entrée en vigueur
 20 octobre
 30 octobre
 21 juillet
-3 novembre
 2 septembre
 15 juin
 21 octobre
@@ -1597,8 +1630,9 @@ Entrée en vigueur
 30 octobre
 19 mai
 19 janvier
+7 février
+6 mai
 
-1991
 1991
 1991
 1994
@@ -1625,7 +1659,6 @@ Entrée en vigueur
 1990
 1990
 1993
-1993
 1990
 1991
 1990
@@ -1642,6 +1675,8 @@ Entrée en vigueur
 1990
 1991
 1996
+1991
+1993
 
 0.107
 
@@ -1653,88 +1688,70 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Norvège**
-8 janvier
-Nouvelle-Zélande*
-6 avril
-9 décembre
-Oman*
-Ouganda
-17 août
-Ouzbékistan
-29 juin
-Pakistan
-12 novembre
-Palaos
-4 août
-Panama
-12 décembre
-Papouasie-Nouvelle-Guinée
-2 mars
-Paraguay
-25 septembre
-Pays-Bas* **
-6 février
-17 décembre
-Antilles néerlandaises*
-Aruba*
-18 décembre
-Pérou
-4 septembre
-Philippines
-21 août
-Pologne*
-7 juin
-Portugal* **
-21 septembre
-3 avril
-Qatar*
-République centrafricaine
-23 avril
-République dominicaine
-11 juin
-République tchèque*
-22 février
-Roumanie
-28 septembre
-Royaume-Uni*
-16 décembre
-Anguilla, Ile de Man, Bermudes, Iles Falkland et dépendances, Iles Vierges britanniques,
-Iles Cayman, Montserrat, Iles
-Pitcairn, Henderson, Ducie et
-Oeno, Sainte-Hélène et dépendances, Iles Turques et
-7 septembre
-Caïques*
-Russie
-16 août
-Rwanda
-24 janvier
-Saint-Kitts-et-Nevis
-24 juillet
-Saint-Marin
-25 novembre
-Saint-Siège*
-20 avril
-Saint-Vincent-et-les-Grenadines 26 octobre
-Sainte-Lucie
-16 juin
-Iles Salomon
-10 avril
-Samoa*
-29 novembre
-Sao Tomé-et-Principe
-14 mai
-Sénégal
-31 juillet
-Serbie-et-Monténégro
-12 mars
-Seychelles
-7 septembre
-
 Entrée en vigueur
 
-1991
-1993
+Oman*
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* **
+Antilles néerlandaises*
+Aruba*
+Pérou
+Philippines
+Pologne*
+Portugal* **
+Qatar*
+République centrafricaine
+République démocratique
+du Congo
+République dominicaine
+République tchèque*
+Roumanie
+Royaume-Uni*
+Anguilla, Ile de Man,
+Bermudes, Iles Falkland et dépendances, Iles Vierges
+britanniques, Iles Cayman,
+Montserrat, Iles Pitcairn,
+Henderson, Ducie et Oeno,
+Sainte-Hélène et
+dépendances, Iles Turques et
+Caïques*
+Russie
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les-Grenadines
+Sainte-Lucie
+Iles Salomon
+Samoa*
+Sao Tomé-et-Principe
+Sénégal
+Serbie-et-Monténégro
+
+9 décembre
+17 août
+29 juin
+12 novembre
+4 août
+12 décembre
+2 mars
+25 septembre
+6 février
+17 décembre
+18 décembre
+4 septembre
+21 août
+7 juin
+21 septembre
+3 avril
+23 avril
+
 1996 A
 1990
 1994 A
@@ -1752,13 +1769,7 @@ Entrée en vigueur
 1990
 1995
 1992
-1991
-1993 S
-1990
-1991
 
-7 février
-6 mai
 8 janvier
 16 septembre
 29 juillet
@@ -1776,13 +1787,7 @@ Entrée en vigueur
 21 octobre
 3 mai
 23 mai
-11 juillet
-1er janvier
-28 octobre
-15 janvier
 
-1991
-1993
 1997
 1990
 1994
@@ -1800,10 +1805,44 @@ Entrée en vigueur
 1990
 1995
 1992
+
+27 septembre
+11 juin
+22 février
+28 septembre
+16 décembre
+
+1990
+1991
+1993 S
+1990
+1991
+
+27 octobre
+11 juillet
+1er janvier
+28 octobre
+15 janvier
+
+1990
 1991
 1993
 1990
 1992
+
+7 septembre
+16 août
+24 janvier
+24 juillet
+25 novembre
+20 avril
+26 octobre
+16 juin
+10 avril
+29 novembre
+14 mai
+31 juillet
+12 mars
 
 1994
 1990
@@ -1818,7 +1857,6 @@ Entrée en vigueur
 1991 A
 1990
 2001 S
-1990 A
 
 7 septembre
 15 septembre
@@ -1833,7 +1871,6 @@ Entrée en vigueur
 13 juin
 2 septembre
 27 avril
-7 octobre
 
 1994
 1990
@@ -1848,7 +1885,6 @@ Entrée en vigueur
 1991
 1990
 1992
-1990
 25
 
 0.107
@@ -1861,6 +1897,7 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Seychelles
 Sierra Leone
 Singapour*
 Slovaquie* **
@@ -1893,6 +1930,7 @@ Yémen
 Zambie
 Zimbabwe
 
+7 septembre
 18 juin
 5 octobre
 28 mai
@@ -1925,11 +1963,14 @@ Zimbabwe
 6 décembre
 11 septembre
 
-* Réserves et déclarations
-** Objections
+*
+**
+
+26
 
 Entrée en vigueur
 
+1990 A
 1990
 1995 A
 1993 S
@@ -1962,6 +2003,7 @@ Entrée en vigueur
 1991
 1990
 
+7 octobre
 2 septembre
 4 novembre
 1er janvier
@@ -1995,6 +2037,7 @@ Entrée en vigueur
 11 octobre
 
 1990
+1990
 1995
 1993
 1991
@@ -2026,12 +2069,12 @@ Entrée en vigueur
 1992
 1990
 
+Réserves et déclarations, voir ci-après.
+Objections, voir ci-après.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
 site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-26
 
 Droits de l’enfant - conv.
 
@@ -2041,27 +2084,30 @@ Réserves et déclarations
 Suisse5
 La Suisse renvoie expressément au devoir de tout Etat d’appliquer les normes du
 droit international humanitaire et du droit national, dans la mesure où celles-ci assurent mieux à l’enfant protection et assistance dans les conflits armés.
-Art. 5
-La législation suisse concernant l’autorité parentale demeure réservée.
+Art. 56
 Art. 7
 Est réservée la législation suisse sur la nationalité, qui n’accorde pas un droit à
 l’acquisition de la nationalité suisse.
 Art. 10, par. 1
 Est réservée la législation suisse, qui ne garantit pas le regroupement familial à certaines catégories d’étrangers.
 Art. 37, let. c
-La séparation des jeunes et des adultes privés de liberté n’est pas garantie sans exception.
+La séparation des jeunes et des adultes privés de liberté n’est pas garantie sans
+exception.
 Art. 40
-Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le droit inconditionnel à une assistance ni la séparation, au niveau personnel et de
+Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le droit
+inconditionnel à une assistance ni la séparation, au niveau personnel et de
 l’organisation, entre l’autorité d’instruction et l’autorité de jugement.
 Est réservée la législation fédérale en matière d’organisation judiciaire sur le plan
 pénal, qui prévoit une exception au droit de faire examiner par une juridiction supérieure la déclaration de culpabilité ou la condamnation, lorsque l’intéressé a été jugé
 en première instance par la plus haute juridiction.
-...6
+...7
 
 5
 6
+7
 
-Art. 1er al. 1 de l’AF du 13 déc. 1996 (RO 1998 2053).
+Art. 1 al. 1 de l’AF du 13 déc. 1996 (RO 1998 2053).
+RO 2004 3877
 RO 2004 339 813
 
 27

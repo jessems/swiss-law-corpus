@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2004-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040112/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040112-de-pdf-a.pdf"
+version: "2004-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 10. Februar 2004)
+(Stand am 24. August 2004)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -28,7 +28,8 @@ in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündet
 Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft
 innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer Rechte die
 Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
-eingedenk dessen, dass die Völker der Vereinten Nationen in der Charta ihren Glauben an die Grundrechte und an Würde und Wert des Menschen bekräftigt und beschlossen haben, den sozialen Fortschritt und bessere Lebensbedingungen in grösserer Freiheit zu fördern,
+eingedenk dessen, dass die Völker der Vereinten Nationen in der Charta ihren Glauben an die Grundrechte und an Würde und Wert des Menschen bekräftigt und
+beschlossen haben, den sozialen Fortschritt und bessere Lebensbedingungen in grösserer Freiheit zu fördern,
 in der Erkenntnis, dass die Vereinten Nationen in der Allgemeinen Erklärung der
 Menschenrechte und in den Internationalen Menschenrechtspakten verkündet haben
 und übereingekommen sind, dass jeder Mensch Anspruch hat auf alle darin verkündeten Rechte und Freiheiten ohne Unterscheidung, etwa nach der Rasse, der Hautfarbe, dem Geschlecht, der Sprache, der Religion, der politischen oder sonstigen
@@ -37,9 +38,12 @@ oder dem sonstigen Status,
 unter Hinweis darauf, dass die Vereinten Nationen in der Allgemeinen Erklärung der
 Menschenrechte verkündet haben, dass Kinder Anspruch auf besondere Fürsorge
 und Unterstützung haben,
-überzeugt, dass der Familie als Grundeinheit der Gesellschaft und natürlicher Umgebung für das Wachsen und Gedeihen aller ihrer Mitglieder, insbesondere der Kinder, der erforderliche Schutz und Beistand gewährt werden sollte, damit sie ihre
+überzeugt, dass der Familie als Grundeinheit der Gesellschaft und natürlicher
+Umgebung für das Wachsen und Gedeihen aller ihrer Mitglieder, insbesondere der
+Kinder, der erforderliche Schutz und Beistand gewährt werden sollte, damit sie ihre
 Aufgaben innerhalb der Gemeinschaft voll erfüllen kann,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner Persönlichkeit in einer Familie und umgeben von Glück, Liebe und Verständnis aufwachsen sollte,
+
 AS 1998 2055; BBl 1994 V 1
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -55,8 +59,9 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
-in der Erwägung, dass das Kind umfassend auf ein individuelles Leben in der Gesellschaft vorbereitet und im Geist der in der Charta der Vereinten Nationen verkündeten Ideale und insbesondere im Geist des Friedens, der Würde, der Toleranz, der
-Freiheit, der Gleichheit und der Solidarität erzogen werden sollte,
+in der Erwägung, dass das Kind umfassend auf ein individuelles Leben in der
+Gesellschaft vorbereitet und im Geist der in der Charta der Vereinten Nationen
+verkündeten Ideale und insbesondere im Geist des Friedens, der Würde, der Toleranz, der Freiheit, der Gleichheit und der Solidarität erzogen werden sollte,
 eingedenk dessen, dass die Notwendigkeit, dem Kind besonderen Schutz zu gewähren, in der Genfer Erklärung von 1924 über die Rechte des Kindes und in der von
 der Generalversammlung am 20. November 1959 angenommenen Erklärung der
 Rechte des Kindes ausgesprochen und in der Allgemeinen Erklärung der Menschenrechte, im Internationalen Pakt über bürgerliche und politische Rechte4 (insbesondere in den Artikeln 23 und 24), im Internationalen Pakt über wirtschaftliche, soziale
@@ -67,8 +72,8 @@ eingedenk dessen, dass, wie in der Erklärung der Rechte des Kindes ausgeführt 
 «das Kind wegen seiner mangelnden körperlichen und geistigen Reife besonderen
 Schutzes und besonderer Fürsorge, insbesondere eines angemessenen rechtlichen
 Schutzes vor und nach der Geburt, bedarf»,
-unter Hinweis auf die Bestimmungen der Erklärung über die sozialen und rechtlichen Grundsätze für den Schutz und das Wohl von Kindern unter besonderer Berücksichtigung der Aufnahme in eine Pflegefamilie und der Adoption auf nationaler
-und internationaler Ebene, der Regeln der Vereinten Nationen über die Mindestnormen für die Jugendgerichtsbarkeit (Beijing-Regeln) und der Erklärung über den
+unter Hinweis auf die Bestimmungen der Erklärung über die sozialen und rechtlichen Grundsätze für den Schutz und das Wohl von Kindern unter besonderer
+Berücksichtigung der Aufnahme in eine Pflegefamilie und der Adoption auf nationaler und internationaler Ebene, der Regeln der Vereinten Nationen über die Mindestnormen für die Jugendgerichtsbarkeit (Beijing-Regeln) und der Erklärung über den
 Schutz von Frauen und Kindern im Ausnahmezustand und bei bewaffneten Konflikten,
 in der Erkenntnis, dass es in allen Ländern der Welt Kinder gibt, die in ausserordentlich schwierigen Verhältnissen leben, und dass diese Kinder der besonderen
 Berücksichtigung bedürfen,
@@ -108,7 +113,8 @@ Eltern, seines Vormunds oder seiner Familienangehörigen geschützt wird.
 Art. 3
 (1) Bei allen Massnahmen, die Kinder betreffen, gleichviel ob sie von öffentlichen
 oder privaten Einrichtungen der sozialen Fürsorge, Gerichten, Verwaltungsbehörden
-oder Gesetzgebungsorganen getroffen werden, ist das Wohl des Kindes ein Gesichtspunkt, der vorrangig zu berücksichtigen ist.
+oder Gesetzgebungsorganen getroffen werden, ist das Wohl des Kindes ein
+Gesichtspunkt, der vorrangig zu berücksichtigen ist.
 (2) Die Vertragsstaaten verpflichten sich, dem Kind unter Berücksichtigung der
 Rechte und Pflichten seiner Eltern, seines Vormunds oder anderer für das Kind
 gesetzlich verantwortlicher Personen den Schutz und die Fürsorge zu gewährleisten,
@@ -175,9 +181,11 @@ Elternteilen getrennt ist, regelmässige persönliche Beziehungen und unmittelba
 Kontakte zu beiden Elternteilen zu pflegen, soweit dies nicht dem Wohl des Kindes
 widerspricht.
 (4) Ist die Trennung Folge einer von einem Vertragsstaat eingeleiteten Massnahme,
-wie etwa einer Freiheitsentziehung, Freiheitsstrafe, Landesverweisung oder Abschiebung oder des Todes eines oder beider Elternteile oder des Kindes (auch eines
-Todes, der aus irgendeinem Grund eintritt, während der Betreffende sich in staatlichem Gewahrsam befindet), so erteilt der Vertragsstaat auf Antrag den Eltern, dem
-Kind oder gegebenenfalls einem anderen Familienangehörigen die wesentlichen
+wie etwa einer Freiheitsentziehung, Freiheitsstrafe, Landesverweisung oder
+Abschiebung oder des Todes eines oder beider Elternteile oder des Kindes (auch
+eines Todes, der aus irgendeinem Grund eintritt, während der Betreffende sich in
+staatlichem Gewahrsam befindet), so erteilt der Vertragsstaat auf Antrag den Eltern,
+dem Kind oder gegebenenfalls einem anderen Familienangehörigen die wesentlichen
 Auskünfte über den Verbleib des oder der abwesenden Familienangehörigen, sofern
 dies nicht dem Wohl des Kindes abträglich wäre. Die Vertragsstaaten stellen ferner
 sicher, dass allein die Stellung eines solchen Antrags keine nachteiligen Folgen für
@@ -250,7 +258,8 @@ Rechte des Kindes
 
 Art. 16
 (1) Kein Kind darf willkürlichen oder rechtswidrigen Eingriffen in sein Privatleben,
-seine Familie, seine Wohnung oder seinen Schriftverkehr oder rechtswidrigen Beeinträchtigungen seiner Ehre und seines Rufes ausgesetzt werden.
+seine Familie, seine Wohnung oder seinen Schriftverkehr oder rechtswidrigen
+Beeinträchtigungen seiner Ehre und seines Rufes ausgesetzt werden.
 (2) Das Kind hat Anspruch auf rechtlichen Schutz gegen solche Eingriffe oder
 Beeinträchtigungen.
 Art. 17
@@ -310,30 +319,34 @@ Eltern oder eines Elternteils, eines Vormunds oder anderen gesetzlichen Vertrete
 oder einer anderen Person befindet, die das Kind betreut.
 (2) Diese Schutzmassnahmen sollen je nach den Gegebenheiten wirksame Verfahren zur Aufstellung von Sozialprogrammen enthalten, die dem Kind und denen, die
 es betreuen, die erforderliche Unterstützung gewähren und andere Formen der
-Vorbeugung vorsehen sowie Massnahmen zur Aufdeckung, Meldung, Weiterverweisung, Untersuchung, Behandlung und Nachbetreuung in den in Absatz 1 beschriebenen Fällen schlechter Behandlung von Kindern und gegebenenfalls für das
-Einschreiten der Gerichte.
+Vorbeugung vorsehen sowie Massnahmen zur Aufdeckung, Meldung, Weiterverweisung, Untersuchung, Behandlung und Nachbetreuung in den in Absatz 1
+beschriebenen Fällen schlechter Behandlung von Kindern und gegebenenfalls für
+das Einschreiten der Gerichte.
 Art. 20
-(1) Ein Kind, das vorübergehend oder dauernd aus seiner familiären Umgebung herausgelöst wird oder dem der Verbleib in dieser Umgebung im eigenen Interesse
+(1) Ein Kind, das vorübergehend oder dauernd aus seiner familiären Umgebung
+herausgelöst wird oder dem der Verbleib in dieser Umgebung im eigenen Interesse
 nicht gestattet werden kann, hat Anspruch auf den besonderen Schutz und Beistand
 des Staates.
 (2) Die Vertragsstaaten stellen nach Massgabe ihres innerstaatlichen Rechts andere
 Formen der Betreuung eines solchen Kindes sicher.
 (3) Als andere Form der Betreuung kommt unter anderem die Aufnahme in eine
-Pflegefamilie, die Kafala nach islamischem Recht, die Adoption oder, falls erforderlich, die Unterbringung in einer geeigneten Kinderbetreuungseinrichtung in Betracht. Bei der Wahl zwischen diesen Lösungen sind die erwünschte Kontinuität in
-der Erziehung des Kindes sowie die ethnische, religiöse, kulturelle und sprachliche
-Herkunft des Kindes gebührend zu berücksichtigen.
+Pflegefamilie, die Kafala nach islamischem Recht, die Adoption oder, falls erforderlich, die Unterbringung in einer geeigneten Kinderbetreuungseinrichtung in
+Betracht. Bei der Wahl zwischen diesen Lösungen sind die erwünschte Kontinuität
+in der Erziehung des Kindes sowie die ethnische, religiöse, kulturelle und sprachliche Herkunft des Kindes gebührend zu berücksichtigen.
 Art. 21
-Die Vertragsstaaten, die das System der Adoption anerkennen oder zulassen, gewährleisten, dass dem Wohl des Kindes bei der Adoption die höchste Bedeutung
+Die Vertragsstaaten, die das System der Adoption anerkennen oder zulassen,
+gewährleisten, dass dem Wohl des Kindes bei der Adoption die höchste Bedeutung
 zugemessen wird; die Vertragsstaaten
 a)
 
 8
 
-stellen sicher, dass die Adoption eines Kindes nur durch die zuständigen Behörden bewilligt wird, die nach den anzuwendenden Rechtsvorschriften und
-Verfahren und auf der Grundlage aller verlässlichen einschlägigen Informationen entscheiden, dass die Adoption angesichts des Status des Kindes in
-Bezug auf Eltern, Verwandte und einen Vormund zulässig ist und dass, soweit dies erforderlich ist, die betroffenen Personen in Kenntnis der Sachlage
-und auf der Grundlage einer gegebenenfalls erforderlichen Beratung der
-Adoption zugestimmt haben;
+stellen sicher, dass die Adoption eines Kindes nur durch die zuständigen
+Behörden bewilligt wird, die nach den anzuwendenden Rechtsvorschriften
+und Verfahren und auf der Grundlage aller verlässlichen einschlägigen
+Informationen entscheiden, dass die Adoption angesichts des Status des Kindes in Bezug auf Eltern, Verwandte und einen Vormund zulässig ist und
+dass, soweit dies erforderlich ist, die betroffenen Personen in Kenntnis der
+Sachlage und auf der Grundlage einer gegebenenfalls erforderlichen Beratung der Adoption zugestimmt haben;
 
 Rechte des Kindes
 
@@ -358,7 +371,8 @@ entstehen;
 
 e)
 
-fördern die Ziele dieses Artikels gegebenenfalls durch den Abschluss zweioder mehrseitiger Übereinkünfte und bemühen sich in diesem Rahmen sicherzustellen, dass die Unterbringung des Kindes in einem anderen Land
+fördern die Ziele dieses Artikels gegebenenfalls durch den Abschluss zweioder mehrseitiger Übereinkünfte und bemühen sich in diesem Rahmen
+sicherzustellen, dass die Unterbringung des Kindes in einem anderen Land
 durch die zuständigen Behörden oder Stellen durchgeführt wird.
 
 Art. 22
@@ -395,9 +409,10 @@ Antrag die Unterstützung zuteil wird, die dem Zustand des Kindes sowie den Lebe
 ist.
 (3) In Anerkennung der besonderen Bedürfnisse eines behinderten Kindes ist die
 nach Absatz 2 gewährte Unterstützung soweit irgend möglich und unter Berücksichtigung der finanziellen Mittel der Eltern oder anderer Personen, die das Kind
-betreuen, unentgeltlich zu leisten und so zu gestalten, dass sichergestellt ist, dass Erziehung, Ausbildung, Gesundheitsdienste, Rehabilitationsdienste, Vorbereitung auf
-das Berufsleben und Erholungsmöglichkeiten dem behinderten Kind tatsächlich in
-einer Weise zugänglich sind, die der möglichst vollständigen sozialen Integration
+betreuen, unentgeltlich zu leisten und so zu gestalten, dass sichergestellt ist, dass
+Erziehung, Ausbildung, Gesundheitsdienste, Rehabilitationsdienste, Vorbereitung
+auf das Berufsleben und Erholungsmöglichkeiten dem behinderten Kind tatsächlich
+in einer Weise zugänglich sind, die der möglichst vollständigen sozialen Integration
 und individuellen Entfaltung des Kindes einschliesslich seiner kulturellen und geistigen Entwicklung förderlich ist.
 (4) Die Vertragsstaaten fördern im Geist der internationalen Zusammenarbeit den
 Austausch sachdienlicher Informationen im Bereich der Gesundheitsvorsorge und
@@ -418,7 +433,8 @@ die Säuglings- und Kindersterblichkeit zu verringern;
 
 b)
 
-sicherzustellen, dass alle Kinder die notwendige ärztliche Hilfe und Gesundheitsfürsorge erhalten, wobei besonderer Nachdruck auf den Ausbau der gesundheitlichen Grundversorgung gelegt wird;
+sicherzustellen, dass alle Kinder die notwendige ärztliche Hilfe und Gesundheitsfürsorge erhalten, wobei besonderer Nachdruck auf den Ausbau der
+gesundheitlichen Grundversorgung gelegt wird;
 
 c)
 
@@ -493,7 +509,8 @@ b)
 
 die Entwicklung verschiedener Formen der weiterführenden Schulen allgemein bildender und berufsbildender Art fördern, sie allen Kindern verfügbar
 und zugänglich machen und geeignete Massnahmen wie die Einführung der
-Unentgeltlichkeit und die Bereitstellung finanzieller Unterstützung bei Bedürftigkeit treffen;
+Unentgeltlichkeit und die Bereitstellung finanzieller Unterstützung bei
+Bedürftigkeit treffen;
 
 c)
 
@@ -502,7 +519,8 @@ allen geeigneten Mitteln ermöglichen;
 
 d)
 
-Bildungs- und Berufsberatung allen Kindern verfügbar und zugänglich machen;
+Bildungs- und Berufsberatung allen Kindern verfügbar und zugänglich
+machen;
 
 e)
 
@@ -570,14 +588,16 @@ Kindes oder seine körperliche, geistige, seelische, sittliche oder soziale Entw
 schädigen könnte.
 (2) Die Vertragsstaaten treffen Gesetzgebungs-, Verwaltungs-, Sozial- und Bildungsmassnahmen, um die Durchführung dieses Artikels sicherzustellen. Zu diesem
 Zweck und unter Berücksichtigung der einschlägigen Bestimmungen anderer internationaler Übereinkünfte werden die Vertragsstaaten insbesondere
-a)
 
-ein oder mehrere Mindestalter für die Zulassung zur Arbeit festlegen;
 13
 
 0.107
 
 Menschenrechte und Grundfreiheiten
+
+a)
+
+ein oder mehrere Mindestalter für die Zulassung zur Arbeit festlegen;
 
 b)
 
@@ -590,8 +610,11 @@ angemessene Strafen oder andere Sanktionen zur wirksamen Durchsetzung
 dieses Artikels vorsehen.
 
 Art. 33
-Die Vertragsstaaten treffen alle geeigneten Massnahmen einschliesslich Gesetzgebungs-, Verwaltungs-, Sozial- und Bildungsmassnahmen, um Kinder vor dem unerlaubten Gebrauch von Suchtstoffen und psychotropen Stoffen im Sinne der diesbezüglichen internationalen Übereinkünfte zu schützen und den Einsatz von Kindern
-bei der unerlaubten Herstellung dieser Stoffe und beim unerlaubten Verkehr mit diesen Stoffen zu verhindern.
+Die Vertragsstaaten treffen alle geeigneten Massnahmen einschliesslich Gesetzgebungs-, Verwaltungs-, Sozial- und Bildungsmassnahmen, um Kinder vor dem
+unerlaubten Gebrauch von Suchtstoffen und psychotropen Stoffen im Sinne der
+diesbezüglichen internationalen Übereinkünfte zu schützen und den Einsatz von
+Kindern bei der unerlaubten Herstellung dieser Stoffe und beim unerlaubten Verkehr
+mit diesen Stoffen zu verhindern.
 Art. 34
 Die Vertragsstaaten verpflichten sich, das Kind vor allen Formen sexueller Ausbeutung und sexuellen Missbrauchs zu schützen. Zu diesem Zweck treffen die Vertragsstaaten insbesondere alle geeigneten innerstaatlichen, zweiseitigen und mehrseitigen
 Massnahmen, um zu verhindern, dass Kinder
@@ -638,9 +661,10 @@ c)
 dass jedes Kind, dem die Freiheit entzogen ist, menschlich und mit Achtung
 vor der dem Menschen innewohnenden Würde und unter Berücksichtigung
 der Bedürfnisse von Personen seines Alters behandelt wird. Insbesondere ist
-jedes Kind, dem die Freiheit entzogen ist, von Erwachsenen zu trennen, sofern nicht ein anderes Vorgehen als dem Wohl des Kindes dienlich erachtet
-wird; jedes Kind hat das Recht, mit seiner Familie durch Briefwechsel und
-Besuche in Verbindung zu bleiben, sofern nicht aussergewöhnliche Umstände vorliegen;
+jedes Kind, dem die Freiheit entzogen ist, von Erwachsenen zu trennen,
+sofern nicht ein anderes Vorgehen als dem Wohl des Kindes dienlich erachtet wird; jedes Kind hat das Recht, mit seiner Familie durch Briefwechsel
+und Besuche in Verbindung zu bleiben, sofern nicht aussergewöhnliche
+Umstände vorliegen;
 
 d)
 
@@ -685,38 +709,48 @@ fördert, seine Achtung vor den Menschenrechten und Grundfreiheiten anderer stä
 und das Alter des Kindes sowie die Notwendigkeit berücksichtigt, seine soziale
 Wiedereingliederung sowie die Übernahme einer konstruktiven Rolle in der Gesellschaft durch das Kind zu fördern.
 (2) Zu diesem Zweck stellen die Vertragsstaaten unter Berücksichtigung der einschlägigen Bestimmungen internationaler Übereinkünfte insbesondere sicher,
+
+16
+
 a)
 
 dass kein Kind wegen Handlungen oder Unterlassungen, die zur Zeit ihrer
-Begehung nach innerstaatlichem Recht oder Völkerrecht nicht verboten waren, der Verletzung der Strafgesetze verdächtigt, beschuldigt oder überführt
-wird;
+Begehung nach innerstaatlichem Recht oder Völkerrecht nicht verboten
+waren, der Verletzung der Strafgesetze verdächtigt, beschuldigt oder überführt wird;
 
 b)
 
-dass jedes Kind, das einer Verletzung der Strafgesetze verdächtigt oder beschuldigt wird, Anspruch auf folgende Mindestgarantien hat:
+dass jedes Kind, das einer Verletzung der Strafgesetze verdächtigt oder
+beschuldigt wird, Anspruch auf folgende Mindestgarantien hat:
 i) bis zum gesetzlichen Nachweis der Schuld als unschuldig zu gelten,
-ii) unverzüglich und unmittelbar über die gegen das Kind erhobenen Beschuldigungen unterrichtet zu werden, gegebenenfalls durch seine Eltern oder seinen Vormund, und einen rechtskundigen oder anderen geeigneten Beistand zur Vorbereitung und Wahrnehmung seiner Verteidigung zu erhalten,
-iii) seine Sache unverzüglich durch eine zuständige Behörde oder ein zuständiges Gericht, die unabhängig und unparteiisch sind, in einem fairen Verfahren entsprechend dem Gesetz entscheiden zu lassen, und
+ii) unverzüglich und unmittelbar über die gegen das Kind erhobenen
+Beschuldigungen unterrichtet zu werden, gegebenenfalls durch seine
+Eltern oder seinen Vormund, und einen rechtskundigen oder anderen
+geeigneten Beistand zur Vorbereitung und Wahrnehmung seiner Verteidigung zu erhalten,
+iii) seine Sache unverzüglich durch eine zuständige Behörde oder ein
+zuständiges Gericht, die unabhängig und unparteiisch sind, in einem
+fairen Verfahren entsprechend dem Gesetz entscheiden zu lassen, und
 zwar in Anwesenheit eines rechtskundigen oder anderen geeigneten
-Beistands sowie – sofern dies nicht insbesondere in Anbetracht des Alters oder der Lage des Kindes als seinem Wohl widersprechend angesehen wird – in Anwesenheit seiner Eltern oder seines Vormunds,
+Beistands sowie – sofern dies nicht insbesondere in Anbetracht des
+Alters oder der Lage des Kindes als seinem Wohl widersprechend
+angesehen wird – in Anwesenheit seiner Eltern oder seines Vormunds,
 iv) nicht gezwungen zu werden, als Zeuge auszusagen oder sich schuldig
 zu bekennen, sowie die Belastungszeugen zu befragen oder befragen zu
 lassen und das Erscheinen und die Vernehmung der Entlastungszeugen
 unter gleichen Bedingungen zu erwirken,
-v) wenn es einer Verletzung der Strafgesetze überführt ist, diese Entscheidung und alle als Folge davon verhängten Massnahmen durch eine zuständige übergeordnete Behörde oder ein zuständiges höheres Gericht,
-die unabhängig und unparteiisch sind, entsprechend dem Gesetz nachprüfen zu lassen,
+v) wenn es einer Verletzung der Strafgesetze überführt ist, diese Entscheidung und alle als Folge davon verhängten Massnahmen durch eine
+zuständige übergeordnete Behörde oder ein zuständiges höheres
+Gericht, die unabhängig und unparteiisch sind, entsprechend dem
+Gesetz nachprüfen zu lassen,
 vi) die unentgeltliche Hinzuziehung eines Dolmetschers zu verlangen,
 wenn das Kind die Verhandlungssprache nicht versteht oder spricht,
 vii) sein Privatleben in allen Verfahrensabschnitten voll geachtet zu sehen.
-
-(3) Die Vertragsstaaten bemühen sich, den Erlass von Gesetzen sowie die Schaffung von Verfahren, Behörden und Einrichtungen zu fördern, die besonders für
-
-16
 
 Rechte des Kindes
 
 0.107
 
+(3) Die Vertragsstaaten bemühen sich, den Erlass von Gesetzen sowie die Schaffung von Verfahren, Behörden und Einrichtungen zu fördern, die besonders für
 Kinder, die einer Verletzung der Strafgesetze verdächtigt, beschuldigt oder überführt
 werden, gelten oder zuständig sind; insbesondere
 a)
@@ -777,7 +811,8 @@ vier Monate vor jeder Wahl fordert der Generalsekretär der Vereinten Nationen d
 Vertragsstaaten schriftlich auf, ihre Vorschläge innerhalb von zwei Monaten einzureichen. Der Generalsekretär fertigt sodann eine alphabetische Liste aller auf diese
 Weise vorgeschlagenen Personen an unter Angabe der Vertragsstaaten, die sie vorgeschlagen haben, und übermittelt sie den Vertragsstaaten.
 (5) Die Wahlen finden auf vom Generalsekretär am Sitz der Vereinten Nationen
-einberufenen Tagungen der Vertragsstaaten statt. Auf diesen Tagungen, die beschlussfähig sind, wenn zwei Drittel der Vertragsstaaten vertreten sind, gelten die
+einberufenen Tagungen der Vertragsstaaten statt. Auf diesen Tagungen, die
+beschlussfähig sind, wenn zwei Drittel der Vertragsstaaten vertreten sind, gelten die
 Kandidaten als in den Ausschuss gewählt, welche die höchste Stimmenzahl und die
 absolute Stimmenmehrheit der anwesenden und abstimmenden Vertreter der Vertragsstaaten auf sich vereinigen.
 (6) Die Ausschussmitglieder werden für vier Jahre gewählt. Auf erneuten Vorschlag
@@ -820,11 +855,13 @@ b)
 
 danach alle fünf Jahre.
 
-(2) In den nach diesem Artikel erstatteten Berichten ist auf etwa bestehende Umstände und Schwierigkeiten hinzuweisen, welche die Vertragsstaaten daran hindern,
-die in diesem Übereinkommen vorgesehenen Verpflichtungen voll zu erfüllen. Die
-Berichte müssen auch ausreichende Angaben enthalten, die dem Ausschuss ein umfassendes Bild von der Durchführung des Übereinkommens in dem betreffenden
-Land vermitteln.
-(3) Ein Vertragsstaat, der dem Ausschuss einen ersten umfassenden Bericht vorgelegt hat, braucht in seinen nach Absatz 1 Buchstabe b vorgelegten späteren Berichten die früher mitgeteilten grundlegenden Angaben nicht zu wiederholen.
+(2) In den nach diesem Artikel erstatteten Berichten ist auf etwa bestehende
+Umstände und Schwierigkeiten hinzuweisen, welche die Vertragsstaaten daran
+hindern, die in diesem Übereinkommen vorgesehenen Verpflichtungen voll zu
+erfüllen. Die Berichte müssen auch ausreichende Angaben enthalten, die dem Ausschuss ein umfassendes Bild von der Durchführung des Übereinkommens in dem
+betreffenden Land vermitteln.
+(3) Ein Vertragsstaat, der dem Ausschuss einen ersten umfassenden Bericht vorgelegt hat, braucht in seinen nach Absatz 1 Buchstabe b vorgelegten späteren
+Berichten die früher mitgeteilten grundlegenden Angaben nicht zu wiederholen.
 (4) Der Ausschuss kann die Vertragsstaaten um weitere Angaben über die Durchführung des Übereinkommens ersuchen.
 (5) Der Ausschuss legt der Generalversammlung über den Wirtschafts- und Sozialrat alle zwei Jahre einen Tätigkeitsbericht vor.
 (6) Die Vertragsstaaten sorgen für eine weite Verbreitung ihrer Berichte im eigenen
@@ -838,7 +875,8 @@ haben die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und a
 wenn er dies für angebracht hält, die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere zuständige Stellen einladen,
 sachkundige Stellungnahmen zur Durchführung des Übereinkommens auf
 Gebieten abzugeben, die in ihren jeweiligen Aufgabenbereich fallen. Der
-Ausschuss kann die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere Organe der Vereinten Nationen einladen, ihm Berichte über die Durchführung des Übereinkommens auf Gebieten vorzulegen, die in ihren Tätigkeitsbereich fallen;
+Ausschuss kann die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere Organe der Vereinten Nationen einladen, ihm
+Berichte über die Durchführung des Übereinkommens auf Gebieten vorzulegen, die in ihren Tätigkeitsbereich fallen;
 
 19
 
@@ -855,14 +893,16 @@ des Ausschusses zu diesen Ersuchen oder Hinweisen werden beigefügt;
 
 c)
 
-kann der Ausschuss der Generalversammlung empfehlen, den Generalsekretär zu ersuchen, für den Ausschuss Untersuchungen über Fragen im Zusammenhang mit den Rechten des Kindes durchzuführen;
+kann der Ausschuss der Generalversammlung empfehlen, den Generalsekretär zu ersuchen, für den Ausschuss Untersuchungen über Fragen im
+Zusammenhang mit den Rechten des Kindes durchzuführen;
 
 d)
 
 kann der Ausschuss aufgrund der Angaben, die er nach den Artikeln 44 und
 45 erhalten hat, Vorschläge und allgemeine Empfehlungen unterbreiten.
 Diese Vorschläge und allgemeinen Empfehlungen werden den betroffenen
-Vertragsstaaten übermittelt und der Generalversammlung zusammen mit etwaigen Bemerkungen der Vertragsstaaten vorgelegt.
+Vertragsstaaten übermittelt und der Generalversammlung zusammen mit
+etwaigen Bemerkungen der Vertragsstaaten vorgelegt.
 
 Teil III
 Art. 46
@@ -1648,8 +1688,8 @@ Norwegen**
 8. Januar
 Oman*
 9. Dezember
-6. August
 Österreich* **
+6. August
 Pakistan
 12. November
 Palau
@@ -1666,8 +1706,8 @@ Philippinen
 21. August
 Polen*
 7. Juni
-21. September
 Portugal**
+21. September
 Ruanda
 24. Januar
 Rumänien
@@ -1919,20 +1959,22 @@ Vereinigtes Königreich*
 16. Dezember
 Anguilla*
 7. September
-7. September
 Bermudas*
+7. September
 Britische Jungferninseln*
 7. September
 Falklandinseln*
 7. September
-7. September
 Insel Man*
+7. September
 Kaimaninseln*
 7. September
 Montserrat*
 7. September
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* 7. September
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und
+Pitcairn)*
+7. September
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
@@ -1944,6 +1986,8 @@ Vietnam
 Zentralafrikanische Republik 23. April
 Zypern
 7. Februar
+*
+**
 
 In-Kraft-Treten
 
@@ -2052,12 +2096,12 @@ In-Kraft-Treten
 1992
 1991
 
-* Vorbehalte und Erklärungen
-** Einwendungen
-
-Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz, in der
-AS nicht veröffentlicht. Die französischen und englischen Texte können auf der InternetSeite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen siehe hiernach.
+Einwendungen siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz,
+in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 27
 
@@ -2072,7 +2116,7 @@ des humanitären Völkerrechts und des innerstaatlichen Rechts anzuwenden, sowei
 diese für das Kind einen besseren Schutz und Beistand in bewaffneten Konflikten
 gewährleisten.
 Artikel 5
-Die schweizerische Gesetzgebung über die elterliche Sorge bleibt vorbehalten.
+...7
 Artikel 7
 Die schweizerische Bürgerrechtsgesetzgebung, die keinen Anspruch auf Erwerb der
 schweizerischen Staatsangehörigkeit einräumt, bleibt vorbehalten.
@@ -2083,17 +2127,21 @@ Artikel 37 Buchstabe c
 Die Trennung zwischen Jugendlichen und Erwachsenen im Freiheitsentzug wird
 nicht ausnahmslos gewährleistet.
 Artikel 40
-Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
+Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen
+Anspruch auf einen Beistand noch die organisatorische und personelle Trennung
+zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
 Die Bundesgesetzgebung über die Organisation der Strafrechtspflege, die im Fall der
 erstinstanzlichen Beurteilung durch das oberste Gericht eine Ausnahme vom Recht
 vorsieht, einen Schuldspruch oder eine Verurteilung von einer höheren Instanz
 überprüfen zu lassen, bleibt vorbehalten.
-...7
+...8
 
 6
 7
+8
 
 28
 
 Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
+AS 2004 3877
 AS 2004 339 813
