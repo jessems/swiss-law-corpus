@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20010801-fr-pdf-a.pdf"
+version: "2002-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20020802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20020802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 31 juillet 2001)
+du 11 août 1999 (Etat le 30 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (loi),
@@ -60,7 +60,6 @@ Remise des documents
 Le requérant d’asile est tenu de remettre tous ses documents, en particulier ceux qui
 établissent son identité, sa provenance et l’itinéraire qu’il a suivi jusqu’en Suisse ou
 dont ces informations peuvent découler.
-
 RO 1999 2302
 RS 142.31
 RS 210
@@ -91,7 +90,8 @@ Art. 4
 Langue de la procédure
 (art. 16, al. 2)
 
-L’Office fédéral des réfugiés (office fédéral) peut déroger aux principes légaux:
+L’Office fédéral des réfugiés (office fédéral) peut exceptionnellement déroger à la
+règle:4
 a.
 
 lorsque le requérant d’asile ou son mandataire maîtrise une autre langue officielle; ou
@@ -100,8 +100,9 @@ b.
 
 lorsqu’une telle mesure s’avère provisoirement nécessaire pour traiter les
 demandes d’asile de façon particulièrement efficace et rapide en raison du
-nombre des requêtes ou de la situation sur le plan du personnel.
+nombre des requêtes ou de la situation sur le plan du personnel;
 
+c.5 lorsque, conformément à l’art. 29, al. 4, de la loi, le requérant est directement entendu sur ses motifs au centre d’enregistrement et attribué à un canton où une autre langue officielle est parlée.
 Art. 5
 
 Demandes d’asile émanant de conjoints ou d’une famille
@@ -126,23 +127,25 @@ Situation particulière des mineurs dans la procédure d’asile
 1 Lors de l’établissement des faits, il est possible de déterminer si l’âge indiqué par
 
 le requérant d’asile correspond à son âge réel en recourant à des méthodes scientifiques.
-2 En présence d’un requérant d’asile mineur qui n’est pas accompagné par son représentant légal et dont le représentant légal ne se trouve pas en Suisse, l’autorité cantonale ou communale compétente en vertu du droit cantonal (autorité cantonale) ordonne des mesures tutélaires aux termes du code civil suisse4 sitôt la décision
-d’attribution prise conformément à l’art. 27, al. 3, de la loi.
-3 Lorsqu’il n’est pas possible d’instituer immédiatement une curatelle ou une tutelle
-conformément à l’al. 2, l’autorité cantonale désigne sans retard une personne de
-confiance pour la durée de la procédure d’asile et de renvoi, le mandat de cette per-
-
-4
+2 En présence d’un requérant d’asile mineur qui n’est pas accompagné par son représentant légal et dont le représentant légal ne se trouve pas en Suisse, l’autorité can4
+5
 
 2
 
-RS 210
+Nouvelle teneur selon le ch. I de l'O du 8 mai 2002, en vigueur depuis le 2 août 2002
+(RO 2002 2046).
+Introduite par le ch. I de l'O du 8 mai 2002, en vigueur depuis le 2 août 2002
+(RO 2002 2046).
 
 142.311
 
 O 1 sur l’asile
 
-sonne échéant toutefois au moment de la nomination d’un curateur ou d’un tuteur ou
+tonale ou communale compétente en vertu du droit cantonal (autorité cantonale) ordonne des mesures tutélaires aux termes du code civil suisse6 sitôt la décision
+d’attribution prise conformément à l’art. 27, al. 3, de la loi.
+3 Lorsqu’il n’est pas possible d’instituer immédiatement une curatelle ou une tutelle
+conformément à l’al. 2, l’autorité cantonale désigne sans retard une personne de
+confiance pour la durée de la procédure d’asile et de renvoi, le mandat de cette personne échéant toutefois au moment de la nomination d’un curateur ou d’un tuteur ou
 lorsque l’intéressé atteint la majorité.
 4 Lorsqu’un mineur qui n’est pas accompagné par son représentant légal dépose une
 demande d’asile dans un aéroport suisse, l’autorité cantonale désigne une personne
@@ -185,26 +188,31 @@ purgent une peine doivent être adressées aux autorités cantonales.
 leur demande d’asile directement auprès des autorités du canton de séjour de ces
 derniers.
 
+6
+
+RS 210
+
+3
+
+142.311
+
 Art. 9
+
+Droit de cité. Etablissement. Séjour
 
 Autorisation de résidence
 (art. 19, al. 2)
 
 La personne qui dépose une demande d’asile auprès des autorités cantonales est
 supposée posséder, sous réserve de l’art. 8, al. 3 et 4, une autorisation d’établissement ou de séjour encore valable.
-
-3
-
-142.311
-
 Art. 10
-
-Droit de cité. Etablissement. Séjour
 
 Procédure auprès de la représentation suisse à l’étranger
 (art. 20, al. 1)
 
-1 La représentation suisse à l’étranger procède, en règle générale, à l’audition du requérant d’asile.
+1 La représentation suisse à l’étranger procède, en règle générale, à l’audition du re-
+
+quérant d’asile.
 2 Si cela n’est pas possible, la représentation suisse invite le requérant d’asile à lui
 exposer par écrit ses motifs d’asile.
 3 La représentation suisse transmet à l’office fédéral le procès-verbal de l’audition ou
@@ -235,7 +243,8 @@ ne s’est certes pas rendu directement de son Etat d’origine ou de provenance
 des motifs énoncés à l’art. 3, al. 1, de la loi, et qu’il a cherché à atteindre la
 frontière suisse sans tarder.
 
-3 Lorsque le requérant d’asile est autorisé à entrer en Suisse, le poste frontière lui indique un centre d’enregistrement, où il doit se présenter dans les 24 heures.
+3 Lorsque le requérant d’asile est autorisé à entrer en Suisse, le poste frontière lui
+indique un centre d’enregistrement, où il doit se présenter dans les 24 heures.
 
 Art. 12
 
@@ -245,6 +254,13 @@ Procédure à l’aéroport
 L’autorité cantonale compétente pour le contrôle à la frontière (police de l’aéroport)
 communique immédiatement à l’office fédéral les demandes d’asile déposées dans
 un aéroport suisse.
+
+4
+
+142.311
+
+O 1 sur l’asile
+
 Art. 13
 
 Refus de l’autorisation d’entrer en Suisse
@@ -258,12 +274,6 @@ l’étranger.
 procédure est régie par l’art. 20 de la loi. Si le requérant ne se présente pas dans ce
 délai auprès d’une représentation suisse, la demande d’asile devient sans objet et est
 classée.
-
-4
-
-142.311
-
-O 1 sur l’asile
 
 Art. 14
 
@@ -296,7 +306,14 @@ Séjour au centre d’enregistrement
 
 Pendant son séjour au centre d’enregistrement, le requérant d’asile doit se tenir à la
 disposition des autorités.
+
+5
+
+142.311
+
 Art. 17
+
+Droit de cité. Etablissement. Séjour
 
 Gestion des centres d’enregistrement
 (art. 26, al. 1)
@@ -315,19 +332,14 @@ et des foyers de secours afin d’assurer l’hébergement des requérants d’a
 leur enregistrement conformément à l’art. 26, al. 2, de la loi. Aucune demande
 d’asile ne peut toutefois être déposée dans les centres de transit et dans les foyers de
 secours.
-
-5
-
-142.311
-
 Art. 19
-
-Droit de cité. Etablissement. Séjour
 
 Vérification de l’identité et audition sommaire
 (art. 26, al. 2)
 
-1 Le centre d’enregistrement peut procéder à d’autres éclaircissements afin de vérifier l’identité du requérant d’asile.
+1 Le centre d’enregistrement peut procéder à d’autres éclaircissements afin de véri-
+
+fier l’identité du requérant d’asile.
 2 L’audition sommaire se déroule, en règle générale, en présence d’un interprète. Le
 
 procès-verbal de l’audition est retraduit au requérant d’asile et signé par toutes les
@@ -356,6 +368,34 @@ Berne
 Lucerne
 Uri
 Schwyz
+6
+
+17,0
+13,5
+4,9
+0,5
+1,8
+
+en pourcentage
+
+Schaffhouse
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
+Saint-Gall
+Grisons
+
+1,1
+0,8
+0,2
+6,0
+2,7
+
+142.311
+
+O 1 sur l’asile
+
+en pourcentage
+
 Unterwald-le-Haut
 Unterwald-le-Bas
 Glaris
@@ -365,11 +405,6 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 
-17,0
-13,5
-4,9
-0,5
-1,8
 0,5
 0,5
 0,6
@@ -381,11 +416,6 @@ Bâle-Campagne
 
 en pourcentage
 
-Schaffhouse
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Saint-Gall
-Grisons
 Argovie
 Thurgovie
 Tessin
@@ -395,11 +425,6 @@ Neuchâtel
 Genève
 Jura
 
-1,1
-0,8
-0,2
-6,0
-2,7
 7,7
 2,8
 3,9
@@ -407,22 +432,11 @@ Jura
 3,9
 2,4
 5,6
-1,05
+1,07
 
 2 Les requérants d’asile qui, conformément à l’art. 19, al. 2, de la loi, déposent leur
 demande auprès d’une autorité cantonale sont inclus dans le contingent attribué à ce
 canton.
-
-5
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999 (RO 2000 64). Voir aussi la disp.
-fin. de cette modification, à la fin du présent texte.
-
-142.311
-
-O 1 sur l’asile
 
 Art. 22
 
@@ -455,7 +469,18 @@ comme autorisées.
 garantissent qu’elles sont à même d’assumer durablement les tâches définies à l’art.
 30 de la loi.
 
+7
+
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999 (RO 2000 64). Voir aussi la disp.
+fin. de cette modification, à la fin du présent texte.
+
+7
+
+142.311
+
 Art. 25
+
+Droit de cité. Etablissement. Séjour
 
 Communication des dates des auditions
 (art. 30, al. 3)
@@ -479,14 +504,8 @@ règle générale deux heures avant l’audition, du contenu des procès-verbaux
 d’audition déjà dressés.
 2 Il peut prendre des notes manuscrites sur les observations qu’il fait durant l’audition. Ces notes ne peuvent cependant être remises au requérant d’asile qu’à la fin de
 la procédure de première instance. De même, elles peuvent être remises à un éventuel mandataire ou à des tiers seulement à l’issue de la procédure de première instance et uniquement avec l’accord du requérant.
-
-7
-
-142.311
-
-Droit de cité. Etablissement. Séjour
-
-3 Le représentant des œuvres d’entraide qui entrave par son comportement le bon déroulement de l’audition reçoit un avertissement de l’auditeur. Si l’avertissement
+3 Le représentant des œuvres d’entraide qui entrave par son comportement le bon
+déroulement de l’audition reçoit un avertissement de l’auditeur. Si l’avertissement
 reste sans effet, ce dernier peut l’exclure de l’audition. Dans ce cas, les motifs de
 l’exclusion sont consignés dans le procès-verbal. Le représentant des œuvres
 d’entraide peut se déterminer sur cet incident.
@@ -508,6 +527,12 @@ commission de recours ordonne un échange d’écritures, l’office fédéral p
 est soumise au devoir de diligence et à l’obligation de garder le secret au même titre
 que le personnel de la Confédération. Pour les questions d’ordre technique, elle doit
 se conformer aux instructions de l’office fédéral.
+
+8
+
+142.311
+
+O 1 sur l’asile
 
 Art. 28
 
@@ -532,13 +557,6 @@ Art. 30
 jusqu’à la fin de la procédure, l’autorité cantonale lui délivre un livret N, dont la validité, limitée à six mois au maximum, peut être prorogée. Ce document atteste exclusivement qu’il a déposé une demande d’asile et tient lieu de pièce de légitimation
 devant toutes les autorités fédérales et cantonales. Il ne l’autorise pas à franchir la
 frontière.
-
-8
-
-142.311
-
-O 1 sur l’asile
-
 2 Le livret N ne confère aucun droit de résidence, quelle que soit la durée de validité
 
 de ce document.
@@ -570,7 +588,13 @@ de nouveau entrer.
 d’asile, ce dernier est rapatrié immédiatement après l’entrée en force de la décision
 de renvoi préventif. L’art. 14 est appliqué par analogie.
 
+9
+
+142.311
+
 Art. 32
+
+Droit de cité. Etablissement. Séjour
 
 Renvoi
 (art. 44, al. 1)
@@ -605,41 +629,49 @@ s’il s’est bâti en Suisse une vie économique durable;
 b.
 
 s’il a la charge d’un ou de plusieurs enfants qui suivent une formation en
-Suisse depuis plus de quatre ans de manière ininterrompue et qu’une forma-
+Suisse depuis plus de quatre ans de manière ininterrompue et qu’une formation convenable ne leur est pas garantie dans le pays dans lequel ils devraient être renvoyés.8
 
-9
-
-142.311
-
-Droit de cité. Etablissement. Séjour
-
-tion convenable ne leur est pas garantie dans le pays dans lequel ils devraient être renvoyés.6
 2 Il y a également détresse personnelle grave lorsque le requérant d’asile a besoin de
 
 l’encadrement, de l’aide alimentaire et du soutien financier que lui procurent des
 proches parents vivant en Suisse et que cette assistance n’est pas possible à
-l’étranger.7
-3 ...8
+l’étranger.9
+3 ...10
 4 La décision de l’admission provisoire pose, en outre, comme préalable, que le
 comportement en général et les actes du requérant d’asile ainsi que ceux des membres de sa famille permettent de conclure qu’ils sont disposés à s’adapter au système
-juridique suisse et aptes à le faire.9
+juridique suisse et aptes à le faire.11
 5 Ne peut se prévaloir d’une détresse personnelle grave celui qui, en refusant de collaborer au cours de la procédure d’asile ou en entraînant de manière injustifiée de
 longues investigations, a considérablement retardé le traitement de sa demande
 d’asile.
 6 L’examen de la question portant sur l’existence d’une détresse personnelle grave
 n’a lieu qu’au cours de la procédure ordinaire.
 7 Lorsqu’il donne son approbation au sens de l’art. 44, al. 5, de la loi, le canton est
-prié de rédiger un rapport portant notamment sur l’intégration professionnelle du requérant d’asile en Suisse, sa situation familiale, ainsi que la scolarité de ses enfants.
-Le canton doit, en outre, se prononcer sur le comportement et les actes du requérant
-en général, ainsi que sur ceux des membres de sa famille.
+prié de rédiger un rapport portant notamment sur l’intégration professionnelle du
+requérant d’asile en Suisse, sa situation familiale, ainsi que la scolarité de ses en-
 
+8
+9
+10
+11
+
+10
+
+Nouvelle teneur le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
+Nouvelle teneur le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
+Abrogé par le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
+Nouvelle teneur le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
+
+142.311
+
+O 1 sur l’asile
+
+fants. Le canton doit, en outre, se prononcer sur le comportement et les actes du requérant en général, ainsi que sur ceux des membres de sa famille.
 Art. 34
 
 Exécution des renvois
 (art. 46)
 
 1 Lorsque plusieurs membres d’une famille frappés de la même décision de renvoi ne
-
 tiennent pas compte du délai de départ imparti, il est possible, si nécessaire,
 d’exécuter leur renvoi par étapes.
 2 L’autorité cantonale communique à l’office fédéral, dans les 14 jours, tous les renvois exécutés, les départs effectués sous contrôle, les passages à la clandestinité
@@ -652,22 +684,6 @@ Inscription au système de recherches informatisées de police
 (art. 47)
 
 Les cantons adressent leurs demandes d’inscription au système de recherches informatisées de police directement à l’Office fédéral de la police.
-
-6
-7
-8
-9
-
-10
-
-Nouvelle teneur le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
-Nouvelle teneur le ch. I de l’O du 3 juillet 2001 (RO 2001 1750).
-Abrogé par le ch. I de l'O du 3 juillet 2001 (RO 2001 1750).
-Nouvelle teneur le ch. I de l'O du 3 juillet 2001 (RO 2001 1750).
-
-142.311
-
-O 1 sur l’asile
 
 Chapitre 3: Octroi de l’asile et statut des réfugiés
 Section 1: Octroi de l’asile
@@ -695,9 +711,16 @@ Art. 38
 Octroi de l’asile aux familles
 (art. 51, al. 2)
 
-Il y a lieu de prendre en considération d’autres proches parents, en particulier lorsqu’ils sont handicapés ou ont, pour un autre motif, besoin de l’aide d’une personne
-vivant en Suisse.
+Il y a lieu de prendre en considération d’autres proches parents, en particulier
+lorsqu’ils sont handicapés ou ont, pour un autre motif, besoin de l’aide d’une personne vivant en Suisse.
+
+11
+
+142.311
+
 Art. 39
+
+Droit de cité. Etablissement. Séjour
 
 Regroupement familial concernant les réfugiés admis
 à titre provisoire
@@ -727,11 +750,6 @@ c.
 le comportement général et les actes de ce dernier permettent de présumer
 qu’il n’est pas disposé ou apte à s’intégrer dans le système en vigueur en
 Suisse.
-11
-
-142.311
-
-Droit de cité. Etablissement. Séjour
 
 3 Une fois entrés en Suisse, les membres de la famille sont reconnus comme réfugiés.
 
@@ -762,10 +780,17 @@ Réglementation des conditions de résidence
 
 1 Les conditions de résidence d’une personne qui a obtenu l’asile en Suisse sont réglementées par le canton auquel cette personne a, une fois entrée en Suisse, été attribuée en tant que requérant d’asile. Si, au cours de la procédure d’asile, ladite personne a, conformément à l’art. 22, al. 2, été attribuée par l’office fédéral à un autre
 canton, la compétence en la matière revient à ce dernier.
+
+12
+
+142.311
+
+O 1 sur l’asile
+
 2 Un refus d’autorisation d’établissement n’intervient que s’il apparaît approprié au
 
 regard de l’ensemble des circonstances. Les al. 2 et 3 de l’art. 16 du règlement du 1er
-mars 1949 de la loi fédérale sur le séjour et l’établissement des étrangers10
+mars 1949 de la loi fédérale sur le séjour et l’établissement des étrangers12
 s’appliquent par analogie.
 Art. 42
 
@@ -774,21 +799,7 @@ pour les professions médicales
 (art. 62)
 
 L’admission des réfugiés aux examens fédéraux pour les professions médicales est
-régie par l’ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales11 et par l’ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales12.
-
-10
-11
-12
-
-12
-
-RS 142.201
-RS 811.112.1
-RS 811.112.16
-
-142.311
-
-O 1 sur l’asile
+régie par l’ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales13 et par l’ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales14.
 
 Section 3: Fin de l’asile
 Art. 43
@@ -805,6 +816,20 @@ Art. 44
 Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection provisoire conformément à l’art. 68, al. 1, ou 69, al. 2, de la loi sont réparties entre les
 cantons selon la clé de répartition figurant à l’art. 21, al. 1. La répartition de ces personnes et celle des requérants d’asile sont effectuées séparément. L’attribution, ainsi
 que tout changement de canton sont régis par l’art. 22, applicable par analogie.
+
+12
+13
+14
+
+RS 142.201
+RS 811.112.1
+RS 811.112.16
+
+13
+
+142.311
+
+Droit de cité. Etablissement. Séjour
 
 Section 2: Statut
 Art. 45
@@ -823,20 +848,13 @@ de ce document.
 
 non ou lorsque ses conditions de résidence sont réglementées par la police des
 étrangers.
-
-13
-
-142.311
-
 Art. 46
-
-Droit de cité. Etablissement. Séjour
 
 Autorisation de séjour
 (art. 74, al. 2)
 
 1 Les personnes à protéger titulaires d’une autorisation de séjour conformément à
-l’art. 5 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers13 obtiennent un livret B, délivré pour une durée maximale d’un an. Sous réserve
+l’art. 5 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers15 obtiennent un livret B, délivré pour une durée maximale d’un an. Sous réserve
 de l’al. 2, le canton de séjour prolonge la validité de ce document, en règle générale,
 pour une durée maximale d’un an à chaque fois.
 2 L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire.
@@ -858,6 +876,17 @@ provisoire
 (art. 35 et 76, al. 2,)
 
 Le droit d’être entendu est exercé, en règle générale, par écrit.
+
+15
+
+14
+
+RS 142.20
+
+142.311
+
+O 1 sur l’asile
+
 Art. 49
 
 Classement des demandes en suspens de reconnaissance de la qualité
@@ -879,17 +908,6 @@ Séjour dans l’Etat d’origine ou de provenance
 (art. 78, al. 1, let. c)
 
 Le terme «longtemps» signifie, en règle générale, quinze jours.
-
-13
-
-14
-
-RS 142.20
-
-142.311
-
-O 1 sur l’asile
-
 Art. 52
 
 Renonciation à l’audition en cas de révocation de la protection
@@ -910,12 +928,23 @@ relevant de la politique en matière d’asile et de réfugiés, ainsi que de la
 matière d’asile. Elle peut également traiter d’autres questions touchant à ces domaines si la majorité des membres présents le décide.
 2 La commission se compose du président et de 19 autres membres au maximum. Le
 choix des membres et la composition de la commission sont régis par les art. 8 à 10
-de l’ordonnance du 3 juin 1996 sur les commissions14.
+de l’ordonnance du 3 juin 1996 sur les commissions16.
 3 Le directeur de l’office fédéral en assume la présidence; le secrétariat est assuré par
 l’office fédéral.
 4 La commission est convoquée par le président au minimum deux fois par an. Elle
 
 se réunit également si huit membres au moins le demandent.
+
+16
+
+RS 172.31
+
+15
+
+142.311
+
+Droit de cité. Etablissement. Séjour
+
 5 La commission adresse au département des rapports sur ses délibérations et lui
 
 soumet ses recommandations. Le département décide de la publication des rapports
@@ -929,21 +958,8 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée15.
-
-14
-15
-
-RS 172.31
-[RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-
-15
-
-142.311
-
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée17.
 Art. 55
-
-Droit de cité. Etablissement. Séjour
 
 Disposition transitoire
 
@@ -957,13 +973,15 @@ Entrée en vigueur
 1999.
 2 L’art. 21 entre en vigueur le 1er janvier 2000.
 
-Dispositions finales de la modification du 13 décembre 199916
+Dispositions finales de la modification du 13 décembre 199918
 En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
 8,6 % des requérants d’asile qui sont enregistrés dans les centres d’enregistrement
 ou dans les aéroports suisses.
 
-16
+17
+18
 
 16
 
+[RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 RO 2000 64
