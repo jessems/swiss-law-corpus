@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/485_485_485"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre l997 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20010415-it-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20011201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 9 dicembre 1997 (Stato 3 aprile 2001)
+del 9 dicembre 1997 (Stato 4 dicembre 2001)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC),
@@ -58,8 +58,7 @@ la marca, il tipo e il nome del fabbricante;
 
 c.
 
-la procedura di valutazione della conformità seguita (art. 3a OIT), come
-pure, se del caso, il numero d’identificazione dell’organismo di valutazione
+la procedura di valutazione della conformità seguita (art. 3a OIT), come pure, se del caso, il numero d’identificazione dell’organismo di valutazione
 della conformità (art. 26 cpv. 2 OIT);
 
 d.
@@ -356,6 +355,9 @@ relative agli impianti di radiocomunicazione marittimi destinati ad essere insta
 di partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) e non
 sottoposte alla direttiva 96/98/CE24 del
 Consiglio sull’equipaggiamento marittimo.
+PTA 03 Prescrizioni tecniche ed amministrative
+relative agli impianti di ricerca in valanga (ARVA) che operano sulla frequenza
+di 457 kHz.
 
 *
 
@@ -371,14 +373,14 @@ fondamentale(i) applicabile(i)
 Impianti di radiocomunicazione per
 le vie di navigazione interna / Art. 3
 cpv. 3 lett. e OIT
-Impianti di radiocomunicazione marittimi destinati ad essere installati su
-navi marittime / Art. 3 cpv. 3 lett. e
-OIT
+Impianti di radiocomunicazione marittimi destinati ad essere installati su navi marittime / Art. 3 cpv. 3 lett. e OIT
+
+Impianti di ricerca in valanga/
+Art. 3 cpv. 3 lett. e OIT
 
 Il testo delle prescrizioni tecniche non è pubblicato nella RU. È ottenibile presso il Centro
-svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008
-Zurigo, o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 mar. 2001(RU 2001 968).
+svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo, o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 mar. 2001(RU 2001 968). Aggiornato dal n. I dell'O dell'UFCOM del 7 nov. 2001 (RU 2001 2881).
 GU n. L46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
 
@@ -397,30 +399,30 @@ Titolo del documento
 Parola chiave
 
 R0001
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
-gamma delle frequenze di 27 MHz (FM / 4 W)
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma
+delle frequenze di 27 MHz (FM/4 W)
 
 CB 27 MHz FM
 
 R0002
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
-gamma delle frequenze di 27 MHz (AM 1W / SSB
-4W)
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma delle frequenze di 27 MHz (AM 1W / SSB 4W)
 
 CB 27 MHz AM
 
 R0003
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con un raccordo alta frequenza interno o
-esterno, che operano nella gamma delle frequenze da
-30 MHz a 1000 MHz e principalmente destinati alla
-trasmissione analogica della parola
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con un raccordo alta frequenza interno o esterno, che operano nella gamma delle frequenze da 30
+MHz a 1000 MHz e principalmente destinati alla trasmissione analogica della parola
 
 PMR
 
 R0006
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione a bassa portata, destinati
 alla trasmissione di dati o della parola, che operano
@@ -465,7 +467,8 @@ Il testo delle prescrizioni tecniche non è pubblicato nella RU. Esso è ottenib
 Centro svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008
 Zurigo, o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
 Introdotto dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077). Aggiornato dal
-n. II dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
+n. II dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017), e dal n. I dell'O dell'UFCOM
+del 7 nov. 2001 (RU 2001 2881). .
 
 7
 
@@ -480,14 +483,15 @@ Titolo del documento
 Parola chiave
 
 R0016
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione a fasce hertziane che
 operano con pochi canali nella gamma delle frequenze
-di 1,5 GHz
+di 1,4 GHz
 
 Impianto a fasce
 hertziane a
-1,5 GHz
+1,4 GHz
 
 R0017
 
@@ -506,6 +510,7 @@ Prescrizioni tecniche relative all’interfaccia degli impianti di radiolocalizz
 Valanghe
 
 R0019
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione a bassa portata, destinati
 alla trasmissione di dati o della parola e che operano
@@ -526,10 +531,7 @@ On-site pager
 
 R0023
 
-Prescrizioni tecniche relative all’interfaccia dei ricevitori di chiamata dei servizi terrestri mobili che operano nella gamma delle frequenze da 30 MHz a 1000
-MHz
-
-TELEPAGE
+abrogate
 
 R0024
 
@@ -547,6 +549,7 @@ hertziane a
 10 GHz
 
 R0027
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia aerea dei
 telefoni senza filo CT1+
@@ -554,6 +557,7 @@ telefoni senza filo CT1+
 CT1+
 
 R0028
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia aerea dei
 telefoni senza filo CT2
@@ -561,13 +565,13 @@ telefoni senza filo CT2
 CT2
 
 R0029
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con antenna integrata, che operano nella
-gamma delle frequenze da 30 MHz a 1000 MHz e
-principalmente destinati alla trasmissione analogica
-della parola
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con antenna integrata, che operano nella gamma delle frequenze da 30 MHz a 1000 MHz e principalmente destinati alla trasmissione analogica della
+parola
 
 PMR
+PMR 446
 
 R0030
 
@@ -575,6 +579,12 @@ Prescrizioni tecniche relative all’interfaccia degli impianti audio a larga ba
 
 Audio a larga
 banda
+
+R0031
+
+Prescrizioni tecniche relative all’interfaccia degli impianti al suolo del servizio di radionavigazione aero-
+
+ILS, VOR
 
 8
 
@@ -588,13 +598,9 @@ Titolo del documento
 
 Parola chiave
 
-R0031
-
-Prescrizioni tecniche relative all’interfaccia degli impianti al suolo del servizio di radionavigazione aeronautico
-
-ILS, VOR
-
+nautico
 R0032
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia dei microfoni senza filo che operano nella gamma delle frequenze da 25 MHz a 3 GHz
 
@@ -602,6 +608,7 @@ Microfono senza
 filo
 
 R0033
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione a bassa portata che operano nella gamma delle frequenze da 1 GHz a 25 GHz
 
@@ -625,14 +632,14 @@ Radiodiffusione
 VHF, FM
 
 R0041
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione a fasce hertziane che
-operano nella gamma delle frequenze di 4 / 6,2 / 10
-GHz
+operano nella gamma delle frequenze di 4/6,2 GHz
 
 Impianto a fasce
-hertziane a 4 /
-6,2 / 10 GHz
+hertziane a
+4/6,2 GHz
 
 R0042
 
@@ -688,6 +695,14 @@ Prescrizioni tecniche relative all’interfaccia dei ripetitori di televisione a
 
 TV analogica
 
+R0050
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri di comunicazione via satellite a
+bassa velocità di trasmissione dati tramite i satelliti
+LEO, che operano su frequenze inferiori a 1 GHz
+
+Pager satellite
+
 9
 
 784.101.21
@@ -699,14 +714,6 @@ Numero
 Titolo del documento
 
 Parola chiave
-
-R0050
-
-Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri di comunicazione via satellite a
-bassa velocità di trasmissione dati tramite i satelliti
-LEO, che operano su frequenze inferiori a 1 GHz
-
-Pager satellite
 
 R0051
 
@@ -729,6 +736,7 @@ DAB-T
 DAB
 
 R0054
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia delle reti
 locali d’imprese senza filo (RLAN) che operano nella
@@ -738,8 +746,7 @@ RLAN
 
 R0055
 
-Prescrizioni tecniche relative all’interfaccia di
-ripetitori per radiocomunicazioni professionali
+Prescrizioni tecniche relative all’interfaccia di ripetitori per radiocomunicazioni professionali
 
 PMR
 
@@ -773,11 +780,11 @@ Segnalatore di
 distanza
 
 R0061
+Ed. 2
 
 Prescrizioni tecniche concernenti l’interfaccia per le
 reti locali senza filo d’impresa (RLANs) che operano
-a 5 e 17 GHz in modulazione a largo spettro per i
-sistemi di dati a banda larga.
+a 5 e 17 GHz.
 
 RLAN
 5 / 17 GHz
@@ -785,27 +792,10 @@ HIPERLAN
 
 R0062
 
-Prescrizioni tecniche concernenti l’interfaccia degli
-impianti con accesso TETRA che operano in una
-banda di frequenze superiore a 400 MHz per servizi
-pubblici e privati a scopo professionale.
-
-TETRA
-civile
-
-10
-
-784.101.21
-
-Impianti di telecomunicazione - O dell’UFCOM
-
-Numero
-
-Titolo del documento
-
-Parola chiave
+abrogate
 
 R0063
+Ed. 2
 
 Prescrizioni tecniche concernenti l’interfaccia
 d’impianti per radioamatori disponibili in commercio.
@@ -820,26 +810,72 @@ d’informazione stradale.
 
 RTTT
 
+10
+
+784.101.21
+
+Impianti di telecomunicazione - O dell’UFCOM
+
+Numero
+
+Titolo del documento
+
+Parola chiave
+
+R0065
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni MES
+mobili terrestri MES(Mobile Earth Stations) per reti di S-PCN
+comunicazione personali via satellite (S-PCN), comprese
+le stazioni terrestri portatili per S-PCN in orbita geostazionaria, che operano nelle gamme delle frequenze
+1.5/1.6 GHz nell’ambito dei servizi mobili via satellite
+(MSS)
+
+R0066
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni SUT
+terminali di radiocomunicazione via satellite (satellite user terminals-SUT) in orbita geostazionaria nelle gamme
+delle frequenze da 19.7 GHz a 20.2 GHz (Downlink) e da
+29.5 GHz a 30 GHz (Uplink)
+
+R0067
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni SUT
+terminali di radiocomunicazione via satellite (satellite user terminals-SUT) in orbita geostazionaria nelle gamme
+delle frequenze da 27.5 GHz a 29.5 GHz
+
+R0068
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni SIT/SUT
+satellite per servizi interattivi (satellite interactive terminals-SIT) e delle stazioni terminali di radiocomunicazione via satellite (satellite user terminals-SUT) in orbita
+geostazionaria nelle gamme delle frequenze da 29.5 GHz
+a 30 GHz
+
+R0069
+
+Prescrizioni tecniche relative all’interfaccia degli imVDL-2
+pianti di radiocomunicazione di sicurezza aerea, che ope- VDL-4
+rano nella gamme delle frequenze da 118 MHz a 137
+MHz per la radiocomunicazione di dati (VHF Data Link
+Mode 2 e 4)
+
 R0703
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
-gamma delle frequenze di 406,025 MHz per «Emergency Position Indicating Radio Beacons (EPIRBs)»
-
-EPIRB
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma delle frequenze da 406.0 MHz a 406.1 MHz per
+"Emergency Position Indicating Radio Beacons
+(EPIRBs)"
 
 R0704
 
-Prescrizioni tecniche relative all’interfaccia
-dei transponder 9 GHz per i servizi marittimi
-
-SART
+abrogate
 
 R0705
+Ed. 2
 
 Prescrizioni tecniche relative all’interfaccia degli apparecchi di radiocomunicazione, che operano nella
-gamma delle frequenze di 121,5 MHz e 243 MHz per
-le «Emergency Position Indicating Radio Beacons
-(EPIRBs)»
+frequenza 121.5 MHz o nelle frequenze 121.5 MHz e
+243 MHz per le „Emergency Position Indicating Radio Beacons (EPIRBs)“
 
 EPIRB
 
@@ -852,63 +888,9 @@ Video trasmissione
 
 R0719
 
-Prescrizioni tecniche relative all’interfaccia degli impianti a fasce hertziane nella gamma delle frequenze di
-1,5 GHz
+abrogate
 
-Impianto a fasce
-hertziane a
-1,5 GHz
-
-R0720
-
-Prescrizioni tecniche relative all’interfaccia degli impianti a fasce hertziane nella gamma delle frequenze di
-58 GHz
-
-Impianto a fasce
-hertziane a
-58 GHz
-
-R0722
-
-Prescrizioni tecniche relative all’interfaccia degli impianti a fasce hertziane nella gamma delle frequenze di
-7 GHz
-
-Impianto a fasce
-hertziane a
-7 GHz
-
-R0726
-
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiotelefonia del servizio mobile marittimo
-che operano sulle onde medie e corte
-
-Radio marittima
-OM/OC
-
-R0727
-
-Prescrizioni tecniche relative all’interfaccia dei
-«repeater» che operano sulle reti hertziane nella
-gamma delle frequenze di 1,5 GHz
-
-Impianto a fasce
-hertziane a
-1,5 GHz
-
-R0728
-
-Prescrizioni tecniche relative all’interfaccia delle stazioni di base GSM
-
-GSM
-
-R0729
-
-Prescrizioni tecniche relative all’interfaccia delle stazioni terrestri del servizio mobile aeronautico, utilizzate nella gamma delle frequenze VHF (118 MHz 137 MHz) con una modulazione d’ampiezza e una
-spaziatura tra i canali di 8,33 kHz
-
-Aeronautica
-NAV/COM
-(AM)
+EPIRB
 
 11
 
@@ -922,6 +904,44 @@ Titolo del documento
 
 Parola chiave
 
+R0720
+
+Prescrizioni tecniche relative all’interfaccia degli impianti a fasce hertziane nella gamma delle frequenze di
+58 GHz
+
+Impianto a fasce
+hertziane a
+58 GHz
+
+R0722
+
+abrogate
+
+R0726
+
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiotelefonia del servizio mobile marittimo
+che operano sulle onde medie e corte
+
+R0727
+
+abrogate
+
+Radio marittima
+OM/OC
+
+R0728
+
+abrogate
+
+R0729
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni terrestri del servizio mobile aeronautico, utilizzate nella gamma delle frequenze VHF (118 MHz 137 MHz) con una modulazione d’ampiezza e una
+spaziatura tra i canali di 8,33 kHz
+
+Aeronautica
+NAV/COM
+(AM)
+
 R1006
 
 Prescrizioni tecniche relative all’interfaccia aerea degli impianti di telecomunicazione per il sistema digitale europeo di telecomunicazioni senza filo (DECT)
@@ -931,10 +951,7 @@ DECT
 
 R1007
 
-Prescrizioni tecniche relative all’interfaccia dei ricevitori destinati al sistema pubblico paneuropeo di radioavviso terrestre ERMES (European Radio Message
-System) (2a edizione)
-
-ERMES
+abrogate
 
 R1019
 
@@ -946,10 +963,7 @@ fase 2
 
 R1023
 
-Prescrizioni tecniche relative all’interfaccia del
-sistema di telecomunicazione tra aeromobili e rete terrestre (TFTS)
-
-TFTS
+abrogate
 
 R1026
 
@@ -982,11 +996,23 @@ R1030
 
 Prescrizioni tecniche relative all’interfaccia delle stazioni terrestri trasportabili per la ritrasmissione
 d’informazioni via satellite SNG TES (Satellite News
-Gathering Transportable Earth Stations), che operano
-nelle gamme delle frequenze 11-12/13-14 GH
 
 SNG
 
+12
+
+Impianti di telecomunicazione - O dell’UFCOM
+
+Numero
+
+Titolo del documento
+
+784.101.21
+
+Parola chiave
+
+Gathering Transportable Earth Stations), che operano
+nelle gamme delle frequenze 11-12/13-14 GH
 R1031
 
 Prescrizioni tecniche relative all’interfaccia delle stazioni mobili destinate ad essere utilizzate con le reti
@@ -998,23 +1024,12 @@ GSM1800
 Fase 2
 
 R1035
+Ed. 2
 
-Prescrizioni tecniche relative all’interfaccia delle apparecchiature TETRA utilizzate per accedere ai servizi
-d’emergenza
+Prescrizioni tecniche relative all’interfaccia delle apparecchiature TETRA Voce più Dati (V+D) o operate
+in modo diretto (DMO)
 
 TETRA
-
-12
-
-Impianti di telecomunicazione - O dell’UFCOM
-
-784.101.21
-
-Numero
-
-Titolo del documento
-
-Parola chiave
 
 R1041
 

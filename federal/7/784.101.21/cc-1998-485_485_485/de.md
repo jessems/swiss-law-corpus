@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/485_485_485"
 title: "Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 1997 über Fernmeldeanlagen"
 lang: "de"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20010415-de-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20011201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20011201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 9. Dezember 1997 (Stand am 3. April 2001)
+vom 9. Dezember 1997 (Stand am 4. Dezember 2001)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -182,25 +182,30 @@ Identifikationsnummer
 
 Für die Identifikationsnummer der verantwortlichen Konformitätsbewertungs- oder
 Zulassungsstelle wird folgende Darstellung benutzt:
-a. für die Zulassung:
+a.
+
+für die Zulassung:
 BAKOM yy.iiii.A.B.
-b.10 für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfun-
 
-c.
-
-gen (Anhang III FAV), sofern die wesentlichen Funktestreihen von der
+b.10 für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen (Anhang III FAV), sofern die wesentlichen Funktestreihen von der
 Stelle gewählt worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für das Verfahren umfassende Qualitätssicherung (Anhang V FAV):
 1. für das Bundesamt:
 BAKOM X
 2. für die anderen Konformitätsbewertungsstellen:
 SAS-aaaa X
+c.
+
 ...11
 
 2
 
 In den in Absatz 1 aufgeführten Darstellungen haben die Ziffern und Buchstaben
 folgende Bedeutung:12
-a. SAS-aaaa: die durch die schweizerische Akkreditierungsstelle zugeteilte Akkreditierungsnummer;
+a.
+
+SAS-aaaa: die durch die schweizerische Akkreditierungsstelle zugeteilte
+Akkreditierungsnummer;
+
 b.13 yy.: die beiden letzten Ziffern des Jahres, in dem die Bescheinigung für die
 Zulassung durch die Konformitätsbewertungsstelle ausgestellt wurde (Abs. 1
 Bst. a);
@@ -214,7 +219,6 @@ Diensten angeschlossen werden kann (Abs. 1 Bst. a), oder
 f.17 X:
 1. III im Falle des Verfahrens interne Fertigungskontrolle und spezifische
 Geräteprüfungen (Abs. 1 Bst. b),
-
 10
 11
 12
@@ -379,6 +383,8 @@ die Ausrüstung von nicht dem SOLASÜbereinkommen unterliegenden Seeschiffen
 zwecks Teilnahme am weltweiten Seenotund Sicherheitsfunksystem (GMDSS)
 bestimmt sind und nicht unter die Richtlinie
 96/98/EG24 des Rates über Schiffsausrüstung fallen.
+PTA 03 Technische und administrative Anforderungen betreffend Lawinenverschüttetensuchgeräten mit einer Betriebsfrequenz von 457
+kHz.
 
 *
 
@@ -394,11 +400,15 @@ Anfordeung(en)
 Funkanlagen für die Binnenschifffahrt/Art. 3 Abs. 3 Bst. e FAV
 Funkanlagen für die Hochseeschifffahrt/Art. 3, Abs. 3, Bst. e FAV
 
+Lawinenverschüttetensuchgeräten/
+Art. 3 Abs. 3 Bst. e FAV
+
 Der Text der technischen Anforderungen wird in der AS nicht veröffentlicht. Er kann
 beim Schweizerischen Informationszentrum für technische Regeln (Switec),
 Mühlebachstrasse 54, 8008 Zürich, oder bei Protelecom, Laupenstrasse 18a, 3001 Bern,
 bezogen werden.
-Fassung gemäss Ziff. I der V des BAKOM vom 20. März 2001 (AS 2001 968)
+Fassung gemäss Ziff. I der V des BAKOM vom 20. März 2001 (AS 2001 968). Bereinigt
+gemäss Ziff. I der V des BAKOM vom 7. Nov. 2001 (AS 2001 2881).
 Abl. Nr. L 46 vom 17. Februar 1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
@@ -417,26 +427,25 @@ Titel der technischen Anforderung
 
 Stichwort
 
-R0001 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen im 27-MHz-Frequenzbereich (FM/4 W).
+R0001 Technische Schnittstellen-Anforderungen für SprechfunkEd. 2 anlagen im 27-MHz-Frequenzbereich (FM/4 W).
 
 CB 27 MHz
 FM
 
-R0002 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen im 27-MHz-Frequenzbereich (AM 1W/SSB 4W).
+R0002 Technische Schnittstellen-Anforderungen für SprechfunkEd. 2 anlagen im 27-MHz-Frequenzbereich (AM 1W/SSB 4W).
 
 CB 27 MHz
 AM
 
-R0003 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen des beweglichen Landfunkdienstes im Frequenzbereich 30 MHz bis 1000 MHz, mit einem internen oder
+R0003 Technische Schnittstellen-Anforderungen für SprechfunkEd. 2 anlagen des beweglichen Landfunkdienstes im Frequenzbereich 30 MHz bis 1000 MHz, mit einem internen oder
 externen HF-Stecker primär für analoge Sprachübertragung.
 
 PMR
 
 R0006 Technische Schnittstellen-Anforderungen für Funkanlagen
-mit geringer Reichweite, die im Frequenzbereich 9 kHz
+Ed. 2 mit geringer Reichweite, die im Frequenzbereich 9 kHz
 bis 25 MHz (elektromagnetisch) und 9 kHz bis 30 MHz
-(induktiv) auf Sammelfrequenzen betrieben und für
-Daten- oder Sprachübertragung eingesetzt werden.
+(induktiv) auf Sammelfrequenzen betrieben und für Daten- oder Sprachübertragung eingesetzt werden.
 
 SRD 9kHz–25
 /30MHz
@@ -458,10 +467,10 @@ R0015 Technische Schnittstellen-Anforderungen für Datenfunkanlagen des beweglic
 
 PMR Data
 
-R0016 Technische Schnittstellen-Anforderungen für Richtfunkanlagen kleiner Kanalzahl im 1,5-GHz-Frequenzbereich.
+R0016 Technische Schnittstellen-Anforderungen für RichtfunkEd. 2 anlagen kleiner Kanalzahl im 1,4-GHz-Frequenzbereich.
 
 Richtfunk
-1,5 GHz
+1,4 GHz
 
 R0017 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 23 GHz bis 38 GHz.
 
@@ -477,7 +486,8 @@ beim Schweizerischen Informationszentrum für technische Regeln (Switec),
 Mühlebachstrasse 54, 8008 Zürich, oder bei Protelecom, Laupenstrasse 18a, 3001 Bern,
 bezogen werden.
 Eingefügt durch Ziff. II der V des BAKOM vom 17. April 2000 (AS 2000 1077).
-Bereinigt gemäss Ziff. II der V des BAKOM vom 6. Dez. 2000 (AS 2000 3017).
+Bereinigt gemäss Ziff. II der V des BAKOM vom 6. Dez. 2000 (AS 2000 3017) und
+Ziff. I der V des BAKOM vom 7. Nov. 2001 (AS 2001 2881).
 
 7
 
@@ -496,7 +506,7 @@ R0018 Technische Schnittstellen-Anforderungen für Funkanlagen zur Ortung von La
 Lawinensuchgeräte
 
 R0019 Technische Schnittstellen-Anforderungen für Funkanlagen
-mit geringer Reichweite, die im Frequenzbereich 25 MHz
+Ed. 2 mit geringer Reichweite, die im Frequenzbereich 25 MHz
 bis 1000 MHz auf Sammelfrequenzen betrieben und für
 Daten- oder Sprachübertragung eingesetzt werden.
 
@@ -509,12 +519,7 @@ bis 470 MHz (HF-Personensuchanlagen) auf Sammelfrequenzen betrieben werden.
 
 On-Site-Pager
 
-R0023 Technische Schnittstellen-Anforderungen für Rufempfänger des beweglichen Landfunkdienstes, die im
-Frequenzbereich 30 MHz bis 1000 MHz betrieben
-werden.
-
-TELEPAGE
-
+R0023 aufgehoben
 R0024 Technische Schnittstellen-Anforderungen für ERMESBasisstationen, die im European Radio Message System
 btrieben werden.
 
@@ -525,18 +530,19 @@ R0026 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzb
 Richtfunk
 10 GHz
 
-R0027 Technische Schnittstellen-Anforderungen für die Luftschnittstelle von schnurlosen Telefonen CT1+.
+R0027 Technische Schnittstellen-Anforderungen für die LuftEd. 2 schnittstelle von schnurlosen Telefonen CT1+.
 
 CT1+
 
-R0028 Technische Schnittstellen-Anforderungen für die Luftschnittstelle von schnurlosen Telefonen CT2.
+R0028 Technische Schnittstellen-Anforderungen für die LuftEd. 2 schnittstelle von schnurlosen Telefonen CT2.
 
 CT2
 
-R0029 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen mit integrierter Antenne des beweglichen Landfunkdienstes im Frequenzbereich 30 MHz bis 1000 MHz,
+R0029 Technische Schnittstellen-Anforderungen für SprechfunkEd. 2 anlagen mit integrierter Antenne des beweglichen Landfunkdienstes im Frequenzbereich 30 MHz bis 1000 MHz,
 primär für analoge Sprachübertragung.
 
 PMR
+PMR 446
 
 R0030 Technische Schnittstellen-Anforderungen für BreitbandAudioanlagen.
 
@@ -547,14 +553,14 @@ R0031 Technische Schnittstellen-Anforderungen für Bodenfunkstellen des Flugnavi
 ILS, VOR
 
 R0032 Technische Schnittstellen-Anforderungen für drahtlose
-Mikrofonanlagen, die im Frequenzbereich 25 MHz bis
+Ed. 2 Mikrofonanlagen, die im Frequenzbereich 25 MHz bis
 3 GHz betrieben werden.
 
 Drahtlose
 Mikrofone
 
 R0033 Technische Schnittstellen-Anforderungen für Funkanlagen
-mit geringer Reichweite, die im Frequenzbereich 1 GHz
+Ed. 2 mit geringer Reichweite, die im Frequenzbereich 1 GHz
 bis 25 GHz betrieben werden.
 
 SRD
@@ -565,6 +571,10 @@ Repeater (Phase 2 und 2+).
 
 GSM 900 &
 1800
+
+R0038 Technische Schnittstellen-Anforderungen für Rundfunksender im VHF-Band, frequenzmoduliert.
+
+Rundfunksender VHF, FM
 
 8
 
@@ -578,15 +588,10 @@ Titel der technischen Anforderung
 
 Stichwort
 
-R0038 Technische Schnittstellen-Anforderungen für Rundfunksender im VHF-Band, frequenzmoduliert.
-
-Rundfunksender VHF, FM
-
-R0041 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 4/6,2/10 GHz.
+R0041 Technische Schnittstellen-Anforderungen für RichtfunkEd. 2 anlagen im Frequenzbereich 4/6,2 GHz.
 
 Richtfunk
-4/6,2/
-10 GHz
+4/6,2 GHz
 
 R0042 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen des beweglichen Seefunkdienstes im VHF-Band.
 
@@ -646,7 +651,7 @@ terrestrischen digitalen Tonrundfunks (T-DAB).
 DAB
 
 R0054 Technische Schnittstellen-Anforderungen für drahtlose
-lokale Netzwerke (RLANs), die im Frequenzbereich
+Ed. 2 lokale Netzwerke (RLANs), die im Frequenzbereich
 2,4 GHz mit Spreizbandmodulation für breitbandige
 Datensysteme betrieben werden.
 
@@ -655,6 +660,14 @@ RLAN
 R0055 Technische Schnittstellen-Anforderungen für Betriebsfunk-Repeater (PMR).
 
 PMR
+
+R0056 Technische Schnittstellen-Anforderungen für Punkt-zuMulti-Punkt-Analog-Verbindungen im 42-GHz-Frequenzband (MVDS).
+
+MVDS
+
+R0057 Technische Schnittstellen-Anforderungen für Punkt-zuMulti-Punkt-Richtfunkanlagen im Frequenzband 26 GHz.
+
+WLL
 
 9
 
@@ -668,14 +681,6 @@ Stichwort
 
 Titel der technischen Anforderung
 
-R0056 Technische Schnittstellen-Anforderungen für Punkt-zuMulti-Punkt-Analog-Verbindungen im 42-GHz-Frequenzband (MVDS).
-
-MVDS
-
-R0057 Technische Schnittstellen-Anforderungen für Punkt-zuMulti-Punkt-Richtfunkanlagen im Frequenzband 26 GHz.
-
-WLL
-
 R0058 Technische Schnittstellen-Anforderungen für Punkt-zuMulti-Punkt-Richtfunkanlagen im Frequenzband 3,4 GHz.
 
 WLL
@@ -685,7 +690,7 @@ R0059 Technische Schnittstellen-Anforderungen für RadarAbstands-Warngerät im F
 AbstandsWarngerät
 
 R0061 Technische Schnittstellen-Anforderungen für drahtlose
-lokale Netzwerke (RLANs), die im Frequenzbereich 5 und
+Ed. 2 lokale Netzwerke (RLANs), die im Frequenzbereich 5 und
 17 GHz mit Spreizbandmodulation für breitbandige
 Datensysteme betrieben werden.
 
@@ -693,15 +698,9 @@ RLAN
 5/17 GHz
 HIPERLAN
 
-R0062 Technische Schnittstellen-Anforderungen für digitale
-Bündelfunkanlagen (TETRA) im Frequenzbereich über
-400 MHz für öffentlichen und privaten Betriebsfunk.
-
-TETRA
-zivil
-
+R0062 aufgehoben
 R0063 Technische Schnittstellen-Anforderungen für im Handel
-erhältliche Amateurfunkanlagen.
+Ed. 2 erhältliche Amateurfunkanlagen.
 
 Amateur
 
@@ -711,43 +710,37 @@ Fahrzeug-Identifikation.
 
 RTTT
 
-R0703 Technische Schnittstellen-Anforderungen für Emergency
-Position Indicating Radio Beacons (EPIRBs), die auf
-406,025 MHz betrieben werden.
+R0065 Technische Schnittstellen-Anforderungen für terrestrische
+Mobilfunkanlagen (MES), einschliesslich Handfunkgeräten in satellitengestützten persönlichen Kommunikationsnetzen (S-PCN) im geostationäre Umlaufbahn, die über
+den mobilen Satellitenfunkdienst (MSS) im Frequenzbändern 1.5/1.6 GHz
 
-EPIRB
+MES
+S-PCN
 
-R0704 Technische Schnittstellen-Anforderungen für 9 GHzRadar-Transponder (SARTs), die im Seefunkdienst
-eingesetzt werden.
+R0066 Technische Schnittstellen-Anforderungen für Satellitenendfunkgeräten (satellite user terminals-SUT) in geostationäre Umlaufbahn im Frequenzbänder von 19.7 GHz bis
+20.2 GHz (Downlink) und von 29.5 GHz bis 30 GHz
+(Uplink)
 
-SART
+SUT
 
-R0705 Technische Schnittstellen-Anforderungen für Emergency
-Position Indicating Radio Beacons (EPIRBs), die auf
-121,5 MHz und 243 MHz betrieben werden.
+R0067 Technische Schnittstellen-Anforderungen für Satellitenendfunkgeräten (satellite user terminals-SUT) in geostationäre Umlaufbahn im Frequenzbänder von 27.5 GHz bis
+29.5 GHz
 
-EPIRB
+SUT
 
-R0718 Technische Schnittstellen-Anforderungen für tragbare und
-mobile Video-Übertragungseinrichtungen, die für
-Reportageverbindungen eingesetzt werden.
+R0068 Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen für interaktiven Dienste (satellite intercative
+terminals-SIT) und Satellitenendfunkgeräten (satellite user
+terminals-SUT) in geostationäre Umlaufbahn im Frequenzbänder von 29.5 GHz bis 30 GHz
 
-Videoübertragung
+SIT/SUT
 
-R0719 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 1,5 GHz.
+R0069 Technische Schnittstellen-Anforderungen für Funkanlagen
+der Flugsicherung im Frequenzbereich 118 MHz bis 137
+MHz mit Datenübertragung (VHF Data Link Mode 2
+und 4)
 
-Richtfunk
-1,5 GHz
-
-R0720 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 58 GHz.
-
-Richtfunk
-58 GHz
-
-R0722 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 7 GHz.
-
-Richtfunk
-7 GHz
+VDL-2
+VDL-4
 
 10
 
@@ -757,26 +750,43 @@ Nr.
 
 Titel der technischen Anforderung
 
+R0703 Technische Schnittstellen-Anforderungen für Emergency
+Ed. 2 Position Indicating Radio Beacons (EPIRBs), die im Frequenzbereich 406.0 MHz bis 406.1 MHz betrieben werden
+
 784.101.21
 
 Stichwort
 
+EPIRB
+
+R0704 aufgehoben
+R0705 Technische Schnittstellen-Anforderungen für Emergency
+Ed. 2 Position Indicating Radio Beacons (EPIRBs), die auf den
+Frequenzen 121.5 MHz oder 121.5 MHz und 243 MHz
+betrieben werden.
+
+EPIRB
+
+R0718 Technische Schnittstellen-Anforderungen für tragbare und
+mobile Video-Übertragungseinrichtungen, die für
+Reportageverbindungen eingesetzt werden.
+
+Videoübertragung
+
+R0719 aufgehoben
+R0720 Technische Schnittstellen-Anforderungen für Richtfunkanlagen im Frequenzbereich 58 GHz.
+
+Richtfunk
+58 GHz
+
+R0722 aufgehoben
 R0726 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen des beweglichen Seefunkdienstes, die auf Mittelwellen und Kurzwellen eingesetzt werden.
 
 Seefunk
 OM/OC
 
-R0727 Technische Schnittstellen-Anforderungen für Repeater,
-die in Richtfunkstrecken im Frequenzbereich 1,5 GHz
-eingesetzt werden.
-
-Richtfunk
-1,5 GHz
-
-R0728 Technische Schnittstellen-Anforderungen für GSM-Basisstationen.
-
-GSM
-
+R0727 aufgehoben
+R0728 aufgehoben
 R0729 Technische Schnittstellen-Anforderungen für Bodenfunkstellen des beweglichen Flugfunkdienstes, die im VHFBand (118 MHz bis 137 MHz) mit Amplitudenmodulation
 und dem Kanalraster von 8,33 kHz betrieben werden.
 
@@ -789,23 +799,16 @@ R1006 Technische Schnittstellen-Anforderungen für DECT
 
 DECT
 
-R1007 Technische Schnittstellen-Anforderungen an Empfangsgeräte für das europäische, terrestrische und öffentliche
-Funkrufsystem ERMES (European Radio Message
-System) (2. Ausgabe).
+(AM)
 
-ERMES
-
+R1007 aufgehoben
 R1019 Technische Schnittstellen-Anforderungen für das europaweite, zellulare, terrestrische Digital-Mobilfunknetz,
 Phase 2 (2. Ausgabe).
 
 GSM900
 Phase 2
 
-R1023 Technische Schnittstellen-Anforderungen für das
-terrestrische Flugkommunikationssystem (TFTS).
-
-TFTS
-
+R1023 aufgehoben
 R1026 Technische Schnittstellen-Anforderungen für terrestrische
 bewegliche Satellitenfunkanlagen niedriger Geschwindigkeit (LMES) zum Betrieb in den Frequenzbändern
 1,5/1,6 GHz.
@@ -813,22 +816,9 @@ bewegliche Satellitenfunkanlagen niedriger Geschwindigkeit (LMES) zum Betrieb in
 LMES
 
 R1027 Technische Schnittstellen-Anforderungen für terrestrische
-bewegliche Satellitenfunkanlagen niedriger Geschwindigkeit (LMES) zum Betrieb in den Frequenzbändern 11/12/
-14 GHz.
+bewegliche Satellitenfunkanlagen niedriger Geschwindig-
 
 LMES
-
-R1028 Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen (VSAT) zum Betrieb in den Frequenzbändern 11/12/14 GHz.
-
-VSAT
-
-R1030 Technische Schnittstellen-Anforderungen für portable
-SNG-Funkanlagen (SNG TES) zum Betrieb in den
-Frequenzbändern 11 bis 12/13 bis 14 GHz.
-
-SNG
-
-(AM)
 
 11
 
@@ -842,14 +832,26 @@ Stichwort
 
 Titel der technischen Anforderung
 
+keit (LMES) zum Betrieb in den Frequenzbändern 11/12/
+14 GHz.
+R1028 Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen (VSAT) zum Betrieb in den Frequenzbändern 11/12/14 GHz.
+
+VSAT
+
+R1030 Technische Schnittstellen-Anforderungen für portable
+SNG-Funkanlagen (SNG TES) zum Betrieb in den
+Frequenzbändern 11 bis 12/13 bis 14 GHz.
+
+SNG
+
 R1031 Technische Schnittstellen-Anforderungen für Mobilstationen, die für öffentliche, digitale, zellulare Telekommunikationsnetze der Phase II im GSM-1800-Band
 bestimmt sind (2. Ausgabe).
 
 GSM1800
 Phase 2
 
-R1035 Technische Schnittstellen-Anforderungen für den
-TETRA-Zugang zu Notrufdiensten.
+R1035 Technische Schnittstellen-Anforderungen für TETRAEd. 2 Funkanlagen die mit Sprache und Daten (V+D) oder im
+direct Mode (DMO) betrieben werden..
 
 TETRA
 
