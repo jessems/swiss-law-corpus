@@ -4,423 +4,220 @@ sr: "0.351.934.92"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/356"
 title: "Accordo del 28 ottobre 1996 tra il Consiglio federale svizzero e il Governo della Repubblica francese che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959"
 lang: "it"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/356/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-356-20000501-it-pdf-a.pdf"
-format: "pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/356/20010901/it/xml/fedlex-data-admin-ch-eli-cc-2000-356-20010901-it-xml-2.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.351.934.92
+
+RU **2000**2242; FF **1997** IV 965
+
+Traduzione
 
 Accordo
-tra il Consiglio federale svizzero
-e il Governo della Repubblica francese che completa
-la Convenzione europea di assistenza giudiziaria
-in materia penale del 20 aprile 1959
-Concluso il 28 ottobre 1996
-Approvato dall’Assemblea federale il 10 marzo 19982
-Entrato in vigore mediante scambio di note il 1° maggio 2000
 
-(Stato 19 settembre 2000)
+tra il Consiglio federale svizzero<br>e il Governo della Repubblica francese che completa<br>la Convenzione europea di assistenza giudiziaria<br>in materia penale del 20 aprile 1959
 
-Il Consiglio federale svizzero
-e
-il Governo della Repubblica francese,
-animati dal desiderio di agevolare, nei rapporti fra i due Stati, l’applicazione della
-Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 19593
-(dappresso: Convenzione) e di completarne le disposizioni,
+Concluso il 28 ottobre 1996<br>Approvato dall’Assemblea federale il 10 marzo 1998[^1]<br>Entrato in vigore mediante scambio di note il 1° maggio 2000
+
+(Stato 1° settembre 2001)
+
+Il Consiglio federale svizzero <br>e<br>il Governo della Repubblica francese,
+
+animati dal desiderio di agevolare, nei rapporti fra i due Stati, l’applicazione della Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959[^2] (dappresso: Convenzione) e di completarne le disposizioni,
+
 hanno convenuto quanto segue:
-Art. I
 
-Campo di applicazione
-(Ad art. 1 della Convenzione)
+###### Art. I Campo di applicazione (Ad art. 1 della Convenzione)
 
-1. La Convenzione e il presente Accordo si applicano:
-a)
+<sup>1.</sup>
 
-a procedure per reati il cui perseguimento, al momento della richiesta di assistenza giuridiziaria, incombe a un’autorità giudiziaria o amministrativa in
-uno dei due Stati e a un’autorità amministrativa nell’altro Stato, sempreché,
-nella procedura, si possa adire un tribunale competente in materia penale;
+La Convenzione e il presente Accordo si applicano:
 
-b)
+- a) a procedure per reati il cui perseguimento, al momento della richiesta di assistenza giuridiziaria, incombe a un’autorità giudiziaria o amministrativa in uno dei due Stati e a un’autorità amministrativa nell’altro Stato, sempreché, nella procedura, si possa adire un tribunale competente in materia penale;
+- b) a procedure per reati per i quali, in virtù del diritto vigente in uno dei due Stati, è comminata soltanto la multa, sempreché almeno in uno dei due Stati si possa adire un tribunale competente in materia penale.
 
-a procedure per reati per i quali, in virtù del diritto vigente in uno dei due
-Stati, è comminata soltanto la multa, sempreché almeno in uno dei due Stati
-si possa adire un tribunale competente in materia penale.
+<sup>2.</sup>
 
-2. L’assistenza giudiziaria è inoltre accordata:
-a)
+L’assistenza giudiziaria è inoltre accordata:
 
-per la notificazione di documenti concernenti l’esecuzione di una pena o di
-una misura nonché il pagamento di multe o spese procedurali;
+- a) per la notificazione di documenti concernenti l’esecuzione di una pena o di una misura nonché il pagamento di multe o spese procedurali;
+- b) nelle pratiche concernenti la sospensione condizionale dell’esecuzione di una pena o di una misura, la liberazione condizionale, il differimento dell’inizio di una pena o di una misura o l’interruzione dell’esecuzione;
+- c) in materia di grazia;
+- d) nei procedimenti inerenti a pretese di risarcimento per carcerazione ingiustificata oppure altri svantaggi derivanti da un procedimento penale.
 
-b)
+###### Art. II Motivi di rifiuto (Ad art. 2 della Convenzione)
 
-nelle pratiche concernenti la sospensione condizionale dell’esecuzione di
-una pena o di una misura, la liberazione condizionale, il differimento dell’inizio di una pena o di una misura o l’interruzione dell’esecuzione;
+<sup>1.</sup> L’assistenza giudiziaria è negata se la domanda si riferisce a fatti per i quali, nello Stato richiesto, per motivi di diritto materiale e con decisione cresciuta in giudicato, la persona perseguita è stata definitivamente prosciolta (per la Francia: «acquittée ou relaxée») o condannata, qualora la sanzione eventualmente inflitta sia in fase di esecuzione o sia già stata eseguita.
 
-c)
+<sup>2.</sup> Il numero 1 del presente articolo non si applica quando la procedura, avviata all’estero, non si rivolga unicamente contro la persona perseguita residente nello Stato richiesto o quando il disbrigo della domanda serva a sua discolpa.
 
-in materia di grazia;
+###### Art. III Uso d’informazioni (specialità)
 
-d)
+<sup>1.</sup> Le informazioni ottenute mediante assistenza giudiziaria non possono essere impiegate nello Stato richiedente né per indagini né come mezzi di prova in merito a procedure concernenti un reato per il quale non è ammessa l’assistenza giudiziaria.
 
-nei procedimenti inerenti a pretese di risarcimento per carcerazione ingiustificata oppure altri svantaggi derivanti da un procedimento penale.
+<sup>2.</sup>
 
-RU 2000 2242; FF 1997 IV 965
-1
-Il testo originale è pubblicato sotto lo stesso numero nell'ediz. franc. della presente
-Raccolta.
-2
-RU 2000 2241
-3
-RS 0.351.1
+Le informazioni trasmesse possono essere impiegate nello Stato richiedente, previa comunicazione allo Stato richiesto, per una procedura:
 
-1
+- a) contro la persona oggetto di un procedimento penale per il quale è stata autorizzata l’assistenza giudiziaria, e perseguita a causa di un altro reato per il quale dev’essere accordata l’assistenza giudiziaria;
+- b) contro la persona perseguita per concorso o favoreggiamento in un reato per il quale è stata accordata l’assistenza giudiziaria;
+- c) inerente al risarcimento dei danni in relazione a un procedimento in merito al quale è stata accordata l’assistenza giudiziaria;
+- d) che richiede indagini ulteriori, sempre che per tale procedura sia ammissibile l’assistenza giudiziaria, che le indagini volte a chiarire un reato siano già state eseguite prima della data di presentazione della domanda, giusta il numero 1, e che le informazioni trasmesse non siano usate come mezzi di prova.
 
-0.351.934.92
+###### Art. IV Produzione di mezzi di prova, inserti o documenti (Ad art. 3 della Convenzione)
 
-Art. II
+<sup>1.</sup> La domanda di un’autorità dello Stato richiedente che esiga una perquisizione domiciliare, un sequestro o la produzione di mezzi di prova, inserti o documenti giusta l’articolo I equivale, nello Stato richiesto, a una decisione corrispondente di quest’ultimo.
 
-Assistenza giudiziaria
+<sup>2.</sup> Rimangono invariati i diritti dello Stato richiesto o di terzi su mezzi di prova, inserti o documenti che ai sensi dell’articolo 3 della Convenzione si devono consegnare allo Stato richiedente.
 
-Motivi di rifiuto
-(Ad art. 2 della Convenzione)
+###### Art. V Diritti di pegno fiscali
 
-1. L’assistenza giudiziaria è negata se la domanda si riferisce a fatti per i quali, nello
-Stato richiesto, per motivi di diritto materiale e con decisione cresciuta in giudicato,
-la persona perseguita è stata definitivamente prosciolta (per la Francia: «acquittée ou
-relaxée») o condannata, qualora la sanzione eventualmente inflitta sia in fase di esecuzione o sia già stata eseguita.
-2. Il numero 1 del presente articolo non si applica quando la procedura, avviata
-all’estero, non si rivolga unicamente contro la persona perseguita residente nello
-Stato richiesto o quando il disbrigo della domanda serva a sua discolpa.
-Art. III
+In caso di produzione di oggetti per i quali rinuncia alla restituzione, lo Stato richiesto non fa valere il diritto di pegno doganale o qualsiasi altra garanzia reale secondo le prescrizioni del diritto doganale o fiscale, a meno che il proprietario degli oggetti, leso dal reato, non sia egli stesso debitore della tassa.
 
-Uso d’informazioni (specialità)
+###### Art. VI Consegna di refurtive
 
-1. Le informazioni ottenute mediante assistenza giudiziaria non possono essere impiegate nello Stato richiedente né per indagini né come mezzi di prova in merito a
-procedure concernenti un reato per il quale non è ammessa l’assistenza giudiziaria.
-2. Le informazioni trasmesse possono essere impiegate nello Stato richiedente, previa comunicazione allo Stato richiesto, per una procedura:
-a)
+<sup>1.</sup> Oltre ai mezzi di prova, inserti o documenti menzionati nell’articolo 3 della Convenzione, sono consegnati allo Stato richiedente, ai fini di restituzione alla parte lesa, anche i valori patrimoniali derivanti da un reato nonché i loro prodotti, sempreché il diritto dello Stato richiesto ne ammetta il sequestro.
 
-contro la persona oggetto di un procedimento penale per il quale è stata autorizzata l’assistenza giudiziaria, e perseguita a causa di un altro reato per il
-quale dev’essere accordata l’assistenza giudiziaria;
+<sup>2.</sup> Sono salve le pretese che non sono state né soddisfatte né garantite, fatte valere in merito a tali valori patrimoniali da una persona non implicata nel reato.
 
-b)
+###### Art. VII Presenza di stranieri nello Stato richiesto (Ad art. 4 della Convenzione)
 
-contro la persona perseguita per concorso o favoreggiamento in un reato per
-il quale è stata accordata l’assistenza giudiziaria;
+<sup>1.</sup>
 
-c)
+A domanda dello Stato richiedente, lo Stato richiesto consente alle autorità dello Stato richiesto, alle persone in causa e ai loro eventuali consulenti giuridici, nonché ai periti designati dalle autorità dello Stato richiedente, di presenziare agli atti d’assistenza giudiziaria sul suo territorio nazionale, se:
 
-inerente al risarcimento dei danni in relazione a un procedimento in merito
-al quale è stata accordata l’assistenza giudiziaria;
+- a) le sue prescrizioni legali non vi si oppongano; e
+- b) la presenza di queste persone possa facilitare notevolmente gli atti d’assistenza giudiziaria o il procedimento penale nello Stato richiedente.
 
-d)
+<sup>2.</sup> Le persone menzionate nel numero 1 possono proporre domande alle autorità dello Stato richiesto.
 
-che richiede indagini ulteriori, sempre che per tale procedura sia ammissibile
-l’assistenza giudiziaria, che le indagini volte a chiarire un reato siano già
-state eseguite prima della data di presentazione della domanda, giusta il numero 1, e che le informazioni trasmesse non siano usate come mezzi di
-prova.
+###### Art. VIII Misure coercitive (Ad art. 5 della Convenzione)
 
-Art. IV
+L’assistenza giudiziaria che richiede una coercizione processuale può essere negata se:
 
-Produzione di mezzi di prova, inserti o documenti
-(Ad art. 3 della Convenzione)
+- a) il reato motivante la domanda d’assistenza giudiziaria non sia punibile secondo il diritto di entrambi gli Stati;
+- b) le prescrizioni legali dello Stato richiesto vi si oppongano.
 
-1. La domanda di un’autorità dello Stato richiedente che esiga una perquisizione
-domiciliare, un sequestro o la produzione di mezzi di prova, inserti o documenti giusta l’articolo I equivale, nello Stato richiesto, a una decisione corrispondente di
-quest’ultimo.
-2. Rimangono invariati i diritti dello Stato richiesto o di terzi su mezzi di prova, inserti o documenti che ai sensi dell’articolo 3 della Convenzione si devono consegnare allo Stato richiedente.
-
-2
-
-Acc. con la Francia
-
-Art. V
-
-0.351.934.92
-
-Diritti di pegno fiscali
-
-In caso di produzione di oggetti per i quali rinuncia alla restituzione, lo Stato richiesto non fa valere il diritto di pegno doganale o qualsiasi altra garanzia reale secondo
-le prescrizioni del diritto doganale o fiscale, a meno che il proprietario degli oggetti,
-leso dal reato, non sia egli stesso debitore della tassa.
-Art. VI
-
-Consegna di refurtive
-
-1. Oltre ai mezzi di prova, inserti o documenti menzionati nell’articolo 3 della Convenzione, sono consegnati allo Stato richiedente, ai fini di restituzione alla parte
-lesa, anche i valori patrimoniali derivanti da un reato nonché i loro prodotti, sempreché il diritto dello Stato richiesto ne ammetta il sequestro.
-2. Sono salve le pretese che non sono state né soddisfatte né garantite, fatte valere in
-merito a tali valori patrimoniali da una persona non implicata nel reato.
-Art. VII
-
-Presenza di stranieri nello Stato richiesto
-(Ad art. 4 della Convenzione)
-
-1. A domanda dello Stato richiedente, lo Stato richiesto consente alle autorità dello
-Stato richiesto, alle persone in causa e ai loro eventuali consulenti giuridici, nonché
-ai periti designati dalle autorità dello Stato richiedente, di presenziare agli atti d'assistenza giudiziaria sul suo territorio nazionale, se:
-a)
-
-le sue prescrizioni legali non vi si oppongano; e
-
-b)
-
-la presenza di queste persone possa facilitare notevolmente gli atti d'assistenza giudiziaria o il procedimento penale nello Stato richiedente.
-
-2. Le persone menzionate nel numero 1 possono proporre domande alle autorità
-dello Stato richiesto.
-Art. VIII
-
-Misure coercitive
-(Ad art. 5 della Convenzione)
-
-L’assistenza giudiziaria che richiede una coercizione processuale può essere negata
-se:
-a)
-
-il reato motivante la domanda d’assistenza giudiziaria non sia punibile secondo il diritto di entrambi gli Stati;
-
-b)
-
-le prescrizioni legali dello Stato richiesto vi si oppongano.
-
-Art. IX
-
-Restituzione di oggetti, inserti o documenti
-(Ad art. 6 della Convenzione)
+###### Art. IX Restituzione di oggetti, inserti o documenti (Ad art. 6 della Convenzione)
 
 Lo Stato richiedente può rinunciare alla restituzione di oggetti e originali degli inserti o documenti giusta l’articolo 6 paragrafo 2 della Convenzione, se lo Stato richiesto non ne fa domanda espressa.
 
-3
+###### Art. X Consegna per via postale (Ad art. 7 della Convenzione)
 
-0.351.934.92
+<sup>1.</sup> Atti procedurali e decisioni giudiziarie in materia penale si possono trasmettere direttamente per via postale alle persone che si trovano nel territorio nazionale dell’altro Stato.
 
-Art. X
+<sup>2.</sup> Le citazioni a comparire per persone perseguite trovantisi nel territorio dello Stato richiesto devono pervenire loro almeno trenta giorni prima della data stabilita per la comparsa.
 
-Assistenza giudiziaria
+<sup>3.</sup> Se sono dati i presupposti per ritenere che il destinatario non capisca la lingua nella quale è redatto il documento, quest’ultimo, o perlomeno le sue parti più importanti, devono essere tradotte nella lingua ufficiale o in una delle lingue ufficiali dello Stato nel territorio nazionale del quale si trova il destinatario.
 
-Consegna per via postale
-(Ad art. 7 della Convenzione)
+###### Art. XI Anticipo di spese a testi o periti (Ad art. 10 della Convenzione)
 
-1. Atti procedurali e decisioni giudiziarie in materia penale si possono trasmettere
-direttamente per via postale alle persone che si trovano nel territorio nazionale dell’altro Stato.
-2. Le citazioni a comparire per persone perseguite trovantisi nel territorio dello Stato
-richiesto devono pervenire loro almeno trenta giorni prima della data stabilita per la
-comparsa.
-3. Se sono dati i presupposti per ritenere che il destinatario non capisca la lingua
-nella quale è redatto il documento, quest’ultimo, o perlomeno le sue parti più importanti, devono essere tradotte nella lingua ufficiale o in una delle lingue ufficiali
-dello Stato nel territorio nazionale del quale si trova il destinatario.
-Art. XI
+L’articolo 10 paragrafo 3 della Convenzione si applica ad ogni citazione a comparire inviata a un teste o un perito, anche quando non sussistano le premesse di cui nell’articolo 10 paragrafo 1 della Convenzione.
 
-Anticipo di spese a testi o periti
-(Ad art. 10 della Convenzione)
+###### Art. XII Trasferimento temporaneo di detenuti nello Stato richiesto (Ad art. 11 e 12 della Convenzione)
 
-L’articolo 10 paragrafo 3 della Convenzione si applica ad ogni citazione a comparire
-inviata a un teste o un perito, anche quando non sussistano le premesse di cui
-nell’articolo 10 paragrafo 1 della Convenzione.
-Art. XII
+<sup>1.</sup>
 
-Trasferimento temporaneo di detenuti nello Stato richiesto
-(Ad art. 11 e 12 della Convenzione)
+Lo Stato richiesto consente il trasferimento temporaneo, nel suo territorio nazionale, di una persona in detenzione nello Stato richiedente, se la presenza della stessa è necessaria agli atti di assistenza giudiziaria nello Stato richiesto. Quest’ultimo può negare il consenso se:
 
-1. Lo Stato richiesto consente il trasferimento temporaneo, nel suo territorio nazionale, di una persona in detenzione nello Stato richiedente, se la presenza della stessa
-è necessaria agli atti di assistenza giudiziaria nello Stato richiesto. Quest’ultimo può
-negare il consenso se:
-−
+- − la persona detenuta non acconsenta al trasferimento temporaneo; o
+- − considerazioni imperative vi si oppongano.
 
-la persona detenuta non acconsenta al trasferimento temporaneo; o
+<sup>2.</sup> Lo Stato al quale è consegnata la persona detenuta, secondo il numero 1, deve trattenerla in stato di detenzione per la durata del soggiorno, sempreché lo Stato richiedente non ne esiga la liberazione. Esso non può perseguirlo per un atto commesso prima del trasferimento.
 
-−
+<sup>3.</sup> Il detenuto è riconsegnato allo Stato richiedente non appena lo Stato richiesto abbia eseguito l’atto di assistenza giudiziaria richiesto.
 
-considerazioni imperative vi si oppongano.
+<sup>4.</sup> La stessa regolamentazione vale analogamente per il transito di un detenuto attraverso il territorio nazionale di uno dei due Stati.
 
-2. Lo Stato al quale è consegnata la persona detenuta, secondo il numero 1, deve
-trattenerla in stato di detenzione per la durata del soggiorno, sempreché lo Stato richiedente non ne esiga la liberazione. Esso non può perseguirlo per un atto commesso prima del trasferimento.
-3. Il detenuto è riconsegnato allo Stato richiedente non appena lo Stato richiesto abbia eseguito l’atto di assistenza giudiziaria richiesto.
-4. La stessa regolamentazione vale analogamente per il transito di un detenuto attraverso il territorio nazionale di uno dei due Stati.
-Art. XIII
-
-Contenuto della domanda
-(Ad art. 14 della Convenzione)
+###### Art. XIII Contenuto della domanda (Ad art. 14 della Convenzione)
 
 Oltre ai documenti previsti nell’articolo 14 paragrafo 1 della Convenzione, le domande contengono:
 
-4
+- a) in caso di consegna di atti procedurali e decisioni giudiziarie, nome e indirizzo del destinatario, la sua posizione nel procedimento nonché la natura del documento da notificare;
+- b) in caso di partecipazione di persone secondo l’articolo VII, la designazione delle persone presenti al disbrigo della domanda e il motivo della loro presenza.
 
-Acc. con la Francia
+###### Art. XIV Vie di trasmissione (Ad art. 15 della Convenzione)
 
-0.351.934.92
+<sup>1.</sup> Le domande d’assistenza giudiziaria, comprese le domande di autorità amministrative che perseguono reati ai sensi dell’articolo I del presente Accordo, si possono indirizzare: in Francia, al «Procureur général près la Cour d’appel», al quale compete il disbrigo della domanda; in Svizzera: all’autorità giudiziaria, competente del disbrigo della domanda.
 
-a)
-
-in caso di consegna di atti procedurali e decisioni giudiziarie, nome e indirizzo del destinatario, la sua posizione nel procedimento nonché la natura
-del documento da notificare;
-
-b)
-
-in caso di partecipazione di persone secondo l’articolo VII, la designazione
-delle persone presenti al disbrigo della domanda e il motivo della loro presenza.
-
-Art. XIV
-
-Vie di trasmissione
-(Ad art. 15 della Convenzione)
-
-1. Le domande d’assistenza giudiziaria, comprese le domande di autorità amministrative che perseguono reati ai sensi dell’articolo I del presente Accordo, si possono
-indirizzare: in Francia, al «Procureur général près la Cour d’appel», al quale compete il disbrigo della domanda; in Svizzera: all’autorità giudiziaria, competente del
-disbrigo della domanda.
 Le domande e gli atti d’esecuzione sono rispediti per la stessa via.
-2. Il Dipartimento federale di giustizia e polizia e il Ministero di Giustizia francese
-si trasmettono un elenco delle autorità alle quali vanno indirizzate le domande di
-assistenza giudiziaria nonché le modifiche apportate.
-3. Le domande relative al trasferimento temporaneo o al transito di persone poste
-provvisoriamente in stato d’arresto, trattenute in stato di detenzione o sottoposte a
-un provvedimento limitativo della libertà personale sono trasmesse tramite l’Ufficio
-federale di polizia e il Ministero di Giustizia.
-4. Le domande relative alla trasmissione di estratti del casellario giudiziale per scopi
-di diritto penale, inclusa la cancellazione di iscrizioni nello stesso, vanno indirizzate,
-da un lato, all’Ufficio federale di polizia a Berna e, dall’altro, al «Casier judiciaire
-national» a Nantes.
-Art. XV
 
-Rimborso delle spese
-(Ad art. 20 della Convenzione)
+<sup>2.</sup> Il Dipartimento federale di giustizia e polizia e il Ministero di Giustizia francese si trasmettono un elenco delle autorità[^3] alle quali vanno indirizzate le domande di assistenza giudiziaria nonché le modifiche apportate.
 
-Le spese cagionate dalla consegna di oggetti o valori patrimoniali per restituirli alla
-persona lesa e dal trasferimento o dal transito di detenuti vanno rifuse.
-Art. XVI
+<sup>3.</sup> Le domande relative al trasferimento temporaneo o al transito di persone poste provvisoriamente in stato d’arresto, trattenute in stato di detenzione o sottoposte a un provvedimento limitativo della libertà personale sono trasmesse tramite l’Ufficio federale di giustizia[^4] e il Ministero di Giustizia.
 
-Accettazione della denuncia in vista del perseguimento penale
-(Ad art. 21 della Convenzione)
+<sup>4.</sup> Le domande relative alla trasmissione di estratti del casellario giudiziale per scopi di diritto penale, inclusa la cancellazione di iscrizioni nello stesso, vanno indirizzate, da un lato, all’Ufficio federale di giustizia a Berna e, dall’altro, al «Casier judiciaire national» a Nantes.
 
-1. Sul fondamento di una denuncia trasmessa secondo l’articolo 21 della Convenzione, le autorità giudiziarie dello Stato richiesto esaminano se, giusta il diritto di
-questo Stato, debba essere avviato un perseguimento penale.
-2. Qualora sia necessaria secondo il diritto di entrambi gli Stati, la querela, se presentata tempestivamente dalla persona lesa all’autorità competente dello Stato richiedente, ha effetto anche nello Stato richiesto. Se è necessaria unicamente secondo
-il diritto dello Stato richiesto, la querela può essere fatta presso l’autorità competente preposta al perseguimento penale in questo Stato entro i termini legali previsti;
-i termini decorrono dal giorno in cui tale autorità ha ricevuto la domanda.
+###### Art. XV Rimborso delle spese (Ad art. 20 della Convenzione)
 
-5
+Le spese cagionate dalla consegna di oggetti o valori patrimoniali per restituirli alla persona lesa e dal trasferimento o dal transito di detenuti vanno rifuse.
 
-0.351.934.92
+###### Art. XVI Accettazione della denuncia in vista del perseguimento penale (Ad art. 21 della Convenzione)
 
-Assistenza giudiziaria
+<sup>1.</sup> Sul fondamento di una denuncia trasmessa secondo l’articolo 21 della Convenzione, le autorità giudiziarie dello Stato richiesto esaminano se, giusta il diritto di questo Stato, debba essere avviato un perseguimento penale.
 
-3. Lo Stato richiesto comunica quanto prima allo Stato richiedente il seguito dato
-alla denuncia in vista del perseguimento penale e trasmette se del caso a quest’ultimo una copia autenticata della decisione definitiva.
-Art. XVII
+<sup>2.</sup> Qualora sia necessaria secondo il diritto di entrambi gli Stati, la querela, se presentata tempestivamente dalla persona lesa all’autorità competente dello Stato richiedente, ha effetto anche nello Stato richiesto. Se è necessaria unicamente secondo il diritto dello Stato richiesto, la querela può essere fatta presso l’autorità competente preposta al perseguimento penale in questo Stato entro i termini legali previsti; i termini decorrono dal giorno in cui tale autorità ha ricevuto la domanda.
 
-Documenti
-(Ad art. 21 della Convenzione)
+<sup>3.</sup> Lo Stato richiesto comunica quanto prima allo Stato richiedente il seguito dato alla denuncia in vista del perseguimento penale e trasmette se del caso a quest’ultimo una copia autenticata della decisione definitiva.
+
+###### Art. XVII Documenti (Ad art. 21 della Convenzione)
 
 La denuncia dev’essere corredata:
-a)
 
-di un’esposizione dei fatti;
+- a) di un’esposizione dei fatti;
+- b) dell’originale o di una copia autenticata dei documenti nonché di eventuali mezzi di prova;
+- c) di una copia delle disposizioni penali applicabili secondo il diritto dello Stato richiedente.
 
-b)
+###### Art. XVIII Effetti dell’accettazione della denuncia (Ad art. 21 della Convenzione)
 
-dell’originale o di una copia autenticata dei documenti nonché di eventuali
-mezzi di prova;
+<sup>1.</sup>
 
-c)
+Le autorità dello Stato richiedente si astengono da nuovi provvedimenti di perseguimento o di esecuzione contro l’imputato, per il fatto denunciato, se nello Stato richiesto:
 
-di una copia delle disposizioni penali applicabili secondo il diritto dello
-Stato richiedente.
+- a) la procedura è stata conclusa definitivamente da un tribunale o da un’autorità preposta al perseguimento penale;
+- b) l’imputato è stato prosciolto (in Francia: «acquitté ou relaxé») con sentenza cresciuta in giudicato;
+- c) la pena o la misura pronunciate sono eseguite, condonate o prescritte;
+- d) l’esecuzione della pena o della misura è parzialmente o totalmente sospesa o la decisione sulla pena o sul provvedimento differita.
 
-Art. XVIII
+<sup>2.</sup> Gli oggetti e i documenti originali trasmessi allo Stato richiesto sono restituiti allo Stato richiedente il più tardi alla fine della procedura, a meno che lo Stato richiedente non vi rinunci.
 
-Effetti dell’accettazione della denuncia
-(Ad art. 21 della Convenzione)
+<sup>3.</sup> Le spese risultanti dall’accettazione del perseguimento penale non sono rifuse.
 
-1. Le autorità dello Stato richiedente si astengono da nuovi provvedimenti di perseguimento o di esecuzione contro l’imputato, per il fatto denunciato, se nello Stato
-richiesto:
-a)
+###### Art. XIX Scambio di avvisi di condanna e sentenze penali (Ad art. 22 della Convenzione)
 
-la procedura è stata conclusa definitivamente da un tribunale o da un’autorità preposta al perseguimento penale;
+<sup>1.</sup> Lo scambio degli avvisi di condanna è attuato almeno una volta per trimestre tra l’Ufficio federale di giustizia e il «Casier judiciaire national» di Nantes.
 
-b)
+<sup>2.</sup> Su espressa domanda, le autorità giudiziarie dei due Stati si trasmettono, nei casi particolari, copie delle sentenze penali pronunciate contro i loro cittadini, affinché l’autorità giudiziaria richiedente possa esaminare se si impongano provvedimenti interni.
 
-l’imputato è stato prosciolto (in Francia: «acquitté ou relaxé») con sentenza
-cresciuta in giudicato;
+###### Art. XX Agevolazione dell’applicazione pratica dell’Accordo
 
-c)
+In riferimento agli articoli X, XIV e XIX il Governo francese e il Consiglio federale svizzero si riservano la possibilità di fissare, attraverso scambi di lettere, modalità pratiche che agevolino o semplifichino l’applicazione del presente Accordo.
 
-la pena o la misura pronunciate sono eseguite, condonate o prescritte;
+###### Art. XXI Conseguenze della denuncia della Convenzione europea (Ad art. 29 della Convenzione)
 
-d)
+La denuncia della Convenzione europea da parte di uno dei due Stati acquista efficacia, nei rapporti tra i due Stati, allo spirare del termine di due anni dopo la data in cui il Segretario generale del Consiglio d’Europa ha ricevuto la notificazione.
 
-l’esecuzione della pena o della misura è parzialmente o totalmente sospesa o
-la decisione sulla pena o sul provvedimento differita.
+###### Art. XXII Entrata in vigore
 
-2. Gli oggetti e i documenti originali trasmessi allo Stato richiesto sono restituiti allo
-Stato richiedente il più tardi alla fine della procedura, a meno che lo Stato richiedente non vi rinunci.
-3. Le spese risultanti dall’accettazione del perseguimento penale non sono rifuse.
-Art. XIX
+<sup>1.</sup> Ogni Stato notifica all’altro la conclusione della procedura, richiesta dalla sua Costituzione, per l’entrata in vigore del presente Accordo.
 
-Scambio di avvisi di condanna e sentenze penali
-(Ad art. 22 della Convenzione)
+<sup>2.</sup> Il presente Accordo entra in vigore il primo giorno del secondo mese successivo alla ricezione dell’ultima notificazione.
 
-1. Lo scambio degli avvisi di condanna è attuato almeno una volta per trimestre tra
-l’Ufficio federale di polizia e il «Casier judiciaire national» di Nantes.
-2. Su espressa domanda, le autorità giudiziarie dei due Stati si trasmettono, nei casi
-particolari, copie delle sentenze penali pronunciate contro i loro cittadini, affinché
-l’autorità giudiziaria richiedente possa esaminare se si impongano provvedimenti
-interni.
+###### Art. XXIII Denuncia
 
-6
+Ogni Stato può denunciare il presente Accordo in ogni momento mediante comunicazione scritta, per via diplomatica, all’altro Stato. La denuncia acquista efficacia sei mesi successivi alla ricezione della notificazione.
 
-0.351.934.92
+*In fede di che,*i plenipotenziari dei due Governi hanno firmato il presente Accordo.
 
-Acc. con la Francia
-
-Art. XX
-
-Agevolazione dell’applicazione pratica dell’Accordo
-
-In riferimento agli articoli X, XIV e XIX il Governo francese e il Consiglio federale
-svizzero si riservano la possibilità di fissare, attraverso scambi di lettere, modalità
-pratiche che agevolino o semplifichino l’applicazione del presente Accordo.
-Art. XXI
-
-Conseguenze della denuncia della Convenzione europea
-(Ad art. 29 della Convenzione)
-
-La denuncia della Convenzione europea da parte di uno dei due Stati acquista efficacia, nei rapporti tra i due Stati, allo spirare del termine di due anni dopo la data in
-cui il Segretario generale del Consiglio d’Europa ha ricevuto la notificazione.
-Art. XXII
-
-Entrata in vigore
-
-1. Ogni Stato notifica all’altro la conclusione della procedura, richiesta dalla sua
-Costituzione, per l’entrata in vigore del presente Accordo.
-2. Il presente Accordo entra in vigore il primo giorno del secondo mese successivo
-alla ricezione dell’ultima notificazione.
-Art. XXIII
-
-Denuncia
-
-Ogni Stato può denunciare il presente Accordo in ogni momento mediante comunicazione scritta, per via diplomatica, all’altro Stato. La denuncia acquista efficacia sei
-mesi successivi alla ricezione della notificazione.
-In fede di che, i plenipotenziari dei due Governi hanno firmato il presente Accordo.
 Fatto a Berna, in duplice copia in lingua francese, il 28 ottobre 1996.
-Per il
-Consiglio federale svizzero:
 
-Per il
-Governo della Repubblica francese:
+Per il Per il<br>Consiglio federale svizzero: Governo della Repubblica francese:
 
-Arnold Koller
+Arnold Koller Jacques Toubon
 
-Jacques Toubon
-
-7
-
-0.351.934.92
-
-8
-
-Assistenza giudiziaria
+[^1]: RU 2000 2241
+[^2]: RS 0.351.1
+[^3]: L'autorità giudiziaria francese territorialmente competente può essere ricercata in internet al seguente indirizzo: http://www.justice.gouv.fr/region/consult.php. Un elenco aggiornato delle autorità svizzere può essere consultato all’indirizzo seguente: http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0004.File.tmp/direktverkehr-i.pdf
+[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è stato tenuto conto in tutto il presente testo.
