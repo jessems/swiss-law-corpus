@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Verordnung vom 7. Dezember 1998 über Massnahmen zu Gunsten des Obst- und Gemüsemarktes (Obst- und Gemüseverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Obst- und Gemüsemarktes
 916.131.11
 
 (Obst- und Gemüseverordnung)1
-vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 177 Absatz 1 und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG)3
@@ -189,8 +189,8 @@ b.
 sich individuell verpflichten, bei einer Umstellung während der drei darauf
 folgenden Jahre die Fläche von Apfel- und Birnenkulturen nicht zu vergrössern; bestehende Kulturen können sie jedoch übernehmen.
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft vom 1. Jan. 2004 bis 31. Dez.
-2011 (AS 2003 4909).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft vom 1. Jan. 2004 bis
+31. Dez. 2011 (AS 2003 4909).
 
 3
 
@@ -274,9 +274,9 @@ Massnahmen zu Gunsten des Obst- und Gemüsemarktes
 
 916.131.11
 
-3 Die Pflanzung muss innerhalb eines Jahres nach der Einreichung des Gesuchs
+3 Die Pflanzung muss innerhalb von höchstens 18 Monaten nach Einreichung des
 
-erfolgen.
+Gesuchs erfolgen.9
 4 Keine Beiträge werden gewährt, wenn das Gesuch einer Produzentengruppe für
 
 Umstellungsflächen von weniger als 1 ha gestellt wurde.
@@ -290,22 +290,23 @@ Fr./ha
 Umstellung:
 Kirschenkulturen
 Zwetschgenkulturen
-
-14 000
-14 000
-
 Innovative Kulturen:
 Kulturen von Konservenkirschen
 Pfirsich- und Nektarinenkulturen
-Pflaumenkulturen
+Mirabellen- und Reineclaudenkulturen
+Kulturen von amerikanisch-japanischen
+Pflaumen
 Reben für Tafeltrauben
 Spargelkulturen
 
 14 000
 14 000
+14 000
+14 000
+14 000
 22 000
 37 000
-12 000
+12 000.10
 
 2 Für innovative Kulturen nach Artikel 9c Absatz 2 Buchstabe d wird die Höhe der
 Beiträge auf Grund von 30 % des Standardobstanlagewertes festgesetzt.
@@ -347,20 +348,26 @@ Verpflichtungserklärung gemäss Artikel 9a Buchstabe b;
 
 2 Kollektive Gesuche sind zulässig.
 
+9
+10
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4909).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4909).
+
+5
+
+916.131.11
 Art. 9f
+
+Landwirtschaft
 
 Berücksichtigung und Behandlung der Gesuche
 
 1 Die Gesuche werden in der Reihenfolge ihres Eingangs beim Bundesamt berück-
 
 sichtigt. Massgebend ist der Poststempel oder der Eingangsvermerk des Bundesamtes.
-
-5
-
-916.131.11
-
-Landwirtschaft
-
 2 Vor der Gesuchsbehandlung stellt das Bundesamt den Kantonen eine Kopie der
 
 Gesuche zu, die Bewirtschafterinnen und Bewirtschafter ihres Gebiets eingereicht
@@ -388,7 +395,7 @@ Art. 11
 Statistische Erhebungen
 
 Das Bundesamt leistet Beiträge an statistische Erhebungen im Obstbereich nach der
-Verordnung vom 30. Juni 19939 über die Durchführung von statistischen Erhebungen des Bundes.
+Verordnung vom 30. Juni 199311 über die Durchführung von statistischen Erhebungen des Bundes.
 
 5. Abschnitt: Organisationen
 Art. 12
@@ -398,11 +405,18 @@ Beizug
 1 Das Bundesamt zieht Organisationen für die Durchführung der Marktentlastungs-
 
 und Verwertungsmassnahmen bei.
-2 Die beigezogenen Organisationen müssen Gewähr dafür bieten, dass sie:
 
-9
+11
 
 6
+
+SR 431.012.1
+
+Massnahmen zu Gunsten des Obst- und Gemüsemarktes
+
+916.131.11
+
+2 Die beigezogenen Organisationen müssen Gewähr dafür bieten, dass sie:
 
 a.
 
@@ -417,13 +431,7 @@ c.
 
 den rechtmässigen Einsatz der Beiträge effizient überwachen.
 
-SR 431.012.1
-
-Massnahmen zu Gunsten des Obst- und Gemüsemarktes
-
 Art. 13
-
-916.131.11
 
 Durchführung der Marktentlastungs- und Verwertungsmassnahmen
 
@@ -448,8 +456,8 @@ erforderlichen betriebsspezifischen Daten und wertet diese aus.
 Birnensaftkonzentraten hört das Bundesamt die beigezogene Organisation an.
 
 6. Abschnitt: Schlussbestimmungen
-Art. 1610
-Art. 16a11
+Art. 1612
+Art. 16a13
 
 Übergangsbestimmungen zur Änderung vom 26. November 2003
 
@@ -462,8 +470,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-10
-11
+12
+13
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4909).
