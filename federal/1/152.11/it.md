@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 22 dicembre 2003)
+dell’8 settembre 1999 (Stato 30 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -180,7 +180,8 @@ capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale u
 accordo sulla produzione, la presa in consegna, la conservazione e la comunicazione
 3
 
-Nuovo testo giusta il n. 1 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
+Nuovo testo giusta il n. 1 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
 
 3
 
@@ -195,12 +196,10 @@ personale e i locali necessari.
 della gestione delle informazioni di detti servizi che archiviano in maniera autonoma
 i loro documenti nonché di fare rilevamenti in merito allo stato dei documenti da essi
 conservati.
-3 L’Archivio
+3 L’Archivio federale può revocare il consenso all’archiviazione autonoma o chie-
 
-federale può revocare il consenso all’archiviazione autonoma o
-chiedere la revoca se l’obbligo di archiviazione non è rispettato o non è rispettato in
+dere la revoca se l’obbligo di archiviazione non è rispettato o non è rispettato in
 modo conforme ai principi della legge.
-
 4 In caso di revoca i costi necessari per la ripresa dei documenti, l’ulteriore archivia-
 
 zione e la riparazione di eventuali danni sono a carico del servizio che produce i
@@ -221,11 +220,9 @@ Art. 10
 Principi
 (art. 9, 11 e 12 LAr)
 
-1 Chiunque
+1 Chiunque ha il diritto di consultare gli archivi della Confederazione dopo la sca-
 
-ha il diritto di consultare gli archivi della Confederazione dopo la
-scadenza dei termini di protezione di cui agli articoli 9, 11 e 12 della legge.
-
+denza dei termini di protezione di cui agli articoli 9, 11 e 12 della legge.
 2 Il diritto di consultare gli archivi comprende in particolare:
 
 a.
@@ -282,8 +279,7 @@ agli archivi enumerandoli o descrivendoli.
 3 I mezzi di ricerca contenenti come tali dati personali degni di particolare prote-
 
 zione o profili della personalità possono essere pubblicati soltanto dopo la scadenza
-del termine di protezione. Prima della scadenza del termine di protezione una
-pubblicazione è ammessa soltanto alle condizioni previste dagli articoli 11 e 13 della
+del termine di protezione. Prima della scadenza del termine di protezione una pubblicazione è ammessa soltanto alle condizioni previste dagli articoli 11 e 13 della
 legge.
 
 Sezione 2: Termini di protezione
@@ -298,8 +294,7 @@ pratica.
 2 Determinante per il calcolo del termine di protezione è l’anno del documento più
 
 recente. I documenti allegati in seguito, che non contengono informazioni rilevanti
-per l’avanzamento della pratica, non vengono presi in considerazione ai fini del
-calcolo del termine.
+per l’avanzamento della pratica, non vengono presi in considerazione ai fini del calcolo del termine.
 3 L’autorità competente può autorizzare a consultare fascicoli o pratiche per i quali il
 
 termine di protezione non è ancora scaduto:
@@ -420,10 +415,9 @@ prima della scadenza del termine di protezione. Sono fatti salvi nuovi interessi
 
 prorogato di cui all’articolo 11 capoversi 1 e 2 della legge se sono adempiute le
 condizioni di cui all’articolo 16 capoverso 1.
-3 L’autorità
+3 L’autorità competente può, su richiesta dell’Archivio federale, autorizzare la con-
 
-competente può, su richiesta dell’Archivio federale, autorizzare la
-consultazione durante il termine di protezione se:
+sultazione durante il termine di protezione se:
 a.
 
 prescrizioni legali non vi si oppongono; e
@@ -500,15 +494,16 @@ di essa devono figurare il luogo, la data e la firma della persona interessata.
 
 Art. 22
 
-Procedura in caso di rifiuto di concedere la consultazione e le informazioni
+Procedura in caso di rifiuto di concedere la consultazione e
+le informazioni
 (art. 9 cpv. 1, 11, 13 cpv. 1 e 15 LAr)
 
 1 Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere
 
 concesso il diritto di essere udito. Su richiesta viene emanata una decisione impugnabile con ricorso.
 2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19684
-sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo
-15 capoverso 1 della legge.
+sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15
+capoverso 1 della legge.
 
 4
 
@@ -598,8 +593,8 @@ Diritto vigente: modifica
 informazioni nel settore civile dell’amministrazione è modificata come segue:
 Art. 20
 ...
-2. L’ordinanza del 14 giugno 19939 relativa alla legge federale sulla protezione dei
-dati è modificata come segue:
+2. L’ordinanza del 14 giugno 19939 relativa alla legge federale sulla protezione
+dei dati è modificata come segue:
 Art. 27
 ...
 3. L’ordinanza del DDPS del 1° maggio 199010 sulla protezione d’informazioni
@@ -760,12 +755,11 @@ Commissione di ricorso in materia di assicurazione per la vecchiaia, i superstit
 
 –
 
-Commissione di ricorso in materia di previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità
+Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 –
 
-Commissione federale di ricorso in materia di prestazioni collecttive
+Commissione federale di ricorso in materia di prestazioni collettive
 dell’assicurazione per la vecchiaia e l’invalidità
 
 –
@@ -806,7 +800,7 @@ Commissione svizzera di ricorso in materia d’asilo13
 
 Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
 affini
-È fatto salvo l’art. 21 dell’O dell'ago. 1999 concernente la Commissione svizzera di
+È fatto salvo l’art. 21 dell’O dell’ago. 1999 concernente la Commissione svizzera di
 ricorso in materia d’asilo (RS 142.317).
 
 Ordinanza sull’archiviazione
@@ -969,9 +963,10 @@ Archivi soggetti a un termine di protezione di 50 anni, conformemente all’arti
 
 –
 
-L’elenco può essere modificato o completato dal Dipartimento federale dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed è
-accessibile al pubblico. L’Allegato attualizzato è pubblicato annualmente nella
-Raccolta ufficiale.
+L’elenco può essere modificato o completato dal Dipartimento federale
+dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed
+è accessibile al pubblico. L’Allegato attualizzato è pubblicato annualmente
+nella Raccolta ufficiale.
 
 Segnatura del fondo
 
@@ -1007,7 +1002,8 @@ Geschäftsprüfungskommissionen
 der eidg. Räte: Zentrale Ablage
 1969–1994
 Geschäftsprüfungskommissionen
-der eidg. Räte: Zentrale Ablage ab 1995
+der eidg. Räte: Zentrale Ablage
+ab 1995
 
 E 1003 (–)
 E 1005 (–)
@@ -1027,10 +1023,12 @@ Hauptgruppe 7
 
 Osservazioni
 
-Termine di protezione illimitato; vale solo per le liste di
-firme16.
-Termine di protezione illimitato; vale solo per le liste di
-firme17.
+Termine di protezione
+illimitato; vale solo per le liste
+di firme16.
+Termine di protezione
+illimitato; vale solo per le liste
+di firme17.
 
 50 anni; in coerenza con le
 disposizioni sull’accesso ai
@@ -1041,11 +1039,11 @@ dello Stato e del Gruppo
 servizio informazioni genera
 documenti altamente confidenziali.
 
-Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4525).
-Conformemente agli art. 64 e 72 della LF del 17 dic. 1976 relativa ai diritti politici
+Nuovo testo giusta il n. I dell’O del DFI del 28 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4657).
+Conformemente agli art. 64 e 72 della LF del 17 dicembre 1976 relativa ai diritti politici
 (RS 161.1).
-Conformemente agli art. 64 e 72 della LF del 17 dic. 1976 relativa ai diritti politici
+Conformemente agli art. 64 e 72 della LF del 17 dicembre 1976 relativa ai diritti politici
 (RS 161.1).
 
 15
@@ -1076,13 +1074,39 @@ E 1060.1
 
 Parlamentarische Untersuchungskommission für das EJPD:
 Zentrale Ablage 1989–1990
-Parlamentarische Untersuchungs50 anni; in coerenza con le
-kommission für das eidg. Militärdeparte- disposizioni sull’accesso ai
-ment: Zentrale Ablage 1990–1991
-documenti della CPI DFGP.
-Abteilung für politische Angelegen50 anni; vale solo per i docuheiten und politische Direktion:
-menti relativi a mandati di
+Parlamentarische Untersuchungskommission für das eidg. Militärdepartement: Zentrale Ablage 1990–1991
+Abteilung für politische Angelegenheiten und politische Direktion:
 Zentrale Ablage 1946–1979
+
+E 1060.2 (–)
+E 2001 (E)
+
+E 2001–02 (–)
+
+Liquidationsstelle, Abteilung und
+Sektion für Fremde Interessen:
+Zentrale Ablage 1939–1954
+
+E 2003–01 (A)
+
+Abteilung und Direktion für
+internationale Organisationen:
+Fremde Interessen 1955–1984
+
+E 2023–01 (A)
+
+Dienst für Fremde Interessen:
+Zentrale Ablage 1985–1994
+
+18
+
+16
+
+50 anni; in coerenza con le
+disposizioni sull’accesso ai
+documenti della CPI DFGP.
+50 anni; vale solo per i
+documenti relativi a mandati di
 rappresentanza di interessi
 esteri (posizione B.24), fatti
 salvi accordi internazionali, per
@@ -1091,47 +1115,31 @@ Stati Uniti e il Giappone, i
 quali sono soggetti a un
 termine di protezione superiore
 a 50 anni.
-Liquidationsstelle, Abteilung und
 50 anni; fatti salvi accordi
-Sektion für Fremde Interessen:
-internazionali, per es. con la
-Zentrale Ablage 1939–1954
-Gran Bretagna, gli Stati Uniti
-e il Giappone, i quali sono
-soggetti a un termine di protezione superiore a 50 anni.
-Abteilung und Direktion für
-50 anni; fatti salvi accordi
-internationale Organisationen:
-internazionali, per es. con la
-Fremde Interessen 1955–1984
-Gran Bretagna, gli Stati Uniti
-e il Giappone, i quali sono
-soggetti a un termine di protezione superiore a 50 anni.
-Dienst für Fremde Interessen:
-50 anni; fatti salvi accordi
-Zentrale Ablage 1985–1994
 internazionali, per es. con la
 Gran Bretagna, gli Stati Uniti
 e il Giappone, i quali sono
-soggetti a un termine di protezione superiore a 50 anni.
+soggetti a un termine di
+protezione superiore a 50 anni.
+50 anni; fatti salvi accordi
+internazionali, per es. con la
+Gran Bretagna, gli Stati Uniti
+e il Giappone, i quali sono
+soggetti a un termine di
+protezione superiore a 50 anni.
+50 anni; fatti salvi accordi
+internazionali, per es. con la
+Gran Bretagna, gli Stati Uniti
+e il Giappone, i quali sono
+soggetti a un termine di
+protezione superiore a 50 anni.
 
-E 1060.2 (–)
-E 2001 (E)
-
-E 2001–02 (–)
-
-E 2003–01 (A)
-
-E 2023–01 (A)
-
-18
-
-16
-
-Fatti salvi l’art. 27 cpv. 2 del R del 22 giu. 1990 del CN [RU 1990 954] e l’art. 20 cpv. 2
-del R del 24 sett. 1986 del CSt [RU 1987 2], che prevedevano che i verbali delle deliberazioni in merito a testi di legge normativi fossero disponibili per inchieste scientifiche e per
-l’applicazione del diritto dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione popolare. vedi ora l’art. 7 dell’O del 3 ott. 2003
-sull'amministrazione parlamentare (RS 171.115).
+Fatti salvi l’art. 27 cpv. 2 del R del 22 giu. 1990 del Consiglio nazionale [RU 1990 954] e
+l’art. 20 cpv. 2 del R del 24 set. 1986 del Consiglio degli Stati [RU 1987 2], ossia a
+condizione che i verbali delle deliberazioni in merito a testi di legge normativi siano
+disponibili per inchieste scientifiche e per l’applicazione del diritto dopo la votazione
+finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione
+popolare.
 
 152.11
 
@@ -1185,11 +1193,9 @@ E 4010 (A)
 Generalsekretariat des eidg. Justiz- und
 Polizeidepartements:
 Zentrale Ablage 1983–1995
-Zentralstelle für
-zivile Kriegsvorbereitung:
-Zentrale Ablage 1963–1983
 
-50 anni; vale solo per i documenti relativi a mandati di
+50 anni; vale solo per i
+documenti relativi a mandati di
 rappresentanza di interessi
 esteri (dal 1966 sotto posizione
 82), fatti salvi accordi internazionali, per es. con la Gran
@@ -1212,28 +1218,33 @@ dell’impianto, viene deciso un
 termine di protezione superiore
 a 50 anni.
 50 anni; vale solo per i
-documenti concernenti costruzioni classificate e allegati
-relativi agli accordi. A seconda
-della durata di utilizzazione
-dell’impianto, viene deciso un
-termine di protezione superiore
-a 50 anni.
-50 anni; vale solo per i documenti concernenti costruzioni
-classificate e allegati relativi
-agli accordi. A seconda della
-durata di utilizzazione
-dell’impianto, viene deciso un
-termine di protezione superiore
-a 50 anni.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-
-E 4113 (A)
-1982/54
+documenti concernenti
+costruzioni classificate e
+allegati relativi agli accordi. A
+seconda della durata di
+utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; vale solo per i
+documenti concernenti
+costruzioni classificate e
+allegati relativi agli accordi. A
+seconda della durata di
+utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; vale solo per i
+documenti classificati nella
+pos. 006 (Ministero pubblico
+della Confederazione)
+50 anni; vale solo per i
+documenti classificati nella
+pos. 0006 (Ministero pubblico
+della Confederazione)
+50 anni; vale solo per i
+documenti classificati nella
+pos. 405 (Ministero pubblico
+della Confederazione)
 
 17
 
@@ -1245,8 +1256,12 @@ Segnatura del fondo
 
 Designazione ufficiale del fondo
 
-E 4320 (B)
+E 4113 (A)
+1982/54
 
+Zentralstelle für
+zivile Kriegsvorbereitung:
+Zentrale Ablage 1963–1983
 Polizeidienst der Bundesanwaltschaft:
 Zentrale Ablage 1931–1959
 Polizeidienst der Bundesanwaltschaft:
@@ -1256,42 +1271,18 @@ Fichen, Karteien und Sammlungen
 1960–1992
 Polizeidienst der Bundesanwaltschaft:
 Jura-Konflikt 1960–1992
-
-E 4320 (B)
-E 4320–01 (C)
-E 4320–02 (C)
-E 4320–03 (C)
-
 Polizeidienst der Bundesanwaltschaft:
 Divine Light Zentrum DLZ 1960–1992
-
-E 4320–04 (C)
-
 Polizeidienst der Bundesanwaltschaft:
 Gegenoperationen 1960–1992
-
-E 4320–05 (C)
-
 Polizeidienst der Bundesanwaltschaft:
 Internationales 1960–1992
-
-E 4320–06 (C)
-
 Polizeidienst der Bundesanwaltschaft:
 Ungarn 1960–1992
-
-E 4320–07 (C)
-
 Polizeidienst der Bundesanwaltschaft:
 Verbindungsbüro 1960–1992
-
-E 4321 (A)
-
 Rechtsdienst der Bundesanwaltschaft:
 Zentrale Ablage 1931–2001
-
-E 4322 (–)
-
 Schweizerisches Zentralpolizeibüro:
 Datensammlungen und Dokumentationen bis 1992
 Schweizerisches Zentralpolizeibüro:
@@ -1303,57 +1294,55 @@ Interpol-Dienst bis 1992
 Polizeidienst der Bundesanwaltschaft:
 Diverse Unterlagen 1935–1992
 
+E 4320 (B)
+E 4320 (C)
+E 4320–01 (C)
+E 4320–02 (C)
+E 4320–03 (C)
+E 4320–04 (C)
+E 4320–05 (C)
+E 4320–06 (C)
+E 4320–07 (C)
+E 4321 (A)
+E 4322 (–)
 E 4323 (A)
 E 4324 (A)
 E 4326 (A)
 E 4327 (–)
 E 4380 (B)
 1990/96
-
-Bundesamt für Geistiges Eigentum:
-Zentrale Ablage 1984–1995
-
 E 4800.3 (–)
-
-Bundesanwaltschaft: Handakten
-Bundesanwalt Rudolf Gerber
-
-E 4800.4 (–)
-
-Bundesanwaltschaft: Handakten
-Bundesanwalt Werner Lüthi
+E 4800.7 (–)
 
 18
 
+Bundesamt für Geistiges Eigentum:
+Zentrale Ablage 1984–1995
+Bundesanwaltschaft: Handakten
+Bundesanwalt Rudolf Gerber
+Bundesanwaltschaft: Handakten
+Adrian Florian
+
 Osservazioni
 
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
 
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
+50 anni; vale solo per i
+documenti concernenti la
+protezione dello Stato.
+50 anni; vale solo per le
+richieste di reintegrazione.
+50 anni
+50 anni
 
 152.11
 
@@ -1364,11 +1353,6 @@ Segnatura del fondo
 Designazione ufficiale del fondo
 
 Osservazioni
-
-E 4800.7 (–)
-
-Bundesanwaltschaft: Handakten
-Adrian Florian
 
 E 5460 (A)
 
@@ -1381,14 +1365,23 @@ E 5460 (B)
 Bundesamt für Militärflugwesen und
 Fliegerabwehr:
 Zentrale Ablage 1976–1995
-
-E 5460–01
-1998/162
-
 Bundesamt für Militärflugwesen und
 Fliegerabwehr:
 Elektronische Kriegsführung
 1976–1995
+
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+199019 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per la
+posizione 446.12
+
+E 5460–01
+1998/162
 
 E 5461 (A)
 1992/292
@@ -1408,40 +1401,60 @@ E 5462 (A)
 Flieger- und Fliegerabwehrnachrichtendienst:
 Zentrale Ablage
 
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 199019 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
+E 5465 (B)
+
+Direktion für Militärflugplätze:
+Zentrale Ablage 1953–1963
+
+E 5465 (C)
+
+Direktion für Militärflugplätze:
+Zentrale Ablage 1964–1968
 
 19
+
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modo
+speciale di cui all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
 
 RS 510.411
 
@@ -1456,16 +1469,6 @@ Segnatura del fondo
 Designazione ufficiale del fondo
 
 Osservazioni
-
-E 5465 (B)
-
-Direktion für Militärflugplätze:
-Zentrale Ablage 1953–1963
-
-E 5465 (C)
-
-Direktion für Militärflugplätze:
-Zentrale Ablage 1964–1968
 
 E 5465 (D)
 
@@ -1502,18 +1505,26 @@ E 5486 (A)
 Baubüro Sargans:
 Zentrale Ablage
 
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla
-protezione d’informazioni
-militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di
-cui all’art. 15 cpv. 2
+E 5560 (C)
+
+Generalstabsabteilung: Zentrale
+Ablage 1946–1964, 1944–1966
+Stab der Gruppe für Generalstabsdienste: Zentrale Ablage 1964–1995,
+1872–1996
+Militärische Sicherheitsdienste:
+Zentrale Ablage
+Stab der Gruppe für Generalstabsdienste:
+Projekt 26 1969–1995
+Untergruppe Nachrichtendienst und
+Abwehr:
+Verschiedene Unterlagen
+Bundesamt für Organisation:
+Betrieblich-organisatorische Bauplanung 1954–1990 der Bundesverwaltung:
+
+50 anni; vale solo per i
+documenti classificati
+contrassegnati in modospeciale
+di cui all’art. 15 cpv. 2
 dell’ordinanza del 1° maggio
 1990 sulla protezione
 d’informazioni militari.
@@ -1541,8 +1552,27 @@ protezione superiore a 50 anni.
 di utilizzazione dell’impianto,
 viene deciso un termine di
 protezione superiore a 50 anni.
+80 anni; vale solo per la
+posizione 6 (fortificazione)
+80 anni
+
+E 5560 (D)
+
+E 5562 (–)
+E 5563 (–)
+E 5564 (–)
+E 6501 (–)
+1988/160
 
 20
+
+50 anni; vale solo per i
+documenti concernenti impianti
+classificati. A seconda della
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
+a 50 anni.
 
 152.11
 
@@ -1552,38 +1582,7 @@ Segnatura del fondo
 
 Designazione ufficiale del fondo
 
-E 5560 (D)
-Stab der Gruppe für Generalstabs719/1: Operative
-dienste: Zentrale Ablage ab 1994
-Übungen;
-719/2: Kurse des
-Armeestabes;
-719/5: Übungen der
-Stäbe (AK, DIV),
-Allgemeines;
-719/5.1: FAK 1;
-719/5.2: FAK 2;
-719/5.3: Geb. AK 3;
-719/5.4: FAK 4;
-719/5.5: Übungen
-der Fl und Flab;
-719/21: Kurse für
-Landesverteidigungsübungen und
-Op Übungen
-E 5562 (–)
-Militärische Sicherheitsdienste:
-Zentrale Ablage
-E 5563 (–)
-Stab der Gruppe für Generalstabsdienste:
-Projekt 26 1969–1995
-E 5564 (–)
-Untergruppe Nachrichtendienst und
-Abwehr:
-Verschiedene Unterlagen
-E 6501 (–)
-Bundesamt für Organisation:
-1988/160
-Betrieblich-organisatorische Bauplanung 1954–1990 der Bundesverwaltung:
+Osservazioni
 
 E 8170 (D)
 
@@ -1594,33 +1593,28 @@ E 8171 (–)
 
 Eidg. Amt für Wasserwirtschaft:
 Flussbau und Talsperren 1930–1999
-Aktenkommission «Kinder der Landstrasse»: Zentrale Ablage 100 Jahre;
-ausser für die allgemeinen Akten der
-Akzession 1993/116, Band 1–6
+Kommission für militärische Landesverteidigung 1955–1995
+Aktenkommission «Kinder der Landstrasse»: Zentrale Ablage
 
-E 9500.222
-1993/116
-
-Osservazioni
-
-50 anni; minaccia per la
-sicurezza interna ed esterna
-della Confederazione e per le
-relazioni con gli Stati limitrofi.
-
-50 anni; vale solo per i documenti concernenti impianti
-classificati. A seconda della
-durata di utilizzazione
-dell’impianto, viene deciso un
-termine di protezione superiore
-a 50 anni.
 50 anni; vale solo per la
 posizione 33 sbarramenti e
 misure d’economia di guerra.
 50 anni; vale solo per i calcoli
 delle piene repentine.
+80 anni
+
+E 9500.52 (–)
+E 9500.222
+E 9500.235 (–)
+
+Arbeitsausschuss für Atomfragen:
+Zentrale Ablage ab 1969, 1945–1996
+
 100 anni; a parte gli atti
-generali dei volumi 1–6.
+generali dei volumi 1–6
+nell’accessione 1993/116.
+85 anni; vale solo per
+l’accessione 2000/172.
 
 21
 
