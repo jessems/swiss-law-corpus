@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordonnance du 15 juin 2001 sur la protection des sites de reproduction de batraciens d'importance nationale (Ordonnance sur les batraciens, OBat)"
 short: "OBat"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20010801-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la protection des sites de reproduction de batraciens
 d’importance nationale
 (Ordonnance sur les batraciens, OBat)
-du 15 juin 2001 (Etat le 25 septembre 2001)
+du 15 juin 2001 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection de la
@@ -84,10 +84,9 @@ Description des objets
 1 Les objets sont décrits dans une publication spéciale. Cette publication fait partie
 
 intégrante, sous la forme de l’annexe 3, de la présente ordonnance.
-2 La publication peut être consultée en tout temps à la Chancellerie fédérale, à
+2 La publication peut être consultée en tout temps à l’Office fédéral de l’environne-
 
-l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) et auprès des
-cantons. Ces derniers désignent les services concernés.
+ment, des forêts et du paysage (OFEFP) et auprès des cantons.2 Ces derniers désignent les services concernés.
 Art. 5
 
 Délimitation des objets
@@ -139,15 +138,21 @@ Dérogations aux buts de la protection
 
 projets dont l’emplacement s’impose par leur destination et qui servent un intérêt
 public prépondérant d’importance nationale également. Celui qui déroge aux buts de
-la protection doit être tenu de prendre toutes mesures possibles pour assurer la
-protection, la reconstitution ou, à défaut, le remplacement adéquat.
 
 2
+
+2
+
+Nouvelle teneur selon le ch. I 4 de l’O du 15 janv. 2003 concernant la modification de la
+réglementation sur la consultation dans les ordonnances en matière de biotopes selon
+l’art. 18a LPN (RO 2003 249).
 
 451.34
 
 Batraciens
 
+la protection doit être tenu de prendre toutes mesures possibles pour assurer la
+protection, la reconstitution ou, à défaut, le remplacement adéquat.
 2 On admet en outre des dérogations aux buts de la protection des objets fixes
 lorsque:
 
@@ -164,12 +169,12 @@ l’exploitation d’installations de pisciculture existantes l’exige;
 c.
 
 des mesures doivent être prises en vertu de la loi du 24 janvier 1991 sur la
-protection des eaux2;
+protection des eaux3;
 
 d.
 
 des mesures doivent être prises en vertu de l’ordonnance du 26 août 1998
-sur les sites contaminés3;
+sur les sites contaminés4;
 
 e.
 
@@ -190,7 +195,7 @@ l’art. 5, al. 2.
 2 Les cantons veillent en particulier à ce que les plans et les prescriptions réglant le
 
 mode d’utilisation du sol au sens de la loi du 22 juin 1979 sur l’aménagement du
-territoire4 soient conformes à la présente ordonnance.
+territoire5 soient conformes à la présente ordonnance.
 Art. 9
 
 Délais
@@ -210,11 +215,10 @@ Réparation des atteintes
 
 Les cantons veillent, chaque fois que l’occasion se présente, à ce que les atteintes
 déjà portées à l’objet soient réparées dans la mesure du possible. Dans le cas des
-objets itinérants, les accords convenus en vertu de l’art. 5, al. 2, seront pris en considération.
 
-2
 3
 4
+5
 
 RS 814.20
 RS 814.680
@@ -224,9 +228,10 @@ RS 700
 
 451.34
 
-Art. 12
-
 Protection de la nature et du paysage
+
+objets itinérants, les accords convenus en vertu de l’art. 5, al. 2, seront pris en considération.
+Art. 12
 
 Devoirs de la Confédération
 
@@ -252,7 +257,7 @@ Prestations de la Confédération
 vues par la présente ordonnance.
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 5, 8, 11 et 16
 de la présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du
-16 janvier 1991 sur la protection de la nature et du paysage (OPN)5.
+16 janvier 1991 sur la protection de la nature et du paysage (OPN)6.
 
 Art. 15
 
@@ -266,9 +271,9 @@ Disposition transitoire
 
 1 La protection des objets mentionnés dans l’annexe 4 est régie, jusqu’à la décision
 
-d’inscription dans l’annexe 1 ou 2, par l’art. 29, al. 1, let. a, OPN6 ainsi que par
+d’inscription dans l’annexe 1 ou 2, par l’art. 29, al. 1, let. a, OPN7 ainsi que par
 l’art. 10 de la présente ordonnance.
-2 Ces objets sont décrits dans les documents de la consultation du 21 juin 19947. Ils
+2 Ces objets sont décrits dans les documents de la consultation du 21 juin 19948. Ils
 
 peuvent être consultés auprès des services désignés à l’art. 4, al. 2.
 Art. 17
@@ -277,9 +282,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2001.
 
-5
 6
 7
+8
 
 4
 
@@ -300,7 +305,7 @@ N°
 
 Localité
 
-Commune(s)8
+Commune(s)9
 
 Canton de Zurich
 ZH
@@ -404,7 +409,7 @@ ZH
 444
 450
 
-8
+9
 
 Liste officielle des communes de la Suisse, mutation no 50, juin 2001
 
@@ -687,9 +692,9 @@ Rüti
 Winterthur
 Zürich
 Adliswil, Zürich
-Dietikon9
-Altikon10
-Kappel a.A., Knonau11
+Dietikon10
+Altikon11
+Kappel a.A., Knonau12
 
 Canton de Berne
 
@@ -697,9 +702,9 @@ BE 240
 BE 254
 BE 262
 
-9
 10
 11
+12
 
 Büeltigen-Weiher
 Kallnach
@@ -933,7 +938,7 @@ Oberbipp
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière12
+La Ferrière13
 
 BE
 BE
@@ -1007,7 +1012,7 @@ LU
 425
 434
 
-12
+13
 
 L’objet est situé dans les communes de La Ferrière BE/La Chaux-de-Fonds NE/
 Les Bois JU
@@ -1311,7 +1316,7 @@ Steinhauser Weiher
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen13
+Baar, Steinhausen14
 
 FR
 FR
@@ -1352,7 +1357,7 @@ Les Nex
 Les Dailles
 Sur Plian, Les Cases
 
-13
+14
 
 L’objet est situé dans les communes de Baar, Steinhausen ZG/Kappel a.A., Knonau ZH
 
@@ -1612,7 +1617,7 @@ AR 118
 
 Wissenbachschlucht
 
-Herisau14
+Herisau15
 
 Canton d’Appenzell Rh.-Intérieures
 Sans objet
@@ -1665,7 +1670,7 @@ Rheineck, Thal
 St. Margrethen
 Thal
 
-14
+15
 
 L’objet est situé dans les communes de Herisau AR/Flawil SG
 
@@ -1750,8 +1755,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil15
-Muolen16
+Flawil16
+Muolen17
 
 SG
 SG
@@ -1825,8 +1830,8 @@ TG
 118
 40
 
-15
 16
+17
 
 L’objet est situé dans les communes de Flawil SG/Herisau AR
 L’objet est situé dans les communes de Muolen SG/Amriswil, Zihlschlacht-Sitterdorf TG
@@ -2003,7 +2008,7 @@ Neugüeter
 Isola Sgraver
 
 Maienfeld
-San Vittore17
+San Vittore18
 
 Canton d’Argovie
 AG
@@ -2092,7 +2097,7 @@ Kohlschwärzi
 Schümel
 Graströchni Hard
 
-17
+18
 
 16
 
@@ -2320,7 +2325,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach18
+Spreitenbach19
 Staffelbach
 Stetten
 Strengelbach
@@ -2456,7 +2461,7 @@ Lindimatt
 Eggimoos
 Friedgraben
 
-18
+19
 
 L’objet est situé dans les communes de Spreitenbach AG/Dietikon ZH
 
@@ -2520,14 +2525,14 @@ Biessenhofer Weiher
 Hudelmoos
 
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf19
+Amriswil, ZihlschlachtSitterdorf20
 Hohentannen
 Frauenfeld
 Gachnang
 Felben-Wellhausen, Frauenfeld
 Neunforn
 Hüttlingen, Thundorf
-Uesslingen-Buch20
+Uesslingen-Buch21
 Kreuzlingen, Lengwil
 Kreuzlingen
 Eschenz, Wagenhausen
@@ -2601,8 +2606,8 @@ Kiesgrube Schürliwiesen
 Güttingersrüti
 Aue N Aachmündung
 
-19
 20
+21
 
 L’objet est situé dans les communes de Amriswil, Zihlschlacht-Sitterdorf TG/Muolen SG
 L’objet est situé dans les communes de Uesslingen-Buch TG/Altikon ZH
@@ -2728,7 +2733,7 @@ Pozza Moreggi Pedrinate
 Stagno Pra Vicc
 Prato Grande
 
-21
+22
 
 L’objet est situé dans les communes de Lumino TI/San Vittore GR
 
@@ -2740,7 +2745,7 @@ Locarno
 Gudo
 Gudo
 Gudo
-Lumino21
+Lumino22
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -3103,7 +3108,7 @@ Pointe du Grain
 Biaufond
 
 Cortaillod, Bevaix
-La Chaux-de-Fonds22
+La Chaux-de-Fonds23
 
 GE
 GE
@@ -3185,7 +3190,7 @@ JU
 4806
 4900
 
-22
+23
 
 L’objet est situé dans les communes de La Chaux-de-Fonds NE/La Ferrière BE/
 Les Bois JU
@@ -3286,7 +3291,7 @@ Bonfol, Vendlincourt
 Bonfol
 Bonfol
 Courgenay
-Les Bois23
+Les Bois24
 
 JU
 JU
@@ -3324,7 +3329,7 @@ BE
 8400
 1139
 
-23
+24
 
 L’objet est situé dans les communes de Les Bois JU/La Ferrière BE/
 La Chaux-de-Fonds NE
@@ -3344,7 +3349,7 @@ N°
 
 Localité
 
-Commune(s)24
+Commune(s)25
 
 Canton de Zurich
 ZH 61
@@ -3445,7 +3450,7 @@ Inwil
 Inwil
 Kulmerau
 
-24
+25
 
 Liste officielle des communes de la Suisse, mutation no. 50, juin 2001
 
@@ -3747,9 +3752,9 @@ Annexe 3
 (art. 4, al. 1)
 
 Description des sites de reproduction de batraciens
-d’importance nationale25
+d’importance nationale26
 
-25
+26
 
 28
 
@@ -3771,7 +3776,7 @@ N°
 
 Localité
 
-Commune(s)26
+Commune(s)27
 
 Canton de Berne
 BE
@@ -3890,7 +3895,7 @@ Walperswil
 Oberwil i. S.
 Reutigen
 
-26
+27
 
 Liste officielle des communes de la Suisse, mutation no. 50, juin 2001
 
