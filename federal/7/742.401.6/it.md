@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Ordinanza del DATEC del 3 dicembre 1996 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,10 @@ per ferrovia
 
 742.401.6
 
-del 3 dicembre 1996 (Stato 22 giugno 2004)
+del 3 dicembre 1996 (Stato 10 agosto 2004)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni,1
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
+delle comunicazioni,1
 visto l’articolo 43 dell’ordinanza del 5 novembre 19862 sul trasporto pubblico,
 ordina:
 Art. 1
@@ -43,8 +44,7 @@ a.
 per la classe 7 e l’allegato VII: la Divisione principale per la sicurezza degli
 impianti nucleari (DPSN) a Würenlingen;
 
-b.4 per tutti gli altri casi: l’Ispettorato federale delle merci pericolose (EGI) a Wallisellen sotto la sorveglianza dell’Ufficio federale dei trasporti (UFT) o, in
-luogo e vece dell’EGI, un perito che quest’ultimo avrà designato d’intesa con
+b.4 per tutti gli altri casi: l’Ispettorato federale delle merci pericolose (EGI) a Wallisellen sotto la sorveglianza dell’Ufficio federale dei trasporti (UFT) o, in luogo e vece dell’EGI, un perito che quest’ultimo avrà designato d’intesa con
 l’UFT.
 
 RU 1996 3436
@@ -55,8 +55,8 @@ RS 742.401
 3
 Il RID (Allegato I alla CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
 Estratti dell’All. e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
-delle costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna (vedi RU 2000
-1656, 2001 1609, 2004 2967).
+delle costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna
+(vedi RU 2000 1656, 2001 1609, 2004 2967, 2004 3631).
 4
 Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 778).
@@ -110,14 +110,16 @@ I seguenti oggetti:
 – UN 0379, UN 0055, cartucce propulsive con innesco
 della carica propulsiva
 non sono soggetti alle prescrizioni dei capitoli 1.3, 5.3, 7.2,
-7.5.11, disposizione speciale CV1 del RID, se sono soddisfatte le seguenti condizioni:
+7.5.11, disposizione speciale CV1 del RID, se sono
+soddisfatte le seguenti condizioni:
 1. Questi oggetti possono essere attribuiti a una delle
 denominazioni precitate solo previa intesa con l’autorità
 competente.
 2. Questi oggetti devono essere imballati secondo quanto
 indicato per ogni singolo caso nel capitolo 3.2 RID, tabella
-A colonne 8, 9a e 9b. Devono essere rispettate le prescrizioni generali d’imballaggio delle sottosezioni 4.1.1.1,
-4.1.1.2, 4.1.1.5 come pure le particolari prescrizioni
+A colonne 8, 9a e 9b. Devono essere rispettate le
+prescrizioni generali d’imballaggio delle sottosezioni
+4.1.1.1, 4.1.1.2, 4.1.1.5 come pure le particolari prescrizioni
 d’imballaggio delle sottosezioni 4.1.5.2, da 4.1.5.10 a
 4.1.5.14.
 3. La massa massima per ogni singolo collo e per ogni
@@ -180,8 +182,9 @@ riempimento e svuotamento di vagoni-cisterna, cisterne
 asportabili, contenitori-cisterna e cisterne intercambiabili
 (contenitori intercambiabili) nonché di veicoli batteria e
 MEGC (cfr. 4.3.2.3.3 RID) sono considerati equipaggiamenti di servizio delle cisterne. In occasione del primo
-esame, degli esami periodici e degli esami sull’equipaggiamento delle cisterne, l’autorità competente deve
-verificare l’ermeticità di questi dispositivi.
+esame, degli esami periodici e degli esami
+sull’equipaggiamento delle cisterne, l’autorità competente
+deve verificare l’ermeticità di questi dispositivi.
 Ai sensi di questo capoverso Rail Express è considerato un
 collo espresso.
 Disposizioni completive:
