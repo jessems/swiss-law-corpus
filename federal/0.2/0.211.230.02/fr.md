@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2003-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20031009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20031009-fr-pdf-a.pdf"
+version: "2004-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20040428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20040428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 28 octobre 2003)
+(Etat le 24 août 2004)
 
 Les Etats signataires de la présente
 Profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -54,7 +54,7 @@ doivent recourir à leurs procédures d’urgence.
 
 RO 1983 1694; FF 1983 I 101
 1
-Art. 1er let. b de l’AF du 21 juin 1983 (RO 1983 1680)
+Art. 1 let. b de l’AF du 21 juin 1983 (RO 1983 1680)
 
 1
 
@@ -225,7 +225,6 @@ immédiat.
 L’autorité judiciaire ou administrative, même saisie après l’expiration de la période
 d’un an prévue à l’alinéa précédent, doit aussi ordonner le retour de l’enfant, à
 moins qu’il ne soit établi que l’enfant s’est intégré dans son nouveau milieu.
-
 4
 
 Aspects civils de l'enlèvement international d'enfants
@@ -549,7 +548,6 @@ de droit international privé lors de sa Quatorzième session.
 Aspects civils de l'enlèvement international d'enfants
 
 0.211.230.02
-
 Annexe
 
 Requête en vue du retour
@@ -680,7 +678,8 @@ Enumération des pièces produites3
 
 Fait à
 le
-Signature et/ou cachet de l’Autorité centrale requérante ou du requérant
+Signature et/ou cachet de l’Autorité centrale
+requérante ou du requérant
 
 3
 
@@ -694,8 +693,7 @@ information sur la situation sociale de l’enfant; procuration conférée à l�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Liste des autorités centrales chargées de satisfaire aux
-obligations de la convention selon l’article 64
+Liste des autorités centrales chargées de satisfaire aux obligations de la convention selon l’article 64
 Suisse
 L’Office fédéral de justice du Département fédéral de justice et police
 
@@ -711,7 +709,7 @@ de la Haye: http://www.hcch.net/e/authorities/caabduct.html.
 
 Aspects civils de l'enlèvement international d'enfants
 
-Champ d’application de la convention le 9 octobre 2003
+Champ d’application de la convention le 28 avril 2004
 Etats parties
 
 Ratification
@@ -719,47 +717,45 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Afrique du Sud* a b
+Afrique du Sud* a
 Allemagne*
 Argentine
 Australie*
 Autriche
-Bahamas* a b
-Bélarus* a b
-Belize* a b
+Bahamas a
+Belgique
+Bélarus* a
+Belize* a
 Bosnie et Herzégovine
 Brésil* a
-Burkina Fasoa b
+Burkina Faso a
 Canada*
-Chili* a b
-Chine-Hong Kong*
-Chine-Macao*
-Chyprea b
-Colombiea b
-Costa Ricaa b
+Chili* a
+Chine
+Hong Kong*
+Macao*
+Chypre a
+Colombie a
+Costa Rica a
 Croatie
 Danemark*
-Equateura b
+Equateur a
 Espagne
 Estonie* a
 Etats-Unis*
-Fidjia
+Fidji a
 Finlande*
 France*
-Géorgiea
 Grèce*
 Guatemala* a
-Honduras* a b
-Hongriea b
+Géorgie a
+Honduras* a
+Hongrie a
 Irlande
-Islande* a b
+Islande* a
 Israël*
 Italie
-Lettoniea
-Luxembourg*
-Macédoine
-Maltea b
-Maurice* a b
+Lettonie* a
 
 8 juillet
 27 septembre
@@ -767,6 +763,7 @@ Maurice* a b
 29 octobre
 14 juillet
 1er octobre
+9 février
 12 janvier
 22 juin
 1er octobre
@@ -774,6 +771,52 @@ Maurice* a b
 25 mai
 2 juin
 23 février
+
+1997 A
+1990
+1991
+1986
+1988
+1993 A
+1999
+1998 A
+1989 A
+1993 S
+1999 A
+1992 A
+1983
+1994 A
+
+1er août
+1er décembre
+1er juin
+1er janvier
+1er octobre
+1er octobre
+1er mai
+1er février
+1er septembre
+6 mars
+1er novembre
+1er octobre
+1er décembre
+1er octobre
+
+1998
+1990
+1991
+1987
+1988
+1994
+1999
+2001
+1992
+1992
+2003
+1994
+1983
+1994
+
 16 juin
 26 novembre
 4 novembre
@@ -788,9 +831,9 @@ Maurice* a b
 16 mars
 25 mai
 16 septembre
-24 juillet
 19 mars
 6 février
+24 juillet
 20 décembre
 7 avril
 16 juillet
@@ -798,26 +841,7 @@ Maurice* a b
 4 septembre
 22 février
 15 novembre
-8 octobre
-23 septembre
-26 octobre
-23 mars
 
-Entrée en vigueur
-
-1997 A
-1990
-1991
-1986
-1988
-1993 A
-1998 A
-1989 A
-1993 S
-1999 A
-1992 A
-1983
-1994 A
 1997
 1999
 1994 A
@@ -832,9 +856,9 @@ Entrée en vigueur
 1999 A
 1994
 1982
-1997 A
 1993
 2002 A
+1997 A
 1993 A
 1986 A
 1991
@@ -842,24 +866,7 @@ Entrée en vigueur
 1991
 1995
 2001 A
-1986
-1993 S
-1999 A
-1993 A
 
-1er août
-1er décembre
-1er juin
-1er janvier
-1er octobre
-1er octobre
-1er février
-1er septembre
-6 mars
-1er novembre
-1er octobre
-1er décembre
-1er octobre
 1er septembre
 20 décembre
 1er mai
@@ -874,8 +881,8 @@ Entrée en vigueur
 1er novembre
 1er août
 1er décembre
-1er novembre
 1er juin
+1er novembre
 1er novembre
 1er octobre
 1er septembre
@@ -884,24 +891,7 @@ Entrée en vigueur
 1er décembre
 1er mai
 1er novembre
-1er janvier
-1er décembre
-1er février
-1er octobre
 
-1998
-1990
-1991
-1987
-1988
-1994
-2001
-1992
-1992
-2003
-1994
-1983
-1994
 1997
 1999
 1997
@@ -916,8 +906,8 @@ Entrée en vigueur
 2003
 1994
 1983
-2003
 1993
+2003
 2003
 1994
 1992
@@ -926,10 +916,13 @@ Entrée en vigueur
 1991
 1995
 2003
-1987
-1991
-2001
-1994
+
+5
+
+Entrée en vigueur5
+
+Date d’entrée en vigueur entre la Suisse et ce pays.
+
 17
 
 0.211.230.02
@@ -943,114 +936,103 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mexiquea b
-Monaco* a b
+Entrée en vigueur
+
+Luxembourg*
+Macédoine
+Malte a
+Maurice* a
+Mexique a
+Monaco* a
 Norvège*
-Nouvelle-Zélande* a b
-Ouzbékistan* a b
-Panama* a b
-Paraguaya
+Nouvelle-Zélande* a
+Ouzbékistan* a
+Panama* a
+Paraguay a
 Pays-Bas*
-Pérou
-Polognea b
+Pérou a
+Pologne* a
 Portugal
-République tchèque
-Roumaniea b
+République tchèque*
+Roumanie a
 Royaume-Uni*
 Bermudes
 Ile de Man
 Iles Cayman
 Iles Falkland*
 Montserrat
-Saint-Kitts-et-Nevis* a b
+Saint-Kitts-et-Nevis* a
 Serbie-et-Monténégro
 Slovaquie*
-Slovéniea b
+Slovénie a
 Sri Lanka* a
 Suède*
 Suisse
 Thaïlande* a
-Turkménistana b
+Turkménistan a
 Turquie*
-Uruguaya b
-Venezuela*
-Zimbabwe* a b
 
-20 juin
-12 novembre
-9 janvier
-31 mai
-31 mai
-2 février
-13 mai
-12 juin
-28 mai
-10 août
-29 septembre
-15 décembre
-20 novembre
-20 mai
-21 décembre
-28 juin
-8 mai
-26 mars
-10 décembre
-31 mai
-26 avril
-7 novembre
-22 mars
-28 septembre
-22 mars
-11 octobre
-14 août
-29 décembre
-31 mai
-16 novembre
-16 octobre
-4 avril
-
-*
-
-a
-b
-
-18
-
-Entrée en vigueur
-
-1991 A
-1992 A
-1989
-1991 A
-1999 A
-1994 A
-1998 A
-1990
-2001 A
-1992 A
-1983
-1997
-1992 A
+8 octobre
 1986
-1998
-1991
-1998
-1998
-1998
-1994 A
-2001 S
-2000
-1994 A
-2001 A
-1989
-1983
-2002 A
-1997 A
-2000
+23 septembre 1993 S
+26 octobre
 1999 A
-1996
-1995 A
+23 mars
+1993 A
+20 juin
+1991 A
+12 novembre 1992 A
+9 janvier
+1989
+31 mai
+1991 A
+31 mai
+1999 A
+2 février
+1994 A
+13 mai
+1998 A
+12 juin
+1990
+28 mai
+2001 A
+10 août
+1992 A
+29 septembre 1983
+15 décembre 1997
+20 novembre 1992 A
+20 mai
+1986
+21 décembre 1998
+28 juin
+1991
+8 mai
+1998
+26 mars
+1998
+10 décembre 1998
+31 mai
+1994 A
+26 avril
+2001 S
+7 novembre 2000
+22 mars
+1994 A
+28. septembre 2001 A
+22 mars
+1989
+11 octobre
+1983
+14 août
+2002 A
+29 décembre 1997 A
+31 mai
+2000
 
+1er janvier
+1er décembre
+1er février
+1er octobre
 1er septembre
 1er octobre
 1er avril
@@ -1080,10 +1062,13 @@ Entrée en vigueur
 1er novembre
 1er février
 1er août
-1er février
-1er janvier
-1er mai
 
+18
+
+1987
+1991
+2001
+1994
 1992
 1994
 1989
@@ -1113,15 +1098,59 @@ Entrée en vigueur
 2003
 2001
 2000
+
+0.211.230.02
+
+Aspects civils de l'enlèvement international d'enfants
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Uruguay a
+Venezuela*
+Zimbabwe* a
+
+16 novembre
+16 octobre
+4 avril
+
+*
+
+a
+
+Entrée en vigueur
+
+1999 A
+1996
+1995 A
+
+1er février
+1er janvier
+1er mai
+
 2001
 1997
 1997
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+Réserves et déclarations, voir ci-après.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
 www.hcch.net/f/status ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-En vertu de l’article 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
-les Etats contractants qui auront déclaré accepter cette adhésion.
-Date d’entrée en vigueur entre la Suisse et ce pays. Un tableau concernant les rapports
-individuls d’entrée en vigueur entre les Etats parties à la convention est aussi disponible à
-l’adresse du site Internet de la Conférence de la Haye.
+En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
+les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
+les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
+disponible à l’adresse du site Internet de la Conférence de la Haye
+http://www.hcch.net/f/status/stat28f.html.
+
+19
+
+0.211.230.02
+
+20
+
+Droit des personnes, de la famille et des successions. Droits réels
