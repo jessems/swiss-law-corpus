@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20030701-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.441.1
 
 (OPP 2)
-du 18 avril 1984 (Etat le 24 juin 2003)
+du 18 avril 1984 (Etat le 7 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 97, al. 1, de la loi fédérale du 25 juin 19821 sur la prévoyance
@@ -69,10 +69,10 @@ ainsi que les conjoints de ces parents;
 l’entreprise pour l’exploiter personnellement.
 
 2 Les salariés sans activité en Suisse ou dont l’activité en Suisse n’a probablement
+
 pas un caractère durable, et qui bénéficient de mesures de prévoyance suffisantes à
 l’étranger, seront exemptés de l’assurance obligatoire à condition qu’ils en fassent la
 demande à l’institution de prévoyance compétente.
-
 RO 1984 543
 1
 RS 831.40
@@ -83,10 +83,12 @@ RS 831.40
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3 Les salariés non soumis à l’assurance obligatoire en vertu de l’al. 1, let. a et e, peuvent se faire assurer à titre facultatif aux mêmes conditions que des indépendants.
-4 Les salariés non soumis à l’assurance obligatoire en vertu de l’al. 1, let. b et c,
-peuvent se faire assurer à titre facultatif conformément à l’art. 46 LPP.
+3 Les salariés non soumis à l’assurance obligatoire en vertu de l’al. 1, let. a et e, peu-
 
+vent se faire assurer à titre facultatif aux mêmes conditions que des indépendants.
+4 Les salariés non soumis à l’assurance obligatoire en vertu de l’al. 1, let. b et c,
+
+peuvent se faire assurer à titre facultatif conformément à l’art. 46 LPP.
 Art. 2
 
 Salaire annuel dans les cas spéciaux
@@ -108,8 +110,8 @@ Elle peut faire abstraction d’éléments de salaire de nature occasionnelle;
 
 b.
 
-Elle peut fixer d’avance le salaire coordonné annuel à partir du dernier
-salaire annuel connu; les changements déjà convenus au moment de la fixation du salaire coordonné seront pris en considération;
+Elle peut fixer d’avance le salaire coordonné annuel à partir du dernier salaire annuel connu; les changements déjà convenus au moment de la fixation
+du salaire coordonné seront pris en considération;
 
 c.
 
@@ -117,11 +119,11 @@ Elle peut, dans les professions où les conditions d’occupation et de rétribu
 selon le salaire moyen de chaque catégorie professionnelle.
 
 2 L’institution de prévoyance peut aussi s’écarter du salaire annuel et déterminer le
+
 salaire coordonné par période de paie. Les montants-limites fixés aux art. 2, 7, 8 et
 46 LPP doivent être alors convertis pour la période de paie correspondante. Si le
 salaire tombe momentanément au-dessous du montant-limite minimum, le salarié
 demeure néanmoins assujetti à l’assurance obligatoire.
-
 Art. 4
 
 Salaire coordonné d’assurés à demi-invalides
@@ -170,19 +172,23 @@ L’assurance produit ses effets dès le jour où le salarié commence ou aurait
 prend le chemin pour se rendre au travail.
 
 Section 2
-Art. 7
 
 Affiliation obligatoire de l’employeur
+
+Art. 7
+
 Effets de l’affiliation à une ou plusieurs institutions de prévoyance
 (art. 10, al. 1, LPP)
 
 1 L’affiliation de l’employeur à une institution de prévoyance enregistrée entraîne
+
 l’assurance, auprès de cette institution, de tous les salariés soumis à la loi.
 2 Si l’employeur veut s’affilier à plusieurs institutions de prévoyance enregistrées, il
 
 doit définir chaque groupe d’assurés de telle manière que tous les salariés soumis à
 la loi soient assurés. En cas de lacunes dans la définition des groupes d’assurés, les
-institutions de prévoyance sont solidairement tenues de verser les prestations légales. Elles peuvent exercer un droit de recours contre l’employeur.
+institutions de prévoyance sont solidairement tenues de verser les prestations légales.
+Elles peuvent exercer un droit de recours contre l’employeur.
 Art. 8
 
 Affiliation provisoire
@@ -191,7 +197,9 @@ Affiliation provisoire
 1 Jusqu’au 31 décembre 1987, l’employeur peut s’affilier provisoirement à une insti-
 
 tution de prévoyance.
-2 Pendant cette période transitoire, l’employeur peut quitter l’institution de prévoyance pour la fin d’une année civile, moyennant un délai de résiliation de six
+2 Pendant
+
+cette période transitoire, l’employeur peut quitter l’institution de prévoyance pour la fin d’une année civile, moyennant un délai de résiliation de six
 mois.
 
 3
@@ -210,7 +218,9 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 Contrôle de l’affiliation
 (art. 11, al. 4, LPP)
 
-1 L’employeur doit fournir à sa caisse de compensation AVS tous les renseignements nécessaires au contrôle de son affiliation.
+1 L’employeur doit fournir à sa caisse de compensation AVS tous les renseigne-
+
+ments nécessaires au contrôle de son affiliation.
 2 Il doit lui remettre une attestation de son institution de prévoyance certifiant qu’il
 
 est affilié conformément à la LPP. Lorsqu’il est le seul employeur affilié à l’institution de prévoyance, une copie de la décision d’enregistrement délivrée par l’autorité
@@ -220,8 +230,8 @@ de surveillance constitue une attestation suffisante.
 l’employeur qui ne satisfait pas à son obligation d’être affilié. Elle lui transmet le
 dossier.
 4 L’Office fédéral des assurances sociales fournit aux caisses de compensation AVS
-des directives, notamment sur la procédure à suivre et sur le moment du contrôle.
 
+des directives, notamment sur la procédure à suivre et sur le moment du contrôle.
 Art. 10
 
 Renseignements à fournir par l’employeur
@@ -277,8 +287,8 @@ Des bonifications de vieillesse sans intérêt, calculées jusqu’à la survena
 du cas d’assurance ou jusqu’à la sortie de l’assuré.
 
 4 Si l’assuré entre dans l’institution de prévoyance en cours d’année, le compte de
-vieillesse sera crédité, en fin d’année civile:
 
+vieillesse sera crédité, en fin d’année civile:
 a.
 
 Du montant de l’avoir de vieillesse transféré correspondant à la prévoyance
@@ -304,11 +314,13 @@ a.
 
 pour la période jusqu’au 31 décembre 2002: d’au moins 4 %;
 
-b.
+b.7
 
-pour la période à partir du 1er janvier 2003: d’au moins 3,25 %.
+pour la période à partir du 1er janvier 2003 jusqu’au 31 décembre 2003: d’au
+moins 3,25 %;
 
-Art. 12a7
+c.8 pour la période à partir du 1er janvier 2004: d’au moins 2,25 %.
+Art. 12a9
 
 Examen du taux d’intérêt minimal
 (art. 15, al. 2, LPP)
@@ -331,23 +343,18 @@ l’art. 44a sont prises en considération pour l’établissement du taux d’i
 
 nécessaires à cet examen. La Commission fédérale de la prévoyance professionnelle
 est consultée dans le cadre de l’examen du taux d’intérêt minimal.
-Art. 12b8
-
-Modification du taux d’intérêt minimal
-(art. 15, al. 2, LPP)
-
-Les Commissions de la sécurité sociale et de la santé publique des deux Conseils et
-les partenaires sociaux sont consultés préalablement à toute modification du taux
-d’intérêt minimal.
 
 6
 7
 8
+9
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3904).
-Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3904).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3523).
+Introduite par le ch. I de l’O du 10 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3523).
 Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3904).
 
@@ -355,9 +362,17 @@ Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 
 
 831.441.1
 
-Art. 13
+Art. 12b10
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+Modification du taux d’intérêt minimal
+(art. 15, al. 2, LPP)
+
+Les Commissions de la sécurité sociale et de la santé publique des deux Conseils et
+les partenaires sociaux sont consultés préalablement à toute modification du taux
+d’intérêt minimal.
+Art. 13
 
 Age déterminant pour le calcul des bonifications de vieillesse
 (art. 16 LPP)
@@ -367,7 +382,7 @@ de la différence entre l’année civile en cours et l’année de naissance.
 Art. 14
 
 Compte de vieillesse de l’assuré invalide
-(art. 15, 34, al. 1, let. b, LPP et 18 LFLP9)10
+(art. 15, 34, al. 1, let. b, LPP et 18 LFLP11)12
 
 1 Dans la perspective d’une réinsertion possible dans la vie active, l’institution de
 
@@ -375,6 +390,7 @@ prévoyance doit continuer de tenir, jusqu’à l’âge-terme de la vieillesse,
 vieillesse de l’invalide auquel elle verse une rente.
 2 L’avoir de vieillesse de l’invalide doit porter intérêt.
 3 Le salaire coordonné durant la dernière année d’assurance (art. 18) sert de base au
+
 calcul des bonifications de vieillesse durant l’invalidité.
 4 Lorsque le droit à la rente d’invalidité s’éteint par suite de disparition de l’invali-
 
@@ -386,30 +402,44 @@ Cas d’invalidité partielle
 (art. 15 et 34, al. 1, let. b, LPP)
 
 Si l’assuré est mis au bénéfice d’une demi-rente d’invalidité, l’institution de prévoyance partage l’avoir de vieillesse en deux parties égales. Une moitié sera traitée
-conformément à l’article 14. L’autre moitié sera assimilée à l’avoir de vieillesse d’un
-assuré valide et sera traitée, en cas de dissolution des rapports de travail, conformément aux art. 3 à 5 LFLP11.12
+conformément à l’article 14. L’autre moitié sera assimilée à l’avoir de vieillesse
+d’un assuré valide et sera traitée, en cas de dissolution des rapports de travail,
+conformément aux art. 3 à 5 LFLP13.14
 Art. 16
 
 Détermination de la prestation de libre passage relevant de
 l’assurance obligatoire
-(art. 15 LPP et 18 LFLP13)14
+(art. 15 LPP et 18 LFLP15)16
 
 1 Lors du transfert de la prestation de libre passage, l’institution de prévoyance doit
 
 mentionner séparément l’avoir de vieillesse acquis en vertu de la LPP. Si l’assuré a
-atteint l’âge de 50 ans, elle indiquera aussi l’avoir de vieillesse acquis à cette date
-...15.
-2 Sont aussi réputés partie de l’avoir de vieillesse acquis en vertu de la LPP:
-
-9
 10
 11
 12
 13
 14
 15
+16
 
 6
+
+Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3904).
+RS 831.42
+Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+RS 831.42
+Nouvelle teneur de la phrase selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+RS 831.42
+Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+
+831.441.1
+
+OPP 2
+
+atteint l’âge de 50 ans, elle indiquera aussi l’avoir de vieillesse acquis à cette date
+...17.
+2 Sont aussi réputés partie de l’avoir de vieillesse acquis en vertu de la LPP:
 
 a.
 
@@ -420,30 +450,19 @@ b.
 Les bonifications de vieillesse supplémentaires inscrites aux comptes de
 vieillesse en vertu de l’art. 70, al. 2, LPP.
 
-RS 831.42
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-RS 831.42
-Nouvelle teneur de la phrase selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-RS 831.42
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-Parenthèse abrogée par le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-
-831.441.1
-
-OPP 2
-
 Section 4
-Art. 17
 
 Prestations d’assurance
+
+Art. 17
+
 Taux de conversion pour le calcul de la rente de vieillesse
 (art. 14 LPP)
 
 1 Le taux de conversion minimum pour le calcul de la rente de vieillesse s’élève à
 
-7,2 % de l’avoir de vieillesse. Il s’applique sans égard au sexe et à l’état civil de
-l’assuré.
-2 et 3 ...16
+7,2 % de l’avoir de vieillesse. Il s’applique sans égard au sexe et à l’état civil de l’assuré.
+2 et 3 ...18
 
 Art. 18
 
@@ -456,12 +475,14 @@ et d’invalidité
 surance correspond au dernier salaire coordonné annuel fixé en vue du calcul des
 bonifications de vieillesse (art. 3, al. 1).
 2 Si l’institution de prévoyance s’écarte du salaire annuel pour déterminer le salaire
-coordonné (art. 3, al. 2), elle prendra en considération le salaire coordonné des
-douze derniers mois. Quand l’assuré se trouve dans l’institution depuis moins longtemps, le salaire coordonné sera obtenu en convertissant en salaire annuel le salaire
-afférent à cette période.
-3 Si, durant l’année qui précède la survenance du cas d’assurance, l’assuré n’a pas
-joui de sa pleine capacité de gain pour cause de maladie, d’accident ou d’autres circonstances semblables, le salaire coordonné sera calculé sur la base du salaire correspondant à une capacité de gain entière.
 
+coordonné (art. 3, al. 2), elle prendra en considération le salaire coordonné des douze
+derniers mois. Quand l’assuré se trouve dans l’institution depuis moins longtemps, le
+salaire coordonné sera obtenu en convertissant en salaire annuel le salaire afférent à
+cette période.
+3 Si, durant l’année qui précède la survenance du cas d’assurance, l’assuré n’a pas
+
+joui de sa pleine capacité de gain pour cause de maladie, d’accident ou d’autres circonstances semblables, le salaire coordonné sera calculé sur la base du salaire correspondant à une capacité de gain entière.
 Art. 19
 
 Prestations de survivants en cas de décès du bénéficiaire
@@ -471,12 +492,23 @@ d’une demi-rente d’invalidité
 1 Quand le bénéficiaire d’une demi-rente d’invalidité décède, ses survivants ont droit
 
 à des prestations calculées sur la rente d’invalidité convertie en rente entière.
-2 L’institution de prévoyance peut toutefois déduire d’autres prestations de survi-
+2 L’institution
 
-vants revenant aux ayants droit en vertu de la LPP jusqu’à concurrence de la moitié
-au plus de ses prestations légales. Elle peut tenir compte dans la même mesure des
-prestations provenant de polices de libre passage ou d’autres formes équivalentes
-assurant le maintien de la prévoyance (art. 4, al. 1, LFLP17)18.
+de prévoyance peut toutefois déduire d’autres prestations de survivants revenant aux ayants droit en vertu de la LPP jusqu’à concurrence de la
+
+17
+18
+
+Parenthèse abrogée par le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+Abrogés par le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+
+7
+
+831.441.1
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
+moitié au plus de ses prestations légales. Elle peut tenir compte dans la même mesure des prestations provenant de polices de libre passage ou d’autres formes équivalentes assurant le maintien de la prévoyance (art. 4, al. 1, LFLP19)20.
 Art. 20
 
 Droit de la femme divorcée à des prestations de survivants
@@ -485,50 +517,64 @@ Droit de la femme divorcée à des prestations de survivants
 1 La femme divorcée est assimilée à la veuve en cas de décès de son ancien mari à la
 
 condition que son mariage ait duré dix ans au moins et qu’elle ait bénéficié, en vertu
-16
-17
-18
-
-Abrogés par le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-RS 831.42
-Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
-
-7
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 du jugement de divorce, d’une rente ou d’une indemnité en capital en lieu et place
 d’une rente viagère.
 2 L’institution de prévoyance peut néanmoins réduire ses prestations dans la mesure
+
 où, ajoutées à celles des autres assurances, en particulier celles de l’AVS ou de l’AI,
 elles dépassent le montant des prétentions découlant du jugement de divorce.
 
 Section 5
-Art. 21
 
 Génération d’entrée
+
+Art. 21
+
 Bonifications complémentaires uniques
 (art. 33 LPP)
 
-1 L’assuré a droit à une bonification complémentaire de vieillesse unique (bonification complémentaire) lorsque son salaire coordonné est inférieur à 20 400 francs.19
-2 Le montant de la bonification complémentaire est égal à celui de l’avoir de
-vieillesse de l’assuré. Il est toutefois réduit dans la mesure où l’avoir de vieillesse
-total (avoir de vieillesse et bonification complémentaire) dépasse l’avoir de
-vieillesse d’un assuré dont le salaire coordonné serait de 13 360 francs en 1985, de
+1 L’assuré a droit à une bonification complémentaire de vieillesse unique (bonifica-
+
+tion complémentaire) lorsque son salaire coordonné est inférieur à 20 400 francs.21
+2 Le montant de la bonification complémentaire est égal à celui de l’avoir de vieil-
+
+lesse de l’assuré. Il est toutefois réduit dans la mesure où l’avoir de vieillesse total
+(avoir de vieillesse et bonification complémentaire) dépasse l’avoir de vieillesse
+d’un assuré dont le salaire coordonné serait de 13 360 francs en 1985, de
 13 940 francs en 1986 de même qu’en 1987, de 14 520 francs en 1988 ainsi qu’en
 1989, de 15 480 francs en 1990 ainsi qu’en 1991, de 17 400 francs en 1992 et de
 18 240 francs en 1993 ainsi qu’en 1994, de 18 720 francs en 1995 ainsi qu’en 1996,
 de 19 200 francs en 1997 ainsi qu’en 1998, de 19 440 francs en 1999 ainsi qu’en
 2000, de 19 920 francs en 2001 ainsi qu’en 2002 et de 20 400 francs à partir du
-1er janvier 2003.20 L’Office fédéral des assurances sociales publiera des tables précisant cette limite supérieure.
+1er janvier 2003.22 L’Office fédéral des assurances sociales publiera des tables précisant cette limite supérieure.
 3 En cas d’invalidité ou de décès, la bonification complémentaire est déterminée
 
 comme en cas de vieillesse. Elle est toutefois réduite du montant des bonifications
 de vieillesse afférentes aux années futures (art. 24, al. 2, let. b, LPP).
-4 L’institution de prévoyance pourra également tenir compte des prestations auxquelles des assurés ont droit en vertu de mesures de prévoyance prises antérieurement à la LPP (art. 32, al. 2, LPP).
 
+19
+20
+21
+
+22
+
+8
+
+RS 831.42
+Nouvelle teneur de la parenthèse selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3452).
+Nouvelle teneur selon le ch. I de l’O 03 du 30 oct. 2002 sur l’adaptation des montantslimites de la prévoyance professionnelle, en vigueur depuis le 1er janv. 2003
+(RO 2002 3906).
+Nouvelle teneur de la phrase selon le ch. I de l’O 03 du 30 oct. 2002 sur l’adaptation des
+montants-limites de la prévoyance professionnelle, en vigueur depuis le 1er janv. 2003
+(RO 2002 3906).
+
+831.441.1
+
+OPP 2
+
+4 L’institution de prévoyance pourra également tenir compte des prestations aux-
+
+quelles des assurés ont droit en vertu de mesures de prévoyance prises antérieurement à la LPP (art. 32, al. 2, LPP).
 Art. 22
 
 Réduction des bonifications complémentaires
@@ -538,28 +584,11 @@ L’institution de prévoyance peut réduire les bonifications complémentaires 
 cas suivants:
 a.
 
-19
-
-20
-
-8
-
 Lorsque la faiblesse du salaire coordonné est due à des circonstances spéciales et ne correspond visiblement pas à la notion de revenus modestes;
-
-Nouvelle teneur selon le ch. I de l’O 03 du 30 oct. 2002 sur l’adaptation des montantslimites de la prévoyance professionnelle, en vigueur depuis le 1er janv. 2003
-(RO 2002 3906).
-Nouvelle teneur de la phrase selon le ch. I de l’O 03 du 30 oct. 2002 sur l’adaptation des
-montants-limites de la prévoyance professionnelle, en vigueur depuis le 1er janv. 2003
-(RO 2002 3906).
-
-OPP 2
-
-831.441.1
 
 b.
 
-Lorsque les ressources à la disposition de l’institution de prévoyance en
-vertu de l’art. 70 LPP ne suffisent pas à financer les bonifications complémentaires.
+Lorsque les ressources à la disposition de l’institution de prévoyance en vertu de l’art. 70 LPP ne suffisent pas à financer les bonifications complémentaires.
 
 Art. 23
 
@@ -573,8 +602,7 @@ l’impossibilité d’utiliser le 1 pour cent des salaires coordonnés pour les
 prévues à l’art. 70, al. 1, LPP. Cette condition est remplie lorsque:
 a.
 
-L’institution de prévoyance assure essentiellement des personnes qui la
-quittent avant d’avoir atteint l’âge-terme de la vieillesse;
+L’institution de prévoyance assure essentiellement des personnes qui la quittent avant d’avoir atteint l’âge-terme de la vieillesse;
 
 b.
 
@@ -585,6 +613,7 @@ c.
 La structure de l’institution de prévoyance risque de provoquer une discontinuité particulièrement forte des cas d’assurance.
 
 2 Si l’institution de prévoyance comprend plusieurs communautés de risques, le al. 1
+
 est applicable à chacune d’elles.
 3 L’institution de prévoyance doit allouer les bonifications supplémentaires annuel-
 
@@ -595,27 +624,16 @@ Surindemnisation et coordination avec d’autres assurances sociales
 Art. 24
 
 Avantages injustifiés
-(art. 34a, LPP)21
+(art. 34a, LPP)23
 
-1 L’institution de prévoyance peut réduire les prestations d’invalidité et de survi-
+1 L’institution de prévoyance peut réduire les prestations d’invalidité et de survivants
 
-vants dans la mesure où, ajoutées à d’autres revenus à prendre en compte, elles
-dépassent 90 % du gain annuel dont on peut présumer que l’intéressé est privé.
-2 Sont considérées comme des revenus à prendre en compte, les prestations d’un
-
-type et d’un but analogues qui sont accordées à l’ayant droit en raison de l’événement dommageable, telles que les rentes ou les prestations en capital prises à leur
-valeur de rentes provenant d’assurances sociales ou d’institutions de prévoyance
-suisses et étrangères, à l’exception des allocations pour impotents, des indemnités
-pour atteinte à l’intégrité et de toutes autres prestations semblables. Le revenu provenant d’une activité lucrative exercée par un assuré invalide est aussi pris en
-compte.22
-
-21
-22
+dans la mesure où, ajoutées à d’autres revenus à prendre en compte, elles dépassent
+90 % du gain annuel dont on peut présumer que l’intéressé est privé.
+23
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3729).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
 
 9
 
@@ -623,25 +641,44 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-3 Les revenus de la veuve et des orphelins sont comptés ensemble.23
-4 L’ayant droit est tenu de renseigner l’institution de prévoyance sur tous les revenus
-à prendre en compte.
-5 L’institution de prévoyance peut en tout temps réexaminer les conditions et l’étendue d’une réduction et adapter ses prestations si la situation se modifie de façon
-importante.
+2 Sont considérées comme des revenus à prendre en compte, les prestations d’un
 
-Art. 2524
+type et d’un but analogues qui sont accordées à l’ayant droit en raison de l’événement dommageable, telles que les rentes ou les prestations en capital prises à leur
+valeur de rentes provenant d’assurances sociales ou d’institutions de prévoyance
+suisses et étrangères, à l’exception des allocations pour impotents, des indemnités
+pour atteinte à l’intégrité et de toutes autres prestations semblables. Le revenu provenant d’une activité lucrative exercée par un assuré invalide est aussi pris en
+compte.24
+3 Les revenus de la veuve et des orphelins sont comptés ensemble.25
+4 L’ayant droit est tenu de renseigner l’institution de prévoyance sur tous les revenus
+
+à prendre en compte.
+5 L’institution de prévoyance peut en tout temps réexaminer les conditions et l’éten-
+
+due d’une réduction et adapter ses prestations si la situation se modifie de façon
+importante.
+Art. 2526
 
 Coordination avec l’assurance-accidents et l’assurance-militaire
-(art. 34a, LPP)25
+(art. 34a, LPP)27
 
 1 L’institution de prévoyance peut réduire ses prestations conformément à l’art. 24
 
 lorsque l’assurance-accidents ou l’assurance militaire est mise à contribution pour le
 même cas d’assurance.
-2 Elle n’est pas obligée de compenser le refus ou la réduction de prestations que l’assurance-accidents ou l’assurance militaire a décidé parce que le cas d’assurance a été
+2 Elle n’est pas obligée de compenser le refus ou la réduction de prestations que l’as-
+
+surance-accidents ou l’assurance militaire a décidé parce que le cas d’assurance a été
 provoqué par la faute de l’ayant droit.
 3 Pour les assurés qui sont invalides à raison de 50 % au moins et qui ne reçoivent
+
 pas de rente d’invalidité LPP, l’institution de prévoyance doit, comme pour ses propres bénéficiaires de prestations (art. 14):
+
+24
+25
+26
+27
+
+10
 
 a.
 
@@ -651,10 +688,23 @@ b.
 
 verser d’éventuelles prestations de libre passage.
 
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3729).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3729).
+
+831.441.1
+
+OPP 2
+
 Art. 26
 
 Droits contre le tiers responsable
-(art. 34a, al. 1, LPP)26
+(art. 34a, al. 1, LPP)28
 
 L’institution de prévoyance peut, si son règlement le prévoit, exiger de celui qui
 demande des prestations de survivants ou d’invalidité qu’il lui cède ses droits envers
@@ -664,34 +714,10 @@ Art. 27
 
 Indemnités journalières de l’assurance-maladie en lieu et place du
 salaire
-(art. 34a, al. 1, et 26, al. 2, LPP)27
+(art. 34a, al. 1, et 26, al. 2, LPP)29
 
 L’institution de prévoyance peut différer le droit aux prestations d’invalidité jusqu’à
 épuisement des indemnités journalières, lorsque:
-
-23
-24
-25
-26
-27
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3729).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3729).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3729).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3729).
-
-OPP 2
-
-831.441.1
-
 a.
 
 L’assuré reçoit, en lieu et place du salaire entier, des indemnités journalières
@@ -702,9 +728,11 @@ b.
 Les indemnités journalières ont été financées au moins pour moitié par l’employeur.
 
 Chapitre 2
-Art. 28
 
 Assurance facultative
+
+Art. 28
+
 Adhésion à l’assurance facultative
 (art. 4, 44 et 46 LPP)
 
@@ -720,20 +748,37 @@ Salaire coordonné
 l’art. 8 LPP et à l’art. 3 de la présente ordonnance. Il est tenu compte de l’ensemble
 des revenus provenant d’une activité lucrative de l’assuré.
 2 Si l’assuré est aussi soumis à l’assurance obligatoire, le salaire coordonné dans
+
 l’assurance facultative est déterminé en déduisant du salaire coordonné total le
 salaire coordonné déjà couvert par l’assurance obligatoire.
-3 L’assuré est tenu d’annoncer à l’institution de prévoyance tous ses revenus provenant d’une activité lucrative, comme salarié ou comme indépendant.
+3 L’assuré est tenu d’annoncer à l’institution de prévoyance tous ses revenus prove-
+
+nant d’une activité lucrative, comme salarié ou comme indépendant.
+
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3729).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3729).
+
+11
+
+831.441.1
 
 Art. 30
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Employeurs tenus à contribution
 (art. 46, al. 3, LPP)
 
 1 L’employeur n’est tenu à contribution que s’il l’est aussi dans l’AVS.
 2 L’assuré ne peut exiger une contribution de l’employeur qu’à la condition d’avoir
+
 avisé celui-ci de son adhésion à l’assurance facultative. L’employeur n’est tenu à
 contribution que pour la période d’assurance postérieure à cet avis.
-
 Art. 31
 
 Contribution de l’employeur
@@ -744,17 +789,10 @@ Contribution de l’employeur
 donné. La répartition du salaire coordonné entre les employeurs est proportionnelle
 au salaire versé par chacun d’eux.
 2 Si le salarié est déjà soumis à l’assurance obligatoire pour une partie de son salaire,
+
 ce salaire est aussi pris en compte pour la détermination de la part du salaire coordonné afférente à chaque employeur. L’employeur dont le salarié est soumis au
 régime obligatoire est tenu à contribution, au titre de l’assurance facultative, dans la
-mesure où le salaire coordonné déterminé conformément à l’al. 1 n’est pas déjà cou-
-
-11
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-vert par l’assurance obligatoire. Si le salaire coordonné selon le régime obligatoire
+mesure où le salaire coordonné déterminé conformément à l’al. 1 n’est pas déjà couvert par l’assurance obligatoire. Si le salaire coordonné selon le régime obligatoire
 est plus grand que la part du salaire coordonné afférente à cet employeur, la part des
 autres employeurs est réduite en proportion.
 3 Lorsque l’institution de prévoyance qui assure le salarié à titre obligatoire couvre
@@ -762,9 +800,9 @@ autres employeurs est réduite en proportion.
 davantage que le salaire coordonné selon la LPP, l’employeur peut exiger que le
 salaire excédentaire soit aussi pris en compte pour déterminer la part du salaire coordonné total qu’il a à couvrir dans l’assurance facultative.
 4 L’institution de prévoyance remet à l’assuré, à la fin de l’année civile, un décompte
+
 des cotisations dues ainsi que des attestations établies séparément au nom de chaque
 employeur. Celles-ci indiquent:
-
 a.
 
 Le salaire versé par l’employeur, tel qu’il a été annoncé à l’institution de
@@ -792,21 +830,27 @@ Recouvrement des cotisations par l’institution de prévoyance
 le salarié charge l’institution de prévoyance de recouvrer sa créance
 auprès de l’employeur et que cette démarche n’aboutit pas, le salarié doit s’acquitter
 lui-même des cotisations dues.
+
 2 Les frais de recouvrement sont à la charge du salarié.
+
+12
+
+831.441.1
+
+OPP 2
 
 Chapitre 3
 Section 1
-Art. 33
 
 Organisation
 Organe de contrôle
+
+Art. 33
+
 Conditions
 (art. 53, al. 1 et 4, LPP)
 
 Peuvent fonctionner comme organe de contrôle:
-
-12
-
 a.
 
 Les membres de l’un des groupes affiliés à la Chambre suisse des sociétés
@@ -825,10 +869,6 @@ d.
 
 Les personnes qui, au vu de leur activité antérieure dans le domaine de la
 revision d’institutions de prévoyance, sont autorisées par l’autorité de surveillance à contrôler certaines d’entre elles.
-
-831.441.1
-
-OPP 2
 
 Art. 34
 
@@ -860,13 +900,21 @@ Attributions
 
 1 L’organe de contrôle doit vérifier chaque année la conformité à la loi, aux ordon-
 
-nances, aux directives et aux règlements (légalité) des comptes annuels et des
-comptes de vieillesse.
+nances, aux directives et aux règlements (légalité) des comptes annuels et des comptes de vieillesse.
 2 Il doit également examiner chaque année la légalité de la gestion, notamment en ce
+
 qui concerne la perception des cotisations et le versement des prestations ainsi que la
 légalité du placement de la fortune.
 3 L’organe de contrôle doit établir, à l’intention de l’organe supérieur de l’institution
+
 de prévoyance, un rapport écrit sur le résultat de ses vérifications. Il propose d’approuver les comptes annuels, avec ou sans réserves, ou d’en refuser l’approbation. Si
+
+13
+
+831.441.1
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 l’organe de contrôle constate, lors de ses vérifications, que la loi, l’ordonnance, les
 directives ou le règlement n’ont pas été observés, il le consignera dans son rapport.
 4 Lorsque la gestion ou l’administration de l’institution de prévoyance est confiée à
@@ -886,24 +934,20 @@ Rapports avec l’autorité de surveillance
 des placements conformément aux directives édictées à cet effet. Il communique à
 l’autorité de surveillance une copie de son rapport de contrôle.
 2 Si, lors de ses vérifications, l’organe de contrôle constate des irrégularités, il doit
+
 impartir à l’institution de prévoyance un délai approprié pour régulariser la situation.
 Si ce délai n’est pas observé, l’organe de contrôle doit en informer l’autorité de surveillance.
-
-13
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 3 L’organe de contrôle est tenu d’informer immédiatement et directement l’autorité
 
 de surveillance si la situation de l’institution de prévoyance exige une intervention
 rapide ou si son mandat prend fin.
 
 Section 2
-Art. 37
 
 Experts en matière de prévoyance professionnelle
+
+Art. 37
+
 Reconnaissance
 (art. 53, al. 2 à 4, LPP)
 
@@ -922,6 +966,13 @@ Experts non reconnus
 
 S’il y a trop peu d’experts reconnus, l’autorité de surveillance compétente peut
 admettre, de cas en cas, un expert qualifié non reconnu.
+
+14
+
+831.441.1
+
+OPP 2
+
 Art. 39
 
 Personnes morales
@@ -945,18 +996,14 @@ Rapports avec l’autorité de surveillance
 L’expert doit se conformer aux directives de l’autorité de surveillance dans l’accomplissement de son mandat. Il est tenu d’informer immédiatement l’autorité de surveillance si la situation de l’institution de prévoyance exige une intervention rapide
 ou si son mandat prend fin.
 
-14
-
-831.441.1
-
-OPP 2
-
 Chapitre 4
 Section 1
-Art. 42
 
 Financement
 Financement des institutions de prévoyance
+
+Art. 42
+
 Définition des risques
 (art. 67 LPP)
 
@@ -967,8 +1014,8 @@ Mesures de sécurité supplémentaires
 (art. 67 LPP)
 
 1 L’institution de prévoyance qui veut assumer elle-même la couverture des risques
-doit prendre des mesures de sécurité supplémentaires lorsque:
 
+doit prendre des mesures de sécurité supplémentaires lorsque:
 a.
 
 L’expert en matière de prévoyance professionnelle l’estime nécessaire, ou
@@ -982,11 +1029,21 @@ Elle compte moins de cent assurés actifs.
 compétent conformément aux dispositions réglementaires décide du
 genre et de l’ampleur des mesures de sécurité supplémentaires après avoir demandé
 un rapport écrit de l’expert.
-3 La garantie d’un employeur de droit privé n’a pas valeur de sécurité supplémentaire.
+
+3 La garantie d’un employeur de droit privé n’a pas valeur de sécurité supplémen-
+
+taire.
 4 Si la mesure de sécurité supplémentaire consiste en une réserve complémentaire,
 
 celle-ci doit être comptabilisée séparément.
-Art. 4428
+
+15
+
+831.441.1
+
+Art. 4430
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Découvert
 (art. 65 LPP)
@@ -997,10 +1054,9 @@ prévoyance nécessaire calculé par l’expert en prévoyance professionnelle s
 principes reconnus n’est pas couvert par la fortune de prévoyance disponible. Les
 détails concernant le calcul du découvert figurent dans l’annexe.
 2 L’institution de prévoyance doit résorber elle-même le découvert. Le fonds de
+
 garantie n’intervient que lorsqu’elle est insolvable.
 3 L’institution de prévoyance doit:
-
-28
 
 a.
 
@@ -1017,21 +1073,13 @@ résorbé;
 c.
 
 renseigner régulièrement l’autorité de surveillance sur l’application du concept de mesures et sur l’efficacité des mesures appliquées.
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
-(RO 2003 1725).
-
-15
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 4 Elle doit en outre informer de manière appropriée les assurés et les bénéficiaires de
 
 rentes sur le découvert et les mesures prises pour y remédier.
 5 Les mesures doivent être adaptées au degré du découvert.
 
-Art. 44a29
+Art. 44a31
 
 Examen périodique de la situation financière des institutions
 de prévoyance
@@ -1045,7 +1093,24 @@ Art. 45
 Dérogation au principe du bilan en caisse fermée
 (art. 69, al. 2, LPP)
 
-1 L’institution de prévoyance d’une collectivité de droit public peut, avec l’approbation de l’autorité de surveillance, déroger au principe du bilan en caisse fermée lorsque la Confédération, un canton ou une commune garantit le paiement des prestations dues en vertu de la LPP.
+1 L’institution de prévoyance d’une collectivité de droit public peut, avec l’approba-
+
+tion de l’autorité de surveillance, déroger au principe du bilan en caisse fermée lorsque la Confédération, un canton ou une commune garantit le paiement des prestations dues en vertu de la LPP.
+
+30
+31
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1725).
+Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3904).
+
+831.441.1
+
+OPP 2
+
 2 Elle doit inscrire au passif du bilan une réserve au moins équivalente à la somme
 
 de tous les avoirs de vieillesse et à la valeur actuelle des rentes en cours selon la
@@ -1057,12 +1122,9 @@ Simplification de la preuve des mesures spéciales
 (art. 70 LPP)
 
 1 L’institution de prévoyance peut apporter globalement la preuve qu’elle satisfait
+
 aux exigences de l’art. 70 LPP.
 2 Elle est réputée satisfaire à ces exigences, en règle générale, si:
-
-29
-
-16
 
 a.
 
@@ -1075,18 +1137,11 @@ Elle prouve que le coût total, diminué de 1 pour cent des salaires coordonnés
 de tous les assurés tenus de payer des cotisations pour les prestations de
 vieillesse, est supérieur à ce qui serait nécessaire pour financer les prestations légales sans les mesures spéciales.
 
-Introduit par le ch. I de l’O du 23 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3904).
-
-831.441.1
-
-OPP 2
-
 Section 2
 
-Comptabilité et établissement des comptes30
+Comptabilité et établissement des comptes32
 
-Art. 4731
+Art. 4733
 
 Tenue régulière de la comptabilité
 (art. 71, al. 1, LPP)
@@ -1096,16 +1151,34 @@ Tenue régulière de la comptabilité
 et d’établissement des comptes. Elle est responsable de l’établissement des comptes
 annuels, lesquels se composent du bilan, du compte d’exploitation et de l’annexe.
 Les comptes annuels contiennent les chiffres de l’exercice précédent.
-2 Les comptes annuels sont établis et structurés conformément aux principes régissant l’établissement régulier des comptes. Ils sont dressés de manière à faire ressortir
+2 Les comptes annuels sont établis et structurés conformément aux principes régis-
+
+sant l’établissement régulier des comptes. Ils sont dressés de manière à faire ressortir
 clairement la situation financière réelle.
 3 L’annexe contient des informations et des explications complémentaires concernant le placement de la fortune, le financement et les divers postes du bilan et du
 compte d’exploitation. Les événements postérieurs à la date du bilan sont pris en
 considération dans la mesure où ils influencent de manière importante l’appréciation
 de la situation dans laquelle se trouve l’institution de prévoyance.
-4 Sont en outre applicables les art. 957 à 964 du code des obligations32 relatifs à la
+4 Sont en outre applicables les art. 957 à 964 du code des obligations34 relatifs à la
 comptabilité commerciale.
 
+32
+33
+34
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
+1er juillet 1996 (RO 1996 1494).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
+1er juillet 1996 (RO 1996 1494).
+RS 220
+
+17
+
+831.441.1
+
 Art. 48
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Evaluation
 (art. 71, al. 1, LPP)
@@ -1123,27 +1196,11 @@ valeur vénale ne soit pas dépassée.
 3 Le mode d’évaluation adopté par l’institution de prévoyance ne peut pas être
 modifié ultérieurement sans de justes motifs.
 
-30
-31
-32
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
-1er juillet 1996 (RO 1996 1494).
-Nouvelle teneur selon le ch. I de l’O du 24 avril 1996, en vigueur depuis le
-1er juillet 1996 (RO 1996 1494).
-RS 220
-
-17
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 Section 3
 
 Placement de la fortune
 
-Art. 4933
+Art. 4935
 
 Définition de la fortune
 (art. 71, al. 1, LPP)
@@ -1152,10 +1209,10 @@ Définition de la fortune
 
 commercial, sans un éventuel report de perte.
 2 Elle peut aussi être complétée par les valeurs de rachat des contrats d’assurance
+
 collective. Celles-ci doivent être considérées comme des créances au sens de
 l’art. 53, let. b.
-
-Art. 49a34
+Art. 49a36
 
 Tâche de gestion
 (art. 51, al. 1 et 2, art. 71, al. 1, LPP)
@@ -1165,8 +1222,8 @@ Tâche de gestion
 en matière d’exécution et de contrôle du placement de la fortune de façon que l’organe paritaire puisse assumer pleinement sa tâche de gestion.
 2 L’institution de prévoyance définit les règles qu’elle entend appliquer dans l’exer-
 
-cice de ses droits d’actionnaire.35
-Art. 5036
+cice de ses droits d’actionnaire.37
+Art. 5038
 
 Sécurité et répartition du risque
 (art. 71, al. 1, LPP)
@@ -1174,26 +1231,10 @@ Sécurité et répartition du risque
 1 L’institution de prévoyance doit choisir, gérer et contrôler soigneusement les pla-
 
 cements qu’elle opère.
-2 Lors du placement de sa fortune, elle doit veiller en premier lieu à assurer la sécu-
-
-rité de la réalisation des buts de prévoyance. La sécurité doit être évaluée spécialement en tenant compte de la totalité des actifs et des passifs, de la situation financière effective, ainsi que de la structure et de l’évolution future prévisible de
-l’effectif des assurés.
-3 Lors du placement de sa fortune, elle doit respecter les principes d’une répartition
-
-appropriée des risques; les disponibilités doivent, en particulier, être réparties entre
-différentes catégories de placements ainsi qu’entre plusieurs régions et secteurs économiques.
-Art. 51
-
-Rendement
-(art. 71, al. 1, LPP)
-
-L’institution de prévoyance doit tendre à un rendement correspondant aux revenus
-réalisables sur le marché de l’argent, des capitaux et des immeubles.
-
-33
-34
 35
 36
+37
+38
 
 18
 
@@ -1209,6 +1250,21 @@ Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
 
 OPP 2
 
+2 Lors du placement de sa fortune, elle doit veiller en premier lieu à assurer la sécu-
+
+rité de la réalisation des buts de prévoyance. La sécurité doit être évaluée spécialement en tenant compte de la totalité des actifs et des passifs, de la situation financière effective, ainsi que de la structure et de l’évolution future prévisible de
+l’effectif des assurés.
+3 Lors du placement de sa fortune, elle doit respecter les principes d’une répartition
+
+appropriée des risques; les disponibilités doivent, en particulier, être réparties entre
+différentes catégories de placements ainsi qu’entre plusieurs régions et secteurs économiques.
+Art. 51
+
+Rendement
+(art. 71, al. 1, LPP)
+
+L’institution de prévoyance doit tendre à un rendement correspondant aux revenus
+réalisables sur le marché de l’argent, des capitaux et des immeubles.
 Art. 52
 
 Liquidité
@@ -1234,41 +1290,16 @@ obligations convertibles ou assorties d’un droit d’option, ainsi que d’aut
 reconnaissances de dettes, qu’elles soient incorporées ou non dans des
 papiers-valeurs;
 
-c.37 des maisons d’habitation ou à usage commercial – y compris des immeubles
+c.39 des maisons d’habitation ou à usage commercial – y compris des immeubles
 en propriété par étage et des constructions en droit de superficie – et des terrains à bâtir;
-d.38 des participations à des sociétés qui se consacrent exclusivement à l’acquisition et à la vente d’immeubles, ainsi qu’à la location et à l’affermage de leurs
-propres immeubles (sociétés immobilières);
-e.39 Des actions, bons de participation et bons de jouissance et d’autres papiersvaleurs et participations similaires, ainsi que des parts sociales de sociétés
-coopératives; le placement sous forme de participations à des sociétés ayant
-leur siège à l’étranger est admis, lorsque ces titres sont cotes en bourse.
-Art. 54
+d.40 des participations à des sociétés qui se consacrent exclusivement à l’acquisition et à la vente d’immeubles, ainsi qu’à la location et à l’affermage de
+leurs propres immeubles (sociétés immobilières);
 
-Limites des placements
-(art. 71, al. 1, LPP)
-
-Les limites suivantes sont applicables aux placements:
-a.40 100 %: aux créances contre un débiteur ayant son siège ou son domicile en
-Suisse, mais à raison de 15 % au plus par débiteur, sauf s’il s’agit
-de créances envers la Confédération, un canton, une banque ou une
-institution d’assurance;
-b.
-
-37
-38
 39
 40
 
-75 %:
-
-aux titres de gages immobiliers sur des immeubles selon l’art. 53,
-let. c; la valeur de nantissement ne devra toutefois pas dépasser
-80 % de la valeur vénale; les lettres de gage suisses sont traitées
-
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1985 (RO 1985 710).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 2234).
 
@@ -1278,8 +1309,37 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
+e.41 Des actions, bons de participation et bons de jouissance et d’autres papiersvaleurs et participations similaires, ainsi que des parts sociales de sociétés
+coopératives; le placement sous forme de participations à des sociétés ayant
+leur siège à l’étranger est admis, lorsque ces titres sont cotes en bourse.
+Art. 54
+
+Limites des placements
+(art. 71, al. 1, LPP)
+
+Les limites suivantes sont applicables aux placements:
+a.42 100 %: aux créances contre un débiteur ayant son siège ou son domicile en
+Suisse, mais à raison de 15 % au plus par débiteur, sauf s’il s’agit
+de créances envers la Confédération, un canton, une banque ou une
+institution d’assurance;
+b.
+
+41
+42
+43
+44
+45
+
+20
+
+75 %:
+
+aux titres de gages immobiliers sur des immeubles selon l’art. 53,
+let. c; la valeur de nantissement ne devra toutefois pas dépasser
+80 % de la valeur vénale; les lettres de gage suisses sont traitées
 comme des titres de gages immobiliers;
-c.41 50 %:
+
+c.43 50 %:
 
 aux immeubles selon l’art. 53, let. c, situés en Suisse et aux participations à des sociétés immobilières dont au moins la moitié de la
 fortune se compose d’immeubles situés en Suisse;
@@ -1288,8 +1348,9 @@ d.
 
 30 %:
 
-aux actions, titres assimilables à des actions, et autres participations à des sociétés dont le siège est en Suisse, mais à raison de
-10 % au plus par société;
+aux actions, titres assimilables à des actions, et autres participations
+à des sociétés dont le siège est en Suisse, mais à raison de 10 % au
+plus par société;
 
 e.
 
@@ -1307,15 +1368,29 @@ pas soumis à cette limitation les placements libellés en monnaies
 étrangères qui servent à la couverture de droits à des prestations
 d’assurance en monnaies étrangères;
 
-g.42 25 %:
+g.44 25 %:
 
 aux actions et titres assimilables à des actions d’une société dont le
 siège est à l’étranger, mais à raison de 5 % au plus par société;
 
-h.43 5 %:
+h.45 5 %:
 
 aux immeubles selon l’art. 53, let. c, situés à l’étranger et aux participations à des sociétés immobilières dont plus de la moitié de la
 fortune se compose d’immeubles situés à l’étranger.
+
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1985 (RO 1985 710).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Introduite par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+
+831.441.1
+
+OPP 2
 
 Art. 55
 
@@ -1331,45 +1406,24 @@ b.
 
 70 %:
 
-c.44 50 %:
-d.
-
-41
-42
-43
-44
-45
-
-20
-
 aux immeubles, actions, titres assimilables à des actions et autres
 participations;
+
+c.46 50 %:
+
 aux placements selon l’art. 54, let. d et g;
+
+d.
 
 30 %:
 
 aux placements selon l’art. 54, let. e et f;
 
-e.45 30 %:
+e.47 30 %:
 
 aux placements selon l’art. 54, let. f et g.
 
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Introduite par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-
-831.441.1
-
-OPP 2
-
-Art. 5646
+Art. 5648
 
 Placements collectifs
 (art. 71, al. 1, LPP)
@@ -1390,10 +1444,10 @@ l’organisation des placements collectifs soit réglée de manière que, au
 niveau de la fixation des directives de placement, de la répartition des compétences, de la détermination des parts ainsi que des ventes et rachats y relatifs, les intérêts des institutions de prévoyance qui y participent soient clairement sauvegardés.
 
 3 Les parts de placements directs compris dans les placements collectifs s’ajoutent
-
 aux placements directs pris en compte pour le calcul des limites de placement selon
 l’art. 54 et des limites globales selon l’art. 55. Les limites de placement selon
 l’art. 54 relatives aux engagements envers des débiteurs et des sociétés sont respectées, lorsque:
+
 a.
 
 les placements directs compris dans les placements collectifs sont diversifiés
@@ -1405,9 +1459,26 @@ la participation à un placement collectif est inférieure à 5 % de la fortune
 totale de l’institution de prévoyance.
 
 4 Les participations à des placements collectifs sont assimilées à des placements
+
 directs lorsqu’elles remplissent les conditions selon les al. 2 et 3.
 
-Art. 56a47
+46
+47
+48
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
+
+21
+
+831.441.1
+
+Art. 56a49
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Instruments financiers dérivés
 (art. 71, al. 1, LPP)
@@ -1418,10 +1489,11 @@ dérivés découlant des placements prévus à l’art. 53.
 2 La solvabilité de la contrepartie et la négociabilité doivent être prises en considé-
 
 ration en tenant compte des particularités de chaque instrument dérivé.
-3 Tout engagement d’une institution de prévoyance résultant d’opérations sur déri-
+3 Tout engagement d’une institution de prévoyance résultant d’opérations sur dérivés
 
-vés ou qui peut résulter de l’exercice du droit, doit être couvert.
+ou qui peut résulter de l’exercice du droit, doit être couvert.
 4 L’utilisation d’instruments financiers dérivés ne doit pas exercer d’effet de levier
+
 sur la fortune globale.
 5 Les limites prévues aux art. 54 et 55 doivent être respectées à l’égard des instru-
 
@@ -1429,19 +1501,6 @@ ments financiers dérivés.
 6 Sont déterminants en matière de respect de l’obligation de couverture et de limites
 
 les engagements qui, pour l’institution de prévoyance, peuvent découler, dans le cas
-46
-47
-
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Introduit par le ch. I de l’O du 24 avril 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1494).
-
-21
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 le plus extrême, des instruments financiers dérivés lors de leur conversion en sousjacent.
 7 Tous les instruments financiers dérivés non échus doivent figurer intégralement
 
@@ -1453,17 +1512,34 @@ Placements chez l’employeur
 
 1 Dans la mesure où elle est liée à la couverture des prestations de libre passage et à
 
-celle des rentes en cours, la fortune ne peut être placée sans garantie chez l’employeur.48
+celle des rentes en cours, la fortune ne peut être placée sans garantie chez l’employeur.50
 2 Des placements sans garantie chez l’employeur ne sont admis que jusqu’à concur-
 
-rence de 20 % au plus de la fortune de l’institution de prévoyance.49
+rence de 20 % au plus de la fortune de l’institution de prévoyance.51
 3 Une participation financière chez l’employeur est toutefois limitée à 10 % au plus
 
 de la fortune.
 4 Les créances de l’institution de prévoyance envers l’employeur doivent être rému-
 
 nérées d’un intérêt conforme à celui du marché.
-Art. 5850
+
+49
+50
+51
+
+22
+
+Introduit par le ch. I de l’O du 24 avril 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1494).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 2234).
+
+831.441.1
+
+OPP 2
+
+Art. 5852
 
 Garantie
 (art. 71, al. 1, LPP)
@@ -1473,18 +1549,19 @@ Garantie
 
 a.
 
-La garantie de la Confédération, d’un canton, d’une commune ou d’une banque soumise à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne51;
+La garantie de la Confédération, d’un canton, d’une commune ou d’une banque soumise à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne53;
 
 b.
 
-Les gages immobiliers jusqu’à concurrence des deux tiers de la valeur vénale
-de l’immeuble; les immeubles de l’employeur qu’il affecte à des fins industrielles, commerciales ou artisanales ne peuvent toutefois être mis en gage
-que jusqu’à concurrence de la moitié de leur valeur vénale.
+Les gages immobiliers jusqu’à concurrence des deux tiers de la valeur
+vénale de l’immeuble; les immeubles de l’employeur qu’il affecte à des fins
+industrielles, commerciales ou artisanales ne peuvent toutefois être mis en
+gage que jusqu’à concurrence de la moitié de leur valeur vénale.
 
 3 Dans des cas particuliers, l’autorité de surveillance peut autoriser d’autres sortes de
 
 garanties.
-Art. 58a52
+Art. 58a54
 
 Obligation d’informer
 (art. 71, al. 1, LPP)
@@ -1493,32 +1570,16 @@ Obligation d’informer
 
 voyance doit en informer son autorité de surveillance dans un délai de trois mois à
 partir de la date d’échéance contractuelle.
-48
-49
-50
-51
-52
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 2234).
-Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
-RS 952.0
-Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
-
-831.441.1
-
-OPP 2
-
 2 Avant d’effectuer de nouveaux placements sans garantie chez l’employeur, lors-
 
-qu’il n’est pas clairement établi que les placements envisagés ne concernent pas uniquement les moyens qui peuvent être placés de cette façon en vertu de l’art. 57, al. 1
-et 2, l’institution de prévoyance doit informer son autorité de surveillance des nouveaux placements en les justifiant de manière suffisante.
-3 L’institution de prévoyance doit informer son organe de contrôle des communications au sens des al. 1 et 2.
+qu’il n’est pas clairement établi que les placements envisagés ne concernent pas
+uniquement les moyens qui peuvent être placés de cette façon en vertu de l’art. 57,
+al. 1 et 2, l’institution de prévoyance doit informer son autorité de surveillance des
+nouveaux placements en les justifiant de manière suffisante.
+3 L’institution de prévoyance doit informer son organe de contrôle des communica-
 
-Art. 5953
+tions au sens des al. 1 et 2.
+Art. 5955
 
 Extension des possibilités de placement
 (art. 71, al. 1, LPP)
@@ -1531,7 +1592,24 @@ dans un rapport annuel.
 2 Les résultats de ce rapport doivent être consignés dans l’annexe aux comptes
 
 annuels.
-Art. 6054
+
+52
+53
+54
+55
+
+Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
+RS 952.0
+Introduit par le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
+
+23
+
+831.441.1
+
+Art. 6056
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Défaut des conditions d’extension
 (art. 71, al. 1, LPP)
@@ -1540,7 +1618,7 @@ Si les conditions fixées à l’art. 59 pour une extension des possibilités de
 ne sont pas remplies, l’autorité de surveillance prend les mesures appropriées. Elle
 peut exiger une adaptation du placement de la fortune.
 
-Chapitre 555 Limitation du rachat
+Chapitre 557 Limitation du rachat
 Art. 60a
 
 (art. 79a, LPP)
@@ -1570,22 +1648,8 @@ les rachats qui sont attribués au même événement.
 
 a.
 
-53
-54
-55
-
 les rachats d’années d’assurance manquantes ou de capital de couverture ou
 d’épargne manquant s’ils permettent à l’assuré d’améliorer sa prévoyance;
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3086).
-
-23
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 b.
 
@@ -1602,6 +1666,11 @@ professionnelle (art. 30d LPP), pour combler ainsi une lacune dans la prévoyanc
 
 3 Le nombre d’années visé à l’art. 79a, al. 2, LPP est calculé comme suit:
 
+56
+57
+
+24
+
 a.
 
 pour les rachats visés à l’al. 2, let. a: dans tous les cas depuis la date d’entrée
@@ -1614,53 +1683,80 @@ qui a provoqué le rachat;
 
 c.
 
-pour les rachats visés à l’al. 2, let. c: depuis le moment où l’assuré a
-demandé à l’institution de prévoyance de pouvoir racheter.
+pour les rachats visés à l’al. 2, let. c: depuis le moment où l’assuré a demandé à l’institution de prévoyance de pouvoir racheter.
 
-Chapitre 656 Dispositions spéciales
-Art. 60b
-1 Un émolument est perçu dans les cas visés à l’art. 86a, al. 5, LPP, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou
-des recherches particulières. Le montant de cet émolument équivaut à ceux des
-art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative57.
-2 Un
-
-émolument couvrant les frais est perçu pour les publications au sens de
-l’art. 86a, al. 4, LPP.
-3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
-pour d’autres justes motifs.
-
-56
-57
-
-24
-
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2909).
-RS 172.041.0
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
+Introduit par le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3086).
 
 831.441.1
 
 OPP 2
 
-Chapitre 758 Dispositions finales
+Chapitre 658 Dispositions spéciales
+Art. 60b
+1 Un émolument est perçu dans les cas visés à l’art. 86a, al. 5, LPP, lorsque la com-
+
+munication de données nécessite de nombreuses copies ou autres reproductions ou
+des recherches particulières. Le montant de cet émolument équivaut à ceux des
+art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
+procédure administrative59.
+2 Un
+
+émolument couvrant les frais est perçu pour les publications au sens de
+l’art. 86a, al. 4, LPP.
+
+3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
+
+pour d’autres justes motifs.
+
+Chapitre 760 Dispositions finales
 Section 1
-Abrogation et modification du droit en vigueur59
-Art. 60c60
+Abrogation et modification du droit en vigueur61
+Art. 60c62
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1987 sur les exceptions à l’obligation de garder le
-secret dans la prévoyance professionnelle et sur l’obligation de renseigner incombant aux organes de l’AVS/AI61 est abrogée.
+secret dans la prévoyance professionnelle et sur l’obligation de renseigner incombant
+aux organes de l’AVS/AI63 est abrogée.
 Art. 61
 
 Règlement sur l’assurance-vieillesse et survivants
 
-Le règlement du 31 octobre 194762 sur l’assurance-vieillesse et survivants est modifie comme il suit:
+Le règlement du 31 octobre 194764 sur l’assurance-vieillesse et survivants est modifie comme il suit:
 Art. 70
 ...
-Art. 74. al. 163
+Art. 74. al. 165
 ...
+
+58
+59
+60
+61
+62
+63
+64
+65
+
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2909).
+RS 172.041.0
+Anciennement chapitre 5, avant l’art. 61.
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2909).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2909).
+RO 1988 97
+RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
+Cet al. a été abrogé.
+
+25
+
+831.441.1
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 Art. 136, al. 2 et 3
 2 Abrogé
 3 ...
@@ -1673,34 +1769,9 @@ Art. 62
 
 Règlement sur l’assurance-invalidité
 
-Le règlement du 17 janvier 196164 sur l’assurance-invalidité est modifié comme il
+Le règlement du 17 janvier 196166 sur l’assurance-invalidité est modifié comme il
 suit:
-58
-59
-60
-61
-62
-63
-64
-
-Anciennement chapitre 5, avant l’art. 61.
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2909).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2909).
-RO 1988 97
-RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit
-règlement.
-Cet al. a été abrogé.
-RS 831.201
-
-25
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Art. 8965
+Art. 8967
 ...
 
 Section 2
@@ -1710,14 +1781,16 @@ Entrée en vigueur
 Art. 63
 La présente ordonnance entre en vigueur le 1er janvier 1985.
 
-Dispositions finales de la modification du 23 octobre 200266
+Dispositions finales de la modification du 23 octobre 200268
 Le premier examen du taux d’intérêt minimal a lieu au plus tard en 2003.
 
-65
 66
+67
+68
 
 26
 
+RS 831.201
 Cet article a actuellement une nouvelle teneur.
 RO 2002 3904
 
@@ -1725,7 +1798,7 @@ RO 2002 3904
 
 OPP 2
 
-Annexe67
+Annexe69
 (art. 44, al. 1)
 
 Calcul du découvert de l’institution de prévoyance
@@ -1753,7 +1826,7 @@ l’espérance de vie).
 
 au sens de l’art. 44, al. 1.
 
-67
+69
 
 Introduite par le ch. II de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1725).
