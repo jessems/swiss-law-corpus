@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Ordonnance du 4 octobre 1999 sur le service de vol au Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Ordonnance sur le service de vol, OSVo)"
 short: "OSVo"
 lang: "fr"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/19991001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-19991001-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,10 +18,11 @@ de la communication
 172.217.2
 
 (Ordonnance sur le service de vol, OSVo)
-du 4 octobre 1999 (Etat le 14 décembre 1999)
+du 4 octobre 1999 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 11 et 44 du statut des fonctionnaires du 30 juin 1927 1,
+vu les art. 4, al. 2 et 18, al. 2 de la loi du 24 mars 2000 sur le personnel
+de la Confédération1,2
 arrête:
 Art. 1
 
@@ -74,13 +75,14 @@ les vols servant aux examens officiels du matériel aéronautique;
 
 d.
 
-les vols à effectuer pour les voyages de service, ainsi que les vols d'entraînement ou d’instruction visant à maintenir ou à améliorer le niveau de la
+les vols à effectuer pour les voyages de service, ainsi que les vols d’entraînement ou d’instruction visant à maintenir ou à améliorer le niveau de la
 formation requis par l’activité professionnelle.
 
 RO 1999 3016
-RS 172.221.10
-
 1
+RS 172.220.1
+2
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003 (RO 2003 239).
 
 1
 
@@ -95,20 +97,23 @@ Formation et perfectionnement professionnels
 1 L’OFAC est habilité à confier à ses propres instructeurs de vol le soin de former et
 
 de perfectionner son personnel et celui du BEAA.
-2 La formation et le perfectionnement du personnel sont fonction des exigences requises pour accomplir les tâches.
+2 La formation et le perfectionnement du personnel sont fonction des exigences re-
 
+quises pour accomplir les tâches.
 Art. 5
 
 Remboursement des frais de formation
 
-Le collaborateur qui résilie ses rapports de service de son plein gré ou qui est licencié par sa faute est tenu de rembourser les frais de formation, conformément à la réglementation en vigueur dans l’administration générale de la Confédération.
+Le collaborateur qui résilie ses rapports de service de son plein gré ou qui est licencié par sa faute est tenu de rembourser les frais de formation, conformément à la
+réglementation en vigueur dans l’administration générale de la Confédération.
 Art. 6
 
 Résiliation des rapports de service
 
-Lorsqu'un pilote dont la part prépondérante de l’activité aéronautique consiste à effectuer des vols de service au sens de l’art. 3, let. a et b, doit quitter le service de vol
-pour des raisons médico-aéronautiques, et qu’aucune autre tâche raisonnablement
-exigible ne peut lui être confiée, l'art. 38 ss de l'ordonnance du 24 août 1994 régissant la Caisse fédérale de pensions2 est applicable.
+Lorsqu’un pilote dont la part prépondérante de l’activité aéronautique consiste à
+effectuer des vols de service au sens de l’art. 3, let. a et b, doit quitter le service de
+vol pour des raisons médico-aéronautiques, et qu’aucune autre tâche raisonnablement exigible ne peut lui être confiée, l’art. 38 ss de l’ordonnance du 24 août 1994
+régissant la Caisse fédérale de pensions3 est applicable.
 Art. 7
 
 Indemnités et prise en charge de frais
@@ -141,7 +146,7 @@ L’OFAC et le BEAA édictent un règlement commun sur le service de vol. Le rè
 moyens, les conditions d’admission de passagers à bord, l’attribution des crédits de
 formation et de perfectionnement ainsi que les contrôles du service de vol.
 
-2
+3
 
 2
 
@@ -155,8 +160,8 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’arrêté du Conseil fédéral du 19 mai 1971 sur le service de vol au Département fédéral de l'environnement, des transports, de l'énergie et de la communication3 4 est
-abrogé.
+L’arrêté du Conseil fédéral du 19 mai 1971 sur le service de vol au Département
+fédéral des transports, des communications et de l’énergie4 est abrogé.
 Art. 11
 
 Modification du droit en vigueur
@@ -171,11 +176,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er octobre 1999.
 
-3
 4
 5
 
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
 Non publié au RO
 RS 510.24. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
