@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ dépendante en matière d’impôt fédéral direct
 
 642.118.1
 
-du 10 février 1993 (Etat le 16 septembre 2003)
+du 10 février 1993 (Etat le 3 août 2004)
 
 Le Département fédéral des finances,
-vu l’art. 26 de la loi fédérale du 14 décembre 19901 sur l’impôt fédéral direct
-(LIFD);
-vu l’art. 1, let. a, de l’ordonnance du 18 décembre 19912 sur la délégation
-d’attributions au Département des finances en matière d’impôt fédéral direct,
+vu l’art. 26 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
+(LIFD)1;
+vu l’art. 1, let. a, de l’ordonnance du 18 décembre 1991 sur la délégation
+d’attributions au Département des finances en matière d’impôt fédéral direct2,
 arrête:
 Art. 1
 
@@ -120,9 +120,6 @@ au-dessous de ces taux.
 4 Le travail à horaire irrégulier est assimilé au travail par équipes si les deux repas
 
 principaux ne peuvent être pris à domicile aux heures habituelles.
-5 Le nombre de jours de travail par équipes ou de nuit doit être indiqué par l’em-
-
-ployeur dans le certificat de salaire.
 
 2
 
@@ -131,6 +128,9 @@ une activité lucrative dépendante
 
 642.118.1
 
+5 Le nombre de jours de travail par équipes ou de nuit doit être indiqué par l’em-
+
+ployeur dans le certificat de salaire.
 6 Les déductions forfaitaires mentionnées aux al. 1 ou 2 ne peuvent pas être revendi-
 
 quées en même temps que celles qui figurent à l’art. 9, al. 2.
@@ -179,8 +179,7 @@ Art. 10
 
 Activité accessoire occasionnelle
 
-Une déduction forfaitaire conformément à l’art. 3 est autorisée pour les frais professionnels du contribuable qui exerce occasionnellement une activité lucrative
-accessoire. La justification de frais plus élevés est réservée (art. 4).
+Une déduction forfaitaire conformément à l’art. 3 est autorisée pour les frais professionnels du contribuable qui exerce occasionnellement une activité lucrative accessoire. La justification de frais plus élevés est réservée (art. 4).
 
 3
 
@@ -191,9 +190,9 @@ Impôts
 
 Dispositions finales
 
-1 L’ordonnance du Département fédéral des finances du 7 mai 19923 sur la déduc-
+1 L’ordonnance du Département fédéral des finances du 7 mai 1992 sur la déduction
 
-tion des dépenses professionnelles en matière d’impôt fédéral direct est abrogée.
+des dépenses professionnelles en matière d’impôt fédéral3 direct est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
 3
@@ -209,17 +208,17 @@ une activité lucrative dépendante
 
 Appendice4
 (art. 3)
-Les déductions forfaitaires selon l’art. 3 s’élèvent pour l’année de calcul 2004 à:
+Les déductions forfaitaires selon l’art. 3 s’élèvent pour l’année de calcul 2005 à:
 Frais de déplacement avec un véhicule privé
 (art. 5, al. 3)
 – vélos,
 cyclomoteurs,
 par an
-motocycles légers5
-– motocycles6
-par kilomètre parcouru7
+motocycles légersa
+par kilomètre parcouruc
+– motocyclesb
 – autos
-par kilomètre parcouru8
+par kilomètre parcouruc
 Surplus de dépenses pour repas
 a. Pour les repas pris hors du domicile
 et lors de travail par équipes ou de nuit
@@ -237,7 +236,7 @@ b. Lors du séjour hors du domicile
 – déduction totale
 par jour
 par an
-9
+d
 par jour
 – déduction partielle
 par an
@@ -262,46 +261,41 @@ Autres frais professionnels
 3 % du salaire net,
 au minimum, par an
 au maximum, par an
+Activité accessoire occasionnelle
+(art. 10)
+20 % des revenus nets,
+au minimum, par an
+au maximum, par an
+a
+b
+c
+
+d
 
 4
-
-5
-6
-7
-
-8
-
-9
 
 1900.—
 3800.—
 
-Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
-ch. I de l’O du DFF du 21 août 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3309).
+700.—
+2200.—
+
 Cylindrée jusqu’à 50 cm3, plaque d’immatriculation avec fond jaune.
 Cylindrée au-dessus de 50 cm3, plaque d’immatriculation avec fond blanc.
-Demeure réservé l’art. 5, al. 4 (échelonnement des déductions forfaitaires en fonction du
-nombre de km parcourus, limitation pour le déplacement aller et retour de midi
-à la déduction accordée pour les repas pris hors du domicile).
 Demeure réservé l’art. 5, al. 4 (échelonnement des déductions forfaitaires en fonction du
 nombre de km parcourus, limitation pour le déplacement aller et retour de midi
 à la déduction accordée pour les repas pris hors du domicile).
 La déduction partielle doit être appliquée lorsque, conformément à l’art. 6, al. 2,
 seule une demi-déduction est admise pour l’un des repas principaux.
 
+Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
+ch. I de l’O du DFF du 22 juillet 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 3559).
+
 5
 
 642.118.1
-Activité accessoire occasionnelle
-(art. 10)
-20 % des revenus nets,
-au minimum, par an
-au maximum, par an
 
 6
 
 Impôts
-
-700.—
-2200.—
