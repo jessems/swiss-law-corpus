@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021101-it-pdf-a.pdf"
+version: "2002-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 29 ottobre 2002)
+del 7 dicembre 1998 (Stato 26 novembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -6415,7 +6415,7 @@ il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O d
 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
-26 giu. 2002 (RU 2002 1789) e il n. I dell’O del DFE del 14 ott. 2002 (RU 2002 3353).
+26 giu. 2002 (RU 2002 1789) e il n. I dell’O del DFE del 18 nov. 2002 (RU 2002 3671).
 
 916.01
 
@@ -7290,6 +7290,10 @@ Patate, comprese patate da semina
 0710. 1010
 9010
 0710. 1010
+9010
+0710. 1010
+9010
+0710. 1010
 9021
 0712. 9021
 1105. 1011
@@ -7310,13 +7314,21 @@ Patate, comprese patate da semina
 
 14.1
 14.1.1
+14.1.2
+14.1.3
 14.2
 
 Aumento temporaneo del contingente doganale
 per il 200233
+Aumento temporaneo del contingente doganale
+per il 200234
+Aumento temporaneo del contingente doganale
+per il 200235
 Prodotti a base di patate
 
+2 500
 2 000
+2 200
 4 000
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
@@ -7342,13 +7354,15 @@ Ortaggi o legumi
 
 0702.
 
-0703.
-
 33
+34
+35
 
 48
 
+valido dal 3 maggio 2002
 valido dal 1° novembre 2002
+valido dal 1° dicembre 2002
 
 Contingente
 doganale
@@ -7360,13 +7374,6 @@ doganale
 0020
 0021
 0030
-0031
-0090
-0091
-1011
-1013
-1020
-1021
 
 166.076
 [2]
@@ -7389,6 +7396,8 @@ di tariffa
 
 [1]
 
+0703.
+
 0704.
 
 0705.
@@ -7398,6 +7407,13 @@ doganale
 (tonnellate)
 [1]
 
+0031
+0090
+0091
+1011
+1013
+1020
+1021
 1030
 1031
 1040
@@ -7446,13 +7462,6 @@ doganale
 1191
 1198
 1910
-1911
-1920
-1921
-1930
-1931
-1940
-1941
 
 49
 
@@ -7478,8 +7487,6 @@ di tariffa
 
 0707.
 
-0708.
-
 50
 
 Contingente
@@ -7487,6 +7494,13 @@ doganale
 (tonnellate)
 [1]
 
+1911
+1920
+1921
+1930
+1931
+1940
+1941
 1950
 1951
 1990
@@ -7534,13 +7548,6 @@ doganale
 0031
 0040
 0041
-0050
-1010
-1011
-1020
-1021
-2010
-2021
 
 916.01
 
@@ -7560,6 +7567,8 @@ di tariffa
 
 [1]
 
+0708.
+
 0709.
 
 Contingente
@@ -7567,6 +7576,13 @@ doganale
 (tonnellate)
 [1]
 
+0050
+1010
+1011
+1020
+1021
+2010
+2021
 2028
 2031
 2038
@@ -8019,7 +8035,7 @@ Caseina
 
 Agricoltura
 
-Allegato 534
+Allegato 536
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -8053,7 +8069,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-34
+36
 
 56
 
@@ -8089,7 +8105,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 635
+Allegato 637
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -8123,7 +8139,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-35
+37
 
 complessivamente
 
@@ -8163,12 +8179,12 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 736
+Allegato 738
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per importazioni con PGI sono riscosse le seguenti tasse di scarico37:
+Per importazioni con PGI sono riscosse le seguenti tasse di scarico39:
 Gruppi di merci
 
 Tassa per scarico in franchi
@@ -8195,8 +8211,8 @@ secca, conserve di carne ecc.
 j. Vino bianco e rosso, vini dolci e succo d’uva
 k. Cereali panificabili
 
-36
-37
+38
+39
 
 58
 
