@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 lang: "fr"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20000901-fr-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20030601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,18 @@ sur l’aménagement du territoire
 
 700
 
-(Loi sur l'aménagement du territoire, LAT)1
-du 22 juin 1979 (Etat le 22 août 2000)
+(Loi sur l’aménagement du territoire, LAT)1
+du 22 juin 1979 (Etat le 13 mai 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 22quater et 34sexies de la constitution fédérale2;3
+vu les art. 22quater et 34sexies de la constitution fédérale2;3
 vu le message du Conseil fédéral du 27 février 19784,
 arrête:
 
-Titre premier: Introduction
+Titre 1
+
+Introduction
+
 Art. 1
 
 Buts
@@ -32,11 +35,13 @@ Buts
 
 mesurée du sol. Ils coordonnent celles de leurs activités qui ont des effets sur l’organisation du territoire et ils s’emploient à réaliser une occupation du territoire propre à garantir un développement harmonieux de l’ensemble du pays. Dans l’accomplissement de leurs tâches, ils tiennent compte des données naturelles ainsi que
 des besoins de la population et de l’économie.
-2 Ils soutiennent par des mesures d’aménagement les efforts qui sont entrepris notamment aux fins:
+2 Ils soutiennent par des mesures d’aménagement les efforts qui sont entrepris
+notamment aux fins:
 
 a.
 
-De protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la forêt et le paysage;
+De protéger les bases naturelles de la vie, telles que le sol, l’air, l’eau, la
+forêt et le paysage;
 
 b.
 
@@ -86,10 +91,9 @@ d’aménagement en veillant à les faire concorder.
 2 Ils tiennent compte des effets que leurs autres activités peuvent indirectement avoir
 
 sur l’organisation du territoire.
-3 Les autorités chargées de l’aménagement du territoire veillent à laisser aux autori-
+3 Les autorités chargées de l’aménagement du territoire veillent à laisser aux autorités qui leur sont subordonnées en cette matière la liberté d’appréciation nécessaire
+à l’accomplissement de leurs tâches.
 
-tés qui leur sont subordonnées en cette matière la liberté d’appréciation nécessaire à
-l’accomplissement de leurs tâches.
 Art. 3
 
 Principes régissant l’aménagement
@@ -123,7 +127,8 @@ De maintenir la forêt dans ses diverses fonctions.
 
 3 Les territoires réservés à l’habitat et à l’exercice des activités économiques seront
 
-aménagés selon les besoins de la population et leur étendue limitée. Il convient notamment:
+aménagés selon les besoins de la population et leur étendue limitée. Il convient
+notamment:
 a.
 
 De répartir judicieusement les lieux d’habitation et les lieux de travail, et de
@@ -168,10 +173,11 @@ Loi fédérale
 
 c.
 
-Art. 4
-
 D’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population
 et l’économie.
+
+Art. 4
+
 Information et participation
 
 1 Les autorités chargées de l’aménagement du territoire renseignent la population sur
@@ -197,8 +203,12 @@ droit de propriété des restrictions équivalant à une expropriation.
 
 demnités dues par suite de restrictions au droit de propriété.
 
-Titre deuxième: Mesures d’aménagement
-Chapitre premier: Plans directeurs des cantons
+Titre 2
+Chapitre 1
+
+Mesures d’aménagement
+Plans directeurs des cantons
+
 Art. 6
 
 Etudes de base
@@ -214,7 +224,8 @@ Se prêtent à l’agriculture;
 
 b.
 
-Se distinguent par leur beauté ou leur valeur, ont une importance pour le délassement ou exercent une fonction écologique marquante;
+Se distinguent par leur beauté ou leur valeur, ont une importance pour le
+délassement ou exercent une fonction écologique marquante;
 
 c.
 
@@ -252,9 +263,9 @@ sins lorsque leurs tâches entrent en concurrence.
 
 coordination de celles de leurs activités qui ont un effet sur l’organisation du territoire, il leur est loisible de demander l’application de la procédure de conciliation
 (art. 12).
-3 Les cantons contigus à la frontière nationale s’emploient à collaborer avec les autorités des régions limitrophes des pays voisins lorsque les mesures qu’ils prennent
-peuvent avoir des effets au-delà de la frontière.
+3 Les cantons contigus à la frontière nationale s’emploient à collaborer avec les
 
+autorités des régions limitrophes des pays voisins lorsque les mesures qu’ils prennent peuvent avoir des effets au-delà de la frontière.
 Art. 8
 
 Contenu minimum des plans directeurs
@@ -288,9 +299,9 @@ Compétence et procédure
 
 1 Les cantons règlent la compétence et la procédure.
 2 Ils règlent la manière dont les communes et les autres organismes qui exercent des
+
 activités ayant des effets sur l’organisation du territoire sont appelés à coopérer à
 l’élaboration des plans directeurs.
-
 Art. 11
 
 Approbation par le Conseil fédéral
@@ -317,11 +328,16 @@ Procédure de conciliation
 ci, il ordonne l’ouverture d’une procédure de conciliation après avoir entendu les
 intéressés.
 2 Il interdit pour la durée de la procédure de conciliation toute intervention de nature
+
 à influer défavorablement sur l’issue des pourparlers.
 3 Lorsqu’aucun accord n’est intervenu, le Conseil fédéral statue au plus tard trois ans
+
 après l’ouverture de la procédure de conciliation.
 
-Chapitre 2: Mesures particulières de la Confédération
+Chapitre 2
+
+Mesures particulières de la Confédération
+
 Art. 13
 
 Conceptions et plans sectoriels
@@ -334,8 +350,12 @@ sectoriels nécessaires et les fait concorder.
 
 conceptions et plans sectoriels ainsi que de ses projets de construction.
 
-Chapitre 3: Plans d’affectation
-Section 1: But et contenu
+Chapitre 3
+Section 1
+
+Plans d’affectation
+But et contenu
+
 Art. 14
 
 Définition
@@ -368,8 +388,8 @@ terme, à sauvegarder le paysage et les espaces de délassement et à assurer l�
 
 5
 
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept.
-2000 (RO 2000 2042 2046; FF 1996 III 485).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er sept. 2000 (RO 2000 2042 2046; FF 1996 III 485).
 
 5
 
@@ -402,13 +422,13 @@ de la zone agricole
 
 qui sont nécessaires à l’exploitation agricole ou à l’horticulture productrice. Cette
 notion de conformité peut être restreinte en vertu de l’art. 16, al. 3.
-2 Les constructions et installations qui servent au développement interne d’une exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice restent
-conformes à l’affectation de la zone.
+2 Les constructions et installations qui servent au développement interne d’une
+exploitation agricole ou d’une exploitation pratiquant l’horticulture productrice restent conformes à l’affectation de la zone.
 3 Les constructions et installations dépassant le cadre de ce qui peut être admis au
+
 titre du développement interne peuvent être déclarées conformes à l’affectation de la
 zone et autorisées lorsqu’elles seront implantées dans une partie de la zone agricole
 que le canton a désignée à cet effet moyennant une procédure de planification.
-
 Art. 16b7
 
 Interdiction d’utilisation
@@ -478,20 +498,24 @@ sation prévue par des voies d’accès et par des conduites auxquelles il est p
 se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie, ainsi que pour l’évacuation des eaux usées.
 2 Les zones à bâtir sont équipées par la collectivité intéressée dans le délai prévu par
 
-le programme d'équipement.8 Le droit cantonal règle la participation financière des
+le programme d’équipement.8 Le droit cantonal règle la participation financière des
 propriétaires fonciers.
-3 Si la collectivité intéressée n'équipe pas les zones à bâtir dans les délais prévus, elle
-doit permettre aux propriétaires fonciers d'équiper eux-mêmes leur terrain selon les
-plans approuvés par elle ou les autoriser à lui avancer les frais des équipements selon
-les dispositions du droit cantonal.9
+3 Si la collectivité intéressée n’équipe pas les zones à bâtir dans les délais prévus,
+elle doit permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon
+les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements
+selon les dispositions du droit cantonal.9
 
 Art. 20
 
 Remembrement
 
-Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être ordonné d’office et au besoin exécuté par l’autorité compétente.
+Lorsque la réalisation de plans d’affectation l’exige, le remembrement peut être
+ordonné d’office et au besoin exécuté par l’autorité compétente.
 
-Section 2: Effets
+Section 2
+
+Effets
+
 Art. 21
 
 Force obligatoire et adaptation
@@ -519,9 +543,9 @@ Art. 22
 
 Autorisation de construire
 
-1 Aucune construction ou installation ne peut être créée ou transformée sans autori-
+1 Aucune construction ou installation ne peut être créée ou transformée sans auto-
 
-sation de l’autorité compétente.
+risation de l’autorité compétente.
 2 L’autorisation est délivrée si:
 
 a.
@@ -560,9 +584,9 @@ Changement d’affectation hors de la zone à bâtir ne nécessitant
 pas de travaux de transformation
 
 1 Lorsque le changement d’affectation de constructions et d’installations sises hors
+
 de la zone à bâtir ne nécessite pas de travaux de transformation au sens de l’art. 22,
 al. 1, l’autorisation doit être accordée aux conditions suivantes:
-
 a.
 
 ce changement d’affectation n’a pas d’incidence sur le territoire, l’équipement et l’environnement;
@@ -614,9 +638,11 @@ et non conformes à l’affectation de la zone
 
 conformément à leur destination mais qui ne sont plus conformes à l’affectation de la
 zone bénéficient en principe de la garantie de la situation acquise.
-2 L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement. Dans
-tous les cas, les exigences majeures de l’aménagement du territoire doivent être satisfaites.
+2 L’autorité compétente peut autoriser la rénovation de telles constructions et instal-
 
+lations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement. Dans
+tous les cas, les exigences majeures de l’aménagement du territoire doivent être
+satisfaites.
 Art. 24d15
 
 Exceptions de droit cantonal hors zone à bâtir
@@ -678,25 +704,31 @@ e.
 
 aucun intérêt prépondérant ne s’y oppose.
 
-Section 3: Compétence et procédure
+Section 3
+
+Compétence et procédure
+
 Art. 25
 
 Compétence cantonale
 
 1 Les cantons règlent la compétence et la procédure.
-
 1bis Ils impartissent des délais dont ils règlent les effets dans toutes les procédures
 
 requises pour implanter, transformer ou changer d’affectation les constructions et
 installations.16
-2 Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité cantonale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une
+2 Pour tous les projets de construction situés hors de la zone à bâtir, l’autorité canto-
+
+nale compétente décide si ceux-ci sont conformes à l’affectation de la zone ou si une
 dérogation peut être accordée.17
+Art. 25a18
 
-Art. 25a18 Principes de la coordination
-1 Une autorité chargée de la coordination est désignée lorsque l'implantation ou la
+Principes de la coordination
 
-transformation d'une construction ou d'une installation nécessite des décisions émanant de plusieurs autorités.
-2 L'autorité chargée de la coordination:
+1 Une autorité chargée de la coordination est désignée lorsque l’implantation ou la
+
+transformation d’une construction ou d’une installation nécessite des décisions émanant de plusieurs autorités.
+2 L’autorité chargée de la coordination:
 
 a.
 
@@ -705,7 +737,7 @@ peut prendre les dispositions nécessaires pour conduire les procédures;
 b.
 
 veille à ce que toutes les pièces du dossier de requête soient mises en même
-temps à l'enquête publique;
+temps à l’enquête publique;
 
 c.
 
@@ -716,7 +748,7 @@ d.
 veille à la concordance matérielle ainsi que, en règle générale, à une notification commune ou simultanée des décisions.
 
 3 Les décisions ne doivent pas être contradictoires.
-4 Ces principes sont applicables par analogie à la procédure des plans d'affectation.
+4 Ces principes sont applicables par analogie à la procédure des plans d’affectation.
 
 16
 
@@ -753,41 +785,45 @@ Zones réservées
 
 1 S’il n’existe pas de plan d’affectation ou que l’adaptation d’un tel plan s’impose,
 
-l’autorité compétente peut prévoir des zones réservées dans des territoires exactement délimités. A l’intérieur de ces zones, rien ne doit être entrepris qui puisse entraver l’établissement du plan d’affectation.
+l’autorité compétente peut prévoir des zones réservées dans des territoires exactement délimités. A l’intérieur de ces zones, rien ne doit être entrepris qui puisse
+entraver l’établissement du plan d’affectation.
 2 Une zone réservée ne peut être prévue que pour cinq ans au plus; le droit cantonal
+
 peut prolonger ce délai.
 
-Titre troisième: Contributions fédérales
+Titre 3
+
+Contributions fédérales
+
 Art. 2819
-
-Participation aux frais d’élaboration des plans directeurs
-
-1 La Confédération participe, dans les limites des crédits ouverts, aux frais d’élabo-
-
-ration des plans directeurs en accordant des subventions jusqu’à concurrence de 30
-pour cent de ces frais.
-2 L’Assemblée fédérale vote à cette fin un crédit d’engagement pluriannuel.
-
 Art. 29
 
 Contribution aux indemnisations pour des mesures de protection
 
 La Confédération peut contribuer au versement d’indemnités résultant de mesures de
-protection au sens de l’article 17, lorsque ces mesures de protection présentent une
+protection au sens de l’art. 17, lorsque ces mesures de protection présentent une
 importance particulière.
 Art. 30
 
 Condition à l’octroi d’autres subventions
 
-Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des subventions
-en faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige
-que celles-ci soient conformes aux plans directeurs approuvés par le Conseil
-fédéral.
+Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des subventions en
+faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige que
+celles-ci soient conformes aux plans directeurs approuvés par le Conseil fédéral.
+
+Titre 4
+
+Organisation
+
+Art. 31
+
+Services cantonaux
+
+Les cantons désignent un service chargé de l’aménagement du territoire.
 
 19
 
-Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
+Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
 
 11
 
@@ -795,19 +831,16 @@ en vigueur depuis le 1er avril 1991 (RS 616.1).
 
 Aménagement national, régional et local du territoire
 
-Titre quatrième: Organisation
-Art. 31
-
-Services cantonaux
-
-Les cantons désignent un service chargé de l’aménagement du territoire.
 Art. 32
 
 Service fédéral de l’aménagement du territoire
 
 Le service compétent de la Confédération est l’Office fédéral du développement territorial20.
 
-Titre cinquième: Protection juridique
+Titre 5
+
+Protection juridique
+
 Art. 33
 
 Droit cantonal
@@ -815,7 +848,8 @@ Droit cantonal
 1 Les plans d’affectation sont mis à l’enquête publique.
 2 Le droit cantonal prévoit au moins une voie de recours contre les décisions et les
 
-plans d’affectation fondés sur la présente loi et sur les dispositions cantonales et fédérales d’exécution.
+plans d’affectation fondés sur la présente loi et sur les dispositions cantonales et
+fédérales d’exécution.
 3 Il prévoit
 
 a.
@@ -829,14 +863,15 @@ Qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
 4 Les recours contre les décisions rendues par les autorités cantonales doivent être
 
-portés devant une autorité de recours unique lorsque l'article 25a, 1er alinéa, est applicable.21
+portés devant une autorité de recours unique lorsque l’art. 25a, al. 1, est applicable.21
 Art. 34
 
 Droit fédéral
 
 1 Le recours de droit administratif au Tribunal fédéral est recevable contre les déci-
 
-sions prises par l’autorité cantonale de dernière instance sur des indemnisations résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance
+sions prises par l’autorité cantonale de dernière instance sur des indemnisations
+résultant de restrictions apportées au droit de propriété (art. 5), sur la reconnaissance
 de la conformité à l’affectation de la zone de constructions et d’installations sises
 hors de la zone à bâtir et sur des demandes de dérogation en vertu des art. 24 à
 24d.22
@@ -850,7 +885,7 @@ définitives; le recours de droit public au Tribunal fédéral est réservé.
 
 12
 
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965 966; FF 1994 III 1059)
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
@@ -860,7 +895,10 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 
 Loi fédérale
 
-Titre sixième: Dispositions finales
+Titre 6
+
+Dispositions finales
+
 Art. 35
 
 Délai pour l’établissement des plans directeurs
@@ -878,12 +916,15 @@ b.
 Les plans d’affectation soient établis à temps, mais au plus tard dans un délai
 de huit ans à compter de l’entrée en vigueur de la présente loi.
 
-2 Le Conseil fédéral peut exceptionnellement prolonger le délai imparti pour
+2 Le
+
+Conseil fédéral peut exceptionnellement prolonger le délai imparti pour
 l’établissement des plans directeurs.
+
 3 Les plans directeurs et les plans d’affectation cantonaux en force au moment de
+
 l’entrée en vigueur de la présente loi conservent leur validité selon le droit cantonal
 jusqu’à l’approbation par l’autorité compétente des plans établis selon cette loi.
-
 Art. 36
 
 Mesures introductives cantonales
@@ -899,15 +940,13 @@ Art. 37
 
 Zones d’affectation de caractère temporaire
 
-1 Lorsque des
+1 Lorsque des territoires particulièrement favorables à l’exploitation agricole, des
 
-territoires particulièrement favorables à l’exploitation agricole, des
 paysages ou des sites particulièrement remarquables sont directement menacés et que
 des mesures de sauvegarde ne sont pas prises dans le délai que le Conseil fédéral a
 imparti, celui-ci peut délimiter des zones d’affectation de caractère temporaire. A
 l’intérieur de ces zones, rien ne doit être entrepris qui puisse entraver l’établissement
 d’un plan d’affectation.
-
 2 Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone
 d’affectation de caractère temporaire.
 
@@ -917,7 +956,9 @@ Constructions et installations à usage commercial sises hors zone
 à bâtir et non conformes à l’affectation de la zone
 
 Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements
-d’affectation de constructions et d’installations à usage commercial qui ont été éri23
+d’affectation de constructions et d’installations à usage commercial qui ont été éri-
+
+23
 
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042 2046; FF 1996 III 485).
