@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)"
 short: "ELV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ Hinterlassenen- und Invalidenversicherung
 831.301
 
 (ELV)1
-vom 15. Januar 1971 (Stand am 4. November 2003)
+vom 15. Januar 1971 (Stand am 23. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
-und auf die Artikel 3a Absatz 7, 3d Absatz 4 und 19 Absatz 2 des Bundesgesetzes vom
-19. März 19653 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG),4
+und auf die Artikel 3a Absatz 7, 3d Absatz 4 und 19 Absatz 2 des Bundesgesetzes
+vom 19. März 19653 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELG),4
 verordnet:
 
 Erster Abschnitt: Die Leistungen der Kantone
@@ -35,36 +36,33 @@ Art. 1
 
 Getrennte Ehegatten
 
-1 Wird beiden Ehegatten eine Rente der Alters-, Hinterlassenen- oder Invalidenversiche-
+1 Wird beiden Ehegatten eine Rente der Alters-, Hinterlassenen- oder Invalidenver-
 
-rung oder einem Ehegatten gestützt auf Artikel 22bis Absatz 2 des Bundesgesetzes vom
-20. Dezember 19466 über die Alters- und Hinterlassenenversicherung (AHVG) oder
-Buchstabe e der Schlussbestimmungen zur Änderung vom 21. März 2003 des Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)7 (4. IV-Revision) eine
-Zusatzrente der Alters- Hinterlassenen- oder Invalidenversicherung ausbezahlt, so hat bei
-Trennung der Ehe jeder Ehegatte einen eigenen Anspruch auf Ergänzungsleistungen.8
-
+sicherung oder einem Ehegatten gestützt auf Artikel 22bis Absatz 2 des Bundesgesetzes vom 20. Dezember 19466 über die Alters- und Hinterlassenenversicherung
+(AHVG) oder Buchstabe e der Schlussbestimmungen zur Änderung vom 21. März
+2003 des Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)7
+(4. IV-Revision) eine Zusatzrente der Alters- Hinterlassenen- oder Invalidenversicherung ausbezahlt, so hat bei Trennung der Ehe jeder Ehegatte einen eigenen
+Anspruch auf Ergänzungsleistungen.8
 AS 1971 37
 1
-
-2
-3
-4
-5
-6
-7
-8
-
 Fassung des Tit. gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2507). Gemäss derselben Bestimmungen wurden die Randtit. in Sachüberschriften
-umgewandelt.
+(AS 1972 2507). Gemäss derselben Bestimmungen wurden die Randtit. in
+Sachüberschriften umgewandelt.
+2
 SR 830.1
+3
 SR 831.30
+4
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
+5
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
+6
 SR 831.10
+7
 SR 831.20
+8
 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3877).
 
@@ -74,9 +72,10 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
 
 Ergänzungsleistungen zur AHV und IV
 
-2 Ehegatten, die weder rentenberechtigt sind noch einen Anspruch auf Auszahlung der
-Zusatzrente der Alters-, Hinterlassenen- oder Invalidenversicherung begründen, haben bei
-Trennung der Ehe keinen Anspruch auf Ergänzungsleistungen.9
+2 Ehegatten, die weder rentenberechtigt sind noch einen Anspruch auf Auszahlung
+
+der Zusatzrente der Alters-, Hinterlassenen- oder Invalidenversicherung begründen,
+haben bei Trennung der Ehe keinen Anspruch auf Ergänzungsleistungen.9
 3 ...10
 4 Als getrennt lebend gelten im Sinne der Absätze 1 und 2 Ehegatten, wenn11
 
@@ -90,8 +89,8 @@ eine Scheidungs- oder Trennungsklage anhängig ist oder
 
 c.
 
-eine tatsächliche Trennung mindestens ein Jahr ohne Unterbruch gedauert hat
-oder
+eine tatsächliche Trennung mindestens ein Jahr ohne Unterbruch gedauert
+hat oder
 
 d.
 
@@ -100,23 +99,28 @@ wird.
 
 Art. 1a12
 
-Ehepaare, von denen mindestens ein Ehegatte in einem Heim oder Spital
-lebt. Grundsatz
+Ehepaare, von denen mindestens ein Ehegatte in einem Heim oder
+Spital lebt. Grundsatz
 
 Bei Ehepaaren, von denen mindestens ein Ehegatte dauernd oder für längere Zeit in
-einem Heim oder Spital lebt, wird die jährliche Ergänzungsleistung für jeden Ehegatten
-nach den Artikeln 1b–1d gesondert berechnet.
+einem Heim oder Spital lebt, wird die jährliche Ergänzungsleistung für jeden Ehegatten nach den Artikeln 1b–1d gesondert berechnet.
 Art. 1b13
 
 Anrechenbare Einnahmen
 
-1 Die anrechenbaren Einnahmen (einschliesslich des Vermögensverzehrs nach Art. 3c
+1 Die
 
-Abs. 1 Bst. c ELG) der beiden Ehegatten werden zusammengerechnet. Der Totalbetrag
-wird anschliessend hälftig auf die Ehegatten aufgeteilt.
+anrechenbaren Einnahmen (einschliesslich des Vermögensverzehrs nach
+Art. 3c Abs. 1 Bst. c ELG) der beiden Ehegatten werden zusammengerechnet. Der
+Totalbetrag wird anschliessend hälftig auf die Ehegatten aufgeteilt.
+
 2 Für die Freibeträge gelten die Werte für Ehepaare.
-3 Für den Vermögensverzehr findet Artikel 5 Absatz 3 Buchstabe b ELG keine Anwendung, wenn nur einer der Ehegatten im Heim oder Spital lebt.
+3 Für den Vermögensverzehr findet Artikel 5 Absatz 3 Buchstabe b ELG keine
+
+Anwendung, wenn nur einer der Ehegatten im Heim oder Spital lebt.
 4 Von der Zusammenrechnung und hälftigen Aufteilung ausgenommen sind:
+
+a.
 
 9
 
@@ -129,27 +133,18 @@ wird anschliessend hälftig auf die Ehegatten aufgeteilt.
 
 2
 
-a.
-
 Leistungen der Kranken- und Unfallversicherung an den Heim- oder Spitalaufenthalt;
 
-b.
-
-Hilflosenentschädigungen, welche nach Artikel 15b angerechnet werden können;
-
-c.
-
-der Eigenmietwert der von einem Ehegatten bewohnten Liegenschaft.
 Fassung gemäss Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 1238). Siehe auch Bst. b der SchlB dieser Änderung am Schluss der vorliegenden
-Verordnung.
+(AS 1989 1238). Siehe auch Bst. b der SchlB dieser Änderung am Schluss der
+vorliegenden Verordnung.
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 Fassung gemäss Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 1238). Siehe auch Bst. b der SchlB dieser Änderung am Schluss der vorliegenden
-Verordnung.
-Eingefügt durch Ziff. I der V vom 21. Okt. 1981 (AS 1981 1696). Fassung gemäss Ziff. I der V
-vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961). Siehe auch die SchlB dieser
-Änderung am Schluss der vorliegenden Verordnung.
+(AS 1989 1238). Siehe auch Bst. b der SchlB dieser Änderung am Schluss der
+vorliegenden Verordnung.
+Eingefügt durch Ziff. I der V vom 21. Okt. 1981 (AS 1981 1696). Fassung gemäss Ziff. I
+der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961). Siehe auch die
+SchlB dieser Änderung am Schluss der vorliegenden Verordnung.
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 
@@ -157,26 +152,37 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 
 Verordnung
 
-5 Die Einnahmen nach Absatz 4 werden demjenigen Ehegatten zugerechnet, den sie
-betreffen.
+b.
 
+Hilflosenentschädigungen, welche nach Artikel 15b angerechnet werden
+können;
+
+c.
+
+der Eigenmietwert der von einem Ehegatten bewohnten Liegenschaft.
+
+5 Die Einnahmen nach Absatz 4 werden demjenigen Ehegatten zugerechnet, den sie
+
+betreffen.
 Art. 1c14
 
 Anerkannte Ausgaben
 
 1 Die anerkannten Ausgaben werden demjenigen Ehegatten zugerechnet, den sie
-betreffen. Betrifft eine Ausgabe beide Ehegatten, so wird sie je hälftig angerechnet.
-2 Für den Ehegatten, der nicht im Heim oder Spital lebt, werden die Mietzinsausgaben für
 
-Alleinstehende berücksichtigt.
+betreffen. Betrifft eine Ausgabe beide Ehegatten, so wird sie je hälftig angerechnet.
+2 Für den Ehegatten, der nicht im Heim oder Spital lebt, werden die Mietzinsaus-
+
+gaben für Alleinstehende berücksichtigt.
 Art. 1d15
 
 Höchstbetrag der jährlichen Ergänzungsleistung
 
-Für den Ehegatten, der nicht im Heim oder Spital lebt, gilt die Begrenzung nach Artikel
-3a Absatz 2 ELG, für denjenigen, der im Heim oder Spital lebt, diejenige nach Artikel 3a
-Absatz 3 ELG. Leben beide Ehegatten im Heim oder Spital, so ist für jeden einzelnen
-Ehegatten die Begrenzung nach Artikel 3a Absatz 3 ELG anwendbar.
+Für den Ehegatten, der nicht im Heim oder Spital lebt, gilt die Begrenzung nach
+Artikel 3a Absatz 2 ELG, für denjenigen, der im Heim oder Spital lebt, diejenige
+nach Artikel 3a Absatz 3 ELG. Leben beide Ehegatten im Heim oder Spital, so ist
+für jeden einzelnen Ehegatten die Begrenzung nach Artikel 3a Absatz 3 ELG
+anwendbar.
 Art. 216
 
 Geschiedene Personen
@@ -186,13 +192,14 @@ der Alters-, Hinterlassenen- oder Invalidenversicherung nach Artikel 22bis Absat
 AHVG17 oder Buchstabe e der Schlussbestimmungen zur Änderung vom 21. März
 2003 des IVG18 (4. IV-Revision) so hat sie einen eigenen Anspruch auf Ergänzungsleistungen.
 Art. 319
-Hinterlassene
-
 Art. 420
 
-1 Die jährliche Ergänzungsleistung für rentenberechtigte Hinterlassene wird wie folgt
+Hinterlassene
 
-berechnet:21
+1 Die
+
+jährliche Ergänzungsleistung für rentenberechtigte Hinterlassene wird wie
+folgt berechnet:21
 
 14
 15
@@ -203,14 +210,6 @@ berechnet:21
 20
 21
 
-a.
-
-Für die zusammenlebenden rentenberechtigten Hinterlassenen erfolgt eine
-gemeinsame Berechnung.
-
-b.
-
-Leben die rentenberechtigten Hinterlassenen getrennt, so ist die Ergänzungsleistung gesondert zu berechnen.
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
@@ -231,54 +230,52 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 
 Ergänzungsleistungen zur AHV und IV
 
-2 Bei einer eigenen Berechnung für Waisen ist das Einkommen von Vater oder Mutter
-nebst allfälligen Unterstützungsleistungen des Stiefvaters oder der Stiefmutter zu berücksichtigen, soweit es deren eigenen Unterhalt und den der übrigen unterhaltsberechtigten
-Familienangehörigen übersteigt.
+a.
 
+Für die zusammenlebenden rentenberechtigten Hinterlassenen erfolgt eine
+gemeinsame Berechnung.
+
+b.
+
+Leben die rentenberechtigten Hinterlassenen getrennt, so ist die Ergänzungsleistung gesondert zu berechnen.
+
+2 Bei einer eigenen Berechnung für Waisen ist das Einkommen von Vater oder
+
+Mutter nebst allfälligen Unterstützungsleistungen des Stiefvaters oder der Stiefmutter zu berücksichtigen, soweit es deren eigenen Unterhalt und den der übrigen unterhaltsberechtigten Familienangehörigen übersteigt.
 Art. 5–622
 Art. 7
 
 Kinder, die einen Anspruch auf eine Kinderrente der AHV
 oder IV begründen23
 
-1 Die jährliche Ergänzungsleistung für Kinder, die einen Anspruch auf eine Kinderrente
-der Alters- und Hinterlassenenversicherung (AHV) oder der Invalidenversicherung (IV)
-begründen, wird wie folgt berechnet:24
+1 Die jährliche Ergänzungsleistung für Kinder, die einen Anspruch auf eine Kinder-
 
+rente der Alters- und Hinterlassenenversicherung (AHV) oder der Invalidenversicherung (IV) begründen, wird wie folgt berechnet:24
 a.
 
-Leben die Kinder mit den Eltern zusammen, erfolgt eine gemeinsame Berechnung der Ergänzungsleistung.
+Leben die Kinder mit den Eltern zusammen, erfolgt eine gemeinsame
+Berechnung der Ergänzungsleistung.
 
-b.25 Leben die Kinder nur mit einem Elternteil zusammen, der rentenberechtigt ist
-oder für den Anspruch auf eine Zusatzrente der AHV oder IV besteht, so wird die
-Ergänzungsleistung zusammen mit diesem Elternteil festgelegt.
+b.25 Leben die Kinder nur mit einem Elternteil zusammen, der rentenberechtigt
+ist oder für den Anspruch auf eine Zusatzrente der AHV oder IV besteht, so
+wird die Ergänzungsleistung zusammen mit diesem Elternteil festgelegt.
 c.
 
-Lebt das Kind nicht bei den Eltern oder lebt es bei einem Elternteil, der nicht rentenberechtigt ist und für den auch kein Anspruch auf eine Zusatzrente besteht, so
-ist die Ergänzungsleistung gesondert zu berechnen.26
+Lebt das Kind nicht bei den Eltern oder lebt es bei einem Elternteil, der nicht
+rentenberechtigt ist und für den auch kein Anspruch auf eine Zusatzrente
+besteht, so ist die Ergänzungsleistung gesondert zu berechnen.26
 
-2 Bei einer Berechnung nach Absatz 1 Buchstaben b und c ist das Einkommen der Eltern
-soweit zu berücksichtigen, als es deren eigenen Unterhalt und den der übrigen unterhaltsberechtigten Familienangehörigen übersteigt.27
+2 Bei einer Berechnung nach Absatz 1 Buchstaben b und c ist das Einkommen der
 
-Art. 828
+Eltern soweit zu berücksichtigen, als es deren eigenen Unterhalt und den der übrigen
+unterhaltsberechtigten Familienangehörigen übersteigt.27
 
-Kinder, die ausser Rechnung bleiben
-
-1 Minderjährige Kinder, die weder Anspruch auf eine Waisenrente haben noch Anspruch
-
-auf eine Kinderrente der AHV oder der IV begründen, fallen mit ihren vom Gesetz
-anerkannten Ausgaben und anrechenbaren Einnahmen und ihrem Vermögen bei der
-Berechnung der jährlichen Ergänzungsleistung ausser Betracht.
-2 Kinder, die Anspruch auf eine Waisenrente haben oder Anspruch auf eine Kinderrente
-der AHV oder der IV begründen und deren anrechenbare Einnahmen die anerkannten
-Ausgaben erreichen oder übersteigen, fallen nach Artikel 3a Absatz 6 ELG bei der
 22
 23
 24
 25
 26
 27
-28
 
 4
 
@@ -293,60 +290,62 @@ Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2174).
 Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2174).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
 
 831.301
 
 Verordnung
 
-Berechnung der jährlichen Ergänzungsleistung ausser Betracht. Um festzustellen, welche
-Kinder bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht fallen, sind
-die anrechenbaren Einnahmen und anerkannten Ausgaben der Kinder, auf die dies zutreffen könnte, einander gegenüberzustellen.
+Art. 828
+
+Kinder, die ausser Rechnung bleiben
+
+1 Minderjährige
+
+Kinder, die weder Anspruch auf eine Waisenrente haben noch
+Anspruch auf eine Kinderrente der AHV oder der IV begründen, fallen mit ihren
+vom Gesetz anerkannten Ausgaben und anrechenbaren Einnahmen und ihrem Vermögen bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht.
+
+2 Kinder, die Anspruch auf eine Waisenrente haben oder Anspruch auf eine Kinder-
+
+rente der AHV oder der IV begründen und deren anrechenbare Einnahmen die anerkannten Ausgaben erreichen oder übersteigen, fallen nach Artikel 3a Absatz 6 ELG
+bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht. Um festzustellen, welche Kinder bei der Berechnung der jährlichen Ergänzungsleistung ausser
+Betracht fallen, sind die anrechenbaren Einnahmen und anerkannten Ausgaben der
+Kinder, auf die dies zutreffen könnte, einander gegenüberzustellen.
 Art. 929
 
 In einem andern Kanton wohnhafte Familienglieder
 
-Rentenberechtigte Familienglieder, die in einem andern Kanton wohnhaft sind, fallen bei
-der Zusammenrechnung der anerkannten Ausgaben und anrechenbaren Einnahmen ausser
-Betracht.
+Rentenberechtigte Familienglieder, die in einem andern Kanton wohnhaft sind, fallen bei der Zusammenrechnung der anerkannten Ausgaben und anrechenbaren Einnahmen ausser Betracht.
 Art. 10
 
 Ehegatten oder Familienglieder mit längerem Aufenthalt im Ausland
 oder mit unbekanntem Aufenthalt
 
-Hält sich einer der Ehegatten oder ein anderes Familienglied längere Zeit im Ausland auf
-oder ist sein Aufenthaltsort unbekannt, so fällt es bei der Bemessung der Ergänzungsleistung ausser Betracht.
+Hält sich einer der Ehegatten oder ein anderes Familienglied längere Zeit im Ausland auf oder ist sein Aufenthaltsort unbekannt, so fällt es bei der Bemessung der
+Ergänzungsleistung ausser Betracht.
 
 II. Anrechenbare Einnahmen, anerkannte Ausgaben und Vermögen30
 Art. 11
 
 Bewertung des Naturaleinkommens
 
-1 Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversiche-
+1 Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversi-
 
-rung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach AHVG31
-nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft die halben
-Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 194732 über die Alters- und
-Hinterlassenenversicherung (AHVV) massgebend.33
+cherung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach
+AHVG31 nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft
+die halben Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 194732 über
+die Alters- und Hinterlassenenversicherung (AHVV) massgebend.33
 2 ...34
-
-Art. 11a35
-
-Erwerbseinkommen
-
-Das jährliche Erwerbseinkommen wird ermittelt, indem vom Bruttoerwerbseinkommen
-die ausgewiesenen Gewinnungskosten sowie die einkommensabhängigen obligatorischen
-Sozialversicherungsbeiträge abgezogen werden.
-
+28
 29
 30
 31
 32
 33
 34
-35
 
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
@@ -356,65 +355,83 @@ SR 831.101
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit
 1. Jan. 1995 (AS 1994 2174).
 Aufgehoben durch Ziff. I der V vom 21. Aug. 1991 (AS 1991 2119).
-Eingefügt durch Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1204).
 
 5
 
 831.301
-Art. 1236
+Art. 11a35
 
 Ergänzungsleistungen zur AHV und IV
 
+Erwerbseinkommen
+
+Das jährliche Erwerbseinkommen wird ermittelt, indem vom Bruttoerwerbseinkommen die ausgewiesenen Gewinnungskosten sowie die einkommensabhängigen obligatorischen Sozialversicherungsbeiträge abgezogen werden.
+Art. 1236
+
 Mietwert und Einkommen aus Untermiete
 
-1 Für die Bemessung des Mietwertes der vom Eigentümer oder Nutzniesser bewohnten
+1 Für die Bemessung des Mietwertes der vom Eigentümer oder Nutzniesser bewohn-
 
-Wohnung sowie des Einkommens aus Untermiete sind die Grundsätze der Gesetzgebung
-über die direkte kantonale Steuer im Wohnsitzkanton massgebend.
-2 Fehlen solche Grundsätze, sind diejenigen über die direkte Bundessteuer massgebend.
+ten Wohnung sowie des Einkommens aus Untermiete sind die Grundsätze der
+Gesetzgebung über die direkte kantonale Steuer im Wohnsitzkanton massgebend.
+2 Fehlen solche Grundsätze, sind diejenigen über die direkte Bundessteuer mass-
 
+gebend.
 Art. 13
 
 Pfrundeinkommen
 
-1 Versicherten, die als Pfrundnehmer vollen Lebensunterhalt und Pflege beanspruchen
+1 Versicherten, die als Pfrundnehmer vollen Lebensunterhalt und Pflege beanspru-
 
-können, wird keine Ergänzungsleistung ausgerichtet, es sei denn, es werde der Nachweis
-erbracht, dass der Pfrundgeber die geschuldete Leistung nicht zu erbringen vermag oder
-der geleistete Lebensunterhalt nach den ortsüblichen Verhältnissen als besonders
-bescheiden zu betrachten ist. Vorbehalten bleibt Absatz 2.
-2 Stehen die Leistungen des Pfrundgebers in einem offensichtlichen Missverhältnis zu der
+chen können, wird keine Ergänzungsleistung ausgerichtet, es sei denn, es werde der
+Nachweis erbracht, dass der Pfrundgeber die geschuldete Leistung nicht zu erbringen vermag oder der geleistete Lebensunterhalt nach den ortsüblichen Verhältnissen
+als besonders bescheiden zu betrachten ist. Vorbehalten bleibt Absatz 2.
+2 Stehen die Leistungen des Pfrundgebers in einem offensichtlichen Missverhältnis
 
-Leistung des Pfründers, so sind diesem die dem Wert des abgetretenen Vermögens entsprechenden Gegenleistungen anzurechnen.
-3 Die in den Absätzen 1 und 2 enthaltenen Vorschriften sind auch für verpfründungsähnliche Verhältnisse anzuwenden.
+zu der Leistung des Pfründers, so sind diesem die dem Wert des abgetretenen Vermögens entsprechenden Gegenleistungen anzurechnen.
+3 Die in den Absätzen 1 und 2 enthaltenen Vorschriften sind auch für verpfrün-
 
+dungsähnliche Verhältnisse anzuwenden.
 Art. 1437
 
 Leistungen von Krankenversicherungen
 
-Leistungen der Krankenversicherung, die für den Unterhalt in einem Spital ausgerichtet
-werden, sind nach Artikel 11 Absatz 1 zu bewerten. Vorbehalten bleibt eine abweichende
-Bewertung, wenn feststeht, dass der Versicherte durch Anwendung dieser Ansätze offensichtlich begünstigt oder benachteiligt wird.
+Leistungen der Krankenversicherung, die für den Unterhalt in einem Spital ausgerichtet werden, sind nach Artikel 11 Absatz 1 zu bewerten. Vorbehalten bleibt eine
+abweichende Bewertung, wenn feststeht, dass der Versicherte durch Anwendung
+dieser Ansätze offensichtlich begünstigt oder benachteiligt wird.
 Art. 14a38
 
 Anrechnung des Erwerbseinkommens bei Teilinvaliden
 
-1 Invaliden wird als Erwerbseinkommen grundsätzlich der Betrag angerechnet, den sie im
+1 Invaliden wird als Erwerbseinkommen grundsätzlich der Betrag angerechnet, den
 
-massgebenden Zeitabschnitt tatsächlich verdient haben.
-2 Invaliden unter 60 Jahren ist als Erwerbseinkommen jedoch mindestens anzurechnen:
+sie im massgebenden Zeitabschnitt tatsächlich verdient haben.
+2 Invaliden unter 60 Jahren ist als Erwerbseinkommen jedoch mindestens anzurech-
 
+nen:
+35
 36
 37
 38
 
 6
 
+Eingefügt durch Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+(AS 1986 1204).
+Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
+(AS 1991 2119).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797). Siehe auch die SchlB
+dieser Änderung am Schluss der vorliegenden Verordnung.
+
+831.301
+
+Verordnung
+
 a.
 
-der um einen Drittel erhöhte Höchstbetrag für den Lebensbedarf von Alleinstehenden nach Artikel 3b Absatz 1 Buchstabe a ELG bei einem Invaliditätsgrad
-von 40 bis unter 50 Prozent;
+der um einen Drittel erhöhte Höchstbetrag für den Lebensbedarf von Alleinstehenden nach Artikel 3b Absatz 1 Buchstabe a ELG bei einem Invaliditätsgrad von 40 bis unter 50 Prozent;
 
 b.
 
@@ -425,28 +442,15 @@ c.
 zwei Drittel des Höchstbetrages für den Lebensbedarf nach Buchstabe a bei
 einem Invaliditätsgrad von 60 bis unter 70 Prozent.39
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
-(AS 1991 2119).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797). Siehe auch die SchlB dieser
-Änderung am Schluss der vorliegenden Verordnung.
+3 Absatz 2 ist nicht anwendbar, wenn die Invalidität von Nichterwerbstätigen auf
 
-831.301
-
-Verordnung
-
-3 Absatz 2 ist nicht anwendbar, wenn die Invalidität von Nichterwerbstätigen auf Grund
-von Artikel 27 der Verordnung vom 17. Januar 196140 über die Invalidenversicherung
-festgelegt wurde oder wenn der Invalide in einer geschützten Werkstätte im Sinne von
-Artikel 73 IVG41 arbeitet.
-
+Grund von Artikel 27 der Verordnung vom 17. Januar 196140 über die Invalidenversicherung festgelegt wurde oder wenn der Invalide in einer geschützten Werkstätte
+im Sinne von Artikel 73 IVG41 arbeitet.
 Art. 14b42
 
 Anrechnung des Erwerbseinkommens bei nichtinvaliden Witwen
 
-Nichtinvaliden Witwen ohne minderjährige Kinder ist als Erwerbseinkommen mindestens
-anzurechnen:
+Nichtinvaliden Witwen ohne minderjährige Kinder ist als Erwerbseinkommen mindestens anzurechnen:
 a.
 
 der doppelte Höchstbetrag für den Lebensbedarf von Alleinstehenden nach
@@ -459,65 +463,60 @@ der Höchstbetrag für den Lebensbedarf nach Buchstabe a vom 41. bis zum
 
 c.
 
-zwei Drittel des Höchstbetrages für den Lebensbedarf nach Buchstabe a vom 51.
-bis zum 60. Altersjahr.
+zwei Drittel des Höchstbetrages für den Lebensbedarf nach Buchstabe a vom
+51. bis zum 60. Altersjahr.
 
 Art. 15
 
 Sonderfälle
 
-1 Das
+1 Das Einkommen Behinderter, die in einer Werkstätte für Dauerbeschäftigung von
 
-Einkommen Behinderter, die in einer Werkstätte für Dauerbeschäftigung von
 Invaliden im Sinne der Invalidenversicherung tätig sind, wird bei der Ermittlung der
-Ergänzungsleistung als Erwerbseinkommen angerechnet, soweit es für die Berechnung
-der Beiträge an die Alters- und Hinterlassenenversicherung zum massgebenden Lohn
-gehört oder zu zählen wäre, falls der Insasse der Beitragspflicht unterläge.
-2 Arbeitet ein Versicherter im Haushalt oder Betrieb eines Blutsverwandten, so sind die
-ihm von diesem ausgerichteten Geld- und Naturalleistungen in dem Masse als
+Ergänzungsleistung als Erwerbseinkommen angerechnet, soweit es für die Berechnung der Beiträge an die Alters- und Hinterlassenenversicherung zum massgebenden
+Lohn gehört oder zu zählen wäre, falls der Insasse der Beitragspflicht unterläge.
+2 Arbeitet ein Versicherter im Haushalt oder Betrieb eines Blutsverwandten, so sind
+
+die ihm von diesem ausgerichteten Geld- und Naturalleistungen in dem Masse als
 Erwerbseinkommen anzurechnen, als er eine Arbeitskraft ersetzt.
-
-Art. 15a43
-
-Rentenvorbezug
-
-Bei einem Rentenvorbezug nach Artikel 40 AHVG44 wird für die Berechnung der jährlichen Ergänzungsleistung die gekürzte Rente als Einnahme angerechnet.
 
 39
 40
 41
 42
-43
-44
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3877).
 SR 831.201
 SR 831.20
-Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797). Fassung gemäss Ziff. I der V
-vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 695). Fassung gemäss Ziff. I der V
-vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-SR 831.10
+Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797). Fassung gemäss Ziff. I
+der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
 
 7
 
 831.301
-Art. 15b45
+Art. 15a43
 
 Ergänzungsleistungen zur AHV und IV
+
+Rentenvorbezug
+
+Bei einem Rentenvorbezug nach Artikel 40 AHVG44 wird für die Berechnung der
+jährlichen Ergänzungsleistung die gekürzte Rente als Einnahme angerechnet.
+Art. 15b45
 
 Anrechnung der Hilflosenentschädigung
 
 Sind in der Tagestaxe eines Heims oder Spitals auch die Kosten für die Pflege einer
-hilflosen Person enthalten, so wird die Hilflosenentschädigung der AHV, IV oder Unfallversicherung sowie der Pflegebeitrag nach Artikel 20 Absatz 1 IVG46 als Einnahme
-angerechnet.
+hilflosen Person enthalten, so wird die Hilflosenentschädigung der AHV, IV oder
+Unfallversicherung sowie der Pflegebeitrag nach Artikel 20 Absatz 1 IVG46 als Einnahme angerechnet.
 Art. 15c47
 
 Berücksichtigung von Leibrenten mit Rückgewähr
 
 1 Bei Leibrenten mit Rückgewähr ist der Rückkaufswert als Vermögen anzurechnen.
 2 Vom Rückkaufswert der Leibrente ist kein hypothetischer Zinsertrag als Einnahme
+
 anzurechnen.
 3 Als Einnahme werden angerechnet:
 
@@ -529,92 +528,105 @@ b.
 
 ein allfälliger Überschussanteil in vollem Umfang.
 
-Art. 1648
+Art. 15d48
 
-Unterhaltskosten von Gebäuden49
+Rente der beruflichen Vorsorge bei Unterdeckung
 
-1 Für die Gebäudeunterhaltskosten gilt der für die direkte kantonale Steuer im Wohnsitzkanton anwendbare Pauschalabzug.
-2 Sieht die kantonale Steuergesetzgebung keinen Pauschalabzug vor, gilt der für die
-direkte Bundessteuer anwendbare.
+Wird gestützt auf Artikel 65d Absatz 3 Buchstabe b des Bundesgesetzes vom
+25. Juni 198249 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+ein Beitrag zur Behebung einer Unterdeckung von Rentnerinnen und Rentnern
+erhoben, so wird für die Berechnung der jährlichen Ergänzungsleistung die um den
+Beitrag gekürzte Rente als Einnahme angerechnet.
+Art. 1650
 
-Art. 16a50
+Unterhaltskosten von Gebäuden51
 
-Pauschale für Nebenkosten
+1 Für
 
-1 Bei Personen, die eine ihnen gehörende Liegenschaft bewohnen, wird für die Nebenkos-
+die Gebäudeunterhaltskosten gilt der für die direkte kantonale Steuer im
+Wohnsitzkanton anwendbare Pauschalabzug.
 
-ten ausschliesslich eine Pauschale anerkannt.
-2 Absatz 1 gilt auch für Personen, denen die Nutzniessung oder ein Wohnrecht an der
-
-Liegenschaft zusteht, welche sie bewohnen.
-3 Die Pauschale beträgt pro Jahr 1680 Franken.
-4 Die Begrenzung nach Artikel 5 Absatz 1 Buchstabe b ELG ist zu beachten.
-
+43
+44
 45
 46
 47
 48
 49
 50
+51
 
 8
 
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 695). Fassung gemäss Ziff. I
+der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
+SR 831.10
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 SR 831.20
 Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 2582).
+Eingefügt durch Anhang Ziff. 1 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4643).
+SR 831.40
 Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2119).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 
 831.301
 
 Verordnung
 
-Art. 16b51
+2 Sieht die kantonale Steuergesetzgebung keinen Pauschalabzug vor, gilt der für die
+
+direkte Bundessteuer anwendbare.
+Art. 16a52
+
+Pauschale für Nebenkosten
+
+1 Bei
+
+Personen, die eine ihnen gehörende Liegenschaft bewohnen, wird für die
+Nebenkosten ausschliesslich eine Pauschale anerkannt.
+
+2 Absatz 1 gilt auch für Personen, denen die Nutzniessung oder ein Wohnrecht an
+
+der Liegenschaft zusteht, welche sie bewohnen.
+3 Die Pauschale beträgt pro Jahr 1680 Franken.
+4 Die Begrenzung nach Artikel 5 Absatz 1 Buchstabe b ELG ist zu beachten.
+
+Art. 16b53
 
 Pauschale für Heizkosten
 
-1 Bei Personen, welche ihre Mietwohnungen selber beheizen müssen und dem Vermieter
+1 Bei Personen, welche ihre Mietwohnungen selber beheizen müssen und dem Ver-
 
-keine Heizungskosten nach Artikel 257b Absatz 1 Obligationenrecht52 (OR) zu zahlen
-haben, wird für die Heizkosten zu den übrigen Nebenkosten eine Pauschale hinzugezählt.
+mieter keine Heizungskosten nach Artikel 257b Absatz 1 Obligationenrecht54 (OR)
+zu zahlen haben, wird für die Heizkosten zu den übrigen Nebenkosten eine Pauschale hinzugezählt.
 2 Die Pauschale beträgt pro Jahr die Hälfte derjenigen nach Artikel 16a.
 
-Art. 16c53
+Art. 16c55
 
 Mietzinsaufteilung
 
-1 Werden Wohnungen oder Einfamilienhäuser auch von Personen bewohnt, welche nicht
+1 Werden Wohnungen oder Einfamilienhäuser auch von Personen bewohnt, welche
 
-in die EL-Berechnung eingeschlossen sind, dann ist der Mietzins auf die einzelnen Personen aufzuteilen. Die Mietzinsanteile der Personen, welche nicht in die EL-Berechnung
-eingeschlossen sind, werden bei der Berechnung der jährlichen Ergänzungsleistung
-ausser Betracht gelassen.
+nicht in die EL-Berechnung eingeschlossen sind, dann ist der Mietzins auf die einzelnen Personen aufzuteilen. Die Mietzinsanteile der Personen, welche nicht in die
+EL-Berechnung eingeschlossen sind, werden bei der Berechnung der jährlichen
+Ergänzungsleistung ausser Betracht gelassen.
 2 Die Aufteilung hat grundsätzlich zu gleichen Teilen zu erfolgen.
 
-Art. 1754
+Art. 1756
 
 Bewertung des Vermögens
 
 1 Das anrechenbare Vermögen ist nach den Grundsätzen der Gesetzgebung über die
 
-direkte kantonale Steuer für die Bewertung des Vermögens im Wohnsitzkanton zu bewerten.
-2–3 ...55
-4 Dienen Grundstücke dem Bezüger oder einer Person, die in der EL-Berechnung einge-
+direkte kantonale Steuer für die Bewertung des Vermögens im Wohnsitzkanton zu
+bewerten.
+2–3 ...57
 
-schlossen ist, nicht zu eigenen Wohnzwecken, so sind diese zum Verkehrswert einzusetzen.
-5 Bei der entgeltlichen oder unentgeltlichen Entäusserung eines Grundstückes ist der
-Verkehrswert für die Prüfung, ob ein Vermögensverzicht im Sinne von Artikel 3c Absatz
-1 Buchstabe g ELG vorliegt, massgebend. Der Verkehrswert gelangt nicht zur Anwendung, wenn von Gesetzes wegen ein Rechtsanspruch auf den Erwerb zu einem tieferen
-Wert besteht.56
-6 Die Kantone können anstelle des Verkehrswertes einheitlich den für die interkantonale
-Steuerausscheidung massgebenden Repartitionswert anwenden.57
-
-51
 52
 53
 54
@@ -624,65 +636,96 @@ Steuerausscheidung massgebenden Repartitionswert anwenden.57
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
 SR 220
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2119).
 Aufgehoben durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2582).
-Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2582).
-Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2582).
 
 9
 
 831.301
-Art. 17a58
 
 Ergänzungsleistungen zur AHV und IV
 
+4 Dienen Grundstücke dem Bezüger oder einer Person, die in der EL-Berechnung
+
+eingeschlossen ist, nicht zu eigenen Wohnzwecken, so sind diese zum Verkehrswert
+einzusetzen.
+5 Bei der entgeltlichen oder unentgeltlichen Entäusserung eines Grundstückes ist der
+
+Verkehrswert für die Prüfung, ob ein Vermögensverzicht im Sinne von Artikel 3c
+Absatz 1 Buchstabe g ELG vorliegt, massgebend. Der Verkehrswert gelangt nicht
+zur Anwendung, wenn von Gesetzes wegen ein Rechtsanspruch auf den Erwerb zu
+einem tieferen Wert besteht.58
+6 Die Kantone können anstelle des Verkehrswertes einheitlich den für die interkant-
+
+onale Steuerausscheidung massgebenden Repartitionswert anwenden.59
+Art. 17a60
+
 Vermögensverzicht
 
-1 Der anzurechnende Betrag von Vermögenswerten, auf die verzichtet worden ist (Art. 3c
+1 Der anzurechnende Betrag von Vermögenswerten, auf die verzichtet worden ist
 
-Abs. 1 Bst. g ELG), wird jährlich um 10 000 Franken vermindert.59
-2 Der Wert des Vermögens im Zeitpunkt des Verzichtes ist unverändert auf den 1. Januar
-des Jahres, das auf den Verzicht folgt, zu übertragen und dann jeweils nach einem Jahr zu
-vermindern.
-3 Für die Berechnung der jährlichen Ergänzungsleistung ist der verminderte Betrag am
-1. Januar des Bezugsjahres massgebend.60
-4 ...61
+(Art. 3c Abs. 1 Bst. g ELG), wird jährlich um 10 000 Franken vermindert.61
+2 Der Wert des Vermögens im Zeitpunkt des Verzichtes ist unverändert auf den
 
-Art. 1862
+1. Januar des Jahres, das auf den Verzicht folgt, zu übertragen und dann jeweils nach
+einem Jahr zu vermindern.
+3 Für die Berechnung der jährlichen Ergänzungsleistung ist der verminderte Betrag
+am 1. Januar des Bezugsjahres massgebend.62
+4 ...63
+
+Art. 1864
 
 Unverteilte Erbschaft
 
 Solange der überlebende Ehegatte von seinem Wahlrecht am Nachlass des vor dem
-1. Januar 1988 verstorbenen Ehegatten keinen Gebrauch macht, werden ein Viertel des
-Nachlasses ihm und drei Viertel desselben zu gleichen Teilen den Kindern als Vermögen
-angerechnet.
-
-III. Vergütung von Krankheits- und Behinderungskosten63
-Art. 1964
-
-Vergütbare Kosten
-
-1 Das Eidgenössische Departement des Innern (Departement) bestimmt, welche Kosten
-
-vergütet werden können für:
+1. Januar 1988 verstorbenen Ehegatten keinen Gebrauch macht, werden ein Viertel
+des Nachlasses ihm und drei Viertel desselben zu gleichen Teilen den Kindern als
+Vermögen angerechnet.
 
 58
 59
 60
+
 61
 62
 63
 64
-65
 
 10
 
+Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2582).
+Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2582).
+Eingefügt durch Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 1238). Siehe auch Bst. a der SchlB dieser Änderung am Schluss der
+vorliegenden V.
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Aufgehoben durch Ziff. I der V vom 26. Sept. 1994 (AS 1994 2174).
+Fassung gemäss Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 1238).
+
+831.301
+
+Verordnung
+
+III. Vergütung von Krankheits- und Behinderungskosten65
+Art. 1966
+
+Vergütbare Kosten
+
+1 Das Eidgenössische Departement des Innern (Departement) bestimmt, welche Kos-
+
+ten vergütet werden können für:
 a.
 
 Zahnarzt;
@@ -705,55 +748,61 @@ Hilfsmittel;
 
 f.
 
-die Kostenbeteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 199465
-über die Krankenversicherung (KVG).
-Eingefügt durch Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 1238). Siehe auch Bst. a der SchlB dieser Änderung am Schluss der vorliegenden V.
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Aufgehoben durch Ziff. I der V vom 26. Sept. 1994 (AS 1994 2174).
-Fassung gemäss Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 1238).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-SR 832.10
+die Kostenbeteiligung nach Artikel 64 des Bundesgesetzes vom 18. März
+199467 über die Krankenversicherung (KVG).
 
-831.301
+2 Das Departement kann regeln, welche Franchise bei der Kostenbeteiligung berück-
 
-Verordnung
-
-2 Das Departement kann regeln, welche Franchise bei der Kostenbeteiligung berücksichtigt wird.
-
-Art. 19a66
+sichtigt wird.
+Art. 19a68
 
 Vergütung bei einem Einnahmenüberschuss
 
-1 Personen mit Einnahmenüberschuss (anrechenbare Einnahmen höher als anerkannte
+1 Personen
 
-Ausgaben) haben Anspruch auf die Vergütung von Krankheits- und Behinderungskosten,
-wenn sie die übrigen Voraussetzungen nach Artikel 2 ELG erfüllen.
+mit Einnahmenüberschuss (anrechenbare Einnahmen höher als anerkannte Ausgaben) haben Anspruch auf die Vergütung von Krankheits- und Behinderungskosten, wenn sie die übrigen Voraussetzungen nach Artikel 2 ELG erfüllen.
+
 2 Die Vergütung entspricht dem Betrag, um den die ausgewiesenen Kosten den Ein-
 
 nahmenüberschuss übersteigen.
 3 Die Beträge nach Artikel 3d Absätze 2 und 3 ELG sind sinngemäss anwendbar.
 
-Art. 19b67
+Art. 19b69
 
 Erhöhung der Höchstbeträge
 
-1 Für zu Hause wohnende Personen mit einem Anspruch auf eine Hilflosenentschädigung
+1 Für zu Hause wohnende Personen mit einem Anspruch auf eine Hilflosenentschä-
+
+digung der IV oder der Unfallversicherung erhöht sich der Betrag nach Artikel 3d
+Absatz 2 Buchstabe a ELG auf 60 000 Franken bei mittelschwerer Hilflosigkeit,
+soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung nicht
+gedeckt sind.
+2 Für zu Hause wohnende Ehepaare mit Anspruch auf eine Hilflosenentschädigung
 
 der IV oder der Unfallversicherung erhöht sich der Betrag nach Artikel 3d Absatz 2
-Buchstabe a ELG auf 60 000 Franken bei mittelschwerer Hilflosigkeit, soweit die Kosten
-für Pflege und Betreuung durch die Hilflosenentschädigung nicht gedeckt sind.
-2 Für zu Hause wohnende Ehepaare mit Anspruch auf eine Hilflosenentschädigung der IV
-oder der Unfallversicherung erhöht sich der Betrag nach Artikel 3d Absatz 2 Buchstabe b
-ELG, soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung nicht
-gedeckt sind, wie folgt:
+Buchstabe b ELG, soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung nicht gedeckt sind, wie folgt:
+65
+66
+67
+68
+69
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+SR 832.10
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3877).
+
+11
+
+831.301
+
+Ergänzungsleistungen zur AHV und IV
+
 Anzahl Personen
 
 Grad der Hilflosigkeit
@@ -790,73 +839,49 @@ nur ein Ehegatte
 
 mittelschwer
 
-66
-67
-
 85 000
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 3877).
-
-11
-
-831.301
-
-Ergänzungsleistungen zur AHV und IV
-
-IV.68 Verschiedene Bestimmungen
-Art. 2069
+IV.70 Verschiedene Bestimmungen
+Art. 2071
 
 Geltendmachung des Anspruches
 
-1 Der
+1 Der Anspruch auf eine jährliche Ergänzungsleistung wird durch eine schriftliche
 
-Anspruch auf eine jährliche Ergänzungsleistung wird durch eine schriftliche
-Anmeldung geltend gemacht. Artikel 67 Absatz 1 AHVV70 ist sinngemäss anwendbar.
-2 Das Anmeldeformular hat Aufschluss zu geben über die Personalien und die Einkommens- und Vermögensverhältnisse aller in die Berechnung der jährlichen Ergänzungsleistung eingeschlossenen Personen.
+Anmeldung geltend gemacht. Artikel 67 Absatz 1 AHVV72 ist sinngemäss anwendbar.
+2 Das Anmeldeformular hat Aufschluss zu geben über die Personalien und die Ein-
 
+kommens- und Vermögensverhältnisse aller in die Berechnung der jährlichen
+Ergänzungsleistung eingeschlossenen Personen.
 Art. 21
 
 Beginn und Ende des Anspruches
 
-1 Der Anspruch auf eine jährliche Ergänzungsleistung besteht erstmals für den Monat, in
+1 Der
 
-dem die Anmeldung eingereicht worden ist und sämtliche gesetzlichen Voraussetzungen
-erfüllt sind. Vorbehalten bleibt Artikel 22 Absatz 1.71
-2 Er erlischt auf Ende des Monats, in welchem eine der Voraussetzungen dahingefallen
+Anspruch auf eine jährliche Ergänzungsleistung besteht erstmals für den
+Monat, in dem die Anmeldung eingereicht worden ist und sämtliche gesetzlichen
+Voraussetzungen erfüllt sind. Vorbehalten bleibt Artikel 22 Absatz 1.73
 
-ist.
+2 Er erlischt auf Ende des Monats, in welchem eine der Voraussetzungen dahingefal-
+
+len ist.
 3 Für den nämlichen Monat ist in jedem Fall nur eine Ergänzungsleistung geschuldet.
 
-Art. 21a72
+Art. 21a74
 
 Auszahlung bei Ehegatten mit je einem eigenen Rentenanspruch
 
-1 Die jährliche Ergänzungsleistung wird den beiden Ehegatten monatlich je zur Hälfte
+1 Die
 
-und getrennt ausbezahlt, wenn jeder Ehegatte einen Anspruch auf eine Rente der AHV
-oder IV hat. Bei einmaligen Vergütungen können die EL-Stellen den ganzen Betrag dem
-betroffenen Ehegatten ausrichten.73
-2 Die Ehegatten können jederzeit gemeinsam verlangen, dass die gesamte Ergänzungsleistung nur einem von ihnen ausbezahlt wird; jeder Ehegatte kann jederzeit die
-getrennte Auszahlung verlangen.
-3 Abweichende zivilrechtliche Anordnungen bleiben vorbehalten.
+jährliche Ergänzungsleistung wird den beiden Ehegatten monatlich je zur
+Hälfte und getrennt ausbezahlt, wenn jeder Ehegatte einen Anspruch auf eine Rente
 
-Art. 22
-
-Nachzahlung
-
-1 Wird die Anmeldung für eine jährliche Ergänzungsleistung innert sechs Monaten seit
-
-der Zustellung der Verfügung über eine Rente der AHV oder der IV eingereicht, so
-
-68
-69
 70
 71
 72
 73
+74
 
 12
 
@@ -868,103 +893,112 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 695).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
 
 831.301
 
 Verordnung
 
-beginnt der Anspruch mit dem Monat der Anmeldung für die Rente, frühestens jedoch
-mit der Rentenberechtigung.74
-2 Wird eine laufende Rente der Alters- und Hinterlassenenversicherung oder der Invalidenversicherung mit Verfügung geändert, findet Absatz 1 sinngemäss Anwendung.75
-3 Der
+der AHV oder IV hat. Bei einmaligen Vergütungen können die EL-Stellen den ganzen Betrag dem betroffenen Ehegatten ausrichten.75
+2 Die Ehegatten können jederzeit gemeinsam verlangen, dass die gesamte Ergän-
 
-Anspruch auf bereits zugesprochene, aber unzustellbare Ergänzungsleistungen
+zungsleistung nur einem von ihnen ausbezahlt wird; jeder Ehegatte kann jederzeit
+die getrennte Auszahlung verlangen.
+3 Abweichende zivilrechtliche Anordnungen bleiben vorbehalten.
+
+Art. 22
+
+Nachzahlung
+
+1 Wird die Anmeldung für eine jährliche Ergänzungsleistung innert sechs Monaten
+
+seit der Zustellung der Verfügung über eine Rente der AHV oder der IV eingereicht,
+so beginnt der Anspruch mit dem Monat der Anmeldung für die Rente, frühestens
+jedoch mit der Rentenberechtigung.76
+2 Wird eine laufende Rente der Alters- und Hinterlassenenversicherung oder der
+
+Invalidenversicherung mit Verfügung geändert, findet Absatz 1 sinngemäss Anwendung.77
+3 Der Anspruch auf bereits zugesprochene, aber unzustellbare Ergänzungsleistungen
+
 erlischt, wenn innert Jahresfrist keine Zahlung verlangt wurde.
-
 4 Hat eine private oder eine öffentliche Fürsorgestelle einer Person im Hinblick auf
-Ergänzungsleistungen Vorschussleistungen für den Lebensunterhalt während einer Zeitspanne gewährt, für die rückwirkend Ergänzungsleistungen ausgerichtet werden, so kann
-ihr bei der Nachzahlung dieser Vorschuss direkt vergütet werden.76
 
-Art. 22a77
-Art. 2378
+Ergänzungsleistungen Vorschussleistungen für den Lebensunterhalt während einer
+Zeitspanne gewährt, für die rückwirkend Ergänzungsleistungen ausgerichtet werden,
+so kann ihr bei der Nachzahlung dieser Vorschuss direkt vergütet werden.78
+Art. 22a79
+Art. 2380
 
 Zeitlich massgebende Einnahmen und zeitlich massgebendes
 Vermögen
 
-1 Zeitlich massgebend für die Berechnung der jährlichen Ergänzungsleistung sind in der
+1 Zeitlich massgebend für die Berechnung der jährlichen Ergänzungsleistung sind in
 
-Regel die während des vorausgegangenen Kalenderjahres erzielten anrechenbaren Einnahmen sowie das am 1. Januar des Bezugsjahres vorhandene Vermögen.
-2 Bei Versicherten, deren anrechenbare Einnahmen und deren Vermögen im Sinne des
-ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen
-Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuerveranlagung
-zugrundeliegende Berechnungsperiode zu wählen, falls inzwischen keine Änderung der
-wirtschaftlichen Verhältnisse der versicherten Person eingetreten ist.
-3 Bei der Bemessung der jährlichen Ergänzungsleistung sind die laufenden Renten,
-Pensionen und anderen wiederkehrenden Leistungen (Art. 3c Abs. 1 Bst. d ELG) anzurechnen.
-4 Kann die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der Anmel-
+der Regel die während des vorausgegangenen Kalenderjahres erzielten anrechenbaren Einnahmen sowie das am 1. Januar des Bezugsjahres vorhandene Vermögen.
+2 Bei Versicherten, deren anrechenbare Einnahmen und deren Vermögen im Sinne
 
-dung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die jährliche
-Ergänzungsleistung begehrt, wesentlich kleinere anrechenbare Einnahmen erzielen werde
-als während der Berechnungsperiode nach Absatz 1 oder 2, so ist auf die mutmasslichen,
-auf ein Jahr umgerechneten anrechenbaren Einnahmen und auf das Vermögen im Zeitpunkt des Anspruchsbeginns abzustellen.
-
-74
-75
+des ELG aufgrund einer Steuerveranlagung ermittelt werden kann, sind die kantonalen Durchführungsstellen befugt, als Berechnungsperiode die der letzten Steuer75
 76
 77
 78
+79
+80
 
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 2928).
 Eingefügt durch Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 1238).
-Eingefügt durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2582). Aufgehoben durch Ziff. I der
-V vom 11. Sept. 2002 (AS 2002 3726).
+Eingefügt durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2582). Aufgehoben durch
+Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 
 13
 
 831.301
-Art. 24
 
 Ergänzungsleistungen zur AHV und IV
 
+veranlagung zugrundeliegende Berechnungsperiode zu wählen, falls inzwischen
+keine Änderung der wirtschaftlichen Verhältnisse der versicherten Person eingetreten ist.
+3 Bei der Bemessung der jährlichen Ergänzungsleistung sind die laufenden Renten,
+
+Pensionen und anderen wiederkehrenden Leistungen (Art. 3c Abs. 1 Bst. d ELG)
+anzurechnen.
+4 Kann
+
+die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der
+Anmeldung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die
+jährliche Ergänzungsleistung begehrt, wesentlich kleinere anrechenbare Einnahmen
+erzielen werde als während der Berechnungsperiode nach Absatz 1 oder 2, so ist auf
+die mutmasslichen, auf ein Jahr umgerechneten anrechenbaren Einnahmen und auf
+das Vermögen im Zeitpunkt des Anspruchsbeginns abzustellen.
+Art. 24
+
 Meldepflicht
 
-Von jeder Änderung der persönlichen und von jeder ins Gewicht fallenden Änderung der
-wirtschaftlichen Verhältnisse des Anspruchsberechtigten hat dieser, sein gesetzlicher
-Vertreter oder gegebenenfalls die Drittperson oder die Behörde, welcher eine Ergänzungsleistung ausbezahlt wird, der kantonalen Durchführungsstelle unverzüglich Mitteilung zu machen. Diese Meldepflicht erstreckt sich auch auf Veränderungen, welche bei
-an der Ergänzungsleistung beteiligten Familiengliedern des Bezugsberechtigten eintreten.
-Art. 2579
+Von jeder Änderung der persönlichen und von jeder ins Gewicht fallenden Änderung der wirtschaftlichen Verhältnisse des Anspruchsberechtigten hat dieser, sein
+gesetzlicher Vertreter oder gegebenenfalls die Drittperson oder die Behörde, welcher
+eine Ergänzungsleistung ausbezahlt wird, der kantonalen Durchführungsstelle
+unverzüglich Mitteilung zu machen. Diese Meldepflicht erstreckt sich auch auf Veränderungen, welche bei an der Ergänzungsleistung beteiligten Familiengliedern des
+Bezugsberechtigten eintreten.
+Art. 2581
 
-Änderung der jährlichen Ergänzungsleistung80
+Änderung der jährlichen Ergänzungsleistung82
 
-1 Die jährliche Ergänzungsleistung ist zu erhöhen, herabzusetzen oder aufzuheben:81
+1 Die jährliche Ergänzungsleistung ist zu erhöhen, herabzusetzen oder aufzuheben:83
 
-a.82 bei jeder Veränderung der der Berechnung der jährlichen Ergänzungsleistung
-zugrundeliegenden Personengemeinschaft;
+a.84 bei jeder Veränderung der der Berechnung der jährlichen Ergänzungsleistung zugrundeliegenden Personengemeinschaft;
 b.
 
 bei jeder Änderung der Rente der Alters-, Hinterlassenen- oder Invalidenversicherung;
 
-c.83 bei Eintritt einer voraussichtlich längere Zeit dauernden Verminderung oder
-Erhöhung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen
-sowie des Vermögens; massgebend sind die neuen, auf ein Jahr umgerechneten
-dauernden Ausgaben und Einnahmen und das bei Eintritt der Veränderung vorhandene Vermögen; macht die Änderung weniger als 120 Franken im Jahr aus,
-so kann auf eine Anpassung verzichtet werden;
-d.84 bei der periodischen Überprüfung, wenn eine Änderung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens festgestellt wird; macht die Änderung weniger als 120 Franken im Jahr aus, so kann
-auf eine Anpassung verzichtet werden.
-2 Die jährliche Ergänzungsleistung ist auf folgenden Zeitpunkt neu zu verfügen:85
-
-a.
-
-79
-80
+c.85 bei Eintritt einer voraussichtlich längere Zeit dauernden Verminderung oder
+Erhöhung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens; massgebend sind die neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen und das bei Eintritt der Veränderung vorhandene Vermögen; macht die Änderung weniger als
+120 Franken im Jahr aus, so kann auf eine Anpassung verzichtet werden;
 81
 82
 83
@@ -972,9 +1006,6 @@ a.
 85
 
 14
-
-in den Fällen von Absatz 1 Buchstaben a und b bei Veränderung der Personengemeinschaft ohne Einfluss auf die Rente auf den Beginn des der Veränderung
-folgenden Monats; bei Änderung der Rente auf den Beginn des neuen Rentenanspruchs oder des Monats, in dem der Rentenanspruch erlischt;
 
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
@@ -986,49 +1017,44 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
 
 831.301
 
 Verordnung
 
-b.86 im Fall von Absatz 1 Buchstabe c bei Erhöhung des Ausgabenüberschusses auf
-den Beginn des Monats, in dem die Änderung gemeldet wurde, frühestens aber
-des Monats, in dem diese eingetreten ist;
-c.87 im Fall von Absatz 1 Buchstabe c bei Verminderung des Ausgabenüberschusses
-spätestens auf den Beginn des Monats, der auf die neue Verfügung folgt; vorbehalten bleibt die Rückforderung bei Verletzung der Meldepflicht;
-d.88 im Fall von Absatz 1 Buchstabe d auf Beginn des Monats, in dem die Änderung
-gemeldet wurde, frühestens aber des Monats, in dem diese eingetreten ist, und
-spätestens auf den Beginn des Monats, der auf die neue Verfügung folgt. Vorbehalten bleibt die Rückforderung bei Verletzung der Meldepflicht.
-3 Eine Neuberechnung der jährlichen Ergänzungsleistung wegen Vermögensverzehrs ist
-nur einmal jährlich möglich.89
-4 Die Herabsetzung einer laufenden Ergänzungsleistung infolge der Anrechnung eines
+d.86 bei der periodischen Überprüfung, wenn eine Änderung der vom ELG anerkannten Ausgaben und anrechenbaren Einnahmen sowie des Vermögens
+festgestellt wird; macht die Änderung weniger als 120 Franken im Jahr aus,
+so kann auf eine Anpassung verzichtet werden.
+2 Die jährliche Ergänzungsleistung ist auf folgenden Zeitpunkt neu zu verfügen:87
 
-Mindesteinkommens nach den Artikeln 14a Absatz 2 und 14b wird erst sechs Monate
-nach Zustellung der entsprechenden Verfügung wirksam.90
-Art. 2691
+a.
+
+in den Fällen von Absatz 1 Buchstaben a und b bei Veränderung der Personengemeinschaft ohne Einfluss auf die Rente auf den Beginn des der Veränderung folgenden Monats; bei Änderung der Rente auf den Beginn des neuen Rentenanspruchs oder des Monats, in dem der Rentenanspruch erlischt;
+
+b.88 im Fall von Absatz 1 Buchstabe c bei Erhöhung des Ausgabenüberschusses
+auf den Beginn des Monats, in dem die Änderung gemeldet wurde, frühestens aber des Monats, in dem diese eingetreten ist;
+c.89 im Fall von Absatz 1 Buchstabe c bei Verminderung des Ausgabenüberschusses spätestens auf den Beginn des Monats, der auf die neue Verfügung
+folgt; vorbehalten bleibt die Rückforderung bei Verletzung der Meldepflicht;
+d.90 im Fall von Absatz 1 Buchstabe d auf Beginn des Monats, in dem die Änderung gemeldet wurde, frühestens aber des Monats, in dem diese eingetreten
+ist, und spätestens auf den Beginn des Monats, der auf die neue Verfügung
+folgt. Vorbehalten bleibt die Rückforderung bei Verletzung der Meldepflicht.
+3 Eine Neuberechnung der jährlichen Ergänzungsleistung wegen Vermögensverzehrs
+
+ist nur einmal jährlich möglich.91
+4 Die
+
+Herabsetzung einer laufenden Ergänzungsleistung infolge der Anrechnung
+eines Mindesteinkommens nach den Artikeln 14a Absatz 2 und 14b wird erst sechs
+Monate nach Zustellung der entsprechenden Verfügung wirksam.92
+
+Art. 2693
 
 Mindesthöhe der jährlichen Ergänzungsleistung
 
-Bezügerinnen und Bezüger von jährlichen Ergänzungsleistungen erhalten einen Gesamtbetrag (Ergänzungsleistung und Differenzbetrag zur Prämienverbilligung), der mindestens der Höhe der Prämienverbilligung entspricht, auf die sie Anspruch haben.
-Art. 26a92
-
-Überschreitung des Höchstbetrages der jährlichen
-Ergänzungsleistung
-
-Der Höchstbetrag der jährlichen Ergänzungsleistung (Art. 3a Abs. 2 und 3 ELG) kann um
-den jährlichen Pauschalbetrag für die obligatorische Krankenpflegeversicherung nach
-Artikel 3b Absatz 3 Buchstabe d ELG überschritten werden.
-Art. 26b93
-
-Rundung der Auszahlungsbeträge
-
-1 Die Monatsbeträge der jährlichen Ergänzungsleistung sind auf den nächsten Franken
-
-und, falls sie weniger als 10 Franken betragen, auf 10 Franken aufzurunden.
+Bezügerinnen und Bezüger von jährlichen Ergänzungsleistungen erhalten einen
+Gesamtbetrag (Ergänzungsleistung und Differenzbetrag zur Prämienverbilligung),
+der mindestens der Höhe der Prämienverbilligung entspricht, auf die sie Anspruch
+haben.
 86
 87
 88
@@ -1040,45 +1066,86 @@ und, falls sie weniger als 10 Franken betragen, auf 10 Franken aufzurunden.
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
-Eingefügt durch Ziff. I der V vom 16. Juni 1986 (AS 1986 1204). Fassung gemäss Ziff. I der V
-vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797).
-Aufgehoben durch Ziff. II 2 der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
+Eingefügt durch Ziff. I der V vom 16. Juni 1986 (AS 1986 1204). Fassung gemäss Ziff. I
 der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
+Eingefügt durch Ziff. I der V vom 7. Dez. 1987 (AS 1987 1797).
+Aufgehoben durch Ziff. II 2 der V vom 5. April 1978 (AS 1978 420). Fassung gemäss
+Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2961).
 
 15
 
 831.301
+Art. 26a94
 
 Ergänzungsleistungen zur AHV und IV
 
-2 Die einmaligen Vergütungen für Krankheits- und Behinderungskosten (Art. 3d ELG)
-sind auf den nächsten Franken aufzurunden.
+Überschreitung des Höchstbetrages der jährlichen
+Ergänzungsleistung
 
-Art. 2794
+Der Höchstbetrag der jährlichen Ergänzungsleistung (Art. 3a Abs. 2 und 3 ELG)
+kann um den jährlichen Pauschalbetrag für die obligatorische Krankenpflegeversicherung nach Artikel 3b Absatz 3 Buchstabe d ELG überschritten werden.
+Art. 26b95
+
+Rundung der Auszahlungsbeträge
+
+1 Die Monatsbeträge der jährlichen Ergänzungsleistung sind auf den nächsten Fran-
+
+ken und, falls sie weniger als 10 Franken betragen, auf 10 Franken aufzurunden.
+2 Die einmaligen Vergütungen für Krankheits- und Behinderungskosten (Art. 3d
+
+ELG) sind auf den nächsten Franken aufzurunden.
+Art. 2796
 
 Verrechnung von Rückforderungen
 
-Rückforderungen können mit fälligen Ergänzungsleistungen sowie mit fälligen Leistungen auf Grund anderer Sozialversicherungsgesetze verrechnet werden, soweit diese
-Gesetze eine Verrechnung vorsehen.
-Art. 27a95
+Rückforderungen können mit fälligen Ergänzungsleistungen sowie mit fälligen Leistungen auf Grund anderer Sozialversicherungsgesetze verrechnet werden, soweit
+diese Gesetze eine Verrechnung vorsehen.
+Art. 27a97
 
-Streitigkeiten über Datenbekanntgaben96
+Streitigkeiten über Datenbekanntgaben98
 
-Artikel 209bis AHVV97 ist sinngemäss anwendbar.
-Art. 27b98
+Artikel 209bis AHVV99 ist sinngemäss anwendbar.
+Art. 27b100
 
 Kosten der Bekanntgabe und Publikation von Daten
 
-Artikel 209ter AHVV99 ist sinngemäss anwendbar.
+Artikel 209ter AHVV101 ist sinngemäss anwendbar.
+
+94
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+95
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+96
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+97
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2961).
+98
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2908).
+99
+SR 831.101
+100 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2908).
+101 SR 831.101
+
+16
+
+831.301
+
+Verordnung
 
 B. Die Organisation und das Verfahren
 I. Geschäftsführung und Verwaltungskosten
@@ -1086,73 +1153,59 @@ Art. 28
 
 Buchführung
 
-1 Die mit der Festsetzung und Auszahlung der Ergänzungsleistungen betrauten Stellen
+1 Die mit der Festsetzung und Auszahlung der Ergänzungsleistungen betrauten Stel-
 
-sind verpflichtet, eine Buchhaltung zu führen, die jederzeit über den Zahlungsverkehr
-sowie die Forderungs- und Schuldverhältnisse auf dem Gebiete der Ergänzungsleistungen
-Aufschluss gibt. Die Ergänzungsleistungen für Bezüger von Alters- und Hinterlassenenrenten einerseits sowie von Renten und Hilflosenentschädigungen der Invalidenversicherung anderseits sind getrennt zu verbuchen. Dasselbe gilt für geltend
-gemachte, abgeschriebene oder erlassene Rückforderungen.
-2 Nicht beitragsberechtigte Leistungen, wie kantonale und kommunale Beihilfen, Mehrleistungen auf Grund einer Besitzstandsgarantie, müssen getrennt verbucht werden, auch
-wenn sie zusammen mit den Ergänzungsleistungen ausgerichtet werden.
+len sind verpflichtet, eine Buchhaltung zu führen, die jederzeit über den Zahlungsverkehr sowie die Forderungs- und Schuldverhältnisse auf dem Gebiete der Ergänzungsleistungen Aufschluss gibt. Die Ergänzungsleistungen für Bezüger von Altersund Hinterlassenenrenten einerseits sowie von Renten und Hilflosenentschädigungen der Invalidenversicherung anderseits sind getrennt zu verbuchen. Dasselbe gilt
+für geltend gemachte, abgeschriebene oder erlassene Rückforderungen.
+2 Nicht beitragsberechtigte Leistungen, wie kantonale und kommunale Beihilfen,
 
-94
-95
-96
-97
-98
-99
-
-16
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2908).
-SR 831.101
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2908).
-SR 831.101
-
-831.301
-
-Verordnung
-
+Mehrleistungen auf Grund einer Besitzstandsgarantie, müssen getrennt verbucht
+werden, auch wenn sie zusammen mit den Ergänzungsleistungen ausgerichtet werden.
 Art. 29
 
 Akten
 
-1 Die Akten haben in jedem Einzelfall über die persönlichen und wirtschaftlichen Ver-
+1 Die Akten haben in jedem Einzelfall über die persönlichen und wirtschaftlichen
 
-hältnisse des Berechtigten sowie über die Berechnung der Ergänzungsleistungen in
-übersichtlicher Weise Aufschluss zu geben.
-2 Für
+Verhältnisse des Berechtigten sowie über die Berechnung der Ergänzungsleistungen
+in übersichtlicher Weise Aufschluss zu geben.
+2 Für die Aktenaufbewahrung ist die in der Alters- und Hinterlassenenversicherung
 
-die Aktenaufbewahrung ist die in der Alters- und Hinterlassenenversicherung
 geltende Regelung sinngemäss anwendbar.
+3 Kantone und Gemeinden, die neben den Ergänzungsleistungen eigene Versiche-
 
-3 Kantone und Gemeinden, die neben den Ergänzungsleistungen eigene Versicherungsoder Fürsorgeleistungen gewähren, haben diese in der Berechnung und Verfügung
-gesondert aufzuführen. Dies gilt auch für die Rückerstattung, den Erlass und die Abschreibung zuviel bezogener Leistungen.100
-
+rungs- oder Fürsorgeleistungen gewähren, haben diese in der Berechnung und Verfügung gesondert aufzuführen. Dies gilt auch für die Rückerstattung, den Erlass und
+die Abschreibung zuviel bezogener Leistungen.102
 Art. 30
 
 Überprüfung der wirtschaftlichen Verhältnisse
 
 Die mit der Festsetzung und Auszahlung der Ergänzungsleistungen betrauten Stellen
-haben die wirtschaftlichen Verhältnisse der Bezüger periodisch, mindestens aber alle vier
-Jahre zu überprüfen.
-Art. 31101
+haben die wirtschaftlichen Verhältnisse der Bezüger periodisch, mindestens aber alle
+vier Jahre zu überprüfen.
+Art. 31103
+
+102
+
+Fassung des Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+103 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+
+17
+
+831.301
 Art. 32
+
+Ergänzungsleistungen zur AHV und IV
 
 Verwaltungskosten
 
 1 Die Verwaltungskosten gehen zu Lasten der Kantone.
 2 Hat ein Kanton die Festsetzung und Auszahlung der Ergänzungsleistungen seiner
-Ausgleichskasse übertragen, so hat er ihr die daraus erwachsenden Verwaltungskosten zu
-vergüten. Die Vergütungsregelung bedarf der Genehmigung des Bundesamtes für Sozialversicherung (Bundesamt).102
 
-Art. 32a103
+Ausgleichskasse übertragen, so hat er ihr die daraus erwachsenden Verwaltungskosten zu vergüten. Die Vergütungsregelung bedarf der Genehmigung des Bundesamtes
+für Sozialversicherung (Bundesamt).104
+Art. 32a105
 
 Register der Ergänzungsleistungen ohne Rente der Alters-,
 Hinterlassenen- und Invalidenversicherung
@@ -1160,58 +1213,58 @@ Hinterlassenen- und Invalidenversicherung
 Die Zentrale Ausgleichsstelle führt ein Register über alle Bezüger von Ergänzungsleistungen, die keine Rente der Alters-, Hinterlassenen- oder Invalidenversicherung
 beziehen.
 
-100
-101
-102
-103
-
-Fassung des Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3726).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 695).
-
-17
-
-831.301
-
-Ergänzungsleistungen zur AHV und IV
-
 II. Revisionen
 Art. 33
 
 Häufigkeit und Umfang
 
-1 Bei den Stellen, die Ergänzungsleistungen festsetzen und auszahlen, ist jährlich min-
+1 Bei den Stellen, die Ergänzungsleistungen festsetzen und auszahlen, ist jährlich
 
-destens einmal eine Revision durchzuführen.
+mindestens einmal eine Revision durchzuführen.
 2 Kantone, welche die Festsetzung und Auszahlung von Ergänzungsleistungen den
-Gemeinden überlassen, haben dafür zu sorgen, dass bei der ständigen Gemeindestelle in
-der Regel alle Jahre eine Revision durchgeführt wird.
-3 Die Revision hat sich auf die materielle Rechtsanwendung, die Buchhaltung und die
-Geschäftsführung zu erstrecken. Das Bundesamt kann den Revisionsstellen entsprechende Weisungen erteilen.104
 
+Gemeinden überlassen, haben dafür zu sorgen, dass bei der ständigen Gemeindestelle in der Regel alle Jahre eine Revision durchgeführt wird.
+3 Die Revision hat sich auf die materielle Rechtsanwendung, die Buchhaltung und
+
+die Geschäftsführung zu erstrecken. Das Bundesamt kann den Revisionsstellen entsprechende Weisungen erteilen.106
 Art. 34
 
 Revisionsstellen
 
-1 Die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und auszahlt,
+1 Die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und aus-
 
-obliegt der Revisionsstelle, welche die Ausgleichskasse gemäss Artikel 68 AHVG105
-revidiert.
-2 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revisionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
+zahlt, obliegt der Revisionsstelle, welche die Ausgleichskasse gemäss Artikel 68
+AHVG107 revidiert.
+2 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revi-
+
+sionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
+
+104
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3726).
+105 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 695).
+106 Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
+(AS 1974 1594).
+107 SR 831.10
+
+18
+
+831.301
+
+Verordnung
 
 Art. 35
 
 Revisionsbericht
 
-1 Über jede Revision einer Stelle, die Ergänzungsleistungen festsetzt und auszahlt, ist ein
+1 Über jede Revision einer Stelle, die Ergänzungsleistungen festsetzt und auszahlt,
 
-Bericht abzufassen.
-2 Die Berichte sind dem Bundesamt in einer von diesem zu bestimmenden Frist zuzustellen.106
+ist ein Bericht abzufassen.
+2 Die Berichte sind dem Bundesamt in einer von diesem zu bestimmenden Frist
 
+zuzustellen.108
 Art. 36
 
 Kosten
@@ -1221,74 +1274,35 @@ Art. 37
 
 Befugnisse des Bundesamtes
 
-1 Das Bundesamt kann einer Revisionsstelle bestimmte Revisionsaufträge erteilen oder
+1 Das Bundesamt kann einer Revisionsstelle bestimmte Revisionsaufträge erteilen
 
-von ihr ergänzende Angaben einholen. Es ist befugt, auf Kosten des Bundes ergänzende
-Revisionen durchzuführen oder andere Stellen damit zu beauftragen.
-
+oder von ihr ergänzende Angaben einholen. Es ist befugt, auf Kosten des Bundes
+ergänzende Revisionen durchzuführen oder andere Stellen damit zu beauftragen.
 2 Zeigt es sich, dass bundesrechtliche Vorschriften nicht oder unrichtig angewendet
-worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener Frist
-zu verlangen.
-104
-105
-106
 
-18
-
-Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-SR 831.10
-Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-
-831.301
-
-Verordnung
+worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
+Frist zu verlangen.
 
 III. Rechtspflege
-Art. 38107
-1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind befugt, gegen
-Entscheide des kantonalen Versicherungsgerichts Verwaltungsgerichtsbeschwerde beim
-Eidgenössischen Versicherungsgericht zu führen.108
-2 Die Entscheide des kantonalen Versicherungsgerichts sind ihnen mit eingeschriebenem
+Art. 38109
+1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind befugt,
 
-Brief zuzustellen.109
-3 Gegen
+gegen Entscheide des kantonalen Versicherungsgerichts Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht zu führen.110
+2 Die Entscheide des kantonalen Versicherungsgerichts sind ihnen mit eingeschrie-
 
-Verfügungen des Bundesamtes ist unmittelbar die Verwaltungsgerichtsbeschwerde zulässig.110
+benem Brief zuzustellen.111
+3 Gegen Verfügungen des Bundesamtes ist unmittelbar die Verwaltungsgerichts-
 
-C. Die Beiträge des Bundes
-Art. 39111
+beschwerde zulässig.112
 
-Höhe
-
-1 ...112
-2 Massgebend für die Abstufung der Bundesbeiträge nach der Finanzkraft sind die
-Bestimmungen des Bundesgesetzes vom 19. Juni 1959113 über den Finanzausgleich unter
-den Kantonen.
-
-Art. 40
-
-Festsetzung
-
-1 Das Bundesamt setzt die Beiträge auf Grund einer vom Kanton zu erstellenden Abrech-
-
-nung fest.
-2 Über die Ergänzungsleistungen für Bezüger von Alters- und Hinterlassenenrenten sowie
-von Renten und Hilflosenentschädigungen der Invalidenversicherung ist getrennt abzurechnen. Die Abrechnung hat insbesondere über die Leistungen Aufschluss zu geben. Das
-Bundesamt bestimmt die Einzelheiten und kann verbindliche Formulare vorschreiben.
-3 Kantone, welche die Festsetzung und Auszahlung von Ergänzungsleistungen den
-Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
-zuhanden des Bundesamtes nach dessen Richtlinien zusammenzufassen.
-
-107
 108
 109
 110
 111
 112
-113
 
+Fassung gemäss Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
+(AS 1974 1594).
 Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
@@ -1297,10 +1311,6 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3726).
 Eingefügt durch Ziff. 3 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 (AS 1974 1594).
-Fassung gemäss Art. 5 Ziff. 6 der V vom 21. Dez. 1973 über die Abstufung der Bundesbeiträge
-nach der Finanzkraft der Kantone (SR 613.12).
-Aufgehoben durch Ziff. I der V vom 2. Dez. 1985 (AS 1985 2019).
-SR 613.1
 
 19
 
@@ -1308,9 +1318,35 @@ SR 613.1
 
 Ergänzungsleistungen zur AHV und IV
 
-4 Die Abrechnung erstreckt sich jeweils auf ein Kalenderjahr und ist dem Bundesamt bis
-31. Dezember des betreffenden Jahres einzureichen.114
+C. Die Beiträge des Bundes
+Art. 39113
 
+Höhe
+
+1 ...114
+2 Massgebend für die Abstufung der Bundesbeiträge nach der Finanzkraft sind die
+
+Bestimmungen des Bundesgesetzes vom 19. Juni 1959115 über den Finanzausgleich
+unter den Kantonen.
+Art. 40
+
+Festsetzung
+
+1 Das Bundesamt setzt die Beiträge auf Grund einer vom Kanton zu erstellenden
+
+Abrechnung fest.
+2 Über die Ergänzungsleistungen für Bezüger von Alters- und Hinterlassenenrenten
+
+sowie von Renten und Hilflosenentschädigungen der Invalidenversicherung ist
+getrennt abzurechnen. Die Abrechnung hat insbesondere über die Leistungen Aufschluss zu geben. Das Bundesamt bestimmt die Einzelheiten und kann verbindliche
+Formulare vorschreiben.
+3 Kantone, welche die Festsetzung und Auszahlung von Ergänzungsleistungen den
+
+Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
+zuhanden des Bundesamtes nach dessen Richtlinien zusammenzufassen.
+4 Die Abrechnung erstreckt sich jeweils auf ein Kalenderjahr und ist dem Bundesamt
+
+bis 31. Dezember des betreffenden Jahres einzureichen.116
 Art. 41
 
 Auszahlung und Vorschüsse
@@ -1319,80 +1355,100 @@ Auszahlung und Vorschüsse
 
 Abrechnung aus.
 2 Das Bundesamt kann den Kantonen im Leistungsjahr vierteljährliche Vorschüsse
-gewähren, die in der Regel 90 Prozent der voraussichtlichen Beiträge nicht übersteigen
-dürfen.
 
+gewähren, die in der Regel 90 Prozent der voraussichtlichen Beiträge nicht übersteigen dürfen.
 Art. 42
 
 Rückerstattung und Aufschub
 
 1 Zu Unrecht ausbezahlte Beiträge sind zurückzuerstatten.
-2 Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften des
-ELG oder die Ausführungsbestimmungen nicht beachtet, so können bis zur Behebung der
-Mängel Beiträge zurückbehalten werden.
+2 Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften
+
+des ELG oder die Ausführungsbestimmungen nicht beachtet, so können bis zur
+Behebung der Mängel Beiträge zurückbehalten werden.
+
+113
+
+Fassung gemäss Art. 5 Ziff. 6 der V vom 21. Dez. 1973 über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone (SR 613.12).
+114 Aufgehoben durch Ziff. I der V vom 2. Dez. 1985 (AS 1985 2019).
+115 SR 613.1
+116 Fassung gemäss Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2928).
+
+20
+
+831.301
+
+Verordnung
 
 Zweiter Abschnitt: Die Leistungen der gemeinnützigen Institutionen
-I. Beiträge der Alters-, Hinterlassenen- und Invalidenversicherung115
+I. Beiträge der Alters-, Hinterlassenen- und Invalidenversicherung117
 Art. 43
 
 Festsetzung und Auszahlung
 
-1 Das Bundesamt setzt die jährlichen Beiträge im Rahmen von Artikel 10 Absatz 1 ELG
+1 Das Bundesamt setzt die jährlichen Beiträge im Rahmen von Artikel 10 Absatz 1
 
-fest und zahlt sie der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute je zur Hälfte anfangs Januar und spätestens im Monat Juli aus.
-2 Die gemeinnützigen Institutionen haben die Beiträge gesondert zu verwalten. Sie erstel-
+ELG fest und zahlt sie der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und
+der Stiftung Pro Juventute je zur Hälfte anfangs Januar und spätestens im Monat Juli
+aus.
+2 Die gemeinnützigen Institutionen haben die Beiträge gesondert zu verwalten. Sie
 
-len über die Verwendung der Bundesbeiträge jährlich einen Voranschlag. Über die
-Beiträge und die daraus gewährten Leistungen ist gesondert Buch zu führen. Allfällige
-Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.116
-3 Zur Deckung der ausgewiesenen Durchführungskosten dürfen bis zu 10 Prozent der
-Beiträge verwendet werden; ab 2 Millionen Franken beträgt der Höchstansatz 5 Prozent.
-Als Durchführungskosten gelten Löhne und Sozialaufwendungen, Raum-, Sekretariatsund Transportkosten. Das Bundesamt kann die anrechenbaren Kosten festlegen und einen
-höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.117
+erstellen über die Verwendung der Bundesbeiträge jährlich einen Voranschlag. Über
+die Beiträge und die daraus gewährten Leistungen ist gesondert Buch zu führen.
+Allfällige Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.118
+3 Zur Deckung der ausgewiesenen Durchführungskosten dürfen bis zu 10 Prozent
 
+der Beiträge verwendet werden; ab 2 Millionen Franken beträgt der Höchstansatz
+5 Prozent. Als Durchführungskosten gelten Löhne und Sozialaufwendungen, Raum-,
+Sekretariats- und Transportkosten. Das Bundesamt kann die anrechenbaren Kosten
+festlegen und einen höheren Kostenanteil bewilligen, wenn der entsprechende Nachweis erbracht wird.119
 4 Artikel 42 ist sinngemäss anwendbar.
 
-114
-115
-116
+Art. 44
+
+Verteilung
+
+1 Vom Beitrag an die Stiftung Pro Senectute nach Artikel 10 Absatz 1 ELG werden
+
+fünf Sechstel den kantonalen Organen zugewiesen. Den Rest verwendet das Direktionskomitee im Einvernehmen mit dem Bundesamt.120
+2 Vom Beitrag an die Vereinigung Pro Infirmis gehen drei Viertel an die von dieser
+
+Institution bezeichneten Organe in den Kantonen, während ein Viertel dem Zentralsekretariat zur Verfügung steht.
+3 Vom Beitrag an die Stiftung Pro Juventute ist ein Viertel für die Verteilung in den
+
+Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.121
+4 Die den Zentralorganen der gemeinnützigen Institutionen zur Verfügung stehenden
+
+Mittel sind, soweit sie nicht für besondere Leistungen bestimmt sind, denjenigen
+Organen in den Kantonen zuzuwenden, die mit ihrem festen Anteil ihre Aufgaben
+nicht zu erfüllen vermögen.
 117
+118
+119
+120
+121
 
-20
-
-Fassung gemäss Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2928).
 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 420).
 Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
+Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2507).
+Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+
+21
 
 831.301
 
-Verordnung
+Ergänzungsleistungen zur AHV und IV
 
-Art. 44
+5 Die gemeinnützigen Institutionen stellen einen Schlüssel für die Verteilung der
 
-Verteilung
-
-1 Vom Beitrag an die Stiftung Pro Senectute nach Artikel 10 Absatz 1 ELG werden fünf
-
-Sechstel den kantonalen Organen zugewiesen. Den Rest verwendet das Direktionskomitee im Einvernehmen mit dem Bundesamt.118
-2 Vom Beitrag an die Vereinigung Pro Infirmis gehen drei Viertel an die von dieser
-
-Institution bezeichneten Organe in den Kantonen, während ein Viertel dem Zentralsekretariat zur Verfügung steht.
-3 Vom Beitrag an die Stiftung Pro Juventute ist ein Viertel für die Verteilung in den
-
-Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.119
-4 Die den Zentralorganen der gemeinnützigen Institutionen zur Verfügung stehenden
-
-Mittel sind, soweit sie nicht für besondere Leistungen bestimmt sind, denjenigen Organen
-in den Kantonen zuzuwenden, die mit ihrem festen Anteil ihre Aufgaben nicht zu erfüllen
-vermögen.
-5 Die gemeinnützigen Institutionen stellen einen Schlüssel für die Verteilung der Bun-
-
-desbeiträge an die Organe in den einzelnen Kantonen auf.
+Bundesbeiträge an die Organe in den einzelnen Kantonen auf.
 
 II. Leistungen
 Art. 45
@@ -1400,66 +1456,67 @@ Art. 45
 Tätigkeitsbereich der Institutionen
 
 Leistungen im Sinne von Artikel 11 ELG gewährt
-a.120 die Stiftung Pro Senectute den über 65jährigen Männern und den über 62jährigen
-Frauen;
+a.122 die Stiftung Pro Senectute den über 65jährigen Männern und den über
+62jährigen Frauen;
 b.
 
-die Vereinigung Pro Infirmis den Invaliden, sofern sie nicht zu dem unter Buchstabe a umschriebenen Personenkreis gehören;
+die Vereinigung Pro Infirmis den Invaliden, sofern sie nicht zu dem unter
+Buchstabe a umschriebenen Personenkreis gehören;
 
 c.
 
-die Stiftung Pro Juventute den Witwen unter 62 Jahren und den Waisen, sofern
-sie nicht invalid sind.
+die Stiftung Pro Juventute den Witwen unter 62 Jahren und den Waisen,
+sofern sie nicht invalid sind.
 
 Art. 46
 
 Leistungen an bedürftige Invalide
 
-Bedürftigen Invaliden, denen keine Rente oder Hilflosenentschädigung der Invalidenversicherung zusteht, können Geldleistungen gewährt werden, sofern sie voraussichtlich
-eine Leistung dieser Versicherung beziehen werden oder ihnen wegen Eingliederung oder
-Verminderung der Invalidität eine solche Leistung nicht mehr ausgerichtet werden kann.
-
-118
-119
-120
-
-Fassung gemäss Ziff. V der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2507).
-Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-
-21
-
-831.301
+Bedürftigen Invaliden, denen keine Rente oder Hilflosenentschädigung der Invalidenversicherung zusteht, können Geldleistungen gewährt werden, sofern sie voraussichtlich eine Leistung dieser Versicherung beziehen werden oder ihnen wegen
+Eingliederung oder Verminderung der Invalidität eine solche Leistung nicht mehr
+ausgerichtet werden kann.
 Art. 47
-
-Ergänzungsleistungen zur AHV und IV
 
 Allgemeine Leistungsregeln
 
-1 Einzelleistungen werden auf Gesuch hin ausgerichtet. Der Gesuchsteller hat dem Organ
+1 Einzelleistungen werden auf Gesuch hin ausgerichtet. Der Gesuchsteller hat dem
 
-der gemeinnützigen Institution die für die Prüfung der Verhältnisse nötigen Auskünfte zu
-erteilen. Die gemeinnützigen Institutionen prüfen die Richtigkeit der Angaben und teilen
-dem Gesuchsteller den Entscheid schriftlich mit.121
-2 Die Geldleistungen sind durch die Post oder persönlich gegen Quittung auszurichten.
+Organ der gemeinnützigen Institution die für die Prüfung der Verhältnisse nötigen
+Auskünfte zu erteilen. Die gemeinnützigen Institutionen prüfen die Richtigkeit der
+Angaben und teilen dem Gesuchsteller den Entscheid schriftlich mit.123
+2 Die Geldleistungen sind durch die Post oder persönlich gegen Quittung auszurich-
 
+ten.
 Art. 48
 
 Leitsätze
 
-Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung
-Pro Juventute müssen Bestimmungen enthalten über122
-a.123 die Verteilung der Beiträge an die Organe in den einzelnen Kantonen;
+Die Leitsätze der Stiftung Pro Senectute, der Vereinigung Pro Infirmis und der Stiftung Pro Juventute müssen Bestimmungen enthalten über124
+
+122
+
+Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+123 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+(AS 1986 1204).
+124 Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+
+22
+
+831.301
+
+Verordnung
+
+a.125 die Verteilung der Beiträge an die Organe in den einzelnen Kantonen;
 b.
 
 die Voraussetzungen für die Gewährung der Leistungen;
 
 c.
 
-die Grundsätze, nach welchen die Leistungen im Einzelfalle zu bemessen sind;
+die Grundsätze, nach welchen die Leistungen im Einzelfalle zu bemessen
+sind;
 
 d.
 
@@ -1477,69 +1534,61 @@ g.
 
 die Rückerstattung zu Unrecht bezogener Leistungen;
 
-h.124 die Befugnis des Zentralorgans, den Organen in den Kantonen Weisungen über
-den Vollzug der Leitsätze im allgemeinen und im Einzelfall zu erteilen.
+h.126 die Befugnis des Zentralorgans, den Organen in den Kantonen Weisungen
+über den Vollzug der Leitsätze im allgemeinen und im Einzelfall zu erteilen.
 
 III. Kontrollen und Berichte
 Art. 49
 
 Kontrollen durch Revisions- und Kontrollstellen
 
-1 Die Revisionsstellen, welche die Buchhaltung der gemeinnützigen Institutionen prüfen,
+1 Die Revisionsstellen, welche die Buchhaltung der gemeinnützigen Institutionen
 
-haben die Bundesbeiträge in die Prüfung einzubeziehen. Über diese Prüfung ist gesondert
-Bericht zu erstatten.
-2 Die gemeinnützigen Institutionen haben dafür zu sorgen, dass bei ihren Organen in den
-Kantonen die Verwendung der Mittel periodisch geprüft wird. Die Kontrollberichte
-gehen an die zentralen Organe der gemeinnützigen Institutionen und an das Bundesamt.125
+prüfen, haben die Bundesbeiträge in die Prüfung einzubeziehen. Über diese Prüfung
+ist gesondert Bericht zu erstatten.
+2 Die gemeinnützigen Institutionen haben dafür zu sorgen, dass bei ihren Organen in
 
-121
-122
-123
-124
-125
+den Kantonen die Verwendung der Mittel periodisch geprüft wird. Die Kontrollberichte gehen an die zentralen Organe der gemeinnützigen Institutionen und an das
+Bundesamt.127
+3 Das Bundesamt kann den Revisionsstellen bestimmte Revisionsaufträge erteilen
+oder von ihnen ergänzende Angaben einholen.
 
-22
-
-Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1204).
-Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Eingefügt durch Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1204).
-
-831.301
-
-Verordnung
-
-3 Das Bundesamt kann den Revisionsstellen bestimmte Revisionsaufträge erteilen oder
-
-von ihnen ergänzende Angaben einholen.
 Art. 50
 
 Kontrolle durch das Bundesamt
 
-1 Das Bundesamt prüft periodisch bei den zentralen Organen der gemeinnützigen Institu-
+1 Das Bundesamt prüft periodisch bei den zentralen Organen der gemeinnützigen
 
-tionen die gesetzmässige Verwendung der Bundesbeiträge; es kann bei den kantonalen
-Organen ergänzende Kontrollen durchführen.
-2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnützigen
-Institutionen zur Stellungnahme unterbreitet wird.
+Institutionen die gesetzmässige Verwendung der Bundesbeiträge; es kann bei den
+kantonalen Organen ergänzende Kontrollen durchführen.
+2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnüt-
+
+zigen Institutionen zur Stellungnahme unterbreitet wird.
 3 Zeigt es sich, dass die massgebenden Vorschriften nicht oder unrichtig angewendet
-worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener Frist
-zu verlangen.
 
+worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
+Frist zu verlangen.
+125
+
+Fassung gemäss Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+126 Eingefügt durch Ziff. II 2 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+127 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+(AS 1986 1204).
+
+23
+
+831.301
 Art. 51
+
+Ergänzungsleistungen zur AHV und IV
 
 Jahresbericht und Jahresrechnung
 
-Jahresbericht und Jahresrechnung sind jeweils dem Bundesamt einzureichen. Dieses kann
-Richtlinien über die Ausgestaltung des Berichtes, die statistischen Angaben und den
-Einreichungstermin erlassen.
+Jahresbericht und Jahresrechnung sind jeweils dem Bundesamt einzureichen. Dieses
+kann Richtlinien über die Ausgestaltung des Berichtes, die statistischen Angaben
+und den Einreichungstermin erlassen.
 
 Dritter Abschnitt: Koordination und Aufsicht des Bundes
 I. Koordination
@@ -1547,86 +1596,50 @@ Art. 52
 
 Zwischen kantonalen Stellen
 
-1 Die Kantone haben Vorkehren zu treffen, um Doppelzahlungen von Ergänzungslei-
+1 Die Kantone haben Vorkehren zu treffen, um Doppelzahlungen von Ergänzungs-
 
-stungen durch einen oder mehrere Kantone zu verhindern. Der Bundesbeitrag wird für
-den gleichen Zeitraum jeweils nur für eine Ergänzungsleistung gewährt. Das Bundesamt
-kann überdies von den Kantonen Vorkehren zur Feststellung und Vermeidung von Doppelzahlungen verlangen.
-2 ...126
+leistungen durch einen oder mehrere Kantone zu verhindern. Der Bundesbeitrag
+wird für den gleichen Zeitraum jeweils nur für eine Ergänzungsleistung gewährt.
+Das Bundesamt kann überdies von den Kantonen Vorkehren zur Feststellung und
+Vermeidung von Doppelzahlungen verlangen.
+2 ...128
 
 Art. 53
 
 Zwischen kantonalen Stellen und gemeinnützigen Institutionen
 
-1 und 2 ...127
+1 und 2 ...129
+3 Die Kantone können mit den gemeinnützigen Institutionen Vereinbarungen über
 
-3 Die Kantone können mit den gemeinnützigen Institutionen Vereinbarungen über die
-Koordination der Tätigkeit der für die Gewährung von Ergänzungsleistungen zuständigen
-kantonalen Stellen und der Organe der gemeinnützigen Institutionen treffen.
-
-126
-127
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
-
-23
-
-831.301
+die Koordination der Tätigkeit der für die Gewährung von Ergänzungsleistungen
+zuständigen kantonalen Stellen und der Organe der gemeinnützigen Institutionen
+treffen.
 Art. 54
-
-Ergänzungsleistungen zur AHV und IV
 
 Zwischen den Ausgleichskassen und den übrigen Stellen
 
-1 ...128
+1 ...130
 2 Das Bundesamt kann die Ausgleichskassen verpflichten, über Änderungen, die im
 
-Rentenanspruch eines ihnen bekannten Bezügers von Ergänzungsleistungen eintreten,
-laufend den Durchführungsstellen Meldung zu erstatten.
-Art. 54a129
+Rentenanspruch eines ihnen bekannten Bezügers von Ergänzungsleistungen eintreten, laufend den Durchführungsstellen Meldung zu erstatten.
+Art. 54a131
 
 Koordination mit der Prämienverbilligung
 in der Krankenversicherung
 
-1 Die Kantone können in der Abrechnung über die Prämienverbilligung für Bezügerinnen
-und Bezüger von Ergänzungsleistungen gegenüber dem Bund diejenigen Prämien einsetzen, welche die sonstigen Empfängerinnen und Empfänger von Prämienverbilligungsbeiträgen gemäss den kantonalen Bestimmungen über die Prämienverbilligung in vergleichbaren Einkommenskategorien erhalten.
-2 Die Kantone können für die Abrechnung gegenüber dem Bund pauschalisierte Prämienverbilligungsbeiträge vorsehen, welche die Grundsätze von Absatz 1 beachten.
-3 Das Departement legt die jährlichen Pauschalbeträge für die obligatorische Krankenpflegeversicherung nach Artikel 3b Absatz 3 Buchstabe d ELG spätestens Ende
-Oktober für das nächste Jahr fest.
-4 Bei Wohnsitzwechsel der EL-beziehenden Person ist die Ergänzungsleistung einschliesslich des Pauschalbetrages für die obligatorische Krankenpflegeversicherung durch
-folgende Kantone auszurichten:
+1 Die Kantone können in der Abrechnung über die Prämienverbilligung für Bezüge-
 
-a.
-
-durch den früheren Wohnsitzkanton bis zum Erlöschen des Anspruchs auf die
-monatlich auszurichtende Ergänzungsleistung im Wegzugskanton;
-
-b.
-
-durch den neuen Wohnsitzkanton ab Anspruchsbeginn auf die monatlich auszurichtende Ergänzungsleistung.
-
-II. Aufsicht des Bundes
-Art. 55
-
-Bundesamt für Sozialversicherung
-
-Die Aufsicht gemäss Artikel 14 ELG wird durch das Bundesamt ausgeübt. Es sorgt für
-eine einheitliche Anwendung der gesetzlichen Vorschriften und kann zu diesem Zwecke
-den Durchführungsstellen vorbehältlich der Rechtsprechung Weisungen über den Vollzug
-der Bestimmungen im allgemeinen und im Einzelfalle erteilen.
-Art. 56
-
-Vertretung des Bundes in den gemeinnützigen Institutionen
-
-1 Das Bundesamt bestellt in folgende Organe Vertreterinnen oder Vertreter: zwei Perso-
-
-nen in die Stiftungsversammlung und eine Person in den Stiftungsrat der Stiftung Pro
+rinnen und Bezüger von Ergänzungsleistungen gegenüber dem Bund diejenigen
+Prämien einsetzen, welche die sonstigen Empfängerinnen und Empfänger von Prämienverbilligungsbeiträgen gemäss den kantonalen Bestimmungen über die Prämienverbilligung in vergleichbaren Einkommenskategorien erhalten.
 128
 129
+130
+131
 
 24
 
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3726).
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
@@ -1635,12 +1648,36 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 
 Verordnung
 
-Senectute, zwei Personen in den Vorstand der Vereinigung Pro Infirmis und eine Person
-in den Stiftungsrat der Pro Juventute. Diese Vertreterinnen und Vertreter haben die
-gleichen Rechte wie die übrigen Mitglieder dieser Organe.130
-2 Die Kantonsregierungen sind berechtigt, einen Vertreter in das Kantonalkomitee der
-Stiftung Pro Senectute abzuordnen.
+2 Die Kantone können für die Abrechnung gegenüber dem Bund pauschalisierte
 
+Prämienverbilligungsbeiträge vorsehen, welche die Grundsätze von Absatz 1 beachten.
+3 Das Departement legt die jährlichen Pauschalbeträge für die obligatorische Kran-
+
+kenpflegeversicherung nach Artikel 3b Absatz 3 Buchstabe d ELG spätestens Ende
+Oktober für das nächste Jahr fest.
+4 Bei Wohnsitzwechsel der EL-beziehenden Person ist die Ergänzungsleistung einschliesslich des Pauschalbetrages für die obligatorische Krankenpflegeversicherung
+durch folgende Kantone auszurichten:
+
+a.
+
+durch den früheren Wohnsitzkanton bis zum Erlöschen des Anspruchs auf
+die monatlich auszurichtende Ergänzungsleistung im Wegzugskanton;
+
+b.
+
+durch den neuen Wohnsitzkanton ab Anspruchsbeginn auf die monatlich
+auszurichtende Ergänzungsleistung.
+
+II. Aufsicht des Bundes
+Art. 55
+
+Bundesamt für Sozialversicherung
+
+Die Aufsicht gemäss Artikel 14 ELG wird durch das Bundesamt ausgeübt. Es sorgt
+für eine einheitliche Anwendung der gesetzlichen Vorschriften und kann zu diesem
+Zwecke den Durchführungsstellen vorbehältlich der Rechtsprechung Weisungen
+über den Vollzug der Bestimmungen im allgemeinen und im Einzelfalle erteilen.
+Art. 56132
 Art. 57
 
 Genehmigung von Vorschriften
@@ -1648,45 +1685,25 @@ Genehmigung von Vorschriften
 1 Die Genehmigung kantonaler Erlasse nach Artikel 15 Absatz 1 ELG und allfälliger
 
 weiterer kantonaler Vorschriften, die sich auf eine gesetzliche Ermächtigung stützen,
-steht dem Bund zu; die Erlasse und Vorschriften sind der Bundeskanzlei einzureichen.131
-2 Die gemeinnützigen Institutionen reichen ihre Leitsätze dem Bundesamt zur Genehmigung ein.132
-3 Weitere Vorschriften über Ergänzungsleistungen, namentlich Weisungen und Richtlinien sowie Vereinbarungen im Sinne von Artikel 53 Absatz 3 sind dem Bundesamt zur
-Kenntnis zu bringen.
+steht dem Bund zu; die Erlasse und Vorschriften sind der Bundeskanzlei einzureichen.133
+2 Die
 
-Vierter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 58
+gemeinnützigen Institutionen reichen ihre Leitsätze dem Bundesamt zur
+Genehmigung ein.134
 
-Übergangsbestimmungen
+3 Weitere
 
-1 Das Departement erlässt die erforderlichen Übergangsbestimmungen betreffend die
+Vorschriften über Ergänzungsleistungen, namentlich Weisungen und
+Richtlinien sowie Vereinbarungen im Sinne von Artikel 53 Absatz 3 sind dem Bundesamt zur Kenntnis zu bringen.
 
-Anrechnung der Krankheits-, Zahnarzt- und Hilfsmittelkosten.
-2 Nach
-
-Inkrafttreten dieser Verordnung haben die gemeinnützigen Institutionen ihre
-Leitsätze den neuen Bestimmungen anzupassen und dem Bundesamt zur Genehmigung
-zu unterbreiten.
-Art. 59
-
-Inkrafttreten und Vollzug
-
-1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1971 in Kraft. Auf den gleichen
-
-Zeitpunkt wird die Verordnung vom 6. Dezember 1965133 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
-2 Das Departement ist mit dem Vollzug beauftragt.
-
-130
-131
 132
-133
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2961).
-Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung kantonaler
-Erlasse durch den Bund (SR 172.068).
-Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
+Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4369).
+133 Fassung gemäss Anhang Ziff. 17 der V vom 30. Jan. 1991 über die Genehmigung
+kantonaler Erlasse durch den Bund (SR 172.068).
+134 Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1204).
-[AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
 
 25
 
@@ -1694,63 +1711,85 @@ Fassung gemäss Ziff. I der V vom 16. Juni 1986, in Kraft seit 1. Jan. 1987
 
 Ergänzungsleistungen zur AHV und IV
 
-Schlussbestimmungen der Änderung vom 12. Juni 1989134
+Vierter Abschnitt: Übergangs- und Schlussbestimmungen
+Art. 58
+
+Übergangsbestimmungen
+
+1 Das Departement erlässt die erforderlichen Übergangsbestimmungen betreffend
+
+die Anrechnung der Krankheits-, Zahnarzt- und Hilfsmittelkosten.
+2 Nach Inkrafttreten dieser Verordnung haben die gemeinnützigen Institutionen ihre
+
+Leitsätze den neuen Bestimmungen anzupassen und dem Bundesamt zur Genehmigung zu unterbreiten.
+Art. 59
+
+Inkrafttreten und Vollzug
+
+1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1971 in Kraft. Auf den glei-
+
+chen Zeitpunkt wird die Verordnung vom 6. Dezember 1965135 zum Bundesgesetz
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+aufgehoben.
+2 Das Departement ist mit dem Vollzug beauftragt.
+
+Schlussbestimmungen der Änderung vom 12. Juni 1989136
 a. Anwendung des neuen Artikels 17a (Vermögensverzicht)
-1 Vermögenswerte, auf die vor Inkrafttreten von Artikel 17a verzichtet worden ist, unterliegen erst ab 1. Januar 1990 der jährlichen Verminderung.
+1 Vermögenswerte, auf die vor Inkrafttreten von Artikel 17a verzichtet worden ist,
+
+unterliegen erst ab 1. Januar 1990 der jährlichen Verminderung.
 2 Bei Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens schon laufen, ist der
+
 verminderte Vermögensbetrag spätestens ab der nächsten Überprüfung der wirtschaftlichen Verhältnisse (Art. 30) zu berücksichtigen.
+b. Änderung der Artikel 1 und 2137
+Die Änderungen der Artikel 1 und 2 sind bei Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens schon laufen, spätestens ab der nächsten Überprüfung der
+wirtschaftlichen Verhältnisse (Art. 30) zu berücksichtigen.
 
-b. Änderung der Artikel 1 und 2135
-Die Änderungen der Artikel 1 und 2 sind bei Ergänzungsleistungen, die im Zeitpunkt des
-Inkrafttretens schon laufen, spätestens ab der nächsten Überprüfung der wirtschaftlichen
-Verhältnisse (Art. 30) zu berücksichtigen.
-
-Schlussbestimmung der Änderung vom 29. November 1995136
-Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten AHVRevision137 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch auf Ergänzungsleistungen.
-
-Schlussbestimmungen der Änderung vom 26. November 1997138
-a. Änderung von Artikel 1a ELV
-1 Bei Ehepaaren, die im Monat vor dem Inkrafttreten der 3. EL-Revision Anspruch auf
-eine monatlich wiederkehrende Ergänzungsleistung haben, welche nach der bisherigen
-Fassung von Artikel 1a Absatz 3 ELV berechnet wird, wird ab dem Inkrafttreten der
-3. EL-Revision die jährliche Ergänzungsleistung nach den neuen Bestimmungen berechnet.
-2 Bei Ehepaaren nach Absatz 1 findet für den Ehegatten, der im Heim oder Spital lebt, die
-
-Begrenzung nach Artikel 3a Absatz 3 ELG keine Anwendung. Stattdessen wird die
-jährliche Ergänzungsleistung dieses Ehegatten nach Artikel 3a Absatz 2 ELG begrenzt.
-b. Einkommensgrenze anstelle des Betrages für den allgemeinen Lebensbedarf
-Bei Kantonen, welche den Betrag für persönliche Auslagen von heimbewohnenden
-Personen (Art. 5 Abs. 1 Bst. c ELG) und die Begrenzung der Aufenthaltskosten in einem
-Heim oder Spital (Art. 5 Abs. 3 Bst. a ELG) vor dem Inkrafttreten der 3. EL-Revision in
-Abhängigkeit einer Einkommensgrenze festgelegt haben und dies beibehalten, entspricht
-der Einkommensgrenze nach bisherigem Recht folgender Betrag nach neuem Recht:
-
-134
+Schlussbestimmung der Änderung vom 29. November 1995138
+Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten
+AHV-Revision139 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
+auf Ergänzungsleistungen.
 135
 136
 137
 138
+139
 
 26
 
+[AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
 AS 1989 1238
 Artikel 2 hat eine neue Fassung.
 AS 1996 695
 AS 1996 2466
-AS 1997 2961
 
 831.301
 
 Verordnung
 
+Schlussbestimmungen der Änderung vom 26. November 1997140
+a. Änderung von Artikel 1a ELV
+1 Bei Ehepaaren, die im Monat vor dem Inkrafttreten der 3. EL-Revision Anspruch
+
+auf eine monatlich wiederkehrende Ergänzungsleistung haben, welche nach der bisherigen Fassung von Artikel 1a Absatz 3 ELV berechnet wird, wird ab dem Inkrafttreten der 3. EL-Revision die jährliche Ergänzungsleistung nach den neuen Bestimmungen berechnet.
+2 Bei Ehepaaren nach Absatz 1 findet für den Ehegatten, der im Heim oder Spital
+
+lebt, die Begrenzung nach Artikel 3a Absatz 3 ELG keine Anwendung. Stattdessen
+wird die jährliche Ergänzungsleistung dieses Ehegatten nach Artikel 3a Absatz 2
+ELG begrenzt.
+b. Einkommensgrenze anstelle des Betrages für den allgemeinen Lebensbedarf
+Bei Kantonen, welche den Betrag für persönliche Auslagen von heimbewohnenden
+Personen (Art. 5 Abs. 1 Bst. c ELG) und die Begrenzung der Aufenthaltskosten in
+einem Heim oder Spital (Art. 5 Abs. 3 Bst. a ELG) vor dem Inkrafttreten der 3. ELRevision in Abhängigkeit einer Einkommensgrenze festgelegt haben und dies beibehalten, entspricht der Einkommensgrenze nach bisherigem Recht folgender Betrag
+nach neuem Recht:
 Personenkategorie
 
 Einkommensgrenze bzw. Grenzbetrag
 nach Artikel 2 Absatz 1 ELG in der
 Fassung bis Ende 1997
 
-Betrag für den allgemeinen Lebensbedarf (Art.
-3b Abs. 1 Bst. a ELG)
+Betrag für den allgemeinen Lebensbedarf
+(Art. 3b Abs. 1 Bst. a ELG)
 
 Alleinstehende
 
@@ -1764,6 +1803,10 @@ Betrag für Alleinstehende
 + 800 Franken
 Betrag für Ehepaare
 +1200 Franken
+
+140
+
+AS 1997 2961
 
 27
 
