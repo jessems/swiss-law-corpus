@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Legge del 9 ottobre 1992 sulla statistica federale (LStat)"
 short: "LStat"
 lang: "it"
-version: "1999-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/19990301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-19990301-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ sulla statistica federale
 431.01
 
 (LStat)
-del 9 ottobre 1992 (Stato 9 marzo 1999)
+del 9 ottobre 1992 (Stato 18 aprile 2000)
 
-L'Assemblea federale della Confederazione Svizzera,
+L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27sexies, 31quinquies capoverso 5 e 85 numero 1 della Costituzione federale1;
 visto il messaggio del Consiglio federale del 30 ottobre 19912,
 decreta:
@@ -31,8 +31,8 @@ Scopo
 La presente legge ha lo scopo di:
 a.
 
-procurare alla Confederazione le basi statistiche necessarie per eseguire i suoi
-compiti;
+procurare alla Confederazione le basi statistiche necessarie per eseguire i
+suoi compiti;
 
 b.
 
@@ -64,12 +64,12 @@ ordinati dal Consiglio federale;
 
 b.3
 
-eseguiti o fatti eseguire da unità amministrative dell’amministrazione federale
-escluso il settore dei PF.
+eseguiti o fatti eseguire da unità amministrative dell’amministrazione federale escluso il settore dei PF.
 
 RU 1993 2080
 1
-RS 101
+[CS 1 3; RU 1973 1051]. A dette disposizioni corrispondono ora gli art. 64, 100, 164 cpv.
+1 g della Cost. federale del 18 apr. 1999 (RS 101)
 2
 FF 1992 I 321
 3
@@ -101,10 +101,9 @@ c.
 
 esercitano un'attività in base ad una concessione o autorizzazione federale.
 
-4 Il Consiglio federale rispetta la libertà di ricerca nonché i compiti legali e l'autonomia
+4 Il Consiglio federale rispetta la libertà di ricerca nonché i compiti legali e l'auto-
 
-delle organizzazioni che sottopone alla presente legge conformemente ai capoversi 2
-e 3.
+nomia delle organizzazioni che sottopone alla presente legge conformemente ai capoversi 2 e 3.
 Art. 3
 
 Compiti della statistica federale
@@ -122,9 +121,9 @@ la preparazione, l'esecuzione e la valutazione di compiti federali;
 b.
 
 l'analisi di settori nei quali i compiti della Confederazione e dei Cantoni sono
-strettamente connessi, ad esempio formazione, scienza e ricerca, cultura, sport,
-diritto, turismo, finanze pubbliche, utilizzazione del territorio, attività edilizia
-e abitazioni, trasporti, energia, sanità e assistenza sociale;
+strettamente connessi, ad esempio formazione, scienza e ricerca, cultura,
+sport, diritto, turismo, finanze pubbliche, utilizzazione del territorio, attività
+edilizia e abitazioni, trasporti, energia, sanità e assistenza sociale;
 
 c.
 
@@ -134,10 +133,9 @@ d.
 
 valutare l'adempimento del mandato costituzionale della parità dei sessi.
 
-3 Nell'ambito di questi compiti, la Confederazione collabora con i Cantoni, i Comuni,
+3 Nell'ambito di questi compiti, la Confederazione collabora con i Cantoni, i Co-
 
-gli ambienti scientifici ed economici, le parti sociali e le organizzazioni internazionali;
-per quanto possibile considera i loro bisogni di informazione.
+muni, gli ambienti scientifici ed economici, le parti sociali e le organizzazioni internazionali; per quanto possibile considera i loro bisogni di informazione.
 Art. 4
 
 Principi per la rilevazione dei dati
@@ -146,8 +144,8 @@ Principi per la rilevazione dei dati
 
 dirette o mediante osservazioni e misurazioni) nella misura in cui la Confederazione
 dispone già dei dati necessari o questi siano stati ottenuti nell'esecuzione del diritto
-federale da un'organizzazione sottoposta alla presente legge (dati amministrativi della
-Confederazione).
+federale da un'organizzazione sottoposta alla presente legge (dati amministrativi
+della Confederazione).
 2 Se i dati riguardanti terzi, necessari alla statistica federale, sono disponibili presso
 
 servizi cantonali o comunali o presso altre persone giuridiche di diritto pubblico, essi
@@ -157,21 +155,20 @@ devono essere rilevati presso di loro (rilevazione indiretta).
 
 2
 
-Nuovo testo giusta il n. 10 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
-in vigore dal 1° gen. 1998 (RS 783.1).
+Nuovo testo giusta il n. 10 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+poste, in vigore dal 1° gen. 1998 (RS 783.1).
 
 Statistica federale – LF
 
 431.01
 
-3 Per rilevazione diretta s'intende la raccolta di nuovi dati alla fonte mediante inter-
+3 Per rilevazione diretta s’intende la raccolta di nuovi dati alla fonte mediante inter-
 
-rogazione di persone fisiche e giuridiche ai fini esclusivi della presente legge. Il numero e i modi d'interrogazione devono essere limitati allo stretto necessario.
-4 La
+rogazione di persone fisiche e giuridiche ai fini esclusivi della presente legge. Il numero e i modi d’interrogazione devono essere limitati allo stretto necessario.
+4 La Confederazione indica,
 
-Confederazione indica, per le rilevazioni eseguite nell'ambito della presente
-legge, lo scopo e il fondamento giuridico, le categorie dei partecipanti alla rilevazione
-e i destinatari dei dati.
+per le rilevazioni eseguite nell’ambito della presente
+legge, lo scopo e il fondamento giuridico, le categorie dei partecipanti alla rilevazione e i destinatari dei dati.
 
 Sezione 2: Competenze e partecipazione
 Art. 5
@@ -224,9 +221,9 @@ Art. 6
 
 Obblighi delle persone interrogate
 
-1 Nell'ordinare una rilevazione, il Consiglio federale può sottoporre le persone fisiche
+1 Nell'ordinare una rilevazione, il Consiglio federale può sottoporre le persone fisi-
 
-e giuridiche di diritto privato o pubblico e i loro rappresentanti all'obbligo d'informazione, se la completezza, rappresentatività, comparabilità o attualità della statistica lo esigono assolutamente. Queste persone devono fornire le informazioni secondo verità, tempestivamente, gratuitamente e nella forma prescritta.
+che e giuridiche di diritto privato o pubblico e i loro rappresentanti all'obbligo d'informazione, se la completezza, rappresentatività, comparabilità o attualità della statistica lo esigono assolutamente. Queste persone devono fornire le informazioni secondo verità, tempestivamente, gratuitamente e nella forma prescritta.
 2 La rilevazione avviene in una forma tale da ridurre quanto possibile l'onere ammi-
 
 nistrativo per gli obbligati.
@@ -247,16 +244,14 @@ Partecipazione dei Cantoni e dei Comuni
 1 Nell'ordinare una rilevazione, il Consiglio federale stabilisce in che misura Cantoni
 
 e Comuni partecipano all'esecuzione.
-2 Esso può ordinare l'assunzione di dati contenuti nelle loro collezioni di dati se la base
+2 Esso può ordinare l'assunzione di dati contenuti nelle loro collezioni di dati se la
 
-giuridica di dette collezioni non vieta espressamente la loro utilizzazione a fini
+base giuridica di dette collezioni non vieta espressamente la loro utilizzazione a fini
 statistici. Giusta l'articolo 19 della presente legge e l'articolo 225 della legge federale
-del 19 giugno 19926 sulla protezione dei dati, i dati che sottostanno all'obbligo legale
-del segreto non possono essere comunicati.
+del 19 giugno 19926 sulla protezione dei dati, i dati che sottostanno all'obbligo legale del segreto non possono essere comunicati.
 3 I Cantoni e i Comuni sopportano i costi derivanti dalla loro partecipazione a rile-
 
-vazioni federali. Il diritto cantonale può disciplinare altrimenti la ripartizione dei costi
-tra i Cantoni e i Comuni.
+vazioni federali. Il diritto cantonale può disciplinare altrimenti la ripartizione dei costi tra i Cantoni e i Comuni.
 4 Il Consiglio federale può accordare un indennizzo per lavori straordinari o presta-
 
 zioni supplementari fornite senza obbligo.
@@ -265,15 +260,15 @@ Art. 8
 Partecipazione di altri servizi
 
 Servizi di ricerca e altri organismi competenti, se vi consentono, possono essere
-chiamati a partecipare all'esecuzione di rilevazioni o ad altri lavori statistici purché sia
-garantita la protezione dei dati. Può essere versato un indennizzo.
+chiamati a partecipare all'esecuzione di rilevazioni o ad altri lavori statistici purché
+sia garantita la protezione dei dati. Può essere versato un indennizzo.
 Art. 9
 
 Programma pluriennale
 
-1 Nell'ambito di ogni piano di legislatura, il Consiglio federale stabilisce per il periodo
+1 Nell'ambito di ogni piano di legislatura, il Consiglio federale stabilisce per il pe-
 
-corrispondente un programma pluriennale riguardante la statistica federale.
+riodo corrispondente un programma pluriennale riguardante la statistica federale.
 2 Il programma pluriennale informa su:
 
 5
@@ -297,7 +292,7 @@ d.
 
 la collaborazione internazionale.
 
-Rettificato dalla Commissione di redazione dell'AF (art. 33 LRC - RS 171.11)
+Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RS 171.11)
 RS 235.1
 
 Statistica federale – LF
@@ -309,27 +304,25 @@ Art. 10
 
 Ufficio federale di statistica
 
-1 L'Ufficio federale di statistica (Ufficio federale) è il servizio statistico centrale della
+1 L’Ufficio federale di statistica (Ufficio federale) è il servizio statistico centrale della
 
-Confederazione. Esso fornisce prestazioni di natura statistica alle unità amministrative
-della Confederazione, agli altri utenti della statistica federale e al pubblico.
+Confederazione. Esso fornisce prestazioni di natura statistica alle unità amministrative della Confederazione, agli altri utenti della statistica federale e al pubblico.
 2 L'Ufficio federale coordina la statistica federale ed elabora basi omogenee per la
 
-comparabilità nazionale e internazionale. Esso prepara, in collaborazione con gli altri
-servizi statistici e sentito il parere delle cerchie interessate, il programma pluriennale.
-Di regola, esso esegue le rilevazioni ed elabora presentazioni statistiche globali, a
-meno che queste siano state affidate dal Consiglio federale ad un altro servizio statistico o ufficio.
+comparabilità nazionale e internazionale. Esso prepara, in collaborazione con gli altri servizi statistici e sentito il parere delle cerchie interessate, il programma pluriennale. Di regola, esso esegue le rilevazioni ed elabora presentazioni statistiche globali,
+a meno che queste siano state affidate dal Consiglio federale ad un altro servizio statistico o ufficio.
 3 Come strumento ausiliario per l'esecuzione di rilevazioni presso imprese e stabili-
 
-menti, l'Ufficio federale, in stretta collaborazione con i Cantoni, tiene un Registro delle
-imprese e degli stabilimenti (RIS). Il Consiglio federale può prevedere che determinate
-indicazioni possano essere utilizzate nell'interesse pubblico anche per scopi che si
-riferiscono a persone.
-3bis L’Ufficio federale tiene, in stretta collaborazione con i Cantoni, un Registro fede-
-
-rale degli edifici e delle abitazioni (REA). Hanno accesso al Registro la Confederazione per scopi di statistica, di ricerca e di pianificazione, nonché ciascun Cantone per
-l’esecuzione dei propri compiti legali per i dati riguardanti il proprio territorio. Il
+menti, l'Ufficio federale, in stretta collaborazione con i Cantoni, tiene un Registro
+delle imprese e degli stabilimenti (RIS). Il Consiglio federale può prevedere che determinate indicazioni possano essere utilizzate nell'interesse pubblico anche per
+scopi che si riferiscono a persone.
+3bis L’Ufficio federale tiene, in stretta collaborazione con i Cantoni, un Registro federale degli edifici e delle abitazioni (REA). Hanno accesso al Registro la Confederazione per scopi di statistica, di ricerca e di pianificazione, nonché ciascun Cantone
+per l’esecuzione dei propri compiti legali per i dati riguardanti il proprio territorio. Il
 Consiglio federale disciplina la tenuta del Registro ed emana disposizioni particolareggiate sulla protezione dei dati.7
+3ter L’Ufficio federale, in stretta collaborazione con le scuole universitarie, tiene un
+Registro svizzero degli studenti come strumento ausiliario per l’allestimento di statistiche. I Cantoni e le scuole universitarie possono utilizzare le informazioni contenute nel registro per effettuare le verifiche necessarie alla gestione finanziaria e amministrativa e alla salvaguardia dei loro interessi giuridici, conformemente alla
+convenzione universitaria intercantonale del 2 febbraio 19978. Il Consiglio federale
+determina le indicazioni che vanno comunicate a tal fine e le modalità di trasmissione.9
 4 Le unità amministrative della Confederazione e gli altri organismi, nella misura in
 
 cui sottostanno all'articolo 2 capoverso 3 della presente legge, forniscono all'Ufficio
@@ -338,26 +331,17 @@ statistica e, se necessario, dati provenienti dalle loro collezioni e rilevazion
 5 Di regola, l'obbligo del segreto e il blocco dei dati possono giustificare il rifiuto di
 
 comunicare all'Ufficio federale le informazioni richieste unicamente se una legge
-federale vieta espressamente di comunicare o utilizzare dati per scopi statistici. Giusta
-l'articolo 19 della presente legge e l'articolo 228 della legge federale del 19 giugno
-19929 sulla protezione dei dati, l'Ufficio federale non può comunicare questi dati.
-Art. 11
-
-Altri produttori di statistiche della Confederazione
-
-1 Le altre unità amministrative della Confederazione nonché le organizzazioni sot-
-
-toposte in parte alla presente legge eseguono le rilevazioni secondo l'articolo 5 capoversi 2-4. In singoli casi, il Consiglio federale può affidare a un'unità amministrativa
-o, con l'accordo di questa, a una corporazione o a un istituto sottoposti alla legge
-l'incarico di eseguire altre rilevazioni.
-7
+federale vieta espressamente di comunicare o utilizzare dati per scopi statistici. Giusta l'articolo 19 della presente legge e l'articolo 2210 della legge federale del 19 giu7
 8
 9
+10
 
-Introdotto dall'art. 10 della LF del 26 giugno 1998 sul censimento federale della
+Introdotto dall’art. 10 della LF del 26 giugno 1998 sul censimento federale della
 popolazione, in vigore dal 1° marzo 1999 (RS 431.112).
+RS 414.23
+Introdotto dall'art. 25 della LF dell'8 ott. 1999 sull’aiuto alle università, in vigore dal 1°
+apr. 2000 fino al 31 dic. 2007( RS 414.20)
 Rettificato dalla Commissione di redazione dell'AF (art. 33 LRC - RS 171.11)
-RS 235.1
 
 5
 
@@ -365,18 +349,30 @@ RS 235.1
 
 Statistica
 
-2 Gli organi di rilevazione federali, che non si occupano esclusivamente di statistica o
+gno 199211 sulla protezione dei dati, l'Ufficio federale non può comunicare questi
+dati.
+Art. 11
 
-di ricerca, designano uno o più servizi statistici per i loro lavori statistici.
-3 L'elaborazione statistica di dati amministrativi della Confederazione spetta di norma
+Altri produttori di statistiche della Confederazione
 
-all'unità amministrativa, alla corporazione o all'istituto che dispone dei dati. Il
+1 Le altre unità amministrative della Confederazione nonché le organizzazioni sot-
+
+toposte in parte alla presente legge eseguono le rilevazioni secondo l'articolo 5 capoversi 2-4. In singoli casi, il Consiglio federale può affidare a un'unità amministrativa o, con l'accordo di questa, a una corporazione o a un istituto sottoposti alla legge
+l'incarico di eseguire altre rilevazioni.
+2 Gli organi di rilevazione federali, che non si occupano esclusivamente di statistica
+
+o di ricerca, designano uno o più servizi statistici per i loro lavori statistici.
+3 L'elaborazione
+
+statistica di dati amministrativi della Confederazione spetta di
+norma all'unità amministrativa, alla corporazione o all'istituto che dispone dei dati. Il
 trattamento può essere affidato all'Ufficio federale col suo accordo o in virtù di un
 decreto del Consiglio federale.
+
 4 L'Ufficio federale consiglia gli altri produttori di statistiche della Confederazione e,
 
-nel quadro delle disposizioni sulla protezione dei dati, mette a loro disposizione i dati
-richiesti.
+nel quadro delle disposizioni sulla protezione dei dati, mette a loro disposizione i
+dati richiesti.
 Art. 12
 
 Coordinamento
@@ -388,9 +384,9 @@ tazioni statistiche globali nonché delle altre fonti di dati della statistica f
 
 cantonali e, in particolare, per armonizzare, in vista della loro elaborazione statistica,
 i programmi delle rilevazioni e i registri e le altre collezioni di dati.
-3 Esso collabora inoltre con i Cantoni, le università e gli organismi di ricerca nei settori
+3 Esso collabora inoltre con i Cantoni, le università e gli organismi di ricerca nei
+settori della ricerca e della formazione legati alla statistica.
 
-della ricerca e della formazione legati alla statistica.
 Art. 13
 
 Commissione della statistica federale
@@ -404,45 +400,45 @@ statistiche della Confederazione.
 ed economici, le parti sociali nonché le unità amministrative della Confederazione e
 le organizzazioni sottoposte alla presente legge.
 
-Sezione 4: Protezione e sicurezza dei dati
-Art. 14
-
-Protezione dei dati e segreto d'ufficio
-
-1 Tutti i dati rilevati o comunicati per scopi statistici non possono essere utilizzati per
-
-altri fini, salvo che una legge federale ne disponga espressamente un'altra utilizzazione
-o la persona interessata vi acconsenta per scritto.
-2 Tutte le persone incaricate di lavori statistici sono tenute a mantenere il segreto sui
-
-dati concernenti singole persone fisiche o giuridiche, di cui sono venuti a conoscenza
-nel loro lavoro. Questo obbligo vale anche in particolare per le persone alle quali, nei
-Cantoni, nei Comuni e negli altri servizi, è stato chiesto di partecipare alle rilevazioni
-o hanno ottenuto i dati secondo l'articolo 19.
+11
 
 6
 
-Statistica federale – LF
+RS 235.1
 
-Art. 15
+Statistica federale – LF
 
 431.01
 
+Sezione 4: Protezione e sicurezza dei dati
+Art. 14
+
+Protezione dei dati e segreto d’ufficio
+
+1 Tutti i dati rilevati o comunicati per scopi statistici non possono essere utilizzati per
+
+altri fini, salvo che una legge federale ne disponga espressamente un’altra utilizzazione o la persona interessata vi acconsenta per scritto.
+2 Tutte le persone incaricate di lavori statistici sono tenute a mantenere il segreto sui
+
+dati concernenti singole persone fisiche o giuridiche, di cui sono venuti a conoscenza nel loro lavoro. Questo obbligo vale anche in particolare per le persone alle
+quali, nei Cantoni, nei Comuni e negli altri servizi, è stato chiesto di partecipare alle
+rilevazioni o hanno ottenuto i dati secondo l'articolo 19.
+Art. 15
+
 Sicurezza e conservazione dei dati
 
-1 Tutti i servizi che trattano dati personali provenienti dalla statistica federale o ad essa
+1 Tutti i servizi che trattano dati personali provenienti dalla statistica federale o ad
 
-destinati devono proteggerli contro ogni trattamento non autorizzato mediante i
+essa destinati devono proteggerli contro ogni trattamento non autorizzato mediante i
 provvedimenti tecnici e organizzativi che si impongono.
-2 Gli organi responsabili di rilevazioni hanno il diritto di conservare gli elenchi di nomi
+2 Gli organi responsabili di rilevazioni hanno il diritto di conservare gli elenchi di
 
-e indirizzi trattati per la preparazione, l'esecuzione e il coordinamento di rilevazioni
-soltanto finché sono necessari a questi scopi. Sono salve le disposizioni riguardanti i
-dati del Registro delle imprese e degli stabilimenti.
+nomi e indirizzi trattati per la preparazione, l'esecuzione e il coordinamento di rilevazioni soltanto finché sono necessari a questi scopi. Sono salve le disposizioni riguardanti i dati del Registro delle imprese e degli stabilimenti.
 3 Il materiale di rilevazione che, oltre i dati richiesti, contiene nomi o numeri d'iden-
 
 tificazione delle persone interessate, può essere trattato solo dagli organi responsabili
-della rilevazione. Esso dev'essere distrutto non appena ultimato il trattamento dei dati.
+della rilevazione. Esso dev'essere distrutto non appena ultimato il trattamento dei
+dati.
 4 I dati possono essere conservati e archiviati dal servizio statistico responsabile o
 
 dall'Ufficio federale, purché non contengano i nomi o i numeri d'identificazione delle
@@ -451,16 +447,26 @@ Art. 16
 
 Applicazione di altre disposizioni sulla protezione dei dati
 
-1 Per la protezione dei dati in tutti i lavori statistici valgono, oltre alle disposizioni della
+1 Per la protezione dei dati in tutti i lavori statistici valgono, oltre alle disposizioni
 
-presente legge, le disposizioni della legge federale del 19 giugno 199210 sulla
+della presente legge, le disposizioni della legge federale del 19 giugno 199212 sulla
 protezione dei dati concernenti il trattamento per scopi di ricerca, di pianificazione e
 di statistica.
 2 Il Consiglio federale emana, per la rilevazione dei dati, come pure per il loro trat-
 
 tamento da parte di organi della Confederazione, le disposizioni completive relative
 alla protezione e alla sicurezza dei dati.
+
+12
+
+RS 235.1
+
+7
+
+431.01
 Art. 17
+
+Statistica
 
 Protezione dei dati nei Cantoni
 
@@ -469,7 +475,7 @@ Protezione dei dati nei Cantoni
 capoverso 1 della presente legge e la legislazione cantonale in materia di trattamento
 di dati per scopi impersonali, per quanto la stessa sia conforme a tali articoli. In
 mancanza di tali prescrizioni, si applica il diritto federale.
-2 Se i Cantoni o i Comuni partecipano all'esecuzione di una rilevazione, i Cantoni
+2 Se i Cantoni o i Comuni partecipano all’esecuzione di una rilevazione, i Cantoni
 
 designano un servizio incaricato di provvedere alla protezione dei dati.
 
@@ -482,19 +488,7 @@ Pubblicazioni
 
 forma rispondente ai bisogni degli utenti. I risultati non pubblicati devono essere resi
 accessibili in modo adeguato.
-
-10
-
-RS 235.1
-
-7
-
-431.01
-
-Statistica
-
-2 L'Ufficio federale predispone a questo scopo le attrezzature necessarie; esse sono
-
+2 L’Ufficio federale predispone a questo scopo le attrezzature necessarie; esse sono
 anche a disposizione degli altri produttori di statistiche per la diffusione dei loro risultati.
 3 Fatte salve le pubblicazioni prescritte dalla legge, i risultati che non sono già stati
 
@@ -506,14 +500,13 @@ Art. 19
 
 Altre prestazioni
 
-1 L'Ufficio federale e gli altri produttori di statistiche eseguono elaborazioni statistiche
+1 L'Ufficio federale e gli altri produttori di statistiche eseguono elaborazioni statisti-
 
-particolari per le unità amministrative della Confederazione e, nella misura del
+che particolari per le unità amministrative della Confederazione e, nella misura del
 possibile, per terzi.
 2 I produttori di statistiche della Confederazione possono comunicare dati personali a
 
-servizi statistici e di ricerca federali nonché a terzi, per scopi impersonali, quali ricerca,
-pianificazione o statistica, se:
+servizi statistici e di ricerca federali nonché a terzi, per scopi impersonali, quali ricerca, pianificazione o statistica, se:
 a.
 
 i dati sono anonimizzati, non appena lo permette lo scopo del trattamento;
@@ -535,14 +528,21 @@ delle altre disposizioni relative alla protezione dei dati.
 3 L'Ufficio federale può eseguire lavori di ricerca, di analisi e di consulenza di durata
 
 limitata in rapporto con la statistica federale, a condizione che il mandante se ne assuma i costi o fornisca il personale necessario.
+
+8
+
+Statistica federale – LF
+
 Art. 20
+
+431.01
 
 Utilizzazione da parte di terzi
 
-1 I risultati statistici pubblicati, resi accessibili o trattati a partire da dati della statistica
+1 I risultati statistici pubblicati, resi accessibili o trattati a partire da dati della stati-
 
-federale possono essere utilizzati o riprodotti senza autorizzazione relativa ai diritti
-d'autore, purché rechino l'indicazione della fonte.
+stica federale possono essere utilizzati o riprodotti senza autorizzazione relativa ai
+diritti d'autore, purché rechino l'indicazione della fonte.
 2 Il Consiglio federale può prevedere eccezioni se la loro utilizzazione è a scopo di
 
 lucro.
@@ -550,14 +550,7 @@ Art. 21
 
 Emolumenti
 
-Il Consiglio federale fissa gli emolumenti per le pubblicazioni, le prestazioni di servizi
-e le autorizzazioni.
-
-8
-
-Statistica federale – LF
-
-431.01
+Il Consiglio federale fissa gli emolumenti per le pubblicazioni, le prestazioni di servizi e le autorizzazioni.
 
 Sezione 6: Disposizioni penali
 Art. 22
@@ -565,8 +558,7 @@ Art. 22
 Violazione dell'obbligo d'informazione
 
 Chiunque, in occasione di una rilevazione statistica ordinata in base alla presente
-legge, fornisce intenzionalmente informazioni false o, nonostante diffida, non soddisfa
-l'obbligo d'informazione o non lo soddisfa correttamente, è punito con la multa.
+legge, fornisce intenzionalmente informazioni false o, nonostante diffida, non soddisfa l'obbligo d'informazione o non lo soddisfa correttamente, è punito con la multa.
 Art. 23
 
 Violazione del segreto statistico
@@ -580,14 +572,25 @@ Procedimento penale
 
 1 I Cantoni perseguono e giudicano le violazioni dell'obbligo d'informare, se la rile-
 
-vazione è eseguita da organi cantonali, e le violazioni del segreto statistico commesse
-da organi cantonali.
+vazione è eseguita da organi cantonali, e le violazioni del segreto statistico commesse da organi cantonali.
 2 Il dipartimento competente persegue e giudica le altre infrazioni secondo le norme
 
-di procedura previste dalla legge federale sul diritto penale amministrativo11.
-3 Per il resto sono applicabili le disposizioni generali del Codice penale12 e gli articoli
+di procedura previste dalla legge federale sul diritto penale amministrativo13.
+3 Per il resto sono applicabili le disposizioni generali del Codice penale14 e gli arti-
 
-6 e 7 della legge federale sul diritto penale amministrativo.
+coli 6 e 7 della legge federale sul diritto penale amministrativo.
+
+13
+14
+
+RS 313.0
+RS 311.0
+
+9
+
+431.01
+
+Statistica
 
 Sezione 7: Disposizioni finali
 Art. 25
@@ -602,30 +605,17 @@ Art. 26
 
 Consultazione
 
-Gli ambienti interessati sono consultati prima di emanare le disposizioni d'esecuzione
-e di concludere accordi internazionali.
-
-11
-12
-
-RS 313.0
-RS 311.0
-
-9
-
-431.01
+Gli ambienti interessati sono consultati prima di emanare le disposizioni d'esecuzione e di concludere accordi internazionali.
 Art. 27
-
-Statistica
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l'entrata in vigore.
 
-Data dell'entrata in vigore: 1° agosto 199313
+Data dell'entrata in vigore: 1° agosto 199315
 
-13
+15
 
 10
 
@@ -637,44 +627,44 @@ Statistica federale – LF
 Allegato
 
 Abrogazione e modificazione di atti legislativi
-1. LF del 23 luglio 187014 concernente l'assumere dati statistici officiali
+1. LF del 23 luglio 187016 concernente l’assumere dati statistici officiali
 nella Svizzera
 Abrogata
 
-2. Ris. fed. del 17 settembre 187515 sui quadri statistici delle nascite, dei
+2. Ris. fed. del 17 settembre 187517 sui quadri statistici delle nascite, dei
 decessi, dei matrimoni, dei divorzi e delle dichiarazioni di nullità di
 matrimonio nella Svizzera
 Abrogata
 
-3. LF del 27 giugno 197316 concernente l'esecuzione di una statistica
+3. LF del 27 giugno 197318 concernente l'esecuzione di una statistica
 scolastica
 Abrogata
 
-4. DF del 30 novembre 196417 concernente il censimento periodico della
+4. DF del 30 novembre 196419 concernente il censimento periodico della
 circolazione stradale
 Abrogata
 
-5. DAF del 14 giugno 195418 concernente l'esecuzione periodica di un
+5. DAF del 14 giugno 195420 concernente l'esecuzione periodica di un
 censimento della aziende
 Abrogata
 
-6. DAF del 12 aprile 193319 che istituisce una statistica federale del
+6. DAF del 12 aprile 193321 che istituisce una statistica federale del
 turismo
 Abrogata
 
-14
-15
 16
 17
 18
 19
+20
+21
 
 [CS 4 284]
 [CS 4 287; RU 1985 660]
 [RU 1975 1029]
 [RU 1970 1005]
-[RU 1954 555; RS 313.0 all. n. 26]
-[CS 4 288; RS 313.0 all. n. 27]
+[RU 1954 555, 1974 1857 all. n. 26]
+[CS 4 288; RU 1974 1857 all. n. 27]
 
 11
 
@@ -682,62 +672,62 @@ Abrogata
 
 Statistica
 
-7. LF del 3 febbraio 186020 sul censimento federale della popolazione
+7. LF del 3 febbraio 186022 sul censimento federale della popolazione
 Art. 5
 ...
 
-8. Legge sull'aiuto alle università del 22 marzo 199121 (LAU)
+8. Legge sull'aiuto alle università del 22 marzo 199123 (LAU)
 Art. 17
 Abrogato
 
-9. Legge sulla ricerca del 7 ottobre 198322 (LR)
+9. Legge sulla ricerca del 7 ottobre 198324 (LR)
 Art. 30 cpv. 3
 Abrogato
 
-10. LF del 25 giugno 198223 sulla previdenza professionale per la
+10. LF del 25 giugno 198225 sulla previdenza professionale per la
 vecchiaia, i superstiti e l'invalidità (LPP)
 Art. 89
 Abrogato
 
-11. Legge sull'agricoltura24
+11. Legge sull'agricoltura26
 Art. 32 Marginale
 ...
 Art. 33
 ...
 
-Art. 34-37
-20
-21
 22
 23
 24
+25
+26
 
 12
 
-[CS 4 285, 1988 1912, 1993 2080 all. n. 7. RS 431.112 art. 9]
-RS 414.20
+[CS 4 285, 1988 1912, 1993 2080 all. n. 7. CS 4 285 art. 9]
+[RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565. RU 2000 948 art. 24]
 RS 420.1
 RS 831.40
-[RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I
-921 942 931, 1979 2060, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611, 1992 1986
-art. 36 cpv. 1, 1993 1571, 1994 28, 1995 1837 3517 I 2, 1997 1187 1190, 1998 1822 art.
-15; RS 220 in fine, disp. fin. e trans. tit. X art. 6 n. 7, 211.412.11 art. 92 n. 4, 414.71 all. n.
-2, 616.1 all. n. 25, 814.20 art. 75 n. 5, 817.0 art. 59 n. 3, 832.20 all n. 6. RS 910.1 all. lett.
-c]
+[RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249
+I 921 942 931, 1979 2060, 1982 1676 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991
+362 II 51 857 all. 25 2611, 1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92
+n. 4 1571, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187
+1190, 1998 1822 art. 15; CS 2 193 in fine, disp. fin. e trans. tit. X art. 6 n. 7. RU 1998
+3033 all. lett. c]
 
 Statistica federale – LF
 
 431.01
 
+Art. 34-37
 Abrogati
 Art. 111 penultimo cpv.
 ...
 
-12. LF del 21 giugno 199125 sulla pesca
+12. LF del 21 giugno 199127 sulla pesca
 Art. 11
 ...
 
-13. LF del 20 giugno 198026 su l'osservazione della congiuntura e le
+13. LF del 20 giugno 198028 su l’osservazione della congiuntura e le
 indagini congiunturali
 Titolo
 ...
@@ -748,13 +738,13 @@ Art. 3
 Art. 5-13
 Abrogati
 
-14. LF del 6 ottobre 198927 sul collocamento e il personale a prestito
+14. LF del 6 ottobre 198929 sul collocamento e il personale a prestito
 Art. 36 cpv. 1 e 3
 ...
 
-25
-26
 27
+28
+29
 
 RS 923.0. Le modificazioni elencate qui appresso, sono state inserite nella LF menzionata.
 RS 951.95. Le modificazioni elencate qui appresso, sono state inserite nella LF menzionata.
