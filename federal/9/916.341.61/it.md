@@ -4,8 +4,8 @@ sr: "916.341.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3265_3265_3265"
 title: "Ordinanza del DFE del 7 dicembre 1998 sul pollame"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3265_3265_3265/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3265_3265_3265-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3265_3265_3265/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3265_3265_3265-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul pollame
 
 916.341.61
 
-del 7 dicembre 1998 (Stato 28 dicembre 2000)
+del 7 dicembre 1998 (Stato 24 dicembre 2002)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 23 capoverso 2 dell’ordinanza del 7 dicembre 19981 sul bestiame da
@@ -30,7 +30,7 @@ Proporzione delle parti ritirate
 prestazione all’interno del Paese tra il 15° e il 4° mese precedenti il periodo
 di contingentamento (t netto)
 13 000 t pollame intero + 1,65 × (42 200 t – 13 000 t pollame intero)
-2 Nel 2002, per 0,84 parti di peso di merce indigena può essere importata una parte
+2 Nel 2003, per 0,91 parti di peso di merce indigena può essere importata una parte
 
 di peso di pollame estero.2
 Art. 2
@@ -43,8 +43,8 @@ RU 1998 3265
 1
 RS 916.341
 2
-Nuovo testo giusta il n. I dell’O del DFE del 29 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3552).
+Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4320).
 
 1
 
