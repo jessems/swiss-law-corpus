@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/753"
 title: "Verordnung des VBS vom 4. Dezember 2003 über die Angehörigen des militärischen Flugdienstes (VAmFD)"
 short: "VAmFD"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 512.271.1
 Verordnung des VBS
 über die Angehörigen des militärischen Flugdienstes
-vom 4. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 4. Dezember 2003 (Stand am 21. Dezember 2004)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -107,16 +107,8 @@ Trainingsunterbruch
 
 1 Das Training unterbrechen dürfen:
 
-a.
-
-Milizmilitärpiloten auf Jets oder Helikoptern während höchstens acht
-Kalenderwochen;
-
-b.
-
-Milizmilitärpiloten auf Propellerflugzeugen während höchstens zwölf
-Kalenderwochen;
-
+a.4 Milizmilitärpiloten auf Jets oder Helikoptern während höchstens vier Kalenderwochen;
+b.5 Milizmilitärpiloten auf Propellerflugzeugen während höchstens acht Kalenderwochen;
 c.
 
 Milizbordoperateure während höchstens acht Kalenderwochen;
@@ -137,21 +129,27 @@ Fliegermedizinische Tauglichkeitsuntersuchung
 
 1 Die Gültigkeitsdauer des ärztlichen Tauglichkeitsattests beträgt:
 
-2
-
 a.
+
+4
+5
+
+2
 
 für Militärpiloten und Fallschirmaufklärer bis zum 40. Altersjahr zwölf, ab
 dem 41. Altersjahr sechs Monate;
 
-b.
-
-für Bordoperateure, Berufs-FLIR-Operateure, Berufsbordfotografen und
-Drohnenoperateure zwölf Monate.
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
 
 Angehörige des militärischen Flugdienstes
 
+b.
+
 512.271.1
+
+für Bordoperateure, Berufs-FLIR-Operateure, Berufsbordfotografen und
+Drohnenoperateure zwölf Monate.
 
 2 In besonderen Fällen kann das Fliegerärztliche Institut (FAI) eine kürzere Gültig-
 
@@ -207,8 +205,6 @@ Kürzung der Entschädigung
 1 Wer die für seine Kategorie vorgeschriebenen Dienstleistungen, Pflichtübungen
 
 oder Trainings aus eigenem Verschulden nicht vollständig absolviert, hat die Differenz zwischen der erhaltenen Entschädigung und derjenigen für die nächsttiefere
-Kategorie nach Anhang der MFV zurückzuerstatten. In die Kategorie C eingestufte
-Personen haben die Hälfte der erhaltenen Entschädigung zurückzubezahlen.
 
 3
 
@@ -216,6 +212,8 @@ Personen haben die Hälfte der erhaltenen Entschädigung zurückzubezahlen.
 
 Ausbildung
 
+Kategorie nach Anhang der MFV zurückzuerstatten. In die Kategorie C eingestufte
+Personen haben die Hälfte der erhaltenen Entschädigung zurückzubezahlen.
 2 Wird
 
 der zulässige Trainingsunterbruch unentschuldigt oder ohne genügende
@@ -284,17 +282,18 @@ Entschädigung bei Einstellung aus anderen Gründen
 
 Gründen als Krankheit, Unfall, Mutterschaftsurlaub oder Auslandurlaub im Flugoder Fallschirmsprungdienst eingestellt werden, wird die Entschädigung vorläufig
 nicht ausbezahlt.
-2 Die
-
-Entschädigung wird rückwirkend ausbezahlt, wenn die Betroffenen ohne
-eigenes Verschulden im Flug- oder Fallschirmsprungdienst eingestellt worden sind
-und erneut zu diesem zugelassen werden.
 
 4
 
 Angehörige des militärischen Flugdienstes
 
 512.271.1
+
+2 Die
+
+Entschädigung wird rückwirkend ausbezahlt, wenn die Betroffenen ohne
+eigenes Verschulden im Flug- oder Fallschirmsprungdienst eingestellt worden sind
+und erneut zu diesem zugelassen werden.
 
 3 Die Entschädigung für die Zeit der Einstellung kann gekürzt oder gestrichen wer-
 
@@ -347,6 +346,12 @@ b.
 
 den praktischen Dienst als Leutnant bestanden hat;
 
+5
+
+512.271.1
+
+Ausbildung
+
 c.
 
 eine sehr gute Qualifikation aus den bisherigen Militärdienstleistungen
@@ -355,11 +360,6 @@ besitzt;
 d.
 
 Kenntnisse in einer zweiten Landessprache und gute Englischkenntnisse hat;
-5
-
-512.271.1
-
-Ausbildung
 
 e.
 
@@ -372,7 +372,7 @@ das Höchstalter von 26 Jahren nicht überschritten hat;
 g.
 
 die fliegerische Ausbildung nach Artikel 103a des Luftfahrtgesetzes vom
-21. Dezember 19484 bestanden hat oder über eine abgeschlossene private
+21. Dezember 19486 bestanden hat oder über eine abgeschlossene private
 Flugausbildung verfügt;
 
 h.
@@ -411,7 +411,7 @@ Ernennung zum Berufsmilitärpiloten
 
 Das VBS ernennt die Berufsmilitärpiloten auf Antrag der Luftwaffe.
 
-4
+6
 
 6
 
@@ -422,7 +422,7 @@ SR 748.0
 Angehörige des militärischen Flugdienstes
 
 2. Abschnitt: Trainingsordnung für Milizpiloten
-Art. 19
+Art. 197
 
 Einstufung und Dienstleistungen in der Kategorie A
 
@@ -448,9 +448,8 @@ Helikopterpiloten der
 Lufttransportstaffeln
 Kommandanten der Zielflug-, der Ausbildungs- und
 der Instrumentenflugstaffel
-Durch die Luftwaffe
-bezeichnete EKF-Piloten
-der Ausbildungsstaffel
+Flächenflugzeugpiloten der
+Lufttransportstaffeln
 
 8
 
@@ -466,26 +465,33 @@ jedoch höchstens 12 Tage
 
 50
 
-8
+nach Bedarf,
+jedoch höchstens 12 Tage
 
-50
+30
 
 A/2
 A/3
 A/4
-
 *
 
-Für Super-Puma-Piloten werden die Simulatorstunden angerechnet; sie müssen jedoch
-mindestens zehn Flugstunden auf dem Super Puma absolvieren.
+Für Super-Puma-Piloten werden die Simulatorstunden angerechnet. Die Luftwaffe legt
+die jährlich anrechenbare Anzahl Simulatorstunden fest.
 
-Art. 20
+Art. 208
 
 Einstufung und Dienstleistungen in der Kategorie B
 
 Für die Einstufung und die jährlichen Dienstleistungen in der Kategorie B gilt folgende Regelung:
 Unter
 kategorie
+
+…
+B/2
+B/3
+B/4
+
+Art. 21
 
 Funktion
 
@@ -496,13 +502,9 @@ Training
 Minimale
 Flugstunden
 
-B/1
-
-Flächenflugzeugpiloten
-der Lufttransportstaffeln
 Piloten der Zielflug- und
 der Instrumentenflugstaffel
-Übrige Piloten der
+Piloten der
 Ausbildungsstaffel
 DO-27-Piloten
 
@@ -512,16 +514,6 @@ nach Bedarf,
 jedoch höchstens 12 Tage
 nach Bedarf,
 jedoch höchstens 12 Tage
-nach Bedarf,
-jedoch höchstens 12 Tage
-
-30
-
-B/2
-B/3
-B/4
-
-Art. 21
 
 20
 20
@@ -530,6 +522,12 @@ Art. 21
 Zuständigkeit
 
 Die Luftwaffe nimmt Änderungen der Einstufung auf Jahresbeginn vor.
+
+7
+8
+
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
 
 7
 
@@ -544,24 +542,27 @@ Die Luftwaffe kann durch Weisung die Anzahl der Flugstunden nach den Artikeln 19
 militärischen Bedürfnisse und der Ausbildungsstand zulassen oder erfordern.
 
 3. Abschnitt: Ausscheiden der Milizmilitärpiloten
-Art. 23
-1 Milizmilitärpiloten der Kategorien A/1, A/4 und B/3 scheiden spätestens auf Ende
+Art. 239
+1 Milizmilitärpiloten der Kategorien A/1 und B/3 scheiden spätestens auf Ende des
 
-des Kalenderjahres, in dem sie das 42. Altersjahr vollenden, aus dem Flugdienst aus.
-2 Milizmilitärpiloten der Kategorien A/2, A/3, B/1 und B/2 scheiden spätestens auf
+Kalenderjahres, in dem sie das 42. Altersjahr vollenden, aus dem Flugdienst aus.
+2 Milizmilitärpiloten der Kategorien A/2 und A/4 scheiden spätestens auf Ende des
 
-Ende des Kalenderjahres, in dem sie das 45. Altersjahr vollenden, aus dem Flugdienst aus.
-3 Milizmilitärpiloten der Kategorie B/4 scheiden spätestens auf Ende des Kalender-
+Kalenderjahres, in dem sie das 45. Altersjahr vollenden, aus dem Flugdienst aus.
+3 Milizmilitärpiloten der Kategorien A/3, und B/2 scheiden spätestens auf Ende des
+
+Kalenderjahres, in dem sie das 48. Altersjahr vollenden, aus dem Flugdienst aus.
+4 Milizmilitärpiloten der Kategorie B/4 scheiden spätestens auf Ende des Kalender-
 
 jahres, in dem sie das 50. Altersjahr vollenden, aus dem Flugdienst aus.
 
 4. Abschnitt:
 Einsatz von Piloten und Pilotinnen ohne Militärpilotenbrevet
 Art. 24
-1 Die Luftwaffe kann zur Ausbildung von Militärpiloten und zu Einsätzen auf Mili-
+1 Die Luftwaffe kann für Flüge des Lufttransportdienstes des Bundes (LTDB) sowie
 
-tärluftfahrzeugen ausnahmsweise Piloten und Pilotinnen ohne Militärpilotenbrevet
-beiziehen. Ausgenommen sind Einsätze auf Kampfflugzeugen.
+ausnahmsweise zur Ausbildung von Militärpiloten und zu Einsätzen auf Militärluftfahrzeugen Piloten und Pilotinnen ohne Militärbrevet beiziehen. Ausgenommen sind
+Einsätze auf Kampfflugzeugen.10
 2 Das VBS entscheidet auf Antrag der Luftwaffe über die dienstrechtlichen Belange
 
 dieser Piloten und Pilotinnen.
@@ -575,12 +576,21 @@ Zulassung
 
 1 Zur Ausbildung zum Milizbordoperateur kann zugelassen werden, wer:
 
-8
-
 a.
+
+9
+10
+
+8
 
 eine Sekundarschule oder gleichwertige Schule und eine Berufslehre oder
 eine Mittelschule abgeschlossen hat;
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
+Fassung gemäss Ziff. I der V des VBS vom 3. Dez. 2004 (AS 2004 5045).
+
+Angehörige des militärischen Flugdienstes
+
+512.271.1
 
 b.
 
@@ -594,8 +604,6 @@ d.
 
 Kenntnisse in einer zweiten Landessprache und gute Englischkenntnisse hat;
 
-Angehörige des militärischen Flugdienstes
-
 e.
 
 eine fachtechnische Eignungsprüfung bestanden hat;
@@ -603,8 +611,6 @@ eine fachtechnische Eignungsprüfung bestanden hat;
 f.
 
 einen untadeligen Leumund besitzt;
-
-512.271.1
 
 g.
 
@@ -671,16 +677,16 @@ e.
 
 in einer höchstens drei Tage dauernden Berufseignungsabklärung als geeignet befunden worden ist.
 
-2 Der Chef der Armee kann in begründeten Ausnahmefällen und bei ausgewiesenem
-
-Bedarf des Arbeitgebers andere Voraussetzungen im Sinne von Absatz 1 Buchstabe a oder b anerkennen.
-
 9
 
 512.271.1
-Art. 30
 
 Ausbildung
+
+2 Der Chef der Armee kann in begründeten Ausnahmefällen und bei ausgewiesenem
+
+Bedarf des Arbeitgebers andere Voraussetzungen im Sinne von Absatz 1 Buchstabe a oder b anerkennen.
+Art. 30
 
 Ausbildung
 
@@ -841,7 +847,7 @@ Ausbildung
 d.
 
 die fliegerische Ausbildung nach Artikel 103a des Luftfahrtgesetzes vom
-21. Dezember 19485 bestanden oder eine private Fallschirmsprungausbildung abgeschlossen hat und einen gültigen Ausweis des Aero-Clubs der
+21. Dezember 194811 bestanden oder eine private Fallschirmsprungausbildung abgeschlossen hat und einen gültigen Ausweis des Aero-Clubs der
 Schweiz besitzt; und
 
 e.
@@ -912,7 +918,7 @@ Training
 
 und ihr sportliches Leistungsvermögen auf hohem Niveau aufrechterhalten.
 
-5
+11
 
 12
 
@@ -1129,16 +1135,16 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-6
-7
+12
+13
 
 a.
 
-Verordnung des VBS vom 19. Mai 20036 über die Militärpiloten und Militärpilotinnen (VMP);
+Verordnung des VBS vom 19. Mai 200312 über die Militärpiloten und Militärpilotinnen (VMP);
 
 b.
 
-Verordnung des VBS vom 19. Mai 20037 über die Bordoperateure, die
+Verordnung des VBS vom 19. Mai 200313 über die Bordoperateure, die
 Berufs-FLIR-Operateure sowie die Berufsbordfotografen und Berufsbordfotografinnen (VBF);
 
 [AS 2003 1315]
@@ -1152,12 +1158,12 @@ Ausbildung
 
 c.
 
-Verordnung des VBS vom 19. Mai 20038 über die Fallschirmaufklärer
+Verordnung des VBS vom 19. Mai 200314 über die Fallschirmaufklärer
 (VFA);
 
 d.
 
-Verordnung des VBS vom 29. Juni 20009 über die Drohnenoperateure und
+Verordnung des VBS vom 29. Juni 200015 über die Drohnenoperateure und
 Drohnenoperateurinnen.
 
 Art. 52
@@ -1167,27 +1173,26 @@ Art. 52
 1 Kandidaten und Kandidatinnen, die im Jahr 2003 Kurse der Fliegerischen Vor-
 
 schulung absolviert haben, werden nach der Militärpilotenverordnung vom
-8. Dezember 1994 in der Fassung vom 25. Februar 199810 zugelassen.
+8. Dezember 1994 in der Fassung vom 25. Februar 199816 zugelassen.
 2 Als Höchstalter der Kategorie B/2 (Art. 20) gilt bis Ende 2004 das 50. Altersjahr.
 3 Für in die Fallschirmaufklärerkompanie eingeteilte Gefreite und Soldaten gilt bis
 
 zur Erfüllung der Militärdienstpflicht die Trainingsordnung der Verordnung vom
-19. Mai 200311 über die Fallschirmaufklärer (Art. 4–11).
+19. Mai 200317 über die Fallschirmaufklärer (Art. 4–11).
 Art. 53
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-8
-9
-10
-11
+14
+15
+16
+17
 
 16
 
 [AS 2003 1328]
-
 [AS 2000 1747]
 [AS 1995 490, 1998 959. AS 2003 1315 Art. 18]
 [AS 2003 1328]
