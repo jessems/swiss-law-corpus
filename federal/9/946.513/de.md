@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-de-pdf-a.pdf"
+version: "2004-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040608/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 1. Juni 2004)
+vom 23. Oktober 1998 (Stand am 8. Juni 2004)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -292,6 +292,7 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 Schaffhausen
+Appenzell Ausserrhoden
 Appenzell Innerrhoden
 St. Gallen
 Graubünden
@@ -318,6 +319,7 @@ Jura
 07.06.2000
 26.06.2001
 03.04.2001
+10.02.2004
 28.02.2000
 11.01.2001
 23.05.2000
@@ -344,17 +346,18 @@ Jura
 04.02.2003
 04.02.2003
 04.02.2003
+08.06.20047
 04.02.2003
 04.02.2003
 04.02.2003
 04.02.2003
-08.04.20037
+08.04.20038
 04.02.2003
-01.06.20048
-28.10.20039
-08.04.200310
+01.06.20049
+28.10.200310
+08.04.200311
 04.02.2003
-04.11.200311
+04.11.200312
 
 6
 7
@@ -362,8 +365,10 @@ Jura
 9
 10
 11
+12
 
 AS 2003 786 1270
+AS 2004 2765
 AS 2003 625
 AS 2004 2733
 AS 2003 3773
