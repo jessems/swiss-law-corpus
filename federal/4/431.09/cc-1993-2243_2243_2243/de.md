@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243"
 title: "Verordnung vom 30. Juni 1993 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2243_2243_2243-20000201-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2243_2243_2243/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2243_2243_2243-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von Verwaltungseinheiten des Bundes
 
 431.09
 
-vom 30. Juni 1993 (Stand am 21. März 2000)
+vom 30. Juni 1993 (Stand am 27. Juni 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 21 des Bundesstatistikgesetzes vom 9. Oktober 19921 (Gesetz),
@@ -49,7 +49,9 @@ Bewilligungen.
 
 2 Für die Abgabe von Personendaten nach Artikel 19 Absatz 2 des Gesetzes sowie
 
-von Daten aus dem Betriebs- und Unternehmensregister des Bundesamtes für Statistik gelten die Bestimmungen dieser Verordnung.
+von Daten aus dem Betriebs- und Unternehmensregister oder dem eidgenössischen
+Gebäude- und Wohnungsregister des Bundesamtes für Statistik gelten die
+Bestimmungen dieser Verordnung.2
 Art. 2
 
 Spezielle Regelungen
@@ -68,14 +70,12 @@ Art. 3
 Dienstleistungen
 
 Als Dienstleistungen im Sinne dieser Verordnung gelten:
-a.
-
-Veröffentlichungen, d. h. öffentlich zugängliche statistische Ergebnisse und
-Grundlagen in Papierform (Publikationen, Karten usw.), auf Mikrofichen,
-
 AS 1993 2243
 1
 SR 431.01
+2
+Fassung gemäss Art. 18 der V vom 31. Mai 2000 über das eidgenössische Gebäude- und
+Wohnungsregister, in Kraft seit 1. Juli 2000 (SR 431.841).
 
 1
 
@@ -83,7 +83,12 @@ SR 431.01
 
 Statistik
 
+a.
+
+Veröffentlichungen, d. h. öffentlich zugängliche statistische Ergebnisse und
+Grundlagen in Papierform (Publikationen, Karten usw.), auf Mikrofichen,
 auf maschinell lesbaren Datenträgern sowie im telefonischen und onlineVerkehr;
+
 b.
 
 die Abgabe von nicht oder nicht in der benötigten Form veröffentlichten,
@@ -136,20 +141,20 @@ heiten, die die jeweiligen Dienstleistungen erbracht haben.
 
 Auslagen voraussichtlich 500 Franken übersteigen, unterrichten die Verwaltungseinheiten die Gebührenpflichtigen vorgängig; die Anforderung der Dienstleistungen hat
 in diesem Fall schriftlich zu erfolgen.
-Art. 9
-
-Vorschuss
-
-Die Verwaltungseinheiten können von den Gebührenpflichtigen in begründeten
-Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände) einen angemessenen Vorschuss verlangen.
 
 2
 
 Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes
 
-Art. 10
+Art. 9
 
 431.09
+
+Vorschuss
+
+Die Verwaltungseinheiten können von den Gebührenpflichtigen in begründeten
+Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände) einen angemessenen Vorschuss verlangen.
+Art. 10
 
 Gebührenverfügung; Rechtsmittel
 
@@ -191,7 +196,7 @@ Veröffentlichungen
 
 1 Die Verwaltungseinheiten legen die Verkaufspreise für Publikationen und Mikro-
 
-fichen nach der Gebührenverordnung EDMZ vom 21. Dezember 19942 fest.3
+fichen nach der Gebührenverordnung EDMZ vom 21. Dezember 19943 fest.4
 2 Für Karten und grafische Darstellungen gelten die Gebühren gemäss Anhang 1.
 3 Für Veröffentlichungen auf maschinell lesbaren Datenträgern werden mindestens
 
@@ -199,17 +204,9 @@ die Herstellungskosten verrechnet. Unter Berücksichtigung des im Verhältnis zu
 4 Automatisierte telefonische statistische Informationsdienste (Alibiphone, Audiotex
 
 usw.) können über besondere Nummern und zu gegenüber den Normaltarifen erhöhten Ansätzen betrieben werden.
-5 Im online-Verkehr gelten je nach Angebotsart unterschiedliche Gebührenregelun-
-
-gen:
-a.
-
-2
 3
+4
 
-Bei Datenbanken und Mailboxen, die von den Verwaltungseinheiten direkt
-angeboten werden, können sich die Gesamtgebühren aus einer Grundgebühr
-sowie aus Gebühren für die bezogenen Leistungen berechnen (Anhang 1);
 SR 172.041.11
 Fassung gemäss Anhang 1 Ziff. 3 der Gebührenverordnung EDMZ vom 21. Dez. 1994
 (SR 172.041.11).
@@ -218,13 +215,23 @@ Fassung gemäss Anhang 1 Ziff. 3 der Gebührenverordnung EDMZ vom 21. Dez. 1994
 
 431.09
 
+Statistik
+
+5 Im online-Verkehr gelten je nach Angebotsart unterschiedliche Gebührenregelun-
+
+gen:
+a.
+
+Bei Datenbanken und Mailboxen, die von den Verwaltungseinheiten direkt
+angeboten werden, können sich die Gesamtgebühren aus einer Grundgebühr
+sowie aus Gebühren für die bezogenen Leistungen berechnen (Anhang 1);
+
 b.
+
+Erfolgen Veröffentlichungen über online-Systeme, die von den Verwaltungseinheiten unabhängig sind, so gelten nach Artikel 2 Absatz 2 spezielle Gebührenregelungen.
 
 Art. 14
 
-Statistik
-
-Erfolgen Veröffentlichungen über online-Systeme, die von den Verwaltungseinheiten unabhängig sind, so gelten nach Artikel 2 Absatz 2 spezielle Gebührenregelungen.
 Abgabe von Ergebnissen und besondere Auswertungen
 
 Die Gebühren für die Abgabe von nicht oder nicht in der benötigten Form veröffentlichten, aber bereitgestellten Ergebnissen und für die Durchführung von besonderen
@@ -262,6 +269,9 @@ Art. 17
 Gebührenfreiheit
 
 Gebührenfrei sind:
+
+4
+
 a.
 
 Einsichtnahme in Unterlagen bei Dokumentationsstellen der Verwaltungseinheiten;
@@ -271,20 +281,17 @@ b.
 Dienstleistungen zu PR- und Werbezwecken, wobei für die Abgabe grösserer
 Mengen eine Schutzgebühr vorbehalten bleibt (Anhang 1).
 
+Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes
+
 Art. 18
+
+431.09
 
 Gebührenermässigung
 
 1 Bei wiederkehrendem Bezug von Veröffentlichungen (Publikationen, Mikrofichen
 
 sowie maschinell lesbaren Datenträgern), von abgegebenen Ergebnissen sowie besonderen Auswertungen können gegenüber dem Einzelbezug günstigere Abonnementsgebühren festgelegt werden (Anhang 2).
-
-4
-
-Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes
-
-431.09
-
 2 Bei
 
 Veröffentlichungen (Publikationen, Mikrofichen sowie maschinell lesbaren
@@ -325,7 +332,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. März 19864 über die Gebühren für Dienstleistungen des
+Die Verordnung vom 17. März 19865 über die Gebühren für Dienstleistungen des
 Bundesamtes für Statistik wird aufgehoben.
 Art. 22
 
@@ -333,7 +340,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-4
+5
 
 [AS 1986 565]
 
@@ -343,7 +350,7 @@ Diese Verordnung tritt am 1. August 1993 in Kraft.
 
 Statistik
 
-Anhang 15
+Anhang 16
 (Art. 1 Abs. 1, 5, 13 Abs. 2 und 5 Bst. a, 14, 17 Bst. b sowie 18 Abs. 3)
 
 Ansätze für Gebühren und Auslagen
@@ -369,7 +376,7 @@ Position
 22
 25
 
-5
+6
 
 6
 
@@ -559,7 +566,7 @@ Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes
 
 431.09
 
-Anhang 26
+Anhang 27
 (Art. 1 Abs. 1, 18 Abs. 1 und 2 sowie 19 Abs. 1)
 
 Gebührenermässigungen und -befreiungen
@@ -571,7 +578,7 @@ Position
 102
 a
 
-6
+7
 
 Vergünstigungen auf Positionen
 (siehe Anhang 1)
