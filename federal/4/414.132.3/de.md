@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20041018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20041018-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -495,35 +495,32 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 zur Eidgenössischen Technischen Hochschule Lausanne
 In Artikel 9 Absätze 1, 3 und 4, Artikel 10 Absatz 2, Artikel 16 Absatz 2 und Artikel
 26 Absatz 1 wird der Ausdruck «Vizepräsident bzw. Vizepräsidentin für Lehre»
-durch «Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten»
-ersetzt.
+durch «...» ersetzt.
 
 2. Verordnung vom 26. Januar 19986 über das Doktorat
 an der Eidgenössischen Technischen Hochschule Lausanne
-In Artikel 4 Absatz 1 Buchstabe a wird der Ausdruck «Diplom» durch «Diplom oder
-Master» ersetzt.
-In Artikel 4 Absatz 1 Buchstabe c wird der Ausdruck «ETH-Diplom» durch «Master
-ETH» ersetzt.
-In Artikel 6 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «Diplom oder Master
-ETH» ersetzt.
+In Artikel 4 Absatz 1 Buchstabe a wird der Ausdruck «Diplom» durch «...» ersetzt.
+In Artikel 4 Absatz 1 Buchstabe c wird der Ausdruck «ETH-Diplom» durch «...»
+ersetzt.
+In Artikel 6 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «...» ersetzt.
 In Artikel 1 Absatz 2, Artikel 5 Absatz 2, Artikel 6 Absätze 2, 3 und 4, Artikel 8
 Absatz 2, Artikel 10 Absätze 1 und 2, Artikel 12 Absatz 1, Artikel 13 Absatz 2, Artikel 14, Artikel 15 Absatz 4, Artikel 16 Absatz 1, Artikel 17 und Artikel 18 Absatz 3
-wird der Ausdruck «Vizepräsident bzw. Vizepräsidentin für Lehre» durch «Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten» ersetzt.
+wird der Ausdruck «Vizepräsident bzw. Vizepräsidentin für Lehre» durch «...»
+ersetzt.
 
 3. Verordnung vom 13. Dezember 19997 über die
 Nachdiplomausbildung an der Eidgenössischen Technischen
 Hochschule Lausanne
-In Artikel 7 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «Diplom oder Master
-ETH» ersetzt.
+In Artikel 7 Absatz 1 wird der Ausdruck «ETH-Diplom» durch «...» ersetzt.
 In Artikel 4 Absätze 1 und 2 wird der Ausdruck «Vizepräsident oder Vizepräsidentin
-für den Bereich Lehre» durch «Vizepräsident oder Vizepräsidentin für akademische
-Angelegenheiten» ersetzt.
+für den Bereich Lehre» durch «...» ersetzt.
+
 5
 6
 7
 
 8
 
-SR 414.110.422.3
-SR 414.133.2
-SR 414.134.2
+SR 414.110.422.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 414.133.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 414.134.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
