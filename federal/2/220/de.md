@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010101-de-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Schweizerischen Zivilgesetzbuches
 
 220
 
-vom 30. März 1911 (Stand am 3. Oktober 2000)
+vom 30. März 1911 (Stand am 24. April 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und
@@ -36,21 +36,20 @@ I. Übereinstimmende Willensäusserung
 
 1 Zum Abschlusse eines Vertrages ist die übereinstimmende gegensei-
 
+tige Willensäusserung der Parteien erforderlich.
+2 Sie kann eine ausdrückliche oder stillschweigende sein.
+
+Art. 2
 2. Betreffende
 Nebenpunkte
 
 1 Haben sich die Parteien über alle wesentlichen Punkte geeinigt, so
 
-tige Willensäusserung der Parteien erforderlich.
-2 Sie kann eine ausdrückliche oder stillschweigende sein.
-
-Art. 2
 wird vermutet, dass der Vorbehalt von Nebenpunkten die Verbindlichkeit des Vertrages nicht hindern solle.
 2 Kommt
 
 über die vorbehaltenen Nebenpunkte eine Vereinbarung
 nicht zustande, so hat der Richter über diese nach der Natur des Geschäftes zu entscheiden.
-
 3 Vorbehalten bleiben die Bestimmungen über die Form der Verträge.
 
 Art. 3
@@ -119,9 +118,9 @@ Sachen
 2 Der Empfänger ist nicht verpflichtet, die Sache zurückzusenden oder
 
 aufzubewahren.
-3 Ist eine unbestellte Sache offensichtlich irrtümlich zugesandt worden,
+3 Ist eine unbestellte Sache offensichtlich irrtümlich zugesandt wor-
 
-so muss der Empfänger den Absender benachrichtigen.
+den, so muss der Empfänger den Absender benachrichtigen.
 
 2
 
@@ -191,9 +190,9 @@ I. Erfordernis
 und Bedeutung
 im allgemeinen
 
-1 Verträge
+1 Verträge bedürfen
 
-bedürfen zu ihrer Gültigkeit nur dann einer besonderen
+zu ihrer Gültigkeit nur dann einer besonderen
 Form, wenn das Gesetz eine solche vorschreibt.
 
 2 Ist über Bedeutung und Wirkung einer gesetzlich vorgeschriebenen
@@ -255,7 +254,9 @@ Form
 Art. 16
 die Anwendung einer solchen vorbehalten worden, so wird vermutet,
 dass die Parteien vor Erfüllung der Form nicht verpflichtet sein wollen.
-2 Geht eine solche Abrede auf schriftliche Form ohne nähere Bezeichnung, so gelten für deren Erfüllung die Erfordernisse der gesetzlich
+2 Geht eine solche Abrede auf schriftliche Form ohne nähere Bezeich-
+
+nung, so gelten für deren Erfüllung die Erfordernisse der gesetzlich
 vorgeschriebenen Schriftlichkeit.
 
 4
@@ -303,7 +304,6 @@ sind nur zulässig, wo das Gesetz nicht eine unabänderliche Vorschrift
 aufstellt oder die Abweichung nicht einen Verstoss gegen die öffentliche Ordnung, gegen die guten Sitten oder gegen das Recht der Persönlichkeit in sich schliesst.
 Art. 20
 oder gegen die guten Sitten verstösst, ist nichtig.
-
 2 Betrifft aber der Mangel bloss einzelne Teile des Vertrages, so sind
 
 nur diese nichtig, sobald nicht anzunehmen ist, dass er ohne den nichtigen Teil überhaupt nicht geschlossen worden wäre.
@@ -315,16 +315,14 @@ III. Übervorteilung
 Gegenleistung durch einen Vertrag begründet, dessen Abschluss von
 dem einen Teil durch Ausbeutung der Notlage, der Unerfahrenheit
 oder des Leichtsinns des andern herbeigeführt worden ist, so kann der
-Verletzte innerhalb Jahresfrist erklären, dass er den Vertrag nicht
-halte, und das schon Geleistete zurückverlangen.
+Verletzte innerhalb Jahresfrist erklären, dass er den Vertrag nicht halte, und das schon Geleistete zurückverlangen.
 2 Die Jahresfrist beginnt mit dem Abschluss des Vertrages.
 
 Art. 22
 IV. Vorvertrag
 
-1 Durch Vertrag kann die Verpflichtung zum Abschluss eines künfti-
+1 Durch Vertrag kann die Verpflichtung zum Abschluss eines künftigen Vertrages begründet werden.
 
-gen Vertrages begründet werden.
 5
 
 220
@@ -460,9 +458,9 @@ des Mangels
 durch Genehmigung des
 Vertrages
 
-1 Wenn
+1 Wenn der durch Irrtum, Täuschung oder Furcht
 
-der durch Irrtum, Täuschung oder Furcht beeinflusste Teil
+beeinflusste Teil
 binnen Jahresfrist weder dem anderen eröffnet, dass er den Vertrag
 nicht halte, noch eine schon erfolgte Leistung zurückfordert, so gilt der
 Vertrag als genehmigt.
@@ -474,6 +472,7 @@ Vertrag als genehmigt.
 Obligationenrecht
 
 2 Die Frist beginnt in den Fällen des Irrtums und der Täuschung mit
+
 der Entdeckung, in den Fällen der Furcht mit deren Beseitigung.
 3 Die Genehmigung eines wegen Täuschung oder Furcht unverbindli-
 
@@ -507,6 +506,7 @@ vorzunehmen, aus Verhältnissen des öffentlichen Rechtes hervorgeht,
 ist sie nach den Vorschriften des öffentlichen Rechtes des Bundes und
 der Kantone zu beurteilen.
 2 Ist die Ermächtigung durch Rechtsgeschäft eingeräumt, so beurteilt
+
 sich ihr Umfang nach dessen Inhalt.
 3 Wird die Ermächtigung vom Vollmachtgeber einem Dritten mitge-
 
@@ -518,9 +518,9 @@ von Rechtsgeschäft
 a. Beschränkung
 und Widerruf
 
-1 Eine
+1 Eine durch Rechtsgeschäft erteilte Ermächtigung kann
 
-durch Rechtsgeschäft erteilte Ermächtigung kann vom Vollmachtgeber jederzeit beschränkt oder widerrufen werden, unbeschadet
+vom Vollmachtgeber jederzeit beschränkt oder widerrufen werden, unbeschadet
 der Rechte, die sich aus einem unter den Beteiligten bestehenden anderen Rechtsverhältnis, wie Einzelarbeitsvertrag, Gesellschaftsvertrag,
 Auftrag, ergeben können.3
 
@@ -573,7 +573,6 @@ er von dem Vollmachtgeber oder seinen Rechtsnachfolgern
 hierzu nicht angehalten, so sind diese den gutgläubigen Dritten für den
 Schaden verantwortlich.
 Art. 37
-
 d. Zeitpunkt der
 Wirkung des
 Erlöschens der
@@ -583,8 +582,8 @@ Vollmacht
 
 bekannt geworden ist, berechtigt und verpflichtet er den Vollmachtgeber oder dessen Rechtsnachfolger, wie wenn die Vollmacht noch bestehen würde.
 2 Ausgenommen sind die Fälle, in denen der Dritte vom Erlöschen der
-
 Vollmacht Kenntnis hatte.
+
 Art. 38
 II. Ohne
 Ermächtigung
@@ -646,12 +645,10 @@ b.
 die Leistung des Kunden 100 Franken übersteigt.
 
 2 Die Bestimmungen gelten nicht für Versicherungsverträge.
-3 Bei
+3 Bei wesentlicher Veränderung der Kaufkraft des Geldes passt der
 
-wesentlicher Veränderung der Kaufkraft des Geldes passt der
 Bundesrat den in Absatz 1 Buchstabe b genannten Betrag entsprechend an.
 Art. 40b5
-
 II. Grundsatz
 
 Der Kunde kann seinen Antrag zum Vertragsabschluss oder seine Annahmeerklärung widerrufen, wenn ihm das Angebot gemacht wurde:
@@ -717,9 +714,9 @@ V. Widerruf
 Frist
 
 1 Der Kunde muss dem Anbieter den Widerruf schriftlich erklären.
-2 Die Widerrufsfrist beträgt sieben Tage und beginnt, sobald der
-Kunde:
+2 Die Widerrufsfrist beträgt sieben Tage und beginnt, sobald der Kun-
 
+de:
 a.
 
 den Vertrag beantragt oder angenommen hat; und
@@ -728,14 +725,12 @@ b.
 
 von den Angaben nach Artikel 40d Kenntnis erhalten hat.
 
-3 Der Beweis des Zeitpunkts,
+3 Der Beweis des Zeitpunkts, in dem der Kunde von den Angaben
 
-in dem der Kunde von den Angaben
 nach Artikel 40d Kenntnis erhalten hat, obliegt dem Anbieter.
-
 4 Die Frist ist eingehalten, wenn die Widerrufserklärung am siebenten
-Tag der Post übergeben wird.
 
+Tag der Post übergeben wird.
 Art. 40f10
 2. Folgen
 
@@ -771,12 +766,10 @@ Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 (AS
 
 Obligationenrecht
 
-3 Hat
+3 Hat der Anbieter eine Dienstleistung erbracht, so muss ihm der Kun-
 
-der Anbieter eine Dienstleistung erbracht, so muss ihm der
-Kunde Auslagen und Verwendungen nach den Bestimmungen über
-den Auftrag (Art. 402) ersetzen.
-
+de Auslagen und Verwendungen nach den Bestimmungen über den
+Auftrag (Art. 402) ersetzen.
 4 Der Kunde schuldet dem Anbieter keine weitere Entschädigung.
 
 Zweiter Abschnitt:
@@ -798,9 +791,9 @@ des Schadens
 
 1 Wer Schadenersatz beansprucht, hat den Schaden zu beweisen.
 2 Der nicht ziffernmässig nachweisbare Schaden ist nach Ermessen des
+
 Richters mit Rücksicht auf den gewöhnlichen Lauf der Dinge und auf
 die vom Geschädigten getroffenen Massnahmen abzuschätzen.
-
 Art. 43
 III. Bestimmung
 des Ersatzes
@@ -852,11 +845,13 @@ b. Schadenersatz 1 Körperverletzung gibt dem Verletzten Anspruch auf Ersatz der
 
 weiser Arbeitsunfähigkeit, unter Berücksichtigung der Erschwerung
 des wirtschaftlichen Fortkommens.
-2 Sind im Zeitpunkte der Urteilsfällung die Folgen der Verletzung
+2 Sind
+
+im Zeitpunkte der Urteilsfällung die Folgen der Verletzung
 nicht mit hinreichender Sicherheit festzustellen, so kann der Richter
 bis auf zwei Jahre, vom Tage des Urteils an gerechnet, dessen Abänderung vorbehalten.
-
 Art. 47
+
 c. Leistung von
 Genugtuung
 
@@ -870,11 +865,10 @@ Art. 4811
 Art. 4912
 3. Bei Verletzung der Persönlichkeit
 
-1 Wer in seiner Persönlichkeit
+1 Wer in seiner Persönlichkeit widerrechtlich verletzt wird, hat An-
 
-widerrechtlich verletzt wird, hat Anspruch auf Leistung einer Geldsumme als Genugtuung, sofern die
+spruch auf Leistung einer Geldsumme als Genugtuung, sofern die
 Schwere der Verletzung es rechtfertigt und diese nicht anders wiedergutgemacht worden ist.
-
 2 Anstatt oder neben dieser Leistung kann der Richter auch auf eine
 
 andere Art der Genugtuung erkennen.
@@ -930,12 +924,10 @@ Selbsthilfe
 1 Wer in berechtigter Notwehr einen Angriff abwehrt, hat den Scha-
 
 den, den er dabei dem Angreifer in seiner Person oder in seinem Vermögen zufügt, nicht zu ersetzen.
-2 Wer in fremdes Vermögen
+2 Wer in fremdes Vermögen eingreift, um drohenden Schaden oder
 
-eingreift, um drohenden Schaden oder
 Gefahr von sich oder einem andern abzuwenden, hat nach Ermessen
 des Richters Schadenersatz zu leisten.
-
 3 Wer zum Zwecke der Sicherung eines berechtigten Anspruches sich
 
 selbst Schutz verschafft, ist dann nicht ersatzpflichtig, wenn nach den
@@ -945,9 +937,8 @@ Art. 53
 VIII. Verhältnis
 zum Strafrecht
 
-1 Bei
+1 Bei der Beurteilung der Schuld oder Nichtschuld, Urteilsfähigkeit
 
-der Beurteilung der Schuld oder Nichtschuld, Urteilsfähigkeit
 oder Urteilsunfähigkeit ist der Richter an die Bestimmungen über
 strafrechtliche Zurechnungsfähigkeit oder an eine Freisprechung durch
 das Strafgericht nicht gebunden.
@@ -984,12 +975,10 @@ oder andere Hilfspersonen in Ausübung ihrer dienstlichen oder geschäftlichen V
 dass er alle nach den Umständen gebotene Sorgfalt angewendet hat,
 um einen Schaden dieser Art zu verhüten, oder dass der Schaden auch
 bei Anwendung dieser Sorgfalt eingetreten wäre.13
-2 Der Geschäftsherr
-
-kann auf denjenigen, der den Schaden gestiftet
+2 Der Geschäftsherr kann auf denjenigen, der den Schaden gestiftet
 hat, insoweit Rückgriff nehmen, als dieser selbst schadenersatzpflichtig ist.
-Art. 56
 
+Art. 56
 D. Haftung
 für Tiere
 I. Ersatzpflicht
@@ -1014,7 +1003,7 @@ und, wo die Umstände es rechtfertigen, sogar zu töten.
 
 ist jedoch verpflichtet, ohne Verzug dem Eigentümer davon
 Kenntnis zu geben und, sofern ihm dieser nicht bekannt ist, zu dessen
-Ermittelung das Nötige vorzukehren.
+Ermittlung das Nötige vorzukehren.
 
 13
 14
@@ -1140,7 +1129,6 @@ aber, wenn ihm ein solcher nicht angeboten wird, vor der Rückgabe
 der Sache, was er verwendet hat, wieder wegnehmen, soweit dies ohne
 Beschädigung der Sache selbst geschehen kann.
 Art. 66
-
 C. Ausschluss
 der Rückforderungen
 
@@ -1179,6 +1167,7 @@ der Erfüllung
 1. Teilzahlung
 
 1 Der Gläubiger braucht eine Teilzahlung nicht anzunehmen, wenn die
+
 gesamte Schuld feststeht und fällig ist.
 2 Will der Gläubiger eine Teilzahlung annehmen, so kann der Schuld-
 
@@ -1276,9 +1265,7 @@ Verbindlichkeit
 
 Art. 76
 darunter der erste oder der letzte Tag des Monates zu verstehen.
-2 Ist die Zeit auf die Mitte eines Monates festgesetzt, so gilt der fünf-
-
-zehnte dieses Monates.
+2 Ist die Zeit auf die Mitte eines Monates festgesetzt, so gilt der fünfzehnte dieses Monates.
 
 19
 
@@ -1289,15 +1276,14 @@ Obligationenrecht
 Art. 77
 2. Andere Fristbestimmung
 
-1 Soll
+1 Soll die Erfüllung einer Verbindlichkeit oder eine andere Rechts-
 
-die Erfüllung einer Verbindlichkeit oder eine andere Rechtshandlung mit dem Ablaufe einer bestimmten Frist nach Abschluss des
+handlung mit dem Ablaufe einer bestimmten Frist nach Abschluss des
 Vertrages erfolgen, so fällt ihr Zeitpunkt:
 1.
 
 wenn die Frist nach Tagen bestimmt ist, auf den letzten Tag
-der Frist, wobei der Tag, an dem der Vertrag geschlossen
-wurde, nicht mitgerechnet und, wenn die Frist auf acht oder 15
+der Frist, wobei der Tag, an dem der Vertrag geschlossen wurde, nicht mitgerechnet und, wenn die Frist auf acht oder 15
 Tage lautet, nicht die Zeit von einer oder zwei Wochen verstanden wird, sondern volle acht oder 15 Tage;
 
 2.
@@ -1321,9 +1307,7 @@ und einen halben Monat lautet, zuletzt zu zählen sind.
 
 von dem Tage des Vertragsabschlusses, sondern von einem andern
 Zeitpunkte an zu laufen hat.
-3 Soll die Erfüllung innerhalb einer bestimmten Frist
-
-geschehen, so
+3 Soll die Erfüllung innerhalb einer bestimmten Frist geschehen, so
 
 muss sie vor deren Ablauf erfolgen.
 Art. 78
@@ -1368,12 +1352,11 @@ Erfüllung
 
 aus den Umständen eine andere Willensmeinung der Parteien ergibt,
 kann der Schuldner schon vor dem Verfalltage erfüllen.
-2 Er
+2 Er ist jedoch nicht
 
-ist jedoch nicht berechtigt, einen Diskonto abzuziehen, es sei
+berechtigt, einen Diskonto abzuziehen, es sei
 denn, dass Übereinkunft oder Übung einen solchen gestatten.
 Art. 82
-
 VI. Bei zweiseitigen Verträgen
 1. Ordnung in
 der Erfüllung
@@ -1439,9 +1422,9 @@ Gläubigers
 zahlen, so ist er berechtigt, bei der Zahlung zu erklären, welche Schuld
 er tilgen will.
 2 Mangelt eine solche Erklärung, so wird die Zahlung auf diejenige
+
 Schuld angerechnet, die der Gläubiger in seiner Quittung bezeichnet,
 vorausgesetzt, dass der Schuldner nicht sofort Widerspruch erhebt.
-
 Art. 87
 b. Nach Gesetzesvorschrift
 
@@ -1519,12 +1502,10 @@ Hinterlegung
 
 Art. 92
 berechtigt, die geschuldete Sache auf Gefahr und Kosten des Gläubigers zu hinterlegen und sich dadurch von seiner Verbindlichkeit zu befreien.
-2 Den
+2 Den Ort der Hinterlegung hat der Richter zu bestimmen, jedoch kön-
 
-Ort der Hinterlegung hat der Richter zu bestimmen, jedoch
-können Waren auch ohne richterliche Bestimmung in einem
-Lagerhause hinterlegt werden.17
-
+nen Waren auch ohne richterliche Bestimmung in einem Lagerhause
+hinterlegt werden.17
 Art. 93
 b. Recht
 zum Verkauf
@@ -1637,9 +1618,8 @@ würde, ist nichtig.
 
 schulden kann nach Ermessen des Richters als nichtig betrachtet werden, wenn der Verzichtende zur Zeit seiner Erklärung im Dienst des
 anderen Teiles stand, oder wenn die Verantwortlichkeit aus dem Betriebe eines obrigkeitlich konzessionierten Gewerbes folgt.
-3 Vorbehalten bleiben die besonderen Vorschriften über den Versiche-
+3 Vorbehalten bleiben die besonderen Vorschriften über den Versicherungsvertrag.
 
-rungsvertrag.
 Art. 101
 3. Haftung für
 Hilfspersonen
@@ -1651,7 +1631,6 @@ Rechtes aus einem Schuldverhältnis, wenn auch befugterweise, durch
 eine Hilfsperson, wie Hausgenossen oder Arbeitnehmer vornehmen
 lässt, hat dem andern den Schaden zu ersetzen, den die Hilfsperson in
 Ausübung ihrer Verrichtungen verursacht.18
-
 2 Diese Haftung kann durch eine zum voraus getroffene Verabredung
 
 beschränkt oder aufgehoben werden.
@@ -1836,9 +1815,10 @@ einen Dritten zu dessen Gunsten versprechen lassen, so ist er berechtigt, zu for
 
 fordern, wenn es die Willensmeinung der beiden andern war, oder
 wenn es der Übung entspricht.
-3 In diesem Falle kann der Gläubiger den Schuldner nicht mehr entbinden, sobald der Dritte dem letzteren erklärt hat, von seinem Rechte
-Gebrauch machen zu wollen.
+3 In diesem Falle kann der Gläubiger den Schuldner nicht mehr ent-
 
+binden, sobald der Dritte dem letzteren erklärt hat, von seinem Rechte
+Gebrauch machen zu wollen.
 Art. 113
 II. Bei Haftpflichtversicherung
 
@@ -1861,9 +1841,7 @@ erlaufene Zinse können nur dann nachgefordert werden,
 wenn diese Befugnis des Gläubigers verabredet oder den Umständen
 zu entnehmen ist.
 
-3 Vorbehalten bleiben die besonderen Vorschriften über das Grund-
-
-pfandrecht, die Wertpapiere und den Nachlassvertrag.
+3 Vorbehalten bleiben die besonderen Vorschriften über das Grundpfandrecht, die Wertpapiere und den Nachlassvertrag.
 
 28
 
@@ -1885,13 +1863,12 @@ I. Im allgemeinen
 1 Die Tilgung einer alten Schuld durch Begründung einer neuen wird
 
 nicht vermutet.
-2 Insbesondere
+2 Insbesondere bewirkt die Eingehung einer
 
-bewirkt die Eingehung einer Wechselverbindlichkeit
+Wechselverbindlichkeit
 mit Rücksicht auf eine bestehende Schuld oder die Ausstellung eines
 neuen Schuld- oder Bürgschaftsscheines, wenn es nicht anders vereinbart wird, keine Neuerung der bisherigen Schuld.
 Art. 117
-
 II. Beim Kontokorrentverhältnis
 
 1 Die Einsetzung der einzelnen Posten in einen Kontokorrent hat keine
@@ -1912,22 +1889,25 @@ D. Vereinigung
 Person zusammentreffen, so gilt die Forderung als durch Vereinigung
 erloschen.
 2 Wird die Vereinigung rückgängig, so lebt die Forderung wieder auf.
-3 Vorbehalten
+3 Vorbehalten bleiben
 
-bleiben die besondern Vorschriften über das Grundpfandrecht und die Wertpapiere.
+die besondern Vorschriften über das Grundpfandrecht und die Wertpapiere.
 Art. 119
 
 E. Unmöglichwerden einer
 Leistung
 
-1 Soweit durch Umstände, die der Schuldner nicht zu verantworten hat,
+1 Soweit durch Umstände, die der Schuldner nicht zu verantworten
 
-seine Leistung unmöglich geworden ist, gilt die Forderung als erloschen.
-2 Bei zweiseitigen Verträgen haftet der hienach freigewordene Schuldner für die bereits empfangene Gegenleistung aus ungerechtfertigter
+hat, seine Leistung unmöglich geworden ist, gilt die Forderung als erloschen.
+2 Bei zweiseitigen Verträgen haftet der hienach freigewordene Schuld-
+
+ner für die bereits empfangene Gegenleistung aus ungerechtfertigter
 Bereicherung und verliert die noch nicht erfüllte Gegenforderung.
-3 Ausgenommen sind die Fälle, in denen die Gefahr nach Gesetzesvorschrift oder nach dem Inhalt des Vertrages vor der Erfüllung auf den
-Gläubiger übergeht.
+3 Ausgenommen sind die Fälle, in denen die Gefahr nach Gesetzesvor-
 
+schrift oder nach dem Inhalt des Vertrages vor der Erfüllung auf den
+Gläubiger übergeht.
 29
 
 220
@@ -1946,13 +1926,11 @@ ihre Schuld, insofern beide Forderungen fällig sind, mit ihrer Forderung verrec
 2 Der Schuldner kann die Verrechnung geltend machen, auch wenn
 
 seine Gegenforderung bestritten wird.
-3 Eine verjährte Forderung kann
+3 Eine verjährte Forderung kann zur Verrechnung gebracht werden,
 
-zur Verrechnung gebracht werden,
 wenn sie zur Zeit, wo sie mit der andern Forderung verrechnet werden
 konnte, noch nicht verjährt war.
 Art. 121
-
 2. Bei Bürgschaft
 
 Der Bürge kann die Befriedigung des Gläubigers verweigern, soweit
@@ -1969,10 +1947,10 @@ nicht mit Forderungen, die ihm gegen den andern zustehen, verrechnen.
 4. Im Konkurse
 des Schuldners
 
-1 Im Konkurse des Schuldners können die Gläubiger ihre Forderungen,
+1 Im Konkurse des Schuldners können die Gläubiger ihre Forderun-
 
 Art. 123
-auch wenn sie nicht fällig sind, mit Forderungen, die dem Gemeinschuldner ihnen gegenüber zustehen, verrechnen.
+gen, auch wenn sie nicht fällig sind, mit Forderungen, die dem Gemeinschuldner ihnen gegenüber zustehen, verrechnen.
 2 Die Ausschliessung oder Anfechtung der Verrechnung im Konkurse
 
 des Schuldners steht unter den Vorschriften des Schuldbetreibungsund Konkursrechts.
@@ -1989,7 +1967,6 @@ Gebrauch machen wolle.
 derung seien, soweit sie sich ausgleichen, schon im Zeitpunkte getilgt
 worden, in dem sie zur Verrechnung geeignet einander gegenüberstanden.
 3 Vorbehalten bleiben die besonderen Übungen des kaufmännischen
-
 Kontokorrentverkehres.
 
 30
@@ -2151,11 +2128,10 @@ nicht geltend gemacht werden kann.
 2 Nach Ablauf des Tages, an dem diese Verhältnisse zu Ende gehen,
 
 nimmt die Verjährung ihren Anfang oder, falls sie begonnen hatte, ihren Fortgang.
-3 Vorbehalten
+3 Vorbehalten bleiben die besondern Vorschriften des Schuldbetrei-
 
-bleiben die besondern Vorschriften des Schuldbetreibungs- und Konkursrechtes.
+bungs- und Konkursrechtes.
 Art. 135
-
 IV. Unterbrechung der Verjährung
 1. Unterbrechungsgründe
 
@@ -2184,12 +2160,10 @@ oder den Mitschuldner einer unteilbaren Leistung wirkt auch gegen die
 2 Ist die Verjährung gegen den Hauptschuldner unterbrochen, so ist sie
 
 es auch gegen den Bürgen.
-3 Dagegen
+3 Dagegen wirkt die gegen den Bürgen eingetretene Unterbrechung
 
-wirkt die gegen den Bürgen eingetretene Unterbrechung
 nicht gegen den Hauptschuldner.
 Art. 137
-
 3. Beginn einer
 neuen Frist
 a. Bei Anerkennung und Urteil
@@ -2216,10 +2190,10 @@ jedem Betreibungsakt die Verjährung von neuem.
 
 Obligationenrecht
 
-3 Geschieht die Unterbrechung durch Eingabe im Konkurse, so beginnt
+3 Geschieht die Unterbrechung durch Eingabe im Konkurse, so be-
 
-die neue Verjährung mit dem Zeitpunkte, in dem die Forderung nach
-dem Konkursrechte wieder geltend gemacht werden kann.
+ginnt die neue Verjährung mit dem Zeitpunkte, in dem die Forderung
+nach dem Konkursrechte wieder geltend gemacht werden kann.
 Art. 139
 V. Nachfrist bei
 Rückweisung der
@@ -2243,10 +2217,7 @@ die Verjährung
 1 Auf die Verjährung kann nicht zum voraus verzichtet werden.
 
 Art. 141
-2 Der
-
-Verzicht eines Solidarschuldners kann den übrigen Solidarschuldnern nicht entgegengehalten werden.
-
+2 Der Verzicht eines Solidarschuldners kann den übrigen Solidarschuldnern nicht entgegengehalten werden.
 3 Dasselbe gilt unter mehreren Schuldnern einer unteilbaren Leistung
 
 und für den Bürgen beim Verzicht des Hauptschuldners.
@@ -2262,8 +2233,10 @@ A. Solidarschuld
 I. Entstehung
 
 1 Solidarität unter mehreren Schuldnern entsteht, wenn sie erklären,
+
 dass dem Gläubiger gegenüber jeder einzeln für die Erfüllung der ganzen Schuld haften wolle.
 2 Ohne solche Willenserklärung entsteht Solidarität nur in den vom
+
 Gesetze bestimmten Fällen.
 
 34
@@ -2281,10 +2254,13 @@ a. Haftung
 der Schuldner
 
 1 Der Gläubiger kann nach seiner Wahl von allen Solidarschuldnern je
-nur einen Teil oder das Ganze fordern.
-2 Sämtliche Schuldner bleiben so lange verpflichtet, bis die ganze Forderung getilgt ist.
 
+nur einen Teil oder das Ganze fordern.
+2 Sämtliche Schuldner bleiben so lange verpflichtet, bis die ganze For-
+
+derung getilgt ist.
 Art. 145
+
 b. Einreden
 der Schuldner
 
@@ -2293,13 +2269,11 @@ der Schuldner
 gegensetzen, die entweder aus seinem persönlichen Verhältnisse zum
 Gläubiger oder aus dem gemeinsamen Entstehungsgrunde oder Inhalte
 der solidarischen Verbindlichkeit hervorgehen.
-2 Jeder Solidarschuldner wird den
+2 Jeder Solidarschuldner wird den andern gegenüber verantwortlich,
 
-andern gegenüber verantwortlich,
 wenn er diejenigen Einreden nicht geltend macht, die allen gemeinsam
 zustehen.
 Art. 146
-
 c. Persönliche
 Handlung des
 Einzelnen
@@ -2369,13 +2343,11 @@ Art. 151
 A. Aufschiebende Bedingung
 Tatsache abhängig gemacht wird, ist als bedingt anzusehen.
 I. Im allgemeinen
-2
+2 Für den Beginn der Wirkungen ist der Zeitpunkt massgebend, in dem
 
-Für den Beginn der Wirkungen ist der Zeitpunkt massgebend, in dem
 die Bedingung in Erfüllung geht, sofern nicht auf eine andere Absicht
 der Parteien geschlossen werden muss.
 Art. 152
-
 II. Zustand bei
 schwebender
 Bedingung
@@ -2386,7 +2358,9 @@ bedingt Verpflichtete darf, solange die Bedingung schwebt,
 nichts vornehmen, was die gehörige Erfüllung seiner Verbindlichkeit
 hindern könnte.
 
-2 Der bedingt Berechtigte ist befugt, bei Gefährdung seiner Rechte dieselben Sicherungsmassregeln zu verlangen, wie wenn seine Forderung
+2 Der bedingt Berechtigte ist befugt, bei Gefährdung seiner Rechte die-
+
+selben Sicherungsmassregeln zu verlangen, wie wenn seine Forderung
 eine unbedingte wäre.
 3 Verfügungen während der Schwebezeit sind, wenn die Bedingung
 
@@ -2483,12 +2457,10 @@ Schl- und Ueb des X. Tit.).
 
 Obligationenrecht
 
-3 Dem Schuldner
+3 Dem Schuldner bleibt der Nachweis vorbehalten, dass ihm gegen
 
-bleibt der Nachweis vorbehalten, dass ihm gegen
 Erlegung der Strafe der Rücktritt freistehen sollte.
 Art. 161
-
 2. Verhältnis der
 Strafe zum
 Schaden
@@ -2497,8 +2469,8 @@ Schaden
 
 Schaden erwachsen ist.
 2 Übersteigt der erlittene Schaden den Betrag der Strafe, so kann der
-Gläubiger den Mehrbetrag nur so weit einfordern, als er ein Verschulden nachweist.
 
+Gläubiger den Mehrbetrag nur so weit einfordern, als er ein Verschulden nachweist.
 Art. 162
 3. Verfall von
 Teilzahlungen
@@ -2519,6 +2491,7 @@ stimmt werden.
 
 unsittliches Versprechen bekräftigen soll und, mangels anderer Abrede, wenn die Erfüllung durch einen vom Schuldner nicht zu vertretenden Umstand unmöglich geworden ist.
 3 Übermässig hohe Konventionalstrafen hat der Richter nach seinem
+
 Ermessen herabzusetzen.
 
 Fünfter Titel:
@@ -2549,12 +2522,10 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2 Die
+2 Die Verpflichtung zum Abschluss eines Abtretungsvertrages kann
 
-Verpflichtung zum Abschluss eines Abtretungsvertrages kann
 formlos begründet werden.
 Art. 166
-
 2. Übergang
 kraft Gesetzes
 oder Richterspruchs
@@ -2578,18 +2549,17 @@ b. Verweigerung
 der Zahlung und
 Hinterlegung
 
-1 Ist
+1 Ist die Frage, wem eine Forderung zustehe,
 
 Art. 168
-die Frage, wem eine Forderung zustehe, streitig, so kann der
+streitig, so kann der
 Schuldner die Zahlung verweigern und sich durch gerichtliche Hinterlegung befreien.
-
 2 Zahlt der Schuldner, obschon er von dem Streite Kenntnis hat, so tut
 
 er es auf seine Gefahr.
 3 Ist der Streit vor Gericht anhängig und die Schuld fällig, so kann jede
-
 Partei den Schuldner zur Hinterlegung anhalten.
+
 Art. 169
 c. Einreden
 des Schuldners
@@ -2614,9 +2584,8 @@ Beweismittel
 1 Mit der Forderung gehen die Vorzugs- und Nebenrechte über, mit
 
 Ausnahme derer, die untrennbar mit der Person des Abtretenden verknüpft sind.
-2 Der
+2 Der Abtretende ist verpflichtet, dem Erwerber die Schuldurkunde
 
-Abtretende ist verpflichtet, dem Erwerber die Schuldurkunde
 und alle vorhandenen Beweismittel auszuliefern und ihm die zur Geltendmachung der Forderung nötigen Aufschlüsse zu erteilen.
 
 39
@@ -2675,6 +2644,7 @@ Schuldübernehmer
 Art. 175
 pflichtet sich, ihn von der Schuld zu befreien, sei es durch Befriedigung des Gläubigers oder dadurch, dass er sich an seiner Statt mit Zustimmung des Gläubigers zu dessen Schuldner macht.
 2 Der Übernehmer kann zur Erfüllung dieser Pflicht vom Schuldner
+
 nicht angehalten werden, solange dieser ihm gegenüber den Verpflichtungen nicht nachgekommen ist, die dem Schuldübernahmevertrag zugrunde liegen.
 3 Unterbleibt die Befreiung des alten Schuldners, so kann dieser vom
 
@@ -2714,7 +2684,6 @@ des Antrags
 
 Annahme durch den Gläubiger kann jederzeit erfolgen, der
 Übernehmer wie der bisherige Schuldner können jedoch dem Gläubiger für die Annahme eine Frist setzen, nach deren Ablauf die Annahme bei Stillschweigen des Gläubigers als verweigert gilt.
-
 2 Wird vor der Annahme durch den Gläubiger eine neue Schuldüber-
 
 nahme verabredet und auch von dem neuen Übernehmer dem Gläubiger der Antrag gestellt, so wird der vorhergehende Übernehmer befreit.
@@ -2761,11 +2730,12 @@ des Schuldübernahmevertrages
 1 Fällt ein Übernahmevertrag als unwirksam dahin, so lebt die Ver-
 
 pflichtung des frühern Schuldners mit allen Nebenrechten, unter Vorbehalt der Rechte gutgläubiger Dritter, wieder auf.
-2 Ausserdem kann der Gläubiger von dem Übernehmer Ersatz des
+2 Ausserdem kann
+
+der Gläubiger von dem Übernehmer Ersatz des
 Schadens verlangen, der ihm hiebei infolge des Verlustes früher erlangter Sicherheiten od. dgl. entstanden ist, insoweit der Übernehmer
 nicht darzutun vermag, dass ihm an dem Dahinfallen der Schuldübernahme und an der Schädigung des Gläubigers keinerlei Verschulden
 zur Last falle.
-
 Art. 181
 1 Wer ein Vermögen oder ein Geschäft mit Aktiven und Passiven
 V. Übernahme
@@ -2775,12 +2745,10 @@ oder eines Geschäftes
 ohne weiteres verpflichtet, sobald von dem Übernehmer die Über-
 
 nahme den Gläubigern mitgeteilt oder in öffentlichen Blättern ausgekündigt worden ist.
-2 Der
+2 Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen
 
-bisherige Schuldner haftet jedoch solidarisch mit dem neuen
 noch während zwei Jahren, die für fällige Forderungen mit der Mitteilung oder Auskündung und bei später fällig werdenden Forderungen
 mit Eintritt der Fälligkeit zu laufen beginnen.
-
 3 Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die
 
 Übernahme einer einzelnen Schuld.
@@ -2788,11 +2756,12 @@ Art. 182
 VI. Vereinigung
 und Umwandlung von Geschäften
 
-1 Wird
+1 Wird ein Geschäft mit einem andern durch
 
-ein Geschäft mit einem andern durch Wechselseitige Übernahme von Aktiven und Passiven vereinigt, so stehen die Gläubiger
+Wechselseitige Übernahme von Aktiven und Passiven vereinigt, so stehen die Gläubiger
 der beiden Geschäfte unter den Wirkungen der Vermögensübernahme,
 und es wird ihnen das vereinigte Geschäft für alle Schulden haftbar.
+
 2 Das gleiche gilt für den Fall der Bildung einer Kollektiv oder Kom-
 
 manditgesellschaft gegenüber den Passiven des Geschäftes, das bisher
@@ -2945,6 +2914,7 @@ zur Gewährleistung
 Rechtsgründen, die schon zur Zeit des Vertragsabschlusses bestanden
 haben, den Kaufgegenstand dem Käufer ganz oder teilweise entziehe.
 2 Kannte der Käufer zur Zeit des Vertragsabschlusses die Gefahr der
+
 Entwehrung, so hat der Verkäufer nur insofern Gewähr zu leisten, als
 er sich ausdrücklich dazu verpflichtet hat.
 3 Eine
@@ -2962,10 +2932,11 @@ fer zur Gewährleistung verpflichtet, so hat dieser auf ergangene Streitverkünd
 2 Ist die Streitverkündung rechtzeitig erfolgt, so wirkt ein ungünstiges
 
 Ergebnis des Prozesses auch gegen den Verkäufer, sofern er nicht beweist, dass es durch böse Absicht oder grobe Fahrlässigkeit des Käufers verschuldet worden sei.
-3 Ist sie ohne Veranlassung des Verkäufers unterblieben, so wird dieser von der Verpflichtung zur Gewährleistung insoweit befreit, als er
+3 Ist sie ohne Veranlassung des Verkäufers unterblieben, so wird die-
+
+ser von der Verpflichtung zur Gewährleistung insoweit befreit, als er
 zu beweisen vermag, dass bei rechtzeitig erfolgter Streitverkündung
 ein günstigeres Ergebnis des Prozesses zu erlangen gewesen wäre.
-
 Art. 194
 b. Herausgabe
 ohne richterliche
@@ -2978,8 +2949,8 @@ des Dritten in guten Treuen anerkannt oder sich einem Schiedsgericht
 unterworfen hat, sofern dieses dem Verkäufer rechtzeitig angedroht
 und ihm die Führung des Prozesses erfolglos angeboten worden war.
 2 Ebenso besteht sie, wenn der Käufer beweist, dass er zur Herausgabe
-der Sache verpflichtet war.
 
+der Sache verpflichtet war.
 Art. 195
 3. Ansprüche
 des Käufers
@@ -3015,8 +2986,8 @@ durch Streitverkündung vermieden worden wären;
 Ersatz des sonstigen durch die Entwehrung unmittelbar verursachten Schadens.
 
 2 Der Verkäufer ist verpflichtet, auch den weitern Schaden zu ersetzen,
-sofern er nicht beweist, dass ihm keinerlei Verschulden zur Last falle.
 
+sofern er nicht beweist, dass ihm keinerlei Verschulden zur Last falle.
 Art. 196
 b. Bei teilweiser
 Entwehrung
@@ -3027,9 +2998,7 @@ oder wenn die verkaufte Sache mit einer dinglichen Last beschwert ist,
 für die der Verkäufer einzustehen hat, so kann der Käufer nicht die
 Aufhebung des Vertrages, sondern nur Ersatz des Schadens verlangen,
 der ihm durch die Entwehrung verursacht wird.
-2 Ist jedoch nach Massgabe der Umstände anzunehmen, dass der Käu-
-
-fer den Vertrag nicht geschlossen haben würde, wenn er die teilweise
+2 Ist jedoch nach Massgabe der Umstände anzunehmen, dass der Käufer den Vertrag nicht geschlossen haben würde, wenn er die teilweise
 Entwehrung vorausgesehen hätte, so ist er befugt, die Aufhebung des
 Vertrages zu verlangen.
 3 In diesem Falle muss er den Kaufgegenstand, soweit er nicht ent-
@@ -3069,12 +3038,12 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 Art. 200
+1 Der Verkäufer haftet nicht für Mängel, die der Käufer zur Zeit des
 3. Vom Käufer
 gekannte Mängel
 
-1 Der Verkäufer haftet nicht für Mängel, die der Käufer zur Zeit des
-
 Kaufes gekannt hat.
+
 2 Für Mängel, die der Käufer bei Anwendung gewöhnlicher Aufmerk-
 
 samkeit hätte kennen sollen, haftet der Verkäufer nur dann, wenn er
@@ -3098,14 +3067,12 @@ dieser Mängel als genehmigt gilt.
 Art. 202
 b. Beim Viehhandel
 
-1 Enthält
+1 Enthält beim Handel mit Vieh die schriftliche Zusicherung keine
 
-beim Handel mit Vieh die schriftliche Zusicherung keine
 Fristbestimmung und handelt es sich nicht um Gewährleistung für
 Trächtigkeit, so haftet der Verkäufer dem Käufer nur, wenn der Mangel binnen neun Tagen, von der Übergabe oder vom Annahmeverzug
 an gerechnet, entdeckt und angezeigt wird, und wenn binnen der gleichen Frist bei der zuständigen Behörde die Untersuchung des Tieres
 durch Sachverständige verlangt wird.
-
 2 Das Gutachten der Sachverständigen wird vom Richter nach seinem
 
 Ermessen gewürdigt.
@@ -3124,10 +3091,9 @@ nicht statt.
 Übersendung
 von anderem Ort
 
-1 Wenn
+1 Wenn die von einem anderen Orte übersandte Sache beanstandet
 
 Art. 204
-die von einem anderen Orte übersandte Sache beanstandet
 wird und der Verkäufer an dem Empfangsorte keinen Stellvertreter
 hat, so ist der Käufer verpflichtet, für deren einstweilige Aufbewah-
 
@@ -3172,9 +3138,10 @@ b. Ersatzleistung
 
 rer Sachen, so hat der Käufer die Wahl, entweder die Wandelungsoder die Minderungsklage anzustellen oder andere währhafte Ware
 derselben Gattung zu fordern.
-2 Wenn die Sachen dem Käufer nicht von einem andern Orte her zugesandt worden sind, ist auch der Verkäufer berechtigt, sich durch sofortige Lieferung währhafter Ware derselben Gattung und Ersatz allen
-Schadens von jedem weiteren Anspruche des Käufers zu befreien.
+2 Wenn die Sachen dem Käufer nicht von einem andern Orte her zuge-
 
+sandt worden sind, ist auch der Verkäufer berechtigt, sich durch sofortige Lieferung währhafter Ware derselben Gattung und Ersatz allen
+Schadens von jedem weiteren Anspruche des Käufers zu befreien.
 Art. 207
 c. Wandelung
 bei Untergang
@@ -3238,10 +3205,13 @@ Art. 210
 
 mit Ablauf eines Jahres nach deren Ablieferung an den Käufer, selbst
 wenn dieser die Mängel erst später entdeckt, es sei denn, dass der Verkäufer eine Haftung auf längere Zeit übernommen hat.
-2 Die Einreden des Käufers wegen vorhandener Mängel bleiben bestehen, wenn innerhalb eines Jahres nach Ablieferung die vorgeschriebene Anzeige an den Verkäufer gemacht worden ist.
-3 Die mit Ablauf eines Jahres eintretende Verjährung kann der Verkäufer nicht geltend machen, wenn ihm eine absichtliche Täuschung
-des Käufers nachgewiesen wird.
+2 Die Einreden des Käufers wegen vorhandener Mängel bleiben beste-
 
+hen, wenn innerhalb eines Jahres nach Ablieferung die vorgeschriebene Anzeige an den Verkäufer gemacht worden ist.
+3 Die mit Ablauf eines Jahres eintretende Verjährung kann der Ver-
+
+käufer nicht geltend machen, wenn ihm eine absichtliche Täuschung
+des Käufers nachgewiesen wird.
 Art. 211
 C. Verpflichtungen des Käufers
 I. Zahlung des
@@ -3310,16 +3280,18 @@ Art. 215
 2. Schadenersatz
 und Schadenberechnung
 
-50
+1 Kommt der
 
-1 Kommt
-
-der Käufer im kaufmännischen Verkehr seiner Zahlungspflicht nicht nach, so hat der Verkäufer das Recht, seinen Schaden
+Käufer im kaufmännischen Verkehr seiner Zahlungspflicht nicht nach, so hat der Verkäufer das Recht, seinen Schaden
 nach der Differenz zwischen dem Kaufpreis und dem preise zu berechnen, um den er die Sache in guten Treuen weiter verkauft hat.
+
 2 Bei Waren, die einen Markt- oder Börsenpreis haben, kann er ohne
+
 einen solchen Verkauf die Differenz zwischen dem Vertragspreis und
 dem Markt- und Börsenpreis zur Erfüllungszeit als Schadenersatz
 verlangen.
+
+50
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
@@ -3336,8 +3308,8 @@ zu ihrer Gültigkeit der öffentlichen Beurkundung.
 
 kaufsrecht an einem Grundstück begründen, bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.23
 3 Vorkaufsverträge, die den Kaufpreis nicht zum voraus bestimmen,
-sind in schriftlicher Form gültig. 24
 
+sind in schriftlicher Form gültig. 24
 Art. 216a 25
 Abis. Befristung
 und Vormerkung
@@ -3500,7 +3472,9 @@ nach Muster
 wurde, nicht verpflichtet, die Identität des von ihm vorgewiesenen mit
 dem empfangenen Muster zu beweisen, sondern es genügt seine persönliche Versicherung vor Gericht und zwar auch dann, wenn das Muster zwar nicht mehr in der Gestalt, die es bei der Übergabe hatte, vorgewiesen wird, diese Veränderung aber die notwendige Folge der
 Prüfung des Musters ist.
-2 In allen Fällen steht der Gegenpartei der Beweis der Unechtheit offen.
+2 In allen Fällen steht der Gegenpartei der Beweis der Unechtheit of-
+
+fen.
 3 Ist das Muster bei dem Käufer, wenn auch ohne dessen Verschulden,
 
 verdorben oder zu Grunde gegangen, so hat nicht der Verkäufer zu
@@ -3554,9 +3528,7 @@ I. Der Abzahlungsvertrag
 1. Begriff, Form
 und Inhalt
 
-1 Beim Kauf auf Abzahlung verpflichtet sich der Verkäufer, dem Käu-
-
-fer eine bewegliche Sache vor der Zahlung des Kaufpreises zu übergeben, und der Käufer, den Kaufpreis in Teilzahlungen zu entrichten.
+1 Beim Kauf auf Abzahlung verpflichtet sich der Verkäufer, dem Käufer eine bewegliche Sache vor der Zahlung des Kaufpreises zu übergeben, und der Käufer, den Kaufpreis in Teilzahlungen zu entrichten.
 2 Der Abzahlungsvertrag bedarf zu seiner Gültigkeit der schriftlichen
 
 Form. Wird er vom Verkäufer gewerbsmässig abgeschlossen, so hat er
@@ -3673,12 +3645,9 @@ der Parteien
 a. Anzahlungspflicht und
 Vertragsdauer
 
-1 Der Käufer ist verpflichtet, spätestens bei der Übergabe der Kaufsa-
-
-che mindestens einen Fünftel des Barkaufpreises zu bezahlen und die
+1 Der Käufer ist verpflichtet, spätestens bei der Übergabe der Kaufsache mindestens einen Fünftel des Barkaufpreises zu bezahlen und die
 Restschuld innerhalb von zweieinhalb Jahren seit Vertragsabschluss
 zu tilgen.
-
 2 Der Bundesrat wird ermächtigt, in einer Verordnung 38die gesetzliche
 Mindestanzahlung je nach der Art des Kaufgegenstandes bis auf 10
 Prozent des Barkaufpreises herabzusetzen oder bis auf 35 Prozent zu
@@ -3692,21 +3661,20 @@ Käufers seit Vertragsabschluss wesentlich zu dessen Ungunsten verändert hat.
 4 Erhöhungen des Kaufpreises zum Ausgleich eines Verzichts auf die
 
 Anzahlung sind ungültig.
-Art. 226e
-
 b. ...
 
-Art. 226f 39
+Art. 226e
+
 c. Einreden
 des Käufers
 
 1 Der Käufer kann auf das Recht, seine Forderungen aus dem Abzah-
 
+Art. 226f 39
 lungsvertrag mit den Forderungen des Verkäufers zu verrechnen, nicht
 im voraus verzichten.
-2 Die Einreden des Käufers hinsichtlich der Kaufpreisforderung kön-
+2 Die Einreden des Käufers hinsichtlich der Kaufpreisforderung können bei einer Abtretung weder beschränkt noch aufgehoben werden.
 
-nen bei einer Abtretung weder beschränkt noch aufgehoben werden.
 Art. 226g 40
 d. Barauskauf
 
@@ -3718,7 +3686,7 @@ d. Barauskauf
 
 56
 
-Der Käufer kann die Restschuld jederzeit durch eine einmalige Zahlung begleichen, sofern er hiefür keine Akzepte begeben hat. Zu-
+Der Käufer kann die Restschuld jederzeit durch eine einmalige Zahlung begleichen, sofern er hiefür keine Akzepte begeben hat. Zuschläge jeder Art zum Barkaufpreis, die nach der Dauer des Vertrages
 
 Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962
 1047 1056; BBl 1960 I 523).
@@ -3735,7 +3703,6 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-schläge jeder Art zum Barkaufpreis, die nach der Dauer des Vertrages
 bemessen werden, sind entsprechend der Verkürzung der Vertragsdauer um mindestens die Hälfte zu ermässigen.
 Art. 226h 41
 5. Verzug
@@ -3762,7 +3729,6 @@ Art. 226i 42
 b. Rücktritt
 
 1 Tritt der Verkäufer beim Verzug des Käufers nach der Lieferung der
-
 Kaufsache vom Vertrag zurück, so ist jeder Teil verpflichtet, die empfangenen Leistungen zurückzuerstatten. Der Verkäufer hat überdies
 Anspruch auf einen angemessenen Mietzins und eine Entschädigung
 für ausserordentliche Abnützung der Sache. Er kann jedoch nicht mehr
@@ -3821,7 +3787,9 @@ Angaben zu enthalten, jedoch anstelle des Bar- und des Gesamtkaufpreises den Nen
 den Vorschriften über den Abzahlungsvertrag, wenn die gesetzliche
 Mindestanzahlung beim Darleiher geleistet und der Barkaufpreis ohne
 Zuschlag beim Kaufabschluss getilgt wird.
-4 Ist der Käufer im Handelsregister als Firma oder als Zeichnungsberechtigter einer Einzelfirma oder einer Handelsgesellschaft eingetragen, oder bezieht sich der Kauf auf Gegenstände, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend
+4 Ist der Käufer im Handelsregister als Firma oder als Zeichnungsbe-
+
+rechtigter einer Einzelfirma oder einer Handelsgesellschaft eingetragen, oder bezieht sich der Kauf auf Gegenstände, die nach ihrer Beschaffenheit vorwiegend für einen Gewerbebetrieb oder vorwiegend
 für berufliche Zwecke bestimmt sind, oder betragen der Gesamtkaufpreis höchstens 200 Franken und die Vertragsdauer höchstens sechs
 Monate, oder ist der Gesamtkaufpreis in weniger als vier Teilzahlungen, die Anzahlung inbegriffen, zu begleichen, so finden nur die Artikel 226h Absatz 2, 226i Absatz 1 und 226k Anwendung.
 
@@ -3847,13 +3815,10 @@ II. Der Vorauszahlungsvertrag
 1. Begriff, Form
 und Inhalt
 
-1 Beim Kauf mit ratenweiser Vorauszahlung verpflichtet sich der Käu-
-
-fer, den Kaufpreis für eine bewegliche Sache zum voraus in Teilzahlungen zu entrichten, und der Verkäufer, die Sache dem Käufer nach
+1 Beim Kauf mit ratenweiser Vorauszahlung verpflichtet sich der Käufer, den Kaufpreis für eine bewegliche Sache zum voraus in Teilzahlungen zu entrichten, und der Verkäufer, die Sache dem Käufer nach
 der Zahlung des Kaufpreises zu übergeben.
-2 Der
+2 Der Vorauszahlungsvertrag ist nur gültig, wenn er in schriftlicher
 
-Vorauszahlungsvertrag ist nur gültig, wenn er in schriftlicher
 Form abgeschlossen wird und folgende Angaben enthält:
 1.
 
@@ -3911,6 +3876,7 @@ der üblichen Höhe zu verzinsen.
 gen bedürfen der Zustimmung der Vertragsparteien; diese kann nicht
 im voraus erteilt werden.
 3 Der Verkäufer verliert bei einer Kündigung des Vertrages durch den
+
 Käufer gemäss Artikel 227f alle Ansprüche diesem gegenüber.49
 
 45
@@ -3944,16 +3910,15 @@ Kaufsache erst beschaffen muss.
 2 Der Verkäufer darf dem Käufer die Kaufsache nur übergeben, wenn
 
 die Vorschriften über den Abzahlungsvertrag eingehalten werden.
-3 Hat
+3 Hat der Käufer mehrere Sachen gekauft oder sich das Recht
 
-der Käufer mehrere Sachen gekauft oder sich das Recht zur
+zur
 Auswahl vorbehalten, so ist er befugt, nach Leistung der in Artikel
 226d vorgesehenen Mindestanzahlung die Ware in Teillieferungen abzurufen, es sei denn, es handle sich um eine Sachgesamtheit. Ist nicht
 der ganze Kaufpreis beglichen worden, so kann der Verkäufer nur
 dann zu Teillieferungen verhalten werden, wenn ihm 10 Prozent der
 Restforderung als Sicherheit verbleiben.
 Art. 227d 51
-
 c. Zahlung des
 Kaufpreises
 
@@ -3964,13 +3929,11 @@ Art. 227e 52
 
 d. Preisbestimmung
 
-1 Wird der Kaufpreis bei Vertragsabschluss bestimmt, so ist der Vor-
-
-behalt einer Nachforderung ungültig.
+1 Wird der Kaufpreis bei Vertragsabschluss bestimmt, so ist der Vorbehalt einer Nachforderung ungültig.
 2 Ist der Käufer verpflichtet, für einen Höchstbetrag Ware nach seiner
 
-Wahl zu beziehen, deren Preis nicht schon im Vertrag bestimmt
-wurde, so ist ihm die gesamte Auswahl zu den üblichen Barkaufpreisen anzubieten.
+Wahl zu beziehen, deren Preis nicht schon im Vertrag bestimmt wurde, so ist ihm die gesamte Auswahl zu den üblichen Barkaufpreisen
+anzubieten.
 3 Abweichende Vereinbarungen sind nur wirksam, sofern sie sich für
 
 den Käufer als günstig erweisen.
@@ -4007,16 +3970,15 @@ der Gesamtforderung des Verkäufers nicht übersteigen und höchstens
 Monatsfrist seit Vertragsabschluss oder später erfolgt. Anderseits hat
 der Käufer Anspruch auf Rückgabe der vorausbezahlten Beträge samt
 den üblichen Bankzinsen, soweit sie das Reugeld übersteigen.
-3 Wird ein Vertrag wegen des Todes oder der dauernden Erwerbsunfähigkeit des Käufers oder wegen des Verlustes der Vorauszahlungen
+3 Wird ein Vertrag wegen des Todes oder der dauernden Erwerbsunfä-
+
+higkeit des Käufers oder wegen des Verlustes der Vorauszahlungen
 gekündigt oder weil der Verkäufer sich weigert, den Vertrag zu handelsüblichen Bedingungen durch einen Abzahlungsvertrag zu ersetzen,
 so kann kein Reugeld verlangt werden.
-
 Art. 227g 54
 b. Vertragsdauer
 
-1 Die Pflicht zur Leistung von Vorauszahlungen endigt nach fünf Jah-
-
-ren.
+1 Die Pflicht zur Leistung von Vorauszahlungen endigt nach fünf Jahren.
 2 Hat der Käufer bei einem überjährigen oder auf unbestimmte Zeit
 
 abgeschlossenen Vertrag die Kaufsache nach acht Jahren nicht abgerufen, so erlangt der Verkäufer nach unbenütztem Ablauf einer Mahnfrist von drei Monaten die gleichen Ansprüche wie bei einer Kündigung des Käufers.
@@ -4060,8 +4022,8 @@ wie die Vergünstigungen, die er dem Käufer über die üblichen Bankzinsen hina
 rufen, so kann der Verkäufer einen angemessenen Kapitalzins sowie
 Ersatz für eine seit dem Abruf eingetretene Wertverminderung verlangen. Eine allfällige Konventionalstrafe darf 10 Prozent des Kaufpreises nicht übersteigen.
 4 Ist jedoch die Kaufsache schon geliefert worden, so findet für den
-
 Rücktritt Artikel 226i Absatz 1 Anwendung.
+
 Art. 227i56
 5. Geltungsbereich
 
@@ -4087,13 +4049,9 @@ auch auf den Vorauszahlungsvertrag Anwendung.
 wenn die Lieferfrist bei einem Abzahlungsvertrag mehr als ein Jahr
 beträgt oder von unbestimmter Dauer ist und der Käufer vor der Lieferung der Ware Zahlungen zu leisten hat.
 Art. 229
-D. Versteigerung
-I. Abschluss des
+D. Versteigerung 1 Auf einer Zwangsversteigerung gelangt der Kaufvertrag dadurch zum
+I. Abschluss des Abschluss, dass der Versteigerungsbeamte den Gegenstand zuschlägt.
 Kaufes
-
-1 Auf einer Zwangsversteigerung gelangt der Kaufvertrag dadurch zum
-
-Abschluss, dass der Versteigerungsbeamte den Gegenstand zuschlägt.
 2 Der Kaufvertrag auf einer freiwilligen Versteigerung, die öffentlich
 
 ausgekündigt worden ist und an der jedermann bieten kann, wird dadurch abgeschlossen, dass der Veräusserer den Zuschlag erklärt.
@@ -4156,13 +4114,11 @@ IV. Barzahlung
 1 Bei der Versteigerung hat der Erwerber, wenn die Versteigerungsbe-
 
 dingungen nichts anderes vorsehen, Barzahlung zu leisten.
-2 Der
-
-Veräusserer kann sofort vom Kauf zurücktreten, wenn nicht
+2 Der Veräusserer kann sofort vom Kauf zurücktreten, wenn nicht
 Zahlung in bar oder gemäss den Versteigerungsbedingungen geleistet
 wird.
-Art. 234
 
+Art. 234
 V. Gewährleistung
 
 1 Bei Zwangsversteigerung findet, abgesehen von besonderen Zusiche-
@@ -4249,6 +4205,7 @@ I. Des Schenkers
 verfügen, soweit nicht das eheliche Güterrecht oder das Erbrecht ihm
 Schranken auferlegen.
 2 Aus dem Vermögen eines Handlungsunfähigen kann eine Schenkung
+
 nur unter Vorbehalt der Verantwortlichkeit der gesetzlichen Vertreter,
 sowie unter Beobachtung der Vorschriften des Vormundschaftsrechtes
 gemacht werden.
@@ -4259,27 +4216,22 @@ eines Jahres seit der Schenkung eröffnet worden ist.
 Art. 241
 II. Des Beschenkten
 
-1 Eine
+1 Eine Schenkung entgegennehmen und rechtsgültig erwerben kann
 
-Schenkung entgegennehmen und rechtsgültig erwerben kann
 auch ein Handlungsunfähiger, wenn er urteilsfähig ist.
+2 Die Schenkung ist
 
-2 Die
-
-Schenkung ist jedoch nicht erworben oder wird aufgehoben,
+jedoch nicht erworben oder wird aufgehoben,
 wenn der gesetzliche Vertreter deren Annahme untersagt oder die
 Rückleistung anordnet.
 Art. 242
-
 C. Errichtung der 1 Eine Schenkung von Hand zu Hand erfolgt durch Übergabe der SaSchenkung
 che vom Schenker an den Beschenkten.
 I. Schenkung von
 Hand zu Hand
-2
+2 Bei Grundeigentum und dinglichen Rechten an Grundstücken kommt
 
-Bei Grundeigentum und dinglichen Rechten an Grundstücken kommt
 eine Schenkung erst mit der Eintragung in das Grundbuch zustande.
-
 3 Diese Eintragung setzt ein gültiges Schenkungsversprechen voraus.
 
 Art. 243
@@ -4345,7 +4297,6 @@ des Rückfalls
 Schenker kann den Rückfall der geschenkten Sache an sich
 selbst vorbehalten für den Fall, dass der Beschenkte vor ihm sterben
 sollte.
-
 2 Dieses Rückfallsrecht kann bei Schenkung von Grundstücken oder
 
 dinglichen Rechten an solchen im Grundbuche vorgemerkt werden.
@@ -4416,9 +4367,9 @@ III. Verjährung
 und Klagerecht
 der Erben
 
-1 Der Widerruf kann während eines Jahres erfolgen,
+1 Der Widerruf kann während eines Jahres erfolgen, von dem Zeit-
 
-von dem Zeitpunkt an gerechnet, wo der Schenker von dem Widerrufsgrund Kenntnis erhalten hat.
+punkt an gerechnet, wo der Schenker von dem Widerrufsgrund Kenntnis erhalten hat.
 2 Stirbt der Schenker vor Ablauf dieses Jahres, so geht das Klagerecht
 
 für den Rest der Frist auf dessen Erben über.
@@ -4523,9 +4474,9 @@ I. Im allgemeinen
 1 Der Vermieter ist verpflichtet, die Sache zum vereinbarten Zeitpunkt
 
 in einem zum vorausgesetzten Gebrauch tauglichen Zustand zu übergeben und in demselben zu erhalten.
-2 Abweichende Vereinbarungen zum Nachteil des Mieters sind nichtig,
+2 Abweichende Vereinbarungen zum Nachteil des Mieters sind nich-
 
-wenn sie enthalten sind in:
+tig, wenn sie enthalten sind in:
 a.
 
 vorformulierten Allgemeinen Geschäftsbedingungen;
@@ -4596,14 +4547,12 @@ Art. 257c
 
 Der Mieter muss den Mietzins und allenfalls die Nebenkosten am Ende jedes Monats, spätestens aber am Ende der Mietzeit bezahlen, wenn
 kein anderer Zeitpunkt vereinbart oder ortsüblich ist.
+Art. 257d
 
 4. Zahlungsrückstand
 des Mieters
 
-1 Ist der Mieter nach der Übernahme der Sache mit der Zahlung fälli-
-
-Art. 257d
-ger Mietzinse oder Nebenkosten im Rückstand, so kann ihm der Vermieter schriftlich eine Zahlungsfrist setzen und ihm androhen, dass bei
+1 Ist der Mieter nach der Übernahme der Sache mit der Zahlung fälliger Mietzinse oder Nebenkosten im Rückstand, so kann ihm der Vermieter schriftlich eine Zahlungsfrist setzen und ihm androhen, dass bei
 unbenütztem Ablauf der Frist das Mietverhältnis gekündigt werde.
 Diese Frist beträgt mindestens zehn Tage, bei Wohn- und Geschäftsräumen mindestens 30 Tage.
 2 Bezahlt der Mieter innert der gesetzten Frist nicht, so kann der Ver-
@@ -4620,7 +4569,6 @@ Bank auf einem Sparkonto oder einem Depot, das auf den Namen des
 Mieters lautet, hinterlegen.
 
 2 Bei der Miete von Wohnräumen darf der Vermieter höchstens drei
-
 Monatszinse als Sicherheit verlangen.
 3 Die Bank darf die Sicherheit nur mit Zustimmung beider Parteien
 
@@ -4648,12 +4596,10 @@ Nachbarn Rücksicht nehmen.
 3 Verletzt der Mieter trotz schriftlicher Mahnung des Vermieters seine
 
 Pflicht zu Sorgfalt oder Rücksichtnahme weiter, so dass dem Vermieter oder den Hausbewohnern die Fortsetzung des Mietverhältnisses
-nicht mehr zuzumuten ist so kann der Vermieter fristlos, bei Wohnund Geschäftsräumen mit einer Frist von mindestens 30 Tagen auf
-Ende eines Monats kündigen.
-4 Der Vermieter von Wohn- oder Geschäftsräumen kann jedoch fristlos
-kündigen, wenn der Mieter vorsätzlich der Sache schweren Schaden
-zufügt.
+nicht mehr zuzumuten ist so kann der Vermieter fristlos, bei Wohnund Geschäftsräumen mit einer Frist von mindestens 30 Tagen auf Ende eines Monats kündigen.
+4 Der Vermieter von Wohn- oder Geschäftsräumen kann jedoch frist-
 
+los kündigen, wenn der Mieter vorsätzlich der Sache schweren Schaden zufügt.
 Art. 257g
 IV. Meldepflicht
 
@@ -4746,12 +4692,10 @@ d.
 
 den Rechtsstreit mit einem Dritten übernimmt.
 
-2 Der
+2 Der Mieter einer unbeweglichen Sache kann zudem den Mietzins
 
-Mieter einer unbeweglichen Sache kann zudem den Mietzins
 hinterlegen.
 Art. 259b
-
 2. Beseitigung
 des Mangels
 a. Grundsatz
@@ -4819,16 +4763,14 @@ b. Herausgabe
 der hinterlegten
 Mietzinse
 
-1 Hinterlegte
+1 Hinterlegte Mietzinse fallen dem Vermieter zu, wenn der Mieter sei-
 
-Mietzinse fallen dem Vermieter zu, wenn der Mieter
-seine Ansprüche gegenüber dem Vermieter nicht innert 30 Tagen seit
+ne Ansprüche gegenüber dem Vermieter nicht innert 30 Tagen seit
 Fälligkeit des ersten hinterlegten Mietzinses bei der Schlichtungsbehörde geltend gemacht hat.
-
 2 Der Vermieter kann bei der Schlichtungsbehörde die Herausgabe der
-
 zu Unrecht hinterlegten Mietzinse verlangen, sobald ihm der Mieter
 die Hinterlegung angekündigt hat.
+
 Art. 259i
 c. Verfahren
 
@@ -4870,8 +4812,9 @@ vornehmen, wenn der Vermieter schriftlich zugestimmt hat.
 
 früheren Zustandes nur verlangen, wenn dies schriftlich vereinbart
 worden ist.
-3 Weist die Sache bei Beendigung des Mietverhältnisses dank der Erneuerung oder Änderung, welcher der Vermieter zugestimmt hat, einen erheblichen Mehrwert auf, so kann der Mieter dafür eine entsprechende Entschädigung verlangen; weitergehende schriftlich vereinbarte Entschädigungsansprüche bleiben vorbehalten.
+3 Weist die Sache bei Beendigung des Mietverhältnisses dank der Er-
 
+neuerung oder Änderung, welcher der Vermieter zugestimmt hat, einen erheblichen Mehrwert auf, so kann der Mieter dafür eine entsprechende Entschädigung verlangen; weitergehende schriftlich vereinbarte Entschädigungsansprüche bleiben vorbehalten.
 Art. 261
 J. Wechsel des
 Eigentümers
@@ -4930,9 +4873,7 @@ gestatten muss, das Grundstück entsprechend dem Mietvertrag zu gebrauchen.
 Art. 262
 K. Untermiete
 
-1 Der Mieter kann die Sache mit
-
-Zustimmung des Vermieters ganz
+1 Der Mieter kann die Sache mit Zustimmung des Vermieters ganz
 
 oder teilweise untervermieten.
 2 Der Vermieter kann die Zustimmung nur verweigern, wenn:
@@ -5017,7 +4958,6 @@ des Mietverhältschweigend vereinbart, so endet das Mietverhältnis ohne Kündig
 nisses
 I. Ablauf der ver- mit Ablauf dieser Dauer.
 einbarten Dauer
-
 2 Setzen die Parteien das Mietverhältnis stillschweigend fort, so gilt es
 
 als unbefristetes Mietverhältnis.
@@ -5167,10 +5107,10 @@ P. Rückgabe
 der Sache
 I. Im allgemeinen
 
-1 Der Mieter muss die Sache in dem Zustand zurückgeben, der sich aus
+1 Der Mieter muss die Sache in dem Zustand zurückgeben, der sich
 
 Art. 267
-dem vertragsgemässen Gebrauch ergibt.
+aus dem vertragsgemässen Gebrauch ergibt.
 2 Vereinbarungen, in denen sich der Mieter im voraus verpflichtet, bei
 
 Beendigung des Mietverhältnisses eine Entschädigung zu entrichten,
@@ -5195,27 +5135,26 @@ und Mängel, für die der Mieter einzustehen hat, diesem sofort melden.
 
 es sich nicht um Mängel handelt, die bei übungsgemässer Untersuchung nicht erkennbar waren.
 3 Entdeckt der Vermieter solche Mängel später, so muss er sie dem
-Mieter sofort melden.
 
+Mieter sofort melden.
 Art. 268
 Q. Retentionsrecht des
 Vermieters
 I. Umfang
 
-1 Der Vermieter von Geschäftsräumen hat für einen verfallenen Jahreszins und den laufenden Halbjahreszins ein Retentionsrecht an den beweglichen Sachen, die sich in den vermieteten Räumen befinden und
-zu deren Einrichtung oder Benutzung gehören.
-2 Das
+1 Der Vermieter von Geschäftsräumen hat für einen verfallenen Jahres-
 
-Retentionsrecht des Vermieters umfasst die vom Untermieter
+zins und den laufenden Halbjahreszins ein Retentionsrecht an den beweglichen Sachen, die sich in den vermieteten Räumen befinden und
+zu deren Einrichtung oder Benutzung gehören.
+2 Das Retentionsrecht des Vermieters umfasst die vom Untermieter
+
 eingebrachten Gegenstände insoweit, als dieser seinen Mietzins nicht
 bezahlt hat.
-
 3 Ausgeschlossen
 
 ist das Retentionsrecht an Sachen, die durch die
 Gläubiger des Mieters nicht gepfändet werden könnten.
 Art. 268a
-
 II. Sachen
 Dritter
 
@@ -5224,9 +5163,9 @@ Dritter
 wissen musste, dass sie nicht dem Mieter gehören, sowie an gestohlenen, verlorenen oder sonstwie abhanden gekommenen Sachen gehen
 dem Retentionsrecht des Vermieters vor.
 2 Erfährt der Vermieter erst während der Mietdauer, dass Sachen, die
+
 der Mieter eingebracht hat, nicht diesem gehören, so erlischt sein Retentionsrecht an diesen Sachen, wenn er den Mietvertrag nicht auf den
 nächstmöglichen Termin kündigt.
-
 Art. 268b
 III. Geltendmachung
 
@@ -5350,10 +5289,11 @@ des Mietzinses
 I. Herabsetzungsbegehren
 1. Anfangsmietzins
 
-1 Der Mieter kann den Anfangsmietzins innert 30 Tagen nach Übernahme der Sache bei der Schlichtungsbehörde als missbräuchlich im
+1 Der Mieter kann den Anfangsmietzins innert 30 Tagen nach Über-
+
+nahme der Sache bei der Schlichtungsbehörde als missbräuchlich im
 Sinne der Artikel 269 und 269a anfechten und dessen Herabsetzung
 verlangen, wenn:
-
 a.
 
 er sich wegen einer persönlichen oder familiären Notlage oder
@@ -5458,9 +5398,10 @@ Art. 271a
 II. Kündigung
 durch den Vermieter
 
-1 Die
+1 Die Kündigung durch den
 
-Kündigung durch den Vermieter ist insbesondere anfechtbar,
+Vermieter ist insbesondere anfechtbar,
+
 wenn sie ausgesprochen wird:
 a.
 
@@ -5626,10 +5567,9 @@ zweite Erstreckung verzichten.
 Art. 272c
 IV. Weitergeltung des Mietvertrags
 
-1 Jede Partei
+1 Jede Partei kann verlangen, dass der Vertrag im Erstreckungsent-
 
-kann verlangen, dass der Vertrag im Erstreckungsentscheid veränderten Verhältnissen angepasst wird.
-
+scheid veränderten Verhältnissen angepasst wird.
 2 Ist der Vertrag im Erstreckungsentscheid nicht geändert worden, so
 
 gilt er während der Erstreckung unverändert weiter; vorbehalten bleiben die gesetzlichen Anpassungsmöglichkeiten.
@@ -5675,7 +5615,6 @@ Ablauf der Vertragsdauer.
 
 Begehren um eine zweite Erstreckung muss der Mieter der
 Schlichtungsbehörde spätestens 60 Tage vor Ablauf der ersten einreichen.
-
 4 Die Schlichtungsbehörde versucht, eine Einigung zwischen den Par-
 
 teien herbeizuführen. Kommt keine Einigung zustande, so fällt sie einen Entscheid über die Ansprüche der Vertragsparteien.
@@ -5708,10 +5647,11 @@ E. Untermiete
 
 hältnis nicht aufgelöst ist. Die Untermiete kann nur für die Dauer des
 Hauptmietverhältnisses erstreckt werden.
-2 Bezweckt die Untermiete hauptsächlich die Umgehung der Vorschriften über den Kündigungsschutz, so wird dem Untermieter ohne
+2 Bezweckt
+
+die Untermiete hauptsächlich die Umgehung der Vorschriften über den Kündigungsschutz, so wird dem Untermieter ohne
 Rücksicht auf das Hauptmietverhältnis Kündigungsschutz gewährt.
 Wird das Hauptmietverhältnis gekündigt, so tritt der Vermieter anstelle des Mieters in den Vertrag mit dem Untermieter ein.
-
 Art. 273c
 F. Zwingende
 Bestimmungen
@@ -5761,10 +5701,11 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2 Vermieter und Mieter sind durch ihre Verbände oder andere Organisationen, die ähnliche Interessen wahrnehmen, in den Schlichtungsbehörden paritätisch vertreten.
-3 Die Kantone können die paritätischen Organe, die in Rahmenmiet-
+2 Vermieter und Mieter sind durch ihre Verbände oder andere Organi-
 
-verträgen oder ähnlichen Abkommen vorgesehen sind, als Schlichtungsbehörden bezeichnen.
+sationen, die ähnliche Interessen wahrnehmen, in den Schlichtungsbehörden paritätisch vertreten.
+3 Die Kantone können die paritätischen Organe, die in Rahmenmietverträgen oder ähnlichen Abkommen vorgesehen sind, als Schlichtungsbehörden bezeichnen.
+
 C. ...
 
 Art. 274b
@@ -5801,7 +5742,6 @@ II. Schlichtungsverfahren
 
 teien herbeizuführen. Die Einigung gilt als gerichtlicher Vergleich.
 2 Kommt keine Einigung zustande, so fällt die Schlichtungsbehörde in
-
 den vom Gesetz vorgesehenen Fällen einen Entscheid; in den anderen
 Fällen stellt sie das Nichtzustandekommen der Einigung fest.
 3 Weist die Schlichtungsbehörde ein Begehren des Mieters betreffend
@@ -5904,13 +5844,12 @@ Pachtverträge über landwirtschaftliche Gewerbe oder über
 Grundstücke zur landwirtschaftlichen Nutzung gilt das Bundesgesetz
 vom 4. Oktober 198562 über die landwirtschaftliche Pacht, soweit es
 besondere Regelungen enthält.
-2 Im
+2 Im übrigen
 
-übrigen gilt das Obligationenrecht, ausser den Bestimmungen
+gilt das Obligationenrecht, ausser den Bestimmungen
 über die Pacht von Wohn- und Geschäftsräumen und denjenigen über
 die Behörden und das Verfahren.
 Art. 277
-
 B. Inventaraufnahme
 
 Umfasst die Pacht auch Geräte, Vieh oder Vorräte, so muss jede Partei
@@ -5923,12 +5862,11 @@ Verpächters
 I. Übergabe der
 Sache
 
-1 Der
+1 Der Verpächter ist verpflichtet, die Sache zum vereinbarten Zeit-
 
 Art. 278
-Verpächter ist verpflichtet, die Sache zum vereinbarten Zeitpunkt in einem zur vorausgesetzten Benutzung und Bewirtschaftung
+punkt in einem zur vorausgesetzten Benutzung und Bewirtschaftung
 tauglichen Zustand zu übergeben.
-
 2 Ist
 
 bei Beendigung des vorangegangenen Pachtverhältnisses ein
@@ -5972,15 +5910,13 @@ der Nebenkosten
 
 1 Der Pächter muss den Pachtzins und allenfalls die Nebenkosten am
 
-2. Zahlungsrückstand des Pächters
-
-1 Ist der Pächter nach der Übernahme der Sache mit der Zahlung fälli-
-
 Ende eines Pachtjahres, spätestens aber am Ende der Pachtzeit bezahlen, wenn kein anderer Zeitpunkt vereinbart oder ortsüblich ist.
 2 Für die Nebenkosten gilt Artikel 257a.
 
 Art. 282
-ger Pachtzinse oder Nebenkosten im Rückstand, so kann ihm der Verpächter schriftlich eine Zahlungsfrist von mindestens 60 Tagen setzen
+2. Zahlungsrückstand des Pächters
+
+1 Ist der Pächter nach der Übernahme der Sache mit der Zahlung fälliger Pachtzinse oder Nebenkosten im Rückstand, so kann ihm der Verpächter schriftlich eine Zahlungsfrist von mindestens 60 Tagen setzen
 und ihm androhen, dass bei unbenütztem Ablauf der Frist das Pachtverhältnis gekündigt werde.
 2 Bezahlt der Pächter innert der gesetzten Frist nicht, so kann der Ver-
 
@@ -6005,26 +5941,19 @@ wirtschaften, insbesondere für nachhaltige Ertragsfähigkeit sorgen.
 
 Nachbarn Rücksicht nehmen.
 Art. 284
-2 Er
+2 Er muss die kleineren Reparaturen nach Ortsgebrauch vornehmen
 
-muss die kleineren Reparaturen nach Ortsgebrauch vornehmen
 sowie die Geräte und Werkzeuge von geringem Wert ersetzen, wenn
 sie durch Alter oder Gebrauch nutzlos geworden sind.
 Art. 285
-
 3. Pflichtverletzung
 
-1 Verletzt
+1 Verletzt der Pächter trotz schriftlicher Mahnung des Verpächters sei-
 
-der Pächter trotz schriftlicher Mahnung des Verpächters
-seine Pflicht zu Sorgfalt, Rücksichtnahme oder Unterhalt weiter, so
-dass dem Verpächter oder den Hausbewohnern die Fortsetzung des
-Pachtverhältnisses nicht mehr zuzumuten ist, so kann der Verpächter
-fristlos, bei Wohn- und Geschäftsräumen mit einer Frist von mindestens 30 Tagen auf Ende eines Monats kündigen.
-
-2 Der
-
-Verpächter von Wohn- oder Geschäftsräumen kann jedoch
+ne Pflicht zu Sorgfalt, Rücksichtnahme oder Unterhalt weiter, so dass
+dem Verpächter oder den Hausbewohnern die Fortsetzung des Pachtverhältnisses nicht mehr zuzumuten ist, so kann der Verpächter fristlos, bei Wohn- und Geschäftsräumen mit einer Frist von mindestens
+30 Tagen auf Ende eines Monats kündigen.
+2 Der Verpächter von Wohn- oder Geschäftsräumen kann jedoch
 fristlos kündigen, wenn der Pächter vorsätzlich der Sache schweren
 Schaden zufügt.
 
@@ -6050,7 +5979,9 @@ IV. Duldungspflicht
 
 gung von Mängeln oder zur Behebung oder Vermeidung von Schäden
 notwendig sind.
-2 Der Pächter muss dem Verpächter gestatten, die Sache zu besichtigen, soweit dies für den Unterhalt, den Verkauf oder die Wiederverpachtung notwendig ist.
+2 Der Pächter muss dem Verpächter gestatten, die Sache zu besichti-
+
+gen, soweit dies für den Unterhalt, den Verkauf oder die Wiederverpachtung notwendig ist.
 3 Der
 
 Verpächter muss dem Pächter Arbeiten und Besichtigungen
@@ -6058,7 +5989,6 @@ rechtzeitig anzeigen und bei der Durchführung auf die Interessen des
 Pächters Rücksicht nehmen; für allfällige Ansprüche des Pächters auf
 Herabsetzung des Pachtzinses und auf Schadenersatz gilt das Mietrecht (Art. 259d und 259e) sinngemäss.
 Art. 288
-
 E. Rechte des
 Pächters bei
 Nichterfüllung
@@ -6114,9 +6044,7 @@ Art. 289a
 II. Durch
 den Pächter
 
-1 Der
-
-Pächter braucht die schriftliche Zustimmung des Verpächters
+1 Der Pächter braucht die schriftliche Zustimmung des Verpächters
 
 für:
 a.
@@ -6129,6 +6057,7 @@ b.
 Erneuerungen und Änderungen an der Sache, die über den ordentlichen Unterhalt hinausgehen.
 
 2 Hat der Verpächter zugestimmt, so kann er die Wiederherstellung des
+
 früheren Zustandes nur verlangen, wenn dies schriftlich vereinbart
 worden ist.
 3 Hat der Verpächter einer Änderung nach Absatz 1 Buchstabe a nicht
@@ -6160,8 +6089,8 @@ H. Unterpacht
 
 oder teilweise unterverpachten oder vermieten.
 2 Der Verpächter kann die Zustimmung zur Vermietung einzelner zur
-Sache gehörender Räume nur verweigern, wenn:
 
+Sache gehörender Räume nur verweigern, wenn:
 a.
 
 der Pächter sich weigert, dem Verpächter die Bedingungen der
@@ -6233,6 +6162,7 @@ nisses
 I. Ablauf der ver- mit Ablauf dieser Dauer.
 einbarten Dauer
 2 Setzen die Parteien das Pachtverhältnis stillschweigend fort, so gilt
+
 es zu den gleichen Bedingungen jeweils für ein weiteres Jahr, wenn
 nichts anderes vereinbart ist.
 3 Die Parteien können das fortgesetzte Pachtverhältnis mit der gesetz-
@@ -6294,12 +6224,10 @@ IV. Form der
 Kündigung bei
 Wohn- und Geschäftsräumen
 
-1 Verpächter und
+1 Verpächter und Pächter von Wohn- und Geschäftsräumen müssen
 
 Art. 298
-Pächter von Wohn- und Geschäftsräumen müssen
 schriftlich kündigen.
-
 2 Der Verpächter muss mit einem Formular kündigen, das vom Kanton
 
 genehmigt ist und das angibt, wie der Pächter vorzugehen hat, wenn er
@@ -6347,9 +6275,10 @@ der Sache
 und Meldung
 an den Pächter
 
-1 Bei der Rückgabe muss der Verpächter den Zustand der Sache prüfen
+1 Bei der Rückgabe muss der Verpächter den Zustand der Sache prü-
 
-und Mängel, für die der Pächter einzustehen hat, diesem sofort melden.
+fen und Mängel, für die der Pächter einzustehen hat, diesem sofort
+melden.
 2 Versäumt dies der Verpächter, so verliert er seine Ansprüche, soweit
 
 es sich nicht um Mängel handelt, die bei übungsgemässer Untersuchung nicht erkennbar waren.
@@ -6454,11 +6383,10 @@ Art. 306
 B. Wirkung
 I. Gebrauchsrecht des Entlehners
 
-1 Der
+1 Der Entlehner darf von der geliehenen Sache nur denjenigen Ge-
 
-Entlehner darf von der geliehenen Sache nur denjenigen Gebrauch machen, der sich aus dem Vertrage oder, wenn darüber nichts
+brauch machen, der sich aus dem Vertrage oder, wenn darüber nichts
 vereinbart ist, aus ihrer Beschaffenheit oder Zweckbestimmung ergibt.
-
 2 Er darf den Gebrauch nicht einem andern überlassen.
 3 Handelt der Entlehner diesen Bestimmungen zuwider, so haftet er
 
@@ -6479,13 +6407,13 @@ III. Haftung
 mehrerer Entlehner
 
 Haben mehrere eine Sache gemeinschaftlich entlehnt, so haften sie solidarisch.
+Art. 309
 
 C. Beendigung
 I. Bei bestimmtem Gebrauch
 
 1 Ist für die Gebrauchsleihe eine bestimmte Dauer nicht vereinbart, so
 
-Art. 309
 endigt sie, sobald der Entlehner den vertragsmässigen Gebrauch gemacht hat oder mit Ablauf der Zeit, binnen deren dieser Gebrauch
 hätte stattfinden können.
 2 Der Verleiher kann die Sache früher zurückfordern, wenn der Ent-
@@ -6553,10 +6481,10 @@ vom Eintritte des Verzuges an gerechnet.
 III. Zahlungsunfähigkeit des
 Borgers
 
-1 Der
+1 Der Darleiher kann
 
 Art. 316
-Darleiher kann die Aushändigung des Darlehens verweigern,
+die Aushändigung des Darlehens verweigern,
 wenn der Borger seit dem Vertragsabschlusse zahlungsunfähig geworden ist.
 
 2 Diese Befugnis steht dem Darleiher auch dann zu, wenn die Zah-
@@ -6580,7 +6508,6 @@ dem Borger statt der verabredeten Geldsumme Wertpapiere
 oder Waren gegeben worden, so gilt als Darlehenssumme der Kurswert
 oder der Marktpreis, den diese Papiere oder Waren zur Zeit und am
 Orte der Hingabe hatten.
-
 2 Eine entgegenstehende Übereinkunft ist nichtig.
 
 Art. 318
@@ -6598,13 +6525,11 @@ A. Begriff und
 Entstehung
 I. Begriff
 
-1 Durch
+1 Durch den Einzelarbeitsvertrag verpflichtet sich der Arbeitnehmer
 
-den Einzelarbeitsvertrag verpflichtet sich der Arbeitnehmer
 auf bestimmte oder unbestimmte Zeit zur Leistung von Arbeit im
 Dienst des Arbeitgebers und dieser zur Entrichtung eines Lohnes, der
 nach Zeitabschnitten (Zeitlohn) oder nach der geleisteten Arbeit (Akkordlohn) bemessen wird.
-
 2 Als Einzelarbeitsvertrag gilt auch der Vertrag, durch den sich ein Ar-
 
 beitnehmer zur regelmässigen Leistung von stunden-, halbtage- oder
@@ -6652,8 +6577,7 @@ II. Sorgfaltsund Treuepflicht
 1 Der Arbeitnehmer hat die ihm übertragene Arbeit sorgfältig auszu-
 
 Art. 321a
-führen und die berechtigten Interessen des Arbeitgebers in guten
-Treuen zu wahren.
+führen und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren.
 2 Er hat Maschinen, Arbeitsgeräte, technische Einrichtungen und An-
 
 lagen sowie Fahrzeuge des Arbeitgebers fachgerecht zu bedienen und
@@ -6716,10 +6640,9 @@ Art. 321e
 VI. Haftung des
 Arbeitnehmers
 
-1 Der
+1 Der Arbeitnehmer ist für den Schaden verantwortlich, den er ab-
 
-Arbeitnehmer ist für den Schaden verantwortlich, den er absichtlich oder fahrlässig dem Arbeitgeber zufügt.
-
+sichtlich oder fahrlässig dem Arbeitgeber zufügt.
 2 Das Mass der Sorgfalt, für die der Arbeitnehmer einzustehen hat, be-
 
 stimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse,
@@ -6829,12 +6752,10 @@ gewähren vermag.
 Art. 323a
 2. Lohnrückbehalt
 
-1 Sofern
+1 Sofern es verabredet oder üblich oder durch Normalarbeitsvertrag
 
-es verabredet oder üblich oder durch Normalarbeitsvertrag
 oder Gesamtarbeitsvertrag bestimmt ist, darf der Arbeitgeber einen
 Teil des Lohnes zurückbehalten.
-
 2 Von dem am einzelnen Zahltag fälligen Lohn darf nicht mehr als ein
 
 Zehntel des Lohnes und im gesamten nicht mehr als der Lohn für eine
@@ -6890,11 +6811,9 @@ mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen ist
 
 nicht längere Zeitabschnitte bestimmt, so hat der Arbeitgeber im ersten
 Dienstjahr den Lohn für drei Wochen und nachher für eine angemessene längere Zeit zu entrichten, je nach der Dauer des Arbeitsverhältnisses und den besonderen Umständen.
-3 Bei
+3 Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der
 
-Schwangerschaft und Niederkunft der Arbeitnehmerin hat der
 Arbeitgeber den Lohn im gleichen Umfang zu entrichten.
-
 4 Durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeits-
 
 vertrag kann eine von den vorstehenden Bestimmungen abweichende
@@ -6902,17 +6821,14 @@ Regelung getroffen werden, wenn sie für den Arbeitnehmer mindestens gleichwerti
 Art. 324b
 b. Ausnahmen
 
-1 Ist
+1 Ist der Arbeitnehmer auf Grund gesetzlicher Vorschrift gegen die
 
-der Arbeitnehmer auf Grund gesetzlicher Vorschrift gegen die
 wirtschaftlichen Folgen unverschuldeter Arbeitsverhinderung aus
 Gründen, die in seiner Person liegen, obligatorisch versichert, so hat
 der Arbeitgeber den Lohn nicht zu entrichten, wenn die für die beschränkte Zeit geschuldeten Versicherungsleistungen mindestens vier
 Fünftel des darauf entfallenden Lohnes decken.
+2 Sind die Versicherungsleistungen geringer, so hat der Arbeitgeber
 
-2 Sind die Versicherungsleistungen geringer, so
-
-hat der Arbeitgeber
 die Differenz zwischen diesen und vier Fünfteln des Lohnes zu entrichten.
 
 104
@@ -6929,16 +6845,16 @@ Art. 32565
 IV. Abtretung
 und Verpfändung von Lohnforderungen
 
-1 Zur
+1 Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungs-
 
-Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann der Arbeitnehmer künftige Lohnforderungen so weit
+pflichten kann der Arbeitnehmer künftige Lohnforderungen so weit
 abtreten oder verpfänden, als sie pfändbar sind; auf Ansuchen eines
 Beteiligten setzt das Betreibungsamt am Wohnsitz des Arbeitnehmers
 den nach Artikel 93 des Schuldbetreibungs- und Konkursgesetzes66
 unpfändbaren Betrag fest.
 2 Die Abtretung und die Verpfändung künftiger Lohnforderungen zur
-
 Sicherung anderer Verbindlichkeiten sind nichtig.
+
 Art. 326
 V. Akkordlohnarbeit
 1. Zuweisung
@@ -6970,6 +6886,7 @@ Art. 326a
 ihm der Arbeitgeber den Akkordlohnansatz vor Beginn der einzelnen
 Arbeit bekanntzugeben.
 2 Unterlässt der Arbeitgeber diese Bekanntgabe, so hat er den Lohn
+
 nach dem für gleichartige oder ähnliche Arbeiten festgesetzten Ansatz
 zu entrichten.
 
@@ -7085,11 +7002,9 @@ Unfall an der Arbeitsleistung verhindert, so hat der Arbeitgeber Pflege
 und ärztliche Behandlung für eine beschränkte Zeit zu gewähren, im
 ersten Dienstjahr für drei Wochen und nachher für eine angemessene
 längere Zeit, je nach der Dauer des Arbeitsverhältnisses und den besonderen Umständen.
-3 Bei
+3 Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der
 
-Schwangerschaft und Niederkunft der Arbeitnehmerin hat der
 Arbeitgeber die gleichen Leistungen zu gewähren.
-
 Art. 328b71
 3. Bei der Bearbeitung von Personendaten
 
@@ -7103,8 +7018,7 @@ soweit sie dessen Eignung für das Arbeitsverhältnis betreffen oder zur
 
 Zweiter Satz eingefügt durch Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März
 1995, in Kraft seit 1. Juli 1996 (SR 151.1).
-Berichtigt von der Redaktionskommission der BVers (Art. 33 des
-Geschäftsverkehrsgesetzes – SR 171.11).
+Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
 Fassung gemäss Anhang Ziff. 3 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft
 seit 1. Juli 1996 (SR 151.1).
 Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in
@@ -7147,12 +7061,10 @@ a. Dauer
 vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr
 wenigstens fünf Wochen Ferien zu gewähren.74
 2 ...75
-3 Für
-
-ein unvollständiges Dienstjahr sind Ferien entsprechend der
+3 Für ein unvollständiges Dienstjahr sind Ferien entsprechend der
 Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
-Art. 329b
 
+Art. 329b
 b. Kürzung
 
 1 Ist der Arbeitnehmer durch sein Verschulden während eines Dienst-
@@ -7195,7 +7107,6 @@ Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine
 von den Absätzen 2 und 3 abweichende Regelung getroffen werden,
 wenn sie für den Arbeitnehmer im ganzen mindestens gleichwertig
 ist.78
-
 Art. 329c
 c. Zusammenhang und Zeitpunkt
 
@@ -7220,8 +7131,7 @@ durch Geldleistungen oder andere Vergünstigungen abgegolten werden.
 
 einen Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers verletzt, so kann dieser den Ferienlohn verweigern und bereits bezahlten Ferienlohn zurückverlangen.
 Art. 329e80
-3. Urlaub für
-ausserschulische
+3. Urlaub für ausserschulische
 Jugendarbeit
 
 77
@@ -7229,9 +7139,7 @@ Jugendarbeit
 79
 80
 
-1 Der Arbeitgeber hat dem Arbeitnehmer bis zum vollendeten 30. Al-
-
-tersjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen ausserschulischer Jugendarbeit in einer kulturellen
+1 Der Arbeitgeber hat dem Arbeitnehmer bis zum vollendeten 30. Altersjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen ausserschulischer Jugendarbeit in einer kulturellen
 oder sozialen Organisation sowie für die dazu notwendige Aus- und
 Weiterbildung jedes Dienstjahr Jugendurlaub bis zu insgesamt einer
 Arbeitswoche zu gewähren.
@@ -7249,8 +7157,11 @@ Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (S
 
 Obligationenrecht
 
-2 Der Arbeitnehmer hat während des Jugendurlaubs keinen Lohnanspruch. Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann zugunsten des Arbeitnehmers eine andere Regelung getroffen werden.
+2 Der Arbeitnehmer hat während des Jugendurlaubs keinen Lohnan-
+
+spruch. Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann zugunsten des Arbeitnehmers eine andere Regelung getroffen werden.
 3 Über den Zeitpunkt und die Dauer des Jugendurlaubs einigen sich
+
 Arbeitgeber und Arbeitnehmer; sie berücksichtigen dabei ihre beidseitigen Interessen. Kommt eine Einigung nicht zustande, dann muss der
 Jugendurlaub gewährt werden, wenn der Arbeitnehmer dem Arbeitgeber die Geltendmachung seines Anspruches zwei Monate im voraus
 angezeigt hat. Nicht bezogene Jugendurlaubstage verfallen am Ende
@@ -7302,12 +7213,13 @@ D. Personalvorsorge
 I. Pflichten des
 Arbeitgebers81
 
+1 Macht
+
 der Arbeitgeber Zuwendungen für die Personalvorsorge82
 oder leisten die Arbeitnehmer Beiträge daran, so hat der Arbeitgeber
 diese Zuwendungen und Beiträge auf eine Stiftung, eine Genossenschaft oder eine Einrichtung des öffentlichen Rechtes zu übertragen.
-1 Macht
-
 2 Werden die Zuwendungen des Arbeitgebers und allfällige Beiträge
+
 des Arbeitnehmers zu dessen Gunsten für eine Kranken-, Unfall-, Lebens-, Invaliden- oder Todesfallversicherung bei einer der Versicherungsaufsicht unterstellten Unternehmung oder bei einer anerkannten
 Krankenkasse verwendet, so hat der Arbeitgeber die Übertragung gemäss vorstehendem Absatz nicht vorzunehmen, wenn dem Arbeitnehmer mit dem Eintritt des Versicherungsfalles ein selbständiges Forderungsrecht gegen den Versicherungsträger zusteht.
 3 Hat
@@ -7393,6 +7305,7 @@ auf Altersleistungen seinen Anspruch auf Vorsorgeleistungen oder einen Betrag bi
 nen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen, wenn
 der Arbeitnehmer eine dadurch mitfinanzierte Wohnung selbst benutzt.
 3 Die Verpfändung bedarf zu ihrer Gültigkeit der schriftlichen Anzeige
+
 an die Vorsorgeeinrichtung.
 4 Arbeitnehmer,
 
@@ -7423,6 +7336,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 spruch gehabt hätten, oder die Hälfte der Freizügigkeitsleistung im
 Zeitpunkt der Verpfändung als Pfand einsetzen.
 5 Ist der Arbeitnehmer verheiratet, so ist die Verpfändung nur zulässig,
+
 wenn sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung
 nicht einholen oder wird sie ihm verweigert, so kann er das Gericht anrufen.
 6 Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung
@@ -7444,17 +7358,14 @@ Art. 331e93
 2. Vorbezug
 
 1 Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs
-
 auf Altersleistungen von seiner Vorsorgeeinrichtung einen Betrag für
 Wohneigentum zum eigenen Bedarf geltend machen.
-2 Arbeitnehmer
+2 Arbeitnehmer dürfen bis zum 50. Altersjahr einen Betrag bis zur Hö-
 
-dürfen bis zum 50. Altersjahr einen Betrag bis zur
-Höhe der Freizügigkeitsleistung beziehen. Versicherte, die das
+he der Freizügigkeitsleistung beziehen. Versicherte, die das
 50. Altersjahr überschritten haben, dürfen höchstens die Freizügigkeitsleistung, auf die sie im 50. Altersjahr Anspruch gehabt hätten,
 oder die Hälfte der Freizügigkeitsleistung im Zeitpunkt des Bezuges in
 Anspruch nehmen.
-
 3 Der Arbeitnehmer kann diesen Betrag auch für den Erwerb von An-
 
 teilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen verwenden, wenn er eine dadurch mitfinanzierte Wohnung selbst
@@ -7511,7 +7422,9 @@ Schutzfähigkeit dem Arbeitgeber.
 Erfindungen ausbedingen, die vom Arbeitnehmer bei Ausübung seiner
 dienstlichen Tätigkeit, aber nicht in Erfüllung seiner vertraglichen
 Pflichten gemacht werden.
-3 Der Arbeitnehmer, der eine Erfindung gemäss dem vorstehenden Absatz macht, hat davon dem Arbeitgeber schriftlich Kenntnis zu geben;
+3 Der Arbeitnehmer, der eine Erfindung gemäss dem vorstehenden Ab-
+
+satz macht, hat davon dem Arbeitgeber schriftlich Kenntnis zu geben;
 dieser hat ihm innert sechs Monaten schriftlich mitzuteilen, ob er die
 Erfindung erwerben will oder sie dem Arbeitnehmer freigibt.
 4 Wird die Erfindung dem Arbeitnehmer nicht freigegeben, so hat ihm
@@ -7610,13 +7523,11 @@ b.
 die rechtlichen, wirtschaftlichen und sozialen Folgen des
 Übergangs für die Arbeitnehmer.
 
-2 Sind infolge des Übergangs Massnahmen beabsichtigt,
+2 Sind infolge des Übergangs Massnahmen beabsichtigt, welche die
 
-welche die
 Arbeitnehmer betreffen, so ist die Arbeitnehmervertretung oder, falls
 es keine solche gibt, sind die Arbeitnehmer rechtzeitig vor dem Entscheid über diese Massnahmen zu konsultieren.
 Art. 334102
-
 G. Beendigung
 des Arbeitsverhältnisses
 I. Befristetes
@@ -7624,18 +7535,22 @@ Arbeitsverhältnis
 
 1 Ein befristetes Arbeitsverhältnis endigt ohne Kündigung.
 2 Wird ein befristetes Arbeitsverhältnis nach Ablauf der vereinbarten
+
 Dauer stillschweigend fortgesetzt, so gilt es als unbefristetes Arbeitsverhältnis.
-3 Nach Ablauf von zehn Jahren kann jede Vertragspartei ein auf längere Dauer abgeschlossenes befristetes Arbeitsverhältnis jederzeit mit
+3 Nach Ablauf von zehn Jahren kann jede Vertragspartei ein auf läng-
+
+ere Dauer abgeschlossenes befristetes Arbeitsverhältnis jederzeit mit
 einer Kündigungsfrist von sechs Monaten auf das Ende eines Monats
 kündigen.
-
 Art. 335103
 II. Unbefristetes
 Arbeitsverhältnis
 1. Kündigung im
 allgemeinen
 
-1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
+1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei ge-
+
+kündigt werden.
 2 Der Kündigende muss die Kündigung schriftlich begründen, wenn
 
 die andere Partei dies verlangt.
@@ -7685,16 +7600,12 @@ Probezeit darf jedoch auf höchstens drei Monate verlängert werden.
 einer effektiven Verkürzung der Probezeit infolge Krankheit,
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit.
 Art. 335c 106
-
 c. nach Ablauf
 der Probezeit
 
-1 Das
-
-Arbeitsverhältnis kann im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat, im zweiten bis und mit dem neunten
+1 Das Arbeitsverhältnis kann im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat, im zweiten bis und mit dem neunten
 Dienstjahr mit einer Frist von zwei Monaten und nachher mit einer
 Frist von drei Monaten je auf das Ende eines Monats gekündigt werden.
-
 2 Diese Fristen dürfen durch schriftliche Abrede, Normalarbeitsvertrag
 
 oder Gesamtarbeitsvertrag abgeändert werden; unter einen Monat dürfen sie jedoch nur durch Gesamtarbeitsvertrag und nur für das erste
@@ -7742,8 +7653,7 @@ Art. 335e108
 
 1 Die Bestimmungen über die Massenentlassung gelten auch für befri-
 
-stete Arbeitsverhältnisse, wenn diese vor Ablauf der vereinbarten
-Dauer enden.
+stete Arbeitsverhältnisse, wenn diese vor Ablauf der vereinbarten Dauer enden.
 2 Sie gelten nicht für Betriebseinstellungen infolge gerichtlicher Ent-
 
 scheidungen.
@@ -7794,7 +7704,6 @@ dieser Anzeige zuzustellen.
 mervertretung (Art. 335f) und alle zweckdienlichen Angaben über die
 beabsichtigte Massenentlassung enthalten.
 3 Das kantonale Arbeitsamt sucht nach Lösungen für die Probleme,
-
 welche die beabsichtigte Massenentlassung aufwirft. Die Arbeitneh-
 
 108
@@ -7813,19 +7722,18 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 mervertretung oder, falls es keine solche gibt, die Arbeitnehmer können ihm ihre Bemerkungen einreichen.
-4 Ist das Arbeitsverhältnis im Rahmen einer Massenentlassung gekün-
-
-digt worden, so endet es 30 Tage nach der Anzeige der beabsichtigten
+4 Ist das Arbeitsverhältnis im Rahmen einer Massenentlassung gekündigt worden, so endet es 30 Tage nach der Anzeige der beabsichtigten
 Massenentlassung an das kantonale Arbeitsamt, ausser wenn die Kündigung nach den vertraglichen oder gesetzlichen Bestimmungen auf
 einen späteren Termin wirksam wird.
+
 Art. 336 111
 III. Kündigungsschutz
 1. Missbräuchliche Kündigung
 a. Grundsatz
 
 1 Die Kündigung eines Arbeitsverhältnisses ist missbräuchlich, wenn
-
 eine Partei sie ausspricht:
+
 a.
 
 wegen einer Eigenschaft, die der anderen Partei kraft ihrer Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb;
@@ -7886,11 +7794,10 @@ b. Sanktionen
 1 Die Partei, die das Arbeitsverhältnis missbräuchlich kündigt, hat der
 
 anderen Partei eine Entschädigung auszurichten.
-2 Die Entschädigung wird
+2 Die Entschädigung wird vom Richter unter Würdigung aller Um-
 
-vom Richter unter Würdigung aller Umstände festgesetzt, darf aber den Betrag nicht übersteigen, der dem
+stände festgesetzt, darf aber den Betrag nicht übersteigen, der dem
 Lohn des Arbeitnehmers für sechs Monate entspricht. Schadenersatzansprüche aus einem anderen Rechtstitel sind vorbehalten.
-
 3 Ist
 
 die Kündigung nach Artikel 336 Absatz 2 Buchstabe c missbräuchlich, so darf die Entschädigung nicht mehr als den Lohn des
@@ -7922,6 +7829,7 @@ Arbeitgeber
 120
 
 1 Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis
+
 nicht kündigen:
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994
@@ -7980,7 +7888,9 @@ Art. 336d121
 b. durch den
 Arbeitnehmer
 
-1 Nach Ablauf der Probezeit darf der Arbeitnehmer das Arbeitsverhältnis nicht kündigen, wenn ein Vorgesetzter, dessen Funktionen er auszuüben vermag, oder der Arbeitgeber selbst unter den in Artikel 336c
+1 Nach Ablauf der Probezeit darf der Arbeitnehmer das Arbeitsverhält-
+
+nis nicht kündigen, wenn ein Vorgesetzter, dessen Funktionen er auszuüben vermag, oder der Arbeitgeber selbst unter den in Artikel 336c
 Absatz 1 Buchstabe a angeführten Voraussetzungen an der Ausübung
 der Tätigkeit verhindert ist und der Arbeitnehmer dessen Tätigkeit
 während der Verhinderung zu übernehmen hat.
@@ -7990,8 +7900,7 @@ während der Verhinderung zu übernehmen hat.
 
 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
-120 Berichtigt von der Redaktionskommission der BVers (Art. 33 des
-Geschäftsverkehrsgesetzes – SR 171.11).
+120 Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
 121 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988
 1472 1479; BBl 1984 II 551).
 
@@ -8101,19 +8010,18 @@ oder des Arbeitgebers
 Arbeitnehmers
 
 1 Mit dem Tod des Arbeitnehmers erlischt das Arbeitsverhältnis.
+2 Der Arbeitgeber hat jedoch den Lohn für einen weiteren Monat und
+nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom
+Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten
+oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt
+hat.
 
+Art. 338a
 2. Tod des
 Arbeitgebers
 
 1 Mit dem Tod des Arbeitgebers geht das Arbeitsverhältnis auf die Er-
 
-2 Der Arbeitgeber hat jedoch den Lohn für einen weiteren Monat und
-
-nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom
-Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten
-oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt
-hat.
-Art. 338a
 ben über; die Vorschriften betreffend den Übergang des Arbeitsverhältnisses bei Betriebsnachfolge sind sinngemäss anwendbar.
 2 Ist das Arbeitsverhältnis wesentlich mit Rücksicht auf die Person des
 
@@ -8150,8 +8058,8 @@ schriftliche Abrede die Fälligkeit hinausgeschoben werden, jedoch in
 der Regel nicht mehr als sechs Monate, bei Geschäften mit gestaffelter
 Erfüllung nicht mehr als ein Jahr und bei Versicherungsverträgen sowie Geschäften, deren Durchführung mehr als ein halbes Jahr erfordert, nicht mehr als zwei Jahre.
 3 Die Forderung auf einen Anteil am Geschäftsergebnis wird fällig
-nach Massgabe von Artikel 323 Absatz 3.
 
+nach Massgabe von Artikel 323 Absatz 3.
 Art. 339a
 2. Rückgabepflichten
 
@@ -8173,10 +8081,10 @@ a. Voraussetzungen
 nehmers nach 20 oder mehr Dienstjahren, so hat ihm der Arbeitgeber
 eine Abgangsentschädigung auszurichten.
 2 Stirbt der Arbeitnehmer während des Arbeitsverhältnisses, so ist die
+
 Entschädigung dem überlebenden Ehegatten oder den minderjährigen
 Kindern oder bei Fehlen dieser Erben anderen Personen auszurichten,
 denen gegenüber er eine Unterstützungspflicht erfüllt hat.
-
 Art. 339c
 b. Höhe und
 Fälligkeit
@@ -8186,7 +8094,9 @@ Fälligkeit
 malarbeitsvertrag oder Gesamtarbeitsvertrag bestimmt werden, darf
 aber den Betrag nicht unterschreiten, der dem Lohn des Arbeitnehmers
 für zwei Monate entspricht.
-2 Ist die Höhe der Entschädigung nicht bestimmt, so ist sie vom Richter unter Würdigung aller Umstände nach seinem Ermessen festzusetzen, darf aber den Betrag nicht übersteigen, der dem Lohn des Arbeitnehmers für acht Monate entspricht.
+2 Ist die Höhe der Entschädigung nicht bestimmt, so ist sie vom Rich-
+
+ter unter Würdigung aller Umstände nach seinem Ermessen festzusetzen, darf aber den Betrag nicht übersteigen, der dem Lohn des Arbeitnehmers für acht Monate entspricht.
 3 Die Entschädigung kann herabgesetzt werden oder wegfallen, wenn
 
 das Arbeitsverhältnis vom Arbeitnehmer ohne wichtigen Grund gekün124
@@ -8212,20 +8122,19 @@ richtung, so können sie von der Abgangsentschädigung abgezogen
 werden, soweit diese Leistungen vom Arbeitgeber oder aufgrund seiner Zuwendungen von der Personalfürsorgeeinrichtung finanziert
 worden sind.126
 2 Der Arbeitgeber hat auch insoweit keine Entschädigung zu leisten,
-
 als er dem Arbeitnehmer künftige Vorsorgeleistungen verbindlich zusichert oder durch einen Dritten zusichern lässt.
+
 Art. 340
-VII. Konkurrenzverbot
-1. Voraussetzungen
+VII. Konkurrenz- 1 Der handlungsfähige Arbeitnehmer kann sich gegenüber dem Arbeitverbot
+geber schriftlich verpflichten, nach Beendigung des Arbeitsverhältnis1. Voraussetzungen
+ses sich jeder konkurrenzierenden Tätigkeit zu enthalten, insbesondere
 
-1 Der handlungsfähige Arbeitnehmer kann sich gegenüber dem Arbeit-
-
-geber schriftlich verpflichten, nach Beendigung des Arbeitsverhältnisses sich jeder konkurrenzierenden Tätigkeit zu enthalten, insbesondere
 weder auf eigene Rechnung ein Geschäft zu betreiben, das mit dem des
 Arbeitgebers in Wettbewerb steht, noch in einem solchen Geschäft tätig zu sein oder sich daran zu beteiligen.
-2 Das Konkurrenzverbot ist nur verbindlich, wenn das Arbeitsverhältnis dem Arbeitnehmer Einblick in den Kundenkreis oder in Fabrikations- und Geschäftsgeheimnisse gewährt und die Verwendung dieser
-Kenntnisse den Arbeitgeber erheblich schädigen könnte.
+2 Das Konkurrenzverbot ist nur verbindlich, wenn das Arbeitsverhält-
 
+nis dem Arbeitnehmer Einblick in den Kundenkreis oder in Fabrikations- und Geschäftsgeheimnisse gewährt und die Verwendung dieser
+Kenntnisse den Arbeitgeber erheblich schädigen könnte.
 Art. 340a
 2. Beschränkungen
 
@@ -8261,10 +8170,10 @@ Arbeitgeber erwachsenden Schaden zu ersetzen.
 und nichts anderes verabredet, so kann sich der Arbeitnehmer durch
 deren Leistung vom Verbot befreien; er bleibt jedoch für weiteren
 Schaden ersatzpflichtig.
-3 Ist es besonders schriftlich verabredet, so kann der Arbeitgeber neben
+3 Ist es besonders schriftlich verabredet, so kann der Arbeitgeber ne-
 
-der Konventionalstrafe und dem Ersatz weiteren Schadens die Beseitigung des vertragswidrigen Zustandes verlangen, sofern die verletzten
-oder bedrohten Interessen des Arbeitgebers und das Verhalten des Arbeitnehmers dies rechtfertigen.
+ben der Konventionalstrafe und dem Ersatz weiteren Schadens die Beseitigung des vertragswidrigen Zustandes verlangen, sofern die verletzten oder bedrohten Interessen des Arbeitgebers und das Verhalten
+des Arbeitnehmers dies rechtfertigen.
 Art. 340c
 4. Wegfall
 
@@ -8395,25 +8304,21 @@ seines gesetzlichen Vertreters
 Pflichten des
 Lehrmeisters
 
-1 Der
+1 Der Lehrmeister hat den Lehrling selber auszubilden, darf jedoch
 
 2 Der gesetzliche Vertreter des Lehrlings hat den Lehrmeister in der
 
 Erfüllung seiner Aufgabe nach Kräften zu unterstützen und das gute
 Einvernehmen zwischen Lehrmeister und Lehrling zu fördern.
 Art. 345a
-Lehrmeister hat den Lehrling selber auszubilden, darf jedoch
 unter seiner Verantwortung die Ausbildung einem Vertreter übertragen, sofern dieser die dafür nötigen beruflichen Fähigkeiten und persönlichen Eigenschaften besitzt.
-
 2 Er hat dem Lehrling die zum Besuch des beruflichen Unterrichts und
 
 zur Teilnahme an den Lehrabschlussprüfungen erforderliche Zeit ohne
 Lohnabzug freizugeben.
-3 Er hat dem Lehrling bis zum vollendeten
+3 Er hat dem Lehrling bis zum vollendeten 20. Altersjahr für jedes
 
-20. Altersjahr für jedes
 Lehrjahr wenigstens fünf Wochen Ferien zu gewähren.131
-
 4 Er darf den Lehrling zu anderen als beruflichen Arbeiten und zu Ak-
 
 kordlohnarbeiten nur soweit verwenden, als solche Arbeiten mit dem
@@ -8625,7 +8530,9 @@ Kundenkreis abgeschlossen werden.
 
 stimmter Kundenkreis nicht ausschliesslich zugewiesen, so ist ihm die
 Provision nur auf den von ihm vermittelten oder abgeschlossenen Geschäften auszurichten.
-3 Ist im Zeitpunkt der Fälligkeit der Provision der Wert eines Geschäftes noch nicht genau bestimmbar, so ist die Provision zunächst
+3 Ist im Zeitpunkt der Fälligkeit der Provision der Wert eines Ge-
+
+schäftes noch nicht genau bestimmbar, so ist die Provision zunächst
 auf dem vom Arbeitgeber geschätzten Mindestwert und der Rest spätestens bei Ausführung des Geschäftes auszurichten.
 
 133
@@ -8659,9 +8566,8 @@ Arbeitgebers Arbeit in dessen Betrieb zu leisten, sofern er sie zu leisten verma
 Art. 349d
 3. Auslagen
 
-1 Ist
+1 Ist der Handelsreisende für mehrere Arbeitgeber gleichzeitig tätig
 
-der Handelsreisende für mehrere Arbeitgeber gleichzeitig tätig
 und ist die Verteilung des Auslagenersatzes nicht durch schriftliche
 Abrede geregelt, so hat jeder Arbeitgeber einen gleichen Kostenanteil
 zu vergüten.
@@ -8675,12 +8581,10 @@ Art. 349e
 
 bei Zahlungsunfähigkeit des Arbeitgebers auch der nicht fälligen Forderungen, steht dem Handelsreisenden das Retentionsrecht an beweglichen Sachen und Wertpapieren sowie an Zahlungen von Kunden zu,
 die er auf Grund einer Inkassovollmacht entgegengenommen hat.
-2 An
+2 An Fahrausweisen, Preistarifen, Kundenverzeichnissen und andern
 
-Fahrausweisen, Preistarifen, Kundenverzeichnissen und andern
 Unterlagen kann das Retentionsrecht nicht ausgeübt werden.
 Art. 350
-
 IV. Beendigung
 1. Besondere
 Kündigung
@@ -8832,7 +8736,6 @@ Art. 354
 IV. Beendigung
 
 1 Wird dem Heimarbeitnehmer eine Probearbeit übergeben, so gilt das
-
 Arbeitsverhältnis zur Probe auf bestimmte Zeit eingegangen, sofern
 nichts anderes verabredet ist.
 2 Steht der Heimarbeitnehmer ununterbrochen im Dienst des Arbeitge-
@@ -8866,9 +8769,9 @@ beschränken.
 
 Vertragsparteien unter sich sowie die Kontrolle und Durchsetzung der
 in den vorstehenden Absätzen genannten Bestimmungen regeln.
-4 Sind an einem Gesamtarbeitsvertrag auf Arbeitgeber- oder
+4 Sind an einem Gesamtarbeitsvertrag auf Arbeitgeber- oder Arbeit-
 
-Arbeitnehmerseite von Anfang an oder auf Grund des nachträglichen Beitritts eines Verbandes mit Zustimmung der Vertragsparteien mehrere
+nehmerseite von Anfang an oder auf Grund des nachträglichen Beitritts eines Verbandes mit Zustimmung der Vertragsparteien mehrere
 Verbände beteiligt, so stehen diese im Verhältnis gleicher Rechte und
 Pflichten zueinander; abweichende Vereinbarungen sind nichtig.
 
@@ -8893,21 +8796,21 @@ sollen, sind nichtig.
 den Vertragsparteien, durch die Arbeitnehmer von einem bestimmten
 Beruf oder einer bestimmten Tätigkeit oder von einer hiefür erforderlichen Ausbildung ausgeschlossen oder darin beschränkt werden, sind
 nichtig.
-3 Bestimmungen
+3 Bestimmungen und Abreden im Sinne des vorstehenden Absatzes
 
-und Abreden im Sinne des vorstehenden Absatzes
 sind ausnahmsweise gültig, wenn sie durch überwiegende schutzwürdige Interessen, namentlich zum Schutz der Sicherheit und Gesundheit
 von Personen oder der Qualität der Arbeit gerechtfertigt sind; jedoch
 gilt nicht als schutzwürdig das Interesse, neue Berufsangehörige fernzuhalten.
 Art. 356b
-
 3. Anschluss
 
 1 Einzelne Arbeitgeber und einzelne im Dienst beteiligter Arbeitgeber
 
 stehende Arbeitnehmer können sich mit Zustimmung der Vertragsparteien dem Gesamtarbeitsvertrag anschliessen und gelten als beteiligte
 Arbeitgeber und Arbeitnehmer.
-2 Der Gesamtarbeitsvertrag kann den Anschluss näher regeln. Unangemessene Bedingungen des Anschlusses, insbesondere Bestimmungen
+2 Der Gesamtarbeitsvertrag kann den Anschluss näher regeln. Unange-
+
+messene Bedingungen des Anschlusses, insbesondere Bestimmungen
 über unangemessene Beiträge, können vom Richter nichtig erklärt
 oder auf das zulässige Mass beschränkt werden; jedoch sind Bestimmungen oder Abreden über Beiträge zugunsten einer einzelnen Vertragspartei nichtig.
 3 Bestimmungen eines Gesamtarbeitsvertrages und Abreden zwischen
@@ -8955,17 +8858,18 @@ jedoch können abweichende Abreden zugunsten der Arbeitnehmer getroffen werden.
 Art. 357a
 2. unter den Vertragsparteien
 
-1 Die Vertragsparteien sind verpflichtet, für
+1 Die Vertragsparteien sind verpflichtet, für die Einhaltung des Ge-
 
-die Einhaltung des Gesamtarbeitsvertrages zu sorgen; zu diesem Zweck haben Verbände auf
+samtarbeitsvertrages zu sorgen; zu diesem Zweck haben Verbände auf
 ihre Mitglieder einzuwirken und nötigenfalls die statutarischen und
 gesetzlichen Mittel einzusetzen.
+2 Jede Vertragspartei ist
 
-2 Jede Vertragspartei ist verpflichtet, den Arbeitsfrieden zu wahren und
-
-sich insbesondere jeder Kampfmassnahme zu enthalten, soweit es sich
-um Gegenstände handelt, die im Gesamtarbeitsvertrag geregelt sind;
-die Friedenspflicht gilt nur unbeschränkt, wenn dies ausdrücklich bestimmt ist.
+verpflichtet, den Arbeitsfrieden zu wahren
+und sich insbesondere jeder Kampfmassnahme zu enthalten, soweit es
+sich um Gegenstände handelt, die im Gesamtarbeitsvertrag geregelt
+sind; die Friedenspflicht gilt nur unbeschränkt, wenn dies ausdrücklich
+bestimmt ist.
 Art. 357b
 3. gemeinsame
 Durchführung
@@ -9002,12 +8906,11 @@ sind.
 
 Obligationenrecht
 
-3 Auf
+3 Auf das Verhältnis der Vertragsparteien unter sich sind die Vor-
 
-das Verhältnis der Vertragsparteien unter sich sind die Vorschriften über die einfache Gesellschaft sinngemäss anwendbar, wenn
+schriften über die einfache Gesellschaft sinngemäss anwendbar, wenn
 der Gesamtarbeitsvertrag nichts anderes bestimmt.
 Art. 358
-
 III. Verhältnis
 zum zwingenden
 Recht
@@ -9026,6 +8929,7 @@ und Inhalt
 beitsverhältnissen Bestimmungen über deren Abschluss, Inhalt und
 Beendigung aufgestellt.
 2 Für das Arbeitsverhältnis der landwirtschaftlichen Arbeitnehmer und
+
 der Arbeitnehmer im Hausdienst haben die Kantone Normalarbeitsverträge zu erlassen, die namentlich die Arbeits- und Ruhezeit ordnen
 und die Arbeitsbedingungen der weiblichen und jugendlichen Arbeitnehmer regeln.
 3 Artikel 358 ist auf den Normalarbeitsvertrag sinngemäss anwendbar.
@@ -9034,26 +8938,20 @@ Art. 359a
 II. Zuständigkeit
 und Verfahren
 
-1 Erstreckt
+1 Erstreckt sich der Geltungsbereich des Normalarbeitsvertrages auf
 
-sich der Geltungsbereich des Normalarbeitsvertrages auf
 das Gebiet mehrerer Kantone, so ist für den Erlass der Bundesrat, andernfalls der Kanton zuständig.
-
 2 Vor dem Erlass ist der Normalarbeitsvertrag angemessen zu veröf-
 
 fentlichen und eine Frist anzusetzen, innert deren jedermann, der ein
-Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann;
-ausserdem sind Berufsverbände oder gemeinnützige Vereinigungen,
-die ein Interesse haben, anzuhören.
-3 Der
+Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann; ausserdem sind Berufsverbände oder gemeinnützige Vereinigungen, die
+ein Interesse haben, anzuhören.
+3 Der Normalarbeitsvertrag tritt in Kraft, wenn er nach den für die
 
-Normalarbeitsvertrag tritt in Kraft, wenn er nach den für die
 amtlichen Veröffentlichungen geltenden Vorschriften bekanntgemacht
 worden ist.
+4 Für die Aufhebung und Abänderung eines Normalarbeitsvertrages
 
-4 Für
-
-die Aufhebung und Abänderung eines Normalarbeitsvertrages
 gilt das gleiche Verfahren.
 
 138
@@ -9128,14 +9026,16 @@ Artikel 346: (Vorzeitige Auflösung des Lehrvertrages)
 Artikel 349c: Absatz 3 (Verhinderung an der Reisetätigkeit)
 Artikel 350: (Besondere Kündigung)
 Artikel 350a: Absatz 2 (Rückgabepflichten).138
-2 Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften
+2 Abreden sowie Bestimmungen von Normalarbeitsverträgen und Ge-
+
+samtarbeitsverträgen, die von den vorstehend angeführten Vorschriften
 zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen,
 sind nichtig.
-
+Art. 362
 B. Unabänderlichkeit zuungunsten des Arbeitnehmers
 
-Art. 362
 1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf
+
 von den folgenden Vorschriften zuungunsten des Arbeitnehmers nicht
 abgewichen werden:
 Artikel 321e: (Haftung des Arbeitnehmers)
@@ -9227,7 +9127,9 @@ seit 1. Jan. 1995 (SR 831.42).
 
 Obligationenrecht
 
-2 Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften
+2 Abreden sowie Bestimmungen von Normalarbeitsverträgen und Ge-
+
+samtarbeitsverträgen, die von den vorstehend angeführten Vorschriften
 zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
 Elfter Titel: Der Werkvertrag
@@ -9263,11 +9165,12 @@ haftet er dem Besteller für die Güte desselben und hat Gewähr zu leisten wie 
 2 Den vom Besteller gelieferten Stoff hat der Unternehmer mit aller
 
 Sorgfalt zu behandeln, über dessen Verwendung Rechenschaft abzulegen und einen allfälligen Rest dem Besteller zurückzugeben.
-3 Zeigen sich bei der Ausführung des Werkes Mängel an dem vom Besteller gelieferten Stoffe oder an dem angewiesenen Baugrunde, oder
+3 Zeigen sich bei der Ausführung des Werkes Mängel an dem vom Be-
+
+steller gelieferten Stoffe oder an dem angewiesenen Baugrunde, oder
 ergeben sich sonst Verhältnisse, die eine gehörige oder rechtzeitige
 Ausführung des Werkes gefährden, so hat der Unternehmer dem Besteller ohne Verzug davon Anzeige zu machen, widrigenfalls die
 nachteiligen Folgen ihm selbst zur Last fallen.
-
 Art. 366
 3. Rechtzeitige
 Vornahme und
@@ -9292,13 +9195,11 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 Vollendung nicht mehr vorauszusehen ist, so kann der Besteller, ohne
 den Lieferungstermin abzuwarten, vom Vertrage zurücktreten.
-2 Lässt sich
+2 Lässt sich während der Ausführung des Werkes eine mangelhafte
 
-während der Ausführung des Werkes eine mangelhafte
 oder sonst vertragswidrige Erstellung durch Verschulden des Unternehmers bestimmt voraussehen, so kann ihm der Besteller eine angemessene Frist zur Abhilfe ansetzen oder ansetzen lassen mit der Androhung, dass im Unterlassungsfalle die Verbesserung oder die Fortführung des Werkes auf Gefahr und Kosten des Unternehmers einem
 Dritten übertragen werde.
 Art. 367
-
 4. Haftung
 für Mängel
 a. Feststellung
@@ -9391,13 +9292,11 @@ a. Feste Übernahme
 nehmer verpflichtet, das Werk um diese Summe fertigzustellen, und
 darf keine Erhöhung fordern, selbst wenn er mehr Arbeit oder grössere
 Auslagen gehabt hat, als vorgesehen war.
-2 Falls
+2 Falls jedoch ausserordentliche Umstände, die nicht vorausgesehen
 
-jedoch ausserordentliche Umstände, die nicht vorausgesehen
 werden konnten oder die nach den von beiden Beteiligten angenommenen Voraussetzungen ausgeschlossen waren, die Fertigstellung hindern oder übermässig erschweren, so kann der Richter nach seinem
 Ermessen eine Erhöhung des Preises oder die Auflösung des Vertrages
 bewilligen.
-
 3 Der Besteller hat auch dann den vollen Preis zu bezahlen, wenn die
 
 Fertigstellung des Werkes weniger Arbeit verursacht, als vorgesehen
@@ -9430,27 +9329,24 @@ Vertrag zurückzutreten.
 
 den, kann dieser eine angemessene Herabsetzung des Lohnes verlangen oder, wenn die Baute noch nicht vollendet ist, gegen billigen Ersatz der bereits ausgeführten Arbeiten dem Unternehmer die Fortführung entziehen und vom Vertrage zurücktreten.
 Art. 376
-II. Untergang des
+II. Untergang des 1 Geht das Werk vor seiner Übergabe durch Zufall zugrunde, so kann
 Werkes
-
-1 Geht das Werk vor seiner Übergabe durch Zufall zugrunde, so kann
 
 der Unternehmer weder Lohn für seine Arbeit noch Vergütung seiner
 Auslagen verlangen, ausser wenn der Besteller sich mit der Annahme
 im Verzug befindet.
+
 2 Der Verlust des zugrunde gegangenen Stoffes trifft in diesem Falle
 
 den Teil, der ihn geliefert hat.
-3 Ist
+3 Ist das Werk wegen eines Mangels des vom Besteller gelieferten
 
-das Werk wegen eines Mangels des vom Besteller gelieferten
 Stoffes oder des angewiesenen Baugrundes oder infolge der von ihm
 vorgeschriebenen Art der Ausführung zugrunde gegangen, so kann der
 Unternehmer, wenn er den Besteller auf diese Gefahren rechtzeitig
 aufmerksam gemacht hat, die Vergütung der bereits geleisteten Arbeit
 und der im Lohne nicht eingeschlossenen Auslagen und, falls den Besteller ein Verschulden trifft, überdies Schadenersatz verlangen.
 Art. 377
-
 III. Rücktritt des
 Bestellers gegen
 Schadloshaltung
@@ -9501,12 +9397,10 @@ B. Wirkungen
 I. Übertragung
 des Urheberrechts und Gewährleistung
 
-1 Die
+1 Die Rechte des Urhebers werden insoweit und auf so lange dem
 
 Art. 381
-Rechte des Urhebers werden insoweit und auf so lange dem
 Verleger übertragen, als es für die Ausführung des Vertrages erforderlich ist.
-
 2 Der Verlaggeber hat dem Verleger dafür einzustehen, dass er zur Zeit
 
 des Vertragsabschlusses zu der Verlagsgabe berechtigt war, und wenn
@@ -9516,20 +9410,21 @@ das Werk schutzfähig ist, dass er das Urheberrecht daran hatte.
 Verlag gegeben oder sonst mit seinem Wissen veröffentlicht war, dem
 Verleger vor dem Vertragsabschlusse hievon Kenntnis zu geben.
 Art. 382
+1 Solange die Auflagen des Werkes, zu denen der Verleger berechtigt
 II. Verfügung
 des Verlaggebers
-
-1 Solange die Auflagen des Werkes, zu denen der Verleger berechtigt
 
 ist, nicht vergriffen sind, darf der Verlaggeber weder über das Werk im
 ganzen noch über dessen einzelne Teile zum Nachteile des Verlegers
 anderweitig verfügen.
+
 2 Zeitungsartikel und einzelne kleinere Aufsätze in Zeitschriften darf
+
 der Verlaggeber jederzeit weiter veröffentlichen.
 3 Beiträge an Sammelwerke oder grössere Beiträge an Zeitschriften
+
 darf der Verlaggeber nicht vor Ablauf von drei Monaten nach dem
 vollständigen Erscheinen des Beitrages weiter veröffentlichen.
-
 146
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
@@ -9540,11 +9435,9 @@ Art. 383
 III. Bestimmung
 der Auflagen
 
-1 Wurde
+1 Wurde über die Anzahl der Auflagen nichts bestimmt, so ist der
 
-über die Anzahl der Auflagen nichts bestimmt, so ist der
 Verleger nur zu einer Auflage berechtigt.
-
 2 Die Stärke der Auflage wird, wenn darüber nichts vereinbart wurde,
 
 vom Verleger festgesetzt, er hat aber auf Verlangen des Verlaggebers
@@ -9563,8 +9456,8 @@ IV. Vervielfältigung und Vertrieb
 sätze und ohne Abänderungen in angemessener Ausstattung zu vervielfältigen, für gehörige Bekanntmachung zu sorgen und die üblichen
 Mittel für den Absatz zu verwenden.
 2 Die Preisbestimmung hängt von dem Ermessen des Verlegers ab,
-doch darf er nicht durch übermässige Preisforderung den Absatz erschweren.
 
+doch darf er nicht durch übermässige Preisforderung den Absatz erschweren.
 Art. 385
 V. Verbesserungen und Berichtigungen
 
@@ -9572,12 +9465,10 @@ V. Verbesserungen und Berichtigungen
 
 vorzunehmen, wenn sie nicht die Verlagsinteressen verletzen oder die
 Verantwortlichkeit des Verlegers steigern, ist aber für unvorhergesehene Kosten, die dadurch verursacht werden, Ersatz schuldig.
-2 Der Verleger darf keine neue Ausgabe oder Auflage
+2 Der Verleger darf keine neue Ausgabe oder Auflage machen und
 
-machen und
 keinen neuen Abdruck vornehmen, ohne zuvor dem Urheber Gelegenheit zu geben, Verbesserungen anzubringen.
 Art. 386
-
 VI. Gesamtausgaben und Einzelausgaben
 
 1 Ist die besondere Ausgabe mehrerer einzelner Werke desselben Ur-
@@ -9675,16 +9566,15 @@ des Verlegers
 
 des Werkes stirbt oder unfähig oder ohne sein Verschulden verhindert
 wird, es zu vollenden.
-2 Ausnahmsweise
+2 Ausnahmsweise kann der Richter, wenn
 
-kann der Richter, wenn die ganze oder teilweise
+die ganze oder teilweise
 Fortsetzung des Vertragsverhältnisses möglich und billig erscheint, sie
 bewilligen und das Nötige anordnen.
-
 3 Gerät der Verleger in Konkurs, so kann der Verlaggeber das Werk
+
 einem anderen Verleger übertragen, wenn ihm nicht für Erfüllung der
 zur Zeit der Konkurseröffnung noch nicht verfallenen Verlagsverbindlichkeiten Sicherheit geleistet wird.
-
 Art. 393
 D. Bearbeitung
 eines Werkes
@@ -9705,7 +9595,6 @@ A. Begriff
 
 die Annahme eines Auftrages verpflichtet sich der Beauftragte, die ihm übertragenen Geschäfte oder Dienste vertragsgemäss zu
 besorgen.
-
 2 Verträge über Arbeitsleistung, die keiner besondern Vertragsart die-
 
 ses Gesetzes unterstellt sind, stehen unter den Vorschriften über den
@@ -9734,11 +9623,11 @@ Auftrages
 1 Ist der Umfang des Auftrages nicht ausdrücklich bezeichnet worden,
 
 so bestimmt er sich nach der Natur des zu besorgenden Geschäftes.
-2 Insbesondere
+2 Insbesondere ist in dem Auftrage auch die Ermächtigung zu
 
-ist in dem Auftrage auch die Ermächtigung zu den
+den
+
 Rechtshandlungen enthalten, die zu dessen Ausführung gehören.
-
 3 Einer besonderen Ermächtigung bedarf der Beauftragte, unter Vor-
 
 behalt der Bestimmungen des eidgenössischen oder kantonalen Prozessrechtes, wenn es sich darum handelt, einen Prozess anzuheben, einen Vergleich abzuschliessen, ein Schiedsgericht anzunehmen, wechselrechtliche Verbindlichkeiten einzugehen, Grundstücke zu veräussern oder zu belasten oder Schenkungen zu machen.
@@ -9818,7 +9707,6 @@ der Beauftragte für Rechnung des Auftraggebers in eigenem
 Namen Forderungsrechte gegen Dritte erworben, so gehen sie auf den
 Auftraggeber über, sobald dieser seinerseits allen Verbindlichkeiten
 aus dem Auftragsverhältnisse nachgekommen ist.
-
 2 Dieses gilt auch gegenüber der Masse, wenn der Beauftragte in Kon-
 
 kurs gefallen ist.
@@ -10098,8 +9986,8 @@ Auftraggebers, einem Dritten Kredit zu eröffnen oder zu erneuern, so
 haftet der Auftraggeber wie ein Bürge, sofern der Beauftragte die
 Grenzen des Kreditauftrages nicht überschritten hat.
 2 Für diese Verbindlichkeit bedarf es der schriftlichen Erklärung des
-Auftraggebers.
 
+Auftraggebers.
 Art. 409
 II. Vertragsunfähigkeit
 des Dritten
@@ -10125,6 +10013,7 @@ A. Begriff
 und Form
 
 1 Durch den Mäklervertrag erhält der Mäkler den Auftrag, gegen eine
+
 Vergütung, Gelegenheit zum Abschlusse eines Vertrages nachzuweisen oder den Abschluss eines Vertrages zu vermitteln.
 2 Der Mäklervertrag steht im allgemeinen unter den Vorschriften über
 
@@ -10148,9 +10037,10 @@ ist.
 
 so kann der Mäklerlohn erst verlangt werden, wenn die Bedingung
 eingetreten ist.
-3 Soweit dem Mäkler im Vertrage für Aufwendungen Ersatz zugesichert ist, kann er diesen auch dann verlangen, wenn das Geschäft nicht
-zustande kommt.
+3 Soweit dem Mäkler im Vertrage für Aufwendungen Ersatz zugesi-
 
+chert ist, kann er diesen auch dann verlangen, wenn das Geschäft nicht
+zustande kommt.
 Art. 414
 II. Festsetzung
 
@@ -10327,22 +10217,20 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 mit Kunden dieses Gebietes oder Kundenkreises während des Agenturverhältnisses abgeschlossen werden.
-3 Soweit
+3 Soweit es nicht anders schriftlich vereinbart ist, entsteht der An-
 
-es nicht anders schriftlich vereinbart ist, entsteht der Anspruch auf die Provision, sobald das Geschäft mit dem Kunden rechtsgültig abgeschlossen ist.
+spruch auf die Provision, sobald das Geschäft mit dem Kunden rechtsgültig abgeschlossen ist.
 Art. 418h
-
 b. Dahinfallen
 
 1 Der Anspruch des Agenten auf Provision fällt nachträglich insoweit
 
 dahin, als die Ausführung eines abgeschlossenen Geschäftes aus einem
 vom Auftraggeber nicht zu vertretenden Grunde unterbleibt.
-2 Er fällt hingegen gänzlich dahin, wenn die Gegenleistung für die vom
+2 Er fällt hingegen gänzlich dahin, wenn die Gegenleistung für die
 
-Auftraggeber bereits erbrachten Leistungen ganz oder zu einem so
-grossen Teil unterbleibt, dass dem Auftraggeber die Bezahlung einer
-Provision nicht zugemutet werden kann.
+vom Auftraggeber bereits erbrachten Leistungen ganz oder zu einem
+so grossen Teil unterbleibt, dass dem Auftraggeber die Bezahlung einer Provision nicht zugemutet werden kann.
 Art. 418i
 c. Fälligkeit
 
@@ -10408,9 +10296,9 @@ abhängig.
 Art. 418o
 V. Retentionsrecht
 
-1 Zur Sicherung der fälligen Ansprüche aus dem Agenturverhältnis, bei
+1 Zur Sicherung der fälligen Ansprüche aus dem Agenturverhältnis,
 
-Zahlungsunfähigkeit des Auftraggebers auch der nicht fälligen Ansprüche, hat der Agent an den beweglichen Sachen und Wertpapieren,
+bei Zahlungsunfähigkeit des Auftraggebers auch der nicht fälligen Ansprüche, hat der Agent an den beweglichen Sachen und Wertpapieren,
 die er auf Grund des Agenturverhältnisses besitzt, sowie an den kraft
 einer Inkassovollmacht entgegengenommenen Zahlungen Dritter ein
 Retentionsrecht, auf das er nicht zum voraus verzichten kann.
@@ -10425,6 +10313,7 @@ I. Zeitablauf
 
 geht eine solche aus seinem Zweck hervor, so endigt er ohne Kündigung mit dem Ablauf dieser Zeit.
 2 Wird ein auf eine bestimmte Zeit abgeschlossenes Agenturverhältnis
+
 nach Ablauf dieser Zeit für beide Teile stillschweigend fortgesetzt, so
 gilt der Vertrag als für die gleiche Zeit erneuert, jedoch höchstens für
 ein Jahr.
@@ -10461,11 +10350,12 @@ Gründen
 1 Aus wichtigen Gründen kann sowohl der Auftraggeber als auch der
 
 Agent jederzeit den Vertrag sofort auflösen.
-2 Die
+2 Die Bestimmungen über
 
-Bestimmungen über den Dienstvertrag sind entsprechend anwendbar.
+den Dienstvertrag sind entsprechend an-
+
+wendbar.
 Art. 418s
-
 1 Das Agenturverhältnis erlischt durch den Tod und durch den Eintritt
 III. Tod, Handlungsunfähigkeit,
 der Handlungsunfähigkeit des Agenten sowie durch den Konkurs des
@@ -10488,9 +10378,8 @@ hältnisses geworbenen Kunden besteht, falls nicht etwas anderes vereinbart oder
 2 Mit der Beendigung des Agenturverhältnisses werden sämtliche An-
 
 sprüche des Agenten auf Provision oder Ersatz fällig.
-3 Für
+3 Für Geschäfte, die ganz oder teilweise erst nach Beendigung des
 
-Geschäfte, die ganz oder teilweise erst nach Beendigung des
 Agenturverhältnisses zu erfüllen sind, kann eine spätere Fälligkeit des
 Provisionsanspruches schriftlich vereinbart werden.
 Art. 418u
@@ -10504,12 +10393,10 @@ Obligationenrecht
 
 schaft auch nach Auflösung des Agenturverhältnisses erhebliche Vorteile, so haben der Agent oder seine Erben, soweit es nicht unbillig ist,
 einen unabdingbaren Anspruch auf eine angemessene Entschädigung.
-2 Dieser
+2 Dieser Anspruch beträgt höchstens einen Nettojahresverdienst aus
 
-Anspruch beträgt höchstens einen Nettojahresverdienst aus
 diesem Vertragsverhältnis, berechnet nach dem Durchschnitt der letzten fünf Jahre oder, wenn das Verhältnis nicht so lange gedauert hat,
 nach demjenigen der ganzen Vertragsdauer.
-
 3 Kein
 
 Anspruch besteht, wenn das Agenturverhältnis aus einem
@@ -10542,14 +10429,12 @@ Art. 420
 2 Seine Haftpflicht ist jedoch milder zu beurteilen, wenn er gehandelt
 
 hat, um einen dem Geschäftsherrn drohenden Schaden abzuwenden.
-3 Hat
+3 Hat er die Geschäftsführung entgegen dem ausgesprochenen oder
 
-er die Geschäftsführung entgegen dem ausgesprochenen oder
 sonst erkennbaren Willen des Geschäftsherrn unternommen und war
 dessen Verbot nicht unsittlich oder rechtswidrig, so haftet er auch für
 den Zufall, sofern er nicht beweist, dass dieser auch ohne seine Einmischung eingetreten wäre.
 Art. 421
-
 III. Haftung des
 vertragsunfähigen Geschäftsführers
 
@@ -10578,7 +10463,6 @@ des GeschäftsVerhältnissen angemessen waren, samt Zinsen zu ersetzen und ihn i
 herrn
 
 demselben Masse von den übernommenen Verbindlichkeiten zu befreien sowie für andern Schaden ihm nach Ermessen des Richters Ersatz zu leisten.
-
 2 Diesen Anspruch hat der Geschäftsführer, wenn er mit der gehörigen
 
 Sorgfalt handelte, auch in dem Falle, wo der beabsichtigte Erfolg nicht
@@ -10612,6 +10496,7 @@ I. Begriff
 sionsgebühr (Provision) in eigenem Namen für Rechnung eines anderen (des Kommittenten) den Einkauf oder Verkauf von beweglichen
 Sachen oder Wertpapieren zu besorgen übernimmt.
 2 Für das Kommissionsverhältnis kommen die Vorschriften über den
+
 Auftrag zur Anwendung, soweit nicht die Bestimmungen dieses Titels
 etwas anderes enthalten.
 
@@ -10676,7 +10561,9 @@ Dritte
 
 Dritten Vorschüsse macht oder Kredit gewährt, tut dieses auf eigene
 Gefahr.
-2 Soweit jedoch der Handelsgebrauch am Orte des Geschäftes das
+2 Soweit
+
+jedoch der Handelsgebrauch am Orte des Geschäftes das
 Kreditieren des Kaufpreises mit sich bringt, ist in Ermangelung einer
 anderen Bestimmung des Kommittenten auch der Kommissionär dazu
 berechtigt.
@@ -10691,6 +10578,7 @@ Art. 430
 5. DelcredereStehen
 
 1 Abgesehen von dem Falle, wo der Kommissionär unbefugterweise
+
 Kredit gewährt, hat er für die Zahlung oder anderweitige Erfüllung der
 Verbindlichkeiten des Schuldners nur dann einzustehen, wenn er sich
 hiezu verpflichtet hat, oder wenn das am Orte seiner Niederlassung
@@ -10747,10 +10635,10 @@ Art. 435
 4. Versteigerung
 des Kommissionsgutes
 
-1 Wenn bei Unverkäuflichkeit des Kommissionsgutes oder bei Widerruf des Auftrages der Kommittent mit der Zurücknahme des Gutes
-oder mit der Verfügung darüber ungebührlich zögert, so ist der Kom-
+1 Wenn bei Unverkäuflichkeit des Kommissionsgutes oder bei Wider-
 
-165
+ruf des Auftrages der Kommittent mit der Zurücknahme des Gutes
+oder mit der Verfügung darüber ungebührlich zögert, so ist der Kom165
 
 220
 
@@ -10817,9 +10705,7 @@ Sechzehnter Titel: Der Frachtvertrag
 Art. 440
 A. Begriff
 
-1 Frachtführer ist, wer gegen Vergütung (Frachtlohn)
-
-den Transport
+1 Frachtführer ist, wer gegen Vergütung (Frachtlohn) den Transport
 
 von Sachen auszuführen übernimmt.
 2 Für den Frachtvertrag kommen die Vorschriften über den Auftrag zur
@@ -10896,15 +10782,13 @@ des Frachtgutes
 a. Verfahren bei
 Ablieferungshindernissen
 
-1 Wenn das Frachtgut nicht angenommen oder die Zahlung der
+1 Wenn das Frachtgut nicht angenommen oder die Zahlung der auf
 
-auf
 demselben haftenden Forderungen nicht geleistet wird oder wenn der
 Empfänger nicht ermittelt werden kann, so hat der Frachtführer den
 Absender hievon zu benachrichtigen und inzwischen das Frachtgut auf
 Gefahr und Kosten des Absenders aufzubewahren oder bei einem
 Dritten zu hinterlegen.
-
 2 Wird in einer den Umständen angemessenen Zeit weder vom Absen-
 
 der noch vom Empfänger über das Frachtgut verfügt, so kann der
@@ -10969,10 +10853,9 @@ teilweiser Untergang
 den gleichen Voraussetzungen und Vorbehalten wie beim
 Verlust des Gutes haftet der Frachtführer für allen Schaden, der aus
 Verspätung in der Ablieferung oder aus Beschädigung oder aus teilweisem Untergange des Gutes entstanden ist.
-
 2 Ohne besondere Verabredung kann ein höherer Schadenersatz als für
-
 gänzlichen Verlust nicht begehrt werden.
+
 Art. 449
 c. Haftung für
 Zwischenfrachtführer
@@ -11003,9 +10886,9 @@ der Haftungsansprüche
 1 Durch vorbehaltlose Annahme des Gutes und Bezahlung der Fracht
 
 erlöschen alle Ansprüche gegen den Frachtführer, die Fälle von absichtlicher Täuschung und grober Fahrlässigkeit ausgenommen.
-2 Ausserdem bleibt
+2 Ausserdem bleibt der Frachtführer haftbar für äusserlich nicht er-
 
-der Frachtführer haftbar für äusserlich nicht erkennbaren Schaden, falls der Empfänger solchen innerhalb der Zeit, in
+kennbaren Schaden, falls der Empfänger solchen innerhalb der Zeit, in
 der ihm nach den Umständen die Prüfung möglich oder zuzumuten
 war, entdeckt und den Frachtführer sofort nach der Entdeckung davon
 benachrichtigt hat.
@@ -11037,11 +10920,12 @@ der Ersatzklagen
 res, und zwar im Falle des Unterganges, des Verlustes oder der Verspätung von dem Tage hinweg, an dem die Ablieferung hätte geschehen sollen, im Falle der Beschädigung von dem Tage an, wo das Gut
 dem Adressaten übergeben worden ist.
 2 Im Wege der Einrede können der Empfänger oder der Absender ihre
+
 Ansprüche immer geltend machen, sofern sie innerhalb Jahresfrist reklamiert haben und der Anspruch nicht infolge Annahme des Gutes
 verwirkt ist.
 3 Vorbehalten bleiben die Fälle von Arglist und grober Fahrlässigkeit
-des Frachtführers.
 
+des Frachtführers.
 Art. 455
 C. Staatlich genehmigte und
 staatliche Transportanstalten
@@ -11074,9 +10958,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2 Abweichende Vereinbarungen zwischen dem Frachtführer oder Spe-
-
-diteur und dem Auftraggeber bleiben jedoch vorbehalten.
+2 Abweichende Vereinbarungen zwischen dem Frachtführer oder Spediteur und dem Auftraggeber bleiben jedoch vorbehalten.
 3 Dieser Artikel findet keine Anwendung auf Camionneure.
 
 Art. 457
@@ -11159,8 +11041,9 @@ nach kaufmännischer Art geführten Gewerbes jemanden ohne Erteilung der Prokura
 bestimmten Geschäften in seinem Gewerbe als Vertreter bestellt, so erstreckt sich die Vollmacht auf alle Rechtshandlungen, die der Betrieb
 eines derartigen Gewerbes oder die Ausführung derartiger Geschäfte
 gewöhnlich mit sich bringt.
-2 Jedoch ist der Handlungsbevollmächtigte zum Eingehen von Wechselverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung nur ermächtigt, wenn ihm eine solche Befugnis ausdrücklich erteilt worden ist.
+2 Jedoch ist der Handlungsbevollmächtigte zum Eingehen von Wech-
 
+selverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung nur ermächtigt, wenn ihm eine solche Befugnis ausdrücklich erteilt worden ist.
 C. ...
 
 Art. 463154
@@ -11218,8 +11101,9 @@ zum Anweisungsempfänger
 Art. 467
 fänger getilgt werden, so erfolgt die Tilgung erst durch die von dem
 Angewiesenen geleistete Zahlung.
-2 Doch kann der Empfänger, der die Anweisung angenommen hat,
-seine Forderung gegen den Anweisenden nur dann wieder geltend machen, wenn er die Zahlung vom Angewiesenen gefordert und nach
+2 Doch kann der Empfänger, der die Anweisung angenommen hat, sei-
+
+ne Forderung gegen den Anweisenden nur dann wieder geltend machen, wenn er die Zahlung vom Angewiesenen gefordert und nach
 Ablauf der in der Anweisung bestimmten Zeit nicht erhalten hat.
 3 Der Gläubiger, der eine von seinem Schuldner ihm erteilte Anwei-
 
@@ -11275,7 +11159,6 @@ oder sonst zum Vorteile des Empfängers erteilt hat.
 
 dem Angewiesenen kann der Anweisende widerrufen,
 solange jener dem Empfänger seine Annahme nicht erklärt hat.
-
 3 Wird über den Anweisenden der Konkurs eröffnet, so gilt die noch
 
 nicht angenommene Anweisung als widerrufen.
@@ -11299,12 +11182,10 @@ A. Hinterlegung
 im allgemeinen
 I. Begriff
 
-1 Durch den Hinterlegungsvertrag verpflichtet
+1 Durch den Hinterlegungsvertrag verpflichtet sich der Aufbewahrer
 
-sich der Aufbewahrer
 dem Hinterleger, eine bewegliche Sache, die dieser ihm anvertraut, zu
 übernehmen und sie an einem sicheren Orte aufzubewahren.
-
 2 Eine Vergütung kann er nur dann fordern, wenn sie ausdrücklich be-
 
 dungen worden ist oder nach den Umständen zu erwarten war.
@@ -11334,20 +11215,20 @@ Gebrauchs
 
 1 Der Aufbewahrer darf die hinterlegte Sache ohne Einwilligung des
 
+Hinterlegers nicht gebrauchen.
+2 Andernfalls schuldet er dem Hinterleger entsprechende Vergütung
+
+und haftet auch für den Zufall, sofern er nicht beweist, dass dieser die
+Sache auch sonst getroffen hätte.
+Art. 475
 2. Rückgabe
 a. Recht des
 Hinterlegers
 
-1 Der Hinterleger kann die hinterlegte Sache nebst allfälligem Zuwachs
+1 Der
 
-Hinterlegers nicht gebrauchen.
-2 Andernfalls schuldet
-
-er dem Hinterleger entsprechende Vergütung
-und haftet auch für den Zufall, sofern er nicht beweist, dass dieser die
-Sache auch sonst getroffen hätte.
-Art. 475
-jederzeit zurückfordern, selbst wenn für die Aufbewahrung eine bestimmte Dauer vereinbart wurde.
+Hinterleger kann die hinterlegte Sache nebst allfälligem Zuwachs jederzeit zurückfordern, selbst wenn für die Aufbewahrung eine
+bestimmte Dauer vereinbart wurde.
 
 2 Jedoch hat er dem Aufbewahrer den Aufwand zu ersetzen, den dieser
 
@@ -11360,7 +11241,6 @@ Aufbewahrers
 
 Aufbewahrer kann die hinterlegte Sache vor Ablauf der bestimmten Zeit nur dann zurückgeben, wenn unvorhergesehene Umstände ihn ausserstand setzen, die Sache länger mit Sicherheit oder
 ohne eigenen Nachteil aufzubewahren.
-
 2 Ist keine Zeit für die Aufbewahrung bestimmt, so kann der Aufbe-
 
 wahrer die Sache jederzeit zurückgeben.
@@ -11397,25 +11277,22 @@ IV. Sequester
 
 Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, zur Sicherung ihrer Ansprüche bei einem Dritten (dem Sequester) hinterlegt, so darf dieser die Sache nur mit Zustimmung der
 Beteiligten oder auf Geheiss des Richters herausgeben.
-
-B. Die Hinterlegung vertretbarer
-Sachen
-
-1 Ist Geld mit der ausdrücklichen oder stillschweigenden Vereinbarung
-
 Art. 481
-hinterlegt worden, dass der Aufbewahrer nicht dieselben Stücke, sondern nur die gleiche Geldsumme zurückzuerstatten habe, so geht Nutzen und Gefahr auf ihn über.
+
+B. Die Hinterle- 1 Ist Geld mit der ausdrücklichen oder stillschweigenden Vereinbarung
+gung vertretbarer
+hinterlegt worden, dass der Aufbewahrer nicht dieselben Stücke, sonSachen
+
+dern nur die gleiche Geldsumme zurückzuerstatten habe, so geht Nutzen und Gefahr auf ihn über.
 2 Eine stillschweigende Vereinbarung in diesem Sinne ist zu vermuten,
 
 wenn die Geldsumme unversiegelt und unverschlossen übergeben
 wurde.
-3 Werden andere vertretbare Sachen oder Wertpapiere hinterlegt,
+3 Werden andere vertretbare Sachen oder Wertpapiere hinterlegt, so
 
-so
 darf der Aufbewahrer über die Gegenstände nur verfügen, wenn ihm
 diese Befugnis vom Hinterleger ausdrücklich eingeräumt worden ist.
 Art. 482
-
 C. Lagergeschäft
 I. Berechtigung
 zur Ausgabe von
@@ -11468,9 +11345,7 @@ Art. 485
 IV. Anspruch
 des Lagerhalters
 
-1 Der Lagerhalter hat Anspruch auf das verabredete oder übliche La-
-
-gergeld, sowie auf Erstattung der Auslagen, die nicht aus der Aufbewahrung selbst erwachsen sind, wie Frachtlohn, Zoll, Ausbesserung.
+1 Der Lagerhalter hat Anspruch auf das verabredete oder übliche Lagergeld, sowie auf Erstattung der Auslagen, die nicht aus der Aufbewahrung selbst erwachsen sind, wie Frachtlohn, Zoll, Ausbesserung.
 2 Die Auslagen sind sofort zu ersetzen, die Lagergelder je nach Ablauf
 
 von drei Monaten seit der Einlagerung und in jedem Fall bei der vollständigen oder teilweisen Zurücknahme des Gutes zu bezahlen.
@@ -11507,7 +11382,6 @@ verursacht worden ist.
 Haftung besteht jedoch, wenn dem Gastwirte oder seinen
 Dienstleuten kein Verschulden zur Last fällt, für die Sachen eines jeden einzelnen Gastes nur bis zum Betrage von 1000 Franken.
 Art. 488
-
 2. Haftung für
 Kostbarkeiten
 insbesondere
@@ -11561,7 +11435,6 @@ Dienstleuten kein Verschulden zur Last fällt, für die übernommenen
 Tiere, Wagen und dazu gehörigen Sachen eines jeden Einbringenden
 nur bis zum Betrage von 1000 Franken.
 Art. 491
-
 III. Retentionsrecht
 
 1 Gastwirte und Stallwirte haben an den eingebrachten Sachen ein Re-
@@ -11596,12 +11469,10 @@ keit für den Hauptschuldner unverbindlichen Vertrag einzustehen erklärt, hafte
 Bürgschaftsrechts, wenn er bei der Eingehung seiner Verpflichtung
 den Mangel gekannt hat. Dies gilt in gleicher Weise, wenn jemand
 sich verpflichtet, für die Erfüllung einer für den Hauptschuldner verjährten Schuld einzustehen.
-4 Soweit
+4 Soweit sich aus dem Gesetz nicht etwas anderes ergibt, kann der
 
-sich aus dem Gesetz nicht etwas anderes ergibt, kann der
 Bürge auf die ihm in diesem Titel eingeräumten Rechte nicht zum voraus verzichten.
 Art. 493
-
 II. Form
 
 1 Die Bürgschaft bedarf zu ihrer Gültigkeit der schriftlichen Erklärung
@@ -11612,14 +11483,13 @@ des Bürgen und der Angabe des zahlenmässig bestimmten Höchstbetrages seiner H
 öffentlichen Beurkundung, die den am Ort ihrer Vornahme geltenden
 Vorschriften entspricht. Wenn aber der Haftungsbetrag die Summe
 von 2000 Franken nicht übersteigt, so genügt die eigenschriftliche Angabe des zahlenmässig bestimmten Haftungsbetrages und gegebenenfalls der solidarischen Haftung in der Bürgschaftsurkunde selbst.
-3 Bürgschaften, die gegenüber
+3 Bürgschaften, die gegenüber der Eidgenossenschaft oder ihren öf-
 
-der Eidgenossenschaft oder ihren öffentlich-rechtlichen Anstalten oder gegenüber einem Kanton für öffentlich-rechtliche Verpflichtungen, wie Zölle, Steuern u. dgl. oder für
+fentlich-rechtlichen Anstalten oder gegenüber einem Kanton für öffentlich-rechtliche Verpflichtungen, wie Zölle, Steuern u. dgl. oder für
 Frachten eingegangen werden, bedürfen in allen Fällen lediglich der
 schriftlichen Erklärung des Bürgen und der Angabe des zahlenmässig
 bestimmten Höchstbetrages seiner Haftung in der Bürgschaftsurkunde
 selbst.
-
 4 Ist der Haftungsbetrag zur Umgehung der Form der öffentlichen Be-
 
 urkundung in kleinere Beträge aufgeteilt worden, so ist für die Ver-
@@ -11665,9 +11535,9 @@ durch richterliches Urteil getrennt ist.
 
 son, die im Handelsregister eingetragen ist als Inhaber einer Einzelfirma, als Mitglied einer Kollektivgesellschaft, als unbeschränkt haftendes Mitglied einer Kommanditgesellschaft, als Mitglied der Verwaltung oder Geschäftsführung einer Aktiengesellschaft, als Mitglied
 der Verwaltung einer Kommanditaktiengesellschaft oder als geschäftsführendes Mitglied einer Gesellschaft mit beschränkter Haftung.
-3 Für
+3 Für nachträgliche Abänderungen
 
-nachträgliche Abänderungen einer Bürgschaft ist die Zustimmung des andern Ehegatten nur erforderlich, wenn der Haftungsbetrag
+einer Bürgschaft ist die Zustimmung des andern Ehegatten nur erforderlich, wenn der Haftungsbetrag
 erhöht oder eine einfache Bürgschaft in eine Solidarbürgschaft umgewandelt werden soll, oder wenn die Änderung eine erhebliche Verminderung der Sicherheiten bedeutet.
 
 4 ...158
@@ -11731,7 +11601,6 @@ kann er nur belangt werden, soweit diese nach dem Ermessen des
 Richters voraussichtlich keine Deckung bieten, oder wenn dies so vereinbart worden oder der Hauptschuldner in Konkurs geraten ist oder
 Nachlassstundung erhalten hat.
 Art. 497
-
 3. Mitbürgschaft
 
 1 Mehrere Bürgen, die gemeinsam die nämliche teilbare Hauptschuld
@@ -11756,16 +11625,14 @@ der Bürge, wenn nicht etwas anderes vereinbart worden ist, Rückgriff
 auf die solidarisch neben ihm haftenden Mitbürgen, soweit nicht jeder
 von ihnen den auf ihn entfallenden Teil bereits geleistet hat. Dieser
 kann dem Rückgriff auf den Hauptschuldner vorausgehen.
-3 Hat
+3 Hat ein Bürge in der dem Gläubiger erkennbaren Voraussetzung,
 
-ein Bürge in der dem Gläubiger erkennbaren Voraussetzung,
 dass neben ihm für die gleiche Hauptschuld noch andere Bürgen sich
 verpflichten werden, die Bürgschaft eingegangen, so wird er befreit,
 wenn diese Voraussetzung nicht eintritt oder nachträglich ein solcher
 Mitbürge vom Gläubiger aus der Haftung entlassen oder seine Bürgschaft ungültig erklärt wird. In letzterem Falle kann der Richter, wenn
 es die Billigkeit verlangt, auch bloss auf angemessene Herabsetzung
 der Haftung erkennen.
-
 4 Haben mehrere Bürgen sich unabhängig voneinander für die gleiche
 
 Hauptschuld verbürgt, so haftet jeder für den ganzen von ihm verbürgten Betrag. Der Zahlende hat jedoch, soweit nicht etwas anderes
@@ -11820,8 +11687,8 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 vertragsmässige Zinse bis zum Betrage des laufenden und eines verfallenen Jahreszinses, oder gegebenenfalls für eine laufende und eine verfallene Annuität.
 
 3 Wenn sich nicht etwas anderes aus dem Bürgschaftsvertrag oder aus
-
 den Umständen ergibt, haftet der Bürge nur für die nach der Unterzeichnung der Bürgschaft eingegangenen Verpflichtungen des Hauptschuldners.
+
 Art. 500
 1 Bei Bürgschaften natürlicher Personen verringert sich der Haftungsb. Gesetzliche
 Verringerung des
@@ -11843,9 +11710,7 @@ des Bürgen
 
 festgesetzten Zeitpunkt selbst dann nicht belangt werden, wenn die
 Fälligkeit durch den Konkurs des Hauptschuldners vorgerückt wird.
-2 Gegen Leistung von Realsicherheit kann der Bürge bei jeder Bürg-
-
-schaftsart verlangen, dass der Richter die Betreibung gegen ihn einstellt, bis alle Pfänder verwertet sind und gegen den Hauptschuldner
+2 Gegen Leistung von Realsicherheit kann der Bürge bei jeder Bürgschaftsart verlangen, dass der Richter die Betreibung gegen ihn einstellt, bis alle Pfänder verwertet sind und gegen den Hauptschuldner
 ein definitiver Verlustschein vorliegt oder ein Nachlassvertrag abgeschlossen worden ist.
 3 Bedarf die Hauptschuld zu ihrer Fälligkeit der Kündigung durch den
 
@@ -11874,8 +11739,7 @@ oder einer verjährten Schuld.
 kann der Bürge sie trotzdem geltend machen.
 3 Unterlässt es der Bürge, Einreden des Hauptschuldners geltend zu
 
-machen, so verliert er seinen Rückgriff insoweit, als er sich durch
-diese Einreden hätte befreien können, wenn er nicht darzutun vermag,
+machen, so verliert er seinen Rückgriff insoweit, als er sich durch diese Einreden hätte befreien können, wenn er nicht darzutun vermag,
 dass er sie ohne sein Verschulden nicht gekannt hat.
 4 Dem Bürgen, der eine wegen Spiel und Wette unklagbare Schuld
 
@@ -11888,6 +11752,7 @@ e. Sorgfaltsund Herausgabepflicht des Gläubigers
 
 hung der Bürgschaft vorhandene oder vom Hauptschuldner nachträglich erlangte und eigens für die verbürgte Forderung bestimmte Pfandrechte oder anderweitige Sicherheiten und Vorzugsrechte, so verringert sich die Haftung des Bürgen um einen dieser Verminderung entsprechenden Betrag, soweit nicht nachgewiesen wird, dass der Schaden weniger hoch ist. Die Rückforderung des zuviel bezahlten Betrages bleibt vorbehalten.
 2 Bei der Amts- und Dienstbürgschaft ist der Gläubiger dem Bürgen
+
 überdies verantwortlich, wenn infolge Unterlassung der Aufsicht über
 den Arbeitnehmer, zu der er verpflichtet ist, oder der ihm sonst zumutbaren Sorgfalt die Schuld entstanden ist oder einen Umfang angenommen hat, den sie andernfalls nicht angenommen hätte.159
 3 Der Gläubiger hat dem Bürgen, der ihn befriedigt, die zur Geltend-
@@ -11907,11 +11772,12 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-4 Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlungen vorzunehmen, oder hat er sich der vorhandenen Beweismittel oder
+4 Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlun-
+
+gen vorzunehmen, oder hat er sich der vorhandenen Beweismittel oder
 der Pfänder und sonstigen Sicherheiten, für die er verantwortlich ist,
 böswillig oder grobfahrlässig entäussert, so wird der Bürge frei. Er
 kann das Geleistete zurückfordern und für den ihm darüber hinaus erwachsenen Schaden Ersatz verlangen.
-
 Art. 504
 f. Anspruch
 auf Zahlungsannahme
@@ -12001,11 +11867,9 @@ diese Forderung bestellt worden sind. Geht infolge bloss teilweiser
 Bezahlung der Schuld nur ein Teil eines Pfandrechtes auf den Bürgen
 über, so hat der dem Gläubiger verbleibende Teil vor demjenigen des
 Bürgen den Vorrang.
-3 Vorbehalten
+3 Vorbehalten bleiben die besonderen Ansprüche und Einreden aus
 
-bleiben die besonderen Ansprüche und Einreden aus
 dem zwischen Bürgen und Hauptschuldner bestehenden Rechtsverhältnis.
-
 4 Wird ein für eine verbürgte Forderung bestelltes Pfand in Anspruch
 
 genommen, oder bezahlt der Pfandeigentümer freiwillig, so kann der
@@ -12031,9 +11895,9 @@ Art. 508
 bb. Anzeigepflicht
 des Bürgen
 
-1 Bezahlt der Bürge die Hauptschuld ganz oder teilweise, so hat er dem
+1 Bezahlt der Bürge die Hauptschuld ganz oder teilweise, so hat er
 
-Hauptschuldner Mitteilung zu machen.
+dem Hauptschuldner Mitteilung zu machen.
 2 Unterlässt er diese Mitteilung und bezahlt der Hauptschuldner, der
 
 die Tilgung nicht kannte und auch nicht kennen musste, die Schuld
@@ -12065,6 +11929,7 @@ sowie die Amts- und Dienstbürgschaften und die Bürgschaften für periodisch wi
 wenn sie für eine längere Frist eingegangen worden ist, geltend gemacht werden, sofern der Bürge sie nicht vorher verlängert oder durch
 eine neue Bürgschaft ersetzt hat.
 5 Eine Verlängerung kann durch schriftliche Erklärung des Bürgen für
+
 höchstens weitere zehn Jahre vorgenommen werden. Diese ist aber nur
 gültig, wenn sie nicht früher als ein Jahr vor dem Dahinfallen der
 Bürgschaft abgegeben wird.
@@ -12105,9 +11970,10 @@ macht und den Rechtsweg ohne erhebliche Unterbrechung verfolgt.
 4 Ist in diesem Zeitpunkt die Forderung nicht fällig, so kann sich der
 
 Bürge nur durch Leistung von Realsicherheit von der Bürgschaft befreien.
-5 Unterlässt er dies, so gilt die Bürgschaft unter Vorbehalt der Bestimmung über die Höchstdauer weiter, wie wenn sie bis zur Fälligkeit der
-Hauptschuld vereinbart worden wäre.
+5 Unterlässt er dies, so gilt die Bürgschaft unter Vorbehalt der Bestim-
 
+mung über die Höchstdauer weiter, wie wenn sie bis zur Fälligkeit der
+Hauptschuld vereinbart worden wäre.
 Art. 511
 III. Unbefristete
 Bürgschaft
@@ -12124,9 +11990,11 @@ gung des Gläubigers herbeigeführt werden kann, so ist der Bürge nach
 Ablauf eines Jahres seit Eingehung der Bürgschaft zu dem Verlangen
 berechtigt, dass der Gläubiger die Kündigung vornehme und nach
 Eintritt der Fälligkeit seine Rechte im Sinne der vorstehenden Bestimmung geltend mache.
-3 Kommt der Gläubiger diesem Verlangen nicht nach, so wird der
-Bürge frei.
+3 Kommt der Gläubiger diesem Verlangen nicht nach, so
 
+wird der
+
+Bürge frei.
 Art. 512
 IV. Amts- und
 Dienstbürgschaft
@@ -12148,7 +12016,6 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 3 Bei einer auf unbestimmte Zeit eingegangenen Dienstbürgschaft steht
-
 dem Bürgen das gleiche Kündigungsrecht zu wie dem Amtsbürgen bei
 unbestimmter Amtsdauer.
 4 Gegenteilige Vereinbarungen bleiben vorbehalten.
@@ -12183,11 +12050,9 @@ C. Lotterieund Ausspielgeschäfte
 
 rung, wenn die Unternehmung von der zuständigen Behörde bewilligt
 worden ist.
-2 Fehlt
+2 Fehlt diese Bewilligung, so wird eine solche Forderung wie eine
 
-diese Bewilligung, so wird eine solche Forderung wie eine
 Spielforderung behandelt.
-
 3 Für auswärts gestattete Lotterien oder Ausspielverträge wird in der
 
 Schweiz ein Rechtsschutz nur gewährt, wenn die zuständige schweizerische Behörde den Vertrieb der Lose bewilligt hat.
@@ -12213,11 +12078,11 @@ Art. 516
 A. Leibrentenvertrag
 I. Inhalt
 
-1 Die
+1 Die Leibrente kann auf die Lebenszeit des Rentengläubigers,
 
-Leibrente kann auf die Lebenszeit des Rentengläubigers, des
+des
+
 Rentenschuldners oder eines Dritten gestellt werden.
-
 2 In Ermangelung einer bestimmten Verabredung wird angenommen,
 
 sie sei auf die Lebenszeit des Rentengläubigers versprochen.
@@ -12244,9 +12109,10 @@ etwas anderes vereinbart ist.
 
 dem Ablaufe der Periode, für die zum voraus die Rente zu entrichten
 ist, so wird der volle Betrag geschuldet.
-3 Fällt der Leibrentenschuldner in Konkurs, so ist der Leibrentengläubiger berechtigt, seine Ansprüche in Form einer Kapitalforderung geltend zu machen, deren Wert durch das Kapital bestimmt wird, womit
-die nämliche Leibrente zur Zeit der Konkurseröffnung bei einer soliden Rentenanstalt bestellt werden könnte.
+3 Fällt der Leibrentenschuldner in Konkurs, so ist der Leibrentengläu-
 
+biger berechtigt, seine Ansprüche in Form einer Kapitalforderung geltend zu machen, deren Wert durch das Kapital bestimmt wird, womit
+die nämliche Leibrente zur Zeit der Konkurseröffnung bei einer soliden Rentenanstalt bestellt werden könnte.
 Art. 519
 2. Übertragbarkeit161
 
@@ -12293,17 +12159,13 @@ Art. 522
 II. Entstehung
 1. Form
 
-1 Der Verpfründungsvertrag bedarf zu
+1 Der Verpfründungsvertrag bedarf zu seiner Gültigkeit, auch wenn
 
-seiner Gültigkeit, auch wenn
 keine Erbeinsetzung damit verbunden ist, derselben Form wie der Erbvertrag.
+2 Wird der Vertrag mit einer staatlich anerkannten Pfrundanstalt zu
 
-2 Wird der Vertrag mit
-
-einer staatlich anerkannten Pfrundanstalt zu
 den von der zuständigen Behörde genehmigten Bedingungen abgeschlossen, so genügt die schriftliche Vereinbarung.
 Art. 523
-
 2. Sicherstellung
 
 Hat der Pfründer dem Pfrundgeber ein Grundstück übertragen so steht
@@ -12318,10 +12180,9 @@ Art. 524
 und dieser ist verpflichtet, ihm zu leisten, was der Pfründer nach dem
 Wert des Geleisteten und nach den Verhältnissen, in denen er bishin
 gestanden hat, billigerweise erwarten darf.
-2 Er hat ihm Wohnung und Unterhalt in angemessener Weise zu leisten
+2 Er hat ihm Wohnung und Unterhalt in angemessener Weise zu lei-
 
-und schuldet ihm in Krankheitsfällen die nötige Pflege und ärztliche
-Behandlung.
+sten und schuldet ihm in Krankheitsfällen die nötige Pflege und ärztliche Behandlung.
 
 162
 
@@ -12335,13 +12196,11 @@ III 1).
 
 Obligationenrecht
 
-3 Pfrundanstalten
+3 Pfrundanstalten können diese Leistungen in ihren Hausordnungen
 
-können diese Leistungen in ihren Hausordnungen
 unter Genehmigung durch die zuständige Behörde als Vertragsinhalt
 allgemein verbindlich festsetzen.
 Art. 525
-
 IV. Anfechtung
 und Herabsetzung
 
@@ -12376,20 +12235,17 @@ Art. 527
 2. Einseitige
 Aufhebung
 
-1 Sowohl
+1 Sowohl der Pfründer als der Pfrundgeber kann die Verpfründung
 
-der Pfründer als der Pfrundgeber kann die Verpfründung
 einseitig aufheben, wenn infolge von Verletzung der vertraglichen
 Pflichten das Verhältnis unerträglich geworden ist oder wenn andere
 wichtige Gründe dessen Fortsetzung übermässig erschweren oder unmöglich machen.
-
 2 Wird die Verpfründung aus einem solchen Grunde aufgehoben, so
 
 hat neben der Rückgabe des Geleisteten der schuldige Teil dem
 schuldlosen eine angemessene Entschädigung zu entrichten.
-3 Anstatt
+3 Anstatt den Vertrag vollständig aufzuheben, kann der Richter auf
 
-den Vertrag vollständig aufzuheben, kann der Richter auf
 Begehren einer Partei oder von Amtes wegen die häusliche Gemeinschaft aufheben und dem Pfründer zum Ersatz dafür eine Leibrente zusprechen.
 
 192
@@ -12416,19 +12272,18 @@ Pfändung
 
 1 Der Anspruch des Pfründers ist nicht übertragbar.
 2 Im Konkurse des Pfrundgebers besteht die Forderung des Pfründers
-
 in dem Betrage, womit die Leistung des Pfrundgebers dem Werte nach
 bei einer soliden Rentenanstalt in Gestalt einer Leibrente erworben
 werden könnte.
-3 Bei der Betreibung auf Pfändung kann der Pfründer für diese Forde-
-
-rung ohne vorgängige Betreibung an der Pfändung teilnehmen.
+3 Bei der Betreibung auf Pfändung kann der Pfründer für diese Forderung ohne vorgängige Betreibung an der Pfändung teilnehmen.
 
 Dreiundzwanzigster Titel: Die einfache Gesellschaft
 Art. 530
 A. Begriff
 
-1 Gesellschaft ist die vertragsmässige Verbindung von zwei oder mehreren Personen zur Erreichung eines gemeinsamen Zweckes mit gemeinsamen Kräften oder Mitteln.
+1 Gesellschaft ist die vertragsmässige Verbindung von zwei oder meh-
+
+reren Personen zur Erreichung eines gemeinsamen Zweckes mit gemeinsamen Kräften oder Mitteln.
 2 Sie ist eine einfache Gesellschaft im Sinne dieses Titels, sofern dabei
 
 nicht die Voraussetzungen einer andern durch das Gesetz geordneten
@@ -12438,12 +12293,12 @@ B. Verhältnis der 1 Jeder Gesellschafter hat einen Beitrag zu leisten, sei es i
 chen, Forderungen oder Arbeit.
 unter sich
 I. Beiträge
-2
+2 Ist nicht etwas anderes vereinbart, so haben die Gesellschafter glei-
 
-Ist nicht etwas anderes vereinbart, so haben die Gesellschafter gleiche Beiträge, und zwar in der Art und dem Umfange zu leisten, wie
+che Beiträge, und zwar in der Art und dem Umfange zu leisten, wie
 der vereinbarte Zweck es erheischt.
-
 3 In bezug auf die Tragung der Gefahr und die Gewährspflicht finden,
+
 sofern der einzelne Gesellschafter den Gebrauch einer Sache zu überlassen hat, die Grundsätze des Mietvertrages und, sofern er Eigentum
 zu übertragen hat, die Grundsätze des Kaufvertrages entsprechende
 Anwendung.
@@ -12465,13 +12320,11 @@ teilen.
 
 2. Gewinnund Verlustbeteiligung
 
-1 Wird es nicht anders vereinbart, so hat jeder
+1 Wird es nicht anders vereinbart, so hat jeder Gesellschafter, ohne
 
 Art. 533
-Gesellschafter, ohne
 Rücksicht auf die Art und Grösse seines Beitrages, gleichen Anteil an
 Gewinn und Verlust.
-
 2 Ist nur der Anteil am Gewinne oder nur der Anteil am Verluste ver-
 
 einbart, so gilt diese Vereinbarung für beides.
@@ -12485,28 +12338,28 @@ III. Gesellschaftsbeschlüsse
 1 Gesellschaftsbeschlüsse werden mit Zustimmung aller Gesellschafter
 
 gefasst.
-2 Genügt
+2 Genügt nach dem Vertrage Stimmenmehrheit, so ist die Mehrheit
 
-nach dem Vertrage Stimmenmehrheit, so ist die Mehrheit
 nach der Personenzahl zu berechnen.
 Art. 535
-
 IV. Geschäftsführung
 
 1 Die Geschäftsführung steht allen Gesellschaftern zu, soweit sie nicht
 
 durch Vertrag oder Beschluss einem oder mehreren Gesellschaftern
 oder Dritten ausschliesslich übertragen ist.
-2 Steht
+2 Steht die Geschäftsführung entweder
 
-die Geschäftsführung entweder allen oder mehreren Gesellschaftern zu, so kann jeder von ihnen ohne Mitwirkung der übrigen
+allen oder mehreren Gesellschaftern zu, so kann jeder von ihnen ohne Mitwirkung der übrigen
 handeln, es hat aber jeder andere zur Geschäftsführung befugte Gesellschafter das Recht, durch seinen Widerspruch die Handlung zu verhindern, bevor sie vollendet ist.
 
-3 Zur Bestellung eines Generalbevollmächtigten und zur Vornahme
+3 Zur Bestellung eines
+
+Generalbevollmächtigten und zur Vornahme
 von Rechtshandlungen, die über den gewöhnlichen Betrieb der gemeinschaftlichen Geschäfte hinausgehen, ist, sofern nicht Gefahr im
 Verzuge liegt, die Einwilligung sämtlicher Gesellschafter erforderlich.
-
 Art. 536
+
 V. Verantwortlichkeit unter
 sich
 1. Konkurrenzverbot
@@ -12544,9 +12397,9 @@ sellschaft den Fleiss und die Sorgfalt anzuwenden, die er in seinen eigenen anzu
 
 entstandenen Schaden, ohne dass er damit die Vorteile verrechnen
 könnte, die er der Gesellschaft in andern Fällen verschafft hat.
-3 Der
+3 Der geschäftsführende Gesellschafter, der für seine
 
-geschäftsführende Gesellschafter, der für seine Tätigkeit eine
+Tätigkeit eine
 Vergütung bezieht, haftet nach den Bestimmungen über den Auftrag.
 
 Art. 539
@@ -12557,9 +12410,7 @@ der Geschäftsführung
 1 Die im Gesellschaftsvertrage einem Gesellschafter eingeräumte Be-
 
 fugnis zur Geschäftsführung darf von den übrigen Gesellschaftern ohne wichtige Gründe weder entzogen noch beschränkt werden.
-2 Liegen wichtige Gründe vor, so kann sie von jedem der übrigen Ge-
-
-sellschafter selbst dann entzogen werden, wenn der Gesellschaftsvertrag etwas anderes bestimmt.
+2 Liegen wichtige Gründe vor, so kann sie von jedem der übrigen Gesellschafter selbst dann entzogen werden, wenn der Gesellschaftsvertrag etwas anderes bestimmt.
 3 Ein wichtiger Grund liegt namentlich vor, wenn der Geschäftsführer
 
 sich einer groben Pflichtverletzung schuldig gemacht oder die Fähigkeit zu einer guten Geschäftsführung verloren hat.
@@ -12586,10 +12437,13 @@ Art. 541
 2. Einsicht in die
 Gesellschaftsangelegenheiten
 
-1 Der von der Geschäftsführung ausgeschlossene Gesellschafter hat das
+1 Der
 
-Recht, sich persönlich von dem Gange der Gesellschaftsangelegenheiten zu unterrichten, von den Geschäftsbüchern und Papieren der Gesellschaft Einsicht zu nehmen und für sich eine Übersicht über den
+von der Geschäftsführung ausgeschlossene Gesellschafter hat
+das Recht, sich persönlich von dem Gange der Gesellschaftsangelegenheiten zu unterrichten, von den Geschäftsbüchern und Papieren der
+Gesellschaft Einsicht zu nehmen und für sich eine Übersicht über den
 Stand des gemeinschaftlichen Vermögens anzufertigen.
+
 2 Eine entgegenstehende Vereinbarung ist nichtig.
 
 Art. 542
@@ -12606,29 +12460,24 @@ beteiligt oder seinen Anteil an ihn abtritt, so wird dieser Dritte dadurch
 nicht zum Gesellschafter der übrigen und erhält insbesondere nicht das
 Recht, von den Gesellschaftsangelegenheiten Einsicht zu nehmen.
 Art. 543
-C. Verhältnis der
+C. Verhältnis der 1 Wenn ein Gesellschafter zwar für Rechnung der Gesellschaft, aber in
 Gesellschafter
+eigenem Namen mit einem Dritten Geschäfte abschliesst, so wird er
 gegenüber
 Dritten
-I. Vertretung
-
-1 Wenn ein Gesellschafter zwar für Rechnung der Gesellschaft, aber in
-
-eigenem Namen mit einem Dritten Geschäfte abschliesst, so wird er
 allein dem Dritten gegenüber berechtigt und verpflichtet.
+I. Vertretung
 2 Wenn ein Gesellschafter im Namen der Gesellschaft oder sämtlicher
 
 Gesellschafter mit einem Dritten Geschäfte abschliesst, so werden die
 übrigen Gesellschafter dem Dritten gegenüber nur insoweit berechtigt
 und verpflichtet, als es die Bestimmungen über die Stellvertretung mit
 sich bringen.
-3 Eine Ermächtigung des einzelnen
+3 Eine Ermächtigung des einzelnen Gesellschafters, die Gesellschaft
 
-Gesellschafters, die Gesellschaft
 oder sämtliche Gesellschafter Dritten gegenüber zu vertreten, wird
 vermutet, sobald ihm die Geschäftsführung überlassen ist.
 Art. 544
-
 II. Wirkung
 der Vertretung
 
@@ -12636,11 +12485,8 @@ der Vertretung
 
 übertragen oder für sie erworben sind, gehören den Gesellschaftern
 gemeinschaftlich nach Massgabe des Gesellschaftsvertrages.
-2 Die
-
-Gläubiger eines Gesellschafters können, wo aus dem Gesellschaftsvertrage nichts anderes hervorgeht, zu ihrer Befriedigung nur
+2 Die Gläubiger eines Gesellschafters können, wo aus dem Gesellschaftsvertrage nichts anderes hervorgeht, zu ihrer Befriedigung nur
 den Liquidationsanteil ihres Schuldners in Anspruch nehmen.
-
 3 Haben die Gesellschafter gemeinschaftlich oder durch Stellvertretung
 
 einem Dritten gegenüber Verpflichtungen eingegangen, so haften sie
@@ -12724,8 +12570,9 @@ löst, so gilt die Befugnis eines Gesellschafters zur Geschäftsführung zu
 seinen Gunsten gleichwohl als fortbestehend, bis er von der Auflösung
 Kenntnis hat oder bei schuldiger Sorgfalt haben sollte.
 2 Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst,
+so hat der Erbe des verstorbenen Gesellschafters den andern den To-
 
-so hat der Erbe des verstorbenen Gesellschafters den andern den To197
+197
 
 220
 
@@ -12733,12 +12580,10 @@ Obligationenrecht
 
 desfall unverzüglich anzuzeigen und die von seinem Erblasser zu besorgenden Geschäfte in guten Treuen fortzusetzen, bis anderweitige
 Fürsorge getroffen ist.
-3 Die
+3 Die andern Gesellschafter haben in gleicher Weise die Geschäfte
 
-andern Gesellschafter haben in gleicher Weise die Geschäfte
 einstweilen weiter zu führen.
 Art. 548
-
 III. Liquidation
 1. Behandlung
 der Einlagen
@@ -12800,7 +12645,6 @@ rere natürliche Personen, ohne Beschränkung ihrer Haftung gegenüber
 den Gesellschaftsgläubigern, sich zum Zwecke vereinigen, unter einer
 gemeinsamen Firma ein Handels-, ein Fabrikations- oder ein anderes
 nach kaufmännischer Art geführtes Gewerbe zu betreiben.
-
 2 Die Gesellschafter haben die Gesellschaft in das Handelsregister ein-
 
 tragen zu lassen.
@@ -12874,9 +12718,9 @@ A. Vertragsfreiheit, Verweisung
 auf die einfache
 Gesellschaft
 
-1 Das
+1 Das Rechtsverhältnis
 
-Rechtsverhältnis der Gesellschafter untereinander richtet sich
+der Gesellschafter untereinander richtet sich
 zunächst nach dem Gesellschaftsvertrag.
 
 2 Soweit keine Vereinbarung getroffen ist, kommen die Vorschriften
@@ -12894,9 +12738,9 @@ der Anteil jedes Gesellschafters zu berechnen.
 
 Vertrag gutgeschrieben werden, auch wenn durch den Verlust des Geschäftsjahres der Kapitalanteil vermindert ist. Mangels vertraglicher
 Abrede beträgt der Zinssatz vier vom Hundert.
-3 Ein
+3 Ein vertraglich festgesetztes Honorar für die Arbeit
 
-vertraglich festgesetztes Honorar für die Arbeit eines Gesellschafters wird bei der Ermittlung von Gewinn und Verlust als Gesellschaftsschuld behandelt.
+eines Gesellschafters wird bei der Ermittlung von Gewinn und Verlust als Gesellschaftsschuld behandelt.
 Art. 559
 
 C. Anspruch auf
@@ -12926,6 +12770,7 @@ Art. 560
 D. Verluste
 
 1 Ist der Kapitalanteil durch Verluste vermindert worden, so behält der
+
 Gesellschafter seinen Anspruch auf Ausrichtung des Honorars und der
 vom verminderten Kapitalanteil zu berechnenden Zinse; ein Gewinnanteil darf erst dann wieder ausbezahlt werden, wenn die durch den
 Verlust entstandene Verminderung ausgeglichen ist.
@@ -12973,11 +12818,9 @@ Obligationenrecht
 Art. 565
 III. Entziehung
 
-1 Die
+1 Die Vertretungsbefugnis kann einem Gesellschafter aus wichtigen
 
-Vertretungsbefugnis kann einem Gesellschafter aus wichtigen
 Gründen entzogen werden.
-
 2 Macht ein Gesellschafter solche Gründe glaubhaft, so kann auf sei-
 
 nen Antrag der Richter, wenn Gefahr im Verzug liegt, die Vertretungsbefugnis vorläufig entziehen. Diese richterliche Vefügung ist im
@@ -12993,12 +12836,10 @@ gegen Dritte widerrufen werden.
 
 V. Rechtsgeschäfte und Haftung aus unerlaubten Handlungen
 
-1 Die Gesellschaft
+1 Die Gesellschaft wird durch die Rechtsgeschäfte, die ein zu ihrer
 
 Art. 567
-wird durch die Rechtsgeschäfte, die ein zu ihrer
 Vertretung befugter Gesellschafter in ihrem Namen schliesst, berechtigt und verpflichtet.
-
 2 Diese Wirkung tritt auch dann ein, wenn die Absicht, für die Gesell-
 
 schaft zu handeln, aus den Umständen hervorgeht.
@@ -13014,14 +12855,12 @@ Gesellschafter
 1 Die Gesellschafter haften für alle Verbindlichkeiten der Gesellschaft
 
 solidarisch und mit ihrem ganzen Vermögen.
-2 Eine entgegenstehende Verabredung unter
-
-den Gesellschaftern hat
+2 Eine entgegenstehende Verabredung unter den Gesellschaftern hat
 
 Dritten gegenüber keine Wirkung.
-3 Der
+3 Der einzelne Gesellschafter kann jedoch, auch
 
-einzelne Gesellschafter kann jedoch, auch nach seinem Ausscheiden, für Gesellschaftsschulden erst dann persönlich belangt werden, wenn er selbst in Konkurs geraten oder wenn die Gesellschaft
+nach seinem Ausscheiden, für Gesellschaftsschulden erst dann persönlich belangt werden, wenn er selbst in Konkurs geraten oder wenn die Gesellschaft
 aufgelöst oder erfolglos betrieben worden ist. Die Haftung des Gesellschafters aus einer zugunsten der Gesellschaft eingegangenen Solidarbürgschaft bleibt vorbehalten.
 Art. 569
 
@@ -13033,12 +12872,10 @@ Gesellschafter
 
 rigen Gesellschaftern und mit seinem ganzen Vermögen auch für die
 vor seinem Beitritt entstandenen Verbindlichkeiten der Gesellschaft.
-2 Eine entgegenstehende Verabredung unter
+2 Eine entgegenstehende Verabredung unter den Gesellschaftern hat
 
 Dritten gegenüber keine Wirkung.
 202
-
-den Gesellschaftern hat
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
@@ -13048,7 +12885,9 @@ Art. 570
 III. Konkurs
 der Gesellschaft
 
-1 Die Gläubiger der Gesellschaft haben Anspruch darauf, aus dem Gesellschaftsvermögen unter Ausschluss der Privatgläubiger der einzelnen Gesellschafter befriedigt zu werden.
+1 Die Gläubiger der Gesellschaft haben Anspruch darauf, aus dem Ge-
+
+sellschaftsvermögen unter Ausschluss der Privatgläubiger der einzelnen Gesellschafter befriedigt zu werden.
 2 Die Gesellschafter können am Konkurse für ihre Kapitaleinlagen und
 
 laufenden Zinse nicht als Gläubiger teilnehmen, wohl aber für ihre
@@ -13065,9 +12904,8 @@ schafter nicht zur Folge.
 2 Ebensowenig bewirkt der Konkurs eines Gesellschafters den Kon-
 
 kurs der Gesellschaft.
-3 Die Rechte der Gesellschaftsgläubiger
+3 Die Rechte der Gesellschaftsgläubiger im Konkurse des einzelnen
 
-im Konkurse des einzelnen
 Gesellschafters richten sich nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes165.
 Art. 572
 D. Stellung der
@@ -13090,9 +12928,8 @@ zur Verrechnung bringen.
 2 Ebensowenig kann ein Gesellschafter gegenüber seinem Gläubiger
 
 eine Forderung der Gesellschaft verrechnen.
-3 Ist
+3 Ist dagegen ein Gesellschaftsgläubiger gleichzeitig Privatschuldner
 
-dagegen ein Gesellschaftsgläubiger gleichzeitig Privatschuldner
 eines Gesellschafters, so wird die Verrechnung sowohl zugunsten des
 Gesellschaftsgläubigers als auch des Gesellschafters zugelassen, sobald der Gesellschafter für eine Gesellschaftsschuld persönlich belangt
 werden kann.
@@ -13131,6 +12968,7 @@ eines Gesellschafters
 waltung unter Beobachtung einer mindestens sechsmonatigen Kündigungsfrist die Auflösung der Gesellschaft verlangen, auch wenn die
 Gesellschaft auf bestimmte Dauer eingegangen wurde.
 2 Das gleiche Recht steht dem Gläubiger eines Gesellschafters zu, der
+
 dessen Liquidationsanteil gepfändet hat.
 3 Die Wirkung einer solchen Kündigung kann aber, solange die Auflö-
 
@@ -13176,23 +13014,20 @@ Gesellschaftern
 Veranlassung zur Auflösung gegeben hatte, unter den gleichen Voraussetzungen das Geschäft fortsetzen und dem andern Gesellschafter
 seinen Anteil am Gesellschaftsvermögen ausrichten.
 2 Das gleiche kann der Richter verfügen, wenn die Auflösung wegen
-
 eines vorwiegend in der Person des einen Gesellschafters liegenden
 wichtigen Grundes gefordert wird.
+
 Art. 580
 V. Festsetzung
 des Betrages
 
-1 Der
+1 Der dem ausscheidenden Gesellschafter zukommende Betrag wird
 
-dem ausscheidenden Gesellschafter zukommende Betrag wird
 durch Übereinkunft festgesetzt.
-
-2 Enthält der Gesellschaftsvertrag darüber keine Bestimmung und kön-
-
-nen sich die Beteiligten nicht einigen, so setzt der Richter den Betrag
+2 Enthält der Gesellschaftsvertrag darüber keine Bestimmung und können sich die Beteiligten nicht einigen, so setzt der Richter den Betrag
 in Berücksichtigung der Vermögenslage der Gesellschaft im Zeitpunkt
 des Ausscheidens und eines allfälligen Verschuldens des ausscheidenden Gesellschafters fest.
+
 Art. 581
 VI. Eintragung
 
@@ -13258,13 +13093,13 @@ Art. 586
 E. Vorläufige
 Verteilung
 
-1 Die während der Liquidation entbehrlichen Gelder und Werte werden
+1 Die während der Liquidation entbehrlichen Gelder und Werte wer-
 
-vorläufig auf Rechnung des endgültigen Liquidationsanteiles unter die
-Gesellschafter verteilt.
+den vorläufig auf Rechnung des endgültigen Liquidationsanteiles unter
+die Gesellschafter verteilt.
 2 Zur Deckung streitiger oder noch nicht fälliger Verbindlichkeiten
-sind die erforderlichen Mittel zurückzubehalten.
 
+sind die erforderlichen Mittel zurückzubehalten.
 Art. 587
 F. Auseinandersetzung
 I. Bilanz
@@ -13283,35 +13118,33 @@ Verteilung des
 
 206
 
-1 Das nach
+1 Das nach Tilgung der Schulden verbleibende Vermögen wird zu-
 
-Tilgung der Schulden verbleibende Vermögen wird zunächst zur Rückzahlung des Kapitals an die Gesellschafter und sodann
+nächst zur Rückzahlung des Kapitals an die Gesellschafter und sodann
 zur Entrichtung von Zinsen für die Liquidationszeit verwendet.
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2 Ein Überschuss ist nach den Vorschriften über die Gewinnbeteili-
+2 Ein Überschuss ist nach den Vorschriften über die Gewinnbeteiligung unter die Gesellschafter zu verteilen.
 
-gung unter die Gesellschafter zu verteilen.
 Art. 589
 G. Löschung im
 Handelsregister
 
 Nach Beendigung der Liquidation haben die Liquidatoren die Löschung der Firma im Handelsregister zu veranlassen.
+Art. 590
 
 H. Aufbewahrung der Bücher
 und Papiere
 
 1 Die Bücher und Papiere der aufgelösten Gesellschaft werden wäh-
 
-Art. 590
 rend zehn Jahren nach der Löschung der Firma im Handelsregister an
 einem von den Gesellschaftern oder, wenn sie sich nicht einigen, vom
 Handelsregisteramt zu bezeichnenden Ort aufbewahrt.
 2 Die Gesellschafter und ihre Erben behalten das Recht, in die Bücher
-
 und Papiere Einsicht zu nehmen.
 
 Sechster Abschnitt: Verjährung
@@ -13319,12 +13152,11 @@ Art. 591
 A. Gegenstand
 und Frist
 
-1 Die Forderungen
+1 Die Forderungen von Gesellschaftsgläubigern gegen einen Gesell-
 
-von Gesellschaftsgläubigern gegen einen Gesellschafter für Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Veröffentlichung seines Ausscheidens oder der Auflösung der Gesellschaft im Schweizerischen Handelsamtsblatt, sofern
+schafter für Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Veröffentlichung seines Ausscheidens oder der Auflösung der Gesellschaft im Schweizerischen Handelsamtsblatt, sofern
 nicht wegen der Natur der Forderung eine kürzere Verjährungsfrist
 gilt.
-
 2 Wird die Forderung erst nach dieser Veröffentlichung fällig, so be-
 
 ginnt die Verjährung mit dem Zeitpunkt der Fälligkeit.
@@ -13365,7 +13197,9 @@ mehrere Personen sich zum Zwecke vereinigen, ein Handels-, ein Fabrikations- ode
 wenigstens ein Mitglied unbeschränkt, eines oder mehrere aber als
 Kommanditäre nur bis zum Betrag einer bestimmten Vermögenseinlage, der Kommanditsumme, haften.
 
-2 Unbeschränkt haftende Gesellschafter können nur natürliche Personen, Kommanditäre jedoch auch juristische Personen und Handelsgesellschaften sein.
+2 Unbeschränkt haftende Gesellschafter können nur natürliche Perso-
+
+nen, Kommanditäre jedoch auch juristische Personen und Handelsgesellschaften sein.
 3 Die Gesellschafter haben die Gesellschaft in das Handelsregister ein-
 
 tragen zu lassen.
@@ -13435,9 +13269,9 @@ Art. 598
 A. Vertragsfreiheit. Verweisung
 auf die Kollektivgesellschaft
 
-1 Das
+1 Das Rechtsverhältnis
 
-Rechtsverhältnis der Gesellschafter untereinander richtet sich
+der Gesellschafter untereinander richtet sich
 zunächst nach dem Gesellschaftsvertrag.
 
 2 Soweit keine Vereinbarung getroffen ist, kommen die Vorschriften
@@ -13543,9 +13377,7 @@ Art. 608
 IV. Umfang
 der Haftung
 
-1 Der Kommanditär haftet Dritten gegen über mit der im Handelsregi-
-
-ster eingetragenen Kommanditsumme.
+1 Der Kommanditär haftet Dritten gegen über mit der im Handelsregister eingetragenen Kommanditsumme.
 2 Hat er selbst oder hat die Gesellschaft mit seinem Wissen gegenüber
 
 Dritten eine höhere Kommanditsumme kundgegeben, so haftet er bis
@@ -13604,9 +13436,7 @@ eine Gesellschaft
 1 Wer einer Kollektiv- oder Kommanditgesellschaft als Kommanditär
 
 beitritt, haftet mit der Kommanditsumme auch für die vor seinem Beitritt entstandenen Verbindlichkeiten.
-2 Eine entgegenstehende Verabredung unter
-
-den Gesellschaftern hat
+2 Eine entgegenstehende Verabredung unter den Gesellschaftern hat
 
 Dritten gegenüber keine Wirkung.
 Art. 613
@@ -13653,6 +13483,7 @@ Gesellschaft
 Befriedigung der Gesellschaftsgläubiger verwendet unter Ausschluss
 der Privatgläubiger der einzelnen Gesellschafter.
 2 Was der Kommanditär auf Rechnung seiner Kommanditsumme an
+
 die Gesellschaft geleistet hat, kann er nicht als Forderung anmelden.
 
 212
@@ -13694,6 +13525,7 @@ A. Begriff
 
 zum voraus bestimmtes Kapital (Aktienkapital167) in Teilsummen (Aktien) zerlegt ist und für deren Verbindlichkeiten nur das Gesellschaftsvermögen haftet.
 2 Die Aktionäre sind nur zu den statutarischen Leistungen verpflichtet
+
 und haften für die Verbindlichkeiten der Gesellschaft nicht persönlich.
 3 Die
 
@@ -13723,22 +13555,17 @@ C. Aktien
 I. Arten
 
 1 Die Aktien lauten auf den Namen oder auf den Inhaber.
-2 Beide
+2 Beide Arten von Aktien können in einem durch die Statuten be-
 
-Arten von Aktien können in einem durch die Statuten bestimmten Verhältnis nebeneinander bestehen.
-
+stimmten Verhältnis nebeneinander bestehen.
 3 Die Statuten können bestimmen, dass Namenaktien später in Inha-
 
 beraktien oder Inhaberaktien in Namenaktien umgewandelt werden
 sollen oder dürfen.
-4 Der Nennwert der Aktie muss mindestens 10 Franken betragen. Vor-
-
-behalten bleibt die Herabsetzung des Nennwertes unter diesen Betrag
-im Fall einer Sanierung der Gesellschaft. 169
-5 Die Aktientitel müssen durch mindestens ein Mitglied des Verwal-
-
-tungsrates 170 unterschrieben sein. Die Gesellschaft kann bestimmen,
+4 Der Nennwert der Aktie muss mindestens 1 Rappen betragen.169
+5 Die Aktientitel müssen durch mindestens ein Mitglied des Verwaltungsrates 170 unterschrieben sein. Die Gesellschaft kann bestimmen,
 dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
+
 Art. 623
 II. Zerlegung und 1 Die Generalversammlung ist befugt, durch Statutenänderung bei unZusammenleverändert bleibendem Aktienkapital die Aktien in solche von kleinegung
 
@@ -13768,8 +13595,8 @@ näre zählen, als für die Bildung des Verwaltungsrates und der Revi-
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
-169 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
-786; BBl 1983 II 745).
+169 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001
+1047; BBl 2000 4337 Ziff. 2.2.1 5501).
 170 Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992
 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
 171 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
@@ -13896,7 +13723,9 @@ Gegenstand und dessen Bewertung sowie den Namen des Einlegers
 Sachübernahmen, besondere
 und die ihm zukommenden Aktien angeben. 176
 Vorteile 175
-2 Übernimmt die Gesellschaft von Aktionären oder Dritten Vermögenswerte oder beabsichtigt sie solche Sachübernahmen, so müssen
+2 Übernimmt die Gesellschaft von Aktionären oder Dritten Vermö-
+
+genswerte oder beabsichtigt sie solche Sachübernahmen, so müssen
 die Statuten den Gegenstand, den Namen des Veräusserers und die
 Gegenleistung der Gesellschaft angeben.177
 3 Werden bei der Gründung zugunsten der Gründer oder anderer Per-
@@ -13930,11 +13759,9 @@ F. Gründung
 I. Errichtungsakt
 1. Inhalt
 
-1 Die Gesellschaft wird errichtet, indem die Gründer
+1 Die Gesellschaft wird errichtet, indem die Gründer in öffentlicher
 
-in öffentlicher
 Urkunde erklären, eine Aktiengesellschaft zu gründen, darin die Statuten festlegen und die Organe bestellen.
-
 2 In diesem Errichtungsakt zeichnen die Gründer die Aktien und stel-
 
 len fest:
@@ -13968,17 +13795,12 @@ entsprechende Einlage zu leisten.
 Art. 631 181
 II. Belege
 
-1 Im
-
-Errichtungsakt muss die Urkundsperson die Belege über die
+1 Im Errichtungsakt muss die Urkundsperson die Belege über die
 Gründung einzeln nennen und bestätigen, dass sie den Gründern vorgelegen haben.
-
-2 Dem
-
-Errichtungsakt sind die Statuten, der Gründungsbericht, die
+2 Dem Errichtungsakt sind die Statuten, der Gründungsbericht, die
 Prüfungsbestätigung, die Sacheinlageverträge und die bereits vorliegenden Sachübernahmeverträge beizulegen.
-Art. 632 182
 
+Art. 632 182
 III. Einlagen
 1. Mindesteinlage
 
@@ -14040,9 +13862,7 @@ c. Nachträgliche
 Leistung
 
 1 Der Verwaltungsrat beschliesst die nachträgliche Leistung von Einlagen auf nicht voll liberierte Aktien.
-2 Die nachträgliche Leistung kann
-
-in Geld, durch Sacheinlage oder
+2 Die nachträgliche Leistung kann in Geld, durch Sacheinlage oder
 
 durch Verrechnung erfolgen.
 Art. 635 187
@@ -14098,9 +13918,8 @@ Art. 640
 G. Eintragung
 in das Handelsdem sie ihren Sitz hat.
 register
-I. Anmeldung190
-
-2 Die Anmeldung muss vom Verwaltungsrat beim Handelsregisteramt
+I. Anmeldung190 2
+Die Anmeldung muss vom Verwaltungsrat beim Handelsregisteramt
 
 unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
 3 Der Anmeldung sind beizufügen:
@@ -14200,10 +14019,12 @@ eine Bestimmung enthalten, wie der Verwaltungsrat den Aktionären seine Erkläru
 Art. 642
 III. Zweigniederlassungen
 
-1 Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der
+1 Zweigniederlassungen sind
 
-Hauptniederlassung in das Handelsregister des Ortes einzutragen, an
-dem sie sich befinden.
+unter Bezugnahme auf die Eintragung
+der Hauptniederlassung in das Handelsregister des Ortes einzutragen,
+an dem sie sich befinden.
+
 2 Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern
 
 des Verwaltungsrates einzureichen.
@@ -14222,9 +14043,9 @@ Eintragung in das Handelsregister.
 
 erworben, wenn die Voraussetzungen der Eintragung tatsächlich nicht
 vorhanden waren.
-3 Sind jedoch bei
+3 Sind jedoch bei der Gründung gesetzliche oder statutarische Vor-
 
-der Gründung gesetzliche oder statutarische Vorschriften missachtet und dadurch die Interessen von Gläubigern oder
+schriften missachtet und dadurch die Interessen von Gläubigern oder
 Aktionären in erheblichem Masse gefährdet oder verletzt worden, so
 kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die
 193
@@ -14275,7 +14096,6 @@ J. Statutenänderung 196
 
 über eine Änderung der Statuten muss öffentlich beurkundet werden. 197
 2 Der Beschluss muss vom Verwaltungsrat beim Handelsregisteramt
-
 angemeldet und auf Grund der entsprechenden Ausweise in das Handelsregister eingetragen werden.
 3 Er wird auch Dritten gegenüber unmittelbar mit der Eintragung in
 
@@ -14307,7 +14127,6 @@ Kapitalerhöhung
 Kapitalerhöhung
 
 1 Die Erhöhung des Aktienkapitals wird von der Generalversammlung
-
 beschlossen; sie ist vom Verwaltungsrat innerhalb von drei Monaten
 durchzuführen.
 2 Der Beschluss der Generalversammlung muss öffentlich beurkundet
@@ -14355,10 +14174,12 @@ die Zuweisung nicht ausgeübter oder entzogener Bezugsrechte;
 die Voraussetzungen für die Ausübung vertraglich erworbener
 Bezugsrechte.
 
-3 Wird die Kapitalerhöhung nicht innerhalb von drei Monaten ins Han-
+3 Wird
 
-delsregister eingetragen, so fällt der Beschluss der Generalversammlung dahin.
+die Kapitalerhöhung nicht innerhalb von drei Monaten ins
+Handelsregister eingetragen, so fällt der Beschluss der Generalversammlung dahin.
 Art. 651 200
+
 2. Genehmigte
 Kapitalerhöhung
 a. Statutarische
@@ -14367,9 +14188,7 @@ Grundlage
 198
 199
 
-1 Die Generalversammlung kann durch Statutenänderung den Verwal-
-
-tungsrat ermächtigen, das Aktienkapital innert einer Frist von längstens zwei Jahren zu erhöhen.
+1 Die Generalversammlung kann durch Statutenänderung den Verwaltungsrat ermächtigen, das Aktienkapital innert einer Frist von längstens zwei Jahren zu erhöhen.
 
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
@@ -14393,12 +14212,13 @@ liche Kapitalerhöhung verlangt werden, mit Ausnahme der Angaben
 über den Ausgabebetrag, die Art der Einlagen, die Sachübernahmen
 und den Beginn der Dividendenberechtigung.
 4 Im Rahmen der Ermächtigung kann der Verwaltungsrat Erhöhungen
-
 des Aktienkapitals durchführen. Dabei erlässt er die notwendigen Bestimmungen, soweit sie nicht schon im Beschluss der Generalversammlung enthalten sind.
+
 Art. 651a 201
 b. Anpassung der 1 Nach jeder Kapitalerhöhung setzt der Verwaltungsrat den NennbeStatuten
 
 trag des genehmigten Kapitals in den Statuten entsprechend herab.
+
 2 Nach Ablauf der für die Durchführung der Kapitalerhöhung festge-
 
 legten Frist wird die Bestimmung über die genehmigte Kapitalerhöhung auf Beschluss des Verwaltungsrates aus den Statuten gestrichen.
@@ -14408,7 +14228,6 @@ Vorschriften
 a. Aktienzeichnung
 
 1 Die Aktien werden in einer besonderen Urkunde (Zeichnungsschein)
-
 nach den für die Gründung geltenden Regeln gezeichnet.
 2 Der Zeichnungsschein muss auf den Beschluss der Generalversamm-
 
@@ -14484,10 +14303,11 @@ tien, der seiner bisherigen Beteiligung entspricht.
 tienkapitals darf das Bezugsrecht nur aus wichtigen Gründen aufheben. Als wichtige Gründe gelten insbesondere die Übernahme von
 Unternehmen, Unternehmensteilen oder Beteiligungen sowie die Beteiligung der Arbeitnehmer. Durch die Aufhebung des Bezugsrechts
 darf niemand in unsachlicher Weise begünstigt oder benachteiligt werden.
-3 Die Gesellschaft kann dem Aktionär, welchem sie ein Recht zum Bezug von Aktien eingeräumt hat, die Ausübung dieses Rechtes nicht
+3 Die Gesellschaft kann dem Aktionär, welchem sie ein Recht zum Be-
+
+zug von Aktien eingeräumt hat, die Ausübung dieses Rechtes nicht
 wegen einer statutarischen Beschränkung der Übertragbarkeit von
 Namenaktien verwehren.
-
 Art. 652c205
 d. Leistung
 der Einlagen
@@ -14628,12 +14448,9 @@ II. Bedingte
 Kapitalerhöhung
 1. Grundsatz
 
-1 Die Generalversammlung kann
-
-eine bedingte Kapitalerhöhung beschliessen, indem sie in den Statuten den Gläubigern von neuen Anleihens- oder ähnlichen Obligationen gegenüber der Gesellschaft oder
+1 Die Generalversammlung kann eine bedingte Kapitalerhöhung beschliessen, indem sie in den Statuten den Gläubigern von neuen Anleihens- oder ähnlichen Obligationen gegenüber der Gesellschaft oder
 ihren Konzerngesellschaften sowie den Arbeitnehmern Rechte auf den
 Bezug neuer Aktien (Wandel- oder Optionsrechte) einräumt.
-
 2 Das Aktienkapital erhöht sich ohne weiteres in dem Zeitpunkt und in
 
 dem Umfang, als diese Wandel- oder Optionsrechte ausgeübt und die
@@ -14656,7 +14473,6 @@ Art. 653a 212
 2. Schranken
 
 1 Der Nennbetrag, um den das Aktienkapital bedingt erhöht werden
-
 kann, darf die Hälfte des bisherigen Aktienkapitals nicht übersteigen.
 2 Die geleistete Einlage muss mindestens dem Nennwert entsprechen.
 
@@ -14760,9 +14576,7 @@ der Kapitalerhöhung
 a. Ausübung der
 Rechte; Einlage
 
-1 Wandel- oder Optionsrechte werden durch eine schriftliche Erklä-
-
-rung ausgeübt, die auf die Statutenbestimmung über die bedingte Kapitalerhöhung hinweist; verlangt das Gesetz einen Emissionsprospekt,
+1 Wandel- oder Optionsrechte werden durch eine schriftliche Erklärung ausgeübt, die auf die Statutenbestimmung über die bedingte Kapitalerhöhung hinweist; verlangt das Gesetz einen Emissionsprospekt,
 so nimmt die Erklärung auch auf diesen Bezug.
 2 Die Leistung der Einlage durch Geld oder Verrechnung muss bei ei-
 
@@ -14772,12 +14586,9 @@ nem Bankinstitut erfolgen, das dem Bankengesetz 217 unterstellt ist.
 Art. 653f 218
 b. Prüfungsbestätigung
 
-1 Ein
-
-besonders befähigter Revisor prüft nach Abschluss jedes Geschäftsjahres, auf Verlangen des Verwaltungsrates schon vorher, ob
+1 Ein besonders befähigter Revisor prüft nach Abschluss jedes Geschäftsjahres, auf Verlangen des Verwaltungsrates schon vorher, ob
 die Ausgabe der neuen Aktien dem Gesetz, den Statuten und, wenn ein
 solcher erforderlich ist, dem Emissionsprospekt entsprochen hat.
-
 2 Er bestätigt dies schriftlich.
 
 215
@@ -14801,7 +14612,6 @@ c. Anpassung
 der Statuten
 
 1 Nach Eingang der Prüfungsbestätigung stellt der Verwaltungsrat in
-
 öffentlicher Urkunde Anzahl, Nennwert und Art der neu ausgegebenen
 Aktien sowie die Vorrechte einzelner Kategorien und den Stand des
 Aktienkapitals am Schluss des Geschäftsjahres oder im Zeitpunkt der
@@ -14929,7 +14739,6 @@ Partizipanten
 1. Im allgemeinen
 
 1 Der Partizipant hat kein Stimmrecht und, sofern die Statuten nichts
-
 anderes bestimmen, keines der damit zusammenhängenden Rechte.
 2 Als
 
@@ -14947,11 +14756,9 @@ von Einberufung
 und Beschlüssen
 der Generalversammlung
 
-1 Den
+1 Den Partizipanten muss die Einberufung der Generalversammlung
 
-Partizipanten muss die Einberufung der Generalversammlung
 zusammen mit den Verhandlungsgegenständen und den Anträgen bekanntgegeben werden.
-
 2 Jeder Beschluss der Generalversammlung ist unverzüglich am Ge-
 
 sellschaftssitz und bei den eingetragenen Zweigniederlassungen zur
@@ -15065,15 +14872,14 @@ I. Einschränkung
 des Erwerbs
 
 1 Die Gesellschaft darf eigene Aktien nur dann erwerben, wenn frei
-
 verwendbares Eigenkapital in der Höhe der dafür nötigen Mittel vorhanden ist und der gesamte Nennwert dieser Aktien 10 Prozent des
 Aktienkapitals nicht übersteigt.
 2 Werden im Zusammenhang mit einer Übertragbarkeitsbeschränkung
-
 Namenaktien erworben, so beträgt die Höchstgrenze 20 Prozent. Die
 über 10 Prozent des Aktienkapitals hinaus erworbenen eigenen Aktien
 sind innert zweier Jahre zu veräussern oder durch Kapitalherabsetzung
 zu vernichten.
+
 Art. 659a 235
 II. Folgen
 des Erwerbs
@@ -15081,9 +14887,9 @@ des Erwerbs
 1 Das Stimmrecht und die damit verbundenen Rechte eigener Aktien
 
 ruhen.
-2 Die
+2 Die Gesellschaft
 
-Gesellschaft hat für die eigenen Aktien einen dem Anschaffungswert entsprechenden Betrag gesondert als Reserve auszuweisen.
+hat für die eigenen Aktien einen dem Anschaffungswert entsprechenden Betrag gesondert als Reserve auszuweisen.
 Art. 659b 236
 
 III. Erwerb durch 1 Ist eine Gesellschaft an Tochtergesellschaften mehrheitlich beteiligt,
@@ -15122,7 +14928,6 @@ Gewinn- und Liquidationsanteil
 I. Im allgemeinen
 
 1 Jeder Aktionär hat Anspruch auf einen verhältnismässigen Anteil am
-
 Bilanzgewinn, soweit dieser nach dem Gesetz oder den Statuten zur
 Verteilung unter die Aktionäre bestimmt ist.
 2 Bei Auflösung der Gesellschaft hat der Aktionär, soweit die Statuten
@@ -15172,11 +14977,12 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
+2 Die ordnungsmässige Rechnungslegung
+
 220
 
-2 Die
+erfolgt insbesondere nach
 
-ordnungsmässige Rechnungslegung erfolgt insbesondere nach
 den Grundsätzen der:
 1.
 
@@ -15202,9 +15008,9 @@ Stetigkeit in Darstellung und Bewertung;
 
 Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag.
 
-3 Abweichungen
+3 Abweichungen vom Grundsatz der
 
-vom Grundsatz der Unternehmensfortführung, von
+Unternehmensfortführung, von
 der Stetigkeit der Darstellung und Bewertung und vom Verrechnungsverbot sind in begründeten Fällen zulässig. Sie sind im Anhang darzulegen.
 
 4 Im übrigen gelten die Bestimmungen über die kaufmännische Buch-
@@ -15213,11 +15019,9 @@ führung.
 Art. 663 240
 II. Erfolgsrechnung; Mindestgliederung
 
-1 Die
+1 Die Erfolgsrechnung weist betriebliche und betriebsfremde sowie au-
 
-Erfolgsrechnung weist betriebliche und betriebsfremde sowie
-ausserordentliche Erträge und Aufwendungen aus.
-
+sserordentliche Erträge und Aufwendungen aus.
 2 Unter Ertrag werden der Erlös aus Lieferungen und Leistungen, der
 
 Finanzertrag sowie die Gewinne aus Veräusserungen von Anlagevermögen gesondert ausgewiesen.
@@ -15383,8 +15187,7 @@ Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es 
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
-244 Berichtigt von der Redaktionskommission der BVers (Art. 33 des
-Geschäftsverkehrsgesetzes – SR 171.11).
+244 Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
 245 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
 246 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733
@@ -15428,10 +15231,11 @@ VIII. Schutz
 und Anpassung
 
 1 In der Jahresrechnung, im Jahresbericht und in der Konzernrechnung
-
 kann auf Angaben verzichtet werden, welche der Gesellschaft oder
 dem Konzern erhebliche Nachteile bringen können. Die Revisionsstelle ist über die Gründe zu unterrichten.
-2 Die Jahresrechnung kann im Rahmen der Grundsätze der ordnungsmässigen Rechnungslegung den Besonderheiten des Unternehmens
+2 Die Jahresrechnung kann im Rahmen der Grundsätze der ordnungs-
+
+mässigen Rechnungslegung den Besonderheiten des Unternehmens
 angepasst werden. Sie hat jedoch den gesetzlich vorgeschriebenen
 Mindestinhalt aufzuweisen.
 
@@ -15484,7 +15288,6 @@ Art. 666 253
 3. Vorräte
 
 1 Rohmaterialien, teilweise oder ganz fertiggestellte Erzeugnisse sowie
-
 Waren dürfen höchstens zu den Anschaffungs- oder den Herstellungskosten bewertet werden.
 2 Sind die Kosten höher als der am Bilanzstichtag allgemein geltende
 
@@ -15493,7 +15296,6 @@ Art. 667 254
 4. Wertschriften
 
 1 Wertschriften mit Kurswert dürfen höchstens zum Durchschnittskurs
-
 des letzten Monats vor dem Bilanzstichtag bewertet werden.
 2 Wertschriften ohne Kurswert dürfen höchstens zu den Anschaffungs-
 
@@ -15523,11 +15325,8 @@ Art. 669 256
 5. Abschreibungen, Wertberichtigungen und
 Rückstellungen
 
-1 Abschreibungen,
-
-Wertberichtigungen und Rückstellungen müssen
+1 Abschreibungen, Wertberichtigungen und Rückstellungen müssen
 vorgenommen werden, soweit sie nach allgemein anerkannten kaufmännischen Grundsätzen notwendig sind. Rückstellungen sind insbesondere zu bilden, um ungewisse Verpflichtungen und drohende Verluste aus schwebenden Geschäften zu decken.
-
 2 Der Verwaltungsrat darf zu Wiederbeschaffungszwecken zusätzliche
 
 Abschreibungen, Wertberichtigungen und Rückstellungen vornehmen
@@ -15536,16 +15335,13 @@ und davon absehen, überflüssig gewordene Rückstellungen aufzulösen.
 
 Rücksicht auf das dauernde Gedeihen des Unternehmens oder auf die
 Ausrichtung einer möglichst gleichmässigen Dividende es unter Berücksichtigung der Interessen der Aktionäre rechtfertigt.
-4 Bildung und Auflösung von
+4 Bildung und Auflösung von Wiederbeschaffungsreserven und dar-
 
-Wiederbeschaffungsreserven und darüber hinausgehenden stillen Reserven sind der Revisionsstelle im einzelnen mitzuteilen.
+über hinausgehenden stillen Reserven sind der Revisionsstelle im einzelnen mitzuteilen.
 Art. 670 257
-
 6. Aufwertung
 
-1 Ist die Hälfte des Aktienkapitals und der gesetzlichen Reserven in-
-
-folge eines Bilanzverlustes nicht mehr gedeckt, so dürfen zur Beseitigung der Unterbilanz Grundstücke oder Beteiligungen, deren wirklicher Wert über die Anschaffungs- oder Herstellungskosten gestiegen
+1 Ist die Hälfte des Aktienkapitals und der gesetzlichen Reserven infolge eines Bilanzverlustes nicht mehr gedeckt, so dürfen zur Beseitigung der Unterbilanz Grundstücke oder Beteiligungen, deren wirklicher Wert über die Anschaffungs- oder Herstellungskosten gestiegen
 ist, bis höchstens zu diesem Wert aufgewertet werden. Der Aufwendungsbetrag ist gesondert als Aufwertungsreserve auszuweisen.
 2 Die Aufwertung ist nur zulässig, wenn die Revisionsstelle zuhanden
 
@@ -15609,7 +15405,6 @@ Gesellschaften, deren Zweck hauptsächlich in der Beteiligung an anderen Unterne
 
 Transportanstalten sind, unter Vorbehalt abweichender Bestimmungen des öffentlichen Rechts, von der Pflicht zur
 Bildung der Reserve befreit.
-
 6 Versicherungseinrichtungen bilden ihre Reserve nach dem von der
 
 zuständigen Aufsichtsbehörde genehmigten Geschäftsplan.
@@ -15631,7 +15426,6 @@ Reserven
 1. Im allgemeinen
 
 1 Die Statuten können bestimmen, dass der Reserve höhere Beträge als
-
 5 Prozent des Jahresgewinnes zuzuweisen sind und dass die Reserve
 
 259
@@ -15749,11 +15543,9 @@ stehende Personen, die ungerechtfertigt und in bösem Glauben Dividenden, Tantie
 
 verpflichtet, soweit diese in einem offensichtlichen Missverhältnis zur
 Gegenleistung und zur wirtschaftlichen Lage der Gesellschaft stehen.
-3 Der
+3 Der Anspruch auf Rückerstattung steht der Gesellschaft und dem
 
-Anspruch auf Rückerstattung steht der Gesellschaft und dem
 Aktionär zu; dieser klagt auf Leistung an die Gesellschaft.
-
 4 Die Pflicht zur Rückerstattung verjährt fünf Jahre nach Empfang der
 
 Leistung.
@@ -15761,9 +15553,9 @@ Art. 679267
 II. Tantiemen
 im Konkurs
 
-1 Im
+1 Im Konkurs
 
-Konkurs der Gesellschaft müssen die Mitglieder des Verwaltungsrates alle Tantiemen, die sie in den letzten drei Jahren vor Konkurseröffnung erhalten haben, zurückerstatten, es sei denn, sie weisen
+der Gesellschaft müssen die Mitglieder des Verwaltungsrates alle Tantiemen, die sie in den letzten drei Jahren vor Konkurseröffnung erhalten haben, zurückerstatten, es sei denn, sie weisen
 nach, dass die Voraussetzungen zur Ausrichtung der Tantiemen nach
 Gesetz und Statuten erfüllt waren; dabei ist insbesondere nachzuweisen, dass die Ausrichtung aufgrund vorsichtiger Bilanzierung erfolgte.
 
@@ -15802,7 +15594,9 @@ II. Verzugsfolgen 1 Ein Aktionär, der den Ausgabebetrag seiner Aktie nicht zur 
 1. Nach Gesetz
 Zeit einbezahlt, ist zur Zahlung von Verzugszinsen verpflichtet.
 und Statuten
-2 Der Verwaltungsrat ist überdies befugt, den säumigen Aktionär seiner Rechte aus der Zeichnung der Aktien und seiner geleisteten Teilzahlungen verlustig zu erklären und an Stelle der ausgefallenen neue
+2 Der Verwaltungsrat ist überdies befugt, den säumigen Aktionär sei-
+
+ner Rechte aus der Zeichnung der Aktien und seiner geleisteten Teilzahlungen verlustig zu erklären und an Stelle der ausgefallenen neue
 Aktien auszugeben. Wenn die ausgefallenen Titel bereits ausgegeben
 sind und nicht beigebracht werden können, so ist die Verlustigerklärung im Schweizerischen Handelsamtsblatt sowie in der von den Statuten vorgesehenen Form zu veröffentlichen.
 3 Die Statuten können einen Aktionär für den Fall der Säumnis auch
@@ -15826,11 +15620,9 @@ Nachfrist die Einzahlung nicht leistet.
 lungsaufforderung und Ansetzung der Nachfrist an die im Aktienbuch
 eingetragenen Aktionäre durch eingeschriebenen Brief. In diesem
 Falle läuft die Nachfrist vom Empfang der Zahlungsaufforderung an.
-3 Der
+3 Der säumige Aktionär haftet der Gesellschaft für den Betrag, der
 
-säumige Aktionär haftet der Gesellschaft für den Betrag, der
 durch die Leistungen des neuen Aktionärs nicht gedeckt ist.
-
 Art. 683
 G. Ausgabe und
 Übertragung
@@ -15867,12 +15659,10 @@ gang, Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erBeschränkung
 
 worben.
 
-2 Die
+2 Die Gesellschaft kann die Zustimmung nur verweigern, wenn die
 
-Gesellschaft kann die Zustimmung nur verweigern, wenn die
 Zahlungsfähigkeit des Erwerbers zweifelhaft ist und die von der Gesellschaft geforderte Sicherheit nicht geleistet wird.
 Art. 685a270
-
 II. Statutarische
 Beschränkung
 1. Grundsätze
@@ -15916,12 +15706,10 @@ Obligationenrecht
 
 zweck oder die wirtschaftliche Selbständigkeit des Unternehmens die
 Verweigerung rechtfertigen.
-3 Die Gesellschaft
+3 Die Gesellschaft kann überdies die Eintragung in das Aktienbuch
 
-kann überdies die Eintragung in das Aktienbuch
 verweigern, wenn der Erwerber nicht ausdrücklich erklärt, dass er die
 Aktien im eigenen Namen und auf eigene Rechnung erworben hat.
-
 4 Sind
 
 die Aktien durch Erbgang, Erbteilung, eheliches Güterrecht
@@ -15955,20 +15743,16 @@ Monate nach Erhalt nicht oder zu Unrecht ab, so gilt die Zustimmung
 als erteilt.
 Art. 685d273
 
-3. Börsenkotierte
-Namenaktien
-a. Voraussetzungen der Ablehnung
-
-1 Bei börsenkotierten Namenaktien kann die Gesellschaft einen Erwer-
-
+3. Börsenkotierte 1 Bei börsenkotierten Namenaktien kann die Gesellschaft einen ErwerNamenaktien
 ber als Aktionär nur ablehnen, wenn die Statuten eine prozentmässige
-Begrenzung der Namenaktien vorsehen, für die ein Erwerber als Aktionär anerkannt werden muss, und diese Begrenzung überschritten
+a. Voraussetzungen der AblehBegrenzung der Namenaktien vorsehen, für die ein Erwerber als Aknung
+
+tionär anerkannt werden muss, und diese Begrenzung überschritten
 wird.
-2 Die Gesellschaft
 
-kann überdies die Eintragung in das Aktienbuch
+2 Die Gesellschaft kann überdies die Eintragung in das Aktienbuch
+
 verweigern, wenn der Erwerber auf ihr Verlangen nicht ausdrücklich
-
 272
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
@@ -15984,8 +15768,8 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 erklärt, dass er die Aktien im eigenen Namen und auf eigene Rechnung erworben hat.
 3 Sind börsenkotierte274 Namenaktien durch Erbgang, Erbteilung oder
-eheliches Güterrecht erworben worden, kann der Erwerber nicht abgelehnt werden.
 
+eheliches Güterrecht erworben worden, kann der Erwerber nicht abgelehnt werden.
 Art. 685e275
 b. Meldepflicht
 
@@ -16022,8 +15806,7 @@ Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung innert 20 Tagen n
 
 274
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 des
-Geschäftsverkehrsgesetzes – SR 171.11).
+Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes – SR 171.11).
 275 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
 276 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
@@ -16044,9 +15827,7 @@ a. Eintragung
 1 Die Gesellschaft führt über die Namenaktien ein Aktienbuch, in wel-
 
 ches die Eigentümer und Nutzniesser mit Namen und Adresse eingetragen werden.
-2 Die Eintragung in das Aktienbuch setzt einen Ausweis über den Er-
-
-werb der Aktie zu Eigentum oder die Begründung einer Nutzniessung
+2 Die Eintragung in das Aktienbuch setzt einen Ausweis über den Erwerb der Aktie zu Eigentum oder die Begründung einer Nutzniessung
 voraus.
 3 Die Gesellschaft muss die Eintragung auf dem Aktientitel bescheini-
 
@@ -16122,22 +15903,19 @@ der Generalversammlung
 
 1 Der Aktionär übt seine Rechte in den Angelegenheiten der Gesell-
 
+schaft, wie Bestellung der Organe, Abnahme des Geschäftsberichtes
+und Beschlussfassung über die Gewinnverwendung, in der Generalversammlung aus.
+2 Er kann seine Aktien in der Generalversammlung selbst vertreten
+
+oder durch einen Dritten vertreten lassen, der unter Vorbehalt abweichender statutarischer Bestimmungen nicht Aktionär zu sein braucht.
+Art. 689a 282
 2. Berechtigung
 gegenüber der
 Gesellschaft
 
 1 Die Mitgliedschaftsrechte aus Namenaktien kann ausüben, wer durch
-
-schaft, wie Bestellung der Organe, Abnahme des Geschäftsberichtes
-und Beschlussfassung über die Gewinnverwendung, in der Generalversammlung aus.
-2 Er
-
-kann seine Aktien in der Generalversammlung selbst vertreten
-oder durch einen Dritten vertreten lassen, der unter Vorbehalt abweichender statutarischer Bestimmungen nicht Aktionär zu sein braucht.
-Art. 689a 282
 den Eintrag im Aktienbuch ausgewiesen oder vom Aktionär dazu
 schriftlich bevollmächtigt ist.
-
 2 Die Mitgliedschaftsrechte aus Inhaberaktien kann ausüben, wer sich
 
 als Besitzer ausweist, indem er die Aktien vorlegt. Der Verwaltungsrat
@@ -16147,12 +15925,11 @@ Art. 689b 283
 des Aktionärs
 a. Im allgemeinen
 
-1 Wer
-
-Mitwirkungsrechte als Vertreter ausübt, muss die Weisungen
+1 Wer Mitwirkungsrechte als Vertreter ausübt, muss die Weisungen
 des Vertretenen befolgen.
+2 Wer
 
-2 Wer eine Inhaberaktie aufgrund einer Verpfändung, Hinterlegung
+eine Inhaberaktie aufgrund einer Verpfändung, Hinterlegung
 oder leihweisen Überlassung besitzt, darf die Mitgliedschaftsrechte nur
 ausüben, wenn er vom Aktionär hierzu in einem besonderen Schriftstück bevollmächtigt wurde.
 
@@ -16178,15 +15955,13 @@ Schlägt die Gesellschaft den Aktionären ein Mitglied ihrer Organe
 oder eine andere abhängige Person für die Stimmrechtsvertretung an
 einer Generalversammlung vor, so muss sie zugleich eine unabhängige
 Person bezeichnen, die von den Aktionären mit der Vertretung beauftragt werden kann.
+Art. 689d 285
 
 c. Depotvertreter
 
 1 Wer als Depotvertreter Mitwirkungsrechte aus Aktien, die bei ihm
-
-Art. 689d 285
 hinterlegt sind, ausüben will, ersucht den Hinterleger vor jeder Generalversammlung um Weisungen für die Stimmabgabe.
 2 Sind Weisungen des Hinterlegers nicht rechtzeitig erhältlich, so übt
-
 der Depotvertreter das Stimmrecht nach einer allgemeinen Weisung
 des Hinterlegers aus; fehlt eine solche, so folgt er den Anträgen des
 Verwaltungsrates.
@@ -16246,15 +16021,15 @@ Teilnahme
 1 Die Überlassung von Aktien zum Zwecke der Ausübung des Stimm-
 
 rechts in der Generalversammlung ist unstatthaft, wenn damit die Umgehung einer Stimmrechtsbeschränkung beabsichtigt ist.
-2 Jeder Aktionär ist befugt, gegen die Teilnahme unberechtigter Personen beim Verwaltungsrat oder zu Protokoll der Generalversammlung
-Einspruch zu erheben.
-3 Wirken
+2 Jeder Aktionär ist befugt, gegen die Teilnahme unberechtigter Perso-
 
-Personen, die zur Teilnahme an der Generalversammlung
+nen beim Verwaltungsrat oder zu Protokoll der Generalversammlung
+Einspruch zu erheben.
+3 Wirken Personen, die zur Teilnahme an der Generalversammlung
+
 nicht befugt sind, bei einem Beschlusse mit, so kann jeder Aktionär,
 auch wenn er nicht Einspruch erhoben hat, diesen Beschluss anfechten, sofern die beklagte Gesellschaft nicht nachweist, dass diese Mitwirkung keinen Einfluss auf die Beschlussfassung ausgeübt hatte.
 Art. 692
-
 III. Stimmrecht
 in der Generalversammlung
 1. Grundsatz
@@ -16358,9 +16133,7 @@ und Einsicht
 
 290
 
-1 Jeder Aktionär ist berechtigt, an der Generalversammlung vom Ver-
-
-waltungsrat Auskunft über die Angelegenheiten der Gesellschaft und
+1 Jeder Aktionär ist berechtigt, an der Generalversammlung vom Verwaltungsrat Auskunft über die Angelegenheiten der Gesellschaft und
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
@@ -16377,11 +16150,13 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 von der Revisionsstelle über Durchführung und Ergebnis ihrer Prüfung zu verlangen.
 2 Die Auskunft ist insoweit zu erteilen, als sie für die Ausübung der
-
 Aktionärsrechte erforderlich ist. Sie kann verweigert werden, wenn
 durch sie Geschäftsgeheimnisse oder andere schutzwürdige Interessen
 der Gesellschaft gefährdet werden.
-3 Die Geschäftsbücher und Korrespondenzen können nur mit ausdrücklicher Ermächtigung der Generalversammlung oder durch Beschluss des Verwaltungsrates und unter Wahrung der Geschäftsgeheimnisse eingesehen werden.
+3 Die
+
+Geschäftsbücher und Korrespondenzen können nur mit ausdrücklicher Ermächtigung der Generalversammlung oder durch Beschluss des Verwaltungsrates und unter Wahrung der Geschäftsgeheimnisse eingesehen werden.
+
 4 Wird die Auskunft oder die Einsicht ungerechtfertigterweise verwei-
 
 gert, so ordnet sie der Richter am Sitz der Gesellschaft auf Antrag an.
@@ -16403,13 +16178,10 @@ Art. 697b 294
 2. Bei Ablehnung durch die
 Generalversammlung
 
-1 Entspricht
-
-die Generalversammlung dem Antrag nicht, so können
+1 Entspricht die Generalversammlung dem Antrag nicht, so können
 Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals
 oder Aktien im Nennwert von 2 Millionen Franken vertreten, innert
 dreier Monate den Richter ersuchen, einen Sonderprüfer einzusetzen.
-
 2 Die Gesuchsteller haben Anspruch auf Einsetzung eines Sonderprü-
 
 fers, wenn sie glaubhaft machen, dass Gründer oder Organe Gesetz
@@ -16418,9 +16190,7 @@ geschädigt haben.
 Art. 697c295
 3. Einsetzung
 
-1 Der Richter entscheidet nach Anhörung der Gesellschaft und des sei-
-
-nerzeitigen Antragstellers.
+1 Der Richter entscheidet nach Anhörung der Gesellschaft und des seinerzeitigen Antragstellers.
 
 293
 
@@ -16469,15 +16239,16 @@ Richter vor.
 
 ihr Begehren, ob Stellen des Berichtes das Geschäftsgeheimnis oder
 andere schutzwürdige Interessen der Gesellschaft verletzen und deshalb den Gesuchstellern nicht vorgelegt werden sollen.
-3 Er gibt der Gesellschaft und den Gesuchstellern Gelegenheit, zum be-
+3 Er gibt der Gesellschaft und den Gesuchstellern Gelegenheit, zum
 
-reinigten Bericht Stellung zu nehmen und Ergänzungsfragen zu stellen.
+bereinigten Bericht Stellung zu nehmen und Ergänzungsfragen zu stellen.
 Art. 697f298
 1 Der Verwaltungsrat unterbreitet der nächsten Generalversammlung
 6. Behandlung
 und Bekanntgabe
 
 den Bericht und die Stellungnahmen dazu.
+
 2 Jeder
 
 Aktionär kann während eines Jahres nach der Generalversammlung von der Gesellschaft eine Ausfertigung des Berichtes und
@@ -16505,8 +16276,8 @@ fers, so überbindet er den Vorschuss und die Kosten der Gesellschaft.
 Wenn besondere Umstände es rechtfertigen, kann er die Kosten ganz
 oder teilweise den Gesuchstellern auferlegen.
 2 Hat die Generalversammlung der Sonderprüfung zugestimmt, so trägt
-die Gesellschaft die Kosten.
 
+die Gesellschaft die Kosten.
 Art. 697h300
 K. Offenlegung
 von Jahresrechnung und Konzernrechnung
@@ -16524,9 +16295,8 @@ die Gesellschaft Anleihensobligationen ausstehend hat;
 
 die Aktien der Gesellschaft an einer Börse kotiert sind.
 
-2 Die
+2 Die übrigen Aktiengesellschaften müssen den Gläubigern, die ein
 
-übrigen Aktiengesellschaften müssen den Gläubigern, die ein
 schutzwürdiges Interesse nachweisen, Einsicht in die Jahresrechnung,
 die Konzernrechnung und die Revisionsberichte gewähren. Im Streitfall entscheidet der Richter.
 
@@ -16598,20 +16368,22 @@ oder mehreren Aktionären, die zusammen mindestens 10 Prozent des
 Aktienkapitals vertreten, verlangt werden. Aktionäre, die Aktien im
 Nennwerte von 1 Million Franken vertreten, können die Traktandierung eines Verhandlungsgegenstandes verlangen. Einberufung und
 Traktandierung werden schriftlich unter Angabe des Verhandlungsgegenstandes und der Anträge anbegehrt. 303
-4 Entspricht der Verwaltungsrat diesem Begehren nicht binnen ange-
-
-messener Frist, so hat der Richter auf Antrag der Gesuchsteller die
+4 Entspricht der Verwaltungsrat diesem Begehren nicht binnen angemessener Frist, so hat der Richter auf Antrag der Gesuchsteller die
 Einberufung anzuordnen.
+
 Art. 700 304
 2. Form
 
-1 Die Generalversammlung ist spätestens 20 Tage vor dem Versamm-
+1 Die Generalversammlung ist spätestens 20 Tage vor dem Versammlungstag in der durch die Statuten vorgeschriebenen Form einzuberufen.
+2 In
 
-lungstag in der durch die Statuten vorgeschriebenen Form einzuberufen.
-2 In der Einberufung sind die Verhandlungsgegenstände sowie die
+der Einberufung sind die Verhandlungsgegenstände sowie die
 Anträge des Verwaltungsrates und der Aktionäre bekanntzugeben,
 welche die Durchführung einer Generalversammlung oder die Traktandierung eines Verhandlungsgegenstandes verlangt haben.
-3 Über Anträge zu nicht gehörig angekündigten Verhandlungsgegenständen können keine Beschlüsse gefasst werden; ausgenommen sind
+
+3 Über Anträge zu nicht gehörig angekündigten Verhandlungsgegen-
+
+ständen können keine Beschlüsse gefasst werden; ausgenommen sind
 Anträge auf Einberufung einer ausserordentlichen Generalversammlung oder auf Durchführung einer Sonderprüfung.
 
 301
@@ -16631,9 +16403,10 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-4 Zur Stellung von Anträgen im Rahmen der Verhandlungsgegenstände und zu Verhandlungen ohne Beschlussfassung bedarf es keiner
-vorgängigen Ankündigung.
+4 Zur Stellung von Anträgen im Rahmen der Verhandlungsgegenstän-
 
+de und zu Verhandlungen ohne Beschlussfassung bedarf es keiner
+vorgängigen Ankündigung.
 Art. 701
 3. Universalversammlung
 
@@ -16799,15 +16572,14 @@ die Gewinnstrebigkeit der Gesellschaft ohne Zustimmung
 sämtlicher Aktionäre aufheben.310
 
 3–4 ...311
-5 Das Urteil, das einen Beschluss der
-
-Generalversammlung aufhebt,
+5 Das Urteil, das einen Beschluss der Generalversammlung aufhebt,
 
 wirkt für und gegen alle Aktionäre.
 Art. 706a312
 2. Verfahren
 
 1 Das Anfechtungsrecht erlischt, wenn die Klage nicht spätestens zwei
+
 Monate nach der Generalversammlung angehoben wird.
 2 Ist der Verwaltungsrat Kläger, so bestellt der Richter einen Vertreter
 
@@ -16887,14 +16659,12 @@ Schweiz wohnhaft sein und das Schweizer Bürgerrecht besitzen.
 sterführer der Gesellschaft eine Frist zur Wiederherstellung des gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die
 Gesellschaft von Amtes wegen als aufgelöst zu erklären.
 Art. 709317
-1 Bestehen in bezug auf das Stimmrecht oder die vermögensrechtlichen
-3. Vertretung
-von AktionärskaAnsprüche mehrere Kategorien von Aktien, so ist durch die Statuten
-tegorien und
+1 Bestehen in bezug auf das Stimmrecht oder die vermögensrechtli3. Vertretung
+von Aktionärskachen Ansprüche mehrere Kategorien von Aktien, so ist durch die Stategorien und
 -gruppen
-den Aktionären jeder Kategorie die Wahl wenigstens eines Vertreters
+tuten den Aktionären jeder Kategorie die Wahl wenigstens eines Ver-
 
-im Verwaltungsrat zu sichern.
+treters im Verwaltungsrat zu sichern.
 2 Die
 
 Statuten können besondere Bestimmungen zum Schutz von
@@ -16952,10 +16722,9 @@ Art. 713321
 1 Die Beschlüsse des Verwaltungsrates werden mit der Mehrheit der
 
 abgegebenen Stimmen gefasst. Der Vorsitzende hat den Stichentscheid, sofern die Statuten nichts anderes vorsehen.
-2 Beschlüsse
+2 Beschlüsse können auch auf dem Wege der schriftlichen Zustim-
 
-können auch auf dem Wege der schriftlichen Zustimmung zu einem gestellten Antrag gefasst werden, sofern nicht ein Mitglied die mündliche Beratung verlangt.
-
+mung zu einem gestellten Antrag gefasst werden, sofern nicht ein Mitglied die mündliche Beratung verlangt.
 3 Über die Verhandlungen und Beschlüsse ist ein Protokoll zu führen,
 
 das vom Vorsitzenden und vom Sekretär unterzeichnet wird.
@@ -17025,8 +16794,8 @@ III. Aufgaben
 die nicht nach Gesetz oder Statuten der Generalversammlung zugeteilt
 sind.
 2 Der Verwaltungsrat führt die Geschäfte der Gesellschaft, soweit er
-die Geschäftsführung nicht übertragen hat.
 
+die Geschäftsführung nicht übertragen hat.
 Art. 716a 326
 2. Unübertragbare Aufgaben
 
@@ -17148,9 +16917,10 @@ Beschränkung
 1 Die zur Vertretung befugten Personen können im Namen der Gesell-
 
 schaft alle Rechtshandlungen vornehmen, die der Zweck der Gesellschaft mit sich bringen kann.
-2 Eine Beschränkung dieser Vertretungsbefugnis hat gegenüber gutgläubigen Dritten keine Wirkung; ausgenommen sind die im Handelsregister eingetragenen Bestimmungen über die ausschliessliche Vertretung der Hauptniederlassung oder einer Zweigniederlassung oder
-über die gemeinsame Vertretung der Gesellschaft.
+2 Eine Beschränkung dieser Vertretungsbefugnis hat gegenüber gut-
 
+gläubigen Dritten keine Wirkung; ausgenommen sind die im Handelsregister eingetragenen Bestimmungen über die ausschliessliche Vertretung der Hauptniederlassung oder einer Zweigniederlassung oder
+über die gemeinsame Vertretung der Gesellschaft.
 Art. 719
 3. Zeichnung
 
@@ -17163,7 +16933,7 @@ Art. 720
 329
 
 Die zur Vertretung der Gesellschaft befugten Personen sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, unter
-Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben
+Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben ih-
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
 786; BBl 1983 II 745).
@@ -17178,7 +16948,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+re Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 Art. 721 332
 5. Prokuristen
 und Bevollmächtigte
@@ -17263,11 +17033,8 @@ Art. 727 339
 I. Wahl
 1. Im allgemeinen
 
-1 Die
-
-Generalversammlung wählt einen oder mehrere Revisoren als
+1 Die Generalversammlung wählt einen oder mehrere Revisoren als
 Revisionsstelle. Sie kann Ersatzleute bezeichnen.
-
 2 Wenigstens ein Revisor muss in der Schweiz seinen Wohnsitz, sei-
 
 nen Sitz oder eine eingetragene Zweigniederlassung haben.
@@ -17344,10 +17111,9 @@ nossenschaften gewählt werden.
 2 Die Handelsgesellschaft oder die Genossenschaft sorgt dafür, dass
 
 Personen die Prüfung leiten, welche die Anforderungen an die Befähigung erfüllen.
-3 Das Erfordernis der Unabhängigkeit gilt sowohl für die Handelsge-
-
-sellschaft oder die Genossenschaft als auch für alle Personen, welche
+3 Das Erfordernis der Unabhängigkeit gilt sowohl für die Handelsgesellschaft oder die Genossenschaft als auch für alle Personen, welche
 die Prüfung durchführen.
+
 Art. 727e 345
 II. Amtsdauer,
 Rücktritt, Abberufung und Löschung im Handelsregister
@@ -17375,9 +17141,9 @@ Obligationenrecht
 2 Tritt ein Revisor zurück, so gibt er dem Verwaltungsrat die Gründe
 
 an; dieser teilt sie der nächsten Generalversammlung mit.
-3 Die
+3 Die Generalversammlung kann einen
 
-Generalversammlung kann einen Revisor jederzeit abberufen.
+Revisor jederzeit abberufen.
 Ausserdem kann ein Aktionär oder ein Gläubiger durch Klage gegen
 die Gesellschaft die Abberufung eines Revisors verlangen, der die
 Voraussetzungen für das Amt nicht erfüllt.
@@ -17390,10 +17156,9 @@ III. Einsetzung
 durch den
 Richter
 
-1 Erhält
+1 Erhält der Handelsregisterführer davon Kenntnis, dass der Gesell-
 
-der Handelsregisterführer davon Kenntnis, dass der Gesellschaft die Revisionsstelle fehlt, so setzt er ihr eine Frist zur Wiederherstellung des gesetzmässigen Zustandes.
-
+schaft die Revisionsstelle fehlt, so setzt er ihr eine Frist zur Wiederherstellung des gesetzmässigen Zustandes.
 2 Nach unbenütztem Ablauf der Frist ernennt der Richter auf Antrag
 
 des Handelsregisterführers die Revisionsstelle für ein Geschäftsjahr.
@@ -17406,9 +17171,7 @@ Art. 728 347
 IV. Aufgaben
 1. Prüfung
 
-1 Die Revisionsstelle prüft, ob die Buchführung und die Jahresrech-
-
-nung sowie der Antrag über die Verwendung des Bilanzgewinnes Gesetz und Statuten entsprechen.
+1 Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung sowie der Antrag über die Verwendung des Bilanzgewinnes Gesetz und Statuten entsprechen.
 2 Der Verwaltungsrat übergibt der Revisionsstelle alle erforderlichen
 
 Unterlagen und erteilt ihr die benötigten Auskünfte, auf Verlangen
@@ -17419,8 +17182,7 @@ Art. 729348
 1 Die
 
 Revisionsstelle berichtet der Generalversammlung schriftlich
-über das Ergebnis ihrer Prüfung. Sie empfiehlt Abnahme, mit oder
-ohne Einschränkung, oder Rückweisung der Jahresrechnung.
+über das Ergebnis ihrer Prüfung. Sie empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung.
 
 2 Der Bericht nennt die Personen, welche die Revision geleitet haben,
 
@@ -17453,9 +17215,11 @@ Art. 729b350
 stösse gegen Gesetz oder Statuten fest, so meldet sie dies schriftlich
 dem Verwaltungsrat in wichtigen Fällen auch der Generalversammlung.
 
-2 Bei offensichtlicher Überschuldung benachrichtigt die Revisionsstelle den Richter, wenn der Verwaltungsrat die Anzeige unterlässt.
+2 Bei
 
+offensichtlicher Überschuldung benachrichtigt die Revisionsstelle den Richter, wenn der Verwaltungsrat die Anzeige unterlässt.
 Art. 729c351
+
 5. Voraussetzungen für die Beschlussfassung
 der Generalversammlung
 
@@ -17473,9 +17237,7 @@ Art. 730 352
 6. Wahrung der
 Geschäftsgeheimnisse; Verschwiegenheit
 
-1 Die Revisoren wahren bei der Berichterstattung und Auskunftsertei-
-
-lung die Geschäftsgeheimnisse der Gesellschaft.
+1 Die Revisoren wahren bei der Berichterstattung und Auskunftserteilung die Geschäftsgeheimnisse der Gesellschaft.
 2 Den Revisoren ist untersagt, von den Wahrnehmungen, die sie bei
 
 der Ausführung ihres Auftrages gemacht haben, einzelnen Aktionären
@@ -17504,12 +17266,11 @@ V. Besondere
 Bestimmungen
 
 1 Die Statuten und die Generalversammlung können die Organisation
-
 der Revisionsstelle eingehender regeln und deren Aufgaben erweitern.
 Sie dürfen jedoch der Revisionsstelle weder Aufgaben des Verwaltungsrates zuteilen, noch solche, die ihre Unabhängigkeit beeinträchtigen.
-2 Die
+2 Die Generalversammlung kann
 
-Generalversammlung kann zur Prüfung der Geschäftsführung
+zur Prüfung der Geschäftsführung
 oder einzelner ihrer Teile Sachverständige ernennen.
 Art. 731a 354
 
@@ -17529,12 +17290,11 @@ Vierter Abschnitt: Herabsetzung des Aktienkapitals
 Art. 732
 A. Herabsetzungsbeschluss
 
-1 Beabsichtigt
+1 Beabsichtigt eine Aktiengesellschaft, ihr Aktienkapital herabzuset-
 
-eine Aktiengesellschaft, ihr Aktienkapital herabzusetzen, ohne es gleichzeitig bis zur bisherigen Höhe durch neues, voll
+zen, ohne es gleichzeitig bis zur bisherigen Höhe durch neues, voll
 einzubezahlendes Kapital zu ersetzen, so hat die Generalversammlung
 eine entsprechende Änderung der Statuten zu beschliessen.
-
 2 Dieser Beschluss darf nur gefasst werden, wenn durch einen beson-
 
 deren Revisionsbericht festgestellt ist, dass die Forderungen der Gläubiger trotz der Herabsetzung des Aktienkapitals voll gedeckt sind. Der
@@ -17543,8 +17303,9 @@ Revisionsbericht muss von einem besonders befähigten Revisor erstattet werden. 
 
 und anzugeben, in welcher Art und Weise die Kapitalherabsetzung
 durchgeführt werden soll.
-4 Ein aus der Kapitalherabsetzung allfällig sich ergebender Buchgewinn ist ausschliesslich zu Abschreibungen zu verwenden.
+4 Ein aus der Kapitalherabsetzung allfällig sich ergebender Buchge-
 
+winn ist ausschliesslich zu Abschreibungen zu verwenden.
 353
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733
@@ -17663,11 +17424,9 @@ Art. 740
 II. Bestellung
 und Abberufung
 der Liquidatoren nicht in den Statuten oder durch einen Beschluss der Generalversamm1. Bestellung 359 lung anderen Personen übertragen wird.
-2 Die
+2 Die Liquidatoren sind vom Verwaltungsrat zur Eintragung in das
 
-Liquidatoren sind vom Verwaltungsrat zur Eintragung in das
 Handelsregister anzumelden, auch wenn die Liquidation vom Verwaltungsrat besorgt wird.
-
 3 Wenigstens einer der Liquidatoren muss in der Schweiz wohnhaft
 
 und zur Vertretung berechtigt sein. Ist kein zur Vertretung berechtigter
@@ -17699,11 +17458,10 @@ Art. 741 362
 2. Abberufung
 
 1 Die Generalversammlung kann die von ihr ernannten Liquidatoren
-
 jederzeit abberufen.
 2 Auf Antrag eines Aktionärs kann der Richter, sofern wichtige Gründe
-
 vorliegen, Liquidatoren abberufen und nötigenfalls andere ernennen.
+
 Art. 742
 III. Liquidationstätigkeit
 1. Bilanz.
@@ -17729,6 +17487,7 @@ ausstehende Aktienbeträge nötigenfalls einzuziehen, die Aktiven zu
 verwerten und die Verpflichtungen der Gesellschaft, sofern die Bilanz
 und der Schuldenruf keine Überschuldung ergeben, zu erfüllen.
 2 Sie haben, sobald sie eine Überschuldung feststellen, den Richter zu
+
 benachrichtigen; dieser hat die Eröffnung des Konkurses auszusprechen.
 3 Sie
 
@@ -17752,7 +17511,9 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 
 
 Obligationenrecht
 
-5 Sie haben bei länger andauernder Liquidation jährliche Zwischenbilanzen aufzustellen.
+5 Sie haben bei länger andauernder Liquidation jährliche Zwischenbi-
+
+lanzen aufzustellen.
 6 Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen,
 
 die ein Liquidator in Ausübung seiner geschäftlichen Verrichtungen
@@ -17760,11 +17521,9 @@ begeht.
 Art. 744
 3. Gläubigerschutz
 
-1 Haben
+1 Haben bekannte Gläubiger die Anmeldung unterlassen, so ist der
 
-bekannte Gläubiger die Anmeldung unterlassen, so ist der
 Betrag ihrer Forderungen gerichtlich zu hinterlegen.
-
 2 Ebenso ist für die nicht fälligen und die streitigen Verbindlichkeiten
 
 der Gesellschaft ein entsprechender Betrag zu hinterlegen, sofern nicht
@@ -17777,7 +17536,6 @@ des Vermögens
 
 Schulden, soweit die Statuten nichts anderes bestimmen, unter die Aktionäre nach Massgabe der einbezahlten Beträge und unter Berücksichtigung der Vorrechte einzelner Aktienkategorien verteilt. 363
 2 Die Verteilung darf frühestens nach Ablauf eines Jahres vollzogen
-
 werden, von dem Tage an gerechnet, an dem der Schuldenruf zum
 drittenmal ergangen ist.
 3 Eine Verteilung darf bereits nach Ablauf von drei Monaten erfolgen,
@@ -17878,7 +17636,6 @@ Aktiengesellschaft in der Weise übernommen werden, dass das Vermögen der bishe
 Obligationenrecht
 
 2 Auf eine solche Fusion kommen die Vorschriften über die Gründung
-
 der Aktiengesellschaft sowie diejenigen betreffend die Übernahme einer Aktiengesellschaft durch eine andere zur Anwendung.
 3 Überdies gelten folgende Bestimmungen:
 
@@ -17909,12 +17666,10 @@ Art. 750
 durch eine
 Kommanditaktiengesellschaft
 
-1 Wird
+1 Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit
 
-eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit
 Aktiven und Passiven von einer Kommanditaktiengesellschaft übernommen wird, so haften die Mitglieder des Verwaltungsrates der
 Kommanditaktiengesellschaft persönlich und solidarisch für die Verpflichtungen der aufgelösten Aktiengesellschaft.
-
 2 Im übrigen finden die Vorschriften betreffend die Übernahme durch
 
 eine andere Aktiengesellschaft entsprechende Anwendung.
@@ -17930,12 +17685,12 @@ Rechts
 Kanton oder unter Garantie des Kantons von einem Bezirk oder von
 einer Gemeinde übernommen, so kann mit Zustimmung der Generalversammlung vereinbart werden, dass die Liquidation unterbleiben
 soll.
-2 Der Beschluss der
+2 Der Beschluss der Generalversammlung ist nach den Vorschriften
 
-Generalversammlung ist nach den Vorschriften
 über die Auflösung zu fassen und beim Handelsregisteramt anzumelden.
+3 Mit der Eintragung dieses Beschlusses ist der Übergang des Vermö-
 
-3 Mit der Eintragung dieses Beschlusses ist der Übergang des Vermögens der Gesellschaft mit Einschluss der Schulden vollzogen, und es
+gens der Gesellschaft mit Einschluss der Schulden vollzogen, und es
 ist die Firma der Gesellschaft zu löschen.
 
 276
@@ -18018,8 +17773,7 @@ absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
 
 B. Schaden der
 Gesellschaft
-I. Ansprüche
-ausser Konkurs
+I. Ansprüche ausser Konkurs
 
 1 Neben der Gesellschaft sind auch die einzelnen Aktionäre berechtigt,
 
@@ -18035,23 +17789,18 @@ Art. 757 370
 II. Ansprüche
 im Konkurs
 
-1 Im
-
-Konkurs der geschädigten Gesellschaft sind auch die Gesellschaftsgläubiger berechtigt, Ersatz des Schadens an die Gesellschaft zu
+1 Im Konkurs der geschädigten Gesellschaft sind auch die Gesellschaftsgläubiger berechtigt, Ersatz des Schadens an die Gesellschaft zu
 verlangen. Zunächst steht es jedoch der Konkursverwaltung zu, die
 Ansprüche von Aktionären und Gesellschaftsgläubigern geltend zu
 machen.
+2 Verzichtet die Konkursverwaltung auf die Geltendmachung dieser
 
-2 Verzichtet
-
-die Konkursverwaltung auf die Geltendmachung dieser
 Ansprüche, so ist hierzu jeder Aktionär oder Gläubiger berechtigt. Das
 Ergebnis wird vorab zur Deckung der Forderungen der klagenden
 Gläubiger gemäss den Bestimmungen des Schuldbetreibungs- und
 Konkursgesetzes 371 verwendet. Am Überschuss nehmen die klagenden
 Aktionäre im Ausmass ihrer Beteiligung an der Gesellschaft teil; der
 Rest fällt in die Konkursmasse.
-
 3 Vorbehalten bleibt die Abtretung von Ansprüchen der Gesellschaft
 
 gemäss Artikel 260 des Schuldbetreibungs- und Konkursgesetzes.
@@ -18076,9 +17825,7 @@ Art. 758 372
 III. Wirkung
 des Entlastungsbeschlusses
 
-1 Der Entlastungsbeschluss der Generalversammlung wirkt nur für be-
-
-kanntgegebene Tatsachen und nur gegenüber der Gesellschaft sowie
+1 Der Entlastungsbeschluss der Generalversammlung wirkt nur für bekanntgegebene Tatsachen und nur gegenüber der Gesellschaft sowie
 gegenüber den Aktionären, die dem Beschluss zugestimmt oder die
 Aktien seither in Kenntnis des Beschlusses erworben haben.
 2 Das Klagerecht der übrigen Aktionäre erlischt sechs Monate nach
@@ -18133,21 +17880,19 @@ Obligationenrecht
 Siebenter Abschnitt:
 Beteiligung von Körperschaften des öffentlichen Rechts
 Art. 762
-1 Haben Körperschaften des öffentlichen Rechts wie Bund,
+1 Haben Körperschaften des öffentlichen Rechts wie Bund, Kanton,
 
-Kanton,
 Bezirk oder Gemeinde ein öffentliches Interesse an einer Aktiengesellschaft, so kann der Körperschaft in den Statuten der Gesellschaft das
 Recht eingeräumt werden, Vertreter in den Verwaltungsrat oder in die
 Revisionsstelle abzuordnen, auch wenn sie nicht Aktionärin ist.375
-
 2 Bei solchen Gesellschaften sowie bei gemischtwirtschaftlichen Un-
 
 ternehmungen, an denen eine Körperschaft des öffentlichen Rechts als
 Aktionär beteiligt ist, steht das Recht zur Abberufung der von ihr abgeordneten Mitglieder des Verwaltungsrates und der Revisionsstelle
 nur ihr selbst zu.
-3 Die
+3 Die von einer Körperschaft des öffentlichen Rechts
 
-von einer Körperschaft des öffentlichen Rechts abgeordneten
+abgeordneten
 Mitglieder des Verwaltungsrates und der Revisionsstelle haben die
 gleichen Rechte und Pflichten wie die von der Generalversammlung
 gewählten. 376
@@ -18197,12 +17942,10 @@ A. Begriff
 1 Die Kommanditaktiengesellschaft ist eine Gesellschaft, deren Kapital
 
 in Aktien zerlegt ist und bei der ein oder mehrere Mitglieder den Gesellschaftsgläubigern unbeschränkt und solidarisch gleich einem Kollektivgesellschafter haftbar sind.
-2 Für
+2 Für die Kommanditaktiengesellschaft kommen, soweit nicht etwas
 
-die Kommanditaktiengesellschaft kommen, soweit nicht etwas
 anderes vorgesehen ist, die Bestimmungen über die Aktiengesellschaft
 zur Anwendung.
-
 3 Wird ein Kommanditkapital nicht in Aktien zerlegt, sondern in Teile,
 
 die lediglich das Mass der Beteiligung mehrerer Kommanditäre regeln,
@@ -18212,9 +17955,8 @@ B. Verwaltung
 I. Bezeichnung
 und Befugnisse
 
-1 Die unbeschränkt haftenden Mitglieder
+1 Die unbeschränkt haftenden Mitglieder bilden die Verwaltung der
 
-bilden die Verwaltung der
 Kommanditaktiengesellschaft. Ihnen steht die Geschäftsführung und
 die Vertretung zu. Sie sind in den Statuten zu nennen.
 2 Die Namen der Mitglieder der Verwaltung sind unter Angabe des
@@ -18271,26 +18013,24 @@ II. Verantwortlichkeitsklage
 1 Die Aufsichtsstelle kann namens der Gesellschaft die Mitglieder der
 
 Verwaltung zur Rechenschaft ziehen und vor Gericht belangen.
-2 Bei arglistigem Verhalten
+2 Bei arglistigem Verhalten von Mitgliedern der Verwaltung ist die
 
-von Mitgliedern der Verwaltung ist die
 Aufsichtsstelle zur Durchführung von Prozessen auch dann berechtigt,
 wenn ein Beschluss der Generalversammlung entgegensteht.
 Art. 770
-
 D. Auflösung
 
 1 Die Gesellschaft wird beendigt durch das Ausscheiden, den Tod, die
 
 Handlungsunfähigkeit oder den Konkurs sämtlicher unbeschränkt
 haftender Gesellschafter.
-2 Im
+2 Im übrigen
 
-übrigen gelten für die Auflösung der Kommanditaktiengesellschaft die gleichen Vorschriften wie für die Auflösung der Aktiengesellschaft; doch kann eine Auflösung durch Beschluss der Generalversammlung vor dem in den Statuten festgesetzten Termin nur mit Zustimmung der Verwaltung erfolgen.
+gelten für die Auflösung der Kommanditaktiengesellschaft die gleichen Vorschriften wie für die Auflösung der Aktiengesellschaft; doch kann eine Auflösung durch Beschluss der Generalversammlung vor dem in den Statuten festgesetzten Termin nur mit Zustimmung der Verwaltung erfolgen.
 
 3 Für die Übernahme durch eine Aktiengesellschaft oder eine andere
-Kommanditaktiengesellschaft gelten die Bestimmungen über die Fusion von Aktiengesellschaften.
 
+Kommanditaktiengesellschaft gelten die Bestimmungen über die Fusion von Aktiengesellschaften.
 Art. 771
 E. Kündigung
 
@@ -18300,6 +18040,7 @@ unbeschränkt haftenden Gesellschafter steht das Recht der
 Kündigung gleich einem Kollektivgesellschafter zu.
 
 2 Macht einer von mehreren unbeschränkt haftenden Gesellschaftern
+
 von seinem Kündigungsrechte Gebrauch, so wird die Gesellschaft, sofern die Statuten es nicht anders bestimmen, von den übrigen fortgesetzt.
 
 282
@@ -18315,6 +18056,7 @@ Art. 772
 A. Begriff
 
 1 Die Gesellschaft mit beschränkter Haftung ist eine Gesellschaft, in
+
 der sich zwei oder mehrere Personen oder Handelsgesellschaften mit
 eigener Firma und einem zum voraus bestimmten Kapital (Stammkapital) vereinigen.
 2 Jeder Gesellschafter ist, ohne dass seine Beteiligung als Aktie behan-
@@ -18330,16 +18072,15 @@ B. Stammkapital
 
 Das Stammkapital darf nicht weniger als 20 000 Franken und nicht
 mehr als 2 Millionen Franken betragen.
+Art. 774
 
 C. Stammeinlage
 
 1 Der
 
-Art. 774
 Betrag der Stammeinlagen der einzelnen Gesellschafter kann
 verschieden sein, muss aber auf mindestens 1000 Franken oder ein
 Vielfaches von 1000 Franken lauten.
-
 2 Jeder Gesellschafter kann nur eine Stammeinlage besitzen. Er muss
 
 bei der Gründung mindestens 50 vom Hundert seiner Einlage einzahlen oder durch Sacheinlagen decken.
@@ -18453,7 +18194,6 @@ und Übernahme haben die Statuten über den Gegenstand seiner Sacheinlage, ihre 
 werten
 
 Betrag des ihm dafür zukommenden Stammanteils Aufschluss zu geben.
-
 2 Soll die Gesellschaft von Gesellschaftern oder von Dritten Vermö-
 
 genswerte übernehmen, so ist in den Statuten der zu übernehmende
@@ -18485,10 +18225,10 @@ sind.
 
 Bestätigung zugrunde liegen. Die Urkundsperson hat gleichzeitig zu
 erklären, dass diese Belege ihr und den Gründern vorgelegen haben.
-4 Sacheinlagen gelten als Deckung nur dann, wenn die Gesellschaft mit
+4 Sacheinlagen gelten als Deckung nur dann, wenn die Gesellschaft
 
-ihrer Eintragung in das Handelsregister sofort als Eigentümerin unmittelbar darüber verfügen kann oder einen bedingungslosen Anspruch
-auf Eintragung in das Grundbuch erhält.
+mit ihrer Eintragung in das Handelsregister sofort als Eigentümerin
+unmittelbar darüber verfügen kann oder einen bedingungslosen Anspruch auf Eintragung in das Grundbuch erhält.
 Art. 780
 G. Eintragung
 in das Handelsregister
@@ -18581,10 +18321,12 @@ Bekanntmachungen erfolgen.
 Art. 782
 III. Zweigniederlassungen
 
-1 Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der
+1 Zweigniederlassungen sind
 
-Hauptniederlassung in das Handelsregister des Ortes einzutragen, an
-dem sie sich befinden.
+unter Bezugnahme auf die Eintragung
+der Hauptniederlassung in das Handelsregister des Ortes einzutragen,
+an dem sie sich befinden.
+
 2 Die Anmeldung ist von sämtlichen Geschäftsführern einzureichen.
 
 286
@@ -18614,11 +18356,9 @@ Art. 784
 J. Statutenänderung
 I. Beschluss
 
-1 Die Statuten
+1 Die Statuten können durch Gesellschaftsbeschluss mit öffentlicher
 
-können durch Gesellschaftsbeschluss mit öffentlicher
 Urkunde abgeändert werden.
-
 2 Die Abänderung bedarf, wenn die Statuten nichts anderes vorschrei-
 
 ben, der Zustimmung einer Mehrheit von drei Vierteilen sämtlicher
@@ -18673,21 +18413,18 @@ Stammkapitals
 
 Art. 788
 Stammeinlage nicht unter 1000 Franken herabgesetzt werden.
-2 Im
+2 Im übrigen
 
-übrigen finden die Bestimmungen über die Herabsetzung des
+finden die Bestimmungen über die Herabsetzung des
 Grundkapitals von Aktiengesellschaften entsprechende Anwendung.
 Die Aufforderung an die Gläubiger und die Befriedigung oder Sicherstellung der angemeldeten Forderungen hat auch dann stattzufinden,
 wenn eine durch Verluste entstandene Unterbilanz durch Abschreibung beseitigt werden soll.
 
 Zweiter Abschnitt: Rechte und Pflichten der Gesellschafter
 Art. 789
-A. Gesellschaftsanteile
-I. Im allgemeinen
-
-1 Die Stammeinlage eines jeden Gesellschafters bestimmt seinen Ge-
-
+A. Gesellschafts- 1 Die Stammeinlage eines jeden Gesellschafters bestimmt seinen Geanteile
 sellschaftsanteil.
+I. Im allgemeinen
 2 Dieser ist, auch unter den Gesellschaftern selbst, nur nach Massgabe
 
 der folgenden Vorschriften veräusserlich und vererblich.
@@ -18727,26 +18464,20 @@ III. Übertragung
 
 über nur dann wirksam, wenn sie ihr mitgeteilt und in das Anteilbuch
 eingetragen worden ist.
-2 Die Eintragung ist nur zulässig, wenn drei Vierteile sämtlicher Ge-
-
-sellschafter, die zugleich mindestens drei Vierteile des Stammkapitals
+2 Die Eintragung ist nur zulässig, wenn drei Vierteile sämtlicher Gesellschafter, die zugleich mindestens drei Vierteile des Stammkapitals
 vertreten, zugestimmt haben.
 3 Die Abtretung eines Gesellschaftsanteiles kann in den Statuten von
 
 weiteren Bedingungen abhängig gemacht oder gänzlich ausgeschlossen werden.
-4 Die Abtretung
+4 Die Abtretung eines Gesellschaftsanteiles sowie die Verpflichtung
 
-eines Gesellschaftsanteiles sowie die Verpflichtung
 zur Abtretung bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung.
 Art. 792
-
 2. Erbgang. Eheliches Güterrecht
 
-1 Die Erwerbung eines Gesellschaftsanteiles infolge
+1 Die Erwerbung eines Gesellschaftsanteiles infolge Erbganges oder
 
-Erbganges oder
 ehelichen Güterrechts bedarf der Zustimmung der anderen Gesellschafter nur, wenn die Statuten dies vorschreiben.
-
 2 Auch wenn die Statuten eine solche Zustimmung verlangen, kann die
 
 Eintragung nur dann verweigert werden, wenn der Anteil durch einen
@@ -18824,12 +18555,10 @@ Abtretung des ganzen Anteiles.
 VI. Erwerb
 durch einen Mitgesellschafter
 
-1 Die
+1 Die Vorschriften über die Übertragung eines Gesellschaftsanteiles
 
 Art. 796
-Vorschriften über die Übertragung eines Gesellschaftsanteiles
 gelten auch für die Erwerbung durch einen Gesellschafter.
-
 2 Erwirbt ein Gesellschafter den Anteil eines andern ganz oder zum
 
 Teil, so erhöht sich seine Stammeinlage um den entsprechenden
@@ -18913,15 +18642,15 @@ Gesellschafter
 1 Die Gesellschafter haften nach den für die Kollektivgesellschaft gel-
 
 tenden Vorschriften für alle Verbindlichkeiten der Gesellschaft solidarisch, jedoch nur bis zu der Höhe des eingetragenen Stammkapitals.
-2 Sie
+2 Sie werden
 
-werden von dieser Haftung in dem Masse befreit, als dieses
+von dieser Haftung in dem Masse befreit, als dieses
 Stammkapital einbezahlt worden ist. Diese Befreiung tritt nicht ein,
 wenn das Stammkapital durch Rückleistungen oder durch den ungerechtfertigten Bezug von Gewinnbeträgen oder von Zinsen, ausgenommen Bauzinse, vermindert worden ist.
 
-3 Sie sind unter sich nach Massgabe ihrer Stammeinlage zum Rückgriff
+3 Sie sind unter sich nach Massgabe ihrer Stammeinlage zum Rück-
 
-berechtigt.
+griff berechtigt.
 4 Wird die Gesellschaft aufgelöst, so haben die Liquidatoren oder die
 
 Konkursverwaltung die Haftungssummen der Gesellschafter festzustellen und einzufordern.
@@ -18953,9 +18682,8 @@ I. Im allgemeinen
 1 Die Gesellschafter haben im Verhältnis der auf ihre Anteile einbe-
 
 zahlten Beträge Anspruch auf den nach der Jahresbilanz sich ergebenden Reingewinn unter Vorbehalt anderer statutarischer Anordnungen.
-2 Zinse dürfen für das Stammkapital nicht bezahlt werden;
+2 Zinse dürfen für das Stammkapital nicht bezahlt werden; dagegen
 
-dagegen
 dürfen nach den für die Aktiengesellschaft geltenden Bestimmungen
 Bauzinse ausgerichtet werden.
 
@@ -18976,7 +18704,6 @@ III. Rückerstattung bezogener
 Gewinnanteile
 
 1 Der Gesellschafter oder Geschäftsführer, der ungerechtfertigterweise
-
 Gewinnbeträge bezogen hat, ist zur Rückerstattung verpflichtet.
 2 War der Gesellschafter oder der Geschäftsführer im guten Glauben,
 
@@ -19033,9 +18760,9 @@ die Aktiengesellschaft aufgestellten Vorschriften.
 Art. 809
 II. Einberufung
 
-1 Eine
+1 Eine Gesellschafterversammlung wird
 
-Gesellschafterversammlung wird durch die Geschäftsführung
+durch die Geschäftsführung
 alljährlich innerhalb sechs Monaten nach Schluss des Geschäftsjahres
 einberufen, im übrigen nach Massgabe der Statuten und so oft es im
 Interesse der Gesellschaft als erforderlich erscheint.
@@ -19064,7 +18791,6 @@ Einberufung vorgeschriebenen Formvorschriften abhalten. In dieser
 Versammlung kann über alle in den Geschäftskreis der Gesellschafterversammlung fallenden Gegenstände gültig verhandelt und Beschluss
 gefasst werden, solange sämtliche Gesellschafter anwesend sind.
 Art. 810
-
 III. Befugnisse
 
 1 Der Gesellschafterversammlung stehen folgende unübertragbare Be-
@@ -19144,9 +18870,8 @@ andere Personen
 
 schäftsführung und Vertretung auch Personen übertragen werden, die
 nicht Gesellschafter sind.
-2 Für ihre Befugnisse und ihre Verantwortlichkeit gelten die für die ge-
+2 Für ihre Befugnisse und ihre Verantwortlichkeit gelten die für die geschäftsführenden Gesellschafter aufgestellten Vorschriften.
 
-schäftsführenden Gesellschafter aufgestellten Vorschriften.
 Art. 813
 III. Wohnsitz der
 Geschäftsführer
@@ -19172,17 +18897,16 @@ Geschäftsführer gelten die Bestimmungen des Aktienrechts.
 
 Obligationenrecht
 
-2 Die
+2 Die Entziehung der Geschäftsführung und
 
-Entziehung der Geschäftsführung und Vertretung richtet sich
+Vertretung richtet sich
 unter den Gesellschaftern nach den für die Kollektivgesellschaft geltenden Vorschriften.
 
-3 Einem Geschäftsführer,
+3 Einem Geschäftsführer, der nicht Gesellschafter ist, kann die Ge-
 
-der nicht Gesellschafter ist, kann die Geschäftsführung und Vertretung durch Gesellschaftsbeschluss jederzeit
+schäftsführung und Vertretung durch Gesellschaftsbeschluss jederzeit
 entzogen werden. Entschädigungsansprüche der Abberufenen bleiben
 vorbehalten.
-
 4 Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen,
 
 die eine zur Geschäftsführung oder zur Vertretung befugte Person in
@@ -19302,7 +19026,6 @@ räumen und dieses von bestimmten Bedingungen abhängig machen.
 Obligationenrecht
 
 2 Jeder Gesellschafter kann aus wichtigen Gründen beim Richter auf
-
 Bewilligung des Austritts oder auf Auflösung der Gesellschaft klagen.
 3 Die Gesellschaft kann aus wichtigen Gründen beim Richter die Aus-
 
@@ -19401,9 +19124,9 @@ Erster Abschnitt: Begriff und Errichtung
 Art. 828
 A. Genossenschaft des Obligationenrechts
 
-1 Die Genossenschaft ist eine als Körperschaft organisierte Verbindung
+1 Die Genossenschaft ist eine als Körperschaft organisierte Verbin-
 
-einer nicht geschlossenen Zahl von Personen oder Handelsgesellschaften, die in der Hauptsache die Förderung oder Sicherung bestimmter wirtschaftlicher Interessen ihrer Mitglieder in gemeinsamer
+dung einer nicht geschlossenen Zahl von Personen oder Handelsgesellschaften, die in der Hauptsache die Förderung oder Sicherung bestimmter wirtschaftlicher Interessen ihrer Mitglieder in gemeinsamer
 Selbsthilfe bezweckt.
 2 Genossenschaften mit einem zum voraus festgesetzten Grundkapital
 
@@ -19542,12 +19265,10 @@ IV. Eintragung in 1 Die Genossenschaft ist in das Handelsregister des Ortes einz
 das Handelsregian dem sie ihren Sitz hat.
 ster
 1. Anmeldung
-2
+2 In der Anmeldung sind die Mitglieder der Verwaltung und die mit
 
-In der Anmeldung sind die Mitglieder der Verwaltung und die mit
 der Ausübung der Vertretung beauftragten Personen unter Angabe des
 Wohnortes und der Staatsangehörigkeit zu bezeichnen.
-
 3 Die Anmeldung muss von mindestens zwei Mitgliedern der Verwal-
 
 tung beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
@@ -19571,24 +19292,24 @@ und Veröffentlichung
 vorgeschriebenen Bestimmungen der Statuten die Namen der mit der
 Verwaltung und Vertretung beauftragten Personen, unter Angabe des
 Wohnortes und der Staatsangehörigkeit, einzutragen.
-2 Zur
+2 Zur Veröffentlichung gelangen ein Auszug, der über Firma, Sitz,
 
-Veröffentlichung gelangen ein Auszug, der über Firma, Sitz,
 Zweck, Haftungsverhältnisse und Art und Weise der Bekanntmachungen Aufschluss gibt, sowie alle eingetragenen Angaben über die Vertretung der Genossenschaft.
+3 Das Verzeichnis der Genossenschafter, das von
 
-3 Das
-
-Verzeichnis der Genossenschafter, das von Genossenschaften
+Genossenschaften
 mit persönlicher Haftung oder Nachschusspflicht dem Handelsregisteramt einzureichen ist, steht jedermann zur Einsicht offen, wird aber
 nicht veröffentlicht.
 Art. 837
 
 3. Zweigniederlassungen
 
-1 Zweigniederlassungen sind unter Bezugnahme auf die Eintragung der
+1 Zweigniederlassungen sind
 
-Hauptniederlassung in das Handelsregister des Ortes einzutragen, an
-dem sie sich befinden.
+unter Bezugnahme auf die Eintragung
+der Hauptniederlassung in das Handelsregister des Ortes einzutragen,
+an dem sie sich befinden.
+
 2 Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern
 
 der Verwaltung einzureichen.
@@ -19640,9 +19361,9 @@ B. Beitrittserklärung
 schaftsvermögens eine persönliche Haftung oder eine Nachschusspflicht der einzelnen Genossenschafter, so muss die Beitrittserklärung
 diese Verpflichtungen ausdrücklich enthalten.
 3 Über die Aufnahme neuer Mitglieder entscheidet die Verwaltung,
+
 soweit nicht nach den Statuten die blosse Beitrittserklärung genügt
 oder ein Beschluss der Generalversammlung nötig ist.
-
 Art. 841
 C. Verbindung
 mit einem Versicherungsvertrag
@@ -19667,7 +19388,6 @@ Austrittes
 
 die Auflösung der Genossenschaft nicht beschlossen ist,
 steht jedem Genossenschafter der Austritt frei.
-
 2 Die Statuten können vorschreiben, dass der Austretende zur Bezah-
 
 lung einer angemessenen Auslösungssumme verpflichtet ist, wenn
@@ -19719,12 +19439,11 @@ B. Ausschliessung
 
 Art. 846
 senschafter ausgeschlossen werden darf.
-2 Überdies
-
-kann er jederzeit aus wichtigen Gründen ausgeschlossen
+2 Überdies kann er jederzeit aus wichtigen Gründen ausgeschlossen
 
 werden.
 3 Über die Ausschliessung entscheidet die Generalversammlung. Die
+
 Statuten können die Verwaltung als zuständig erklären, wobei dem
 Ausgeschlossenen ein Rekursrecht an die Generalversammlung zusteht. Dem Ausgeschlossenen steht innerhalb drei Monaten die Anrufung des Richters offen.
 4 Das ausgeschlossene Mitglied kann unter den für den freien Austritt
@@ -19744,15 +19463,14 @@ C. Tod des Genossenschafters
 2 Die Statuten können jedoch bestimmen, dass die Erben ohne weiteres
 
 Mitglieder der Genossenschaft sind.
-3 Die Statuten können ferner bestimmen, dass die Erben
+3 Die Statuten können ferner bestimmen, dass die Erben oder einer
 
-oder einer
 unter mehreren Erben auf schriftliches Begehren an Stelle des verstorbenen Genossenschafters als Mitglied anerkannt werden müssen.
+4 Die Erbengemeinschaft
 
-4 Die Erbengemeinschaft hat für die Beteiligung an der Genossenschaft
-
-einen gemeinsamen Vertreter zu bestellen.
+hat für die Beteiligung an der Genossenschaft einen gemeinsamen Vertreter zu bestellen.
 Art. 848
+
 D. Wegfall einer
 Beamtung oder
 Anstellung oder
@@ -19800,9 +19518,9 @@ den Übernehmer übergeht.
 
 Obligationenrecht
 
-3 Die
+3 Die Bestimmung betreffend
 
-Bestimmung betreffend den Übergang der Mitgliedschaft bei
+den Übergang der Mitgliedschaft bei
 Veräusserung des Grundstückes bedarf zu ihrer Gültigkeit gegenüber
 Dritten der Vormerkung im Grundbuche.
 Art. 851
@@ -19827,11 +19545,9 @@ gliedschaft eine Urkunde ausgestellt wird.
 Art. 853
 B. Genossenschaftsanteile
 
-1 Bestehen bei einer Genossenschaft Anteilscheine, so hat jeder
+1 Bestehen bei einer Genossenschaft Anteilscheine, so hat jeder der
 
-der
 Genossenschaft Beitretende mindestens einen Anteilschein zu übernehmen.
-
 2 Die
 
 Statuten können bestimmen, dass bis zu einer bestimmten
@@ -19872,9 +19588,9 @@ der Bilanz
 stimmung, die über die Abnahme der Betriebsrechnung und der Bilanz
 zu entscheiden hat, sind die Betriebsrechnung und die Bilanz mit dem
 Revisionsbericht zur Einsicht der Genossenschafter am Sitz der Genossenschaft aufzulegen.
-2 Die
+2 Die Statuten
 
-Statuten können bestimmen, dass jeder Genossenschafter berechtigt ist, auf Kosten der Genossenschaft eine Abschrift der Betriebsrechnung und der Bilanz zu verlangen.
+können bestimmen, dass jeder Genossenschafter berechtigt ist, auf Kosten der Genossenschaft eine Abschrift der Betriebsrechnung und der Bilanz zu verlangen.
 Art. 857
 
 2. Auskunfterteilung
@@ -19885,7 +19601,6 @@ Genossenschafter können die Kontrollstelle auf zweifelhafte
 Ansätze aufmerksam machen und die erforderlichen Aufschlüsse verlangen.
 
 2 Eine Einsichtnahme in die Geschäftsbücher und Korrespondenzen ist
-
 nur mit ausdrücklicher Ermächtigung der Generalversammlung oder
 durch Beschluss der Verwaltung und unter Wahrung des Geschäftsgeheimnisses gestattet.
 3 Der Richter kann verfügen, dass die Genossenschaft dem Genossen-
@@ -19929,13 +19644,11 @@ gesehen, so erfolgt sie, soweit die Statuten es nicht anders ordnen,
 Obligationenrecht
 
 nach dem Masse der Benützung der genossenschaftlichen Einrichtungen durch die einzelnen Mitglieder.
-3 Bestehen
+3 Bestehen Anteilscheine, so darf die auf sie entfallende Quote des
 
-Anteilscheine, so darf die auf sie entfallende Quote des
 Reinertrages den landesüblichen Zinsfuss für langfristige Darlehen
 ohne besondere Sicherheiten nicht übersteigen.
 Art. 860
-
 3. Pflicht zur
 Bildung und
 Äufnung eines
@@ -19986,11 +19699,9 @@ Art. 862
 5. Fonds zu
 Wohlfahrtszwecken
 
-1 Die Statuten
+1 Die Statuten können insbesondere auch Fonds zur Gründung und
 
-können insbesondere auch Fonds zur Gründung und
 Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter des Unternehmens sowie für Genossenschafter vorsehen.
-
 2–4 ...380
 
 Art. 863
@@ -20020,9 +19731,9 @@ schaftsvermögen den ausscheidenden Genossenschaftern oder deren
 Erben zustehen. Diese Ansprüche sind auf Grund des bilanzmässigen
 Reinvermögens im Zeitpunkt des Ausscheidens mit Ausschluss der
 Reserven zu berechnen.
-2 Die
+2 Die Statuten können dem Ausscheidenden oder seinen
 
-Statuten können dem Ausscheidenden oder seinen Erben ein
+Erben ein
 Recht auf gänzliche oder teilweise Rückzahlung der Anteilscheine mit
 Ausschluss des Eintrittsgeldes zuerkennen. Sie können die Hinausschiebung der Rückzahlung bis auf die Dauer von drei Jahren nach
 dem Ausscheiden vorsehen.
@@ -20065,9 +19776,7 @@ Die Genossenschafter sind verpflichtet, die Interessen der Genossenschaft in gut
 Art. 867
 
 II. Pflicht zu Bei- 1 Die Statuten regeln die Beitrags- und Leistungspflicht.
-
 trägen und Leistungen
-
 2 Sind die Genossenschafter zur Einzahlung von Genossenschaftsan-
 
 teilen oder zu andern Beitragsleistungen verpflichtet, so hat die Genossenschaft diese Leistungen unter Ansetzung einer angemessenen
@@ -20113,11 +19822,9 @@ Haftung
 rungsgenossenschaften, die Bestimmung aufstellen, dass die Genossenschafter über die Mitgliederbeiträge und Genossenschaftsanteile
 hinaus für die Verbindlichkeiten der Genossenschaft nach dem Genossenschaftsvermögen persönlich, jedoch nur bis zu einem bestimmten
 Betrage haften.
-2 Wenn
+2 Wenn Genossenschaftsanteile bestehen, ist der Haftungsbetrag für
 
-Genossenschaftsanteile bestehen, ist der Haftungsbetrag für
 die einzelnen Genossenschafter nach dem Betrag ihrer Genossenschaftsanteile zu bestimmen.
-
 3 Die Haftung wird bis zur Beendigung des Konkurses durch die Kon-
 
 kursverwaltung geltend gemacht.
@@ -20168,9 +19875,10 @@ gleichzeitig mit der Aufstellung des Kollokationsplanes die auf die
 einzelnen Genossenschafter entfallenden vorläufigen Haftungsanteile
 oder Nachschussbeträge festzustellen und einzufordern.
 2 Uneinbringliche Beträge sind auf die übrigen Genossenschafter im
-
 gleichen Verhältnis zu verteilen, Überschüsse nach endgültiger Feststellung der Verteilungsliste zurückzuerstatten. Der Rückgriff der Genossenschafter unter sich bleibt vorbehalten.
-3 Die vorläufige Feststellung der Verpflichtungen der Genossenschafter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes381 durch Beschwerde angefochten
+3 Die vorläufige Feststellung der Verpflichtungen der Genossenschaf-
+
+ter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes381 durch Beschwerde angefochten
 werden.
 4 Das Verfahren wird durch eine Verordnung des Bundesgerichts ge-
 
@@ -20189,12 +19897,10 @@ die Herabsetzung oder Aufhebung der Anteilscheine finden
 überdies die Bestimmungen über die Herabsetzung des Grundkapitals
 bei der Aktiengesellschaft Anwendung.
 
-3 Von
+3 Von einer Verminderung der Haftung oder der Nachschusspflicht
 
-einer Verminderung der Haftung oder der Nachschusspflicht
 werden die vor der Veröffentlichung der Statutenrevision entstandenen
 Verbindlichkeiten nicht betroffen.
-
 4 Die Neubegründung oder Vermehrung der Haftung oder der Nach-
 
 schusspflicht wirkt mit der Eintragung des Beschlusses zugunsten aller
@@ -20227,6 +19933,7 @@ Ausscheiden
 oder nach Auflösung
 
 1 Wenn ein unbeschränkt oder beschränkt haftender Genossenschafter
+
 durch Tod oder in anderer Weise ausscheidet, dauert die Haftung für
 die vor seinem Ausscheiden entstandenen Verbindlichkeiten fort, sofern die Genossenschaft innerhalb eines Jahres oder einer statutarisch
 festgesetzten längern Frist seit der Eintragung des Ausscheidens in das
@@ -20234,33 +19941,30 @@ Handelsregister in Konkurs gerät.
 2 Unter den gleichen Voraussetzungen und für die gleichen Fristen be-
 
 steht auch die Nachschusspflicht fort.
-3 Wird
+3 Wird eine Genossenschaft aufgelöst, so bleiben die Mitglieder in
 
-eine Genossenschaft aufgelöst, so bleiben die Mitglieder in
 gleicher Weise haftbar oder zu Nachschüssen verpflichtet, falls innerhalb eines Jahres oder einer statutarisch festgesetzten längere Frist seit
 der Eintragung der Auflösung in das Handelsregister der Konkurs über
 die Genossenschaft eröffnet wird.
 Art. 877
-
 i. Anmeldung
 von Ein- und
 Austritt im Handelsregister
 
-1 Sind
+1 Sind die Genossenschafter für die Genossenschaftsschulden unbe-
 
-die Genossenschafter für die Genossenschaftsschulden unbeschränkt oder beschränkt haftbar oder sind sie zu Nachschüssen verpflichtet, so hat die Verwaltung jeden Eintritt oder Austritt eines Genossenschafters innerhalb drei Monaten beim Handelsregisteramt anzumelden.
-
+schränkt oder beschränkt haftbar oder sind sie zu Nachschüssen verpflichtet, so hat die Verwaltung jeden Eintritt oder Austritt eines Genossenschafters innerhalb drei Monaten beim Handelsregisteramt anzumelden.
 2 Überdies steht jedem austretenden oder ausgeschlossenen Mitgliede
+
 sowie den Erben eines Mitgliedes die Befugnis zu, die Eintragung des
 Austrittes, des Ausschlusses oder des Todesfalles von sich aus vornehmen zu lassen. Das Handelsregisteramt hat der Verwaltung der
 Genossenschaft von einer solchen Anmeldung sofort Kenntnis zu
 geben.
-3 Die
+3 Die konzessionierten Versicherungsgenossenschaften sind
 
-konzessionierten Versicherungsgenossenschaften sind von der
+von der
 Pflicht zur Anmeldung ihrer Mitglieder beim Handelsregisteramt befreit.
 Art. 878
-
 k. Verjährung
 der Haftung
 
@@ -20357,11 +20061,9 @@ Art. 883
 1 Bei der Einberufung sind die Verhandlungsgegenstände, bei Abände-
 
 rung der Statuten der wesentliche Inhalt der vorgeschlagenen Änderungen bekanntzugeben.
-2 Über Gegenstände, die nicht
+2 Über Gegenstände, die nicht in dieser Weise angekündigt worden
 
-in dieser Weise angekündigt worden
 sind, können Beschlüsse nicht gefasst werden, ausser über einen Antrag auf Einberufung einer weitern Generalversammlung.
-
 3 Zur Stellung von Anträgen und zu Verhandlungen ohne Beschluss-
 
 fassung bedarf es der vorgängigen Ankündigung nicht.
@@ -20412,9 +20114,9 @@ Art. 888
 VII. Beschlussfassung
 1. Im allgemeinen
 
-1 Die
+1 Die Generalversammlung fasst
 
-Generalversammlung fasst ihre Beschlüsse und vollzieht ihre
+ihre Beschlüsse und vollzieht ihre
 Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit absoluter Mehrheit der abgegebenen Stimmen. Dasselbe gilt
 für Beschlüsse und Wahlen, die auf dem Wege der Urabstimmung
 vorgenommen werden.
@@ -20469,6 +20171,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 2 Das Anfechtungsrecht erlischt, wenn die Klage nicht spätestens zwei
+
 Monate nach der Beschlussfassung angehoben wird.
 3 Das Urteil, das einen Beschluss aufhebt, wirkt für und gegen alle Ge-
 
@@ -20484,12 +20187,9 @@ zum Teil einer Delegiertenversammlung übertragen.
 2 Zusammensetzung,
 
 Wahlart und Einberufung der Delegiertenversammlung werden durch die Statuten geregelt.
+3 Jeder Delegierte hat in der Delegiertenversammlung eine Stimme,
 
-3 Jeder
-
-Delegierte hat in der Delegiertenversammlung eine Stimme,
 sofern die Statuten das Stimmrecht nicht anders ordnen.
-
 4 Im übrigen gelten für die Delegiertenversammlung die gesetzlichen
 
 Vorschriften über die Generalversammlung.
@@ -20506,7 +20206,6 @@ sind die Befugnisse der Generalversammlung zur
 Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung
 und zur Fusion der Genossenschaft.
 Art. 894
-
 B. Verwaltung
 I. Wählbarkeit
 1. Mitgliedschaft
@@ -20570,7 +20269,9 @@ Beschränkung
 Art. 899
 Genossenschaft alle Rechtshandlungen vorzunehmen, die der Zweck
 der Genossenschaft mit sich bringen kann.
-2 Eine Beschränkung dieser Vertretungsbefugnis hat gegenüber gutgläubigen Dritten keine Wirkung, unter Vorbehalt der im Handelsregister eingetragenen Bestimmungen über die ausschliessliche Vertretung
+2 Eine Beschränkung dieser Vertretungsbefugnis hat gegenüber gut-
+
+gläubigen Dritten keine Wirkung, unter Vorbehalt der im Handelsregister eingetragenen Bestimmungen über die ausschliessliche Vertretung
 der Hauptniederlassung oder einer Zweigniederlassung oder über die
 gemeinsame Führung der Firma.
 3 Die Genossenschaft haftet für den Schaden aus unerlaubten Hand-
@@ -20603,7 +20304,9 @@ Art. 902
 V. Pflichten
 1. Im allgemeinen
 
-1 Die Verwaltung hat die Geschäfte der Genossenschaft mit aller Sorgfalt zu leiten und die genossenschaftliche Aufgabe mit besten Kräften
+1 Die Verwaltung hat die Geschäfte der Genossenschaft mit aller Sorg-
+
+falt zu leiten und die genossenschaftliche Aufgabe mit besten Kräften
 zu fördern.
 2 Sie ist insbesondere verpflichtet:
 
@@ -20641,9 +20344,8 @@ Hälfte des Genossenschaftskapitals nicht mehr gedeckt ist.
 
 benachrichtigt werden, wenn der durch die Bilanz ausgewiesene Verlust nicht innert drei Monaten durch Nachschüsse der Mitglieder gedeckt wird.
 5 Auf Antrag der Verwaltung oder eines Gläubigers kann der Richter,
-falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeig-
 
-319
+falls Aussicht auf Sanierung besteht, die Konkurseröffnung aufschieben. In diesem Falle trifft er die zur Erhaltung des Vermögens geeig319
 
 220
 
@@ -20661,15 +20363,14 @@ Zahlungen
 
 den Genossenschaftsgläubigern gegenüber zur Rückerstattung aller in
 den letzten drei Jahren vor Konkursausbruch als Gewinnanteile oder
-unter anderer Bezeichnung gemachten Bezüge verpflichtet, soweit
-diese ein angemessenes Entgelt für Gegenleistungen übersteigen und
-bei vorsichtiger Bilanzierung nicht hätten ausgerichtet werden sollen.
+unter anderer Bezeichnung gemachten Bezüge verpflichtet, soweit diese ein angemessenes Entgelt für Gegenleistungen übersteigen und bei
+vorsichtiger Bilanzierung nicht hätten ausgerichtet werden sollen.
 2 Die Rückerstattung ist ausgeschlossen, soweit sie nach den Bestim-
 
 mungen über die ungerechtfertigte Bereicherung nicht gefordert werden kann.
 3 Der Richter entscheidet unter Würdigung aller Umstände nach freiem
-Ermessen.
 
+Ermessen.
 Art. 905
 VII. Einstellung
 und Abberufung
@@ -20720,18 +20421,17 @@ Geschäftsergebnisses und der Vermögenslage nach den massgebenden
 Vorschriften sachlich richtig ist. Bei Genossenschaften mit persönlicher Haftung oder Nachschusspflicht der Genossenschafter haben sie
 auch zu prüfen, ob das Genossenschafterverzeichnis regelrecht geführt
 wird.
-2 Zu diesem Zwecke hat die Verwaltung den Revisoren die Bücher und
-
-Belege vorzulegen und auf Verlangen über das Inventar und die
+2 Zu diesem Zwecke hat die Verwaltung den Revisoren die Bücher
+und Belege vorzulegen und auf Verlangen über das Inventar und die
 Grundsätze, nach denen es aufgestellt ist, sowie über einzelne bestimmte Gegenstände Aufschluss zu erteilen.
+
 Art. 908
 2. Berichterstattung
 
-1 Die
+1 Die Revisoren haben
 
-Revisoren haben der Generalversammlung einen schriftlichen
+der Generalversammlung einen schriftlichen
 Bericht mit Antrag vorzulegen.
-
 2 Ohne Vorlegung eines solchen Berichtes kann die Generalversamm-
 
 lung über die Betriebsrechnung und die Bilanz nicht Beschluss fassen.
@@ -20739,9 +20439,9 @@ lung über die Betriebsrechnung und die Bilanz nicht Beschluss fassen.
 
 genommenen Mängel der Geschäftsführung oder die Verletzung gesetzlicher oder statutarischer Vorschriften dem Organe, das dem Verantwortlichen unmittelbar übergeordnet ist, und in wichtigen Fällen
 auch der Generalversammlung mitzuteilen.
-4 Die Kontrollstelle ist gehalten, der ordentlichen Generalversammlung
+4 Die Kontrollstelle ist gehalten, der ordentlichen Generalversamm-
 
-beizuwohnen.
+lung beizuwohnen.
 Art. 909
 3. Pflicht zur
 Verschwiegenheit
@@ -20800,11 +20500,10 @@ C. Liquidation,
 Verteilung des
 Vermögens
 
-1 Die
+1 Die Genossenschaft wird, unter Vorbehalt der nachfolgenden Be-
 
 Art. 913
-Genossenschaft wird, unter Vorbehalt der nachfolgenden Bestimmungen, nach den für die Aktiengesellschaft geltenden Vorschriften liquidiert.
-
+stimmungen, nach den für die Aktiengesellschaft geltenden Vorschriften liquidiert.
 2 Das nach Tilgung sämtlicher Schulden und Rückzahlung allfälliger
 
 Genossenschaftsanteile verbleibende Vermögen der aufgelösten Genossenschaft darf nur dann unter die Genossenschafter verteilt werden,
@@ -20907,12 +20606,12 @@ Rechts
 Kanton oder unter Garantie des Kantons von einem Bezirk oder von
 einer Gemeinde übernommen, so kann mit Zustimmung der Generalversammlung vereinbart werden, dass die Liquidation unterbleiben
 soll.
-2 Der Beschluss der
+2 Der Beschluss der Generalversammlung ist nach den Vorschriften
 
-Generalversammlung ist nach den Vorschriften
 über die Auflösung zu fassen und beim Handelsregisteramt anzumelden.
+3 Mit der Eintragung dieses Beschlusses ist der Übergang des Vermö-
 
-3 Mit der Eintragung dieses Beschlusses ist der Übergang des Vermögens der Genossenschaft mit Einschluss der Schulden vollzogen, und
+gens der Genossenschaft mit Einschluss der Schulden vollzogen, und
 es ist die Firma der Genossenschaft zu löschen.
 
 Siebenter Abschnitt: Verantwortlichkeit
@@ -20947,9 +20646,8 @@ und Rückgriff
 mehrere Personen für denselben Schaden verantwortlich, so
 haften sie solidarisch.
 
-2 Der
+2 Der Rückgriff unter mehreren Beteiligten wird vom Richter nach
 
-Rückgriff unter mehreren Beteiligten wird vom Richter nach
 dem Grade des Verschuldens des einzelnen bestimmt.
 
 324
@@ -20993,23 +20691,21 @@ ten es nicht anders ordnen, die Delegiertenversammlung.
 2 Die Statuten bestimmen die Zahl der Delegierten der angeschlosse-
 
 nen Genossenschaften.
-3 Jeder
+3 Jeder Delegierte hat, unter Vorbehalt anderer Regelung durch die
 
-Delegierte hat, unter Vorbehalt anderer Regelung durch die
 Statuten, eine Stimme.
 Art. 923
-
 II. Verwaltung
 
 Die Verwaltung wird, sofern die Statuten es nicht anders bestimmen,
 aus Mitgliedern der angeschlossenen Genossenschaften gebildet.
+Art. 924
 
 III. Überwachung.
 Anfechtung
 
 1 Die Statuten können der Verwaltung des Verbandes das Recht ein-
 
-Art. 924
 räumen, die geschäftliche Tätigkeit der angeschlossenen Genossenschaften zu überwachen.
 
 325
@@ -21040,9 +20736,9 @@ Rechts, wie Bund, Kanton, Bezirk oder Gemeinde, ein öffentliches
 Interesse besitzen, kann der Körperschaft in den Statuten der Genossenschaft das Recht eingeräumt werden, Vertreter in die Verwaltung
 und in die Kontrollstelle abzuordnen.
 
-2 Die
+2 Die von einer Körperschaft des öffentlichen Rechts
 
-von einer Körperschaft des öffentlichen Rechts abgeordneten
+abgeordneten
 Mitglieder haben die gleichen Rechte und Pflichten wie die von der
 Genossenschaft gewählten.
 
@@ -21104,9 +20800,7 @@ Art. 929
 III. Verordnung
 des Bundesrates
 
-1 Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Füh-
-
-rung und die Beaufsichtigung des Handelsregisters, über das Verfahren, die Gebühren und die Beschwerdeführung.
+1 Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Führung und die Beaufsichtigung des Handelsregisters, über das Verfahren, die Gebühren und die Beschwerdeführung.
 2 Die Gebühren sollen der wirtschaftlichen Bedeutung des Unterneh-
 
 mens angepasst sein.
@@ -21115,17 +20809,15 @@ IV. Öffentlichkeit
 
 Das Handelsregister mit Einschluss der Anmeldungen und der Belege
 ist öffentlich.
+Art. 931
 
 V. Handelsamtsblatt
 
 1 Die Eintragungen im Handelsregister werden, soweit nicht eine nur
 
-Art. 931
 teilweise oder auszugsweise Bekanntmachung durch Gesetz oder Verordnung vorgeschrieben ist, ihrem ganzen Inhalte nach ohne Verzug
 durch das Schweizerische Handelsamtsblatt bekanntgemacht.
-2 Ebenso haben alle vom Gesetze vorgeschriebenen Veröffentlichun-
-
-gen im Schweizerischen Handelsamtsblatt zu erfolgen.
+2 Ebenso haben alle vom Gesetze vorgeschriebenen Veröffentlichungen im Schweizerischen Handelsamtsblatt zu erfolgen.
 3 Der
 
 Bundesrat erlässt die Vorschriften über die Einrichtung des
@@ -21319,11 +21011,11 @@ andern Geschäftsinhaber an demselben Orte verwendet werden, selbst
 dann nicht, wenn er den gleichen Vor- und Familiennamen hat, mit
 dem die ältere Firma gebildet worden ist.
 2 Der neue Geschäftsinhaber hat in einem solchen Falle seinem Namen
+
 in der Firma einen Zusatz beizufügen, durch den diese deutlich von
 der älteren Firma unterschieden wird.
-3 Gegenüber
+3 Gegenüber einer an einem andern Orte eingetragenen Einzelfirma
 
-einer an einem andern Orte eingetragenen Einzelfirma
 bleiben die Ansprüche aus unlauterem Wettbewerb vorbehalten.
 
 383
@@ -21350,11 +21042,10 @@ andeutenden Zusatz enthalten.
 2 Bei Aufnahme weiterer Gesellschafter kann die Kollektivgesellschaft
 
 ihre Firma unverändert beibehalten.
-3 Die
+3 Die Firma einer Kommanditgesellschaft oder Kommanditaktienge-
 
-Firma einer Kommanditgesellschaft oder Kommanditaktiengesellschaft muss den Familiennamen wenigstens eines unbeschränkt
+sellschaft muss den Familiennamen wenigstens eines unbeschränkt
 haftenden Gesellschafters mit einem das Gesellschaftsverhältnis andeutenden Zusatz enthalten.
-
 4 Die Namen anderer Personen als der unbeschränkt haftenden Gesell-
 
 schafter dürfen in der Firma einer Kollektivgesellschaft, Kommanditgesellschaft oder Kommanditaktiengesellschaft nicht enthalten sein.
@@ -21412,13 +21103,11 @@ Firma
 zelfirma gelten auch für die Firma der Kollektivgesellschaft, der
 Kommanditgesellschaft, der Kommanditaktiengesellschaft und, sofern
 deren Firma Personennamen enthält, für die Gesellschaft mit beschränkter Haftung.
-2 Die
+2 Die Firmen der Aktiengesellschaften und Genossenschaften sowie
 
-Firmen der Aktiengesellschaften und Genossenschaften sowie
 die bei der Gesellschaft mit beschränkter Haftung ohne Personennamen gebildeten Firmen müssen sich von jeder in der Schweiz bereits
 eingetragenen Firma deutlich unterscheiden.
 Art. 952
-
 IV. Zweignieder- 1 Zweigniederlassungen
 lassungen
 
@@ -21511,9 +21200,8 @@ zustellen.
 
 zusetzen, der ihnen im Zeitpunkt, auf welchen die Bilanz errichtet
 wird, für das Geschäft zukommt.
-3 Vorbehalten
+3 Vorbehalten bleiben die abweichenden Bilanzvorschriften, die für
 
-bleiben die abweichenden Bilanzvorschriften, die für
 Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften
 mit beschränkter Haftung sowie Versicherungs- und Kreditgenossenschaften aufgestellt sind.
 
@@ -21554,12 +21242,9 @@ weiskraft wie die Unterlagen selbst.
 Art. 963 385
 D. Editionspflicht
 
-1 Wer
-
-zur Führung von Geschäftsbüchern verpflichtet ist, kann bei
+1 Wer zur Führung von Geschäftsbüchern verpflichtet ist, kann bei
 Streitigkeiten, die das Geschäft betreffen, angehalten werden, Geschäftsbücher, Geschäftskorrespondenz und Buchungsbelege vorzulegen, wenn ein schutzwürdiges Interesse nachgewiesen wird und der
 Richter diese Unterlagen für den Beweis als notwendig erachtet.
-
 2 Aufzeichnungen
 
 auf Bild- oder Datenträgern sind so vorzulegen,
@@ -21670,21 +21355,17 @@ I. Geltendmachung
 1 Wird ein Wertpapier vermisst, so kann es durch den Richter kraftlos
 
 erklärt werden.
-2 Die Kraftloserklärung kann
+2 Die Kraftloserklärung kann verlangen, wer zur Zeit des Verlustes
 
-verlangen, wer zur Zeit des Verlustes
 oder der Entdeckung des Verlustes an dem Papier berechtigt ist.
 Art. 972
-
 II. Verfahren.
 Wirkung
 
-1 Nach
+1 Nach der Kraftloserklärung kann der Berechtigte sein Recht auch
 
-der Kraftloserklärung kann der Berechtigte sein Recht auch
 ohne die Urkunde geltend machen oder die Ausstellung einer neuen
 Urkunde verlangen.
-
 2 Im übrigen kommen für das Verfahren und die Wirkung der Kraftlo-
 
 serklärung die bei den einzelnen Arten von Wertpapieren aufgestellten
@@ -21738,7 +21419,9 @@ C. Kraftloserklärung
 Art. 977
 gestellt sind, nach den für die Inhaberpapiere geltenden Bestimmungen
 kraftlos erklärt.
-2 Der Schuldner kann in der Urkunde eine vereinfachte Kraftloserklärung durch Herabsetzung der Zahl der öffentlichen Aufforderungen
+2 Der Schuldner kann in der Urkunde eine vereinfachte Kraftloserklä-
+
+rung durch Herabsetzung der Zahl der öffentlichen Aufforderungen
 oder durch Verkürzung der Fristen vorsehen, oder sich das Recht vorbehalten, auch ohne Vorweisung der Urkunde und ohne Kraftloserklärung gültig zu leisten, wenn der Gläubiger die Entkräftung des Schuldscheins und die Tilgung der Schuld in einer öffentlichen oder beglaubigten Urkunde ausspricht.
 
 Dritter Abschnitt: Die Inhaberpapiere
@@ -21779,9 +21462,9 @@ des Schuldners in den Verkehr gelangt sei.
 Art. 980
 II. Bei Inhaberzinscoupons
 
-1 Gegen die Forderung aus Inhaberzinscoupons kann der Schuldner die
+1 Gegen die Forderung aus Inhaberzinscoupons kann der Schuldner
 
-Einrede, dass die Kapitalschuld getilgt sei, nicht erheben.
+die Einrede, dass die Kapitalschuld getilgt sei, nicht erheben.
 2 Der Schuldner ist aber berechtigt, bei Bezahlung der Kapitalschuld
 
 den Betrag der erst in Zukunft verfallenden Inhaberzinscoupons, die
@@ -21800,7 +21483,6 @@ bogen, Bezugsscheine für Couponsbogen, jedoch mit Ausschluss einzelner Coupons,
 Richter kraftlos erklärt.
 2 ...388
 3 Der Gesuchsteller hat den Besitz und Verlust der Urkunde glaubhaft
-
 zu machen.
 4 Ist dem Inhaber eines mit Couponsbogen oder Bezugsschein verse-
 
@@ -21814,11 +21496,10 @@ Art. 982
 
 suchstellers die Einlösung unter Hinweis auf die Gefahr doppelter
 Zahlung verboten werden.
-2 Soll
+2 Soll ein Couponsbogen kraftlos erklärt werden, so findet
 
-ein Couponsbogen kraftlos erklärt werden, so findet auf die
+auf die
 während des Verfahrens verfallenden einzelnen Coupons die Bestimmung über die Kraftloserklärung der Zinscoupons entsprechende Anwendung.
-
 387
 
 Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
@@ -21849,13 +21530,12 @@ zerischen Handelsamtsblatt zu veröffentlichen.
 
 gemessene Veröffentlichung sorgen.
 Art. 985
-5. Wirkung
-a. Bei Vorlegung
-der Urkunde
-
 1 Wird das abhanden gekommene Inhaberpapier vorgelegt, so setzt der
+5. Wirkung
+a. Bei Vorlegung Richter dem Gesuchsteller Frist zur Anhebung der Klage auf Herausder Urkunde
 
-Richter dem Gesuchsteller Frist zur Anhebung der Klage auf Herausgabe der Urkunde.
+gabe der Urkunde.
+
 2 Klagt der Gesuchsteller nicht binnen dieser Frist, so gibt der Richter
 
 die Urkunde zurück und hebt das Zahlungsverbot auf.
@@ -22033,8 +21713,7 @@ ohne Ermächtigung
 Wer auf einem Wechsel seine Unterschrift als Vertreter eines anderen
 setzt, ohne hierzu ermächtigt zu sein, haftet selbst wechselmässig und
 hat, wenn er den Wechsel einlöst, dieselben Rechte, die der angeblich
-Vertretene haben würde. Das gleiche gilt von einem Vertreter, der
-seine Vertretungsbefugnis überschritten hat.
+Vertretene haben würde. Das gleiche gilt von einem Vertreter, der seine Vertretungsbefugnis überschritten hat.
 
 9. Haftung
 des Ausstellers
@@ -22063,7 +21742,6 @@ Art. 1001
 
 Wechsel kann durch Indossament übertragen werden, auch
 wenn er nicht ausdrücklich an Ordre lautet.
-
 2 Hat der Aussteller in den Wechsel die Worte: «nicht an Ordre» oder
 
 einen gleichbedeutenden Vermerk aufgenommen, so kann der Wechsel
@@ -22094,14 +21772,12 @@ Art. 1003
 
 sel verbundenes Blatt (Anhang, Allonge) gesetzt werden. Es muss von
 dem Indossanten unterschrieben werden.
-2 Das Indossament
+2 Das Indossament braucht den Indossatar nicht zu bezeichnen und
 
-braucht den Indossatar nicht zu bezeichnen und
 kann selbst in der blossen Unterschrift des Indossanten bestehen
 (Blankoindossament). In diesem letzteren Falle muss das Indossament,
 um gültig zu sein, auf die Rückseite des Wechsels oder auf den Anhang gesetzt werden.
 Art. 1004
-
 4. Wirkungen
 a. Übertragungsfunktion
 
@@ -22172,9 +21848,9 @@ Vollmachtsindossament übertragen.
 2 Die Wechselverpflichteten können in diesem Falle dem Inhaber nur
 
 solche Einwendungen entgegensetzen, die ihnen gegen den Indossanten zustehen.
-3 Die
+3 Die in
 
-in dem Vollmachtsindossament enthaltene Vollmacht erlischt
+dem Vollmachtsindossament enthaltene Vollmacht erlischt
 weder mit dem Tod noch mit dem Eintritt der Handlungsunfähigkeit
 des Vollmachtgebers.
 Art. 1009
@@ -22262,7 +21938,6 @@ berufen, wenn das Verlangen im Protest vermerkt ist.
 Inhaber ist nicht verpflichtet, den zur Annahme vorgelegten
 Wechsel in der Hand des Bezogenen zu lassen.
 Art. 1015
-
 5. Form
 der Annahme
 
@@ -22347,11 +22022,10 @@ IV. Wechselbürgschaft
 Art. 1020
 1. Wechselbürgen
 
-1 Die
+1 Die Zahlung der
 
-Zahlung der Wechselsumme kann ganz oder teilweise durch
+Wechselsumme kann ganz oder teilweise durch
 Wechselbürgschaft gesichert werden.
-
 2 Diese Sicherheit kann von einem Dritten oder auch von einer Person
 
 geleistet werden, deren Unterschrift sich schon auf dem Wechsel befindet.
@@ -22364,11 +22038,9 @@ hang (Allonge) gesetzt.
 2 Sie wird durch die Worte «als Bürge» oder einen gleichbedeutenden
 
 Vermerk ausgedrückt; sie ist von dem Wechselbürgen zu unterschreiben.
-3 Die
+3 Die blosse Unterschrift auf der Vorderseite des Wechsels gilt als
 
-blosse Unterschrift auf der Vorderseite des Wechsels gilt als
 Bürgschaftserklärung, soweit es sich nicht um die Unterschrift des Bezogenen oder des Ausstellers handelt.
-
 4 In
 
 der Erklärung ist anzugeben, für wen die Bürgschaft geleistet
@@ -22380,10 +22052,9 @@ Art. 1022
 1 Der Wechselbürge haftet in der gleichen Weise wie derjenige, für
 
 den er sich verbürgt hat.
-2 Seine
+2 Seine Verpflichtungserklärung ist auch gültig, wenn die Verbind-
 
-Verpflichtungserklärung ist auch gültig, wenn die Verbindlichkeit, für die er sich verbürgt hat, aus einem andern Grund als wegen eines Formfehlers nichtig ist.
-
+lichkeit, für die er sich verbürgt hat, aus einem andern Grund als wegen eines Formfehlers nichtig ist.
 3 Der Wechselbürge, der den Wechsel bezahlt, erwirbt die Rechte aus
 
 dem Wechsel gegen denjenigen, für den er sich verbürgt hat, und gegen alle, die diesem wechselmässig haften.
@@ -22422,11 +22093,12 @@ wechseln
 
 lautet, richtet sich nach dem in der Annahmeerklärung angegebenen
 Tage oder nach dem Tage des Protestes.
+
 2 Ist in der Annahmeerklärung ein Tag nicht angegeben und ein Protest
+
 nicht erhoben worden, so gilt dem Annehmer gegenüber der Wechsel
 als am letzten Tage der für die Vorlegung zur Annahme vorgesehenen
 Frist angenommen.
-
 Art. 1026
 4. Fristenberechnung
 
@@ -22443,11 +22115,9 @@ Monate zuerst gezählt.
 
 angegeben, so ist darunter der erste, der fünfzehnte oder der letzte Tag
 des Monats zu verstehen.
-4 Die Ausdrücke «acht
+4 Die Ausdrücke «acht Tage» oder «fünfzehn Tage» bedeuten nicht ei-
 
-Tage» oder «fünfzehn Tage» bedeuten nicht
-eine oder zwei Wochen, sondern volle acht oder fünfzehn Tage.
-
+ne oder zwei Wochen, sondern volle acht oder fünfzehn Tage.
 348
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
@@ -22530,10 +22200,14 @@ Werte gezahlt werden, den sie am Verfalltage besitzt. Wenn der
 Schuldner die Zahlung verzögert, so kann der Inhaber wählen, ob die
 Wechselsumme nach dem Kurs des Verfalltages oder nach dem Kurs
 des Zahlungstages in die Landeswährung umgerechnet werden soll.
-2 Der Wert der fremden Währung bestimmt sich nach den Handelsgebräuchen des Zahlungsortes. Der Aussteller kann jedoch im Wechsel
+2 Der Wert der fremden Währung bestimmt sich nach den Handelsge-
+
+bräuchen des Zahlungsortes. Der Aussteller kann jedoch im Wechsel
 für die zu zahlende Summe einen Umrechnungskurs bestimmen.
-3 Die Vorschriften der beiden ersten Absätze finden keine Anwendung,
-wenn der Aussteller die Zahlung in einer bestimmten Währung vorgeschrieben hat (Effektivvermerk).
+3 Die Vorschriften der beiden ersten Absätze finden keine Anwen-
+
+dung, wenn der Aussteller die Zahlung in einer bestimmten Währung
+vorgeschrieben hat (Effektivvermerk).
 4 Lautet der Wechsel auf eine Geldsorte, die im Lande der Ausstellung
 
 dieselbe Bezeichnung, aber einen anderen Wert hat als in dem der
@@ -22809,11 +22483,9 @@ Gesamtschuldner.
 
 Anspruch nehmen, ohne an die Reihenfolge gebunden zu sein, in der
 sie sich verpflichtet haben.
-3 Das
+3 Das gleiche Recht steht jedem Wechselverpflichteten zu, der den
 
-gleiche Recht steht jedem Wechselverpflichteten zu, der den
 Wechsel eingelöst hat.
-
 4 Durch die Geltendmachung des Anspruches gegen einen Wechsel-
 
 verpflichteten verliert der Inhaber nicht seine Rechte gegen die anderen Wechselverpflichteten, auch nicht gegen die Nachmänner desjenigen, der zuerst in Anspruch genommen worden ist.
@@ -22862,8 +22534,7 @@ den vollen Betrag, den er gezahlt hat;
 
 2.
 
-die Zinsen dieses Betrages zu sechs vom Hundert seit dem
-Tage der Einlösung;
+die Zinsen dieses Betrages zu sechs vom Hundert seit dem Tage der Einlösung;
 
 3.
 
@@ -23051,8 +22722,9 @@ gegen denjenigen, der die Notadresse beigefügt hat, und gegen seine
 Nachmänner nur Rückgriff nehmen, wenn er den Wechsel der in der
 Notadresse bezeichneten Person vorgelegt hat und im Falle der Verweigerung der Ehrenannahme die Verweigerung durch einen Protest
 hat feststellen lassen.
-3 In den anderen Fällen des Ehreneintritts kann der Inhaber die Ehrenannahme zurückweisen. Lässt er sie aber zu, so verliert er den Rückgriff vor Verfall gegen denjenigen, zu dessen Ehren die Annahme erklärt worden ist, und gegen dessen Nachmänner.
+3 In den anderen Fällen des Ehreneintritts kann der Inhaber die Ehren-
 
+annahme zurückweisen. Lässt er sie aber zu, so verliert er den Rückgriff vor Verfall gegen denjenigen, zu dessen Ehren die Annahme erklärt worden ist, und gegen dessen Nachmänner.
 Art. 1056
 b. Form
 
@@ -23071,6 +22743,7 @@ Ehrenannehmenden. Wirkung
 auf das Rückgriffsrecht
 
 1 Wer zu Ehren annimmt, haftet dem Inhaber und den Nachmännern
+
 desjenigen, für den er eingetreten ist, in der gleichen Weise wie dieser
 selbst.
 2 Trotz der Ehrenannahme können der Wechselverpflichtete, zu dessen
@@ -23102,7 +22775,6 @@ Personen angegeben, die im Notfall zahlen sollen, so muss der Inhaber
 spätestens am Tage nach Ablauf der Frist für die Erhebung des Protestes mangels Zahlung den Wechsel allen diesen Personen vorlegen und
 gegebenenfalls Protest wegen unterbliebener Ehrenzahlung erheben
 lassen.
-
 2 Wird der Protest nicht rechtzeitig erhoben, so werden derjenige, der
 
 die Notadresse angegeben hat oder zu dessen Ehren der Wechsel angenommen worden ist, und die Nachmänner frei.
@@ -23115,8 +22787,7 @@ Art. 1061
 
 1 Über die Ehrenzahlung ist auf dem Wechsel eine Quittung auszusteld. Recht auf
 Aushändigung
-len,
-die denjenigen bezeichnet, für den gezahlt wird. Fehlt die Bevon Wechsel,
+len, die denjenigen bezeichnet, für den gezahlt wird. Fehlt die Bevon Wechsel,
 Protest und Quit- zeichnung, so gilt die Zahlung für den Aussteller.
 tung
 2 Der Wechsel und der etwa erhobene Protest sind dem Ehrenzahler
@@ -23134,13 +22805,11 @@ e. Übergang der
 Inhaberrechte.
 Mehrere Ehrenzahlungen
 
-1 Der
+1 Der Ehrenzahler erwirbt die Rechte aus dem Wechsel gegen den
 
-Ehrenzahler erwirbt die Rechte aus dem Wechsel gegen den
 Wechselverpflichteten, für den er gezahlt hat, und gegen die Personen,
 die diesem aus dem Wechsel haften. Er kann jedoch den Wechsel nicht
 weiter indossieren.
-
 2 Die Nachmänner des Wechselverpflichteten, für den gezahlt worden
 
 ist, werden frei.
@@ -23165,12 +22834,12 @@ ausgestellt werden.
 
 den Nummern versehen sein; andernfalls gilt jede Ausfertigung als besonderer Wechsel.
 3 Jeder Inhaber eines Wechsels kann auf seine Kosten die Übergabe
-
 mehrerer Ausfertigungen verlangen, sofern nicht aus dem Wechsel zu
 ersehen ist, dass er in einer einzigen Ausfertigung ausgestellt worden
 ist. Zu diesem Zwecke hat sich der Inhaber an seinen unmittelbaren
 Vormann zu wenden, der wieder an seinen Vormann zurückgehen
 muss, und so weiter in der Reihenfolge bis zum Aussteller. Die Indossanten sind verpflichtet, ihre Indossamente auf den neuen Ausfertigungen zu wiederholen.
+
 Art. 1064
 b. Verhältnis der
 Ausfertigungen
@@ -23215,10 +22884,9 @@ Art. 1066
 a. Form und
 Wirkung
 
-1 Jeder
+1 Jeder Inhaber eines Wechsels ist befugt, Abschriften (Wechselko-
 
-Inhaber eines Wechsels ist befugt, Abschriften (Wechselkopien) davon herzustellen.
-
+pien) davon herzustellen.
 2 Die Abschrift muss die Urschrift mit den Indossamenten und allen
 
 anderen darauf befindlichen Vermerken genau wiedergeben. Es muss
@@ -23235,6 +22903,7 @@ der Urschrift
 
 ser ist verpflichtet, die Urschrift dem rechtmässigen Inhaber der Abschrift auszuhändigen.
 2 Wird die Aushändigung verweigert, so kann der Inhaber gegen die
+
 Indossanten der Abschrift und gegen diejenigen, die eine Bürgschaftserklärung auf die Abschrift gesetzt haben, nur Rückgriff nehmen,
 nachdem er durch einen Protest hat feststellen lassen, dass ihm die Urschrift auf sein Verlangen nicht ausgehändigt worden ist.
 3 Enthält die Urschrift nach dem letzten, vor Anfertigung der Abschrift
@@ -23283,7 +22952,9 @@ b. Wirkungen
 Art. 1071
 pflichteten, in Ansehung dessen die Tatsache eingetreten ist, welche
 die Unterbrechung bewirkt.
-2 Mit der Unterbrechung der Verjährung beginnt eine neue Verjährungsfrist von gleicher Dauer zu laufen.
+2 Mit der Unterbrechung der Verjährung beginnt eine neue Verjäh-
+
+rungsfrist von gleicher Dauer zu laufen.
 
 362
 
@@ -23296,12 +22967,11 @@ Art. 1072
 1. Vorsorgliche
 Massnahmen
 
-1 Derjenige,
+1 Derjenige, dem ein Wechsel abhanden gekommen ist,
 
-dem ein Wechsel abhanden gekommen ist, kann beim
+kann beim
 Richter verlangen, dass dem Bezogenen die Bezahlung des Wechsels
 verboten werde.390
-
 2 Der Richter ermächtigt mit dem Zahlungsverbot den Bezogenen, am
 Verfalltage den Wechselbetrag zu hinterlegen, und bestimmt den Ort
 der Hinterlegung.
@@ -23374,14 +23044,11 @@ Schweizerischen Handelsamtsblatt zu veröffentlichen.
 
 gemessene Veröffentlichung sorgen.
 Art. 1078
+1 Wird der abhanden gekommene Wechsel vorgelegt, so setzt der
 4. Wirkung
-a. Bei Vorlegung
-des Wechsels
+a. Bei Vorlegung Richter dem Gesuchsteller eine Frist zur Anhebung der Klage auf Herdes Wechsels
 
-1 Wird
-
-der abhanden gekommene Wechsel vorgelegt, so setzt der
-Richter dem Gesuchsteller eine Frist zur Anhebung der Klage auf Herausgabe des Wechsels.
+ausgabe des Wechsels.
 
 2 Klagt der Gesuchsteller nicht binnen dieser Frist, so gibt der Richter
 
@@ -23424,9 +23091,10 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2 Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlungen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag391, so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen,
-werden bei der Berechnung der Frist mitgezählt.
+2 Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlun-
 
+gen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag391, so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen,
+werden bei der Berechnung der Frist mitgezählt.
 Art. 1082
 b. Fristberechnung
 
@@ -23485,13 +23153,11 @@ Art. 1086
 bestimmt sich nach dem Recht des Landes, dem sie angehört. Erklärt
 dieses Recht das Recht eines anderen Landes für massgebend, so ist
 das letztere Recht anzuwenden.
-2 Wer
+2 Wer nach dem im vorstehenden Absatz bezeichneten Recht nicht
 
-nach dem im vorstehenden Absatz bezeichneten Recht nicht
 wechselfähig ist, wird gleichwohl gültig verpflichtet, wenn die Unterschrift in dem Gebiet eines Landes abgegeben worden ist, nach dessen
 Recht er wechselfähig wäre.
 Art. 1087
-
 2. Form und Fristen der Wechselerklärungen
 a. Im allgemeinen
 
@@ -23657,9 +23323,7 @@ die Verjährung (Art. 1069–1071);
 die Kraftloserklärung (Art. 1072–1080);
 die Feiertage, die Fristenberechnung, das Verbot der Respekttage, den
 Ort der Vornahme wechselrechtlicher Handlungen und die Unterschrift (Art. 1081–1085).
-2 Ferner gelten für den eigenen Wechsel die Vorschriften über gezo-
-
-gene Wechsel, die bei einem Dritten oder an einem von dem Wohnort
+2 Ferner gelten für den eigenen Wechsel die Vorschriften über gezogene Wechsel, die bei einem Dritten oder an einem von dem Wohnort
 des Bezogenen verschiedenen Ort zahlbar sind (Art. 994 und 1017),
 über den Zinsvermerk (Art. 995), über die Abweichungen bei der Angabe der Wechselsumme (Art. 996), über die Folgen einer ungültigen
 Unterschrift (Art. 997) oder die Unterschrift einer Person, die ohne
@@ -23685,9 +23349,7 @@ Sichtnahme
 1 Der Aussteller eines eigenen Wechsels haftet in der gleichen Weise
 
 wie der Annehmer eines gezogenen Wechsels.
-2 Eigene Wechsel, die auf eine bestimmte Zeit nach Sicht lauten, müs-
-
-sen dem Aussteller innerhalb der im Artikel 1013 bezeichneten Fristen
+2 Eigene Wechsel, die auf eine bestimmte Zeit nach Sicht lauten, müssen dem Aussteller innerhalb der im Artikel 1013 bezeichneten Fristen
 zur Sicht vorgelegt werden. Die Sicht ist von dem Aussteller auf dem
 Wechsel unter Angabe des Tages und Beifügung der Unterschrift zu
 bestätigen. Die Nachsichtfrist läuft vom Tage des Sichtvermerks. Weigert sich der Aussteller, die Sicht unter Angabe des Tages zu bestätigen, so ist dies durch einen Protest festzustellen (Art. 1015); die Nachsichtfrist läuft dann vom Tage des Protestes.
@@ -23729,7 +23391,6 @@ Art. 1101
 Erfordernissen
 
 1 Eine Urkunde, in der einer der im vorstehenden Artikel bezeichneten
-
 Bestandteile fehlt, gilt nicht als Check, vorbehältlich der in den folgenden Absätzen bezeichneten Fälle.
 2 Mangels einer besonderen Angabe gilt der bei dem Namen des Bezo-
 
@@ -23792,7 +23453,9 @@ an eine bestimmte Person, mit oder ohne den ausdrücklichen Vermerk
 an eine bestimmte Person, mit dem Vermerk «nicht an Ordre» oder mit
 einem gleichbedeutenden Vermerk;
 an den Inhaber.
-2 Ist dem Check eine bestimmte Person mit dem Zusatz «oder Überbringer» oder mit einem gleichbedeutenden Vermerk als Zahlungsempfänger bezeichnet, so gilt der Check als auf den Inhaber gestellt.
+2 Ist dem Check eine bestimmte Person mit dem Zusatz «oder Über-
+
+bringer» oder mit einem gleichbedeutenden Vermerk als Zahlungsempfänger bezeichnet, so gilt der Check als auf den Inhaber gestellt.
 3 Ein Check ohne Angabe des Nehmers gilt als zahlbar an den Inhaber.
 
 370
@@ -23827,7 +23490,6 @@ auf eine bestimmte Person zahlbar gestellte Check mit dem
 Vermerk «nicht an Ordre» oder mit einem gleichbedeutenden Vermerk
 kann nur in der Form und mit den Wirkungen einer gewöhnlichen
 Abtretung übertragen werden.
-
 3 Das Indossament kann auch auf den Aussteller oder jeden anderen
 
 Checkverpflichteten lauten. Diese Personen können den Check weiter
@@ -23841,13 +23503,11 @@ abhängig gemacht wird, gelten als nicht geschrieben.
 2 Ein Teilindossament ist nichtig.
 3 Ebenso ist ein Indossament des Bezogenen nichtig.
 4 Ein Indossament an den Inhaber gilt als Blankoindossament.
-5 Das
+5 Das Indossament an den Bezogenen gilt nur als Quittung, es sei
 
-Indossament an den Bezogenen gilt nur als Quittung, es sei
 denn, dass der Bezogene mehrere Niederlassungen hat und das Indossament auf eine andere Niederlassung lautet als diejenige, auf die der
 Check gezogen worden ist.
 Art. 1110
-
 3. Legitimation
 des Inhabers
 
@@ -23930,12 +23590,10 @@ zur Zahlung
 1 Ein Check, der in dem Lande der Ausstellung zahlbar ist, muss bin-
 
 nen acht Tagen zur Zahlung vorgelegt werden.
-2 Ein
+2 Ein Check, der in einem anderen Lande als dem der Ausstellung
 
-Check, der in einem anderen Lande als dem der Ausstellung
 zahlbar ist, muss binnen 20 Tagen vorgelegt werden, wenn Ausstellungsort und Zahlungsort sich in demselben Erdteile befinden, und
 binnen 70 Tagen, wenn Ausstellungsort und Zahlungsort sich in verschiedenen Erdteilen befinden.
-
 3 Hiebei gelten die in einem Lande Europas ausgestellten und in einem
 
 an das Mittelmeer grenzenden Lande zahlbaren Checks, ebenso wie
@@ -23958,13 +23616,13 @@ Art. 1118
 in eine Abrechnungsstelle
 
 Die Einlieferung in eine von der Schweizerischen Nationalbank geleitete Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.
+Art. 1119
 
 5. Widerruf
 a. Im allgemeinen
 
 1 Ein Widerruf des Checks ist erst nach Ablauf der Vorlegungsfrist
 
-Art. 1119
 wirksam.
 2 Wenn der Check nicht widerrufen ist, kann der Bezogene auch nach
 
@@ -24005,10 +23663,14 @@ so kann die Checksumme in der Landeswährung nach dem Werte gezahlt werden, den 
 die Checksumme nach dem Kurs des Vorlegungstages oder nach dem
 Kurs des Zahlungstages in die Landeswährung umgerechnet werden
 soll.
-2 Der Wert der fremden Währung bestimmt sich nach den Handelsgebräuchen des Zahlungsortes. Der Aussteller kann jedoch im Check für
+2 Der Wert der fremden Währung bestimmt sich nach den Handelsge-
+
+bräuchen des Zahlungsortes. Der Aussteller kann jedoch im Check für
 die zu zahlende Summe einen Umrechnungskurs bestimmen.
-3 Die Vorschriften der beiden ersten Absätze finden keine Anwendung,
-wenn der Aussteller die Zahlung in einer bestimmten Währung vorgeschrieben hat (Effektivvermerk).
+3 Die Vorschriften der beiden ersten Absätze finden keine Anwen-
+
+dung, wenn der Aussteller die Zahlung in einer bestimmten Währung
+vorgeschrieben hat (Effektivvermerk).
 4 Lautet der Check auf eine Geldsorte, die im Lande der Ausstellung
 
 dieselbe Bezeichnung, aber einen andern Wert hat als in dem der
@@ -24034,21 +23696,17 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-3 Die
+3 Die Kreuzung ist allgemein, wenn zwischen den beiden Strichen kei-
 
-Kreuzung ist allgemein, wenn zwischen den beiden Strichen
-keine Angabe oder die Bezeichnung «Bankier» oder ein gleichbedeutender Vermerk steht; sie ist eine besondere, wenn der Name eines
+ne Angabe oder die Bezeichnung «Bankier» oder ein gleichbedeutender Vermerk steht; sie ist eine besondere, wenn der Name eines
 Bankiers zwischen die beiden Striche gesetzt ist.
-
 4 Die allgemeine Kreuzung kann in eine besondere, nicht aber die be-
 
 sondere Kreuzung in eine allgemeine umgewandelt werden.
-5 Die
-
-Streichung der Kreuzung oder des Namens des bezeichneten
+5 Die Streichung der Kreuzung oder des Namens des bezeichneten
 Bankiers gilt als nicht erfolgt.
-Art. 1124
 
+Art. 1124
 b. Wirkungen
 
 1 Ein allgemein gekreuzter Check darf vom Bezogenen nur an einen
@@ -24072,13 +23730,13 @@ Einziehung durch Einlieferung in eine Abrechnungsstelle erfolgt ist.
 zuwiderhandelt, haftet für den entstandenen Schaden, jedoch nur bis
 zur Höhe der Checksumme.
 Art. 1125
-2. Verrechnungs- 1 Der Aussteller sowie jeder Inhaber eines Checks kann durch den quer
+2. Verrechnungs- 1 Der Aussteller sowie jeder Inhaber eines Checks kann durch den
 check
-über die Vorderseite gesetzten Vermerk «nur zur Verrechnung» oder
+quer über die Vorderseite gesetzten Vermerk «nur zur Verrechnung»
 a. Im allgemeinen
-durch einen gleichbedeutenden Vermerk untersagen, dass der Check
+oder durch einen gleichbedeutenden Vermerk untersagen, dass der
 
-bar bezahlt wird.
+Check bar bezahlt wird.
 2 Der Bezogene darf in diesem Falle den Check nur im Wege der Gut-
 
 schrift einlösen (Verrechnung, Überweisung, Ausgleichung). Die Gutschrift gilt als Zahlung.
@@ -24232,12 +23890,10 @@ versehen sein; andernfalls gilt jede Ausfertigung als besonderer Check.
 
 IX. Verjährung
 Art. 1134
-1 Die Rückgriffsansprüche des Inhabers gegen
+1 Die Rückgriffsansprüche des Inhabers gegen die Indossanten, den
 
-die Indossanten, den
 Aussteller und die anderen Checkverpflichteten verjähren in sechs
 Monaten vom Ablauf der Vorlegungsfrist.
-
 2 Die
 
 Rückgriffsansprüche eines Verpflichteten gegen einen andern
@@ -24258,7 +23914,6 @@ Art. 1136
 a. Feiertage
 
 1 Die Vorlegung und der Protest eines Checks können nur an einem
-
 Werktage stattfinden.
 2 Fällt der letzte Tag einer Frist, innerhalb derer eine auf den Check
 
@@ -24389,8 +24044,7 @@ Wohnsitzes
 
 380
 
-Der Bereicherungsanspruch gegen den Bezogenen oder den Domiziliaten bestimmt sich nach dem Recht des Landes, in dessen Gebiet
-diese Personen ihren Wohnsitz haben.
+Der Bereicherungsanspruch gegen den Bezogenen oder den Domiziliaten bestimmt sich nach dem Recht des Landes, in dessen Gebiet diese Personen ihren Wohnsitz haben.
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
@@ -24553,10 +24207,9 @@ an Ordre
 bezeichnet sind, aber ausdrücklich an Ordre lauten und im übrigen den
 Erfordernissen des eigenen Wechsels entsprechen, stehen den eigenen
 Wechseln gleich.
-2 Für
+2 Für das Zahlungsversprechen an Ordre gelten jedoch die Bestim-
 
-das Zahlungsversprechen an Ordre gelten jedoch die Bestimmungen über die Ehrenzahlung nicht.
-
+mungen über die Ehrenzahlung nicht.
 3 Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes396
 
 betreffend die Wechselbetreibung finden auf das Zahlungsversprechen
@@ -24669,9 +24322,9 @@ Vierunddreissigster Titel: Anleihensobligationen
 Erster Abschnitt:
 Prospektzwang bei Ausgabe von Anleihensobligationen
 Art. 1156
-1 Anleihensobligationen
+1 Anleihensobligationen dürfen nur auf Grund eines
 
-dürfen nur auf Grund eines Prospektes öffentlich zur Zeichnung aufgelegt oder an der Börse eingeführt werden.
+Prospektes öffentlich zur Zeichnung aufgelegt oder an der Börse eingeführt werden.
 
 2 Die Bestimmungen über den Prospekt bei Ausgabe neuer Aktien fin-
 
@@ -24694,7 +24347,6 @@ Schweiz seinen Wohnsitz oder eine geschäftliche Niederlassung hat,
 mit einheitlichen Anleihensbedingungen unmittelbar oder mittelbar
 durch öffentliche Zeichnung ausgegeben, so bilden die Gläubiger von
 Gesetzes wegen eine Gläubigergemeinschaft.
-
 2 Sind mehrere Anleihen ausgegeben, so bilden die Gläubiger jedes
 
 Anleihens eine besondere Gläubigergemeinschaft.
@@ -24772,9 +24424,9 @@ Art. 1161
 Vertreter des Schuldners und der Gläubiger bestellt worden, so stehen
 ihm die gleichen Befugnisse zu wie dem Pfandhalter nach Grundpfandrecht.
 2 Der Vertreter hat die Rechte der Gläubiger, des Schuldners und des
+
 Eigentümers der Pfandsache mit aller Sorgfalt und Unparteilichkeit zu
 wahren.
-
 Art. 1162
 III. Dahinfallen
 der Vollmacht
@@ -24788,7 +24440,6 @@ Vollmacht eines durch die Anleihensbedingungen bestellten
 Vertreters kann durch einen Beschluss der Gläubigergemeinschaft mit
 Zustimmung des Schuldners jederzeit widerrufen oder abgeändert
 werden.
-
 3 Der Richter kann aus wichtigen Gründen auf Antrag eines Anleihens-
 
 gläubigers oder des Schuldners die Vollmacht als erloschen erklären.
@@ -24827,11 +24478,10 @@ erfüllt sind, die das Gesetz im allgemeinen oder für einzelne Massnahmen vorsi
 
 Obligationenrecht
 
-3 Soweit
+3 Soweit rechtsgültige Beschlüsse der Gläubigerversammlung entge-
 
-rechtsgültige Beschlüsse der Gläubigerversammlung entgegenstehen, können die einzelnen Anleihensgläubiger ihre Rechte nicht
+genstehen, können die einzelnen Anleihensgläubiger ihre Rechte nicht
 mehr selbständig geltend machen.
-
 4 Die Kosten der Einberufung und der Abhaltung der Gläubigerver-
 
 sammlung trägt der Schuldner.
@@ -24840,14 +24490,12 @@ II. Einberufung
 1. Im allgemeinen
 
 1 Die Gläubigerversammlung wird durch den Schuldner einberufen.
-2 Der
+2 Der Schuldner ist verpflichtet, sie binnen 20 Tagen einzuberufen,
 
-Schuldner ist verpflichtet, sie binnen 20 Tagen einzuberufen,
 wenn Anleihensgläubiger, denen zusammen der zwanzigste Teil des
 im Umlauf befindlichen Kapitals zusteht, oder der Anleihensvertreter
 die Einberufung schriftlich und unter Angabe des Zweckes und der
 Gründe verlangen.
-
 3 Entspricht der Schuldner diesem Begehren nicht, so kann der Richter
 
 die Gesuchsteller ermächtigen, von sich aus eine Gläubigerversammlung einzuberufen.
@@ -24903,7 +24551,6 @@ Pfandgläubiger zu.
 
 dem Schuldner an Obligationen zustehendes Pfandrecht oder
 Retentionsrecht schliesst das Stimmrecht ihres Eigentümers nicht aus.
-
 Art. 1168
 2. Vertretung
 einzelner Anleihensgläubiger
@@ -25017,7 +24664,9 @@ a. Im allgemeinen
 
 390
 
-1 Kein Anleihensgläubiger kann durch Gemeinschaftsbeschluss verpflichtet werden, andere als die in Artikel I 170 vorgesehenen Eingriffe in die Gläubigerrechte zu dulden oder Leistungen zu machen,
+1 Kein
+
+Anleihensgläubiger kann durch Gemeinschaftsbeschluss verpflichtet werden, andere als die in Artikel I 170 vorgesehenen Eingriffe in die Gläubigerrechte zu dulden oder Leistungen zu machen,
 die weder in den Anleihensbedingungen vorgesehen noch mit ihm bei
 der Begebung der Obligation vereinbart worden sind.
 
@@ -25039,6 +24688,7 @@ denn, dass jeder etwa ungünstiger behandelte Gläubiger ausdrücklich
 zustimmt.
 
 2 Unter Pfandgläubigern darf die bisherige Rangordnung ohne deren
+
 Zustimmung nicht abgeändert werden. Vorbehalten bleibt Artikel
 1170 Ziffer 7.
 3 Zusicherungen oder Zuwendungen an einzelne Gläubiger, durch die
@@ -25101,11 +24751,10 @@ ist.
 Art. 1178
 c. Weiterzug
 
-1 Wird die Genehmigung erteilt,
+1 Wird die Genehmigung erteilt, so kann sie von jedem Anleihens-
 
-so kann sie von jedem Anleihensgläubiger, der dem Beschluss nicht zugestimmt hat, innerhalb 30 Tagen beim Bundesgericht wegen Gesetzesverletzung oder Unangemessenheit angefochten werden, wobei das für die Rechtspflege in Schuldbetreibungs- und Konkurssachen vorgesehene Verfahren Anwendung
+gläubiger, der dem Beschluss nicht zugestimmt hat, innerhalb 30 Tagen beim Bundesgericht wegen Gesetzesverletzung oder Unangemessenheit angefochten werden, wobei das für die Rechtspflege in Schuldbetreibungs- und Konkurssachen vorgesehene Verfahren Anwendung
 findet.
-
 2 Ebenso kann der Entscheid, mit dem die Genehmigung verweigert
 
 wird, von einem Anleihensgläubiger, der dem Beschluss zugestimmt
@@ -25149,11 +24798,11 @@ Art. 1181
 2. Die übrigen
 Fälle
 
-1 Für Beschlüsse, die weder in die Gläubigerrechte eingreifen noch den
+1 Für Beschlüsse, die weder in die Gläubigerrechte eingreifen noch
 
-Gläubigern Leistungen auferlegen, genügt die absolute Mehrheit der
-vertretenen Stimmen, soweit das Gesetz es nicht anders bestimmt oder
-die Anleihensbedingungen nicht strengere Bestimmungen aufstellen.
+den Gläubigern Leistungen auferlegen, genügt die absolute Mehrheit
+der vertretenen Stimmen, soweit das Gesetz es nicht anders bestimmt
+oder die Anleihensbedingungen nicht strengere Bestimmungen aufstellen.
 2 Diese Mehrheit berechnet sich in allen Fällen nach dem Nennwert
 
 des in der Versammlung vertretenen stimmberechtigten Kapitals.
@@ -25612,9 +25261,9 @@ des XIII. Titels433
 Art. 1
 A. Übergangsrecht
 
-1 Auf
+1 Auf die beim Inkrafttreten
 
-die beim Inkrafttreten des neuen Rechts bereits bestehenden
+des neuen Rechts bereits bestehenden
 Agenturverträge finden die Artikel 418d Absatz 1, 418f Absatz 1, 418k
 Absatz 2, 418o, 418p, 418r und 418s sofort Anwendung.
 
@@ -25640,16 +25289,13 @@ C. Inkrafttreten
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Übergangsbestimmungen zum XX. Titel436
-1 Die
-
-Bestimmungen des neuen Rechts finden Anwendung auf alle
+1 Die Bestimmungen des neuen Rechts finden Anwendung auf alle
 Bürgschaften, die nach dem Inkrafttreten dieses Gesetzes eingegangen
 worden sind.
-
 2 Auf Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes einge-
 
 gangen worden sind, finden die Bestimmungen des neuen Rechts nur
-hinsichtlich der später eintretenden Tatsachen und mit folgenden Einschränkungen Anwendung:
+
 433
 
 Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I
@@ -25665,6 +25311,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
+hinsichtlich der später eintretenden Tatsachen und mit folgenden Einschränkungen Anwendung:
 1.
 
 Nicht anwendbar sind die neuen Artikel 492 Absatz 3, 496 Absatz 2, 497 Absätze 3 und 4, 499, 500, 501 Absatz 4, 507 Absätze 4 und 6, 511 Absatz 1.
@@ -25701,9 +25348,9 @@ bewilligt worden sind.
 Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaften erst mit dem Inkrafttreten des Gesetzes
 zu laufen.
 
-3 Die Vorschriften der Artikel 67–71 des Bundesgesetzes vom 1. Okto-
+3 Die Vorschriften der Artikel 67–71 des Bundesgesetzes vom 1. Ok-
 
-ber 1925437 über das Zollwesen bleiben vorbehalten.
+tober 1925437 über das Zollwesen bleiben vorbehalten.
 4 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Ge-
 
 setzes.
@@ -25775,9 +25422,9 @@ Verhältnisse
 
 Art. 5
 Verhältnisse es erfordern, Bestimmungen zu erlassen, die den Bilanzpflichtigen Abweichungen von den in diesem Gesetz aufgestellten Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.
-2 Wenn
+2 Wenn bei der Aufstellung einer Bilanz ein solcher Bundesratsbe-
 
-bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
+schluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
 
 440
 
@@ -25879,11 +25526,12 @@ Art. 13
 
 G. Gläubigergemeinschaft
 
-H. ...
-
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar
 1918443 betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse444 angewendet worden
 sind, gelten diese Vorschriften auch fernerhin.
+
+H. ...
+
 Art. 14445
 Art. 15
 
@@ -25972,7 +25620,6 @@ I. Im allgemeinen
 Art. 2
 und Kommanditaktiengesellschaften, die im
 Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen gesetzlichen Vorschriften nicht entsprechen, müssen innert fünf Jahren ihre Statuten den neuen Bestimmungen anpassen.
-
 2 Gesellschaften
 
 die ihre Statuten trotz öffentlicher Aufforderung
