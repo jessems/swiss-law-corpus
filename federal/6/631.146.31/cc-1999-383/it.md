@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010801-it-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 28 agosto 2001)
+del 20 settembre 1999 (Stato 18 settembre 2001)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -77,6 +77,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 10 dic. 1999 (RU 2000 209).
 Fondamenti per la riscossione del dazio
 
 4 Hanno diritto a una restituzione gli agricoltori indigeni ingrassatori di volatili che
+
 producono annualmente nella propria azienda almeno 500 kg di volatili (peso vivo)
 nutriti con foraggi importati.
 5 Le domande di restituzione vanno presentate all’Ufficio federale dell’agricoltura.
@@ -151,15 +152,24 @@ per la fabbricazione di
 foraggio per animali
 diversi da quelli da
 redditoa
+Carni e frattaglie commestibili di
 per la fabbricazione di
+animali di volatili della voce 0105,
+foraggio per animali
+congelate
+diversi da quelli da
+redditoa
+Carni e frattaglie commestibili di conigli per la fabbricazione di
+o di lepri o di selvaggina, congelate
 foraggio per animali
 diversi da quelli da
 redditoa
-per la fabbricazione di
+Siero di latte in polvere, demineralizzato per la fabbricazione di
 prodotti alimentari o
 come foraggio di
 complemento per
 animali giovani
+Uova di volatili, in guscio, fresche
 come uova di trasformazione destinate
 all’industria alimentare
 
@@ -179,29 +189,29 @@ Frattaglie commestibili di animali delle
 Cotenna di maiale fresca, refrigerata o
 30 91 congelata
 49 91
+0206.
+Frattaglie commestibili di animali
+41 91 della specie suina, congelate
+49 91
 0207.
-Carni e frattaglie commestibili di
-14 99 animali di volatili della voce 0105,
-27 99 congelate
+14 99
+27 99
 36 99
 0208.
-Carni e frattaglie commestibili di conigli
-10 00 o di lepri o di selvaggina, congelate
+10 00
 90 10
 0404.
-
-Siero di latte in polvere, demineralizzato
 10 00
 
 0407.
-
-Uova di volatili, in guscio, fresche
 00 10
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+—.10
 
 —.10
 
@@ -217,12 +227,13 @@ Sono considerati animali da reddito quelli delle specie equina, bovina, suina, o
 
 Aggiornato dal n. I delle O del DFF del 29 set. 1999 (RU 1999 2706), del 30 nov. 1999
 (RU 1999 3550 ), dal n. II dell’O del DFF del 10 dic. 1999 (RU 2000 209), dal n. I delle
-O del DFF del 19 gen. 2000 (RU 2000 321), del 30 marzo 2000 (RU 2000 1016), del 7
-apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000 (RU
-2000 1752), del 12 set. 2000 (RU 2000 2483), del 29 sett. 2000 (RU 2000 2533), dal n.
-II dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8 gen.
-2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU
-2001 1487), del 29 giu. 2001 (RU 2001 1651) e del 31 lug. 2001 (RU 2001 1974).
+O del DFF del 19 gen. 2000 (RU 2000 321), del 30 marzo 2000 (RU 2000 1016), del
+7 apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000
+(RU 2000 1752), del 12 set. 2000 (RU 2000 2483), del 29 sett. 2000 (RU 2000 2533),
+dal n. II dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8
+gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001
+(RU 2001 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974) e
+del 28 ago. 2001 (RU 2001 2268).
 
 3
 
@@ -486,6 +497,26 @@ per la fabbricazione
 di amido
 per usi tecnici
 
+11. —
+
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
+10.—
+40.—
+20.—
+
 90 29
 1008.
 
@@ -529,20 +560,6 @@ di pellets, di cereali
 
 6
 
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
 per la fabbricazione
 di pasta
 per usi tecnici
@@ -564,15 +581,11 @@ favore
 Fr. / 100 kg
 peso lordo
 
-11. —
-
 10. —
 
 —.60
 40.—
-10.—
-40.—
-20.—
+
 20.—
 40.—
 20.—
@@ -1070,6 +1083,8 @@ Frazioni dell’olio di soia, non modificate per la fabbricazione
 
 1507.
 
+1507/
+
 10
 
 Dazio di
@@ -1088,6 +1103,11 @@ Osservazioni
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 piccoli o in determinate forme per la vendita al minuto, non basta.
+Grassi e oli vegetali, greggi
+
+per la raffinazione e
+
+1.—
 
 631.146.31
 
@@ -1098,13 +1118,6 @@ Voce di tariffa
 Designazione della merce
 
 Impiego
-
-1507/
-1515
-
-Grassi e oli vegetali, greggi
-
-1.—
 
 1507/
 1515
@@ -1120,7 +1133,6 @@ Olio di arachide e sue frazioni, anche
 90 99
 90 98 – semiraffinati
 
-per la raffinazione e
 la fabbricazione di
 maionese, salse per
 insalata e prodotti simili
@@ -1135,14 +1147,7 @@ ai sensi degli art. 114–
 derrate alimentari
 per usi tecnici
 
-per la fabbricazione
-di grassi o di oli
-commestibili
-per la fabbricazione di
-grassi o di oli
-commestibili
-
-139.70
+1515
 
 1508.
 
@@ -1171,6 +1176,13 @@ Olio di palma e sue frazioni, semiraffi90 98 nati, ma non modificati chimicament
 1508.
 .
 
+per la fabbricazione
+di grassi o di oli
+commestibili
+per la fabbricazione di
+grassi o di oli
+commestibili
+
 Dazio di
 favore
 Fr. / 100 kg
@@ -1179,6 +1191,8 @@ peso lordo
 1.—
 
 1.—
+
+139.70
 
 per usi tecnici
 
@@ -1201,6 +1215,11 @@ Osservazioni
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 piccoli o in determinate forme per la vendita al minuto, non basta.
+10 90 – anche raffinati
+
+per usi tecnici
+
+1.—
 
 11
 
@@ -1212,7 +1231,6 @@ Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
-10 90 – anche raffinati
 90 18
 90 19
 90 98
@@ -1253,18 +1271,12 @@ Oli di cocco (olio di copra), di palmisti o
 
 *
 
-1511.
-
 Impiego
-
-per usi tecnici
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-1.—
 
 per la fabbricazione di
 grassi o di oli
@@ -1288,14 +1300,19 @@ per usi tecnici
 
 Osservazioni
 
+1511.
+
 L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
 90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
 1512.
 piccoli o in determinate forme per la vendita al minuto, non basta.
 90 18
 90 19
+19 98 – semiraffinati
 
 12
+
+per la fabbricazione di
 
 631.146.31
 
@@ -1305,7 +1322,6 @@ Voce di tariffa
 
 Designazione della merce
 
-19 98 – semiraffinati
 29 98
 *29 18 Frazioni dell’olio di babassù, non
 *29 19 modificate chimicamente, aventi un
@@ -1359,7 +1375,6 @@ Altri grassi e oli vegetali (compreso
 
 Impiego
 
-per la fabbricazione di
 grassi o di oli
 commestibili
 per la fabbricazione di
@@ -1441,8 +1456,8 @@ Zucchero cristallizzato, allo stato
 1702.
 Glucosio, allo stato solido, chimica30 29 mente puro o no
 30 38
-1904.
 Grani di cereali, frantumati e preparati
+1904.
 *90 99
 2001.
 
@@ -1930,13 +1945,12 @@ Tessuti di lana pettinata o di peli fini
 90 10
 90 90
 5208.
-Tessuti batista, calicò, cambrì mussoli11 00/ na, nansooc, percalle e velo di cotone,
+Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
 19 00 greggi, di peso non eccedente 60 g
 per m2
 5208.
-Batiste, calicot, cambric, mousseline,
-12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
-par m2
+Tessuti batista, calicò, cambrì musso12 00/ lina, nansooc, percalle e velo di cotone,
+19 00 greggi, di un peso tra 60 e 120 g per m2
 5208.
 Tessuti di cotone, greggi o cremati su
 12 00/ greggio, di peso eccedente 120 g per m2
@@ -2029,7 +2043,7 @@ Voce di tariffa
 
 Designazione della merce
 
-Cordura, filati testurizzati, di poliammi31 00 di, aventi un titolo variante tra 180 e
+Cordura, filati testurizzati, di poliam31 00 midi, aventi un titolo variante tra 180 e
 370 dtex
 5402.
 Cordura, filati testurizzati, di poli32 00 ammidi, aventi un titolo di 560 dtex
