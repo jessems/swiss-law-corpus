@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Archivierung
 152.11
 
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 28. Dezember 2000)
+vom 8. September 1999 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981 (Gesetz,
@@ -938,72 +938,72 @@ Artikel 14 Absatz 5 VBGA unterliegt.
 ➾ Die Liste kann vom Eidgenössischen Departement des Innern geändert oder ergänzt werden. Die jeweils aktuellste Liste wird beim Bundesarchiv aufbewahrt
 und ist öffentlich zugänglich. Der nachgeführte Anhang wird jährlich in der
 amtlichen Sammlung veröffentlicht.
+
 Bestandessignatur
 
 Bestandesbezeichnung
 
 E 1002
 
-Bundesrat:
-Notizhefte der Protokollführer
-
-E 1003 (–)
-
-Bundesrat:
-Verhandlungsprotokolle
-
-E 1005 (–)
-
-Bundesrat:
-Geheimprotokolle
-
+E 1010 (B)
+1995/534
+E 1010 (C)
+2001/126
 E 1050.7
-1995/184
-
-Geschäftsprüfungskommissionen der
-Eidg. Räte
-
+1987/184
 E 1050.8
 
-Militärkommissionen der Eidg. Räte15
+Bundesrat:
+Notizhefte der Protokollführer
+Bundesrat:
+Verhandlungsprotokolle
+Bundesrat:
+Geheimprotokolle
+Bundeskanzlei:
+Initiativen
+Bundeskanzlei:
+Referenden
+Geschäftsprüfungskommissionen der
+Eidg. Räte
+Militärkommissionen der Eidg. Räte17
 
 E 1060.1
 1993/119
 
-Parlamentarische
-Untersuchungskommission EJPD
+Parlamentarische Untersuchungskommission EJPD
 
-E 2001 (E)
-
-Abteilung für politische
-Angelegenheiten
+E 1003 (–)
+E 1005 (–)
 
 14
 15
+16
+17
 
 14
 
 Bemerkungen
 
-50 Jahre; gilt nur soweit die entsprechenden Unterlagen in den
-Beständen des VBS der verlängerten Schutzfrist unterstehen.
+Unbegrenzte Schutzfrist; gilt
+nur für Unterschriftenbögen15.
+Unbegrenzte Schutzfrist; gilt
+nur für Unterschriftenbögen16.
 
-50 Jahre; gilt nur für Unterlagen
-aus Mandaten zur Vertretung von
-fremden Interessen (Az. B.24),
-vorbehältlich zwischenstaatlicher
-Vereinbarungen z. B mit Grossbritannien, USA und Japan, die
-eine Verlängerung über 50 Jahre
-hinaus bewirken.
+50 Jahre; gilt nur soweit die
+entsprechenden Unterlagen in
+den Beständen des VBS der
+verlängerten Schutzfrist unterstehen.
 
-Fassung gemäss Ziff. I der V des EDI vom 14. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS
-2000 2942).
-Vorbehältlich Art. 27 Abs. 2 des Geschäftsreglementes des Nationalrates vom
-22. Juni 1990 (SR 171.13) und Art. 20 Abs. 2 des Geschäftsreglements des Ständerates
-vom 24. Sept. 1986 (SR 171.14), d.h. dass die Protokolle der Verhandlungen über
-rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der
-Referendumsfrist oder der Volksabstimmung für wissenschaftliche Untersuchungen und
-für die Rechtsanwendung zur Verfügung stehen.
+Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS
+2001 3187).
+Spezialgesetzliche Grundlage gestützt auf Art. 64 und 72 des BG vom 17. Dez. 1976 über
+die politischen Rechte (SR 161.1)
+Spezialgesetzliche Grundlage gestützt auf Art. 64 und 72 des BG vom 17. Dez. 1976 über
+die politischen Rechte (SR 161.1)
+Vorbehältlich Art. 27 Abs. 2 des Geschäftsreglementes des Nationalrates vom 22. Juni
+1990 (SR 171.13) und Art. 20 Abs. 2 des Geschäftsreglements des Ständerates vom
+24. Sept. 1986 (SR 171.14), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der Volksabstimmung für wissenschaftliche Untersuchungen und für die
+Rechtsanwendung zur Verfügung stehen.
 
 152.11
 
@@ -1015,97 +1015,67 @@ Bestandesbezeichnung
 
 Bemerkungen
 
+E 2001 (E)
+
+Abteilung für politische
+Angelegenheiten
+
 E 2001–02
 
 Abteilung für Fremde Interessen
-
-50 Jahre; vorbehältlich zwischenstaatlicher Vereinbarungen z. B.
-mit Grossbritannien, USA und
-Japan, die eine Verlängerung über
-50 Jahre hinaus bewirken
 
 E 2003-01 (A)
 
 Dienst für Fremde Interessen
 
-50 Jahre; vorbehältlich zwischenstaatlicher Vereinbarungen z. B.
-mit Grossbritannien, USA und
-Japan, die eine Verlängerung über
-50 Jahre hinaus bewirken.
-
 E 2023-01 (A)
 
 Dienst für Fremde Interessen
 
-50 Jahre; vorbehältlich zwischenstaatlicher Vereinbarungen z. B.
-mit Grossbritannien, USA und
-Japan, die eine Verlängerung über
-50 Jahre hinaus bewirken.
-
 E 2200.1ff
-(bzw. A – Z)
+(bzw. A–Z)
 
-Schweizerische diplomatische und kon- 50 Jahre; gilt nur für Unterlagen
-sularische Vertretungen im Ausland
-aus Mandaten zur Vertretung von
-fremden Interessen (ab 1966 unter
-Az. 82), vorbehältlich zwischenstaatlicher Vereinbarungen z. B.
-mit Grossbritannien, USA und
-Japan, die eine Verlängerung über
-50 Jahre hinaus bewirken.
+Schweizerische diplomatische und
+konsularische Vertretungen im
+Ausland
 
 E 3240 (A)
 
 Direktion der Eidg. Bauten
 
-50 Jahre; gilt nur für Unterlagen
-betr. klassifizierte Anlagen. Je
-nach Gebrauchsdauer der Anlage
-wird eine über 50 Jahre hinaus
-verlängerte Schutzfrist verfügt.
-
 E 3240 (B)
 
 Amt für Bundesbauten
 
-50 Jahre; gilt nur für Unterlagen
-betr. klassifizierte Anlagen. Je
-nach Gebrauchsdauer der Anlage
-wird eine über 50 Jahre hinaus
-verlängerte Schutzfrist verfügt.
-
-E 3241 (–)
-1971/158
-
-Direktion der Eidg. Bauten:
-Liegenschaftsverträge
-
-50 Jahre; gilt nur für Unterlagen
-betr. klassifizierte Bauten und
-Anhänge zu den Verträgen. Je
-nach Gebrauchsdauer der Anlage
-wird eine über 50 Jahre hinaus
-verlängerte Schutzfrist verfügt.
-
-E 3242
-
-Direktion der Eidg. Bauten:
-Ingenieurbau (Tiefbau)
-
-50 Jahre; gilt nur für Unterlagen
-betr. klassifizierte Bauten und
-Anhänge zu den Verträgen. Je
-nach Gebrauchsdauer der Anlage
-wird eine über 50 Jahre hinaus
-verlängerte Schutzfrist verfügt.
-
-E 4001 (C)
-bis (E)
-
-Departementssekretariat des Eidg.
-Justiz- und Polizeidepartements
-
-50 Jahre; gilt nur für Staatschutzakten.
+50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung von fremden Interessen
+(Az. B.24), vorbehältlich
+zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan,
+die eine Verlängerung über
+50 Jahre hinaus bewirken.
+50 Jahre; vorbehältlich
+zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan,
+die eine Verlängerung über
+50 Jahre hinaus bewirken.
+50 Jahre; vorbehältlich
+zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan,
+die eine Verlängerung über
+50 Jahre hinaus bewirken.
+50 Jahre; vorbehältlich
+zwischenstaatlicher Vereinbarungen z. B mit Grossbritannien, USA und Japan,
+die eine Verlängerung über
+50 Jahre hinaus bewirken.
+50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung von fremden Interessen
+(ab 1966 unter Az. 82), vorbehältlich zwischenstaatlicher
+Vereinbarungen z. B mit
+Grossbritannien, USA und
+Japan, die eine Verlängerung
+über 50 Jahre hinaus bewirken.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 
 15
 
@@ -1119,111 +1089,83 @@ Bestandesbezeichnung
 
 Bemerkungen
 
-E 4010 (A)
+E 3241 (–)
+1971/158
 
-Generalsekretariat des Eidg. Justiz- und
-Polizeidepartements
+Direktion der Eidg. Bauten: Liegenschaftsverträge
 
+E 3242
+
+Direktion der Eidg. Bauten:
+Ingenieurbau (Tiefbau)
+
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Bauten und Anhänge zu den
+Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Bauten und Anhänge zu den
+Verträgen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Staatsschutzakten.
 50 Jahre; gilt nur für Staatsschutzakten.
 
+E 4001 (C) bis (E)
+
+Departementssekretariat des Eidg.
+Justiz- und Polizeidepartements
+E 4010 (A)
+Generalsekretariat des Eidg. Polizeiund Justizdepartementes
 E 4113 (A)
+Zentralstelle für
 1982/54
-
-Zentralstelle für zivile Kriegsvorbereitung
-
-E 4320 (B)
-und (C)
-
-Bundesanwaltschaft, Polizeidienst
-
-E 4320-01 (C)
-bis
+zivile Kriegsvorbereitung
+E 4320 (B) und (C) Bundesanwaltschaft:
+Polizeidienst
+E 4320-01 (C) bis Bundesanwaltschaft:
 E 4320-07 (C)
-
-Bundesanwaltschaft, Polizeidienst
-
-50 Jahre; gilt nur für Staatsschutzakten
-
+Polizeidienst
 E 4321 (A)
-
 Rechtsdienst der Bundesanwaltschaft
-
-50 Jahre; gilt nur für Staatsschutzakten
-
 E 4322
+E 4323 (A)
+E 4324 (A)
+E 4326 (A)
+E 4327 (A)
+E 4380 (B)
+1990/96
+E 4800.3
+E 4800.4
+E 4800.7
+
+16
 
 Zentralpolizeibüro:
 Sammlungen und Dokumentationen
-
-50 Jahre; gilt nur für Staatsschutzakten
-
-E 4323 (A)
-
-Zentralpolizeibüro: Falschgeld
-
-E 4324 (A)
-
-Zentralpolizeibüro: Betäubungsmittel
-
-E 4326 (A)
-
-Zentralpolizeibüro: Interpol-Dienst
-
-E 4327 (A)
-
-Bundesanwaltschaft: Diverse
-Unterlagen
-
-50 Jahre; gilt nur für Staatsschutzakten
-
-E 4380 (B)
-1990/96
-
+Zentralpolizeibüro:
+Falschgeld
+Zentralpolizeibüro:
+Betäubungsmittel
+Zentralpolizeibüro:
+Interpol-Dienst
+Bundesanwaltschaft:
+Diverse Unterlagen
 Bundesamt für Geistiges Eigentum
+Handakten Bundesanwalt
+Rudolf Gerber
+Handakten Bundesanwalt
+Werner Lüthi
+Bundesanwaltschaft
 
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+
+50 Jahre; gilt nur für Staatsschutzakten.
 50 Jahre; gilt nur für Wiedereinsetzungsgesuche
-
-E 5460 (A) und Bundesamt für Militärflugwesen und
-(B)
-Fliegerabwehr
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des VBS vom 1. Mai
-199016 Art. 15 Abs. 2
-
-E 5460–01
-1998/162
-
-Bundesamt für Militärflugwesen und
-Fliegerabwehr: Elektronische
-Kriegsführung
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
-
-E 5461 (A)
-1992/292
-
-Kommando der Flieger- und Fliegerabwehrtruppen: Führung und Einsatz
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
-
-E 5461 (B)
-1992/293
-
-Kommando der Flieger- und Fliegerab- 50 Jahre; gilt nur für speziell
-wehrtruppen: Führung und Einsatz
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
-
-16
-
-16
-
-SR 510.411
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
+50 Jahre; gilt nur für Staatsschutzakten.
 
 152.11
 
@@ -1233,106 +1175,95 @@ Bestandessignatur
 
 Bestandesbezeichnung
 
-Bemerkungen
+E 5460 (A) und (B) Bundesamt für Militärflugwesen und
+Fliegerabwehr
+
+E 5460–01
+1998/162
+
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Elektronische Kriegsführung
+
+E 5461 (A)
+1992/292
+
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz
+
+E 5461 (B)
+1992/293
+
+Kommando der Flieger- und
+Fliegerabwehrtruppen:
+Führung und Einsatz
 
 E 5462 (A)
 1995/94
 
-Flieger- und Fliegerabwehrnachrichtendienst
+Flieger- und
+Fliegerabwehrnachrichtendienst
 
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
-
-E 5465 (B) und Direktion für Militärflugplätze
-(C)
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
+E 5465 (B) und (C) Direktion für Militärflugplätze
 
 E 5465 (D)
 
 Abteilung für Militärflugplätze
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte Unterlagen gem. Informationsschutzverordnung des EMD vom 1. Mai
-1990 Art. 15 Abs. 2
 
 E 5480 (A)
 
 Abteilung (Waffenchef) für Genie und
 Festungen
 
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
-
 E 5480 (B)
 
 Abteilung für Genie und Festungen
 
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
+18
 
-E 5480 (C)
+Bemerkungen
 
-Bundesamt für Genie und Festungen
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 199018 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung des EMD
+vom 1. Mai 1990 Art. 15
+Abs. 2.
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
-
-E 5481 (-)
-
-Büro für Befestigungsbauten
-
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
-
-E 5485 (A)
-
-Festungsbüro Sargans
-
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
-
-E 5486 (A)
-
-Baubüro Sargans
-
-50 Jahre; je nach Gebrauchsdauer
-der Anlage wird eine über 50 Jahre
-hinaus verlängerte Schutzfrist
-verfügt.
-
-E 5562
-
-Militärische Sicherheitsdienste
-
-E 5563
-
-Stab der Gruppe für Generalstabsdienste:
-Projekt 26
-
-E 5564
-
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab:
-Handakten Peter Regli
-Zentralstelle für Organisationsfragen
-
-E 6501 (–)
-
-50 Jahre; gilt nur für Unterlagen
+SR 510.411
 
 17
 
@@ -1346,51 +1277,80 @@ Bestandesbezeichnung
 
 Bemerkungen
 
+E 5480 (C)
+
+Bundesamt für Genie und Festungen
+
+E 5481 (-)
+
+Büro für Befestigungsbauten
+
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+
+E 5485 (A)
+
+Festungsbüro Sargans
+
+E 5486 (A)
+
+Baubüro Sargans
+
+E 5562
+E 5563
+
+Militärische Sicherheitsdienste
+Stab der Gruppe für
+Generalstabsdienste:
+Projekt 26
+Untergruppe Nachrichtendienst und
+Abwehr im Generalstab
+Zentralstelle für Organisationsfragen
+der Bundesverwaltung:
+Betrieblich-organisatorische Baufragen
+
+E 5564
+E 6501 (–)
 1988/160
-
-der Bundesverwaltung: Betrieblichorganisatorische Baufragen
-
-betr. klassifizierte Anlagen. Je
-nach Gebrauchsdauer der Anlage
-wird eine über 50 Jahre hinaus
-verlängerte Schutzfrist verfügt.
 
 E 8170 (D)
 
 Bundesamt für Wasserwirtschaft
 
-50 Jahre; gilt nur für Az. 33 Staumauern, kriegswirtschaftliche
-Massnahmen.
-
 E 8171
-
-Eidg. Amt für Wasserwirtschaft:
-Flussbau und Talsperren
-
-50 Jahre; gilt nur für Flutwellenberechnungen
-
 E 9500.222
 1993/116
 
+Eidg. Amt für Wasserwirtschaft: Flussbau und Talsperren
 Aktenkommission Kinder der
 Landstrasse
-
-100 Jahre; gilt nur für Einzelfalldossier der betroffenen Personen
 
 E 9500.222
 1993/302
-
-Aktenkommission Kinder der
-Landstrasse
-
-100 Jahre
-
 E 9500.222
 1995/235
 
 Aktenkommission Kinder der
 Landstrasse
-
-100 Jahre
+Aktenkommission Kinder der
+Landstrasse
 
 18
+
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+
+50 Jahre; gilt nur für Unterlagen betr. klassifizierte
+Anlagen. Je nach Gebrauchsdauer der Anlage wird eine
+über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
+50 Jahre; gilt nur für Az. 33
+Staumauern, kriegswirtschaftliche Massnahmen.
+50 Jahre; gilt nur für Flutwellenberechnungen.
+100 Jahre; gilt nur für Einzelfalldossier der betroffenen
+Personen.
+100 Jahre
+100 Jahre
