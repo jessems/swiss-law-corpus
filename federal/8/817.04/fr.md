@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur les objets usuels (OUs)"
 short: "OUs"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20020501-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sur les objets usuels
 817.04
 
 (OUs)
-du 1er mars 1995 (Etat le 30 avril 2002)
+du 1er mars 1995 (Etat le 2 mars 2004)
 
 Le Conseil fédéral suisse,
-vu les articles 37 et 38 de la loi du 9 octobre 1992 sur les denrées alimentaires1;
-vu l’article 29 de la loi du 7 octobre 19832 sur la protection de l’environnement;
-vu l’article 4 de la loi fédérale du 19 mars 19763 sur la sécurité d’installations et
-d’appareils techniques,
+vu les art. 37 et 38 de la loi du 9 octobre 1992 sur les denrées alimentaires1;
+vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement2;
+vu l’art. 4 de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et
+d’appareils techniques3,
 arrête:
 
 Chapitre 1
@@ -51,8 +51,8 @@ Principe
 
 males ou prévisibles de leur emploi.
 2 Le Département fédéral de l’intérieur (DFI) peut arrêter par voie d’ordonnance
-(annexe 1) les exigences en matière d’hygiène et de microbiologie auxquelles doivent satisfaire les objets usuels.
 
+(annexe 1) les exigences en matière d’hygiène et de microbiologie auxquelles doivent satisfaire les objets usuels.
 Art. 3
 
 Information concernant les objets usuels
@@ -101,6 +101,7 @@ Tests de marché
 pour les objets usuels qui ne satisfont pas aux exigences de la présente ordonnance.
 L’autorisation est délivrée après consultation des autorités cantonales compétentes.
 2 L’autorisation fixe les conditions et charges auxquelles doit satisfaire le test de
+
 marché, aux fins d’assurer la protection de la santé. L’autorisation doit être de durée
 limitée et publiée dans la Feuille officielle suisse du commerce.
 
@@ -115,7 +116,8 @@ Art. 5
 Définition
 
 On entend par matériaux et objets, les objets usuels qui, à l’état de produits finis,
-sont destinés à entrer en contact avec les denrées alimentaires. Les matériaux de revêtement des fromages, des produits de charcuterie, des produits à base de viande,
+sont destinés à entrer en contact avec les denrées alimentaires. Les matériaux de
+revêtement des fromages, des produits de charcuterie, des produits à base de viande,
 des fruits qui font corps avec les denrées alimentaires et sont susceptibles d’être consommés avec ces denrées n’entrent pas dans la catégorie des matériaux et objets.
 Art. 6
 
@@ -141,7 +143,7 @@ a.
 une mention indiquant l’usage auquel ils sont destinés (p. ex. la mention
 «convient pour aliments» ou un pictogramme approprié);
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 817.04
@@ -155,19 +157,15 @@ emploi;
 
 c.
 
-le nom ou la raison sociale et l’adresse ou la marque déposée du fabricant,
-de l’importateur ou du vendeur.
+le nom ou la raison sociale et l’adresse ou la marque déposée du fabricant, de
+l’importateur ou du vendeur.
 
-2 Les indications visées à l'al. 1 peuvent figurer sur les emballages, sur une étiquette
-
+2 Les indications visées à l’al. 1 peuvent figurer sur les emballages, sur une étiquette
 ou sur un écriteau se trouvant à proximité immédiate des matériaux et objets;
-l’indication visée à l'al. 1, let. c, ne figurera sur un écriteau que si, pour des raisons
+l’indication visée à l’al. 1, let. c, ne figurera sur un écriteau que si, pour des raisons
 techniques, elle ne peut être apposée directement sur le matériau ou l’objet.
-3 Lorsque les matériaux et objets ne sont pas destinés à être remis à des consomma-
-
-teurs, les indications peuvent être apposées sur les matériaux ou objets, les documents d’accompagnement, l’étiquette ou l’emballage.
-4 On peut renoncer aux indications visées à l'al. 1, let. a, lorsque, de par leur nature,
-
+3 Lorsque les matériaux et objets ne sont pas destinés à être remis à des consommateurs, les indications peuvent être apposées sur les matériaux ou objets, les documents d’accompagnement, l’étiquette ou l’emballage.
+4 On peut renoncer aux indications visées à l’al. 1, let. a, lorsque, de par leur nature,
 les matériaux et objets sont manifestement destinés à entrer en contact avec les denrées alimentaires.
 
 Section 2
@@ -178,11 +176,13 @@ Art. 8
 
 Exigences particulières
 
-1 Les matériaux et objets ne doivent contenir ni plomb, ni cadmium, ni zinc, ou al-
+1 Les matériaux et objets ne doivent contenir ni plomb, ni cadmium, ni zinc, ou
 
-liage de ces métaux. Cette interdiction s’applique également aux matériaux et objets
-couverts d’un revêtement. Les alliages en laiton ne contenant pas de plomb sont autorisés.5
+alliage de ces métaux. Cette interdiction s’applique également aux matériaux et
+objets couverts d’un revêtement. Les alliages en laiton ne contenant pas de plomb
+sont autorisés.5
 2 Les matériaux et objets en étain doivent contenir au moins 90 pour cent masse
+
 d’étain et pas plus de 0,5 pour cent masse de plomb et 0,05 pour cent masse de cadmium (valeurs limites).
 3 Les matériaux et objets en cuivre ou en alliages de cuivre doivent être couverts
 
@@ -190,8 +190,11 @@ d’un revêtement durable. Sont exceptés les objets pour lesquels l’expérie
 bière ou d’eau-de-vie, conduites d’eau, robinetterie).
 4 Les matériaux et objets qui sont destinés à l’obtention de jus de fruits ou de légu-
 
-mes ne doivent pas céder aux jus plus de 10 mg d’aluminium par litre (valeur de tolérance).
-5 Les appareils en métal (tels que conduites, siphons, robinets) pour le débit de boissons contenant des acides, telles que le vin et la bière, ne doivent pas être composés
+mes ne doivent pas céder aux jus plus de 10 mg d’aluminium par litre (valeur de
+tolérance).
+5 Les appareils en métal (tels que conduites, siphons, robinets) pour le débit de bois-
+
+sons contenant des acides, telles que le vin et la bière, ne doivent pas être composés
 de nickel ni être recouverts d’une couche de nickel.
 
 5
@@ -215,9 +218,11 @@ métal galvanisé n’est autorisée que lorsque ces parties entrent en contact 
 denrées alimentaires sèches non acides. Les conduites d’eau potable peuvent être
 galvanisées.6
 2 L’étain employé pour la soudure ou l’étamage doit contenir au moins 97 pour cent
+
 masse d’étain et au plus 0,5 pour cent masse de plomb (valeur limite). Est excepté
 l’étain utilisé pour la soudure des boîtes de conserve.
 3 Lorsque les matériaux et objets sont couverts d’une couche d’étain, de nickel, de
+
 chrome, d’argent, d’or ou de tout autre métal, le revêtement doit être constamment
 en bon état.
 
@@ -242,7 +247,6 @@ composés de deux ou plusieurs couches dont chacune est constituée exclusivemen
 d’adhésifs ou par tout autre moyen.
 
 2 Les matières plastiques sont des polymères macromoléculaires obtenus à partir de
-
 monomères ou autres substances de départ ou par modification chimique de macromolécules naturelles. N’entrent pas dans la catégorie des matières plastiques:
 
 6
@@ -272,7 +276,7 @@ les revêtements obtenus à partir de:
 que les cires microcristallines,
 2. mélanges de cires énumérées au chiffre 1 entre elles ou avec des matières plastiques.
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 
 817.04
@@ -288,8 +292,8 @@ Exigences particulières
 blit des listes où sont mentionnées les substances admises et fixe des valeurs limites
 de migration ainsi que les exigences particulières auxquelles elles doivent satisfaire.
 2 L’office peut, sur demande motivée, autoriser d’autres substances. L’autorisation
-doit être de durée limitée et publiée dans la Feuille officielle suisse du commerce.
 
+doit être de durée limitée et publiée dans la Feuille officielle suisse du commerce.
 Art. 12
 
 Revêtements et vernis en matière plastique
@@ -329,6 +333,7 @@ Exigences particulières
 blit des listes où sont mentionnées les substances admises et fixe des valeurs limites
 de migration, ainsi que les exigences particulières auxquelles elles doivent satisfaire.
 2 L’office peut, sur demande motivée, autoriser d’autres substances. L’autorisation
+
 doit être de durée limitée et publiée dans la Feuille officielle suisse du commerce.
 
 7
@@ -366,9 +371,9 @@ a.
 objets non remplissables et objets remplissables dont la profondeur interne
 est inférieure ou égale à 25 mm:
 – plomb
-0,8 mg/dm2,
+0.8 mg/dm2
 – cadmium
-0,07 mg/dm2;
+0.07 mg/dm2
 
 b.
 
@@ -412,11 +417,15 @@ Matériaux et objets en papier ou en carton
 
 Art. 18
 1 Les matériaux et objets en papier ou en carton doivent être de qualité telle qu’ils
+
 n’attachent pas aux denrées alimentaires emballées.
-2 Les vieux papiers ne doivent pas être utilisés pour emballer des aliments avec lesquels ils entrent en contact direct, à l’exception des œufs et des fruits et légumes qui
+2 Les vieux papiers ne doivent pas être utilisés pour emballer des aliments avec les-
+
+quels ils entrent en contact direct, à l’exception des œufs et des fruits et légumes qui
 ne libèrent pas de jus. Ne sont pas considérés comme vieux papiers les déchets ou
 rebuts de fabrication neufs.
-3 L’office peut autoriser des dérogations en ce qui concerne l'al. 2. L’autorisation
+3 L’office peut autoriser des dérogations en ce qui concerne l’al. 2. L’autorisation
+
 doit être publiée dans la Feuille officielle suisse du commerce.
 
 Section 7
@@ -459,8 +468,8 @@ e.
 
 le cuivre et les alliages de cuivre.
 
-Non publiée au RO; peut être obtenue auprès de l’OFCL, division des publications,
-3003 Berne.
+Actuellement «9e édition». Non publiée au RO; peut être obtenue auprès de l’OFCL,
+Diffusion des publications, 3003 Berne.
 
 7
 
@@ -480,15 +489,16 @@ Définition
 
 1 Les cosmétiques sont des substances ou des préparations qui, conformément à leur
 
-destination, entrent en contact avec les diverses parties superficielles du corps humain (épiderme, système pileux et capillaire, ongles, lèvres et organes génitaux externes) ou avec les dents et les muqueuses buccales. Ces produits visent exclusivement ou principalement à les protéger, maintenir en bon état, nettoyer, parfumer ou
+destination, entrent en contact avec les diverses parties superficielles du corps
+humain (épiderme, système pileux et capillaire, ongles, lèvres et organes génitaux
+externes) ou avec les dents et les muqueuses buccales. Ces produits visent exclusivement ou principalement à les protéger, maintenir en bon état, nettoyer, parfumer ou
 désodoriser ou à en modifier l’aspect.
-2 Les cosmétiques ont une action locale sur le peau saine et ses organes, sur les mu-
+2 Les cosmétiques ont une action locale sur le peau saine et ses organes, sur les
 
-queuses buccales, sur les organes génitaux externes ou sur les dents. Les substances
-qu’ils contiennent ne doivent pas exercer d’action interne en se résorbant.
+muqueuses buccales, sur les organes génitaux externes ou sur les dents. Les substances qu’ils contiennent ne doivent pas exercer d’action interne en se résorbant.
 3 Sont notamment réputés cosmétiques les produits cités à l’annexe 2 de la présente
-ordonnance.
 
+ordonnance.
 Art. 22
 
 Substances admises
@@ -497,9 +507,9 @@ Substances admises
 
 outre il peut fixer des critères de pureté auxquels les cosmétiques doivent satisfaire.
 2
+
 L’office peut, sur demande motivée, autoriser d’autres substances. L’autorisation
 est de durée limitée et doit être publiée dans la Feuille officielle suisse du commerce.12
-
 Art. 22a13
 
 Emballage des cosmétiques
@@ -508,28 +518,35 @@ L’emballage utilisé pour les cosmétiques ne peut céder des substances à ce
 qu’en quantités techniquement inévitables et ne présentant pas de danger pour la
 santé. De plus, ces substances ne doivent pas entraîner une modification de la composition du cosmétique ni de ses propriétés organoleptiques.
 
-12
-13
-
-8
-
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-
-817.04
-
-Objets usuels
-
 Section 2
 
 Information concernant les cosmétiques
 
 Art. 23
-1 Sur l’emballage des cosmétiques doivent figurer, au moment de la remise au consommateur, les indications suivantes:14
+1 Sur l’emballage des cosmétiques doivent figurer, au moment de la remise au con-
+
+sommateur, les indications suivantes:14
+
+12
+13
+14
+
+8
+
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
+Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
+
+817.04
+
+Objets usuels
 
 a.
 
-la composition, dans l’ordre pondéral décroissant, conformément à une nomenclature usuelle (p. ex. INCI, INN); les ingrédients en concentration inférieure à 1 pour cent peuvent être mentionnés dans le désordre après ceux
+la composition, dans l’ordre pondéral décroissant, conformément à une
+nomenclature usuelle (p. ex. INCI, INN); les ingrédients en concentration
+inférieure à 1 pour cent peuvent être mentionnés dans le désordre après ceux
 dont la concentration est supérieure à 1 pour cent;
 
 b.
@@ -544,8 +561,7 @@ de l’importateur ou du vendeur, établis en Suisse ou de toute autre personne
 
 d.
 
-la date (mois, année) jusqu’à laquelle le cosmétique garde ses qualités spécifiques dans de bonnes conditions de conservation (date de durabilité minimale); il est permis de renoncer à indiquer la date, lorsque la durabilité
-minimale dépasse 30 mois;
+la date (mois, année) jusqu’à laquelle le cosmétique garde ses qualités spécifiques dans de bonnes conditions de conservation (date de durabilité minimale); il est permis de renoncer à indiquer la date, lorsque la durabilité minimale dépasse 30 mois;
 
 e.
 
@@ -562,28 +578,21 @@ le cas échéant, les précautions particulières d’emploi; ces indications do
 figurer dans les trois langues officielles et se détacher nettement du reste du
 texte.
 
-2 Lorsque les indications visées à l'al. 1, let. a et g, ne peuvent être apposées sur
+2 Lorsque les indications visées à l’al. 1, let. a et g, ne peuvent être apposées sur
 
 l’emballage pour des raisons d’ordre pratique, elles devront figurer sur une notice
 jointe ou à tout autre endroit accessible au consommateur avant l’achat du produit.
-3 L’emballage des échantillons ne doit pas obligatoirement porter les indications visées à l'al. 1, let. a.
-4 Dans la liste des ingrédients (composition) visée à l'al. 1, let. a, les compositions
+3 L’emballage des échantillons ne doit pas obligatoirement porter les indications
+
+visées à l’al. 1, let. a.
+4 Dans la liste des ingrédients (composition) visée à l’al. 1, let. a, les compositions
+
 parfumantes et aromatiques peuvent figurer sous la dénomination «parfum» ou
 «arôme».
 
-14
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
-
-9
-
-817.04
-
-Police des denrées alimentaires et de divers objets usuels
-
 Chapitre 4
-Objets entrant en contact avec les muqueuses, la peau ou le système pileux et capillaire
+Objets entrant en contact avec les muqueuses, la peau ou le système
+pileux et capillaire
 Art. 24
 
 Exigences générales
@@ -592,10 +601,20 @@ Exigences générales
 
 sont mis en contact avec la peau, le système pileux et capillaire ou les muqueuses
 buccales ou les organes génitaux externes (vêtements, bijoux, perruques, brosses à
-dents, cure-dents, fils dentaires, couverts, langes, etc.) ne doivent pas céder de
-substances en quantités pouvant présenter un danger pour la santé.
+dents, cure-dents, fils dentaires, couverts, langes, etc.) ne doivent pas céder de substances en quantités pouvant présenter un danger pour la santé.
 2 ...15
-3 Il est permis d’ajouter aux objets visés à l'al. 1 des substances aromatisantes, par-
+
+15
+
+Abrogé par le ch. I de l'O du 27 mars 2002 (RO 2002 669).
+
+9
+
+817.04
+
+Police des denrées alimentaires et de divers objets usuels
+
+3 Il est permis d’ajouter aux objets visés à l’al. 1 des substances aromatisantes, par-
 
 fumantes ou désodorisantes. L’adjonction de substances conférant des effets pharmacologiques aux produits, telles la nicotine ou des désinfectants, est interdite.16
 Art. 2517
@@ -606,9 +625,8 @@ Objets contenant du nickel
 
 contact direct avec la peau (p. ex. bagues, boucles d’oreilles, boucles de ceinture,
 rivets de pantalon ou montures de lunettes) ne doivent pas céder plus de 0,5 µg de
-nickel par cm2 et par semaine (valeur limite). Si ces objets sont munis d’un
-revêtement, ce dernier doit être de qualité telle que la valeur limite ne soit pas
-dépassée pendant une période d’utilisation normale du produit d’au moins deux ans.
+nickel par cm2 et par semaine (valeur limite). Si ces objets sont munis d’un revêtement, ce dernier doit être de qualité telle que la valeur limite ne soit pas dépassée
+pendant une période d’utilisation normale du produit d’au moins deux ans.
 2 Les assemblages de tiges introduites dans les oreilles percées ou dans d’autres par-
 
 ties percées du corps humain et portées durant l’épithélisation de la blessure provoquée par la perforation ne doivent pas contenir plus 0,05 % masse de nickel (valeur
@@ -626,28 +644,13 @@ déguisements;
 
 b.
 
-les objets en matière textile qui sont destinés à l’aménagement et au revêtement des locaux d’habitation (linge de lit, nappes, tissus d’ameublement, tapis, rideaux, voilages, etc.).
+les objets en matière textile qui sont destinés à l’aménagement et au revêtement des locaux d’habitation (linge de lit, nappes, tissus d’ameublement,
+tapis, rideaux, voilages, etc.).
 
 2 Le DFI arrête par voie d’ordonnance (annexe 1) les exigences auxquelles doivent
 
-satisfaire les objets visés à l'al. 1, détermine les critères d’inflammabilité et de com-
-
-15
-16
-17
-
-10
-
-Abrogé par le ch. I de l'O du 27 mars 2002 (RO 2002 669).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
-Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
-
-817.04
-
-Objets usuels
-
-bustibilité et édicte des prescriptions sur les inscriptions devant figurer sur ces objets.
+satisfaire les objets visés à l'al. 1, détermine les critères d’inflammabilité et de combustibilité et édicte des prescriptions sur les inscriptions devant figurer sur ces
+objets.
 Art. 26a18
 
 Colorants azoïques
@@ -655,6 +658,22 @@ Colorants azoïques
 Les objets usuels visés à l’annexe 3, liste A, ne doivent pas contenir de colorants
 azoïques pouvant libérer, par réduction d’un ou de plusieurs groupements azoïques,
 les amines aromatiques énumérées à l’annexe 3, liste B, en concentrations supérieures à 30 mg par kilogramme d’article fini (valeur limite).
+
+16
+17
+18
+
+10
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
+
+817.04
+
+Objets usuels
 
 Chapitre 5
 ...19
@@ -697,36 +716,38 @@ b.
 0,1 mg de substances N-nitrosifiables par kg des parties en élastomères ou
 en caoutchouc.
 
-2 La teneur en zinc des objets visés à l'al. 1 ne doit pas dépasser 0,5 pour cent masse
-
-(valeur limite).
+2 La teneur en zinc des objets visés à l'al. 1 ne doit pas dépasser 0,5 % masse (valeur
+limite).
 3 Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une
 
 inscription mettant en garde contre les lésions dentaires causées par l’absorption
+permanente (succion permanente) de boissons sucrées ou acidulées. L’inscription
+doit figurer dans les trois langues officielles.22
+4 Les sucettes de puériculture («lolettes»), les tétines de biberon, les anneaux de
 
-18
+dentition, les jouets en matière plastique destinés à être mis à la bouche ou susceptibles de l’être ne doivent pas contenir plus de 0,1 % masse d’ester d’acide phtalique
+(valeur limite).23
+
 19
 20
 21
+22
+23
 
+Abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 669).
+Abrogé par le ch. I de l’O du 27 mars 2002 (RO 2002 669).
+Introduite par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
-Abrogée par le ch. I de l'O du 27 mars 2002 (RO 2002 669).
-Abrogé par le ch. I de l'O du 27 mars 2002 (RO 2002 669).
-Introduite par le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
+Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
+(RO 2002 669). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
 
 11
 
 817.04
 
 Police des denrées alimentaires et de divers objets usuels
-
-permanente (succion permanente) de boissons sucrées ou acidulées. L’inscription
-doit figurer dans les trois langues officielles.22
-4 Les sucettes de puériculture («lolettes»), les tétines de biberon, les anneaux de
-dentition, les jouets en matière plastique destinés à être mis à la bouche ou susceptibles de l’être ne doivent pas contenir plus de 0,1 % masse d’ester d’acide phtalique
-(valeur limite).23
 
 Chapitre 624
 Couleurs pour la peinture, matériel de dessin et de peinture
@@ -735,17 +756,20 @@ Art. 29
 Champ d’application
 
 Les dispositions du présent chapitre s’appliquent au matériel de peinture et de dessin, tels que crayons graphite et crayons de couleur, stylos à fibre et stylos à bille,
-peinture à l’eau, craies à peindre (craie à la cire, à l’huile, au plâtre) et gommes à effacer.25 Elles ne s’appliquent pas aux encres, à l’encre de Chine, aux vernis correcteurs, aux colles et aux diluants.
+peinture à l’eau, craies à peindre (craie à la cire, à l’huile, au plâtre) et gommes à
+effacer.25 Elles ne s’appliquent pas aux encres, à l’encre de Chine, aux vernis correcteurs, aux colles et aux diluants.
 Art. 30
 
 Exigences particulières
 
-1 Pour la fabrication des objets visés à l’article 29, on ne doit pas utiliser de substan-
+1 Pour la fabrication des objets visés à l’art. 29, on ne doit pas utiliser de substances
 
-ces (colorants, pigments, solvants, plastifiants, matières de charge ou agents de conservation) en quantité ou d’une manière pouvant présenter un danger pour la santé.
-La dose létale aiguë par voie orale (art. 4, 4e al., de l’O du 19 sept. 198326 sur les
-toxiques) de la formule totale ne doit pas être inférieure à 200 mg par kg.
-2 L’addition d’un arôme d’un parfum n’est admise que pour masquer des odeurs gênantes. Il n’est pas permis d’utiliser à cette fin des arômes rappelant une denrée alimentaire, un arôme de pomme, par exemple.
+(colorants, pigments, solvants, plastifiants, matières de charge ou agents de conservation) en quantité ou d’une manière pouvant présenter un danger pour la santé. La
+dose létale aiguë par voie orale (art. 4, al. 4, de l’O du 19 sept. 1983 sur les toxiques26) de la formule totale ne doit pas être inférieure à 2000 mg par kg.27
+2 L’addition d’un arôme d’un parfum n’est admise que pour masquer des odeurs
+
+gênantes. Il n’est pas permis d’utiliser à cette fin des arômes rappelant une denrée
+alimentaire, un arôme de pomme, par exemple.
 3 Les mentions telles que «non toxiques» ou «exempt de toxique» ne sont pas admi-
 
 ses.
@@ -755,50 +779,87 @@ Revêtements de couleurs pour la peinture et pour le matériel de dessin et de p
 
 Les revêtements des crayons graphite, crayons de couleur, stylos à fibre, stylos à
 bille, stylos à feutre, pinceaux et objets semblables doivent être résistants à la salive;
+au cours d’un test standard de migration, ils peuvent céder les quantités maximales
+suivantes de substances toxiques (valeurs limites):28
 
-22
-23
 24
 25
 26
+27
+28
 
 12
 
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
-Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+–
+
+antimoine
+
+60 mg/kg de revêtement
+
+–
+
+arsenic
+
+25 mg/kg de revêtement
+
+–
+
+baryum
+
+1000 mg/kg de revêtement
+
+–
+
+plomb
+
+90 mg/kg de revêtement
+
+–
+
+cadmium
+
+75 mg/kg de revêtement
+
+–
+
+chrome
+
+60 mg/kg de revêtement
+
+–
+
+mercure
+
+60 mg/kg de revêtement
+
 Anciennement section 2 du chap. 5.
 Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
 RS 813.01
+Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 1111).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
 
 817.04
 
 Objets usuels
 
-au cours d’un test standard de migration, ils peuvent céder les quantités maximales
-suivantes de substances toxiques (valeurs limites):27
-– antimoine
-60 mg/kg de revêtement
-– arsenic
-25 mg/kg de revêtement
-– baryum
-1000 mg/kg de revêtement
-– plomb
-90 mg/kg de revêtement
-– cadmium
-75 mg/kg de revêtement
-– chrome
-60 mg/kg de revêtement
-– mercure
-60 mg/kg de revêtement
-– somme des amines aromatiques, dosée comme
+–
+
+somme des amines aromatiques, dosée comme
+aniline, à l’exclusion de celles désignées
+ci-après
+
 100 mg/kg de revêtement
-aniline, à l’exclusion de celles désignées ci-après
-– somme de benzidine, amino-2 naphtalène, ami10 mg/kg de revêtement.
-no-4 biphényle et autres amines ayant une action
-biologique similaire
+
+–
+
+somme de benzidine, amino-2 naphtalène,
+amino-4 biphényle et autres amines ayant une
+action biologique similaire
+
+10 mg/kg de revêtement
+
 Art. 32
 
 Peintures à l’eau
@@ -806,38 +867,78 @@ Peintures à l’eau
 Au cours d’un test standard de migration, les peintures à l’eau peuvent céder les
 quantités maximales suivantes (valeurs limites) de substances toxiques rapportées au
 poids de l’échantillon non traité (le cas échéant, avant l’extraction de la graisse, de
-l’huile ou d’autres substances semblables):28
-– antimoine
+l’huile ou d’autres substances semblables):29
+–
+
+antimoine
+
 60 mg/kg
-– arsenic
+
+–
+
+arsenic
+
 25 mg/kg
-– baryum
+
+–
+
+baryum
+
 1000 mg/kg
-– plomb
+
+–
+
+plomb
+
 90 mg/kg
-– cadmium
+
+–
+
+cadmium
+
 75 mg/kg
-– chrome
+
+–
+
+chrome
+
 60 mg/kg
-– mercure
+
+–
+
+mercure
+
 60 mg/kg
-– somme des amines aromatiques, dosée comme aniline, à l’ex50 mg/kg
-clusion de celles désignées ci-après
-– somme de benzidine, amino-2 naphtalène, amino-4 biphényle
-5 mg/kg.
-et autres amines ayant une action biologique analogue
-Art. 3329
+
+–
+
+somme des amines aromatiques, dosée comme
+aniline, à l’exclusion de celles désignées
+ci-après
+
+50 mg/kg
+
+–
+
+somme de benzidine, amino-2 naphtalène,
+amino-4 biphényle et autres amines ayant une
+action biologique similaire
+
+5 mg/kg
+
+Art. 3330
 
 Mines, craies
 
 Les mines de crayons graphite, de crayons de couleur et de crayons plastiques, les
 craies, les encres de stylos à bille, les liquides pour stylos à fibre et autres objets
+semblables ne doivent pas céder plus de substances toxiques solubles que les quantités maximales indiquées à l’art. 32, rapportées au poids de l’échantillon non traité
+(le cas échéant, avant l’extraction de la graisse, de l’huile ou d’autres substances
+semblables).
 
-27
-28
 29
+30
 
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 144).
 Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 669).
@@ -848,25 +949,21 @@ Nouvelle teneur selon le ch. I de l'O du 27 mars 2002, en vigueur depuis le 1er 
 
 Police des denrées alimentaires et de divers objets usuels
 
-semblables ne doivent pas céder plus de substances toxiques solubles que les quantités maximales indiquées à l’art. 32, rapportées au poids de l’échantillon non traité
-(le cas échéant, avant l’extraction de la graisse, de l’huile ou d’autres substances
-semblables).
-
-Chapitre 730 Autres objets usuels
+Chapitre 731 Autres objets usuels
 Art. 34
 
 Générateurs d’aérosols
 
-1 Les générateurs d’aérosols sont constitués par un récipient non réutilisable en mé-
+1 Les générateurs d’aérosols sont constitués par un récipient non réutilisable en
 
-tal, en verre ou en plastique contenant un gaz comprimé, liquéfié ou dissous sous
+métal, en verre ou en plastique contenant un gaz comprimé, liquéfié ou dissous sous
 pression, avec ou sans liquide, pâte ou poudre. Ils sont pourvus d’un dispositif de
 prélèvement permettant la sortie du contenu sous forme de gaz ou sous forme de
 particules solides ou liquides en suspension dans un gaz ou sous forme de mousse,
 de pâte ou de poudre, ou à l’état liquide. Ils peuvent être composés d’un ou de plusieurs compartiments.
-2 Le DFI arrête par voie d’ordonnance (annexe 1) les prescriptions relatives à la na-
+2 Le DFI arrête par voie d’ordonnance (annexe 1) les prescriptions relatives à la
 
-ture des récipients, aux gaz propulseurs, à l’étiquetage, aux précautions d’emploi à
+nature des récipients, aux gaz propulseurs, à l’étiquetage, aux précautions d’emploi à
 prendre pour prévenir tout risque pour la santé et tout accident ainsi que celles relatives au contrôle officiel et à l’auto-contrôle.
 Art. 35
 
@@ -879,13 +976,13 @@ Art. 36
 Allumettes
 
 1 Il est interdit de remettre au consommateur des allumettes au phosphore blanc.
-2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes portant la raison sociale du fabricant ou sa marque déposée.
-3 Les
+2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes por-
 
-emballages entrant en contact direct avec les allumettes (boîtes, pochettes
+tant la raison sociale du fabricant ou sa marque déposée.
+3 Les emballages entrant en contact direct avec les allumettes (boîtes, pochettes
+
 d’allumettes à détacher, etc.) doivent être constitués en une matière résistante garantissant au consommateur une protection efficace. Les prescriptions de l’annexe 1 de
-l’ordonnance du 5 novembre 198631 sur le transport public sont réservées.
-
+l’ordonnance du 5 novembre 198632 sur le transport public sont réservées.
 Art. 37
 
 Attrapes
@@ -895,17 +992,10 @@ Attrapes
 ces en quantités telles qu’elles présentent un danger pour la santé. Est notamment
 interdit l’emploi de:
 
-30
 31
+32
 
 14
-
-Anciennement chap. 6.
-RS 742.401
-
-817.04
-
-Objets usuels
 
 a.
 
@@ -919,6 +1009,13 @@ c.
 
 poudre de racine de l’ellébore vert (Helleborus viridis) et de l’ellébore noir
 (Helleborus niger);
+
+Anciennement chap. 6.
+RS 742.401
+
+817.04
+
+Objets usuels
 
 d.
 
@@ -942,11 +1039,12 @@ esters volatils de l’acide bromacétique: bromacétate de méthyle, bromacéta
 d’éthyle, bromacétate de propyle, bromacétate de butyle.
 
 2 Sont interdits les objets dont on peut s’attendre, en raison de leur forme, de leur
+
 odeur, de leur aspect, etc., qu’ils soient confondus avec des denrées alimentaires par
 les consommateurs, notamment par les enfants, et par conséquent sucés ou avalés,
 présentant ainsi un risque pour la santé.
 
-Chapitre 832 Régime de la déclaration
+Chapitre 833 Régime de la déclaration
 Art. 38
 Les cantons sont tenus de déclarer à l’office les cas de contestations concernant des
 objets usuels, lorsque:
@@ -958,7 +1056,7 @@ b.
 
 les objets usuels contestés ont été remis à un nombre indéterminé de consommateurs et que la population de plusieurs cantons est menacée.
 
-Chapitre 933 Dispositions finales
+Chapitre 934 Dispositions finales
 Art. 39
 
 Disposition transitoire
@@ -967,11 +1065,21 @@ Disposition transitoire
 
 formément aux anciennes dispositions jusqu’au 30 juin 1997. Ils peuvent être remis
 aux consommateurs jusqu’au 30 juin 1998.
-2 En dérogation de l'al. 1, les dispositions transitoires arrêtées par le DFI sont applicables aux teneurs maximales des objets usuels en micro-organismes (art. 2, al. 2),
-fixées par le DFI.
+2 En dérogation de l'al. 1, les dispositions transitoires arrêtées par le DFI sont appli-
 
-32
+cables aux teneurs maximales des objets usuels en micro-organismes (art. 2, al. 2),
+fixées par le DFI.
+3 Les autorisations de durée non limitée qui ont été délivrées selon l’ancien droit
+
+doivent être renouvelées jusqu’au 30 juin 1998. Passé ce délai, les autorisations non
+renouvelées seront considérées comme nulles.
+Art. 40
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 1995.
 33
+34
 
 Anciennement chap. 7.
 Anciennement chap. 8.
@@ -982,88 +1090,89 @@ Anciennement chap. 8.
 
 Police des denrées alimentaires et de divers objets usuels
 
-3 Les autorisations de durée non limitée qui ont été délivrées selon l’ancien droit
-
-doivent être renouvelées jusqu’au 30 juin 1998. Passé ce délai, les autorisations non
-renouvelées seront considérées comme nulles.
-Art. 40
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 1995.
-
-Disposition finale de la modification du 19 décembre 199734
+Disposition finale de la modification du 19 décembre 199735
 Les objets usuels peuvent être remis aux consommateurs conformément au droit en
-vigueur (version du 1er mars 199535) jusqu’au 31 décembre 1999.
+vigueur (version du 1er mars 199536) jusqu’au 31 décembre 1999.
 
-Dispositions finales de la modification du 27 mars 200236
+Dispositions finales de la modification du 27 mars 200237
 1 Les objets usuels peuvent encore être fabriqués, emballés, étiquetés, importés et
+
 remis au consommateur selon l’ancien droit jusqu’au 30 avril 2004.
 2 Aucun délai transitoire n’est applicable à l’art. 28, al. 4.
 
-34
+Dispositions finales de la modification du 15 décembre 200338
+Les tissus fabriqués à base de fibres recyclées dont la teinture préalable est susceptible de libérer des amines aromatiques peuvent encore être remis aux consommateurs
+jusqu’au 31 décembre 2004, pour autant que la teneur en amines aromatiques ne
+dépasse pas 70 mg par kilogramme de tissu (valeur limite).
+
 35
 36
+37
+38
 
 16
 
 RO 1998 144
 RO 1995 1643
 RO 2002 669
+RO 2004 1111
 
 Objets usuels
 
 817.04
-
 Annexe 1
 
-Liste des ordonnances du département édictées dans la présente
+Liste des ordonnances du DFI édictées dans la présente
 ordonnance en vertu des dispositions de délégation de
 compétences
-a.
 
-Ad art. 2, al. 2:
-ordonnance sur les exigences en matière d’hygiène et de microbiologie relatives aux denrées alimentaires, aux objets usuels, aux locaux, aux installations et au personnel37
-
-b.
-
-Ad art. 11, al. 1:
-ordonnance sur les matériaux et objets en matière plastique38
-
-c.
-
-Ad art. 15, al. 1:
-ordonnance sur les pellicules de cellulose régénérée39
-
-d.
-
-Ad art. 22:
-ordonnance sur les cosmétiques40
-
-e.
-
-Ad art. 26, al. 2:
-ordonnance sur la combustibilité des produits textiles41
-
-f.
-
-Ad art. 27, al. 3:
-ordonnance sur la sécurité des jouets42
-
-g.
-
-Ad art. 34, al. 2:
-ordonnance sur les générateurs d’aérosols43
-
-37
-38
 39
+
 40
 41
 42
 43
+44
+45
 
-RS 817.051
+a.
+
+Ad art. 2, al. 2:
+ordonnance sur les exigences en matière d’hygiène et de microbiologie relatives aux denrées alimentaires, aux objets usuels, aux locaux, aux installations et au personnel39
+
+b.
+
+Ad art. 11, al. 1:
+ordonnance sur les matériaux et objets en matière plastique40
+
+c.
+
+Ad art. 15, al. 1:
+ordonnance sur les pellicules de cellulose régénérée41
+
+d.
+
+Ad art. 22:
+ordonnance sur les cosmétiques42
+
+e.
+
+Ad art. 26, al. 2:
+ordonnance sur la combustibilité des produits textiles43
+
+f.
+
+Ad art. 27, al. 3:
+ordonnance sur la sécurité des jouets44
+
+g.
+
+Ad art. 34, al. 2:
+ordonnance sur les générateurs d’aérosols45
+
+RS 817.051. Actuellement «O sur les exigences d’ordre hygiénique et microbiologique
+concernant les denrées alimentaires, les objets usuels, les locaux, les installations et le
+personnel».
 RS 817.041.1
 RS 817.041.5
 RS 817.042.1
@@ -1077,12 +1186,12 @@ RS 817.045.1
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 244
+Annexe 246
 (art. 21, al. 3)
 
 Classification indicative des cosmétiques, par catégorie
 
-44
+46
 
 18
 
@@ -1196,11 +1305,11 @@ Produits répulsifs pour les insectes
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 345
+Annexe 347
 (art. 26a)
 
 A. Objets usuels qui ne doivent contenir aucun des colorants azoïques
-visés à l’art. 26a:
+visés à l’art. 26a
 Les textiles et les articles de cuir susceptibles d’entrer en contact direct et prolongé
 avec le corps humain, tels que:
 a.
@@ -1218,7 +1327,7 @@ cuir;
 
 d.
 
-tapis (sauf tapis d’Orient noués à la main).
+fils et tissus destinés à être remis aux consommateurs.
 
 B. Liste des amines aromatiques visées à l’art. 26a
 Numéro
@@ -1253,8 +1362,6 @@ Substances
 97-56-3
 
 612-042-00-2
-612-022-00-3
-611-006-00-3
 
 202-199-1
 202-441-6
@@ -1271,14 +1378,39 @@ Substances
 615-05-4
 101-77-9
 
-6121-051-00-1
+10
+
+biphényl-4-ylamine
+4-aminobiphényl
+xenylamine
+benzidine
+4-chlor-o-toluidine
+2-naphtylamine
+o-aminoazotoluène
+4-amino-2’,3-diméthylazobenzène
+4-o-tolylazo-o-toluidine
+5-nitro-o-toluidine
+4-chloraniline
+4-méthoxy-m-phénylènediamine
+4,4’-méthylènedianiline
+4,4’-diaminodiphénylméthane
+3,3’-dichlorobenzidine
+3,3’-dichlorobiphényl4,4’-ylèndiamine
+3,3’-diméthoxybenzidine
+o-dianisidine
+3,3’-diméthylbenzidine
+4,4’-bi-o-toluidine
+4,4’-méthylèndi-o-toluidine
+
+612-022-00-3
+611-006-00-3
+
+612-051-00-1
 
 202-765-8
 203-401-0
 210-406-1
 202-974-4
-
-10
 
 91-94-1
 
@@ -1310,32 +1442,14 @@ Substances
 
 212-658-8
 
-Biphényl-4-ylamine
-4-aminobiphényl
-xenylamine
-Benzidine
-4-chlor-o-toluidine
-2-naphtylamine
-o-aminoazotoluène
-4-amino-2’,3-diméthylazobenzène4-o-tolylazo-o-toluidine
-5-nitro-o-toluidine
-4-chloraniline
-4-méthoxy-m-phénylènediamine
-4,4’-méthylènedianiline
-4,4’-diaminodiphénylméthane
-3,3’-dichlorobenzidine3,3’-dichlorobiphényl-4,4’ylèndiamine
-3,3’-diméthoxybenzidine
-o-dianisidine
-3,3’-diméthylbenzidine
-4,4’-bi-o-toluidine
-4,4’-méthylèndi-o-toluidine
-
-45
+47
 
 20
 
-Nouvelle teneur selon le ch. II de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 669).
+612-137-00-9
+
+Nouvelle teneur selon le ch. II de l'O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 1111).
 
 817.04
 
@@ -1347,10 +1461,35 @@ d’ordre
 Numéro
 CAS
 
+Numéro index
+
+Numéro
+CE
+
+Substances
+
 14
-15
 
 120-71-8
+
+204-419-1
+
+6-méthoxy-m-toluidine
+p-crésidine
+4,4’-méthylène-bis-(2-chloroaniline)
+2,2’-dichloro-4,4’-méthylènedianiline
+4,4’-oxydianiline
+4,4’-thiodianiline
+o-toluidine
+2-aminotoluène
+4-méthyl-m-phénylènediamine
+2,4,5-triméthylaniline
+o-anisidine
+2-méthoxyaniline
+4-aminoazobenzène
+
+15
+
 101-14-4
 
 16
@@ -1369,16 +1508,23 @@ CAS
 137-17-7
 90-04-0
 
-Numéro index
+612-099-00-3
+612-035-00-4
 
-Numéro
-CE
+202-453-1
+205-282-0
+201-963-12
 
-Substances
+22
+
+60-09-3
+
+611-008-00-4
+
+200-453-6
 
 612-078-00-9
 
-204-419-1
 202-918-9
 
 612-091-00-X
@@ -1386,24 +1532,6 @@ Substances
 202-977-0
 205-307-9
 202-429-0
-
-6-méthoxy-m-toluidinep-crésidine
-4,4’-méthylène-bis-(2-chloro-aniline) 2,2’-dichloro-4,4’-méthylènedianiline
-4,4’-oxydianiline
-4,4’-thiodianiline
-o-toluidine
-2-aminotoluène
-4-méthyl-m-phénylènediamine
-2,4,5-triméthylaniline
-o-anisidine
-2-méthoxyaniline
-
-612-099-00-3
-612-0354-00-4
-
-202-453-1
-205-282-0
-201-963-12
 
 21
 
