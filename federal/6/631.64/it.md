@@ -4,8 +4,8 @@ sr: "631.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/257"
 title: "Ordinanza del 9 maggio 2003 sull'elaborazione dei dati personali nell'Amministrazione federale delle dogane (Ordinanza sull'elaborazione dei dati AFD)"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/257/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-257-20030701-it-pdf-a.pdf"
+version: "2004-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/257/20040127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-257-20040127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ nell’Amministrazione federale delle dogane
 631.64
 
 (Ordinanza sull’elaborazione dei dati AFD)
-del 9 maggio 2003 (Stato 24 giugno 2003)
+del 9 maggio 2003 (Stato 27 gennaio 2004)
 
 Il Consiglio federale svizzero,
-visto l’articolo 141a capoverso 3 della legge federale del 1° ottobre 19251 sulle dogane (LD),
+visto l’articolo 141a capoverso 3 della legge federale del 1° ottobre 19251 sulle
+dogane (LD),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -36,6 +37,7 @@ pure al perseguimento e al giudizio di casi penali.
 
 sistema d’informazione s’intende ogni raccolta di dati personali in forma
 elettronica o altra forma.
+
 3 Sono fatte salve le disposizioni su:
 
 a.
@@ -44,8 +46,7 @@ i sistemi d’informazione particolari dell’AFD;
 
 b.
 
-i sistemi d’informazione di altri organi federali che vengono utilizzati in
-comune con l’AFD.
+i sistemi d’informazione di altri organi federali che vengono utilizzati in comune con l’AFD.
 
 Art. 2
 
@@ -105,8 +106,8 @@ c.
 l’allegato C contiene i sistemi d’informazione di cui è competente il rispettivo ufficio doganale o il rispettivo posto guardie di confine.
 
 3 Sono reputati dati personali e indirizzo (cifra 3 degli allegati) in particolare, e per
-quanto necessario:
 
+quanto necessario:
 a.
 
 trattandosi di persone fisiche: cognome, nome/i, nome da celibe/nubile,
@@ -126,14 +127,13 @@ Art. 3
 
 Competenza e responsabilità
 
-1 Secondo lo scopo dell’elaborazione, la responsabilità dei singoli sistemi d’infor-
+1 Secondo lo scopo dell’elaborazione, la responsabilità dei singoli sistemi d’informa-
 
-mazione spetta alla DGD, alle direzioni di circondario, ai comandi guardie di confine o ai singoli uffici doganali e posti guardie di confine. Se diversi uffici dell’AFD
-gestiscono dei sistemi d’informazione aventi lo stesso scopo di elaborazione, essi
-vengono coordinati dall’ufficio di servizio gerarchicamente più elevato.
+zione spetta alla DGD, alle direzioni di circondario, ai comandi guardie di confine o
+ai singoli uffici doganali e posti guardie di confine. Se diversi uffici dell’AFD gestiscono dei sistemi d’informazione aventi lo stesso scopo di elaborazione, essi vengono coordinati dall’ufficio di servizio gerarchicamente più elevato.
 2 L’ufficio dell’AFD competente nel singolo caso assume la responsabilità per i dati
-da esso elaborati e per il loro contenuto.
 
+da esso elaborati e per il loro contenuto.
 Art. 4
 
 Organizzazione
@@ -142,7 +142,9 @@ Organizzazione
 
 applicazioni autonome oppure sulla piattaforma della burotica da parte dell’Ufficio
 federale dell’informatica e della telecomunicazione (UFIT) che ne è responsabile.
-2 Se gli stessi dati sono trattati da diversi uffici dell’AFD, i rispettivi sistemi d’informazione possono essere interconnessi, sempre che ciò sia necessario ai fini di un
+2 Se gli stessi dati sono trattati da diversi uffici dell’AFD, i rispettivi sistemi d’infor-
+
+mazione possono essere interconnessi, sempre che ciò sia necessario ai fini di un
 trattamento efficiente dei dati.
 
 2
@@ -169,9 +171,9 @@ Comunicazione di dati
 
 altre autorità svizzere nonché a terzi, se la legge prevede a tal riguardo un obbligo
 d’informazione.
-2 La comunicazione di dati su richiamo ha luogo solo se è espressamente prevista
+2 La comunicazione di dati su richiamo ha luogo solo se è espressamente prevista nel
 
-nel rispettivo allegato.
+rispettivo allegato.
 Art. 7
 
 Diritti delle persone interessate
@@ -179,9 +181,9 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare i diritti d’informazione, di rettifica-
 
 zione e di cancellazione si fondano sulla legge federale del 19 giungo 19922 concernenti la protezione dei dati e le sue disposizioni d’esecuzione.
-2 I dati errati e quelli non conformi alla presente ordinanza devono essere rettificati
+2 I dati errati e quelli non conformi alla presente ordinanza devono essere rettificati o
 
-o cancellati d’ufficio.
+cancellati d’ufficio.
 Art. 8
 
 Custodia e cancellazione dei dati
@@ -214,7 +216,7 @@ nanza del 14 giugno 19934 sulla protezione dei dati e gli articoli 14 e 15 dell�
 RS 235.1
 RS 152.1
 RS 235.11
-RS 172.010.58
+[RU 2000 1227. RU 2003 3687 all. n. I 1]. Vedi ora l'O del 26 set. 2003 (RS 172.010.58).
 
 3
 
@@ -223,14 +225,17 @@ RS 172.010.58
 Ordinamento generale
 
 2 I dati, i programmi e le rispettive documentazioni devono essere protetti contro
+
 qualsiasi trattamento illecito, nonché contro la distruzione e il furto. Essi devono
 poter essere ristabiliti.
 3 D’intesa con l’UFIT, l’ufficio competente dell’AFD fissa l’accesso ai vari sistemi
-d’informazione per ogni utente con profili e parole d’ordine individuali, di modo
-che una persona possa utilizzare i sistemi d’informazione solo nell’ambito delle
-proprie competenze. In via straordinaria sono ammesse delle parole d’ordine comuni.
-4 D’intesa con l’UFIT, la DGD rilascia delle prescrizioni sui provvedimenti organizzativi e tecnici atti a garantire la sicurezza dei dati e provvede affinché l’elaborazione dei dati venga protocollata automaticamente.
 
+d’informazione per ogni utente con profili e parole d’ordine individuali, di modo che
+una persona possa utilizzare i sistemi d’informazione solo nell’ambito delle proprie
+competenze. In via straordinaria sono ammesse delle parole d’ordine comuni.
+4 D’intesa con l’UFIT, la DGD rilascia delle prescrizioni sui provvedimenti organiz-
+
+zativi e tecnici atti a garantire la sicurezza dei dati e provvede affinché l’elaborazione dei dati venga protocollata automaticamente.
 Art. 11
 
 Statistica
@@ -239,8 +244,8 @@ Statistica
 
 interni e per la pianificazione interna. I risultati devono essere distrutti dopo l’uso.
 2 I dati necessari a fini statistici o quelli pubblicati non devono permettere di trarre
-delle conclusioni sulle persone interessate.
 
+delle conclusioni sulle persone interessate.
 Art. 12
 
 Valutazione dell’offerta Intranet e Internet dell’AFD
@@ -267,29 +272,20 @@ Disposizioni transitorie
 
 I sistemi d’informazione esistenti che non sono conformi alla presente ordinanza
 devono essere adattati alle disposizioni della stessa entro il 30 aprile 2005.
-
-6
-
-4
-
-RS 313.041. La modificazione qui appresso é stata inserita nell'O menzionata.
-
-Elaborazione dei dati AFD
-
 Art. 15
-
-631.64
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2003.
+6
 
-5
+4
+
+RS 313.041. La modificazione qui appresso é stata inserita nell’O menzionata.
+
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 1
 
 Autorizzazione straordinaria per i voli transfrontalieri
@@ -332,8 +328,6 @@ La sezione Esercizio della DGD gestisce il sistema d’informazione.
 
 7
 
-6
-
 1.
 
 Le collaboratrici e i collaboratori competenti della sezione Esercizio hanno
@@ -348,9 +342,11 @@ nella procedura di richiamo – ai dati che rientrano nei campi di loro competen
 
 RS 631.254.1
 
+5
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 2
 
@@ -378,6 +374,8 @@ L’Ufficio centrale per il controllo dei metalli preziosi gestisce il sistema d
 
 8
 
+6
+
 1.
 
 Le collaboratrici e i collaboratori competenti della sezione Esercizio hanno
@@ -390,12 +388,9 @@ della sezione Servizio inquirente delle direzioni di circondario hanno accesso a
 
 RS 941.31
 
-7
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 3
 
 Banca dati dei servizi d’accettazione TTPCP
@@ -410,7 +405,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 
 le generalità del personale nonché gli indirizzi dei servizi d’accettazione
 TTPCP e dei servizi d’accettazione che si occupano esclusivamente della
-sostituzione dei dischi;
+sostituzione del parabrezza;10
 
 2.
 
@@ -424,20 +419,22 @@ Le collaboratrici e i collaboratori competenti della divisione TTPCP hanno acces
 ai dati e possono trattarli.
 
 9
-
-8
+10
 
 RS 641.811
+RU 2004 625
 
-Elaborazione dei dati AFD
+7
 
 631.64
+
+Ordinamento generale
 
 Allegato A 4
 
 Ordinazioni degli apparecchi di rilevazione TTPCP
 1. Base legale
-Articolo 5 della legge del 19 dicembre 199710 sul traffico pesante.
+Articolo 5 della legge del 19 dicembre 199711 sul traffico pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla registrazione delle ordinazioni nonché alla fornitura degli apparecchi di rilevazione TTPCP.
@@ -465,22 +462,22 @@ La sezione Materiale e stampati della DGD gestisce il sistema d’informazione.
 Le collaboratrici e i collaboratori competenti della sezione Materiale e stampati
 hanno accesso ai dati e possono trattarli.
 
-10
+11
+
+8
 
 RS 641.81
 
-9
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 5
 
 Applicazione del sistema informatico TTPCP (SI TTPCP)
 1. Base legale
-Articolo 11 della legge del 19 dicembre 199711 sul traffico pesante;
-Articolo 15 dell’ordinanza del 6 marzo 200012 sul traffico pesante.
+Articolo 11 della legge del 19 dicembre 199712 sul traffico pesante;
+Articolo 15 dell’ordinanza del 6 marzo 200013 sul traffico pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla riscossione della TTPCP.
@@ -502,10 +499,8 @@ i dati concernenti il mezzo di pagamento della tassa.
 La divisione TTPCP della DGD gestisce il sistema d’informazione.
 5. Accesso e trattamento
 
-11
 12
-
-10
+13
 
 1.
 
@@ -520,9 +515,11 @@ guardie di confine hanno accesso ai dati nella procedura di richiamo.
 RS 641.81
 RS 641.811
 
-Elaborazione dei dati AFD
+9
 
 631.64
+
+Ordinamento generale
 
 Allegato A 6
 
@@ -550,14 +547,17 @@ Il Comando centrale del Corpo guardie di confine, i comandi guardie di confine d
 circondari e i posti guardie di confine possono gestire ciascuno un sistema
 d’informazione.
 5. Accesso e trattamento
+
+10
+
 1.
 
 I collaboratori competenti del comando centrale del Corpo delle guardie di
 confine hanno:
 a. accesso ai dati del loro sistema d’informazione e possono trattarli;
 b. accesso, nella procedura di richiamo, ai dati dei sistemi d’informazione
-dei comandi guardie di confine dei circondari e di tutti i posti guardie
-di confine.
+dei comandi guardie di confine dei circondari e di tutti i posti guardie di
+confine.
 
 2.
 
@@ -574,17 +574,15 @@ a. accesso ai dati del loro sistema d’informazione e li possono trattare;
 b. accesso, nella procedura di richiamo, ai dati dei sistemi d’informazione
 del comando centrale del Corpo guardie di confine, dei comandi guardie di confine dei circondari e di tutti gli altri posti guardie di confine.
 
-11
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 7
 
 Confische in correlazione con gli stupefacenti (mod. 30.60)
 1. Base legale
-Legge del 3 ottobre 195113 sugli stupefacenti.
+Legge del 3 ottobre 195114 sugli stupefacenti.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione dei giornali relativi alle confische in correlazione con gli stupefacenti
@@ -602,8 +600,7 @@ il genere e la quantità degli stupefacenti accertati (genere, forma, ecc.);
 
 3.
 
-il mezzo di trasporto (vettore, marca, tipo, immatricolazione, detentore)
-nonché indicazioni supplementari (noleggiato, rubato, ecc.);
+il mezzo di trasporto (vettore, marca, tipo, immatricolazione, detentore) nonché indicazioni supplementari (noleggiato, rubato, ecc.);
 
 4.
 
@@ -635,17 +632,20 @@ i sospetti;
 Il Comando centrale del Corpo delle guardie di confine, il comando guardie di
 confine dei circondari doganali e i posti guardie di confine possono gestire un sistema d’informazione.
 
-13
-
-12
+14
 
 RS 812.121
 
-Elaborazione dei dati AFD
+11
 
 631.64
 
+Ordinamento generale
+
 5. Accesso e trattamento
+
+12
+
 1.
 
 Le collaboratrici e i collaboratori competenti del servizio specialistico
@@ -654,27 +654,24 @@ di collegamento AFD/UFP hanno accesso ai dati e possono trattarli.
 
 2.
 
-Le collaboratrici e i collaboratori competenti del comando guardie di confine dei circondari doganali hanno accesso ai dati nella procedura di richiamo
-e possono trattarli.
+Le collaboratrici e i collaboratori competenti del comando guardie di confine
+dei circondari doganali hanno accesso ai dati nella procedura di richiamo e
+possono trattarli.
 
-13
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 8
 
 Gestione dei contingenti
 1. Base legale
-Decreto del 9 ottobre 198114 sulle preferenze tariffali;
-Ordinanza dell’8 marzo 200215 sul libero scambio.
+Decreto del 9 ottobre 198115 sulle preferenze tariffali;
+Ordinanza dell’8 marzo 200216 sul libero scambio.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione dei contingenti.
 3. Contenuto
-Il sistema d’informazione (uno per ogni merce contingentata) può contenere i
-seguenti dati:
+Il sistema d’informazione (uno per ogni merce contingentata) può contenere i seguenti dati:
 1.
 
 i dati personali e l’indirizzo degli importatori ai quali sono stati attribuiti i
@@ -690,10 +687,8 @@ escluso il campo del tabacco, che viene gestito dalla sezione Imposizione del ta
 La sezione Procedure doganali della DGD può autorizzare determinati uffici doganali a gestire dei propri sistemi d’informazione per singoli contingenti.
 5. Accesso e trattamento
 
-14
 15
-
-14
+16
 
 1.
 
@@ -711,9 +706,13 @@ sezione Imposizione del tabacco e della birra hanno accesso ai dati e possono tr
 RS 632.91
 RS 632.421.0
 
-Elaborazione dei dati AFD
+13
 
 631.64
+
+14
+
+Ordinamento generale
 
 3.
 
@@ -725,14 +724,11 @@ della sezione Procedure doganali.
 
 4.
 
-Le collaboratrici e i collaboratori competenti della sezione Servizio inquirente delle direzioni di circondario hanno accesso ai dati nella procedura di
-richiamo.
-
-15
+Le collaboratrici e i collaboratori competenti della sezione Servizio inquirente delle direzioni di circondario hanno accesso ai dati nella procedura di richiamo.
 
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 9
 
@@ -742,29 +738,27 @@ degli indirizzi delle ditte e dei loro dipendenti che applicano
 determinati sistemi di sdoganamento
 1. Base legale
 Articoli 6, 7, 36, 41, 57 e 72a LD;
-Ordinanza del 3 febbraio 199916 concernente lo sdoganamento mediante trasmissione elettronica di dati;
-Ordinanza del 13 gennaio 199317 concernente la procedura doganale applicabile agli
+Ordinanza del 3 febbraio 199917 concernente lo sdoganamento mediante trasmissione elettronica di dati;
+Ordinanza del 13 gennaio 199318 concernente la procedura doganale applicabile agli
 speditori e ai destinatari autorizzati;
-Ordinanza del 17 maggio 199518 concernente la procedura doganale applicabile ai
+Ordinanza del 17 maggio 199519 concernente la procedura doganale applicabile ai
 depositi doganali;
-Ordinanza del 2 febbraio 197219 concernente lo sdoganamento degli invii postali;
-Ordinanza del 9 maggio 199020 sulle semplificazioni nelle operazioni doganali;
-Convenzione del 20 maggio 198721 relativa a un regime comune di transito;
-Articolo 22 del protocollo numero 3 del 19 dicembre 199622 relativo alla definizione
+Ordinanza del 2 febbraio 197220 concernente lo sdoganamento degli invii postali;
+Ordinanza del 9 maggio 199021 sulle semplificazioni nelle operazioni doganali;
+Convenzione del 20 maggio 198722 relativa a un regime comune di transito;
+Articolo 22 del protocollo numero 3 del 19 dicembre 199623 relativo alla definizione
 della nozione di «prodotti originari» e ai «metodi di cooperazione amministrativa».
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione dei contingenti, in particolare alla:
 
-16
 17
 18
 19
 20
 21
 22
-
-16
+23
 
 1.
 
@@ -792,9 +786,11 @@ RS 631.281
 RS 0.631.242.04
 RS 0.632.401.3
 
-Elaborazione dei dati AFD
+15
 
 631.64
+
+Ordinamento generale
 
 5.
 
@@ -855,23 +851,23 @@ essere autorizzato l’accesso ai dati nella procedura di richiamo.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-17
+16
 
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 10
 
 Proprietà intellettuale; lista dei richiedenti l’intervento
 dell’amministrazione delle dogane
 1. Base legale
-Articolo 76 segg. della legge del 9 ottobre 199223 sul diritto d’autore;
-Articolo 71 segg. della legge del 28 agosto 199224 sulla protezione dei
-marchi;
-Articolo 46 segg. della legge del 5 ottobre 200125 sul design.
+Articolo 76 segg. della legge del 9 ottobre 199224 sul diritto d’autore;
+Articolo 71 segg. della legge del 28 agosto 199225 sulla protezione dei marchi;
+Articolo 46 segg. della legge del 5 ottobre 200126 sul design.
 2. Obiettivo
-Il sistema d’informazione funge da ufficio di contatto quando gli uffici doganali accertano invii sospetti.
+Il sistema d’informazione funge da ufficio di contatto quando gli uffici doganali
+accertano invii sospetti.
 3. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
@@ -910,11 +906,9 @@ la durata di validità della proposta.
 Il sistema d’informazione è gestito dalla DGD, sezione Procedure doganali.
 5. Accesso e trattamento
 
-23
 24
 25
-
-18
+26
 
 1.
 
@@ -923,27 +917,28 @@ sezione Procedure doganali.
 
 2.
 
-Le collaboratrici e i collaboratori competenti dell’amministrazione delle
-dogane hanno accesso ai dati nella procedura di richiamo.
+Le collaboratrici e i collaboratori competenti dell’amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo.
 
 RS 231.1
 RS 232.11
 RS 232.12
 
-Elaborazione dei dati AFD
+17
 
 631.64
+
+Ordinamento generale
 
 Allegato A 11
 
 Prove dello sdoganamento per l’immatricolazione di aeromobili
 (mod. 15.15)
 1. Base legale
-Articolo 105 della legge federale del 21 dicembre 194826 sulla navigazione aerea
+Articolo 105 della legge federale del 21 dicembre 194827 sulla navigazione aerea
 (LNA);
-Articoli 11 e 20 dell’ordinanza del 14 novembre 197327 sulla navigazione aerea
+Articoli 11 e 20 dell’ordinanza del 14 novembre 197328 sulla navigazione aerea
 (ONA);
-Articoli 48–53 dell’ordinanza doganale del 7 luglio 195028 sulla navigazione aerea.
+Articoli 48–53 dell’ordinanza doganale del 7 luglio 195029 sulla navigazione aerea.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 al controllo dello sdoganamento e dell’immatricolazione degli aeromobili.
@@ -951,26 +946,27 @@ al controllo dello sdoganamento e dell’immatricolazione degli aeromobili.
 Il sistema d’informazione può contenere i seguenti dati:
 1.
 
-le indicazioni delle prove dello sdoganamento per l’immatricolazione di
-aeromobili (mod. 15.15);
+le indicazioni delle prove dello sdoganamento per l’immatricolazione di aeromobili (mod. 15.15);
 
 2.
 
-il contrassegno d’immatricolazione, la data e la firma (Ufficio federale dell'aviazione civile).
+il contrassegno d’immatricolazione, la data e la firma (Ufficio federale dell’aviazione civile).
 
 4. Competenza e organizzazione
 Il sistema d’informazione è gestito dalla sezione Veicoli e tasse sul traffico stradale
 della DGD.
 5. Accesso e trattamento
 
-26
 27
 28
+29
+
+18
 
 1.
 
-Le collaboratrici e i collaboratori competenti della sezione Veicoli e tasse
-sul traffico stradale hanno accesso ai dati e possono trattarli.
+Le collaboratrici e i collaboratori competenti della sezione Veicoli e tasse sul
+traffico stradale hanno accesso ai dati e possono trattarli.
 
 2.
 
@@ -981,19 +977,16 @@ RS 748.0
 RS 748.01
 RS 631.254.1
 
-19
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 12
 
 Controllo dello sdoganamento di aeromobili svizzeri ed esteri
 1. Base legale
-Articolo 105 della legge federale del 21 dicembre 194829 sulla navigazione aerea
+Articolo 105 della legge federale del 21 dicembre 194830 sulla navigazione aerea
 (LNA);
-Articoli 48–53 dell’ordinanza doganale del 7 luglio 195030 sulla navigazione aerea.
+Articoli 48–53 dell’ordinanza doganale del 7 luglio 195031 sulla navigazione aerea.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 al controllo dello sdoganamento di aeromobili svizzeri ed esteri.
@@ -1001,9 +994,9 @@ al controllo dello sdoganamento di aeromobili svizzeri ed esteri.
 Il sistema d’informazione può contenere i seguenti dati:
 1.
 
-le indicazioni della prova dello sdoganamento per l’immatricolazione di
-aeromobili con il genere di aeromobile, il fabbricante, il tipo d’aeromobile,
-il numero di serie, il contrassegno d’immatricolazione, il numero di quietanza doganale/IVA e il bollo dell’ufficio doganale d’entrata;
+le indicazioni della prova dello sdoganamento per l’immatricolazione di aeromobili con il genere di aeromobile, il fabbricante, il tipo d’aeromobile, il
+numero di serie, il contrassegno d’immatricolazione, il numero di quietanza
+doganale/IVA e il bollo dell’ufficio doganale d’entrata;
 
 2.
 
@@ -1014,15 +1007,13 @@ Il sistema d’informazione è gestito dalla sezione Veicoli e tasse sul traffic
 della DGD.
 5. Accesso e trattamento
 
-29
 30
-
-20
+31
 
 1.
 
-Le collaboratrici e i collaboratori competenti della sezione Veicoli e tasse
-sul traffico stradale hanno accesso ai dati e possono trattarli.
+Le collaboratrici e i collaboratori competenti della sezione Veicoli e tasse sul
+traffico stradale hanno accesso ai dati e possono trattarli.
 
 2.
 
@@ -1032,9 +1023,11 @@ degli uffici doganali hanno accesso ai dati nella procedura di richiamo.
 RS 748.0
 RS 631.254.1
 
-Elaborazione dei dati AFD
+19
 
 631.64
+
+Ordinamento generale
 
 Allegato A 13
 
@@ -1042,8 +1035,8 @@ Titolari di autorizzazioni doganali per l’impiego temporaneo
 in esenzione da tributi e per l’ammissione di autoveicoli
 per uso privato (mod. 15.30 e 15.40)
 1. Base legale
-Ordinanza del 19 luglio 196031 concernente lo sdoganamento intermedio di veicoli
-stradali in concomitanza con l’articolo 122 dell’ordinanza del 27 ottobre 197632
+Ordinanza del 19 luglio 196032 concernente lo sdoganamento intermedio di veicoli
+stradali in concomitanza con l’articolo 122 dell’ordinanza del 27 ottobre 197633
 sull’ammissione alla circolazione di persone e veicoli (OAC)
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1059,24 +1052,23 @@ stradale.
 I dati possono essere consultati e elaborati dai collaboratori competenti della sezione
 Veicoli e tasse sul traffico stradale.
 
-31
 32
+33
+
+20
 
 RS 631.252.4
 RS 741.51
 
-21
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 14
 
 Ditte concessionarie che operano nel traffico di linea
 con autobus
 1. Base legale
-Articoli 3 e 7 dell’ordinanza del 6 marzo 200033 concernente una tassa sul traffico
+Articoli 3 e 7 dell’ordinanza del 6 marzo 200034 concernente una tassa sul traffico
 pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1106,15 +1098,15 @@ stradale.
 I collaboratori competenti della sezione Veicoli e tasse sul traffico stradale hanno
 accesso ai dati e possono consultarli.
 
-33
-
-22
+34
 
 RS 641.811
 
+21
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 15
 
@@ -1122,7 +1114,7 @@ Richiedenti di restituzioni della tassa forfetaria sul traffico
 pesante (TFTP) per le corse all’estero, le corse nel TCNA
 e i trasporti di legname
 1. Base legale
-Articolo 8 segg. e 33 dell’ordinanza del 6 marzo 200034 sul traffico pesante.
+Articolo 8 segg. e 33 dell’ordinanza del 6 marzo 200035 sul traffico pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 al disbrigo e al controllo delle domande di restituzione.
@@ -1147,23 +1139,22 @@ stradale.
 I collaboratori competenti della sezione Veicoli e tasse sul traffico stradale hanno
 accesso ai dati e possono trattarli.
 
-34
+35
+
+22
 
 RS 641.811
 
-23
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 16
 
 Prova dello sdoganamento per l’ammissione di natanti
 (mod. 15.10)
 1. Base legale
-Articolo 60 della legge federale del 3 ottobre 197535 sulla navigazione interna;
-Articoli 96 e 164 dell’ordinanza dell’8 novembre 197836 sulla navigazione nelle
+Articolo 60 della legge federale del 3 ottobre 197536 sulla navigazione interna;
+Articoli 96 e 164 dell’ordinanza dell’8 novembre 197837 sulla navigazione nelle
 acque svizzere.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1186,30 +1177,29 @@ stradale.
 I collaboratori competenti della sezione Veicoli e tasse sul traffico stradale hanno
 accesso ai dati e possono trattarli.
 
-35
 36
-
-24
+37
 
 RS 747.201
 RS 747.201.1
 
-Elaborazione dei dati AFD
+23
 
 631.64
+
+Ordinamento generale
 
 Allegato A 17
 
 Titolari di autorizzazioni doganali per l’impiego temporaneo
 in esenzione da tributi di un natante (mod. 15.32)
 1. Base legale
-Articolo 60 dell’ordinanza del 1° novembre 194037 sul trattamento doganale degli
+Articolo 60 dell’ordinanza del 1° novembre 194038 sul trattamento doganale degli
 invii per via d’acqua in concomitanza con gli articoli 95 e 164 dell’ordinanza
-dell’8 novembre 197838 sulla navigazione nelle acque svizzere.
+dell’8 novembre 197839 sulla navigazione nelle acque svizzere.
 2. Obiettivo
-Il servizio d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a
-LD, al controllo del trattamento doganale e dell’immatricolazione dei natanti non
-sdoganati né assoggettati all’imposta.
+Il servizio d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
+al controllo del trattamento doganale e dell’immatricolazione dei natanti non sdoganati né assoggettati all’imposta.
 3. Contenuto
 Il sistema d’informazione può contenere i dati personali e i dati dei natanti contemplati nelle autorizzazioni doganali mod. 15.32.
 4. Competenza e organizzazione
@@ -1219,26 +1209,26 @@ stradale.
 I dati possono essere consultati e trattati dai collaboratori competenti della sezione
 Veicoli e tasse sul traffico stradale.
 
-37
 38
+39
+
+24
 
 RS 631.253.1
 RS 747.201.1
 
-25
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 18
 
 Banca dati dell’analisi dei rischi
 1. Base legale
 Articolo 35 segg. LD;
-Ordinanza del 3 febbraio 199939 concernente lo sdoganamento con trasmissione
+Ordinanza del 3 febbraio 199940 concernente lo sdoganamento con trasmissione
 elettronica di dati;
-Ordinanza del 13 gennaio 199340 concernente la procedura doganale applicabile agli
+Ordinanza del 13 gennaio 199341 concernente la procedura doganale applicabile agli
 speditori e ai destinatari autorizzati.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1274,19 +1264,22 @@ le indicazioni concernenti le analisi dei rischi effettuate e gli eventuali prov
 4. Competenza e organizzazione
 Il servizio Analisi dei rischi della DGD gestisce il sistema d’informazione.
 
-39
 40
-
-26
+41
 
 RS 631.071
 RS 631.242.04
 
-Elaborazione dei dati AFD
+25
 
 631.64
 
+Ordinamento generale
+
 5. Accesso e trattamento
+
+26
+
 1.
 
 Le collaboratrici e i collaboratori competenti del servizio Analisi dei rischi
@@ -1296,18 +1289,17 @@ hanno accesso ai dati e possono trattarli.
 
 Le analisi dei rischi possono essere diffuse su Intranet (accesso solo al personale doganale).
 
-27
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 19
 
 Lista degli importatori di manufatti di tabacco e di carta
 da sigarette per la rivendita
 1. Base legale
-Articolo 13 segg. della legge federale del 21 marzo 196941 sull’imposizione del tabacco.
+Articolo 13 segg. della legge federale del 21 marzo 196942 sull’imposizione del
+tabacco.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 a registrare i titolari di revers e a controllare l’imposizione del tabacco.
@@ -1315,8 +1307,7 @@ a registrare i titolari di revers e a controllare l’imposizione del tabacco.
 Il sistema d’informazione può contenere:
 1.
 
-i dati personali e l’indirizzo dell’importatore di manufatti di tabacco e di
-carta da sigarette;
+i dati personali e l’indirizzo dell’importatore di manufatti di tabacco e di carta da sigarette;
 
 2.
 
@@ -1341,29 +1332,28 @@ birra hanno accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 6. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati 5 anni dopo che
 l’importatore è stato stralciato dalla lista.
 
-41
-
-28
+42
 
 RS 641.31
 
+27
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 20
 
 Distinta degli importatori e commercianti di tabacco greggio
 indigeno o importato (tabacchi e succedanei del tabacco)
 1. Base legale
-Articolo 13 segg. della legge federale del 21 marzo 196942 sull’imposizione del
+Articolo 13 segg. della legge federale del 21 marzo 196943 sull’imposizione del
 tabacco.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1397,29 +1387,27 @@ birra hanno accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 6. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati 5 anni dopo che
 l’importatore o il commerciante è stato stralciato dalla lista.
 
-42
+43
+
+28
 
 RS 641.31
 
-29
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 21
 
 Lista dei produttori di manufatti di tabacco e di carta
 da sigarette
 1. Base legale
-Articolo 13 segg. della legge federale del 21 marzo 196943 sull’imposizione del
+Articolo 13 segg. della legge federale del 21 marzo 196944 sull’imposizione del
 tabacco.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1449,34 +1437,32 @@ della birra.
 5. Accesso e trattamento
 1.
 
-I collaboratori della sezione Imposizione del tabacco e della birra hanno
-accesso ai dati e possono trattarli.
+I collaboratori della sezione Imposizione del tabacco e della birra hanno accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 6. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati 5 anni dopo che il
 produttore è stato stralciato dalla lista.
 
-43
-
-30
+44
 
 RS 641.31
 
-Elaborazione dei dati AFD
+29
 
 631.64
+
+Ordinamento generale
 
 Allegato A 22
 
 Lista dei produttori professionisti di birra
 1. Base legale
 Regolamento d’esecuzione del 27 novembre 1934 del decreto del Consiglio federale
-del 4 agosto 193444 concernente un’imposta federale sulle bevande.
+del 4 agosto 193445 concernente un’imposta federale sulle bevande.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla registrazione dei produttori professionisti di birra e al controllo dell’imposizione
@@ -1485,8 +1471,7 @@ della birra in Svizzera.
 Il sistema d’informazione può contenere:
 1.
 
-i dati personali e l’indirizzo dei produttori professionisti di birra (birrerie
-indigene);
+i dati personali e l’indirizzo dei produttori professionisti di birra (birrerie indigene);
 
 2.
 
@@ -1502,21 +1487,20 @@ Imposizione del tabacco e della birra.
 I dati contenuti nel sistema d’informazione vengono cancellati 5 anni dopo che il
 produttore è stato stralciato dalla lista.
 
-44
+45
+
+30
 
 RS 641.411.1
 
-31
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 23
 
 Titolari di autorizzazioni per la procedura di riporto
 1. Base legale
-Articoli 53, 82 e 83 della legge federale del 2 settembre 199945 concernente
+Articoli 53, 82 e 83 della legge federale del 2 settembre 199946 concernente
 l’imposta sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1548,9 +1532,7 @@ osservazioni.
 Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore aggiunto.
 5. Accesso e trattamento
 
-45
-
-32
+46
 
 1.
 
@@ -1559,14 +1541,15 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
-Elaborazione dei dati AFD
+31
 
 631.64
+
+Ordinamento generale
 
 Allegato A 24
 
@@ -1574,7 +1557,7 @@ Titolari svizzeri di autorizzazioni che eseguono spontaneamente
 il conteggio con l’Amministrazione federale delle contribuzioni
 (dichiarazione di subordinazione)
 1. Base legale
-Articoli 53 e 82 della legge federale del 2 settembre 199946 concernente l’imposta
+Articoli 53 e 82 della legge federale del 2 settembre 199947 concernente l’imposta
 sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1607,7 +1590,9 @@ osservazioni.
 Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore aggiunto.
 5. Accesso e trattamento
 
-46
+47
+
+32
 
 1.
 
@@ -1616,24 +1601,20 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
-33
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 25
 
 Fornitori esteri che effettuano il conteggio con
 l’Amministrazione federale delle contribuzioni
 (dichiarazione di subordinazione)
 1. Base legale
-Articolo 82 della legge federale del 2 settembre 199947 concernente l’imposta sul
+Articolo 82 della legge federale del 2 settembre 199948 concernente l’imposta sul
 valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1665,9 +1646,7 @@ osservazioni.
 La DGD, sezione Imposta sul valore aggiunto, gestisce il sistema d’informazione.
 5. Accesso e trattamento
 
-47
-
-34
+48
 
 1.
 
@@ -1676,14 +1655,15 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
+33
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 26
 
@@ -1692,7 +1672,7 @@ all’imposta in Svizzera delle forniture in partenza da depositi
 doganali aperti (DDA) (Conteggio da parte del fornitore
 a partire da un DDA)
 1. Base legale
-Articoli 53 e 82 della legge federale del 2 settembre 199948 concernente l’imposta
+Articoli 53 e 82 della legge federale del 2 settembre 199949 concernente l’imposta
 sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1723,7 +1703,9 @@ osservazioni.
 Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore.
 5. Accesso e trattamento
 
-48
+49
+
+34
 
 1.
 
@@ -1732,23 +1714,20 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
-35
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 27
 
 Titolari di autorizzazioni per l’importazione in esenzione
 da imposta di aeromobili e loro parti
 1. Base legale
-Articolo 82 della legge federale del 2 settembre 199949 concernente l’imposta sul
+Articolo 82 della legge federale del 2 settembre 199950 concernente l’imposta sul
 valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1779,9 +1758,7 @@ osservazioni.
 Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore aggiunto.
 5. Accesso e trattamento
 
-49
-
-36
+50
 
 1.
 
@@ -1790,14 +1767,15 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
-Elaborazione dei dati AFD
+35
 
 631.64
+
+Ordinamento generale
 
 Allegato A 28
 
@@ -1805,11 +1783,11 @@ Sdoganamento di aeromobili
 (controllo del valore di aeromobili sdoganati)
 1. Base legale
 Articolo 76 capoverso 1 lettera g e articolo 82 della legge federale del 2 settembre
-199950 concernente l’imposta sul valore aggiunto.
+199951 concernente l’imposta sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
-al controllo del valore all’atto dello sdoganamento definitivo di aeromobili in base
-ai dati di aeromobili già sdoganati e notificati dagli uffici doganali.
+al controllo del valore all’atto dello sdoganamento definitivo di aeromobili in base ai
+dati di aeromobili già sdoganati e notificati dagli uffici doganali.
 3. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
@@ -1841,7 +1819,9 @@ Il sistema d’informazione viene gestito dalla DGD, sezione Imposta sul valore
 aggiunto.
 5. Accesso e trattamento
 
-50
+51
+
+36
 
 1.
 
@@ -1850,23 +1830,20 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
-37
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 29
 
 Accordi sui valori medi di forniture di software provenienti
 dall’estero (valori medi del software)
 1. Base legale
-Articolo 82 della legge federale del 2 settembre 199951 concernente l’imposta sul
+Articolo 82 della legge federale del 2 settembre 199952 concernente l’imposta sul
 valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1893,9 +1870,7 @@ l’inizio e la fine dell’accordo.
 Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore aggiunto.
 5. Accesso e trattamento
 
-51
-
-38
+52
 
 1.
 
@@ -1904,20 +1879,21 @@ accesso ai dati e possono trattarli.
 
 2.
 
-I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati
-nella procedura di richiamo (Intranet).
+I collaboratori dell’Amministrazione delle dogane hanno accesso ai dati nella procedura di richiamo (Intranet).
 
 RS 641.20
 
+37
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 30
 
 Imposizione di beni importati per l’uso temporaneo
 1. Base legale
-Articolo 76 capoverso 1 lettera g della legge federale del 2 settembre 199952 concernente l’imposta sul valore aggiunto.
+Articolo 76 capoverso 1 lettera g della legge federale del 2 settembre 199953 concernente l’imposta sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla riscossione dell’imposta sulla controprestazione per l’uso di beni sdoganati
@@ -1954,21 +1930,21 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore agg
 I dati possono essere consultati e trattati dai collaboratori competenti della sezione
 Imposta sul valore aggiunto.
 
-52
+53
+
+38
 
 RS 641.20
 
-39
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 31
 
 Ditte estere con fatturato conseguito in Svizzera
 1. Base legale
-Articolo 54 capoverso 5 della legge federale del 2 settembre 199953 concernente
+Articolo 54 capoverso 5 della legge federale del 2 settembre 199954 concernente
 l’imposta sul valore aggiunto.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -1997,15 +1973,15 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sul valore agg
 I dati possono essere consultati e trattati dai collaboratori competenti della sezione
 Imposta sul valore aggiunto.
 
-53
-
-40
+54
 
 RS 641.20
 
-Elaborazione dei dati AFD
+39
 
 631.64
+
+Ordinamento generale
 
 Allegato A 32
 
@@ -2013,7 +1989,7 @@ Inchieste preliminari della divisione Cause penali della DGD
 e della sezione inquirente delle direzioni di circondario
 1. Base legale
 Articolo 87 LD in concomitanza con gli art. 32 segg. della legge federale del
-22 marzo 197454 sul diritto penale amministrativo.
+22 marzo 197455 sul diritto penale amministrativo.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera c LD,
 a raccogliere, analizzare e valutare le informazioni in singoli progetti d’inchiesta
@@ -2052,7 +2028,9 @@ sistemi d’informazione per i progetti interni al circondario.
 5. Accesso e trattamento
 1.
 
-54
+55
+
+40
 
 Le collaboratrici e i collaboratori competenti della divisione Cause penali
 della DGD hanno:
@@ -2062,13 +2040,11 @@ d’informazione della sezione inquirente delle direzioni di circondario;
 
 RS 313.0
 
-41
-
-631.64
+Elaborazione dei dati AFD
 
 2.
 
-Ordinamento generale
+631.64
 
 Le collaboratrici e i collaboratori competenti della sezione inquirente delle
 direzioni di circondario:
@@ -2082,17 +2058,17 @@ circondario.
 I dati contenuti nel sistema d’informazione vengono cancellati due anni dopo
 l’ultima immissione.
 
-42
+41
 
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 33
 
 Documentazione tariffale TADOC II
 1. Base legale
-Articolo 21 segg. LD in concomitanza con la legge del 9 ottobre 198655 sulla tariffa
+Articolo 21 segg. LD in concomitanza con la legge del 9 ottobre 198656 sulla tariffa
 delle dogane.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -2106,7 +2082,8 @@ i dati di registrazione degli affari;
 
 2.
 
-l’identità e gli indirizzi di persone fisiche e giuridiche nonché di associazioni di persone;
+l’identità e gli indirizzi di persone fisiche e giuridiche nonché di associazioni
+di persone;
 
 3.
 
@@ -2141,12 +2118,13 @@ i risultati di controlli a posteriori.
 La divisione Tariffa doganale della DGD gestisce il sistema d’informazione.
 5. Accesso e trattamento
 
-55
+56
+
+42
 
 1.
 
-Le collaboratrici e i collaboratori competenti della divisione principale
-Tariffa doganale e statistica nonché del servizio Analisi dei rischi della DGD
+Le collaboratrici e i collaboratori competenti della divisione principale Tariffa doganale e statistica nonché del servizio Analisi dei rischi della DGD
 hanno accesso ai dati e possono trattarli.
 
 2.
@@ -2157,30 +2135,29 @@ richiamo.
 
 RS 632.10
 
+Elaborazione dei dati AFD
+
+631.64
+
+6. Termine di custodia
+I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 40 anni
+dopo l’ultima immissione.
+
 43
 
 631.64
 
 Ordinamento generale
 
-6. Termine di custodia
-I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 40 anni
-dopo l’ultima immissione.
-
-44
-
-631.64
-
-Elaborazione dei dati AFD
-
 Allegato A 34
 
 Esportatore autorizzato
 1. Basi giuridiche
-Ordinanza del 28 maggio 199756 sull’approntamento delle prove d’origine;
-Convenzione istitutiva del 4 gennaio 196057 dell’Associazione europea di libero
+Ordinanza del 28 maggio 199757 sull’approntamento delle prove d’origine;
+Convenzione istitutiva del 4 gennaio 196058 dell’Associazione europea di libero
 scambio (AELS);
-Articolo 22 del Protocollo numero 3 del 19 dicembre 199658 relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa.
+Articolo 22 del Protocollo numero 3 del 19 dicembre 199659 relativo alla definizione
+della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 come strumento di lavoro per potere soddisfare all’obbligo di sorveglianza prescritto
@@ -2209,9 +2186,11 @@ dell’origine.
 Il sistema d’informazione è gestito dalla DGD, sezione Origine.
 5. Accesso e trattamento
 
-56
 57
 58
+59
+
+44
 
 1.
 
@@ -2228,19 +2207,16 @@ RS 632.411.3
 RS 0.632.31
 RS 0.632.401.3
 
-45
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 35
 
 Banca dati imposta sugli oli minerali
 1. Base legale
-Articolo 20 e 31 della legge federale del 21 giugno 199659 sull’imposizione degli oli
+Articolo 20 e 31 della legge federale del 21 giugno 199660 sull’imposizione degli oli
 minerali;
-Articoli 36 segg. e 80 segg. dell’ordinanza del 20 novembre 199660 sull’imposizione
+Articoli 36 segg. e 80 segg. dell’ordinanza del 20 novembre 199661 sull’imposizione
 degli oli minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -2277,8 +2253,7 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sugli oli mine
 5. Accesso e trattamento
 1.
 
-I collaboratori competenti della sezione Imposta sugli oli minerali hanno
-accesso ai dati e possono trattarli.
+I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso ai dati e possono trattarli.
 
 2.
 
@@ -2291,34 +2266,35 @@ I controllori aziendali hanno accesso ai dati nella procedura di richiamo.
 
 La lista delle persone soggette all’imposta e i depositi sono pubblicati in Internet.
 
-59
 60
-
-46
+61
 
 RS 641.61
 RS 641.611
 
-Elaborazione dei dati AFD
-
-631.64
-
-6. Termine di custodia
-I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
-dopo l’ultima immissione.
-
-47
+45
 
 631.64
 
 Ordinamento generale
 
+6. Termine di custodia
+I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
+dopo l’ultima immissione.
+
+46
+
+631.64
+
+Elaborazione dei dati AFD
+
 Allegato A 36
 
 Impegni particolari relativi all’imposta sugli oli minerali
 1. Base legale
-Articoli 5 e 14 della legge federale 21 giugno 199661 sull’imposizione degli oli minerali;
-Articoli 20 segg. dell’ordinanza del 20 novembre 199662 sull’imposizione degli oli
+Articoli 5 e 14 della legge federale 21 giugno 199662 sull’imposizione degli oli
+minerali;
+Articoli 20 segg. dell’ordinanza del 20 novembre 199663 sull’imposizione degli oli
 minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -2351,8 +2327,7 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sugli oli mine
 5. Accesso e trattamento
 1.
 
-I collaboratori competenti della sezione Imposta sugli oli minerali hanno
-accesso ai dati e li possono trattare.
+I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso ai dati e li possono trattare.
 
 2.
 
@@ -2363,25 +2338,25 @@ ai dati nella procedura di richiamo (Intranet) secondo la cifra 3.1-3.4.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-61
 62
-
-48
+63
 
 RS 641.61
 RS 641.611
 
+47
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 37
 
 Impegni circa l’uso concernenti l’imposta sugli oli minerali
 1. Base legale
-Articolo 5 e 14 della legge federale del 21 giugno 199663 sull’imposizione degli oli
+Articolo 5 e 14 della legge federale del 21 giugno 199664 sull’imposizione degli oli
 minerali;
-Articolo 20 segg. dell’ordinanza del 20 novembre 199664 sull’imposizione degli oli
+Articolo 20 segg. dell’ordinanza del 20 novembre 199665 sull’imposizione degli oli
 minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -2414,8 +2389,7 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sugli oli mine
 5. Accesso e trattamento
 1.
 
-I collaboratori competenti della sezione Imposta sugli oli minerali hanno
-accesso ai dati e li possono trattare.
+I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso ai dati e li possono trattare.
 
 2.
 
@@ -2430,24 +2404,25 @@ ai dati nella procedura di richiamo (Intranet) secondo la cifra 3.1–3.4.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-63
 64
+65
+
+48
 
 RS 641.61
 RS 641.611
 
-49
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 38
 
 Controlli aziendali
 1. Base legale
-Articolo 6 della legge federale del 21 giugno 199665 sull’imposizione degli oli minerali;
-Articoli 4–7 dell’ordinanza del 20 novembre 199666 sull’imposizione degli oli minerali.
+Articolo 6 della legge federale del 21 giugno 199666 sull’imposizione degli oli
+minerali;
+Articoli 4–7 dell’ordinanza del 20 novembre 199667 sull’imposizione degli oli
+minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a e b
 LD, alla gestione dei controlli aziendali nonché alla pianificazione, alla valutazione
@@ -2456,8 +2431,8 @@ e al controllo della riuscita.
 Il sistema d’informazione può contenere:
 1.
 
-i dati personali, l’indirizzo e i dati concernenti i titolari di depositi autorizzati, i depositi autorizzati, i commercianti e i consumatori di prodotti a base
-di oli minerali;
+i dati personali, l’indirizzo e i dati concernenti i titolari di depositi autorizzati, i depositi autorizzati, i commercianti e i consumatori di prodotti a base di
+oli minerali;
 
 2.
 
@@ -2481,8 +2456,7 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sugli oli mine
 5. Accesso e trattamento
 1.
 
-I collaboratori competenti della sezione Imposta sugli oli minerali hanno
-accesso ai dati e li possono trattare.
+I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso ai dati e li possono trattare.
 
 2.
 
@@ -2492,26 +2466,26 @@ I controllori aziendali hanno accesso ai dati nella procedura di richiamo.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-65
 66
-
-50
+67
 
 RS 641.61
 RS 641.611
 
-Elaborazione dei dati AFD
+49
 
 631.64
+
+Ordinamento generale
 
 Allegato A 39
 
 Controllo della colorazione e della marcatura dell’olio
 da riscaldamento extra leggero
 1. Base legale
-Articoli 6 e 15 della legge federale del 21 giugno 199667 sull’imposizione degli oli
+Articoli 6 e 15 della legge federale del 21 giugno 199668 sull’imposizione degli oli
 minerali;
-Articoli 4–7 e 90 dell’ordinanza del 20 novembre 199668 sull’imposizione degli oli
+Articoli 4–7 e 90 dell’ordinanza del 20 novembre 199669 sull’imposizione degli oli
 minerali
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD:
@@ -2553,28 +2527,27 @@ sistema d’informazione e possono trattare i rispettivi dati.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-67
 68
+69
+
+50
 
 RS 641.61
 RS 641.611
 
-51
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato A 40
 
 Controllo del tenore di zolfo nell’olio da riscaldamento
 extra leggero
 1. Base legale
-Articolo 6 e 15 della legge federale del 21 giugno 199669 sull’imposizione degli oli
+Articolo 6 e 15 della legge federale del 21 giugno 199670 sull’imposizione degli oli
 minerali;
-Articolo 4 a 7 dell’ordinanza del 20 novembre 199670 sull’imposizione degli oli
+Articolo 4 a 7 dell’ordinanza del 20 novembre 199671 sull’imposizione degli oli
 minerali;
-Ordinanza del 12 novembre 199771 relativa alla tassa d’incentivazione sull’«olio da
+Ordinanza del 12 novembre 199772 relativa alla tassa d’incentivazione sull’«olio da
 riscaldamento extra leggero» con un tenore di zolfo superiore allo 0,1 per cento
 (OREL).
 2. Obiettivo
@@ -2615,36 +2588,38 @@ Il sistema d’informazione è gestito dalla DGD, sezione Imposta sugli oli mine
 I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso al
 sistema d’informazione e possono trattare i rispettivi dati.
 
-69
 70
 71
-
-52
+72
 
 RS 641.61
 RS 641.611
 RS 814.019
 
-Elaborazione dei dati AFD
-
-631.64
-
-6. Termine di custodia
-I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
-dopo l’ultima immissione.
-
-53
+51
 
 631.64
 
 Ordinamento generale
 
+6. Termine di custodia
+I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
+dopo l’ultima immissione.
+
+52
+
+631.64
+
+Elaborazione dei dati AFD
+
 Allegato A 41
 
 Controlli dei carburanti
 1. Base legale
-Articolo 6 della legge federale del 21 giugno 199672 sull’imposizione degli oli minerali;
-Articoli 4 a 7 dell’ordinanza del 20 novembre 199673 sull’imposizione degli oli minerali.
+Articolo 6 della legge federale del 21 giugno 199673 sull’imposizione degli oli
+minerali;
+Articoli 4 a 7 dell’ordinanza del 20 novembre 199674 sull’imposizione degli oli
+minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e b
 LD, alla gestione dei controlli dei carburanti, nonché alla pianificazione, alla valutazione e al controllo della riuscita.
@@ -2652,8 +2627,8 @@ LD, alla gestione dei controlli dei carburanti, nonché alla pianificazione, all
 Il sistema d’informazione può contenere:
 1.
 
-i dati personali, l’indirizzo e il ramo dei consumatori di olio diesel per i
-quali il carburante è stato assoggettato al controllo;
+i dati personali, l’indirizzo e il ramo dei consumatori di olio diesel per i quali
+il carburante è stato assoggettato al controllo;
 
 2.
 
@@ -2674,8 +2649,7 @@ collaborazione con i controllori aziendali.
 5. Accesso e trattamento
 1.
 
-I collaboratori competenti della sezione Imposta sugli oli minerali hanno
-accesso ai dati e li possono trattare.
+I collaboratori competenti della sezione Imposta sugli oli minerali hanno accesso ai dati e li possono trattare.
 
 2.
 
@@ -2686,26 +2660,26 @@ possono trattare.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-72
 73
-
-54
+74
 
 RS 641.61
 RS 641.611
 
+53
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato A 42
 
 Restituzioni dell’imposta sui carburanti
 1. Base legale
-Articoli 17 capoverso 3 e 18 della legge federale del 21 giugno 199674 sull’imposizione degli oli minerali;
-Articolo 49 segg. dell’ordinanza del 20 novembre 199675 sull’imposizione degli oli
+Articoli 17 capoverso 3 e 18 della legge federale del 21 giugno 199675 sull’imposizione degli oli minerali;
+Articolo 49 segg. dell’ordinanza del 20 novembre 199676 sull’imposizione degli oli
 minerali;
-Ordinanza del DFF del 28 novembre 199676 su le agevolazioni fiscali e l’interesse di
+Ordinanza del DFF del 28 novembre 199677 su le agevolazioni fiscali e l’interesse di
 mora per l’imposta sugli oli minerali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -2746,19 +2720,19 @@ specifica alla ditta).
 4. Competenza e organizzazione
 Il sistema d’informazione è gestito dalla DGD, servizio Restituzioni.
 
-74
 75
 76
+77
+
+54
 
 RS 641.61
 RS 641.611
 RS 641.612
 
-55
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
 
 5. Accesso e trattamento
 1.
@@ -2774,21 +2748,20 @@ I controllori aziendali hanno accesso ai dati nella procedura di richiamo.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 25 anni
 dopo l’ultima immissione.
 
-56
-
-Elaborazione dei dati AFD
+55
 
 631.64
+
+Ordinamento generale
 
 Allegato A 43
 
 Schedario dei richiedenti in materia di contributi
 all’esportazione e di traffico di perfezionamento
 1. Base legale
-Articolo 17 LD in concomitanza con la legge federale del 13 dicembre 197477 su
-l’importazione e l’esportazione dei prodotti agricoli trasformati e con l’ordinanza
-del 18 ottobre 199578 concernente i contributi all’esportazione di prodotti agricoli
-trasformati.
+Articolo 17 LD in concomitanza con la legge federale del 13 dicembre 197478 su
+l’importazione e l’esportazione dei prodotti agricoli trasformati e con l’ordinanza del
+18 ottobre 199579 concernente i contributi all’esportazione di prodotti agricoli trasformati.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a e b
 LD, al controllo e alla gestione del traffico di perfezionamento nonché al conteggio
@@ -2814,24 +2787,24 @@ possono trattarli.
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 40 anni
 dopo l’ultima immissione.
 
-77
 78
+79
+
+56
 
 RS 632.111.72
 RS 632.111.723
 
-57
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato A 44
 
 Impegni circa l’uso relativi alle agevolazioni doganali
 1. Base legale
 Articolo 18 LD;
-Ordinanza del 20 settembre 199979 sulle agevolazioni doganali.
+Ordinanza del 20 settembre 199980 sulle agevolazioni doganali.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 al controllo e alla gestione del traffico delle merci fruenti di agevolazioni doganali.
@@ -2865,9 +2838,7 @@ La sezione Agevolazioni doganali, contributi all’esportazione, traffico di per
 5. Accesso e trattamento
 1.
 
-Le collaboratrici e i collaboratori competenti della sezione Agevolazioni
-doganali, contributi all’esportazione, traffico di perfezionamento hanno
-accesso ai dati e possono trattarli.
+Le collaboratrici e i collaboratori competenti della sezione Agevolazioni doganali, contributi all’esportazione, traffico di perfezionamento hanno accesso ai dati e possono trattarli.
 
 2.
 
@@ -2878,22 +2849,22 @@ accesso ai dati nella procedura di richiamo (Intranet).
 I dati contenuti nel sistema d’informazione vengono cancellati al più tardi 40 anni
 dopo l’ultima immissione.
 
-79
-
-58
+80
 
 RS 631.146.31
 
+57
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato B 1
 
 Autorizzazioni per i viaggi di veicoli da 40 tonnellate
 nonché di veicoli vuoti o con carichi leggeri
 1. Base legale
-Ordinanza del 1° novembre 200080 sui contingenti per i viaggi di veicoli.
+Ordinanza del 1° novembre 200081 sui contingenti per i viaggi di veicoli.
 2. Obiettivo
 Il sistema d’informazione contiene, ai sensi dell’articolo 141a capoverso 2 lettera a
 LD, l’elenco delle autorizzazioni per i viaggi di veicoli da 40 tonnellate nonché di
@@ -2916,7 +2887,9 @@ i dati personali e l’indirizzo del titolare dell’autorizzazione.
 Ogni direzione di circondario, sezione Esercizio, può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-80
+81
+
+58
 
 1.
 
@@ -2931,18 +2904,15 @@ procedura di richiamo e possono trattarli.
 
 RS 740.11
 
-59
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato B 2
 
 Detentori di un’autorizzazione per l’utilizzazione
 di valichi di confine non occupati
 1. Base legale
-Ordinanza del 6 marzo 200081 sul traffico pesante.
+Ordinanza del 6 marzo 200082 sul traffico pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e b
 LD, al controllo del rilascio delle autorizzazioni per l’utilizzazione dei valichi di
@@ -2970,9 +2940,7 @@ Ogni direzione di circondario, sezione Esercizio, e ogni ufficio doganale può g
 un sistema d’informazione.
 5. Accesso e trattamento
 
-81
-
-60
+82
 
 1.
 
@@ -2984,21 +2952,23 @@ doganale nella procedura di richiamo.
 
 2.
 
-Le collaboratrici e i collaboratori competenti degli uffici doganali hanno
-accesso:
+Le collaboratrici e i collaboratori competenti degli uffici doganali hanno accesso:
 a. ai dati del proprio sistema d’informazione e possono trattarli;
 b. ai dati del sistema d’informazione della direzione di circondario preposta nella procedura di richiamo.
 
 3.
 
-Le collaboratrici e i collaboratori competenti del comando guardie di confine e dei posti guardie di confine del circondario doganale hanno accesso ai
-dati nella procedura di richiamo.
+Le collaboratrici e i collaboratori competenti del comando guardie di confine
+e dei posti guardie di confine del circondario doganale hanno accesso ai dati
+nella procedura di richiamo.
 
 RS 631.811
 
-Elaborazione dei dati AFD
+59
 
 631.64
+
+Ordinamento generale
 
 Allegato B 3
 
@@ -3008,7 +2978,8 @@ Articoli 6, 14 e 30 LD.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione e al controllo dei veicoli a motore per invalidi, dei veicoli a motore
-importati come masserizie, dei veicoli da noleggio importati, dell’impiego dei veicoli diplomatici e dello sdoganamento delle autovetture; esso serve inoltre alla gestione dei detentori di carte-carburante.
+importati come masserizie, dei veicoli da noleggio importati, dell’impiego dei veicoli diplomatici e dello sdoganamento delle autovetture; esso serve inoltre alla gestione
+dei detentori di carte-carburante.
 3. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
@@ -3040,6 +3011,9 @@ Ogni direzione di circondario, sezione Tariffa e regimi doganali, può gestire u
 sistema d’informazione. I dati suindicati possono essere suddivisi in singoli sistemi
 d’informazione.
 5. Accesso e trattamento
+
+60
+
 1.
 
 Le collaboratrici e i collaboratori competenti della direzione di circondario
@@ -3048,21 +3022,17 @@ hanno accesso ai dati e possono tra.
 2.
 
 Le collaboratrici e i collaboratori competenti degli uffici doganali del
-circondario hanno accesso ai dati nella procedura di richiamo e possono
-trattarli.
+circondario hanno accesso ai dati nella procedura di richiamo e possono trattarli.
 
-61
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato B 4
 
 Banca dati concernente la ricerca di persone
 1. Base legale
 Articolo 137 LD;
-Articolo 19 dell’ordinanza dell’11 dicembre 200082 sull’organizzazione del Dipartimento federale delle finanze.
+Articolo 19 dell’ordinanza dell’11 dicembre 200083 sull’organizzazione del Dipartimento federale delle finanze.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera c LD,
 a raggruppare tutti gli avvisi di ricerca diffusi nel Corpo delle guardie di confine con
@@ -3112,11 +3082,10 @@ sistema d’informazione.
 5. Accesso e trattamento
 1.
 
-82
+83
 
-62
-
-Le collaboratrici e i collaboratori competenti del comando guardie di confine hanno:
+Le collaboratrici e i collaboratori competenti del comando guardie di confine
+hanno:
 a. accesso ai dati del proprio sistema d’informazione e possono trattarli;
 b. accesso, nella procedura di richiamo, ai dati dei sistemi d’informazione
 dei posti guardie di confine del circondario doganale e del comando
@@ -3124,11 +3093,12 @@ guardie di confine degli altri circondari doganali.
 
 RS 172.215.1
 
-Elaborazione dei dati AFD
-
-2.
+61
 
 631.64
+2.
+
+Ordinamento generale
 
 Le collaboratrici e i collaboratori competenti dei posti guardie di confine
 hanno:
@@ -3139,19 +3109,19 @@ del comando guardie di confine del circondario doganale.
 6. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati due anni dopo l’ultima immissione.
 
-63
+62
 
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato B 5
 
 Distinta degli atti del centro d’informazione
 1. Base legale
 Articolo 137 LD;
-Articolo 19 dell’ordinanza dell’11 dicembre 200083 sull’organizzazione del Dipartimento federale delle finanze;
-Articolo 22 dell’ordinanza del 25 novembre 199884 sull’organizzazione del governo
+Articolo 19 dell’ordinanza dell’11 dicembre 200084 sull’organizzazione del Dipartimento federale delle finanze;
+Articolo 22 dell’ordinanza del 25 novembre 199885 sull’organizzazione del governo
 e dell’amministrazione.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a, b e
@@ -3174,14 +3144,13 @@ eventuali altri accertamenti.
 Ogni comando guardie di confine può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-83
 84
-
-64
+85
 
 1.
 
-Le collaboratrici e i collaboratori competenti del comando guardie di confine hanno accesso ai dati nella procedura di richiamo e possono trattarli.
+Le collaboratrici e i collaboratori competenti del comando guardie di confine
+hanno accesso ai dati nella procedura di richiamo e possono trattarli.
 
 2.
 
@@ -3191,9 +3160,11 @@ hanno accesso, nella procedura di richiamo, ai dati del sistema d’informazione
 RS 172.215.1
 RS 172.010.1
 
+63
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato B 6
 
@@ -3202,21 +3173,21 @@ Elenco delle tessere di confine
 Articolo 58 LD in concomitanza con il rispettivo accordo di confine applicabile:
 –
 
-Convenzione del 5 febbraio 195885 tra la Svizzera e la Germania sul traffico
+Convenzione del 5 febbraio 195886 tra la Svizzera e la Germania sul traffico
 di confine e di transito;
 
 –
 
-Convenzione del 30 aprile 194786 tra la Svizzera e l’Austria relativa al traffico di confine;
+Convenzione del 30 aprile 194787 tra la Svizzera e l’Austria relativa al traffico di confine;
 
 –
 
-Convenzione del 31 gennaio 193887 tra la Svizzera e la Francia sui rapporti
+Convenzione del 31 gennaio 193888 tra la Svizzera e la Francia sui rapporti
 di vicinato e la vigilanza delle foreste limitrofe;
 
 –
 
-Convenzione del 2 luglio 195388 tra la Svizzera e l’Italia per il traffico di
+Convenzione del 2 luglio 195389 tra la Svizzera e l’Italia per il traffico di
 frontiera ed il pascolo.
 
 2. Obiettivo
@@ -3250,32 +3221,32 @@ Ogni comando guardie di confine può gestire un sistema d’informazione.
 Le collaboratrici e i collaboratori competenti del comando guardie di confine hanno
 accesso ai dati e possono trattarli.
 
-85
 86
 87
 88
+89
+
+64
 
 RS 0.631.256.913.61
 RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
-65
-
 631.64
 
-Ordinamento generale
+Elaborazione dei dati AFD
 
 Allegato B 7
 
 Accordi nel traffico di transito
 1. Base legale
-Convenzione del 5 febbraio 195889 tra la Svizzera e la Germania sul traffico di
+Convenzione del 5 febbraio 195890 tra la Svizzera e la Germania sul traffico di
 confine e di transito;
-Convenzione del 30 aprile 194790 tra la Svizzera e l’Austria relativa al traffico di
+Convenzione del 30 aprile 194791 tra la Svizzera e l’Austria relativa al traffico di
 confine;
-Convenzione del 31 gennaio 193891 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe;
-Convenzione del 2 luglio 195392 tra la Svizzera e l’Italia per il traffico di frontiera
+Convenzione del 31 gennaio 193892 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe;
+Convenzione del 2 luglio 195393 tra la Svizzera e l’Italia per il traffico di frontiera
 ed il pascolo.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -3303,12 +3274,10 @@ Ogni direzione di circondario, sezione Tariffa e regimi doganali (Direzione dell
 dogane di Ginevra: sezione Esercizio), può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-89
 90
 91
 92
-
-66
+93
 
 1.
 
@@ -3327,9 +3296,11 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
-Elaborazione dei dati AFD
+65
 
 631.64
+
+Ordinamento generale
 
 Allegato B 8
 
@@ -3360,22 +3331,21 @@ gestire il sistema d’informazione.
 Le collaboratrici e i collaboratori competenti della sezione Tariffa e regimi doganali
 hanno accesso ai dati e possono trattarli.
 
-67
+66
+
+Elaborazione dei dati AFD
 
 631.64
-
-Ordinamento generale
-
 Allegato B 9
 
 Traffico rurale di confine
 1. Base legale
-Convenzione del 5 febbraio 195893 tra la Svizzera e la Germania sul traffico di
+Convenzione del 5 febbraio 195894 tra la Svizzera e la Germania sul traffico di
 confine e di transito;
-Convenzione del 30 aprile 194794 tra la Svizzera e l’Austria relativa al traffico di
+Convenzione del 30 aprile 194795 tra la Svizzera e l’Austria relativa al traffico di
 confine;
-Convenzione del 31 gennaio 193895 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe;
-Convenzione del 2 luglio 195396 tra la Svizzera e l’Italia per il traffico di frontiera
+Convenzione del 31 gennaio 193896 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe;
+Convenzione del 2 luglio 195397 tra la Svizzera e l’Italia per il traffico di frontiera
 ed il pascolo.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -3399,12 +3369,10 @@ Ogni direzione di circondario, sezione Tariffa e regimi doganali (Direzione dell
 dogane di Ginevra: sezione Esercizio), può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-93
 94
 95
 96
-
-68
+97
 
 1.
 
@@ -3422,16 +3390,19 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
+67
+
 631.64
 
-Elaborazione dei dati AFD
+Ordinamento generale
 
 Allegato B 10
 
 Controlli posticipati dell’origine
 1. Base legale
-Ordinanza del 28 maggio 199797 sull’approntamento delle prove d’origine;
-Articolo 32 del Protocollo numero 3 del 19 dicembre 199698 relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa.
+Ordinanza del 28 maggio 199798 sull’approntamento delle prove d’origine;
+Articolo 32 del Protocollo numero 3 del 19 dicembre 199699 relativo alla definizione
+della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e d
 LD, quale strumento di lavoro per i controlli posticipati dell’origine.
@@ -3467,11 +3438,12 @@ un’annotazione concernente il disbrigo.
 Ogni direzione di circondario, sezione Tariffa e regimi doganali, nonché ogni ufficio
 doganale può gestire un simile sistema d’informazione.
 5. Accesso e trattamento
-
-97
-98
-
 1.
+
+98
+99
+
+68
 
 Le collaboratrici e i collaboratori competenti della direzione di circondario
 hanno accesso:
@@ -3479,15 +3451,18 @@ a. ai dati del proprio sistema d’informazione e possono trattarli;
 b. ai dati dei sistemi d’informazione degli uffici doganali del circondario
 nella procedura di richiamo.
 
-2.
-
-Le collaboratrici e i collaboratori competenti degli uffici doganali hanno
-accesso:
-a. ai dati del proprio sistema d’informazione e possono trattarli;
-b. ai dati del sistema d’informazione della direzione di circondario preposta nella procedura di richiamo.
-
 RS 632.411.3
 RS 0.632.401.3
+
+Elaborazione dei dati AFD
+
+2.
+
+631.64
+
+Le collaboratrici e i collaboratori competenti degli uffici doganali hanno accesso:
+a. ai dati del proprio sistema d’informazione e possono trattarli;
+b. ai dati del sistema d’informazione della direzione di circondario preposta nella procedura di richiamo.
 
 69
 
@@ -3501,7 +3476,7 @@ Elenchi delle attività della sezione Servizio inquirente
 delle direzioni di circondario
 1. Base legale
 Articolo 87 LD in concomitanza con gli articoli 32 segg. della legge federale del
-22 marzo 197499 sul diritto penale amministrativo (DPA).
+22 marzo 1974100 sul diritto penale amministrativo (DPA).
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a, b e
 c LD, all’informazione della sezione Servizio inquirente delle direzioni di circondario e della divisione Cause penali della DGD affinché:
@@ -3541,7 +3516,7 @@ La sezione Servizio inquirente delle direzioni di circondario può gestire un si
 d’informazione.
 5. Accesso e trattamento
 
-99
+100
 
 70
 
@@ -3553,7 +3528,8 @@ Le collaboratrici e i collaboratori competenti delle sezioni Servizio inquirente
 
 Le collaboratrici e i collaboratori competenti della divisione Cause penali
 della DGD nonché della sezione Servizio inquirente delle altre direzioni di
-circondario hanno accesso ai dati del sistema d’informazione nella procedura di richiamo.
+circondario hanno accesso ai dati del sistema d’informazione nella procedura
+di richiamo.
 
 RS 313.0
 
@@ -3576,9 +3552,9 @@ Allegato B 12
 Importazione di prodotti delle zone franche dell’Alta Savoia
 e del Paese di Gex
 1. Base legale
-Lodo del 1° dicembre 1933100 concernente l’importazione in Svizzera dei prodotti
+Lodo del 1° dicembre 1933101 concernente l’importazione in Svizzera dei prodotti
 delle zone franche dell’Alta Savoia e del Paese di Gex;
-Articolo 6 del Regolamento del 1° dicembre 1933101 concernente le importazioni in
+Articolo 6 del Regolamento del 1° dicembre 1933102 concernente le importazioni in
 Svizzera dei prodotti delle zone franche.
 2. Obiettivo
 Il sistema d’informazione funge, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
@@ -3607,8 +3583,8 @@ La sezione Esercizio della Direzione delle dogane di Ginevra può gestire il sis
 d’informazione.
 5. Accesso e trattamento
 
-100
 101
+102
 
 72
 
@@ -3635,9 +3611,9 @@ Sistema di rapporti, analisi dei rischi e statistica a livello
 di ufficio doganale
 1. Base legale
 Articolo 35 seg. LD;
-Ordinanza del 3 febbraio 1999102 concernente lo sdoganamento con trasmissione
+Ordinanza del 3 febbraio 1999103 concernente lo sdoganamento con trasmissione
 elettronica di dati;
-Ordinanza del 13 gennaio 1993103 concernente la procedura doganale applicabile
+Ordinanza del 13 gennaio 1993104 concernente la procedura doganale applicabile
 agli speditori e ai destinatari autorizzati.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a e c
@@ -3665,8 +3641,7 @@ mittente e il destinatario della merce (anche nel traffico postale);
 
 4.
 
-le indicazioni concernenti l’importazione e l’esportazione delle merci a
-rischio;
+le indicazioni concernenti l’importazione e l’esportazione delle merci a rischio;
 
 5.
 
@@ -3678,8 +3653,8 @@ Ogni ufficio doganale può gestire un sistema d’informazione. Esso può inoltr
 ripartire i dati raccolti in tre sistemi d’informazione (sistema di rapporti, analisi dei
 rischi e statistica).
 
-102
 103
+104
 
 RS 631.071
 RS 631.242.04
@@ -3705,15 +3680,15 @@ Le collaboratrici e i collaboratori competenti della direzione di circondario
 preposta nonché del servizio Analisi dei rischi della DGD hanno accesso ai
 dati nella procedura di richiamo.
 
-Elaborazione dei dati AFD
-
 631.64
+
+Elaborazione dei dati AFD
 
 Allegato C 2
 
 Ricerche nella procedura di transito (ricerche T)
 1. Base legale
-Convenzione del 20 maggio 1987104 relativa ad un regime comune di transito.
+Convenzione del 20 maggio 1987105 relativa ad un regime comune di transito.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a, c e
 d LD, al controllo delle procedure di ricerca in sospeso e alla gestione delle procedure di transito.
@@ -3756,7 +3731,7 @@ un’annotazione concernente il disbrigo.
 Ogni ufficio doganale può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-104
+105
 
 1.
 
@@ -3782,7 +3757,7 @@ Certificati d’ammissione per gli autocarri scortati
 da libretto TIR
 1. Base legale
 Articolo 41 LD.
-Convenzione doganale del 14 novembre 1975105 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR).
+Convenzione doganale del 14 novembre 1975106 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR).
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione dei certificati d’ammissione per i libretti TIR (visione d’insieme dei
@@ -3820,7 +3795,7 @@ Ogni ufficio doganale può gestire un sistema d’informazione.
 Le collaboratrici e i collaboratori competenti dell’ufficio doganale hanno accesso ai
 dati e possono trattarli.
 
-105
+106
 
 76
 
@@ -3829,13 +3804,12 @@ RS 0.631.252.512
 Elaborazione dei dati AFD
 
 631.64
-
 Allegato C 4
 
 Dichiarazioni doganali presso gli aerodromi
 (mod. 11.33 e 11.50)
 1. Base legale
-Ordinanza doganale del 7 luglio 1950106 sulla navigazione aerea.
+Ordinanza doganale del 7 luglio 1950107 sulla navigazione aerea.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e b
 LD, alla sorveglianza del traffico viaggiatori e al controllo posticipato delle destinazioni dei voli in correlazione con i conteggi periodici delle ditte che forniscono
@@ -3859,7 +3833,7 @@ le annotazioni concernenti i controlli e i relativi risultati.
 L’ufficio doganale aeroportuale competente può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-106
+107
 
 1.
 
@@ -3884,12 +3858,11 @@ Allegato C 5
 
 Valutazione dei piani di volo concernenti gli aerodromi
 1. Base legale
-Ordinanza doganale del 7 luglio 1950107 sulla navigazione aerea.
+Ordinanza doganale del 7 luglio 1950108 sulla navigazione aerea.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
-alla pianificazione dei controlli proporzionati ai rischi e al controllo posticipato
-delle destinazioni dei voli in correlazione con i conteggi periodici delle ditte che
-forniscono carburante.
+alla pianificazione dei controlli proporzionati ai rischi e al controllo posticipato delle
+destinazioni dei voli in correlazione con i conteggi periodici delle ditte che forniscono carburante.
 3. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
 1.
@@ -3904,7 +3877,7 @@ le annotazioni concernenti i controlli e i relativi risultati.
 L’ufficio doganale aeroportuale competente può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-107
+108
 
 78
 
@@ -3930,7 +3903,7 @@ Allegato C 6
 Controllo degli aeromobili svizzeri ed esteri stazionati
 in un aerodromo svizzero
 1. Base legale
-Ordinanza doganale del 7 luglio 1950108 sulla navigazione aerea.
+Ordinanza doganale del 7 luglio 1950109 sulla navigazione aerea.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e b
 LD, a:
@@ -3961,7 +3934,7 @@ Gli uffici doganali competenti per i singoli aerodromi possono gestire un sistem
 d’informazione.
 5. Accesso e trattamento
 
-108
+109
 
 1.
 
@@ -3986,14 +3959,14 @@ Allegato C 7
 Autorizzazioni per il passaggio del confine fuori dei punti
 di passaggio autorizzati o fuori degli orari di sdoganamento
 1. Base legale
-Articolo 6 dell’Accordo del 21 maggio 1970109 tra il Consiglio federale svizzero e il
+Articolo 6 dell’Accordo del 21 maggio 1970110 tra il Consiglio federale svizzero e il
 Governo della Repubblica federale di Germania concernente il passaggio delle
 persone nel piccolo traffico di confine;
-Articolo 2 dell’Accordo del 13 giugno 1973110 tra la Confederazione svizzera e la
+Articolo 2 dell’Accordo del 13 giugno 1973111 tra la Confederazione svizzera e la
 Repubblica d’Austria concernente il passaggio delle persone nel piccolo traffico di
 confine;
-Articolo 2 dell’Accordo del 1° agosto 1946111 tra la Svizzera e la Francia concernente il traffico di confine;
-Articolo 1 della Convenzione del 2 luglio 1953112 tra la Svizzera e l’Italia per il
+Articolo 2 dell’Accordo del 1° agosto 1946112 tra la Svizzera e la Francia concernente il traffico di confine;
+Articolo 1 della Convenzione del 2 luglio 1953113 tra la Svizzera e l’Italia per il
 traffico di frontiera ed il pascolo.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettere a e b
@@ -4033,10 +4006,10 @@ il nome della persona che ha rilasciato l’autorizzazione.
 Ogni posto guardie di confine può gestire un sistema d’informazione. Laddove è
 opportuno, il sistema viene gestito dagli uffici di servizio preposti.
 
-109
 110
 111
 112
+113
 
 80
 
@@ -4103,7 +4076,6 @@ dati e possono trattarli.
 Elaborazione dei dati AFD
 
 631.64
-
 Allegato C 9
 
 Punti franchi doganali; elenco dei locatari di cabine
@@ -4190,8 +4162,7 @@ hanno accesso ai dati e possono trattarli.
 
 3.
 
-Le collaboratrici e i collaboratori dei comandi guardie di confine hanno
-accesso ai dati nella procedura di richiamo.
+Le collaboratrici e i collaboratori dei comandi guardie di confine hanno accesso ai dati nella procedura di richiamo.
 
 6. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati due anni dopo
@@ -4202,13 +4173,12 @@ l’ultima immissione.
 Elaborazione dei dati AFD
 
 631.64
-
 Allegato C 11
 
 Protezione delle specie
 1. Base legale
 Articoli 59 e 60 LD in concomitanza con gli articoli 3, 17 e 18 dell’ordinanza del
-19 agosto 1981113 sulla conservazione delle specie.
+19 agosto 1981114 sulla conservazione delle specie.
 2. Obiettivo
 Il sistema d’informazione serve al controllo delle pratiche in sospeso e dei depositi
 nonché alla stesura dell’elenco dei beni protetti consegnati all’Ufficio federale di
@@ -4227,7 +4197,7 @@ il genere e la quantità dei beni protetti sequestrati.
 Gli uffici doganali di Zurigo-Aeroporto, Ginevra-Aeroporto e Basilea-MulhouseAeroporto possono gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-113
+114
 
 1.
 
@@ -4251,7 +4221,7 @@ Allegato C 12
 
 Elenco degli indirizzi TTPCP
 1. Base legale
-Articolo 5 della legge federale del 19 dicembre 1997114 sul traffico pesante.
+Articolo 5 della legge federale del 19 dicembre 1997115 sul traffico pesante.
 2. Obiettivo
 Il sistema d’informazione serve, ai sensi dell’articolo 141a capoverso 2 lettera a LD,
 alla gestione delle persone di contatto e delle ditte in relazione alla TTPCP.
@@ -4269,7 +4239,7 @@ le generalità e l’indirizzo della persona di contatto.
 Ogni ufficio doganale può gestire un sistema d’informazione.
 5. Accesso e trattamento
 
-114
+115
 
 86
 
