@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20030701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 10. Juni 2003)
+vom 28. Juni 2000 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -28,7 +28,8 @@ Raumwirksame Tätigkeiten
 
 1 Raumwirksam sind Tätigkeiten, welche die Nutzung des Bodens oder die Besied-
 
-lung des Landes verändern oder dazu bestimmt sind, die jeweilige Nutzung des Bodens oder die jeweilige Besiedlung des Landes zu erhalten.
+lung des Landes verändern oder dazu bestimmt sind, die jeweilige Nutzung des
+Bodens oder die jeweilige Besiedlung des Landes zu erhalten.
 2 Bund, Kantone und Gemeinden üben insbesondere dann raumwirksame Tätigkei-
 
 ten aus, wenn sie:
@@ -54,9 +55,9 @@ Art. 2
 
 Planung und Abstimmung raumwirksamer Tätigkeiten
 
-1 Im Hinblick auf die anzustrebende räumliche Entwicklung prüfen die Behörden
+1 Im Hinblick auf die anzustrebende räumliche Entwicklung prüfen die Behörden bei
 
-bei der Planung raumwirksamer Tätigkeiten insbesondere:
+der Planung raumwirksamer Tätigkeiten insbesondere:
 a.
 
 wie viel Raum für die Tätigkeit benötigt wird;
@@ -130,8 +131,7 @@ Abs. 2 und 3 RPG) und aus Grundzügen der anzustrebenden räumlichen Entwicklung
 lichen Gegebenheiten und die absehbaren Nutzungskonflikte; sie enthalten eine Beurteilung der möglichen Entwicklungen aus gesamtheitlicher Sicht.
 3 Die Grundzüge der anzustrebenden räumlichen Entwicklung entwerfen eine Ge-
 
-samtschau der künftigen räumlichen Ordnung im Kanton; sie beachten dabei die
-Planungen über die einzelnen Sachbereiche.
+samtschau der künftigen räumlichen Ordnung im Kanton; sie beachten dabei die Planungen über die einzelnen Sachbereiche.
 Art. 5
 
 Inhalt und Gliederung
@@ -177,9 +177,10 @@ räumlichen Zusammenhang. Der Massstab ist in der Regel 1:50 000.
 
 zum weiteren Vorgehen in Bezug auf Raum, Zeit und Organisation sowie Angaben
 zu den planerischen und finanziellen Mitteln.
-4 Zum Verständnis des Richtplans geben Karte und Text auch Aufschluss über
-räumliche und sachliche Zusammenhänge (Ausgangslage), insbesondere über:
+4 Zum
 
+Verständnis des Richtplans geben Karte und Text auch Aufschluss über
+räumliche und sachliche Zusammenhänge (Ausgangslage), insbesondere über:
 a.
 
 bestehende Bauten und Anlagen;
@@ -225,11 +226,13 @@ Landes-, Regional- und Ortsplanung
 2 Wollen die Kantone ihre Richtpläne anpassen oder überarbeiten (Art. 9 Abs. 2 und
 
 3 RPG), so geben sie dies dem Bundesamt bekannt.
-3 Das Bundesamt berät und unterstützt die Kantone bei der Erstellung und Anpassung ihrer Richtpläne; es vermittelt die erforderlichen Informationen und Kontakte
+3 Das Bundesamt berät und unterstützt die Kantone bei der Erstellung und Anpas-
+
+sung ihrer Richtpläne; es vermittelt die erforderlichen Informationen und Kontakte
 zwischen den Bundesstellen und den Kantonen.
 4 Es kann im Namen des Bundes mit den Kantonen Verwaltungsvereinbarungen zur
-Regelung der Zusammenarbeit abschliessen.
 
+Regelung der Zusammenarbeit abschliessen.
 Art. 10
 
 Prüfung
@@ -251,9 +254,9 @@ Genehmigung
 tion (Departement) beantragt dem Bundesrat nach Anhörung des Kantons und der
 Nachbarkantone die Genehmigung des kantonalen Richtplans und seiner Anpassungen oder die Anordnung einer Einigungsverhandlung (Art. 12 RPG).
 2 Sind Anpassungen unbestritten, so genehmigt sie das Departement.
-3 Wird der Inhalt des Richtplans im Rahmen seiner Anweisungen fortgeschrieben,
-so genügt eine unverzügliche Mitteilung an das Bundesamt.
+3 Wird der Inhalt des Richtplans im Rahmen seiner Anweisungen fortgeschrieben, so
 
+genügt eine unverzügliche Mitteilung an das Bundesamt.
 Art. 12
 
 Begehren um Anpassung
@@ -273,8 +276,10 @@ Begehren um Bereinigung
 
 Departement das Bereinigungsverfahren (Art. 7 Abs. 2 und 12 RPG) verlangen.
 2 Das Departement leitet das Begehren an den Bundesrat weiter und beantragt, wer
+
 an der Einigungsverhandlung teilnehmen soll und wie vorzugehen ist.
 3 Kommt keine Einigung zustande, so stellt das Departement dem Bundesrat Antrag
+
 zum Entscheid (Art. 12 Abs. 3 RPG).
 
 4
@@ -293,11 +298,12 @@ Zweck und Inhalt
 
 Aufgaben, soweit sich diese erheblich auf Raum und Umwelt auswirken.
 2 In den Konzepten und Sachplänen zeigt der Bund, wie er von seinem planerischen
-Ermessen Gebrauch machen will, namentlich:
 
+Ermessen Gebrauch machen will, namentlich:
 a.
 
-welche Sachziele er verfolgt und wie er diese aufeinander und mit den Raumordnungszielen abstimmt; und
+welche Sachziele er verfolgt und wie er diese aufeinander und mit den
+Raumordnungszielen abstimmt; und
 
 b.
 
@@ -314,11 +320,12 @@ Formelle und materielle Anforderungen
 1 Räumlich konkrete Aussagen sind nicht nur im Text, sondern auch kartografisch
 
 darzustellen.
-2 Text und
+2 Text
 
-Karten enthalten verbindliche Festlegungen, die nach Festsetzungen,
+und Karten enthalten verbindliche Festlegungen, die nach Festsetzungen,
 Zwischenergebnissen und Vororientierungen (Art. 5 Abs. 2) gegliedert werden können, sowie allenfalls weitere Informationen. Sie geben zudem Aufschluss über die
 zum Verständnis der Festlegungen erforderlichen räumlichen und sachlichen Zusammenhänge (Ausgangslage).
+
 3 Ein konkretes Vorhaben darf erst festgesetzt werden, wenn:
 
 a.
@@ -374,15 +381,17 @@ Erarbeitung und Anpassung
 sungen und die nötigen Grundlagen in enger Zusammenarbeit mit dem Bundesamt.
 Sie berücksichtigt dabei die Richtplanung der Kantone.
 2 Das Bundesamt vermittelt bei räumlichen Konflikten zwischen den Bundesstellen
-sowie zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden Departementes fest, ob die Voraussetzungen erfüllt sind, um die Planung als Konzept
-oder Sachplan im Sinne von Artikel 13 RPG verabschieden zu können.
+
+sowie zwischen Bund und Kantonen. Es stellt zuhanden des antragstellenden Departementes fest, ob die Voraussetzungen erfüllt sind, um die Planung als Konzept oder
+Sachplan im Sinne von Artikel 13 RPG verabschieden zu können.
 3 Die zuständige Bundesstelle und das Bundesamt stellen die für die Konzept- und
 
 Sachplanarbeiten erforderlichen finanziellen und personellen Mittel nach einem im
 Einzelfall festzulegenden Verteilschlüssel gemeinsam bereit.
-4 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine gesamthaft bessere Lösung möglich, so werden die Konzepte und Sachpläne überprüft
-und nötigenfalls gesamthaft überarbeitet oder angepasst.
+4 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine ge-
 
+samthaft bessere Lösung möglich, so werden die Konzepte und Sachpläne überprüft
+und nötigenfalls gesamthaft überarbeitet oder angepasst.
 Art. 18
 
 Zusammenarbeit
@@ -402,14 +411,15 @@ der betroffenen Organisationen und Personen des öffentlichen und privaten
 Rechts, die nicht der Verwaltung angehören, soweit sie mit der Wahrnehmung öffentlicher Aufgaben betraut sind.
 
 2 Wenn ein geltender kantonaler Richtplan die Erreichung der mit einem Sachplan
-angestrebten Ziele verhindern oder unverhältnismässig erschweren würde, koordinieren der Kanton und die zuständige Bundesstelle die Verfahren für die entsprechende Anpassung des Richtplans und für die Erarbeitung des Sachplans miteinander.
 
+angestrebten Ziele verhindern oder unverhältnismässig erschweren würde, koordinieren der Kanton und die zuständige Bundesstelle die Verfahren für die entsprechende Anpassung des Richtplans und für die Erarbeitung des Sachplans miteinander.
 Art. 19
 
 Anhörung der Kantone und Gemeinden; Information
 und Mitwirkung der Bevölkerung
 
 1 Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den
+
 betroffenen Kantonen zu. Sie teilt ihnen mit, wie die Information und die Mitwirkungsmöglichkeiten der Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.
 2 Die
 
@@ -469,8 +479,8 @@ das Konzept oder der Sachplan die übrigen raumrelevanten Anliegen von
 Bund und Kantonen sachgerecht berücksichtigt.
 
 3 Er genehmigt entsprechende Anpassungen kantonaler Richtpläne wenn möglich
-gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
 
+gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
 Art. 22
 
 Verbindlichkeit
@@ -488,7 +498,6 @@ Standes der Planungen von Bund und Kantonen im Zeitpunkt der Festsetzung beurtei
 7
 
 700.1
-
 Art. 23
 
 Landes-, Regional- und Ortsplanung
@@ -500,7 +509,9 @@ Verhältnis der Sachpläne zu den kantonalen Richtplänen
 Anordnungen sind für den Kanton so weit verbindlich, als der Bund im betreffenden
 Bereich von Verfassungs und Gesetzes wegen über entsprechende Kompetenzen
 verfügt.
-2 Soweit die Anpassung eines kantonalen Richtplans auf Anordnungen eines Sachplans beruht, wird sie vom Bund als Fortschreibung zur Kenntnis genommen.
+2 Soweit die Anpassung eines kantonalen Richtplans auf Anordnungen eines Sach-
+
+plans beruht, wird sie vom Bund als Fortschreibung zur Kenntnis genommen.
 
 2. Abschnitt: Information und Koordination
 Art. 24
@@ -518,6 +529,7 @@ Koordination
 von Bewilligungen und Konzessionen für raumwirksame Massnahmen prüfen die
 Bundesstellen, ob die Planungspflicht mit Blick auf den Entscheid hinreichend erfüllt ist.
 2 Muss ein Richtplan angepasst werden, so koordiniert das Bundesamt die Verfahren
+
 zwischen Bund und Kanton.
 
 4. Kapitel: Fruchtfolgeflächen
@@ -532,7 +544,8 @@ und die Kunstwiesen in Rotation sowie die ackerfähigen Naturwiesen, und werden
 mit Massnahmen der Raumplanung gesichert.
 2 Sie sind mit Blick auf die klimatischen Verhältnisse (Vegetationsdauer, Nieder-
 
-schläge), die Beschaffenheit des Bodens (Bearbeitbarkeit, Nährstoff- und Wasserhaushalt) und die Geländeform (Hangneigung, Möglichkeit maschineller Bewirtschaftung) zu bestimmen; die Bedürfnisse des ökologischen Ausgleichs sind zu berücksichtigen.
+schläge), die Beschaffenheit des Bodens (Bearbeitbarkeit, Nährstoff- und Wasserhaushalt) und die Geländeform (Hangneigung, Möglichkeit maschineller Bewirtschaftung) zu bestimmen; die Bedürfnisse des ökologischen Ausgleichs sind zu
+berücksichtigen.
 3 Ein Mindestumfang an Fruchtfolgeflächen wird benötigt, damit in Zeiten gestörter
 
 Zufuhr die ausreichende Versorgungsbasis des Landes im Sinne der Ernährungsplanung gewährleistet werden kann.
@@ -551,6 +564,7 @@ Richtwerte des Bundes
 
 Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartementes Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für
 deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.
+
 2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
 
 und Planungen, die den Richtwerten zu Grunde liegen.
@@ -576,8 +590,11 @@ Sicherung der Fruchtfolgeflächen
 1 Die Kantone sorgen dafür, dass die Fruchtfolgeflächen den Landwirtschaftszonen
 
 zugeteilt werden; sie zeigen in ihren Richtplänen die dazu erforderlichen Massnahmen.
-2 Sie stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen
+2 Sie
+
+stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen
 (Art. 29) dauernd erhalten bleibt. Soweit dieser Anteil nicht ausserhalb der Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für unerschlossene Gebiete in Bauzonen.
+
 3 Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorüber-
 
 gehende Nutzungszonen bestimmen (Art. 37 RPG).
@@ -602,8 +619,10 @@ Art. 31
 
 lem Recht erstellt das Gemeinwesen eine Übersicht über den Stand der Erschliessung.
 2 Die Übersicht zeigt die Teile der Bauzone, die auf Grund abgeschlossener Planung
+
 und Erschliessung baureif sind oder bei zielstrebiger Weiterführung der bisher erbrachten Leistungen voraussichtlich innert fünf Jahren baureif gemacht werden können.
 3 Das Gemeinwesen verfolgt die bauliche Entwicklung, stellt die Nutzungsreserven
+
 im weitgehend überbauten Gebiet fest und führt die Übersicht nach.
 4 Die Übersicht kann von jeder Person eingesehen werden.
 
@@ -633,9 +652,9 @@ Allgemeine Zonenkonformität von Bauten und Anlagen
 in der Landwirtschaftszone (Art. 16a Abs. 1–3 RPG)
 
 1 In der Landwirtschaftszone zonenkonform sind Bauten und Anlagen, wenn sie der
+
 bodenabhängigen Bewirtschaftung oder der inneren Aufstockung dienen oder – in
 den dafür vorgesehenen Gebieten gemäss Artikel 16a Absatz 3 RPG – für eine
-
 10
 
 Raumplanungsverordnung
@@ -695,9 +714,10 @@ Gemeinschaftliche Stallbauten
 
 Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürlichen
 Person stehen, können für mehrere Betriebe gemeinsam erstellt werden, wenn:
-a.
+a.2 die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte
+Betriebs- oder Betriebszweiggemeinschaft bilden;
 
-die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Tierhaltungsgemeinschaft bilden;
+2
 
 b.
 
@@ -708,20 +728,21 @@ c.
 
 der Gemeinschaftsvertrag zum Zeitpunkt der Baubewilligung noch für mindestens zehn Jahre Gültigkeit hat.
 
+Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+11
+
+700.1
 Art. 36
+
+Landes-, Regional- und Ortsplanung
 
 Innere Aufstockungen im Bereich der Tierhaltung
 
 1 Als innere Aufstockung (Art. 16a Abs. 2 RPG) gilt die Errichtung von Bauten und
 
 Anlagen für die bodenunabhängige Tierhaltung, wenn der Betrieb nur mit dem Zusatzeinkommen voraussichtlich längerfristig bestehen kann, und wenn:
-
-11
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
 a.
 
 der Deckungsbeitrag der bodenunabhängigen Produktion kleiner ist als jener
@@ -732,6 +753,7 @@ b.
 das Trockensubstanzpotenzial des Pflanzenbaus einem Anteil von mindestens 70 Prozent des Trockensubstanzbedarfs des Tierbestandes entspricht.
 
 2 Deckungsbeitrags- und Trockensubstanzvergleich sind anhand von Standardwerten
+
 vorzunehmen. Sofern Standardwerte fehlen, ist auf vergleichbare Kalkulationsdaten
 abzustellen.
 3 Führt das Deckungsbeitragskriterium zu einem höheren Aufstockungspotenzial als
@@ -772,30 +794,32 @@ Art. 39
 
 Bauten in Streusiedlungsgebieten und landschaftsprägende Bauten
 
-1 In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räum-
+1 In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räumlich
 
-lich festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende räumliche Entwicklung gestärkt werden soll, können die Kantone als standortgebunden (Art. 24 Bst. a RPG) bewilligen:
-a.
-
+festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende
+räumliche Entwicklung gestärkt werden soll, können die Kantone als standortgebunden (Art. 24 Bst. a RPG) bewilligen:
 12
+
+Raumplanungsverordnung
+
+700.1
+
+a.
 
 die Änderung der Nutzung bestehender Bauten, die Wohnungen enthalten,
 zu landwirtschaftsfremden Wohnzwecken, wenn sie nach der Änderung
 ganzjährig bewohnt werden;
 
-Raumplanungsverordnung
-
 b.
-
-700.1
 
 die Änderung der Nutzung bestehender Bauten oder Gebäudekomplexe, die
 Wohnungen enthalten, zu Zwecken des örtlichen Kleingewerbes (beispielsweise Käsereien, holzverarbeitende Betriebe, mechanische Werkstätten,
 Schlossereien, Detailhandelsläden, Wirtshäuser); der Gewerbeteil darf in der
 Regel nicht mehr als die Hälfte der Baute oder des Gebäudekomplexes beanspruchen.
 
-2 Die Kantone können die Änderung der Nutzung bestehender, als landschaftsprägend geschützter Bauten als standortgebunden bewilligen, wenn:
+2 Die Kantone können die Änderung der Nutzung bestehender, als landschaftsprä-
 
+gend geschützter Bauten als standortgebunden bewilligen, wenn:
 a.
 
 Landschaft und Bauten als Einheit schützenswert sind und im Rahmen der
@@ -850,10 +874,9 @@ Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
 1 Die Möglichkeit, in landwirtschaftlich nicht mehr benötigten Bauten und Anlagen
 
 einen betriebsnahen nichtlandwirtschaftlichen Nebenbetrieb einzurichten, steht ausschliesslich landwirtschaftlichen Gewerben im Sinne des bundesrechtlichen Begriffs
-gemäss Artikel 7 des Bundesgesetzes vom 4. Oktober 19912 über das bäuerliche
+gemäss Artikel 7 des Bundesgesetzes vom 4. Oktober 19913 über das bäuerliche
 Bodenrecht offen. Diese müssen, um weiterbestehen zu können, auf das dadurch erzielte Zusatzeinkommen angewiesen sein. Die Gesuchstellerin oder der Gesuchsteller hat dies mit einem Betriebskonzept nachzuweisen.
-
-2
+3
 
 SR 211.412.11
 
@@ -920,38 +943,41 @@ die zonenwidrig genutzte Fläche innerhalb oder ausserhalb des bestehenden
 Gebäudevolumens um insgesamt mehr als 100 m2 erweitert wird.
 
 4 Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt
+
 der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an
 ihrer Nutzung ein ununterbrochenes Interesse besteht. Sofern dies objektiv geboten
-erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren Baute oder Anlage geringfügig abweichen.
 
 14
 
 Raumplanungsverordnung
 
-Art. 42a3
-
 700.1
+
+erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren Baute oder Anlage geringfügig abweichen.
+Art. 42a4
 
 Änderung landwirtschaftlicher Wohnbauten zwecks
 landwirtschaftsfremder Wohnnutzung (Art. 24d Abs. 1 RPG)
 
 1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
+
 welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
 2 Für landwirtschaftliche Wohnbauten, die rechtmässig bestanden, bevor das betref-
 
-fende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde, können innerhalb des bestehenden Gebäudevolumens Erweiterungen bis zu den
-Grenzen von Artikel 42 Absatz 3 Buchstaben a und b zugelassen werden.
-3 In beiden Fällen kann der Wiederaufbau nach Zerstörung durch höhere Gewalt zu-
+fende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts
+wurde, können innerhalb des bestehenden Gebäudevolumens Erweiterungen bis zu
+den Grenzen von Artikel 42 Absatz 3 Buchstaben a und b zugelassen werden.
+3 In beiden Fällen kann der Wiederaufbau nach Zerstörung durch höhere Gewalt
 
-gelassen werden.
+zugelassen werden.
 Art. 43
 
 Zonenwidrig gewordene gewerbliche Bauten und Anlagen
 (Art. 37a RPG)
 
 1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
-Bauten und Anlagen, können bewilligt werden, wenn:
 
+Bauten und Anlagen, können bewilligt werden, wenn:
 a.
 
 die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
@@ -985,14 +1011,7 @@ rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerec
 mens um mehr als 100 m2 erweitert werden, so darf dies nur dann bewilligt werden,
 wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
 
-5. Abschnitt: Anmerkung im Grundbuch
-Art. 44
-1 Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit
-
-Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
-Grundstück anmerken:
-
-3
+4
 
 Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003
 1489).
@@ -1003,6 +1022,12 @@ Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 
 
 Landes-, Regional- und Ortsplanung
 
+5. Abschnitt: Anmerkung im Grundbuch
+Art. 44
+1 Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit
+
+Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
+Grundstück anmerken:
 a.
 
 die Existenz eines nichtlandwirtschaftlichen Nebenbetriebs (Art. 24b RPG);
@@ -1032,8 +1057,9 @@ Raumbeobachtung
 
 Bauen ausserhalb der Bauzonen auf die räumliche Entwicklung und die Landschaft
 auswirkt.
-2 Die Kantone erteilen dem Bundesamt die zu diesem Zweck erforderlichen Auskünfte.
+2 Die Kantone erteilen dem Bundesamt die zu diesem Zweck erforderlichen Aus-
 
+künfte.
 Art. 46
 
 Mitteilungen der Kantone über die Änderung von Nutzungsplänen
@@ -1046,13 +1072,12 @@ Berichterstattung gegenüber der kantonalen Genehmigungsbehörde
 
 1 Die Behörde, welche die Nutzungspläne erlässt, erstattet der kantonalen Genehmi-
 
-gungsbehörde (Art. 26 Abs. 1 RPG) Bericht darüber, wie die Nutzungspläne die
-Ziele und Grundsätze der Raumplanung (Art. 1 und 3 RPG), die Anregungen aus
-der Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes
-(Art. 13 RPG) und den Richtplan (Art. 8 RPG) berücksichtigen und wie sie den
-Anforderungen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
-2 Insbesondere legt sie dar, welche Nutzungsreserven im weitgehend überbauten Gebiet bestehen und wie diese Reserven haushälterisch genutzt werden sollen.
+gungsbehörde (Art. 26 Abs. 1 RPG) Bericht darüber, wie die Nutzungspläne die Ziele und Grundsätze der Raumplanung (Art. 1 und 3 RPG), die Anregungen aus der
+Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes (Art. 13
+RPG) und den Richtplan (Art. 8 RPG) berücksichtigen und wie sie den Anforderungen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
+2 Insbesondere legt sie dar, welche Nutzungsreserven im weitgehend überbauten Ge-
 
+biet bestehen und wie diese Reserven haushälterisch genutzt werden sollen.
 16
 
 Raumplanungsverordnung
@@ -1077,20 +1102,20 @@ Art. 49
 Verfahrenskoordination
 
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19934 über das
+besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 19935 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 19915 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
+Bundesgesetzes vom 4. Oktober 19916 über das bäuerliche Bodenrecht oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht
 dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht untersteht.
 Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 19896 über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 19897 über die Raumplanung wird aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 4. Oktober 19937 über das bäuerliche Bodenrecht wird wie
+Die Verordnung vom 4. Oktober 19938 über das bäuerliche Bodenrecht wird wie
 folgt geändert:
 Gliederungstitel vor Art. 4a
 
@@ -1099,10 +1124,11 @@ Art. 4a
 ...
 Gliederungstitel vor Art. 5
 Aufgehoben
-4
+
 5
 6
 7
+8
 
 SR 211.412.110
 SR 211.412.11
@@ -1123,7 +1149,7 @@ Art. 52
 
 1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
 
-20. März 19988 hängig sind, werden nach neuem Recht beurteilt.
+20. März 19989 hängig sind, werden nach neuem Recht beurteilt.
 2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
 
 sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
@@ -1134,7 +1160,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
-8
+9
 
 18
 
