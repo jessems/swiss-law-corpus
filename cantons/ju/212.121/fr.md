@@ -1,0 +1,249 @@
+---
+jurisdiction: "JU"
+number: "212.121"
+title: "Décret sur le service de l'état civil"
+lang: "fr"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/46831/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8803"
+format: "pdf"
+---
+
+212.121
+
+Décret
+sur le service de l'état civil
+du 25 avril 2001
+
+Le Parlement de la République et Canton du Jura,
+vu les articles 39 à 49 et 97 à 103 du Code civil suisse (CC)1),
+vu l'ordonnance fédérale du 1er juin 1953 sur l'état civil (OEC)2),
+vu l'article 19 de la loi d'introduction du Code civil suisse du 9 novembre 1978
+(LiCC)3),
+arrête :
+
+SECTION 1 : Organisation de l'état civil
+Principe
+
+Article premier L'activité liée à l'état civil est une tâche relevant du Canton.
+
+Arrondissements
+
+Art. 2 1 Le territoire cantonal est divisé en trois arrondissements de l'état civil.
+2
+
+Chaque district forme un arrondissement.
+
+3
+
+Pour la célébration du mariage, l'officier de l'état civil se déplace dans la
+commune choisie par les futurs époux, pour autant que la salle soit agréée
+par le Service de l'état civil et des habitants.
+Office de l'état
+civil
+
+Art. 3 1 Chaque arrondissement est pourvu d'un office de l'état civil.
+2
+
+Les offices sont rattachés administrativement au Service de l'état civil et des
+habitants.
+SECTION 2 : Office de l'état civil
+Personnel
+
+Art. 4 Chaque office de l'état civil est doté du personnel nécessaire à
+l'exécution des tâches qui lui incombent.
+
+Chef de l'office,
+suppléant
+
+Art. 5 Le Gouvernement désigne parmi les officiers de l'état civil le chef de
+l'office ainsi qu'un suppléant.
+1
+
+212.121
+Statut
+
+Art. 6 1 Les officiers de l'état civil et les autres employés de l'office ont le
+statut de fonctionnaires.
+2
+
+Leurs rapports de service sont régis par la loi sur le statut des magistrats,
+fonctionnaires et employés de la République et Canton du Jura4), sous
+réserve de la législation fédérale.
+Eligibilité
+
+Art. 7 Tout citoyen suisse qui a l'exercice des droits civils peut être nommé
+en qualité d'officier de l'état civil aux conditions fixées par la législation
+fédérale.
+
+Formation et
+examen
+
+Art. 8 1 L'officier de l'état civil est nommé sous réserve de la réussite, dans
+l'année qui suit sa nomination, d'un examen portant sur les connaissances
+professionnelles nécessaires à l'exercice de ses fonctions.
+2
+
+Le Service de l'état civil et des habitants organise les cours de formation et
+les examens.
+Tâches des
+officiers de l'état
+civil
+
+Art. 9 Les officiers de l'état civil tiennent les registres prévus par le droit
+fédéral, reçoivent les déclarations relatives à l'état civil, établissent les
+communications et délivrent les extraits, dirigent la procédure préparatoire du
+mariage et célèbrent les mariages.
+
+Langue officielle
+
+Art. 10 1 Les registres sont tenus en langue française.
+2
+
+Sur requête préalable, les extraits et les communications adressés aux
+autorités ou aux citoyens de la commune d'Ederswiler sont établis en langue
+allemande.
+Publication
+
+Art. 11 Les naissances, les décès et les célébrations de mariage peuvent
+être publiés dans les journaux locaux ou dans le Journal officiel, sauf en cas
+d'opposition préalable des personnes intéressées.
+SECTION 3 : Surveillance
+
+Autorités de
+surveillance
+
+Art. 12 1 Le Service de l'état civil et des habitants est l'autorité inférieure de
+surveillance.
+2
+
+La Cour administrative du Tribunal cantonal est l'autorité supérieure de
+surveillance.
+3
+
+Le Gouvernement est l'autorité compétente en matière disciplinaire.
+2
+
+212.121
+Service de l'état
+civil et des
+habitants
+
+Art. 13 Le Service de l'état civil et des habitants est l'autorité compétente
+pour les tâches que la législation fédérale attribue à l'autorité cantonale de
+surveillance; les articles 14 et 15 demeurent réservés.
+
+Cour
+administrative
+
+Art. 14 La Cour administrative a les attributions suivantes :
+a) elle statue en instance supérieure sur les recours formés contre les
+décisions des officiers de l'état civil;
+b) elle est l'autorité de recours contre les décisions du Service de l'état civil et
+des habitants.
+
+Gouvernement
+
+Art. 15 Le Gouvernement a les attributions suivantes :
+a) il dirige les enquêtes disciplinaires contre les officiers de l'état civil et
+prononce les peines prévues par la législation fédérale, à l'exception de la
+révocation;
+b) il soumet au Tribunal cantonal les propositions de révocation d'officiers de
+l'état civil.
+SECTION 4 : Procédure préparatoire et célébration du mariage
+
+Compétence
+
+Art. 16 Les officiers de l'état civil sont seuls compétents pour exécuter la
+procédure préparatoire du mariage et pour procéder à la célébration des
+mariages.
+
+Salle des
+mariages
+
+Art. 17 1 Les communes mettent gratuitement à disposition une salle pour la
+célébration des mariages.
+2
+
+Plusieurs communes peuvent s'associer pour disposer d'une salle commune.
+SECTION 5 : Emoluments
+Emoluments
+
+Art. 18 Les émoluments perçus en matière d'état civil sont fixés par la législation fédérale.
+SECTION 6 : Dispositions pénales et finales
+
+Poursuite pénale
+
+Art. 19 La violation de l'obligation de déclarer (art. 40 CC) est poursuivie
+pénalement conformément aux dispositions du Code de procédure pénale5).
+
+3
+
+212.121
+
+Dispositions
+complémentaires
+
+Art. 20 Le Gouvernement édicte, par voie d'ordonnance, les dispositions
+complémentaires nécessaires à l'application de la législation fédérale et du
+présent décret.
+
+Disposition
+transitoire
+
+Art. 21 Le Gouvernement peut, si nécessaire, autoriser certains officiers de
+l'état civil à poursuivre leur activité jusqu'au transfert complet des registres à
+l'office cantonal de l'état civil.
+
+Abrogation
+
+Art. 22 1 Le décret du 25 avril 1985 sur le service de l'état civil est abrogé.
+2
+
+Il demeure applicable aux officiers de l'état civil mis au bénéfice d'une
+autorisation selon l'article 21.
+Modification
+
+Art. 23 Le décret d'organisation du Gouvernement et de l'administration
+cantonale du 25 octobre 19906) est modifié comme il suit :
+Article 119, lettre c
+…7)
+Article 120
+…7)
+
+Entrée en
+vigueur
+
+Art. 24 Le Gouvernement fixe l'entrée en vigueur8) du présent décret.
+Delémont, le 25 avril 2001
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Marcel Hubleur
+Le vice-chancelier : Jean-Claude Montavon
+
+Approuvé par le Département fédéral de justice et police le 29 janvier 2003
+
+4
+
+212.121
+
+1)
+
+RS 210
+RS 211.112.1
+3)
+RSJU 211.1
+4)
+RSJU 173.11
+5)
+RSJU 321.1
+6)
+RSJU 172.111
+7)
+Texte inséré dans ledit décret
+8) er
+1 janvier 2003
+2)
+
+5
