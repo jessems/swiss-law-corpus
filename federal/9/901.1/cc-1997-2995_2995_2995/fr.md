@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Loi fédérale du 21 mars 1997 sur l'aide aux investissements dans les régions de montagne (LIM)"
 short: "LIM"
 lang: "fr"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20020901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20020901-fr-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20030301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans les régions de montagne
 901.1
 
 (LIM)
-du 21 mars 1997 (Etat le 6 août 2002)
+du 21 mars 1997 (Etat le 4 février 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22quater et 31bis, al. 3, let. c, de la constitution fédérale1;
@@ -283,7 +283,7 @@ globale. Le canton règle les modalités d’application.
 4
 
 Actuellement «Secrétariat d’Etat à l’économie» (art. 5 de l’O du 14 juin 1999 sur
-l’organisation du Département fédéral de l’économie - RS 172.216.1)
+l’organisation du Département fédéral de l’économie – RS 172.216.1)
 (voir RO 2000 187 art. 9).
 FF 1991 IV 205
 
@@ -314,10 +314,9 @@ c.
 
 recense les communes et les sous-régions pour lesquelles la preuve est donnée que le maintien, la modernisation et le développement des infrastructures de base excèdent leurs capacités financières.
 
-3 La justification du besoin au sens du 2e alinéa, lettre c, doit tenir compte des pres-
+3 La justification du besoin au sens de l’al. 2, let. c, doit tenir compte des prestations
+fournies au titre de la péréquation financière aux niveaux fédéral, cantonal et régional.
 
-tations fournies au titre de la péréquation financière aux niveaux fédéral, cantonal et
-régional.
 Art. 18
 
 Aides financières
@@ -473,8 +472,7 @@ Communes: Eggiwil, Landiswil, Langnau im Emmental, Lauperswil, Röthenbach im Em
 Jura-Bienne
 Communes: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La Heutte,
 La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte,
-Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE),
-Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
+Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE), Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
 Tavannes, Vauffelin.
 Oberland-Ost
 Communes: Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Gadmen, Grindelwald,
@@ -500,7 +498,8 @@ Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mir
 8
 
 Mise à jour selon le ch. I des O du 13 déc. 1999 (RO 2000 179), du 9 janv. 2002
-(RO 2002 290) et du 29 mai 2002, en vigueur depuis le 1er sept. 2002 (RO 2002 2504).
+(RO 2002 290), du 29 mai 2002 (RO 2002 2504) et du 18 déc. 2002, en vigueur depuis
+le 1er mars 2003 (RO 2003 267).
 
 Aide aux investissements dans les régions de montagne - LF
 
@@ -514,8 +513,7 @@ Burgdorf, Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsa
 RegioHER
 Communes: Alberswil, Altbüron, Altishofen, Buchs (LU), Buttisholz, Doppleschwand, Ebersecken, Egolzwil, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Grossdietwil,
 Grosswangen, Hasle (LU), Hergiswil bei Willisau, Kottwil, Luthern, Marbach LU), Menznau,
-Nebikon, Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Uffikon, Ufhusen, Wauwil,
-Werthenstein, Willisau Land, Willisau Stadt, Wolhusen, Zell (LU).
+Nebikon, Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Uffikon, Ufhusen, Wauwil, Werthenstein, Willisau Land, Willisau Stadt, Wolhusen, Zell (LU).
 Uri
 Communes: Altdorf (UR), Andermatt, Attinghausen, Bauen, Bürglen (UR), Erstfeld, Flüelen,
 Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf (UR), Seelisberg, Silenen, Sisikon, Spiringen, Unterschächen, Wassen.
@@ -533,8 +531,7 @@ Glarner Hinterland-Sernftal
 Communes: Betschwanden, Braunwald, Diesbach (GL), Elm, Engi, Haslen, Hätzingen, Leuggelbach, Linthal, Luchsingen, Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi,
 Sool.
 Sense
-Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers,
-Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
+Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
 Communes: Avry-devant-Pont, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Enney, Estavannens, Grandvillard, Gruyères,
 Gumefens, Hauteville, Haut-Intyamon, Jaun, La Roche, La Tour-de-Trême, Le Bry, Le Pâquier
@@ -559,8 +556,7 @@ Senèdes, Treyvaux, Villarlod, Villarsel-le-Gibloux, Vuisternens-en-Ogoz, Zénau
 Thal
 Communes: Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank (SO), Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr.
 Appenzell A.Rh.
-Communes: Bühler, Eggersriet, Gais, Grub (AR), Heiden, Herisau, Hundwil, Lutzenberg,
-Oberegg, Rehetobel, Reute (AR), Schönengrund, Schwellbrunn, Speicher, Stein (AR), Teufen
+Communes: Bühler, Eggersriet, Gais, Grub (AR), Heiden, Herisau, Hundwil, Lutzenberg, Oberegg, Rehetobel, Reute (AR), Schönengrund, Schwellbrunn, Speicher, Stein (AR), Teufen
 (AR), Trogen, Urnäsch, Wald (AR), Waldstatt, Walzenhausen, Wolfhalden.
 Appenzell I.Rh.
 Communes: Appenzell, Gonten, Rüte, Schlatt-Haslen, Schwende.
@@ -680,7 +676,7 @@ Chablais (valaisan et vaudois)
 Communes: Aigle, Bex, Champéry, Chessel, Collombey-Muraz, Corbeyrier, Evionnaz, Gryon,
 Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dessous,
 Ormont-Dessus, Port-Valais, Rennaz, Roche (VD), St-Gingolph, St-Maurice, Troistorrents,
-Val-d’Illiez, Vérossaz, Vionnaz, Vouvry, Yvorne.
+Val-d’Illiez, Vérossaz, Villeneuve, Vionnaz, Vouvry, Yvorne.
 
 12
 

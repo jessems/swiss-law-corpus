@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)"
 short: "IHG"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20020901-de-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20030301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 901.1
 
 (IHG)
-vom 21. März 1997 (Stand am 6. August 2002)
+vom 21. März 1997 (Stand am 4. Februar 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c der
@@ -48,8 +48,7 @@ eine nachhaltige Entwicklung im Berggebiet gewährleisten;
 
 e.
 
-die Zusammenarbeit zwischen Gemeinden, Teilregionen und Regionen
-fördern;
+die Zusammenarbeit zwischen Gemeinden, Teilregionen und Regionen fördern;
 
 und so zur Verkleinerung der wirtschaftlichen und sozialen Disparitäten beitragen.
 Art. 2
@@ -195,8 +194,7 @@ Rückzahlungsfrist
 
 1 Die gewährten Investitionshilfedarlehen müssen spätestens nach 30 Jahren zurück-
 
-bezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf
-Jahre hinausschieben.
+bezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf Jahre hinausschieben.
 2 Bei der Festlegung der Rückzahlungsfrist ist in der Regel der Lebensdauer der
 unterstützten Anlagen oder den Abschreibungsbestimmungen des für öffentliche
 Körperschaften geltenden Rechnungsmodells Rechnung zu tragen.
@@ -459,10 +457,8 @@ Wila, Wildberg.
 Oberes Emmental
 Gemeinden: Eggiwil, Landiswil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 Jura-Bienne
-Gemeinden: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE),
-Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La
-Heutte, La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte, Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE),
-Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
+Gemeinden: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La Heutte, La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte,
+Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE), Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
 Tavannes, Vauffelin.
 Oberland-Ost
 Gemeinden: Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Gadmen, Grindelwald,
@@ -487,9 +483,9 @@ Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mir
 
 8
 
-Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179), der V vom
-9. Januar 2002 (AS 2002 290) und der V vom 29. Mai 2002, in Kraft seit 1. Sept. 2002
-(AS 2002 2504).
+Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179), vom 9. Januar 2002
+(AS 2002 290), vom 29. Mai 2002 (AS 2002 2504) und vom 18. Dez. 2002, in Kraft seit
+1. März 2003 (AS 2003 267).
 
 Investitionshilfe für Berggebiete - BG
 
@@ -572,7 +568,8 @@ Medels im Rheinwald, Mutten, Nufenen, Paspels, Patzen-Fardün, Pignia, Portein, 
 Präz, Rodels, Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
 Prättigau
 Gemeinden: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
-Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina, Valzeina.
+Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
+Valzeina.
 
 10
 
@@ -663,7 +660,7 @@ Chablais (valaisan et vaudois)
 Gemeinden: Aigle, Bex, Champéry, Chessel, Collombey-Muraz, Corbeyrier, Evionnaz, Gryon,
 Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dessous,
 Ormont-Dessus, Port-Valais, Rennaz, Roche (VD), St-Gingolph, St-Maurice, Troistorrents,
-Val-d’Illiez, Vérossaz, Vionnaz, Vouvry, Yvorne.
+Val-d’Illiez, Vérossaz, Villeneuve, Vionnaz, Vouvry, Yvorne.
 Centre-Jura
 Gemeinden: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan,
 Villeret.
