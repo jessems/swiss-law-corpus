@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale"
 lang: "fr"
-version: "2002-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20021122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20021122-fr-pdf-a.pdf"
+version: "2003-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20030619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20030619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 19931
 Instrument d’adhésion déposé par la Suisse le 29 novembre 1994
 Entrée en vigueur pour la Suisse le 29 décembre 1994
 
-(Etat le 5 août 2003)
+(Etat le 18 janvier 2005)
 
 Les Etats parties à la présente Convention,
 considérant que la Charte des Nations Unies2 est fondée sur les principes de la dignité et de l’égalité de tous les êtres humains, et que tous les Etats Membres se sont
@@ -38,8 +38,8 @@ et en quelque endroit qu’ils existent, et que la Déclaration sur l’octroi d
 considérant que la Déclaration des Nations Unies sur l’élimination de toutes les
 formes de discrimination raciale, du 20 novembre 1963 (résolution 1904 [XVIII] de
 l’Assemblée générale), affirme solennellement la nécessité d’éliminer rapidement
-toutes les formes et toutes les manifestations de discrimination raciale dans toutes
-les parties du monde et d’assurer la compréhension et le respect de la dignité de la
+toutes les formes et toutes les manifestations de discrimination raciale dans toutes les
+parties du monde et d’assurer la compréhension et le respect de la dignité de la
 personne humaine,
 convaincus que toute doctrine de supériorité fondée sur la différenciation entre les
 races est scientifiquement fausse, moralement condamnable et socialement injuste et
@@ -63,7 +63,8 @@ peuples ainsi que la coexistence harmonieuse des personnes au sein d’un même 
 convaincus que l’existence de barrières raciales est incompatible avec les idéals de
 toute société humaine,
 alarmés par les manifestations de discrimination raciale qui existent encore dans
-certaines régions du monde et par les politiques gouvernementales fondées sur la supériorité ou la haine raciale, telles que les politiques d’apartheid, de ségrégation ou
+certaines régions du monde et par les politiques gouvernementales fondées sur la
+supériorité ou la haine raciale, telles que les politiques d’apartheid, de ségrégation ou
 de séparation,
 résolus à adopter toutes les mesures nécessaires pour l’élimination rapide de toutes
 les formes et de toutes les manifestations de discrimination raciale et à prévenir et
@@ -133,10 +134,7 @@ la discrimination raciale ou de la perpétuer là où elle existe;
 
 d)
 
-Chaque Etat partie doit, par tous les moyens appropriés, y compris, si les
-circonstances l’exigent, des mesures législatives, interdire la discrimination
-raciale pratiquée par des personnes, des groupes ou des organisations et y
-mettre fin;
+Chaque Etat partie doit, par tous les moyens appropriés, y compris, si les circonstances l’exigent, des mesures législatives, interdire la discrimination raciale pratiquée par des personnes, des groupes ou des organisations et y mettre fin;
 
 e)
 
@@ -173,8 +171,9 @@ a)
 
 A déclarer délits punissables par la loi toute diffusion d’idées fondées sur la
 supériorité ou la haine raciale, toute incitation à la discrimination raciale,
-ainsi que tous actes de violence, ou provocation à de tels actes, dirigés contre toute race ou tout groupe de personnes d’une autre couleur ou d’une autre origine ethnique, de même que toute assistance apportée à des activités
-racistes, y compris leur financement;
+ainsi que tous actes de violence, ou provocation à de tels actes, dirigés contre
+toute race ou tout groupe de personnes d’une autre couleur ou d’une autre
+origine ethnique, de même que toute assistance apportée à des activités racistes, y compris leur financement;
 
 b)
 
@@ -210,14 +209,13 @@ c)
 
 Droits politiques, notamment droit de participer aux élections – de voter et
 d’être candidat – selon le système du suffrage universel et égal, droit de
-prendre part au gouvernement ainsi qu’à la direction des affaires publiques,
+prendre part au gouvernement ainsi qu’à la direction des affaires publiques, à
 
 Elimination de toutes les formes de discrimination raciale
 
 0.104
 
-à tous les échelons, et droit d’accéder, dans des conditions d’égalité, aux
-fonctions publiques;
+tous les échelons, et droit d’accéder, dans des conditions d’égalité, aux fonctions publiques;
 d)
 
 Autres droits civils, notamment:
@@ -276,7 +274,8 @@ dénommé le Comité) composé de dix-huit experts connus pour leur haute morali
 leur impartialité, qui sont élus par les Etats parties parmi leurs ressortissants et qui
 siègent à titre individuel, compte tenu d’une répartition géographique équitable et de
 la représentation des différentes formes de civilisation ainsi que des principaux systèmes juridiques.
-2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi parmi ses ressortissants.
+2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
+parmi ses ressortissants.
 3. La première élection aura lieu six mois après la date de l’entrée en vigueur de la
 présente Convention. Trois mois au moins avant la date de chaque élection, le Secrétaire général de l’Organisation des Nations Unies envoie une lettre aux Etats parties pour les inviter à présenter leurs candidatures dans un délai de deux mois. Le
 Secrétaire général dresse une liste par ordre alphabétique de tous les candidats ainsi
@@ -310,8 +309,8 @@ pour la période où ceux-ci s’acquittent de fonctions au Comité.
 Art. 9
 1. Les Etats parties s’engagent à présenter au Secrétaire général de l’Organisation
 des Nations Unies, pour examen par le Comité, un rapport sur les mesures d’ordre
-législatif, judiciaire, administratif ou autre qu’ils ont arrêtées et qui donnent effet
-aux dispositions de la présente Convention:
+législatif, judiciaire, administratif ou autre qu’ils ont arrêtées et qui donnent effet aux
+dispositions de la présente Convention:
 a)
 
 dans un délai d’un an à compter de l’entrée en vigueur de la Convention,
@@ -332,7 +331,8 @@ Art. 10
 2. Le Comité élit son bureau pour une période de deux ans.
 3. Le Secrétaire général de l’Organisation des Nations Unies assure le secrétariat du
 Comité.
-4. Le Comité tient normalement ses réunions au Siège de l’Organisation des Nations Unies.
+4. Le Comité tient normalement ses réunions au Siège de l’Organisation des Nations
+Unies.
 Art. 11
 1. Si un Etat partie estime qu’un autre Etat également partie n’applique pas les dispositions de la présente Convention, il peut appeler l’attention du Comité sur la
 question. Le Comité transmet alors la communication à l’Etat partie intéressé. Dans
@@ -399,7 +399,8 @@ soumet au Président du Comité un rapport contenant ses conclusions sur toutes 
 questions de fait relatives au litige entre les parties et renfermant les recommandations qu’elle juge opportunes en vue de parvenir à un règlement amiable du différend.
 2. Le Président du Comité transmet le rapport de la Commission à chacun des Etats
 parties au différend. Lesdits Etats font savoir au Président du Comité, dans un délai
-de trois mois, s’ils acceptent, ou non, les recommandations contenues dans le rapport de la Commission.
+de trois mois, s’ils acceptent, ou non, les recommandations contenues dans le rapport
+de la Commission.
 3. Une fois expiré le délai prévu au par. 2 du présent article, le Président du Comité
 communique le rapport de la Commission et les déclarations des Etats parties intéressés aux autres Etats parties à la Convention.
 Art. 14
@@ -420,7 +421,9 @@ par l’Etat partie intéressé auprès du Secrétaire général de l’Organisa
 Unies, qui en communique copie aux autres Etats parties. La déclaration peut être
 retirée à tout moment au moyen d’une notification adressée au Secrétaire général,
 mais ce retrait n’affecte pas les communications dont le Comité est déjà saisi.
-4. L’organisme créé ou désigné conformément au par. 2 du présent article devra tenir un registre des pétitions, et des copies certifiées conformes du registre seront déposées chaque année auprès du Secrétaire général par les voies appropriées, étant
+4. L’organisme créé ou désigné conformément au par. 2 du présent article devra
+tenir un registre des pétitions, et des copies certifiées conformes du registre seront
+déposées chaque année auprès du Secrétaire général par les voies appropriées, étant
 entendu que le contenu desdites copies ne sera pas divulgué au public.
 5. S’il n’obtient pas satisfaction de l’organisme créé ou désigné conformément au
 par. 2 du présent article, le pétitionnaire a le droit d’adresser, dans les six mois, une
@@ -429,13 +432,14 @@ communication à cet effet au Comité.
 
 Le Comité porte, à titre confidentiel, toute communication qui lui est adressée à l’attention de l’Etat partie qui a prétendument violé l’une quelconque
 des dispositions de la Convention, mais l’identité de la personne ou des
-groupes de personnes intéressés ne peut être révélée sans le consentement
+
 9
 
 0.104
 
 Droits de l’homme et libertés fondamentales
 
+groupes de personnes intéressés ne peut être révélée sans le consentement
 exprès de ladite personne ou desdits groupes de personnes. Le Comité ne reçoit pas de communications anonymes.
 b)
 
@@ -485,13 +489,13 @@ présente Convention que les puissances administrantes ont appliquées dans
 les territoires mentionnés à l’al. a) du présent paragraphe et exprime des avis
 et fait des recommandations à ces organes.
 
-3. Le Comité inclut dans ses rapports à l’Assemblée générale un résumé des pétitions et des rapports qu’il a reçus d’organes de l’Organisation des Nations Unies,
 10
 
 Elimination de toutes les formes de discrimination raciale
 
 0.104
 
+3. Le Comité inclut dans ses rapports à l’Assemblée générale un résumé des pétitions et des rapports qu’il a reçus d’organes de l’Organisation des Nations Unies,
 ainsi que les expressions d’opinion et les recommandations qu’ont appelées de sa
 part lesdits pétitions et rapports.
 4. Le Comité prie le Secrétaire général de l’Organisation des Nations Unies de lui
@@ -522,7 +526,6 @@ général de l’Organisation des Nations Unies.
 Art. 19
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtseptième instrument de ratification ou d’adhésion.
-
 4
 
 RS 0.193.501
@@ -535,22 +538,24 @@ Droits de l’homme et libertés fondamentales
 
 2. Pour chacun des Etats qui ratifieront la présente Convention ou y adhéreront
 après le dépôt du vingt-septième instrument de ratification ou d’adhésion, ladite
-Convention entrera en vigueur le trentième jour après la date du dépôt par cet Etat
-de son instrument de ratification ou d’adhésion.
+Convention entrera en vigueur le trentième jour après la date du dépôt par cet Etat de
+son instrument de ratification ou d’adhésion.
 Art. 20
 1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats qui sont ou qui peuvent devenir parties à la présente Convention le texte des réserves qui auront été faites au moment de la ratification ou de
 l’adhésion. Tout Etat qui élève des objections contre la réserve avisera le Secrétaire
 général, dans un délai de quatre-vingt-dix jours à compter de la date de ladite communication, qu’il n’accepte pas ladite réserve.
 2. Aucune réserve incompatible avec l’objet et le but de la présente Convention ne
-sera autorisée, non plus qu’aucune réserve qui aurait pour effet de paralyser le fonctionnement de l’un quelconque des organes créés par la Convention. Une réserve sera considérée comme rentrant dans les catégories définies ci-dessus si les deux tiers
-au moins des Etats parties à la Convention élèvent des objections.
+sera autorisée, non plus qu’aucune réserve qui aurait pour effet de paralyser le fonctionnement de l’un quelconque des organes créés par la Convention. Une réserve
+sera considérée comme rentrant dans les catégories définies ci-dessus si les deux
+tiers au moins des Etats parties à la Convention élèvent des objections.
 3. Les réserves peuvent être retirées à tout moment par voie de notification adressée
 au Secrétaire général. La notification prendra effet à la date de réception.
 Art. 21
 Tout Etat partie peut dénoncer la présente Convention par voie de notification adressée au Secrétaire général de l’Organisation des Nations Unies. La dénonciation portera effet un an après la date à laquelle le Secrétaire général en aura reçu notification.
 Art. 22
 Tout différend entre deux ou plusieurs Etats parties touchant l’interprétation ou
-l’application de la présente Convention, qui n’aura pas été réglé par voie de négociation ou au moyen des procédures expressément prévues par ladite Convention, sera porté, à la requête de toute partie au différend, devant la Cour internationale de
+l’application de la présente Convention, qui n’aura pas été réglé par voie de négociation ou au moyen des procédures expressément prévues par ladite Convention,
+sera porté, à la requête de toute partie au différend, devant la Cour internationale de
 Justice pour qu’elle statue à son sujet, à moins que les parties au différend ne conviennent d’un autre mode de règlement.
 Art. 23
 1. Tout Etat partie peut formuler à tout moment une demande de révision de la présente Convention par voie de notification écrite adressée au Secrétaire général de
@@ -591,8 +596,8 @@ Unies.
 certifiée conforme de la présente Convention à tous les Etats appartenant à l’une
 quelconque des catégories mentionnées au par. 1 de l’art. 17 de la Convention.
 En foi de quoi les soussignés, dûment autorisés par leurs Gouvernements respectifs,
-ont signé la présente Convention, qui a été ouverte à la signature à New York, le
-sept mars mil neuf cent soixante-six.
+ont signé la présente Convention, qui a été ouverte à la signature à New York, le sept
+mars mil neuf cent soixante-six.
 Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 (Suivent les signatures)
 
@@ -602,7 +607,7 @@ Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application de la convention le 22 novembre 2002
+Champ d’application de la convention le 12 octobre 2004
 Etats parties
 
 Ratification
@@ -613,10 +618,10 @@ succession (S)
 Afghanistan*
 Afrique du Sud*
 Albanie
-Algérie
+Algérie*
 Allemagne* **
-Antigua et Barbuda*
-Arabie saoudite*
+Antigua-et-Barbuda*
+Arabie Saoudite*
 Argentine
 Arménie
 Australie* **
@@ -645,13 +650,12 @@ Chili
 Chine*
 Hong Kong*
 Macao
-Chypre
+Chypre**
 Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
 
 6 juillet
 10 décembre
@@ -690,11 +694,10 @@ Côte d’Ivoire
 19 octobre
 21 avril
 2 septembre
+27 septembre
 11 juillet
 21 avril
 5 décembre
-16 janvier
-4 janvier
 
 14
 
@@ -737,11 +740,10 @@ Entrée en vigueur
 1999
 1967
 1981
+2004
 1988 A
 1976 A
 1978
-1967
-1973 A
 
 5 août
 9 janvier
@@ -780,11 +782,10 @@ Entrée en vigueur
 20 décembre
 4 janvier
 2 octobre
+27 octobre
 10 août
 21 mai
 4 janvier
-4 janvier
-3 février
 
 1983
 1999
@@ -823,11 +824,10 @@ Entrée en vigueur
 1999
 1969
 1981
+2004
 1988
 1976
 1979
-1969
-1973
 
 0.104
 
@@ -840,6 +840,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Costa Rica
+Côte d'Ivoire
 Croatie
 Cuba*
 Danemark* **
@@ -862,7 +864,7 @@ Ghana
 Grèce
 Guatemala
 Guinée
-Guinée équatoriale
+Guinée équatoriale*
 Guyana
 Haïti
 Honduras
@@ -882,9 +884,9 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït*
-Laos
-Lesotho
 
+16 janvier
+4 janvier
 12 octobre
 15 février
 9 décembre
@@ -927,11 +929,11 @@ Lesotho
 13 septembre
 5 septembre
 15 octobre
-22 février
-4 novembre
 
 Entrée en vigueur
 
+1967
+1973 A
 1992 S
 1972
 1971
@@ -974,9 +976,9 @@ Entrée en vigueur
 2001 A
 1997 A
 1968 A
-1974 A
-1971 A
 
+4 janvier
+3 février
 8 octobre
 16 mars
 8 janvier
@@ -1019,9 +1021,9 @@ Entrée en vigueur
 13 octobre
 5 octobre
 4 janvier
-24 mars
-4 décembre
 
+1969
+1973
 1991
 1972
 1972
@@ -1064,8 +1066,6 @@ Entrée en vigueur
 2001
 1997
 1969
-1974
-1971
 15
 
 0.104
@@ -1079,6 +1079,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Laos
+Lesotho
 Lettonie
 Liban*
 Libéria
@@ -1107,6 +1109,7 @@ Niger
 Nigéria
 Norvège**
 Nouvelle-Zélande**
+Oman
 Ouganda
 Ouzbékistan
 Pakistan
@@ -1118,12 +1121,9 @@ Philippines
 Pologne*
 Portugal
 Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie*
-Royaume-Uni* **
 
+22 février
+4 novembre
 14 avril
 12 novembre
 5 novembre
@@ -1152,6 +1152,7 @@ Royaume-Uni* **
 16 octobre
 6 août
 22 novembre
+2 janvier
 21 novembre
 28 septembre
 21 septembre
@@ -1163,16 +1164,13 @@ Royaume-Uni* **
 5 décembre
 24 août
 22 juillet
-16 mars
-25 mai
-22 février
-15 septembre
-7 mars
 
 16
 
 Entrée en vigueur
 
+1974 A
+1971 A
 1992 A
 1971
 1976 A
@@ -1201,6 +1199,7 @@ Entrée en vigueur
 1967 A
 1970
 1972
+2003 A
 1980 A
 1995 A
 1966
@@ -1212,12 +1211,9 @@ Entrée en vigueur
 1968
 1982 A
 1976 A
-1971
-1983 A
-1993 S
-1970 A
-1969
 
+24 mars
+4 décembre
 14 mai
 12 décembre
 5 décembre
@@ -1246,6 +1242,7 @@ Entrée en vigueur
 4 janvier
 5 septembre
 22 décembre
+1er février
 21 décembre
 28 octobre
 4 janvier
@@ -1257,12 +1254,9 @@ Entrée en vigueur
 4 janvier
 23 septembre
 21 août
-15 avril
-24 juin
-1er janvier
-15 octobre
-6 avril
 
+1974
+1971
 1992
 1971
 1976
@@ -1291,6 +1285,7 @@ Entrée en vigueur
 1969
 1970
 1972
+2003
 1980
 1995
 1969
@@ -1302,11 +1297,6 @@ Entrée en vigueur
 1969
 1982
 1976
-1971
-1983
-1993
-1970
-1969
 
 0.104
 
@@ -1319,89 +1309,91 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
+16 mars
+République dominicaine
+25 mai
+République tchèque
+22 février
+15 septembre
+Roumanie* **
+Royaume-Uni* **
+7 mars
 Anguilla
+7 mars
 Russie*
+4 février
 Rwanda*
-Sainte-Lucie
-Saint-Marin
-Saint-Siège
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède**
-Suisse*
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Togo
-Tonga*
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Ukraine*
-Uruguay
-Venezuela
-Vietnam*
-Yémen*
-Zambie
-Zimbabwe
-
-7 mars
-4 février
 16 avril
+Sainte-Lucie
 14 février
+Saint-Marin
 12 mars
+Saint-Siège
 1er mai
-9 novembre
+Saint-Vincent-et-les Grenadines 9 novembre
+Salomon, Iles
 17 mars
+Sénégal
 19 avril
+Serbie-et-Monténégro*
 12 mars
+Seychelles
 7 mars
+Sierra Leone
 2 août
+Slovaquie
 28 mai
+Slovénie
 6 juillet
+Somalie
 26 août
+Soudan
 21 mars
+Sri Lanka
 18 février
+Suède**
 6 décembre
+Suisse*
 29 novembre
+Suriname
 15 mars
+Swaziland
 7 avril
+Syrie*
 21 avril
+Tadjikistan
 11 janvier
+Tanzanie
 27 octobre
+Tchad
 17 août
+Thaïlande*
+28 janvier
+Togo
 1er septembre
+Tonga*
 16 février
+Trinité-et-Tobago
 4 octobre
+Tunisie
 13 janvier
+Turkménistan
 29 septembre
+Turquie*
 16 septembre
+Ukraine*
 7 mars
+Uruguay
 30 août
-10 octobre
-9 juin
-18 octobre
-4 février
-13 mai
-
-*
-**
 
 Entrée en vigueur
 
+1971
+1983 A
+1993 S
+1970 A
+1969
 1969
 1969
 1975 A
@@ -1427,20 +1419,21 @@ Entrée en vigueur
 1995 A
 1972 A
 1977 A
+2003 A
 1972 A
 1972 A
 1973
 1967
 1994 A
-2002
+2002 A
 1969
 1968
-1967
-1982 A
-1972 A
-1972
-1991 A
 
+15 avril
+24 juin
+1er janvier
+15 octobre
+6 avril
 6 avril
 6 mars
 16 mai
@@ -1466,6 +1459,7 @@ Entrée en vigueur
 10 février
 26 novembre
 16 septembre
+27 février
 1er octobre
 17 mars
 3 novembre
@@ -1474,12 +1468,12 @@ Entrée en vigueur
 16 octobre
 6 avril
 4 janvier
-4 janvier
-9 juillet
-17 novembre
-5 mars
-12 juin
 
+1971
+1983
+1993
+1970
+1969
 1969
 1969
 1975
@@ -1505,6 +1499,7 @@ Entrée en vigueur
 1995
 1972
 1977
+2003
 1972
 1972
 1973
@@ -1513,6 +1508,49 @@ Entrée en vigueur
 2002
 1969
 1969
+
+17
+
+0.104
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Venezuela
+Vietnam*
+Yémen*
+Zambie
+Zimbabwe
+
+10 octobre
+9 juin
+18 octobre
+4 février
+13 mai
+
+*
+**
+
+Entrée en vigueur
+
+1967
+1982 A
+1972 A
+1972
+1991 A
+
+4 janvier
+9 juillet
+17 novembre
+5 mars
+12 juin
+
 1969
 1982
 1972
@@ -1521,12 +1559,10 @@ Entrée en vigueur
 
 Réserves et déclarations, voir ci-après.
 Objections, voir ci-après.
-
-17
-
-0.104
-
-Droits de l’homme et libertés fondamentales
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Etat ayant reconnu la compétence du Comité pour l’élimination de la
 discrimination raciale en vertu de l’art. 14 de la convention
@@ -1551,8 +1587,11 @@ Hongrie
 Irlande
 Islande
 Italie
-
+Liechtenstein
 Luxembourg
+
+18
+
 Macédoine
 Malte
 Mexique
@@ -1564,547 +1603,48 @@ Pologne
 Portugal
 République de Corée
 République tchèque
+Roumanie
 Russie
 Sénégal
-Serbie-et-Monténégro
+Serbie et Monténégro
 Slovaquie
 Slovénie
 Suède
+Suisse
 Ukraine
 Uruguay
-
-Réserves et déclarations
-Afghanistan
-Réserve:
-La République démocratique d’Afghanistan ne se considère pas liée par les dispositions de l’art. 22 de la convention, car, en vertu de cet article, dans le cas d’un désaccord entre deux ou plusieurs Etats parties à la convention touchant l’interprétation
-ou l’application des dispositions de la convention, la question pourrait être portée
-devant la Cour internationale de Justice à la requête d’une seule des parties concernées.
-La République démocratique d’Afghanistan déclare en conséquence qu’en cas de
-désaccord touchant l’interprétation ou l’application de la convention la question ne
-sera portée devant la Cour internationale de Justice qu’avec l’accord de toutes les
-parties concernées.
-
-18
+Venezuela
 
 Elimination de toutes les formes de discrimination raciale
 
 0.104
 
-Déclaration:
-La République démocratique d’Afghanistan déclare en outre que les dispositions des
-art. 17 et 18 de la convention internationale sur l’élimination de toutes les formes de
-discrimination raciale sont d’un caractère discriminatoire à l’égard de certains Etats
-et ne sont donc pas conformes au principe de l’universalité des traités internationaux.
-Antigua-et-Barbuda
-La Constitution d’Antigua-et-Barbuda établit et garantit à toute personne à Antiguaet-Barbuda les libertés et les droits fondamentaux de l’individu, sans distinction de
-race ou de lieu d’origine. Elle prescrit les procédures judiciaires à respecter en cas
-de violation de l’un quelconque de ces droits, que ce soit par l’Etat ou par un particulier. L’acceptation de la convention par Antigua-et-Barbuda n’implique de sa part
-ni l’acceptation d’obligations qui outre passent les limites de la Constitution ni
-l’acceptation de l’obligation d’adopter des procédures judiciaires allant au-delà de
-celles prévues dans la Constitution.
-Le Gouvernement d’Antigua-et-Barbuda interprète l’art. 4 de ladite convention
-comme ne faisant obligation à une partie à la convention d’édicter des mesures dans
-les domaines visés aux al. a), b) et c) de cet article que s’il s’avère nécessaire
-d’adopter une telle législation.
-Arabie saoudite
-Réserve:
-Le Gouvernement saoudien s’engage à appliquer les dispositions de ladite convention, à condition qu’elles ne soient pas contraires à la chari’a.
-Art. 22
-Même réserve que l’Afghanistan
-Australie
-Le Gouvernement australien déclare que l’Australie n’est pas actuellement en mesure de considérer spécifiquement comme des délits tous les actes énumérés à l’al. a
-de l’art. 4 de la convention. De tels actes ne sont punissables que dans la mesure
-prévue par la législation pénale existante concernant des questions telles que le
-maintien de l’ordre, les délits contre la paix publique, les violences, les émeutes, les
-diffamations, les complots et les tentatives de commettre ces actes. Le Gouvernement australien a l’intention, dès que l’occasion s’en présentera, de demander au
-Parlement d’adopter une législation visant expressément à appliquer les dispositions
-de l’al. a de l’art. 4.
-Autriche
-L’art. 4 de la convention internationale sur l’élimination de toutes les formes de discrimination raciale dispose que les mesures prévues aux al. a), b) et c) seront adoptées en tenant dûment compte des principes formulés dans la Déclaration universelle
-des droits de l’homme et des droits expressément énoncés à l’art. 5 de la convention.
+Réserves et déclarations
+Suisse5
+a) Réserve portant sur l’art. 4:
+La Suisse se réserve le droit de prendre les mesures législatives nécessaires à la mise
+en oeuvre de l’art. 4, en tenant dûment compte de la liberté d’opinion et de la liberté
+d’association, qui sont notamment inscrites dans la Déclaration universelle des droits
+de l’homme.
+b) Réserve portant sur l’art. 2, al. 1, let. a:
+La Suisse se réserve le droit d’appliquer ses dispositions légales relatives à
+l’admission des étrangères et des étrangers sur le marché du travail suisse.
+Déclaration en vertu de l’art. 14, par. 1
+La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la compétence du Comité pour l’élimination de la discrimination raciale (CERD) pour recevoir et examiner les communications au sens de la disposition précitée, sous réserve
+que le Comité n’examine pas les communications émanant d’une personne ou d’un
+groupe de personnes sans s’être assuré que la même affaire n’est pas examinée ou
+n’a pas été examinée dans le cadre d’une autre procédure d’enquête ou de règlement
+international.
+
+5
+
+Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163; FF 1992 III 262) et
+AF du 6 mars 2003 (RO 2005 87; FF 2001 5649).
 
 19
 
 0.104
 
-Droits de l’homme et libertés fondamentales
-
-La République d’Autriche considère donc que ces mesures ne sauraient porter atteinte au droit à la liberté d’opinion et d’expression et au droit à la liberté de réunion
-et d’association pacifiques. Ces droits sont proclamés dans les art. 19 et 20 de la Déclaration universelle des droits de l’homme; ils ont été réaffirmés par l’Assemblée
-générale de l’Organisation des Nations Unies lorsqu’elle a adopté les art. 19 et 21 du
-Pacte international relatif aux droits civils et politiques5 et sont énoncés aux points
-viii et ix de l’al. d) de l’art. 5 de ladite convention.
-Bahamas
-Le Gouvernement du Commonwealth des Bahamas désire tout d’abord préciser la
-façon dont il interprète l’art. 4 de la convention internationale sur l’élimination de
-toutes les formes de discrimination raciale. Il interprète cet article comme ne faisant
-obligation à un Etat partie à la convention d’adopter de nouvelles dispositions législatives dans les domaines visés par les al. a), b) et c) de cet article que dans la mesure où cet Etat considère, compte dûment tenu des principes formulés dans la Déclaration universelle et énoncés à l’art. 5 de la convention (notamment le droit à la
-liberté d’opinion et d’expression et le droit à la liberté de réunion et d’association
-pacifiques), qu’il est nécessaire d’ajouter ou de déroger, par la voie législative, au
-droit et à la pratique existant dans ces domaines pour atteindre les objectifs définis
-dans l’art. 4. Enfin, la Constitution du Commonwealth des Bahamas énonce et garantit les droits et libertés individuelles fondamentales de toute personne se trouvant
-au Commonwealth des Bahamas quelle que soit sa race ou son lieu d’origine. La
-Constitution prescrit que la procédure judiciaire doit être observée en cas de violation de l’un quelconque de ces droits par l’Etat ou par un particulier. Le fait que le
-Commonwealth des Bahamas adhère à cette convention ne signifie pas qu’il accepte
-des obligations dépassant les limites de la Constitution ni qu’il accepte l’obligation
-d’introduire une procédure judiciaire qui ne serait pas prescrite dans le cadre de la
-Constitution.
-Bahreïn
-Même réserve que l’Afghanistan
-Barbade
-Même déclarations que Antigua Barbuda
-Bélarus
-Même déclaration que l’Afghanistan
-Belgique
-Afin de répondre aux prescriptions de l’art. 4 de la convention internationale sur
-l’élimination de toutes les formes de discrimination raciale, le Royaume de Belgique
-veillera à adapter sa législation aux engagements souscrits en devenant Partie à ladite convention.
-
-5
-
 20
-
-RS 0.103.2
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-Le Royaume de Belgique tient cependant à souligner l’importance qu’il attache au
-fait que l’art. 4 de la convention dispose que les mesures prévues aux al. a), b) et c)
-seront adoptées en tenant dûment compte de principes formulés dans la Déclaration
-universelle des droits de l’homme et des droits expressément énoncés à l’art. 5 de la
-convention. Le Royaume de Belgique considère en conséquence que les obligations
-imposées par l’art. 4 doivent être conciliées avec le droit à la liberté d’opinion et
-d’expression, ainsi que le droit à la liberté de réunion et d’association pacifiques.
-Ces droits sont proclamés dans les art. 19 et 20 de la Déclaration universelle des
-droits de l’homme et ont été réaffirmés dans les art. 19 et 21 du Pacte international
-relatif aux droits civils et politiques6. Ils sont également énoncés aux points viii et ix
-de l’al. d) de l’art. 5 de ladite convention.
-Le Royaume de Belgique tient en outre à souligner l’importance qu’il attache également au respect des droits énoncés dans la convention européenne de sauvegarde
-des droits de l’homme et des libertés fondamentales7, notamment en ses art. 10 et 11
-concernant respectivement la liberté d’opinion et d’expression ainsi que la liberté de
-réunion pacifique et d’association.
-Bulgarie
-Même déclaration que l’Afghanistan
-Chine et Chine-Hong Kong
-Même réserve que l’Afghanistan
-Cuba
-Même réserve et déclaration que l’Afghanistan
-Egypte
-Même réserve que l’Afghanistan
-Etats-Unis d’Amérique
-I. L’avis et le consentement du Sénat sont subordonnés aux réserves ci-après:
-
-6
-7
-
-1)
-
-La Constitution et les lois des Etats-Unis prévoient des garanties étendues en
-faveur de la liberté de parole, d’expression et d’association des individus. En
-conséquence, les Etats-Unis n’acceptent aucune obligation en vertu de la
-présente convention, en particulier ses art. 4 et 7, de nature à restreindre ces
-droits par l’adoption d’une législation ou de toute autre mesure, pour autant
-que ces derniers sont protégés par la Constitution et les lois des Etats-Unis.
-
-2)
-
-La Constitution et les lois des Etats-Unis organisent des garanties importantes contre la discrimination qui s’étendent à de vastes domaines de l’activité
-privée. La protection de la vie privée et la protection contre l’ingérence des
-autorités dans les affaires privées sont également reconnues comme faisant
-partie des valeurs fondamentales de notre société libre et démocratique. Pour
-les Etats-Unis, la définition des droits protégés en vertu de la convention
-
-RS 0.103.2
-RS 0.101
-
-21
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-dans l’article premier, par référence aux domaines de la vie publique, correspond à une distinction analogue faite entre le domaine public qui est généralement régi par la réglementation publique, et la vie privée qui ne l’est
-pas. Toutefois, dans la mesure où la convention préconise une plus large réglementation de la vie privée, les Etats-Unis n’acceptent en vertu de la présente convention aucune obligation d’adopter des textes de loi ou de prendre
-d’autres mesures en vertu du par. 1 de l’art. 2, des al. 1, par. c) et d) de
-l’art. 2, et des art. 3 et 5 en ce qui concerne la vie publique, autres que celles
-prévues par la Constitution et les lois des Etats-Unis.
-3)
-
-Concernant l’art. 22 de la convention, tout différend auquel les Etats-Unis
-sont partie ne peut être porté devant la Cour internationale de Justice en
-vertu de cet article sans le consentement exprès des Etats-Unis.
-
-II. L’avis et le consentement du Sénat sont subordonnés aux interprétations suivantes, qui s’appliquent aux obligations souscrites par les Etats-Unis en vertu de la présente convention:
-Les Etats-Unis interprètent la présente convention comme devant être appliquée par
-le Gouvernement fédéral pour autant qu’il exerce une compétence sur les matière qui
-y sont visées et, autrement par les Etats et les administrations locales. Pour autant
-que les administrations des Etats et locales exercent une compétence sur ces matières, le Gouvernement fédéral prendra toute mesure appropriée en vue d’appliquer la
-convention.
-III. L’avis et le consentement du Sénat sont subordonnés à la déclaration suivante:
-Les Etats-Unis déclare que les dispositions de la convention ne sont pas exécutoire
-d’office.
-Fidji
-Dans la mesure où, le cas échéant, une loi portant sur les élections à Fidji ne respecterait pas les obligations mentionnées à l’art. 5, al. c), où une loi sur la propriété
-agraire à Fidji interdisant ou limitant l’aliénation des terres par les indigènes ne respecterait pas les obligations mentionnées à l’art. 5, al. d), par. v), et où le système
-scolaire fidjien ne respecterait pas les obligations mentionnées aux art. 2, 3, ou 5, al.
-e), par. v), le Gouvernement fidjien se réserve le droit de ne pas appliquer ces dispositions de la convention.
-Le Gouvernement fidjien tient à préciser son interprétation de certains articles de la
-convention. Selon lui, l’art. 4 ne demande aux parties à la convention d’adopter de
-nouvelles mesures législatives dans les domaines visés aux al. a), b) et c) de cet article que dans la mesure où ces parties considèrent, compte dûment tenu des principes
-figurant dans la Déclaration universelle des droits de l’homme et des droits expressément mentionnés à l’art. 5 de la convention (en particulier le droit à la liberté
-d’opinion et d’expression et le droit à la liberté de réunion et d’association pacifiques), que des dispositions législatives complémentaires ou une modification de la
-loi et de la pratique en vigueur dans ces domaines sont nécessaires à la réalisation de
-l’objectif précisé dans la première partie de l’art. 4.
-En outre, le Gouvernement fidjien estime que la disposition de l’art. 6 concernant la
-«satisfaction ou réparation» est respectée si l’une ou l’autre de ces formes de recours
-22
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-est offerte, et il considère que la «satisfaction» comprend toute forme de recours de
-nature à mettre fin à une conduite discriminatoire. Enfin, il considère que l’art. 20 et
-les autres dispositions connexes de la troisième partie de la convention signifient
-que, si une réserve n’est pas acceptée, l’Etat qui formule cette réserve ne devient pas
-partie à la convention.
-Le Gouvernement fidjien maintient l’opinion selon laquelle l’art. 15 est discriminatoire, étant donné que ce texte établit une procédure pour recevoir des pétitions relatives à des territoires dépendants et ne contient pas de disposition comparable pour
-les Etats qui n’ont pas de territoires dépendants.
-France
-En ce qui concerne l’art. 4, la France tient à préciser qu’elle interprète la référence
-qui y est faite aux principes de la déclaration universelle des droits de l’homme ainsi
-qu’aux droits énoncés dans l’art. 5 de la même convention comme déliant les Etats
-parties de l’obligation d’édicter des dispositions répressives qui ne soient pas compatibles avec les libertés d’opinion et d’expression, de réunion et d’association pacifiques qui sont garanties par ces textes.
-En ce qui concerne l’art. 6, la France déclare que la question du recours devant les
-tribunaux est réglée, en ce qui la concerne, selon les normes du droit commun.
-Guinée équatoriale
-Même réserve que l’Afghanistan
-Guyana
-Le Gouvernement de la République de Guyane n’interprète pas les dispositions de la
-convention comme lui imposant des obligations qui outrepasseraient les limites
-fixées par la Constitution de la Guyane ou qui nécessiteraient l’introduction de procédures judiciaires allant au-delà de celles prévues dans ladite Constitution.
-Hongrie
-Même déclaration que l’Afghanistan
-Inde
-Même réserve que l’Afghanistan
-Indonésie
-Même réserve que l’Afghanistan
-Iraq
-Même réserve que l’Afghanistan
-Irlande
-Réserve/Déclaration interprétative:
-L’art. 4 de la convention internationale sur l’élimination de toutes les formes de discrimination raciale dispose que les mesures prévues aux al. a), b) et c) seront adop23
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-tées en tenant dûment compte des principes formulés dans la Déclaration universelle
-des droits de l’homme et des droits expressément énoncés à l’art. 5 de la convention.
-L’Irlande considère donc que ces mesures ne sauraient porter atteinte au droit à la
-liberté d’opinion et d’expression ni au droit à la liberté de réunion et d’association
-pacifique. Ces droits sont énoncés aux art. 19 et 20 de la Déclaration universelle des
-droits de l’homme, ils ont été réaffirmés par l’Assemblée générale des Nations Unies
-lorsqu’elle a adopté les art. 19 et 21 du Pacte international relatif aux droits civils et
-politiques8, et ils sont visés aux par. viii) et ix) de l’al. d) de l’art. 5 de la présente
-convention.
-Israël
-Même réserve que l’Afghanistan
-Italie
-
-8
-9
-
-24
-
-a)
-
-Les mesures positives prévues à l’art. 4 de la convention et précisées aux
-al. a) et b) de cet article qui visent à éliminer toute incitation à la discrimination ou tous actes de discrimination doivent être interprétées, comme le stipule cet article, en «tenant compte des principes formulés dans la Déclaration universelle des droits de l’homme et des droits expressément énoncés à
-l’art. 5» de la convention. En conséquence, les obligations découlant de
-l’art. 4 susmentionné ne doivent pas porter atteinte au droit à la liberté
-d’opinion et d’expression ni au droit à la liberté de réunion et d’association
-pacifiques, qui sont énoncés aux art. 19 et 20 de la Déclaration universelle
-des droits de l’homme, ont été réaffirmés par l’Assemblée générale des Nations Unies lorsqu’elle a adopté les art. 19 et 21 du Pacte international relatif
-aux droits civils et politiques9 et sont mentionnés aux sous-alinéas. viii et ix
-de l’al. d) de l’art. 5 de la convention. En fait, le Gouvernement italien,
-conformément aux obligations découlant de l’al. c de l’art. 55 et de l’art. 56
-de la Charte des Nations Unies, demeure fidèle au principe énoncé au par. 2
-de l’art. 29 de la Déclaration universelle, qui stipule que «dans l’exercice de
-ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux
-limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien-être général dans une
-société démocratique».
-
-b)
-
-Les tribunaux ordinaires assureront à toute personne, dans le cadre de leur
-juridiction respective, et conformément à l’art. 6 de la convention, des voies
-de recours effectives contre tous actes de discrimination raciale qui violeraient les droits individuels et les libertés fondamentales. Les demandes de
-réparation pour tout dommage subi par suite d’actes de discrimination raciale devront être présentées contre les personnes responsables des actes
-malveillants ou délictueux qui ont causé le dommage.
-
-RS 0.103.2
-RS 0.103.2
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-Jamaïque
-La Constitution de la Jamaïque protège et garantit, à la Jamaïque, la jouissance par
-toute personne, quels que soient sa race ou son lieu d’origine, des libertés et des
-droits fondamentaux de la personne. La Constitution prescrit les procédures judiciaires à appliquer en cas de violation de l’un quelconque de ces droits soit par l’Etat,
-soit par un particulier. La ratification de la convention par la Jamaïque n’emporte
-pas l’acceptation d’obligations dépassant les limites fixées par sa Constitution non
-plus que l’acceptation d’une obligation quelconque d’introduire des procédures judiciaires allant au delà de celles prescrites par ladite Constitution.
-Japon
-Réserve:
-En ce qui concerne les dispositions des al. a) et b) de l’art. 4 de ladite convention, le
-Japon, notant le membre de phrase «tenant dûment compte des principes formulés
-dans la Déclaration universelle des droits de l’homme et des droits expressément
-énoncés à l’art. 5 de la présente convention» qui figure à l’art. 4, s’acquitte des obligations découlant desdits alinéas dans la mesure où elles sont compatibles avec le
-droit à la liberté de réunion et d’association, le droit à la liberté d’expression et
-d’autres droits garantis par la Constitution japonaise.
-Koweït
-Même réserve que l’Afghanistan
-Liban
-Même réserve que l’Afghanistan
-Libye
-Même réserve que l’Afghanistan
-Madagascar
-Même réserve que l’Afghanistan
-Malte
-Le Gouvernement maltais désire préciser la façon dont il interprète certains articles
-de la convention.
-Il interprète l’art. 4 comme faisant obligation à un Etat partie à la convention
-d’adopter de nouvelles dispositions dans les domaines visés par les al. a, b et c de
-cet article si ledit Etat considère, compte dûment tenu des principes formulés dans la
-Déclaration universelle des droits de l’homme et des droits énoncés à l’art. 5 de la
-convention, qu’il est nécessaire d’ajouter ou de déroger, par la voie législative, au
-droit et à la pratique existant afin de mettre un terme à tout acte de discrimination
-raciale.
-En outre, le Gouvernement maltais estime qu’il suffit pour que soient satisfaites les
-prescriptions de l’art. 6 relatives à la «satisfaction ou réparation» que l’une ou
-
-25
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-l’autre de ces possibilités soient offertes et interprète le terme «satisfaction» comme
-s’appliquant à tout recours qui met effectivement un terme à l’acte incriminé.
-Maroc
-Même réserve que l’Afghanistan
-Monaco
-Réserve portant sur l’art. 2, al. 1:
-Monaco se réserve le droit d’appliquer ses dispositions légales relatives à
-l’admission des étrangères et des étrangers sur le marché du travail de la Principauté.
-Réserve portant sur l’art. 4:
-Monaco interprète la référence, qui y est faite aux principes de la Déclaration universelle des droits de l’homme, ainsi qu’aux droits énoncés dans l’art. 5 de la même
-convention, comme déliant les Etats parties de l’obligation d’édicter des dispositions
-répressives qui ne soient pas compatibles avec les libertés d’opinion et d’expression,
-de réunion et d’association pacifiques qui sont garanties par ces textes.
-Mongolie
-Même déclaration que l’Afghanistan
-Mozambique
-Même réserve que l’Afghanistan
-Népal
-La Constitution du Népal contient des dispositions destinées à assurer la protection
-des droits individuels, notamment le droit à la liberté de parole et d’expression, le
-droit de fonder des syndicats et des associations à des fins non politiques et le droit à
-la liberté de religion; et aucune disposition de la convention ne sera considérée
-comme obligeant ou autorisant le Népal à adopter des mesures législatives ou autres
-qui seraient incompatibles avec les dispositions de la Constitution du pays.
-Le Gouvernement de Sa Majesté interprète l’art. 4 de ladite convention comme
-n’imposant à une partie à la convention l’obligation d’adopter de nouvelles mesures
-législatives dans les domaines visées par les al. a, b et c de cet article que pour autant que le Gouvernement de Sa Majesté considère, compte dûment tenu des principes consacrés dans la Déclaration universelle des droits de l’homme, que des mesures législatives destinées à compléter ou à modifier les lois et pratiques existant en
-ces domaines sont nécessaires pour atteindre l’objectif énoncé dans la première partie de l’art. 4. Le Gouvernement de Sa Majesté interprète l’obligation formulée à
-l’art. 6 et relative à la «satisfaction ou la réparation» de tout dommage comme étant
-remplie si l’une ou l’autre de ces formules de redressement est ouverte à la victime;
-il interprète en outre le terme «satisfaction» comme comprenant toute forme de redressement propre à mettre fin de façon efficace au comportement discriminatoire en
-cause.
-
-26
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-Le Gouvernement de Sa Majesté ne se considère pas comme lié par les dispositions
-de l’art. 22 de la convention en vertu desquelles tout différend entre deux ou plusieurs Etats parties touchant l’interprétation ou l’application de la convention sera
-porté, à la requête de toute partie au différend, devant la Cour internationale de Justice pour qu’elle statue à son sujet.
-Papouasie-Nouvelle-Guinée
-Le Gouvernement papouan-néo-guinéen interprète l’art. 4 de la convention comme
-n’imposant à tout Etat partie l’obligation d’adopter des mesures législatives supplémentaires dans les domaines visés aux al. a), b) et c) dudit article que dans la mesure
-où l’Etat partie juge, compte dûment tenu des principes énoncés dans la Déclaration
-universelle et auxquels il est fait référence à l’art. 5 de la convention, qu’il est nécessaire de compléter ou de modifier sa législation et sa pratique existantes pour donner
-effet aux dispositions de l’art. 4.
-En outre, la Constitution de la Papouasie-Nouvelle-Guinée garantit certains droits et
-libertés fondamentaux à tous les individus quel que soit leur race ou leur lieu
-d’origine. Elle prévoit également la protection judiciaire de ces droits et libertés.
-L’acceptation de cette convention par le Gouvernement papouan-néo-guinéen ne signifie donc pas qu’il accepte par là même des obligations allant au-delà de celles
-prévues par la Constitution de son pays ni qu’il s’estime tenu d’adopter des mesures
-d’ordre judiciaire allant au-delà de celles prévues par ladite Constitution
-Pologne
-Même déclaration que l’Afghanistan
-Roumanie
-Même déclaration que l’Afghanistan
-Royaume-Uni
-Le Royaume-Uni désire préciser la façon dont il interprète certains articles de la
-convention. Il interprète l’art. 4 comme ne faisant obligation à un Etat partie à la
-convention d’adopter de nouvelles dispositions législatives dans les domaines visés
-par les al. a), b) et c) de cet article, que dans la mesure où cet Etat considère, compte
-dûment tenu des principes formulés dans la Déclaration universelle des droits de
-l’homme et des droits expressément énoncés à l’art. 5 de la convention (notamment
-le droit à la liberté d’opinion et d’expression et le droit à la liberté de réunion et
-d’association pacifiques) qu’il est nécessaire d’ajouter ou de déroger, par la voie législative, au droit et à la pratique existant dans ces domaines pour atteindre l’objectif
-défini dans l’alinéa liminaire de l’art. 4.
-En outre, le Royaume-Uni estime qu’il suffit pour que soient satisfaites les prescriptions de l’art. 6 relatives à la «satisfaction ou réparation» que l’une ou l’autre de ces
-possibilités soient offertes et interprète le terme «satisfaction» comme s’appliquant à
-tout recours qui met effectivement un terme à l’acte incriminé.
-
-27
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-D’autre part, le Royaume-Uni interprète l’art. 20 et les dispositions connexes de la
-troisième partie de la convention comme signifiant que si une réserve formulée par
-un Etat n’est pas acceptée, celui-ci ne devient pas partie à la convention.
-Russie
-Même déclaration que l’Afghanistan
-Rwanda
-Même réserve que l’Afghanistan
-Suisse10
-a) Réserve portant sur l’art. 4:
-La Suisse se réserve le droit de prendre les mesures législatives nécessaires à la mise
-en oeuvre de l’art. 4, en tenant dûment compte de la liberté d’opinion et de la liberté
-d’association, qui sont notamment inscrites dans la Déclaration universelle des
-droits de l’homme.
-b) Réserve portant sur l’art. 2, al. 1, let. a:
-La Suisse se réserve le droit d’appliquer ses dispositions légales relatives à
-l’admission des étrangères et des étrangers sur le marché du travail suisse.
-Syrie
-Même réserve que l’Afghanistan.
-Tonga
-Pour autant, qu’une loi relative au régime foncier aux Tonga qui interdit ou limite
-l’aliénation de terres par les autochtones ne répondrait pas aux obligations visées à
-l’art. 5, al. d), par. v), le Royaume des Tonga réserve le droit de ne pas appliquer la
-convention aux Tonga.
-En outre, le Royaume des Tonga désire préciser la façon dont il interprète certains
-article de la convention. Il interprète l’art. 4 comme ne faisant obligation à un Etat
-partie à la convention d’adopter de nouvelles dispositions législatives dans les domaines visés par les al. a), b) et c) de cet article que dans la mesure où cet Etat considère, compte dûment tenu des principes formulés dans la Déclaration universelle
-des droits de l’homme et des droits expressément énoncés à l’art. 5 de la convention
-(notamment le droit à la liberté d’opinion et d’expression et le droit à la liberté de
-réunion et d’association pacifiques) qu’il est nécessaire d’ajouter ou de déroger, par
-la voie législative, au droit et à la pratique existant dans ces domaines pour atteindre
-l’objectif défini dans l’alinéa liminaire de l’art. 4. En outre, le Royaume des Tonga
-estime qu’il suffit pour que soient satisfaites les prescriptions de l’art. 6 relatives à la
-«satisfaction ou réparation» que l’une ou l’autre de ces possibilités soient offertes et
-interprète le terme «satisfaction» comme s’appliquant à tout recours qui met effectivement un terme à l’acte incriminé. D’autre part, le Royaume des Tonga interprète
-l’art. 20 et les dispositions connexes de la troisième partie de la convention comme
-10
-
-28
-
-Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163).
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-signifiant que si une réserve formulée par un Etat n’est pas acceptée, celui-ci ne devient pas partie à la convention.
-Turquie
-Même déclaration que l’Afghanistan
-Ukraine
-Même déclaration que l’Afghanistan
-Viet Nam
-Même réserve et déclaration que l’Afghanistan
-Yémen
-Réserve:
-La République arabe du Yémen avait adhéré à la convention le 6 avril 1989 avec réserves à l’égard de l’al. c) de l’art. 5 des par. iv), vi) et vii) de l’al. d) dudit art. 5.
-Art. 22
-Même réserve que l’Afghanistan.
-Art. 17, par. 1 et art. 18
-Même déclaration que l’Afghanistan.
-
-Objections
-Allemagne
-A l’égard des réserves formulées par le Yémen à l’al. c) et d), par. iv), vi) et viii) de
-l’art. 5:
-Ces réserves concernent des obligations fondamentales incombant aux Etats parties
-à la convention, à savoir interdire et éliminer toute forme de discrimination raciale et
-garantir le droit de chacun à l’égalité devant la loi, et visent la jouissance de droits
-politiques et civils fondamentaux tels que le droit de participer aux affaires publiques, le droit de se marier et de choisir son conjoint, le droit d’hériter et le droit à la
-liberté de pensée, de conscience et de religion. En conséquence, les réserves formulées par le Yémen sont incompatibles avec l’objet et le but de la convention au sens
-du par. 2 de l’art. 20 de cet instrument.
-A l’égard de la réserve de portée générale formulée par l’Arabie saoudite lors de
-l’adhésion:
-Le Gouvernement allemand estime que cette réserve pourrait faire douter de
-l’engagement de l’Arabie saoudite à l’égard de l’objet et du but de la convention.
-Le Gouvernement allemand rappelle qu’aux termes du par. 2 de l’art. 20 de la convention, aucune réserve incompatible avec l’objet et le but de la convention ne sera
-autorisée.
-29
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-Australie
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Autriche
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite lors de l’adhésion.
-Belgique
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Canada
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Espagne
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite lors de l’adhésion.
-Danemark
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Finlande
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite.
-France
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Italie
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Mexique
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Norvège
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite.
-Nouvelle-Zélande
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Pays-Bas
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-30
-
-Elimination de toutes les formes de discrimination raciale
-
-0.104
-
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite.
-Royaume-Uni
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Suède
-Même objection que l’Allemagne à l’égard des réserves formulées par le Yémen.
-Même objection que l’Allemagne à l’égard de la réserve de portée générale formulée
-par l’Arabie saoudite.
-
-31
-
-0.104
-
-32
 
 Droits de l’homme et libertés fondamentales
