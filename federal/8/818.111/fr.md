@@ -4,8 +4,8 @@ sr: "818.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296"
 title: "Arrêté fédéral du 22 mars 1996 sur le contrôle des transplants"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20020101-fr-pdf-a.pdf"
+version: "2002-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2296_2296_2296/20021018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2296_2296_2296-20021018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le contrôle des transplants1
 
 818.111
 
-du 22 mars 1996 (Etat le 27 novembre 2001)
+du 22 mars 1996 (Etat le 29 octobre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, et 69 de la Constitution2;3
@@ -202,14 +202,22 @@ les cas dans lesquels les transplants dont le test est positif peuvent être gre
 2 Le Conseil fédéral peut prévoir des dérogations à la gratuité (art. 17), à l’obligation
 
 d’informer (art. 18) et à celle de faire un test (art. 19).
-3 Le Conseil fédéral peut prescrire une autorisation pour chaque importation de cel-
+3 Le Conseil fédéral règle les devoirs incombant au titulaire de l’autorisation lors de
 
-lules souches.16
+la greffe de transplants d’origine animale sur l’homme. Il règle notamment:
 
 13
 14
 15
-16
+
+a.
+
+le devoir d’effectuer un contrôle médical régulier du receveur d’un transplant d’origine animale;
+
+b.
+
+le devoir d’informer immédiatement les autorités compétentes de toute
+constatation qui pourrait avoir une importance pour la protection de la santé;
 
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juillet 2001
 (RO 2001 1505 1507; FF 1998 3209).
@@ -217,17 +225,26 @@ Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1505 1507; FF 1998 3209).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1505 1507; FF 1998 3209).
-Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2001 1505 1507; FF 1998 3209).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 
 3
 
 818.111
 
-Art. 20a17
-
 Lutte contre les maladies
+
+c.
+
+le devoir d’enregistrer toutes les données ayant une importance pour la protection de la santé et de les mettre à la disposition des autorités compétentes
+qui en font la demande;
+
+d.
+
+la durée de conservation des données enregistrées.16
+
+4 Le Conseil fédéral peut prescrire une autorisation pour chaque importation de cel-
+
+lules souches.17
+Art. 20a18
 
 Mesures de protection extraordinaires
 
@@ -248,7 +265,7 @@ Organes d’exécution
 1 Le service fédéral compétent contrôle que les prescriptions du présent arrêté et de
 
 ses ordonnances d’exécution ont été respectées.
-2 Il exploite à cet effet un service d’inspection.18
+2 Il exploite à cet effet un service d’inspection.19
 3 Il peut faire appel au concours des cantons ou de tiers et les charger de procéder à
 
 des contrôles.
@@ -258,33 +275,28 @@ Inspection et prélèvements d’échantillons
 
 1 Les organes d’exécution contrôlent le sang les transplants, les procédés de prélè-
 
-vement et de fabrication, le système d’assurance de la qualité, les locaux, les installations et les véhicules concernés.19 En règle générale, ils effectuent ces contrôles
+vement et de fabrication, le système d’assurance de la qualité, les locaux, les installations et les véhicules concernés.20 En règle générale, ils effectuent ces contrôles
 par sondage.
 2 Ils peuvent prélever des échantillons gratuitement. Ils peuvent charger les services
 
 douaniers de procéder à des prélèvements d’échantillons.
-3 Ils peuvent, dans les limites de leur mission, pénétrer dans des immeubles, des
 
-entreprises, des locaux et des véhicules.
-Art. 2320
-
-Obligation de prêter concours
-
-Quiconque manipule des transplants doit seconder gratuitement les organes
-d’exécution dans l’accomplissement de leurs tâches, leur fournir les informations
-nécessaires et leur permettre de consulter les dossiers.
-
+16
 17
+
 18
 19
 20
 
 4
 
+Introduit par l’art. 1 de la LF du 21 juin 2002, en vigueur depuis le 18 oct. 2002
+RO 2002 3335 3336; FF 2002 4074 5136).
+Anciennement al. 3. Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2001 1505 1507;
+FF 1998 3209). Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur
+les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juillet 2001
 (RO 2001 1505 1507; FF 1998 3209).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
@@ -292,9 +304,19 @@ thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 
 Contrôle des transplants - AF
 
-Art. 2421
-
 818.111
+
+3 Ils peuvent, dans les limites de leur mission, pénétrer dans des immeubles, des
+
+entreprises, des locaux et des véhicules.
+Art. 2321
+
+Obligation de prêter concours
+
+Quiconque manipule des transplants doit seconder gratuitement les organes
+d’exécution dans l’accomplissement de leurs tâches, leur fournir les informations
+nécessaires et leur permettre de consulter les dossiers.
+Art. 2422
 
 Intervention en cas de non-conformité
 
@@ -305,7 +327,7 @@ Mesures
 
 1 Le service fédéral compétent prend les mesures nécessaires et décide notamment si
 
-les transplants concernés:22
+les transplants concernés:23
 a.
 
 peuvent être utilisés pour autant que cette utilisation soit assortie de certaines charges;
@@ -320,11 +342,11 @@ doivent être confisqués et éliminés aux frais des responsables.
 
 2 Il peut interdire définitivement ou pour une durée déterminée des procédés de pré-
 
-lèvement et de fabrication ou l’utilisation de locaux, d’installations ou de véhicules.23
+lèvement et de fabrication ou l’utilisation de locaux, d’installations ou de véhicules.24
 3 Si les conditions régnant dans une entreprise mettent directement et gravement en
-danger la santé publique, il peut ordonner la fermeture immédiate de ladite entreprise.
 
-Art. 2624
+danger la santé publique, il peut ordonner la fermeture immédiate de ladite entreprise.
+Art. 2625
 
 Mesures provisionnelles
 
@@ -332,20 +354,15 @@ Mesures provisionnelles
 
 saire pour assurer la protection de la santé.
 2 Il peut aussi saisir les transplants non conformes en cas de soupçon sérieux.
-3 Il ordonne la remise à l’autorité des transplants saisis si des risques importants rendent cette mesure nécessaire.
-
-Art. 27
-
-Obligation de garder le secret
-
-Les personnes chargées de l’exécution du présent arrêté sont soumises à l’obligation
-de garder le secret.
 
 21
 22
 23
 24
+25
 
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
@@ -361,11 +378,20 @@ thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 
 Lutte contre les maladies
 
+3 Il ordonne la remise à l’autorité des transplants saisis si des risques importants rendent cette mesure nécessaire.
+
+Art. 27
+
+Obligation de garder le secret
+
+Les personnes chargées de l’exécution du présent arrêté sont soumises à l’obligation
+de garder le secret.
+
 Section 2
 
 Collaboration
 
-Art. 2825
+Art. 2826
 
 Information des cantons
 
@@ -379,7 +405,7 @@ b.
 
 des mesures prises en vertu des art. 15, 25 et 26.
 
-Art. 2926
+Art. 2927
 
 Collaboration internationale
 
@@ -414,19 +440,8 @@ le prononcé et l’exécution de mesures.
 
 tent les fixe en détail.
 
-Section 4
-
-Procédure et voies de recours
-
-Art. 31
-La procédure et les voies de recours sont régies par la loi fédérale du 20 décembre
-1968 sur la procédure administrative27 et la loi fédérale d’organisation judiciaire du
-16 décembre 194328.
-
-25
 26
 27
-28
 
 6
 
@@ -434,10 +449,19 @@ Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur l
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-RS 172.021
-RS 173.110
 
 Contrôle des transplants - AF
+
+Section 4
+
+818.111
+
+Procédure et voies de recours
+
+Art. 31
+La procédure et les voies de recours sont régies par la loi fédérale du 20 décembre
+1968 sur la procédure administrative28 et la loi fédérale d’organisation judiciaire du
+16 décembre 194329.
 
 Chapitre 5
 
@@ -447,15 +471,13 @@ Art. 32
 
 Délits
 
-818.111
-
 1 Sera puni de l’emprisonnement ou de l’amende jusqu’à concurrence de 200 000
 
 francs, à moins qu’elle n’ait commis une infraction plus grave au sens du code pénal
-suisse29, quiconque, intentionnellement:30
-a.31 aura omis, lors de la manipulation de transplants, de prendre les mesures
+suisse30, quiconque, intentionnellement:31
+a.32 aura omis, lors de la manipulation de transplants, de prendre les mesures
 nécessaires pour éviter de mettre en danger la santé d’autrui;
-b.32 n’aura pas testé les transplants en vue d’y déceler les agents pathogènes
+b.33 n’aura pas testé les transplants en vue d’y déceler les agents pathogènes
 désignés par le Conseil fédéral;
 c.
 
@@ -476,10 +498,10 @@ Contraventions
 
 que, intentionnellement ou par négligence, et sans avoir commis de délit au sens de
 l’art. 32:
-a.33 aura procédé sans autorisation à des actes qui y sont soumis ou n’aura pas
-respecté les charges liées à l’autorisation (art. 18, al. 2);
-b. à d ...34
+a.34 aura procédé sans autorisation à des actes qui y sont soumis ou n’aura pas
+respecté les charges liées à l’autorisation (art. 18, al. 2, et 18a);
 
+28
 29
 30
 31
@@ -487,6 +509,25 @@ b. à d ...34
 33
 34
 
+RS 172.021
+RS 173.110
+RS 311.0
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
+Nouvelle teneur selon l'art. 1 de la LF du 21 juin 2002, en vigueur depuis le 18 oct. 2002
+RO 2002 3335 3336; FF 2002 4074 5136).
+
+7
+
+818.111
+
+Lutte contre les maladies
+
+b. à d ...35
 e.
 
 n’aura pas respecté l’obligation d’informer prescrite à l’art. 17;
@@ -503,24 +544,6 @@ déclarée punissable par le Conseil fédéral ou aura contrevenu à une décisi
 qui lui a été notifiée sous la menace de la peine prévue par les dispositions
 du présent article.
 
-RS 311.0
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Abrogées par le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques (RS 812.21).
-
-7
-
-818.111
-
-Lutte contre les maladies
-
 2 La tentative et la complicité sont punissables.
 3 Les contraventions se prescrivent par cinq ans, de même que les peines.
 4 Dans les cas de très peu de gravité, il peut être renoncé à la poursuite pénale ou à la
@@ -532,7 +555,7 @@ Droit pénal administratif
 
 Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
 obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif35 s’appliquent également aux autorités cantonales.
+sur le droit pénal administratif36 s’appliquent également aux autorités cantonales.
 Art. 35
 
 Compétence
@@ -543,7 +566,7 @@ Chapitre 6
 
 Dispositions finales
 
-Art. 3636
+Art. 3637
 Art. 37
 
 Référendum, entrée en vigueur et durée de validité
@@ -552,16 +575,18 @@ Référendum, entrée en vigueur et durée de validité
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 Le présent arrêté a effet jusqu’à l’entrée en vigueur d’une loi sur la transplantation,
 
-mais au plus tard jusqu’au 31 décembre 2005.37
-Date de l’entrée en vigueur: 1er août 199638
-
+mais au plus tard jusqu’au 31 décembre 2005.38
+Date de l’entrée en vigueur: 1er août 199639
 35
 36
 37
 38
+39
 
 8
 
+Abrogées par le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques (RS 812.21).
 RS 313.0
 Abrogé par le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits thérapeutiques
 (RS 812.21).
@@ -573,9 +598,9 @@ Contrôle des transplants - AF
 
 818.111
 
-Annexe39
+Annexe40
 
-39
+40
 
 Abrogée par le ch. II 7 de l’annexe à la loi du 15 déc. 2000 sur les produits thérapeutiques
 (RS 812.21).
