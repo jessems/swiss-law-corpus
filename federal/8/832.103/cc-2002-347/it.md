@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2002-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20020704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20020704-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 che limita il numero di fornitori di prestazioni ammessi
 ad esercitare la propria attività a carico dell’assicurazione
 obbligatoria contro le malattie
-del 3 luglio 2002 (Stato 13 agosto 2002)
+del 3 luglio 2002 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoverso 1 della legge federale del 18 marzo 19941
@@ -43,7 +43,8 @@ di fornitori di prestazioni;
 b.
 
 in una o più categorie di fornitori di prestazioni non vengano più autorizzate
-nuove ammissioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie fintanto che sul proprio territorio la densità della copertura
+nuove ammissioni ad esercitare a carico dell’assicurazione obbligatoria
+contro le malattie fintanto che sul proprio territorio la densità della copertura
 sanitaria secondo l’allegato 2 sia maggiore di quella esistente nella regione
 cui il Cantone appartiene secondo l’allegato 2 o nella Svizzera intera.
 
@@ -95,8 +96,9 @@ Art. 6
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 4 luglio 2002 con effetto sino all’entrata in
-vigore di una normativa sostitutiva in materia di ammissione di fornitori di prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie, ma al
-più tardi sino al 3 luglio 2005.
+vigore di una normativa sostitutiva in materia di ammissione di fornitori di
+prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie,
+ma al più tardi sino al 3 luglio 2005.
 
 2
 
@@ -105,7 +107,7 @@ più tardi sino al 3 luglio 2005.
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
-Allegato 1
+Allegato 12
 (art. 1–3)
 
 Numero massimo di fornitori di prestazioni
@@ -128,20 +130,20 @@ Vaud
 272.9
 629.3
 
-1089
-349
-202
-538
+1088
+335
+179
+574
 
-134
-49
-3
-82
+141
+52
+23
+66
 
-228
-89
+222
+93
 33
-106
+96
 
 Mittelland
 Berna
@@ -157,26 +159,26 @@ Soletta
 166.3
 242.5
 
-1166
-678
-160
-44
-128
-156
+1192
+736
+123
+34
+103
+196
 
-73
-38
-19
-1
-15
-0
-
-203
-139
-24
+97
+55
+17
 6
-25
-9
+12
+7
+
+256
+186
+21
+6
+20
+23
 
 Svizzera nordoccidentale
 Argovia
@@ -185,11 +187,11 @@ Basilea Città
 
 989.1
 
-583
+638
 
-35
+39
 
-79
+100
 
 541.3
 257.4
@@ -197,15 +199,15 @@ Basilea Città
 
 281
 175
-127
+182
 
 24
 6
-5
+9
 
 42
 11
-26
+47
 
 Zurigo
 
@@ -306,19 +308,25 @@ Ticino
 
 303.2
 
-258
+238
 
-31
+23
 
-39
+42
 
-CH complessivamente 7210.1
+Totale Svizzera
 
-5290
+7210.1
 
-367
+5350
 
-839
+394
+
+910
+
+2
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 2002 (RU 2002 4234).
 
 3
 
@@ -343,25 +351,25 @@ Ginevra
 Vallese
 Vaud
 
-95
+87
 44
 7
-44
+36
 
-256
-111
-31
-114
+222
+101
+28
+93
 
-636
-309
-83
-244
+652
+341
+79
+232
 
+41
 27
-11
-3
-13
+2
+12
 
 Mittelland
 Berna
@@ -370,62 +378,63 @@ Giura
 Neuchâtel
 Soletta
 
-63
-39
+64
+41
 7
-1
-11
-5
+2
+8
+6
 
 226
-138
-31
-8
-31
-18
+150
+24
+6
+23
+23
 
-566
-369
-52
-14
-68
-63
-
+904
+657
+61
 15
-9
-2
-0
-3
-1
+98
+73
 
-Svizzera nordoccidentale
+25
+12
+5
+0
+5
+3
+
+Svizzera
+nord-occidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-40
+45
 
-132
+142
 
-314
+381
 
-15
+18
 
 12
 11
-17
+22
 
 53
 28
-51
+61
 
 113
 77
-124
+191
 
 1
 3
-11
+14
 
 Zurigo
 
@@ -524,28 +533,30 @@ Zugo
 
 Ticino
 
-19
+20
 
-48
+44
 
-123
-
-6
-
-CH complessivamente 317
-
-1016
-
-2430
-
-76
+160
 
 4
 
-832.103
+Totale Svizzera
+
+316
+
+988
+
+2888
+
+101
+
+4
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
 
 Medicina interna,
 specializzazione
@@ -563,25 +574,25 @@ Ginevra
 Vallese
 Vaud
 
-62
-20
-15
-27
+51
+25
+12
+14
 
-20
+18
 8
-3
+2
+8
+
+58
+29
 9
+20
 
-42
-16
-4
-22
-
-537
-272
-33
-232
+492
+287
+29
+176
 
 Mittelland
 Berna
@@ -590,50 +601,50 @@ Giura
 Neuchâtel
 Soletta
 
-41
-25
+42
+29
+4
+2
 5
 2
-7
+
+20
+12
 2
+1
+0
+5
 
-14
-11
-3
-0
-0
-0
-
-31
-17
-4
+43
+27
+5
 1
 5
-4
+5
 
-414
-298
-35
+436
+317
+36
 8
-44
-29
+40
+35
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-18
+23
 
 4
 
-26
+33
 
-298
+314
 
 6
 8
-4
+9
 
 1
 1
@@ -641,11 +652,11 @@ Basilea Città
 
 10
 4
-12
+19
 
 82
 65
-151
+167
 
 Zurigo
 
@@ -744,21 +755,23 @@ Zugo
 
 Ticino
 
-10
+9
 
 4
 
 11
 
-61
-
-CH complessivamente 188
-
 64
 
-180
+182
 
-1972
+68
+
+215
+
+1968
+
+Totale Svizzera
 
 5
 
@@ -782,25 +795,25 @@ Ginevra
 Vallese
 Vaud
 
-65
-24
-5
+81
 36
+7
+38
 
-159
-62
-14
-83
+158
+74
+15
+69
 
-123
-58
-14
-51
+128
+63
+19
+46
 
-87
-35
+81
+39
 11
-41
+31
 
 Mittelland
 Berna
@@ -809,62 +822,62 @@ Giura
 Neuchâtel
 Soletta
 
-56
-37
+64
+42
 2
-3
-6
-8
+4
+9
+7
 
-128
-78
-12
+137
+79
+11
 5
-18
-15
+16
+26
 
-113
-65
+143
+94
 19
 3
-17
-9
+12
+15
 
-77
-47
-10
-3
-9
+79
+48
 8
+3
+10
+10
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-51
+54
 
-74
+83
 
-49
+56
 
-35
+36
 
 11
 15
-25
+28
 
 29
 22
-23
+32
 
 18
 12
-19
+26
 
 12
 4
-19
+20
 
 Zurigo
 
@@ -963,21 +976,23 @@ Zugo
 
 Ticino
 
-5
+1
 
 20
 
-23
+22
 
-17
+14
 
-CH complessivamente 280
+303
 
-605
+622
 
-473
+514
 
-329
+323
+
+Totale Svizzera
 
 6
 
@@ -1000,25 +1015,25 @@ Ginevra
 Vallese
 Vaud
 
-220
-98
-28
-94
+222
+116
+24
+82
 
-62
-31
-11
-20
+104
+56
+25
+23
 
 4
-3
-0
 1
+0
+3
 
-49
-20
+39
+16
 8
-21
+15
 
 Mittelland
 Berna
@@ -1027,54 +1042,54 @@ Giura
 Neuchâtel
 Soletta
 
-151
-82
+167
+101
 18
-8
-21
+7
 22
+19
 
-41
-25
+84
+58
+9
 6
-2
-6
-2
-
-3
-2
-1
-0
-0
-0
-
-31
-21
 4
-2
-3
+7
+
+9
+7
 1
+0
+0
+1
+
+34
+23
+4
+1
+2
+4
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-104
+114
 
-8
+23
 
 3
 
-12
+14
 
 39
 31
-34
+44
 
 2
 1
-5
+20
 
 1
 0
@@ -1082,7 +1097,7 @@ Basilea Città
 
 5
 2
-5
+7
 
 Zurigo
 
@@ -1181,21 +1196,23 @@ Zugo
 
 Ticino
 
-36
+38
 
-12
+10
 
-0
+1
 
 8
 
-CH complessivamente 784
+Totale Svizzera
 
-187
+814
 
-22
+285
 
-153
+29
+
+148
 
 7
 
@@ -1222,25 +1239,25 @@ Ginevra
 Vallese
 Vaud
 
-85
-37
-18
+104
+55
+20
+29
+
+108
+60
+12
+36
+
 30
-
-119
-58
-10
-51
-
-47
-20
+17
 6
-21
+7
 
-52
-20
-10
-22
+56
+30
+9
+17
 
 Mittelland
 Berna
@@ -1249,62 +1266,62 @@ Giura
 Neuchâtel
 Soletta
 
-129
-32
-11
-1
-8
-77
-
-71
-52
-9
+82
+51
+12
 3
-7
-0
+8
+8
 
-42
-27
-4
+73
+48
+8
+5
+6
+6
+
+46
+40
 1
-4
-6
-
-45
-27
-5
 2
-6
+2
+1
+
+49
+29
+3
+3
 5
+9
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-57
+47
 
-27
+30
 
-17
+14
 
-29
+32
 
 23
 10
-24
+14
 
 10
 6
-11
+14
 
 8
 3
-6
+3
 
 10
 7
-12
+15
 
 Zurigo
 
@@ -1403,21 +1420,23 @@ Zugo
 
 Ticino
 
-19
-
 12
 
-14
+6
 
-14
+4
 
-CH complessivamente 423
+13
 
-328
+Totale Svizzera
 
-172
+378
 
-218
+316
+
+146
+
+228
 
 8
 
@@ -1466,50 +1485,50 @@ Giura
 Neuchâtel
 Soletta
 
-844
+857
 539
 93
 17
 86
-109
+122
 
-63
+64
 41
 9
 1
 9
-3
+4
 
-364
+422
 186
 73
 18
 57
-30
+88
 
-47
+46
 24
 7
 1
 11
-4
+3
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-485
+495
 
 22
 
-227
+219
 
 20
 
 212
 123
-150
+160
 
 9
 4
@@ -1517,7 +1536,7 @@ Basilea Città
 
 114
 36
-77
+69
 
 6
 3
@@ -1628,13 +1647,15 @@ Ticino
 
 13
 
-CH complessivamente 3673
+Totale Svizzera
 
-237
+3696
 
-1741
+238
 
-184
+1791
+
+183
 
 9
 
@@ -1682,62 +1703,62 @@ Giura
 Neuchâtel
 Soletta
 
-933
+949
 585
 102
 30
 102
-114
+130
 
-234
+262
 79
 65
 18
 56
-16
+44
 
-300
+330
 217
 26
 7
 21
-29
+59
 
-96
+91
 70
 9
 2
 6
-9
+4
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-720
+811
 
-71
+67
 
-114
+133
 
-58
+62
 
 269
 246
-205
+296
 
 47
 20
-4
+0
 
 59
 38
-17
+36
 
 30
 14
-14
+18
 
 Zurigo
 
@@ -1844,13 +1865,15 @@ Ticino
 
 30
 
-CH complessivamente 4502
+Totale Svizzera
 
-949
+4609
 
-993
+973
 
-491
+1042
+
+490
 
 10
 
@@ -1862,6 +1885,8 @@ Logopedisti
 Organizzazioni
 di cure d’aiuto a
 domicilio (Spitex)
+
+832.103
 
 Dietisti
 
@@ -1892,45 +1917,45 @@ Giura
 Neuchâtel
 Soletta
 
-116
+122
 47
 17
 15
 34
-3
+9
 
-253
+268
 150
 22
 3
 23
-55
+70
 
-79
+80
 42
 9
 5
 14
-9
+10
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-54
+126
 
-172
+187
 
 39
 
 20
 13
-21
+93
 
 112
 38
-22
+37
 
 19
 8
@@ -2020,13 +2045,13 @@ Ticino
 
 16
 
-CH complessivamente 452
+Totale Svizzera
 
-993
+530
 
-341
+1023
 
-832.103
+342
 
 11
 
@@ -2034,7 +2059,7 @@ CH complessivamente 452
 
 Assicurazione contro le malattie
 
-Allegato 2
+Allegato 23
 (art. 2)
 
 Densità della copertura sanitaria per ogni 100 000 abitanti
@@ -2052,25 +2077,25 @@ Ginevra
 Vallese
 Vaud
 
-83.1
-85.5
-74.0
-85.5
+83.0
+82.0
+65.6
+91.2
 
-10.2
-12.0
-1.1
-13.0
+10.8
+12.7
+8.4
+10.5
 
-17.4
-21.8
+16.9
+22.8
 12.1
-16.8
+15.3
 
-7.2
+6.6
 10.8
 2.6
-7.0
+5.7
 
 Mittelland
 Berna
@@ -2079,62 +2104,62 @@ Giura
 Neuchâtel
 Soletta
 
-70.0
-71.2
-67.4
-65.5
-77.0
-64.3
+71.6
+77.3
+51.8
+50.6
+61.9
+80.8
 
-4.4
-4.0
-8.0
-1.5
-9.0
-0.0
-
-12.2
-14.6
-10.1
+5.8
+5.8
+7.2
 8.9
-15.0
-3.7
+7.2
+2.9
+
+15.4
+19.5
+8.8
+8.9
+12.0
+9.5
 
 3.8
-4.1
+4.3
 2.9
-1.5
-6.6
-2.1
+3.0
+4.8
+2.5
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-58.9
+64.5
 
-3.5
+3.9
 
-8.0
+10.1
 
-4.0
+4.5
 
 51.9
 68.0
-66.7
+95.6
 
 4.4
 2.3
-2.6
+4.7
 
 7.8
 4.3
-13.7
+24.7
 
 2.2
 4.3
-8.9
+11.6
 
 Zurigo
 
@@ -2233,28 +2258,34 @@ Zugo
 
 Ticino
 
-85.1
+78.5
 
-10.2
+7.6
 
-12.9
+13.9
 
-6.3
+6.6
 
-CH complessivamente 73.4
+Totale Svizzera
 
-5.1
+74.2
 
-11.6
+5.5
+
+12.6
 
 4.4
 
+3
+
 12
 
-832.103
+Nuovo testo giusta il n. I dell’O del 9 dic. 2002 (RU 2002 4234).
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
 
 Ginecologia e
 ostetricia
@@ -2276,25 +2307,25 @@ Ginevra
 Vallese
 Vaud
 
-19.5
-27.2
-11.4
-18.1
+16.9
+24.7
+10.3
+14.8
 
-48.5
-75.7
-30.4
-38.8
+49.8
+83.5
+28.9
+36.9
 
-2.1
-2.7
-1.1
-2.1
+3.1
+6.6
+0.7
+1.9
 
-4.7
-4.9
-5.5
-4.3
+3.9
+6.1
+4.4
+2.2
 
 Mittelland
 Berna
@@ -2304,31 +2335,31 @@ Neuchâtel
 Soletta
 
 13.6
-14.5
-13.1
-11.9
-18.6
-7.4
+15.7
+10.1
+8.9
+13.8
+9.5
 
-34.0
-38.7
-21.9
-20.8
-40.9
-26.0
+54.3
+69.0
+25.7
+22.3
+58.9
+30.1
 
-0.9
-0.9
-0.8
+1.5
+1.3
+2.1
 0.0
-1.8
-0.4
+3.0
+1.2
 
 2.5
-2.6
-2.1
 3.0
-4.2
+1.7
+3.0
+3.0
 0.8
 
 Svizzera nordoccidentale
@@ -2336,29 +2367,29 @@ Argovia
 Basilea Campagna
 Basilea Città
 
-13.3
+14.4
 
-31.7
-
-1.5
+38.5
 
 1.8
 
+2.3
+
 9.8
 10.9
-26.8
+32.0
 
 20.9
 29.9
-65.1
+100.3
 
 0.2
 1.2
-5.8
+7.4
 
 1.1
 3.1
-2.1
+4.7
 
 Zurigo
 
@@ -2457,21 +2488,23 @@ Zugo
 
 Ticino
 
-15.8
+14.5
 
-40.6
+52.8
 
-2.0
+1.3
 
-3.3
+3.0
 
-CH complessivamente 14.1
+Totale Svizzera
 
-33.7
+13.7
 
-1.1
+40.1
 
-2.6
+1.4
+
+2.5
 
 13
 
@@ -2495,25 +2528,25 @@ Ginevra
 Vallese
 Vaud
 
-1.5
-2.0
-1.1
 1.4
+2.0
+0.7
+1.3
 
+4.4
+7.1
+3.3
 3.2
-3.9
-1.5
-3.5
 
-41.0
-66.6
-12.1
-36.9
+37.5
+70.3
+10.6
+28.0
 
-5.0
-5.9
-1.8
-5.7
+6.2
+8.8
+2.6
+6.0
 
 Mittelland
 Berna
@@ -2522,33 +2555,33 @@ Giura
 Neuchâtel
 Soletta
 
-0.8
 1.2
 1.3
+0.8
+1.5
 0.0
-0.0
-0.0
+2.1
 
-1.9
-1.8
-1.7
+2.6
+2.8
+2.1
 1.5
 3.0
-1.6
+2.1
 
-24.9
-31.3
-14.7
+26.2
+33.3
+15.2
 11.9
-26.5
-12.0
+24.1
+14.4
 
-3.4
-3.9
+3.8
+4.4
 0.8
-4.5
-3.6
-3.3
+6.0
+5.4
+2.9
 
 Svizzera nordoccidentale
 Argovia
@@ -2557,11 +2590,11 @@ Basilea Città
 
 0.4
 
-2.6
+3.3
 
-30.1
+31.7
 
-5.2
+5.5
 
 0.2
 0.4
@@ -2569,15 +2602,15 @@ Basilea Città
 
 1.8
 1.6
-6.3
+10.0
 
 15.1
 25.3
-79.3
+87.7
 
 2.0
 5.8
-13.1
+14.7
 
 Zurigo
 
@@ -2680,24 +2713,26 @@ Ticino
 
 3.6
 
-20.1
+21.1
 
-1.6
+0.3
 
-CH complessivamente 0.9
+Totale Svizzera
 
-2.5
+0.9
 
-27.4
+3.0
 
-3.9
+27.3
+
+4.2
 
 14
 
-832.103
-
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
 
 Oftalmologia
 
@@ -2712,24 +2747,24 @@ Vallese
 Vaud
 
 12.1
-15.2
-5.1
-13.2
+18.1
+5.5
+11.0
 
-9.4
-14.2
-5.1
-8.1
+9.8
+15.4
+7.0
+7.3
 
-6.6
-8.6
+6.2
+9.6
 4.0
-6.5
+4.9
 
-16.8
-24.0
-10.3
-14.9
+16.9
+28.4
+8.8
+13.0
 
 Mittelland
 Berna
@@ -2738,62 +2773,62 @@ Giura
 Neuchâtel
 Soletta
 
-7.7
 8.2
-5.1
+8.3
+4.6
 7.4
-10.8
-6.2
+9.6
+10.7
 
-6.8
-6.8
+8.6
+9.9
 8.0
 4.5
-10.2
-3.7
+7.2
+6.2
 
-4.6
-4.9
-4.2
+4.7
+5.0
+3.4
 4.5
-5.4
-3.3
+6.0
+4.1
 
-9.1
-8.6
+10.0
+10.6
 7.6
-11.9
-12.6
-9.1
+10.4
+13.2
+7.8
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-7.5
+8.4
 
-5.0
+5.7
 
-3.5
+3.6
 
-10.5
+11.5
 
 5.4
 8.5
-12.1
+16.8
 
 3.3
 4.7
-10.0
+13.7
 
 2.2
 1.6
-10.0
+10.5
 
 7.2
 12.0
-17.9
+23.1
 
 Zurigo
 
@@ -2894,19 +2929,21 @@ Ticino
 
 6.6
 
-7.6
-
-5.6
-
-11.9
-
-CH complessivamente 8.4
-
-6.6
+7.3
 
 4.6
 
-10.9
+12.5
+
+Totale Svizzera
+
+8.6
+
+7.1
+
+4.5
+
+11.3
 
 15
 
@@ -2929,25 +2966,25 @@ Ginevra
 Vallese
 Vaud
 
-4.7
-7.6
-4.0
-3.2
+7.9
+13.7
+9.2
+3.7
 
 0.3
-0.7
-0.0
 0.2
+0.0
+0.5
 
-3.7
-4.9
+3.0
+3.9
 2.9
-3.3
+2.4
 
-6.5
-9.1
-6.6
-4.8
+7.9
+13.5
+7.3
+4.6
 
 Mittelland
 Berna
@@ -2956,50 +2993,50 @@ Giura
 Neuchâtel
 Soletta
 
-2.5
-2.6
-2.5
-3.0
-3.6
-0.8
+5.0
+6.1
+3.8
+8.9
+2.4
+2.9
 
-0.2
-0.2
+0.5
+0.7
 0.4
 0.0
 0.0
-0.0
+0.4
 
-1.9
-2.2
+2.0
+2.4
 1.7
-3.0
-1.8
-0.4
-
-7.7
-3.4
-4.6
 1.5
+1.2
+1.6
+
+4.9
+5.4
+5.1
+4.5
 4.8
-31.8
+3.3
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-0.8
+2.3
 
 0.3
 
-1.2
+1.4
 
-5.8
+4.8
 
 0.4
 0.4
-2.6
+10.5
 
 0.2
 0.0
@@ -3007,11 +3044,11 @@ Basilea Città
 
 0.9
 0.8
-2.6
+3.7
 
 4.2
 3.9
-12.6
+7.4
 
 Zurigo
 
@@ -3110,21 +3147,23 @@ Zugo
 
 Ticino
 
-4.0
-
-0.0
-
-2.6
-
-6.3
-
-CH complessivamente 2.6
+3.3
 
 0.3
 
+2.6
+
+4.0
+
+Totale Svizzera
+
+4.0
+
+0.4
+
 2.1
 
-5.9
+5.2
 
 16
 
@@ -3152,20 +3191,20 @@ Ginevra
 Vallese
 Vaud
 
-9.1
-14.2
-3.7
-8.1
+8.2
+14.7
+4.4
+5.7
 
-3.6
-4.9
+2.3
+4.2
 2.2
-3.3
+1.1
 
-4.0
-4.9
-3.7
-3.5
+4.3
+7.3
+3.3
+2.7
 
 57.3
 70.5
@@ -3179,62 +3218,62 @@ Giura
 Neuchâtel
 Soletta
 
-4.3
-5.5
-3.8
-4.5
-4.2
-0.0
-
-2.5
-2.8
-1.7
-1.5
-2.4
-2.5
-
-2.7
-2.8
-2.1
-3.0
+4.4
+5.0
+3.4
+7.4
 3.6
-2.1
+2.5
 
-50.7
+2.8
+4.2
+0.4
+3.0
+1.2
+0.4
+
+2.9
+3.0
+1.3
+4.5
+3.0
+3.7
+
+51.4
 56.6
 39.2
 25.3
 51.7
-44.9
+50.3
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-2.7
+3.0
 
-1.7
+1.4
 
-2.9
+3.2
 
-49.0
+50.0
 
 1.8
 2.3
-5.8
+7.4
 
 1.5
 1.2
-3.2
+1.6
 
 1.8
 2.7
-6.3
+7.9
 
 39.2
 47.8
-78.8
+84.0
 
 Zurigo
 
@@ -3247,6 +3286,15 @@ Zurigo
 56.9
 
 Svizzera orientale
+
+2.3
+
+1.4
+
+2.3
+
+38.4
+
 Appenzello Esterno
 Appenzello Interno
 Glarona
@@ -3255,7 +3303,6 @@ San Gallo
 Sciaffusa
 Turgovia
 
-2.3
 1.9
 0.0
 0.0
@@ -3264,7 +3311,6 @@ Turgovia
 0.0
 1.3
 
-1.4
 0.0
 6.8
 2.6
@@ -3273,7 +3319,6 @@ Turgovia
 5.5
 0.0
 
-2.3
 3.8
 0.0
 0.0
@@ -3282,7 +3327,6 @@ Turgovia
 4.1
 1.3
 
-38.4
 41.3
 41.1
 36.6
@@ -3333,21 +3377,23 @@ Zugo
 
 Ticino
 
-4.0
+2.0
 
-4.6
+1.3
 
-4.6
+4.3
 
 58.4
 
-CH complessivamente 4.5
+Totale Svizzera
 
-2.4
+4.4
 
-3.0
+2.0
 
-50.9
+3.2
+
+51.3
 
 17
 
@@ -3400,28 +3446,28 @@ Soletta
 3.8
 1.5
 5.4
-1.2
+1.6
 
-21.9
+25.3
 19.5
 30.8
 26.8
 34.3
-12.4
+36.3
 
 2.8
 2.5
 2.9
 1.5
 6.6
-1.6
+1.2
 
-56.0
+57.0
 61.4
 43.0
 44.6
 61.3
-47.0
+53.6
 
 Svizzera nordoccidentale
 Argovia
@@ -3430,11 +3476,11 @@ Basilea Città
 
 2.2
 
-23.0
+22.1
 
 2.0
 
-72.8
+82.0
 
 1.7
 1.6
@@ -3442,7 +3488,7 @@ Basilea Città
 
 21.1
 14.0
-40.4
+36.2
 
 1.1
 1.2
@@ -3450,7 +3496,7 @@ Basilea Città
 
 49.7
 95.6
-107.7
+155.5
 
 Zurigo
 
@@ -3557,20 +3603,22 @@ Ticino
 
 76.8
 
-CH complessivamente 3.3
+Totale Svizzera
 
-24.1
+3.3
 
-2.6
+24.8
 
-62.4
+2.5
+
+63.9
 
 18
 
-832.103
-
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
 
 Infermieri
 
@@ -3612,62 +3660,62 @@ Giura
 Neuchâtel
 Soletta
 
-14.0
+15.7
 8.3
 27.4
 26.8
 33.7
-6.6
+18.1
 
-18.0
+19.8
 22.8
 11.0
 10.4
 12.6
-12.0
+24.3
 
-5.8
+5.5
 7.3
 3.8
 3.0
 3.6
-3.7
+1.6
 
-7.0
+7.3
 4.9
 7.2
 22.3
 20.4
-1.2
+3.7
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-7.2
+6.8
 
-11.5
+13.4
 
-5.9
+6.3
 
-5.5
+12.7
 
 8.7
 7.8
-2.1
+0.0
 
 10.9
 14.8
-8.9
+18.9
 
 5.5
 5.4
-7.4
+9.5
 
 3.7
 5.1
-11.0
+48.8
 
 Zurigo
 
@@ -3774,13 +3822,15 @@ Ticino
 
 4.9
 
-CH complessivamente 13.2
+Totale Svizzera
 
-13.8
+13.5
+
+14.5
 
 6.8
 
-6.3
+7.4
 
 19
 
@@ -3815,32 +3865,32 @@ Giura
 Neuchâtel
 Soletta
 
-15.2
+16.1
 15.7
 9.3
 4.5
 13.8
-22.7
+28.9
 
-4.7
+4.8
 4.4
 3.8
 7.4
 8.4
-3.7
+4.1
 
 Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
 
-17.4
+18.9
 
 3.9
 
 20.7
 14.8
-11.6
+19.4
 
 3.5
 3.1
@@ -3909,7 +3959,9 @@ Ticino
 
 5.3
 
-CH complessivamente 13.8
+Totale Svizzera
+
+14.2
 
 4.7
 

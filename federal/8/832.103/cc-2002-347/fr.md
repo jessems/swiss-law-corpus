@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2002-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20020704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20020704-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 13 août 2002)
+du 3 juillet 2002 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,
@@ -100,7 +100,7 @@ au plus jusqu’au 3 juillet 2005.
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Annexe 1
+Annexe 12
 (art. 1 à 3)
 
 Nombre maximum de fournisseurs de prestations
@@ -123,20 +123,20 @@ Vaud
 272.9
 629.3
 
-1089
-349
-202
-538
+1088
+335
+179
+574
 
-134
-49
-3
-82
+141
+52
+23
+66
 
-228
-89
+222
+93
 33
-106
+96
 
 Espace Mittelland
 Berne
@@ -152,26 +152,26 @@ Soleure
 166.3
 242.5
 
-1166
-678
-160
-44
-128
-156
+1192
+736
+123
+34
+103
+196
 
-73
-38
-19
-1
-15
-0
-
-203
-139
-24
+97
+55
+17
 6
-25
-9
+12
+7
+
+256
+186
+21
+6
+20
+23
 
 Suisse du Nord-Ouest
 Argovie
@@ -183,20 +183,20 @@ Bâle-Ville
 257.4
 190.4
 
-583
+638
 281
 175
-127
+182
 
-35
+39
 24
 6
-5
+9
 
-79
+100
 42
 11
-26
+47
 
 Zurich
 
@@ -220,29 +220,31 @@ Schaffhouse
 Thurgovie
 
 1042.8
-
-719
-
-10
-
-78
-
 53.3
 
+719
 40
 
+10
 1
 
+78
 2
 
 14.6
+
+6
+
+0
+
+2
+
 38.3
 187.7
 448.3
 73.0
 227.6
 
-6
 27
 157
 292
@@ -250,13 +252,11 @@ Thurgovie
 144
 
 0
-0
 2
 5
 0
 2
 
-2
 0
 28
 33
@@ -307,21 +307,25 @@ Tessin
 
 303.2
 
-258
+238
 
-31
+23
 
-39
+42
 
 Total Suisse
 
 7210.1
 
-5290
+5350
 
-367
+394
 
-839
+910
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4234).
 
 3
 
@@ -332,8 +336,10 @@ Assurance-maladie
 Dermatologie et
 vénéréologie
 
-Gynécologie et obs- Médecine interne
-tétrique
+Gynécologie et
+obstétrique
+
+Médecine interne
 générale
 
 Médecine
@@ -345,25 +351,25 @@ Genève
 Valais
 Vaud
 
-95
+87
 44
 7
-44
+36
 
-256
-111
-31
-114
+222
+101
+28
+93
 
-636
-309
-83
-244
+652
+341
+79
+232
 
+41
 27
-11
-3
-13
+2
+12
 
 Espace Mittelland
 Berne
@@ -372,58 +378,58 @@ Jura
 Neuchâtel
 Soleure
 
-63
-39
+64
+41
 7
-1
-11
-5
+2
+8
+6
 
 226
-138
-31
-8
-31
-18
+150
+24
+6
+23
+23
 
-566
-369
-52
-14
-68
-63
-
+904
+657
+61
 15
-9
-2
+98
+73
+
+25
+12
+5
 0
+5
 3
-1
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-40
+45
 12
 11
-17
+22
 
-132
+142
 53
 28
-51
+61
 
-314
+381
 113
 77
-124
+191
 
-15
+18
 1
 3
-11
+14
 
 Zurich
 
@@ -447,43 +453,43 @@ Schaffhouse
 Thurgovie
 
 24
+0
 
 103
-
-239
-
-3
-
-0
-
 5
 
+239
 7
 
+3
 0
 
 0
+
+1
+
+4
+
+0
+
 2
 3
 12
 3
 4
 
-1
 5
 17
 54
 7
 14
 
-4
 6
 54
 111
 16
 41
 
-0
 0
 1
 2
@@ -532,23 +538,23 @@ Zoug
 
 Tessin
 
-19
+20
 
-48
+44
 
-123
+160
 
-6
+4
 
 Total Suisse
 
-317
+316
 
-1016
+988
 
-2430
+2888
 
-76
+101
 
 4
 
@@ -573,25 +579,25 @@ Genève
 Valais
 Vaud
 
-62
-20
-15
-27
+51
+25
+12
+14
 
-20
+18
 8
-3
+2
+8
+
+58
+29
 9
+20
 
-42
-16
-4
-22
-
-537
-272
-33
-232
+492
+287
+29
+176
 
 Espace Mittelland
 Berne
@@ -600,58 +606,58 @@ Jura
 Neuchâtel
 Soleure
 
-41
-25
+42
+29
+4
+2
 5
 2
-7
+
+20
+12
 2
+1
+0
+5
 
-14
-11
-3
-0
-0
-0
-
-31
-17
-4
+43
+27
+5
 1
 5
-4
+5
 
-414
-298
-35
+436
+317
+36
 8
-44
-29
+40
+35
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-18
+23
 6
 8
-4
+9
 
 4
 1
 1
 2
 
-26
+33
 10
 4
-12
+19
 
-298
+314
 82
 65
-151
+167
 
 Zurich
 
@@ -675,22 +681,25 @@ Schaffhouse
 Thurgovie
 
 20
+1
 
 7
+0
 
 22
+2
 
 148
+10
+
+0
+
+0
 
 1
 
 0
 
-2
-
-10
-
-0
 0
 7
 9
@@ -698,20 +707,17 @@ Thurgovie
 1
 
 0
-0
 2
 4
 0
 1
 
-1
 0
 2
 14
 1
 2
 
-0
 2
 27
 61
@@ -760,23 +766,23 @@ Zoug
 
 Tessin
 
-10
+9
 
 4
 
 11
 
-61
-
-Total Suisse
-
-188
-
 64
 
-180
+182
 
-1972
+68
+
+215
+
+1968
+
+Total Suisse
 
 5
 
@@ -801,25 +807,25 @@ Genève
 Valais
 Vaud
 
-65
-24
-5
+81
 36
+7
+38
 
-159
-62
-14
-83
+158
+74
+15
+69
 
-123
-58
-14
-51
+128
+63
+19
+46
 
-87
-35
+81
+39
 11
-41
+31
 
 Espace Mittelland
 Berne
@@ -828,58 +834,58 @@ Jura
 Neuchâtel
 Soleure
 
-56
-37
+64
+42
 2
-3
-6
-8
+4
+9
+7
 
-128
-78
-12
+137
+79
+11
 5
-18
-15
+16
+26
 
-113
-65
+143
+94
 19
 3
-17
-9
+12
+15
 
-77
-47
-10
-3
-9
+79
+48
 8
+3
+10
+10
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-51
+54
 11
 15
-25
+28
 
-74
+83
 29
 22
-23
+32
 
-49
+56
 18
 12
-19
+26
 
-35
+36
 12
 4
-19
+20
 
 Zurich
 
@@ -903,43 +909,43 @@ Schaffhouse
 Thurgovie
 
 33
+1
 
 62
-
-56
-
-38
-
-1
-
 3
 
+56
+1
+
+38
+0
+
+0
+
 1
 
 0
 
 0
+
 1
 5
 18
 3
 5
 
-1
 2
 13
 33
 4
 6
 
-0
 2
 8
 36
 5
 4
 
-0
 1
 6
 23
@@ -988,21 +994,21 @@ Zoug
 
 Tessin
 
-5
+1
 
 20
 
-23
+22
 
-17
+14
 
-280
+303
 
-605
+622
 
-473
+514
 
-329
+323
 
 Total Suisse
 
@@ -1015,8 +1021,10 @@ de l'assurance-maladie obligatoire
 
 Pédiatrie
 
-Radiologie et méde- Médecine tropicale
-cine nucléaire
+Radiologie et
+médecine nucléaire
+
+Médecine tropicale
 
 Urologie
 
@@ -1025,25 +1033,25 @@ Genève
 Valais
 Vaud
 
-220
-98
-28
-94
+222
+116
+24
+82
 
-62
-31
-11
-20
+104
+56
+25
+23
 
 4
-3
-0
 1
+0
+3
 
-49
-20
+39
+16
 8
-21
+15
 
 Espace Mittelland
 Berne
@@ -1052,56 +1060,56 @@ Jura
 Neuchâtel
 Soleure
 
-151
-82
+167
+101
 18
-8
-21
+7
 22
+19
 
-41
-25
+84
+58
+9
 6
-2
-6
-2
-
-3
-2
-1
-0
-0
-0
-
-31
-21
 4
-2
-3
+7
+
+9
+7
+1
+0
+0
 1
 
-Suisse du Nord-Ouest 104
+34
+23
+4
+1
+2
+4
+
+Suisse du Nord-Ouest 114
 Argovie
 39
 Bâle-Campagne
 31
 Bâle-Ville
-34
+44
 
-8
+23
 2
 1
-5
+20
 
 3
 1
 0
 2
 
-12
+14
 5
 2
-5
+7
 
 Zurich
 
@@ -1125,15 +1133,15 @@ Schaffhouse
 Thurgovie
 
 77
-
-19
-
-4
-
-15
-
 3
 
+19
+0
+
+4
+0
+
+15
 0
 
 0
@@ -1141,6 +1149,9 @@ Thurgovie
 0
 
 0
+
+0
+
 2
 13
 42
@@ -1148,7 +1159,6 @@ Thurgovie
 12
 
 0
-0
 3
 13
 1
@@ -1156,12 +1166,10 @@ Thurgovie
 
 0
 0
-0
 3
 1
 0
 
-0
 0
 2
 9
@@ -1210,23 +1218,23 @@ Zoug
 
 Tessin
 
-36
+38
 
-12
+10
 
-0
+1
 
 8
 
 Total Suisse
 
-784
+814
 
-187
+285
 
-22
+29
 
-153
+148
 
 7
 
@@ -1252,25 +1260,25 @@ Genève
 Valais
 Vaud
 
-85
-37
-18
+104
+55
+20
+29
+
+108
+60
+12
+36
+
 30
-
-119
-58
-10
-51
-
-47
-20
+17
 6
-21
+7
 
-52
-20
-10
-22
+56
+30
+9
+17
 
 Espace Mittelland
 Berne
@@ -1279,58 +1287,58 @@ Jura
 Neuchâtel
 Soleure
 
-129
-32
-11
-1
-8
-77
-
-71
-52
-9
+82
+51
+12
 3
-7
-0
+8
+8
 
-42
-27
-4
+73
+48
+8
+5
+6
+6
+
+46
+40
 1
-4
-6
-
-45
-27
-5
 2
-6
+2
+1
+
+49
+29
+3
+3
 5
+9
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-57
+47
 23
 10
-24
+14
 
-27
+30
 10
 6
-11
+14
 
-17
+14
 8
 3
-6
+3
 
-29
+32
 10
 7
-12
+15
 
 Zurich
 
@@ -1354,22 +1362,25 @@ Schaffhouse
 Thurgovie
 
 38
+1
 
 24
+1
 
 15
-
-24
-
-1
-
-1
-
 0
 
+24
 2
 
 0
+
+0
+
+1
+
+0
+
 0
 9
 17
@@ -1377,20 +1388,17 @@ Thurgovie
 6
 
 0
-0
 6
 14
 0
 3
 
 1
-1
 2
 7
 4
 0
 
-0
 0
 5
 11
@@ -1439,23 +1447,23 @@ Zoug
 
 Tessin
 
-19
-
 12
 
-14
+6
 
-14
+4
+
+13
 
 Total Suisse
 
-423
+378
 
-328
+316
 
-172
+146
 
-218
+228
 
 8
 
@@ -1504,53 +1512,53 @@ Jura
 Neuchâtel
 Soleure
 
-844
+857
 539
 93
 17
 86
-109
+122
 
-63
+64
 41
 9
 1
 9
-3
+4
 
-364
+422
 186
 73
 18
 57
-30
+88
 
-47
+46
 24
 7
 1
 11
-4
+3
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-485
+495
 212
 123
-150
+160
 
 22
 9
 4
 9
 
-227
+219
 114
 36
-77
+69
 
 20
 6
@@ -1579,22 +1587,25 @@ Schaffhouse
 Thurgovie
 
 400
-
 22
 
-134
-
-16
-
 22
-
 0
 
+134
 5
 
+16
 0
 
 6
+
+0
+
+1
+
+0
+
 14
 84
 172
@@ -1602,20 +1613,17 @@ Thurgovie
 70
 
 0
-0
 6
 8
 4
 4
 
-1
 3
 37
 49
 14
 25
 
-0
 0
 5
 7
@@ -1674,13 +1682,13 @@ Tessin
 
 Total Suisse
 
-3673
+3696
 
-237
+238
 
-1741
+1791
 
-184
+183
 
 9
 
@@ -1690,7 +1698,8 @@ Assurance-maladie
 
 Physiothérapeutes
 
-Infirmiers et infirmières
+Infirmiers et
+infirmières
 
 Sages-femmes
 
@@ -1728,58 +1737,58 @@ Jura
 Neuchâtel
 Soleure
 
-933
+949
 585
 102
 30
 102
-114
+130
 
-234
+262
 79
 65
 18
 56
-16
+44
 
-300
+330
 217
 26
 7
 21
-29
+59
 
-96
+91
 70
 9
 2
 6
-9
+4
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-720
+811
 269
 246
-205
+296
 
-71
+67
 47
 20
-4
+0
 
-114
+133
 59
 38
-17
+36
 
-58
+62
 30
 14
-14
+18
 
 Zurich
 
@@ -1803,43 +1812,43 @@ Schaffhouse
 Thurgovie
 
 532
-
-105
-
-161
-
-79
-
 21
 
+105
 5
 
+161
 7
 
+79
 4
 
 6
+
+0
+
+5
+
+1
+
 24
 132
 195
 62
 92
 
-0
 2
 25
 31
 9
 33
 
-5
 4
 45
 69
 8
 23
 
-1
 4
 13
 32
@@ -1898,13 +1907,13 @@ Tessin
 
 Total Suisse
 
-4502
+4609
 
-949
+973
 
-993
+1042
 
-491
+490
 
 10
 
@@ -1916,6 +1925,8 @@ Logopédistes
 Organisations de
 soins et d’aide à
 domicile (Spitex)
+
+832.103
 
 Diététiciens
 
@@ -1946,41 +1957,39 @@ Jura
 Neuchâtel
 Soleure
 
-116
+122
 47
 17
 15
 34
-3
+9
 
-253
+268
 150
 22
 3
 23
-55
+70
 
-79
+80
 42
 9
 5
 14
-9
+10
 
-Suisse du Nord-Ouest
+Suisse du Nord-Ouest 126
 Argovie
-Bâle-Campagne
-Bâle-Ville
-
-54
 20
+Bâle-Campagne
 13
-21
+Bâle-Ville
+93
 
-172
+187
 112
 38
-22
+37
 
 39
 19
@@ -2007,32 +2016,32 @@ Schaffhouse
 Thurgovie
 
 59
-
-249
-
-37
-
 3
 
+249
 14
 
+37
 2
 
 1
+
+2
+
+0
+
 1
 15
 27
 4
 8
 
-2
 17
 29
 112
 27
 48
 
-0
 1
 8
 15
@@ -2081,13 +2090,11 @@ Tessin
 
 Total Suisse
 
-452
+530
 
-993
+1023
 
-341
-
-832.103
+342
 
 11
 
@@ -2095,7 +2102,7 @@ Total Suisse
 
 Assurance-maladie
 
-Annexe 2
+Annexe 23
 (art. 2)
 
 Densité pour 100 000 habitants
@@ -2113,25 +2120,25 @@ Genève
 Valais
 Vaud
 
-83.1
-85.5
-74.0
-85.5
+83.0
+82.0
+65.6
+91.2
 
-10.2
-12.0
-1.1
-13.0
+10.8
+12.7
+8.4
+10.5
 
-17.4
-21.8
+16.9
+22.8
 12.1
-16.8
+15.3
 
-7.2
+6.6
 10.8
 2.6
-7.0
+5.7
 
 Espace Mittelland
 Berne
@@ -2140,58 +2147,58 @@ Jura
 Neuchâtel
 Soleure
 
-70.0
-71.2
-67.4
-65.5
-77.0
-64.3
+71.6
+77.3
+51.8
+50.6
+61.9
+80.8
 
-4.4
-4.0
-8.0
-1.5
-9.0
-0.0
-
-12.2
-14.6
-10.1
+5.8
+5.8
+7.2
 8.9
-15.0
-3.7
+7.2
+2.9
+
+15.4
+19.5
+8.8
+8.9
+12.0
+9.5
 
 3.8
-4.1
+4.3
 2.9
-1.5
-6.6
-2.1
+3.0
+4.8
+2.5
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-58.9
+64.5
 51.9
 68.0
-66.7
+95.6
 
-3.5
+3.9
 4.4
 2.3
-2.6
+4.7
 
-8.0
+10.1
 7.8
 4.3
-13.7
+24.7
 
-4.0
+4.5
 2.2
 4.3
-8.9
+11.6
 
 Zurich
 
@@ -2215,22 +2222,25 @@ Schaffhouse
 Thurgovie
 
 68.9
-
-1.0
-
-7.5
-
-2.3
-
 75.0
 
+1.0
 1.9
 
+7.5
 3.8
 
+2.3
 0.0
 
 41.1
+
+0.0
+
+13.7
+
+0.0
+
 70.5
 83.6
 65.1
@@ -2238,20 +2248,17 @@ Thurgovie
 63.3
 
 0.0
-0.0
 1.1
 1.1
 0.0
 0.9
 
-13.7
 0.0
 14.9
 7.4
 8.2
 3.1
 
-0.0
 5.2
 1.6
 2.7
@@ -2300,33 +2307,39 @@ Zoug
 
 Tessin
 
-85.1
+78.5
 
-10.2
+7.6
 
-12.9
+13.9
 
-6.3
+6.6
 
 Total Suisse
 
-73.4
+74.2
 
-5.1
+5.5
 
-11.6
+12.6
 
 4.4
 
+3
+
 12
+
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4234).
 
 832.103
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Gynécologie et obs- Médecine
-tétrique
+Gynécologie et
+obstétrique
+
+Médecine
 interne générale
 
 Médecine
@@ -2343,25 +2356,25 @@ Genève
 Valais
 Vaud
 
-19.5
-27.2
-11.4
-18.1
+16.9
+24.7
+10.3
+14.8
 
-48.5
-75.7
-30.4
-38.8
+49.8
+83.5
+28.9
+36.9
 
-2.1
-2.7
-1.1
-2.1
+3.1
+6.6
+0.7
+1.9
 
-4.7
-4.9
-5.5
-4.3
+3.9
+6.1
+4.4
+2.2
 
 Espace Mittelland
 Berne
@@ -2371,55 +2384,55 @@ Neuchâtel
 Soleure
 
 13.6
-14.5
-13.1
-11.9
-18.6
-7.4
+15.7
+10.1
+8.9
+13.8
+9.5
 
-34.0
-38.7
-21.9
-20.8
-40.9
-26.0
+54.3
+69.0
+25.7
+22.3
+58.9
+30.1
 
-0.9
-0.9
-0.8
+1.5
+1.3
+2.1
 0.0
-1.8
-0.4
+3.0
+1.2
 
 2.5
-2.6
-2.1
 3.0
-4.2
+1.7
+3.0
+3.0
 0.8
 
-Suisse du Nord-Ouest 13.3
+Suisse du Nord-Ouest 14.4
 Argovie
 9.8
 Bâle-Campagne
 10.9
 Bâle-Ville
-26.8
+32.0
 
-31.7
+38.5
 20.9
 29.9
-65.1
-
-1.5
-0.2
-1.2
-5.8
+100.3
 
 1.8
+0.2
+1.2
+7.4
+
+2.3
 1.1
 3.1
-2.1
+4.7
 
 Zurich
 
@@ -2443,29 +2456,31 @@ Schaffhouse
 Thurgovie
 
 9.9
-
-22.9
-
-0.3
-
-1.9
-
 9.4
 
+22.9
 13.1
 
+0.3
 0.0
 
 1.9
+1.9
 
 6.8
+
+27.4
+
+0.0
+
+0.0
+
 13.1
 9.1
 12.0
 9.6
 6.2
 
-27.4
 15.7
 28.8
 24.8
@@ -2473,13 +2488,11 @@ Thurgovie
 18.0
 
 0.0
-0.0
 0.5
 0.4
 0.0
 0.0
 
-0.0
 0.0
 3.7
 2.0
@@ -2528,23 +2541,23 @@ Zoug
 
 Tessin
 
-15.8
+14.5
 
-40.6
+52.8
 
-2.0
+1.3
 
-3.3
+3.0
 
 Total Suisse
 
-14.1
+13.7
 
-33.7
+40.1
 
-1.1
+1.4
 
-2.6
+2.5
 
 13
 
@@ -2559,30 +2572,35 @@ Neurologie
 Psychiatrie et
 psychothérapie
 
+Psychiatrie et
+psychothérapie
+d’enfants et
+d’adolescents
+
 Région lémanique
 Genève
 Valais
 Vaud
 
-1.5
-2.0
-1.1
 1.4
+2.0
+0.7
+1.3
 
+4.4
+7.1
+3.3
 3.2
-3.9
-1.5
-3.5
 
-41.0
-66.6
-12.1
-36.9
+37.5
+70.3
+10.6
+28.0
 
-5.0
-5.9
-1.8
-5.7
+6.2
+8.8
+2.6
+6.0
 
 Espace Mittelland
 Berne
@@ -2591,33 +2609,33 @@ Jura
 Neuchâtel
 Soleure
 
-0.8
 1.2
 1.3
+0.8
+1.5
 0.0
-0.0
-0.0
+2.1
 
-1.9
-1.8
-1.7
+2.6
+2.8
+2.1
 1.5
 3.0
-1.6
+2.1
 
-24.9
-31.3
-14.7
+26.2
+33.3
+15.2
 11.9
-26.5
-12.0
+24.1
+14.4
 
-3.4
-3.9
+3.8
+4.4
 0.8
-4.5
-3.6
-3.3
+6.0
+5.4
+2.9
 
 Suisse du Nord-Ouest
 Argovie
@@ -2629,20 +2647,20 @@ Bâle-Ville
 0.4
 1.1
 
-2.6
+3.3
 1.8
 1.6
-6.3
+10.0
 
-30.1
+31.7
 15.1
 25.3
-79.3
+87.7
 
-5.2
+5.5
 2.0
 5.8
-13.1
+14.7
 
 Zurich
 
@@ -2666,43 +2684,43 @@ Schaffhouse
 Thurgovie
 
 0.7
-
-2.1
-
-14.2
-
-3.2
-
 0.0
 
+2.1
 3.8
 
+14.2
 18.8
 
+3.2
 1.9
 
 0.0
+
+6.8
+
+0.0
+
+0.0
+
 0.0
 1.1
 0.9
 0.0
 0.4
 
-6.8
 0.0
 1.1
 3.1
 1.4
 0.9
 
-0.0
 5.2
 14.4
 13.6
 27.4
 12.3
 
-0.0
 2.6
 2.7
 4.0
@@ -2755,31 +2773,24 @@ Tessin
 
 3.6
 
-20.1
+21.1
 
-1.6
+0.3
 
 Total Suisse
 
 0.9
 
-2.5
+3.0
 
-27.4
+27.3
 
-3.9
+4.2
 
 14
 
-Psychiatrie et
-psychothérapie
-d’enfants et
-d’adolescents
-
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
-
-Otorhinolaryngologie
 
 832.103
 
@@ -2787,6 +2798,8 @@ Ophthalmologie
 
 Chirurgie
 orthopédique
+
+Otorhinolaryngologie
 
 Pédiatrie
 
@@ -2796,24 +2809,24 @@ Valais
 Vaud
 
 12.1
-15.2
-5.1
-13.2
+18.1
+5.5
+11.0
 
-9.4
-14.2
-5.1
-8.1
+9.8
+15.4
+7.0
+7.3
 
-6.6
-8.6
+6.2
+9.6
 4.0
-6.5
+4.9
 
-16.8
-24.0
-10.3
-14.9
+16.9
+28.4
+8.8
+13.0
 
 Espace Mittelland
 Berne
@@ -2822,56 +2835,56 @@ Jura
 Neuchâtel
 Soleure
 
-7.7
 8.2
-5.1
+8.3
+4.6
 7.4
-10.8
-6.2
+9.6
+10.7
 
-6.8
-6.8
+8.6
+9.9
 8.0
 4.5
-10.2
-3.7
+7.2
+6.2
 
-4.6
-4.9
-4.2
+4.7
+5.0
+3.4
 4.5
-5.4
-3.3
+6.0
+4.1
 
-9.1
-8.6
+10.0
+10.6
 7.6
-11.9
-12.6
-9.1
+10.4
+13.2
+7.8
 
-Suisse du Nord-Ouest 7.5
+Suisse du Nord-Ouest 8.4
 Argovie
 5.4
 Bâle-Campagne
 8.5
 Bâle-Ville
-12.1
+16.8
 
-5.0
+5.7
 3.3
 4.7
-10.0
+13.7
 
-3.5
+3.6
 2.2
 1.6
-10.0
-
 10.5
+
+11.5
 7.2
 12.0
-17.9
+23.1
 
 Zurich
 
@@ -2895,43 +2908,43 @@ Schaffhouse
 Thurgovie
 
 5.9
-
-5.4
-
-3.6
-
-7.4
-
 5.6
 
+5.4
 1.9
 
+3.6
 0.0
 
+7.4
 5.6
 
 6.8
+
+0.0
+
+0.0
+
+0.0
+
 5.2
 6.9
 7.4
 5.5
 2.6
 
-0.0
 5.2
 4.3
 8.0
 6.8
 1.8
 
-0.0
 2.6
 3.2
 5.1
 5.5
 1.8
 
-0.0
 5.2
 6.9
 9.4
@@ -2982,21 +2995,21 @@ Tessin
 
 6.6
 
-7.6
-
-5.6
-
-11.9
-
-Total Suisse
-
-8.4
-
-6.6
+7.3
 
 4.6
 
-10.9
+12.5
+
+Total Suisse
+
+8.6
+
+7.1
+
+4.5
+
+11.3
 
 15
 
@@ -3004,35 +3017,41 @@ Total Suisse
 
 Assurance-maladie
 
-Radiologie et méde- Médecine tropicale
-cine nucléaire
+Radiologie et
+médecine nucléaire
+
+Médecine tropicale
 
 Urologie
+
+Médecine
+physique
+et rhumatologie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-4.7
-7.6
-4.0
-3.2
+7.9
+13.7
+9.2
+3.7
 
 0.3
-0.7
-0.0
 0.2
+0.0
+0.5
 
-3.7
-4.9
+3.0
+3.9
 2.9
-3.3
+2.4
 
-6.5
-9.1
-6.6
-4.8
+7.9
+13.5
+7.3
+4.6
 
 Espace Mittelland
 Berne
@@ -3041,58 +3060,56 @@ Jura
 Neuchâtel
 Soleure
 
-2.5
-2.6
-2.5
-3.0
-3.6
-0.8
+5.0
+6.1
+3.8
+8.9
+2.4
+2.9
 
-0.2
-0.2
+0.5
+0.7
 0.4
 0.0
 0.0
-0.0
+0.4
 
-1.9
-2.2
+2.0
+2.4
 1.7
-3.0
-1.8
-0.4
-
-7.7
-3.4
-4.6
 1.5
+1.2
+1.6
+
+4.9
+5.4
+5.1
+4.5
 4.8
-31.8
+3.3
 
-Suisse du Nord-Ouest
+Suisse du Nord-Ouest 2.3
 Argovie
+0.4
 Bâle-Campagne
+0.4
 Bâle-Ville
-
-0.8
-0.4
-0.4
-2.6
+10.5
 
 0.3
 0.2
 0.0
 1.1
 
-1.2
+1.4
 0.9
 0.8
-2.6
+3.7
 
-5.8
+4.8
 4.2
 3.9
-12.6
+7.4
 
 Zurich
 
@@ -3116,22 +3133,25 @@ Schaffhouse
 Thurgovie
 
 1.8
+0.0
 
 0.4
+0.0
 
 1.4
+0.0
 
 3.6
-
-0.0
-
-0.0
-
-0.0
-
 1.9
 
 0.0
+
+0.0
+
+0.0
+
+0.0
+
 0.0
 1.6
 2.9
@@ -3140,19 +3160,16 @@ Thurgovie
 
 0.0
 0.0
-0.0
 0.7
 1.4
 0.0
 
-0.0
 0.0
 1.1
 2.0
 2.7
 0.9
 
-0.0
 0.0
 4.8
 3.8
@@ -3201,29 +3218,25 @@ Zoug
 
 Tessin
 
-4.0
-
-0.0
-
-2.6
-
-6.3
-
-Total Suisse
-
-2.6
+3.3
 
 0.3
 
+2.6
+
+4.0
+
+Total Suisse
+
+4.0
+
+0.4
+
 2.1
 
-5.9
+5.2
 
 16
-
-Médecine
-physique
-et rhumatologie
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
@@ -3248,20 +3261,20 @@ Genève
 Valais
 Vaud
 
-9.1
-14.2
-3.7
-8.1
+8.2
+14.7
+4.4
+5.7
 
-3.6
-4.9
+2.3
+4.2
 2.2
-3.3
+1.1
 
-4.0
-4.9
-3.7
-3.5
+4.3
+7.3
+3.3
+2.7
 
 57.3
 70.5
@@ -3275,58 +3288,58 @@ Jura
 Neuchâtel
 Soleure
 
-4.3
-5.5
-3.8
-4.5
-4.2
-0.0
-
-2.5
-2.8
-1.7
-1.5
-2.4
-2.5
-
-2.7
-2.8
-2.1
-3.0
+4.4
+5.0
+3.4
+7.4
 3.6
-2.1
+2.5
 
-50.7
+2.8
+4.2
+0.4
+3.0
+1.2
+0.4
+
+2.9
+3.0
+1.3
+4.5
+3.0
+3.7
+
+51.4
 56.6
 39.2
 25.3
 51.7
-44.9
+50.3
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-2.7
+3.0
 1.8
 2.3
-5.8
+7.4
 
-1.7
+1.4
 1.5
 1.2
-3.2
+1.6
 
-2.9
+3.2
 1.8
 2.7
-6.3
+7.9
 
-49.0
+50.0
 39.2
 47.8
-78.8
+84.0
 
 Zurich
 
@@ -3350,29 +3363,31 @@ Schaffhouse
 Thurgovie
 
 2.3
-
-1.4
-
-2.3
-
-38.4
-
 1.9
 
+1.4
 0.0
 
+2.3
 3.8
 
+38.4
 41.3
 
 0.0
+
+6.8
+
+0.0
+
+41.1
+
 0.0
 3.2
 3.1
 0.0
 1.3
 
-6.8
 2.6
 1.1
 1.6
@@ -3380,13 +3395,11 @@ Thurgovie
 0.0
 
 0.0
-0.0
 2.7
 2.5
 4.1
 1.3
 
-41.1
 36.6
 44.8
 38.4
@@ -3435,23 +3448,23 @@ Zoug
 
 Tessin
 
-4.0
+2.0
 
-4.6
+1.3
 
-4.6
+4.3
 
 58.4
 
 Total Suisse
 
-4.5
+4.4
 
-2.4
+2.0
 
-3.0
+3.2
 
-50.9
+51.3
 
 17
 
@@ -3504,28 +3517,28 @@ Soleure
 3.8
 1.5
 5.4
-1.2
+1.6
 
-21.9
+25.3
 19.5
 30.8
 26.8
 34.3
-12.4
+36.3
 
 2.8
 2.5
 2.9
 1.5
 6.6
-1.6
+1.2
 
-56.0
+57.0
 61.4
 43.0
 44.6
 61.3
-47.0
+53.6
 
 Suisse du Nord-Ouest
 Argovie
@@ -3537,20 +3550,20 @@ Bâle-Ville
 1.6
 4.7
 
-23.0
+22.1
 21.1
 14.0
-40.4
+36.2
 
 2.0
 1.1
 1.2
 5.8
 
-72.8
+82.0
 49.7
 95.6
-107.7
+155.5
 
 Zurich
 
@@ -3574,29 +3587,31 @@ Schaffhouse
 Thurgovie
 
 2.1
+0.0
 
 12.9
-
-1.5
-
-51.0
-
-0.0
-
 9.4
 
+1.5
 0.0
 
+51.0
 39.4
 
 0.0
+
+6.8
+
+0.0
+
+41.1
+
 0.0
 3.2
 1.8
 5.5
 1.8
 
-6.8
 7.8
 19.7
 10.9
@@ -3604,13 +3619,11 @@ Thurgovie
 11.0
 
 0.0
-0.0
 2.7
 1.6
 1.4
 1.3
 
-41.1
 62.7
 70.3
 43.5
@@ -3671,24 +3684,25 @@ Total Suisse
 
 3.3
 
-24.1
+24.8
 
-2.6
+2.5
 
-62.4
+63.9
 
 18
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Ergothérapeutes
-
 832.103
 
-Infirmiers et infirmières
+Infirmiers et
+infirmières
 
 Sages-femmes
+
+Ergothérapeutes
 
 Logopédistes
 
@@ -3724,58 +3738,58 @@ Jura
 Neuchâtel
 Soleure
 
-14.0
+15.7
 8.3
 27.4
 26.8
 33.7
-6.6
+18.1
 
-18.0
+19.8
 22.8
 11.0
 10.4
 12.6
-12.0
+24.3
 
-5.8
+5.5
 7.3
 3.8
 3.0
 3.6
-3.7
+1.6
 
-7.0
+7.3
 4.9
 7.2
 22.3
 20.4
-1.2
+3.7
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-7.2
+6.8
 8.7
 7.8
-2.1
+0.0
 
-11.5
+13.4
 10.9
 14.8
-8.9
+18.9
 
-5.9
+6.3
 5.5
 5.4
-7.4
+9.5
 
-5.5
+12.7
 3.7
 5.1
-11.0
+48.8
 
 Zurich
 
@@ -3799,43 +3813,43 @@ Schaffhouse
 Thurgovie
 
 10.1
-
-15.4
-
-7.6
-
-5.7
-
 9.4
 
+15.4
 13.1
 
+7.6
 7.5
 
+5.7
 5.6
 
 0.0
+
+34.2
+
+6.8
+
+6.8
+
 5.2
 13.3
 6.9
 12.3
 14.5
 
-34.2
 10.4
 24.0
 15.4
 11.0
 10.1
 
-6.8
 10.4
 6.9
 7.1
 9.6
 7.9
 
-6.8
 2.6
 8.0
 6.0
@@ -3894,13 +3908,13 @@ Tessin
 
 Total Suisse
 
-13.2
+13.5
 
-13.8
+14.5
 
 6.8
 
-6.3
+7.4
 
 19
 
@@ -3936,29 +3950,29 @@ Jura
 Neuchâtel
 Soleure
 
-15.2
+16.1
 15.7
 9.3
 4.5
 13.8
-22.7
+28.9
 
-4.7
+4.8
 4.4
 3.8
 7.4
 8.4
-3.7
+4.1
 
 Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
 Bâle-Ville
 
-17.4
+18.9
 20.7
 14.8
-11.6
+19.4
 
 3.9
 3.5
@@ -3983,21 +3997,21 @@ Schaffhouse
 Thurgovie
 
 23.9
-
-3.5
-
 26.3
 
+3.5
 3.8
 
 13.7
+
+0.0
+
 44.4
 15.5
 25.0
 37.0
 21.1
 
-0.0
 2.6
 4.3
 3.3
@@ -4036,7 +4050,7 @@ Tessin
 
 Total Suisse
 
-13.8
+14.2
 
 4.7
 
