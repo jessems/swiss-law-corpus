@@ -4,576 +4,304 @@ sr: "0.142.111.239"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/8"
 title: "Abkommen vom 29. Februar 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot.)"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/8/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-8-20000901-de-pdf-a.pdf"
-format: "pdf"
+version: "2002-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/8/20020703/de/xml/fedlex-data-admin-ch-eli-cc-2001-8-20020703-de-xml-9.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
-Abkommen
-
 0.142.111.239
 
-zwischen dem Schweizerischen Bundesrat und der Regierung
-der Republik Albanien über die Rückübernahme von Personen
-mit unbefugtem Aufenthalt
+<sup></sup> AS **2001** 27
+
+Übersetzung[^1]
+
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung <br>der Republik Albanien über die Rückübernahme von Personen <br>mit unbefugtem Aufenthalt
+
 (Rückübernahmeabkommen)
-Abgeschlossen am 29. Februar 2000
-In Kraft getreten durch Notenaustausch am 1. September 2000
 
-(Stand am 9. Januar 2001)
+Abgeschlossen am 29. Februar 2000<br>In Kraft getreten durch Notenaustausch am 1. September 2000
 
-Der Schweizerische Bundesrat
-und
-die Regierung der Republik Albanien,
+(Stand am 3. Juli 2002)
+
+Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Albanien,
+
 nachstehend Vertragsparteien genannt,
-in dem Bestreben, die Rückübernahme von Personen und die Durchbeförderung von
-Personen im Geiste der solidarischen Zusammenarbeit zu erleichtern –
+
+in dem Bestreben, die Rückübernahme von Personen und die Durchbeförderung von Personen im Geiste der solidarischen Zusammenarbeit zu erleichtern –
+
 haben Folgendes vereinbart:
 
-Art. 1
+###### Art. 1 Übernahme eigener Staatsangehöriger
 
-Übernahme eigener Staatsangehöriger
+<sup>(1)</sup> Jede Vertragspartei übernimmt auf Antrag der anderen Vertragspartei die Person, die im Hoheitsgebiet der ersuchenden Vertragspartei die geltenden Voraussetzungen für die Einreise oder den Aufenthalt nicht oder nicht mehr erfüllt, wenn nachgewiesen oder glaubhaft gemacht wird, dass sie die Staatsangehörigkeit der ersuchten Vertragspartei besitzt.
 
-(1) Jede Vertragspartei übernimmt auf Antrag der anderen Vertragspartei die Person,
-die im Hoheitsgebiet der ersuchenden Vertragspartei die geltenden Voraussetzungen
-für die Einreise oder den Aufenthalt nicht oder nicht mehr erfüllt, wenn nachgewiesen oder glaubhaft gemacht wird, dass sie die Staatsangehörigkeit der ersuchten
-Vertragspartei besitzt.
-(2) Die ersuchende Vertragspartei nimmt diese Person unter denselben Voraussetzungen wieder zurück, wenn die Nachprüfung ergibt, dass sie zum Zeitpunkt der
-Ausreise aus dem Hoheitsgebiet der ersuchenden Vertragspartei nicht im Besitz der
-Staatsangehörigkeit der ersuchten Vertragspartei war.
-(3) Besitzt die Person eine mehrfache Staatsangehörigkeit oder eine dauernde Aufenthaltsbewilligung in einem Drittstaat, so besteht keine Pflicht zur Rückübernahme,
-wenn sie in den Drittstaat ausreisen kann.
-Art. 2
+<sup>(2)</sup> Die ersuchende Vertragspartei nimmt diese Person unter denselben Voraussetzungen wieder zurück, wenn die Nachprüfung ergibt, dass sie zum Zeitpunkt der Ausreise aus dem Hoheitsgebiet der ersuchenden Vertragspartei nicht im Besitz der Staatsangehörigkeit der ersuchten Vertragspartei war.
 
-Übernahme der Angehörigen von Drittstaaten
+<sup>(3)</sup> Besitzt die Person eine mehrfache Staatsangehörigkeit oder eine dauernde Aufenthaltsbewilligung in einem Drittstaat, so besteht keine Pflicht zur Rückübernahme, wenn sie in den Drittstaat ausreisen kann.
 
-(1) Artikel 1 dieses Abkommens findet sinngemäss auf Angehörige von Drittstaaten
-Anwendung, denen im Hoheitsgebiet der ersuchten Vertragspartei eine dauernde
-Aufenthaltsbewilligung ausgestellt oder die Flüchtlingseigenschaft zuerkannt wurde.
-(2) Die ersuchende Vertragspartei nimmt die in Absatz 1 genannten Personen wieder
-zurück, wenn sich nachträglich herausstellt, dass diese zum Zeitpunkt der Ausreise
-aus dem Hoheitsgebiet der ersuchten Vertragspartei nicht über eine dauernde AufAS 2001 27
-1
-Der französischen Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+###### Art. 2 Übernahme der Angehörigen von Drittstaaten
 
-1
+<sup>(1)</sup> Artikel 1 dieses Abkommens findet sinngemäss auf Angehörige von Drittstaaten Anwendung, denen im Hoheitsgebiet der ersuchten Vertragspartei eine dauernde Aufenthaltsbewilligung ausgestellt oder die Flüchtlingseigenschaft zuerkannt wurde.
 
-0.142.111.239
+<sup>(2)</sup> Die ersuchende Vertragspartei nimmt die in Absatz 1 genannten Personen wieder zurück, wenn sich nachträglich herausstellt, dass diese zum Zeitpunkt der Ausreise aus dem Hoheitsgebiet der ersuchten Vertragspartei nicht über eine dauernde Aufenthaltsbewilligung oder den Flüchtlingsstatus im Hoheitsgebiet der ersuchten Vertragspartei verfügten.
 
-Freundschaft. Niederlassung und Aufenthalt
+###### Art. 3 Dauernde Aufenthaltsbewilligung
 
-enthaltsbewilligung oder den Flüchtlingsstatus im Hoheitsgebiet der ersuchten Vertragspartei verfügten.
-Art. 3
+Als dauernde Aufenthaltsbewilligung nach Artikel 2 gilt jede von den zuständigen Behörden einer Vertragspartei nach ihrem nationalen Recht ausgestellte Erlaubnis, die im Protokoll aufgelistet ist.
 
-Dauernde Aufenthaltsbewilligung
+###### Art. 4 Fristen
 
-Als dauernde Aufenthaltsbewilligung nach Artikel 2 gilt jede von den zuständigen
-Behörden einer Vertragspartei nach ihrem nationalen Recht ausgestellte Erlaubnis,
-die im Protokoll aufgelistet ist.
-Art. 4
+<sup>(1)</sup> Die ersuchte Vertragspartei beantwortet die an sie gerichteten Rückübernahmeersuchen innerhalb von fünfzehn Arbeitstagen.
 
-Fristen
+<sup>(2)</sup> Die ersuchte Vertragspartei übernimmt die Person, deren Rückübernahme zugestimmt wurde, innerhalb eines Monats. Diese Frist kann auf Antrag der ersuchenden Vertragspartei verlängert werden.
 
-(1) Die ersuchte Vertragspartei beantwortet die an sie gerichteten Rückübernahmeersuchen innerhalb von fünfzehn Arbeitstagen.
-(2) Die ersuchte Vertragspartei übernimmt die Person, deren Rückübernahme zugestimmt wurde, innerhalb eines Monats. Diese Frist kann auf Antrag der ersuchenden
-Vertragspartei verlängert werden.
-(3) Hält sich eine ausländische Person mit Wissen einer Vertragspartei nachweisbar
-länger als ein Jahr ununterbrochen in ihrem Hoheitsgebiet auf, kann sie kein Rückübernahmeersuchen mehr stellen.
-Art. 5
+<sup>(3)</sup> Hält sich eine ausländische Person mit Wissen einer Vertragspartei nachweisbar länger als ein Jahr ununterbrochen in ihrem Hoheitsgebiet auf, kann sie kein Rückübernahmeersuchen mehr stellen.
 
-Durchbeförderung
+###### Art. 5 Durchbeförderung
 
-(1) Jede Vertragspartei übernimmt auf Ersuchen der anderen Vertragspartei Angehörige von Drittstaaten zur Durchbeförderung unter behördlicher Aufsicht (nachstehend Durchbeförderung genannt), wenn die Weiterreise durch Durchgangsstaaten
-und die Übernahme durch den Zielstaat von der ersuchenden Vertragspartei sichergestellt worden ist. Ein Transitvisum der ersuchten Vertragspartei ist in diesem Fall
-nicht erforderlich.
-(2) Die Durchbeförderung der in Absatz 1 genannten Personen wird nicht erbeten
-oder wird abgelehnt, wenn hinreichende Anhaltspunkte dafür vorliegen, dass die
-Person im Zielstaat oder in einem allfälligen Durchgangsstaat mit unmenschlicher
-Behandlung oder Todesstrafe bedroht oder ihr Leben, ihre körperliche Integrität
-oder ihre Freiheit wegen ihrer Nationalität, Religion, Rasse oder politischen Überzeugung in Gefahr ist.
-(3) Die Durchbeförderung kann ausserdem abgelehnt werden, wenn die Person im
-Hoheitsgebiet der ersuchten Vertragspartei, in einem Durchgangsstaat oder im Zielstaat eine Strafverfolgung oder eine Strafvollstreckung, ausgenommen wegen illegalen Grenzübertrittes, zu erwarten hätte.
-(4) Das Gesuch um Durchbeförderung wird schriftlich auf direktem Wege zwischen
-dem Justiz- und Polizeidepartement der Schweizerischen Eidgenossenschaft und
-dem Ministerium für öffentliche Ordnung der Republik Albanien gestellt und
-beantwortet. Form und Inhalt des Gesuches richten sich nach dem Protokoll.
-(5) Weist die ersuchte Vertragspartei das Gesuch um Durchbeförderung wegen
-Nichterfüllung der Voraussetzungen gemäss den Absätzen 1–3 ab, teilt sie der ersuchenden Vertragspartei schriftlich die dafür massgeblichen Gründe mit. Zur Durchbeförderung übernommene Personen können trotz vorgängiger Zusicherung an die
-2
+<sup>(1)</sup> Jede Vertragspartei übernimmt auf Ersuchen der anderen Vertragspartei Angehörige von Drittstaaten zur Durchbeförderung unter behördlicher Aufsicht (nachstehend Durchbeförderung genannt), wenn die Weiterreise durch Durchgangsstaaten und die Übernahme durch den Zielstaat von der ersuchenden Vertragspartei sicher- gestellt worden ist. Ein Transitvisum der ersuchten Vertragspartei ist in diesem Fall nicht erforderlich.
 
-Rückübernahme von Personen - Abk. mit der Republik Albanien
+<sup>(2)</sup> Die Durchbeförderung der in Absatz 1 genannten Personen wird nicht erbeten oder wird abgelehnt, wenn hinreichende Anhaltspunkte dafür vorliegen, dass die Person im Zielstaat oder in einem allfälligen Durchgangsstaat mit unmenschlicher Behandlung oder Todesstrafe bedroht oder ihr Leben, ihre körperliche Integrität oder ihre Freiheit wegen ihrer Nationalität, Religion, Rasse oder politischen Überzeugung in Gefahr ist.
 
-0.142.111.239
+<sup>(3)</sup> Die Durchbeförderung kann ausserdem abgelehnt werden, wenn die Person im Hoheitsgebiet der ersuchten Vertragspartei, in einem Durchgangsstaat oder im Zielstaat eine Strafverfolgung oder eine Strafvollstreckung, ausgenommen wegen illegalen Grenzübertrittes, zu erwarten hätte.
 
-ersuchende Vertragspartei wieder zurückgegeben werden, wenn nachträglich
-bekannt wird, dass Voraussetzungen nach Absatz 1 fehlen oder Hinderungsgründe
-nach den Absätzen 2 oder 3 vorliegen. Beim Vorliegen solcher Umstände ist die
-ersuchende Vertragspartei zur Rückübernahme verpflichtet.
-Art. 6
+<sup>(4)</sup> Das Gesuch um Durchbeförderung wird schriftlich auf direktem Wege zwischen dem Justiz- und Polizeidepartement der Schweizerischen Eidgenossenschaft und dem Ministerium für öffentliche Ordnung der Republik Albanien gestellt und beantwortet. Form und Inhalt des Gesuches richten sich nach dem Protokoll.
 
-Datenschutz
+<sup>(5)</sup> Weist die ersuchte Vertragspartei das Gesuch um Durchbeförderung wegen Nichterfüllung der Voraussetzungen gemäss den Absätzen 1–3 ab, teilt sie der ersuchenden Vertragspartei schriftlich die dafür massgeblichen Gründe mit. Zur Durchbeförderung übernommene Personen können trotz vorgängiger Zusicherung an die ersuchende Vertragspartei wieder zurückgegeben werden, wenn nachträglich bekannt wird, dass Voraussetzungen nach Absatz 1 fehlen oder Hinderungsgründe nach den Absätzen 2 oder 3 vorliegen. Beim Vorliegen solcher Umstände ist die ersuchende Vertragspartei zur Rückübernahme verpflichtet.
 
-(1) Soweit für die Durchführung des Abkommens personenbezogene Daten zu
-übermitteln sind, dürfen diese Informationen ausschliesslich betreffen
-–
+###### Art. 6 Datenschutz
 
-personenbezogene Angaben der zu übergebenden Person und gegebenenfalls
-der Angehörigen (Name, Vorname, gegebenenfalls früherer Name, Beinamen oder Pseudonyme, Geburtsdatum und -ort, Geschlecht, derzeitige und
-frühere Staatsangehörigkeit),
+<sup>(1)</sup>
 
-–
+Soweit für die Durchführung des Abkommens personenbezogene Daten zu übermitteln sind, dürfen diese Informationen ausschliesslich betreffen:
 
-Identitätskarte oder Reisepass (Nummer, Gültigkeitsdauer, Datum und Ort
-der Ausstellung, ausstellende Behörde usw.),
+- – personenbezogene Angaben der zu übergebenden Person und gegebenenfalls der Angehörigen (Name, Vorname, gegebenenfalls früherer Name, Beinamen oder Pseudonyme, Geburtsdatum und -ort, Geschlecht, derzeitige und frühere Staatsangehörigkeit),
+- – Identitätskarte oder Reisepass (Nummer, Gültigkeitsdauer, Datum und Ort der Ausstellung, ausstellende Behörde usw.),
+- – sonstige zur Identifizierung der zu übergebenden Person erforderliche Angaben,
+- – Aufenthaltsorte und Reisewege,
+- – Aufenthaltsbewilligungen oder die durch eine der Vertragsparteien erteilten Visa.
 
-–
+<sup>(2)</sup>
 
-sonstige zur Identifizierung der zu übergebenden Person erforderliche
-Angaben,
+In diesem Zusammenhang:
 
-–
+- a) benutzt die ersuchte Vertragspartei die übermittelten personenbezogenen Daten ausschliesslich zu dem im Abkommen vorgesehenen Zweck;
+- b) setzt jede der beiden Vertragsparteien auf Ersuchen hin die andere Vertragspartei über den Verwendungszweck der übermittelten Daten und über die dadurch erzielten Ergebnisse in Kenntnis;
+- c) dürfen personenbezogene Daten von den zuständigen Behörden ausschliesslich im Sinn und zum Zwecke des vorliegenden Abkommens übermittelt und verwendet werden. Eine Übermittlung solcher Daten an andere Behörden darf nur mit vorheriger Zustimmung der übermittelnden Behörde erfolgen;
+- d) ist die Vertragspartei, welche die personenbezogenen Daten übermittelt, verpflichtet, sich der Richtigkeit der Daten, ihrer Erforderlichkeit und Verhältnismässigkeit bezüglich des mit der Übermittlung verfolgten Zweckes zu vergewissern. Dabei sind die nach dem jeweiligen nationalen Recht geltenden Übermittlungsverbote zu beachten. Stellt es sich heraus, dass unrichtige Daten übermittelt wurden, oder dass sie gar nicht hätten übermittelt werden dürfen, ist dies dem Empfänger unverzüglich mitzuteilen. Der Empfänger ist verpflichtet, die Berichtigung oder Vernichtung der betroffenen Daten vorzunehmen;
+- e) ist der betroffenen Person auf ihr Gesuch hin über die sie betreffenden personenbezogenen Daten und über deren vorgesehenen Verwendungszweck Auskunft zu erteilen. Eine Verpflichtung zur Auskunftserteilung besteht dann nicht, wenn das öffentliche Interesse, die Auskunft zu verweigern, das Interesse der betroffenen Person, die Auskunft erhalten zu wollen, überwiegt;
+- f) sind die personenbezogenen Daten nur so lange aufzubewahren, wie es der Zweck, zu dem sie übermittelt wurden, erfordert. Jede der Vertragsparteien beauftragt ein unabhängiges Gremium mit der Aufsicht hinsichtlich Ver-arbeitung und Verwendung dieser Daten;
+- g) sind beide Vertragsparteien verpflichtet, Übermittlung und Erhalt von Personen bezogenen Daten aktenkundig zu machen;
+- h) sind beide Vertragsparteien verpflichtet, die übermittelten personenbezogenen Daten wirksam gegen unbefugten Zugriff, unbefugte Veränderung und unbefugte Verbreitung zu schützen. Die übermittelten Daten geniessen auf jeden Fall zumindest den Schutz, der auf Grund des Rechts der empfangenden Vertragspartei für Daten gleicher Art gilt.
 
-Aufenthaltsorte und Reisewege,
+###### Art. 7 Kosten
 
-–
+<sup>(1)</sup> Die Kosten für die Feststellung der Nationalität sowie die Kosten für die Erstellung der Reisepapiere gehen zu Lasten der ersuchenden Vertragspartei.
 
-Aufenthaltsbewilligungen oder die durch eine der Vertragsparteien erteilten
-Visa.
+<sup>(2)</sup> Die Kosten für die Beförderung von Personen bis zur Grenze der ersuchten Vertragspartei trägt die ersuchende Vertragspartei. Sie entrichtet diesen Personen eine Zulage zur Sicherung der Rückkehr zum Zielort.
 
-(2) In diesem Zusammenhang
-a)
+<sup>(3)</sup> Die Kosten für die Beförderung von Personen bis zur Grenze des Zielstaates und, falls erforderlich, auch die aus dem Rücktransport erwachsenen Kosten trägt die ersuchende Vertragspartei.
 
-benutzt die ersuchte Vertragspartei die übermittelten personenbezogenen
-Daten ausschliesslich zu dem im Abkommen vorgesehenen Zweck;
+###### Art. 8 Durchführung des Abkommens
 
-b)
+Das Justiz- und Polizeidepartement der Schweizerischen Eidgenossenschaft und das Ministerium der Öffentlichen Ordnung der Republik Albanien unterzeichnen ein Protokoll zur Durchführung des vorliegenden Abkommens. Dieses Protokoll vereinbart:
 
-setzt jede der beiden Vertragsparteien auf Ersuchen hin die andere Vertragspartei über den Verwendungszweck der übermittelten Daten und über die
-dadurch erzielten Ergebnisse in Kenntnis;
+- a) die zuständigen Amtsstellen sowie die Modalitäten der Verfahren für die gegenseitige Verständigung und für die Übergabe beziehungsweise Rückübernahme,
+- b) die zur Übergabe beziehungsweise Rückübernahme notwendigen Dokumente und Angaben sowie
+- c) die Modalitäten der Kostenbegleichung nach Artikel 7 dieses Abkommens.
 
-c)
-
-dürfen personenbezogene Daten von den zuständigen Behörden ausschliesslich
-im Sinn und zum Zwecke des vorliegenden Abkommens übermittelt und verwendet werden. Eine Übermittlung solcher Daten an andere Behörden darf nur
-mit vorheriger Zustimmung der übermittelnden Behörde erfolgen;
-
-d)
-
-ist die Vertragspartei, welche die personenbezogenen Daten übermittelt, verpflichtet, sich der Richtigkeit der Daten, ihrer Erforderlichkeit und Verhältnismässigkeit bezüglich des mit der Übermittlung verfolgten Zweckes zu
-vergewissern. Dabei sind die nach dem jeweiligen nationalen Recht geltenden Übermittlungsverbote zu beachten. Stellt es sich heraus, dass unrichtige
-Daten übermittelt wurden, oder dass sie gar nicht hätten übermittelt werden
-dürfen, ist dies dem Empfänger unverzüglich mitzuteilen. Der Empfänger ist
-verpflichtet, die Berichtigung oder Vernichtung der betroffenen Daten vorzunehmen;
-
-e)
-
-ist der betroffenen Person auf ihr Gesuch hin über die sie betreffenden personenbezogenen Daten und über deren vorgesehenen Verwendungszweck
-Auskunft zu erteilen. Eine Verpflichtung zur Auskunftserteilung besteht
-dann nicht, wenn das öffentliche Interesse, die Auskunft zu verweigern, das
-
-3
-
-0.142.111.239
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Interesse der betroffenen Person, die Auskunft erhalten zu wollen, überwiegt;
-f)
-
-sind die personenbezogenen Daten nur so lange aufzubewahren, wie es der
-Zweck, zu dem sie übermittelt wurden, erfordert. Jede der Vertragsparteien
-beauftragt ein unabhängiges Gremium mit der Aufsicht hinsichtlich Verarbeitung und Verwendung dieser Daten;
-
-g)
-
-sind beide Vertragsparteien verpflichtet, Übermittlung und Erhalt von Personen bezogenen Daten aktenkundig zu machen;
-
-h)
-
-sind beide Vertragsparteien verpflichtet, die übermittelten personenbezogenen Daten wirksam gegen unbefugten Zugriff, unbefugte Veränderung und
-unbefugte Verbreitung zu schützen. Die übermittelten Daten geniessen auf
-jeden Fall zumindest den Schutz, der auf Grund des Rechts der empfangenden Vertragspartei für Daten gleicher Art gilt.
-
-Art. 7
-
-Kosten
-
-(1) Die Kosten für die Feststellung der Nationalität sowie die Kosten für die Erstellung der Reisepapiere gehen zu Lasten der ersuchenden Vertragspartei.
-(2) Die Kosten für die Beförderung von Personen bis zur Grenze der ersuchten Vertragspartei trägt die ersuchende Vertragspartei. Sie entrichtet diesen Personen eine
-Zulage zur Sicherung der Rückkehr zum Zielort.
-(3) Die Kosten für die Beförderung von Personen bis zur Grenze des Zielstaates
-und, falls erforderlich, auch die aus dem Rücktransport erwachsenen Kosten trägt
-die ersuchende Vertragspartei.
-Art. 8
-
-Durchführung des Abkommens
-
-Das Justiz- und Polizeidepartement der Schweizerischen Eidgenossenschaft und das
-Ministerium der Öffentlichen Ordnung der Republik Albanien unterzeichnen ein
-Protokoll zur Durchführung des vorliegenden Abkommens. Dieses Protokoll vereinbart
-a)
-
-die zuständigen Amtsstellen sowie die Modalitäten der Verfahren für die
-gegenseitige Verständigung und für die Übergabe beziehungsweise Rückübernahme,
-
-b)
-
-die zur Übergabe beziehungsweise Rückübernahme notwendigen Dokumente und Angaben sowie
-
-c)
-
-die Modalitäten der Kostenbegleichung nach Artikel 7 dieses Abkommens.
-
-Art. 9
-
-Unberührtheitsklausel
+###### Art. 9 Unberührtheitsklausel
 
 Das vorliegende Abkommen lässt die bestehenden Verpflichtungen der Vertragsparteien unberührt. Es sind dies die Verpflichtungen:
 
-4
+- – der Vereinbarung vom 28. Juli 1951[^2] über die Rechtsstellung der Flüchtlinge in der Fassung des Protokolls vom 31. Januar 1967[^3] über die Rechtsstellung der Flüchtlinge,
+- – der internationalen Verträge über die Auslieferung,
+- – der von den Vertragsparteien unterzeichneten Abkommen im Bereich des Schutzes der Menschenrechte.
 
-0.142.111.239
+###### Art. 10 Grundsatz der guten Zusammenarbeit
 
-Rückübernahme von Personen - Abk. mit der Republik Albanien
+<sup>(1)</sup> Die Vertragsparteien verpflichten sich, eng zusammenzuarbeiten und Probleme, die bei der Anwendung dieses Abkommens entstehen könnten, einvernehmlich zu lösen. Sie unterrichten sich gegenseitig laufend über die Einreisevoraussetzungen in ihr Hoheitsgebiet für Angehörige von Drittstaaten.
 
-–
+<sup>(2)</sup> Falls es sich als notwendig herausstellt, kann jede Vertragspartei die unverzügliche Durchführung einer Expertensitzung beantragen, um Fragen zur praktischen Umsetzung des vorliegenden Abkommens beantworten zu können.
 
-der Vereinbarung vom 28. Juli 19512 über die Rechtsstellung der Flüchtlinge in der Fassung des Protokolls vom 31. Januar 19673 über die Rechtsstellung der Flüchtlinge,
+###### Art. 11 Inkrafttreten
 
-–
+Dieses Abkommen tritt am ersten Tag des zweiten Monats nach dem Empfang der zweiten Notifikation in Kraft, mittels welcher die Vertragsparteien einander den Abschluss der diesbezüglichen, verfassungsmässig vorgeschriebenen Verfahren mitteilen.
 
-der internationalen Verträge über die Auslieferung,
+###### Art. 12 Suspendierung
 
-–
+Jede Vertragspartei kann Artikel 5 dieses Abkommens vorübergehend aus Gründen der öffentlichen Ordnung, Sicherheit und Gesundheit ganz oder teilweise suspendieren. Die Einführung oder Aufhebung der Suspendierung ist unverzüglich der anderen Vertragspartei schriftlich auf diplomatischem Weg mitzuteilen.
 
-der von den Vertragsparteien unterzeichneten Abkommen im Bereich des
-Schutzes der Menschenrechte.
-
-Art. 10
-
-Grundsatz der guten Zusammenarbeit
-
-(1) Die Vertragsparteien verpflichten sich, eng zusammenzuarbeiten und Probleme,
-die bei der Anwendung dieses Abkommens entstehen könnten, einvernehmlich zu
-lösen. Sie unterrichten sich gegenseitig laufend über die Einreisevoraussetzungen in
-ihr Hoheitsgebiet für Angehörige von Drittstaaten.
-(2) Falls es sich als notwendig herausstellt, kann jede Vertragspartei die unverzügliche Durchführung einer Expertensitzung beantragen, um Fragen zur praktischen
-Umsetzung des vorliegenden Abkommens beantworten zu können.
-Art. 11
-
-Inkrafttreten
-
-Dieses Abkommen tritt am ersten Tag des zweiten Monats nach dem Empfang derzweiten Notifikation in Kraft, mittels welcher die Vertragsparteien einander den
-Abschluss der diesbezüglichen, verfassungsmässig vorgeschriebenen Verfahren
-mitteilen.
-Art. 12
-
-Suspendierung
-
-Jede Vertragspartei kann Artikel 5 dieses Abkommens vorübergehend aus Gründen
-der öffentlichen Ordnung, Sicherheit und Gesundheit ganz oder teilweise suspendieren. Die Einführung oder Aufhebung der Suspendierung ist unverzüglich der anderen Vertragspartei schriftlich auf diplomatischem Weg mitzuteilen.
-Art. 13
-
-Kündigung
+###### Art. 13 Kündigung
 
 Dieses Abkommen bleibt auf unbestimmte Zeit in Kraft. Es kann auf diplomatischem Weg mittels einer Frist von dreissig Tagen gekündigt werden.
-Geschehen zu Bern am 29. Februar 2000, in zwei Urschriften, jeweils in französischer und albanischer Sprache verfasst.
 
-Für den
-Schweizerischen Bundesrat:
+Geschehen zu Bern am 29. Februar 2000, in zwei Urschriften, jeweils in franzö-sischer und albanischer Sprache verfasst.
 
-Für die Regierung
-der Republik Albanien:
-
-Ruth Metzler-Arnold
-
-Spartak Poçi
-
-2
-3
-
-SR 0.142.30
-SR 0.142.301
-
-5
-
-0.142.111.239
-
-Freundschaft. Niederlassung und Aufenthalt
+| Für den <br>Schweizerischen Bundesrat: Ruth Metzler-Arnold | Für die Regierung <br>der Republik Albanien: Spartak Poçi |
+|---|---|
 
 Protokoll
-Das Eidgenössische Justiz- und Polizeidepartement
-und
-das Ministerium der Öffentlichen Ordnung der Republik Albanien,
+
+Das Eidgenössische Justiz- und Polizeidepartement <br>und <br>das Ministerium der Öffentlichen Ordnung der Republik Albanien,
+
 nachstehend Vertragsparteien genannt,
-sind zur Durchführung des Abkommens zwischen dem Schweizerischen Bundesrat
-und der Regierung der Republik Albanien über die Rückübernahme von Personen
-mit unbefugtem Aufenthalt (nachstehend Abkommen genannt) auf Grund des Artikels 8 des Abkommens wie folgt übereingekommen:
+
+sind zur Durchführung des Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (nachstehend Abkommen genannt) auf Grund des Artikels 8 des Abkommens wie folgt übereingekommen:
+
 1. Zu Artikel 1 und 10 des Abkommens:
+
 1.1 Der Nachweis der Staatsangehörigkeit wird insbesondere mit folgenden authentischen Dokumenten erbracht:
-a)
 
-für die schweizerische Staatsangehörigkeit:
-– gültige Identitätskarte;
-– gültiges Passersatzdokument mit Foto;
-– gültige Reisepässe aller Art;
-– Militärdienstbüchlein.
+- a)
+  für die schweizerische Staatsangehörigkeit:
+  - – gültige Identitätskarte;
+  - – gültiges Passersatzdokument mit Foto;
+  - – gültige Reisepässe aller Art;
+  - – Militärdienstbüchlein.
+- b)
+  für die albanische Staatsangehörigkeit:
+  - – gültiger Pass eines Bürgers der Republik Albanien;
+  - – Identitätskarte;
+  - – Geburtsurkunde mit Foto;
+  - – Führerausweise;
+  - – Militärbüchlein.
 
-b)
+Bei Vorlage derartiger Dokumente wird die so nachgewiesene Staatsangehörigkeit unter den Vertragsparteien verbindlich anerkannt, ohne dass es einer weiteren Überprüfung bedarf.
 
-für die albanische Staatsangehörigkeit:
-– gültiger Pass eines Bürgers der Republik Albanien;
-– Identitäskarte;
-– Geburtsurkunde mit Foto;
-– Führerausweise;
-– Militärbüchlein.
+1.2 Die Staatsangehörigkeit wird insbesondere mit folgenden Dokumenten glaubhaft gemacht:
 
-Bei Vorlage derartiger Dokumente wird die so nachgewiesene Staatsangehörigkeit
-unter den Vertragsparteien verbindlich anerkannt, ohne dass es einer weiteren Überprüfung bedarf.
-1.2 Die Staatsangehörigkeit wird insbesondere mit folgenden Dokumenten glaubhaft
-gemacht:
-a)
+- a)
+  für die schweizerische Staatsangehörigkeit:
+  - – alle Dokumente gemäss Ziffer 1.1 a) dieses Protokolls, selbst wenn deren Gültigkeit abgelaufen ist;
+  - – Personalausweise, welche die Zugehörigkeit zur Schweizerischen Armee belegen;
+  - – Führerausweise;
+  - – Geburtsurkunde;
+  - – Zeugenaussagen;
+  - – eigene Angaben der betroffenen Person;
+  - – die Sprache der betroffenen Person;
+- b)
+  für die albanische Staatsangehörigkeit:
+  - – alle Dokumente gemäss Ziffer 1.1 b) dieses Protokolls, selbst wenn deren Gültigkeit abgelaufen ist;
+  - – Geburtsurkunde;
+  - – Zeugenaussagen;
+  - – eigene Angaben der betroffenen Person;
+  - – die Sprache der betroffenen Person.
 
-6
+In diesen Fällen gilt die Staatsangehörigkeit unter den Vertragsparteien als feststehend, solange die ersuchte Vertragspartei dies nicht innert fünfzehn Arbeitstagen widerlegt hat.
 
-für die schweizerische Staatsangehörigkeit:
-– alle Dokumente gemäss Ziffer 1.1 a) dieses Protokolls, selbst wenn
-deren Gültigkeit abgelaufen ist;
-– Personalausweise, welche die Zugehörigkeit zur Schweizerischen
-Armee belegen;
-– Führerausweise;
-– Geburtsurkunde;
-– Zeugenaussagen;
-– eigene Angaben der betroffenen Person;
-– die Sprache der betroffenen Person.
+1.3 Wenn die ersuchende Vertragspartei die Staatsangehörigkeit im Sinne von Ziffer 1.2 dieses Protokolls als glaubhaft erachtet, übermittelt sie der ersuchten Vertragspartei folgende schriftliche Angaben über die betroffene Person:
 
-Rückübernahme von Personen - Abk. mit der Republik Albanien
-
-b)
-
-0.142.111.239
-
-für die albanische Staatsangehörigkeit:
-– alle Dokumente gemäss Ziffer 1.1 b) dieses Protokolls, selbst wenn
-deren Gültigkeit abgelaufen ist;
-– Geburtsurkunde;
-– Zeugenaussagen;
-– eigene Angaben der betroffenen Person;
-– die Sprache der betroffenen Person.
-
-In diesen Fällen gilt die Staatsangehörigkeit unter den Vertragsparteien als feststehend, solange die ersuchte Vertragspartei dies nicht innert fünfzehn Arbeitstagen
-widerlegt hat.
-1.3 Wenn die ersuchende Vertragspartei die Staatsangehörigkeit im Sinne von Ziffer
-1.2 dieses Protokolls als glaubhaft erachtet, übermittelt sie der ersuchten Vertragspartei folgende schriftliche Angaben über die betroffene Person:
-a)
-
-Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
-
-b)
-
-Geburtsdatum und -ort;
-
-c)
-
-letzte bekannte Wohnadresse im Heimatstaat;
-
-d)
-
-Fotokopien der die Staatsangehörigkeit bzw. die Identität glaubhaft machenden Dokumente.
+- a) Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
+- b) Geburtsdatum und -ort;
+- c) letzte bekannte Wohnadresse im Heimatstaat;
+- d) Fotokopien der die Staatsangehörigkeit bzw. die Identität glaubhaft machenden Dokumente.
 
 Die Antwort wird der ersuchenden Vertragspartei umgehend und schriftlich mitgeteilt.
-1.4 Bei der Übernahme pflegebedürftiger Personen wird zusätzlich eine Beschreibung des Gesundheitszustandes und allenfalls die Notwendigkeit besonderer
-Behandlung, wie ärztlicher oder anderer Betreuung, Beaufsichtigung oder Transport
-mit Ambulanz (eventuell Arztzeugnis), mitgeteilt.
-1.5 Die Auslandsvertretung der ersuchten Vertragspartei unterstützt die ersuchende
-Vertragspartei bei der Überprüfung der Staatsangehörigkeit, insbesondere bei
-gemeinsamen Anhörungen von Personen vor Verlassen des Landes.
+
+1.4 Bei der Übernahme pflegebedürftiger Personen wird zusätzlich eine Beschreibung des Gesundheitszustandes und allenfalls die Notwendigkeit besonderer Behandlung, wie ärztlicher oder anderer Betreuung, Beaufsichtigung oder Transport mit Ambulanz (eventuell Arztzeugnis), mitgeteilt.
+
+1.5 Die Auslandsvertretung der ersuchten Vertragspartei unterstützt die ersuchende Vertragspartei bei der Überprüfung der Staatsangehörigkeit, insbesondere bei gemeinsamen Anhörungen von Personen vor Verlassen des Landes.
+
 2. Zu Artikel 2 und 3 des Abkommens:
-2.1 Die Übernahme auf Grund von Artikel 2 des Abkommens erfolgt auf schriftliches Gesuch der ersuchenden Vertragspartei. Das Übernahmegesuch soll folgende
-Angaben enthalten:
-a)
 
-Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
+2.1 Die Übernahme auf Grund von Artikel 2 des Abkommens erfolgt auf schriftliches Gesuch der ersuchenden Vertragspartei. Das Übernahmegesuch soll folgende Angaben enthalten:
 
-b)
-
-Geburtsdatum und -ort;
-
-c)
-
-Staatsangehörigkeit;
-
-d)
-
-letzte bekannte Wohnadresse im ersuchten Vertragsstaat;
-
-e)
-
-Art, Seriennummer, Gültigkeitsdauer des Reisepasses oder sonstiger Reisedokumente sowie Bezeichnung der ausstellenden Behörde unter Beilage der
-Fotokopie des Reisedokumentes.
+- a) Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
+- b) Geburtsdatum und -ort;
+- c) Staatsangehörigkeit;
+- d) letzte bekannte Wohnadresse im ersuchten Vertragsstaat;
+- e) Art, Seriennummer, Gültigkeitsdauer des Reisepasses oder sonstiger Reisedokumente sowie Bezeichnung der ausstellenden Behörde unter Beilage der Fotokopie des Reisedokumentes.
 
 2.2 Der dauernde Aufenthalt wird nachgewiesen durch:
 
-7
+- a)
+  auf dem Gebiet der Schweizerischen Eidgenossenschaft:
+  - – einen gültigen Ausländerausweis C, ausgestellt durch eine kantonale Fremdenpolizei für einen in der Schweiz niedergelassenen Ausländer,
+  - – ein gültiges Reisedokument für Flüchtlinge im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951[^4] (Konventionsreisedokument),
+  - – einen gültigen Pass für Ausländer;
+- b)
+  auf dem Gebiet der Republik Albanien:
+  - – ein gültiges Reisedokument für Flüchtlinge im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951 (Konventionsreisedokument).
 
-0.142.111.239
+2.3 Zur Glaubhaftmachung des dauernden Aufenthaltes findet die Ziffer 1.2 dieses Protokolls sinngemässe Anwendung. In diesen Fällen erfolgt die Übernahme nur auf Grund einer ausdrücklichen Zustimmung durch die ersuchte Vertragspartei. Diese beantwortet das Ersuchen innert fünfzehn Arbeitstagen.
 
-Freundschaft. Niederlassung und Aufenthalt
-
-a)
-
-auf dem Gebiet der Schweizerischen Eidgenossenschaft:
-– einen gültigen Ausländerausweis C, ausgestellt durch eine kantonale
-Fremdenpolizei für einen in der Schweiz niedergelassenen Ausländer;
-– ein gültiges Reisedokument für Flüchtlinge im Sinne des Abkommens
-über die Rechtsstellung der Flüchtlinge vom 28. Juli 19514 (Konventions
-reisedokument);
-– einen gültigen Pass für Ausländer.
-
-b)
-
-auf dem Gebiet der Republik Albanien:
-– ein gültiges Reisedokument für Flüchtlinge im Sinne des Abkommens
-über die Rechsstelltung der Flüchtlinge vom 28. Juli 1951 (Konventionsreisedokument).
-
-2.3 Zur Glaubhaftmachung des dauernden Aufenthaltes findet die Ziffer 1.2 dieses
-Protokolls sinngemässe Anwendung. In diesen Fällen erfolgt die Übernahme nur auf
-Grund einer ausdrücklichen Zustimmung durch die ersuchte Vertragspartei. Diese
-beantwortet das Ersuchen innert fünfzehn Arbeitstagen.
 3. Zu Artikel 1 und 2 des Abkommens:
-Wird der Antrag auf Übernahme gutgeheissen, stellt die Auslandsvertretung der
-ersuchenden Vertragspartei ein Reisedokument für die Rückkehr ohne Fristangabe
-aus.
+
+Wird der Antrag auf Übernahme gutgeheissen, stellt die Auslandsvertretung der ersuchenden Vertragspartei ein Reisedokument für die Rückkehr ohne Fristangabe aus.
+
 4. Zu Artikel 1–3 des Abkommens:
-4.1 Für die Stellung, den Empfang und die Erledigung der Rückübernahmegesuche
-sind folgende Behörden zuständig:
-a)
 
-für die Schweizerische Eidgenossenschaft:
-Eidgenössisches Justiz- und Polizeidepartement
-Bundesamt für Flüchtlinge (BFF)
-Postadresse: Quellenweg 6, CH-3003 Bern-Wabern
-Fax (0041) 31 325 91 04
-Tel. (0041) 31 325 92 70
+4.1 Für die Stellung, den Empfang und die Erledigung der Rückübernahmegesuche sind folgende Behörden zuständig:
 
-b)
-
-für die Republik Albanien:
-Ministerium der Öffentlichen Ordnung
-Polizeidirektion der Öffentlichen Ordnung
-Postadresse: 3, Scanderbej, Tirana, Albanien
-Fax (00 355) 42 283 17
-Tel. (00 355) 42 64 361
+- a)[^5] für die Schweizerische Eidgenossenschaft:
+- Eidgenössisches Justiz- und Polizeidepartement Abteilung Vollzugsunterstützung[^6] Postadresse: Quellenweg 6, CH-3003 Bern-Wabern Fax: (0041) 31 325 85 50 Tel.: (0041) 31 325 94 14
+- b) für die Republik Albanien:
+- Ministerium der Öffentlichen Ordnung Polizeidirektion der Öffentlichen Ordnung Postadresse: 3, Scanderbej, Tirana, Albanien Fax (00 355) 42 283 17 Tel. (00 355) 42 64 361
 
 4.2 Die Rückübernahme von Personen kann an den folgenden Grenzübergangsstellen stattfinden:
-a)
 
-4
-
-8
-
-für die Schweizerische Eidgenossenschaft:
-– Zürich, Internationaler Flughafen Kloten;
-– Genf, Internationaler Flughafen Cointrin;
-
-SR 0.142.30
-
-Rückübernahme von Personen - Abk. mit der Republik Albanien
-
-b)
-
-0.142.111.239
-
-für die Republik Albanien:
-– Tirana, Internationaler Flughafen Rinas.
+- a)
+  für die Schweizerische Eidgenossenschaft:
+  - – Zürich, Internationaler Flughafen Kloten;
+  - – Genf, Internationaler Flughafen Cointrin;
+- b)
+  für die Republik Albanien:
+  - – Tirana, Internationaler Flughafen Rinas.
 
 5. Zu Artikel 4 des Abkommens:
-Die Fristen nach Artikel 4 sind Höchstfristen. Die Frist beginnt mit der Bekanntgabe
-des Rückübernahmeersuchens an die ersuchte Vertragspartei.
+
+Die Fristen nach Artikel 4 sind Höchstfristen. Die Frist beginnt mit der Bekanntgabe des Rückübernahmeersuchens an die ersuchte Vertragspartei.
+
 6. Zu Artikel 5 des Abkommens:
+
 6.1 Für die Stellung, den Empfang und die Erledigung der Durchbeförderungsgesuche sind folgende Behörden zuständig:
-a)
 
-für die Schweizerische Eidgenossenschaft:
-Eidgenössisches Justiz- und Polizeidepartement
-Bundesamt für Flüchtlinge (BFF)
-Postadresse: Quellenweg 6, CH-3003 Bern-Wabern
-Fax (0041) 31 325 91 04
-Tel. (0041)31 325 92 70
+- a)[^7] für die Schweizerische Eidgenossenschaft:
+- swissREPAT[^8] Rückkehrunterstützung des Bundes Postadresse: Postfach 1425 CH-8058 Zürich-Flughafen Fax: (0041) 1 816 74 58 Tel.: (0041) 1 816 74 43
+- b) für die Republik Albanien:
+- Ministerium der Öffentlichen Ordnung Polizeidirektion der Öffentlichen Ordnung Postadresse: 3, Scanderbej, Tirana, Albanien Fax (00 355) 42 283 17 Tel. (00 355) 42 64 361
 
-b)
+6.2 Das Durchbeförderungsgesuch hat folgende Angaben der betroffenen Person zu enthalten:
 
-für die Republik Albanien:
-Ministerium der Öffentlichen Ordnung
-Polizeidirektion der Öffentlichen Ordnung
-Postadresse: 3, Scanderbej, Tirana, Albanien
-Fax (00 355) 42 283 17
-Tel. (00 355) 42 64 361
+- a) Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
+- b) Geburtsdatum und -ort;
+- c) Staatsangehörigkeit;
+- d) letzte bekannte Adresse im Zielstaat;
+- e) Art, Seriennummer, Gültigkeitsdauer des Reisepasses oder sonstiger Reisedokumente sowie Bezeichnung der ausstellenden Behörde unter Beilage der Fotokopie des Reisedokumentes.
 
-6.2 Das Durchbeförderungsgesuch hat folgende Angaben der betroffenen Person zu
-enthalten:
-a)
+6.3 Im Durchbeförderungsgesuch ist anzugeben, ob für die zu befördernde Person spezielle Sicherheitsmassnahmen, ärztliche oder andere Betreuung notwendig sind.
 
-Vor- und Familienname, gegebenenfalls Mädchenname bei Frauen;
-
-b)
-
-Geburtsdatum und -ort;
-
-c)
-
-Staatsangehörigkeit;
-
-d)
-
-letzte bekannte Adresse im Zielstaat;
-
-e)
-
-Art, Seriennummer, Gültigkeitsdauer des Reisepasses oder sonstiger Reisedokumente sowie Bezeichnung der ausstellenden Behörde unter Beilage der
-Fotokopie des Reisedokumentes.
-
-6.3 Im Durchbeförderungsgesuch ist anzugeben, ob für die zu befördernde Person
-spezielle Sicherheitsmassnahmen, ärztliche oder andere Betreuung notwendig sind.
 6.4 Das Durchbeförderungsgesuch ist schriftlich zu stellen. Die ersuchte Vertragspartei antwortet schriftlich innert 10 Arbeitstagen nach Erhalt des Gesuches.
+
 6.5 Stimmt die ersuchte Vertragspartei einem Begehren zu, wird die Durchbeförderung innert 30 Tagen ab Datum der Empfangsbestätigung abgewickelt.
-6.6 Der endgültige Zeitpunkt und die Modalitäten der Übergabe und der Durchbeförderung (Flugnummer,. Abflugs- und Ankunftszeit, Personalien allfälliger
-Begleitpersonen) werden direkt zwischen den zuständigen Behörden der Vertragsparteien vereinbart. Soll die Durchbeförderung im ersuchten Vertragsstaat auf dem
-Landweg erfolgen, können höchstens 30 Personen pro Transport beantragt werden.
-9
 
-0.142.111.239
-
-Freundschaft. Niederlassung und Aufenthalt
+6.6 Der endgültige Zeitpunkt und die Modalitäten der Übergabe und der Durchbeförderung (Flugnummer,. Abflugs- und Ankunftszeit, Personalien allfälliger Begleitpersonen) werden direkt zwischen den zuständigen Behörden der Vertragsparteien vereinbart. Soll die Durchbeförderung im ersuchten Vertragsstaat auf dem Landweg erfolgen, können höchstens 30 Personen pro Transport beantragt werden.
 
 7. Zu Artikel 7 des Abkommens:
-7.1 Innert 30 Tagen nach Erhalt der Rechnung werden die Kosten gemäss Artikel 7
-des Abkommens durch die ersuchende Vertragspartei in CHF auf das Bankkonto des
-Ministeriums bzw. des Departements der anderen Vertragspartei überwiesen. Die
-Vertragsparteien teilen sich gegenseitig ihre Bankkonto-Nummern per Notenwechsel mit.
-7.2 Die Vertragsparteien sind bestrebt, die Durchbeförderung – unter Wahrung des
-notwendigen und genügenden Sicherheitsmasses – in der rationellsten und kostensparendsten Weise durchzuführen.
-7.3 Die Vertragsparteien bevollmächtigen die Leiter ihrer zuständigen Finanzorgane, die Spesenarten und ihre Tarifsätze, die verrechnet werden können, jährlich
-zu vereinbaren.
-8. Die zuständigen Organe der Vertragsparteien benutzen – vorbehältlich abweichender Vereinbarungen – zur Durchführung des Abkommens oder dieses Protokolls die französische oder die englische Sprache.
-9. Die unterzeichnenden Behörden können per Notenwechsel das vorliegende Protokoll modifizieren.
-10. Das vorliegende Protokoll tritt gleichzeitig mit dem Abkommen in Kraft.
+
+7.1 Innert 30 Tagen nach Erhalt der Rechnung werden die Kosten gemäss Artikel 7 des Abkommens durch die ersuchende Vertragspartei in CHF auf das Bankkonto des Ministeriums bzw. des Departements der anderen Vertragspartei überwiesen. Die Vertragsparteien teilen sich gegenseitig ihre Bankkonto-Nummern per Notenwechsel mit.
+
+7.2 Die Vertragsparteien sind bestrebt, die Durchbeförderung – unter Wahrung des notwendigen und genügenden Sicherheitsmasses – in der rationellsten und kostensparendsten Weise durchzuführen.
+
+7.3 Die Vertragsparteien bevollmächtigen die Leiter ihrer zuständigen Finanzorgane, die Spesenarten und ihre Tarifsätze, die verrechnet werden können, jährlich zu vereinbaren.
+
+**8.**Die zuständigen Organe der Vertragsparteien benutzen – vorbehältlich abweichender Vereinbarungen – zur Durchführung des Abkommens oder dieses Protokolls die französische oder die englische Sprache.
+
+**9.**Die unterzeichnenden Behörden können per Notenwechsel das vorliegende Protokoll modifizieren.
+
+**10.**Das vorliegende Protokoll tritt gleichzeitig mit dem Abkommen in Kraft.
 
 Geschehen zu Bern am 29. Februar 2000, in zwei Urschriften, jeweils in französischer und albanischer Sprache verfasst.
 
-Für das
-Justiz- und Polizeidepartement
-der Schweizerischen Eidgenossenschaft:
+| Für das <br>Justiz- und Polizeidepartement <br>der Schweizerischen Eidgenossenschaft: Ruth Metzler-Arnold | Für das Ministerium <br>der Öffentlichen Ordnung<br>der Republik Albanien: Spartak Poçi |
+|---|---|
 
-Für das Ministerium
-der Öffentlichen Ordnung
-der Republik Albanien:
-
-Ruth Metzler-Arnold
-
-Spartak Poçi
-
-10
+[^1]: Der französischen Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+[^2]: SR 0.142.30
+[^3]: SR 0.142.301
+[^4]: SR 0.142.30
+[^5]: Fassung gemäss Notenaustausch vom 4. Juni/3. Juli 2002 (AS 2004 1275).
+[^6]: Heute: Staatssekretariat für Migration, Direktionsbereich Internationale Zusammenarbeit, Abteilung Rückkehr, Postadresse: Quellenweg 6, CH-3003 Bern-Wabern, Fax: ++41 /58 325 91 04, Tel: ++41 /58 325 94 14 (siehe AS 2014 4451).
+[^7]: Fassung gemäss Notenaustausch vom 4. Juni/3. Juli 2002 (AS 2004 1275).
+[^8]: Heute: Staatssekretariat für Migration, Direktionsbereich Internationale Zusammenarbeit, Abteilung Rückkehr, Sektion SwissREPAT, Postadresse: Postfach 314, 8058 Zürich-Flughafen, Fax: ++41 /43 816 74 58, Tel: ++41 /43 816 74 55 (siehe AS 2014 4451).
