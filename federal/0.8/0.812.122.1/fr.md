@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 9 mars 2004)
+(Etat le 15 février 2005)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -37,7 +37,7 @@ Attentifs au fait que ce problème met en danger les principes éthiques et les 
 éducatives consacrés par la Charte olympique, la Charte internationale du sport et de
 l’éducation physique de l’Unesco et la Résolution (76) 41 du Comité des Ministres
 du Conseil de l’Europe, connue sous le titre «Charte européenne du sport pour tous»;
-Considérant les règlements, politiques et déclarations adoptés par les organisations
+Considérant les règlements politiques et déclarations adoptés par les organisations
 sportives internationales dans le domaine de la lutte contre le dopage;
 Conscients que les pouvoirs publics et les organisations sportives volontaires ont des
 responsabilités complémentaires dans la lutte contre le dopage dans le sport et, en
@@ -432,7 +432,7 @@ date à laquelle toutes les Parties ont informé le Secrétaire Général de leu
 Clauses finales
 Art. 14
 (1) La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe, des autres Etats parties à la Convention culturelle européenne3 et des
+de l’Europe, des autres Etats parties à la Convention culturelle européenne et des
 Etats non membres ayant participé à l’élaboration de la présente Convention, qui
 peuvent exprimer leur consentement à être liés par:
 a)
@@ -453,24 +453,20 @@ membres du Conseil de l’Europe, auront exprimé leur consentement à être li�
 Convention conformément aux dispositions de l’article 14.
 (2) Pour tout Etat signataire qui exprimera ultérieurement son consentement à être
 lié par la Convention, celle-ci entrera en vigueur le premier jour du mois suivant
-
-3
+l’expiration d’un délai d’un mois après la date de la signature ou du dépôt de
+l’instrument de ratification, d’acceptation ou d’approbation.
 
 8
-
-RS 0.440.1
 
 Dopage - conv.
 
 0.812.122.1
 
-l’expiration d’un délai d’un mois après la date de la signature ou du dépôt de
-l’instrument de ratification, d’acceptation ou d’approbation.
 Art. 16
 (1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe, après consultation des Parties, pourra inviter tout Etat non
 membre à adhérer à la Convention, par une décision prise à la majorité prévue à
-l’article 20.d du Statut du Conseil de l’Europe4 et à l’unanimité des représentants des
+l’article 20.d du Statut du Conseil de l’Europe3 et à l’unanimité des représentants des
 Etats contractants ayant le droit de siéger au Comité.
 (2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du
 mois suivant l’expiration d’un délai d’un mois après la date de dépôt de l’instrument
@@ -493,8 +489,13 @@ délai de six mois après la date de réception de la notification par le Secré
 Art. 19
 Le Secrétaire Général du Conseil de l’Europe notifie aux Parties, aux autres Etats
 membres du Conseil de l’Europe, aux autres Etats parties à la Convention culturelle
+européenne, aux Etats ayant participé à l’élaboration de la présente Convention et à
+tout Etat qui y a adhéré ou qui a été invité à y adhérer:
+a)
 
-4
+3
+
+toute signature conformément à l’article 14;
 
 RS 0.192.030
 
@@ -503,12 +504,6 @@ RS 0.192.030
 0.812.122.1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
-
-européenne5, aux Etats ayant participé à l’élaboration de la présente Convention et à
-tout Etat qui y a adhéré ou qui a été invité à y adhérer:
-a)
-
-toute signature conformément à l’article 14;
 
 b)
 
@@ -550,31 +545,25 @@ En foi de quoi, les soussignés, dûment autorisés à cet effet, signé la pré
 Fait à Strasbourg, le 16 novembre 1989, en français et en anglais, les deux textes
 faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe,
-aux autres Etats parties à la Convention culturelle européenne6, aux Etats non membres qui ont participé à l’élaboration de la présente Convention et à tout Etat invité à
+aux autres Etats parties à la Convention culturelle européenne, aux Etats non membres qui ont participé à l’élaboration de la présente Convention et à tout Etat invité à
 adhérer à celle-ci.
 (Suivent les signatures)
 
-5
-6
-
 10
-
-RS 0.440.1
-RS 0.440.1
 
 Dopage - conv.
 
 0.812.122.1
-Annexe7
+Annexe4
 
-Liste de référence des classes pharmacologiques d’agents
-de dopage et de méthodes de dopages interdites
+La liste des interdictions 2005: substances et méthodes interdites
+en permanence (en et hors compétition)
 
-7
+4
 
-Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
-recueil. Elles peuvent être obtenues auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2004 1307)
+Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
+obtenue auprès de l’Office fédéral du sport, 2532 Macolin
+(voir RO 2005 1007)
 
 11
 
@@ -582,7 +571,7 @@ recueil. Elles peuvent être obtenues auprès de l’Office fédéral du sport, 
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 6 janvier 2004
+Champ d’application de la convention le 14 janvier 2005
 Etats parties
 
 Ratification
@@ -590,7 +579,9 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
+Albanie
 Allemagne
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -619,6 +610,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Monaco
 Norvège
 Pays-Bas*
 Pologne
@@ -628,11 +620,10 @@ Roumanie
 Royaume-Uni
 Ile de Man
 Russie
-Saint-Marin
-Serbie-et-Monténégro
-Slovaquie
 
+15 novembre
 28 avril
+23 mars
 5 octobre
 10 juillet
 4 novembre
@@ -648,7 +639,9 @@ Slovaquie
 26 avril
 21 janvier
 
+2004
 1994
+2004
 1994 A
 1991
 2003
@@ -664,7 +657,9 @@ Slovaquie
 1990
 1991
 
+1er janvier
 1er juin
+1er mai
 1er décembre
 1er septembre
 1er janvier
@@ -680,7 +675,9 @@ Slovaquie
 1er juin
 1er mars
 
+2005
 1994
+2004
 1994
 1991
 2004
@@ -708,6 +705,7 @@ Slovaquie
 17 mai
 21 juin
 30 mars
+28 novembre
 16 novembre
 11 avril
 7 septembre
@@ -717,9 +715,6 @@ Slovaquie
 16 novembre
 1er octobre
 12 février
-31 janvier
-28 février
-6 mai
 
 1991
 2003
@@ -733,6 +728,7 @@ Slovaquie
 1996
 1996
 1994 A
+2003
 1989 Si
 1995
 1990
@@ -742,9 +738,6 @@ Slovaquie
 1989 Si
 1993
 1991 A
-1990
-2001 A
-1993 Si
 
 1er mars
 1er juillet
@@ -758,6 +751,7 @@ Slovaquie
 1er juillet
 1er août
 1er mai
+1er janvier
 1er mars
 1er juin
 1er novembre
@@ -767,9 +761,6 @@ Slovaquie
 1er mars
 1er décembre
 1er avril
-1er mars
-1er avril
-1er juillet
 
 1991
 2003
@@ -783,6 +774,7 @@ Slovaquie
 1996
 1996
 1994
+2004
 1990
 1995
 1990
@@ -792,9 +784,6 @@ Slovaquie
 1990
 1993
 1991
-1990
-2001
-1993
 
 12
 
@@ -811,15 +800,23 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
+Saint-Marin
+Serbie-et-Monténégro
+Slovaquie
 Slovénie
 Suède
 Suisse
+Tunisie
 Turquie
 Ukraine
 
+31 janvier
+28 février
+6 mai
 2 juillet
 29 juin
 5 novembre
+26 février
 22 novembre
 29 novembre
 
@@ -827,21 +824,33 @@ Ukraine
 
 Entrée en vigueur
 
+1990
+2001 A
+1993 Si
 1992 A
 1990
 1992
+2004 A
 1993
 2001
 
+1er mars
+1er avril
+1er juillet
 1er septembre
 1er août
 1er janvier
+1er avril
 1er janvier
 1er janvier
 
+1990
+2001
+1993
 1992
 1990
 1993
+2004
 1994
 2002
 
