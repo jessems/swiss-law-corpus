@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch)"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20010501-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für den Übergang zur neuen Milchmarktordnung
 916.350.3
 
 (Übergangsverordnung Milch)
-vom 7. Dezember 1998 (Stand am 20. März 2001)
+vom 7. Dezember 1998 (Stand am 5. Februar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 und 187 Absätze 2, 3, 5, und 14
@@ -51,7 +51,8 @@ Anhörung der Handelsfirmen im In- und Ausland.
 
 e.
 
-Sie richtet die Exportsubventionen für den übernommenen Käse aus, der exportiert worden ist.
+Sie richtet die Exportsubventionen für den übernommenen Käse aus, der
+exportiert worden ist.
 
 2 Die Käseunion muss am 31. Dezember 1999 die Tätigkeiten nach Absatz 1 abge-
 
@@ -115,9 +116,12 @@ Art. 4
 Kosten und Erträge aus der Liquidation von Käseunion und
 BUTYRA
 
-1 Kosten und Erträge aus der Liquidation von Käseunion und Butyra werden ge-
+1 Kosten
 
-trennt von den Kosten und Erträgen aus der ordentlichen Tätigkeit erfasst und abgerechnet.
+und Erträge aus der Liquidation von Käseunion und Butyra werden
+getrennt von den Kosten und Erträgen aus der ordentlichen Tätigkeit erfasst und
+abgerechnet.
+
 2 Unter die Liquidationskosten fallen namentlich die Kosten:
 
 a.
@@ -139,7 +143,8 @@ der Auflösung von Tochtergesellschaften;
 e.
 
 der Verbilligung der Käse aus der ordentlichen Eigentumsübernahme nach
-Käsekaufvertrag, die sich am 31. Juli 1999 in Lagern der Mitgliedfirmen befinden.
+Käsekaufvertrag, die sich am 31. Juli 1999 in Lagern der Mitgliedfirmen
+befinden.
 
 Art. 5
 
@@ -250,7 +255,8 @@ Milchersatzfuttermittel
 
 1 Stellt das Bundesamt für Landwirtschaft (Bundesamt) fest, dass die in der Kon-
 
-trollperiode vom 1. April 1998 bis 30. April 1999 hergestellten Milchersatzfuttermittel zu wenig Magermilchpulver aufweisen, so kann es einen allfälligen Überschuss aus der Produktion der zwölf Monate vor der Kontrollperiode anrechnen. Eine Anrechnung ist jedoch nur zulässig, wenn in der Kontrollperiode der Magermilchpulveranteil von 53 Prozent nicht unterschritten wurde.
+trollperiode vom 1. April 1998 bis 30. April 1999 hergestellten Milchersatzfuttermittel zu wenig Magermilchpulver aufweisen, so kann es einen allfälligen Überschuss aus der Produktion der zwölf Monate vor der Kontrollperiode anrechnen.
+Eine Anrechnung ist jedoch nur zulässig, wenn in der Kontrollperiode der Magermilchpulveranteil von 53 Prozent nicht unterschritten wurde.
 2 Soweit eine Anrechnung nicht möglich ist, muss der Hersteller das fehlende
 Magermilchpulver bis am 31. Dezember 1999 der laufenden Produktion zusätzlich
 beimischen.
@@ -283,20 +289,25 @@ Art. 10
 
 Beihilfen für die Ausfuhr von Käse in Länder der EG
 
-1 Für die Ausfuhr von Käse in Länder der EG können bis zum 30. April 2002 Bei-
+1 Für die Ausfuhr von Käse in Länder der EG können bis zum 30. April 2004 Bei-
 
-hilfen ausgerichtet werden.
-2 Anspruch auf Ausfuhrbeihilfen haben Personen, Firmen und Organisationen, die:
+hilfen ausgerichtet werden.11
 
 9
 10
+11
 
 4
 
 [AS 1990 90, 1996 789, 1997 736. AS 1999 295 Art. 2 Bst. t]
 SR 916.350.2
+Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002 (AS 2002 214).
 
 Übergangsverordnung Milch
+
+916.350.3
+
+2 Anspruch auf Ausfuhrbeihilfen haben Personen, Firmen und Organisationen, die:
 
 a.
 
@@ -305,8 +316,6 @@ im schweizerischen Zollgebiet niedergelassen sind; und
 b.
 
 die Ausfuhr gewerbsmässig betreiben.
-
-916.350.3
 
 3 Das EVD bestimmt die Käsesorten und die Höhe der Beihilfen.
 
@@ -317,11 +326,11 @@ Gesuche
 1 Gesuche um Beihilfen zur Förderung des Absatzes von Käse im Inland oder für die
 
 Ausfuhr von Käse in Länder der EG sind monatlich der Administrationsstelle nach
-Artikel 17 der MSV11 einzureichen.
+Artikel 17 der MSV12 einzureichen.
 2 Dem Gesuch für Ausfuhrbeihilfen ist die Ausfuhrdeklaration der Schweizer Zoll-
 
 behörden beizulegen.
-Art. 11a12
+Art. 11a13
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -337,9 +346,9 @@ Art. 12
 
 Beihilfen für Vorzugsbutter und Buttermischungen
 
-1 Für Vorzugsbutter und Buttermischungen können bis zum 30. April 2004 Beihil-
+1 Für Vorzugsbutter und Buttermischungen können bis zum 30. April 2004 Bei-
 
-fen ausgerichtet werden.
+hilfen ausgerichtet werden.
 2 Die Vorzugsbutter und Buttermischungen müssen im eigenen Betrieb hergestellt
 
 und verkauft worden sein.
@@ -359,14 +368,12 @@ c.
 Margarine, Speise- und Kochfetten mit einem Milchfettanteil von über
 20 Prozent für die Abgabe an Konsumentinnen und Konsumenten;
 
-d.13 Sirtenrahmbutter oder Käsereibutter;
-e.14 anderen Brotaufstrichen.
-4 Das EVD legt die Höhe der Beihilfen fest.
-
-11
+d.14 Sirtenrahmbutter oder Käsereibutter;
+e.15 anderen Brotaufstrichen.
 12
 13
 14
+15
 
 SR 916.350.2
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
@@ -380,9 +387,10 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
 
 Landwirtschaft
 
+4 Das EVD legt die Höhe der Beihilfen fest.
 5 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhr-
 
-bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.15
+bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.16
 Art. 13
 
 Vorzugsbutter
@@ -446,16 +454,15 @@ Art. 15
 Gesuche
 
 Gesuche um Butterbeihilfen sind monatlich der Administrationsstelle einzureichen.
-Art. 15a16
+Art. 15a17
 
 Abrechnung und Verwirkung des Anspruchs
 
 1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober ab-
 
 gerechnet.
-
-15
 16
+17
 
 6
 
@@ -489,20 +496,20 @@ kann das EVD eine höhere Beihilfe festlegen.
 Vollmilchpulver oder Milchkondensat im eigenen Betrieb herstellen und verarbeiten.
 4 Kondensat aus inländischer Milch wird bei Verarbeitung im eigenen Betrieb dem
 
-Vollmilchpulver gleichgestellt.17
+Vollmilchpulver gleichgestellt.18
 Art. 17
 
 Gesuche
 
 Gesuche um Beihilfen für Vollmilchpulver und Milchkondensat sind monatlich der
 Administrationsstelle einzureichen.
-Art. 17a18
+Art. 17a19
 
 Abrechnung und Verwirkung des Anspruchs
 
-1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober abge-
+1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober ab-
 
-rechnet.
+gerechnet.
 2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
 
 ein Gesuch eingereicht wird.
@@ -512,13 +519,13 @@ Art. 18
 
 Zulage für Fütterung ohne Silage
 
-1 Die Zulage für Fütterung ohne Silage nach Artikel 3 der MSV19 wird bis zum
+1 Die Zulage für Fütterung ohne Silage nach Artikel 3 der MSV20 wird bis zum
 
 30. April 2000 für sämtliche Milch von Kühen ohne Silageverfütterung ausgerichtet,
 
-17
 18
 19
+20
 
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
@@ -531,7 +538,7 @@ SR 916.350.2
 
 Landwirtschaft
 
-die zu den Käsesorten nach der Verordnung vom 19. Oktober 198320 über die
+die zu den Käsesorten nach der Verordnung vom 19. Oktober 198321 über die
 Zonenzuteilung und Förderung der Käseproduktion verarbeitet wird.
 2 Gesuche sind monatlich der Administrationsstelle einzureichen.
 
@@ -542,12 +549,12 @@ Zulagen bei Zusammenlegung der Käseproduktion
 1 Zulagen bei Zusammenlegung der Käseproduktion, die nach dem mit der Ände-
 
 rung vom 12. April 1995 aufgehobenen Artikel 8 der Verordnung vom 19. Oktober
-198321 über die Zonenzuteilung und Förderung der Käseproduktion zugesichert
+198322 über die Zonenzuteilung und Förderung der Käseproduktion zugesichert
 worden sind, können bis zum 30. April 2000 ausbezahlt werden.
 2 Gesuche um die Auszahlung der Zulagen sind jeweils im Mai und November der
 Administrationsstelle einzureichen.
 
-Art. 2022
+Art. 2023
 
 Kostenbeiträge zur Sicherstellung der Käseproduktion
 in der Silozone
@@ -562,7 +569,7 @@ eingelieferte Milch der eigenen Genossenschaft.
 3 Gesuche um die Ausrichtung der Kostenbeiträge sind im Sommerhalbjahr monat-
 
 lich der Administrationsstelle einzureichen.
-Art. 20a23
+Art. 20a24
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -572,10 +579,10 @@ Abrechnung und Verwirkung des Anspruchs
 2 Der Anspruch auf die Zulagen und Kostenbeiträge erlischt, wenn nicht spätestens
 am 15. Dezember ein Gesuch eingereicht wird.
 
-20
 21
 22
 23
+24
 
 8
 
@@ -635,9 +642,10 @@ Art. 22
 
 Finanzierung von Butterlagern
 
-1 Der Bund kann den Butterherstellern längstens bis zum 30. April 2004 für die La-
+1 Der Bund kann den Butterherstellern längstens bis zum 30. April 2004 für die
 
-gerung von Butter Darlehen zu marktkonformen Konditionen zur Verfügung stellen.
+Lagerung von Butter Darlehen zu marktkonformen Konditionen zur Verfügung
+stellen.
 2 Die Bundestresorerie bemisst den Kapitaleinsatz unter Berücksichtigung saisonaler
 
 Schwankungen der künftigen Butterproduktion, tieferen Butterpreisen sowie der von
@@ -656,15 +664,14 @@ Erhebung
 
 lich mittels Stichproben bei den Milchverwertern zu erheben. Die Stichprobengrösse
 richtet sich nach statistischen Methoden.
-2 Der durchschnittlich ausbezahlte Milchpreis ist nach folgenden Kriterien zu erhe-
-
-ben:
 
 9
 
 916.350.3
 
 Landwirtschaft
+
+2 Der durchschnittlich ausbezahlte Milchpreis ist nach folgenden Kriterien zu erheben:
 
 a.
 
@@ -691,9 +698,7 @@ Berechnung und Publikation
 1 Für die Berechnung des durchschnittlich realisierten Milchpreises sind sämtliche
 
 Preisangaben nach statistischen Methoden zu berücksichtigen.
-2 Als ausbezahlter Milchpreis gilt der Preis für Milch für den vom Bundesrat festge-
-
-legten Gehalt am Erfassungsort (eingeliefert in Sammelstelle oder Hof; vor Abzug
+2 Als ausbezahlter Milchpreis gilt der Preis für Milch für den vom Bundesrat festgelegten Gehalt am Erfassungsort (eingeliefert in Sammelstelle oder Hof; vor Abzug
 der Mehrwertsteuer).
 3 Das Bundesamt bestimmt die zulässigen Zuschläge und Abzüge.
 4 Die durchschnittlich an die Produzentinnen und Produzenten ausbezahlten Milch-
@@ -714,15 +719,14 @@ Art. 27
 
 Administration der Beihilfen, Zulagen und Kostenbeiträge
 
-Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV24.
+Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV25.
 Art. 28
 
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2004.
-
-24
+25
 
 10
 
