@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Verordnung vom 19. Juni 1995 über das automatisierte Fahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20030101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 172.213.61
 
 (RIPOL-Verordnung)
-vom 19. Juni 1995 (Stand am 15. Oktober 2002)
+vom 19. Juni 1995 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351bis Absatz 4 des Strafgesetzbuches (StGB)1,
@@ -67,6 +67,10 @@ d.
 
 Kontrolle von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März 19313 über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
 
+e.
+
+Bekanntgabe von Aberkennungen ausländischer Führerausweise;
+
 AS 1995 3641
 1
 SR 311.0
@@ -76,15 +80,9 @@ ganzen Erlass berücksichtigt.
 3
 SR 142.20
 
-1
-
 172.213.61
 
 Bundeskanzlei und eidgenössische Departemente
-
-e.
-
-Bekanntgabe von Aberkennungen ausländischer Führerausweise;
 
 f.
 
@@ -110,13 +108,10 @@ a.
 die Bundesanwaltschaft;
 
 b.4 das Bundesamt für Justiz;
-c.
-
-das Bundesamt für Ausländerfragen;
-
+c.5 das Bundesamt für Migration;
 d.
 
-das Bundesamt für Flüchtlinge;
+...6
 
 e.
 
@@ -126,17 +121,17 @@ f.
 
 die Militärjustizbehörden;
 
-g.5 die Vollzugsstelle des Bundes für den Zivildienst;
-h.6 die Zivil- und Polizeibehörden der Kantone.
+g.7 die Vollzugsstelle des Bundes für den Zivildienst;
+h.8 die Zivil- und Polizeibehörden der Kantone.
 2 Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der
 
 gesetzlichen Aufgaben auch direkt in das RIPOL eingeben:
-a.7 das Bundesamt zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere
+a.9 das Bundesamt zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere
 Sicherheit gefährden, sowie auf Ersuchen einer Behörde des Bundes oder
 der Kantone für Zwecke nach Artikel 2;
-b.8 die Bundesanwaltschaft im Rahmen ihrer Zuständigkeiten für die Bekämpfung internationaler Verbrechen und Vergehen sowie für die Verfolgung von
+b.10 die Bundesanwaltschaft im Rahmen ihrer Zuständigkeiten für die Bekämpfung internationaler Verbrechen und Vergehen sowie für die Verfolgung von
 Delikten, die der Bundesgerichtsbarkeit unterstehen;
-c.9 das Bundesamt für Justiz zu Zwecken der internationalen Rechtshilfe und
+c.11 das Bundesamt für Justiz zu Zwecken der internationalen Rechtshilfe und
 zur Bekämpfung internationaler Kindsentführungen;
 
 4
@@ -145,22 +140,16 @@ zur Bekämpfung internationaler Kindsentführungen;
 7
 8
 9
+10
+11
 
 2
 
-d.
-
-das Bundesamt für Ausländerfragen für Zwecke nach Artikel 2 Buchstabe d;
-
-e.
-
-das Bundesamt für Flüchtlinge für Zwecke nach Artikel 2 Buchstabe d;
-
-f.
-
-die Polizeibehörden der Kantone.
-
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
+Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+Aufgehoben durch Anhang Ziff. 8 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 Eingefügt durch Anhang 3 Ziff. 3 der Zivildienstverordnung vom 11. Sept. 1996
 (SR 824.01).
 Ursprünglich Bst. g
@@ -172,10 +161,18 @@ RIPOL-Verordnung
 
 172.213.61
 
-3 Folgende
+d.12 das Bundesamt für Migration für Zwecke nach Artikel 2 Buchstabe d;
+e.
 
-Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten
-direkt (online) abfragen:
+...13
+
+f.
+
+die Polizeibehörden der Kantone.
+
+3 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten direkt
+
+(online) abfragen:
 a.
 
 das Bundesamt, die Bundesanwaltschaft, die eidgenössische Zollverwaltung
@@ -186,14 +183,11 @@ b.
 die Schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben
 nach Ausschreibungen von Personen sowie von ungeklärten Straftaten, einschliesslich der Sachfahndung;
 
-c.10 das Bundesamt für Justiz, der Beschwerdedienst des Eidgenössischen Justizund Polizeidepartements und die Militärjustizbehörden nach Ausschreibungen von Personen;
-d.
-
-das Bundesamt für Ausländerfragen und das Bundesamt für Flüchtlinge;
-
+c.14 das Bundesamt für Justiz, der Beschwerdedienst des Eidgenössischen Justizund Polizeidepartements und die Militärjustizbehörden nach Ausschreibungen von Personen;
+d.15 das Bundesamt für Migration;
 e.
 
-das seco11 sowie die kantonalen und kommunalen Fremdenpolizei- und
+das seco16 sowie die kantonalen und kommunalen Fremdenpolizei- und
 Arbeitsmarktbehörden, um abzuklären, ob ein Ausländer im RIPOL verzeichnet ist;
 
 f.
@@ -205,33 +199,27 @@ g.
 die ausländischen Interpol-Stellen nach abhandengekommenen Fahrzeugen
 und Gegenständen, mit Ausnahme der personenbezogenen Daten;
 
-h.12 die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 199713 über Massnahmen zur Wahrung der inneren Sicherheit;
-i.14 die ausstellenden Behörden gemäss Ausweisgesetz vom 22. Juni 200115 zur
+h.17 die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 199718 über Massnahmen zur Wahrung der inneren Sicherheit;
+i.19 die ausstellenden Behörden gemäss Ausweisgesetz vom 22. Juni 200120 zur
 Abklärung allfälliger Verweigerungsgründe.
-Art. 4
 
-Verantwortung
-
-1 Das
-
-Bundesamt trägt die Verantwortung für das RIPOL. Es koordiniert seine
-Tätigkeiten mit den am RIPOL beteiligten Behörden. Es erteilt dem Benutzer die
-notwendigen Bewilligungen für den Gebrauch des Systems und überwacht die Einhaltung dieser Verordnung und die gestützt darauf erlassenen Weisungen.
-
-2 Die
-
-beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die
-Datenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
-Daten, die sie melden oder eingeben, richtig sind.
-
-10
-11
 12
 13
 14
 15
+16
+17
+18
+19
+20
 
+Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+Aufgehoben durch Anhang Ziff. 8 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
+Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
@@ -243,10 +231,25 @@ SR 143.1
 3
 
 172.213.61
-
-Art. 5
+Art. 4
 
 Bundeskanzlei und eidgenössische Departemente
+
+Verantwortung
+
+1 Das
+
+Bundesamt trägt die Verantwortung für das RIPOL. Es koordiniert seine
+Tätigkeiten mit den am RIPOL beteiligten Behörden. Es erteilt dem Benutzer die
+notwendigen Bewilligungen für den Gebrauch des Systems und überwacht die
+Einhaltung dieser Verordnung und die gestützt darauf erlassenen Weisungen.
+
+2 Die
+
+beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die
+Datenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
+Daten, die sie melden oder eingeben, richtig sind.
+Art. 5
 
 Auskunftspflicht der Zivilstandsämter
 
@@ -271,6 +274,8 @@ Art. 7
 Inhalt der Personendatenbank
 
 1 Der Datensatz über Personen (Personendatensatz) enthält folgende Daten:
+
+4
 
 a.
 
@@ -316,10 +321,11 @@ l.
 
 Eingabedatum Person;
 
+RIPOL-Verordnung
+
+172.213.61
+
 m. Status Person;
-
-4
-
 n.
 
 Revokation Person (nur Zusatzpersonalien);
@@ -335,10 +341,6 @@ Warnung;
 q.
 
 Identifikationshinweise.
-
-RIPOL-Verordnung
-
-172.213.61
 
 2 Der
 
@@ -442,6 +444,11 @@ Hinweis;
 f.
 
 Aktenzeichen;
+5
+
+172.213.61
+
+Bundeskanzlei und eidgenössische Departemente
 
 g.
 
@@ -462,12 +469,6 @@ Fahndungsbezogene Angaben;
 l.
 
 Fahndungsart;
-
-5
-
-172.213.61
-
-Bundeskanzlei und eidgenössische Departemente
 
 m. Entweichungsdatum;
 n.
@@ -574,6 +575,8 @@ o.
 
 Status;
 
+RIPOL-Verordnung
+
 p.
 
 Fahndungshinweise;
@@ -597,8 +600,6 @@ Warnung;
 u.
 
 kantonale Hinweise.
-
-RIPOL-Verordnung
 
 172.213.61
 
@@ -703,6 +704,12 @@ n.
 
 Deliktsgut und -betrag, Sachschaden, Bemerkung;
 
+7
+
+172.213.61
+
+Bundeskanzlei und eidgenössische Departemente
+
 o.
 
 Erledigungsdatum und -grund;
@@ -715,8 +722,9 @@ q.
 
 Verbindung und Verbindungsgrund (Verbindungen zu anderen Fällen).
 
-2 Die Hauptentität Geschädigter, Zeuge, gesetzlicher Vertreter, Inhaber, Finder enthält folgende Daten:
+2 Die Hauptentität Geschädigter, Zeuge, gesetzlicher Vertreter, Inhaber, Finder ent-
 
+hält folgende Daten:
 a.
 
 Geschädigte-Nummer (fortlaufende Systemnummer);
@@ -724,11 +732,6 @@ Geschädigte-Nummer (fortlaufende Systemnummer);
 b.
 
 Erfasser, Eingabedatum und -zeit;
-7
-
-172.213.61
-
-Bundeskanzlei und eidgenössische Departemente
 
 c.
 
@@ -827,11 +830,13 @@ Ermittlungsort und -datum.
 
 4 Die Hauptentität Sache enthält folgende Daten:
 
-8
-
 a.
 
+8
+
 Sach-Nummer (fortlaufende Systemnummer);
+
+RIPOL-Verordnung
 
 b.
 
@@ -860,8 +865,6 @@ Anzahl, Sachbezeichnung;
 h.
 
 Herkunft (Nation, Kanton);
-
-RIPOL-Verordnung
 
 i.
 
@@ -942,12 +945,11 @@ Farbe, Muster, Foto;
 
 m. weitere Beschreibung;
 n.
-
-Erledigungsdatum und -grund.
-
 6 Die
 
+Erledigungsdatum und -grund.
 Hauptentität täter- und opferbezogene Fahrzeugangaben enthält folgende
+
 Daten:
 a.
 
@@ -960,6 +962,11 @@ Erfasser, Eingabedatum und -zeit;
 c.
 
 Original- und Aktiver Datenbesitzer;
+9
+
+172.213.61
+
+Bundeskanzlei und eidgenössische Departemente
 
 d.
 
@@ -988,13 +995,8 @@ Bemerkung;
 k.
 
 Erledigungsdatum und -grund;
-9
-
-172.213.61
 
 l.
-
-Bundeskanzlei und eidgenössische Departemente
 
 Ermittlungsort und -datum.
 
@@ -1042,6 +1044,8 @@ L für lebensgefährliche Krankheit.
 
 2 Die nachfolgenden Hinweise gelten für Personenausschreibungen (Art. 7):
 
+10
+
 a.
 
 E für in Auslieferungshaft nehmen;
@@ -1082,6 +1086,10 @@ i.
 
 für Drahtnachricht oder Telefax.
 
+RIPOL-Verordnung
+
+172.213.61
+
 3. Abschnitt: Arten und Verbreitung der Ausschreibungen
 Art. 11
 
@@ -1095,13 +1103,6 @@ Verbreitung.
 2 Ausschreibungen zu Zwecken nach Artikel 2 Buchstaben d–g werden in der gan-
 
 zen Schweiz verbreitet (nationale Fahndungen).
-
-10
-
-RIPOL-Verordnung
-
-172.213.61
-
 3 Die nationale Ausschreibung wird von der ausschreibenden Behörde ins RIPOL
 
 eingegeben. Nationale Ausschreibungen nach namentlich bekannten Personen werden erst nach Überprüfung durch das Bundesamt verbreitet.
@@ -1120,6 +1121,7 @@ Ausschreibungen können als aktive Fahndungsverbreitung in das
 RIPOL eingegeben werden. Eine solche Verbreitung wird den Polizeibehörden der
 Kantone und den Grenzstellen zusätzlich per Fernschreiben oder in anderer geeigneter Form bestätigt. Das Bundesamt regelt in seinen Weisungen die Voraussetzungen
 für eine aktive Fahndungsverbreitung.
+
 2 Bei aktiver Fahndungsverbreitung werden nationale, regionale und kantonale Aus-
 
 schreibungen nach Eingabe durch die beteiligte Behörde sofort im RIPOL verbreitet.
@@ -1138,9 +1140,16 @@ Fahrzeugfahndung
 der Kantone sofort im RIPOL verbreitet. Die ausschreibende Behörde kann eine
 Ausschreibung während eines Monats ändern. Nach zwei Monaten wird eine Fahrzeugfahndung gelöscht, wenn die ausschreibende Behörde sie nicht ausdrücklich
 aufrechterhält. Wird die Ausschreibung aufrechterhalten, überprüft sie das Bundesamt und bestätigt sie im RIPOL als definitive Fahndung.
+
+11
+
+172.213.61
+
+Bundeskanzlei und eidgenössische Departemente
+
 2 Das Bundesamt kennzeichnet im Motorfahrzeug-Informationssystem (MOFIS) des
 
-Bundesamtes für Logistiktruppen16 diejenigen Fahrzeuge, die im RIPOL ausgeschrieben sind.
+Bundesamtes für Logistiktruppen21 diejenigen Fahrzeuge, die im RIPOL ausgeschrieben sind.
 Art. 14
 
 Ungeklärte Straftaten und Sachfahndung
@@ -1150,8 +1159,6 @@ Ungeklärte Straftaten und Sachfahndung
 werden nach Eingabe durch die ausschreibende Behörde sofort im RIPOL verbreitet.
 2 Das Abfragen von Daten kann nach folgenden Kriterien erfolgen:
 
-16
-
 a.
 
 National und Region des Benutzers;
@@ -1159,14 +1166,6 @@ National und Region des Benutzers;
 b.
 
 Region des Benutzers;
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-11
-
-172.213.61
-
-Bundeskanzlei und eidgenössische Departemente
 
 c.
 
@@ -1213,9 +1212,12 @@ erfüllen.
 
 2 Das Bundesamt, die Oberzolldirektion und die Polizeibehörden der Kantone kön-
 
-nen im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich folgenden
-Behörden bekanntgeben, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben
-benötigen:
+nen im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich folgenden Behörden bekanntgeben, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen:
+
+21
+
+12
+
 a.
 
 den Behörden nach Artikel 3 Absatz 3;
@@ -1225,32 +1227,29 @@ b.
 weiteren Justiz- und Verwaltungsbehörden, die Aufgaben nach Artikel 2
 erfüllen.
 
-3 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft vertraulich zu behandeln ist und nicht an weitere Interessierte weitergegeben
-werden darf.
-
-5. Abschnitt: Schutz und Sicherheit der Daten
-Art. 16
-1 Die
-
-Rechte der Betroffenen
-
-Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
-Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199217 über den Datenschutz.
-
-17
-
-12
-
-SR 235.1
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 RIPOL-Verordnung
 
 172.213.61
 
-2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Iden-
+3 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
-tität auszuweisen und ein schriftliches Gesuch beim Bundesamt oder einer Polizeibehörde des Kantons einzureichen.
+kunft vertraulich zu behandeln ist und nicht an weitere Interessierte weitergegeben
+werden darf.
+
+5. Abschnitt: Schutz und Sicherheit der Daten
+Art. 16
+
+Rechte der Betroffenen
+
+1 Die
+
+Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
+Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
+19. Juni 199222 über den Datenschutz.
+
+2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim Bundesamt oder einer Polizeibehörde des Kantons einzureichen.
 3 Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der
 
 ausschreibenden Behörde und eröffnen ihren Entscheid mit einer beschwerdefähigen
@@ -1262,8 +1261,11 @@ Datensicherheit
 1 Die Datenübermittlung an die schweizerischen Vertretungen mit konsularischen
 
 Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
-2 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
+2 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
+
+rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 3 Der Zugriff auf RIPOL wird mit individuellen Benutzerprofilen und Passwörtern
+
 gesichert.
 4 Die Behörden mit direkten Anschlüssen an das RIPOL regeln die Zugangsberech-
 
@@ -1283,7 +1285,17 @@ protokolliert. Das Protokoll ist während eines Jahres aufzubewahren.
 2 Das Bundesamt und die weiteren zuständigen Aufsichtsbehörden können periodi-
 
 sche Protokollierungen von Abfragen anordnen.
+
+22
+
+SR 235.1
+
+13
+
+172.213.61
 Art. 19
+
+Bundeskanzlei und eidgenössische Departemente
 
 Aufbewahrungsdauer
 
@@ -1304,22 +1316,19 @@ Die Daten über die Bekanntgabe der Aberkennung ausländischer Führerausweise w
 c.
 
 Die Daten über Fernhaltemassnahmen gegen Ausländer nach Artikel 2
-Buchstabe d werden bis zum Ablauf der Gültigkeit, jedoch längstens bis zum
-80. Altersjahr, aufbewahrt.
-
-13
-
-172.213.61
+Buchstabe d werden bis zum Ablauf der Gültigkeit, jedoch längstens bis
+zum 80. Altersjahr, aufbewahrt.
 
 d.
 
-Bundeskanzlei und eidgenössische Departemente
-
 Die Daten über Vermisstmeldungen werden zehn Jahre aufbewahrt. In
-begründeten Fällen kann diese Dauer um höchstens zehn Jahre erstreckt werden.
+begründeten Fällen kann diese Dauer um höchstens zehn Jahre erstreckt
+werden.
 
 3 Die Daten über Fahrzeugfahndungen werden höchstens zehn Jahre aufbewahrt.
 4 Für ungeklärte Straftaten und Sachfahndung gelten folgende Bestimmungen:
+
+14
 
 a.
 
@@ -1347,6 +1356,10 @@ c.
 Im gleichen Zeitpunkt sind Daten über Zeugen, gesetzliche Vertreter und
 über Inhaber von Ausweisschriften zu löschen.
 
+RIPOL-Verordnung
+
+172.213.61
+
 6. Abschnitt: Statistik und Planung
 Art. 20
 
@@ -1359,6 +1372,7 @@ nungszwecken richtet sich nach den Bestimmungen über den Datenschutz.
 
 interne Geschäftskontrollen und -planung dürfen nur anonymisierte Daten
 bearbeitet werden. Diese sind nach Gebrauch zu vernichten.
+
 3 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen
 
 derart bearbeitet sein, dass keine Rückschlüsse auf die betreffenden Personen möglich sind.
@@ -1368,12 +1382,6 @@ Datenbekanntgabe zur Erstellung von Statistiken
 
 Das Bundesamt stellt dem Bundesamt für Statistik für dessen Aufgabenerfüllung die
 erforderlichen anonymisierten Daten aus dem RIPOL zur Verfügung.
-
-14
-
-RIPOL-Verordnung
-
-172.213.61
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -1392,99 +1400,43 @@ Art. 23
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-1 Die RIPOL-Verordnung vom 27. Juni 199018 wird aufgehoben.
+1 Die RIPOL-Verordnung vom 27. Juni 199023 wird aufgehoben.
 2 Diese Verordnung tritt am 1. August 1995 in Kraft.
 
-18
+23
 
 [AS 1990 1070 1591 Ziff. I 4, 1993 1962 Art. 36 Ziff. 6 3293]
 
 15
 
-M
-
-M
-
-Geburtsort, -land, -datum:
-
 16
 
-BFA
+24
 
-BFF
+BFM
 
 BD
 
-OZD
-
-M
-
-M
-M
-
-M
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
-seco
+OZD seco
 
 MJ
 
-A
+KAPO
 
-A
-
-M
-
-M
-
-Kantone
 BJ
 
-KAPO
+BAP
 
 BA
 
-C
-
-C
-
+Kantone
 FREPO SVA
 
 B
 
 KIGA
-
-M
-
-M
-
-A
-
-A
-
-C
-
-C
-
-A
-
-A
 
 IP
 
@@ -1492,6 +1444,10 @@ Ausland
 STAPO GEPO FREPO VA
 
 Gemeinden
+
+172.213.61
+Anhang24
+(Ziff. II / 8)
 
 Polizeibehörden der Kantone
 Fremdenpolizei
@@ -1502,7 +1458,7 @@ Gemeindepolizei
 Schweizerische Vertretungen im Ausland
 Interpolstellen
 
-BAP
+Bund
 
 KAPO
 FREPO
@@ -1513,10 +1469,7 @@ GEPO
 VA
 IP
 
-Bund
-
-a) Personendatensatz
-Name, Vorname:
+Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813).
 
 1. Personen-Datenbank
 B = RIPOL Abgleich ob verzeichnet
@@ -1531,10 +1484,8 @@ BA
 Bundesanwaltschaft
 BJ
 Bundesamt für Justiz
-BFA
-Bundesamt für Ausländerfragen
-BFF
-Bundesamt für Flüchtlinge
+BFM
+Bundesamt für Migration
 BD
 Beschwerdedienst des EJPD
 OZD
@@ -1549,42 +1500,29 @@ B = Abgleich ob verzeichnet oder nicht
 C = Ansicht nur bei verzeichneten Ausländern
 M = Mutation
 
-Anhang
-(Art. 6 Abs. 1)
+Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
 
 Bundeskanzlei und eidgenössische Departemente
 
-Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
-
-172.213.61
-
 M
-
 M
-
 M
-
 M
-
 M
-
 M
-
 M
-
 M
-
+M
+M
 A
-
 M
-
 M
-
 A
-
 M
 
-M
+Geburtsort, -land, -datum:
+
+Geschlecht:
 
 Staatsangehörigkeit, Heimatort:
 
@@ -1610,22 +1548,44 @@ Datenbesitzer:
 
 Warnung:
 
-Identifikationshinweise:
-
 17
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
 M
 
+A
+
+–
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
 M
 
 A
@@ -1654,57 +1614,7 @@ M
 
 M
 
-A
-
-–
-
-A
-
-A
-
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -1734,7 +1644,11 @@ A
 
 A
 
+A
+
 –
+
+A
 
 A
 
@@ -1788,6 +1702,8 @@ A
 
 A
 
+A
+
 –
 
 A
@@ -1810,7 +1726,9 @@ A
 
 A
 
-M
+A
+
+A
 
 M
 
@@ -1821,6 +1739,10 @@ M
 M
 
 A
+
+M
+
+M
 
 M
 
@@ -1839,19 +1761,17 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Geschlecht:
+a. Personendatensatz
+Name, Vorname:
 
 Datenfeldnamen
 
@@ -1861,9 +1781,11 @@ C
 
 C
 
+–
+
 C
 
-–
+C
 
 C
 
@@ -1891,8 +1813,6 @@ KIGA
 
 M
 
-M
-
 A
 
 –
@@ -1917,7 +1837,9 @@ M
 
 M
 
-A
+M
+
+M
 
 A
 
@@ -1945,7 +1867,9 @@ A
 
 A
 
-C
+A
+
+A
 
 C
 
@@ -1973,11 +1897,17 @@ C
 
 C
 
-A
+C
+
+C
 
 A
 
 –
+
+A
+
+A
 
 A
 
@@ -2012,26 +1942,21 @@ Gemeinden
 M
 
 M
-
+M
+M
+M
 M
 
 M
-
+M
+M
+M
+M
 M
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
+b. Fahndungs- und
+Ausschreibungsdatensatz
+Hinweis:
 
 Verbreitung:
 
@@ -2056,21 +1981,39 @@ Status Fahndung:
 Revokationsdatum Fahndung,
 Erledigungsgrund
 
-Strafe:
-
 18
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
+–
+
 A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
 
 –
 
@@ -2094,55 +2037,7 @@ A
 
 A
 
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M
 
 –
 
@@ -2221,6 +2116,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -2263,33 +2160,28 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-b) Fahndungs- und
-Ausschreibungsdatensatz
-Hinweis:
+Identifikationshinweise:
 
 Datenfeldnamen
 
-172.213.61
-
-C
+Bundeskanzlei und eidgenössische Departemente
 
 –
 
 C
 
 –
+
+C
 
 C
 
@@ -2311,7 +2203,29 @@ FREPO SVA
 
 KIGA
 
+–
+
 A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
 
 –
 
@@ -2339,30 +2253,6 @@ A
 
 –
 
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-C
-
-–
-
 C
 
 –
@@ -2383,13 +2273,15 @@ C
 
 C
 
-A
+C
 
 –
 
 A
 
 –
+
+A
 
 A
 
@@ -2415,61 +2307,56 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
 M
-
 M
-
-M
-
-M
-
-Fahndungsauftrag:
 
 Hinweis:
-
-Aktenzeichen:
-
-Status:
 
 M
 
 Hinweise im Zusammenhang mit dem
 Ausschreibungsauftrag:
 
-M
+Fahndungsauftrag:
 
 M
 
 Gericht, Urteilsdatum:
 
-Priorität:
+M
 
 M
 
 Tatort, Tatzeit:
 
-M
+Priorität:
 
 M
 
 Auftragsbehörde, Referenz,
 Haftbefehl/Verfügung:
 
-Verbreitung:
+M
 
 M
 
 Beruf:
 
-M
+Verbreitung:
 
 M
 
 Adresse:
 
-c) Aktive Fahndungsverbreitung nach
+M
+
+M
+
+Fahndungs- und Revokationshinweise:
+
+c. Aktive Fahndungsverbreitung nach
 namentlich bekannten Personen:
 Referenz-Nummer:
 
@@ -2477,13 +2364,11 @@ M
 
 19
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
@@ -2497,10 +2382,6 @@ M
 
 M
 
-M
-
-M
-
 A
 
 A
@@ -2515,9 +2396,7 @@ A
 
 A
 
-M
-
-M
+A
 
 M
 
@@ -2543,8 +2422,6 @@ A
 
 A
 
-–
-
 A
 
 A
@@ -2554,24 +2431,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -2599,7 +2458,7 @@ A
 
 A
 
-–
+A
 
 A
 
@@ -2629,20 +2488,6 @@ A
 
 –
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
 –
 
 –
@@ -2655,8 +2500,6 @@ A
 
 A
 
-–
-
 A
 
 A
@@ -2683,7 +2526,7 @@ A
 
 A
 
-M
+A
 
 M
 
@@ -2712,25 +2555,20 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Fahndungs- und Revokationshinweise:
+Strafe:
 
 Datenfeldnamen
 
 RIPOL-Verordnung
-
-–
 
 C
 
@@ -2772,25 +2610,9 @@ M
 
 M
 
-M
-
-M
-
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -2818,7 +2640,17 @@ A
 
 A
 
-–
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 C
 
@@ -2845,8 +2677,6 @@ C
 C
 
 C
-
-–
 
 A
 
@@ -2885,34 +2715,24 @@ Gemeinden
 172.213.61
 
 M
-
+M
+M
+M
+M
+M
+M
+M
+M
 M
 
 M
-
+M
+M
 M
 
-M
+Status:
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
+Signalement:
 
 Fahndungsgrund:
 
@@ -2928,7 +2748,7 @@ Bezugsorte:
 
 Revokationshinweise:
 
-d) Aktive Fahndungsverbreitung
+d. Aktive Fahndungsverbreitung
 übrige Meldungen:
 Referenz-Nummer:
 
@@ -2938,21 +2758,13 @@ Priorität:
 
 Aktenzeichen:
 
-Status:
-
-Revokationsdatum:
-
-Meldung:
-
 20
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
@@ -3012,50 +2824,6 @@ M
 
 M
 
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
 A
 
 A
@@ -3108,27 +2876,9 @@ A
 
 A
 
-A
-
 –
 
 A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-–
 
 A
 
@@ -3144,7 +2894,17 @@ A
 
 A
 
+–
+
+–
+
 A
+
+A
+
+A
+
+–
 
 A
 
@@ -3166,7 +2926,15 @@ A
 
 A
 
-M
+A
+
+A
+
+A
+
+–
+
+A
 
 M
 
@@ -3197,23 +2965,20 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Signalement:
+Aktenzeichen:
 
 Datenfeldnamen
 
-172.213.61
+Bundeskanzlei und eidgenössische Departemente
 
 C
 
@@ -3228,6 +2993,10 @@ C
 C
 
 C
+
+C
+
+–
 
 C
 
@@ -3263,35 +3032,31 @@ M
 
 M
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
 A
 
 –
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3311,33 +3076,35 @@ C
 
 C
 
+–
+
+C
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
 
 –
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3349,37 +3116,31 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
 M
-
+M
 M
 
-M
+Revokationsdatum:
+
+Meldung:
 
 M
-
 M
-
 M
-
 M
-
+M
+M
 A
-
 M
-
 M
-
-M
-
-M
-
 M
 
 Marke, Typ:
 
-Fahrgestell-Nummer (Vorzahl, Laufnummer, Schlussziffer):
+Fahrgestell-Nummer (Vorzahl, Laufnummer,
+Schlussziffer):
 
 Stamm-Nummer:
 
@@ -3397,19 +3158,20 @@ Verfalldatum:
 
 Revokationsdatum:
 
-Täter (nur Anzahl):
-
-Eingabedatum:
-
 21
 
-BFF
+M
+
+a. Fahrzeugdatensatz:
+Art, Fahrzeuggruppe:
+
+2. Fahrzeug-Datenbank
+
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
@@ -3435,35 +3197,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M
 
 M
 
@@ -3476,6 +3210,64 @@ M
 M
 
 A
+
+A
+
+–
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+–
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
 
 M
 
@@ -3492,30 +3284,20 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-a) Fahrzeugdatensatz:
-Art, Fahrzeuggruppe:
-
-2. Fahrzeug-Datenbank
+Status:
 
 Datenfeldnamen
 
 RIPOL-Verordnung
-
-A
-
-A
 
 A
 
@@ -3549,10 +3331,6 @@ M
 
 M
 
-M
-
-M
-
 A
 
 M
@@ -3569,7 +3347,11 @@ M
 
 M
 
-A
+M
+
+M
+
+M
 
 A
 
@@ -3597,7 +3379,13 @@ A
 
 A
 
+–
+
 A
+
+A
+
+–
 
 A
 
@@ -3631,47 +3419,40 @@ Gemeinden
 
 172.213.61
 
-M
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
+A
+A
 A
 
 M
-
+M
+M
 M
 
 M
+
+M
+M
+M
+M
+A
+M
+
+Fahndungshinweise:
 
 Halter:
 
 Versicherung:
 
-Fundort, Strasse, Ermittlungsdatum und
--stelle:
+Fundort, Strasse, Ermittlungsdatum und -stelle: M
+M
+
+Status:
 
 Warnung:
 
 Kantonale Hinweise:
 
-b) Schilddatensatz
+b. Schilddatensatz
 Art, Kategorie (Text), Gruppe:
 
 Nummer und Nationalität:
@@ -3684,19 +3465,43 @@ Amtsstelle:
 
 Aktenzeichen:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
 Eingabedatum:
 
-Status:
+A
+
+M
 
 22
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
@@ -3727,40 +3532,8 @@ A
 A
 
 A
-A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-M
-
-M
 
 M
 
@@ -3785,27 +3558,28 @@ M
 M
 
 M
+
+M
+
+M
+
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Status:
-Fahndungshinweise:
+Täter (nur Anzahl):
 
 Datenfeldnamen
 
-172.213.61
+Bundeskanzlei und eidgenössische Departemente
 
 A
 
@@ -3832,16 +3606,13 @@ A
 A
 
 A
+
 A
 
 FREPO SVA
 
 KIGA
 
-A
-
-M
-
 M
 
 A
@@ -3865,6 +3636,11 @@ M
 M
 
 M
+
+M
+
+M
+
 M
 
 A
@@ -3894,7 +3670,6 @@ A
 A
 
 A
-A
 
 A
 
@@ -3913,6 +3688,9 @@ A
 A
 
 A
+
+A
+
 A
 
 IP
@@ -3923,33 +3701,34 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
 M
-
+M
+M
+M
 M
 
-M
+Status:
+
+Revokationsdatum:
 
 Warnung:
 
 Fahndungshinweise:
 
-BD
-
-OZD
-
 A
-
+M
 A
-A
-A
-
+M
+M
 M
 
-M
+Erfasser, Eingabedatum und -zeit:
 
-M
+Original- und Aktiver Datenbesitzer:
+
+Mutierender, Mutationsdatum und -zeit:
 
 Anzeigedatum:
 
@@ -3958,64 +3737,57 @@ Verarbeitung, Ausschreibung:
 
 Rapportersteller und -datum:
 
-Dienststelle, Bundesakten, Kantonsakten M
-und -nummer:
-
-Auftragsbehörde:
-
 23
 
 A
 
-Mutierender, Mutationsdatum und -zeit: A
-
-M
-
-A
-
-M
-
-Original- und Aktiver Datenbesitzer:
-
-A
-
-A
-
-A
-
-Erfasser, Eingabedatum und -zeit:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-a) Hauptentität Fall
+a. Hauptentität Fall
 Fall-Nummer:
 
 3. DB Ungeklärte Straftaten und
 Sachfahndung
 
-BFF
+BFM
 
-seco
+BD
+
+OZD seco
 
 MJ
 
-M
+A
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -4030,6 +3802,10 @@ M
 A
 
 A
+
+M
+
+M
 
 M
 
@@ -4038,19 +3814,16 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Revokationsdatum:
+Eingabedatum:
 
 Datenfeldnamen
 
@@ -4060,6 +3833,10 @@ A
 
 A
 
+A
+
+A
+
 FREPO SVA
 
 KIGA
@@ -4070,10 +3847,6 @@ M
 
 M
 
-M
-
-M
-
 A
 
 M
@@ -4085,6 +3858,10 @@ A
 M
 
 M
+
+M
+
+A
 
 M
 
@@ -4144,28 +3921,28 @@ Gemeinden
 
 172.213.61
 
-BFF
-
-BD
-
-OZD
-
-A
-A
-
 M
-
 M
-
 M
-
+M
+M
+M
+M
+M
 M
 
 A
-
 A
 
-A
+Auftragsbehörde:
+
+Handlungsort und -datum, Strasse,
+Örtlichkeit:
+
+Warnung:
+
+Gesetzesartikel, Verjährung, Tatvorgehen,
+Tathilfsmittel:
 
 Deliktsgut und -betrag, Sachschaden,
 Bemerkung:
@@ -4178,66 +3955,52 @@ Bemerkung:
 Verbindung und Verbindungsgrund
 (Verbindungen zu anderen Fällen):
 
-b) Hauptentität Geschädigter, Zeugen,
+b. Hauptentität Geschädigter, Zeugen,
 gesetzlicher Vertreter, Inhaber, Finder
-Geschädigte-Nummer (fortlaufende
-Systemnummer):
+Geschädigte-Nummer
+(fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit:
 
-Original- und Aktiver Datenbesitzer:
-
-Mutierender, Mutationsdatum und -zeit: A
-
-Personalienart:
-
-M
-
-A
-
-M
-
-Gesetzesartikel, Verjährung, Tatvorgehen, Tathilfsmittel:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Warnung:
-
-A
-
-M
-
 24
 
-seco
+BFM
+
+BD
+
+OZD seco
 
 MJ
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 M
 
-A
-
-A
-
-A
-
-A
+M
 
 M
 
@@ -4254,35 +4017,26 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Handlungsort und -datum, Strasse,
-Örtlichkeit:
+Dienststelle, Bundesakten, Kantonsakten und
+-nummer:
 
 Datenfeldnamen
 
-172.213.61
+Bundeskanzlei und eidgenössische Departemente
 
 FREPO SVA
 
 KIGA
 
-M
-
-A
-
-A
-
 A
 
 A
@@ -4301,9 +4055,9 @@ M
 
 M
 
-A
+M
 
-A
+M
 
 A
 
@@ -4357,37 +4111,33 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
-BFF
-
-BD
-
-OZD
+A
+A
+M
+M
+M
+M
+M
+M
+M
 
 A
 A
 A
-
-M
-
-M
-
-M
-
-M
-
 A
-
-A
-
-A
-
 M
 
-M
+Mutierender, Mutationsdatum und -zeit:
 
-M
+Personalienart:
+
+Namen, Vornamen, Firmennamen:
+
+Geburtsdatum, Nationalität, Heimatort:
+
+Geschlecht:
 
 Adresse (In- und Ausland):
 
@@ -4395,7 +4145,7 @@ Telefon, Versicherung:
 
 Erledigungsdatum und -grund:
 
-c) Hauptentität Signalement
+c. Hauptentität Signalement
 Personen- und Signalement-Nummer
 (fortlaufende Systemnummer):
 
@@ -4403,60 +4153,47 @@ Erfasser, Eingabedatum und -zeit:
 
 Original- und Aktiver Datenbesitzer:
 
-Mutierender, Mutationsdatum und -zeit: A
-
-M
-
-Geschlecht:
+Mutierender, Mutationsdatum und -zeit:
 
 Verarbeitung:
 
-Signalementsart:
-
-Grösse, Statur, Alter, Geschlecht, Typ,
-Hautfarbe:
-
-Foto, Gesicht, Bart:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Geburtsdatum, Nationalität, Heimatort:
-
-A
-
-M
-
 25
 
-seco
+BFM
+
+BD
+
+OZD seco
 
 MJ
 
-M
+A
 
-M
+A
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -4479,21 +4216,24 @@ M
 M
 
 M
+
+M
+
+A
+
+A
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Namen, Vornamen, Firmennamen:
+Original- und Aktiver Datenbesitzer:
 
 Datenfeldnamen
 
@@ -4505,12 +4245,6 @@ KIGA
 
 M
 
-M
-
-M
-
-M
-
 A
 
 A
@@ -4530,6 +4264,12 @@ M
 M
 
 M
+
+M
+
+A
+
+A
 
 A
 
@@ -4597,107 +4337,102 @@ Gemeinden
 
 172.213.61
 
-BFF
-
-BD
-
-OZD
-
-A
-A
-A
-
-A
-A
-A
-
 M
-
 M
-
+M
+M
+M
+M
+M
+M
+M
 M
 
 A
-
+A
+A
 A
 
-A
+Grösse, Statur, Alter, Geschlecht, Typ,
+Hautfarbe:
 
-M
+Foto, Gesicht, Bart:
 
-M
+Haarfarbe, -länge, -ton, -frisur:
+
+Augenfarbe, Brille:
+
+Sprache, gesprochene Worte:
+
+Weitere Details:
+
+Körpermerkmal, Körperteil, Position und
+Beschreibung:
 
 Erledigungsdatum und -grund:
 
 Ermittlungsort und -datum:
 
-d) Hauptentität Sache
+d. Hauptentität Sache
 Sach-Nummer (fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit:
 
 Original- und Aktiver Datenbesitzer:
 
-Mutierender, Mutationsdatum und -zeit: A
-
-M
-
-Weitere Details:
-
-Körpermerkmal, Körperteil, Position und M
-Beschreibung:
-
-M
-
-Sprache, gesprochene Worte:
-
-Verarbeitung:
-
-Sachencode, Verfalldatum:
-
-Anzahl, Sachbezeichnung:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Augenfarbe, Brille:
-
-A
-
-M
+Mutierender, Mutationsdatum und -zeit:
 
 26
 
-seco
+BFM
+
+BD
+
+OZD seco
 
 MJ
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 M
 
 M
 
 M
-
-A
-
-A
-
-A
-
-A
 
 M
 
@@ -4714,34 +4449,25 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Haarfarbe, -länge, -ton, -frisur:
+Signalementsart:
 
 Datenfeldnamen
 
-172.213.61
+Bundeskanzlei und eidgenössische Departemente
 
 FREPO SVA
 
 KIGA
 
-M
-
-M
-
-M
-
 A
 
 A
@@ -4764,11 +4490,11 @@ M
 
 M
 
-A
+M
 
-A
+M
 
-A
+M
 
 A
 
@@ -4842,41 +4568,46 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
-BFF
+BFM
 
 BD
 
-OZD
+OZD seco
+
+A
+A
+A
+
+M
+M
+
+M
+M
+M
+M
+M
+M
 
 A
 A
 
+Herkunft (Nation, Kanton):
+
+Marke, Typ, Identifikationsnummer, Nummer- M
+art:
 M
 
-M
+Anzahl, Sachbezeichnung:
 
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
+Gravur/Bezeichnung:
 
 Grösse, Kaliber, Material, Sachfarbe:
 
 Bargeld (Währung und Betrag):
 
-Beschreibung, Werk von, Sachwert,
-Foto:
+Beschreibung, Werk von, Sachwert, Foto:
 
 Steinanzahl, -art und -farbe:
 
@@ -4884,25 +4615,12 @@ Erledigungsdatum und -grund:
 
 Ermittlungsort und -datum:
 
-e) Hauptentität Spuren
-Spur-Nummer (fortlaufende Systemnummer):
+e. Hauptentität Spuren
+Spur-Nummer
+(fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit:
 
-Original- und Aktiver Datenbesitzer:
-
-Mutierender, Mutationsdatum und -zeit: A
-
-Verarbeitung:
-
-M
-
-A
-
-M
-
-Gravur/Bezeichnung:
-
 A
 
 A
@@ -4925,8 +4643,7 @@ A
 
 M
 
-Marke, Typ, Identifikationsnummer,
-Nummerart:
+Sachencode, Verfalldatum:
 
 A
 
@@ -4934,19 +4651,17 @@ M
 
 27
 
-seco
-
 MJ
+
+A
+
+A
 
 M
 
-A
+M
 
-A
-
-A
-
-A
+M
 
 M
 
@@ -4967,19 +4682,16 @@ M
 M
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Herkunft (Nation, Kanton):
+Verarbeitung:
 
 Datenfeldnamen
 
@@ -4989,12 +4701,6 @@ FREPO SVA
 
 KIGA
 
-M
-
-A
-
-A
-
 A
 
 A
@@ -5016,6 +4722,18 @@ M
 M
 
 M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
 
 A
 
@@ -5101,40 +4819,33 @@ Gemeinden
 
 172.213.61
 
-BFF
-
-BD
-
-OZD
-
 A
 A
-A
-
-A
-A
-A
-
 M
-
-Archivierung, Resultat, Sohlenreferenz, M
-AFIS (im AFIS vorhanden ja oder nein):
-
 M
-
 M
-
 M
-
+M
+M
+M
+M
 M
 
 A
-
 A
 
-A
+Mutierender, Mutationsdatum und -zeit:
 
-M
+Verarbeitung:
+
+Spurcode:
+
+Spurart, Anzahl:
+
+Sicherungsart und -ort:
+
+Archivierung, Resultat, Sohlenreferenz, AFIS
+(im AFIS vorhanden ja oder nein):
 
 Grösse, Kaliber:
 
@@ -5144,56 +4855,30 @@ Weitere Beschreibung:
 
 Erledigungsdatum und -grund:
 
-f) Hauptentität Täter- und
+f. Hauptentität Täter- und
 opferbezogene Fahrzeugangaben
-Fahrzeug-Nummer (fortlaufende
-Systemnummer):
+Fahrzeug-Nummer
+(fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit:
 
-Original- und Aktiver Datenbesitzer:
-
-Mutierender, Mutationsdatum und -zeit: A
-
-M
-
-Sicherungsart und -ort:
-
-Verarbeitung:
-
-Fahrzeugcode:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Spurart, Anzahl:
-
-A
-
-M
-
 28
 
-seco
+BFM
+
+BD
+
+OZD seco
 
 MJ
 
-M
+A
 
-M
+A
+
+A
+
+A
 
 A
 
@@ -5203,7 +4888,19 @@ A
 
 A
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -5218,41 +4915,40 @@ M
 M
 
 M
+
+M
+
+M
+
+A
+
+A
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Spurcode:
+Original- und Aktiver Datenbesitzer:
 
 Datenfeldnamen
 
-172.213.61
+Bundeskanzlei und eidgenössische Departemente
 
 FREPO SVA
 
 KIGA
 
+A
+
+A
+
 M
-
-M
-
-A
-
-A
-
-A
-
-A
 
 M
 
@@ -5334,17 +5030,25 @@ STAPO GEPO FREPO VA
 
 Gemeinden
 
-Bundeskanzlei und eidgenössische Departemente
+172.213.61
 
+A
+A
+M
+M
+M
+M
+M
+M
 M
 
-M
+Mutierender, Mutationsdatum und -zeit:
 
-M
+Verarbeitung:
 
-M
+Fahrzeugcode:
 
-M
+Fahrzeugart, Marke, Typ, Farbe:
 
 Kontrollschild:
 
@@ -5356,13 +5060,11 @@ Ermittlungsort und -datum:
 
 29
 
-BFF
+BFM
 
 BD
 
-OZD
-
-seco
+OZD seco
 
 MJ
 
@@ -5376,7 +5078,13 @@ A
 
 A
 
-M
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -5385,21 +5093,28 @@ M
 M
 
 M
+
+M
+
+M
+
+M
+
+A
+
+A
 
 Kantone
-BFA
-
-KAPO
-
 BJ
 
-BAP
+KAPO
 
 BA
 
 Bund
+BAP
 
-Fahrzeugart, Marke, Typ, Farbe:
+Original- und Aktiver Datenbesitzer:
 
 Datenfeldnamen
 
@@ -5418,6 +5133,30 @@ M
 M
 
 M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -5449,7 +5188,8 @@ Gemeinden
 
 172.213.61
 
+172.213.61
+
 30
 
-172.213.61
 Bundeskanzlei und eidgenössische Departemente
