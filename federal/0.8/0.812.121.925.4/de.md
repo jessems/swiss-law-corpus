@@ -1,0 +1,20 @@
+---
+jurisdiction: "CH"
+sr: "0.812.121.925.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/43/355_371_365"
+title: "Vereinbarung vom 12. April 1927 zwischen der Schweiz und China betreffend den Handel mit Betäubungsmitteln zwischen den beiden Ländern"
+lang: "de"
+version: "1927-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/355_371_365/19270412/de/xml/fedlex-data-admin-ch-eli-cc-43-355_371_365-19270412-de-xml-2.xml"
+format: "akn"
+---
+
+0.812.121.925.4
+
+<sup></sup>BS **12** 537
+
+Vereinbarung<br>zwischen der Schweiz und China betreffend den Handel mit Betäubungsmitteln zwischen den beiden Ländern
+
+(Notenaustausch vom 12. April 1927)
+
+Mit Notenaustausch vom 12. April 1927 ist zwischen der Schweiz und China eine Vereinbarung über den Handel mit Betäubungsmitteln zwischen den beiden Ländern getroffen worden. Der Gegenstand dieser Vereinbarung ist aus der hiernach abgedruckten chinesischen Note ersichtlich, die die Antwort auf die schweizerische Note darstellt.
