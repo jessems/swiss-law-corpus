@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 7 mai 2002)
+du 28 mai 1997 (Etat le 17 juin 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1;
@@ -133,7 +133,8 @@ Responsabilité et obligations des chambres de commerce
 1 Les organes, employés et mandataires des chambres de commerce sont soumis,
 
 selon l’art. 4, al. 3, de la loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures, aux prescriptions régissant la responsabilité pénale et financière et le secret de fonction des fonctionnaires fédéraux.
+extérieures, aux prescriptions régissant la responsabilité pénale et financière et le
+secret de fonction des fonctionnaires fédéraux.
 
 2
 
@@ -329,8 +330,8 @@ k.
 
 Accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie; Protocole B à l’accord19;
 
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001 (RO 2001 3376). Mise à jour selon
-le ch. III 1 de l'O du 15 juin 2001, en vigueur depuis le 1er mai 2002 (RO 2002 740).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2003 1594).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -404,7 +405,7 @@ produits agricoles; Annexe II à l’arrangement26;
 
 s.
 
-Accord du 8 décembre 1995 entre les Etats de l’AELE et la République de
+Accord du 7 décembre 1995 entre les Etats de l’AELE et la République de
 Lituanie; Protocole B à l’accord27;
 
 t.
@@ -425,19 +426,19 @@ Confédération suisse et le Royaume du Maroc relatif au commerce des produits a
 
 w.
 
-Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
-l’OLP agissant pour le compte de l’Autorité palestinienne; Protocole B à
+Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et l’OLP
+agissant pour le compte de l’Autorité palestinienne; Protocole B à
 l’accord31;
 
 RS 0.632.313.141
 FF 1996 I 788
 FF 1996 I 809
-FF 1997 II 154
-FF 1997 II 173
-FF 1997 II 182
-FF 1997 II 201
-FF 1997 II 203
-FF 1997 II 223
+RS 0.632.313.341
+RS 0.632.313.341
+RS 0.632.314.871.2
+RS 0.632.314.871.2
+RS 0.632.315.162
+RS 0.632.315.162
 FF 1998 814
 FF 1998 831
 FF 1999 1144
@@ -462,7 +463,8 @@ z.
 Accord agricole du 27 novembre 2000 entre la Confédération suisse et les
 Etats-Unis du Mexique; Annexe III à l’accord34;
 
-aa. Accord du 21 juin 2001 entre les Etats de l’AELE et la République de Croatie; Annexe III à l’accord35;
+aa. Accord du 21 juin 2001 entre les Etats de l’AELE et la République de
+Croatie; Annexe III à l’accord35;
 ab. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
 Confédération suisse et la République de Croatie relatif au commerce des
 produits agricoles; Annexe III à l’arrangement36;
@@ -470,10 +472,14 @@ ac. Accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de Jordanie
 ad. Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la
 Confédération suisse et le Royaume de Jordanie relatif au commerce des
 produits agricoles; Annexe III à l’arrangement38;
-ae. Accord du 19 juin 2000 entre les Etats de l’AELE et la République de Macédoine39; Protocole B à l’accord;
+ae. Accord du 19 juin 2000 entre les Etats de l’AELE et la République de
+Macédoine39; Protocole B à l’accord;
 af. Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la
 Confédération suisse et la République de Macédoine relatif au commerce des
-produits agricoles40; Annexe III à l’arrangement.
+produits agricoles40; Annexe III à l’arrangement;
+ag. Accord du 26 juin 2002 entre les Etats de l’AELE et la République de Singapour; Annexe I à l’accord41;
+ah. Accord agricole du 26 juin 2002 entre Confédération suisse et la République
+de Singapour; Annexe I à l’accord42;
 
 32
 33
@@ -484,16 +490,20 @@ produits agricoles40; Annexe III à l’arrangement.
 38
 39
 40
+41
+42
 
 FF 1999 1182
 FF 2001 1767
 FF 2001 1831
-FF 2002 1303
-FF 2002 1303
-FF 2002 1232
-FF 2002 1232
+RS 0.632.312.911
+RS 0.632.312.911
+FF 2002 1241
+FF 2002 1277
 FF 2001 926
 FF 2001 960
+FF 2002 6251
+FF 2002 6321
 
 7
 
