@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 28. Dezember 2000)
+vom 12. November 1997 (Stand am 27. November 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -57,9 +57,8 @@ Art. 4
 
 Vollzugsbehörden
 
-1
+1 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung mit Ausnahme der
 
-Die Eidgenössische Zollverwaltung vollzieht diese Verordnung mit Ausnahme der
 Bestimmungen über die Verteilung des Abgabeertrages. Sie zieht die Kantone zur
 
 AS 1997 2972
@@ -73,15 +72,14 @@ SR 814.01
 Schutz des ökologischen Gleichgewichts
 
 Unterstützung des Vollzugs bei, soweit nicht der Bund von der Abgabepflicht betroffen ist. Die Kantone überprüfen insbesondere die VOC-Bilanzen (Art. 10).
-2
+2 Das Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) vollzieht die Be-
 
-Das Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) vollzieht die Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der
+stimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der
 Abgabe auf die Luftqualität und veröffentlicht die Ergebnisse regelmässig. Die Eidgenössische Zollverwaltung stellt dem Bundesamt die dafür benötigten Unterlagen
 zur Verfügung, insbesondere die VOC-Bilanzen.
+3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-3
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement
+tion (UVEK) erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement
 (EFD) Vorschriften über die Abgeltung der Kantone für die Unterstützung des Vollzugs.
 Art. 5
 
@@ -91,25 +89,22 @@ Fachkommission für die VOC-Lenkungsabgabe
 
 cher der Bund, die Kantone und die interessierten Kreise vertreten sind. Sie besteht
 aus höchstens zwölf Mitgliedern.2
-2
+2 Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsab-
 
-Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsabgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug von
+gabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug von
 Artikel 9.
-3
-
-Das UVEK regelt Organisation und Aufgaben der Fachkommission.
+3 Das UVEK regelt Organisation und Aufgaben der Fachkommission.
 
 Art. 6
 
 Kontrollen
 
-1
+1 Die Vollzugsbehörden können unangemeldet Kontrollen durchführen, insbeson-
 
-Die Vollzugsbehörden können unangemeldet Kontrollen durchführen, insbesondere bei Abgabepflichtigen sowie bei Personen, die eine VOC-Bilanz erstellen müssen oder die einen Rückerstattungsantrag stellen.
+dere bei Abgabepflichtigen sowie bei Personen, die eine VOC-Bilanz erstellen müssen oder die einen Rückerstattungsantrag stellen.
+2 Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu erteilen und Unter-
 
-2
-
-Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu erteilen und Unterlagen vorzulegen, die für den Vollzug dieser Verordnung erforderlich sind.
+lagen vorzulegen, die für den Vollzug dieser Verordnung erforderlich sind.
 
 3. Abschnitt:3 Abgabesatz
 Art. 7
@@ -142,11 +137,11 @@ Lenkungsabgabe auf flüchtige organische Verbindungen
 
 4. Abschnitt: Abgabebefreiung und VOC-Bilanz
 Art. 8
-1
 
 Abgabebefreiung bei geringen Mengen
 
-VOC in folgenden Gemischen und Gegenständen sind von der Abgabe befreit:
+1 VOC in folgenden Gemischen und Gegenständen sind von der Abgabe befreit:
+
 a.
 
 Gemische und Gegenstände, in denen der VOC-Anteil höchstens 3 Prozent
@@ -156,25 +151,21 @@ b.
 
 Im Inland hergestellte Gemische und Gegenstände, die nicht auf der Produkte-Positivliste aufgeführt sind.
 
-2
+2 Werden Gemische und Gegenstände nach Absatz 1 Buchstabe a eingeführt, so wird
 
-Werden Gemische und Gegenstände nach Absatz 1 Buchstabe a eingeführt, so wird
 die Abgabe nicht erhoben.
+3 Werden Gemische und Gegenstände nach Absatz 1 Buchstaben a und b im Inland
 
-3
-
-Werden Gemische und Gegenstände nach Absatz 1 Buchstaben a und b im Inland
 hergestellt, so werden die darin enthaltenen VOC auf Antrag der Hersteller und Herstellerinnen von der Abgabe befreit.
 Art. 9
 
 Abgabebefreiung bei Massnahmen zur Verminderung
 der Emissionen
 
-1
-
-VOC, die in stationären Anlagen nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32
+1 VOC, die in stationären Anlagen nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32
 der Luftreinhalte-Verordnung vom 16. Dezember 19854 (LRV) verwendet werden,
 sind von der Abgabe befreit:
+
 a.
 
 bis zum 31. Dezember 2003, wenn die Menge der jährlichen VOC-Emissionen dieser Anlagen durch Massnahmen um mindestens 30 Prozent unter die
@@ -185,28 +176,21 @@ b.
 bis zum 31. Dezember 2008, wenn die Menge der jährlichen VOC-Emissionen dieser Anlagen durch Massnahmen um mindestens 50 Prozent unter
 die Menge VOC gesenkt wurde, die bei Einhaltung der vorsorglichen Emissionsbegrenzung nach den Artikeln 3 und 4 LRV und bei gleicher Produktion jährlich maximal emittiert werden dürfte.
 
-2
+2 VOC werden nur von der Abgabe befreit, wenn die Emissionen nach den Anforde-
 
-VOC werden nur von der Abgabe befreit, wenn die Emissionen nach den Anforderungen von Artikel 6 LRV erfasst und abgeleitet werden.
+rungen von Artikel 6 LRV erfasst und abgeleitet werden.
 Art. 10
 
 VOC-Bilanz
 
-1
+1 Wer eine Abgabebefreiung im Sinne von Artikel 35a Absatz 3 Buchstabe c oder
 
-Wer eine Abgabebefreiung im Sinne von Artikel 35a Absatz 3 Buchstabe c oder
 Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten
 VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOCBilanz erstellen.5
-
-2
-
-Die VOC-Bilanz enthält:
-a.
 
 4
 5
 
-Eingänge, Lagerbestand, Ausgänge;
 SR 814.318.142.1
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
@@ -214,9 +198,13 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 814.018
 
-3
-
 Schutz des ökologischen Gleichgewichts
+
+2 Die VOC-Bilanz enthält:
+
+a.
+
+Eingänge, Lagerbestand, Ausgänge;
 
 b.
 
@@ -235,15 +223,10 @@ e.
 
 Restemissionen.
 
-Die Oberzolldirektion kann weitere Angaben verlangen.
+3 Die Oberzolldirektion kann weitere Angaben verlangen.
+4 Die VOC-Bilanz ist auf einem amtlichen Formular zu erstellen. Die Oberzolldirektion kann andere Formen zulassen.
+5 Ist der Aufwand für die Erstellung der VOC-Bilanzen unverhältnismässig hoch, so
 
-4
-
-Die VOC-Bilanz ist auf einem amtlichen Formular zu erstellen. Die Oberzolldirektion kann andere Formen zulassen.
-
-5
-
-Ist der Aufwand für die Erstellung der VOC-Bilanzen unverhältnismässig hoch, so
 kann die Oberzolldirektion Ausnahmen von den Absätzen 1 und 2 gewähren.
 
 5. Abschnitt: Abgabeerhebung im Inland
@@ -271,22 +254,14 @@ Art. 13
 
 Abgabedeklaration
 
-1
+1 Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwen-
 
-Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwenden, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum
+den, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum
 Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der
 Oberzolldirektion eine Abgabedeklaration bis zum 15. Tag des Monats einreichen,
 der auf die Entstehung der Abgabeforderung folgt.6
-
-2
-
-Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs
+2 Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs
 Monaten nach Abschluss des Geschäftsjahres einreichen.
-
-3
-
-Die Deklaration enthält Angaben über Art und Menge der in Verkehr gebrachten
-oder verwendeten VOC. Sie erfolgt auf einem amtlichen Formular. Die Oberzolldirektion kann andere Formen zulassen.
 
 6
 
@@ -298,16 +273,14 @@ Lenkungsabgabe auf flüchtige organische Verbindungen
 
 814.018
 
-4
+3 Die Deklaration enthält Angaben über Art und Menge der in Verkehr gebrachten
+oder verwendeten VOC. Sie erfolgt auf einem amtlichen Formular. Die Oberzolldirektion kann andere Formen zulassen.
+4 Die Deklaration dient als Grundlage für die Festsetzung der Abgabe. Eine amtliche
 
-Die Deklaration dient als Grundlage für die Festsetzung der Abgabe. Eine amtliche
 Prüfung bleibt vorbehalten.
+5 Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf
 
-5
-
-Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf
 der geschuldeten Abgabe einen Verzugszins bezahlen.7
-
 Art. 14
 
 Abgabeberechnung
@@ -318,17 +291,9 @@ Art. 15
 
 Abgabeveranlagung und Zahlungsfrist
 
-1
-
-Die Oberzolldirektion setzt den Abgabebetrag mit Verfügung fest.
-
-2
-
-Die Zahlungsfrist beträgt 30 Tage.
-
-3
-
-Bei verspäteter Zahlung ist ein Verzugszins geschuldet.
+1 Die Oberzolldirektion setzt den Abgabebetrag mit Verfügung fest.
+2 Die Zahlungsfrist beträgt 30 Tage.
+3 Bei verspäteter Zahlung ist ein Verzugszins geschuldet.
 
 Art. 16
 
@@ -340,16 +305,11 @@ Art. 17
 
 Verjährung der Abgabeforderung
 
-1
+1 Die Abgabeforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
 
-Die Abgabeforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
 sie entstanden ist.
+2 Die Verjährung wird unterbrochen:
 
-2
-
-3
-
-Die Verjährung wird unterbrochen:
 a.
 
 wenn die abgabepflichtige Person die Abgabeforderung anerkennt;
@@ -358,21 +318,8 @@ b.
 
 durch jede Amtshandlung, mit der die Abgabeforderung bei der abgabepflichtigen Person geltend gemacht wird.
 
-Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
-
-4
-
-Die Abgabeforderung verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.
-
-6. Abschnitt: Abgaberückerstattung
-Art. 18
-
-Voraussetzungen der Rückerstattung
-
-1
-
-Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass sie
-VOC so verwendet haben, dass diese von der Abgabe befreit sind.
+3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
+4 Die Abgabeforderung verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.
 
 7
 
@@ -384,53 +331,44 @@ Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 Schutz des ökologischen Gleichgewichts
 
-2
+6. Abschnitt: Abgaberückerstattung
+Art. 18
 
-Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen
+Voraussetzungen der Rückerstattung
+
+1 Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass sie
+
+VOC so verwendet haben, dass diese von der Abgabe befreit sind.
+2 Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen
+
 Unterlagen während fünf Jahren seit Einreichung des Rückerstattungsantrages aufbewahren.
-
-3
-
-Beträgt der Rückerstattungsanspruch weniger als 3000 Franken, so wird er nicht
+3 Beträgt der Rückerstattungsanspruch weniger als 3000 Franken, so wird er nicht
 ausbezahlt. Ausgenommen sind Rückerstattungsbeträge von mindestens 300 Franken für die Ausfuhr von VOC.
+4 Die Rückerstattungsbeträge werden nach demjenigen Abgabesatz berechnet, mit
 
-4
-
-Die Rückerstattungsbeträge werden nach demjenigen Abgabesatz berechnet, mit
 dem die VOC belastet worden sind. Die Berechtigten müssen diesen Abgabesatz
 nachweisen.
+5 Rückerstattungsanträge können, soweit sie nicht die Ausfuhr betreffen, nur nach
 
-5
-
-Rückerstattungsanträge können, soweit sie nicht die Ausfuhr betreffen, nur nach
 Abschluss des Geschäftsjahres gestellt werden.
-
 Art. 19
 
 Verwirkung von Rückerstattungsansprüchen
 
-1
+1 Rückerstattungsansprüche, soweit sie nicht die Ausfuhr betreffen, verwirken, wenn
 
-Rückerstattungsansprüche, soweit sie nicht die Ausfuhr betreffen, verwirken, wenn
 die entsprechenden Anträge nicht innerhalb von sechs Monaten nach Abschluss des
 Geschäftsjahres gestellt werden.
+2 Rückerstattungsansprüche erlöschen in jedem Fall zwei Jahre nach Eintritt des
 
-2
-
-Rückerstattungsansprüche erlöschen in jedem Fall zwei Jahre nach Eintritt des
 Rückerstattungsgrundes.
 Art. 20
 
 Antrag auf Rückerstattung
 
-1
+1 Für die Rückerstattung der Abgabe ist ein Antrag auf amtlichem Formular zu stel-
 
-Für die Rückerstattung der Abgabe ist ein Antrag auf amtlichem Formular zu stellen und einzureichen bei:
-
-2
-
-6
-
+len und einzureichen bei:
 a.
 
 den kantonalen Behörden;
@@ -439,10 +377,14 @@ b.
 
 der Oberzolldirektion für ausgeführte VOC.
 
-Der Antrag für ausgeführte VOC muss enthalten:
+2 Der Antrag für ausgeführte VOC muss enthalten:
+
+6
+
 a.
 
-die auf den Ausfuhrdokumenten deklarierte Menge VOC, die während höchstens zwölf Monaten ausgeführt worden ist;
+die auf den Ausfuhrdokumenten deklarierte Menge VOC, die während
+höchstens zwölf Monaten ausgeführt worden ist;
 
 b.
 
@@ -496,22 +438,17 @@ Art. 22
 
 Abrechnung
 
-1
+1 Wer eine Bewilligung nach Artikel 21 hat, muss die VOC-Bilanz spätestens sechs
 
-Wer eine Bewilligung nach Artikel 21 hat, muss die VOC-Bilanz spätestens sechs
 Monate nach Abschluss des Geschäftsjahres der kantonalen Behörde einreichen.
-2
+2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
 
-Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
 muss die Abgabe nachbezahlt werden.
+3 Wer die VOC-Bilanz nicht vollständig oder fristgerecht einreicht, muss für alle
 
-3
-
-Wer die VOC-Bilanz nicht vollständig oder fristgerecht einreicht, muss für alle
 vorläufig von der Abgabe befreiten VOC die Abgabe samt Verzugszins nachzahlen.
-4
+4 Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 
-Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.11
 
 8
@@ -532,20 +469,18 @@ Schutz des ökologischen Gleichgewichts
 
 8. Abschnitt: Verteilung des Abgabeertrages
 Art. 23
-1
-
-Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
+1 Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
 über die Krankenversicherung12 verteilen im Auftrag und unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Sie werden für ihren Aufwand entschädigt. Die Verteilung eines Jahresertrags im Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen erfolgt jeweils im Folgejahr. Die Erträge der Jahre
 2000 und 2001 werden zusammen im Jahr 2002 verteilt.13
-2
-Die Versicherer richten den Auszahlungsbetrag bis spätestens am 31. Dezember
+2 Die Versicherer richten den Auszahlungsbetrag bis spätestens am 31. Dezember
+
 des Auszahlungsjahres aus und informieren die Empfänger und Empfängerinnen
 über den vergüteten Betrag. Die Verteilung des Abgabeertrags erfolgt gleichmässig
 an alle am 1. Januar des Auszahlungsjahres Versicherte, die der obligatorischen
 Krankenversicherungspflicht unterstanden und Wohnsitz in der Schweiz hatten.
-3
+3 Die Versicherer informieren das Bundesamt bis zum 30. März des Auszahlungs-
 
-Die Versicherer informieren das Bundesamt bis zum 30. März des Auszahlungsjahres über die Anzahl der Empfänger und Empfängerinnen.
+jahres über die Anzahl der Empfänger und Empfängerinnen.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -557,13 +492,8 @@ Art. 25
 
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
-1
-
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-2
-
-Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.14
+1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.14
 
 12
 13
@@ -586,10 +516,34 @@ Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
 Zolltarif-Nr.16
 
-Stoff(e) / Stoffgruppe(n)
-
 2914.1100
 2707.5090
+2707.1090 + 2902.2090
+ex 2909.1999
+ex 2909.1999
+2711.1390 + ex 2901.1019
+2905.1300
+ex 2905.1490
+ex 2909.4390
+ex 2909.4390
+ex 2915.3990
+ex 2909.4999
+ex 2909.4999
+ex 2909.4999
+2915.3300
+ex 2932.2900
+2902.7090
+2902.1190
+ex 2902.9099 + ex 3805.9000
+2903.1200
+ex 2909.1999
+2909.1100
+
+15
+16
+*
+
+Stoff(e) / Stoffgruppe(n)
 
 Aceton
 Aromatische KW-Gemische
@@ -619,38 +573,9 @@ Cumol (Isopropylbenzol)
 Cyclohexan
 p-Cymol
 Dichlormethan (Methylenchlorid)
-
-2707.1090 + 2902.2090
-ex 2909.1999
-ex 2909.1999
-2711.1390 + ex 2901.1019
-2905.1300
-ex 2905.1490
-ex 2909.4390
-ex 2909.4390
-ex 2915.3990
-ex 2909.4999
-ex 2909.4999
-ex 2909.4999
-2915.3300
-ex 2932.2900
-2902.7090
-2902.1190
-ex 2902.9099 + ex 3805.9000
-2903.1200
-ex 2909.1999
-2909.1100
-ex 2909.1999
-
-15
-16
-*
-
 1,2-Diethoxyethan (Ethylenglykoldiethylether,
 Diethylglykol)
 Diethylether
-Diisopropylether
-(2-Isopropoxypropan)
 
 CAS-Nummer
 
@@ -676,9 +601,9 @@ diverse
 75-09-2
 629-14-1
 60-29-7
-108-20-3
 
-Fassung gemäss Ziff. II der V vom 4. Dez. 2000 (AS 2000 3049).
+Vom Bundesamt für Umwelt, Wald und Landschaft gemäss internationaler Nomenklatur
+des Weltzollrates angepasste Fassung, in Kraft seit 1. Jan. 2002 (AS 2001 2834).
 SR 632.10 Anhang
 Fraktionen bis 240°C
 
@@ -686,11 +611,22 @@ Fraktionen bis 240°C
 
 814.018
 
-Zolltarif-Nr.
+Schutz des ökologischen Gleichgewichts
+
+Zolltarif-Nr.16
+
+Stoff(e) / Stoffgruppe(n)
+
+ex 2909.1999
+
+Diisopropylether
+(2-Isopropoxypropan)
+1,2-Dimethoxyethan
+(Ethylenglykoldimethylether, Dimethylglykol)
 
 ex 2909.1999
 ex 2909.1999
-ex 2932.9990
+ex 2932.9980
 ex 2909.1999
 2915.2100
 2915.2400
@@ -706,7 +642,7 @@ ex 2901.1099
 ex 2905.1990
 2915.3400
 ex 2915.3990
-ex 2902.1999 + ex 3805.9000
+ex 2902.1999 + ex 3301.9090
 ex 2902.1999 + ex 3805.9000
 ex 2902.1999 + ex 3805.9000
 2905.1190
@@ -720,16 +656,9 @@ ex 2902.1999
 2914.1200
 ex 2915.1300
 ex 2901.1099
-2914.1300
 
 10
 
-Schutz des ökologischen Gleichgewichts
-
-Stoff(e) / Stoffgruppe(n)
-
-1,2-Dimethoxyethan
-(Ethylenglykoldimethylether, Dimethylglykol)
 Dimethylether
 1,4-Dioxan (Diethylendioxid)
 Di-n-propylether (Propylether)
@@ -748,7 +677,8 @@ Hexan
 Hexan-1-ol
 Isobutylacetat
 Isopropylacetat
-D-Limonen ((R)-p-Mentha-1,8-dien, Orangenterpen)
+D-Limonen ((R)-p-Mentha-1,8-dien,
+Orangenterpen)
 DL-Limonen ((RS)-p-Mentha-1,8-dien,
 Dipenten)
 L-Limonen ((S)-p-Mentha-1,8-dien)
@@ -766,11 +696,10 @@ Methylcyclohexan
 Methylethylketon (2-Butanon, MEK)
 Methylformiat
 2-Methylpentan (i-Hexan)
-4-Methylpentan-2-on
-(Methylisobutylketon, MIBK)
 
 CAS-Nummer
 
+108-20-3
 110-71-4
 115-10-6
 123-91-1
@@ -803,12 +732,12 @@ CAS-Nummer
 78-93-3
 107-31-3
 107-83-5
-108-10-1
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
-Zolltarif-Nr.
+Zolltarif-Nr.16
 
+2914.1300
 2711.1390 + ex 2901.1019
 ex 2905.1490
 ex 2933.7900
@@ -816,8 +745,8 @@ ex 2901.1099
 ex 2905.1590
 ex 2905.1590
 ex 2905.1590
-2710.0021
-2710.0023
+2710.1191
+2710.1991
 2711.1290 + ex 2711.2990
 ex 2905.1290
 ex 2905.1290
@@ -829,7 +758,7 @@ ex 2915.3990
 2707.2090 + 2902.3090
 2903.2200
 ex 2902.9099
-2710.0022
+2710.1192
 2902.4190
 2902.4290
 2902.4390
@@ -839,8 +768,17 @@ ex 2902.9099
 
 Stoff(e) / Stoffgruppe(n)
 
+814.018
+
+CAS-Nummer
+
+4-Methylpentan-2-on
+(Methylisobutylketon, MIBK)
 2-Methylpropan (Isobutan)
 2-Methylpropan-1-ol (Isobutanol)
+
+108-10-1
+
 N-Methyl-2-pyrrolidon
 (1-Methyl-2-pyrrolidinon)
 n-Pentan
@@ -866,6 +804,9 @@ Toluol
 Trichlorethen
 Trimethylbenzole
 (1,2,3-, 1,2,4- und 1,3,5-Trimethylbenzol)
+
+872-50-4
+
 White Spirits (hauptsächlich
 nichtaromatische KW-Gemische)*
 o-Xylol
@@ -873,13 +814,9 @@ m-Xylol
 p-Xylol
 Xylole (Isomerengemische)
 
-814.018
-
-CAS-Nummer
-
 75-28-5
 78-83-1
-872-50-4
+
 109-66-0
 71-41-0
 6032-29-7
@@ -968,8 +905,8 @@ ex 2208.
 9010
 2710.
 
-0026
-0029
+1994
+1999
 2711
 1990
 3201.
@@ -983,13 +920,14 @@ ex 2208.
 
 0010
 0090
+
 17
 18
 
 12
 
-Bereinigt gemäss Ziff. II der V vom 14. Dez. 1998 (AS 1999 604), 6. Dez. 1999 (AS
-1999 3543) und 4. Dez. 2000 (AS 2000 3049).
+Vom Bundesamt für Umwelt, Wald und Landschaft gemäss internationaler Nomenklatur
+des Weltzollrates angepasste Fassung, in Kraft seit 1. Jan. 2002 (AS 2001 2834).
 SR 632.10 Anhang
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
@@ -1031,7 +969,8 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
-Synthetische organische Farbstoffe, auch chemisch einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage synthetischer organischer Farbstoffe; synthetische organische Erzeugnisse
+Synthetische organische Farbstoffe, auch chemisch einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage
+synthetischer organischer Farbstoffe; synthetische organische Erzeugnisse
 der als fluoreszierende Aufheller oder als Luminophore verwendeten Art,
 auch chemisch einheitlich:
 – synthetische organische Farbstoffe und in Anmerkung 3 zu diesem
@@ -1056,9 +995,8 @@ dieser Farbstoffe
 Farbstoffe
 – – Pigmentfarbstoffe und Zubereitungen auf der Grundlage dieser
 Farbstoffe
-– – andere, einschliesslich der Mischungen von Farbstoffen aus mehreren
-der Nrn. 3204.11 bis 3204.19:
-– – – Erzeugnisse gemäss Listen im Teil 1b
+– – andere, einschliesslich der Mischungen von mindestens zwei Farbstoffen der Nrn. 3204.11 bis 3204.19:
+– – Erzeugnisse gemäss Listen im Teil 1b
 – – – andere
 – synthetische organische Erzeugnisse der als fluoreszierende Aufheller
 verwendeten Art
@@ -1067,8 +1005,10 @@ verwendeten Art
 – – andere
 Farblacke; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen
 auf der Grundlage dieser Farblacke
-Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205; anorganische Erzeugnisse der als Luminophore verwendeten Art, auch chemisch
-einheitlich:
+Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte
+Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205;
+anorganische Erzeugnisse der als Luminophore verwendeten Art, auch
+chemisch einheitlich:
 – Pigmente und Zubereitungen auf der Grundlage von Titandioxid:
 – – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz
 berechnet
@@ -1082,6 +1022,7 @@ Cadmiumverbindungen
 – – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage
 von Zinksulfid
 – – Pigmente und Zubereitungen auf der Grundlage von
+Hexacyanoferraten (Ferrocyanid oder Ferricyanid)
 
 13
 
@@ -1128,7 +1069,6 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
-Hexacyanoferraten (Ferrocyanid oder Ferricyanid)
 – – andere
 – anorganische Erzeugnisse der als Luminophore verwendeten Art
 Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete Farben,
@@ -1165,7 +1105,8 @@ Farben für Kunstmaler, für den Unterricht, für die Plakatmalerei, für Farbt�
 Töpfchen, Fläschchen, Näpfchen oder ähnlichen Aufmachungen:
 – Farben in Zusammenstellungen
 – andere
-Glaserkitt, Harzzement und andere Kitte; Spachtelmassen für Malerarbeiten; nicht feuerfeste Verputzmassen in der für Maurerarbeiten verwendeten Art:
+Glaserkitt, Harzzement und andere Kitte; Spachtelmassen für Malerarbeiten; nicht feuerfeste Verputzmassen in der für Maurerarbeiten
+verwendeten Art:
 – Glaserkitte, Harzzemente und andere Kitte; Spachtelmassen für
 Malerarbeiten
 – andere
@@ -1211,21 +1152,29 @@ Zolltarif-Nr.
 4100
 4900
 9010
+9090
 
 814.018
 
 Produkt(e) / Produktegruppe(n)
 
-Etherische Öle (auch terpenfrei gemacht), einschliesslich fester (konkreter) oder absoluter; Resinoide; Extraktions-Oleoresine; Konzentrate etherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle; destillierte
-aromatische Wässer und wässerige Lösungen etherischer Öle:
+Etherische Öle (auch terpenfrei gemacht), einschliesslich fester
+(konkreter) oder absoluter; Resinoide; Extraktions-Oleoresine;
+Konzentrate etherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder
+ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle;
+destillierte aromatische Wässer und wässerige Lösungen etherischer Öle:
 – andere
 – – andere
-Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholischer Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, der
-als Industrierohstoffe verwendeten Art; andere Zubereitungen auf der
-Grundlage von Riechstoffen, der zum Herstellen von Getränken verwendeten Art:
+Mischungen von Riechstoffen und Mischungen (einschliesslich
+alkoholischer Lösungen) auf der Grundlage eines oder mehrerer dieser
+Stoffe, der als Industrierohstoffe verwendeten Art; andere Zubereitungen
+auf der Grundlage von Riechstoffen, der zum Herstellen von Getränken
+verwendeten Art:
 – andere
 Parfüm und Toilettenwasser
-Schönheitsmittel, Schminken und Hautpflegemittel, zubereitet, ausgenommen Arzneiwaren, einschliesslich Sonnenschutz- oder Bräunungsmittel; Zubereitungen für die Hand- oder Fusspflege:
+Schönheitsmittel, Schminken und Hautpflegemittel, zubereitet,
+ausgenommen Arzneiwaren, einschliesslich Sonnenschutz- oder
+Bräunungsmittel; Zubereitungen für die Hand- oder Fusspflege:
 – Schminken für die Lippen
 – Schminken für die Augen
 – Zubereitungen für die Hand- oder Fusspflege
@@ -1244,7 +1193,12 @@ und -cremen für künstliche Gebisse; Garne zur Reinigung der Zahnzwischenräume
 – andere:
 – – Haftmittel für Zahnprothesen
 – – andere
-Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren, Körperdesodorierungsmittel, zubereitete Badezusätze, Enthaarungsmittel, andere zubereitete Riechstoffe oder Körperpflegemittel und andere kosmetische Zubereitungen, anderweit weder genannt noch inbegriffen; zubereitete Raumdesodorierungsmittel, auch nicht parfümiert, auch mit desinfizierenden Eigenschaften:
+Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren,
+Körperdesodorierungsmittel, zubereitete Badezusätze, Enthaarungsmittel,
+andere zubereitete Riechstoffe oder Körperpflegemittel und andere
+kosmetische Zubereitungen, anderweit weder genannt noch inbegriffen;
+zubereitete Raumdesodorierungsmittel, auch nicht parfümiert, auch mit
+desinfizierenden Eigenschaften:
 – Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren
 – Körperdesodorierungsmittel und Antitranspirationsmittel
 – parfümierte Salze und andere zubereitete Badezusätze
@@ -1255,6 +1209,7 @@ Abbrennen
 – – andere
 – andere:
 – – Lösungen für Kontaktlinsen oder künstliche Augen
+– – andere
 
 15
 
@@ -1264,42 +1219,19 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
-9090
-ex 3402.
-
-1110
-1190
-1210
-1290
-1310
-1390
-1900
-2000
-9000
-3403.
-
-1100
-1900
-9100
-9900
-3405.
-
-1000
-2000
-3000
-4000
-9000
-3506.
-
-1000
-
-16
-
 Produkt(e) / Produktegruppe(n)
 
-– – andere
+ex 3401.
+
+Seifen; als Seife verwendbare organische grenzflächenaktive Erzeugnisse
+und Zubereitungen, in Stangen, Blöcken, geformten Stücken oder
+Figuren, auch Seife enthaltend; Papier, Watte, Filze, und Vliesstoffe, mit
+Seife oder Reinigungsmitteln imprägniert, bestrichen oder überzogen:
+– organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum
+Waschen der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend
 Organische grenzflächenaktive Stoffe (ausgenommen Seifen); Organische
-grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel)
+grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive
+Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel)
 und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen
 solche der Nr. 3401; ausgenommen gebrauchsfertiger Textilwaschmittel
 der Tarifnummer 3402.2000/9000.
@@ -1335,19 +1267,48 @@ Schuhwichsen und Schuhcremen, Möbel- oder Fussbodenwachse, Poliermittel für Ka
 Zellkunststoff oder Zellkautschuk, mit diesen Zubereitungen imprägniert,
 bestrichen oder überzogen), ausgenommen Wachse der Nr. 3404:
 – Wichsen, Cremen und ähnliche Zubereitungen für Schuhe oder Leder
-– Wachse und ähnliche Zubereitungen für Holzmöbel, Parkette und andere Holzwaren
+– Wachse und ähnliche Zubereitungen für Holzmöbel, Parkette und
+andere Holzwaren
 – Poliermittel und ähnliche Zubereitungen für Karosserien, andere als
 Poliermittel für Metalle
 – Scheuerpasten, Scheuerpulver und andere zubereitete Scheuermittel
 – andere
-Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen;
-Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff
-aufgemacht:
-– Erzeugnisse aller Art zur Verwendung als Klebstoff, in
+
+3000
+ex 3402.
+
+1110
+1190
+1210
+1290
+1310
+1390
+1900
+2000
+9000
+3403.
+
+1100
+1900
+9100
+9900
+3405.
+
+1000
+2000
+3000
+4000
+9000
+
+16
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 Zolltarif-Nr.
+
+3506.
+
+1000
 
 9110
 9120
@@ -1377,14 +1338,15 @@ Zolltarif-Nr.
 3809.
 
 1010
-1090
-9100
-9200
 
 814.018
 
 Produkt(e) / Produktegruppe(n)
 
+Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen;
+Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff
+aufgemacht:
+– Erzeugnisse aller Art zur Verwendung als Klebstoff, in
 Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als
 1 kg, als Klebstoff aufgemacht
 – andere:
@@ -1403,7 +1365,8 @@ Aufmachungen für den Einzelverkauf:
 – Emulsionen zur Erzeugung lichtempfindlicher Oberflächen
 – andere
 Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl und
-andere terpenhaltige Öle aus der Destillation oder einer anderen Behandlung der Nadelhölzer; Dipenten, roh; Sulfitterpentinöl und anderes
+andere terpenhaltige Öle aus der Destillation oder einer anderen
+Behandlung der Nadelhölzer; Dipenten, roh; Sulfitterpentinöl und anderes
 P-Cymol, roh; Pine-Öl, als Hauptbestandteil alpha-Terpineol enthaltend:
 – Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl
 – Pine-Öl
@@ -1411,7 +1374,8 @@ P-Cymol, roh; Pine-Öl, als Hauptbestandteil alpha-Terpineol enthaltend:
 Insekticide, Rodenticide, Fungicide, Herbicide, Keimhemmungsmittel und
 Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse,
 in Formen oder Aufmachungen für den Einzelverkauf oder in Form von
-Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden, Schwefelkerzen und Fliegenfänger:
+Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden,
+Schwefelkerzen und Fliegenfänger:
 – Insekticide:
 – – auf der Grundlage von Schwefel oder Kupferverbindungen
 – – andere
@@ -1425,15 +1389,13 @@ Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden, Schwefelkerzen un
 – – Erzeugnisse gemäss Listen im Teil 1b
 – – andere
 – andere
-Appretur- oder Ausrüstungsmittel, Beschleuniger zum Färben oder Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen (z.B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen Industrien verwendeten Art, anderweit weder genannt noch inbegriffen:
+Appretur- oder Ausrüstungsmittel, Beschleuniger zum Färben oder
+Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen
+(z. B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der
+Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen
+Industrien verwendeten Art, anderweit weder genannt noch inbegriffen:
 – auf der Grundlage von Stärke oder Stärkederivaten:
 – – zu Futterzwecken
-– – andere
-– andere:
-– – der in der Textilindustrie oder in ähnlichen Industrien verwendeten
-Art
-– – der in der Papierindustrie oder in ähnlichen Industrien verwendeten
-Art
 
 17
 
@@ -1443,17 +1405,18 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
+1090
+9100
+9200
 9300
 3810.
 
 1000
 9000
-
 3814.
 0090
 3817.
-1090
-2090
+0090
 3820. 0000
 3824.
 
@@ -1464,43 +1427,45 @@ Zolltarif-Nr.
 4000
 5000
 6000
-
 7100
 7900
 
 9011
 9019
-
-9021
-9029
+9091
+9098
 
 18
 
 Produkt(e) / Produktegruppe(n)
 
-– – der in der Lederindustrie oder in ähnlichen Industrien verwendeten Art
+– – andere
+– andere:
+– – der in der Textilindustrie oder in ähnlichen Industrien verwendeten
+Art
+– – der in der Papierindustrie oder in ähnlichen Industrien verwendeten
+Art
+– – der in der Lederindustrie oder in ähnlichen Industrien verwendeten
+Art
 Zubereitungen zum Abbeizen von Metallen; Flussmittel und andere Hilfsmittel zum Schweissen oder Löten von Metallen; Pasten und Pulver zum
-Schweissen oder Löten, aus Metall und anderen Stoffen bestehend; Zubereitungen der als Überzugs- oder Füllmasse für Schweisselektroden oder
-Schweissstäbe verwendeten Art:
+Schweissen oder Löten, aus Metall und anderen Stoffen bestehend;
+Zubereitungen der als Überzugs- oder Füllmasse für Schweisselektroden
+oder Schweissstäbe verwendeten Art:
 – Zubereitungen zum Abbeizen von Metallen; Pasten und Pulver zum
 Schweissen und Löten, aus Metall und anderen Stoffen bestehend
 – andere
-
 Zusammengesetzte organische Lösungs- und Verdünnungsmittel, anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von
 Farben oder Lacken:
 – andere
 Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen
 solche der Nrn. 2707 oder 2902:
-– Alkylbenzol-Gemische:
-– – andere
-– Alkylnaphthalin-Gemische:
-– – andere
+– andere
 Zubereitete Gefrierschutzmittel und zubereitete Flüssigkeiten zum
 Enteisen
-Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
+Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
+Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
 Industrien (einschliesslich Mischungen von Naturprodukten) anderweit
-weder genannt noch inbegriffen; Rückstände der chemischen Industrie
-oder verwandter Industrien, anderweit weder genannt noch inbegriffen:
+weder genannt noch inbegriffen:
 – zubereitete Bindemittel für Giessereiformen oder -kerne:
 – – zu Futterzwecken
 – – andere
@@ -1510,8 +1475,7 @@ Bindemitteln gemischt
 – zubereitete Additive für Zement, Mörtel oder Beton
 – Mörtel und Beton, nicht feuerfest
 – Sorbit, ausgenommen solches der Nr. 2905.44
-– Mischungen, die Perhalogenderivate der acyclischen Kohlenwasserstoffe
-mit mindestens 2 verschiedenen Halogenen enthalten:
+– Mischungen, die Perhalogenderivate der acyclischen Kohlenwasserstoffe mit mindestens 2 verschiedenen Halogenen enthalten:
 – – acyclische Kohlenwasserstoffe enthaltend, die nur mit Fluor und
 Chlor perhalogeniert sind
 – – andere
@@ -1520,20 +1484,26 @@ Chlor perhalogeniert sind
 Lebensmittel:
 – – – Erzeugnisse gemäss Listen im Teil 1b
 – – – andere
-– – Rückstände der chemischen Industrie oder verwandter Industrien,
-anderweit weder genannt noch inbegriffen; Gasreinigungsmasse,
-auch ausgebraucht; Ammoniakwasser:
-– – – zu Futterzwecken
-– – – andere; ausgenommen VOC-haltige Sonderabfälle
-(mit Begleitschein für Sonderabfälle)
 – – andere:
+– – – zu Futterzwecken
+– – – andere
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 Zolltarif-Nr.
 
-9091
-9099
+3825.
+
+1000
+2000
+3000
+4100
+4900
+5000
+6100
+6900
+9010
+9090
 3901.
 1000
 2000
@@ -1562,24 +1532,28 @@ Zolltarif-Nr.
 6100
 6900
 9000
-3905.
-1200
-1900
-2100
-2900
-3000
-9100
-9910
-9990
-3906.
-1000
 
 814.018
 
 Produkt(e) / Produktegruppe(n)
 
-– – – zu Futterzwecken
-– – – andere
+Rückstände der chemischen Industrie oder verwandter Industrien,
+anderweit weder genannt noch inbegriffen; Siedlungsmüll; Klärschlamm;
+andere in Anmerkung 6 zu diesem Kapitel erwähnten Abfälle
+(ausgenommen VOC-haltige Sonderabfälle [mit Begleitschein für Sonderabfälle]):
+– Siedlungsmüll
+– Klärschlamm
+– klinische Abfälle
+– Abfälle von organischen Lösungsmitteln:
+– – halogeniert
+– – andere
+– Abfälle von flüssigen Abbeizmitteln für Metalle, hydraulischen Flüssigkeiten, Bremsflüssigkeiten und Gefrierschutzflüssigkeiten
+– andere Abfälle der chemischen Industrie oder verwandter Industrien:
+– – vorwiegend organische Bestandteile enthaltend
+– – andere
+– andere:
+– – zu Futterzwecken
+– – andere
 Polymere des Ethylens, in Primärformen:
 – Polyethylen mit einer Dichte von weniger als 0,94
 – Polyethylen mit einer Dichte von 0,94 oder mehr
@@ -1603,8 +1577,8 @@ Polymere des Styrols, in Primärformen:
 – andere
 Polymere des Vinylchlorids oder anderer halogenierter Olefine,
 in Primärformen:
-– Polyvinylchlorid, nicht mit anderen Stoffen gemischt
-– anderes Polyvinylchlorid:
+– Poly(vinylchlorid), nicht mit anderen Stoffen gemischt
+– anderes Poly(vinylchlorid):
 – – nicht weichgemacht
 – – weichgemacht
 – Vinylchlorid-Vinylacetat-Copolymere
@@ -1614,24 +1588,6 @@ in Primärformen:
 – – Polytetrafluorethylen
 – – andere
 – andere
-Polymere des Vinylacetats oder anderer Vinylester, in Primärformen;
-andere Polymere des Vinyls, in Primärformen:
-– Polyvinylacetat:
-– – in wässeriger Dispersion
-– – andere
-– Copolymere des Vinylacetats:
-– – in wässeriger Dispersion
-– – andere
-– Polyvinylalkohol, auch nicht hydrolisierte Acetatgruppen
-enthaltend
-– andere:
-– – Copolymere
-– – andere:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-Acrylpolymere in Primärformen:
-– Polymethyl-Methacrylat
-– andere:
 
 19
 
@@ -1641,13 +1597,23 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
+3905.
+1200
+1900
+2100
+2900
+3000
+9100
+9910
+9990
+3906.
+1000
 9010
 9090
 3907.
 
 1010
 1090
-2000
 2010
 2090
 3010
@@ -1670,25 +1636,34 @@ Zolltarif-Nr.
 4090
 5000
 3910. 0000
-3911.
-
-1010
-1090
-9010
-9090
-3912.
-1100
-1200
-2000
-3110
 
 20
 
 Produkt(e) / Produktegruppe(n)
 
+Polymere des Vinylacetats oder anderer Vinylester, in Primärformen;
+andere Polymere des Vinyls, in Primärformen:
+– Poly(vinylacetat):
+– – in wässeriger Dispersion
+– – andere
+– Copolymere des Vinylacetats:
+– – in wässeriger Dispersion
+– – andere
+– Poly(vinylalkohol), auch nicht hydrolisierte Acetatgruppen
+enthaltend
+– andere:
+– – Copolymere
+– – andere:
+– – – Erzeugnisse gemäss Listen im Teil 1b
+– – – andere
+Acrylpolymere in Primärformen:
+– Poly(methyl-metacrylat)
+– andere:
 – – Erzeugnisse gemäss Listen im Teil 1b
 – – andere
-Polyacetale, andere Polyether und Epoxyharze, in Primärformen; Polycarbonate, Alkydharze, Allylpolyester und andere Polyester, in Primärformen:
+Polyacetale, andere Polyether und Epoxyharze, in Primärformen;
+Polycarbonate, Alkydharze, Allylpolyester und andere Polyester,
+in Primärformen:
 – Polyacetale:
 – – Erzeugnisse gemäss Listen im Teil 1b
 – – andere
@@ -1700,7 +1675,7 @@ Polyacetale, andere Polyether und Epoxyharze, in Primärformen; Polycarbonate, A
 – – andere
 – Polycarbonate
 – Alkydharze
-– Polyethylenterephthalat
+– Poly(ethylenterephthalat)
 – andere Polyester:
 – – ungesättigt
 – – andere:
@@ -1720,28 +1695,22 @@ Aminoharze, Phenolharze und Polyurethane, in Primärformen:
 – – andere
 – Polyurethane
 Silicone, in Primärformen
-Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide, Polysulfone und andere in Anmerkung 3 zu diesem Kapitel genannte Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen:
-– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und
-Polyterpene:
-– – in nicht wässerigen Medien dispergiert oder gelöst
-– – andere
-– andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-Cellulose und ihre chemischen Derivate, anderweit weder genannt noch
-inbegriffen, in Primärformen:
-– Celluloseacetate:
-– – nicht weichgemacht
-– – weichgemacht
-– Cellulosenitrate (einschliesslich Collodium)
-– Celluloseether:
-– – Carboxymethylcellulose und ihre Salze:
-– – – Erzeugnisse gemäss Listen im Teil 1b
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 Zolltarif-Nr.
 
+3911.
+
+1010
+1090
+9010
+9090
+3912.
+1100
+1200
+2000
+3110
 3190
 3910
 3990
@@ -1759,6 +1728,25 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
+Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide,
+Polysulfone und andere in Anmerkung 3 zu diesem Kapitel genannte
+Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen:
+– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und
+Polyterpene:
+– – in nicht wässerigen Medien dispergiert oder gelöst
+– – andere
+– andere:
+– – Erzeugnisse gemäss Listen im Teil 1b
+– – andere
+Cellulose und ihre chemischen Derivate, anderweit weder genannt noch
+inbegriffen, in Primärformen:
+– Celluloseacetate:
+– – nicht weichgemacht
+– – weichgemacht
+– Cellulosenitrate (einschliesslich Collodium)
+– Celluloseether:
+– – Carboxymethylcellulose und ihre Salze:
+– – – Erzeugnisse gemäss Listen im Teil 1b
 – – – andere
 – – andere:
 – – – Erzeugnisse gemäss Listen im Teil 1b
@@ -1767,7 +1755,7 @@ Produkt(e) / Produktegruppe(n)
 – – Erzeugnisse gemäss Listen im Teil 1 b
 – – andere
 Natürliche Polymere (z.B. Alginsäure) und modifizierte natürliche
-Polymere (z.B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk), anderweit weder genannt noch inbegriffen, in Primärformen:
+Polymere (z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk), anderweit weder genannt noch inbegriffen, in Primärformen:
 – Alginsäure, ihre Salze und Ester
 – andere:
 – – Erzeugnisse gemäss Listen im Teil 1b
