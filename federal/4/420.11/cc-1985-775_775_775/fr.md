@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordonnance du 10 juin 1985 relative à la loi sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20000801-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,27 +16,26 @@ relative à la loi sur la recherche
 420.11
 
 (Ordonnance sur la recherche)
-du 10 juin 1985 (Etat le 25 juillet 2000)
+du 10 juin 1985 (Etat le 5 octobre 2004)
 
 Le Conseil fédéral suisse,
-vu l'article 32 de la loi fédérale du 7 octobre 19831 sur la recherche (loi, LR),
+vu l’art. 32 de la loi fédérale du 7 octobre 19831 sur la recherche (loi, LR),
 arrête:
 
 Section 1
+
+Nouvelles institutions chargées d’encourager la recherche
+(art. 5, let. a, ch. 3, et art. 7, al. 2, LR)
+
 Art. 1
-
-Nouvelles institutions chargées d'encourager la recherche
-
-(art. 5, let. a, ch. 3, et art. 7, 2e al., LR)
 
 Reconnaissance
 
-Peuvent être reconnues comme nouvelles institutions chargées d'encourager la recherche, des institutions scientifiques
+Peuvent être reconnues comme nouvelles institutions chargées d’encourager la recherche, des institutions scientifiques
 a.
 
-Qui accomplissent, au sens des articles 7 et 9 de la loi, des tâches présentant
-un intérêt public appréciable et qui ne sont pas assumées par des institutions
-déjà reconnues, et
+Qui accomplissent, au sens des art. 7 et 9 de la loi, des tâches présentant un
+intérêt public appréciable et qui ne sont pas assumées par des institutions déjà reconnues, et
 
 b.
 
@@ -48,20 +47,22 @@ Demandes
 
 1 Les demandes de reconnaissance doivent être présentées au Département fédéral de
 
-l’intérieur qui consulte les institutions chargées d’encourager la recherche et demande ensuite l’avis du Conseil suisse de la science et de la technologie.2
+l’intérieur (DFI) qui consulte les institutions chargées d’encourager la recherche et
+demande ensuite l’avis du Conseil suisse de la science et de la technologie.2
 2 Chaque demande comprend les pièces suivantes:
 
 a.
 
-Une description des tâches au sens des articles 7 et 9 de la loi, que l'institution a accomplies jusqu'à présent ou se propose d'accomplir à l'avenir;
+Une description des tâches au sens des art. 7 et 9 de la loi, que l’institution a
+accomplies jusqu’à présent ou se propose d’accomplir à l’avenir;
 
 b.
 
-Un exposé des raisons pour lesquelles il n'est pas possible d'incorporer l'institution requérante dans une institution déjà reconnue;
+Un exposé des raisons pour lesquelles il n’est pas possible d’incorporer l’institution requérante dans une institution déjà reconnue;
 
 c.
 
-Un programme pluriannuel au sens de l'article 13;
+Un programme pluriannuel au sens de l’art. 13;
 
 d.
 
@@ -69,7 +70,7 @@ Les statuts et les règlements;
 
 e.
 
-Des rapports d'activité et des rapports comptables couvrant les cinq dernières
+Des rapports d’activité et des rapports comptables couvrant les cinq dernières
 années.
 
 RO 1985 775
@@ -89,30 +90,31 @@ Art. 3
 
 Approbation des statuts et des règlements
 
-1 En reconnaissant l'institution, le Conseil fédéral approuve ses statuts et ses règle-
+1 En reconnaissant l’institution, le Conseil fédéral approuve ses statuts et ses règle-
 
 ments.
+
 2 Il peut fixer des conditions et des obligations.
 
 Section 2
-Art. 4
 
 Programmes nationaux de recherche
+(art. 6, al. 2, LR)
 
-(art. 6, 2e al., LR)
+Art. 4
 
 But et contenu
 
-1 Les programmes nationaux de recherche doivent inciter à l'élaboration et à l'exé-
+1 Les programmes nationaux de recherche doivent inciter à l’élaboration et à l’exé-
 
 cution de projets de recherche coordonnés et orientés vers un objectif commun. Ils
 doivent permettre de créer, si nécessaire, un potentiel de recherche supplémentaire.
-2 Les problèmes susceptibles de faire l'objet de programmes nationaux de recherche
+2 Les problèmes susceptibles de faire l’objet de programmes nationaux de recherche
 sont en particulier:
 
 a.
 
-Ceux dont l'étude scientifique est importante sur le plan national;
+Ceux dont l’étude scientifique est importante sur le plan national;
 
 b.
 
@@ -126,19 +128,19 @@ Ceux à la solution desquels les contributions de diverses disciplines à la rec
 d.
 
 Ceux qui ne ressortissent pas exclusivement à la recherche fondamentale
-pure, à la recherche de l'administration (recherche du secteur public) ou à la
-recherche proche de l'industrie;
+pure, à la recherche de l’administration (recherche du secteur public) ou à la
+recherche proche de l’industrie;
 
 e.
 
-Ceux dont l'étude approfondie est censée aboutir en l'espace de cinq ans environ à des résultats susceptibles d'être mis en valeur dans la pratique.
+Ceux dont l’étude approfondie est censée aboutir en l’espace de cinq ans environ à des résultats susceptibles d’être mis en valeur dans la pratique.
 
-3 Il s'agit aussi de considérer, lors du choix, si les programmes
+3 Il s’agit aussi de considérer, lors du choix, si les programmes
 
 a.
 
 Peuvent servir de base scientifique à des décisions du gouvernement et de
-l'administration;
+l’administration;
 
 b.
 
@@ -149,12 +151,9 @@ Art. 53
 
 Tri et sélection des propositions
 
-1 Les services de l’administration fédérale et toute personne physique ou morale
+1 Les services de l’administration fédérale et toute personne physique ou morale peu-
 
-peuvent soumettre à l’Office fédéral de l’éducation et de la science des propositions
-concernant des programmes nationaux de recherche.
-2 L’Office fédéral de l’éducation et de la science procède une fois par an au tri des
-propositions reçues. Il dresse une liste de priorités compte tenu des buts des pro-
+vent soumettre à l’Office fédéral de l’éducation et de la science (OFES) des propositions concernant des programmes nationaux de recherche.
 
 3
 
@@ -167,17 +166,26 @@ Ordonnance sur la recherche
 
 420.11
 
-grammes nationaux de recherche énoncés à l’art. 4. Il s’adjoint, pour ce faire, des
-experts de l’administration fédérale et d’autres milieux intéressés.
-3 L’Office fédéral de l’éducation et de la science rédige pour chacun des thèmes ju-
+2 L’OFES procède périodiquement au tri des propositions reçues.4 Il dresse une liste
 
-gés prioritaires selon l’al. 2 une proposition de programme succincte qui précise les
-interrogations et qui expose le mandat de recherche et les conditions afférentes.
-4 L’Office fédéral de l’éducation et de la science charge le Fonds national suisse de
-rédiger une esquisse de programme à orientation scientifique et de procéder à une
-étude de faisabilité pour chacune des propositions visées à l’al. 3.
+de priorités compte tenu des buts des programmes nationaux de recherche énoncés à
+l’art. 4. Il s’adjoint, pour ce faire, des experts de l’administration fédérale et d’autres
+milieux intéressés.
+3 L’OFES rédige pour chacun des thèmes jugés prioritaires selon l’al. 2 une proposi-
 
-Art. 64
+tion de programme succincte qui précise les interrogations et qui expose le mandat
+de recherche et les conditions afférentes.
+
+4 Il charge le Fonds national suisse de mener une étude de faisabilité pour chacune
+
+des propositions de programme et de rédiger sur la base de cette étude une esquisse
+de programme à orientation scientifique.5
+
+5 Il peut charger le Fonds national suisse, dans le cadre de l’étude des propositions de
+
+programme, de mener des études spéciales, notamment des expertises de l’état des
+connaissances dans des domaines sélectionnés.6
+Art. 67
 
 Etude et choix des programmes
 
@@ -190,40 +198,37 @@ le comité de pilotage formation, recherche et technologie d’étudier les prog
 
 b.
 
-l’Office fédéral de l’éducation et de la science d’évaluer l’intérêt que les résultats attendus selon les esquisses de programme présentent pour les utilisateurs et de recueillir à cet effet l’avis des milieux politiques et sociaux intéressés.
+l’OFES d’évaluer l’intérêt que les résultats attendus selon les esquisses de
+programme présentent pour les utilisateurs et de recueillir à cet effet l’avis
+des milieux politiques et sociaux intéressés.
 
 2 Compte tenu du résultat des consultations visées à l’al. 1, le Groupement de la
-science et de la recherche sélectionne tous les ans des propositions de programme
-qu’il soumet au Département fédéral de l’intérieur. Il peut, pour ce faire, se fonder
-sur l’avis du Conseil suisse de la science et de la technologie.
-3 Le Département fédéral de l’intérieur propose au Conseil fédéral tous les ans la
+science et de la recherche sélectionne périodiquement des propositions de programme qu’il soumet au DFI.8 Il peut, pour ce faire, se fonder sur l’avis du Conseil
+suisse de la science et de la technologie.
+3 Le DFI propose périodiquement au Conseil fédéral la réalisation de un à trois pro-
 
-réalisation de un à trois programmes nationaux de recherche. Ce faisant, il tient
-compte du fait que les programmes nationaux de recherche ne peuvent absorber plus
-de 12 % des contributions fédérales ordinaires au Fonds national suisse en moyenne
-par période de subventionnement.
-Art. 7
+grammes nationaux de recherche.9 Ce faisant, il tient compte du fait que les programmes nationaux de recherche ne peuvent absorber plus de 12 % des contributions
+fédérales ordinaires au Fonds national suisse en moyenne par période de subventionnement.
 
-Exécution des programmes
-
-1 Le Fonds national suisse établit un plan d’exécution pour chaque programme re-
-
-tenu. Il désigne à cet effet un groupe de pilotage.5
-2 Le plan d’exécution indique les objectifs du programme, surtout les objectifs principaux en matière de recherche, la répartition sommaire des moyens financiers entre
-ces objectifs principaux et le calendrier de réalisation du programme.6
-3 Le Département fédéral de l'intérieur approuve le plan d'exécution après avoir con-
-
-sulté les services intéressés de l'administration fédérale.
 4
 5
 6
+7
+8
+9
 
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Introduit par le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
 
 3
 
@@ -231,36 +236,85 @@ Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er 
 
 Science et recherche
 
-4 Le Fonds national suisse publie les plans d'exécution approuvés et exécute les pro-
+Art. 7
+
+Exécution des programmes
+
+1 Le Fonds national suisse désigne un groupe de pilotage ou met en place une autre
+
+structure de direction appropriée pour chaque programme retenu.10
+
+2 Il établit pour chaque programme un plan d’exécution. L’ampleur et le degré de
+
+spécification de ce dernier sont proportionnels à l’ampleur et à la durée du programme; le plan d’exécution stipule:
+a.
+
+les objectifs du programme et ses objets de recherche principaux;
+
+b.
+
+le calendrier de réalisation du programme;
+
+c.
+
+la répartition sommaire des moyens financiers entre les objets de recherche
+principaux.11
+
+3 Le DFI approuve le plan d’exécution après avoir consulté les services intéressés de
+
+l’administration fédérale.
+4 Le Fonds national suisse publie les plans d’exécution approuvés et exécute les pro-
 
 grammes.
-Rapports, mise en valeur des résultats et évaluation de l’impact7
-
 Art. 8
+
+Rapports, mise en valeur des résultats et évaluation de l’impact12
 
 1 Le Fonds national suisse informe régulièrement le public et les milieux intéressés
 
-sur l’état d’avancement des travaux des programmes nationaux de recherche. 8
-2 Lorsqu'un programme est achevé, il rédige un rapport final permettant aux intéres-
+sur l’état d’avancement des travaux des programmes nationaux de recherche. 13
+2 Lorsqu’un programme est achevé, il rédige un rapport final permettant aux intéressés d’en mettre en valeur les résultats et indiquant dans quelle mesure les objectifs
+fixés dans le plan d’exécution ont été atteints.
+3 L’administration fédérale prend en considération les résultats des programmes dans
 
-sés d'en mettre en valeur les résultats et indiquant dans quelle mesure les objectifs
-fixés dans le plan d'exécution ont été atteints.
-3 L'administration fédérale prend en considération les résultats des programmes dans
+l’accomplissement de ses tâches; elle encourage leur mise en oeuvre hors de l’administration.
 
-l'accomplissement de ses tâches; elle encourage leur mise en oeuvre hors de l'administration.
 4 Une fois terminé, chaque programme, selon les besoins, fait l’objet d’une évalua-
 
 tion unique de son impact. Le Groupement de la science et de la recherche en arrête
-les modalités d’entente avec le Fonds national suisse et prend les dispositions voulues.9
-Art. 8a10
+les modalités d’entente avec le Fonds national suisse et prend les dispositions voulues.14
+
+10
+11
+12
+13
+14
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+
+Ordonnance sur la recherche
+
+Art. 8a15
+
+420.11
 
 Directives
 
-Le Département fédéral de l’intérieur élabore des directives régissant la procédure
-applicable au tri et à l’examen des thèmes des programmes nationaux de recherche et
-à leur contrôle. Ces directives sont édictées par le Conseil fédéral.
+Le DFI élabore des directives régissant la procédure applicable au tri et à l’examen
+des thèmes des programmes nationaux de recherche et à leur contrôle. Ces directives16 sont édictées par le Conseil fédéral.
 
-Section 2bis 11 Pôles de recherche nationaux
+Section 2bis 17 Pôles de recherche nationaux
 (art. 6, al. 2, et 8, let. h, LR)
 
 Art. 8b
@@ -269,55 +323,41 @@ But et contenu
 
 1 L’établissement de pôles de recherche nationaux vise notamment les buts suivants:
 
-7
-8
-9
-10
-11
-
-4
-
 a.
 
 le maintien et le renforcement durable de la position de la Suisse dans des
-domaines de recherche d’importance stratégique moyennant l’encouragement
-d’une recherche de très haut niveau;
+domaines
+de
+recherche
+d’importance
+stratégique
+moyennant
+l’encouragement d’une recherche de très haut niveau;
 
 b.
 
-le renouvellement durable et l’optimisation des structures suisses de recherche moyennant l’encouragement de la répartition des tâches et de la coordi-
+le renouvellement durable et l’optimisation des structures suisses de recherche moyennant l’encouragement de la répartition des tâches et de la coordination entre les institutions de recherche et de leur connexion aux réseaux internationaux;
 
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduite par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-
-Ordonnance sur la recherche
-
-420.11
-
-nation entre les institutions de recherche et de leur connexion aux réseaux
-internationaux;
 c.
 
 une meilleure harmonisation des mesures d’encouragement touchant la recherche fondamentale, le transfert de savoir et de technologie et la formation
 de la relève scientifique moyennant la mise en œuvre d’une stratégie cohérente adéquate.
 
 2 Un pôle de recherche national est un projet de recherche d’importance nationale à
+
 assise institutionnelle. Il se compose d’un centre de compétences (leading house) et
 d’un réseau de partenaires et d’institutions partenaires issus des milieux académiques
-ou non académiques; il se rattache à un domaine de recherche bien déterminé et
-thématiquement bien délimité; il bénéficie d’un appui approprié en termes de ressources humaines et matérielles de la part de l’institution à laquelle le centre de
-compétences est rattaché.
+ou non académiques; il se rattache à un domaine de recherche bien déterminé et thématiquement bien délimité; il bénéficie d’un appui approprié en termes de ressources
+humaines et matérielles de la part de l’institution à laquelle le centre de compétences
+est rattaché.
 3 Un pôle de recherche national est établi pour une durée maximale de douze ans. Il
 
 est régi par les principes suivants:
+
+15
+16
+17
+
 a.
 
 le Fonds national suisse assure en vertu de l’art. 8d, al. 2, son financement
@@ -327,10 +367,22 @@ b.
 
 la poursuite du financement est décidée sur la base d’une requête et du résultat d’une évaluation intermédiaire.
 
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Les directives ne font pas l’objet d’une publication dans le RO; elles sont disponibles auprès de l’Office fédéral de l’éducation et de la science (RO 2004 4263).
+Introduite par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+
+5
+
+420.11
+
+Science et recherche
+
 4 Le centre de compétences (leading house) visé à l’al. 2 est le centre de direction
+
 organisationnel et scientifique du pôle de recherche national. Il a notamment pour
 mission:
-
 a.
 
 d’assurer la coordination générale de l’ensemble des institutions et des groupes de chercheurs participant au pôle de recherche;
@@ -346,8 +398,6 @@ du pôle de recherche.
 
 5 Un centre de compétences (leading house) visé aux al. 2 et 4 peut être établi:
 
-12
-
 a.
 
 dans les organes chargés de la recherche universitaire au sens de l’art. 5, let.
@@ -356,7 +406,7 @@ b, de la loi;
 b.
 
 dans les hautes écoles spécialisées reconnues par la Confédération en vertu
-de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées12;
+de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées18;
 
 c.
 
@@ -370,26 +420,17 @@ la loi;
 
 e.
 
-dans d’autres établissements de recherche pour autant qu’ils soient en mesure de garantir un apport substantiel à l’accomplissement des buts visés à
-l’al. 1.
-RS 414.71
-
-5
-
-420.11
-
-Science et recherche
+dans d’autres établissements de recherche pour autant qu’ils soient en mesure
+de garantir un apport substantiel à l’accomplissement des buts visés à l’al. 1.
 
 Art. 8c
 
 Compétences générales dans la procédure de sélection et de décision
 
-1
+1 Le Fonds national suisse procède à la demande du DFI à la mise au concours du
 
-Le Fonds national suisse procède à la demande du Département fédéral de
-l’intérieur à la mise au concours du programme des pôles de recherche nationaux.
-Dans le cadre d’une procédure de sélection et de décision à deux niveaux (esquisses
-et requêtes), il est responsable de l’évaluation scientifique des projets. A ce titre, il:
+programme des pôles de recherche nationaux. Dans le cadre d’une procédure de sélection et de décision à deux niveaux (esquisses et requêtes), il est responsable de
+l’évaluation scientifique des projets. A ce titre, il:
 a.
 
 évalue et examine avec le recours d’experts étrangers les aspects scientifiques des esquisses et des requêtes de pôles de recherche nationaux;
@@ -402,8 +443,13 @@ scientifique.
 2 Le Groupement de la science et de la recherche opère l’évaluation des requêtes
 
 vues sous l’angle de la politique de la recherche et de la politique universitaire puis
-transmet une proposition au Département fédéral de l’intérieur. Dans le cadre de la
-procédure de sélection et de décision, il:
+transmet une proposition au DFI. Dans le cadre de la procédure de sélection et de
+décision, il:
+
+18
+
+6
+
 a.
 
 procède aux études et aux négociations avec les universités et les institutions
@@ -414,16 +460,22 @@ b.
 sollicite l’avis du Conseil suisse de la science et de la technologie en vue
 d’établir la proposition visée à la let. c;
 
+RS 414.71
+
+Ordonnance sur la recherche
+
 c.
 
-fait une proposition dûment motivée au Département fédéral de l’intérieur
-concernant l’établissement de pôles de recherche nationaux.
+420.11
 
-3 Le Département fédéral de l’intérieur décide de l’établissement des pôles de recher-
+fait une proposition dûment motivée au DFI concernant l’établissement de
+pôles de recherche nationaux.
 
-che nationaux et fixe le montant de l’enveloppe financière de chacun d’eux. Il peut
-poser des conditions à leur mise en œuvre. Pour les pôles de recherche nationaux à
-participation notable de hautes écoles spécialisées, il décide d’entente avec le Département fédéral de l’économie.
+3 Le DFI décide de l’établissement des pôles de recherche nationaux et fixe le mon-
+
+tant de l’enveloppe financière de chacun d’eux. Il peut poser des conditions à leur
+mise en œuvre. Pour les pôles de recherche nationaux à participation notable de hautes écoles spécialisées, il décide d’entente avec le Département fédéral de l’économie
+(DFE).
 Art. 8d
 
 Notification des décisions
@@ -432,28 +484,22 @@ Notification des décisions
 
 mander la réalisation d’un pôle de recherche, il en informe ses auteurs par voie de
 décision selon l’art. 13, al. 1 et 2, de la loi.
-2 Le Département fédéral de l’intérieur notifie sa décision visée à l’art. 8c, al. 3, aux
-auteurs des requêtes concernant un pôle de recherche national dont la réalisation a
-été recommandée par le Fonds national.
+2 Le DFI notifie sa décision visée à l’art. 8c, al. 3, aux auteurs des requêtes concer-
 
+nant un pôle de recherche national dont la réalisation a été recommandée par le
+Fonds national.
 Art. 8e
 
 Réalisation des pôles de recherche nationaux
 
 1 Le Fonds national suisse assure le financement, le suivi et le contrôle des pôles de
 
-recherche nationaux dont l’établissement a été décidé par le Département fédéral de
-l’intérieur.
+recherche nationaux dont l’établissement a été décidé par le DFI.
+
 2 En réglant les droits et les obligations des entités participant à un pôle de recherche
 
-national, il tient compte du montant de l’enveloppe financière allouée par le Département fédéral de l’intérieur ainsi que des conditions posées à la réalisation. Il respecte le caractère public des résultats de recherche obtenus par les pôles de recherche
-nationaux conformément aux art. 7, al. 1, et 28, al. 1, de la loi.
-6
-
-Ordonnance sur la recherche
-
-420.11
-
+national, il tient compte du montant de l’enveloppe financière allouée par le DFI ainsi que des conditions posées à la réalisation. Il respecte le caractère public des résultats de recherche obtenus par les pôles de recherche nationaux conformément aux art.
+7, al. 1, et 28, al. 1, de la loi.
 3
 Il consulte le Groupement de la science et de la recherche sur les dispositions prises
 en vertu de l’al. 2.
@@ -466,50 +512,19 @@ Contrôle: évaluation et appréciation de l’impact
 
 nationaux et en informe le Groupement de la science et de la recherche par des rapports. Il procède aux évaluations intermédiaires dans la perspective de la poursuite
 du financement visé à l’art. 8b, al. 3, let b.
-2 Tout pôle de recherche national arrivant à terme fait, à la demande du Groupement
 
+2 Tout pôle de recherche national arrivant à terme fait, à la demande du Groupement
 de la science et de la recherche, l’objet d’une large appréciation de son impact. Le
 Groupement de la science et de la recherche décide des modalités et donne les ordres
 correspondants.
+
 Art. 8g
 
 Abandon d’un pôle de recherche national
 
-1 Le Département fédéral de l’intérieur décide, sur proposition du Fonds national
+1 Le DFI décide, sur proposition du Fonds national suisse, avant la fin de la période
 
-suisse, avant la fin de la période de financement quadriennale, de l’abandon d’un
-pôle de recherche national. La procédure de décision s’aligne sur l’art. 8c, al. 2 et 3.
-2 Si les circonstances le commandent, la décision d’abandonner un pôle de recherche
-
-national peut être prise également au cours de la période de financement quadriennale.
-3 En cas d’abandon d’un pôle de recherche national, le Fonds national assure pendant douze mois au maximum un financement permettant de conclure le pôle.
-
-Art. 8h
-
-Directives
-
-Le Département fédéral de l’intérieur élabore des directives régissant la mise au concours, la sélection, la réalisation et le contrôle des pôles de recherche nationaux. Ces
-directives sont édictées par le Conseil fédéral.
-
-Section 3
-Contributions immédiates et autres mesures
-de l’administration fédérale
-(art. 6, al. 3, 15 et 16 LR)13
-
-Art. 9
-
-Création et reprise d'établissements de recherche
-
-1 Les demandes concernant la création ou la reprise d'établissements de recherche
-
-sont présentées au département compétent selon la nature des tâches en question, en
-cas de doute au Département fédéral de l'intérieur.
-2 Chaque demande doit être motivée; on y indiquera notamment:
-
-13
-
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
+de financement quadriennale, de l’abandon d’un pôle de recherche national. La procédure de décision s’aligne sur l’art. 8c, al. 2 et 3.
 
 7
 
@@ -517,13 +532,41 @@ Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1e
 
 Science et recherche
 
+2 Si les circonstances le commandent, la décision d’abandonner un pôle de recherche
+national peut être prise également au cours de la période de financement quadriennale.
+3 En cas d’abandon d’un pôle de recherche national, le Fonds national assure pendant
+
+douze mois au maximum un financement permettant de conclure le pôle.
+Art. 8h
+
+Directives
+
+Le DFI élabore des directives régissant la mise au concours, la sélection, la réalisation et le contrôle des pôles de recherche nationaux. Ces directives19 sont édictées
+par le Conseil fédéral.
+
+Section 3
+Contributions immédiates et autres mesures
+de l’administration fédérale
+(art. 6, al. 3 et 4, 15 et 16 LR)20
+
+Art. 9
+
+Création et reprise d’établissements de recherche
+
+1 Les demandes concernant la création ou la reprise d’établissements de recherche
+
+sont présentées au département compétent selon la nature des tâches en question, en
+cas de doute au DFI.
+
+2 Chaque demande doit être motivée; on y indiquera notamment:
+
 a.
 
-Les recherches effectuées ou envisagées dans l'intérêt de la Confédération;
+Les recherches effectuées ou envisagées dans l’intérêt de la Confédération;
 
 b.
 
-Les raisons pour lesquelles il appartient à la Confédération de créer ou de reprendre un établissement de recherche et la manière dont il est prévu d'intégrer celui-ci dans l'administration fédérale sur le plan de l'organisation;
+Les raisons pour lesquelles il appartient à la Confédération de créer ou de reprendre un établissement de recherche et la manière dont il est prévu d’intégrer celui-ci dans l’administration fédérale sur le plan de l’organisation;
 
 c.
 
@@ -531,109 +574,93 @@ Les prestations attendues de la Confédération.
 
 3 Le département compétent procède aux consultations prévues par la loi. Il présente
 
-au Conseil fédéral, après avoir entendu le Département fédéral de l'intérieur, une
-demande dans laquelle il indique notamment les charges concernant le personnel et
-les finances qu'entraînerait la création ou la reprise de l'établissement de recherche.
+au Conseil fédéral, après avoir entendu le DFI, une demande dans laquelle il indique
+notamment les charges concernant le personnel et les finances qu’entraînerait la création ou la reprise de l’établissement de recherche.
 Art. 10
 
 Subventions et autres mesures
 
 1 Les demandes de subventions ou autres mesures sont présentées au département
 
-compétent suivant la nature des tâches en question, en cas de doute au Département
-fédéral de l'intérieur.
+compétent suivant la nature des tâches en question, en cas de doute au DFI.
+
 2 Chaque demande doit être motivée. Elle comprend en règle générale:
 
 a.
-
-Des indications concernant les tâches et l'organisation du requérant;
-
-b.
-
-Une description des activités actuelles et futures ainsi que les raisons justifiant le versement d'une subvention par la Confédération;
-
-c.
-
-Une vue d'ensemble des dépenses nécessaires à l'accomplissement des tâches, de la situation financière et des prestations attendues de la Confédération.
-
-3 Le montant des subventions et les mesures en faveur des services scientifiques
-
-auxiliaires et des établissements de recherche doivent être proportionnés aussi bien
-aux prestations de ceux-ci qu'à la participation financière d'autres collectivités, institutions ou entreprises intéressées.
-4 Le département compétent décide, en vertu de l’art. 16, al. 7, de la loi, du regroupement administratif et de l’organisation appropriée des établissements de recherche
-visés à l’art. 16, al. 1, de la loi. Il règle de manière autonome la mise en œuvre de ses
-décisions et les procédures conformément à l’art. 16, al. 2, de la loi et élabore des
-directives qu’il soumet à l’approbation du Conseil fédéral.14
-5 Le département compétent décide, en vertu de l’art. 16, al. 7, de la loi, de
-l’allocation de subsides aux établissements de recherche et aux services scientifiques
-auxiliaires. Pour les subsides supérieurs à 2 millions de francs, le département compétent requiert au préalable l’approbation du Département fédéral des finances. Si les
-deux départements ne peuvent se mettre d’accord, le Conseil fédéral décide sur proposition du département compétent. 15
-
-14
-15
+19
+20
 
 8
 
-Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
+Des indications concernant les tâches et l’organisation du requérant;
+Les directives ne font pas l’objet d’une publication dans le RO; elles sont disponibles auprès de l’Office fédéral de l’éducation et de la science (RO 2004 4263).
+Nouvelle teneur selon le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
 
 Ordonnance sur la recherche
 
 420.11
 
-6 Le Département fédéral de l’intérieur peut, dans la limite des crédits ouverts, al-
+b.
 
-louer des contributions à des institutions chargées d’encourager le dialogue entre la
-science et la cité. Les principes suivants sont applicables:
+Une description des activités actuelles et futures ainsi que les raisons justifiant le versement d’une subvention par la Confédération;
+
+c.
+
+Une vue d’ensemble des dépenses nécessaires à l’accomplissement des tâches, de la situation financière et des prestations attendues de la Confédération.
+
+3 Le montant des subventions et les mesures en faveur des services scientifiques
+
+auxiliaires et des établissements de recherche doivent être proportionnés aussi bien
+aux prestations de ceux-ci qu’à la participation financière d’autres collectivités, institutions ou entreprises intéressées.
+4 Le département compétent décide, en vertu de l’art. 16, al. 7, de la loi, du regroupement administratif et de l’organisation appropriée des établissements de recherche
+visés à l’art. 16, al. 1, de la loi. Il règle de manière autonome la mise en œuvre de ses
+décisions et les procédures conformément à l’art. 16, al. 2, de la loi et élabore des
+directives qu’il soumet à l’approbation du Conseil fédéral.21
+5 Le département compétent décide, en vertu de l’art. 16, al. 7 de la loi, de l’allo-
+
+cation de subsides aux établissements de recherche et aux services scientifiques auxiliaires.22
+6 Le DFI peut, dans la limite des crédits ouverts, allouer des contributions à des institutions chargées d’encourager le dialogue entre la science et la cité. Les principes
+suivants sont applicables:
+
 a.
 
 ce soutien prend la forme de contributions fixes, uniques ou récurrentes;
 
 b.
 
-le Département fédéral de l’intérieur conclut un contrat de prestations avec
-les allocataires. 16
+le DFI conclut un contrat de prestations avec les allocataires. 23
 
-Art. 10a17
+7 Le DFI et le DFE peuvent, dans la limite des crédits ouverts, allouer à des institu-
 
-Déclarations communes d'intention dans le domaine COST
+tions scientifiques, notamment aux universités cantonales et aux hautes écoles spécialisées, des contributions destinées à soutenir leurs efforts en faveur de la valorisation du savoir et du transfert de savoir et de technologie; ils peuvent soutenir ces
+efforts par d’autres mesures. Les principes suivants sont applicables:
 
-Le Département fédéral de l'intérieur est autorisé à décider la conclusion de déclarations communes d'intention en matière de recherche scientifique et technique
-(COST) dans le cadre de la coopération européenne. Il peut déléguer cette compétence au Groupement de la science et de la recherche ou à l'Office fédéral de l'éducation et de la science.
-Art. 10b18
-
-Représentation au sein du Comité COST
-
-L'Office fédéral de l'éducation et de la science, de même que le Bureau de l'intégration DFAE/DFE19, au nom du Secrétariat d'Etat à l'économie (seco)20, représentent
-la Suisse au sein du Comité des hauts fonctionnaires COST.
-Art. 10c21
-
-Accords d’exécution sur les programmes de coopération dans le
-cadre de l’Agence internationale de l’énergie (AIE) et de l’Agence
-pour l’énergie nucléaire (AEN)
-
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication est autorisé à décider de la conclusion d’accords d’exécution et de la
-participation aux projets que ceux-ci prévoient en matière de coopération en recherche énergétique dans le cadre de l’Agence internationale de l’énergie (AIE) et de
-l’Agence pour l’énergie nucléaire (AEN) de l’OCDE. Il peut déléguer cette compétence à l’Office fédéral de l’énergie.
-
-16
-17
-18
-19
-20
 21
+22
+23
+
+a.
+
+dans le cas où des contributions sont allouées, celles-ci prennent la forme de
+contributions fixes, uniques ou récurrentes;
+
+b.
+
+les contributions sont allouées à des institutions qui travaillent en réseau
+régional ou national dans le cadre de programmes spécifiques;
+
+c.
+
+le montant des contributions doit être proportionnel aux prestations propres
+des institutions bénéficiaires en faveur de la valorisation du savoir et du
+transfert de savoir et de technologie;
 
 Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Introduit par le ch. I de l'O du 10 juin 1996 (RO 1996 1807).
-Introduit par le ch. I de l'O du 10 juin 1996 (RO 1996 1807).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
-Nouvelle dénomination selon l'art. 21 ch. 3 de l'O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
+Introduit par le ch. I de l’O du 28 juin 2000 (RO 2000 1861). Nouvelle teneur selon le ch.
+I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 4263).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 
 9
@@ -641,6 +668,113 @@ Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 20
 420.11
 
 Science et recherche
+
+d.
+
+le département compétent conclut un contrat de prestations avec les allocataires. Le DFI peut déléguer cette compétence au Groupement de la science et
+de la recherche, le DFE à l’Office fédéral de la formation professionnelle et
+de la technologie (art. 31a LR);
+
+e.
+
+les services fédéraux coordonnent leurs mesures de soutien et assurent
+notamment que les contrats de prestations soient suffisamment concertés en
+ce qui concerne le montant de la contribution, l’attribution des tâches et les
+procédures de contrôle. Dans le cadre de l’examen des requêtes, ils peuvent
+s’adjoindre à cet effet des experts désignés d’un commun accord.24
+
+Art. 10a25
+
+Déclarations communes d’intention dans le domaine COST
+
+Le DFI est autorisé à décider la conclusion de déclarations communes d’intention en
+matière de recherche scientifique et technique (COST) dans le cadre de la coopération européenne. Il peut déléguer cette compétence au Groupement de la science et
+de la recherche ou à l’OFES.
+Art. 10b26
+
+Représentation au sein du Comité COST
+
+L’OFES, de même que le Bureau de l’intégration DFAE/DFE27, au nom du Secrétariat d’Etat à l’économie (seco)28, représentent la Suisse au sein du Comité des hauts
+fonctionnaires COST.
+Art. 10c29
+
+Accords d’exécution sur les programmes de coopération dans le cadre de l’Agence internationale de l’énergie (AIE) et de l’Agence pour
+l’énergie nucléaire (AEN)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication est autorisé à décider de la conclusion d’accords d’exécution et de la
+participation aux projets que ceux-ci prévoient en matière de coopération en recherche énergétique dans le cadre de l’Agence internationale de l’énergie (AIE) et de
+l’Agence pour l’énergie nucléaire (AEN) de l’Organisation de coopération et de développement économiques (OCDE). Il peut déléguer cette compétence à l’Office
+fédéral de l’énergie.
+
+24
+25
+26
+27
+28
+29
+
+10
+
+Introduit par le le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807).
+Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’art. 21 ch. 3 de l’O du 17 nov. 1999, en vigueur depuis le
+1er juillet 1999 (RO 2000 187).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+
+Ordonnance sur la recherche
+
+Art. 10d30
+
+420.11
+
+Accords d’exécution dans le cadre de la Communauté européenne
+de l’énergie atomique (EURATOM)
+
+1 Le DFI est autorisé à décider du renouvellement des accords d’exécution dans le
+
+cadre de l’accord de coopération du 14 septembre 1978 entre la Confédération suisse
+et la Communauté européenne de l’énergie atomique dans le domaine de la fusion
+thermonucléaire contrôlée et de la physique des plasmas31.
+2 L’OFES est compétent pour les prolongations dans le cadre d’accords d’exécution
+en vigueur.
+3 Le
+
+DFI et l’OFES consultent dans les deux cas le Bureau de l’intégration
+DFAE/DFE, l’Office fédéral de l’énergie et l’Administration fédérale des finances.
+Art. 10e32
+
+Renouvellement de délégations suisses dans le cadre de coopérations
+internationales
+
+1 L’OFES est autorisé, dans le cadre des accords de coopération scientifique interna-
+
+tionale, à décider de la réélection ou du renouvellement des délégations suisses dans
+les comités d’organisations internationales, de programmes internationaux et de projets de coopération internationaux, notamment pour les délégations auprès:
+a.
+
+du Laboratoire européen de physique des particules (CERN);
+
+b.
+
+de l’Observatoire européen austral (ESO);
+
+c.
+
+du Laboratoire européen de biologie moléculaire (EMBL);
+
+d.
+
+de la Communauté européenne de l’énergie atomique (EURATOM).
+
+2 L’OFES consulte le Bureau de l’intégration DFAE/DFE pour les projets relevant de
+
+la compétence de la Commission des Communautés européennes et l’Office fédéral
+de l’énergie pour les projets liés à EURATOM.
 
 Section 4
 
@@ -651,12 +785,31 @@ Art. 11
 
 Objectifs de la politique suisse en matière de recherche
 
-1 Le Département fédéral de l’intérieur fixe l’échéance à laquelle le Conseil suisse de
+1 Le DFI fixe l’échéance à laquelle le Conseil suisse de la science et de la technolo-
 
-la science et de la technologie doit lui remettre des propositions portant sur les objectifs de la politique suisse en matière de recherche.22
-2 Il procède à la consultation prévue dans l'article 22, 2e alinéa, de la loi.
+gie doit lui remettre des propositions portant sur les objectifs de la politique suisse en
+matière de recherche.33
+2 Il procède à la consultation prévue dans l’art. 22, al. 2, de la loi.
 
+30
+31
+32
+33
+
+Introduit par le le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+RS 0.424.11
+Introduit par le le ch. I de l'O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 4263).
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+
+11
+
+420.11
 Art. 12
+
+Science et recherche
 
 Programmes pluriannuels
 
@@ -665,84 +818,86 @@ Programmes pluriannuels
 activités envisagées au cours de la prochaine législature, notamment sur:
 a.
 
-Les objectifs principaux et les priorités qu'ils ont fixés et leur concordance
+Les objectifs principaux et les priorités qu’ils ont fixés et leur concordance
 avec les objectifs de la politique suisse en matière de recherche;
 
 b.
 
 La nouvelle clé de répartition des crédits, en la comparant avec ce qui a été
-fait jusqu'à présent;
+fait jusqu’à présent;
 
 c.
 
-La manière dont ils coordonnent leurs activités conformément aux articles 17
-et 18 de la loi;
+La manière dont ils coordonnent leurs activités conformément aux art. 17 et
+18 de la loi;
 
 d.
 
-Les conséquences auxquelles il faut s'attendre en ce qui concerne le personnel et les finances.
+Les conséquences auxquelles il faut s’attendre en ce qui concerne le personnel et les finances.
 
-2 L’Office fédéral de l’éducation et de la science fixe l’échéance à laquelle les institutions chargées d’encourager la recherche doivent présenter leurs programmes pluriannuels.23
+2 L’OFES fixe l’échéance à laquelle les institutions chargées d’encourager la recher-
+
+che doivent présenter leurs programmes pluriannuels.34
+
 3 Les écoles polytechniques fédérales et les établissements annexes coordonnent
-
 leurs programmes pluriannuels avec la planification prévue par la loi fédérale du
-8 octobre 1999 sur l’aide aux universités24.25
+8 octobre 1999 sur l’aide aux universités35.36
+
 Art. 13
 
 Vérification des programmes pluriannuels
 
 1 Chaque organe de recherche vérifie la validité de son programme pluriannuel lors-
 
-qu'il établit sa planification annuelle conformément à l'article 27 de la loi.
-2 Il communique au Département fédéral de l'intérieur les raisons pour lesquelles il
+qu’il établit sa planification annuelle conformément à l’art. 27 de la loi.
 
-juge des adaptations nécessaires.
+2 Il communique au DFI les raisons pour lesquelles il juge des adaptations nécessai-
 
-22
-23
-24
-25
+res.
 
-10
+Art. 14
+
+Plan de répartition des institutions chargées d’encourager
+la recherche
+
+Le plan de répartition indique la façon dont les fonds doivent être utilisés au cours de
+l’année à venir. Les montants sont exprimés en francs et en pour-cent des dépenses
+totales; les montants correspondants des deux années précédentes sont mentionnés à
+titre de comparaison. La répartition projetée doit être motivée.
+
+34
+35
+36
+
+12
 
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
-Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
 RS 414.20
-Nouvelle teneur selon le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1861).
 
 Ordonnance sur la recherche
 
-Art. 14
-
 420.11
 
-Plan de répartition des institutions chargées d'encourager
-la recherche
-
-Le plan de répartition indique la façon dont les fonds doivent être utilisés au cours
-de l'année à venir. Les montants sont exprimés en francs et en pour-cent des dépenses totales; les montants correspondants des deux années précédentes sont mentionnés à titre de comparaison. La répartition projetée doit être motivée.
-
 Section 5
-
 Dispositions générales concernant les organes de recherche
-(art. 28a, 31 et 31a LR)26
-
-Rapports27
+(art. 28a, 31 et 31a LR)37
 
 Art. 15
 
-1 Les institutions chargées d'encourager la recherche et la Conférence universitaire
+Rapports38
 
-suisse font au Département fédéral de l'intérieur un rapport succinct de leurs activités
-en vue du rapport de gestion.
-2 Les institutions chargées d'encourager la recherche incluent dans leurs programmes
+1 Les institutions chargées d’encourager la recherche et la Conférence universitaire
+
+suisse font au DFI un rapport succinct de leurs activités en vue du rapport de gestion.
+
+2 Les institutions chargées d’encourager la recherche incluent dans leurs programmes
 
 pluriannuels un rapport des activités financées au moyen des subsides fédéraux au
 cours des quatre années précédentes.
-Art. 15a28
+Art. 15a39
 
 Propriété intellectuelle
 
@@ -750,10 +905,10 @@ Propriété intellectuelle
 
 l’encouragement de la mise en valeur des résultats de recherches, ces conditions doivent inclure en particulier les points suivants:
 
-26
-27
-28
-29
+37
+38
+39
+40
 
 a.
 
@@ -773,36 +928,34 @@ d.
 
 si l’institution d’attache exploite les droits sur les résultats de recherches, elle
 doit verser au chercheur une rétribution spéciale équitable conformément à
-l’art. 332, al. 4, du code des obligations29;
-
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l'O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-RS 220
-
-11
-
-420.11
-
-Science et recherche
+l’art. 332, al. 4, du code des obligations40;
 
 e.
 
-si l’institution d’attache n’exploite pas les droits dans les six mois qui suivent l’annonce faite par le chercheur en application de la let. b, le chercheur
-peut exiger la rétrocession des droits de propriété intellectuelle;
+si l’institution d’attache n’exploite pas les droits dans les six mois qui suivent
+l’annonce faite par le chercheur en application de la let. b, le chercheur peut
+exiger la rétrocession des droits de propriété intellectuelle;
 
 f.
 
 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
 tiers, le chercheur obtient des résultats productifs de droits de propriété intellectuelle, l’institution soutenue par la Confédération participe aux revenus
 générés par l’exploitation des droits au moins dans la proportion où la Confédération a participé au coût total du projet de recherche concerné. Les dispositions des let. b à e s’appliquent par analogie.
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+RS 220
 
-2 Si l’institution d’attache ne remplit pas les obligations liées à l’octroi de la contri-
+13
 
-bution fédérale, la Confédération peut réduire sa contribution ou en exiger le remboursement.
+420.11
+
+Science et recherche
+
+2 Si l’institution d’attache ne remplit pas les obligations liées à l’octroi de la contribution fédérale, la Confédération peut réduire sa contribution ou en exiger le remboursement.
 
 Section 6
 
@@ -811,4 +964,4 @@ Entrée en vigueur
 Art. 16
 La présente ordonnance entre en vigueur le 1er juillet 1985.
 
-12
+14
