@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Ordonnance du 21 septembre 1998 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020301-fr-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les armes, les accessoires d’armes et les munitions
 (Ordonnance sur les armes, OArm)
-du 21 septembre 1998 (Etat le 12 mars 2002)
+du 21 septembre 1998 (Etat le 27 août 2002)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1997 sur les armes (LArm, loi)1,
@@ -63,7 +63,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 5
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 6
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
@@ -219,9 +219,9 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1e
 (RO 2001 1009).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 
 3
@@ -611,8 +611,7 @@ d’accessoires d’armes, de munitions et d’éléments de munitions, dans leq
 
 a.
 
-la quantité, le type, la désignation et le numéro des armes, des éléments essentiels d’armes et des accessoires d’armes fabriqués, acquis ou aliénés,
-ainsi que la date de l’acquisition, de la fabrication ou de l’aliénation;
+la quantité, le type, la désignation et le numéro des armes, des éléments essentiels d’armes et des accessoires d’armes fabriqués, acquis ou aliénés, ainsi que la date de l’acquisition, de la fabrication ou de l’aliénation;
 
 b.
 
@@ -712,15 +711,15 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 319).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
-Titre abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
+Titre abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Introduite par le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 
 Ordonnance sur les armes
 
@@ -784,13 +783,13 @@ b.45 les agents de sécurité engagés par des Etats étrangers pour des visites
 
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 
 11
@@ -1045,9 +1044,9 @@ d’éléments essentiels d’armes, d’éléments d’armes de conception spé
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 
 15
@@ -1196,7 +1195,7 @@ d’éléments essentiels d’armes, d’éléments et d’accessoires d’armes
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1009. Les dispositions relatives au fichier DEBBWA mentionné à l’al. 1 let. b
 s’appliquent jusqu’au 31 déc. 2003 (ch. II al. 2 de ladite modification).
-Nouvelle teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 319).
 
 17
@@ -1569,7 +1568,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 90
 
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 319).
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 319).
 
 23
 
@@ -1659,13 +1658,13 @@ permettant de tirer des engins pyrotechniques
 4. autres armes
 5. éléments essentiels d’armes
 
-Introduite par le ch. II de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 319).
-
 20.—
 20.—
 50.—
 150.—
+
+Introduite par le ch. II de l’O du 21 nov. 2001 (RO 2002 319). Mise à jour selon le ch. I
+de l'O du 26 juin 2002, en vigueur depuis le 1er août 2002 (RO 2002 2671).
 
 Ordonnance sur les armes
 
@@ -1713,6 +1712,39 @@ ou de munitions
 
 m. autorisation pour l’importation d’armes et de munitions par des
 agents de sécurité (art. 25a)
+
+50.—
+
+n.
+
+examen approfondi (plus les frais effectifs selon facture de
+l’expert)
+
+200.—
+
+o.
+
+autorisation pour munitions interdites (art. 17, al. 3)
+
+50.—
+
+p.
+
+autorisation de l’Office central des armes pour les ressortissants
+de certains Etats (art. 9, al. 2)
+
+50.—
+
+q.
+
+autorisation générale pour les compagnies aériennes étrangères
+(art. 30, al. 3)
+
+500.—
+
+r.
+
+permis de port d’armes pour les employés des compagnies aériennes étrangères (art. 30, al. 4)
 
 50.—
 

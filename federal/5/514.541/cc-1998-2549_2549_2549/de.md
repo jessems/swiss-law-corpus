@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Verordnung vom 21. September 1998 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020301-de-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.541
 
 (Waffenverordnung, WV)
-vom 21. September 1998 (Stand am 12. März 2002)
+vom 21. September 1998 (Stand am 27. August 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Waffengesetz vom 20. Juni 19971 (WG, Gesetz) und
@@ -1621,8 +1621,8 @@ f.
 150.—
 50.—
 
-Eingefügt durch Ziff. II der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
+Eingefügt durch Ziff. II der V vom 21. Nov. 2001 (AS 2002 319). Bereinigt gemäss
+Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2671).
 
 23
 
@@ -1685,5 +1685,38 @@ m. Bewilligung für die Einfuhr von Waffen und Munition
 für Sicherheitsbegleiter (Art. 25a)
 
 24
+
+50.—
+
+n.
+
+Durchführung von Typenprüfungen (zuzüglich die effektiven
+Kosten gemäss Rechnungstellung der Prüfstelle)
+
+200.—
+
+o.
+
+Bewilligung für verbotene Munition (Art. 17 Abs. 3)
+
+50.—
+
+p.
+
+Bewilligung der Zentralstelle Waffen für Angehörige bestimmter
+Staaten (Art. 9 Abs. 2)
+
+50.—
+
+q.
+
+Rahmenbewilligung für ausländische Fluggesellschaften
+(Art. 30 Abs. 3)
+
+500.—
+
+r.
+
+Waffentragbewilligung für Bedienstete ausländischer Fluggesellschaften (Art. 30 Abs. 4)
 
 50.—
