@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 19 septembre 2000)
+du 26 octobre 1995 (Etat le 21 novembre 2000)
 
 Le Département fédéral des finances,
-vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions
-à l'exportation de produits agricoles transformés,
+vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions à
+l'exportation de produits agricoles transformés,
 arrête:
 
 Art. 12
@@ -40,9 +40,9 @@ ex
 2010/2090
 3020
 
-015.60
-028.70b
-252.10b
+010.80
+029.60b
+260.80b
 
 ex 0402.1000
 ex
@@ -56,12 +56,12 @@ ex
 ex
 9110/9910
 
-275.10
-371.70
-347.50c
-590.20
-128.70
-120.30c
+221.50
+348.50
+316.10c
+623.40
+120.60
+109.40c
 
 ex 0405.1011/1019
 ex
@@ -80,7 +80,7 @@ ex
 9910/9990
 
 215.15
-082.95
+082.95d
 156.73
 043.23
 
@@ -95,17 +95,17 @@ Fr.
 
 1101.0029
 
-111.70d
+103.30
 
 1102.1029
 
-111.70d
+103.30
 
 1103.1199
 1919
 
-111.70d
-111.70d
+103.30
+103.30
 
 ex 1104.1919
 ex
@@ -115,10 +115,10 @@ ex
 ex
 3089
 
-111.70d
-111.70d
-95.40e
-065.30f
+103.30
+103.30
+94.30e
+064.80f
 
 1701.1100
 1200
@@ -142,7 +142,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l'O du DFF du 8 sept. 2000 (RO 2000 2227).
+Nouvelle teneur selon le ch. I de l'O du DFF du 24 oct. 2000, en vigueur depuis le 1er
+janv. 2001 (RO 2000 2669).
 
 1
 
@@ -193,10 +194,6 @@ Fr.
 Numéro du tarif
 des douanes
 
-Taux par 100 kg
-poids effectif
-Fr.
-
 1702.6028
 9019
 9029
@@ -231,13 +228,19 @@ ex 0401.3020
 0
 –.—
 L’intéressé renonce à son droit d’importer
-er
-Taux valable à partir du 1 novembre 2000: Fr. 100.70
+Fabrication de mayonnaise, sauces à salades ou produits similaires
+au sens des art. 114 à 117 de l'O sur les denrées alimentaires (RS 817.02)
 Pour les marchandises du no 1904.10 du tarif
 Pour les autres marchandises relevant des chapitres 15 à 22
 A l'état de sirop
 
 Art. 2
+
+Taux par 100 kg
+poids effectif
+Fr.
+
+1.05
 
 Contributions à l'exportation des produits présentant une autre
 teneur en graisse du lait
@@ -249,8 +252,7 @@ Art. 3
 
 Abrogation du droit antérieur
 
-L'ordonnance du 14 mai 19763 sur les taux des contributions à l'exportation des
-produits agricoles de base est abrogée.
+L'ordonnance du 14 mai 19763 sur les taux des contributions à l'exportation des produits agricoles de base est abrogée.
 Art. 4
 
 Entrée en vigueur
