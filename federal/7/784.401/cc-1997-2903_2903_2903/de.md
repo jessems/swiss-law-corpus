@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903"
 title: "Radio- und Fernsehverordnung vom 6. Oktober 1997 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20020801-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 6. Oktober 1997 (Stand am 23. Juli 2002)
+vom 6. Oktober 1997 (Stand am 12. November 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 74 Absatz 1 des Bundesgesetzes vom 21. Juni 19911
@@ -121,11 +121,11 @@ Art. 5
 
 Grundsatz; Instruierende Behörde
 
-1 Soweit das Gesetz dem Veranstalter keinen Anspruch auf eine Konzession ge-
+1 Soweit
 
-währt, werden Konzessionen auf Gesuch hin erteilt.
+das Gesetz dem Veranstalter keinen Anspruch auf eine Konzession
+gewährt, werden Konzessionen auf Gesuch hin erteilt.
 2 Konzessionen für die Veranstaltung und drahtlose terrestrische Verbreitung von
-
 lokalen, regionalen, sprachregionalen und nationalen Radioprogrammen werden
 aufgrund einer öffentlichen Ausschreibung erteilt. Ausgenommen sind die Veranstaltungen von kurzer Dauer und die Versuche mit neuen Technologien.
 3 Das Bundesamt besorgt die Instruktion der Konzessionierungsverfahren; es führt
@@ -180,7 +180,8 @@ a.
 
 mehr als die Hälfte des Aktien-, Stamm- oder Gesellschaftskapitals im
 Eigentum von natürlichen oder juristischen Personen steht, die Wohnsitz
-oder Sitz in Staaten haben, die Schweizer Bürgern oder schweizerisch beherrschten juristischen Personen in ähnlichem Umfang Gegenrecht gewähren;
+oder Sitz in Staaten haben, die Schweizer Bürgern oder schweizerisch
+beherrschten juristischen Personen in ähnlichem Umfang Gegenrecht gewähren;
 
 b.
 
@@ -238,9 +239,7 @@ tern um Gebührenanteile.
 von höchstens einem Viertel der Betriebskosten ausgerichtet werden; wird das Programm ohne Werbung finanziert, kann der Gebührenanteil bis zur Hälfte der
 Betriebskosten angehoben werden. Die Beiträge werden jeweils für die Dauer eines
 Jahres gesprochen und können erneuert werden.
-3 Die Finanzierung wird in der Regel als ausreichend erachtet, wenn das Versor-
-
-gungsgebiet für ein Radioprogramm mindestens 150 000, für ein Fernsehprogramm
+3 Die Finanzierung wird in der Regel als ausreichend erachtet, wenn das Versorgungsgebiet für ein Radioprogramm mindestens 150 000, für ein Fernsehprogramm
 mindestens 250 000 Einwohner ab 15 Jahren umfasst.
 4 Ein besonderes öffentliches Interesse am Programm eines lokalen oder regionalen
 
@@ -293,10 +292,9 @@ gekennzeichnet sein. In sich geschlossene Werbesendungen im Fernsehen, welche
 länger als 60 Sekunden dauern, müssen durchgehend als Werbung gekennzeichnet
 sein.
 2 Bei der Übertragung von Anlässen, die Pausen enthalten, ist Werbung in den Pausen erlaubt.
-3 In der Werbung lokaler oder regionaler Radioveranstalter, deren Versorgungsge-
+3 In der Werbung lokaler oder
 
-biet weniger als 150 000 Einwohner ab 15 Jahren umfasst, dürfen Programmitarbeiter auftreten, wenn sie nicht regelmässig Nachrichtensendungen oder Sendungen
-zum politischen Zeitgeschehen moderieren.
+regionaler Radioveranstalter, deren Versorgungsgebiet weniger als 150 000 Einwohner ab 15 Jahren umfasst, dürfen Programmitarbeiter auftreten, wenn sie nicht regelmässig Nachrichtensendungen oder Sendungen zum politischen Zeitgeschehen moderieren.
 Art. 13
 
 Werbedauer und Werbeanteil
@@ -332,7 +330,6 @@ c.
 Innerhalb einer Stunde dürfen höchstens zwölf Minuten Spotwerbung ausgestrahlt werden.
 
 2 In Darbietungen und Informationen, die in vergleichbarer Weise wie Radio- und
-
 Fernsehprogramme aufbereitet sind, darf der Anteil der Werbung am ausgestrahlten
 Gesamtangebot, beziehungsweise an der Sendezeit, täglich höchstens 15 Prozent
 betragen.
@@ -468,14 +465,13 @@ Fernmeldeverkehr
 die Kommandos der kantonalen Polizeikorps, Krisen- und Katastrophenstäbe.
 
 3 Sämtliche Veranstalter, deren Versorgungsgebiet von der Gefahr bedroht oder vom
-
 Schadenereignis betroffen ist, sind während ihrer Sendezeit verpflichtet, Alarmmeldungen zu verbreiten. Ausgenommen sind die Veranstalter internationaler Radiound Fernsehprogramme. Die alarmierende Behörde oder Dienststelle sorgt dafür,
 dass alle verbreitungspflichtigen Veranstalter rechtzeitig und vollständig orientiert
 werden.
 4 Die Veranstalter sind verpflichtet, auf Probealarme hinzuweisen und Fehlalarme zu
-
 berichtigen. Die zuständige Behörde übermittelt den Veranstaltern die vollständigen
 Informationen rechtzeitig.
+
 Art. 19
 
 Dringliche polizeiliche Bekanntmachungen
@@ -485,7 +481,6 @@ Dringliche polizeiliche Bekanntmachungen
 dringlich gelten polizeiliche Bekanntmachungen, deren Verbreitung durch
 Radio und Fernsehen für die Aufrechterhaltung der öffentlichen Ordnung und
 Sicherheit oder für die Sicherheit von Personen unumgänglich ist.
-
 2 Die Verbreitung dringlicher polizeilicher Bekanntmachungen können anordnen:
 
 a.
@@ -513,7 +508,6 @@ chen Ereignissen in ihren Programmen abgeschlossen haben, müssen anderen Verans
 notwendig ist, um die wichtigsten Elemente des Ereignisses zu vermitteln. Die
 Kurzberichterstattung soll in der Regel höchstens drei Minuten dauern.
 3 Erstreckt sich ein öffentliches Ereignis, das aus mehreren Teilen oder gleichartigen
-
 Veranstaltungen besteht, über höchstens 24 Stunden, so bezieht sich der Anspruch
 auf die Kurzberichterstattung nicht auf jeden Teil des Ereignisses, sondern nur auf
 seine Gesamtheit. Erstreckt sich das öffentliche Ereignis über mehr als 24 Stunden,
@@ -591,13 +585,11 @@ Art. 22
 Konzessionsgesuch und Zuständigkeit
 
 1 Das Bundesamt erteilt die Weiterverbreitungskonzessionen.
-2 Wer
-
-eine Konzession erwerben will, muss beim Bundesamt ein schriftliches
+2 Wer eine Konzession erwerben will, muss beim Bundesamt ein schriftliches
 Gesuch einreichen und alle Angaben machen, die für die Prüfung des Gesuches
 erforderlich sind.
-Art. 238
 
+Art. 238
 Art. 24
 
 Verbreitungs- und Weiterverbreitungspflicht, Unterbrechung
@@ -613,12 +605,12 @@ Art. 25
 
 Inhalt der Konzession
 
-1 Der Konzessionär ist berechtigt, seine Leistungen über die in der Konzession um-
+1 Der Konzessionär ist
 
-schriebenen Leitungen zu erbringen.
-2 Der Konzessionär kann auf dem Servicekanal Informationen von geringer publizi-
+berechtigt, seine Leistungen über die in der Konzession
+umschriebenen Leitungen zu erbringen.
 
-stischer Tragweite verbreiten, sofern sich diese auf die reine Wiedergabe von Daten
+2 Der Konzessionär kann auf dem Servicekanal Informationen von geringer publizistischer Tragweite verbreiten, sofern sich diese auf die reine Wiedergabe von Daten
 (Bezeichnungen, Messdaten, Orte, Zeiten) beschränken und er für deren Verbreitung
 kein Entgelt entgegennimmt.
 3 Als Informationen von geringer publizistischer Tragweite gelten:
@@ -892,9 +884,7 @@ Fernmeldeverkehr
 des Sendebetriebes und das vorangegangene Kalenderjahr aufgrund der in diesen
 Jahren erzielten Brutto-Werbeeinnahmen berechnet. Erweist sich der bis zur Einstellung des Sendebetriebs erhobene Betrag als zu hoch oder zu niedrig, wird eine
 Rückvergütung beziehungsweise ein Nachbezug verfügt.
-5 Als absetzbare Rabatte im Sinne von Artikel 50 Absatz 2 des Gesetzes gelten ein-
-
-zig die Mengenrabatte, die der Veranstalter den Werbekunden nach Massgabe seiner
+5 Als absetzbare Rabatte im Sinne von Artikel 50 Absatz 2 des Gesetzes gelten einzig die Mengenrabatte, die der Veranstalter den Werbekunden nach Massgabe seiner
 Werbetarife gewährt.
 6 Das Bundesamt erlässt die Abgabeverfügung.
 
@@ -907,10 +897,9 @@ Inhaber einer Konzession für die Weiterverbreitung über Leitungen
 einer Konzession für die Weiterverbreitung über Leitungen entrichten
 jährlich eine Konzessionsabgabe von 1 Franken pro Anschluss. Stichtag für die
 Berechnung ist jeweils der 1. Januar des Rechnungsjahres oder der Tag der Betriebsaufnahme.
-
 2 Für das Jahr, in welchem die Konzession erlischt, wird eine Berichtigung pro rata
-
 verfügt.
+
 Art. 32
 
 Inhaber einer Konzession für die drahtlos-terrestrische
@@ -920,11 +909,8 @@ Weiterverbreitung
 
 ten jährlich eine Konzessionsabgabe von einem halben Prozent ihrer Einnahmen aus
 der Weiterverbreitung.
-2 Die Abgabe wird aufgrund der im vorangegangenen Kalenderjahr erzielten Ein-
-
-nahmen aus der Weiterverbreitung erhoben.
+2 Die Abgabe wird aufgrund der im vorangegangenen Kalenderjahr erzielten Einnahmen aus der Weiterverbreitung erhoben.
 3 Im ersten Betriebsjahr des Weiterverbreiters wird die Abgabe aufgrund der im
-
 Voranschlag budgetierten Einnahmen aus der Weiterverbreitung erhoben. Erweist
 sich der erhobene Betrag als zu hoch oder zu niedrig, wird eine Rückvergütung
 beziehungsweise ein Nachbezug verfügt.
@@ -946,9 +932,9 @@ a.
 sie nicht mehr als 200 Teilnehmeranschlüsse im Sinne von Artikel 26 über
 Leitungen bedienen;
 
-784.401
-
 Radio und Fernsehen – V
+
+784.401
 
 b.
 
@@ -980,26 +966,25 @@ Behandlungsgebühren
 Gesuchen um Konzessionsänderung, für die Einschränkung, die Suspendierung, den
 Widerruf oder den Entzug der Konzession sowie für die Behandlung von Gesuchen
 um Erteilung von Genehmigungen in den Fällen, die durch das Gesetz, diese Verordnung oder die Konzessionen vorgeschrieben sind, beträgt bei:
+Franken
+
 a.
 
-Dauerveranstaltungen und Versuche mit neuen
-Technologien
+Dauerveranstaltungen und Versuche mit neuen Technologien
 
-500–10 000 Franken
+500–10 000
 
 b.
 
-Veranstaltungen von kurzer Dauer und
-Weiterverbreitungskonzessionen
+Veranstaltungen von kurzer Dauer und Weiterverbreitungskonzessionen
 
-200– 5 000 Franken
+200– 5 000
 
 c.
 
-Verfügungen in den Bereichen Verbreitung,
-Weiterverbreitung und Aufsicht
-
-200– 5 000 Franken
+Verfügungen in den Bereichen Verbreitung, Weiterverbreitung
+und Aufsicht
+200– 5 000
 
 2 Bei der Festsetzung der Gebühr berücksichtigt die Behörde die Bedeutung des
 
@@ -1124,7 +1109,7 @@ Schweiz aufhalten;
 
 b.22 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher der dritten und vierten Pflegebedarfsstufe nach den
 Artikeln 9 Absatz 4 und 9a Absatz 2 der Krankenpflege-Leistungsverordnung vom 29. September 199523 entspricht;
-c.–d. ... 24
+c.–d. ...24
 e.
 
 Bundesbehörden für den Empfang von Radio- und Fernsehprogrammen in
@@ -1166,24 +1151,33 @@ Empfangsgebühren
 Franken
 
 a.
-b.
-c.
-d.
 
 für den privaten Radioempfang
+
+13.75
+
+b.
+
 für den gewerblichen Radioempfang
+
+18.20
+
+c.
+
 für den privaten Fernsehempfang
+
+22.90
+
+d.
+
 für den gewerblichen Fernsehempfang
 
-13.20
-17.45
-22.—
-29.10.27
+30.35.27
 
 2 Die Gebührenpflicht beginnt am ersten Tag des Monats nach der Vorbereitung
 
 oder der Inbetriebnahme des Empfangsgerätes. Sie endet am letzten Tag des Monates, in dem die Einstellung des Betriebes mitgeteilt wird.
-3 ... 28
+3 ...28
 4 Für
 
 jede erfolglose Mahnung kann die Inkassostelle von säumigen Gebührenpflichtigen eine kostendeckende pauschale Entschädigung fordern.29
@@ -1196,7 +1190,6 @@ Gebührenbefreiung
 
 bühr.
 2 Auf schriftliches Gesuch hin werden AHV- oder IV-Berechtigte, die Leistungen
-
 nach dem Bundesgesetz vom 19. März 196530 über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung erhalten, von der Gebührenpflicht befreit.31
 3 Wird das Gesuch gutgeheissen, endet die Gebührenpflicht am letzten Tag des
@@ -1214,8 +1207,8 @@ Monats, in dem das Gesuch um Gebührenbefreiung eingereicht worden ist.32
 
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 (AS 1999 1845).
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 2035).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3482).
 Aufgehoben durch Ziff. I der V vom 27. Juni 2001 (AS 2001 1680).
 Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1680).
@@ -1476,9 +1469,8 @@ Vollzug
 
 Departement vollzieht diese Verordnung und erlässt die Ausführungsvorschriften.
 
-2 Im Geltungsbereich dieser Verordnung kann das Departement internationale Ver-
+2 Im Geltungsbereich dieser Verordnung kann das Departement internationale Verträge technischen und administrativen Inhalts schliessen, nachdem die davon betroffenen Departemente konsultiert worden sind.
 
-träge technischen und administrativen Inhalts schliessen, nachdem die davon betroffenen Departemente konsultiert worden sind.
 Art. 57
 
 Aufhebung des bisherigen Rechts
