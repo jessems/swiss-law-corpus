@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG)"
 short: "LFG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030101-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 748.0
 
 (Luftfahrtgesetz, LFG)1
-vom 21. Dezember 1948 (Stand am 5. November 2002)
+vom 21. Dezember 1948 (Stand am 28. Januar 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36 und 37ter der Bundesverfassung2,3
@@ -2114,9 +2114,7 @@ Luftfahrtgeräten
 
 getragenen Luftfahrzeuge sowie die Lärmentwicklung und Schadstoffemission der Luftfahrzeuge mit motorischem Antrieb sind zu prüfen.131
 2 Das Departement erlässt Bestimmungen über die Anforderungen an
-die Lufttüchtigkeit. Ferner erlässt es im Einvernehmen mit dem Eidgenössischen Departement des Innern Bestimmungen über die zulässige
-Lärmentwicklung und Schadstoffemission der Luftfahrzeuge mit
-motorischem Antrieb.132
+die Lufttüchtigkeit sowie über die Begrenzung der Lärm- und Schadstoffemissionen der Luftfahrzeuge mit motorischem Antrieb.132
 3 Das
 
 Bundesamt erlässt eine Prüfordnung. Es bestimmt, welche
@@ -2134,6 +2132,7 @@ deutliche Kennzeichen zu tragen.
 
 Bundesamt bestimmt die Art der Kennzeichen, soweit diese
 nicht durch zwischenstaatliche Vereinbarungen festgesetzt sind.
+
 128
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
@@ -2144,8 +2143,9 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1973 1738 1750; BBl 1971 I 266).
 131 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
-132 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
+132 Fassung gemäss Anh. Ziff. II 8 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
 129
 
 31
