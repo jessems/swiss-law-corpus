@@ -5,33 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Legge federale del 3 febbraio 1995 sull'esercito e sull'amministrazione militare (Legge militare, LM)"
 short: "LM"
 lang: "it"
-version: "1999-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/19990301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-19990301-it-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20000101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Legge federale
-sull'esercito e sull'amministrazione militare
+sull’esercito e sull’amministrazione militare
 
 510.10
 
 (Legge militare, LM)
-del 3 febbraio 1995 (Stato 16 marzo 1999)
+del 3 febbraio 1995 (Stato 21 dicembre 1999)
 
-L'Assemblea federale della Confederazione Svizzera,
-visti gli articoli 18 a 22, 45bis e 69 della Costituzione federale1;
+L’Assemblea federale della Confederazione Svizzera,
+visti gli articoli 18 a 22, 45 bis e 69 della Costituzione federale 1;
 vista la competenza generale della Confederazione in materia
 di affari esteri;
-visto il messaggio del Consiglio federale dell'8 settembre 19932,
+visto il messaggio del Consiglio federale dell’8 settembre 19932,
 decreta:
 
-Titolo primo: Missione dell'esercito
+Titolo primo: Missione dell’esercito
 Art. 1
-1 L'esercito contribuisce alla prevenzione della guerra e pertanto al mantenimento
+1 L’esercito contribuisce alla prevenzione della guerra e pertanto al mantenimento
 
 della pace.
 2 Difende la Svizzera e la sua popolazione e contribuisce alla loro protezione.
-3 Nell'ambito della sua missione, deve inoltre:
+3 Nell’ambito della sua missione, deve inoltre:
 
 a.
 
@@ -60,12 +60,9 @@ a.
 
 l'obbligo di leva (art. 7 a 9);
 
-b.
-
-l'obbligo di prestare servizio militare (art. 12);
-
 RU 1995 4093
-1 RS 101
+1 [CS 1 3; RU 1958 375, 1966 1714 1992 1578]. Vedi ora gli art. 40, 45, 58 a 60 e 118
+della Cost. federale del 18 apr. 1999 (RS 101).
 2 FF 1993 IV 1
 
 1
@@ -74,17 +71,21 @@ RU 1995 4093
 
 Organizzazione e amministrazione
 
+b.
+
+l’obbligo di prestare servizio militare (art. 12);
+
 c.
 
-l'obbligo di prestare servizio civile (art. 26);
+l’obbligo di prestare servizio civile (art. 26);
 
 d.
 
-l'obbligo di pagare la tassa d'esenzione (art. 26);
+l’obbligo di pagare la tassa d’esenzione (art. 26);
 
 e.
 
-l'obbligo di notificazione (art. 27).
+l’obbligo di notificazione (art. 27).
 
 Art. 3
 
@@ -92,24 +93,18 @@ Servizio militare della cittadina svizzera
 
 1 Ogni Svizzera può annunciarsi volontariamente per il servizio militare.
 2 Se il suo annuncio è accolto, deve partecipare al reclutamento. È tenuta al servizio
-
 militare se è dichiarata abile al servizio e se si impegna ad assumere la funzione prevista per lei.
-3 Ha i medesimi diritti e obblighi degli Svizzeri soggetti all'obbligo di prestare servizio
+3 Ha i medesimi diritti e obblighi degli Svizzeri soggetti all'obbligo di prestare servizio militare. Il Consiglio federale può prevedere eccezioni, in particolare per
+quanto concerne il proscioglimento del servizio militare, la durata dei servizi, l'impiego e la promozione.
 
-militare. Il Consiglio federale può prevedere eccezioni, in particolare per quanto
-concerne il proscioglimento del servizio militare, la durata dei servizi, l'impiego e la
-promozione.
 Art. 4
 
 Svizzeri all'estero
 
 1 In tempo di pace gli Svizzeri all'estero sono esentati dal reclutamento e dall'obbligo
 
-di prestare servizio militare. Il Consiglio federale può prevedere eccezioni,
-segnatamente per gli Svizzeri all'estero che si trovano in Stati limitrofi.
-2 Gli Svizzeri all'estero possono presentarsi volontariamente al reclutamento e prestare
-
-servizi d'istruzione.
+di prestare servizio militare. Il Consiglio federale può prevedere eccezioni, segnatamente per gli Svizzeri all'estero che si trovano in Stati limitrofi.
+2 Gli Svizzeri all'estero possono presentarsi volontariamente al reclutamento e prestare servizi d'istruzione.
 3 Di regola entrano in servizio soltanto per il servizio di difesa nazionale (art. 76).
 4 Le persone che rientrano in Svizzera dopo aver dimorato per più di sei anni inin-
 
@@ -128,10 +123,9 @@ Art. 5
 
 Persone con doppia cittadinanza
 
-1 Gli Svizzeri che posseggono la cittadinanza di un altro Stato e che vi hanno adempito
+1 Gli Svizzeri che posseggono la cittadinanza di un altro Stato e che vi hanno adem-
 
-i loro obblighi militari o vi hanno fornito prestazioni sostitutive non sono soggetti
-all'obbligo di prestare servizio militare in Svizzera. Il Consiglio federale può
+pito i loro obblighi militari o vi hanno fornito prestazioni sostitutive non sono soggetti all'obbligo di prestare servizio militare in Svizzera. Il Consiglio federale può
 prevedere eccezioni.
 2 Rimangono salvi l'obbligo di notificazione e l'obbligo di pagare la tassa d'esenzione.
 3 Il Consiglio federale disciplina i particolari. Può stipulare accordi con altri Stati sul
@@ -153,32 +147,31 @@ Attribuzione e assegnazione di altre persone
 
 a.
 
-gli Svizzeri e le Svizzere che non sono soggetti all'obbligo di prestare servizio
-di protezione civile e che si pongono volontariamente a disposizione dell'esercito;
+gli Svizzeri e le Svizzere che non sono soggetti all'obbligo di prestare servizio di protezione civile e che si pongono volontariamente a disposizione
+dell'esercito;
 
 b.
 
 per il servizio attivo, le persone che sono state escluse dal servizio militare
 giusta gli articoli 21 a 23.
 
-2 Le persone attribuite o assegnate all'esercito hanno i medesimi diritti e obblighi degli
+2 Le persone attribuite o assegnate all'esercito hanno i medesimi diritti e obblighi
 
-altri militari. Il Consiglio federale può prevedere eccezioni.
+degli altri militari. Il Consiglio federale può prevedere eccezioni.
 
-Capitolo 2: Contenuto dell'obbligo militare
+Capitolo 2: Contenuto dell’obbligo militare
 Sezione 1: Obbligo di leva
 Art. 7
 
 Annuncio per la registrazione nel controllo militare
 
-1 Chi è soggetto all'obbligo militare deve annunciarsi presso le autorità competenti per
+1 Chi è soggetto all'obbligo militare deve annunciarsi presso le autorità competenti
 
-la registrazione nel controllo militare. Il libretto di servizio gli è consegnato. Gli
+per la registrazione nel controllo militare. Il libretto di servizio gli è consegnato. Gli
 Svizzeri all'estero si annunciano presso la rappresentanza svizzera competente.
 2 L'obbligo di annunciarsi comincia all'inizio dell'anno in cui la persona soggetta
 
-all'obbligo militare compie 19 anni e si estingue alla fine dell'anno in cui essa compie
-41 anni.
+all'obbligo militare compie 19 anni e si estingue alla fine dell'anno in cui essa compie 41 anni.
 Art. 8
 
 Obbligo di partecipare al reclutamento
@@ -215,30 +208,30 @@ esaminate per appurare se sono idonee e posseggono le conoscenze per svolgere fu
 d.
 
 interrogate circa i loro interessi personali;
-
 3
 
 510.10
+
 e.
 
 Organizzazione e amministrazione
 
-attribuite per una funzione militare ad un'Arma o ad un servizio ausiliare
-dell'esercito.
+attribuite per una funzione militare ad un’Arma o ad un servizio ausiliare
+dell’esercito.
 
-2 Il Consiglio federale disciplina il reclutamento delle persone soggette all'obbligo di
+2 Il Consiglio federale disciplina il reclutamento delle persone soggette all’obbligo di
 
-leva che presentano una domanda d'ammissione al servizio civile.
+leva che presentano una domanda d’ammissione al servizio civile.
 Art. 10
 
 Libretto di servizio
 
-Il libretto di servizio serve da documento che attesta l'adempimento dell'obbligo militare.
+Il libretto di servizio serve da documento che attesta l’adempimento dell’obbligo militare.
 Art. 11
 
 Competenza e ripartizione dei costi
 
-1 I Comuni di domicilio e i Comuni d'attinenza notificano gratuitamente ogni anno
+1 I Comuni di domicilio e i Comuni d’attinenza notificano gratuitamente ogni anno
 
 alle autorità militari cantonali le persone soggette all'obbligo di leva.
 2 I Cantoni hanno i compiti seguenti:
@@ -308,17 +301,17 @@ Art. 13
 
 510.10
 
-Durata dell'obbligo di prestare servizio militare
+Durata dell’obbligo di prestare servizio militare
 
-1 L'obbligo di prestare servizio militare comincia all'inizio dell'anno in cui la persona
+1 L’obbligo di prestare servizio militare comincia all’inizio dell’anno in cui la persona
 
 che vi è soggetta compie 20 anni. È fatto salvo l'articolo 82.
 2 L'obbligo di prestare servizio militare dura:
 
 a.
 
-per gli ufficiali subalterni, i sottufficiali, gli appuntati e i soldati, sino alla fine
-dell'anno in cui compiono 42 anni;
+per gli ufficiali subalterni, i sottufficiali, gli appuntati e i soldati, sino alla
+fine dell'anno in cui compiono 42 anni;
 
 b.
 
@@ -331,8 +324,8 @@ per gli ufficiali superiori, sino alla fine dell'anno in cui compiono 52 anni;
 
 d.
 
-per gli alti ufficiali superiori, sino alla fine dell'anno in cui compiono 52 anni;
-se necessario, sino alla fine dell'anno in cui compiono 62 anni.
+per gli alti ufficiali superiori, sino alla fine dell'anno in cui compiono 52
+anni; se necessario, sino alla fine dell'anno in cui compiono 62 anni.
 
 3 Le persone che in virtù della loro attività professionale o delle loro conoscenze
 
@@ -346,8 +339,8 @@ designa le relative attività.
 
 a.
 
-prevedere eccezioni ai limiti superiori di età per gli alti ufficiali superiori e per
-gli ufficiali superiori;
+prevedere eccezioni ai limiti superiori di età per gli alti ufficiali superiori e
+per gli ufficiali superiori;
 
 b.
 
@@ -359,8 +352,8 @@ Art. 14
 
 Impiego ulteriore
 
-Dopo aver adempito l'obbligo di prestare servizio militare i militari possono continuare ad essere impiegati al massimo sino alla fine dell'anno in cui compiono 65 anni,
-se forniscono prestazioni importanti per l'esercito o per altri settori della difesa
+Dopo aver adempito l'obbligo di prestare servizio militare i militari possono continuare ad essere impiegati al massimo sino alla fine dell'anno in cui compiono 65
+anni, se forniscono prestazioni importanti per l'esercito o per altri settori della difesa
 integrata e vi acconsentono per scritto.
 Art. 15
 
@@ -373,6 +366,7 @@ compiti fuori del servizio.
 5
 
 510.10
+
 Art. 16
 
 Organizzazione e amministrazione
@@ -382,8 +376,9 @@ Servizio militare non armato
 1 La persona obbligata a prestare servizio militare che non può conciliare con la pro-
 
 pria coscienza il servizio militare armato presta servizio militare senz'arma.3
-2 In merito alle domande d'ammissione al servizio militare non armato decidono
+2 In merito alle domande d'ammissione al servizio militare non armato
 
+decidono
 speciali istanze d'autorizzazione. Il Consiglio federale ne disciplina la competenza e
 l'organizzazione.
 Art. 17
@@ -392,24 +387,22 @@ Esenzione dei parlamentari
 
 1 I membri dell'Assemblea federale sono esentati, durante le sessioni e le sedute delle
 
-commissioni e dei gruppi delle Camere federali, dal servizio d'istruzione e dal servizio
-d'appoggio.
-2 Devono ricuperare soltanto il servizio d'istruzione per conseguire un grado superiore
+commissioni e dei gruppi delle Camere federali, dal servizio d'istruzione e dal servizio d'appoggio.
+2 Devono ricuperare soltanto il servizio d'istruzione per conseguire un grado supe-
 
-o per svolgere una nuova funzione.
+riore o per svolgere una nuova funzione.
 Art. 18
 
 Esenzione dal servizio per attività indispensabili
 
-1 Sono esentati dall'obbligo di prestare servizio militare, finché durano le loro funzioni
+1 Sono esentati dall'obbligo di prestare servizio militare, finché durano le loro fun-
 
-o il loro impiego:
+zioni o il loro impiego:
+a.
 
 3
 
 6
-
-a.
 
 i membri del Consiglio federale, il cancelliere della Confederazione e i vicecancellieri;
 
@@ -450,19 +443,19 @@ i.
 
 i membri professionisti dei corpi di pompieri e dei servizi di difesa riconosciuti dallo Stato.
 
-Nuovo testo giusta il n. 6 dell'all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+Nuovo testo giusta il n. 6 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° ott. 1996 (RS 824.0).
 
 Esercito e amministrazione militare - LF
 
 510.10
 
-2 In casi eccezionali debitamente motivati, il Dipartimento federale della difesa, della
+2 In
 
-protezione della popolazione e dello sport4 può esentare altri membri professionisti di
-istituzioni e di servizi pubblici e privati che svolgono attività vitali o indispensabili
-per il soccorso urgente o in caso di catastrofi, nella misura in cui non sono
-assolutamente indispensabili all'esercito per compiti analoghi.
+casi eccezionali debitamente motivati, il Dipartimento federale della difesa,
+della protezione della popolazione e dello sport4 può esentare altri membri professionisti di istituzioni e di servizi pubblici e privati che svolgono attività vitali o indispensabili per il soccorso urgente o in caso di catastrofi, nella misura in cui non
+sono assolutamente indispensabili all'esercito per compiti analoghi.
+
 3 I membri del Consiglio federale, il cancelliere della Confederazione e i vicecan-
 
 cellieri sono esentati d'ufficio; le altre persone su richiesta. La richiesta è presentata
@@ -502,19 +495,19 @@ nunciata da un tribunale penale per crimine o delitto viene escluso dal servizio
 
 essere riammessa a prestare servizio militare, al più presto quattro anni dopo aver
 scontato la pena; in caso di sospensione condizionale della pena, al più presto alla
-scadenza del periodo di prova. Per la riammissione, l'autorità competente può chiedere
-rapporti di polizia concernenti la persona interessata.
-3 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e la
+scadenza del periodo di prova. Per la riammissione, l'autorità competente può chiedere rapporti di polizia concernenti la persona interessata.
+3 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e
 
-riammissione.
+la riammissione.
 
 4
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifi cazione è stato tenuto conto in tutto il presente testo.
 
 7
 
 510.10
+
 Art. 22
 
 Organizzazione e amministrazione
@@ -522,12 +515,12 @@ Organizzazione e amministrazione
 Esclusione delle persone sotto tutela
 
 1 Gli ufficiali e i sottufficiali posti sotto tutela vengono esclusi dal servizio militare.
-2 Se la tutela viene revocata, la persona esclusa può, su sua richiesta, essere riammessa
+2 Se la tutela viene revocata, la persona esclusa può, su sua richiesta, essere riam-
 
-al servizio militare.
-3 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e la
+messa al servizio militare.
+3 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e
 
-riammissione.
+la riammissione.
 Art. 23
 
 Esclusione per fallimento e pignoramento
@@ -538,28 +531,29 @@ di carenza di beni, vengono esclusi dal servizio militare.
 2 L'esclusione può essere omessa se l'insolvenza non è da attribuirsi a leggerezza o
 
 contegno fraudolento dell'ufficiale o del sottufficiale.
-3 Se il motivo dell'esclusione viene a cadere, la persona esclusa può essere riammessa
+3 Se il motivo dell'esclusione viene a cadere, la persona esclusa può essere riam-
 
-al servizio militare.
-4 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e la
+messa al servizio militare.
+4 Il Consiglio federale disciplina la competenza per la decisione circa l'esclusione e
 
-riammissione. L'autorità competente può richiedere rapporti di polizia concernenti la
-persona interessata.
+la riammissione. L'autorità competente può richiedere rapporti di polizia concernenti
+la persona interessata.
 Art. 24
 
 Rimozione dalla funzione ed esclusione per incapacità
 
-1 Gli ufficiali e i sottufficiali incapaci vengono rimossi dal comando o dalla funzione.
+1 Gli ufficiali e i sottufficiali incapaci vengono rimossi dal comando o dalla funzio-
 
-Possono essere esclusi dal servizio militare.
+ne. Possono essere esclusi dal servizio militare.
 2 Il Consiglio federale disciplina la competenza e la procedura.
 
 Art. 25
 
 Obblighi fuori del servizio
 
-1 Fuori del servizio le persone soggette all'obbligo di prestare servizio militare devono:
+1 Fuori del servizio le persone soggette all'obbligo di prestare servizio militare de-
 
+vono:
 a.
 
 custodire al sicuro l'equipaggiamento personale e provvedere alla sua manutenzione (art. 112);
@@ -586,7 +580,7 @@ Esercito e amministrazione militare - LF
 
 510.10
 
-Sezione 3: Servizio civile e tassa d'esenzione
+Sezione 3: Servizio civile e tassa d’esenzione
 Art. 26
 1 Chi non adempie l'obbligo militare prestando servizio militare o servizio civile è
 
@@ -629,15 +623,15 @@ vizio militare.
 cifico lo esigano.
 3 Il Consiglio federale o, nel caso di chiamate in servizio cantonali per il servizio
 
-d'ordine, l'autorità cantonale emanano le disposizioni necessarie concernenti i diritti e
-gli obblighi dei militari.
+d'ordine, l'autorità cantonale emanano le disposizioni necessarie concernenti i diritti
+e gli obblighi dei militari.
 Art. 29
 
 Sostentamento
 
-1 I militari in servizio ricevono dallo Stato il soldo e la sussistenza. Lo Stato provvede
+1 I militari in servizio ricevono dallo Stato il soldo e la sussistenza. Lo Stato provve-
 
-al loro alloggio e assume le spese per i viaggi di servizio.
+de al loro alloggio e assume le spese per i viaggi di servizio.
 2 L'Assemblea federale emana le disposizioni concernenti il soldo, la sussistenza,
 
 l'alloggio e i viaggi di servizio (art. 149).
@@ -645,6 +639,7 @@ l'alloggio e i viaggi di servizio (art. 149).
 9
 
 510.10
+
 Art. 30
 
 Organizzazione e amministrazione
@@ -683,8 +678,8 @@ Obbligo di mantenere il segreto
 
 1 I militari sono tenuti a mantenere il segreto circa gli affari di cui hanno conoscenza
 
-nelle loro attività di servizio, per quanto tali affari debbano restare segreti in virtù della
-loro importanza o di prescrizioni particolari.
+nelle loro attività di servizio, per quanto tali affari debbano restare segreti in virtù
+della loro importanza o di prescrizioni particolari.
 2 L'obbligo di mantenere il segreto vale anche dopo aver lasciato l'esercito.
 
 Capitolo 3: Malattia e infortunio
@@ -698,8 +693,8 @@ Art. 35
 
 Lotta contro le malattie trasmissibili o gravi
 
-Per combattere le malattie trasmissibili o gravi, il Consiglio federale può ordinare per
-i militari provvedimenti medici obbligatori.
+Per combattere le malattie trasmissibili o gravi, il Consiglio federale può ordinare
+per i militari provvedimenti medici obbligatori.
 
 10
 
@@ -722,21 +717,21 @@ superiore e la decisione di quest'ultima dinanzi al dipartimento federale compet
 La decisione del dipartimento è definitiva.
 3 Le decisioni delle direzioni militari cantonali sono impugnabili direttamente al Di-
 
-partimento federale della difesa, della protezione della popolazione e dello sport, se il
-diritto cantonale non prevede dapprima il ricorso al governo cantonale.
-4 Il reclamo e il ricorso sono evasi con procedura semplice, rapida e gratuita. Entrambi
+partimento federale della difesa, della protezione della popolazione e dello sport, se
+il diritto cantonale non prevede dapprima il ricorso al governo cantonale.
+4 Il reclamo e il ricorso sono evasi con procedura semplice, rapida e gratuita. En-
 
-sono privi d'effetto sospensivo. In casi eccezionali e per ragioni particolari, l'autorità
-adita può tuttavia conferir loro tale effetto.
+trambi sono privi d'effetto sospensivo. In casi eccezionali e per ragioni particolari,
+l'autorità adita può tuttavia conferir loro tale effetto.
 5 Il Consiglio federale disciplina i particolari.
 
 Art. 37
 
 Affari in materia di comando
 
-1 Sono affari in materia di comando ai sensi dell'articolo 3 lettera d della legge federale
+1 Sono affari in materia di comando ai sensi dell'articolo 3 lettera d della legge fede-
 
-sulla procedura amministrativa5 tutti gli ordini pronunciati da capi militari. Il
+rale sulla procedura amministrativa5 tutti gli ordini pronunciati da capi militari. Il
 Consiglio federale stabilisce quali ordini emanati da autorità militari federali e cantonali circa l'impiego di un militare sono pure considerati affari in materia di comando.
 2 Anche gli affari in materia di comando sono impugnabili con reclamo.
 
@@ -745,9 +740,8 @@ Art. 38
 Domanda di revisione in casi speciali
 
 Contro chiamate in servizio, decisioni concernenti differimento del servizio, servizio
-anticipato, servizio volontario e dispensa dal servizio d'appoggio o dal servizio attivo
-i militari possono presentare una domanda di revisione. In questi casi non è ammesso
-il reclamo
+anticipato, servizio volontario e dispensa dal servizio d'appoggio o dal servizio attivo i militari possono presentare una domanda di revisione. In questi casi non è
+ammesso il reclamo
 Art. 39
 
 Ricorso contro la valutazione dell'abilità al servizio militare
@@ -773,15 +767,15 @@ RS 172.021
 
 Organizzazione e amministrazione
 
-è retta dalla legge federale sulla procedura amministrativa6, mentre quella dinanzi alle
-autorità cantonali dal pertinente diritto cantonale.
-2 Le decisioni delle istanze d'autorizzazione per il servizio militare non armato (art. 16
+è retta dalla legge federale sulla procedura amministrativa6, mentre quella dinanzi
+alle autorità cantonali dal pertinente diritto cantonale.
+2 Le
 
-cpv. 2) possono essere impugnate al Dipartimento federale della difesa, della
-protezione della popolazione e dello sport, e la decisione di quest'ultimo al Consiglio
-federale.
+decisioni delle istanze d'autorizzazione per il servizio militare non armato
+(art. 16 cpv. 2) possono essere impugnate al Dipartimento federale della difesa, della
+protezione della popolazione e dello sport, e la decisione di quest'ultimo al Consiglio federale.
 
-Titolo quarto: Istruzione dell'esercito
+Titolo quarto: Istruzione dell’esercito
 Capitolo 1: Disposizioni generali
 Art. 41
 
@@ -849,25 +843,24 @@ Servizi volontari
 
 1 Se esigenze militari lo giustificano, i militari possono essere ammessi a prestare
 
-servizio volontario. Quest'ultimo vale come servizio d'istruzione.
-2 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+servizio volontario. Quest’ultimo vale come servizio d’istruzione.
+2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-ne disciplina il computo sul totale obbligatorio di giorni di servizio.
+sport ne disciplina il computo sul totale obbligatorio di giorni di servizio.
 Art. 45
 
-Computo di servizi prestati all'estero
+Computo di servizi prestati all’estero
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
-può computare parzialmente o, in via eccezionale, integralmente sul totale obbligatorio di giorni di servizio l'impiego e l'istruzione di militari all'estero nonché i relativi
-servizi preparatori.
+può computare parzialmente o, in via eccezionale, integralmente sul totale obbligatorio di giorni di servizio l'impiego e l'istruzione di militari all'estero nonché i relativi servizi preparatori.
 Art. 46
 
 Obiettivi e condotta dell'istruzione
 
 1 L'istruzione è organizzata a tutti i livelli in funzione della missione dell'esercito.
-2 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-stabilisce gli obiettivi e la condotta dell'istruzione per l'impiego dell'esercito.
+sport stabilisce gli obiettivi e la condotta dell'istruzione per l'impiego dell'esercito.
 Art. 47
 
 Personale insegnante
@@ -886,9 +879,9 @@ c.
 
 specialisti e conferenzieri.
 
-2 Gli istruttori sono ufficiali o sottufficiali professionisti. A loro è affidata l'istruzione
+2 Gli istruttori sono ufficiali o sottufficiali professionisti. A loro è affidata l'istru-
 
-di base e l'istruzione dei quadri nelle scuole e nei corsi. Possono inoltre essere
+zione di base e l'istruzione dei quadri nelle scuole e nei corsi. Possono inoltre essere
 impiegati per compiti speciali. Sono agenti della Confederazione.
 3 Gli insegnanti specialisti assolvono compiti d'istruzione limitati al loro ambito spe-
 
@@ -906,13 +899,12 @@ Art. 48
 
 Istruzione e prontezza d'impiego delle truppe
 
-1 I comandanti di truppa sono responsabili dell'istruzione e della prontezza d'impiego
+1 I comandanti di truppa sono responsabili dell'istruzione e della prontezza d'im-
 
-delle truppe loro subordinate.
+piego delle truppe loro subordinate.
 2 Di regola, le truppe subordinate direttamente al Comando dell'esercito (truppe d'ar-
 
 mata) sono assegnate per l'istruzione ad una Grande Unità o ad un ufficio federale.
-
 13
 
 510.10
@@ -924,35 +916,34 @@ Art. 49
 
 Scuola reclute
 
-1 Di regola, le persone soggette all'obbligo di prestare servizio militare assolvono la
+1 Di regola, le persone soggette all’obbligo di prestare servizio militare assolvono la
 
-scuola reclute nell'anno in cui compiono 20 anni.
-2 I reclutati che alla fine dell'anno in cui compiono 27 anni non hanno ancora assolto
+scuola reclute nell’anno in cui compiono 20 anni.
+2 I reclutati che alla fine dell’anno in cui compiono 27 anni non hanno ancora assolto
 
 la scuola reclute non sono più soggetti all'obbligo di prestare servizio militare. Il
-Consiglio federale può prevedere la possibilità di assolvere la scuola reclute più tardi.
-Gli interessati devono dare il loro consenso.
+Consiglio federale può prevedere la possibilità di assolvere la scuola reclute più
+tardi. Gli interessati devono dare il loro consenso.
 3 Il Consiglio federale stabilisce la durata della scuola reclute.
 
 Art. 50
 
 Corsi speciali7
 
-Dopo aver assolto la scuola reclute gli specialisti possono completare la loro istruzione
-in corsi speciali8 .
+Dopo aver assolto la scuola reclute gli specialisti possono completare la loro istruzione in corsi speciali8 .
 
-Capitolo 3: Servizi d'istruzione delle formazioni
+Capitolo 3: Servizi d’istruzione delle formazioni
 Art. 51
 
 Corsi di ripetizione
 
 1 Le persone soggette all'obbligo di prestare servizio militare assolvono corsi di ri-
 
-petizione. Questi vengono di regola prestati nella formazione in cui gli interessati sono
-incorporati.
-2 Il Consiglio federale stabilisce la durata e la frequenza dei corsi di ripetizione. Tiene
+petizione. Questi vengono di regola prestati nella formazione in cui gli interessati
+sono incorporati.
+2 Il Consiglio federale stabilisce la durata e la frequenza dei corsi di ripetizione.
 
-conto in particolare delle esigenze dell'istruzione e della prontezza d'impiego.
+Tiene conto in particolare delle esigenze dell'istruzione e della prontezza d'impiego.
 Art. 52
 
 Corsi particolari9
@@ -965,9 +956,9 @@ Art. 53
 
 Lavori di preparazione e di licenziamento
 
-1 I militari possono essere chiamati in servizio per preparare servizi d'istruzione e per
+1 I militari possono essere chiamati in servizio per preparare servizi d'istruzione e
 
-lavori di licenziamento.
+per lavori di licenziamento.
 2 Il Consiglio federale stabilisce la durata dei servizi corrispondenti.
 
 7
@@ -1001,9 +992,9 @@ Art. 55
 Istruzione degli allievi caporali
 
 1 Gli allievi caporali assolvono una scuola sottufficiali.
-2 I caporali di nuova nomina assolvono un servizio d'istruzione di regola in una scuola
+2 I caporali di nuova nomina assolvono un servizio d'istruzione di regola in una
 
-reclute della loro Arma.
+scuola reclute della loro Arma.
 3 Il Consiglio federale stabilisce la durata dei servizi d'istruzione.
 
 Art. 56
@@ -1011,17 +1002,19 @@ Art. 56
 Istruzione degli allievi tenenti
 
 1 Gli allievi tenenti assolvono una scuola ufficiali.
-2 I tenenti di nuova nomina assolvono un servizio d'istruzione di regola in una scuola
+2I
 
-reclute della loro Arma.
+tenenti di nuova nomina assolvono un servizio d'istruzione di regola in una
+scuola reclute della loro Arma.
+
 3 Il Consiglio federale stabilisce la durata dei servizi d'istruzione.
 
 Art. 57
 
 Altri servizi d'istruzione
 
-Il Consiglio federale disciplina quali altri servizi d'istruzione devono essere assolti per
-conseguire un grado superiore, per esercitare una nuova funzione o per un nuovo
+Il Consiglio federale disciplina quali altri servizi d'istruzione devono essere assolti
+per conseguire un grado superiore, per esercitare una nuova funzione o per un nuovo
 addestramento.
 Art. 58
 
@@ -1032,7 +1025,7 @@ sottufficiali, in particolare corsi ed esercitazioni nell'ambito della difesa in
 lavori di stato maggiore, servizi di giudice da campo nelle esercitazioni, nonché servizi per il controllo di impianti.
 
 Capitolo 5:
-Servizio nelle scuole, nei corsi e nell'amministrazione militare
+Servizio nelle scuole, nei corsi e nell’amministrazione militare
 Art. 59
 1 Per quanto necessario, le autorità militari possono convocare militari per l'organiz-
 
@@ -1091,13 +1084,19 @@ Sussidi della Confederazione
 
 ciazioni militari e delle società per l'istruzione e il perfezionamento, sempreché dette
 attività siano d'interesse per la difesa nazionale e vengano eseguite secondo le pertinenti prescrizioni.
-2 Sussidia le associazioni di tiro riconosciute nell'organizzazione degli esercizi di tiro
+2 Sussidia le associazioni di tiro riconosciute nell'organizzazione degli esercizi di
 
-con armi e munizione di ordinanza.
+tiro con armi e munizione di ordinanza.
 3 Il Consiglio federale designa ulteriori attività sussidiate dalla Confederazione.
 4 La Confederazione organizza corsi d'istruzione.
 
+16
+
+Esercito e amministrazione militare - LF
+
 Art. 63
+
+510.10
 
 Tiro obbligatorio
 
@@ -1105,20 +1104,15 @@ Tiro obbligatorio
 
 vono assolvere annualmente gli esercizi di tiro obbligatorio fuori del servizio:
 a.
-16
 
 sottufficiali, appuntati e soldati equipaggiati con il fucile d'assalto;
 
-Esercito e amministrazione militare - LF
-
 b.
 
-510.10
-
-ufficiali subalterni che fanno parte di un'Arma o di un servizio ausiliario equipaggiati con il fucile d'assalto.
+ufficiali subalterni che fanno parte di un'Arma o di un servizio ausiliario
+equipaggiati con il fucile d'assalto.
 
 2 Questi esercizi di tiro vengono organizzati da società di tiro e sono gratuiti per i
-
 tiratori.
 3 Il Consiglio federale può prevedere che ufficiali subalterni adempiano il tiro ob-
 
@@ -1126,10 +1120,10 @@ bligatorio con la pistola invece che con il fucile d'assalto.
 4 Il Consiglio federale può disciplinare altrimenti la durata di quest'obbligo e preve-
 
 dere eccezioni.
-5 Chi non assolve il tiro obbligatorio deve seguire un corso di tiro per ritardatari, senza
+5 Chi non assolve il tiro obbligatorio deve seguire un corso di tiro per ritardatari,
 
-soldo. Chi non consegue i risultati minimi richiesti deve assolvere un corso di tiro,
-con diritto al soldo.
+senza soldo. Chi non consegue i risultati minimi richiesti deve assolvere un corso di
+tiro, con diritto al soldo.
 6 La Confederazione indennizza le associazioni e le società di tiro riconosciute per
 
 l'organizzazione e lo svolgimento degli esercizi federali.
@@ -1139,23 +1133,15 @@ Art. 64
 1 La Confederazione sussidia, entro i limiti dei crediti stanziati, le associazioni e le
 
 società per l'organizzazione dell'istruzione premilitare.
-2 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-può organizzare corsi d'istruzione premilitare o incaricarne altre organizzazioni. I
-corsi sono facoltativi. L'assolvimento di un siffatto corso può costituire la condizione
-per l'incorporazione in un'Arma o per lo svolgimento di determinate funzioni.
+sport può organizzare corsi d'istruzione premilitare o incaricarne altre organizzazioni. I corsi sono facoltativi. L'assolvimento di un siffatto corso può costituire la
+condizione per l'incorporazione in un'Arma o per lo svolgimento di determinate funzioni.
 
-Titolo quinto: Impiego dell'esercito; poteri di polizia
-Capitolo 1: Tipi d'impiego
+Titolo quinto: Impiego dell’esercito; poteri di polizia
+Capitolo 1: Tipi d’impiego
 Art. 65
 L'esercito è impiegato nel servizio di promovimento della pace, nel servizio d'appoggio e nel servizio attivo.
-
-Capitolo 2: Servizio di promovimento della pace
-Art. 66
-1 Il servizio di promovimento della pace è prestato da persone o truppe svizzere non
-
-armate specialmente istruite a tal fine, nell'ambito di operazioni di mantenimento della
-pace a livello internazionale.
 
 17
 
@@ -1163,6 +1149,11 @@ pace a livello internazionale.
 
 Organizzazione e amministrazione
 
+Capitolo 2: Servizio di promovimento della pace
+Art. 66
+1 Il servizio di promovimento della pace è prestato da persone o truppe svizzere non
+armate specialmente istruite a tal fine, nell'ambito di operazioni di mantenimento
+della pace a livello internazionale.
 2 L'annuncio per partecipare ad un'operazione di mantenimento della pace è volon-
 
 tario.
@@ -1170,7 +1161,7 @@ tario.
 
 difesa.
 
-Capitolo 3: Servizio d'appoggio
+Capitolo 3: Servizio d’appoggio
 Art. 67
 
 Servizio d'appoggio a favore di autorità civili
@@ -1199,8 +1190,8 @@ per adempiere altri compiti d'importanza nazionale.
 
 2 L'aiuto viene prestato soltanto nella misura in cui il compito è di interesse pubblico
 
-e le autorità civili non sono più in grado di far fronte ai loro compiti per mancanza di
-personale, di materiale o di tempo.
+e le autorità civili non sono più in grado di far fronte ai loro compiti per mancanza
+di personale, di materiale o di tempo.
 3 Per quanto necessario, per fornire aiuto si può far capo a personale della Confede-
 
 razione o di altre istituzioni.
@@ -1221,16 +1212,20 @@ disposizione materiale e beni di sostegno.
 2 Il servizio d'appoggio per l'aiuto in caso di catastrofe all'estero è per principio vo-
 
 lontario. Nelle regioni limitrofe può essere dichiarato obbligatorio.
-Art. 70
-
-Chiamata in servizio e assegnazione
-
-1 La competenza in materia di chiamata in servizio e di assegnazione alle autorità civili
-
-spetta:
 
 18
 
+Esercito e amministrazione militare - LF
+
+Art. 70
+
+510.10
+
+Chiamata in servizio e assegnazione
+
+1 La competenza in materia di chiamata in servizio e di assegnazione alle autorità
+
+civili spetta:
 a.
 
 al Consiglio federale;
@@ -1239,10 +1234,6 @@ b.
 
 al Dipartimento federale della difesa, della protezione della popolazione e
 dello sport in caso di catastrofi in Svizzera.
-
-Esercito e amministrazione militare - LF
-
-510.10
 
 2 Se la chiamata in servizio concerne più di 2000 militari o l'impiego dura più di tre
 
@@ -1290,20 +1281,19 @@ Art. 75
 
 Disposizioni speciali
 
-1 Per il servizio d'appoggio sono impiegate, per quanto possibile, truppe che si trovano
+1 Per il servizio d'appoggio sono impiegate, per quanto possibile, truppe che si tro-
 
-in servizio.
+vano in servizio.
 2 Militari possono essere chiamati in servizio per lavori di preparazione e licenzia-
 
 mento.
-3 Il Consiglio federale stabilisce le misure necessarie per garantire la prontezza.
-
 19
 
 510.10
 
 Organizzazione e amministrazione
 
+3 Il Consiglio federale stabilisce le misure necessarie per garantire la prontezza.
 4 In previsione di un servizio d'appoggio il Consiglio federale può:
 
 a.
@@ -1312,8 +1302,7 @@ costituire formazioni;
 
 b.
 
-prevedere servizi d'istruzione volontari, che non vengono computati sul totale
-obbligatorio dei giorni di servizio;
+prevedere servizi d'istruzione volontari, che non vengono computati sul totale obbligatorio dei giorni di servizio;
 
 c.
 
@@ -1376,9 +1365,9 @@ Art. 79
 
 Obblighi dei Cantoni, dei Comuni e dei privati
 
-1 Il Consiglio federale disciplina gli obblighi dei Cantoni, dei Comuni e dei privati in
+1 Il Consiglio federale disciplina gli obblighi dei Cantoni, dei Comuni e dei privati
 
-caso di picchetto e di mobilitazione.
+in caso di picchetto e di mobilitazione.
 2 In stato di grave necessità il Consiglio federale può, quale ultimo mezzo, obbligare
 
 tutti gli Svizzeri a mettersi a disposizione del Paese e a concorrere con tutte le loro
@@ -1389,19 +1378,18 @@ Requisizione e messa fuori uso
 
 1 Nel caso in cui la Confederazione chiama truppe in servizio attivo, ognuno è ob-
 
-bligato, per l'adempimento dei compiti militari, a mettere a disposizione delle autorità
-militari e della truppa la sua proprietà mobile e immobile. Quest'obbligo include i
-preparativi necessari già in tempo di pace.
+bligato, per l'adempimento dei compiti militari, a mettere a disposizione delle autorità militari e della truppa la sua proprietà mobile e immobile. Quest'obbligo include
+i preparativi necessari già in tempo di pace.
 2 Le autorità militari e la truppa possono far uso della requisizione soltanto nella mi-
 
 sura in cui i loro compiti lo esigano ed esse non possano adempierli con mezzi propri.
-3 La Confederazione concede un'equa indennità per l'uso, il deprezzamento e la perdita
+3 La Confederazione concede un'equa indennità per l'uso, il deprezzamento e la per-
 
-della proprietà.
+dita della proprietà.
 4 Tutte le decisioni e gli ordini che gli organi competenti emanano in materia di re-
 
-quisizione sono definitivi e immediatamente esecutori. Sono eccettuate le decisioni in
-materia di pretese di risarcimento di danni.
+quisizione sono definitivi e immediatamente esecutori. Sono eccettuate le decisioni
+in materia di pretese di risarcimento di danni.
 5 In servizio attivo il Consiglio federale può ordinare la messa fuori uso di esercizi,
 
 impianti e magazzini di merci.
@@ -1423,14 +1411,14 @@ gli stabilimenti e le aziende militari.
 2 Nell'esercizio militare, le autorità militari dispongono del personale e del materiale
 
 delle imprese; tengono conto delle esigenze della difesa integrata.
-3 Le autorità militari possono ordinare la costruzione di nuovi impianti o la distruzione
+3 Le autorità militari possono ordinare la costruzione di nuovi impianti o la distru-
 
-di impianti esistenti.
-4 Il personale soggetto all'obbligo di prestare servizio militare presta il proprio lavoro
+zione di impianti esistenti.
+4 Il personale soggetto all'obbligo di prestare servizio militare presta il proprio la-
 
-a titolo di servizio militare. Il personale non soggetto all'obbligo di prestare servizio
-militare non può abbandonare il suo servizio. Il Consiglio federale può emanare
-disposizioni concernenti il rapporto d'impiego di detto personale.
+voro a titolo di servizio militare. Il personale non soggetto all'obbligo di prestare
+servizio militare non può abbandonare il suo servizio. Il Consiglio federale può
+emanare disposizioni concernenti il rapporto d'impiego di detto personale.
 5 La Confederazione risarcisce equamente le imprese per il danno causato loro dal-
 
 l'esercizio militare.
@@ -1438,22 +1426,22 @@ l'esercizio militare.
 21
 
 510.10
+
 Art. 82
 
 Organizzazione e amministrazione
 
-Durata dell'obbligo di prestare servizio militare
+Durata dell’obbligo di prestare servizio militare
 
-Nel servizio di difesa nazionale il Consiglio federale può abbassare fino a 18 anni l'età
-dell'obbligo di leva e differire il proscioglimento dall'obbligo di prestare servizio
-militare. Tiene conto delle esigenze della difesa integrata.
+Nel servizio di difesa nazionale il Consiglio federale può abbassare fino a 18 anni
+l'età dell'obbligo di leva e differire il proscioglimento dall'obbligo di prestare servizio militare. Tiene conto delle esigenze della difesa integrata.
 Art. 83
 
 Servizio d'ordine
 
-1 Possono essere impiegate truppe per il servizio d'ordine quando i mezzi delle autorità
+1 Possono essere impiegate truppe per il servizio d'ordine quando i mezzi delle auto-
 
-civili non sono più sufficienti per far fronte a gravi minacce alla sicurezza interna.
+rità civili non sono più sufficienti per far fronte a gravi minacce alla sicurezza interna.
 2 Il servizio d'ordine è decretato:
 
 a.
@@ -1476,10 +1464,9 @@ Confederazione.
 5 I Cantoni possono chiedere che la Confederazione chiami in servizio truppe per il
 
 servizio d'ordine.
-6 Nel servizio di difesa nazionale, la Confederazione provvede per la sicurezza interna,
+6 Nel servizio di difesa nazionale, la Confederazione provvede per la sicurezza in-
 
-per quanto sia necessario impiegare truppe a tal fine. Il Consiglio federale impartisce
-le necessarie istruzioni al comandante in capo dell'esercito.
+terna, per quanto sia necessario impiegare truppe a tal fine. Il Consiglio federale impartisce le necessarie istruzioni al comandante in capo dell'esercito.
 
 Sezione 2: Comando supremo
 Art. 84
@@ -1495,9 +1482,9 @@ Elezione; supplenza
 
 blea federale elegge il generale. Essa decide circa il suo licenziamento.
 2 Il Consiglio federale disciplina il comando supremo sino all'elezione del generale.
-3 Su proposta del generale il Consiglio federale ne designa il sostituto; nomina il capo
+3 Su proposta del generale il Consiglio federale ne designa il sostituto; nomina il
 
-dello stato maggiore generale.
+capo dello stato maggiore generale.
 
 22
 
@@ -1535,9 +1522,10 @@ Art. 89
 Conferimento e revoca di comandi
 
 1 Il generale può conferire e revocare comandi.
-2 Il Consiglio federale disciplina lo statuto amministrativo degli interessati. Fatte salve
+2 Il Consiglio federale disciplina lo statuto amministrativo degli interessati. Fatte
 
-le pretese pecuniarie, non è vincolato dalle disposizioni legali in materia di personale.
+salve le pretese pecuniarie, non è vincolato dalle disposizioni legali in materia di
+personale.
 Art. 90
 
 Subordinazione di unità amministrative
@@ -1564,19 +1552,20 @@ a.
 fermare persone e accertarne l'identità, allontanarle o tenerle a distanza da
 determinati luoghi, interrogarle, perquisirle ed arrestarle provvisoriamente
 fino all'arrivo delle forze di polizia competenti;
+23
+
+510.10
+
+Organizzazione e amministrazione
 
 b.
 
 controllare cose e se necessario sequestrarle;
-23
 
-510.10
 c.
 
-Organizzazione e amministrazione
-
 usare coercizioni dirette, proporzionali alle circostanze, qualora mezzi meno
-gravi s'avverino insufficienti.
+gravi s’avverino insufficienti.
 
 3 Nell'ambito dei suoi poteri di polizia può impiegare le armi:
 
@@ -1588,13 +1577,13 @@ b.
 
 quale ultimo mezzo per adempiere una missione di protezione o di sorveglianza, sempre che i beni giuridici da proteggere lo giustifichino.
 
-4 Il Consiglio federale disciplina in dettaglio l'esercizio dei poteri di polizia e l'impiego
+4 Il Consiglio federale disciplina in dettaglio l'esercizio dei poteri di polizia e l'im-
 
-delle armi nel servizio d'istruzione e nell'impiego dell'esercito. Tiene conto del tipo di
-missione, nonché del livello d'istruzione della truppa.
+piego delle armi nel servizio d'istruzione e nell'impiego dell'esercito. Tiene conto del
+tipo di missione, nonché del livello d'istruzione della truppa.
 
-Titolo sesto: Organizzazione dell'esercito
-Capitolo 1: Elementi e struttura dell'esercito
+Titolo sesto: Organizzazione dell’esercito
+Capitolo 1: Elementi e struttura dell’esercito
 Art. 93
 
 Elementi
@@ -1618,7 +1607,8 @@ Grandi Unità (corpi, divisioni, brigate);
 
 c.
 
-corpi di truppa (reggimenti, piazze di mobilitazione, battaglioni, gruppi, squadre, parco d'aviazione e di difesa contraerea, gruppi di esercizio);
+corpi di truppa (reggimenti, piazze di mobilitazione, battaglioni, gruppi,
+squadre, parco d'aviazione e di difesa contraerea, gruppi di esercizio);
 
 d.
 
@@ -1644,12 +1634,17 @@ i principi dell'organizzazione dell'esercito.
 
 2 L'Assemblea
 
-federale può delegare le sue competenze al Consiglio federale
-
 (art. 149).
-3 Il Consiglio federale stabilisce:
 
 24
+
+federale può delegare le sue competenze al Consiglio federale
+
+Esercito e amministrazione militare - LF
+
+510.10
+
+3 Il Consiglio federale stabilisce:
 
 a.
 
@@ -1658,10 +1653,6 @@ la struttura delle Grandi Unità;
 b.
 
 il numero dei corpi di truppa federali;
-
-Esercito e amministrazione militare - LF
-
-510.10
 
 c.
 
@@ -1672,25 +1663,24 @@ d.
 d'intesa con i Cantoni interessati, i corpi di truppa e le formazioni che essi
 devono fornire e amministrare.
 
-4 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+4 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-disciplina la struttura dei corpi di truppa e delle formazioni.
+sport disciplina la struttura dei corpi di truppa e delle formazioni.
 5 L'Aggruppamento dello stato maggiore generale provvede a equilibrare gli effettivi
 
-in tutto l'esercito; per quanto concerne le truppe cantonali, lo fa d'intesa con i Cantoni
-interessati.
+in tutto l'esercito; per quanto concerne le truppe cantonali, lo fa d'intesa con i Cantoni interessati.
 
 Capitolo 2: Stati maggiori
 Art. 96
 
 Stati maggiori del Consiglio federale
 
-1 Il Consiglio federale dispone di stati maggiori che lo assistono nell'adempimento dei
+1 Il Consiglio federale dispone di stati maggiori che lo assistono nell'adempimento
 
-suoi compiti. Questi stati maggiori non sottostanno all'autorità di comando dell'esercito.
-2 Il Consiglio federale disciplina i compiti, l'organizzazione, l'istruzione e la chiamata
+dei suoi compiti. Questi stati maggiori non sottostanno all'autorità di comando dell'esercito.
+2 Il Consiglio federale disciplina i compiti, l'organizzazione, l'istruzione e la chiama-
 
-in servizio dei suoi stati maggiori.
+ta in servizio dei suoi stati maggiori.
 3 I membri degli stati maggiori del Consiglio federale hanno i medesimi diritti e ob-
 
 blighi di tutti gli altri militari.
@@ -1699,9 +1689,9 @@ Art. 97
 Stato maggiore dell'esercito
 
 1 Lo stato maggiore dell'esercito è subordinato al generale.
-2 Sintanto che non è eletto il generale, lo stato maggiore dell'esercito è diretto dal capo
+2 Sintanto che non è eletto il generale, lo stato maggiore dell'esercito è diretto dal
 
-dello stato maggiore generale.
+capo dello stato maggiore generale.
 3 Il Consiglio federale disciplina i compiti, l'organizzazione e la chiamata in servizio
 
 dello stato maggiore dell'esercito.
@@ -1709,8 +1699,14 @@ Art. 98
 
 Stati maggiori delle Grandi Unità e dei corpi di truppa
 
-A ciascun comandante delle Grandi Unità e dei corpi di truppa è subordinato uno stato
-maggiore.
+A ciascun comandante delle Grandi Unità e dei corpi di truppa è subordinato uno
+stato maggiore.
+
+25
+
+510.10
+
+Organizzazione e amministrazione
 
 Capitolo 3: Servizio informazioni, servizio di sicurezza militare
 Art. 99
@@ -1719,14 +1715,7 @@ Servizio informazioni
 
 1 Il servizio informazioni ha il compito di raccogliere, valutare e diffondere infor-
 
-mazioni concernenti l'estero rilevanti sotto il profilo della politica di sicurezza.
-
-25
-
-510.10
-
-Organizzazione e amministrazione
-
+mazioni concernenti l’estero rilevanti sotto il profilo della politica di sicurezza.
 2 Ha facoltà di trattare dati personali, compresi quelli particolarmente degni di pro-
 
 tezione e profili della personalità, se del caso anche all'insaputa della persona interessata, sempreché e finché i suoi compiti lo esigano. In singoli casi può trasmettere
@@ -1748,8 +1737,8 @@ la collaborazione del servizio informazioni con servizi esteri;
 
 d.
 
-le eccezioni alle prescrizioni concernenti la registrazione di collezioni di dati,
-quando queste pregiudicassero la raccolta d'informazioni.
+le eccezioni alle prescrizioni concernenti la registrazione di collezioni di
+dati, quando queste pregiudicassero la raccolta d'informazioni.
 
 Art. 100
 
@@ -1772,8 +1761,7 @@ sicurezza;
 
 d.
 
-prende provvedimenti per garantire la sicurezza preventiva dell'esercito contro
-lo spionaggio, il sabotaggio ed altri atti illeciti e raccoglie informazioni
+prende provvedimenti per garantire la sicurezza preventiva dell'esercito contro lo spionaggio, il sabotaggio ed altri atti illeciti e raccoglie informazioni
 quando i suoi membri sono chiamati in servizio d'appoggio o in servizio attivo;
 
 e.
@@ -1785,8 +1773,7 @@ in servizio attivo.
 2 Ha facoltà di trattare dati personali, compresi quelli particolarmente degni di pro-
 
 tezione e profili della personalità, sempreché e finché i suoi compiti lo esigano. Con
-il consenso delle persone interessate può trasmettere dati personali all'estero, in deroga
-alle disposizioni in materia di protezione dei dati.
+il consenso delle persone interessate può trasmettere dati personali all'estero, in deroga alle disposizioni in materia di protezione dei dati.
 3 Il Consiglio federale disciplina:
 
 26
@@ -1801,38 +1788,35 @@ la collaborazione con organi di sicurezza civili, tenendo conto in particolare
 delle disposizioni legali concernenti la protezione dello Stato e la protezione
 dei dati;
 
+Esercito e amministrazione militare - LF
+
+510.10
+
 c.
 
-in caso di servizio d'appoggio e di servizio attivo, la protezione dei dati e la
+in caso di servizio d’appoggio e di servizio attivo, la protezione dei dati e la
 facoltà di trattare dati personali all'insaputa delle persone interessate,
 
 d.
 
-in caso di servizio d'appoggio o di servizio attivo, le eccezioni alle prescrizioni
-concernenti la registrazione di collezioni di dati, quando queste pregiudicassero la raccolta d'informazioni;
-
-Esercito e amministrazione militare - LF
+in caso di servizio d'appoggio o di servizio attivo, le eccezioni alle prescrizioni concernenti la registrazione di collezioni di dati, quando queste pregiudicassero la raccolta d'informazioni;
 
 e.
 
-510.10
-
-il controllo di sicurezza delle persone, fino all'entrata in vigore di una legge in
-materia.
+il controllo di sicurezza delle persone, fino all'entrata in vigore di una legge
+in materia.
 
 Capitolo 4: Formazioni di professionisti
 Art. 101
-1 La Squadra di vigilanza e il Corpo della guardia delle fortificazioni sono formazioni
-
-di professionisti dell'esercito. I membri di queste formazioni sono agenti della
+1 La Squadra di vigilanza e il Corpo della guardia delle fortificazioni sono formazioni di professionisti dell'esercito. I membri di queste formazioni sono agenti della
 Confederazione.
 2 La Squadra di vigilanza collabora in particolare alla salvaguardia della sovranità
 
-sullo spazio aereo (polizia aeronautica), all'istruzione dei piloti militari e al servizio di
-salvataggio aereo militare.
-3 Al Corpo della guardia delle fortificazioni spettano in particolare la sorveglianza, la
+sullo spazio aereo (polizia aeronautica), all'istruzione dei piloti militari e al servizio
+di salvataggio aereo militare.
+3 Al Corpo della guardia delle fortificazioni spettano in particolare la sorveglianza,
 
-manutenzione e l'amministrazione di opere militari.
+la manutenzione e l'amministrazione di opere militari.
 4 Il Consiglio federale disciplina in dettaglio i compiti e l'organizzazione di queste
 
 formazioni, nonché lo statuto giuridico dei loro membri.
@@ -1866,6 +1850,12 @@ ufficiali:
 
 2 Il titolare di un grado lo conserva anche se non esercita più la funzione.
 
+27
+
+510.10
+
+Organizzazione e amministrazione
+
 Art. 103
 
 Promozioni e nomine
@@ -1874,13 +1864,6 @@ Promozioni e nomine
 
 siglio federale stabilisce le condizioni e le competenze.
 2 I Cantoni promuovono e nominano i comandanti e gli ufficiali delle loro truppe.
-
-27
-
-510.10
-
-Organizzazione e amministrazione
-
 3 Se necessario, le autorità militari hanno facoltà di richiedere rapporti di polizia al
 
 fine di determinare le attitudini di un aspirante.
@@ -1891,14 +1874,13 @@ Art. 104
 
 Ufficiali specialisti
 
-1 Se necessario, a sottufficiali, appuntati e soldati con conoscenze particolari possono
+1 Se necessario, a sottufficiali, appuntati e soldati con conoscenze particolari pos-
 
-essere conferite funzioni d'ufficiale. In tal caso, essi devono prestare i relativi servizi,
-eccettuati i servizi d'istruzione per conseguire un grado superiore o per esercitare una
-nuova funzione.
-2 Sono nominati ufficiali specialisti e hanno gli stessi diritti ed obblighi degli ufficiali
+sono essere conferite funzioni d'ufficiale. In tal caso, essi devono prestare i relativi
+servizi, eccettuati i servizi d'istruzione per conseguire un grado superiore o per esercitare una nuova funzione.
+2 Sono nominati ufficiali specialisti e hanno gli stessi diritti ed obblighi degli uffi-
 
-con le medesime funzioni.
+ciali con le medesime funzioni.
 3 Il Consiglio federale stabilisce quali funzioni possono essere conferite e disciplina
 
 le condizioni di nomina.
@@ -1906,7 +1888,7 @@ le condizioni di nomina.
 
 specialista resta acquisita. Il Consiglio federale stabilisce le eccezioni.
 
-Titolo settimo: Equipaggiamento dell'esercito
+Titolo settimo: Equipaggiamento dell’esercito
 Capitolo 1: Disposizioni generali
 Art. 105
 
@@ -1934,21 +1916,22 @@ Fornitura del materiale
 Confederazione fornisce l'armamento personale, le calzature d'ordinanza, il
 materiale di corpo e il rimanente materiale dell'esercito. D'intesa con i Cantoni, il
 Consiglio federale può designare altri oggetti d'equipaggiamento personale che devono essere forniti dalla Confederazione.
+
 2 I Cantoni forniscono gli altri oggetti dell'equipaggiamento personale delle truppe
 
 cantonali e federali e li consegnano alla Confederazione. Il Consiglio federale emana
 prescrizioni a tal fine.
-3 Il Consiglio federale determina l'indennità che la Confederazione versa ai Cantoni
-
-per la fornitura dell'equipaggiamento personale.
 
 28
 
 Esercito e amministrazione militare - LF
 
-Art. 107
-
 510.10
+
+3 Il Consiglio federale determina l'indennità che la Confederazione versa ai Cantoni
+
+per la fornitura dell'equipaggiamento personale.
+Art. 107
 
 Facoltà di disporre
 
@@ -1971,9 +1954,9 @@ Animali dell'esercito e veicoli
 1 Il Consiglio federale può facilitare l'acquisto e il mantenimento privati di animali
 
 dell'esercito nonché l'acquisto privato di veicoli utilizzabili nell'esercito.
-2 L'Assemblea federale stabilisce, con il bilancio di previsione, l'importo massimo dei
+2 L'Assemblea federale stabilisce, con il bilancio di previsione, l'importo massimo
 
-sussidi che possono essere assegnati durante l'anno di preventivo ai detentori di
+dei sussidi che possono essere assegnati durante l'anno di preventivo ai detentori di
 animali dell'esercito e di veicoli utilizzabili nell'esercito.
 
 Capitolo 2: Equipaggiamento personale
@@ -2007,15 +1990,16 @@ Custodia e manutenzione
 1 I militari provvedono a custodire al sicuro e a mantenere in buono stato l'equipag-
 
 giamento personale e a sostituire gli oggetti divenuti inutilizzabili.
-2 L'equipaggiamento personale può essere ritirato ai militari che contravvengono a tali
-obblighi o che abusano dell'equipaggiamento.
-
 29
 
 510.10
-Art. 113
 
 Organizzazione e amministrazione
+
+2 L'equipaggiamento personale può essere ritirato ai militari che contravvengono a
+
+tali obblighi o che abusano dell'equipaggiamento.
+Art. 113
 
 Ispezione obbligatoria
 
@@ -2025,12 +2009,12 @@ Art. 114
 
 Proprietà ed utilizzazione
 
-1 L'equipaggiamento personale resta di proprietà della Confederazione. Il militare non
+1 L'equipaggiamento personale resta di proprietà della Confederazione. Il militare
 
-può né alienarlo né cederlo in pegno.
-2 Il Consiglio federale designa gli oggetti dell'equipaggiamento personale che saranno
+non può né alienarlo né cederlo in pegno.
+2 Il Consiglio federale designa gli oggetti dell'equipaggiamento personale che sa-
 
-riutilizzati nella protezione civile.
+ranno riutilizzati nella protezione civile.
 3 Il Consiglio federale designa gli oggetti dell'equipaggiamento personale che diven-
 
 tano proprietà del militare.
@@ -2039,7 +2023,7 @@ tano proprietà del militare.
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
 disciplina le eccezioni.
 
-Capitolo 3: Materiale di corpo e rimanente materiale dell'esercito
+Capitolo 3: Materiale di corpo e rimanente materiale dell’esercito
 Art. 115
 1 Il Consiglio federale disciplina l'amministrazione, l'immagazzinamento e la manu-
 
@@ -2049,7 +2033,7 @@ tenzione del materiale di corpo e del rimanente materiale dell'esercito, nonché
 cilmente in consegna dalla truppa. Il capo dello stato maggiore generale determina i
 particolari.
 
-Titolo ottavo: Direzione dell'esercito e amministrazione militare
+Titolo ottavo: Direzione dell’esercito e amministrazione militare
 Capitolo 1: Direzione degli affari militari
 Art. 116
 
@@ -2059,9 +2043,9 @@ Direzione suprema
 2 Il Consiglio federale la esercita per mezzo del Dipartimento federale della difesa,
 
 della protezione della popolazione e dello sport.
-3 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-si assicura la collaborazione dei comandanti superiori delle truppe per tutte le
+sport si assicura la collaborazione dei comandanti superiori delle truppe per tutte le
 questioni fondamentali della difesa nazionale.
 4 Il Consiglio federale disciplina i particolari.
 
@@ -2073,17 +2057,16 @@ Art. 117
 
 510.10
 
-Alti ufficiali superiori e capo dell'armamento
+Alti ufficiali superiori e capo dell’armamento
 
-Il Consiglio federale disciplina il rapporto d'impiego e lo statuto amministrativo degli
-alti ufficiali superiori e del capo dell'armamento.
+Il Consiglio federale disciplina il rapporto d’impiego e lo statuto amministrativo degli alti ufficiali superiori e del capo dell’armamento.
 
 Capitolo 2: Confederazione e Cantoni
 Art. 118
 
 Alta vigilanza
 
-Gli affari militari sono di competenza dei Cantoni per quanto siano stati ad essi delegati. La Confederazione esercita l'alta vigilanza.
+Gli affari militari sono di competenza dei Cantoni per quanto siano stati ad essi delegati. La Confederazione esercita l’alta vigilanza.
 Art. 119
 
 Formazioni cantonali e federali
@@ -2098,9 +2081,9 @@ Cantoni interessati.
 3 La Confederazione attribuisce ai Cantoni le persone soggette all'obbligo di prestare
 
 servizio militare necessarie alle loro formazioni.
-4 La Confederazione forma le unità di truppa, i corpi di truppa e gli stati maggiori che
+4 La Confederazione forma le unità di truppa, i corpi di truppa e gli stati maggiori
 
-non sono forniti dai Cantoni.
+che non sono forniti dai Cantoni.
 Art. 120
 
 Zone e circondari di reclutamento
@@ -2117,9 +2100,9 @@ Comandanti di circondario e capisezione
 1 Per il trattamento dei dati di controllo e per le relazioni con le persone soggette
 
 all'obbligo militare, i Cantoni nominano comandanti di circondario.
-2 Se necessario suddividono i circondari in sezioni, per ciascuna delle quali nominano
+2 Se necessario suddividono i circondari in sezioni, per ciascuna delle quali nomina-
 
-un caposezione.
+no un caposezione.
 Art. 122
 
 Ispezione di licenziamento
@@ -2129,9 +2112,16 @@ I Cantoni eseguono le ispezioni di licenziamento.
 31
 
 510.10
-Art. 123
 
 Organizzazione e amministrazione
+
+Art. 122a12
+
+Attività della difesa nazionale
+
+Per le attività che servono alla difesa nazionale non occorrono né autorizzazioni né
+piani cantonali.
+Art. 123
 
 Esenzione da tasse
 
@@ -2145,56 +2135,47 @@ b.
 
 i veicoli, per quanto siano utilizzati per scopi militari.
 
-2 Non prelevano imposte su:12
+2 Non prelevano imposte su: 13
 
-a.13 stabilimenti o officine militari, ad eccezione delle imprese di diritto privato
+a.14 stabilimenti o officine militari, ad eccezione delle imprese di diritto privato
 dell’Aggruppamento dell’armamento;
 b.
 
 proprietà della Confederazione destinate a scopi militari.
 
-3 Non esigono emolumenti per l'esecuzione di lavori che servono alla difesa nazionale.
+3 Non esigono emolumenti per l'esecuzione di lavori che servono alla difesa nazio-
 
+nale.
 Art. 124
 
 Piazze d'armi, di tiro e d'esercitazione
 
 1 Confederazione e Cantoni gestiscono non più di 40 piazze d'armi.
-2 Il Consiglio federale designa le piazze d'armi e disciplina l'utilizzazione e la gestione
+2 Il Consiglio federale designa le piazze d'armi e disciplina l'utilizzazione e la ge-
 
-delle piazze d'armi, di tiro e d'esercitazione.
+stione delle piazze d'armi, di tiro e d'esercitazione.
 Art. 125
 
 Tiro fuori del servizio
 
-1 I Cantoni nominano le commissioni cantonali di tiro e riconoscono le società di tiro.
+1 I Cantoni nominano le commissioni cantonali di tiro e riconoscono le società di
+
+tiro.
 2 I Cantoni decidono circa l'esercizio di impianti di tiro per il tiro fuori del servizio e
 
 assegnano gli impianti alle società di tiro. Tengono conto degli impianti di tiro compatibili con l'ambiente e promuovono impianti di tiro collettivi o regionali.
 3 Il Consiglio federale disciplina l'ambito di competenza e gli obblighi dei Cantoni.
 
-Capitolo 3: Costruzioni e impianti militari
-Art. 126
-
-Autorizzazione obbligatoria
-
-1 Le costruzioni e gli impianti che servono alla difesa nazionale possono essere edi-
-
-ficati, modificati o destinati ad un altro scopo militare soltanto con l'autorizzazione
-della Confederazione. Tale autorizzazione sostituisce tutte le altre autorizzazioni
-previste dal diritto federale.
-2 Per costruzioni, impianti e attività che servono alla difesa nazionale non è necessaria
-
-alcuna autorizzazione né piano di utilizzazione cantonali.
-3 Nel rilasciare l'autorizzazione si terrà conto del diritto cantonale, per quanto esso non
-
-ostacoli notevolmente l'adempimento dei compiti della difesa nazionale.
-
 12
+
 13
+14
 
 32
 
+Introdotto dal n. I 4 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
+3124; FF 1998 2029).
 Nuovo testo giusta l’art. 7 n. 2 della LF del 10 ott. 1997 concernente le imprese
 d’armamento della Confederazione, in vigore dal 1° mag. 1998 (RS 934.21).
 Nuovo testo giusta l’art. 7 n. 2 della LF del 10 ott. 1997 concernente le imprese
@@ -2204,62 +2185,58 @@ Esercito e amministrazione militare - LF
 
 510.10
 
-4 Il Consiglio federale può prevedere che costruzioni e impianti ai sensi della legge
+Capitolo 3: 15 Costruzioni e impianti militari
+Sezione 1: Disposizioni generali
+Art. 126
 
-federale del 23 giugno 195014 concernente la protezione delle opere militari non necessitano di alcuna autorizzazione.
-Art. 127
+Principio
 
-Consultazione
+1 Le costruzioni
 
-1 Le autorità federali, i Cantoni e i Comuni nonché le altre cerchie interessate devono
+e gli impianti che servono alla difesa nazionale possono essere
+costruiti, modificati o destinati ad un altro scopo militare soltanto se i piani sono
+stati approvati dal Dipartimento federale della difesa, della protezione della popolazione e dello sport (autorità competente per l’approvazione dei piani).
+2 Con l’approvazione dei piani sono rilasciate tutte le autorizzazioni necessarie secondo il diritto federale.
+3 Non è necessaria alcuna autorizzazione o piano del diritto cantonale. Va tenuto
+conto del diritto cantonale per quanto esso non limiti in modo sproporzionato
+l’adempimento dei compiti della difesa nazionale.
+4 Per progetti che incidono considerevolmente sulla pianificazione del territorio e
+sull’ambiente, occorre di regola un piano settoriale secondo la legge federale del 22
+giugno 1979 16 sulla pianificazione del territorio.
 
-essere consultati prima della decisione di autorizzazione.
-2 Le autorità federali, i Cantoni e i Comuni devono essere consultati anche quando le
+Art. 126a
 
-costruzioni o gli impianti non necessitano dell'autorizzazione giusta l'articolo 126
-capoverso 4.
-Art. 128
+Diritto applicabile
 
-Approvazione
+La procedura di approvazione dei piani è retta dalle disposizioni della presente legge
+e, in subordine, da quelle della legge federale del 20 giugno 193017 sull’espropriazione (LEspr).
 
-1 L'autorizzazione necessita dell'approvazione delle autorità federali che sarebbero
+Sezione 2: Procedura di approvazione dei piani
+Art. 126b
 
-competenti per rilasciare un'autorizzazione in virtù di un altro atto normativo federale.
-2 Per il dissodamento di foreste è in ogni caso necessaria l'approvazione dell'Ufficio
+Procedura ordinaria di approvazione dei piani; intr oduzione
 
-federale dell'ambiente, delle foreste e del paesaggio.
-3 In caso di divergenza tra gli uffici federali interessati, questa viene appianata dai
+La domanda di approvazione dei piani va presentata, con la documentazione necessaria, all’autorità competente. Questa esamina se la documentazione è completa e, se
+del caso, chiede di completarla.
+Art. 126c
 
-Dipartimenti. Se non viene raggiunta un'intesa, la decisione spetta al Consiglio federale.
-Art. 129
+Picchettamento
 
-Competenza e procedura
+1 Prima del deposito pubblico della domanda, il richiedente deve mettere in evi-
 
-1 Il Consiglio federale designa l'autorità federale competente in materia di rilascio
+denza, mediante picchettamento e, per gli edifici, mediante l’indicazione dei profili,
+le modifiche del terreno necessarie per la costruzione o per l’impianto progettati.
+2 Per motivi importanti l’autorità competente per l’approvazione dei piani può esentare completamente o parzialmente dall’obbligo di cui al capoverso 1.
 
-dell'autorizzazione e disciplina in modo dettagliato la procedura.
-2 Ove sia necessaria un'espropriazione, nel corso della procedura d'autorizzazione può
-
-essere ordinato il deposito dei piani giusta la legge federale sull'espropriazione15 e,
-nel rilasciare l'autorizzazione, può essere deciso in merito alle opposizioni e alle
-domande connesse al diritto di espropriazione. In questo caso, all'udienza di conciliazione giusta l'articolo 48 della legge federale sull'espropriazione sono tratte soltanto
-le pretese d'indennità; il presidente della commissione di stima può differire l'udienza
-ad un'altra data.
-Art. 130
-
-Ricorso
-
-1 Le decisioni di autorizzazione possono essere impugnate in ultima istanza dinanzi al
-
-Tribunale federale con ricorso di diritto amministrativo.
-2 Il diritto di ricorso è disciplinato dal diritto federale applicabile nella fattispecie.
-
-Sono legittimati al ricorso anche i Cantoni e i Comuni.
-
-14
 15
 
-RS 510.518
+16
+17
+
+Nuovo testo giusta il n. I 4 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU
+1999 3071 3124; FF 1998 2029).
+RS 700
 RS 711
 
 33
@@ -2267,6 +2244,153 @@ RS 711
 510.10
 
 Organizzazione e amministrazione
+
+3 Le obiezioni contro il picchettamento o l’indicazione dei profili devono essere pre-
+
+sentate subito, al più tardi però entro il termine di deposito dei piani, presso l’autorità competente per l’approvazione dei piani.
+Art. 126d
+
+Consultazione, pubblicazione e deposito dei piani
+
+1 L’autorità competente per l’approvazione dei piani trasmette per parere la do-
+
+manda ai Cantoni e ai Comuni interessati. L’intera procedura di consultazione dura
+tre mesi. In casi motivati tale termine può eccezionalmente essere prorogato.
+2 La domanda deve essere pubblicata negli organi ufficiali di pubblicazione dei Cantoni e dei Comuni interessati, nonché nel Foglio federale e depositata pubblicamente
+durante 30 giorni.
+3 Il deposito pubblico ha per conseguenza il bando di espropriazione secondo gli
+articoli 42-44 LEspr 18.
+
+Art. 126e
+
+Avviso personale
+
+Al più tardi con il deposito pubblico della domanda il richiedente deve inviare agli
+aventi diritto all’indennità secondo l’articolo 31 LEspr19 un avviso personale sui
+diritti da espropriare.
+Art. 126f
+
+Opposizione
+
+1 Chi ha qualità di parte secondo le prescrizioni della legge sulla procedura ammi-
+
+nistrativa20 o della LEspr21 può fare opposizione durante il termine di deposito dei
+piani. Se non fa opposizione, è escluso dal seguito della procedura.
+2 Entro il termine di deposito dei piani vanno sollevate tutte le obiezioni relative al
+diritto d’espropriazione e vanno presentate tutte le domande di indennità o di prestazioni in natura. Successive opposizioni e domande secondo gli articoli 39-41 LEspr
+devono essere inoltrate all’autorità competente per l’approvazione dei piani.
+3 I Comuni interessati salvaguardano i loro interessi mediante opposizione.
+
+Art. 126g
+
+Eliminazione delle divergenze nell’amministrazione federale
+
+La procedura di eliminazione delle divergenze nell’amministrazione federale è
+disciplinata dall’articolo 62b della legge federale del 21 marzo 199722 sull’organizzazione del Governo e dell’Amministrazione.
+Art. 127
+
+Approvazione dei piani; durata di validità
+
+1 Con l’approvazione dei piani l’autorità competente decide simultaneamente anche
+circa le opposizioni relative al diritto d’espropriazione.
+18
+19
+20
+21
+22
+
+34
+
+RS 711
+RS 711
+RS 172.021
+RS 711
+RS 172.010
+
+Esercito e amministrazione militare - LF
+
+510.10
+
+2 L’approvazione dei piani decade se entro cinque anni dal passaggio in giudicato
+della decisione non è stato dato inizio all’esecuzione del progetto di costruzione.
+3 Per gravi motivi, l’autorità competente per l’approvazione dei piani può prorogare
+di tre anni al massimo la durata di validità dell’approvazione. La proroga è esclusa
+se la situazione determinante di fatto o di diritto si è sostanzialmente modificata dal
+passaggio in giudicato dell’approvazione.
+Art. 128
+
+Procedura semplificata di approvazione dei piani
+
+1 La procedura semplificata di approvazione dei piani è applicata a:
+a.
+
+progetti di costruzioni e impianti limitati localmente e che concernono pochi
+interessati chiaramente individuabili;
+
+b.
+
+costruzioni e impianti la cui modifica o trasformazione della destinazione
+non alterano in maniera sostanziale l’aspetto esterno, non ledono interessi
+degni di protezione di terzi e hanno soltanto ripercussioni insignificanti sulla
+pianificazione del territorio e sull’ambiente;
+
+c.
+
+costruzioni e impianti che sono rimossi entro tre anni al più tardi.
+
+2 Ai piani particolareggiati che si basano su un progetto già approvato si applica la
+procedura semplificata.
+3 L’autorità competente per l’approvazione dei piani può ordinare il picchettamento.
+La domanda non è né pubblicata né depositata pubblicamente. L’autorità competente per l’approvazione dei piani sottopone il progetto agli interessati, sempreché
+non abbiano dato precedentemente il loro consenso per scritto; questi possono fare
+opposizione entro 30 giorni. L’autorità competente per l’approvazione dei piani può
+chiedere un parere a Cantoni e Comuni. Impartisce un termine adeguato a tal fine.
+4 Per il rimanente si applicano le disposizioni della procedura ordinaria. In caso di
+dubbio è eseguita la procedura ordinaria.
+Art. 128a
+
+Protezione di impianti militari
+
+1 Per le costruzioni e gli impianti sottoposti alla legge federale del 23 giugno 195023
+
+concernente la protezione delle opere militari non occorre procedura di approvazione dei piani.
+2 La procedura semplificata d’approvazione dei piani si applica per analogia. Occorre tener conto dell’interesse a mantenere il segreto.
+
+23
+
+RS 510.518
+
+35
+
+510.10
+
+Organizzazione e amministrazione
+
+Sezione 3: Procedura di stima; immissione in possesso anticipata
+Art. 129
+1 Dopo la conclusione della procedura d’approvazione dei piani è eseguita, se neces-
+
+sario, la procedura di stima davanti alla Commissione federale di stima
+(Commissione di stima) secondo le disposizioni della LEspr24. Vengono discusse
+soltanto le pretese annunciate.
+2 L’autorità competente per l’approvazione dei piani trasmette al presidente della
+Commissione di stima i piani approvati, il piano di espropriazione, la tabella dei
+fondi di cui si chiede l’espropriazione e le pretese annunciate.
+3 Il presidente della Commissione di stima può, sulla base di una decisione esecutiva
+d’approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un
+significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
+
+Sezione 4: Procedura di ricorso
+Art. 130
+
+Ricorso
+
+1 Contro le decisioni di approvazione dei piani è ammissibile in ultima istanza il ri-
+
+corso di diritto amministrativo al Tribunale federale.
+2 Il diritto di ricorso è disciplinato dal diritto federale applicabile nella fattispecie. I
+
+Cantoni e i Comuni interessati sono legittimati a ricorrere.
 
 Capitolo 4: Prestazioni dei Comuni e degli abitanti
 Art. 131
@@ -2283,6 +2407,11 @@ Art. 132
 Locali, pannelli d'affissione
 
 I Comuni mettono gratuitamente a disposizione:
+
+24
+
+36
+
 a.
 
 i locali e gli impianti per il reclutamento, per le commissioni della visita sanitaria e per le ispezioni dell'equipaggiamento personale;
@@ -2295,14 +2424,20 @@ c.
 
 le piazze e i locali per la mobilitazione;
 
+RS 711
+
+Esercito e amministrazione militare - LF
+
+510.10
+
 d.
 
 le piazze di riunione e di posteggio per la truppa;
 
 e.
 
-i pannelli d'affissione per gli avvisi di chiamata e per altre comunicazioni delle
-autorità militari.
+i pannelli d’affissione per gli avvisi di chiamata e per altre comunicazioni
+delle autorità militari.
 
 Art. 133
 
@@ -2311,18 +2446,16 @@ Impianti di tiro
 1 I Comuni provvedono affinché gli impianti di tiro necessari per gli esercizi di tiro
 
 militare fuori del servizio nonché per la corrispondente attività delle società di tiro
-siano a disposizione gratuitamente. Detti impianti vanno messi a disposizione, contro
-indennizzo, per gli esercizi di tiro della truppa.
+siano a disposizione gratuitamente. Detti impianti vanno messi a disposizione, contro indennizzo, per gli esercizi di tiro della truppa.
 2 Per la costruzione di impianti di tiro, il Dipartimento federale della difesa, della
 
 protezione della popolazione e dello sport può conferire ai Comuni il diritto di
-espropriazione giusta la legge federale sull'espropriazione16, sempre che non dispongano già di tale facoltà in virtù del diritto cantonale.
-3 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+espropriazione giusta la legge federale sull'espropriazione25, sempre che non dispongano già di tale facoltà in virtù del diritto cantonale.
+3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-emana prescrizioni sull'ubicazione, la costruzione e l'esercizio degli impianti per il tiro
-fuori del servizio, come pure sulle installazioni a carico delle società di tiro. Tiene
-conto delle esigenze di sicurezza, di protezione dell'ambiente e di protezione della
-natura e del paesaggio.
+sport emana prescrizioni sull'ubicazione, la costruzione e l'esercizio degli impianti
+per il tiro fuori del servizio, come pure sulle installazioni a carico delle società di
+tiro. Tiene conto delle esigenze di sicurezza, di protezione dell'ambiente e di protezione della natura e del paesaggio.
 Art. 134
 
 Utilizzazione di terreni privati
@@ -2334,15 +2467,6 @@ esercitazioni militari.
 
 coli 135 a 143. L'Assemblea federale disciplina la competenza e la procedura (art.
 149).
-16
-
-34
-
-RS 711
-
-Esercito e amministrazione militare - LF
-
-510.10
 
 Capitolo 5: Responsabilità per danni
 Art. 135
@@ -2366,6 +2490,17 @@ forza maggiore o da colpa della parte lesa o di un terzo.
 3 Quando la fattispecie implica una responsabilità disciplinata da altre disposizioni,
 
 queste sono applicabili alla responsabilità della Confederazione.
+
+25
+
+RS 711
+
+37
+
+510.10
+
+Organizzazione e amministrazione
+
 4 La parte lesa non può far valere alcuna pretesa nei confronti del militare che ha
 
 causato il danno.
@@ -2380,9 +2515,9 @@ Proprietà dei militari
 
 1 Il militare assume personalmente il danno derivante dalla perdita e dal danneggia-
 
-mento delle cose di sua proprietà. La Confederazione gli versa un'equa indennità se il
-danno è stato causato da un incidente di servizio o direttamente dall'esecuzione di un
-ordine.
+mento delle cose di sua proprietà. La Confederazione gli versa un'equa indennità se
+il danno è stato causato da un incidente di servizio o direttamente dall'esecuzione di
+un ordine.
 2 In caso di colpa personale, l'indennità può essere adeguatamente ridotta. A tal fine
 
 si valuterà anche se l'uso o il fatto di portar seco l'oggetto privato era richiesto dal
@@ -2391,8 +2526,8 @@ Art. 138
 
 Regresso dopo risarcimento
 
-Risarcito il danno, la Confederazione ha diritto di regresso contro i militari che hanno
-causato il danno intenzionalmente o per negligenza grave.
+Risarcito il danno, la Confederazione ha diritto di regresso contro i militari che
+hanno causato il danno intenzionalmente o per negligenza grave.
 Art. 139
 
 Responsabilità dei militari
@@ -2403,17 +2538,7 @@ lando intenzionalmente o per grave negligenza il loro obbligo di servizio.
 2 I militari sono responsabili del loro equipaggiamento personale, come pure del
 
 materiale affidato loro in servizio, e rispondono della sua perdita e danneggiamento.
-Non ne rispondono se provano di non aver causato il danno violando intenzionalmente
-o per grave negligenza il loro obbligo di servizio. La stessa responsabilità incombe ai
-
-35
-
-510.10
-
-Organizzazione e amministrazione
-
-militari incaricati dell'organizzazione del servizio del materiale o del controllo del
-materiale.
+Non ne rispondono se provano di non aver causato il danno violando intenzionalmente o per grave negligenza il loro obbligo di servizio. La stessa responsabilità incombe ai militari incaricati dell'organizzazione del servizio del materiale o del controllo del materiale.
 3 Il contabile e gli organi che lo controllano sono responsabili del servizio di com-
 
 missariato, del denaro loro affidato e del suo impiego conforme alle prescrizioni e
@@ -2430,6 +2555,13 @@ di corpo e di istruzione, munizioni ed esplosivi, vettovaglie e materiale di con
 Rispondono della perdita e del danneggiamento ove non si possa individuare il
 responsabile. Non ne rispondono invece se provano che non vi è stata colpa da parte
 di un loro militare.
+
+38
+
+Esercito e amministrazione militare - LF
+
+510.10
+
 2 A copertura del danno può essere trattenuta una parte del soldo.
 
 Art. 141
@@ -2438,7 +2570,7 @@ Principi in materia di responsabilità
 
 1 Sono applicabili per analogia gli articoli 42, 43 capoverso 1, 44 capoverso 1, 45 a
 
-47, 49, 50 capoverso 1 e 51 a 53 del Codice delle obbligazioni17.
+47, 49, 50 capoverso 1 e 51 a 53 del Codice delle obbligazioni 26.
 2 Nello stabilire le indennità che devono essere versate dai militari è tenuto inoltre
 
 equamente conto del genere del servizio, nonché della condotta militare e della situazione finanziaria del responsabile.
@@ -2457,8 +2589,8 @@ Prescrizione
 
 1 La pretesa di risarcimento contro la Confederazione si prescrive in un anno da
 
-quando la parte lesa ha avuto conoscenza del danno e, in ogni caso, in cinque anni da
-quando l'atto dannoso è stato compiuto.
+quando la parte lesa ha avuto conoscenza del danno e, in ogni caso, in cinque anni
+da quando l'atto dannoso è stato compiuto.
 2 Le pretese della Confederazione contro un militare o contro una formazione si pre-
 
 scrivono in un anno da quando la Confederazione ha avuto conoscenza del danno e
@@ -2467,21 +2599,10 @@ compiuto.
 3 Se le pretese derivano da un comportamento punibile per il quale il diritto penale
 
 prevede una prescrizione più lunga, questa è applicabile anche all'azione civile.
+4 All'interruzione e all'opponibilità della prescrizione sono applicabili per analogia
 
-17
-
-36
-
-RS 220
-
-Esercito e amministrazione militare - LF
-
-510.10
-
-4 All'interruzione e all'opponibilità della prescrizione sono applicabili per analogia gli
-
-articoli 135 a 138 e 142 del Codice delle obbligazioni18. È considerata azione a tenore
-di queste disposizioni anche la richiesta scritta di risarcimento presentata al
+gli articoli 135 a 138 e 142 del Codice delle obbligazioni27. È considerata azione a
+tenore di queste disposizioni anche la richiesta scritta di risarcimento presentata al
 Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 Capitolo 6: Chiamate in servizio, differimenti, dispense
@@ -2492,14 +2613,27 @@ Chiamate in servizio e differimenti
 1 Il Consiglio federale emana le prescrizioni sulla chiamata in servizio e sul differi-
 
 mento di servizi d'istruzione.
-2 Sulle richieste di differimento di un servizio d'istruzione decidono le autorità militari
+2 Sulle richieste di differimento di un servizio d'istruzione decidono le autorità mili-
 
-cantonali per i militari delle formazioni cantonali e le autorità militari federali per
-quelli delle formazioni federali; per i quadri o gli aspiranti quadri il Consiglio federale
-può disciplinare altrimenti le competenze.
-3 Sulle
+tari cantonali per i militari delle formazioni cantonali e le autorità militari federali
 
-richieste di differimento della scuola reclute decidono le autorità militari
+26
+27
+
+RS 220
+RS 220
+
+39
+
+510.10
+
+Organizzazione e amministrazione
+
+per quelli delle formazioni federali; per i quadri o gli aspiranti quadri il Consiglio
+federale può disciplinare altrimenti le competenze.
+3 Sulle richieste di differimento della scuola reclute decidono
+
+le autorità militari
 cantonali alle quali è stato assegnato il reclutando per essere convocato alla scuola
 reclute. Gli uffici federali emanano pertinenti direttive.
 Art. 145
@@ -2508,47 +2642,26 @@ Dispense
 
 Per l'adempimento di compiti importanti nei settori civili della difesa integrata le
 persone soggette all'obbligo di prestare servizio militare possono essere dispensate o
-congedate dal servizio d'appoggio e dal servizio attivo. Il Consiglio federale disciplina
-i particolari.
+congedate dal servizio d'appoggio e dal servizio attivo. Il Consiglio federale disciplina i particolari.
 
 Capitolo 7: Controlli militari
 Art. 146
 
 Trattamento dei dati di controllo
 
-1 I Cantoni rilevano i dati concernenti le persone soggette all'obbligo di leva, che sono
+1 I Cantoni rilevano i dati concernenti le persone soggette all'obbligo di leva, che
 
-necessari per il controllo militare. Raccolgono i dati dal controllo degli abitanti, dal
-registro delle famiglie e dai reclutandi stessi.
+sono necessari per il controllo militare. Raccolgono i dati dal controllo degli abitanti, dal registro delle famiglie e dai reclutandi stessi.
 2 Le unità amministrative della Confederazione e dei Cantoni competenti giusta la
 
-presente legge, la legge sull'organizzazione dell'amministrazione19 e l'organizzazione
-dell'esercito, del 3 febbraio 199520, trattano i dati concernenti le persone soggette
+presente legge, la legge sull'organizzazione dell'amministrazione28 e l'organizzazione
+dell'esercito, del 3 febbraio 199529, trattano i dati concernenti le persone soggette
 all'obbligo militare e quelli concernenti i militari donne; i comandanti trattano quelli
 dei militari delle loro formazioni.
-18
-19
-
-20
-
-RS 220
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n.
-II 1 1587 art. 1, 1991 362, 1992 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996
-1486; RS 151 all. n. 1, 172.010.18 art. 1, 172.010.31 all. n. 1, 251 all. n. 1, 531 art. 59 n. 2,
-784.10 appendice n. 2. RS 172.010 art. 63]. Vedi ora «la LF sull’organizzazione del
-governo e dell’amministrazione» (RS 172.010).
-RS 513.1
-
-37
-
-510.10
-
-Organizzazione e amministrazione
-
 3 La Confederazione tiene il controllo dell'adempimento dell'obbligo militare e del-
 
-l'impiego volontario nell'esercito. A tal fine gestisce un sistema di trattamento dei dati
-(Sistema di gestione del personale dell'esercito, PISA). Esso contiene dati:
+l'impiego volontario nell'esercito. A tal fine gestisce un sistema di trattamento dei
+dati (Sistema di gestione del personale dell'esercito, PISA). Esso contiene dati:
 a.
 
 concernenti la persona, per quanto necessari per il controllo;
@@ -2569,22 +2682,37 @@ per il servizio dei morti e dei dispersi.
 
 che devono trattare dati concernenti persone soggette all'obbligo militare e dati concernenti militari donne possono essere raccordati al sistema di trattamento dei dati. Il
 Consiglio federale disciplina i particolari.
-5 I dati concernenti sentenze pronunciate da tribunali penali, della giurisdizione civile
 
-o militare, possono essere rilevati per quanto siano necessari per l'esclusione dalla
-prestazione del servizio militare, per determinare l'idoneità all'avanzamento oppure
-per il controllo di sicurezza personale in ambito militare.
+28
+
+29
+
+40
+
+[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
+n. II 1 1587 art. 1, 1991 362, 1992 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1,
+1996 1486; RS 151 all. n. 1, 172.010.18 art. 1, 172.010.31 all. n. 1, 251 all. n. 1, 531 art.
+59 n. 2, 784.10 appendice n. 2. RS 172.010 art. 63]. Vedi ora «la LF sull’organizzazione
+del governo e dell’amministrazione» (RS 172.010).
+RS 513.1
+
+Esercito e amministrazione militare - LF
+
+510.10
+
+5 I dati concernenti sentenze pronunciate da tribunali penali, della giurisdizione ci-
+
+vile o militare, possono essere rilevati per quanto siano necessari per l’esclusione
+dalla prestazione del servizio militare, per determinare l'idoneità all'avanzamento
+oppure per il controllo di sicurezza personale in ambito militare.
 Art. 147
 
 Trasmissione di dati
 
 1 I dati concernenti persone soggette all'obbligo militare e i dati concernenti militari
 
-donne possono essere comunicati alle unità amministrative dell'assicurazione militare,
-della statistica federale, dell'indennità per perdita di guadagno, della tassa d'esenzione,
-della protezione civile, del servizio civile e della circolazione stradale nonché a terzi,
-sempre che sia previsto in una legge oppure se la persona interessata vi consente nel
-singolo caso.
+donne possono essere comunicati alle unità amministrative dell'assicurazione militare, della statistica federale, dell'indennità per perdita di guadagno, della tassa d'esenzione, della protezione civile, del servizio civile e della circolazione stradale nonché
+a terzi, sempre che sia previsto in una legge oppure se la persona interessata vi consente nel singolo caso.
 2 I dati militari concernenti imputati o indiziati possono essere comunicati a giudici
 
 della giurisdizione civile nonché al procuratore generale della Confederazione nell'ambito di un procedimento penale federale prima che sia aperta l'istruzione preparatoria, se:
@@ -2600,19 +2728,11 @@ durante il servizio militare è stato commesso un reato che sottostà alla giuri
 
 di protezione civile è messo a disposizione dell'ufficio della protezione civile del
 Comune.
-4 Alle associazioni militari e società di tiro possono essere comunicati dati concernenti
+4 Alle associazioni militari e società di tiro possono essere comunicati dati concer-
 
-militari per favorir loro nuove adesioni e la sottoscrizione di abbonamenti, nonché per
-attività fuori del servizio. I militari possono esigere che i loro dati personali non
-vengano trasmessi. Il Consiglio federale disciplina i particolari.
-
-38
-
-Esercito e amministrazione militare - LF
-
+nenti militari per favorir loro nuove adesioni e la sottoscrizione di abbonamenti,
+nonché per attività fuori del servizio. I militari possono esigere che i loro dati personali non vengano trasmessi. Il Consiglio federale disciplina i particolari.
 Art. 148
-
-510.10
 
 Ulteriori disposizioni
 
@@ -2631,18 +2751,23 @@ la protezione delle persone interessate e la sicurezza dei dati;
 
 d.
 
-il congedo all'estero e il controllo dell'adempimento dell'obbligo militare degli
-Svizzeri all'estero.
+il congedo all'estero e il controllo dell'adempimento dell'obbligo militare degli Svizzeri all'estero.
+
+41
+
+510.10
+
+Organizzazione e amministrazione
 
 Titolo nono: Disposizioni finali
 Art. 149
 
 Decreti parlamentari
 
-I decreti dell'Assemblea federale giusta gli articoli 13 capoverso 4, 29 capoverso 2, 95
-capoversi 1 e 2, 134 capoverso 2 nonché 142 e le disposizioni completive sulla
+I decreti dell’Assemblea federale giusta gli articoli 13 capoverso 4, 29 capoverso 2,
+95 capoversi 1 e 2, 134 capoverso 2 nonché 142 e le disposizioni completive sulla
 procedura amministrativa militare non sottostanno a referendum.
-Art. 149a21
+Art. 149a30
 
 Provvedimenti di promovimento della pace
 
@@ -2654,24 +2779,20 @@ Art. 150
 Disposizioni d'esecuzione
 
 1 Il Consiglio federale emana le ordinanze esecutive.
-2 Emana i regolamenti di servizio. Vi definisce segnatamente i diritti e gli obblighi dei
+2 Emana i regolamenti di servizio. Vi definisce segnatamente i diritti e gli obblighi
 
-militari.
+dei militari.
 3 Può autorizzare il Dipartimento federale della difesa, della protezione della popo-
 
-lazione e dello sport ad emanare prescrizioni destinate a garantire la tutela del segreto
-militare.
+lazione e dello sport ad emanare prescrizioni destinate a garantire la tutela del segreto militare.
 Art. 151
 
 Disposizioni transitorie
 
 1 Dopo l'entrata in vigore della presente legge il Consiglio federale introduce gra-
 
-dualmente il nuovo ordinamento dell'esercito. Per un periodo transitorio di cinque anni
-al massimo disciplina in particolare:
-
-21
-
+dualmente il nuovo ordinamento dell'esercito. Per un periodo transitorio di cinque
+anni al massimo disciplina in particolare:
 a.
 
 l'adempimento dell'obbligo di prestare servizio militare;
@@ -2680,15 +2801,6 @@ b.
 
 il proscioglimento dei militari dall'obbligo militare, rispettivamente il loro
 impiego ulteriore al termine del loro obbligo di prestare servizio militare;
-
-Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999 (RU 1999 1153
-1154; FF 1998 489).
-
-39
-
-510.10
-
-Organizzazione e amministrazione
 
 c.
 
@@ -2713,6 +2825,21 @@ cui al capoverso 1 lettere a ad f.
 3 Per i progetti di costruzioni militari che al momento dell'entrata in vigore della pre-
 
 sente legge sono stati autorizzati dall'Assemblea federale non è necessaria l'autorizzazione giusta l'articolo 126.
+30
+
+42
+
+Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999 (RU 1999 1153
+1154; FF 1998 489).
+
+Esercito e amministrazione militare - LF
+
+510.10
+
+4 Il nuovo diritto si applica alle domande d’approvazione dei piani pendenti al mo-
+
+mento dell’entrata in vigore della modifica del 18 giugno 1999 della presente legge.
+I ricorsi pendenti sono retti dal diritto previgente. 31
 Art. 152
 
 Referendum ed entrata in vigore
@@ -2721,61 +2848,67 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l'entrata in vigore.
 
 Data dell'entrata in vigore: 1° gennaio 1996
-Numero 3 dell'appendice: 1° luglio 199522
+Numero 3 dell'appendice: 1° luglio 199532
 
-22
+31
 
-40
+32
 
+Introdotto dal n. I 4 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
+3124; FF 1998 2029).
 DCF del 19 giu. 1995 (RU 1995 4130)
 
-Esercito e amministrazione militare - LF
-
-510.10
-Appendice
-
-Modificazione e abrogazione del diritto vigente
-1. Legge federale sulla procedura amministrativa23
-Art. 3 lett. d
-...
-2. Legge federale sull'organizzazione dell'amministrazione24
-Art. 58 cpv. 1 lett. F
-...
-3. Decreto federale del 9 ottobre 199225 concernente la consultazione dei documenti
-del Ministero pubblico della Confederazione
-Art. 9 cpv. 2
-...
-4. Legge federale sull'organizzazione giudiziaria26
-Art. 99 cpv. 1 lett. d e cpv. 2
-...
-Art. 100 cpv. 2
-...
-5. Codice penale militare27
-Art. 2 n. 10
-...
-
-23
-24
-
-25
-26
-27
-
-RS 172.021. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n.
-II 1 1587 art. 1, 1991 362, 1992 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1, 1996
-1486; RS 151 all. n. 1, 172.010.18 art. 1, 172.010.31 all. n. 1, 251 all. n. 1, 531 art. 59 n. 2,
-784.10 appendice n. 2. RS 172.010 art. 63]. Vedi ora «la LF sull’organizzazione del
-governo e dell’amministrazione» (RS 172.010).
-RS 172.213.54. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 173.110. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 321.0. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-
-41
+43
 
 510.10
 
 Organizzazione e amministrazione
+
+Appendice
+
+Modificazione e abrogazione del diritto vigente
+1. Legge federale sulla procedura amministrativa33
+Art. 3 lett. d
+...
+2. Legge federale sull’organizzazione dell’amministrazione34
+Art. 58 cpv. 1 lett. F
+...
+3. Decreto federale del 9 ottobre 199235 concernente la consultazione dei documenti
+del Ministero pubblico della Confederazione
+Art. 9 cpv. 2
+...
+4. Legge federale sull’organizzazione giudiziaria36
+Art. 99 cpv. 1 lett. d e cpv. 2
+...
+Art. 100 cpv. 2
+...
+5. Codice penale militare37
+Art. 2 n. 10
+...
+
+33
+34
+
+35
+36
+37
+
+44
+
+RS 172.021. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
+n. II 1 1587 art. 1, 1991 362, 1992 288 all. n. 2 510, 1993 1770, 1995 978 4362 art. 1,
+1996 1486; RS 151 all. n. 1, 172.010.18 art. 1, 172.010.31 all. n. 1, 251 all. n. 1, 531 art.
+59 n. 2, 784.10 appendice n. 2. RS 172.010 art. 63]. Vedi ora «la LF sull’organizzazione
+del governo e dell’amministrazione» (RS 172.010).
+RS 172.213.54. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+RS 173.110. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+RS 321.0. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+
+Esercito e amministrazione militare - LF
+
+510.10
 
 Art. 3 n. 5
 Stralciare...
@@ -2783,14 +2916,14 @@ Art. 18
 Concerne soltanto i testi tedesco e francese
 Art. 191b
 ...
-6. Legge federale del 1° luglio 196628 sulla protezione della natura e del paesaggio
+6. Legge federale del 1° luglio 196638 sulla protezione della natura e del paesaggio
 Art. 11 primo periodo
 ...
 Art. 22 cpv. 3
 ...
-7. Organizzazione militare29
+7. Organizzazione militare39
 Abrogata
-8. Decreto federale del 30 marzo 194930 concernente l'amministrazione dell'esercito
+8. Decreto federale del 30 marzo 1949 40 concernente l'amministrazione dell'esercito
 Art. 3 cpv. 1
 ...
 Art. 3 cpv. 2, 4 cpv. 2 e 9 cpv. 4
@@ -2800,21 +2933,19 @@ Art. 11 cpv. 3
 Art. 16
 Abrogato
 
-28
-29
+38
+39
 
-30
-
-42
+40
 
 RS 451. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 [CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2, 1961 241,
 1968 74 n. I, III, 1970 46, 1975 11, 1979 114 art. 72 lett. e, 1984 1324, 1990 1882, 1991
-1412, 1992 288 all. n. 20 2392 n. I 2; RS 173.51 all. n. 5, 415.0 art. 15 n. 3, 510.100 art. 22
-cpv. 2, 616.1 all. n. 10, 661 art. 48 cpv. 2 lett. d, 833.1 all. n. 2, 921.0 art. 55 n. 3]
+1412, 1992 288 all. n. 20 2392 n. I 2; RS 173.51 all. n. 5, 415.0 art. 15 n. 3, 510.100 art.
+22 cpv. 2, 616.1 all. n. 10, 661 art. 48 cpv. 2 lett. d, 833.1 all. n. 2, 921.0 art. 55 n. 3]
 RS 510.30. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 
-Esercito e amministrazione militare - LF
+45
 
 510.10
 
@@ -2824,7 +2955,7 @@ Art. 18
 ...
 Art. 19 cpv. 2
 Sostituire ...
-Titolo precedente l'art. 23
+Titolo precedente l’art. 23
 Abrogato
 Art. 24
 ...
@@ -2845,11 +2976,13 @@ Art. 38 cpv. 1 a 3
 Art. 40 cpv. 4
 Sostituire...
 
-43
-
-510.10
+46
 
 Organizzazione e amministrazione
+
+Esercito e amministrazione militare - LF
+
+510.10
 
 Art. 44
 ...
@@ -2866,50 +2999,52 @@ Art. 109 cpv. 1
 Concerne soltanto il testo tedesco.
 Art. 125 cpv. 1
 Sostituire...
-9. Decreto dell'Assemblea federale del 12 giugno 194631 che determina l'indennità da
-corrispondersi ai Cantoni per la conservazione e il riassetto del vestiario e dell'equipaggiamento personale
+9. Decreto dell’Assemblea federale del 12 giugno 194641 che determina l’indennità
+da corrispondersi ai Cantoni per la conservazione e il riassetto del vestiario e dell'equipaggiamento personale
 Abrogato
-10. Decreto dell'Assemblea federale del 28 giugno 194632 concernente la consegna di
-calzature militari
+10. Decreto dell'Assemblea federale del 28 giugno 194642 concernente la consegna
+di calzature militari
 Abrogato
-11. Legge federale del 24 giugno 190433 concernente la vigilanza su l'introduzione e
+11. Legge federale del 24 giugno 190443 concernente la vigilanza su l'introduzione e
 l'impiego di piccioni viaggiatori.
 Abrogata
 
-31
-32
-33
-
-44
+41
+42
+43
 
 [CS 5 282]
 [CS 5 290]
 [CS 5 365; RU 1949 44 art. 1]
 
-Esercito e amministrazione militare - LF
+47
 
 510.10
 
-12. Decreto federale dell'8 dicembre 196134 concernente il servizio militare degli
-Svizzeri all'estero e di quelli aventi doppia cittadinanza
+Organizzazione e amministrazione
+
+12. Decreto federale dell’8 dicembre 196144 concernente il servizio militare degli
+Svizzeri all’estero e di quelli aventi doppia cittadinanza
 Abrogato
-13. Legge federale del 4 ottobre 198535 sul trasporto pubblico
+13. Legge federale del 4 ottobre 198545 sul trasporto pubblico
 Art. 8a
 ...
-14. Legge federale del 19 giugno 199236 sull'assicurazione militare
+14. Legge federale del 19 giugno 199246 sull’assicurazione militare
 Art. 1 cpv. 1 lett. e
 ...
-15. Codice delle obbligazioni37
-Art. 336 cpv. 1 lett. e38
+15. Codice delle obbligazioni 47
+Art. 336 cpv. 1 lett. e 48
 ...
 Art. 336c cpv. 1 lett. a
 ...
 
-34
-35
-36
-37
-38
+44
+45
+46
+47
+48
+
+48
 
 [RU 1961 1198, 1986 696, 1990 1882 all n. 6]
 RS 742.40. Le modificazioni qui appresso sono state inserite nel testo menzionato.
@@ -2917,11 +3052,3 @@ RS 833.1. Le modificazioni qui appresso sono state inserite nel testo menzionato
 RS 220. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 Inserito dalla Commissione di redazione dell'AF (art. 33 LRC – RS 171.11): adattamento
 alla modificazione dell'art. 336c cpv. 1 lett. a CO (RS 220).
-
-45
-
-510.10
-
-46
-
-Organizzazione e amministrazione
