@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2853_2853_2853"
 title: "Ordonnance du 6 octobre 1997 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2853_2853_2853/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2853_2853_2853-20000501-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2853_2853_2853/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2853_2853_2853-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.2
 
 (OIT)
-du 6 octobre 1997 (Etat le 25 avril 2000)
+du 6 octobre 1997 (Etat le 28 décembre 2000)
 
 Le Conseil fédéral suisse,
 vu les articles 11, 2e alinéa, 31, 1er alinéa, 33, 2e alinéa, 62 et 64, 2e alinéa, de la loi
@@ -39,7 +39,7 @@ des installations de télécommunication;
 
 b.
 
-la reconnaissance des laboratoires d'essai et des organismes d'évaluation de
+la reconnaissance des laboratoires d’essai et des organismes d’évaluation de
 la conformité;
 
 c.
@@ -89,12 +89,12 @@ télécommunication), ainsi que ses spécifications techniques, ou
 radiocommunication (interface radio), ainsi que ses spécifications techniques;
 e.
 
-offre: le fait de proposer la mise sur le marché d'installations de télécommunication en les exposant dans des locaux commerciaux, en les présentant
+offre: le fait de proposer la mise sur le marché d’installations de télécommunication en les exposant dans des locaux commerciaux, en les présentant
 dans des expositions, dans des prospectus, dans des catalogues, dans les médias électroniques ou de toute autre manière;
 
 f.
 
-mise sur le marché: le transfert ou la remise, à titre payant ou gratuit, d'installations de télécommunication;
+mise sur le marché: le transfert ou la remise, à titre payant ou gratuit, d’installations de télécommunication;
 
 g.8 mise en service: la première mise en place et exploitation d’une installation
 de télécommunication, que l’émission ou la réception des informations soit
@@ -106,12 +106,13 @@ mise en place: le fait de mettre des installations de télécommunication en
 
 i.
 
-exploitation: l'utilisation d'installations de télécommunication, que l'émission ou la réception des informations soit opérée avec ou sans succès.
+exploitation: l’utilisation d’installations de télécommunication, que l’émission ou la réception des informations soit opérée avec ou sans succès.
 
 2
 
-La mise en service d'installations de télécommunication est assimilée à une mise
-sur le marché, si celle-ci n'a pas déjà eu lieu conformément au 1er alinéa, lettre f.
+La mise en service d’installations de télécommunication est assimilée à une mise
+sur le marché, si celle-ci n’a pas déjà eu lieu conformément au 1er alinéa, lettre f.
+
 Catégories d’installations
 Art. 2a9
 1 L’Office fédéral de la communication (office) détermine, en tenant compte de la
@@ -125,12 +126,12 @@ pratique internationale, les catégories d’installations et les installations 
 
 2
 
-Abrogée par le ch. I de l'O du 14 déc. 1998 (RO 1999 370). Nouvelle teneur selon le ch. I
-de l'O du 5 avril 2000 (RO 2000 1058).
-Abrogée par le ch. I de l'O du 14 déc. 1998 (RO 1999 370). Nouvelle teneur selon le ch. I
-de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Introduit par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
+Abrogée par le ch. I de l’O du 14 déc. 1998 (RO 1999 370). Nouvelle teneur selon le ch. I
+de l’O du 5 avril 2000 (RO 2000 1058).
+Abrogée par le ch. I de l’O du 14 déc. 1998 (RO 1999 370). Nouvelle teneur selon le ch. I
+de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Cette liste peut être obtenue auprès de l’Office fédéral de la communication,
 44, rue de l’Avenir, case postale, 2501 Bienne.
 
@@ -143,10 +144,29 @@ les interfaces auxquelles ces installations sont destinées. Une installation pe
 
 ...11
 Art. 312
+
 Exigences essentielles
+
 1 Les installations de télécommunication doivent satisfaire aux exigences essentielles
-figurant à l’art. 3, al. 1, let. a13 et b14, de la directive 1999/5/CE du 9 mars 1999
-concernant les équipements hertziens et les équipements terminaux de télécommunications et la reconnaissance mutuelle de leur conformité (directive 1999/5/CE)15.
+
+suivantes:
+a.
+
+la protection de la santé et la sécurité de l’utilisateur et de toute autre personne, y compris les exigences de sécurité, figurant à l’art. 2 et à l’annexe 1
+de la directive 73/23/CEE du 19 février 1973 concernant le rapprochement
+des législations des Etats membres relatives au matériel électrique destiné à
+être utilisé dans certaines limites de tension (directive 73/23/CEE)13, mais
+sans seuil inférieur de tension;
+
+b.
+
+les exigences en matière de protection, en ce qui concerne la compatibilité
+électromagnétique, figurant à l’art. 4 et à l’annexe 3 de la directive
+89/336/CEE du 3 mai 1989 concernant le rapprochement des législations des
+Etats membres relatives à la compatibilité électromagnétique (directive
+89/336/CEE)14.15
+
+1bis Les exigences mentionnées à l’al. 1, let. b, ne sont pas applicables aux installations émettrices pour radioamateurs, à moins qu’il ne s’agisse d’installations disponibles dans le commerce.16
 2 Les installations de radiocommunication doivent en outre être construites de telle
 sorte qu’elles utilisent efficacement le spectre attribué aux communications radio
 terrestres ou spatiales ainsi que les ressources orbitales pour éviter les interférences
@@ -157,8 +177,30 @@ compte de la pratique internationale. Les exigences additionnelles sont les suiv
 11
 12
 13
+
 14
+
 15
+16
+
+Titres abrogés par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+JO no L77/29 du 26.3.1973, modifiée par la directive 93/68 du 14.6.1993 (JO no L 220/1
+du 30.8.1993). Le texte de cette directive peut être obtenu auprès de l’Office fédéral de
+l’énergie, Monbijoustrasse 74, 3003 Berne.
+JO no L139/19 du 23.5.1989, modifiée par la directive 91/263 du 29.4.1991 (JO no 128/1
+du 23.5.1991), la directive 92/31 du 28.4.1992 (JO no L 126/11 du 12.5.1992) et la
+directive 93/68 du 14.6.1993 (JO no L 220/1 du 30.8.1993). Le texte de cette directive
+peut être obtenu auprès de l’Office fédéral de la communication, 44, rue de l’Avenir, case
+postale, 2501 Bienne.
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+
+3
+
+784.101.2
+
+Télécommunications
 
 a.
 
@@ -191,27 +233,12 @@ f.
 elles doivent être compatibles avec certaines caractéristiques pour faciliter
 leur utilisation par les personnes handicapées.
 
-Titres abrogés par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Ces exigences essentielles ont été partiellement transposées en droit suisse dans l’O du 9
-avril 1997 sur les matériels électriques à basse tension (RS 734.26)
-Ces exigences essentielles ont été transposées en droit suisse dans l’O du 9 avril 1997
-sur la compatibilité électromagnétique (RS 734.5)
-JO no L91/10 du 7.4.1999. Le texte de cette directive peut être obtenue auprès de l’Office
-fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-
-3
-
-784.101.2
-
-Télécommunications
-
 Chapitre 2
 Offre et mise sur le marché d’installations de télécommunication
-neuves16
+neuves17
 Section 1
-Conformité17
-Art. 3a18
+Conformité18
+Art. 3a19
 
 Conditions de l’offre et de la mise sur le marché
 
@@ -222,37 +249,13 @@ autres dispositions pertinentes de la présente ordonnance.
 2 Leur conformité auxdites exigences doit être prouvée, sous réserve de l’art. 20, au
 
 moyen des procédures d’évaluation de la conformité prévues aux art. 10 et 11.
-Art. 3b19
+3 Les installations de télécommunication qui ne doivent pas faire l’objet d’une pro-
 
-Notification des installations de radiocommunication
+cédure d’évaluation de la conformité selon la présente ordonnance sont soumises à
+l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension20 et à
+l’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique21 en ce qui concerne les conditions de l’offre et de la mise sur le marché. Les art. 4 et 27 à 30 de la
+présente ordonnance sont réservés.22
 
-1 Toute personne qui veut offrir ou mettre sur le marché des installations de radio-
-
-communication utilisant des bandes de fréquences dont l’utilisation n’est pas harmonisée au niveau international et ayant fait l’objet d’une procédure d’évaluation de
-la conformité autre que l’homologation doit notifier à l’office son intention de les
-commercialiser. L’office établit la liste des installations de radiocommunication qui
-ne doivent pas être notifiées20.
-2 La notification, qui doit intervenir au minimum 4 semaines avant la mise sur le
-marché des installations de radiocommunication concernées, comprend notamment
-les informations sur les caractéristiques hertziennes des installations et, le cas
-échéant, le numéro d’identification de l’organisme d’évaluation de la conformité
-(art. 26 OIT).
-3 Si l’office constate, sur la base des informations fournies en application de l’al. 2,
-que l’installation de radiocommunication ne répond pas aux prescriptions, il peut
-prendre les mesures prévues à l’art. 33, al. 3, LTC.
-4 L’office édicte les prescriptions administratives nécessaires.
-
-Art. 421
-
-Normes techniques
-
-1 L’office
-
-peut charger des organismes suisses de normalisation indépendants
-d’élaborer des normes techniques.
-2 Les normes techniques désignées selon l’art. 31, al. 2, let. a, LTC sont publiées
-dans la Feuille fédérale avec titres et références22.
-16
 17
 18
 19
@@ -265,19 +268,46 @@ dans la Feuille fédérale avec titres et références22.
 Anciennement avant art. 3.
 Anciennement avant art. 3.
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Cette liste peut être obtenue auprès de l’Office fédéral de la communication,
-44, rue de l’Avenir, case postale, 2501 Bienne.
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-La liste des titres des normes et leur texte peuvent être obtenus auprès du Centre
-d’information suisse sur les règles techniques (switec), Mühlebachstrasse 54,
-8008 Zurich, ou auprès de Protelecom, Laupenstrasse 18a, 3001 Berne.
+RS 734.26
+RS 734.5
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
 
 Installations de télécommunication
 
-Art. 4a23
+Art. 3b23
 
 784.101.2
+
+Notification des installations de radiocommunication
+
+1 Toute personne qui veut offrir ou mettre sur le marché des installations de radio-
+
+communication utilisant des bandes de fréquences dont l’utilisation n’est pas harmonisée au niveau international et ayant fait l’objet d’une procédure d’évaluation de
+la conformité autre que l’homologation doit notifier à l’office son intention de les
+commercialiser. L’office établit la liste des installations de radiocommunication qui
+ne doivent pas être notifiées24.
+2 La notification, qui doit intervenir au minimum 4 semaines avant la mise sur le
+marché des installations de radiocommunication concernées, comprend notamment
+les informations sur les caractéristiques hertziennes des installations et, le cas
+échéant, le numéro d’identification de l’organisme d’évaluation de la conformité
+(art. 26 OIT).
+3 Si l’office constate, sur la base des informations fournies en application de l’al. 2,
+que l’installation de radiocommunication ne répond pas aux prescriptions, il peut
+prendre les mesures prévues à l’art. 33, al. 3, LTC.
+4 L’office édicte les prescriptions administratives nécessaires.
+
+Art. 425
+
+Normes techniques
+
+1 L’office
+
+peut charger des organismes suisses de normalisation indépendants
+d’élaborer des normes techniques.
+2 Les normes techniques désignées selon l’art. 31, al. 2, let. a, LTC sont publiées
+dans la Feuille fédérale avec titres et références26.
+
+Art. 4a27
 
 Interfaces
 
@@ -294,37 +324,59 @@ Déclaration de conformité
 1 Toute personne qui offre ou met sur le marché une installation de télécommunica-
 
 tion qui a été soumise à une procédure d’évaluation de la conformité autre que
-l’homologation doit y joindre une déclaration de conformité aux exigences essentielles.24
+l’homologation doit y joindre une déclaration de conformité aux exigences essentielles.28
+23
+24
+25
+26
+
+27
+28
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Cette liste peut être obtenue auprès de l’Office fédéral de la communication,
+44, rue de l’Avenir, case postale, 2501 Bienne.
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+La liste des titres des normes et leur texte peuvent être obtenus auprès du Centre
+d’information suisse sur les règles techniques (switec), Mühlebachstrasse 54,
+8008 Zurich, ou auprès de Protelecom, Laupenstrasse 18a, 3001 Berne.
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+
+5
+
+784.101.2
+
+Télécommunications
+
 1bis La déclaration de conformité est dressée par le fabricant ou son mandataire établi
-en Suisse.25
+en Suisse.29
 2
-
-Si l'installation de télécommunication est assujettie à plusieurs réglementations
+Si l’installation de télécommunication est assujettie à plusieurs réglementations
 exigeant une déclaration de conformité, une seule déclaration suffit.
-
 3
 
 La déclaration de conformité comprend notamment:
-a.26 le nom et l'adresse du fabricant ou de son mandataire établi en Suisse;
+a.30 le nom et l’adresse du fabricant ou de son mandataire établi en Suisse;
 b.
 
-une description de l'installation de télécommunication;
+une description de l’installation de télécommunication;
 
 c.
 
 les prescriptions, normes techniques ou autres spécifications appliquées;
 
-d.27 l'identité de la personne qui signe la déclaration de conformité pour le fabricant ou pour son mandataire établi en Suisse.
+d.31 l’identité de la personne qui signe la déclaration de conformité pour le fabricant ou pour son mandataire établi en Suisse.
 4
 
-Elle doit être rédigée dans l'une des langues officielles de la Suisse ou en anglais.
+Elle doit être rédigée dans l’une des langues officielles de la Suisse ou en anglais.
 
 5 Le fabricant, son mandataire, ou si aucune de ces deux personnes n’est établie en
 
 Suisse, les personnes responsables de l’offre ou de la mise sur le marché, doivent
 pouvoir présenter une copie de la déclaration de conformité durant dix ans à compter
-du jour de la fabrication de l’installation de télécommunication. En cas de fabrication en série, le délai court à partir de la date de fabrication du dernier exemplaire.28
-Art. 5a29
+du jour de la fabrication de l’installation de télécommunication. En cas de fabrication en série, le délai court à partir de la date de fabrication du dernier exemplaire.32
+Art. 5a33
 
 Informations à l’usager
 
@@ -335,46 +387,44 @@ les éventuelles restrictions d’utilisation.
 2 L’art. 5, al. 5, est applicable par analogie.
 3 L’office édicte les prescriptions administratives nécessaires.
 
-23
-24
-25
-26
-27
-28
-29
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-
-5
-
-784.101.2
-
 Art. 6
-
-Télécommunications
 
 Respect des exigences
 
 1
 
 Les installations de télécommunication fabriquées selon les normes techniques de
-l'article 31, 2e alinéa, lettre a, LTC, sont supposées satisfaire aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite disposition.
-
+l’article 31, 2e alinéa, lettre a, LTC, sont supposées satisfaire aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite disposition.
 2
+
 Toute personne qui offre ou met sur le marché des installations de télécommunication qui ne répondent que partiellement ou pas du tout aux normes techniques de
-l'article 31, 2e alinéa, lettre a, LTC, doit pouvoir prouver qu'elles satisfont d'une autre façon aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite
+l’article 31, 2e alinéa, lettre a, LTC, doit pouvoir prouver qu’elles satisfont d’une autre façon aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite
 disposition.
 3
 
-et 4...30
+et 4...34
 
-Art. 731
+29
+30
+31
+32
+33
+34
+
+6
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Abrogés par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+
+Installations de télécommunication
+
+Art. 735
+
+784.101.2
 
 Documentation technique
 
@@ -418,27 +468,20 @@ les rapports d’essais.
 l’une de ces langues.
 4 L’art. 5, al. 5, est applicable par analogie.
 
-30
-31
-
-6
-
-Abrogés par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-
-Installations de télécommunication
-
-784.101.2
-
-Section 2: Procédures d'évaluation applicables
-Art. 8 et 932
-Art. 1033
+Section 2: Procédures d’évaluation applicables
+Art. 8 et 936
+Art. 1037
 
 Installations de radiocommunication
 
 1 Les installations réceptrices de radiocommunication peuvent être soumises à l’une
 
 des procédures suivantes:
+
+35
+36
+37
+
 a.
 
 la procédure de contrôle interne de la fabrication (annexe II);
@@ -455,10 +498,19 @@ d.
 
 l’homologation.
 
-2 Les installations de radiocommunication émettrices ou émettrices-réceptrices ré-
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Abrogés par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 
-pondant aux normes techniques désignées par l’office (art. 31, al. 2, let. a, LTC)
+7
+
+784.101.2
+
+Télécommunications
+
+2 Les installations de radiocommunication émettrices ou émettrices-réceptrices répondant aux normes techniques désignées par l’office (art. 31, al. 2, let. a, LTC)
 peuvent être soumises à l’une des procédures suivantes:
+
 a.
 
 la procédure de contrôle interne de la fabrication plus essais spécifiques (annexe III);
@@ -493,20 +545,20 @@ l’homologation.
 
 4 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées à
 
-l’art. 3, al. 1, les installations de radiocommunication peuvent être soumises à la
-procédure de contrôle interne de la fabrication (annexe II).
-Art. 1134
+l’art. 3, al. 1, let. a, les installations de radiocommunication peuvent aussi être soumises à la procédure de contrôle interne de la fabrication (annexe II).38
+5 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées
+à l’art. 3, al. 1, let. b, les installations de radiocommunication peuvent aussi être
+soumises à la procédure prévue aux art. 6 à 8 de l’ordonnance du 9 avril 1997 sur
+la compatibilité électromagnétique39. L’art. 5, al. 1, de la présente ordonnance est
+réservé.40
+
+Art. 1141
 
 Installations terminales de télécommunication filaires
 
 1 Les installations terminales de télécommunication filaires peuvent être soumises à
 
 l’une des procédures suivantes:
-
-32
-33
-34
-
 a.
 
 la procédure de contrôle interne de la fabrication (annexe II);
@@ -514,16 +566,6 @@ la procédure de contrôle interne de la fabrication (annexe II);
 b.
 
 la procédure du dossier de construction technique (annexe IV);
-
-Abrogés par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-
-7
-
-784.101.2
-
-Télécommunications
 
 c.
 
@@ -535,68 +577,101 @@ l’homologation.
 
 2 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées à
 
-l’art. 3, al. 1, les installations terminales de télécommunication filaires peuvent être
-soumises à la procédure de contrôle interne de la fabrication (annexe II).
+l’art. 3, al. 1, let. a, les installations terminales de télécommunication filaires peuvent
+aussi être soumises à la procédure de contrôle interne de la fabrication (annexe II).42
 
-Section 3: Homologation
-Art. 12
-
-Demande d'homologation
-
-Toute personne qui veut obtenir l'homologation d'une installation de télécommunication doit en faire la demande à l'office au moyen de la formule ad hoc35, accompagnée de tous les documents nécessaires.
-Art. 13
-
-Conditions d'homologation
-
-1
-
-L'office homologue une installation de télécommunication si le requérant prouve
-qu'elle satisfait aux prescriptions de la présente ordonnance, en produisant:
-a.
-
-un rapport établi par un laboratoire d'essai reconnu selon l'article 19;
-
-b.
-
-un certificat d'homologation délivré à l'étranger et reconnu selon l'article 14,
-accompagné du rapport d'essai correspondant.
-
-2
-
-Si le requérant se fonde sur un rapport d'essai ou un certificat d'homologation établi pour un tiers, il doit fournir la preuve que son installation de télécommunication
-est en tous points identique à celle qui a été essayée ou homologuée initialement.
-Art. 14
-
-Reconnaissance des certificats d'homologation établis à l'étranger
-
-L'office peut reconnaître des certificats d'homologation établis à l'étranger sur la
-base de rapports d'essai qui contiennent toutes les indications nécessaires à une répétition de l'essai.
-Art. 15
-1
+38
+39
+40
+41
+42
 
 8
 
-Certificat d'homologation
-
-Le certificat d'homologation atteste que l'installation de télécommunication:
-a.
-
-satisfait aux dispositions de la présente ordonnance, ainsi qu'aux normes
-techniques et administratives établies par l'office;
-
-b.
-
-peut être offerte, mise sur le marché et mise en service sous réserve de l'article 31, 5e alinéa, LTC;
-
-c.
-
-satisfait aux dispositions pertinentes de l'ordonnance du 6 octobre 199736 sur
-les services de télécommunication et de l’ordonnance du 6 octobre 199737
-sur la gestion des fréquences et les concessions de radiocommunication.
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+RS 734.5
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
 
 Installations de télécommunication
 
 784.101.2
+
+3 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées à
+
+l’art. 3, al. 1, let. b, les installations terminales de télécommunication filaires peuvent aussi être soumises à la procédure prévue aux art. 6 à 8 de l’ordonnance 9 avril
+1997 sur la compatibilité électromagnétique43. L’art. 5, al. 1, de la présente ordonnance est réservé.44
+
+Section 3: Homologation
+Art. 12
+
+Demande d’homologation
+
+Toute personne qui veut obtenir l’homologation d’une installation de télécommunication doit en faire la demande à l’office au moyen de la formule ad hoc45, accompagnée de tous les documents nécessaires.
+Art. 13
+
+Conditions d’homologation
+
+1
+
+L’office homologue une installation de télécommunication si le requérant prouve
+qu’elle satisfait aux prescriptions de la présente ordonnance, en produisant:
+a.
+
+un rapport établi par un laboratoire d’essai reconnu selon l’article 19;
+
+b.
+
+un certificat d’homologation délivré à l’étranger et reconnu selon l’article
+14, accompagné du rapport d’essai correspondant.
+
+2
+Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de télécommunication
+est en tous points identique à celle qui a été essayée ou homologuée initialement.
+
+Art. 14
+
+Reconnaissance des certificats d’homologation établis à l’étranger
+
+L’office peut reconnaître des certificats d’homologation établis à l’étranger sur la
+base de rapports d’essai qui contiennent toutes les indications nécessaires à une répétition de l’essai.
+Art. 15
+1
+
+Certificat d’homologation
+
+Le certificat d’homologation atteste que l’installation de télécommunication:
+
+43
+44
+45
+
+a.
+
+satisfait aux dispositions de la présente ordonnance, ainsi qu’aux normes
+techniques et administratives établies par l’office;
+
+b.
+
+peut être offerte, mise sur le marché et mise en service sous réserve de l’article 31, 5e alinéa, LTC;
+
+RS 734.5
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Ce document peut être obtenu à l’Office fédéral de la communication, 44, rue de
+l’Avenir, case postale, 2501 Bienne.
+
+9
+
+784.101.2
+
+Télécommunications
+
+satisfait aux dispositions pertinentes de l’ordonnance du 6 octobre 199746
+sur les services de télécommunication et de l’ordonnance du 6 octobre
+199747 sur la gestion des fréquences et les concessions de radiocommunication.
+
+c.
 
 1bis Lorsque des circonstances particulières l’exigent, le certificat d’homologation
 peut être assorti d’obligations à la charge de son titulaire, notamment:
@@ -612,107 +687,104 @@ en cas de fort risque de perturbations;
 
 c.
 
-au cas où la mise en place et l’exploitation de l’installation homologuée nécessite l’accord préalable du fournisseur de services destinés au public.38
+au cas où la mise en place et l’exploitation de l’installation homologuée nécessite l’accord préalable du fournisseur de services destinés au public.48
 
 2
-
-Si l'installation de télécommunication homologuée est le modèle d'une série, le
-certificat d'homologation est valable pour les autres installations de son titulaire à
-condition qu'elles soient en tous points identiques à l'installation qui a été homologuée.
-
+Si l’installation de télécommunication homologuée est le modèle d’une série, le
+certificat d’homologation est valable pour les autres installations de son titulaire à
+condition qu’elles soient en tous points identiques à l’installation qui a été homologuée.
 3
-
-Le certificat d'homologation est délivré au nom du requérant et est incessible. Il ne
+Le certificat d’homologation est délivré au nom du requérant et est incessible. Il ne
 confère pas un droit exclusif à son titulaire.
+
 Art. 16
 
-Obligation d'aviser
+Obligation d’aviser
 
 1
 
-Le titulaire du certificat d'homologation est tenu d'aviser préalablement l'office
-lorsqu'il veut modifier la caractérisation (art. 26) ou qu'il change de raison sociale ou
-d'adresse.
+Le titulaire du certificat d’homologation est tenu d’aviser préalablement l’office
+lorsqu’il veut modifier la caractérisation (art. 26) ou qu’il change de raison sociale
+ou d’adresse.
 2
 
-Il doit également aviser l'office de toute modification technique qu'il envisage d'apporter à l'appareil au moyen de la formule ad hoc39. L'office décide ensuite dans les
-plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
+Il doit également aviser l’office de toute modification technique qu’il envisage
+d’apporter à l’appareil au moyen de la formule ad hoc49. L’office décide ensuite
+dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 Art. 17
 
-Durée de l'homologation
+Durée de l’homologation
 
 1
 
-En règle générale, l'homologation est accordée pour une durée indéterminée.
+En règle générale, l’homologation est accordée pour une durée indéterminée.
 
 2
 
 Elle prend fin:
 a.
 
-lorsque l'office la révoque;
+46
+47
+48
+49
+
+10
+
+lorsque l’office la révoque;
 
 b.
 
-à l'expiration de sa durée de validité, si celle-ci est limitée;
+à l’expiration de sa durée de validité, si celle-ci est limitée;
 
 c.
 
-au décès de son titulaire ou, s'il s'agit d'une personne morale, à la dissolution
-de celle-ci.
+au décès de son titulaire ou, s’il s’agit d’une personne morale, à la dissolution de celle-ci.
 
-3
-L'office détermine si l'extinction de l'homologation intervenue en vertu du 2e alinéa, lettres a et b, a des effets sur les installations de télécommunication qui sont
-déjà offertes, mises sur le marché, mises en place ou exploitées.
-
-35
-36
-37
-38
-39
-
-Ce document peut être obtenu à l'Office fédéral de la communication, 44, rue de l'Avenir,
-case postale, 2501 Bienne.
 RS 784.101.1
 RS 784.102.1
-Introduit par le ch. I de l'O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999
+Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999
 370).
-Cette formule peut être obtenue à l'Office fédéral de la communication, 44, rue de
-l'Avenir, case postale, 2501 Bienne.
+Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
+l’Avenir, case postale, 2501 Bienne.
 
-9
+Installations de télécommunication
 
 784.101.2
 
-Télécommunications
+3
+
+L’office détermine si l’extinction de l’homologation intervenue en vertu du 2e alinéa, lettres a et b, a des effets sur les installations de télécommunication qui sont
+déjà offertes, mises sur le marché, mises en place ou exploitées.
 
 4
-Dans les cas visés au 2e alinéa, lettre c, l'office peut accorder une nouvelle homologation sur la base du premier dossier. Il détermine dans quels cas précis et à quelles
-conditions une telle homologation est possible.
 
+Dans les cas visés au 2e alinéa, lettre c, l’office peut accorder une nouvelle homologation sur la base du premier dossier. Il détermine dans quels cas précis et à quelles
+conditions une telle homologation est possible.
 Art. 18
 
-Révocation de l'homologation
+Révocation de l’homologation
 
-L'office peut révoquer l'homologation pour de justes motifs, notamment :
+L’office peut révoquer l’homologation pour de justes motifs, notamment :
 a.
 
-en cas de modification de la présente ordonnance, ou des prescriptions techniques et administratives de l'office;
+en cas de modification de la présente ordonnance, ou des prescriptions techniques et administratives de l’office;
 
 b.
 
-si le titulaire du certificat d'homologation n'a pas observé les dispositions de
-la présente ordonnance ou les conditions liées à l'homologation.
+si le titulaire du certificat d’homologation n’a pas observé les dispositions de
+la présente ordonnance ou les conditions liées à l’homologation.
 
 Section 4:
-Laboratoire d'essai et organisme d'évaluation de la conformité
+Laboratoire d’essai et organisme d’évaluation de la conformité
 Art. 19
 1
-Les laboratoires d'essai et les organismes d'évaluation de la conformité qui établissent des rapports ou des attestations doivent :
 
-être accrédités conformément à l'ordonnance du 17 juin 199640 sur l’accréditation et la désignation, ou
-
+Les laboratoires d’essai et les organismes d’évaluation de la conformité qui établissent des rapports ou des attestations doivent :
 a.
+
+être accrédités conformément à l’ordonnance du 17 juin 199650 sur l’accréditation et la désignation, ou
+
 b.
 
 être reconnus en Suisse en vertu d’accords internationaux, ou
@@ -722,94 +794,27 @@ c.
 être habilités de quelque autre façon par le droit suisse.
 
 2
-Quiconque se fonde sur des documents émanant d'un organisme autre que ceux
-visés au 1er alinéa doit rendre vraisemblable que les procédures d'essai ou d'évaluation et les qualifications dudit organisme satisfont aux exigences suisses (art. 18, 2e
+
+Quiconque se fonde sur des documents émanant d’un organisme autre que ceux
+visés au 1er alinéa doit rendre vraisemblable que les procédures d’essai ou d’évaluation et les qualifications dudit organisme satisfont aux exigences suisses (art. 18, 2e
 al., LETC).
 
 Section 5:
-Installations de télécommunication non soumises à l'évaluation et à la
+Installations de télécommunication non soumises à l’évaluation et à la
 caractérisation
 Art. 20
 1
 
 Cas d’exception
 
-Ne sont pas soumises à l'évaluation de la conformité et à la caractérisation:
-a.41 les installations de télécommunication qui sont mises en place et exploitées
-exclusivement à des fins militaires, à des fins de protection civile ou à d’autres fins visant des situations extraordinaires, pour autant qu’elles ne soient
-pas mises en place et exploitées dans un réseau de radiocommunication
-commun avec d’autres organismes;
+Ne sont pas soumises à l’évaluation de la conformité et à la caractérisation:
+a.51 les installations de télécommunication qui sont mises en place et exploitées
+exclusivement à des fins militaires, à des fins de protection civile ou à d’au-
 
-40
-41
-
-10
+50
+51
 
 RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-
-Installations de télécommunication
-
-784.101.2
-
-b.
-
-les installations de radiocommunication qui sont mises en place et exploitées
-exclusivement à des fins d'essai technique en vertu d'une concession de radiocommunication octroyée à cet effet;
-
-c.
-
-les installations de radiocommunication qui font l'objet d'une démonstration
-en vertu d'une concession de radiocommunication temporaire, octroyée uniquement à cet effet;
-
-d.
-
-les installations de radiocommunication qui sont mises en place et exploitées
-sur des fréquences inférieures à 9 kHz et supérieures à 3000 GHz;
-
-e.42 les installations émettrices pour radioamateurs qui sont mises en place et exploitées dans la gamme de fréquences inférieure à 30 MHz, à moins qu’il ne
-s’agisse d’installations disponibles dans le commerce;
-f.43 les installations émettrices pour radioamateurs qui peuvent, dans la gamme
-de fréquences supérieure à 30 MHz, être mises en place et exploitées exclusivement sur des fréquences assignées aux radioamateurs, à moins qu’il ne
-s’agisse d’installations disponibles dans le commerce;
-g.
-
-les installations de radiocommunication mises provisoirement en place et
-exploitées par des personnes ayant leur domicile ou leur siège à l'étranger
-pour une période ne dépassant pas trois mois:
-1. lorsque leur mise en place et leur exploitation sont autorisées dans l'Etat
-concerné, et
-2. lorsque leur puissance et leurs fréquences sont conformes aux normes
-techniques fixées par l'office;
-
-h.
-
-les installations de radiotéléphonie et de radionavigation qui sont mises en
-place et exploitées exclusivement et à demeure dans des aéronefs, qui servent à la coordination du trafic aérien ainsi qu'à la sécurité du pilotage, et
-qui sont reconnues à cet effet par l'Office fédéral de l'aviation civile; ce dernier informe l'office sur les installations reconnues;
-
-i.44 les installations servant uniquement à la réception de programmes de radio et
-de télévision;
-k.45 les installations terminales de télécommunication filaires qui sont mises en
-place et exploitées uniquement à des fins d’essai technique en vertu d’une
-autorisation octroyée à cet effet;
-l.46 les installations terminales de télécommunication filaires qui font l’objet
-d’une démonstration dans des expositions spécialisées reconnue par l’office
-en vertu d’une autorisation octroyée à cet effet;
-m.47 les installations terminales de télécommunication filaires qui sont mises en
-place et exploitées exclusivement par des représentations diplomatiques, des
-42
-43
-44
-45
-46
-47
-
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 
 11
@@ -818,9 +823,76 @@ Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 
 Télécommunications
 
+tres fins visant des situations extraordinaires, pour autant qu’elles ne soient
+pas mises en place et exploitées dans un réseau de radiocommunication
+commun avec d’autres organismes;
+b.
+
+les installations de radiocommunication qui sont mises en place et exploitées
+exclusivement à des fins d’essai technique en vertu d’une concession de radiocommunication octroyée à cet effet;
+
+c.
+
+les installations de radiocommunication qui font l’objet d’une démonstration
+en vertu d’une concession de radiocommunication temporaire, octroyée uniquement à cet effet;
+
+d.
+
+les installations de radiocommunication qui sont mises en place et exploitées
+sur des fréquences inférieures à 9 kHz et supérieures à 3000 GHz;
+
+e.52 les installations émettrices pour radioamateurs qui sont mises en place et exploitées dans la gamme de fréquences inférieure à 30 MHz, à moins qu’il ne
+s’agisse d’installations disponibles dans le commerce;
+f.53 les installations émettrices pour radioamateurs qui peuvent, dans la gamme
+de fréquences supérieure à 30 MHz, être mises en place et exploitées exclusivement sur des fréquences assignées aux radioamateurs, à moins qu’il ne
+s’agisse d’installations disponibles dans le commerce;
+g.
+
+les installations de radiocommunication mises provisoirement en place et
+exploitées par des personnes ayant leur domicile ou leur siège à l’étranger
+pour une période ne dépassant pas trois mois:
+1. lorsque leur mise en place et leur exploitation sont autorisées dans
+l’Etat concerné, et
+2. lorsque leur puissance et leurs fréquences sont conformes aux normes
+techniques fixées par l’office;
+
+h.
+
+les installations de radiotéléphonie et de radionavigation qui sont mises en
+place et exploitées exclusivement et à demeure dans des aéronefs, qui servent à la coordination du trafic aérien ainsi qu’à la sécurité du pilotage, et
+qui sont reconnues à cet effet par l’Office fédéral de l’aviation civile; ce dernier informe l’office sur les installations reconnues;
+
+i.54 les installations servant uniquement à la réception de programmes de radio et
+de télévision;
+k.55 les installations terminales de télécommunication filaires qui sont mises en
+place et exploitées uniquement à des fins d’essai technique en vertu d’une
+autorisation octroyée à cet effet;
+l.56 les installations terminales de télécommunication filaires qui font l’objet de
+démonstrations dans des expositions spécialisées, à condition que le fournisseur de services de télécommunication ait donné son accord pour les raccor52
+53
+54
+55
+56
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+
+Installations de télécommunication
+
+784.101.2
+
+der à son réseau de télécommunication et que l’exposition ait été annoncée à
+l’office (art. 23);
+m.57 les installations terminales de télécommunication filaires qui sont mises en
+place et exploitées exclusivement par des représentations diplomatiques, des
 missions permanentes, des postes consulaires et des organisations internationales gouvernementales à l’intérieur de leurs bâtiments ou sur un terrain
 contigu;
-n.48 les installations terminales de télécommunication filaires de mesure et de
+n.58 les installations terminales de télécommunication filaires de mesure et de
 test, soit celles destinées à détecter et à diagnostiquer les problèmes lors de
 la mise en service, de la mise en place et de l’exploitation d’installations de
 télécommunication ou à établir leurs caractéristiques et vérifier leur bon
@@ -828,7 +900,7 @@ fonctionnement, et qui sont mises en place et exploitées par des personnes
 spécialisées dans le domaine des télécommunications.
 2
 
-...49
+...59
 
 Art. 21
 
@@ -836,14 +908,14 @@ Commercialisation
 
 1
 
-Les installations de télécommunication visées à l'article 20, 1er alinéa, lettres b, c,
+Les installations de télécommunication visées à l’article 20, 1er alinéa, lettres b, c,
 g, k, l et m ne peuvent être ni offertes, ni mises sur le marché.
 2 Les installations réceptrices de radiocommunication destinées à l’écoute des émis-
 
 sions de radiocommunications publiques au sens de l’art. 8, al. 1, let. d, de
 l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de
-radiocommunication50 peuvent être offertes uniquement à cette fin.51
-Art. 21a52
+radiocommunication60 peuvent être offertes uniquement à cette fin.61
+Art. 21a62
 
 Exposition spécialisée
 
@@ -855,70 +927,93 @@ l’annoncer préalablement à l’office.
 doit clairement les identifier comme n’étant pas conformes aux prescriptions et ne
 pouvant pas être mises sur le marché.
 3 Les art. 21 et 23 de la présente ordonnance, ainsi que l’art. 35 de l’ordonnance du
-6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication53, sont réservés.
+6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication63, sont réservés.
+
+57
+58
+59
+60
+61
+62
+63
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Abrogé par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+RS 784.102.1
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+RS 784.102.1
+
+13
+
+784.101.2
 
 Art. 22
 
-Essais techniques d'installations terminales
-de télécommunication filaires54
+Télécommunications
 
-1 Toute personne qui veut mettre en place et exploiter une installation terminale de
-télécommunication filaire visée à l’art. 20, al. 1, let. k, en la raccordant aux installations d’un fournisseur de services destinés au public doit avoir une autorisation de
-l’office.55
-48
-49
-50
-51
-52
-53
-54
-55
+Essais techniques d’installations terminales
+de télécommunication filaires64
 
-12
+1 Toute personne qui veut mettre en place et exploiter à des fins d’essais techniques
+une installation terminale de télécommunication filaire visée à l’art. 20, al. 1, let. k,
+en la raccordant à un réseau d’un fournisseur de services de télécommunication doit
+obtenir l’accord de ce dernier ainsi qu’une autorisation de l’office.65
+2 Sur la base de l’accord du fournisseur de services de télécommunication, l’office
+octroie l’autorisation lorsqu’il y a lieu de présumer que les dispositions de l’art. 3
+seront observées. Il limite la durée de l’essai à 18 mois au plus et fixe le nombre
+d’installations.66
+3
 
-Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Abrogé par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-RS 784.102.1
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Introduit par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-RS 784.102.1
-Nouvelle teneur du titre selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
+Si les installations doivent être mises en place et exploitées chez un tiers, le requérant doit agir pour le compte de ce tiers.
+4 A l’expiration de l’autorisation, les installations doivent être déconnectées si, entre-temps, elles n’ont pas été homologuées ou n’ont pas fait l’objet d’une autre procédure d’évaluation de la conformité.67
+
+Art. 2368
+
+Démonstrations d’installations terminales de télécommunication filaires dans des expositions spécialisées
+
+Toute personne qui veut organiser une exposition spécialisée lors de laquelle des
+installations terminales de télécommunication filaires visées à l’art. 20, al. 1, let. l,
+font l’objet de démonstrations doit:
+a.
+
+obtenir l’accord des fournisseurs de services de télécommunication pour raccorder les installations terminales de télécommunication filaires des exposants à leurs réseaux de télécommunication, et
+
+b.
+
+l’annoncer préalablement à l’office, avec une copie des accords mentionnés
+à la let. a.
+
+Section 6:
+Installations de télécommunication faisant l’objet d’un accord
+international
+Art. 24
+1
+
+L’office établit la liste des installations de télécommunication faisant l’objet d’accords internationaux et qui peuvent être offertes et mises sur le marché lorsqu’elles
+satisfont aux exigences de la présente ordonnance.
+2
+La reconnaissance d’homologations selon l’article 14 et celle de rapports d’essai ou
+d’attestations de la conformité selon l’article 19 demeurent réservées.
+
+64
+65
+66
+67
+68
+
+14
+
+Nouvelle teneur du titre selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
 
 Installations de télécommunication
 
 784.101.2
-
-2
-
-L'office octroie l'autorisation lorsqu'il y a lieu de présumer que les dispositions de
-l'article 3 seront observées. Il limite la durée de l'essai à 18 mois au plus et à un
-nombre défini d'installations.
-3
-
-Si les installations doivent être mises en place et exploitées chez un tiers, le requérant doit agir pour le compte de ce tiers.
-4 A l’expiration de l’autorisation, les installations doivent être déconnectées si, entre-temps, elles n’ont pas été homologuées ou n’ont pas fait l’objet d’une autre procédure d’évaluation de la conformité.56
-
-Art. 2357
-
-Démonstrations d'installations terminales de télécommunication filaires dans des expositions spécialisées
-
-Toute personne qui veut organiser une exposition spécialisée lors de laquelle des
-installations terminales de télécommunication filaires visées à l’art. 20, al. 1, let. l,
-font l’objet de démonstrations doit obtenir de l’office la reconnaissance de son exposition et une autorisation pour les exposants de raccorder leurs installations terminales de télécommunication filaires aux installations des fournisseurs de services
-destinés au public.
-
-Section 6:
-Installations de télécommunication faisant l'objet d'un accord
-international
-Art. 24
-1
-L'office établit la liste des installations de télécommunication faisant l'objet d'accords internationaux et qui peuvent être offertes et mises sur le marché lorsqu'elles
-satisfont aux exigences de la présente ordonnance.
-2
-
-La reconnaissance d'homologations selon l'article 14 et celle de rapports d'essai ou
-d'attestations de la conformité selon l'article 19 demeurent réservées.
 
 Chapitre 3:
 Offre, mise en circulation, mise en place et exploitation d’installations
@@ -927,20 +1022,7 @@ Art. 25
 1
 
 Les installations de télécommunication usagées ne peuvent être offertes, mises sur
-le marché, mises en place et exploitées que si elles respectent les dispositions en vigueur au moment de leur première offre ou mise sur le marché. L'article 31 est réservé.
-
-56
-57
-
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-
-13
-
-784.101.2
-
-Télécommunications
-
+le marché, mises en place et exploitées que si elles respectent les dispositions en vigueur au moment de leur première offre ou mise sur le marché. L’article 31 est réservé.
 2
 
 Les installations de télécommunication usagées dont des composantes importantes
@@ -949,17 +1031,17 @@ concernant leur fonctionnement auront été modifiées sont soumises aux mêmes 
 Chapitre 4: Caractérisation (inscriptions)
 Art. 26
 1
-
 Toute installation de télécommunication qui est offerte, mise sur le marché, mise en
 place ou exploitée doit porter les indications suivantes, apposées de façon durable et
 facilement lisible:
-a.58 le type;
-b.59 le nom du fabricant ou de la personne responsable de la mise sur le marché;
+
+a.69 le type;
+b.70 le nom du fabricant ou de la personne responsable de la mise sur le marché;
 c.
 
 le numéro du lot ou de la série;
 
-d.60 le cas échéant, l'identificateur de la catégorie d'installation (art. 2a).
+d.71 le cas échéant, l’identificateur de la catégorie d’installation (art. 2a).
 2 Doivent en outre porter le numéro d’identification de l’organisme responsable de
 l’évaluation de la conformité ou de l’homologation les installations de télécommunication qui n’ont pas fait l’objet:
 
@@ -971,25 +1053,35 @@ b.
 
 d’une procédure de contrôle interne de la fabrication plus essais spécifiques
 (annexe III), pour autant que les normes techniques visées à l’art. 4, al. 2,
-définissent les séries d’essais radio essentielles.61
+définissent les séries d’essais radio essentielles.72
 
 3
 
-Le numéro d'identification figure sur l'installation de télécommunication même.
-L'inscription doit être bien visible, facilement lisible et indélébile.
+Le numéro d’identification figure sur l’installation de télécommunication même.
+L’inscription doit être bien visible, facilement lisible et indélébile.
 4
 
-L'office peut reconnaître des numéros d'identification étrangers ou d'autres indications concernant l'organe responsable de l'évaluation de la conformité ou de l'homologation. Ces numéros et indications remplacent les numéros d'identification visés au 2e alinéa.
+L’office peut reconnaître des numéros d’identification étrangers ou d’autres indications concernant l’organe responsable de l’évaluation de la conformité ou de l’ho-
 
+69
+70
+71
+72
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 370).
+Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+
+15
+
+784.101.2
+
+Télécommunications
+
+mologation. Ces numéros et indications remplacent les numéros d’identification visés au 2e alinéa.
 5 Les indications visées aux al. 1 et 2 doivent être apposées:
-
-58
-59
-60
-61
-62
-
-14
 
 a.
 
@@ -1001,25 +1093,14 @@ b.
 
 pour les autres procédures d’évaluation de la conformité, par le fabricant,
 son mandataire ou la personne responsable de l’offre ou de la mise sur le
-marché.62
-
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 370).
-Introduite par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-
-Installations de télécommunication
-
-784.101.2
+marché.73
 
 6
-Les installations de télécommunication visées à l'article 24, 1er alinéa, de la présente ordonnance doivent être caractérisées selon les accords internationaux en la
+Les installations de télécommunication visées à l’article 24, 1er alinéa, de la présente ordonnance doivent être caractérisées selon les accords internationaux en la
 matière ou, à défaut, selon la présente ordonnance.
 7
 
-Exceptionnellement, l'office peut permettre d'identifier une installation de télécommunication d'une autre manière.
+Exceptionnellement, l’office peut permettre d’identifier une installation de télécommunication d’une autre manière.
 8
 
 Il peut édicter les prescriptions administratives nécessaires.
@@ -1029,29 +1110,45 @@ Art. 27
 
 Principes
 
-1
+1 L’office contrôle si les installations de télécommunication offertes, mises sur le
 
-L'office contrôle si les installations de télécommunication offertes, mises sur le
-marché, mises en place et exploitées satisfont aux dispositions de la présente ordonnance et à ses propres prescriptions (art. 33, 1er al., LTC). La compétence des organes d'exécution de la législation relative à l'électricité est réservée en ce qui concerne
-certains aspects du contrôle.
-
+marché, mises en place et exploitées satisfont aux dispositions de la présente ordonnance et à ses propres prescriptions (art. 33, al. 1, LTC). Pour le contrôle des aspects
+de sécurité électrique (art. 3, al. 1, let. a), il y associe l’Inspection fédérale des installations à courant fort.74
 2 Il procède à cet effet à des contrôles par sondages. Il effectue aussi un contrôle
 
 lorsqu’il y a des raisons de penser qu’une installation de télécommunication ne satisfait pas aux dispositions de la présente ordonnance et de celles établies par
 l’office. Il est également habilité à procéder à des contrôles sur les installations de
 télécommunication à la suite d’une demande de concession sous réserve que, dans le
 cadre d’une demande de concession de services, il y ait identité entre le requérant et
-l’exploitant des installations.63
+l’exploitant des installations.75
 3
 
-Il peut exiger de l'Administration fédérale des douanes qu'elle lui fournisse, sur une
-période déterminée, des renseignements sur les importations d'installations de télécommunication.
-
+Il peut exiger de l’Administration fédérale des douanes qu’elle lui fournisse, sur
+une période déterminée, des renseignements sur les importations d’installations de
+télécommunication.
 4
-L'ordonnance du 2 mai 199064 sur la protection des ouvrages demeure réservée
+
+L’ordonnance du 2 mai 199076 sur la protection des ouvrages demeure réservée
 pour les installations de télécommunication militaires.
 
+73
+74
+75
+76
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 370).
+RS 510.518.1
+
+Installations de télécommunication
+
 Art. 28
+
+784.101.2
 
 Moyens de contrôle
 
@@ -1059,62 +1156,46 @@ Moyens de contrôle
 
 ble de l’offre ou de la mise sur le marché les documents et les informations contribuant à prouver la conformité des installations de télécommunication aux dispositions de la présente ordonnance et à ses propres prescriptions, à exiger la remise
 gratuite des installations de télécommunication nécessaires et à faire procéder à des
-essais par un laboratoire mentionné à l’art. 19.65
-
-63
-64
-65
-
-Nouvelle teneur selon le ch. I de l'O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 370).
-RS 510.518.1
-Nouvelle teneur selon le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-
-15
-
-784.101.2
-
-Télécommunications
-
+essais par un laboratoire mentionné à l’art. 19.77
 1bis Lors des contrôles, l’usager est tenu de fournir les documents en sa possession
 
 relatifs à l’installation de télécommunication, ainsi que les informations permettant
-d’identifier la personne responsable de l’offre et de la mise sur le marché.66
+d’identifier la personne responsable de l’offre et de la mise sur le marché.78
 2
 
-Si la personne responsable de l'offre ou de la mise sur le marché omet de fournir
-tout ou partie des pièces ou renseignements demandés dans le délai fixé par l'office
-ou s'il y a des raisons de supposer que les installations de télécommunication ne sont
-pas conformes, l'office peut ordonner des essais.
+Si la personne responsable de l’offre ou de la mise sur le marché omet de fournir
+tout ou partie des pièces ou renseignements demandés dans le délai fixé par l’office
+ou s’il y a des raisons de supposer que les installations de télécommunication ne
+sont pas conformes, l’office peut ordonner des essais.
 3
 
 Il peut également ordonner des essais:
 a.
 
-s'il suppose qu'un certificat d'homologation, une déclaration de conformité
-ou tout autre certificat présenté ne correspond pas à l'installation;
+s’il suppose qu’un certificat d’homologation, une déclaration de conformité
+ou tout autre certificat présenté ne correspond pas à l’installation;
 
 b.
 
-s'il ne ressort pas clairement de la déclaration de conformité que l'installation
-de télécommunication respecte les exigences requises.
+s’il ne ressort pas clairement de la déclaration de conformité que
+l’installation de télécommunication respecte les exigences requises.
 
 4
-
-Le coût des essais est pris en charge par la personne responsable de l'offre ou de la
+Le coût des essais est pris en charge par la personne responsable de l’offre ou de la
 mise sur le marché:
+
 a.
 
-si elle n'a pas pu fournir tout ou partie des pièces et renseignements demandés dans le délai fixé par l'office; ou
+si elle n’a pas pu fournir tout ou partie des pièces et renseignements demandés dans le délai fixé par l’office; ou
 
 b.
 
-s'il ressort des essais que les installations de télécommunication ne respectent pas les exigences requises.
+s’il ressort des essais que les installations de télécommunication ne respectent pas les exigences requises.
 
 5
+Avant d’ordonner les essais, l’office entend la personne responsable de l’offre ou
+de la mise sur le marché.
 
-Avant d'ordonner les essais, l'office entend la personne responsable de l'offre ou de
-la mise sur le marché.
 Art. 29
 
 Mesures
@@ -1123,35 +1204,36 @@ Mesures
 
 sente ordonnance ou les prescriptions de l’office ont été violées, ce dernier peut,
 après avoir entendu la personne responsable de l’offre, de la mise en circulation ou
-de l’exploitation, ordonner les mesures prévues à l’art. 33, al. 3, LTC.67
+de l’exploitation, ordonner les mesures prévues à l’art. 33, al. 3, LTC.79
 2
 
 Il peut publier ces mesures.
 
+77
+78
+79
+
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
+
+17
+
+784.101.2
+
 Art. 30
+
+Télécommunications
 
 Perturbations
 
 1
 
-L'office peut en tout temps accéder aux installations de télécommunication qui
-perturbent les télécommunications ou la radiodiffusion et prendre les mesures prévues à l'article 34 LTC.
-
+L’office peut en tout temps accéder aux installations de télécommunication qui
+perturbent les télécommunications ou la radiodiffusion et prendre les mesures prévues à l’article 34 LTC.
 2
 
 Au surplus, les articles 27 et 28 sont applicables par analogie.
-
-66
-67
-
-16
-
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
-
-Installations de télécommunication
-
-784.101.2
 
 Chapitre 6: Dispositions transitoires
 Art. 31
@@ -1162,54 +1244,63 @@ Installations de télécommunication
 Sont réputés satisfaire aux dispositions de la présente ordonnance:
 a.
 
-les installations de télécommunication agréées en vertu de l'ordonnance du
-25 mars 199268 sur les installations d’usagers;
+les installations de télécommunication agréées en vertu de l’ordonnance du
+25 mars 199280 sur les installations d’usagers;
 
 b.
 
-les équipements de transmission et de retransmission autorisés par l'Entreprise des PTT en vertu de l'ordonnance du 16 mars 199269 sur la radio et la
+les équipements de transmission et de retransmission autorisés par l’Entreprise des PTT en vertu de l’ordonnance du 16 mars 199281 sur la radio et la
 télévision.
 
 2
 Les installations de télécommunication qui répondent aux conditions suivantes
 peuvent encore être mises en place et exploitées sans être soumises à une procédure
-d'évaluation de la conformité:
+d’évaluation de la conformité:
 
 a.
 
-elles n'étaient pas soumises à l'ordonnance du 25 mars 1992 sur les installations d'usagers;
+elles n’étaient pas soumises à l’ordonnance du 25 mars 1992 sur les installations d’usagers;
 
 b.
 
-elles devraient faire l'objet d'une procédure d'évaluation de la conformité dès
-le 1er janvier 1998;
+elles devraient faire l’objet d’une procédure d’évaluation de la conformité
+dès le 1er janvier 1998;
 
 c.
 
-elles ont été mises en place et exploitées avant le 1er janvier 1998 ou correspondent en tous points au modèle d'une série mis en place et exploité avant
+elles ont été mises en place et exploitées avant le 1er janvier 1998 ou correspondent en tous points au modèle d’une série mis en place et exploité avant
 le 1er janvier 1998.
 
 3
 Les installations visées au 2e alinéa peuvent encore être offertes et mises sur le
-marché sans faire l'objet d'une procédure d'évaluation de la conformité pendant un
-délai de douze mois dès l'entrée en vigueur de la présente ordonnance.
+marché sans faire l’objet d’une procédure d’évaluation de la conformité pendant un
+délai de douze mois dès l’entrée en vigueur de la présente ordonnance.
 4
 
-Le remplacement des installations visées au 2e alinéa par des installations identiques peut être autorisé par l'office lorsque des motifs économiques importants l'exigent.
-
+Le remplacement des installations visées au 2e alinéa par des installations identiques peut être autorisé par l’office lorsque des motifs économiques importants l’exigent.
 5 Les installations de télécommunication conformes aux exigences essentielles figu-
 
 rant à l’art. 5 de la directive CE 98/13 du 12 février 1998 concernant les équipements terminaux de télécommunication et les équipements de stations terrestres de
 communication par satellite, incluant la reconnaissance mutuelle de leur conformité
-(directive CE 98/1370) et ayant fait avant le 1er mai 2000 l’objet d’une procédure
+(directive CE 98/1382) et ayant fait avant le 1er mai 2000 l’objet d’une procédure
+80
+81
+82
+
+18
+
+[RO 1992 901, 1993 2551, 1995 5241]
+[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152.
+RO 1997 2903 art. 57]
+JO no L74/1 du 12.3.1998. Le texte de cette directive peut être obtenu auprès de l’Office
+fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+
+Installations de télécommunication
+
+784.101.2
+
 d’évaluation de la conformité peuvent, sous réserve de modifications substantielles
 des normes techniques applicables:
-
-68
-69
-70
-71
-
 a.
 
 continuer d’être mises en place et exploitées sans nouvelle procédure
@@ -1218,29 +1309,16 @@ d’évaluation de la conformité;
 b.
 
 être offertes et mises sur le marché sans nouvelle procédure d’évaluation de
-la conformité.71
-
-[RO 1992 901, 1993 2551, 1995 5241]
-[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152.
-RO 1997 2903 art. 57]
-JO no L74/1 du 12.3.1998. Le texte de cette directive peut être obtenu auprès de l’Office
-fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-Introduit par le ch. I de l'O du 5 avril 2000 (RO 2000 1058).
-
-17
-
-784.101.2
-
-Télécommunications
+la conformité.83
 
 6 En cas de modifications substantielles des normes techniques applicables, l’office
 prend si nécessaire des mesures concernant les installations de télécommunication
-offertes, mises sur le marché, mises en place ou exploitées.72
-7 Dès le 1er mai 2001, toute installation visée à l’al. 5, excepté celles qui sont homologuées, ne peut être offerte ou mise sur le marché qu’accompagnée d’une déclaration de conformité (art. 5), de laquelle il ressort qu’elle satisfait aux exigences essentielles de la directive CE 98/13.73
+offertes, mises sur le marché, mises en place ou exploitées.84
+7 Dès le 1er mai 2001, toute installation visée à l’al. 5, excepté celles qui sont homologuées, ne peut être offerte ou mise sur le marché qu’accompagnée d’une déclaration de conformité (art. 5), de laquelle il ressort qu’elle satisfait aux exigences essentielles de la directive CE 98/13.85
 8 Dès le 1er mai 2001, toute installation visée à l’al. 5 ne peut être offerte ou mise sur
 
 le marché qu’accompagnée d’une information destinée à l’usager au sens de
-l’art. 5a.74
+l’art. 5a.86
 9 Les installations réceptrices de radiocommunication et les installations de radiocommunication pour radioamateurs, qui sont soumises depuis le 1er mai 2000 à
 évaluation de la conformité et caractérisation, peuvent:
 
@@ -1251,9 +1329,9 @@ continuer d’être mises en place et exploitées sans faire l’objet d’une p
 b.
 
 être offertes et mises sur le marché jusqu’au 1er mai 2001 sans faire l’objet
-d’une procédure d’évaluation de la conformité.75
+d’une procédure d’évaluation de la conformité.87
 
-Art. 31a76
+Art. 31a88
 
 Exigence essentielle supplémentaire
 
@@ -1261,33 +1339,23 @@ Outre les exigences essentielles mentionnées à l’art. 3 et en accord avec le
 les installations de télécommunication ne puissent pas provoquer de détérioration
 inacceptable d’un service de téléphonie vocale accessible dans le cadre du service
 universel.
-Art. 3277
+Art. 3289
 
-Evaluation de la conformité par l'office
+Evaluation de la conformité par l’office
 
 1 En l’absence d’organisme d’évaluation de la conformité au sens de l’art. 19, al. 1,
 
 let. a et c, l’office est habilité à agir en tant qu’organisme d’évaluation de la conformité dans les procédures de contrôle interne de la fabrication plus essais spécifiques
 (annexe III), du dossier de construction technique (annexe IV) et d’assurance qualité
-complète (annexe V). L’office règle les modalités de la transition en collaboration
-avec le seco.
-2 L’office délivre un certificat d’assurance qualité complète (annexe V) si le requé-
+83
+84
+85
+86
+87
+88
+89
 
-rant prouve:
-a.
-
-72
-73
-74
-75
-76
-77
-
-18
-
-qu’il dispose d’un certificat d’assurance de qualité ISO 9001 d’un organisme
-d’évaluation de la conformité reconnu en Suisse;
-
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
@@ -1295,11 +1363,23 @@ Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1058).
 
-Installations de télécommunication
-
-b.
+19
 
 784.101.2
+
+Télécommunications
+
+complète (annexe V). L’office règle les modalités de la transition en collaboration
+avec le seco.
+2 L’office délivre un certificat d’assurance qualité complète (annexe V) si le requé-
+
+rant prouve:
+a.
+
+qu’il dispose d’un certificat d’assurance de qualité ISO 9001 d’un organisme
+d’évaluation de la conformité reconnu en Suisse;
+
+b.
 
 qu’il remplit les conditions prévues par la procédure d’assurance qualité
 complète (annexe V).
@@ -1310,46 +1390,68 @@ Art. 33
 
 Exécution
 
-L'office est chargé de l'exécution de la présente ordonnance.
+L’office est chargé de l’exécution de la présente ordonnance.
 
 2
-
 Il est habilité à conclure des accords internationaux portant sur des questions techniques et administratives relatives à la présente ordonnance.
+
 Art. 34
 1
 
 Abrogation et modification du droit en vigueur
 
-L'ordonnance du 25 mars 199278 sur les installations d'usagers est abrogée.
+L’ordonnance du 25 mars 199290 sur les installations d’usagers est abrogée.
 
 2
 
-L'ordonnance du 8 novembre 197879 sur la navigation dans les eaux suisses est
+L’ordonnance du 8 novembre 197891 sur la navigation dans les eaux suisses est
 modifiée comme suit:
-
-Art. 13380, 2e et 3e al.
+Art. 133, 2e et 3e al. 92
 Abrogés
+3 L’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique93 est modifiée
+
+comme suit: 94
+Art. 4, al. 2
+Abrogé
+4 L’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort95 est modifiée comme suit: 96
+
+Art. 2, al. 1, let. k
+...
+90
+91
+92
+93
+94
+95
+96
+
+20
+
+[RO 1992 901, 1993 2551, 1995 5241]
+RS 747.201.1
+Cet art. a actuellement une nouvelle teneur.
+RS 734.5
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+RS 734.24. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3012).
+
+Installations de télécommunication
+
 Art. 35
+
+784.101.2
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-78
-79
-80
-
-[RO 1992 901, 1993 2551, 1995 5241]
-RS 747.201.1
-Cet art. a actuellement une nouvelle teneur.
-
-19
+21
 
 784.101.2
 
 Télécommunications
 
-Annexe I81
+Annexe I97
 
 Liste des procédures
 Annexe II
@@ -1368,9 +1470,9 @@ Annexe V
 
 Procédure d’assurance qualité complète
 
-81
+97
 
-20
+22
 
 Introduite par le ch. II de l’O du 5 avril 2000 (RO 2000 1058).
 
@@ -1378,7 +1480,7 @@ Installations de télécommunication
 
 784.101.2
 
-Annexe II82
+Annexe II98
 (art. 10, 11 et 26)
 
 Procédure de contrôle interne de la fabrication
@@ -1409,17 +1511,17 @@ de fabrication assure la conformité des installations de télécommunication
 à la documentation technique visée à l’art. 7, al. 2, et aux exigences
 de l’ordonnance qui leur sont applicables.
 
-82
+98
 
 Introduite par le ch. II de l’O du 5 avril 2000 (RO 2000 1058).
 
-21
+23
 
 784.101.2
 
 Télécommunications
 
-Annexe III83
+Annexe III99
 (art. 10, 26 et 32)
 
 Procédure de contrôle interne de la fabrication plus essais spécifiques
@@ -1447,9 +1549,9 @@ l’installation de télécommunication est conforme aux exigences essentielles
 et il appose le numéro d’identification de l’organisme d’évaluation
 de la conformité au cours du processus de fabrication.
 
-83
+99
 
-22
+24
 
 Introduite par le ch. II de l’O du 5 avril 2000 (RO 2000 1058).
 
@@ -1457,7 +1559,7 @@ Installations de télécommunication
 
 784.101.2
 
-Annexe IV84
+Annexe IV100
 (art. 10, 11 et 32)
 
 Procédure du dossier de construction technique
@@ -1498,17 +1600,17 @@ la mise sur le marché tient le dossier à la disposition des autorités nationa
 à des fins de contrôle pendant une durée d’au moins dix ans à compter de la
 dernière date de fabrication de l’installation de télécommunication.
 
-84
+100
 
 Introduite par le ch. II de l’O du 5 avril 2000 (RO 2000 1058).
 
-23
+25
 
 784.101.2
 
 Télécommunications
 
-Annexe V85
+Annexe V101
 (art. 10, 11 et 32)
 
 Procédure d’assurance qualité complète
@@ -1561,9 +1663,9 @@ appliquées et, lorsque les normes visées à l’art. 31, al. 2, let. a, LTC ne
 seront pas appliquées entièrement, les solutions adoptées pour satisfaire
 aux exigences essentielles,
 
-85
+101
 
-24
+26
 
 Introduite par le ch. II de l’O du 5 avril 2000 (RO 2000 1058).
 
@@ -1594,7 +1696,7 @@ du système d’assurance qualité.
 
 L’organisme d’évaluation de la conformité évalue le système d’assurance
 qualité pour déterminer s’il répond aux exigences visées au point 3.2. Il présume la conformité à ces exigences pour les systèmes d’assurance qualité
-qui mettent en œuvre la norme correspondante86.
+qui mettent en œuvre la norme correspondante102.
 L’organisme d’évaluation de la conformité examine en particulier si
 le système de contrôle de la qualité assure la conformité des installations de
 télécommunication aux exigences de l’ordonnance à la lumière de
@@ -1616,12 +1718,12 @@ Le fabricant, ou son mandataire établi en Suisse, informe l’organisme
 d’évaluation de la conformité qui a approuvé le système d’assurance qualité
 de tout projet d’adaptation dudit système.
 
-86
+102
 
 Cette norme (EN ISO 9001) sera complétée de façon à tenir compte de la spécificité des
 installations de télécommunication.
 
-25
+27
 
 784.101.2
 
@@ -1680,7 +1782,7 @@ Lorsque ni le fabricant ni son mandataire ne sont établis en Suisse, cette
 obligation incombe à la personne responsable de la mise sur le marché
 suisse des installations de télécommunication.
 
-26
+28
 
 Installations de télécommunication
 
@@ -1699,10 +1801,10 @@ La documentation et la correspondance se rapportant aux procédures
 d’assurance qualité complète sont rédigées dans l’une des langues officielles
 de la Confédération ou en anglais.
 
-27
+29
 
 784.101.2
 
-28
+30
 
 Télécommunications
