@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20010201-fr-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20020301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les substances explosibles
 941.411
 
 (Ordonnance sur les explosifs, OExpl)
-du 27 novembre 2000 (Etat le 20 février 2001)
+du 27 novembre 2000 (Etat le 12 mars 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 34a et 42 de la loi du 25 mars 1977 sur les explosifs1 (loi);
@@ -41,12 +41,7 @@ l’environnement et le matériel de guerre
 législation sur les toxiques.
 2 Indépendamment du caractère toxique et néfaste pour l’environnement des substances qu’ils contiennent, les matières explosives ou les engins pyrotechniques doivent être emballés et marqués uniquement selon les prescriptions de la présente ordonnance. La destruction et l’élimination des matières explosives et des engins pyrotechniques sont régies par les art. 107 à 109 de la présente ordonnance.
 3 Sont réservées les prescriptions de l’ordonnance du 27 février 1991 sur les accidents majeurs6.
-4 Le commerce des engins pyrotechniques destinés à produire des gaz toxiques, du
 
-brouillard ou des mélanges pulvérulents est soumis aux prescriptions de la présente
-ordonnance, mais aussi à celles de la législation sur les toxiques et à celles de
-l’ordonnance du 9 juin 1986 sur les substances7. Les dispositions de la législation
-sur le matériel de guerre relatives aux agents chimiques sont toutefois réservées.
 RO 2001 334
 1
 RS 941.41
@@ -60,16 +55,18 @@ RS 946.51
 FF 1993 IV 401, en vigueur depuis le 21 juin 1998
 6
 RS 814.012
-7
-RS 814.013
 
 1
 
 941.411
 
-Art. 2
-
 Commerce
+
+4 Le commerce des engins pyrotechniques destinés à produire des gaz toxiques, du
+
+brouillard ou des mélanges pulvérulents est soumis aux prescriptions de la présente
+ordonnance, de même qu’à celles de la législation sur les toxiques et de l’ordonnance du 9 juin 1986 sur les substances7.8
+Art. 2
 
 Explosifs
 
@@ -124,7 +121,20 @@ onde de pression ou onde de choc accompagnée d’une détonation.
 3 Sont aussi considérés comme des engins pyrotechniques ceux qui nécessitent un
 dispositif de mise à feu.
 
+7
+8
+
+2
+
+RS 814.013
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+
+Substances explosibles - O
+
 Art. 6
+
+941.411
 
 Engins pyrotechniques à des fins professionnelles
 
@@ -134,13 +144,6 @@ sionnelles ceux figurant à l’art. 7, let. a, de la loi. Ils sont rangés par 
 dans les classes G1 à G3 selon les critères énoncés à l’annexe 1, ch. 1.
 2 Les engins pyrotechniques des catégories G1 et G2 ne peuvent être remis à des
 personnes de moins de 18 ans.
-
-2
-
-Substances explosibles - O
-
-941.411
-
 3 S’agissant des engins pyrotechniques de la catégorie G3, seules leur fabrication et
 leur importation requièrent une autorisation. Les autres prescriptions concernant les
 engins pyrotechniques ne leur sont pas applicables.
@@ -174,13 +177,15 @@ a.
 
 satisfont aux exigences essentielles de sécurité selon l’art. 3 de la Directive
 93/15/CEE du Conseil du 5 avril 1993 relative à l’harmonisation des dispositions concernant la mise sur le marché et le contrôle des explosifs à usage
-civil8 (directive sur les explosifs);
+civil9 (directive sur les explosifs);
 
 b.
 
 répondent aux exigences formulées dans les art. 18 à 23.
 
 2 Les dispositions du présent chapitre ne s’appliquent pas:
+
+9
 
 a.
 
@@ -192,7 +197,17 @@ b.
 aux matières explosives, exception faite de l’art. 19, qui sont destinées à être
 employées par la police;
 
+JO no L 121/20 du 15.5.93, p. 20. Le texte de la Directive peut être obtenu auprès du
+Centre suisse d’information pour les règles techniques (SWITEC), Bürglistrasse 29,
+8400 Winterthour
+
+3
+
+941.411
+
 c.
+
+Commerce
 
 aux matières explosives utilisées à des fins de formation dans les domaines
 précisés aux let. a et b. Les quantités ne peuvent dépasser le volume utile.
@@ -203,18 +218,6 @@ Définitions
 
 Dans le cadre du champ d’application du présent chapitre, les définitions ci-après,
 utilisées dans la directive sur les explosifs, signifient:
-8
-
-JO no L 121/20 du 15.5.93, p. 20. Le texte de la Directive peut être obtenu auprès du
-Centre suisse d’information pour les règles techniques (SWITEC), Bürglistrasse 29,
-8400 Winterthour
-
-3
-
-941.411
-
-Commerce
-
 a.
 
 explosifs: les matières explosives et la poudre de guerre, au sens des art. 4 et
@@ -254,6 +257,11 @@ senter une déclaration de conformité indiquant que les produits répondent aux
 2 La déclaration de conformité doit être libellée dans une des langues officielles
 
 suisses ou en anglais et contenir les indications ci-après:
+
+10
+
+4
+
 a.
 
 les noms ou les signes d’identification et les adresses des fabricants, ainsi
@@ -262,7 +270,7 @@ que les noms et les adresses des importateurs;
 b.
 
 une description complète des matières explosives incluant les données
-d’identification et le numéro d’identification des Nations Unies9;
+d’identification et le numéro d’identification des Nations Unies10;
 
 c.
 
@@ -273,7 +281,16 @@ d.
 le cas échéant, la conformité avec l’attestation de l’examen de type au sens
 de l’art. 14, let. a;
 
+Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
+des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
+n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
+l'OFCL, Diffusion publications, 3003 Berne.
+
+Substances explosibles - O
+
 e.
+
+941.411
 
 le nom et l’adresse de la personne qui signe la déclaration de conformité
 pour le fabricant ou l’importateur.
@@ -283,21 +300,7 @@ requérant une déclaration de conformité, une seule déclaration est suffisant
 4 Les déclarations de conformité doivent pouvoir être produites pendant au moins
 
 dix ans à compter de la dernière date de fabrication du produit.
-
-9
-
-4
-
-Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
-des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
-n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
-l’Office fédéral des constructions et de la logistique, EDMZ (diffusion), 3003 Berne.
-
-Substances explosibles - O
-
 Art. 12
-
-941.411
 
 Accomplissement des exigences
 
@@ -317,8 +320,9 @@ manière.
 aux autorités compétentes en matière d’autorisation et d’exécution, la documentation technique permettant de contrôler le respect des exigences essentielles.
 5 La conformité du produit ne délie pas de l’obligation de requérir les autorisations
 
-nécessaires de production, d’importation ou d’exportation. Sur demande de l'autorité
-requise, l’attestation de conformité établie par un organisme d’évaluation doit pouvoir être présentée (art. 15).
+nécessaires de production, d’importation ou d’exportation. Sur demande de
+l’autorité requise, l’attestation de conformité établie par un organisme d’évaluation
+doit pouvoir être présentée (art. 15).
 Art. 13
 
 Documentation technique
@@ -352,9 +356,15 @@ f.
 les rapports d’essais.
 
 2 L’usage d’une autre langue est admis lorsque les renseignements demandés pour
-
 apprécier la documentation sont fournis dans une des langues officielles suisses ou
 en anglais.
+
+5
+
+941.411
+
+Commerce
+
 3 La
 
 documentation technique doit être conservée pendant au moins dix ans à
@@ -367,23 +377,12 @@ Pour fournir la preuve de la conformité des matières explosives aux exigences 
 a.
 
 la procédure «examen de type» (annexe 12.1) en relation, au choix, avec:
+1. la procédure «conformité au type» (annexe 12.2);
+2. la procédure «assurance de qualité de production» (annexe 12.3);
+3. la procédure «assurance de qualité du produit» (annexe 12.4);
+4. la procédure «vérification sur produit» (annexe 12.5);
 
-5
-
-941.411
-
-1.
-2.
-3.
-4.
 b.
-
-Commerce
-
-la procédure «conformité au type» (annexe 12.2);
-la procédure «assurance de qualité de production» (annexe 12.3);
-la procédure «assurance de qualité du produit» (annexe 12.4);
-la procédure «vérification sur produit» (annexe 12.5);
 
 la procédure «vérification à l’unité» (annexe 13).
 
@@ -397,7 +396,7 @@ de dresser les rapports et de délivrer les attestations suivant les procédures
 l’art. 14, doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l'accréditation et la désignation10;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation11;
 
 b.
 
@@ -426,6 +425,17 @@ services spécialisés.
 heures de travail habituelles, à pénétrer à l’improviste dans les locaux d’exploitation
 et les entrepôts et à les inspecter, à examiner les documents utiles, à prendre des renseignements, à faire procéder à des essais, ainsi qu’à demander ou prélever des
 échantillons.
+
+11
+
+6
+
+RS 946.512
+
+Substances explosibles - O
+
+941.411
+
 4 L’office central peut exiger de l’Administration des douanes qu’elle lui annonce,
 durant une période déterminée, l’importation de matières explosives dûment désignées. Il doit en faire une description précise.
 
@@ -436,17 +446,7 @@ susceptibles de compromettre la sécurité publique
 
 1 Si l’office central, se fondant sur les renseignements reçus, parvient à la conclusion
 
-que des matières explosives se trouvant sur le marché ne répondent pas aux exigen10
-
-6
-
-RS 946.512
-
-Substances explosibles - O
-
-941.411
-
-ces de conformité de la présente ordonnance, il enjoint au fabricant ou à l’importateur d’adapter ces matières aux prescriptions, sous peine de leur retrait du marché.
+que des matières explosives se trouvant sur le marché ne répondent pas aux exigences de conformité de la présente ordonnance, il enjoint au fabricant ou à l’importateur d’adapter ces matières aux prescriptions, sous peine de leur retrait du marché.
 2 Si des matières explosives non conformes risquent de mettre en danger l’intégrité
 
 corporelle des personnes et des biens lorsqu’elles sont utilisées conformément à leur
@@ -485,26 +485,23 @@ ainsi que le lieu, l’année et le mois de leur fabrication.
 2 Le marquage des mèches d’allumage de sûreté doit rester décelable également
 
 après leur emploi.
+
+7
+
+941.411
+
 Art. 21
+
+Commerce
 
 Emballage des matières explosives
 
 1 L’emballage des matières explosives doit répondre aux prescriptions de l’Accord
 
 européen du 30 septembre 1957 relatif au transport international des marchandises
-dangereuses par route11 et être marqué en conséquence. Il portera en outre les indications exigées par l’art. 19, al. 3, de la loi.
+dangereuses par route12 et être marqué en conséquence. Il portera en outre les indications exigées par l’art. 19, al. 3, de la loi.
 2 Sur chaque autre unité d’emballage doivent figurer, en plus des indications exigées
 par l’al. 1, au moins les données et désignations ci-après:
-
-11
-
-RS 0.741.621
-
-7
-
-941.411
-
-Commerce
 
 a.
 
@@ -552,6 +549,14 @@ ou la durée totale de temporisation. Si l’échelon de temps ou l’intervalle
 conséquence les fils d’allumage.
 3 La douille des détonateurs doit porter le signe du fabricant.
 
+12
+
+8
+
+RS 0.741.621
+
+Substances explosibles - O
+
 Chapitre 2
 
 Engins pyrotechniques
@@ -560,6 +565,8 @@ Art. 24
 
 Homologation
 
+941.411
+
 1 Les engins pyrotechniques doivent être homologués par l’office central.
 2 Ce dernier peut renoncer à la procédure d’homologation si la sécurité est garantie
 
@@ -567,14 +574,7 @@ par d’autres mesures.
 3 N’ont pas besoin d’être homologués les engins pyrotechniques qui entrent dans la
 
 fabrication de produits soumis à l’obligation d’un contrôle officiel.
-
-8
-
-Substances explosibles - O
-
 Art. 25
-
-941.411
 
 Exigences techniques
 
@@ -633,9 +633,6 @@ cela permet d’exclure un maniement incorrect.
 dans les trois langues officielles. Pour les catégories G1 à G3, les indications sur les
 emballages peuvent être imprimées en une seule langue nationale, pour autant qu’un
 mode d’emploi dans les trois langues officielles se trouve à l’intérieur.
-5 Les prescriptions du présent article ne s’appliquent pas aux engins pyrotechniques
-
-de la catégorie IV. Le vendeur doit informer l’utilisateur de leur emploi et des dispositions de sécurité à respecter.
 
 9
 
@@ -643,12 +640,16 @@ de la catégorie IV. Le vendeur doit informer l’utilisateur de leur emploi et 
 
 Commerce
 
+5 Les prescriptions du présent article ne s’appliquent pas aux engins pyrotechniques
+
+de la catégorie IV. Le vendeur doit informer l’utilisateur de leur emploi et des dispositions de sécurité à respecter.
+
 Titre 3
 Chapitre 1
 Section 1
 
 Commerce, permis d’acquisition et d’emploi
-Production, importation, exportation et transit
+Production et importation13
 Production
 
 Art. 27
@@ -657,11 +658,10 @@ Autorisation
 
 1 L’office central accorde les autorisations de production des matières explosives,
 
-des engins pyrotechniques destinés à un usage civil ainsi que de la poudre de guerre
-non soumise à la législation fédérale sur le matériel de guerre.
+des engins pyrotechniques destinés à un usage civil et de la poudre de guerre.14
 2 Doit également détenir une autorisation de production la personne qui ne prépare
-les matières et les objets qu’à l’endroit de leur utilisation.
 
+les matières et les objets qu’à l’endroit de leur utilisation.
 Art. 28
 
 Demande d’autorisation
@@ -688,7 +688,7 @@ la forme juridique et la direction de l’entreprise.
 a.
 
 une description complète incluant les données d’identification et le numéro
-d’identification des Nations Unies12;
+d’identification des Nations Unies15;
 
 b.
 
@@ -701,24 +701,31 @@ Autorisation de fabriquer de nouveaux produits
 1 Le détenteur d’une autorisation de production qui se propose de fabriquer des pro-
 
 duits qu’il n’était pas autorisé à fabriquer jusqu’ici, doit déposer une nouvelle demande.
+
+13
+14
+15
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
+des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
+n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
+l'OFCL, Diffusion publications, 3003 Berne.
+
+Substances explosibles - O
+
+941.411
+
 2 La demande comportera les indications selon l’art 22. Pour ce qui est de la disposition et du genre de construction des bâtiments d’exploitation et d’entreposage ainsi
 que de la forme juridique et de la direction de l’entreprise, seules les modifications
 intervenues depuis l’octroi de la dernière autorisation seront indiquées.
 
-12
-
-10
-
-Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
-des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
-n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
-l’Office fédéral des constructions et de la logistique, EDMZ (diffusion), 3003 Berne.
-
-Substances explosibles - O
-
 Art. 30
-
-941.411
 
 Autorisations exceptionnelles
 
@@ -734,8 +741,7 @@ Autorisation
 
 1 L’office central accorde les autorisations d’importation des matières explosives,
 
-des engins pyrotechniques destinés à un usage civil ainsi que de la poudre de guerre
-non soumise à la législation fédérale sur le matériel de guerre.
+des engins pyrotechniques destinés à un usage civil et de la poudre de guerre.16
 2 Peuvent être importés sans autorisation:
 
 a.
@@ -776,12 +782,25 @@ le nom et l’adresse de l’utilisateur.
 
 2 En plus, on indiquera ou joindra pour les matières explosives:
 
-13
-
 a.
 
+16
+17
+
 une description complète incluant les données d’identification et le numéro
-d’identification des Nations Unies13;
+d’identification des Nations Unies17;
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
+des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
+n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
+l’OFCL, Diffusion publications, 3003 Berne.
+
+11
+
+941.411
+
+Commerce
 
 b.
 
@@ -795,40 +814,18 @@ d.
 
 le mode de transport.
 
-Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international
-des marchandises dangereuses par route (ADR; RS 0.741.621). L’annexe A de l’ADR
-n’est publiée ni dans le RO ni dans le RS. Des tirés à part peuvent être obtenus auprès de
-l’Office fédéral des constructions et de la logistique, EDMZ (diffusion), 3003 Berne.
+3 Pour
 
-11
-
-941.411
-
-Commerce
-
-3 Pour les engins pyrotechniques, la demande comportera en outre le numéro
+les engins pyrotechniques, la demande comportera en outre le numéro
 d’homologation-CH.
-
 Art. 33
 
 Autorisations exceptionnelles
 
 L’art. 30 est également applicable à l’importation.
 
-Section 3
-
-Exportation et transit; autorisation et surveillance
-
-Art. 34
-1 Le seco accorde les autorisations d’exportation et surveille le transit des matières
-explosives destinées à un usage civil et de la poudre de guerre non soumise à la législation fédérale sur le matériel de guerre.
-2 L’autorisation n’est pas accordée s’il existe un motif de refus selon l’art. 6 de la loi
-du 13 décembre 1996 sur le contrôle des biens14.
-3
-
-L’octroi des autorisations d’exportation et la surveillance du transit des matières
-explosives et de la poudre de guerre non soumise à la législation fédérale sur le matériel de guerre sont régis, par analogie, par les chap. 2, 3 et 4 de l’ordonnance du
-25 juin 1997 sur le contrôle des biens15, à l’exception des art. 3, 4, 13, 22 et 24.
+...
+Art. 3418
 
 Chapitre 2
 
@@ -862,20 +859,19 @@ Autorité compétente
 
 L’entrepôt du vendeur est réputé siège commercial au sens de l’art. 10, al. 2, de la
 loi. Si le vendeur a des succursales dans plusieurs cantons, le canton qui délivre
-14
-15
+l’autorisation requiert l’accord des autres cantons intéressés. Lorsqu’il y a opposition de la part d’un canton, l’autorisation est refusée ou restreinte en conséquence.
+
+18
 
 12
 
-RS 946.202
-RS 946.202.1
+Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2002 347).
 
 Substances explosibles - O
 
-941.411
-
-l’autorisation requiert l’accord des autres cantons intéressés. Lorsqu’il y a opposition de la part d’un canton, l’autorisation est refusée ou restreinte en conséquence.
 Art. 37
+
+941.411
 
 Autorisation pour la remise de matières explosives par des instances
 militaires
@@ -940,6 +936,7 @@ s’il n’existe plus de personne responsable de l’activité autorisée;
 c.
 
 si l’entreprise est dissoute ou change de propriétaire.
+
 13
 
 941.411
@@ -1090,11 +1087,8 @@ minage, etc.) d’une personne qualifiée titulaire d’un permis portant la men
 
 3 La mention C autorise:
 
-a.
-
-la planification et l’exécution de manière indépendante de travaux de minage
+a.19 la planification et l’exécution de manière indépendante de travaux de minage
 ordinaires comportant un risque modéré de dommages;
-
 b.
 
 la planification, selon les directives écrites (projets, plans, etc.) d’un spécialiste éprouvé, de travaux de minage ordinaires comportant un risque élevé de
@@ -1131,7 +1125,12 @@ charges explosives.
 5 Est réputée spécialiste éprouvé la personne qui est en mesure, par ses connaissances et aptitudes supérieures à la moyenne ainsi que par son expérience, d’évaluer un
 risque élevé de dommages et de préparer, dans les règles de l’art, la partie d’un projet de minage qui lui est confiée.
 
+19
+
 16
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
 
 Substances explosibles - O
 
@@ -1454,7 +1453,7 @@ Fabrication
 
 Art. 70
 Le mode de construction, l’aménagement et l’exploitation des installations et bâtiments dans lesquels sont fabriqués des matières explosives, des engins pyrotechniques et de la poudre de guerre seront conformes aux prescriptions de la législation
-sur le travail et des ordonnances d’exécution 3 et 4 y relatives du 18 août 199316.
+sur le travail et des ordonnances d’exécution 3 et 4 y relatives du 18 août 199320.
 
 Titre 6
 Chapitre 1
@@ -1468,7 +1467,7 @@ Art. 71
 1 Les entrepôts abritant des matières explosives doivent répondre aux exigences mi-
 
 nimales requises en matière de construction par la présente ordonnance. Si le fabricant démontre que la sécurité est assurée d’une autre manière, par exemple en calculant et en évaluant le risque en accord avec les règles de la science et de la technique, l’autorité compétente pour l’approbation des plans, désignée par la législation
-16
+20
 
 RS 822.113/.114
 
@@ -1503,7 +1502,7 @@ si une surveillance constante ou un système d’alarme automatique remplacent l
 applicables aux vendeurs:
 a.
 
-s'ils doivent être agrandis ou subir d’importantes transformations;
+s’ils doivent être agrandis ou subir d’importantes transformations;
 
 b.
 
@@ -1535,7 +1534,7 @@ Entreposage des pièces d’artifice dans les fabriques
 
 1 Les fabricants de feux d’artifice doivent entreposer les produits finis dans des bâ-
 
-timents isolés, à un étage, qui sont distants de la partie dangereuse de l'exploitation
+timents isolés, à un étage, qui sont distants de la partie dangereuse de l’exploitation
 d’au moins 15 m et des biens-fonds voisins d’au moins 20 m. La distance entre les
 entrepôts peut être ramenée à 7,5 m.
 2 Les portes et les fenêtres des locaux d’entreposage ne doivent pas ouvrir sur les
@@ -1650,10 +1649,10 @@ Art. 77
 
 Remblai de protection
 
-1 Les entrepôts
+1 Les entrepôts et les magasins doivent être enterrés ou entourés d’un remblai, lors-
 
-et les magasins doivent être enterrés ou entourés d’un remblai,
-lorsqu’ils ne sont pas protégés vers l’extérieur par le terrain naturel s’élevant au-dessus de la ligne de mire.
+qu’ils ne sont pas protégés vers l’extérieur par le terrain naturel s’élevant au-dessus
+de la ligne de mire.
 2 Le remblai libre sera aménagé selon les annexes 5 et 9.2. Les talus intérieurs ainsi
 
 que le couronnement dont la largeur aura au moins 1 m seront recouverts d’une couche protectrice de matériaux fins bien égalisés de 30 cm d’épaisseur.
@@ -1679,7 +1678,7 @@ les portes des entrepôts et magasins pénétrables doivent s’ouvrir vers
 l’extérieur.
 
 2 Les portes extérieures doivent au moins répondre aux exigences de résistance aux
-intrusions de la classe 5 en vertu de la prénorme européenne17 (ENV) 1627, et des
+intrusions de la classe 5 en vertu de la prénorme européenne21 (ENV) 1627, et des
 exigences T60 selon les prescriptions de protection contre le feu de l’Association
 des établissements cantonaux d’assurance incendie (AEAI) et présenter une butée
 cachée sur les quatre côtés.
@@ -1716,10 +1715,10 @@ Installations électriques
 1 Les installations électriques seront aménagées conformément aux règles de la tech-
 
 nique pour les locaux exposés à des risques d’incendie. Sont considérées comme des
-règles reconnues de la technique en particulier les normes de l’IEC18 et du
+règles reconnues de la technique en particulier les normes de l’IEC22 et du
 
-17
-18
+21
+22
 
 Source: Centre suisse d’information pour les règles techniques (SWITEC),
 Bürglistrasse 29, 8400 Winterthour
@@ -1732,7 +1731,7 @@ l’Association Suisse de Normalisation (ASN), Bürglistrasse 29, 8400 Wintertho
 
 Commerce
 
-CENELEC19. Là où des normes internationalement harmonisées font défaut, les
+CENELEC23. Là où des normes internationalement harmonisées font défaut, les
 normes suisses restent valables.
 2 Seul l’éclairage électrique est admis.
 3 Pour le chauffage, seules seront utilisées des installations qui ne peuvent provo-
@@ -1743,7 +1742,7 @@ quer ni une inflammation ni une décomposition des matières entreposées.
 leurs installations doivent être reliées entre elles par de bons conducteurs de courant,
 assurant une protection contre les effets électrostatiques, et mises à la terre au même
 endroit. Le paratonnerre doit être monté selon les prescriptions de l’Association
-Suisse des Electriciens (ASE)20.
+Suisse des Electriciens (ASE)24.
 Art. 81
 
 Equipement particulier et avis
@@ -1782,9 +1781,9 @@ armoires à explosifs sont admises jusqu’à une contenance de 1000 kg
 d’explosifs et de 5000 détonateurs, retardateurs ou amorces. Elles doivent satisfaire,
 en matière de construction, aux exigences minimales (art. 75) requises pour les magasins, être équipées de la porte extérieure prévue pour ceux-ci (art. 78 et 79) et res-
 
-19
+23
 
-20
+24
 
 26
 
@@ -1806,9 +1805,8 @@ doivent être ancrées dans un soubassement solide et, conformément à
 l’art. 80, al. 4, être reliées à la terre par un conducteur; placées à ciel ouvert, elles
 seront fixées dans un sol résistant et recouvertes d’une couche protectrice de matériaux fins bien égalisés d’au moins 50 cm d’épaisseur. Lorsqu’elles sont encastrées
 dans de la roche compacte, elles doivent y être ancrées (voir annexe 10.2).
-3 Les armoires à explosifs fabriquées en série, à manteau d’acier de 5 mm d'épais-
+3 Les armoires à explosifs fabriquées en série, à manteau d’acier de 5 mm d’épaisseur, sont admises si:
 
-seur, sont admises si:
 a.
 
 à l’exception de l’accès, elles peuvent être entourées de tous côtés par du
@@ -1889,9 +1887,9 @@ temporaire par de nombreuses personnes.
 en cas de fuite, marquée comme sortie de secours.
 4 Les installations électriques seront aménagées conformément aux règles de la tech-
 
-nique pour les locaux exposés à des risques d’incendie. Sont en particulier considérées comme des règles reconnues de la technique les normes de l’IEC21 et du
-CENELEC22. Là où des normes internationalement harmonisées font défaut, les
-normes suisses restent valables. Les constructions doivent être équipées d’un paratonnerre selon les prescriptions de l’ASE23.
+nique pour les locaux exposés à des risques d’incendie. Sont en particulier considérées comme des règles reconnues de la technique les normes de l’IEC25 et du
+CENELEC26. Là où des normes internationalement harmonisées font défaut, les
+normes suisses restent valables. Les constructions doivent être équipées d’un paratonnerre selon les prescriptions de l’ASE27.
 5 Les locaux servant à la conservation de pièces d’artifice jusqu’à 300 kg, poids
 
 brut, sont réputés petits entrepôts. Ils peuvent être situés dans une zone d’habitation,
@@ -1903,10 +1901,10 @@ sont temporairement conservées doivent uniquement être construits de manière 
 résister au feu. De plus, si le risque d’incendie est minime, ils peuvent servir à
 d’autres fins.
 
-21
-22
+25
+26
 
-23
+27
 
 28
 
@@ -1970,7 +1968,7 @@ Art. 90
 
 Personnes responsables
 
-Les exploitants d’entreprises commerciales et de magasins désigneront pour l'entreposage, l’expédition et la vente d’engins pyrotechniques, des surveillants responsa-
+Les exploitants d’entreprises commerciales et de magasins désigneront pour l’entreposage, l’expédition et la vente d’engins pyrotechniques, des surveillants responsa-
 
 29
 
@@ -2120,7 +2118,7 @@ que les appareils de mesure destinés exclusivement à ce but. Ils doivent être
 
 les appareils.
 4 Les appareils doivent en outre répondre aux exigences essentielles de sécurité de
-fonctionnement prévues par la loi fédérale du 19 mars 1976 sur la sécurité d'installations et d’appareils techniques24 et son ordonnance du 12 juin 1995 (OSIT)25.
+fonctionnement prévues par la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques28 et son ordonnance du 12 juin 1995 (OSIT)29.
 
 Art. 99
 
@@ -2155,8 +2153,8 @@ d’un service d’alerte.
 d’avertissement). Si cela n’est plus possible, l’emplacement de tir sera abandonné et
 l’accès à cette zone barré jusqu’à ce que l’orage ait passé.
 
-24
-25
+28
+29
 
 32
 
@@ -2187,12 +2185,12 @@ Mesures de sécurité et de protection
 
 a.
 
-le tir ne mette pas en danger des personnes, des biens d’autrui ou l'environnement;
+le tir ne mette pas en danger des personnes, des biens d’autrui ou l’environnement;
 
 b.
 
 toutes les routes et tous les accès menant à la zone de danger soient barrés et
-surveillés tant que le danger n’est pas écarté; les prescriptions de l'ordonnance du 13 novembre 1962 sur les règles de la circulation routière26 sont
+surveillés tant que le danger n’est pas écarté; les prescriptions de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière30 sont
 applicables pour le barrage des voies de communication publiques;
 
 c.
@@ -2233,7 +2231,7 @@ mise à feu. Après le troisième signal, les barrages peuvent être levés.
 
 toutes les personnes concernées.
 
-26
+30
 
 RS 741.11
 
@@ -2408,7 +2406,7 @@ Contrôle par les services douaniers
 être retenus et signalés à l’office central.
 3 Les envois doivent être retenus et signalés au seco:
 
-27
+31
 
 36
 
@@ -2419,7 +2417,7 @@ lorsqu’ils ne sont pas accompagnés d’une autorisation d’exportation;
 b
 
 lorsque, pour leur transit, la preuve de l’expédition conforme à la loi n’a pas
-été apportée (art. 25 de l’O du 25 juin 1977 sur le contrôle des biens27).
+été apportée (art. 25 de l’O du 25 juin 1977 sur le contrôle des biens31).
 
 RS 946.202.1
 
@@ -2494,18 +2492,19 @@ Art. 115
 
 Pour les contrôles
 
-1 Pour les décisions prises dans le cadre des mesures prévues à l’art. 17, l'émolument
+1 Pour
 
-perçu est de 100 à 500 francs.
+les décisions prises dans le cadre des mesures prévues à l’art. 17,
+l’émolument perçu est de 100 à 500 francs.
+
 2 Des émoluments de 50 à 200 francs peuvent être perçus pour les contrôles ulté-
 
 rieurs effectués en vertu de l’art. 16, lorsque les matières explosives sont jugées non
 conformes, ou que la déclaration ou l’attestation de conformité est estimée insuffisante.
 3 Des émoluments de 100 à 1000 francs peuvent être perçus pour des contrôles spé-
 
-ciaux. Sont réputés tels les contrôles qui doivent être exécutés en raison d'infractions
-à la loi ou à l’ordonnance, ou ceux auxquels donne lieu le comportement du titulaire
-d’une autorisation.
+ciaux. Sont réputés tels les contrôles qui doivent être exécutés en raison d’infractions à la loi ou à l’ordonnance, ou ceux auxquels donne lieu le comportement du
+titulaire d’une autorisation.
 Art. 116
 
 Frais supplémentaires
@@ -2555,16 +2554,16 @@ l’entrée en vigueur de la présente ordonnance, pour la fabrication, l’impo
 l’exportation ou le transit de matières explosives, d’engins pyrotechniques et de
 poudre de guerre demeurent valables. Il en est de même des autorisations pour
 l’entreposage des moyens d’allumage et des engins pyrotechniques.
-2 Les exigences formulées aux art. 8 et 18 à 23 concernant la mise sur le marché de
-matières explosives doivent être remplies dès le 1er janvier 2003.
+2 Les exigences formulées aux art. 8 et 11 à 17 concernant la mise sur le marché de
+matières explosives doivent être remplies dès le 1er janvier 2003.32
 3 Les explosifs au sens de l’art. 19 qui ne sont pas marqués de façon conforme doi-
 
 vent être utilisés d’ici au 20 juin 2001. Dans le cas contraire, ils devront être marqués d’ici à cette date ou détruits.
 4 Après un délai de trois ans à compter de la date d’entrée en vigueur de la présente
 ordonnance, les engins pyrotechniques devront répondre aux exigences des art. 24 et
-25. Si les procédures d’homologation au sens de l’art. 18, al. 2, devaient prendre du
-retard, pour des raisons que le requérant n’a pas à justifier, le délai transitoire se
-prolongera de deux ans.
+25. Si les procédures d’homologation au sens de l’art. 24 devaient prendre du retard,
+pour des raisons que le requérant n’a pas à justifier, le délai transitoire se prolongera
+de deux ans.33
 5 Les permis d’acquisition de matières explosives ou d’engins pyrotechniques octroyés avant l’entrée en vigueur de la présente ordonnance demeurent valables.
 6 Les permis de minage et d’emploi délivrés avant l’entrée en vigueur de la présente
 
@@ -2573,6 +2572,21 @@ portant une date d’examen antérieure au 1er janvier 1991, ainsi que la mentio
 d’examen antérieure au 1er janvier 1988, n’autorisent toutefois l’utilisation des matières explosives que dans les limites admises jusqu’ici.
 7 Les conditions requises pour que le permis de minage et d’emploi reste valable
 selon l’art. 58 sont les suivantes:
+
+32
+33
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 347).
+
+941.411
+
+Substances explosibles - O
+
 Date du dernier examen
 
 Durée de validité
@@ -2598,32 +2612,25 @@ Entre 1998 et l’entrée en vigueur de l’ordonnance
 
 5 ans
 
-38
-
-Substances explosibles - O
-
-941.411
-
 8 Les organisations spécialisées instituées en vertu de l’ancien droit pourront conti-
 
 nuer de dispenser les cours de formation et faire passer les examens. Cette compétence leur est acquise jusqu’à la constitution du CEMM (art. 66), des commissions
 de minage, ainsi que des associations organisatrices des cours de formation et des
-examens (art. 61), jusqu’à l’approbation des règlements (art. 63) et jusqu’à
-l’évaluation de la documentation (art. 65), mais au plus tard jusqu’à l’expiration
-d’un laps de temps de deux ans à compter de l’entrée en vigueur de la présente ordonnance. Les programmes de cours et règlements d’examen en vigueur seront appliqués par analogie et compte tenu des nouvelles autorisations mentionnées dans
-les permis.
+examens (art. 61), jusqu’à l’approbation des règlements (art. 63) et jusqu’à l’évaluation de la documentation (art. 65), mais au plus tard jusqu’à l’expiration d’un
+laps de temps de deux ans à compter de l’entrée en vigueur de la présente ordonnance. Les programmes de cours et règlements d’examen en vigueur seront appliqués par analogie et compte tenu des nouvelles autorisations mentionnées dans les
+permis.
 Art. 120
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs28 est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs34 est abrogée.
 Art. 121
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2001.
 
-28
+34
 
 [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
 
@@ -2840,16 +2847,16 @@ Copies:
 
 Tournez s.v.p
 
-Substances explosibles - O
-
 941.411
+
+Substances explosibles - O
 
 (Formulaire, verso)
 
 Important:
 
-29
-30
+35
+36
 
 –
 
@@ -2898,15 +2905,13 @@ Est considéré comme un petit utilisateur toute personne qui, seulement occasio
 
 Les prescriptions du Conseil fédéral relatives au transport des marchandises
 dangereuses par route (SDR pour routes, publiées dans le Recueil systématique du droit fédéral RS 741.621, RSD pour les chemins de fer, RS 742.401,
-annexe I29, à retirer auprès de l’Office central fédéral des imprimés et du
-matériel, 3000 Berne30) ainsi que les prescriptions de la loi fédérale sur les
+annexe I35, à retirer auprès de l’Office central fédéral des imprimés et du
+matériel, 3000 Berne36) ainsi que les prescriptions de la loi fédérale sur les
 substances explosibles et de l’ordonnance y relative concernant le transport
-des matières explosives sur routes industrielles et jusqu’aux lieux
-d’utilisation doivent absolument être observées.
+des matières explosives sur routes industrielles et jusqu’aux lieux d’utilisation doivent absolument être observées.
 
 Actuellement «annexe 1».
-Actuellement «auprès de l’Office fédéral des constructions et de la logistique, EDMZ
-(diffusion), 3003 Berne».
+Actuellement «auprès de l'OFCL, Diffusion publications, 3003 Berne».
 
 45
 
@@ -2979,16 +2984,16 @@ Copies:
 
 Tournez s.v.p
 
-Substances explosibles - O
-
 941.411
+
+Substances explosibles - O
 
 (Formulaire, verso)
 
 Important:
 
-31
-32
+37
+38
 
 –
 
@@ -3026,12 +3031,11 @@ l’emballage ou le mode d’emploi seront strictement observées.
 
 Les prescriptions du Conseil fédéral relatives au transport des marchandises
 dangereuses par route (SDR pour routes, publiées dans le Recueil systématique du droit fédéral RS 741.621, RSD pour les chemins de fer, RS 742.401,
-annexe I31, à retirer auprès de l’Office central fédéral des imprimés et du
-matériel, 3000 Berne32) doivent absolument être observées.
+annexe I37, à retirer auprès de l’Office central fédéral des imprimés et du
+matériel, 3000 Berne38) doivent absolument être observées.
 
 Actuellement «annexe 1».
-Actuellement «auprès de l’Office fédéral des constructions et de la logistique, EDMZ
-(diffusion), 3003 Berne».
+Actuellement «auprès de l'OFCL, Diffusion publications, 3003 Berne».
 
 47
 
@@ -3484,10 +3488,10 @@ procédure de recours doit être prévue.
 6. Le demandeur informe l’organisme notifié qui détient la documentation technique
 relative à l’attestation «CE de type» de toutes les modifications au produit approuvé
 qui doivent recevoir une nouvelle approbation lorsque ces modifications peuvent
-remettre en cause la conformité aux exigences essentielles ou aux conditions d'utilisation prévues du produit. Cette nouvelle approbation est délivrée sous la forme
+remettre en cause la conformité aux exigences essentielles ou aux conditions d’utilisation prévues du produit. Cette nouvelle approbation est délivrée sous la forme
 d’un complément à l’attestation initiale d’examen «CE de type».
 7. Chaque organisme notifié communique aux autres organismes notifiés les informations utiles concernant les attestations d’examen «CE de type» et les compléments délivrés et retirés.
-8. Les autres organismes notifiés peuvent obtenir une copie des attestations d'examen «CE de type» et/ou de leurs compléments. Les annexes des attestations sont
+8. Les autres organismes notifiés peuvent obtenir une copie des attestations d’examen «CE de type» et/ou de leurs compléments. Les annexes des attestations sont
 tenues à la disposition des autres organismes notifiés.
 9. Le fabricant ou son mandataire établi dans la Communauté conserve, avec la documentation technique, une copie des attestations d’examen «CE de type» et de leurs
 compléments pendant une durée d’au moins dix ans à compter de la dernière date de
@@ -3511,7 +3515,7 @@ conformes au type décrit dans l’attestation d’examen «CE de type» et sati
 exigences correspondantes de la présente directive. Le fabricant appose le marquage
 CE (n’est pas valable pour la Suisse) sur chaque explosif et établit une déclaration
 écrite de conformité.
-2. Le fabricant prend toutes les mesures nécessaires pour que le procédé de fabrication assure la conformité du produit fabriqué au type décrit dans le certificat d'examen «CE de type» et aux exigences de la présente directive.
+2. Le fabricant prend toutes les mesures nécessaires pour que le procédé de fabrication assure la conformité du produit fabriqué au type décrit dans le certificat d’examen «CE de type» et aux exigences de la présente directive.
 3. Le fabricant ou son mandataire conserve une copie de la déclaration de conformité pendant une durée d’au moins dix ans à compter de la dernière date de fabrication du produit. Lorsque ni le fabricant ni son mandataire ne sont établis dans la
 Communauté, cette obligation de tenir la documentation technique à disposition incombe à la personne responsable de la mise sur le marché communautaire du produit.
 4. Un organisme notifié choisi par le fabricant effectue ou fait effectuer des contrôles du produit à des intervalles aléatoires. Un échantillon approprié de produits finis,
@@ -3529,7 +3533,7 @@ Annexe 12.3
 (art. 14, let. a)
 
 Assurance de qualité de production
-1. Cette annexe décrit la procédure par laquelle le fabricant qui satisfait aux obligations prévues au point 2 assure et déclare que les explosifs en question sont conformes au type décrit dans l’attestation d’examen «CE de type» et répondent aux exigences de la présente directive. Le fabricant appose le marquage CE (n’est pas valable pour la Suisse) sur chaque explosif et établit une déclaration écrite de conformité. Le marquage CE est accompagné du symbole d’identification de l'organisme
+1. Cette annexe décrit la procédure par laquelle le fabricant qui satisfait aux obligations prévues au point 2 assure et déclare que les explosifs en question sont conformes au type décrit dans l’attestation d’examen «CE de type» et répondent aux exigences de la présente directive. Le fabricant appose le marquage CE (n’est pas valable pour la Suisse) sur chaque explosif et établit une déclaration écrite de conformité. Le marquage CE est accompagné du symbole d’identification de l’organisme
 notifié responsable de la surveillance visée au point 4.
 2. Le fabricant doit appliquer un système approuvé de qualité de la production, effectuer une inspection et des essais des produits finis prévus au point 3. Il est soumis
 à la surveillance visée au point 4.
@@ -3594,8 +3598,8 @@ requise des explosifs et le fonctionnement efficace du système de qualité.
 3.3. L’organisme notifié évalue le système de qualité pour déterminer s’il satisfait
 aux exigences visées au point 3.2. Il présume la conformité avec ces exigences des
 systèmes de qualité qui mettent en oeuvre la norme harmonisée correspondante.
-L’équipe d’auditeurs comportera au moins un membre expérimenté dans l'évaluation
-de la technologie du produit concerné. La procédure d’évaluation comporte une visite d’inspection dans les installations du fabricant.
+L’équipe d’auditeurs comportera au moins un membre expérimenté dans
+l’évaluation de la technologie du produit concerné. La procédure d’évaluation comporte une visite d’inspection dans les installations du fabricant.
 La décision est notifiée au fabricant. La notification contient les conclusions du
 contrôle et la décision d’évaluation motivée.
 3.4. Le fabricant s’engage à remplir les obligations découlant du système de qualité
@@ -3660,7 +3664,7 @@ Annexe 12.4
 Assurance de qualité du produit
 1. Cette annexe décrit la procédure par laquelle le fabricant qui satisfait aux obligations du point 2 s’assure et déclare que les explosifs sont conformes au type décrit
 dans l’attestation d’examen «CE de type». Le fabricant appose le marquage CE (pas
-valable pour la Suisse) sur chaque explosif et établit une déclaration écrite de conformité. Le marquage CE est accompagné du symbole d’identification de l'organisme notifié responsable de la surveillance visée au point 4.
+valable pour la Suisse) sur chaque explosif et établit une déclaration écrite de conformité. Le marquage CE est accompagné du symbole d’identification de l’organisme notifié responsable de la surveillance visée au point 4.
 2. Le fabricant applique un système approuvé de qualité pour l’inspection finale des
 explosifs et les essais, comme spécifié au point 3. Il est soumis à la surveillance visée au point 4.
 3. Système de qualité
@@ -3708,15 +3712,13 @@ d’essais, les données d’étalonnage, les rapports sur la qualification du p
 3.3. L’organisme notifié évalue le système de qualité pour déterminer s’il répond
 aux exigences visées au point 3.2. Il présume la conformité à ces exigences pour les
 systèmes de qualité qui mettent en œuvre la norme harmonisée correspondante.
-L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant
-67
+L’équipe d’auditeurs comprend au moins un membre ayant acquis, en tant qu’éva67
 
 941.411
 
 Commerce
 
-qu’évaluateur, l’expérience de la technologie du produit concerné. La procédure
-d’évaluation comprend une visite dans les locaux du fabricant.
+luateur, l’expérience de la technologie du produit concerné. La procédure d’évaluation comprend une visite dans les locaux du fabricant.
 La décision est notifiée au fabricant. Elle contient les conclusions du contrôle et la
 décision d’évaluation motivée.
 3.4. Le fabricant s’engage à remplir les obligations découlant du système de qualité
@@ -3724,8 +3726,7 @@ tel qu’il est approuvé et à le maintenir de sorte qu’il demeure adéquat e
 Le fabricant ou son mandataire informe l’organisme notifié qui a approuvé le système de qualité de tout projet d’adaptation du système de qualité.
 L’organisme notifié évalue les modifications proposées et décide si le système de
 qualité modifié répondra encore aux exigences visées au point 3.2 ou si une réévaluation est nécessaire.
-Il notifie sa décision au fabricant. La notification contient les conclusions du
-contrôle et la décision d’évaluation motivée.
+Il notifie sa décision au fabricant. La notification contient les conclusions du contrôle et la décision d’évaluation motivée.
 4. Surveillance sous la responsabilité de l’organisme notifié
 4.1. Le but de la surveillance est d’assurer que le fabricant remplit correctement les
 obligations qui découlent du système de qualité approuvé.
