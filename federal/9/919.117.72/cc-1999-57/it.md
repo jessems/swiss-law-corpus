@@ -4,8 +4,8 @@ sr: "919.117.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/57"
 title: "Ordinanza del 7 dicembre 1998 concernente le organizzazioni di categoria e le organizzazioni di produttori"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20020101-it-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20021101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e le organizzazioni di produttori
 
 919.117.72
 
-del 7 dicembre 1998 (Stato 28 dicembre 2001)
+del 7 dicembre 1998 (Stato 19 novembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -63,7 +63,7 @@ RU 1999 459
 1
 RS 910.1
 2
-Nuovo testo giusta il n. I dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001
+Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001
 3574).
 3
 Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2239).
@@ -130,7 +130,9 @@ e.
 
 l’adeguamento della produzione e dell’offerta alle esigenze del mercato.
 
-1bis Può parimenti estendere l’obbligo del rispetto degli accordi relativi al finanziamento delle misure di solidarietà.7
+1bis Può parimenti estendere l’obbligo del rispetto degli accordi relativi al finanzia-
+
+mento delle misure di solidarietà.7
 2 Le misure volte a promuovere l’adeguamento della produzione e dell’offerta alle
 
 esigenze del mercato si limitano:
@@ -214,11 +216,11 @@ b.
 
 la durata delle misure.
 
-Introdotto dal n. I dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3574).
+Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3574).
 Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2239).
-Nuovo testo giusta il n. I dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001
+Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001
 3574).
-Introdotta dal n. I dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3574).
+Introdotta dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3574).
 
 3
 
@@ -292,7 +294,7 @@ Quale organizzazione di produttori ai sensi dell’articolo 2, la Federazione de
 contributi:
 a.
 
-al massimo 1 centesimo per chilogrammo di latte commercializzato a favore
+al massimo 2 centesimo per chilogrammo di latte commercializzato a favore
 delle misure di cui al numero 2.1;
 
 b.
@@ -343,7 +345,8 @@ e.
 
 misure che interessano più categorie adottate in collaborazione con AgroMarketing Suisse AMS.
 
-Introdotto dal n. II dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3574).
+Introdotto dal n. II dell’O del 7 nov. 2001 (RU 2001 3574). Nuovo testo giusta il n. I
+dell’O del 30 set. 2002, in vigore dal 1° nov. 2002 (RU 2002 3577).
 
 5
 

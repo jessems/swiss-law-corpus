@@ -4,15 +4,15 @@ sr: "919.117.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/57"
 title: "Verordnung vom 7. Dezember 1998 über die Branchen- und Produzentenorganisationen"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20020101-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 919.117.72
 Verordnung
 über die Branchen- und Produzentenorganisationen
-vom 7. Dezember 1998 (Stand am 28. Dezember 2001)
+vom 7. Dezember 1998 (Stand am 19. November 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -305,7 +305,7 @@ Der Verband der Schweizer Milchproduzenten (SMP) als Produzentenorganisation
 nach Artikel 2 wird ermächtigt, folgende Beiträge von Nichtmitgliedern einzuziehen:
 a.
 
-höchstens 1 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach Ziffer 2.1;
+höchstens 2 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach Ziffer 2.1;
 
 b.
 
@@ -327,7 +327,8 @@ c.
 Erschliessung neuer Märkte.
 
 2.2. Bevor Massnahmen nach Ziffer 2.1 getroffen werden, sind die Organisation der
-gewerblichen Milchverarbeiter (Fromarte) und die Vereinigung der Schweizer Milchindustrie (VMI) zu konsultieren.
+gewerblichen Milchverarbeiter (Fromarte) und die Vereinigung der Schweizer
+Milchindustrie (VMI) zu konsultieren.
 2.3. Der nach Ziffer 1b eingezogene Beitrag muss für folgende nationale oder regionale Selbsthilfemassnahmen zur markenneutralen Absatzförderung eingesetzt
 werden:
 
@@ -354,8 +355,8 @@ e.
 
 Branchenübergreifende Massnahmen in Zusammenarbeit mit der AgroMarketing Suisse AMS.
 
-Eingefügt durch Ziff. II der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3574).
+Eingefügt durch Ziff. II der V vom 7. Nov. 2001 (AS 2001 3574). Bereinigt durch Ziff. I
+der V vom 30. Sept. 2002, in Kraft seit 1. Nov. 2002 (AS 2002 3577).
 
 5
 
@@ -437,7 +438,8 @@ Schweizer Ei gestützt auf Artikel 1 der landwirtschaftlichen Absatzförderungsv
 Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
 a.
 
-die Adressen und die Zahl der gehaltenen Legehennen von inländischen Eierproduzentinnen und -produzenten, die mehr als 500 Legehennen halten;
+die Adressen und die Zahl der gehaltenen Legehennen von inländischen
+Eierproduzentinnen und -produzenten, die mehr als 500 Legehennen halten;
 
 b.
 
