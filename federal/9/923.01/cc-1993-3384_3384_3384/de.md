@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,17 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 28. März 2000)
+vom 24. November 1993 (Stand am 16. Januar 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4–6 und 21 des Bundesgesetzes vom 21. Juni 19911
-über die Fischerei (Gesetz),
-Artikel 33 des Tierschutzgesetzes vom 9. März 19782,
-in Ausführung des Übereinkommens vom 19. September 19793
-über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere
-und ihrer natürlichen Lebensräume (Berner Konvention),
+Fischerei (Gesetz),
+Artikel 33 des Tierschutzgesetzes vom 9. März 19781,
+in Ausführung des Übereinkommens vom 19. September 19792 über die Erhaltung
+der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (Berner Konvention),
+in Ausführung der Vereinbarung vom 29. April 19633 über die Internationale Kommission zum Schutze des Rheines gegen Verunreinigung,4
 verordnet:
 
-1. Abschnitt: Schonbestimmungen
+1. Abschnitt: Schutz und Nutzung der Fische und Krebse5
 Art. 1
 
 Schonzeiten
@@ -62,14 +61,17 @@ sind dazu verpflichtet, wenn dies zur Wahrung der nachhaltigen Nutzung einheimis
 4 Sie regeln die Verwendung von Netzen derart, dass geschonte Fischarten einen
 
 möglichst kleinen Fanganteil ausmachen.
-
 AS 1993 3384
 1
-SR 923.0
-2
 SR 455
-3
+2
 SR 0.455
+3
+SR 0.814.284
+4
+Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
+5
+Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
 
 1
 
@@ -147,6 +149,22 @@ durchgeführt.
 
 Verordnung
 
+Art. 5a6
+
+Schutz des Lachses
+
+Der Lachs (Salmo salar) darf nicht gefangen werden. Zurückversetzte oder beim
+Angeln festgestellte Lachse sind der kantonalen Fischereifachstelle unverzüglich zu
+melden.
+Art. 5b7
+
+Lebende Köderfische
+
+1
+
+Es ist verboten, lebende Köderfische zu verwenden; als Verwenden gilt auch das
+Mitführen solcher Fische.
+
 2. Abschnitt:
 Bewilligung für das Einführen und Einsetzen fremder Fische
 und Krebse
@@ -196,6 +214,19 @@ Bewilligungsvoraussetzungen
 
 Die Voraussetzungen von Artikel 6 Absatz 2 des Gesetzes sind in der Regel erfüllt,
 wenn:
+
+6
+7
+
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2003 (AS 2001 93).
+
+3
+
+923.01
+
+Fischerei
+
 a.
 
 Fische und Krebse, die nach Anhang 1 ausgestorben sind, in ihrem Einzugsgebiet wieder angesiedelt werden und keine Gefährdung der einheimischen
@@ -217,13 +248,7 @@ landesfremde Fische und Krebse nach Anhang 3 für öffentliche Ausstellungen und
 allfälliger Auslauf in die Kanalisation mündet und aus denen sie nicht in ein
 anderes Gewässer entweichen können.
 
-3
-
-923.01
-
 Art. 8
-
-Fischerei
 
 Bewilligungsbefreiung
 
@@ -272,8 +297,19 @@ Verfahren
 1 Die Bewilligung für das Einführen und nachfolgende Einsetzen landes- oder stand-
 
 ortfremder Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach
-Artikel 25 der Verordnung vom 20. April 19884 über die Ein-, Durch- und Ausfuhr
+Artikel 25 der Verordnung vom 20. April 19888 über die Ein-, Durch- und Ausfuhr
 von Tieren und Tierprodukten.
+
+8
+
+4
+
+SR 916.443.11
+
+923.01
+
+Verordnung
+
 2 Eine Bewilligung des Bundesamtes für Umwelt, Wald und Landschaft (Bundesamt)
 
 ist erforderlich für das Einsetzen landes- und standortfremder Arten, Rassen und Varietäten von Fischen und Krebsen.
@@ -293,16 +329,6 @@ und Krebse mit dem Gefährdungsstatus 1–3 leben.
 2 Sie liefern dem Bundesamt bis Ende August die Angaben über die im Vorjahr ein-
 
 gesetzten und gefangenen Fische und Krebse. Sie gliedern diese nach:
-4
-
-4
-
-SR 916.443.11
-
-923.01
-
-Verordnung
-
 a.
 
 Seen und Fliessgewässer;
@@ -351,7 +377,18 @@ die Organisation der Auswertung.
 
 2 Das Bundesamt erlässt im Einvernehmen mit dem Bundesamt für Veterinärwesen
 
-Richtlinien über Markierungsmethoden, die nicht der Melde- und Bewilligungspflicht nach Artikel 13a des Tierschutzgesetzes vom 9. März 19785 unterstehen.
+Richtlinien über Markierungsmethoden, die nicht der Melde- und Bewilligungspflicht nach Artikel 13a des Tierschutzgesetzes vom 9. März 19789 unterstehen.
+
+9
+
+SR 455
+
+5
+
+923.01
+
+Fischerei
+
 3 Elektrofanggeräte,
 
 die für die Erhebungen eingesetzt werden, dürfen nur mit
@@ -366,7 +403,7 @@ nalen Behörde mit begründetem Antrag eingereicht werden. Diese leitet sie mit 
 Stellungnahme an das Bundesamt weiter.
 2 Das Bundesamt sichert die Finanzhilfen zu.
 
-4. Abschnitt:6 Internationale Gewässer
+4. Abschnitt:10 Internationale Gewässer
 Art. 13
 
 Vertretung der Schweiz in internationalen Organen
@@ -375,34 +412,20 @@ Vertretung der Schweiz in internationalen Organen
 
 Die Schweiz ist in den internationalen Organen, welche die Abkommen über die
 Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes (Fischereiabkommen) vorsehen, wie folgt vertreten:
-
-5
-6
-
-SR 455
-Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997 (AS 1997
-2278).
-
-5
-
-923.01
-
-a.
-
-b.
-
-c.
-
-d.
-
-e.
-
-f.
-
-7
-8
-
-9
+a. Genfersee11:
+in der Beratenden Kommission durch eine vom Bund und je eine von den
+Kantonen Waadt, Wallis und Genf ernannte Person;
+b. Doubs12:
+in der Gemischten Kommission durch eine vom Bund und je eine von den
+Kantonen Neuenburg und Jura ernannte Person;
+c. Bodensee-Obersee13:
+in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
+je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
+d. Untersee und Seerhein14:
+1. durch eine vom Bund ernannte Person,
+2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
+für die kantonale Fischereiaufsicht zuständige Person sowie durch die
+weiteren Personen nach § 33 des Vertrages15;
 
 10
 11
@@ -410,34 +433,13 @@ f.
 
 13
 
+14
+15
+
 6
 
-Fischerei
-
-Genfersee7:
-in der Beratenden Kommission durch eine vom Bund und je eine von den
-Kantonen Waadt, Wallis und Genf ernannte Person;
-Doubs8:
-in der Gemischten Kommission durch eine vom Bund und je eine von den
-Kantonen Neuenburg und Jura ernannte Person;
-Bodensee-Obersee9:
-in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
-je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
-Untersee und Seerhein10:
-1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
-für die kantonale Fischereiaufsicht zuständige Person sowie durch die
-weiteren Personen nach § 33 des Vertrages11;
-Hochrhein12:
-1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission für den Hochrhein durch eine vom Bund
-und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
-Schaffhausen und Thurgau ernannte Person,
-3. im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
-bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
-ernannte Person;
-Langensee, Luganersee und Tresa13:
-
+Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997 (AS 1997
+2278).
 Abk. vom 20. Nov. 1980 zwischen dem Schweizerischen Bundesrat und der Regierung
 der Französischen Republik über die Fischerei im Genfersee (SR 0.923.21)
 Abk. vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung der
@@ -451,29 +453,28 @@ Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
 Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411)
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
 Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411)
-Übereink. vom 18. Mai 1887 zwischen der Schweiz, Baden und Elsass-Lothringen über
-die Anwendung gleichartiger Bestimmungen für die Fischerei im Rhein und seinen
-Zuflüssen einschliesslich des Bodensees (Luzerner Übereinkunft, SR 0.923.412);
-Übereink. vom 1. Nov. 1957 zwischen der Schweiz und dem Land Baden-Württemberg
-über die Fischerei in den Stauhaltungen des Rheins beim Kraftwerk Rheinau (SR
-0.923.413); Staatsvertrag vom 30. Juni 1885 zwischen der Schweiz, Deutschland und den
-Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rheins (SR
-0.923.414)
-Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
-Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
-(SR 0.923.51)
-
-Verordnung
 
 923.01
 
-1.
+Verordnung
 
-in der Schweizerisch-italienischen Fischereikommission durch eine vom
+Hochrhein16:
+1. durch eine vom Bund ernannte Person,
+2. in der Fischereikommission für den Hochrhein durch eine vom Bund
+und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
+Schaffhausen und Thurgau ernannte Person,
+3. im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
+bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
+ernannte Person;
+Langensee, Luganersee und Tresa17:
+1. in der Schweizerisch-italienischen Fischereikommission durch eine vom
 Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
-in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
+2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
 
-2.
+e.
+
+f.
+
 2
 
 Das Eidgenössische Departement des Innern (Departement) ernennt die den Bund
@@ -503,9 +504,31 @@ diese fischereibiologische und fischereitechnische Regelungen enthalten.
 
 Der Bund veröffentlicht die nach Absatz 1 genehmigten Bestimmungen in der
 Amtlichen Sammlung des Bundesrechts. Der Kanton Thurgau veröffentlicht den genehmigten Bewirtschaftungsplan über die Fischerei im Untersee und Seerhein und
+
+16
+
+17
+
+Übereink. vom 18. Mai 1887 zwischen der Schweiz, Baden und Elsass-Lothringen über
+die Anwendung gleichartiger Bestimmungen für die Fischerei im Rhein und seinen
+Zuflüssen einschliesslich des Bodensees (Luzerner Übereinkunft, SR 0.923.412);
+Übereink. vom 1. Nov. 1957 zwischen der Schweiz und dem Land Baden-Württemberg
+über die Fischerei in den Stauhaltungen des Rheins beim Kraftwerk Rheinau (SR
+0.923.413); Staatsvertrag vom 30. Juni 1885 zwischen der Schweiz, Deutschland und den
+Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rheins (SR
+0.923.414)
+Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
+Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
+(SR 0.923.51)
+
+7
+
+923.01
+
+Fischerei
+
 der Kanton Tessin die genehmigten Ausführungsbestimmungen über die Fischerei in
 Langensee, Luganersee und Tresa.
-
 3
 
 Das Departement erlässt für den Bodensee-Obersee die Vorschriften zur Anwendung der nach Absatz 1 genehmigten Bestimmungen.
@@ -522,14 +545,7 @@ Art. 15
 Anwendung von Bundesrecht
 
 Das Gesetz und diese Verordnung sind anwendbar, soweit sie den Fischereiabkommen und ihren Ausführungsbestimmungen nicht widersprechen.
-
-7
-
-923.01
-
-Fischerei
-
-Art. 1614
+Art. 1618
 Art. 17
 
 Strafbestimmungen
@@ -543,7 +559,7 @@ nach Artikel 14 Absätze 3–5 werden nach den Artikeln 16–19 des Gesetzes gea
 
 Die Strafverfolgung ist Sache der Kantone.
 
-4a. Abschnitt:15 Vollzug
+4a. Abschnitt:19 Vollzug
 Art. 17a
 1 Die Kantone vollziehen diese Verordnung und die Fischereiabkommen, soweit diese Verordnung den Vollzug nicht dem Bund überträgt.
 2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
@@ -553,13 +569,26 @@ Absatz 4 des Gesetzes; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
 3 Die Bundesbehörden berücksichtigen auf Antrag der Kantone deren Vorschriften
 
 und Massnahmen, soweit dadurch die Erfüllung der Aufgaben des Bundes nicht verunmöglicht oder unverhältnismässig erschwert wird.
+
+18
+19
+
+8
+
+Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+923.01
+
+Verordnung
+
 4 Erlassen die Bundesbehörden Verwaltungsverordnungen wie Richtlinien oder Wei-
 
 sungen, welche die Fischerei betreffen, so hören sie das Bundesamt an.
 5 Das Departement beaufsichtigt den Vollzug der Fischereiabkommen.
 
-5. Abschnitt:16 Schlussbestimmungen
-Art. 1817
+5. Abschnitt:20 Schlussbestimmungen
+Art. 1821
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -567,52 +596,40 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-14
-15
-16
-17
-18
-
-8
-
-die Verordnung vom 8. Dezember 197518 zum Bundesgesetz über die Fischerei;
-
-Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Ursprünglich 4. Abschn.
-Ursprünglich Art. 13
-[AS 1975 2361, 1980 691, 1985 670 Ziff. I 10]
-
-923.01
-
-Verordnung
+die Verordnung vom 8. Dezember 197522 zum Bundesgesetz über die Fischerei;
 
 b.
 
-die Verordnung vom 27. September 197619 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
+die Verordnung vom 27. September 197623 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
 
 c.
 
-die Verordnung des EDI vom 11. November 197620 über die Weiterbildung
+die Verordnung des EDI vom 11. November 197624 über die Weiterbildung
 von Berufsfischern;
 
 d.
 
-die Verordnung des EDI vom 7. November 197721 über die Elektrofischerei.
+die Verordnung des EDI vom 7. November 197725 über die Elektrofischerei.
 
 2 Änderungen des geltenden Bundesrechts finden sich in Anhang 4.
 
-Art. 1922
+Art. 1926
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-19
 20
 21
 22
+23
+24
+25
+26
 
+Ursprünglich 4. Abschn.
+Ursprünglich Art. 13
+[AS 1975 2361, 1980 691, 1985 670 Ziff. I 10]
 [AS 1976 1988]
 [AS 1976 2558]
 [AS 1977 1974, 1980 1010]
@@ -624,44 +641,22 @@ Ursprünglich Art. 14
 
 Fischerei
 
-Anhang 1
+Anhang 127
 (Art. 5–8)
 
 Einheimische Arten von Fischen und Krebsen
 Name
-deutsch/lokal
-
-Name
 lateinisch
 
-Einzugsgebiete23
+Einzugsgebiete a
 
-Gefährdungsstatus24
-
-Petromyzonidae:
-Flussneunauge
-Bachneunauge
-
-Lampetra fluviatilis
-Lampetra planeri
-
-Hochrhein
-Rhein, Doubs, Ticino
-
-0, E
-1, E
-
-Acipenseridae:
-Stör
+Gefährdungsstatus b
 
 Acipenser sturio
 
 Hochrhein
 
 0, E
-
-Anguillidae:
-Aal
 
 Anguilla anguilla
 
@@ -670,236 +665,30 @@ Ticino, Inn
 
 4
 
-Clupeidae:
-Maifisch
-Agone
-Cheppia
+Barbatula barbatula
 
-Alosa alosa alosa
-Alosa fallax lacustris
-Alosa fallax nilotica
+Rhein, Rhone, Doubs,
+Ticino, Inn
 
+NG
+
+Salaria fluviatilis
+
+Ticino
+
+2, E
+
+Alosa agone
+Alosa alosa
+Alosa fallax
+
+Ticino
 Hochrhein
 Ticino
-Ticino
 
-0, E
 3, E
 0, E
-
-Salmonidae:
-Lachs
-Meerforelle
-Bachforelle
-
-Salmo salar
-Salmo trutta trutta
-Salmo trutta fario
-
 0, E
-0
-4
-
-Seeforelle
-Trota marmorata
-Huchen
-Seesaibling
-Felchen, alle Taxa
-Äsche
-
-Salmo trutta lacustris
-Salmo trutta marmoratus
-Hucho hucho
-Salvelinus alpinus
-Coregonus spp.
-Thymallus thymallus
-
-Hochrhein
-Hochrhein
-Rhein, Rhone, Doubs,
-Ticino, Inn
-seespezifisch
-Ticino
-Inn
-seespezifisch
-seespezifisch
-Rhein, Rhone, Doubs,
-Ticino, Inn
-
-Esocidae:
-Hecht
-
-Esox lucius
-
-Rhein, Rhone, Doubs,
-Ticino, Inn
-
-NG
-
-Cyprinidae:
-Karpfen
-
-Cyprinus carpio
-
-4
-
-Brachsmen
-Schneider
-Laube, Ukelei
-
-Abramis brama
-Alburnoides bipunctatus
-Alburnus alburnus
-
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein, Rhone, Doubs
-Rhein, Rhone, Doubs, Inn
-Rhein, Rhone, Doubs
-
-23
-
-24
-
-10
-
-2
-1
-0, E
-3
-4, E
-3, E
-
-NG
-3, E
-4
-
-Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich
-jeweils um die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die
-Einzugsgebiete von Adda und Etsch werden nicht separat erwähnt; sie sind der Angabe
-«Ticino» gleichgestellt.
-Gefährdungsstatus: 0 = ausgestorben, 1 = vom Aussterben bedroht, 2 = stark gefährdet, 3
-= gefährdet, 4 = potentiell gefährdet, NG = nicht gefährdet, E = europäisch geschützt
-nach Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
-
-923.01
-
-Verordnung
-
-Name
-deutsch/lokal
-
-Name
-lateinisch
-
-Einzugsgebiete
-
-Gefährdungsstatus
-
-Alborella
-Barbe
-Barbo
-Barbo canino
-Blicke
-Nase
-Savetta
-Soiffe, Sofie
-Gründling
-
-Alburnus albidus
-Barbus barbus barbus
-Barbus barbus plebejus
-Barbus meridionalis
-Blicca bjoerkna
-Chondrostoma nasus
-Chondrostoma soetta
-Chondrostoma toxostoma
-Gobio gobio
-
-4, E
-4
-3, E
-2, E
-NG
-2, E
-2, E
-1, E
-4
-
-Moderlieschen
-Hasel
-
-Leucaspius delineatus
-Leuciscus leuciscus
-
-Alet
-
-Leuciscus cephalus
-
-Strömer
-Strigione
-Elritze
-
-Leuciscus souffia souffia
-(L. souffia agassizi)
-Leuciscus souffia muticellus
-Phoxinus phoxinus
-
-Ticino
-Rhein, Rhone, Doubs
-Ticino
-Ticino
-Rhein, Rhone, Doubs
-Rhein, Rhone
-Ticino
-Doubs
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein, Rhone, Doubs
-
-Bitterling
-Rotauge
-Pigo
-Triotto
-Rotfeder
-
-Rhodeus sericeus amarus
-Rutilus rutilus
-Rutilus pigus
-Rutilus rubilio
-Scardinius erythrophthalmus
-
-Schleie
-
-Tinca tinca
-
-3, E
-NG
-NG
-2, E
-
-Ticino
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein
-Rhein, Rhone, Doubs
-Ticino
-Ticino
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein, Rhone, Doubs,
-Ticino, Inn
-
-2, E
-NG
-4, E
-4, E
-NG
 
 Cobitis taenia
 
@@ -913,22 +702,189 @@ Raum Basel
 
 1, E
 
-Noemacheilus barbatulus
+Cottus gobio
+
+Rhein, Rhone, Doubs,
+Ticino, Inn
+
+4
+
+Cyprinidae:
+Blicke
+Brachsmen
+Schneider
+
+Abramis bjoerkna
+Abramis brama
+Alburnoides bipunctatus
+
+NG
+NG
+3, E
+
+Laube, Ukelei
+Alborella
+Barbe
+Barbo canino
+Barbo
+Nase
+Savetta
+Soiffe, Sofie
+Karpfen
+
+Alburnus alburnus
+Alburnus alburnus alborella
+Barbus barbus
+Barbus meridionalis
+Barbus plebejus
+Chondrostoma nasus
+Chondrostoma soetta
+Chondrostoma toxostoma
+Cyprinus carpio
+
+Gründling
+
+Gobio gobio
+
+Moderlieschen
+
+Leucaspius delineatus
+
+Rhein, Rhone, Doubs
+Rhein, Rhone, Doubs
+Rhein, Rhone, Doubs,
+Inn
+Rhein, Rhone, Doubs
+Ticino
+Rhein, Rhone, Doubs
+Ticino
+Ticino
+Rhein, Rhone
+Ticino
+Doubs
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Rhein
+
+Name
+deutsch/lokal
+
+Acipenseridae:
+Stör
+Anguillidae:
+Aal
+Balitoridae:
+Schmerle,
+Bartgrundel
+Blenniidae:
+Cagnetta
+Clupeidae:
+Agone
+Maifisch
+Cheppia
+Cobitidae:
+Steinbeisser,
+Dorngrundel
+Schlammpeitzger,
+Moorgrundel
+Cottidae:
+Groppe
+
+27
+
+10
+
+4
+4, E
+4
+2, E
+3, E
+2, E
+2, E
+1, E
+4
+4
+3, E
+
+Fassung gemäss Ziff. II der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
+
+923.01
+
+Verordnung
+
+Name
+deutsch/lokal
+
+Name
+lateinisch
+
+Alet
+
+Leuciscus cephalus
+
+Hasel
+Strigione
+Strömer
+Elritze
+Bitterling
+Pigo
+Triotto
+Rotauge
+Rotfeder
+Schleie
+
+Einzugsgebiete a
+
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Leuciscus leuciscus
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Leuciscus souffia muticellus Ticino
+Leuciscus souffia souffia
+Rhein, Rhone, Doubs
+Phoxinus phoxinus
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Rhodeus amarus
+Rhein
+Rutilus pigus
+Ticino
+Rutilus rubilio
+Ticino
+Rutilus rutilus
+Rhein, Rhone, Doubs
+Scardinius erythrophthalmus Rhein, Rhone, Doubs,
+Ticino, Inn
+Tinca tinca
+Rhein, Rhone, Doubs,
+Ticino, Inn
+
+Gefährdungsstatus b
+
+NG
+NG
+3, E
+2, E
+4
+2, E
+4, E
+4, E
+NG
+NG
+NG
+
+Esocidae:
+Hecht
+
+Esox lucius
 
 Rhein, Rhone, Doubs,
 Ticino, Inn
 
 NG
-
-Siluridae:
-Wels
-
-Silurus glanis
-
-Jurarandseen, Bodensee,
-Aare, Hochrhein
-
-4, E
 
 Gadidae:
 Trüsche
@@ -940,48 +896,107 @@ Ticino, Inn
 
 NG
 
-Gasterosteidae:
-Stichling
-
 Gasterosteus aculeatus
 
 Rhein, Rhone, Doubs
 
 4
 
-Percidae:
-Flussbarsch, Egli
+Padogobius bonelli
 
+Ticino
+
+2, E
+
+Gymnocephalus cernuus
 Perca fluviatilis
 
 NG
-
-Kaulbarsch
-Rhonestreber
-
-Gymnocephalus cernua
-Zingel asper
-
-Rhein, Rhone, Doubs,
-Ticino, Inn
-Rhein, Rhone
-Doubs
-
-Cobitidae:
-Steinbeisser,
-Dorngrundel
-Schlammpeitzger,
-Moorgrundel
-Schmerle,
-Bartgrundel
-
-3, E
-4
-
-NG
-
 NG
 1, S
+
+Gasterosteidae:
+Stichling
+Gobiidae:
+Ghiozzo
+Percidae:
+Kaulbarsch
+Flussbarsch, Egli
+Rhonestreber
+Petromyzontidae:
+Flussneunauge
+Bachneunauge
+Salmonidae:
+Felchen (alle Taxa)
+Huchen
+Lachs
+Bachforelle
+
+Zingel asper
+
+Rhein, Rhone
+Rhein, Rhone, Doubs,
+Ticino, Inn
+Doubs
+
+Lampetra fluviatilis
+Lampetra planeri
+
+Hochrhein
+Rhein, Doubs, Ticino
+
+0, E
+1, E
+
+Coregonus spp.
+Hucho hucho
+Salmo salar
+Salmo trutta fario
+
+4, E
+0, E
+0, E
+4
+
+Seeforelle
+Trota marmorata
+Meerforelle
+Seesaibling
+Äsche
+
+Salmo trutta lacustris
+Salmo trutta marmoratus
+Salmo trutta trutta
+Salvelinus alpinus
+Thymallus thymallus
+
+seespezifisch
+Inn
+Hochrhein
+Rhein, Rhone, Doubs,
+Ticino, Inn
+seespezifisch
+Ticino
+Hochrhein
+seespezifisch
+Rhein, Rhone, Doubs,
+Ticino, Inn
+
+Siluridae:
+Wels
+
+Silurus glanis
+
+Jurarandseen, Bodensee,
+Aare, Hochrhein
+
+4, E
+
+2
+0
+0
+3
+3, E
 
 11
 
@@ -995,37 +1010,9 @@ deutsch/lokal
 Name
 lateinisch
 
-Einzugsgebiete
+Einzugsgebiete a
 
-Gefährdungsstatus
-
-Blenniidae:
-Cagnetta
-
-Blennius fluviatilis
-
-Ticino
-
-2, E
-
-Gobiidae:
-Ghiozzo
-
-Padogobius panizzai
-
-Ticino
-
-2, E
-
-Cottidae:
-Groppe
-
-Cottus gobio
-
-Rhein, Rhone, Doubs,
-Ticino, Inn
-
-4
+Gefährdungsstatus b
 
 Astacidae:
 Edelkrebs
@@ -1050,16 +1037,28 @@ Ticino, Inn
 Rhein, Rhone, Doubs,
 Ticino, Inn
 
+a
+
+b
+
 12
 
 2, E
 2, E
 
+Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich jeweils
+um die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die Einzugsgebiete
+von Adda und Etsch werden nicht separat erwähnt; sie sind der Angabe «Ticino»
+gleichgestellt.
+Gefährdungsstatus: 0 = ausgestorben, 1 = vom Aussterben bedroht, 2 = stark gefährdet,
+3 = gefährdet, 4 = potentiell gefährdet, NG = nicht gefährdet, E = europäisch geschützt
+nach Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
+
 923.01
 
 Verordnung
 
-Anhang 2
+Anhang 228
 (Art. 7 und 8)
 
 Fische, für welche die Bewilligungspflicht für das
@@ -1076,14 +1075,18 @@ Regenbogenforelle
 
 Oncorhynchus mykiss
 
-Bachsaibling
-
-Salvelinus fontinalis
-
 Kanad. Seeforelle,
 Amerik. Seesaibling
 
 Salvelinus namaycush
+
+Bachsaibling
+
+Salvelinus fontinalis
+
+Zander
+
+Sander lucioperca
 
 Spiegelkarpfen
 und ähnliche
@@ -1093,12 +1096,13 @@ Koi
 Cyprinus carpio
 (Zuchtform)
 
-Fischzucht- und Fischhälterungsanlagen sowie Bergseen und alpine Stauseen ohne freie Fischwanderung
-in den Ober- und Unterlauf
-Fischzucht- und Fischhälterungsanlagen sowie für Bachforelle ungeeignete
-Biotope ohne Abwanderungsmöglichkeit
-Fischzucht- und Fischhälterungsanlagen sowie Bergseen und alpine
+Fischzucht- und Fischhälterungsanlagen; Bergseen und alpine Stauseen ohne freie Fischwanderung in den Oberund Unterlauf; stehende Gewässer, die
+speziell für fischereiliche Zwecke angelegt wurden
+Fischzucht- und Fischhälterungsanlagen; Bergseen und alpine
 Stauseen
+Fischzucht- und Fischhälterungsanlagen; für Bachforellen ungeeignete Gewässer ohne Abwanderungsmöglichkeit
+Fischzucht- und Fischhälterungsanlagen; Gewässer, in denen Zander
+bereits vorkommen und nicht zu unerwünschten Auswirkungen auf die Tierund Pflanzenwelt führen
 Fischzucht- und Fischhälterungsanlagen
 
 Karausche
@@ -1119,19 +1123,23 @@ Goldorfe
 Leuciscus idus
 (Zuchtform)
 
-Zander
-
-Stizostedion lucioperca
+28
 
 Cyprinus carpio
 (Zuchtform)
 
-Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die Kanalisation
-Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die Kanalisation
-Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die Kanalisation
-Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die Kanalisation
-Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die Kanalisation
-Fischzucht- und Fischhälterungsanlagen sowie Biotope mit heutiger Anwesenheit und ohne negative Auswirkungen auf die Gewässerökologie
+Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die
+Kanalisation
+Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die
+Kanalisation
+Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die
+Kanalisation
+Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die
+Kanalisation
+Fischhälterungsanlagen und Gartenbiotope, allfälliger Abfluss in die
+Kanalisation
+
+Fassung gemäss Ziff. II der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
 
 13
 
@@ -1139,7 +1147,7 @@ Fischzucht- und Fischhälterungsanlagen sowie Biotope mit heutiger Anwesenheit u
 
 Fischerei
 
-Anhang 3
+Anhang 329
 (Art. 7 und 8)
 
 Arten, Rassen und Varietäten von Fischen und Krebsen, deren
@@ -1150,7 +1158,6 @@ deutsch
 Name
 lateinisch
 
-in Anhang 1 nicht aufgeführte Störe
 Hundsfische
 Blaubandbärbling
 Weisser Amur, Graskarpfen
@@ -1163,30 +1170,33 @@ Forellenbarsch
 in Anhang 1 nicht aufgeführte
 Zehnfusskrebse
 
-Acipenser spp. (ohne A. sturio) und Huso huso
 Umbra spp.
 Pseudorasbora parva
-Ctenopharyngodon idella
+Ctenopharyngodon idellus
 Hypophthalmichthys molitrix
-Hypophthalmichthys nobilis
-Ictalurus melas (I. nebulosus)
+Aristichthys nobilis
+Ameiurus spp.
 Lepomis gibbosus
-Micropterus dolomieu
+Micropterus dolomieui
 Micropterus salmoides
 Decapoda (ohne Astacus astacus, Austropotamobius pallipes und A. torrentium)
 
+29
+
 14
+
+Fassung gemäss Ziff. II der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
 
 Verordnung
 
 923.01
 
-Anhang 4 25
+Anhang 4 30
 (Art. 18)
 
 Änderung anderer Erlasse
 1.– 5. ...
-6. Verordnung vom 20. April 198826 über die Ein-, Durch- und Ausfuhr von Tieren
+6. Verordnung vom 20. April 198831 über die Ein-, Durch- und Ausfuhr von Tieren
 und Tierprodukten
 Art. 1 Ziff. 1 Bst. n
 ...
@@ -1195,8 +1205,8 @@ Art. 25 Abs. 1 Bst. c und 3 Bst. e
 Art. 50 Abs. 2 Bst. c
 ...
 
-25
-26
+30
+31
 
 Bereinigt gemäss Ziff. II der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997 (AS 1997
 2278).
