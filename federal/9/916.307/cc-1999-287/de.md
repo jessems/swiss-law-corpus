@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Verordnung vom 26. Mai 1999 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ von Futtermitteln
 916.307
 
 (Futtermittel-Verordnung)
-vom 26. Mai 1999 (Stand am 28. Dezember 2001)
+vom 26. Mai 1999 (Stand am 17. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 160 Absätze 1–5, 161, 164 und 177
+gestützt auf die Artikel 158 Absatz 2, 160 Absätze 1–5, 161, 164 und 177
 des Landwirtschaftsgesetzes vom 29. April 19981,
 Artikel 29 des Umweltschutzgesetzes vom 7. Oktober 19832,
 Artikel 9 Absatz 2 Buchstabe c des Gewässerschutzgesetzes vom 24. Januar 19913
 sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19954
-über die technischen Handelshemmnisse
+über die technischen Handelshemmnisse,5
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -32,9 +32,9 @@ Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Zulassung, die Produktion und das Inverkehrbringen
+1 Diese Verordnung regelt die Einfuhr, das Inverkehrbringen und die Produktion
 
-von Futtermitteln.
+von Futtermitteln für Nutztiere und Heimtiere.6
 2 Die Verordnung gilt nicht für:
 
 a.
@@ -46,102 +46,75 @@ b.
 
 Futtermittel, die ausschliesslich zur Ausfuhr in Staaten bestimmt sind, mit
 denen keine gegenseitige Anerkennung der Vorschriften über Futtermittel
-oder deren Konformitätsbewertung besteht.
+oder deren Konformitätsbewertung besteht;
 
-3 Vorbehalten bleibt die Tierseuchengesetzgebung.
-
-Art. 2
-
-Inverkehrbringen
-
-1 Futtermittel dürfen nur in Verkehr gebracht werden, wenn sie zugelassen sind.
-2 Futtermittel dürfen nur in Verkehr gebracht werden, wenn sie unverdorben, un-
-
-verfälscht und von handelsüblicher Reinheit sind und vorschriftsgemäss gekennzeichnet sind.
-
-AS 1999 1780
+c.7 die Einfuhr von Heimtierfuttermitteln für den privaten Gebrauch;
+d.8 die Einfuhr von Futtermitteln, die nicht be- oder verarbeitet werden und zur
+Wiederausfuhr in Staaten bestimmt sind, mit denen keine gegenseitige AnerAS 1999 1780
 SR 910.1
 SR 814.01
 SR 814.20
 SR 946.51
-
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+6
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+7
+Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+8
+Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
 1
 2
 3
 4
+5
 
 1
 
 916.307
 
-Art. 3
-
 Landwirtschaft
 
-Grundsatz
+kennung der Vorschriften über Futtermittel oder deren Konformitätsbewertung besteht.
+3 Vorbehalten bleibt die Tierseuchengesetzgebung.
 
-1 Ein Futtermittel darf zur Produktion oder zum Inverkehrbringen zugelassen wer-
-
-den, wenn:
-a.
-
-es zum vorgesehenen Gebrauch hinreichend geeignet ist; und
-
-b.
-
-bei vorschriftsgemässem Gebrauch keine wesentlichen nachteiligen Nebenwirkungen zur Folge hat und weder Mensch, Tier noch Umwelt gefährden
-kann.
-
-2 Futtermittel müssen so beschaffen sein, dass sie:
-
-a.
-
-die Leistungsfähigkeit der landwirtschaftlichen Nutztiere erhalten und verbessern;
-
-b.
-
-die Qualität der von landwirtschaftlichen Nutztieren gewonnenen Produkte
-nicht negativ beeinflussen;
-
-c.
-
-die Gesundheit landwirtschaftlicher Nutztiere nicht gefährden;
-
-d.
-
-nicht zu Täuschungen oder Irreführungen Anlass geben.
-
-Art. 4
+Art. 29
 
 Begriffe
 
-1 Futtermittel im Sinne dieser Verordnung sind Stoffe und Produkte, gleichgültig
+1 Futtermittel sind Stoffe und Produkte, gleichgültig welcher Herkunft oder Verar-
 
-welcher Herkunft und Verarbeitungsweise, die zur Verfütterung an landwirtschaftliche Nutztiere oder zur Herstellung von solchen Produkten bestimmt sind; als solche
-gelten:
+beitungsweise, die zur Verfütterung an landwirtschaftliche Nutztiere oder Heimtiere
+oder zur Herstellung von solchen Produkten bestimmt sind; als solche gelten:
+
+9
 
 2
 
 a.
 
-Ausgangsprodukte: die einzelnen pflanzlichen oder tierischen Produkte im
-natürlichen Zustand, frisch oder haltbar gemacht, und die Produkte ihrer industriellen Verarbeitung sowie die einzelnen organischen und anorganischen
-Stoffe, mit oder ohne Zusatzstoffe, die dazu bestimmt sind, als Einzelfuttermittel, für die Herstellung von Mischfuttermitteln oder als Trägerstoff für
-Vormischungen in Verkehr gebracht zu werden;
+Futtermittelausgangserzeugnisse (Ausgangsprodukte): die einzelnen pflanzlichen oder tierischen Produkte im natürlichen Zustand, frisch oder haltbar
+gemacht, und die Produkte ihrer industriellen Verarbeitung sowie die einzelnen organischen und anorganischen Stoffe, mit oder ohne Zusatzstoffe,
+die dazu bestimmt sind, als Einzelfuttermittel, für die Herstellung von
+Mischfuttermitteln oder als Trägerstoff für Vormischungen in Verkehr
+gebracht zu werden;
 
 b.
 
 Einzelfuttermittel: die einzelnen pflanzlichen und tierischen Produkte im
-natürlichen Zustand, frisch oder haltbar gemacht, und die Produkte ihrer industriellen Verarbeitung sowie die einzelnen organischen und anorganischen
-Stoffe, mit oder ohne Zusatzstoffe, die im jeweils gegebenen Zustand zur
-Tierernährung bestimmt sind;
+natürlichen Zustand, frisch oder haltbar gemacht, und die Produkte ihrer
+industriellen Verarbeitung sowie die einzelnen organischen und anorganischen Stoffe, mit oder ohne Zusatzstoffe, die im jeweils gegebenen Zustand
+zur Tierernährung bestimmt sind;
 
 c.
 
 Mischfuttermittel: Mischungen aus pflanzlichen oder tierischen Produkten
-im natürlichen Zustand, frisch oder haltbar gemacht, oder den Produkten ihrer industriellen Verarbeitung oder organischen und anorganischen Stoffen,
-mit oder ohne Zusatzstoffe, die als Allein- oder Ergänzungsfuttermittel zur
-Tierernährung bestimmt sind;
+im natürlichen Zustand, frisch oder haltbar gemacht, oder den Produkten
+ihrer industriellen Verarbeitung oder organischen und anorganischen Stoffen, mit oder ohne Zusatzstoffe, die als Allein- oder Ergänzungsfuttermittel
+zur Tierernährung bestimmt sind;
 
 d.
 
@@ -149,35 +122,44 @@ Zusatzstoffe: Stoffe oder Produkte, die solche Stoffe enthalten und keine
 Vormischungen im Sinne des Buchstabens e sind, die geeignet sind, bei
 Verwendung in Futtermitteln deren Beschaffenheit oder die tierische Produktion zu beeinflussen;
 
+e.
+
+Vormischungen: Mischungen von Zusatzstoffen untereinander oder
+Mischungen von einem oder mehreren Zusatzstoffen mit Trägerstoffen, die
+zur Herstellung von Futtermitteln bestimmt sind;
+
+f.
+
+Silierungszusätze: Stoffe und Organismen, die die Konservierung von
+Siliergut fördern; den Silierungszusätzen gleichgestellt sind Stoffe zur Konservierung von Feuchtheu;
+
+g.
+
+Alleinfuttermittel: Mischungen von Futtermitteln, die auf Grund ihrer
+Zusammensetzung allein zur täglichen Ration ausreichen;
+
+h.
+
+Ergänzungsfuttermittel: Mischungen von Futtermitteln, die einen hohen
+Gehalt an bestimmten Stoffen enthalten und die auf Grund ihrer Zusammensetzung nur mit anderen Futtermitteln zur täglichen Ration ausreichen;
+
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+
 Futtermittel-Verordnung
 
 916.307
 
-e.
-
-Vormischungen: Mischungen von Zusatzstoffen untereinander oder Mischungen von einem oder mehreren Zusatzstoffen mit Trägerstoffen, die zur
-Herstellung von Futtermitteln bestimmt sind;
-
-f.
-
-Silierungszusätze: Stoffe und Organismen, die die Konservierung von Siliergut fördern;
-
-g.
-
-Alleinfuttermittel: Mischungen von Futtermitteln, die auf Grund ihrer Zusammensetzung allein zur täglichen Ration ausreichen;
-
-h.
-
-Ergänzungsfuttermittel: Mischungen von Futtermitteln, die einen hohen Gehalt an bestimmten Stoffen enthalten und die auf Grund ihrer Zusammensetzung nur mit anderen Futtermitteln zur täglichen Ration ausreichen;
-
 i.
 
-Mineralfuttermittel: Ergänzungsfuttermittel, die sich hauptsächlich aus Mineralien zusammensetzen und die mindestens 40 Prozent Rohasche enthalten, bezogen auf ein Futtermittel mit 88 Prozent Trockensubstanz;
+Mineralfuttermittel: Ergänzungsfuttermittel, die sich hauptsächlich aus
+Mineralien zusammensetzen und die mindestens 40 Prozent Rohasche enthalten, bezogen auf ein Futtermittel mit 88 Prozent Trockensubstanz;
 
 j.
 
 Milchaustauschfuttermittel oder Milchersatzfuttermittel: Mischfuttermittel,
-trocken oder nach Auflösung in einer bestimmten Flüssigkeitsmenge, bestimmt zur Ernährung von Jungtieren, in Ergänzung oder als Ersatz der
+trocken oder nach Auflösung in einer bestimmten Flüssigkeitsmenge,
+bestimmt zur Ernährung von Jungtieren, in Ergänzung oder als Ersatz der
 postkolostralen Muttermilch oder zur Kälbermast;
 
 k.
@@ -189,33 +171,55 @@ l.
 
 Futtermittel für besondere Ernährungszwecke (Diätfuttermittel): Mischfuttermittel, die sich durch ihre besondere Zusammensetzung oder durch ihre
 Herstellungsweise sowohl von den gängigen Futtermitteln als auch von den
-Medizinalfuttermitteln nach den Bestimmungen der Interkantonalen Kontrollstelle für Heilmittel (IKS) deutlich unterscheiden und dazu bestimmt
-sind, besondere ernährungsphysiologische Bedürfnisse zu decken.
+Medizinalfuttermitteln nach den Bestimmungen des Schweizerisches Heilmittelinstituts (Institut) deutlich unterscheiden und dazu bestimmt sind,
+besondere ernährungsphysiologische Bedürfnisse zu decken.
 
 2 Im Sinne dieser Verordnung gelten als:
 
 a.
 
-Produktion: das Herstellen, Umarbeiten und Neuverpacken;
+Nutztiere: Tiere von Arten, die direkt oder indirekt zur Produktion von
+Lebensmitteln gehalten oder gefüttert werden;
 
 b.
 
-Inverkehrbringen: jede entgeltliche oder unentgeltliche Übertragung oder
-Überlassung sowie die Einfuhr; nicht als Inverkehrbringen gilt die Einfuhr
-von Futtermitteln, die zur Wiederausfuhr bestimmt sind;
+Heimtiere: Tiere von Arten, die von Menschen gehalten oder gefüttert, aber
+weder direkt noch indirekt als Lebensmittel verzehrt werden;
 
 c.
 
-tägliche Ration: Gesamtmenge der Futtermittel, die ein Tier einer bestimmten Art, Altersklasse und Leistung durchschnittlich benötigt, um seinen gesamten Nährstoffbedarf zu decken, bezogen auf einen Trockensubstanzgehalt von 88 Prozent;
+Produktion: das Herstellen, Verarbeiten, Konfektionieren und Neuverpacken;
 
 d.
 
+Inverkehrbringen: Jede entgeltliche oder unentgeltliche Übertragung oder
+Überlassung;
+
+e.
+
+tägliche Ration: Gesamtmenge der Futtermittel, die ein Tier einer bestimmten Art, Altersklasse und gegebenenfalls Leistung durchschnittlich benötigt,
+um seinen gesamten Nährstoffbedarf zu decken, bezogen auf einen Trockensubstanzgehalt von 88 Prozent;
+
+f.
+
 besondere Ernährungszwecke: Ernährungszwecke, die der Befriedigung der
 spezifischen ernährungsphysiologischen Bedürfnisse bestimmter Kategorien
-von Nutztieren dienen, bei deren Verdauung, Resorption oder Stoffwechsel
-zeitweilige Störungen auftreten können oder deren Verdauung, Resorption
-oder Stoffwechsel vorübergehend oder irreversibel gestört ist und denen daher die Aufnahme von für ihren Zustand geeigneten Futtermitteln zuträglich
-ist.
+von Nutz- oder Heimtieren dienen, bei deren Verdauung, Resorption oder
+Stoffwechsel zeitweilige Störungen auftreten können oder deren Verdauung,
+Resorption oder Stoffwechsel vorübergehend oder irreversibel gestört ist
+und denen daher die Aufnahme von für ihren Zustand geeigneten Futtermitteln zuträglich ist;
+
+g.
+
+Inhaltsstoffe: Stoffe, die in einem Futtermittel enthalten sind und seinen
+Futterwert erheblich beeinflussen; nicht als Inhaltsstoffe gelten Zusatzstoffe
+und unerwünschte Stoffe;
+
+h.
+
+unerwünschte Stoffe: Stoffe – ausser Tierseuchenerreger –, die in oder auf
+Futtermitteln vorhanden sind und die Gesundheit und Leistung von Tieren,
+oder als Rückstände die Qualität der von landwirtschaftlichen Nutztieren
 
 3
 
@@ -223,16 +227,85 @@ ist.
 
 Landwirtschaft
 
-2. Kapitel: Zulassung von Futtermitteln
-1. Abschnitt: Ausgangsprodukte und Einzelfuttermittel
+gewonnenen Produkte, insbesondere im Hinblick auf ihre Unbedenklichkeit
+für die menschliche Gesundheit, nachteilig beeinflussen können;
+i.
+
+Partie: Futtermittelmenge, die eine Einheit bildet und von der angenommen
+wird, dass sie gemeinsame einheitliche Merkmale besitzt.
+
+2. Kapitel: Zulassung von Futtermitteln10
+1. Abschnitt:11 Allgemeine Bestimmungen
+Art. 3
+
+Einfuhr und Inverkehrbringen
+
+1 Futtermittel dürfen nur eingeführt oder in Verkehr gebracht werden, wenn sie
+
+zugelassen sind.
+2 Zugelassene
+
+Futtermittel müssen bei der Einfuhr oder beim Inverkehrbringen
+unverdorben, unverfälscht und von handelsüblicher Reinheit sowie vorschriftsgemäss gekennzeichnet sein.
+Art. 4
+
+Allgemeine Zulassungsvoraussetzungen
+
+1 Ein Futtermittel kann zugelassen werden, wenn es:
+
+a.
+
+zum vorgesehenen Gebrauch hinreichend geeignet ist; und
+
+b.
+
+bei vorschriftsgemässem Gebrauch keine unannehmbaren Nebenwirkungen
+zur Folge hat und weder Mensch, Tier noch Umwelt gefährden kann.
+
+2 Futtermittel müssen so beschaffen sein, dass sie:
+
+a.
+
+die Gesundheit der Tiere nicht gefährden;
+
+b.
+
+nicht zu Täuschungen oder Irreführungen Anlass geben.
+
+3 Futtermittel für landwirtschaftliche Nutztiere müssen zudem so beschaffen sein,
+
+dass sie:
+
+10
+11
+
+4
+
+a.
+
+die Leistungsfähigkeit der landwirtschaftlichen Nutztiere erhalten oder verbessern;
+
+b.
+
+die Qualität der von landwirtschaftlichen Nutztieren gewonnenen Produkte
+nicht negativ beeinflussen.
+
+Ursprünglich vor Art. 5.
+Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+
+Futtermittel-Verordnung
+
+916.307
+
+1a. Abschnitt:12 Ausgangsprodukte und Einzelfuttermittel
 Art. 5
 
 Futtermittelliste
 
-1 Ausgangsprodukte und Einzelfuttermittel sind zum Inverkehrbringen zugelassen,
+1 Ausgangsprodukte und Einzelfuttermittel sind zugelassen13, wenn sie in der Liste
 
-wenn sie in der Liste der zugelassenen Ausgangsprodukte und Einzelfuttermittel
-(Futtermittelliste) enthalten sind und die entsprechenden Eigenschaften aufweisen.
+der zugelassenen Ausgangsprodukte und Einzelfuttermittel (Futtermittelliste) enthalten sind und die entsprechenden Eigenschaften aufweisen.
 2 Die Futtermittelliste legt für die einzelnen Ausgangsprodukte und Einzelfuttermit-
 
 tel die Eigenschaften fest, insbesondere:
@@ -257,47 +330,54 @@ termittelliste. Es nimmt neue Futtermittel in der Regel auf Gesuch hin auf.
 Futtermittels wesentliche nachteilige Nebenwirkungen zur Folge hat oder es
 Mensch, Tier oder Umwelt gefährdet, kann das Bundesamt zeitlich befristet für ein
 Futtermittel in der Futtermittelliste zusätzliche Anforderungen festlegen oder die
-Zulassung für das Inverkehrbringen aufheben.
+Zulassung14 aufheben.
 6 Das Bundesamt kann Ausgangsprodukte und Einzelfuttermittel, die nicht in der
+
 Futtermittelliste enthalten sind, zulassen, wenn sie nur in geringer Menge oder lokal
 beschränkt in Verkehr gebracht werden.
-
 Art. 6
 
 Liste der gentechnisch veränderten Ausgangsprodukte und
 Einzelfuttermittel
 
-1 Gentechnisch veränderte Ausgangsprodukte und Einzelfuttermittel sind zum In-
+1 Gentechnisch veränderte Ausgangsprodukte und Einzelfuttermittel sind zugelas-
 
-verkehrbringen zugelassen, wenn sie in der Liste der zugelassenen gentechnisch veränderten Ausgangsprodukte und Einzelfuttermittel (GVO-Futtermittelliste) enthalten
-sind und den entsprechenden Anforderungen genügen. Diese Voraussetzungen gelten auch für Futtermittel, die schon in der Futtermittelliste nach Artikel 5 enthalten
-sind.
+sen, wenn sie in der Liste der zugelassenen gentechnisch veränderten Ausgangsprodukte und Einzelfuttermittel (GVO-Futtermittelliste) enthalten sind und den entsprechenden Anforderungen genügen. Diese Voraussetzungen gelten auch für Futtermittel, die schon in der Futtermittelliste nach Artikel 5 enthalten sind.
 2 Gentechnisch veränderte Ausgangsprodukte und Einzelfuttermittel werden in die
 
 GVO-Futtermittelliste aufgenommen, wenn:
 a.
 
-4
+12
+13
+14
 
 sie die Anforderungen nach Artikel 3 erfüllen;
 
-Futtermittel-Verordnung
+Ursprünglich 1. Abschn.
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-b.
+5
 
 916.307
 
-sie die Anforderungen der Freisetzungsverordnung vom 25. August 19995
+b.
+
+Landwirtschaft
+
+sie die Anforderungen der Freisetzungsverordnung vom 25. August 199915
 erfüllen, falls Ausgangsprodukte und Einzelfuttermittel aus gentechnisch
-veränderten Organismen bestehen oder solche enthalten.6
+veränderten Organismen bestehen oder solche enthalten.16
 
 3 Das Bundesamt erlässt die GVO-Futtermittelliste. Es nimmt neue Futtermittel auf
 Gesuch hin in die Liste auf.
 4 Das Departement legt die Anforderungen an die Gesuchsunterlagen fest. Diese
-
 müssen zusätzlich die Angaben des Anhanges der Verordnung vom 19. November
-19967 über das Bewilligungsverfahren für GVO-Lebensmittel, GVO-Zusatzstoffe
-und GVO-Verarbeitungshilfsstoffe sowie diejenigen nach Artikel 14 der Freisetzungsverordnung vom 25. Aug. 1999 enthalten, wenn Ausgangsprodukte und Einzelfuttermittel aus gentechnisch veränderten Organismen bestehen oder solche enthalten.8
+199617 über das Bewilligungsverfahren für GVO-Lebensmittel, GVO-Zusatzstoffe
+und GVO-Verarbeitungshilfsstoffe sowie diejenigen nach Artikel 14 der Freisetzungsverordnung vom 25. Aug. 1999 enthalten, wenn Ausgangsprodukte und Einzelfuttermittel aus gentechnisch veränderten Organismen bestehen oder solche enthalten.18
 5 Das Bundesamt kann im Ausland bereits bewilligte Ausgangsprodukte und Ein-
 
 zelfuttermittel, die aus nicht vermehrungsfähigen gentechnisch veränderten Organismen bestehen oder solche enthalten, nach einem vereinfachten Verfahren zulassen.
@@ -313,22 +393,20 @@ Liste der zugelassenen Zusatzstoffe und Diätfuttermittel
 
 1 Zusatzstoffe, ausgenommen Zusatzstoffe nach Artikel 8 Absatz 1, und Diätfutter-
 
-mittel sind zum Inverkehrbringen zugelassen, wenn sie in der Liste der zugelassenen
-Zusatzstoffe und Diätfuttermittel (Zusatzstoff- und Diätfuttermittelliste) enthalten
-sind und die entsprechenden Eigenschaften aufweisen.
+mittel sind zugelassen, wenn sie in der Liste der zugelassenen Zusatzstoffe und
+Diätfuttermittel (Zusatzstoff- und Diätfuttermittelliste) enthalten sind und die entsprechenden Eigenschaften aufweisen.
 2 Das Departement erlässt die Zusatzstoff- und Diätfuttermittelliste. Die Liste legt
 
-für die einzelnen Zusatzstoffe und Diätfuttermittel die Eigenschaften fest und die
-Einsatzvorschriften.
-3 Wenn sich nachträglich herausstellt, dass bei einem Zusatzstoff oder einem Diät-
+für die einzelnen Zusatzstoffe und Diätfuttermittel die Eigenschaften und die Einsatzvorschriften fest. Das Departement nimmt neue Zusatzstoffe und Diätfuttermittel
+in der Regel auf Gesuch hin auf.19
+3 Wenn sich nachträglich herausstellt, dass bei einem Zusatzstoff oder einem Diätfuttermittel der vorschriftsgemässe Gebrauch wesentliche nachteilige Nebenwirkungen zur Folge hat oder dass sie Mensch, Tier oder Umwelt gefährden, kann das
+Bundesamt zeitlich befristet für einen zugelassenen Zusatzstoff oder für ein zugelas15
+16
+17
+18
+19
 
-futtermittel der vorschriftsgemässe Gebrauch wesentliche nachteilige Nebenwirkungen zur Folge hat oder dass sie Mensch, Tier oder Umwelt gefährden, kann das
-Bundesamt zeitlich befristet für einen zugelassenen Zusatzstoff oder für ein zugelassenes Diätfuttermittel zusätzliche Anforderungen festlegen oder die Zulassung für
-das Inverkehrbringen aufheben.
-5
 6
-7
-8
 
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
@@ -336,13 +414,14 @@ in Kraft seit 1. Nov. 1999 (SR 814.911).
 SR 817.021.35
 Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.911).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
 
-5
+Futtermittel-Verordnung
 
 916.307
 
-Landwirtschaft
-
+senes Diätfuttermittel zusätzliche Anforderungen festlegen oder die Zulassung aufheben.
 4 Das Bundesamt kann provisorisch Zusatzstoffe und Diätfuttermittel für längstens
 
 sechs Monate zulassen, wenn sie die Anforderungen nach den Artikeln 3 und 12
@@ -353,34 +432,53 @@ Bewilligung
 
 1 Silierungszusätze und Zusatzstoffe der Gruppen Zusatzstoffe zur Verhütung der
 
-Kokzidiose und der Histomoniasis, Mikroorganismen und deren Zubereitungen sowie Enzyme und deren Zubereitungen sind zum Inverkehrbringen zugelassen, wenn
-sie vom Bundesamt bewilligt sind und die entsprechenden Anforderungen erfüllen.
+Kokzidiose und der Histomoniasis, Mikroorganismen und deren Zubereitungen sowie Enzyme und deren Zubereitungen sind zugelassen, wenn sie vom Bundesamt
+bewilligt sind und die entsprechenden Anforderungen erfüllen.
 2 Die Bewilligung ist persönlich und unübertragbar.
-3 Das Bundesamt kann die Bewilligung befristen, mit Auflagen versehen und an Bedingungen knüpfen sowie besondere Kennzeichnungen vorschreiben.
+3 Das Bundesamt kann die Bewilligung befristen, mit Auflagen versehen und an Be-
+
+dingungen knüpfen sowie besondere Kennzeichnungen vorschreiben.
 4 Ist die Eignung eines bewilligungspflichtigen Zusatzstoffes oder Silierungszusatzes
+
 noch nicht definitiv abgeklärt und ist aus Gründen, die nicht dem Gesuchsteller anzulasten sind, ein lange andauerndes Bewilligungsverfahren zu erwarten, so kann
 das Bundesamt während maximal fünf Jahren eine provisorische Bewilligung erteilen, wenn das Produkt wenigstens geeignet erscheint und weder Mensch, Tier noch
 Umwelt gefährden kann.
-5 Zusatzstoffe und Silierungszusätze, die mit einer Bewilligung in Verkehr gebracht
-worden sind, brauchen auf den nachfolgenden Handelsstufen keine Bewilligung.
+5 Zusatzstoffe und Silierungszusätze, die mit einer Bewilligung eingeführt oder in
+
+Verkehr gebracht20 worden sind, brauchen auf den nachfolgenden Handelsstufen
+keine Bewilligung.
 6 Auch nach der Erteilung der Bewilligung sind neue Erkenntnisse über das Produkt
 
 dem Bundesamt laufend und unaufgefordert mitzuteilen.
-7 Die Bewilligung gilt nur so lange, als das Produkt die in der Bewilligung festgelegten Eigenschaften aufweist. Das Bundesamt kann Änderungen in Eigenschaften,
-welche die Bewilligungsvoraussetzungen nicht berühren, ohne neue Prüfung bewilligen.
+7 Die Bewilligung gilt nur so lange, als das Produkt die in der Bewilligung festge-
 
+legten Eigenschaften aufweist. Das Bundesamt kann Änderungen in Eigenschaften,
+welche die Bewilligungsvoraussetzungen nicht berühren, ohne neue Prüfung bewilligen.
 Art. 9
 
 Zweitbewilligung
 
-1 Wer einen bereits bewilligten Zusatzstoff oder Silierungszusatz in Verkehr bringen
+1 Wer einen bereits bewilligten Zusatzstoff oder Silierungszusatz einführen oder in
 
-will, ohne selbst Bewilligungsinhaberin oder Bewilligungsinhaber zu sein, muss ein
-Bewilligungsgesuch nach Artikel 17 einreichen.
-2 Das Bundesamt kann auf Angaben und Beweismittel des Zweitgesuchstellers verzichten und diejenigen des Inhabers der ersten Bewilligung zu Grunde legen, soweit
+Verkehr21 bringen will, ohne selbst Bewilligungsinhaberin oder Bewilligungsinhaber zu sein, muss ein Bewilligungsgesuch nach Artikel 17 einreichen.
+2 Das Bundesamt kann auf Angaben und Beweismittel des Zweitgesuchstellers ver-
+
+zichten und diejenigen des Inhabers der ersten Bewilligung zu Grunde legen, soweit
 der Zweitgesuchsteller nachweist:
 
-6
+20
+21
+
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+
+7
+
+916.307
+
+Landwirtschaft
 
 a.
 
@@ -393,11 +491,7 @@ dass seit der ersten Bewilligung zehn Jahre vergangen sind und es sich
 zweifelsfrei um das gleiche Produkt wie dasjenige des Erstgesuchstellers
 handelt.
 
-Futtermittel-Verordnung
-
 Art. 10
-
-916.307
 
 Publikation
 
@@ -407,14 +501,13 @@ Art. 11
 Zulassung von im Ausland bereits zugelassenen Zusatzstoffen,
 Silierungszusätzen und Diätfuttermitteln
 
-1 Ist ein Futtermittel bereits in einem anderen Land mit vergleichbaren Futtermittel-
+1 Ist ein Zusatzstoff, Silierungszusatz oder Diätfuttermittel bereits in einem anderen
 
-vorschriften zugelassen, so werden die Ergebnisse der dafür durchgeführten Prüfungen berücksichtigt, soweit neben den Gesuchsunterlagen nach Artikel 17 auch die
-Zulassungsbescheinigung dieses Landes und eine Kopie der Zulassungsunterlagen
-eingereicht werden.
-2 Das Bundesamt erlässt eine Liste jener Länder, deren Anforderungen an die Zulas-
+Land mit vergleichbaren Vorschriften zugelassen, so werden die Ergebnisse der
+dafür durchgeführten Prüfungen berücksichtigt, soweit neben den Gesuchsunterlagen nach Artikel 17 auch die Zulassungsbescheinigung dieses Landes und eine
+Kopie der Zulassungsunterlagen eingereicht werden.22
+2 Das Bundesamt erlässt eine Liste jener Länder, deren Anforderungen an die Zulassung als gleichwertig anerkannt werden.
 
-sung als gleichwertig anerkannt werden.
 Art. 12
 
 Anforderungen an die Produkte
@@ -450,51 +543,51 @@ f.
 
 Erhöhung der Zahl der nützlichen Mikroorganismen.
 
-3 Silierungszusätze dürfen keine Veränderungen aufweisen und insbesondere keine
+3–4 ... 23
+5 Das Departement regelt die weiteren Voraussetzungen für die Zulassung von Zusatzstoffen und Diätfuttermitteln.
 
-Fremdstoffe enthalten, welche die Qualität der tierischen Lebensmittel nachteilig beeinflussen.
-4 Silierungszusätze
+22
+23
 
-dürfen nicht muffig, ranzig, schimmlig oder von tierischen
-Schädlingen befallen sein, keine gesundheitsschädlichen Mikroorganismen enthalten
-und auch sonst nicht so verändert sein, dass sie die Gesundheit der Tiere beeinträchtigen.
+8
 
-5 Das Departement regelt die weiteren Voraussetzungen für die Zulassung von Zu-
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065).
 
-satzstoffen und Diätfuttermitteln.
-
-7
-
-916.307
+Futtermittel-Verordnung
 
 Art. 13
 
-Landwirtschaft
+916.307
 
 Inverkehrbringen
 
-1 Zusatzstoffe, Silierungszusätze und Diätfuttermittel dürfen erst angepriesen oder in
+1 Zusatzstoffe, Silierungszusätze und Diätfuttermittel dürfen erst angepriesen, ein-
 
-Verkehr gebracht werden, wenn sie endgültig oder provisorisch zugelassen sind.
-2 Zusatzstoffe, Silierungsmittel und Diätfuttermittel dürfen nur mit den in der Zulas-
+geführt oder in Verkehr gebracht werden, wenn sie endgültig oder provisorisch zugelassen sind.
+2 Zusatzstoffe,
 
-sung festgelegten Eigenschaften und für den vorgesehenen Verwendungszweck in
-Verkehr gebracht werden.
-3 Wer
+Silierungszusätze und Diätfuttermittel dürfen nur mit den in der
+Zulassung festgelegten Eigenschaften und nur für den vorgesehenen Verwendungszweck eingeführt oder in Verkehr gebracht werden.24
 
-nach Artikel 7 zugelassene Zusatzstoffe und Diätfuttermittel in Verkehr
-bringt, muss diese der Forschungsanstalt für Nutztiere, Posieux (Forschungsanstalt)
-anmelden. Das Departement regelt die Einzelheiten des Anmeldeverfahrens.
-4 Das Departement kann die Abgabe und die Verwendung von bestimmten Zusatzstoffen und Vormischungen einschränken.
+3 Wer nach Artikel 7 zugelassene Zusatzstoffe und Diätfuttermittel einführt oder in
+Verkehr25 bringt, muss diese der Forschungsanstalt für Nutztiere, Posieux (Forschungsanstalt) anmelden. Das Departement regelt die Einzelheiten des Anmeldeverfahrens.
+4 Das Departement kann die Abgabe und die Verwendung von bestimmten Zusatz-
+
+stoffen und Vormischungen einschränken.
 
 3. Abschnitt: Mischfuttermittel und Vormischungen
 Art. 14
-1 Mischfuttermittel und Vormischungen sind zum Inverkehrbringen zugelassen,
-wenn sie ausschliesslich aus Stoffen bestehen, die in der Futtermittelliste nach Artikel 5, in der GVO-Futtermittelliste nach Artikel 6 oder in der Zusatzstoff- und
-Diätfuttermittelliste nach Artikel 7 enthalten sind oder nach Artikel 8 bewilligt worden sind.
+1 Mischfuttermittel und Vormischungen sind zur Einfuhr oder zum Inverkehrbringen
+
+zugelassen26, wenn sie ausschliesslich aus Stoffen bestehen, die in der Futtermittelliste nach Artikel 5, in der GVO-Futtermittelliste nach Artikel 6 oder in der Zusatzstoff- und Diätfuttermittelliste nach Artikel 7 enthalten sind oder nach Artikel 8 bewilligt worden sind.
 2 Das Departement regelt die Gehaltsanforderungen, welche die Mischfuttermittel
+
 und die Vormischungen erfüllen müssen.
-3 Wer Mischfuttermittel und Vormischungen in Verkehr bringt, muss diese der Forschungsanstalt anmelden. Das Departement regelt die Einzelheiten des Anmeldeverfahrens.
+3 Wer Vormischungen einführt oder in Verkehr bringt, muss diese der Forschungs-
+
+anstalt anmelden. Das Departement regelt das Anmeldeverfahren.27
 
 4. Abschnitt: Zulassungsverfahren
 Art. 15
@@ -504,6 +597,27 @@ Bewilligungsberechtigte
 1 Bewilligungen werden an Personen und Firmen mit Wohnsitz oder Geschäfts-
 
 niederlassung in der Schweiz erteilt.
+
+24
+25
+26
+27
+
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+
+9
+
+916.307
+
+Landwirtschaft
+
 2 An Personen und Firmen mit Wohnsitz oder Geschäftsniederlassung im Ausland
 
 kann eine Bewilligung erteilt werden, wenn diese Möglichkeit in einem Staatsvertrag vorgesehen ist.
@@ -513,24 +627,17 @@ Gesuche um Zulassung eines Futtermittels
 
 Gesuche um Aufnahme eines Futtermittels in eine Liste können von Personen und
 Firmen mit Wohnsitz oder Geschäftsniederlassung in der Schweiz gestellt werden.
-
-8
-
-Futtermittel-Verordnung
-
 Art. 17
-
-916.307
 
 Zulassungsverfahren
 
 1 Die vollständigen Gesuchsunterlagen sind der Forschungsanstalt einzureichen.
 2 Die Forschungsanstalt unterbreitet das Zulassungsgesuch weiteren Bundesstellen
-
-und dem Schweizerischen Heilmittelinstitut zur Stellungnahme, wenn deren Aufgabenbereich berührt ist.9
+und der Fachkommission des Instituts zur Stellungnahme, wenn deren Aufgabenbereich berührt ist.28
 3 Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder solche
+
 enthalten, dürfen nur zugelassen werden, wenn zusätzlich zu dieser Verordnung die
-Anforderungen der Freisetzungsverordnung vom 25. August 199910 erfüllt sind.11
+Anforderungen der Freisetzungsverordnung vom 25. August 199929 erfüllt sind.30
 4 Das Departement kann weitere Einzelheiten des Zulassungsverfahrens regeln, insbesondere die Anforderungen an die Gesuchsunterlagen.
 
 Art. 18
@@ -540,6 +647,13 @@ Gesuchsunterlagen
 1 Wo keine speziellen Anforderungen gestellt werden, müssen die Gesuchsunterla-
 
 gen mindestens folgende Angaben enthalten:
+
+28
+29
+30
+
+10
+
 a.
 
 Name und Adresse des Gesuchstellers;
@@ -562,37 +676,26 @@ e.
 den Nachweis, dass das Futtermittel bei vorschriftsgemässem Gebrauch keine wesentlichen nachteiligen Nebenwirkungen hat und weder Mensch, Tier
 noch Umwelt gefährden kann.
 
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+SR 814.911
+Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.911).
+
+Futtermittel-Verordnung
+
+916.307
+
 2 Für Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder sol-
 
 che enthalten, müssen die Gesuchsunterlagen zusätzlich zu den Anforderungen dieser Verordnung diejenigen nach Artikel 14 der Freisetzungsverordnung vom
-25. August 199912 erfüllen.13
+25. August 199931 erfüllen.32
 3 Der Gesuchsteller hat Beweismittel, wie wissenschaftliche Publikationen, Versuchsprotokolle, Gutachten, amtliche Veröffentlichungen im Gesuch zu nennen oder
 diesem beizulegen; diese Angaben sind bei Gesuchen für Diätfuttermittel nicht erforderlich.
 4 Genügt das Gesuch den Anforderungen nicht, so räumt die Forschungsanstalt dem
 
 Gesuchsteller eine Frist zur Ergänzung ein. Werden die erforderlichen Angaben innert dieser Frist nicht geliefert, so wird auf das Gesuch nicht eingetreten.
-9
-10
-11
-12
-13
-
-Fassung gemäss Ziff. II 14 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
-
-9
-
-916.307
-
 Art. 19
-
-Landwirtschaft
 
 Prüfung des Gesuches
 
@@ -619,60 +722,171 @@ Erhebungen ohne Verschulden der Forschungsanstalt oder eines Dritten entstehen k
 
 termittel von Amtes wegen.
 
-3. Kapitel: Produktion von Futtermitteln
+3. Kapitel:33
+Meldung, Zulassung und Registrierung von Produzenten
+und Inverkehrbringern
 Art. 20
 
-Zulassungspflichtige Herstellungsbetriebe
+Selbstkontrolle
 
-1 Wer eines der folgenden Futtermittel herstellen will, bedarf dazu einer Zulassung:
+Wer Futtermittel produziert, einführt oder in Verkehr bringt, muss in Rahmen seiner
+Tätigkeit geeignete Massnahmen ergreifen, damit die Futtermittel den gesetzlichen
+Anforderungen entsprechen und eine einwandfreie Qualität erreicht wird, die nicht
+31
+32
+33
 
-a.
+SR 814.911
+Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
+in Kraft seit 1. Nov. 1999 (SR 814.911).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
 
-Zusatzstoffe zur Verhütung der Kokzidiose und der Histomoniasis, Carotinoide und Xanthophylle, Vitamine, Provitamine und ähnlich wirkende
-Stoffe, Spurenelemente, Mikroorganismen, Enzyme, Antioxidantien, andere
-Zusatzstoffe mit einem Maximalgehalt oder anderen Einschränkungen, Proteinprodukte aus Mikroorganismen, Aminosäuren, ihre Salze und analoge
-Produkte;
-
-b.
-
-Vormischungen mit Zusatzstoffen nach Buchstabe a oder mit Proteinprodukten aus Mikroorganismen oder mit Aminosäuren, ihren Salzen und analogen Produkten;
-
-c.
-
-Mischfuttermittel unter Verwendung von Vormischungen nach Buchstabe b
-sowie Carotinoiden und Xanthophyllen, Mikroorganismen, Enzymen, Antioxidantien, anderen Zusatzstoffen mit einem Maximalgehalt oder anderen
-Einschränkungen, Proteinprodukten aus Mikroorganismen, Aminosäuren,
-ihren Salzen und analogen Produkten.
-
-2 Einer
-
-Zulassung bedürfen auch Lohnmischer sowie Betreiber von fahrbaren
-Mischanlagen.
-3 Wer Zusatzstoffe und Vormischungen in der Schweiz in Verkehr bringen will, die
-nicht in der Schweiz hergestellt werden, hat eine Bestätigung des Herstellers vorzulegen, wonach im Herstellerland Anforderungen an die Betriebe gestellt werden, die
-den in diesem Kapitel genannten Anforderungen gleichwertig sind.
-
-10
-
-Futtermittel-Verordnung
+11
 
 916.307
 
-4 Das Departement regelt das Zulassungsverfahren.
+Landwirtschaft
 
+durch ungeeignete, hygienische Bedingungen oder Verpackungen beeinträchtigt
+wird. Die amtliche Kontrolle entbindet nicht von der Pflicht zur Selbstkontrolle.
+Art. 20a
+
+Meldepflicht
+
+1 Wer in der Schweiz Futtermittel produzieren oder in Verkehr bringen will, muss
+
+bei der Forschungsanstalt gemeldet sein.
+2 Von der Meldepflicht ausgenommen sind Produzenten, welche Futtermittel für den
+
+eigenen Tierbestand herstellen, sofern nur für den Endverbraucher vorgesehene Produkte verwendet werden, sowie Inverkehrbringer von auf dem eigenen Landwirtschaftsbetrieb produzierten Einzelfuttermitteln und Ausgangsprodukten. Das Departement bestimmt, welche Produkte an Endverbraucher abgegeben werden dürfen.
+Art. 20b
+
+Buchführungspflicht
+
+1 Der meldepflichtige Produzent muss über folgende Angaben Buch führen:
+
+a.
+
+Name und Adresse des Lieferanten jeder für die Herstellung verwendeten
+Komponente;
+
+b.
+
+Zusammensetzung und Produktionsdatum jeder Partie;
+
+c.
+
+Name und Adresse der Abnehmer jeder Partie.
+
+2 Wer als meldepflichtige Person Futtermittel für Nutztiere einführt oder in Verkehr
+
+bringt, muss über den Namen und die Adresse des Lieferanten und jedes Abnehmers
+einer Partie Buch führen.
+3 Die Angaben nach den Absätzen 1 und 2 sind während mindestens zwei Jahren
+
+aufzubewahren und der Forschungsanstalt auf Verlangen abzugeben.
 Art. 21
 
-Anforderungen an die Hersteller
+Zulassung und Registrierung
 
-1 Die Zulassung wird erteilt, wenn der Hersteller über sachkundiges Personal sowie
+1 Wer eines der folgenden Futtermittel produzieren will, bedarf dazu einer Zulas-
 
-über Bauten und Einrichtungen verfügt, die eine zufriedenstellende Qualität auf allen Stufen der Produktion sicherstellen.
-2 Das Departement legt die spezifischen Anforderungen an die Herstellungsbetriebe
+sung:
 
-fest.
-3 Die Hersteller nach Artikel 20 Absatz 1 sind buchführungspflichtig. Das Departe-
+12
 
-ment erlässt die näheren Ausführungsbestimmungen.
+a.
+
+Zusatzstoffe:
+– Kokzidiostatika und Histomonostatika
+– Vitamine, Provitamine und ähnlich wirkende Stoffe, die chemisch eindeutig beschrieben sind
+– Spurenelemente
+– Enzyme
+– Mikroorganismen
+– Carotinoide und Xanthophylle
+– Antioxydantien und andere Zusatzstoffe mit festgelegtem Höchstgehalt
+oder anderen Einschränkungen;
+
+b.
+
+Bestimmte Produkte für die Tierernährung:
+– Proteinprodukte aus Mikroorganismen
+– andere nichtproteinhaltige Stickstoffverbindungen
+
+Futtermittel-Verordnung
+
+–
+–
+
+916.307
+
+Aminosäuren und ihre Salze
+Hydroxyanaloge von Aminosäuren;
+
+c.
+
+Vormischungen mit folgenden Zusatzstoffen:
+– Kokzidiostatika und Histomonostatika
+– Vitamine A und D
+– die Spurenelemente Kupfer und Selen;
+
+d.
+
+Mischfuttermittel mit Vormischungen, die folgende Zusatzstoffe enthalten:
+– Kokzidiostatika und Histomonostatika;
+
+e.
+
+Ausgangsprodukte, welche die Höchstgehalte an unerwünschten Stoffen
+oder Produkten überschreiten und zur Entgiftung vorgesehen sind.
+
+2 Wer eines der folgenden Futtermittel (auch Eigenbedarf) produzieren will, bedarf
+
+dazu einer Registrierung:
+a.
+
+Zusatzstoffe:
+alle Zusatzstoffe mit festgelegtem Höchstgehalt oder anderen Einschränkungen, die unter Absatz 1 nicht erwähnt sind;
+
+b.
+
+Vormischungen mit folgenden Zusatzstoffen:
+– Enzyme
+– Mikroorganismen
+– alle Vitamine, Provitamine und ähnlich wirkende Stoffe, die chemisch
+eindeutig beschrieben sind, ausser die Vitamine A und D
+– alle Spurenelemente ausser Kupfer und Selen;
+– Carotinoide und Xanthophylle
+– Antioxydantien und andere Zusatzstoffe mit festgelegtem Höchstgehalt;
+
+c.
+
+Mischfuttermittel mit Vormischungen, die folgende Zusatzstoffe enthalten:
+– Vitamine, Provitamine und ähnlich wirkende Stoffe, die chemisch eindeutig beschrieben sind
+– Spurenelemente
+– Enzyme
+– Mikroorganismen
+– Carotinoide und Xanthophylle
+– Antioxydantien und andere Zusatzstoffe mit festgelegtem Höchstgehalt.
+
+3 Das Departement regelt die Anforderungen an die Produzenten für die Zulassung
+
+und Registrierung.
+4 Dem Produzenten wird bei der Zulassung beziehungsweise der Registrierung eine
+
+Zulassungs- beziehungsweise eine Registrierungsnummer erteilt.
+Art. 21a
+
+Einfuhren
+
+Wer Futtermittel nach Artikel 21 in der Schweiz in Verkehr bringen will, die nicht
+in der Schweiz hergestellt werden, hat zu belegen, dass an die Produzenten im Produktionsland gleichwertige Anforderungen wie in der Schweiz gestellt werden.
+13
+
+916.307
+
+Landwirtschaft
 
 4. Kapitel: Bezeichnungen, Kennzeichnung
 Art. 22
@@ -684,13 +898,10 @@ Allgemeine Kennzeichnungsvorschriften
 gen oder unvollständigen Angaben gemacht oder Tatsachen verschwiegen werden,
 so dass der Käufer über die Natur, die Art der Zusammensetzung oder die Verwendbarkeit eines Futtermittels getäuscht werden kann.
 2 Auf allen Verpackungen oder daran angebrachten Etiketten, bei Loselieferungen
-
 auf den Begleitpapieren zur Lieferung oder bei Ausgangsprodukten und Einzelfuttermitteln auf der Rechnung, müssen mindestens folgende Angaben gemacht werden:
-a.
 
-Kategorie des Futtermittels nach Artikel 4 Absatz 1; diese Angabe ist bei
+a.34 Bezeichnung des Futtermittels nach Artikel 2 Absatz 1; diese Angabe ist bei
 Zusatzstoffen und Ausgangsprodukten nicht erforderlich;
-
 b.
 
 Name und Adresse der für das Inverkehrbringen verantwortlichen Firma;
@@ -720,13 +931,6 @@ und Einzelfuttermittel, Zusatzstoffe, Silierungszusätze und
 Diätfuttermittel müssen als gentechnisch verändert gekennzeichnet werden, wenn sie
 mehr als 3 Prozent gentechnisch veränderte Organismen enthalten oder zu mehr als
 3 Prozent aus gentechnisch veränderten Organismen hergestellt sind.
-
-11
-
-916.307
-
-Landwirtschaft
-
 2 Mischfuttermittel müssen als gentechnisch verändert gekennzeichnet werden, wenn
 
 sie mehr als 2 Prozent gentechnisch veränderte Organismen enthalten oder zu mehr
@@ -735,6 +939,11 @@ als 2 Prozent aus gentechnisch veränderten Organismen hergestellt sind.
 4 Für die Kennzeichnung von gentechnisch veränderten Futtermitteln muss eine der
 
 folgenden Bezeichnungen verwendet werden:
+
+34
+
+14
+
 a.
 
 «aus gentechnisch verändertem X»; oder
@@ -747,6 +956,13 @@ c.
 
 «X (GVO)».
 
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+
+Futtermittel-Verordnung
+
+916.307
+
 5. Kapitel: Vollzug
 Art. 24
 
@@ -756,24 +972,33 @@ Kompetenzen des Departementes
 
 zugesicherten Nährstoffgehalt (Toleranzen) fest.
 2 Es kann Probenahme- und Analysevorschriften erlassen.
-3 Es kann Höchstgehalte an unerwünschten Stoffen in Futtermitteln erlassen.
+3 Es kann Höchstgehalte und Aktionsgrenzwerte unterhalb der Höchstgehalte für
 
-Art. 25
+unerwünschte Stoffe in Futtermitteln erlassen und festlegen, in welchen Fahrzeugen
+und Behältern Futtermittel nicht transportiert werden dürfen.35
+Art. 2536
 
 Kompetenzen des Bundesamtes
 
 1 Soweit nicht anders geregelt, vollzieht das Bundesamt diese Verordnung und die
 
-hierauf erlassenen Vorschriften; es bewilligt insbesondere die Futtermittel, kontrolliert die Erfüllung der Meldepflicht, die Produktion und den Verkehr mit Futtermitteln.
-2 Das Bundesamt kann Proben nehmen oder einfordern und sie untersuchen oder
-untersuchen lassen.
+hierauf erlassenen Vorschriften; es bewilligt insbesondere die Futtermittel und kontrolliert die Futtermittel, die Produktionsbetriebe und den Verkehr mit Futtermitteln.
+2 Es kann Proben nehmen oder einfordern und sie untersuchen oder untersuchen las-
+
+sen.
 3 Für die Proben ist der handelsübliche Preis zu zahlen, sofern dies verlangt wird.
 
-Keine Entschädigung erhalten Firmen oder Personen, welche die kontrollierten Futtermittel gewinnen, herstellen, importieren, neu verpacken oder umarbeiten.
+Keine Entschädigung erhalten Firmen oder Personen, welche die kontrollierten Futtermittel gewinnen, herstellen, importieren, neu verpacken, verarbeiten oder konfektionieren.
 4 Das Bundesamt ist ermächtigt, jährlich pro Produkt eine Probe oder, soweit das
 Verhalten einer Firma oder Person dazu Anlass gibt, mehrere Proben auf Kosten der
-Firma oder Person, welche die Futtermittel gewinnt, herstellt, importiert, neu verpackt oder umarbeitet, zu untersuchen oder untersuchen zu lassen.
+Firma oder Person, welche die Futtermittel gewinnt, herstellt, importiert, neu verpackt, verarbeitet oder konfektioniert, zu untersuchen oder untersuchen zu lassen.
+5 Das Bundesamt publiziert jährlich eine Liste aller zugelassenen und registrierten
+Produzenten.
+6 Das
 
+Bundesamt kann nach Anhörung der mitinteressierten Ämter provisorisch
+Höchstgehalte an unerwünschten Stoffen in Futtermitteln festlegen. Anschliessend
+wird der Antrag zur Anpassung des Anhanges 10 dem Departement unterbreitet.
 Art. 26
 
 Zusammenarbeit der Behörden
@@ -784,65 +1009,93 @@ gezogen werden.
 2 Bei Zulassungsverfahren von Futtermitteln, die aus gentechnisch veränderten Or-
 
 ganismen bestehen oder solche enthalten, leitet und koordiniert das Bundesamt das
-Verfahren unter Beizug des BUWAL und des Bundesamtes für Gesundheit (BAG).
-12
+Verfahren unter Beizug des Bundesamtes für Umwelt, Wald und Landschaft
+(BUWAL) und des Bundesamtes für Gesundheit (BAG).
+35
+36
 
-Futtermittel-Verordnung
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
 
-Art. 27
+15
 
 916.307
 
-Anhörung des Schweizerischen Heilmittelinstituts14
+Landwirtschaft
 
-Auf dem Gebiet der Zusatzstoffe nach Artikel 4 Absatz 1 Buchstabe d, insbesondere
-Kokzidiostatika, Histomonostatika und Probiotika, ist das Schweizerische Heilmittelinstitut als beratendes Organ anzuhören:15
+Anhörung des Schweizerischen Heilmittelinstituts37
+
+Art. 27
+
+Auf dem Gebiet der Zusatzstoffe nach Artikel 2 Absatz 1 Buchstabe d, insbesondere
+Kokzidiostatika, Histomonostatika und Probiotika, ist das Institut als beratendes
+Organ anzuhören:38
 a.
 
 in grundsätzlichen Fragen bezüglich Voraussetzungen zur Erteilung und
 zum Entzug der Bewilligung, sofern das Bundesamt entscheiden muss;
 
 b. in Fragen der Abgrenzung solcher Zusatzstoffe von Tierarzneimitteln.
-Art. 28
+Art. 2839
 
 Umsatzstatistik
 
 Auf Ersuchen des Bundesamtes sind die Firmen und Personen, welche Futtermittel
-herstellen und/oder in Verkehr bringen, verpflichtet, Angaben über ihre Umsätze zu
-machen.
+produzieren und/oder in Verkehr bringen oder einführen, verpflichtet, Angaben über
+ihre in Verkehr gebrachte Mengen zu machen.
 
 6. Kapitel: Schlussbestimmungen
 Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Futtermittel-Verordnung vom 26. Januar 199416 wird aufgehoben.
-Art. 30
-
-Übergangsbestimmung
-
-Futtermittel können noch bis zum 31. Dezember 1999 nach bisherigem Recht in
-Verkehr gebracht werden.
+Die Futtermittel-Verordnung vom 26. Januar 199440 wird aufgehoben.
+Art. 3041
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-14
-15
+Schlussbestimmungen zur Änderung vom 16. Oktober 200242
+1 Futtermittel können noch bis zum 31. Dezember 2003 nach bisherigem Recht her-
+
+gestellt und in Verkehr gebracht werden.
+2 Wer nach Artikel 20 bisherigen Rechts nicht zugelassen ist und neu nach dem
+
+Artikel 21 einer Zulassung oder Registrierung bedarf, hat die entsprechenden Unterlagen spätestens am 30. Juni 2003 bei der Forschungsanstalt einzureichen.
+
+37
+38
+39
+40
+41
+42
+
 16
 
 Fassung gemäss Ziff. II 14 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
-Fassung gemäss Ziff. II 14 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4065).
 [AS 1994 708, 1999 303 Ziff. I 18]
+Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065).
+AS 2002 4065
 
-13
+Futtermittel-Verordnung
 
 916.307
 
-14
+3 Futtermittel, die bis zum Ablauf der Übergangsfrist nach bisherigem Recht hergestellt worden sind, können noch bis zum Ablauf des Mindesthaltbarkeitsdatums eingeführt oder in Verkehr gebracht werden.
+
+17
+
+916.307
+
+18
 
 Landwirtschaft
