@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG)"
 short: "MVG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ Bundesgesetz
 833.1
 
 (MVG)
-vom 19. Juni 1992 (Stand am 5. November 2002)
+vom 19. Juni 1992 (Stand am 4. November 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 18 Absatz 2, 20, 22bis Absatz 1 und 34bis
-der Bundesverfassung1,2
-nach Einsicht in die Botschaft des Bundesrates vom 27. Juni 19903,
+gestützt auf die Artikel 18 Absatz 2, 20, 22bis Absatz 61 und 34bis der
+Bundesverfassung2,3
+nach Einsicht in die Botschaft des Bundesrates vom 27. Juni 19904,
 beschliesst:
 
-1. Kapitel:4 Anwendbarkeit des ATSG
+1. Kapitel:5 Anwendbarkeit des ATSG
 Art. 1
-1 Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20005 über den Allgemei-
+1 Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20006 über den Allgemei-
 
 nen Teil des Sozialversicherungsrechts (ATSG) sind auf die Militärversicherung
 anwendbar, soweit das vorliegende Gesetz nicht ausdrücklich eine Abweichung vom
@@ -37,18 +37,19 @@ Anwendung.
 
 AS 1993 3043
 1
-[BS 1 3; AS 1959 912]. Den genannten Bestimmungen entsprechen heute die Art. 59
-Abs. 5, 60 Abs. 1 und 2, 61 Abs. 5, 68 Abs. 3 und 117 der BV vom 18. April 1999
-(SR 101).
+Berichtigt von der Redaktionskommission der BVers [Art. 58 Abs. 1 ParG - SR 171.10].
 2
-Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2765; BBl 2000 255).
+[BS 1 3; AS 1959 912]. Diesen Bestimmungen entsprechen die Art. 59 Abs. 5, 60 Abs. 1
+und 2, 61 Abs. 5, 68 Abs. 3 und 117 der BV vom 18. April 1999 (SR 101).
 3
-BBl 1990 III 201
+Fassung gemäss Anhang Ziff. 6 des BG vom 21. März 2003 2003 (4. IV-Revision), in
+Kraft seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 4
-Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+BBl 1990 III 201
 5
+Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+6
 SR 830.1
 
 1
@@ -57,13 +58,13 @@ SR 830.1
 
 Militärversicherung
 
-1. Kapitel a:6 Voraussetzungen der Bundeshaftung
+1. Kapitel a:7 Voraussetzungen der Bundeshaftung
 1. Abschnitt: Geltungsbereich
-Art. 1a7
+Art. 1a8
 
 Versicherte Personen
 
-1 Bei der Militärversicherung ist versichert:8
+1 Bei der Militärversicherung ist versichert:9
 
 a.
 
@@ -83,8 +84,7 @@ wer im Bundesdienst steht als:
 
 c.
 
-wer als Bundesbediensteter zu einer Truppe oder Zivilschutzorganisation
-abkommandiert ist und deren Risiken teilt;
+wer als Bundesbediensteter zu einer Truppe oder Zivilschutzorganisation abkommandiert ist und deren Risiken teilt;
 
 d.
 
@@ -95,13 +95,13 @@ wer zufolge eines Aufgebots teilnimmt an:
 4. Inspektionen oder Schatzungen von Tieren oder Sachen, die durch die
 Requisition für Armee oder Zivilschutz erfasst werden;
 
-e.9 wer als Stellungspflichtiger der Armee auf Einladung der zuständigen Stelle
+e.10 wer als Stellungspflichtiger der Armee auf Einladung der zuständigen Stelle
 an der Einschreibung und Information zur Aushebung teilnimmt;
 
-6
 7
 8
 9
+10
 
 2
 
@@ -134,11 +134,11 @@ Bundesgesetz
 6.
 
 vom Bund durchgeführten Kursen und Übungen für Gesamtverteidigung als Lehr- oder als Hilfspersonal,
-...10;
+...11;
 
 h.
 
-wer beim Einsatz einer Zivilschutzorganisation im Sinne des Zivilschutzgesetzes vom 6. Oktober 199511 Hilfe leistet;
+wer beim Einsatz einer Zivilschutzorganisation im Sinne des Zivilschutzgesetzes vom 23. März 196212 Hilfe leistet;
 
 i.
 
@@ -159,38 +159,41 @@ an der Vorbereitung solcher Aktionen teilnimmt und dafür in einem öffentlich-r
 
 m. wer als Angehöriger des Schweizerischen Katastrophenhilfekorps an Aktionen des Bundes oder an der Vorbereitung solcher Aktionen teilnimmt und
 dafür in einem öffentlich-rechtlichen Dienstverhältnis zum Bund steht;
-n.12 wer Zivildienst leistet;
-o.13 wer zufolge eines Aufgebots an einer Informationsveranstaltung des Zivildienstes, an persönlichen Vorsprachen in möglichen Einsatzbetrieben und an
+n.13 wer Zivildienst leistet;
+o.14 wer zufolge eines Aufgebots an einer Informationsveranstaltung des Zivildienstes, an persönlichen Vorsprachen in möglichen Einsatzbetrieben und an
 der für die Einsätze erforderlichen Einführung teilnimmt;
-p.14 wer zufolge eines Aufgebots oder einer Einladung an sanitarischen Untersuchungen des Zivildienstes, des Schweizerischen Katastrophenhilfekorps
+p.15 wer zufolge eines Aufgebots oder einer Einladung an sanitarischen Untersuchungen des Zivildienstes, des Schweizerischen Katastrophenhilfekorps
 oder der friedenserhaltenden Aktionen und Guten Dienste des Bundes teilnimmt.
-2 Der Bundesrat kann durch Verordnung den Kreis der versicherten Personen und
+2 Der Bundesrat kann durch Verordnung den Kreis der versicherten Personen und die
 
-die Voraussetzungen für den Versicherungsschutz näher umschreiben.
+Voraussetzungen für den Versicherungsschutz näher umschreiben.
 Art. 2
 
 Freiwillige Versicherung
 
 1 Personen nach Artikel 1a Absatz 1 Buchstabe b können sich nach ihrer Pensionie-
 
-rung für Gesundheitsschädigungen bei der Militärversicherung freiwillig versichern.15 Wer von dieser Möglichkeit Gebrauch machen will, muss sich unmittelbar
-im Anschluss an den Austritt aus dem Bundesdienst freiwillig versichern. Ein Aus10
+rung für Gesundheitsschädigungen bei der Militärversicherung freiwillig versichern.16 Wer von dieser Möglichkeit Gebrauch machen will, muss sich unmittelbar
 11
 12
+
 13
 14
 15
+16
 
 Aufgehoben durch Ziff. II des BG vom 17. Dez. 1993 (AS 1994 1390; BBl 1993 II 591).
-SR 520.1
+SR 520.1. [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310
+Ziff. III, 1971 751 1465 Schl- und UeB zum X. Tit. Art. 6, 1978 50 570, 1985 1649, 1990
+1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22. AS 1994 2626 Art. 71]
 Eingefügt durch Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
 Eingefügt durch Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
 Eingefügt durch Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 3
 
@@ -198,10 +201,12 @@ des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 Militärversicherung
 
-tritt aus der freiwilligen Versicherung ist jederzeit möglich; ein Wiedereintritt ist
+im Anschluss an den Austritt aus dem Bundesdienst freiwillig versichern. Ein
+Austritt aus der freiwilligen Versicherung ist jederzeit möglich; ein Wiedereintritt ist
 ausgeschlossen.
 2 Freiwillig Versicherte haben Anspruch auf Leistungen nach den Artikeln 16 und
-19–21.16
+
+19–21.17
 3 Die übrigen Bestimmungen dieses Gesetzes gelten sinngemäss für die freiwillige
 
 Versicherung.
@@ -215,12 +220,11 @@ Dauer des Versicherungsverhältnisses
 
 1 Die Versicherung erstreckt sich auf die ganze Dauer der in den Artikeln 1a und 2
 
-erwähnten Verhältnisse und Tätigkeiten.17
-2 Die
+erwähnten Verhältnisse und Tätigkeiten.18
+2 Die Versicherung ruht während der Zeit, in welcher der Versicherte einer Erwerbs-
 
-Versicherung ruht während der Zeit, in welcher der Versicherte einer
-Erwerbstätigkeit nachgeht und nach Artikel 1a des Bundesgesetzes vom 20. März
-198118 über die Unfallversicherung obligatorisch versichert ist.19
+tätigkeit nachgeht und nach Artikel 1a des Bundesgesetzes vom 20. März 198119
+über die Unfallversicherung obligatorisch versichert ist.20
 3 Die Versicherung schliesst den Hin- und Rückweg ein, sofern er innert angemesse-
 
 ner Frist vor Beginn oder nach Schluss des Dienstes zurückgelegt wird.
@@ -230,29 +234,34 @@ Gegenstand der Militärversicherung
 
 1 Die Militärversicherung haftet nach den Bestimmungen dieses Gesetzes für alle
 
-Schädigungen der körperlichen oder der geistigen Gesundheit des Versicherten und
-für die unmittelbaren wirtschaftlichen Folgen solcher Schädigungen. Unter besondern Voraussetzungen haftet sie auch für Sachschäden (Art. 57).
+Schädigungen der körperlichen, geistigen oder psychischen Gesundheit des Versicherten und für die unmittelbaren wirtschaftlichen Folgen solcher Schädigungen.21
+Unter besondern Voraussetzungen haftet sie auch für Sachschäden (Art. 57).
 2 Die Militärversicherung haftet ferner für Gesundheitsschädigungen aus vorbeugen-
 
-den medizinischen Massnahmen (Art. 63 Abs. 3).20
-3 Haftet die Militärversicherung ganz oder teilweise für die Schädigung eines paarigen Organs, so haftet sie im gleichen Umfang bei späterer Behandlungsbedürftigkeit
+den medizinischen Massnahmen (Art. 63 Abs. 3).22
+3 Haftet die Militärversicherung ganz oder teilweise für die Schädigung eines paari-
+
+gen Organs, so haftet sie im gleichen Umfang bei späterer Behandlungsbedürftigkeit
 oder Schädigung des zweiten Organs für den ganzen Schaden.
 
-16
 17
 18
 19
 20
+21
+22
 
 4
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 832.20
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 6 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
 
@@ -296,9 +305,8 @@ Feststellung der Gesundheitsschädigung bei der Eintrittsmusterung
 
 Wird anlässlich der Eintrittsmusterung eine vordienstliche Gesundheitsschädigung
 festgestellt, wird der Versicherte trotzdem im Dienst behalten und tritt eine Verschlimmerung der Gesundheitsschädigung ein, so übernimmt die Militärversicherung
-ab Dienstentlassung während eines Jahres die volle Haftung für die gemeldete
-Gesundheitsschädigung. Nachher richtet sich die Haftung der Militärversicherung
-nach den Bestimmungen über die während des Dienstes festgestellte Gesundheitsschädigung (Art. 5).
+ab Dienstentlassung während eines Jahres die volle Haftung für die gemeldete Gesundheitsschädigung. Nachher richtet sich die Haftung der Militärversicherung nach
+den Bestimmungen über die während des Dienstes festgestellte Gesundheitsschädigung (Art. 5).
 
 2. Kapitel: Versicherungsleistungen
 1. Abschnitt: Allgemeine Bestimmungen
@@ -314,7 +322,6 @@ der Heilbehandlung (Art. 16);
 b.
 
 der Übernahme von Reise- und Bergungskosten (Art. 19);
-
 5
 
 833.1
@@ -391,10 +398,7 @@ u.
 
 der Verhütung von Gesundheitsschäden (Art. 62);
 
-v.21
-
-den medizinischen Untersuchungen und vorbeugenden medizinischen Massnahmen (Art. 63).
-
+v.23 den medizinischen Untersuchungen und vorbeugenden medizinischen Massnahmen (Art. 63).
 Art. 9
 
 Beginn der Leistungspflicht
@@ -403,24 +407,24 @@ Beginn der Leistungspflicht
 
 Gesundheitsschädigung oder der wirtschaftlichen Schädigung an zu gewähren, auch
 wenn die Anmeldung erst später erfolgt.
-2 In Abweichung von Artikel 26 Absatz 2 ATSG22 ist ein Zins nur bei einem trölerischen oder widerrechtlichen Verhalten der Militärversicherung zu leisten.23
+2 In Abweichung von Artikel 26 Absatz 2 ATSG24 ist ein Zins nur bei einem trölerischen oder widerrechtlichen Verhalten der Militärversicherung zu leisten.25
 3 Der Bundesrat erlässt Bestimmungen für besondere Fälle, namentlich für die zeit-
 
 liche Abgrenzung der Leistungen der Militärversicherung von jenen der Truppe, des
-Zivilschutzes, des Zivildienstes und von solchen des Erwerbsersatzes.24
+Zivilschutzes, des Zivildienstes und von solchen des Erwerbsersatzes.26
 
-21
-22
 23
 24
+25
+26
 
 6
 
 Fassung gemäss Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Fassung gemäss Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
 
@@ -441,32 +445,32 @@ ihnen dieser Aufwand im Rahmen der geschuldeten Leistungen zu ersetzen.
 vor der Übernahme des Falles Unterhaltsbeiträge oder andere Unterstützungen
 zukommen lassen, für welche die Militärversicherung aufkommen muss, so hat diese
 ihnen den Aufwand im Rahmen der geschuldeten Leistungen in Abweichung von
-Artikel 22 Absatz 2 ATSG25 ganz oder teilweise zu ersetzen.26
+Artikel 22 Absatz 2 ATSG27 ganz oder teilweise zu ersetzen.28
 3 Die Ansprüche des Versicherten gegenüber der Militärversicherung erlöschen in
 
 diesen Fällen im Ausmass der Leistungen, die von Dritten erbracht worden sind.
 Art. 11
 
-Verrechnung27
+Verrechnung29
 
-1 ...28
-2 Forderungen aufgrund dieses Gesetzes können mit laufenden Leistungen verrechnet werden. Das im Betreibungsrecht festgesetzte Existenzminimum bleibt gewährleistet.
+1 ...30
+2 Forderungen aufgrund dieses Gesetzes können mit laufenden Leistungen verrech-
+
+net werden. Das im Betreibungsrecht festgesetzte Existenzminimum bleibt gewährleistet.
 3 Rückforderungen
 
 von Taggeldern und Renten der AHV, der IV, der Unfallversicherung, der Arbeitslosenversicherung, der Krankenversicherung und von
-Ergänzungsleistungen zur AHV/IV können mit fälligen Leistungen verrechnet werden.29
+Ergänzungsleistungen zur AHV/IV können mit fälligen Leistungen verrechnet werden.31
+
 Art. 12
 
 Sicherung der Leistungen
 
-1 ...30
-2 Die Militärversicherung kann in Abweichung von Artikel 20 Absatz 1 ATSG31
+1 ...32
+2 Die Militärversicherung kann in Abweichung von Artikel 20 Absatz 1 ATSG33
 auch ohne Fürsorgeabhängigkeit Massnahmen treffen, damit ihre Geldleistungen in
-erster Linie für den Unterhalt des Versicherten oder der Personen, für die er zu sorgen hat, verwendet werden.32
-3 ...33
-
-25
-26
+erster Linie für den Unterhalt des Versicherten oder der Personen, für die er zu sorgen hat, verwendet werden.34
+3 ...35
 27
 28
 29
@@ -474,21 +478,23 @@ erster Linie für den Unterhalt des Versicherten oder der Personen, für die er 
 31
 32
 33
+34
+35
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 
@@ -502,15 +508,15 @@ Militärversicherung
 
 den Kantonen und den Gemeinden nicht mit einer direkten Steuer vom Einkommen
 belegt werden.
-Art. 1334
+Art. 1336
 
-Geldleistungen bei Freiheitsentzug (Art. 21 Abs. 5 ATSG35)
+Geldleistungen bei Freiheitsentzug (Art. 21 Abs. 5 ATSG37)
 
 Hat der Versicherte Angehörige, denen im Falle seines Todes ein Rentenanspruch
 zustehen würde, so sind ihnen Taggeld oder Invalidenrente während des Straf- und
 Massnahmevollzugs ganz oder teilweise auszurichten, sofern sie ohne diese Leistung
 in Not geraten würden.
-Art. 14–1536
+Art. 14–1538
 
 2. Abschnitt: Sachleistungen und Kostenvergütungen
 Art. 16
@@ -520,8 +526,9 @@ Heilbehandlung
 1 Der Versicherte hat Anspruch auf eine zweckmässige und wirtschaftliche Heil-
 
 behandlung, die geeignet ist, seinen Zustand oder seine Erwerbsfähigkeit zu verbessern oder vor weiterer Beeinträchtigung zu bewahren.
-2 Die Heilbehandlung umfasst namentlich die medizinische Untersuchung und
-Behandlung sowie die Pflege, die ambulant, zu Hause, teilstationär oder stationär
+2 Die Heilbehandlung umfasst namentlich die medizinische Untersuchung und Be-
+
+handlung sowie die Pflege, die ambulant, zu Hause, teilstationär oder stationär
 durchgeführt werden können, mit Einschluss der Analysen, der Arzneimittel und der
 weitern zur Therapie erforderlichen Mittel und Gegenstände. Untersuchung und
 Behandlung haben mit Mitteln und nach Methoden zu erfolgen, für die der Wirkungsnachweis erbracht ist.
@@ -541,16 +548,17 @@ Ambulante, stationäre und teilstationäre Behandlung
 
 die Heilanstalt frei wählen.
 2 Bei ambulanter Behandlung ist eine geeignete Medizinalperson beizuziehen, die
+
 am Aufenthaltsort des Versicherten oder in dessen Nähe praktiziert. Vorbehalten
 bleiben Notfälle.
-34
-35
 36
+37
+38
 
 8
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
@@ -569,29 +577,26 @@ Ausgenommen sind Notfälle.
 nächstgelegene geeignete Anstalt, eine andere als die allgemeine Abteilung oder eine
 nicht an seinem Aufenthaltsort oder in dessen Umgebung praktizierende Medizinalperson beansprucht, so hat er die daraus erwachsenden Mehrkosten aus Behandlung,
 Reiseaufwand und Verdiensteinbusse zu tragen. Ausgenommen sind Notfälle.
-5 Die Militärversicherung entscheidet über Kuraufenthalte und die Zuweisung in
+5 Die Militärversicherung entscheidet über Kuraufenthalte und die Zuweisung in eine
 
-eine Abklärungsstelle. Bei ihren Entscheiden berücksichtigt sie angemessen die
-Wünsche des Versicherten, seiner nächsten Angehörigen sowie die Vorschläge des
-behandelnden Arztes, Zahnarztes oder Chiropraktors.
+Abklärungsstelle. Bei ihren Entscheiden berücksichtigt sie angemessen die Wünsche
+des Versicherten, seiner nächsten Angehörigen sowie die Vorschläge des behandelnden Arztes, Zahnarztes oder Chiropraktors.
 Art. 18
 
 Behandlungspflicht
 
-1 ...37
-2 Zumutbar im Sinne von Artikel 21 Absatz 4 und Artikel 43 Absatz 2 ATSG38 ist
-
+1 ...39
+2 Zumutbar im Sinne von Artikel 21 Absatz 4 und Artikel 43 Absatz 2 ATSG40 ist
 eine medizinische Massnahme namentlich, wenn sie zu diagnostischen Zwecken
-nötig ist oder mit hoher Wahrscheinlichkeit eine erhebliche Besserung verspricht.39
+nötig ist oder mit hoher Wahrscheinlichkeit eine erhebliche Besserung verspricht.41
 3 Lehnt der Versicherte eine zumutbare diagnostische medizinische Massnahme ab,
+
 so haftet die Militärversicherung nur, wenn die Gesundheitsschädigung mit überwiegender Wahrscheinlichkeit während des Dienstes verursacht oder verschlimmert
 worden ist (Art. 6).
-4 Weigert sich der Versicherte, eine zumutbare therapeutische medizinische Mass-
-
-nahme durchführen zu lassen, so werden nur jene Leistungen ausgerichtet, welche
+4 Weigert sich der Versicherte, eine zumutbare therapeutische medizinische Massnahme durchführen zu lassen, so werden nur jene Leistungen ausgerichtet, welche
 noch hätten entrichtet werden müssen, wenn die Massnahme angewandt worden
 wäre.
-5 ...40
+5 ...42
 6 Die Militärversicherung trägt das Risiko aller medizinischen Massnahmen.
 
 Art. 19
@@ -604,16 +609,16 @@ Rettungskosten.
 2 Sie kann sich in Ausnahmefällen an den Auslagen der nächsten Angehörigen für
 
 Besuche beteiligen.
-37
-38
 39
 40
+41
+42
 
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 
@@ -630,10 +635,11 @@ Zulagen für Hauspflege oder Kuren sowie Hilflosenentschädigung
 1 Ist dem Versicherten Hauspflege oder ein privater Kuraufenthalt bewilligt worden
 
 und erwachsen ihm dabei durch die versicherte Gesundheitsschädigung oder durch
-Hilflosigkeit (Art. 9 ATSG41) Mehrkosten für Unterkunft, Ernährung, Pflege oder
-Betreuung, so gewährt ihm die Militärversicherung Zulagen.42
-2 Der Anspruch auf Zulagen erlischt, wenn der Versicherte auf Kosten der Militärversicherung in eine Anstalt eingewiesen wird und dadurch die Mehrkosten wegfallen.
+Hilflosigkeit (Art. 9 ATSG43) Mehrkosten für Unterkunft, Ernährung, Pflege oder
+Betreuung, so gewährt ihm die Militärversicherung Zulagen.44
+2 Der Anspruch auf Zulagen erlischt, wenn der Versicherte auf Kosten der Militär-
 
+versicherung in eine Anstalt eingewiesen wird und dadurch die Mehrkosten wegfallen.
 Art. 21
 
 Hilfsmittel
@@ -674,26 +680,29 @@ ger Ausführung abgegeben oder mit Amortisationsbeiträgen finanziert. Kosten, d
 darüber hinausgehen, hat der Versicherte selbst zu tragen. Ersetzt ein Hilfsmittel
 Gegenstände, die auch ohne die Gesundheitsschädigung angeschafft werden müssten, so kann dem Versicherten eine Kostenbeteiligung auferlegt werden.
 3 Schafft der Versicherte auf eigene Kosten ein Hilfsmittel an, auf das er Anspruch
-hat, so gewährt ihm die Militärversicherung einen Beitrag.
-4 Sind statt Hilfsmittel Dienstleistungen Dritter nötig, so gewährt die Militärversi-
 
-cherung Beiträge.
+hat, so gewährt ihm die Militärversicherung einen Beitrag.
+4 Sind statt Hilfsmittel Dienstleistungen Dritter nötig, so gewährt die Militärversiche-
+
+rung Beiträge.
 5 Bedingt
 
 die versicherte Gesundheitsschädigung Anpassungen von Geräten und
 Immobilien für die Selbstsorge oder die Berufsausübung, so gewährt die Militärversicherung Beiträge.
+
 6 Erwachsen dem Versicherten durch Betrieb, Gebrauchstraining und Reparaturen
+
 eines Hilfsmittels oder einer Einrichtung gemäss Absatz 5 erhebliche Kosten, so
 werden sie von der Militärversicherung übernommen.
 
-41
-42
+43
+44
 
 10
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 833.1
 
@@ -751,7 +760,6 @@ oder zurückfordern.
 11
 
 833.1
-
 Art. 26
 
 Militärversicherung
@@ -764,10 +772,12 @@ für teilstationären Aufenthalt, Abklärungsstellen und Laboratorien vertraglic
 Zusammenarbeit regeln und die Tarife festlegen. Sie kann die Behandlung der Versicherten ausschliesslich den am Vertrag Beteiligten anvertrauen. Jedermann, der die
 Bedingungen erfüllt, kann dem Vertrag beitreten.
 2 Der Bundesrat regelt durch Verordnung die Koordination mit den Tarifordnungen
+
 anderer Sozialversicherungen, die er für anwendbar erklären kann. In gleicher Weise
 ordnet er die Vergütung für Versicherte, die sich in eine Heilanstalt ohne Tarifvereinbarung begeben.
-3 Besteht kein Vertrag, so erlässt der Bundesrat nach Anhören der Parteien die erforderlichen Bestimmungen.
+3 Besteht kein Vertrag, so erlässt der Bundesrat nach Anhören der Parteien die erfor-
 
+derlichen Bestimmungen.
 4 Für alle Versicherten der Militärversicherung sind die gleichen Taxen zu berechnen.
 Art. 27
 
@@ -787,6 +797,7 @@ Schiedsgericht setzt sich zusammen aus einem neutralen Vorsitzenden und je einer
 Vertretung der Parteien in gleicher Zahl. Der schiedsgerichtlichen Behandlung eines
 Streitfalles hat ein Vermittlungsverfahren vorauszugehen, sofern nicht schon eine
 vertraglich eingesetzte Vermittlungsinstanz geamtet hat.
+
 4 Die Entscheide werden den Parteien mit Begründung und Rechtsmittelbelehrung
 
 schriftlich eröffnet.
@@ -809,55 +820,55 @@ cherten Verdienstes. Bei teilweiser Arbeitsunfähigkeit wird das Taggeld entspre
 
 Bundesgesetz
 
-3 In Abweichung von Artikel 6 ATSG43 wird der Grad der Arbeitsunfähigkeit in der
+3 In Abweichung von Artikel 6 ATSG45 wird der Grad der Arbeitsunfähigkeit in der
 
 Regel bestimmt nach dem Verhältnis zwischen dem Verdienst, den der Versicherte
 zumutbarerweise noch zu erzielen in der Lage ist, und dem Verdienst, den er ohne
-die Gesundheitsschädigung im bisherigen Beruf oder Tätigkeitsbereich erzielt hätte.44 Erfüllt eine Person ausschliesslich oder teilweise Haushalts- oder Erziehungsaufgaben, so wird der Grad ihrer Arbeitsunfähigkeit nach der Behinderung bei
-Erfüllung dieser Aufgaben bemessen.
+die Gesundheitsschädigung im bisherigen Beruf oder Tätigkeitsbereich erzielt hätte.46 Erfüllt eine Person ausschliesslich oder teilweise Haushalts- oder Erziehungsaufgaben, so wird der Grad ihrer Arbeitsunfähigkeit nach der Behinderung bei Erfüllung dieser Aufgaben bemessen.
 4 Versichert ist der Verdienst, der während der Dauer der Arbeitsunfähigkeit ohne
 
 die versicherte Gesundheitsschädigung erzielt worden wäre. Der Bundesrat geht bei
 der Festsetzung des Höchstbetrags des versicherten Verdienstes (Art. 18 ATSG) vom
 Betrag aus, der beim Inkrafttreten dieses Gesetzes gilt, und passt ihn, zusammen mit
-den Renten nach Artikel 43, der vom zuständigen Bundesamt ermittelten Entwicklung des Nominallohnindexes an.45
+den Renten nach Artikel 43, der vom zuständigen Bundesamt ermittelten Entwicklung des Nominallohnindexes an.47
 5 Der Bundesrat umschreibt durch Verordnung die Ermittlung des versicherten Verdienstes bei einer Arbeit, deren Wert lediglich geschätzt werden kann.
 6 Bei Arbeitslosen entspricht das Taggeld der Entschädigung der Arbeitslosenversi-
 
 cherung.
 7 Befindet sich ein volljähriger Versicherter in der Aus- oder Weiterbildung, so wird
+
 von einem Verdienst von mindestens 20 Prozent des Höchstbetrages des versicherten
 Verdienstes ausgegangen. Wird wegen einer versicherten Gesundheitsschädigung
 eine Berufsausbildung verzögert und besteht nach Ablauf der üblichen Studien- oder
 Lehrzeit noch eine Arbeitsunfähigkeit, so hat der Versicherte Anspruch auf ein Taggeld, das nach den Verdienstverhältnissen bei abgeschlossener Ausbildung bemessen
 wird.
-
 Art. 29
 
 Auszahlung und Beiträge an Sozialversicherungen
 
 1 Das Taggeld wird in der Regel auf Ende Monat ausbezahlt.
-2 In Abweichung von Artikel 19 Absatz 2 ATSG46 kann das Taggeld vollumfänglich
-dem Arbeitgeber zu Gunsten des Arbeitnehmers ausbezahlt werden.47 Selbständigerwerbenden, Nichterwerbstätigen und Arbeitslosen wird das Taggeld direkt ausgerichtet.
+2 In Abweichung von Artikel 19 Absatz 2 ATSG48 kann das Taggeld vollumfänglich
+
+dem Arbeitgeber zu Gunsten des Arbeitnehmers ausbezahlt werden.49 Selbständigerwerbenden, Nichterwerbstätigen und Arbeitslosen wird das Taggeld direkt ausgerichtet.
 3 Vom Taggeld werden Beiträge an die Alters- und Hinterlassenenversicherung, die
 
 mit ihr verbundenen Versicherungszweige und gegebenenfalls an die Arbeitslosenversicherung bezahlt. Diese Beiträge sind je zur Hälfte vom Versicherten und von
 der Militärversicherung zu tragen.
 
-43
-44
 45
 46
 47
+48
+49
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 13
 
@@ -867,9 +878,8 @@ Militärversicherung
 
 4 Der Bundesrat regelt durch Verordnung die Einzelheiten und das Verfahren über
 
-die Erhebung der Beiträge an Sozialversicherungen. Er kann bestimmte Personengruppen von der Beitragspflicht ausnehmen und vorsehen, dass für kurze
-Anspruchsdauern keine Beiträge bezahlt werden müssen. Er kann für das Verfahren
-der Auszahlung von Taggeldern an Bundesbedienstete eine besondere Ordnung vorsehen.
+die Erhebung der Beiträge an Sozialversicherungen. Er kann bestimmte Personengruppen von der Beitragspflicht ausnehmen und vorsehen, dass für kurze Anspruchsdauern keine Beiträge bezahlt werden müssen. Er kann für das Verfahren der
+Auszahlung von Taggeldern an Bundesbedienstete eine besondere Ordnung vorsehen.
 Art. 30
 
 Entschädigung für die Verzögerung der Berufsausbildung
@@ -879,7 +889,7 @@ den verspäteten Eintritt ins Erwerbsleben aus. Diese Entschädigung beträgt pr
 10 Prozent des höchstversicherten Jahresverdienstes. Die Dauer, während der Taggelder gemäss Artikel 28 Absatz 7 oder Umschulungsrenten gemäss Artikel 37
 Absatz 3 ausgerichtet wurden, wird bei der Berechnung der Verzögerungsdauer
 abgezogen.
-Art. 3148
+Art. 3150
 
 Abzug bei Unterkunft und Verpflegung auf Kosten
 der Militärversicherung
@@ -894,22 +904,21 @@ Entschädigungen an Selbständigerwerbende
 
 wegen der Struktur seines Betriebs durch weiterlaufende feste Betriebskosten ein
 zusätzlicher Schaden, so ist ihm dieser angemessen zu vergüten, soweit er trotz sorgfältiger Betriebsführung unvermeidlich ist.
-2 Kann
+2 Kann ein Selbständigerwerbender infolge der Gesundheitsschädigung seinen Be-
 
-ein Selbständigerwerbender infolge der Gesundheitsschädigung seinen
-Betrieb aus dem Taggeld und allfälligen Leistungen nach Absatz 1 nicht aufrechterhalten, so können ihm zusätzliche Entschädigungen ausgerichtet werden.
+trieb aus dem Taggeld und allfälligen Leistungen nach Absatz 1 nicht aufrechterhalten, so können ihm zusätzliche Entschädigungen ausgerichtet werden.
 3 Im einzelnen Fall dürfen Entschädigungen gemäss den Absätzen 1 und 2 zusam-
 
 men den doppelten Betrag des höchstanrechenbaren Jahresverdienstes nicht übersteigen (Art. 28 Abs. 4). Beiträge gemäss Absatz 2 dürfen nur gewährt werden, wenn
 der Versicherte alle zumutbaren Massnahmen ergriffen hat, um seinen Betrieb aufrechtzuerhalten, und wenn zu erwarten ist, dass er ihn nach einer angemessenen Zeit
 wieder aus eigener Kraft weiterführen kann.
 
-48
+50
 
 14
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 833.1
 
@@ -920,17 +929,16 @@ Art. 33
 
 Anspruchsvoraussetzungen
 
-1 Invalide oder von einer Invalidität (Art. 8 ATSG49) unmittelbar bedrohte Ver-
+1 Invalide oder von einer Invalidität (Art. 8 ATSG51) unmittelbar bedrohte Ver-
 
 sicherte haben Anspruch auf Eingliederungsmassnahmen, soweit diese notwendig
 und geeignet sind, die verbleibende Erwerbsfähigkeit (Art. 7 ATSG) oder die soziale
-Integration zu erhalten oder zu verbessern.50 Die Eingliederungsmassnahmen werden
+Integration zu erhalten oder zu verbessern.52 Die Eingliederungsmassnahmen werden
 in der Regel in der Schweiz durchgeführt.
-2 Bei
+2 Bei den Eingliederungsmassnahmen zur Erhaltung oder Verbesserung der Erwerbs-
 
-den Eingliederungsmassnahmen zur Erhaltung oder Verbesserung der
-Erwerbsfähigkeit ist die gesamte noch zu erwartende Arbeitsdauer zu berücksichtigen.
-3 ...51
+fähigkeit ist die gesamte noch zu erwartende Arbeitsdauer zu berücksichtigen.
+3 ...53
 
 Art. 34
 
@@ -942,11 +950,10 @@ ren (Art. 16) und der Abgabe von Hilfsmitteln (Art. 21), in der Organisation und
 Finanzierung von Massnahmen beruflicher Art (Art. 35–39) und solcher zur sozialen
 Integration sowie in der Entschädigung einer allfälligen Einbusse im Verdienst während der Dauer der Massnahmen. Die Entschädigung erfolgt als Taggeld (Art. 28)
 oder als Rente (Art. 40–42).
-2 Nachfürsorgemassnahmen bestehen insbesondere in zusätzlichen
+2 Nachfürsorgemassnahmen bestehen insbesondere in zusätzlichen Geldleistungen
 
-Geldleistungen
 bis zum Betrag eines Taggeldes für ein halbes Jahr (Art. 28), wenn der Versicherte
-ohne eigenes Verschulden seine Arbeitsfähigkeit nicht verwerten kann. Die Leistungen gemäss Arbeitslosenversicherungsgesetz vom 25. Juni 198252 werden angerechnet.
+ohne eigenes Verschulden seine Arbeitsfähigkeit nicht verwerten kann. Die Leistungen gemäss Arbeitslosenversicherungsgesetz vom 25. Juni 198254 werden angerechnet.
 Art. 35
 
 Berufsberatung
@@ -962,14 +969,14 @@ Erstmalige berufliche Ausbildung
 schädigung bei der erstmaligen beruflichen Ausbildung wesentliche zusätzliche Kosten entstehen, haben Anspruch auf Ersatz dieser Kosten, sofern die Ausbildung ihren
 Fähigkeiten entspricht.
 
-49
-50
 51
 52
+53
+54
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 SR 837.0
@@ -984,8 +991,7 @@ Militärversicherung
 
 a.
 
-die Vorbereitung auf eine Hilfsarbeit oder auf eine Tätigkeit in einer
-geschützten Werkstätte;
+die Vorbereitung auf eine Hilfsarbeit oder auf eine Tätigkeit in einer geschützten Werkstätte;
 
 b.
 
@@ -1004,7 +1010,6 @@ Umschulung
 
 len zu lassen, wenn dies infolge Invalidität notwendig ist und dadurch die Erwerbsfähigkeit voraussichtlich erhalten oder wesentlich verbessert werden kann.
 2 Der Umschulung auf eine neue Erwerbstätigkeit sind die Wiedereinschulung in den
-
 bisherigen Beruf sowie die invaliditätsbedingte berufliche Weiterbildung gleichgestellt.
 3 Die Militärversicherung übernimmt die Kosten der Umschulung, insbesondere die
 
@@ -1019,8 +1024,7 @@ oder zum Ausbau einer Tätigkeit als Selbständigerwerbender sowie zur Finanzier
 von invaliditätsbedingten betrieblichen Umstellungen gewährt werden, wenn:
 a.
 
-er sich in fachlicher und charakterlicher Hinsicht für eine selbständige
-Erwerbstätigkeit eignet;
+er sich in fachlicher und charakterlicher Hinsicht für eine selbständige Erwerbstätigkeit eignet;
 
 b.
 
@@ -1045,8 +1049,8 @@ die mit der Aufnahme einer unselbständigen Erwerbstätigkeit verbundenen
 Kosten für Berufskleider und persönliche Werkzeuge können Beiträge gewährt werden.
 
 2 Muss ein Versicherter infolge invaliditätsbedingten Wechsels des Arbeitsplatzes
-
 seinen Wohnsitz verlegen, so übernimmt die Militärversicherung die Transportkosten für den Umzug.
+
 16
 
 833.1
@@ -1067,20 +1071,23 @@ Anspruch und Bemessung
 des Gesundheitszustandes des Versicherten mehr erwartet werden und hinterlässt die
 Gesundheitsschädigung nach der zumutbaren Eingliederung eine voraussichtlich
 bleibende oder länger dauernde Beeinträchtigung der Erwerbsfähigkeit (Invalidität,
-Art. 8 ATSG53), so ist an Stelle des Taggeldes eine Invalidenrente auszurichten.54
+Art. 8 ATSG55), so ist an Stelle des Taggeldes eine Invalidenrente auszurichten.56
 2 Bei vollständiger Invalidität entspricht die jährliche Invalidenrente 95 Prozent des
-versicherten Jahresverdienstes. Bei teilweiser Invalidität wird die Rente entsprechend herabgesetzt.
+
+versicherten Jahresverdienstes. Bei teilweiser Invalidität wird die Rente entsprechend
+herabgesetzt.
 3 Versichert ist der Jahresverdienst, der während der Dauer der Invalidität ohne die
 
 versicherte Gesundheitsschädigung mutmasslich erzielt worden wäre. Der Bundesrat
 geht bei der Festsetzung des Höchstbetrags des versicherten Verdienstes (Art. 18
 ATSG) vom Betrag aus, der beim Inkrafttreten dieses Gesetzes gilt, und passt ihn,
-zusammen mit den Renten nach Artikel 43, der vom zuständigen Bundesamt ermittelten Entwicklung des Nominallohnindexes an.55
-4 ...56
-5 Der Bundesrat umschreibt durch Verordnung die Ermittlung des entgehenden
+zusammen mit den Renten nach Artikel 43, der vom zuständigen Bundesamt ermittelten Entwicklung des Nominallohnindexes an.57
+4 ...58
+5 Der
+
+Bundesrat umschreibt durch Verordnung die Ermittlung des entgehenden
 mutmasslichen Jahresverdienstes bei einer Arbeit, deren Wert lediglich geschätzt
 werden kann.
-
 Art. 41
 
 Festsetzung
@@ -1095,16 +1102,16 @@ leistungsfähiger Angehöriger seiner Berufsart, so wird die Rente von dem Zeitp
 an, in dem er ohne die Gesundheitsschädigung vermutlich soviel verdient hätte, nach
 diesem höheren Verdienst berechnet.
 
-53
-54
 55
 56
+57
+58
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts (SR 830.1).
 
@@ -1120,11 +1127,11 @@ sprechenden Verdienstverhältnisse massgebend.
 4 Der einmal festgesetzte, entgehende mutmassliche Jahresverdienst ist unter Vor-
 
 behalt der Anpassung an die Lohn- und Preisentwicklung (Art. 43) für die ganze
-Rentendauer massgebend. Nur bei hoher Wahrscheinlichkeit können neue Verdiensthypothesen im Rahmen einer Rentenrevision (Art. 17 ATSG57) berücksichtigt
-werden.58
+Rentendauer massgebend. Nur bei hoher Wahrscheinlichkeit können neue Verdiensthypothesen im Rahmen einer Rentenrevision (Art. 17 ATSG59) berücksichtigt
+werden.60
 5 Bei Unterkunft und Verpflegung auf Kosten der Militärversicherung ist ein Abzug
-im Sinne von Artikel 31 zulässig.
 
+im Sinne von Artikel 31 zulässig.
 Art. 42
 
 Anspruch bei Wiederaufnahme der Heilbehandlung
@@ -1148,10 +1155,10 @@ desindexes der Konsumentenpreise vollständig anzupassen.
 Rente zugrundeliegenden Jahresverdienstes. Sie erfolgt jeweils auf den gleichen
 Zeitpunkt wie die AHV/IV-Rentenanpassung.
 4 Der Bundesrat erlässt durch Verordnung die näheren Bestimmungen, insbesondere
+
 über das zu berücksichtigende Spruchjahr und über die Anpassung von Zeitrenten
 und Neurenten.
-
-Art. 44–4559
+Art. 44–4561
 Art. 46
 
 Auskauf der Rente
@@ -1160,11 +1167,11 @@ Auskauf der Rente
 
 die Invalidität nicht mehr als zehn Prozent beträgt.
 2 In den übrigen Fällen wird die Rente nur auf Antrag des Versicherten ganz oder
-teilweise ausgekauft. Dem Antrag wird entsprochen, wenn die ärztliche Beurteilung
 
-57
-58
+teilweise ausgekauft. Dem Antrag wird entsprochen, wenn die ärztliche Beurteilung
 59
+60
+61
 
 18
 
@@ -1185,6 +1192,7 @@ Versicherten selbst bewohnten Wohneigentums ausgekauft werden.
 
 Versicherte, dessen Rente ausgekauft worden ist, kann bei nachträglicher
 erheblicher Zunahme der Invalidität die Ausrichtung einer zusätzlichen Rente verlangen.
+
 4 Der Auskauf der Rente berührt den Anspruch auf eine Hinterlassenenrente nicht.
 5 Der Bundesrat kann durch Verordnung die Einzelheiten der Auskaufsberechnung
 
@@ -1197,10 +1205,9 @@ Altersrente für invalide Versicherte
 
 unbestimmte Zeit zugesprochene Invalidenrente als Altersrente auf der Hälfte des
 Jahresverdienstes ausgerichtet, welcher der Rente zugrunde liegt (Art. 28 Abs. 4).
-2 Eine
+2 Eine Revision der Altersrente infolge Änderung des Invaliditätsgrades ist in Ab-
 
-Revision der Altersrente infolge Änderung des Invaliditätsgrades ist in
-Abweichung von Artikel 17 Absatz 1 ATSG60 ausgeschlossen.61
+weichung von Artikel 17 Absatz 1 ATSG62 ausgeschlossen.63
 
 7. Abschnitt: Integritätsschadenrente
 Art. 48
@@ -1209,10 +1216,11 @@ Anspruchsvoraussetzungen und Anspruchsbeginn
 
 1 Erleidet der Versicherte eine dauernde erhebliche Beeinträchtigung der körper-
 
-lichen oder geistigen Integrität, so hat er Anspruch auf eine Integritätsschadenrente.
+lichen, geistigen oder psychischen Integrität, so hat er Anspruch auf eine Integritätsschadenrente.64
 2 Die Integritätsschadenrente ist von dem Zeitpunkt an geschuldet, in dem die ärzt-
 
-liche Behandlung abgeschlossen ist oder von ihrer Fortsetzung keine namhafte Besserung des Gesundheitszustandes des Versicherten mehr erwartet werden kann.
+liche Behandlung abgeschlossen ist oder von ihrer Fortsetzung keine namhafte
+Besserung des Gesundheitszustandes des Versicherten mehr erwartet werden kann.
 Art. 49
 
 Bemessungsgrundsätze und Anpassung
@@ -1227,13 +1235,15 @@ der Regel eine Integritätsschadenrente von 50 Prozent zugesprochen.
 3 Die Integritätsschadenrente wird auf unbestimmte Zeit zugesprochen. Sie wird in
 
 der Regel ausgekauft.
-
-60
-61
+62
+63
+64
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 6 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
 19
 
@@ -1258,8 +1268,7 @@ Allgemeines
 
 1 Der Ehegatte, die Kinder und die Eltern des infolge der versicherten Gesundheits-
 
-schädigung Verstorbenen haben gemäss den nachfolgenden Bestimmungen
-Anspruch auf eine Hinterlassenenrente, die einen Teil des versicherten Jahresverdienstes des Verstorbenen beträgt.
+schädigung Verstorbenen haben gemäss den nachfolgenden Bestimmungen Anspruch auf eine Hinterlassenenrente, die einen Teil des versicherten Jahresverdienstes des Verstorbenen beträgt.
 2 Versichert ist der Jahresverdienst, den der Verstorbene mutmasslich erzielt hätte.
 
 Es gilt der gemäss Artikel 40 Absatz 3 ermittelte höchstversicherte Verdienst. Dieser
@@ -1276,9 +1285,10 @@ ein Versicherter, der keine Invaliden- oder Altersrente der Militärversicherung
 bezog, im AHV-Rentenalter, so wird für die Berechnung der Hinterlassenenrenten
 von einem Verdienst von 20 Prozent des Höchstbetrags des versicherten Verdienstes
 ausgegangen.
-5 Der einmal festgesetzte, entgehende mutmassliche Jahresverdienst ist unter Vorbehalt der Anpassung an die Lohn- und Preisentwicklung (Art. 43) für die ganze
-Rentendauer massgebend.
+5 Der einmal festgesetzte, entgehende mutmassliche Jahresverdienst ist unter Vor-
 
+behalt der Anpassung an die Lohn- und Preisentwicklung (Art. 43) für die ganze
+Rentendauer massgebend.
 Art. 52
 
 Ehegattenrente
@@ -1290,21 +1300,21 @@ lebenslänglich ausgerichtet.
 2 Heiratet der Ehegatte wieder, so ruht der Rentenanspruch während der Dauer der
 
 neuen Ehe.
-3 Die Rente beträgt für den überlebenden Ehegatten 40 Prozent des versicherten Jah-
 
-resverdienstes des Verstorbenen.
 20
 
 833.1
 
 Bundesgesetz
 
+3 Die Rente beträgt für den überlebenden Ehegatten 40 Prozent des versicherten Jah-
+
+resverdienstes des Verstorbenen.
 4 Der geschiedene Ehegatte hat Anspruch auf eine Rente, sofern der Verstorbene ihm
 
 gegenüber im Zeitpunkt des Todes zu Unterhaltsbeiträgen verpflichtet war. Die
 Rente entspricht den dahingefallenen Unterhaltsbeiträgen; sie beträgt höchstens
-20 Prozent des versicherten Jahresverdienstes des Verstorbenen. Sie wird nur
-solange ausgerichtet, als der Verstorbene unterhaltspflichtig gewesen wäre.
+20 Prozent des versicherten Jahresverdienstes des Verstorbenen. Sie wird nur solange ausgerichtet, als der Verstorbene unterhaltspflichtig gewesen wäre.
 Art. 53
 
 Waisenrenten
@@ -1334,8 +1344,8 @@ tärversicherung Ehegatten- und Waisenrenten ausrichten, wenn der Versicherte im
 Zeitpunkt des Todes seit fünf Jahren eine mindestens 40prozentige Invalidenrente
 bezogen hat und wenn wegen der Invalidität des Versicherten die übrigen Vorsorgeleistungen fehlen oder erheblich vermindert sind.
 2 Die Ehegatten- und Waisenrenten betragen in diesen Fällen höchstens die Hälfte
-der ordentlichen Ansätze.
 
+der ordentlichen Ansätze.
 Art. 55
 
 Elternrenten
@@ -1351,20 +1361,21 @@ resverdienstes des Verstorbenen.
 
 Berechtigten von Amtes wegen oder auf Gesuch hin neu festgesetzt oder aufgehoben
 werden.
+
+21
+
+833.1
 Art. 56
+
+Militärversicherung
 
 Zusammentreffen von Hinterlassenenrenten
 
 1 Die Hinterlassenenrenten werden gleichmässig herabgesetzt, wenn sie zusammen
 
 den versicherten Jahresverdienst des Verstorbenen übersteigen.
-21
-
-833.1
-
-Militärversicherung
-
 2 Fällt später eine Rentenberechtigung dahin, so erhöhen sich die übrigen Renten
+
 gleichmässig bis zum Höchstbetrag.
 
 9. Abschnitt: Weitere Leistungen
@@ -1387,8 +1398,7 @@ Genugtuung
 
 1 Bei erheblicher Körperverletzung kann dem Verletzten und ausnahmsweise auch
 
-den nächsten Angehörigen, im Todesfall den Angehörigen des Getöteten, eine angemessene Geldsumme als Genugtuung zugesprochen werden, sofern besondere
-Umstände vorliegen.
+den nächsten Angehörigen, im Todesfall den Angehörigen des Getöteten, eine angemessene Geldsumme als Genugtuung zugesprochen werden, sofern besondere Umstände vorliegen.
 2 Die Integritätsschadenrente schliesst Genugtuungsleistungen aus.
 
 Art. 60
@@ -1398,9 +1408,9 @@ Bestattungsentschädigung
 1 Stirbt der Versicherte infolge der versicherten Gesundheitsschädigung, so wird eine
 
 Bestattungsentschädigung im Umfang eines Zehntels des höchstversicherten Jahresverdienstes gemäss Artikel 28 Absatz 4 ausgerichtet.
-2 Die Bestattungsentschädigung wird derjenigen Person ausbezahlt, die für die
-Bestattungskosten aufkommt.
+2 Die Bestattungsentschädigung wird derjenigen Person ausbezahlt, die für die Be-
 
+stattungskosten aufkommt.
 Art. 61
 
 Entschädigung für Berufsausbildungskosten
@@ -1409,13 +1419,6 @@ Haben die Eltern oder hat der Ehegatte erhebliche Kosten für die Berufsausbildu
 des Versicherten gehabt und ist der Versicherte vor Beendigung der Ausbildung oder
 innerhalb von drei Jahren nach deren Beendigung gestorben, so kann den Eltern oder
 dem Ehegatten ein angemessener Beitrag an diese Kosten gewährt werden.
-Art. 62
-
-Verhütung von Gesundheitsschäden
-
-1 Die Militärversicherung fördert und unterstützt Massnahmen zur Verhütung von
-
-Gesundheitsschäden.
 
 22
 
@@ -1423,12 +1426,20 @@ Gesundheitsschäden.
 
 Bundesgesetz
 
+Art. 62
+
+Verhütung von Gesundheitsschäden
+
+1 Die Militärversicherung fördert und unterstützt Massnahmen zur Verhütung von
+
+Gesundheitsschäden.
 2 Sie arbeitet mit den zuständigen Organen, namentlich mit denjenigen der Armee
 
-und des Zivilschutzes, zusammen.62
-3 Sie kann sich an den Kosten für Massnahmen zur Verhütung von Gesundheitsschäden beteiligen.
+und des Zivilschutzes, zusammen.65
+3 Sie kann sich an den Kosten für Massnahmen zur Verhütung von Gesundheits-
 
-Art. 6363
+schäden beteiligen.
+Art. 6366
 
 Medizinische Untersuchungen und vorbeugende medizinische
 Massnahmen
@@ -1453,52 +1464,39 @@ Leistungsbemessung bei Teilhaftung
 
 Die Leistungen der Militärversicherung werden angemessen gekürzt, wenn die versicherte Gesundheitsschädigung nur teilweise auf Einwirkungen während des Dienstes
 zurückgeht.
-Art. 65
 
-Kürzung wegen vorsätzlicher Herbeiführung der
-Gesundheitsschädigung64
-
-1 Werden Leistungen nach Artikel 21 Absatz 1 ATSG65 gekürzt, so können Taggel-
-
-der sowie Invaliden- und Hinterlassenenrenten in Abweichung von Artikel 21
-Absätze 1–3 ATSG höchstens um ein Drittel gekürzt werden, wenn und solange
-Ehegatten oder Kindern ein Unterhaltsanspruch zusteht.66
-
-62
-
-63
-64
 65
+
 66
 
 Fassung gemäss Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Juli 1994
 (AS 1994 1390; BBl 1993 II 591).
 Fassung gemäss Anhang Ziff. 11 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 23
 
 833.1
+Art. 65
 
 Militärversicherung
 
-2 ...67
-3 Der
+Kürzung wegen vorsätzlicher Herbeiführung der
+Gesundheitsschädigung67
 
-Entscheid über die Kürzung oder Verweigerung von Leistungen hat alle
-Umstände des einzelnen Falles, insbesondere das Ausmass des Verschuldens und die
+1 Werden Leistungen nach Artikel 21 Absatz 1 ATSG68 gekürzt, so können Taggelder sowie Invaliden- und Hinterlassenenrenten in Abweichung von Artikel 21 Absätze 1–3 ATSG höchstens um ein Drittel gekürzt werden, wenn und solange Ehegatten
+oder Kindern ein Unterhaltsanspruch zusteht.69
+2 ...70
+3 Der Entscheid über die Kürzung oder Verweigerung von Leistungen hat alle Um-
+
+stände des einzelnen Falles, insbesondere das Ausmass des Verschuldens und die
 wirtschaftliche Lage des Anspruchsberechtigten, zu berücksichtigen.
 Art. 66
 
 Kürzbare Leistungen
 
-Wo dieses Gesetz sowie Artikel 21 ATSG68 die Kürzung von Leistungen vorsehen,
-betrifft dies:69
+Wo dieses Gesetz sowie Artikel 21 ATSG71 die Kürzung von Leistungen vorsehen,
+betrifft dies:72
 a.
 
 die Taggelder (Art. 28);
@@ -1545,74 +1543,66 @@ die Entschädigungen für Berufsausbildungskosten (Art. 61);
 
 m. die Behandlungsansprüche für Zahnschäden.
 
-3. Kapitel: Verhältnis zu Dritten
-1. Abschnitt: Rückgriff
-Art. 6770
-
-Grundsatz
-
-1 Für den Rückgriff der Militärversicherung sind die Artikel 72–75 ATSG71 anwend-
-
-bar.
-2 Erfolgt die Schädigung jedoch durch dienstliche Tätigkeiten von Angehörigen der
-
-Armee, des Bundespersonals, von Schutzdienst- oder von Zivildienstpflichtigen, so
-
 67
 68
 69
 70
 71
+72
 
 24
 
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 833.1
 
 Bundesgesetz
 
-bleibt in Abweichung von den Artikeln 72–75 ATSG der Rückgriff anderer Bundesorgane nach den besonderen Bestimmungen vorbehalten.72
-Art. 68–6973
+3. Kapitel: Verhältnis zu Dritten
+1. Abschnitt: Rückgriff
+Art. 6773
+
+Grundsatz
+
+1 Für den Rückgriff der Militärversicherung sind die Artikel 72–75 ATSG74 anwend-
+
+bar.
+2 Erfolgt die Schädigung jedoch durch dienstliche Tätigkeiten von Angehörigen der
+
+Armee, des Bundespersonals, von Schutzdienst- oder von Zivildienstpflichtigen, so
+bleibt in Abweichung von den Artikeln 72–75 ATSG der Rückgriff anderer Bundesorgane nach den besonderen Bestimmungen vorbehalten.75
+Art. 68–6976
 Art. 70
 
 Paarige Organe
 
-Ist bei der Schädigung paariger Organe der ganze Schaden gemäss Artikel 4
-Absatz 3 zu Lasten der Militärversicherung gegangen, so tritt diese in die Ansprüche
+Ist bei der Schädigung paariger Organe der ganze Schaden gemäss Artikel 4 Absatz 3 zu Lasten der Militärversicherung gegangen, so tritt diese in die Ansprüche
 des Versicherten und seiner Hinterlassenen ein, die bei der Schädigung des zweiten
 Organs gegenüber einer Unfall- oder Krankenversicherung entstehen. Vorbehalten
 bleibt die Regelung über den Rückgriff auf Dritte nach den Artikeln 72–75
-ATSG74.75
+ATSG77.78
 
 2. Abschnitt: Verhältnis zu andern Versicherungen
-Art. 7176
+Art. 7179
 
 Koordination
 
-1 Betrifft eine Gesundheitsschädigung mehrere Sozialversicherungen,
+1 Betrifft eine Gesundheitsschädigung mehrere Sozialversicherungen, so geht die
 
-so geht die
 stationäre, teilstationäre und ambulante Heilbehandlung zu Lasten der Militärversicherung, wenn diese nach Massgabe dieses Gesetzes wegen Erkrankung oder
 Unfalls während eines versicherten Dienstes (Art. 3 Abs. 1) unmittelbar leistungspflichtig ist.
 2 Die gleiche Regel gilt für Hilfsmittel und Eingliederungsmassnahmen sowie für
 
 den Anspruch auf Taggelder bei Arbeitsunfähigkeit.
-Art. 72–7477
-Art. 7578
-
-Krankenversicherung
-
-Soweit Taggelder nach diesem Gesetz mit solchen nach dem Bundesgesetz vom
-18. März 199479 über die Krankenversicherung zusammentreffen, gehen die Taggelder der Militäversicherung vor.
-72
 73
 74
 75
@@ -1621,6 +1611,9 @@ Soweit Taggelder nach diesem Gesetz mit solchen nach dem Bundesgesetz vom
 78
 79
 
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453 3471; BBl 2002 803).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
@@ -1628,60 +1621,49 @@ des Sozialversicherungsrechts (SR 830.1).
 SR 830.1
 Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 832.10
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 25
 
 833.1
 
-Art. 7680
-
 Militärversicherung
+
+Art. 72–7480
+Art. 7581
+
+Krankenversicherung
+
+Soweit Taggelder nach diesem Gesetz mit solchen nach dem Bundesgesetz vom
+18. März 199482 über die Krankenversicherung zusammentreffen, gehen die Taggelder der Militäversicherung vor.
+Art. 7683
 
 Unfallversicherung
 
 Hat ein Versicherter Anspruch auf Leistungen der Militärversicherung und der
 Unfallversicherung, so werden Renten, Integritäts- und Hilflosenentschädigungen
-sowie – in Abweichung von Artikel 65 Buchstabe a ATSG81 – die Bestattungskosten
+sowie – in Abweichung von Artikel 65 Buchstabe a ATSG84 – die Bestattungskosten
 von jedem Versicherer nach seinem Anteil am Gesamtschaden erbracht. Für alle
-übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach der
-anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
-Art. 7782
+übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach der anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
+Art. 7785
 
 Alters- und Hinterlassenenversicherung
 
-Beim Zusammentreffen von Altersrenten für Invalide (Art. 47) und von AHV-Renten erfolgt in Abweichung von Artikel 69 ATSG83 keine Kürzung wegen Überentschädigung.
+Beim Zusammentreffen von Altersrenten für Invalide (Art. 47) und von AHV-Renten erfolgt in Abweichung von Artikel 69 ATSG86 keine Kürzung wegen Überentschädigung.
 Art. 78
 
 Arbeitslosenversicherung
 
-Treffen Leistungen nach diesem Gesetz mit solchen nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 198284 zusammen, so gehen grundsätzlich die Leistungen
+Treffen Leistungen nach diesem Gesetz mit solchen nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 198287 zusammen, so gehen grundsätzlich die Leistungen
 der Militärversicherung vor. Vorbehalten bleibt die Anrechnung des Arbeitslosentaggeldes nach Artikel 34 Absatz 2.
-Art. 7985
+Art. 7988
 
 Berufliche Vorsorge
 
 Ehegatten- und Waisenrenten bei ungenügenden Vorsorgeleistungen nach Artikel 54
-dürfen bei den Leistungen nach dem Bundesgesetz vom 25. Juni 198286 über die
+dürfen bei den Leistungen nach dem Bundesgesetz vom 25. Juni 198289 über die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nicht angerechnet werden.
-Art. 80
-
-Private Krankenversicherung und Unfallversicherung
-
-1 Hat die Militärversicherung oder eine private Krankenversicherung oder Unfallver-
-
-sicherung zu Unrecht Leistungen ausgerichtet und die andere Versicherung zu
-Unrecht entlastet, so hat diese den Betrag, um den sie entlastet wurde, zurückzuerstatten, höchstens jedoch bis zu ihrer vertraglichen oder gesetzlichen Leistungspflicht.
-2 Besteht nur eine Teilhaftung der Militärversicherung oder der privaten Kranken-
-
-versicherung oder der Unfallversicherung, so hat die zu Unrecht entlastete Versicherung die gemäss Vertrag oder Gesetz voll übernommenen Pflegeleistungen anteils-
-
 80
 81
 82
@@ -1689,25 +1671,42 @@ versicherung oder der Unfallversicherung, so hat die zu Unrecht entlastete Versi
 84
 85
 86
+87
+88
+89
 
 26
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 832.10
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 SR 837.0
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 831.40
 
 833.1
 
 Bundesgesetz
 
-mässig zurückzuerstatten, höchstens jedoch bis zu ihrer vertraglichen oder gesetzlichen Leistungspflicht.
+Art. 80
+
+Private Krankenversicherung und Unfallversicherung
+
+1 Hat die Militärversicherung oder eine private Krankenversicherung oder Unfallver-
+
+sicherung zu Unrecht Leistungen ausgerichtet und die andere Versicherung zu Unrecht entlastet, so hat diese den Betrag, um den sie entlastet wurde, zurückzuerstatten, höchstens jedoch bis zu ihrer vertraglichen oder gesetzlichen Leistungspflicht.
+2 Besteht nur eine Teilhaftung der Militärversicherung oder der privaten Kranken-
+
+versicherung oder der Unfallversicherung, so hat die zu Unrecht entlastete Versicherung die gemäss Vertrag oder Gesetz voll übernommenen Pflegeleistungen anteilsmässig zurückzuerstatten, höchstens jedoch bis zu ihrer vertraglichen oder gesetzlichen Leistungspflicht.
 3 Können sich die Parteien nicht einigen, so erlässt die Militärversicherung eine Ver-
 
 fügung.
@@ -1715,7 +1714,7 @@ fügung.
 
 gen.
 
-4. Kapitel: Organisation, Verwaltung, Finanzierung und Haftung87
+4. Kapitel: Organisation, Verwaltung, Finanzierung und Haftung90
 Art. 81
 
 Organisation und Verwaltung
@@ -1723,35 +1722,35 @@ Organisation und Verwaltung
 1 Die Militärversicherung wird vom Bundesamt für Militärversicherung geführt.
 2 Die Organisation und Verwaltung des Bundesamtes für Militärversicherung richtet
 
-sich nach dem Verwaltungsorganisationsgesetz88.
+sich nach dem Verwaltungsorganisationsgesetz91.
 Art. 82
 
 Finanzierung
 
 Der Bund trägt sämtliche Kosten der Militärversicherung.
-Art. 82a89
+Art. 82a92
 
 Haftung für Schäden
 
-Ersatzforderungen nach Artikel 78 ATSG90 sind bei der Militärversicherung geltend
+Ersatzforderungen nach Artikel 78 ATSG93 sind bei der Militärversicherung geltend
 zu machen; diese entscheidet darüber durch Verfügung.
 
-87
-88
-
-89
 90
+91
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+92
+93
+
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1.
-AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 1997 (SR 172.010).
-Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997
+2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz vom
+1. März 1997 (SR 172.010).
+Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 
 27
@@ -1761,8 +1760,8 @@ SR 830.1
 Militärversicherung
 
 5. Kapitel:
-Besondere Bestimmungen zum Verfahren und zur Rechtspflege91
-1. Abschnitt: Besondere Meldepflichten92
+Besondere Bestimmungen zum Verfahren und zur Rechtspflege94
+1. Abschnitt: Besondere Meldepflichten95
 Art. 83
 
 Meldepflicht der Anspruchsberechtigten
@@ -1775,13 +1774,14 @@ so muss er die Schädigung einem Vorgesetzten zuhanden des Truppen- oder Kursarz
 Grund, so haftet die Militärversicherung nur, wenn die Gesundheitsschädigung mit
 überwiegender Wahrscheinlichkeit während des Dienstes verursacht oder verschlimmert worden ist (Art. 6).
 2 Der Versicherte hat nach dem Dienst jede mit diesem in Zusammenhang gebrachte
+
 Gesundheitsschädigung einem Arzt, Zahnarzt oder Chiropraktor zu melden. Solange
 diese Meldung aussteht, braucht die Militärversicherung auf ein Begehren nicht einzutreten.
-3 ...93
+3 ...96
 4 Soweit der Militärversicherung durch vorsätzliche Verletzung von Meldepflichten
-des Leistungsansprechers nach den Absätzen 1 und 2 sowie nach Artikel 31 ATSG94
-erhöhte Kosten erwachsen, können die Leistungen entsprechend gekürzt werden.95
 
+des Leistungsansprechers nach den Absätzen 1 und 2 sowie nach Artikel 31 ATSG97
+erhöhte Kosten erwachsen, können die Leistungen entsprechend gekürzt werden.98
 Art. 84
 
 Meldepflicht des Arztes, Zahnarztes oder Chiropraktors
@@ -1789,40 +1789,40 @@ Meldepflicht des Arztes, Zahnarztes oder Chiropraktors
 Kommt zwischen einer Gesundheitsschädigung und geleistetem Dienst ein Zusammenhang in Betracht, so ist der konsultierte Arzt, Zahnarzt oder Chiropraktor verpflichtet, den Fall sofort der Militärversicherung anzumelden. Er muss den Fall insbesondere anmelden, wenn der Patient oder seine Angehörigen es verlangen. Versäumt der Arzt, Zahnarzt oder Chiropraktor diese Meldepflicht, so haftet er für die
 Folgen.
 
-91
-92
-93
 94
 95
+96
+97
+98
 
 28
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 833.1
 
 Bundesgesetz
 
-2. Abschnitt: Besonderheiten des Verfahrens96
-Art. 85–8797
-Art. 8898
+2. Abschnitt: Besonderheiten des Verfahrens99
+Art. 85–87100
+Art. 88101
 
 Zeugeneinvernahme
 
 Auskunftspflichtige Dritte können von der Militärversicherung zur Ablegung eines
-förmlichen Zeugnisses verpflichtet werden. Dies gilt auch, wenn der Leistungsansprecher die Ermächtigung nach Artikel 28 Absatz 3 ATSG99 nicht erteilt hat.
-Art. 89–92100
-Art. 93101
+förmlichen Zeugnisses verpflichtet werden. Dies gilt auch, wenn der Leistungsansprecher die Ermächtigung nach Artikel 28 Absatz 3 ATSG102 nicht erteilt hat.
+Art. 89–92103
+Art. 93104
 
-Gutachten (Art. 44 ATSG102)
+Gutachten (Art. 44 ATSG105)
 
 Können sich die Militärversicherung und der Gesuchsteller oder seine Angehörigen
 über den Gutachter nicht einigen, so erlässt die Militärversicherung eine selbstständig anfechtbare Zwischenverfügung.
@@ -1830,10 +1830,9 @@ Art. 94
 
 Einstweilige Anordnungen
 
-Die Militärversicherung trifft bis zum Abschluss des Erhebungsverfahrens die notwendigen einstweiligen Anordnungen für die zweckmässige Behandlung, Beobachtung und Kontrolle des Gesuchstellers. Sie nimmt dabei auf die Wünsche des
-Gesuchstellers, gegebenenfalls seiner Angehörigen, sowie auf den Vorschlag des
+Die Militärversicherung trifft bis zum Abschluss des Erhebungsverfahrens die notwendigen einstweiligen Anordnungen für die zweckmässige Behandlung, Beobachtung und Kontrolle des Gesuchstellers. Sie nimmt dabei auf die Wünsche des Gesuchstellers, gegebenenfalls seiner Angehörigen, sowie auf den Vorschlag des
 behandelnden Arztes angemessen Rücksicht.
-Art. 94a103
+Art. 94a106
 
 Bearbeiten von Personendaten
 
@@ -1843,28 +1842,28 @@ lassen, die sie benötigt, um die ihr nach diesem Gesetz übertragenen Aufgaben 
 erfüllen, namentlich um:
 a.
 
-96
-97
-98
 99
 100
 101
 102
 103
+104
+105
+106
 
 Leistungsansprüche zu beurteilen sowie Leistungen zu berechnen, zu gewähren und mit Leistungen anderer Sozialversicherungen zu koordinieren;
 
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2765; BBl 2000 255).
@@ -1888,24 +1887,25 @@ d.
 
 Statistiken zu führen.
 
-Art. 94b104
-Art. 95105
-Art. 95a106
+Art. 94b107
+Art. 95108
+Art. 95a109
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit
 
-der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG107 bekannt
+der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung
+dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG110 bekannt
 geben:
 
-104
-
-105
-106
 107
+
 108
 109
+110
+111
+112
 
 30
 
@@ -1916,14 +1916,14 @@ Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz erg
 
 b.
 
-den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959108 über
+den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959111 über
 den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten
 Gesetzes;
 
 c.
 
 den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
-9. Oktober 1992109;
+9. Oktober 1992112;
 
 d.
 
@@ -1975,37 +1975,37 @@ erbrechtlichen Streitfalles erforderlich sind,
 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
 Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
 4. Militärgerichten, nach Artikel 18 des Militärstrafprozesses vom
-23. März 1979110,
-5. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889111 über Schuldbetreibung und Konkurs,
+23. März 1979113,
+5. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889114 über Schuldbetreibung und Konkurs,
 6. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze
-erforderlich sind.112
+erforderlich sind.115
 
-2 ...113
+2 ...116
 3 Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuer-
 
 behörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom
-13. Oktober 1965114 über die Verrechnungssteuer bekannt gegeben werden.115
+13. Oktober 1965117 über die Verrechnungssteuer bekannt gegeben werden.118
 4 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
-Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht werden. Die Anonymität der Versicherten muss gewahrt bleiben.116
-5 Personendaten, die sich auf während des Dienstes in Erscheinung getretene Schä-
 
-digungen beziehen, können in Abweichung von Artikel 33 ATSG ausnahmsweise
+Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht
+werden. Die Anonymität der Versicherten muss gewahrt bleiben.119
+5 Personendaten, die sich auf während des Dienstes in Erscheinung getretene Schädi-
+
+gungen beziehen, können in Abweichung von Artikel 33 ATSG ausnahmsweise
 Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben
-oder Gesundheit erfordert. Überwiegende Privatinteressen müssen gewahrt
-bleiben.117
+oder Gesundheit erfordert. Überwiegende Privatinteressen müssen gewahrt bleiben.120
 6 In den übrigen Fällen dürfen in Abweichung von Artikel 33 ATSG Daten an Dritte
 
-wie folgt bekannt gegeben werden:118
-
-110
-111
-112
+wie folgt bekannt gegeben werden:121
 113
 114
 115
 116
 117
 118
+119
+120
+121
 
 SR 322.1
 SR 281.1
@@ -2043,36 +2043,37 @@ darf.
 
 den Zweck erforderlich sind.
 8 Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der
+
 betroffenen Person.
 9 Die Daten werden in der Regel schriftlich und kostenlos bekannt gegeben. Der
+
 Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige
 Arbeiten erforderlich sind.
-
-Art. 95b119
+Art. 95b122
 
 Zugang zum Personal-Informations-System der Armee
 
 Der Militärversicherung dürfen aus dem in Artikel 146 Absatz 3 des Militärgesetzes
-vom 3. Februar 1995120 vorgesehenen Personal-Informations-System der Armee im
+vom 3. Februar 1995123 vorgesehenen Personal-Informations-System der Armee im
 Abrufverfahren diejenigen Daten zugänglich gemacht werden, die für die Erfüllung
 ihrer gesetzlichen Aufgaben erforderlich sind, namentlich für die Prüfung der Leistungsansprüche.
-Art. 96–103121
+Art. 96–103124
 
-3. Abschnitt:122 Besonderheiten der Rechtspflege
+3. Abschnitt:125 Besonderheiten der Rechtspflege
 Art. 104
 
 Frist
 
 Gegen Einspracheentscheide, die auf Grund dieses Gesetzes erlassen werden, kann
-der Betroffene in Abweichung von Artikel 60 Absatz 1 ATSG123 innerhalb von drei
+der Betroffene in Abweichung von Artikel 60 Absatz 1 ATSG126 innerhalb von drei
 Monaten beim zuständigen kantonalen Versicherungsgericht Beschwerde erheben.
 Bei Zwischenverfügungen beträgt die Beschwerdefrist zehn Tage.
 
-119
-120
-121
 122
 123
+124
+125
+126
 
 32
 
@@ -2081,8 +2082,8 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 SR 510.10
 Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 
 833.1
@@ -2094,7 +2095,7 @@ Art. 105
 Zuständigkeit bei Wohnsitz im Ausland
 
 Wohnt der Beschwerdeführer im Ausland, so ist in Abweichung von Artikel 58
-Absatz 2 ATSG124 das Versicherungsgericht seines Heimatkantons oder des Kantons
+Absatz 2 ATSG127 das Versicherungsgericht seines Heimatkantons oder des Kantons
 zuständig, in dem er seinen letzten schweizerischen Wohnsitz hatte, oder dasjenige
 eines andern Kantons, das die Parteien vereinbart haben.
 Art. 106
@@ -2131,33 +2132,32 @@ Ehegatten- und Waisenrenten bei ungenügenden Vorsorgeleistungen
 1 Der Anspruch auf Ehegatten- und Waisenrenten nach Artikel 54 des Gesetzes ent-
 
 steht auch, wenn der Tod des Versicherten höchstens fünf Jahre vor dem Inkrafttreten dieses Gesetzes eingetreten ist.
-2 Die Leistungen
+2 Die Leistungen werden in diesem Fall rückwirkend bis höchstens ein Jahr vor
 
-werden in diesem Fall rückwirkend bis höchstens ein Jahr vor
 Inkrafttreten dieses Gesetzes ausgerichtet.
-
-124
+127
 
 SR 830.1
 
 33
 
 833.1
-
 Art. 112
 
 Militärversicherung
 
 Altrechtliche Invalidenrenten
 
-1 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invalidenrenten wer-
+1 Die
 
-den weiterhin nach dem alten Recht ausgerichtet. Vorbehalten bleibt die Revision
-nach Artikel 17 ATSG125.126
+im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invalidenrenten
+werden weiterhin nach dem alten Recht ausgerichtet. Vorbehalten bleibt die Revision
+nach Artikel 17 ATSG128.129
+
 2 Die Umwandlung einer im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden
+
 Invalidenrente in eine Altersrente nach Artikel 47 findet auf Rentenbezüger Anwendung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes das 55. Altersjahr noch
 nicht vollendet haben.
-
 Art. 113
 
 Altrechtliche Integritätsschadenrenten
@@ -2176,7 +2176,7 @@ Altrechtliche Hinterlassenenrenten
 
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Hinterlassenenrenten
 werden weiterhin nach dem alten Recht ausgerichtet.
-Art. 114a127
+Art. 114a130
 
 Versicherungsfälle J + S
 
@@ -2196,13 +2196,13 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invaliden- und Hin
 einer direkten Steuer vom Einkommen und vom Vermögen belegt werden. Dies gilt
 auch für die nach Artikel 112 Absatz 2 in eine Altersrente umgewandelten Invalidenrenten.
 
-125
-126
+128
+129
 
 SR 830.1
-Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-127 Eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Juli 1994
+Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+130 Eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Juli 1994
 (AS 1994 1390; BBl 1993 II 591).
 
 34
@@ -2229,9 +2229,9 @@ Art. 119
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1994128
+Datum des Inkrafttretens: 1. Januar 1994131
 
-128
+131
 
 BRB vom 11. Nov. 1993 (AS 1993 3075).
 
@@ -2244,36 +2244,36 @@ Militärversicherung
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Bundesgesetz vom 20. September 1949129
+1. Bundesgesetz vom 20. September 1949132
 über die Militärversicherung
 Aufgehoben
 
-2. Militärorganisation130
+2. Militärorganisation133
 Art. 21
 ...
 
-3. Zivilschutzgesetz vom 23. März 1962131
+3. Zivilschutzgesetz vom 23. März 1962134
 Art. 48
 ...
 
-4. Strassenverkehrsgesetz vom 19. Dezember 1958132
+4. Strassenverkehrsgesetz vom 19. Dezember 1958135
 Art. 81
 ...
 
-129
+132
 
 [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff.,
 1982 1676 Anhang Ziff. 5 2184 Art. 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II
 414]
-130 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
+133 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
 Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
-1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
-1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang
-Ziff. 5, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
-131 [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III,
+1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412,
+1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang Ziff. 5,
+1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
+134 [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III,
 1971 751 1465 Schl- und UeB zum X. Tit. Art. 6, 1978 50 570, 1985 1649, 1990 1882
 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22. AS 1994 2626 Art. 71]
-132 SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+135 SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 36
 
@@ -2281,29 +2281,29 @@ Bundesgesetz
 
 833.1
 
-5. Bundesgesetz vom 19. Juni 1959133 über die Invalidenversicherung
+5. Bundesgesetz vom 19. Juni 1959136 über die Invalidenversicherung
 Art. 42 Abs 1 erster Satz
 ...
 
-6. Bundesgesetz vom 25. Juni 1982134 über die berufliche Alters-,
+6. Bundesgesetz vom 25. Juni 1982137 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVG)
 Art. 34 Abs. 2
 ...
 
-7. Bundesgesetz vom 20. März 1981135 über die Unfallversicherung
+7. Bundesgesetz vom 20. März 1981138 über die Unfallversicherung
 Art. 103 Abs. 1 und 3
 ...
 
-8. Arbeitslosenversicherungsgesetz vom 25. Juni 1982136
+8. Arbeitslosenversicherungsgesetz vom 25. Juni 1982139
 Art. 28 Abs. 2
 ...
 Art. 98a
 ...
 
-133
-134
-135
 136
+137
+138
+139
 
 SR 831.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 831.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
