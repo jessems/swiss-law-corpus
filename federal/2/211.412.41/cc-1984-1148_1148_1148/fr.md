@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)"
 short: "LFAIE"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20020601-fr-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20020901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20020901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.41
 
 (LFAIE)
-du 16 décembre 1983 (Etat le 7 mai 2002)
+du 16 décembre 1983 (Etat le 6 août 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de politique étrangère1;
@@ -396,12 +396,10 @@ Dispositions complémentaires et d'exécution du CC
 autorisée à acquérir d’une autre personne physique une résidence principale, une
 résidence secondaire ou de vacances, ou un appartement dans un apparthôtel. Il y a
 cas de rigueur lorsque l’aliénateur se trouve dans une situation de détresse survenue
-après coup et imprévisible, qui ne peut être écartée que par l’aliénation de l’immeuble à une personne à l’étranger. L’autorisation accordée dans ce cas est imputée sur
-le contingent cantonal d’autorisations portant sur l’acquisition de logements de
-vacances et d’appartements dans des apparthôtels.
-Art. 9
+après coup et imprévisible, qui ne peut être écartée que par l’aliénation de l’immeuble à une personne à l’étranger. ...21.
+Motifs d’autorisation dans les cantons22
 
-Motifs supplémentaires d’autorisation dans les cantons
+Art. 9
 
 1 Les cantons peuvent disposer, par la voie législative, que l’autorisation est accor-
 
@@ -414,7 +412,7 @@ logements, ou comprend de tels logements s’ils sont de construction récente;
 
 b.
 
-...21
+...23
 
 c.
 
@@ -431,18 +429,52 @@ gramme de développement approuvé selon la législation fédérale sur l’aide
 investissements dans les régions de montagne ou à une étude officielle équivalente,
 l’acquisition de logements de vacances ou d’appartements dans un apparthôtel par
 des personnes à l’étranger est nécessaire au développement du tourisme.
+4
+
+21
+22
+23
+24
+
+6
+
+L’autorisation n’est pas imputée sur le contingent:
+a.
+
+lorsque l’aliénateur a déjà été mis au bénéfice d’une autorisation d’acquérir
+le logement de vacances ou l’appartement dans un apparthôtel;
+
+b.
+
+lorsqu’elle a été octroyée en vertu de l’art. 8, al. 3;
+
+c.
+
+en cas d’acquisition d’une part de copropriété d’un logement de vacances ou
+d’un appartement dans un apparthôtel lorsque l’acquisition d’une autre part
+de copropriété du même logement ou appartement dans un apparthôtel a déjà
+été imputée sur le contingent.24
+
+Phrase abrogée par le ch. I de la LF du 22 mars 2002 (RO 2002 2467;
+FF 2002 1012 2509).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er sept. 2002 (RO 2002 2467 2468; FF 2002 1012 2509).
+Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002
+(RO 2002 2467 2468; FF 2002 1012 2509).
+
+Acquisition d'immeubles par des personnes domiciliées
+à l'étranger – LF
+
 Art. 10
+
+211.412.41
 
 Apparthôtels
 
 Est réputé apparthôtel l’hôtel nouveau ou à rénover soumis au régime de la propriété
 par étages et appartenant à l’hôtelier, à des personnes à l’étranger et, cas échéant, à
 des tiers, lorsque les conditions suivantes sont réunies:
-
-21
-
-6
-
 a.
 
 Les installations nécessaires à l’exploitation hôtelière et les appartements
@@ -460,30 +492,20 @@ L’offre de prestations, la construction et l’exploitation hôtelières appro
 ainsi que la rentabilité probable de l’hôtel sont confirmées par un rapport
 d’expertise de la Société suisse de crédit hôtelier.
 
-Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
-
-Acquisition d'immeubles par des personnes domiciliées
-à l'étranger – LF
-
-Art. 11
-
-211.412.41
+Art. 1125
 
 Contingents d’autorisations
 
-1 Après avoir consulté les gouvernements cantonaux, le Conseil fédéral fixe tous les
+1
 
-deux ans, dans les limites d’un nombre maximum prévu pour l’ensemble du pays,
-les contingents cantonaux annuels d’autorisations portant sur l’acquisition de logements de vacances et d’appartements dans des apparthôtels; ce faisant, il tient
-compte de l’intérêt supérieur du pays et de ses intérêts économiques.
-2 Il réduit ce nombre maximum par étapes. Si les intérêts économiques du pays
-l’exigent impérieusement et si ses intérêts supérieurs ne s’y opposent pas, ce nombre
-peut cependant être maintenu ou passagèrement augmenté; il ne doit cependant pas
-dépasser le nombre fixé pour la première période de deux ans.
-3 Il fixe les contingents des cantons compte tenu de leur vocation touristique, de leur
+Le Conseil fédéral fixe, dans les limites d’un nombre maximum prévu pour
+l’ensemble du pays, les contingents cantonaux annuels d’autorisations portant sur
+l’acquisition de logements de vacances et d’appartements dans des apparthôtels; ce
+faisant, il tient compte de l’intérêt supérieur du pays et de ses intérêts économiques.
+2 Le nombre maximum fixé à l’al. 1 ne doit pas dépasser 1500 unités de contingentement.
+3 Le Conseil fédéral fixe les contingents des cantons compte tenu de leur vocation
 
-programme de développement touristique et de la part de propriété foncière qui, sur
-leur territoire, est en mains étrangères.
+touristique, de leur programme de développement touristique et de la part de propriété foncière qui, sur leur territoire, est en mains étrangères.
 4 Les cantons établissent les règles relatives à la répartition de leur contingent.
 
 Art. 12
@@ -504,13 +526,30 @@ c.
 
 L’acquéreur a tenté d’éluder la loi;
 
-d.22 l’acquéreur d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, d’un
+d.26 l’acquéreur d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, d’un
 logement de vacances ou d’un appartement dans un apparthôtel, son conjoint
+
+25
+26
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er sept. 2002 (RO 2002 2467 2468; FF 2002 1012 2509).
+Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’Accord entre d’une part,
+la Confédération suisse et, d’autre part, la Communauté Européenne et ses Etats membres
+sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002
+(RO 2002 701 721; FF 1999 5440).
+
+7
+
+211.412.41
+
+Dispositions complémentaires et d'exécution du CC
+
 ou ses enfants de moins de 20 ans sont déjà propriétaires d’un immeuble de
 ce genre en Suisse;
 e.
 
-...23
+...27
 
 f.
 
@@ -524,23 +563,6 @@ Restrictions plus sévères dans les cantons
 
 de vacances et d’appartements dans des apparthôtels à des restrictions plus sévères,
 notamment:
-
-22
-
-23
-
-Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’Accord entre d’une part,
-la Confédération suisse et, d’autre part, la Communauté Européenne et ses Etats membres
-sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002
-(RO 2002 701 721; FF 1999 5440).
-Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
-
-7
-
-211.412.41
-
-Dispositions complémentaires et d'exécution du CC
-
 a.
 
 Introduire un blocage des autorisations;
@@ -586,6 +608,15 @@ doit être assortie d’une charge obligeant l’acquéreur à requérir une nou
 de constatation avant chaque modification de la situation qui pourrait justifier
 l’assujettissement.
 
+27
+
+8
+
+Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
+
+Acquisition d'immeubles par des personnes domiciliées
+à l'étranger – LF
+
 Chapitre 4
 
 Autorités et procédure
@@ -593,6 +624,8 @@ Autorités et procédure
 Art. 15
 
 Autorités cantonales
+
+211.412.41
 
 1 Chaque canton désigne:
 
@@ -614,14 +647,6 @@ Une autorité de recours.
 2 L’autorité compétente est celle du lieu où l’immeuble est sis ou, en cas d’acquisi-
 
 tion de parts de personne morale ou de participation à une société sans personnalité
-
-8
-
-Acquisition d'immeubles par des personnes domiciliées
-à l'étranger – LF
-
-211.412.41
-
 juridique, mais ayant la capacité d’acquérir, celle du lieu où se trouve la part des
 immeubles prépondérante en valeur.
 3 Le Département fédéral de justice et police tranche les conflits de compétence qui
@@ -648,7 +673,7 @@ il refuse l’autorisation.
 
 des affaires étrangères constate si l’acquéreur est un Etat étranger ou une organisation internationale relevant du droit des gens et si l’acquisition est effectuée dans un
 but d’intérêt public reconnu en Suisse.
-3 ...24
+3 ...28
 4 Sont compétents dans les autres cas, le Département fédéral de justice et police et,
 pour autant que la présente loi le prévoit, l’Office fédéral de la justice.
 
@@ -660,6 +685,17 @@ Procédure d’autorisation
 
 l’acquisition, toute personne dont l’assujettissement au régime de l’autorisation n’est
 pas d’emblée exclu doit requérir l’autorisation d’acquérir l’immeuble ou faire constater qu’elle n’est pas assujettie.
+
+28
+
+Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
+
+9
+
+211.412.41
+
+Dispositions complémentaires et d'exécution du CC
+
 2 L’autorité de première instance notifie sa décision, en la motivant et en indiquant
 
 les voies de recours, aux parties, à la commune sur le territoire de laquelle l’immeuble est sis et, avec le dossier complet, à l’autorité cantonale habilitée à recourir.
@@ -678,16 +714,6 @@ faire constater le non-assujettissement au régime de l’autorisation; il écar
 2 Le préposé au registre du commerce procède comme le conservateur du registre
 
 foncier; toutefois, lorsqu’une personne morale ou une société sans personnalité
-24
-
-Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
-
-9
-
-211.412.41
-
-Dispositions complémentaires et d'exécution du CC
-
 juridique, mais ayant la capacité d’acquérir, transfère son siège de Suisse à
 l’étranger, il la renvoie dans tous les cas devant l’autorité de première instance avant
 de la radier.
@@ -695,7 +721,7 @@ de la radier.
 
 par le préposé au registre du commerce peut faire l’objet d’un recours devant l’autorité cantonale de recours compétente au sens de la présente loi; ce recours remplace le recours devant l’autorité de surveillance du registre foncier ou du registre du
 commerce.
-4 ...25
+4 ...29
 
 Art. 19
 
@@ -710,6 +736,11 @@ soumise à autorisation.
 
 autorisation entrée en force n’est présentée, ou si l’assujettissement ne peut être
 exclu sans examen approfondi, l’autorité chargée des enchères, en informant le conservateur du registre foncier, impartit à l’acquéreur un délai de dix jours pour:
+
+29
+
+10
+
 a.
 
 Demander l’autorisation ou la constatation qu’aucune autorisation n’est
@@ -723,6 +754,12 @@ annuel de 5 pour cent devant être versé tant que subsiste cette garantie;
 c.
 
 Constituer des sûretés en garantie du paiement des frais relatifs à de nouvelles enchères.
+Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
+
+Acquisition d'immeubles par des personnes domiciliées
+à l'étranger – LF
+
+211.412.41
 
 3 Si l’acquéreur n’agit pas dans le délai prescrit ou si l’autorisation lui est refusée
 par une décision entrée en force, l’autorité chargée des enchères annule l’adjudication et ordonne de nouvelles enchères; elle en informe le conservateur du registre
@@ -734,18 +771,7 @@ de poursuites pour dettes et de faillite.
 adjudicataire est tenu de la moins-value sur le prix de la première vente ainsi que de
 tout autre dommage.
 
-25
-
-10
-
-Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
-
-Acquisition d'immeubles par des personnes domiciliées
-à l'étranger – LF
-
 Art. 20
-
-211.412.41
 
 Recours devant l’autorité cantonale
 
@@ -788,9 +814,21 @@ a.
 Le Tribunal fédéral pour les recours de droit administratif contre les décisions des autorités de recours cantonales et celles du Département fédéral de
 justice et police;
 
-b.26 Le Conseil fédéral pour les recours contre les décisions du Département
+b.30 Le Conseil fédéral pour les recours contre les décisions du Département
 fédéral des affaires étrangères;
+
+30
+
+Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
+1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+
+11
+
+211.412.41
+
 c.
+
+Dispositions complémentaires et d'exécution du CC
 
 Le Département fédéral de justice et police pour les recours contre les décisions de l’Office fédéral de la justice.
 
@@ -804,19 +842,7 @@ le Tribunal fédéral.
 dées sur le droit public cantonal; toutefois, si le recours est formé pour violation
 d’une disposition du droit cantonal autonome, le pouvoir d’examen du Tribunal
 fédéral est limité à l’arbitraire.
-
-26
-
-Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
-
-11
-
-211.412.41
-
 Art. 22
-
-Dispositions complémentaires et d'exécution du CC
 
 Administration des preuves
 
@@ -859,6 +885,14 @@ prêtent entraide.
 2 Les autorités et les fonctionnaires qui, en cette qualité, constatent ou apprennent
 
 qu’une infraction a été commise, sont tenus de la dénoncer dans les plus brefs délais
+
+12
+
+Acquisition d'immeubles par des personnes domiciliées
+à l'étranger – LF
+
+211.412.41
+
 à l’autorité cantonale compétente pour la poursuite pénale, à l’autorité cantonale
 habilitée à recourir ou à l’Office fédéral de la justice.
 3 Les autorités compétentes communiquent à l’Office fédéral de la justice les ren-
@@ -866,11 +900,6 @@ habilitée à recourir ou à l’Office fédéral de la justice.
 seignements nécessaires à l’établissement et à la publication d’une statistique sur
 l’acquisition d’immeubles par des personnes à l’étranger; l’Office fédéral de la justice communique aux autorités compétentes les informations sur les faits dont
 dépend l’assujettissement au régime de l’autorisation ou l’octroi de celle-ci.
-
-12
-
-Acquisition d'immeubles par des personnes domiciliées
-à l'étranger – LF
 
 Chapitre 5
 Section 1
@@ -881,14 +910,12 @@ Droit administratif
 Art. 25
 
 Révocation de l’autorisation et constatation ultérieure de
-l’assujettissement27
-
-211.412.41
+l’assujettissement31
 
 1 L’autorisation est révoquée d’office, lorsque l’acquéreur l’a obtenue frauduleusement en fournissant des indications inexactes ou lorsque, malgré une mise en
 demeure, il ne respecte pas une charge.
 1bis L’assujettissement au régime de l’autorisation est constaté d’office ultérieurement lorsque l’acquéreur a fourni à l’autorité compétente, au conservateur du registre foncier ou au préposé au registre du commerce des indications inexactes ou
-incomplètes sur des faits dont pourrait dépendre cet assujettissement.28
+incomplètes sur des faits dont pourrait dépendre cet assujettissement.32
 2 Les sanctions prévues par la législation sur les étrangers sont réservées.
 
 Section 2
@@ -905,6 +932,9 @@ au bénéfice d’une autorisation restent sans effets en l’absence d’autori
 en force.
 2 Ils sont nuls lorsque:
 
+31
+32
+
 a.
 
 L’acquéreur exécute l’acte juridique sans demander une autorisation ou
@@ -914,6 +944,17 @@ b.
 
 L’autorité a refusé l’autorisation ou l’a révoquée par une décision passée en
 force;
+
+Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
+1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
+(RO 1997 2086 2089; FF 1997 II 1115).
+
+13
+
+211.412.41
+
+Dispositions complémentaires et d'exécution du CC
 
 c.
 
@@ -928,9 +969,6 @@ première instance ait préalablement refusé l’autorisation.
 3 L’inefficacité et la nullité sont prises en considération d’office.
 4 Elles ont les conséquences suivantes:
 
-27
-28
-
 a.
 
 Les prestations promises ne sont pas exigibles;
@@ -939,20 +977,9 @@ b.
 
 Les prestations fournies peuvent être répétées dans le délai d’une année dès
 la connaissance du droit de répétition ou, en cas de procédure pénale, dès la
-
-Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
-Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
-(RO 1997 2086 2089; FF 1997 II 1115).
-
-13
-
-211.412.41
-
-Dispositions complémentaires et d'exécution du CC
-
 clôture de cette procédure, mais au plus tard dans les dix ans qui suivent
 l’exécution de ces prestations;
+
 c.
 
 L’action en cessation de l’état illicite est intentée d’office.
@@ -963,7 +990,7 @@ Action en cessation de l’état illicite
 
 1 L’autorité cantonale habilitée à recourir ou, si elle n’agit pas, l’Office fédéral de la
 
-justice, intente contre les parties:29
+justice, intente contre les parties:33
 a.
 
 Une action en rétablissement de l’état antérieur lorsque l’immeuble a été
@@ -973,7 +1000,7 @@ b.
 
 Une action en dissolution d’une personne morale et en dévolution de son
 patrimoine à la corporation publique, dans le cas particulier visé à l’art. 57,
-al. 3, du code civil suisse30.
+al. 3, du code civil suisse34.
 
 2 Si le rétablissement de l’état antérieur se révèle impossible ou inopportun, le juge
 ordonne les enchères publiques conformément aux prescriptions sur la réalisation
@@ -999,21 +1026,8 @@ pénale, s’il est plus long.
 5 L’art. 975, al. 2, du code civil est applicable en matière de protection des droits
 réels acquis de bonne foi et de dommages-intérêts.
 
-Section 3
-
-Droit pénal
-
-Art. 28
-
-Actes visant à éluder le régime de l’autorisation
-
-1 Celui qui, intentionnellement, aura mis à exécution un acte juridique nul en raison
-
-du défaut d’autorisation ou qui, en sa qualité d’héritier tenu de requérir une autorisation, n’aura pas demandé celle-ci dans le délai prescrit, sera puni de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
-2 Si l’auteur a agi par métier, la peine sera l’emprisonnement pour 6 mois au moins.
-
-29
-30
+33
+34
 
 14
 
@@ -1024,8 +1038,20 @@ RS 210
 Acquisition d'immeubles par des personnes domiciliées
 à l'étranger – LF
 
+Section 3
+
+Droit pénal
+
+Art. 28
+
+Actes visant à éluder le régime de l’autorisation
+
 211.412.41
 
+1 Celui qui, intentionnellement, aura mis à exécution un acte juridique nul en raison
+
+du défaut d’autorisation ou qui, en sa qualité d’héritier tenu de requérir une autorisation, n’aura pas demandé celle-ci dans le délai prescrit, sera puni de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
+2 Si l’auteur a agi par métier, la peine sera l’emprisonnement pour 6 mois au moins.
 3 Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à 50 000 francs.
 4 Si l’auteur rétablit l’état antérieur, le juge pourra atténuer la peine.
 
@@ -1039,7 +1065,7 @@ du registre foncier ou au préposé au registre du commerce des indications inex
 ou incomplètes sur des faits dont pourrait dépendre l’assujettissement au régime de
 l’autorisation ou l’octroi de celle-ci, ou qui aura astucieusement exploité une erreur
 de l’autorité, sera puni de l’emprisonnement ou de l’amende jusqu’à 100 000
-francs.31
+francs.35
 2 Celui qui, par négligence, aura fourni des indications inexactes ou incomplètes,
 sera puni de l’amende jusqu’à 50 000 francs.
 
@@ -1065,8 +1091,22 @@ Celui qui n’aura pas donné suite à l’injonction de fournir des renseigneme
 produire des documents à lui notifiée par l’autorité compétente sous la menace des
 peines prévues par le présent art., sera puni des arrêts ou de l’amende jusqu’à 50 000
 francs. Il n’encourra aucune peine, s’il peut se prévaloir du secret professionnel au
-sens de l’art. 321 du code pénal suisse32.
+sens de l’art. 321 du code pénal suisse36.
+
+35
+36
+
+Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
+1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+RS 311.0. Actuellement «et 321bis».
+
+15
+
+211.412.41
+
 Art. 32
+
+Dispositions complémentaires et d'exécution du CC
 
 Prescription
 
@@ -1087,20 +1127,7 @@ Par dix ans pour les délits.
 
 2 La peine infligée pour une contravention se prescrit par cinq ans.
 
-31
-32
-
-Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
-RS 311.0. Actuellement «et 321bis».
-
-15
-
-211.412.41
-
 Art. 33
-
-Dispositions complémentaires et d'exécution du CC
 
 Dévolution d’avantages patrimoniaux illicites
 
@@ -1110,14 +1137,14 @@ supprimé ensuite d’une action, doit être tenu, avant l’expiration du déla
 être poursuivie ou condamnée, de payer au canton un montant correspondant à cet
 avantage.
 2 Les dons et autres avantages sont dévolus conformément à l’art. 59 du code pénal
-suisse33.
+suisse37.
 
 Art. 34
 
 Infractions commises dans la gestion d’une entreprise
 
 Les dispositions des art. 6 et 7 de la loi fédérale 22 mars 1974 sur le droit pénal
-administratif34 s’appliquent par analogie aux infractions commises dans la gestion
+administratif38 s’appliquent par analogie aux infractions commises dans la gestion
 d’une entreprise.
 Art. 35
 
@@ -1126,8 +1153,21 @@ Poursuite pénale
 1 La poursuite pénale incombe aux cantons.
 2 Toutes les décisions d’ouverture ainsi que les décisions de classement de procédure pénale, ou les ordonnances de non-lieu, les prononcés administratifs et les jugements pénaux doivent être communiqués immédiatement et gratuitement au Ministère public de la Confédération; celui-ci peut en tout temps exiger d’être renseigné
 sur l’état d’une procédure.
-3 Les art. 258 et 259 de la loi fédérale du 15 juin 1934 sur la procédure pénale35 sont
+3 Les art. 258 et 259 de la loi fédérale du 15 juin 1934 sur la procédure pénale39 sont
 applicables.
+
+37
+38
+39
+
+16
+
+RS 311.0. Actuellement «et 321bis».
+RS 313.0
+RS 312.0
+
+Acquisition d'immeubles par des personnes domiciliées
+à l'étranger – LF
 
 Chapitre 6
 
@@ -1137,52 +1177,36 @@ Art. 36
 
 Dispositions d’exécution
 
+211.412.41
+
 1 Le Conseil fédéral et les cantons édictent les dispositions d’exécution nécessaires.
 2 Les cantons peuvent arrêter provisoirement par voie d’ordonnance non sujette au
 
 référendum, en sus des dispositions d’exécution nécessaires, les dispositions législatives complémentaires qu’ils ont la compétence d’édicter en vertu de la présente
 loi; ces ordonnances cessent d’être applicables à l’entrée en vigueur de dispositions
 législatives, mais au plus tard trois ans après l’entrée en vigueur de la présente loi.
-3 Les dispositions cantonales sont soumises à l’approbation de la Confédération36.
+3 Les dispositions cantonales sont soumises à l’approbation de la Confédération40.
+
 Les dispositions que les communes édictent doivent être portées à la connaissance
 de l’Office fédéral de la justice.
-33
-34
-35
-36
-
-16
-
-RS 311.0. Actuellement «et 321bis».
-RS 313.0
-RS 312.0
-Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-
-Acquisition d'immeubles par des personnes domiciliées
-à l'étranger – LF
-
 Art. 37
-
-211.412.41
 
 Abrogation et modification d’autres dispositions
 
-1 L’arrêté fédéral du 23 mars 196137 sur l’acquisition d’immeubles par des person-
+1 L’arrêté fédéral du 23 mars 196141 sur l’acquisition d’immeubles par des person-
 
 nes domiciliées à l’étranger est abrogé.
-2 La loi fédérale du 23 juin 195038 concernant la protection des ouvrages militaires
+2 La loi fédérale du 23 juin 195042 concernant la protection des ouvrages militaires
 est modifiée comme il suit:
 
-Art. 3, al. 1bis39
+Art. 3, al. 1bis43
 ...
 Art. 38
 
 Dispositions transitoires
 
 La présente loi et ses dispositions d’exécution s’appliquent aux autorisations accordées en première instance après l’entrée en vigueur de la présente loi, dans la mesure
-où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur40.
+où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur44.
 Art. 39
 
 Contingents d’autorisations
@@ -1190,37 +1214,22 @@ Contingents d’autorisations
 Pour la première période de deux ans, le Conseil fédéral fixe le nombre maximum,
 prévu pour l’ensemble du pays, des autorisations d’acquérir des logements de
 vacances et des appartements dans des apparthôtels à deux tiers au plus du nombre
-moyen des autorisations d’acquérir des résidences secondaires, délivrées conformément au droit antérieur pendant les cinq années précédant l’entrée en vigueur de la
-présente loi.
-Art. 40
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Elle entre en vigueur le 1er janvier 1985 si, avant cette date, l’initiative populaire
-«contre le bradage du sol national» est retirée ou rejetée41. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
-
-Dispositions finales de la modification du 30 avril 199742
-1 La présente modification s’applique aux actes juridiques qui ont été conclus avant
-
-son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas encore
-fait l’objet d’une décision entrée en force.
-37
-38
-39
-40
+moyen des autorisations d’acquérir des résidences secondaires, délivrées conformé40
 
 41
 42
+43
+44
 
+Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
 [RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914]
 RS 510.518
 Cet alinéa est abrogé.
 [RO 1972 1074. RO 1974 94 art. 26]
 [RO 1974 109, 1975 1303, 1976 607. RO 1976 2389 art. 5 al. 3]
 [RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-L’initiative a été rejetée le 20 mai 1984 (FF 1984 II 1019).
-RO 1997 2086; FF 1997 II 1115
 
 17
 
@@ -1228,6 +1237,21 @@ RO 1997 2086; FF 1997 II 1115
 
 Dispositions complémentaires et d'exécution du CC
 
+ment au droit antérieur pendant les cinq années précédant l’entrée en vigueur de la
+présente loi.
+Art. 40
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Elle entre en vigueur le 1er janvier 1985 si, avant cette date, l’initiative populaire
+«contre le bradage du sol national» est retirée ou rejetée45. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
+
+Dispositions finales de la modification du 30 avril 199746
+1 La présente modification s’applique aux actes juridiques qui ont été conclus avant
+
+son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas encore
+fait l’objet d’une décision entrée en force.
 2 Les charges découlant d’une autorisation sont caduques de par la loi lorsque le
 
 nouveau droit ne les prescrit plus ou qu’il n’assujettit plus l’acquisition au régime de
@@ -1236,21 +1260,25 @@ l’autorisation; leur radiation au registre foncier intervient sur requête de 
 charge est ou non caduque de par la loi, il renvoie le requérant devant l’autorité de
 première instance; l’art. 18, al. 1, est applicable par analogie.
 
-Dispositions finales de la modification du 8 octobre 199943
-Les dispositions finales de la modification du 30 avril 199744 sont applicables par
+Dispositions finales de la modification du 8 octobre 199947
+Les dispositions finales de la modification du 30 avril 199748 sont applicables par
 analogie à la présente modification.
 
-Dispositions finales de la modification du 14 décembre 200145
+Dispositions finales de la modification du 14 décembre 200149
 La présente modification s’applique aussi aux actes juridiques qui ont été conclus
 avant son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas
 encore fait l’objet d’une décision entrée en force.
 
-43
-44
 45
+46
+47
+48
+49
 
 18
 
+L’initiative a été rejetée le 20 mai 1984 (FF 1984 II 1019).
+RO 1997 2086; FF 1997 II 1115
 RO 2002 701; FF 1999 5440
 RO 1997 2086
 RO 2002 685; FF 2001 4729
