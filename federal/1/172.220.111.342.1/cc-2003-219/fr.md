@@ -4,8 +4,8 @@ sr: "172.220.111.342.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/219"
 title: "Ordonnance du DDPS du 15 mai 2003 sur les allocations dans le service de vol du DDPS (Ordonnance sur les allocations de vol du DDPS)"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/219/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-219-20030601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/219/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-219-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DDPS
 sur les allocations dans le service de vol du DDPS
 (Ordonnance sur les allocations de vol du DDPS)
-du 15 mai 2003 (Etat le 3 juin 2003)
+du 15 mai 2003 (Etat le 21 décembre 2004)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -53,10 +53,11 @@ photographes de bord de carrière;
 f.
 
 membres de l’équipage qui, à bord de l’aéronef, contribuent à l’exécution de
-la mission de vol.
+la mission de vol;
 
-2 Elle règle les allocations pour les catégories de personnel suivantes du Groupement
-de l’armement:
+g.2 pilotes de transport civils du Service de transport aérien de la Confédération
+(STAC).
+2 Elle règle les allocations pour les catégories de personnel suivantes d’armasuisse3:
 
 a.
 
@@ -65,6 +66,21 @@ pilotes d’essai;
 b.
 
 ingénieurs pour les essais en vol;
+
+RO 2003 1271
+1
+RS 172.220.111.3
+2
+Introduite par le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5009).
+3
+Nouvelle expression selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5009).
+Il a été tenu compte de cette modification dans tout le présent texte.
+
+1
+
+172.220.111.342.1
+
+Personnel fédéral
 
 c.
 
@@ -76,14 +92,6 @@ d.
 les membres de l’équipage qui, à bord de l’aéronef, contribuent à l’exécution
 de la mission de vol.
 
-RO 2003 1271
-1
-RS 172.220.111.3
-
-1
-
-172.220.111.342.1
-
 Section 2
 
 Personnel des Forces aériennes
@@ -92,16 +100,14 @@ Art. 2
 
 Allocations
 
-Personnel fédéral
+1 Les pilotes militaires de carrière, les pilotes de transport civils du STAC, les opé-
 
-1 Les pilotes militaires de carrière, les opérateurs de bord de carrière, les opérateurs
-
-FLIR de carrière, les éclaireurs parachutistes de carrière et les photographes de bord
-de carrière bénéficient d’une allocation conformément à l’annexe 1 pour les exigences particulières imposées par le service de vol, l’engagement accru dans ce cadre et
-le risque élevé qu’ils courent.
+rateurs de bord de carrière, les opérateurs FLIR de carrière, les éclaireurs parachutistes de carrière et les photographes de bord de carrière bénéficient d’une allocation
+conformément à l’annexe 1 pour les exigences particulières imposées par le service
+de vol, l’engagement accru dans ce cadre et le risque élevé qu’ils courent.4
 2 L’allocation des pilotes militaires de carrière selon l’annexe 1 est réduite comme
-suit:
 
+suit:
 a.
 
 classes de traitement 30 et 31: réduction de 10 %;
@@ -122,23 +128,37 @@ et le commandant de brigade ne sont pas concernés par la réduction prévue à 
 au-delà ou qui exercent une fonction en dehors des Forces aériennes n’ont pas droit
 à l’allocation prévue à l’al. 1.
 5 Les membres de l’équipage qui, à bord de l’aéronef, contribuent à l’exécution de la
+
 mission de vol, bénéficient d’une allocation par minute de vol conformément à
 l’annexe 3.
-
-Art. 3
+Art. 35
 
 Début du droit aux allocations
 
-Ont droit à une allocation conformément à l’annexe 1 les pilotes militaires de carrière qui ont accompli avec succès l’école de pilotes des Forces aériennes, les éclaireurs parachutistes de carrière au terme de leur période d’essai et les autres ayants
-droit après l’obtention de leur brevet.
+Ont droit à une allocation conformément à l’annexe 1 les pilotes militaires de carrière qui ont accompli avec succès l’école de pilotes des Forces aériennes, les pilotes
+de transport civils du STAC dès le début de l’emploi correspondant, les éclaireurs
+parachutistes de carrière au terme de leur période d’essai et les autres ayants droit
+après l’obtention de leur brevet.
+
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5009).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5009).
+
+Allocations de vol du DDPS
 
 Section 3
 
-Personnel du Groupement de l’armement
+Personnel d’armasuisse
 
 Art. 4
 
 Allocations pour les pilotes d’essai
+
+172.220.111.342.1
 
 Les pilotes d’essai bénéficient d’une allocation conformément à l’annexe 2 pour les
 exigences particulières imposées par le service de vol et le risque élevé inhérent aux
@@ -151,14 +171,7 @@ pour les autres membres de l’équipage
 Les ingénieurs effectuant des essais en vol et les autres membres de l’équipage cités
 à l’art. 1, al. 2, let. b et d, bénéficient d’une allocation par minute de vol échelonnée
 en fonction des exigences conformément à l’annexe 3.
-
-2
-
-Allocations de vol du DDPS
-
 Art. 6
-
-172.220.111.342.1
 
 Allocations pour les opérateurs de bord S+T
 
@@ -173,7 +186,7 @@ Art. 7
 Assurance
 
 Les allocations sont assurées conformément à l’ordonnance du 18 décembre 2002
-relative à l’assurance des employés de l’administration fédérale dans la Caisse fédérale de pensions PUBLICA (OAEP)2.
+relative à l’assurance des employés de l’administration fédérale dans la Caisse fédérale de pensions PUBLICA (OAEP)6.
 Art. 8
 
 Interruption du service de vol
@@ -181,15 +194,29 @@ Interruption du service de vol
 1 Les personnes qui, pour des raisons médicales, doivent interrompre momentané-
 
 ment le service de vol, cesser le service pour cause de maladie, d’accident ou de
-maternité ou pour des raisons médicales ou à cause d’une baisse de prestation physique ou mentale, interrompre définitivement le service de vol, mais qui restent occupées dans l’administration fédérale, ont droit à l’allocation prévue à l’art. 2, al. 1,
-et aux art. 4 et 6, aussi longtemps qu’elles ont droit à la prestation due par
+maternité ou pour des raisons médicales ou à cause d’une baisse de prestation physique ou mentale, interrompre définitivement le service de vol, mais qui restent
+occupées dans l’administration fédérale, ont droit à l’allocation prévue à l’art. 2,
+al. 1, et aux art. 4 et 6, aussi longtemps qu’elles ont droit à la prestation due par
 l’employeur à l’employé en cas d’empêchement de travailler selon l’art. 29, al. 1, de
-la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)3.
+la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)7.
+
+6
+7
+
+RS 172.222.020
+RS 172.220.1
+
+3
+
+172.220.111.342.1
+
+Personnel fédéral
+
 2 Les personnes qui, pour des raisons médicales, doivent abandonner définitivement
 
 le service de vol et n’ont pas droit à une rente de l’AI ont droit en cas d’invalidité
-professionnelle totale ou partielle constatée conformément à l’art. 48 de l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan de base de la Caisse fédérale de pensions4 ou à l’art. 42 de l’ordonnance du 25 avril 2001 relative à
-l’assurance dans le plan complémentaire de la Caisse fédérale de pensions5, indépendamment de leur âge, à une rente d’invalidité professionnelle de PUBLICA.
+professionnelle totale ou partielle constatée conformément à l’art. 48 de l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan de base de la Caisse fédérale de pensions8 ou à l’art. 42 de l’ordonnance du 25 avril 2001 relative à
+l’assurance dans le plan complémentaire de la Caisse fédérale de pensions9, indépendamment de leur âge, à une rente d’invalidité professionnelle de PUBLICA.
 
 Section 5
 
@@ -199,44 +226,23 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 janvier 1996 sur l’indemnisation des pilotes d’essai du Groupement de l’armement pour des prestations extraordinaires6 et le règlement sur le
-service de vol du 19 décembre 1972 du Groupement de l’armement7 sont abrogés.
-2
-3
-4
-5
-6
-7
-
-RS 172.222.020
-RS 172.220.1
-RS 172.222.034.1
-RS 172.222.034.2
-Verordnung vom 12. Januar 1996 über die Vergütung für ausserordentliche
-Dienstleistungen der Testpiloten der Gruppe Rüstung, non publiée, non traduite
-Flugdienstreglement vom 19. Dezember 1972 der Gruppe für Rüstungsdienste,
-non publié, non traduit
-
-3
-
-172.220.111.342.1
-
+L’ordonnance du 12 janvier 1996 sur l’indemnisation des pilotes d’essai du Groupement de l’armement pour des prestations extraordinaires10 et le règlement sur le
+service de vol du 19 décembre 1972 du Groupement de l’armement11 sont abrogés.
 Art. 10
-
-Personnel fédéral
 
 Dispositions transitoires
 
 1 En cas de réduction du salaire global, allocations y comprises, le salaire nominal
 
-acquis est garanti durant deux ans. Les indemnités prévues à l’art. 22 de l’ordonnance du 5 décembre 1994 sur le service de vol militaire8 ne sont pas considérées
+acquis est garanti durant deux ans. Les indemnités prévues à l’art. 22 de l’ordonnance du 5 décembre 1994 sur le service de vol militaire12 ne sont pas considérées
 comme des allocations.
 2 Les employés qui, au terme de la période durant laquelle leur salaire est garanti
 
 selon l’al. 1, ont atteint l’âge de 57 ans, ne subissent pas de réduction du salaire global, allocations y comprises.
-3 Les pilotes militaires de carrière qui, au moment de l’entrée en vigueur de la présente ordonnance, ont entre quatre et six ans d’ancienneté, reçoivent, jusqu’au début
-de la septième année d’engagement, l’allocation dont ils bénéficiaient jusqu’alors.
+3 Les pilotes militaires de carrière qui, au moment de l’entrée en vigueur de la pré-
 
+sente ordonnance, ont entre quatre et six ans d’ancienneté, reçoivent, jusqu’au début
+de la septième année d’engagement, l’allocation dont ils bénéficiaient jusqu’alors.
 Art. 11
 
 Entrée en vigueur
@@ -244,17 +250,26 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juin 2003.
 
 8
+9
+10
+11
+12
 
 4
 
-[RO 1995 98, 1996 806 1227, 1999 883, 2000 1743, 2002 1.
-RO 2003 1302 art. 33]. Voir actuellement l’O du 9 mai 2003 (RS 512.271)
+RS 172.222.034.1
+RS 172.222.034.2
+Verordnung vom 12. Januar 1996 über die Vergütung für ausserordentliche Dienstleistungen der Testpiloten der Gruppe Rüstung, non publiée, non traduite
+Flugdienstreglement vom 19. Dezember 1972 der Gruppe für Rüstungsdienste,
+non publié, non traduit
+[RO 1995 98, 1996 806 1227, 1999 883, 2000 1743, 2002 1. RO 2003 1302 art. 33].
+Voir actuellement l’O du 9 mai 2003 (RS 512.271)
 
 172.220.111.342.1
 
 Allocations de vol du DDPS
 
-Annexe 1
+Annexe 113
 (art. 2 et 6)
 
 Allocations pour le personnel des Forces aériennes et du S+T
@@ -307,6 +322,23 @@ de carrière
 
 11 226
 
+7
+
+Pilotes de transport civils
+du STAC
+
+a. de la première à la troisième année
+b. de la quatrième à la sixième année
+c. à partir de la septième année
+
+13
+
+Mise à jour selon le ch. II de l’O du DDPS du 3 déc. 2004 (RO 2004 5009).
+
+14 160
+19 211
+36 715
+
 5
 
 172.220.111.342.1
@@ -345,7 +377,6 @@ Francs
 Allocations de vol du DDPS
 
 172.220.111.342.1
-
 Annexe 3
 (art. 2 et 5)
 
@@ -353,26 +384,26 @@ Allocations pour les ingénieurs effectuant des essais en vol et
 pour les autres membres de l’équipage
 L’allocation par minute de vol pour les ingénieurs effectuant des essais en vol et
 pour les autres membres de l’équipage dans le service de vol des Forces aériennes
-ou du Groupement de l’armement est la suivante:
+ou d’armasuisse est la suivante:
 Francs
 
 1. 2.50
 
 a. pour les vols avec des aéronefs, des systèmes, des armes ou des
 équipements qui ne sont pas régulièrement admis à circuler;
-b. pour les vols d’évaluation, de réception et de contrôle, les vols à
-la limite de l’enveloppe et les vols photographiques au moyen
+b. pour les vols d’évaluation, de réception et de contrôle, les vols
+à la limite de l’enveloppe et les vols photographiques au moyen
 d’avions de combat.
 
 2. 0.70
 
 pour les vols avec des aéronefs qui sont régulièrement admis
 à circuler:
-a. dans le cadre d’essais ou de tâches de vol du Groupement de
-l’armement, y compris les survols à des fins de préparation et
-d’exploitation d’aéronefs sur des places extérieures;
-b. dans le cadre de l’exploitation de vol des Forces aériennes, par
-exemple en qualité de membre de l’équipage exerçant les
+a. dans le cadre d’essais ou de tâches de vol d’armasuisse,
+y compris les survols à des fins de préparation et d’exploitation
+d’aéronefs sur des places extérieures;
+b. dans le cadre de l’exploitation de vol des Forces aériennes,
+par exemple en qualité de membre de l’équipage exerçant les
 fonctions de mécanicien d’accompagnement.
 
 7
