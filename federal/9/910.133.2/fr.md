@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Ordonnance de l'OFAG du 29 mars 2000 sur la gestion des exploitations d'estivage"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ des exploitations d’estivage
 
 910.133.2
 
-du 29 mars 2000 (Etat le 29 avril 2003)
+du 29 mars 2000 (Etat le 27 avril 2004)
 
 L’Office fédéral de l’agriculture,
 vu les art. 4, al. 3, 6, al. 5, 7, al. 3, et 9, al. 1, de l’ordonnance du 29 mars 2000 sur
 les contributions d’estivage1,2
 arrête:
-
 Art. 1
 
 Plan d’exploitation
@@ -48,7 +47,7 @@ e.
 
 l’aptitude des surfaces à une utilisation par les différentes catégories d’animaux.
 
-2 Le plan d’exploitation fixe:
+2 Le plan d’exploitation fixe:0
 
 a.
 
@@ -94,7 +93,6 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 24 avril 2002 (RO 2002 17
 1
 
 910.133.2
-
 Art. 2
 
 Agriculture
@@ -134,10 +132,11 @@ surfaces relevant de la protection de la nature, grevées d’une interdiction d
 pacage.
 
 2 Les crêtes et les surfaces de haute altitude ayant une couverture neigeuse prolongée
+
 ou une période de végétation très courte et qui sont connues pour être particulièrement appréciées des moutons ne peuvent pas être utilisées comme pâturages permanents.
 3 L’exploitant reporte sur un plan les surfaces pâturables, ainsi que les surfaces non
-pâturables et celles qui ne le sont que partiellement.
 
+pâturables et celles qui ne le sont que partiellement.
 Art. 3
 
 Surface pâturable nette
@@ -150,41 +149,37 @@ Charge maximale et définition des systèmes de pacage pour moutons
 1 La charge maximale en moutons est fixée à l’annexe.
 2 Il y a surveillance permanente par le berger lorsque:
 
+a.4 le troupeau est mené par un berger accompagné de chiens et est conduit quotidiennement à un pâturage choisi par le berger;
+b.5 la surface pâturable est répartie en secteurs et consignée sur un plan;
+c.
+
 3
+4
+5
 
 2
-
-a.
-
-les troupeaux sont gérés par un berger avec l’aide de chiens;
-
-b.
-
-le troupeau est conduit journalièrement à un pâturage choisi par le berger;
-
-c.
 
 l’utilisation des pâturages est appropriée et le pacage équilibré, sans pâture
 excessive;
 
-d.
-
-la durée de séjour sur une même surface pâturable ne dépasse pas une semaine;
-
-e.
-
-le troupeau est gardé sans interruption par un berger;
-
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 24 avril 2002 (RO 2002 1782).
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 20 avril 2004 (RO 2004 2087).
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 20 avril 2004 (RO 2004 2087).
 
 Gestion des exploitations d’estivage – O de l’OFAG
 
 910.133.2
 
-f.
+d.6 la durée de séjour dans un même secteur ou sur une même surface pâturable
+n’excède pas deux semaines et qu’une même surface sert de nouveau au pacage, au plus tôt quatre semaines après;
+e.
 
-les places pour la nuit sont gardées par un berger ou clôturées et servent une
-semaine au plus sans interruption, et
+le troupeau est gardé sans interruption par un berger;
+
+f.7
+
+les places pour la nuit sont choisies et utilisées de manière à éviter des
+dommages écologiques, et
 
 g.
 
@@ -243,13 +238,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2000.
 
+6
+7
+
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 20 avril 2004 (RO 2004 2087).
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 20 avril 2004 (RO 2004 2087).
+
 3
 
 910.133.2
 
 Agriculture
 
-Annexe4
+Annexe8
 (art. 4)
 
 Charge maximale des pâturages en moutons
@@ -276,9 +277,9 @@ jusqu’à 1000 m
 1000 à 1400 m
 plus de 1400 m
 
-Troupeau sous sur6–10
-veillance permanente 5– 8
-d’un berger ou pâturage
+Troupeau sous surveil- 6–10
+lance permanente d’un 5– 8
+berger ou pâturage
 3– 6
 tournant
 
@@ -308,9 +309,9 @@ de bétail bovin; terrains
 en pente moyenne, rendements et composition
 botanique moyens
 
-Troupeau sous sur4–5
-veillance permanente
-d’un berger ou pâturage
+Troupeau sous surveil- 4–5
+lance permanente d’un
+berger ou pâturage
 tournant
 
 0,3–0,5
@@ -330,9 +331,9 @@ moyenne, rendements et
 composition botanique
 moyens
 
-Troupeau sous sur2–3
-veillance permanente
-d’un berger ou pâturage
+Troupeau sous surveil- 2–3
+lance permanente d’un
+berger ou pâturage
 tournant
 
 0,2–0,3
@@ -355,7 +356,7 @@ Les valeurs inférieures s’appliquent en principe pour les sites défavorables
 (raides, ombrageux, humides ou secs).
 b Moyenne pondérée des moutons estivés = 0,0861 UGB
 
-4
+8
 
 4
 
