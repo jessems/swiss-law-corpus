@@ -4,16 +4,18 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-812.214.11
 Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe
-vom 9. November 2001 (Stand am 18. November 2003)
+
+812.214.11
+
+vom 9. November 2001 (Stand am 24. Februar 2004)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -29,8 +31,8 @@ a.
 Pharmacopoea Europaea, 4. Ausgabe (Ph. Eur. 4), vom Mai 20013, Nachtrag
 4.1 zur Pharmacopoea Europaea vom Juli 20013, Nachtrag 4.2 zur Pharmacopoea Europaea vom November 20013, Nachtrag 4.3 zur Pharmacopoea
 Europaea vom Januar 20023, Nachtrag 4.4 zur Pharmacopoea Europaea vom
-März 20023, Nachtrag 4.5 zur Pharmacopoea Europaea vom Juni 20024 und
-Nachtrag 4.6 zur Pharmacopoea Europaea vom November 20024;
+März 20023, Nachtrag 4.5 zur Pharmacopoea Europaea vom Juni 20024,
+Nachtrag 4.6 zur Pharmacopoea Europaea vom November 20024 und Nachtrag 4.7 zur Pharmacopoea Europaea vom März 20034;
 
 b.
 
@@ -47,8 +49,8 @@ AS 2001 3008
 1
 SR 812.21
 2
-Fassung gemäss Ziff. I der V des Instituts vom 30. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4041).
+Fassung gemäss Ziff. I der V des Instituts vom 12. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1033).
 3
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
 und die deutsche Fassung können beim BBL Vertrieb Publikationen, 3003 Bern, zu den in
