@@ -1,0 +1,63 @@
+---
+jurisdiction: "BS"
+number: "164.620"
+title: "Verordnung betreffend die Kollegiengeldentschädigung für ausserordentliche Professoren, Ehrendozenten, Privatdozenten und emeritierte Dozenten ohne bezahlten Lehrauftrag"
+lang: "de"
+version: "1980-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.620/versions/3261/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4171"
+format: "lexwork"
+---
+
+164.620
+
+Verordnung betreffend die Kollegiengeldentschädigung für ausserordentliche Professoren, Ehrendozenten, Privatdozenten und emeritierte Dozenten ohne bezahlten Lehrauftrag
+
+Vom 4. August 1980 (Stand 1. Oktober 1980)
+
+Der Regierungsrat des Kantons Basel-Stadt erlässt,
+
+gestützt auf § 2 des Universitätsgesetzes vom 14. Januar 1937[^1],
+
+folgende Verordnung:
+
+###### § 1 Kollegiengeldentschädigung
+
+<sup>1</sup> Für Lehrveranstaltungen an der Universität Basel erhalten, unter Vorbehalt von § 2, die ausserordentlichen Professoren, die Ehrendozenten, die Privatdozenten und die emeritierten Dozenten ohne bezahlten Lehrauftrag eine Kollegiengeldentschädigung von
+
+CHF 500 für eine im Semester gelesene Wochenstunde
+
+CHF 40 pro Einzelstunde bei Mitwirkung an gemeinsamen Lehrveranstaltungen.
+
+<sup>2</sup> Die Entschädigung darf jedoch insgesamt CHF 1'000 pro Semester nicht überschreiten.
+
+###### § 2 Ausnahmen
+
+<sup>1</sup> Keine Kollegiengeldentschädigung erhalten,
+
+- a) die Inhaber vollamtlicher Stellen beim Kanton Basel-Stadt oder vom Kanton Basel-Stadt subventionierter Institutionen, zu deren Stellenbild eine Lehrtätigkeit von gehobenem Niveau im universitären Bereich gehört (Lohnklasse 12 und höher),
+- b) die Lehrkräfte der öffentlichen Schulen, die mit Rücksicht auf ihre Lehrverpflichtung unter Belassung des Lohnes entlastet werden.
+
+###### § 3 Auszahlung der Kollegiengeldentschädigung
+
+<sup>1</sup> Die Auszahlung der Kollegiengeldentschädigung erfolgt am Ende jedes Semesters aufgrund einer Erklärung über die durchgeführten Lehrveranstaltungen.
+
+###### § 4 Schlussbestimmungen
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie tritt auf den 1. Oktober 1980 in Wirksamkeit.
+
+KB 23.08.1980
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.08.1980 | 01.10.1980 | Erlass | Erstfassung | KB 23.08.1980 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.08.1980 | 01.10.1980 | Erstfassung | KB 23.08.1980 |
+
+[^1]: Dieses Gesetz ist aufgehoben.
