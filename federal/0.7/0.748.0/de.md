@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2002-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020415/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020415-de-pdf-a.pdf"
+version: "2002-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020715/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 3. September 2002)
+(Stand am 20. August 2002)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -1452,7 +1452,7 @@ tritt es am dreissigsten Tag nach Hinterlegung seiner Ratifikationsurkunde in Kr
 Die Anhänge und ihre Änd. sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
 und der Änd. können beim Bundesamt für Zivilluftfahrt eingesehen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale,
 Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada
-H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726).
+H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604).
 
 27
 
@@ -1594,8 +1594,8 @@ Gambia
 Ghana
 Grenada
 Griechenland
+Grossbritannien
 Guatemala
-Guinea
 
 4. April
 13. März
@@ -1638,8 +1638,8 @@ Guinea
 9. Mai
 31. August
 13. März
+1. März
 28. April
-27. März
 
 30
 
@@ -1687,7 +1687,7 @@ Inkrafttreten
 1981 B
 1947
 1947
-1959 B
+1947
 
 4. Mai
 1947
@@ -1766,10 +1766,10 @@ Inkrafttreten
 30. September 1981
 12. April
 1947
+4. April
+1947
 28. Mai
 1947
-26. April
-1959
 
 0.748.0
 
@@ -1782,6 +1782,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guinea
 Guinea-Bissau
 Guyana
 Haiti
@@ -1794,9 +1795,10 @@ Irland
 Island
 Israel
 Italien
-Jamaika
+Jamaica
 Japan
-Jemen
+Jemen (Aden)
+Jemen (Sanaa)
 Jordanien
 Jugoslawien
 Kambodscha
@@ -1808,8 +1810,7 @@ Kenia
 Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
+Kongo
 Korea (Nord-)
 Korea (Süd-)
 Kuba
@@ -1826,8 +1827,9 @@ Malediven
 Malaysia
 Mali
 Malta
-Marokko
 
+27. März
+1959 B
 15. Dezember 1977 B
 3. Februar
 1967 B
@@ -1854,6 +1856,8 @@ Marokko
 26. März
 1963 B
 8. September 1953 B
+28. Januar
+1970 B
 17. April
 1964 B
 18. März
@@ -1879,8 +1883,6 @@ Marokko
 1985 B
 26. April
 1962 B
-27. Juli
-1961 B
 16. August
 1977 B
 11. November 1952 B
@@ -1909,8 +1911,9 @@ Marokko
 8. November 1960 B
 5. Januar
 1965 B
-13. November 1956 B
 
+26. April
+1959
 14. Januar
 1978
 5. März
@@ -1938,6 +1941,8 @@ Marokko
 1963
 8. Oktober
 1953
+27. Februar
+1970
 17. Mai
 1964
 17. April
@@ -1962,8 +1967,6 @@ Marokko
 1985
 26. Mai
 1962
-26. August
-1961
 15. September 1977
 11. Dezember 1952
 10. Juni
@@ -1993,7 +1996,6 @@ Marokko
 8. Dezember 1960
 4. Februar
 1965
-13. Dezember 1956
 31
 
 0.748.0
@@ -2005,6 +2007,8 @@ Luftfahrt
 Ratifikation
 Beitritt (B)
 
+Marokko
+13. November 1956 B
 Marshall-Inseln
 18. März
 1988 B
@@ -2082,15 +2086,12 @@ Polen
 Portugal
 27. Februar
 1947
-Ruanda
-3. Februar
-1964 B
 Rumänien
 30. April
 1965 B
-Russland
-15. Oktober
-1970 B
+Rwanda
+3. Februar
+1964 B
 Salomon-Inseln
 11. April
 1985 B
@@ -2117,7 +2118,7 @@ Schweiz*
 1947
 Senegal
 11. November 1960 B
-Seychellen
+Seschellen
 25. April
 1977 B
 Sierra Leone
@@ -2131,6 +2132,7 @@ Singapur
 
 Inkrafttreten
 
+13. Dezember 1956
 17. April
 1988
 12. Februar
@@ -2182,11 +2184,10 @@ Inkrafttreten
 1947
 4. April
 1947
-4. März
-1964
 30. Mai
 1965
-14. November 1970
+4. März
+1964
 11. Mai
 1985
 29. November 1964
@@ -2221,6 +2222,9 @@ Beitritt (B)
 Somalia
 2. März
 1964 B
+Sowjetunion
+15. Oktober
+1970 B
 Spanien
 5. März
 1947
@@ -2282,12 +2286,12 @@ Vereinigte Arabische Emirate 25. April
 1972 B
 Vereinigte Staaten von Amerika 9. August
 1946
-Vereinigtes Königreich
-1. März
-1947
 Vietnam
 13. März
 1980 B
+Zaire
+27. Juli
+1961 B
 Zentralafrikanische Republik
 28. Juni
 1961 B
@@ -2302,6 +2306,7 @@ Inkrafttreten
 
 1. April
 1964
+14. November 1970
 4. April
 1947
 1. Juli
@@ -2345,10 +2350,10 @@ Inkrafttreten
 1972
 4. April
 1947
-4. April
-1947
 12. April
 1980
+26. August
+1961
 28. Juli
 1961
 13. März
@@ -2360,6 +2365,8 @@ Vorbehalte und Erklärungen
 Panama. Bei der Hinterlegung der Beitrittsurkunde am 18. Januar 1960 hat die Republik Panama den folgenden Vorbehalt gemacht:
 Die Republik Panama nimmt den Ausdruck «jurisdiccion», der in Artikel 2 der spanischen Fassung des Abkommens als gleichbedeutend mit dem in der englischen
 Fassung enthaltenen Ausdruck «suzerainty» verwendet wird, nicht an.
+Schweiz. Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die
+Schweiz die folgende Erklärung ab:
 
 33
 
@@ -2367,8 +2374,6 @@ Fassung enthaltenen Ausdruck «suzerainty» verwendet wird, nicht an.
 
 Luftfahrt
 
-Schweiz. Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die
-Schweiz die folgende Erklärung ab:
 Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerischen Behörden mit den Behörden des Fürstentums Liechtenstein vereinbart haben,
 dass das Abkommen ebenfalls auf das Fürstentum Liechtenstein Anwendung findet,
 solange der Vertrag vom 29. März 192311 über den Anschluss des Fürstentums
