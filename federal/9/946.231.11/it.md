@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-it-pdf-a.pdf"
+version: "2003-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 30 settembre 2003)
+del 29 novembre 2002 (Stato 28 ottobre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -126,8 +126,8 @@ i diamanti grezzi sono stati forniti in Svizzera da un partecipante.
 
 3 Le autorità doganali notificano le irregolarità al Seco.
 4 I certificati svizzeri sono ottenibili presso il Seco contro pagamento di una tassa di
-
 50 franchi.
+
 Art. 5
 
 Importazioni ed esportazioni temporanee
@@ -152,7 +152,6 @@ Uffici doganali competenti
 
 aeroporti di Basilea, Ginevra e Zurigo.
 2 D’intesa con il Seco la Direzione generale delle dogane può dichiarare competenti
-
 per lo sdoganamento altri uffici doganali.
 
 2
@@ -215,7 +214,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2003.
 5
 
 [RU 1999 151, 2000 187 art. 21 n. 14, 2001 3583, 2002 1947 3957. RU 2003 133]
-RS 946.209. La modificazione qui appresso é stata inserita nel testo menzionato.
+RS 946.209. Questo art. è ora abrogato.
 
 3
 
@@ -232,6 +231,7 @@ Armenia
 Australia
 Belarus
 Botswana
+Bulgaria
 Canada
 Cina
 Comunità europea
@@ -248,6 +248,7 @@ Laos
 Lesotho
 Libano
 
+Malaysia
 Mauritius
 Namibia
 Polonia
@@ -276,5 +277,5 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 4
 
 Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Aggiornato
-dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260) e del 22 set. 2003 (RU 2003
-3493).
+dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
+3493) e del 20 ott. 2003 (RU 2003 3771).
