@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "362.110"
 title: "Beschluss des Regierungsrates betreffend Beitritt des Kantons Basel-Stadt zum revidierten Viehhandelskonkordat in der Fassung vom 13. September 1943"
 lang: "de"
-version: "1944-01-01"
-source: "https://www.lexfind.ch/tolv/11523/de"
+version: "1967-05-29"
+source: "https://www.lexfind.ch/tolv/11525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2987"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Ingress: Die hier zitierte Bundesverfassung (BV) vom 29. 5. 1874 ist aufgehoben.
 2)
 
 1
-1. 1. 2000 54
+1. 5. 2010 84
 
 362.110
 
@@ -142,7 +142,7 @@ d) Geltungsdauer
 rechtskräftigen Erteilung an bis Ende des Jahres.
 
 3
-1. 1. 2000 54
+1. 5. 2010 84
 
 362.110
 
@@ -151,10 +151,7 @@ Viehhandel
 6. Entzug des Patentes
 a) Voraussetzungen
 § 11. Die kantonale Amtsstelle, die das Patent ausgestellt hat, muss
-es auf bestimmte oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt,
-insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen
-Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten
-Vergehens schuldig gemacht hat.
+es auf bestimmte oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten Vergehens schuldig gemacht hat.
 b) Beschwerderecht
 § 12. Gegen den Entzug des Patentes kann der Betroffene nach
 Massgabe des kantonalen Verwaltungsrechts an den Regierungsrat Beschwerde führen.
@@ -163,8 +160,7 @@ a) Haftung
 § 13. Wer den Handel auf eigene Rechnung betreibt, hat eine Kaution zu stellen.
 2
 Sie dient im Rahmen eines von der Konferenz aufzustellenden Reglementes zur Sicherstellung von Ansprüchen gegen den Händler und
-seine Angestellten und Beauftragten, wobei insbesondere gedeckt
-werden sollen:
+seine Angestellten und Beauftragten, wobei insbesondere gedeckt werden sollen:
 a) Gebühren, Bussen, Gerichts- und Verwaltungskosten;
 b) Ansprüche zufolge schuldhafter Verschleppung von Tierseuchen
 oder zufolge anderer Verletzung tierseuchenpolizeilicher Bestimmungen, sowie
@@ -230,16 +226,16 @@ c) Meldung
 Jetzt: Bundesamt für Veterinärwesen.
 
 5
-1. 1. 2000 54
+1. 5. 2010 84
 
 362.110
 
 Viehhandel
 
 d) Viehhandelskontrolle
-§ 19. Jeder Viehhändler hat über alle von ihm abgeschlossenen Käufe
-und Verkäufe ein lückenloses Verzeichnis (Viehhandelskontrolle) auf
-vorgeschriebenem Formular zu führen.
+§ 19. Die Viehhändler sind zur gewissenhaften Führung einer lückenlosen Viehhandelskontrolle verpflichtet, in welcher laufend jeder Tierzuwachs und -abgang einzutragen ist. Die kantonale Patentausgabestelle ist ermächtigt, Metzgereiinhaber von der Eintragung der
+Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu
+befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.4)
 2
 Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen einzusenden.
 e) Ausweis
@@ -254,7 +250,7 @@ a) Konferenz
 § 22. Die Konferenz tritt jährlich mindestens einmal zusammen.
 2
 Sie nimmt den Jahresbericht und die Jahresrechnung entgegen und
-beratet alle ihr durch diese Übereinkunft übertragenen oder vom Vorstand, einem Kanton oder vom Eidgenössischen Veterinäramt4) unterbreiteten Geschäfte. Sie wählt auf die Dauer von drei Jahren den Präsidenten, den Vorstand, den Sekretär und den Kassier.
+beratet alle ihr durch diese Übereinkunft übertragenen oder vom Vorstand, einem Kanton oder vom Eidgenössischen Veterinäramt5) unterbreiteten Geschäfte. Sie wählt auf die Dauer von drei Jahren den Präsidenten, den Vorstand, den Sekretär und den Kassier.
 3
 Sie entscheidet über die Auslegung dieser Übereinkunft und erlässt
 die zu ihrer Ausführung erforderlichen Vorschriften. Sie setzt die Höhe
@@ -272,12 +268,13 @@ dem Kassier.
 2
 Er erledigt die laufenden und die ihm vom Vorstand und von der
 Konferenz übertragenen Geschäfte.
-
 4)
 
-6
-
+§ 19 Abs. 1 in der Fassung des Beschlusses der Konferenz des Viehhandelskonkordates vom 29. 5. 1967.
+5)
 Jetzt: Bundesamt für Veterinärwesen.
+
+6
 
 Viehhandelskonkordat 1943
 
@@ -322,7 +319,7 @@ Rücktritt ist unter Beachtung einer einjährigen Kündigungsfrist auf
 Ende eines Jahres zulässig.
 
 7
-1. 1. 2000 54
+1. 5. 2010 84
 
 362.110
 
@@ -337,11 +334,11 @@ Sie ersetzt die interkantonale Übereinkunft vom 1. Juli 1927 betreffend die Aus
 § 32. Die Kantone erlassen auf den Zeitpunkt ihres Beitrittes Ausführungsbestimmungen, in denen sie insbesondere die zuständigen Behörden bezeichnen.
 2
 Die Ausführungsbestimmungen der Kantone sind dem Vorort und
-dem Eidgenössischen Veterinäramt5) zur Kenntnis zu bringen.
+dem Eidgenössischen Veterinäramt6) zur Kenntnis zu bringen.
 Also beschlossen durch die Konferenz der Kantone vom 13. September 1943 in Lausanne.
 Dem Konkordat sind beigetreten: Sämtliche Kantone sowie das Fürstentum Liechtenstein.
 
-5)
+6)
 
 8
 
