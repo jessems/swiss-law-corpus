@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/60/271_269_275"
 title: "Bundesgesetz vom 16. Dezember 1943 über die Organisation der Bundesrechtspflege (Bundesrechtspflegegesetz, OG)"
 short: "OG"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20031201-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesrechtspflegegesetz [OG])1
-vom 16. Dezember 1943 (Stand am 14. Oktober 2003)
+vom 16. Dezember 1943 (Stand am 22. Dezember 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 103 und 106–114bis der Bundesverfassung2,3
@@ -28,19 +28,17 @@ Erster Abschnitt: Organisation des Bundesgerichtes
 Art. 1
 Mitglieder,
 
-1 Das Bundesgericht besteht aus 30 Mitgliedern und 15 nebenamt-
+1 Das Bundesgericht besteht aus 30 Mitgliedern und 15 nebenamtlichen Richtern.5
 
 nebenamtliche
 Richter. Wahlart6
 
 2 Die Mitglieder und die nebenamtlichen Richter7 werden von der
 
-lichen Richtern.5
 Bundesversammlung gewählt. Bei der Wahl soll darauf Bedacht
 genommen werden, dass alle drei Amtssprachen vertreten sind.
-3 Werden
 
-ausscheidende Mitglieder als nebenamtliche Richter gewählt, so sind sie auf die Zahl der nebenamtlichen Richter nicht anzurechnen.8
+3 Werden ausscheidende Mitglieder als nebenamtliche Richter gewählt, so sind sie auf die Zahl der nebenamtlichen Richter nicht anzurechnen.8
 
 BS 3 531
 1
@@ -80,7 +78,6 @@ Art. 2
 Wahlfähigkeit
 
 1 In das Bundesgericht kann jeder Schweizer Bürger gewählt werden,
-
 der in den Nationalrat wählbar ist.
 2 Die Mitglieder der Bundesversammlung und des Bundesrates und
 
@@ -90,7 +87,6 @@ Art. 3
 Unvereinbarkeit
 
 1 Die Mitglieder des Bundesgerichtes dürfen keine andere Beamtung,
-
 sei es im Dienste der Eidgenossenschaft, sei es in einem Kanton,
 bekleiden noch irgendeinen andern Beruf oder ein Gewerbe betreiben.
 2 Sie dürfen auch nicht bei Vereinigungen oder Anstalten, die einen
@@ -142,43 +138,35 @@ Bundesrechtspflegegesetz
 
 Untersuchungsrichters, des Bundesanwalts oder eines sonstigen Vertreters der Bundesanwaltschaft bekleiden.12
 2 ...13
-3 Wer durch Eingehung einer Ehe in ein solches Verhältnis tritt, ver-
+3 Wer durch Eingehung einer Ehe in ein solches Verhältnis tritt, verzichtet damit auf sein Amt.
 
-zichtet damit auf sein Amt.
 Art. 5
 Amtsdauer
 
 1 Die Amtsdauer der Mitglieder und der nebenamtlichen Richter des
-
 Bundesgerichtes beträgt sechs Jahre.
-2 Frei gewordene Stellen werden bei der nächsten Session der Bundes-
+2 Frei gewordene Stellen werden bei der nächsten Session der Bundesversammlung für den Rest der Amtsdauer wieder besetzt.
 
-versammlung für den Rest der Amtsdauer wieder besetzt.
 Art. 5a14
 Immunität
 
 1 Gegen die Mitglieder des Bundesgerichtes kann während der Dauer
-
-ihres Amtes wegen Verbrechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung oder Tätigkeit stehen, ein Strafverfahren nur mit ihrer schriftlichen Zustimmung oder derjenigen des
-Gesamtgerichts eingeleitet werden.
+ihres Amtes wegen Verbrechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung oder Tätigkeit stehen, ein
+Strafverfahren nur mit ihrer schriftlichen Zustimmung oder derjenigen
+des Gesamtgerichts eingeleitet werden.
 2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr
-
 oder im Fall des Ergreifens auf frischer Tat bei der Verübung eines
 Verbrechens. Für eine solche Verhaftung muss von der anordnenden
 Behörde innert 24 Stunden direkt beim Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person nicht ihr
 schriftliches Einverständnis zur Haft gegeben hat.
 3 Ist ein Strafverfahren wegen den in Absatz 1 genannten Straftaten
-
 bei Antritt des Amtes bereits eingeleitet, so hat die Person das Recht,
 gegen die Fortsetzung der bereits angeordneten Haft sowie gegen
 Vorladungen zu Verhandlungen den Entscheid des Gesamtgerichts zu
 verlangen. Die Eingabe hat keine aufschiebende Wirkung.
-4 Gegen
-
-eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe,
+4 Gegen eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe,
 deren Vollzug vor Antritt des Amtes angeordnet wurde, kann die
 Immunität nicht angerufen werden.
-
 5 Wird
 
 die Zustimmung zur Strafverfolgung eines Mitgliedes des
@@ -211,6 +199,7 @@ Jahre gewählt.
 2 Dem Bundesgerichtspräsidenten liegt die allgemeine Geschäftslei-
 
 tung und die Überwachung der Beamten und Angestellten ob.
+
 3 Im Falle der Verhinderung wird er durch den Vizepräsidenten und,
 
 wenn auch dieser verhindert ist, durch das amtsälteste, unter gleichzeitig gewählten durch das der Geburt nach älteste Mitglied vertreten.15
@@ -229,27 +218,27 @@ Gerichtsschreiber und Sekretäre werden vom Bundesgericht
 jeweilen nach seiner Gesamterneuerung auf sechs Jahre oder während
 der Amtsdauer für deren Rest gewählt.
 Art. 8
-
 Aufgaben des
 Personals
 
 Das Bundesgericht stellt die Aufgaben des Personals durch ein Reglement fest.
+Art. 9
 
 Amtseid
 
 1 Die Beamten der Bundesrechtspflege werden vor ihrem erstmaligen
 
-Art. 9
 Amtsantritt auf getreue Pflichterfüllung beeidigt.
-2 Die Mitglieder und nebenamtlichen Richter des Bundesgerichts leis-
 
-ten den Eid vor dem Bundesgericht, sofern sie nicht von der Bundesversammlung beeidigt worden sind.
+2 Die Mitglieder und nebenamtlichen Richter des Bundesgerichts leisten den Eid vor dem Bundesgericht, sofern sie nicht von der Bundesversammlung beeidigt worden sind.
 3 Die Gerichtsschreiber und Sekretäre werden durch das Bundesge-
 
 richt beeidigt.
+
 4 Die Beeidigung der Untersuchungsrichter kann das Bundesgericht
 
 einer kantonalen Amtsstelle übertragen.
+
 5 Die Untersuchungsrichter beeidigen ihre Schriftführer.
 
 15
@@ -270,20 +259,17 @@ Bundesrechtspflegegesetz
 173.110
 
 6 Der Bundesanwalt und die übrigen Vertreter der Bundesanwaltschaft
-
 leisten den Eid vor dem Bundesrat.
 7 Statt des Eides kann ein Gelübde abgelegt werden.
 
 Art. 10
 Abstimmung
 
-1 Das Bundesgericht und seine Abteilungen treffen die Entscheidun-
-
-gen, Beschlussfassungen und Wahlen, wenn das Gesetz nichts anderes
+1 Das Bundesgericht und seine Abteilungen treffen die Entscheidungen, Beschlussfassungen und Wahlen, wenn das Gesetz nichts anderes
 verfügt, mit der absoluten Mehrheit der Stimmen.
 2 Sind die Stimmen gleichgeteilt, so gibt diejenige des Präsidenten den
-
 Ausschlag; bei Wahlen entscheidet das Los.
+
 Art. 11
 Gesamtgericht
 
@@ -308,15 +294,14 @@ d.
 
 der Erlass von Verordnungen, Reglementen und Kreisschreiben für kantonale Behörden und Amtsstellen.
 
-2 Damit das Gesamtgericht gültig verhandeln kann, müssen wenig-
+2 Damit das Gesamtgericht gültig verhandeln kann, müssen wenigstens zwei Drittel der Mitglieder anwesend sein.
 
-stens zwei Drittel der Mitglieder anwesend sein.
 Art. 12
 Abteilungen
 
 1 Das Bundesgericht bestellt aus seiner Mitte für die Dauer von zwei
-
 Kalenderjahren folgende Abteilungen:18
+
 a.19 zwei oder drei öffentlichrechtliche Abteilungen für die staatsund verwaltungsrechtlichen Geschäfte, soweit deren Erledigung nach dem Reglement nicht einer anderen Abteilung oder
 nach den Artikeln 122 ff. dem Eidgenössischen Versicherungsgericht zusteht;
 b.
@@ -325,8 +310,7 @@ b.
 19
 
 zwei Zivilabteilungen zur Erledigung der zivilrechtlichen und
-der ihnen durch das Geschäftsreglement übertragenen weiteren
-Geschäfte;
+der ihnen durch das Geschäftsreglement übertragenen weiteren Geschäfte;
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
@@ -358,9 +342,7 @@ g.
 den Kassationshof in Strafsachen zur Beurteilung der Nichtigkeitsbeschwerden gegen Entscheide kantonaler Straf- und
 Überweisungsbehörden.
 
-2 Zur Beurteilung von Nichtigkeitsbeschwerden und Revisionsgesu-
-
-chen gegen Urteile des Bundesstrafgerichts wird ein ausserordentlicher Kassationshof aus dem Präsidenten, dem Vizepräsidenten und
+2 Zur Beurteilung von Nichtigkeitsbeschwerden und Revisionsgesuchen gegen Urteile des Bundesstrafgerichts wird ein ausserordentlicher Kassationshof aus dem Präsidenten, dem Vizepräsidenten und
 den fünf amtsältesten Mitgliedern des Bundesgerichts gebildet, die
 weder der Anklagekammer noch dem Bundesstrafgericht angehören.22
 3 Jeder Richter ist zur Aushilfe in andern Abteilungen verpflichtet.
@@ -369,7 +351,6 @@ Art. 13
 Abteilungsvorsitz
 
 1 Das Bundesgericht ernennt für die gleiche Dauer die Vorsitzenden
-
 der Abteilungen und bezeichnet den Stellvertreter für den Präsidenten
 der Anklagekammer.23
 2 Artikel 6 Absatz 3 findet entsprechende Anwendung.
@@ -419,42 +400,33 @@ Bundesgericht setzt die Verteilung der Geschäfte durch ein
 Reglement fest.
 
 2 Bei Geschäften, die einer Abteilung zufallen, ist überall, wo das
-
 Gesetz vom Bundesgericht oder dessen Präsidenten spricht, diese
 Abteilung oder ihr Präsident verstanden.
+
 Art. 1526 27
 Quorum
 
 1 In der Regel entscheiden die Abteilungen in der Besetzung mit drei
-
 Richtern.
-2 Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Anord-
-
-nung des Abteilungspräsidenten entscheiden die öffentlichrechtlichen
+2 Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Anordnung des Abteilungspräsidenten entscheiden die öffentlichrechtlichen
 Abteilungen, die Zivilabteilungen und der Kassationshof in Strafsachen in der Besetzung mit fünf Richtern.
 3 Die öffentlichrechtlichen Abteilungen entscheiden in der Besetzung
-
 mit sieben Richtern über staatsrechtliche Beschwerden gegen referendumspflichtige kantonale Erlasse und gegen Entscheide über die
 Zulässigkeit einer Initiative oder das Erfordernis eines Referendums,
 ausser über Beschwerden in Gemeindeangelegenheiten.
+
 Art. 16
 Vereinigte
 Abteilungen
 
-1 Wenn
-
-eine Gerichtsabteilung eine Rechtsfrage abweichend von
+1 Wenn eine Gerichtsabteilung eine Rechtsfrage abweichend von
 einem früheren Entscheid einer andern Abteilung oder mehrerer vereinigter Abteilungen oder des Gesamtgerichtes entscheiden will, so darf
 es nur mit Zustimmung der andern Abteilung oder auf Beschluss der
 Vereinigung der beteiligten Abteilungen oder des Gesamtgerichtes
 geschehen. Dieser Beschluss wird ohne Parteiverhandlung und in
 geheimer Beratung gefasst; er bindet die Abteilung bei der Beurteilung des Streitfalles.
-
-2 Die
-
-Vereinigung mehrerer Abteilungen umfasst sämtliche ihnen
+2 Die Vereinigung mehrerer Abteilungen umfasst sämtliche ihnen
 zugeteilten Richter unter dem Vorsitz des amtsältesten Abteilungspräsidenten.
-
 3 Artikel 11 Absatz 2 findet entsprechende Anwendung.
 
 25
@@ -480,10 +452,10 @@ Art. 1728
 
 Beratungen und Abstimmungen sind öffentlich, ausgenommen die Beratungen und Abstimmungen der strafrechtlichen Abteilungen, der Schuldbetreibungs- und Konkurskammer
 und, wenn es sich um Disziplinarsachen handelt, der öffentlichrechtlichen Abteilungen.29
-
 2 In Steuersachen dürfen nur die Parteien und ihre Vertreter den Ver-
 
 handlungen, Beratungen und Abstimmungen beiwohnen.
+
 3 Wenn eine Gefährdung der Staatssicherheit, der öffentlichen Ord-
 
 nung oder der Sittlichkeit zu befürchten ist oder das Interesse eines
@@ -492,13 +464,12 @@ Art. 18
 Rechtshilfe
 der Kantone
 
-1 Die Behörden und Beamten der Bundesrechtspflege können Amts-
-
-handlungen, für die sie zuständig sind, auf dem ganzen Gebiete der
+1 Die Behörden und Beamten der Bundesrechtspflege können Amtshandlungen, für die sie zuständig sind, auf dem ganzen Gebiete der
 Eidgenossenschaft vornehmen, ohne einer Einwilligung der Kantonsbehörden zu bedürfen.
 2 Die Kantonsbehörden haben ihnen die erforderliche Unterstützung
 
 zu leisten.
+
 3 Auf Verlangen der Bundesgerichtskanzlei sind die kantonalen Be-
 
 hörden verpflichtet, die Kosten des Bundesgerichtes gemeinsam mit
@@ -518,6 +489,7 @@ und Urlaub
 
 nen. Für diese Zeit trifft der Präsident Vorsorge für die Erledigung der
 unaufschiebbaren Geschäfte.
+
 2 Daneben kann das Gericht aus zureichenden Gründen einzelnen sei-
 
 ner Mitglieder, Beamten und Angestellten Urlaub erteilen.
@@ -545,9 +517,7 @@ Bundesversammlung
 
 1 Das Bundesgericht steht unter der Aufsicht der Bundesversammlung.
 2 Es erstattet ihr alljährlich Bericht über seine Amtstätigkeit.
-3 Vorbehältlich der Bestimmung des Artikels 85 Ziffer 13 der Bundes-
-
-verfassung31 entscheidet das Bundesgericht in allen bei ihm anhängig
+3 Vorbehältlich der Bestimmung des Artikels 85 Ziffer 13 der Bundesverfassung31 entscheidet das Bundesgericht in allen bei ihm anhängig
 gemachten Streitsachen selbst und von Amtes wegen über seine Zuständigkeit und ist innerhalb seiner richterlichen Tätigkeit unabhängig
 und nur dem Gesetz unterworfen. Seine Entscheidungen können nur
 von ihm selbst nach Massgabe der gesetzlichen Bestimmungen aufgehoben oder abgeändert werden.
@@ -664,48 +634,37 @@ Bundesrechtspflegegesetz
 
 173.110
 
-2 Über die Ausstandsfrage kann ohne Anhörung der Gegenpartei ent-
-
-schieden werden.
+2 Über die Ausstandsfrage kann ohne Anhörung der Gegenpartei entschieden werden.
 3 Sollten so viele Mitglieder und nebenamtliche Richter in Ausstand
-
 kommen, dass keine gültige Verhandlung stattfinden kann, so bezeichnet der Bundesgerichtspräsident durch das Los aus der Zahl der Obergerichtspräsidenten der in der Sache nicht beteiligten Kantone so viele
 ausserordentliche nebenamtliche Richter, als erforderlich sind, um die
 Ausstandsfrage und nötigenfalls die Hauptsache selbst beurteilen zu
 können.
+
 Art. 27
 Ausstand des
 Bundesanwalts
 
-1 Über den Ausstand des Bundesanwaltes hat der Bundesrat zu ent-
+1 Über den Ausstand des Bundesanwaltes hat der Bundesrat zu entscheiden.
+2 Die Artikel 24, 25 und 26 Absatz 2 finden entsprechende Anwendung.
 
-scheiden.
-2 Die Artikel 24, 25 und 26 Absatz 2 finden entsprechende Anwen-
-
-dung.
 Art. 28
 Verletzung der
 Ausstandsvorschriften
 
 1 Amtshandlungen, an denen eine Gerichtsperson teilgenommen hat,
-
 die ihr Amt nicht hätte ausüben dürfen, können von jeder Partei angefochten werden, und zwar nach Artikel 136, wenn es sich um einen
 Entscheid handelt, und in allen andern Fällen binnen 30 Tagen von der
 Entdeckung des Ausschliessungsgrundes an.
-2 Bei Ablehnung tritt die Nichtigkeit erst auf den Zeitpunkt des Ableh-
-
-nungsbegehrens ein.
+2 Bei Ablehnung tritt die Nichtigkeit erst auf den Zeitpunkt des Ablehnungsbegehrens ein.
 
 Dritter Abschnitt: Gemeinsame Verfahrensvorschriften
 Art. 29
 Parteivertreter. Zustellungsdomizil
 
 1 Parteivertreter haben als Ausweis eine Vollmacht zu den Akten zu
-
 legen; eine solche kann jederzeit nachgefordert werden.
-2 In Zivil- und Strafsachen können als Parteivertreter vor Bundes-
-
-gericht nur auftreten:
+2 In Zivil- und Strafsachen können als Parteivertreter vor Bundesgericht nur auftreten:
 
 37
 38
@@ -721,8 +680,7 @@ b.
 Rechtslehrerinnen und Rechtslehrer an schweizerischen Hochschulen.38
 
 SR 935.61
-Fassung gemäss Art. 35 des Anwaltsgesetzes vom 23. Juni 2000, in Kraft seit 1. Juni
-2002
+Fassung gemäss Art. 35 des Anwaltsgesetzes vom 23. Juni 2000, in Kraft seit 1. Juni 2002
 (SR 935.61).
 
 11
@@ -736,6 +694,7 @@ Eidgenössische richterliche Behörden
 
 lungsdomizil zu verzeigen. Zustellungen an Parteien, die dieser Auflage nicht Folge leisten, können unterbleiben oder auf dem Ediktalweg
 erfolgen.
+
 5 Ist eine Partei offenbar nicht imstande, ihre Sache selber zu führen,
 
 so kann das Gericht sie anhalten, einen Vertreter beizuziehen. Leistet
@@ -744,19 +703,15 @@ einen solchen auf Kosten der Partei.
 Art. 3040
 Rechtsschriften
 
-1 Sämtliche Rechtsschriften für das Gericht sind in einer Nationalspra-
-
-che abzufassen und, mit der Unterschrift versehen, mit den vorgeschriebenen Beilagen und in genügender Anzahl für das Gericht und
+1 Sämtliche Rechtsschriften für das Gericht sind in einer Nationalsprache abzufassen und, mit der Unterschrift versehen, mit den vorgeschriebenen Beilagen und in genügender Anzahl für das Gericht und
 jede Gegenpartei, mindestens jedoch im Doppel einzureichen.
 2 Fehlen die Unterschrift einer Partei oder eines zugelassenen Vertre-
 
 ters, dessen Vollmacht oder die vorgeschriebenen Beilagen, oder ist
 der Unterzeichner als Vertreter nicht zugelassen, so wird eine angemessene Frist zur Behebung des Mangels angesetzt mit der Androhung, dass die Rechtsschrift sonst unbeachtet bleibe.
-3 Unleserliche,
+3 Unleserliche, ungebührliche und übermässig weitschweifige Eingaben sind in gleicher Weise zur Änderung zurückzuweisen.
 
-ungebührliche und übermässig weitschweifige Eingaben sind in gleicher Weise zur Änderung zurückzuweisen.
 Art. 3141
-
 Disziplin
 
 1 Wer im mündlichen oder schriftlichen Geschäftsverkehr den durch
@@ -797,11 +752,8 @@ Bundesrechtspflegegesetz
 173.110
 
 2 Ist der letzte Tag einer Frist ein Sonntag oder ein vom zutreffenden
-
 kantonalen Recht anerkannter Feiertag43, so endigt sie am nächstfolgenden Werktag.
-3 Prozessuale Handlungen sind innerhalb der Frist vorzunehmen. Ein-
-
-gaben müssen spätestens am letzten Tag der Frist der zuständigen
+3 Prozessuale Handlungen sind innerhalb der Frist vorzunehmen. Eingaben müssen spätestens am letzten Tag der Frist der zuständigen
 Behörde eingereicht oder zu deren Händen der Schweizerischen Post
 oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben werden.44
 4 Bestimmt das Gesetz nichts anderes, so gilt die Frist als gewahrt:
@@ -815,17 +767,16 @@ b.
 
 wenn eine bei der kantonalen Vorinstanz einzulegende Eingabe rechtzeitig beim Gericht oder bei einer anderen Bundesbehörde eingereicht worden ist.45
 
-5 Diese Eingaben sind unverzüglich der zuständigen Behörde zu über-
+5 Diese Eingaben sind unverzüglich der zuständigen Behörde zu überweisen.46
 
-weisen.46
 Art. 33
 b. Verlängerung
 
 1 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
 2 Richterlich bestimmte Fristen können aus zureichenden und gehörig
-
 bescheinigten Gründen erstreckt werden, wenn das Gesuch vor Ablauf
 der Frist gestellt worden ist.
+
 Art. 34
 c. Stillstand
 der Fristen
@@ -854,8 +805,8 @@ vom 18. Dezember bis und mit dem 1. Januar.47
 
 Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft
 eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem
-anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den
-Fristenlauf an Samstagen – SR 173.110.3).
+anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf
+an Samstagen – SR 173.110.3).
 Fassung gemäss Anhang Ziff. 5 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
@@ -871,9 +822,8 @@ Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 
 Eidgenössische richterliche Behörden
 
-2 Diese Vorschrift gilt nicht in Strafsachen und Schuldbetreibungs-
+2 Diese Vorschrift gilt nicht in Strafsachen und Schuldbetreibungsund Konkurssachen.
 
-und Konkurssachen.
 Art. 35
 d. Wiederherstel- 1 Wiederherstellung gegen die Folgen der Versäumung einer Frist
 lung gegen
@@ -882,7 +832,6 @@ kann nur dann erteilt werden, wenn der Gesuchsteller oder sein VerVersäumnis
 treter durch ein unverschuldetes Hindernis abgehalten worden ist, innert der Frist zu handeln, und binnen zehn Tagen nach Wegfall des
 Hindernisses unter Angabe desselben die Wiederherstellung verlangt
 und die versäumte Rechtshandlung nachholt.
-
 2 Die Entscheidung erfolgt auf Grundlage eines schriftlichen Verfah-
 
 rens ohne öffentliche Beratung. Artikel 95 ist anwendbar.
@@ -904,6 +853,7 @@ nicht in Betracht.
 4 Als Wert wiederkehrender Nutzungen oder Leistungen ist der mut-
 
 massliche Kapitalwert anzunehmen.
+
 5 Bei ungewisser oder unbeschränkter Dauer gilt als Kapitalwert der
 
 zwanzigfache Betrag der einjährigen Nutzung oder Leistung, bei Leibrenten jedoch der Barwert.
@@ -941,56 +891,51 @@ Bundesrechtspflegegesetz
 
 173.110
 
-2 Rechtsmittel und Klagen, die auf querulatorischer oder rechtsmiss-
-
-bräuchlicher Prozessführung beruhen, sind unzulässig.
+2 Rechtsmittel und Klagen, die auf querulatorischer oder rechtsmissbräuchlicher Prozessführung beruhen, sind unzulässig.
 3 Die Abteilungen begründen ihren Entscheid summarisch. Sie können
-
 dabei auf die Ausführungen im angefochtenen Entscheid oder in der
 Vernehmlassung einer beteiligten Partei oder Behörde verweisen.
+
 Art. 36b50 51
 b. Zirkulationsverfahren
 
 Das Gericht kann auf dem Weg der Aktenzirkulation entscheiden,
 wenn sich Einstimmigkeit ergibt und kein Richter mündliche Beratung
 verlangt.
+Art. 37
 
 Eröffnung der
 Entscheidungen
 
 1 Wenn die Parteien bei der Verkündung nicht anwesend waren, teilt
-
-Art. 37
 ihnen die Bundesgerichtskanzlei die Entscheidung des Bundesgerichts
 ohne Verzug im Dispositiv mit.
 2 Die vollständige Ausfertigung wird mit Angabe der mitwirkenden
-
 Richter den Parteien und der Behörde mitgeteilt, deren Entscheid
 angefochten worden war.
 2bis Im Einverständnis mit den Parteien und der Vorinstanz kann das
+
 Gericht von einer schriftlichen Begründung absehen.52
 3 Das Urteil wird in einer Amtssprache, in der Regel in der Sprache
-
 des angefochtenen Entscheides verfasst. Sprechen die Parteien eine
 andere Amtssprache, so kann die Ausfertigung in dieser Sprache erfolgen. Bei direkten Prozessen wird auf die Sprache der Parteien Rücksicht genommen.53
+
 Art. 38
 Rechtskraft
 
 Die Entscheidungen des Bundesgerichtes werden mit der Ausfällung
 rechtskräftig.
+Art. 39
 
 Vollziehung
-
-1 Die Kantone sind verpflichtet, die Entscheidungen der mit der Bun-
-
-Art. 39
-desrechtspflege betrauten Behörden in gleicher Weise zu vollziehen
-wie die rechtskräftigen Urteile ihrer Gerichte.
 
 50
 51
 52
 53
+
+1 Die Kantone sind verpflichtet, die Entscheidungen der mit der Bundesrechtspflege betrauten Behörden in gleicher Weise zu vollziehen
+wie die rechtskräftigen Urteile ihrer Gerichte.
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
@@ -1007,8 +952,8 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 Eidgenössische richterliche Behörden
 
 2 Wegen mangelhafter Vollziehung kann beim Bundesrat Beschwerde
-
 erhoben werden. Der Bundesrat trifft die erforderlichen Verfügungen.
+
 Art. 4054
 Verhältnis zum
 Bundeszivilprozess
@@ -1020,9 +965,7 @@ Erster Abschnitt: Das Bundesgericht als einzige Instanz
 Art. 4156
 Direkte Prozesse
 
-1 Das Bundesgericht beurteilt als einzige Instanz zivilrechtliche Strei-
-
-tigkeiten zwischen dem Bund und einem Kanton oder zwischen Kantonen unter sich.
+1 Das Bundesgericht beurteilt als einzige Instanz zivilrechtliche Streitigkeiten zwischen dem Bund und einem Kanton oder zwischen Kantonen unter sich.
 2 Ist das Bundesgericht nicht zuständig, so bestimmt sich die örtliche
 
 Zuständigkeit für zivilrechtliche Klagen gegen den Bund nach dem
@@ -1036,6 +979,7 @@ Berufungsgründe 1 Mit Berufung kann geltend gemacht werden, der angefochtene En
 
 durch den Bund abgeschlossenen völkerrechtlichen Verträge. Wegen
 Verletzung verfassungsmässiger Rechte der Bürger ist die staatsrechtliche Beschwerde vorbehalten.60
+
 54
 55
 56
@@ -1063,16 +1007,11 @@ Bundesrechtspflegegesetz
 
 173.110
 
-2 Das Bundesrecht ist verletzt, wenn ein in einer eidgenössischen Vor-
-
-schrift ausdrücklich ausgesprochener oder daraus sich ergebender
+2 Das Bundesrecht ist verletzt, wenn ein in einer eidgenössischen Vorschrift ausdrücklich ausgesprochener oder daraus sich ergebender
 Rechtssatz nicht oder nicht richtig angewendet worden ist.
-3 Das Bundesrecht ist durch Feststellungen über tatsächliche Verhält-
+3 Das Bundesrecht ist durch Feststellungen über tatsächliche Verhältnisse nicht verletzt, es wäre denn, dass sie unter Verletzung bundesrechtlicher Beweisvorschriften zustande gekommen sind.
+4 Jede unrichtige rechtliche Beurteilung einer Tatsache ist als Rechtsverletzung anzusehen.
 
-nisse nicht verletzt, es wäre denn, dass sie unter Verletzung bundesrechtlicher Beweisvorschriften zustande gekommen sind.
-4 Jede unrichtige rechtliche Beurteilung einer Tatsache ist als Rechts-
-
-verletzung anzusehen.
 Art. 43a61
 b. ausländisches
 Recht
@@ -1090,8 +1029,8 @@ der angefochtene Entscheid habe zu Unrecht festgestellt, die
 Ermittlung des ausländischen Rechts sei nicht möglich.
 
 2 Bei nicht vermögensrechtlichen Zivilstreitigkeiten kann ausserdem
-
 geltend gemacht werden, der angefochtene Entscheid wende das ausländische Recht nicht richtig an.
+
 Art. 4462
 Nicht vermögensrechtliche
 Zivilsachen
@@ -1211,23 +1150,17 @@ Art. 47
 c. Zusammenrechnung.
 Widerklage
 
-1 Mehrere in einer vermögensrechtlichen Klage, sei es von einem Klä-
+1 Mehrere in einer vermögensrechtlichen Klage, sei es von einem
+Kläger, sei es von Streitgenossen, geltend gemachte Ansprüche werden, auch wenn sie nicht den gleichen Gegenstand betreffen, zusammengerechnet, sofern sie sich nicht gegenseitig ausschliessen.
+2 Der Betrag einer Widerklage wird nicht mit demjenigen der Hauptklage zusammengerechnet.
+3 Wenn die in Hauptklage und Widerklage geltend gemachten Ansprüche einander ausschliessen, so ist die Berufung bezüglich beider Klagen zulässig, sofern nur für eine derselben die Zuständigkeit des Bundesgerichtes begründet ist.
 
-ger, sei es von Streitgenossen, geltend gemachte Ansprüche werden,
-auch wenn sie nicht den gleichen Gegenstand betreffen, zusammengerechnet, sofern sie sich nicht gegenseitig ausschliessen.
-2 Der Betrag einer Widerklage wird nicht mit demjenigen der Haupt-
-
-klage zusammengerechnet.
-3 Wenn die in Hauptklage und Widerklage geltend gemachten Ansprü-
-
-che einander ausschliessen, so ist die Berufung bezüglich beider Klagen zulässig, sofern nur für eine derselben die Zuständigkeit des Bundesgerichtes begründet ist.
 Art. 48
 Anfechtbare
 Entscheide
 a. Endentscheide
 
 1 Die Berufung ist in der Regel erst gegen die Endentscheide der obern
-
 kantonalen Gerichte oder sonstigen Spruchbehörden zulässig, die
 nicht durch ein ordentliches kantonales Rechtsmittel angefochten werden können.
 1bis Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundesgesetzes vom 18. Dezember 198779 über das Internationale Privatrecht
@@ -1271,6 +1204,7 @@ wenn sie als die vom Bundesrecht vorgesehene einzige kantonale Instanz entschied
 vorausgegangenen Entscheide; ausgenommen sind Zwischenentscheide über die Zuständigkeit, die gemäss Artikel 49 schon früher weiterziehbar waren, sowie andere Zwischenentscheide, die gemäss Artikel
 50 weitergezogen und beurteilt worden sind.
 Art. 4981
+
 b. Zwischenentscheide über
 Zuständigkeit
 
@@ -1279,9 +1213,11 @@ Zuständigkeit
 Absätze 1 und 2 bezeichneten Instanzen über die Zuständigkeit ist
 wegen Verletzung bundesrechtlicher Vorschriften über die sachliche,
 die örtliche oder die internationale Zuständigkeit die Berufung zulässig.
+
 2 Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundesgesetzes
 
 vom 18. Dezember 198782 über das Internationale Privatrecht ergangener Entscheid eines kantonalen Gerichts.
+
 3 Die staatsrechtliche Beschwerde wegen Verletzung von Artikel 59
 
 der Bundesverfassung83 ist vorbehalten.
@@ -1294,8 +1230,9 @@ andere selbständige Vor- oder Zwischenentscheide der in
 Artikel 48 Absätze 1 und 2 bezeichneten Instanzen ist ausnahmsweise
 die Berufung zulässig, wenn dadurch sofort ein Endentscheid herbeigeführt und ein so bedeutender Aufwand an Zeit oder Kosten für ein
 weitläufiges Beweisverfahren erspart werden kann, dass die gesonderte Anrufung des Bundesgerichtes gerechtfertigt erscheint.
+1bis Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundesgeset-
 
-1bis Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundesgesetzes vom 18. Dezember 198784 über das Internationale Privatrecht
+zes vom 18. Dezember 198784 über das Internationale Privatrecht
 ergangener kantonaler Entscheid.85
 2 Über das Vorhandensein dieser Voraussetzung entscheidet das Bun-
 
@@ -1327,8 +1264,8 @@ Verfahren
 a. Anforderungen
 
 1 Das Verfahren vor den kantonalen Behörden und die Abfassung der
-
 Entscheide richten sich nach den Vorschriften der kantonalen Gesetzgebung; vorbehalten sind folgende Bestimmungen:86
+
 a.87 Wird bei vermögensrechtlichen Streitigkeiten nicht eine bestimmt bezifferte Geldsumme gefordert, ist in der Klage anzugeben und, soweit es ohne erhebliche Weiterung möglich ist,
 im Entscheid festzustellen, ob der erforderliche Streitwert erreicht ist.
 b.
@@ -1392,34 +1329,32 @@ die kantonale Instanz zu deren Verbesserung anhalten. Wenn die
 Mängel auf andere Weise nicht behoben werden können, hebt das
 Bundesgericht den Entscheid von Amtes wegen auf und weist die
 Sache an die kantonale Instanz zu neuer Beurteilung zurück, der nötigenfalls eine Ergänzung des Verfahrens vorauszugehen hat.
-Art. 53
 
 Nebenparteien
 
 1 Zur Berufung oder Anschlussberufung sind auch die Nebenparteien
 
+Art. 53
 (Litisdenunzianten, Nebenintervenienten) berechtigt, wenn ihnen nach
 dem kantonalen Gesetz Parteirechte zukommen und sie vor der letzten
 kantonalen Instanz am Prozess teilgenommen haben. Ihre Stellung im
 Verfahren wird durch das kantonale Recht bestimmt.
 2 Streitverkündung
 
+nicht mehr zulässig.
+
 und Nebenintervention sind vor Bundesgericht
 
-nicht mehr zulässig.
 Art. 54
 Berufungsfrist.
 Rechtskraft
 
 1 Die Berufung ist binnen 30 Tagen89, vom Eingang der schriftlichen
-
 Mitteilung des Entscheides (Art. 51 Bst. d) an gerechnet, bei der
 Behörde einzulegen, die den Entscheid gefällt hat. Diese Frist wird
 weder durch Einlegung eines ausserordentlichen kantonalen Rechtsmittels verlängert noch durch eine Verfügung, die ihm aufschiebende
 Wirkung verleiht.
-2 Vor
-
-Ablauf der Berufungs- und Anschlussberufungsfrist tritt die
+2 Vor Ablauf der Berufungs- und Anschlussberufungsfrist tritt die
 Rechtskraft der Endentscheide nicht ein, ausgenommen als Voraussetzung für ausserordentliche kantonale Rechtsmittel. Durch zulässige
 
 88
@@ -1438,16 +1373,15 @@ Bundesrechtspflegegesetz
 Berufung und Anschlussberufung wird der Eintritt der Rechtskraft im
 Umfang der Anträge gehemmt.
 3 Die Berufung gegen eine fürsorgerische Freiheitsentziehung (Art. 44
-
 Bst. f) hat diese aufschiebende Wirkung nur, soweit der Präsident der
 urteilenden Abteilung es auf Begehren des Berufungsklägers verfügt.90
+
 Art. 55
 Berufungsschrift
 
-1 Die Berufungsschrift muss ausser der Bezeichnung des angefochte-
-
-nen Entscheides und der Partei, gegen welche die Berufung gerichtet
+1 Die Berufungsschrift muss ausser der Bezeichnung des angefochtenen Entscheides und der Partei, gegen welche die Berufung gerichtet
 wird, enthalten:
+
 a.91 bei vermögensrechtlichen Streitigkeiten, deren Gegenstand
 nicht in einer bestimmt bezifferten Geldsumme besteht, die
 Angabe, ob der erforderliche Streitwert erreicht ist, sowie die
@@ -1473,9 +1407,7 @@ e.
 ein allfälliges Gesuch um Bewilligung der unentgeltlichen
 Rechtspflege (Art. 152).
 
-2 Eine
-
-Berufungsschrift, deren Begründung den vorstehenden Vorschriften nicht entspricht, kann unter Ansetzung einer kurzen Frist zur
+2 Eine Berufungsschrift, deren Begründung den vorstehenden Vorschriften nicht entspricht, kann unter Ansetzung einer kurzen Frist zur
 
 90
 
@@ -1511,9 +1443,7 @@ Art. 57
 Ausserordentliche kantonale
 Rechtsmittel
 
-1 Ist bezüglich eines Entscheides, gegen den beim Bundesgericht Be-
-
-rufung eingelegt ist, bei der zuständigen kantonalen Behörde eine
+1 Ist bezüglich eines Entscheides, gegen den beim Bundesgericht Berufung eingelegt ist, bei der zuständigen kantonalen Behörde eine
 Nichtigkeitsbeschwerde oder ein Gesuch um Erläuterung oder um
 Wiederherstellung (Revision) anhängig, so wird bis zur Erledigung
 der Sache vor der kantonalen Behörde die bundesgerichtliche Entscheidung ausgesetzt. Inzwischen unterbleibt die Einsendung der Akten des kantonalen Verfahrens an das Bundesgericht.
@@ -1521,15 +1451,11 @@ der Sache vor der kantonalen Behörde die bundesgerichtliche Entscheidung ausges
 
 herstellung (Revision) anhängig, so kann das Bundesgericht seine Entscheidung ebenfalls aussetzen.
 3 Die angegangene kantonale Behörde hat dem Bundesgericht von der
-
 Art der Erledigung unverzüglich Kenntnis zu geben. Lautet ihr Entscheid auf Erläuterung oder auf Abweisung eines Revisionsgesuches,
 so ist er samt den neuen Akten einzusenden.
-4 Über
-
-die Ergebnisse des Erläuterungs- oder Revisionsverfahrens
+4 Über die Ergebnisse des Erläuterungs- oder Revisionsverfahrens
 kann ein weiterer Schriftenwechsel angeordnet werden. Sie sind bei
 der Beurteilung vom Bundesgericht zu berücksichtigen.
-
 5 In gleicher Weise wird die Entscheidung über die Berufung in der
 
 Regel bis zur Erledigung einer staatsrechtlichen Beschwerde ausgesetzt.
@@ -1552,22 +1478,14 @@ Antwort.
 Anschlussberufung
 
 1 Dem Berufungsbeklagten wird eine Frist von 30 Tagen angesetzt,
-
 um sich zur Berufung zu äussern, es sei denn, diese werde durch
 Nichteintreten oder Abweisung im vereinfachten Verfahren erledigt.
-2 Der Berufungsbeklagte kann in der Antwort Anschlussberufung er-
-
-heben, indem er eigene Abänderungsanträge gegen den Berufungskläger stellt.
-3 Auf die Antwort und die Anschlussberufung sind die Formvorschrif-
-
-ten, die für die Berufungsschrift gelten, sinngemäss anwendbar.
-4 Den Gegenparteien wird Frist zur Beantwortung der Anschlussberu-
-
-fung angesetzt. Ein weiterer Schriftenwechsel findet in der Regel nicht
+2 Der Berufungsbeklagte kann in der Antwort Anschlussberufung erheben, indem er eigene Abänderungsanträge gegen den Berufungskläger stellt.
+3 Auf die Antwort und die Anschlussberufung sind die Formvorschriften, die für die Berufungsschrift gelten, sinngemäss anwendbar.
+4 Den Gegenparteien wird Frist zur Beantwortung der Anschlussberufung angesetzt. Ein weiterer Schriftenwechsel findet in der Regel nicht
 statt.
-5 Die Anschlussberufung fällt dahin, wenn die Berufung zurückgezo-
+5 Die Anschlussberufung fällt dahin, wenn die Berufung zurückgezogen wird oder das Gericht auf sie nicht eintritt.
 
-gen wird oder das Gericht auf sie nicht eintritt.
 Art. 60–6194
 Art. 62
 Parteiverhandlung
@@ -1575,14 +1493,15 @@ Parteiverhandlung
 1 Der Präsident kann eine mündliche Parteiverhandlung anordnen.95
 2 ...96
 3 Die geladenen Parteien können das Streitverhältnis entweder selbst
-
 vortragen oder durch Bevollmächtigte (Art. 29) vortragen lassen.
 4 Die Parteien haben nur auf einen Vortrag Anspruch; ausnahmsweise
 
 können Replik und Duplik gestattet werden.
+
 5 Das Ausbleiben der Parteien hat für sie keinen Rechtsnachteil zur
 
 Folge.
+
 6 Findet keine mündliche Parteiverhandlung statt, so wird den Parteien
 
 der Tag der Urteilsfällung angezeigt.
@@ -1591,17 +1510,15 @@ Umfang der
 Prüfung:
 a. im allgemeinen
 
-1 Das Bundesgericht darf nicht über die Anträge der Parteien hinaus-
-
-gehen. An deren Begründung ist es nicht gebunden.
-2 Das Bundesgericht hat seiner Entscheidung die Feststellungen der
-
-letzten kantonalen Instanz über tatsächliche Verhältnisse zugrunde zu
-legen, es wäre denn, dass sie unter Verletzung bundesrechtlicher
 93
 94
 95
 96
+
+1 Das Bundesgericht darf nicht über die Anträge der Parteien hinausgehen. An deren Begründung ist es nicht gebunden.
+2 Das Bundesgericht hat seiner Entscheidung die Feststellungen der
+letzten kantonalen Instanz über tatsächliche Verhältnisse zugrunde zu
+legen, es wäre denn, dass sie unter Verletzung bundesrechtlicher
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
@@ -1627,31 +1544,30 @@ Tatbestandes
 
 Vervollständigung, so hebt das Bundesgericht das angefochtene Urteil
 unter Angabe der Gründe auf und weist die Sache zu allfälliger Aktenergänzung und zu neuer Entscheidung an die kantonale Instanz zurück.
-
 2 Ist der Tatbestand jedoch bloss in nebensächlichen Punkten zu ver-
 
 vollständigen, so kann das Bundesgericht die notwendigen neuen Feststellungen selbst vornehmen, sofern dies auf Grund der vorhandenen
 Akten möglich ist, und in der Sache selbst entscheiden.
 Art. 65
-c. kantonales
-und ausländisches Recht
+c. kantonales und
+ausländisches
+Recht
 
 Kommen für die Entscheidung neben eidgenössischen Gesetzesbestimmungen auch kantonale oder ausländische Gesetze zur Anwendung und hat der angefochtene Entscheid sie nicht angewendet, so
 kann das Bundesgericht die Anwendung des kantonalen oder ausländischen Rechts selbst vornehmen oder die Sache an die kantonale Instanz zurückweisen.
+Art. 66
 
 Wirkung der
 Rückweisung
 
 1 Die kantonale Instanz, an die eine Sache zurückgewiesen wird, darf
 
-Art. 66
 neues Vorbringen berücksichtigen, soweit es nach dem kantonalen
 Prozessrecht noch zulässig ist, hat jedoch die rechtliche Beurteilung,
 mit der die Zurückweisung begründet wird, auch ihrer Entscheidung
 zugrunde zu legen.
-2 Gegen den neuen Entscheid ist die Berufung unabhängig vom Streit-
+2 Gegen den neuen Entscheid ist die Berufung unabhängig vom Streitwert wiederum zulässig.
 
-wert wiederum zulässig.
 Art. 6797
 Besonderheiten
 des Patentprozesses
@@ -1696,10 +1612,9 @@ Beschwerdefälle
 
 98
 
-1 In
-
-Zivilsachen, die nicht nach den Artikeln 44–46 der Berufung
+1 In Zivilsachen, die nicht nach den Artikeln 44–46 der Berufung
 unterliegen, ist gegen letztinstanzliche Entscheide kantonaler Behörden Nichtigkeitsbeschwerde zulässig:
+
 a.
 
 wenn statt des massgebenden eidgenössischen Rechts kantonales Recht angewendet worden ist;
@@ -1735,7 +1650,10 @@ Staatsverträge über die sachliche, die örtliche oder die internationale Zust�
 staatsrechtliche Beschwerde wegen Verletzung von Artikel 59
 der Bundesverfassung99.100
 
-1bis Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundesgesetzes vom 18. Dezember 1987101 über das Internationale Privatrecht ergangener kantonaler Entscheid.102
+1bis Ausgenommen ist ein nach Artikel 191 Absatz 2 des Bundes-
+
+gesetzes vom 18. Dezember 1987101 über das Internationale Privatrecht ergangener kantonaler Entscheid.102
+
 2 Werden selbständige Entscheide über die Zuständigkeit unangefoch-
 
 ten gelassen, so können sie nicht mehr zusammen mit dem Endentscheid angefochten werden.
@@ -1743,16 +1661,15 @@ Art. 69
 Beschwerdefrist
 
 1 Die Beschwerde ist innert 30 Tagen103, von der nach kantonalem
-
 Recht massgebenden Eröffnung des Entscheides an gerechnet, bei der
 Behörde einzulegen, die den Entscheid gefällt hat.
 2 Werden von Amtes wegen nachträglich schriftliche Entscheidungs-
 
 gründe zugestellt, so kann die Beschwerde noch innert 30 Tagen104
 seit der Zustellung geführt werden.
-3 Diese Fristen werden weder durch Einlegung eines ausserordent-
 
-lichen kantonalen Rechtsmittels verlängert noch durch eine Verfügung, die ihm aufschiebende Wirkung verleiht.
+3 Diese Fristen werden weder durch Einlegung eines ausserordentlichen kantonalen Rechtsmittels verlängert noch durch eine Verfügung, die ihm aufschiebende Wirkung verleiht.
+
 Art. 70
 Rechtskraft.
 Vollziehbarkeit
@@ -1815,22 +1732,17 @@ Verfahren
 Akten ohne Verzug dem Bundesgericht einzusenden und ihm die
 Daten der Eröffnung des angefochtenen Entscheides und des Einganges oder der Postaufgabe der Beschwerde mitzuteilen.
 2 ...105
-3 Ordnet das Gericht einen Schriftenwechsel an, so stellt es die Be-
-
-schwerde sowohl der Behörde, die den angefochtenen Entscheid
+3 Ordnet das Gericht einen Schriftenwechsel an, so stellt es die Beschwerde sowohl der Behörde, die den angefochtenen Entscheid
 gefällt hat, als auch dem Beschwerdegegner zu. Es setzt ihnen eine
 angemessene Frist zur Vernehmlassung.106
-4 Sind die Entscheidungsgründe erst in der Vernehmlassung der Be-
+4 Sind die Entscheidungsgründe erst in der Vernehmlassung der Behörde enthalten, so kann dem Beschwerdeführer eine Frist zur Ergänzung der Beschwerde angesetzt werden.
 
-hörde enthalten, so kann dem Beschwerdeführer eine Frist zur Ergänzung der Beschwerde angesetzt werden.
 Art. 73
 Entscheid
 
 1 Das Bundesgericht entscheidet über die Beschwerde ohne mündliche
-
 Parteiverhandlung.
 2 Findet es sie begründet, so weist es die Sache zu neuer Entscheidung
-
 an die Vorinstanz zurück; es kann jedoch im Falle von Artikel 68
 Absatz 1 Buchstabe e über die Gerichtsstandsfrage selbst entscheiden,
 wenn sie spruchreif ist.107
@@ -1869,13 +1781,12 @@ Die kantonale Aufsichtsbehörde hat sämtliche Akten, auch die an die
 untere Aufsichtsbehörde gerichteten Eingaben, einzuziehen und bis
 am dritten Werktag nach Ablauf der Frist für die Beschwerde110 an
 das Bundesgericht zurückzubehalten.
+Art. 77111
 
 b. Beginn der
 Beschwerdefrist
 
 1 Aufgehoben
-
-Art. 77111
 2 Die kantonale Aufsichtsbehörde stellt das Datum der Zustellung des
 
 anfechtbaren Entscheides fest; es ist für den Beginn der Beschwerdefrist massgebend.
@@ -1885,12 +1796,12 @@ das Bundesgericht
 a. Einlegungsstelle
 
 1 Beschwerden an die Schuldbetreibungs- und Konkurskammer des
-
 Bundesgerichts gemäss Artikel 19 des Bundesgesetzes vom 11. April
 1889112 über Schuldbetreibung- und Konkurs sind im Doppel bei der
 kantonalen Aufsichtsbehörde einzureichen, die den Entscheid gefällt
 hat.
 2 Die Beschwerdefrist113 wird durch ein Gesuch um Revision oder
+
 Erläuterung des angefochtenen Entscheides nicht unterbrochen.
 
 108
@@ -1921,22 +1832,18 @@ Bundesrechtspflegegesetz
 Art. 79
 b. Beschwerdeschrift114
 
-1 In
-
-der Beschwerdeschrift ist anzugeben, welche Abänderung des
+1 In der Beschwerdeschrift ist anzugeben, welche Abänderung des
 angefochtenen Entscheides beantragt wird, und kurz darzulegen, welchen Bundesrechtssätze und inwiefern sie durch den angefochtenen
 Entscheid verletzt worden sind. Neue Begehren, Tatsachen, Bestreitungen und Beweismittel kann nicht anbringen, wer dazu im kantonalen Verfahren Gelegenheit hatte.
-
 2 Der angefochtene Entscheid ist beizulegen; geschieht es nicht, so
-
 wird dem Beschwerdeführer115 eine kurze Frist zur nachträglichen
 Einreichung angesetzt mit der Androhung, dass bei Nichtbefolgen auf
 die Beschwerde nicht eingetreten werde.
+
 Art. 80
 c. Akteneinsendung
 
 1 Auch wenn die Beschwerde verspätet erscheint, hat die kantonale
-
 Aufsichtsbehörde binnen fünf Tagen die Beschwerdeschriften, deren
 Beilagen, sämtliche Akten (Art. 76) und ihre allfälligen Gegenbemerkungen an die Schuldbetreibungs- und Konkurskammer des Bundesgerichts einzusenden und ihr die Daten der Zustellung des angefochtenen Entscheides und des Einganges oder der Postaufgabe der
 Beschwerde mitzuteilen.
@@ -1957,13 +1864,6 @@ an das Bundesgericht
 
 Bei Rechtsverweigerungsbeschwerden gegen die kantonalen Aufsichtsbehörden finden die Artikel 91, 93 und 95 entsprechende Anwendung.
 
-Vierter Titel: Staatsrechtspflege durch das Bundesgericht
-Art. 83
-Staatsrechtliche
-Klagen
-
-Das Bundesgericht beurteilt:
-
 114
 
 Ausdruck gemäss Anhang Ziff. 3 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -1977,6 +1877,12 @@ Ausdruck gemäss Anhang Ziff. 3 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 
 
 Eidgenössische richterliche Behörden
 
+Vierter Titel: Staatsrechtspflege durch das Bundesgericht
+Art. 83
+Staatsrechtliche
+Klagen
+
+Das Bundesgericht beurteilt:
 a.
 
 Kompetenzkonflikte zwischen Bundesbehörden einerseits und
@@ -2027,17 +1933,9 @@ Abgrenzung der sachlichen oder örtlichen Zuständigkeit der
 Behörden.
 
 2 In allen diesen Fällen ist jedoch die Beschwerde nur zulässig, wenn
-
 die behauptete Rechtsverletzung nicht sonstwie durch Klage oder
-Rechtsmittel beim Bundesgericht oder einer andern Bundesbehörde
-gerügt werden kann.
-Art. 85
-b. Besondere
-Fälle
 
 116
-
-Ferner beurteilt das Bundesgericht:
 
 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
@@ -2051,6 +1949,13 @@ Bundesrechtspflegegesetz
 
 173.110
 
+Rechtsmittel beim Bundesgericht oder einer andern Bundesbehörde
+gerügt werden kann.
+Art. 85
+b. Besondere
+Fälle
+
+Ferner beurteilt das Bundesgericht:
 a.
 
 Beschwerden betreffend die politische Stimmberechtigung der
@@ -2072,31 +1977,21 @@ Erschöpfung des
 kantonalen
 Instanzenzuges
 
-1 Die staatsrechtliche Beschwerde ist nur gegen letztinstanzliche kan-
-
-tonale Entscheide zulässig.
-2 Bei
-
-Beschwerden auf dem Gebiet der interkantonalen Doppelbesteuerung und des Arrestes auf Vermögen ausländischer Staaten
+1 Die staatsrechtliche Beschwerde ist nur gegen letztinstanzliche kantonale Entscheide zulässig.
+2 Bei Beschwerden auf dem Gebiet der interkantonalen Doppelbesteuerung und des Arrestes auf Vermögen ausländischer Staaten
 muss der kantonale Instanzenzug nicht ausgeschöpft werden.
-Art. 87123
 
+Art. 87123
 Beschwerden
 gegen Vor- und
 Zwischenentscheide
 
 1 Gegen selbstständig eröffnete Vor- und Zwischenentscheide über die
-
 Zuständigkeit und über Ausstandsbegehren ist die staatsrechtliche
 Beschwerde zulässig. Diese Entscheide können später nicht mehr
 angefochten werden.
 2 Gegen andere selbstständig eröffnete Vor- und Zwischenentscheide
-
 ist die staatsrechtliche Beschwerde zulässig, wenn sie einen nicht wiedergutzumachenden Nachteil bewirken können.
-3 Ist die staatsrechtliche Beschwerde nach Absatz 2 nicht zulässig oder
-
-wurde von ihr kein Gebrauch gemacht, so sind die betreffenden Vorund Zwischenentscheide durch Beschwerde gegen den Endentscheid
-anfechtbar.
 
 119
 120
@@ -2120,6 +2015,10 @@ neue BV, in Kraft seit 1. März 2000 (AS 2000 416 418; BBl 1999 7922).
 
 Eidgenössische richterliche Behörden
 
+3 Ist die staatsrechtliche Beschwerde nach Absatz 2 nicht zulässig oder
+
+wurde von ihr kein Gebrauch gemacht, so sind die betreffenden Vorund Zwischenentscheide durch Beschwerde gegen den Endentscheid
+anfechtbar.
 Art. 88
 Legitimation
 
@@ -2132,22 +2031,17 @@ Beschwerdefrist
 
 Recht massgebenden Eröffnung oder Mitteilung des Erlasses oder der
 Verfügung an gerechnet, dem Bundesgericht schriftlich einzureichen.
-2 Werden von Amtes wegen nachträglich Entscheidungsgründe zuge-
-
-stellt, so kann die Beschwerde noch innert 30 Tagen seit dem Eingang
+2 Werden von Amtes wegen nachträglich Entscheidungsgründe zugestellt, so kann die Beschwerde noch innert 30 Tagen seit dem Eingang
 der Ausfertigung geführt werden.
-3 Bei
-
-Beschwerden wegen interkantonaler Kompetenzkonflikte beginnt die Beschwerdefrist erst, wenn in beiden Kantonen Verfügungen
+3 Bei Beschwerden wegen interkantonaler Kompetenzkonflikte beginnt die Beschwerdefrist erst, wenn in beiden Kantonen Verfügungen
 getroffen worden sind, gegen welche staatsrechtliche Beschwerde
 geführt werden kann.
-Art. 90
 
+Art. 90
 Beschwerdeschrift
 
-1 Die Beschwerdeschrift muss ausser der Bezeichnung des angefochte-
+1 Die Beschwerdeschrift muss ausser der Bezeichnung des angefochtenen Erlasses oder Entscheides enthalten:
 
-nen Erlasses oder Entscheides enthalten:
 a.
 
 die Anträge des Beschwerdeführers;
@@ -2159,27 +2053,24 @@ darüber, welche verfassungsmässigen Rechte bzw. welche
 Rechtssätze und inwiefern sie durch den angefochtenen Erlass
 oder Entscheid verletzt worden sind.
 
-2 Ist dem Beschwerdeführer eine Ausfertigung des angefochtenen Ent-
-
-scheides zugänglich, so hat er sie beizulegen; unterlässt er es, so wird
+2 Ist dem Beschwerdeführer eine Ausfertigung des angefochtenen Entscheides zugänglich, so hat er sie beizulegen; unterlässt er es, so wird
 ihm eine kurze Frist zur nachträglichen Einreichung angesetzt mit der
 Androhung, dass bei Nichtbefolgen auf die Beschwerde nicht eingetreten werde.
+
 Art. 91
 Instruktionsverfahren
 
-1 Die staatsrechtlichen Entscheidungen des Bundesgerichtes erfolgen
+34
 
+1 Die staatsrechtlichen Entscheidungen des Bundesgerichtes erfolgen
 in der Regel auf Grundlage eines durch den Präsidenten oder einen
 Instruktionsrichter zu leitenden schriftlichen Verfahrens.
-2 Ausnahmsweise kann das Bundesgericht, wenn eine Partei es ver-
-
-langt und besondere Gründe dafür vorliegen, eine mündliche Schlussverhandlung anordnen.
-
-34
 
 Bundesrechtspflegegesetz
 
 173.110
+
+2 Ausnahmsweise kann das Bundesgericht, wenn eine Partei es verlangt und besondere Gründe dafür vorliegen, eine mündliche Schlussverhandlung anordnen.
 
 Art. 92124
 Art. 93
@@ -2189,9 +2080,7 @@ schwerde der Behörde, von welcher der angefochtene Entscheid oder
 Erlass ausgegangen ist, sowie der Gegenpartei und allfälligen weiteren
 Beteiligten zu. Es setzt ihnen eine angemessene Frist zur Einsendung
 der Akten und zur Vernehmlassung.125
-2 Sind die Entscheidungsgründe erst in der Vernehmlassung der Be-
-
-hörde enthalten, so kann dem Beschwerdeführer eine Frist zur Ergänzung der Beschwerde angesetzt werden.
+2 Sind die Entscheidungsgründe erst in der Vernehmlassung der Behörde enthalten, so kann dem Beschwerdeführer eine Frist zur Ergänzung der Beschwerde angesetzt werden.
 3 Ein weiterer Schriftenwechsel findet nur ausnahmsweise statt.
 
 Art. 94
@@ -2200,12 +2089,11 @@ Verfügungen
 
 Der Präsident des Bundesgerichtes kann nach Eingang der Beschwerdeschrift auf Ansuchen einer Partei diejenigen vorsorglichen Verfügungen treffen, die erforderlich sind, um den bestehenden Zustand
 zu erhalten oder bedrohte rechtliche Interessen einstweilen sicherzustellen.
+Art. 95
 
 Beweisverfahren
 
 1 Der Instruktionsrichter ordnet die zur Aufklärung des Sachverhaltes
-
-Art. 95
 erforderlichen Beweisaufnahmen an. Er kann sie selbst vornehmen
 oder durch die zuständigen Bundes- oder Kantonsbehörden vornehmen lassen.
 2 In der Würdigung dieser Beweise ist das Bundesgericht frei.
@@ -2214,17 +2102,13 @@ Art. 96
 Verhältnis zu
 andern Bundesinstanzen
 
-1 Ist eine Beschwerde rechtzeitig beim Bundesgericht, beim Bundesrat
+124
+125
 
+1 Ist eine Beschwerde rechtzeitig beim Bundesgericht, beim Bundesrat
 oder bei einer besondern eidgenössischen Instanz der Verwaltungsrechtspflege eingereicht worden, so gilt die Beschwerdefrist als eingehalten, auch wenn die Beschwerde in die Zuständigkeit einer andern
 dieser Behörden fällt; die Beschwerde ist dieser von Amtes wegen zu
 übergeben.
-2 Wenn eine Beschwerde gleichzeitig bei mehr als einer dieser Behör-
-
-den erhoben wird oder wenn bei einer Behörde Zweifel über ihre
-Zuständigkeit bestehen, so soll vor der Entscheidung ein Meinungsaustausch über die Kompetenzfrage zwischen den Behörden stattfinden.
-124
-125
 
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
@@ -2236,6 +2120,10 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 
 Eidgenössische richterliche Behörden
 
+2 Wenn eine Beschwerde gleichzeitig bei mehr als einer dieser Behör-
+
+den erhoben wird oder wenn bei einer Behörde Zweifel über ihre
+Zuständigkeit bestehen, so soll vor der Entscheidung ein Meinungsaustausch über die Kompetenzfrage zwischen den Behörden stattfinden.
 3 Die Bundesbehörde, die in der Hauptsache kompetent ist, hat auch
 
 alle Vor- und Zwischenfragen zu erledigen.
@@ -2250,7 +2138,6 @@ I. Grundsatz
 1 Das
 
 Bundesgericht beurteilt letztinstanzlich Verwaltungsgerichtsbeschwerden gegen Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968127.
-
 2 Als Verfügung gilt auch das unrechtmässige Verweigern oder Ver-
 
 zögern einer Verfügung.
@@ -2277,12 +2164,6 @@ Dienstabteilungen, Anstalten oder Betriebe der Bundesverwaltung, die als Beschwe
 Instanzen, so ist unmittelbar die Verwaltungsgerichtsbeschwerde zulässig, soweit das Bundesrecht sie gegen diese
 Verfügungen vorsieht;
 
-d.
-
-letzter Instanzen autonomer eidgenössischer Anstalten oder
-Betriebe, soweit nicht das Bundesrecht die vorgängige Beschwerde oder Klage an eine Instanz im Sinne von Buchstabe
-b, c oder g vorsieht;
-
 Fassung dieses Tit. (Art. 97-121) gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit
 1. Okt. 1969 (AS 1969 767 788; BBl 1965 II 1265).
 127 SR 172.021
@@ -2292,7 +2173,13 @@ Fassung dieses Tit. (Art. 97-121) gemäss Ziff. I des BG vom 20. Dez. 1968, in K
 
 Bundesrechtspflegegesetz
 
+d.
+
 173.110
+
+letzter Instanzen autonomer eidgenössischer Anstalten oder
+Betriebe, soweit nicht das Bundesrecht die vorgängige Beschwerde oder Klage an eine Instanz im Sinne von Buchstabe
+b, c oder g vorsieht;
 
 e.129 eidgenössischer Rekurs- und Schiedskommissionen einschliesslich Schiedsgerichte aufgrund öffentlichrechtlicher
 Verträge;
@@ -2326,25 +2213,10 @@ Instanzen
 
 Kantone bestellen richterliche Behörden als letzte kantonale
 Instanzen, soweit gegen deren Entscheide unmittelbar die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig ist.
-
-2 Sie regeln deren Zuständigkeit, Organisation und Verfahren im Rah-
-
-men des Bundesrechts.
+2 Sie regeln deren Zuständigkeit, Organisation und Verfahren im Rahmen des Bundesrechts.
 3 Beschwerdelegitimation und Beschwerdegründe sind mindestens im
-
 gleichen Umfang wie für die Verwaltungsgerichtsbeschwerde an das
 Bundesgericht zu gewährleisten.
-Art. 99
-III. Unzulässigkeit der Verwaltungsgerichtsbeschwerde
-1. Nach dem
-Gegenstand der
-Verfügungen
-
-1 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen:
-
-a.
-
-Verfügungen über die Genehmigung von Erlassen;
 
 129
 
@@ -2361,6 +2233,18 @@ der SchlB dieser Änd. am Ende dieses Textes.
 173.110
 
 Eidgenössische richterliche Behörden
+
+Art. 99
+III. Unzulässigkeit der Verwaltungsgerichtsbeschwerde
+1. Nach dem
+Gegenstand der
+Verfügungen
+
+1 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen:
+
+a.
+
+Verfügungen über die Genehmigung von Erlassen;
 
 abis.132 Verfügungen über die Allgemeinverbindlicherklärung von
 Rahmenmietverträgen;
@@ -2380,10 +2264,7 @@ das Bundesrecht keinen Anspruch einräumt, gleichzeitige Verfügungen über die 
 oder Verweigerung der Übertragung dieser Konzessionen;
 e.134 die Erteilung oder Verweigerung von Bau- oder Betriebsbewilligungen für Fahrzeuge oder für technische Anlagen, ausser
 für Anlagen der Luftfahrt;
-f.
-
-Verfügungen über das Ergebnis von Berufs-, Fach- oder anderen Fähigkeitsprüfungen;
-
+f.135 Verfügungen über das Ergebnis von Prüfungen nach dem Berufsbildungsgesetz vom 13. Dezember 2002136 sowie von andern Fähigkeitsprüfungen;
 g.
 
 Verfügungen über Erlass oder Stundung geschuldeter Abgaben;
@@ -2394,26 +2275,20 @@ die Bewilligung oder Verweigerung von Beiträgen, Krediten,
 Garantien, Entschädigungen und anderen öffentlichrechtlichen
 Zuwendungen, auf die das Bundesrecht keinen Anspruch einräumt;
 
-i.135 Verfügungen der Rekurskommission für ausländische Entschädigungen.
+i.137 Verfügungen der Rekurskommission für ausländische Entschädigungen.
 2 Absatz 1 findet keine Anwendung auf:
 
 a.
-
-Konzessionen für die Nutzung von Wasserkräften;
-
-b.
-
-Bewilligungen für militärische Bauten und Anlagen;
-
-c.136 Betriebskonzessionen, Betriebsbewilligungen, Genehmigungen von Betriebsreglementen und Plangenehmigungen für
-Flugplätze;
 132
 133
 134
 135
 136
+137
 
 38
+
+Konzessionen für die Nutzung von Wasserkräften;
 
 Eingefügt durch Art. 17 des BG vom 23. Juni 1995 über Rahmenmietverträge und deren
 Allgemeinverbindlicherklärung, in Kraft seit 1. März 1996 (SR 221.213.15).
@@ -2421,61 +2296,60 @@ Fassung gemäss Anhang Ziff. 4 des Militärgesetzes vom 3. Febr. 1995, in Kraft 
 1. Jan. 1996 (SR 510.10).
 Fassung gemäss Ziff. II 3 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
+Fassung gemäss Anhang Ziff. II 1 des Berufsbildungsgesetzes vom 13. Dez. 2002, in
+Kraft seit 1. Jan. (SR 412.10).
+SR 412.10
 Eingefügt durch Art. 12 Abs. 1 des BG vom 21. März 1980 über Entschädigungsansprüche gegenüber dem Ausland, in Kraft seit 1. Jan. 1981 (SR 981).
-Eingefügt durch Art. 1 des BG vom 21. Dez. 1995 (AS 1996 1158). Fassung gemäss
-Ziff. I 2 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von
-Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).
 
 Bundesrechtspflegegesetz
 
+b.
+
 173.110
 
-d.137 Plangenehmigungen für Eisenbahn-, Trolleybus-, öffentliche
+Bewilligungen für militärische Bauten und Anlagen;
+
+c.138 Betriebskonzessionen, Betriebsbewilligungen, Genehmigungen von Betriebsreglementen und Plangenehmigungen für
+Flugplätze;
+d.139 Plangenehmigungen für Eisenbahn-, Trolleybus-, öffentliche
 Schiffahrts-, Rohrleitungs- und elektrische Anlagen sowie für
-Nationalstrassen.138
+Nationalstrassen.140
 Art. 100
 2. Nach
 Sachgebieten
 
-1 Die
+1 Die Verwaltungsgerichtsbeschwerde ist ausserdem unzulässig
+gegen:141
 
-Verwaltungsgerichtsbeschwerde ist ausserdem unzulässig
-gegen:139
-a.140 Verfügungen auf dem Gebiete der inneren oder äusseren
+a.142 Verfügungen auf dem Gebiete der inneren oder äusseren
 Sicherheit des Landes, der Neutralität, des diplomatischen
 Schutzes, der Entwicklungszusammenarbeit und der humanitären Hilfe sowie der übrigen auswärtigen Angelegenheiten;
 b.
 
-auf dem Gebiete der Fremdenpolizei:
-1. die Einreiseverweigerung, die Einreisebeschränkung und
-die Einreisesperre;
-2.141 Verfügungen über die Gewährung oder Verweigerung
-des Asyls;
-3. die Erteilung oder Verweigerung von Bewilligungen, auf
-die das Bundesrecht keinen Anspruch einräumt;
-4. die Ausweisung gestützt auf Artikel 70 der Bundesverfassung 142 und die Wegweisung;
-5.143 Verfügungen über die vorläufige Aufnahme von Ausländern;
-
-c.
-
-auf dem Gebiete des Schweizer Bürgerrechts:
-die Erteilung oder Verweigerung der Bewilligung für die
-ordentliche Einbürgerung;
-
-d.
-
-137
-
 138
+
 139
+
 140
 141
 142
 143
 144
+145
 
-auf dem Gebiete der militärischen und zivilen Landesverteidigung sowie des Zivildienstes:144
+auf dem Gebiete der Fremdenpolizei:
+1. die Einreiseverweigerung, die Einreisebeschränkung und
+die Einreisesperre;
+2.143 Verfügungen über die Gewährung oder Verweigerung
+des Asyls;
+3. die Erteilung oder Verweigerung von Bewilligungen, auf
+die das Bundesrecht keinen Anspruch einräumt;
+4. die Ausweisung gestützt auf Artikel 70 der Bundesverfassung 144 und die Wegweisung;
+5.145 Verfügungen über die vorläufige Aufnahme von Ausländern;
 
+Eingefügt durch Art. 1 des BG vom 21. Dez. 1995 (AS 1996 1158). Fassung gemäss
+Ziff. I 2 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von
+Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).
 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
@@ -2491,8 +2365,6 @@ Fassung gemäss Art. 52 Ziff. 2 des Asylgesetzes vom 5. Okt. 1979, in Kraft seit
 18. April 1999 (SR 101).
 Eingefügt durch Ziff. II des BG vom 20. Juni 1986, in Kraft seit 1. Jan. 1988
 (AS 1987 1665 1668; BBl 1986 I 1).
-Fassung gemäss Anhang Ziff. 2 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (SR 824.0).
 
 39
 
@@ -2500,52 +2372,52 @@ Fassung gemäss Anhang Ziff. 2 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraf
 
 Eidgenössische richterliche Behörden
 
-1.
+c.
 
-Verfügungen in nicht vermögensrechtlichen Angelegenheiten des Militärdienstes und des Zivilschutzdienstes;
+auf dem Gebiete des Schweizer Bürgerrechts:
+die Erteilung oder Verweigerung der Bewilligung für die
+ordentliche Einbürgerung;
+
+d.
+
+auf dem Gebiete der militärischen und zivilen Landesverteidigung sowie des Zivildienstes:146
+1. Verfügungen in nicht vermögensrechtlichen Angelegenheiten des Militärdienstes und des Zivilschutzdienstes;
 2. Verfügungen der Schatzungsorgane im Sinne von Artikel
 46 Buchstabe c des Verwaltungsverfahrensgesetzes vom
-20. Dezember 1968145;
+20. Dezember 1968147;
 3. Verfügungen über den Schutz militärischer Anlagen und
 gegen Massnahmen in Ausübung der Aufsicht über Talsperren;
-4.146 Verfügungen in Angelegenheiten des Zivildienstes;
-5.147 Verfügungen über die unentgeltliche Ausrüstung der Angehörigen der Armee;
-e.148 auf dem Gebiet des Arbeitsverhältnisses von Bundespersonal:
+4.148 Verfügungen in Angelegenheiten des Zivildienstes;
+5.149 Verfügungen über die unentgeltliche Ausrüstung der Angehörigen der Armee;
+
+e.150 auf dem Gebiet des Arbeitsverhältnisses von Bundespersonal:
 Verfügungen nach dem Bundespersonalgesetz vom 24. März
-2000149, ausser gegen Verfügungen über die Auflösung des
+2000151, ausser gegen Verfügungen über die Auflösung des
 Arbeitsverhältnisses;
-f.150 Verfügungen auf dem Gebiete der Strafverfolgung, ausser der
+f.152 Verfügungen auf dem Gebiete der Strafverfolgung, ausser der
 Verweigerung der Ermächtigung zur Strafverfolgung von
 Bundespersonal und, soweit die entsprechenden Bundesgesetze nichts anderes bestimmen, Verfügungen über die internationale Rechtshilfe in Strafsachen;
 g.
-
-Verfügungen auf dem Gebiete der Aufsicht über die Vormundschaftsbehörden;
-
 h.
 
+Verfügungen auf dem Gebiete der Aufsicht über die Vormundschaftsbehörden;
 auf dem Gebiete der Zölle:
 Verfügungen über deren Veranlagung, soweit diese von der
 Tarifierung oder von der Gewichtsbemessung abhängt;
 
-i.
-
-auf dem Gebiete der Erfindungspatente:
-Verfügungen im Rahmen der amtlichen Vorprüfung;
-
-k.151 auf dem Gebiete der Schule:
-1. die Anerkennung oder die Verweigerung der Anerkennung schweizerischer Maturitätsausweise;
-
-145
 146
 147
 148
-
 149
 150
+
 151
+152
 
 40
 
+Fassung gemäss Anhang Ziff. 2 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
 SR 172.021
 Eingefügt durch Anhang Ziff. 2 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (SR 824.0).
@@ -2557,54 +2429,53 @@ seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie 
 SR 172.220.1
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 
 Bundesrechtspflegegesetz
 
+i.
+
 173.110
 
-2.
+auf dem Gebiete der Erfindungspatente:
+Verfügungen im Rahmen der amtlichen Vorprüfung;
 
-die Anerkennung, die Verweigerung oder den Entzug der
+k.153 auf dem Gebiete der Schule:
+1. die Anerkennung oder die Verweigerung der Anerkennung schweizerischer Maturitätsausweise;
+2. die Anerkennung, die Verweigerung oder den Entzug der
 Anerkennung von Schweizerschulen im Ausland;
-
 l.
 
 auf dem Gebiete des Strassenverkehrs:
-1. ...152
+1. ...154
 2. Verfügungen über Klassifizierung von Fahrzeugen;
 3. Verfügungen, die den Bau oder die Ausrüstung von
 Motorfahrzeugen beanstanden;
 
-m.153auf dem Gebiete der Landwirtschaft:
+m.155auf dem Gebiete der Landwirtschaft:
 1. Verfügungen über die Verkürzung der Pachtdauer, die
 parzellenweise Verpachtung und Zupacht und über den
 Pachtzins;
-2.154 Verfügungen über die Milchkontingentierung;
-n.155 auf dem Gebiete des Schutzes von Pflanzenzüchtungen: Verfügungen über die Schutzfähigkeit von Pflanzensorten;
-o.156 auf dem Gebiete der Seeschiffahrt:
-Verfügungen betreffend den Namen, die Seetüchtigkeit, Sicherheit und Ausrüstung eines schweizerischen Seeschiffes
+2.156 Verfügungen über die Milchkontingentierung;
+n.157 auf dem Gebiete des Schutzes von Pflanzenzüchtungen: Verfügungen über die Schutzfähigkeit von Pflanzensorten;
+o.158 auf dem Gebiete der Seeschiffahrt:
+Verfügungen betreffend den Namen, die Seetüchtigkeit,
+Sicherheit und Ausrüstung eines schweizerischen Seeschiffes
 oder einer schweizerischen Jacht;
-p.157 auf dem Gebiete der politischen Rechte:
+p.159 auf dem Gebiete der politischen Rechte:
 Abstimmungs- und Wahlentscheide;
-q.158 auf dem Gebiete der Kulturförderung:
-1. Verfügungen über Beitragsgesuche an die Stiftung Pro Helvetia;
-2. Verfügungen im Bereich der Filmförderung;
-r.
 
-152
 153
-
 154
 155
-156
 
+156
 157
 158
 
-...
+159
 
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 Aufgehoben durch Ziff. II des BG vom 14. Dez. 2001 (AS 2002 2767; BBl 1999 4462).
 Eingefügt durch Art. 18 des BG vom 27. Juni 1969 über die Käsevermarktung
 [AS 1969 1046]. Fassung gemäss Art. 59 Ziff. I des BG vom 4. Okt. 1985 über die
@@ -2618,10 +2489,6 @@ Seeschifffahrtsgesetzes, in Kraft seit 1. Aug. 1977 (AS 1977 1323 1327;
 BBl 1976 II 1181).
 Eingefügt durch Art. 88 Ziff. 3 des BG vom 17. Dez. 1976 über die politischen Rechte,
 in Kraft seit 1. Juli 1978 (SR 161.1).
-Eingefügt durch Ziff. II des BG vom 10. Okt. 1980 über die Änderung des BG betreffend
-die Stiftung «Pro Helvetia», in Kraft seit 1. Juli 1981 (AS 1981 821 822;
-BBl 1980 II 109). Neue Fassung gemäss Art. 36 Ziff. 1 des Filmgesetzes vom
-14. Dez. 2001, in Kraft seit 1. Aug. 2002 (SR 443.1).
 
 41
 
@@ -2629,27 +2496,36 @@ BBl 1980 II 109). Neue Fassung gemäss Art. 36 Ziff. 1 des Filmgesetzes vom
 
 Eidgenössische richterliche Behörden
 
-s.159 Verfügungen auf dem Gebiete der Forschungsförderung, soweit das Bundesrecht vorsieht, dass der Bundesrat als einzige
+q.160 auf dem Gebiete der Kulturförderung:
+1. Verfügungen über Beitragsgesuche an die Stiftung Pro Helvetia;
+2. Verfügungen im Bereich der Filmförderung;
+r.
+
+...
+
+s.161 Verfügungen auf dem Gebiete der Forschungsförderung, soweit das Bundesrecht vorsieht, dass der Bundesrat als einzige
 Instanz verfügt;
-t.160 auf dem Gebiete des Umweltschutzes:
+t.162 auf dem Gebiete des Umweltschutzes:
 Verfügungen des Bundesrates im Bereich der Abfallentsorgung;
-u.161 auf dem Gebiete der Kernenergie:
+u.163 auf dem Gebiete der Kernenergie:
 Verfügungen über Bewilligungen von Kernanlagen und von
 vorbereitenden Handlungen;
-v.162auf dem Gebiete der Berufsbildung:
+v.164auf dem Gebiete der Berufsbildung:
 Verfügungen über die Zulassung zu Prüfungen und zu Kursen
 und über das Ergebnis von Prüfungen;
-w.163auf dem Gebiete des Markenschutzes:
+w.165auf dem Gebiete des Markenschutzes:
 Verfügungen im Rahmen des Widerspruchsverfahrens;
-x.164 Verfügungen auf dem Gebiet des öffentlichen Beschaffungswesens;
-y.165 Verfügungen auf dem Gebiet der Exportförderung.
+x.166 Verfügungen auf dem Gebiet des öffentlichen Beschaffungswesens;
+
+y.167 Verfügungen auf dem Gebiet der Exportförderung.
 2 Absatz 1 findet keine Anwendung:
 
-159
+a.
 160
 
 161
 162
+
 163
 164
 165
@@ -2658,19 +2534,12 @@ y.165 Verfügungen auf dem Gebiet der Exportförderung.
 
 42
 
-a.
-
 auf Verfügungen auf dem Gebiete des Datenschutzes;
 
-b.
-
-auf Verfügungen über die Gleichstellung der Geschlechter auf
-dem Gebiete des Dienstverhältnisses von Bundespersonal;
-
-c.
-
-auf Bewilligungen für militärische Bauten und Anlagen166.167
-
+Eingefügt durch Ziff. II des BG vom 10. Okt. 1980 über die Änderung des BG betreffend
+die Stiftung «Pro Helvetia», in Kraft seit 1. Juli 1981 (AS 1981 821 822;
+BBl 1980 II 109). Neue Fassung gemäss Art. 36 Ziff. 1 des Filmgesetzes vom
+14. Dez. 2001, in Kraft seit 1. Aug. 2002 (SR 443.1).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465).
@@ -2680,20 +2549,25 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-Eingefügt durch Art 75 Ziff. 1 des Markenschutzgesetzes vom 28. Aug. 1992, in Kraft
-seit 1. April 1993 (SR 232.11).
+Eingefügt durch Art 75 Ziff. 1 des Markenschutzgesetzes vom 28. Aug. 1992, in Kraft seit
+1. April 1993 (SR 232.11).
 Eingefügt durch Art. 36 des BG vom 16. Dez. 1994 über das öffentliche
 Beschaffungswesen, in Kraft seit 1. Jan. 1996 (SR 172.056.1).
 Eingefügt durch Art. 11 Abs. 2 des Exportförderungsgesetzes vom 6. Okt. 2000, in Kraft
 seit 1. März 2001 (SR 946.14).
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-Eingefügt durch Anhang Ziff. 4 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
-Fassung gemäss Anhang Ziff. 2 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft
-seit 1. Juli 1996 (SR 151.1).
 
 Bundesrechtspflegegesetz
 
 173.110
+
+b.
+
+auf Verfügungen über die Gleichstellung der Geschlechter auf
+dem Gebiete des Dienstverhältnisses von Bundespersonal;
+
+c.
+
+auf Bewilligungen für militärische Bauten und Anlagen168.169
 
 Art. 101
 3. Nach dem
@@ -2714,12 +2588,14 @@ c.
 
 Verfügungen über die Vollstreckung von Verfügungen;
 
-d.168 Verfügungen über den ganzen oder teilweisen Widerruf von
+d.170 Verfügungen über den ganzen oder teilweisen Widerruf von
+
 Verfügungen, gegen welche die Verwaltungsgerichtsbeschwerde unzulässig ist, ausser gegen Verfügungen über den
 Widerruf begünstigender Verfügungen im Sinne von Artikel
 99 Buchstaben c–f und h und von Artikel 100 Buchstabe b
 Ziffer 3, Buchstaben c, e Ziffer 1, Buchstaben k Ziffer 1, l und
 v.
+
 Art. 102
 4. Subsidiarität
 der Verwaltungsgerichtsbeschwerde
@@ -2739,11 +2615,29 @@ nach den Artikeln 128 ff.;
 
 c.
 
-...169
+...171
 
 d.
 
 jede vorgängige andere Beschwerde oder Einsprache.
+
+168
+169
+
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Eingefügt durch Anhang Ziff. 4 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
+Fassung gemäss Anhang Ziff. 2 des Gleichstellungsgesetzes vom 24. März 1995, in Kraft
+seit 1. Juli 1996 (SR 151.1).
+170 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
+171 Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an
+die neue BV (AS 2000 416; BBl 1999 7922).
+
+43
+
+173.110
+
+Eidgenössische richterliche Behörden
 
 Art. 103
 IV. Verfahren
@@ -2759,25 +2653,11 @@ hat;
 b.
 
 das in der Sache zuständige Departement oder, soweit das
-Bundesrecht es vorsieht, die in der Sache zuständige Dienst-
-
-168
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-169 Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an
-die neue BV (AS 2000 416; BBl 1999 7922).
-
-43
-
-173.110
-
-Eidgenössische richterliche Behörden
-
-abteilung der Bundesverwaltung gegen die Verfügung einer
+Bundesrecht es vorsieht, die in der Sache zuständige Dienstabteilung der Bundesverwaltung gegen die Verfügung einer
 eidgenössischen Rekurskommission, einer eidgenössischen
 Schiedskommission, einer letzten kantonalen Instanz oder einer Vorinstanz im Sinne von Artikel 98 Buchstabe h; diese haben Verfügungen, gegen welche die Verwaltungsgerichtsbeschwerde zulässig ist, sofort und unentgeltlich den
 beschwerdeberechtigten Bundesbehörden mitzuteilen;
+
 c.
 
 jede andere Person, Organisation oder Behörde, die das Bundesrecht zur Beschwerde ermächtigt.
@@ -2797,10 +2677,10 @@ b.
 unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts, unter Vorbehalt von Artikel 105 Absatz
 2;
 
-c. 170 Unangemessenheit:
+c. 172 Unangemessenheit:
 1. von erstinstanzlichen Verfügungen über die Festsetzung
 von Abgaben und öffentlichrechtlichen Entschädigungen;
-2. ... 171
+2. ... 173
 3. von anderen Verfügungen, soweit das Bundesrecht die
 Rüge der Unangemessenheit vorsieht.
 Art. 105
@@ -2811,27 +2691,15 @@ des Sachverhaltes
 
 Bundesgericht kann die Feststellung des Sachverhaltes von
 Amtes wegen überprüfen.
-
 2 Die Feststellung des Sachverhaltes bindet das Bundesgericht, wenn
+eine richterliche Behörde als Vorinstanz den Sachverhalt nicht offen-
 
-eine richterliche Behörde als Vorinstanz den Sachverhalt nicht offensichtlich unrichtig, unvollständig oder unter Verletzung wesentlicher
-Verfahrensbestimmungen festgestellt hat.172
-Art. 106
-4. Beschwerdefrist
-a. Grundsatz
-170
-
-1 Die
-
-Verwaltungsgerichtsbeschwerde ist dem Bundesgericht innert
-30 Tagen, gegen eine Zwischenverfügung innert zehn Tagen seit
+172
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-171 Aufgehoben durch Art. 40 Ziff. 3 des Bundespersonalgesetzes vom 24. März 2000
+173 Aufgehoben durch Art. 40 Ziff. 3 des Bundespersonalgesetzes vom 24. März 2000
 (SR 172.220.1).
-172 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 
 44
 
@@ -2839,80 +2707,73 @@ Bundesrechtspflegegesetz
 
 173.110
 
+sichtlich unrichtig, unvollständig oder unter Verletzung wesentlicher
+Verfahrensbestimmungen festgestellt hat.174
+Art. 106
+4. Beschwerdefrist
+a. Grundsatz
+
+1 Die Verwaltungsgerichtsbeschwerde ist dem Bundesgericht innert
+30 Tagen, gegen eine Zwischenverfügung innert zehn Tagen seit
 Eröffnung der Verfügung, einzureichen; handelt es sich um Verfügungen der Kantonsregierung über das Wahl- und Stimmrecht in
 eidgenössischen Angelegenheiten, so beträgt die Beschwerdefrist fünf
-Tage.173
-2 Gegen das unrechtmässige Verweigern oder Verzögern einer Ver-
+Tage.175
+2 Gegen das unrechtmässige Verweigern oder Verzögern einer Verfügung kann eine Partei jederzeit Beschwerde führen.
 
-fügung kann eine Partei jederzeit Beschwerde führen.
 Art. 107
 b. Sonderfälle
 
-1 Die Beschwerdefrist gilt auch dann als gewahrt, wenn der Beschwer-
-
-deführer gegen die Verfügung fristgerecht an eine unzuständige Behörde gelangt.
+1 Die Beschwerdefrist gilt auch dann als gewahrt, wenn der Beschwerdeführer gegen die Verfügung fristgerecht an eine unzuständige Behörde gelangt.
 2 Die unzuständige Behörde überweist die Beschwerde ohne Verzug
-
 dem Bundesgericht.
-3 Aus mangelhafter Eröffnung, insbesondere aus fehlender, unvoll-
-
-ständiger oder unrichtiger Rechtsmittelbelehrung dürfen den Parteien
+3 Aus mangelhafter Eröffnung, insbesondere aus fehlender, unvollständiger oder unrichtiger Rechtsmittelbelehrung dürfen den Parteien
 keine Nachteile erwachsen.
+
 Art. 108
 5. Beschwerdeschrift
 
 1 Die Beschwerdeschrift ist dem Bundesgericht mindestens im Doppel
-
 einzureichen; sie ist mindestens in dreifacher Ausfertigung einzureichen, wenn der Beschwerdeführer die Verfügung einer eidgenössischen Rekurskommission, einer eidgenössischen Schiedskommission,
 einer letzten kantonalen Instanz oder einer Vorinstanz im Sinne von
 Artikel 98 Buchstabe h anficht.
-2 Sie hat die Begehren, deren Begründung mit Angabe der Beweismit-
-
-tel und die Unterschrift des Beschwerdeführers oder seines Vertreters
+2 Sie hat die Begehren, deren Begründung mit Angabe der Beweismittel und die Unterschrift des Beschwerdeführers oder seines Vertreters
 zu enthalten; die Ausfertigung der angefochtenen Verfügung und die
 als Beweismittel angerufenen Urkunden sind beizulegen, soweit der
 Beschwerdeführer sie in Händen hat.
-3 Fehlen die Beilagen oder lassen die Begehren des Beschwerdefüh-
+3 Fehlen die Beilagen oder lassen die Begehren des Beschwerdeführers oder die Begründung der Beschwerde die nötige Klarheit vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig
 
-rers oder die Begründung der Beschwerde die nötige Klarheit vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig
-heraus, so ist dem Beschwerdeführer eine kurze Nachfrist zur Behebung des Mangels anzusetzen, mit Androhen des Nichteintretens.
+174
 
-173
-
-Fassung gemäss Art. 88 Ziff. 3 des BG vom 17. Dez. 1976 über die politischen Rechte,
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
+175 Fassung gemäss Art. 88 Ziff. 3 des BG vom 17. Dez. 1976 über die politischen Rechte,
 in Kraft seit 1. Juli 1978 (SR 161.1).
 
 45
 
 173.110
 
-6. ...
-
 Eidgenössische richterliche Behörden
 
-Art. 109 174
-Art. 110
+heraus, so ist dem Beschwerdeführer eine kurze Nachfrist zur Behebung des Mangels anzusetzen, mit Androhen des Nichteintretens.
+6. ...
 
+Art. 109 176
+Art. 110
 7. Schriftenwechsel
 
-1 Ordnet das Gericht einen Schriftenwechsel an, so stellt es die Be-
-
-schwerde der Vorinstanz und allfälligen anderen Parteien oder Beteiligten zu; 175 geht die angefochtene Verfügung von einer eidgenössischen Rekurskommission, einer eidgenössischen Schiedskommission,
+1 Ordnet das Gericht einen Schriftenwechsel an, so stellt es die Beschwerde der Vorinstanz und allfälligen anderen Parteien oder Beteiligten zu; 177 geht die angefochtene Verfügung von einer eidgenössischen Rekurskommission, einer eidgenössischen Schiedskommission,
 einer letzten kantonalen Instanz oder einer Vorinstanz im Sinne von
 Artikel 98 Buchstabe h aus, so bringt das Bundesgericht die Beschwerde auch der Bundesverwaltungsbehörde zur Kenntnis, die nach
 Artikel 103 Buchstabe b zur Beschwerde berechtigt gewesen wäre.
 2 Gleichzeitig setzt es Frist zur Vernehmlassung an und fordert die
-
 Vorinstanz auf, innert dieser Frist die Vorakten einzusenden. Es kann
 von der Bundesverwaltungsbehörde, die nach Artikel 103 Buchstabe b
-zur Beschwerde berechtigt gewesen wäre, eine Stellungnahme verlangen.176
-3 Es
-
-holt die Vernehmlassung der letzten kantonalen Instanz auch
+zur Beschwerde berechtigt gewesen wäre, eine Stellungnahme verlangen.178
+3 Es holt die Vernehmlassung der letzten kantonalen Instanz auch
 dann ein, wenn über die Beschwerde zunächst eine eidgenössische
 Vorinstanz des Bundesgerichts zu entscheiden hatte und der Beschwerdeführer diesen Entscheid mit Verwaltungsgerichtsbeschwerde
 anficht.
-
 4 Ein zweiter Schriftenwechsel findet nur ausnahmsweise statt.
 
 Art. 111
@@ -2921,28 +2782,23 @@ Art. 111
 1 Die Verwaltungsgerichtsbeschwerde gegen die Verfügung, die zu
 
 einer Geldleistung verpflichtet, hat aufschiebende Wirkung.
+
 2 Die Beschwerde gegen eine andere Verfügung hat nur aufschiebende
 
 Wirkung, wenn der Präsident der urteilenden Abteilung sie von Amtes
 wegen oder auf Begehren einer Partei verfügt; vorbehalten bleiben
-abweichende Bestimmungen des Bundesrechts.177
-Art. 112 178
-9. Parteiverhandlung
+abweichende Bestimmungen des Bundesrechts.179
 
-174
-175
-
-Der Präsident kann eine mündliche Parteiverhandlung anordnen.
+176
+177
 
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-176 Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+178 Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2719 2724; BBl 1999 9518 9606).
-177 Fassung gemäss Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Febr. 1979
+179 Fassung gemäss Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Febr. 1979
 (AS 1979 42 45; BBl 1978 I 1229).
-178 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 
 46
 
@@ -2950,55 +2806,55 @@ Bundesrechtspflegegesetz
 
 173.110
 
+Art. 112 180
+9. Parteiverhandlung
+
+Der Präsident kann eine mündliche Parteiverhandlung anordnen.
 Art. 113
+
 10. Übriges
 Verfahren bis
 zum Urteil
 
 Auf das Verfahren bis zum Urteil finden im übrigen die Artikel 94, 95
 und 96 Absätze 2 und 3 sinngemäss Anwendung.
+Art. 114
 
 11. Urteil
 
-1 Das Bundesgericht darf weder zugunsten noch zuungunsten der Par-
-
-Art. 114
-teien über deren Begehren hinausgehen, ausser in Abgabestreitigkeiten wegen Verletzung von Bundesrecht oder unrichtiger oder unvollständiger Feststellung des Sachverhalts; an die Begründung der Begehren ist es nicht gebunden.
+1 Das Bundesgericht darf weder zugunsten noch zuungunsten der Parteien über deren Begehren hinausgehen, ausser in Abgabestreitigkeiten wegen Verletzung von Bundesrecht oder unrichtiger oder unvollständiger Feststellung des Sachverhalts; an die Begründung der Begehren ist es nicht gebunden.
 2 Hebt das Bundesgericht die angefochtene Verfügung auf, so ent-
 
 scheidet es selbst in der Sache oder weist diese zu neuer Beurteilung
 an die Vorinstanz zurück; hat diese als Beschwerdeinstanz entschieden, so kann es die Sache an die Behörde zurückweisen, die in erster
 Instanz verfügt hat.
 3 Erachtet es eine disziplinarische Auflösung des Dienstverhältnisses
-
 von Bundespersonal als ungerechtfertigt, so kann es ohne Bindung an
 die Begehren der Parteien, anstatt die angefochtene Verfügung aufzuheben oder zu ändern, dem Beschwerdeführer eine angemessene Entschädigung zulasten des Bundes zubilligen.
 4 Das Bundesgericht teilt sein Urteil den Parteien und den anderen
-
 Beteiligten mit, die es zur Vernehmlassung eingeladen hat.
+
 Art. 115
 12. Besondere
 Verfahrensbestimmungen für
 die Enteignung
 
-1 Das Verfahren der Verwaltungsgerichtsbeschwerde gegen Verfügun-
-
-gen der eidgenössischen Schätzungskommissionen bestimmt sich nach
-den Artikeln 104–109 dieses Gesetzes179.
-2 Im übrigen bestimmt es sich nach den Artikeln 77–87 und 116 180 des
-
-Enteignungsgesetzes vom 20. Juni 1930181.
+1 Das Verfahren der Verwaltungsgerichtsbeschwerde gegen Verfügungen der eidgenössischen Schätzungskommissionen bestimmt sich nach
+den Artikeln 104–109 dieses Gesetzes181.
+2 Im übrigen bestimmt es sich nach den Artikeln 77–87 und 116 182 des
+Enteignungsgesetzes vom 20. Juni 1930183.
 3 Artikel 116 des Enteignungsgesetzes findet auch Anwendung auf
-
 Verwaltungsgerichtsbeschwerden gegen Verfügungen anderer Behörden auf dem Gebiete der Enteignung.
 
-179
+180
 
-Heute richtet sich das Verfahren nach den Art. 104–109 dieses Gesetzes, soweit das
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
+181 Heute richtet sich das Verfahren nach den Art. 104–109 dieses Gesetzes, soweit das
 Enteignungsgesetz nichts anderes bestimmt (Art. 77 Abs. 2 des genannten Gesetzes in der
 Fassung vom 18. März 1971 – SR 711).
-180 Heute: nach den Art. 77–82, 86 und 116.
-181 SR 711
+182 Heute: nach den Art. 77–82, 86 und 116.
+183 SR 711
 
 47
 
@@ -3007,7 +2863,7 @@ Fassung vom 18. März 1971 – SR 711).
 Eidgenössische richterliche Behörden
 
 Zweiter Abschnitt: Das Bundesgericht als einzige Instanz
-Art. 116182
+Art. 116184
 I. Zulässigkeit
 der verwaltungsrechtlichen
 Klage
@@ -3025,38 +2881,38 @@ das Verhältnis zwischen Kantonen;
 
 c.
 
-Ansprüche auf Schadenersatz aus der Amtstätigkeit von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 1958183.
+Ansprüche auf Schadenersatz aus der Amtstätigkeit von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 1958185.
 
 Art. 117
 II. Unzulässigkeit der verwaltungsrechtlichen
 Klage
 
 Die verwaltungsrechtliche Klage ist unzulässig, wenn:
-a.184 die zivil- oder staatsrechtliche Klage nach Artikel 41 oder 83
+a.186 die zivil- oder staatsrechtliche Klage nach Artikel 41 oder 83
 offen steht;
-a.bis185 die zivilrechtliche Berufung nach Artikel 45 Buchstabe c
+a.bis187 die zivilrechtliche Berufung nach Artikel 45 Buchstabe c
 offensteht;
 b.
 
 die verwaltungsrechtliche Klage an das Eidgenössische Versicherungsgericht offensteht;
 
-c.186 die Erledigung des Streites nach anderen Bundesgesetzen einer Behörde im Sinne von Artikel 98 Buchstaben b–h zusteht;
+c.188 die Erledigung des Streites nach anderen Bundesgesetzen einer Behörde im Sinne von Artikel 98 Buchstaben b–h zusteht;
 gegen deren Verfügungen ist letztinstanzlich die Verwaltungsgerichtsbeschwerde zulässig.
 III....
 
-Art. 118187
+Art. 118189
 Art. 119
 
 1 Das in der Sache zuständige Departement oder, soweit das BundesIV. Verfahren
 1. Vertretung des recht es vorsieht, die in der Sache zuständige Dienstabteilung der
 Bundes
 
-182
-183
 184
 185
 186
 187
+188
+189
 
 48
 
@@ -3076,38 +2932,36 @@ Bundesrechtspflegegesetz
 173.110
 
 Bundesverwaltung vertritt den Bund im Falle verwaltungsrechtlicher
-Klagen des Bundes oder gegen ihn.188
-2 Die Behörden im Sinne von Absatz 1 können in vermögensrecht-
-
-lichen Streitigkeiten die Vertretung der Eidgenössischen Finanzverwaltung übertragen.
+Klagen des Bundes oder gegen ihn.190
+2 Die Behörden im Sinne von Absatz 1 können in vermögensrechtlichen Streitigkeiten die Vertretung der Eidgenössischen Finanzverwaltung übertragen.
 3 Reicht jemand eine Klage gegen den Bund ein, ohne vorher um die
 
 Stellungnahme der zuständigen Behörde im Sinne von Absatz 1 nachzusuchen, und anerkennt diese in der Folge den eingeklagten Anspruch, so findet Artikel 156 Absatz 6 Anwendung.
-Art. 120 189
+Art. 120 191
 2. Ergänzende
 Verfahrensbestimmungen
 
 Im übrigen finden der Artikel 105 Absatz 1 dieses Gesetzes und die
-Artikel 3–85 des Bundesgesetzes vom 4. Dezember 1947190 über den
+Artikel 3–85 des Bundesgesetzes vom 4. Dezember 1947192 über den
 Bundeszivilprozess sinngemäss Anwendung.
 
 Dritter Abschnitt:
 Kantonale verwaltungsrechtliche Streitigkeiten
 Art. 121
-Kantonale verwaltungsrechtliche Streitigkeiten, die dem Bundesgericht in Anwendung von Artikel 114bis Absatz 4 der Bundesverfassung191 zugewiesen werden, sind in dem für das Bundesgericht als
+Kantonale verwaltungsrechtliche Streitigkeiten, die dem Bundesgericht in Anwendung von Artikel 114bis Absatz 4 der Bundesverfassung193 zugewiesen werden, sind in dem für das Bundesgericht als
 Beschwerde- oder einzige Instanz der Verwaltungsrechtspflege vorgesehenen Verfahren zu erledigen, soweit die Bundesversammlung
 nicht anders beschliesst.
 
-Sechster Titel:192 Eidgenössisches Versicherungsgericht
+Sechster Titel:194 Eidgenössisches Versicherungsgericht
 Art. 122
 I. Organisation
 1. Grundsatz
 
-188
-189
 190
 191
 192
+193
+194
 
 Das Eidgenössische Versicherungsgericht gilt als organisatorisch selbständige Sozialversicherungsabteilung des Bundesgerichts.
 
@@ -3130,22 +2984,20 @@ Eidgenössische richterliche Behörden
 Art. 123
 2. Zusammenset- 1 Das Eidgenössische Versicherungsgericht besteht aus je neun bis elf
 zung und Wahl
-193
+195
 
 Mitgliedern und nebenamtlichen Richtern und Richterinnen.
 
 2 Auf die Wahl der Mitglieder und der nebenamtlichen Richter finden
 
-Artikel 1–5, auf die Wahl des Präsidenten und Vizepräsidenten Artikel 6 sinngemäss Anwendung.194
-3 Das
+Artikel 1–5, auf die Wahl des Präsidenten und Vizepräsidenten Artikel 6 sinngemäss Anwendung.196
+3 Das Eidgenössische Versicherungsgericht wählt seine Gerichtsschreiber und Sekretäre; Artikel 7 findet sinngemäss Anwendung.
 
-Eidgenössische Versicherungsgericht wählt seine Gerichtsschreiber und Sekretäre; Artikel 7 findet sinngemäss Anwendung.
 Art. 124
-
 3. Sitz
 
 Das Eidgenössische Versicherungsgericht hat seinen Sitz in Luzern.
-Art. 125 195
+Art. 125 197
 
 4. Organisation
 im übrigen
@@ -3153,7 +3005,7 @@ a. Anwendbarkeit dieses Gesetzes
 
 Im übrigen organisiert sich das Eidgenössische Versicherungsgericht
 in sinngemässer Anwendung der Artikel 8, 9 Absätze 1–3 und 7, Artikel 10, 11, 13 Absätze 1–3 und 5, Artikel 14, 15 Absätze 1 und 2,
-Artikel 16–18, 19 Absatz 2, Artikel 20-26 und 28. 196 Artikel 17 Absatz 2 gilt auch für Parteiverhandlungen, Beratungen und Abstimmungen des Eidgenössischen Versicherungsgerichts, soweit es über
+Artikel 16–18, 19 Absatz 2, Artikel 20-26 und 28. 198 Artikel 17 Absatz 2 gilt auch für Parteiverhandlungen, Beratungen und Abstimmungen des Eidgenössischen Versicherungsgerichts, soweit es über
 Versicherungsleistungen oder Versicherungsbeiträge entscheidet.
 Art. 126
 
@@ -3170,17 +3022,17 @@ die Besoldung seines Präsidenten.
 c. Verhältnis
 zum Bundesgericht
 
-1 ... 197
+1 ... 199
 
 Art. 127
 2 Artikel 16 findet auch Anwendung im Verhältnis zwischen dem Eid-
 
 genössischen Versicherungsgericht und dem Bundesgericht.
-193
-194
 195
 196
 197
+198
+199
 
 50
 
@@ -3198,18 +3050,12 @@ Bundesrechtspflegegesetz
 
 173.110
 
-3 Das
-
-Eidgenössische Versicherungsgericht und die öffentlichrechtlichen Abteilungen des Bundesgerichts pflegen periodisch einen Meinungsaustausch über andere sie gemeinsam interessierende Fragen.198
-
-4 Ausserdem bringen beide Gerichte einander ohne Verzug ihre Ent-
-
-scheide über die sie gemeinsam interessierenden, im gegenseitigen
+3 Das Eidgenössische Versicherungsgericht und die öffentlichrechtlichen Abteilungen des Bundesgerichts pflegen periodisch einen Meinungsaustausch über andere sie gemeinsam interessierende Fragen.200
+4 Ausserdem bringen beide Gerichte einander ohne Verzug ihre Entscheide über die sie gemeinsam interessierenden, im gegenseitigen
 Einvernehmen zu bestimmenden Rechtsfragen zur Kenntnis.
-5 Das Eidgenössische Versicherungsgericht veröffentlicht seine grund-
+5 Das Eidgenössische Versicherungsgericht veröffentlicht seine grundsätzlichen Entscheide im Rahmen der amtlichen Sammlung der Entscheide des Bundesgerichts.
 
-sätzlichen Entscheide im Rahmen der amtlichen Sammlung der Entscheide des Bundesgerichts.
-Art. 128 199
+Art. 128 201
 II. Zuständigkeit
 1. als Beschwerdeinstanz
 a. Grundsatz
@@ -3239,7 +3085,7 @@ d.
 
 Weisungen an Kassen oder andere Organe der Sozialversicherung;
 
-e.200 die Sicherstellung der Behandlung in der Krankenversicherung;
+e.202 die Sicherstellung der Behandlung in der Krankenversicherung;
 f.
 
 die Grundprämie in der Arbeitslosenversicherung.
@@ -3247,18 +3093,16 @@ die Grundprämie in der Arbeitslosenversicherung.
 2 Die Verwaltungsgerichtsbeschwerde ist ausserdem unzulässig gegen
 
 Verfügungen im Sinne von Artikel 101 Buchstaben a–c.
-3 Im
-
-übrigen ist die Verwaltungsgerichtsbeschwerde unzulässig im
+3 Im übrigen ist die Verwaltungsgerichtsbeschwerde unzulässig im
 Falle von Artikel 102 Buchstaben a, c und d.
 
-198
+200
 
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Febr. 1979
 (AS 1979 42 45; BBl 1978 I 1229).
-199 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+201 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-200 Fassung gemäss Ziff. 13 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit
+202 Fassung gemäss Ziff. 13 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit
 1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
 
 51
@@ -3267,7 +3111,7 @@ Fassung gemäss Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Febr. 1979
 
 Eidgenössische richterliche Behörden
 
-Art. 130 201
+Art. 130 203
 2. als einzige
 Instanz
 a. Grundsatz
@@ -3320,7 +3164,7 @@ Art. 135
 4. Verfahren
 im übrigen
 
-201
+203
 
 52
 
@@ -3334,7 +3178,7 @@ Bundesrechtspflegegesetz
 173.110
 
 Siebenter Titel:
-Revision und Erläuterung202
+Revision und Erläuterung204
 Art. 136
 Revisionsgründe
 a. Verfahrensmängel
@@ -3368,8 +3212,8 @@ Die Revision eines bundesgerichtlichen Entscheides ist ferner zulässig:
 a.
 
 wenn auf dem Wege des Strafverfahrens erwiesen wird, dass
-durch ein Verbrechen oder Vergehen zum Nachteil des Gesuchstellers auf den Entscheid eingewirkt wurde. Die Verurteilung durch den Strafrichter ist nicht erforderlich. Bei Unmöglichkeit des Strafverfahrens kann der Beweis auf andere Weise
-erbracht werden;
+durch ein Verbrechen oder Vergehen zum Nachteil des Gesuchstellers auf den Entscheid eingewirkt wurde. Die Verurteilung durch den Strafrichter ist nicht erforderlich. Bei Unmöglichkeit des Strafverfahrens kann der Beweis auf andere
+Weise erbracht werden;
 
 b.
 
@@ -3381,7 +3225,7 @@ Art. 138
 Kantonale
 Revisionsgründe
 
-202
+204
 
 Die Revision eines den kantonalen Entscheid bestätigenden bundesgerichtlichen Entscheides kann nicht mehr verlangt werden aus einem
 Grund, der schon vor der Ausfällung des bundesgerichtlichen Entscheides entdeckt worden ist und im kantonalen Revisionsverfahren
@@ -3396,22 +3240,22 @@ Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 
 Eidgenössische richterliche Behörden
 
-Art. 139203
+Art. 139205
 Vorbehalt zugunsten des
 BStP
 
 Für die Revision von Urteilen der Strafgerichtsbehörden des Bundes
-im Strafpunkt gilt das Bundesgesetz vom 15. Juni 1934204 über die
+im Strafpunkt gilt das Bundesgesetz vom 15. Juni 1934206 über die
 Bundesstrafrechtspflege.
+Art. 139a 207
 
 Verletzung der Europäischen
 Menschenrechtskonvention
 
 1 Die Revision eines Entscheides des Bundesgerichts oder einer Vor-
 
-Art. 139a 205
 instanz ist zulässig, wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November
-1950206 zum Schutze der Menschenrechte und Grundfreiheiten und
+1950208 zum Schutze der Menschenrechte und Grundfreiheiten und
 deren Protokolle gutgeheissen hat und eine Wiedergutmachung nur
 durch eine Revision möglich ist.
 2 Stellt das Bundesgericht fest, dass die Revision geboten, aber eine
@@ -3427,17 +3271,15 @@ Revisionsgesuch
 Im Gesuch ist mit Angabe der Beweismittel der Revisionsgrund und
 dessen rechtzeitige Geltendmachung darzulegen und anzugeben, welche Abänderung des früheren Entscheides und welche Rückleistung
 verlangt wird.
+Art. 141
 
 Revisionsverfahren:
 a. Frist
 
-1 Das Revisionsgesuch muss bei Folge der Verwirkung beim Bundes-
+205
 
-Art. 141
+1 Das Revisionsgesuch muss bei Folge der Verwirkung beim Bundesgericht anhängig gemacht werden:
 
-203
-
-gericht anhängig gemacht werden:
 a.
 
 in den Fällen des Artikels 136 binnen 30 Tagen vom Eingang
@@ -3450,10 +3292,10 @@ Entscheides oder vom Abschluss des Strafverfahrens an;
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-204 SR 312.0
-205 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+206 SR 312.0
+207 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
-206 SR 0.101
+208 SR 0.101
 
 54
 
@@ -3461,12 +3303,12 @@ Bundesrechtspflegegesetz
 
 173.110
 
-c.207 in den Fällen des Artikels 139a binnen 90 Tagen, nachdem das
+c.209 in den Fällen des Artikels 139a binnen 90 Tagen, nachdem das
 Bundesamt für Justiz den Entscheid der europäischen Behörde
 den Parteien zugestellt hat.
 2 Nach Ablauf von zehn Jahren kann die Revision bloss noch im Falle
-
 von Verbrechen oder Vergehen nachgesucht werden.
+
 Art. 142
 b. aufschiebende
 Wirkung
@@ -3474,43 +3316,34 @@ Wirkung
 Während des Verfahrens kann das Bundesgericht oder der Präsident,
 gegebenenfalls gegen Sicherheitsleistung, den Vollzug des angefochtenen Entscheides aufschieben und weitere vorsorgliche Verfügungen
 treffen.
+Art. 143
 
 c. weiteres Verfahren
 
-1 Wird das Revisionsgesuch einstimmig als unzulässig oder unbegrün-
-
-Art. 143
-det befunden, so kann es ohne öffentliche Beratung erledigt werden.
-2 Andernfalls wird es der Gegenpartei unter Ansetzung einer angemes-
-
-senen Frist zur Beantwortung und mit der Aufforderung zur Einsendung der Akten mitgeteilt.
-3 Ein weiterer Schriftenwechsel oder eine mündliche Schlussverhand-
-
-lung findet nur ausnahmsweise statt.
+1 Wird das Revisionsgesuch einstimmig als unzulässig oder unbegründet befunden, so kann es ohne öffentliche Beratung erledigt werden.
+2 Andernfalls wird es der Gegenpartei unter Ansetzung einer angemessenen Frist zur Beantwortung und mit der Aufforderung zur Einsendung der Akten mitgeteilt.
+3 Ein weiterer Schriftenwechsel oder eine mündliche Schlussverhandlung findet nur ausnahmsweise statt.
 4 Hängt die Zulässigkeit der Revision von der Feststellung bestrittener
-
 Tatsachen ab, so findet Artikel 95 entsprechende Anwendung.
+
 Art. 144
 d. Revisionsentscheid
 
 1 Findet das Bundesgericht, dass der Revisionsgrund zutreffe, so hebt
-
 es die frühere Entscheidung auf und entscheidet aufs neue. Es entscheidet gleichzeitig über die Rückleistung bezüglich Hauptsache und
 Kosten.
-2 Die
-
-Aufhebung eines Rückweisungsentscheides bewirkt auch die
+2 Die Aufhebung eines Rückweisungsentscheides bewirkt auch die
 Aufhebung des auf Grund desselben vom kantonalen Richter erlassenen Endentscheides.
-Art. 145
 
+Art. 145
 Erläuterung
 
-1 Ist der Rechtsspruch eines bundesgerichtlichen Entscheides unklar,
+209
 
+1 Ist der Rechtsspruch eines bundesgerichtlichen Entscheides unklar,
 unvollständig oder zweideutig oder stehen seine Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder
 enthält er Redaktions- oder Rechnungsfehler, so nimmt das Bundesgericht auf schriftliches Gesuch einer Partei die Erläuterung oder
 Berichtigung vor.
-207
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
@@ -3526,12 +3359,11 @@ Eidgenössische richterliche Behörden
 Erläuterung eines Rückweisungsentscheides ist nur solange
 zulässig, als das kantonale Gericht nicht den Endentscheid in der
 Sache erlassen hat.
-
 3 Die Artikel 142 und 143 sind entsprechend anwendbar.
 
-Achter Titel208: Vergütungen und Prozesskosten
+Achter Titel210: Vergütungen und Prozesskosten
 Erster Abschnitt: Vergütungen
-Art. 146209
+Art. 146211
 Reiseauslagen
 und Taggelder
 
@@ -3561,18 +3393,18 @@ Ortsgebrauch Rücksicht nimmt.
 
 Zweiter Abschnitt:
 Gerichtskosten und Parteientschädigungen
-Art. 149 210
+Art. 149 212
 Im allgemeinen
 
-208
+210
 
 Für die Gerichtskosten und die Parteientschädigung sind die nachstehenden Vorschriften massgebend; in Strafsachen bleiben abweichende
 
 Numerierung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
-209 Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über die Abschaffung der
+211 Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über die Abschaffung der
 Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-210 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+212 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465).
 
 56
@@ -3581,29 +3413,23 @@ Bundesrechtspflegegesetz
 
 173.110
 
-Bestimmungen des Bundesgesetzes vom 15. Juni 1934211 über die
+Bestimmungen des Bundesgesetzes vom 15. Juni 1934213 über die
 Bundesstrafrechtspflege vorbehalten.
-Art. 150 212
+Art. 150 214
 Sicherstellung
 für Gerichtskosten und Parteientschädigung
 
 1 Wer das Bundesgericht anruft, hat nach Anordnung des Präsidenten
-
-die mutmasslichen Gerichtskosten (Art. 153 und 153a) sicherzustellen. Wenn besondere Gründe vorliegen, kann das Gericht die Sicherstellung teilweise oder ganz erlassen.213
+die mutmasslichen Gerichtskosten (Art. 153 und 153a) sicherzustellen. Wenn besondere Gründe vorliegen, kann das Gericht die Sicherstellung teilweise oder ganz erlassen.215
 2 Eine Partei kann auf Begehren der Gegenpartei vom Präsidenten
-
 oder Instruktionsrichter zur Sicherstellung für eine allfällige Parteientschädigung (Art. 159 und 160) angehalten werden, wenn sie in der
 Schweiz keinen festen Wohnsitz hat oder erweislich zahlungsunfähig
 ist.
-3 Die Sicherstellung ist in bar bei der Bundesgerichtskasse zu hinter-
-
-legen.
-4 Bei
-
-fruchtlosem Ablauf der für die Sicherstellung (nach Abs. 1
+3 Die Sicherstellung ist in bar bei der Bundesgerichtskasse zu hinterlegen.
+4 Bei fruchtlosem Ablauf der für die Sicherstellung (nach Abs. 1
 oder 2) gesetzten Frist wird auf die Rechtsvorkehr nicht eingetreten.
-Art. 151
 
+Art. 151
 Vorschuss für
 Barauslagen
 
@@ -3611,9 +3437,8 @@ Barauslagen
 
 Laufe des Verfahrens infolge ihrer Anträge entstehen, und anteilmässig die Barauslagen, die durch gemeinschaftliche Anträge der Parteien
 oder durch das Gericht von Amtes wegen veranlasst werden.
-2 Wird der Vorschuss innert gesetzter Frist nicht geleistet, so unter-
+2 Wird der Vorschuss innert gesetzter Frist nicht geleistet, so unterbleibt die Handlung, deren Kosten zu decken sind.
 
-bleibt die Handlung, deren Kosten zu decken sind.
 Art. 152
 Unentgeltliche
 Rechtspflege
@@ -3623,16 +3448,15 @@ Rechtspflege
 begehren nicht aussichtslos erscheint, auf Antrag Befreiung von der
 Bezahlung der Gerichtskosten sowie von der Sicherstellung der Parteientschädigung. Ausgenommen sind die Fälle der Prorogation.
 2 Nötigenfalls kann ihr ein Rechtsanwalt beigegeben werden, dessen
-
 Honorar im Falle des Unterliegens oder der Uneinbringlichkeit der
 Parteientschädigung im Rahmen des in Artikel 160 vorgesehenen
 Tarifs vom Bundesgericht festgesetzt und von der Bundesgerichtskasse ausgerichtet wird.
 3 Wenn die Partei später dazu imstande ist, so hat sie der Bundes-
 
 gerichtskasse Ersatz zu leisten.
-211
-212
 213
+214
+215
 
 SR 312.0
 Siehe auch Ziff. 3 Abs. 2 der SchlB Änd. 4. Okt. 1991 am Ende dieses Textes.
@@ -3645,18 +3469,17 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 
 Eidgenössische richterliche Behörden
 
-Art. 153214
+Art. 153216
 Gerichtskosten
 a. im allgemeinen
 
 1 Die Gerichtskosten, die von den Parteien zu bezahlen sind, bestehen
-
 in der Gerichtsgebühr sowie in den Auslagen für Übersetzungen, ausgenommen in oder aus Nationalsprachen, sowie für Gutachten, für
 Zeugenentschädigungen und für die Untersuchungshaft.
 2 Wird ein Fall durch Abstandserklärung oder Vergleich erledigt, so
-
 kann das Gericht auf die Erhebung von Gerichtskosten ganz oder teilweise verzichten.
-Art. 153a215
+
+Art. 153a217
 b. Gerichtsgebühr
 
 1 Die
@@ -3664,7 +3487,6 @@ b. Gerichtsgebühr
 Gerichtsgebühr richtet sich nach Streitwert, Umfang und
 Schwierigkeit der Sache, Art der Prozessführung und finanzieller Lage
 der Parteien.
-
 2 Sie beträgt:
 
 a.
@@ -3683,29 +3505,29 @@ in den übrigen Streitfällen 200–50 000 Franken.
 
 Höchstbeträge hinausgehen, jedoch höchstens bis zum doppelten
 Betrag.
-Art. 154216
+Art. 154218
 c. Ausnahmen
 für staatsrechtliche Streitigkeiten
 
 Bei staatsrechtlichen Streitigkeiten kann aus besonderen Gründen ausnahmsweise von Gerichtsgebühren und Parteientschädigung abgesehen werden, wenn keine Zivilsache oder kein Vermögensinteresse in
 Frage steht.
-Art. 155217
+Art. 155219
 
 d. in Eisenbahnund Schiffahrtssachen
 
-214
+216
 
 Für die Zwangsliquidation, das Nachlassverfahren und das Gläubigergemeinschaftsverfahren einer Eisenbahn- oder Schiffahrtsunternehmung beträgt die Gerichtsgebühr 200–10 000 Franken.
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465). Siehe auch Ziff. 3 Abs. 2
 der SchlB dieser Änd. am Ende dieses Textes.
-215 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+217 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 1 Abs. 1; BBl 1991 II 465). Siehe auch Ziff. 3 Abs. 2
 der SchlB dieser Änd. am Ende dieses Textes.
-216 Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die
+218 Fassung gemäss Ziff. I 2 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die
 neue BV, in Kraft seit 1. März 2000 (AS 2000 416 418; BBl 1999 7922).
-217 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
+219 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
 
 58
@@ -3721,26 +3543,18 @@ Bundesgericht
 a. für Kosten des
 Bundesgerichts
 
-1 Die Gerichtskosten werden in der Regel der vor Bundesgericht un-
-
-terliegenden Partei auferlegt.
-2 Dem Bund, Kantonen oder Gemeinden, die in ihrem amtlichen Wir-
-
-kungskreis und ohne dass es sich um ihr Vermögensinteresse handelt,
+1 Die Gerichtskosten werden in der Regel der vor Bundesgericht unterliegenden Partei auferlegt.
+2 Dem Bund, Kantonen oder Gemeinden, die in ihrem amtlichen Wirkungskreis und ohne dass es sich um ihr Vermögensinteresse handelt,
 das Bundesgericht in Anspruch nehmen, oder gegen deren Verfügungen in solchen Angelegenheiten Beschwerde geführt worden ist, dürfen in der Regel keine Gerichtskosten auferlegt werden.
-3 Hat keine Partei vollständig obgesiegt oder durfte sich die unterlie-
-
-gende Partei in guten Treuen zur Prozessführung veranlasst sehen, so
+3 Hat keine Partei vollständig obgesiegt oder durfte sich die unterliegende Partei in guten Treuen zur Prozessführung veranlasst sehen, so
 können die Kosten verhältnismässig verlegt werden.
-4 ... 218
+4 ... 220
 5 Wird in Disziplinarfällen die Beschwerde zurückgezogen oder die
-
 angefochtene Verfügung als gerechtfertigt befunden, so sind dem
 Beschwerdeführer die Gerichtskosten ganz oder teilweise aufzuerlegen; im übrigen sind sie von der Gerichtskasse zu tragen.
 6 Unnötige Kosten hat zu bezahlen, wer sie verursacht.
-7 Mehrere Personen haben die ihnen gemeinsam auferlegten Gerichts-
+7 Mehrere Personen haben die ihnen gemeinsam auferlegten Gerichtskosten mangels anderer Bestimmung zu gleichen Teilen unter Solidarhaft zu tragen.
 
-kosten mangels anderer Bestimmung zu gleichen Teilen unter Solidarhaft zu tragen.
 Art. 157
 b. für kantonale
 Kosten
@@ -3748,13 +3562,12 @@ Kosten
 Wird das angefochtene Urteil einer untern Instanz abgeändert, so kann
 das Bundesgericht die Kosten des vorangegangenen Verfahrens anders
 verlegen.
-Art. 158219
+Art. 158221
 Art. 159
 
 Parteientschädigung
 
 1 Mit dem Entscheid über die Streitsache selbst hat das Bundesgericht
-
 zu bestimmen, ob und in welchem Masse die Kosten der obsiegenden
 Partei von der unterliegenden zu ersetzen seien.
 2 Die unterliegende Partei wird in der Regel verpflichtet, der obsiegen-
@@ -3763,8 +3576,8 @@ den alle durch den Rechtsstreit verursachten notwendigen Kosten zu
 ersetzen; im Verfahren der Verwaltungsgerichtsbeschwerde und der
 verwaltungsrechtlichen Klage darf obsiegenden Behörden oder mit
 
-218
-219
+220
+221
 
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465).
 Aufgehoben durch Art. 80 Bst. b VwVG (SR 172.021).
@@ -3776,15 +3589,13 @@ Aufgehoben durch Art. 80 Bst. b VwVG (SR 172.021).
 Eidgenössische richterliche Behörden
 
 öffentlichrechtlichen Aufgaben betrauten Organisationen in der Regel
-keine Parteientschädigung zugesprochen werden.220
+keine Parteientschädigung zugesprochen werden.222
 3 Fällt der Entscheid nicht ausschliesslich zugunsten einer Partei aus
-
 oder durfte sich die unterliegende Partei in guten Treuen zur Prozessführung veranlasst sehen, so können die Kosten verhältnismässig verteilt werden.
 4 Wird eine angefochtene Disziplinarverfügung als nicht gerechtfertigt
-
 befunden, so ist dem Beschwerdeführer eine Parteientschädigung
 zuzusprechen.
-5 Artikel 156 Absätze 6 und 7 sind entsprechend anwendbar.221
+5 Artikel 156 Absätze 6 und 7 sind entsprechend anwendbar.223
 6 Die Verfügung der kantonalen Instanz, durch die eine Parteientschä-
 
 digung zugesprochen worden ist, wird vom Bundesgerichte je nach
@@ -3802,11 +3613,11 @@ Art. 161
 Ist das von einer Prozesspartei ihrem Anwalt für das Verfahren vor
 dem Bundesgericht geschuldete Honorar streitig, so setzt das Bundesgericht dessen Betrag nach schriftlicher Vernehmlassung des Anwaltes oder der Partei ohne Parteiverhandlung fest.
 
-220
+222
 
 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
-221 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
+223 Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
 
 60
@@ -3815,27 +3626,27 @@ Bundesrechtspflegegesetz
 
 173.110
 
-Neunter Titel222:
+Neunter Titel224:
 Verschiedene Bestimmungen,
 Schluss- und Übergangsbestimmungen
-Art. 162223
+Art. 162225
 Art. 163
 Alkoholverwaltung
 
 Die Eidgenössische Alkoholverwaltung gilt im Sinne dieses Gesetzes
 als Abteilung der Bundesverwaltung.
-Art. 164224
+Art. 164226
 Art. 165
 
 Abänderung:
 a. des Bundeszivilprozesses
 
-Das Bundesgesetz vom 22. November 1850225 über das Verfahren bei
+Das Bundesgesetz vom 22. November 1850227 über das Verfahren bei
 dem Bundesgericht in bürgerlichen Rechtsstreitigkeiten wird abgeändert wie folgt:
 I.
 
 Die Artikel 28, 64, 192 Ziffer 2 und 193 erhalten die Fassung:
-...226
+...228
 
 II.
 
@@ -3844,23 +3655,23 @@ Die Artikel 43 Satz 2, 66 Satz 2 und 182 werden aufgehoben.
 Art. 166
 b. der Organisation der Bundesverwaltung
 
-Artikel 23bis des Bundesgesetzes vom 26. März 1914227 über die Organisation der Bundesverwaltung erhält folgende Fassung:
+Artikel 23bis des Bundesgesetzes vom 26. März 1914229 über die Organisation der Bundesverwaltung erhält folgende Fassung:
 ...
 Art. 167
 
 c. des Postverkehrsgesetzes
 
-Artikel 55 des Bundesgesetzes vom 2. Oktober 1924228 betreffend den
+Artikel 55 des Bundesgesetzes vom 2. Oktober 1924230 betreffend den
 Postverkehr erhält folgende Fassung:
 ...
 
-222
-223
 224
 225
 226
 227
 228
+229
+230
 
 Numerierung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Okt. 1969
 (AS 1969 767 788; BBl 1965 II 1265).
@@ -3884,38 +3695,36 @@ Eidgenössische richterliche Behörden
 Art. 168
 d. des Bundesstrafprozesses
 
-Das Bundesgesetz vom 15. Juni 1934229 über die Bundesstrafrechtspflege wird abgeändert wie folgt:
+Das Bundesgesetz vom 15. Juni 1934231 über die Bundesstrafrechtspflege wird abgeändert wie folgt:
 I.
 
 Die Artikel 1, 2, 12, 17, 24, 132 Absatz 1, 135, 213, 245 Absätze 2 und 4 und 264 erhalten die Fassung:
-...230
+...232
 
 II.
 
 Der fünfte Abschnitt des dritten Teils (Art. 268–278) erhält
 folgende Fassung:
-...231
+...233
 
 Art. 169
 Aufhebung von
 Gesetzen
 
 Alle diesem Gesetze widersprechenden Bestimmungen sind aufgehoben, namentlich:
-das Bundesgesetz vom 22. März 1893232 über die Organisation der
-Bundesrechtspflege sowie dessen spätere Abänderungen, ausgenommen Artikel 197 in der Fassung vom 13. Juni 1928233;
-das Bundesgesetz vom 11. Juni 1928234 über die eidgenössische Verwaltungs- und Disziplinarrechtspflege, jedoch bleiben Artikel 23 des
-Bundesgesetzes vom 26. März 1914235 über die Organisation der Bundesverwaltung und die Artikel 8, 62, 62bis und 63 des Bundesgesetzes
-vom 4. Oktober 1917236 über die Stempelabgaben, in der Fassung der
+das Bundesgesetz vom 22. März 1893234 über die Organisation der
+Bundesrechtspflege sowie dessen spätere Abänderungen, ausgenommen Artikel 197 in der Fassung vom 13. Juni 1928235;
+das Bundesgesetz vom 11. Juni 1928236 über die eidgenössische Verwaltungs- und Disziplinarrechtspflege, jedoch bleiben Artikel 23 des
+Bundesgesetzes vom 26. März 1914237 über die Organisation der Bundesverwaltung und die Artikel 8, 62, 62bis und 63 des Bundesgesetzes
+vom 4. Oktober 1917238 über die Stempelabgaben, in der Fassung der
 Artikel 50 Buchstabe a und 51 des Bundesgesetzes über die eidgenössische Verwaltungs- und Disziplinarrechtspflege, in Kraft;
-der Bundesbeschluss vom 21. Juni 1935237 betreffend den Schutz der
+der Bundesbeschluss vom 21. Juni 1935239 betreffend den Schutz der
 Sicherheit der Eidgenossenschaft;
-Artikel 31 Absatz 4 des Bundesgesetzes vom 11. April 1889238 über
+Artikel 31 Absatz 4 des Bundesgesetzes vom 11. April 1889240 über
 Schuldbetreibung- und Konkurs;
-Artikel 38 des Bundesgesetzes vom 25. Juni 1891239 betreffend die
+Artikel 38 des Bundesgesetzes vom 25. Juni 1891241 betreffend die
 zvilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 
-229
-230
 231
 232
 233
@@ -3925,6 +3734,8 @@ zvilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 237
 238
 239
+240
+241
 
 62
 
@@ -3933,8 +3744,8 @@ Text siehe im genannten BG, ausgenommen Art. 1 Abs. 2 und Art. 245, die heute ei
 neue Fassung haben.
 Text siehe im genannten BG, mit Ausnahme der seither geänderten Art. 268, 271 Abs. 2
 und 4, 275bis, 276 Abs. 1 und 3 und 278.
-[BS 1 152 Art. 16 Bst. c und am Schluss, SchlB Änd. 20. Juni 1947, 3 391 Art. 342
-Abs. 2 Ziff. 4; AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711]
+[BS 1 152 Art. 16 Bst. c und am Schluss, SchlB Änd. 20. Juni 1947, 3 391 Art. 342 Abs. 2
+Ziff. 4; AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711]
 [AS 44 711. BS 1 152 am Schluss, SchlB Änd. 20. Juni 1947]
 [AS 44 779]
 [BS 1 261; AS 1969 767 Ziff. II Abs. 1 Ziff. 3. AS 1979 114 Art. 72 Bst. a]
@@ -3948,8 +3759,8 @@ Bundesrechtspflegegesetz
 
 173.110
 
-Artikel 110 Absatz 2 des Enteignungsgesetzes vom 20. Juni 1930240
-die Verordnung des Bundesgerichts vom 3. November 1910241 betreffend die Beschwerdeführung in Schuldbetreibungs- und Konkurssachen.
+Artikel 110 Absatz 2 des Enteignungsgesetzes vom 20. Juni 1930242
+die Verordnung des Bundesgerichts vom 3. November 1910243 betreffend die Beschwerdeführung in Schuldbetreibungs- und Konkurssachen.
 Art. 170
 Inkrafttreten
 
@@ -3964,35 +3775,33 @@ gericht anhängig gemacht worden sind oder für deren Weiterziehung
 die Frist vor dem 1. Januar 1945 zu laufen begonnen hat, finden noch
 die bisherigen Zuständigkeits- und Verfahrensvorschriften Anwendung.
 2 Die Revision der in den Jahren 1940–1944 gefällten Entscheide des
-
 Bundesgerichtes richtet sich nach den neuen Vorschriften; in diesen
 Fällen kann wegen neuer erheblicher Tatsachen, die der Gesuchsteller
 vor dem 1. Januar 1945 entdeckt hat, das Revisionsgesuch bis zum
 31. März 1945 eingereicht werden.
 
 Schlussbestimmungen der Änderung
-vom 20. Dezember 1968242
+vom 20. Dezember 1968244
 II
-1 Folgende Bestimmungen werden mit dem Inkrafttreten dieses Geset-
+1 Folgende Bestimmungen werden mit dem Inkrafttreten dieses Gesetzes geändert oder aufgehoben:
 
-zes geändert oder aufgehoben:
 1.
 
-Bundesbeschluss vom 28. März 1917243 betreffend die Organisation und das Verfahren des Eidgenössischen Versicherungsgerichts und ergänzende Verordnungen:
+Bundesbeschluss vom 28. März 1917245 betreffend die Organisation und das Verfahren des Eidgenössischen Versicherungsgerichts und ergänzende Verordnungen:
 Aufgehoben.
 
 2.
 
-Bundesgesetz vom 18. Juni 1915244 betreffend die Ergänzung
+Bundesgesetz vom 18. Juni 1915246 betreffend die Ergänzung
 des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und
 Unfallversicherung:
 Die Artikel 10 und 11 werden aufgehoben.
 
-240
-241
 242
 243
 244
+245
+246
 
 SR 711. Art. 110 wurde aufgehoben (Ziff. II Art. 1 Ziff. 10 SchlB Änd. 20. Dez. 1968
 am Ende dieses Gesetzes). Dieser Artikel hat heute eine neue Fassung.
@@ -4011,44 +3820,44 @@ Artikel 12 wird wie folgt geändert:
 ...
 3.
 
-Bundesgesetz vom 26. März 1914 245 über die Organisation der
+Bundesgesetz vom 26. März 1914 247 über die Organisation der
 Bundesverwaltung:
 Artikel 23 Absatz 2 wird wie folgt ergänzt:
 ...
 
 4.
 
-Beamtengesetz vom 30. Juni 1927246:
-Artikel 33 wird wie folgt geändert:247
+Beamtengesetz vom 30. Juni 1927248:
+Artikel 33 wird wie folgt geändert:249
 ...
 
 5.
 
-Bundesgesetz vom 26. März 1931248 über Aufenthalt und Niederlassung der Ausländer:
-Artikel 20 wird wie folgt geändert249:
-...250
+Bundesgesetz vom 26. März 1931250 über Aufenthalt und Niederlassung der Ausländer:
+Artikel 20 wird wie folgt geändert251:
+...252
 
 6.
 
-Bundesgesetz vom 28. September 1962251 über das Filmwesen:
+Bundesgesetz vom 28. September 1962253 über das Filmwesen:
 Artikel 16 Absatz 2 wird aufgehoben.
 Die Artikel 17 und 20 Absatz 2 werden wie folgt geändert:
 ...
 
 7.
 
-Bundesbeschluss vom 23. März 1961252 über die Bewilligungspflicht für den Erwerb von Grundstücken durch Personen im Ausland:
+Bundesbeschluss vom 23. März 1961254 über die Bewilligungspflicht für den Erwerb von Grundstücken durch Personen im Ausland:
 Artikel 8 Absatz 1 wird wie folgt geändert:
 ...
 Artikel 8 Absätze 2–4 werden aufgehoben.
 
-245
-246
 247
 248
 249
 250
 251
+252
+253
 
 [BS 1 261. AS 1979 114 Art. 72 Bst. a]
 SR 172.221.10
@@ -4059,7 +3868,7 @@ Text siehe im genannten BG.
 [AS 1962 1729, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4,
 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18.
 AS 2002 1904 Art. 35]
-252 [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
+254 [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
 AS 1984 1148 Art. 37 Abs. 1]
 
 64
@@ -4070,48 +3879,45 @@ Bundesrechtspflegegesetz
 
 173.110
 
-Alkoholgesetz vom 21. Juni 1932253:
-Die Artikel 47 Absatz 1, 49 und 50 werden wie folgt geändert254:
+Alkoholgesetz vom 21. Juni 1932255:
+Die Artikel 47 Absatz 1, 49 und 50 werden wie folgt geändert256:
 ...
-Die Artikel 6 Absatz 4, 40 Absatz 7255, 64 Absatz 3 letzter
+Die Artikel 6 Absatz 4, 40 Absatz 7257, 64 Absatz 3 letzter
 Satz, und 67 Absatz 3 letzter Satz werden aufgehoben.
 
 9.
 
-Bundesgesetz vom 23. Juni 1944256 über die Konzessionierung
+Bundesgesetz vom 23. Juni 1944258 über die Konzessionierung
 der Hausbrennerei:
 Artikel 11 wird aufgehoben.
 
-10. Enteignungsgesetz vom 20. Juni 1930257:
-Die Artikel 77 Absätze 1–3 und 110 werden aufgehoben258.
+10. Enteignungsgesetz vom 20. Juni 1930259:
+Die Artikel 77 Absätze 1–3 und 110 werden aufgehoben260.
 2 Ausserdem werden die Bestimmungen anderer Erlasse aufgehoben,
-
 die diesem Gesetz widersprechen.
 3 Vorbehalten bleibt Ziffer III Absatz 3.
 
 III
 1 Der Bundesrat bestimmt den Zeitpunkt, in dem dieses Gesetz in
-
-Kraft tritt.259
+Kraft tritt.261
 2 Dieses Gesetz findet keine Anwendung auf die im Zeitpunkt seines
-
 Inkrafttretens vor dem Bundesgericht oder dem Eidgenössischen Versicherungsgericht hängigen verwaltungsrechtlichen Streitigkeiten und
 auf Beschwerden oder andere Rechtsmittel gegen vor diesem Zeitpunkt getroffene Verfügungen.
 3 Im Falle von Absatz 2 bleiben die früheren Zuständigkeits- und Ver-
 
 fahrensbestimmungen anwendbar.
 
-Schlussbestimmung der Änderung vom 23. Juni 1978260
+Schlussbestimmung der Änderung vom 23. Juni 1978262
 Diese Änderung gilt nicht für Mitglieder der Bundesversammlung, die
 im Zeitpunkt des Inkrafttretens bereits zu Ersatzrichtern gewählt worden sind.
-253
-254
 255
 256
 257
 258
 259
 260
+261
+262
 
 SR 680
 Die Art. 47 und 49 haben heute eine neue Fassung. Art. 50 ist aufgehoben.
@@ -4129,25 +3935,24 @@ AS 1978 1450; BBl 1977 II 1235 III 580
 Eidgenössische richterliche Behörden
 
 Schlussbestimmungen der Änderung vom 4. Oktober
-1991261
+1991263
 1. Ausführungsbestimmungen
 1 Die
 
 Kantone erlassen innert fünf Jahren seit Inkrafttreten dieses
 Gesetzes Ausführungsbestimmungen über Zuständigkeit, Organisation
 und Verfahren letzter kantonaler Instanzen im Sinne des Artikels 98a.
-
 2 Bis zum Erlass der Ausführungsgesetzgebung können die Kantone
 
 die Ausführungsbestimmungen nötigenfalls und vorläufig in die Form
 nicht referendumspflichtiger Erlasse kleiden.
 3 Der Bundesrat erlässt innert zweier Jahre seit Inkrafttreten dieses
-
 Gesetzes Ausführungsbestimmungen über:
+
 a.
 
 die Organisation und das Verfahren eidgenössischer Rekursund Schiedskommissionen im Sinne der Artikel 71a–71c des
-Verwaltungsverfahrensgesetzes vom 20. Dezember 1968262;
+Verwaltungsverfahrensgesetzes vom 20. Dezember 1968264;
 
 b.
 
@@ -4163,16 +3968,13 @@ den Entscheid einer kantonalen Behörde übertragen.
 1 Bestimmungen des kantonalen Rechts und Bundesrechts, die diesem
 
 Gesetz widersprechen, sind mit dessen Inkrafttreten aufgehoben.
-2 Ausgenommen sind widersprechende Bestimmungen über die Zu-
-
-ständigkeit, die Organisation und das Verfahren letzter kantonaler Instanzen sowie über die Zulässigkeit der verwaltungsrechtlichen Klage;
+2 Ausgenommen sind widersprechende Bestimmungen über die Zuständigkeit, die Organisation und das Verfahren letzter kantonaler Instanzen sowie über die Zulässigkeit der verwaltungsrechtlichen Klage;
 sie bleiben bis zum Erlass der diesem Gesetz entsprechenden Ausführungsbestimmungen der Kantone und des Bundesrates in Kraft.
 3 Der Bundesrat kann diesem Gesetz widersprechende, aber formell
-
 nicht geänderte Bestimmungen in Bundesgesetzen und Bundesbeschlüssen redaktionell anpassen.
 
-261
-262
+263
+264
 
 66
 
@@ -4184,27 +3986,22 @@ Bundesrechtspflegegesetz
 173.110
 
 3. Übergangsbestimmungen
-1 Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Ver-
-
-fahren des Bundesgerichts und des Eidgenössischen Versicherungsgerichts anwendbar, auf ein Beschwerde- oder Berufungsverfahren
+1 Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Verfahren des Bundesgerichts und des Eidgenössischen Versicherungsgerichts anwendbar, auf ein Beschwerde- oder Berufungsverfahren
 jedoch nur dann, wenn auch der angefochtene Entscheid nach dem
 Inkrafttreten dieses Gesetzes ergangen ist.
 2 Die Artikel 15, 36a und 36b, 150, 153 und 153a dieses Gesetzes sind
 ausserdem auf alle im Zeitpunkt seines Inkrafttretens hängigen Verfahren des Bundesgerichts und des Eidgenössischen Versicherungsgerichts anwendbar.
-3 Kantone
+3 Kantone und Bundesrat erlassen entsprechende Übergangsbestimmungen zu ihren Ausführungsbestimmungen.
 
-und Bundesrat erlassen entsprechende Übergangsbestimmungen zu ihren Ausführungsbestimmungen.
 4. Referendum und Inkrafttreten
-
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.263
+2 Der Bundesrat bestimmt das Inkrafttreten.265
 3 Er schiebt das Inkrafttreten der Bestimmungen dieses Gesetzes über
-
 die Organisation und das Verfahren eidgenössischer Rekurs- und
-Schiedskommissionen sowie über die Zulässigkeit der verwaltungsrechtlichen Klage auf, bis er darüber entsprechende Ausführungsbestimmungen erlässt.264
+Schiedskommissionen sowie über die Zulässigkeit der verwaltungsrechtlichen Klage auf, bis er darüber entsprechende Ausführungsbestimmungen erlässt.266
 
-263
-264
+265
+266
 
 Dieses Gesetz ist am 15. Febr. 1992 in Kraft getreten (SR 173.110.0).
 Diese Bestimmungen sind am 1. Jan. 1994 in Kraft getreten.
