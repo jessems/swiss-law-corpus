@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les marchés du bétail de boucherie et de la viande
 (Ordonnance sur le bétail de boucherie, OBB)
-du 26 novembre 2003 (Etat le 30 décembre 2003)
+du 26 novembre 2003 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, 23, al. 1, 48, al. 2, 49, 51, al. 1, et 177 de la loi du 29 avril 1998
@@ -26,13 +26,15 @@ Chapitre 1
 Objet et champ d’application
 
 Art. 1
-1 La présente ordonnance règle, pour ce qui est du bétail de boucherie et de la
+1 La présente ordonnance règle, pour ce qui est du bétail de boucherie et de la vian-
 
-viande, la taxation de la qualité, les marchés publics, les mesures destinées à alléger
-le marché, l’importation dans le cadre des contingents tarifaires et le transfert de tâches.
+de, la taxation de la qualité, les marchés publics, les mesures destinées à alléger le
+marché, l’importation dans le cadre des contingents tarifaires et le transfert de
+tâches.
 2 Elle concerne les animaux de boucherie des espèces bovine, porcine, chevaline,
 
-ovine et caprine, leur viande, la viande de volaille et les abats figurant sous les numéros du tarif douanier indiqués en annexe.
+ovine et caprine, leur viande, la viande de volaille et les abats figurant sous les
+numéros du tarif douanier indiqués en annexe.
 
 Chapitre 2
 
@@ -131,7 +133,8 @@ Désignation
 
 1 L’organisation mandatée en vertu de l’art. 26, al. 1, let. b, désigne, en accord avec
 
-les cantons et les organisations paysannes, les marchés publics des animaux des espèces bovine et ovine.
+les cantons et les organisations paysannes, les marchés publics des animaux des
+espèces bovine et ovine.
 
 2
 
@@ -223,9 +226,7 @@ c.
 
 Agriculture
 
-preuve que le projet a été publié dans la feuille officielle du canton,
-conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la
-protection de la nature et du paysage3.
+preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage3.
 
 2 Le canton examine la demande et la transmet à l’office pour décision, accompa-
 
@@ -262,11 +263,10 @@ b.
 arrêter et mettre sur pied des campagnes de stockage et des campagnes de
 ventes à prix réduits.
 
-2 Elle fixe, après consultation des milieux concernés, le moment, le genre et le vo-
-
-lume des mesures destinées à alléger le marché ainsi que, dans les limites des crédits
-approuvés, le montant des contributions aux campagnes de stockage et de ventes à
-prix réduits.
+2 Elle fixe, après consultation des milieux concernés, le moment, le genre et le
+volume des mesures destinées à alléger le marché ainsi que, dans les limites des
+crédits approuvés, le montant des contributions aux campagnes de stockage et de
+ventes à prix réduits.
 3 Les mesures saisonnières destinées à alléger le marché peuvent être appliquées,
 
 pour chaque catégorie animale, six mois au maximum par an.
@@ -337,38 +337,38 @@ Répartition des contingents tarifaires
 
 Art. 14
 
-Contingent tarifaire n° 5 «viande rouge»
+Contingent tarifaire no 5 «viande rouge»
 
-1 Le contingent tarifaire n° 5 «viande rouge» (produite principalement à partir de
+1 Le contingent tarifaire no 5 «viande rouge» (produite principalement à partir de
 
 fourrage) est subdivisé en contingents tarifaires partiels (CTP):
 a.
 
-CTP n° 5.1: viande séchée à l’air;
+CTP no 5.1: viande séchée à l’air;
 
 b.
 
-CTP n° 5.2: viande de bœuf en conserve;
+CTP no 5.2: viande de bœuf en conserve;
 
 c.
 
-CTP n° 5.3: viande kascher des animaux de l’espèce bovine;
+CTP no 5.3: viande kascher des animaux de l’espèce bovine;
 
 d.
 
-CTP n° 5.4: viande kascher des animaux de l’espèce ovine;
+CTP no 5.4: viande kascher des animaux de l’espèce ovine;
 
 e.
 
-CTP n° 5.5: viande halal des animaux de l’espèce bovine;
+CTP no 5.5: viande halal des animaux de l’espèce bovine;
 
 f.
 
-CTP n° 5.6: viande halal des animaux de l’espèce ovine;
+CTP no 5.6: viande halal des animaux de l’espèce ovine;
 
 g.
 
-CTP n° 5.7: autres viandes.
+CTP no 5.7: autres viandes.
 
 2 Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande
 
@@ -382,75 +382,75 @@ Agriculture
 
 a.
 
-CV n° 5.71: viande des animaux de l’espèce bovine, sans les morceaux parés
+CV no 5.71: viande des animaux de l’espèce bovine, sans les morceaux parés
 de la cuisse de bœuf;
 
 b.
 
-CV n° 5.72: morceaux parés de la cuisse de bœuf; par morceaux parés de la
+CV no 5.72: morceaux parés de la cuisse de bœuf; par morceaux parés de la
 cuisse de bœuf, on entend les coins, tranches carrées et pièces rondes parés;
 
 c.
 
-CV n° 5.73: viande des animaux de l’espèce chevaline;
+CV no 5.73: viande des animaux de l’espèce chevaline;
 
 d.
 
-CV n° 5.74: viande des animaux de l’espèce ovine;
+CV no 5.74: viande des animaux de l’espèce ovine;
 
 e.
 
-CV n° 5.75: viande des animaux de l’espèce caprine;
+CV no 5.75: viande des animaux de l’espèce caprine;
 
 f.
 
-CV n° 5.76: abats des animaux des espèces bovine, porcine, chevaline, ovine
+CV no 5.76: abats des animaux des espèces bovine, porcine, chevaline, ovine
 et caprine;
 
 g.
 
-CV n° 5.77: pâtés et granulés de viande pour la fabrication de soupes et de
+CV no 5.77: pâtés et granulés de viande pour la fabrication de soupes et de
 sauces ainsi qu’abats comestibles des animaux des espèces bovine, porcine,
 chevaline, ovine et caprine destinés à la fabrication de conserves pour animaux et de gélatine.
 
 Art. 15
 
-Contingent tarifaire n° 6 «viande blanche»
+Contingent tarifaire no 6 «viande blanche»
 
-1 Le contingent tarifaire n° 6 «viande blanche» (produite principalement à partir
+1 Le contingent tarifaire no 6 «viande blanche» (produite principalement à partir
 
 d’aliments concentrés) est subdivisé en contingents tarifaires partiels (CTP):
 a.
 
-CTP n° 6.1: jambon séché à l’air;
+CTP no 6.1: jambon séché à l’air;
 
 b.
 
-CTP n° 6.2: jambon en boîte et jambon cuit;
+CTP no 6.2: jambon en boîte et jambon cuit;
 
 c.
 
-CTP n° 6.3: produits de charcuterie;
+CTP no 6.3: produits de charcuterie;
 
 d.
 
-CTP n° 6.4: autres viandes.
+CTP no 6.4: autres viandes.
 
 2 Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande
 
 et de produits à base de viande suivantes (CV):
 a.
 
-CV n° 6.41: viande de porc en demi-carcasses;
+CV no 6.41: viande de porc en demi-carcasses;
 
 b.
 
-CV n° 6.42: viande de volaille, y compris volaille en conserve et abats de
+CV no 6.42: viande de volaille, y compris volaille en conserve et abats de
 volaille;
 
 c.
 
-CV n° 6.43: pâtés et granulés de viande pour la fabrication de soupes et de
+CV no 6.43: pâtés et granulés de viande pour la fabrication de soupes et de
 sauces.
 
 Art. 16
@@ -463,7 +463,8 @@ et fixation des quantités à importer
 sion, la quantité à importer en ce qui concerne les catégories de viande et de produits
 à base de viande ou les morceaux de viande qui y sont contenus, compte tenu de la
 situation du marché et après avoir consulté les milieux concernés, représentés par les
-organisations chargées des tâches prévues à l’art. 26. Par aloyaux en général, on entend les aloyaux entiers ou, en quantité identique, découpés en filets, rumsteaks et
+organisations chargées des tâches prévues à l’art. 26. Par aloyaux en général, on
+entend les aloyaux entiers ou, en quantité identique, découpés en filets, rumsteaks et
 faux-filets.
 2 Les catégories de viande et de produits à base de viande 5.77 et 6.43 ne sont pas
 
@@ -528,7 +529,8 @@ produits à base de viande 5.72, 5.73, 5.75, 5.76, 6.41 et 6.42 sont entièremen
 adjudication.
 2 Le volume des importations fixé par l’office conformément à l’art. 16, appartenant
 
-aux catégories de viande et de produits à base de viande 5.71 et 5.74, est mis en adjudication à raison de 90 %.
+aux catégories de viande et de produits à base de viande 5.71 et 5.74, est mis en
+adjudication à raison de 90 %.
 3 Compte
 
 tenu des offres qui lui sont parvenues, l’office peut, au moment de
@@ -633,9 +635,9 @@ Art. 20
 
 Garantie
 
-1 Quiconque fait parvenir à l’office une garantie bancaire ou une autre garantie ad-
+1 Quiconque fait parvenir à l’office une garantie bancaire ou une autre garantie
 
-mise selon l’art. 43 de l’ordonnance du 11 juin 1990 sur les finances de la Confédération5 avant d’importer au TC ou à droit nul peut être exempté des dispositions
+admise selon l’art. 43 de l’ordonnance du 11 juin 1990 sur les finances de la Confédération5 avant d’importer au TC ou à droit nul peut être exempté des dispositions
 figurant à l’art. 19, al. 1 et 2.
 2 La garantie correspond au chiffre d’affaires mensuel moyen, réalisé par le requé-
 
@@ -713,27 +715,27 @@ Section 4
 Renonciation à la répartition
 
 Art. 25
-1 La
+1 La répartition des pâtés, des terrines, des granulés de viande destinés à la fabrica-
 
-répartition des pâtés et des granulés de viande destinés à la fabrication
-industrielle de soupes et de sauces prêtes à l’emploi (ex 1602.2071, ex 1602.4191,
-ex 1602.4210, ex 1602.4910, ex 1602.5091, ex 1602.9011, ex 0210.1991,
-ex 0210.2010, ex 0210.9911 et ex 0210.9912), de la viande et des abats comestibles
-séchés, de la farine et de la poudre de viande et d’abats de volaille comestibles (ex
-0210.9931, ex 0210.9941, ex 0210.9951, ex 0210.9961, ex 0210.9971 et ex
-0210.9981) ainsi que des produits diététiques et des produits pour enfants
-(ex 1602.3110, ex 1602.3210 et ex 1602.3910) faisant partie des CTP nos 5.7 et 6.4
-n’est pas réglementée.
+tion industrielle de soupes et de sauces prêtes à l’emploi, de la farine et
+de la poudre de viande ainsi que d’autres produits semblables (ex 0210.1991,
+ex 0210.2010, 0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971, ex 0210.9981,
+1602.2071, ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4910, ex
+1602.5091, 1602.9011), faisant partie des contingents tarifaires nos 5 et 6 n’est pas
+réglementée.6
 2 La répartition des abats comestibles destinés à la fabrication de conserves pour
 
 animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie
 du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les
-douanes6.
+douanes7.
 
 6
+7
 
 10
 
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4913).
 RS 631.0
 
 Bétail de boucherie
@@ -798,9 +800,9 @@ Art. 29
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la
-viande7 est abrogée.
+viande8 est abrogée.
 
-7
+8
 
 [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
 
@@ -834,16 +836,17 @@ b.
 
 2 Les délais de paiement sont régis par l’art. 19. Lorsqu’on examine si les conditions
 
-prévues à l’art. 19, al. 1 et 2, sont remplies, on part du principe que, durant une période d’importation, la part mise en adjudication est toujours importée avant la part
-utilisée selon l’art. 32, al. 5.
+prévues à l’art. 19, al. 1 et 2, sont remplies, on part du principe que, durant une
+période d’importation, la part mise en adjudication est toujours importée avant la
+part utilisée selon l’art. 32, al. 5.
 Art. 32
 
 Dispositions transitoires concernant l’attribution des parts
 de contingent tarifaire en 2005 et 2006
 
-1 Les parts de contingent tarifaire de viande et d’abats des animaux de l’espèce bo-
+1 Les parts de contingent tarifaire de viande et d’abats des animaux de l’espèce
 
-vine, sans les morceaux parés de la cuisse, et des animaux de l’espèce ovine sont
+bovine, sans les morceaux parés de la cuisse, et des animaux de l’espèce ovine sont
 attribuées comme suit:
 a.
 
@@ -888,8 +891,9 @@ de la production suisse de viande de volaille en 2005 et 2006
 1 Par prestation en faveur de la production suisse, on entend la quantité des achats
 
 directs contrôlés (achats), dans les abattoirs suisses, de viande de volaille du pays y
-compris les abats, selon le poids mort, à l’exclusion des poules à bouillir. Les découpes et les préparations de volaille sont converties, en vertu du coefficient 1,65, en
-volailles entières.
+compris les abats, selon le poids mort, à l’exclusion des poules à bouillir. Les
+découpes et les préparations de volaille sont converties, en vertu du coefficient 1,65,
+en volailles entières.
 2 La période de référence de la prestation en faveur de la production suisse va du
 
 1er octobre au 30 septembre précédant la période contingentaire concernée.
@@ -937,9 +941,9 @@ Entrée en vigueur
 
 Agriculture
 
-Annexe
+Annexe9
 (art. 1)
-Numéro du tarif douanier8
+Numéro du tarif douanier10
 
 Désignation de la marchandise
 
@@ -1006,17 +1010,14 @@ tarif douanier
 préparations et conserves de porcs (sangliers exceptés)
 1602.5011/5099
 préparations et conserves d’animaux de l’espèce bovine
-1602.9011, 9019
-autres préparations des animaux figurant sous les numéros
-0101 à 0104 du tarif douanier ainsi que préparations de
-sang des animaux figurant sous les numéros 0102 et 0103
-du tarif douanier (sangliers, produits diététiques et produits
-pour enfants exceptés)
 
-8
+9
+10
 
 14
 
+Mise à jour selon le ch. II de l'O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4913).
 RS 632.10 annexe
 
 916.341
@@ -1027,32 +1028,38 @@ Numéro du tarif douanier
 
 Désignation de la marchandise
 
+1602.9011, 9019
+
+autres préparations des animaux figurant sous les numéros
+0101 à 0104 du tarif douanier ainsi que préparations de
+sang des animaux figurant sous les numéros 0102 et 0103
+du tarif douanier (sangliers, produits diététiques et produits
+pour enfants exceptés)
+
 4. Produits de charcuterie, y compris coppa, jambon en vessie et jambon saumoné (sangliers
 exceptés)
 1601.0011/0029
 saucisses et produits similaires, faits de viande, d’abats ou
 de sang, préparations alimentaires contenant ces produits
-5. Volaille
+5. Volaille (produits diététiques et produits pour enfants exceptés)
 0207.1110/3399
+viande et abats comestibles de volaille figurant sous le
+numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
 0207.3511/3599
+viande et abats comestibles de volaille figurant sous le
+numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
 0207.3691/3699
+viande et abats comestibles de volaille figurant sous le
+numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
 0210.9931/9989
-
+viande et abats comestibles de volaille, salés ou en saumure, séchés ou fumés; farines et poudres, comestibles, de
+viande ou d’abats de volaille figurant sous le numéro 0105
+du tarif douanier
 1601.0031/0039
-1602.3110/3990
-
-viande et abats comestibles de volaille figurant sous le
-numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
-viande et abats comestibles de volaille figurant sous le
-numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
-viande et abats comestibles de volaille figurant sous le
-numéro 0105 du tarif douanier, frais, réfrigérés ou congelés
-viande et abats comestibles de volaille, salés ou en
-saumure, séchés ou fumés; farines et poudres, comestibles,
-de viande ou d’abats de volaille figurant sous le numéro
-0105 du tarif douanier
 charcuterie à base de volaille
-préparations et conserves de volaille
+1602.3110/3990
+préparations et conserves de volaille (produits diététiques et
+produits pour enfants exceptés)
 
 15
 
