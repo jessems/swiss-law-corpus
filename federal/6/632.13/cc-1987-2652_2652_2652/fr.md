@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20000101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,44 +14,62 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 28 décembre 1999)
+du 4 novembre 1987 (Etat le 11 décembre 2001)
 
 Le Conseil fédéral suisse,
-vu l’article 2, 2e alinéa, de la loi du 9 octobre 1986 1 sur le tarif des douanes,
+vu l’art. 2, al. 2, de la loi du 9 octobre 19861 sur le tarif des douanes,
 arrête:
 
 Art. 1
 
 Notions
 
-1 Le poids brut comprend le poids effectif de la marchandise et celui de ses embal-
+1 Le poids brut (masse brute) comprend le poids effectif (masse nette) de la mar-
 
-lages, du matériel de remplissage et des supports sur lesquels la marchandise est
-présentée.
-2 Le poids net comprend le poids effectif de la marchandise, le poids des supports et
-
-celui des emballages immédiats. N'est pas compris le poids des emballages servant
-uniquement ou essentiellement à protéger la marchandise pendant le transport international.
+chandise et celui de ses emballages, du matériel de remplissage et des supports sur
+lesquels la marchandise est présentée.2
+2 Le poids net comprend le poids effectif de la marchandise (masse nette), le poids
+des supports et celui des emballages immédiats. N’est pas compris le poids des emballages servant uniquement ou essentiellement à protéger la marchandise pendant le
+transport.3
 3 Est considérée comme tare la différence entre le poids brut et le poids net.
 4 La tare additionnelle est le supplément de poids en pour cent du poids net (taux de
 
 tare).
 Art. 2
 
-Dédouanement d'après le poids brut
+Dédouanement d’après le poids brut
 
-1 Les marchandises dont l'emballage offre une protection suffisante contre les dom-
+1 Les marchandises dont l’emballage offre une protection suffisante contre les dom-
 
-mages consécutifs au transport sont dédouanées d'après le poids brut.
-2 Les marchandises non emballées, ou dont l'emballage n'offre pas une protection
-
+mages consécutifs au transport sont dédouanées d’après le poids brut.
+2 Les marchandises non emballées, ou dont l’emballage n’offre pas une protection
 suffisante contre les dommages consécutifs au transport, sont soumises à une tare
-additionnelle. Les taux pour le calcul de la tare additionnelle figurent dans l'annexe.
-3 Pour déterminer si un emballage est suffisant ou non pour protéger une marchan-
+additionnelle. Les taux pour le calcul de la tare additionnelle figurent dans l’annexe.
+3 Pour déterminer si un emballage est suffisant pour protéger une marchandise con-
 
-dise contre les dommages consécutifs au transport, on se fonde sur les exigences
-auxquelles doit satisfaire l'emballage de la même marchandise transportée en chargements homogènes (wagons complets) dans le trafic ferroviaire international.
-Art. 3
+tre les dommages consécutifs au transport, on se fonde sur les exigences du genre de
+transport concerné.4
+
+RO 1987 2652
+1
+RS 632.10
+2
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+3
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+4
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+
+1
+
+632.13
+
+Art. 35
+
+Tarif douanier suisse
 
 Non-application de la tare additionnelle
 
@@ -59,46 +77,25 @@ Non-application de la tare additionnelle
 
 a.
 
-Les marchandises transportées habituellement sans emballage; pour l'appréciation de cette question, on examinera si de telles marchandises sont habituellement transportées sans emballage dans le trafic ferroviaire international
+les marchandises transportées habituellement sans emballage dans le trafic
 des colis de détail;
 
-RO 1987 2652
-RS 632.10
-
-1
-
-1
-
-632.13
-
-Tarif douanier suisse
-
 b.
 
-Les marchandises transportées dans le trafic postal international et
-présentant un emballage usuel pour ce trafic;
+les marchandises importées en petites quantités dans le trafic des voyageurs.
 
-c.
+2 Les envois suivants peuvent être dédouanés d’après le poids net ou le poids effec-
 
-Les marchandises importées en petites quantités dans les trafics des
-voyageurs et de frontière.
-
-2 Les envois suivants peuvent être dédouanés d'après le poids net ou le poids effectif,
-
-sans tare additionnelle, même s'ils sont placés sous contrôle douanier à l'état emballé:
+tif, sans tare additionnelle, même s’ils sont placés sous contrôle douanier à l’état
+emballé:
 a.
 
-Les envois pour lesquels il est prouvé que la tare additionnelle constituerait
-une rigueur;
+les envois pour lesquels les conditions d’admission en franchise de droits
+sont presque remplies;
 
 b.
 
-Les envois pour lesquels les conditions d'admission en franchise de droits
-sont presque remplies;
-
-c.
-
-Les envois destinés à des usages officiels, à des fins d'utilité ou d'assistance
+les envois destinés à des usages officiels, à des fins d’utilité ou d’assistance
 publiques.
 
 Art. 4
@@ -108,70 +105,62 @@ Dédouanement des emballages et des supports
 Les emballages et les supports sont dédouanés séparément:
 a.
 
-S'ils sont grevés de droits d'entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne paraisse pas exclue ou
+S’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne paraisse pas exclue ou
 
 b.
 
-Lorsque les circonstances font clairement apparaître l'intention d'éluder les
-droits d'entrée plus élevés dont ils sont grevés.
+Lorsque les circonstances font clairement apparaître l’intention d’éluder les
+droits d’entrée plus élevés dont ils sont grevés.
 
-Art. 5
+Art. 56
 
-Dédouanement d'après le poids net
+Dédouanement d’après le poids net
 
-1 A la demande du conducteur de la marchandise, peuvent être dédouanées d'après le
+1 A la demande du conducteur de la marchandise, les marchandises sont dédouanées,
 
-poids net, avec tare additionnelle:
-a.2 Les marchandises dédouanées dans les ports francs, les entrepôts fédéraux et
-les entrepôts douaniers ouverts;
-b.
-
-Les marchandises grevées d'un droit de douane de 100 francs au moins par
-100 kg brut et dédouanées dans les bureaux de douane de gare, de port, d'aéroport ou de centre de dédouanement en retrait.
-
-2 Les marchandises déclarées à l'importation auprès de bureaux de douane frontière
-
-de route et de bureaux de douane autres que principaux sont exclues de cette réglementation. Elles doivent toujours être dédouanées sur la base du poids brut.
-3 Lorsque des marchandises pour lesquelles aucun taux de tare n'est fixé dans l'an-
-
-nexe sont déclarées en vue du dédouanement d'après le poids net, ou sont dépouillées de leur emballage dans un port franc puis présentées non emballées aux
-fins de dédouanement, elles sont soumises à une tare additionnelle équivalant à 10
-pour cent du poids net.
-2
-
-2
-
-Nouvelle teneur selon l'art. 17 de l'O du 17 mai 1995 relative à la procédure douanière
-applicable aux entrepôts douaniers ouverts, en vigueur depuis le 1er juillet 1995 (RS
-631.243.06).
-
-Ordonnance sur la tare
+dans les bureaux de douane principaux, d’après le poids net, avec tare additionnelle.
+2 Lorsque des marchandises, pour lesquelles aucun taux de tare n’est fixé dans
+l’annexe, sont déclarées en vue du dédouanement d’après le poids net, ou sont dépouillées de leur emballage dans un port franc, un entrepôt fédéral ou un entrepôt
+douanier ouvert puis présentées non emballées aux fins de dédouanement, elles sont
+soumises à une tare additionnelle équivalant à 10 % du poids net.
 
 Art. 6
-
-632.13
 
 Taux de tare
 
 1 Les taux de tare additionnelle, exprimés en pour-cent du poids net, sont mention-
 
-nés dans l'annexe.
+nés dans l’annexe.
 2 Le Département fédéral des finances peut modifier les taux de tare ou compléter
 
-l'annexe si des changements dans le mode d'emballage des marchandises le justifient
-ou s'il y a lieu de parer à des abus ou à des situations contraires à l'équité.
+l’annexe si des changements dans le mode d’emballage des marchandises le justifient ou s’il y a lieu de parer à des abus ou à des situations contraires à l’équité.
+
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+
+Ordonnance sur la tare
+
 Art. 7
+
+632.13
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L'ordonnance du 1 er décembre 19593 sur la tare est abrogée.
-2 La présente ordonnance entre en vigueur le 1 er janvier 1988.
+1 L’ordonnance du 1er décembre 19597 sur la tare est abrogée.
+2 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-3
+7
 
 [RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281,
-1972 133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1, 1981
-335 ch. II 4 340 ch. II 4, 1985 870 ch. I 3, 1986 2131 ch. II 3]
+1972 133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1,
+1981 335 ch. II 4 340 ch. II 4, 1985 870 ch. I 3, 1986 2131 ch. II 3]
 
 3
 
@@ -179,13 +168,2066 @@ Abrogation du droit en vigueur et entrée en vigueur
 
 Tarif douanier suisse
 
-Annexe4
+Annexe8
+Numéro du tarif
+
+Taux Numéro du tarif
+de tare
+
+0105.1100/0105.9900
+0106.2000, 3910
+0201.1011/0202.3099
+0203.1210/0207.3399
+0207.3400
+0207.3511/3699
+0208.1000/0210.1299
+0210.1910/1999
+0210.2010/9990
+0301.1000
+0301.9100/9910
+0301.9990
+0302.1100/1900
+0302.2100/6500
+0302.6600/6910
+0302.6990
+0302.7000/0303.2900
+0303.3100/7500
+0303.7600
+0303.7700/7800
+0303.7910
+0303.7990
+0303.8000/0304.1020
+0304.1090
+0304.2010/2020
+0304.2090
+0304.9010
+0304.9090
+0305.1000/6990
+0306.1100/0307.9900
+0401.3010/0403.1020
+0403.9031/0406.2090
+0406.3010/3090
+0406.4010/4029
+0406.9011/9019
+0407.0010/0410.000
+0501.0000/0502.9000
+0503.0090
+0601.1010/2099
+0603.1031/9010
+0603.9090
+0604.1090
+0604.9990
+0709.6090
+
+10
+10
+5
+5
+10
+5
+10
+5
+10
+151
+201
+10
+20
+10
+20
+10
+20
+10
+20
+10
+20
+10
+20
+10
+20
+10
+20
+15
+5
+10
+5
+5
+10
+5
+5
+5
+5
+5
+5
+5
+10
+10
+10
+10
+
+8
 
 4
 
-4
+0710.1010/9090
+0712.9089
+0801.1100/3200
+0803.0000
+0809.1011/4095
+0811.1000/9090
+0812.1000/9080
+0813.1000/4099
+0813.5081/5099
+0901.2100/2200
+0901.9020
+0902.1000/4000
+0903.0000
+0904.1100/0908.3090
+0909.1000/5000
+0910.1000/3000
+0910.4000
+0910.5000/9900
+1001.1011/1101.0019
+1101.0029
+1101.0031/0039
+1102.1011/1029
+1102.1031/1039
+1102.2011/2019
+1102.2021/2029
+1102.3011/3019
+1102.3021/3029
+1102.9010
+1102.9012/9019
+1102.9021/9029
+1102.9031/1103.1119
+1103.1191/1199
+1103.1310/1390
+1103.1911/1919
+1103.1921/1104.1290
+1104.1911/1919
+1104.1921/2290
+1104.2310/2390
+1104.2911/2919
+1104.2921/3099
+1105.1011/1019
+1105.2011/2019
+1106.2010/2090
+1107.1011/1019
 
-Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2687 4932 art. 3 ch.
-12 5428, 1996 3368, 1998 1592 art. 6, 1999 314 art. 4 1514 art. 6 1718 3582 art. 3. Les
-taux qui y sont mentionnés figurent également dans le tarif des douanes suisses qui peut
-être obtenu auprès de la Direction générale des douanes, 3003 Berne.
+Taux Numéro du tarif
+de tare
+
+5 1107.1091/1099
+5 1107.2011/2019
+10 1107.2091/2099
+2 1108.1110/1120
+10 1108.1190
+5 1108.1210/1220
+10 1108.1290
+5 1108.1310/1320
+5 1108.1390
+5 1108.1410/1420
+5 1108.1490
+10 1108.1911/1992
+5 1108.1999
+10 1108.2010/1109.000
+5 1301.9010
+10 1302.1100/1900
+5 1302.2011/2029
+10 1302.2090
+1 1302.3100
+5 1302.3900
+1 1501.0012/1520.0000
+5 1522.0000/1601.0049
+1 1602.1010/9089
+10 1603.0000/1605.9000
+1 1701.1100/1200
+10 1701.9100
+1 1701.9991/9999
+5 1702.1100/1900
+1 1702.2010
+10 1702.2020
+1 1702.3021/3029
+5 1702.3032/3038
+1 1702.3042/3048
+5 1702.4011/4019
+1 1702.4021
+5 1702.4029/5000
+1 1702.6010
+10 1702.6021
+5 1702.6022/6028
+1 1702.9011/9029
+10 1702.9031
+10 1702.9032/9039
+5 1703.1010/1704.9093
+1 1803.1000/2000
+
+Taux
+de tare
+
+10
+1
+10
+10
+
+3
+
+10
+
+3
+
+10
+
+3
+
+10
+
+3
+
+10
+
+3
+
+10
+10
+20
+10
+5
+10
+10
+10
+5
+10
+5
+1
+5
+
+4
+5
+
+1
+5
+10
+1
+10
+1
+5
+10
+1
+5
+10
+1
+5
+10
+5
+10
+
+Nouvelle teneur selon le ch. II de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2981).
+
+632.13
+
+Ordonnance sur la tare
+
+Numéro du tarif
+
+1805.0000/1901.1011
+1901.1012/9019
+1901.9021/9047
+1901.9081/9099
+1902.1100/1903.0000
+1904.1010/1090
+1904.2000/3000
+1904.9010
+1904.9020/9090
+1905.1010
+1905.1020/3190
+1905.3210
+1905.3220
+1905.4010
+1905.4021/4029
+1905.9021/9039
+1905.9040
+1905.9071/9079
+1905.9091/2009.5000
+2009.6111
+2009.6122
+2009.6910/7990
+2009.8010
+2009.8028/8049
+2009.8081/9029
+2009.9030/9039
+2009.9041/9099
+2101.1100/1210
+2101.1290
+2101.2010
+2101.2090/2103.2000
+2103.3011/3019
+2103.9000/2106.9024
+2106.9029
+2106.9030/9040
+2106.9070
+2106.9081/9099
+2201.1000
+2202.1000/9018
+2202.9021/9029
+2202.9031/9032
+2202.9041
+2202.9051/9069
+2202.9071/9089
+2202.9090
+2203.0010/0020
+2203.0031/0039
+2204.1000
+2204.2121
+2204.2131
+2204.2141
+2204.2150
+2204.2921/2922
+2204.2931/2932
+2204.2941/2950
+2205.1010/1020
+
+Taux Numéro du tarif
+de tare
+
+5
+10
+5
+10
+5
+15
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+15
+10
+5
+10
+10
+10
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+10
+10
+5
+10
+
+6
+
+5
+10
+65
+5
+10
+10
+10
+10
+10
+10
+10
+10
+10
+
+2205.9010/2208.2019
+2208.2021/2029
+2208.3010
+2208.3020
+2208.4010
+2208.4020
+2208.5011/5019
+2208.5021/5029
+2208.6010
+2208.6020/7000
+2208.9010/9021
+2208.9022/2209.0000
+2307.0000
+2309.1010/9090
+2401.1090
+2401.2090
+2401.3090
+2402.1000
+2402.2010/2020
+2402.9000
+2403.1000
+2403.9100
+2403.9910
+2403.9920/9930
+2501.0010
+2501.0090
+2513.2010/2090
+2519.9000
+2520.2010
+2705.0000
+2706.0000/2707.9990
+2709.0010/2710.9900
+2711.1110/2990
+2712.1000
+2715.0000
+2801.1000
+2801.2000/3000
+2802.0000
+2803.0000
+2804.1000/4000
+2804.5000/2805.3000
+2806.1000
+2806.2000/2809.2000
+2810.0010/2811.1900
+2811.2100
+2811.2200/2300
+2812.1000/9000
+2813.1000/9000
+2814.1000
+2814.2000/2817.0000
+2818.1000
+2819.1000/2842.9090
+2843.1000/2844.5000
+2845.1000/2846.9090
+2847.0000/2849.1000
+2849.2000
+
+Taux Numéro du tarif
+de tare
+
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+5
+3
+3
+3
+307
+107
+8
+
+157
+37
+157
+3
+10
+9
+
+5
+
+10
+
+20
+100
+15
+15
+100
+15
+10
+100
+10
+
+11
+
+10
+100
+10
+
+12
+
+10
+
+13
+
+100
+
+13
+13
+
+10
+100
+10
+5
+10
+30
+20
+10
+5
+
+2849.9000/2850.0000
+2851.0000
+2901.1011/1019
+2901.1091/1099
+2901.2110/2419
+2901.2421/2429
+2901.2911/2919
+2901.2991/2902.9099
+2903.1100/1200
+2903.1300
+2903.1400/2100
+2903.2200/2300
+2903.2900/4990
+2903.5100/2905.4200
+2905.4300
+2905.4400
+2905.4500
+2905.4910/5990
+2906.1110/2908.2090
+2908.9010
+2908.9091/2909.1910
+2909.1991/1999
+2909.2010
+2909.2091/2099
+2909.3010
+2909.3091/4100
+2909.4210
+2909.4290
+2909.4310
+2909.4390
+2909.4410
+2909.4490
+2909.4910
+2909.4991/4999
+2909.5010
+2909.5091/5099
+2909.6010
+2909.6090
+2910.1000
+2910.2000/2911.0090
+2912.1100
+2912.1300/5090
+2912.6000
+2913.0000
+2914.1100/7090
+2915.1100/1200
+2915.1300/2100
+2915.2200/2300
+2915.2400
+2915.2900
+2915.3100/9090
+2916.1100
+2916.1200
+2916.1300
+2916.1400/1990
+2916.2010/2918.2990
+
+Taux
+de tare
+
+10
+
+14
+
+100
+15
+100
+15
+100
+15
+
+13
+
+15
+
+13
+
+15
+
+13
+
+15
+10
+15
+10
+15
+10
+15
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+10
+
+13
+
+100
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+
+5
+
+632.13
+
+Numéro du tarif
+
+2918.3010/3090
+2918.9010/2920.9090
+2921.1100/2990
+2921.3010/2924.2990
+2925.1100
+2925.1200/2926.9090
+2927.0010/2932.2900
+2932.9100/9980
+2933.1110/1900
+2933.2110/2990
+2933.3100/4900
+2933.5200/5490
+2933.5500/6100
+2933.6910
+2933.6991/7100
+2933.7200/7900
+2933.9100/9990
+2934.1000/9999
+2935.0010
+2935.0090
+2936.1000/2937.9000
+2938.1010/2942.0090
+3001.1000/9000
+3002.1000/9000
+3003.1000/3006.8000
+3102.5000
+3104.9000
+3105.1000
+3201.1000/3203.0090
+3204.1100/9090
+3205.0000/3206.4900
+3206.5000
+3207.1000/3215.1100
+3215.1900
+3215.9000
+3301.1100/3000
+3301.9010/3402.1390
+3402.1900
+3402.2000/3504.0000
+3505.1010/2090
+3506.1000/3507.9090
+3601.0000/3602.0000
+3603.0000
+3604.1000/9000
+3605.0000/3606.9090
+3701.1000/3705.9000
+3707.1000/9000
+3801.1000
+3801.2000
+3801.3000
+3801.9000/3802.1000
+3803.0000
+3805.1000/3806.2000
+3806.3000
+3806.9000/3813.0000
+3814.0010/3815.9000
+
+6
+
+Tarif douanier suisse
+
+Taux Numéro du tarif
+de tare
+
+15 3817.0010/3820.0000
+10 3821.0000/3822.0000
+13 3823.1110/3824.5000
+10 3824.6000
+20 3824.7100/7900
+10 3824.9011/9019
+15 3824.9030/9091
+10 3824.9098
+15 3901.1000/3912.1200
+10 3912.2000
+15 3912.3110/3915.9000
+10 3916.1000/3917.4000
+15 3918.9000/3920.7190
+20 3920.7300/9900
+10 3921.1400
+15 3921.9000/3926.9000
+10 4005.2000
+15 4006.1000/9000
+30 4007.0000
+10 4008.1110
+15 4008.1191
+10 4008.1910
+5 4008.2110
+15 4008.2191
+10 4008.2910
+10 4014.1000/4015.9000
+10 4016.1000
+10 4016.9200
+10 4016.9400/9900
+20 4017.0090
+10 4104.1100/4115.1000
+20 4201.0000/4202.1100
+10 4202.1200/1900
+15 4202.2100
+5 4202.2210/2900
+15 4202.3100
+10 4202.3210/3900
+5 4202.9100
+10 4202.9200/9900
+15 4203.1000/4000
+10 4204.0000/4205.0090
+20 4206.1000
+25 4206.9000
+20 4302.1100/2000
+10 4302.3000/4304.0000
+20 4414.0000
+20 4415.2000
+10 4417.0000
+15 4419.0000
+5 4420.1000
+10 4420.9000/4421.9000
+10 4502.0000
+10 4503.9000
+5 4504.1090/9000
+10 4601.9110
+15 4601.9190
+
+Taux Numéro du tarif
+de tare
+
+10
+20
+10
+15
+10
+20
+10
+
+13
+
+5
+20
+5
+10
+10
+10
+10
+10
+10
+10
+5
+10
+5
+5
+10
+5
+5
+10
+5
+10
+10
+10
+5
+15
+10
+15
+10
+15
+10
+15
+10
+15
+5
+15
+10
+10
+15
+20
+10
+10
+10
+15
+10
+5
+10
+10
+10
+5
+
+4601.9910/4602.9000
+4801.0000/4802.6900
+4803.0010
+4803.0090/4804.5900
+4805.1100
+4805.1200/4000
+4805.5000
+4805.9100/9300
+4806.1000/4808.9000
+4809.1000/4810.9990
+4811.1000
+4811.4110/9000
+4813.1000/4814.1000
+4814.2000/3000
+4814.9000
+4815.0000
+4816.1000/4823.9090
+4902.1010
+4902.9019
+4908.1000/4910.0090
+4911.1090/9900
+5004.0010/0090
+5005.0019
+5006.0000
+5007.1000/9030
+5111.1100/5113.0000
+5203.0000
+5204.1100/1900
+5204.2000
+5205.1110/5206.4590
+5207.1000/9000
+5208.2100/5900
+5209.2100/5900
+5210.2100/5900
+5211.2100/5900
+5212.1200/2500
+5306.1090
+5306.2010/2090
+5307.2000
+5308.9090/5311.0000
+5401.1000/5408.3400
+5508.1000/2000
+5509.1100/5510.9020
+5511.1000/3000
+5512.1100
+5512.1910/1930
+5512.2100
+5512.2910/2930
+5512.9100
+5512.9910/9930
+5513.1100/1900
+5513.2100/4900
+5514.1100/1900
+5514.2100/4900
+5515.1110
+5515.1120/1140
+
+Taux
+de tare
+
+10
+10
+5
+10
+5
+10
+5
+10
+5
+10
+5
+10
+10
+5
+10
+5
+10
+10
+10
+10
+10
+10
+10
+15
+10
+5
+5
+10
+15
+10
+15
+5
+5
+5
+5
+5
+5
+10
+10
+5
+10
+
+16
+
+10
+15
+
+17
+
+5
+
+17
+
+5
+
+17
+
+5
+
+17
+
+5
+
+17
+
+5
+
+17
+
+5
+
+632.13
+
+Ordonnance sur la tare
+
+Numéro du tarif
+
+5515.1210
+5515.1220/1240
+5515.1310
+5515.1320/1340
+5515.1910
+5515.1920/1940
+5515.2110
+5515.2120/2140
+5515.2210
+5515.2220/2240
+5515.2910
+5515.2920/2940
+5515.9110
+5515.9120/9140
+5515.9210
+5515.9220/9240
+5515.9910
+5515.9920/9940
+1516.1100
+5516.1200/1400
+5516.2100
+5516.2200/2400
+5516.3100
+5516.3200/3400
+5516.4100
+5516.4200/4400
+5516.9100
+5516.9200/5601.2900
+5602.1000/5603.9400
+5604.1000/2000
+5604.9010
+5604.9090/5606.0090
+5607.1090
+5607.4100/5000
+5607.9010/5608.1100
+5608.1900/5609.0000
+5701.1000/5702.1000
+5702.3100/5801.2600
+5801.3100/9000
+5802.1100/1900
+5802.2000
+5802.3000
+5803.1000/9000
+5804.1010
+5804.1090
+5804.2100/3000
+5805.0000
+5806.1000/5810.9900
+5811.0000/5901.9000
+5902.1000/5903.9000
+5904.1000/5905.0000
+5906.1000/9100
+5906.9900
+5907.0000
+5908.0000
+5909.0000
+
+Taux Numéro du tarif
+de tare
+17
+
+5910.0000/5911.1000
+5 5911.2000
+17 5911.3100/3200
+5 5911.4000
+17 5911.9000
+5 6001.1000/6304.9990
+17 6305.2000/6307.9099
+5 6308.0000
+17 6401.1000/6502.0000
+5 6503.0000/6504.0000
+17 6505.1000
+5 6505.9010/9090
+17 6506.1000/9100
+5 6506.9200
+17 6506.9900
+5 6507.0000
+17 6601.1000
+5 6601.9100/6603.9000
+17 6701.0000/6702.9090
+5 6703.0000
+17 6704.1100/9000
+5 6804.1000
+17 6804.2100/6805.3000
+5 6809.9000
+17 6810.1100/9990
+5 6812.5000/6815.9900
+17 6903.1000/2000
+5 6903.9000
+5 6909.1100/9000
+10 6910.1000/9000
+15 6911.1010/6914.9099
+10 7002.1000/7004.9000
+5 7005.1000/3000
+10 7006.0000
+5 7007.1100/7009.9200
+10 7010.1000/9030
+5 7010.9092/9099
+5 7011.1000/7012.0000
+20 7013.1000/9900
+5 7014.0000
+15 7015.1000/9000
+10 7016.1000
+5 7016.9010
+10 7016.9090
+5 7017.1000/9000
+10 7018.1000
+5 7018.2000
+10 7018.9000
+5 7019.4000/5900
+10 7019.9090
+5 7020.0010/7101.2200
+10 7102.1000/7105.9000
+5 7106.9210/7107.0000
+18 7108.1300
+10 7109.0000
+5 7110.1900
+
+Taux Numéro du tarif
+de tare
+
+10
+20
+5
+10
+5
+10
+10
+15
+10
+30
+20
+30
+25
+30
+15
+10
+15
+10
+60
+10
+20
+
+19
+
+5
+30
+5
+5
+15
+10
+15
+10
+1020
+10
+20
+15
+20
+1521
+1521
+15
+1521
+1021
+15
+10
+40
+5
+1521
+15
+10
+15
+10
+10
+20
+10
+10
+10
+10
+15
+
+7110.2900
+7110.3900
+7110.4900/7111.0000
+7113.1100/7116.2090
+7117.1100
+7117.1900/9000
+7210.1100/1200
+7210.4900/9000
+7219.9000
+7220.9000
+7225.9100/9900
+7226.9300/9900
+7310.1000
+7310.2100
+7310.2900
+7312.1011/9020
+7315.2000/9000
+7317.0010/0090
+7318.1210/2992
+7319.1000/9000
+7320.2021/2022
+7320.9021/7321.9090
+7323.1000
+7323.9310/9329
+7323.9400/9910
+7323.9921
+7323.9929
+7324.1010/1020
+7324.2911/2912
+7324.2921/2929
+7324.9021/9029
+7324.9031
+7324.9032
+7324.9033/9039
+7326.2031
+7326.2032/2034
+7326.9031
+7326.9032/9034
+7406.1000
+7406.2000
+7408.1992
+7408.2132
+7408.2232
+7408.2932
+7409.1120
+7409.1920
+7409.2120
+7409.2920
+7409.3120
+7409.3920
+7409.4020
+7409.9020
+7410.1110/2200
+7412.1010
+7412.1020
+7412.2010
+
+Taux
+de tare
+
+15
+15
+15
+30
+10
+15
+5
+5
+5
+5
+5
+5
+10
+15
+5
+5
+5
+5
+5
+10
+10
+10
+5
+15
+10
+15
+10
+15
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+5
+10
+
+22
+22
+22
+22
+
+5
+10
+10
+10
+10
+10
+10
+10
+20
+5
+10
+5
+
+7
+
+632.13
+
+Numéro du tarif
+
+7412.2020
+7413.0000/7414.2000
+7414.9000
+7415.1000/3990
+7416.0000/7418.1910
+7418.1921/1929
+7418.2010
+7418.2020
+7419.1000/9910
+7419.9921/9929
+7505.1110
+7505.1192
+7505.1210
+7505.1292
+7505.2120
+7505.2220/7506.1010
+7506.1020
+7506.2010
+7506.2020
+7507.1100/2000
+7508.1010/9020
+7604.1000
+7604.2100
+7607.1100/2090
+7608.1000/2000
+7609.0000/7610.9000
+7612.1000/9000
+7614.1000/9000
+7615.1100/2000
+7616.1010
+7616.1090/9919
+7804.1100
+7806.0010
+7806.0020
+7907.0010/0020
+8005.0010
+8007.0010/0020
+8101.9500/9600
+8101.9900
+8102.9500/9600
+8102.9900
+8103.9000
+8104.9000
+8105.9000
+8106.0090
+8107.9000
+8108.9000
+8109.9000
+8110.9000
+8111.0090
+8112.1200/1900
+8112.2900
+8112.3090
+8112.4090
+8112.5900
+8112.9900
+
+8
+
+Tarif douanier suisse
+
+Taux Numéro du tarif
+de tare
+
+10
+5
+10
+5
+10
+15
+10
+15
+10
+15
+5
+10
+5
+10
+10
+10
+15
+10
+15
+5
+15
+
+23
+
+5
+20
+5
+10
+20
+5
+15
+10
+20
+15
+10
+
+24
+
+10
+15
+10
+15
+20
+10
+20
+15
+5
+15
+15
+15
+15
+15
+15
+15
+10
+15
+15
+15
+15
+15
+
+8113.0090
+8205.5910
+8209.0000
+8210.0000
+8211.1010/8213.0000
+8214.1000/2000
+8214.9000
+8215.1000/9900
+8301.1000/8304.0010
+8304.0090
+8305.1000/8306.1000
+8306.2100/2900
+8306.3000/8307.1000
+8307.9000/8308.9000
+8309.1010/8310.0010
+8310.0090
+8311.1000/8402.9090
+8404.1000/8423.1000
+8423.2010/8900
+8423.9010
+8423.9091/9092
+8424.1000/8426.9920
+8427.1000/2000
+8427.9000/8442.4090
+8442.5010
+8442.5090/8468.9090
+8469.1100/8471.9000
+8472.1000/9090
+8473.1010/5000
+8474.1000/8475.9000
+8476.2100/9000
+8477.1030/8480.2000
+8480.4100/8481.1010
+8481.1090
+8481.2010
+8481.2090
+8481.3010
+8481.3090
+8481.4010
+8481.4090
+8481.8010
+8481.8090
+8481.9010
+8481.9090
+8482.1010/8505.9020
+8506.1000/9000
+8507.1000/9000
+8509.1000/9000
+8510.1000/9000
+8511.1000
+8511.2000/5000
+8511.8010
+8511.8020/8090
+8511.9010
+8511.9020/8512.9000
+8513.1000/9000
+
+Taux Numéro du tarif
+de tare
+
+15
+15
+15
+10
+15
+10
+
+25
+
+15
+10
+20
+10
+20
+10
+15
+10
+20
+10
+10
+20
+10
+20
+10
+
+26
+
+10
+20
+10
+20
+10
+20
+10
+20
+10
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+20
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+
+8515.8030
+8515.8041
+8515.8042/9030
+8515.9041
+8515.9042/8516.1012
+8516.1013/3300
+8516.4000
+8516.5000/7900
+8516.8010
+8516.8091/8093
+8516.9000/8518.9090
+8519.1000/8521.9000
+8522.1000/9090
+8523.1100/8524.9990
+8525.1010/8535.2120
+8535.2900
+8535.3010/8536.9064
+8537.1010
+8537.1020
+8537.2000
+8538.1010/9040
+8539.1010
+8539.1091/9090
+8540.1110
+8540.1120
+8540.1210
+8540.1220/8542.9000
+8543.1100/9053
+8544.1110/6092
+8544.7000
+8545.1130
+8545.1930/2000
+8545.9020/8547.9010
+8548.1000/9030
+8608.0090
+8707.1000
+8707.9090/8708.9999
+8709.1100/9000
+8711.1000/9000
+8714.1100
+8714.1920/1990
+8714.2020/2090
+8714.9120/9690
+8714.9920/9990
+8716.9091/9099
+8803.1000/8804.0000
+8903.1000/9900
+9001.1000/9002.9000
+9003.1100/9000
+9004.1000/9000
+9005.1000/9000
+9006.1010/9009.9900
+9010.1000/5000
+9010.6000
+9010.9010/9090
+9011.1010/9013.9090
+
+Taux
+de tare
+
+10
+5
+10
+5
+10
+15
+10
+15
+10
+20
+15
+25
+20
+10
+20
+15
+20
+15
+20
+15
+20
+15
+20
+50
+20
+50
+20
+15
+10
+20
+10
+10
+10
+20
+20
+10
+10
+
+26
+
+10
+10
+10
+10
+10
+10
+10
+10
+5
+20
+10
+20
+30
+25
+20
+25
+20
+30
+
+632.13
+
+Ordonnance sur la tare
+
+Numéro du tarif
+
+9014.1000/8000
+9014.9000
+9015.1000/8000
+9015.9000
+9016.0000
+9017.1010/3020
+9017.8000
+9017.9010/9022
+9017.9090
+9018.1100/9022.2900
+9022.3010/3090
+9022.9010/9020
+9022.9030
+9022.9090
+9023.0000
+9024.1000/8000
+9024.9000
+9025.1110/8000
+9025.9000
+9026.1000/8000
+9026.9000
+9027.1000
+9027.2000
+9027.3000/9090
+9028.1000
+9028.2000
+9028.3000/9000
+9029.1010/2090
+9029.9010/9090
+9030.1000/8900
+9030.9010/9090
+9031.1000
+9031.2000
+9031.3000/4990
+9031.8000
+9031.9010/9032.1000
+9032.2000
+9032.8100
+9032.8900/9033.0000
+9105.1100/1900
+9105.2100
+9105.2900
+9105.9100
+9105.9900/9107.0000
+9109.1100/9110.1100
+9110.1200
+9110.1900
+9110.9000
+9111.9090/9112.9000
+9113.1000
+9113.2000
+9113.9000/9114.1010
+9114.1020
+9114.2000
+9114.3000/9000
+9201.1000/9000
+
+Taux Numéro du tarif
+de tare
+
+25
+20
+25
+15
+20
+10
+20
+10
+15
+20
+50
+20
+50
+15
+20
+25
+15
+20
+15
+20
+15
+20
+25
+20
+15
+
+27
+
+15
+20
+15
+25
+15
+10
+15
+10
+20
+10
+15
+20
+15
+20
+30
+20
+30
+20
+20
+10
+20
+10
+20
+30
+15
+10
+15
+20
+10
+20
+
+9202.1000/9000
+9203.0000/9204.1000
+9204.2000
+9205.1000
+9205.9000
+9206.0000
+9207.1000/9209.2000
+9209.3000
+9209.9100/9900
+9302.0000
+9303.1000/9306.1000
+9306.2100
+9306.2910
+9306.2990
+9306.3011/3091
+9306.3092
+9306.3099
+9306.9010/9020
+9306.9090
+9307.0000
+9401.1010/2090
+9401.3010
+9401.3091
+9401.3092/4020
+9401.4090
+9401.5000
+9401.6100
+9401.6900
+9401.7110/7190
+9401.7910
+9401.7990
+9401.8010
+9401.8090/9012
+9401.9019
+9401.9091
+9401.9092
+9401.9099
+9402.1010/9090
+9403.1010
+9403.1090
+9403.2010
+9403.2090/7000
+9403.8010
+9403.8020
+9403.9010
+9403.9020/9404.1000
+9404.2100/9405.6000
+9405.9100
+9405.9200
+9405.9911/9990
+9501.0000/9503.9000
+9504.1000
+9504.2000
+9504.3000
+9504.4000
+9504.9000
+
+Taux Numéro du tarif
+de tare
+
+30
+20
+10
+40
+
+28
+
+25
+20
+10
+20
+20
+15
+20
+10
+15
+20
+10
+15
+20
+15
+20
+15
+20
+10
+15
+20
+10
+20
+10
+15
+10
+15
+20
+15
+20
+10
+15
+10
+15
+10
+15
+10
+15
+5
+15
+10
+15
+10
+15
+20
+10
+10
+15
+10
+15
+10
+15
+
+9505.1000/9506.9100
+9506.9900
+9507.1000/9000
+9601.1000/9602.0090
+9603.2100
+9603.2911/2919
+9603.2921/2929
+9603.3010/4011
+9603.4012/4019
+9603.4021/9604.0000
+9605.0000
+9606.1000/9607.2000
+9608.1010
+9608.1090/3100
+9608.3910
+9608.3990
+9608.4010
+9608.4090
+9608.5010
+9608.5090/6000
+9608.9110/9190
+9608.9900/9610.0000
+9611.0000
+9612.1000/9613.1000
+9613.2010
+9613.2090
+9613.8020
+9613.8030
+9613.8040
+9613.8080
+9613.9010
+9613.9090/9615.1900
+9615.9000/9616.1010
+9616.1090
+9616.2000/9617.0000
+9618.0010/0090
+9701.1000
+9701.9010
+9701.9090
+9702.0000
+9703.0010
+9703.0020/0090
+
+Taux
+de tare
+
+10
+
+29
+
+10
+15
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+5
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+10
+15
+20
+30
+10
+30
+20
+10
+20
+
+9
+
+632.13
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+21
+
+22
+23
+24
+25
+26
+27
+28
+29
+
+10
+
+Tarif douanier suisse
+
+Avec indication de la masse nette = 400 % sur la masse nette
+En régimes = 5 %; autres = 10 %
+Dédouanement comme allègement douanier = 0 %; autres = 10 %
+Sucre cristallisé importé en vrac = 0,5 %; autres produits = 1 %
+A l’état solide = 1 %; à l’état de sirop = 10 %
+Jus de fruits à pépins = 10 %; autres produits = 5 %
+En % de la masse nette
+Cigares (y compris ceux à bouts coupés) et cigarillos = 30 %; autres produits = 10 %:
+en % de la masse nette
+Chlorure de sodium, pur = 10 %; autres = 0 %
+Oxyde de magnésium, pur = 10 %; autres = 0 %
+Soufre précipité ou soufre à l’état colloïdal = 10 %, autres 0 %
+Chlorure d’hydrogène liquéfié ou sous forme de gaz = 100 %; acide chlorhydrique (acide
+chlorosulfurique) = 10 %
+Gaz comprimés, liquéfiés ou dissous sous pression = 100 %; autres 10 %
+Air liquide ou comprimé = 100 %; autres = 10 %
+En poudre = 1 %; autres = 10 %
+Conditionnés pour la vente au détail = 15 %; autres = 10 %
+Ecrus = 0 %; blanchis = 5 %
+Tissus imprégnés d’asphalte, de goudron ou de produits similaires = 0 %; autres = 5 %
+En pierres naturelles = 0 %; autres = 5 %
+Produits des nos de tarif 6911.1010 – 6914.9099, en wagons complets, en compartiments
+de wagons ou en containers, soit empaquetés, soit en vrac dans de la paille ou de la laine
+de bois, soit emballés dans des boîtes de 12 pièces: tare additionnelle de 5 % sur le poids
+brut.
+Produits des nos de tarif 7010.1000/9030, 7010.9092/9099, 7013.1000/9900, 7014.0000
+et 7017.1000/9000, en wagons complets, en compartiments de wagons ou en containers,
+soit empaquetés, soit en vrac dans de la paille ou de la laine de bois, etc., soit emballés
+dans des boîtes à 12 pièces: tare additionnelle de 5 % sur le poids brut.
+Fil léonique = 20 %; autre 0 %
+Profilés creux = 5 %; autres = 0 %
+Cuves, citernes et autres récipients pour usages techniques ou pour véhicules = 0%;
+autres = 5 %
+Couperets et hachoirs de bouchers ou de cuisine ainsi que les forces et tondeuses à
+animaux = 0 %; autres = 10 %
+Pièces détachées = 10 %; autres = 0 %
+D’un poids unitaire excédant 20 kg = 0 %; autres = 10 %
+Flûtes à bec = 10 %; autres = 40 %
+Luges de sport = 0 %; autres =10 %
