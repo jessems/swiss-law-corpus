@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.)"
 lang: "it"
-version: "2003-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20030925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20030925-it-pdf-a.pdf"
+version: "2005-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20050311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20050311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Accettata dall’Assemblea federale il 12 marzo 19682
 Approvata dalla Svizzera con strumento depositato il 23 aprile 1958
 Entrata in vigore per la Svizzera il 23 luglio 1968
 
-(Stato 13 gennaio 2004)
+(Stato 26 aprile 2005)
 
 I Governi contraenti,
 desiderosi di stabilire principi e regole uniformi in quanto concerne i limiti autorizzati per l’immersione di natanti del traffico internazionale, nell’intento di salvaguardare la sicurezza della vita umana e dei beni in mare,
@@ -57,8 +57,7 @@ Al fine della presente convenzione e salvo esplicita disposizione contraria, il 
 «viaggio internazionale» indica un viaggio per mare fra il paese cui s’applica
 la convenzione e un porto situato fuori di detto paese o viceversa. In tale
 proposito, qualsiasi territorio le cui relazioni internazionali sono garantite da
-un Governo contraente o la cui amministrazione è curata
-dall’Organizzazione delle Nazioni Unite è considerato come un paese a sé;
+un Governo contraente o la cui amministrazione è curata dall’Organizzazione delle Nazioni Unite è considerato come un paese a sé;
 
 RU 1969 1324; FF 1967 II 948
 1
@@ -136,7 +135,7 @@ nessun caso può essere imposto l’aumento del loro bordo libero. Per poter ben
 devono adempiere a tutte le condizioni imposte dalla presente convenzione.
 2
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 
@@ -237,9 +236,8 @@ Art. 9
 
 Approvazione per fini sperimentali
 
-1. Nessuna prescrizione della presente convenzione impedisce a un’amministrazione
-d’approvare disposizioni speciali a fine sperimentale per un natante cui s’applica la
-presente convenzione.
+1. Nessuna prescrizione della presente convenzione impedisce a un’amministrazione d’approvare disposizioni speciali a fine sperimentale per un natante cui
+s’applica la presente convenzione.
 2. L’amministrazione che approvi una disposizione di questo genere ne comunica i
 particolari all’Organizzazione che li trasmette ai Governi contraenti.
 Art. 10
@@ -258,7 +256,7 @@ Zone e regioni
 1. Il natante cui si applica la presente convenzione deve conformarsi alle disposizioni applicabili ad esso nelle zone e regioni menzionate nell’allegato II.
 4
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 
@@ -338,13 +336,13 @@ che sia stata visitata e marcata conformemente alle prescrizioni della presente 
 2. È rilasciato un certificato internazionale d’esenzione dal bordo libero a ogni nave
 cui è stata concessa un’esenzione in virtù delle disposizioni del paragrafo 2 o del
 paragrafo 4 dell’articolo 6.
-3. I certificati sono rilasciati, sia dall’Amministrazione, sia da un agente o organismo
-debitamente autorizzato da essa. In ogni caso, l’Amministrazione assume la piena
-responsabilità per il certificato.
-4. Nonostante qualsiasi disposizione diversa della presente convenzione, ogni certificato internazionale di bordo libero ancora valido all’atto dell’entrata in vigore della
-presente convenzione, per il Governo dello Stato per cui la nave batte bandiera, resta
-valido sia per due anni, sia fino alla data della sua scadenza se quest’ultima è più
-vicina. Trascorso questo termine, diviene esigibile il certificato internazionale di
+3. I certificati sono rilasciati, sia dall’Amministrazione, sia da un agente o organismo debitamente autorizzato da essa. In ogni caso, l’Amministrazione assume la
+piena responsabilità per il certificato.
+4. Nonostante qualsiasi disposizione diversa della presente convenzione, ogni
+certificato internazionale di bordo libero ancora valido all’atto dell’entrata in vigore
+della presente convenzione, per il Governo dello Stato per cui la nave batte bandiera,
+resta valido sia per due anni, sia fino alla data della sua scadenza se quest’ultima è
+più vicina. Trascorso questo termine, diviene esigibile il certificato internazionale di
 bordo libero (1966).
 Art. 17
 
@@ -361,7 +359,7 @@ al Governo che ne ha fatto domanda.
 esso è stato rilasciato su richiesta del Governo dello Stato per cui la nave batte
 6
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 
@@ -385,8 +383,8 @@ Durata della validità dei certificali
 1. Il certificato internazionale di bordo libero (1966) è rilasciato per un periodo la
 cui durata è stabilita dall’amministrazione ma che non superi i cinque anni a contare
 dalla data del rilascio.
-2. Se, dopo la visita periodica prevista al capoverso b del paragrafo 1 dell’articolo 14
-non può essere rilasciato un nuovo certificato alla nave prima che sia scaduto il
+2. Se, dopo la visita periodica prevista al capoverso b del paragrafo 1 dell’articolo
+14 non può essere rilasciato un nuovo certificato alla nave prima che sia scaduto il
 certificato iniziale, l’agente o l’organismo che effettua la visita può prorogare la
 validità del certificato di cui si tratta per un periodo che non deve superare i cinque
 mesi. Siffatta proroga è consegnata nel certificato ed è concessa soltanto se non è
@@ -400,7 +398,8 @@ d’un’importanza tale da doverle assegnare un bordo libero più elevato;
 
 b.
 
-se gli impianti e i dispositivi menzionati al capoverso e del paragrafo 1 dell’articolo 14, non sono mantenuti in buono stato di funzionamento;
+se gli impianti e i dispositivi menzionati al capoverso e del paragrafo 1
+dell’articolo 14, non sono mantenuti in buono stato di funzionamento;
 
 c.
 
@@ -430,14 +429,15 @@ rilasciato a una nave posta a beneficio d’un’esenzione in virtù del paragra
 Navigazione
 
 4 dell’articolo 6, è limitata alla durata del viaggio singolo per cui è stato rilasciato il certificato.
-5. Ogni certificato rilasciato a una nave da un’amministrazione cessa d’essere valevole se la nave passa a battere bandiera d’un altro Stato.
+5. Ogni certificato rilasciato a una nave da un’amministrazione cessa d’essere
+valevole se la nave passa a battere bandiera d’un altro Stato.
 Art. 20
 
 Accettazione dei certificati
 
 I certificati rilasciati sotto responsabilità d’un Governo contraente, conformemente
-alle disposizioni della presente convenzione, sono accettati dagli altri Governi contraenti e considerati come aventi lo stesso valore dei certificati rilasciati da essi
-stessi per tutto quanto concerne gli obiettivi della presente convenzione.
+alle disposizioni della presente convenzione, sono accettati dagli altri Governi contraenti e considerati come aventi lo stesso valore dei certificati rilasciati da essi stessi
+per tutto quanto concerne gli obiettivi della presente convenzione.
 Art. 21
 
 Controllo
@@ -466,8 +466,8 @@ quest’ultimo certificato siano ben osservate.
 2. Se questo controllo è esercitato in virtù del capoverso c paragrafo 1 del presente
 articolo, esso sarà limitato ad impedire alla nave d’apparecchiare se esiste pericolo
 per i passeggeri o per l’equipaggio.
-3. Nel caso in cui il controllo previsto nel presente articolo provochi un intervento di
-qualsiasi natura, il funzionario incaricato informa, immediatamente per scritto, di
+3. Nel caso in cui il controllo previsto nel presente articolo provochi un intervento
+di qualsiasi natura, il funzionario incaricato informa, immediatamente per scritto, di
 questa decisione e di tutte le circostanze che hanno potuto motivare l’intervento, il
 Console o il rappresentante diplomatico dello Stato di cui la nave batte bandiera.
 Art. 22
@@ -479,7 +479,7 @@ nave che non possiede un certificato valido rilasciato in virtù di detta conven
 
 8
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 Art. 23
 
@@ -488,7 +488,8 @@ Art. 23
 Incidenti
 
 1. Ciascuna amministrazione si obbliga di svolgere un’indagine in merito a qualsiasi
-incidente successo a navi di cui essa è responsabile e che sono sottoposte alle disposizioni della presente convenzione, se ritiene che tale indagine possa aiutare a determinare modificazioni d’apportare alla convenzione.
+incidente successo a navi di cui essa è responsabile e che sono sottoposte alle disposizioni della presente convenzione, se ritiene che tale indagine possa aiutare a
+determinare modificazioni d’apportare alla convenzione.
 2. Ciascun Governo contraente si obbliga di fornire all’Organizzazione ogni informazione utile sui risultati di tali indagini. I rapporti o le raccomandazioni dell’Organizzazione, fondati su queste informazioni, non devono rivelare né l’identità né la
 nazionalità delle navi di cui si tratta e non attribuiscono in nessun modo la responsabilità dell’incidente a una nave a una persona e tanto meno lasciano presumere
 questa responsabilità.
@@ -550,8 +551,8 @@ Navigazione
 Firma, approvazione ed adesione
 
 1. La presente convenzione rimane aperta alla firma durante tre mesi a contare dal
-5 aprile 1966 e in seguito all’adesione. I Governi degli Stati membri dell’organizzazione delle Nazioni Unite, d’un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare o partecipanti allo statuto della Corte internazionale di
-Giustizia3 possono far parte alla Convenzione mediante:
+5 aprile 1966 e in seguito all’adesione. I Governi degli Stati membri dell’organizzazione delle Nazioni Unite, d’un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare o partecipanti allo statuto della Corte internazionale
+di Giustizia3 possono far parte alla Convenzione mediante:
 a.
 
 firma senza riserva d’approvazione;
@@ -564,10 +565,9 @@ c.
 
 adesione.
 
-2. L’approvazione o l’adesione avviene mediante il deposito presso l’organizzazione
-d’un istrumento d’approvazione o d’adesione. L’Organizzazione informa tutti i
-Governi che hanno firmato la convenzione o che vi hanno aderito di qualsiasi nuova
-approvazione o adesione e della data della recezione.
+2. L’approvazione o l’adesione avviene mediante il deposito presso l’organizzazione d’un istrumento d’approvazione o d’adesione. L’Organizzazione informa
+tutti i Governi che hanno firmato la convenzione o che vi hanno aderito di qualsiasi
+nuova approvazione o adesione e della data della recezione.
 Art. 28
 
 Entrata in vigore
@@ -594,7 +594,8 @@ Art. 29
 
 Emendamenti
 
-1. La presente convenzione può essere modificata, su proposta di un Governo contraente, secondo una delle procedure previste nel presente articolo.
+1. La presente convenzione può essere modificata, su proposta di un Governo
+contraente, secondo una delle procedure previste nel presente articolo.
 2. Emendamenti per approvazione unanime
 3
 
@@ -602,7 +603,7 @@ Emendamenti
 
 RS 0.193.501
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 
@@ -617,8 +618,7 @@ qualsiasi emendamento comunicato in tal modo entra in vigore dodici mesi
 dopo la data della sua approvazione da parte di tutti i Governi contraenti a
 meno che quest’ultimi convengano una data più vicina. Un Governo contraente che non ha notificato all’Organizzazione l’approvazione o il rifiuto
 dell’emendamento entro un termine di tre anni a contare dalla data in cui
-l’Organizzazione gliel’ha trasmesso è considerato come approvante tale
-emendamento;
+l’Organizzazione gliel’ha trasmesso è considerato come approvante tale emendamento;
 
 c.
 
@@ -714,7 +714,7 @@ comunica il tenore e la data di recezione a tutti gli altri Governi contraenti.
 
 12
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 Art. 31
 
@@ -724,9 +724,9 @@ Sospensione
 
 1. In caso d’ostilità o di altre circostanze eccezionali che ledono gli interessi vitali di
 uno Stato il cui Governo è Governo contraente, quest’ultimo può sospendere l’applicazione, completamente o in parte, di qualsiasi disposizione della presente convenzione. Il Governo che usa di questa facoltà ne informa immediatamente l’Organizzazione.
-2. Siffatta decisione non priva gli altri Governi contraenti del diritto di controllo loro
-accordato secondo la presente convenzione per le navi del Governo che fa uso di
-detta facoltà riguardo alle sue navi nei porti di quest’altri Governi.
+2. Siffatta decisione non priva gli altri Governi contraenti del diritto di controllo
+loro accordato secondo la presente convenzione per le navi del Governo che fa uso
+di detta facoltà riguardo alle sue navi nei porti di quest’altri Governi.
 3. Il Governo che ha deciso tale sospensione può, in ogni momento, porvi fine e
 informa immediatamente l’organizzazione della sua decisione.
 4. L’organizzazione notifica a tutti i Governi contraenti qualsiasi sospensione o fine
@@ -789,7 +789,7 @@ firme.
 In fede di che i sottoscritti, debitamente autorizzati a tale scopo dai loro Governi,
 hanno apposto la loro firma alla presente convenzione.
 Fatto a Londra, il cinque aprile 1966.
-(Si omettono le firme)
+(Seguono le firme)
 
 4
 
@@ -797,7 +797,7 @@ Fatto a Londra, il cinque aprile 1966.
 
 RS 0.120
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 Allegato I
@@ -825,16 +825,19 @@ Applicazione
 maone ed altre navi senza mezzi di propulsione indipendenti, conformemente alle
 disposizioni delle regole 1 e 40 inclusa di questo Allegato.
 2. Le navi che trasportano legname in coperta possono ricevere, in più dei bordi
-liberi prescritti al paragrafo 1 di questa regola, dei bordi liberi per trasporto di legname in coperta calcolati conformemente alle disposizioni delle regole 41 a 45
+liberi prescritti al paragrafo 1 di questa regola, dei bordi liberi per trasporto di
+legname in coperta calcolati conformemente alle disposizioni delle regole 41 a 45
 inclusa di questo Allegato.
 3. Le navi previste per portare una velatura, sia come unico mezzo di propulsione,
 sia come mezzo supplementare, ed i rimorchiatori, ricevono dei bordi liberi calcolati
 conformemente alle disposizioni delle regole 1 a 40 inclusa di questo Allegato.
-L’Amministrazione può esigere dei bordi liberi superiori a quelli che sono così definiti.
+L’Amministrazione può esigere dei bordi liberi superiori a quelli che sono così
+definiti.
 4. Le navi in legno o di costruzione mista o costruite con ogni altro materiale il cui
 impiego sia approvato dall’Amministrazione, e le navi le cui particolari caratteristiche di costruzione rendono ingiustificata o praticamente irrealizzabile l’applicazione
 delle disposizioni di questo Allegato ricevono dei bordi liberi fissati dall’Amministrazione.
-5. Le regole 10 a 26 inclusa di questo Allegato si applicano ad ogni nave cui è assegnato un bordo libero nominale. Deroghe possono essere accordate alle navi alle
+5. Le regole 10 a 26 inclusa di questo Allegato si applicano ad ogni nave cui è
+assegnato un bordo libero nominale. Deroghe possono essere accordate alle navi alle
 quali è assegnato un bordo libero superiore al bordo libero nominale con la riserva
 che le condizioni di sicurezza siano giudicate soddisfacenti dall’Amministrazione.
 
@@ -861,55 +864,74 @@ quale è misurata la lunghezza.
 4. Larghezza. Salvo disposizione espressa contraria, la larghezza della nave (B) è la
 massima larghezza al mezzo-nave, misurata fuori ossatura per le navi a scafo metallico e misurata fuori fasciame per le navi a scafo non metallico.
 5. Altezza di costruzione.
-a. L’altezza di costruzione è la distanza verticale misurata dal sopra chiglia alla
-faccia superiore del baglio del ponte di bordo libero al trincarino. Sulle navi in legno
-e su quelle di costruzione mista, questa distanza è misurata a partire dall’orlo inferiore della battura di chiglia. Quando le forme della parte inferiore della sezione maestra sono concave, o se esistono degli spessi torelli, questa distanza è misurata a
-partire dal punto in cui la linea della parte piatta del fondo prolungata verso l’interno
-taglia i lati della chiglia.
-b. Su una nave avente la cinta raccordata a murata, l’altezza di costruzione deve
-essere misurata sino al punto d’intersezione delle linee fuori ossatura del ponte e del
-fasciame prolungate come se esistesse l’angolare di trincarino.
-c. Quando il ponte di bordo libero presenta uno scalino e la parte rialzata del ponte si
-trova al di sopra dei punto al quale l’altezza di costruzione deve essere determinata,
-l’altezza di costruzione deve essere misurata ad una superficie di riferimento prolungando la linea della parte bassa del ponte parallelamente alla parte alta di questo
-ponte.
+a.
+
+L’altezza di costruzione è la distanza verticale misurata dal sopra chiglia alla
+faccia superiore del baglio del ponte di bordo libero al trincarino. Sulle navi
+in legno e su quelle di costruzione mista, questa distanza è misurata a partire
+dall’orlo inferiore della battura di chiglia. Quando le forme della parte inferiore della sezione maestra sono concave, o se esistono degli spessi torelli,
+questa distanza è misurata a partire dal punto in cui la linea della parte piatta
+del fondo prolungata verso l’interno taglia i lati della chiglia.
+
+b.
+
+Su una nave avente la cinta raccordata a murata, l’altezza di costruzione
+deve essere misurata sino al punto d’intersezione delle linee fuori ossatura
+del ponte e del fasciame prolungate come se esistesse l’angolare di trincarino.
+Quando il ponte di bordo libero presenta uno scalino e la parte rialzata del
+
+c.
+
+ponte si trova al di sopra dei punto al quale l’altezza di costruzione deve essere determinata, l’altezza di costruzione deve essere misurata ad una superficie di riferimento prolungando la linea della parte bassa del ponte parallelamente alla parte alta di questo ponte.
 6. Altezza per il Bordo Libero (D)
-a. L’altezza per il bordo libero (D) è l’altezza di costruzione misurata a metà nave,
-aumentata dello spessore della lamiera di trincarino del ponte di bordo libero, dove
-esista, ed aumentata del valore T (L-S) se il ponte di bordo libero esposto è rivestito,
-dove
-T è lo spessore medio del rivestimento al di fuori delle aperture del ponte e
-S la lunghezza totale delle sovrastrutture che è descritta al paragrafo 10 d di
-questa regola.
-b. L’altezza per il bordo libero (D) di una nave con la cinta raccordata con un raggio
-superiore al 4 per cento della larghezza (B) o avente l’opera morta di forma insolita
 
 16
 
-Linee di carico – conv.
+a.
+
+L’altezza per il bordo libero (D) è l’altezza di costruzione misurata a metà
+nave, aumentata dello spessore della lamiera di trincarino del ponte di bordo
+libero, dove esista, ed aumentata del valore T (L-S) se il ponte di bordo libero esposto è rivestito, dove
+T è lo spessore medio del rivestimento al di fuori delle aperture del ponte
+e
+S la lunghezza totale delle sovrastrutture che è descritta al paragrafo 10 d
+di questa regola.
+
+b.
+
+L’altezza per il bordo libero (D) di una nave con la cinta raccordata con un
+raggio superiore al 4 per cento della larghezza (B) o avente l’opera morta di
 
 0.747.305.411
 
-è l’altezza per bordo libero di una nave avente una sezione maestra a murate verticali, con lo stesso bolzone e una superficie trasversale della parte alta equivalente a
-quella della sezione maestra della nave in oggetto.
+Linee di carico – Conv.
+
+forma insolita è l’altezza per bordo libero di una nave avente una sezione
+maestra a murate verticali, con lo stesso bolzone e una superficie trasversale
+della parte alta equivalente a quella della sezione maestra della nave in
+oggetto.
 7. Coefficiente di finezza totale. Il coefficiente di finezza totale (Cb) è dato dalla
 formula:
-∆
-Cb =
-dove
-L. B. d 1
-∆
 
-d1
+Cb =
+
+∆
+dove
+L.B.d1
+
+∆
 
 è il volume spostato della nave, misurato fuori ossatura per una nave a scafo
 metallico e misurato fuori murata per una nave a scafo non metallico, questo
 volume per entrambi i casi è preso per il pescaggio d1, e
+
+d1
+
 è 1’85 per cento della minima altezza di costruzione.
 
-8. Bordo libero. Il bordo libero assegnato è la distanza misurata verticalmente a metà
-nave fra l’orlo superiore della marca della linea del ponte e l’orlo superiore della
-linea di carico appropriata.
+8. Bordo libero. Il bordo libero assegnato è la distanza misurata verticalmente a
+metà nave fra l’orlo superiore della marca della linea del ponte e l’orlo superiore
+della linea di carico appropriata.
 9. Ponte di bordo libero. Normalmente il ponte di bordo libero è il ponte completo
 più elevato esposto alle intemperie ed al mare dotato di dispositivi permanenti di
 chiusura di tutte le aperture situate nelle parti scoperte ed al di sotto del quale le
@@ -927,16 +949,19 @@ sopra del ponte di bordo libero è considerata una sovrastruttura per quanto rig
 l’applicazione delle condizioni di assegnazione e dei calcoli di bordo libero. Il bordo
 libero è calcolato a partire da questo ponte.
 10. Sovrastruttura
-a. Una sovrastruttura è una costruzione pontata sul ponte di bordo libero che si
-estende da murata a murata o le cui strutture laterali non sono entrobordo del fasciame più dei 4 per cento della larghezza (B). Un ponte di mezzo cassero è considerato come una sovrastruttura.
-b. Una sovrastruttura chiusa è una sovrastruttura con:
-(i)
+a
 
-paratie terminali di efficiente costruzione,
+Una sovrastruttura è una costruzione pontata sul ponte di bordo libero che si
+estende da murata a murata o le cui strutture laterali non sono entrobordo del
+fasciame più dei 4 per cento della larghezza (B). Un ponte di mezzo cassero
+è considerato come una sovrastruttura.
 
-(ii) le aperture di accesso in queste paratie, se ne esistono, munite di porte conformi alle disposizioni della regola 12;
-(iii) tutte le altre aperture praticate sui fianchi od alle estremità sono munite di
-efficienti mezzi di chiusura stagna alle intemperie.
+b.
+
+Una sovrastruttura chiusa è una sovrastruttura con:
+(i) paratie terminali di efficiente costruzione,
+(ii) le aperture di accesso in queste paratie, se ne esistono, munite di porte
+conformi alle disposizioni della regola 12;
 
 17
 
@@ -944,14 +969,22 @@ efficienti mezzi di chiusura stagna alle intemperie.
 
 Navigazione
 
-Inoltre, un castello od un cassero non possono essere considerati come sovrastruttura
-chiusa a meno che l’equipaggio possa recarsi nel locale macchina e negli altri locali
-di servizio situati all’interno di queste sovrastrutture da altri mezzi d’accesso, utilizzabili in qualsiasi momento, quando le aperture delle paratie sono chiuse.
-c. L’altezza di una sovrastruttura è la minima altezza verticale misurata a murata, fra
-la faccia superiore dei bagli del ponte di sovrastruttura e la faccia superiore dei bagli
-del ponte di bordo libero.
-d. La lunghezza di una sovrastruttura (S) è la lunghezza media della parte di questa
-sovrastruttura compresa entro la lunghezza (L).
+(iii) tutte le altre aperture praticate sui fianchi od alle estremità sono munite
+di efficienti mezzi di chiusura stagna alle intemperie.
+Inoltre, un castello od un cassero non possono essere considerati come
+sovrastruttura chiusa a meno che l’equipaggio possa recarsi nel locale
+macchina e negli altri locali di servizio situati all’interno di queste
+sovrastrutture da altri mezzi d’accesso, utilizzabili in qualsiasi momento,
+quando le aperture delle paratie sono chiuse.
+c.
+
+L’altezza di una sovrastruttura è la minima altezza verticale misurata a murata, fra la faccia superiore dei bagli del ponte di sovrastruttura e la faccia superiore dei bagli del ponte di bordo libero.
+
+d.
+
+La lunghezza di una sovrastruttura (S) è la lunghezza media della parte di
+questa sovrastruttura compresa entro la lunghezza (L).
+
 11. Nave a ponte scoperto. Una nave a ponte scoperto è una nave senza sovrastruttura sul ponte di bordo libero.
 12. Stagno alle intemperie. Un dispositivo dicesi stagno alle intemperie quando in
 qualsiasi condizione di mare non lascia penetrare l’acqua.
@@ -984,15 +1017,15 @@ Linee utilizzate con la marca di bordo libero
 regole sono materializzate da strisce orizzontali lunghe 230 millimetri (9 pollici) e
 larghe 25 millimetri (i pollice) disposte perpendicolarmente ad una striscia verticale
 larga 25 millimetri (1 pollice), situata ad una distanza di 540 millimetri (21 pollici) a
-proravia del centro dell’anello. Salvo disposizioni contrarie, espressamente menzionate in seguito, esse sono tracciate a partire da questa striscia verticale verso prora
-(fig. 2).
-2. Le linee usate sono le seguenti:
-18
+proravia del centro dell’anello. Salvo disposizioni contrarie, espressamente menzio18
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 
+nate in seguito, esse sono tracciate a partire da questa striscia verticale verso prora
+(fig. 2).
+2. Le linee usate sono le seguenti:
 a.
 
 la linea di carico d’estate che è indicata dall’orlo superiore della striscia che
@@ -1059,37 +1092,40 @@ prora della striscia verticale. La differenza fra la linea di carico d’estate 
 acqua dolce e la linea di carico d’estate per trasporto di legname in coperta
 rappresenta l’aumento di pescaggio tollerato in acqua dolce sulle altre linee
 di carico dei trasporti di legname in coperta;
+19
 
+0.747.305.411
 f.
+
+20
+
+Navigazione
 
 la linea di carico tropicale in acqua dolce per trasporto di legname in coperta
 che è indicata dall’orlo superiore di una striscia marcata LTD tracciata dalla
 striscia verticale verso prora.
-19
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
 Fig. 1 Linea di ponte
 
 Fig. 2 Marca di bordo libero e linea utilizzata con questa marca
 
-Fig.??3 Marca di bordo libero per transporto di legname in coperta e linea
+Fig. 3 Marca di bordo libero per transporto di legname in coperta e linea
 utilizzata con questa marca
 
 Fig. 4 Marca di bordo libero
 per velieri e linea
 utilizzata con questa
 marca
-????Fi ??3 M
-di b d
 
-20
-
-Linee di carico – conv.
+21
 
 0.747.305.411
+
+Navigazione
 
 5. Quando le caratteristiche di una nave od il suo servizio oppure i limiti di navigazione rendono inapplicabili alcune di queste linee, queste linee possono essere
 omesse.
@@ -1100,8 +1136,9 @@ corrispondente a questo minimo bordo libero, deve essere marcata soltanto la lin
 di carico d’acqua dolce.
 7. Sui velieri, devono essere marcate soltanto la linea di carico d’acqua dolce e la
 marca d’inverno Nord Atlantico (fig. 4).
-8. Qualora la linea di carico d’inverno Nord Atlantico sia identica alla linea di carico
-d’inverno corrispondente alla stessa striscia verticale, questa linea di carico è marcata I.
+8. Qualora la linea di carico d’inverno Nord Atlantico sia identica alla linea di
+carico d’inverno corrispondente alla stessa striscia verticale, questa linea di carico è
+marcata I.
 9. Le linee di carico supplementari richieste da altre convenzioni in vigore o da altre
 regole nazionali possono essere tracciate perpendicolarmente alla striscia verticale
 specificata al paragrafo 1 di questa regola, verso poppa.
@@ -1129,13 +1166,14 @@ Verifica delle marche
 Il certificato internazionale di bordo libero, 1966, non sarà rilasciato alla nave prima
 che il funzionario o l’ispettore che agisce in applicazione delle disposizioni dell’articolo 13 di questa Convenzione abbia attestato che le marche sono state apposte
 correttamente e permanentemente sulle murate della nave.
-Raccolta delle leggi federali, 1969
 
-21
+22
+
+Linee di carico – Conv.
 
 0.747.305.411
 
-Navigazione
+Raccolta delle leggi federali, 1969
 
 Capitolo II:
 Condizioni per l’assegnazione del bordo libero
@@ -1155,9 +1193,9 @@ in mare deve ricevere delle informazioni sufficientemente precise, in una forma
 approvata, per permettergli di calcolare la stabilità della nave nelle diverse condizioni di esercizio; una copia di questi dati dovrà essere inviata all’Amministrazione.
 Regola 11
 
-Paratie situate alle estremità delle sovrastratture
+Paratie situate alle estremità delle sovrastrutture
 
-Le paratie situate alle estremità esposte delle sovrastratture chiuse debbono essere di
+Le paratie situate alle estremità esposte delle sovrastrutture chiuse debbono essere di
 una costruzione efficace ed essere giudicate soddisfacenti dall’Amministrazione.
 Regola 12
 
@@ -1182,16 +1220,17 @@ Posizione delle boccaporte, accessi e trombe di ventilazione
 Per l’applicazione di queste regole, le posizioni delle boccaporte, degli accessi e
 delle trombe di ventilazione, sono divise in due categorie come segue:
 Posizione della categoria 1:
+
+23
+
+0.747.305.411
+
+Navigazione
+
 Parti esposte del ponte di bordo libero e del ponte di mezzo cassero, e parti
 esposte dei ponti di sovrastrutture che si estendono a prora del ponte situato
 ad un quarto della lunghezza della nave a partire dalla perpendicolare avanti.
 Posizione della categoria 2:
-22
-
-Linee di carico – conv.
-
-0.747.305.411
-
 Parti esposte dei ponti delle sovrastrutture che si estendono addietro del
 ponte situato ad un quarto della lunghezza della nave a partire dalla perpendicolare avanti.
 Regola 14
@@ -1210,43 +1249,36 @@ Baccaporte chiuse da portelli mobili e rese stagne alle intemperie
 per mezzo di incerate e di dispositivi a stazze
 
 Mastre di boccaporta
-
 1. Le mastre delle boccaporte chiuse da portelli mobili e rese stagne alle intemperie
 per mezzo d’incerate e stazze debbono essere di robusta costruzione e la loro minima altezza dal ponte deve essere:
 600 millimetri (23½ pollici) per la posizione della categoria 1,
 450 millimetri (17½ pollici) per la posizione della categoria 2.
 Portelli di boccaporta
-
 2. Lo spessore di ogni superficie portante dei portelli di boccaporta deve essere
 almeno di 65 millimetri (2½ pollici).
-3. Per portelli di boccaporta in legno, lo spessore netto deve essere di almeno 60
-millimetri (23/8 pollici) per una campata che non superi 1,5 metri (4,9 piedi).
-4. I portelli di boccaporta in acciaio dolce sono calcolati per un carico convenzionale
-almeno uguale a 1,75 tonnellate per metro quadrato (358 libbre per piede quadrato)
-se le boccaporte sono situate in una posizione della categoria 1 e ad 1,30 tonnellate
-per metro quadrato (266 libbre per piede quadrato) se le boccaporte sono situate in
-una posizione della categoria 2. Il prodotto per 4.25 della tensione massima sotto il
-carico convenzionale non deve superare il carico di rottura del materiale. I portelli di
-boccaporta debbono essere costruiti in modo tale che l’incurvatura limite sotto questi
-carichi non sia superiore a 0,0028 volte la loro campata.
+3. Per portelli di boccaporta in legno, lo spessore netto deve essere di almeno
+60 millimetri (23/8 pollici) per una campata che non superi 1,5 metri (4,9 piedi).
+4. I portelli di boccaporta in acciaio dolce sono calcolati per un carico convenzionale almeno uguale a 1,75 tonnellate per metro quadrato (358 libbre per piede quadrato) se le boccaporte sono situate in una posizione della categoria 1 e ad 1,30 tonnellate per metro quadrato (266 libbre per piede quadrato) se le boccaporte sono situate
+in una posizione della categoria 2. Il prodotto per 4.25 della tensione massima sotto
+il carico convenzionale non deve superare il carico di rottura del materiale. I portelli
+di boccaporta debbono essere costruiti in modo tale che l’incurvatura limite sotto
+questi carichi non sia superiore a 0,0028 volte la loro campata.
 5. Il carico convenzionale dei portelli di boccaporta situati in una posizione della
 categoria 1 può essere ridotto al valore di 1 tonnellata per metro quadrato (205 libbre
 per piede quadrato) per le navi di 24 metri (79 piedi) di lunghezza, ma deve essere di
-1,75 tonnellate per metro quadrato (358 libbre per piede quadrato) per le navi di 100
-metri (328 piedi) di lunghezze. I carichi corrispondenti dei portelli di boccaporta
-situati nella posizione della categoria 2 saranno rispettivamente di 0,75 tonnellate
-per metro quadrato (154 libbre per piede quadrato) e di 1,30 tonnellate per metro
+24
 
-23
+Linee di carico – Conv.
 
 0.747.305.411
 
-Navigazione
-
+1,75 tonnellate per metro quadrato (358 libbre per piede quadrato) per le navi di
+100 metri (328 piedi) di lunghezze. I carichi corrispondenti dei portelli di boccaporta
+situati nella posizione della categoria 2 saranno rispettivamente di 0,75 tonnellate
+per metro quadrato (154 libbre per piede quadrato) e di 1,30 tonnellate per metro
 quadrato (266 libbre per piede quadrato). In tutti i casi i valori corrispondenti alle
 lunghezze intermediarie sono ottenuti per interpolazione.
 Bagli mobili
-
 6. Quando i bagli mobili destinati a sostenere i portelli di boccaporta sono in acciaio
 dolce, la resistenza è calcolata a partire da un carico convenzionale almeno uguale a
 1,75 tonnellate per metro quadrato (358 libbre per piede quadrato) per le boccaporte
@@ -1258,7 +1290,6 @@ essere costruiti in modo tale che l’incurvatura limite sotto questi carichi no
 superiore a 0,0022 volte la loro campata. Per le navi di lunghezza inferiore o uguale
 a 100 metri le disposizioni da applicare sono quelle del paragrafo 5 di questa regola.
 Portelli di boccaporta di tipo pontone
-
 7. Per i portelli di boccaporta di tipo pontone in acciaio dolce, utilizzati al posto dei
 bagli mobili e dei portelli, la resistenza è calcolata per carichi convenzionali indicati
 al paragrafo 4 di questa regola, il prodotto per 5 della tensione massima sotto il
@@ -1272,35 +1303,30 @@ dell’intervallo fra gli elementi di rinforzo e mai inferiore a 6 millimetri (0
 debbono essere equivalenti a quelle dei portelli di boccaporta in acciaio dolce e
 soddisfare alle prescrizioni dell’Amministrazione.
 Supporti o guide
-
 9. I supporti o guide previsti per i bagli mobili devono essere di costruzione robusta
 e permettere di assicurare la messa in posto e il fissaggio efficace dei bagli. Quando
 si utilizza dei bagli del tipo a rullo, l’installazione deve permettere che i bagli rimangano bene al loro posto quando la boccaporta è chiusa.
 Gaffe
-
 10. Le gaffe devono essere calibrate in modo da adattarsi alla inclinazione dei cunei.
 Devono avere un minimo di 65 millimetri di larghezza (2½ pollici) ed essere distanziati al massimo di 600 millimetri da asse ad asse (23½ pollici); le gaffe alle estremità di ciascuno dei lati non devono essere lontane dagli angoli delle boccaporte più di
 150 millimetri (6 pollici).
-Stazze e cunei
-
-11. Le stazze di boccaporta ed i cunei devono essere solidi ed in buono stato. I cunei
-devono essere di legno duro o di altro materiale equivalente; la loro obliquità non
-24
-
-Linee di carico – conv.
+25
 
 0.747.305.411
 
+Navigazione
+
+Stazze e cunei
+11. Le stazze di boccaporta ed i cunei devono essere solidi ed in buono stato. I cunei
+devono essere di legno duro o di altro materiale equivalente; la loro obliquità non
 deve superare 1/6; il loro spessore alla punta deve essere di almeno 13 millimetri
 (½ pollice).
 Incerate
-
 12. Si deve provvedere almeno due spessori di incerata in buono stato per ogni
 boccaporta situata nelle posizioni delle categorie 1 o 2. Le incerate devono essere
 perfettamente impermeabili e di soddisfacente robustezza, La tela deve essere di un
 peso e di una qualità almeno conforme alle norme approvate.
 Chiusura delle boccaporte
-
 13. Per tutte le boccaporte situate nelle posizioni delle categorie 1 o 2, si devono
 fornire delle barre di acciaio o di un sistema equivalente al fine di assicurare efficacemente ed indipendentemente ogni sezione trasversale dei portelli di boccaporta
 dopo la messa a posto delle incerate e delle stazze. I portelli di boccaporta lunghi più
@@ -1313,7 +1339,6 @@ di acciaio od altro materiale equivalente, sistemate con guarnizioni
 e dispositivi di bloccaggio
 
 Mastre di boccaporta
-
 1. L’altezza sopra il ponte delle mastre delle boccaporte situate secondo le posizioni
 fissate per le categorie 1 e 2, provviste di coperture stagne alle intemperie, di acciaio
 od altro materiale equivalente, sistemate con guarnizioni e dispositivi di bloccaggio,
@@ -1323,7 +1348,6 @@ sotto riserva che l’Amministrazione sia assicurata che la sicurezza della nave
 menomata in qualsiasi condizione di mare. Se delle mastre sono previste queste
 devono essere di costruzione robusta.
 Portelli stagni alle intemperie
-
 2. Quando i portelli stagni alle intemperie sono in acciaio dolce, la resistenza è
 calcolata per un carico convenzionale uguale ad almeno 1,75 tonnellate per metro
 quadrato (358 libbre per piede quadrato) per le boccaporte situate nelle posizioni
@@ -1334,22 +1358,22 @@ rottura del materiale. Devono essere disegnate in tale maniera che la freccia ma
 risultante da questi carichi non sia superiore a 0,0028 volte la loro portata. Lo spessore delle lamiere di acciaio dolce costituenti la parte superiore dei portelli di questo
 tipo non deve essere inferiore a 1 per cento dell’intervallo degli elementi di rinforzo,
 con un minimo di 6 millimetri (0,14 pollice). Per le navi di lunghezza inferiore o
-uguale a 100 metri (328 piedi) le disposizioni applicabili sono quelle della regola 15
-5).
 
-25
+26
+
+Linee di carico – Conv.
 
 0.747.305.411
 
-Navigazione
-
+uguale a 100 metri (328 piedi) le disposizioni applicabili sono quelle della regola
+15 5).
 3. La resistenza e la rigidità dei portelli costruiti con altro materiale deve essere la
 stessa che quella prevista per i portelli in acciaio dolce e soddisfare a tale scopo alle
 prescrizioni dell’Amministrazione.
 Mezzi impiegati per assicurare la tenuta stagna alle intemperie
-
-4. I mezzi impiegati per assicurare e mantenere lo stagno alle intempierie devono
-soddisfare alle esigenze dell’Amministrazione. Le disposizioni prese devono permettere di assicurare il mantenimento dello stagno per qualunque condizione di
+4. I mezzi impiegati per assicurare e mantenere lo stagno alle intemperie devono
+soddisfare alle esigenze dell’Amministrazione. Le disposizioni prese devono
+permettere di assicurare il mantenimento dello stagno per qualunque condizione di
 mare; per tanto delle prove saranno richieste alla visita iniziale e alle visite periodiche, alle ispezioni annuali o ad intervalli più vicini.
 Regola 17
 
@@ -1385,15 +1409,15 @@ una sovrastruttura chiusa, una tuga o un tambuccio di solidità e di stagno all�
 equivalenti. Ogni apertura di tale natura situata nella parte esposta di un ponte di
 sovrastruttura o sul tetto di una tuga situata sul ponte di bordo libero deve essere
 protetta da una tuga o tambuccio efficace se dà accesso ad un compartimento situato
-sotto il ponte di bordo libero o all’interno di una sovrastruttura chiusa. Le porte di
-queste tughe o tambucci devono essere conformi alle condizioni della regola 12 1.
 
-26
-
-Linee di carico – conv.
+27
 
 0.747.305.411
 
+Navigazione
+
+sotto il ponte di bordo libero o all’interno di una sovrastruttura chiusa. Le porte di
+queste tughe o tambucci devono essere conformi alle condizioni della regola 12 1.
 3. L’altezza dal ponte dei sogli delle porte dei tambucci situati nelle posizioni della
 categoria 1 deve essere di almeno 600 millimetri (23½ pollici) di almeno 380 millimetri (15 pollici) nelle posizioni della categoria 2.
 Regola 19
@@ -1406,10 +1430,9 @@ una tromba di ventilazione qualsiasi è superiore a 900 millimetri (35½ pollici
 quest’ultimo deve essere specialmente rinforzato.
 2. Le trombe di ventilazione traversanti delle sovrastrutture aperte devono avere sul
 ponte di bordo libero dei basamenti solidi in acciaio o altro materiale equivalente.
-3. Le trombe di ventilazione situate nelle posizioni della categoria 1, di cui basamenti si elevino ad una altezza superiore a 4,5 metri (14,8 piedi) al disopra del ponte e le
-trombe di ventilazione situate nelle posizioni della categoria 2, di cui basamenti si
-elevino ad un’altezza superiore a 2,3 metri (7,5 piedi) al disopra del ponte dovranno
-essere munite di dispositivi di chiusura solamente se l’Amministrazione l’esige
+3. Le trombe di ventilazione situate nelle posizioni della categoria 1, di cui basamenti si elevino ad una altezza superiore a 4,5 metri (14,8 piedi) al disopra del ponte
+e le trombe di ventilazione situate nelle posizioni della categoria 2, di cui basamenti
+si elevino ad un’altezza superiore a 2,3 metri (7,5 piedi) al disopra del ponte dovranno essere munite di dispositivi di chiusura solamente se l’Amministrazione l’esige
 espressamente.
 4. Salvo nel caso previsto al paragrafo 3 di questa regola, le aperture delle trombe di
 ventilazione devono essere munite di dispositivi di chiusura efficaci e stagni alle
@@ -1417,8 +1440,8 @@ intemperie. Per le navi di una lunghezza inferiore o uguale a 100 metri (328 pie
 questi dispositivi devono essere fissati in maniera permanente; negli altri casi per le
 navi di una lunghezza superiore, questi dispositivi devono essere convenientemente
 stivati presso le trombe di ventilazione alle quali sono destinati. Le trombe di ventilazione situate nelle posizioni della categoria 1 devono avere un basamento di almeno 900 millimetri (35½ pollici) d’altezza al disopra del ponte. Se sono situate nelle
-posizioni della categoria 2, i basamenti devono avere un’altezza di almeno 760
-millimetri (30 pollici).
+posizioni della categoria 2, i basamenti devono avere un’altezza di almeno
+760 millimetri (30 pollici).
 5. L’Amministrazione può esigere che nelle posizioni esposte della nave le altezze
 dei basamenti siano aumentate a suo gradimento.
 Regola 20
@@ -1434,14 +1457,15 @@ sul ponte delle sovrastrutture. Quando l’importanza di queste altezze rischier
 disturbare le manovre un’altezza ridotta può essere accettata se l’Amministrazione è
 assicurata che i dispositivi di chiusura e altri motivi giustifichino questa altezza
 ridotta.
-Dei mezzi di otturazione soddisfacenti e permanentemente attaccati devono essere
-previsti per la chiusura dei tubi di sfogo d’aria.
-27
+28
+
+Linee di carico – Conv.
 
 0.747.305.411
-Regola 21
 
-Navigazione
+Dei mezzi di otturazione soddisfacenti e permanentemente attaccati devono essere
+previsti per la chiusura dei tubi di sfogo d’aria.
+Regola 21
 
 Portelli di carico e altre simili aperture
 
@@ -1471,10 +1495,8 @@ automatiche di non ritorno senza sistema di chiusura diretta a condizione che la
 valvola la più prossima all’asse della nave sia sempre accessibile durante
 l’utilizzazione in previsione di una visita eventuale; quando questa distanza verticale
 è superiore a 0,02 L una sola valvola automatica di non ritorno senza sistema di
-chiusura diretta può essere prevista sotto riserva di approvazione
-dell’Amministrazione. Il sistema di manovra della valvola di non ritorno comandata
-direttamente deve essere facilmente accessibile e dotato di un indicatore di apertura
-e chiusura.
+chiusura diretta può essere prevista sotto riserva di approvazione dell’Amministrazione. Il sistema di manovra della valvola di non ritorno comandata direttamente deve essere facilmente accessibile e dotato di un indicatore di apertura e
+chiusura.
 2. Nei locali dell’apparato motore la cui sorveglianza è assicurata in servizio normale dall’equipaggio, le aspirazioni d’acqua e gli scarichi principali e ausiliari degli
 apparati motori possono essere manovrati localmente. Le manovre devono essere
 facilmente accessibili e munite di indicatore di apertura e chiusura.
@@ -1486,14 +1508,14 @@ murata. Salvo disposizioni contrarie del paragrafo 1, questa valvola può essere
 omessa se lo spessore dei tubi è sufficiente.
 4. Gli ombrinali delle sovrastrutture o delle tughe che non sono provvisti di porte
 rispondenti alle prescrizioni della regola 12 devono sfociare fuori bordo.
-5. Tutte le valvole e altri mezzi fissati allo scopo come prescritti da questa regola
-devono essere in acciaio, bronzo o altro materiale duttile approvato. La ghisa ordinaria o altro simile materiale non può essere accettata. Tutti i tubi facenti l’oggetto di
-28
-
-Linee di carico – conv.
+29
 
 0.747.305.411
 
+Navigazione
+
+5. Tutte le valvole e altri mezzi fissati allo scopo come prescritti da questa regola
+devono essere in acciaio, bronzo o altro materiale duttile approvato. La ghisa ordinaria o altro simile materiale non può essere accettata. Tutti i tubi facenti l’oggetto di
 questa regola devono essere in acciaio o tutt’altro materiale equivalente approvato
 dall’Amministrazione.
 Regola 23
@@ -1525,34 +1547,30 @@ deve essere uguale alla metà dell’area risultante da queste stesse formule.
 Quando la lunghezza dei parapetti dei pozzi l è inferiore o uguale a 20 metri
 A = 0,7 + 0,035 l metri quadrati
 quando l è superiore a 20 metri
-A = 0,07 l
-
-metri quadrati
-
+A = 0,07 l metri quadrati
 In queste formule non è necessario dare ad l un valore superiore a 0,7 L.
 Se il parapetto ha un’altezza media superiore a 1,2 metri l’area richesta deve essere
-aumentata di 0,004 metri quadrati per metro di lunghezza del pozzo per ogni differenza di altezza di 0,1 metro. Se il parapetto ha una altezza media inferiore a 0,9
-metri, l’area richiesta può essere diminuita in ragione di 0,004 metri quadrati per
-metro di lunghezza del pozzo per ogni differenza di altezza di 0,1 metro.
+aumentata di 0,004 metri quadrati per metro di lunghezza del pozzo per ogni differenza
+di altezza di 0,1 metro. Se il parapetto ha una altezza media inferiore a 0,9 metri, l’area
+richiesta può essere diminuita in ragione di 0,004 metri quadrati per metro di lunghezza del pozzo per ogni differenza di altezza di 0,1 metro..
 Quando la lunghezza del parapetto dei pozzi l è inferiore o uguale a 66 piedi
 A = 7,6 + 0,115 l piedi quadrati
 quando 1 è superiore a 66 piedi
-A = 0,23 l
-
-piedi quadrati
-
+A = 0,23 l piedi quadrati
 In queste formule, non è necessario dare ad l un valore superiore a 0,7 L.
-29
+
+30
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
-Se il parapetto continuo ha un’altezza media superiore a 3,9 piedi, l’area richiesta
-deve essere aumentata in ragione di 0,04 piedi quadrati per piede di lunghezza del
-pozzo per ogni differenza di altezza di 1 piede. Se il parapetto ha un’altezza media
-inferiore a 3 piedi l’area richiesta può essere diminuita di 0,04 piedi quadrati per
-piede di lunghezza per ogni differenza di altezza di 1 piede.
+Se il parapetto continuo ha un’altezza media superiore a 3,9 piedi, l’area richiesta deve
+essere aumentata in ragione di 0,04 piedi quadrati per piede di lunghezza del pozzo per
+ogni differenza di altezza di 1 piede. Se il parapetto ha un’altezza media inferiore a 3
+piedi l’area richiesta può essere diminuita di 0,04 piedi quadrati per piede di lunghezza
+per ogni differenza di altezza di 1 piede.
+
 2. Per le navi senza insellatura l’area calcolata sarà aumentata dei 50 per cento.
 Quando l’insellatura è inferiore alla normale, questa percentuale si ottiene per
 l’interpolazione.
@@ -1565,13 +1583,15 @@ per rapporto alla larghezza della nave
 Area delle aperture di scarico d’acqua
 per rapporto alla superficie totale dei parapetti
 
-40% o meno
-75% o più
+40 % o meno
+75 % o più
 
-20%
-10%
+20 %
+10 %.
 
-Per le larghezze intermediarie, l’area delle aperture di scarico si ottiene per interpolazione lineare.
+Per le larghezze intermediarie, l’area delle aperture di scarico si ottiene per interpolazione
+lineare.
+
 4. Nel caso di navi aventi una sovrastruttura aperta all’una delle estremità o alle due
 estremità delle sistemazioni adeguate e approvate dall’Amministrazione devono
 essere prese per evacuare l’acqua introdottasi all’interno di queste sovrastrutture.
@@ -1589,27 +1609,29 @@ Protezione dell’equipaggio
 
 1. La resistenza delle paratie delle tughe previste per alloggiare l’equipaggio deve
 corrispondere alle esigenze dell’Amministrazione.
-2. Delle battagliole o parapetti efficaci devono essere installati in tutte le parti esposte del ponte di bordo libero e dei ponti delle sovrastrutture. I parapetti o battagliole
-devono avere almeno un metro (39½ pollici) di altezza al disopra del ponte. Tuttavia, quando questa altezza rischierebbe di intralciare le manovre normali della nave
-l’Amministrazione può approvare un’altezza ridotta se si giudica che una protezione
-sufficiente sia così assicurata.
+2. Delle battagliole o parapetti efficaci devono essere installati in tutte le parti
+esposte del ponte di bordo libero e dei ponti delle sovrastrutture. I parapetti o battagliole devono avere almeno un metro (39½ pollici) di altezza al disopra del ponte.
+Tuttavia, quando questa altezza rischierebbe di intralciare le manovre normali della
+nave l’Amministrazione può approvare un’altezza ridotta se si giudica che una
+protezione sufficiente sia così assicurata.
 
-30
-
-Linee di carico – conv.
+31
 
 0.747.305.411
 
-3. L’altezza libera sotto la sbarra più bassa non deve essere superiore a 230 millimetri (9 pollici). L’intervallo in altezza tra le sbarre non deve essere superiore a 380
-millimetri (15 pollici). Per le navi a cinta raccordata le battagliole devono essere
+Navigazione
+
+3. L’altezza libera sotto la sbarra più bassa non deve essere superiore a 230 millimetri (9 pollici). L’intervallo in altezza tra le sbarre non deve essere superiore a
+380 millimetri (15 pollici). Per le navi a cinta raccordata le battagliole devono essere
 sistemate sulla parte orizzontale del ponte.
 4. Delle passerelle, passamani, passaggi sottoponte o altri dispositivi soddisfacenti
 devono essere sistemati per la protezione dell’equipaggio nel passaggio tra i locali di
 abitazione, gli accessi del locale apparato motore e tutt’altro locale utilizzato per
 l’impiego normale della nave.
-5. Il carico in coperta di qualsiasi nave deve essere stivato in tale maniera che tutte le
-aperture donanti accesso ai locali dell’equipaggio, al locale apparato motore e a
-tutt’altro locale utilizzato per l’impiego normale della nave possano essere convenientemente chiuse per impedire l’entrata d’acqua. Una protezione efficace dell’equipaggio sotto forma di passamani o ringhiere deve essere prevista sopra il
+5. Il carico in coperta di qualsiasi nave deve essere stivato in tale maniera che tutte
+le aperture donanti accesso ai locali dell’equipaggio, al locale apparato motore e a
+tutt’altro locale utilizzato per l’impiego normale della nave possano essere convenientemente chiuse per impedire l’entrata d’acqua. Una protezione efficace
+dell’equipaggio sotto forma di passamani o ringhiere deve essere prevista sopra il
 carico di coperta se non esiste un passaggio conveniente sul ponte della nave o al
 disotto.
 Regola 26
@@ -1617,7 +1639,6 @@ Regola 26
 Condizioni speciali di assegnazione per le navi del tipo «A»
 
 Cofani del locale apparato motore
-
 1. I cofani del locale apparato motore per le navi del tipo «A» come per definizione
 della regola 27 devono essere protetti da un cassero chiuso (poppiero o centrale) di
 un’altezza almeno uguale all’altezza normale, o da una tuga di uguale altezza e di
@@ -1629,7 +1650,6 @@ corridoio costruito solidamente come il cofano e separato dall’accesso al loca
 apparato motore da una seconda porta stagna alle intemperie in acciaio o tutt’altro
 materiale equivalente.
 Passerelle e accessi
-
 2. Una passerella permanente di costruzione efficace e di una resistenza sufficiente
 deve essere installata sulle navi di tipo «A» nel senso poppa-prua, al livello del
 ponte delle sovrastrutture, tra il cassero poppiero e quello centrale o una tuga se
@@ -1643,24 +1663,22 @@ impiego.
 momento l’accesso dal livello della passerella ai differenti locali dell’equipaggio e
 per recarsi da questi locali ai locali dell’apparato motore.
 
-31
+32
+
+Linee di carico – Conv.
 
 0.747.305.411
 
-Navigazione
-
 Boccaporte
-
 4. Le boccaporte esposte situate sul ponte di bordo libero e sul ponte del castello
 prodiero o al disopra dei cofani d’espansione delle navi del tipo «A» devono essere
 munite di portellini stagni alle intemperie in acciaio o altro materiale equivalente.
 Sistema di scarico d’acqua
-
 5. Le navi del tipo «A» munite di un parapetto continuo devono avere delle battagliole su almeno la metà della lunghezza della parte scoperta del ponte esposto o
 possedere un altro sistema efficace di scarico d’acqua. L’orlo superiore del cinto
 deve essere mantenuto il più basso possibile.
-6. Quando le sovrastrutture sono raccordate da cofani delle battagliole devono essere
-previste su tutta la lunghezza delle parti esposte del ponte di bordo libero.
+6. Quando le sovrastrutture sono raccordate da cofani delle battagliole devono
+essere previste su tutta la lunghezza delle parti esposte del ponte di bordo libero.
 
 Capitolo III.
 Bordo libero
@@ -1670,7 +1688,6 @@ Tipi di navi
 
 1. Per il calcolo del bordo libero, le navi sono ripartite in due tipi «A» e «B».
 Tipo «A»
-
 2. Una nave di tipo «A» è una nave concepita unicamente per il trasporto di carichi
 liquidi alla rinfusa e provvista di aperture d’accesso alle cisterne di carico di piccola
 dimensione, queste aperture sono munite di portelli di acciaio, o materiale equivalente, con guarnizioni stagne. Una tale nave possiede necessariamente le caratteristiche seguenti:
@@ -1693,15 +1710,15 @@ A titolo indicativo per le Amministrazioni, le condizioni seguenti possono esser
 considerate come soddisfacenti:
 a.
 
-32
-
 la linea di galleggiamento finale dopo l’allagamento è situata al disotto
 dell’orlo inferiore di qualsiasi apertura per mezzo della quale l’allagamento
 progressivo potrebbe aver luogo;
 
-Linee di carico – conv.
+33
 
 0.747.305.411
+
+Navigazione
 
 b.
 
@@ -1715,7 +1732,6 @@ l’altezza metacentrica dopo l’allagamento rimane positiva.
 4. Sarà assegnato ad una nave di tipo «A» un bordo libero di base che non sarà
 inferiore a quello dato nella tabella A della regola 28.
 Tipo «B»
-
 5. Tutte le navi che non soddisfano alle prescrizioni dei paragrafi 2 e 3 di questa
 regola, sono considerate come appartenenti al tipo «B».
 6. Le navi del tipo «B» che hanno le boccaporte situate nelle posizioni della categoria 1 munite di portelli conformi alle disposizioni della regola 15 7 o della regola 16
@@ -1768,11 +1784,11 @@ l’altezza del centro di gravità al disopra della linea di costruzione è calc
 prendendo per ipotesi un carico omogeneo delle stive ed una quantità dei liquidi e provviste consumabili uguale al 50 per cento della capacità massima.
 
 8. Per il calcolo del bordo libero delle navi del tipo «B» che soddisfano alle disposizioni del paragrafo 7 di questa regola la diminuzione del valore indicato nella tabella
-33
+34
+
+Linee di carico – Conv.
 
 0.747.305.411
-
-Navigazione
 
 B della regola 28 sarà inferiore al 60 per cento della differenza dei valori indicati
 nelle tabelle B e A per le navi di una lunghezza considerata.
@@ -1791,12 +1807,16 @@ della categoria 1 conformi alle disposizioni della regola 15, escluso il paragra
 di detta regola, riceveranno un bordo libero calcolato secondo i valori indicati
 dalla tabella di base B della regola 28 maggiorati dei valori figuranti nella tabella
 seguente:
+
+35
+
+0.747.305.411
+
+Navigazione
+
 Maggiorazione del bordo libero per rapporto al bordo libero di base per le navi
 del tipo «B» che hanno i portelli delle boccaporte non conformi alle disposizioni
 delle regole 15 7 o 16
-
-34
-
 Lunghezza
 nave
 (metri)
@@ -1821,8 +1841,7 @@ Maggiorazione
 del bordo libero
 (millimetri)
 
-108
-o meno
+108 o meno
 109
 110
 111
@@ -1842,6 +1861,17 @@ o meno
 143
 144
 145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
 
 50
 52
@@ -1863,6 +1893,17 @@ o meno
 196
 201
 206
+210
+215
+219
+224
+228
+232
+236
+240
+244
+247
+251
 
 117
 118
@@ -1884,6 +1925,17 @@ o meno
 165
 166
 167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
 
 73
 76
@@ -1905,6 +1957,17 @@ o meno
 278
 280
 283
+285
+287
+290
+292
+294
+297
+299
+301
+304
+306
+308
 
 126
 127
@@ -1926,6 +1989,17 @@ o meno
 187
 188
 189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
 
 108
 112
@@ -1947,95 +2021,6 @@ o meno
 329
 332
 334
-
-0.747.305.411
-
-Linee di carico – conv.
-
-Lunghezza
-nave
-(metri)
-
-Maggiorazione
-del bordo libero
-(millimetri)
-
-Lunghezza
-navi
-(metri)
-
-Maggiorazione
-del bordo libero
-(millimetri)
-
-Lunghezza
-navi
-(metri)
-
-Maggiorazione
-del bordo libero
-(millimetri)
-
-146
-147
-148
-149
-150
-151
-152
-153
-154
-155
-156
-
-210
-215
-219
-224
-228
-232
-236
-240
-244
-247
-251
-
-168
-169
-170
-171
-172
-173
-174
-175
-176
-177
-178
-
-285
-287
-290
-292
-294
-297
-299
-301
-304
-306
-308
-
-190
-191
-192
-193
-194
-195
-196
-197
-198
-199
-200
-
 336
 339
 341
@@ -2049,7 +2034,15 @@ del bordo libero
 358
 
 Per le lunghezze intermediarie, i bordi liberi si ottengono per interpolazione lineare.
-I bordi liberi delle navi di una lunghezza superiore a 200 metri saranno fissati dall’Amministrazione.
+I bordi liberi delle navi di una lunghezza superiore a 200 metri saranno fissati
+dall’Amministrazione.
+
+36
+
+0.747.305.411
+
+Linee di carico – Conv.
+
 Maggiorazione del bordo libero per rapporto al bordo libero di base per le navi
 del tipo «B» che hanno i portelli delle boccaporte non conformi alle disposizioni
 delle regole 15 7 o 16
@@ -2069,8 +2062,7 @@ Maggiorazione
 del bordo libero
 (pollici)
 
-350
-o meno
+350 o meno
 360
 370
 380
@@ -2141,11 +2133,6 @@ o meno
 Per le lunghezze intermediarie, i bordi liberi si ottengono per interpolazione lineare.
 I bordi liberi delle navi di una lunghezza superiore a 660 piedi saranno fissati
 dall’Amministrazione.
-35
-
-0.747.305.411
-
-Navigazione
 
 11. Il bordo libero di un allibbo, di una maona o di tutt’altro natante che non abbia
 mezzi di propulsione, deve essere conforme alle disposizioni di queste regole. Tuttavia, le regole 25, 26 2 e 3 e 39 non sono applicabili agli allibbi se questi non hanno
@@ -2157,11 +2144,14 @@ Regola 28
 Tabelle di bordo libero di base
 
 Navi del tipo «A»
-
 1. Il bordo libero di base per le navi del tipo «A« è determinato dalla tabella seguente:
+
+37
+
+0.747.305.411
 Tabella A
 
-36
+Navigazione
 
 Tabella di bordo libero per le navi del tipo «A»
 
@@ -2181,7 +2171,7 @@ Bordo libero
 
 Lunghezza
 nave
-(metri)
+(metri
 
 Bordo libero
 (millimetri)
@@ -2214,6 +2204,15 @@ Bordo libero
 49
 50
 51
+52
+53
+54
+55
+56
+57
+58
+59
+60
 
 200
 208
@@ -2243,6 +2242,15 @@ Bordo libero
 432
 443
 455
+467
+478
+490
+503
+516
+530
+544
+559
+573
 
 61
 62
@@ -2272,6 +2280,15 @@ Bordo libero
 86
 87
 88
+89
+90
+91
+92
+93
+94
+95
+96
+97
 
 587
 600
@@ -2301,6 +2318,15 @@ Bordo libero
 926
 940
 955
+969
+984
+999
+1014
+1029
+1044
+1059
+1074
+1089
 
 98
 99
@@ -2330,6 +2356,15 @@ Bordo libero
 123
 124
 125
+126
+127
+128
+129
+130
+131
+132
+133
+134
 
 1105
 1120
@@ -2341,7 +2376,7 @@ Bordo libero
 1212
 1228
 1244
-1276
+1260
 1276
 1293
 1309
@@ -2359,10 +2394,25 @@ Bordo libero
 1511
 1528
 1546
+1563
+1580
+1598
+1615
+1632
+1650
+1667
+1684
+1702
+
+38
 
 0.747.305.411
 
-Linee di carico – conv.
+Linee di carico – Conv.
+
+Tabella A
+
+(seguito)
 
 Lunghezza
 nave
@@ -2380,20 +2430,11 @@ Bordo libero
 
 Lunghezza
 nave
-(metri)
+(metri
 
 Bordo libero
 (millimetri)
 
-52
-53
-54
-55
-56
-57
-58
-59
-60
 135
 136
 137
@@ -2430,16 +2471,10 @@ Bordo libero
 168
 169
 170
+171
+172
+173
 
-467
-478
-490
-503
-516
-530
-544
-559
-573
 1719
 1736
 1753
@@ -2476,16 +2511,10 @@ Bordo libero
 2240
 2254
 2268
+2281
+2294
+2307
 
-89
-90
-91
-92
-93
-94
-95
-96
-97
 174
 175
 176
@@ -2522,16 +2551,10 @@ Bordo libero
 207
 208
 209
+210
+211
+212
 
-969
-984
-999
-1014
-1029
-1044
-1059
-1074
-1089
 2320
 2332
 2345
@@ -2568,16 +2591,10 @@ Bordo libero
 2678
 2687
 2696
+2705
+2714
+2723
 
-126
-127
-128
-129
-130
-131
-132
-133
-134
 213
 214
 215
@@ -2614,16 +2631,10 @@ Bordo libero
 246
 247
 248
+249
+250
+251
 
-1563
-1580
-1598
-1615
-1632
-1650
-1667
-1684
-1702
 2732
 2741
 2749
@@ -2660,20 +2671,18 @@ Bordo libero
 2986
 2993
 3000
-37
+3006
+3012
+3018
+
+39
 
 0.747.305.411
-
-38
+Tabella A
 
 Navigazione
 
-Lunghezza
-nave
-(metri)
-
-Bordo libero
-(millimetri)
+(seguito)
 
 Lunghezza
 nave
@@ -2689,9 +2698,13 @@ nave
 Bordo libero
 (millimetri)
 
-171
-172
-173
+Lunghezza
+nave
+(metri
+
+Bordo libero
+(millimetri)
+
 252
 253
 254
@@ -2732,9 +2745,6 @@ Bordo libero
 289
 290
 
-2281
-2294
-2307
 3024
 3030
 3036
@@ -2775,9 +2785,6 @@ Bordo libero
 3215
 3220
 
-210
-211
-212
 291
 292
 293
@@ -2818,9 +2825,6 @@ Bordo libero
 328
 329
 
-2705
-2714
-2723
 3224
 3228
 3233
@@ -2861,9 +2865,6 @@ Bordo libero
 3353
 3355
 
-249
-250
-251
 330
 331
 332
@@ -2901,9 +2902,6 @@ Bordo libero
 364
 365
 
-3006
-3012
-3018
 3358
 3361
 3363
@@ -2941,17 +2939,19 @@ Bordo libero
 3432
 3433
 
-0.747.305.411
-
-Linee di carico – conv.
-
-Per le navi di lunghezza intermedia il bordo libero si ottiene per interpolazione
-lineare.
+Per le navi di lunghezza intermedia il bordo libero si ottiene per interpolazione lineare.
 I bordi liberi delle navi di una lunghezza superiore a 365 metri saranno fissati
 dall’Amministrazione.
+
+40
+
+0.747.305.411
+
+Linee di carico – Conv.
+
 Tabella A
 
-Tabella di bordo libero per le navi del tipo «A«
+Tabella di bordo libero per le navi del tipo «A»
 
 Lunghezza
 nave
@@ -3007,9 +3007,6 @@ Bordo libero
 380
 390
 400
-1070
-1080
-1090
 
 8,0
 8,9
@@ -3044,9 +3041,6 @@ Bordo libero
 54,7
 56,8
 58,8
-131,7
-132,0
-132,3
 
 410
 420
@@ -3081,9 +3075,6 @@ Bordo libero
 710
 720
 730
-1120
-1130
-1140
 
 60,9
 62,9
@@ -3118,9 +3109,6 @@ Bordo libero
 108,7
 109,7
 110,7
-133,2
-133,5
-133,8
 
 740
 740
@@ -3155,9 +3143,6 @@ Bordo libero
 1040
 1050
 1060
-1170
-1180
-1190
 
 111,7
 112,6
@@ -3192,22 +3177,16 @@ Bordo libero
 130,7
 131,0
 131,4
-134,5
-134,7
-135,0
 
-39
+41
 
 0.747.305.411
 
 Navigazione
 
-Lunghezza
-nave
-(piedi)
+Tabella A
 
-Bordo libero
-(pollici)
+(seguito)
 
 Lunghezza
 nave
@@ -3223,31 +3202,54 @@ nave
 Bordo libero
 (pollici)
 
+Lunghezza
+nave
+(piedi)
+
+Bordo libero
+(pollici)
+
+1070
+1080
+1090
 1100
 1110
 
+131,7
+132,0
+132,3
 132,6
 132,9
 
+1120
+1130
+1140
 1150
 1160
 
+133,2
+133,5
+133,8
 134,0
 134,3
 
+1170
+1180
+1190
 1200
 
+134,5
+134,7
+135,0
 135,2
 
 Per le lunghezze intermediarie i bordi liberi si ottengono per interpolazione lineare.
 I bordi liberi delle navi di una lunghezza superiore a 1200 piedi saranno fissati
 dall’Amministrazione.
-Navi del tipo «B»
 
+Navi del tipo «B»
 2. Il bordo libero di base per le navi del tipo «B» è determinato dalla tabella seguente:
 Tabella B
-
-40
 
 Tabella di bordo libero per le navi del tipo «B»
 
@@ -3288,18 +3290,6 @@ Bordo libero
 37
 38
 39
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
 
 200
 208
@@ -3317,18 +3307,6 @@ Bordo libero
 308
 316
 325
-754
-769
-784
-800
-816
-833
-850
-868
-887
-905
-923
-942
 
 40
 41
@@ -3346,18 +3324,6 @@ Bordo libero
 53
 54
 55
-111
-112
-113
-114
-115
-116
-117
-118
-119
-120
-121
-122
 
 334
 344
@@ -3375,18 +3341,6 @@ Bordo libero
 478
 490
 503
-1500
-1521
-1543
-1565
-1587
-1609
-1630
-1651
-1671
-1690
-1709
-1729
 
 56
 57
@@ -3404,18 +3358,6 @@ Bordo libero
 69
 70
 71
-150
-151
-152
-153
-154
-155
-156
-157
-158
-159
-160
-161
 
 516
 530
@@ -3433,22 +3375,16 @@ Bordo libero
 705
 721
 738
-2315
-2334
-2354
-2375
-2396
-2418
-2440
-2460
-2480
-2500
-2520
-2540
+
+42
 
 0.747.305.411
 
-Linee di carico – conv.
+Linee di carico – Conv.
+
+Tabella B
+
+(seguito)
 
 Lunghezza
 nave
@@ -3471,6 +3407,18 @@ nave
 Bordo libero
 (millimetri)
 
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
 84
 85
 86
@@ -3498,25 +3446,19 @@ Bordo libero
 108
 109
 110
-189
-190
-191
-192
-193
-194
-195
-196
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
 
+754
+769
+784
+800
+816
+833
+850
+868
+887
+905
+923
+942
 960
 978
 996
@@ -3544,25 +3486,19 @@ Bordo libero
 1440
 1459
 1479
-3080
-3098
-3116
-3134
-3151
-3167
-3185
-3202
-3219
-3235
-3249
-3264
-3280
-3296
-3313
-3330
-3347
-3363
 
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
 123
 124
 125
@@ -3590,25 +3526,19 @@ Bordo libero
 147
 148
 149
-228
-229
-230
-231
-232
-233
-234
-235
-236
-237
-238
-239
-240
-241
-242
-243
-244
-245
 
+1500
+1521
+1543
+1565
+1587
+1609
+1630
+1651
+1671
+1690
+1709
+1729
 1750
 1771
 1793
@@ -3636,25 +3566,19 @@ Bordo libero
 2250
 2271
 2293
-3705
-3720
-3735
-3750
-3765
-3780
-3795
-3808
-3821
-3835
-3849
-3864
-3880
-3893
-3906
-3920
-3934
-3949
 
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
 162
 163
 164
@@ -3682,25 +3606,19 @@ Bordo libero
 186
 187
 188
-267
-268
-269
-270
-271
-272
-273
-274
-275
-276
-277
-278
-279
-280
-281
-282
-283
-284
 
+2315
+2334
+2354
+2375
+2396
+2418
+2440
+2460
+2480
+2500
+2520
+2540
 2560
 2580
 2600
@@ -3728,36 +3646,15 @@ Bordo libero
 3025
 3044
 3062
-4240
-4252
-4264
-4276
-4289
-4302
-4315
-4327
-4339
-4350
-4362
-4373
-4385
-4397
-4408
-4420
-4432
-4443
-41
+
+43
 
 0.747.305.411
+Tabella B
 
 Navigazione
 
-Lunghezza
-nave
-(metri)
-
-Bordo libero
-(millimetri)
+(seguito)
 
 Lunghezza
 nave
@@ -3773,6 +3670,31 @@ nave
 Bordo libero
 (millimetri)
 
+Lunghezza
+nave
+(metri)
+
+Bordo libero
+(millimetri)
+
+189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
 207
 208
 209
@@ -3794,27 +3716,25 @@ Bordo libero
 225
 226
 227
-306
-307
-308
-309
-310
-311
-312
-313
-314
-315
-316
-317
-318
-319
-320
-321
-322
-323
-324
-325
 
+3080
+3098
+3116
+3134
+3151
+3167
+3185
+3202
+3219
+3235
+3249
+3264
+3280
+3296
+3313
+3330
+3347
+3363
 3380
 3397
 3413
@@ -3836,27 +3756,25 @@ Bordo libero
 3660
 3675
 3690
-4605
-4704
-4714
-4725
-4736
-4748
-4757
-4768
-4779
-4790
-4801
-4812
-4823
-4834
-4844
-4855
-4866
-4878
-4890
-4899
 
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+243
+244
+245
 246
 247
 248
@@ -3878,27 +3796,25 @@ Bordo libero
 264
 265
 266
-326
-327
-328
-329
-330
-331
-332
-333
-334
-335
-336
-337
-338
-339
-340
-341
-342
-343
-344
-345
 
+3705
+3720
+3735
+3750
+3765
+3780
+3795
+3808
+3821
+3835
+3849
+3864
+3880
+3893
+3906
+3920
+3934
+3949
 3965
 3978
 3992
@@ -3920,27 +3836,25 @@ Bordo libero
 4201
 4214
 4227
-4909
-4920
-4931
-4943
-4955
-4965
-4975
-4985
-4995
-5005
-5015
-5025
-5035
-5045
-5055
-5065
-5075
-5086
-5097
-5108
 
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+281
+282
+283
+284
 285
 386
 287
@@ -3962,6 +3876,162 @@ Bordo libero
 303
 304
 305
+
+4240
+4252
+4264
+4276
+4289
+4302
+4315
+4327
+4339
+4350
+4362
+4373
+4385
+4397
+4408
+4420
+4432
+4443
+4455
+4467
+4478
+4490
+4502
+4513
+4525
+4537
+4548
+4560
+4572
+4583
+4595
+4607
+4618
+4630
+4642
+4654
+4665
+4676
+4686
+
+44
+
+0.747.305.411
+
+Linee di carico – Conv.
+
+Tabella B
+
+(seguito)
+
+Lunghezza
+nave
+(metri)
+
+Bordo libero
+(millimetri)
+
+Lunghezza
+nave
+(metri)
+
+Bordo libero
+(millimetri)
+
+Lunghezza
+nave
+(metri)
+
+Bordo libero
+(millimetri)
+
+306
+307
+308
+309
+310
+311
+312
+313
+314
+315
+316
+317
+318
+319
+320
+321
+322
+323
+324
+325
+
+4605
+4704
+4714
+4725
+4736
+4748
+4757
+4768
+4779
+4790
+4801
+4812
+4823
+4834
+4844
+4855
+4866
+4878
+4890
+4899
+
+326
+327
+328
+329
+330
+331
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+344
+345
+
+4909
+4920
+4931
+4943
+4955
+4965
+4975
+4985
+4995
+5005
+5015
+5025
+5035
+5045
+5055
+5065
+5075
+5086
+5097
+5108
+
 346
 347
 348
@@ -3983,27 +4053,6 @@ Bordo libero
 364
 365
 
-4455
-4437
-4478
-4490
-4502
-4513
-4525
-4537
-4548
-4560
-4572
-4583
-4595
-4607
-4618
-4630
-4642
-4654
-4665
-4676
-4686
 5119
 5130
 5140
@@ -4026,18 +4075,17 @@ Bordo libero
 5303
 
 Per le lunghezze intermediarie i bordi liberi si ottengono per interpolazione lineare.
-
-42
-
-0.747.305.411
-
-Linee di carico – conv.
-
 I bordi liberi delle navi di una lunghezza superiore a 365 metri saranno fissati
 dall’Amministrazione.
+
+45
+
+0.747.305.411
 Tabella B
 
-Tabella di bordo libero per le navi del tipo «B«
+Navigazione
+
+Tabella di bordo libero per le navi del tipo «B»
 
 Lunghezza
 nave
@@ -4293,38 +4341,41 @@ Bordo libero
 209,3
 
 Per le lunghezze intermediarie, i bordi liberi si ottengono per interpolazione lineare.
-43
-
-0.747.305.411
-
-Navigazione
-
 I bordi liberi delle navi di una lunghezza superiore a 1200 piedi saranno fissati
 dall’Amministrazione.
+
+46
+
+Linee di carico – Conv.
+
 Regola 29
+
+0.747.305.411
 
 Correzioni del bordo libero delle navi di lunghezza inferiore o uguale a 100 metri (328 piedi)
 
 Il bordo libero tabulare di una nave di tipo B di lunghezza L compresa fra 24 metri
 (79 piedi) e 100 metri (328 piedi e la di cui lunghezza effettiva (E) delle sovrastrutture è inferiore o uguale al 35 per cento della lunghezza della nave deve essere
 aumentato della seguente misura:
+
 E
 
-7,5 (100 − L)  0,35 −  millimetri
-
+7,5(100 − L) 0,35 − millimetri
 L
+
 dove
 L = lunghezza della nave in metri;
-E = lunghezza effetiva delle sovrastrutture in metri, come definita alla regola 35;
+E = lunghezza effettiva delle sovrastrutture in metri, come definita alla regola 35;
 oppure
+
 E
 
-0,09 (328 − L)  0,35 −  pollici
-
+0,09(328 − L) 0,35 − pollici
 L
+
 dove
 L = lunghezza della nave in piedi;
-E = lunghezza effetiva delle sovrastrutture in piedi, come definita alla regola 35.
+E = lunghezza effettiva delle sovrastrutture in piedi, come definita alla regola 35.
 Regola 30
 
 Correzione per il coefficiente di finezza
@@ -4332,38 +4383,44 @@ Correzione per il coefficiente di finezza
 Quando il coefficiente di finezza (Cb) è superiore a 0,68 il bordo libero di base
 definito alla regola 28 corretto se occorre conformemente alle regole 27 8, 27 10 e
 29 deve essere moltiplicato per il fattore
-C b + 0,68
+
+Cb + 0,68
 1,36
-Correzione dell’altezza
-L
-L
-
-, il bordo libero è aumentato del valore  D −  R
-1. Quando D è superiore a
-
-15
-15
-L
-millimetri, dove R =
-per le lunghezze inferiori a 120 metri, e 250 per le lun0,48
-L
-
-ghezze uguali o superiori a 120 metri, oppure del seguente valore:  D −  R
-
-15
 Regola 31
 
-44
+Correzione dell’altezza
+
+L
+, il bordo libero è aumentato del valore
+15
+L
+L
+
+per le lunghezze inferiori a 120 metri,
+ D −  R millimetri, dove R =
+15 
+0,48
+
+
+1. Quando D è superiore a
+
+e 250 per le lunghezze uguali o superiori a 120 metri, oppure del seguente valore:
+
+L
+L
+
+per le lunghezze inferiori a 393,6 piedi
+ D −  R pollici, dove R =
+15 
+131,2
+
+ed a 3 per le lunghezze uguali o superiori a 393,6 piedi.
+
+47
 
 0.747.305.411
 
-Linee di carico – conv.
-
-L
-per le lunghezze inferiori a 393,6 piedi ed a 3 per le lun131,2
-ghezze uguali o superiori a 393,6 piedi.
-
-pollici, dove R =
+Navigazione
 
 2. Quando D è inferiore a
 
@@ -4371,10 +4428,13 @@ L
 , non è prevista alcuna riduzione, eccetto per le navi
 15
 
-con sovrastrutture chiuse che coprono almeno una lunghezza uguale a 0,6 L a mezzo-nave, oppure con cofani che si estendono senza interruzione da prua a poppa nel
-qual caso la riduzione del bordo libero è determinata secondo la proporzione al
+con sovrastrutture chiuse che coprono almeno una lunghezza uguale a 0,6 L a
+mezzo-nave, oppure con cofani che si estendono senza interruzione da prua a poppa
+nel qual caso la riduzione del bordo libero è determinata secondo la proporzione al
 paragrafo 1 di questa regola.
-3. Quando l’altezza di una sovrastruttura o di un cofano è inferiore all’altezza normale come definita alla regola 33, la riduzione del bordo libero deve essere proporzionale al rapporto tra l’altezza reale e l’altezza normale.
+3. Quando l’altezza di una sovrastruttura o di un cofano è inferiore all’altezza
+normale come definita alla regola 33, la riduzione del bordo libero deve essere
+proporzionale al rapporto tra l’altezza reale e l’altezza normale.
 Regola 32
 
 Correzione per la posizione della linea del ponte
@@ -4398,7 +4458,7 @@ Tutte le altre sovrastrutture
 125 o più
 
 0,90
-0,20
+1,20
 1,80
 
 1,80
@@ -4412,7 +4472,7 @@ Cassero
 Tutte le altre sovrastrutture
 
 98,5 o meno
-256
+246
 410 o più
 
 3,0
@@ -4425,7 +4485,9 @@ Tutte le altre sovrastrutture
 
 Altezza normale (in piedi)
 
-Per le lunghezze intermedie della nave, le altezze normali si ottengono per interpolazione lineare.
+Per le lunghezze intermedie della nave, le altezze normali si ottengono per interpolazione
+lineare.
+
 Regola 34
 
 Lunghezza delle sovrastrutture
@@ -4433,14 +4495,14 @@ Lunghezza delle sovrastrutture
 1. Salvo le disposizioni previste al paragrafo 2 di questa regola, la lunghezza di una
 sovrastruttura (S) è la lunghezza media della parte della sovrastruttura che si estende
 entro la lunghezza (L).
-45
+2. Quando la paratia d’estremità di una sovrastruttura chiusa presenta una curvatura
+convessa regolare a partire dalle murate di questa sovrastruttura, si può considerare
+48
+
+Linee di carico – Conv.
 
 0.747.305.411
 
-Navigazione
-
-2. Quando la paratia d’estremità di una sovrastruttura chiusa presenta una curvatura
-convessa regolare a partire dalle murate di questa sovrastruttura, si può considerare
 che questa sovrastruttura si estenda in lunghezza fino ad una paratia piana equivalente, situata ad una distanza uguale ai due terzi della freccia verso prora o verso poppa
 dalla parte curva della paratia.
 La freccia massima che può essere presa in considerazione è uguale alla metà della
@@ -4469,17 +4531,13 @@ essere effettuata alcuna maggiorazione della lunghezza effettiva.
 integra è uguale alla lunghezza reale fino ad un massimo di 0,6 L. Se la paratia
 terminale non è integra il ponte di mezzo cassero è considerato come un cassero di
 poppa di altezza ridotta.
-5. Le sovrastrutture non chiuse sono considerate come aventi una lunghezza effettiva
-nulla.
+5. Le sovrastrutture non chiuse sono considerate come aventi una lunghezza effettiva nulla.
 Regola 36
 
 Cofani
 
 1. Un cofano od ogni altra costruzione similare che non si estenda fino alle murate
 della nave è considerato come efficace purché le seguenti condizioni siano rispettate:
-
-46
-
 a.
 
 il cofano è solido almeno quanto una sovrastruttura;
@@ -4492,9 +4550,11 @@ una passerella soddisfacente e di sufficiente rigidità. Tuttavia delle piccole
 aperture di accesso munite di chiusure stagne alle intemperie possono essere
 autorizzate sul ponte di bordo libero:
 
+49
+
 0.747.305.411
 
-Linee di carico – conv.
+Navigazione
 
 c.
 
@@ -4509,7 +4569,9 @@ ogni altro mezzo equivalente;
 
 e.
 
-delle ringhiere sono situate sulle parti esposte del ponte di bordo libero in corrispondenza del cofano su almeno la metà della lunghezza di queste parti esposte;
+delle ringhiere sono situate sulle parti esposte del ponte di bordo libero in
+corrispondenza del cofano su almeno la metà della lunghezza di queste parti
+esposte;
 
 f.
 
@@ -4544,11 +4606,17 @@ di 860 millimetri per una nave di 85 metri di lunghezza e di 1070 millimetri per
 nave di 122 metri di lunghezza ed oltre (14 pollici per 72 piedi, 34 pollici per 279
 piedi e 42 pollici per 400 piedi ed oltre); per lunghezze intermedie, le correzioni si
 ottengono con interpolazione lineare.
-2. Quando la lunghezza effettiva totale delle sovrastrutture e cofani è inferiore a L, la
-riduzione corrisponde alla percentuale indicata in una delle due seguenti tabelle;
+2. Quando la lunghezza effettiva totale delle sovrastrutture e cofani è inferiore a L,
+la riduzione corrisponde alla percentuale indicata in una delle due seguenti tabelle;
+
+50
+
+0.747.305.411
+
+Linee di carico – Conv.
+
 Percentuale di riduzione per le navi di tipo «A»
 Lunghezza totale effettiva delle sovrastrutture e dei cofani
-0
 
 Percentuale di riduzione
 per tutti i tipi
@@ -4557,6 +4625,8 @@ di sovrastrutture
 0
 
 0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
+
+0
 
 7
 
@@ -4574,27 +4644,30 @@ di sovrastrutture
 
 75,3 87,7 100
 
-47
+Per le lunghezze intermedie di sovrastrutture le percentuali si ottengono con interpolazione
+lineare.
 
-0.747.305.411
-
-Navigazione
-
-Per le lunghezze intermedie di sovrastrutture le percentuali si ottengono con interpolazione lineare.
 Percentuali di riduzione per le navi di tipo «B»
 Linea
 
-Lunghezza totale effettiva delle sovrastrutture e dei cofani
-0
-
-0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
-
 I
+
+Lunghezza totale effettiva delle sovrastrutture e dei cofani
 
 Navi con castello
 di prora e senza
 cassero centrale
 staccato
+Navi con castello
+di prora e con
+cassero centrale
+staccato
+
+II
+
+0
+
+0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
 
 0
 
@@ -4604,32 +4677,21 @@ staccato
 
 15
 
-23,5
-
-32
+23,5 32
 
 46
 
 63
 
 75,3 87,7 100
-
-II
-
-Navi con castello
-di prora e con
-cassero centrale
-staccato
 
 0
 
-6,3 12,7
+6,3
 
-19
+12,7 19
 
-27,5
-
-36
+27,5 36
 
 46
 
@@ -4637,29 +4699,43 @@ staccato
 
 75,3 87,7 100
 
-Per le lunghezze intermedie delle sovrastrutture le percentuali si ottengono con
-interpolazione lineare.
+Per le lunghezze intermedie delle sovrastrutture le percentuali si ottengono con interpolazione
+lineare.
+
 3. Per le navi di tipo «B»
-a. quando la lunghezza effettiva di un cassero centrale è inferiore a 0,2 L, le percentuali sono ottenute fra le linee I e II.
-b. Quando la lunghezza effettiva di un castello è superiore a 0,4 L, le percentuali si
-ottengono dalla linea II.
-c. Quando la lunghezza effettiva di un castello è inferiore a 0,07 L, le percentuali
-suddette sono diminuite del valore seguente:
+a.
+
+quando la lunghezza effettiva di un cassero centrale è inferiore a 0,2 L, le
+percentuali sono ottenute fra le linee I e II.
+
+b.
+
+Quando la lunghezza effettiva di un castello è superiore a 0,4 L, le percentuali si ottengono dalla linea II.
+
+c.
+
+Quando la lunghezza effettiva di un castello è inferiore a 0,07 L, le percentuali suddette sono diminuite del valore seguente:
+
 5×
 
 (0,07 L - f)
 0,07 L
 
 dove f è la lunghezza effettiva del castello di prora.
+
+51
+
+0.747.305.411
 Regola 38
+
+Navigazione
 
 Insellatura
 
 Osservazioni generali
-
-1. L’insellatura si misura a partire dalla linea delle rette a murata fino ad una linea di
-riferimento tracciata parallelamente al galleggiamento previsto passante per il punto
-di intersezione della perpendicolare al mezzo con la linea di insellatura.
+1. L’insellatura si misura a partire dalla linea delle rette a murata fino ad una linea
+di riferimento tracciata parallelamente al galleggiamento previsto passante per il
+punto di intersezione della perpendicolare al mezzo con la linea di insellatura.
 2. Sulle navi costruite per navigare con chiglia inclinata, l’insellatura può essere
 misurata in rapporto ad una linea di riferimento parallela al galleggiamento a carico
 previsto.
@@ -4667,29 +4743,26 @@ previsto.
 misura al ponte di bordo libero.
 4. Sulle navi con opere-morte di forme non usuali che hanno una pendenza o uno
 scalino, l’insellatura sarà valutata in relazione all’altezza equivalente al mezzo-nave.
-
-48
-
-0.747.305.411
-
-Linee di carico – conv.
-
 5. Sulle navi aventi una sovrastruttura di altezza normale che si estende su tutta la
 lunghezza del ponte di bordo libero, l’insellatura è misurata al ponte della sovrastruttura. Se l’altezza è inferiore all’altezza normale, la minima differenza (Z) fra
 l’altezza reale e l’altezza normale è aggiunta a ciascuna delle ordinate estreme. Nello
 stesso modo, le ordinate intermedie situate a L/6 e L/3 di ogni perpendicolare sono
 aumentate rispettivamente di 0,444 Z e di 0,111 Z.
-6. Quando il ponte superiore di una sovrastruttura chiusa ha almeno la stessa insellatura della parte esposta del ponte di bordo libero, non è tenuto conto della insellatura
-della parte coperta del ponte di bordo libero.
+6. Quando il ponte superiore di una sovrastruttura chiusa ha almeno la stessa insellatura della parte esposta del ponte di bordo libero, non è tenuto conto della insellatura della parte coperta del ponte di bordo libero.
 7. Quando un cassero di poppa o un castello di prora chiusi hanno un’altezza normale ed una insellatura maggiore di quella del ponte di bordo libero o quando la loro
 altezza è superiore all’altezza normale, l’insellatura del ponte di bordo libero è
 aumentata nel modo indicato al paragrafo 12 di questa regola.
 Profilo di insellatura normale
-
 8. Le ordinate del profilo di insellatura normale sono date dalla seguente tabella.
 Profilo di insellatura normale
-
 (L in metri)
+
+Meta
+poppiera
+
+Meta
+prodiera
+
 Posizione
 
 Ordinate (in millimetri)
@@ -4697,14 +4770,13 @@ Ordinate (in millimetri)
 Coefficienti
 
 Perpendicolare addietro
-6 L dalla pp. addietro
-1/ L dalla pp. addietro
-3
+1/6 L dalla pp. addietro
+1/3 L dalla pp. addietro
 mezzo-nave
 
-25 (L/3+10)
-11,1 (L/3+10)
-2,8 (L/3+10)
+25 (L/3 + 10)
+11,1 (L/3 + 10)
+2,8 (L/3 + 10)
 0
 
 1
@@ -4713,34 +4785,29 @@ mezzo-nave
 1
 
 Mezzo-nave
-3 L dalla pp. avanti
-1/ L dalla pp. avanti
-6
-Perpendicolare avanti
 
 0
+5,6 (L/3 + 10)
+22,2 (L/3 + 10)
+50 (L/3 + 10)
 
 1
 3
 3
 1
 
-Meta
-poppiera
+1/3 L dalla pp. avanti
+1/6 L dalla pp. avanti
 
-1/
+Perpendicolare avanti
 
-Meta
-prodiera
+52
 
-1/
+0.747.305.411
 
-5,6 (L/3+10)
-22,2 (L/3+10)
-50 (L/3+10)
+Linee di carico – Conv.
 
 Misura delle variazioni in rapporto al profilo di insellatura normale
-
 9. Quando il profilo di insellatura differisce dal normale, le quattro ordinate di
 ciascun profilo della metà avanti e addietro si moltiplicano per i corrispondenti
 coefficienti dati nell’ultima colonna della tabella del paragrafo 8. La differenza tra la
@@ -4748,64 +4815,54 @@ somma dei prodotti così ottenuti e dei corrispondenti prodotti dei valori norma
 divisa per 8, determinano la insufficienza o l’eccesso di insellatura delle metà avanti
 e addietro. La media aritmetica dei valori così ottenuti determina l’insufficienza o
 l’eccesso di insellatura del ponte.
-
-49
-
-0.747.305.411
-
-Navigazione
-
 Profilo di insellatura normale
-
 (L in piedi)
+
+Meta
+poppiera
+
+Meta
+prodiera
+
 Posizione
 
 Ordinate (in pollici)
 
 Coefficienti
 
-Meta
-poppiera
-
 Perpendicolare addietro
-1/ L dalla pp. addietro
-6
-1/ L dalla pp. addietro
-3
+1/6 L dalla pp. addietro
+1/3 L dalla pp. addietro
 mezzo-nave
 
 0,1 L
-+10
-0,0444 L +4,44
-0,0111 L +1,11
++ 10
+0,0444 L + 4,44
+0,0111 L + 1,11
 0
 
 1
 3
 3
 1
-
-Meta
-prodiera
 
 Mezzo-nave
-3 L dalla pp. avanti
-1/ L dalla pp. avanti
-6
-perpendicolare avanti
 
 0
-0,0222 L +2,22
-0,0888 L +8,88
+0,0222 L + 2,22
+0,0888 L + 8,88
 0,2 L
-+20
++ 20
 
 1
 3
 3
 1
 
-1/
+1/3 L dalla pp. avanti
+1/6 L dalla pp. avanti
+
+perpendicolare avanti
 
 10. Qualora esista eccesso di insellatura nella metà poppiera ed insufficienza di
 insellatura nella metà prodiera, non è accordata alcuna riduzione di bordo libero per
@@ -4818,38 +4875,42 @@ compresa tra il 50 ed il 75 per cento del valore normale, possono essere ammesse
 delle correzioni intermedie per l’eccesso di insellatura prodiera.
 12. Quando un supplemento di insellatura è accordato per un cassero di poppa o per
 un castello di prora, sarà usata la seguente formula:
-s=
+1 L'
+
+s= y
+
+3 L
+
+dove :
+
 s
+
+= supplemento di insellatura da dedurre dall’insufficienza o da
+aggiungere all’eccesso di insellatura,
+
 y
 
-1 L'
-y dove:
-3 L
-= supplemento di insellatura da dedurre dall’insuficienza o da aggiungere
-all’eccesso di insellatura,
-= differenza fra l’altezza reale e l’altezza normale della sovrastruttura all’estremità della linea di insellatura,
+= differenza fra l’altezza reale e l’altezza normale della sovrastruttura
+all’estre-mità della linea di insellatura,
 
-L’ = lunghezza media della parte chiusa del cassero di poppa o del castello di
-prora, fino alla massima lunghezza di 0,5 L,
-L
+53
 
-= lunghezza della nave definita alla regola 3 (1) di questo Allegato.
+0.747.305.411
 
+Navigazione
+
+L’ = lunghezza media della parte chiusa del cassero di poppa o del castello
+di prora, fino alla massima lunghezza di 0,5 L,
+L = lunghezza della nave definita alla regola 3 (1) di questo Allegato.
 Dalla suddetta formula si ricava una curva avente la forma di una parabola tangente
 alla curva di insellatura effettiva del ponte di bordo libero ed intersecante l’ordinata
 estrema in un punto situato al di sotto del ponte di sovrastruttura, ad una distanza da
 questo ponte uguale all’altezza normale di una sovrastruttura. Il ponte di sovrastruttura non dovrà essere minore dell’altezza normale sopra questa curva in nessun
 punto. Questa curva deve essere usata per determinare la linea di insellatura della
 metà prodiera e poppiera della nave.
-50
-
-Linee di carico – conv.
-
-0.747.305.411
-
 Correzione delle variazioni del profilo normale di insellatura
-
 13. La correzione per la insellatura è uguale all’insufficienza od all’eccesso di insellatura (vedi paragrafi da 9 a 11 di questa regola), moltiplicata per il fattore
+
 0,75 −
 
 S
@@ -4857,10 +4918,8 @@ S
 
 dove S è la lunghezza totale delle sovrastrutture chiuse.
 Aumento per insufficienza di insellatura
-
 14. Quando l’insellatura è minore della insellatura normale, la correzione per insufficienza di insellatura (vedi paragrafo 13 di questa regola) si aggiunge al bordo libero.
 Deduzione per eccesso di insellatura
-
 15. Per le navi la cui sovrastruttura copre 0,1 L da mezzo-nave verso prora e 0,1 L
 da mezzo-nave verso poppa, la correzione per eccesso di insellatura calcolata secondo le disposizioni del paragrafo 11 di questa regola è dedotta dal bordo libero; per le
 navi dove nessuna sovrastruttura chiusa copre il mezzo-nave, il bordo libero non
@@ -4872,49 +4931,61 @@ Regola 39
 
 Altezza minima del dritto di prora
 
-1. L’altezza del dritto di prora è definita come la distanza verticale in corrispondenza
-della perpendicolare di prora, tra la linea di galleggiamento corrispondente al bordo
-libero d’estate assegnato e all’assetto previsto e la linea delle rette a murate al di
-sopra del ponte scoperto. Questa altezza non deve essere inferiore ai valori dati dalle
-seguenti formule:
+1. L’altezza del dritto di prora è definita come la distanza verticale in corrispondenza della perpendicolare di prora, tra la linea di galleggiamento corrispondente al
+bordo libero d’estate assegnato e all’assetto previsto e la linea delle rette a murate al
+di sopra del ponte scoperto. Questa altezza non deve essere inferiore ai valori dati
+dalle seguenti formule:
 per le navi inferiori a 250 metri di lunghezza:
+
 L  1,36
 
+56L1 −
 millimetri;
-56 L  1 −
 
- 500  C b + 0,68
+ 500  Cb + 0,68
+54
+
+Linee di carico – Conv.
+
+0.747.305.411
+
 per le navi di lunghezza uguale o superiore ai 250 metri:
-1,36
+
 7000
+
+1,36
 millimetri;
 C b + 0,68
+
 dove
-L è la lunghezza delle navi in metri, e
+L
+
+è la lunghezza delle navi in metri, e
+
 Cb è il coefficiente di finezza il cui valore non deve essere preso inferiore a
 0,68;
 oppure
 per le navi inferiori a 820 piedi di lunghezza:
 
-51
-
-0.747.305.411
-
-Navigazione
-
 L  1,36
 
-0,672 L  1 −
+0,672L1 −
 pollici;
 
- 1640  C b + 0,68
+ 1640  Cb + 0,68
 per le navi di lunghezza uguale o superiore a 820 piedi:
-1,36
+
 275,6
+
+1,36
 pollici;
 C b + 0,68
+
 dove
-L è la lunghezza della nave in piedi, e
+L
+
+è la lunghezza della nave in piedi, e
+
 Cb è il coefficiente di finezza il cui valore non deve essere preso inferiore a
 0,68.
 2. Quando l’altezza del dritto di prora prevista al paragrafo 1 di questa regola è
@@ -4941,9 +5012,14 @@ Regola 40
 Minimi bordi liberi
 
 Bordo libero d’estate
-
 1. Il minimo bordo libero d’estate è il bordo libero ricavato dalle tavole della regola
 28 modificato dalle correzioni indicate alla regola 27 nella misura in cui essa si
+55
+
+0.747.305.411
+
+Navigazione
+
 applica, dalle regole 29, 30, 31, 32, 37, 38, e, se applicabile, la regola 39 di questo
 Allegato.
 2. Il bordo libero in acqua salata, calcolato conformemente al paragrafo 1 di questa
@@ -4952,49 +5028,47 @@ regola 32, non deve essere inferiore a 50 millimetri (2 pollici). Per le navi le
 boccaporte situate sulle parti esposte del ponte di bordo libero sono munite di quartieri di boccaporte non rispondenti alle prescrizioni delle regole 15 7, 16 o 26, questo
 bordo libero non deve essere inferiore a 150 millimetri (6 pollici).
 Bordo libero tropicale
-
 3. Il minimo bordo libero nella zona tropicale si ottiene deducendo dal bordo libero
 d’estate 1/48° di pescaggio d’estate misurato dal di sopra chiglia al centro dell’anello
 della marca di bordo libero.
-
-52
-
-Linee di carico – conv.
-
-0.747.305.411
-
 4. Il bordo libero in acqua salata, calcolato in conformità al paragrafo 1 di questa
 regola, ma senza la correzione per la posizione della linea del ponte prevista alla
 regola 32 non deve essere inferiore a 50 millimetri (2 pollici). Per le navi le cui
 boccaporte situate nelle posizioni della categoria 1 sono munite di quartieri di boccaporte non rispondenti alle prescrizioni delle regole 15 7, 16 o 26, questo bordo
 libero non deve essere inferiore a 150 millimetri (6 pollici).
 Bordo libero d’inverno
-
 5. Il minimo bordo libero d’inverno si ottiene aggiungendo al bordo libero d’estate
 1/48° del pescaggio d’estate misurato dal sopra chiglia al centro dell’anello della
 marca di bordo libero.
 Bordo libero d’inverno nel Nord Atlantico
-
 6. Il minimo bordo libero delle navi non superiori a 100 metri (328, piedi) di lunghezza che navigano, durante la stagione invernale, in una qualsiasi parte della
 regione definita alla regola 52 dell’Allegato Il è uguale al bordo libero d’inverno
 aumentato di 50 millimetri (2 pollici). Per le altre navi, è uguale al bordo libero
 d’inverno.
 Bordo libero in acqua dolce
-
 7. Il minimo bordo libero in acqua dolce di densità uguale al 1 si ottiene deducendo
 dal minimo bordo libero in acqua salata il seguente valore:
-∆
-centimetri ( pollici)
-40T
-dove
-∆ = dislocamento in acqua salata, in tonnellate, alla linea di galleggiamento al
-carico d’estate;
 
-T = tonnellate per centimetro (o per pollice) d’immersione in acqua salata, alla
-linea di galleggiamento al carico d’estate.
+∆
+centimetri( pollici )
+40T
+
+dove
+∆ = dislocamento in acqua salata, in tonnellate, alla linea di
+galleggiamento al carico d’estate;
+T = tonnellate per centimetro (o per pollice) d’immersione in acqua salata,
+alla linea di galleggiamento al carico d’estate.
+
+56
+
+Linee di carico – Conv.
+
+0.747.305.411
+
 8. Quando il dislocamento alla linea di galleggiamento al carico d’estate non può
-essere determinato con esattezza, la deduzione deve essere uguale a 1/48° del pescaggio d’estate misurato dal di sopra della chiglia al centro dell’anello della marca
-di bordo libero.
+essere determinato con esattezza, la deduzione deve essere uguale a 1/48 del
+pescaggio d’estate misurato dal di sopra della chiglia al centro dell’anello della
+marca di bordo libero.
 
 Capitolo IV.
 Prescrizioni speciali per le navi alle quali è assegnato
@@ -5005,19 +5079,14 @@ Campo di applicazione di questo capitolo
 
 Le regole 42 a 45 inclusa si applicano unicamente alle navi alle quali sono assegnati
 bordi liberi per trasporto di legname.
-
-53
-
-0.747.305.411
 Regola 42
-
-Navigazione
 
 Definizioni
 
-1. Carico di legname in coperta. L’espressione «carico di legname in coperta» significa un carico di legname trasportato su una parte scoperta del ponte di bordo libero
-o di un ponte di sovrastruttura. Questa espressione non comprende né i carichi di
-polpa di legno né i carichi similari.
+1. Carico di legname in coperta. L’espressione «carico di legname in coperta»
+significa un carico di legname trasportato su una parte scoperta del ponte di bordo
+libero o di un ponte di sovrastruttura. Questa espressione non comprende né i carichi
+di polpa di legno né i carichi similari.
 2. Linea di carico per trasporto di legname in coperta. Si può considerare che un
 carico di legname in coperta dia una certa spinta di galleggiabilità supplementare ed
 una migliore difesa contro il mare. Questa è la ragione per cui le navi che trasportano legname in coperta possono essere autorizzate a beneficiare di un bordo libero
@@ -5029,20 +5098,22 @@ Regola 43
 
 Costruzione della nave
 
-Sovrastratture
-
-1. La nave deve avere un castello di prora di altezza almeno uguale all’altezza normale e di lunghezza almeno uguale a 0,07. Inoltre, ogni nave di lunghezza inferiore
-a 100 metri (328 piedi) deve avere un cassero di poppa di altezza almeno uguale alla
-normale oppure un mezzo cassero sormontato da una tuga o da un tambuccio,
-l’insieme deve raggiungere almeno questa stessa altezza totale.
+Sovrastrutture
+1. La nave deve avere un castello di prora di altezza almeno uguale all’altezza
+normale e di lunghezza almeno uguale a 0,07. Inoltre, ogni nave di lunghezza inferiore a 100 metri (328 piedi) deve avere un cassero di poppa di altezza almeno
+uguale alla normale oppure un mezzo cassero sormontato da una tuga o da un tambuccio, l’insieme deve raggiungere almeno questa stessa altezza totale.
 Doppi fondi di zavorra
-
 2. I doppi fondi di zavorra situati entro la mezza lunghezza della nave al centro
 devono avere una adeguata compartimentazione longitudinale stagna.
 Impavesata
-
 3. La nave deve essere munita o, da una impavesata fissa di altezza almeno uguale a
 1 metro (39½ pollici) rinforzata in modo speciale nella parte superiore, sostenuta da
+57
+
+0.747.305.411
+
+Navigazione
+
 solidi scalmi fissati sul ponte e provvisti dei necessari portellini di scarico, oppure di
 efficaci ringhiere della stessa altezza e di costruzione particolarmente robusta.
 Regola 44
@@ -5050,7 +5121,6 @@ Regola 44
 Stivaggio
 
 Generalità
-
 1. Le aperture dei ponti esposti sui quali la copertata è stivata devono essere chiuse
 convenientemente ed efficacemente. Le trombe d’aria devono essere efficacemente
 protette.
@@ -5058,13 +5128,6 @@ protette.
 disponibile, vale a dire la lunghezza totale del o dei pozzi tra le sovrastrutture. Se
 non vi sono delle sovrastrutture all’estremità poppiera dell’ultima boccaporta situata
 a poppavia, la copertata deve estendersi almeno fino all’estremità poppiera di questa
-
-54
-
-Linee di carico – conv.
-
-0.747.305.411
-
 boccaporta. La copertata deve essere stivata solidamente almeno fino ad una altezza
 uguale a quella di una normale sovrastruttura.
 3. Per le navi naviganti in inverno in una zona d’inverno periodica l’altezza della
@@ -5074,7 +5137,6 @@ grande larghezza della nave.
 solidamente e convenientemente. Non devono disturbare la navigazione e l’uso della
 nave in nessuna maniera.
 Montanti
-
 5. Quando la natura del legname esige l’installazione di montanti questi ultimi
 devono avere una resistenza appropriata tenuto conto della larghezza della nave;
 saranno disposti ad intervalli in rapporto con la lunghezza ed il tipo di legname
@@ -5082,10 +5144,9 @@ trasportato e questo intervallo non dovrà essere maggiore di 3 metri (9,2 piedi
 Delle corniere robuste o dei zoccoli di metallo fissati al trincarino o tutt’altro mezzo
 ugualmente efficace deve essere previsto per mantenere in posizione i montanti.
 Rizze
-
 6. La copertata deve essere efficacemente fissata per tutta la sua lunghezza con delle
 rizze attraverso nave indipendenti le une dalle altre, e poste ad intervalli non maggiori di 3 metri (9,8 piedi). I golfari ad occhio previsti per queste rizze devono essere
-efficacamente fissati in coperta o al trincarino e al massimo ad intervalli non superiori a 3 metri (9,8 piedi). La distanza tra una paratia estrema di sovrastruttura ed il
+efficacemente fissati in coperta o al trincarino e al massimo ad intervalli non superiori a 3 metri (9,8 piedi). La distanza tra una paratia estrema di sovrastruttura ed il
 primo golfare non deve essere superiore a 2 metri (6,6 piedi). Dei golfari ad occhio e
 delle rizze devono essere previsti a 0,6 metri (23½ pollici) e 1,5 metri (4,9 piedi)
 dalle estremità della copertata quando non vi siano paratie estreme.
@@ -5093,32 +5154,27 @@ dalle estremità della copertata quando non vi siano paratie estreme.
 devono essere munite di ganci a scocco e arridatoi sempre accessibili. Una corta
 catena a maglia lunga deve essere prevista per le rizze in cavo d’acciaio in maniera
 da poter regolare la lunghezza.
+
+58
+
+0.747.305.411
+
+Linee di carico – Conv.
+
 8. Quando la lunghezza dei pezzi di legname è inferiore a 3,6 metri (11,8 piedi)
 l’intervallo delle rizze deve essere ridotto o delle altre disposizioni appropriate
 devono essere prese in funzione di questa lunghezza.
 9. Tutti i mezzi richiesti per fissare le rizze devono avere una resistenza alla rottura
 corrispondente a quella delle rizze.
 Stabilità
-
 10. Un margine sufficiente di stabilità deve essere previsto durante tutti gli stadi del
 viaggio, conto tenuto degli aumenti di peso risultanti dall’assorbimento d’acqua del
 carico e dal gelo come pure delle perdite di peso dovute alla consumazione dei
 combustibili e delle riserve.
-
-55
-
-0.747.305.411
-
-Navigazione
-
 Protezione dell’equipaggio, accesso locali apparato motore ecc.
-
 11. In aggiunta alle prescrizioni della regola 25 5 di questo Annesso, dei passamani
-o ringhiere di sicurezza fissate con un intervallo verticale massimo di 33 cm (13
-pollici) devono essere installate da ogni lato della copertata fino ad una altezza di
-almeno un metro (39 pollici) al disopra del carico.
+o ringhiere di sicurezza fissate con un intervallo verticale massimo di 33 cm (13 pollici) devono essere installate da ogni lato della copertata fino ad una altezza di almeno un metro (39 pollici) al disopra del carico.
 Apparecchi di governo
-
 12. Gli apparecchi di governo devono essere efficacemente protetti contro qualsiasi
 danno provocato dal carico e devono essere accessibili in tutta la misura del possibile. Delle disposizioni efficaci devono essere prese per permettere di governare in
 caso di avaria degli apparecchi di governo principali.
@@ -5126,16 +5182,15 @@ Regola 45
 
 Calcolo del bordo libero
 
-1. I bordi liberi minimi d’estate sono calcolati secondo le prescrizioni delle regole 27
-5, 6 e 11, 28, 29, 30, 3 1, 32, 37 e 38. Tuttavia le percentuali date dalla regola 37
+1. I bordi liberi minimi d’estate sono calcolati secondo le prescrizioni delle regole
+27 5, 6 e 11, 28, 29, 30, 3 1, 32, 37 e 38. Tuttavia le percentuali date dalla regola 37
 devono essere rimpiazzate dalle seguenti:
 Lunghezza effettivi totale delle sovrastrutture
+0
 
 Deduzione (per cento)
 per tutti i tipi
 di sovrastrutture
-
-0
 
 0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
 
@@ -5167,15 +5222,23 @@ interpolazione lineare.
 corrispondente contato a partire dalla faccia superiore della chiglia.
 3. I bordi liberi d’inverno per il trasporto di legname sull’Atlantico Nord sono gli
 stessi che i bordi liberi d’inverno nell’Atlantico Nord prescritti dalla regola 40 6.
+
+59
+
+0.747.305.411
+
+Navigazione
+
 4. Il bordo libero tropicale per il trasporto di legname si ottiene diminuendo il bordo
 libero d’estate per il trasporto di legname di 1/48.mo del pescaggio corrispondente,
 contato a partire dalla faccia superiore della chiglia.
-5. Il bordo libero in acqua dolce per il trasporto di legname si ottiene secondo applicazione delle prescrizioni della regola 40 7, a partire dal bordo libero d’estate per le
-navi trasportanti legname in coperta.
+5. Il bordo libero in acqua dolce per il trasporto di legname si ottiene secondo
+applicazione delle prescrizioni della regola 40 7, a partire dal bordo libero d’estate
+per le navi trasportanti legname in coperta.
 
-56
+60
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 0.747.305.411
 Allegato II
@@ -5183,36 +5246,50 @@ Allegato II
 Zone, Regioni e Periodi stagionali
 Le zone e regioni definite in questo Allegato soddisfano in generale ai seguenti
 criteri:
-Zona d’estate:
-10 per cento al massimo di venti aventi una forza uguale o superiore alla forza 8 della scala Beaufort (34 nodi).
-Zona tropicale:
-1 per cento al massimo di venti aventi una forza uguale o superiore alla forza
-8 della scala Beaufort (34 nodi); una tempesta tropicale al massimo per periodo decennale su una superficie di 5° quadrati in qualsiasi mese dell’anno.
-Tuttavia per delle ragioni pratiche, è stato giudicato possibile di allegerirle per
+Zona d’estate: – 10 per cento al massimo di venti aventi una forza uguale o
+superiore alla forza 8 della scala Beaufort (34 nodi).
+Zona tropicale: – 1 per cento al massimo di venti aventi una forza uguale o
+superiore alla forza 8 della scala Beaufort (34 nodi); una
+tempesta tropicale al massimo per periodo decennale su una
+superficie di 5° quadrati in qualsiasi mese dell’anno.
+Tuttavia per delle ragioni pratiche, è stato giudicato possibile di alleggerirle per
 alcune regioni particolari.
-Una carta delle zone e regioni definite qui di seguito è annessa a titolo indicativo a
+Una carta delle zone e regioni5 definite qui di seguito è annessa a titolo indicativo a
 questo Allegato.
 Regola 46
 
 Zone e regioni periodiche d’inverno dell’emisfero nord
 
 1. Zone periodiche d’inverno I e II dell’Atlantico Nord.
-a. La zona periodica l’inverno I dell’Atlantico Nord ha i seguenti limiti:
+a)
+
+La zona periodica l’inverno I dell’Atlantico Nord ha i seguenti limiti:
 il meridiano 50° O dalla costa del Groenland al parallelo 45° N, questo parallelo fino al meridiano 15° O, questo meridiano fino al parallelo 60° N,
 questo parallelo fino al meridiano di Greenwich, questo meridiano verso
 Nord.
 Periodi stagionali:
 Inverno: 16 ottobre – 15 aprile
 Estate: 16 aprile – 15 ottobre
-b. Il limite sud della zona periodica d’inverno II dell’Atlantico Nord è così definito:
-il meridiano 68° 30’ O dalla costa degli Stati Uniti al parallelo 40° N, la lossodromia fino al punto di latitudine 36° N e longitudine 73° O, il parallelo
+
+b.
+
+Il limite sud della zona periodica d’inverno II dell’Atlantico Nord è così
+definito:
+il meridiano 68° 30’ O dalla costa degli Stati Uniti al parallelo 40° N, la
+lossodromia fino al punto di latitudine 36° N e longitudine 73° O, il parallelo
 36° N fino al meridiano 25° O, la lossodromia fino al Capo Toriñana.
 È esclusa da questa zona la zona periodica d’inverno I dell’Atlantico Nord e
 la parte del Mar Baltico situata al di là del parallelo di Skaw nello Skagerrak.
 Periodi stagionale:
-Inverno: 10 novembre – 31 marzo
-Estate: 10 aprile – 31 ottobre
-57
+Inverno: 1° novembre – 31 marzo
+Estate: 1° aprile – 31 ottobre
+
+5
+
+Questa carta, pubblicata nella versione francese della RO 1968 824, non è riprodotta nella
+presente raccolta.
+
+61
 
 0.747.305.411
 
@@ -5220,21 +5297,21 @@ Navigazione
 
 2. Regione periodica d’inverno dell’ Atlantico Nord
 I limiti della regione periodica d’inverno dell’Atlantico Nord sono così definiti:
-il meridiano 68° 30’ O dalla Costa degli Stati Uniti al parallelo 40° N, la lossodromia fino al punto d’intersezione il più al sud del meridiano 61° O con
-la Costa del Canada; le Coste EST del Canada e degli Stati Uniti.
+il meridiano 68° 30’ O dalla Costa degli Stati Uniti al parallelo 40° N, la lossodromia fino al punto d’intersezione il più al sud del meridiano 61° O con la Costa del
+Canada; le Coste EST del Canada e degli Stati Uniti.
 Periodi stagionali:
 Per le navi di una lunghezza superiore a 100 metri (328 piedi):
 Inverno: 16 dicembre – 15 febbraio
 Estate: 16 febbraio – 15 dicembre
 Per le navi di una lunghezza uguale o inferiore a 100 metri (328 piedi):
-Inverno 10 novembre – 31 marzo
-Estate: 10 aprile – 31 ottobre
+Inverno 1° novembre – 31 marzo
+Estate: 1° aprile – 31 ottobre
 3. Zona periodica d’inverno del Pacifico nord
 Il limite sud della zona periodica d’inverno del Pacifico nord è così definito:
-il parallelo 50° N dalla costa Est dell’URSS alla costa Ovest delle Sakhaline;
-la costa Ovest delle Sakhaline fino all’estremità Sud delle isole Kurili, la lossodromia fino a Wakkanai, isola Hokkaido, Giappone; le coste Est e Sud
-dell’isola di Hokkaido fino al meridiano 145° E; questo meridiano fino al parallelo 35° N, questo parallelo fino al meridiano 150° O, la lossodromia fino
-alla punta sud dell’isola di Dall in Alaska.
+il parallelo 50° N dalla costa Est dell’URSS alla costa Ovest delle Sakhaline; la
+costa Ovest delle Sakhaline fino all’estremità Sud delle isole Kurili, la lossodromia
+fino a Wakkanai, isola Hokkaido, Giappone; le coste Est e Sud dell’isola di Hokkaido fino al meridiano 145° E; questo meridiano fino al parallelo 35° N, questo parallelo fino al meridiano 150° O, la lossodromia fino alla punta sud dell’isola di Dall in
+Alaska.
 Periodi stagionali:
 Inverno: 16 ottobre – 15 aprile
 Estate: 16 aprile – 15 ottobre
@@ -5243,20 +5320,21 @@ Regola 47
 Zone periodiche d’inverno dell’emisfero sud
 
 Il limite nord della zona periodica d’inverno dell’emisfero sud è così definita:
-la lossodromia dal capo Tres Puntas sulla costa Est del continente americano
-al punto di latitudine 34° S e longitudine 50° O; il parallelo 34° S fino al meridiano 17° E; la lossodromia fino al punto di latitudine 35° 10’ S, longitudine 20° E; la lossodromia fino al punto di latitudine 34° S e longitudine 28°
-E; la lossodromia fino al punto di latitudine 35° 30’ S e longitudine 118° E,
-la lossodromia da questo punto fino al capo Grim sulla costa nord-overst della Tasmania; le coste nord ed est della Tasmania fino all’estremità sud
-dell’isola di Bruny; le lossodromie passanti successivamente per Black Rock
-Point nell’isola Stewart al punto di latitudine 47° S e longitudine 170° E e di
-là al punto di latitudine 33° S e longitudine 170° O, il parallelo 33° S fino alla costa Overst del continente americano.
+la lossodromia dal capo Tres Puntas sulla costa Est del continente americano al
+punto di latitudine 34° S e longitudine 50° O; il parallelo 34° S fino al meridiano
+17° E; la lossodromia fino al punto di latitudine 35° 10’ S, longitudine 20° E; la
+lossodromia fino al punto di latitudine 34° S e longitudine 28° E; la lossodromia fino
+al punto di latitudine 35° 30’ S e longitudine 118° E, la lossodromia da questo punto
+fino al capo Grim sulla costa nord-overst della Tasmania; le coste nord ed est della
+Tasmania fino all’estremità sud dell’isola di Bruny; le lossodromie passanti successivamente per Black Rock Point nell’isola Stewart al punto di latitudine 47° S e
+longitudine 170° E e di là al punto di latitudine 33° S e longitudine 170° O, il parallelo 33° S fino alla costa Overst del continente americano.
 Periodi stagionali:
 Inverno: 16 aprile – 15 ottobre
 Estate: 16 ottobre – 15 aprile
 
-58
+62
 
-Linee di carico – conv.
+Linee di carico – Conv.
 
 Regola 48
 
@@ -5266,112 +5344,126 @@ Zona tropicale
 
 1. Limite nord della zona tropicale
 Il limite nord della zona tropicale è così definito:
-il parallelo 13° N della costa Est del continente americano al meridiano 60°
-O; la lossodromia fino al punto di latitudine 10° N e longitudine 58° O; il parallelo 10° N fino al meridiano 20° O, questo meridiano verso nord fino al
-parallelo 30° N; questo parallelo fino alla costa ovest dell’Africa; il parallelo
-8° N della Costa Est dell’Africa fino al meridiano 70° E; questo meridiano
-verso nord fino al parallelo 13° N; questo parallelo fino alla costa Ovest
-dell’India; la Costa sud dell’India fino al punto di latitudine 10° 30’ N sulla
-Costa Est; la lossodromia fino al punto di latitudine 9° N e longitudine 82°
-Est; il meridiano 82° E fino al parallelo 8° N; questo parallelo fino alla costa
-Ovest della Malesia; le coste del sud-est asiatico al punto di latitudine 10° N
-sulla Costa Est del Viet-Nam; il parallelo 10° N fino alla longitudine 145° E;
-il meridiano 145° E fino alla latitudine 13° N; il parallelo 13° N fino alla costa ovest del continente americano.
-Saigon è considerata essere al limite della zona tropicale e della zona periodica tropicale.
+il parallelo 13° N della costa Est del continente americano al meridiano 60° O; la
+lossodromia fino al punto di latitudine 10° N e longitudine 58° O; il parallelo 10° N
+fino al meridiano 20° O, questo meridiano verso nord fino al parallelo 30° N; questo
+parallelo fino alla costa ovest dell’Africa; il parallelo 8° N della Costa Est
+dell’Africa fino al meridiano 70° E; questo meridiano verso nord fino al parallelo
+13° N; questo parallelo fino alla costa Ovest dell’India; la Costa sud dell’India fino
+al punto di latitudine 10° 30’ N sulla Costa Est; la lossodromia fino al punto di
+latitudine 9° N e longitudine 82° Est; il meridiano 82° E fino al parallelo 8° N;
+questo parallelo fino alla costa Ovest della Malesia; le coste del sud-est asiatico al
+punto di latitudine 10° N sulla Costa Est del Viet-Nam; il parallelo 10° N fino alla
+longitudine 145° E; il meridiano 145° E fino alla latitudine 13° N; il parallelo 13° N
+fino alla costa ovest del continente americano.
+Saigon è considerata essere al limite della zona tropicale e della zona periodica
+tropicale.
 2. Limite sud della zona tropicale
 Il limite sud della zona tropicale è così definito:
-la lossodromia da Porto Santos, Brasile, fino all’intersezione del meridiano
-40° Ovest e del tropico del Capricorno; il tropico del Capricorno fino alla
-costa ovest dell’Africa; il parallelo 20° S dalla costa est dell’Africa alla costa
-ovest di Madagascar; le coste ovest e nord di Madagascar fino al meridiano
-50° E; questo meridiano verso nord fino al parallelo 10° S, questo parallelo
-fino al meridiano 98° E; la lossodromia fino a Porto Darwin, Australia, le
-coste dell’Australia e dell’isola Wessel verso l’Est fino al capo Wessel; il parallelo 11° S fino alla costa ovest del Capo York; il parallelo 11° S dalla costa Est del capo York fino al meridiano 150° ovest; la lossodromia fino al
-punto di latitudine 26° S e longitudine 75° Ovest; la lossodromia fino alla
-costa ovest del continente americano al punto di latitudine 30° S.
-Coquimbo e Santos sono considerati essere al limite della zona tropicale e
-della zona d’estate.
+la lossodromia da Porto Santos, Brasile, fino all’intersezione del meridiano 40°
+Ovest e del tropico del Capricorno; il tropico del Capricorno fino alla costa ovest
+dell’Africa; il parallelo 20° S dalla costa est dell’Africa alla costa ovest di Madagascar; le coste ovest e nord di Madagascar fino al meridiano 50° E; questo meridiano
+verso nord fino al parallelo 10° S, questo parallelo fino al meridiano 98° E; la lossodromia fino a Porto Darwin, Australia, le coste dell’Australia e dell’isola Wessel
+verso l’Est fino al capo Wessel; il parallelo 11° S fino alla costa ovest del Capo
+York; il parallelo 11° S dalla costa Est del capo York fino al meridiano 150° ovest;
+la lossodromia fino al punto di latitudine 26° S e longitudine 75° Ovest; la lossodromia fino alla costa ovest del continente americano al punto di latitudine 30° S.
+Coquimbo e Santos sono considerati essere al limite della zona tropicale e della zona
+d’estate.
 3. Regioni comprese nella zona tropicale
 Le seguenti regioni sono considerate come appartenenti alla zona tropicale:
-a. il canale di Suez, il mar Rosso ed il golfo di Aden tra Port-Said ed il meridiano 45° E;
+a.
 
-b.
-c.
-
+il canale di Suez, il mar Rosso ed il golfo di Aden tra Port-Said ed il meridiano 45° E;
 Aden e Berbera sono considerate come essere al limite della zona tropicale e
 della zona tropicale periodica;
+
+b.
+
 il golfo Persico fino al meridiano 59° E;
+
+c.
+
 la regione delimitata dal parallelo 22° S a partire dalla costa Est
-dell’Australia fino alla Gran Barriera Corallifera poi seguendo la Gran Bar59
+dell’Australia fino alla Gran Barriera Corallifera poi seguendo la Gran Barriera fino al punto di latitudine 11° S. Il limite nord di questa regione coincide con il limite sud della zona tropicale.
+
+63
 
 0.747.305.411
+Regola 49
 
 Navigazione
-
-riera fino al punto di latitudine 11° S. Il limite nord di questa regione coincide con il limite sud della zona tropicale.
-Regola 49
 
 Regioni periodiche tropicali
 
 Sono considerate come regioni tropicali periodiche:
 1. Nell’Atlantico Nord
-La regione limitata la nord dalla lossodromia dal capo Catoche, Yucatan, al Capo
-San Antonio, Cuba, la costa nord di Cuba fino al punto di latitudine 20° N, il parallelo 20° N fino al meridiano 20° Ovest;
+La regione limitata:
+la nord dalla lossodromia dal capo Catoche, Yucatan, al Capo San Antonio, Cuba, la
+costa nord di Cuba fino al punto di latitudine 20° N, il parallelo 20° N fino al meridiano 20° Ovest;
 all’ovest, dalla costa del continente americano;
 al sud e a l’est, dal limite nord della zona tropicale.
 Periodi stagionali:
-Tropicale: 1o novembre – 15 luglio
+Tropicale: 1° novembre – 15 luglio
 Estate: 16 luglio – 31 ottobre
 2. Nel mare Arabico
 La regione limitata:
-all’ovest, dalla costa dell’Africa, il meridiano 45° E nel golfo di Aden, la costa sud dell’Arabia ed il meridiano 59° E sul golfo di Oman;
+all’ovest, dalla costa dell’Africa, il meridiano 45° E nel golfo di Aden, la costa sud
+dell’Arabia ed il meridiano 59° E sul golfo di Oman;
 al nord e all’est, dalla costa del Pakistan e dell’India;
 al sud, dal limite nord della zona tropicale.
 Periodi stagionali:
-Tropicale: 1o settembre – 31 maggio
-Estate: 1o giugno – 31 agosto
+Tropicale: 1° settembre – 31 maggio
+Estate: 1° giugno – 31 agosto
 3. Nel golfo del Bengala
 Il golfo del Bengala al nord del limite settentrionale della zona tropicale.
 Periodi stagionali:
-Tropicale: 1o dicembre – 30 aprile
-Estate: 1o maggio – 30 novembre
+Tropicale: 1° dicembre – 30 aprile
+Estate: 1° maggio – 30 novembre
 4. Nel sud dell’Oceano Indiano
-a. la regione limitata
+a.
+
+la regione limitata
 al nord e all’ovest, dal limite sud della zona tropicale e la Costa est di Madagascar;
 al sud, dal parallelo 20° S;
 all’est, dalla lossodromia staccantesi dal punto di latitudine 20° S e longitudine 50° E fino al punto di latitudine 15° S e longitudine 51° 30’ E e sul meridiano 51° 30’ E fino al parallelo 10° S.
 Periodi stagionali:
+Tropicale: 1o aprile – 30 novembre
+Estate: 1o dicembre – 31 marzo
 
-60
+64
 
-Linee di carico – conv.
+Linee di carico – Conv.
+
+b.
 
 0.747.305.411
 
-Tropicale: 1o aprile – 30 novembre
-Estate: 1o dicembre – 31 marzo
-b. la regione limitata:
+la regione limitata:
 al nord, dal limite sud della zona tropicale;
 all’est, dalla costa dell’Australia;
 al sud, dal parallelo 15° S tra il meridiano 51° 30’ E e il meridiano 120° E e
 su questo meridiano fino alla costa dell’Australia;
 all’ovest, dal meridiano 51° 30’ E.
 Periodi stagionali:
-Tropicale: 1o maggio – 30 novembre
-Estate: 1o dicembre – 30 aprile
+Tropicale: 1° maggio – 30 novembre
+Estate: 1° dicembre – 30 aprile
+
 5. Nel mar della Cina
 La regione limitata
-all’ovest e al nord, dalle coste del Viet-Nam e della Cina dal punto di latitudine 10° N fino a Hong-Kong;
-all’est, dalla lossodromia da Hong-Kong a porto Sual (isola di Luçon) e dalla
-costa ovest delle isole di Luçon, Samar e Leyte fino al parallelo 10° N;
+all’ovest e al nord, dalle coste del Viet-Nam e della Cina dal punto di latitudine 10°
+N fino a Hong-Kong;
+all’est, dalla lossodromia da Hong-Kong a porto Sual (isola di Luçon) e dalla costa
+ovest delle isole di Luçon, Samar e Leyte fino al parallelo 10° N;
 al sud, dal parallelo 10° N.
-Hong-Kong e Sual sono considerate essere al limite della zona periodica
-tropicale e della zona d’estate.
+Hong-Kong e Sual sono considerate essere al limite della zona periodica tropicale e
+della zona d’estate.
 Periodi stagionali:
 Tropicale: 31 gennaio – 30 aprile
-Estate: 1o maggio – 30 gennaio
+Estate: 1° maggio – 30 gennaio
 6. Nel Pacifico nord
-a. la regione limitata:
+a.
+
+la regione limitata:
 al nord, dal parallelo 25° N;
 all’ovest, dal meridiano 160° E;
 al sud, dal parallelo 13° N;
@@ -5379,35 +5471,42 @@ all’est, dal meridiano 130° Ovest.
 Periodi stagionali:
 Tropicale: 1o aprile – 31 ottobre
 Estate: 1o novembre – 31 marzo
-b. la regione limitata:
-al nord e all’est, dalla costa ovest del continente americano all’ovest, dal meridiano 123° Ovest dalla costa ovest del continente americano al parallelo
-33° N e dalla lossodromia tracciata dal punto di latitudine 33° N e longitudine 123° O fino al punto di latitudine 13° N e longitudine 105° O;
-al sud, dal parallelo 13° N.
 
-61
+b. la regione limitata:
+al nord e all’est, dalla costa ovest del continente americano all’ovest, dal meridiano
+123° Ovest dalla costa ovest del continente americano al parallelo 33° N e dalla
+lossodromia tracciata dal punto di latitudine 33° N e longitudine 123° O fino al
+punto di latitudine 13° N e longitudine 105° O;
+al sud, dal parallelo 13° N.
+Periodi stagionali:
+Tropicale: 1° marzo–30 giugno, e 1° novembre–30 novembre
+Estate: 1° luglio–31 ottobre, e 1° dicembre–28/29 febbraio
+
+65
 
 0.747.305.411
 
 Navigazione
 
-Periodi stagionali:
-Tropicale: 1o marzo – 30 giugno, e
-1o novembre – 30 novembre
-Estate: 1o luglio – 31 ottobre, e
-1o dicembre – 28/29 febbraio
 7. Nel Pacifico sud
-a. Il golfo di Carpentaria al sud del parallelo 11° S.
+a.
+
+Il golfo di Carpentaria al sud del parallelo 11° S.
 Periodi stagionali:
-Tropicale: 1o aprile – 30 novembre
-Estate: 1o dicembre – 31 marzo
-b. la regione limitata:
+Tropicale: 1° aprile–30 novembre
+Estate: 1° dicembre–31 marzo
+
+b.
+
+la regione limitata:
 al nord e all’est, dal limite sud della zona tropicale;
 al sud, dal tropico del Capricorno dalla costa est dell’Australia fino al meridiano 150° O da questo meridiano fino al parallelo 20° S e da questo parallelo fino al punto d’intersezione con il limite sud della zona tropicale;
 all’ovest, dal limite della regione situata all’interiore della Grande Barriera
 Corallifera e dalla costa est dell’Australia.
 Periodi stagionali:
-Tropicale: 1o aprile – 30 novembre
-Estate: 1o dicembre – 31 marzo
+Tropicale: 1° aprile–30 novembre
+Estate: 1° dicembre–31 marzo
+
 Regola 50
 
 Zone d’estate
@@ -5416,13 +5515,13 @@ Le altre regioni costituiscono le zone d’estate.
 È considerata tuttavia regione periodica d’inverno per le navi di una lunghezza
 uguale o inferiore a 100 metri (328 piedi) la regione limitata:
 al nord e all’ovest, dalla costa est degli stati Uniti;
-all’est, dal meridiano 68° 30’ O. A partire dal suo punto di intersezione con
-la costa est degli Stati Uniti fino al parallelo 40° N e dalla lossodromia fino
-al punto di latitudine 36° N e longitudine 73° O;
+all’est, dal meridiano 68° 30’ O. A partire dal suo punto di intersezione con la costa
+est degli Stati Uniti fino al parallelo 40° N e dalla lossodromia fino al punto di
+latitudine 36° N e longitudine 73° O;
 al sud, dal parallelo 36° N.
 Periodi stagionali:
-Inverno: 1o novembre – 31 marzo
-Estate: 1o aprile – 31 ottobre
+Inverno: 1° novembre–31 marzo
+Estate: 1° aprile–31 ottobre
 Regola 51
 
 Mari chiusi
@@ -5430,38 +5529,39 @@ Mari chiusi
 1. Mar Baltico
 Questo mare fino al parallelo di Skaw nello Skagerat, è compreso nella zona
 d’estate.
-
-62
-
-Linee di carico – conv.
-
-0.747.305.411
-
 Tuttavia per le navi di una lunghezza uguale o inferiore a 100 metri (328 piedi) deve
 essere considerata come una regione periodica d’inverno.
 Periodi stagionali:
-Inverno: 1o novembre – 31 marzo
-Estate: 1o aprile – 31 ottobre
+Inverno: 1° novembre–31 marzo
+Estate: 1° aprile–31 ottobre
+
+66
+
+0.747.305.411
+
+Linee di carico – Conv.
+
 2. Mar Nero
 Questo mare è compreso nella zona d’estate.
 Tuttavia per le navi di una lunghezza uguale o inferiore a 100 metri (328 piedi) la
 parte di questo mare situata al nord del parallelo 44° N deve essere considerata come
 una regione periodica d’inverno.
 Periodi stagionali:
-Inverno: 1o dicembre – 28/29 febbraio
-Estate: 1o marzo – 30 novembre
+Inverno: 1° dicembre–28/29 febbraio
+Estate: 1° marzo–30 novembre
 3. Mediterraneo
 Questo mare è compreso nella zona d’estate.
 Diventa tuttavia regione periodica d’inverno per le navi di una lunghezza uguale o
 inferiore a 100 metri (328 piedi) la regione così limitata:
-al nord e all’ovest, dalle coste della Francia e della Spagna e dal meridiano
-3° E, dalla costa della Spagna al parallelo 40° N;
+al nord e all’ovest, dalle coste della Francia e della Spagna e dal meridiano 3° E,
+dalla costa della Spagna al parallelo 40° N;
 al sud, da questo parallelo dal meridiano 3° E alla costa ovest della Sardegna;
-all’est, dalla costa ovest e nord della Sardegna dalla latitudine 40° N al meridiano 9° E e da questo meridiano dalla costa nord della Sardegna alla costa
-sud della Corsica, dalle coste ovest e nord della Corsica fino al punto di longitudine 9° E e dalla lossodromia da questo punto al capo Siciè.
+all’est, dalla costa ovest e nord della Sardegna dalla latitudine 40° N al meridiano 9°
+E e da questo meridiano dalla costa nord della Sardegna alla costa sud della Corsica,
+dalle coste ovest e nord della Corsica fino al punto di longitudine 9° E e dalla lossodromia da questo punto al capo Siciè.
 Periodi stagionali:
-Inverno: 16 dicembre – 15 marzo
-Estate: 16 marzo – 15 dicembre
+Inverno: 16 dicembre–15 marzo
+Estate: 16 marzo–15 dicembre
 4. Mar del Giappone
 Questo mare al sud del parallelo 50° N è compreso nella zona d’estate.
 Diventa tuttavia regione periodica d’inverno per le navi di una lunghezza uguale o
@@ -5469,22 +5569,13 @@ inferiore a 100 metri (328 piedi) la regione compresa tra il parallelo 50° N e 
 lossodromia unente il punto di latitudine 38° N sulla costa est della Corea con il
 punto di latitudine 43° 12’ N sulla costa ovest dell’Hokkaido, Giappone.
 Periodi stagionali:
-Inverno: 1o dicembre – 28/29 febbraio
-Estate: 1o marzo – 30 novembre
-
-63
-
-0.747.305.411
+Inverno: 1° dicembre–28/29 febbraio
+Estate: 1° marzo–30 novembre
 Regola 52
-
-Navigazione
 
 Marche di carico d’inverno nell’Atlantico Nord
 
 La regione dell’Atlantico Nord menzionata alla regola no. 40 6 (Allegato I) comprende:
-
-64
-
 a.
 
 la parte della zona periodica d’inverno II dell’Atlantico Nord situata tra i
@@ -5494,23 +5585,25 @@ b.
 
 l’insieme della zona periodica d’inverno I dell’Atlantico Nord; le isole Shetland sono considerate essere situate al limite.
 
+67
+
 0.747.305.411
 
-Linee di carico – conv.
+Navigazione
 
 Allegato III
 
 Certificati
 Certificato internationale di bordo libero (1966)
 (Sigillo ufficiale)
-Rilasciato in virtù delle disposizioni della Convenzione internationale del 1966 sulle
+Rilasciato in virtù delle disposizioni della Convenzione internazionale del 1966 sulle
 marche di carico in nome del Governo
 da
 
 (nome ufficiale completo del paese)
 (titolo ufficiale completo dell’agente o dell’organismo riconosciuto
-competente in virtù delle disposizioni della Convenzione
-internationale del 1966 sulle marche di carico)
+competente in virtù delle disposizioni della Convenzione internazionale
+del 1966 sulle marche di carico)
 
 Nome della Nave
 
@@ -5520,27 +5613,29 @@ distintive
 Porto di
 immatricolazione
 
-Lunghezza (L)
-misurata conformemente
-alle disposizioni
-dell’articolo 2 8)
-
 Bordi liberi assegnati a:
 
 Tipo della nave
 
  navi nuove
-5
+6
  navi esistenti
 
- Tipo «B»
-6
- Tipo «B» a bordo libero ridotto
- Tipo «B» a bordo libero aumentato
+7
+
+Lunghezza (L)
+misurata conformemente
+alle disposizioni
+dell’articolo 2 8)
 
 Tipo «A»
 
-Bordo libero misurato a partire dalla linea del ponte
+ Tipo «B»
+ Tipo «B» a bordo libero ridotto
+ Tipo «B» a bordo libero aumentato
+
+Bordo libero misurato a partire dalla linea
+del ponte
 
 Posizione della marca di carico
 
@@ -5566,7 +5661,7 @@ L’orlo superiore della linea
 passante per il centro dell’anello
 mm (pollici) al disotto di E
 
-mm (pollici) INA
+(pollici) INA
 mm (pollici) LT
 mm (pollici) LE
 mm (pollici) LI
@@ -5580,24 +5675,22 @@ mm (pollici) LINA
 
 mm (pollici) al disotto di LE
 
-3
+Nota: I bordi liberi e le marche di carico che non sono applicabili non devono essere menzionati nel certificato. Riduzione in acqua dolce per tutti i bordi liberi eccetto i bordi liberi per
+trasporto di legnami
+mm (pollici). Per i bordi liberi per il trasporto di legnami
+mm (pollici).
 6
+7
+
+68
 
 Cancellare le menzioni inutili
-Cancellare la menzioni inutili
-
-65
+Nichtzutreffendes streichen.
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
-Nota: I bordi liberi e le marche di carico che non sono applicabili non devono essere menzionati nel certificato.
-
-Riduzione in acqua dolce per tutti i bordi liberi eccetto i bordi liberi per trasporto di
-mm (pollici). Per i bordi liberi per il trasporto di legnami
-legnami
-mm (pollici).
 L’orlo superiore della marca della linea del ponte a partire dalla quale questi bordi
 liberi sono misurati si trova a
 mm (pollici) del ponte a murata.
@@ -5610,11 +5703,14 @@ Si certifica che questa nave è stata visitata e che i bordi liberi qui sopra so
 assegnati e le marche di carico qui sopra punzonate conformemente alle disposizioni
 della Convenzione internazionale del 1966 sulle marche di carico.
 Questo certificato è valido fino a
-sotto riserva di ispezione periodica prevista dall’articolo 14 1 c della Convenzione.
+di ispezione periodica prevista dall’articolo 14 1 c della Convenzione.
+
+sotto riserva
+
 Rilasciato a
 Il
+(date)
 
-’
 19
 (firma del funzionario o dell’agente che rilascia
 il certificato)
@@ -5624,26 +5720,22 @@ e/o
 Se il certificato è firmato, aggiungere la menzione seguente:
 Il sottoscritto certifica essere abilitato dal citato Governo a rilasciare questo certificato.
 (firma)
-Note:
-1. Quando una nave parte da un porto situato in un fiume o nelle acque interne, è consentito di aumentare il carico di una quantità corrispondente al peso del combustibile e di
 
-66
+Note:
+1. Quando una nave parte da un porto situato in un fiume o nelle acque interne, è consentito di
+aumentare il carico di una quantità corrispondente al peso del combustibile e di tutte le altre
+materie consumabili necessarie ai suoi bisogni durante il tratto tra il punto di partenza ed il
+mare.
+2. Quando una nave naviga in acqua dolce di densità uguale ad uno la marca di carico appropriata può essere immersa ad una profondità corrispondente alla correzione per acqua dolce
+indicata qui sopra. Quando la densità dell’acqua non è uguale ad uno, la correzione è proporzional alla differenza tra 1,025 e la densità reale.
+
+69
 
 0.747.305.411
 
-Linee di carico – conv.
-
-2.
-
-tutte le altre materie consumabili necessarie ai suoi bisogni durante il tratto tra il punto
-di partenza ed il mare.
-Quando una nave naviga in acqua dolce di densità uguale ad uno la marca di carico
-appropriata può essere immersa ad una profondità corrispondente alla correzione per
-acqua dolce indicata qui sopra. Quando la densità dell’acqua non è uguale ad uno, la
-correzione è proporzional alla differenza tra 1,025 e la densità reale.
+Navigazione
 
 Verso del certificato
-
 Si certifica che l’ispezione periodica prevista dall’articolo 14 1 c della Convenzione
 permette di stabilire che questa nave soddisfa alle prescrizioni della Convenzione.
 A
@@ -5675,7 +5767,8 @@ il
 
 Firma e/o timbro dell’autorità che rilascia il certificato
 La validità di questo certificato è prorogata, in applicazione dell’articolo 19 2 fino al
-’soddisfacendo la nave completamente alle prescrizioni della Convenzione.
+’soddisfacendo la nave completamente alle
+prescrizioni della Convenzione.
 A
 
 il
@@ -5686,19 +5779,21 @@ il
 
 Firma e/o timbro dell’autorità che rilascia il certificato
 
-67
+70
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
 Certificato internazionale di esenzione di bordo libero
 (Sigillo ufficiale)
 Rilasciato in virtù delle disposizioni della Convenzione internazionale del 1966 per
 le marche di carico in nome del Governo di
+da
+
 (nome ufficiale completo del paese)
-da (titolo ufficiale completo dell’agente o dell’organismo riconosciuto competente
-in virtù delle disposizioni della Convenzione sopracitata)
+(titolo ufficiale completo dell’agente o dell’organismo riconosciuto
+competente in virtù delle disposizioni della Convenzione sopraccitata)
 
 Nome della nave
 
@@ -5706,7 +5801,7 @@ Numero o lettere distintive
 
 Porto d’immatricolazione
 
-Si certifica che la nave qui sopra designata è esente, in applicazione delle disposizioni dell’articolo 6 2/articolo 6 47 della Convenzione internazionale del 1966 per le
+Si certifica che la nave qui sopra designata è esente, in applicazione delle disposizioni dell’articolo 6 2/articolo 6 48 della Convenzione internazionale del 1966 per le
 marche di carico, dalle prescrizioni di questa Convenzione.
 Le disposizioni della Convenzione per cui la nave è esentata in applicazione delle
 disposizioni dell’articolo 6 2 sono le seguenti.
@@ -5718,27 +5813,28 @@ A:
 Condizioni eventuali alle quali è subordinato il rilascio dell’esenzione accordata in
 virtù dell’articolo 6 2 o dell’articolo 6 4:
 
-7
+Questo certificato è valido fino al
+sotto riserva,
+nel caso opportuno, delle ispezioni periodiche previste all’articolo 14 1 c delle
+Convenzione.
 
-68
+8
 
 Cancellare la menzione inutile
 
+71
+
 0.747.305.411
 
-Linee di carico – conv.
+Navigazione
 
-Questo certificato è valido fino al
-’
-sotto riserva, nel caso opportuno, delle ispezioni periodiche previste all’articolo 14 1
-c delle Convenzione.
 Rilasciato a
-
-’
 (luogo di rilascio)
 
+Il
 (data del rilascio)
 
+19
 (firma del funzionario o dell’agente che rilascia
 il certificato)
 e/o
@@ -5749,7 +5845,6 @@ Il sottoscritto certifica essere abilitato da detto Governo a rilasciare questo 
 (firma)
 
 Verso del certificato
-
 Si certifica che la nave adempie sempre alle condizioni imposte per il rilascio
 dell’esenzione.
 A
@@ -5790,7 +5885,7 @@ il
 Firma e/o timbro dell’autorità che rilascia il certificato
 La nave adempiendo sempre alle condizioni imposte per il rilascio dell’esenzione, la
 validità del presente certificato è, in applicazione dell’articolo 19 4) a della Convenzione, prorogato fino al
-’
+.
 A
 
 il
@@ -5801,13 +5896,13 @@ il
 
 Firma e/o timbro dell’autorità che rilascia il certificato
 
-69
+72
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
-Campo di applicazione della convenzione il 25 settembre 2003
+Campo d’applicazione l’11 aprile 2005
 Stati partecipanti
 
 Ratifica
@@ -5855,7 +5950,7 @@ Corea (Nord)
 Corea (Sud)
 Croazia
 Cuba
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
 
 30 maggio
@@ -5898,8 +5993,6 @@ Danimarca
 6 febbraio
 19 luglio
 28 giugno
-
-70
 
 Entrata in vigore
 
@@ -6025,10 +6118,11 @@ Entrata in vigore
 1969
 1971
 1968
+73
 
 0.747.305.411
 
-Linee di carico – conv.
+Navigazione
 
 Stati partecipanti
 
@@ -6060,6 +6154,7 @@ Giappone
 Gibuti
 Giordania
 Grecia
+Grenada
 Guatemala
 Guinea
 Guinea equatoriale
@@ -6080,7 +6175,6 @@ Kuwait
 Lettonia
 Libano
 Liberia
-Libia
 
 21 giugno
 12 gennaio
@@ -6103,6 +6197,7 @@ Libia
 1° marzo
 17 maggio
 12 giugno
+28 giugno
 5 settembre
 19 gennaio
 24 aprile
@@ -6123,7 +6218,8 @@ Libia
 20 maggio
 7 luglio
 8 maggio
-12 agosto
+
+74
 
 Entrata in vigore
 
@@ -6148,6 +6244,7 @@ Entrata in vigore
 1984 A
 2000 A
 1968
+2004 A
 1994 A
 1981 A
 1996 A
@@ -6168,7 +6265,6 @@ Entrata in vigore
 1992 A
 1970 A
 1967
-1974 A
 
 21 settembre
 12 aprile
@@ -6191,6 +6287,7 @@ Entrata in vigore
 1° giugno
 17 agosto
 12 settembre
+28 settembre
 5 dicembre
 19 aprile
 24 luglio
@@ -6211,7 +6308,6 @@ Entrata in vigore
 20 agosto
 7 ottobre
 21 luglio
-12 novembre
 
 2000
 1976
@@ -6234,6 +6330,7 @@ Entrata in vigore
 1984
 2000
 1968
+2004
 1994
 1981
 1996
@@ -6254,12 +6351,10 @@ Entrata in vigore
 1992
 1970
 1968
-1974
-71
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
 Stati partecipanti
 
@@ -6270,6 +6365,9 @@ successione (S)
 Firmato senza riserva di
 ratificazione (F)
 
+Entrata in vigore
+
+Libia
 Lituania
 Lussemburgo
 Madagascar
@@ -6303,16 +6401,16 @@ Polonia
 Portogallo*
 Qatar
 Regno Unito*
-Bermuda
-Gibilterra
-Isola di Man
-Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini Britanniche
+Jersey
+Sant’Elena
 Repubblica Ceca
 Repubblica Dominicana
 Romania
-Russia
-Saint Vincent e Grenadine
 
+12 agosto
 4 dicembre
 14 febbraio
 16 gennaio
@@ -6345,21 +6443,8 @@ Saint Vincent e Grenadine
 28 maggio
 22 dicembre
 31 gennaio
-11 luglio
-27 maggio
-1° novembre
-11 ottobre
-9 maggio
-19 ottobre
-28 giugno
-3 giugno
-4 luglio
-29 aprile
 
-72
-
-Entrata in vigore
-
+1974 A
 1991 A
 1991 A
 1967
@@ -6392,17 +6477,8 @@ Entrata in vigore
 1969
 1969 A
 1980 A
-1967
-1975 A
-1988 A
-1984 A
-1988 A
-1993 S
-1973 A
-1971 A
-1966 F
-1986 A
 
+12 novembre
 4 marzo
 14 maggio
 21 luglio
@@ -6435,17 +6511,8 @@ Entrata in vigore
 28 agosto
 22 marzo
 1° maggio
-21 luglio
-1° aprile
-1° dicembre
-19 ottobre
-23 giugno
-1° gennaio
-28 settembre
-3 settembre
-21 luglio
-29 luglio
 
+1974
 1992
 1991
 1968
@@ -6478,20 +6545,47 @@ Entrata in vigore
 1969
 1970
 1980
-1968
-1975
-1988
-1984
-1988
+
+19 maggio
+7 luglio
+10 giugno
+19 maggio
+10 giugno
+19 ottobre
+28 giugno
+3 giugno
+
+2004
+2004
+2004
+2004
+2004
+1993 S
+1973 A
+1971 A
+
+19 maggio
+7 luglio
+10 giugno
+19 maggio
+10 giugno
+1° gennaio
+28 settembre
+3 settembre
+
+2004
+2004
+2004
+2004
+2004
 1993
 1973
 1971
-1968
-1986
+75
 
 0.747.305.411
 
-Linee di carico – conv.
+Navigazione
 
 Stati partecipanti
 
@@ -6502,9 +6596,12 @@ successione (S)
 Firmato senza riserva di
 ratificazione (F)
 
-Entrata in vigore
-
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
+Santa Lucia
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -6519,7 +6616,8 @@ Spagna
 Sri Lanka
 Stati Uniti
 Guam
-Isole Midway, Wake, Johnston
+Isole Midway, Wake,
+Johnston
 Isole Vergini americane
 Portorico
 Samoa americane
@@ -6540,13 +6638,13 @@ Tunisia
 Turchia
 Tuvalu
 Ucraina
-Ungheria
-Uruguay
-Vanuatu
-Venezuela
-Vietnamd
 
+4 luglio
+11 giugno
+29 aprile
+30 giugno
 23 ottobre
+20 maggio
 29 ottobre
 1° ottobre
 18 agosto
@@ -6562,7 +6660,12 @@ Vietnamd
 17 novembre
 9 settembre
 
+1966 F
+2004 A
+1986 A
+2004 A
 1979 A
+2004 A
 1998 A
 1976 A
 1977 A
@@ -6578,7 +6681,12 @@ Vietnamd
 1966
 1975 A
 
+21 luglio
+11 settembre
+29 luglio
+30 settembre
 23 gennaio
+20 agosto
 29 gennaio
 1° gennaio
 18 novembre
@@ -6594,7 +6702,12 @@ Vietnamd
 21 luglio
 9 settembre
 
+1968
+2004
+1986
+2004
 1980
+2004
 1999
 1977
 1977
@@ -6646,11 +6759,6 @@ Vietnamd
 5 agosto
 22 agosto
 25 ottobre
-25 settembre
-18 aprile
-28 luglio
-15 ottobre
-18 dicembre
 
 1975 A
 1975 A
@@ -6668,11 +6776,6 @@ Vietnamd
 1968 A
 1985 A
 1993 A
-1973 A
-1977 A
-1982 A
-1974
-1990 A
 
 9 settembre
 9 settembre
@@ -6690,11 +6793,6 @@ Vietnamd
 5 novembre
 22 novembre
 25 gennaio
-25 dicembre
-18 luglio
-28 ottobre
-15 gennaio
-18 marzo
 
 1975
 1975
@@ -6712,16 +6810,14 @@ Vietnamd
 1968
 1985
 1994
-1973
-1977
-1982
-1975
-1991
-73
+
+76
+
+Entrata in vigore
 
 0.747.305.411
 
-Navigazione
+Linee di carico – Conv.
 
 Stati partecipanti
 
@@ -6732,9 +6828,19 @@ successione (S)
 Firmato senza riserva di
 ratificazione (F)
 
+Ungheria
+Uruguay
+Vanuatu
+Venezuela
+Vietnamd
 Yemene
 Zambia
 
+25 settembre
+18 aprile
+28 luglio
+15 ottobre
+18 dicembre
 6 marzo
 2 settembre
 
@@ -6748,38 +6854,59 @@ c
 d
 e
 
-74
-
 Entrata in vigore
 
+1973 A
+1977 A
+1982 A
+1974
+1990 A
 1979 A
 1970 A
 
+25 dicembre
+18 luglio
+28 ottobre
+15 gennaio
+18 marzo
 6 giugno
 2 dicembre
 
+1973
+1977
+1982
+1975
+1991
 1979
 1970
 
 Riserve, dichiarazioni ed obiezioni vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi inglesi possono essere consultati sul sito internet
-dell’Organizzazione internazionale per la navigazione marittima (IMO):
-http://www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi inglesi possono
+essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
+marittima (IMO): http://www.imo.org/Conventions oppure ottenuti presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 24 ott. 1968 al 5 gen. 1974 (data d’adesione della Repubblica popolare di Cina), la
-Convenzione era applicabile alla sola provincia di Taiwan (nonché alle isole Penghu,
-Kinmen e Matsu) in virtù dell’adesione alla Convenzione delle autorità taiwanesi.
-Dal 5 gen. 1974, la Convenzione si applica alla provincia di Taiwan e alle isole menzionate
-in virtù del fatto che sono considerate parte integrante della Cina e che la Cina è diventata
-parte alla Convenzione.
-Dal 16 ago. 1972 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+Conv. era applicabile alla sola provincia di Taiwan (nonché alle isole Penghu, Kinmen e
+Matsu) in virtù dell’adesione alla Convenzione delle autorità taiwanesi.
+Dal 5 gen. 1974, la Conv. si applica alla provincia di Taiwan e alle isole menzionate in
+virtù del fatto che sono considerate parte integrante della Cina e che la Cina è diventata
+parte alla Conv..
+Dal 16 ago. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
-In virtù della dichiarazione cinese del 5 giu. 1997, la Convenzione è applicabile dal
-1° lug. 1997 anche alla RAS Hong Kong.
+In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997
+anche alla RAS Hong Kong.
 25.10.1968: Ratifica da parte della Repubblica federativa socialista di Jugoslavia.
 4.2.2003: La Repubblica federale di Jugoslavia diventa Serbia e Montenegro
 24.6.1968: Adesione della Repubblica del Viet-Nam. 2.7.1976: Riunificazione della
-Repubblica socialista del Vietnam con la Repubblica del Vietnam.
+Repubblica socialista del Vietnam con la Repubblica del Viet-Nam.
 22.5.1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica
 democratica popolare dello Yemen in Repubblica dello Yemen.
+
+77
+
+0.747.305.411
+
+78
+
+Navigazione
