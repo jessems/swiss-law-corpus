@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040401-fr-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20041001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 30 mars 2004)
+du 26 octobre 1995 (Etat le 5 octobre 2004)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -34,19 +34,14 @@ Taux par 100 kg
 poids effectif
 Fr.
 
-Numéro du tarif
-des douanes
-
 ex 0401. 1010/1090
 ex
 2010/2090
 3020
 
-23.60
-24.80b
-216.70b
-
-ex
+23.40
+23.40b
+204.—b
 
 ex 0402. 1000
 ex
@@ -60,12 +55,12 @@ ex
 ex
 9110/9910
 
-342.30
-396.60
-389.40c
-618.90
-137.30
-134.80c
+346.90
+415.—
+409.60c
+682.90
+143.70
+141.80c
 
 ex 0405. 1011/1019
 ex
@@ -73,9 +68,9 @@ ex
 ex
 9010/9090
 
-1077.80
-729.80
-765.—
+1115.10
+769.10
+809.70
 
 0408. 1110/1190
 ex
@@ -83,6 +78,9 @@ ex
 
 215.15
 82.95d
+
+Numéro du tarif
+des douanes
 
 Taux par 100 kg
 poids effectif
@@ -96,17 +94,17 @@ Fr.
 
 1101. 0029
 
-90.20
+91.10
 
 1102. 1029
 
-90.20
+91.10
 
 1103. 1199
 1919
 
-90.20
-90.20
+91.10
+91.10
 
 ex 1104. 1919
 ex
@@ -116,18 +114,20 @@ ex
 ex
 3089
 
-90.20
-90.20
-88.90e
-58.70f
+91.10
+91.10
+87.80e
+58.20f
 
 1701. 1100
 1200
 9999
 
-47.47g
-47.47g
-47.24g
+49.49g
+49.49g
+49.25g
+
+ex
 
 ex
 
@@ -135,7 +135,7 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 17 mars 2004 (RO 2004 1589).
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 sept. 2004 (RO 2004 4267).
 
 1
 
@@ -143,12 +143,12 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 17 mars 2004 (RO 2004 1589).
 
 Tarif douanier suisse
 
-Numéro du tarif
-des douanesa
-
 Taux par 100 kg
 poids effectif
 Fr.
+
+Numéro du tarif
+des douanesa
 
 1702. 1100/1900
 1100/1900
@@ -163,7 +163,8 @@ Fr.
 4021
 4029
 6010
-
+6021
+6028
 a
 b
 
@@ -188,6 +189,8 @@ h
 53.55g
 42.90g
 18.89g
+53.55g
+11.—g
 
 Numéro du tarif
 des douanes
@@ -196,9 +199,7 @@ Taux par 100 kg
 poids effectif
 Fr.
 
-1702. 6021
-6028
-9019
+1702. 9019
 9022
 9023
 9028
@@ -208,15 +209,13 @@ Fr.
 9034
 9038
 
-53.55g
-11.—g
-47.47g
-25.96g
+49.49g
+29.98g
 18.89g
 18.89g
 53.55g
-32.29g
-16.28g
+33.83g
+17.82g
 11.—g
 11.—g
 
@@ -234,9 +233,9 @@ RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-8.40
+7.70
 ex 0401.3020
-65.70
+59.—
 L’intéressé renonce à son droit d’importer
 Pour la fabrication de produits du numéro de tarif 2103.9000
 1.05
