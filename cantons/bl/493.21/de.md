@@ -3,15 +3,17 @@ jurisdiction: "BL"
 number: "493.21"
 title: "Vertrag zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt betreffend Gründung einer Aktiengesellschaft zum Bau und Betrieb einer Wasserkraftanlage bei Birsfelden"
 lang: "de"
-version: "1951-09-10"
-source: "https://www.lexfind.ch/tolv/252727/de"
+version: "1950-09-10"
+source: "https://bl.clex.ch/api/de/texts_of_law/493.21/versions/756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2324"
-format: "pdf-tagged"
+format: "lexwork"
 ---
+
+493.21
 
 Vertrag zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt betreffend Gründung einer Aktiengesellschaft zum Bau und Betrieb einer Wasserkraftanlage bei Birsfelden
 
-Vom 29. August 1950 (Stand 1. September 1950)
+Vom 29.08.1950 (Stand 01.09.1950)
 
 Zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt ist unter Vorbehalt der Genehmigung durch die beidseitigen Oberbehörden nachfolgender Vertrag abgeschlossen worden.
 
@@ -59,7 +61,7 @@ Zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt ist unter Vorbeh
 
 <sup>3</sup> Unter der 12- bzw. 10- bzw. 8monatigen Wasserführung wird diejenige Wassermenge des Rheins beim Kraftwerk Birsfelden verstanden, die diesem Werk im Sinne von Art. 16 der bundesrätlichen Verordnung über die Berechnung des Wasserzinses, vom 12. Februar 1918, ganzjährig bzw. während 305 bzw. 244 Tagen pro Jahr, die nicht aufeinander folgen müssen, zur Verfügung steht.
 
-<sup>4</sup> Bis zum Jahre 1960 wird der jährliche Wasserzins im voraus aufgrund der mittleren Wasserführung des Rheins beim Kraftwerk Birsfelden in den Jahren 1901-1950 berechnet. Vom Jahre 1961 an wird der jährliche Wasserzins jeweils für eine 10jährige Periode im voraus vereinbart aufgrund der mittleren Wasserführung des Rheins beim Kraftwerk Birsfelden in den Jahren 1901– 1960 bzw. 1901–1970 usw.
+<sup>4</sup> Bis zum Jahre 1960 wird der jährliche Wasserzins im voraus aufgrund der mittleren Wasserführung des Rheins beim Kraftwerk Birsfelden in den Jahren 1901-1950 berechnet. Vom Jahre 1961 an wird der jährliche Wasserzins jeweils für eine 10jährige Periode im voraus vereinbart aufgrund der mittleren Wasserführung des Rheins beim Kraftwerk Birsfelden in den Jahren 1901–1960 bzw. 1901–1970 usw.
 
 <sup>5</sup> Der für eine Periode vereinbarte jährliche Wasserzins erfährt innerhalb einer Periode nur eine Änderung, wenn durch Veränderung der Schluckfähigkeit der Turbinen oder der im Mittel eines Jahres festgestellten Ober- und Unterwasserspiegelkoten ein gegenüber dem vereinbarten Wasserzins um mindestens 3% grösserer oder kleinerer Zins resultieren würde.
 
@@ -92,10 +94,10 @@ Zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt ist unter Vorbeh
 - 3. Die Steuern, Wasserzinsen und sonstigen öffentlichen Abgaben.
 - 4. Die Zinsen der Anleihen und der Kredite.
 - 5. Die Abschreibungen. Diese sollen betragen:
-  - a. auf den maschinellen und elektrischen Anlagen des Kraftwerks 3,3% der Erstellungskosten,
-  - b. auf allen übrigen Anlagen des Kraftwerks und auf den Schiffahrtsanlagen 1,3% der Erstellungskosten,
-  - c. auf den zulasten des Anlagekapitals angeschafften Mobilien und Werkzeugen und auf dem Inventarwert der Bau- und Betriebsmaterialien 10%,
-  - d. auf den Finanzierungskosten 20%.
+  -  auf den maschinellen und elektrischen Anlagen des Kraftwerks 3,3% der Erstellungskosten,
+  -  auf allen übrigen Anlagen des Kraftwerks und auf den Schiffahrtsanlagen 1,3% der Erstellungskosten,
+  -  auf den zulasten des Anlagekapitals angeschafften Mobilien und Werkzeugen und auf dem Inventarwert der Bau- und Betriebsmaterialien 10%,
+  -  auf den Finanzierungskosten 20%.
 - 6. Die Einlage in den Erneuerungsfonds. Diese soll jährlich mindestens 200'000 Fr. betragen bis der Fonds einen Bestand von 10'000'000 Fr. erreicht hat.
 - 7. Die Einlage in den gesetzlichen Reservefonds. Diese wird gemäss Art. 671 OR berechnet, soll jedoch mindestens 100'000 Fr. betragen bis dieser Fonds einen Bestand von 1/5 des Grundkapitals erreicht hat.
 - 8. Zusätzliche Abschreibungen und Rückstellungen. Diese können durch einstimmigen Beschluss des Verwaltungsrates festgesetzt werden.
@@ -169,13 +171,15 @@ Zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt ist unter Vorbeh
 
 <sup>1</sup> Vorliegender Vertrag bedarf zu seiner Gültigkeit im Kanton Basel-Landschaft der Genehmigung[^5] des durch Gesetz ermächtigten Landrates, im Kanton Basel-Stadt der Genehmigung des Grossen Rates und der Bestätigung bei einer allfälligen Referendumsabstimmung. Die Wirksamkeit des Vertrages wird ferner von der Annahme der Verleihungen seitens der beiden Vertragsparteien abhängig gemacht.
 
-Änderungstabelle - Nach Beschlussdatum
+GS 20.148
+
+# Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.08.1950 | 01.09.1950 | Erlass | Erstfassung | GS 20.148 |
 
-Änderungstabelle - Nach Paragraf
+# Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
