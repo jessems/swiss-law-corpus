@@ -4,8 +4,8 @@ sr: "946.204"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/23"
 title: "Ordonnance du 25 novembre 1998 instituant des mesures à l'encontre de l'UNITA"
 lang: "fr"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20011108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20011108-fr-pdf-a.pdf"
+version: "2002-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20020627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20020627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de l’UNITA
 
 946.204
 
-du 25 novembre 1998 (Etat le 28 décembre 2001)
+du 25 novembre 1998 (Etat le 23 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 102, ch. 8, de la constitution fédérale1,2
@@ -159,12 +159,7 @@ conclusion ou prolongation de contrats d’assurance directe.
 
 3 En cas de doute, le seco décide quels aéronefs tombent sous le coup de cette interdiction.5
 
-Art. 9
-
-Entrée en Suisse et transit
-
-L’entrée en Suisse et le transit par le territoire suisse des dirigeants de l’UNITA et
-des membres adultes de leur famille énumérés à l’annexe 3 sont interdits.
+Art. 96
 Art. 10
 
 Bureaux de l’UNITA
@@ -184,8 +179,8 @@ Art. 12
 Champ d’application des art. 2 à 4 et 8
 
 Les art. 2 à 4 et 8 ne s’appliquent que dans la mesure où la loi du 13 décembre 1996
-sur le contrôle des biens6, la loi fédérale du 13 décembre 1996 sur le matériel de
-guerre7 ainsi que leurs ordonnances d’application ne sont pas applicables.
+sur le contrôle des biens7, la loi fédérale du 13 décembre 1996 sur le matériel de
+guerre8 ainsi que leurs ordonnances d’application ne sont pas applicables.
 Art. 13
 
 Dispositions pénales
@@ -197,17 +192,21 @@ nance ou une décision qui s’y réfère sera puni des arrêts ou d’une amend
 2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
 3 La tentative est punissable.
 4 L’action pénale se prescrit par cinq ans.
-5 Au demeurant, la loi fédérale du 22 mars 1974 sur le droit pénal administratif8 est
+5 Au demeurant, la loi fédérale du 22 mars 1974 sur le droit pénal administratif9 est
 
 applicable. Le seco est chargé de la poursuite et du jugement des infractions, sous
 réserve de l’art. 21, al. 1 et 3, de ladite loi.
+6 Le seco peut notamment saisir ou confisquer les marchandises visées aux art. 2 à 5
 
+et 8 ainsi que les véhicules ou tout autre moyen de transport servant à leur acheminement.
 5
 6
 7
 8
+9
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
+Abrogé par le ch. I de l'O du 26 juin 2002 (RO 2002 1947).
 RS 946.202
 RS 514.51
 RS 313.0
@@ -216,19 +215,16 @@ RS 313.0
 
 946.204
 
-Commerce extérieur
-
-6 Le seco peut notamment saisir ou confisquer les marchandises visées aux art. 2 à 5
-
-et 8 ainsi que les véhicules ou tout autre moyen de transport servant à leur acheminement.
 Art. 14
+
+Commerce extérieur
 
 Conflits de normes
 
 S’il y a simultanément violation des dispositions de la présente ordonnance et de
-celles de la loi fédérale du 1er octobre 1925 sur les douanes9, de la loi fédérale du 13
-décembre 1996 sur le matériel de guerre10, ou de la loi fédérale du 13 décembre
-1996 sur le contrôle des biens11, seules les dispositions pénales de la loi en question
+celles de la loi fédérale du 1er octobre 1925 sur les douanes10, de la loi fédérale du
+13 décembre 1996 sur le matériel de guerre11, ou de la loi fédérale du 13 décembre
+1996 sur le contrôle des biens12, seules les dispositions pénales de la loi en question
 sont applicables.
 Art. 15
 
@@ -243,7 +239,7 @@ avec les Nations Unies.
 de leur transmettre les données nécessaires à l’application de la présente ordonnance. A cette fin, elles sont autorisées à leur communiquer des informations concernant les avoirs et les comptes bloqués, la nature, la quantité, les lieux de destination et d’utilisation prévus, le but de l’utilisation, les destinataires des marchandises,
 des composants et des technologies ainsi que les personnes qui ont pris part à leur
 fabrication, à leur livraison ou à leur activité d’intermédiaire, lorsque l’autorité
-étrangère ou les Nations Unies:12
+étrangère ou les Nations Unies:13
 a.
 
 sont tenues au secret de fonction, et
@@ -253,7 +249,7 @@ b.
 donnent l’assurance que ces informations seront uniquement utilisées pour la
 fourniture des renseignements désirés.
 
-Art. 1613
+Art. 1614
 
 Entraide administrative au profit d’autorités étrangères et
 des Nations Unies
@@ -263,11 +259,11 @@ poursuite judiciaire sont aussi habilitées à fournir des renseignements aux au
 étrangères et ’aux Nations Unies, conformément à l’art. 15, al. 2, lorsque l’autorité
 requérante:
 
-9
 10
 11
 12
 13
+14
 
 4
 
@@ -283,6 +279,9 @@ est tenue au secret de fonction;
 c.
 
 confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
+pas exclue en raison de la nature de l’infraction; le seco décide en accord
+avec l’Office fédéral de la Justice;
+
 RS 631.0
 RS 514.51
 RS 946.202
@@ -293,8 +292,6 @@ Mesures à l’encontre de l’UNITA
 
 946.204
 
-pas exclue en raison de la nature de l’infraction; le seco décide en accord
-avec l’Office fédéral de la Justice;
 d.
 
 donne l’assurance que les renseignements obtenus seront uniquement utilisés
@@ -305,7 +302,7 @@ e.
 
 assure la réciprocité.
 
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale14 est réservée. Les vio-
+2 La loi du 20 mars 1981 sur l’entraide pénale internationale15 est réservée. Les vio-
 
 lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
 économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
@@ -320,22 +317,22 @@ qu’aux fins de l’exécution de la présente ordonnance.
 2 L’utilisation de ces renseignements dans une autre procédure pénale est réservée
 pour autant que des éléments concrets permettent de présumer qu’ils peuvent apporter des éclaircissements dans cette procédure.
 
-Art. 17a15
+Art. 17a16
 
 Adaptation des annexes et prolongation de la durée de validité
 
 Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral des finances, adapter les annexes et décider de prolonger la validité de l’ordonnance pour une durée limitée.
 Art. 18
 
-Entrée en vigueur et durée de validité16
+Entrée en vigueur et durée de validité17
 
 1 La présente ordonnance entre en vigueur le 26 novembre 1998.
-2 Elle a effet jusqu’au 7 novembre 2003.17
+2 Elle a effet jusqu’au 7 novembre 2003.18
 
-14
 15
 16
 17
+18
 
 RS 351.1
 Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
@@ -348,7 +345,7 @@ Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
 
 Commerce extérieur
 
-Annexe 118
+Annexe 119
 (art. 2, 3, 7, al. 2, et 8, al. 1)
 
 Points d’entrée sur le territoire angolais
@@ -369,7 +366,7 @@ Autres points d’entrée:
 
 Malongo, Cabinda Province
 
-18
+19
 
 6
 
@@ -395,17 +392,17 @@ Nharea
 
 Commerce extérieur
 
-Annexe 319
+Annexe 320
 (art. 6 et 9)
 
 Dirigeants de l’UNITA
 
-19
+20
 
 8
 
-Le texte de cette annexe et ses modifications ne figurent pas dans le présent recueil. Le
-tiré à part peut être obtenu auprès du seco, secteur politique de contrôle à l’exportation et
-sanctions, Effingerstrasse 1, 3003 Berne (voir RO 2001 3583).
-L’annexe peut également être consultée à l’adresse internet qui suit:
-(http://www.seco-admin.ch). Seule la version imprimée fait foi.
+Le texte de cette annexe ne figure pas dans le présent recueil. Le tiré à part peut être
+obtenu auprès du seco, secteur politique de contrôle à l’exportation et sanctions,
+Effingerstrasse 1, 3003 Berne (voir RO 2002 1947). L’annexe peut également être
+consultée à l’adresse internet qui suit: (http://www.seco-admin.ch).
+Seule la version imprimée fait foi.
