@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547"
 title: "Verordnung vom 19. Oktober 1994 über die Anlagefonds (Anlagefondsverordnung, AFV)"
 short: "AFV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2547_2547_2547-20010101-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2547_2547_2547-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 951.311
 
 (Anlagefondsverordnung1, AFV)
-vom 19. Oktober 1994 (Stand am 28. November 2000)
+vom 19. Oktober 1994 (Stand am 20. April 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. März 19942
@@ -50,7 +50,9 @@ stellt, welche nur in ihrer Gesamtheit der Definition eines Anlagefonds entsprec
 wenn deren besondere Struktur die Interessen der Anleger4 in keiner Weise beeinträchtigen kann.
 2
 
-Weist die Fondsleitung nach, dass der Kreis der Anleger ausschliesslich institutionelle Anleger mit professioneller Tresorerie (z. B. Banken und Effektenhändler einschliesslich deren Kunden mit schriftlichem Vermögensverwaltungsvertrag, Versicherungen, Pensionskassen) umfasst, so kann die Aufsichtsbehörde von Fall zu Fall
+Weist die Fondsleitung nach, dass der Kreis der Anleger ausschliesslich institutionelle Anleger mit professioneller Tresorerie (z. B. Banken und Effektenhändler
+einschliesslich deren Kunden mit schriftlichem Vermögensverwaltungsvertrag,
+Versicherungen, Pensionskassen) umfasst, so kann die Aufsichtsbehörde von Fall zu
 
 AS 1994 2547
 1
@@ -70,8 +72,7 @@ beider Geschlechter.
 
 Kredit
 
-bestimmte Vorschriften des Gesetzes für einzelne Anlagefonds für nicht anwendbar
-erklären, insbesondere die Vorschriften über:5
+Fall bestimmte Vorschriften des Gesetzes für einzelne Anlagefonds für nicht anwendbar erklären, insbesondere die Vorschriften über:5
 a.
 
 die Aushändigung von Anteilscheinen;
@@ -236,7 +237,6 @@ Anlagefonds mit verschiedenen Segmenten
 
 einziges Fondsreglement. Dieses enthält seinen Namen sowie die Zusatzbezeichnungen der einzelnen Segmente.
 2 Steht der Fondsleitung das Recht zu, weitere Segmente zu eröffnen, bestehende
-
 aufzulösen oder zu vereinigen, so muss sie im Fondsreglement besonders darauf hinweisen.
 3 Sie weist zudem darauf hin, dass:
 
@@ -324,8 +324,8 @@ Verfahren für die Vereinigung von Anlagefonds
 
 1
 
-Die Fondsleitung überträgt auf den Zeitpunkt der Vereinigung die Vermögenswerte und Verbindlichkeiten des bzw. der zu übertragenden Anlagefonds auf den
-übernehmenden Anlagefonds. Die Anleger des übertragenden Anlagefonds erhalten
+Die Fondsleitung überträgt auf den Zeitpunkt der Vereinigung die Vermögenswerte
+und Verbindlichkeiten des bzw. der zu übertragenden Anlagefonds auf den übernehmenden Anlagefonds. Die Anleger des übertragenden Anlagefonds erhalten
 Anteile am übernehmenden Anlagefonds in entsprechender Höhe. Der übertragende
 Anlagefonds wird ohne Liquidation aufgelöst.
 
@@ -359,7 +359,6 @@ und Barauszahlung
 
 mentes beginnt am Tag nach der zweiten Veröffentlichung in den Publikationsorganen.
 2 Die entscheidende Behörde legt in ihrem Entscheid das Datum des Inkrafttretens
-
 der Fondsreglementsänderung fest.
 3 Verlangt ein Anleger innerhalb der Einwendungsfrist die Auszahlung seines An-
 
@@ -406,7 +405,8 @@ Art. 10
 Ausübung des Fondsgeschäftes
 (Art. 9 Abs. 1 AFG)
 
-Zum Fondsgeschäft gehören neben den Aufgaben nach Artikel 11 des Gesetzes namentlich:
+Zum Fondsgeschäft gehören neben den Aufgaben nach Artikel 11 des Gesetzes
+namentlich:
 a.
 
 die Vertretung ausländischer Anlagefonds;
@@ -445,12 +445,12 @@ Organisation
 
 zwischen Verwaltungsrat und Geschäftsleitung, in einem Organisationsreglement
 fest.
+
 11
 
 6
 
-Fassung durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2713).
+Fassung durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2713).
 
 951.311
 
@@ -469,8 +469,7 @@ der Mitglieder des Verwaltungsrates und der geschäftsführenden Personen;
 b.
 
 der natürlichen und juristischen Personen, die an der Fondsleitung direkt
-oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt sind oder ihre Geschäftstätigkeit unmittelbar oder mittelbar massgebend beeinflussen können, sowie wirtschaftlich miteinander verbundene
-Personen (z. B. Konzerngesellschaften), wenn sie diesen Mindestanteil gemeinsam erreichen;
+oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt sind oder ihre Geschäftstätigkeit unmittelbar oder mittelbar massgebend beeinflussen können, sowie wirtschaftlich miteinander verbundene Personen (z. B. Konzerngesellschaften), wenn sie diesen Mindestanteil gemeinsam erreichen;
 
 c.
 
@@ -534,7 +533,8 @@ Kredit
 d.
 
 der Fondsleitung gewährte Darlehen einschliesslich Obligationenanleihen
-mit einer ursprünglichen Laufzeit von mindestens fünf Jahren, wenn aus einer unwiderruflichen schriftlichen Erklärung hervorgeht, dass sie:
+mit einer ursprünglichen Laufzeit von mindestens fünf Jahren, wenn aus
+einer unwiderruflichen schriftlichen Erklärung hervorgeht, dass sie:
 1. im Falle der Liquidation, des Konkurses oder Nachlassvertrages den
 Forderungen aller übrigen Gläubiger im Rang nachgehen; und
 2. dass sie weder mit Forderungen der Fondsleitung verrechnet noch aus
@@ -542,9 +542,9 @@ Vermögenswerten der Fondsleitung sichergestellt werden;
 
 e.
 
-die auf unbeschränkte Zeit eingegangene Solidarbürgschaft einer Bank, unter der Voraussetzung, dass sie nur je auf das Ende des fünften Jahres und
-unter Wahrung einer Kündigungsfrist von einem Jahr gekündigt werden
-kann.
+die auf unbeschränkte Zeit eingegangene Solidarbürgschaft einer Bank, unter
+der Voraussetzung, dass sie nur je auf das Ende des fünften Jahres und unter
+Wahrung einer Kündigungsfrist von einem Jahr gekündigt werden kann.
 
 2 Die eigenen Mittel nach den Buchstaben a–c müssen mindestens 50 Prozent der
 
@@ -573,14 +573,14 @@ a.
 
 b.
 
-3/
+3/ Prozent für den Teil, der 100, nicht aber 500 Millionen Franken über4
 
 c.
 
-1/
+1/ Prozent für den Teil, der 500 Millionen Franken übersteigt.
+2
 
-4 Prozent für den Teil, der 100, nicht aber 500 Millionen Franken übersteigt;
-2 Prozent für den Teil, der 500 Millionen Franken übersteigt.
+steigt;
 
 2 Das vorgeschriebene Verhältnis zwischen eigenen Mitteln und Gesamtfondsver-
 
@@ -607,9 +607,9 @@ schriebenen und die vorhandenen eigenen Mittel bei.
 
 Anlagefonds – V
 
-3 Für die Erstellung und die Gliederung der Jahresrechnung sind die Vorschriften
+3 Für die Erstellung und die Gliederung der Jahresrechnung sind die Vorschriften des
 
-des Obligationenrechts13 massgebend.
+Obligationenrechts13 massgebend.
 Art. 18
 
 Wechsel der Fondsleitung; Einwendungsfrist, Inkrafttreten
@@ -617,7 +617,9 @@ und Barauszahlung
 (Art. 15 Abs. 4 und 6 AFG)
 
 1 Artikel 8 ist für den Wechsel der Fondsleitung sinngemäss anwendbar.
-2 Die Fusion von Fondsleitungen oder fusionsähnliche Tatbestände gelten als Wechsel im Sinne von Artikel 15 des Gesetzes.
+2 Die Fusion von Fondsleitungen oder fusionsähnliche Tatbestände gelten als Wech-
+
+sel im Sinne von Artikel 15 des Gesetzes.
 
 3. Abschnitt: Depotbank
 Art. 19
@@ -638,8 +640,9 @@ lich.
 
 von Immobiliengesellschaften auf. Für die laufende Verwaltung von Immobilienwerten können Konten bei Dritten geführt werden.
 3 Die Depotbank darf über das Fondsvermögen nicht selbständig verfügen.
-4 Bei Anlagefonds mit verschiedenen Segmenten sind sämtliche Aufgaben von derselben Depotbank wahrzunehmen.
+4 Bei Anlagefonds mit verschiedenen Segmenten sind sämtliche Aufgaben von der-
 
+selben Depotbank wahrzunehmen.
 Art. 21
 
 Wechsel der Depotbank; Einwendungsfrist, Inkrafttreten
@@ -695,7 +698,9 @@ einen schriftlichen Vertriebsvertrag mit der Fondsleitung sowie der Depotbank bz
 die Entgegennahme von Zahlungen zum Erwerb von Anteilen ausdrücklich
 untersagt ist.
 
-2 Sie erteilt juristischen Personen und rechtsfähigen Personengesellschaften die Bewilligung, wenn diese bzw. die geschäftsführenden Personen die Voraussetzungen
+2 Sie erteilt juristischen Personen und rechtsfähigen Personengesellschaften die Be-
+
+willigung, wenn diese bzw. die geschäftsführenden Personen die Voraussetzungen
 nach Absatz 1 erfüllen.
 3 Sie kann die Erteilung der Bewilligung ausserdem davon abhängig machen, ob der
 
@@ -704,9 +709,10 @@ Art. 2314
 
 Ausnahmen von der Bewilligungspflicht
 
-Fondsleitungen, Banken im Sinne des Bundesgesetzes über Banken und Sparkassen15, Effektenhändler im Sinne des Börsengesetzes vom 24. März 199516, die
-Schweizerische Post sowie Versicherungseinrichtungen im Sinne des Versicherungsaufsichtsgesetzes17 sind von der Bewilligungspflicht für Vertriebsverträger
-ausgenommen.
+Fondsleitungen, Banken im Sinne des Bundesgesetzes vom 8. November 193415
+über Banken und Sparkassen, Effektenhändler im Sinne des Börsengesetzes vom
+24. März 199516, die Schweizerische Post sowie Versicherungseinrichtungen im
+Sinne des Versicherungsaufsichtsgesetzes vom 23. Juni 197817 sind von der Bewilligungspflicht für Vertriebsverträger ausgenommen.
 
 14
 15
@@ -733,7 +739,8 @@ Einzahlung; Verurkundung von Anteilen
 
 1
 
-Als Zahlstelle ist eine Bank im Sinne des Bundesgesetzes über Banken und Sparkassen18 oder die Schweizerische Post vorzusehen.19
+Als Zahlstelle ist eine Bank im Sinne des Bundesgesetzes vom 8. November
+193418 über Banken und Sparkassen oder die Schweizerische Post vorzusehen.19
 
 2 Verlangt der Anleger einen Anteilschein, verurkundet die Depotbank seine Rechte
 
@@ -749,6 +756,7 @@ Ausnahme vom Recht auf jederzeitige Kündigung
 (Art. 24 Abs. 2 AFG)
 
 1 Das Fondsreglement kann bei Fonds in Anlagen mit beschränkter Marktgängigkeit
+
 oder erschwerter Bewertbarkeit vorsehen, dass die Kündigung nur auf bestimmte
 Termine, jedoch mindestens viermal im Jahr, erklärt werden kann.
 2 Die Aufsichtsbehörde kann in begründeten Einzelfällen andere Kündigungstermine
@@ -786,7 +794,8 @@ undurchführbar werden;
 
 d.
 
-bei umfangreichen Kündigungen, die die Interessen der übrigen Anleger wesentlich beeinträchtigen können.21
+bei umfangreichen Kündigungen, die die Interessen der übrigen Anleger
+wesentlich beeinträchtigen können.21
 
 SR 952.0
 Fassung gemäss Ziff. II 64 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
@@ -801,9 +810,9 @@ Eingefügt durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS
 
 Kredit
 
-2 Sie teilt den Entscheid über den Aufschub unverzüglich der Revisionsstelle und
+2 Sie teilt den Entscheid über den Aufschub unverzüglich der Revisionsstelle und der
 
-der Aufsichtsbehörde sowie in angemessener Weise den Anlegern mit.
+Aufsichtsbehörde sowie in angemessener Weise den Anlegern mit.
 
 6. Abschnitt: Auflösung des Anlagefonds
 Art. 27
@@ -828,9 +837,9 @@ Art. 28
 Fortführung des Anlagefonds
 (Art. 29 Bst. c AFG)
 
-1 Liegt die Fortführung des Anlagefonds im Interesse der Anleger und findet sich ei-
+1 Liegt die Fortführung des Anlagefonds im Interesse der Anleger und findet sich
 
-ne geeignete neue Fondsleitung oder Depotbank, so kann die Aufsichtsbehörde die
+eine geeignete neue Fondsleitung oder Depotbank, so kann die Aufsichtsbehörde die
 Kollektivanlageverträge mit Rechten und Pflichten auf diese übertragen.
 2 Tritt die neue Fondsleitung in die Kollektivanlageverträge ein, so gehen die Forde-
 
@@ -845,6 +854,7 @@ Einhaltung der Anlagevorschriften
 (Art. 43 AFG)
 
 1 Die im 3. Kapitel aufgeführten prozentualen Beschränkungen beziehen sich auf das
+
 Gesamtfondsvermögen zu Verkehrswerten; sie müssen ständig eingehalten werden.
 2 Werden die Beschränkungen durch Marktveränderungen oder Veränderungen des
 
@@ -919,8 +929,7 @@ b.
 
 Forderungsrechten, die keine Geldmarktinstrumente sind und die ihren
 Merkmalen nach Effekten gleichgestellt werden können, die veräusser- und
-übertragbar sind und deren Wert bei jeder Ausgabe oder Rücknahme der
-Anteile bestimmt werden kann.
+übertragbar sind und deren Wert bei jeder Ausgabe oder Rücknahme der Anteile bestimmt werden kann.
 
 5 Anlagen nach Absatz 4 dürfen zusammen 10 Prozent des Fondsvermögens nicht
 
@@ -928,7 +937,6 @@ Anteile bestimmt werden kann.
 6 Effektenfonds dürfen nicht in Edelmetallzertifikate oder andere Warenpapiere in-
 
 vestieren.
-
 22
 
 Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
@@ -937,7 +945,6 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 
 13
 
 951.311
-
 Art. 3223
 
 Kredit
@@ -962,14 +969,17 @@ marktkonforme, fachlich qualifizierte Abwicklung der Effektenleihe und des Pensi
 2
 
 Banken, Broker, Versicherungsgesellschaften und Effektenclearing-Organisationen
-dürfen bei der Effektenleihe als Borger herangezogen werden, sofern sie auf die Effektenleihe spezialisiert sind und Sicherheiten leisten, die dem Umfang und dem Risiko der beabsichtigten Geschäfte entsprechen. Unter den gleichen Bedingungen
+dürfen bei der Effektenleihe als Borger herangezogen werden, sofern sie auf die
+Effektenleihe spezialisiert sind und Sicherheiten leisten, die dem Umfang und dem
+Risiko der beabsichtigten Geschäfte entsprechen. Unter den gleichen Bedingungen
 darf das Pensionsgeschäft mit den genannten Instituten abgewickelt werden.
 
 3
 Die Effektenleihe und das Pensionsgeschäft sind in einem standardisierten Rahmenvertrag zu regeln.
 4
 
-Die Effektenleihe und das Pensionsgeschäft als Reverse Repo gelten nicht als Kreditgewährung im Sinne von Artikel 34 Absatz 1.
+Die Effektenleihe und das Pensionsgeschäft als Reverse Repo gelten nicht als
+Kreditgewährung im Sinne von Artikel 34 Absatz 1.
 
 5
 
@@ -1009,11 +1019,11 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 
 
 Anlagefonds – V
 
-Derivative Finanzinstrumente25
-
 Art. 36
 
+Derivative Finanzinstrumente25
 (Art. 34 Abs.2 Bst.e AFG)
+
 1 Derivative Finanzinstrumente sind im Rahmen der ordentlichen Verwaltung des
 
 Fondsvermögens zugelassen, wenn:
@@ -1021,7 +1031,10 @@ a.
 
 sie direkt oder indirekt Effekten im Sinn von Artikel 31 Absatz 1 zum Gegenstand haben; und
 
-b. 26 ...
+b.
+
+...26
+
 c.
 
 sie an einer Börse oder an einem anderen geregelten, dem Publikum offenstehenden Markt gehandelt werden, oder die Institution, mit welcher die
@@ -1035,7 +1048,8 @@ durch Vermögenswerte des Fonds gedeckt sind.
 3 Ihr Einsatz ist auch zur Deckung von Währungsrisiken möglich.
 4
 
-Warrants im Sinne von Artikel 31 Absatz 1 Buchstabe b sind wie derivative Finanzinstrumente zu behandeln.28
+Warrants im Sinne von Artikel 31 Absatz 1 Buchstabe b sind wie derivative
+Finanzinstrumente zu behandeln.28
 
 Art. 36a29
 
@@ -1081,7 +1095,6 @@ Eingefügt durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS
 15
 
 951.311
-
 Art. 37
 
 Kredit
@@ -1092,13 +1105,17 @@ b. Beschränkung der Anlagen in Effekten desselben Emittenten30
 1 Effektenfonds dürfen höchstens 10 Prozent des Fondsvermögens in Effekten des-
 
 selben Emittenten anlegen. Dabei darf der Gesamtwert der Effekten von Emittenten,
-in deren Effekten mehr als 5 Prozent des Fondsvermögens investiert sind,
-40 Prozent des Fondsvermögens nicht übersteigen.
-2 Sie dürfen höchstens 35 Prozent des Fondsvermögens in Effekten desselben Emit-
+in deren Effekten mehr als 5 Prozent des Fondsvermögens investiert sind, 40 Prozent
+des Fondsvermögens nicht übersteigen.
+2 Sie
 
-tenten anlegen, sofern diese von einem Staat oder einer öffentlichrechtlichen Körperschaft aus der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) oder von internationalen Organisationen öffentlichrechtlichen Charakters, denen die Schweiz oder ein Mitgliedstaat der Europäischen Union angehören,
-begeben oder garantiert werden. Sie führen den Emittenten oder den Garanten im
-Fondsreglement und im Prospekt auf.
+dürfen höchstens 35 Prozent des Fondsvermögens in Effekten desselben
+Emittenten anlegen, sofern diese von einem Staat oder einer öffentlichrechtlichen
+Körperschaft aus der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) oder von internationalen Organisationen öffentlichrechtlichen
+Charakters, denen die Schweiz oder ein Mitgliedstaat der Europäischen Union
+angehören, begeben oder garantiert werden. Sie führen den Emittenten oder den
+Garanten im Fondsreglement und im Prospekt auf.
+
 3 Die Beschränkungen der Absätze 1 und 2 dürfen nicht kumuliert werden.
 4 Bei Fonds mit verschiedenen Segmenten gelten diese Beschränkungen für jedes
 
@@ -1162,15 +1179,17 @@ nachweist, dass sie den wesentlichen Einfluss nicht ausübt.
 rechtslosen Beteiligungspapiere und der Schuldverschreibungen eines einzigen
 Emittenten erwerben.
 4 Die Beschränkung nach Absatz 3 gilt nicht, wenn sich im Zeitpunkt des Erwerbs
+
 der Bruttobetrag der Schuldverschreibungen nicht berechnen lässt.
 5 Die Beschränkungen nach den Absätzen 1 und 3 sind nicht anwendbar auf Effek-
 
-ten, die von einem Staat oder einer öffentlichrechtlichen Körperschaft aus der
-OECD oder von internationalen Organisationen öffentlichrechtlichen Charakters,
-denen die Schweiz oder ein Mitgliedstaat der Europäischen Union angehören, begeben oder garantiert werden.
+ten, die von einem Staat oder einer öffentlichrechtlichen Körperschaft aus der OECD
+oder von internationalen Organisationen öffentlichrechtlichen Charakters, denen die
+Schweiz oder ein Mitgliedstaat der Europäischen Union angehören, begeben oder
+garantiert werden.
 Art. 40
 
-e. Anlagen von Effektenfonds in anderen Anlagefonds33
+e. Anlagen von Effektenfonds in anderen Effektenfonds33
 (Art. 34 Abs. 1 AFG)
 
 1 Unter Vorbehalt von Artikel 41 darf die Fondsleitung eines Effektenfonds höch-
@@ -1192,7 +1211,6 @@ f. Effekten-Dachfonds (funds of ucits)34
 1 Effekten-Dachfonds sind Effektenfonds, die ihr Vermögen ausschliesslich in An-
 
 teilen anderer Effektenfonds anlegen.
-2 Die Fondsleitung von Effekten-Dachfonds darf:
 
 32
 33
@@ -1210,6 +1228,8 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 
 951.311
 
 Kredit
+
+2 Die Fondsleitung von Effekten-Dachfonds darf:
 
 a.
 
@@ -1240,15 +1260,15 @@ Grundsätze
 1 Anlagefonds im Sinne von Artikel 35 des Gesetzes dürfen dauernd unbeschränkt
 
 flüssige Mittel halten, soweit dies das Anlageziel des Fonds erfordert.
-2 Die Fondsleitung darf Kredite in
+2 Die
 
-der Höhe von nicht mehr als 25 Prozent des
+Fondsleitung darf Kredite in der Höhe von nicht mehr als 25 Prozent des
 Fondsvermögens aufnehmen. Die Aufsichtsbehörde kann in begründeten Einzelfällen die Aufnahme höherer Kredite gestatten oder, insbesondere wenn mit den vorgesehenen Anlagen eine zusätzliche Hebelwirkung verbunden ist, deren Herabsetzung
 verlangen.35
 
-3 Anlagen, die nicht an einer Börse oder einem andern geregelten, dem Publikum of-
+3 Anlagen, die nicht an einer Börse oder einem andern geregelten, dem Publikum
 
-fenstehenden Markt gehandelt werden oder für die kein Kurs erhältlich ist, werden
+offenstehenden Markt gehandelt werden oder für die kein Kurs erhältlich ist, werden
 zum Wert, der für sie bei sorgfältigem Verkauf erzielt würde, bewertet. Das Fondsreglement umschreibt die Art der Bewertung.
 4 Die Fondsleitung regelt die Art und Höhe der zulässigen Leerverkäufe im Fonds-
 
@@ -1259,6 +1279,11 @@ Zugelassene Anlagen
 (Art. 35 AFG)
 
 Als Anlagen von übrigen Fonds sind zugelassen:
+
+35
+
+18
+
 a.
 
 Anlagen im Sinne von Artikel 31, ohne dass die für Effektenfonds geltenden
@@ -1268,22 +1293,15 @@ b.
 
 Edelmetalle;
 
-c. 36 derivative Finanzinstrumente, deren Wert vom Preis der zu Grunde liegenden Vermögenswerte (z. B. Effekten, Commodities, Edelmetalle etc.) oder
-von Referenzsätzen (z. B. Zinsen, Währungen, Indizes usw.) abgeleitet wird;
-35
-36
-
-18
-
 Fassung des Satzes gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2713).
-Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2713).
 
 951.311
 
 Anlagefonds – V
 
+c.36 derivative Finanzinstrumente, deren Wert vom Preis der zu Grunde liegenden Vermögenswerte (z. B. Effekten, Commodities, Edelmetalle etc.) oder
+von Referenzsätzen (z. B. Zinsen, Währungen, Indizes usw.) abgeleitet wird;
 d.37 ...
 e.38 Anteile an anderen Anlagefonds.
 Art. 44
@@ -1297,8 +1315,7 @@ Fondsleitung und ihrer Beauftragten
 schäftsführende Personen umfassen, die:
 a.
 
-im Bereich der beabsichtigten Anlagen über eine gründliche Ausbildung
-verfügen; und
+im Bereich der beabsichtigten Anlagen über eine gründliche Ausbildung verfügen; und
 
 b.
 
@@ -1327,6 +1344,7 @@ Zugelassene Anlagen und Beschränkungen
 
 1 Als Anlagen von Immobilienfonds sind zugelassen:
 
+36
 37
 38
 
@@ -1337,6 +1355,18 @@ Wohnbauten, Geschäftshäuser sowie gewerblich genutzte Grundstücke, soweit die
 b.
 
 Stockwerkeigentum;
+
+Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2713).
+Aufgehoben durch Ziff. I der V vom 25. Okt. 2000 (AS 2000 2713).
+Eingefügt durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2713).
+
+19
+
+951.311
+
+Kredit
 
 c.
 
@@ -1351,16 +1381,6 @@ e.
 
 Schuldbriefe oder andere vertragliche Grundpfandrechte bis höchstens
 10 Prozent des Fondsvermögens.
-
-Aufgehoben durch Ziff. I der V vom 25. Okt. 2000 (AS 2000 2713).
-Eingefügt durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2713).
-
-19
-
-951.311
-
-Kredit
 
 2 Bauland (inkl. Abbruchobjekte), angefangene Bauten und mit Baurechten belastete
 
@@ -1405,13 +1425,6 @@ liche Forderungen aus gekündigten Anteilen.
 2 Als kurzfristige festverzinsliche Effekten gelten Forderungsrechte mit einer Lauf-
 
 zeit oder Restlaufzeit bis zu zwölf Monaten.
-3 Als kurzfristig verfügbare Mittel gelten Kasse, Postscheckguthaben und Bankgut-
-
-haben auf Sicht und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte
-Kreditlimiten einer Bank bis zu höchstens 10 Prozent des Fondsvermögens. Die
-Kreditlimiten sind der Höchstgrenze der zulässigen Verpfändung nach Artikel 40
-Absatz 3 des Gesetzes anzurechnen.
-
 39
 
 20
@@ -1422,6 +1435,12 @@ SR 210
 
 Anlagefonds – V
 
+3 Als kurzfristig verfügbare Mittel gelten Kasse, Postscheckguthaben und Bankgut-
+
+haben auf Sicht und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte
+Kreditlimiten einer Bank bis zu höchstens 10 Prozent des Fondsvermögens. Die
+Kreditlimiten sind der Höchstgrenze der zulässigen Verpfändung nach Artikel 40
+Absatz 3 des Gesetzes anzurechnen.
 4 Zur Sicherstellung von bevorstehenden Bauvorhaben können festverzinsliche Effekten
 
 mit einer Laufzeit oder einer Restlaufzeit von bis zu 24 Monaten gehalten werden.
@@ -1452,7 +1471,8 @@ Gesellschaften, von den Immobiliengesellschaften der von diesen verwalteten Anla
 
 b.
 
-ein anerkanntes Diplom besitzt (z. B. Architekten-, Ingenieur- oder Immobilientreuhänderdiplom) oder sich auf andere Weise über die nötige Sachkunde ausweisen kann;
+ein anerkanntes Diplom besitzt (z. B. Architekten-, Ingenieur- oder Immobilientreuhänderdiplom) oder sich auf andere Weise über die nötige Sachkunde
+ausweisen kann;
 
 c.
 
@@ -1472,6 +1492,7 @@ Ausstand der Schätzungsexperten
 (Art. 39 Abs. 6 AFG)
 
 1 Im Fall von Interessenkonflikten haben die Schätzungsexperten in den Ausstand zu
+
 treten.
 2 Ein Interessenkonflikt wird insbesondere vermutet, wenn der Schätzungsexperte:
 
@@ -1487,20 +1508,17 @@ Käufer oder Verkäufer des zu schätzenden Objektes ist oder war;
 c.
 
 als Vertreter oder Berater des Käufers oder des Verkäufers tätig ist oder war;
-
-d.
-
-an Unternehmen beteiligt ist oder war, die am Bauprojekt mitwirken oder
-mitwirkten.
-
 21
 
 951.311
+d.
 
 Art. 52
 
 Kredit
 
+an Unternehmen beteiligt ist oder war, die am Bauprojekt mitwirken oder
+mitwirkten.
 Honorar der Schätzungsexperten
 (Art. 39 Abs. 6 AFG)
 
@@ -1582,9 +1600,9 @@ Art. 56
 Bewilligungsvoraussetzungen
 (Art. 45 Abs. 3 und 4 AFG)
 
-1 Die Aufsichtsbehörde erteilt einer natürlichen Person die Bewilligung als Vertre-
+1 Die Aufsichtsbehörde erteilt einer natürlichen Person die Bewilligung als Vertreter,
 
-ter, wenn sie sich ausweisen kann über:
+wenn sie sich ausweisen kann über:
 a.
 
 einen guten Ruf;
@@ -1630,7 +1648,8 @@ Art. 58
 Zahlstelle
 (Art. 45 Abs. 4 AFG)
 
-Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes41 vorzusehen.
+Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes vom 8. November 193441
+vorzusehen.
 Art. 59
 
 Name des Anlagefonds
@@ -1649,9 +1668,9 @@ SR 952.0
 
 951.311
 
-Art. 60
-
 Kredit
+
+Art. 60
 
 Altrechtliche Anlagefonds ohne ähnliche Aufsicht im Herkunftsland
 (Art. 45 Abs. 6 AFG)
@@ -1695,9 +1714,9 @@ Jahresrechnung.
 
 Segment gesondert Buch führen.
 3 Die Bestimmungen des Obligationenrechts42 über die kaufmännische Buchführung
-
 sowie die Grundsätze der ordnungsmässigen Rechnungslegung (Art. 662a OR) sind
 sinngemäss anwendbar, soweit nicht das Gesetz oder die Verordnungen davon abweichen.
+
 Art. 63
 
 Bewertung des Fondsvermögens und der -anteile
@@ -1747,15 +1766,12 @@ Konsolidierte Rechnung der Immobilienfonds
 (Art. 49 AFG)
 
 1 Für jeden Immobilienfonds und die zu ihm gehörenden Immobiliengesellschaften
-
 ist auf das Ende des Rechnungsjahres nach anerkannten Grundsätzen eine konsolidierte Rechnung zu erstellen.
 2 Die zum Immobilienfonds gehörenden Immobiliengesellschaften haben ihre Rech-
 
 nung auf den gleichen Tag wie der Anlagefonds abzuschliessen; die Aufsichtsbehörde kann Ausnahmen bewilligen, sofern Gewähr geboten wird, dass trotzdem eine
 konsolidierte Rechnung erstellt werden kann.
-3 Erwirbt die Fondsleitung die Beteiligung an einer Immobiliengesellschaft über de-
-
-ren Buchwert, so werden in der konsolidierten Rechnung das Aktienkapital und die
+3 Erwirbt die Fondsleitung die Beteiligung an einer Immobiliengesellschaft über deren Buchwert, so werden in der konsolidierten Rechnung das Aktienkapital und die
 vor der Zugehörigkeit zum Anlagefonds gebildeten Reserven der Immobiliengesellschaft mit dem Gestehungspreis der Beteiligung verrechnet und der auf dem Beteiligungskonto verbleibende Rest den in der Rechnung der Immobiliengesellschaft unterbewerteten Aktiven zugeschlagen.
 
 25
@@ -1771,6 +1787,7 @@ Grundsätze
 (Art. 48 und 49 AFG)
 
 1 Die Fondsleitung, die Depotbank sowie die Vertriebsträger müssen Interessenten
+
 vor Vertragsabschluss den Jahres- und Halbjahresbericht kostenlos zur Verfügung
 halten.
 2 Bei Fonds mit verschiedenen Segmenten sind die Segmente im Jahres- und Halb-
@@ -1964,14 +1981,15 @@ c.
 
 nach Artikel 31 Absatz 3;
 
-d.
-
-nach Artikel 31 Absatz 4 Buchstabe a;
 27
 
 951.311
 
 Kredit
+
+d.
+
+nach Artikel 31 Absatz 4 Buchstabe a;
 
 e.
 
@@ -1992,9 +2010,12 @@ Art. 73
 Aufstellung der Käufe, Verkäufe und anderer Geschäfte
 (Art. 48 Abs. 1 Bst. d, 49 Abs. 5 AFG)
 
-1 Die Fondsleitung hat im Jahresbericht sämtliche Veränderungen in der Zusammensetzung des Fondsvermögens (Käufe, Verkäufe, Ausserbilanzgeschäfte, Gratisaktien,
-Bezugsrechte, Splits usw.) zu veröffentlichen. Dabei sind die einzelnen Vermögensgegenstände genau zu bezeichnen.
+1 Die Fondsleitung hat im Jahresbericht sämtliche Veränderungen in der Zusammen-
+
+setzung des Fondsvermögens (Käufe, Verkäufe, Ausserbilanzgeschäfte, Gratisaktien, Bezugsrechte, Splits usw.) zu veröffentlichen. Dabei sind die einzelnen
+Vermögensgegenstände genau zu bezeichnen.
 2 Bei Immobilienfonds ist jeder erworbene oder veräusserte Immobilienwert einzeln
+
 anzugeben. Auf Begehren eines Anlegers ist ihm der vereinbarte Preis bekanntzugeben.
 3 Bei Immobilienfonds sind Geschäfte zwischen Fonds, die von der gleichen oder
 
@@ -2083,10 +2104,8 @@ die Aufstellung der Käufe und Verkäufe richtig sind;
 
 c.
 
-die Angaben über die Hinterlegungsstellen und die Personen, an welche
-Anlageentscheide oder weitere Teilaufgaben delegiert wurden, sowie über
-Angelegenheiten von besonderer wirtschaftlicher und rechtlicher Bedeutung
-im Jahresbericht aufgeführt sind.
+die Angaben über die Hinterlegungsstellen und die Personen, an welche Anlageentscheide oder weitere Teilaufgaben delegiert wurden, sowie über Angelegenheiten von besonderer wirtschaftlicher und rechtlicher Bedeutung im
+Jahresbericht aufgeführt sind.
 
 2 Im Jahresbericht der Immobilienfonds hat die Revisionsstelle zudem zu bestätigen,
 
@@ -2120,7 +2139,6 @@ dieser Verordnung.
 29
 
 951.311
-
 Art. 78
 
 Kredit
@@ -2128,12 +2146,10 @@ Kredit
 Publikation des Ausgabe- und Rücknahmepreises
 (Art. 51 AFG)
 
-1 Die Fondsleitung publiziert die Ausgabe- und
+1 Die Fondsleitung publiziert die Ausgabe- und Rücknahmepreise gemeinsam bei
 
-Rücknahmepreise gemeinsam bei
 jeder Ausgabe und Rücknahme von Anteilen in der im Fondsreglement bezeichneten
 Tages- oder Wochenzeitung.
-
 2 Für Effekten- und übrige Fonds publiziert sie die Preise mindestens zweimal im
 
 Monat. Für Immobilienfonds richtet sich die Publikation nach Artikel 41 Absatz 2
@@ -2179,9 +2195,8 @@ im Rechtswesen verfügen;
 
 c.
 
-die leitenden Revisoren einen guten Ruf haben und sich durch den Besitz
-des eidgenössischen Diploms für Bücherexperten, eines gleichwertigen ausländischen Diploms oder auf andere Weise über gründliche Kenntnisse im
-Revisionsfach ausweisen können;
+die leitenden Revisoren einen guten Ruf haben und sich durch den Besitz des
+eidgenössischen Diploms für Bücherexperten, eines gleichwertigen ausländischen Diploms oder auf andere Weise über gründliche Kenntnisse im Revisionsfach ausweisen können;
 
 d.
 
@@ -2209,12 +2224,11 @@ sie sich ausschliesslich der Revisionstätigkeit und den damit unmittelbar im
 Zusammenhang stehenden Geschäften, wie Kontrollen, Liquidationen und
 Sanierungen widmet. Die Besorgung von eigentlichen Bank- und Effektenhandelsgeschäften sowie von Vermögensverwaltungen ist ihr nicht gestattet.
 
-2 Gesellschaften, die aufgrund des Bankengesetzes43 als Revisionsstellen von Ban-
+2 Gesellschaften, die aufgrund des Bankengesetzes vom 8. November 193443 als
+Revisionsstellen von Banken anerkannt sind, bedürfen für die Revision der Anlagefonds und der Fondsleitungen keiner besonderen Bewilligung.
+3 Für Fonds mit besonderem Risiko (Art. 35 Abs. 6 AFG) kann die Aufsichtsbehörde
 
-ken anerkannt sind, bedürfen für die Revision der Anlagefonds und der Fondsleitungen keiner besonderen Bewilligung.
-3 Für Fonds mit besonderem Risiko (Art. 35 Abs. 6 AFG) kann die Aufsichtsbehör-
-
-de zusätzliche Anforderungen aufstellen.
+zusätzliche Anforderungen aufstellen.
 Art. 81
 
 Unabhängigkeit der Revisionsstelle
@@ -2225,19 +2239,19 @@ Unabhängigkeit der Revisionsstelle
 wenn:
 a.
 
-sie selbst, die Mitglieder ihrer Verwaltung und Geschäftsführung und die
-leitenden Revisoren an der zu prüfenden Fondsleitung und den mit ihr im
-gleichen Konzern zusammengefassten Gesellschaften nicht beteiligt und von
-deren Verwaltung und Geschäftsführung unabhängig sind;
+sie selbst, die Mitglieder ihrer Verwaltung und Geschäftsführung und die leitenden Revisoren an der zu prüfenden Fondsleitung und den mit ihr im gleichen Konzern zusammengefassten Gesellschaften nicht beteiligt und von deren Verwaltung und Geschäftsführung unabhängig sind;
 
 b.
 
 die aus dem Revisionsauftrag einer Fondsleitung und der mit ihr im gleichen
 Konzern zusammengefassten Gesellschaften zu erwartenden jährlichen Honorareinnahmen nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen ausmachen; die Aufsichtsbehörde kann Ausnahmen bewilligen.
 
-2 Die Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des zu
+2 Die
+
+Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des zu
 prüfenden Anlagefonds oder der Fondsleitung noch sonstige Aufgaben übernehmen,
 die mit dem Prüfungsauftrag unvereinbar sind.
+
 3 Die
 
 Vereinbarung einer Pauschalentschädigung oder eines bestimmten Zeitaufwandes für die Revision ist untersagt.
@@ -2259,7 +2273,6 @@ SR 952.0
 31
 
 951.311
-
 Art. 83
 
 Kredit
@@ -2267,10 +2280,12 @@ Kredit
 Bezeichnung der Revisionsstelle
 (Art. 52 AFG)
 
-1 Die Fondsleitungen haben spätestens auf Beginn des Rechnungsjahres der von ih-
+1 Die
 
-nen verwalteten Anlagefonds eine anerkannte Revisionsstelle mit der Revision nach
-den Artikeln 52 ff. des Gesetzes zu beauftragen.
+Fondsleitungen haben spätestens auf Beginn des Rechnungsjahres der von
+ihnen verwalteten Anlagefonds eine anerkannte Revisionsstelle mit der Revision
+nach den Artikeln 52 ff. des Gesetzes zu beauftragen.
+
 2 Die Aufsichtsbehörde kann die Revisionsstelle für die Durchführung einer ausser-
 
 ordentlichen Revision nach Artikel 61 Absatz 1 des Gesetzes selbst bezeichnen; in
@@ -2300,7 +2315,8 @@ zu verlangen;
 
 d.
 
-der Aufsichtsbehörde über die Fortführung des Anlagefonds oder dessen Liquidation Antrag zu stellen;
+der Aufsichtsbehörde über die Fortführung des Anlagefonds oder dessen
+Liquidation Antrag zu stellen;
 
 e.
 
@@ -2324,53 +2340,8 @@ geführt werden, sofern kein anderer Rechtsbehelf gegeben ist.
 
 Anlagefonds – V
 
-7. Kapitel:
-Verhältnis der Fondsleitungen zur Schweizerischen Nationalbank
-Art. 8544
-
-(Art. 64 AFG)
-
-1
-
-Die Fondsleitungen und die Vertreter der ausländischen Anlagefonds sind verpflichtet, der Schweizerischen Nationalbank regelmässige Meldungen über die von
-ihnen verwalteten bzw. vertretenen Anlagefonds zu erstatten. Die Schweizerische
-Nationalbank legt den Inhalt der Meldungen fest. Diese können insbesondere die
-folgenden Angaben beinhalten:
-a.
-
-den Bestand der ausgegebenen Anteile und deren Verkehrswert am letzten
-Tag der Berichtsperiode, gegliedert nach In- und Ausland;
-
-b.
-
-die Anzahl und den Betrag der in der Berichtsperiode neu ausgegebenen und
-zurückgenommenen Anteile, gegliedert nach In- und Ausland;
-
-c.
-
-den Bestand des Fondsvermögens am letzten Tag der Berichtsperiode, mindestens gegliedert nach in- und ausländischen Anlagen, Anlagekategorien,
-Verbindlichkeiten, Ausserbilanzgeschäften und Anlagewährungen;
-
-d.
-
-die Erfolgsrechnung für die Berichtsperiode, mindestens gegliedert nach
-Anlageerträgen, Vergütungen, Aufwendungen, realisierten und nicht realisierten Kapitalgewinnen bzw. -verlusten.
-
-2
-
-Die Schweizerische Nationalbank kann weitere statistische Meldungen einverlangen, soweit diese ihr die Erfüllung der in Artikel 2 des Nationalbankgesetzes vom
-23. Dezember 195345 umschriebenen Aufgabe erleichtern.
-
-3
-
-Sie legt die Häufigkeit sowie die Art und Weise der Meldungen fest.
-
-4
-
-Sie kann Organisationen, die einer angemessenen Aufsicht unterstehen, für die
-Durchführung der Erhebungen beiziehen. Dabei gelangt die Verordnung vom
-30. Juni 199346 über die Durchführung von statistischen Erhebungen des Bundes zur
-Anwendung.
+7. Kapitel:44 ...
+Art. 85
 
 8. Kapitel: Schlussbestimmungen
 Art. 86
@@ -2378,35 +2349,15 @@ Art. 86
 Aufhebung bisherigen Rechtes
 
 Es werden aufgehoben:
-
-44
-45
-46
-47
-48
-
 a.
 
-die Verordnung vom 20. Januar 196747 über die Anlagefonds;
+die Verordnung vom 20. Januar 196745 über die Anlagefonds;
 
 b.
 
-die Verordnung vom 23. Dezember 198048 über Geldmarkt-Buchforderungen als Anlagen für Anlagefonds.
-
-Fassung gemäss Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2713).
-SR 951.11
-SR 431.012.1
-[AS 1967 135, 1971 141 Art. 16 Abs. 2, 1985 1769]
-[AS 1981 61]
-
-33
-
-951.311
+die Verordnung vom 23. Dezember 198046 über Geldmarkt-Buchforderungen als Anlagen für Anlagefonds.
 
 Art. 87
-
-Kredit
 
 Übergangsbestimmungen
 
@@ -2448,22 +2399,39 @@ die Revisionsstellen die Vorschrift betreffend das Mindestgrund- oderstammkapita
 6 Innerhalb von fünf Jahren ab Inkrafttreten dieser Verordnung müssen bestehende
 
 Immobilienfonds die Risikoverteilungsvorschriften (Art. 46) einhalten.
-7 Sämtliche Rechnungslegungs- und
 
-Publizitätsvorschriften (Art. 3 Abs. 4, 62–78)
+44
+45
+46
+
+Aufgehoben durch Ziff. I der V vom 24. März 2004, mit Wirkung seit 1. Mai 2004
+(AS 2004 2073).
+[AS 1967 135, 1971 141 Art. 16 Abs. 2, 1985 1769]
+[AS 1981 61]
+
+33
+
+951.311
+
+Kredit
+
+7 Sämtliche
+
+Rechnungslegungs- und Publizitätsvorschriften (Art. 3 Abs. 4, 62–78)
 sind im ersten Geschäftsbericht nach Abschluss des ersten vollen Rechnungsjahres
 unter neuem Recht zu erfüllen.
-8 Die Bestimmungen von Artikel 36 Absatz 4 und 36a sind ab dem 1. Juli 2001 ein-
 
-zuhalten, und zwar unabhängig von einer allenfalls hängigen Änderung des
-Fondsreglementes.49
+8 Die Bestimmungen von Artikel 36 Absatz 4 und 36a sind ab dem 1. Juli 2001
+
+einzuhalten, und zwar unabhängig von einer allenfalls hängigen Änderung des
+Fondsreglementes.47
 Art. 88
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-49
+47
 
 34
 
@@ -2473,7 +2441,6 @@ Eingefügt durch Ziff. I der V vom 25. Okt. 2000, in Kraft seit 1. Jan. 2001
 Anlagefonds – V
 
 951.311
-
 Anhang
 (Art. 77)
 
@@ -2481,31 +2448,16 @@ Mindestinhalt des Prospektes
 Der Prospekt muss neben dem in Gesetz und Verordnung vorgeschriebenen Inhalt
 folgendes enthalten:
 1
+
+Informationen über den Anlagefonds
+
 1.1
 1.2
-1.3
-1.4
-1.5
-1.6
 
-1.7
-1.8
-1.9
-1.10
 1.11
 1.12
 1.13
-2
-2.1
-2.2
-2.3
-2.4
-2.5
-3
-3.1
-3.2
 
-Informationen über den Anlagefonds
 Gründungsdatum;
 bei Fonds mit bestimmter Laufzeit deren Dauer (Art. 29 Abs. 1 Bst. b
 AFG);
@@ -2525,7 +2477,15 @@ Umschreibung der Anlageziele, der Anlagepolitik und deren Beschränkung, der zul
 Angaben über die Vermögensbewertung;
 Angaben über zulasten des Fonds gehende Vergütungen an Dritte;
 Angabe der Fondskategorie (Effekten-, übrige oder Immobilienfonds).
+
+2
+
 Informationen über die Fondsleitung
+
+2.1
+2.2
+2.3
+
 Gründungszeitpunkt, Rechtsform, Sitz und Hauptverwaltung;
 Angaben über weitere von der Fondsleitung verwaltete Fonds;
 Name und Funktion der Mitglieder der Verwaltungs- und Leitungsorgane
@@ -2533,7 +2493,26 @@ sowie deren relevante Tätigkeiten ausserhalb der Fondsleitung;
 Höhe des gezeichneten und des einbezahlten Kapitals;
 Personen, an welche die Anlageentscheide sowie weitere Teilaufgaben
 delegiert worden sind.
+
+1.3
+1.4
+1.5
+1.6
+
+1.7
+1.8
+1.9
+1.10
+
+2.4
+2.5
+3
+
 Informationen über die Depotbank
+
+3.1
+3.2
+
 Rechtsform und Ort der Hauptverwaltung;
 Haupttätigkeit.
 
@@ -2541,15 +2520,15 @@ Haupttätigkeit.
 
 951.311
 
-4
-4.1
-4.2
-4.3
-4.4
-
 Kredit
 
+4
+
 Informationen über Dritte, deren Vergütung dem Fonds belastet wird
+
+4.1
+4.2
+
 Name;
 für die Anleger wesentliche Vertragselemente zwischen Fondsleitung und
 Dritten, ausgenommen Vergütungsregelungen;
@@ -2557,8 +2536,12 @@ weitere bedeutende Tätigkeiten der Dritten;
 Fachkenntnisse mit Verwaltungs- und Entscheidungsaufgaben versehener
 Dritter.
 
+4.3
+4.4
 5
+
 Weitere Informationen
+
 Im Prospekt sind Angaben über Vorkehrungen betreffend Zahlungen an die Anleger,
 betreffend die Rücknahme von Anteilen sowie Informationen und Publikationen
 über einen Fonds sowohl in bezug auf den Sitzstaat als auch auf einen Drittstaat zu
