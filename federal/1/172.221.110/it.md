@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/52"
 title: "Ordinanza del 30 novembre 2001 concernente la conversione del sistema di retribuzione del personale federale e l'assicurazione dello stipendio (Ordinanza sulla conversione del sistema salariale, OCSS)"
 short: "OCStip"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20020101-it-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20030601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ Ordinanza
 concernente la conversione del sistema di retribuzione
 del personale federale e l’assicurazione dello stipendio
 (Ordinanza sulla conversione del sistema salariale, OCSS)
-del 30 novembre 2001 (Stato 19 febbraio 2002)
+del 30 novembre 2001 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 3 dell’ordinamento dei funzionari del 30 giugno 19271
 (OF),
-visto l’articolo 23 capoverso 1 lettera b dell’ordinanza del 24 agosto 19942 concernente la Cassa pensioni della Confederazione (Statuti della CPC),
+visto l’articolo 23 capoverso 1 lettera b dell’ordinanza del 24 agosto 19942
+concernente la Cassa pensioni della Confederazione (Statuti della CPC),
 ordina:
 
 Art. 1
@@ -102,29 +103,7 @@ secondo l’OPers10.
 
 che non sono elencati nell’allegato 1 sono soppressi il 1° gennaio 2002, sempreché
 il nuovo diritto non disponga altrimenti.
-Art. 3
-
-Stipendi e supplementi di stipendio assicurati
-
-Sono assicurati:
-a.
-
-gli stipendi e i supplementi di stipendio definiti nell’allegato 2;
-
-b.
-
-gli stipendi e le indennità ricorrenti assicurati prima del 1° gennaio 2002;
-
-c.
-
-le componenti dello stipendio e i supplementi di stipendio che sono stati dichiarati assicurati dai dipartimenti in virtù degli articoli 114-116 OPers11 o
-di altre basi legali;
-
-d.
-
-le indennità speciali versate dopo il 1° gennaio 2002 in virtù dell’articolo 48
-OPers che i dipartimenti, d’intesa con il DFF, hanno dichiarato assicurate.
-
+Art. 311
 Art. 4
 
 Entrata in vigore
@@ -141,7 +120,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 RS 142.317
 RS 173.110
 RS 172.220.111.3
-RS 172.220.111.3
+Abrogato dall’art. 8 dell’O del 18 dic. 2002 sull’assicurazione degli impiegati
+dell’Amministrazione federale nella Cassa pensioni della Confederazione PUBLICA
+(RS 172.222.020).
 
 172.221.110
 
@@ -154,6 +135,8 @@ Tavola di concordanza
 Sistema di retribuzione fondato sull’ordinamento
 dei funzionari
 
+Nuovo sistema salariale fondato sull’OPers
+
 a.
 
 Stipendio
@@ -165,8 +148,7 @@ Stipendio
 b.
 
 Aumenti eccezionali per assumere
-o mantenere funzionari
-di qualità
+o mantenere funzionari di qualità
 (art. 36 cpv. 3)
 
 Indennità speciali
@@ -190,8 +172,7 @@ Evoluzione dello stipendio
 
 e.
 
-Aumento straordinario di stipendio
-(art. 41)
+Aumento straordinario di stipendio (art. 41)
 
 Evoluzione dello stipendio
 (art. 39)
@@ -206,14 +187,17 @@ Assegni di custodia
 
 g.
 
-Indennità per il servizio domenicale Indennità per il lavoro domenicale e
-notturno e per il servizio di picchetto
-o notturno (art. 44 cpv. 1 lett. d)
+Indennità per il servizio domenicale
+o notturno (art. 44 cpv. 1 lett. d) e il servizio
+di picchetto (art. 5 dell’ordinanza del
+4 novembre 199113 concernente il servizio
+di picchetto nell’Amministrazione generale
+della Confederazione)
+
+Indennità per il lavoro
+domenicale e notturno e per il
+servizio di picchetto
 (art. 45)
-e il servizio di picchetto
-(art. 5 dell’ordinanza del 4 novembre
-199113 concernente il servizio
-di picchetto nell’Amministrazione generale della Confederazione)
 
 h.
 
@@ -221,59 +205,58 @@ Indennità ricorrente per prestazioni
 straordinarie
 (art. 44 cpv. 1 lett. f)
 
-i.
-
-12
-13
-
-Nuovo sistema salariale fondato sull’OPers
-
-Indennità in funzione del mercato
-del lavoro
-(art. 50)
-
 Indennità speciali
 (art. 48)
-Indennità in funzione del mercato del
-lavoro
-(art. 50)
 
-Indennità ricorrente per la supplenza Indennità di funzione
-in una funzione assegnata a una
-(art. 46)
+i.
+
+Indennità ricorrente per la supplenza in una
+funzione assegnata a una
 classe superiore (art. 44 cpv. 1 lett. g)
+
+Indennità di funzione
+(art. 46)
+
+12
 
 Il n. dell’art. si riferisce all’OF, sempreché non sia indicata un’altra base legale
 (RS 172.221.10).
 [RU 1992 7. RU 2001 3198 art. 64 n. 8]
 
+13
+
+Indennità in funzione del
+mercato del lavoro
+(art. 50)
+
+Indennità in funzione del
+mercato del lavoro
+(art. 50)
+
 3
 
 172.221.110
 
+Personale federale
+
 Sistema di retribuzione fondato sull’ordinamento
 dei funzionari
 
-j.
-
-Personale federale
-
 Nuovo sistema salariale fondato sull’OPers
 
-Ricompense per prestazioni personali Evoluzione dello stipendio
-di valore eccezionale
+j.
+
+Evoluzione dello stipendio
 (art. 39)
+
+Ricompense per prestazioni personali di
+valore eccezionale
 (art. 44 cpv. 1bis)
+
 Premi per prestazioni
 (art. 47 cpv. 1 e 3)
 Premi di riconoscimento
 (art. 49)
-
-14
-
-15
-
-4
 
 k.
 
@@ -318,21 +301,19 @@ Stipendio
 
 p.
 
-Garanzia dello stipendio secondo
-gli articoli 9 e 10 dell’ordinanza
-del 18 ottobre 199515 sulle misure
-da adottare in favore del personale
-in caso di ristrutturazione
-nell’Amministrazione generale
-della Confederazione
+Garanzia dello stipendio secondo gli articoli 9
+e 10 dell’ordinanza del 18 ottobre 199515
+sulle misure da adottare in favore del
+personale in caso di ristrutturazione
+nell’Amministrazione generale della
+Confederazione
 
 Valutazione della funzione
 (art. 52 cpv. 7)
 
 q.
 
-Gratificazione per anzianità
-di servizio
+Gratificazione per anzianità di servizio
 (art. 49)
 
 Premi di fedeltà
@@ -341,123 +322,41 @@ Premi di fedeltà
 r.
 
 Lavoro aggiuntivo e lavoro supplementare
-(art. 8b
-Regolamento dei funzionari 1)
+(art. 8b Regolamento dei funzionari 1)
 
-Lavoro aggiuntivo e lavoro straordinario
+Lavoro aggiuntivo e lavoro
+straordinario
 (art. 65)
+
+14
+
+[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 135, 1974 1,
+1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
+1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
+1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,
+1995 3 3867 all. n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953.
+RU 2001 2197 all. n. I 2]
+[RU 1995 5111, 1997 2779, 1998 1866, 1999 704. RU 2001 2197 all. n. I 5]
+
+15
+
+4
 
 Piano sociale
 (art. 104 cpv. 5)
-
-[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 135, 1974 1,
-1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987
-941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3,
-1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364, 1995 3 3867 all. n. 8 5067,
-1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197 all. n. I 2]
-[RU 1995 5111, 1997 2779, 1998 1866, 1999 704. RU 2001 2197 all. n. I 5]
-
-172.221.110
 
 Ordinanza sulla conversione del sistema salariale
 
-Allegato 2
+172.221.110
+
+Allegato 216
 (Art. 3)
 
-Stipendi e supplementi di stipendio assicurati
-Sistema di retribuzione fondato sull’ordinamento
-dei funzionari
-
 16
-17
 
-Nuovo sistema salariale secondo l’OPers
-
-a.
-
-Stipendio16
-(art. 36)
-
-b.
-
-Aumenti ricorrenti per assumere
-Indennità speciali
-o mantenere funzionari di qualità deci- (art. 48)
-si prima del 1° gennaio 2002
-(art. 36 cpv. 3)
-
-c.
-
-Indennità di residenza
-(art. 37)
-
-Indennità di residenza
-(art. 43)
-
-d.
-
-Aumento ordinario di stipendio
-(art. 40)
-
-Evoluzione dello stipendio
-(art. 39)
-
-e.
-
-Aumento straordinario di stipendio
-(art. 41)
-
-Evoluzione dello stipendio
-(art. 39)
-
-f.
-
-Indennità ricorrenti assicurate
-per prestazioni straordinarie decise
-prima del 1° gennaio 2002
-(art. 44 cpv. 1 lett. f)
-
-Indennità speciali
-(art. 48)
-
-g.
-
-Compensazione del rincaro
-(art. 45 cpv. 3bis)
-
-Compensazione del rincaro
-(art. 44)
-
-h.
-
-Garanzia dello stipendio
-(art. 45 cpv. 4)
-
-Stipendio
-(art. 36)
-
-i.
-
-Garanzia dello stipendio
-(art. 10 dell’ordinanza
-del 18 ottobre 199517 sulle misure
-da adottare in favore del personale
-in caso di ristrutturazione
-nell’Amministrazione generale
-della Confederazione)
-
-Valutazione della funzione
-(art. 52 cpv. 7)
-
-Stipendio
-(art. 36)
-
-Piano sociale
-(art. 104 cpv. 5)
-
-Il n. dell’art. si riferisce all’OF, sempreché non sia indicata un’altra base legale
-(RS 172.221.10).
-[RU 1995 5111, 1997 2779, 1998 1866, 1999 704. RU 2001 2197 all. n. I 5]
+Abrogato dall’art. 8 dell’O del 18 dic. 2002 sull’assicurazione degli impiegati
+dell’Amministrazionefederale nella Cassa pensioni della Confederazione PUBLICA
+(RS 172.222.020).
 
 5
 
