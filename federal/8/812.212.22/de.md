@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020101-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ von Arzneimitteln
 812.212.22
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
-vom 9. November 2001 (Stand am 28. Dezember 2001)
+vom 9. November 2001 (Stand am 6. August 2002)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf die Artikel 11 Absatz 3, 17 Absatz 2, 60 und 82 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 20001 (HMG)
@@ -390,9 +390,6 @@ dass die Untersuchungen am Tier im Rahmen der Vorschriften und Empfehlungen durc
 und zur Gewährung einwandfreier Untersuchungsergebnisse massgebend
 sind;
 
-c.
-
-dass die Wirkung des Arzneimittels mit der eines Placebos oder den Auswirkungen einer Nichtbehandlung oder mit der Wirkung eines für diese
 SR 817.021.23
 
 5
@@ -401,7 +398,11 @@ SR 817.021.23
 
 Heilmittel
 
+c.
+
+dass die Wirkung des Arzneimittels mit der eines Placebos oder den Auswirkungen einer Nichtbehandlung oder mit der Wirkung eines für diese
 Zieltierart bereits zugelassenen Tierarzneimittels von bekanntem therapeutischem Wert verglichen worden ist;
+
 d.
 
 die Art und das Ausmass der therapeutischen Wirkung, einschliesslich der
@@ -455,10 +456,6 @@ arzneimittels eine Patienteninformation als Packungsbeilage beifügen. Sie muss 
 Patienteninformation auch den zur Verschreibung, Abgabe oder Anwendung von
 Humanarzneimitteln berechtigten Personen zur Verfügung stellen. Die Patienteninformation muss je nach Arzneimittelkategorie den Anforderungen nach Anhang 5
 entsprechen.
-2 Mit Bewilligung des Instituts kann bei Arzneiformen, die ausschliesslich von Ärzt-
-
-innen und Ärzten bzw. von Zahnärztinnen und Zahnärzten angewendet werden (z.B.
-Injektabilia, Infusionen), auf eine Packungsbeilage gemäss Absatz 1 verzichtet wer-
 
 6
 
@@ -466,7 +463,10 @@ Arzneimittel-Zulassungsverordnung
 
 812.212.22
 
-den. In diesem Fall ist der Packung die Arzneimittel-Fachinformation nach Artikel 13 beizufügen.
+2 Mit Bewilligung des Instituts kann bei Arzneiformen, die ausschliesslich von Ärzt-
+
+innen und Ärzten bzw. von Zahnärztinnen und Zahnärzten angewendet werden (z.B.
+Injektabilia, Infusionen), auf eine Packungsbeilage gemäss Absatz 1 verzichtet werden. In diesem Fall ist der Packung die Arzneimittel-Fachinformation nach Artikel 13 beizufügen.
 3 Das Institut kann auf die Forderung einer Packungsbeilage verzichten, wenn alle
 
 Angaben gemäss dieser Verordnung auf dem für die Abgabe an die Patientinnen und
@@ -520,20 +520,21 @@ wenn dies zur Gewährleistung der Arzneimittelsicherheit notwendig ist.
 3 Das Institut verfügt bei der Erteilung der Zulassung, ob ein Arzneimittel der be-
 
 hördlichen Chargenfreigabe untersteht oder nicht.
+
+7
+
+812.212.22
+
 Art. 19
+
+Heilmittel
 
 Gesuch
 
 Die Zulassungsinhaberin hat für jede Charge eines Arzneimittels nach Artikel 18,
 die in der Schweiz vertrieben werden soll, vorgängig eine Bewilligung des Instituts
 einzuholen.
-7
-
-812.212.22
-
 Art. 20
-
-Heilmittel
 
 Voraussetzung
 
@@ -561,7 +562,7 @@ freigegebenen Charge melden.
 
 immunologischen Arzneimitteln für die Verwendung am Menschen melden.
 
-6. Abschnitt: Schlussbestimmungen
+6. Abschnitt: Übergangs- und Schlussbestimmungen4
 Art. 23
 
 Inspektionen
@@ -572,22 +573,89 @@ dies für erforderlich erachtet.
 2 Die Durchführung von Inspektionen im Ausland und die Befugnisse der Inspekto-
 
 rinnen und Inspektoren richten sich nach den Artikeln 42 Absätze 2 und 3 und 43
-der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20014.
+der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20015.
+Art. 23a6
+
+Übergangsbestimmung
+
+1 Wer während der Übergangsfrist nach Artikel 95 Absatz 1 des HMG für ein Arz-
+
+neimittel, das bei der Interkantonalen Kontrollstelle für Heilmittel oder dem Bundesamt für Gesundheit registriert wurde, um die erstmalige Zulassung durch das Institut ersucht, muss vor Ablauf der Registrierung zusätzlich zu den Angaben und
+4
+5
+6
+
+8
+
+Fassung gemäss Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
+SR 812.212.1
+Eingefügt durch Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+Belegen für eine Verlängerung nach Artikel 9 Absatz 2 der Arzneimittelverordnung
+vom 17. Oktober 20017 für diejenigen Anforderungen Angaben und Belege einreichen, welche durch das HMG und die darauf gestützten Ausführungsbestimmungen
+neu eingeführt wurden.
+2 Das Institut erhebt bei Humanarzneimitteln folgende Gebühren:
+
+3
+
+a.
+
+500 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
+2 der Arzneimittelverordnung vom 17. Oktober 2001;
+
+b.
+
+200 Franken für die Prüfung der Packungselemente;
+
+c.
+
+300 Franken für die Prüfung der Patienteninformation;
+
+d.
+
+500 Franken für die Prüfung der Fachinformation von Generika;
+
+e.
+
+800 Franken für die Prüfung der Fachinformation von Originalpräparaten.
+
+Das Institut erhebt bei Tierarzneimitteln folgende Gebühren:
+a.
+
+250 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
+2 der Arzneimittelverordnung vom 17. Oktober 2001;
+
+b.
+
+100 Franken für die Prüfung der Packungselemente;
+
+c.
+
+250 Franken für die Prüfung der Fachinformation von Generika;
+
+d.
+
+400 Franken für die Prüfung der Fachinformation von Originalpräparaten.
+
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-4
+7
 
-8
+SR 812.212.21
 
-SR 812.212.1
+9
 
 812.212.22
 
-Arzneimittel-Zulassungsverordnung
+Heilmittel
 
 Anhang 1
 (Art. 12 Abs. 1)
@@ -645,7 +713,6 @@ Angabe des Zulassungsvermerks auf dem Behälter verzichtet werden.
 Besondere Anforderungen
 
 1 Sind Hersteller- und Zulassungsinhaberin nicht identisch, so ist auf jeden Fall die
-
 Zulassungsinhaberin anzugeben und zusätzlich als solche zu bezeichnen (z.B. «Zulassungsinhaberin:», «Vertrieb durch:», «Vertrieb:»).
 2 Sind Herstellerfirma und Zulassungsinhaberin identisch, so kann auf einen zusätz-
 
@@ -655,13 +722,14 @@ lichen Hinweis «Herstellung» bzw. «Vertrieb» verzichtet werden.
 menten bestimmten Behälter aus technischen Gründen nicht vollständig angebracht
 werden können, muss eine äussere Packung (z.B. Faltschachtel) mit allen Angaben
 nach Ziffer 1 Absatz 1 a–g vorhanden sein.
-9
+10
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
 
-Heilmittel
-
 4 Leicht abnehmbar angebrachte oder perforierte Etiketten, bei denen Teile der nach
+
 Ziffer 1 Absatz 1 verlangten Angaben abgetrennt werden können, sind nicht zulässig.
 5 Packungen, die eine für die Abgabe an mehrere Konsumentinnen und Konsumenten bestimmte Menge von Arzneimitteln enthalten, müssen aus Teilpackungen bestehen. Ausgenommen von dieser Bestimmung sind Packungen, welche zur ausschliesslichen Lieferung an Spitäler und tierärztliche Privatapotheken bestimmt sind.
 Die Teilpackungen müssen den Anforderungen nach den Ziffern 1 und 2 Absatz 4
@@ -676,13 +744,14 @@ Kennzeichnung der Abgabekategorie
 
 seren Packung, bei deren Fehlen auf dem Behälter, ein entsprechender Vermerk anzubringen.
 2 Die Kennzeichnung der Abgabekategorie muss auf jeder Teilpackung angebracht
+
 werden.
 
-10
+11
 
 812.212.22
 
-Arzneimittel-Zulassungsverordnung
+Heilmittel
 
 Anhang 2
 (Art. 12 Abs. 2)
@@ -754,6 +823,9 @@ Dosierungsangabe: in ml.
 die in Tropfflaschen oder Flaschen mit Masspipetten konfektioniert
 
 sind:
+
+12
+
 a.
 
 Alkoholgehalt: beschränkt auf das im Einzelfall galenisch notwendige Minimum.
@@ -762,11 +834,9 @@ b.
 
 Flaschengrösse: maximal 200 ml.
 
-11
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
 
 c.
 
@@ -825,8 +895,6 @@ Zusätzlich sind folgende Warnhinweise anzubringen:
 1 Bei Präparaten, die in der maximalen Einzelgabe nach der empfohlenen Dosierung
 über 0,5 bis 3,0 g Ethanol enthalten:
 
-12
-
 a.
 
 Auf Aussenpackung und Behälter: «Packungsbeilage beachten».
@@ -843,12 +911,13 @@ für Kinder beim Überschreiten der speziellen Kinderdosis. Die Wirkung anderer 
 c.
 
 Falls keine Packungsbeilage vorliegt, ist der Warnhinweis gemäss Buchstabe b auf dem Behälter anzubringen.
+13
 
-Arzneimittel-Zulassungsverordnung
+812.212.22
 
 d.
 
-812.212.22
+Heilmittel
 
 Wo zusätzlich eine Arzneimittel-Fachinformation besteht, ist in der Rubrik
 «sonstige Hinweise» die pro Dosis eingenommene Menge Alkohol in g anzugeben.
@@ -901,11 +970,11 @@ Hinweis in der Arzneimittel-Fachinformation
 Bei Parenteralia ist in der Arzneimittel-Fachinformation in der Rubrik «sonstige
 Hinweise» die pro Dosis applizierte Menge Alkohol in g anzugeben.
 
-13
+14
 
 812.212.22
 
-Heilmittel
+Arzneimittel-Zulassungsverordnung
 
 Anhang 3
 (Art. 12 Abs. 3)
@@ -1001,8 +1070,6 @@ alle3
 2
 3
 
-14
-
 Art
 
 Umfang
@@ -1035,12 +1102,14 @@ Ausgenommen Ascorbinsäure und Tocopherole sowie deren Derivate.
 Gemäss Färbemittel-Listen der Pharmakopöe.
 Geringe Mengen von Säuren oder Basen zur Einstellung des pH-Wertes von Injektionslösungen sind nicht deklarationspflichtig.
 
-Arzneimittel-Zulassungsverordnung
+15
+
+812.212.22
 
 2
 21
 
-812.212.22
+Heilmittel
 
 Deklarationspflichtige Hilfsstoffe
 Farbstoffe
@@ -1140,6 +1209,8 @@ Vanillinum
 
 23
 
+16
+
 Deklarationspflichtig in kutan, auf Schleimhäuten und
 am Auge angewandten Arzneimitteln
 –
@@ -1149,11 +1220,8 @@ Adeps lanae (auch für: Lanolin USP, Lanolin oil, Lanolin wax CRFA, Lanolinum Ph
 –
 
 Adeps lanae acetylatus (Acetylated Lanolin CTFA)
-15
 
-812.212.22
-
-16
+Arzneimittel-Zulassungsverordnung
 
 –
 
@@ -1223,11 +1291,13 @@ Macrogolum 900
 
 Propylenglycolum
 
-Heilmittel
+812.212.22
 
-Arzneimittel-Zulassungsverordnung
+17
 
 812.212.22
+
+Heilmittel
 
 Anhang 4
 (Art. 13)
@@ -1245,9 +1315,7 @@ rechten Seite ist freier Raum für Referenzen zu belassen.
 2 Änderungsanträge müssen entsprechend gekennzeichnet und referenziert sein.
 3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, können
 Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information gewährleistet ist.
-4 Wird der Packung in Anwendung von Artikel 14 Absatz 2 anstelle der Arzneimit-
-
-tel-Patienteninformation eine Fachinformation beigelegt, so muss diese dem Institut
+4 Wird der Packung in Anwendung von Artikel 14 Absatz 2 anstelle der Arzneimittel-Patienteninformation eine Fachinformation beigelegt, so muss diese dem Institut
 in deutscher und französischer Sprache eingereicht werden. Die Schriftgrösse darf
 nicht kleiner sein als 7-Punkt.
 
@@ -1292,11 +1360,11 @@ Dosierung / Anwendung
 
 Kontraindikationen (absolute Kontraindikationen)
 
-17
+18
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
 
 Reihenfolge
 
@@ -1371,11 +1439,11 @@ Zulassungsinhaberin (Herstellerin fakultativ)
 
 Stand der Information
 
-18
-
-Arzneimittel-Zulassungsverordnung
+19
 
 812.212.22
+
+Heilmittel
 
 Anhang 5.1
 (Art. 14)
@@ -1425,13 +1493,15 @@ Für nicht verschreibungspflichtige Arzneimittel:
 «Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
 Informationen.
 Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder
-Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Ver19
+Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Ver-
 
-812.212.22
+20
+
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Heilmittel
+812.212.22
 
 Titel / Fixtext
 
@@ -1483,13 +1553,13 @@ Falls keine Vorsichtsmassnahmen erforderlich sind, ist folgende Formulierung zu 
 – Allergien haben oder
 * nur bei Präparaten der Abgabekategorie D
 
-20
+21
 
-Arzneimittel-Zulassungsverordnung
+812.212.22
 
 Reihenfolge
 
-812.212.22
+Heilmittel
 
 Titel / Fixtext
 
@@ -1531,13 +1601,13 @@ Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
 wählen:
 «Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
 
-21
+22
 
-812.212.22
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Heilmittel
+812.212.22
 
 Titel / Fixtext
 
@@ -1591,11 +1661,11 @@ Bezug berechtigt;»
 «Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
 die Arzneimittelbehörde geprüft.»
 
-22
-
-Arzneimittel-Zulassungsverordnung
+23
 
 812.212.22
+
+Heilmittel
 
 Anhang 5.2
 (Art. 14)
@@ -1614,7 +1684,6 @@ dem Institut in einer der drei Amtssprachen eingereicht werden.
 Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als
 8-Punkt.
 3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, sind
-
 Sammeltexte erwünscht, sofern die eindeutige Zuordnung der Information für die
 Patientin oder den Patienten gewährleistet ist.
 
@@ -1655,11 +1724,10 @@ nochmals lesen.»
 «Homöopathisches Arzneimittel (Homöopathisch-spagyrisches
 Arzneimittel)» oder
 «Arzneimittel auf Grundlage anthroposophischer Erkenntnis»
-23
 
-812.212.22
+24
 
-Heilmittel
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
@@ -1668,6 +1736,9 @@ Titel / Fixtext
 3.
 
 «Was ist ... und wann wird es angewendet?»
+
+812.212.22
+
 Für verschreibungspflichtige Arzneimittel:
 «Gemäss homöopathischem Arzneimittelbild kann ... auf Verschreibung
 Ihres Arztes oder Ihrer Ärztin bei ... angewendet werden.»
@@ -1678,7 +1749,6 @@ Für nicht verschreibungspflichtige Arzneimittel:
 werden.»
 «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann
 ... bei/zur/für ... angewendet werden.»
-
 4.
 
 «Was sollte dazu beachtet werden?»
@@ -1707,14 +1777,13 @@ sind:
 eingenommen / angewendet werden?»
 «Auf Grund der bisherigen Erfahrungen ist bei bestimmungsgemässer
 Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
+25
 
-24
-
-Arzneimittel-Zulassungsverordnung
+812.212.22
 
 Reihenfolge
 
-812.212.22
+Heilmittel
 
 Titel / Fixtext
 
@@ -1762,13 +1831,13 @@ ist.
 Bezeichnung der wirksamen Bestandteile in den drei Amtssprachen. In
 begründeten Ausnahmefällen kann die lateinische Bezeichnung verwendet werden. Galenische Form und Zusammensetzung pro Einheit.
 
-25
+26
 
-812.212.22
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Heilmittel
+812.212.22
 
 Titel / Fixtext
 
@@ -1802,11 +1871,11 @@ Bezug berechtigt.»
 «Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
 die Arzneimittelbehörde geprüft.»
 
-26
-
-Arzneimittel-Zulassungsverordnung
+27
 
 812.212.22
+
+Heilmittel
 
 Anhang 5.3
 (Art. 14)
@@ -1825,7 +1894,6 @@ dem Institut in einer der drei Amtssprachen eingereicht werden.
 Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als
 8-Punkt.
 3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, sind
-
 Sammeltexte erwünscht, sofern die eindeutige Zuordnung der Information für die
 Patientin oder den Patienten gewährleistet ist.
 
@@ -1860,13 +1928,14 @@ Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
 nochmals lesen. Dieses Arzneimittel ist Ihnen persönlich verschrieben
 worden, und Sie sollten es nicht an andere Personen weitergeben. Auch
 wenn diese die gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden.»
-27
 
-812.212.22
+28
+
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Heilmittel
+812.212.22
 
 Titel / Fixtext
 
@@ -1919,13 +1988,13 @@ sind:
 anwenden (bei Externa)!»
 * nur bei Präparaten der Abgabekategorie D
 
-28
+29
 
-Arzneimittel-Zulassungsverordnung
+812.212.22
 
 Reihenfolge
 
-812.212.22
+Heilmittel
 
 Titel / Fixtext
 
@@ -1969,13 +2038,13 @@ wählen:
 wenn auf dem Behälter der Vermerk «verwendbar bis ...» aufgedruckt
 ist.
 
-29
+30
 
-812.212.22
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Heilmittel
+812.212.22
 
 Titel / Fixtext
 
@@ -2019,11 +2088,11 @@ Bezug berechtigt.»
 «Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
 die Arzneimittelbehörde geprüft.»
 
-30
-
-Arzneimittel-Zulassungsverordnung
+31
 
 812.212.22
+
+Heilmittel
 
 Anhang 6
 (Art. 15)
@@ -2054,9 +2123,7 @@ Die Schriftgrösse darf nicht kleiner sein als 7-Punkt.
 3 Die Rubrik 10 (Absetzfristen) ist nur bei Arzneimitteln aufzuführen, die zur An-
 
 wendung bei Tieren, die der Lebensmittelgewinnung dienen, bestimmt sind.
-4 Das Institut kann gestatten, dass einzelne Rubriken (5. Pharmakokinetik, 8. An-
-
-wendungseinschränkungen, 9. Unerwünschte Wirkungen und 11. Wechselwirkungen) weggelassen werden, wenn dazu keine Angaben notwendig sind.
+4 Das Institut kann gestatten, dass einzelne Rubriken (5. Pharmakokinetik, 8. Anwendungseinschränkungen, 9. Unerwünschte Wirkungen und 11. Wechselwirkungen) weggelassen werden, wenn dazu keine Angaben notwendig sind.
 
 2
 
@@ -2093,11 +2160,9 @@ Pharmakokinetik
 
 Indikationen
 
-31
+32
 
-812.212.22
-
-Heilmittel
+Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
@@ -2110,10 +2175,12 @@ Dosierung / Anwendung
 8.
 
 Anwendungseinschränkungen
+
+812.212.22
+
 Gliederung in:
 a. Kontraindikationen
 b. Vorsichtsmassnahmen
-
 9.
 
 Unerwünschte Wirkungen
@@ -2146,4 +2213,10 @@ Zulassungsinhaberin (Herstellerin fakultativ)
 
 Stand der Information
 
-32
+33
+
+812.212.22
+
+34
+
+Heilmittel
