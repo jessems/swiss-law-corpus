@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordinanza del 16 marzo 1998 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di riciclaggio di denaro
 955.23
 
 (OURD)
-del 16 marzo 1998 (Stato 22 gennaio 2002)
+del 16 marzo 1998 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 in applicazione dell’articolo 23 della legge federale del 10 ottobre 19971
@@ -553,8 +553,13 @@ nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 Riciclaggio di denaro
 
 Sezione 3: Entrata in vigore e durata di validità
-Art. 22
-La presente ordinanza entra in vigore il 1° aprile 1998 e vige al più tardi fino al
-31 dicembre 2002.
+Art. 2211
+La presente ordinanza entra in vigore il 1° aprile 1998 e ha effetto il più tardi sino al
+31 dicembre 2006.
+
+11
 
 8
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4362).
