@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20010701-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.20
 
 (UVG)
-vom 20. März 1981 (Stand am 12. Juni 2001)
+vom 20. März 1981 (Stand am 7. Mai 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -33,10 +33,9 @@ Versicherte
 
 Arbeitnehmer, einschliesslich der Heimarbeiter, Lehrlinge, Praktikanten, Volontäre
 sowie der in Lehr- oder Invalidenwerkstätten tätigen Personen.
-2 Der
+2 Der Bundesrat kann die Versicherungspflicht ausdehnen auf Personen, die in ei-
 
-Bundesrat kann die Versicherungspflicht ausdehnen auf Personen, die in
-einem arbeitsvertragsähnlichen Verhältnis stehen. Er kann Ausnahmen von der Versicherungspflicht vorsehen, namentlich für mitarbeitende Familienglieder, unregelmässig Beschäftigte und Arbeitnehmer internationaler Organisationen und ausländischer Staaten.
+nem arbeitsvertragsähnlichen Verhältnis stehen. Er kann Ausnahmen von der Versicherungspflicht vorsehen, namentlich für mitarbeitende Familienglieder, unregelmässig Beschäftigte und Arbeitnehmer internationaler Organisationen und ausländischer Staaten.
 Art. 2
 
 Räumliche Geltung
@@ -363,9 +362,8 @@ Höhe
 1 Die Invalidenrente beträgt bei Vollinvalidität 80 Prozent des versicherten Ver-
 
 dienstes; bei Teilinvalidität wird sie entsprechend gekürzt.
-2 Hat der Versicherte Anspruch auf eine Rente der IV oder auf eine Rente der
-Alters- und Hinterlassenenversicherung (AHV), so wird ihm eine Komplementärrente gewährt; diese entspricht der Differenz zwischen 90 Prozent des versicherten
-Verdienstes und der Rente der IV oder der AHV, höchstens aber dem für Voll- oder
+2 Hat der Versicherte Anspruch auf eine Rente der IV oder auf eine Rente der Alters- und Hinterlassenenversicherung (AHV), so wird ihm eine Komplementärrente
+gewährt; diese entspricht der Differenz zwischen 90 Prozent des versicherten Verdienstes und der Rente der IV oder der AHV, höchstens aber dem für Voll- oder
 Teilinvalidität vorgesehenen Betrag. Die Komplementärrente wird beim erstmaligen
 Zusammentreffen der erwähnten Renten festgesetzt und lediglich späteren Änderun-
 
@@ -424,9 +422,8 @@ Revision der Rente
 
 1 Ändert sich der Invaliditätsgrad des Rentenbezügers erheblich, so wird die Rente
 
-für die Zukunft entsprechend erhöht, herabgesetzt oder aufgehoben. Nach dem
-Monat, in dem Männer das 65. und Frauen das 62. Altersjahr vollendet haben, kann
-die Rente nicht mehr revidiert werden.
+für die Zukunft entsprechend erhöht, herabgesetzt oder aufgehoben. Nach dem Monat, in dem Männer das 65. und Frauen das 62. Altersjahr vollendet haben, kann die
+Rente nicht mehr revidiert werden.
 2 Für Untersuchungen und Beobachtungen, die für die Revision erforderlich sind,
 
 werden die gesetzlichen Leistungen erbracht. Erleidet der Versicherte durch die
@@ -584,8 +581,7 @@ geschiedenen Ehegatten mehr als 90 Prozent ausmachen. Fällt später die Rente e
 dieser Hinterlassenen dahin, so erhöhen sich die Renten der übrigen gleichmässig
 bis zum Höchstbetrag ihrer Ansprüche.
 
-4 Haben die Hinterlassenen Anspruch auf Renten der AHV oder der IV, so wird
-ihnen gemeinsam eine Komplementärrente gewährt; diese entspricht der Differenz
+4 Haben die Hinterlassenen Anspruch auf Renten der AHV oder der IV, so wird ihnen gemeinsam eine Komplementärrente gewährt; diese entspricht der Differenz
 zwischen 90 Prozent des versicherten Verdienstes und den Renten der AHV oder
 der IV, höchstens aber dem in Absatz 1 vorgesehenen Betrag. Die Komplementärrente des geschiedenen Ehegatten entspricht der Differenz zwischen dem geschuldeten Unterhaltsbeitrag und der Rente der AHV, höchstens aber dem in Absatz 2 vorgesehenen Betrag. Die Komplementärrente wird beim erstmaligen Zusammentreffen
 der erwähnten Renten festgesetzt und lediglich den Änderungen im Bezügerkreis der
@@ -632,22 +628,19 @@ Art. 34
 senenrenten Zulagen. Diese gelten als Bestandteil der Rente.
 2 Der Bundesrat setzt die Zulagen aufgrund des Landesindexes der Konsumenten-
 
-preise fest. Die Renten werden auf den gleichen Zeitpunkt wie die Renten der
-Alters- und Hinterlassenenversicherung der Teuerung angepasst.6
+preise fest. Die Renten werden auf den gleichen Zeitpunkt wie die Renten der Alters- und Hinterlassenenversicherung der Teuerung angepasst.6
 
 8. Abschnitt: Auskauf von Renten
 Art. 35
-1 Der
+1 Der Versicherer kann eine Invaliden- oder Hinterlassenenrente jederzeit nach ih-
 
-Versicherer kann eine Invaliden- oder Hinterlassenenrente jederzeit nach
-ihrem Barwert auskaufen, wenn der Monatsbetrag geringer ist als die Hälfte des
+rem Barwert auskaufen, wenn der Monatsbetrag geringer ist als die Hälfte des
 Höchstbetrages des versicherten Tagesverdienstes. Bei Hinterlassenenrenten wird
 der Gesamtbetrag aller Renten berücksichtigt. In den übrigen Fällen ist der Auskauf
 nur mit dem Einverständnis und im offenkundigen langfristigen Interesse des Rentenberechtigten zulässig.
 2 Mit dem Auskauf erlöschen die Ansprüche aus dem Unfall. Nimmt jedoch nach
 
-dem Auskauf die unfallbedingte Invalidität erheblich zu, so kann der Versicherte
-eine entsprechende Invalidenrente beanspruchen. Der Auskauf einer Invalidenrente
+dem Auskauf die unfallbedingte Invalidität erheblich zu, so kann der Versicherte eine entsprechende Invalidenrente beanspruchen. Der Auskauf einer Invalidenrente
 berührt den Anspruch auf eine Hinterlassenenrente nicht.
 
 3. Kapitel: Kürzung und Verweigerung von Versicherungsleistungen
@@ -967,8 +960,7 @@ erteilt hat, können innerhalb der kantonalen Bewilligung für die Unfallversich
 tätig sein.
 2 Der Bundesrat legt die Voraussetzungen fest, unter denen die Heil- und Kuranstal-
 
-ten sowie die medizinischen Hilfspersonen und Laboratorien zur selbständigen
-Tätigkeit für die Unfallversicherung zugelassen werden.
+ten sowie die medizinischen Hilfspersonen und Laboratorien zur selbständigen Tätigkeit für die Unfallversicherung zugelassen werden.
 Art. 54
 
 Wirtschaftlichkeit der Behandlung
@@ -1056,8 +1048,7 @@ Begründung des Versicherungsverhältnisses
 1 Das Versicherungsverhältnis bei der SUVA wird in der obligatorischen Versiche-
 
 rung durch Gesetz, in der freiwilligen Versicherung durch Vereinbarung begründet.
-Der Arbeitgeber hat der SUVA innert 14 Tagen die Eröffnung oder Einstellung
-eines Betriebes zu melden, dessen Arbeitnehmer ihr unterstellt sind.
+Der Arbeitgeber hat der SUVA innert 14 Tagen die Eröffnung oder Einstellung eines Betriebes zu melden, dessen Arbeitnehmer ihr unterstellt sind.
 2 Das Versicherungsverhältnis bei den andern Versicherern wird begründet durch
 
 einen Vertrag zwischen dem Arbeitgeber oder dem Selbständigerwerbenden und
@@ -1091,7 +1082,6 @@ Sie hat ihren Sitz in Luzern.
 3 Die SUVA steht unter der Oberaufsicht des Bundes, die durch den Bundesrat aus-
 
 geübt wird. Die Reglemente über die Organisation der SUVA sowie die Jahresberichte und Jahresrechnungen bedürfen der Genehmigung des Bundesrates.
-
 Art. 62
 
 Organe
@@ -1134,14 +1124,13 @@ sechs Jahren. Er berücksichtigt dabei die Landesteile und die Berufsarten; vor 
 Wahl der Vertreter der Arbeitnehmer und der Arbeitgeber hört er deren Verbände
 an.
 3 Der Verwaltungsrat konstituiert sich selbst und wählt seine Ausschüsse.
+4 Der Verwaltungsrat hat insbesondere folgende Aufgaben:
 
 19
 
 832.20
 
 Unfallversicherung
-
-4 Der Verwaltungsrat hat insbesondere folgende Aufgaben:
 
 a.
 
@@ -1227,19 +1216,19 @@ c.
 
 Betriebe, die Bestandteile der Erdrinde gewinnen oder aufbereiten;
 
+d.
+
+Forstbetriebe;
+
 Eingefügt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes - SR 171.11).
 Aufgehoben durch Anhang Ziff. 38 des BG vom 4. Okt. 1991 (AS 1992 288;
 BBl 1991 II 465).
 Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes - SR 171.11).
 SR 822.11
 
-832.20
-
 UVG
 
-d.
-
-Forstbetriebe;
+832.20
 
 e.
 
@@ -1322,14 +1311,14 @@ sind.
 
 nehmer sowie für mitarbeitende Familienglieder solcher Arbeitgeber die freiwillige
 Versicherung (Art. 4 und 5) durch. Der Bundesrat kann die SUVA ermächtigen,
+auch Selbständigerwerbende aus gleichartigen Berufszweigen, die keine Arbeitnehmer beschäftigen, zu versichern.
 21
 
 832.20
 
-Unfallversicherung
-
-auch Selbständigerwerbende aus gleichartigen Berufszweigen, die keine Arbeitnehmer beschäftigen, zu versichern.
 Art. 67
+
+Unfallversicherung
 
 Steuerfreiheit
 
@@ -1384,10 +1373,13 @@ stens den in diesem Gesetz vorgeschriebenen Versicherungsschutz gewähren.
 2 Die Krankenkassen können die Versicherung der Heilbehandlung einschliesslich
 
 der Sachschäden, der Reise-, Transport- und Rettungskosten sowie des Taggeldes
+durchführen. Sie haben mit dem Versicherer, der die übrigen Leistungen erbringt,
+die gegenseitige Zusammenarbeit zu vereinbaren.22
 18
 19
 20
 21
+22
 
 22
 
@@ -1397,13 +1389,13 @@ Fassung gemäss Anhang Ziff. 4 des BG über die Krankenversicherung, in Kraft se
 SR 832.10
 Siehe auch Art. 2 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
 BG über die Unfallversicherung (SR 832.201).
+Siehe auch Art. 2 bzw. 4 der V vom 20. Sept. 1982 über die Inkraftsetzung und
+Einführung des BG über die Unfallversicherung (SR 832.201).
 
 832.20
 
 UVG
 
-durchführen. Sie haben mit dem Versicherer, der die übrigen Leistungen erbringt,
-die gegenseitige Zusammenarbeit zu vereinbaren.22
 Art. 71
 
 Steuer- und Gebührenfreiheit
@@ -1444,11 +1436,15 @@ nicht versichert haben, einem Versicherer zuweisen.
 3 Der Bundesrat kann der Ersatzkasse auch Aufgaben übertragen, die nicht in den
 
 Tätigkeitsbereich der andern Versicherer fallen.
-22
+Art. 74
+
+Steuerfreiheit
+
+1 Die Ersatzkasse ist steuerfrei ausser für Grundeigentum, das nicht unmittelbar ih-
+
+rem Betriebe oder der Anlage von technischen Reserven dient.
 23
 
-Siehe auch Art. 2 bzw. 4 der V vom 20. Sept. 1982 über die Inkraftsetzung und
-Einführung des BG über die Unfallversicherung (SR 832.201).
 Siehe auch Art. 2 bzw. 4 der V vom 20. Sept. 1982 über die Inkraftsetzung und
 Einführung des BG über die Unfallversicherung (SR 832.201).
 
@@ -1458,13 +1454,6 @@ Einführung des BG über die Unfallversicherung (SR 832.201).
 
 Unfallversicherung
 
-Art. 74
-
-Steuerfreiheit
-
-1 Die Ersatzkasse ist steuerfrei ausser für Grundeigentum, das nicht unmittelbar ih-
-
-rem Betriebe oder der Anlage von technischen Reserven dient.
 2 Die Urkunden, die unmittelbar für den Betrieb der Ersatzkasse ausgestellt werden,
 sind von öffentlichen Abgaben und Gebühren befreit.
 
@@ -1519,13 +1508,6 @@ b.
 bei einem erneuten Unfall, namentlich wenn er zum Verlust paariger Organe
 oder zu anderen Änderungen des Invaliditätsgrades führt;
 
-Siehe auch Art. 3 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
-BG über die Unfallversicherung (SR 832.201).
-
-832.20
-
-UVG
-
 c.
 
 beim Tode beider Elternteile;
@@ -1533,6 +1515,13 @@ beim Tode beider Elternteile;
 d.
 
 bei Berufskrankheiten, die in mehreren, bei verschiedenen Versicherern versicherten Betrieben verursacht wurden.
+
+Siehe auch Art. 3 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
+BG über die Unfallversicherung (SR 832.201).
+
+832.20
+
+UVG
 
 Art. 78
 
@@ -1543,8 +1532,7 @@ Art. 78a25
 
 Streitigkeiten
 
-Bei geldwerten Streitigkeiten zwischen Versicherern erlässt das Bundesamt für
-Sozialversicherung eine Verfügung.
+Bei geldwerten Streitigkeiten zwischen Versicherern erlässt das Bundesamt für Sozialversicherung eine Verfügung.
 
 2. Kapitel: Aufsicht
 Art. 79
@@ -1592,7 +1580,9 @@ Art. 81
 1 Die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten
 
 gelten für alle Betriebe, die in der Schweiz Arbeitnehmer beschäftigen.27
-2 Der Bundesrat kann die Anwendung dieser Vorschriften für bestimmte Betriebsoder Arbeitnehmerkategorien einschränken oder ausschliessen.
+2 Der Bundesrat kann die Anwendung dieser Vorschriften für bestimmte Betriebs-
+
+oder Arbeitnehmerkategorien einschränken oder ausschliessen.
 
 2. Abschnitt: Pflichten der Arbeitgeber und Arbeitnehmer
 Art. 82
@@ -1609,9 +1599,7 @@ sind.
 Berufskrankheiten zur Mitwirkung heranzuziehen.
 3 Die Arbeitnehmer sind verpflichtet, den Arbeitgeber in der Durchführung der Vor-
 
-schriften über die Verhütung von Berufsunfällen und Berufskrankheiten zu unterstützen. Sie müssen insbesondere persönliche Schutzausrüstungen benützen, die
-Sicherheitseinrichtungen richtig gebrauchen und dürfen diese ohne Erlaubnis des
-Arbeitgebers weder entfernen noch ändern.
+schriften über die Verhütung von Berufsunfällen und Berufskrankheiten zu unterstützen. Sie müssen insbesondere persönliche Schutzausrüstungen benützen, die Sicherheitseinrichtungen richtig gebrauchen und dürfen diese ohne Erlaubnis des Arbeitgebers weder entfernen noch ändern.
 Art. 83
 
 Ausführungsvorschriften
@@ -1681,10 +1669,9 @@ Verwaltungszwang
 1 Die Kantone leisten Rechtshilfe bei der Vollstreckung rechtskräftiger Verfügungen
 
 und unaufschiebbarer Anordnungen der Durchführungsorgane.
-2 Werden
+2 Werden Leben oder Gesundheit von Arbeitnehmern durch Missachtung von Si-
 
-Leben oder Gesundheit von Arbeitnehmern durch Missachtung von
-Sicherheitsvorschriften schwer gefährdet, so verhindert die zuständige kantonale Be28
+cherheitsvorschriften schwer gefährdet, so verhindert die zuständige kantonale Be28
 29
 
 SR 822.11
@@ -1852,10 +1839,10 @@ die Aufzeichnungen und die zu deren Kontrolle dienenden Unterlagen.
 
 voraus und gibt sie den Arbeitgebern bekannt. Bei erheblichen Änderungen können
 die Prämien im Laufe des Jahres angepasst werden.
-3 Die Prämien werden für das Rechnungsjahr jeweils im voraus entrichtet. Gegen
+3 Die Prämien werden für das Rechnungsjahr jeweils im voraus entrichtet. Gegen ei-
 
-einen angemessenen Zuschlag kann der Arbeitgeber oder der freiwillig Versicherte
-die Prämien in halbjährlichen oder vierteljährlichen Raten bezahlen.
+nen angemessenen Zuschlag kann der Arbeitgeber oder der freiwillig Versicherte die
+Prämien in halbjährlichen oder vierteljährlichen Raten bezahlen.
 4 Nach Ablauf des Rechnungsjahres berechnet der Versicherer die endgültigen Prämienbeträge aufgrund der wirklichen Lohnsummen. Wenn die Lohnaufzeichnungen
 
 31
@@ -1873,8 +1860,7 @@ keine sichere Auskunft geben, so werden der Prämienberechnung andere Erhebungen
 Prämienbeträgen wird nachträglich erhoben, zurückerstattet oder verrechnet. Nachforderungen sind binnen Monatsfrist nach Rechnungsstellung zu begleichen.
 5 Der Bundesrat erlässt Bestimmungen über die Zuschläge bei ratenweiser Zahlung
 
-und bei Nichteinhaltung der Zahlungsfrist, über die Lohnaufzeichnungen, deren Revision und Aufbewahrung sowie über die Prämienabrechnung. Er sorgt für die
-Koordination der Bestimmungen über die Ermittlung des versicherten Verdienstes in
+und bei Nichteinhaltung der Zahlungsfrist, über die Lohnaufzeichnungen, deren Revision und Aufbewahrung sowie über die Prämienabrechnung. Er sorgt für die Koordination der Bestimmungen über die Ermittlung des versicherten Verdienstes in
 der Unfallversicherung mit den entsprechenden Bestimmungen in andern Sozialversicherungszweigen.
 6 Er kann den kantonalen Ausgleichskassen der AHV die Erhebung der Prämien so-
 
@@ -2010,8 +1996,7 @@ Behörden, die zuständig sind für Beschwerden gegen auf Grund dieses Gesetzes 
 
 e.
 
-der haftpflichtigen Person und ihrem Versicherer für die zur Beurteilung
-eines Rückgriffsanspruchs der Unfallversicherung erforderlichen Daten.
+der haftpflichtigen Person und ihrem Versicherer für die zur Beurteilung eines Rückgriffsanspruchs der Unfallversicherung erforderlichen Daten.
 
 2 Handelt es sich um Gesundheitsdaten, deren Bekanntgabe sich für die zur Einsicht
 
@@ -2290,6 +2275,7 @@ Art. 105
 Einsprachen50
 
 1 Gegen Verfügungen nach diesem Gesetz sowie gegen die auf solchen Verfügungen
+
 beruhenden Prämienrechnungen kann innert 30 Tagen bei der verfügenden Stelle
 Einsprache erhoben werden.
 2 ... 51
@@ -2515,26 +2501,93 @@ SR 313.0
 
 UVG
 
-Zehnter Titel: Schlussbestimmungen
+Zehnter Titel:61 Verhältnis zum europäischen Recht
+Art. 115a62
+Für die in Artikel 2 der Verordnung Nr. 1408/7163 bezeichneten Personen und in
+Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
+im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+a.
+
+das Abkommen vom 21. Juni 199964 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
+Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
+Verordnungen Nr. 1408/71 und Nr. 574/7265 in ihrer angepassten Fassung66;
+
+b.
+
+das Abkommen vom 21. Juni 200167 zur Änderung des Übereinkommens
+zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
+Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
+in ihrer angepassten Fassung68.
+
+Elfter Titel:69 Schlussbestimmungen
 1. Kapitel: Aufhebung und Änderung von Gesetzesbestimmungen
 Art. 116
 
 Aufhebung
 
 1 Es werden aufgehoben:
+61
+
+62
+
+63
+
+64
+65
+
+66
+
+67
+68
+69
+
+Eingefügt durch Ziff. I 10 des BG vom 8. Okt. 1999 zum Abk. zwischen der
+Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
+andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722; BBl
+1999 6128).
+Fassung gemäss Ziff. I 9 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in
+Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
+Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der
+Gemeinschaft zu- und abwandern (ABl Nr. L 149 vom 5. Juli 1971, S. 2) (kodifiziert
+durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996, ABl Nr. L 28 vom
+30. Januar 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999 des
+Rates vom 8. Februar 1999 (ABl Nr. L 38 vom 12. Februar 1999, S. 1).
+SR 0.142.112.681; BBl 1999 7027
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
+kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996, ABl
+Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
+Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
+SR 0.831.109.268.1/.11
+Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
+Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
+Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
+3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
+publizierte Fassung.
+SR 0.632.31; BBl 2001 5028
+SR 0.831.106.1/.11
+Ursprünglich Zehnter Titel
+
+41
+
+832.20
+
+Unfallversicherung
 
 a.
 
-der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 191161 über
+der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 191170 über
 die Kranken- und Unfallversicherung;
 
 b.
 
-das Bundesgesetz vom 18. Juni 191562 betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
+das Bundesgesetz vom 18. Juni 191571 betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
 
 c.
 
-das Bundesgesetz vom 20. Dezember 196263 über Teuerungszulagen an
+das Bundesgesetz vom 20. Dezember 196272 über Teuerungszulagen an
 Rentner der Schweizerischen Unfallversicherungsanstalt und des militärischen und zivilen Arbeitsdienstes.
 
 2 Es werden ebenfalls die kantonalen Erlasse über die obligatorische Unfallversicherung der Arbeitnehmer aufgehoben.
@@ -2559,10 +2612,12 @@ sind, werden nach bisherigem Recht gewährt.
 
 Inkrafttreten dieses Gesetzes an dessen Bestimmungen über:
 
-61
+70
 
-62
-63
+71
+72
+
+42
 
 a.
 
@@ -2577,25 +2632,24 @@ wenn der Unfall oder die Berufskrankheit grobfahrlässig herbeigeführt wurde (A
 c.
 
 die Invalidenrenten, Integritätsentschädigungen, Hilflosenentschädigungen
-und Hinterlassenenrenten sowie die Leichentransport- und Bestattungskos[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
+und Hinterlassenenrenten sowie die Leichentransport- und Bestattungskosten, sofern der Anspruch erst nach dem Inkrafttreten dieses Gesetzes entsteht;
+
+d.
+
+die Weitergewährung von Waisenrenten für Kinder, die noch in Ausbildung
+begriffen sind (Art. 30 Abs. 3), wobei der Anspruch auf die bei Inkrafttreten
+dieses Gesetzes bereits erloschenen Renten innert Jahresfrist geltend gemacht werden muss;
+
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 Art. 114,
 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511. AS 1995 1328
 Anhang Ziff. 1]
 [BS 8 319; AS 1969 767 SchlB Änd. vom 20. Dez. 1968 Abs. 1 Ziff. 2]
 [AS 1963 272]
 
-41
-
 832.20
 
-Unfallversicherung
-
-ten, sofern der Anspruch erst nach dem Inkrafttreten dieses Gesetzes entsteht;
-d.
-
-die Weitergewährung von Waisenrenten für Kinder, die noch in Ausbildung
-begriffen sind (Art. 30 Abs. 3), wobei der Anspruch auf die bei Inkrafttreten
-dieses Gesetzes bereits erloschenen Renten innert Jahresfrist geltend gemacht werden muss;
+UVG
 
 e.
 
@@ -2606,16 +2660,18 @@ f.
 die Teuerungszulagen (Art. 34), wobei die Teuerung für alle Rentner durch
 die nach bisherigem Recht zugesprochenen Renten und allfälligen Teuerungszulagen als ausgeglichen gilt und die Zulagen für die Rentner des militärischen und zivilen Arbeitsdienstes weiterhin zu Lasten des Bundes gewährt werden.
 
-3 War der verstorbene Versicherte durch gerichtliche Entscheidung oder durch Vertrag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 190764 verpflichtet, so
+3 War der verstorbene Versicherte durch gerichtliche Entscheidung oder durch Ver-
+
+trag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 190773 verpflichtet, so
 gilt dieses für die Gewährung von Waisenrenten als Kind des Versicherten.
 4 Versicherungsleistungen für Nichtberufsunfälle, die sich vor dem Inkrafttreten der
 
-Änderung vom 9. Oktober 199865 ereignet haben, werden nach dem bisherigen
+Änderung vom 9. Oktober 199874 ereignet haben, werden nach dem bisherigen
 Recht gewährt. Die Geldleistungen werden jedoch nach dem neuen Recht ausgerichtet, sofern der Anspruch nach Inkrafttreten der Änderung vom 9. Oktober 1998
-entsteht.66
+entsteht.75
 5 Die Invalidenrenten, deren Anspruch vor Inkrafttreten der Änderung vom 15. De-
 
-zember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.67
+zember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.76
 Art. 119
 
 Versicherungsverträge
@@ -2631,12 +2687,10 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-64
-65
-66
-67
-
-42
+73
+74
+75
+76
 
 [BS 2 3]
 AS 1999 1321
@@ -2645,11 +2699,10 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1998. in Kraft seit 1. Jan. 1999
 Eingefügt durch Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1491 1492; BBl 2000 1320 1330).
 
-UVG
+43
 
 832.20
-
-Datum des Inkrafttretens:68 1. Januar 1984
+Datum des Inkrafttretens:77 1. Januar 1984
 Art. 57 Abs. 3: 1. Oktober 1982
 Art. 60: 1. Oktober 1982
 Art. 63 Abs. 2: 1. Oktober 1982
@@ -2664,20 +2717,22 @@ Art. 107 Abs. 1: 1. Oktober 1982
 Art. 108 Abs. 2: 1. Oktober 1982
 Art. 109 Abs. 2: 1. Oktober 1982
 
-68
+77
+
+44
 
 Art. 1 der V vom 20. Sept. 1982 (SR 832.201)
 
-43
+Unfallversicherung
+
+UVG
 
 832.20
-
-Unfallversicherung
 
 Anhang
 
 Änderung von Bundeserlassen
-1. Bundesgesetz über die Kranken- und Unfallversicherung69
+1. Bundesgesetz über die Kranken- und Unfallversicherung78
 Titel
 ...
 Gliederungstitel
@@ -2688,7 +2743,7 @@ Art. 26 Abs. 4
 Art. 41
 ...
 
-2. Bundesgesetz vom 20. Dezember 194670 über die Alters- und
+2. Bundesgesetz vom 20. Dezember 194679 über die Alters- und
 Hinterlassenenversicherung (AHVG)
 Änderung von Ausdrücken und Verweisungen
 ...
@@ -2697,11 +2752,9 @@ Art. 27–28
 Art. 33 Abs. 2
 ...
 
-69
+78
 
-70
-
-44
+79
 
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 Art. 114,
@@ -2709,25 +2762,27 @@ Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 A
 Anhang Ziff. 1]
 SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-UVG
+45
 
 832.20
 
-Art. 43bis Abs. 1 und 4bis71
+Unfallversicherung
+
+Art. 43bis Abs. 1 und 4bis80
 ...
 Art. 48
 Aufgehoben
 Übergangsbestimmungen
 ...
 
-3. Bundesgesetz vom 25. September 195272 über die
+3. Bundesgesetz vom 25. September 195281 über die
 Erwerbsersatzordnung für Wehr- und Zivilschutzpflichtige (EOG)
 Art. 6 Abs. 2
 ...
 Übergangsbestimmungen
 ...
 
-4. Bundesgesetz vom 19. Juni 195973 über die Invalidenversicherung
+4. Bundesgesetz vom 19. Juni 195982 über die Invalidenversicherung
 Art. 25bis
 ...
 Art. 42 Abs. 1 und 4
@@ -2737,22 +2792,22 @@ Art. 44
 Art. 45
 Aufgehoben
 
-71
-72
-73
+80
+81
+82
+
+46
 
 Abs. 1 hat heute eine neue Fassung.
 SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und
 Zivilschutz. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-45
+UVG
 
 832.20
 
-Unfallversicherung
-
-5. Bundesgesetz vom 20. September 194974 über die
+5. Bundesgesetz vom 20. September 194983 über die
 Militärversicherung
 Art. 25bis
 ...
@@ -2764,23 +2819,21 @@ Art. 51–52
 Art. 53–54
 Aufgehoben
 
-6. Landwirtschaftsgesetz75
+6. Landwirtschaftsgesetz84
 Art. 98
 ...
 Art. 99–100
 Aufgehoben
 
-7. Strassenverkehrsgesetz vom 19. Dezember 195876
+7. Strassenverkehrsgesetz vom 19. Dezember 195885
 Art. 78
 Aufgehoben
 
-74
+83
 
-75
+84
 
-76
-
-46
+85
 
 [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff.,
 1982 2184 Art. 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II 414. AS 1993 3043
@@ -2793,26 +2846,28 @@ Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11, 1994 28,
 1190, 1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
 SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
-UVG
+47
 
 832.20
+
+Unfallversicherung
 
 Art. 80
 ...
 
-8. Bundesgesetz vom 23. Dezember 195977 über die friedliche
+8. Bundesgesetz vom 23. Dezember 195986 über die friedliche
 Verwendung der Atomenergie und den Strahlenschutz
 Art. 20 Abs. 1
 ...
 
-9. Arbeitsgesetz vom 13. März 196478
+9. Arbeitsgesetz vom 13. März 196487
 II. Gesundheitsvorsorge und Planungsgenehmigung
-Art. 6–879
+Art. 6–888
 ...
 Art. 59–61
 ...
 
-10. Giftgesetz vom 21. März 196980
+10. Giftgesetz vom 21. März 196989
 Art. 15 Abs. 4
 ...
 Art. 17 Abs. 2
@@ -2820,38 +2875,38 @@ Art. 17 Abs. 2
 Art. 27
 ...
 
-77
-78
-79
-80
+86
+87
+88
+89
+
+48
 
 SR 732.0. Art. 20 ist heute aufgehoben.
 SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Art. 6 Abs. 1 hat heute eine neue Fassung.
 Art. 6 Abs. 1 hat heute eine neue Fassung.
 
-47
+UVG
 
 832.20
 
-Unfallversicherung
-
-11. Bundesgesetz vom 11. April 188981 über Schuldbetreibung und
+11. Bundesgesetz vom 11. April 188990 über Schuldbetreibung und
 Konkurs
 Art. 219 Abs. 4 Zweite Klasse Bst. c
 ...
 
-12. Obligationenrecht82
+12. Obligationenrecht91
 Art. 324b Abs. 3
 ...
 Art. 327b Abs. 3
 Aufgehoben
 
-13. Bundesrechtspflegegesetz vom 16. Dezember 194383
+13. Bundesrechtspflegegesetz vom 16. Dezember 194392
 Art. 129 Abs. 1 Bst. e
 ...
 
-14. Sprengstoffgesetz vom 25. März 197784
+14. Sprengstoffgesetz vom 25. März 197793
 Art. 23 Abs. 2
 ...
 Art. 30 Abs. 3
@@ -2861,14 +2916,20 @@ Art. 34
 Art. 40 Abs. 4
 ...
 
-81
-82
-83
-84
-
-48
+90
+91
+92
+93
 
 SR 281.1
 SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 941.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+49
+
+832.20
+
+50
+
+Unfallversicherung

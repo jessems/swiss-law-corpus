@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20010701-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,19 @@ sur l’assurance-accidents
 832.20
 
 (LAA)
-du 20 mars 1981 (Etat le 12 juin 2001)
+du 20 mars 1981 (Etat le 7 mai 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution fédérale1;2
 vu le message du Conseil fédéral du 18 août 19763,
 arrête:
 
-Titre premier: Personnes assurées
-Chapitre premier: Assurance obligatoire
+Titre 1
+Chapitre 1
+
+Personnes assurées
+Assurance obligatoire
+
 Art. 1
 
 Assurés
@@ -38,8 +42,7 @@ métiers ou des ateliers protégés.
 
 tuation est analogue à celle qui résulterait d’un contrat de travail. Il peut exempter de
 l’assurance obligatoire certaines personnes, notamment les membres de la famille du
-chef de l’entreprise, qui collaborent à celle-ci, les personnes occupées de manière
-irrégulière ainsi que les employés d’organisations internationales et d’Etats étrangers.
+chef de l’entreprise, qui collaborent à celle-ci, les personnes occupées de manière irrégulière ainsi que les employés d’organisations internationales et d’Etats étrangers.
 Art. 2
 
 Champ d’application territorial
@@ -87,7 +90,10 @@ une assurance-accidents obligatoire étrangère.
 doivent être considérées comme salaire, la forme et le contenu des conventions sur
 la prolongation de l’assurance ainsi que le maintien de l’assurance en cas de chômage.
 
-Chapitre 2: Assurance facultative
+Chapitre 2
+
+Assurance facultative
+
 Art. 4
 
 Faculté de s’assurer
@@ -112,7 +118,10 @@ facultative.
 tative. Il réglemente notamment l’adhésion, la démission et l’exclusion ainsi que le
 calcul des primes.
 
-Titre deuxième: Objet de l’assurance
+Titre 2
+
+Objet de l’assurance
+
 Art. 6
 
 Généralités
@@ -189,8 +198,12 @@ un traitement médical ou est incapable de travailler.
 
 Assurance-accidents
 
-Titre troisième: Prestations d’assurance
-Chapitre premier: Prestations pour soins et remboursement de frais
+Titre 3
+Chapitre 1
+
+Prestations d’assurance
+Prestations pour soins et remboursement de frais
+
 Art. 10
 
 Traitement médical
@@ -271,8 +284,12 @@ où il doit être enseveli sont remboursés. Le Conseil fédéral peut limiter l
 
 sept fois le montant maximum du gain journalier assuré.
 
-Chapitre 2: Prestations en espèces
-Section 1: Gain assuré
+Chapitre 2
+Section 1
+
+Prestations en espèces
+Gain assuré
+
 Art. 15
 1 Les indemnités journalières et les rentes sont calculées d’après le gain assuré.
 2 Est réputé gain assuré pour le calcul des indemnités journalières le dernier salaire
@@ -299,7 +316,10 @@ d.
 
 Lorsque l’assuré est occupé de manière irrégulière.
 
-Section 2: Indemnité journalière
+Section 2
+
+Indemnité journalière
+
 Art. 16
 
 Droit
@@ -335,7 +355,10 @@ d’entretien de l’assuré et peut exclure cette déduction pour les assurés 
 
 dont l’usage est obligatoire.
 
-Section 3: Rente d’invalidité
+Section 3
+
+Rente d’invalidité
+
 Art. 18
 
 Invalidité
@@ -457,7 +480,10 @@ montant maximum de trois fois le gain annuel assuré.
 
 réduite continue à être versée.
 
-Section 4: Indemnité pour atteinte à l’intégrité
+Section 4
+
+Indemnité pour atteinte à l’intégrité
+
 Art. 24
 
 Droit
@@ -479,7 +505,10 @@ tal. Elle ne doit pas excéder le montant maximum du gain annuel assuré à l’
 de l’accident et elle est échelonnée selon la gravité de l’atteinte à l’intégrité.
 2 Le Conseil fédéral édicte des prescriptions détaillées sur le calcul de l’indemnité.
 
-Section 5: Allocation pour impotent
+Section 5
+
+Allocation pour impotent
+
 Art. 26
 
 Droit
@@ -505,7 +534,10 @@ L’allocation pour impotent est fixée selon le degré d’impotence. Son monta
 sextuple de celui-ci. L’art. 22 est applicable par analogie à la revision de l’allocation
 pour impotent.
 
-Section 6: Rentes de survivants
+Section 6
+
+Rentes de survivants
+
 Art. 28
 
 Généralités
@@ -629,7 +661,10 @@ Si le droit du conjoint survivant est éteint par remariage et si cette nouvelle
 dissoute par divorce ou annulation moins de dix ans après sa conclusion, le droit à la
 rente renaît dès le mois suivant.
 
-Section 7: Adaptation des rentes au renchérissement
+Section 7
+
+Adaptation des rentes au renchérissement
+
 Art. 34
 1 Les bénéficiaires de rentes d’invalidité et de survivants reçoivent des allocations
 
@@ -638,7 +673,10 @@ pour compenser le renchérissement. Celles-ci font partie intégrante de la rent
 
 consommation. Les rentes sont adaptées au même terme que les rentes de l’assurance-vieillesse et survivants.6
 
-Section 8: Rachat des rentes
+Section 8
+
+Rachat des rentes
+
 Art. 35
 1 L’assureur peut racheter en tout temps, à la valeur qu’elle a au moment du rachat,
 
@@ -661,10 +699,14 @@ FF 1991 I 193).
 
 832.20
 
+Chapitre 3
+Section 1
+
 Assurance-accidents
 
-Chapitre 3: Réduction et refus des prestations d’assurance
-Section 1: Concours de diverses causes de dommage
+Réduction et refus des prestations d’assurance
+Concours de diverses causes de dommage
+
 Art. 36
 1 Les prestations pour soins, les remboursements de frais ainsi que les indemnités
 journalières et les allocations pour impotent ne sont pas réduits lorsque l’atteinte à la
@@ -676,7 +718,10 @@ décès ne sont que partiellement imputables à l’accident. Toutefois, en réd
 rentes, on ne tiendra pas compte des états antérieurs qui ne portaient pas atteinte à la
 capacité de gain.
 
-Section 2: Accident causé par une faute
+Section 2
+
+Accident causé par une faute
+
 Art. 37
 
 Faute de l’assuré
@@ -715,12 +760,18 @@ Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er
 
 Loi fédérale
 
-Section 3: Dangers extraordinaires et entreprises téméraires
+Section 3
+
+Dangers extraordinaires et entreprises téméraires
+
 Art. 39
 Le Conseil fédéral peut désigner les dangers extraordinaires et les entreprises téméraires qui, dans l’assurance des accidents non professionnels, motivent le refus de
 toutes les prestations ou la réduction des prestations en espèces.
 
-Section 4: Concours avec les prestations d’autres assurances sociales
+Section 4
+
+Concours avec les prestations d’autres assurances sociales
+
 Art. 408
 Si les prestations en espèces de l’assurance-accidents, à l’exception des allocations
 pour impotent, concourent avec les prestations d’autres assurances sociales sans
@@ -728,7 +779,10 @@ qu’une des règles de coordination de la présente loi soit applicable, elles 
 excédent le gain dont on peut présumer que l’assuré se trouve privé. L’art. 34, al. 2,
 de la loi fédérale du 25 juin 19829 sur la prévoyance professionnelle vieillesse, survivants et invalidité est réservé.
 
-Chapitre 4: Subrogation
+Chapitre 4
+
+Subrogation
+
 Art. 41
 
 Principe
@@ -763,9 +817,9 @@ RS 831.40
 
 832.20
 
-Art. 43
-
 Assurance-accidents
+
+Art. 43
 
 Classification des droits
 
@@ -812,17 +866,21 @@ ont provoqué l’accident intentionnellement ou par une négligence grave.
 2 Les prétentions civiles existant en raison d’un accident professionnel contre l’employeur, les membres de sa famille et les travailleurs de son entreprise sont limitées
 dans la même mesure. Les dispositions spéciales sur la responsabilité civile contenues dans des lois fédérales et cantonales ne sont pas applicables.
 
-Chapitre 5: Fixation et allocation des prestations
-Section 1: Constatation de l’accident
+Chapitre 5
+Section 1
+
+Fixation et allocation des prestations
+Constatation de l’accident
+
 Art. 45
 
 Déclaration de l’accident
 
-1 Le travailleur assuré doit aviser sans retard son employeur ou l’assureur de tout
+1 Le travailleur assuré doit aviser sans retard son employeur ou l’assureur de tout ac-
 
-accident qui nécessite un traitement médical ou provoque une incapacité de travail.
-Si l’assuré décède des suites de l’accident, cette obligation incombe aux survivants
-qui ont droit à des prestations.
+cident qui nécessite un traitement médical ou provoque une incapacité de travail. Si
+l’assuré décède des suites de l’accident, cette obligation incombe aux survivants qui
+ont droit à des prestations.
 2 L’employeur doit aviser sans retard l’assureur dès qu’il apprend qu’un assuré de
 son entreprise a été victime d’un accident qui nécessite un traitement médical ou
 provoque une incapacité de travail ou est la cause du décès de l’assuré.
@@ -865,7 +923,10 @@ en cas de décès de l’assuré, une autopsie ou une mesure analogue. L’autop
 peut être ordonnée si les proches parents s’y opposent ou si elle est contraire à une
 déclaration du défunt.
 
-Section 2: Allocation des prestations
+Section 2
+
+Allocation des prestations
+
 Art. 48
 
 Traitement approprié
@@ -915,7 +976,10 @@ bénéficiaire ou des personnes dont celui-ci a la charge.
 d’indemnités journalières de l’assurance-vieillesse et survivants, de l’assurance-invalidité, de l’assurance militaire, de l’assurance-chômage et de l’assurance-maladie,
 ainsi que de prestations complémentaires à l’assurance-vieillesse, survivants et invalidité peuvent être compensées avec des prestations échues.
 
-Section 3: Paiement de prestations arriérées. Répétition
+Section 3
+
+Paiement de prestations arriérées. Répétition
+
 Art. 51
 
 Paiement de prestations arriérées
@@ -948,9 +1012,9 @@ Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 16 déc. 1994, en vigu
 
 Loi fédérale
 
-Titre quatrième:
+Titre 4
 Droit régissant les activités dans le domaine médical et les tarifs
-Chapitre premier:
+Chapitre 1
 Personnes exerçant une activité dans le domaine médical
 et établissements hospitaliers
 Art. 53
@@ -999,9 +1063,12 @@ Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 
 
 832.20
 
+Chapitre 2
+
 Assurance-accidents
 
-Chapitre 2: Collaboration et tarifs
+Collaboration et tarifs
+
 Art. 56
 1 Les assureurs peuvent passer des conventions avec les personnes exerçant une ac-
 
@@ -1017,7 +1084,10 @@ l’accord tarifaire n’est pas applicable.
 après avoir consulté les parties.
 4 Les taxes doivent être les mêmes pour tous les assurés de l’assurance-accidents.
 
-Chapitre 3: Litiges
+Chapitre 3
+
+Litiges
+
 Art. 57
 1 Les litiges entre assureurs et personnes exerçant une activité dans le domaine médical, laboratoires, établissements hospitaliers et établissements de cure sont jugés
 par un tribunal arbitral dont la juridiction s’étend à tout le canton.
@@ -1042,9 +1112,14 @@ de cure dans l’assurance-accidents (RS 832.206.2).
 
 Loi fédérale
 
-Titre cinquième: Organisation
-Chapitre premier: Assureurs
-Section 1: Généralités
+Titre 5
+Chapitre 1
+Section 1
+
+Organisation
+Assureurs
+Généralités
+
 Art. 58
 
 Catégories d’assureurs
@@ -1074,7 +1149,10 @@ Consultation des organisations d’employeurs et de travailleurs
 Les assureurs consultent les organisations intéressées d’employeurs et de travailleurs
 sur la fixation des tarifs de primes et leur échelonnement en classes et degrés.
 
-Section 2: Caisse nationale suisse d’assurance en cas d’accidents
+Section 2
+
+Caisse nationale suisse d’assurance en cas d’accidents
+
 Art. 61
 
 Situation juridique
@@ -1332,7 +1410,10 @@ d’émoluments publics.
 3 Le Tribunal fédéral tranche les contestations portant sur l’application du présent
 article.
 
-Section 3: Autres assureurs
+Section 3
+
+Autres assureurs
+
 Art. 68
 
 Catégories et inscription au registre
@@ -1410,7 +1491,10 @@ sur l’assurance-accidents (RS 832.201).
 
 Assurance-accidents
 
-Section 4: Caisse supplétive
+Section 4
+
+Caisse supplétive
+
 Art. 72
 
 Création
@@ -1420,8 +1504,7 @@ Création
 fondation. Le conseil de fondation est composé paritairement de représentants des
 assureurs et des organisations d’employeurs et de travailleurs. L’acte de fondation et
 les règlements doivent être soumis à l’approbation du Conseil fédéral.
-2 Ces assureurs sont tenus de virer à la caisse supplétive une part des primes d’assurance-accidents. Cette part est calculée de manière que la caisse supplétive puisse
-financer toutes les dépenses qui ne sont pas couvertes par des recettes directes et
+2 Ces assureurs sont tenus de virer à la caisse supplétive une part des primes d’assurance-accidents. Cette part est calculée de manière que la caisse supplétive puisse financer toutes les dépenses qui ne sont pas couvertes par des recettes directes et
 constituer des réserves convenables pour les prestations de longue durée.
 3 Le Conseil fédéral crée la caisse supplétive si les assureurs ne l’ont pas fait. Il
 
@@ -1463,7 +1546,10 @@ sur l’assurance-accidents (RS 832.201).
 
 Loi fédérale
 
-Section 5: Dispositions communes
+Section 5
+
+Dispositions communes
+
 Art. 7524
 
 Droit des administrations publiques de choisir leur assureur
@@ -1544,7 +1630,10 @@ Contestations
 L’Office fédéral des assurances sociales statue sur les contestations pécuniaires entre
 assureurs.
 
-Chapitre 2: Surveillance
+Chapitre 2
+
+Surveillance
+
 Art. 79
 
 Tâches de la Confédération
@@ -1586,16 +1675,24 @@ RS 210
 
 Loi fédérale
 
-Titre sixième: Prévention des accidents
-Chapitre premier: Prévention des accidents et maladies professionnels
-Section 1: Champ d’application
+Titre 6
+Chapitre 1
+Section 1
+
+Prévention des accidents
+Prévention des accidents et maladies professionnels
+Champ d’application
+
 Art. 81
 1 Les prescriptions sur la prévention des accidents et maladies professionnels s’appliquent à toutes les entreprises qui emploient des travailleurs en Suisse.27
 2 Le Conseil fédéral peut limiter ou exclure l’application de ces prescriptions pour
 
 certaines catégories d’entreprises ou de travailleurs.
 
-Section 2: Obligations des employeurs et des travailleurs
+Section 2
+
+Obligations des employeurs et des travailleurs
+
 Art. 82
 
 Règles générales
@@ -1648,7 +1745,10 @@ leur exclusion de l’activité qu’ils exerçaient précédemment, subissent u
 considérable dans leur avancement et ne peuvent pas prétendre d’autres prestations
 d’assurance.
 
-Section 3: Exécution
+Section 3
+
+Exécution
+
 Art. 85
 
 Compétence et coordination
@@ -1697,7 +1797,10 @@ sur l’assurance-accidents (RS 832.201).
 
 Loi fédérale
 
-Section 4: Supplément de prime
+Section 4
+
+Supplément de prime
+
 Art. 87
 1 Le Conseil fédéral fixe, sur proposition de la commission de coordination, le sup-
 
@@ -1711,7 +1814,10 @@ fédéral.
 les organes chargés de prévenir les accidents et les maladies professionnelles. Le
 Conseil fédéral règle les questions de détail.
 
-Chapitre 2: Prévention des accidents non professionnels
+Chapitre 2
+
+Prévention des accidents non professionnels
+
 Art. 88
 
 Encouragement de la prévention des accidents non professionnels
@@ -1727,8 +1833,12 @@ prime attribué à la prévention des accidents non professionnels.
 
 pour promouvoir la prévention des accidents non professionnels.
 
-Titre septième: Financement
-Chapitre premier: Normes comptables et système financier
+Titre 7
+Chapitre 1
+
+Financement
+Normes comptables et système financier
+
 Art. 89
 
 Normes comptables et classification des comptes
@@ -1778,7 +1888,10 @@ dans la mesure où ceux-ci ne suffisent pas, selon le système de répartition d
 
 être constituées. Le Conseil fédéral édicte des directives à cet effet.
 
-Chapitre 2: Primes
+Chapitre 2
+
+Primes
+
 Art. 91
 
 Obligation de payer les primes
@@ -1920,8 +2033,12 @@ cernant les primes spéciales.
 
 Loi fédérale
 
-Titre huitième: Dispositions diverses
-Chapitre premier: Procédure
+Titre 8
+Chapitre 1
+
+Dispositions diverses
+Procédure
+
 Art. 96
 
 Généralités
@@ -2198,9 +2315,8 @@ d’écarter un danger pour la vie ou la santé. Les intérêts privés prépond
 peuvent être publiées. L’anonymat des assurés doit être garanti.
 6 Les médecins qui sont occupés en tant que spécialistes de la sécurité au travail sont
 
-tenus au secret médical. Ils peuvent toutefois communiquer à l’employeur et aux
-organes visés à l’art. 85, al. 1, des conclusions relatives à l’aptitude d’un travailleur
-à exécuter certains travaux, à condition que la santé et la sécurité de celui-ci ou des
+tenus au secret médical. Ils peuvent toutefois communiquer à l’employeur et aux organes visés à l’art. 85, al. 1, des conclusions relatives à l’aptitude d’un travailleur à
+exécuter certains travaux, à condition que la santé et la sécurité de celui-ci ou des
 autres travailleurs constituent un intérêt prépondérant et que son consentement ne
 puisse être obtenu. Le travailleur doit dans tous les cas être informé.
 40
@@ -2254,7 +2370,10 @@ particulièrement importants.
 aux spécialistes de la sécurité au travail des faits ayant trait à l’entreprise ou à des
 personnes, son identité doit également être tenue secrète à l’égard de l’employeur.
 
-Chapitre 2: Relations avec d’autres branches des assurances sociales
+Chapitre 2
+
+Relations avec d’autres branches des assurances sociales
+
 Art. 103
 
 Assurance militaire
@@ -2304,14 +2423,17 @@ d.
 
 Le droit de recours des assureurs contre des décisions ressortissant au domaine d’une autre assurance sociale.
 
-Titre neuvième: Voies de droit et dispositions pénales
-Chapitre premier: Voies de droit
+Titre 9
+Chapitre 1
+
+Voies de droit et dispositions pénales
+Voies de droit
+
 Art. 105
 
 Opposition50
 
 1 Les décisions rendues en vertu de la présente loi ainsi que les décomptes de primes
-
 fondés sur ces décisions peuvent être attaqués dans les trente jours par voie d’opposition auprès de l’institution qui les a notifiés.
 2 ...51
 3 S’il y a péril en la demeure, l’institution qui rend la décision peut ordonner des
@@ -2466,7 +2588,10 @@ ayant pour objet le classement des entreprises et des assurés dans les tarifs d
 si l’organe saisi de l’opposition, l’autorité de recours ou le tribunal l’accorde et que
 la décision le mentionne.
 
-Chapitre 2: Dispositions pénales
+Chapitre 2
+
+Dispositions pénales
+
 Art. 112
 
 Délits
@@ -2543,8 +2668,33 @@ RS 313.0
 
 Assurance-accidents
 
-Titre dixième: Dispositions finales
-Chapitre premier: Abrogation et modification de dispositions légales
+Titre 1061
+
+Relation avec le droit européen
+
+Art. 115a62
+Sont également applicables aux personnes visées à l’art. 2 du Règlement
+no 1408/7163 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
+
+l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes64, son annexe II et les Règlements nos 1408/71 et
+574/7265 dans leur version adaptée66;
+
+b.
+
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
+européenne de libre-échange67, son annexe O, l’appendice 2 de l’annexe O
+et les Règlements nos 1408/71 et 574/72 dans leur version adaptée68.
+
+Titre 1169
+Chapitre 1
+
+Dispositions finales
+Abrogation et modification de dispositions légales
+
 Art. 116
 
 Abrogations
@@ -2553,17 +2703,62 @@ Abrogations
 
 a.
 
-Le deuxième et le troisième titres de la loi fédérale du 13 juin 191161 sur
+61
+
+62
+
+63
+
+64
+65
+
+66
+
+67
+68
+
+42
+
+Le deuxième et le troisième titres de la loi fédérale du 13 juin 191170 sur
 l’assurance en cas de maladie et d’accidents;
+
+Introduit par le ch. I 10 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
+Confédération suisse et, d'autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 9 de la LF du 14 déc. 2001 relative aux dispositions
+concernant la libre circulation des personnes de l'Ac. amendant la Conv. instituant
+l'AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à
+l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971) (codifié par le Règlement
+(CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
+modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
+(JO no L 38 du 12 fév. 1999).
+RS 0.142.112.681; FF 1999 6319
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
+Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
+Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du
+30 janv. 1997); modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil,
+du 8 fév. 1999 (JO no L 38 du 12 fév. 1999).
+RS 0.831.109.268.1/.11. Une version consolidée provisoire des Règlements (CEE) nos
+1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE) no
+307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003
+Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
+RS 0.632.31; FF 2001 4792
+RS 0.831.106.1/.11
+
+832.20
+
+Loi fédérale
 
 b.
 
-La loi fédérale du 18 juin 191562 complétant la loi fédérale du 13 juin 1911
+La loi fédérale du 18 juin 191571 complétant la loi fédérale du 13 juin 1911
 sur l’assurance en cas de maladie et d’accidents;
 
 c.
 
-La loi fédérale du 20 décembre 196263 relative au paiement d’allocations de
+La loi fédérale du 20 décembre 196272 relative au paiement d’allocations de
 renchérissement aux rentiers de la Caisse nationale suisse d’assurance en cas
 d’accidents et du service du travail, militaire ou civil.
 
@@ -2577,7 +2772,10 @@ Modifications
 Le droit fédéral en vigueur est modifié selon les dispositions reproduites en annexe;
 celle-ci fait partie intégrante de la présente loi.
 
-Chapitre 2: Dispositions transitoires et entrée en vigueur
+Chapitre 2
+
+Dispositions transitoires et entrée en vigueur
+
 Art. 118
 
 Dispositions transitoires
@@ -2587,14 +2785,14 @@ Dispositions transitoires
 l’entrée en vigueur de la présente loi et pour les maladies professionnelles qui se
 sont déclarées avant cette date sont régies par l’ancien droit.
 2 Dans les cas mentionnés au 1er alinéa, les assurés de la CNA sont toutefois soumis,
+
 dès leur entrée en vigueur, aux dispositions de la présente loi sur les points suivants:
 
-61
+69
+70
 
-62
-63
-
-42
+71
+72
 
 a.
 
@@ -2610,19 +2808,9 @@ grave (art. 37, al. 2);
 c.
 
 Les rentes d’invalidité, les indemnités pour atteinte à l’intégrité, les allocations pour impotent, les rentes de survivants ainsi que les frais de transport
-
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe
-ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992
-288 annexe ch. 37, 1995 511; RS 2 189 in fine ch. II art. 6 ch. 2 disp. fin. et trans. tit. X]
-[RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
-[RO 1963 268]
-
-832.20
-
-Loi fédérale
-
 du corps et les frais funéraires, si le droit naît après l’entrée en vigueur de la
 présente loi;
+
 d.
 
 L’allocation prolongée de rentes d’orphelins aux enfants qui suivent une formation (art. 30, al. 3); l’intéressé doit faire valoir son droit dans un délai
@@ -2633,7 +2821,20 @@ e.
 
 Le rachat des rentes (art. 35);
 
+Anciennement Titre 10.
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe
+ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992
+288 annexe ch. 37, 1995 511; RS 2 189 in fine ch. II art. 6 ch. 2 disp. fin. et trans. tit. X]
+[RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
+[RO 1963 268]
+
+43
+
+832.20
+
 f.
+
+Assurance-accidents
 
 Les allocations de renchérissement (art. 34); le renchérissement est réputé
 compensé pour tous les rentiers par les rentes allouées en vertu de l’ancien
@@ -2644,15 +2845,15 @@ aux frais de la Confédération.
 3 Lorsque l’assuré décédé était tenu, par décision judiciaire ou par convention, de
 
 verser des contributions d’entretien à un enfant illégitime au sens du code civil dans
-sa teneur du 10 décembre 190764, cet enfant est assimilé à un enfant de l’assuré pour
+sa teneur du 10 décembre 190773, cet enfant est assimilé à un enfant de l’assuré pour
 l’allocation d’une rente d’orphelin.
 4 Les prestations d’assurance allouées pour les accidents non professionnels qui sont
-survenus avant l’entrée en vigueur de la modification du 9 octobre 199865 sont régies par l’ancien droit. Les prestations en espèces seront toutefois servies selon le
+survenus avant l’entrée en vigueur de la modification du 9 octobre 199874 sont régies par l’ancien droit. Les prestations en espèces seront toutefois servies selon le
 nouveau droit si la prétention naît après l’entrée en vigueur de la modification du
-9 octobre 1998.66
+9 octobre 1998.75
 5 Si la prétention naît avant l’entrée en vigueur de la modification du 15 décembre
 
-2000, la rente d’invalidité est allouée d’après l’ancien droit.67
+2000, la rente d’invalidité est allouée d’après l’ancien droit.76
 Art. 119
 
 Contrats d’assurance
@@ -2665,10 +2866,12 @@ Art. 120
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-64
-65
-66
-67
+73
+74
+75
+76
+
+44
 
 [RS 2 3]
 RO 1999 1321
@@ -2677,10 +2880,11 @@ Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er janv. 1
 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juillet 2001
 (RO 2001 1491 1492; FF 2000 1253 1263).
 
-43
+Loi fédérale
 
 832.20
-Date de l’entrée en vigueur: 1er janvier 198468
+
+Date de l’entrée en vigueur: 1er janvier 198477
 Art. 57, 3e al.: 1er octobre 1982
 Art. 60: 1er octobre 1982
 Art. 63, 2e al.: 1er octobre 1982
@@ -2695,22 +2899,20 @@ Art. 107, 1er al.: 1er octobre 1982
 Art. 108, 2e al.: 1er octobre 1982
 Art. 109, 2e al.: 1er octobre 1982
 
-68
-
-44
+77
 
 Art. 1er de l’O du 20 sept. 1982 (RS 832.201)
 
-Assurance-accidents
-
-Loi fédérale
+45
 
 832.20
+
+Assurance-accidents
 
 Annexe
 
 Modifications du droit fédéral
-1. Loi fédérale sur l’assurance en cas de maladie et d’accidents69
+1. Loi fédérale sur l’assurance en cas de maladie et d’accidents78
 Titre
 ...
 Intitulé du
@@ -2721,20 +2923,22 @@ Art. 26, al. 4
 Art. 41
 ...
 
-2. Loi fédérale sur l’assurance-vieillesse et survivants (LAVS)70
-Modification de termes et de renvois71
+2. Loi fédérale sur l’assurance-vieillesse et survivants (LAVS)79
+Modification de termes et de renvois80
 ...
-Art. 2772
+Art. 2781
 ...
-Art. 2873
+Art. 2882
 ...
 
-69
+78
 
-70
-71
-72
-73
+79
+80
+81
+82
+
+46
 
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe
 ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412,
@@ -2745,15 +2949,13 @@ Ces termes et renvois ont actuellement une nouvelle teneur.
 Cet article est actuellement abrogé.
 Cet article est actuellement abrogé.
 
-45
+Loi fédérale
 
 832.20
 
-Assurance-accidents
-
-Art. 33, al. 274
+Art. 33, al. 283
 ...
-Art. 43bis, al. 1 et 4bis75
+Art. 43bis, al. 1 et 4bis84
 ...
 Art. 48
 Abrogé
@@ -2762,26 +2964,24 @@ Dispositions transitoires
 
 3. Loi fédérale sur le régime des allocations pour perte de gain
 en faveur des personnes astreintes au service militaire
-ou à la protection civile (LAPG)76
+ou à la protection civile (LAPG)85
 Art. 6, al. 2
 ...
 Dispositions transitoires
 ...
 
-4. Loi fédérale sur l’assurance-invalidité77
+4. Loi fédérale sur l’assurance-invalidité86
 Art. 25bis
 ...
 Art. 42, al. 1 et 4
 ...
 Art. 44
 ...
-74
-75
-76
+83
+84
+85
 
-77
-
-46
+86
 
 Cet al. a actuellement une nouvelle teneur.
 L’al. 1er a actuellement une nouvelle teneur.
@@ -2790,14 +2990,16 @@ des personnes servant dans l’armée ou dans la protection civile». Les modifi
 mentionnées ci-dessous sont insérées dans ladite loi.
 RS 831.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-Loi fédérale
+47
 
 832.20
+
+Assurance-accidents
 
 Art. 45
 Abrogé
 
-5. Loi fédérale sur l’assurance militaire78
+5. Loi fédérale sur l’assurance militaire87
 Art. 25bis
 ...
 Art. 49, al. 2
@@ -2810,15 +3012,17 @@ Art. 52
 Art. 53 et 54
 Abrogés
 
-6. Loi fédérale sur l’agriculture79
+6. Loi fédérale sur l’agriculture88
 Art. 98
 ...
 Art. 99 et 100
 Abrogés
 
-78
+87
 
-79
+88
+
+48
 
 [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1979 909 art. 15
 ch. 1, 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9, 1991 362 ch. II
@@ -2830,26 +3034,24 @@ al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 
 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15;
 RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
 
-47
+Loi fédérale
 
 832.20
 
-Assurance-accidents
-
-7. Loi fédérale sur la circulation routière80
+7. Loi fédérale sur la circulation routière89
 Art. 78
 Abrogé
 Art. 80
 ...
 
 8. Loi fédérale sur l’utilisation pacifique de l’énergie atomique et la
-protection contre les radiations81
-Art. 20, al. 182
+protection contre les radiations90
+Art. 20, al. 191
 ...
 
-9. Loi fédérale sur le travail83
+9. Loi fédérale sur le travail92
 II. Hygiène et approbation des plans
-Art. 684
+Art. 693
 ...
 Art. 7
 ...
@@ -2860,13 +3062,11 @@ Art. 59
 Art. 60
 ...
 
-80
-81
-82
-83
-84
-
-48
+89
+90
+91
+92
+93
 
 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 732.0
@@ -2874,14 +3074,16 @@ Cette disposition est abrogée.
 RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 L’al. 1 de l’art. 6 a actuellement une nouvelle teneur.
 
-Loi fédérale
+49
 
 832.20
+
+Assurance-accidents
 
 Art. 61
 ...
 
-10. Loi fédérale sur le commerce des toxiques85
+10. Loi fédérale sur le commerce des toxiques94
 Art. 15, al. 4
 ...
 Art. 17, al. 2
@@ -2889,25 +3091,27 @@ Art. 17, al. 2
 Art. 27
 ...
 
-11. Loi fédérale sur la poursuite pour dettes et la faillite86
-Art. 219, al. 4, deuxième classe, let. c87
+11. Loi fédérale sur la poursuite pour dettes et la faillite95
+Art. 219, al. 4, deuxième classe, let. c96
 ...
 
-12. Code des obligations88
+12. Code des obligations97
 Art. 324b, al. 3
 ...
 Art. 327b, al. 3
 Abrogé
 
-13. Loi fédérale d’organisation judiciaire89
+13. Loi fédérale d’organisation judiciaire98
 Art. 129, al. 1, let. e
 ...
 
-85
-86
-87
-88
-89
+94
+95
+96
+97
+98
+
+50
 
 RS 813.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 281.1
@@ -2915,13 +3119,11 @@ Cet al. a actuellement une nouvelle teneur.
 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
 RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
-49
+Loi fédérale
 
 832.20
 
-Assurance-accidents
-
-14. Loi fédérale sur les explosifs90
+14. Loi fédérale sur les explosifs99
 Art. 23, al. 2
 ...
 
@@ -2932,8 +3134,14 @@ Art. 34
 Art. 40, al. 4
 ...
 
-90
-
-50
+99
 
 RS 941.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+51
+
+832.20
+
+52
+
+Assurance-accidents
