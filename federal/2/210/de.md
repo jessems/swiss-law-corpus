@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Schweizerisches Zivilgesetzbuch
 
 210
 
-vom 10. Dezember 1907 (Stand am 2. Dezember 2003)
+vom 10. Dezember 1907 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung1,2
@@ -1442,12 +1442,12 @@ im Register
 
 ein Interesse hat.
 
-Heute: das zuständige Dep.des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep.
-sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das
-BGer zulässig (Art. 97 ff. OG – SR 173.110).
-Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep.
-sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das
-BGer zulässig (Art. 97 ff. OG – SR 173.110).
+Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der
+kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer
+zulässig (Art. 97 ff. OG – SR 173.110).
+Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der
+kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer
+zulässig (Art. 97 ff. OG – SR 173.110).
 
 21
 
@@ -1458,7 +1458,7 @@ Schweizerisches
 2 Die Aufhebung ist dem Registerführer behufs Löschung des Eintra-
 
 ges anzuzeigen.
-Art. 89bis37
+Art. 89bis 37
 1 Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des ObliG. Personalfürsorgestiftungen38
 39
 
@@ -1478,12 +1478,13 @@ soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbe
 
 tung klagen, wenn sie Beiträge an diese entrichtet haben oder wenn
 ihnen nach den Stiftungsbestimmungen ein Rechtsanspruch auf Leistungen zusteht.
-6 Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hin-
+6 Für
 
-terlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 198243 über
-die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge: Artikel 52 (Verantwortlichkeit), Artikel 53 (Kontrolle), die Artikel 56
-Absatz 1 Buchstabe c und Absätze 2–5, 56a, 57 und 59 (Sicherheitsfonds), die Artikel 61 und 62 (Aufsicht), Artikel 71 (Vermögensverwaltung), die Artikel 73 und 74 (Rechtspflege) sowie die Artikel 75–
-79 (Strafbestimmungen).44
+Personalfürsorgestiftungen, die auf dem Gebiet der Alters-,
+Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die
+folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 198243
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+über:
 
 37
 38
@@ -1495,6 +1496,20 @@ Absatz 1 Buchstabe c und Absätze 2–5, 56a, 57 und 59 (Sicherheitsfonds), die 
 44
 
 22
+
+1.
+
+die Definition und Grundsätze der beruflichen Vorsorge sowie
+des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1),
+
+2.
+
+die zusätzlichen Einkäufe für den Vorbezug der Altersleistung
+(Art. 13a Abs. 844),
+
+3.
+
+die Begünstigten bei Hinterlassenenleistungen (Art. 20a),
 
 Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958
 (AS 1958 379 381; BBl 1956 II 825).
@@ -1508,18 +1523,74 @@ Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 
 Aufgehoben durch Ziff. III des BG vom 21. Juni 1996 (AS 1996 3067;
 BBl 1996 I 564 580).
 SR 831.40
-Eingefügt durch Ziff. 1 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Ziff. III des
-BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3067 3070;
-BBl 1996 I 564 580).
-
-Zivilgesetzbuch
+Art. 13a tritt mit der 11. AHV-Revision vom 3. Okt. 2003 (BBl 2003 6629) in Kraft.
 
 210
 
+Zivilgesetzbuch
+
+4.
+
+die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2 und 3),
+
+5.
+
+die Verjährung von Ansprüchen und die Aufbewahrung von
+Vorsorgeunterlagen (Art. 41),
+
+6.
+
+die Verantwortlichkeit (Art. 52),
+
+7.
+
+die Kontrolle (Art. 53),
+
+8.
+
+die Interessenkonflikte (Art. 53a),
+
+9.
+
+die Teil- oder Gesamtliquidation (Art. 53b–53d),
+
+10. die Auflösung von Verträgen (Art. 53e),
+11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art.
+56a, 57 und 59),
+12. die Aufsicht (Art. 61, 62 und 64),
+13. die Gebühren (Art. 63a),
+14. die finanzielle Sicherheit (Art. 65 Abs. 1 und 3, Art. 66 Abs. 4,
+Art. 67 und 69),
+15. die Transparenz (Art. 65a),
+16. die Rückstellungen (Art. 65b),
+17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen
+und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
+18. die Vermögensverwaltung (Art. 71),
+19. die Rechtspflege (Art. 73 und 74),
+20. die Strafbestimmungen (Art. 75 – 79),
+21. den Einkauf (Art. 79b),
+22. den versicherbaren Lohn und das versicherbare Einkommen
+(Art. 79c),
+23. die Information der Versicherten (Art. 86b).45
+
+45
+
+Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des
+BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66
+Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4)
+und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004
+1677 1700; BBl 2000 2637).
+
+23
+
+210
+
+Schweizerisches
+
 Zweiter Teil: Das Familienrecht
 Erste Abteilung: Das Eherecht
-Dritter Titel:45 Die Eheschliessung
+Dritter Titel:46 Die Eheschliessung
 Erster Abschnitt: Das Verlöbnis
 Art. 90
 A. Verlobung
@@ -1561,7 +1632,9 @@ Zweiter Abschnitt: Die Ehevoraussetzungen
 Art. 94
 A. Ehefähigkeit
 
-45
+46
+
+24
 
 1 Um
 
@@ -1571,11 +1644,9 @@ die Ehe eingehen zu können, müssen die Brautleute das
 Fassung gemäss Ziff. I 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-23
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2 Die entmündigte Person braucht die Zustimmung des gesetzlichen
 
@@ -1636,11 +1707,11 @@ des Bräutigams.
 sie offensichtlich unzumutbar ist, wird die schriftliche Durchführung
 des Vorbereitungsverfahrens bewilligt.
 
-24
+25
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3 Sie haben ihre Personalien mittels Dokumenten zu belegen und beim
 
@@ -1709,11 +1780,11 @@ II. Form
 
 digen und urteilsfähigen Zeuginnen oder Zeugen statt.
 
-25
+26
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2 Die
 
@@ -1744,7 +1815,7 @@ I. Gründe
 Ein Ungültigkeitsgrund liegt vor, wenn:
 1.
 
-zur Zeit der Eheschliessung einer der Ehegatten46 bereits verheiratet ist und die frühere Ehe nicht durch Scheidung oder
+zur Zeit der Eheschliessung einer der Ehegatten47 bereits verheiratet ist und die frühere Ehe nicht durch Scheidung oder
 Tod des Partners aufgelöst worden ist;
 
 2.
@@ -1768,16 +1839,16 @@ Amtes wegen verfolgt; es kann aber jedermann, der ein Interesse hat,
 die Ungültigerklärung verlangen.
 3 Die Klage kann jederzeit eingereicht werden.
 
-46
-
-26
+47
 
 Es handelt sich um einen feststehenden Rechtsbegriff, der sich auf Personen beider
 Geschlechter bezieht (im Gegensatz zu den Ausdrücken «Ehemann» und «Ehefrau»).
 
+27
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 107
 C. Befristete
@@ -1833,16 +1904,16 @@ Art. 110
 E. Zuständigkeit
 und Verfahren
 
+28
+
 Die Zuständigkeit und das Verfahren richten sich sinngemäss nach den
 Vorschriften des Scheidungsrechts.
 
-27
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Vierter Titel:47 Die Ehescheidung und die Ehetrennung
+Vierter Titel:48 Die Ehescheidung und die Ehetrennung
 Erster Abschnitt: Die Scheidungsvoraussetzungen
 Art. 111
 1 Verlangen die Ehegatten gemeinsam die Scheidung und reichen sie
@@ -1895,9 +1966,7 @@ auf Klage
 eines Ehegatten
 I. Nach
 Getrenntleben
-47
-
-28
+48
 
 Ein Ehegatte kann die Scheidung verlangen, wenn die Ehegatten bei
 Eintritt der Rechtshängigkeit der Klage oder bei Wechsel zur Scheidung auf Klage mindestens vier Jahre getrennt gelebt haben.
@@ -1905,9 +1974,11 @@ Eintritt der Rechtshängigkeit der Klage oder bei Wechsel zur Scheidung auf Klag
 Fassung gemäss Ziff. I 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-Zivilgesetzbuch
+29
 
 210
+
+Schweizerisches
 
 Art. 115
 II. Unzumutbarkeit
@@ -1963,11 +2034,11 @@ führen will.
 Kantons- und Gemeindebürgerrecht wird von der Scheidung
 nicht berührt.
 
-29
+30
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 120
 B. Güterrecht
@@ -2014,7 +2085,7 @@ der Austrittsleistungen
 1 Gehört ein Ehegatte oder gehören beide Ehegatten einer Einrichtung
 
 der beruflichen Vorsorge an und ist bei keinem Ehegatten ein Vorsorgefall eingetreten, so hat jeder Ehegatte Anspruch auf die Hälfte der
-nach dem Freizügigkeitsgesetz vom 17. Dezember 199348 für die Ehedauer zu ermittelnden Austrittsleistung des anderen Ehegatten.
+nach dem Freizügigkeitsgesetz vom 17. Dezember 199349 für die Ehedauer zu ermittelnden Austrittsleistung des anderen Ehegatten.
 2 Stehen den Ehegatten gegenseitig Ansprüche zu, so ist nur der Diffe-
 
 renzbetrag zu teilen.
@@ -2022,19 +2093,19 @@ Art. 123
 2. Verzicht
 und Ausschluss
 
-48
-
-30
-
-SR 831.42
+49
 
 1 Ein Ehegatte kann in der Vereinbarung auf seinen Anspruch ganz
 
 oder teilweise verzichten, wenn eine entsprechende Alters- und Invalidenvorsorge auf andere Weise gewährleistet ist.
 
+SR 831.42
+
+31
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2 Das Gericht kann die Teilung ganz oder teilweise verweigern, wenn
 
@@ -2105,12 +2176,13 @@ voraussichtlichen Ergebnisses der Teilung der Austrittsleistungen.
 er offensichtlich unbillig wäre, insbesondere weil die berechtigte Person:
 1.
 
+32
+
 ihre Pflicht, zum Unterhalt der Familie beizutragen, grob verletzt hat;
-31
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2.
 
@@ -2175,15 +2247,14 @@ Art. 130
 von Gesetzes
 wegen
 
-32
-
 1 Die Beitragspflicht erlischt mit dem Tod der berechtigten oder der
 
 verpflichteten Person.
-
-Zivilgesetzbuch
+33
 
 210
+
+Schweizerisches
 
 2 Vorbehältlich einer anderen Vereinbarung entfällt sie auch bei Wiederverheiratung der berechtigten Person.
 
@@ -2244,11 +2315,11 @@ tunlich, auf die Meinung des Kindes ist Rücksicht zu nehmen.
 Unterhaltskosten verständigt, so belässt das Gericht auf gemeinsamen
 Antrag beiden Eltern die elterliche Sorge, sofern dies mit dem Kindeswohl vereinbar ist.
 
-33
+34
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 134
 II. Veränderung
@@ -2282,7 +2353,7 @@ A. Zuständigkeit
 
 1 Die örtliche Zuständigkeit für die Scheidung, die Abänderung des
 
-Scheidungsurteils, die Anweisung an die Schuldner und die Sicherstellung der Unterhaltsbeiträge richtet sich nach dem Gerichtsstandsgesetz vom 24. März 200049.50
+Scheidungsurteils, die Anweisung an die Schuldner und die Sicherstellung der Unterhaltsbeiträge richtet sich nach dem Gerichtsstandsgesetz vom 24. März 200050.51
 2 Wird eine Neufestsetzung von Unterhaltsbeiträgen für das mündige
 
 Kind verlangt, so richtet sich die Zuständigkeit nach den Bestimmungen über die Unterhaltspflicht der Eltern.
@@ -2298,18 +2369,18 @@ Sühneverfahren direkt beim Gericht rechtshängig gemacht.
 
 Abänderung des Scheidungsurteils tritt mit der Klageanhebung ein.
 
-49
 50
-
-34
+51
 
 SR 272
 Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
 
-Zivilgesetzbuch
+35
 
 210
+
+Schweizerisches
 
 Art. 137
 C. Vorsorgliche
@@ -2369,15 +2440,16 @@ Vorsorge;
 Teilung der Austrittsleistungen
 I. Einigung
 
+36
+
 1 Haben sich die Ehegatten über die Teilung der Austrittsleistungen
 
 sowie die Art der Durchführung der Teilung geeinigt und legen sie
 eine Bestätigung der beteiligten Einrichtungen der beruflichen Vorsorge über die Durchführbarkeit der getroffenen Regelung und die
-35
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Höhe der Guthaben vor, die für die Berechnung der zu teilenden Austrittsleistungen massgebend sind, so wird die Vereinbarung mit der
 Genehmigung durch das Gericht auch für die Einrichtungen der beruflichen Vorsorge verbindlich.
@@ -2399,7 +2471,7 @@ keine Vereinbarung zustande, so entscheidet das Gericht
 2 Sobald der Entscheid über das Teilungsverhältnis rechtskräftig ist,
 
 überweist das Gericht die Streitsache von Amtes wegen dem nach dem
-Freizügigkeitsgesetz vom 17. Dezember 199351 zuständigen Gericht.
+Freizügigkeitsgesetz vom 17. Dezember 199352 zuständigen Gericht.
 3 Diesem ist insbesondere mitzuteilen:
 
 1.
@@ -2423,11 +2495,7 @@ gemeldet haben.
 Art. 143
 H. Unterhaltsbeiträge
 
-51
-
-36
-
-SR 831.42
+52
 
 Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt,
 so ist anzugeben:
@@ -2437,17 +2505,20 @@ von welchem Einkommen und Vermögen jedes Ehegatten ausgegangen wird;
 
 2.
 
-wieviel für den Ehegatten und wieviel für jedes Kind bestimmt
-ist;
+wie viel für den Ehegatten und wie viel für jedes Kind bestimmt ist;
 
 3.
 
 welcher Betrag zur Deckung des gebührenden Unterhalts des
 berechtigten Ehegatten fehlt, wenn eine nachträgliche Erhöhung der Rente vorbehalten wird;
 
+SR 831.42
+
+37
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 4.
 
@@ -2518,11 +2589,11 @@ legen, soweit es um die Zuteilung der elterlichen Sorge, um grundlegende Fragen 
 3 Dem Kind dürfen keine Gerichts- oder Parteikosten auferlegt wer-
 
 den.
-37
+38
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 148
 K. Rechtsmittel
@@ -2557,7 +2628,7 @@ wenn der betreffende Teil des Urteils geändert würde.
 Art. 150–158
 Aufgehoben
 
-Fünfter Titel:52 Die Wirkungen der Ehe im allgemeinen
+Fünfter Titel:53 Die Wirkungen der Ehe im allgemeinen
 Art. 159
 A. Eheliche
 Gemeinschaft;
@@ -2578,17 +2649,17 @@ B. Familienname 1 Der Name des Ehemannes ist der Familienname der Ehegatten.
 2 Die Braut kann jedoch gegenüber dem Zivilstandsbeamten erklären,
 
 sie wolle ihren bisherigen Namen dem Familiennamen voranstellen.
-52
-
-38
+53
 
 Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit
 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b
 des SchlT hiernach.
 
-Zivilgesetzbuch
+39
 
 210
+
+Schweizerisches
 
 3 Trägt sie bereits einen solchen Doppelnamen, so kann sie lediglich
 
@@ -2651,11 +2722,11 @@ ausserordentlichen Beitrag aufgrund eines Arbeits-, Darlehens- oder
 Gesellschaftsvertrages oder eines andern Rechtsverhältnisses geleistet
 hat.
 
-39
+40
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 166
 F. Vertretung
@@ -2726,11 +2797,11 @@ notwendigen Urkunden vorzulegen.
 
 Ärzte, Geistlichen und ihrer Hilfspersonen.
 
-40
-
-Zivilgesetzbuch
+41
 
 210
+
+Schweizerisches
 
 Art. 171
 K. Schutz
@@ -2740,6 +2811,7 @@ I. Beratungsstellen
 
 Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemeinsam oder einzeln an Ehe- oder Familienberatungsstellen
 wenden können.
+Art. 172
 
 II. Gerichtliche
 Massnahmen
@@ -2747,7 +2819,6 @@ Massnahmen
 
 1 Erfüllt ein Ehegatte seine Pflichten gegenüber der Familie nicht oder
 
-Art. 172
 sind die Ehegatten in einer für die eheliche Gemeinschaft wichtigen
 Angelegenheit uneinig, so können sie gemeinsam oder einzeln das
 Gericht um Vermittlung anrufen.
@@ -2782,7 +2853,7 @@ chen Gemeinschaft oder erweist er sich als unfähig, sie auszuüben, so
 kann ihm das Gericht auf Begehren des andern die Vertretungsbefugnis ganz oder teilweise entziehen.
 2 Der Ehegatte, der das Begehren stellt, darf Dritten den Entzug nur
 
-durch persönliche Mitteilung bekanntgeben.
+durch persönliche Mitteilung bekannt geben.
 3 Gutgläubigen Dritten gegenüber ist der Entzug nur wirksam, wenn er
 
 auf Anordnung des Gerichts veröffentlicht worden ist.
@@ -2791,16 +2862,16 @@ Art. 175
 des gemeinsamen Haushaltes
 a. Gründe
 
+42
+
 Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange
 aufzuheben, als seine Persönlichkeit, seine wirtschaftliche Sicherheit
 oder das Wohl der Familie durch das Zusammenleben ernstlich
 gefährdet ist.
 
-41
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 176
 b. Regelung des
@@ -2851,32 +2922,32 @@ dessen Zustimmung abhängig machen.
 3 Untersagt es einem Ehegatten, über ein Grundstück zu verfügen, lässt
 
 es dies von Amtes wegen im Grundbuch anmerken.
-Art. 17953
+Art. 17954
 6. Veränderung
 der Verhältnisse
 
 1 Verändern sich die Verhältnisse, so passt das Gericht auf Begehren
 
 eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund
-weggefallen ist; in bezug auf den persönlichen Verkehr und die Kindesschutzmassnahmen bleibt die Zuständigkeit der vormundschaftlichen Behörden vorbehalten.
+weggefallen ist; in Bezug auf den persönlichen Verkehr und die Kindesschutzmassnahmen bleibt die Zuständigkeit der vormundschaftlichen Behörden vorbehalten.
 2 Nehmen die Ehegatten das Zusammenleben wieder auf, so fallen die
 
 für das Getrenntleben angeordneten Massnahmen mit Ausnahme der
 Gütertrennung und der Kindesschutzmassnahmen dahin.
-53
-
-42
+54
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
+43
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
-Art. 18054
+Art. 18055
 
-Sechster Titel:55 Das Güterrecht der Ehegatten
+Sechster Titel:56 Das Güterrecht der Ehegatten
 Erster Abschnitt: Allgemeine Vorschriften
 Art. 181
 A. Ordentlicher
@@ -2919,8 +2990,10 @@ eines Ehegatten
 
 Art. 185
 
-54
 55
+56
+
+44
 
 angeordnet, wenn ein wichtiger Grund dafür vorliegt.
 2 Ein wichtiger Grund liegt namentlich vor:
@@ -2941,11 +3014,9 @@ Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft 
 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a
 des SchlT hiernach.
 
-43
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 3.
 
@@ -2967,7 +3038,7 @@ wenn der andere Ehegatte dauernd urteilsunfähig ist.
 
 Vertreter auch aus diesem Grund die Anordnung der Gütertrennung
 verlangen.
-Art. 18656
+Art. 18657
 
 2. ...
 
@@ -2996,35 +3067,34 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld
 betrieben und sein Anteil am Gesamtgut gepfändet worden, so kann
 die Aufsichtsbehörde in Betreibungssachen beim Gericht die Anordnung der Gütertrennung verlangen.
 
-Begehren 57
+Begehren 58
 
 1 Das Begehren richtet sich gegen beide Ehegatten.
 
 Art. 190
-2 ...58
+2 ...59
 
-56
 57
 58
-
-44
+59
 
 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
-Fassung gemäss Anhang Ziff. 2 des Gerichtstandsgesetzes vom 24. März 2000, in Kraft
+Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan.2001 (SR 272).
 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
-Zivilgesetzbuch
+45
 
 210
+
+Schweizerisches
 
 Art. 191
 3. Aufhebung
 
 1 Sind die Gläubiger befriedigt, so kann das Gericht auf Begehren
-
 eines Ehegatten die Wiederherstellung der Gütergemeinschaft anordnen.
 2 Die Ehegatten können durch Ehevertrag Errungenschaftsbeteiligung
 
@@ -3054,7 +3124,7 @@ weit befreien, als er nachweist, dass das empfangene Vermögen hiezu
 nicht ausreicht.
 E. ...
 
-Art. 19459
+Art. 19460
 Art. 195
 F. Verwaltung
 des Vermögens
@@ -3079,16 +3149,16 @@ Urkunde mitwirkt.
 
 Jahres seit Einbringen der Vemögenswerte errichtet wurde.
 
-59
+60
+
+46
 
 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
-45
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Zweiter Abschnitt:
 Der ordentliche Güterstand der Errungenschaftsbeteiligung
@@ -3161,16 +3231,16 @@ Erträge aus dem Eigengut nicht in die Errungenschaft fallen.
 Art. 200
 IV. Beweis
 
-46
-
 1 Wer
 
 behauptet, ein bestimmter Vermögenswert sei Eigentum des
 einen oder andern Ehegatten, muss dies beweisen.
 
-Zivilgesetzbuch
+47
 
 210
+
+Schweizerisches
 
 2 Kann dieser Beweis nicht erbracht werden, so wird Miteigentum bei-
 
@@ -3239,15 +3309,14 @@ Besitz des andern Ehegatten befinden.
 Entschädigung des andern Ehegatten ungeteilt zugewiesen wird.
 3 Die Ehegatten regeln ihre gegenseitigen Schulden.
 
-47
+48
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 206
-2. Mehrwertanteil des
-Ehegatten
+2. Mehrwertanteil des Ehegatten
 
 1 Hat ein Ehegatte zum Erwerb, zur Verbesserung oder zur Erhaltung
 
@@ -3307,11 +3376,11 @@ Ersatzforderung.
 2 Eine Schuld belastet die Vermögensmasse, mit welcher sie sachlich
 
 zusammenhängt, im Zweifel aber die Errungenschaft.
-48
-
-Zivilgesetzbuch
+49
 
 210
+
+Schweizerisches
 
 3 Haben Mittel der einen Vermögensmasse zum Erwerb, zur Verbesse-
 
@@ -3362,11 +3431,11 @@ dere Umstände es rechtfertigen.
 nisse des überlebenden Ehegatten, der Ankaufspreis des landwirtschaftlichen Gewerbes einschliesslich der Investitionen oder die Vermögensverhältnisse des Ehegatten, dem das landwirtschaftliche
 Gewerbe gehört.
 
-49
+50
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 214
 3. Massgebender
@@ -3425,8 +3494,6 @@ Art. 219
 2. Wohnung
 und Hausrat
 
-50
-
 1 Damit der überlebende Ehegatte seine bisherige Lebensweise beibe-
 
 halten kann, wird ihm auf sein Verlangen am Haus oder an der Wohnung, worin die Ehegatten gelebt haben und die dem verstorbenen
@@ -3434,9 +3501,11 @@ Ehegatten gehört hat, die Nutzniessung oder ein Wohnrecht auf
 Anrechnung zugeteilt; vorbehalten bleibt eine andere ehevertragliche
 Regelung.
 
-Zivilgesetzbuch
+51
 
 210
+
+Schweizerisches
 
 2 Unter
 
@@ -3466,7 +3535,7 @@ Erben von der Verletzung ihrer Rechte Kenntnis erhalten haben, in
 jedem Fall aber zehn Jahre nach der Auflösung des Güterstandes.
 3 Im Übrigen gelten die Bestimmungen über die erbrechtliche Herab-
 
-setzungsklage sinngemäss.60
+setzungsklage sinngemäss.61
 
 Dritter Abschnitt: Die Gütergemeinschaft
 Art. 221
@@ -3488,16 +3557,16 @@ Gegenstände, die von Gesetzes wegen Eigengut sind.
 2 Das Gesamtgut gehört beiden Ehegatten ungeteilt.
 3 Kein Ehegatte kann über seinen Anteil am Gesamtgut verfügen.
 
-60
+61
+
+52
 
 Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
 
-51
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 223
 2. Beschränkte
@@ -3565,11 +3634,11 @@ gemeinsam oder der eine nur mit Einwilligung des andern die Gemeinschaft verpfli
 
 sen oder wissen sollten, dass sie fehlt.
 
-52
+53
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3 Die Bestimmungen über die Vertretung der ehelichen Gemeinschaft
 
@@ -3618,6 +3687,8 @@ gegenüber
 Dritten
 I. Vollschulden
 
+54
+
 Jeder Ehegatte haftet mit seinem Eigengut und dem Gesamtgut:
 1.
 
@@ -3638,11 +3709,10 @@ für Schulden, für die auch der andere Ehegatte persönlich einzustehen hat;
 
 für Schulden, bei welchen die Ehegatten mit dem Dritten vereinbart haben, dass das Gesamtgut neben dem Eigengut des
 Schuldners haftet.
-53
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 234
 II. Eigenschulden
@@ -3708,11 +3778,11 @@ der andern bezahlt worden sind.
 
 menhängt, im Zweifel aber das Gesamtgut.
 
-54
-
-Zivilgesetzbuch
+55
 
 210
+
+Schweizerisches
 
 Art. 239
 IV. Mehrwertanteil
@@ -3726,6 +3796,7 @@ Art. 240
 V. Wertbestimmung
 
 Massgebend für den Wert des bei Auflösung des Güterstandes vorhandenen Gesamtgutes ist der Zeitpunkt der Auseinandersetzung.
+Art. 241
 
 VI. Teilung
 1. Bei Tod oder
@@ -3735,7 +3806,6 @@ Güterstandes
 
 1 Wird die Gütergemeinschaft durch Tod eines Ehegatten oder durch
 
-Art. 241
 Vereinbarung eines andern Güterstandes aufgelöst, so steht jedem
 Ehegatten oder seinen Erben die Hälfte des Gesamtgutes zu.
 2 Durch Ehevertrag kann eine andere Teilung vereinbart werden.
@@ -3754,8 +3824,7 @@ der gesetzlichen oder gerichtlichen Gütertrennung nimmt jeder Ehegatte vom Gesa
 
 nur, wenn der Ehevertrag dies ausdrücklich vorsieht.
 Art. 243
-VII. Durchführung der
-Teilung
+VII. Durchführung der Teilung
 1. Eigengut
 
 Wird die Gütergemeinschaft durch Tod eines Ehegatten aufgelöst, so
@@ -3768,13 +3837,14 @@ und Hausrat
 1 Gehören das Haus oder die Wohnung, worin die Ehegatten gelebt
 
 Art. 244
+
+56
+
 haben, oder Hausratsgegenstände zum Gesamtgut, so kann der überlebende Ehegatte verlangen, dass ihm das Eigentum daran auf Anrechnung zugeteilt wird.
 
-55
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Wo die Umstände es rechtfertigen, kann auf Verlangen des über-
 
@@ -3792,7 +3862,7 @@ Art. 246
 4. Andere
 Teilungsvorschriften
 
-Im übrigen gelten die Bestimmungen über die Teilung von Miteigentum und die Durchführung der Erbteilung sinngemäss.
+Im Übrigen gelten die Bestimmungen über die Teilung von Miteigentum und die Durchführung der Erbteilung sinngemäss.
 
 Vierter Abschnitt: Die Gütertrennung
 Art. 247
@@ -3833,11 +3903,11 @@ zwischen Ehegatten.
 
 geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, welche die eheliche Gemeinschaft gefährden, so kann er ver-
 
-56
+57
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 langen, dass ihm Fristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 Art. 251
@@ -3850,12 +3920,12 @@ ihm dieser Vermögenswert gegen Entschädigung des andern Ehegatten
 ungeteilt zugewiesen wird.
 
 Zweite Abteilung: Die Verwandtschaft
-Siebenter Titel: Die Entstehung des Kindesverhältnisses61
-Erster Abschnitt: Allgemeine Bestimmungen62
-Art. 25263
+Siebenter Titel: Die Entstehung des Kindesverhältnisses62
+Erster Abschnitt: Allgemeine Bestimmungen63
+Art. 25264
 A. Entstehung
 des Kindesverhältnisses
-im allgemeinen
+im Allgemeinen
 
 1 Das Kindesverhältnis entsteht zwischen dem Kind und der Mutter
 
@@ -3869,20 +3939,22 @@ und Anfechtung
 des Kindesverhältnisses
 I. ...
 
-Art. 25364
+Art. 25365
 
-Art. 25465
+Art. 25466
 II. Verfahren
 
 Das Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses wird durch das kantonale Prozessrecht geordnet unter Vorbehalt
 folgender Vorschriften:
 1.
 
-61
 62
 63
 64
 65
+66
+
+58
 
 Das Gericht erforscht den Sachverhalt von Amtes wegen und
 würdigt die Beweise nach freier Überzeugung.
@@ -3898,19 +3970,17 @@ Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-57
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2.
 
 Die Parteien und Dritte haben an Untersuchungen mitzuwirken, die zur Aufklärung der Abstammung nötig und ohne
 Gefahr für die Gesundheit sind.
 
-Zweiter Abschnitt: Die Vaterschaft des Ehemannes66
-Art. 25567
+Zweiter Abschnitt: Die Vaterschaft des Ehemannes67
+Art. 25568
 A. Vermutung
 
 1 Ist ein Kind während der Ehe geboren, so gilt der Ehemann als Vater.
@@ -3920,7 +3990,7 @@ Tagen nach seinem Tod geboren wird oder bei späterer Geburt nachgewiesenermasse
 3 Wird der Ehemann für verschollen erklärt, so gilt er als Vater, wenn
 das Kind vor Ablauf von 300 Tagen seit dem Zeitpunkt der Todesgefahr oder der letzten Nachricht geboren worden ist.
 
-Art. 25668
+Art. 25669
 B. Anfechtung
 I. Klagerecht
 
@@ -3941,20 +4011,18 @@ ter, die Klage des Kindes gegen den Ehemann und die Mutter.
 3 Der Ehemann hat keine Klage, wenn er der Zeugung durch einen
 
 Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt
-das Fortpflanzungsmedizingesetz vom 18. Dezember 199869 vorbehalten.70
-Art. 256a71
+das Fortpflanzungsmedizingesetz vom 18. Dezember 199870 vorbehalten.71
+Art. 256a72
 II. Klagegrund
 1. Bei Zeugung
 während
 der Ehe
-66
 67
 68
 69
 70
 71
-
-58
+72
 
 1 Ist ein Kind während der Ehe gezeugt worden, so hat der Kläger
 
@@ -3972,15 +4040,17 @@ seit 1. Jan. 2001 (SR 814.90).
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+59
 
 210
+
+Schweizerisches
 
 2 Ist das Kind frühestens 180 Tage nach Abschluss und spätestens 300
 
 Tage nach Auflösung der Ehe durch Tod geboren, so wird vermutet,
-dass es während der Ehe gezeugt worden ist.72
-Art. 256b73
+dass es während der Ehe gezeugt worden ist.73
+Art. 256b74
 2. Bei Zeugung
 vor der Ehe
 oder während
@@ -3993,7 +4063,7 @@ den, da der gemeinsame Haushalt aufgehoben war, so ist die Anfechtung nicht weit
 2 Die Vaterschaft des Ehemannes wird jedoch auch in diesem Fall
 
 vermutet, wenn glaubhaft gemacht wird, dass er um die Zeit der Empfängnis der Mutter beigewohnt hat.
-Art. 256c74
+Art. 256c75
 III. Klagefrist
 
 1 Der Ehemann hat die Klage binnen Jahresfrist einzureichen, seitdem
@@ -4007,21 +4077,23 @@ Mündigkeitsalters zu erheben.
 3 Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die
 
 Verspätung mit wichtigen Gründen entschuldigt wird.
-Art. 25775
+Art. 25776
 C. Zusammentreffen zweier
 Vermutungen
 
 1 Ist ein Kind vor Ablauf von 300 Tagen seit der Auflösung der Ehe
 
 durch Tod geboren und hat die Mutter inzwischen eine neue Ehe
-geschlossen, so gilt der zweite Ehemann als Vater.76
+geschlossen, so gilt der zweite Ehemann als Vater.77
 2 Wird diese Vermutung beseitigt, so gilt der erste Ehemann als Vater.
 
-72
 73
 74
 75
 76
+77
+
+60
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
@@ -4034,13 +4106,11 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-59
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
-Art. 25877
+Art. 25878
 D. Klage
 der Eltern
 
@@ -4054,7 +4124,7 @@ entsprechende Anwendung.
 3 Die einjährige Klagefrist beginnt frühestens mit der Kenntnis des
 
 Todes oder der Urteilsunfähigkeit des Ehemannes.
-Art. 25978
+Art. 25979
 E. Heirat
 der Eltern
 
@@ -4087,8 +4157,8 @@ vom Ehemann.
 
 sprechende Anwendung.
 
-Dritter Abschnitt: Anerkennung und Vaterschaftsurteil79
-Art. 26080
+Dritter Abschnitt: Anerkennung und Vaterschaftsurteil80
+Art. 26081
 A. Anerkennung
 I. Zulässigkeit
 und Form
@@ -4099,13 +4169,11 @@ Kind anerkennen.
 2 Ist der Anerkennende unmündig oder entmündigt, so ist die Zustim-
 
 mung seiner Eltern oder seines Vormundes notwendig.
-77
 78
 79
 80
+81
 
-60
-
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
@@ -4115,14 +4183,16 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+61
 
 210
+
+Schweizerisches
 
 3 Die Anerkennung erfolgt durch Erklärung vor dem Zivilstandsbeam-
 
 ten oder durch letztwillige Verfügung oder, wenn eine Klage auf Feststellung der Vaterschaft hängig ist, vor dem Gericht.
-Art. 260a81
+Art. 260a82
 II. Anfechtung
 1. Klagerecht
 
@@ -4134,12 +4204,12 @@ und nach seinem Tode von den Nachkommen sowie von der Heimatoder Wohnsitzgemeind
 
 unter dem Einfluss einer Drohung mit einer nahen und erheblichen
 Gefahr für das Leben, die Gesundheit, die Ehre oder das Vermögen
-seiner selbst oder einer ihm nahestehenden Person oder in einem Irrtum über seine Vaterschaft anerkannt hat.
+seiner selbst oder einer ihm nahe stehenden Person oder in einem Irrtum über seine Vaterschaft anerkannt hat.
 3 Die
 
 Klage richtet sich gegen den Anerkennenden und das Kind,
 soweit diese nicht selber klagen.
-Art. 260b82
+Art. 260b83
 
 2. Klagegrund
 
@@ -4150,7 +4220,7 @@ des Kindes ist.
 
 der Anerkennende glaubhaft macht, dass er der Mutter um die Zeit der
 Empfängnis beigewohnt habe.
-Art. 260c83
+Art. 260c84
 3. Klagefrist
 
 1 Die Klage ist binnen Jahresfrist einzureichen, seitdem der Kläger von
@@ -4167,9 +4237,11 @@ res seit Erreichen des Mündigkeitsalters erhoben werden.
 
 Verspätung mit wichtigen Gründen entschuldigt wird.
 
-81
 82
 83
+84
+
+62
 
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -4177,14 +4249,12 @@ Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-
-61
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
-Art. 26184
+Art. 26185
 B. Vaterschaftsklage
 I. Klagerecht
 
@@ -4199,7 +4269,7 @@ Wohnsitzes.
 3 Ist der Vater gestorben, so wird seiner Ehefrau zur Wahrung ihrer
 
 Interessen die Einreichung der Klage vom Gericht mitgeteilt.
-Art. 26285
+Art. 26286
 II. Vermutung
 
 1 Hat der Beklagte in der Zeit vom 300. bis zum 180. Tag vor der
@@ -4214,7 +4284,7 @@ Mutter um die Zeit der Empfängnis beigewohnt hat.
 
 Vaterschaft ausgeschlossen oder weniger wahrscheinlich ist als die
 eines Dritten.
-Art. 26386
+Art. 26387
 III. Klagefrist
 
 1 Die Klage kann vor oder nach der Niederkunft angebracht werden, ist
@@ -4236,11 +4306,9 @@ beseitigt ist, angebracht werden.
 
 tung mit wichtigen Gründen entschuldigt wird.
 
-84
 85
 86
-
-62
+87
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -4249,12 +4317,14 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+63
 
 210
 
-Vierter Abschnitt87: Die Adoption
-Art. 26488
+Schweizerisches
+
+Vierter Abschnitt88: Die Adoption
+Art. 26489
 A. Adoption
 Unmündiger
 I. Allgemeine
@@ -4264,7 +4334,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern
 während wenigstens eines Jahres Pflege und Erziehung erwiesen
 haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere
 Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen.
-Art. 264a89
+Art. 264a90
 
 II. Gemeinschaftliche
 Adoption
@@ -4277,8 +4347,8 @@ nen ist die gemeinschaftliche Adoption nicht gestattet.
 zurückgelegt haben.
 3 Eine Person darf das Kind ihres Ehegatten adoptieren, wenn die
 
-Ehegatten seit mindestens fünf Jahren verheiratet sind.90
-Art. 264b91
+Ehegatten seit mindestens fünf Jahren verheiratet sind.91
+Art. 264b92
 III. Einzeladoption
 
 1 Eine
@@ -4292,7 +4362,7 @@ allein adoptieren, wenn sich die gemeinschaftliche Adoption als
 unmöglich erweist, weil der Ehegatte dauernd urteilsunfähig oder seit
 mehr als 2 Jahren mit unbekanntem Aufenthalt abwesend, oder wenn
 die Ehe seit mehr als 3 Jahren gerichtlich getrennt ist.
-Art. 26592
+Art. 26593
 IV. Alter und
 Zustimmung
 des Kindes
@@ -4304,13 +4374,15 @@ eltern.
 
 wendig.
 
-87
 88
-
 89
+
 90
 91
 92
+93
+
+64
 
 Ursprünglich Dritter Abschnitt.
 Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager
@@ -4325,17 +4397,15 @@ Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-63
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 3 Ist es bevormundet, so kann, auch wenn es urteilsfähig ist, die Adop-
 
 tion nur mit Zustimmung der vormundschaftlichen Aufsichtsbehörde
 erfolgen.
-Art. 265a93
+Art. 265a94
 V. Zustimmung
 der Eltern
 1. Form
@@ -4349,7 +4419,7 @@ oder Aufenthaltsort der Eltern oder des Kindes mündlich oder schriftlich zu erk
 3 Sie ist gültig, selbst wenn die künftigen Adoptiveltern nicht genannt
 
 oder noch nicht bestimmt sind.
-Art. 265b94
+Art. 265b95
 2. Zeitpunkt
 
 1 Die Zustimmung darf nicht vor Ablauf von sechs Wochen seit der
@@ -4360,7 +4430,7 @@ Geburt des Kindes erteilt werden.
 werden.
 3 Wird sie nach einem Widerruf erneuert, so ist sie endgültig.
 
-Art. 265c95
+Art. 265c96
 3. Absehen
 von der
 Zustimmung
@@ -4375,7 +4445,7 @@ wenn er unbekannt, mit unbekanntem Aufenthalt länger abwesend oder dauernd urte
 
 wenn er sich um das Kind nicht ernstlich gekümmert hat.
 
-Art. 265d 96
+Art. 265d 97
 b. Entscheid
 
 1 Wird das Kind zum Zwecke späterer Adoption untergebracht und
@@ -4385,31 +4455,31 @@ Unterbringung, ob von dieser Zustimmung abzusehen sei.
 2 In den andern Fällen ist hierüber anlässlich der Adoption zu ent-
 
 scheiden.
-93
 94
 95
 96
+97
 
-64
+Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
+Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
+Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
+Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
 
-Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
+65
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3 Wird von der Zustimmung eines Elternteils abgesehen, weil er sich
 
 um das Kind nicht ernstlich gekümmert hat, so ist ihm der Entscheid
 schriftlich mitzuteilen.
-Art. 26697
+Art. 26698
 B. Adoption
 Mündiger und
 Entmündigter
@@ -4438,7 +4508,7 @@ adoptiert werden.
 3 Im übrigen finden die Bestimmungen über die Adoption Unmündiger
 
 entsprechende Anwendung.
-Art. 26798
+Art. 26799
 C. Wirkung
 I. Im allgemeinen
 
@@ -4451,29 +4521,28 @@ Elternteil, der mit dem Adoptierenden verheiratet ist.
 3 Bei der Adoption kann dem Kind ein neuer Vorname gegeben wer-
 
 den.
-Art. 267a99
+Art. 267a100
 II. Heimat
 
-97
 98
-99
 
 Das unmündige Kind erhält anstelle seines bisherigen das Kantonsund Gemeindebürgerrecht der Adoptiveltern.
 
 Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
+99
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+100 Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-65
+66
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 268100
+Art. 268101
 D. Verfahren
 I. Im allgemeinen
 
@@ -4485,12 +4554,12 @@ Wohnsitz der Adoptiveltern ausgesprochen.
 2 Ist das Adoptionsgesuch eingereicht, so hindert Tod oder Eintritt der
 
 Urteilsunfähigkeit des Adoptierenden die Adoption nicht, sofern deren
-Voraussetzungen im übrigen nicht berührt werden.
+Voraussetzungen im Übrigen nicht berührt werden.
 3 Wird das Kind nach Einreichung des Gesuches mündig, so bleiben
 
 die Bestimmungen über die Adoption Unmündiger anwendbar, wenn
 deren Voraussetzungen vorher erfüllt waren.
-Art. 268a101
+Art. 268a102
 II. Untersuchung
 
 1 Die Adoption darf erst nach umfassender Untersuchung aller wesent-
@@ -4506,28 +4575,28 @@ Pflegeverhältnisses abzuklären.
 3 Haben die Adoptiveltern Nachkommen, so ist deren Einstellung zur
 
 Adoption zu würdigen.
-Art. 268b102
-Dbis.Adoptionsgeheimnis103
+Art. 268b103
+Dbis.Adoptionsg
+
+eheimnis104
 
 Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekanntgegeben werden.
+Art. 268c105
 
 Dter.Auskunft
 
-1 Hat
-
-Art. 268c104
 über die
 Personalien der
 leiblichen Eltern
 
-100
 101
 102
 103
-
 104
 
-66
+105
+
+1 Hat
 
 das Kind das 18. Lebensjahr vollendet, so kann es jederzeit
 Auskunft über die Personalien seiner leiblichen Eltern verlangen;
@@ -4547,9 +4616,11 @@ Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager
 Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei
 internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
-Zivilgesetzbuch
+67
 
 210
+
+Schweizerisches
 
 2 Bevor die Behörde oder Stelle, welche über die gewünschten Anga-
 
@@ -4559,7 +4630,7 @@ leiblichen Eltern aufmerksam zu machen.
 3 Die Kantone bezeichnen eine geeignete Stelle, welche das Kind auf
 
 Wunsch beratend unterstützt.
-Art. 269105
+Art. 269106
 E. Anfechtung
 I. Gründe
 1. Fehlen der
@@ -4573,7 +4644,7 @@ beeinträchtigt wird.
 2 Den Eltern steht diese Klage jedoch nicht zu, wenn sie den Entscheid
 
 ans Bundesgericht weiterziehen können.
-Art. 269a106
+Art. 269a107
 2. Andere
 Mängel
 
@@ -4584,36 +4655,37 @@ Wohnsitzgemeinde, sie anfechten.
 2 Die Anfechtung ist jedoch ausgeschlossen, wenn der Mangel inzwi-
 
 schen behoben ist oder ausschliesslich Verfahrensvorschriften betrifft.
-Art. 269b107
+Art. 269b108
 II. Klagefrist
 
 Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in jedem Falle binnen zwei Jahren seit der Adoption
 zu erheben.
-Art. 269c108
 
 F. Adoptivkindervermittlung
 
 1 Der Bund übt die Aufsicht über die Vermittlung von Kindern zur
 
-Adoption aus.
+Art. 269c109
 
-105
+106
+
+Adoption aus.
 
 Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
-106 Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
 107 Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
-108 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200).
+108 Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
+109 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200).
 Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen
 Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
 
-67
+68
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Wer diese Vermittlung berufsmässig oder im Zusammenhang mit
 
@@ -4628,18 +4700,18 @@ Bewilligungsvoraussetzungen und bei der Aufsicht.
 
 Rekurskommission für die Adoptionsvermittlung angefochten werden.
 
-Achter Titel: Die Wirkungen des Kindesverhältnisses109
+Achter Titel: Die Wirkungen des Kindesverhältnisses110
 Erster Abschnitt:
-Die Gemeinschaft der Eltern und Kinder110
-Art. 270111
+Die Gemeinschaft der Eltern und Kinder111
+Art. 270112
 A. Familienname 1 Sind die Eltern miteinander verheiratet, so erhält das Kind ihren
 
 Familiennamen.
 2 Sind sie nicht miteinander verheiratet, so erhält das Kind den Namen
 
 der Mutter, oder, wenn diese infolge früherer Eheschliessung einen
-Doppelnamen führt, den ersten Namen.112
-Art. 271113
+Doppelnamen führt, den ersten Namen.113
+Art. 271114
 B. Heimat
 
 1 Sind die Eltern miteinander verheiratet, so erhält das Kind das Kan-
@@ -4653,13 +4725,11 @@ tons- und Gemeindebürgerrecht der Mutter.
 Familiennamen des Vaters, weil es unter seiner elterlichen Sorge aufwächst, so erhält es das Kantons- und Gemeindebürgerrecht des
 Vaters.
 
-109
 110
 111
 112
 113
-
-68
+114
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -4672,17 +4742,19 @@ Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+69
 
 210
 
-Art. 272114
+Schweizerisches
+
+Art. 272115
 C. Beistand
 und Gemeinschaft
 
 Eltern und Kinder sind einander allen Beistand, alle Rücksicht und
 Achtung schuldig, die das Wohl der Gemeinschaft erfordert.
-Art. 273115
+Art. 273116
 
 D. Persönlicher
 Verkehr
@@ -4702,12 +4774,12 @@ Gründen geboten ist.
 3 Der Vater oder die Mutter können verlangen, dass ihr Anspruch auf
 
 persönlichen Verkehr geregelt wird.
-Art. 274116
+Art. 274117
 2. Schranken
 
 1 Der Vater und die Mutter haben alles zu unterlassen, was das Ver-
 
-hältnis des Kindes zum anderen Elternteil beeinträchtigt oder die Aufgabe der erziehenden Person erschwert.117
+hältnis des Kindes zum anderen Elternteil beeinträchtigt oder die Aufgabe der erziehenden Person erschwert.118
 2 Wird das Wohl des Kindes durch den persönlichen Verkehr gefähr-
 
 det, üben die Eltern ihn pflichtwidrig aus, haben sie sich nicht ernsthaft um das Kind gekümmert oder liegen andere wichtige Gründe vor,
@@ -4717,17 +4789,19 @@ entzogen werden.
 
 von ihrer Zustimmung abgesehen werden, so erlischt das Recht auf
 persönlichen Verkehr, sobald das Kind zum Zwecke künftiger Adoption untergebracht wird.
-Art. 274a118
+Art. 274a119
 II. Dritte
 
 1 Liegen ausserordentliche Umstände vor, so kann der Anspruch auf
 
 persönlichen Verkehr auch andern Personen, insbesondere Verwandten, eingeräumt werden, sofern dies dem Wohle des Kindes dient.
-114
 115
 116
 117
 118
+119
+
+70
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -4740,16 +4814,14 @@ Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-69
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Die für die Eltern aufgestellten Schranken des Besuchsrechtes gelten
 
 sinngemäss.
-Art. 275119
+Art. 275120
 III. Zuständigkeit
 
 1 Für Anordnungen über den persönlichen Verkehr ist die Vormund-
@@ -4768,7 +4840,7 @@ Verkehr.
 Mutter, so kann der persönliche Verkehr nicht gegen den Willen der
 Person ausgeübt werden, welcher die elterliche Sorge oder Obhut
 zusteht.
-Art. 275a120
+Art. 275a121
 E. Information
 und Auskunft
 
@@ -4787,31 +4859,31 @@ in gleicher Weise wie der Inhaber der elterlichen Sorge Auskünfte
 
 und die Zuständigkeit gelten sinngemäss.
 
-Zweiter Abschnitt: Die Unterhaltspflicht der Eltern121
-Art. 276122
+Zweiter Abschnitt: Die Unterhaltspflicht der Eltern122
+Art. 276123
 A. Gegenstand
 und Umfang
-
-119
 
 1 Die Eltern haben für den Unterhalt des Kindes aufzukommen, inbe-
 
 griffen die Kosten von Erziehung, Ausbildung und Kindesschutzmassnahmen.
 
+120
+
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-120 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+121 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-121 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+122 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-122 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+123 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-70
-
-Zivilgesetzbuch
+71
 
 210
+
+Schweizerisches
 
 2 Der Unterhalt wird durch Pflege und Erziehung oder, wenn das Kind
 
@@ -4819,7 +4891,7 @@ nicht unter der Obhut der Eltern steht, durch Geldzahlung geleistet.
 3 Die Eltern sind von der Unterhaltspflicht in dem Mass befreit, als
 
 dem Kinde zugemutet werden kann, den Unterhalt aus seinem Arbeitserwerb oder andern Mitteln zu bestreiten.
-Art. 277123
+Art. 277124
 B. Dauer
 
 1 Die Unterhaltspflicht der Eltern dauert bis zur Mündigkeit des Kin-
@@ -4829,9 +4901,9 @@ des.
 
 es dann noch keine angemessene Ausbildung, so haben die
 Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende
-Ausbildung ordentlicherweise abgeschlossen werden kann.124
+Ausbildung ordentlicherweise abgeschlossen werden kann.125
 
-Art. 278125
+Art. 278126
 C. Verheiratete
 Eltern
 
@@ -4841,30 +4913,32 @@ den Bestimmungen des Eherechts.
 2 Jeder Ehegatte hat dem andern in der Erfüllung der Unterhaltspflicht
 
 gegenüber vorehelichen Kindern in angemessener Weise beizustehen.
-Art. 279126
+Art. 279127
 D. Klage
-I. Klagerecht 127
+I. Klagerecht 128
 
 1 Das Kind kann gegen den Vater oder die Mutter oder gegen beide
 
 klagen auf Leistung des Unterhalts für die Zukunft und für ein Jahr vor
 Klageerhebung.
-2—3 ...128
+2—3 ...129
 
-Art. 280129
+Art. 280130
 II. Verfahren
 
 1 Die Kantone haben für Streitigkeiten über die Unterhaltspflicht ein
 
 einfaches und rasches Verfahren vorzusehen.
 
-123
 124
 125
 126
 127
 128
 129
+130
+
+72
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -4881,11 +4955,9 @@ Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-71
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Das Gericht erforscht den Sachverhalt von Amtes wegen und würdigt
 
@@ -4893,7 +4965,7 @@ die Beweise nach freier Überzeugung.
 3 Die Unterhaltsklage kann mit der Vaterschaftsklage verbunden wer-
 
 den.
-Art. 281130
+Art. 281131
 III. Vorsorgliche
 Massregeln
 1. Im allgemeinen
@@ -4908,7 +4980,7 @@ werden, angemessene Beiträge zu hinterlegen oder vorläufig zu zahlen.
 
 Hinterlegung erfolgt durch Zahlung an eine vom Gericht
 bezeichnete Kasse.
-Art. 282131
+Art. 282132
 
 2. Vor der
 Feststellung
@@ -4918,7 +4990,7 @@ a. Hinterlegung
 Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden und die Vaterschaft glaubhaft gemacht, so hat der
 Beklagte auf Begehren des Klägers schon vor dem Urteil die Entbindungskosten und angemessene Beiträge an den Unterhalt von Mutter
 und Kind zu hinterlegen.
-Art. 283132
+Art. 283133
 
 b. Vorläufige
 Zahlung
@@ -4927,30 +4999,30 @@ Ist die Vaterschaft zu vermuten und wird die Vermutung durch die
 ohne Verzug verfügbaren Beweismittel nicht zerstört, so hat der
 Beklagte auf Begehren des Klägers schon vor dem Urteil angemessene
 Beiträge an den Unterhalt des Kindes zu zahlen.
-Art. 284133
+Art. 284134
 
 3. Zuständigkeit
 
-130
-
 Über die Hinterlegung, die vorläufige Zahlung, die Auszahlung hinterlegter Beiträge und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung der Klage zuständige Gericht.
 
+131
+
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-131 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 132 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 133 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+134 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-72
-
-Zivilgesetzbuch
+73
 
 210
 
-Art. 285134
+Schweizerisches
+
+Art. 285135
 IV. Bemessung
 des Unterhaltsbeitrages
 
@@ -4959,7 +5031,7 @@ des Unterhaltsbeitrages
 Lebensstellung und Leistungsfähigkeit der Eltern entsprechen und
 ausserdem Vermögen und Einkünfte des Kindes sowie den Beitrag des
 nicht obhutsberechtigten Elternteils an der Betreuung des Kindes
-berücksichtigen.135
+berücksichtigen.136
 2 Kinderzulagen,
 
 Sozialversicherungsrenten und ähnliche für den
@@ -4969,11 +5041,11 @@ soweit das Gericht es nicht anders bestimmt.
 2bis Erhält der Unterhaltspflichtige infolge Alter oder Invalidität nachträglich Sozialversicherungsrenten oder ähnliche für den Unterhalt des
 Kindes bestimmte Leistungen, die Erwerbseinkommen ersetzen, so hat
 er diese Beträge dem Kind zu zahlen; der bisherige Unterhaltsbeitrag
-vermindert sich von Gesetzes wegen im Umfang dieser neuen Leistungen.136
+vermindert sich von Gesetzes wegen im Umfang dieser neuen Leistungen.137
 3 Der Unterhaltsbeitrag ist zum voraus auf die Termine zu entrichten,
 
 die das Gericht festsetzt.
-Art. 286137
+Art. 286138
 V. Veränderung
 der Verhältnisse
 
@@ -4990,13 +5062,15 @@ oder hebt ihn auf.
 3 Bei nicht vorhergesehenen ausserordentlichen Bedürfnissen des Kin-
 
 des kann das Gericht die Eltern zur Leistung eines besonderen Beitrags
-verpflichten.138
+verpflichten.139
 
-134
 135
 136
 137
 138
+139
+
+74
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -5009,13 +5083,11 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-73
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
-Art. 287139
+Art. 287140
 E. Verträge über
 die Unterhaltspflicht
 I. Periodische
@@ -5030,7 +5102,7 @@ soweit dies nicht mit Genehmigung der vormundschaftlichen Aufsichtsbehörde ausg
 3 Wird der Vertrag in einem gerichtlichen Verfahren geschlossen, so
 
 ist für die Genehmigung das Gericht zuständig.
-Art. 288140
+Art. 288141
 II. Abfindung
 
 1 Die Abfindung des Kindes für seinen Unterhaltsanspruch kann ver-
@@ -5049,29 +5121,27 @@ Genehmigung erteilt hat, und
 wenn die Abfindungssumme an die dabei bezeichnete Stelle
 entrichtet worden ist.
 
-Art. 289141
+Art. 289142
 F. Erfüllung
 I. Gläubiger
 
 1 Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird,
 
 solange das Kind unmündig ist, durch Leistung an dessen gesetzlichen
-Vertreter oder den Inhaber der Obhut erfüllt.142
+Vertreter oder den Inhaber der Obhut erfüllt.143
 2 Kommt jedoch das Gemeinwesen für den Unterhalt auf, so geht der
 
 Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
-Art. 290143
+Art. 290144
 II. Vollstreckung
 1. Geeignete
 Hilfe
 
-139
 140
 141
 142
 143
-
-74
+144
 
 Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hat die
 Vormundschaftsbehörde oder eine andere vom kantonalen Recht
@@ -5088,25 +5158,27 @@ Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+75
 
 210
 
-Art. 291144
+Schweizerisches
+
+Art. 291145
 2. Anweisungen
 an die Schuldner
 
 Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das
 Gericht ihre Schuldner anweisen, die Zahlungen ganz oder zum Teil
 an den gesetzlichen Vertreter des Kindes zu leisten.
-Art. 292145
+Art. 292146
 
 III. Sicherstellung
 
 Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, oder ist anzunehmen, dass sie Anstalten zur Flucht treffen oder
 ihr Vermögen verschleudern oder beiseite schaffen, so kann das
 Gericht sie verpflichten, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
-Art. 293146
+Art. 293147
 
 G. Öffentliches
 Recht
@@ -5118,7 +5190,7 @@ wenn weder die Eltern noch das Kind sie bestreiten können.
 2 Ausserdem regelt das öffentliche Recht die Ausrichtung von Vor-
 
 schüssen für den Unterhalt des Kindes, wenn die Eltern ihrer Unterhaltspflicht nicht nachkommen.
-Art. 294147
+Art. 294148
 H. Pflegeeltern
 
 1 Pflegeeltern
@@ -5130,16 +5202,18 @@ Umständen ergibt.
 2 Unentgeltlichkeit ist zu vermuten, wenn Kinder von nahen Verwand-
 
 ten oder zum Zweck späterer Adoption aufgenommen werden.
-Art. 295148
+Art. 295149
 J. Ansprüche der
 unverheirateten
 Mutter
 
-144
 145
 146
 147
 148
+149
+
+76
 
 1 Die Mutter kann spätestens bis ein Jahr nach der Geburt bei dem für
 
@@ -5156,11 +5230,9 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-75
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 1.
 
@@ -5185,8 +5257,8 @@ vorzeitig beendigt wird.
 
 Anspruch hat, sind anzurechnen, soweit es die Umstände rechtfertigen.
 
-Dritter Abschnitt: Die elterliche Sorge 149
-Art. 296150
+Dritter Abschnitt: Die elterliche Sorge 150
+Art. 296151
 A. Voraussetzungen
 I. Im allgemeinen
 
@@ -5197,7 +5269,7 @@ Kinder stehen, solange sie unmündig sind, unter elterlicher
 Sorge.
 2 Unmündigen und Entmündigten steht keine elterliche Sorge zu.
 
-Art. 297151
+Art. 297152
 II. Verheiratete
 Eltern
 
@@ -5211,38 +5283,38 @@ kann das Gericht die elterliche Sorge einem Ehegatten allein zuteilen.
 
 lebenden Ehegatten zu; bei Scheidung entscheidet das Gericht nach
 den Bestimmungen über die Ehescheidung.
-Art. 298152
+Art. 298153
 III. Unverheiratete Eltern
 1. Im allgemeinen
-
-149
 
 1 Sind die Eltern nicht verheiratet, so steht die elterliche Sorge der
 
 Mutter zu.
 
+150
+
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237 264; BBl 1974 II 1).
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-150 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 151 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 152 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
+153 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
 
-76
-
-Zivilgesetzbuch
+77
 
 210
+
+Schweizerisches
 
 2 Ist die Mutter unmündig, entmündigt oder gestorben oder ist ihr die
 
 elterliche Sorge entzogen, so überträgt die Vormundschaftbehörde die
 elterliche Sorge dem Vater oder bestellt dem Kind einen Vormund, je
 nachdem, was das Wohl des Kindes erfordert.
-Art. 298a153
+Art. 298a154
 2. Gemeinsame
 elterliche Sorge
 
@@ -5256,14 +5328,14 @@ dem Kindeswohl vereinbar ist.
 Begehren eines Elternteils, des Kindes oder der Vormundschaftsbehörde ist die Zuteilung der elterlichen Sorge durch die vormundschaftliche Aufsichtsbehörde neu zu regeln, wenn dies wegen
 wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes
 geboten ist.
-Art. 299154
+Art. 299155
 
 IV. Stiefeltern
 
 Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge
 gegenüber dessen Kindern in angemessener Weise beizustehen und ihn
 zu vertreten, wenn es die Umstände erfordern.
-Art. 300155
+Art. 300156
 
 V. Pflegeeltern
 
@@ -5275,30 +5347,30 @@ angezeigt ist.
 2 Vor wichtigen Entscheidungen sollen die Pflegeeltern angehört wer-
 
 den.
-Art. 301156
+Art. 301157
 B. Inhalt
 I. Im allgemeinen
+
+154
 
 1 Die Eltern leiten im Blick auf das Wohl des Kindes seine Pflege und
 
 Erziehung und treffen unter Vorbehalt seiner eigenen Handlungsfähigkeit die nötigen Entscheidungen.
 
-153
-
 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-154 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
 155 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 156 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+157 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-77
+78
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Das Kind schuldet den Eltern Gehorsam; die Eltern gewähren dem
 
@@ -5309,7 +5381,7 @@ nehmen in wichtigen Angelegenheiten, soweit tunlich, auf seine Meinung Rücksich
 schaft nicht verlassen; es darf ihnen auch nicht widerrechtlich entzogen werden.
 4 Die Eltern geben dem Kind den Vornamen.
 
-Art. 302157
+Art. 302158
 II. Erziehung
 
 1 Die
@@ -5325,7 +5397,7 @@ zu verschaffen.
 3 Zu diesem Zweck sollen sie in geeigneter Weise mit der Schule und,
 
 wo es die Umstände erfordern, mit der öffentlichen und gemeinnützigen Jugendhilfe zusammenarbeiten.
-Art. 303158
+Art. 303159
 III. Religiöse
 Erziehung
 
@@ -5334,44 +5406,43 @@ Erziehung
 3 Hat ein Kind das 16. Altersjahr zurückgelegt, so entscheidet es selb-
 
 ständig über sein religiöses Bekenntnis.
-Art. 304159
+Art. 304160
 IV. Vertretung
 1. Dritten
 gegenüber
 a. Im allgemeinen
 
-157
-
 1 Die Eltern haben von Gesetzes wegen die Vertretung des Kindes
 
 gegenüber Drittpersonen im Umfang der ihnen zustehenden elterlichen
-Sorge.160
+Sorge.161
+
+158
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-158 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
 159 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-160 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+160 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
+161 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-78
-
-Zivilgesetzbuch
+79
 
 210
 
+Schweizerisches
+
 2 Sind beide Eltern Inhaber der elterlichen Sorge, so dürfen gutgläu-
 
-bige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.161
+bige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.162
 3 Die Bestimmungen über die Vertretung des Bevormundeten finden
 
 entsprechende Anwendung mit Ausschluss der Vorschriften über die
 Mitwirkung der vormundschaftlichen Behörden.
-Art. 305162
-b. Handlungsfähigkeit des
-Kindes
+Art. 305163
+b. Handlungsfähigkeit des Kindes
 
 1 Das Kind hat unter der elterlichen Sorge die gleiche beschränkte
 
@@ -5379,18 +5450,18 @@ Handlungsfähigkeit wie eine bevormundete Person.
 2 Für Verpflichtungen des Kindes haftet sein Vermögen ohne Rück-
 
 sicht auf die elterlichen Vermögensrechte.
-Art. 306163
+Art. 306164
 2. Innerhalb der
 Gemeinschaft
 
 1 Urteilsfähige Kinder, die unter elterlicher Sorge stehen, können mit
 
 Zustimmung der Eltern für die Gemeinschaft handeln, verpflichten
-damit aber nicht sich selbst, sondern die Eltern.164
+damit aber nicht sich selbst, sondern die Eltern.165
 2 Haben die Eltern in einer Angelegenheit Interessen, die denen des
 
 Kindes widersprechen, so finden die Bestimmungen über die Vertretungsbeistandschaft Anwendung.
-Art. 307165
+Art. 307166
 C. Kindesschutz
 I. Geeignete
 Massnahmen
@@ -5409,11 +5480,13 @@ ermahnen, ihnen bestimmte Weisungen für die Pflege, Erziehung oder
 Ausbildung erteilen und eine geeignete Person oder Stelle bestimmen,
 der Einblick und Auskunft zu geben ist.
 
-161
 162
 163
 164
 165
+166
+
+80
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
@@ -5426,13 +5499,11 @@ Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-79
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 308166
+Art. 308167
 II. Beistandschaft
 1. Im allgemeinen
 
@@ -5446,7 +5517,7 @@ die Vertretung des Kindes bei der Wahrung seines Unterhaltsanspruches und andere
 Verkehrs.
 3 Die elterliche Sorge kann entsprechend beschränkt werden.
 
-Art. 309167
+Art. 309168
 2. Feststellung
 der Vaterschaft
 
@@ -5462,7 +5533,7 @@ Kindesverhältnis infolge Anfechtung beseitigt worden ist.
 3 Ist das Kindesverhältnis festgestellt oder die Vaterschaftsklage bin-
 
 nen zwei Jahren seit der Geburt nicht erhoben worden, so hat die Vormundschaftsbehörde auf Antrag des Beistandes darüber zu entscheiden, ob die Beistandschaft aufzuheben oder andere Kindesschutzmassnahmen anzuordnen seien.
-Art. 310168
+Art. 310169
 III. Aufhebung
 der elterlichen
 Obhut
@@ -5478,26 +5549,26 @@ ren der Eltern oder des Kindes, wenn das Verhältnis so schwer gestört
 ist, dass das Verbleiben des Kindes im gemeinsamen Haushalt unzumutbar geworden ist und nach den Umständen nicht anders geholfen
 werden kann.
 
-166
+167
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-167 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
 168 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+169 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-80
+81
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3 Hat ein Kind längere Zeit bei Pflegeeltern gelebt, so kann die Vor-
 
 mundschaftsbehörde den Eltern seine Rücknahme untersagen, wenn
 diese die Entwicklung des Kindes ernstlich zu gefährden droht.
-Art. 311169
+Art. 311170
 IV. Entziehung
 der elterlichen
 Sorge
@@ -5526,7 +5597,7 @@ Vormund.
 3 Die Entziehung ist, wenn nicht ausdrücklich das Gegenteil angeord-
 
 net wird, gegenüber allen, auch den später geborenen Kindern wirksam.
-Art. 312170
+Art. 312171
 2. durch die
 Vormundschaftsbehörde
 
@@ -5539,7 +5610,7 @@ wenn die Eltern aus wichtigen Gründen darum nachsuchen;
 
 wenn sie in eine künftige Adoption des Kindes durch ungenannte Dritte eingewilligt haben.
 
-Art. 313171
+Art. 313172
 V. Änderung
 der Verhältnisse
 
@@ -5552,27 +5623,27 @@ Schutz des Kindes der neuen Lage anzupassen.
 
 ihrer Entziehung wiederhergestellt werden.
 
-169
+170
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-170 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
 171 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+172 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-81
+82
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
-Art. 314172
+Art. 314173
 VI. Verfahren
-1. Im allgemeinen173
+1. Im allgemeinen174
 
 Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender Vorschriften:
-1.174Vor dem Erlass von Kindesschutzmassnahmen ist das Kind in
+1.175Vor dem Erlass von Kindesschutzmassnahmen ist das Kind in
 geeigneter Weise durch die vormundschaftliche Behörde oder
 durch eine beauftragte Drittperson persönlich anzuhören,
 soweit nicht sein Alter oder andere wichtige Gründe dagegen
@@ -5582,7 +5653,7 @@ sprechen.
 Hat eine Beschwerde gegen eine Kindesschutzmassnahme aufschiebende Wirkung, so kann ihr diese von der anordnenden
 oder von der Beschwerdeinstanz entzogen werden.
 
-Art. 314a175
+Art. 314a176
 2. Bei fürsorgerischer Freiheitsentziehung
 
 1 Wird das Kind von einer Behörde in einer Anstalt untergebracht, so
@@ -5596,9 +5667,9 @@ nicht selber gerichtliche Beurteilung verlangen.
 
 chisch krank ist, können die Kantone die Zuständigkeit zur Unterbringung in einer Anstalt ausser der Vormundschaftsbehörde auch andern
 geeigneten Stellen einräumen.
-Art. 315176
+Art. 315177
 VII. Zuständigkeit
-1. Im allgemeinen177
+1. Im allgemeinen178
 
 1 Die Kindesschutzmassnahmen werden von den vormundschaftlichen
 
@@ -5610,14 +5681,12 @@ Behörden am Ort zuständig, wo sich das Kind aufhält.
 3 Trifft die Behörde am Aufenthaltsort eine Kindesschutzmassnahme,
 
 so benachrichtigt sie die Wohnsitzbehörde.
-172
 173
 174
 175
 176
 177
-
-82
+178
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
@@ -5632,11 +5701,13 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
+83
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
-Art. 315a178
+Art. 315a179
 2. In eherechtlichen Verfahren
 a. Zuständigkeit
 des Gerichts
@@ -5660,7 +5731,7 @@ ein vor dem gerichtlichen Verfahren eingeleitetes Kindesschutzverfahren weiterzu
 die zum Schutz des Kindes sofort notwendigen Massnahmen
 anzuordnen, wenn sie das Gericht voraussichtlich nicht rechtzeitig treffen kann.
 
-Art. 315b179
+Art. 315b180
 b. Abänderung
 gerichtlicher
 Anordnungen
@@ -5686,35 +5757,35 @@ Vorschriften über die Ehescheidung sind sinngemäss anwendbar.
 
 den übrigen Fällen sind die vormundschaftlichen Behörden
 zuständig.
-Art. 316180
+Art. 316181
 
 VIII. Pflegekinderaufsicht
+
+179
 
 1 Wer Pflegekinder aufnimmt, bedarf einer Bewilligung der Vormund-
 
 schaftsbehörde oder einer andern vom kantonalen Recht bezeichneten
 Stelle seines Wohnsitzes und steht unter deren Aufsicht.
 
-178
-
 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-179 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+180 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-180 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+181 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-83
+84
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-1bis Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.181
+1bis Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.182
 2 Der Bundesrat erlässt Ausführungsvorschriften.
 
-Art. 317182
+Art. 317183
 IX. Zusammenarbeit in der
 Jugendhilfe
 
@@ -5722,8 +5793,8 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige
 Zusammenarbeit der Behörden und Stellen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen
 Jugendhilfe.
 
-Vierter Abschnitt: Das Kindesvermögen183
-Art. 318184
+Vierter Abschnitt: Das Kindesvermögen184
+Art. 318185
 A. Verwaltung
 
 1 Die Eltern haben, solange ihnen die elterliche Sorge zusteht, das
@@ -5737,7 +5808,7 @@ Vormundschaftsbehörde ein Inventar über das Kindesvermögen einzureichen.
 Kindesvermögens und nach den persönlichen Verhältnissen der Eltern
 für angezeigt, so ordnet sie die periodische Rechnungsstellung und
 Berichterstattung an.
-Art. 319185
+Art. 319186
 B. Verwendung
 der Erträge
 
@@ -5747,14 +5818,12 @@ Erziehung und Ausbildung des Kindes und, soweit es der Billigkeit
 entspricht, auch für die Bedürfnisse des Haushaltes verwenden.
 2 Ein Überschuss fällt ins Kindesvermögen.
 
-181
-
 182
+
 183
 184
 185
-
-84
+186
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager
 Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei
@@ -5768,11 +5837,13 @@ Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-Zivilgesetzbuch
+85
 
 210
 
-Art. 320186
+Schweizerisches
+
+Art. 320187
 C. Anzehrung
 des Kindesvermögens
 
@@ -5784,7 +5855,7 @@ des Kindes verbraucht werden.
 
 Erziehung oder der Ausbildung als notwendig, so kann die Vormundschaftsbehörde den Eltern gestatten, auch das übrige Kindesvermögen
 in bestimmten Beträgen anzugreifen.
-Art. 321187
+Art. 321188
 D. Freies
 Kindesvermögen
 I. Zuwendungen
@@ -5796,7 +5867,7 @@ Bestimmung zinstragender Anlage oder als Spargeld zugewendet worden ist.
 2 Die Verwaltung durch die Eltern ist nur dann ausgeschlossen, wenn
 
 dies bei der Zuwendung ausdrücklich bestimmt wird.
-Art. 322188
+Art. 322189
 II. Pflichtteil
 
 1 Durch Verfügung von Todes wegen kann auch der Pflichtteil des
@@ -5806,7 +5877,7 @@ Kindes von der elterlichen Verwaltung ausgenommen werden.
 
 Vormundschaftsbehörde diesen zur periodischen Rechnungsstellung
 und Berichterstattung anhalten.
-Art. 323189
+Art. 323190
 III. Arbeitserwerb, Berufsund Gewerbevermögen
 
 1 Was das Kind durch eigene Arbeit erwirbt und was es von den Eltern
@@ -5818,24 +5889,24 @@ Gewerbes herausbekommt, steht unter seiner Verwaltung und Nutzung.
 sie verlangen, dass es einen angemessenen Beitrag an seinen Unterhalt
 leistet.
 
-186
+187
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-187 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 188 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 189 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+190 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-85
+86
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 324190
+Art. 324191
 E. Schutz
 des Kindesvermögens
 I. Geeignete
@@ -5852,7 +5923,7 @@ ausreichen, die Hinterlegung oder Sicherheitsleistung anordnen.
 3 Auf das Verfahren und die Zuständigkeit finden die Bestimmungen
 
 über den Kindesschutz entsprechende Anwendung.
-Art. 325191
+Art. 325192
 II. Entziehung
 der Verwaltung
 
@@ -5869,7 +5940,7 @@ ist.
 
 immten oder freigegebenen Beträge des Kindesvermögens nicht
 bestimmungsgemäss verwendet werden, so kann die Vormundschaftsbehörde auch deren Verwaltung einem Beistand übertragen.
-Art. 326192
+Art. 326193
 F. Ende der
 Verwaltung
 I. Rückerstattung
@@ -5877,7 +5948,7 @@ I. Rückerstattung
 Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das
 Kindesvermögen aufgrund einer Abrechnung an das mündige Kind
 oder an den Vormund oder Beistand des Kindes herauszugeben.
-Art. 327193
+Art. 327194
 
 II. Verantwortlichkeit
 
@@ -5891,26 +5962,26 @@ erstatten.
 
 halt verwendet haben, schulden sie keinen Ersatz.
 
-190
+191
 
 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-191 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+192 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-192 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+193 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-193 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+194 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-86
-
-Zivilgesetzbuch
+87
 
 210
 
+Schweizerisches
+
 Neunter Titel: Die Familiengemeinschaft
 Erster Abschnitt: Die Unterstützungspflicht
-Art. 328194
+Art. 328195
 A. Unterstützungspflichtige
 
 1 Wer in günstigen Verhältnissen lebt, ist verpflichtet, Verwandte in
@@ -5922,8 +5993,7 @@ in Not geraten würden.
 ten.
 Art. 329
 B. Umfang
-und Geltendmachung des
-Anspruches195
+und Geltendmachung des Anspruches196
 
 1 Der Anspruch auf Unterstützung ist gegen die Pflichtigen in der Rei-
 
@@ -5934,11 +6004,11 @@ den Verhältnissen des Pflichtigen angemessen ist.
 
 die Heranziehung eines Pflichtigen wegen besonderer
 Umstände als unbillig, so kann das Gericht die Unterstützungspflicht
-ermässigen oder aufheben.196
+ermässigen oder aufheben.197
 
 3 Die Bestimmungen über die Unterhaltsklage des Kindes und über
 
-den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.197
+den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.198
 Art. 330
 C. Unterhalt
 von Findelkindern
@@ -5951,22 +6021,22 @@ bürgert worden sind.
 Gemeinde die unterstützungspflichtigen Verwandten und in letzter
 Linie das unterstützungspflichtige Gemeinwesen zum Ersatz der Auslagen anhalten, die sein Unterhalt ihr verursacht hat.
 
-194
+195
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-195 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
 196 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 197 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
+198 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 237 264; BBl 1974 II 1).
 
-87
+88
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Zweiter Abschnitt: Die Hausgewalt
 Art. 331
@@ -5978,7 +6048,7 @@ schrift des Gesetzes oder nach Vereinbarung oder Herkommen ein
 Familienhaupt, so steht diesem die Hausgewalt zu.
 2 Die
 
-Hausgewalt erstreckt sich auf alle Personen, die als Verwandte198 und Verschwägerte oder auf Grund eines Vertragsverhältnisses als Arbeitnehmer oder in ähnlicher Stellung in dem gemeinsamen Haushalte leben.199
+Hausgewalt erstreckt sich auf alle Personen, die als Verwandte199 und Verschwägerte oder auf Grund eines Vertragsverhältnisses als Arbeitnehmer oder in ähnlicher Stellung in dem gemeinsamen Haushalte leben.200
 Art. 332
 B. Wirkung
 I. Hausordnung
@@ -6015,20 +6085,20 @@ weder für diesen selbst noch für andere Gefahr oder Schaden erwächst.
 
 der erforderlichen Vorkehrungen Anzeige machen.
 
-198
+199
 
 Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit
 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
-199 Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
+200 Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
 
-88
-
-Zivilgesetzbuch
+89
 
 210
 
-Art. 334200
+Schweizerisches
+
+Art. 334201
 III. Forderung
 der Kinder und
 Grosskinder
@@ -6041,7 +6111,7 @@ haben, können hiefür eine angemessene Entschädigung verlangen.
 2 Im Streitfalle entscheidet das Gericht über die Höhe der Entschädi-
 
 gung, ihre Sicherung und die Art und Weise der Bezahlung.
-Art. 334bis 201
+Art. 334bis 202
 2. Geltendmachung
 
 1 Die den Kindern oder Grosskindern zustehende Entschädigung kann
@@ -6081,22 +6151,22 @@ Art. 337
 
 2. Form
 
+201
+
 Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu
 seiner Gültigkeit der öffentlichen Beurkundung und der Unterschrift
 aller Gemeinder oder ihrer Vertreter.
 
-200
-
 Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973
 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
-201 Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973
+202 Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973
 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
 
-89
+90
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 338
 II. Dauer
@@ -6168,11 +6238,11 @@ tum aller Gemeinder.
 mögen besitzt oder während der Gemeinschaft durch Erbgang oder auf
 andere Weise unentgeltlich für sich allein erwirbt, ist, wenn es nicht
 anders verabredet wird, sein persönliches Vermögen.
-90
+91
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 343
 IV. Aufhebung
@@ -6252,11 +6322,11 @@ vom Reingewinn zu entrichten hat.
 
 dem Durchschnittsertrage des Gemeinschaftsgutes für eine angemes-
 
-91
+92
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 sene längere Periode in billiger Weise festzusetzen, unter Berücksichtigung der Leistungen des Übernehmers.
 Art. 348
@@ -6272,11 +6342,11 @@ werden.
 
 Gründen dessen Eintritt in die Wirtschaft des Übernehmers verfügen,
 unter Berücksichtigung der Vorschriften über die erbrechtliche Teilung.
-3 Im übrigen steht die Ertragsgemeinderschaft unter den Regeln der
+3 Im Übrigen steht die Ertragsgemeinderschaft unter den Regeln der
 
 Gemeinderschaft mit gemeinsamer Wirtschaft.
-Art. 349–358202
-Art. 359203
+Art. 349–358203
+Art. 359204
 
 Dritte Abteilung: Die Vormundschaft
 Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
@@ -6293,10 +6363,8 @@ Behörden
 I. Staatliche
 Organe
 
-202
 203
-
-92
+204
 
 1 Vormundschaftliche Behörden sind: die Vormundschaftsbehörde und
 
@@ -6311,9 +6379,11 @@ Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1)
 Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
-Zivilgesetzbuch
+93
 
 210
+
+Schweizerisches
 
 Art. 362
 II. Familienvormundschaft
@@ -6331,7 +6401,7 @@ wortlichkeit der Vormundschaftsbehörde auf einen Familienrat übertragen werden
 Art. 363
 2. Anordnung
 
-Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwandten204 oder auf Antrag eines nahen Verwandten205 und des Ehegatten des Bevormundeten durch Beschluss der
+Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwandten205 oder auf Antrag eines nahen Verwandten206 und des Ehegatten des Bevormundeten durch Beschluss der
 Aufsichtsbehörde angeordnet.
 
 3. Familienrat
@@ -6339,7 +6409,7 @@ Aufsichtsbehörde angeordnet.
 1 Der Familienrat wird von der Aufsichtsbehörde aus wenigstens drei
 
 Art. 364
-zur Besorgung einer Vormundschaft geeigneten Verwandten206 des
+zur Besorgung einer Vormundschaft geeigneten Verwandten207 des
 Bevormundeten auf je vier Jahre zusammengesetzt.
 2 Der Ehegatte des Bevormundeten kann dem Familienrat an gehören.
 
@@ -6372,19 +6442,19 @@ zu wahren und ist dessen Vertreter.
 
 gensverwaltung betraut.
 
-204
 205
 206
+207
+
+94
 
 Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 
-93
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Für den Beistand gelten, soweit keine besonderen Vorschriften auf-
 
@@ -6440,16 +6510,15 @@ Art. 372
 IV. Eigenes
 Begehren
 
-94
-
 Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben
 werden, wenn sie dartut, dass sie infolge von Altersschwäche oder
 andern Gebrechen oder von Unerfahrenheit ihre Angelegenheiten nicht
 gehörig zu besorgen vermag.
-
-Zivilgesetzbuch
+95
 
 210
+
+Schweizerisches
 
 Art. 373
 C. Verfahren
@@ -6489,7 +6558,7 @@ Blatte seines Wohnsitzes und seiner Heimat veröffentlicht werden.
 
 chung verzichtet werden, wenn die Handlungsunfähigkeit für Dritte
 offenkundig ist oder der Geisteskranke, Geistesschwache oder Trunksüchtige in einer Anstalt untergebracht ist; die Bevormundung ist aber
-dem Betreibungsamt mitzuteilen.207
+dem Betreibungsamt mitzuteilen.208
 3 Vor
 
 der Veröffentlichung kann die Bevormundung gutgläubigen
@@ -6507,16 +6576,16 @@ Person.
 die vormundschaftlichen Behörden der Heimat als zuständig zu erklären, insofern auch die Armenunterstützung ganz oder teilweise der
 Heimatgemeinde obliegt.
 
-207
+208
+
+96
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
-95
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 377
 B. Wechsel
@@ -6570,18 +6639,18 @@ II. Vorrecht
 der Verwandten
 und des Ehegatten
 
-208
-
-96
+209
 
 Sprechen keine wichtigen Gründe dagegen, so hat die Behörde einem
-tauglichen nahen Verwandten208 oder dem Ehegatten des zu Bevormundenden bei der Wahl den Vorzug zu geben, unter Berücksichtigung der persönlichen Verhältnisse und der Nähe des Wohnsitzes.
+tauglichen nahen Verwandten209 oder dem Ehegatten des zu Bevormundenden bei der Wahl den Vorzug zu geben, unter Berücksichtigung der persönlichen Verhältnisse und der Nähe des Wohnsitzes.
 
 Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 
+97
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 381
 III. Wünsche des
@@ -6592,6 +6661,7 @@ Hat die zu bevormundende Person oder deren Vater oder Mutter
 jemand als den Vormund ihres Vertrauens bezeichnet, so soll dieser
 Bezeichnung, wenn nicht wichtige Gründe dagegen sprechen, Folge
 geleistet werden.
+Art. 382
 
 IV. Allgemeine
 Pflicht zur
@@ -6599,9 +6669,8 @@ Pflicht zur
 
 1 Zur Übernahme des Amtes sind verpflichtet die Verwandten und der
 
-Art. 382
 Ehegatte der zu bevormundenden Person sowie alle Personen, die im
-Vormundschaftskreis wohnen.209
+Vormundschaftskreis wohnen.210
 2 Die Pflicht zur Übernahme des Amtes besteht nicht, wenn der Vor-
 
 mund durch den Familienrat ernannt wird.
@@ -6637,7 +6706,9 @@ kantonaler Behörden.
 Art. 384
 VI. Ausschliessungsgründe
 
-209
+210
+
+98
 
 Zu dem Amte sind nicht wählbar:
 1.
@@ -6647,15 +6718,13 @@ wer selbst bevormundet ist;
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-97
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2.
 
-wer nicht im Besitz der bürgerlichen Ehren und Rechte210
+wer nicht im Besitz der bürgerlichen Ehren und Rechte211
 steht, oder einen unehrenhaften Lebenswandel führt;
 
 3.
@@ -6712,24 +6781,24 @@ geteilt.
 
 dung in einem amtlichen Blatte des Wohnsitzes und der Heimat veröffentlicht.
 
-210
-
-98
+211
 
 Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der
 Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der
 Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom
 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 –
 SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen
-Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in bezug auf die
+Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die
 Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss,
 SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der
 Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975
 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2).
 
+99
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 388
 IV. Ablehnung
@@ -6778,6 +6847,8 @@ A. Fälle der
 Beistandschaft
 I. Vertretung
 
+100
+
 Auf Ansuchen eines Beteiligten oder von Amtes wegen ernennt die
 Vormundschaftsbehörde einen Beistand da, wo das Gesetz es besonders vorsieht, sowie in folgenden Fällen:
 1.
@@ -6795,11 +6866,9 @@ des Vertretenen widersprechen;
 
 wenn der gesetzliche Vertreter an der Vertretung verhindert ist.
 
-99
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 393
 II. Vermögensverwaltung
@@ -6839,14 +6908,12 @@ Begehren
 Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben
 werden, wenn die Voraussetzungen der Bevormundung auf eigenes
 Begehren vorliegen.
-Art. 395
 
 III. Beschränkung der Handlungsfähigkeit
 
-100
-
 1 Wenn für die Entmündigung einer Person kein genügender Grund
 
+Art. 395
 vorliegt, gleichwohl aber zu ihrem Schutze eine Beschränkung der
 Handlungsfähigkeit als notwendig erscheint, so kann ihr ein Beirat
 gegeben werden, dessen Mitwirkung für folgende Fälle erforderlich
@@ -6888,10 +6955,11 @@ Eingehung wechselrechtlicher Verbindlichkeiten;
 9.
 
 Eingehung von Bürgschaften.
-
-Zivilgesetzbuch
+101
 
 210
+
+Schweizerisches
 
 2 Unter den gleichen Voraussetzungen kann die Verwaltung des Ver-
 
@@ -6926,11 +6994,11 @@ Ernennung wird nur veröffentlicht, wenn es der Vormundschaftsbehörde als zweck
 3 Wird die Ernennung nicht veröffentlicht, so wird sie dem Betrei-
 
 bungsamt am jeweiligen Wohnsitz der betroffenen Person mitgeteilt,
-sofern dies nicht als unzweckmässig erscheint.211
+sofern dies nicht als unzweckmässig erscheint.212
 
 Sechster Abschnitt:
-Die fürsorgerische Freiheitsentziehung212
-Art. 397a213
+Die fürsorgerische Freiheitsentziehung213
+Art. 397a214
 A. Voraussetzungen
 
 1 Eine mündige oder entmündigte Person darf wegen Geisteskrankheit,
@@ -6943,25 +7011,25 @@ nicht anders erwiesen werden kann.
 
 für ihre Umgebung bedeutet.
 
-211
+212
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-212 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
-(AS 1980 31 35; BBl 1977 III 1).
 213 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
+214 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
+(AS 1980 31 35; BBl 1977 III 1).
 
-101
+102
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 3 Die betroffene Person muss entlassen werden, sobald ihr Zustand es
 
 erlaubt.
-Art. 397b214
+Art. 397b215
 B. Zuständigkeit
 
 1 Zuständig für den Entscheid ist eine vormundschaftliche Behörde am
@@ -6976,7 +7044,7 @@ andern geeigneten Stellen einräumen.
 eine vormundschaftliche Behörde die Unterbringung oder
 Zurückbehaltung angeordnet, so befindet sie auch über die Entlassung;
 in den andern Fällen entscheidet darüber die Anstalt.
-Art. 397c215
+Art. 397c216
 
 C. Mitteilungspflicht
 
@@ -6989,21 +7057,19 @@ als notwendig erachten.
 D. Gerichtliche
 Beurteilung
 
-1 Die betroffene oder eine ihr nahestehende Person kann gegen den
+1 Die betroffene oder eine ihr nahe stehende Person kann gegen den
 
-Art. 397d 216
+Art. 397d 217
 Entscheid innert zehn Tagen nach der Mitteilung schriftlich das
 Gericht anrufen.
 2 Dieses Recht besteht auch bei Abweisung eines Entlassungsgesu-
 
 ches.
-Art. 397e217
+Art. 397e218
 E. Verfahren
 in den
 Kantonen
 I. Im allgemeinen
-
-214
 
 Das Verfahren wird durch das kantonale Recht geordnet mit folgenden
 Vorbehalten:
@@ -7012,20 +7078,22 @@ Vorbehalten:
 Bei jedem Entscheid muss die betroffene Person über die
 Gründe der Anordnung unterrichtet und schriftlich darauf aufmerksam gemacht werden, dass sie das Gericht anrufen kann.
 
+215
+
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
-(AS 1980 31 35; BBl 1977 III 1).
-215 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
 216 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
 217 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
+218 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
+(AS 1980 31 35; BBl 1977 III 1).
 
-102
+103
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2.
 
@@ -7048,7 +7116,7 @@ Gericht kann dem Begehren um gerichtliche Beurteilung aufschiebende Wirkung erte
 Bei psychisch Kranken darf nur unter Beizug von Sachverständigen entschieden werden; ist dies in einem gerichtlichen Verfahren bereits einmal erfolgt, so können obere Gerichte darauf
 verzichten.
 
-Art. 397f 218
+Art. 397f 219
 II. Vor Gericht
 
 1 Das Gericht entscheidet in einem einfachen und raschen Verfahren.
@@ -7078,7 +7146,9 @@ Art. 399
 II. Verwahrung
 von Wertsachen
 
-218
+219
+
+104
 
 Wertschriften, Kostbarkeiten, wichtige Dokumente u. dgl. sind, soweit
 es die Verwaltung des Mündelvermögens gestattet, unter Aufsicht der
@@ -7087,11 +7157,9 @@ Vormundschaftsbehörde an sicherem Orte aufzubewahren.
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
 
-103
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 400
 III. Veräusserung von
@@ -7151,11 +7219,11 @@ Vorbehalt der Genehmigung des Zuschlags durch die Vormundschaftsbehörde, die be
 
 Verkauf aus freier Hand stattfinden.
 
-104
-
-Zivilgesetzbuch
+105
 
 210
+
+Schweizerisches
 
 Art. 405
 B. Fürsorge
@@ -7163,7 +7231,7 @@ und Vertretung
 I. Fürsorge
 für die Person
 1. Bei Unmündigkeit
-a. Im allgemeinen219
+a. Im allgemeinen220
 
 1 Ist der Bevormundete unmündig, so hat der Vormund die Pflicht, für
 
@@ -7175,7 +7243,7 @@ dessen Unterhalt und Erziehung das Angemessene anzuordnen.
 2 Zu diesem Zwecke stehen ihm die gleichen Rechte zu wie den Eltern,
 
 unter Vorbehalt der Mitwirkung der vormundschaftlichen Behörden.
-Art. 405a220
+Art. 405a221
 auf Antrag des Vormundes die Vormundschaftsbehörde oder, wenn
 Gefahr im Verzuge liegt, auch der Vormund.
 2 Im
@@ -7187,7 +7255,7 @@ sinngemäss.
 3 Hat das Kind das 16. Altersjahr noch nicht zurückgelegt, so kann es
 
 nicht selber gerichtliche Beurteilung verlangen.
-Art. 406221
+Art. 406222
 2. Bei Entmündigung
 
 1 Steht der Bevormundete im Mündigkeitsalter, so erstreckt sich die
@@ -7208,22 +7276,22 @@ Art. 408
 2. Verbotene
 Geschäfte
 
-Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheblichen Schenkungen vorgenommen und keine Stiftungen errichtet werden.
+220
 
-219
+Zu Lasten des Bevormundeten dürfen keine Bürgschaften eingegangen, keine erheblichen Schenkungen vorgenommen und keine Stiftungen errichtet werden.
 
 Berichtigung durch die Redaktionskommission der Bundesversammlung [Art. 33 GVG –
 AS 1974 1051].
-220 Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
+221 Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
-221 Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
+222 Fassung gemäss Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
 
-105
+106
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 409
 3. Mitwirkung
@@ -7289,11 +7357,11 @@ aber alle zwei Jahre, zur Prüfung vorzulegen.
 
 er, soweit tunlich, zur Rechnungsablegung zugezogen werden.
 
-106
-
-Zivilgesetzbuch
+107
 
 210
+
+Schweizerisches
 
 Art. 414
 II. Freies
@@ -7302,12 +7370,11 @@ Vermögen
 Was einem Bevormundeten zur freien Verwendung zugewiesen wird,
 oder was er mit Einwilligung des Vormundes durch eigene Arbeit
 erwirbt, kann er frei verwalten.
+Art. 415
 
 D. Amtsdauer
 
 1 Die Vormundschaft wird in der Regel auf zwei Jahre übertragen.
-
-Art. 415
 2 Nach Ablauf der Amtsdauer kann der Vormund je auf weitere zwei
 
 Jahre mit einfacher Bestätigung im Amte bleiben.
@@ -7352,11 +7419,11 @@ für die Erhaltung des Vermögens zu beschränken.
 
 derer Ermächtigung vornehmen, die ihm der Vertretene selbst oder,
 wenn dieser hiezu nicht fähig ist, die Vormundschaftsbehörde erteilt.
-107
+108
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Dritter Abschnitt:
 Die Mitwirkung der vormundschaftlichen Behörden
@@ -7420,24 +7487,24 @@ Eheverträge und Erbteilungsverträge;
 10. Erklärung der Zahlungsunfähigkeit;
 11. Versicherungsverträge auf das Leben des Bevormundeten;
 12. Verträge über die berufliche Ausbildung des Bevormundeten;
-13. ...222
+13. ...223
 14. Verlegung des Wohnsitzes des Bevormundeten.
-222
-
-108
+223
 
 Aufgehoben durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1).
 
+109
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 422
 II. Der Aufsichtsbehörde
 
 Die Zustimmung der Aufsichtsbehörde wird, nachdem die Beschlussfassung der Vormundschaftsbehörde vorausgegangen ist, für folgende
 Fälle gefordert:
-1.223 Adoption eines Bevormundeten oder durch einen Bevormundeten;
+1.224 Adoption eines Bevormundeten oder durch einen Bevormundeten;
 2.
 
 Erwerb eines Bürgerrechts oder Verzicht auf ein solches;
@@ -7458,7 +7525,7 @@ eines Erbvertrages;
 
 6.
 
-...224
+...225
 
 7.
 
@@ -7498,26 +7565,27 @@ Verordnungen
 1 Die Kantone haben die Mitwirkung der Behörden auf dem Wege der
 
 Art. 425
-Verordnung näher zu regeln.
 
-223
+224
+
+Verordnung näher zu regeln.
 
 Fassung gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
-224 Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
+225 Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1).
 
-109
+110
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Sie haben namentlich Bestimmungen aufzustellen über die Anlage
 
 und Verwahrung des Mündelvermögens sowie die Art der Rechnungsführung und Rechnungsstellung und der Berichterstattung.
 3 Diese Erlasse bedürfen zu ihrer Gültigkeit der Genehmigung des
 
-Bundes225.
+Bundes226.
 
 Vierter Abschnitt:
 Die Verantwortlichkeit der vormundschaftlichen Organe
@@ -7571,22 +7639,22 @@ nicht erhältlich ist.
 mundschaftsbehörde zugleich haftbar, so haften die erstern nur für das,
 was von den letztern nicht erhältlich ist.
 
-225
-
-110
+226
 
 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
 Diese Änderung ist im ganzen Erlass berücksichtigt.
 
-Zivilgesetzbuch
+111
 
 210
+
+Schweizerisches
 
 3 Aus Arglist haften alle verantwortlichen Personen unmittelbar und
 
 solidarisch.
-Art. 429a226
+Art. 429a227
 C. Fürsorgerische Freiheitsentziehung
 
 1 Wer durch eine widerrechtliche Freiheitsentziehung verletzt wird, hat
@@ -7597,7 +7665,7 @@ rechtfertigt, auf Genugtuung.
 
 sonen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben.
 Art. 430
-D. Geltendmachung227
+D. Geltendmachung228
 
 1 Über die Verantwortlichkeitsklage gegen den Vormund und die Mit-
 
@@ -7615,7 +7683,7 @@ Unmündigen
 1 Die Vormundschaft über eine unmündige Person hört mit dem Zeit-
 
 punkt auf, da die Mündigkeit eintritt.
-2 ...228
+2 ...229
 
 Art. 432
 B. Bei
@@ -7632,23 +7700,22 @@ C. Bei andern
 Bevormundeten
 I. Voraussetzung
 der Aufhebung
+227
 
 1 Die Vormundschaft über andere Personen endigt mit der Aufhebung
 
 durch die zuständige Behörde.
 
-226
-
 Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
-227 Ursprünglich Bst. C.
-228 Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
+228 Ursprünglich Bst. C.
+229 Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169).
 
-111
+112
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Die Behörde ist zu dieser Aufhebung verpflichtet, sobald ein Grund
 
@@ -7670,12 +7737,12 @@ II. Verfahren
 
 Art. 435
 zu veröffentlichen.
-2 Die Wiedererlangung der Handlungsfähigkeit hängt von der Ver-
+2 Die Wiedererlangung der Handlungsfähigkeit hängt von der Veröf-
 
-öffentlichung nicht ab.
+fentlichung nicht ab.
 3 Wurde die Entmündigung dem Betreibungsamt mitgeteilt, so ist auch
 
-die Aufhebung oder die Übertragung an einen neuen Wohnort mitzuteilen.229
+die Aufhebung oder die Übertragung an einen neuen Wohnort mitzuteilen.230
 Art. 436
 3. Bei Geisteskrankheit
 
@@ -7700,9 +7767,7 @@ Art. 438
 5. Bei eigenem
 Begehren
 
-229
-
-112
+230
 
 Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormundschaft darf nur erfolgen, wenn der Grund des
 Begehrens dahingefallen ist.
@@ -7710,9 +7775,11 @@ Begehrens dahingefallen ist.
 Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
-Zivilgesetzbuch
+113
 
 210
+
+Schweizerisches
 
 Art. 439
 D. Im Falle
@@ -7731,7 +7798,7 @@ zuständige Behörde nach den Vorschriften über die Aufhebung der
 Vormundschaft.
 Art. 440
 II. Veröffentlichung und
-Mitteilung230
+Mitteilung231
 
 1 Das Aufhören der Beistandschaft ist in einem amtlichen Blatt zu ver-
 
@@ -7740,7 +7807,7 @@ Vormundschaftsbehörde es sonst für angezeigt erachtet.
 2 Das Aufhören der Beistandschaft oder der Wechsel des Wohnsitzes
 
 der verbeiständeten Person ist dem Betreibungsamt mitzuteilen, wenn
-die Ernennung des Beistandes mitgeteilt wurde.231
+die Ernennung des Beistandes mitgeteilt wurde.232
 
 Zweiter Abschnitt:
 Das Ende des vormundschaftlichen Amtes
@@ -7769,31 +7836,31 @@ gründen
 
 die Entlassung vor Ablauf der Amtsdauer nicht verlangen.
 
-230
+231
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-231 Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+232 Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 
-113
+114
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 444
 III. Pflicht zur
 Weiterführung
 
 Der Vormund ist verpflichtet, die notwendigen Geschäfte der Vormundschaft weiter zu führen, bis sein Nachfolger das Amt übernommen hat.
-Art. 445
 
 C. Amtsenthebung
 I. Gründe
 
 1 Macht
 
+Art. 445
 sich der Vormund einer groben Nachlässigkeit oder eines
 Missbrauchs seiner amtlichen Befugnisse schuldig, begeht er eine
 Handlung, die ihn der Vertrauensstellung unwürdig erscheinen lässt,
@@ -7843,14 +7910,14 @@ Art. 449
 4. Weitere
 Massregeln
 
-114
-
 Neben der Amtsenthebung und der Verhängung von Strafen hat die
 Vormundschaftsbehörde die zur Sicherung des Bevormundeten nötigen Massregeln zu treffen.
 
-Zivilgesetzbuch
+115
 
 210
+
+Schweizerisches
 
 Art. 450
 5. Beschwerde
@@ -7913,11 +7980,11 @@ nachdem sie erhoben werden konnte.
 
 lichen Behörden, gegen die Gemeinden oder Kreise oder den Kanton
 beginnt in keinem Falle vor dem Aufhören der Vormundschaft.
-115
+116
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 455
 II. Ausserordentliche
@@ -7934,13 +8001,13 @@ Beginn der ordentlichen Verjährungsfrist.
 die Verantwortlichkeitsklage aus einer strafbaren Handlung
 hergeleitet, so kann sie auch nach Ablauf dieser Fristen noch so lange
 geltend gemacht werden, als die Strafklage nicht verjährt ist.
-Art. 456232
+Art. 456233
 
 Dritter Teil: Das Erbrecht
 Erste Abteilung: Die Erben
 Dreizehnter Titel: Die gesetzlichen Erben
 Art. 457
-A. Verwandte233
+A. Verwandte234
 Erben
 I. Nachkommen
 
@@ -7964,22 +8031,21 @@ ihre Nachkommen, und zwar in allen Graden nach Stämmen.
 
 an die Erben der andern Seite.
 
-232
+233
 
 Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Dez. 1994 (AS 1995 1227;
 BBl 1991 III 1).
-233 Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit
+234 Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit
 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-116
+117
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 459
-III. Grosselterlicher
-Stamm
+III. Grosselterlicher Stamm
 
 1 Hinterlässt der Erblasser weder Nachkommen noch Erben des elterli-
 
@@ -7999,16 +8065,18 @@ Erben der gleichen Seite.
 5 Fehlt es an Erben der väterlichen oder der mütterlichen Seite, so fällt
 
 die ganze Erbschaft an die Erben der andern Seite.
-Art. 460234
+Art. 460235
 IV. Umfang der
 Erbberechtigung
 
 Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
-Art. 461235
-Art. 462236
+Art. 461236
+Art. 462237
 
 B. Überlebender
 Ehegatte
+
+235
 
 Der überlebende Ehegatte erhält:
 1.
@@ -8025,25 +8093,23 @@ Viertel der Erbschaft;
 wenn auch keine Erben des elterlichen Stammes vorhanden
 sind, die ganze Erbschaft.
 
-234
-
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-235 Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
-236 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+236 Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1).
+237 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-117
+118
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 463–464237
+Art. 463–464238
 C. ...
 
-Art. 465238
-Art. 466239
+Art. 465239
+Art. 466240
 D. Gemeinwesen
 
 Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den
@@ -8076,26 +8142,26 @@ listiger Täuschung, Drohung oder Zwang errichtet hat, sind ungültig.
 2 Sie erlangen jedoch Gültigkeit, wenn sie der Erblasser nicht binnen
 
 Jahresfrist aufhebt, nachdem er von dem Irrtum oder von der Täuschung Kenntnis erhalten hat oder der Einfluss von Zwang oder Drohung weggefallen ist.
-3 Enthält eine Verfügung einen offenbaren Irrtum in bezug auf Perso-
+3 Enthält eine Verfügung einen offenbaren Irrtum in Bezug auf Perso-
 
 nen oder Sachen, und lässt sich der wirkliche Wille des Erblassers mit
 Bestimmtheit feststellen, so ist die Verfügung in diesem Sinne richtig
 zu stellen.
 
-237
 238
+239
 
 Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191)
 Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200).
 Siehe jedoch Art. 12a SchlT hiernach.
-239 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+240 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-118
+119
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Zweiter Abschnitt: Die Verfügungsfreiheit
 Art. 470
@@ -8107,11 +8173,11 @@ der Verfügungsbefugnis
 1 Wer Nachkommen, Eltern oder den Ehegatten als seine nächsten
 
 Erben hinterlässt, kann bis zu deren Pflichtteil über sein Vermögen
-von Todes wegen verfügen.240
+von Todes wegen verfügen.241
 2 Wer keine der genannten Erben hinterlässt, kann über sein ganzes
 
 Vermögen von Todes wegen verfügen.
-Art. 471241
+Art. 471242
 II. Pflichtteil
 
 Der Pflichtteil beträgt:
@@ -8127,9 +8193,8 @@ für jedes der Eltern die Hälfte;
 
 für den überlebenden Ehegatten die Hälfte.
 
-Art. 472242
+Art. 472243
 III. ...
-
 Art. 473
 IV. Begünstigung des Ehegatten
 
@@ -8137,21 +8202,23 @@ IV. Begünstigung des Ehegatten
 
 von Todes wegen gegenüber den gemeinsamen Nachkommen die
 Nutzniessung an dem ganzen ihnen zufallenden Teil der Erbschaft
-zuwenden.243
+zuwenden.244
 2 Diese Nutzniessung tritt an die Stelle des dem Ehegatten neben die-
 
 sen Nachkommen zustehenden gesetzlichen Erbrechts. Neben dieser
-Nutzniessung beträgt der verfügbare Teil einen Viertel des Nachlasses.244
+Nutzniessung beträgt der verfügbare Teil einen Viertel des Nachlasses.245
 3 Im Falle der Wiederverheiratung entfällt die Nutzniessung auf jenem
 
 Teil der Erbschaft, der im Zeitpunkt des Erbganges nach den ordentlichen Bestimmungen über den Pflichtteil der Nachkommen nicht hätte
-mit der Nutzniessung belastet werden können.245
-240
+mit der Nutzniessung belastet werden können.246
 241
 242
 243
 244
 245
+246
+
+120
 
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
@@ -8165,11 +8232,9 @@ Fassung gemäss Ziff. I des ZGB vom 5. Okt 2001, in Kraft seit 1. März 2002
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-119
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 474
 V. Berechnung
@@ -8208,7 +8273,7 @@ I. Gründe
 
 Der Erblasser ist befugt, durch Verfügung von Todes wegen einem
 Erben den Pflichtteil zu entziehen:
-1.246 wenn der Erbe gegen den Erblasser oder gegen eine diesem
+1.247 wenn der Erbe gegen den Erblasser oder gegen eine diesem
 nahe verbundene Person eine schwere Straftat begangen hat;
 2.
 
@@ -8228,16 +8293,16 @@ fügt hat, an die gesetzlichen Erben des Erblassers, wie wenn der Enterbte den E
 
 wenn der Enterbte den Erbfall nicht erlebt hätte.
 
-246
-
-120
+247
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-Zivilgesetzbuch
+121
 
 210
+
+Schweizerisches
 
 Art. 479
 III. Beweislast
@@ -8297,16 +8362,16 @@ die Verfügung ungültig.
 
 so werden sie als nicht vorhanden betrachtet.
 
-121
+122
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 4 Wird ein Tier mit einer Zuwendung von Todes wegen bedacht, so
 
 gilt die entsprechende Verfügung als Auflage, für das Tier tiergerecht
-zu sorgen.247
+zu sorgen.248
 Art. 483
 C. Erbeinsetzung 1 Der Erblasser kann für die ganze Erbschaft oder für einen Bruchteil
 
@@ -8358,16 +8423,16 @@ ihre verhältnismässige Herabsetzung verlangt werden.
 2 Erleben die Beschwerten den Tod des Erblassers nicht, oder sind sie
 
 erbunwürdig, oder erklären sie die Ausschlagung, so bleiben die Vermächtnisse gleichwohl in Kraft.
-247
-
-122
+248
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-Zivilgesetzbuch
+123
 
 210
+
+Schweizerisches
 
 3 Hat der Erblasser ein Vermächtnis zugunsten eines der gesetzlichen
 
@@ -8401,7 +8466,7 @@ anders bestimmt, der Tod des Vorerben zu betrachten.
 
 des Vorerben noch nicht eingetreten, so geht die Erbschaft gegen
 Sicherstellung auf die Erben des Vorerben über.
-3 Kann der Zeitpunkt aus irgend einem Grunde nicht mehr eintreten, so
+3 Kann der Zeitpunkt aus irgendeinem Grunde nicht mehr eintreten, so
 
 fällt die Erbschaft vorbehaltlos an die Erben des Vorerben.
 Art. 490
@@ -8424,14 +8489,14 @@ Art. 491
 IV. Rechtsstellung
 1. Des Vorerben
 
+124
+
 1 Der Vorerbe erwirbt die Erbschaft wie ein anderer eingesetzter Erbe.
 2 Er wird Eigentümer der Erbschaft unter der Pflicht zur Auslieferung.
 
-123
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 492
 2. Des
@@ -8451,7 +8516,7 @@ G. Stiftungen
 
 1 Der Erblasser ist befugt, den verfügbaren Teil seines Vermögens
 
-ganz oder teilweise für irgend einen Zweck als Stiftung zu widmen.
+ganz oder teilweise für irgendeinen Zweck als Stiftung zu widmen.
 2 Die Stiftung ist jedoch nur dann gültig, wenn sie den gesetzlichen
 
 Vorschriften entspricht.
@@ -8485,17 +8550,17 @@ Anfall
 1 Sind im Erbvertrag bestimmte Erben an Stelle des Verzichtenden
 
 eingesetzt, so fällt der Verzicht dahin, wenn diese die Erbschaft aus
-irgend einem Grunde nicht erwerben.
+irgendeinem Grunde nicht erwerben.
 2 Ist der Verzicht zugunsten von Miterben erfolgt, so wird vermutet,
 
 dass er nur gegenüber den Erben des Stammes, der sich vom nächsten
 ihnen gemeinsamen Vorfahren ableitet, ausgesprochen sei und gegenüber entfernteren Erben nicht bestehe.
 
-124
-
-Zivilgesetzbuch
+125
 
 210
+
+Schweizerisches
 
 Art. 497
 3. Rechte
@@ -8555,11 +8620,11 @@ er sich nach ihrer Wahrnehmung dabei im Zustande der Verfügungsfähigkeit befun
 
 Kenntnis erhalten.
 
-125
+126
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 502
 d. Errichtung
@@ -8584,8 +8649,8 @@ Personen
 1 Personen, die nicht handlungsfähig sind, die sich infolge eines straf-
 
 gerichtlichen Urteils nicht im Besitz der bürgerlichen Ehren und
-Rechte248 befinden, oder die des Schreibens und Lesens unkundig
-sind, sowie die Verwandten249 in gerader Linie und Geschwister des
+Rechte249 befinden, oder die des Schreibens und Lesens unkundig
+sind, sowie die Verwandten250 in gerader Linie und Geschwister des
 Erblassers und deren Ehegatten und der Ehegatte des Erblassers selbst
 können bei der Errichtung der öffentlichen Verfügung weder als beurkundender Beamter noch als Zeugen mitwirken.
 2 Der beurkundende Beamte und die Zeugen sowie die Verwandten in
@@ -8596,30 +8661,30 @@ Art. 504
 f. Aufbewahrung
 der Verfügung
 
-248
-
 Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung
 betrauten Beamten die Verfügungen im Original oder in einer
 Abschrift entweder selbst aufbewahren oder einer Amtsstelle zur Aufbewahrung übergeben.
+
+249
 
 Die Einstellung in der bürgerlichen Ehrenfähigkeit ist heute abgeschafft (Aufhebung der
 Art. 52, 76, 171 und 284 StGB – SR 311.0 – sowie der Art. 28 Abs. 2 Satz 2 in der
 Fassung vom 13. Juni 1927 – BS 3 391 –, 29 Abs. 2 Satz 2 in der Fassung vom
 13. Juni 1941 – BS 3 391 –, 39 und 57 MStG, in der Fassung vom 13. Juni 1941 –
 SR 321.0). Jedoch fallen die Folgen einer solchen, in einem Urteil des bürgerlichen
-Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in bezug auf die
+Strafrechtes vor dem 1. Juli 1971 ausgesprochenen Einstellung in Bezug auf die
 Wählbarkeit in Behörden und öffentliche Ämter nicht dahin (SR 311.0 am Schluss,
 SchlB Änd. vom 18. März 1971 Ziff. III 3 Abs. 3) und ebenso nicht die Folgen der
 Einstellung, die gemäss dem Militärstrafrecht in Urteilen vor dem 1. Febr. 1975
 ausgesprochen wurde (SR 321.0 am Schluss, SchlB Änd. vom 4. Okt. 1974 Ziff. II 2).
-249 Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit
+250 Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit
 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-126
-
-Zivilgesetzbuch
+127
 
 210
+
+Schweizerisches
 
 Art. 505
 3. Eigenhändige
@@ -8630,7 +8695,7 @@ Verfügung
 eigenhändige letztwillige Verfügung ist vom Erblasser von
 Anfang bis zu Ende mit Einschluss der Angabe von Jahr, Monat und
 Tag der Errichtung von Hand niederzuschreiben sowie mit seiner
-Unterschrift zu versehen.250
+Unterschrift zu versehen.251
 
 2 Die Kantone haben dafür zu sorgen, dass solche Verfügungen offen
 
@@ -8661,7 +8726,7 @@ Angabe von Ort, Jahr, Monat und Tag der Errichtung in Schrift zu verfassen, von 
 Erklärung, dass der Erblasser ihnen im Zustande der Verfügungsfähigkeit unter den obwaltenden besonderen Umständen diesen seinen
 letzten Willen mitgeteilt habe, ohne Verzug bei einer Gerichtsbehörde
 niederzulegen.
-2 Die beiden Zeugen können statt dessen die Verfügung mit der glei-
+2 Die beiden Zeugen können stattdessen die Verfügung mit der glei-
 
 chen Erklärung bei einer Gerichtsbehörde zu Protokoll geben.
 3 Errichtet der Erblasser die mündliche Verfügung im Militärdienst, so
@@ -8671,7 +8736,9 @@ Art. 508
 c. Verlust
 der Gültigkeit
 
-250
+251
+
+128
 
 Wird es dem Erblasser nachträglich möglich, sich einer der andern
 Verfügungsformen zu bedienen, so verliert nach 14 Tagen, von diesem
@@ -8680,11 +8747,9 @@ Zeitpunkt an gerechnet, die mündliche Verfügung ihre Gültigkeit.
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 4882 4883; BBl 1994 III 516, V 607).
 
-127
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 509
 II. Widerruf
@@ -8751,16 +8816,16 @@ schuldig macht, das einen Enterbungsgrund darstellt.
 
 die Errichtung der letztwilligen Verfügungen vorgeschrieben sind.
 
-128
-
-Zivilgesetzbuch
+129
 
 210
+
+Schweizerisches
 
 Art. 514
 b. Durch Rücktritt vom Vertrag
 
-Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann, wenn sie nicht vertragsgemäss erfüllt oder sichergestellt werden, nach den Bestimmungen des Obligationenrechtes251
+Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann, wenn sie nicht vertragsgemäss erfüllt oder sichergestellt werden, nach den Bestimmungen des Obligationenrechtes252
 den Rücktritt erklären.
 Art. 515
 
@@ -8809,15 +8874,15 @@ verfügt, in den Rechten und Pflichten des amtlichen Erbschaftsverwalters.
 besondere als beauftragt, die Erbschaft zu verwalten, die Schulden des
 Erblassers zu bezahlen, die Vermächtnisse auszurichten und die Tei-
 
-251
+252
+
+130
 
 SR 220
 
-129
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 lung nach den vom Erblasser getroffenen Anordnungen oder nach
 Vorschrift des Gesetzes auszuführen.
@@ -8859,7 +8924,7 @@ Erbe oder Bedachter ein Interesse daran hat, dass die Verfügung für
 ungültig erklärt werde.
 Art. 520
 II. Bei Formmangel
-1. Im allgemeinen252
+1. Im allgemeinen253
 
 1 Leidet die Verfügung an einem Formmangel, so wird sie auf erho-
 
@@ -8871,27 +8936,27 @@ diese Zuwendungen für ungültig erklärt.
 3 Für das Recht zur Klage gelten die gleichen Vorschriften wie im
 
 Falle der Verfügungsunfähigkeit.
-Art. 520a253
+Art. 520a254
 2. Bei eigenhändiger
 letztwilliger Verfügung
-
-252
 
 Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin,
 dass Jahr, Monat oder Tag nicht oder unrichtig angegeben sind, so
 kann sie nur dann für ungültig erklärt werden, wenn sich die erforderlichen zeitlichen Angaben nicht auf andere Weise feststellen lassen
 und das Datum für die Beurteilung der Verfügungsfähigkeit, der Rei-
 
+253
+
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 4882 4883; BBl 1994 III 516, V 607).
-253 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+254 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 4882 4883; BBl 1994 III 516, V 607).
 
-130
-
-Zivilgesetzbuch
+131
 
 210
+
+Schweizerisches
 
 henfolge mehrerer Verfügungen oder einer anderen, die Gültigkeit der
 Verfügung betreffenden Frage notwendig ist.
@@ -8949,11 +9014,11 @@ soweit dies zu ihrer Deckung erforderlich ist.
 
 der Enterbte nicht anficht.
 
-131
+132
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 525
 II. Wirkung
@@ -9017,20 +9082,19 @@ lassen, so ist er befugt, von der dem Erblasser gemachten Gegenleistung einen en
 Art. 529
 4. Versicherungsansprüche
 
-132
-
 Versicherungsansprüche auf den Tod des Erblassers, die durch Verfügung unter Lebenden oder von Todes wegen zugunsten eines Dritten
 begründet oder bei Lebzeiten des Erblassers unentgeltlich auf einen
 
-Zivilgesetzbuch
+133
 
 210
+
+Schweizerisches
 
 Dritten übertragen worden sind, unterliegen der Herabsetzung mit
 ihrem Rückkaufswert.
 Art. 530
-5. Bei Nutzniessung und
-Renten
+5. Bei Nutzniessung und Renten
 
 Hat der Erblasser seine Erbschaft mit Nutzniessungsansprüchen und
 Renten derart beschwert, dass deren Kapitalwert nach der mutmasslichen Dauer der Leistungspflicht den verfügbaren Teil der Erbschaft
@@ -9049,12 +9113,12 @@ III. Durchführung
 Der Herabsetzung unterliegen in erster Linie die Verfügungen von
 Todes wegen und sodann die Zuwendungen unter Lebenden, und zwar
 diese in der Weise, dass die spätern vor den frühern herabgesetzt werden, bis der Pflichtteil hergestellt ist.
+Art. 533
 
 IV. Verjährung
 
 1 Die Herabsetzungsklage verjährt mit Ablauf eines Jahres von dem
 
-Art. 533
 Zeitpunkt an gerechnet, da die Erben von der Verletzung ihrer Rechte
 Kenntnis erhalten haben, und in jedem Fall mit Ablauf von zehn Jahren, die bei den letztwilligen Verfügungen von dem Zeitpunkte der
 Eröffnung, bei den andern Zuwendungen aber vom Tode des Erblassers an gerechnet werden.
@@ -9080,11 +9144,11 @@ tragserben, so kann dieser ein öffentliches Inventar aufnehmen lassen.
 
 Übertragung Vermögen erworben, so bezieht sich der Vertrag unter
 Vorbehalt einer andere Anordnung nur auf das übertragene Vermögen.
-133
+134
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Soweit die Übergabe bei Lebzeiten stattgefunden hat, gehen Rechte
 
@@ -9127,25 +9191,25 @@ nach dem Stande der Erbschaft berücksichtigt, wie er beim Tode des
 Erblassers vorhanden ist.
 Art. 538
 B. Ort der
-Eröffnung 254
+Eröffnung 255
 
 1 Die Eröffnung des Erbganges erfolgt für die Gesamtheit des Ver-
 
 mögens am letzten Wohnsitze des Erblassers.
-2 ...255
+2 ...256
 
-254
+255
 
-Fassung gemäss Anhang Ziff. 2 des Gerichtstandsgesetzes vom 24. März 2000, in Kraft
+Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
-255 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
+256 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
-134
+135
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 539
 C. Voraussetzungen auf Seite
@@ -9167,7 +9231,7 @@ nen insgesamt werden, wenn dieser das Recht der Persönlichkeit nicht
 zukommt, von allen Zugehörigen unter der vom Erblasser aufgestellten Zweckbestimmung erworben oder gelten, wo dieses nicht angeht,
 als Stiftung.
 Art. 540
-irgend etwas zu erwerben, ist:
+irgendetwas zu erwerben, ist:
 1.
 
 wer vorsätzlich und rechtswidrig den Tod des Erblassers herbeigeführt oder herbeizuführen versucht hat;
@@ -9213,15 +9277,15 @@ sein Recht an der Erbschaft auf seine Erben.
 Art. 543
 2. Als Vermächtnisnehmer
 
+136
+
 1 Der Vermächtnisnehmer erwirbt den Anspruch auf das Vermächtnis,
 
 wenn er den Erbgang in erbfähigem Zustand erlebt hat.
 
-135
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Stirbt er vor dem Erblasser, so fällt sein Vermächtnis, wenn kein
 
@@ -9246,24 +9310,22 @@ ses kann die Erbschaft oder eine Erbschaftssache einer Person zugewendet werden,
 
 erben.
 Art. 546
-D. Verschollenheit
-I. Beerbung
-eines Verschollenen
-1. Erbgang
-gegen Sicherstellung
-
 1 Wird
 
-jemand für verschollen erklärt, so haben die Erben oder
+D. Verschollenjemand für verschollen erklärt, so haben die Erben oder
+heit
 Bedachten vor der Auslieferung der Erbschaft für die Rückgabe des
-Vermögens an besser Berechtigte oder an den Verschollenen selbst
+I. Beerbung
+eines VerscholVermögens an besser Berechtigte oder an den Verschollenen selbst
+lenen
 Sicherheit zu leisten.
-
-2 Diese Sicherheit ist im Falle des Verschwindens in hoher Todes-
+1. Erbgang
+gegen Sicherstel- 2 Diese Sicherheit ist im Falle des Verschwindens in hoher Todeslung
 
 gefahr auf fünf Jahre und im Falle der nachrichtlosen Abwesenheit auf
 15 Jahre zu leisten, in keinem Falle aber länger als bis zu dem Tage, an
 dem der Verschollene 100 Jahre alt wäre.
+
 3 Die fünf Jahre werden vom Zeitpunkte der Auslieferung der Erb-
 
 schaft und die 15 Jahre von der letzten Nachricht an gerechnet.
@@ -9282,16 +9344,16 @@ Art. 548
 II. Erbrecht des
 Verschollenen
 
-136
-
 1 Kann für den Zeitpunkt des Erbganges Leben oder Tod eines Erben
 
 nicht nachgewiesen werden, weil dieser verschwunden ist, so wird sein
 Anteil unter amtliche Verwaltung gestellt.
 
-Zivilgesetzbuch
+137
 
 210
+
+Schweizerisches
 
 2 Die Personen, denen bei Nichtvorhandensein des Verschwundenen
 
@@ -9336,26 +9398,26 @@ Erster Abschnitt: Die Sicherungsmassregeln
 Art. 551
 A. Im allgemeinen
 
-256
+257
+
+138
 
 1 Die zuständige Behörde hat von Amtes wegen die zur Sicherung des
 
-Erbganges nötigen Massregeln zu treffen.256
+Erbganges nötigen Massregeln zu treffen.257
 
 Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
 
-137
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 2 Solche Massregeln sind insbesondere in den vom Gesetze vorgese-
 
 henen Fällen die Siegelung der Erbschaft, die Aufnahme des Inventars,
 die Anordnung der Erbschaftsverwaltung und die Eröffnung der letztwilligen Verfügungen.
-3 ...257
+3 ...258
 
 Art. 552
 B. Siegelung
@@ -9363,12 +9425,12 @@ der Erbschaft
 
 Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das
 kantonale Recht sie vorsieht.
-Art. 553
 
 C. Inventar
 
 1 Die Aufnahme eines Inventars wird angeordnet:
 
+Art. 553
 1.
 
 wenn ein Erbe zu bevormunden ist oder unter Vormundschaft
@@ -9420,16 +9482,16 @@ die Verwaltung zu übergeben.
 
 nung getroffen wird, die Erbschaftsverwaltung dem Vormunde ob.
 
-257
-
-138
+258
 
 Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
-Zivilgesetzbuch
+139
 
 210
+
+Schweizerisches
 
 Art. 555
 II. Bei unbekannten Erben
@@ -9490,16 +9552,16 @@ Art. 559
 IV. Auslieferung
 der Erbschaft
 
+140
+
 1 Nach Ablauf eines Monats seit der Mitteilung an die Beteiligten wird
 
 den eingesetzten Erben, wenn die gesetzlichen Erben oder die aus
 einer früheren Verfügung Bedachten nicht ausdrücklich deren Berechtigung bestritten haben, auf ihr Verlangen von der Behörde eine
 
-139
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Bescheinigung darüber ausgestellt, dass sie unter Vorbehalt der Ungültigkeitsklage und der Erbschaftsklage als Erben anerkannt seien.
 2 Zugleich wird gegebenen Falles der Erbschaftsverwalter angewiesen,
@@ -9525,7 +9587,7 @@ nung des Erbganges zurückbezogen, und es haben die gesetzlichen
 Erben ihnen die Erbschaft nach den Besitzesregeln herauszugeben.
 II. ...
 
-Art. 561258
+Art. 561259
 Art. 562
 III. Vermächtnis- 1 Die Vermächtnisnehmer haben gegen die Beschwerten oder, wenn
 nehmer
@@ -9541,7 +9603,7 @@ oder sie nicht mehr ausschlagen kann.
 
 3 Kommen die Erben ihrer Verpflichtung nicht nach, so können sie zur
 
-Auslieferung der vermachten Erbschaftssachen, oder wenn irgend eine
+Auslieferung der vermachten Erbschaftssachen, oder wenn irgendeine
 Handlung den Gegenstand der Verfügung bildet, zu Schadenersatz
 angehalten werden.
 Art. 563
@@ -9556,15 +9618,15 @@ sein Anspruch, wo es nicht anders angeordnet ist, nach den Vorschriften des Sach
 2 Ist ein Versicherungsanspruch auf den Tod des Erblassers vermacht,
 
 so kann ihn der Bedachte unmittelbar geltend machen.
-258
-
-140
+259
 
 Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
 
-Zivilgesetzbuch
+141
 
 210
+
+Schweizerisches
 
 Art. 564
 3. Verhältnis
@@ -9624,13 +9686,14 @@ der Ausschlagungsbefugnis
 1 Stirbt ein Erbe vor der Ausschlagung oder Annahme der Erbschaft,
 
 Art. 569
+
+142
+
 so geht die Befugnis zur Ausschlagung auf seine Erben über.
 
-141
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Die Frist zur Ausschlagung beginnt für diese Erben mit dem Zeit-
 
@@ -9683,8 +9746,6 @@ IV. Ausschlagung aller
 nächsten Erben
 1. Im allgemeinen
 
-142
-
 1 Wird die Erbschaft von allen nächsten gesetzlichen Erben ausge-
 
 schlagen, so gelangt sie zur Liquidation durch das Konkursamt.
@@ -9693,9 +9754,11 @@ schlagen, so gelangt sie zur Liquidation durch das Konkursamt.
 schuss, so wird dieser den Berechtigten überlassen, wie wenn keine
 Ausschlagung stattgefunden hätte.
 
-Zivilgesetzbuch
+143
 
 210
+
+Schweizerisches
 
 Art. 574
 2. Befugnis der
@@ -9705,13 +9768,13 @@ Ehegatten
 Haben die Nachkommen die Erbschaft ausgeschlagen, so wird der
 überlebende Ehegatte von der Behörde hievon in Kenntnis gesetzt und
 kann binnen Monatsfrist die Annahme erklären.
+Art. 575
 
 3. Ausschlagung
 zugunsten nachfolgender Erben
 
 1 Die Erben können bei der Ausschlagung verlangen, dass die auf sie
 
-Art. 575
 folgenden Erben noch angefragt werden, bevor die Erbschaft liquidiert
 wird.
 2 In diesem Falle ist seitens der Behörde den folgenden Erben von der
@@ -9754,17 +9817,17 @@ VIII. Haftung
 im Falle der
 Ausschlagung
 
+144
+
 1 Schlagen die Erben eines zahlungsunfähigen Erblassers die Erbschaft
 
 aus, so haften sie dessen Gläubigern gleichwohl insoweit, als sie vom
 Erblasser innerhalb der letzten fünf Jahre vor seinem Tode Vermögenswerte empfangen haben, die bei der Erbteilung der Ausgleichung
 unterworfen sein würden.
 
-143
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Die landesübliche Ausstattung bei der Verheiratung sowie die Kosten
 
@@ -9816,11 +9879,11 @@ merksam zu machen.
 
 kündung an gerechnet, anzusetzen.
 
-144
-
-Zivilgesetzbuch
+145
 
 210
+
+Schweizerisches
 
 Art. 583
 III. Aufnahme
@@ -9891,11 +9954,11 @@ Inventar oder vorbehaltlos annehmen.
 2 Gibt er keine Erklärung ab, so hat er die Erbschaft unter öffentlichem
 
 Inventar angenommen.
-145
+146
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 589
 III. Folgen der
@@ -9960,15 +10023,14 @@ A. Voraussetzung
 I. Begehren
 eines Erben
 
-146
-
 1 Jeder Erbe ist befugt, anstatt die Erbschaft auszuschlagen oder unter
 
 öffentlichem Inventar anzunehmen, die amtliche Liquidation zu verlangen.
-
-Zivilgesetzbuch
+147
 
 210
+
+Schweizerisches
 
 2 Solange jedoch ein Miterbe die Annahme erklärt, kann dem Begeh-
 
@@ -10027,14 +10089,14 @@ derselben ganz oder teilweise ausgeliefert werden.
 Art. 597
 III. Konkursamtliche Liquidation
 
+148
+
 Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das
 Konkursamt nach den Vorschriften des Konkursrechtes.
 
-147
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Fünfter Abschnitt: Die Erbschaftsklage
 Art. 598
@@ -10087,16 +10149,16 @@ A. Wirkung
 des Erbganges
 I. Erbengemeinschaft
 
-148
-
 1 Beerben mehrere Erben den Erblasser, so besteht unter ihnen, bis die
 
 Erbschaft geteilt wird, infolge des Erbganges eine Gemeinschaft aller
 Rechte und Pflichten der Erbschaft.
 
-Zivilgesetzbuch
+149
 
 210
+
+Schweizerisches
 
 2 Sie werden Gesamteigentümer der Erbschaftsgegenstände und verfü-
 
@@ -10115,7 +10177,7 @@ bar.
 
 für Zuwendungen an den mit dem Erblasser gemeinsam geführten
 Haushalt geschuldet wird, ist zu den Erbschaftsschulden zu rechnen,
-soweit dadurch nicht eine Überschuldung der Erbschaft entsteht.259
+soweit dadurch nicht eine Überschuldung der Erbschaft entsteht.260
 Art. 604
 B. Teilungsanspruch
 
@@ -10137,14 +10199,16 @@ der Teilung
 1 Ist beim Erbgang auf ein noch nicht geborenes Kind Rücksicht zu
 
 nehmen, so muss die Teilung bis zum Zeitpunkte seiner Geburt verschoben werden.
-2 Ebensolange hat die Mutter, soweit dies für ihren Unterhalt erforder-
+2 Ebenso lange hat die Mutter, soweit dies für ihren Unterhalt erforder-
 
 lich ist, Anspruch auf den Genuss am Gemeinschaftsvermögen.
 Art. 606
 D. Anspruch
 der Hausgenossen
 
-259
+260
+
+150
 
 Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung
 ihren Unterhalt erhalten haben, können verlangen, dass ihnen nach
@@ -10154,11 +10218,9 @@ Kosten der Erbschaft zuteil werde.
 Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973
 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
 
-149
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Zweiter Abschnitt: Die Teilungsart
 Art. 607
@@ -10222,11 +10284,11 @@ in Berücksichtigung fällt.
 
 der Teilung der Erbschaft getilgt oder sichergestellt werden.
 
-150
-
-Zivilgesetzbuch
+151
 
 210
+
+Schweizerisches
 
 Art. 611
 II. Bildung
@@ -10259,12 +10321,10 @@ nicht einigen, so ist die Sache zu verkaufen und der Erlös zu teilen.
 steigerung stattzufinden, wobei, wenn die Erben sich nicht einigen, die
 zuständige Behörde entscheidet, ob die Versteigerung öffentlich oder
 nur unter den Erben stattfinden soll.
-Art. 612a260
+Art. 612a261
 IV. Zuweisung
 der Wohnung
-und des Hausrates an den
-überlebenden
-Ehegatten
+und des Hausrates an den überlebenden Ehegatten
 
 1 Befinden sich das Haus oder die Wohnung, worin die Ehegatten ge-
 
@@ -10284,7 +10344,9 @@ Gegenstände
 I. Zusammengehörende
 Sachen,
 Familienschriften
-260
+261
+
+152
 
 1 Gegenstände, die ihrer Natur nach zusammengehören, sollen, wenn
 
@@ -10293,11 +10355,9 @@ einer der Erben gegen die Teilung Einspruch erhebt, nicht von einander getrennt 
 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-151
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Familienschriften und Gegenstände, die für die Familie einen beson-
 
@@ -10308,7 +10368,7 @@ nicht veräussert werden.
 Behörde über die Veräusserung oder die Zuweisung mit oder ohne
 Anrechnung, unter Berücksichtigung des Ortsgebrauches und, wo ein
 solcher nicht besteht, der persönlichen Verhältnisse der Erben.
-Art. 613a261
+Art. 613a262
 I.bis Landwirt-
 
 schaftliches
@@ -10333,8 +10393,8 @@ Erbschaftssachen
 
 Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden
 des Erblassers verpfändet ist, so wird ihm auch die Pfandschuld überbunden.
-Art. 616262
-Art. 617263
+Art. 616263
+Art. 617264
 
 IV. Grundstücke
 1. Übernahme
@@ -10349,42 +10409,43 @@ b. Schatzungsverfahren
 1 Können sich die Erben über den Anrechnungswert nicht verständi-
 
 gen, so wird er durch amtlich bestellte Sachverständige endgültig festgestellt.
-2 ...264
+2 ...265
 
-261
+262
 
 Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
 in Kraft seit 1. Jan. 1994 (SR 211.412.11).
-262 Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche
+263 Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche
 Bodenrecht (SR 211.412.11).
-263 Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
+264 Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
 in Kraft seit 1. Jan. 1994 (SR 211.412.11).
-264 Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805,
+265 Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805,
 1971 I 737).
 
-152
-
-Zivilgesetzbuch
+153
 
 210
 
-Art. 619265
+Schweizerisches
+
+Art. 619266
 V. Landwirtschaftliche
 Gewerbe und
 Grundstücke
 
-Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundstücken gilt das Bundesgesetz vom 4. Oktober 1991266
+Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundstücken gilt das Bundesgesetz vom 4. Oktober 1991267
 über das bäuerliche Bodenrecht.
-Art. 620–625267
+Art. 620–625268
 
 Dritter Abschnitt: Die Ausgleichung
 Art. 626
-1 Die gesetzlichen Erben sind gegenseitig verpflichtet, alles zur AusA. Ausgleichungspflicht
-gleichung zu bringen, was ihnen der Erblasser bei Lebzeiten auf
+A. Ausgleichungspflicht
 der Erben
 
-Anrechnung an ihren Erbanteil zugewendet hat.
+1 Die gesetzlichen Erben sind gegenseitig verpflichtet, alles zur Aus-
 
+gleichung zu bringen, was ihnen der Erblasser bei Lebzeiten auf
+Anrechnung an ihren Erbanteil zugewendet hat.
 2 Was der Erblasser seinen Nachkommen als Heiratsgut, Ausstattung
 
 oder durch Vermögensabtretung, Schulderlass u. dgl. zugewendet hat,
@@ -10398,7 +10459,7 @@ von Erben
 1 Fällt ein Erbe vor oder nach dem Erbgang weg, so geht seine Aus-
 
 gleichungspflicht auf die Erben über, die an seine Stelle treten.
-2 Nachkommen eines Erben sind in bezug auf die Zuwendungen, die
+2 Nachkommen eines Erben sind in Bezug auf die Zuwendungen, die
 
 dieser erhalten hat, auch dann zur Ausgleichung verpflichtet, wenn die
 Zuwendungen nicht auf sie übergegangen sind.
@@ -10414,19 +10475,19 @@ oder Anrechnung zwar auch dann, wenn die Zuwendungen den Betrag des Erbanteils
 
 die Ansprüche der Miterben auf Herabsetzung der Zuwendungen.
 
-265
+266
 
 Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
 in Kraft seit 1. Jan. 1994 (SR 211.412.11).
-266 SR 211.412.11
-267 Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche
+267 SR 211.412.11
+268 Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche
 Bodenrecht (SR 211.412.11).
 
-153
+154
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 629
 II. Verhältnis
@@ -10458,34 +10519,35 @@ zelner Kinder sind, wenn kein anderer Wille des Erblassers nachgewiesen wird, de
 sie das übliche Mass übersteigen.
 2 Kindern, die noch in der Ausbildung stehen oder die gebrechlich
 
-sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.268
+sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.269
 Art. 632
 E. Gelegenheitsgeschenke
 
 Übliche Gelegenheitsgeschenke stehen nicht unter der Ausgleichungspflicht.
-Art. 633269
+Art. 633270
 
 Vierter Abschnitt: Abschluss und Wirkung der Teilung
 Art. 634
 A. Abschluss
 des Vertrages
 I. Teilungsvertrag
-268
 
 1 Die Teilung wird für die Erben verbindlich mit der Aufstellung und
 
 Entgegennahme der Lose oder mit dem Abschluss des Teilungsvertrages.
 
+269
+
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-269 Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805,
+270 Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972 (AS 1973 93; BBl 1970 I 805,
 1971 I 737).
 
-154
+155
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2 Der
 
@@ -10499,7 +10561,7 @@ Erbanteile
 
 1 Verträge unter den Miterben über Abtretung der Erbanteile bedürfen
 
-zu ihrer Gültigkeit der schriftlichen Form.270
+zu ihrer Gültigkeit der schriftlichen Form.271
 2 Werden sie von einem Erben mit einem Dritten abgeschlossen, so
 
 geben sie diesem kein Recht auf Mitwirkung bei der Teilung, sondern
@@ -10539,7 +10601,7 @@ II. Anfechtung
 der Teilung
 
 Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften
-über die Anfechtung der Verträge im allgemeinen.
+über die Anfechtung der Verträge im Allgemeinen.
 
 C. Haftung
 gegenüber
@@ -10551,7 +10613,9 @@ Haftung
 
 Art. 639
 
-270
+271
+
+156
 
 nach der Teilung solidarisch und mit ihrem ganzen Vermögen haftbar,
 solange die Gläubiger in eine Teilung oder Übernahme der Schulden
@@ -10560,11 +10624,9 @@ nicht ausdrücklich oder stillschweigend eingewilligt haben.
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-155
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Die solidare Haftung der Miterben verjährt mit Ablauf von fünf Jah-
 
@@ -10582,7 +10644,7 @@ Rückgriff zu nehmen.
 2 Dieser Rückgriff richtet sich zunächst gegen den, der die bezahlte
 
 Schuld bei der Teilung übernommen hat.
-3 Im übrigen haben die Erben mangels anderer Abrede die Schulden
+3 Im Übrigen haben die Erben mangels anderer Abrede die Schulden
 
 unter sich im Verhältnis der Erbanteile zu tragen.
 
@@ -10593,7 +10655,7 @@ Art. 641
 A. Inhalt des
 Eigentums
 I. Im
-Allgemeinen271
+Allgemeinen272
 
 1 Wer Eigentümer einer Sache ist, kann in den Schranken der Rechts-
 
@@ -10601,7 +10663,7 @@ ordnung über sie nach seinem Belieben verfügen.
 2 Er hat das Recht, sie von jedem, der sie ihm vorenthält, herauszu-
 
 verlangen und jede ungerechtfertigte Einwirkung abzuwehren.
-Art. 641a272
+Art. 641a273
 II. Tiere
 
 1 Tiere sind keine Sachen.
@@ -10620,18 +10682,18 @@ Bestandteilen.
 
 fassung zu ihrem Bestande gehört und ohne ihre Zerstörung, Beschädigung oder Veränderung nicht abgetrennt werden kann.
 
-271
+272
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-272 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
+273 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-156
-
-Zivilgesetzbuch
+157
 
 210
+
+Schweizerisches
 
 Art. 643
 II. Natürliche
@@ -10688,13 +10750,13 @@ Teilen.
 eines Eigentümers, und es kann dieser Anteil von ihm veräussert und
 verpfändet und von seinen Gläubigern gepfändet werden.
 
-157
+158
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
-Art. 647273
+Art. 647274
 2. Nutzungsund Verwaltungsordnung
 
 1 Die Miteigentümer können eine von den gesetzlichen Bestimmungen
@@ -10716,7 +10778,7 @@ von sich aus auf Kosten aller Miteigentümer die Massnahmen
 zu ergreifen, die sofort getroffen werden müssen, um die Sache
 vor drohendem oder wachsendem Schaden zu bewahren.
 
-Art. 647a274
+Art. 647a275
 3. Gewöhnliche
 Verwaltungshandlungen
 
@@ -10733,7 +10795,7 @@ Werkverträgen ergeben, einschliesslich der Bezahlung und Entgegennahme von Geld
 digkeit zu diesen Verwaltungshandlungen unter Vorbehalt der
 Bestimmungen des Gesetzes über die notwendigen und dringlichen
 Massnahmen anders geregelt werden.
-Art. 647b275
+Art. 647b276
 4. Wichtigere
 Verwaltungshandlungen
 
@@ -10745,22 +10807,22 @@ Bestellung eines Verwalters, dessen Zuständigkeit nicht auf gewöhnliche Verwal
 2 Vorbehalten bleiben die Bestimmungen über die notwendigen bau-
 
 lichen Massnahmen.
-273
+274
 
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
-274 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
 275 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
+276 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+(AS 1964 993 1005; BBl 1962 II 1461).
 
-158
-
-Zivilgesetzbuch
+159
 
 210
 
-Art. 647c276
+Schweizerisches
+
+Art. 647c277
 5. Bauliche
 Massnahmen
 a. Notwendige
@@ -10768,7 +10830,7 @@ a. Notwendige
 Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die
 Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache nötig
 sind, können mit Zustimmung der Mehrheit aller Miteigentümer ausgeführt werden, soweit sie nicht als gewöhnliche Verwaltungshandlungen von jedem einzelnen vorgenommen werden dürfen.
-Art. 647d277
+Art. 647d278
 
 b. Nützliche
 
@@ -10790,7 +10852,7 @@ Zustimmung durchgeführt werden.
 die ihm nicht zumutbar sind, insbesondere weil sie in einem Missverhältnis zum Vermögenswert seines Anteils stehen, so kann sie ohne
 seine Zustimmung nur durchgeführt werden, wenn die übrigen Miteigentümer seinen Kostenanteil auf sich nehmen, soweit er den ihm
 zumutbaren Betrag übersteigt.
-Art. 647e278
+Art. 647e279
 c. Der Verschönerung und
 Bequemlichkeit
 dienende
@@ -10805,22 +10867,22 @@ eigentümer, die zugleich den grösseren Teil der Sache vertritt, angeordnet, so
 seinem Nutzungs- und Gebrauchsrecht nicht dauernd beeinträchtigt
 wird, und die übrigen Miteigentümer ihm für eine bloss vorübergehende Beeinträchtigung Ersatz leisten und seinen Kostenanteil übernehmen.
 
-276
+277
 
 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
-277 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
 278 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
+279 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+(AS 1964 993 1005; BBl 1962 II 1461).
 
-159
+160
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 648279
+Art. 648280
 6. Verfügung
 über die Sache
 
@@ -10833,7 +10895,7 @@ ihrer Zweckbestimmung bedarf es der Übereinstimmung aller Miteigentümer, sowei
 3 Bestehen Grundpfandrechte oder Grundlasten an Miteigentumsantei-
 
 len, so können die Miteigentümer die Sache selbst nicht mehr mit solchen Rechten belasten.
-Art. 649280
+Art. 649281
 7. Tragung
 der Kosten
 und Lasten
@@ -10847,7 +10909,7 @@ Verhältnis ihrer Anteile getragen.
 
 getragen, so kann er von den anderen nach dem gleichen Verhältnis
 Ersatz verlangen.
-Art. 649a281
+Art. 649a282
 8. Eintritt des
 Erwerbers
 eines Anteils
@@ -10855,37 +10917,33 @@ eines Anteils
 Die von den Miteigentümern vereinbarte Nutzungs- und Verwaltungsordnung und die von ihnen gefassten Verwaltungsbeschlüsse sowie die
 gerichtlichen Urteile und Verfügungen sind auch für den Rechtsnachfolger eines Miteigentümers und für den Erwerber eines dinglichen
 Rechtes an einem Miteigentumsanteil verbindlich.
+Art. 649b283
 
-9. Ausschluss
-aus der Gemeinschaft
-a. Miteigentümer
+1 Der Miteigentümer kann durch gerichtliches Urteil aus der Gemein9. Ausschluss
+aus der Gemeinschaft ausgeschlossen werden, wenn durch sein Verhalten oder das
+schaft
+a. Miteigentümer Verhalten von Personen, denen er den Gebrauch der Sache überlassen
 
-1 Der Miteigentümer kann durch gerichtliches Urteil aus der Gemein-
-
-Art. 649b282
-
-279
-
-schaft ausgeschlossen werden, wenn durch sein Verhalten oder das
-Verhalten von Personen, denen er den Gebrauch der Sache überlassen
 oder für die er einzustehen hat, Verpflichtungen gegenüber allen oder
 einzelnen Mitberechtigten so schwer verletzt werden, dass diesen die
 Fortsetzung der Gemeinschaft nicht zugemutet werden kann.
 
+280
+
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
-280 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-281 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+281 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 282 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
+283 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+(AS 1964 993 1005; BBl 1962 II 1461).
 
-160
-
-Zivilgesetzbuch
+161
 
 210
+
+Schweizerisches
 
 2 Umfasst die Gemeinschaft nur zwei Miteigentümer, so steht jedem
 
@@ -10898,7 +10956,7 @@ ihn zur Veräusserung seines Anteils und ordnet für den Fall, dass der
 Anteil nicht binnen der angesetzten Frist veräussert wird, dessen
 öffentliche Versteigerung nach den Vorschriften über die Zwangsverwertung von Grundstücken an unter Ausschluss der Bestimmungen
 über die Auflösung des Miteigentumsverhältnisses.
-Art. 649c283
+Art. 649c284
 
 b. Andere
 Berechtigte
@@ -10906,7 +10964,7 @@ Berechtigte
 Die Bestimmungen über den Ausschluss eines Miteigentümers sind
 auf den Nutzniesser und auf den Inhaber eines anderen dinglichen oder
 vorgemerkten persönlichen Nutzungsrechtes an einem Miteigentumsanteil sinngemäss anwendbar.
-Art. 650284
+Art. 650285
 
 10. Aufhebung
 a. Anspruch
@@ -10938,23 +10996,23 @@ einigen, so wird nach Anordnung des Gerichts die Sache körperlich
 geteilt oder, wenn dies ohne wesentliche Verminderung ihres Wertes
 nicht möglich ist, öffentlich oder unter den Miteigentümern versteigert.
 
-283
+284
 
 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
-284 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+285 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 
-161
+162
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Mit der körperlichen Teilung kann bei ungleichen Teilen eine Aus-
 
 gleichung der Teile in Geld verbunden werden.
-Art. 651a285
+Art. 651a286
 c. Tiere des
 häuslichen
 Bereichs
@@ -11004,30 +11062,30 @@ Ende der Gemeinschaft.
 
 Vorschriften über das Miteigentum.
 
-285
-
-162
+286
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
+163
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
-Art. 654a286
+Art. 654a287
 III. Gemeinschaftliches
 Eigentum
 an landwirtschaftlichen
 Gewerben und
 Grundstücken
 
-Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991287 über das bäuerliche Bodenrecht.
+Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991288 über das bäuerliche Bodenrecht.
 
 Neunzehnter Titel: Das Grundeigentum
 Erster Abschnitt:
 Gegenstand, Erwerb und Verlust des Grundeigentums
-Art. 655288
+Art. 655289
 A. Gegenstand
 
 1 Gegenstand des Grundeigentums sind die Grundstücke.
@@ -11074,19 +11132,19 @@ keit der öffentlichen Beurkundung.
 
 Erbrecht und im ehelichen Güterrecht vorgeschriebenen Formen.
 
-286
+287
 
 Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
 in Kraft seit 1. Jan. 1994 (SR 211.412.11).
-287 SR 211.412.11
-288 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+288 SR 211.412.11
+289 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 
-163
+164
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 658
 2. Aneignung
@@ -11117,7 +11175,7 @@ entrissen worden sind, so kann er sie binnen angemessener Frist
 zurückholen.
 Art. 660
 4. Bodenverschiebung
-a. im allgemeinen289
+a. im allgemeinen290
 
 1 Bodenverschiebungen von einem Grundstück auf ein anderes bewir-
 
@@ -11126,7 +11184,7 @@ ken keine Veränderung der Grenzen.
 
 und andere Gegenstände, die hiebei von dem einen
 Grundstück auf das andere gelangt sind, unterliegen den Bestimmungen über die zugeführten Sachen oder die Sachverbindungen.
-Art. 660a290
+Art. 660a291
 
 b. dauernde
 
@@ -11142,20 +11200,20 @@ nen Grundstücke zu berücksichtigen.
 geeigneter Weise den Beteiligten mitzuteilen und im Grundbuch
 anzumerken.
 
-289
+290
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-290 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
+291 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-164
-
-Zivilgesetzbuch
+165
 
 210
 
-Art. 660b291
+Schweizerisches
+
+Art. 660b292
 c. Neufestsetzung
 der Grenze
 
@@ -11210,16 +11268,16 @@ des Staates, in dessen Gebiet sie sich befinden.
 gen Lande, wie Felsen und Schutthalden, Firnen und Gletschern, und
 den daraus entspringenden Quellen besteht unter Vorbehalt anderweitigen Nachweises kein Privateigentum.
 
-291
+292
+
+166
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-165
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Das
 
@@ -11245,7 +11303,7 @@ erwirken.
 
 am Grundeigentum, die von Gesetzes wegen durch
 Gütergemeinschaft oder deren Auflösung eintreten, werden auf
-Anmeldung eines Ehegatten hin im Grundbuch eingetragen.292
+Anmeldung eines Ehegatten hin im Grundbuch eingetragen.293
 
 Art. 666
 C. Verlust
@@ -11286,20 +11344,20 @@ Abgrenzungen auf dem Grundstücke selbst angegeben.
 sich die bestehenden Grundbuchpläne und die
 Abgrenzungen, so wird die Richtigkeit der Grundbuchpläne vermutet.
 
-292
-
-166
+293
 
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-Zivilgesetzbuch
+167
 
 210
 
+Schweizerisches
+
 3 Die Vermutung gilt nicht für die vom Kanton bezeichneten Gebiete
 
-mit Bodenverschiebungen.293
+mit Bodenverschiebungen.294
 Art. 669
 2. Abgrenzungspflicht
 
@@ -11350,16 +11408,16 @@ Gericht auf vollen Schadenersatz erkennen.
 nur dasjenige zusprechen, was der Bau für den Grundeigentümer
 allermindestens wert ist.
 
-293
+294
+
+168
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-167
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 673
 c. Zuweisung
@@ -11369,13 +11427,13 @@ des Grundeigentums
 derjenige, der sich in gutem Glauben befindet, verlangen, dass das
 Eigentum an Bau und Boden gegen angemessene Entschädigung dem
 Materialeigentümer zugewiesen werde.
-Art. 674
 
 2. Überragende
 Bauten
 
 1 Bauten und andere Vorrichtungen, die von einem Grundstücke auf
 
+Art. 674
 ein anderes überragen, verbleiben Bestandteil des Grundstückes, von
 dem sie ausgehen, wenn dessen Eigentümer auf ihren Bestand ein
 dingliches Recht hat.
@@ -11417,11 +11475,11 @@ die Errichtung einer Dienstbarkeit.
 nehmbar ist, mit der Eintragung in das Grundbuch und in den andern
 Fällen mit der Erstellung der Leitung.
 
-168
-
-Zivilgesetzbuch
+169
 
 210
+
+Schweizerisches
 
 Art. 677
 5. Fahrnisbauten
@@ -11444,13 +11502,13 @@ Fahrnisbauten.
 2 Eine dem Baurecht entsprechende Dienstbarkeit für einzelne Pflan-
 
 zen und Anlagen von Pflanzen kann auf mindestens zehn und auf
-höchstens 100 Jahre errichtet werden.294
+höchstens 100 Jahre errichtet werden.295
 3 Der belastete Eigentümer kann vor Ablauf der vereinbarten Dauer die
 
 Ablösung der Dienstbarkeit verlangen, wenn er mit dem Dienstbarkeitsberechtigten einen Pachtvertrag über die Nutzung des Bodens
 abgeschlossen hat und dieser Vertrag beendigt wird. Das Gericht
 bestimmt die vermögensrechtlichen Folgen unter Würdigung aller
-Umstände.295
+Umstände.296
 Art. 679
 V. Verantwortlichkeit
 des Grundeigentümers
@@ -11474,20 +11532,20 @@ Grundbuch.
 
 beschränkungen öffentlich-rechtlichen Charakters.
 
-294
+295
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4121 4122; BBl 2002 4721).
-295 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+296 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4121 4122; BBl 2002 4721).
 
-169
+170
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 681296
+Art. 681297
 II. Veräusserungsbeschränkungen; gesetzliche Vorkaufsrechte
 1. Grundsätze
 
@@ -11502,7 +11560,7 @@ den Voraussetzungen geltend gemacht werden, die für die vertraglichen Vorkaufsr
 3 Gesetzliche Vorkaufsrechte können weder vererbt noch abgetreten
 
 werden. Sie gehen den vertraglichen Vorkaufsrechten vor.
-Art. 681a297
+Art. 681a298
 2. Ausübung
 
 1 Der Verkäufer muss die Vorkaufsberechtigten über den Abschluss
@@ -11517,7 +11575,7 @@ mehr geltend gemacht werden.
 3 Der Vorkaufsberechtigte kann seinen Anspruch innerhalb dieser Fris-
 
 ten gegenüber jedem Eigentümer des Grundstücks geltend machen.
-Art. 681b298
+Art. 681b299
 3. Abänderung,
 Verzicht
 
@@ -11529,46 +11587,46 @@ das Vorkaufsrecht dem jeweiligen Eigentümer eines andern Grundstücks zusteht.
 
 die Ausübung eines gesetzlichen Vorkaufsrechts verzichten.
 
-296
+297
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-297 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
-in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 298 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+299 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
+in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-170
-
-Zivilgesetzbuch
+171
 
 210
 
-Art. 682299
+Schweizerisches
+
+Art. 682300
 4. Im Miteigentums und im
-Baurechtsverhältnis300
+Baurechtsverhältnis301
 
 1 Miteigentümer haben ein Vorkaufsrecht gegenüber jedem Nichtmit-
 
 eigentümer, der einen Anteil erwirbt. Machen mehrere Miteigentümer
 ihr Vorkaufsrecht geltend, so wird ihnen der Anteil im Verhältnis ihrer
-bisherigen Miteigentumsanteile zugewiesen.301
+bisherigen Miteigentumsanteile zugewiesen.302
 2 Ein Vorkaufsrecht gegenüber jedem Erwerber haben auch der Eigen-
 
 tümer eines Grundstückes, das mit einem selbständigen und dauernden
 Baurecht belastet ist, an diesem Recht und der Inhaber dieses Rechts
 am belasteten Grundstück, soweit dieses durch die Ausübung seines
 Rechtes in Anspruch genommen wird.
-3...302
+3...303
 
-Art. 682a303
+Art. 682a304
 5. Vorkaufsrecht
 an landwirtschaftlichen Gewerben und
 Grundstücken
 
-Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991304 über das
+Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991305 über das
 bäuerliche Bodenrecht.
-Art. 683305
+Art. 683306
 Art. 684
 
 III. Nachbarrecht 1 Jedermann ist verpflichtet, bei der Ausübung seines Eigentums, wie
@@ -11585,16 +11643,18 @@ sind insbesondere alle schädlichen und nach Lage und
 Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten Einwirkungen durch Rauch oder Russ, lästige Dünste, Lärm
 oder Erschütterung.
 
-299
 300
-
 301
 
 302
 
 303
+
 304
 305
+306
+
+172
 
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
@@ -11610,11 +11670,9 @@ SR 211.412.11
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf)
 (AS 1993 1404; BBl 1988 III 953).
 
-171
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 685
 2. Graben
@@ -11674,11 +11732,11 @@ Quellen, die nicht gefasst sind.
 3 Das für das untere Grundstück nötige Abwasser darf diesem nur
 
 insoweit entzogen werden, als es für das obere Grundstück unentbehrlich ist.
-172
-
-Zivilgesetzbuch
+173
 
 210
+
+Schweizerisches
 
 Art. 690
 5. Entwässerungen
@@ -11741,17 +11799,17 @@ Art. 694
 7. Wegrechte
 a. Notweg
 
+174
+
 1 Hat
 
 ein Grundeigentümer keinen genügenden Weg von seinem
 Grundstück auf eine öffentliche Strasse, so kann er beanspruchen, dass
 ihm die Nachbarn gegen volle Entschädigung einen Notweg einräumen.
 
-173
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Der Anspruch richtet sich in erster Linie gegen den Nachbarn, dem
 
@@ -11790,7 +11848,7 @@ Art. 697
 
 tümer, unter Vorbehalt der Bestimmungen über das Miteigentum an
 Grenzvorrichtungen.
-2 In bezug auf die Pflicht und die Art der Einfriedigung bleibt das
+2 In Bezug auf die Pflicht und die Art der Einfriedigung bleibt das
 
 kantonale Recht vorbehalten.
 Art. 698
@@ -11813,11 +11871,11 @@ gestattet, soweit nicht im Interesse der Kulturen seitens der zuständigen Behö
 
 Fischerei kann das kantonale Recht nähere Vorschriften aufstellen.
 
-174
-
-Zivilgesetzbuch
+175
 
 210
+
+Schweizerisches
 
 Art. 700
 2. Wegschaffung
@@ -11859,7 +11917,7 @@ Beschränkungen des Grundeigentums zum allgemeinen Wohl aufzustellen, wie nament
 von Grenzmarken und Vermessungszeichen, die Bodenverbesserungen, die Zerstückelung der Güter, die Zusammenlegung von ländlichen
 Fluren und von Baugebiet, die Erhaltung von Altertümern und Naturdenkmälern, die Sicherung der Landschaften und Aussichtspunkte vor
 Verunstaltung und den Schutz von Heilquellen.
-Art. 703306
+Art. 703307
 
 2. Bodenverbesserungen
 
@@ -11875,20 +11933,20 @@ Beitritt ist im Grundbuch anzumerken.
 Kantone ordnen das Verfahren. Sie haben insbesondere für
 Güterzusammenlegungen eine einlässliche Ordnung zu treffen.
 
-306
+307
+
+176
 
 Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954
 [AS 1953 1073].
 
-175
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
 3 Die kantonale Gesetzgebung kann die Durchführung solcher Boden-
 
-verbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.307
+verbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.308
 Art. 704
 C. Rechte
 an Quellen
@@ -11946,16 +12004,16 @@ verlangt werden.
 
 den, wo besondere Umstände sie rechtfertigen.
 
-307
-
-176
+308
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-Zivilgesetzbuch
+177
 
 210
+
+Schweizerisches
 
 Art. 708
 IV. Quellengemeinschaft
@@ -12011,11 +12069,11 @@ so kann vom Eigentümer verlangt werden, dass er sie gegen volle Entschädigung 
 Entschädigung kann in der Zuleitung von Wasser aus der
 neuen Anlage bestehen.
 
-177
+178
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 712
 2. Des Bodens
@@ -12024,7 +12082,7 @@ Eigentümer von Trinkwasserversorgungen können auf dem Wege der
 Enteignung die Abtretung des umliegenden Bodens verlangen, soweit
 es zum Schutz ihrer Quellen gegen Verunreinigung notwendig ist.
 
-Dritter Abschnitt:308 Das Stockwerkeigentum
+Dritter Abschnitt:309 Das Stockwerkeigentum
 Art. 712a
 A. Inhalt und
 Gegenstand
@@ -12072,16 +12130,16 @@ die Anlagen und Einrichtungen, die auch den andern Stockwerkeigentümern für di
 
 3 Andere Bestandteile des Gebäudes können im Begründungsakt und
 
-in gleicher Form auch durch nachherige Vereinbarung der Stockwerk308
-
-178
+in gleicher Form auch durch nachherige Vereinbarung der Stockwerk309
 
 Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964
 993 1005; BBl 1962 II 1461).
 
+179
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 eigentümer als gemeinschaftlich erklärt werden; ist dies nicht geschehen, so gilt die Vermutung, dass sie zu Sonderrecht ausgeschieden
 sind.
@@ -12148,11 +12206,11 @@ Wertes der Liegenschaft oder des Baurechts anzugeben.
 telbar Beteiligten und der Genehmigung der Versammlung der Stockwerkeigentümer; doch hat jeder Stockwerkeigentümer Anspruch auf
 Berichtigung, wenn seine Quote aus Irrtum unrichtig festgesetzt wurde
 
-179
+180
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 oder infolge von baulichen Veränderungen des Gebäudes oder seiner
 Umgebung unrichtig geworden ist.
@@ -12211,15 +12269,14 @@ lichen Eigentums und an die Kosten der gemeinschaftlichen Verwaltung Beiträge n
 
 1.
 
-180
-
 die Auslagen für den laufenden Unterhalt, für Reparaturen und
 Erneuerungen der gemeinschaftlichen Teile des Grundstückes
 und Gebäudes sowie der gemeinschaftlichen Anlagen und Einrichtungen;
+181
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2.
 
@@ -12252,7 +12309,7 @@ Beitragsforderungen Anspruch gegenüber jedem jeweiligen Stockwerkeigentümer au
 bestellt ist, von jedem dazu durch Mehrheitsbeschluss oder durch das
 Gericht ermächtigten Stockwerkeigentümer und vom Gläubiger, für
 den die Beitragsforderung gepfändet ist, verlangt werden.
-3 Im übrigen sind die Bestimmungen über die Errichtung des Bau-
+3 Im Übrigen sind die Bestimmungen über die Errichtung des Bau-
 
 handwerkerpfandrechts sinngemäss anwendbar.
 Art. 712k
@@ -12274,18 +12331,18 @@ wie den Erneuerungsfonds.
 2 Die
 
 Gemeinschaft der Stockwerkeigentümer kann unter ihrem
-Namen klagen und betreiben sowie beklagt und betrieben werden.309
+Namen klagen und betreiben sowie beklagt und betrieben werden.310
 
-309
+310
+
+182
 
 Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
 
-181
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 712m
 D. Organisation
@@ -12361,11 +12418,11 @@ haben nur eine Stimme, die sie durch einen Vertreter abgeben.
 werkes über die Ausübung des Stimmrechtes zu verständigen, ansonst
 der Nutzniesser in allen Fragen der Verwaltung mit Ausnahme der
 
-182
-
-Zivilgesetzbuch
+183
 
 210
+
+Schweizerisches
 
 bloss nützlichen oder der Verschönerung und Bequemlichkeit dienenden baulichen Massnahmen als stimmberechtigt gilt.
 Art. 712p
@@ -12420,17 +12477,17 @@ Beschlüsse über
 die Verwaltung
 und Benutzung
 
+184
+
 1 Der
 
 Verwalter vollzieht alle Handlungen der gemeinschaftlichen
 Verwaltung gemäss den Vorschriften des Gesetzes und des Reglementes sowie gemäss den Beschlüssen der Versammlung der Stockwerkeigentümer und trifft von sich aus alle dringlichen Massnahmen
 zur Abwehr oder Beseitigung von Schädigungen.
 
-183
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Er verteilt die gemeinschaftlichen Kosten und Lasten auf die einzel-
 
@@ -12483,11 +12540,11 @@ Besitzes auf den Erwerber.
 
 gen erhält, wird, auch wenn der Veräusserer zur Eigentumsübertragung nicht befugt ist, deren Eigentümer, sobald er nach den Besitzesregeln im Besitze der Sache geschützt ist.
 
-184
-
-Zivilgesetzbuch
+185
 
 210
+
+Schweizerisches
 
 Art. 715
 2. Eigentumsvorbehalt
@@ -12543,18 +12600,18 @@ der Wildheit geraten und nicht mehr zu ihrem Herrn zurückkehren.
 werden dadurch, dass sie auf fremden Boden
 gelangen, nicht herrenlos.
 
-185
+186
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 720
 III. Fund
 1. Bekanntmachung,
 Nachfrage
 a. Im
-Allgemeinen310
+Allgemeinen311
 
 1 Wer
 
@@ -12570,7 +12627,7 @@ Sache offenbar 10 Franken übersteigt.
 
 lichen Gebrauch oder Verkehr dienenden Anstalt findet, hat sie dem
 Hausherrn, Mieter oder den mit der Aufsicht betrauten Personen abzuliefern.
-Art. 720a311
+Art. 720a312
 b. Bei Tieren
 
 1 Wer ein verlorenes Tier findet, hat unter Vorbehalt von Artikel 720
@@ -12596,31 +12653,31 @@ Herausgabe
 
 1 Wer seinen Pflichten als Finder nachkommt, erwirbt, wenn während
 
-fünf Jahren von der Bekanntmachung oder Anzeige an der Eigentümer
+fünf Jahren von der Bekanntmachung oder Anzeige an den Eigentümer
 nicht festgestellt werden kann, die Sache zu Eigentum.
-1bis Bei Tieren, die im häuslichen Bereich und nicht zu Vermögensoder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.312
+1bis Bei Tieren, die im häuslichen Bereich und nicht zu Vermögensoder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.313
 
-310
+311
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-311 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
+312 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004
 in Kraft gesetzt.
-312 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
+313 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-186
-
-Zivilgesetzbuch
+187
 
 210
+
+Schweizerisches
 
 1ter Vertraut der Finder das Tier einem Tierheim mit dem Willen an,
 
 den Besitz daran endgültig aufzugeben, so kann das Tierheim nach
 Ablauf von zwei Monaten, seitdem ihm das Tier anvertraut wurde, frei
-über das Tier verfügen.313
+über das Tier verfügen.314
 2 Wird
 
 die Sache zurückgegeben, so hat der Finder Anspruch auf
@@ -12665,7 +12722,9 @@ Gegenstände nicht übersteigen soll.
 Art. 725
 IV. Zuführung
 
-313
+314
+
+188
 
 1 Werden
 
@@ -12677,11 +12736,9 @@ und Pflichten eines Finders.
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-187
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Fliegt
 
@@ -12727,21 +12784,21 @@ jemand eine fremde bewegliche Sache ununterbrochen und
 unangefochten während fünf Jahren in gutem Glauben als Eigentum in
 seinem Besitze, so wird er durch Ersitzung Eigentümer.
 
-1bis Bei Tieren, die im häuslichen Bereich und nicht zu Vermögensoder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.314
+1bis Bei Tieren, die im häuslichen Bereich und nicht zu Vermögensoder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.315
 2 Unfreiwilliger Verlust des Besitzes unterbricht die Ersitzung nicht,
 wenn der Besitzer binnen Jahresfrist oder mittels einer während dieser
 Frist erhobenen Klage die Sache wieder erlangt.
 
-314
-
-188
+315
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-Zivilgesetzbuch
+189
 
 210
+
+Schweizerisches
 
 3 Für die Berechnung der Fristen, die Unterbrechung und den Still-
 
@@ -12795,14 +12852,14 @@ Art. 733
 zu eigenen
 Lasten
 
+190
+
 Der Eigentümer ist befugt, auf seinem Grundstück zugunsten eines
 andern ihm gehörigen Grundstückes eine Dienstbarkeit zu errichten.
 
-189
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 734
 II. Untergang
@@ -12811,12 +12868,12 @@ II. Untergang
 Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages
 sowie mit dem vollständigen Untergang des belasteten oder des
 berechtigten Grundstückes.
-Art. 735
 
 2. Vereinigung
 
 1 Wird der Berechtigte Eigentümer des belasteten Grundstückes, so
 
+Art. 735
 kann er die Dienstbarkeit löschen lassen.
 2 Solange die Löschung nicht erfolgt ist, bleibt die Dienstbarkeit als
 
@@ -12861,14 +12918,14 @@ ihrem Erwerbsgrund oder aus der Art ergeben, wie sie während längerer Zeit una
 Art. 739
 3. Bei verändertem Bedürfnis
 
-190
-
 Ändern sich die Bedürfnisse des berechtigten Grundstückes, so darf
 dem Verpflichteten eine Mehrbelastung nicht zugemutet werden.
 
-Zivilgesetzbuch
+191
 
 210
+
+Schweizerisches
 
 Art. 740
 4. Nach
@@ -12880,13 +12937,13 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg,
 Zelgweg, Winterweg, Holzweg, ferner der Weiderechte, Holzungsrechte, Tränkerechte, Wässerungsrechte u. dgl. wird, soweit sie für den
 einzelnen Fall nicht geordnet sind, durch das kantonale Recht und den
 Ortsgebrauch bestimmt.
+Art. 741
 
 II. Last des
 Unterhaltes
 
 1 Gehört zur Ausübung der Dienstbarkeit eine Vorrichtung, so hat sie
 
-Art. 741
 der Berechtigte zu unterhalten.
 2 Dient die Vorrichtung auch den Interessen des Belasteten, so tragen
 
@@ -12905,7 +12962,7 @@ verlangen.
 2 Hiezu ist er auch dann befugt, wenn die Dienstbarkeit im Grundbuch
 
 auf eine bestimmte Stelle gelegt worden ist.
-3 Auf die Verlegung von Leitungen werden im übrigen die nachbar-
+3 Auf die Verlegung von Leitungen werden im Übrigen die nachbar-
 
 rechtlichen Vorschriften angewendet.
 Art. 743
@@ -12918,7 +12975,7 @@ Dienstbarkeit zugunsten aller Teile weiter.
 2 Beschränkt sich die Ausübung der Dienstbarkeit jedoch nach den
 
 Umständen auf einen Teil, so kann der Belastete verlangen, dass sie in
-bezug auf die andern Teile gelöscht werde.
+Bezug auf die andern Teile gelöscht werde.
 3 Der Grundbuchverwalter teilt dem Berechtigten das Begehren mit
 
 und nimmt die Löschung vor, wenn dieser binnen Monatsfrist nicht
@@ -12936,11 +12993,11 @@ nach den Umständen nicht ruhen kann, so ist jeder Eigentümer eines
 nicht belasteten Teiles berechtigt, zu verlangen, dass sie auf seinem
 Grundstücke gelöscht werde.
 
-191
+192
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Der Grundbuchverwalter teilt dem Berechtigen das Begehren mit und
 
@@ -12962,7 +13019,7 @@ vollen Genuss des Gegenstandes.
 
 Ausübung der Nutzniessung an einem Grundstück kann auf
 einen bestimmten Teil eines Gebäudes oder auf einen bestimmten Teil
-des Grundstücks beschränkt werden.315
+des Grundstücks beschränkt werden.316
 
 Art. 746
 II. Entstehung
@@ -12978,7 +13035,7 @@ für die Eintragung gelten, soweit es nicht anders geordnet ist, die
 Bestimmungen über das Eigentum.
 2. ...
 
-Art. 747316
+Art. 747317
 Art. 748
 III. Untergang
 1. Gründe
@@ -12995,17 +13052,17 @@ Anspruch auf Löschung des Eintrages.
 
 des.
 
-315
+316
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4121 4122; BBl 2002 4721).
-316 Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
+317 Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122; BBl 1979 II 1191).
 
-192
-
-Zivilgesetzbuch
+193
 
 210
+
+Schweizerisches
 
 Art. 749
 2. Dauer
@@ -13063,15 +13120,15 @@ Art. 754
 5. Verjährung
 der Ersatzansprüche
 
+194
+
 Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung der Sache sowie die Ansprüche des Nutzniessers auf
 Ersatz von Verwendungen oder auf Wegnahme von Vorrichtungen
 verjähren mit Ablauf eines Jahres seit der Rückleistung der Sache.
 
-193
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 755
 IV. Inhalt
@@ -13136,11 +13193,11 @@ er Sicherheit verlangen, wenn verbrauchbare Sachen oder Wertpapiere
 den Gegenstand der Nutzniessung bilden.
 3 Für die Sicherstellung bei Wertpapieren genügt deren Hinterlegung.
 
-194
-
-Zivilgesetzbuch
+195
 
 210
+
+Schweizerisches
 
 Art. 761
 c. Sicherstellung
@@ -13205,11 +13262,11 @@ ihm der Nutzniesser in dem gleichen Umfange Ersatz zu leisten.
 niesser ihm auf Verlangen die nötigen Geldmittel nicht unentgeltlich
 vorschiesst, Gegenstände der Nutzniessung hiefür verwerten.
 
-195
+196
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 766
 c. Zinspflicht bei
@@ -13219,12 +13276,12 @@ einem Vermögen
 Steht ein Vermögen in Nutzniessung, so hat der Nutzniesser die Kapitalschulden zu verzinsen, kann aber, wo die Umstände es rechtfertigen,
 verlangen, von dieser Zinspflicht dadurch befreit zu werden, dass nach
 Tilgung der Schulden die Nutzniessung auf den verbleibenden Überschuss der Vermögenswerte beschränkt wird.
-Art. 767
 
 d. Versicherung
 
 1 Der
 
+Art. 767
 Nutzniesser hat den Gegenstand zugunsten des Eigentümers
 gegen Feuer und andere Gefahren zu versichern, soweit diese Versicherung nach ortsüblicher Auffassung zu den Pflichten einer sorgfältigen Wirtschaft gerechnet wird.
 
@@ -13274,11 +13331,11 @@ die Nutzung insoweit beanspruchen, als ein ordentlicher Wirtschaftsplan dies rec
 eines Planes verlangen, der ihre Rechte nicht beeinträchtigt.
 3 Erfolgt im Falle von Sturm, Schneeschaden, Brand, Insektenfrass
 
-oder aus andern Gründen eine erhebliche Übernutzung, so soll sie all196
-
-Zivilgesetzbuch
+oder aus andern Gründen eine erhebliche Übernutzung, so soll sie all197
 
 210
+
+Schweizerisches
 
 mählich wieder eingespart oder der Wirtschaftsplan den neuen Verhältnissen angepasst werden, der Erlös der Übernutzung aber wird
 zinstragend angelegt und dient zur Ausgleichung des Ausfalles.
@@ -13322,8 +13379,7 @@ re müssen vom Gläubiger und vom Nutzniesser ausgehen, Kündigungen des Schuldn
 auf Zustimmung zu den Massregeln, die im Falle der Gefährdung der
 Forderung zu einer sorgfältigen Verwaltung gehören.
 Art. 774
-b. Rückzahlungen und
-Neuanlage
+b. Rückzahlungen und Neuanlage
 
 1 Ist der Schuldner nicht ermächtigt, dem Gläubiger oder dem Nutznie-
 
@@ -13335,11 +13391,11 @@ tal, unterliegt der Nutzniessung.
 
 re und zinstragende Neuanlage der Kapitalien.
 
-197
+198
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 775
 c. Recht auf
@@ -13375,7 +13431,7 @@ Art. 777
 II. Ansprüche
 des Wohnungsberechtigten
 
-1 Das Wohnrecht wird im allgemeinen nach den persönlichen Bedürf-
+1 Das Wohnrecht wird im Allgemeinen nach den persönlichen Bedürf-
 
 nissen des Berechtigten bemessen.
 2 Er darf aber, falls das Recht nicht ausdrücklich auf seine Person be-
@@ -13399,10 +13455,8 @@ Art. 779
 C. Baurecht
 I. Gegenstand
 und Aufnahme
-in das Grundbuch317
-317
-
-198
+in das Grundbuch318
+318
 
 1 Ein Grundstück kann mit der Dienstbarkeit belastet werden, dass
 
@@ -13412,9 +13466,11 @@ zu errichten oder beizubehalten.
 Fassung des Randtitels gemäss Ziff. I des BG vom 19. März 1965, in Kraft seit
 1. Juli 1965 (AS 1965 445 450; BBl 1963 I 969).
 
-Zivilgesetzbuch
+199
 
 210
+
+Schweizerisches
 
 2 Dieses Recht ist, wenn es nicht anders vereinbart wird, übertragbar
 
@@ -13422,12 +13478,12 @@ und vererblich.
 3 Ist das Baurecht selbständig und dauernd, so kann es als Grundstück
 
 in das Grundbuch aufgenommen werden.
-Art. 779a318
+Art. 779a319
 II. Vertrag
 
 Der Vertrag über die Begründung eines selbständigen und dauernden
 Baurechtes bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.
-Art. 779b319
+Art. 779b320
 
 III. Inhalt
 und Umfang
@@ -13437,7 +13493,7 @@ Baurechtes, wie namentlich über Lage, Gestalt, Ausdehnung und
 Zweck der Bauten sowie über die Benutzung nicht überbauter Flächen,
 die mit seiner Ausübung in Anspruch genommen werden, sind für
 jeden Erwerber des Baurechtes und des belasteten Grundstückes verbindlich.
-Art. 779c320
+Art. 779c321
 
 IV. Folgen
 des Ablaufs
@@ -13446,7 +13502,7 @@ der Dauer
 
 Geht das Baurecht unter, so fallen die bestehenden Bauwerke dem
 Grundeigentümer heim, indem sie zu Bestandteilen seines Grundstückes werden.
-Art. 779d 321
+Art. 779d 322
 
 2. Entschädigung 1 Der Grundeigentümer hat dem bisherigen Bauberechtigten für die
 
@@ -13461,31 +13517,31 @@ Grundpfandrecht mit demselben Rang zur Sicherung der Entschädigungsforderung ei
 3 Die Eintragung muss spätestens drei Monate nach dem Untergang
 
 des Baurechtes erfolgen.
-318
+319
 
 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
-(AS 1965 445 450; BBl 1963 I 969).
-319 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
 320 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
 321 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
+322 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
+(AS 1965 445 450; BBl 1963 I 969).
 
-199
+200
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 779e322
+Art. 779e323
 3. Vereinbarungen
 
 Über die Höhe der Entschädigung und das Verfahren zu ihrer Festsetzung sowie über die Aufhebung der Entschädigungspflicht und über
 die Wiederherstellung des ursprünglichen Zustandes der Liegenschaft
 können Vereinbarungen in der Form, die für die Begründung des Baurechtes vorgeschrieben ist, getroffen und im Grundbuch vorgemerkt
 werden.
-Art. 779f323
+Art. 779f324
 
 V. Vorzeitiger
 Heimfall
@@ -13494,7 +13550,7 @@ Heimfall
 Wenn der Bauberechtigte in grober Weise sein dingliches Recht überschreitet oder vertragliche Verpflichtungen verletzt, so kann der
 Grundeigentümer den vorzeitigen Heimfall herbeiführen, indem er die
 Übertragung des Baurechts mit allen Rechten und Lasten auf sich selber verlangt.
-Art. 779g324
+Art. 779g325
 
 2. Ausübung
 des Heimfallsrechtes
@@ -13507,7 +13563,7 @@ als Herabsetzungsgrund berücksichtigt werden kann.
 2 Die Übertragung des Baurechtes auf den Grundeigentümer erfolgt
 
 erst, wenn die Entschädigung bezahlt oder sichergestellt ist.
-Art. 779h325
+Art. 779h326
 3. Andere
 Anwendungsfälle
 
@@ -13515,20 +13571,18 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt
 jedes Recht, das sich der Grundeigentümer zur vorzeitigen Aufhebung
 oder Rückübertragung des Baurechtes wegen Pflichtverletzung des
 Bauberechtigten vorbehalten hat.
-Art. 779i326
+Art. 779i327
 
 VI. Haftung
 für den Baurechtszins
 1. Anspruch
 auf Errichtung
 eines Pfandrechts
-322
 323
 324
 325
 326
-
-200
+327
 
 1 Zur Sicherung des Baurechtszinses hat der Grundeigentümer gegen-
 
@@ -13547,24 +13601,26 @@ Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
 
-Zivilgesetzbuch
+201
 
 210
+
+Schweizerisches
 
 2 Ist die Gegenleistung nicht in gleichmässigen Jahresleistungen fest-
 
 gesetzt, so besteht der Anspruch auf das gesetzliche Pfandrecht für den
 Betrag, der bei gleichmässiger Verteilung auf drei Jahre entfällt.
-Art. 779k327
+Art. 779k328
 2. Eintragung
 
 1 Das Pfandrecht kann jederzeit eingetragen werden, solange das Bau-
 
 recht besteht, und ist von der Löschung im Zwangsverwertungsverfahren ausgenommen.
-2 Im übrigen sind die Bestimmungen über die Errichtung des Bau-
+2 Im Übrigen sind die Bestimmungen über die Errichtung des Bau-
 
 handwerkerpfandrechtes sinngemäss anwendbar.
-Art. 779l 328
+Art. 779l 329
 VII. Höchstdauer 1 Das Baurecht kann als selbständiges Recht auf höchstens 100 Jahre
 
 begründet werden.
@@ -13598,22 +13654,22 @@ wie für die Abhaltung von Schiessübungen oder für Weg und Steg.
 es bestimmt sich ihr Inhalt nach den gewöhnlichen Bedürfnissen der
 Berechtigten.
 
-327
+328
 
 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
-328 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
+329 Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965
 (AS 1965 445 450; BBl 1963 I 969).
 
-201
+202
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
+3 Im Übrigen stehen sie unter den Bestimmungen über die Grund-
 
-3 Im
-
-übrigen stehen sie unter den Bestimmungen über die Grunddienstbarkeiten.
+dienstbarkeiten.
 
 Dritter Abschnitt: Die Grundlasten
 Art. 782
@@ -13664,14 +13720,14 @@ last, so entsteht diese erst mit der Eintragung in das Grundbuch.
 Art. 785
 3. Bei Sicherungszwecken
 
-202
-
 Wird eine Grundlast zum Zwecke der Sicherung einer Geldforderung
 begründet, so steht sie unter den Bestimmungen über die Gült.
 
+203
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 786
 II. Untergang
@@ -13742,11 +13798,11 @@ Art. 790
 
 an, da sie zur persönlichen Schuld des Pflichtigen wird.
 
-203
+204
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 791
 C. Inhalt
@@ -13809,16 +13865,16 @@ Art. 796
 III. Grundstück
 1. Verpfändbarkeit
 
-204
-
 1 Das
 
 Grundpfand wird nur auf Grundstücke errichtet, die in das
 Grundbuch aufgenommen sind.
 
-Zivilgesetzbuch
+205
 
 210
+
+Schweizerisches
 
 2 Die Kantone sind befugt, die Verpfändung von öffentlichem Grund
 
@@ -13850,12 +13906,12 @@ Teilbetrag zu belasten.
 3 Diese Belastung erfolgt, wenn es nicht anders vereinbart ist, nach
 
 dem Wertverhältnis der Grundstücke.
-Art. 798a329
+Art. 798a330
 3. Landwirtschaftliche
 Grundstücke
 
 Für die Verpfändung von landwirtschaftlichen Grundstücken gilt
-zudem das Bundesgesetz vom 4. Oktober 1991330 über das bäuerliche
+zudem das Bundesgesetz vom 4. Oktober 1991331 über das bäuerliche
 Bodenrecht.
 
 B. Errichtung
@@ -13882,17 +13938,17 @@ nen Anteil verpfänden.
 2 Steht ein Grundstück in Gesamteigentum, so kann es nur insgesamt
 
 und im Namen aller Eigentümer verpfändet werden.
-329
+330
 
 Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht,
 in Kraft seit 1. Jan. 1994 (SR 211.412.11).
-330 SR 211.412.11
+331 SR 211.412.11
 
-205
+206
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 801
 II. Untergang
@@ -13904,8 +13960,7 @@ mit dem vollständigen Untergang des Grundstückes.
 
 recht des Bundes und der Kantone.
 Art. 802
-III. Grundpfänder bei
-Güterzusammenlegung
+III. Grundpfänder bei Güterzusammenlegung
 1. Verlegung
 der Pfandrechte
 
@@ -13955,21 +14010,21 @@ kann.
 
 3 Vorbehalten bleiben die Rechte Dritter an der Zugehör.
 
-206
-
-Zivilgesetzbuch
+207
 
 210
+
+Schweizerisches
 
 Art. 806
 II. Miet- und
 Pachtzinse
 
-1 Ist das verpfändete Grundstück vermietet oder verpachtet, so estreckt
+1 Ist
 
-sich die Pfandhaft auch auf die Miet- oder Pachtzinsforderungen, die
-seit Anhebung der Betreibung auf Verwertung des Grundpfandes oder
-seit der Eröffnung des Konkurses über den Schuldner bis zur Verwertung auflaufen.
+das verpfändete Grundstück vermietet oder verpachtet, so erstreckt sich die Pfandhaft auch auf die Miet- oder Pachtzinsforderungen, die seit Anhebung der Betreibung auf Verwertung des Grundpfandes oder seit der Eröffnung des Konkurses über den Schuldner bis
+zur Verwertung auflaufen.
+
 2 Den
 
 Zinsschuldnern gegenüber ist diese Pfandhaft erst wirksam,
@@ -14019,11 +14074,11 @@ verlangen.
 
 nicht entsprochen, so kann der Gläubiger eine zu seiner Sicherung ausreichende Abzahlung der Schuld beanspruchen.
 
-207
+208
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 810
 2. Unverschuldete Wertverminderung
@@ -14081,16 +14136,16 @@ Art. 814
 2. Pfandstellen
 untereinander
 
-208
-
 1 Sind Grundpfandrechte verschiedenen Ranges auf ein Grundstück
 
 errichtet, so hat bei Löschung eines Grundpfandes der nachfolgende
 Grundpfandgläubiger keinen Anspruch darauf, in die Lücke nachzurücken.
 
+209
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2 An Stelle des getilgten vorgehenden Grundpfandes darf ein anderes
 
@@ -14160,11 +14215,11 @@ Zinstage laufenden Zins.
 
 ursprünglich vereinbarte Zins darf nicht zum Nachteil nachgehender Grundpfandgläubiger über fünf vom Hundert erhöht werden.
 
-209
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
+
+210
 
 Art. 819
 4. Sicherung
@@ -14173,7 +14228,6 @@ Auslagen
 
 Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht, insbesondere die vom Eigentümer geschuldeten Versicherungsprämien bezahlt, so kann er hiefür ohne Eintragung in das
 Grundbuch die gleiche Sicherung beanspruchen wie für seine Pfandforderung.
-Art. 820
 
 VIII. Pfandrecht
 bei Bodenverbesserungen
@@ -14181,6 +14235,7 @@ bei Bodenverbesserungen
 
 1 Wird ein ländliches Grundstück durch eine Bodenverbesserung, die
 
+Art. 820
 unter Mitwirkung öffentlicher Behörden zur Durchführung gelangt, im
 Werte erhöht, so kann der Eigentümer für seinen Kostenanteil zur
 Sicherung seines Gläubigers ein Pfandrecht in das Grundbuch eintragen lassen, das allen andern eingetragenen Belastungen vorgeht.
@@ -14214,7 +14269,7 @@ Grundstückes ausbezahlt werden.
 2 Gegen angemessene Sicherstellung ist sie jedoch dem Eigentümer
 
 zum Zwecke der Wiederherstellung des Unterpfandes herauszugeben.
-3 Im übrigen bleiben die Vorschriften der Kantone über die Feuerver-
+3 Im Übrigen bleiben die Vorschriften der Kantone über die Feuerver-
 
 sicherung vorbehalten.
 Art. 823
@@ -14230,11 +14285,11 @@ Vormundschaftsbehörde ein Beistand ernannt werden.
 2 Zuständig ist die Vormundschaftsbehörde des Ortes, wo das Unter-
 
 pfand liegt.
-210
-
-Zivilgesetzbuch
+211
 
 210
+
+Schweizerisches
 
 Zweiter Abschnitt: Die Grundpfandverschreibung
 Art. 824
@@ -14294,18 +14349,18 @@ Art. 828
 3. Einseitige
 Ablösung
 nicht persönlich für die darauf lastenden Schulden haftbar ist, ermächa. Voraussetzung
-und Geltendtigen, solange keine Betreibung erfolgt ist, die Grundpfandrechte,
-machung
+und Geltendma- tigen, solange keine Betreibung erfolgt ist, die Grundpfandrechte,
+chung
 
 wenn sie den Wert des Grundstückes übersteigen, abzulösen, indem er
 den Gläubigern den Erwerbspreis oder bei unentgeltlichem Erwerbe
 den Betrag herausbezahlt, auf den er das Grundstück wertet.
 
-211
+212
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Er hat die beabsichtigte Ablösung den Gläubigern schriftlich mit
 
@@ -14366,11 +14421,11 @@ Art. 833
 oder eines von mehreren verpfändeten Grundstücken desselben Eigentümers veräussert, oder das Unterpfand zerstückelt, so ist die Pfandhaft
 mangels anderer Abrede derart zu verteilen, dass jeder der Teile nach
 seinem Werte verhältnismässig belastet wird.
-212
+213
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 2 Will ein Gläubiger diese Verteilung nicht annehmen, so kann er bin-
 
@@ -14437,11 +14492,11 @@ Unternehmer zum Schuldner haben.
 
 zum voraus Verzicht leisten.
 
-213
+214
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 838
 2. Verkäufer,
@@ -14451,7 +14506,6 @@ Gemeinder
 Die Eintragung des Pfandrechtes des Verkäufers, der Miterben oder
 Gemeinder muss spätestens drei Monate nach der Übertragung des
 Eigentums erfolgen.
-Art. 839
 
 3. Handwerker
 und Unternehmer
@@ -14459,6 +14513,7 @@ a. Eintragung
 
 1 Das Pfandrecht der Handwerker und Unternehmer kann von dem
 
+Art. 839
 Zeitpunkte an, da sie sich zur Arbeitsleistung verpflichtet haben, in das
 Grundbuch eingetragen werden.
 2 Die Eintragung hat bis spätestens drei Monate nach der Vollendung
@@ -14500,14 +14555,13 @@ A. Schuldbrief
 I. Zweck
 und Gestalt
 
-214
-
 Durch den Schuldbrief wird eine persönliche Forderung begründet, die
 grundpfändlich sichergestellt ist.
-
-Zivilgesetzbuch
+215
 
 210
+
+Schweizerisches
 
 Art. 843
 II. Schätzung
@@ -14562,10 +14616,12 @@ Baugebiet errichtet werden.
 3 Die Forderung besteht ohne jede persönliche Haftbarkeit des Schuld-
 
 ners, und ein Schuldgrund wird nicht angeführt.
-Art. 848331
+Art. 848332
 II. Belastungsgrenze
 
-331
+332
+
+216
 
 1 Eine Gült kann auf einem landwirtschaftlichen Grundstück bis zum
 
@@ -14573,11 +14629,9 @@ Ertragswert errichtet werden.
 
 Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Oktober 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.11).
 
-215
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Auf einem nichtlandwirtschaftlichen Grundstück kann eine Gült bis
 
@@ -14605,7 +14659,7 @@ Kündigung auf ein Jahr die Ablösung der Gült auch dann zu verlangen, wenn der
 2 Der Gültgläubiger kann die Gültforderung ausser in den vom Gesetz
 
 bestimmten Fällen nur je auf Ende einer Periode von 15 Jahren mit
-vorausgehender jährlicher Kündigungsfrist ablösen.332
+vorausgehender jährlicher Kündigungsfrist ablösen.333
 Art. 851
 V. Schuldpflicht
 und Eigentum
@@ -14633,15 +14687,15 @@ angeordnet ist.
 
 dem die Verlegung rechtskräftig geworden ist, auf ein Jahr zu kündigen.
 
-332
-
-216
+333
 
 Fassung gemäss Art. 93 des BG vom 12. Dez. 1940 über die Entschuldung landwirtschaftlicher Heimwesen, in Kraft seit 1. Jan. 1947 [BS 9 80].
 
-Zivilgesetzbuch
+217
 
 210
+
+Schweizerisches
 
 Art. 853
 VII. Kantonale
@@ -14695,7 +14749,7 @@ des Pfandtitels
 stellt.
 2 Sie bedürfen zu ihrer Gültigkeit der Unterschrift des Grundbuchver-
 
-walters.333
+walters.334
 3 Sie dürfen dem Gläubiger oder seinem Beauftragten nur mit aus-
 
 drücklicher Einwilligung des Schuldners und des Eigentümers des
@@ -14704,7 +14758,9 @@ Art. 858
 c. Form des
 Pfandtitels
 
-333
+334
+
+218
 
 Die Formen des Schuldbriefes und der Gült werden durch Verordnung
 des Bundesrates festgestellt.
@@ -14712,11 +14768,9 @@ des Bundesrates festgestellt.
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-217
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 859
 4. Bezeichnung
@@ -14744,7 +14798,7 @@ wahren hat.
 
 2 Der
 
-Name des Bevollmächtigen ist im Grundbuch und auf den
+Name des Bevollmächtigten ist im Grundbuch und auf den
 Pfandtiteln anzumerken.
 
 3 Fällt die Vollmacht dahin, so trifft das Gericht, wenn die Beteiligten
@@ -14778,11 +14832,11 @@ Titel auf den Inhaber lautet.
 
 in allen Fällen wirksam nur an denjenigen leisten, der sich ihm gegenüber im Zeitpunkt der Zahlung als Gläubiger ausweist.
 
-218
-
-Zivilgesetzbuch
+219
 
 210
+
+Schweizerisches
 
 Art. 863
 II. Untergang
@@ -14853,11 +14907,11 @@ Art. 869
 
 in allen Fällen der Übergabe des Pfandtitels an den Erwerber.
 
-219
+220
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Lautet der Titel auf einen bestimmten Namen, so bedarf es ausser-
 
@@ -14919,11 +14973,11 @@ so hat der Schuldner das Recht, sie im Grundbuch eintragen zu lassen.
 2 Der Grundbuchverwalter hat diese Änderung auf dem Titel anzumer-
 
 ken.
-220
+221
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3 Ohne diese Eintragung kann jeder gutgläubige Erwerber des Titels
 
@@ -14984,11 +15038,11 @@ Betrag beigefügt werden, der zur allmählichen Tilgung der Serie verwendet wird
 
 entsprechen.
 
-221
+222
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 879
 IV. Eintragung
@@ -15038,14 +15092,14 @@ Art. 883
 c. Verwendung
 der Rückzahlungen
 
-222
-
 Rückzahlungen sind in allen Fällen bei der nächsten Auslosung zur
 Tilgung von Pfandtiteln zu verwenden.
 
-Zivilgesetzbuch
+223
 
 210
+
+Schweizerisches
 
 Dreiundzwanzigster Titel: Das Fahrnispfand
 Erster Abschnitt: Faustpfand und Retentionsrecht
@@ -15073,12 +15127,12 @@ Art. 885
 schaften, die von der zuständigen Behörde ihres Wohnsitzkantons
 ermächtigt sind, solche Geschäfte abzuschliessen, kann ein Pfandrecht
 an Vieh ohne Übertragung des Besitzes bestellt werden durch Eintragung in ein Verschreibungsprotokoll und Anzeige an das Betreibungsamt.
-2 Der Bundesrat regelt die Führung des Protokolls.334
+2 Der Bundesrat regelt die Führung des Protokolls.335
 3 Für die Eintragungen im Protokoll und die damit verbundenen Ver-
 
 richtungen können die Kantone Gebühren erheben; sie bezeichnen die
 Kreise, in denen die Protokolle geführt werden, und die Beamten, die
-mit deren Führung betraut sind.335
+mit deren Führung betraut sind.336
 Art. 886
 3. Nachverpfändung
 
@@ -15091,20 +15145,20 @@ Art. 887
 durch den
 Pfandgläubiger
 
-Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter verpfänden.
+335
 
-334
+Der Gläubiger kann die Pfandsache nur mit Zustimmung des Verpfänders weiter verpfänden.
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-335 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
+336 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-223
+224
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 888
 II. Untergang
@@ -15165,15 +15219,15 @@ Art. 893
 3. Rang der
 Pfandrechte
 
-224
-
 1 Haften mehrere Pfandrechte auf der gleichen Sache, so werden die
 
 Gläubiger nach ihrem Range befriedigt.
 
-Zivilgesetzbuch
+225
 
 210
+
+Schweizerisches
 
 2 Der
 
@@ -15237,11 +15291,11 @@ IV. Wirkung
 Gläubiger, wenn er nicht hinreichend sichergestellt wird, die zurückbehaltene Sache nach vorgängiger Benachrichtigung des Schuldners
 wie ein Faustpfand verwerten.
 
-225
+226
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Zur Verwertung zurückbehaltener Namenpapiere hat in Vertretung
 
@@ -15293,17 +15347,18 @@ Verpfändung der Wertpapiere ein Pfandrecht an der Ware bestellt.
 (Warrant), so genügt zur Pfandbestellung die Verpfändung des Pfandscheines, sobald auf dem Warenpapier selbst die Verpfändung mit
 Forderungsbetrag und Verfalltag eingetragen ist.
 
-226
-
-Zivilgesetzbuch
+227
 
 210
+
+Schweizerisches
 
 Art. 903
 IV. Nachverpfändung
 
 Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfandgläubiger vom Gläubiger der Forderung oder vom nachgehenden Pfandgläubiger von der Nachverpfändung schriftlich
 benachrichtigt wird.
+Art. 904
 
 C. Wirkung
 I. Umfang
@@ -15311,7 +15366,6 @@ der Pfandhaft
 
 1 Beim Pfandrecht an einer verzinslichen Forderung oder an einer For-
 
-Art. 904
 derung mit andern zeitlich wiederkehrenden Nebenleistungen, wie
 Dividenden, gilt, wenn es nicht anders vereinbart ist, nur der laufende
 Anspruch als mitverpfändet, und der Gläubiger hat keinen Anspruch
@@ -15354,11 +15408,11 @@ der Gewerbebefugnis
 gemeinnützige Unternehmungen erteilt werden soll.
 3 Die Kantone können von den Anstalten Gebühren erheben.
 
-227
+228
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 908
 II. Dauer
@@ -15421,15 +15475,15 @@ Art. 913
 2. Rechte
 der Anstalt
 
-228
-
 1 Die Anstalt ist berechtigt, bei jeder Auslösung den Zins für den gan-
 
 zen laufenden Monat zu verlangen.
 
-Zivilgesetzbuch
+229
 
 210
+
+Schweizerisches
 
 2 Hat
 
@@ -15452,10 +15506,10 @@ des Gewerbes
 
 Art. 915
 Vorschriften aufstellen.
-2 ...336
+2 ...337
 
 Vierter Abschnitt: Die Pfandbriefe
-Art. 916–918337
+Art. 916–918338
 
 Dritte Abteilung: Besitz und Grundbuch
 Vierundzwanzigster Titel: Der Besitz
@@ -15480,24 +15534,23 @@ Besitzer.
 
 unselbständigen Besitz.
 
-336
+337
 
 Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-337 Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930
+338 Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930
 (SR 211.423.4).
 
-229
+230
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 921
 III. Vorübergehende Unterbrechung
 
 Eine ihrer Natur nach vorübergehende Verhinderung oder Unterlassung der Ausübung der tatsächlichen Gewalt hebt den Besitz nicht auf.
-Art. 922
 
 B. Übertragung
 I. Unter
@@ -15505,6 +15558,7 @@ Anwesenden
 
 1 Der Besitz wird übertragen durch die Übergabe der Sache selbst oder
 
+Art. 922
 der Mittel, die dem Empfänger die Gewalt über die Sache verschaffen.
 2 Die Übergabe ist vollzogen, sobald sich der Empfänger mit Willen
 
@@ -15559,11 +15613,11 @@ betroffenen und unmittelbar verfolgten Täter wieder abnehmen.
 
 Gewalt zu enthalten.
 
-230
-
-Zivilgesetzbuch
+231
 
 210
+
+Schweizerisches
 
 Art. 927
 2. Klage
@@ -15633,11 +15687,11 @@ Bestand dieses Rechtes vermutet, er kann aber demjenigen gegenüber,
 von dem er die Sache erhalten hat, diese Vermutung nicht geltend
 machen.
 
-231
+232
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 932
 3. Klage gegen
@@ -15656,7 +15710,6 @@ Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu
 einem beschränkten dinglichen Recht übertragen erhält, ist in seinem
 Erwerbe auch dann zu schützen, wenn sie dem Veräusserer ohne jede
 Ermächtigung zur Übertragung anvertraut worden war.
-Art. 934
 
 b. Bei abhanden
 gekommenen
@@ -15664,14 +15717,15 @@ Sachen
 
 1 Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verlo-
 
+Art. 934
 ren geht oder sonst wider seinen Willen abhanden kommt, kann sie
 während fünf Jahren jedem Empfänger abfordern. Vorbehalten bleibt
-Artikel 722.338
+Artikel 722.339
 2 Ist die Sache öffentlich versteigert oder auf dem Markt oder durch
 einen Kaufmann, der mit Waren der gleichen Art handelt, übertragen
 worden, so kann sie dem ersten und jedem spätern gutgläubigen Empfänger nur gegen Vergütung des von ihm bezahlten Preises abgefordert
 werden.
-3 Die Rückleistung erfolgt im übrigen nach den Vorschriften über die
+3 Die Rückleistung erfolgt im Übrigen nach den Vorschriften über die
 
 Ansprüche des gutgläubigen Besitzers.
 Art. 935
@@ -15692,16 +15746,16 @@ erworben hat, kann von dem früheren Besitzer jederzeit auf Herausgabe belangt w
 jedoch auch der frühere Besitzer nicht in gutem Glauben
 erworben, so kann er einem spätern Besitzer die Sache nicht abfordern.
 
-338
-
-232
+339
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit
 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-Zivilgesetzbuch
+233
 
 210
+
+Schweizerisches
 
 Art. 937
 5. Vermutung
@@ -15763,14 +15817,14 @@ soll, haftet er nur für den Schaden, den er verschuldet hat.
 Art. 941
 IV. Ersitzung
 
+234
+
 Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers anrechnen, insofern auch dessen Besitz zur Ersitzung tauglich
 gewesen ist.
 
-233
-
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Fünfundzwanzigster Titel: Das Grundbuch
 Art. 942
@@ -15788,7 +15842,7 @@ a. Gegenstand
 2 Das Grundbuch besteht aus dem Hauptbuch und den das Hauptbuch
 
 ergänzenden Plänen, Liegenschaftsverzeichnissen, Belegen, Liegenschaftsbeschreibungen und dem Tagebuche.
-Art. 943339
+Art. 943340
 1.
 
 die Liegenschaften;
@@ -15819,7 +15873,7 @@ werden sollen oder die Kantone deren Aufnahme vorschreiben.
 2 Verwandelt sich ein aufgenommenes Grundstück in ein solches, das
 
 nicht aufzunehmen ist, so wird es vom Grundbuch ausgeschlossen.
-3 ...340
+3 ...341
 
 Art. 945
 3. Bücher
@@ -15833,18 +15887,18 @@ eigene Nummer.
 gung mehrerer zu beobachten ist, wird durch eine Verordnung des
 Bundesrates festgesetzt.
 
-339
+340
 
 Fassung gemäss Ziff. III des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
-340 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf)
+341 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf)
 (AS 1993 1404; BBl 1988 III 953).
 
-234
+235
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 946
 b. Grundbuchblatt
@@ -15909,13 +15963,13 @@ die Führung von Hilfsregistern vorschreiben.
 
 Rechte an Grundstücken, die dem kantonalen Rechte unterstellt bleiben, besondere Vorschriften aufzustellen, die jedoch zu ihrer Gültigkeit der Genehmigung des Bundes bedürfen.
 
-235
+236
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 949a341
+Art. 949a342
 4bis. Andere
 technische
 Hilfsmittel
@@ -15972,20 +16026,20 @@ die Ernennung und Besoldung der Beamten sowie die Ordnung der
 Aufsicht erfolgt durch die Kantone.
 2 Die kantonalen Vorschriften, ausgenommen jene über die Ernennung
 
-und die Besoldung der Beamten, bedürfen der Genehmigung des Bundes.342
+und die Besoldung der Beamten, bedürfen der Genehmigung des Bundes.343
 
-341
+342
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-342 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
+343 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
 
-236
-
-Zivilgesetzbuch
+237
 
 210
+
+Schweizerisches
 
 Art. 954
 3. Gebühren
@@ -16025,33 +16079,33 @@ sofern nicht gerichtliche Anfechtung vorgesehen ist, von der kantonalen Aufsicht
 
 den wird eine besondere Regelung vorbehalten.
 Art. 957
-3. Disziplinarmassnahmen343
+3. Disziplinarmassnahmen344
 
 Vorsätzliche oder fahrlässige Amtspflichtverletzungen der in der
 Grundbuchverwaltung tätigen Personen werden von der kantonalen
-Aufsichtsbehörde mit Disziplinarmassnahmen geahndet.344
+Aufsichtsbehörde mit Disziplinarmassnahmen geahndet.345
 
 1
 
 2 Die Disziplinarmassnahme besteht in einem Verweis, in Busse bis zu
 
-1000 Franken oder, in schweren Fällen, in Amtsenthebung.345
+1000 Franken oder, in schweren Fällen, in Amtsenthebung.346
 3 Vorbehalten bleibt die strafgerichtliche Verfolgung.
 
-343
+344
 
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-344 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
 345 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
+346 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
 
-237
+238
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 958
 B. Eintragung
@@ -16098,8 +16152,8 @@ gemerkt werden:
 auf Grund einer amtlichen Anordnung zur Sicherung streitiger
 oder vollziehbarer Ansprüche;
 
-2.346 auf Grund einer Pfändung;
-3.347 auf Grund eines Rechtsgeschäftes, für das diese Vormerkung
+2.347 auf Grund einer Pfändung;
+3.348 auf Grund eines Rechtsgeschäftes, für das diese Vormerkung
 im Gesetz vorgesehen ist, wie für die Anwartschaft des Nacherben.
 2 Die Verfügungsbeschränkungen erhalten durch die Vormerkung Wir-
 
@@ -16124,38 +16178,38 @@ des Gerichts mit der Folge, dass das Recht für den Fall seiner späteren
 Feststellung vom Zeitpunkte der Vormerkung an dinglich wirksam
 wird.
 
-346
+347
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-347 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+348 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-238
-
-Zivilgesetzbuch
+239
 
 210
+
+Schweizerisches
 
 3 Über das Begehren entscheidet das Gericht in schnellem Verfahren
 
 und bewilligt, nachdem der Ansprecher seine Berechtigung glaubhaft
 gemacht hat, die Vormerkung, indem es deren Wirkung zeitlich und
 sachlich genau feststellt und nötigenfalls zur gerichtlichen Geltendmachung der Ansprüche eine Frist ansetzt.
-Art. 961a348
+Art. 961a349
 d. Eintragung
 nachgehender
 Rechte
 
 Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden
 Rechts nicht.
-Art. 962
 
 II. Öffentlichrechtliche
 Beschränkungen
 
 1 Die
 
+Art. 962
 Kantone können vorschreiben, dass öffentlich-rechtliche
 Beschränkungen, wie Baulinien u. dgl., im Grundbuch anzumerken
 sind.
@@ -16198,7 +16252,9 @@ Art. 965
 a. Gültiger
 Ausweis
 
-348
+349
+
+240
 
 1 Grundbuchliche Verfügungen, wie Eintragung, Änderung, Löschung
 
@@ -16207,11 +16263,9 @@ dürfen in allen Fällen nur auf Grund eines Ausweises über das Verfügungsrech
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-239
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Der Ausweis über das Verfügungsrecht liegt in dem Nachweise, dass
 der Gesuchsteller die nach Massgabe des Grundbuches verfügungsberechtigte Person ist oder von dieser eine Vollmacht erhalten hat.
@@ -16259,41 +16313,41 @@ Art. 969
 chen Verfügungen, die ohne ihr Wissen erfolgen, Anzeige zu machen;
 insbesondere teilt er den Berechtigten, deren Vorkaufsrecht im Grundbuch vorgemerkt ist oder von Gesetzes wegen besteht und aus dem
 Grundbuch hervorgeht, den Erwerb des Eigentums durch einen Dritten
-mit.349
+mit.350
 2 Die Fristen, die für die Anfechtung solcher Verfügungen aufgestellt
 
 sind, nehmen ihren Anfang mit der Zustellung dieser Anzeige.
 
-349
-
-240
+350
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
+241
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 Art. 970
 C. Öffentlichkeit
 des Grundbuchs
-I. Auskunftserteilung und Einsichtnahme350
+I. Auskunftserteilung und Einsichtnahme351
 
 1 Jedermann
 
 ist berechtigt, darüber Auskunft zu erhalten, wer als
-Eigentümer eines Grundstücks im Grundbuch eingetragen ist.351
+Eigentümer eines Grundstücks im Grundbuch eingetragen ist.352
 
 2 Wer ein Interesse glaubhaft macht, hat Anspruch darauf, dass ihm
 
 Einsicht in das Grundbuch gewährt oder dass ihm daraus ein Auszug
-erstellt wird.352
+erstellt wird.353
 3 Die
 
 Einwendung, dass jemand eine Grundbucheintragung nicht
 gekannt habe, ist ausgeschlossen.
-Art. 970a353
+Art. 970a354
 
 II. Veröffentlichungen
 
@@ -16329,22 +16383,22 @@ namentlich der Gegenleistung, vorsehen und auf die Veröffentlichung
 des Erwerbs kleiner Flächen sowie geringfügiger Anteile oder Wertquoten verzichten. Im Falle einer Erbteilung, eines Erbvorbezugs,
 eines Ehevertrags oder einer güterrechtlichen Auseinandersetzung dürfen nur die Angaben nach Absatz 2 veröffentlicht werden.
 
-350
+351
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-351 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
-in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 352 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-353 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
+353 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
+in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+354 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf),
 in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-241
+242
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 971
 D. Wirkung
@@ -16385,7 +16439,7 @@ sen und daraufhin Eigentum oder andere dingliche Rechte erworben
 hat, ist in diesem Erwerbe zu schützen.
 2 Diese Bestimmung gilt nicht für Grenzen von Grundstücken in den
 
-vom Kanton bezeichneten Gebieten mit Bodenverschiebungen.354
+vom Kanton bezeichneten Gebieten mit Bodenverschiebungen.355
 Art. 974
 3. Gegenüber
 bösgläubigen
@@ -16404,34 +16458,33 @@ einem unverbindlichen Rechtsgeschäft erfolgt ist.
 ist, kann sich unmittelbar gegenüber dem bösgläubigen Dritten auf die
 Mangelhaftigkeit des Eintrages berufen.
 
-354
-
-242
+355
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-Zivilgesetzbuch
+243
 
 210
 
+Schweizerisches
+
 Art. 975
+1 Ist der Eintrag eines dinglichen Rechtes ungerechtfertigt, oder ein
 E. Aufhebung
 und Veränderung
-der Einträge
-I. Bei ungerechtfertigtem Eintrag
-
-1 Ist der Eintrag eines dinglichen Rechtes ungerechtfertigt, oder ein
-
 richtiger Eintrag in ungerechtfertigter Weise gelöscht oder verändert
-worden, so kann jedermann, der dadurch in seinen dinglichen Rechten
+der Einträge
+I. Bei ungerecht- worden, so kann jedermann, der dadurch in seinen dinglichen Rechten
+fertigtem Eintrag
+
 verletzt ist, auf Löschung oder Abänderung des Eintrages klagen.
+
 2 Vorbehalten bleiben die von gutgläubigen Dritten durch Eintragung
 
 erworbenen dinglichen Rechte und die Ansprüche auf Schadenersatz.
-Art. 976355
-II. Bei Untergang des eingetragenen
-Rechts
+Art. 976356
+II. Bei Untergang des eingetragenen Rechts
 
 1 Hat eine Eintragung jede rechtliche Bedeutung verloren, so kann der
 
@@ -16457,21 +16510,21 @@ neuer Eintrag erwirkt werden.
 Berichtigung blosser Schreibfehler erfolgt von Amtes wegen
 nach Massgabe einer hierüber vom Bundesrate zu erlassenden Verordnung.
 
-355
+356
+
+244
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft
 seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
-243
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
 Schlusstitel:
-Anwendungs- und Einführungsbestimmungen356
+Anwendungs- und Einführungsbestimmungen357
 Erster Abschnitt:
-Die Anwendung bisherigen und neuen Rechts357
+Die Anwendung bisherigen und neuen Rechts358
 Art. 1
 A. Allgemeine
 Bestimmungen
@@ -16485,7 +16538,7 @@ Bestimmungen des eidgenössischen oder kantonalen Rechtes beurteilt,
 die zur Zeit des Eintrittes dieser Tatsachen gegolten haben.
 2 Demgemäss unterliegen die vor diesem Zeitpunkte vorgenommenen
 
-Handlungen in bezug auf ihre rechtliche Verbindlichkeit und ihre
+Handlungen in Bezug auf ihre rechtliche Verbindlichkeit und ihre
 rechtlichen Folgen auch in Zukunft den bei ihrer Vornahme geltend
 gewesenen Bestimmungen.
 3 Die nach diesem Zeitpunkte eingetretenen Tatsachen dagegen wer-
@@ -16518,24 +16571,24 @@ Art. 4
 erworbene
 Rechte
 
-356
-
 Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind, durch die aber zur Zeit des Inkrafttretens des neuen
 Rechtes ein rechtlich geschützter Anspruch nicht begründet gewesen
 
+357
+
 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
-357 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+358 Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 
-244
-
-Zivilgesetzbuch
+245
 
 210
 
-ist, stehen nach diesem Zeitpunkt in bezug auf ihre Wirkung unter dem
-neuen Recht.
+Schweizerisches
+
+ist, stehen nach diesem Zeitpunkt in Bezug auf ihre Wirkung unter
+dem neuen Recht.
 Art. 5
 B. Personenrecht
 I. Handlungsfähigkeit
@@ -16566,7 +16619,7 @@ fahren wird unter Anrechnung der abgelaufenen Zeit nach den
 Bestimmungen dieses Gesetzes neu begonnen oder auf Antrag der
 Beteiligten nach dem bisherigen Verfahren und unter Beobachtung der
 bisherigen Fristen zu Ende geführt.
-Art. 6a358
+Art. 6a359
 III. Juristische
 Personen
 
@@ -16586,44 +16639,44 @@ Personen anerkannt.
 sonen, sobald dieses Gesetz in Kraft getreten ist, nach dem neuen
 Recht.
 
-358
+359
+
+246
 
 Ursprünglich Art. 7.
 
-245
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 7359
+Art. 7360
 C. Familienrecht
 I. Eheschliessung
 
 1 Für die Eheschliessung gilt das neue Recht, sobald das Bundesgesetz
 
-vom 26. Juni 1998360 in Kraft getreten ist.
+vom 26. Juni 1998361 in Kraft getreten ist.
 2 Ehen, für die nach dem bisherigen Recht ein Ungültigkeitsgrund
 
 vorliegt, können, sobald das neue Recht in Kraft getreten ist, nur nach
 dessen Bestimmungen für ungültig erklärt werden, wobei jedoch die
 vor diesem Zeitpunkt abgelaufene Zeit bei der Fristbestimmung angerechnet wird.
-Art. 7a361
+Art. 7a362
 Ibis. Scheidung
 1. Grundsatz
 
 1 Für die Scheidung gilt das neue Recht, sobald das Bundesgesetz vom
 
-26. Juni 1998362 in Kraft getreten ist.
+26. Juni 1998363 in Kraft getreten ist.
 2 Scheidungen, die unter dem bisherigen Recht rechtskräftig geworden
 
 sind, bleiben anerkannt; die neuen Bestimmungen über die Vollstreckung finden Anwendung auf Renten oder Abfindungen, die als Unterhaltsersatz oder als Unterhaltsbeitrag festgesetzt worden sind.
 3 Die Abänderung des Scheidungsurteils erfolgt nach den Vorschriften
 
 des früheren Rechts unter Vorbehalt der Bestimmungen über die Kinder und das Verfahren.
-Art. 7b363
-2. Rechtshängige 1 Auf die Scheidungsprozesse, die beim Inkrafttreten des BundesgesetScheidungszes vom 26. Juni 1998364 rechtshängig und die von einer kantonalen
-prozesse
+Art. 7b364
+2. Rechtshängige 1 Auf die Scheidungsprozesse, die beim Inkrafttreten des BundesgesetScheidungsprozes vom 26. Juni 1998365 rechtshängig und die von einer kantonalen
+zesse
 
 Instanz zu beurteilen sind, findet das neue Recht Anwendung.
 
@@ -16640,14 +16693,12 @@ angefochtene Entscheid vor dem Inkrafttreten des Bundesgesetzes
 vom 26. Juni 1998 ergangen ist; dies gilt auch bei einer allfälligen
 Rückweisung an die kantonale Instanz.
 
-359
 360
 361
 362
 363
 364
-
-246
+365
 
 Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
@@ -16659,20 +16710,22 @@ Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
 AS 1999 1118; BBl 1996 I 1
 
-Zivilgesetzbuch
+247
 
 210
 
-Art. 8365
+Schweizerisches
+
+Art. 8366
 Iter. Wirkungen
 
 der Ehe im
-allgemeinen
+Allgemeinen
 1. Grundsatz
 
-Für die Wirkungen der Ehe im allgemeinen gilt das neue Recht, sobald
-das Bundesgesetz vom 5. Oktober 1984 in Kraft getreten ist.
-Art. 8a366
+Für die Wirkungen der Ehe im Allgemeinen gilt das neue Recht,
+sobald das Bundesgesetz vom 5. Oktober 1984 in Kraft getreten ist.
+Art. 8a367
 
 2. Name
 
@@ -16680,7 +16733,7 @@ Die Frau, die sich unter dem bisherigen Recht verheiratet hat, kann
 binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber dem
 Zivilstandsbeamten erklären, sie stelle den Namen, den sie vor der
 Heirat trug, dem Familiennamen voran.
-Art. 8b367
+Art. 8b368
 
 3. Bürgerrecht
 
@@ -16688,36 +16741,38 @@ Die Schweizerin, die sich unter dem bisherigen Recht verheiratet hat,
 kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber
 der zuständigen Behörde ihres ehemaligen Heimatkantons erklären, sie
 nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
-Art. 9368
+Art. 9369
 
 II. Güterrecht
 der vor
 1. Januar 1912
 geschlossenen
-Ehen369
+Ehen370
 
 Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar
 1912 geschlossen worden sind, gelten die an diesem Tag in Kraft
 getretenen Bestimmungen des Zivilgesetzbuches über die Anwendung
 bisherigen und neuen Rechts.
-Art. 9a370
+Art. 9a371
 
 . Güterrecht
 der nach
 1. Januar
-1912371
+1912372
 geschlossenen
 Ehen
 1. Im allgemeinen
 IIbis
 
-365
 366
 367
 368
 369
 370
 371
+372
+
+248
 
 1 Für
 
@@ -16745,13 +16800,11 @@ Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 Siehe die bis zum 31. Dez. 1987 gültigen Bestimmungen am Schluss des vorliegenden
 Textes.
 
-247
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 9b372
+Art. 9b373
 2. Wechsel
 von der Güterverbindung zur
 Errungenschaftsbeteiligung
@@ -16772,7 +16825,7 @@ Eigengut.
 
 übergegangen ist, in ihr Eigentum zurück oder macht hierfür eine
 Ersatzforderung geltend.
-Art. 9c373
+Art. 9c374
 b. Vorrecht
 
 Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau
@@ -16784,35 +16837,35 @@ dem neuen Recht
 
 1 Nach Inkrafttreten des neuen Rechts richtet sich die güterrechtliche
 
-Art. 9d 374
+Art. 9d 375
 Auseinandersetzung unter den Ehegatten für die ganze Dauer des früheren und des neuen ordentlichen Güterstandes nach den Vorschriften
 über die Errungenschaftsbeteiligung, es sei denn, die Ehegatten haben
 im Zeitpunkt des Inkrafttretens des neuen Rechts die güterrechtliche
 Auseinandersetzung nach den Bestimmungen über die Güterverbindung bereits abgeschlossen.
 2 Vor Inkrafttreten des neuen Rechts kann jeder Ehegatte dem andern
 
-schriftlich bekanntgeben, dass der bisherige Güterstand der Güterverbindung nach den Bestimmungen des früheren Rechts aufgelöst werden müsse.
+schriftlich bekannt geben, dass der bisherige Güterstand der Güterverbindung nach den Bestimmungen des früheren Rechts aufgelöst werden müsse.
 3 Wird der Güterstand aufgelöst, weil eine vor dem Inkrafttreten des
 
 neuen Rechts erhobene Klage gutgeheissen worden ist, so richtet sich
 die güterrechtliche Auseinandersetzung nach dem bisherigen Recht.
 
-372
+373
 
 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-373 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 374 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+375 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-248
-
-Zivilgesetzbuch
+249
 
 210
 
-Art. 9e375
+Schweizerisches
+
+Art. 9e376
 3. Beibehaltung
 der Güterverbindung
 
@@ -16828,14 +16881,14 @@ ihn kennen oder kennen sollten.
 3 Für das Sondergut der Ehegatten gelten inskünftig die neuen Vor-
 
 schriften über die Gütertrennung.
-Art. 9f 376
+Art. 9f 377
 4. Beibehaltung
 der gesetzlichen
 oder gerichtlichen Gütertrennung
 
 Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetreten, so gelten für die Ehegatten die neuen Bestimmungen
 über die Gütertrennung.
-Art. 10377
+Art. 10378
 
 5. Ehevertrag
 a. Im allgemeinen
@@ -16852,36 +16905,36 @@ schriften über die Gütertrennung.
 3 Vereinbarungen über die Vor- und Rückschlagsbeteiligung bei der
 
 Güterverbindung dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
-Art. 10a378
+Art. 10a379
 b. Rechtskraft
 gegenüber
 Dritten
+
+376
 
 1 Dritten kann der Güterstand nur entgegengehalten werden, wenn sie
 
 ihn kennen oder kennen sollten.
 
-375
-
 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-376 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+377 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-377 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+378 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-378 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+379 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-249
+250
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Hat der Ehevertrag keine Rechtskraft gegenüber Dritten, so gelten im
 
 Verhältnis zu ihnen fortan die Bestimmungen über die Errungenschaftsbeteiligung.
-Art. 10b379
+Art. 10b380
 c. Unterstellung
 unter das neue
 Recht
@@ -16896,7 +16949,7 @@ Güterstand der Errungenschaftsbeteiligung zu unterstellen.
 
 künftig für die Gesamtsumme des Vorschlages beider Ehegatten,
 sofern nicht durch Ehevertrag etwas anderes vereinbart wird.
-Art. 10c380
+Art. 10c381
 d. Vertragliche
 Gütertrennung
 nach bisherigem
@@ -16904,7 +16957,7 @@ Recht
 
 Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gelten für sie inskünftig die neuen Bestimmungen über die
 Gütertrennung.
-Art. 10d 381
+Art. 10d 382
 
 e. Im Hinblick
 auf das Inkrafttreten des
@@ -16916,7 +16969,7 @@ Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom
 5. Oktober 1984 geschlossen werden, aber erst unter dem neuen Recht
 ihre Wirkungen entfalten sollen, bedürfen nicht der Genehmigung der
 Vormundschaftsbehörde.
-Art. 10e382
+Art. 10e383
 
 f. Güterrechtsregister
 
@@ -16925,24 +16978,24 @@ f. Güterrechtsregister
 keine neuen Eintragungen im Güterrechtsregister mehr vorgenommen.
 2 Das Recht, ins Register Einsicht zu nehmen, bleibt gewahrt.
 
-379
+380
 
 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-380 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 381 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 382 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+383 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
 
-250
-
-Zivilgesetzbuch
+251
 
 210
 
-Art. 11383
+Schweizerisches
+
+Art. 11384
 6. Tilgung von
 Schulden bei der
 güterrechtlichen
@@ -16952,16 +17005,16 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 Ehegatten ernstliche Schwierigkeiten, so kann er verlangen, dass ihm
 Zahlungsfristen eingeräumt werden; die Forderung ist sicherzustellen,
 wenn es die Umstände rechtfertigen.
-Art. 11a384
+Art. 11a385
 
 7. Schutz
 der Gläubiger
 
 Ändert sich das eheliche Güterrecht mit dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984, so gelten für die Haftung die Bestimmungen über den Schutz der Gläubiger bei Änderung des Güterstandes.
-Art. 12385
+Art. 12386
 
 III. Das Kindesverhältnis im
-allgemeinen
+Allgemeinen
 
 1 Entstehung und Wirkungen des Kindesverhältnisses stehen, sobald
 
@@ -16981,42 +17034,42 @@ das Gegenteil angeordnet worden ist.
 unter dem bisherigen Recht durch behördliche Verfügung
 erfolgte Übertragung oder Entziehung der elterlichen Gewalt bleibt
 auch nach Inkrafttreten des neuen Rechts wirksam.
-Art. 12a386
+Art. 12a387
 
 IIIbis. Adoption
 1. Fortdauer
 des bisherigen
 Rechts
 
+384
+
 1 Die Adoption, die vor Inkrafttreten der neuen Bestimmungen des
 
 Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches ausgesprochen worden ist, steht weiterhin
 
-383
-
 Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-384 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
+385 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988
 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-385 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+386 Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-386 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+387 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-251
+252
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-unter dem am 1. Januar 1912387 in Kraft getretenen Recht; Zustimmungen, die nach diesem Recht gültig erteilt worden sind, bleiben in
+unter dem am 1. Januar 1912388 in Kraft getretenen Recht; Zustimmungen, die nach diesem Recht gültig erteilt worden sind, bleiben in
 jedem Falle wirksam.
 2 Personen, die beim Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 1994 noch nicht 20 Jahre alt sind, können auch nach Eintritt der Mündigkeit noch nach den Bestimmungen über die Unmündigen adoptiert
 werden, sofern das Gesuch innerhalb von zwei Jahren seit Inkrafttreten
-des Bundesgesetzes und vor dem 20. Geburtstag eingereicht wird.388
-Art. 12b389
+des Bundesgesetzes und vor dem 20. Geburtstag eingereicht wird.389
+Art. 12b390
 2. Unterstellung
 unter das
 neue Recht
@@ -17033,7 +17086,7 @@ ren nicht entgegen.
 3 Anwendbar sind die neuen Bestimmungen über das Verfahren; die
 
 Zustimmung der Eltern ist nicht erforderlich.
-Art. 12c390
+Art. 12c391
 3. Adoption
 mündiger oder
 entmündigter
@@ -17058,27 +17111,27 @@ Anwendung.
 Gesuch ist binnen fünf Jahren seit Inkrafttreten der neuen
 Bestimmungen zu stellen.
 
-387
+388
 
 Art. 465 ZGB in der Fassung vom 1. Jan. 1912:
 1 Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche
 Erbrecht wie die ehelichen Nachkommen.
 2 Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem
 angenommenen Kinde.
-388 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
+389 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
-389 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
 390 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
 (AS 1972 2819 2829; BBl 1971 I 1200).
+391 Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973
+(AS 1972 2819 2829; BBl 1971 I 1200).
 
-252
-
-Zivilgesetzbuch
+253
 
 210
 
-Art. 12cbis 391
+Schweizerisches
+
+Art. 12cbis 392
 4. Adoptionsvermittlung
 
 1 Die von den kantonalen Aufsichtsbehörden über die Adoptionsver-
@@ -17091,14 +17144,14 @@ stellen übermitteln der Aufsichtsbehörde des Bundes unverzüglich alle
 die Aufsicht und die Bewilligungsverfahren betreffenden Akten, die
 innerhalb der letzten fünf Jahre vor Inkrafttreten der Änderung von
 Artikel 269c vom 22. Juni 2001 angelegt worden sind.
-Art. 12d392
+Art. 12d393
 IIIter. Anfechtung
 
 der Ehelicherklärung
 
 Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung gelten sinngemäss die Bestimmungen des neuen Rechts
 über die Anfechtung einer Anerkennung nach der Heirat der Eltern.
-Art. 13393
+Art. 13394
 
 IV. Vaterschafts- 1 Eine beim Inkrafttreten des neuen Rechts hängige Klage wird nach
 klage
@@ -17108,7 +17161,7 @@ Klagen
 2 Die Wirkungen bis zum Inkrafttreten des neuen Rechts bestimmen
 
 sich nach dem bisherigen Recht.
-Art. 13a394
+Art. 13a395
 2. Neue
 Klagen
 
@@ -17123,25 +17176,25 @@ Feststellung des Kindesverhältnisses klagen.
 weniger wahrscheinlich ist als diejenige eines Dritten, so erlischt der
 Anspruch auf künftigen Unterhalt.
 
-391
+392
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager
 Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei
 internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (SR 211.221.31).
-392 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+393 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-393 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+394 Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
-394 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
+395 Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 237 264; BBl 1974 II 1).
 
-253
+254
+
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 13b395
+Art. 13b396
 IVbis. Frist für
 
 die Feststellung
@@ -17150,7 +17203,7 @@ und die Anfechtung des Kindesverhältnisses
 Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober
 1994 mündig wird, kann in jedem Fall noch während eines Jahres eine
 Klage auf Feststellung oder Anfechtung des Kindesverhältnisses einreichen.
-Art. 13c396
+Art. 13c397
 
 IVter. Unterhalts-
 
@@ -17174,7 +17227,7 @@ Recht in Einklang zu bringen.
 
 dem neuen Recht aber nicht zulässig sein würden, sind aufzuheben,
 bleiben aber bis zum Zeitpunkte der Aufhebung in Kraft.
-Art. 14a397
+Art. 14a398
 VI. Fürsorgerische Freiheitsentziehung
 
 1 Sobald die Gesetzesänderung vom 6. Oktober 1978 in Kraft ist, steht
@@ -17198,20 +17251,20 @@ nach diesem Zeitpunkt durch das bisherige Recht bestimmt.
 
 gang.
 
-395
+396
 
 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
-396 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
+397 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
-397 Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
+398 Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981
 (AS 1980 31 35; BBl 1977 III 1).
 
-254
-
-Zivilgesetzbuch
+255
 
 210
+
+Schweizerisches
 
 Art. 16
 II. Verfügungen
@@ -17245,7 +17298,7 @@ auch unter dem neuen Recht anerkannt.
 
 2 In
 
-bezug auf ihren Inhalt stehen jedoch das Eigentum und die
+Bezug auf ihren Inhalt stehen jedoch das Eigentum und die
 beschränkten dinglichen Rechte nach dem Inkrafttreten des Gesetzes,
 soweit es eine Ausnahme nicht vorsieht, unter dem neuen Recht.
 
@@ -17276,16 +17329,16 @@ III. Ersitzung
 
 nach dem neuen Recht.
 
-255
+256
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Hat jedoch eine Ersitzung, die auch dem neuen Recht entspricht,
 
 unter dem bisherigen Recht begonnen, so wird die bis zum Inkrafttreten dieses Gesetzes abgelaufene Zeit an die Ersitzungsfrist verhältnismässig angerechnet.
-Art. 20398
+Art. 20399
 IV. Besondere
 Eigentumsrechte
 1. Bäume
@@ -17298,7 +17351,7 @@ werden auch weiterhin nach kantonalem Recht anerkannt.
 2 Die Kantone sind befugt, diese Verhältnisse zu beschränken oder
 
 aufzuheben.
-Art. 20bis 399
+Art. 20bis 400
 
 2. Stockwerkeigentum
 a. Ursprüngliches
@@ -17306,7 +17359,7 @@ a. Ursprüngliches
 Das vom früheren kantonalen Recht beherrschte Stockwerkeigentum
 ist den neuen Vorschriften dieses Gesetzes unterstellt, auch wenn die
 Stockwerke oder Stockwerkteile nicht als Wohnungen oder Geschäftsraumeinheiten in sich abgeschlossen sind.
-Art. 20ter 400
+Art. 20ter 401
 
 b. Umgewandeltes
 
@@ -17316,30 +17369,30 @@ am 1. Januar 1912 in Kraft getretenen Rechtes in das Grundbuch eingetragen worde
 2 Die Unterstellung wird wirksam mit der entsprechenden Änderung
 
 der Einträge im Grundbuch.
-Art. 20quater 401
+Art. 20quater 402
 c. Bereinigung
 der Grundbücher
-
-398
 
 Die Kantone können zur Durchführung der Unterstellung des umgewandelten Stockwerkeigentums unter die neuen Vorschriften und zur
 Eintragung des bestehenden eigentlichen Stockwerkeigentums die
 Bereinigung der Grundbücher anordnen und dafür besondere Verfahrensvorschriften erlassen.
 
+399
+
 Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-399 Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 400 Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 401 Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
+402 Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
+(AS 1964 993 1005; BBl 1962 II 1461).
 
-256
-
-Zivilgesetzbuch
+257
 
 210
+
+Schweizerisches
 
 Art. 21
 V. Grunddienstbarkeiten
@@ -17347,6 +17400,7 @@ V. Grunddienstbarkeiten
 Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten bleiben nach der Einführung des Grundbuches auch ohne
 Eintragung in Kraft, können aber, solange sie nicht eingetragen sind,
 gutgläubigen Dritten gegenüber nicht geltend gemacht werden.
+Art. 22
 
 VI. Grundpfandrechte
 1. Anerkennung
@@ -17355,7 +17409,6 @@ Pfandtitel
 
 1 Die zur Zeit des Inkrafttretens dieses Gesetzes bestehenden Pfandtitel
 
-Art. 22
 bleiben in Kraft, ohne dass deren Anpassung an das neue Recht zu
 erfolgen hat.
 2 Den Kantonen bleibt es jedoch vorbehalten, eine Neuausfertigung
@@ -17404,19 +17457,19 @@ Pflichten aus
 dem Grundpfand
 a. Im allgemeinen
 
+258
+
 1 Die Rechte und Pflichten des Gläubigers und des Schuldners beurtei-
 
 len sich, soweit es sich um Vertragswirkungen handelt, für die zur Zeit
 des Inkrafttretens dieses Gesetzes vorhandenen Pfandrechte nach dem
 bisherigen Recht.
 
-257
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-2 In bezug auf die von Gesetzes wegen eintretenden und vertraglich
+2 In Bezug auf die von Gesetzes wegen eintretenden und vertraglich
 
 nicht abzuändernden Wirkungen gilt von diesem Zeitpunkte an auch
 für die schon bestehenden Pfandrechte das neue Recht.
@@ -17453,21 +17506,19 @@ Rang der Gläubiger nach dem Grundbuchrechte dieses Gesetzes.
 Art. 30
 7. Pfandstelle
 
-1 In bezug auf die feste Pfandstelle oder ein Recht des Gläubigers auf
+1 In Bezug auf die feste Pfandstelle oder ein Recht des Gläubigers auf
 
 Ein- oder Nachrücken gilt mit der Einführung des Grundbuches und
 jedenfalls nach Ablauf von fünf Jahren seit dem Inkrafttreten dieses
 Gesetzes das neue Recht, unter Vorbehalt der für den Gläubiger bestehenden besondern Ansprüche.
-2 Die Kantone können weitere Übergangsbestimmungen aufstellen.402
+2 Die Kantone können weitere Übergangsbestimmungen aufstellen.403
 
 Art. 31
 8. Einschränkung nach dem
 Schätzungswert
 a. Im allgemeinen
 
-402
-
-258
+403
 
 1 Die Vorschriften dieses Gesetzes über die Beschränkung der Errich-
 
@@ -17476,9 +17527,11 @@ tung von Pfandrechten nach dem Schätzungswerte der Pfandsache finden nur auf di
 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
 
-Zivilgesetzbuch
+259
 
 210
+
+Schweizerisches
 
 2 Pfandstellen, die unter dem bisherigen Recht in gültiger Weise belas-
 
@@ -17498,8 +17551,7 @@ Kantone nicht neue Bestimmungen darüber aufstellen.
 auch in Anwendung für die Errichtung vertragsmässiger Grundpfandverschreibungen auf ländlichen Grundstücken.
 Art. 33
 9. Gleichstellung
-bisheriger Pfandarten mit solchen
-des neuen
+bisheriger Pfandarten mit solchen des neuen
 Rechtes
 
 1 Die kantonalen Einführungsgesetze können feststellen, dass im all-
@@ -17508,7 +17560,7 @@ gemeinen oder in bestimmter Beziehung eine Grundpfandart des bisherigen Rechtes 
 2 Soweit dies geschieht, finden die Bestimmungen dieses Gesetzes mit
 
 dessen Inkrafttreten auch Anwendung auf solche kantonale Pfandrechte.
-3 ...403
+3 ...404
 
 Art. 34
 VII. Fahrnispfandrechte
@@ -17535,16 +17587,16 @@ des Pfandgläubigers, des Verpfänders und des Pfandschuldners richten
 sich vom Zeitpunkte des Inkrafttretens dieses Gesetzes an nach dem
 neuen Recht, auch wenn das Pfandrecht schon vorher entstanden ist.
 
-403
+404
+
+260
 
 Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
-259
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Ein vor dem Inkrafttreten dieses Gesetzes geschlossener Verfallsver-
 
@@ -17608,17 +17660,17 @@ Einwilligung des Bundes kann jedoch das Grundbuch schon
 vorher angelegt werden, wenn genügende Liegenschaftsverzeichnisse
 vorhanden sind.
 
-260
-
-Zivilgesetzbuch
+261
 
 210
+
+Schweizerisches
 
 Art. 41
 c. Zeit der
 Durchführung
 
-1 In bezug auf die Zeit der Vermessung ist auf die Verhältnisse der
+1 In Bezug auf die Zeit der Vermessung ist auf die Verhältnisse der
 
 Kantone und auf das Interesse der verschiedenen Gebiete angemessene
 Rücksicht zu nehmen.
@@ -17666,12 +17718,14 @@ werden.
 ten, alle im Grundbuche nicht eingetragenen dinglichen Rechte auf
 einen bestimmten Zeitpunkt nach vorausgehender Auskündung für
 aufgehoben zu erklären.
-Art. 45404
+Art. 45405
 4. Behandlung
 aufgehobener
 Rechte
 
-404
+405
+
+262
 
 1 Dingliche Rechte, die nach dem Grundbuchrecht nicht mehr begrün-
 
@@ -17682,11 +17736,9 @@ sind aber in zweckdienlicher Weise anzumerken.
 Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965
 (AS 1964 993 1005; BBl 1962 II 1461).
 
-261
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Sind sie aus irgendwelchem Grunde untergegangen, so können sie
 
@@ -17709,7 +17761,7 @@ Art. 47
 des Sachenrechtes vor dem
 Grundbuch
 
-Das Sachenrecht dieses Gesetzes tritt im allgemeinen in Kraft, auch
+Das Sachenrecht dieses Gesetzes tritt im Allgemeinen in Kraft, auch
 ohne dass die Grundbücher angelegt worden sind.
 
 7. Wirkung
@@ -17723,7 +17775,7 @@ vor der Einführung des Grundbuches die Formen, wie Fertigung, Eintragung in Gru
 sofort Grundbuchwirkung zukommen soll.
 2 Diese Formen können mit der Wirkung ausgestattet werden, dass
 
-auch ohne und vor Einführung des Grundbuches in bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte die Grundbuchwirkung mit ihnen verbunden ist.
+auch ohne und vor Einführung des Grundbuches in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte die Grundbuchwirkung mit ihnen verbunden ist.
 3 Dagegen besteht, solange nicht das Grundbuch selbst eingeführt oder
 
 eine andere Einrichtung ihm gleichgestellt ist, eine Grundbuchwirkung
@@ -17739,15 +17791,15 @@ Gesetzes begonnenen Verjährung angerechnet, wobei jedoch zur Vollendung der Ver
 
 der Verwirkung fangen erst mit dem Inkrafttreten dieses Gesetzes zu
 laufen an.
-3 Im übrigen gelten für die Verjährung von diesem Zeitpunkte an die
+3 Im Übrigen gelten für die Verjährung von diesem Zeitpunkte an die
 
 Bestimmungen des neuen Rechtes.
 
-262
-
-Zivilgesetzbuch
+263
 
 210
+
+Schweizerisches
 
 Art. 50
 G. Vertragsformen
@@ -17776,43 +17828,43 @@ der Kantone
 
 1 Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen
 
-Anordnungen, wie namentlich in bezug auf die Zuständigkeit der
+Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der
 Behörden und die Einrichtung der Zivilstands-, Vormundschafts- und
 Grundbuchämter.
 2 Soweit das neue Recht zu seiner Ausführung notwendig der Ergän-
 
-zung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.405
+zung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.406
 3 Die
 
-kantonalen Anordnungen zum Verwandtschafts-, Vormundschafts- und Registerrecht sowie über die Errichtung öffentlicher Urkunden bedürfen der Genehmigung des Bundes.406
+kantonalen Anordnungen zum Verwandtschafts-, Vormundschafts- und Registerrecht sowie über die Errichtung öffentlicher Urkunden bedürfen der Genehmigung des Bundes.407
 
 4 Kantonale Anordnungen zu den übrigen Bestimmungen des Zivil-
 
 gesetzbuches bedürfen nur dann einer Genehmigung, wenn sie im
-Anschluss an eine Änderung des Bundesrechts erlassen werden.407
+Anschluss an eine Änderung des Bundesrechts erlassen werden.408
 Art. 53
 II. Ersatzverordnungen
 des Bundes
+
+406
 
 1 Hat
 
 ein Kanton die notwendigen Anordnungen nicht rechtzeitig
 getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen an Stelle des Kantons unter Anzeige an die Bundesversammlung.
 
-405
-
 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-406 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
+407 Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-407 Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler
+408 Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
 
-263
+264
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 2 Macht ein Kanton in einer Sache, die einer ergänzenden Verordnung
 
@@ -17842,7 +17894,7 @@ Beurkundung
 2 Sie haben für die Errichtung von öffentlichen Urkunden in fremder
 
 Sprache ordnende Bestimmungen aufzustellen.
-Art. 56408
+Art. 56409
 E. Wasserrechtsverleihungen
 
 Bis zum Erlass einer bundesrechtlichen Ordnung gilt für die Wasserrechtsverleihungen folgende Bestimmung:
@@ -17852,63 +17904,65 @@ verbunden sind, als selbständige und dauernde Rechte in das Grundbuch aufgenomm
 
 F.–H.
 
-Art. 57409
-Art. 58410
+Art. 57410
 
-J. Schuldbetreibung
-und Konkurs
+409
 
-Das Bundesgesetz vom 11. April 1889411 über Schuldbetreibung und
-Konkurs wird mit dem Inkrafttreten dieses Gesetzes abgeändert wie
-folgt:
-...412
+Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+410 Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und
+Sparkassen (SR 952.0).
 
-264
-
-Zivilgesetzbuch
+265
 
 210
 
-Art. 59413
+Schweizerisches
+
+Art. 58411
+J. Schuldbetreibung
+und Konkurs
+
+Das Bundesgesetz vom 11. April 1889412 über Schuldbetreibung und
+Konkurs wird mit dem Inkrafttreten dieses Gesetzes abgeändert wie
+folgt:
+...413
+Art. 59414
+
 K. Anwendung
 schweizerischen
 und fremden
 Rechtes
 
-1 Das Bundesgesetz vom 25. Juni 1891414 betreffend die zivilrecht-
+1 Das Bundesgesetz vom 25. Juni 1891415 betreffend die zivilrecht-
 
 lichen Verhältnisse der Niedergelassenen und Aufenthalter bleibt für
 die Rechtsverhältnisse der Schweizer im Auslande und der Ausländer
 in der Schweiz, und soweit kantonal verschiedenes Recht zur Anwendung kommt, in Kraft.
-2 ...415
+2 ...416
 3 Das Bundesgesetz vom 25. Juni 1891 erhält folgende Einfügung:
 
 Art. 7a–7i
 ...
-Art. 60416
+Art. 60417
 1 Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch
 L. Aufhebung
 von Bundeszivilstehenden zivilrechtlichen Bestimmungen des Bundes aufgehoben.
 recht
 2 Insbesondere sind aufgehoben:
 
-das Bundesgesetz vom 24. Dezember 1874417 betreffend Feststellung
+das Bundesgesetz vom 24. Dezember 1874418 betreffend Feststellung
 und Beurkundung des Zivilstandes und die Ehe;
-das Bundesgesetz vom 22. Juni 1881418 betreffend die persönliche
+das Bundesgesetz vom 22. Juni 1881419 betreffend die persönliche
 Handlungsfähigkeit;
-das Bundesgesetz vom 14. Juni 1881419 über das Obligationenrecht.
+das Bundesgesetz vom 14. Juni 1881420 über das Obligationenrecht.
 3 In
 
 Geltung bleiben die Spezialgesetze betreffend das Eisenbahn-,
-Dampfschiff-, Post-, Telegraphen- und Telephonrecht, die Verpfändung und Zwangsliquidation der Eisenbahnen, diejenigen betreffend
-die Fabrikarbeit und die Haftbarkeit aus Fabrikbetrieb und aus andern
+Dampfschiff-, Post-, Telegraphen- und Telefonrecht, die Verpfändung
+und Zwangsliquidation der Eisenbahnen, diejenigen betreffend die
+Fabrikarbeit und die Haftbarkeit aus Fabrikbetrieb und aus andern
 Unternehmungen sowie alle Bundesgesetze über Gegenstände des
-Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881420
-über das Obligationenrecht erlassen worden sind.
 
-408
-409
-410
 411
 412
 413
@@ -17920,15 +17974,14 @@ Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881420
 419
 420
 
-Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und
-Sparkassen (SR 952.0).
-Neue Numerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
+266
+
+Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
 Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
 SR 281.1
 Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4
 siehe AS 24 233 SchlT Art. 60.
-Neue Numerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
+Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
 Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
 [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I
 Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
@@ -17937,15 +17990,14 @@ Fassung gemäss Ziff. I des UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
 [AS 1 506]
 [AS 5 556]
 [AS 5 635, 11 490; SR 221.229.1 Art. 103 Abs. 1]
-[AS 5 635, 11 490]
 
-265
+Zivilgesetzbuch
 
 210
 
-Schweizerisches
-
-Art. 61421
+Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881421
+über das Obligationenrecht erlassen worden sind.
+Art. 61422
 M. Schlussbestimmung
 
 1 Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
@@ -17954,7 +18006,7 @@ M. Schlussbestimmung
 Bundesrat ist unter Zustimmung der Bundesversammlung
 befugt, einzelne Bestimmungen schon früher in Kraft zu setzen.
 
-Wortlaut der früheren Bestimmungen422 des sechsten Titels
+Wortlaut der früheren Bestimmungen423 des sechsten Titels
 Sechster Titel: Das Güterrecht der Ehegatten
 Erster Abschnitt: Allgemeine Vorschriften
 Art. 178
@@ -17995,23 +18047,26 @@ Art. 181
 III. Form
 des Vertrages
 
-421
-
 1 Abschluss, Abänderung und Aufhebung des Ehevertrages bedürfen
 
-zu ihrer Gültigkeit der öffentlichen Beurkundung sowie der Unterschrift der vertragschliessenden Personen und ihrer gesetzlichen Vertreter.
+zu ihrer Gültigkeit der öffentlichen Beurkundung sowie der Unter-
 
-Neue Numerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
+421
+422
+
+[AS 5 635, 11 490]
+Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen
 Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (SR 220).
-422 BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die
+423 BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die
 Art. 9a ff. SchlT (Revision des Eherechtes vom 5. Okt. 1984) vorsehen.
 
-266
+267
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
+schrift der vertragschliessenden Personen und ihrer gesetzlichen Vertreter.
 2 Eheverträge, die während der Ehe abgeschlossen werden, bedürfen
 
 überdies der Zustimmung der Vormundschaftsbehörde.
@@ -18075,22 +18130,22 @@ Art. 185
 3. Auf Begehren
 der Gläubiger
 
+268
+
 Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, wenn dieser bei der gegen einen Ehegatten durchgeführten
 Betreibung auf Pfändung zu Verlust gekommen ist.
 
+Zivilgesetzbuch
+
+210
+
+Art. 186
 III. Beginn der
 Gütertrennung
 
 1 Die Gütertrennung infolge Konkurses beginnt mit der Ausstellung
 
-Art. 186
-der Verlustscheine, wird aber in betreff des Vermögens, das die Ehe267
-
-210
-
-Schweizerisches
-
-gatten seit der Konkurseröffnung durch Erbgang oder auf andere
+der Verlustscheine, wird aber in betreff des Vermögens, das die Ehegatten seit der Konkurseröffnung durch Erbgang oder auf andere
 Weise erworben haben, auf den Zeitpunkt des Erwerbes zurückbezogen.
 2 Die gerichtliche Gütertrennung wird auf den Zeitpunkt der Anbrin-
 
@@ -18142,16 +18197,15 @@ Mannes und das Eigengut der Frau.
 Vorschlag wird den Ehegatten nach ihrem bisherigen Güterstande zugewiesen, einen Rückschlag hat der Ehemann zu tragen,
 soweit er nicht nachweist, dass die Ehefrau ihn verursacht hat.
 
-3 Behält der Ehemann während der Auseinandersetzung Frauengut in
-
-seiner Verfügungsgewalt, so hat er auf Verlangen der Ehefrau Sicherheit zu leisten.
-
-268
+269
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
+3 Behält der Ehemann während der Auseinandersetzung Frauengut in
+
+seiner Verfügungsgewalt, so hat er auf Verlangen der Ehefrau Sicherheit zu leisten.
 Art. 190
 E. Sondergut
 I. Entstehung
@@ -18184,10 +18238,10 @@ der Erwerb der Ehefrau aus selbständiger Arbeit.
 Art. 192
 II. Wirkung
 
-1 Das Sondergut steht im allgemeinen und namentlich mit Hinsicht auf
+1 Das Sondergut steht im Allgemeinen und namentlich mit Hinsicht
 
-die Pflicht der Ehefrau, zur Tragung der Lasten der Ehe einen Beitrag
-zu leisten, unter den Regeln der Gütertrennung.
+auf die Pflicht der Ehefrau, zur Tragung der Lasten der Ehe einen
+Beitrag zu leisten, unter den Regeln der Gütertrennung.
 2 Die
 
 Ehefrau hat ihren Arbeitserwerb, soweit erforderlich, für die
@@ -18210,6 +18264,12 @@ Vermögen
 zur Zeit der Eheschliessung gehört oder während der Ehe auf sie übergeht, zum ehelichen Vermögen.
 2 Ausgenommen hievon ist das Sondergut der Ehefrau.
 
+270
+
+Zivilgesetzbuch
+
+210
+
 Art. 195
 II. Eigentum
 von Mann
@@ -18220,13 +18280,6 @@ und Frau
 frau gehört oder ihr während der Ehe infolge von Erbgang oder auf
 andere Weise unentgeltlich zufällt, ist ihr eingebrachtes Gut und bleibt
 ihr Eigentum.
-
-269
-
-210
-
-Schweizerisches
-
 2 Der Ehemann hat das Eigentum an dem von ihm eingebrachten Gute
 
 und an allem ehelichen Vermögen, das nicht Frauengut ist.
@@ -18282,23 +18335,20 @@ Ehevertrag binnen sechs Monaten nach der Einbringung des Frauengutes die Bestimm
 Schätzungsbetrag in das Eigentum des Ehemannes übergehen und die
 Frauengutsforderung unverändert bleiben soll.
 
+271
+
+210
+
+Schweizerisches
+
+Art. 200
 B. Verwaltung,
 Nutzung,
 Verfügungsbefugnis
 I. Verwaltung
 
 1 Der Ehemann verwaltet das eheliche Vermögen.
-
-Art. 200
-
-270
-
 2 Er trägt die Kosten der Verwaltung.
-
-Zivilgesetzbuch
-
-210
-
 3 Der Ehefrau steht die Verwaltung insoweit zu, als sie zur Vertretung
 
 der ehelichen Gemeinschaft berechtigt ist.
@@ -18357,20 +18407,17 @@ der Ehefrau
 
 ihres eingebrachten Gutes Auskunft zu geben.
 2 Die Ehefrau kann jederzeit Sicherstellung verlangen.
-3 Die
 
-Anfechtungsklage nach dem Bundesgesetz vom 11. April
-1889423 über Schuldbetreibung und Konkurs bleibt vorbehalten.
-
-423
-
-SR 281.1
-
-271
+272
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
+
+3 Die
+
+Anfechtungsklage nach dem Bundesgesetz vom 11. April
+1889424 über Schuldbetreibung und Konkurs bleibt vorbehalten.
 
 Art. 206
 D. Haftung
@@ -18452,22 +18499,26 @@ Vertretung der ehelichen Gemeinschaft begründet.
 2 Vorbehalten bleiben die Ansprüche aus ungerechtfertigter Bereiche-
 
 rung.
+
+424
+
+SR 281.1
+
+273
+
+210
+
+Schweizerisches
+
 Art. 209
 E. Ersatzforderungen
 I. Fälligkeit
-
-272
 
 1 Sind Schulden, für die das eingebrachte Frauengut haftet, aus dem
 
 Mannesgut oder Schulden des Mannes aus dem eingebrachten Frauengut getilgt worden, so besteht eine Ersatzforderung, die jedoch unter
 Vorbehalt der gesetzlichen Ausnahmen erst mit der Aufhebung der
 Güterverbindung fällig wird.
-
-Zivilgesetzbuch
-
-210
-
 2 Sind Sondergutsschulden der Ehefrau aus dem ehelichen Vermögen
 
 oder Schulden, für die eheliches Vermögen haftet, aus dem Sondergute
@@ -18496,7 +18547,7 @@ Art. 211
 ihr gegebenen Sicherheiten nicht für die Hälfte des eingebrachten
 Frauengutes gedeckt, so geniesst ihre Ersatzforderung für den Rest
 dieser Hälfte ein Vorrecht nach dem Bundesgesetz vom 11. April
-1889424 über Schuldbetreibung und Konkurs.
+1889425 über Schuldbetreibung und Konkurs.
 2 Die Abtretung des Vorrechts sowie der Verzicht auf dasselbe zugun-
 
 sten einzelner Gläubiger sind ungültig.
@@ -18519,27 +18570,25 @@ Art. 213
 II. Tod des
 Ehemannes
 
+425
+
+274
+
+SR 281.1
+
 Stirbt der Ehemann, so nimmt die Ehefrau das noch vorhandene eingebrachte Frauengut zurück und kann gegen die Erben für das Fehlende die Ersatzforderung geltend machen.
 
+Zivilgesetzbuch
+
+210
+
+Art. 214
 III. Vor- und
 Rückschlag
 
 1 Ergibt sich nach der Ausscheidung des Mannes- und Frauengutes ein
 
-Art. 214
-
-424
-
 Vorschlag, so gehört er zu einem Drittel der Ehefrau oder ihren Nachkommen und im übrigen dem Ehemann oder seinen Erben.
-
-SR 281.1
-
-273
-
-210
-
-Schweizerisches
-
 2 Erzeigt das eheliche Vermögen einen Rückschlag, so wird er vom
 
 Ehemanne oder seinen Erben getragen, soweit nicht nachgewiesen
@@ -18597,16 +18646,16 @@ von Erbschaften
 1 Zur Ausschlagung von Erbschaften bedarf ein Ehegatte während der
 
 Ehe der Einwilligung des andern.
-2 Gegen die Verweigerung kann er die Entscheidung der Vormund-
 
-schaftsbehörde anrufen.
-
-274
+275
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
+2 Gegen die Verweigerung kann er die Entscheidung der Vormund-
+
+schaftsbehörde anrufen.
 Art. 219
 III. Haftung
 1. Schulden des
@@ -18688,23 +18737,23 @@ Vertretung der ehelichen Gemeinschaft begründet.
 
 rung.
 
-275
+276
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Art. 222
 3. Zwangsvollstreckung
 
 Während der Dauer der Gütergemeinschaft geht die Zwangsvollstreckung für die Schulden, für die das Gesamtgut haftet, gegen den Ehemann.
-Art. 223
 
 IV. Ersatzforderungen
 1. Im allgemeinen
 
 1 Werden Schulden, für die das Gesamtgut haftet, aus diesem getilgt,
 
+Art. 223
 so entsteht unter den Ehegatten keine Ersatzforderung.
 2 Sind Gemeinschaftsschulden aus dem Sondergute oder Sonderguts-
 
@@ -18718,7 +18767,7 @@ Art. 224
 
 werten des Gesamtgutes kann die Ehefrau eine Forderung für ihr
 eingebrachtes Gut geltend machen und geniesst für deren Hälfte ein
-Vorrecht nach dem Bundesgesetz vom 11. April 1889425 über Schuldbetreibung und Konkurs.
+Vorrecht nach dem Bundesgesetz vom 11. April 1889426 über Schuldbetreibung und Konkurs.
 2 Die
 
 Abtretung des Vorrechtes sowie der Verzicht auf dasselbe
@@ -18753,15 +18802,15 @@ andere Teilung gesetzt werden.
 
 tel des bei seinem Tode vorhandenen Gesamtvermögens nicht entzogen werden.
 
-425
-
-276
+426
 
 SR 281.1
 
-Zivilgesetzbuch
+277
 
 210
+
+Schweizerisches
 
 Art. 227
 2. Haftung des
@@ -18825,11 +18874,11 @@ der fortgesetzten Gütergemeinschaft dem überlebenden Ehegatten zu.
 
 gesetzt werden.
 
-277
+278
 
 210
 
-Schweizerisches
+Zivilgesetzbuch
 
 Art. 232
 IV. Aufhebung
@@ -18890,14 +18939,14 @@ gen, dass es ausscheide.
 übrigen Beteiligten deren Ausscheiden verlangen.
 3 Stirbt ein Kind ohne Hinterlassung von Nachkommen, so verbleibt
 
-sein Anteil dem Gesamtgute, unter Vorbehalt der Ansprüche nicht an
-der Gemeinschaft beteiligter Erben.
+sein Anteil das Gesamtgut, unter Vorbehalt der Ansprüche nicht an der
+Gemeinschaft beteiligter Erben.
 
-278
-
-Zivilgesetzbuch
+279
 
 210
+
+Schweizerisches
 
 Art. 236
 5. Teilungsart
@@ -18969,11 +19018,11 @@ soweit er nicht nachweisbar durch die Ehefrau verursacht worden ist.
 
 Rückschlag verabredet werden.
 
-279
+280
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Vierter Abschnitt: Die Gütertrennung
 Art. 241
@@ -19035,14 +19084,14 @@ Art. 245
 D. Einkünfte
 und Erwerb
 
-280
-
 Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen
 Vermögen oder Arbeit sie herrühren.
 
-Zivilgesetzbuch
+281
 
 210
+
+Schweizerisches
 
 Art. 246
 E. Tragung der
@@ -19103,11 +19152,11 @@ mannes.
 der Ehemann seinen Wohnsitz in einen andern Registerbezirk, so muss die Eintragung binnen drei Monaten auch am neuen
 Wohnsitze erfolgen.
 
-281
+282
+
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 3 Der Eintrag in dem Register des früheren Wohnsitzes verliert die
 
@@ -19126,11 +19175,11 @@ züge zu verlangen.
 
 Güterstand die Ehegatten gewählt haben.
 
-282
-
-Zivilgesetzbuch
+283
 
 210
+
+Schweizerisches
 
 Inhaltsverzeichnis
 Einleitung
@@ -19183,6 +19232,7 @@ III. Handlungsunfähigkeit
 IV. Verwandtschaft und Schwägerschaft
 1. Verwandtschaft
 2. Schwägerschaft
+284
 
 Art. 11
 Art. 12
@@ -19195,11 +19245,8 @@ Art. 18
 Art. 19
 Art. 20
 Art. 21
-283
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 V. Heimat und Wohnsitz
 1. Heimatangehörigkeit
@@ -19208,6 +19255,8 @@ a. Begriff
 b. Wechsel im Wohnsitz oder Aufenthalt
 c. Wohnsitz nicht selbständiger Personen
 d. Aufenthalt in Anstalten
+
+210
 
 Art. 22
 Art. 23
@@ -19262,7 +19311,6 @@ b. Anzeichen des Todes
 III. Verschollenerklärung
 1. Im allgemeinen
 2. Verfahren
-284
 
 Art. 31
 Art. 32
@@ -19270,10 +19318,11 @@ Art. 33
 Art. 34
 Art. 35
 Art. 36
+285
 
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 3. Wegfallen des Gesuches
 4. Wirkung
@@ -19332,6 +19381,8 @@ II. Liquidation
 F. Vorbehalt des öffentlichen und des Gesellschafts- und
 Genossenschaftsrechtes
 
+286
+
 Art. 52
 Art. 53
 Art. 54
@@ -19341,11 +19392,9 @@ Art. 57
 Art. 58
 Art. 59
 
-285
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Zweiter Abschnitt: Die Vereine
 A. Gründung
@@ -19409,8 +19458,6 @@ I. Im allgemeinen
 II. Form der Errichtung
 III. Anfechtung
 
-286
-
 Art. 80
 Art. 81
 Art. 82
@@ -19427,11 +19474,14 @@ Art. 85
 
 Art. 84
 
-Zivilgesetzbuch
+287
+
+210
+
+Schweizerisches
 
 II. Änderung des Zweckes
 
-210
 Art. 86
 
 E. Familienstiftungen und kirchliche Stiftungen
@@ -19445,7 +19495,7 @@ II. Klagerecht und Löschung im Register
 Art. 88
 Art. 89
 
-G. Personal-fürsorgestiftungen
+G. Personalfürsorgestiftungen
 
 Art. 89bis
 
@@ -19497,16 +19547,16 @@ D. Ausführungsbestimmungen
 Vierter Abschnitt: Die Eheungültigkeit
 A. Grundsatz
 
+288
+
 Art. 101
 Art. 102
 Art. 103
 Art. 104
 
-287
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 B. Unbefristete Ungültigkeit
 I. Gründe
@@ -19574,12 +19624,14 @@ E. Nachehelicher Unterhalt
 I. Voraussetzungen
 II. Modalitäten des Unterhaltsbeitrages
 
-288
-
 Art. 125
 Art. 126
 
-Zivilgesetzbuch
+289
+
+210
+
+Schweizerisches
 
 III. Rente
 1. Besondere Vereinbarungen
@@ -19589,8 +19641,6 @@ III. Rente
 IV. Vollstreckung
 1. Inkassohilfe und Vorschüsse
 2. Anweisungen an die Schuldner und Sicherstellung
-
-210
 
 Art. 127
 Art. 128
@@ -19644,17 +19694,15 @@ II. Bei Scheidung auf gemeinsames Begehren
 
 Fünfter Titel: Die Wirkungen der Ehe im allgemeinen
 A. Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten
+290
 
 Art. 148
 Art. 149
 Art. 150–158
 
 Art. 159
-289
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 B. Familienname
 C. Kantons- und Gemeindebürgerrecht
@@ -19685,6 +19733,7 @@ b. Regelung des Getrenntlebens
 5. Beschränkungen der Verfügungsbefugnis
 6. Veränderung der Verhältnisse
 
+210
 Art. 160
 Art. 161
 Art. 162
@@ -19715,16 +19764,16 @@ I. Inhalt des Vertrages
 II. Vertragsfähigkeit
 III. Form des Vertrages
 
-290
-
 Art. 181
 Art. 182
 Art. 183
 Art. 184
 
-Zivilgesetzbuch
+291
 
 210
+
+Schweizerisches
 
 C. Ausserordentlicher Güterstand
 I. Auf Begehren eines Ehegatten
@@ -19777,6 +19826,7 @@ II. Rücknahme von Vermögenswerten und
 Regelung der Schulden
 1. Im allgemeinen
 2. Mehrwertanteil des Ehegatten
+292
 
 Art. 196
 Art. 197
@@ -19790,11 +19840,8 @@ Art. 204
 
 Art. 205
 Art. 206
-291
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 III. Berechnung des Vorschlages jedes Ehegatten
 1. Ausscheidung der Errungenschaft und des Eigengutes
@@ -19817,6 +19864,8 @@ VI. Bezahlung der Beteiligungsforderung und des Mehrwertanteils
 1. Zahlungsaufschub
 2. Wohnung und Hausrat
 3. Klage gegen Dritte
+
+210
 
 Art. 207
 Art. 208
@@ -19859,19 +19908,20 @@ I. Gesamtgut
 3. Beruf oder Gewerbe der Gemeinschaft
 4. Ausschlagung und Annahme von Erbschaften
 
-292
-
 Art. 227
 Art. 228
 Art. 229
 Art. 230
 
-Zivilgesetzbuch
+293
+
+210
+
+Schweizerisches
 
 5. Verantwortlichkeit und Verwaltungskosten
 II. Eigengut
 
-210
 Art. 231
 Art. 232
 
@@ -19936,15 +19986,13 @@ B. Feststellung und Anfechtung des Kindesverhältnisses
 I. ...
 II. Verfahren
 
+294
+
 Art. 252
 Art. 253
 Art. 254
 
-293
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 Zweiter Abschnitt: Die Vaterschaft des Ehemannes
 A. Vermutung
@@ -19959,6 +20007,8 @@ III. Klagefrist
 C. Zusammentreffen zweier Vermutungen
 D. Klage der Eltern
 E. Heirat der Eltern
+
+210
 
 Art. 255
 Art. 256
@@ -20006,8 +20056,6 @@ b. Entscheid
 
 B. Adoption Mündiger und Entmündigter
 
-294
-
 Art. 264
 Art. 264a
 Art. 264b
@@ -20018,9 +20066,11 @@ Art. 265c
 Art. 265d
 Art. 266
 
-Zivilgesetzbuch
+295
 
 210
+
+Schweizerisches
 
 C. Wirkung
 I. Im allgemeinen
@@ -20078,6 +20128,8 @@ D. Klage
 I. Klagerecht
 II. Verfahren
 
+296
+
 Art. 270
 Art. 271
 Art. 272
@@ -20093,11 +20145,7 @@ Art. 278
 Art. 279
 Art. 280
 
-295
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 III. Vorsorgliche Massregeln
 1. Im allgemeinen
@@ -20107,6 +20155,8 @@ b. Vorläufige Zahlung
 3. Zuständigkeit
 IV. Bemessung des Unterhaltsbeitrages
 V. Veränderung der Verhältnisse
+
+210
 
 Art. 281
 Art. 282
@@ -20166,7 +20216,6 @@ IV. Vertretung
 1. Dritten gegenüber
 a. Im allgemeinen
 b. Handlungsfähigkeit des Kindes
-296
 
 Art. 301
 Art. 302
@@ -20174,12 +20223,14 @@ Art. 303
 
 Art. 304
 Art. 305
+297
 
-Zivilgesetzbuch
+210
+
+Schweizerisches
 
 2. Innerhalb der Gemeinschaft
 
-210
 Art. 306
 
 C. Kindesschutz
@@ -20245,14 +20296,14 @@ F. Ende der Verwaltung
 I. Rückerstattung
 II. Verantwortlichkeit
 
+298
+
 Art. 326
 Art. 327
 
-297
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Neunter Titel: Die Familiengemeinschaft
 Erster Abschnitt: Die Unterstützungspflicht
@@ -20290,8 +20341,6 @@ V. Ertragsgemeinderschaft
 1. Inhalt
 2. Besondere Aufhebungsgründe
 
-298
-
 Art. 328
 Art. 329
 Art. 330
@@ -20318,9 +20367,11 @@ Art. 348
 Art. 349–358
 Art. 359
 
-Zivilgesetzbuch
+299
 
 210
+
+Schweizerisches
 
 Dritte Abteilung: Die Vormundschaft
 Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
@@ -20381,21 +20432,21 @@ A. Voraussetzungen
 I. Im allgemeinen
 II. Vorrecht der Verwandten und des Ehegatten
 III. Wünsche des Bevormundeten und der Eltern
-IV. Allgemeine Pflicht zur Übernahme
+
+300
 
 Art. 379
 Art. 380
 Art. 381
-Art. 382
-299
 
-210
+Zivilgesetzbuch
 
-Schweizerisches
-
+IV. Allgemeine Pflicht zur Übernahme
 V. Ablehnungsgründe
 VI. Ausschliessungsgründe
 
+210
+Art. 382
 Art. 383
 Art. 384
 
@@ -20457,21 +20508,22 @@ A. Übernahme des Amtes
 I. Inventaraufnahme
 II. Verwahrung von Wertsachen
 III. Veräusserung von beweglichen Sachen
-IV. Anlage von Barschaft
-300
 
 Art. 398
 Art. 399
 Art. 400
+301
 
-Zivilgesetzbuch
+210
 
+Schweizerisches
+
+IV. Anlage von Barschaft
 1. Pflicht zur Anlage
 2. Umwandlung von Kapitalanlagen
 V. Geschäft und Gewerbe
 VI. Grundstücke
 
-210
 Art. 401
 Art. 402
 Art. 403
@@ -20522,6 +20574,7 @@ II. Der Aufsichtsbehörde
 
 C. Prüfung von Berichten und Rechnungen
 D. Bedeutung der Zustimmung
+302
 
 Art. 413
 Art. 414
@@ -20537,14 +20590,11 @@ Art. 422
 Art. 423
 Art. 424
 
-301
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 E. Kantonale Verordnungen
 
+210
 Art. 425
 
 Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe
@@ -20602,8 +20652,6 @@ II. Eintritt von Ausschliessungs- oder
 Ablehnungsgründen
 III. Pflicht zur Weiterführung
 
-302
-
 Art. 439
 Art. 440
 
@@ -20612,9 +20660,11 @@ Art. 442
 Art. 443
 Art. 444
 
+303
+
 210
 
-Zivilgesetzbuch
+Schweizerisches
 
 C. Amtsenthebung
 I. Gründe
@@ -20675,18 +20725,16 @@ Vierzehnter Titel: Die Verfügungen von Todes wegen
 Erster Abschnitt: Die Verfügungsfähigkeit
 A. Letztwillige Verfügung
 B. Erbvertrag
+304
 
 Art. 467
 Art. 468
 
-303
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 C. Mangelhafter Wille
 
+210
 Art. 469
 
 Zweiter Abschnitt: Die Verfügungsfreiheit
@@ -20735,7 +20783,6 @@ IV. Rechtsstellung
 G. Stiftungen
 H. Erbverträge
 I. Erbeinsetzungs- und Vermächtnisvertrag
-304
 
 Art. 477
 Art. 478
@@ -20755,15 +20802,16 @@ Art. 491
 Art. 492
 Art. 493
 Art. 494
+305
 
-Zivilgesetzbuch
+210
+
+Schweizerisches
 
 II. Erbverzicht
 1. Bedeutung
 2. Lediger Anfall
 3. Rechte der Erbschaftsgläubiger
-
-210
 
 Art. 495
 Art. 496
@@ -20818,6 +20866,8 @@ Fünfter Abschnitt: Die Willensvollstrecker
 A. Erteilung des Auftrages
 B. Inhalt des Auftrages
 
+306
+
 Art. 512
 
 Art. 513
@@ -20827,11 +20877,9 @@ Art. 516
 Art. 517
 Art. 518
 
-305
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Sechster Abschnitt: Die Ungültigkeit und Herabsetzung
 der Verfügungen
@@ -20893,14 +20941,14 @@ Fünfzehnter Titel: Die Eröffnung des Erbganges
 A. Voraussetzung auf Seite des Erblassers
 B. Ort der Eröffnung
 
-306
-
 Art. 537
 Art. 538
 
-Zivilgesetzbuch
+307
 
 210
+
+Schweizerisches
 
 C. Voraussetzungen auf Seite des Erben
 I. Fähigkeit
@@ -20967,20 +21015,20 @@ A. Erwerb
 I. Erben
 II. ...
 
+308
+
 Art. 560
 Art. 561
 
-307
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 III. Vermächtnisnehmer
 1. Erwerb
 2. Gegenstand
 3. Verhältnis von Gläubiger und Vermächtnisnehmer
 4. Herabsetzung
+
+210
 
 Art. 562
 Art. 563
@@ -21046,12 +21094,14 @@ I. Frist zur Erklärung
 II. Erklärung
 III. Folgen der Annahme unter öffentlichem Inventar
 
-308
-
 Art. 587
 Art. 588
 
-Zivilgesetzbuch
+309
+
+210
+
+Schweizerisches
 
 1. Haftung nach Inventar
 2. Haftung ausser Inventar
@@ -21059,7 +21109,6 @@ Zivilgesetzbuch
 E. Haftung für Bürgschaftsschulden
 F. Erwerb durch das Gemeinwesen
 
-210
 Art. 589
 Art. 590
 Art. 591
@@ -21121,17 +21170,17 @@ I. Gleichberechtigung der Erben
 II. Bildung von Losen
 III. Zuweisung und Verkauf einzelner Sachen
 
+310
+
 Art. 610
 Art. 611
 Art. 612
 
-309
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 IV. Zuweisung der Wohnung und des Hausrates an den überlebenden Ehegatten
+
+210
 
 Art. 612a
 
@@ -21198,14 +21247,14 @@ C. Haftung gegenüber Dritten
 I. Solidare Haftung
 II. Rückgriff auf die Miterben
 
-310
-
 Art. 639
 Art. 640
 
-Zivilgesetzbuch
+311
 
 210
+
+Schweizerisches
 
 Vierter Teil: Das Sachenrecht
 Erste Abteilung: Das Eigentum
@@ -21254,6 +21303,8 @@ II. Gesamteigentum
 2. Wirkung
 3. Aufhebung
 
+312
+
 Art. 646
 Art. 647
 Art. 647a
@@ -21273,14 +21324,12 @@ Art. 652
 Art. 653
 Art. 654
 
-311
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 III. Gemeinschaftliches Eigentum an landwirtschaftlichen
 Gewerben und Grundstücken
+
+210
 
 Art. 654a
 
@@ -21337,8 +21386,6 @@ b. Ersatz
 c. Zuweisung des Grundeigentums
 2. Überragende Bauten
 
-312
-
 Art. 667
 Art. 668
 Art. 669
@@ -21349,7 +21396,11 @@ Art. 672
 Art. 673
 Art. 674
 
-Zivilgesetzbuch
+313
+
+210
+
+Schweizerisches
 
 3. Baurecht
 4. Leitungen
@@ -21357,7 +21408,6 @@ Zivilgesetzbuch
 IV. Einpflanzungen auf dem Grundstück
 V. Verantwortlichkeit des Grundeigentümers
 
-210
 Art. 675
 Art. 676
 Art. 677
@@ -21397,6 +21447,7 @@ IV. Recht auf Zutritt und Abwehr
 1. Zutritt
 2. Wegschaffung zugeführter Sachen u. dgl.
 3. Abwehr von Gefahr und Schaden
+314
 
 Art. 680
 Art. 681
@@ -21423,15 +21474,14 @@ Art. 698
 Art. 699
 Art. 700
 Art. 701
-313
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 V. Öffentlichrechtliche Beschränkungen
 1. Im allgemeinen
 2. Bodenverbesserungen
+
+210
 
 Art. 702
 Art. 703
@@ -21499,13 +21549,15 @@ I. Versammlung der Stockwerkeigentümer
 2. Einberufung und Leitung
 3. Ausübung des Stimmrechtes
 
-314
-
 Art. 712m
 Art. 712n
 Art. 712o
 
-Zivilgesetzbuch
+315
+
+210
+
+Schweizerisches
 
 4. Beschlussfähigkeit
 II. Der Verwalter
@@ -21543,7 +21595,8 @@ VII. Ersitzung
 
 C. Verlust
 
-210
+316
+
 Art. 712p
 Art. 712q
 Art. 712r
@@ -21571,11 +21624,9 @@ Art. 727
 Art. 728
 Art. 729
 
-315
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Zweite Abteilung: Die beschränkten dinglichen
 Rechte
@@ -21632,14 +21683,16 @@ II. Entstehung
 1. Im allgemeinen
 2. ...
 
-316
-
 Art. 745
 
 Art. 746
 Art. 747
 
-Zivilgesetzbuch
+317
+
+210
+
+Schweizerisches
 
 III. Untergang
 1. Gründe
@@ -21680,7 +21733,7 @@ a. Inhalt
 b. Rückzahlungen und Neuanlage
 c. Recht auf Abtretung
 
-210
+318
 
 Art. 748
 Art. 749
@@ -21713,11 +21766,9 @@ Art. 773
 Art. 774
 Art. 775
 
-317
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 B. Wohnrecht
 I. Im allgemeinen
@@ -21762,8 +21813,6 @@ b. Durch den Schuldner
 c. Ablösungsbetrag
 3. Verjährung
 
-318
-
 Art. 779
 Art. 779a
 Art. 779b
@@ -21789,9 +21838,11 @@ Art. 788
 Art. 789
 Art. 790
 
-Zivilgesetzbuch
+319
 
 210
+
+Schweizerisches
 
 C. Inhalt
 I. Gläubigerrecht
@@ -21851,6 +21902,8 @@ b. Sicherung, Wiederherstellung, Abzahlung
 3. Abtrennung kleiner Stücke
 V. Weitere Belastung
 
+320
+
 Art. 805
 Art. 806
 Art. 807
@@ -21861,11 +21914,7 @@ Art. 810
 Art. 811
 Art. 812
 
-319
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 VI. Pfandstelle
 1. Wirkung der Pfandstellen
@@ -21894,6 +21943,8 @@ a. Voraussetzung und Geltendmachung
 b. Öffentliche Versteigerung
 c. Amtliche Schätzung
 4. Kündigung
+
+210
 
 Art. 813
 Art. 814
@@ -21933,20 +21984,20 @@ II. Mit Eintragung
 1. Fälle
 2. Verkäufer, Miterben und Gemeinder
 
-320
-
 Art. 836
 Art. 837
 Art. 838
 
-Zivilgesetzbuch
+321
+
+210
+
+Schweizerisches
 
 3. Handwerker und Unternehmer
 a. Eintragung
 b. Rang
 c. Vorrecht
-
-210
 
 Art. 839
 Art. 840
@@ -22002,6 +22053,7 @@ II. Untergang
 III. Rechte des Gläubigers
 1. Schutz des guten Glaubens
 a. Auf Grund des Eintrages
+322
 
 Art. 854
 Art. 855
@@ -22016,11 +22068,8 @@ Art. 863
 Art. 864
 
 Art. 865
-321
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 b. Auf Grund des Pfandtitels
 c. Verhältnis des Titels zum Eintrag
@@ -22048,6 +22097,7 @@ a. Tilgungsplan
 b. Aufsicht
 c. Verwendung der Rückzahlungen
 
+210
 Art. 866
 Art. 867
 Art. 868
@@ -22081,8 +22131,6 @@ II. Untergang
 2. Rückgabepflicht
 3. Haftung des Gläubigers
 
-322
-
 Art. 884
 Art. 885
 Art. 886
@@ -22091,15 +22139,17 @@ Art. 888
 Art. 889
 Art. 890
 
-Zivilgesetzbuch
+323
+
+210
+
+Schweizerisches
 
 III. Wirkung
 1. Rechte des Gläubigers
 2. Umfang der Pfandhaft
 3. Rang der Pfandrechte
 4. Verfallsvertrag
-
-210
 
 Art. 891
 Art. 892
@@ -22161,6 +22211,8 @@ III. Auslösung des Pfandes
 C. Kauf auf Rückkauf
 D. Ordnung des Gewerbes
 
+324
+
 Art. 909
 Art. 910
 Art. 911
@@ -22169,11 +22221,9 @@ Art. 913
 Art. 914
 Art. 915
 
-323
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Vierter Abschnitt: Die Pfandbriefe
 Art. 916–918
@@ -22223,8 +22273,6 @@ b. Ersatzforderungen
 2. Bösgläubiger Besitzer
 IV. Ersitzung
 
-324
-
 Art. 926
 Art. 927
 Art. 928
@@ -22243,9 +22291,11 @@ Art. 939
 Art. 940
 Art. 941
 
-Zivilgesetzbuch
+325
 
 210
+
+Schweizerisches
 
 Fünfundzwanzigster Titel: Das Grundbuch
 A. Einrichtung
@@ -22305,6 +22355,7 @@ III. Voraussetzung der Eintragung
 1. Anmeldungen
 a. Bei Eintragungen
 b. Bei Löschungen
+326
 
 Art. 958
 Art. 959
@@ -22315,11 +22366,8 @@ Art. 962
 
 Art. 963
 Art. 964
-325
 
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 2. Ausweise
 a. Gültiger Ausweis
@@ -22328,6 +22376,8 @@ IV. Art der Eintragung
 1. Im allgemeinen
 2. Bei Dienstbarkeiten
 V. Anzeigepflicht
+
+210
 
 Art. 965
 Art. 966
@@ -22390,11 +22440,13 @@ Art. 6a
 C. Familienrecht
 I. Eheschliessung
 
-326
-
 Art. 7
 
-Zivilgesetzbuch
+327
+
+210
+
+Schweizerisches
 
 Ibis. Scheidung
 1. Grundsatz
@@ -22432,7 +22484,7 @@ IIIter. Anfechtung der Ehelicherklärung
 IV. Vaterschaftsklage
 1. Hängige Klagen
 
-210
+328
 
 Art. 7a
 Art. 7b
@@ -22463,11 +22515,7 @@ Art. 12cbis
 Art. 12d
 Art. 13
 
-327
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 2. Neue Klagen
 IVbis. Frist für die Feststellung und die Anfechtung des Kindesverhältnisses
@@ -22475,6 +22523,7 @@ IVter. Unterhaltsbeiträge
 V. Vormundschaft
 VI. Fürsorgerische Freiheitsentziehung
 
+210
 Art. 13a
 Art. 13b
 Art. 13c
@@ -22518,7 +22567,6 @@ neuen Rechtes
 VII. Fahrnispfandrechte
 1. Formvorschriften
 2. Wirkung
-328
 
 Art. 17
 Art. 18
@@ -22542,8 +22590,11 @@ Art. 32
 Art. 33
 Art. 34
 Art. 35
+329
 
-Zivilgesetzbuch
+210
+
+Schweizerisches
 
 VIII. Retentionsrecht
 IX. Besitz
@@ -22570,7 +22621,8 @@ B. Ergänzende kantonale Anordnungen
 I. Recht und Pflicht der Kantone
 II. Ersatzverordnungen des Bundes
 
-210
+330
+
 Art. 36
 Art. 37
 Art. 38
@@ -22612,11 +22664,9 @@ Art. 59
 Art. 60
 Art. 61
 
-329
+Zivilgesetzbuch
 
 210
-
-Schweizerisches
 
 Wortlaut der früheren Bestimmungen des sechsten
 Titels
@@ -22679,8 +22729,6 @@ IV. Inventar
 2. Bedeutung der Schätzung
 V. Eigentum des Ehemannes am Frauengut
 
-330
-
 Art. 194
 Art. 195
 Art. 196
@@ -22688,9 +22736,11 @@ Art. 197
 Art. 198
 Art. 199
 
-Zivilgesetzbuch
+331
 
 210
+
+Schweizerisches
 
 B. Verwaltung, Nutzung, Verfügungsbefugnis
 I. Verwaltung
@@ -22752,6 +22802,8 @@ a. Der Ehefrau und des Gesamtgutes
 b. Sondergutsschulden
 3. Zwangsvollstreckung
 
+332
+
 Art. 215
 Art. 216
 Art. 217
@@ -22761,11 +22813,7 @@ Art. 220
 Art. 221
 Art. 222
 
-331
-
-210
-
-Schweizerisches
+Zivilgesetzbuch
 
 IV. Ersatzforderungen
 1. Im allgemeinen
@@ -22776,6 +22824,8 @@ a. Nach Gesetz
 b. Nach Vertrag
 2. Haftung des Überlebenden
 3. Anrechnung
+
+210
 
 Art. 223
 Art. 224
@@ -22825,8 +22875,6 @@ F. Ehesteuer
 Fünfter Abschnitt: Das Güterrechtsregister
 A. Rechtskraft
 
-332
-
 Art. 237
 Art. 238
 Art. 239
@@ -22840,9 +22888,11 @@ Art. 246
 Art. 247
 Art. 248
 
-Zivilgesetzbuch
+333
 
 210
+
+Schweizerisches
 
 B. Eintragung
 I. Gegenstand
@@ -22850,14 +22900,8 @@ II. Ort der Eintragung
 
 C. Registerführung
 
+334
+
 Art. 249
 Art. 250
 Art. 251
-
-333
-
-210
-
-334
-
-Schweizerisches
