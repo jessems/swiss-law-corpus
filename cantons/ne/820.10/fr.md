@@ -1,0 +1,383 @@
+---
+jurisdiction: "NE"
+number: "820.10"
+title: "Loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité"
+lang: "fr"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/58024/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10979"
+format: "pdf"
+---
+
+820.10
+6
+octobre
+1993
+
+Loi
+d'application de la loi fédérale
+sur l'assurance-vieillesse et survivants
+et de la loi fédérale sur l'assurance-invalidité
+
+Etat au
+er
+1 janvier 2003
+
+Le Grand Conseil de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
+décembre 19461);
+vu la loi fédérale sur l'assurance-invalidité (LAI), du 19 juin 19592);
+vu la loi fédérale portant révision de la LAI, du 22 mars 19913);
+sur la proposition du Conseil d'Etat, du 25 août 1993,
+décrète:
+
+CHAPITRE PREMIER
+Disposition générale
+But
+
+Article premier La présente loi a pour but d'instituter les organes
+d'application des lois fédérales sur l'assurance-vieillesse et survivants, du 20
+décembre 1946, et sur l'assurance-invalidité, du 19 juin 1959, ainsi que de
+régler le financement de la contribution due par le canton en vertu de ces lois.
+
+CHAPITRE 2
+Caisse de compensation AVS
+Création,
+dénomination et
+siège
+
+Art. 2 1Il est institué une Caisse cantonale de compensation au sens de la loi
+fédérale sur l'assurance-vieillesse et survivants ayant le caractère d'un
+établissement autonome de droit public doté de la personnalité juridique.
+2
+
+Le siège de la caisse est à Neuchâtel.
+
+Direction
+
+Art. 3
+
+1
+
+La caisse est gérée par un directeur.
+
+2
+
+Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
+gestion et des comptes à l'intention du département compétent.
+Règlement
+
+Art. 4 Dans le cadre des prescriptions fédérales, le Conseil d'Etat édicte les
+dispositions particulières se rapportant au statut, à l'organisation et aux
+fonctions de la Caisse cantonale de compensation.
+
+FO 1993 No 80
+1)
+RS 831.10
+2)
+RS 831.20
+3)
+RS 831.20
+
+1
+
+820.10
+Surveillance de la
+Confédération
+
+Art. 5 1Dans l'exécution des tâches confiées conformément à la loi fédérale,
+la caisse est soumise à la haute surveillance de la Confédération (art. 72
+LAVS).
+2
+
+L'ensemble des textes législatifs édictés par le canton et relatifs à la caisse
+sont soumis à la Confédération pour approbation.
+Surveillance du
+canton
+
+Art. 6 Le Conseil d'Etat exerce la surveillance sur les affaires administratives
+de la caisse qui ne sont pas soumises à la surveillance de la Confédération.
+
+Remise de
+cotisation
+
+Art. 7 Le Conseil d'Etat désigne l'autorité compétente chargée de donner un
+préavis sur les demandes de remise de cotisation prévue par la loi fédérale sur
+l'assurance-vieillesse et survivants.
+
+CHAPITRE 3
+Office de l'assurance-invalidité
+Création,
+dénomination et
+siège
+
+Art. 8 1Conformément à l'article 54 de la loi fédérale sur l'assurance-invalidité,
+du 19 juin 1959, il est institué pour le canton un office de l'assurance-invalidité
+(ci-après: office AI, abrogé OAI).
+2
+
+L'office AI est un établissement autonome de droit public doté de la
+personnalité juridique.
+3
+
+Il a son siège à La Chaux-de-Fonds.
+
+Tâches
+
+Art. 9 1L'office AI accomplit toutes les tâches qui lui sont confiées par la
+Confédération en vertu de l'article 57 LAI.
+2
+
+Le Conseil d'Etat peut lui confier, avec l'approbation de la Confédération,
+d'autres tâches de politique cantonale en faveur des invalides.
+Direction
+
+Art. 10
+
+1
+
+L'office AI est géré par un directeur.
+
+2
+
+Il établit le budget, les comptes annuels et les rapports de gestion de l'office
+AI et les soumet à l'approbation de la Confédération.
+3
+
+Ces documents sont transmis pour information au département compétent.
+
+Règlement
+
+Art. 11 1L'organisation de l'office, l'organigramme, les délégations de pouvoir,
+le tableau des fonctions et la classification du personnel sont fixés par le
+règlement interne de l'office AI.
+2
+
+Le règlement interne est édicté par le directeur et soumis à l'approbation de
+l'Office fédéral des assurances sociales.
+Surveillance de la
+Confédération
+
+Art. 12 1Dans l'exécution des tâches confiées conformément à la loi fédérale,
+l'office AI est soumis à la haute surveillance de la Confédération (art. 64 LAI) à
+laquelle il remet pour approbation les documents spécifiés dans la législation
+fédérale sur l'AI.
+2
+
+L'ensemble des textes législatifs édictés par le canton et relatifs à l'office AI
+sont soumis à la Confédération pour approbation.
+3
+
+La gestion de l'office AI est contrôlée périodiquement par l'Office fédéral des
+assurances sociales, en vue d'une application uniforme de la loi.
+2
+
+820.10
+Surveillance du
+canton
+
+Art. 13 Le Conseil d'Etat exerce la surveillance sur les affaires
+administratives de l'office qui ne sont pas soumises à la surveillance de la
+Confédération.
+
+Tribunal arbitral
+
+Art. 14 1Un tribunal arbitral, organisé paritairement et composé d'un président
+et de deux membres, statue sur la privation de la faculté de traiter les assurés
+et de les fournir en médicaments ou moyens auxiliaires.
+2
+
+Le Conseil d'Etat nomme le président, les membres et les suppléants de ce
+tribunal. Il fixe la procédure.
+3
+
+En cas de récusation, il procède à la désignation de juges extraordinaires.
+
+4
+
+Les décisions du tribunal arbitral ne sont pas susceptibles d'un recours au
+niveau cantonal.
+
+CHAPITRE 4
+Dispositions communes
+Directeurs
+
+Art. 15 1Le directeur de la caisse et celui de l'office AI sont nommés par le
+Conseil d'Etat.
+2
+
+Ils sont responsables de la bonne exécution des tâches confiées à leurs
+organismes respectifs par les législations fédérales et cantonales. Ils veillent
+en particulier à la fluidité de la prise des décisions et à la bonne information
+des assurés.
+3
+
+Ils engagent la caisse, respectivement l'office AI, et les représentent vis-à-vis
+des tiers.
+Nomination et
+statut du
+personnel
+
+Art. 16 1Le personnel de la caisse et celui de l'office AI sont nommés par le
+Conseil d'Etat et soumis aux dispositions légales régissant le statut des
+fonctionnaires et employés de l'Etat.
+2
+
+Ils ne font pas partie de l'effectif du personnel de l'Etat.
+
+Coordination
+
+Art. 17 Le Conseil d'Etat peut désigner l'un des directeurs pour assurer la
+coordination des activités des deux organismes.
+
+Voies de droit
+
+Art. 184) 1Les décisions peuvent, dans les trente jours dès leur notification,
+faire l'objet d'une opposition auprès de la Caisse de compensation ou de
+l’office AI.
+2
+
+Les décisions sur opposition et celles contre lesquelles la voie de l’opposition
+n’est pas ouverte peuvent faire l'objet d'un recours, dans les trente jours dès
+leur notification, auprès du Tribunal administratif.
+3
+
+Les articles 84 à 86 LAVS, 61 LPGA et 69 LAI, ainsi que les compétences du
+tribunal arbitral prévu à l’article 14, demeurent réservés.
+
+4)
+
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) avec effet rétroactif au 1er janvier
+2003
+
+3
+
+820.10
+4
+
+La loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
+du 6 octobre 20005), et la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19796), s'appliquent pour le surplus.
+Poursuites
+pénales
+
+Art. 19 La poursuite et le jugement des infractions, au sens de la législation
+fédérale, ont lieu conformément au code de procédure pénale neuchâtelois.
+
+Obligation de
+renseigner
+
+Art. 20 1Les autorités et administrations cantonales ou communales, les
+autorités judiciaires et les établissements publics sont tenus de fournir à la
+caisse et à l'office AI tous les renseignements utiles à l'application de la LAVS
+et de la LAI.
+2
+
+Ces renseignements doivent être communiqués gratuitement en vertu de
+l'article 93 LAVS en corrélation avec l'article 81 LAI.
+
+CHAPITRE 5
+Dispositions financières
+Prises en charge
+des frais
+administratifs
+
+Art. 21 1Les frais de la caisse et de ses agences sont pris en charge par la
+contribution aux frais administratifs selon l'article 69, alinéa 3, LAVS.
+2
+
+Conformément à l'article 67 LAI et selon les règles établies par elle, la
+Confédération couvre l'ensemble des frais de fonctionnement de l'office AI
+découlant d'une exécution rationnelle des tâches fédérales.
+3
+
+Les frais engendrés par les tâches d'aide aux personnes invalides confiées à
+l'office AI par le canton sont à la charge de celui-ci.
+4
+
+Le canton n'est pas tenu de supporter un éventuel déficit des frais
+d'exploitation.
+Couverture des
+charges
+
+Art. 227)
+
+1
+
+Les dépenses incombant au canton en application:
+
+a) de la loi fédérale sur l'assurance-vieillesse et survivants;
+b) de la loi fédérale sur l'assurance-invalidité,
+sont supportées par l'Etat.
+2
+
+Les communes peuvent être tenues de verser des acomptes sur les dépenses
+de l'exercice en cours.
+Art. 238)
+Art. 23a9)
+
+CHAPITRE 6
+Dispositions finales
+Droits acquis
+
+Art. 24 1Les collaboratrices et collaborateurs du secrétariat AI et de l'office
+régional AI de réadaptation professionnelle en service au moment de l'entrée
+5)
+6)
+7)
+8)
+9)
+
+4
+
+RS 830.1
+RSN 152.130
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Abrogé par L du 20 juin 2000 ( FO 2000 N° 49)
+
+820.10
+en vigueur de la présente loi ont droit à leur engagement à l'office AI et à leur
+nomination immédiate à leurs nouvelles fonctions avec garantie du montant du
+traitement qu'ils percevaient lors de cette entrée en vigueur.
+2
+
+Les articles 5, 10, 11 ainsi que 97 à 99 de la loi concernant le statut général
+du personnel relevant du budget de l'Etat, du 4 février 198110), sont réservés.
+Dispositions
+abrogées
+
+Art. 25 La présente loi abroge les dispositions suivantes:
+– la loi concernant l'introduction de la loi fédérale sur l'assurance-vieillesse et
+survivants et de la loi fédérale sur l'assurance-invalidité, du 26 octobre
+196511);
+– le règlement de la commission cantonale neuchâteloise de l'assuranceinvalidité, du 6 septembre 196212).
+
+Entrée en vigueur
+
+Art. 26
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
+présente loi. Il fixe la date de son entrée en vigueur.
+3
+
+Celle-ci interviendra toutefois au plus tard le 1er janvier 1995.
+
+Loi promulguée par le Conseil d'Etat le 30 mars 1994. L'entrée en vigueur est
+fixée avec effet au 1er janvier 1995.
+
+10)
+
+RLN VII 984; actuellement L du 28 juin 1996 (RSN 152.510)
+RLN III 611
+12)
+RLN III 229
+11)
+
+5
