@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 28. Dezember 2001)
+vom 20. Dezember 2000 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -73,8 +73,9 @@ der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 - SR 172.220
 
 Bundespersonal
 
-2 Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
+2 Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine nach-
 
+haltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
 Art. 4
 
 Reporting
@@ -139,6 +140,7 @@ Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei
 amt die für das Reporting nötigen Angaben. Das Personalamt wertet die Angaben
 strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Gesellschaft, damit der Bundesrat eine vorausschauende Personalpolitik betreiben kann.
 6 Der Bundesrat erstattet der Bundesversammlung im Rahmen der Vereinbarung
+
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den Personalbereich des Bundesgerichts und der Parlamentsdienste.
 
@@ -166,9 +168,14 @@ für das dem Obligationenrecht unterstehende Personal mit den Personalverbänden
 Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in
 seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting
 richtet sich nach Artikel 4.
-4 Das Reporting über das nach dem Obligationenrecht angestellte oberste Kader des
+3bis Post und SBB können Kaderangehörige bis zur zweiten Hierarchieebene oder
 
+Personen, an die spezielle Anforderungen gestellt werden, nach Artikel 6 Absätze 5
+und 6 BPG anstellen. Sie regeln die Anstellungsbedingungen dieser Angestellten
+unter Berücksichtigung der Verhältnisse auf dem Arbeitsmarkt und in der Bundesverwaltung in einem Reglement. Die Personalverbände sind vor Erlass des Reglements anzuhören.4
+4 Das Reporting über das nach dem Obligationenrecht angestellte oberste Kader des
 Bundes und seiner Unternehmungen wird dem Bundesrat zuhanden der Finanzdelegation der eidgenössischen Räte über das EFD / UVEK zugestellt.
+
 Art. 6
 
 Befristete Arbeitsverhältnisse
@@ -197,9 +204,20 @@ Lohn
 1 Der Lohn für 18-jährige vollzeitbeschäftigte Angestellte ohne abgeschlossene Be-
 
 rufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
-2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 
 3
+4
+
+SR 220
+Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240).
+
+3
+
+172.220.11
+
+Bundespersonal
+
+2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 
 a.
 
@@ -209,15 +227,7 @@ b.
 
 um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-SR 220
-
-3
-
-172.220.11
-
 Art. 8
-
-Bundespersonal
 
 Arbeitszeit und Ferien
 (Art. 17 BPG)
@@ -225,11 +235,11 @@ Arbeitszeit und Ferien
 1 Die
 
 Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-19714 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-19645 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20006 zum Arbeitsgesetz.
+19715 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+19646 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20007 zum Arbeitsgesetz.
+2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga-
 
-2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts7.
-
+tionenrechts8.
 Art. 9
 
 Mutterschaftsurlaub
@@ -266,8 +276,16 @@ für jedes Kind, für das die angestellte Person in überwiegendem Mass aufkommt
 auf eine Betreuungszulage hat.
 
 2 Der Arbeitgeber richtet die Zulage mindestens bis zum vollendeten 16. Altersjahr
+
 des Kindes und für in Ausbildung stehende Kinder bis zum vollendeten 25. Altersjahr aus.
 3 Die Zulage beträgt bei Vollzeitbeschäftigung jährlich mindestens:
+
+5
+6
+7
+8
+
+4
 
 a.
 
@@ -277,21 +295,26 @@ b.
 
 2400 Franken für jedes weitere zulagenberechtigte Kind.
 
+SR 822.21
+SR 822.11
+SR 822.111
+SR 220
+
+Rahmenverordnung
+
 Art. 11
+
+172.220.11
 
 Inkrafttreten
 (Art. 42 BPG)
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-4
 5
+
+172.220.11
+
 6
-7
 
-4
-
-SR 822.21
-SR 822.11
-SR 822.111
-SR 220
+Bundespersonal

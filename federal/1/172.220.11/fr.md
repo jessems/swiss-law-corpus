@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 28 décembre 2001)
+du 20 décembre 2000 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi fédérale du 24 mars 2000 sur le personnel de la Confédération
@@ -65,7 +65,7 @@ pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001 – RS 172
 
 Art. 3
 
-Agents fédéraux
+Personnel fédéral
 
 Controlling
 (art. 4 et 5 LPers)
@@ -169,6 +169,12 @@ permette. Le contrat de travail désigne le droit applicable.
 avec les associations du personnel des exigences minimales à respecter en matière de
 règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres
 du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est régi par l’art. 4.
+3bis La Poste et les CFF peuvent engager des cadres jusqu'au deuxième échelon
+
+hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
+conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d'engagement de ces employés en tenant compte de la situation sur le marché
+de l’emploi et dans l'administration fédérale. Les associations du personnel doivent
+être consultées avant l’adoption du règlement.4
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
 
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
@@ -193,25 +199,25 @@ personnes travaillant à des projets financés par des tiers.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
 
-Art. 7
-
-Salaire
-(art. 15, al. 2, LPers)
-
-1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier
-
-d’une formation professionnelle s’élève à 38 000 francs par an au minimum.
-
 3
+4
 
 RS 220
+Introduit par le ch. I de l'O du 18 déc. 2002 (RO 2003 240).
 
 3
 
 172.220.11
 
-Agents fédéraux
+Art. 7
 
+Personnel fédéral
+
+Salaire
+(art. 15, al. 2, LPers)
+
+1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier
+d’une formation professionnelle s’élève à 38 000 francs par an au minimum.
 2 Les employeurs peuvent réduire ce montant:
 
 a.
@@ -229,10 +235,11 @@ Temps de travail et vacances
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail4 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail5 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail6.
-2 La durée de vacances minimale est régie par les art. 329 ss du code des obligations7.
+durée du travail5 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail6 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail7.
+2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
+tions8.
 Art. 9
 
 Congé de maternité
@@ -272,12 +279,21 @@ qui a la garde de l’enfant ne peut pas prétendre à une allocation.
 et jusqu’à ce qu’il ait 25 ans révolus au moins s’il est en formation.
 3 L’allocation versée aux employés à plein temps s’élève à:
 
-4
 5
 6
 7
+8
 
 4
+
+RS 822.21
+RS 822.11
+RS 822.111
+RS 220
+
+Loi sur le personnel de la Confédération - Ordonnance-cadre
+
+172.220.11
 
 a.
 
@@ -288,16 +304,7 @@ b.
 
 2400 francs par an au moins pour tout enfant supplémentaire.
 
-RS 822.21
-RS 822.11
-RS 822.111
-RS 220
-
-Loi sur le personnel de la Confédération - Ordonnance-cadre
-
 Art. 11
-
-172.220.11
 
 Entrée en vigueur
 (art. 42 LPers)
@@ -310,4 +317,4 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 
 6
 
-Agents fédéraux
+Personnel fédéral
