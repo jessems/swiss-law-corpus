@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/442"
 title: "Verordnung vom 25. August 1999 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"
 short: "FrSV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20050101-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.911
 
 (Freisetzungsverordnung, FrSV)
-vom 25. August 1999 (Stand am 30. November 2004)
+vom 25. August 1999 (Stand am 15. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29c Absätze 2 und 3, 29d Absätze 2 und 4, 29f, 38 Absatz 3,
@@ -457,7 +457,7 @@ gentechnisch
 veränderten
 Organismen
 b. Lebensmittel
-c.22 pflanzliches Vermehrungsmaterial
+c.21 pflanzliches Vermehrungsmaterial
 für ausschliesslich
 forstwirtschaftliche Verwendungen
 d. pflanzliches Vermerungsmaterial
@@ -475,7 +475,6 @@ f. Dünger
 23
 24
 25
-26
 
 Bewilligungsbehörde
 
@@ -490,28 +489,27 @@ Gesundheit
 BUWAL
 
 Lebensmittelverordnung vom
-1. März 199520 21
+1. März 199520
 Freisetzungsverordnung vom 25. August 1999
 
 Bundesamt für
 Landwirtschaft
 (BLW)
 
-Saatgut-Verordnung vom 7. Dez. 199823
+Saatgut-Verordnung vom 7. Dez. 199822
 
 BLW
 
 Pflanzenschutzmittel-Verordnung vom
-23. Juni 199924
+23. Juni 199923
 
 BLW
 
-Dünger-Verordnung vom 10. Januar 200125 26
+Dünger-Verordnung vom 10. Januar 200124 25
 
 Fassung gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3294).
 SR 812.212.21
-SR 817.02
 SR 817.02
 Fassung gemäss Art. 51 Ziff. 2 der Pflanzenschutzverordung vom 28. Febr. 2001,
 in Kraft seit 1. Juli 2001 (SR 916.20).
@@ -533,18 +531,18 @@ g.
 
 Futtermittel
 
-h.28 Immunologische
+h.27 Immunologische
 Arzneimittel mit
 gentechnisch veränderten Organismen für den
 tierärztlichen
 Gebrauch
-i.29 Einfuhr von nicht
+i.28 Einfuhr von nicht
 gentechnisch veränderten nicht
 besonders gefährlichen Schadorganismen für
 Kulturender
 Landwirtschaft
 und des produzierenden Gartenbau
-j.31 alle übrigen Verwendungszwecke
+j.30 alle übrigen Verwendungszwecke
 
 Bewilligungsbehörde
 
@@ -553,7 +551,7 @@ massgebliches Bewilligungsverfahren
 BLW
 
 Futtermittel-Verordnung vom
-26. Mai 199927
+26. Mai 199926
 Verordnung vom 17. Oktober 2001 über die
 Arzneimittel
 
@@ -562,18 +560,23 @@ für Veterinärwesen (BVET)
 
 BLW
 
-Pflanzenschutzverordnung vom 28. Februar
-200130
+Pflanzenschutzverordnung vom
+28. Februar 200129
 
 BUWAL
 
 Freisetzungsverordnung vom 25. August 1999
 
-3 Keine
+3 Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 
-Bewilligung ist erforderlich für das Inverkehrbringen von pflanzlichem
-Vermehrungsmaterial nach Artikel 14a der Saatgut-Verordnung vom 7. Dezember
-199832.33
+a.
+
+pflanzlichem Vermehrungsmaterial nach Artikel 14a der Saatgut-Verordnung vom 7. Dezember 1998;
+
+b.
+
+Futtermitteln nach Artikel 21b der Futtermittel-Verordnung vom 26. Mai
+1999.31
 
 Art. 14
 
@@ -583,22 +586,15 @@ Bewilligungsgesuch
 
 rens einzureichen ist, muss zur Beurteilung des Risikos des Inverkehrbringens für
 den Menschen und die Umwelt ergänzt werden durch folgende Angaben (Umweltdaten):
-a.
 
+26
 27
 28
 29
 30
 31
-32
-33
-34
 
 8
-
-für gentechnisch veränderte Organismen die Angaben nach den Anhängen II
-und III der Richtlinie 90/220/EWG des Rates vom 23. April 199034 über die
-absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt
 
 SR 916.307
 Fassung gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
@@ -607,19 +603,21 @@ Eingefügt durch Art. 51 Ziff. 2 der Pflanzenschutzverordung vom 28. Febr. 2001,
 in Kraft seit 1. Juli 2001(SR 916.20).
 SR 916.20
 Ursprünglich Bst. i
-SR 916.151
-Eingefügt durch Ziff. II der V vom 5. Juni 2000 (AS 2000 1646).
-ABl. Nr. L 117 vom 8. Mai 1990, S. 15, geändert durch die Richtlinien:
-– 94/15/EG (ABl. Nr. L 103 vom 22. April 1994, S. 20),
-– 97/35/EG (ABl. Nr. L 169 vom 18. Juni 1997, S. 72);
-Bezugsquelle: BUWAL, 3003 Bern
+Eingefügt durch Ziff. II der V vom 5. Juni 2000 (AS 2000 1646). Fassung gemäss Ziff. II
+der V vom 26. Jan. 2005, in Kraft 1. März 2005 (AS 2005 973).
 
 Freisetzungsverordnung
 
 814.911
 
+a.
+
+für gentechnisch veränderte Organismen die Angaben nach den Anhängen II
+und III der Richtlinie 90/220/EWG des Rates vom 23. April 199032 über die
+absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt
 bzw. für pathogene, aber nicht gentechnisch veränderte Organismen die
 Angaben nach Anhang 3.2 dieser Verordnung;
+
 b.
 
 Daten und Ergebnisse früherer Untersuchungen mit den gleichen Organismen betreffend die Einwirkungen auf den Menschen oder die Umwelt; dabei
@@ -674,17 +672,24 @@ Neue Erkenntnisse
 
 behörde neue Erkenntnisse, die eine Neubewertung des Risikos erfordern könnten,
 unverzüglich melden.
-2 Gleichzeitig sind die in der Bewilligung aufgeführten Massnahmen zu überprüfen
+32
 
-und die für den Schutz des Menschen und der Umwelt erforderlichen Massnahmen
-zu ergreifen.
+ABl. Nr. L 117 vom 8. Mai 1990, S. 15, geändert durch die Richtlinien:
+– 94/15/EG (ABl. Nr. L 103 vom 22. April 1994, S. 20),
+– 97/35/EG (ABl. Nr. L 169 vom 18. Juni 1997, S. 72);
+Bezugsquelle: BUWAL, 3003 Bern
 
 9
 
 814.911
-Art. 16
 
 Schutz des ökologischen Gleichgewichts
+
+2 Gleichzeitig sind die in der Bewilligung aufgeführten Massnahmen zu überprüfen
+
+und die für den Schutz des Menschen und der Umwelt erforderlichen Massnahmen
+zu ergreifen.
+Art. 16
 
 Kennzeichnung gentechnisch veränderter Organismen
 
@@ -706,9 +711,9 @@ nicht oder höchstens in Spuren enthalten; in diesem Fall kann die Abnehmerin od
 
 3 Vorbehalten bleiben entsprechende Bestimmungen über die Kennzeichnung gen-
 
-technisch veränderter Organismen nach der Lebensmittelgesetzgebung, der Heilmittelgesetzgebung und der Gesetzgebung über landwirtschaftliche Hilfsstoffe.35
+technisch veränderter Organismen nach der Lebensmittelgesetzgebung, der Heilmittelgesetzgebung und der Gesetzgebung über landwirtschaftliche Hilfsstoffe.33
 
-4. Abschnitt:36 ...
+4. Abschnitt:34 ...
 Art. 17
 
 3. Kapitel: Aufgaben der Behörden
@@ -726,6 +731,12 @@ Gesuchs vollständig sind. Sofern erforderlich, weist es die Unterlagen zur Erg�
 
 dig ist, und sorgt dafür, dass die nicht vertraulichen Akten während 30 Tagen zur
 Einsicht aufliegen:
+
+33
+34
+
+10
+
 a.
 
 beim BUWAL;
@@ -734,25 +745,18 @@ b.
 
 in der Gemeinde, in welcher der Freisetzungsversuch stattfinden soll.
 
-3 Während der Auflagefrist kann jede Person zu den Akten Stellung nehmen. Eine
-
-Stellungnahme begründet keine weiter gehenden Parteirechte, als sie das Verwaltungsverfahrensgesetz vom 20. Dez. 196837 (VwVG) einräumt.
-35
-36
-37
-
-10
-
 Fassung gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3294).
 Aufgehoben durch Art. 14 der Cartagena-Verordnung vom 3. Nov. 2004, mit Wirkung
 seit 1. Jan. 2005 (SR 814.912.21).
-SR 172.021
 
 Freisetzungsverordnung
 
 814.911
 
+3 Während der Auflagefrist kann jede Person zu den Akten Stellung nehmen. Eine
+
+Stellungnahme begründet keine weiter gehenden Parteirechte, als sie das Verwaltungsverfahrensgesetz vom 20. Dez. 196835 (VwVG) einräumt.
 4 Gleichzeitig unterbreitet das BUWAL das Gesuch folgenden Fachstellen zur Stel-
 
 lungnahme innerhalb von 50 Tagen:
@@ -802,6 +806,9 @@ die Frist entsprechend.
 3 Das BUWAL verknüpft die Bewilligung mit den erforderlichen Bedingungen und
 
 Auflagen zum Schutz des Menschen und der Umwelt. Es kann insbesondere:
+
+35
+
 a.
 
 verlangen, dass das Versuchsgebiet gekennzeichnet, eingezäunt oder besonders abgesichert wird;
@@ -813,6 +820,14 @@ zusätzlich zum Überwachungsplan (Art. 9 Abs. 1 Bst. d) das Versuchsgebiet
 und dessen Umgebung während und nach dem Versuch überwacht werden
 und dass Proben genommen und untersucht werden;
 
+SR 172.021
+
+11
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
+
 c.
 
 anordnen, dass die Durchführung und Überwachung des Versuchs auf Kosten der Gesuchstellerin oder des Gesuchstellers von einer Begleitgruppe
@@ -821,12 +836,6 @@ anordnen, dass die Durchführung und Überwachung des Versuchs auf Kosten der Ge
 d.
 
 Zwischenberichte verlangen.
-
-11
-
-814.911
-
-Schutz des ökologischen Gleichgewichts
 
 4 Das BUWAL informiert die mitinteressierten Fachstellen über den Bewilligungs-
 
@@ -889,6 +898,8 @@ gesuch alle Umweltdaten (Art. 14 Abs. 1) enthält. Sofern erforderlich, weist si
 Unterlagen zur Ergänzung an die Gesuchstellerin oder den Gesuchsteller zurück.
 2 Sie unterbreitet die Umweltdaten zur Stellungnahme:
 
+12
+
 a.
 
 dem BAG und dem BUWAL; sowie
@@ -897,27 +908,24 @@ b.
 
 dem BVET und dem BLW, wenn deren Zuständigkeitsbereich betroffen ist.
 
+Freisetzungsverordnung
+
 Art. 23
+
+814.911
 
 Weiterleitung und Bekanntgabe der Umweltdaten
 
 1 Das BUWAL leitet die Umweltdaten der EFBS und der EKAH zur Stellungnahme
 
 zu.
-
-12
-
-Freisetzungsverordnung
-
-814.911
-
 2 Es zeigt den Eingang der Umweltdaten im Bundesblatt an, sobald alle Daten für
 
 die Beurteilung vorliegen, und legt die nicht vertraulichen Akten während 30 Tagen
 zur Einsicht auf.
 3 Während der Auflagefrist kann jede Person zu diesen Akten Stellung nehmen. Eine
 
-Stellungnahme begründet keine weiter gehenden Parteirechte, als sie das VwVG38
+Stellungnahme begründet keine weiter gehenden Parteirechte, als sie das VwVG36
 einräumt.
 Art. 24
 
@@ -968,7 +976,15 @@ Neue Erkenntnisse
 für die Bewilligungserteilung erforderlich ist, nachträglich zu neuen diesbezüglichen
 Erkenntnissen, so kann es insbesondere verlangen, dass die Bewilligungsbehörde:
 
-38
+36
+
+SR 172.021
+
+13
+
+814.911
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -978,14 +994,7 @@ b.
 
 nötigenfalls das Inverkehrbringen vorübergehend oder endgültig verbietet;
 
-SR 172.021
-
-13
-
-814.911
 c.
-
-Schutz des ökologischen Gleichgewichts
 
 in schwer wiegenden Fällen den Rückruf von in Verkehr gebrachten Organismen anordnet.
 
@@ -1035,54 +1044,51 @@ Gesetzgebungen
 
 1 Die nachträgliche Kontrolle (Marktüberwachung) wird durchgeführt:
 
-a. 39 bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 200040;
+a.37 bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 200038;
 b.
 
-bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 199241;
-
-c.42 bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 199243;
+37
+38
 39
-40
-41
-42
 
 14
+
+bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 199239;
 
 Fassung gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3294).
 SR 812.21
 SR 817.0
-Fassung gemäss Art. 51 Ziff. 2 der Pflanzenschutzverordung vom 28. Febr. 2001,
-in Kraft seit 1. Juli 2001 (SR 916.20).
 
 Freisetzungsverordnung
 
 814.911
 
+c.40 bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 199241;
 d.
 
 bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach
-der Saatgut-Verordnung vom 7. Dezember 199844;
+der Saatgut-Verordnung vom 7. Dezember 199842;
 
 e.
 
-bei Pflanzenschutzmitteln, die gentechnisch veränderte Organismen enthalten, nach der Pflanzenschutzmittel-Verordnung vom 23. Juni 199945;
+bei Pflanzenschutzmitteln, die gentechnisch veränderte Organismen enthalten, nach der Pflanzenschutzmittel-Verordnung vom 23. Juni 199943;
 
 f.
 
-bei Düngern nach der Dünger-Verordnung vom 26. Januar 199446;
+bei Düngern nach der Dünger-Verordnung vom 26. Januar 199444;
 
 g.
 
-bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 199947;
+bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 199945;
 
-h.48
+h.46
 
 bei immunologischen Arzneimitteln für den tierärztlichen Gebrauch nach
 dem Heilmittelgesetz;
 
-i.49 bei der Einfuhr von nicht gentechnisch veränderten nicht besonders gefährlichen Schadorganismen für Kulturen der Landwirtschaft und des produzierenden Gartenbaus nach der Pflanzenschutzverordnung vom 28. Februar
-200150.
+i.47 bei der Einfuhr von nicht gentechnisch veränderten nicht besonders gefährlichen Schadorganismen für Kulturen der Landwirtschaft und des produzierenden Gartenbaus nach der Pflanzenschutzverordnung vom 28. Februar
+200148.
 2 Die zuständige Behörde informiert das BUWAL und das BAG über die von ihr
 
 erlassenen Verfügungen, falls Bestimmungen dieser Verordnung betroffen sind.
@@ -1099,14 +1105,15 @@ Organismen, die nicht nach Artikel 28 kontrolliert werden, sind die Kantone zust
 Kantone kontrollieren anhand von Stichproben oder auf Ersuchen des
 BUWAL insbesondere, ob:
 
+40
+41
+42
 43
 44
 45
 46
 47
 48
-49
-50
 
 a.
 
@@ -1122,14 +1129,8 @@ c.
 
 die mit der Bewilligung für das Inverkehrbringen verknüpften Auflagen eingehalten werden;
 
-d.
-
-gentechnisch veränderte Organismen richtig gekennzeichnet sind (Art. 16);
-
-e.
-
-die vom BUWAL nach Absatz 4 angeordneten Massnahmen befolgt werden.
-
+Fassung gemäss Art. 51 Ziff. 2 der Pflanzenschutzverordung vom 28. Febr. 2001,
+in Kraft seit 1. Juli 2001 (SR 916.20).
 SR 921.01
 SR 916.151
 SR 916.161
@@ -1147,6 +1148,14 @@ SR 916.20
 
 Schutz des ökologischen Gleichgewichts
 
+d.
+
+gentechnisch veränderte Organismen richtig gekennzeichnet sind (Art. 16);
+
+e.
+
+die vom BUWAL nach Absatz 4 angeordneten Massnahmen befolgt werden.
+
 3 Ergibt die Kontrolle, dass Bestimmungen von Absatz 2 Buchstaben b–e verletzt
 
 werden, so verfügt der Kanton, in dem die Abgeberin oder der Abgeber den Wohnoder Geschäftssitz hat, die erforderlichen Massnahmen und informiert das BUWAL.
@@ -1161,7 +1170,7 @@ den zuständigen Behörden unentgeltlich zur Verfügung zu stellen.
 6 Ergibt die Kontrolle, dass Bestimmungen dieser Verordnung verletzt werden, so
 
 muss die dafür verantwortliche Person die Kosten der Kontrolle tragen. Die kontrollierende Behörde stellt ihr die Rechnung direkt zu.
-Art. 3051
+Art. 3049
 Art. 31
 
 Überprüfung der Selbstkontrolle
@@ -1196,8 +1205,7 @@ entfernt werden.
 ten Frist nicht nach, so kann das BUWAL das Inverkehrbringen der betreffenden
 Organismen verbieten.
 4 Das BUWAL orientiert die Kantone über die angeordneten Massnahmen.
-
-51
+49
 
 16
 
@@ -1369,7 +1377,7 @@ Auslagen
 Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, insbesondere:
 a.
 
-Honorare nach der Verordnung vom 12. Dezember 199652 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
+Honorare nach der Verordnung vom 12. Dezember 199650 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 
 b.
 
@@ -1410,14 +1418,14 @@ Art. 40
 
 sen, insbesondere über die Durchführung und Aufzeichnung der Selbstkontrolle
 sowie über Inhalt und Umfang der Information der Abnehmerinnen und Abnehmer.
-Es hört vorher das BAG, das BVET, das BLW, das Schweizerische Heilmittelinstitut, die EFBS und die Kantone an.53
+Es hört vorher das BAG, das BVET, das BLW, das Schweizerische Heilmittelinstitut, die EFBS und die Kantone an.51
 2 Es sorgt zusammen mit dem BAG dafür, dass periodisch Veranstaltungen zur Aus-
 
 und Weiterbildung von Personen durchgeführt werden, die Aufgaben nach dieser
 Verordnung erfüllen.
 
-52
-53
+50
+51
 
 SR 172.311
 Fassung des letzten Satzes gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft seit
@@ -1429,7 +1437,7 @@ Fassung des letzten Satzes gemäss Ziff. II 9 der V vom 17. Okt. 2001, in Kraft 
 
 Schutz des ökologischen Gleichgewichts
 
-Kapitel 3a:54 Rechtspflege
+Kapitel 3a:52 Rechtspflege
 Art. 40a
 Gegen Verfügungen des BUWAL kann bei der Rekurskommission UVEK
 Beschwerde erhoben werden. Dasselbe gilt für Verfügungen letzter kantonaler
@@ -1455,7 +1463,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1999 in Kraft.
 
-54
+52
 
 20
 
@@ -1493,8 +1501,8 @@ mehrerer Zellen mit Hilfe von Methoden erzeugt werden, die unter natürlichen Be
 
 Organismen. Diese besteht in der Entfernung von Nukleinsäuresequenzen aus einer
 Zelle eines Organismus und einer vollständigen oder teilweisen Insertion dieser
-Nukleinsäuren oder eines synthetischen Äquivalents (allenfalls nach einer vorausgehenden enzymatischen oder mechanischen Behandlung) in Zellen derselben Art oder
-in Zellen, die phylogenetisch eng verwandt sind und untereinander genetisches
+Nukleinsäuren oder eines synthetischen Äquivalents (allenfalls nach einer vorausgehenden enzymatischen oder mechanischen Behandlung) in Zellen derselben Art
+oder in Zellen, die phylogenetisch eng verwandt sind und untereinander genetisches
 Material über natürliche physiologische Prozesse austauschen können.
 3 Nicht als gentechnische Verfahren gelten die Selbstklonierung nicht pathogener
 
@@ -1542,7 +1550,7 @@ Keine Bewilligung ist erforderlich für Freisetzungsversuche mit nicht gentechni
 veränderten Mikroorganismen, die pathogen sind für Pflanzen, Pilze oder Flechten,
 wenn sie:
 
-55
+53
 
 22
 
@@ -1564,7 +1572,7 @@ nach dem Stand der Kenntnisse keine Krankheiten bei Pflanzen-, Pilzenoder Flecht
 
 e.
 
-nicht auf der Liste nach Anhang 1 der Verordnung vom 5. März 196255 über
+nicht auf der Liste nach Anhang 1 der Verordnung vom 5. März 196253 über
 Pflanzenschutz figurieren;
 
 f.
@@ -2087,7 +2095,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 5
 
 Änderung bisherigen Rechts
-1. Verordnung vom 23. August 198956 über die immunbiologischen
+1. Verordnung vom 23. August 198954 über die immunbiologischen
 Erzeugnisse:
 Art. 12 Abs. 2 Bst. m
 ...
@@ -2098,19 +2106,19 @@ Art. 14 Abs. 1
 Art. 15 Abs. 1bis
 ...
 
-2. Lebensmittelverordnung vom 1. März 199557:
+2. Lebensmittelverordnung vom 1. März 199555:
 Art. 15 Abs. 2–4
 ...
 
-3. Saatgut-Verordnung vom 7. Dezember 199858:
+3. Saatgut-Verordnung vom 7. Dezember 199856:
 Art. 9a
 ...
 Art. 9b
 ...
 
+54
+55
 56
-57
-58
 
 30
 
@@ -2125,11 +2133,11 @@ Freisetzungsverordnung
 Art. 17 Abs. 4bis
 ...
 
-4. Pflanzenschutzmittel-Verordnung vom 23. Juni 199959:
+4. Pflanzenschutzmittel-Verordnung vom 23. Juni 199957:
 Art. 10 Abs. 2–4
 ...
 
-5. Dünger-Verordnung vom 26. Januar 199460:
+5. Dünger-Verordnung vom 26. Januar 199458:
 Art. 11 Abs. 1 Bst. c und 3
 ...
 Art. 12a
@@ -2137,7 +2145,7 @@ Art. 12a
 Art. 19 Abs. 1bis
 ...
 
-6. Futtermittel-Verordnung vom 26. Mai 199961:
+6. Futtermittel-Verordnung vom 26. Mai 199959:
 Art. 6 Abs. 2 Bst. b und 4
 ...
 Art. 17 Abs. 3
@@ -2145,9 +2153,9 @@ Art. 17 Abs. 3
 Art. 18 Abs. 2
 ...
 
+57
+58
 59
-60
-61
 
 SR 916.161. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1994 700, 1999 303 Ziff. I 14. AS 2001 522 Art. 33]
@@ -2159,7 +2167,7 @@ SR 916.307. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Schutz des ökologischen Gleichgewichts
 
-7. Verordnung vom 27. Juni 199562 über die immunbiologischen
+7. Verordnung vom 27. Juni 199560 über die immunbiologischen
 Erzeugnisse für den tierärztlichen Gebrauch:
 Art. 11 Abs. 2 Bst. l
 ...
@@ -2170,7 +2178,7 @@ Art. 13 Abs. 1 zweiter Satz
 Art. 26 Abs. 2
 ...
 
-62
+60
 
 32
 
