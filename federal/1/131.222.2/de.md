@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2001-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20011211/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20011211-de-pdf-a.pdf"
+version: "2002-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20020923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20020923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Landschaft
 
 131.222.2
 
-vom 17. Mai 1984 (Stand am 28. Dezember 2001)
+vom 17. Mai 1984 (Stand am 22. Oktober 2002)
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt,
@@ -90,9 +90,9 @@ Zweiter Abschnitt: Persönliche Rechte und Pflichten
 Menschenwürde
 
 1 Die Würde des Menschen ist unantastbar.
-2 Sie zu achten ist Verpflichtung aller, sie zu schützen vornehmste Aufgabe staatli-
+2 Sie zu achten ist Verpflichtung aller, sie zu schützen vornehmste Aufgabe staat-
 
-cher Gewalt.
+licher Gewalt.
 
 2. Grundrechte
 §6
@@ -165,14 +165,14 @@ oder religiösen Überzeugung benachteiligt oder bevorzugt werden.
 
 Gleichberechtigung von Frau und Mann
 
-1 Frau
+1 Frau und Mann
 
-und Mann sind gleichberechtigt. Kanton und Gemeinden sorgen für ihre
+sind gleichberechtigt. Kanton und Gemeinden sorgen für ihre
+
 Gleichstellung.
-
 2 Alle in dieser Verfassung verankerten persönlichen Rechte und Pflichten sowie die
-
 Volksrechte gelten für Frauen und Männer gleichermassen.
+
 §9
 
 Rechtsschutz
@@ -242,10 +242,13 @@ Verantwortlichkeit und Schadenersatz
 ursacht haben.
 2 Sie haften auch für den Schaden, den ihre Organe rechtmässig verursacht haben,
 
-wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen.
-3 Bei unbegründeter, schwerer Beschränkung der persönlichen Freiheit besteht An-
+wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht
+zugemutet werden kann, den Schaden selbst zu tragen.
+3 Bei
 
-spruch auf Schadenersatz und Genugtuung.
+unbegründeter, schwerer Beschränkung der persönlichen Freiheit besteht
+Anspruch auf Schadenersatz und Genugtuung.
+
 4 Enteignungen und erhebliche Eigentumsbeschränkungen werden im Umfang der
 
 Beschränkung entschädigt.
@@ -271,7 +274,6 @@ wiegende Einschränkungen müssen im Gesetz ausdrücklich vorgesehen sein. Vorbe
 
 Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
 4 Verhaftungen, Durchsuchungen und Beschlagnahmungen dürfen nur in den vom
-
 Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und
 andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
 
@@ -290,13 +292,14 @@ Existenzgarantie und soziale Sicherheit
 
 schenwürdiges Leben erforderlichen Mittel.
 2 Kanton und Gemeinden schützen insbesondere Menschen, die wegen ihres Alters,
-
 ihrer Gesundheit sowie ihrer wirtschaftlichen oder sozialen Lage Hilfe brauchen.
+
 § 17
 
 Recht auf Bildung, Arbeit, Wohnung
 
-Kanton und Gemeinden streben im Rahmen ihrer Zuständigkeiten und der verfügbaren Mittel sowie in Ergänzung der persönlichen Verantwortung und Initiative danach, dass:
+Kanton und Gemeinden streben im Rahmen ihrer Zuständigkeiten und der verfügbaren Mittel sowie in Ergänzung der persönlichen Verantwortung und Initiative
+danach, dass:
 a.
 
 jeder sich nach seinen Fähigkeiten und Neigungen bilden und weiterbilden
@@ -355,9 +358,9 @@ Dritter Abschnitt: Volksrechte
 Voraussetzungen
 
 1 Das Stimmrecht ist gewährleistet.
-2 Stimmberechtigt ist, wer das Schweizer Bürgerrecht besitzt, das 18. Altersjahr zu-
-
-rückgelegt hat, im Kanton Basel-Landschaft politischen Wohnsitz hat und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
+2 Stimmberechtigt ist, wer das Schweizer Bürgerrecht besitzt, das 18. Altersjahr
+zurückgelegt hat, im Kanton Basel-Landschaft politischen Wohnsitz hat und nicht
+wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
 3 Das Stimmrecht der Auslandschweizer und die Stimmberechtigung in den Bürger-
 
 gemeinden werden durch das Gesetz geregelt.
@@ -392,9 +395,7 @@ Ausübung
 
 recht in Angelegenheiten des Kantons und der Gemeinde.
 3 Bei Wahlen und Abstimmungen an der Urne ist das Stimmgeheimnis zu wahren.
-4 Kanton und Gemeinden sorgen dafür, dass das Stimmrecht
-
-ohne unzumutbaren
+4 Kanton und Gemeinden sorgen dafür, dass das Stimmrecht ohne unzumutbaren
 
 Aufwand ausgeübt werden kann.
 
@@ -460,16 +461,16 @@ den Gemeindepräsidenten.
 
 Gemeindeversammlung vorsehen.
 3 Die Gemeinden können in der Gemeindeordnung vorsehen, dass Mitglieder ihrer
-
 Behörden nach Ablauf einer bestimmten Amtszeit für die nächstfolgende Amtszeit
 nicht wiederwählbar sind.2
+
 § 27
 
 Wahlverfahren
 
-1 Der Landrat und die Einwohnerräte werden nach dem Verhältniswahlverfahren ge-
+1 Der Landrat und die Einwohnerräte werden nach dem Verhältniswahlverfahren
 
-wählt.
+gewählt.
 2 Für alle anderen Behörden gilt das Mehrheitswahlverfahren, sofern die Gemeinde-
 
 ordnung nicht das Verhältniswahlverfahren vorschreibt.
@@ -483,9 +484,7 @@ Grundsätze
 
 Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen
 stellen.
-2 Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Es wird aus-
-
-drücklich als Verfassungs- oder Gesetzesinitiative eingereicht.
+2 Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Es wird ausdrücklich als Verfassungs- oder Gesetzesinitiative eingereicht.
 3 Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im
 
 Sinne des Begehrens auszuarbeiten.
@@ -502,11 +501,9 @@ vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 3 1107).
 Kantonsverfassungen
 
 4 Das Begehren auf Totalrevision der Verfassung darf weder Richtlinien noch einen
-
 Entwurf enthalten.
-5 Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzurei-
+5 Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzureichen, richtet sich nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
 
-chen, richtet sich nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
 § 29
 
 Verfahren
@@ -514,9 +511,10 @@ Verfahren
 1 Der Landrat erklärt unmögliche oder offensichtlich rechtswidrige Volksbegehren
 
 für ungültig.
-2 Formulierte Begehren werden in Form und Inhalt unverändert innert zweier Jahre
+2 Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten
 
-dem Volk zur Abstimmung vorgelegt.
+dem Volk zur Abstimmung vorgelegt. Das Gesetz regelt die Ausnahmen und die
+Säumnisfolgen.3
 3 Nichtformulierte Begehren werden innert zweier Jahre dem Volk zur Abstimmung
 
 vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat
@@ -526,11 +524,17 @@ der Verfassung oder des Gesetzes.
 4 Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
 4. Volksabstimmungen
-§ 303
+§ 304
 
 Obligatorische Abstimmungen
 
 Der obligatorischen Volksabstimmung unterliegen:
+
+3
+4
+
+8
+
 a.
 
 Verfassungsänderungen und Staatsverträge mit verfassungsänderndem Inhalt;
@@ -554,18 +558,8 @@ e.
 Beschlüsse der Gemeindeversammlung und des Einwohnerrates nach den
 Bestimmungen des Gesetzes und der Gemeindeordnung.
 
-§ 31
-
-Fakultative Abstimmungen
-
-1 Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unter-
-
-breitet:
-
-3
-
-8
-
+Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
 Angenommen in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
 
@@ -573,6 +567,13 @@ Angenommen in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vo
 
 Basel-Landschaft
 
+§ 31
+
+Fakultative Abstimmungen
+
+1 Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unter-
+
+breitet:
 a.
 
 durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte
@@ -584,28 +585,28 @@ Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als
 500 000 Franken oder über neue jährlich wiederkehrende Ausgaben von
 mehr als 50 000 Franken,
 
-c.4 Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der
+c.5 Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der
 obligatorischen Volksabstimmung unterliegen.
 2 Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
-3 Beschlüsse der Gemeindeversammlung und des Einwohnerrates unterliegen der fa-
+3 Beschlüsse der Gemeindeversammlung und des Einwohnerrates unterliegen der
 
-kultativen Volksabstimmung nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
+fakultativen Volksabstimmung nach den Bestimmungen des Gesetzes und der
+Gemeindeordnung.
 § 32
 
 Besondere Abstimmungen
 
-1 Beim Erlass von
+1 Beim Erlass von Verfassungs- und Gesetzesbestimmungen sowie bei Planungs-
 
-Verfassungs- und Gesetzesbestimmungen sowie bei Planungsbeschlüssen können Volksabstimmungen über Grundsatzfragen durchgeführt werden. Dabei ist die Vorlage von Varianten zulässig.
-
+beschlüssen können Volksabstimmungen über Grundsatzfragen durchgeführt werden.
+Dabei ist die Vorlage von Varianten zulässig.
 2 Die
 
 Behörden sind bei der Ausarbeitung der Vorlagen an die Ergebnisse von
 Grundsatzabstimmungen gebunden.
-
 3 Bei der Vorlage von Erlassen oder Beschlüssen kann neben der Abstimmung über
-
 das Ganze auch eine solche über einzelne Bestimmungen durchgeführt werden.
+
 § 33
 
 Verfahren bei Mehrfachabstimmungen
@@ -626,7 +627,7 @@ Mit der Stimmabgabe soll der Stimmberechtigte zum Ausdruck bringen können, welc
 
 3 Eine Vorlage bedarf zu ihrer Annahme der Mehrheit der gültigen Stimmen.
 
-4
+5
 
 Angenommen in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
@@ -642,15 +643,14 @@ Kantonsverfassungen
 
 Anhörung
 
-1 Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates wird die Öf-
+1 Bei
 
-fentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form anzuhören. Jeder kann Vorschläge unterbreiten.
-2 Bei Vorlagen, die der Volksabstimmung offenstehen, werden die politischen Par-
+der Vorbereitung von Erlassen und Beschlüssen des Landrates wird die
+Öffentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form anzuhören. Jeder kann Vorschläge unterbreiten.
+2 Bei Vorlagen, die der Volksabstimmung offenstehen, werden die politischen Parteien und interessierte Organisationen zur Vernehmlassung eingeladen.
+3 Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten
+sicher.
 
-teien und interessierte Organisationen zur Vernehmlassung eingeladen.
-3 Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten si-
-
-cher.
 § 35
 
 Politische Parteien und Organisationen
@@ -672,9 +672,8 @@ und gesamthafte Betätigung in einem erheblichen Teil des Kantons ausweisen und
 1 Die Befugnis zum Erlass grundlegender und wichtiger Bestimmungen darf vom
 
 Gesetzgeber nicht auf andere Organe übertragen werden.
-2 Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermäch-
+2 Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, Ausgaben endgültig zu beschliessen. Davon ausgenommen sind Ausgaben für Investitionen, die den Betrag von einer Million Franken übersteigen.
 
-tigt werden, Ausgaben endgültig zu beschliessen. Davon ausgenommen sind Ausgaben für Investitionen, die den Betrag von einer Million Franken übersteigen.
 § 37
 
 Gerichtliche Kontrolle
@@ -682,7 +681,6 @@ Gerichtliche Kontrolle
 1 Jeder
 
 Stimmberechtigte kann wegen Verletzung des Stimmrechts beim Verfassungsgericht Beschwerde führen.
-
 2 Insbesondere kann angefochten werden:
 
 10
@@ -733,7 +731,7 @@ derlich.
 Hauptort
 
 1 Hauptort des Kantons Basel-Landschaft ist Liestal.
-2 Landrat, Regierungsrat und oberste kantonale Gerichte haben ihren Sitz in Liestal.
+2 Landrat, Regierungsrat und Kantonsgericht haben ihren Sitz in Liestal.6
 
 2. Bezirke und Kreise
 § 41
@@ -745,20 +743,15 @@ Verwaltungsbezirke
 von Aufgaben der kantonalen Verwaltung.
 2 Der Kanton ist in die Verwaltungsbezirke Arlesheim, Laufen, Liestal, Sissach und
 
-Waldenburg eingeteilt.5
+Waldenburg eingeteilt.7
 3 Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Verwaltungsbezirken.
-
 Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
-§ 42
 
-Gerichtsbezirke
+6
+7
 
-1 Gerichtsbezirke sind dezentralisierte Gebietsorganisationen für Aufgaben der Zivil-
-
-und Strafrechtspflege.
-
-5
-
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
 Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
 vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
 
@@ -766,22 +759,27 @@ vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
 
 131.222.2
 
+§ 42
+
 Kantonsverfassungen
 
-2 Der Kanton ist in die Gerichtsbezirke Arlesheim, Laufen, Liestal, Sissach, Gelter-
+Gerichtsbezirke
 
-kinden und Waldenburg eingeteilt.6
-3 Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Gerichtsbezirken. Ge-
+1 Gerichtsbezirke sind dezentralisierte Gebietsorganisationen für Aufgaben der Zivil-
 
-meinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
+rechtspflege.8
+2 Der Kanton ist in die Gerichtsbezirke Arlesheim, Laufen, Liestal, Sissach, Gelterkinden und Waldenburg eingeteilt.9
+3 Das
+
+Gesetz regelt die Zugehörigkeit der Gemeinden zu den Gerichtsbezirken.
+Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
 § 43
 
 Wahlkreise
 
-1 Kantons-
+1 Kantons- und Bezirkswahlen sowie kantonale Abstimmungen werden in Wahl-
 
-und Bezirkswahlen sowie kantonale Abstimmungen werden in Wahlkreisen innerhalb der Bezirksgrenzen durchgeführt.
-
+kreisen innerhalb der Bezirksgrenzen durchgeführt.
 2 Das Gesetz regelt Bestand, Aufgaben und Organisation der Wahlkreise.
 
 3. Gemeinden
@@ -790,12 +788,10 @@ und Bezirkswahlen sowie kantonale Abstimmungen werden in Wahlkreisen innerhalb d
 Stellung und Aufgaben
 
 1 Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
-2 Die Einwohnergemeinden erfüllen die Aufgaben von lokaler
+2 Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit
 
-Bedeutung, soweit
 diese nicht in die Zuständigkeit anderer Organisationen fallen, und die ihnen vom
 Kanton übertragenen Obliegenheiten.
-
 3 Die Bürgergemeinden verleihen das Bürgerrecht, fördern das Kulturleben, verwalten das
 Bürgergut und bewirtschaften ihre Waldungen. Sie arbeiten mit den Einwohnergemeinden zusammen.
 4 Wo keine Bürgergemeinde besteht, verleiht die Einwohnergemeinde das Bürger-
@@ -809,7 +805,25 @@ Selbständigkeit
 
 organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu
 wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen
-und ihre öffentlichen Sachen selbstständig zu verwalten.7
+und ihre öffentlichen Sachen selbstständig zu verwalten.10
+
+8
+9
+10
+
+12
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
+vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+131.222.2
+
+Basel-Landschaft
+
 2 Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden.
 
 Der Gesetzgeber gewährt ihnen möglichst grosse Handlungsfreiheit.
@@ -821,24 +835,9 @@ Bestand
 
 1 Für den Zusammenschluss und die Aufteilung von Einwohnergemeinden sowie für
 
-Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Ge-
-
-6
-7
-
-12
-
-Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
-vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
-
-meinden und allenfalls der betroffenen Gemeindeteile sowie die Genehmigung des
-Landrates erforderlich.
+Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen
+Gemeinden und allenfalls der betroffenen Gemeindeteile sowie die Genehmigung
+des Landrates erforderlich.
 2 Für Grenzbereinigungen zwischen Einwohnergemeinden ist die Genehmigung des
 
 Regierungsrates erforderlich.
@@ -846,9 +845,12 @@ Regierungsrates erforderlich.
 
 de es an der Urne beschliessen. Der Beschluss der Bürgergemeinde bedarf der
 Mehrheit von zwei Dritteln der Stimmenden.
-4 Besteht keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche ge-
+4 Besteht
 
-gründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an der Abstimmung teilnehmenden Bürger beschliessen.
+keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche
+gegründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an der
+Abstimmung teilnehmenden Bürger beschliessen.
+
 § 47
 
 Organisation
@@ -874,11 +876,17 @@ bilden sowie Anstalten und Amtsstellen gemeinsam führen. Gründung und Satzunge
 3 Ausnahmsweise kann der Landrat Gemeinden verpflichten, bestehenden Zweck-
 
 verbänden beizutreten oder neue zu bilden.
-4 Die
+4 Die Mitwirkungsrechte der Stimmberechtigten in den Zweckverbänden sind zu
 
-Mitwirkungsrechte der Stimmberechtigten in den Zweckverbänden sind zu
 wahren.
+
+13
+
+131.222.2
+
 § 49
+
+Kantonsverfassungen
 
 Mitwirkung im Kanton
 
@@ -892,34 +900,25 @@ b.
 
 auf Durchführung einer fakultativen Volksabstimmung.
 
-2 Voraussetzungen
-
-und Verfahren richten sich nach den Bestimmungen über die
+2 Voraussetzungen und Verfahren richten sich nach den Bestimmungen über die
 
 Volksbegehren.
-3 Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates und des Regie-
-
-rungsrates sind die betroffenen Gemeinden rechtzeitig anzuhören.
-
-13
-
-131.222.2
-
-Kantonsverfassungen
+3 Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates und des Regierungsrates sind die betroffenen Gemeinden rechtzeitig anzuhören.
 
 Fünfter Abschnitt: Kantonale Behörden und ihre Funktionen
 1. Allgemeine Bestimmungen
-§ 49a8
+§ 49a11
 
 Grundsatz
 
-Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode bestimmt.
+Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode
+bestimmt.
 1
 
 2 Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die Wahl
 auf Amtsperiode vorsehen.
 
-§ 509
+§ 5012
 
 Voraussetzungen der Wahl oder Anstellung
 
@@ -940,14 +939,31 @@ Es kann für die Wahl oder Anstellung weitere Voraussetzungen verlangen.
 
 Unvereinbarkeit
 
-1 Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Richter, Er-
+1 Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Rich-
 
-satzrichter und Gerichtsschreiber des Obergerichts und des Verwaltungsgerichts
-können nur einer dieser Behörden angehören.
+terinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.13
 2 Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der
 
-erstinstanzlichen Gerichte, Mitglieder von Behörden selbstständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können
-dem Landrat nicht angehören.10
+erstinstanzlichen Gerichte, Mitglieder von Behörden selbstständiger kantonaler
+
+11
+12
+13
+
+14
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+
+131.222.2
+
+Basel-Landschaft
+
+Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören.14
 3 Das Nähere bestimmt das Gesetz. Es kam weitere Unvereinbarkeiten für andere
 
 Behörden festlegen.
@@ -956,25 +972,7 @@ Behörden festlegen.
 Verwandtenausschluss
 
 Allen Behörden, ausser dem Landrat, dürfen Eltern und Kinder, Geschwister, Ehegatten, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder nicht gleichzeitig angehören.
-
-8
-9
-10
-
-14
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
-
-§ 5311
+§ 5315
 
 Amtsperiode
 
@@ -986,16 +984,16 @@ Amtszeitbeschränkung
 
 1 Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für
 
-die nächstfolgende Amtsperiode nicht wählbar.12
+die nächstfolgende Amtsperiode nicht wählbar.16
 2 Angebrochene Amtsperioden sind ganzen gleichgestellt.
 
 § 55
 
 Öffentlichkeit
 
-1 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen be-
+1 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen
 
-stimmt das Gesetz.
+bestimmt das Gesetz.
 2 Jeder kann Akten einsehen, die sich auf einen in die Zuständigkeit des Landrates
 
 fallenden Gegenstand beziehen. Ausnahmen, die aufgrund schutzwürdiger öffentlicher
@@ -1009,7 +1007,25 @@ deren Geheimhaltung erfordern.
 Information
 
 Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
+
+14
+15
+16
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 5. März 1989. Gewährleistungsbeschluss
+vom 4. Dez. 1989 (BBl 1989 III 1720 719).
+
+15
+
+131.222.2
+
 § 57
+
+Kantonsverfassungen
 
 Amtssprache
 
@@ -1023,38 +1039,22 @@ Ausstand
 
 1 Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften,
 
-die sie unmittelbar betreffen, in den Ausstand.13
+die sie unmittelbar betreffen, in den Ausstand.17
 2 Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
-
-11
-12
-13
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 5. März 1989. Gewährleistungsbeschluss
-vom 4. Dez. 1989 (BBl 1989 III 1720 719).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-15
-
-131.222.2
 
 § 59
 
-Kantonsverfassungen
-
 Amtsgelübde
 
-Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gesetz.
+Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und
+Gesetz.
 § 60
 
 Verantwortlichkeiten
 
 1 Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mit-
 
-arbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.14
+arbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.18
 2 Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder
 
 des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der
@@ -1069,7 +1069,7 @@ Stellung
 1 Der Landrat ist die gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht
 
 über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
-2 Er besteht aus 90 Mitgliedern.15
+2 Er besteht aus 90 Mitgliedern.19
 
 § 62
 
@@ -1077,6 +1077,23 @@ Unabhängigkeit
 
 1 Die Mitglieder des Landrates beraten und stimmen ohne Instruktionen.
 2 Sie müssen ihre Verpflichtungen gegenüber Interessenorganisationen offenlegen.
+
+17
+18
+19
+
+16
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
+vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+
+131.222.2
+
+Basel-Landschaft
 
 § 63
 
@@ -1087,25 +1104,10 @@ Rechtsetzung
 des Gesetzes.
 2 Gesetze werden zweimal beraten.
 3 Der Landrat kann ausführende Bestimmungen in der Form des Dekretes erlassen,
-
 soweit ein Gesetz ausdrücklich dazu ermächtigt. Dekrete unterliegen der Volksabstimmung nicht.
 4 Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können ausnahmsweise sofort in
 Kraft gesetzt werden, wenn es der Landrat mit der Mehrheit von zwei Dritteln der
 anwesenden Mitglieder beschliesst. Die Volksabstimmung findet innert sechs Monaten nach Inkrafttreten statt.
-
-14
-15
-
-16
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
-vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
-
-131.222.2
-
-Basel-Landschaft
 
 § 64
 
@@ -1128,18 +1130,17 @@ Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der
 Landrat diese gleichzeitig mit der Genehmigung vor.
 
 3 Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung
-unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
 
+unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
 § 65
 
 Planung
 
-1 Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbe-
+1 Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, ins-
 
-sondere das Regierungsprogramm und den Finanzplan. Er erlässt die kantonalen
+besondere das Regierungsprogramm und den Finanzplan. Er erlässt die kantonalen
 Richtpläne.
 2 Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden.
-
 Abweichungen vom Plan bedürfen einer Planänderung.
 3 Der Landrat nimmt Kenntnis vom Jahresprogramm des Regierungsrates.
 
@@ -1160,7 +1161,13 @@ c.
 
 nimmt die Staatsrechnung ab.
 
+17
+
+131.222.2
+
 § 67
+
+Kantonsverfassungen
 
 Weitere Zuständigkeiten
 
@@ -1188,12 +1195,8 @@ e.
 
 wählt den Regierungspräsidenten und den Vizepräsidenten für ein Jahr sowie
 die Präsidenten, Vizepräsidenten und die übrigen Mitglieder der kantonalen
-Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen Geschworenen für eine Amtsperiode,
-17
-
-131.222.2
-
-Kantonsverfassungen
+Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen
+Geschworenen für eine Amtsperiode,
 
 f.
 
@@ -1236,6 +1239,12 @@ mit Regierungsrat und obersten Gerichten.
 
 rensbestimmungen.
 
+18
+
+131.222.2
+
+Basel-Landschaft
+
 3. Regierungsrat und Verwaltung
 § 71
 
@@ -1257,13 +1266,6 @@ sein.
 2 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
 
 angehören.
-
-18
-
-131.222.2
-
-Basel-Landschaft
-
 § 73
 
 Planung
@@ -1271,9 +1273,10 @@ Planung
 1 Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Han-
 
 delns. Er plant und koordiniert die staatlichen Tätigkeiten.
-2 Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Fi-
+2 Er
 
-nanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
+erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen
+Finanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
 3 Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung
 
 im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag
@@ -1284,9 +1287,9 @@ zur Kenntnisnahme vor.
 
 Rechtsetzung
 
-1 Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen, Gesetzen
+1 Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen, Geset-
 
-und Dekreten vor.
+zen und Dekreten vor.
 2 Er
 
 erlässt Verordnungen auf der Grundlage und im Rahmen der Gesetze und
@@ -1305,11 +1308,17 @@ Finanzbeschlüsse
 Regierungsrat ist befugt, neue einmalige Ausgaben bis zum Betrag von
 50 000 Franken zu beschliessen sowie fremde Gelder im Rahmen von Finanzplan
 und Voranschlag aufzunehmen.
-
 2 Er verfügt über das Finanzvermögen.
-3 Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Regeln
 
+19
+
+131.222.2
+
+Kantonsverfassungen
+
+3 Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Regeln
 über die Ausgabenbefugnisse, sofern sie nicht ausschliesslich der Kapitalanlage dienen.
+
 § 76
 
 Leitung und Verwaltung
@@ -1322,16 +1331,9 @@ ren Träger öffentlicher Aufgaben.
 Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
 3 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.
 4 Er versagt Erlassen die Anwendung, wenn sie dem Bundesrecht oder kantonalem
-
 Verfassungs- oder Gesetzesrecht widersprechen.
 
-19
-
-131.222.2
-
 § 77
-
-Kantonsverfassungen
 
 Weitere Zuständigkeiten
 
@@ -1370,9 +1372,8 @@ den.
 Kollegialbehörde
 
 1 Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
-2 Der Regierungspräsident führt den Vorsitz. Er leitet die Arbeit und betreut die Re-
-
-gierungsobliegenheiten.
+2 Der Regierungspräsident führt den Vorsitz. Er leitet die Arbeit und betreut die
+Regierungsobliegenheiten.
 3 Durch
 
 Gesetz können bestimmte Entscheidungsbefugnisse des Regierungsrates
@@ -1381,17 +1382,21 @@ dem Regierungspräsidenten übertragen werden.
 
 Kantonale Verwaltung
 
-1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei. Be-
+1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.
 
-zirksorgane sind die Bezirksstatthalterämter und die Bezirksschreibereien.
+Bezirksorgane sind die Bezirksstatthalterämter und die Bezirksschreibereien.
 2 Jedes Mitglied des Regierungsrates steht einer Direktion vor.
-3 Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabs-
+3 Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 
-stelle zur Verfügung. Sie wird vom Landschreiber geleitet.
+20
+
+131.222.2
+
+Basel-Landschaft
+
 4 Das
 
 Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimmberechtigten im Nebenamt wählbar sind.
-
 § 80
 
 Andere Träger öffentlicher Aufgaben
@@ -1406,13 +1411,6 @@ kantonalen und interkommunalen Organisationen, gemischtwirtschaftlichen Unterneh
 4 Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungsrat
 
 müssen in jedem Fall sichergestellt sein.
-
-20
-
-131.222.2
-
-Basel-Landschaft
-
 § 81
 
 Organisation und Verfahren
@@ -1424,14 +1422,14 @@ a.
 die Grundzüge der Organisation des Regierungsrates und der kantonalen
 Verwaltung,
 
-b.16 die Grundzüge des Personalrechts,
+b.20 die Grundzüge des Personalrechts,
 c.
 
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-2 Weitere
+2 Weitere Organisations- und Verfahrensbestimmungen sind in der Geschäftsord-
 
-Organisations- und Verfahrensbestimmungen sind in der Geschäftsordnung des Regierungsrates und in Verordnungen enthalten.
+nung des Regierungsrates und in Verordnungen enthalten.
 
 4. Gerichte
 § 82
@@ -1441,11 +1439,29 @@ Stellung und Unabhängigkeit
 1 Alle Gerichte sind nur an das Recht gebunden und in ihren Entscheidungen unab-
 
 hängig.
-2 Sie leiten die Justizverwaltung.
-3 Obergericht und Verwaltungsgericht vertreten die ihnen zugeordneten Gerichte im
+2 Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von Ausfüh-
 
-Verkehr mit anderen Behörden.
+rungsbestimmungen ermächtigt werden.21
+3 Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.22
+
+20
+21
+22
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+
+21
+
+131.222.2
+
 § 83
+
+Kantonsverfassungen
 
 Zivilgerichtsbarkeit
 
@@ -1459,9 +1475,9 @@ b.
 
 die Bezirksgerichte,
 
-c.
+c.23
 
-das Obergericht.
+das Kantonsgericht.
 
 2 Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
 3 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
@@ -1474,71 +1490,78 @@ Strafrechtspflege
 
 1 Die Strafgerichtsbarkeit wird insbesondere ausgeübt durch:
 
-a.17 die Bezirksstatthalterämter und das Besondere Untersuchungsrichteramt;
-b.18 das Verfahrensgericht in Strafsachen;
-16
-17
-18
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss
-vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 2 3529).
-Angenommen in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss
-vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 2 3529).
-
-21
-
-131.222.2
-
-Kantonsverfassungen
-
+a.24 die Bezirksstatthalterämter und das Besondere Untersuchungsrichteramt;
+b.25 das Verfahrensgericht in Strafsachen;
 c.
 
 das Strafgericht;
 
-d.
-
-das Obergericht.
-
+d.26 das Kantonsgericht.
 2 Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Bezirksstatthalterämter
 
-und das Besondere Untersuchungsrichteramt.19
+und das Besondere Untersuchungsrichteramt.27
 3 Das Gesetz regelt die richterlichen Funktionen der Strafverfolgungsbehörden sowie
 
 die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
 4 Die Jugendstrafrechtspflege wird durch ein besonderes Gesetz geregelt.
 
-§ 85
+§ 8528
 
 Verwaltungsgerichtsbarkeit
 
 1 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
+23
+24
+25
+26
+27
+28
+
+22
+
 a.
 
-die Steuerrekurskommission,
+das Steuer- und Enteignungsgericht,
 
 b.
 
-das Enteignungsgericht,
+Aufgehoben
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss
+vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 2 3529).
+Angenommen in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss
+vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 2 3529).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
+10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+
+131.222.2
+
+Basel-Landschaft
 
 c.
 
-das Versicherungsgericht,
+Aufgehoben
 
 d.
 
-das Verwaltungsgericht.
+das Kantonsgericht.
 
-2 Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgericht entscheidet das Verwaltungsgericht.
+2 Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht
+entscheidet das Kantonsgericht.
 
 § 86
 
 Verfassungsgerichtsbarkeit
 
-1 Die Verfassungsgerichtsbarkeit wird durch das Verwaltungsgericht ausgeübt.
-2 Das Verwaltungsgericht beurteilt als Verfassungsgericht:
+1 Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.29
+2 Das Kantonsgericht beurteilt als Verfassungsgericht:30
 
 a.
 
@@ -1557,7 +1580,8 @@ Beschwerden wegen Verletzung der Gemeindeautonomie.
 
 a.
 
-Verfassungsbestimmungen und Gesetze, ausgenommen im Falle ihrer Anwendung,
+Verfassungsbestimmungen und Gesetze, ausgenommen im Falle ihrer
+Anwendung,
 
 b.
 
@@ -1572,26 +1596,40 @@ die Dringlicherklärung eines Gesetzes.
 
 Organisation und Verfahren
 
-1 Das Gesetz regelt Organisation, Zuständigkeit und Verfahren der Gerichte. Die zu-
+1 Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Ver-
 
-verlässige und rasche Abwicklung der Verfahren muss gewährleistet sein.
-19
-
-22
-
-Angenommen in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
-10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
-
+fahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss
+gewährleistet sein.31
 2 Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbar-
 
 keiten eingesetzt werden.
-3 Obergericht und Verwaltungsgericht üben je in ihrem Bereich die Aufsicht über die
+3 Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet
 
-Gerichte im Kanton aus und erstatten dem Landrat jährlich Bericht.
+dem Landrat jährlich Bericht.32
+4 Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.33
+
+29
+30
+31
+32
+33
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+
+23
+
+131.222.2
+
+Kantonsverfassungen
 
 5. Ombudsman
 § 88
@@ -1602,9 +1640,8 @@ Stellung und Unabhängigkeit
 
 keit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
 2 Er ist nicht an Weisungen anderer Behörden gebunden.
-3 Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewer-
+3 Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewerbes oder einer leitenden Stellung in einer politischen Partei.
 
-bes oder einer leitenden Stellung in einer politischen Partei.
 § 89
 
 Aufgaben
@@ -1613,11 +1650,12 @@ Aufgaben
 
 ten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
 2 Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen
+
 und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
 3 Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er
 
 unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden
-oder Mitarbeiterinnen und Mitarbeiter.20
+oder Mitarbeiterinnen und Mitarbeiter.34
 4 Er erstattet dem Landrat mindestens jährlich Bericht.
 
 Sechster Abschnitt: Öffentliche Aufgaben
@@ -1635,16 +1673,6 @@ Zusammenarbeit
 
 Der Kanton arbeitet bei der Erfüllung der öffentlichen Aufgaben mit den Gemeinden
 zusammen.
-20
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-23
-
-131.222.2
-
-Kantonsverfassungen
 
 2. Öffentliche Sicherheit und Katastrophenvorsorge
 § 92
@@ -1652,6 +1680,17 @@ Kantonsverfassungen
 Öffentliche Sicherheit
 
 Kanton und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit.
+34
+
+24
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+131.222.2
+
+Basel-Landschaft
+
 § 93
 
 Katastrophenvorsorge
@@ -1663,10 +1702,10 @@ Kanton und Gemeinden treffen Massnahmen zur Katastrophenvorsorge und zur Aufrech
 
 Grundsätze des Schulwesens
 
-1 Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den Fä-
+1 Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den
 
-higkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist
-für Schülerinnen und Schüler gleich.
+Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot
+ist für Schülerinnen und Schüler gleich.
 2 Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern sind
 
 von gegenseitiger Achtung der Rechte und der Persönlichkeit getragen.
@@ -1693,22 +1732,15 @@ schaft durch eine der Behinderung angepasste Schulbildung.
 
 Schulträger
 
-1 Das Gesetz regelt die Trägerschaft der öffentlichen Schulen und anderer öffentli-
+1 Das Gesetz regelt die Trägerschaft der öffentlichen Schulen und anderer öffent-
 
-cher Institutionen, die der Erziehung oder der Berufsausbildung dienen.
+licher Institutionen, die der Erziehung oder der Berufsausbildung dienen.
 2 Der Kanton unterstützt die Gemeinden bei der Erfüllung ihrer Aufgaben im Schul-
 
 bereich.
 3 Er kann mit anderen Kantonen Verträge abschliessen sowie Schulen und Lehran-
 
 stalten gemeinsam führen.
-
-24
-
-131.222.2
-
-Basel-Landschaft
-
 § 97
 
 Berufs- und Erwachsenenbildung
@@ -1719,7 +1751,13 @@ Berufs- und Erwachsenenbildung
 bildung der Lehrlinge.
 3 Kanton und Gemeinden fördern die Erwachsenenbildung.
 
+25
+
+131.222.2
+
 § 98
+
+Kantonsverfassungen
 
 Hoch- und Fachschulen
 
@@ -1756,9 +1794,10 @@ sowie kulturelle Bestrebungen und Tätigkeiten.
 2 Sie bemühen sich, Erkenntnisse und Leistungen aus Kunst und Wissenschaft allen
 
 zugänglich zu machen.
-3 Sie können Einrichtungen der Kulturpflege unterhalten und Bestrebungen zur Ge-
+3 Sie
 
-staltung der Freizeit unterstützen.
+können Einrichtungen der Kulturpflege unterhalten und Bestrebungen zur
+Gestaltung der Freizeit unterstützen.
 § 102
 
 Natur- und Heimatschutz
@@ -1766,16 +1805,9 @@ Natur- und Heimatschutz
 1 Kanton und Gemeinden fördern den Natur- und Heimatschutz und die Denkmal-
 
 pflege.
-2 Sie
+2 Sie schützen erhaltenswerte Landschafts- und Ortsbilder sowie Naturdenkmäler
 
-schützen erhaltenswerte Landschafts- und Ortsbilder sowie Naturdenkmäler
 und Kulturgüter.
-
-25
-
-131.222.2
-
-Kantonsverfassungen
 
 4. Soziale Sicherheit
 § 103
@@ -1788,6 +1820,13 @@ hilfsbedürftige Menschen.
 2 Sie sind insbesondere bestrebt, sozialen Notlagen vorzubeugen, deren Ursachen zu
 
 beseitigen und deren Folgen zu beheben. Sie fördern die Vorkehren zur Selbsthilfe.
+
+26
+
+131.222.2
+
+Basel-Landschaft
+
 3 Sie können Vorsorge- und Fürsorgeeinrichtungen schaffen oder unterstützen sowie
 
 die Leistungen des Bundes für die soziale Sicherheit ergänzen.
@@ -1798,9 +1837,10 @@ Arbeit
 1 Der Kanton erlässt im Rahmen des Bundesrechts Vorschriften über das Arbeitsver-
 
 hältnis und den Schutz der Arbeitnehmer.
-2 Kanton und Gemeinden treffen Vorkehren, Arbeitslosigkeit zu vermeiden und de-
+2 Kanton
 
-ren Folgen zu mildern. Sie sorgen insbesondere für Arbeitsvermittlung.
+und Gemeinden treffen Vorkehren, Arbeitslosigkeit zu vermeiden und
+deren Folgen zu mildern. Sie sorgen insbesondere für Arbeitsvermittlung.
 3 Der Kanton trifft und unterstützt Massnahmen zur beruflichen Umschulung.
 4 Er kann bei Streitigkeiten zwischen den Sozialpartnern vermitteln.
 
@@ -1808,7 +1848,8 @@ ren Folgen zu mildern. Sie sorgen insbesondere für Arbeitsvermittlung.
 
 Behinderte
 
-Kanton und Gemeinden fördern in Zusammenarbeit mit den Organisationen der Invalidenhilfe die berufliche und soziale Eingliederung der Behinderten.
+Kanton und Gemeinden fördern in Zusammenarbeit mit den Organisationen der
+Invalidenhilfe die berufliche und soziale Eingliederung der Behinderten.
 § 106
 
 Wohnung
@@ -1838,11 +1879,6 @@ Wohlfahrt und Eingliederung der Ausländer.
 Fahrende
 
 Kanton und Gemeinden helfen Fahrenden bei der Suche nach Standplätzen.
-26
-
-131.222.2
-
-Basel-Landschaft
 
 5. Gesundheit
 § 110
@@ -1850,9 +1886,14 @@ Basel-Landschaft
 Grundsätze
 
 1 Jeder ist für die Erhaltung seiner Gesundheit in erster Linie selbst verantwortlich.
-2 Die Krankenversicherung ist in dem vom Gesetz bestimmten Rahmen obligato-
 
-risch.
+27
+
+131.222.2
+
+Kantonsverfassungen
+
+2 Die Krankenversicherung ist in dem vom Gesetz bestimmten Rahmen obligatorisch.
 3 Der Kanton schafft Voraussetzungen für die medizinische Versorgung der Bevöl-
 
 kerung und sorgt für die öffentliche Hygiene.
@@ -1865,15 +1906,13 @@ Aufgaben
 1 Der Kanton trifft in Zusammenarbeit mit den Gemeinden, mit benachbarten Kanto-
 
 nen und mit Privaten Vorkehren zur Erhaltung und Wiederherstellung der Gesundheit sowie zur Betreuung dauernd Pflegebedürftiger.
-2 Er führt medizinische Anstalten, beaufsichtigt die privaten Kliniken und koordi-
+2 Er führt medizinische Anstalten, beaufsichtigt die privaten Kliniken und koordiniert das Spitalwesen.
+3 Kanton und Gemeinden stellen in Zusammenarbeit mit Privaten die ambulante
+medizinische Versorgung der Bevölkerung sicher. Die Gemeinden fördern die örtliche
+Haus- und Krankenpflege.
+4 Der Kanton sorgt für die Ausbildung von Spitalpersonal, beteiligt sich an der
 
-niert das Spitalwesen.
-3 Kanton und Gemeinden stellen in Zusammenarbeit mit Privaten die ambulante me-
-
-dizinische Versorgung der Bevölkerung sicher. Die Gemeinden fördern die örtliche Hausund Krankenpflege.
-4 Der Kanton sorgt für die Ausbildung von Spitalpersonal, beteiligt sich an der me-
-
-dizinischen Lehre und ordnet die Ausübung der Heilberufe.
+medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 5 Kanton und Gemeinden fördern die allgemeine sportliche Betätigung.
 
 6. Umwelt und Energie
@@ -1884,9 +1923,7 @@ Grundsätze des Umweltschutzes
 1 Kanton und Gemeinden streben ein auf die Dauer ausgewogenes Verhältnis zwi-
 
 schen den Naturkräften und ihrer Erneuerungsfähigkeit einerseits sowie ihrer Beanspruchung durch den Menschen anderseits an.
-2 Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen und lä-
-
-stigen Einwirkungen.
+2 Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen und lästigen Einwirkungen.
 3 Namentlich sind Erde, Luft und Wasser rein zu halten, die Schönheit und Eigenart
 
 der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausreichenden Lebensräumen zu schützen und der Lärm einzudämmen.
@@ -1899,15 +1936,16 @@ Abwässer und Abfälle
 1 Kanton und Gemeinden sorgen für eine umweltgerechte Ableitung der Abwässer
 
 und Abfallbeseitigung. Der Verursacher ist mitverantwortlich.
-27
-
-131.222.2
-
-Kantonsverfassungen
-
 2 Abfälle sind der Wiederverwertung zuzuführen, sofern dies möglich und sinnvoll
 
 ist.
+
+28
+
+131.222.2
+
+Basel-Landschaft
+
 § 114
 
 Wasserversorgung
@@ -1922,15 +1960,15 @@ dere für die Wasserverteilung verantwortlich.
 
 Energieversorgung
 
-1 Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und um-
+1 Kanton
 
-weltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche
+und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und
+umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche
 Verwendung.
 2 Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik
 
-enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.21
+enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.35
 3 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen
-
 und nötigenfalls solche Anlagen selbst erstellen und betreiben.
 
 7. Raumordnung und Verkehr
@@ -1951,20 +1989,6 @@ des Gesetzes angemessen ausgeglichen.
 5 Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene Zonen-
 
 fläche soll erhalten werden.
-
-21
-
-28
-
-Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV
-[AS 1957 1027] und der darauf beruhenden Bundesgesetzgebung gewährleistet
-(Art. 1 des BB vom 11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht
-heute Art. 90 der BV vom 18. April 1999 (SR 101).
-
-131.222.2
-
-Basel-Landschaft
-
 § 117
 
 Mitwirkung bei der Planung
@@ -1972,10 +1996,24 @@ Mitwirkung bei der Planung
 1 Kanton und Gemeinden nehmen bei der Ausarbeitung der Pläne auf die Meinung
 
 betroffener Bevölkerungskreise Rücksicht.
-2 Richtpläne und Detailpläne werden im Zusammenwirken mit den Gemeinden, den
 
+35
+
+Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV
+[AS 1957 1027] und der darauf beruhenden Bundesgesetzgebung gewährleistet
+(Art. 1 des BB vom 11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht
+heute Art. 90 der BV vom 18. April 1999 (SR 101).
+
+29
+
+131.222.2
+
+Kantonsverfassungen
+
+2 Richtpläne und Detailpläne werden im Zusammenwirken mit den Gemeinden, den
 Nachbarkantonen und dem benachbarten Ausland ausgearbeitet. Die Gemeinden
 wirken überdies bei der Bereinigung mit.
+
 § 118
 
 Öffentliche Sachen
@@ -2005,18 +2043,15 @@ kehrsordnung.
 
 Ziele der kantonalen Wirtschaftspolitik
 
-1 Der
+1 Der Kanton fördert
 
-Kanton fördert in Zusammenarbeit mit den Gemeinden eine ausgewogene
+in Zusammenarbeit mit den Gemeinden eine ausgewogene
 Entwicklung der Volkswirtschaft. Er strebt dabei insbesondere die Erhaltung einer
 vielseitigen Wirtschaftsstruktur und die Vollbeschäftigung an.
-
-2 Die Förderungsmassnahmen haben den Belangen der kleinen und mittleren Unter-
-
-nehmungen, der Landwirtschaft, der Raumordnung und des Umweltschutzes Rechnung zu tragen.
+2 Die Förderungsmassnahmen haben den Belangen der kleinen und mittleren Unternehmungen, der Landwirtschaft, der Raumordnung und des Umweltschutzes Rechnung zu tragen.
 3 Der Kanton richtet die eigenen volkswirtschaftlich bedeutsamen Tätigkeiten auf die
-Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 
+Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 § 122
 
 Detailhandel
@@ -2024,20 +2059,20 @@ Detailhandel
 Kanton und Gemeinden fördern den dezentralisierten Detailhandel. Insbesondere sind der
 Entstehung neuer und der Ausdehnung bestehender Einkaufszentren Schranken zu
 setzen.
-
-29
-
-131.222.2
-
 § 123
-
-Kantonsverfassungen
 
 Landwirtschaft
 
 1 Der Kanton trifft Massnahmen zur Erhaltung eines eigenständigen und gesunden
 
 Bauernstandes sowie einer leistungsfähigen Landwirtschaft.
+
+30
+
+131.222.2
+
+Basel-Landschaft
+
 2 Er fördert und unterstützt insbesondere:
 
 a.
@@ -2065,7 +2100,7 @@ f.
 
 die Kreditbeschaffung und das Versicherungswesen.
 
-§ 12422
+§ 12436
 
 Wald
 
@@ -2079,7 +2114,8 @@ Der Kanton unterstützt zusammen mit den Einwohnergemeinden die Waldwirtschaft. 
 
 2
 
-Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen der Gebietshoheit aus.
+Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen der
+Gebietshoheit aus.
 
 3
 
@@ -2095,24 +2131,11 @@ Regalrechte
 1 Dem Kanton stehen das Salzregel, das Bergregal und das Verfügungsrecht über das
 
 Grundwasser, den Gemeinden das Jagd- und das Fischereiregal zu. Bestehende Privatrechte bleiben vorbehalten.
-2 Die Regalien
+2 Die Regalien vermitteln die ausschliessliche Befugnis zur Betätigung und wirt-
 
-vermitteln die ausschliessliche Befugnis zur Betätigung und wirtschaftlichen Nutzung.
-
+schaftlichen Nutzung.
 3 Kanton und Gemeinden können diese Befugnis selbst wahrnehmen oder Dritten
-
 übertragen.
-
-22
-
-30
-
-Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
 
 § 127
 
@@ -2120,7 +2143,19 @@ Kantonalbank
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und
 der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-§ 127a23
+
+36
+
+Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
+vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+31
+
+131.222.2
+
+§ 127a37
+
+Kantonsverfassungen
 
 Rheinhäfen
 
@@ -2147,8 +2182,9 @@ Auf die Dauer soll er ausgeglichen sein.
 
 Finanzplanung.
 3 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung und in
+der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre
+finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
 
-der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
 § 130
 
 Einnahmen
@@ -2177,22 +2213,15 @@ Anleihen und Darlehen.
 
 3 Zweckverbände erheben keine Steuern.
 
-23
-
-Angenommen in der Volksabstimmung vom 6. Dez. 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
-
-31
-
-131.222.2
-
 § 131
-
-Kantonsverfassungen
 
 Kantonale Steuern
 
 1 Der Kanton erhebt:
+
+37
+
+32
 
 a.
 
@@ -2201,6 +2230,13 @@ Einkommens- und Vermögenssteuern von den natürlichen Personen,
 b.
 
 Ertrags- und Kapitalsteuern von den juristischen Personen,
+
+Angenommen in der Volksabstimmung vom 6. Dez. 1992. Gewährleistungsbeschluss
+vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
+
+131.222.2
+
+Basel-Landschaft
 
 c.
 
@@ -2222,7 +2258,7 @@ g.
 
 Motorfahrzeugsteuern,
 
-h.24 Abgaben auf Spielautomaten, Spiellokale und Spielbanken.
+h.38 Abgaben auf Spielautomaten, Spiellokale und Spielbanken.
 2 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -2243,9 +2279,10 @@ Ertrags- und Kapitalsteuern von den juristischen Personen.
 2 Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss inner-
 
 halb eines gesetzlich begrenzten Rahmens fest.
-3 Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen Ge-
+3 Weitere
 
-setzgebung.
+Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen
+Gesetzgebung.
 § 133
 
 Grundsätze der Steuererhebung
@@ -2280,17 +2317,6 @@ unter Vorbehalt gesetzlicher Steuerbefreiung in besonderen Fällen.
 
 2 Steuerlich zu begünstigen sind insbesondere:
 
-24
-
-32
-
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
-
-131.222.2
-
-Basel-Landschaft
-
 a.
 
 die Familie sowie Personen mit Unterstützungspflichten,
@@ -2306,13 +2332,25 @@ das selbstgenutzte Wohnungseigentum.
 3 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämp-
 
 fen.
+38
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
+vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
+
+33
+
+131.222.2
+
 § 134
+
+Kantonsverfassungen
 
 Finanzausgleich und Steueranteile der Gemeinden
 
 1 Der Kanton stellt den Finanzausgleich sicher.
-2 Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
+2 Durch
 
+den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
 § 135
 
 Gesetzesgrundlage
@@ -2326,11 +2364,9 @@ Achter Abschnitt: Staat und Kirchen
 
 Kirchen und Religionsgemeinschaften
 
-1 Die Evangelisch-reformierte,
+1 Die Evangelisch-reformierte, die Römisch-katholische und die Christkatholische
 
-die Römisch-katholische und die Christkatholische
 Kirche werden als Landeskirchen anerkannt.
-
 2 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 3 Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das
 
@@ -2345,7 +2381,9 @@ Gesetz selbständig.
 2 Erlass
 
 und Änderung der Kirchenverfassungen bedürfen der Zustimmung der
-Mehrheit der stimmenden Kirchenglieder und unterliegen der Genehmigung des Regierungsrates. Diese wird erteilt, wenn nicht Bundesrecht oder kantonales Recht entgegensteht.
+Mehrheit der stimmenden Kirchenglieder und unterliegen der Genehmigung des
+Regierungsrates. Diese wird erteilt, wenn nicht Bundesrecht oder kantonales Recht
+entgegensteht.
 § 138
 
 Zugehörigkeit zu einer Landeskirche, Stimm- und Wahlrecht
@@ -2354,17 +2392,10 @@ Zugehörigkeit zu einer Landeskirche, Stimm- und Wahlrecht
 
 der Kirchenverfassung genannten Erfordernisse erfüllen.
 2 Der Austritt kann jederzeit durch schriftliche Erklärung erfolgen.
-3 Die
-
-Kirchenverfassung ordnet das Stimm- und Wahlrecht in Landeskirche und
+3 Die Kirchenverfassung ordnet das Stimm- und Wahlrecht in Landeskirche und
 Kirchgemeinden.
-33
-
-131.222.2
 
 § 139
-
-Kantonsverfassungen
 
 Kirchgemeinden
 
@@ -2373,9 +2404,15 @@ Kirchgemeinden
 in Kirchgemeinden.
 2 Kirchgemeinden
 
+persönlichkeit.
+34
+
 sind öffentlichrechtliche Körperschaften mit eigener Rechts-
 
-persönlichkeit.
+131.222.2
+
+Basel-Landschaft
+
 3 Die Kirchenverfassungen bestimmen Stellung und Organisation der Kirchgemein-
 
 den. Sie ordnen das Verfahren bei Vereinigung und Teilung.
@@ -2425,43 +2462,41 @@ Neunter Abschnitt: Revision der Verfassung
 Grundsätze
 
 1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-
-34
-
-131.222.2
-
-Basel-Landschaft
-
 2 Soweit die Verfassung im folgenden nichts anderes bestimmt, werden Verfassungs-
 
-revisionen gemäss den Bestimmungen über die Volksrechte auf dem Wege der Gesetzgebung vorgenommen.
+revisionen gemäss den Bestimmungen über die Volksrechte auf dem Wege der
+Gesetzgebung vorgenommen.
 § 144
 
 Totalrevision
 
 1 In jedem Fall entscheidet das Volk, ob eine Totalrevision durchgeführt werden soll.
-2 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk
 
+35
+
+131.222.2
+
+Kantonsverfassungen
+
+2 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk
 nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften
 über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 3 Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder
-
 zeitlich gestaffelt, vorgelegt werden.
 4 Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten
+Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als
+gescheitert.
 
-Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert.
 § 145
 
 Teilrevision
 
-1 Die Teilrevision kann eine einzelne Bestimmung oder
-
-mehrere sachlich zusam-
+1 Die Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusam-
 
 menhängende Bestimmungen betreffen.
-2 Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder Ge-
-
-meindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk zur Abstimmung unterbreiten.
+2 Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder
+Gemeindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk zur
+Abstimmung unterbreiten.
 
 Zehnter Abschnitt: Übergangsbestimmungen
 § 146
@@ -2474,7 +2509,7 @@ durch die Bundesversammlung am darauffolgenden 1. Januar in Kraft.
 
 Aufhebung bisherigen Rechts
 
-1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189225 ist aufge-
+1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189239 ist aufge-
 
 hoben.
 2 Bestimmungen, welche der vorliegenden Verfassung inhaltlich widersprechen, tre-
@@ -2487,17 +2522,6 @@ Beschränkte Weitergeltung bisherigen Rechts
 1 Bestimmungen, die in einem nach dieser Verfassung nicht mehr zulässigen Verfah-
 
 ren zustande gekommen sind, bleiben weiter in Kraft.
-
-25
-
-[GS 14 177]
-
-35
-
-131.222.2
-
-Kantonsverfassungen
-
 2 Das Verfahren zur Änderung solcher Bestimmungen richtet sich nach dieser Ver-
 
 fassung. Insbesondere können Bestimmungen, die neu der Gesetzesform bedürfen,
@@ -2507,6 +2531,17 @@ nur auf dem Wege der Gesetzgebung geändert werden.
 Erlass neuen Rechts
 
 Ist neues Recht zu erlassen, so hat dies ohne Verzug zu geschehen.
+
+39
+
+36
+
+[GS 14 177]
+
+131.222.2
+
+Basel-Landschaft
+
 § 150
 
 Fakultatives Referendum
@@ -2552,21 +2587,15 @@ Sozialversicherungssachen.
 Verfassungsrechtliche Grundlage
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
-
-36
-
-131.222.2
-
-Basel-Landschaft
-
-§ 15526
+§ 15540
 
 Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem
-Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
+Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig
+bewilligt.
 
-26
+40
 
 Angenommen in der Volksabstimmung vom 22. Sept. 1991. Gewährleistungsbeschluss
 vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
@@ -2674,7 +2703,7 @@ Gerichte
 – Jugendstrafrechtspflege 844
 – Öffentlichkeit der Verhandlungen 55
 – Organisation und Verfahren 87
-– Sitz der obersten Gerichte 402
+– Sitz des Kantonsgerichts 402
 – Strafgerichtsbarkeit 841
 – Unabhängigkeit 82
 – Unvereinbarkeit 51
@@ -2714,7 +2743,7 @@ Kantonale Verwaltung
 – Verwaltungsbeschwerde, Entscheid durch
 den Regierungsrat 763
 – Verwaltungsbetriebe, Bildung 801
-– Verwaltungsgericht 85
+– Verwaltungsgerichtsbarkeit 85
 – Verwaltungsrechtspflege, Regelung durch
 Gesetz 811c
 – Zweckverbände, Beteiligung 802
@@ -2738,9 +2767,9 @@ Kirchgemeinden
 – Steuerhoheit 140
 s. auch Bistum Basel
 Kompetenzkonflikte Entscheid durch
+– Kantonsgericht 852
 – Landrat 671c
 – Verfassungsgericht 862b
-– Verwaltungsgericht 852
 Kultur Förderung 101
 Landeskirchen s. Kirchen
 Landrat
@@ -2913,7 +2942,7 @@ Stimm- und Wahlrecht
 – Inhalt 22
 – Voraussetzungen 21
 Strafgerichte s. Gerichte
-Strafverfolgungsbehörden 84 2
+Strafverfolgungsbehörden 842
 Tier- und Pflanzenwelt Schutz 1123
 Umweltschutz
 – Abwässer und Abfälle 113
@@ -2940,7 +2969,7 @@ Verwaltung
 – Oberaufsicht 61
 – Überwachung durch den Ombudsman 881
 – Verwaltungsbeschwerden 763
-– Verwaltungsgerichte 851
+– Verwaltungsgerichtsbarkeit 851
 
 131.222.2
 
