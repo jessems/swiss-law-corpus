@@ -1,0 +1,843 @@
+---
+jurisdiction: "CH"
+sr: "0.451.451"
+eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
+title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
+lang: "de"
+version: "2004-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20040319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20040319-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung 1
+
+0.451.451
+
+Protokoll
+zur Änderung des Übereinkommens über Feuchtgebiete,
+insbesondere als Lebensraum für Wasser- und Watvögel,
+von internationaler Bedeutung
+Abgeschlossen in Paris am 3. Dezember 1982
+Von der Schweiz unterzeichnet am 30. Mai 19842
+In Kraft getreten für die Schweiz am 1. Oktober 1986
+
+(Stand am 6. Juli 2004)
+
+Die Vertragsparteien,
+in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
+beschlossenen Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum
+für Wasser- und Watvögel, von internationaler Bedeutung (im folgenden als «Übereinkommen» bezeichnet) unerlässlich ist, die Zahl der Vertragsparteien zu erhöhen,
+in dem Bewusstsein, dass die Aufnahme weiterer verbindlicher Sprachfassungen
+eine grössere Teilnahme an dem Übereinkommen erleichtern würde,
+sowie in der Erwägung, dass das Übereinkommen kein Änderungsverfahren vorsieht, so dass eine gegebenenfalls für erforderlich erachtete Änderung des Wortlauts
+schwierig ist
+sind wie folgt übereingekommen:
+Art. 1
+Zwischen Artikel 10 und Artikel 11 des Übereinkommens wird folgender Artikel
+eingefügt:
+Art. 10 bis
+. . .4
+Art. 2
+In dem auf Artikel 12 des Übereinkommens folgenden Geschehen-Vermerk werden
+die Worte «wobei im Falle einer Abweichung der englische Wortlaut massgebend
+ist» gestrichen und durch die Worte «wobei jeder Wortlaut gleichermassen verbindlich ist» ersetzt.
+
+AS 1987 380
+1
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
+2
+Ohne Ratifikationsvorbehalt.
+3
+SR 0.451.45
+4
+Text eingefügt im genannten Übereinkommen.
+
+1
+
+0.451.451
+
+Natur- und Heimatschutz
+
+Art. 3
+Der revidierte Wortlaut der ursprünglichen französischen Fassung des Übereinkommens wird in der Anlage dieses Protokolls wiedergegeben.
+Art. 4
+Dieses Protokoll liegt vom 3. Dezember 1982 an am Sitz der Unesco in Paris zur
+Unterzeichnung auf.
+Art. 5
+1. Jeder in Artikel 9 Absatz 2 des Übereinkommens genannte Staat kann Vertragspartei dieses Protokolls werden durch
+a)
+
+Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung;
+
+b)
+
+Unterzeichnung vorbehaltlich der Ratifikation, Annahme oder Genehmigung
+und nachfolgende Ratifikation, Annahme oder Genehmigung;
+
+c)
+
+Beitritt.
+
+2. Ratifikation, Annahme, Genehmigung oder Beitritt erfolgt durch Hinterlegung
+einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft
+und Kultur (im folgenden als «Verwahrer» bezeichnet).
+3. Jeder Staat, der nach Inkrafttreten dieses Protokolls Vertragspartei des Übereinkommens wird, gilt, sofern er zum Zeitpunkt der Unterzeichnung oder der Hinterlegung der in Artikel 9 des Übereinkommens genannten Urkunde keine gegenteilige
+Absicht bekundet hat, als Vertragspartei des Übereinkommens in seiner durch dieses
+Protokoll geänderten Fassung.
+4. Jeder Staat, der Vertragspartei dieses Protokolls wird, ohne Vertragspartei des
+Übereinkommens zu sein, gilt mit Wirkung von dem Zeitpunkt, zu dem dieses
+Protokoll für den betreffenden Staat in Kraft tritt, als Vertragspartei des Übereinkommens in seiner durch dieses Protokoll geänderten Fassung.
+Art. 6
+1. Dieses Protokoll tritt am ersten Tag des vierten Monats nach dem Zeitpunkt in
+Kraft, zu dem zwei Drittel der Staaten, die zu dem Zeitpunkt Vertragsparteien des
+Übereinkommens sind, zu dem das Protokoll zur Unterzeichnung aufgelegt wird, es
+ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder es
+ratifiziert, angenommen oder genehmigt haben oder ihm beigetreten sind.
+2. Für jeden Staat, der in der in Artikel 5 Absätze 1 und 2 beschriebenen Weise
+Vertragspartei dieses Protokolls wird, nachdem es in Kraft getreten ist, tritt dieses
+Protokoll zum Zeitpunkt der Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung oder zum Zeitpunkt der Ratifikation, Annahme oder
+Genehmigung oder des Beitritts in Kraft.
+
+2
+
+Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
+
+0.451.451
+
+3. Für jeden Staat, der in der Zeit zwischen dem Tag, an dem dieses Protokoll zur
+Unterzeichnung aufgelegt wird, und dem Tag seines Inkrafttretens in der in Artikel 5
+Absätze 1 und 2 beschriebenen Weise Vertragspartei dieses Protokolls wird, tritt es
+zu dem in Absatz 1 festgelegten Zeitpunkt in Kraft.
+Art. 7
+1. Die Urschrift dieses Protokolls in englischer und französischer Sprache, wobei
+jede Fassung gleichermassen verbindlich ist, wird beim Verwahrer hinterlegt. Der
+Verwahrer übermittelt allen Staaten, die dieses Protokoll unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte Abschriften jeder dieser Fassungen.
+2. Der Verwahrer unterrichtet alle Vertragsparteien des Übereinkommens sowie alle
+Staaten, die dieses Protokoll unterzeichnet haben und ihm beigetreten sind, so bald
+wie möglich von
+a)
+
+Unterzeichnungen dieses Protokolls;
+
+b)
+
+Hinterlegungen von Ratifikations-, Annahme- oder Genehmigungsurkunden
+zu diesem Protokoll;
+
+c)
+
+Hinterlegungen von Beitrittsurkunden zu diesem Protokoll;
+
+d)
+
+dem Zeitpunkt des Inkrafttretens dieses Protokolls.
+
+3. Sobald dieses Protokoll in Kraft getreten ist, lässt der Verwahrer es nach Artikel
+102 der Charta5 beim Sekretariat der Vereinten Nationen registrieren.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
+Geschehen zu Paris am 3. Dezember 1982.
+(Es folgen die Unterschriften)
+
+5
+
+SR 0.120
+
+3
+
+0.451.451
+
+Natur- und Heimatschutz
+
+Geltungsbereich des Protokolls am 19. März 2004
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Ägypten
+Albanien
+Argentinien
+Armenien
+Aserbaidschan
+Australien
+Bahrain
+Bangladesch
+Belgien
+Belize
+Benin
+Brasilien
+Bulgarien
+Burundi
+Chile
+China
+Hongkonga
+Costa Rica
+Côte d'Ivoire
+Dänemark
+Deutschland
+Dominikanische Republik
+El Salvador
+Estland
+Finnland
+Frankreich
+Gambia
+Griechenland
+Guinea
+Guinea-Bissau
+Honduras
+Indien
+Indonesien
+Iran
+Irland
+Island
+Israel
+Italien
+Jamaika
+
+9. September
+31. Oktober
+4. Mai
+6. Juli
+21. Mai
+12. August
+27. Oktober
+21. Mai
+28. Oktober
+22. April
+24. Januar
+24. Mai
+27. Februar
+5. Juni
+14. Februar
+31. März
+9. Juni
+27. Dezember
+27. Februar
+3. Dezember
+13. Januar
+15. Mai
+22. Januar
+29. März
+15. Mai
+26. Juli
+16. September
+2. Juni
+18. November
+14. Mai
+23. Juni
+9. März
+8. April
+29. April
+15. November
+11. Juni
+12. November
+27. Juli
+7. Oktober
+
+4
+
+In-Kraft-Treten
+
+1988 B
+1995 B
+1992
+1993 B
+2001 B
+1983 B
+1997 B
+1992 B
+1998 B
+1998 B
+2000 B
+1993 B
+1986 U
+2002 B
+1985
+1992 B
+1997
+1991
+1996 B
+1982 U
+1983 U
+2002 B
+1999
+1994
+1984
+1984
+1996
+1988 B
+1992 B
+1990 B
+1993 B
+1984 B
+1992 B
+1986 B
+1984 U
+1986 U
+1996
+1987
+1997 B
+
+9. September
+29. Februar
+4. September
+6. November
+21. September
+1. Oktober
+27. Februar
+21. September
+28. Oktober
+22. August
+24. Mai
+24. September
+1. Oktober
+5. Oktober
+1. Oktober
+31. Juli
+1. Juli
+27. April
+27. Juni
+1. Oktober
+1. Oktober
+15. September
+22. Mai
+29. Juli
+1. Oktober
+1. Oktober
+16. Januar
+2. Juni
+18. März
+14. Mai
+23. Oktober
+1. Oktober
+8. August
+1. Oktober
+1. Oktober
+1. Oktober
+12. März
+27. Juli
+7. Februar
+
+1988
+1996
+1992
+1993
+2001
+1986
+1998
+1992
+1998
+1998
+2000
+1993
+1986
+2002
+1986
+1992
+1997
+1992
+1996
+1986
+1986
+2002
+1999
+1994
+1986
+1986
+1997
+1988
+1993
+1990
+1993
+1986
+1992
+1986
+1986
+1986
+1997
+1987
+1998
+
+0.451.451
+
+Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+In-Kraft-Treten
+
+Japan
+Jordanien
+Kanada
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Lettland
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mexiko
+Moldau
+Monaco
+Mongolei
+Namibia
+Neuseeland
+Nicaragua
+Niederlande
+Aruba
+Niederländische Antillen
+Nigeria
+Norwegen
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+
+26. Juni
+15. März
+2. Juni
+18. Juni
+9. Februar
+18. Juni
+18. Januar
+28. März
+25. Juli
+5. April
+6. August
+20. August
+15. April
+25. September
+14. November
+10. November
+30. September
+3. Oktober
+31. Mai
+30. Mai
+4. Juli
+20. Juni
+20. August
+8. Dezember
+23. August
+9. Februar
+30. Juli
+12. Oktober
+
+1987 B
+1984 U
+1983 U
+1998 B
+1995 B
+1998 B
+1996 B
+1997 B
+1995 B
+2000 B
+1991 B
+1993 B
+1998
+1998 B
+1996 B
+1994
+1988 B
+1985 U
+1989 B
+2001
+1986 B
+2000 B
+1997
+1997 B
+1995 B
+1987 U
+1997 B
+1983
+
+12. Oktober
+2. Oktober
+3. Dezember
+18. Dezember
+13. August
+26. November
+16. März
+7. Juni
+30. März
+8. Juli
+8. Februar
+18. Dezember
+
+1983
+2000 B
+1982 U
+1992
+1985 B
+1990 B
+1993 B
+1995
+1992
+1994 B
+1984 B
+1984 B
+
+26. Juni
+1. Oktober
+1. Oktober
+18. Oktober
+9. Juni
+18. Oktober
+18. Mai
+28. Juli
+25. November
+5. August
+6. Dezember
+20. Dezember
+15. August
+25. Januar
+14. März
+10. März
+30. September
+1. Oktober
+31. Mai
+30. September
+1. Oktober
+20. Oktober
+20. Dezember
+8. April
+23. Dezember
+9. Februar
+30. November
+1. Oktober
+1. Oktober
+1. Oktober
+2. Februar
+1. Oktober
+18. Dezember
+1. Oktober
+26. November
+16. Juli
+7. Oktober
+30. März
+8. November
+1. Oktober
+1. Oktober
+
+1987
+1986
+1986
+1998
+1995
+1998
+1996
+1997
+1995
+2000
+1991
+1993
+1998
+1999
+1997
+1995
+1988
+1986
+1989
+2001
+1986
+2000
+1997
+1998
+1995
+1987
+1997
+1986
+1986
+1986
+2001
+1986
+1992
+1986
+1990
+1993
+1995
+1992
+1994
+1986
+1986
+
+5
+
+0.451.451
+
+Vertragsstaaten
+
+Natur- und Heimatschutz
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Russland
+11. Februar
+Sambia
+28. August
+Schweden
+3. Mai
+Schweiz
+30. Mai
+Senegal
+15. Mai
+Sierra Leone
+13. Dezember
+Slowakei
+31. März
+Spanien
+27. Mai
+Südafrika
+26. Mai
+Syrien
+5. März
+Tadschikistan
+18. Juli
+Tansania
+13. April
+Thailand
+13. Mai
+Togo
+4. Juli
+Trinidad und Tobago
+21. Dezember
+Tschechische Republik
+26. März
+Tunesien
+15. Mai
+Türkei
+13. Juli
+Ungarn
+28. August
+Usbekistan
+8. Oktober
+Venezuela
+23. November
+Vereinigte Staaten
+18. Dezember
+Vereinigtes Königreich
+19. April
+Akrotiri und Dhekelia
+28. Juni
+Bermudas
+19. April
+Britisches Territorium im
+Indischen Ozean
+8. September
+Falkland-Inseln und
+abhängige Gebiete (Südgeorgien und Südliche
+Sandwich-Inseln)
+19. April
+Gibraltar
+19. April
+Guernsey
+8. September
+Jersey
+19. April
+Kaimaninseln
+19. April
+Montserrat
+19. April
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn) 19. April
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+19. April
+Turks- und Caicosinseln
+19. April
+6
+
+In-Kraft-Treten
+
+1992 B
+1991 B
+1984 U
+1984 U
+1985
+1999 B
+1993 N
+1987
+1983 U
+1998 B
+2001 B
+2000 B
+1998
+1995 B
+1992 B
+1993 N
+1987 B
+1994 B
+1986 B
+2001 B
+1988 B
+1986
+1984
+2002 B
+1984
+
+11. Februar
+28. Dezember
+1. Oktober
+1. Oktober
+1. Oktober
+13. April
+1. Januar
+27. Mai
+1. Oktober
+5. Juli
+18. November
+13. August
+13. September
+4. November
+21. April
+1. Januar
+15. Mai
+13. November
+1. Oktober
+8. Februar
+23. November
+18. Dezember
+1. Oktober
+28. Oktober
+1. Oktober
+
+1992
+1991
+1986
+1986
+1986
+2000
+1993
+1987
+1986
+1998
+2001
+2000
+1998
+1995
+1993
+1993
+1987
+1994
+1986
+2002
+1988
+1986
+1986
+2002
+1986
+
+1998
+
+8. Januar
+
+1999
+
+1984
+1984
+1998
+1984
+1984
+1984
+
+1. Oktober
+1. Oktober
+8. Januar
+1. Oktober
+1. Oktober
+1. Oktober
+
+1986
+1986
+1999
+1986
+1986
+1986
+
+1984
+
+1. Oktober
+
+1986
+
+1984
+1984
+
+1. Oktober
+1. Oktober
+
+1986
+1986
+
+0.451.451
+
+Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Zypern
+
+11. Juli
+
+a
+
+In-Kraft-Treten
+
+2001 B
+
+11. November
+
+2001
+
+Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
+bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Prot. seit dem 1. Juli 1997
+auch in der SAR Hongkong anwendbar.
+
+7
+
+0.451.451
+
+8
+
+Natur- und Heimatschutz
