@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "783.110.1"
 title: "Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte"
 lang: "de"
-version: "1953-12-15"
-source: "https://www.lexfind.ch/tolv/84663/de"
+version: "1972-11-27"
+source: "https://www.lexfind.ch/tolv/84665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17166"
 format: "pdf-layout"
 ---
@@ -25,14 +25,14 @@ Die dem Konkordat beitretenden Kantone schliessen sich zusammen,
 - b) um eine interkantonale Kontrollstelle einzusetzen, die technische Fragen zuhanden der Kantone begutachtet;
 - c) um die einheitliche Anwendung der technischen Vorschriften zu fördern. Die Halbkantone sind in allen Teilen den Kantonen gleichgestellt.
 
-###### Art. 2 Anwendungsbereich
+###### Art. 2[^3] Anwendungsbereich
 
-Das Konkordat bezieht sich auf alle Luftseilbahnen für Personen- oder Warentransporte. Hievon ausgenommen sind:
+Das Konkordat bezieht sich auf alle Luftseilbahnen für Personen- oder Warentransporte, insbesondere Luftseilbahnen, Skilifte und schräg geführte Lifte. Hievon ausgenommen sind:
 
 - a) Luftseilbahnen, die der eidgenössischen Konzessionspflicht unterstehen,
 - b) Luftseilbahnen für den ausschliesslichen Warentransport, sofern sie den öffentlichen Verkehr oder öffentliche Anlagen nicht gefährden können.
 
-In allen Fällen ist die Erstellung einer Luftseilbahn der zuständigen kantonalen Behörde zu melden.
+In allen Fällen ist die Erstellung einer Luftseilbahn, die ein Flughindernis im Sinne der Artikel 67 ff. der Vollziehungsverordnung vom 5. Juni 1950 zum Luftfahrtgesetz darstellt, der zuständigen kantonalen Behörde zu melden.
 
 Das Konkordat bezieht sich ferner auf alle Skilifte, die nur als solche betrieben werden.
 
@@ -48,9 +48,15 @@ Mit der Erteilung der Bau- und Betriebsbewilligung übernimmt der Kanton keinerl
 
 Die Kantone können dem Inhaber der Bewilligung das Enteignungsrecht nach kantonalem Recht verleihen.
 
-###### Art. 5 Voraussetzungen der Bewilligungen
+###### Art. 5[^4] Voraussetzungen der Bewilligungen
 
-Die Kantone erteilen die Bewilligung zum Bau oder zum Betrieb einer Anlage erst dann, wenn das Projekt oder die Anlage in baulicher, technischer und finanzieller Hinsicht den Bestimmungen dieses Konkordates und des zugehörigen Reglementes entspricht und wenn insbesondere die vorgeschriebenen Versicherungen abgeschlossen sind.
+Die Kantone erteilen die Bewilligung zum Bau oder zum Betrieb einer Anlage erst dann, wenn das Projekt oder die Anlage in baulicher, technischer und finanzieller Hinsicht den Bestimmungen dieses Konkordates und des zugehörigen Reglementes entspricht, wenn die vorgeschriebenen Versicherungen abgeschlossen sind und wenn
+
+- a) die Anlage nicht öffentliche Interessen des Bundes, wie namentlich Interessen der Landesverteidigung, der Forstpolizei, der Raumplanung und des Natur- und Heimatschutzes, verletzt;
+- b) sie weder dem Bund gehörende oder von ihm konzessionierte Transportunternehmen noch unter der Hoheit des Kantons stehende Skilifte und Luftseilbahnen wesentlich konkurrenziert;
+- c) sie einem Bedürfnis entspricht;
+- d) die Sicherheit ihres Betriebes gewährleistet ist;
+- e) die Betriebsbewilligung auf längstens 20 Jahre befristet ist.
 
 Vor Erteilung der Bewilligungen werden die Bauprojekte und die betriebsbereiten Anlagen im Auftrage des zuständigen Kantons von einer technischen Kontrollinstanz nach den Bestimmungen dieses Konkordates und des Reglementes begutachtet.
 
@@ -177,3 +183,5 @@ Das Konkordat tritt nach Annahme durch wenigstens fünf Kantone in Kraft.
 
 [^1]: GS 13-665.
 [^2]: Vom Bundesrat am 17. Juni 1955 genehmigt.
+[^3]: Abs. 1 und Abs. 2 in der Fassung vom 27. November 1972.
+[^4]: Abs. 1 in der Fassung vom 27. November 1972.
