@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,12 @@ Verordnung
 172.042.110
 
 (ZStGV)
-vom 27. Oktober 1999 (Stand am 28. Dezember 1999)
+vom 27. Oktober 1999 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 48 des Zivilgesetzbuches1 (ZGB),
+gestützt auf Artikel 48 des Zivilgesetzbuches1 (ZGB)
+sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
+zur Verbesserung des Bundeshaushaltes,3
 verordnet:
 
 Art. 1
@@ -29,7 +31,10 @@ Grundsatz und Geltungsbereich
 1 Die vorliegende Verordnung regelt die Gebühren, die von Zivilstandsämtern, kan-
 
 tonalen und eidgenössischen Aufsichtsbehörden oder den schweizerischen Vertretungen im Ausland im Zusammenhang mit zivilstandsamtlichen Tätigkeiten erhoben
-werden.
+werden. Sie regelt ausserdem die Gebühren, die vom Eidgenössischen Amt für das
+Zivilstandswesen im Rahmen der Auskunfterteilung über die leibliche Abstammung
+von Kindern, die durch Samenspenden gezeugt wurden, erhoben werden (Art. 26
+der Fortpflanzungsmedizinverordnung vom 4. Dez. 20004).5
 2 Auslagen werden separat berechnet und grundsätzlich zusammen mit der Gebühr
 
 erhoben.
@@ -42,8 +47,7 @@ eine Dienstleistung nach Artikel 1 veranlasst;
 
 b.
 
-durch eine von Amtes wegen zu erbringende Handlung einen Vorteil
-erlangt;
+durch eine von Amtes wegen zu erbringende Handlung einen Vorteil erlangt;
 
 c.
 
@@ -51,7 +55,27 @@ durch fehlerhaftes Verhalten eine zusätzliche Tätigkeit veranlasst.
 
 2 Wird eine Gebühr von mehreren Personen geschuldet, so haften diese solidarisch.
 
+AS 1999 3480
+SR 210
+SR 611.010
+Fassung gemäss Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez. 2000 (SR
+814.902.2).
+4
+SR 814.902.2
+5
+Zweiter Satz eingefügt durch Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez.
+2000 (SR 814.902.2).
+1
+2
+3
+
+1
+
+172.042.110
+
 Art. 3
+
+Von der Bundesverwaltung erhobene Kosten und Gebühren
 
 Gebührenfreiheit
 
@@ -68,17 +92,6 @@ Art. 4
 Anwendbare Gebührensätze
 
 Die Gebühren sind aufgeführt:
-AS 1999 3480
-SR 210
-
-1
-
-1
-
-172.042.110
-
-Von der Bundesverwaltung erhobene Kosten und Gebühren
-
 a.
 
 im Anhang 1 für Leistungen, die hauptsächlich in der Zuständigkeit der
@@ -110,8 +123,7 @@ gelten teilweise beschriebene als ganze Seiten.
 3 Soweit die Verordnung einen Gebührenrahmen vorsieht, werden bei der Gebühr-
 
 enbemessung insbesondere der Zeitaufwand, die Komplexität und Bedeutung des
-Falles sowie die Interessen und das Verschulden der gebührenpflichtigen Person
-berücksichtigt.
+Falles sowie die Interessen und das Verschulden der gebührenpflichtigen Person berücksichtigt.
 Art. 6
 
 Gebührenzuschlag
@@ -130,6 +142,12 @@ um höchstens 100 Prozent, wenn die Dienstleistung zwischen 20 Uhr und
 wenn die Leistung einen ausserordentlichen Arbeitsaufwand erfordert.
 
 2 Gebührenzuschläge sind zu begründen und separat auszuweisen.
+
+2
+
+172.042.110
+
+Zivilstandswesen
 
 Art. 7
 
@@ -163,12 +181,6 @@ Kosten für die Miete eines anderen Trauungslokals als das ordentliche.
 2 Auslagen sind auch von den Behörden und Institutionen zu vergüten, die nach
 
 Artikel 3 von der Gebührenpflicht befreit sind. Ausgenommen sind kleine Beträge
-2
-
-172.042.110
-
-Zivilstandswesen
-
 sowie Kosten nach Absatz 1 Buchstabe a, wenn sie im direkten Kontakt zwischen
 der erbringenden und der durch diese Dienstleistung begünstigten Stelle entstehen.
 Art. 8
@@ -189,18 +201,39 @@ Gebührenpflichtige Personen können zur Leistung eines angemessenen Vorschusses
 für die Gebühren und Auslagen oder zur Begleichung einer Zwischenabrechnung
 angehalten werden.
 Art. 10
+
 Gebührenverfügung und Rechtsmittel
+
 1 Die Gebühr wird festgesetzt, sobald die Dienstleistung erbracht worden ist.
 2 Gegen die Gebührenverfügung kann Beschwerde bei der übergeordneten Verwal-
 
 tungseinheit erhoben werden. Die Artikel 19 und 20 der Zivilstandsverordnung vom
-1. Juni 1953 2 (ZStV) sind anwendbar.
+1. Juni 19536 (ZStV) sind anwendbar.
+3
+
+Bei Gebührenverfügungen im Bereich der Auskunft aus dem Spenderdatenverzeichnis richtet sich der Rechtsmittelweg nach dem Fortpflanzungsmedizingesetz
+vom 18. Dezember 19987.8
+
+6
+7
+8
+
+SR 211.112.1
+SR 814.90
+Eingefügt durch Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez. 2000 (SR
+814.902.2).
+
+3
+
+172.042.110
+
 Art. 11
+
+Von der Bundesverwaltung erhobene Kosten und Gebühren
 
 Zahlungsfrist
 
-Die Gebühr ist innert einer Frist von 30 Tagen seit Rechtskraft der Verfügung zu
-bezahlen.
+Die Gebühr ist innert einer Frist von 30 Tagen seit Rechtskraft der Verfügung zu bezahlen.
 Art. 12
 
 Inkasso
@@ -216,9 +249,6 @@ Art. 13
 Gebührenermässigung oder -erlass
 
 Die Gebühr und die Auslagen können aus wichtigen Gründen ermässigt oder erlassen werden, namentlich:
-
-2
-
 a.
 
 bei Bedürftigkeit der gebührenpflichtigen Person;
@@ -231,28 +261,21 @@ einem gemeinnützigen Zweck dient;
 c.
 
 für einfache Auskünfte, kleinere Verrichtungen und Ombudsbriefe.
-SR 211.112.1
-
-3
-
-172.042.110
 
 Art. 14
-
-Von der Bundesverwaltung erhobene Kosten und Gebühren
 
 Zwangsvollstreckung
 
 Gebührenverfügungen sind in der ganzen Schweiz den Gerichtsurteilen im Sinne
-von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs3 gleichgestellt.
+von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs9 gleichgestellt.
 Art. 15
 
 Verjährung
 
 1 Die Gebührenforderung verjährt nach Ablauf von fünf Jahren.
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
-
 Gebührenforderung bei der pflichtigen Person geltend gemacht wird.
+
 Art. 16
 
 Anpassung der Gebühren an die Preisentwicklung
@@ -266,11 +289,21 @@ mentenpreisindex gegenüber der letzten Indexierung eine Abweichung von mehr als
 5 Prozent erreicht.
 3 Die Gebühren werden auf 5 Franken auf- oder abgerundet.
 
+9
+
+4
+
+SR 281.1
+
+172.042.110
+
+Zivilstandswesen
+
 Art. 17
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 30. Oktober 19854 über Gebühren für Dienstleistungen des
+1. Die Verordnung vom 30. Oktober 198510 über Gebühren für Dienstleistungen des
 Bundesamtes für Justiz wird wie folgt geändert:
 Art. 1 Abs. 1 Bst. d
 Aufgehoben
@@ -280,25 +313,11 @@ Art. 5 Abs. 3
 Aufgehoben
 Anhang
 Aufgehoben
-2. Die Verordnung vom 30. Januar 19855 über die Gebühren der diplomatischen und
-konsularischen Vertretungen der Schweiz wird wie folgt geändert:
-3
-4
-5
-
-4
-
-SR 281.1
-SR 172.041.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 191.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-172.042.110
-
-Zivilstandswesen
-
+2. Die Verordnung vom 30. Januar 198511 über die Gebühren der diplomatischen
+und konsularischen Vertretungen der Schweiz wird wie folgt geändert:
 Art. 18 Abs. 3
 ...
-3. Die Zivilstandsverordnung vom 1. Juni 1953 6 wird wie folgt geändert:
+3. Die Zivilstandsverordnung vom 1. Juni 195312 wird wie folgt geändert:
 Dreizehnter Abschnitt (Art. 178 - 180)
 Aufgehoben
 Art. 18
@@ -307,8 +326,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-6
+10
+11
+12
 
+SR 172.041.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 191.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 211.112.1
 
 5
@@ -338,6 +361,8 @@ Registerauszüge (vollständig oder abgekürzt) auf schweizerischem oder interna
 1.1
 
 Geburtsschein
+
+25
 
 1.2
 
@@ -369,17 +394,14 @@ Personenstandsausweis
 
 Familienschein
 – Grundgebühr
-– Zuzüglich für andere Personen als der Inhaber oder die
-Inhaberin des Familienregisterblattes, pro Person je
+– Zuzüglich für andere Personen als der Inhaber oder die Inhaberin des Familienregisterblattes, pro Person je
 
 2
 
-25
+Bescheinigungen und Bestätigungen
 
 25
 5
-
-Bescheinigungen und Bestätigungen
 
 2.1
 
@@ -423,14 +445,12 @@ eine Vornamensänderung
 
 Vollständige Abschrift eines Familienregisterblattes
 – Grundgebühr
-– Zuzüglich für andere Personen als der Inhaber oder die
-Inhaberin des Familienregisterblattes, pro Person je
+– Zuzüglich für andere Personen als der Inhaber oder die Inhaberin des Familienregisterblattes, pro Person je
 
 40
 5
 
-Abschriften von Belegen und Übersetzungen, inklusive
-Richtigkeitsbescheinigung
+Abschriften von Belegen und Übersetzungen, inklusive Richtigkeitsbescheinigung
 
 4.1
 
@@ -458,8 +478,7 @@ Familienbüchlein
 
 5.1
 
-Familienbüchlein für Ehegatten oder eine Einzelperson (Abgabe
-des Originals, eines Duplikats oder eines Ersatzexemplars)
+Familienbüchlein für Ehegatten oder eine Einzelperson (Abgabe des Originals, eines Duplikats oder eines Ersatzexemplars)
 
 30
 
@@ -527,20 +546,14 @@ Namenserklärungen
 8.1
 
 Entgegennahme einer Erklärung über die Führung des Namens
-nach der Trauung, sofern diese nach Abschluss des
-Vorbereitungsverfahrens für die Eheschliessung abgegeben
-wird
+nach der Trauung, sofern diese nach Abschluss des Vorbereitungsverfahrens für die Eheschliessung abgegeben wird
 
 50
-
-8.2
 
 Entgegennahme einer Erklärung über die Führung des Namens
 nach Auflösung der Ehe
 
 50
-
-8.3
 
 Entgegennahme einer Erklärung über die Unterstellung des
 Namens unter das Heimatrecht, sofern diese unabhängig von
@@ -549,6 +562,9 @@ Abschluss des Vorbereitungsverfahrens für die Eheschliessung
 abgegeben wird
 
 50
+
+8.2
+8.3
 
 7
 
@@ -566,9 +582,7 @@ Nachweises
 
 9.1
 
-Entgegennahme von Erklärungen als Nachweis für nicht
-streitige Angaben, welche gemäss Artikel 41 ZGB abgegeben
-werden
+Entgegennahme von Erklärungen als Nachweis für nicht streitige Angaben, welche gemäss Artikel 41 ZGB abgegeben werden
 
 III.
 
@@ -576,7 +590,8 @@ Berichtigung von Eintragungen
 
 10
 
-Berichtigung, Ergänzung oder Löschung von Eintragungen, verursacht durch das Verschulden der gebührenpflichtigen Person
+Berichtigung, Ergänzung oder Löschung von Eintragungen,
+verursacht durch das Verschulden der gebührenpflichtigen Person
 
 IV.
 
@@ -590,22 +605,18 @@ Vorbereitungsverfahren
 
 Entgegennahme und Prüfung von Gesuchen um Durchführung
 des Vorbereitungsverfahrens, die von den gleichzeitig auf dem
-Zivilstandsamt erscheinenden Verlobten gestellt werden,
-inklusive Information und Beratung der Verlobten, die
-Entgegennahme von Erklärungen betreffend die Ehevoraussetzungen (abgegeben nach Art. 98 Abs. 3 ZGB), von
-Erklärungen betreffend die Namensführung nach der Trauung
-und die Unterstellung des Namens unter das Heimatrecht, sowie
-die Mitteilung über den Abschluss des
-Vorbereitungsverfahrens.
+Zivilstandsamt erscheinenden Verlobten gestellt werden, inklusive Information und Beratung der Verlobten, die Entgegennahme von Erklärungen betreffend die Ehevoraussetzungen
+(abgegeben nach Art. 98 Abs. 3 ZGB), von Erklärungen betreffend die Namensführung nach der Trauung und die Unterstellung des Namens unter das Heimatrecht, sowie die Mitteilung über den Abschluss des Vorbereitungsverfahrens.
 
 11.2
 
-11.3
-11.4
-11.5
-11.6
-
-8
+Entgegennahme und Prüfung von Gesuchen um Durchführung
+des Vorbereitungsverfahrens, die von je einzeln auf dem Zivilstandsamt erscheinenden Verlobten gestellt werden, inklusive
+Information und Beratung der Verlobten, die Entgegennahme
+von Erklärungen betreffend die Ehevoraussetzungen (abgegeben nach Art. 98 Abs. 3 ZGB), von Erklärungen betreffend die
+Namensführung nach der Trauung und die Unterstellung des
+Namens unter das Heimatrecht, sowie die Mitteilung über den
+Abschluss des Vorbereitungsverfahrens, pro Gesuch
 
 50–150
 
@@ -613,17 +624,13 @@ Vorbereitungsverfahrens.
 
 60
 
-Entgegennahme und Prüfung von Gesuchen um Durchführung
-des Vorbereitungsverfahrens, die von je einzeln auf dem
-Zivilstandsamt erscheinenden Verlobten gestellt werden,
-inklusive Information und Beratung der Verlobten, die
-Entgegennahme von Erklärungen betreffend die Ehevoraussetzungen (abgegeben nach Art. 98 Abs. 3 ZGB), von
-Erklärungen betreffend die Namensführung nach der Trauung
-und die Unterstellung des Namens unter das Heimatrecht, sowie
-die Mitteilung über den Abschluss des
-Vorbereitungsverfahrens, pro Gesuch
-
 40
+11.3
+11.4
+11.5
+11.6
+
+8
 
 Prüfung der Zulässigkeit der Durchführung des Vorbereitungsverfahrens in ausschliesslich schriftlicher Form
 
@@ -653,8 +660,7 @@ Fr.
 
 Entgegennahme und Weiterleitung eines Eheschliessungsgesuchs ausländischer Brautleute ohne Wohnsitz in der Schweiz
 an die kantonale Aufsichtsbehörde nach Artikel 43 Absatz 2 des
-Bundesgesetzes vom 18. Dezember 19877 über das
-Internationale Privatrecht
+Bundesgesetzes vom 18. Dezember 198713 über das Internationale Privatrecht
 
 20
 
@@ -719,8 +725,7 @@ Andere Dienstleistungen
 
 13
 
-Abwesenheiten in Verbindung mit der Erbringung einer
-gebührenpflichtigen Dienstleistung, pro halbe Stunde
+Abwesenheiten in Verbindung mit der Erbringung einer gebührenpflichtigen Dienstleistung, pro halbe Stunde
 
 14
 
@@ -752,8 +757,7 @@ Ausstellung eines gebührenpflichtigen Dokuments erfolgt
 
 15
 
-Erstellen von (unbeglaubigten) Fotokopien, sofern dies
-unabhängig von der Ausstellung von Zivilstandsurkunden oder
+Erstellen von (unbeglaubigten) Fotokopien, sofern dies unabhängig von der Ausstellung von Zivilstandsurkunden oder
 kopierten Belegen erfolgt, pro Seite
 
 2
@@ -761,7 +765,7 @@ kopierten Belegen erfolgt, pro Seite
 17
 18
 
-7
+13
 
 SR 291
 
@@ -787,8 +791,7 @@ Kostenabrechnung nach Artikel 8 auf Verlangen der interessierten Person, pro Sei
 
 10
 
-Beschaffung von Zivilstandsurkunden auf Verlangen der
-gebührenpflichtigen Person, pro angeschriebene Stelle
+Beschaffung von Zivilstandsurkunden auf Verlangen der gebührenpflichtigen Person, pro angeschriebene Stelle
 – Beschaffung bei einer schweizerischen Behörde
 – Beschaffung bei einer ausländischen Behörde
 
@@ -807,8 +810,7 @@ gebührenpflichtigen Person, pro angeschriebene Stelle
 
 Eintreibung nicht bezahlter Gebühren
 Schriftliche Mahnung der gebührenpflichtigen Person nach
-Ablauf der Zahlungsfrist (Versand von höchstens drei
-Mahnungen)
+Ablauf der Zahlungsfrist (Versand von höchstens drei Mahnungen)
 
 15
 
@@ -855,7 +857,7 @@ Zivilstandserklärungen
 Prüfung eines Gesuchs um Bewilligung zur Entgegennahme
 einer Erklärung betreffend die Namensführung nach Auflösung
 der Ehe, falls ausländische Urkunden vorgelegt werden
-(Art. 177b Abs. 3 ZStV8)
+(Art. 177b Abs. 3 ZStV14)
 
 20–200
 
@@ -877,8 +879,7 @@ Anwendung von Artikel 41 ZGB
 
 Familienbüchlein
 Prüfung von Gesuchen um Bewilligung der Abgabe eines
-Familienbüchleins an eine ausländische Person oder der
-Ergänzung eines solchen Büchleins
+Familienbüchleins an eine ausländische Person oder der Ergänzung eines solchen Büchleins
 
 4
 
@@ -912,12 +913,11 @@ nach dem Heimatrecht eines der Verlobten
 
 5.3
 
-Prüfung eines Gesuchs um Bewilligung der Rückgabe von
-Belegen aus den Eheakten
+Prüfung eines Gesuchs um Bewilligung der Rückgabe von Belegen aus den Eheakten
+
+14
 
 50
-
-8
 
 SR 211.112.1
 
@@ -936,7 +936,7 @@ Ausländische Entscheidungen und Zivilstandsurkunden
 6.1
 
 Bestellung von übersetzten und beglaubigten ausländischen
-Entscheidungen und Zivilstandsurkunden über das Eidge nössische Amt für das Zivilstandswesen bei einer diplomatischen
+Entscheidungen und Zivilstandsurkunden über das Eidgenössische Amt für das Zivilstandswesen bei einer diplomatischen
 oder konsularischen Auslandsvertretung der Schweiz, pro Fall
 
 6.2
@@ -947,8 +947,7 @@ oder konsularischen Auslandsvertretung der Schweiz, pro Fall
 Bestellung von Entscheidungen oder Zivilstandsurkunden bei
 einer ausländischen Stelle
 – Grundgebühr
-– Für zusätzliche Bestellungen, bei jeder weiteren Stelle,
-zuzüglich
+– Für zusätzliche Bestellungen, bei jeder weiteren Stelle, zuzüglich
 
 50
 
@@ -989,8 +988,7 @@ Dolmetschers oder Übersetzers)
 8.4
 
 Erstellen eines Kostenvoranschlags oder einer detaillierten
-Kostenabrechnung gemäss Artikel 8 auf Verlangen der
-gebührenpflichtigen Person, pro Seite
+Kostenabrechnung gemäss Artikel 8 auf Verlangen der gebührenpflichtigen Person, pro Seite
 
 10
 
@@ -1005,7 +1003,7 @@ Rechtsgutachten und Rechtsauskünfte, pro halbe Stunde
 
 9
 
-In Vertretung des Zivilstandsamtes durch die kantonale Auf sichtsbehörde erbrachte Dienstleistungen
+In Vertretung des Zivilstandsamtes durch die kantonale Aufsichtsbehörde erbrachte Dienstleistungen
 Anhang 1 ist anwendbar.
 
 12
@@ -1031,11 +1029,10 @@ Aktenaustausch zwischen der Schweiz und dem Ausland
 1
 
 Übermittlung ausländischer Zivilstandsurkunden
-Für die Übersetzung und Beglaubigung von Zivilstandsdokumenten, die zur Eintragung in die schweizerischen
-Zivilstandsregister bestimmt sind, wird keine Gebühr erhoben,
-wenn diese Arbeit vom Personal der Vertretungen ausgeführt
-werden kann. Die aus der Mitwirkung Dritter entstehenden
-Kosten werden als Auslagen belastet.
+Für die Übersetzung und Beglaubigung von Zivilstandsdokumenten, die zur Eintragung in die schweizerischen Zivilstandsregister bestimmt sind, wird keine Gebühr erhoben, wenn diese
+Arbeit vom Personal der Vertretungen ausgeführt werden kann.
+Die aus der Mitwirkung Dritter entstehenden Kosten werden als
+Auslagen belastet.
 
 1.1
 
@@ -1053,11 +1050,9 @@ genügt, pro halbe Stunde
 
 1.3
 
-Gutachten, erstellt nach Weisung von Zivilstandsämtern,
-kantonaler Aufsichtsbehörden oder des Eidgenössischen Amts
-für das Zivilstandswesen (Beschaffung von Unterlagen,
-Ermittlungen zur Klärung eines Sachverhalts im
-Zusammenhang mit Gutachten usw.), pro halbe Stunde
+Gutachten, erstellt nach Weisung von Zivilstandsämtern, kantonaler Aufsichtsbehörden oder des Eidgenössischen Amts für
+das Zivilstandswesen (Beschaffung von Unterlagen, Ermittlungen zur Klärung eines Sachverhalts im Zusammenhang mit
+Gutachten usw.), pro halbe Stunde
 
 60
 
@@ -1115,13 +1110,10 @@ Vorbereitung der Eheschliessung
 4.1
 
 In der Schweiz vorgesehene Eheschliessung
-Entgegennahme des von den Brautleuten einzeln oder
-gemeinsam gestellten Gesuchs um Durchführung des Vorbereitungsverfahrens; inklusive Information und Beratung der
-Verlobten, die Entgegennahme von Erklärungen betreffend die
-Ehevoraussetzungen (abgegeben nach Art. 98 Abs. 3 ZGB),
-sowie von Erklärungen betreffend die Namensführung nach der
-Trauung und die Unterstellung des Namens unter das
-Heimatrecht.
+Entgegennahme des von den Brautleuten einzeln oder gemeinsam gestellten Gesuchs um Durchführung des Vorbereitungsverfahrens; inklusive Information und Beratung der Verlobten,
+die Entgegennahme von Erklärungen betreffend die Ehevoraussetzungen (abgegeben nach Art. 98 Abs. 3 ZGB), sowie von
+Erklärungen betreffend die Namensführung nach der Trauung
+und die Unterstellung des Namens unter das Heimatrecht.
 
 4.2
 
@@ -1145,11 +1137,11 @@ III.
 
 50
 
-172.042.110
-
 Zivilstandswesen
 
-Anhang 4
+172.042.110
+
+Anhang 415
 (Art. 4 Bst. d)
 
 Gebühren für die Dienstleistungen des Eidgenössischen
@@ -1162,16 +1154,14 @@ Schweizerische Zivilstandsurkunden
 
 1.1
 
-Bestellung und Weiterleitung von Registerauszügen, pro
-Zivilstandsamt, an das die Bestellung zu richten ist
+Bestellung und Weiterleitung von Registerauszügen, pro Zivilstandsamt, an das die Bestellung zu richten ist
 
 25
 
 1.2
 
 Einholung von Beglaubigungen bei ausländischen Vertretungen
-in der Schweiz, bei kantonalen Kanzleien und bei der
-Bundeskanzlei, pro Beglaubigungsstelle
+in der Schweiz, bei kantonalen Kanzleien und bei der Bundeskanzlei, pro Beglaubigungsstelle
 
 25
 
@@ -1194,9 +1184,8 @@ Ausland,
 2.2.2
 
 Einholung von summarischen Übersetzungen, Beglaubigungen
-und/oder Echtheitsüberprüfungen bereits vorliegender
-Urkunden, bei einer diplomatischen oder konsularischen
-Vertretung der Schweiz im Ausland
+und/oder Echtheitsüberprüfungen bereits vorliegender Urkunden, bei einer diplomatischen oder konsularischen Vertretung
+der Schweiz im Ausland
 – Grundgebühr pro Dossier
 – Für Einholung bei weiteren Vertretungen, zusätzlich je
 
@@ -1242,17 +1231,11 @@ Urkunden betreffend den Zivilstand.
 2.2
 
 Auf diese Gebühr kann verzichtet werden, falls die zu übermittelnde Entscheidung selbst ohne Kostenfolge erlassen wurde.
-4
 
-Vollständige oder abgekürzte Auszüge aus den von schwei zerischen Vertretungen im Ausland geführten Registern und deren
-Doppel, ausgestellt auf schweizerischem oder internationalem
-Formular
+15
 
-4.1
-
-Geburtsschein
-
-25
+Bereinigt gemäss Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez. 2000 (SR
+814.902.2).
 
 15
 
@@ -1261,6 +1244,18 @@ Geburtsschein
 Von der Bundesverwaltung erhobene Kosten und Gebühren
 
 Fr.
+
+4
+
+Vollständige oder abgekürzte Auszüge aus den von schweizerischen Vertretungen im Ausland geführten Registern und deren
+Doppel, ausgestellt auf schweizerischem oder internationalem
+Formular
+
+4.1
+
+Geburtsschein
+
+25
 
 4.2
 
@@ -1285,9 +1280,9 @@ Anerkennungsschein
 Gutachten und Rechtsauskünfte
 pro halbe Stunde
 
-50–70
-
 6
+
+50–70
 
 Andere Dienstleistungen
 
@@ -1308,8 +1303,7 @@ Dolmetschers oder Übersetzers)
 6.3
 
 Erstellen eines Kostenvoranschlags oder einer detaillierten
-Kostenabrechnung gemäss Artikel 8 auf Verlangen der
-gebührenpflichtigen Person, pro Seite
+Kostenabrechnung gemäss Artikel 8 auf Verlangen der gebührenpflichtigen Person, pro Seite
 
 10
 
@@ -1318,6 +1312,22 @@ gebührenpflichtigen Person, pro Seite
 Eintreibung nicht bezahlter Gebühren
 Schriftliche Mahnung der gebührenpflichtigen Person nach Ablauf der Zahlungsfrist (Versand von höchstens drei Mahnungen)
 
-16
-
 15
+
+7
+
+Gebühren betreffend das Spenderdatenverzeichnis
+
+7.1.
+
+Eintragung von Spenderdaten, pro Geburt oder errechneten Geburtstermin, von der behandelnden Ärztin oder dem behandelnden Arzt zu entrichten
+
+100
+
+7.2.
+
+Behandlung des Auskunftsgesuchs des Kindes
+
+30
+
+16
