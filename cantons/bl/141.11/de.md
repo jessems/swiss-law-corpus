@@ -1,0 +1,284 @@
+---
+jurisdiction: "BL"
+number: "141.11"
+title: "Geschäftsordnung des Regierungsrates"
+lang: "de"
+version: "1993-01-01"
+source: "https://www.lexfind.ch/tolv/12854/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3178"
+format: "pdf"
+---
+
+1
+
+141.11
+
+Geschäftsordnung des Regierungsrates
+Vom 15. Dezember 1992 (Stand 1. Januar 1993)
+Der Regierungsrat,
+gestützt auf § 24 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 1),
+beschliesst:
+
+1 Sitzungen
+§ 1
+Sitzungstag
+1
+Der Regierungsrat tritt in der Regel am Dienstagvormittag zur ordentlichen
+Sitzung zusammen.
+§ 2
+Dauer
+1
+Die ordentlichen Sitzungen beginnen in der Regel um 9 Uhr und dauern bis
+12 Uhr.
+§ 3
+Einladungen
+1
+Zu den ordentlichen Sitzungen wird nur eingeladen, wenn kurzfristig gegenüber § 2 abweichende Anordnungen getroffen werden.
+2
+Zu den ausserordentlichen Sitzungen lädt die Landeskanzlei in der Regel
+mindestens 3 Tage vor dem Sitzungstage unter Angabe der Traktanden schriftlich ein.
+§ 4
+Abwesenheit
+1
+Wenn es einem Mitglied des Regierungsrates nicht möglich ist, an einer Sitzung teilzunehmen, teilt es dies möglichst frühzeitig dem Präsidenten oder der
+Präsidentin und der Landeskanzlei unter Angabe der Gründe mit.
+2
+Kein Mitglied des Regierungsrates darf sich ohne vorherige Mitteilung an den
+Präsidenten oder die Präsidentin vor Schluss der Sitzung entfernen.
+
+1) GS 28.436, SGS 140
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+2
+
+141.11
+
+§ 5
+Beratung
+1
+Bei den Beratungen waltet freie Diskussion, sofern nicht der Präsident oder
+die Präsidentin die Umfrage anordnet oder diese auf Antrag eines Mitgliedes
+beschlossen wird.
+§ 6
+Beschlüsse
+1
+Die Beschlüsse des Regierungsrates ergeben sich in der Regel aus den
+schriftlichen Anträgen der Direktionen und der Landeskanzlei.
+2
+In dringenden Fällen kann ohne schriftlichen Antrag oder auf dem Zirkulati onsweg beschlossen werden.
+3
+Jedes Mitglied kann verlangen, dass die Redaktion eines Beschlusses, der
+nicht dem Antrag entspricht, nochmals vorgelegt wird.
+4
+Für die Wiedererwägung eines Beschlusses (Rückkommen) sind mindestens
+3 Stimmen erforderlich.
+5
+Die Direktionen und die Landeskanzlei vollziehen die gefassten Beschlüsse.
+6
+Die Landeskanzlei führt eine Kontrolle über alle vom Regierungsrat erteilten
+Aufträge im Zusammenhang mit noch nicht abschliessend behandelten Geschäften (Pendenzenverzeichnis).
+§ 7
+Protokoll
+1
+Das Protokoll enthält am Kopf Ort und Zeit der Sitzung sowie die Namen der
+Anwesenden.
+2
+Die Beschlüsse werden in der Regel in Form eines begründeten Entscheides
+ins Protokoll genommen. Mündliche Anträge und Voten werden nur bei Konferenzen mit Aussenstehenden und nur, wenn es besonders beschlossen worden ist, protokolliert.
+3
+Das Protokoll wird in der nächsten Sitzung zur Genehmigung aufgelegt. Es
+steht den Mitgliedern des Regierungsrates jederzeit zur Einsicht offen.
+§ 8
+Unterzeichnung
+1
+Insbesondere Verlautbarungen an die Bevölkerung, Vorlagen an den Landrat,
+Verordnungen, Urkunden, Verträge und Korrespondenzen an eidgenössische,
+kantonale, kommunale und ausländische Behörden unterzeichnen der Präsident oder die Präsidentin und der Landschreiber oder die Landschreiberin.
+2
+Für Vertragsabschlüsse kann der Regierungsrat besondere Vollmachten erteilen.
+3
+Die übrigen Mitteilungen erfolgen durch Schreiben der Landeskanzlei und
+Protokollauszüge, die der Landschreiber oder die Landschreiberin allein unterzeichnet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+3
+
+141.11
+
+Vom Regierungsrat genehmigte Gemeindebeschlüsse, insbesondere
+Gemeindeordnungen, Zonenvorschriften und Verträge, werden vom Landschreiber oder von der Landschreiberin allein unterzeichnet.
+4
+
+§ 9
+Publikation und Information
+1
+Erlasse und Beschlüsse, die gemäss besonderen Vorschriften veröffentlicht
+werden müssen, sowie Beschlüsse über die Genehmigung von Gemeindebeschlüssen werden von der Landeskanzlei im Amtsblatt publiziert.
+2
+Über die Information der Öffentlichkeit und die Beziehungen des Regierungsrates zu den Medien erlässt der Regierungsrat separate Bestimmungen. 1)
+3
+Die interne Information erfolgt durch Auszüge aus dem Protokoll des Regierungsrates, durch das von der Landeskanzlei unmittelbar nach der Sitzung erstellte kommentierte Geschäftsverzeichnis sowie durch direkte Informationen
+der Mitglieder des Regierungsrates und der Landschreiber oder der Landschreiberinnen.
+
+2 Vorbereitung der Sitzungen
+§ 10
+Form der Anträge
+1
+Für die Ausfertigung der schriftlichen Anträge der Direktionen und der
+Landeskanzlei arbeitet die Landeskanzlei Richtlinien aus. Diese bedürfen der
+Genehmigung durch den Regierungsrat.
+§ 11
+Mitberichtsverfahren
+1
+Wenn ein Geschäft den Aufgabenbereich mehrerer Direktionen berührt oder
+wenn zentrale Dienste sich dazu zu äussern haben, hat das Mitberichtsverfahren Platz zu greifen.2)
+§ 12
+Aktenauflage
+1
+Die Anträge der Direktionen und der Landeskanzlei sollen möglichst frühzeitig, spätestens aber um 9 Uhr am Vortage des Sitzungstages bei der Landeskanzlei eintreffen.
+2
+Von wichtigen Anträgen, insbesondere von Vorlagen an den Landrat und von
+Erlassen, sind allen Mitgliedern des Regierungsrates und den Landschreibern
+oder Landschreiberinnen rechtzeitig Kopien zuzustellen.
+3
+Die Landeskanzlei erstellt ein Geschäftsverzeichnis und legt die Akten am
+Vortag des Sitzungstages ab 11 Uhr im Sitzungszimmer auf.
+1) Regierungsratsverordnung vom 20. Dezember 1977 (GS 26.638) in der Fassung vom 28. März 1978 (GS 26.728) über
+die Information.
+2) Weisung über das Mitberichtsverfahren vom 13. Dezember 1977 (GS 26.638)
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+4
+
+141.11
+
+Geschäfte, die nach 9 Uhr auf der Landeskanzlei eintreffen, werden als Nachträge aufgelegt. Sie erscheinen nicht im Geschäftsverzeichnis.
+4
+
+§ 13
+
+Amtsbericht, Rechnung, Budget, Jahresprogramm und Regierungsprogramm
+1
+Die Direktionen und die Landeskanzlei unterbreiten ihre Amtsberichte bis spätestens Ende Februar des der Berichtsperiode folgenden Jahres.
+2
+Die Finanz- und Kirchendirektion unterbreitet die Jahresrechnung des Vorjahres jeweils bis spätestens Mitte April, den Entwurf des Budgets des nächsten
+Jahres zur 1. Lesung (Rohbudget) bis spätestens Ende Juni, das definitive
+Budget bis spätestens Ende September.
+3
+Das Regierungsprogramm mit Finanzplan wird von den Direktionen und der
+Landeskanzlei unter Federführung der Finanz- und Kirchendirektion erarbeitet
+und bis Ende Dezember des ersten Amtsjahres einer neuen Legislaturperiode
+zuhanden des Landrates verabschiedet. Bis Ende Dezember des letzten Amtsjahres einer Legislaturperiode wird der Bericht über die Ausführung des Regierungsprogrammes zuhanden des Landrates verabschiedet.
+4
+Das Jahresprogramm des Regierungsrates wird von den Direktionen und der
+Landeskanzlei unter Federführung der Landeskanzlei erarbeitet und anfangs
+November zuhanden des Landrates verabschiedet.
+§ 14
+Eingaben an den Regierungsrat
+1
+Alle an den Regierungsrat gerichteten Eingaben werden von der Landeskanzlei an die zuständige Direktion zur Antragstellung gewiesen.
+2
+Die Direktionen melden der Landeskanzlei jede Überweisung einer Eingabe
+an eine andere Direktion.
+3
+Die Landeskanzlei führt eine Eingangs- und Verfügungskontrolle über die Eingaben gemäss den Absätzen 1 und 2 (Überweisungskontrolle).
+4
+Kopien der Eingangs- und Verfügungskontrolle werden den Mitgliedern des
+Regierungsrates und den Direktionen regelmässig zugestellt.
+5
+Eingaben informatorischer Natur, die keiner Beschlussfassung bedürfen, werden vor der Überweisung an eine Direktion oder die Landeskanzlei im Sitzungszimmer aufgelegt und am Schlusse des Protokolls summarisch aufgeführt.
+6
+Urteile des Bundesrates und des Bundesgerichtes sowie Aufforderungen zu
+Vernehmlassungen zu Vorlagen des Bundes werden von der Landeskanzlei
+dem Regierungsrat als schriftliche Anträge unterbreitet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+5
+
+141.11
+
+3 Schlussbestimmungen
+§ 15
+Aufhebung bisherigen Rechts
+1
+Das Geschäftsreglement für den Regierungsrat des Kantons Basel-Landschaft vom 6. Januar 19591) wird aufgehoben.
+§ 16
+Inkrafttreten
+1
+Die Geschäftsordnung des Regierungsrates tritt am 1. Januar 1993 in Kraft.
+
+1) GS 21.378
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+141.11
+
+6
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.12.1992
+
+01.01.1993
+
+Erlass
+
+Erstfassung
+
+GS 31.157
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
+
+141.11
+
+7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.12.1992
+
+01.01.1993
+
+Erstfassung
+
+GS 31.157
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.157
