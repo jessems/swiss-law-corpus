@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordonnance du 22 septembre 1997 sur l'agriculture biologique et la désignation des produits et des denrées alimentaires biologiques (Ordonnance sur l'agriculture biologique)"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010301-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des produits et des denrées alimentaires biologiques1
 910.18
 
 (Ordonnance sur l’agriculture biologique)
-du 22 septembre 1997 (Etat le 6 mars 2001)
+du 22 septembre 1997 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. a, 15 et 177 de la loi du 29 avril 1998 sur l’agriculture2;
@@ -25,7 +25,10 @@ en application de la loi fédérale du 6 octobre 1995 sur les entraves technique
 commerce4,5
 arrête:
 
-Chapitre 1: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 16
 
 Champ d’application
@@ -167,8 +170,8 @@ Au sens de la présente ordonnance, on entend par:
 a.12 produits: les produits végétaux ou animaux ainsi que les denrées alimentaires qui contiennent pour l’essentiel de tels produits;
 b.
 
-production biologique: la production conforme aux dispositions de l’article
-3 et du chapitre 2;
+production biologique: la production conforme aux dispositions de l’art. 3 et
+du chapitre 2;
 
 c.13 préparation: les opérations de conservation et/ou de transformation de produits agricoles, y compris l’abattage et la découpe des les produits animaux,
 ainsi que le conditionnement et/ou les modifications apportées à l’étiquetage
@@ -220,8 +223,12 @@ Agriculture
 une exploitation biologique est réputée autonome lorsqu’elle dispose d’un flux de
 marchandises indépendant et délimité dans l’espace.
 
-Chapitre 2: Exigences en matière de production biologique
-Section 1: Dispositions générales
+Chapitre 2
+Section 1
+
+Exigences en matière de production biologique
+Dispositions générales
+
 Art. 6
 
 Principe de la globalité
@@ -241,7 +248,7 @@ d’une exploitation biologique qui ne sont pas exploitées selon les règles de
 Le département peut autoriser, au cas par cas, des dérogations au principe de la
 globalité aux fins de la recherche.
 
-Section 2:
+Section 2
 
 Reconversion
 
@@ -290,7 +297,7 @@ Reconversion par étapes
 Si la reconversion complète et immédiate d’une exploitation pratiquant la viticulture, les cultures fruitières ou maraîchères ou la culture de plantes ornementales
 comporte des risques par trop élevés, elle peut se faire par étapes. L’ensemble de
 l’exploitation doit être reconverti au bout de cinq ans; le cas des exploitations visées
-à l’article 7, 1er alinéa, est réservé.
+à l’art. 7, al. 1, est réservé.
 2 L’office décide si la reconversion peut se faire par étapes.21
 3 Il y a lieu de respecter notamment les conditions suivantes:
 
@@ -338,7 +345,7 @@ b.
 
 pour les animaux de la même catégorie d’animaux de rente.25
 
-Section 3:
+Section 3
 
 Production végétale
 
@@ -359,8 +366,8 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 RS 910.13
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 
 5
 
@@ -520,13 +527,13 @@ spontanément dans la nature, dans les forêts et sur des surfaces agricoles, es
 35
 36
 
-Nouvelle expression selon le ch. 5 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle expression selon le ch. 5 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 RS 910.13
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 RS 916.151
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
@@ -559,7 +566,7 @@ Il convient de documenter soigneusement la cueillette.
 La procédure de contrôle prévue pour les exploitations biologiques est applicable
 par analogie.
 
-Section 4:
+Section 4
 
 Garde d’animaux de rente
 
@@ -585,10 +592,10 @@ c.
 
 les pâturages et les parcours.
 
-3 Il peut édicter des dispositions sur la garde d’autres catégories d’animaux de rente,
+3 Il peut édicter des dispositions sur la garde des autres catégories d’animaux de
 
-notamment sur l’apiculture.
-Art. 15a39
+rente.39
+Art. 15a40
 
 Stabulation entravée
 
@@ -605,24 +612,32 @@ b.
 les bovins dans les petites exploitations.
 
 3 Le département peut fixer la taille des petites exploitations.
-
 37
 38
 39
+40
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
 RS 910.13
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 
 Ordonnance sur l’agriculture biologique
 
-Art. 1640
+Art. 15b41
 
 910.18
+
+Estivage
+
+En cas d’estivage, les animaux doivent être estivés dans des exploitations biologiques. Ils peuvent, dans certains cas, être estivés dans des exploitations répondant aux
+exigences fixées à l’art. 10, al. 1, de l’ordonnance du 29 mars 2000 sur les contributions d’estivage (OCEst)42.
+Art. 1643
 
 Principes régissant l’alimentation des animaux
 
@@ -631,7 +646,7 @@ Principes régissant l’alimentation des animaux
 stades de leur développement et favoriser la qualité plus que la quantité.
 2 Les pratiques d’engraissement par le gavage et la garde d’animaux dans des conditions pouvant entraîner une anémie sont interdites.
 
-Art. 16a41
+Art. 16a44
 
 Aliments pour animaux
 
@@ -664,18 +679,18 @@ directement concernés à utiliser pendant une durée limitée et dans une zone 
 7 Les composants des aliments pour animaux doivent être laissés à l’état naturel et
 
 les techniques utilisées pour la préparation des aliments doivent être, dans toute la
-mesure du possible, en accord avec la nature et consommer peu d’énergie. Les aliments pour animaux ne doivent pas contenir de traces d’organismes génétiquement
-modifiés ni de traces de produits dérivés d’organismes génétiquement modifiés dont
-la part dépasse les limites supérieures fixées pour les impuretés inévitables dans la
-législation relative aux aliments pour animaux.
-
-40
 41
+42
+43
+44
 
+Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+RS 910.133
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 
 9
 
@@ -683,7 +698,11 @@ Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv.
 
 Agriculture
 
-Art. 16b42
+mesure du possible, en accord avec la nature et consommer peu d’énergie. Les aliments pour animaux ne doivent pas contenir de traces d’organismes génétiquement
+modifiés ni de traces de produits dérivés d’organismes génétiquement modifiés dont
+la part dépasse les limites supérieures fixées pour les impuretés inévitables dans la
+législation relative aux aliments pour animaux.
+Art. 16b45
 
 Prescriptions spécifiques sur l’alimentation des animaux
 
@@ -700,7 +719,7 @@ jours pour les ovins et les caprins et de 40 jours pour les porcins.
 comporter 65 % au moins de céréales et de légumineuses à graines (leurs produits et
 sous-produits) et d’oléagineux (leurs produits et sous-produits).
 
-Art. 16c43
+Art. 16c46
 
 Elevage
 
@@ -712,20 +731,35 @@ des méthodes d’élevage adéquates.
 3 L’insémination artificielle est autorisée. D’autres formes de reproduction artificielle ou assistée (p. ex. les transferts d’embryons) sont toutefois interdites. L’office
 peut autoriser des dérogations aux fins de la conservation des ressources génétiques
 menacées. Les animaux concernés et leurs produits ne doivent pas être commercialisés sous une désignation se référant à l’agriculture biologique.
-4 Dans l’exploitation, il est interdit de garder des animaux provenant d’un transfert
+4 Il est interdit de garder des animaux issus d’un transfert d’embryon. Sont exceptés
+les bovins faisant l’objet d’un contrat d’élevage conclu avec une exploitation non
+biologique. Les animaux doivent dans ce cas être ramenés dans l’exploitation
+d’origine à l’échéance d’un délai fixé par contrat. Les animaux issus d’un transfert
+d’embryon qui étaient déjà dans l’exploitation avant la reconversion de l’exploitation peuvent être gardés jusqu’à leur départ conformément aux dispositions de la
+présente ordonnance.47
 
-d’embryon.
-Art. 16d44
+45
+46
+47
+
+10
+
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+
+Ordonnance sur l’agriculture biologique
+
+Art. 16d48
+
+910.18
 
 Santé des animaux
 
 1 La prévention des maladies repose sur les principes suivants:
-
-42
-43
-44
-
-10
 
 a.
 
@@ -746,17 +780,6 @@ d.
 
 maintien d’une densité appropriée, de manière à éviter les surcharges et les
 zoopathies qui peuvent en résulter.
-
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-
-Ordonnance sur l’agriculture biologique
-
-910.18
 
 2 Si un animal tombe malade ou se blesse, il doit être soigné immédiatement, si né-
 
@@ -791,6 +814,18 @@ l’administration préventive de médicaments vétérinaires allopathiques chim
 
 4 Il y a lieu de noter clairement et d’une manière indélébile, dans le journal des traitements, le type de produit (en précisant les principes actifs concernés) ainsi que les
 détails du diagnostic, de la posologie, du mode d’administration, la durée du traitement ainsi que le délai d’attente légal.
+
+48
+
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+
+11
+
+910.18
+
+Agriculture
+
 5 Les animaux traités seront clairement identifiés, individuellement dans le cas de
 
 gros animaux, individuellement ou par effectifs pour les volailles et les petits animaux.
@@ -805,17 +840,11 @@ ne s’applique pas aux produits destinés à tarir les vaches souffrant d’une
 du pis.
 9 En dehors des vaccinations, des traitements antiparasitaires et des plans d’éradication obligatoire mis en place par l’Etat, si un animal ou un groupe d’animaux reçoit
 en un an plus de deux ou un maximum de trois traitements à base de médicaments
-
-11
-
-910.18
-
-Agriculture
-
 vétérinaires allopathiques chimiques de synthèse ou d’antibiotiques (ou plus d’un
 traitement si leur cycle de vie productive est inférieur à un an), les animaux concernés ou les produits obtenus à partir de ces animaux ne peuvent être vendus en tant
 que produits obtenus conformément à la présente ordonnance, et les animaux doivent être soumis aux périodes de reconversion définies à l’art. 16f, al. 2.
-Art. 16e45
+
+Art. 16e49
 
 Mesures zootechniques
 
@@ -826,6 +855,10 @@ effectuées à l’âge le plus approprié des animaux par du personnel qualifi�
 d’animaux adultes et l’utilisation d’anneaux nasaux pour les porcs, sont interdites.
 Dans des cas fondés, l’office peut accorder des dérogations, dans la région d’estivage, pour l’écornage et pour la pose d’anneaux nasaux destinés aux porcs.
 3 Pour certains animaux, les interventions suivantes sont autorisées:
+
+49
+
+12
 
 a.
 
@@ -841,21 +874,26 @@ c.
 la castration pour assurer la qualité des produits. Cette intervention ne peut
 se faire que jusqu’au 14e jour chez les porcs.
 
-Art. 16f46
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+
+Ordonnance sur l’agriculture biologique
+
+Art. 16f50
+
+910.18
 
 Origine des animaux
 
-1 Seuls des animaux de rente provenant d’exploitations biologiques peuvent être mis
+1 Seuls des animaux de rente provenant d’exploitations biologiques peuvent être
 
-à l’étable. Cela ne s’applique pas aux chevaux de selle ou de trait.
+gardés. Cette règle ne s’applique pas aux chevaux de selle et de trait, aux animaux
+gardés à titre de loisirs ainsi qu’aux bovins faisant l’objet d’un contrat d’élevage
+conclu avec une exploitation non biologique. Les animaux doivent dans ce cas être
+ramenés dans l’exploitation d’origine à l’échéance d’un délai fixé par contrat.51
 2 Les animaux de rente ne provenant pas d’exploitations biologiques et ayant été mis
 à l’étable après le début de la reconversion doivent être gardés conformément aux
 règles fixées dans la présente ordonnance pendant les laps de temps suivants:
-
-45
-46
-
-12
 
 a.
 
@@ -880,20 +918,11 @@ e.
 
 six semaines au moins pour les volailles destinées à la production d’œufs.
 
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-
-Ordonnance sur l’agriculture biologique
-
-910.18
-
 3 Aux fins de constitution d’un cheptel, les veaux et les petits ruminants destinés à la
+
 production de viande peuvent être commercialisés comme étant issus de l’agriculture
 biologique s’ils ont été gardés dans l’exploitation jusqu’au moment de leur abattage
 selon les règles de la présente ordonnance, pendant les laps de temps suivants:
-
 a.
 
 six mois au moins pour les veaux;
@@ -914,6 +943,9 @@ animaux ne provenant pas d’élevages biologiques, à concurrence d’un maximu
 40 % du cheptel, pour autant que des animaux provenant d’exploitations biologiques
 ne soient pas disponibles et dans les cas suivants:
 
+50
+51
+
 a.
 
 extension importante du troupeau;
@@ -921,6 +953,17 @@ extension importante du troupeau;
 b.
 
 changement de race;
+
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+
+13
+
+910.18
+
+Agriculture
 
 c.
 
@@ -936,13 +979,11 @@ maux ne provenant pas d’élevages biologiques en cas de mortalité élevée du
 épizootie ou à une catastrophe, pour autant que les animaux issus d’élevages biologiques ne soient pas disponibles en nombre suffisant.
 7 Les mâles destinés à la reproduction peuvent être achetés en tout temps à des exploitations non biologiques.
 
-Art. 16g47
+Art. 16g52
 
 Age d’abattage minimal pour la volaille
 
 1 Pour la volaille, l’âge minimal d’abattage est de:
-
-47
 
 a.
 
@@ -967,25 +1008,51 @@ e.
 f.
 
 94 jours pour les pintades;
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-
-13
-
-910.18
 
 g.
-
-Agriculture
 
 140 jours pour les dindes et oies.
 
 2 Les producteurs n’appliquant pas ces règles d’âge minimal d’abattage doivent utili-
 
 ser des souches de croissance lente.
+Art. 16h53
 
-Chapitre 3: Désignation
-Section 1: Produits non destinés à l’alimentation
+Apiculture et produits apicoles
+
+1 Le département peut accorder, pour l’apiculture, des dérogations au principe de
+
+globalité et de reconversion d’ensemble.
+2 Il peut édicter des dispositions supplémentaires relatives à l’alimentation des
+abeilles, à l’emplacement des ruchers, à la santé des animaux, à l’origine des
+abeilles, à l’identification et au contrôle, à l’extraction, à la transformation et au
+stockage des produits apicoles.
+3 Il
+
+peut décider, pour certaines zones ou régions, que les produits qui en
+proviennent ne peuvent être commercialisés sous une désignation se référant à
+l’agriculture biologique.
+
+52
+53
+
+14
+
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+
+Ordonnance sur l’agriculture biologique
+
+Chapitre 3
+Section 1
+
+910.18
+
+Désignation
+Produits non destinés à l’alimentation
+
 Art. 17
 1 Les produits non destinés à l’alimentation ne peuvent être désignés comme produits biologiques qu’aux conditions suivantes:
 
@@ -996,7 +1063,7 @@ la désignation porte clairement sur la production agricole;
 b.
 
 les produits sont issus de la production biologique ou ont été préparés ou
-importés conformément à l’article 22;
+importés conformément à l’art. 22;
 
 c.
 
@@ -1010,9 +1077,16 @@ l’entreprise est indiqué sur l’emballage.
 
 2 Le département peut édicter des dispositions supplémentaires en ce qui concerne
 
-les aliments pour animaux.48
+les aliments pour animaux.54
+3 Le pourcentage effectif des aliments pour animaux produits sur les surfaces en
 
-Section 2:49 Denrées alimentaires
+reconversion doit être indiqué dans les documents accompagnant les aliments pour
+animaux et sur l’emballage.55
+
+Section 256
+
+Denrées alimentaires
+
 Art. 18
 
 Désignation dans la dénomination spécifique
@@ -1021,10 +1095,9 @@ Désignation dans la dénomination spécifique
 
 biologiques dans la dénomination spécifique que:
 
-48
-49
-
-14
+54
+55
+56
 
 a.
 
@@ -1047,16 +1120,20 @@ si le produit ou ses ingrédients d’origine agricole n’ont été traités qu
 des auxiliaires technologiques autorisés par le département en accord avec le
 DFI;
 
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 
-Ordonnance sur l’agriculture biologique
+15
 
 910.18
 
-e.50 si le produit ou ses ingrédients n’ont pas été soumis à des rayonnements ionisants et qu’ils répondent aux exigences de l’art. 22b, al. 8, de l’ordonnance
-du 1er mars 1995 sur les denrées alimentaires (ODAl)51 en ce qui concerne
+Agriculture
+
+e.57 si le produit ou ses ingrédients n’ont pas été soumis à des rayonnements ionisants et qu’ils répondent aux exigences de l’art. 22b, al. 8, de l’ordonnance
+du 1er mars 1995 sur les denrées alimentaires (ODAl)58 en ce qui concerne
 les organismes génétiquement modifiés;
 f.
 
@@ -1102,8 +1179,10 @@ peut être désigné comme produit biologique que dans la liste des ingrédients
 condition:
 a.
 
-50
-51
+57
+58
+
+16
 
 que 70 pour cent au moins du poids des ingrédients d’origine agricole soient
 issus de la production biologique ou aient été importés conformément à l’art.
@@ -1113,11 +1192,9 @@ Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1
 (RO 2000 2491).
 RS 817.02
 
-15
+Ordonnance sur l’agriculture biologique
 
 910.18
-
-Agriculture
 
 b.
 
@@ -1131,19 +1208,20 @@ d’origine agricole ont été obtenus selon les règles de l’agriculture biol
 liste des ingrédients quant à la couleur, à la taille et aux caractères et elle ne
 doit pas être plus voyante que la dénomination spécifique;
 
-d.52 que les ingrédients d’origine agricole qui ne sont pas issus de la production
+d.59 que les ingrédients d’origine agricole qui ne sont pas issus de la production
 biologique aient été autorisés par le département en vertu à l’art. 18, al. 3, ou
 permis temporairement par l’office en vertu à l’art. 18, al. 4;
-e.53 que les exigences fixées à l’art. 18, al. 1, let. c à h, et al. 2, soient remplies.
+e.60 que les exigences fixées à l’art. 18, al. 1, let. c à h, et al. 2, soient remplies.
 
-Section 3:
+Section 3
 
 Produits provenant des exploitations en reconversion
 
 Art. 20
 1
 
-Les produits provenant des exploitations en reconversion et désignés conformément aux articles 17 ou 18 doivent en plus être pourvus de la mention de la reconversion «produit dans le cadre de la reconversion à l’agriculture biologique».
+Les produits provenant des exploitations en reconversion et désignés conformément aux art. 17 ou 18 doivent en plus être pourvus de la mention de la reconversion
+«produit dans le cadre de la reconversion à l’agriculture biologique».
 
 2
 
@@ -1165,40 +1243,43 @@ la couleur, la taille et les caractères.
 
 Les ingrédients d’origine agricole provenant des exploitations en reconversion
 peuvent être désignés comme tels au moyen de la mention de la reconversion dans
-les indications complémentaires au sens de l’article 19. Cependant, ils ne peuvent
-être pris en compte dans le calcul de la part minimale visée à l’article 19, lettre a.
+les indications complémentaires au sens de l’art. 19. Cependant, ils ne peuvent être
+pris en compte dans le calcul de la part minimale visée à l’art. 19, let. a.
 6 La dénomination spécifique ne peut faire référence à l’agriculture biologique que si
-le produit ne contient pas plus d’un ingrédient d’origine agricole.54
+le produit ne contient pas plus d’un ingrédient d’origine agricole.61
 
-52
-53
-54
-
-16
+59
+60
+61
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 325).
 Introduite par le ch. I de l’O du 10 janv. 2001 (RO 2001 325).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 
-Ordonnance sur l’agriculture biologique
+17
 
 910.18
+
+Agriculture
 
 7
 Les produits provenant d’une exploitation qui se reconvertit par étapes à l’agriculture biologique peuvent être désignés sans mention de la reconversion si la parcelle
 concernée est en reconversion depuis deux ans au moins et que toutes les branches
 de l’exploitation sont en reconversion.
 
-Section 4:
+Section 4
 
 Dispositions communes
 
-Art. 2155
+Art. 2162
 Dans un produit au sens de l’art. 1, al. 1, let. a et b, un ingrédient obtenu selon les
 règles de l’agriculture biologique ne doit pas être mélangé avec le même ingrédient
 obtenu selon d’autres règles.
 
-Chapitre 4: Produits importés
+Chapitre 4
+
+Produits importés
+
 Art. 22
 
 Principes
@@ -1221,7 +1302,7 @@ Liste de pays
 1
 
 Le département dresse la liste des pays qui peuvent garantir que leurs produits
-remplissent les conditions fixées à l’article 22.
+remplissent les conditions fixées à l’art. 22.
 2
 
 La liste doit indiquer pour chaque pays l’autorité compétente et les organismes de
@@ -1232,42 +1313,48 @@ Autorisation individuelle
 
 1
 
-L’office autorise la commercialisation des produits provenant des pays qui ne figurent pas dans la liste visée à l’article 23, 1er alinéa, pour autant qu’il soit prouvé que
-ces produits satisfont aux conditions prévues à l’article 22.
+L’office autorise la commercialisation des produits provenant des pays qui ne figurent pas dans la liste visée à l’art. 23, al. 1, pour autant qu’il soit prouvé que ces
+produits satisfont aux conditions prévues à l’art. 22.
+
 2
 
 L’autorisation individuelle s’applique tant que les conditions susmentionnées sont
 remplies. Elle s’éteint lorsqu’un pays d’origine est inscrit dans la liste visée à
-l’article 23.
+l’art. 23.
 3
 
 Les autorisations individuelles délivrées sont publiées annuellement dans la Feuille
 officielle suisse du commerce.
 
-55
+62
+
+18
 
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
 
-17
+Ordonnance sur l’agriculture biologique
 
-910.18
+Chapitre 5
+Section 1
 
-Agriculture
+Procédure de contrôle
+Obligations des entreprises
 
-Chapitre 5: Procédure de contrôle
-Section 1: Obligations des entreprises
 Art. 25
-1
 
 Producteurs
+
+1
+
+910.18
 
 Les producteurs doivent:
 a.
 
 tenir une comptabilité;
 
-b.56 tenir
+b.63 tenir
 
 un registre détaillé concernant la production végétale, la garde
 d’animaux ainsi que l’utilisation d’aliments pour animaux et de matières
@@ -1287,7 +1374,7 @@ tous les bâtiments d’exploitation et parcelles, mettre à sa disposition la
 comptabilité agricole et les pièces justificatives nécessaires et lui donner tout
 renseignement utile.
 
-Au demeurant, sont applicables les dispositions figurant en annexe 1.57
+Au demeurant, sont applicables les dispositions figurant en annexe 1.64
 
 Art. 26
 1
@@ -1295,12 +1382,6 @@ Art. 26
 Entreprises de préparation et d’importation
 
 Les entreprises de préparation et d’importation doivent:
-
-56
-57
-
-18
-
 a.
 
 tenir une comptabilité agricole, que l’organisme de certification pourra consulter dans la mesure où cela est nécessaire au contrôle;
@@ -1326,21 +1407,26 @@ aux fins d’inspection, permettre à l’organisme de certification d’accéde
 tous les bâtiments d’exploitation et parcelles, mettre à sa disposition la
 comptabilité agricole ainsi que les pièces justificatives et les certificats d’importation nécessaires et lui donner tout renseignement utile.
 
-Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2491).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2491).
-
-Ordonnance sur l’agriculture biologique
-
-910.18
-
 2
 L’entreprise d’importation doit pouvoir justifier de chaque envoi importé envers
 l’organisme de certification.
+
+63
+64
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+
+19
+
+910.18
 3
 
-Au demeurant, sont applicables les dispositions figurant en annexe 1.58
+Agriculture
+
+Au demeurant, sont applicables les dispositions figurant en annexe 1.65
 
 Art. 27
 1
@@ -1364,9 +1450,9 @@ c.
 prendre toutes les mesures nécessaires pour identifier les lots de marchandises et pour éviter toute confusion avec des produits qui n’ont pas été obtenus
 conformément à la présente ordonnance.
 
-Au demeurant, sont applicables les dispositions figurant en annexe 1.59
+Au demeurant, sont applicables les dispositions figurant en annexe 1.66
 
-Art. 27a60
+Art. 27a67
 
 Exigences spécifiques des contrôles des produits d’origine animale
 
@@ -1382,7 +1468,7 @@ animaux jusqu’à l’unité de conditionnement final et/ou d’étiquetage.
 les produits autres que la viande, les dispositions spéciales permettant
 d’assurer la traçabilité sont fixées dans l’annexe 1.
 
-Section 2:
+Section 2
 
 Organismes de certification
 
@@ -1392,31 +1478,30 @@ Exigences
 
 1
 
-Les organismes de certification doivent être accrédités pour leur activité conformément à l’ordonnance du 17 juin 199661 sur l’accréditation et la désignation.
-2 Ils doivent disposer d’une organisation réglée ainsi que d’une procédure de certification et de contrôle (programme de contrôle type). Dans le cadre de cette procédure, il y a lieu de fixer notamment les critères accessibles au public que les entre-
+Les organismes de certification doivent être accrédités pour leur activité conformément à l’ordonnance du 17 juin 199668 sur l’accréditation et la désignation.
+2 Ils doivent disposer d’une organisation réglée ainsi que d’une procédure de certification et de contrôle (programme de contrôle type). Dans le cadre de cette procédure, il y a lieu de fixer notamment les critères accessibles au public que les entreprises soumises au contrôle d’un organisme de certification doivent observer comme
 
-58
-59
-60
-61
+65
+66
+67
+68
+
+20
 
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 RS 946.512
 
-19
+Ordonnance sur l’agriculture biologique
 
 910.18
 
-Agriculture
-
-prises soumises au contrôle d’un organisme de certification doivent observer comme
 charges, ainsi qu’un plan de mesures applicable si des irrégularités sont constatées.
-Les exigences minimales sont fixées dans l’annexe 1.62
+Les exigences minimales sont fixées dans l’annexe 1.69
 Art. 29
 
 Organismes de certification étrangers
@@ -1429,12 +1514,13 @@ exigée en Suisse.
 2
 
 Les organismes de certification doivent notamment prouver:
-qu’ils peuvent remplir les exigences prévues à l’article 28, 2e alinéa;
-
 a.
+
+qu’ils peuvent remplir les exigences prévues à l’art. 28, al. 2;
+
 b.
 
-qu’ils peuvent assumer les obligations prévues à l’article 30;
+qu’ils peuvent assumer les obligations prévues à l’art. 30;
 
 c.
 
@@ -1442,13 +1528,13 @@ qu’ils connaissent la législation suisse pertinente.
 
 3
 
-L’article 18, 3e alinéa, de la loi fédérale du 6 octobre 199563 sur les entraves techniques au commerce est réservé.
-
+L’art. 18, al. 3, de la loi fédérale du 6 octobre 199570 sur les entraves techniques au
+commerce est réservé.
 4
+
 L’office peut accorder la reconnaissance pour une durée limitée et la subordonner à
 des charges. Il peut notamment imposer à l’organisme de certification les charges
 suivantes:
-
 a.
 
 accepter les contrôles de l’office portant sur les activités exercées en Suisse
@@ -1474,9 +1560,9 @@ contracter une assurance responsabilité civile appropriée ou constituer des
 réserves suffisantes.
 
 5
+
 L’office peut annuler la reconnaissance si les conditions et les charges ne sont pas
 remplies.
-
 Art. 30
 
 Obligations
@@ -1487,27 +1573,28 @@ Outre les inspections non annoncées, les organismes de certification effectuent
 contrôle complet des entreprises au moins une fois par an, et au moins deux fois par
 an si la reconversion se fait par étapes. Ils peuvent prélever des échantillons pour
 prouver la présence éventuelle de résidus de matières auxiliaires non autorisées en
+vertu de la présente ordonnance. S’il est supposé que de telles matières auxiliaires
+ont été utilisées, l’échantillonnage est obligatoire.
 
-62
-63
-
-20
+69
+70
 
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
 RS 946.51
 
-Ordonnance sur l’agriculture biologique
+21
 
 910.18
 
-vertu de la présente ordonnance. S’il est supposé que de telles matières auxiliaires
-ont été utilisées, l’échantillonnage est obligatoire.
+Agriculture
+
 2
-Si, conformément aux articles 7 ou 9, les règles de l’agriculture biologique ne s’appliquent pas à l’ensemble de l’exploitation, les organismes de certification prennent
+Si, conformément aux art. 7 ou 9, les règles de l’agriculture biologique ne s’appliquent pas à l’ensemble de l’exploitation, les organismes de certification prennent
 les mesures de contrôle appropriées, notamment pour ce qui est des flux de marchandises et des résidus de matières auxiliaires non autorisées. Le département peut
 fixer les exigences minimales concernant ces mesures de contrôle.
 3
+
 Chaque inspection ou contrôle doit faire l’objet d’un rapport, qui doit être contresigné par la personne responsable de l’entreprise concernée.
 4
 
@@ -1533,37 +1620,35 @@ entreprises qui étaient soumises à leur contrôle le 31 décembre de l’anné
 rapport de synthèse.
 6 Ils notifient aux autorités cantonales compétentes et à l’office les irrégularités qui
 pourraient entraîner des mesures administratives visées à l’art. 169 de la loi du 29
-avril 1998 sur l’agriculture64.65
+avril 1998 sur l’agriculture71.72
 
-Chapitres 6 et 7:66 ...
+Chapitres 6 et 773 ...
 Art. 31 et 32
 
-Chapitre 8: Dispositions finales
-Section 1: Exécution
+Chapitre 8
+Section 1
+
+Dispositions finales
+Exécution
+
 Art. 33
-1
 
 Office fédéral de l’agriculture
 
-L’office:
-a.
+1
 
-64
-65
-66
+L’office:
+
+71
+72
+73
+
+22
+
+a.
 
 tient une liste indiquant le nom et l’adresse des entreprises soumises à la
 procédure de contrôle;
-
-RS 910.1
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
-Abrogés par le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
-
-21
-
-910.18
-
-Agriculture
 
 b.
 
@@ -1573,11 +1658,19 @@ domaine d’application de la présente ordonnance;
 c.
 
 enregistre les infractions constatées et les sanctions infligées;
+RS 910.1
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
+Abrogés par le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 
-d.67 informe les services cantonaux concernés et les organismes de certification
+Ordonnance sur l’agriculture biologique
+
+910.18
+
+d.74 informe les services cantonaux concernés et les organismes de certification
 des mesures prises en vertu de l’art. 169 de la loi du 29 avril 1998 sur
-l’agriculture68.
+l’agriculture75.
 2
+
 Il surveille les organismes de certification, à moins que la surveillance soit garantie
 dans le cadre de l’accréditation. Il peut édicter des instructions.
 3
@@ -1594,29 +1687,38 @@ Les cantons exécutent la présente ordonnance dans le cadre des compétences
 d’exécution qui leur sont accordées par la législation relative aux denrées alimentaires.
 
 2
-
-Si le chimiste cantonal constate des infractions à l’article 18b de la loi sur l’agriculture69 dans son domaine de compétences, il en informe l’office et les organismes
+Si le chimiste cantonal constate des infractions à l’art. 18b de la loi sur l’agriculture76 dans son domaine de compétences, il en informe l’office et les organismes
 de certification.
 
-Section 2:
+Section 2
 
 Modification du droit en vigueur
 
 Art. 35
-L’ordonnance du 24 janvier 199670 sur les contributions écologiques est modifiée
+L’ordonnance du 24 janvier 199677 sur les contributions écologiques est modifiée
 comme suit:
 Art. 23
 ...
 Art. 24, al. 2bis
 ...
 
-67
-68
-69
+Section 3
 
-70
+Dispositions transitoires
 
-22
+Art. 36
+
+Production, préparation et commercialisation
+
+1
+
+La désignation au sens de l’art. 2, al. 1, peut être utilisée:
+
+74
+75
+76
+
+77
 
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 RS 910.1
@@ -1629,21 +1731,12 @@ et trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c]. Voir actuellement l
 avril 1998 (RS 910.1)
 [RO 1996 1007, 1839 art. 12]
 
-Ordonnance sur l’agriculture biologique
-
-Section 3:
-
-Dispositions transitoires
-
-Art. 36
-
-Production, préparation et commercialisation
-
-1
+23
 
 910.18
 
-La désignation au sens de l’article 2, 1er alinéa, peut être utilisée:
+Agriculture
+
 a.
 
 pour les produits obtenus en dérogation à la présente ordonnance, jusqu’au
@@ -1656,7 +1749,7 @@ pour les produits préparés en dérogation à la présente ordonnance, jusqu’
 
 2
 
-Si l’on ne peut raisonnablement exiger d’une entreprise de transformation la reconversion du procédé de transformation d’ici au 31 décembre 1998, l’office peut prolonger le délai fixé au 1er alinéa, lettre b, jusqu’au 31 décembre 1999.
+Si l’on ne peut raisonnablement exiger d’une entreprise de transformation la reconversion du procédé de transformation d’ici au 31 décembre 1998, l’office peut prolonger le délai fixé à l’al. 1, let. b, jusqu’au 31 décembre 1999.
 
 3
 
@@ -1666,8 +1759,9 @@ plus tard.
 
 4
 
-Si un produit désigné selon l’article 2, 1er alinéa, et préparé avant le 31 décembre
-1998 ou dans le cadre d’une prolongation visée au 2e alinéa ne répond pas aux exigences fixées dans la présente ordonnance, il ne peut être proposé aux consommateurs que jusqu’au 31 décembre 2000.
+Si un produit désigné selon l’art. 2, al. 1, et préparé avant le 31 décembre 1998 ou
+dans le cadre d’une prolongation visée à l’al. 2 ne répond pas aux exigences fixées
+dans la présente ordonnance, il ne peut être proposé aux consommateurs que jusqu’au 31 décembre 2000.
 Art. 37
 
 Exploitations biologiques existantes
@@ -1675,7 +1769,7 @@ Exploitations biologiques existantes
 Si un agriculteur prouve au moyen de certificats reconnus que son exploitation répondait, pour l’essentiel, aux exigences fixées dans les chapitres 2 et 5 de la présente
 ordonnance depuis plus de deux ans avant l’entrée en vigueur de ladite ordonnance,
 il peut renoncer à apposer sur ses produits la mention de la reconversion prévue à
-l’article 20, 1er alinéa, avec l’accord de l’organisme de certification.
+l’art. 20, al. 1, avec l’accord de l’organisme de certification.
 Art. 38
 
 Viticulture et production de plants
@@ -1684,7 +1778,7 @@ Viticulture et production de plants
 
 biologique indépendamment du reste de l’exploitation jusqu’au 31 décembre 2006,
 pour autant que les prestations écologiques requises en vertu des art. 5 à 10 et 12 à
-16 OPD71 soient fournies sur les autres parcelles.72
+16 OPD78 soient fournies sur les autres parcelles.79
 2
 La réglementation visée au 1er alinéa s’applique à la production de plants jusqu’au
 31 décembre 1998.
@@ -1693,41 +1787,47 @@ L’organisme de certification prend les mesures de contrôle appropriées, nota
 en ce qui concerne les flux de marchandises et les résidus de matières auxiliaires non
 autorisées. Le département peut fixer les exigences minimales concernant ces mesures de contrôle.
 
-71
-72
-
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
-
-23
-
-910.18
-
-Agriculture
-
 4 L’organisme de certification notifie à l’office les exploitations visées à l’al. 1 dès le
-début de la procédure de contrôle.73
+début de la procédure de contrôle.80
 
 Art. 39
 
 Semences et matériel de multiplication végétatif
 
 Jusqu’au 31 décembre 2003, les semences et le matériel de multiplication végétatif
-qui ne sont pas produits selon l’article 13, al. 1 et 2, peuvent être utilisés lorsqu’il
-est prouvé que du matériel pour une variété appropriée n’est pas disponible sur le
-marché.74 Il convient alors d’utiliser si possible du matériel qui n’a pas été traité
-avec des engrais et des produits phytosanitaires non autorisés. Ces exceptions doivent être notifiées à l’organisme de certification. L’office peut édicter les instructions pertinentes.
-Art 39a75
+qui ne sont pas produits selon l’art. 13, al. 1 et 2, peuvent être utilisés lorsqu’il est
+78
+79
+80
+
+24
+
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
+Introduit par le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
+
+Ordonnance sur l’agriculture biologique
+
+910.18
+
+prouvé que du matériel pour une variété appropriée n’est pas disponible sur le marché.81 Il convient alors d’utiliser si possible du matériel qui n’a pas été traité avec
+des engrais et des produits phytosanitaires non autorisés. Ces exceptions doivent être
+notifiées à l’organisme de certification. L’office peut édicter les instructions pertinentes.
+Art 39a82
 
 Libération de l’obligation de respecter certaines exigences
 en matière de garde d’animaux
 
-Si l’on ne peut raisonnablement exiger d’une exploitation ou d’une entreprise de
+1 Si l’on ne peut raisonnablement exiger d’une exploitation ou d’une entreprise de
 transformation qu’elle respecte, à partir du 1er janvier 2001, toutes les prescriptions
 en matière de garde d’animaux ou de fabrication de produits d’origine animale,
 l’office peut, sur demande, libérer l’exploitation ou l’entreprise de l’obligation de
 respecter certaines de ces prescriptions jusqu’au 31 décembre 2001 au plus tard.
-Art. 39b76
+2 Pour certaines catégories d’animaux de rente, les exploitations biologiques peuvent
+
+déroger aux dispositions de la présente ordonnance jusqu’au 31 décembre 2001. Les
+animaux de rente gardés de cette manière et les produits qui en proviennent ne peuvent être désignés comme produits biologiques.83
+Art. 39b84
 
 Délais de reconversion
 
@@ -1736,43 +1836,45 @@ ont respecté les règles généralement admises de l’agriculture biologique d
 façon de garder les animaux est retranchée des délais de reconversion visés aux art.
 8 et 9 dès lors qu’ils sont en mesure de prouver à l’organisme de certification que
 leur système de garde était conforme aux règles pendant la période concernée.
-Art. 39c77
+Art. 39c85
 
 Observation des règles généralement admises pour la garde
 d’animaux
 
-Les règles généralement admises de l’agriculture biologique seront respectées
-jusqu’à ce que les dispositions relatives à la garde d’animaux, selon l’art. 15, al. 3,
+Les règles généralement admises de l’agriculture biologique seront respectées jusqu’à ce que les dispositions relatives à la garde d’animaux, selon l’art. 15, al. 3,
 aient été édictées.
 
-73
-74
-75
-76
-77
+81
+82
+83
+84
+85
 
-24
-
-Introduit par le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l’O du 4 avril 2001, en vigueur depuis le 1er janv. 2001
+(RO 2001 1321).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 
-Ordonnance sur l’agriculture biologique
-
-Art. 39d78
+25
 
 910.18
 
+Agriculture
+
+Art. 39d86
+
 Stabulation entravée
 
-D’entente avec l’organisme de certification, les bovins peuvent être gardés en stabulation entravée, jusqu’au 31 décembre 2010, dans des bâtiments construits avant
-le 1er janvier 2001, pour autant que:
+1 En accord avec l’organisme de certification, les bovins et les caprins peuvent être
+
+gardés en stabulation entravée, jusqu’au 31 décembre 2010, dans des bâtiments
+construits avant le 1er janvier 2001, pour autant que:87
 a.
 
 le détenteur veille aux sorties régulières des animaux en plein air; et que
@@ -1782,7 +1884,11 @@ b.
 ceux-ci soient gardés sur des surfaces couvertes d’une litière abondante et
 qu’ils soient pris en charge individuellement.
 
-Art. 39e79
+2 Lorsque la disposition transitoire au sens de l’al. 1 est appliquée pour la garde de
+caprins, les produits ne peuvent être commercialisés sous une désignation se référant
+à l’agriculture biologique.88
+
+Art. 39e89
 
 Observation des règles généralement admises en matière d’aliments
 pour animaux
@@ -1790,7 +1896,7 @@ pour animaux
 Les règles généralement admises seront observées dans ce domaine jusqu’à ce que
 celles qui sont prévues en matière de désignation et de contrôle selon l’art. 1, al. 1,
 let. c, soient édictées.
-Art. 39f80
+Art. 39f90
 
 Achat d’animaux de rente
 
@@ -1798,6 +1904,15 @@ Achat d’animaux de rente
 
 biologiques suivants pour constituer un nouveau cheptel si des animaux biologiques
 ne sont pas disponibles en nombre suffisant:
+
+86
+87
+88
+89
+90
+
+26
+
 a.
 
 des pondeuses jusqu’à l’âge de 18 semaines;
@@ -1828,13 +1943,23 @@ g.
 
 des porcelets de 25 kg au plus dès leur sevrage.
 
-2 Jusqu’au 31 décembre 2003, la période pendant laquelle les animaux de rente
-achetés doivent être gardés dans l’exploitation pour être considérés comme étant
-issus de l’agriculture biologique est:
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+Introduit par le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
 
-78
-79
-80
+Ordonnance sur l’agriculture biologique
+
+910.18
+
+2 Jusqu’au 31 décembre 2003, la période pendant laquelle les animaux de rente
+achetés doivent être gardés dans l’exploitation pour être considérés comme étant issus de l’agriculture biologique est:
 
 a.
 
@@ -1844,20 +1969,7 @@ b.
 
 de trois mois pour les animaux gardés pour la production de lait.
 
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
-
-25
-
-910.18
-
-Agriculture
-
-Art. 39g81
+Art. 39g91
 
 Utilisation ultérieure de marques
 
@@ -1873,25 +1985,36 @@ b.
 qu’elles soient toujours pourvues d’une indication claire et bien lisible attestant que les produits concernés n’ont pas été obtenus selon les règles de
 l’agriculture biologique fixées par la présente ordonnance.
 
-Section 4:
+Art. 39h92
+
+Animaux issus d’un transfert d’embryon
+
+Les animaux issus d’un transfert d’embryon qui étaient déjà dans l’exploitation
+avant le 1er janvier 2001, peuvent être gardés conformément aux dispositions de la
+présente ordonnance jusqu’à leur départ.
+
+Section 4
 
 Entrée en vigueur
 
 Art. 40
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-81
+91
+92
 
-26
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2491).
+Introduit par le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3542).
 
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+27
 
 910.18
 
-Ordonnance sur l’agriculture biologique
+Agriculture
 
-Annexe 182
+Annexe 193
 (art. 9, al. 3, 25, al. 2, 26, al. 3,
 27, al. 2, 27a, al. 2 et 28, al. 2)
 
@@ -1899,7 +2022,9 @@ Dispositions relatives à la procédure de contrôle
 A.
 A.I
 
-82
+93
+
+28
 
 Production agricole
 Production végétale et produits végétaux
@@ -1944,16 +2069,14 @@ l’organisme de certification de vérifier:
 a. l’origine, le genre et la quantité des agents de production achetés ainsi
 que leur utilisation;
 
-Nouvelle teneur selon le ch. II de l’O du 23 août 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2491).
+Nouvelle teneur selon le ch. II de l’O du 23 août 2000 (RO 2000 2491). Mise à jour selon
+le ch. II de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3542).
 
-27
-
-910.18
-
-Agriculture
+Ordonnance sur l’agriculture biologique
 
 b.
+
+910.18
 
 la nature, la quantité et les acquéreurs de tous les produits agricoles
 vendus ou la quantité de produits écoulés en vente directe.
@@ -1996,16 +2119,17 @@ avoir été approuvées par l’organisme de certification;
 b. l’organisme de certification peut évaluer à temps la récolte;
 c. l’organisme de certification est informé, immédiatement après la récolte, du produit exact de la récolte provenant des différentes unités et
 des caractéristiques permettant de distinguer chaque récolte (p. ex. qualité, couleur, poids moyen).
+29
 
-28
-
-Ordonnance sur l’agriculture biologique
+910.18
 
 A.II
 
-83
+94
 
-910.18
+30
+
+Agriculture
 
 Animaux et produits d’origine animale issus de la garde
 d’animaux de rente
@@ -2060,19 +2184,17 @@ les petits mammifères.
 7.
 
 En vertu de l’ordonnance du 18 août 1999 concernant la banque de données
-sur le trafic des animaux83 (état le 26 octobre 1999), tout détenteur
+sur le trafic des animaux94 (état le 26 octobre 1999), tout détenteur
 d’animaux doit tenir la liste des animaux à onglons gardés dans son exploitation. Pour les autres animaux, des carnets de garde doivent être établis sous
-la forme d’un registre et rester en tout temps accessibles au siège de
-l’exploitation à l’autorité de contrôle et à l’organisme de certification.
 
 RS 916.404
 
-29
+Ordonnance sur l’agriculture biologique
 
 910.18
 
-Agriculture
-
+la forme d’un registre et rester en tout temps accessibles au siège de
+l’exploitation à l’autorité de contrôle et à l’organisme de certification.
 Ces carnets, qui visent à donner une description complète du système de
 gestion de cheptel, doivent contenir les indications suivantes:
 a. par espèce, les entrées d’animaux: origine et date d’entrée, période de
@@ -2085,10 +2207,18 @@ e. la prophylaxie, les interventions thérapeutiques et les soins vétérinaires
 date de traitement, diagnostic, nature du produit de traitement, modalités de traitement, ordonnances du praticien pour les soins vétérinaires
 avec justification et délais d’attente imposés avant la commercialisation
 des produits animaux.
+8.
+
+L’organisme de certification fixe les exigences appropriées en matière de
+contrôle pour les exploitations ne gardant que des animaux d’une catégorie
+d’animaux de rente:
+a. qui ne présentent aucun caractère commercial;
+b. qui ne sont pas annoncés pour les contributions SRPA, et
+c. dont les produits ne sont pas commercialisés.
+Ces exigences en matière de contrôle doivent satisfaire aux dispositions de la
+présente annexe.
 
 B.
-
-30
 
 Préparation et importation
 1.
@@ -2108,7 +2238,16 @@ l’entreprise.
 En outre, cette personne s’engage dans ledit rapport:
 – à conduire ses affaires conformément aux dispositions de la présente ordonnance et à accepter les mesures nécessaires en cas
 d’infraction;
-– à veiller à ce que l’organisme de certification ait accès à toutes les
+
+31
+
+910.18
+
+Agriculture
+
+–
+
+à veiller à ce que l’organisme de certification ait accès à toutes les
 installations de stockage utilisées.
 
 2.
@@ -2122,11 +2261,7 @@ d. les indications concernant l’origine, la nature et la quantité des marchan
 livrés;
 e. la composition et le procédé de fabrication des produits transformés.
 
-Ordonnance sur l’agriculture biologique
-
 3.
-
-910.18
 
 Le transport est régi par les dispositions de la partie A, ch. 5 et 6.
 En recevant les produits, l’entreprise contrôle si l’emballage ou le récipient
@@ -2155,6 +2290,8 @@ contrôle pertinentes.
 
 C.
 
+32
+
 Commercialisation
 1.
 
@@ -2170,7 +2307,11 @@ a. les indications concernant l’origine, la qualité, la nature et la quantit�
 de la marchandise du lot concerné;
 b. les certificats de conformité.
 
+Ordonnance sur l’agriculture biologique
+
 3.
+
+910.18
 
 Le transport est régi par les dispositions de la partie A, ch. 5 et 6.
 En recevant les produits, l’entreprise contrôle si l’emballage ou le récipient
@@ -2179,16 +2320,16 @@ S’il n’est pas certain que les produits concernés proviennent d’une entre
 soumise à la procédure de contrôle, ils ne peuvent être vendus qu’une fois
 les doutes levés, à moins que les produits ne soient commercialisés sans référence à leur production dans le cadre de l’agriculture biologique.
 
-31
+33
 
 910.18
 
 Agriculture
 
-Annexe 284
+Annexe 295
 
-84
+95
 
-32
+34
 
 Abrogée par le ch. II de l’O du 7 déc. 1998 (RO 1999 399).
