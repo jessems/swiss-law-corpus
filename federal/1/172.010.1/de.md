@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990101-de-pdf-a.pdf"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 30. März 1999)
+vom 25. November 1998 (Stand am 7. September 1999)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -88,8 +88,7 @@ Geschäft aufweist.
 4 Der Bundesrat führt Aussprachen insbesondere zu Geschäften von weit reichender
 
 Bedeutung durch. Er trifft bei Bedarf Zwischenentscheide, legt Grundzüge einer
-Lösung fest und erteilt dem zuständigen Departement oder der Bundeskanzlei
-Anweisungen zur Bearbeitung des Geschäfts.
+Lösung fest und erteilt dem zuständigen Departement oder der Bundeskanzlei Anweisungen zur Bearbeitung des Geschäfts.
 5 Die Departemente oder die Bundeskanzlei können dem Bundesrat jederzeit ohne
 
 formellen Antrag Informationsnotizen über wichtige Vorgänge und Tätigkeiten in
@@ -157,8 +156,7 @@ e.
 
 den Behördenkommissionen (ohne die Rekurskommissionen nach den Artikeln 71a–71d des Verwaltungsverfahrensgesetzes2 bzw. nach der Verordnung
 vom 3. Februar 19933 über Organisation und Verfahren eidgenössischer
-Rekurs- und Schiedskommissionen) sowie anderen administrativ
-zugewiesenen Einheiten;
+Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
 
 f.
 
@@ -182,17 +180,14 @@ Die zentrale Bundesverwaltung
 
 Verwaltungseinheiten der zentralen Bundesverwaltung erfüllen die für die
 Wahrnehmung der Regierungsfunktionen notwendigen Aufgaben. Sie wahren die
-Kohärenz der Verwaltungstätigkeit und stellen deren Konstanz sicher. Sie sind
-gegenüber dem Departement weisungsgebunden und sind ihm untergeordnet.
-2 Die
+Kohärenz der Verwaltungstätigkeit und stellen deren Konstanz sicher. Sie sind gegenüber dem Departement weisungsgebunden und sind ihm untergeordnet.
+2 Die Ämter sind dem Departement direkt unterstellt. Sie können zu Gruppen zu-
 
-Ämter sind dem Departement direkt unterstellt. Sie können zu Gruppen
-zusammengefasst werden, wenn die Führbarkeit des Departements damit verbessert
+sammengefasst werden, wenn die Führbarkeit des Departements damit verbessert
 wird.
 3 Für Einheiten, die mit Leistungsauftrag und Globalbudget geführt werden (FLAG-
 
-Einheiten), beschliesst der Bundesrat den mehrjährigen Leistungsauftrag nach
-Anhörung der zuständigen Kommissionen des Parlaments (Art. 33).
+Einheiten), beschliesst der Bundesrat den mehrjährigen Leistungsauftrag nach Anhörung der zuständigen Kommissionen des Parlaments (Art. 33).
 
 2
 3
@@ -290,8 +285,7 @@ Sie passen Prozesse und Organisation rechtzeitig neuen Bedürfnissen an.
 
 d.
 
-Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und
-gewähren diese auch ihren Mitarbeitenden.
+Sie nutzen ihre Handlungsspielräume und Entscheidkompetenzen und gewähren diese auch ihren Mitarbeitenden.
 
 e.
 
@@ -387,8 +381,7 @@ vom 11. Juni 19905;
 
 b.
 
-Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen
-davon;
+Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen davon;
 
 c.
 
@@ -426,9 +419,9 @@ Richtlinien der Regierungspolitik
 
 tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 2 Sie ziehen Bilanz über die vergangene Legislaturperiode.
-3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und
+3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und be-
 
-bezeichnen die Bereiche, wo das staatliche Leistungsangebot überprüft werden muss
+zeichnen die Bereiche, wo das staatliche Leistungsangebot überprüft werden muss
 oder abgebaut werden kann.
 Art. 19
 
@@ -442,8 +435,7 @@ der eidgenössischen Räte zu verabschiedenden Geschäfte.
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
 nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5
-sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
-Geschäftsverkehrsgesetzes7 (GVG).
+sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes7 (GVG).
 Art. 20
 
 Jahresziele der Departemente und der Bundeskanzlei
@@ -544,8 +536,7 @@ den in den Artikeln 11 und 12 aufgeführten Grundsätzen.
 3 Die Aufsicht über die dezentrale Bundesverwaltung sowie über die Organisationen
 
 und Personen gemäss Artikel 2 Absatz 4 RVOG wird in Gegenstand, Umfang und
-Grundsätzen durch die Spezialgesetzgebung geregelt und richtet sich nach dem
-jeweiligen Grad der Autonomie.
+Grundsätzen durch die Spezialgesetzgebung geregelt und richtet sich nach dem jeweiligen Grad der Autonomie.
 Art. 25
 
 Kontrolle
@@ -617,8 +608,7 @@ Organisationsverordnungen des Bundesrates für die Departemente
 und die Bundeskanzlei
 (Art. 31 Abs. 3, 43 und 47 RVOG)
 
-Der Bundesrat erlässt für jedes Departement und für die Bundeskanzlei je eine
-Organisationsverordnung. Darin werden insbesondere geregelt:
+Der Bundesrat erlässt für jedes Departement und für die Bundeskanzlei je eine Organisationsverordnung. Darin werden insbesondere geregelt:
 a.
 
 die Ziele, Grundsätze und Zuständigkeiten der Departemente bzw. der Bundeskanzlei;
@@ -707,8 +697,7 @@ Informatik und Logistik;
 
 h.
 
-die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den
-Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
+die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
 
 i.
 
@@ -724,18 +713,16 @@ die Aktenführungspflicht;
 
 l.
 
-Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in
-Anwendung von Artikel 26 Absatz 4 RVOG;
+Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
 
 m. die Koordination der Information und Kommunikation.
 
 2. Abschnitt:
 Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches10
 Art. 31
-1 Die
+1 Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Be-
 
-Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
-Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches11 zur Vornahme von
+willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches11 zur Vornahme von
 Handlungen für einen fremden Staat.
 2 Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat
 
@@ -776,9 +763,8 @@ bedingungen:
 a.
 
 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Einheit eine jährliche Leistungsvereinbarung ab. Wird
-nur ein Teil eines Amtes nach FLAG-Prinzipien geführt, kann das
-Departement den Abschluss der Leistungsvereinbarung dem Amt delegieren;
-die Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
+nur ein Teil eines Amtes nach FLAG-Prinzipien geführt, kann das Departement den Abschluss der Leistungsvereinbarung dem Amt delegieren; die
+Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
 
 b.
 
@@ -792,10 +778,9 @@ Produkte und Produktegruppen sowie Leistungsindikatoren.
 2 Der Bundesrat bestimmt im Leistungsauftrag, ob die Leistungen zu Gunsten anderer
 
 Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
-3 FLAG-Einheiten
+3 FLAG-Einheiten können untereinander und mit anderen Verwaltungseinheiten be-
 
-können untereinander und mit anderen Verwaltungseinheiten
-besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
+sondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
 werden von dem in der Sachfrage federführenden Departement nach Anhörung der
 andern betroffenen Departemente entschieden. Die Beschlussfassung durch den Bundesrat bleibt vorbehalten.
 4 Diese Bestimmungen werden spätestens auf Grund des Evaluationsberichtes nach
@@ -823,11 +808,13 @@ Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
-Bundeskanzlei in Kraft.
+Bundeskanzlei14 in Kraft.
 
 13
+14
 
 [AS 1971 1053]
+SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
 
 13
 
@@ -835,7 +822,7 @@ Bundeskanzlei in Kraft.
 
 Organisation der Bundesverwaltung
 
-Anhang
+Anhang15
 (Art. 6 Abs. 3)
 
 Liste der Verwaltungseinheiten der Bundesverwaltung
@@ -859,17 +846,22 @@ Parlamentsdienste
 Services du Parlement
 Servizi del Parlamento
 Servetschs dal parlament
-B. Die Departemente
-Départements
-Dipartimenti
-Departaments
+
+15
 
 14
+
+Bereinigt gemäss Art. 17 Abs. 4 der Organisationsverordnung für das Eidgenössische
+Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+B. Die Departemente
+Départements
+Dipartimenti
+Departaments
 Eidgenössisches Departement für auswärtige Angelegenheiten
 Département fédéral des affaires étrangères
 Dipartimento federale degli affari esteri
@@ -1313,14 +1305,10 @@ Preisüberwachung
 Surveillance des prix
 Sorveglianza dei prezzi
 Surveglianza da pretschs
-Bundesamt für Aussenwirtschaft
-Office fédéral des affaires économiques extérieures
-Ufficio federale dell’economia esterna
-Uffizi federal d’economia exteriura
-Bundesamt für Wirtschaft und Arbeit
-Office fédéral du développement économique et de l’emploi
-Ufficio federale dello sviluppo economico e del lavoro
-Uffizi federal dal svilup economic e da la lavur
+Staatssekretariat für Wirtschaft
+Secrétariat d'Etat à l'économie
+Segretariato di Stato dell’economia
+Secretariat da stadi per l'economia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
 Ufficio federale della formazione professionale e della tecnologia
@@ -1341,24 +1329,16 @@ Bundesamt für Wohnungswesen
 Office fédéral du logement
 Ufficio federale delle abitazioni
 Uffizi federal d’abitaziuns
-
-26
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Wettbewerbskommission
 Commission de la concurrence
 Commissione della concorrenza
 Cummissiun da concurrenza
+26
 
-27
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation
@@ -1401,11 +1381,11 @@ Office fédéral de l’environnement, des forêts et du paysage
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
 Uffizi federal d’ambient, guaud e cuntrada
 
-28
-
-Regierungs- und Verwaltungsorganisationsverordnung
+27
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Eidgenössische Kommunikationskommission
@@ -1413,10 +1393,4 @@ Commission fédérale de la communication
 Commissione federale delle comunicazioni
 Cumissiun federala da communicaziun
 
-29
-
-172.010.1
-
-30
-
-Organisation der Bundesverwaltung
+28
