@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 952.0
 
 (Bankengesetz, BankG)1
-vom 8. November 1934 (Stand am 8. Juni 2004)
+vom 8. November 1934 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter, 64 und 64bis der Bundesverfassung2,
@@ -27,7 +27,7 @@ Erster Abschnitt: Geltungsbereich des Gesetzes
 Art. 14
 1 Diesem Gesetz unterstehen die Banken, Privatbankiers (Einzelfirmen, Kollektiv-
 
-und Kommanditgesellschaften und Sparkassen, nachstehend Banken genannt.
+und Kommanditgesellschaften) und Sparkassen, nachstehend Banken genannt.
 2 Natürliche und juristische Personen, die nicht diesem Gesetz unterstehen, dürfen
 
 keine Publikumseinlagen gewerbsmässig entgegennehmen. Der Bundesrat kann
@@ -87,13 +87,11 @@ ihm eine Bankenbewilligung erteilen.
 2 Sie erteilt die Bankenbewilligung nur unter der Bedingung, dass sowohl die Bewil-
 
 ligungsvoraussetzungen dieses Gesetzes als auch die von der Nationalbank festgelegten erweiterten Auskunftspflichten und Mindestanforderungen dauernd eingehalten werden.
-3 Sie
+3 Sie kann einen Systembetreiber von bestimmten Vorschriften des Gesetzes befrei-
 
-kann einen Systembetreiber von bestimmten Vorschriften des Gesetzes
-befreien und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen
+en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen
 Geschäftstätigkeit und Risikolage Rechnung zu tragen.
 Art. 210
-
 1 Die Bestimmungen dieses Gesetzes finden sinngemäss Anwendung auf die von
 
 ausländischen Banken in der Schweiz errichteten Sitze, Zweigniederlassungen und
@@ -153,9 +151,10 @@ c.
 die mit der Verwaltung und Geschäftsführung der Bank betrauten Personen
 einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
 
-c.bis 15 16 die natürlichen und juristischen Personen, welche direkt oder indirekt
-mit mindestens 10 Prozent des Kapitals oder der Stimmen an der Bank beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können (qualifizierte Beteiligung, gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit
-auswirkt;
+c.bis15 16 die natürlichen und juristischen Personen, welche direkt oder indirekt mit
+mindestens 10 Prozent des Kapitals oder der Stimmen an der Bank beteiligt
+sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können (qualifizierte Beteiligung, gewährleisten, dass sich ihr Einfluss
+nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt;
 d.17 18 die mit der Geschäftsführung der Bank betrauten Personen an einem Ort
 Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich
 ausüben können.
@@ -177,8 +176,8 @@ diese den Geschäftszweck, den Geschäftsbereich, das Grundkapital oder die inne
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144). Siehe auch die SchlB Änd. 22. 4. 1999 am
-Ende dieses Textes.
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144). Siehe auch die SchlB Änd. 22. 4. 1999
+am Ende dieses Textes.
 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
@@ -245,8 +244,8 @@ Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
 Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847). Siehe auch die SchlB dieser Änd. am Ende
-dieses Textes.
+(AS 1999 2405 2408; BBl 1998 3847). Siehe auch die SchlB dieser Änd. am Ende dieses
+Textes.
 Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
@@ -268,11 +267,11 @@ c.
 ...28
 
 1bis Wenn die Bank Teil einer im Finanzbereich tätigen Gruppe bildet, kann die
-Bewilligung von der Voraussetzung abhängig gemacht werden, dass sie einer
-angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht und über deren Zustimmung zur Geschäftstätigkeit verfügt.29
-2 Die Bank hat der Schweizerischen Nationalbank über ihren Geschäftskreis und ihre
+Bewilligung von der Voraussetzung abhängig gemacht werden, dass sie einer angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht
+und über deren Zustimmung zur Geschäftstätigkeit verfügt.29
+2 Die Bank hat der Schweizerischen Nationalbank über ihren Geschäftskreis und
 
-Beziehungen zum Ausland Auskunft zu erteilen.
+ihre Beziehungen zum Ausland Auskunft zu erteilen.
 3 Eine nach schweizerischem Recht organisierte Bank fällt unter Absatz 1, wenn
 
 Ausländer mit qualifizierten Beteiligungen direkt oder indirekt mit mehr als der
@@ -295,9 +294,6 @@ zusätzlichen Bewilligung gemäss Artikel 3bis.
 2 Eine neue Zusatzbewilligung ist nötig, wenn bei einer ausländisch beherrschten
 
 Bank Ausländer mit qualifizierten Beteiligungen wechseln.32
-3 Die Mitglieder der Verwaltung und Geschäftsführung der Bank haben der Banken-
-
-kommission alle Tatsachen zu melden, die auf eine ausländische Beherrschung der
 
 27
 28
@@ -324,9 +320,12 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 
 Kredit
 
+3 Die Mitglieder der Verwaltung und Geschäftsführung der Bank haben der Banken-
+
+kommission alle Tatsachen zu melden, die auf eine ausländische Beherrschung der
 Bank oder auf einen Wechsel von Ausländern mit qualifizierten Beteiligungen
 schliessen lassen.33
-Art. 3quater 34
+Art. 3 quater34
 1 Der Bundesrat ist befugt, in Staatsverträgen die besonderen Bewilligungsvoraus-
 
 setzungen nach den Artikeln 3bis und 3ter ganz oder teilweise nicht anwendbar zu
@@ -343,33 +342,28 @@ beherrscht, so sind die erwähnten Bestimmungen anwendbar.
 Dritter Abschnitt:
 Eigene Mittel, Liquidität und andere Vorschriften
 über die Geschäftstätigkeit35
-Art. 4
-1 Die Banken haben dafür zu sorgen, dass ein angemessenes Verhältnis besteht
+Art. 436
+1 Die
 
-a.
+Banken müssen einzeln und auf konsolidierter Basis über angemessene
+Eigenmittel und Liquidität verfügen.
 
-zwischen ihren eigenen Mitteln und ihren gesamten Verbindlichkeiten;
+2 Der Bundesrat bestimmt die Elemente der Eigenmittel und der Liquidität. Er legt
 
-b.
+die Mindestanforderungen nach Massgabe der Geschäftstätigkeit und der Risiken
+fest. Die Bankenkommission ist ermächtigt, Ausführungsvorschriften zu erlassen.
+3 Die Bankenkommission kann in besonderen Fällen Erleichterungen von den Min-
 
-zwischen ihren greifbaren Mitteln und leicht verwertbaren Aktiven einerseits
-und ihren kurzfristigen Verbindlichkeiten anderseits.
+destanforderungen zulassen oder Verschärfungen anordnen.
+4 Die qualifizierte Beteiligung einer Bank an einem Unternehmen ausserhalb des
 
-2 Die Vollziehungsverordnung setzt hierüber die unter normalen Umständen einzu-
-
-haltenden Richtlinien fest, unter Berücksichtigung der Geschäftstätigkeit und der Art
-der Banken; sie umschreibt die Begriffe der eigenen Mittel, der greifbaren Mittel
-und der leicht verwertbaren Aktiven sowie der kurzfristigen Verbindlichkeiten.36
-2bis Die qualifizierte Beteiligung einer Bank an einem Unternehmen ausserhalb des
 Finanz- und Versicherungsbereichs darf 15 Prozent ihrer eigenen Mittel nicht überschreiten. Solche Beteiligungen dürfen insgesamt nicht mehr als 60 Prozent der
-eigenen Mittel betragen. Der Bundesrat regelt die Ausnahmen.37 38
+eigenen Mittel betragen. Der Bundesrat regelt die Ausnahmen.
 
 33
 34
 35
 36
-37
-38
 
 6
 
@@ -379,22 +373,14 @@ Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
+Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Jan. 2005 (SR 951.11).
 
 Banken und Sparkassen – BG
 
 952.0
 
-3 Die Bankenkommission kann in besonderen Fällen Erleichterungen von den Richt-
-
-linien zulassen oder Verschärfungen anordnen.39
-4 ...40
-
-Art. 4bis 41 42
+Art. 4bis 37 38
 1 Die Ausleihungen einer Bank an einen einzelnen Kunden sowie die Beteiligungen
 
 an einem einzelnen Unternehmen müssen in einem angemessenen Verhältnis zu
@@ -403,38 +389,43 @@ ihren eigenen Mitteln stehen.
 
 sichtigung der Ausleihungen an öffentlich-rechtliche Körperschaften und der Art der
 Deckung.
-3 ...43
+3 ...39
 
-Art. 4ter 44 45
+Art. 4ter 40 41
 1 Kredite an Mitglieder der Bankorgane und an massgebende Aktionäre sowie die
 
 ihnen nahestehenden Personen und Gesellschaften dürfen nur nach den allgemein
 anerkannten Grundsätzen des Bankgewerbes gewährt werden.
-2 ...46
+2 ...42
 
-Art. 4quater 47
+Art. 4quater 43
 Die Banken haben im In- und Ausland jede irreführende sowie jede aufdringliche
 Werbung mit ihrem schweizerischen Sitz oder mit schweizerischen Einrichtungen zu
 unterlassen.
-Art. 4quinquies 48
+Art. 4quinquies 44
 1 Banken dürfen ihren Muttergesellschaften, welche ihrerseits von einer Bank- oder
 
 Finanzmarktaufsichtsbehörde beaufsichtigt werden, die zur konsolidierten Beaufsichtigung notwendigen nicht öffentlich zugänglichen Auskünfte und Unterlagen
 übermitteln, sofern:
+
+37
+38
 39
 40
 41
 42
 43
 44
-45
-46
-47
-48
 
-Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
+a.
+
+solche Informationen ausschliesslich zur internen Kontrolle oder direkten
+Beaufsichtigung von Banken oder anderen bewilligungspflichtigen Finanzintermediären verwendet werden;
+
+b.
+
+die Muttergesellschaft und die für die konsolidierte Beaufsichtigung zuständige Aufsichtsbehörde an das Amts- oder Berufsgeheimnis gebunden sind;
+
 Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
@@ -454,15 +445,6 @@ Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 
 Kredit
 
-a.
-
-solche Informationen ausschliesslich zur internen Kontrolle oder direkten
-Beaufsichtigung von Banken oder anderen bewilligungspflichtigen Finanzintermediären verwendet werden;
-
-b.
-
-die Muttergesellschaft und die für die konsolidierte Beaufsichtigung zuständige Aufsichtsbehörde an das Amts- oder Berufsgeheimnis gebunden sind;
-
 c.
 
 diese Informationen nicht ohne die vorgängige Zustimmung der Bank oder
@@ -478,7 +460,8 @@ Art. 5
 
 fonds zu überweisen, der zur Deckung von Verlusten und zur Vornahme von
 Abschreibungen bestimmt ist. Die Überweisungen haben so lange zu erfolgen, bis
-dieser Fonds 1/5 des Grundkapitals oder, bei Banken ohne eigenes einbezahltes Kapital, 1/20 der fremden Gelder erreicht hat.
+dieser Fonds 1/5 des Grundkapitals oder, bei Banken ohne eigenes einbezahltes
+Kapital, 1/20 der fremden Gelder erreicht hat.
 1bis Dem Reservefonds sind, auch nachdem er die gesetzliche Höhe erreicht hat,
 zuzuweisen:
 
@@ -488,24 +471,28 @@ ein bei der Ausgabe von Aktien oder Anteilscheinen nach Deckung der Ausgabekoste
 
 b.
 
-1/10 derjenigen Beträge, die aus dem Reingewinn nach der ordentlichen Spei-
-
-sung des Reservefonds und nach Bezahlung einer Dividende oder eines
-Anteilscheinzinses von 5 Prozent an die Gewinnberechtigten verteilt werden.49
+1/10 derjenigen Beträge, die aus dem Reingewinn nach der ordentlichen Speisung des Reservefonds und nach Bezahlung einer Dividende oder eines
+Anteilscheinzinses von 5 Prozent an die Gewinnberechtigten verteilt werden.45
 
 2 Dieser Artikel findet keine Anwendung auf Privatbankiers, die sich nicht öffentlich
 
-zur Annahme fremder Gelder empfehlen.50
+zur Annahme fremder Gelder empfehlen.46
 
 Vierter Abschnitt: Jahresrechnungen und Bilanzen
 Art. 6
 1 Die Banken erstellen für jedes Geschäftsjahr einen Geschäftsbericht, der sich aus
 
 der Jahresrechnung und dem Jahresbericht zusammensetzt. Der Bundesrat legt fest,
-in welchen Fällen zusätzlich eine Konzernrechnung zu erstellen ist.51
+in welchen Fällen zusätzlich eine Konzernrechnung zu erstellen ist.47
+2 Der Geschäftsbericht ist nach den Vorschriften des Obligationenrechts48 über die
+Aktiengesellschaften und nach den Bestimmungen dieses Gesetzes zu erstellen.
+Wenn die allgemeinen Verhältnisse es erfordern, kann der Bundesrat Abweichungen
+davon gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.49
+45
+46
+47
+48
 49
-50
-51
 
 8
 
@@ -515,32 +502,30 @@ Fassung gemäss Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2405 2408; BBl 1998 3847).
 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
+SR 220
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246 252; BBl 1993 I 805).
 
 Banken und Sparkassen – BG
 
 952.0
 
-2 Der Geschäftsbericht ist nach den Vorschriften des Obligationenrechts52 über die
-
-Aktiengesellschaften und nach den Bestimmungen dieses Gesetzes zu erstellen.
-Wenn die allgemeinen Verhältnisse es erfordern, kann der Bundesrat Abweichungen
-davon gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.53
-3 Der Bundesrat legt fest, welche Banken Zwischenabschlüsse zu erstellen haben.54
+3 Der Bundesrat legt fest, welche Banken Zwischenabschlüsse zu erstellen haben.50
 4 Die Jahresrechnungen, Konzernrechnungen und Zwischenabschlüsse sind zu ver-
 
-öffentlichen oder der Öffentlichkeit zugänglich zu machen.55
+öffentlichen oder der Öffentlichkeit zugänglich zu machen.51
 5 Der Bundesrat legt fest, wie die Jahresrechnungen, Konzernrechnungen und Zwi-
 
 schenabschlüsse zu gliedern sind und in welcher Form, in welchem Umfang sowie
 innert welcher Fristen sie zu veröffentlichen oder der Öffentlichkeit zugänglich zu
-machen sind.56
+machen sind.52
 6 Die Absätze 3 und 4 finden nicht Anwendung auf Privatbankiers, die sich nicht
 
 öffentlich zur Annahme fremder Gelder empfehlen.
 
 Fünfter Abschnitt: ...
-Art. 7–957
-Art. 1058
+Art. 7–953
+Art. 1054
 
 Sechster Abschnitt:
 Kapitalrückzahlung; besondere Bestimmungen
@@ -549,37 +534,15 @@ Art. 11
 1 Für Banken, die Aktiengesellschaften oder Kommanditaktiengesellschaften sind,
 
 gelten für die Herabsetzung des Grundkapitals durch Rückzahlung von Aktien die
-einschlägigen Bestimmungen des Obligationenrechtes59, unter Vorbehalt folgender
+einschlägigen Bestimmungen des Obligationenrechtes55, unter Vorbehalt folgender
 Vorschriften:
 
+50
+51
 52
 53
 54
 55
-56
-57
-58
-59
-
-SR 220
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-Aufgehoben durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, mit
-Wirkung seit 1. Mai 2004 (SR 951.11).
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
-SR 220
-
-9
-
-952.0
-
-Kredit
 
 a.
 
@@ -592,9 +555,26 @@ b.
 
 die Kapitalherabsetzung darf durchgeführt werden nach Ablauf von zwei
 Monaten von dem Tag an gerechnet, an dem der Beschluss mit der Aufforderung zur Anmeldung der Ansprüche in statutarischer Form bekannt
+
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246 252; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246 252; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246 252; BBl 1993 I 805).
+Aufgehoben durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003,
+mit Wirkung seit 1. Mai 2004 (SR 951.11).
+Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
+SR 220
+
+9
+
+952.0
+
+Kredit
+
 gemacht worden ist, und nachdem diejenigen Gläubiger, die innert dieser
 Frist ihre Ansprüche anmelden, ausbezahlt oder sichergestellt worden sind;
-
 c.
 
 ein aus der Kapitalherabsetzung allfällig sich ergebender Buchgewinn ist,
@@ -602,7 +582,7 @@ soweit er nicht zur Abschreibung gefährdeter Aktiven oder zu Rückstellungen f�
 
 2 Auf die Herabsetzung des Stammkapitals einer Gesellschaft mit beschränkter Haf-
 
-tung sowie auf die Herabsetzung oder Aufhebung der Anteilscheine bei Genossenschaften finden die Vorschriften von Absatz 1 sinngemässe Anwendung.60
+tung sowie auf die Herabsetzung oder Aufhebung der Anteilscheine bei Genossenschaften finden die Vorschriften von Absatz 1 sinngemässe Anwendung.56
 Art. 12
 1 Banken, die Genossenschaften sind, dürfen Anteilscheine ausscheidender Genos-
 
@@ -615,41 +595,43 @@ verantwortliches Kapital.
 3 Eine
 
 Rückzahlung darf nur stattfinden, wenn die Forderungen der Gläubiger
-gedeckt bleiben und die Liquidität gewährleistet ist.61
+gedeckt bleiben und die Liquidität gewährleistet ist.57
 
 Art. 13
 1 Neue Handelsbanken dürfen nicht in der Gesellschaftsform der Genossenschaft
 
 errichtet werden.
-2 Wenn eine bestehende Genossenschaft sich nachträglich zur Handelsbank entwi-
+2 Wenn eine bestehende Genossenschaft sich nachträglich zur Handelsbank ent-
 
-ckelt, so ist ihr von der Bankenkommission eine Frist anzusetzen, innerhalb der sie
-sich in eine Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit
-beschränkter Haftung umzuwandeln hat.62
+wickelt, so ist ihr von der Bankenkommission eine Frist anzusetzen, innerhalb der
+sie sich in eine Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft
+mit beschränkter Haftung umzuwandeln hat.58
 3 Die Bankenkommission entscheidet im Zweifel, ob einer Bank die Eigenschaft
 
 einer Handelsbank zukommt.
+Art. 1459
 
-60
-61
-62
+56
+57
+58
+59
 
 10
 
-Eingefügt durch Art. 17 Ziff. 1 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft
+Eingefügt durch Art. 17 Ziff. 1 Schl- und UeB zu den Tit. XXIV-XXXIII OR, in Kraft
 seit 1. Juli 1937 (SR 220 am Schluss).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Art. 17 Ziff. 2 Schl- und UeB zu den Tit. XXIV–XXXIII OR, in Kraft
+Fassung gemäss Art. 17 Ziff. 2 Schl- und UeB zu den Tit. XXIV-XXXIII OR, in Kraft
 seit 1. Juli 1937 (SR 220 am Schluss).
+Aufgehoben durch Anhang Ziff. 11 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
+seit 1. Juli 2004 (SR 221.301).
 
 Banken und Sparkassen – BG
 
 952.0
 
-Art. 1463
-
-Siebenter Abschnitt: Spareinlagen und Depotwerte64
+Siebenter Abschnitt: Spareinlagen und Depotwerte60
 Art. 15
 1 Einlagen,
 
@@ -657,12 +639,13 @@ die in irgendeiner Wortverbindung durch den Ausdruck «Sparen»
 gekennzeichnet sind, dürfen nur von Banken entgegengenommen werden, die
 öffentlich Rechnung ablegen. Alle andern Unternehmen sind zur Entgegennahme
 von Spareinlagen nicht berechtigt und dürfen weder in der Firma noch in der
-Bezeichnung des Geschäftszweckes noch in Geschäftsreklamen den Ausdruck «Sparen» mit Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.65
+Bezeichnung des Geschäftszweckes noch in Geschäftsreklamen den Ausdruck
+«Sparen» mit Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.61
 
-2–3 ...66
+2–3 ...62
 
-Art. 1667
-Als Depotwerte im Sinne von Artikel 37d des Gesetzes gelten:68
+Art. 1663
+Als Depotwerte im Sinne von Artikel 37b des Gesetzes gelten:
 1.
 
 bewegliche Sachen und Effekten der Depotkunden;
@@ -673,7 +656,8 @@ bewegliche Sachen, Effekten und Forderungen, welche die Bank für Rechnung der D
 
 3.
 
-frei verfügbare Lieferansprüche der Bank gegenüber Dritten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder Emissionen für Rechnung der Depotkunden.
+frei verfügbare Lieferansprüche der Bank gegenüber Dritten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder
+Emissionen für Rechnung der Depotkunden.
 
 Achter Abschnitt: Verpfändungsverträge
 Art. 17
@@ -681,16 +665,17 @@ Art. 17
 
 dessen Hingabe in Report beanspruchen will, hat sich die Ermächtigung dazu in
 einer besondern Urkunde vom Verpfänder geben zu lassen.
+2 Die Bank darf das Faustpfand für keinen höhern Betrag weiter verpfänden oder in
 
+Report geben, als sie selbst von ihrem Pfandschuldner zu fordern berechtigt ist. Sie
+hat dafür zu sorgen. dass auch sonst keine Rechte Dritter für einen höhern Betrag an
+dem Faustpfand begründet werden.
+
+60
+61
+62
 63
-64
-65
-66
-67
-68
 
-Aufgehoben durch Anhang Ziff. 11 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
-seit 1. Juli 2004 (SR 221.301).
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
@@ -699,8 +684,6 @@ Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
 BBl 1991 III 1).
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
 
 11
 
@@ -708,18 +691,12 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
 
 Kredit
 
-2 Die Bank darf das Faustpfand für keinen höhern Betrag weiter verpfänden oder in
-
-Report geben, als sie selbst von ihrem Pfandschuldner zu fordern berechtigt ist. Sie
-hat dafür zu sorgen. dass auch sonst keine Rechte Dritter für einen höhern Betrag an
-dem Faustpfand begründet werden.
-
 Neunter Abschnitt: Überwachung und Revision
 Art. 18
 1 Die Banken haben ihre Jahresrechnungen jedes Jahr durch eine ausserhalb des
 
-Unternehmens stehende Revisionsstelle prüfen zu lassen.69
-2 ...70
+Unternehmens stehende Revisionsstelle prüfen zu lassen.64
+2 ...65
 
 Art. 19
 1 Die Revisionsstelle prüft, ob die Jahresrechnung nach Form und Inhalt gemäss den
@@ -728,11 +705,11 @@ gesetzlichen, statutarischen und reglementarischen Vorschriften aufgestellt ist 
 ob die Bestimmungen dieses Gesetzes und seiner Vollziehungsverordnung sowie
 allfällige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten von
 Spareinlagen beobachtet und die Voraussetzungen der Bewilligungen eingehalten
-worden sind.71
+worden sind.66
 2 Die Bank hat der Revisionsstelle jederzeit Einsicht in die Bücher und Belege zu
 
 gewähren, die für die Feststellung und Bewertung der Aktiven und Passiven im
-schweizerischen Bankgeschäft üblichen Unterlagen bereitzuhalten sowie alle Aufschlüsse zu erteilen, die zur Erfüllung der Prüfungspflicht erforderlich sind.72
+schweizerischen Bankgeschäft üblichen Unterlagen bereitzuhalten sowie alle Aufschlüsse zu erteilen, die zur Erfüllung der Prüfungspflicht erforderlich sind.67
 3 Wenn eine Bank eine sachkundige Revisionsabteilung besitzt, so hat sie deren
 
 Berichte der Revisionsstelle vorzulegen. Doppelspurigkeiten in der Kontrolle sind
@@ -743,11 +720,20 @@ Art. 20
 beauftragt werden, die als Revisionsstelle für Banken anerkannt worden ist. Die
 Vollziehungsverordnung bestimmt die Voraussetzungen der Anerkennung. Die
 Bankenkommission entscheidet, ob ein Revisionsverband oder eine Treuhandgesellschaft diese Voraussetzungen erfüllt.
+2 Die
 
-69
-70
-71
-72
+als Revisionsstellen anerkannten Revisionsverbände und Treuhandgesellschaften haben sich ausschliesslich der Revisionstätigkeit und den damit unmittelbar
+im Zusammenhang stehenden Geschäften, wie Kontrollen, Liquidationen und Sanierungen, zu widmen. Die Besorgung von eigentlichen Bankgeschäften und von Vermögensverwaltungen ist ihnen nicht gestattet. Die Bankenkommission umschreibt
+das Tätigkeitsgebiet der Revisionsstellen in einem Reglement.
+
+3 Die Revisionsstelle muss von der Geschäftsführung und der Verwaltung der zu
+
+revidierenden Bank unabhängig sein.
+
+64
+65
+66
+67
 
 12
 
@@ -762,15 +748,6 @@ Banken und Sparkassen – BG
 
 952.0
 
-2 Die
-
-als Revisionsstellen anerkannten Revisionsverbände und Treuhandgesellschaften haben sich ausschliesslich der Revisionstätigkeit und den damit unmittelbar
-im Zusammenhang stehenden Geschäften, wie Kontrollen, Liquidationen und Sanierungen, zu widmen. Die Besorgung von eigentlichen Bankgeschäften und von Vermögensverwaltungen ist ihnen nicht gestattet. Die Bankenkommission umschreibt
-das Tätigkeitsgebiet der Revisionsstellen in einem Reglement.
-
-3 Die Revisionsstelle muss von der Geschäftsführung und der Verwaltung der zu
-
-revidierenden Bank unabhängig sein.
 4 Die Revision ist mit der Sorgfalt eines ordentlichen und sachkundigen Revisors
 
 durchzuführen.
@@ -784,27 +761,31 @@ Art. 21
 Ermittlungen zu enthalten. Er muss ausserdem das Verhältnis zwischen den Anlagen
 und Krediten im Ausland einerseits und der Gesamtbilanzsumme anderseits klar
 erkennen lassen. Die Vollziehungsverordnung stellt über den Inhalt des Revisionsberichtes nähere Vorschriften auf.
-2 Der
-
-Revisionsbericht ist dem nach Gesetz, Statuten, Gesellschaftsvertrag oder
+2 Der Revisionsbericht ist dem nach Gesetz, Statuten, Gesellschaftsvertrag oder
 Reglement für die Oberleitung, Aufsicht und Kontrolle verantwortlichen Organ
 bekanntzugeben. Ist die Bank eine juristische Person, so ist der Revisionsbericht
-auch der obligationenrechtlichen73 Kontrollstelle zu unterbreiten.74
-
+auch der obligationenrechtlichen68 Kontrollstelle zu unterbreiten.69
 3 Werden bei der Revision Verletzungen gesetzlicher Vorschriften oder sonstige
 
 Missstände festgestellt, hat die Revisionsstelle der Bank eine angemessene Frist zur
-Herstellung des ordnungsgemässen Zustandes anzusetzen. Wird die Frist nicht eingehalten, so hat die Revisionsstelle der Bankenkommission Bericht zu erstatten.75
+Herstellung des ordnungsgemässen Zustandes anzusetzen. Wird die Frist nicht eingehalten, so hat die Revisionsstelle der Bankenkommission Bericht zu erstatten.70
 4 Erscheint eine Fristansetzung im Sinne von Absatz 3 als zwecklos oder stellt die
 
 Revisionsstelle strafbare Handlungen, schwere Missstände, den Verlust der Hälfte
 der eigenen Mittel oder andere Tatsachen fest, welche die Sicherheit der Gläubiger
-gefährden, oder kann sie nicht mehr bestätigen, dass die Gläubiger durch die Aktiven noch gedeckt sind, so ist die Bankenkommission sofort zu benachrichtigen.76
+gefährden, oder kann sie nicht mehr bestätigen, dass die Gläubiger durch die Aktiven noch gedeckt sind, so ist die Bankenkommission sofort zu benachrichtigen.71
+Art. 2272
+1 Die Kosten der Revision sind von der revidierten Bank zu tragen. Sie richten sich
 
+nach den durch die Bankenkommission genehmigten Tarifen.
+2 ...73
+
+68
+69
+70
+71
+72
 73
-74
-75
-76
 
 SR 220
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
@@ -813,6 +794,10 @@ Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
+BBl 1991 III 1).
 
 13
 
@@ -820,48 +805,49 @@ Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
 
 Kredit
 
-Art. 2277
-1 Die Kosten der Revision sind von der revidierten Bank zu tragen. Sie richten sich
-
-nach den durch die Bankenkommission genehmigten Tarifen.
-2 ...78
-
 Zehnter Abschnitt: Eidgenössische Bankenkommission
-Art. 2379
+Art. 2374
 1 Der Bundesrat wählt eine aus sieben bis elf Mitgliedern bestehende Eidgenössische
-
 Bankenkommission und bezeichnet ihren Präsidenten und den oder die Vizepräsidenten. Dieser Kommission ist die Aufsicht über das Bankenwesen, die Anlagefonds, das Börsenwesen, die Offenlegung bedeutender Beteiligungen und die öffentlichen Kaufangebote zur selbständigen Erledigung übertragen. Die Kommission
-verfügt über ein ständiges Sekretariat.80
+verfügt über ein ständiges Sekretariat.75
 2 Die Kommission, die sich in mehrere Kammern gliedern kann, erlässt ein Regle-
 
-ment über ihre Organisation und Geschäftsführung, das der Genehmigung des Bundesrates bedarf.81
+ment über ihre Organisation und Geschäftsführung, das der Genehmigung des Bundesrates bedarf.76
 3 Die
 
 Bankenkommission erstattet dem Bundesrat wenigstens einmal jährlich
 Bericht über ihre Tätigkeit. Sie verkehrt mit dem Bundesrat über das Eidgenössische
-Finanzdepartement82.
+Finanzdepartement77.
 
-4 ...83
+4 Die
+
+Kosten der Kommission und ihres Sekretariates werden durch Gebühren
+gedeckt. Der Bundesrat regelt die Einzelheiten.78
+
 5 Die Mitglieder der Kommission müssen Sachverständige sein. Sie dürfen weder
 
 Präsident, Vizepräsident, Delegierter oder Mitglied des Ausschusses des Verwaltungsrates noch Mitglied der Geschäftsführung einer Bank, einer Fondsleitung eines
-Anlagefonds, einer Börse, eines Effektenhändlers oder einer anerkannten Revisionsstelle sein.84
+Anlagefonds, einer Börse, eines Effektenhändlers oder einer anerkannten Revisionsstelle sein.79
+Art. 23bis 80
+1 Die Bankenkommission trifft die zum Vollzug des Gesetzes notwendigen Verfü-
 
+gungen und überwacht die Einhaltung der gesetzlichen Vorschriften.
+2 Die Bankenkommission kann von den Revisionsstellen sowie von den Banken alle
+
+Auskünfte und Unterlagen verlangen, die sie zur Erfüllung ihrer Aufgabe benötigt;
+sie ist befugt, von den Revisionsstellen Berichte, insbesondere den Revisionsbericht
+über eine Bank einzufordern und ausserordentliche Revisionen anzuordnen.
+
+74
+75
+76
 77
 78
 79
 80
-81
-82
-83
-84
 
 14
 
-Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
-BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juni 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Fassung gemäss Art. 47 des Börsengesetzes vom 24. März 1995, in Kraft seit
@@ -870,34 +856,27 @@ Fassung gemäss Art. 47 des Börsengesetzes vom 24. März 1995, in Kraft seit
 1. Februar 1997 (SR 954.1)
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
 Fassung gemäss Art. 47 des Börsengesetzes vom 24. März 1995, in Kraft seit
 1. Februar 1997 (SR 954.1)
+Fassung gemäss Art. 47 des Börsengesetzes vom 24. März 1995, in Kraft seit
+1. Februar 1997 (SR 954.1)
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 Banken und Sparkassen – BG
 
 952.0
 
-Art. 23bis 85
-1 Die Bankenkommission trifft die zum Vollzug des Gesetzes notwendigen Ver-
-
-fügungen und überwacht die Einhaltung der gesetzlichen Vorschriften.
-2 Die Bankenkommission kann von den Revisionsstellen sowie von den Banken alle
-
-Auskünfte und Unterlagen verlangen, die sie zur Erfüllung ihrer Aufgabe benötigt;
-sie ist befugt, von den Revisionsstellen Berichte, insbesondere den Revisionsbericht
-über eine Bank einzufordern und ausserordentliche Revisionen anzuordnen.
 3 Die Bankenkommission ist befugt, den anderen schweizerischen Finanzmarktauf-
 
 sichtsbehörden sowie der Nationalbank nicht öffentlich zugängliche Auskünfte und
-Unterlagen zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.86
+Unterlagen zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.81
 4 Die Bankenkommission arbeitet bei der Aufsicht über Betreiber von Zahlungs- und
 
 Effektenabwicklungssystemen, die diesem Gesetz unterstehen, mit der Nationalbank
 zusammen. Sie stimmt ihre Tätigkeit mit der Nationalbank ab und hört diese an,
-bevor sie eine Verfügung erlässt.87
-Art. 23ter 88
+bevor sie eine Verfügung erlässt.82
+Art. 23ter 83
 1 Erhält die Bankenkommission von Verletzungen des Gesetzes oder von sonstigen
 
 Missständen Kenntnis, so erlässt sie die zur Herstellung des ordnungsgemässen
@@ -905,25 +884,29 @@ Zustandes und zur Beseitigung der Missstände notwendigen Verfügungen.
 1bis Zur Durchsetzung von Artikel 3 Absätze 2 Buchstabe cbis und 5 dieses Gesetzes
 kann die Bankenkommission insbesondere das Stimmrecht suspendieren, das an
 Aktien oder Anteile gebunden ist, die von Aktionären oder Gesellschaftern mit einer
-qualifizierten Beteiligung gehalten werden.89
+qualifizierten Beteiligung gehalten werden.84
 2 Wird eine vollstreckbare Verfügung der Bankenkommission nach vorausgegange-
 
 ner Mahnung innert der festgesetzten Frist nicht befolgt, so kann die Bankenkommission auf Kosten der säumigen Bank die angeordnete Handlung selber vornehmen.
 3 Bei Widersetzlichkeit gegen vollstreckbare Verfügungen kann die Bankenkommis-
 
 sion diese auch im Schweizerischen Handelsamtsblatt veröffentlichen oder in anderer Form bekanntmachen. Eine solche Massnahme ist zunächst anzudrohen.
-4 Erhält die Bankenkommission Kenntnis von Widerhandlungen gegen die Arti-
+4 Erhält die Bankenkommission Kenntnis von Widerhandlungen gegen die Artikel
 
-kel 46, 49 und 50 dieses Gesetzes, benachrichtigt sie unverzüglich das Eidgenössische Finanzdepartement. Erhält sie Kenntnis von Widerhandlungen gegen die Arti-
+46, 49 und 50 dieses Gesetzes, benachrichtigt sie unverzüglich das Eidgenössische
+Finanzdepartement. Erhält sie Kenntnis von Widerhandlungen gegen die Artikel 47
+und 48 dieses Gesetzes oder von gemeinrechtlichen Verbrechen und Vergehen,
+benachrichtigt sie die zuständige kantonale Behörde.
+Art. 23quater 85
+1 Die Bankenkommission kann in eine Bank einen sachverständigen als ihren Beob-
 
+achter abordnen, wenn die Forderungen der Gläubiger durch schwerwiegende Missstände als ernstlich gefährdet erscheinen. Mit dieser Aufgabe kann die bankengesetzliche Revisionsstelle betraut werden. Die Kosten trägt die Bank.
+81
+82
+83
+84
 85
-86
-87
-88
-89
 
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
 seit 1. Mai 2004 (SR 951.11).
 Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
@@ -932,6 +915,8 @@ Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 15
 
@@ -939,36 +924,23 @@ Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 
 Kredit
 
-kel 47 und 48 dieses Gesetzes oder von gemeinrechtlichen Verbrechen und Vergehen, benachrichtigt sie die zuständige kantonale Behörde.
-Art. 23quater 90
-1 Die Bankenkommission kann eine unabhängige und fachkundige Person damit
+2 Der Beobachter überwacht die Tätigkeit der leitenden Organe der Bank, insbeson-
 
-beauftragen, in einer Bank einen aufsichtsrechtlich relevanten Sachverhalt abzuklären oder von ihr angeordnete aufsichtsrechtliche Massnahmen umzusetzen (Untersuchungsbeauftragter).
-2 Die Bankenkommission umschreibt in der Einsetzungsverfügung die Aufgaben des
+dere die Durchführung der von der Bankenkommission angeordneten Massnahmen
+und erstattet ihr hierüber laufend Bericht. Zu diesem Zwecke geniesst er ein Uneingeschränktes Recht zur Einsicht in die Geschäftstätigkeit, die Bücher und Akten der
+Bank, darf aber in die Geschäftstätigkeit selber nicht eingreifen.
+3 ...86
 
-Untersuchungsbeauftragten. Sie legt fest, in welchem Umfang er an Stelle der Organe der Bank handeln darf.
-3 Die Bank hat dem Untersuchungsbeauftragten Zutritt zu ihren Räumlichkeiten zu
+Art. 23quinquies 87
+1 Die Bankenkommission entzieht der Bank, welche die Voraussetzungen der Bewil-
 
-gewähren sowie alle Unterlagen offenzulegen und Auskünfte zu erteilen, welche er
-zur Erfüllung seiner Aufgaben benötigt.
-4 Die Kosten des Untersuchungsbeauftragten trägt die Bank. Sie hat auf Anordnung
-
-der Bankenkommission einen Kostenvorschuss zu leisten.
-Art. 23quinquies 91
-1 Die
-
-Bankenkommission entzieht der Bank, welche die Voraussetzungen der
-Bewilligung nicht mehr erfüllt oder ihre gesetzlichen Pflichten grob verletzt, die
-Bewilligung zur Geschäftstätigkeit.
-
+ligung nicht mehr erfüllt oder ihre gesetzlichen Pflichten grob verletzt, die Bewilligung zur Geschäftstätigkeit.
 2 Der Entzug der Bewilligung bewirkt bei juristischen Personen, Kollektiv- und
 
 Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im
 Handelsregister. Die Bankenkommission bezeichnet den Liquidator und überwacht
 seine Tätigkeit.
-3 Vorbehalten bleiben Massnahmen nach dem elften Abschnitt.92
-
-Art. 23sexies 93
+Art. 23sexies 88
 1 Die
 
 Bankenkommission kann zur Durchsetzung dieses Gesetzes ausländische
@@ -978,29 +950,6 @@ Bank- und Finanzmarktaufsichtsbehörden um Auskünfte und Unterlagen ersuchen.
 
 den nicht öffentlich zugängliche Auskünfte und Unterlagen nur übermitteln, sofern
 diese Behörden:
-
-90
-
-91
-92
-93
-
-16
-
-Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246 252; BBl 1993 I 805).
-
-Banken und Sparkassen – BG
-
-952.0
-
 a.
 
 solche Informationen ausschliesslich zur direkten Beaufsichtigung von Banken oder anderen bewilligungspflichtigen Finanzintermediären verwenden;
@@ -1016,21 +965,42 @@ an zuständige Behörden und an Organe, die mit im öffentlichen Interesse
 liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung
 von Informationen an Strafbehörden ist unzulässig, wenn die Rechtshilfe in
 Strafsachen ausgeschlossen wäre. Die Bankenkommission entscheidet im
-Einvernehmen mit dem Bundesamt für Justiz94.
+Einvernehmen mit dem Bundesamt für Justiz89.
 
 3 Soweit die von der Bankenkommission zu übermittelnden Informationen einzelne
 
 Bankkunden betreffen, ist das Verwaltungsverfahrensgesetz vom 20. Dezember
-196895 anwendbar.
-Art. 23septies 96
+196890 anwendbar.
+86
+87
+88
+89
+90
+
+16
+
+Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
+BBl 1991 III 1).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246 252; BBl 1993 I 805).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+SR 172.021
+
+Banken und Sparkassen – BG
+
+952.0
+
+Art. 23septies 91
 1 Die Bankenkommission kann zur Durchsetzung dieses Gesetzes direkte Prüfungen
 
 bei ausländischen Niederlassungen von Banken, für deren konsolidierte Aufsicht sie
 im Rahmen der Herkunftslandkontrolle verantwortlich ist, selber vornehmen oder
 durch Revisionsstellen vornehmen lassen.
-2 Die Bankenkommission darf ausländischen Bank- oder Finanzmarktaufsichtsbe-
+2 Die
 
-hörden direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen
+Bankenkommission darf ausländischen Bank- oder Finanzmarktaufsichtsbehörden direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen
 Banken erlauben, sofern diese Behörden:
 a.
 
@@ -1047,30 +1017,11 @@ an das Amts- oder Berufsgeheimnis gebunden sind; und
 
 d.
 
-die erhaltenen Informationen nicht ohne Zustimmung der Bankenkommission an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung
-von Informationen an Strafbehörden ist unzulässig, wenn die Rechtshilfe in
-Strafsachen ausgeschlossen wäre. Die Bankenkommission entscheidet im
-Einvernehmen mit der zuständigen Behörde.
+die erhaltenen Informationen nicht ohne Zustimmung der Bankenkommission an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Bankenkommission entscheidet im Einvernehmen mit der zuständigen Behörde.
 
 3 Durch grenzüberschreitende direkte Prüfungen dürfen nur Angaben erhoben wer-
 
 den, welche für eine konsolidierte Aufsicht über Banken oder Finanzintermediäre
-
-94
-95
-96
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-SR 172.021
-Eingefügt durch Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847).
-
-17
-
-952.0
-
-Kredit
-
 notwendig sind. Dazu gehören insbesondere Angaben darüber, ob eine Bank oder
 ein Finanzintermediär konzernweit:
 a.
@@ -1089,8 +1040,7 @@ Geschäftstätigkeit bieten;
 
 d.
 
-Eigenmittel- und Risikoverteilungsvorschriften auf konsolidierter Basis
-erfüllt; und
+Eigenmittel- und Risikoverteilungsvorschriften auf konsolidierter Basis erfüllt; und
 
 e.
 
@@ -1101,7 +1051,20 @@ nachkommt.
 
 Prüfungen in der Schweiz Informationen einsehen wollen, welche direkt oder indirekt mit dem Vermögensverwaltungs- oder Einlagengeschäft für einzelne Bankkunden zusammenhängen, erhebt die Bankenkommission die Informationen selbst und
 übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem
-Verwaltungsverfahrensgesetz vom 20. Dezember 196897.
+Verwaltungsverfahrensgesetz vom 20. Dezember 196892.
+91
+92
+
+Eingefügt durch Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2405 2408; BBl 1998 3847).
+SR 172.021
+
+17
+
+952.0
+
+Kredit
+
 5 Die Bankenkommission kann die ausländischen Bank- und Finanzmarktaufsichts-
 
 behörden bei ihren direkten Prüfungen in der Schweiz begleiten oder durch eine
@@ -1122,99 +1085,82 @@ andere Unternehmungen, soweit ihre Tätigkeit von einer Bank- oder Finanzmarktau
 dischen Aufsichtsbehörden über Banken oder Finanzintermediäre und der Bankenkommission die zur Durchführung der direkten Prüfungen oder der Amtshilfe durch
 die Bankenkommission notwendigen Auskünfte zu erteilen und Einsicht in ihre
 Bücher zu gewähren.
-Art. 23octies 98
-1 Die Bankenkommission erhebt Gebühren für Aufsichtsverfahren im Einzelfall und
+Art. 2493
+Gegen Verfügungen der Bankenkommission ist die Verwaltungsgerichtsbeschwerde
+an das Bundesgericht gemäss dem fünften Titel des Bundesrechtspflegegesetzes
+vom 16. Dezember 194394 zulässig.
 
-für Dienstleistungen. Zudem erhebt sie bei den Beaufsichtigten jährlich eine pauschale Aufsichtsabgabe für die durch die Gebühren nicht gedeckten Kosten.
-2 Die pauschale Aufsichtsabgabe setzt sich zusammen aus einer fixen Grundabgabe
+Elfter Abschnitt: Fälligkeitsaufschub
+Art. 25
+1 Banken, die andauernd übermässigen Geldabhebungen ausgesetzt sind, können
 
-und einer variablen Zusatzabgabe.
+beim Bundesrat die Gewährung eines Fälligkeitsaufschubes nachsuchen.
+2 Dem Gesuch kann nur entsprochen werden, wenn durch besondern Revisions-
 
-97
-98
+bericht festgestellt ist, dass die Forderungen der Gläubiger voll gedeckt sind und der
+Zinsendienst während des Aufschubes aufrechterhalten werden kann.
+Art. 26
+Der Fälligkeitsaufschub kann für die Gesamtheit oder für bestimmte Arten von Verbindlichkeiten einer Bank mit Ausnahme der Zinsen auf den fremden Geldern bewilligt werden und kann sich entweder auf den vollen Betrag oder auf einen Teilbetrag
+erstrecken.
+
+93
+94
 
 18
 
-SR 172.021
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+SR 173.110
 
 Banken und Sparkassen – BG
 
 952.0
 
-3 Die Grundabgabe deckt die Aufsichtskosten, welche für alle Beaufsichtigten regel-
+Art. 27
+Der Bundesrat entscheidet über den Fälligkeitsaufschub nach Anhörung der Schweizerischen Nationalbank und der Bankenkommission.95 Die dabei zu treffenden
+Massnahmen werden in sinngemässer Anwendung der Vorschriften der Artikel 29–
+35 jeweilen im Einzelfalle festgesetzt. Der Aufschub ist zu befristen.
+Art. 28
+Stellt sich nachträglich heraus, dass die Bank die Voraussetzungen für den Fälligkeitsaufschub nicht mehr erfüllt, so wird der Bundesrat den Aufschub aufheben; die
+Bank kann das Verfahren nach Artikel 29 oder 35 Absatz 2 einleiten.
 
-mässig und unabhängig von ihrer Unternehmensgrösse anfallen.
-4 Die Zusatzabgabe deckt die Kosten, soweit sie nicht aus dem Ertrag der Grundab-
+Zwölfter Abschnitt: Stundung
+Art. 29
+1 Eine Bank, die sich ausserstande sieht, ihre Verbindlichkeiten zeitgerecht zu erfül-
 
-gabe und der Gebühren gedeckt sind. Sie wird auf der Basis der Kosten erhoben, die
-der Kommission im Vorjahr entstanden sind. Sie wird nach bestimmten Kriterien
-wie namentlich Bilanzsumme, Effektenumsatz und Nettofondsvermögen bemessen.
-5 Der Bundesrat regelt die Einzelheiten; er bestimmt namentlich:
+len, kann beim zuständigen Gerichte die Gewährung einer Stundung nachsuchen.
+Dem Gesuche sind ein Status und die vorhandenen Jahresrechnungen sowie
+Geschäfts- und Revisionsberichte der letzten fünf Jahre beizulegen.
+1bis Das Gericht bestellt einen provisorischen Kommissär, dem bis zum Entscheid
+über das Gesuch oder bis zur Konkurseröffnung die gleichen Befugnisse wie dem
+ordentlichen Kommissär zustehen. Als provisorischer Kommissär kann die bankengesetzliche Revisionsstelle bezeichnet werden. Rechtshandlungen, welche die Bank
+nach Schliessung der Schalter oder nach Einreichung des Gesuches bis zur Bestellung des provisorischen Kommissärs vornimmt, sind ihren Gläubigern gegenüber
+ungültig.96
+1ter Hat eine Bank ein Stundungsgesuch eingereicht, setzt das Konkursgericht das
 
-a.
+Konkurserkenntnis bis zur Erledigung dieses Gesuches aus.97
+2 Das Gericht bewilligt die Stundung für die Dauer eines Jahres, sofern sich aus dem
 
-die Gebührenansätze;
+Status ergibt, dass die Bank nicht überschuldet ist. Lassen es die Verhältnisse als
+geboten erscheinen, so kann die Stundung um ein weiteres Jahr verlängert werden.
+3 Die Stundung ist öffentlich bekannt zu machen und dem Betreibungsamt, dem
 
-b.
+Konkursgericht und der Bankenkommission mitzuteilen.
+4 Als
 
-die Verteilung der pauschalen Aufsichtsabgabe unter den Beaufsichtigten;
+Stundungsgericht haben die Kantonsregierungen eine einzige kantonale
+Instanz zu bestimmen.
 
-c.
+95
+96
+97
 
-die Höhe der Grundabgabe.
-
-Art. 2499
-1 Gegen
-
-Verfügungen der Bankenkommission ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht gemäss dem fünften Titel des Bundesrechtspflegegesetzes vom 16. Dezember 1943100 zulässig.
-
-2 In den Verfahren nach dem elften und dem zwölften Abschnitt dieses Gesetzes
-
-können die Gläubiger und Eigner einer Bank lediglich gegen die Genehmigung
-des Sanierungsplans und gegen Verwertungshandlungen Beschwerde führen. Die
-Beschwerde nach Artikel 17 des Bundesgesetzes vom 11. April 1889101 über
-Schuldbetreibung und Konkurs (SchKG) ist in diesen Verfahren ausgeschlossen.102
-
-Elfter Abschnitt:103 Massnahmen bei Insolvenzgefahr
-Art. 25
-
-Voraussetzungen
-
-1 Besteht begründete Besorgnis, dass eine Bank überschuldet ist oder ernsthafte
-
-Liquiditätsprobleme hat, oder erfüllt diese die Eigenmittelvorschriften nach Ablauf
-einer von der Bankenkommission festgesetzten Frist nicht, so kann die Bankenkommission anordnen:
-a.
-
-Schutzmassnahmen nach Artikel 26;
-
-b.
-
-ein Sanierungsverfahren nach den Artikeln 28–32;
-
-c.
-
-die Liquidation der Bank (Bankenkonkurs) nach den Artikeln 33–37g.
-
-2 Die Schutzmassnahmen können selbständig oder in Verbindung mit einer Sanie-
-
-rung oder Liquidation angeordnet werden.
-99
-100
-101
-102
-103
-
-Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+Fassung von Satz 1 gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-SR 173.110
-SR 281.1
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 19
 
@@ -1222,411 +1168,330 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
 
 Kredit
 
-3 Die Bestimmungen über das Nachlassverfahren (Art. 293–336 SchKG104), über das
-aktienrechtliche Moratorium (Art. 725 und 725a des Obligationenrechts105) und über
-die Benachrichtigung des Richters (Art. 729b Abs. 2 des Obligationenrechts) sind
-auf Banken nicht anwendbar.
+Art. 30
+1 Bewilligt das Gericht die Stundung, so bestellt es eine oder mehrere sachkundige
 
-Art. 26
+Personen als Kommissäre der Bank. Als Kommissär kann auch eine juristische Person, insbesondere eine Bank oder eine Treuhandgesellschaft bestellt werden.
+2 Der Kommissär steht unter der Aufsicht des Gerichtes und kann von diesem aus
 
-Schutzmassnahmen
+wichtigen Gründen abberufen werden.
+3 Den Gläubigern und der Bank steht das Recht zu, gegen gesetzwidrige Verfügun-
 
-1 Die Bankenkommission kann Schutzmassnahmen verfügen; namentlich kann sie:
+gen des Kommissärs beim Gericht Beschwerde zu erheben; die Beschwerde ist
+innert zehn Tagen nach Kenntnisnahme der Verfügung schriftlich einzureichen. Der
+Beschwerdeentscheid kann an das Bundesgericht weitergezogen werden.
+Art. 31
+Der Kommissär hat unverzüglich nach seiner Ernennung in Verbindung mit einer
+Revisionsstelle die Vermögenslage der Bank festzustellen, darüber dem Gericht und
+der Bank Bericht zu erstatten und die zur Aufrechterhaltung des Betriebes erforderlichen Massnahmen zu treffen.
+Art. 32
+1 Die Stundung hat die in Artikel 297 des Schuldbetreibungs- und Konkursgeset-
 
-a.
+zes98 umschriebenen Wirkungen.99
+2 Die Bank führt während der Stundung unter der Aufsicht des Kommissärs und
 
-den Organen der Bank Weisungen erteilen;
+nach dessen Weisungen ihr Geschäft weiter, doch darf sie keine Rechtshandlungen
+vornehmen, durch welche die berechtigten Interessen der Gläubiger beeinträchtigt
+oder einzelne Gläubiger zum Nachteil anderer begünstigt werden. Zahlungen an die
+Gläubiger dürfen nur mit Zustimmung des Kommissärs geleistet werden. Dieser ist
+ermächtigt, nach seinem Ermessen Auszahlungen an die Gläubiger mit fälligen Forderungen in bestimmter Höhe anzuordnen, wobei die Interessen der durch Rechtsgeschäft oder Gesetz privilegierten sowie der kleinen Gläubiger angemessen berücksichtigt werden sollen. Diese Auszahlungen dürfen die Hälfte derjenigen Beträge
+nicht übersteigen, für die nach der Vermögensfeststellung des Kommissärs Deckung
+vorhanden ist.
+3 Das Gericht kann während der Stundung jederzeit weitere durch die Sachlage
 
-b.
+gebotene und im Interesse der Bank oder der Gläubiger liegende Massnahmen treffen. So kann es insbesondere anordnen, dass der Abschluss neuer Geschäfte, die
+Veräusserung von Liegenschaften, die Bestellung von Pfändern oder die Eingehung
+von Bürgschaften zu ihrer Gültigkeit der Zustimmung des Kommissärs bedürfen;
+solche Anordnungen sind öffentlich bekannt zu machen.
 
-einen Untersuchungsbeauftragten nach Artikel 23quater einsetzen;
-
-c.
-
-den Organen die Vertretungsbefugnis entziehen oder sie abberufen;
-
-d.
-
-die bankengesetzliche oder obligationenrechtliche Revisionsstelle abberufen;
-
-e.
-
-die Geschäftstätigkeit der Bank einschränken;
-
-f.
-
-der Bank verbieten, Auszahlungen zu leisten, Zahlungen entgegenzunehmen
-oder Effektentransaktionen zu tätigen;
-
-g.
-
-die Bank schliessen;
-
-h.
-
-Stundung und Fälligkeitsaufschub, ausgenommen für pfandgedeckte Forderungen der Pfandbriefzentralen, anordnen.
-
-2 Sie sorgt für eine angemessene Publikation der Massnahmen, wenn dies zu deren
-
-Durchsetzung oder zum Schutz Dritter erforderlich ist.
-3 Soweit die Bankenkommission in Bezug auf den Zinsenlauf nichts anderes verfügt,
-
-hat eine Stundung die Wirkungen nach Artikel 297 SchKG106.
-Art. 27
-
-Systemschutz
-
-1 Die Bankenkommission informiert die Betreiber in- und ausländischer Zahlungs-
-
-oder Effektenabwicklungssysteme wenn möglich über die Massnahmen nach Artikel 26 Absatz 1 Buchstaben f–h, die sie ergreifen will, und über den genauen Zeitpunkt ihres Inkrafttretens.
-2 Aufträge für Zahlungen und Effektentransaktionen, die in ein System eingebracht
-
-wurden, bevor die Bankenkommission Massnahmen angeordnet hatte oder bevor der
-Systembetreiber von diesen Massnahmen Kenntnis hatte oder haben musste, können
-nur widerrufen werden, wenn sie nach den Regeln des Systems nicht unwiderruflich
-sind.
-3 Die rechtliche Verbindlichkeit im Voraus geschlossener Aufrechnungsvereinba-
-
-rungen oder Abreden über die freihändige Verwertung von Sicherheiten in Form von
-an einem repräsentativen Markt gehandelten Effekten oder anderen Finanzinstrumenten bleibt von Massnahmen nach Artikel 26 Absatz 1 Buchstaben f–h unberührt.
-
-104
-105
-106
+98
+99
 
 20
 
 SR 281.1
-SR 220
-SR 281.1
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 Banken und Sparkassen – BG
 
-Art. 28
-
 952.0
 
-Sanierungsbeauftragter und Geschäftsführung während
-des Verfahrens
+4 Die Bank hat dem Gericht und dem Kommissär in sämtliche Bücher und Belege
 
-1 Bei begründeter Aussicht auf Sanierung kann die Bankenkommission eine Person
+Einsicht zu gewähren sowie alle von ihr verlangten Aufschlüsse zu erteilen. Der
+Kommissär ist zu allen Verhandlungen der Organe der Bank rechtzeitig einzuladen;
+er kann solche Verhandlungen auch selbst anordnen.
+Art. 33
+1 Falls
 
-mit der Sanierung der Bank beauftragen (Sanierungsbeauftragter). Sie bestimmt
-deren Aufgaben.
-2 Sie regelt die Geschäftsführung der Bank während der Dauer des Sanierungsver-
+die Bank eine aussergerichtliche Sanierung oder einen Nachlassvertrag
+anstrebt, hat der Kommissär ihre Anträge zuhanden der Gesellschaftsorgane, der
+Gläubiger oder der Nachlassbehörde zu begutachten.
 
-fahrens.
-Art. 29
+2 Erweist sich nach dem Ermessen des Kommissärs die Stundung nicht mehr als
 
-Sanierungsplan
-
-1 Der Sanierungsbeauftragte arbeitet einen Sanierungsplan aus, welcher die Interes-
-
-sen der Gläubiger und der Eigner bestmöglich wahrt.
-2 Sieht der Sanierungsplan einen Eingriff in die Rechte der Gläubiger oder der
-
-Eigner vor, so wird er vom Sanierungsbeauftragten den betroffenen Gläubigern
-beziehungsweise Eignern bekannt gemacht. Diese können innert 20 Tagen beim
-Sanierungsbeauftragten Einwendungen erheben.
-3 Der Sanierungsplan ist der Bankenkommission zur Genehmigung zu unterbreiten.
-
-Er bedarf nicht der Zustimmung der Generalversammlung der Bank.
-Art. 30
-
-Ablehnung des Sanierungsplans
-
-Lehnen Gläubiger, welche betragsmässig mehr als die Hälfte der aus den Büchern
-hervorgehenden Forderungen der dritten Klasse nach Artikel 219 Absatz 4
-SchKG107 vertreten, den Sanierungsplan innert der Bekanntmachungsfrist ab, so
-ordnet die Bankenkommission die Liquidation nach den Artikeln 33–37g an.
-Art. 31
-
-Genehmigung des Sanierungsplans
-
-Die Bankenkommission genehmigt den Sanierungsplan, wenn er namentlich:
-
-107
-
+notwendig, so kann auf seinen Antrag das Gericht die Stundung als dahingefallen
+erklären; es hat dies öffentlich bekannt zu machen.
+Art. 34
+Auf Antrag des Kommissärs oder eines Gläubigers hat das Gericht die Stundung zu
+widerrufen und dies öffentlich bekannt zu machen:
 a.
 
-auf einer vorsichtigen Bewertung der Aktiven der Bank beruht;
+wenn die Bank die Stundung auf Grund unrichtiger Angaben erreicht hat;
 
 b.
 
-die Gläubiger voraussichtlich besser stellt als eine Liquidation der Bank;
+wenn die Bank den Weisungen des Kommissärs zuwiderhandelt, die berechtigten Interessen der Gläubiger beeinträchtigt oder einzelne Gläubiger zum
+Nachteil anderer begünstigt.
 
-c.
+Art. 35
+1 Zeigt sich während der Stundung, dass der Bank eine aussergerichtliche Sanierung
 
-den Einwendungen der Gläubiger und der Eigner angemessen Rechnung
-trägt;
+möglich ist, so kann das Gericht die Stundung ausnahmsweise um weitere sechs
+Monate verlängern.
+2 Erweist sich dagegen die Bank während der Stundung als überschuldet oder ergibt
+sich, dass sie nach Ablauf der Stundungsfrist nicht imstande sein wird, ihre Verbindlichkeiten zeitgerecht zu erfüllen oder eine aussergerichtliche Sanierung durchzuführen, so weist das Gericht den Kommissär an, beim Konkursgericht die sofortige
+Konkurseröffnung zu beantragen, es sei denn, dass die Bank das Nachlassverfahren
+einleitet. Ein Aufschub des Konkurses nach den Artikeln 725 Absatz 4100 und 903
+Absatz 5 des Obligationenrechtes101 ist nicht zulässig.102
+3 Im Konkurs ist der Kommissär Konkursverwalter, im Nachlassverfahren Sachwal-
 
-d.
+ter.
 
-den Vorrang der Interessen der Gläubiger vor denjenigen der Eigner und die
-Rangfolge der Gläubiger berücksichtigt;
+100
+101
+102
 
-e.
-
-die Einhaltung der Bewilligungsvoraussetzungen und der übrigen gesetzlichen Vorschriften nach Durchführung der Sanierung sicherstellt.
-
-SR 281.1
+Heute: Art. 725a Abs. 1 und 2.
+SR 220
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 21
 
 952.0
-Art. 32
 
 Kredit
 
-Geltendmachung von Ansprüchen
+Dreizehnter Abschnitt:
+Besondere Vorschriften über das Konkurs- und Nachlassverfahren
+Art. 36
+1 Im Konkursverfahren ernennt das Konkursgericht die Konkursverwaltung, falls
 
-1 Sobald die Bankenkommission den Sanierungsplan genehmigt hat, ist die Bank zur
+nicht schon ein Kommissär dafür bestellt ist.
+2 Die Konkursverwaltung übt sämtliche Rechte auch der Gläubigerversammlung
 
-Anfechtung von Rechtsgeschäften nach den Artikeln 285–292 SchKG108 befugt.
-2 Schliesst der Sanierungsplan für die Bank die Anfechtung von Rechtsgeschäften
+aus. Gegen ihre Verfügungen kann innert zehn Tagen nach Kenntnisnahme derselben Beschwerde beim Konkursgericht als einziger kantonaler Instanz erhoben werden. Die Weiterziehung des Beschwerdeentscheides an das Bundesgericht bleibt
+vorbehalten.
+3 Die aus den Büchern der Bank ersichtlichen Forderungen gelten als angemeldet.103
+4 Als Konkursgericht haben die Kantonsregierungen eine einzige kantonale Instanz
 
-nach Absatz 1 aus, so ist dazu jeder Gläubiger in dem Umfang berechtigt, in dem der
-Sanierungsplan in seine Rechte eingreift.
-3 Für die Berechnung der Fristen nach den Artikeln 286–288 SchKG ist der Zeit-
+zu bestimmen.104
+5 Das Bundesgericht kann für das Konkursverfahren weitere Vorschriften aufstellen,
 
-punkt der Genehmigung des Sanierungsplans massgebend. Hat die Bankenkommission vorher eine Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h verfügt, so gilt der Zeitpunkt des Erlasses dieser Verfügung.
-4 Für
+die vom Schuldbetreibungs- und Konkursgesetz105 abweichen dürfen.106
+Art. 37
+1 Stellt eine Bank das Gesuch um Nachlassstundung, ernennt die Nachlassbehörde
 
-die Geltendmachung von Verantwortlichkeitsansprüchen nach Artikel 39
-gelten die Absätze 1 und 2 sinngemäss.
+einen provisorischen Sachwalter, dem bis zum Entscheid über das Gesuch oder bis
+zur Konkurseröffnung die gleichen Befugnisse wie dem ordentlichen Sachwalter
+zustehen. Als provisorischer Sachwalter kann die bankengesetzliche Revisionsstelle
+bezeichnet werden. Ist bereits ein Kommissär bestellt worden, wird dieser provisorischer Sachwalter. Rechtshandlungen, welche die Bank nach Schliessung der Schalter oder nach Einreichung eines Gesuches um Nachlassstundung bis zur Bestellung
+des provisorischen Sachwalters vornimmt, sind ihren Gläubigern gegenüber ungültig.107
+1bis Hat eine Bank ein Gesuch um Nachlassstundung eingereicht, setzt das Konkursgericht das Konkurserkenntnis bis zur Erledigung dieses Gesuches aus.108
+1ter Entspricht die Nachlassbehörde dem Gesuch um Nachlassstundung, ernennt sie
 
-Zwölfter Abschnitt:109
-Liquidation insolventer Banken (Bankenkonkurs)
-Art. 33
+definitiv einen Sachwalter, falls nicht schon ein Kommissär dafür bestellt ist.109
 
-Anordnung der Liquidation und Ernennung der Liquidatoren
-
-1 Besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht die
-
-Bankenkommission der Bank die Bewilligung, ordnet die Liquidation an und macht
-diese öffentlich bekannt.
-2 Die Bankenkommission ernennt einen oder mehrere Liquidatoren. Diese unterste-
-
-hen der Aufsicht der Bankenkommission und erstatten ihr auf Verlangen Bericht.
-3 Sie orientieren die Gläubiger mindestens einmal jährlich über den Stand des Ver-
-
-fahrens.
-Art. 34
-
-Wirkungen und Ablauf
-
-1 Die Anordnung der Liquidation hat die Wirkungen einer Konkurseröffnung nach
-
-den Artikeln 197–220 SchKG110.
-2 Die Liquidation ist unter Vorbehalt der nachfolgenden Bestimmungen nach den
-
-Artikeln 221–270 SchKG durchzuführen.
-3 Die Bankenkommission kann abweichende Verfügungen und Anordnungen tref-
-
-fen.
-
+103
+104
+105
+106
+107
 108
 109
 
-SR 281.1
-Ursprünglich vor Art. 29. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2767 2776; BBl 2002 8060).
-110 SR 281.1
-
 22
+
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+SR 281.1
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 
 Banken und Sparkassen – BG
 
-Art. 35
-
 952.0
 
-Gläubigerversammlung und Gläubigerausschuss
+2 Gegen die Verfügungen des Sachwalters kann innert zehn Tagen nach Kenntnis-
 
-1 Eine Gläubigerversammlung findet nur statt, wenn es die Liquidatoren als ange-
+nahme derselben Beschwerde bei der Nachlassbehörde als einziger kantonaler
+Instanz erhoben werden. Die Weiterziehung des Beschwerdeentscheides an das Bundesgericht bleibt vorbehalten.
+3 Die Nachlassstundung beträgt sechs Monate; sie kann nötigenfalls um weitere
 
-zeigt erachten.
-2 Die
+sechs Monate verlängert werden.
+4 Die aus den Büchern der Bank ersichtlichen Forderungen gelten als angemeldet.
+5 Eine Gläubigerversammlung findet nicht statt. Die Gläubiger sind öffentlich aufzu-
 
-Bankenkommission kann einen Gläubigerausschuss bestimmen. Sie umschreibt dessen Aufgaben.
-Art. 36
+fordern, allfällige Einwendungen gegen den zu ihrer Einsicht aufzulegenden Nachlassvertragsentwurf geltend zu machen.
+6 Der Nachlassvertrag ist nur zu genehmigen, wenn die Voraussetzungen von Artikel
 
-Behandlung der Forderungen; Kollokationsplan
+306 des Schuldbetreibungs- und Konkursgesetzes110 erfüllt sind und wenn sich
+ausserdem nach Prüfung aller Verhältnisse ergibt, dass die Interessen der Gesamtheit
+der Gläubiger durch den Nachlassvertrag besser gewahrt werden als durch die Konkursliquidation.
+7 Die durch Pfänder gedeckten Forderungen können im Nachlassvertrag angemessen
 
-1 Bei der Erstellung des Kollokationsplans gelten die aus den Büchern ersichtlichen
+gestundet werden.
+8 Als Nachlassbehörde haben die Kantonsregierungen eine einzige kantonale Instanz
 
-Forderungen als angemeldet.
-2 Die Gläubiger können den Kollokationsplan einsehen, sofern und soweit es zur
+zu bestimmen.
+9 Das Bundesgericht kann für das Nachlassverfahren weitere Vorschriften aufstellen,
 
-Wahrung ihrer Gläubigerrechte erforderlich ist; dabei ist das Berufsgeheimnis nach
-Artikel 47 so weit als möglich zu wahren.
-Art. 37
+die vom Schuldbetreibungs- und Konkursgesetz abweichen dürfen.111
+Art. 37a112
+1 Im Konkurs und im Nachlassvertrag mit Vermögensabtretung werden die Forde-
 
-Bei Schutzmassnahmen eingegangene Verbindlichkeiten
+rungen der Gläubiger unter Vorbehalt der nachfolgenden besonderen Bestimmungen
+nach Artikel 219 des Schuldbetreibung und Konkursgesetzes113 kolloziert.
+2 Folgende Forderungen werden jedoch bis zum Höchstbetrag von 30 000 Franken je
 
-Verbindlichkeiten, welche die Bank während der Dauer der Massnahmen nach
-Artikel 26 Absatz 1 Buchstaben e–h eingehen durfte, werden im Falle einer Liquidation vor allen anderen befriedigt.
-Art. 37a
+Gläubiger einer besonderen Klasse zwischen der zweiten und der dritten Klasse
+zugewiesen:
+1.
 
-Kleinsteinlagen
+Forderungen aus Konten, auf die regelmässig Erwerbseinkommen, Renten
+oder Pensionen von Arbeitnehmern oder familienrechtliche Unterhalts- und
+Unterstützungsbeiträge überwiesen werden;
 
-1 Soweit sie erreichbar sind, werden Einleger gemäss Artikel 37b mit einer fälligen
+2.
 
-Gesamtforderung von 5000 Franken oder weniger ausserhalb der Kollokation und
-unter Ausschluss jeglicher Verrechnung möglichst rasch befriedigt.
-2 Die Bankenkommission kann diesen Betrag herabsetzen.
+Forderungen aus Spar-, Depositen- oder Anlageheften oder -konten oder aus
+Kassenobligationen, mit Ausnahme der Einlagen von anderen Banken.
 
-Art. 37b
-
-Privilegierte Einlagen
-
-1 Einlagen, die nicht auf den Inhaber lauten, einschliesslich Kassenobligationen, die
-
-im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag
-von 30 000 Franken je Gläubiger der zweiten Klasse nach Artikel 219 Absatz 4
-SchKG111 zugewiesen.
-2 Einlagen bei Unternehmen, welche ohne Bewilligung der Bankenkommission als
-
-Banken tätig sind, sind nicht privilegiert.
-3 Steht eine Forderung mehreren Personen zu, so kann das Privileg nur einmal gel-
-
-tend gemacht werden.
-Art. 37c
-
-Anpassung an die Geldentwertung
-
-Der Bundesrat kann die Beträge nach den Artikeln 37a und 37b der Geldentwertung
-anpassen.
-
+110
 111
 
 SR 281.1
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+112 Eingefügt durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+113 SR 281.1
 
 23
 
 952.0
-Art. 37d
 
 Kredit
 
-Behandlung der Depotwerte
+3 Handelt es sich dabei um Titel, die auf den Inhaber lauten, so gilt Absatz 2 nur,
 
-1 Depotwerte gemäss Artikel 16 werden bei der Liquidation der Bank nicht zur
+soweit sie nachweislich zum Zeitpunkt des Schalterschlusses schon im Besitz des
+betreffenden Gläubigers waren.
+4 Steht eine Forderung mehreren Personen zu, so kann das Privileg nur einmal gel-
 
-Liquidationsmasse gezogen, sondern unter Vorbehalt sämtlicher Ansprüche der
-Bank gegenüber dem Deponenten zu dessen Gunsten abgesondert.
-2 Ist die zu liquidierende Bank selber Deponentin bei einem Dritten, so wird vermu-
+tend gemacht werden.
+5 Der Bundesrat kann den Höchstbetrag gemäss Absatz 2 den veränderten Geldver-
 
-tet, die Depotwerte seien Bestände ihrer Depotkunden; sie werden gemäss Absatz 1
-abgesondert.
-3 Der Liquidator der Bank muss deren Depotverpflichtungen gegenüber einem Dritt-
+hältnissen anpassen.
+Art. 37b114
+1 Depotwerte gemäss Artikel 16 werden im Konkurs der Bank nicht zur Konkurs-
 
-verwahrer sowie Verpflichtungen aus Geschäften gemäss Artikel 16 Ziffer 3 erfüllen.
-Art. 37e
+masse gezogen, sondern unter Vorbehalt sämtlicher Ansprüche der Bank gegenüber
+dem Deponenten zu dessen Gunsten abgesondert.
+2 Ist
 
-Verteilung und Schluss des Verfahrens
+die konkursite Bank selber Deponentin bei einem Dritten, so werden die
+Depotwerte als Bestände ihrer Depotkunden vermutet und gemäss Absatz 1 abgesondert.
 
-1 Die Verteilungsliste wird nicht aufgelegt.
-2 Nach der Verteilung legen die Liquidatoren der Bankenkommission einen Schluss-
+3 Die Konkursverwaltung der Bank muss deren Depotverpflichtungen gegenüber
 
-bericht vor.
-3 Die Bankenkommission trifft die nötigen Anordnungen zur Schliessung des Ver-
+einem Drittverwahrer sowie Verpflichtungen aus Geschäften gemäss Artikel 16 Ziffer 3 erfüllen.
 
-fahrens. Sie macht die Schliessung öffentlich bekannt.
-Art. 37f
+Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
+Art. 38
+1 ...115
+2 Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den
 
-Koordination mit ausländischen Verfahren
+Bestimmungen des Obligationenrechtes116.
+3 Für die übrigen Banken gelten die Bestimmungen der Artikel 39–45.
 
-1 Bildet die Bank auch im Ausland Gegenstand von Zwangsvollstreckungsverfahren,
+Art. 39117
+Sind bei der Gründung einer Bank oder bei der Ausgabe von Aktien, Stammeinlagen, Anteilscheinen oder Obligationen einer Bank in Prospekten oder Zirkularen
+oder ähnlichen Kundgebungen unrichtige oder den gesetzlichen Erfordernissen nicht
+entsprechende Angaben gemacht oder verbreitet worden, so haftet jeder, der absichtlich oder fahrlässig dabei mitgewirkt hat, den einzelnen Gesellschaftern (Aktionären,
+Gesellschaftern einer Gesellschaft mit beschränkter Haftung, Genossenschaftern
+oder Obligationären für den dadurch verursachten Schaden.
+114
 
-so stimmt die Bankenkommission den Bankenkonkurs so weit als möglich mit den
-zuständigen ausländischen Organen ab.
-2 Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Bankenkonkurs
-
-in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug
-der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
-Art. 37g
-
-Anerkennung ausländischer Konkursdekrete und Massnahmen
-
-1 Die Bankenkommission entscheidet über die Anerkennung von Konkursdekreten
-
-und Liquidations- und Sanierungsmassnahmen, die im Ausland gegenüber Banken
-ausgesprochen werden.
-2 Die Bankenkommission kann auch Konkursdekrete und Massnahmen anerkennen,
-
-welche im Staat des tatsächlichen Sitzes der Bank ausgesprochen wurden.
-3 In den Kollokationsplan können auch privilegierte Gläubiger mit Wohnsitz im
-
-Ausland aufgenommen werden.
-4 Im
-
-Übrigen sind die Artikel 166–175 des Bundesgesetzes vom 18. Dezember
-1987112 über das Internationale Privatrecht massgebend.
-
-112
+Eingefügt durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+115 Aufgehoben durch Ziff. I des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847).
+116 SR 220
+117 Fassung gemäss Art. 17 Ziff. 4 Schl- und UeB zu den Tit. XXIV-XXXIII OR, in Kraft
+seit 1. Juli 1937 (SR 220 am Schluss).
 
 24
-
-SR 291
 
 Banken und Sparkassen – BG
 
 952.0
 
-Dreizehnter Abschnitt:113 Einlagensicherung
-Art. 37h
-
-Grundsatz
-
-1 Die Banken sorgen für die Sicherung der nach Artikel 37b privilegierten Einlagen
-
-bei schweizerischen Geschäftsstellen. Banken, die solche Einlagen besitzen, sind
-verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken anzuschliessen.
-2 Die Selbstregulierung unterliegt der Genehmigung durch die Bankenkommission.
-3 Die Selbstregulierung wird genehmigt, wenn sie:
-
+Art. 40
+Wer bei der Gründung einer Bank tätig ist, wird sowohl der Bank als den einzelnen
+Gesellschaftern und Gläubigern für den Schaden verantwortlich,
 a.
 
-die Auszahlung der gesicherten Einlagen innert dreier Monate nach Einleitung von Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder des
-Liquidationsverfahrens nach den Artikeln 33–37g gewährleistet;
+wenn er absichtlich oder fahrlässig dabei mitgewirkt hat, dass die Einlage
+oder die Übernahme von Vermögensstücken oder eine Begünstigung einzelner Gesellschafter oder anderer Personen in den Statuten oder in einem
+Gründerbericht unrichtig oder unvollständig angegeben, verschwiegen oder
+verschleiert worden ist, oder wenn er bei der Genehmigung einer solchen
+Massnahme in anderer Weise dem Gesetze zuwidergehandelt hat;
 
 b.
 
-einen Maximalbetrag von 4 Milliarden Franken für die gesamthaft ausstehenden Beitragsverpflichtungen vorsieht;
+wenn er absichtlich oder fahrlässig dazu beigetragen hat, dass die Eintragung
+der Bank in das Handelsregister auf Grund einer Bescheinigung oder
+Urkunde erlangt worden ist, die unwahre Angaben enthält;
 
 c.
 
-sicherstellt, dass jede Bank für die Hälfte ihrer Beitragsverpflichtungen dauernd liquide Mittel hält, welche die gesetzliche Liquidität übersteigen.
+wenn er wissentlich dazu beigetragen hat, dass die Zeichnungen zahlungsunfähiger Personen angenommen wurden.
 
-4 Der Bundesrat kann den Betrag gemäss Absatz 3 Buchstabe b anpassen, sofern
+Art. 41
+Die mit der Geschäftsführung oder mit der Oberleitung, Aufsicht und Kontrolle
+einer Bank betrauten Personen sind sowohl der Bank als den einzelnen Gesellschaftern und Gläubigern für den Schaden verantwortlich, den sie durch absichtliche oder
+fahrlässige Verletzung der ihnen obliegenden Pflichten verursachen.
+Art. 42
+Liquidatoren oder Kommissäre einer Bank, die absichtlich oder fahrlässig die ihnen
+durch Gesetz oder Statuten überbundenen Pflichten verletzen, sind der aufgelösten
+Bank und den Gesellschaftern und Gläubigern für den entstandenen Schaden in gleicher Weise wie die Bankorgane verantwortlich.
+Art. 43
+1 Soweit es sich bei der Haftung nach den Artikeln 40–42 um den dem einzelnen
 
-besondere Umstände dies erfordern.
-5 Genügt die Selbstregulierung den Anforderungen nach den Absätzen 1–3 nicht, so
+Gesellschafter oder Gläubiger nur mittelbar, durch Schädigung der Bank verursachten Schaden handelt, geht der Anspruch nur auf Leistung des Ersatzes an die Bank.
+2 Das den Gläubigern eingeräumte Klagerecht kann nur geltend gemacht werden,
 
-regelt der Bundesrat die Einlagensicherung in einer Verordnung. Er bezeichnet
-namentlich den Träger der Einlagensicherung und legt die Beiträge der Banken fest.
-Art. 37i
+wenn über die Bank der Konkurs eröffnet worden ist.
+3 Im Konkurse der Bank steht die Geltendmachung des Anspruches der einzelnen
 
-Legalzession
+Gesellschafter und Gläubiger zunächst der Konkursverwaltung zu. Verzichtet sie
+darauf, so ist jeder Gesellschafter oder Gläubiger berechtigt, die Abtretung des
+Anspruches zu verlangen. Das Ergebnis ist nach den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes118 zu verwenden.
+4 Der Verantwortlichkeitsklage des Gesellschafters steht ein Entlastungsbeschluss
 
-Die im Rahmen der Selbstregulierung geschaffenen Träger der Sicherung nach
-Artikel 37h treten im Umfang ihrer Zahlungen in die Rechte der Einleger ein.
+der Generalversammlung nur entgegen, wenn der Gesellschafter der Beschlussfas118
 
-Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
-Art. 38
-1 ...114
-2 Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den
-
-Bestimmungen des Obligationenrechtes115.
-3 Für die übrigen Banken gelten die Bestimmungen der Artikel 39-45.
-
-113
-
-Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2767 2776; BBl 2002 8060).
-114 Aufgehoben durch Ziff. I des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847).
-115 SR 220
+SR 281.1
 
 25
 
@@ -1634,22 +1499,21 @@ Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in K
 
 Kredit
 
-Art. 39116
-1 Die Verantwortlichkeit der Gründer einer Bank, der Organe für die Geschäftsfüh-
+sung zugestimmt oder sein Gesellschaftsrecht seither in Kenntnis der Schlussnahme
+erworben, oder wenn er nicht binnen sechs Monaten seit der Schlussnahme die
+Klage angehoben hat.
+Art. 44
+Mehrere aus derselben Schadenszufügung ersatzpflichtige Personen haften solidarisch. Der Rückgriff unter mehreren Beteiligten wird vom Richter nach dem Grade
+des Verschuldens des einzelnen bestimmt.
+Art. 45
+1 Die Verantwortlichkeitsansprüche nach den Artikeln 39–42 verjähren in fünf Jah-
 
-rung, Oberleitung, Aufsicht und Kontrolle sowie der von der Bank ernannten Liquidatoren und Revisionsstellen richtet sich nach den Bestimmungen des Aktienrechts
-(Art. 752–760 des Obligationenrechts117).
-2 Das Gleiche gilt für die von der Bankenkommission:
+ren von dem Tage an, an dem der Geschädigte Kenntnis vom Schaden und von der
+Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablaufe von zehn
+Jahren vom Tage der schädigenden Handlung an gerechnet.
+2 Wird die Klage aus einer strafbaren Handlung hergeleitet, für die das Strafrecht
 
-a.
-
-eingesetzten Untersuchungsbeauftragten, Sanierungsbeauftragten, Liquidatoren;
-
-b.
-
-mit einer ausserordentlichen Revision betrauten Revisionsstellen.
-
-Art. 40–45118
+eine längere Verjährung vorschreibt, so gilt diese auch für den Zivilanspruch.
 Art. 46119
 1 Wer vorsätzlich
 
@@ -1680,16 +1544,6 @@ in der Werbung irreführende Angaben macht oder den schweizerischen Sitz
 einer Bank oder schweizerische Einrichtungen missbräuchlich verwendet,
 
 f.120 unbefugterweise Publikums- oder Spareinlagen entgegennimmt,
-
-116
-117
-118
-119
-120
-121
-
-26
-
 g.
 
 Faustpfänder entgegen den Bestimmungen von Artikel 17 weiterverpfändet
@@ -1699,23 +1553,22 @@ h.
 
 ...121
 
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-SR 220
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
+i.122 der Bankenkommission oder der Revisionsstelle falsche Auskünfte erteilt,
+119
+
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+120 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246 252; BBl 1993 I 805).
-Aufgehoben durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, mit
-Wirkung seit 1. Mai 2004 (SR 951.11).
+121 Aufgehoben durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003,
+mit Wirkung seit 1. Mai 2004 (SR 951.11).
+
+26
 
 Banken und Sparkassen – BG
 
 952.0
 
-i.122 der Bankenkommission oder der Revisionsstelle falsche Auskünfte erteilt,
 k.
 
 als anerkannte Revisionsstelle bei der Revision oder bei Erstattung des Revisionsberichtes die ihm durch dieses Gesetz oder die Ausführungsbestimmungen auferlegten Pflichten grob verletzt, namentlich im Revisionsbericht
@@ -1733,21 +1586,30 @@ bestraft.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 30 000 Franken.
 
 Art. 47123
-1 Wer ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestell-
+1.
 
-ter, Beauftragter oder Liquidator einer Bank, als Untersuchungs- oder Sanierungsbeauftragter der Bankenkommission, als Organ oder Angestellter einer anerkannten
-Revisionsstelle anvertraut worden ist oder das er in dieser Eigenschaft wahrgenommen hat,
+Wer ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ,
+Angestellter, Beauftragter, Liquidator oder Kommissär einer Bank, als
+Beobachter der Bankenkommission, als Organ oder Angestellter einer anerkannten Revisionsstelle anvertraut worden ist oder das er in dieser Eigenschaft wahrgenommen hat,
 wer zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht,
-wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 50 000 Franken
-bestraft.124
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 30000 Franken.
-3 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
+wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 50 000
+Franken bestraft.
 
-oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
-4 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
+2.
 
-Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-Art. 48125
+Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 30 000 Franken.
+
+3.
+
+Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
+
+4.
+
+Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen
+über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer
+Behörde.
+
+Art. 48124
 Wer den Kredit einer Bank oder der Pfandbriefzentralen wider besseres Wissen
 durch Behauptung oder Verbreitung unwahrer Tatsachen schädigt oder gefährdet,
 wird auf Antrag mit Gefängnis oder mit Busse bestraft.
@@ -1758,9 +1620,7 @@ Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in 
 seit 1. Mai 2004 (SR 951.11).
 123 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-124 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-125 Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+124 Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
 seit 1. Mai 2004 (SR 951.11).
 
 27
@@ -1769,7 +1629,7 @@ seit 1. Mai 2004 (SR 951.11).
 
 Kredit
 
-Art. 49126
+Art. 49125
 1 Wer vorsätzlich
 
 a.
@@ -1791,7 +1651,7 @@ d.
 
 einer durch die Bankenkommission ergangenen Aufforderung zur Herstellung des ordnungsgemässen Zustandes oder zur Beseitigung von Missständen nicht nachkommt,
 
-e.127 die vorgeschriebenen Meldungen an die Bankenkommission nicht erstattet,
+e.126 die vorgeschriebenen Meldungen an die Bankenkommission nicht erstattet,
 f.
 
 Anteilscheine entgegen der Vorschrift des Artikels 12 zurückzahlt,
@@ -1799,18 +1659,22 @@ wird mit Haft oder mit Busse bis zu 20 000 Franken bestraft.
 
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000 Franken.
 
-Art. 50128
+Art. 50127
 Wer trotz Mahnung und Hinweis auf die Strafdrohung dieses Artikels einer Vorschrift dieses Gesetzes oder einer dazu erlassenen Verordnung oder einer auf Grund
 einer solchen Vorschrift getroffenen amtlichen Verfügung nicht nachkommt, wird
 mit Ordnungsbusse bis zu 5000 Franken bestraft.
-Art 50bis 129
+Art 50bis 128
 Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März
-1974130 (Art. 14–18) sind anwendbar.
-Art. 51131
+1974129 (Art. 14–18 sind anwendbar.
+Art. 51130
 1 Auf die Widerhandlungen der Artikel 47 und 48 werden die allgemeinen Bestim-
 
-mungen des Strafgesetzbuches132 angewendet.
+mungen des Strafgesetzbuches131 angewendet.
+2 Für die Widerhandlungen der Artikel 46, 49, 50 und 50bis gelten die allgemeinen
 
+Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974132 (Art. 2–
+13.
+125
 126
 127
 128
@@ -1830,44 +1694,41 @@ Eingefügt durch Ziff. 22 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 
 SR 313.0
 Fassung gemäss Ziff. 22 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 311.0
+SR 313.0
 
 Banken und Sparkassen – BG
 
 952.0
 
-2 Für die Widerhandlungen der Artikel 46, 49, 50 und 50bis gelten die allgemeinen
-
-Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974133 (Art. 2–
-13.
 3 Die Verfolgung von Übertretungen verjährt in fünf Jahren. Die Verjährungsfrist
 
 kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 51bis 134
-1 Verfolgung
+Art. 51bis 133
+1 Verfolgung und Beurteilung der gemäss den Artikeln 47 und 48 mit Strafe bedroh-
 
-und Beurteilung der gemäss den Artikeln 47 und 48 mit Strafe
-bedrohten Handlungen obliegen den Kantonen.
-
+ten Handlungen obliegen den Kantonen.
 2 Die Widerhandlungen der Artikel 46, 49, 50 und 50bis werden nach den Verfah-
 
-rensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974135 vom
+rensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974134 vom
 Eidgenössischen Finanzdepartement verfolgt und beurteilt.
 
 Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 52136
+Art. 52135
 Art. 53
 1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-a.137 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
+a.136 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
 Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
 b.
 
-Artikel 57 des Schlusstitels zum Zivilgesetzbuch138.
+Artikel 57 des Schlusstitels zum Zivilgesetzbuch137.
 
 2 Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten
 
 von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes
 durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
+Art. 54138
+Art. 55139
 
 133
 134
@@ -1875,8 +1736,8 @@ durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahi
 136
 137
 138
+139
 
-SR 313.0
 Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
 Fassung gemäss Ziff. 22 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 313.0
@@ -1884,6 +1745,9 @@ Gegenstandslose UeB.
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
 SR 210
+Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
+BBl 1991 III 1).
+Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
 
 29
 
@@ -1891,61 +1755,27 @@ SR 210
 
 Kredit
 
-Art. 54139
-Art. 55140
 Art. 56
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt
 die zum Vollzug nötigen Vorschriften.
-Datum des Inkrafttretens: 1. März 1935141
+Datum des Inkrafttretens: 1. März 1935140
 
-Schlussbestimmungen der Änderung vom 11. März 1971142
-1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes143 gegründet
-
+Schlussbestimmungen der Änderung vom 11. März 1971141
+1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes142 gegründet
 worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
-2 Finanzgesellschaften,
-
-die neu dem Gesetz unterstehen, haben sich innert drei
-Monaten seit dessen Inkrafttreten144 bei der Eidgenössischen Bankenkommission zu
+2 Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei
+Monaten seit dessen Inkrafttreten143 bei der Eidgenössischen Bankenkommission zu
 melden.
-
 3 Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten
 
-des Gesetzes145 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
-sowie von Artikel 3bis Absatz 1 Buchstabe c146 anzupassen. Erfolgt die Anpassung
+des Gesetzes144 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
+sowie von Artikel 3bis Absatz 1 Buchstabe c145 anzupassen. Erfolgt die Anpassung
 nicht fristgemäss, kann die Bewilligung entzogen werden.
 4 Um den Besonderheiten von Finanzgesellschaften und Kreditkassen mit Wartezeit
 
 Rechnung zu tragen, wird der Bundesrat ermächtigt, Sondervorschriften zu erlassen.
 
-139
-140
-141
-142
-143
-144
-145
-146
-
-30
-
-Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
-BBl 1991 III 1).
-Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
-BRB vom 26. Febr. 1935 (AS 51 137)
-AS 1971 808; BBl 1970 I 1144
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Diese Bestimmung ist aufgehoben.
-
-Banken und Sparkassen – BG
-
-952.0
-
-Schlussbestimmungen der Änderung vom 18. März 1994147
+Schlussbestimmungen der Änderung vom 18. März 1994146
 1 Natürliche
 
 und juristische Personen, die bei Inkrafttreten der Änderung vom
@@ -1956,17 +1786,42 @@ Publikumseinlagen halten, haben diese innert zwei Jahren nach Inkrafttreten dies
 2 Bankähnliche Finanzgesellschaften, die sich vor Inkrafttreten dieser Änderung mit
 
 Bewilligung der Bankenkommission öffentlich zur Annahme fremder Gelder empfohlen haben, brauchen keine neue Bewilligung zum Geschäftsbetrieb als Bank einzuholen. Sie haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vorschriften nach den Artikeln 4bis und 4ter zu erfüllen.
+
+140
+141
+142
+143
+144
+145
+146
+
+30
+
+BRB vom 26. Febr. 1935 (AS 51 137)
+AS 1971 808; BBl 1970 I 1144
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Diese Bestimmung ist aufgehoben.
+AS 1995 246; BBl 1993 I 805
+
+Banken und Sparkassen – BG
+
+952.0
+
 3 Die Banken haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vor-
 
 schriften nach den Artikeln 3 Absatz 2 Buchstaben cbis und d sowie 4 Absatz 2bis zu
 erfüllen.
 4 Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Ein-
 
-haltung der Vorschriften der Artikel 3a148 Absatz 1 und 18 Absatz 1 sicherzustellen.
+haltung der Vorschriften der Artikel 3a147 Absatz 1 und 18 Absatz 1 sicherzustellen.
 Wird die Aufsicht gemäss Artikel 3a Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei
 der Übertragung eingehalten werden.
 5 Jede natürliche oder juristische Person, welche bei Inkrafttreten dieser Änderung
-
 an einer Bank eine qualifizierte Beteiligung nach Artikel 3 Absatz 2 Buchstabe cbis
 hält, hat diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten dieser
 Änderung zu melden.
@@ -1978,7 +1833,7 @@ kel 3 Absatz 6 spätestens ein Jahr nach Inkrafttreten dieser Änderung zu ersta
 innert drei Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten
 Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
 
-Schlussbestimmungen der Änderung vom 22. April 1999149
+Schlussbestimmungen der Änderung vom 22. April 1999148
 1 Bei den Kantonalbanken, die im Zeitpunkt des Inkrafttretens dieses Gesetzes der
 
 vollständigen Aufsicht der Bankenkommission unterstellt sind, gilt die Bewilligung
@@ -1987,13 +1842,23 @@ nach Artikel 3 als erteilt.
 
 mehr als einem Drittel der Stimmen nach Artikel 3a nicht vorausgesetzt, sofern die
 Staatsgarantie und die Ausübung des Stimmrechts durch den Kanton nicht geändert
+werden sowie sichergestellt bleibt, dass wichtige Beschlüsse nicht ohne die Zustimmung des Kantons gefasst werden können.
+3 Für die Kantonalbank des Kantons Genf wird die Kapitalbeteiligung der Gemein-
+
+den der Beteiligung des Kantons nach Artikel 3a gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
+
+Schlussbestimmungen der Änderung vom 3. Oktober 2003149
+1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
+
+Bankenkommission zur Genehmigung einzureichen.
+
 147
 148
 149
 
-AS 1995 246; BBl 1993 I 805
 Diese Bestimmung hat heute eine neue Fassung.
 AS 1999 2405; BBl 1998 3847
+AS 2004 2767
 
 31
 
@@ -2001,22 +1866,9 @@ AS 1999 2405; BBl 1998 3847
 
 Kredit
 
-werden sowie sichergestellt bleibt, dass wichtige Beschlüsse nicht ohne die Zustimmung des Kantons gefasst werden können.
-3 Für die Kantonalbank des Kantons Genf wird die Kapitalbeteiligung der Gemein-
-
-den der Beteiligung des Kantons nach Artikel 3a gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
-
-Schlussbestimmungen der Änderung vom 3. Oktober 2003150
-1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
-
-Bankenkommission zur Genehmigung einzureichen.
 2 Verfügt die Bankenkommission vor Inkrafttreten dieser Änderung die Liquidation
 
 einer Bank, so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das
 bisherige Recht massgebend.
 
-150
-
 32
-
-AS 2004 2767
