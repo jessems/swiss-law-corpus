@@ -1,0 +1,188 @@
+---
+jurisdiction: "AR"
+number: "213.321.2"
+title: "Gebührentarif für die amtliche Vermessung"
+lang: "de"
+version: "1998-07-01"
+source: "https://www.lexfind.ch/tolv/8179/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2251"
+format: "pdf"
+---
+
+213.321.2
+
+Gebührentarif
+für die amtliche Vermessung
+vom 26. Mai 1998 (Stand 1. Juli 1998)
+
+Der Regierungsrat des Kantons Appenzell A.Rh.,
+gestützt auf Art. 22 Abs. 1 des Gesetzes vom 27. April 1997 über die amtliche Vermessung1),
+verordnet:
+
+I. Bezug der Daten in numerischer Form
+Art. 1
+1
+
+(1.)
+
+Investitionsgebühr
+
+Die Gebühr an die Investitionskosten beträgt für den
+
+a)
+
+b)
+
+c)
+
+Grunddatensatz: (alle Ebenen der amtlichen Vermessung)
+1.
+Baugebiet: Fr. 85.– /ha bezogene Gebietsfläche
+2.
+voralpine Hügelzone (ohne Baugebiet): Fr. 30.– /ha bezogene
+Gebietsfläche
+3.
+Berggebiet 1 + 2 (ohne Baugebiet): Fr. 10.– /ha bezogene Gebietsfläche
+4.
+Alpgebiet: Fr. –.50/ha bezogene Gebietsfläche
+darstellungsorientierten Grunddatensatz: (Ebenen zusammengefasst)
+z.B. Werkplan-Basisdatensatz: 50 % der Investitionskostengebühr für
+den Grunddatensatz
+generalisierten Plandatensatz: z.B. Übersichtsplandatensatz: 20 % der
+Investitionskostengebühr für den Grunddatensatz
+
+2
+
+Werden anstelle des ganzen Grunddatensatzes nur Teile bezogen, wird
+die Gebühr an die Investitionskostenrechnung herabgesetzt. Sie beträgt für
+a)
+1)
+
+Fixpunkte
+
+20 Prozent
+
+bGS 213.321
+
+668
+
+1
+
+213.321.2
+b)
+c)
+d)
+e)
+
+Ausserrhodische Gesetzessammlung
+
+Liegenschaften einschliesslich
+Nomenklatur
+30 Prozent
+Gebäude
+20 Prozent
+Bodenbedeckung (ohne Gebäude) einschliesslich Einzelobjekte/
+Linienelemente und Rohrleitungen
+20 Prozent
+Höhen
+10 Prozent
+
+3
+
+Beim Bezug einzelner Informationsebenen oder von Teilen davon wird ein
+Investitionskostenanteil von mindestens 20 Prozent verrechnet.
+Art. 2
+
+Betriebskostengebühr
+
+1
+
+Die Gebühr an die Betriebskosten beträgt für den ganzen Datensatz oder
+für Teile davon pro Jahr:
+a)
+
+b)
+
+2
+
+Grunddatensatz und darstellungsorientierter Grunddatensatz:
+1.
+Baugebiet: Fr. 5.– /ha bezogene Gebietsfläche
+2.
+voralpine Hügelzone (ohne Baugebiet): Fr. –.50/ha bezogene
+Gebietsfläche
+3.
+Berggebiet 1 + 2 (ohne Baugebiet): Fr. –.50/ha bezogene Gebietsfläche
+4.
+Alpgebiet: Fr. –.10/ha bezogene Gebietsfläche
+generalisierter Plandatensatz (z.B. Übersichtsplan): 50% der Betriebskostengebühr
+für den Grunddatensatz
+
+Bei gelegentlicher Benützung wird die Gebühr für ein Jahr bezahlt.
+
+Art. 3
+
+Einzelpunkte
+
+1
+
+Für den Bezug von Daten einzelner Punkte (Fixpunkte, Grenzpunkte) ist
+folgende Gebühr zu entrichten:
+a)
+
+pro Punkt (Koordinatenpaar mit oder ohne Höhe) bis zu 100 Punkten:
+Fr. 2.–
+
+Art. 4
+1
+
+Mindestgebühr
+
+Für den Bezug numerischer Datensätze beträgt die Mindestgebühr an die
+Investitions- und an die Betriebskosten zusammen Fr. 50.–.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+213.321.2
+
+2
+
+Für den Bezug einzelner Punkte wird eine Gebühr unter Fr. 10.– nicht in
+Rechnung gestellt. Ausgenommen sind die Bearbeitungskosten.
+
+II. Bezug der Daten in grafischen Formen oder im Rasterformat
+(2.)
+
+Art. 5
+
+Grafische Formen oder Rasterformat
+
+1
+
+Für den Bezug von Auszügen in grafischer Form oder im Rasterformat sind
+als Investitions- und Betriebskostengebühr Fr. 1.50/dm² nutzbare Planfläche
+zu entrichten.
+2
+
+Für Planauszüge ist eine minimale Gebühr von Fr. 20.– zu entrichten.
+
+III. Schlussbestimmungen
+Art. 6
+
+(3.)
+
+Härtefälle
+
+1
+
+Das Departement Bau und Umwelt kann die Gebühren in Härtefällen angemessen reduzieren.
+Art. 7
+1
+
+Inkrafttreten
+
+Dieser Gebührentarif tritt am 1. Juli 1998 in Kraft.
+
+3
