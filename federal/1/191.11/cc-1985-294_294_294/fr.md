@@ -4,8 +4,8 @@ sr: "191.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/294_294_294"
 title: "Ordonnance du 30 janvier 1985 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/294_294_294/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-294_294_294-20010301-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/294_294_294/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-294_294_294-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,23 @@ consulaires suisses
 
 191.11
 
-du 30 janvier 1985 (Etat le 22 mai 2001)
+du 30 janvier 1985 (Etat le 15 octobre 2002)
 
 Le Conseil fédéral suisse,
-vu l’article 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
+vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
 à améliorer les finances fédérales1,
 arrête:
 
-Section 1: Dispositions générales
+Section 1
+
+Dispositions générales
+
 Art. 12
 
 Champ d’application
 
-La présente ordonnance régit les émoluments à percevoir pour les prestations des représentations diplomatiques et consulaires suisses ainsi que les débours à percevoir
+La présente ordonnance régit les émoluments à percevoir pour les prestations des
+représentations diplomatiques et consulaires suisses ainsi que les débours à percevoir
 pour les prestations effectuées par la Section de la protection consulaire de la Direction politique et par le service Inspectorat administratif et affaires consulaires de la
 Direction administrative et du service extérieur du Département fédéral des affaires
 étrangères.
@@ -40,8 +44,8 @@ Régime des émoluments
 
 l’article premier. Les débours sont calculés à part.
 2 Si l’émolument exigible pour une prestation est à la charge de plusieurs personnes,
-celles-ci en répondent solidairement.
 
+celles-ci en répondent solidairement.
 Art. 3
 
 Exemption d’émolument
@@ -74,8 +78,8 @@ faveur de la promotion à l’exportation, l’Office suisse d’expansion comme
 tiers une rémunération pour cette prestation. Le Département fédéral des affaires
 étrangères règle, au besoin, les cas particuliers.
 4 Si des prestations fournies à des particuliers le sont dans un intérêt public notoire,
-le Département fédéral des affaires étrangères décide dans quelle mesure des émoluments doivent être perçus.
 
+le Département fédéral des affaires étrangères décide dans quelle mesure des émoluments doivent être perçus.
 Art. 4
 
 Calcul des émoluments
@@ -84,8 +88,8 @@ Calcul des émoluments
 
 cet effet.
 2 Lorsqu’aucun taux n’a été fixé pour des émoluments, ceux-ci sont calculés prorata
-
 temporis.
+
 Art. 5
 
 Supplément d’émolument
@@ -119,14 +123,16 @@ Les frais afférents aux travaux que les représentations confient à des tiers.
 2 Les
 
 autorités et les institutions exemptées du paiement des émoluments selon
-l’article 3 remboursent les débours. Font exception ceux qui sont énumérés au 1er
-alinéa, lettre a, lorsqu’ils sont causés par une communication directe entre les représentations et les autorités ou, les institutions concernées.
+l’art. 3 remboursent les débours. Font exception ceux qui sont énumérés à l’al. 1,
+let. a, lorsqu’ils sont causés par une communication directe entre les représentations
+et les autorités ou, les institutions concernées.
 Art. 7
 
 Devis
 
 Lorsque les prestations sont onéreuses, les représentations ou le Département fédéral
-des affaires étrangères informent préalablement l’assujetti des émoluments et débours qu’il aura vraisemblablement à acquitter.
+des affaires étrangères informent préalablement l’assujetti des émoluments et
+débours qu’il aura vraisemblablement à acquitter.
 Art. 8
 
 Avance; facture intermédiaire
@@ -146,7 +152,8 @@ Décision d’émolument et voies de droit
 
 1 Les représentations diplomatiques et consulaires suisses, la Section de la protection
 
-consulaire et le service Inspectorat administratif et affaires consulaires rendent la décision d’émolument en principe sitôt la prestation fournie.
+consulaire et le service Inspectorat administratif et affaires consulaires rendent la
+décision d’émolument en principe sitôt la prestation fournie.
 2 La décision d’émolument peut être déférée dans les 30 jours au Département fédéral des affaires étrangères.
 3 Les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
 
@@ -204,8 +211,8 @@ tiers n’est pas envisageable.
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1er janv. 1989
 (RO 1988 1910).
 RS 172.021
-Introduit par le ch. I de l'O du 4 avril 2001, en vigueur depuis le 1er mars 2001 (RO 2001
-1370).
+Introduit par le ch. I de l’O du 4 avril 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 1370).
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2000 (RO 2000 1480).
 
 3
@@ -219,53 +226,15 @@ Art. 13
 Prescription
 
 1 La créance d’émolument se prescrit par cinq ans.
-2 La prescription est interrompue par tout acte administratif invoquant la créance auprès de l’assujetti.
+2 La prescription est interrompue par tout acte administratif invoquant la créance
 
-Section 2: Tarif des émoluments
+auprès de l’assujetti.
+
+Section 2
+
+Tarif des émoluments
+
 Art. 147
-
-Emoluments pour les passeports
-
-1 Sont perçus les émoluments suivants:
-
-Fr.
-
-a.
-
-Etablissement d’un passeport (32 ou 48 pages)
-1. Pour un an
-2. Pour trois ans
-3. Pour cinq ans
-
-50
-60
-70
-
-Prolongation d’un passeport
-1. Pour un an
-2. Pour trois ans
-3. Pour cinq ans
-
-25
-35
-45
-
-c.
-
-Inscription d’enfants dans les passeports des parents, par enfant
-
-15
-
-d.
-
-Etablissement d’un nouveau passeport en cas de perte
-
-b.
-
-En sus de l’émolument prévu au 1er alinéa, lettres a et b, il sera perçu un émolument
-prorata temporis selon l’article 16.
-2 Pour le calcul des émoluments prévus au 1er alinéa, lettres a et b, les fractions d’année comptent comme année entière.
-
 Art. 158
 
 Emoluments à taux fixes pour autres prestations
@@ -291,38 +260,19 @@ de l’état civil suisse
 Attestations et certificats
 1. Attestations d’immatriculation, de nationalité, certificats de
 vie, etc.
-
-30
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er déc. 1996
-(RO 1996 2976).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er déc. 1996
-(RO 1996 2976).
-
-191.11
-
-Emoluments
-
-Fr.
-
-2.
-3.
-
-Laissez-passer pour cadavres et attestations pour le transport
+2. Laissez-passer pour cadavres et attestations pour le transport
 d’urnes
-Attestations concernant des textes légaux
+3. Attestations concernant des textes légaux
 Pour les attestations et certificats qui nécessitent plus
 d’une demi-heure de travail, l’émolument est calculé
-prorata temporis selon l’article 16.
+prorata temporis selon l’art. 16.
 
 c.
 
 Lettres de recommandation
 Pour les lettres de recommandation qui nécessitent plus d’une
 demi-heure de travail, l’émolument est calculé prorata temporis
-selon l’article 16.
+selon l’art. 16.
 
 d.
 
@@ -332,20 +282,39 @@ titres, carnets d’épargne, bijoux, etc., par an ou fraction
 d’année
 2. D’actes publics ou sous seing privé, par an ou fraction
 d’année
-3. Pour une courte durée, de cartes de légitimation, documents,
-billets d’avion, chèques de voyage ou cartes de crédit de
-Suisses de passage
+
+30.–
+
+30.–
+30.–
+30.–
+
+30.–
+
+125.–
+
+60.–
+
+Abrogé par l'art. 60 ch. 4 de l'O du 20 sept. 2002 sur les documents d'identité
+(RS 143.11).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er déc. 1996
+(RO 1996 2976).
+
+191.11
+
+Emoluments
+
+Fr.
+
+3.
 
 Art. 16
 
-30
-30
+Pour une courte durée, de cartes de légitimation, documents,
+billets d’avion, chèques de voyage ou cartes de crédit de
+Suisses de passage
 
-30
-
-125
-60
-30
+30.–
 
 Emoluments prorata temporis
 
@@ -387,12 +356,6 @@ Renseignements commerciaux.
 Il n’est pas perçu d’émolument lorsqu’un cas peut être traité en moins d’une
 heure ni pour les informations fournies à des firmes domiciliées dans l’arrondissement consulaire et intéressées à l’importation de produits suisses.
 
-5
-
-191.11
-
-Relations diplomatiques et consulaires
-
 2 L’émolument par demi-heure ou fraction de demi-heure s’élève à 60 francs.9
 3 Il n’est pas perçu d’émolument pour le temps consacré à fournir de simples informations orales.
 
@@ -400,8 +363,8 @@ Art. 17
 
 Droits d’écriture et photocopies
 
-Les droits d’écriture sont compris dans les taux d’émoluments fixés aux articles 14 à
-16. Les photocopies sont facturées séparément, la page à raison de 50 centimes.
+Les droits d’écriture sont compris dans les taux d’émoluments fixés aux art. 14 à 16.
+Les photocopies sont facturées séparément, la page à raison de 50 centimes.
 Art. 18
 
 Application d’autres ordonnances sur les émoluments
@@ -410,15 +373,26 @@ Application d’autres ordonnances sur les émoluments
 
 vent des émoluments selon l’ordonnance du 30 octobre 1985 sur les émoluments
 dans la navigation maritime10.11
+
+5
+
+191.11
+
+Relations diplomatiques et consulaires
+
 2 Pour la délivrance de visas, les représentations perçoivent des émoluments selon
 
 l’ordonnance du 20 avril 1983 sur les taxes perçues en application de la loi fédérale
 sur le séjour et l’établissement des étrangers12.
 3 Pour les prestations de l’état civil, les représentations perçoivent des émoluments
 
-selon l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil13.14
+selon l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état
+civil13.14
 
-Section 3: Dispositions finales
+Section 3
+
+Dispositions finales
+
 Art. 19
 
 Exécution
@@ -430,6 +404,17 @@ Abrogation du droit en vigueur
 
 Le tarif des émoluments du 5 septembre 1973 à percevoir par les ambassades et les
 consulats de Suisse15 est abrogé.
+Art. 21
+
+Disposition transitoire
+
+Les émoluments afférents aux prestations fournies avant l’entrée en vigueur de la
+présente ordonnance sont calculés selon le tarif antérieur.
+Art. 22
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er avril 1985.
 
 9
 10
@@ -452,27 +437,3 @@ RS 172.042.110
 Introduit par l’art. 17 ch. 2 de l’O du 27 oct. 1999 sur les émoluments en matière d’état
 civil, en vigueur depuis le 1er janv. 2000 (RS 172.042.110).
 [RO 1973 1513, 1974 488]
-
-191.11
-
-Emoluments
-
-Art. 21
-
-Disposition transitoire
-
-Les émoluments afférents aux prestations fournies avant l’entrée en vigueur de la
-présente ordonnance sont calculés selon le tarif antérieur.
-Art. 22
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 1985.
-
-7
-
-191.11
-
-8
-
-Relations diplomatiques et consulaires
