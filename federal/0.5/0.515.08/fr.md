@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convention du 13 janvier 1993 sur l'interdiction de la mise au point, de la fabrication, du stockage et de l'emploi des armes chimiques et sur leur destruction (Convention sur les armes chimiques, CAC) (avec annexes)"
 short: "CAC"
 lang: "fr"
-version: "2004-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20040707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20040707-fr-pdf-a.pdf"
+version: "2005-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20050131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20050131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 7 octobre 19941
 Instrument de ratification déposé par la Suisse le 10 mars 1995
 Entrée en vigueur pour la Suisse le 29 avril 1997
 
-(Etat le 14 septembre 2004)
+(Etat le 16 mai 2006)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -232,8 +232,7 @@ Des fins industrielles, agricoles, de recherche, des fins médicales, pharmaceut
 
 b)
 
-Des fins de protection, à savoir les fins ayant un rapport direct avec la protection contre les produits chimiques toxiques et la protection contre les
-armes chimiques;
+Des fins de protection, à savoir les fins ayant un rapport direct avec la protection contre les produits chimiques toxiques et la protection contre les armes chimiques;
 
 c)
 
@@ -289,14 +288,12 @@ trouvent en des lieux placés sous sa juridiction ou son contrôle, confor5
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-mément aux par. 1 à 3 de la quatrième partie (A) de l’Annexe sur la
-vérification, exception faite des armes chimiques visées au point iii);
+mément aux par. 1 à 3 de la quatrième partie (A) de l’Annexe sur la vérification, exception faite des armes chimiques visées au point iii);
 iii) Signale toute arme chimique qu’il a sur son territoire, dont un autre Etat
 est le propriétaire et le détenteur et qui se trouve en un lieu placé sous la
 juridiction ou le contrôle d’un autre Etat, conformément au par. 4 de la
 quatrième partie (A) de l’Annexe sur la vérification;
-iv) Déclare s’il a transféré ou reçu, directement ou indirectement, des
-armes chimiques depuis le 1er janvier 1946 et spécifie le transfert ou la
+iv) Déclare s’il a transféré ou reçu, directement ou indirectement, des armes chimiques depuis le 1er janvier 1946 et spécifie le transfert ou la
 réception de telles armes, conformément au par. 5 de la quatrième partie
 (A) de l’Annexe sur la vérification;
 v) Présente son plan général de destruction des armes chimiques dont il est
@@ -391,8 +388,7 @@ place et une surveillance au moyen d’instruments installés sur place, conform
 à la quatrième partie (A) de l’Annexe sur la vérification.
 4. Chaque Etat partie, immédiatement après avoir présenté la déclaration prévue au
 par. 1, al. a), de l’art. III, donne accès aux armes chimiques visées au par. 1 aux fins
-de la vérification systématique de cette déclaration par l’inspection sur place.
-Ensuite, l’Etat partie ne déplace aucune de ces armes chimiques, si ce n’est pour la
+de la vérification systématique de cette déclaration par l’inspection sur place. Ensuite, l’Etat partie ne déplace aucune de ces armes chimiques, si ce n’est pour la
 transporter dans une installation de destruction d’armes chimiques. Il donne accès à
 ces armes aux fins de la vérification systématique sur place.
 5. Chaque Etat partie donne accès à toute installation de destruction d’armes chimiques dont il est le propriétaire ou le détenteur ou qui se trouve en un lieu placé sous
@@ -812,8 +808,7 @@ l’Organisation.
 17. Chaque membre de l’Organisation dispose d’une voix à la Conférence.
 18. La Conférence prend les décisions relatives aux questions de procédure à la
 majorité simple des membres présents et votants. Les décisions sur les questions de
-fond devraient être prises dans la mesure du possible par consensus. S’il ne se
-dégage aucun consensus lorsqu’il faut se prononcer sur une question, le Président
+fond devraient être prises dans la mesure du possible par consensus. S’il ne se dégage aucun consensus lorsqu’il faut se prononcer sur une question, le Président
 ajourne le vote pendant 24 heures, ne ménage aucun effort entre-temps pour faciliter
 l’obtention du consensus et fait rapport à la Conférence avant l’expiration du délai
 d’ajournement. S’il est impossible de parvenir au consensus au terme de ces 24 heures, la Conférence prend la décision à la majorité des deux tiers des membres présents et votants, à moins que la présente Convention n’en dispose autrement. En cas
@@ -919,42 +914,36 @@ a)
 
 Neuf Etats parties d’Afrique désignés par les Etats parties situés dans cette
 région. Comme critère de leur désignation, il est entendu que, sur ces neuf
-Etats, trois sont, en principe, les Etats parties dont l’industrie chimique
-nationale compte parmi les plus importantes de la région, fait qui est établi à
+Etats, trois sont, en principe, les Etats parties dont l’industrie chimique nationale compte parmi les plus importantes de la région, fait qui est établi à
 partir de données communiquées et publiées internationalement; de plus, le
 groupe régional convient de prendre en considération d’autres facteurs régionaux pour désigner ces trois membres;
 
 b)
 
-Neuf Etats parties d’Asie désignés par les Etats parties situés dans cette
-région. Comme critère de leur désignation, il est entendu que, sur ces neuf
-Etats, quatre sont, en principe, les Etats parties dont l’industrie chimique
-nationale compte parmi les plus importantes de la région, fait qui est établi à
+Neuf Etats parties d’Asie désignés par les Etats parties situés dans cette région. Comme critère de leur désignation, il est entendu que, sur ces neuf
+Etats, quatre sont, en principe, les Etats parties dont l’industrie chimique nationale compte parmi les plus importantes de la région, fait qui est établi à
 partir de données communiquées et publiées internationalement; de plus, le
-groupe régional convient de prendre en considération d’autres facteurs
-régionaux pour désigner ces quatre membres;
+groupe régional convient de prendre en considération d’autres facteurs régionaux pour désigner ces quatre membres;
 
 c)
 
 Cinq Etats parties d’Europe orientale désignés par les Etats parties situés
 dans cette région. Comme critère de leur désignation, il est entendu que l’un
-de ces cinq Etats est, en principe, l’Etat partie dont l’industrie chimique
-nationale compte parmi les plus importantes de la région, fait qui est établi à
+de ces cinq Etats est, en principe, l’Etat partie dont l’industrie chimique nationale compte parmi les plus importantes de la région, fait qui est établi à
 partir de données communiquées et publiées internationalement; de plus, le
-groupe régional convient de prendre en considération d’autres facteurs
-régionaux pour désigner ce membre;
+groupe régional convient de prendre en considération d’autres facteurs régionaux pour désigner ce membre;
 
 d)
 
 Sept Etats parties d’Amérique latine et des Caraïbes désignés par les Etats
 parties situés dans cette région. Comme critère de leur désignation, il est entendu que, sur ces sept Etats, trois sont, en principe, les Etats parties dont
-l’industrie chimique nationale compte parmi les plus importantes de la
+l’industrie chimique nationale compte parmi les plus importantes de la ré-
 
 Convention sur les armes chimiques
 
 0.515.08
 
-région, fait qui est établi à partir de données communiquées et publiées internationalement; de plus, le groupe régional convient de prendre en considération d’autres facteurs régionaux pour désigner ces trois membres;
+gion, fait qui est établi à partir de données communiquées et publiées internationalement; de plus, le groupe régional convient de prendre en considération d’autres facteurs régionaux pour désigner ces trois membres;
 e)
 
 Dix Etats parties du groupe des Etats d’Europe occidentale et autres Etats,
@@ -1117,8 +1106,7 @@ Conférence examine et approuve les listes d’éléments à stocker, conformém
 c)
 
 Administre le fonds de contributions volontaires visé à l’art. X, recueille les
-déclarations présentées par les Etats parties et enregistre sur demande les
-accords bilatéraux conclus entre des Etats parties ou entre un Etat partie et
+déclarations présentées par les Etats parties et enregistre sur demande les accords bilatéraux conclus entre des Etats parties ou entre un Etat partie et
 l’Organisation aux fins de l’art. X.
 
 21
@@ -1352,8 +1340,7 @@ au moins 12 heures avant l’arrivée prévue de l’équipe d’inspection au p
 reste saisi de l’affaire tout au long de la procédure d’inspection. Toutefois, ses délibérations ne doivent pas retarder le déroulement de l’inspection.
 17. Le Conseil exécutif peut, au plus tard 12 heures après réception de la demande
 d’inspection, se prononcer contre la réalisation de l’inspection par mise en demeure
-à la majorité des trois quarts de l’ensemble de ses membres, s’il estime que la
-demande est frivole ou abusive ou qu’elle sort manifestement du cadre de la présente
+à la majorité des trois quarts de l’ensemble de ses membres, s’il estime que la demande est frivole ou abusive ou qu’elle sort manifestement du cadre de la présente
 Convention, au sens des dispositions du par. 8 du présent art.. Ni l’Etat partie requérant ni l’Etat partie inspecté ne prennent part à une telle décision. Si le Conseil
 exécutif se prononce contre l’inspection par mise en demeure, les préparatifs sont
 interrompus, il n’est donné aucune autre suite à la demande d’inspection, et les Etats
@@ -1362,8 +1349,7 @@ parties intéressés sont informés en conséquence.
 l’inspection par mise en demeure. Ce mandat traduit la demande d’inspection visée
 aux par. 8 et 9 en termes opérationnels et est conforme à cette demande.
 19. L’inspection par mise en demeure est effectuée conformément à la dixième partie de l’Annexe sur la vérification ou, dans le cas d’une allégation d’emploi, conformément à la onzième partie de cette annexe. L’équipe d’inspection est guidée par
-le principe suivant lequel il convient qu’elle effectue l’inspection par mise en
-demeure de la manière la moins intrusive possible et compatible avec l’accomplissement de sa mission de façon efficace et dans les délais.
+le principe suivant lequel il convient qu’elle effectue l’inspection par mise en demeure de la manière la moins intrusive possible et compatible avec l’accomplissement de sa mission de façon efficace et dans les délais.
 20. L’Etat partie inspecté prête son concours à l’équipe d’inspection tout au long de
 l’inspection par mise en demeure et facilite sa tâche. Si l’Etat partie inspecté propose, conformément à la dixième partie, section C, de l’Annexe sur la vérification, à
 titre d’alternative à un accès général et complet, des arrangements propres à démontrer qu’il respecte la Convention, il fait tout ce qui lui est raisonnablement possible,
@@ -1413,10 +1399,7 @@ Art. X
 
 Assistance et protection contre les armes chimiques
 
-1. Aux fins du présent art., on entend par «assistance» la coordination et la fourniture aux Etats parties d’une protection contre les armes chimiques, qui porte
-notamment sur les éléments suivants: matériel de détection et système d’alarme;
-matériel de protection; matériel de décontamination et décontaminants; antidotes et
-traitements médicaux; conseils sur chacune de ces mesures de protection.
+1. Aux fins du présent art., on entend par «assistance» la coordination et la fourniture aux Etats parties d’une protection contre les armes chimiques, qui porte notamment sur les éléments suivants: matériel de détection et système d’alarme; matériel de protection; matériel de décontamination et décontaminants; antidotes et traitements médicaux; conseils sur chacune de ces mesures de protection.
 2. Aucune disposition de la présente Convention ne doit être interprétée comme
 portant atteinte au droit de tout Etat partie de se livrer à des recherches sur des
 moyens de protection contre les armes chimiques et de mettre au point, de fabriquer,
@@ -1556,8 +1539,7 @@ c)
 
 N’appliquent pas entre eux de restrictions incompatibles avec les obligations
 qu’ils ont contractées en vertu de la présente Convention – ni même celles
-qui figureraient dans des accords internationaux –, qui imposeraient des
-limites ou feraient obstacle au commerce ou au développement et à la promotion des connaissances scientifiques et techniques dans le domaine de la
+qui figureraient dans des accords internationaux –, qui imposeraient des limites ou feraient obstacle au commerce ou au développement et à la promotion des connaissances scientifiques et techniques dans le domaine de la
 chimie à des fins industrielles, agricoles, de recherche, des fins médicales,
 pharmaceutiques ou d’autres fins pacifiques;
 
@@ -1672,8 +1654,7 @@ examinée que par une conférence d’amendement. Cette conférence est convoqu�
 un tiers au moins des Etats parties notifient au Directeur général, au plus tard
 30 jours après la distribution du texte, qu’ils sont favorables à la poursuite de
 l’examen de la proposition. La conférence d’amendement se tient immédiatement
-après une session ordinaire de la Conférence, à moins que les Etats parties ne
-demandent la convocation d’une réunion dans un délai plus rapproché. En aucun cas,
+après une session ordinaire de la Conférence, à moins que les Etats parties ne demandent la convocation d’une réunion dans un délai plus rapproché. En aucun cas,
 une conférence d’amendement ne se tient moins de 60 jours après la distribution de
 la proposition d’amendement.
 3. Les amendements entrent en vigueur à l’égard de tous les Etats parties 30 jours
@@ -1702,8 +1683,7 @@ a)
 
 32
 
-Le texte de la proposition de modification, accompagné des informations
-nécessaires, est transmis au Directeur général. Tout Etat partie et le Directeur
+Le texte de la proposition de modification, accompagné des informations nécessaires, est transmis au Directeur général. Tout Etat partie et le Directeur
 général peuvent fournir un complément d’information en vue de l’examen de
 la proposition. Le Directeur général transmet sans retard cette proposition et
 
@@ -1729,8 +1709,7 @@ d)
 Si le Conseil exécutif recommande à tous les Etats parties d’adopter la proposition, elles est considérée comme étant approuvée si aucun Etat partie ne
 s’oppose à ladite proposition dans les 90 jours qui suivent la réception de la
 recommandation. Si le Conseil exécutif recommande de rejeter la proposition, elle est considérée comme étant rejetée si aucun Etat partie ne s’oppose
-au rejet de la proposition dans les 90 jours qui suivent la réception de la
-recommandation;
+au rejet de la proposition dans les 90 jours qui suivent la réception de la recommandation;
 
 e)
 
@@ -1845,7 +1824,7 @@ Textes faisant foi
 La présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et
 russe font également foi, est déposée auprès du Secrétaire général de l’Organisation
 des Nations Unies.
-En foi de quoi les soussignés, dûment habilités à cet effet, ont signé la présente Convention.
+En foi de quoi, les soussignés, dûment habilités à cet effet, ont signé la présente Convention.
 Fait à Paris, le treizième jour du mois de janvier mil neuf cent quatre-vingt-treize.
 (Suivent les signatures)
 
@@ -2233,7 +2212,8 @@ connue, et son numéro de fichier du Chemical Abstracts Service, s’il a été 
 
 7
 
-Mise à jour selon la modification entrée en vigueur le 9 mars 2000 (RO 2002 3836).
+Mise à jour selon les modifications entrées en vigueur le 9 mars 2000 (RO 2002 3836) et
+le 31 janv. 2005 (RO 2006 1879).
 
 41
 
@@ -2252,14 +2232,13 @@ ii) Toute machine de remplissage d’armes chimiques;
 iii) Tout autre matériel spécialement conçu, construit ou installé pour faire
 fonctionner l’installation en tant qu’installation de fabrication d’armes
 chimiques, par opposition à une installation construite selon les normes
-qui ont cours dans l’industrie commerciale pour des installations ne
-fabriquant pas de produits chimiques tels que spécifiés au par. 8,
-al. a) i), de l’art. II, ni de produits chimiques corrosifs, tels que le matériel fabriqué avec des alliages à haute teneur en nickel ou d’autres matériaux spéciaux résistant à la corrosion; le matériel spécial de maîtrise
-des déchets, de traitement des déchets, de filtrage d’air, ou de récupération de solvants; les enceintes de confinement spéciales et les boucliers
-de sécurité; le matériel de laboratoire non standard utilisé pour analyser
-des produits chimiques toxiques aux fins d’armes chimiques; les
-tableaux de commande de procédés fabriqués sur mesure; les pièces de
-rechange destinées exclusivement à du matériel spécialisé.
+qui ont cours dans l’industrie commerciale pour des installations ne fabriquant pas de produits chimiques tels que spécifiés au par. 8, al. a) i),
+de l’art. II, ni de produits chimiques corrosifs, tels que le matériel fabriqué avec des alliages à haute teneur en nickel ou d’autres matériaux
+spéciaux résistant à la corrosion; le matériel spécial de maîtrise des déchets, de traitement des déchets, de filtrage d’air, ou de récupération de
+solvants; les enceintes de confinement spéciales et les boucliers de sécurité; le matériel de laboratoire non standard utilisé pour analyser des
+produits chimiques toxiques aux fins d’armes chimiques; les tableaux
+de commande de procédés fabriqués sur mesure; les pièces de rechange
+destinées exclusivement à du matériel spécialisé.
 
 b)
 
@@ -2508,15 +2487,13 @@ g)
 
 Les membres de l’équipe d’inspection sont autorisés à apporter sur le territoire de l’Etat partie inspecté ou de l’Etat partie hôte, sans droits de douane
 ni autres redevances, les objets destinés à leur usage personnel, à l’exception
-des articles dont l’importation ou l’exportation est interdite par la loi ou
-régie par des règlements de quarantaine.
+des articles dont l’importation ou l’exportation est interdite par la loi ou régie par des règlements de quarantaine.
 
 h)
 
 Les membres de l’équipe d’inspection bénéficient des mêmes facilités, en ce
 qui concerne les réglementations monétaires ou de change, que celles qui
-sont accordées aux représentants de gouvernements étrangers en mission
-officielle temporaire.
+sont accordées aux représentants de gouvernements étrangers en mission officielle temporaire.
 
 i)
 
@@ -2657,8 +2634,7 @@ inspecté ou de l’Etat partie hôte, ou retiré de ce territoire. Pour facilit
 établit aussi, à la satisfaction de l’Etat partie inspecté, que le matériel répond à la
 description du matériel approuvé pour le type d’inspection visé. L’Etat partie inspecté peut refuser le matériel ne répondant pas à cette description ou le matériel
 auquel ne seraient pas fixés ou joints les documents et dispositifs d’authentification
-susmentionnés. Les procédures d’inspection du matériel seront examinées et
-approuvées par la Conférence, conformément au par. 21, al. i), de l’art. VIII.
+susmentionnés. Les procédures d’inspection du matériel seront examinées et approuvées par la Conférence, conformément au par. 21, al. i), de l’art. VIII.
 30. Si l’équipe d’inspection juge nécessaire d’utiliser du matériel disponible sur
 place et n’appartenant pas au Secrétariat technique, et qu’elle demande à l’Etat partie inspecté de la laisser utiliser ce matériel, l’Etat partie inspecté accède à cette
 demande autant que faire se peut.
@@ -2843,9 +2819,7 @@ d’analyse;
 c)
 
 De superviser la normalisation du matériel et des méthodes employés dans
-ces laboratoires, ainsi que du matériel d’analyse mobile et des méthodes
-employées en liaison avec ce matériel mobile, et de suivre le contrôle de la
-qualité et l’application générale des normes eu égard à l’homologation de ces
+ces laboratoires, ainsi que du matériel d’analyse mobile et des méthodes employées en liaison avec ce matériel mobile, et de suivre le contrôle de la qualité et l’application générale des normes eu égard à l’homologation de ces
 laboratoires, du matériel mobile et des méthodes employées en liaison avec
 ce matériel;
 
@@ -3050,16 +3024,15 @@ sur les produits chimiques;
 b)
 
 S’il s’agit d’un produit qui n’est pas inscrit aux tableaux de cette annexe, les
-renseignements nécessaires pour pouvoir éventuellement l’inscrire au
-tableau approprié, y compris la toxicité du composé à l’état pur, sont fournis.
+renseignements nécessaires pour pouvoir éventuellement l’inscrire au tableau approprié, y compris la toxicité du composé à l’état pur, sont fournis.
 S’il s’agit d’un précurseur, la toxicité et la nature du principal ou des principaux produits finals de la réaction sont indiquées;
 
 c)
 
-Les produits chimiques sont identifiés par leur nom chimique selon la
-nomenclature en vigueur de l’Union internationale de chimie pure et appliquée (UICPA), par leur formule développée et, s’il a été attribué, par leur
-numéro de fichier du Chemical Abstracts Service. S’il s’agit d’un précurseur, la toxicité et la nature du principal ou des principaux produits finals de
-la réaction sont indiquées;
+Les produits chimiques sont identifiés par leur nom chimique selon la nomenclature en vigueur de l’Union internationale de chimie pure et appliquée
+(UICPA), par leur formule développée et, s’il a été attribué, par leur numéro
+de fichier du Chemical Abstracts Service. S’il s’agit d’un précurseur, la toxicité et la nature du principal ou des principaux produits finals de la réaction
+sont indiquées;
 
 d)
 
@@ -3161,8 +3134,7 @@ par la présente Convention en matière de destruction des armes. Ce plan compor
 les éléments suivants:
 a)
 
-Programme de destruction général, indiquant les types et les quantités
-approximatives d’armes chimiques à détruire au cours de chaque période de
+Programme de destruction général, indiquant les types et les quantités approximatives d’armes chimiques à détruire au cours de chaque période de
 destruction annuelle dans chaque installation de destruction existante et, si
 possible, dans chaque installation de destruction prévue;
 
@@ -3292,17 +3264,14 @@ b)
 Entreprend la destruction des armes chimiques de la catégorie 2 au plus tard
 un an après l’entrée en vigueur de la Convention à son égard et l’achève au
 plus tard cinq ans après l’entrée en vigueur de la Convention. Les armes
-chimiques de la catégorie 2 sont détruites progressivement, par quantités
-annuelles égales, pendant toute la période de destruction. Le facteur de comparaison pour ces armes est le poids des produits chimiques de la catégorie 2;
+chimiques de la catégorie 2 sont détruites progressivement, par quantités annuelles égales, pendant toute la période de destruction. Le facteur de comparaison pour ces armes est le poids des produits chimiques de la catégorie 2;
 
 c)
 
 Entreprend la destruction des armes chimiques de la catégorie 3 au plus tard
 un an après l’entrée en vigueur de la Convention à son égard et l’achève au
 plus tard cinq ans après l’entrée en vigueur de la Convention. Les armes
-chimiques de la catégorie 3 sont détruites progressivement, par quantités
-annuelles égales, pendant toute la période de destruction. Le facteur de comparaison pour les munitions et les dispositifs non remplis est exprimé par le
-volume de remplissage nominal (m3) et, pour le matériel, par le nombre
+chimiques de la catégorie 3 sont détruites progressivement, par quantités annuelles égales, pendant toute la période de destruction. Le facteur de comparaison pour les munitions et les dispositifs non remplis est exprimé par le volume de remplissage nominal (m3) et, pour le matériel, par le nombre
 d’éléments.
 
 18. Les dispositions suivantes s’appliquent aux armes chimiques binaires:
@@ -3319,19 +3288,17 @@ celle de détruire une quantité correspondante de l’autre composant, calculé
 à partir du rapport de poids effectif entre les composants que renferme le
 type considéré de munition/de dispositif chimique binaire;
 
+c)
+
+Si la quantité déclarée de l’autre composant est supérieure à celle qui est nécessaire, compte tenu du rapport de poids effectif entre les composants,
 63
 
 0.515.08
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-c)
-
-Si la quantité déclarée de l’autre composant est supérieure à celle qui est
-nécessaire, compte tenu du rapport de poids effectif entre les composants,
 l’excédent est détruit au cours des deux premières années suivant le début
 des opérations de destruction;
-
 d)
 
 A la fin de chaque année d’opérations suivante, l’Etat partie peut conserver
@@ -3369,6 +3336,7 @@ présente Convention.
 Prolongation du délai d’achèvement de la destruction
 24. Si l’Etat partie estime qu’il ne parviendra pas à achever la destruction de toutes
 les armes chimiques de la catégorie 1 au plus tard dix ans après l’entrée en vigueur
+de la Convention, il peut demander au Conseil exécutif de repousser ce délai. La
 
 64
 
@@ -3376,7 +3344,6 @@ Convention sur les armes chimiques
 
 0.515.08
 
-de la Convention, il peut demander au Conseil exécutif de repousser ce délai. La
 demande doit être faite au plus tard neuf ans après l’entrée en vigueur de la Convention.
 25. La demande comporte:
 a)
@@ -3408,9 +3375,8 @@ chimiques de la catégorie 1 aient été détruites. En outre, il fait rapport a
 exécutif sur ses activités de destruction à des intervalles de 90 jours au plus pendant
 toute la période de prolongation. Le Conseil exécutif examine les progrès accomplis
 en ce qui concerne la destruction et prend les mesures nécessaires pour avoir la
-preuve écrite de ces progrès. Le Conseil exécutif fournit aux Etats parties, sur
-demande, toutes les informations relatives aux activités de destruction menées
-pendant la période de prolongation.
+preuve écrite de ces progrès. Le Conseil exécutif fournit aux Etats parties, sur demande, toutes les informations relatives aux activités de destruction menées pendant
+la période de prolongation.
 Plans de destruction annuels détaillés
 29. Les plans de destruction annuels détaillés qui sont présentés au Secrétariat technique au plus tard 60 jours avant le début de chaque période de destruction annuelle,
 conformément au par. 7, al. a), de l’art. IV, comportent les éléments suivants:
@@ -3430,13 +3396,13 @@ c)
 
 Programme détaillé des activités dans chaque installation de destruction
 d’armes chimiques pour l’année à venir, indiquant les délais prévus pour la
+conception, la construction ou la transformation de l’installation, la mise en
 65
 
 0.515.08
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-conception, la construction ou la transformation de l’installation, la mise en
 place du matériel, sa vérification et la formation des opérateurs, ainsi que les
 opérations de destruction pour chaque type spécifique d’arme chimique, et
 précisant les périodes d’inactivité prévues.
@@ -3590,8 +3556,7 @@ Pour chaque bâtiment et emplacement de stockage, type et numéro d’identifica
 c)
 
 Pour chaque bâtiment et emplacement de stockage que comporte l’installation, nombre d’éléments de chaque type spécifique d’arme chimique et,
-pour les conteneurs qui ne font pas partie de munitions binaires, quantité
-effective de charge chimique par conteneur.
+pour les conteneurs qui ne font pas partie de munitions binaires, quantité effective de charge chimique par conteneur.
 
 48. En procédant à un inventaire, durant le temps dont ils disposent, les inspecteurs
 ont le droit:
@@ -3617,8 +3582,7 @@ De contrôler tous les éléments inventoriés en les comparant aux relevés con
 49. Conformément aux accords d’installation, les inspecteurs:
 a)
 
-Ont librement accès à toutes les parties des installations de stockage, y compris aux munitions, aux dispositifs, aux conteneurs de vrac ou aux autres
-types de conteneurs qui s’y trouvent. En accomplissant leur tâche, les inspecteurs se conforment aux règlements de sécurité en vigueur dans l’installation. Les éléments à inspecter sont choisis par les inspecteurs;
+Ont librement accès à toutes les parties des installations de stockage, y compris aux munitions, aux dispositifs, aux conteneurs de vrac ou aux autres types de conteneurs qui s’y trouvent. En accomplissant leur tâche, les inspecteurs se conforment aux règlements de sécurité en vigueur dans l’installation. Les éléments à inspecter sont choisis par les inspecteurs;
 
 b)
 
@@ -3634,8 +3598,7 @@ Vérification systématique de la destruction des armes chimiques
 50. La vérification de la destruction des armes chimiques a pour but:
 a)
 
-De confirmer la nature et la quantité des stocks d’armes chimiques à
-détruire;
+De confirmer la nature et la quantité des stocks d’armes chimiques à détruire;
 
 b)
 
@@ -3681,13 +3644,11 @@ pertinence du plan d’inspection.
 55. S’il s’agit d’une installation existante où les opérations de destruction des armes
 chimiques ont déjà commencé, l’Etat partie inspecté n’est pas tenu de la décontaminer avant que le Secrétariat technique ne procède à la visite initiale. La visite ne dure
 pas plus de cinq jours et les personnes chargées de la faire ne sont pas plus de 15.
-56. Une fois convenus, les plans de vérification détaillés sont communiqués,
-accompagnés d’une recommandation appropriée du Secrétariat technique, au
-Conseil exécutif pour examen. Le Conseil examine les plans en vue de les approuver, compte tenu des objectifs de la vérification et des obligations découlant de la
-présente Convention. Cet examen devrait également confirmer que les plans de
-vérification de la destruction correspondent aux objectifs de la vérification et qu’ils
-sont efficaces et réalisables. Il devrait être achevé au moins 180 jours avant le début
-de la période de destruction.
+56. Une fois convenus, les plans de vérification détaillés sont communiqués, accompagnés d’une recommandation appropriée du Secrétariat technique, au Conseil
+exécutif pour examen. Le Conseil examine les plans en vue de les approuver,
+compte tenu des objectifs de la vérification et des obligations découlant de la présente Convention. Cet examen devrait également confirmer que les plans de vérification de la destruction correspondent aux objectifs de la vérification et qu’ils sont
+efficaces et réalisables. Il devrait être achevé au moins 180 jours avant le début de la
+période de destruction.
 57. Chaque membre du Conseil exécutif peut consulter le Secrétariat technique à
 propos de tous problèmes concernant la pertinence du plan de vérification. Si aucun
 membre du Conseil exécutif ne soulève d’objections, le plan est mis à exécution.
@@ -3830,8 +3791,7 @@ C.
 B. Régime applicable aux armes chimiques anciennes
 3. L’Etat partie qui a sur son territoire des armes chimiques anciennes telles que
 définies au par. 5, al. a), de l’art. II fournit au Secrétariat technique, au plus tard
-30 jours après l’entrée en vigueur de la Convention à son égard, tous les renseignements pertinents dont il dispose, en indiquant notamment, dans la mesure du possible, l’emplacement, le type, la quantité et l’état actuel de ces armes chimiques
-anciennes.
+30 jours après l’entrée en vigueur de la Convention à son égard, tous les renseignements pertinents dont il dispose, en indiquant notamment, dans la mesure du possible, l’emplacement, le type, la quantité et l’état actuel de ces armes chimiques anciennes.
 S’agissant d’armes chimiques anciennes telles que définies au par. 5, al. b), de
 l’art. II, l’Etat partie fait la déclaration prévue au par. 1, al. b) i), de l’art. III et
 fournit notamment au Secrétariat technique, dans la mesure du possible, les renseignements spécifiés aux par. 1 à 3 de la quatrième partie (A) de la présente Annexe.
@@ -3894,8 +3854,7 @@ par l’Etat du territoire ou identifié comme tel par le Secrétariat technique
 Etats parties directement intéressés n’est pas satisfait du rapport, il a le droit de
 régler la question conformément aux dispositions de la présente Convention ou de
 saisir le Conseil exécutif afin qu’il la règle rapidement.
-13. En application du par. 3 de l’art. premier, l’Etat du territoire a le droit de
-demander à l’Etat partie, dont le Secrétariat technique a établi qu’il était l’auteur de
+13. En application du par. 3 de l’art. premier, l’Etat du territoire a le droit de demander à l’Etat partie, dont le Secrétariat technique a établi qu’il était l’auteur de
 l’abandon conformément aux par. 8 à 12, d’engager des consultations en vue de
 coopérer à la destruction des armes chimiques abandonnées. Il informe immédiatement le Secrétariat technique de sa demande.
 14. Les consultations menées entre l’Etat du territoire et l’Etat auteur de l’abandon
@@ -3958,8 +3917,7 @@ suivants pour chaque installation:
 
 a)
 
-Nom de l’installation, nom des propriétaires et nom des sociétés ou des
-entreprises qui la gèrent depuis le 1er janvier 1946;
+Nom de l’installation, nom des propriétaires et nom des sociétés ou des entreprises qui la gèrent depuis le 1er janvier 1946;
 
 b)
 
@@ -3981,8 +3939,7 @@ e)
 Renseignements sur les produits chimiques définis en tant qu’armes chimiques qui ont été fabriqués dans l’installation; munitions, dispositifs et conteneurs qui ont été remplis dans l’installation; dates auxquelles les activités de
 fabrication ou de remplissage ont commencé et cessé:
 i) Pour les produits chimiques définis en tant qu’armes chimiques, qui ont
-été fabriqués dans l’installation, il est précisé le type spécifique de chaque produit fabriqué, son nom chimique selon la nomenclature en
-vigueur de l’Union internationale de chimie pure et appliquée (UICPA),
+été fabriqués dans l’installation, il est précisé le type spécifique de chaque produit fabriqué, son nom chimique selon la nomenclature en vigueur de l’Union internationale de chimie pure et appliquée (UICPA),
 sa formule développée, son numéro de fichier du Chemical Abstracts
 Service, s’il a été attribué, ainsi que la quantité de chaque produit chimique, exprimée en poids du produit en tonnes;
 ii) Pour les munitions, les dispositifs et les conteneurs qui ont été remplis
@@ -3992,8 +3949,7 @@ remplies et le poids de la charge chimique par unité;
 f)
 
 Capacité de production de l’installation de fabrication d’armes chimiques:
-i) Pour une installation où des armes chimiques ont été fabriquées, la
-capacité de production est exprimée comme la quantité d’une substance
+i) Pour une installation où des armes chimiques ont été fabriquées, la capacité de production est exprimée comme la quantité d’une substance
 déterminée qui pourrait être produite par an à l’aide du procédé technique que l’installation a effectivement utilisé ou, si elle ne l’a pas utilisé
 effectivement, qu’elle avait l’intention d’utiliser;
 
@@ -4022,11 +3978,9 @@ Etat actuel de l’installation - il est indiqué:
 i) La date à laquelle des armes chimiques ont été fabriquées pour la dernière fois dans l’installation;
 ii) Si l’installation a été détruite, y compris la date et le mode de destruction;
 iii) Si l’installation a été utilisée ou transformée avant la date d’entrée en
-vigueur de la Convention en vue d’une activité sans rapport avec la
-fabrication d’armes chimiques et, le cas échéant, les données sur les
-transformations apportées, la date à laquelle l’activité sans rapport avec
-des armes chimiques a commencé, la nature de cette activité et la nature
-du produit si celui-ci est pertinent;
+vigueur de la Convention en vue d’une activité sans rapport avec la fabrication d’armes chimiques et, le cas échéant, les données sur les transformations apportées, la date à laquelle l’activité sans rapport avec des
+armes chimiques a commencé, la nature de cette activité et la nature du
+produit si celui-ci est pertinent;
 
 i)
 
@@ -4217,8 +4171,7 @@ Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 c)
 
 La mise hors service des installations et du matériel de protection servant
-exclusivement à assurer la sécurité du fonctionnement de l’installation de
-fabrication d’armes chimiques;
+exclusivement à assurer la sécurité du fonctionnement de l’installation de fabrication d’armes chimiques;
 
 d)
 
@@ -4275,8 +4228,7 @@ Convention sur les armes chimiques
 
 rendre inexploitables en tant qu’installations de fabrication d’armes chimiques, et
 cette vérification s’inscrit dans le cadre des mesures prévues pour les installations
-qui doivent être rendues inexploitables au plus tard 90 jours après l’entrée en
-vigueur de la Convention.
+qui doivent être rendues inexploitables au plus tard 90 jours après l’entrée en vigueur de la Convention.
 20. L’Etat partie qui a l’intention de convertir des installations de fabrication
 d’armes chimiques présente au Secrétariat technique, au plus tard 30 jours après
 l’entrée en vigueur de la présente Convention à son égard, ou au plus tard 30 jours
@@ -4320,7 +4272,7 @@ a)
 
 Les installations utilisées exclusivement pour la fabrication de pièces non
 chimiques de munitions chimiques ou de matériel spécifiquement conçu
-pour être utilisé en liaison directe avec l’emploi d’armes chimiques sont
+pour être utilisé en liaison directe avec l’emploi d’armes chimiques sont dé-
 
 81
 
@@ -4328,7 +4280,7 @@ pour être utilisé en liaison directe avec l’emploi d’armes chimiques sont
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-déclarées et détruites. Le processus de destruction et sa vérification sont conduits conformément aux dispositions de l’art. V et de la présente partie de
+clarées et détruites. Le processus de destruction et sa vérification sont conduits conformément aux dispositions de l’art. V et de la présente partie de
 l’Annexe sur la vérification qui régissent la destruction des installations de
 fabrication d’armes chimiques;
 b)
@@ -4371,10 +4323,10 @@ L’Etat partie entreprend la destruction de telles installations au plus tard u
 an à compter de la date de l’entrée en vigueur de la Convention à son égard
 et l’achève au plus tard dix ans après l’entrée en vigueur de la Convention.
 Pour un Etat qui est partie lors de l’entrée en vigueur de la Convention, cette
-période globale est divisée en trois périodes de destruction distinctes, à
-savoir de la deuxième à la cinquième année, de la sixième à la huitième
-année et de la neuvième à la dixième année. Pour les Etats qui deviennent
-parties après l’entrée en vigueur de la Convention, les périodes de destruction sont ajustées, compte tenu de ce qui est prévu aux par. 28 et 29;
+période globale est divisée en trois périodes de destruction distinctes, à savoir de la deuxième à la cinquième année, de la sixième à la huitième année
+et de la neuvième à la dixième année. Pour les Etats qui deviennent parties
+après l’entrée en vigueur de la Convention, les périodes de destruction sont
+ajustées, compte tenu de ce qui est prévu aux par. 28 et 29;
 
 Convention sur les armes chimiques
 
@@ -4388,14 +4340,13 @@ pour les armes chimiques binaires;
 c)
 
 Les Etats parties conviennent des niveaux appropriés à atteindre en matière
-de capacité de production à la fin de la huitième année après l’entrée en
-vigueur de la Convention. La capacité de production excédant le niveau voulu est détruite progressivement par quantités égales au cours des deux premières périodes de destruction;
+de capacité de production à la fin de la huitième année après l’entrée en vigueur de la Convention. La capacité de production excédant le niveau voulu
+est détruite progressivement par quantités égales au cours des deux premières périodes de destruction;
 
 d)
 
 La nécessité de détruire une partie déterminée de la capacité entraîne celle de
-détruire toute autre installation de fabrication d’armes chimiques qui a
-approvisionné l’installation de fabrication de produits du tableau 1 ou qui a
+détruire toute autre installation de fabrication d’armes chimiques qui a approvisionné l’installation de fabrication de produits du tableau 1 ou qui a
 rempli des munitions ou des dispositifs de produits chimiques du tableau 1
 qui y ont été fabriqués;
 
@@ -4491,8 +4442,7 @@ d’armes chimiques;
 
 f)
 
-Scellés et matériel d’inspection auxquels la conversion risque de porter
-atteinte, le cas échéant;
+Scellés et matériel d’inspection auxquels la conversion risque de porter atteinte, le cas échéant;
 
 g)
 
@@ -4708,8 +4658,7 @@ ii) Si les activités prévues entraînent la fabrication, le traitement ou la c
 prévu de fabriquer, de traiter ou de consommer chaque année;
 iii) Bâtiments ou structures qu’il est envisagé d’utiliser et transformations
 qu’il est proposé d’y apporter, le cas échéant;
-iv) Bâtiments ou structures qui ont été détruits ou qu’il est proposé de
-détruire et plans de destruction;
+iv) Bâtiments ou structures qui ont été détruits ou qu’il est proposé de détruire et plans de destruction;
 v) Matériel qu’il est prévu d’utiliser dans l’installation;
 vi) Matériel qui a été enlevé et détruit, matériel dont l’enlèvement et la destruction sont proposés et plans de destruction;
 vii) Calendrier envisagé de la conversion de l’installation, le cas échéant;
@@ -4727,9 +4676,8 @@ n’existe dans l’installation une capacité de fabrication d’armes chimique
 attente.
 
 66. S’il s’agit d’une installation de fabrication d’armes chimiques qui n’est pas
-encore utilisée à des fins non interdites par la présente Convention à la date à
-laquelle celle-ci entre en vigueur à l’égard de l’Etat partie, la demande est présentée
-au Directeur général au plus tard 30 jours après que la décision de convertir
+encore utilisée à des fins non interdites par la présente Convention à la date à laquelle celle-ci entre en vigueur à l’égard de l’Etat partie, la demande est présentée au
+Directeur général au plus tard 30 jours après que la décision de convertir
 l’installation a été prise et en tout état de cause au plus tard quatre ans après l’entrée
 en vigueur de la Convention à l’égard de l’Etat partie. Elle contient:
 a)
@@ -4743,8 +4691,7 @@ i) Nature des activités qu’il est envisagé de mener dans l’installation;
 ii) Si les activités prévues entraînent la fabrication, le traitement ou la consommation de produits chimiques: nom de chacun des produits chimiques, diagramme des opérations de l’installation et quantités qu’il est
 prévu de fabriquer, de traiter ou de consommer chaque année;
 iii) Bâtiments ou structures qu’il est envisagé de conserver et transformations qu’il est proposé d’y apporter, le cas échéant;
-iv) Bâtiments ou structures qui ont été détruits ou qu’il est proposé de
-détruire et plans de destruction;
+iv) Bâtiments ou structures qui ont été détruits ou qu’il est proposé de détruire et plans de destruction;
 v) Matériel qu’il est proposé d’utiliser dans l’installation;
 vi) Matériel qu’il est proposé d’enlever et de détruire, et plans de destruction;
 vii) Calendrier envisagé de la conversion de l’installation;
@@ -4797,14 +4744,31 @@ compris d’un produit chimique organophosphoré hautement toxique, ou de
 toute autre activité nécessitant un matériel spécial pour la manipulation de
 produits chimiques hautement toxiques ou hautement corrosifs, à moins que
 le Conseil exécutif ne décide que cette fabrication ou cette activité ne constitue pas un risque pour l’objet et le but de la Convention, compte tenu des
-critères de toxicité et de corrosiveté et, le cas échéant, d’autres facteurs techniques qui doivent être examinés et approuvés par la Conférence, conformément au par. 21, al. i), de l’art. VIII.
+critères de toxicité et de corrosivité et, le cas échéant, d’autres facteurs techniques qui doivent être examinés et approuvés par la Conférence, conformément au par. 21, al. i), de l’art. VIII.
 
 72. La conversion de l’installation de fabrication d’armes chimiques est achevée au
 plus tard six ans après l’entrée en vigueur de la Convention.
+72bis. Si un Etat ratifie la présente Convention ou y adhère après la période de six
+ans prévue pour la conversion aux termes du par. 72, le Conseil, à sa deuxième
+session ordinaire suivante, fixe une date limite pour la soumission d’une demande de
+conversion d’une installation de fabrication d’armes chimiques à des fins non interdites par la présente Convention. La Convention, dans la décision de faire droit à une
+demande de cet ordre, conformément au par. 75, fixe un délai le plus court possible
+pour l’achèvement de la conversion. La conversion est achevée dès que possible, et
+en tout état de cause au plus tard six ans après l’entrée en vigueur de la Convention à
+l’égard de l’Etat partie. A l’exception des modifications apportées par le présent
+paragraphe, toutes les dispositions de la section D de la présente partie de l’Annexe
+sur la vérification s’appliquent.
 Décisions du Conseil exécutif et de la Conférence
 73. Au plus tard 90 jours après que le Directeur général a reçu la demande, le Secrétariat technique procède à une inspection initiale de l’installation. Cette inspection a
 pour but de vérifier l’exactitude des renseignements fournis dans la demande,
 d’obtenir des renseignements sur les caractéristiques techniques de l’installation que
+
+90
+
+Convention sur les armes chimiques
+
+0.515.08
+
 l’Etat partie propose de convertir et de déterminer les conditions dans lesquelles son
 utilisation peut être autorisée à des fins non interdites par la présente Convention. Le
 Directeur général présente sans retard au Conseil exécutif, à la Conférence et à tous
@@ -4816,13 +4780,6 @@ exclusivement à de telles fins.
 que celle-ci n’entre en vigueur à l’égard de l’Etat partie et si elle continue à être
 exploitée sans qu’aient été prises les mesures au sujet desquelles une assurance est
 requise conformément au par. 68, le Directeur général en informe immédiatement le
-
-90
-
-Convention sur les armes chimiques
-
-0.515.08
-
 Conseil exécutif, qui peut exiger que soient appliquées les mesures qu’il considère
 appropriées, notamment que l’installation soit fermée, que le matériel spécialisé soit
 enlevé et que les bâtiments ou les structures soient transformés. Le Conseil exécutif
@@ -4831,14 +4788,12 @@ attendant qu’elles aient été menées à bien. A l’expiration du délai, l�
 soumise sans retard à une inspection dans le but de déterminer si les mesures ont été
 appliquées. Si tel n’est pas le cas, l’Etat partie est tenu de cesser toute activité dans
 l’installation.
-75. Le plus tôt possible après réception du rapport du Directeur général, la Conférence, sur recommandation du Conseil exécutif, décide si elle fait droit à la
-demande, en tenant compte du rapport et de toute vue exprimée par les Etats parties,
-et détermine les conditions auxquelles son accord est subordonné. Si l’un quelconque des Etats parties oppose des objections à la demande et aux conditions
-auxquelles il y serait fait droit, les Etats parties intéressés engagent des consultations
-afin de trouver une solution que chacun puisse accepter. Ces consultations ne durent
-pas plus de 90 jours. Au terme de cette période, une décision quant au fond est prise
-dès que possible sur la demande, les conditions auxquelles il y serait fait droit et
-toute modification qu’il est proposé d’y apporter.
+75. Le plus tôt possible après réception du rapport du Directeur général, la Conférence, sur recommandation du Conseil exécutif, décide si elle fait droit à la demande, en tenant compte du rapport et de toute vue exprimée par les Etats parties, et
+détermine les conditions auxquelles son accord est subordonné. Si l’un quelconque
+des Etats parties oppose des objections à la demande et aux conditions auxquelles il
+y serait fait droit, les Etats parties intéressés engagent des consultations afin de trouver une solution que chacun puisse accepter. Ces consultations ne durent pas plus de
+90 jours. Au terme de cette période, une décision quant au fond est prise dès que
+possible sur la demande, les conditions auxquelles il y serait fait droit et toute modification qu’il est proposé d’y apporter.
 76. S’il est fait droit à la demande, l’accord d’installation est conclu au plus tard
 90 jours après que cette décision a été prise. L’accord énonce les conditions auxquelles la conversion et l’utilisation de l’installation sont autorisées, ainsi que les mesures de vérification. La conversion ne commence pas tant que l’accord d’installation
 n’a pas été conclu.
@@ -4854,6 +4809,12 @@ b)
 
 Les procédures de vérification des mesures à prendre pour chaque élément
 de l’inventaire déclaré.
+
+91
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 78. Les plans de conversion détaillés comportent les éléments suivants pour chaque
 installation de fabrication d’armes chimiques:
@@ -4877,12 +4838,6 @@ Inventaire détaillé du matériel, des bâtiments, des structures et d’autres
 e)
 
 Dispositions à prendre pour chaque élément de l’inventaire, s’il y a lieu;
-
-91
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 f)
 
@@ -4921,6 +4876,13 @@ conversion ne devrait pas retarder l’exécution des autres parties du plan de 
 de la vérification, ou si le plan de vérification approuvé ne peut être mis à exécution,
 la vérification de la conversion est assurée par une surveillance continue au moyen
 d’instruments installés sur place et par la présence physique d’inspecteurs.
+
+92
+
+Convention sur les armes chimiques
+
+0.515.08
+
 84. La conversion et la vérification se déroulent conformément au plan approuvé.
 La vérification n’entrave pas indûment le processus de conversion et s’effectue en
 présence d’inspecteurs venus assister à la conversion.
@@ -4933,12 +4895,6 @@ la présente section par le Conseil exécutif et par la Conférence. Les inspect
 aussi le droit, conformément aux dispositions de la section E de la deuxième partie
 de la présente Annexe, de recevoir des échantillons prélevés dans toute zone de
 l’installation et de les analyser pour vérifier l’absence de produits chimiques du
-92
-
-Convention sur les armes chimiques
-
-0.515.08
-
 tableau 1, de leurs sous-produits stables et de leurs produits de décomposition, ainsi
 que de produits chimiques du tableau 2, et de s’assurer que les activités de
 l’installation remplissent toute autre condition concernant les activités chimiques
@@ -4972,6 +4928,12 @@ b)
 Les types et les quantités de produits chimiques sont strictement limités à ce
 que peuvent justifier de telles fins;
 
+93
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 c)
 
 La quantité globale des produits chimiques utilisés à tout moment à de telles
@@ -4989,13 +4951,6 @@ de son territoire qu’à un autre Etat partie et seulement à des fins de reche
 fins médicales ou pharmaceutiques ou à des fins de protection, conformément au
 par. 2.
 4. Les produits chimiques transférés ne doivent pas être retransférés à un Etat tiers.
-
-93
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 5. Les deux Etats parties intéressés avisent le Secrétariat technique d’un tel transfert
 au moins 30 jours avant que celui-ci n’ait lieu.
 5bis. Pour les quantités égales ou inférieures à 5 milligrammes, le saxitoxine, produit
@@ -5027,8 +4982,15 @@ recherche, à des fins médicales ou pharmaceutiques ou à des fins de protectio
 fait dans une installation unique à petite échelle approuvée par lui, les seules exceptions étant celles qui sont énoncées aux par. 10, 11 et 12.
 9. La fabrication dans une installation unique à petite échelle est effectuée dans des
 réacteurs incorporés à une chaîne de production qui n’est pas configurée pour la
-fabrication en continu. Le volume d’un réacteur ne dépasse pas 100 litres et le
-volume total de tous les réacteurs dont la contenance est supérieure à cinq litres ne
+fabrication en continu. Le volume d’un réacteur ne dépasse pas 100 litres et le vo-
+
+94
+
+Convention sur les armes chimiques
+
+0.515.08
+
+lume total de tous les réacteurs dont la contenance est supérieure à cinq litres ne
 dépasse pas 500 litres.
 Autres installations
 10. La fabrication de produits chimiques du tableau 1 dans des quantités globales ne
@@ -5039,13 +5001,6 @@ approuvée par l’Etat partie.
 à 100 g par an peut être effectuée à des fins de recherche ou à des fins médicales ou
 pharmaceutiques en dehors d’une installation unique à petite échelle dans des quantités globales ne dépassant pas 10 kg par an et par installation. Ces installations
 doivent être approuvées par l’Etat partie.
-
-94
-
-Convention sur les armes chimiques
-
-0.515.08
-
 12. La synthèse de produits chimiques du tableau 1 à des fins de recherche ou à des
 fins médicales ou pharmaceutiques – mais non à des fins de protection – peut être
 effectuée dans des laboratoires, dans des quantités globales inférieures à 100 g par
@@ -5077,25 +5032,24 @@ Abstracts Service, s’il a été attribué;
 ii) Méthodes employées et quantité fabriquée;
 iii) Nom et quantité des précurseurs du tableau 1, 2 ou 3 qui ont été utilisés
 pour la fabrication du produit chimique du tableau 1;
-iv) Quantité consommée dans l’installation et but(s) de la consommation;
-v) Quantité reçue d’autres installations ou livrée à d’autres installations
-situées sur le territoire de l’Etat partie. La quantité, le destinataire et le
-but de chaque livraison devraient être indiqués;
-vi) Quantité maximale stockée à tout moment au cours de l’année;
-vii) Quantité stockée à la fin de l’année;
-
-c)
-
-Des renseignements sur toutes modifications apportées à l’installation durant
-l’année par rapport aux descriptions techniques détaillées de l’installation
-fournies précédemment, y compris les inventaires du matériel et les schémas
-détaillés.
 
 95
 
 0.515.08
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+iv) Quantité consommée dans l’installation et but(s) de la consommation;
+v) Quantité reçue d’autres installations ou livrée à d’autres installations situées sur le territoire de l’Etat partie. La quantité, le destinataire et le
+but de chaque livraison devraient être indiqués;
+vi) Quantité maximale stockée à tout moment au cours de l’année;
+vii) Quantité stockée à la fin de l’année;
+c)
+
+Des renseignements sur toutes modifications apportées à l’installation durant
+l’année par rapport aux descriptions techniques détaillées de l’installation
+fournies précédemment, y compris les inventaires du matériel et les schémas
+détaillés.
 
 16. Chaque Etat partie qui fabrique des produits chimiques du tableau 1 dans une
 installation unique à petite échelle fait une déclaration annuelle détaillée concernant
@@ -5143,20 +5097,21 @@ L’identification de l’installation;
 b)
 
 Les renseignements suivants pour chaque produit chimique du tableau 1:
-i) Nom chimique, formule développée et numéro de fichier du Chemical
+
+Convention sur les armes chimiques
+
+0.515.08
+
+i)
+
+Nom chimique, formule développée et numéro de fichier du Chemical
 Abstracts Service, s’il a été attribué;
 ii) Quantité fabriquée et, dans le cas d’une fabrication à des fins de protection, méthodes employées;
 iii) Nom et quantité des précurseurs du tableau 1, 2 ou 3 qui ont été utilisés
 pour la fabrication du produit chimique du tableau 1;
 iv) Quantité consommée dans l’installation et but de la consommation;
 v) Quantité transférée à d’autres installations situées sur le territoire de
-l’Etat partie. La quantité, le destinataire et le but de chaque transfert
-devraient être indiqués;
-
-Convention sur les armes chimiques
-
-0.515.08
-
+l’Etat partie. La quantité, le destinataire et le but de chaque transfert devraient être indiqués;
 vi) Quantité maximale stockée à tout moment au cours de l’année;
 vii) Quantité stockée à la fin de l’année;
 c)
@@ -5195,6 +5150,13 @@ place et une surveillance au moyen d’instruments installés sur place.
 23. Le nombre, l’ampleur, la durée, le calendrier et les modalités des inspections
 d’une installation donnée sont fondés sur le risque que constituent pour l’objet et le
 but de la présente Convention les produits chimiques pertinents, sur les caractéristiques de l’installation et sur la nature des activités qui y sont menées. La Conférence
+
+97
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 examinera et approuvera des principes directeurs appropriés, conformément au
 par. 21, al. i), de l’art. VIII.
 24. L’inspection initiale a pour but de vérifier les renseignements fournis sur
@@ -5204,12 +5166,6 @@ l’Etat partie conclut avec l’Organisation un accord d’installation s’ins
 accord type et établissant les procédures d’inspection détaillées concernant l’installation.
 26. Chaque Etat partie qui a l’intention de mettre en place une installation unique à
 petite échelle après l’entrée en vigueur de la Convention à son égard conclut avec
-97
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 l’Organisation un accord d’installation s’inspirant d’un accord type et établissant les
 procédures d’inspection détaillées concernant l’installation avant que celle-ci ne soit
 mise en service ou utilisée.
@@ -5220,8 +5176,7 @@ Autres installations visées aux par. 10 et 11
 par. 10 et 11 ont pour but de s’assurer que:
 a)
 
-L’installation n’est pas utilisée pour fabriquer des produits chimiques du
-tableau 1 autres que les produits déclarés;
+L’installation n’est pas utilisée pour fabriquer des produits chimiques du tableau 1 autres que les produits déclarés;
 
 b)
 
@@ -5249,6 +5204,12 @@ installation.
 après l’entrée en vigueur de la Convention conclut un accord d’installation avec
 l’Organisation avant que l’installation ne soit mise en service ou utilisée.
 
+98
+
+Convention sur les armes chimiques
+
+0.515.08
+
 Septième partie
 Activités non interdites par la Convention menées conformément
 à l’art. VI
@@ -5258,12 +5219,6 @@ A. Déclarations
 Déclarations de données nationales globales
 1. Les déclarations initiales et les déclarations annuelles que présente chaque Etat
 partie conformément aux par. 7 et 8 de l’art. VI contiennent les données nationales
-98
-
-Convention sur les armes chimiques
-
-0.515.08
-
 globales pour l’année civile écoulée sur les quantités fabriquées, traitées, consommées, importées et exportées de chaque produit chimique du tableau 2, ainsi qu’une
 spécification quantitative des importations et des exportations de chacun des pays
 intéressés.
@@ -5317,6 +5272,12 @@ plus tard cinq jours avant qu’elle ne commence.
 5. D’une manière générale, il n’est pas requis de déclarations au titre du par. 3 pour
 les mélanges qui ne contiennent qu’une faible concentration d’un produit du tableau
 2. De telles déclarations ne sont requises, conformément aux principes directeurs,
+99
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 que dans les cas où il est jugé que la facilité de récupération du produit du tableau 2
 à partir du mélange et la masse totale de ce produit constituent un risque pour l’objet
 et le but de la présente Convention. Les principes directeurs susmentionnés seront
@@ -5332,12 +5293,8 @@ gère;
 b)
 
 Emplacement précis du site d’usines, y compris son adresse;
-99
 
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Nombre d’usines à l’intérieur du site qui sont déclarées conformément à la
 huitième partie de la présente Annexe.
@@ -5364,8 +5321,7 @@ Type d’usine:
 i) Usine qui fabrique, traite ou consomme le ou les produits chimiques du
 tableau 2 qui ont été déclarés;
 ii) Usine spécialisée dans de telles activités ou usine polyvalente;
-iii) Usine qui effectue d’autres activités en ce qui concerne le ou les produits chimiques du tableau 2 qui ont été déclarés – préciser, entre
-autres, la nature de ces autres activités (p. ex., stockage);
+iii) Usine qui effectue d’autres activités en ce qui concerne le ou les produits chimiques du tableau 2 qui ont été déclarés – préciser, entre autres, la nature de ces autres activités (p. ex., stockage);
 
 e)
 
@@ -5390,6 +5346,12 @@ c)
 S’il s’agit de la déclaration annuelle d’activités passées: quantité totale fabriquée, traitée, consommée, importée et exportée par le site d’usines au cours
 de l’année civile écoulée;
 
+100
+
+Convention sur les armes chimiques
+
+0.515.08
+
 d)
 
 S’il s’agit de la déclaration annuelle d’activités prévues: quantité totale qu’il
@@ -5403,21 +5365,14 @@ Fins auxquelles le produit chimique a été ou sera fabriqué, traité ou consom
 i) Traitement et consommation sur place - spécifier les types de produits;
 ii) Vente ou transfert sur le territoire ou à destination de tout autre lieu placé sous la juridiction ou le contrôle de l’Etat partie - préciser s’il s’agit
 d’une autre industrie, d’un négociant ou d’un autre destinataire en indiquant, si possible, les types de produits finals;
-
-100
-
-Convention sur les armes chimiques
-
-0.515.08
-
 iii) Exportation directe - indiquer les Etats visés; ou
 iv) Autres fins - préciser lesquelles.
+
 Déclarations de fabrication passée de produits chimiques du tableau 2
 à des fins d’armes chimiques
 9. Au plus tard 30 jours après l’entrée en vigueur de la Convention à son égard,
 chaque Etat partie déclare tous les sites d’usines comprenant des usines qui ont
-fabriqué un produit chimique du tableau 2 à des fins d’armes chimiques à un
-moment quelconque depuis le 1er janvier 1946.
+fabriqué un produit chimique du tableau 2 à des fins d’armes chimiques à un moment quelconque depuis le 1er janvier 1946.
 10. Les déclarations de site d’usines présentées conformément au par. 9 contiennent
 les renseignements suivants:
 a)
@@ -5439,8 +5394,7 @@ d)
 
 Pour chaque produit chimique du tableau 2 fabriqué à des fins d’armes chimiques:
 i) Nom chimique, dénomination commune ou commerciale employée au
-site d’usines à des fins de fabrication d’armes chimiques, formule développée et numéro de fichier du Chemical Abstracts Service, s’il a été
-attribué;
+site d’usines à des fins de fabrication d’armes chimiques, formule développée et numéro de fichier du Chemical Abstracts Service, s’il a été attribué;
 ii) Dates de fabrication du produit chimique et quantité fabriquée;
 iii) Lieu où le produit chimique a été livré et produit final qui y a été fabriqué, s’il est connu.
 
@@ -5449,11 +5403,6 @@ Renseignements à transmettre aux Etats parties
 que les renseignements fournis conformément au par. 6, aux al. a), c), d) i) et d) iii)
 du par. 7, à l’al. a) du par. 8 et au par. 10 sont transmis par le Secrétariat technique
 aux Etats parties qui en font la demande.
-B. Vérification
-Dispositions générales
-12. La vérification prévue au par. 4 de l’art. VI est effectuée au moyen d’une inspection sur place des sites d’usines déclarés comprenant une ou plusieurs usines qui
-ont fabriqué, traité ou consommé, au cours de l’une quelconque des trois années
-civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront ou consommeront au cours de l’année civile suivante plus de:
 
 101
 
@@ -5461,10 +5410,14 @@ civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront o
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+B. Vérification
+Dispositions générales
+12. La vérification prévue au par. 4 de l’art. VI est effectuée au moyen d’une inspection sur place des sites d’usines déclarés comprenant une ou plusieurs usines qui
+ont fabriqué, traité ou consommé, au cours de l’une quelconque des trois années
+civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront ou consommeront au cours de l’année civile suivante plus de:
 a)
 
-10 kg d’un produit chimique suivi du signe «*» dans la partie A du
-tableau 2;
+10 kg d’un produit chimique suivi du signe «*» dans la partie A du tableau 2;
 
 b)
 
@@ -5507,18 +5460,18 @@ après l’entrée en vigueur de la présente Convention. Les sites d’usines d
 cette période font l’objet d’une inspection initiale au plus tard un an après que les
 activités de fabrication, de traitement ou de consommation ont été déclarées pour la
 première fois. Le Secrétariat technique choisit les sites d’usines qui sont soumis à
-une inspection initiale de telle manière qu’il ne soit pas possible de prévoir exactement quand l’inspection aura lieu.
-17. Au cours de l’inspection initiale, il est établi un projet d’accord d’installation
-applicable au site d’usines, à moins que l’Etat partie inspecté et le Secrétariat technique ne conviennent que cela n’est pas nécessaire.
-18. En ce qui concerne la fréquence et l’ampleur des inspections ultérieures, les
-inspecteurs évaluent au cours de l’inspection initiale le risque que constituent pour
-l’objet et le but de la Convention les produits chimiques considérés, les caractéristi102
+102
 
 Convention sur les armes chimiques
 
 0.515.08
 
-ques du site d’usines et la nature des activités qui y sont menées, en tenant compte
+une inspection initiale de telle manière qu’il ne soit pas possible de prévoir exactement quand l’inspection aura lieu.
+17. Au cours de l’inspection initiale, il est établi un projet d’accord d’installation
+applicable au site d’usines, à moins que l’Etat partie inspecté et le Secrétariat technique ne conviennent que cela n’est pas nécessaire.
+18. En ce qui concerne la fréquence et l’ampleur des inspections ultérieures, les
+inspecteurs évaluent au cours de l’inspection initiale le risque que constituent pour
+l’objet et le but de la Convention les produits chimiques considérés, les caractéristiques du site d’usines et la nature des activités qui y sont menées, en tenant compte
 notamment des critères suivants:
 a)
 
@@ -5562,6 +5515,12 @@ confidentialité, ainsi qu’aux par. 24 à 30 ci-après.
 24. Pour le site d’usines déclaré, un accord d’installation est conclu entre l’Etat
 partie inspecté et l’Organisation au plus tard 90 jours après l’achèvement de
 l’inspection initiale, à moins que l’Etat partie inspecté et le Secrétariat technique ne
+103
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 conviennent que cela n’est pas nécessaire. Il s’inspire d’un accord type et régit la
 conduite des inspections sur le site d’usines déclaré. L’accord spécifie la fréquence
 et l’ampleur des inspections et énonce des procédures d’inspection détaillées, conformément aux dispositions des par. 25 à 29.
@@ -5569,13 +5528,6 @@ et l’ampleur des inspections et énonce des procédures d’inspection détail
 tableau 2 que l’Etat partie a déclarée(s) à l’intérieur du site d’usines déclaré. Si
 l’équipe d’inspection demande qu’il lui soit donné accès à d’autres parties du site
 d’usines, l’accès à ces parties lui est accordé conformément à l’obligation de fournir
-
-103
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 des éclaircissements qui est faite au par. 51 de la deuxième partie de la présente
 Annexe, et en application de l’accord d’installation, ou, faute d’un tel accord,
 conformément aux dispositions relatives à l’accès réglementé énoncées à la section
@@ -5608,8 +5560,7 @@ L’aspect extérieur des réacteurs et du matériel auxiliaire;
 e)
 
 Les conduites allant des réacteurs à un point de stockage à long ou à court
-terme ou à un matériel de traitement ultérieur des produits chimiques du
-tableau 2 déclarés;
+terme ou à un matériel de traitement ultérieur des produits chimiques du tableau 2 déclarés;
 
 f)
 
@@ -5629,19 +5580,19 @@ l’Etat partie inspecté peuvent convenir de la prolonger.
 Notification des inspections
 30. Le Secrétariat technique notifie l’inspection à l’Etat partie au moins 48 heures
 avant l’arrivée de l’équipe d’inspection sur le site d’usines à inspecter.
-C. Transferts à des Etats qui ne sont pas parties à la présente Convention
-31. Les produits chimiques du tableau 2 ne sont transférés qu’à des Etats parties ou
-reçus que de tels Etats. Cette obligation prend effet trois ans après l’entrée en
-vigueur de la présente Convention.
-32. Pendant cette période transitoire de trois ans, chaque Etat partie exige un certificat d’utilisation finale, comme précisé ci-après, pour transférer des produits chimiques du tableau 2 à des Etats qui ne sont pas parties à la présente Convention.
-S’agissant de tels transferts, chaque Etat partie prend les mesures nécessaires pour
-s’assurer que les produits chimiques transférés ne seront utilisés qu’à des fins non
+
 104
 
 Convention sur les armes chimiques
 
 0.515.08
 
+C. Transferts à des Etats qui ne sont pas parties à la présente Convention
+31. Les produits chimiques du tableau 2 ne sont transférés qu’à des Etats parties ou
+reçus que de tels Etats. Cette obligation prend effet trois ans après l’entrée en vigueur de la présente Convention.
+32. Pendant cette période transitoire de trois ans, chaque Etat partie exige un certificat d’utilisation finale, comme précisé ci-après, pour transférer des produits chimiques du tableau 2 à des Etats qui ne sont pas parties à la présente Convention.
+S’agissant de tels transferts, chaque Etat partie prend les mesures nécessaires pour
+s’assurer que les produits chimiques transférés ne seront utilisés qu’à des fins non
 interdites par la Convention. L’Etat partie demande notamment à l’Etat destinataire
 de lui fournir un certificat indiquant, pour ce qui est des produits chimiques transférés:
 a)
@@ -5689,6 +5640,13 @@ A compter de l’année civile suivante, des déclarations annuelles, au plus ta
 Déclarations de sites d’usines qui fabriquent des produits chimiques du tableau 3
 3. Des déclarations initiales et des déclarations annuelles sont requises pour tous les
 sites d’usines comprenant une ou plusieurs usines qui ont fabriqué plus de 30 tonnes
+
+105
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 d’un produit chimique du tableau 3 au cours de l’année civile écoulée, ou qui, selon
 les prévisions, en fabriqueront plus de 30 tonnes au cours de l’année suivante.
 4. Chaque Etat partie présente:
@@ -5702,12 +5660,7 @@ b)
 A compter de l’année civile suivante, des déclarations annuelles d’activités
 passées, au plus tard 90 jours après la fin de l’année civile écoulée;
 
-105
-
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Les déclarations annuelles d’activités prévues, au plus tard 60 jours avant le
 début de l’année civile suivante. Toute activité supplémentaire de ce type qui
@@ -5715,10 +5668,10 @@ est prévue après la présentation de la déclaration annuelle est déclarée a
 plus tard cinq jours avant qu’elle ne commence.
 
 5. D’une manière générale, il n’est pas requis de déclarations au titre du par. 3 pour
-les mélanges qui ne contiennent qu’une faible concentration d’un produit du tableau 3. De telles déclarations ne sont requises, conformément aux principes
-directeurs, que dans les cas où il est jugé que la facilité de récupération du produit
-chimique du tableau 3 à partir du mélange et la masse totale de ce produit constituent un risque pour l’objet et le but de la présente Convention. Les principes directeurs susmentionnés seront examinés et approuvés par la Conférence, conformément
-au par. 21, al. i), de l’art. VIII.
+les mélanges qui ne contiennent qu’une faible concentration d’un produit du tableau 3. De telles déclarations ne sont requises, conformément aux principes directeurs, que dans les cas où il est jugé que la facilité de récupération du produit chimique du tableau 3 à partir du mélange et la masse totale de ce produit constituent un
+risque pour l’objet et le but de la présente Convention. Les principes directeurs
+susmentionnés seront examinés et approuvés par la Conférence, conformément au
+par. 21, al. i), de l’art. VIII.
 6. Les déclarations de site d’usines présentées conformément au par. 3 contiennent
 les renseignements suivants:
 a)
@@ -5763,13 +5716,6 @@ b)
 
 Quantité approximative de produit chimique fabriquée au cours de l’année
 civile écoulée ou, s’il s’agit de la déclaration d’activités prévues, pour
-l’année civile suivante, indiquée dans les fourchettes suivantes: de 30 à 200
-tonnes, de 200 à 1000 tonnes, de 1000 à 10 000 tonnes, de 10 000 à 100 000
-tonnes et en quantité supérieure à 100 000 tonnes;
-
-c)
-
-Fins auxquelles le produit chimique a été ou sera fabriqué.
 
 106
 
@@ -5777,12 +5723,18 @@ Convention sur les armes chimiques
 
 0.515.08
 
+l’année civile suivante, indiquée dans les fourchettes suivantes: de 30 à 200
+tonnes, de 200 à 1000 tonnes, de 1000 à 10 000 tonnes, de 10 000 à 100 000
+tonnes et en quantité supérieure à 100 000 tonnes;
+c)
+
+Fins auxquelles le produit chimique a été ou sera fabriqué.
+
 Déclarations de fabrication passée de produits chimiques du tableau 3
 à des fins d’armes chimiques
 9. Au plus tard 30 jours après l’entrée en vigueur de la Convention à son égard,
 chaque Etat partie déclare tous les sites d’usines comprenant des usines qui ont
-fabriqué un produit chimique du tableau 3 à des fins d’armes chimiques à un
-moment quelconque depuis le 1er janvier 1946.
+fabriqué un produit chimique du tableau 3 à des fins d’armes chimiques à un moment quelconque depuis le 1er janvier 1946.
 10. Les déclarations de site d’usines présentées conformément au par. 9 contiennent
 les renseignements suivants:
 a)
@@ -5803,8 +5755,7 @@ d)
 
 Pour chaque produit chimique du tableau 3 fabriqué à des fins d’armes chimiques:
 i) Nom chimique, dénomination commune ou commerciale employée au
-site d’usines à des fins de fabrication d’armes chimiques, formule développée et numéro de fichier du Chemical Abstracts Service, s’il a été
-attribué;
+site d’usines à des fins de fabrication d’armes chimiques, formule développée et numéro de fichier du Chemical Abstracts Service, s’il a été attribué;
 ii) Dates de fabrication du produit chimique et quantité fabriquée;
 iii) Emplacement où le produit chimique a été livré et produit final qui y a
 été fabriqué, s’il est connu.
@@ -5821,8 +5772,6 @@ sur place sur les sites d’usines déclarés qui ont fabriqué globalement, au 
 l’année civile écoulée, ou qui, selon les prévisions, fabriqueront globalement au
 cours de l’année civile suivante, plus de 200 tonnes de produits chimiques du tableau
 3 quels qu’ils soient, au-delà du seuil de déclaration de 30 tonnes.
-13. Le budget-programme de l’Organisation que la Conférence adopte conformément au par. 21, al. a), de l’art. VIII comprend, à titre d’élément distinct, un budgetprogramme pour les activités de vérification effectuées au titre de la présente section, qui tient compte des dispositions du par. 13 de la septième partie de la présente
-Annexe.
 
 107
 
@@ -5830,6 +5779,8 @@ Annexe.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+13. Le budget-programme de l’Organisation que la Conférence adopte conformément au par. 21, al. a), de l’art. VIII comprend, à titre d’élément distinct, un budgetprogramme pour les activités de vérification effectuées au titre de la présente section, qui tient compte des dispositions du par. 13 de la septième partie de la présente
+Annexe.
 14. Au titre de la présente section, le Secrétariat technique choisit de manière aléatoire les sites d’usines à inspecter en utilisant des mécanismes appropriés, notamment des programmes informatiques spécialement conçus à cet effet, et se fonde sur
 les facteurs de pondération suivants:
 a)
@@ -5846,8 +5797,7 @@ présente section. Toutefois, cette disposition ne limite pas le nombre des insp
 effectuées conformément à l’art. IX.
 16. Lorsqu’il choisit les sites d’usines à inspecter conformément à la présente section, le Secrétariat technique prend en considération la limite suivante pour établir le
 nombre combiné d’inspections que chaque Etat partie est tenu de recevoir par année
-civile conformément à la présente partie et à la neuvième partie de la présente
-Annexe. Ce nombre ne doit pas dépasser celui des chiffres ci-après qui est le moins
+civile conformément à la présente partie et à la neuvième partie de la présente Annexe. Ce nombre ne doit pas dépasser celui des chiffres ci-après qui est le moins
 élevé: trois plus 5 pour cent du nombre total des sites d’usines que l’Etat partie a
 déclarés conformément à la présente partie et à la neuvième partie de la présente
 Annexe, ou 20 inspections.
@@ -5868,16 +5818,15 @@ l’équipe demande, conformément au par. 51 de la deuxième partie de la prés
 Annexe, qu’il lui soit donné accès à d’autres parties du site d’usines afin de lever des
 ambiguïtés, l’étendue de l’accès à ces parties est déterminée d’un commun accord
 entre l’équipe et l’Etat partie inspecté.
-21. L’équipe d’inspection peut avoir accès aux relevés lorsqu’elle convient avec
-l’Etat partie inspecté que cet accès facilitera la réalisation des objectifs de
-l’inspection.
-
 108
 
 Convention sur les armes chimiques
 
 0.515.08
 
+21. L’équipe d’inspection peut avoir accès aux relevés lorsqu’elle convient avec
+l’Etat partie inspecté que cet accès facilitera la réalisation des objectifs de
+l’inspection.
 22. Des échantillons peuvent être prélevés et analysés sur place afin de vérifier
 l’absence de produits chimiques inscrits non déclarés. Si des ambiguïtés demeurent,
 les échantillons peuvent être analysés dans un laboratoire désigné hors site sous
@@ -5885,8 +5834,7 @@ réserve de l’accord de l’Etat partie inspecté.
 23. L’inspection des zones peut porter notamment sur:
 a)
 
-Les zones où les matières de base chimiques (les substances chimiques
-entrant dans une réaction) sont livrées ou stockées;
+Les zones où les matières de base chimiques (les substances chimiques entrant dans une réaction) sont livrées ou stockées;
 
 b)
 
@@ -5905,8 +5853,7 @@ L’aspect extérieur des réacteurs et du matériel auxiliaire;
 e)
 
 Les conduites allant des réacteurs à un point de stockage à long ou à court
-terme ou à un matériel de traitement ultérieur des produits chimiques du
-tableau 3 déclarés;
+terme ou à un matériel de traitement ultérieur des produits chimiques du tableau 3 déclarés;
 
 f)
 
@@ -5944,6 +5891,12 @@ c)
 
 Quels en sont le type et la quantité;
 
+109
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 d)
 
 Quelle(s) en est (sont) l’(les) utilisation(s) finale(s);
@@ -5951,12 +5904,6 @@ Quelle(s) en est (sont) l’(les) utilisation(s) finale(s);
 e)
 
 Quels sont le nom et l’adresse de l’(des) utilisateur(s) final(s).
-
-109
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 27. Cinq ans après l’entrée en vigueur de la présente Convention, la Conférence
 examine la question de savoir s’il faut adopter d’autres mesures touchant les transferts de produits chimiques du tableau 3 aux Etats qui ne sont pas parties à la Convention.
@@ -6010,14 +5957,14 @@ d)
 
 Nombre approximatif d’usines sur le site qui fabriquent des produits chimiques tels que spécifiés au par. 1.
 
-5. En ce qui concerne les sites d’usines énumérés conformément à l’al. a) du par. 1,
-la liste contient aussi des renseignements sur la quantité globale approximative de
 110
 
 Convention sur les armes chimiques
 
 0.515.08
 
+5. En ce qui concerne les sites d’usines énumérés conformément à l’al. a) du par. 1,
+la liste contient aussi des renseignements sur la quantité globale approximative de
 produits chimiques organiques définis non inscrits qui ont été fabriqués au cours de
 l’année civile écoulée. Cette quantité est indiquée dans les fourchettes suivantes:
 moins de 1000 tonnes, de 1000 à 10 000 tonnes, et plus de 10 000 tonnes.
@@ -6057,18 +6004,19 @@ a)
 
 Répartition géographique équitable des inspections;
 
+111
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 b)
 
 Renseignements dont le Secrétariat technique dispose sur les sites d’usines
 figurant sur la liste, notamment sur les caractéristiques du site et sur la nature
 des activités qui y sont menées;
 
-111
-
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Propositions faites par les Etats parties sur une base à convenir, conformément au par. 25.
 
@@ -6077,8 +6025,7 @@ présente section. Toutefois, cette disposition ne limite pas le nombre des insp
 effectuées conformément à l’art. IX.
 13. Lorsqu’il choisit les sites d’usines à inspecter conformément à la présente section, le Secrétariat technique prend en considération la limite suivante pour établir le
 nombre combiné d’inspections que chaque Etat partie est tenu de recevoir par année
-civile conformément à la présente partie et à la huitième partie de la présente
-Annexe. Ce nombre ne doit pas dépasser celui des chiffres ci-après qui est le moins
+civile conformément à la présente partie et à la huitième partie de la présente Annexe. Ce nombre ne doit pas dépasser celui des chiffres ci-après qui est le moins
 élevé: trois plus 5 pour cent du nombre total de sites d’usines que l’Etat partie a
 déclarés conformément à la présente partie et à la huitième partie de la présente
 Annexe, ou 20 inspections.
@@ -6106,15 +6053,14 @@ l’Etat partie inspecté qu’un tel accès facilitera la réalisation des obje
 l’inspection.
 19. Des échantillons peuvent être prélevés et analysés sur place afin de vérifier
 l’absence de produits chimiques inscrits non déclarés. Si des ambiguïtés demeurent,
-les échantillons peuvent être analysés dans un laboratoire désigné hors site, sous
-réserve de l’accord de l’Etat partie inspecté.
-
 112
 
 Convention sur les armes chimiques
 
 0.515.08
 
+les échantillons peuvent être analysés dans un laboratoire désigné hors site, sous
+réserve de l’accord de l’Etat partie inspecté.
 20. L’inspection ne dure pas plus de 24 heures; toutefois, l’équipe d’inspection et
 l’Etat partie inspecté peuvent convenir de la prolonger.
 Notification des inspections
@@ -6434,8 +6380,8 @@ demeure.
 36. Dans le cadre des activités de périmètre, l’équipe d’inspection a le droit:
 a)
 
-D’utiliser des instruments de surveillance conformément aux par.s 27 à 30
-de la deuxième partie de la présente Annexe;
+D’utiliser des instruments de surveillance conformément aux par. 27 à 30 de
+la deuxième partie de la présente Annexe;
 
 b)
 
@@ -6590,9 +6536,10 @@ dans la présente section.
 
 52. Les dispositions suivantes s’appliquent aux installations déclarées conformément au par. 1, al. d), de l’art. III. Si l’Etat partie inspecté n’a pas donné pleinement
 accès à des zones ou à des structures sans rapport avec les armes chimiques, suivant
-les procédures énoncées aux par.s 47 et 48 de la présente section, il fait tout ce qui
-lui est raisonnablement possible pour démontrer à l’équipe d’inspection que ces
-zones ou ces structures ne sont pas utilisées à des fins en rapport avec les préoccupations quant au non-respect éventuel de la Convention exprimées dans la demande
+les procédures énoncées aux par. 47 et 48 de la présente section, il fait tout ce qui lui
+est raisonnablement possible pour démontrer à l’équipe d’inspection que ces zones
+ou ces structures ne sont pas utilisées à des fins en rapport avec les préoccupations
+quant au non-respect éventuel de la Convention exprimées dans la demande
 d’inspection.
 Observateur
 53. En application des dispositions du par. 12 de l’art. IX relatives à la participation
@@ -6677,8 +6624,7 @@ présentée au Directeur général devrait contenir, dans toute la mesure possib
 renseignements suivants:
 a)
 
-Etat partie sur le territoire duquel des armes chimiques auraient été
-employées;
+Etat partie sur le territoire duquel des armes chimiques auraient été employées;
 
 b)
 
@@ -6881,8 +6827,7 @@ personnel engagé par le Secrétariat technique possèdent les plus hautes quali
 c)
 
 Elabore des accords et des règlements d’application des dispositions de la
-présente Convention et spécifie de façon aussi détaillée que possible les
-informations auxquelles un Etat partie doit lui donner accès.
+présente Convention et spécifie de façon aussi détaillée que possible les informations auxquelles un Etat partie doit lui donner accès.
 
 2. Le Directeur général est responsable au premier chef de la protection de
 l’information confidentielle. Il établit un régime rigoureux pour le traitement de
@@ -6937,8 +6882,7 @@ Le niveau de sensibilité des données ou des documents confidentiels doit
 convenablement traitée et protégée. Il est adopté à cet effet un système de
 classification qui, compte tenu des travaux pertinents entrepris pour préparer
 la présente Convention, établit des critères clairs assurant l’inclusion d’une
-information dans la catégorie de confidentialité appropriée et la détermination d’une durée justifiée du statut d’information confidentielle. Tout en
-offrant la souplesse d’utilisation nécessaire, le système de classification protège les droits des Etats parties qui fournissent des informations confidentielles. Ce système de classification est examiné et approuvé par la Conférence, conformément au par. 21, al. i), de l’art. VIII;
+information dans la catégorie de confidentialité appropriée et la détermination d’une durée justifiée du statut d’information confidentielle. Tout en offrant la souplesse d’utilisation nécessaire, le système de classification protège les droits des Etats parties qui fournissent des informations confidentielles. Ce système de classification est examiné et approuvé par la Conférence, conformément au par. 21, al. i), de l’art. VIII;
 
 e)
 
@@ -7025,9 +6969,7 @@ informations sensibles sans rapport avec les armes chimiques.
 15. Les équipes d’inspection observent strictement les dispositions des articles et
 des annexes pertinents régissant la conduite des inspections. Elles respectent pleinement les procédures visant à protéger les installations sensibles et à empêcher la
 divulgation de données confidentielles.
-16. Lors de l’élaboration des arrangements et des accords d’installation, il est
-dûment tenu compte de la nécessité de protéger l’information confidentielle. Les
-accords sur les procédures d’inspection d’installations particulières contiennent également des arrangements spécifiques et détaillés concernant la détermination des
+16. Lors de l’élaboration des arrangements et des accords d’installation, il est dûment tenu compte de la nécessité de protéger l’information confidentielle. Les accords sur les procédures d’inspection d’installations particulières contiennent également des arrangements spécifiques et détaillés concernant la détermination des
 zones de l’installation auxquelles les inspecteurs ont accès, la conservation d’informations confidentielles sur place, le champ de l’inspection dans les zones convenues, le prélèvement et l’analyse d’échantillons, l’accès aux relevés et l’utilisation
 d’instruments et de matériel de surveillance continue.
 17. Le rapport qui est établi après chaque inspection ne contient que les faits pertinents pour le respect de la présente Convention. Il est utilisé conformément aux
@@ -7071,7 +7013,7 @@ arrêtées par la Conférence à sa première session.
 
 Convention sur les armes chimiques
 
-Champ d’application de la convention le 7 juillet 2004
+Champ d’application le 5 janvier 20069
 Etats parties
 
 Ratification
@@ -7082,8 +7024,9 @@ Albanie
 Algérie
 Allemagne*
 Andorre
+Antigua-et-Barbuda
 Arabie Saoudite
-Argentine
+Argentine*
 Arménie
 Australie
 Autriche*
@@ -7094,6 +7037,7 @@ Bélarus
 Belgique*
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -7102,6 +7046,7 @@ Brunéi
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -7109,23 +7054,18 @@ Chili
 Chine*
 Chypre
 Colombie
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
-Cuba*
-Danemark
-Dominique
-El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
 
 13 septembre
 11 mai
 14 août
 12 août
 27 février
+29 août
 9 août
 2 octobre
 27 janvier
@@ -7138,6 +7078,7 @@ Erythrée
 27 janvier
 1er décembre
 14 mai
+18 août
 14 août
 25 février
 31 août
@@ -7146,6 +7087,7 @@ Erythrée
 10 août
 8 juillet
 4 septembre
+19 juillet
 16 septembre
 26 septembre
 10 octobre
@@ -7153,17 +7095,13 @@ Erythrée
 25 avril
 28 août
 5 avril
+12 octobre
 28 avril
 31 mai
 18 décembre
 23 mai
-29 avril
-13 juillet
-12 février
-30 octobre
-28 novembre
-6 septembre
-14 février
+
+9
 
 Entrée en vigueur
 
@@ -7172,6 +7110,7 @@ Entrée en vigueur
 1995
 1994
 2003 A
+2005 A
 1996
 1995
 1995
@@ -7184,6 +7123,7 @@ Entrée en vigueur
 1997
 2003 A
 1998
+2005
 1998
 1997
 1998 A
@@ -7192,6 +7132,7 @@ Entrée en vigueur
 1994
 1997
 1998
+2005
 1996
 1995
 2003
@@ -7199,23 +7140,18 @@ Entrée en vigueur
 1997
 1998
 2000
+2005
 1997
 1996
 1995
 1995
-1997
-1995
-2001
-1995
-2000
-1995
-2000 A
 
 29 avril
 29 avril
 29 avril
 29 avril
 29 mars
+28 septembre
 29 avril
 29 avril
 29 avril
@@ -7228,6 +7164,7 @@ Entrée en vigueur
 29 avril
 31 décembre
 13 juin
+17 septembre
 13 septembre
 29 avril
 30 septembre
@@ -7236,6 +7173,7 @@ Entrée en vigueur
 29 avril
 7 août
 4 octobre
+18 août
 29 avril
 29 avril
 9 novembre
@@ -7243,23 +7181,18 @@ Entrée en vigueur
 29 avril
 27 septembre
 5 mai
+11 novembre
 29 avril
 29 avril
 29 avril
 29 avril
-29 mai
-29 avril
-14 mars
-29 avril
-28 décembre
-29 avril
-15 mars
 
 1997
 1997
 1997
 1997
 2003
+2005
 1997
 1997
 1997
@@ -7272,6 +7205,7 @@ Entrée en vigueur
 1997
 2003
 1998
+2005
 1998
 1997
 1998
@@ -7280,6 +7214,7 @@ Entrée en vigueur
 1997
 1997
 1998
+2005
 1997
 1997
 2003
@@ -7287,17 +7222,15 @@ Entrée en vigueur
 1997
 1998
 2000
+2005
 1997
 1997
 1997
 1997
-1997
-1997
-2001
-1997
-2000
-1997
-2000
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 133
 
 0.515.08
@@ -7309,6 +7242,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Cuba*
+Danemark
+Dominique
+El Salvador
+Emirats arabes unis
+Equateur
+Erythrée
 Espagne*
 Estonie
 Etats-Unis*
@@ -7321,10 +7261,12 @@ Gambie
 Géorgie
 Ghana
 Grèce*
+Grenade
 Guatemala
 Guinée
 Guinée équatoriale
 Guyana
+Honduras
 Hongrie
 Iles Marshall
 Inde
@@ -7345,16 +7287,14 @@ Laos
 Lesotho
 Lettonie
 Libye
-Liechtenstein
-Lituanie
-Luxembourg*
-Macédoine
-Malaisie
-Malawi
-Maldives
-Mali
-Malte
 
+29 avril
+13 juillet
+12 février
+30 octobre
+28 novembre
+6 septembre
+14 février
 3 août
 26 mai
 25 avril
@@ -7367,10 +7307,12 @@ Malte
 27 novembre
 9 juillet
 22 décembre
+3 juin
 12 février
 9 juin
 25 avril
 12 septembre
+29 août
 31 octobre
 19 mai
 3 septembre
@@ -7391,20 +7333,18 @@ Malte
 7 décembre
 23 juillet
 6 janvier
-24 novembre
-15 avril
-15 avril
-20 juin
-20 avril
-11 juin
-31 mai
-28 avril
-28 avril
 
 134
 
 Entrée en vigueur
 
+1997
+1995
+2001
+1995
+2000
+1995
+2000 A
 1994
 1999
 1997
@@ -7417,10 +7357,12 @@ Entrée en vigueur
 1995
 1997
 1994
+2005
 2003
 1997
 1997
 1997
+2005
 1996
 2004
 1996
@@ -7441,16 +7383,14 @@ Entrée en vigueur
 1994
 1996
 2004 A
-1999
-1998
-1997
-1997 A
-2000
-1998
-1994
-1997
-1997
 
+29 mai
+29 avril
+14 mars
+29 avril
+28 décembre
+29 avril
+15 mars
 29 avril
 25 juin
 29 avril
@@ -7463,10 +7403,12 @@ Entrée en vigueur
 29 avril
 8 août
 29 avril
+3 juillet
 14 mars
 9 juillet
 29 avril
 12 octobre
+28 septembre
 29 avril
 18 juin
 29 avril
@@ -7487,17 +7429,15 @@ Entrée en vigueur
 29 avril
 29 avril
 5 février
-24 décembre
-15 mai
-29 avril
-20 juillet
-20 mai
-11 juillet
-29 avril
-29 avril
-29 avril
 
 1997
+1997
+2001
+1997
+2000
+1997
+2000
+1997
 1999
 1997
 1997
@@ -7509,10 +7449,12 @@ Entrée en vigueur
 1997
 1997
 1997
+2005
 2003
 1997
 1997
 1997
+2005
 1997
 2004
 1997
@@ -7533,15 +7475,6 @@ Entrée en vigueur
 1997
 1997
 2004
-1999
-1998
-1997
-1997
-2000
-1998
-1997
-1997
-1997
 
 0.515.08
 
@@ -7552,8 +7485,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Liechtenstein
+Lituanie
+Luxembourg*
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
 Maroc
 Maurice
 Mauritanie
@@ -7569,6 +7510,7 @@ Népal
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Iles Cook
@@ -7588,17 +7530,17 @@ Philippines
 Pologne
 Portugal*
 Qatar
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Siège*
-Saint-Vincent-etles Grenadines
 
+24 novembre
+15 avril
+15 avril
+20 juin
+20 octobre
+20 avril
+11 juin
+31 mai
+28 avril
+28 avril
 28 décembre
 9 février
 9 février
@@ -7614,6 +7556,7 @@ Saint-Vincent-etles Grenadines
 5 novembre
 9 avril
 20 mai
+21 avril
 7 avril
 15 juillet
 15 juillet
@@ -7633,16 +7576,19 @@ Saint-Vincent-etles Grenadines
 23 août
 10 septembre
 3 septembre
-6 mars
-15 février
-13 mai
-5 novembre
-31 mars
-9 avril
-21 mai
-10 décembre
-12 mai
 
+Entrée en vigueur
+
+1999
+1998
+1997
+1997 A
+2004
+2000
+1998
+1994
+1997
+1997
 1995
 1993
 1998
@@ -7658,6 +7604,7 @@ Saint-Vincent-etles Grenadines
 1999
 1997
 1999
+2005 A
 1994
 1996
 1994
@@ -7677,16 +7624,17 @@ Saint-Vincent-etles Grenadines
 1995
 1996
 1997
-1996
-1995
-1996
-1997
-2004
-1997
-2004
-1999
-1999
 
+24 décembre
+15 mai
+29 avril
+20 juillet
+19 novembre
+20 mai
+11 juillet
+29 avril
+29 avril
+29 avril
 29 avril
 29 avril
 11 mars
@@ -7702,6 +7650,7 @@ Saint-Vincent-etles Grenadines
 5 décembre
 29 avril
 19 juin
+21 mai
 29 avril
 29 avril
 29 avril
@@ -7721,16 +7670,17 @@ Saint-Vincent-etles Grenadines
 29 avril
 29 avril
 3 octobre
-29 avril
-29 avril
-29 avril
-5 décembre
-30 avril
-29 avril
-20 juin
-9 janvier
-11 juin
 
+1999
+1998
+1997
+1997
+2004
+2000
+1998
+1997
+1997
+1997
 1997
 1997
 1998
@@ -7746,6 +7696,7 @@ Saint-Vincent-etles Grenadines
 1999
 1997
 1999
+2005
 1997
 1997
 1997
@@ -7765,23 +7716,6 @@ Saint-Vincent-etles Grenadines
 1997
 1997
 1997
-1997
-1997
-1997
-1997
-2004
-1997
-2004
-2000
-1999
-
-18 septembre
-
-2002
-
-18 octobre
-
-2002
 135
 
 0.515.08
@@ -7793,17 +7727,244 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Géorgie du Sud et Iles
+Sandwich du Sud
+Guernesey
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+Montserrat
+Sainte-Hélène et
+dépendances (Ascension
+et Tristan da Cunha)
+Territoire antarctique
+britannique
+Territoire britannique de
+l’Océan Indien
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-etles Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie et Monténégro
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
 Soudan*
 Sri Lanka
 Suède
+
+6 mars
+15 février
+13 mai
+26 octobre
+26 octobre
+26 octobre
+
+1996
+1995
+1996
+2005
+2005
+2005
+
+29 avril
+29 avril
+29 avril
+26 octobre
+26 octobre
+26 octobre
+
+1997
+1997
+1997
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
+2005
+2005
+2005
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+
+2005
+
+26 octobre
+5 novembre
+31 mars
+9 avril
+21 mai
+10 décembre
+12 mai
+
+2005
+1997
+2004
+1997
+2004
+1999
+1999
+
+26 octobre
+5 décembre
+30 avril
+29 avril
+20 juin
+9 janvier
+11 juin
+
+2005
+1997
+2004
+1997
+2004
+2000
+1999
+
+18 septembre
+23 septembre
+27 septembre
+9 septembre
+20 juillet
+20 avril
+7 avril
+30 septembre
+21 mai
+27 octobre
+11 juin
+24 mai
+19 août
+17 juin
+
+2002
+2004
+2002
+2003
+1998
+2000 A
+1993
+2004
+1997
+1995
+1997
+1999 A
+1994
+1993
+
+18 octobre
+23 octobre
+27 octobre
+9 octobre
+19 août
+20 mai
+29 avril
+30 octobre
+20 juin
+29 avril
+11 juillet
+23 juin
+29 avril
+29 avril
+
+2002
+2004
+2002
+2003
+1998
+2000
+1997
+2004
+1997
+1997
+1997
+1999
+1997
+1997
+
+136
+
+Entrée en vigueur
+
+0.515.08
+
+Convention sur les armes chimiques
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Suisse
 Suriname
 Swaziland
@@ -7813,6 +7974,7 @@ Tchad
 Thaïlande
 Timor-Leste
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
@@ -7820,22 +7982,12 @@ Turquie
 Tuvalu
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Yémen
 Zambie
 Zimbabwe
 
-27 septembre
-9 septembre
-20 juillet
-20 avril
-7 avril
-21 mai
-27 octobre
-11 juin
-24 mai
-19 août
-17 juin
 10 mars
 28 avril
 20 novembre
@@ -7845,6 +7997,7 @@ Zimbabwe
 10 décembre
 7 mai
 23 avril
+29 mai
 24 juin
 15 avril
 29 septembre
@@ -7852,6 +8005,7 @@ Zimbabwe
 19 janvier
 16 octobre
 6 octobre
+16 septembre
 3 décembre
 2 octobre
 9 février
@@ -7859,23 +8013,8 @@ Zimbabwe
 
 *
 
-136
-
-Réserves et déclarations, voir ci-après.
-
 Entrée en vigueur
 
-2002
-2003
-1998
-2000 A
-1993
-1997
-1995
-1997
-1999 A
-1994
-1993
 1995
 1997
 1996
@@ -7885,6 +8024,7 @@ Entrée en vigueur
 2002
 2003 A
 1997
+2003 A
 1997 A
 1997
 1994
@@ -7892,22 +8032,12 @@ Entrée en vigueur
 2004 A
 1998
 1994
+2005 A
 1997
 2000
 2001
 1997
 
-27 octobre
-9 octobre
-19 août
-20 mai
-29 avril
-20 juin
-29 avril
-11 juillet
-23 juin
-29 avril
-29 avril
 29 avril
 29 avril
 29 avril
@@ -7917,6 +8047,7 @@ Entrée en vigueur
 9 janvier
 6 juin
 29 avril
+28 juin
 24 juillet
 29 avril
 29 avril
@@ -7924,22 +8055,12 @@ Entrée en vigueur
 18 février
 15 novembre
 29 avril
+16 octobre
 2 janvier
 1er novembre
 11 mars
 29 avril
 
-2002
-2003
-1998
-2000
-1997
-1997
-1997
-1997
-1999
-1997
-1997
 1997
 1997
 1997
@@ -7949,6 +8070,7 @@ Entrée en vigueur
 2003
 2003
 1997
+2003
 1997
 1997
 1997
@@ -7956,224 +8078,22 @@ Entrée en vigueur
 2004
 1998
 1997
+2005
 1998
 2000
 2001
 1997
 
-Convention sur les armes chimiques
-
-0.515.08
-
 Réserves et déclarations
-Allemagne
-En tant qu’Etat membre des Communautés européennes, l’Allemagne déclare que
-les dispositions de la présente Convention seront exécutées, en ce qui la concerne,
-selon ses obligations découlant des règles des Traités instituant les Communautés
-européennes dans la mesure où de telles règles sont d’application.
-Autriche
-Même déclaration que l’Allemagne.
-Belgique
-Même déclaration que l’Allemagne.
-Chine
-1. La Chine préconise depuis toujours l’interdiction complète et la destruction totale
-des armes chimiques. La Convention ayant posé les fondements juridiques internationaux pour la réalisation de cet objectif, la Chine soutient les buts, objectifs et
-principes énoncés dans la Convention.
-2. La Chine demande aux pays dotés des plus gros arsenaux d’armes chimiques de
-ratifier la Convention sans délai en vue de la réalisation rapide de ses buts et objectifs.
-3. Les buts, objectifs et principes de la Convention doivent être scrupuleusement
-respectés. Les dispositions relatives à l’inspection par défi ne doivent pas être invoquées de façon abusive et ne doivent pas porter atteinte aux intérêts de sécurité
-nationale des Etats parties sans rapport avec les armes chimiques. La Chine s’oppose
-vigoureusement à tout acte qui, par l’abus des dispositions relatives à la vérification,
-compromettrait sa souveraineté et sa sécurité.
-4. Tout Etat qui a abandonné des armes chimiques sur le territoire d’un autre Etat
-devrait appliquer effectivement les dispositions pertinentes de la Convention, s’acquitter de ses obligations de détruire ses armes chimiques et veiller à ce que toutes
-les armes chimiques qu’il a abandonnées sur le territoire d’un autre Etat soient complètement détruites le plus tôt possible.
-5. La Convention devrait jouer un rôle utile dans la promotion du commerce international, des échanges scientifiques et technologiques et de la coopération à des fins
-pacifiques dans le domaine de l’industrie chimique. Elle devrait devenir le fondement juridique effectif de la réglementation du commerce, de la coopération et des
-échanges entre les Etats parties dans le domaine de l’industrie chimique.
-Cuba
-Le Gouvernement de la République de Cuba déclare, conformément à l’al. 1) a) iii)
-de l’art. III de la Convention, qu’il existe une enclave coloniale sur son territoire – la
-base navale de Guantánamo – portion du territoire national cubain sur laquelle l’Etat
-cubain ne peut exercer sa juridiction, étant donné que les Etats-Unis d’Amérique
-l’occupent illégalement en vertu d’un traité fallacieux et frauduleux.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
 137
 
 0.515.08
 
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-En conséquence, le Gouvernement de la République de Cuba décline toute responsabilité au sujet de ce territoire en ce qui concerne l’application de la Convention,
-dans la mesure où il ignore si les Etats-Unis ont installé, détiennent, stockent ou ont
-l’intention de détenir des armes chimiques sur le territoire cubain illégalement
-occupé.
-Par ailleurs, le Gouvernement de la République de Cuba estime avoir le droit
-d’exiger que toute équipe d’inspection chargée par l’organisation pour l’interdiction
-des armes chimiques de procéder sur le périmètre de la base navale de Guantánamo
-aux opérations de vérification prévues par la Convention, pénètre en territoire national cubain par un point d’entrée choisi par lui.
-Le Gouvernement de la République de Cuba considère qu’en vertu des dispositions
-énoncées à l’art. XI de la Convention, l’application unilatérale, par un Etat partie à la
-Convention à l’encontre d’un autre Etat partie, de toute restriction qui imposerait des
-limites ou ferait obstacle au commerce ou au développement et à la promotion des
-connaissances scientifiques et techniques dans le domaine de la chimie à des fins
-industrielles, agricoles, de recherche, médicales, pharmaceutiques ou d’autres fins
-pacifiques, serait incompatible avec l’objet et les buts de la Convention.
-Le Gouvernement de la République de Cuba désigne le Ministère de la science, de la
-technique et de l’environnement comme autorité nationale de la République de Cuba
-pour l’application de la Convention sur l’interdiction de la mise au point, de la
-fabrication, du stockage et de l’emploi des armes chimiques et sur leur destruction,
-qui sera l’organisme de l’administration centrale de l’Etat chargé d’organiser, de
-diriger, de contrôler et de superviser les activités visant à préparer la République de
-Cuba à honorer les engagements contractés en tant qu’Etat partie à la Convention.
-Espagne
-Même déclaration que l’Allemagne.
-Etats-Unis
-La ratification de la Convention et de ses annexes est sous condition qu’en ce qui
-concerne l’Annexe sur l’application de la Convention et la vérification, aucun échantillon prélevé aux Etats-Unis dans le cadre de la Convention ne soit transféré à des
-fins d’analyse dans un laboratoire situé hors du territoire des Etats-Unis.
-Grèce
-Même déclaration que l’Allemagne.
-Iran
-La République islamique d’Iran, se fondant sur les principes et doctrines de l’islam,
-considère les armes chimiques comme inhumaines et a toujours été à l’avant-garde
-des efforts déployés par la communauté internationale pour éliminer ce type d’armes
-et en prévenir l’utilisation.
-1. L’Assemblée islamique consultative (Parlement) a approuvé le projet de loi présenté par le Gouvernement relatif à l’adhésion de la République islamique d’Iran à
-ladite convention, le 27 juillet 1997, et le Conseil de tutelle a jugé la législation
 138
-
-Convention sur les armes chimiques
-
-0.515.08
-
-compatible avec la Constitution et les principes de l’islam le 30 juillet, conformément aux formalités constitutionnelles requises. L’Assemblée islamique consultative
-a décidé ce qui suit:
-Le Gouvernement est habilité par la présente, à adhérer, à une date appropriée, à
-ladite convention – et dont le texte est annexé au présent texte législatif, et à déposer
-les instruments pertinents.
-Le Ministère des affaires étrangères doit viser, dans toutes les négociations et dans le
-cadre de l’organisation de la convention, la mise en oeuvre complète et non sélective
-de la convention, notamment dans les domaines relatifs aux inspections et au transfert de technologie et de produits chimiques à des fins pacifiques. Si les critères
-susmentionnés ne sont pas respectés, sur recommandation du Cabinet et approbation
-du Conseil national suprême de sécurité, des mesures seront prises en vue d’un retrait de la convention.
-2. La République islamique d’Iran attache la plus haute importance à l’application
-intégrale, inconditionnelle et non sélective de toutes les dispositions de la convention. Elle se réserve le droit de se retirer de la convention dans les circonstances suivantes:
-–
-
-non-respect du principe de l’égalité de traitement de tous les Etats parties en
-ce qui concerne l’application de toutes les dispositions pertinentes de la
-convention;
-
-–
-
-divulgation d’informations confidentielles la concernant, en contravention
-des dispositions de la convention;
-
-–
-
-imposition de restrictions incompatibles avec les obligations découlant de la
-convention.
-
-3. Comme il est stipulé à l’art. XI, les régimes sélectifs et non transparents entravant
-la liberté du commerce international en ce qui concerne les produits chimiques et
-technologies chimiques à des fins pacifiques devraient être éliminés. La République
-islamique d’Iran rejette tout mécanisme de contrôle des exportations chimiques non
-prévu par la convention.
-4. L’Organisation pour l’interdiction des armes chimiques est la seule instance
-internationale habilitée à déterminer le respect par les Etats parties des dispositions
-relatives aux armes chimiques. Toutes accusations portées par des Etats parties contre d’autres Etats parties, en l’absence d’une détermination de non-respect par
-l’Organisation, portera gravement atteinte à la convention et la réitération de telles
-allégations peut la vider de tout son sens.
-5. L’un des objectifs de la convention, tel que stipulé au préambule, est de «faciliter
-la liberté du commerce des produits chimiques, ainsi que la coopération entre pays et
-l’échange international d’informations scientifiques et techniques dans le domaine
-des activités chimiques à des fins non interdites par la convention, dans le but de
-renforcer le développement économique et technologique de tous les Etats parties».
-Cet objectif fondamental doit être respecté et approuvé par tous les Etats parties à la
-convention. Toute tentative visant à saper, soit en paroles soit par des actes, cet
-objectif primordial sera considérée par la République islamique d’Iran comme une
-grave violation des dispositions de la convention.
-139
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-6. Conformément aux dispositions de la convention concernant le traitement non
-discriminatoire des Etats parties:
-–
-
-du matériel d’inspection devrait être mise à la dispositions de tous les Etats
-parties, sur une base commerciale, sans conditions ni limitations;
-
-–
-
-l’Organisation pour l’interdiction des armes chimiques doit maintenir son
-caractère international en assurant une répartition géographique équitable et
-équilibrée du personnel de son secrétariat technique, en fournissant une
-assistance au Etats parties et en coopération avec eux et en assurant une représentation équitable des Etats parties dans les organes subsidiaires de
-l’Organisation.
-
-7. L’application de la convention devrait contribuer au renforcement de la paix et de
-la sécurité internationales sans diminuer ni affecter en aucune manière la sécurité
-nationale ou l’intégrité territoriale des Etats parties.
-Irlande
-Même déclaration que l’Allemagne.
-Italie
-Même déclaration que l’Allemagne.
-Luxembourg
-Même déclaration que l’Allemagne.
-Pakistan
-1. Le Pakistan préconise depuis toujours l’interdiction complète et la destruction
-totale de toutes les armes chimiques et des installations destinées à leur fabrication.
-La convention a jeté les fondements juridiques internationaux pour la réalisation de
-cet objectif. Par conséquent, le Pakistan soutient les buts et objectifs énoncés dans la
-convention.
-2. Les buts et objectifs de la convention doivent être respectés scrupuleusement par
-tous les Etats. Les stipulations relatives à l’inspection par défi ne doivent pas être
-invoquées de façon abusive, ni porter atteinte aux intérêts des pays contractants dans
-les domaines de l’économie et de la sécurité nationale qui n’ont pas rapport avec les
-armes chimiques. Autrement, l’appui général acquis à la convention s’en trouvera
-compromis.
-3. Les dispositions de vérification de la convention ne doivent pas être invoquées de
-façon abusive pour atteindre des objectifs sans rapport avec la convention. Le Pakistan ne permettra jamais que sa souveraineté et sa sécurité nationale soient menacées.
-4. La convention doit servir réellement à promouvoir le commerce, les échanges
-technico-scientifiques et la coopération dans le domaine de l’industrie chimique à
-des fins pacifiques. Il faut lever tout contrôle d’exportation incompatible avec cet
-objectif.
-
-140
-
-Convention sur les armes chimiques
-
-0.515.08
-
-Portugal
-Même déclaration que l’Allemagne.
-Saint-Siège
-(...) Le Saint-Siège, compte tenu de sa nature propre et de la situation particulière de
-l’Etat de la Cité du Vatican, tient à inciter de nouveau la communauté internationale
-à poursuivre la tâche qu’elle a entreprise en vue d’un désarmement général et complet, susceptible de promouvoir la paix et la coopération mondiales.
-La concertation et la négociation multilatérale jouent un rôle essentiel à cet égard.
-Par le biais des instruments du droit international, elles facilitent le règlement pacifique des différends et la compréhension mutuelle. Elles contribuent ainsi à
-l’affirmation concrète d’une culture de vie et de paix.
-Bien qu’il ne possède d’armes chimiques d’aucune sorte, le Saint-Siège ratifie
-solennellement la convention pour prêter son appui moral aux activités menées dans
-ce secteur important des relations internationales et dont le but est d’interdire les
-armes particulièrement cruelles et inhumaines visant à produire des effets traumatiques à long terme sur une population civile sans défense.
-Soudan
-Déclaration interprétative:
-Premièrement, l’application unilatérale par un Etat partie à la convention est contraire aux objectifs et aux buts de la convention.
-Deuxièmement, la convention doit être appliquée intégralement et sans discrimination, notamment en ce qui concerne les inspections et le transfert de technologie
-poursuivant des buts pacifiques.
-Troisièmement, il ne doit pas être imposé de restrictions incompatibles avec les
-obligations assumées en vertu de la convention.
-
-141
-
-0.515.08
-
-142
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
