@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Loi fédérale du 13 décembre 2002 sur l'élimination des inégalités frappant les personnes handicapées (Loi sur l'égalité pour les handicapés, LHand)"
 short: "LHand"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -46,14 +46,15 @@ Définitions
 1 Est considérée comme personne handicapée au sens de la présente loi toute per-
 
 sonne dont la déficience corporelle, mentale ou psychique présumée durable
-l’empêche d’accomplir les actes de la vie quotidienne, d’entretenir des contacts sociaux, de se mouvoir, de suivre une formation, de se perfectionner ou d’exercer une
-activité professionnelle, ou la gêne dans l’accomplissement de ces activités.
-
+l’empêche d’accomplir les actes de la vie quotidienne, d’entretenir des contacts
+sociaux, de se mouvoir, de suivre une formation, de se perfectionner ou d’exercer
+une activité professionnelle, ou la gêne dans l’accomplissement de ces activités.
 2 Il y a inégalité lorsque les personnes handicapées font l’objet, par rapport aux per-
 
 sonnes non handicapées, d’une différence de traitement en droit ou en fait qui les
-désavantage sans justification objective ou lorsqu’une différence de traitement nécessaire au rétablissement d’une égalité de fait entre les personnes handicapées et les
-personnes non handicapées fait défaut.
+désavantage sans justification objective ou lorsqu’une différence de traitement
+nécessaire au rétablissement d’une égalité de fait entre les personnes handicapées et
+les personnes non handicapées fait défaut.
 3 Il y a inégalité dans l’accès à une construction, à une installation, à un logement ou
 
 à un équipement ou véhicule des transports publics lorsque cet accès est impossible
@@ -73,7 +74,6 @@ Droits fondamentaux
 4 Il y a inégalité dans l’accès à une prestation lorsque cet accès est impossible ou
 
 difficile aux personnes handicapées.
-
 5 Il y a inégalité dans l’accès à la formation ou à la formation continue notamment
 
 lorsque:
@@ -190,9 +190,9 @@ Droits subjectifs en matière de constructions,
 d’équipements ou de véhicules
 
 1 Toute personne qui subit une inégalité au sens de l’art. 2, al. 3, peut en cas de
-
 construction ou de rénovation d’une construction ou d’une installation au sens de
 l’art. 3, let. a, c ou d:
+
 a.
 
 demander à l’autorité compétente, dans la procédure d’autorisation de construire, qu’on s’abstienne de l’inégalité;
@@ -227,11 +227,9 @@ Droits subjectifs en matière de prestations
 d’une autre entreprise concessionnaire ou d’une collectivité publique peut demander
 au tribunal ou à l’autorité administrative d’ordonner que le prestataire élimine
 l’inégalité ou qu’il s’en abstienne.
-
 2 Toute personne qui subit une inégalité au sens de l’art. 2, al. 5, du fait d’une col-
 
-lectivité publique peut demander au tribunal ou à l’autorité administrative
-d’ordonner que le prestataire élimine l’inégalité ou qu’il s’en abstienne.
+lectivité publique peut demander au tribunal ou à l’autorité administrative d’ordonner que le prestataire élimine l’inégalité ou qu’il s’en abstienne.
 3 Toute personne qui subit une discrimination au sens de l’art. 6 peut demander au
 
 tribunal le versement d’une indemnité.
@@ -242,7 +240,6 @@ Qualité pour agir et pour recourir des organisations
 1 Les organisations d’importance nationale d’aide aux personnes handicapées ont, si
 
 elles existent depuis dix ans au moins, qualité pour agir ou pour recourir en leur propre nom contre une inégalité qui affecte un nombre important de personnes handicapées.
-
 2 Le Conseil fédéral désigne les organisations qui disposent de ce droit.
 3 Ce droit comprend:
 
@@ -297,6 +294,7 @@ une concession en vertu:
 3. de l’art. 10 de la loi fédérale du 21 juin 1991 sur la radio et la télévision17.
 
 4 Si une décision au sens de l’al. 3, let. c et d, peut faire l’objet d’un recours par des
+
 organisations d’aide aux personnes handicapées, l’autorité la leur communique par
 notification écrite ou par publication dans la Feuille fédérale ou dans l’organe officiel du canton. L’organisation qui n’a pas recouru ne peut intervenir comme partie
 dans la suite de la procédure que si la décision est modifiée au détriment des personnes handicapées.
@@ -310,8 +308,10 @@ Gratuité de la procédure
 
 1 Les procédures prévues aux art. 7 et 8 sont gratuites.
 2 Des frais de procédure peuvent être mis à la charge de la partie qui agit de manière
+
 téméraire ou témoigne de légèreté.
 3 Pour la procédure devant le Tribunal fédéral, les frais judiciaires sont régis par la
+
 loi fédérale d’organisation judiciaire du 16 décembre 194318. L’émolument judiciaire est fixé entre 200 et 1000 francs, indépendamment de la valeur litigieuse.
 
 Section 3
@@ -365,12 +365,10 @@ l’autorité administrative n’ordonnent pas l’élimination de l’inégalit
 une construction, à une installation ou à un logement au sens de l’art. 3, let. a, c ou
 d, si la dépense qui en résulterait dépasse 5 % de la valeur d’assurance du bâtiment
 ou de la valeur à neuf de l’installation, ou 20 % des frais de rénovation.
-
 2 Lorsqu’ils procèdent à la pesée des intérêts prévue à l’art. 11, al. 1, le tribunal ou
 
 l’autorité administrative tiennent compte des délais d’adaptation fixés pour les
 transports publics (art. 22); ils respectent les modalités de l’octroi des aides financières (art. 23, al. 3) ainsi que les plans d’exploitation et d’investissement qui en résultent pour les entreprises de transport publics.
-
 3 S’ils n’ordonnent pas l’élimination de l’inégalité en application de l’art. 11, al. 1, le
 
 tribunal ou l’autorité administrative ordonnent aux CFF, à l’entreprise concessionnaire ou à la collectivité publique mise en cause de prévoir une solution de rechange
@@ -386,12 +384,12 @@ Mesures dans le domaine du personnel
 
 1 En sa qualité d’employeur, la Confédération utilise tous les moyens dont elle dis-
 
-pose pour assurer des chances égales aux personnes handicapées. Elle prend les mesures propres à mettre en œuvre la présente loi dans les rapports de travail à tous les
-échelons, en particulier lors de l’engagement de son personnel.
-
+pose pour assurer des chances égales aux personnes handicapées. Elle prend les
+mesures propres à mettre en œuvre la présente loi dans les rapports de travail à tous
+les échelons, en particulier lors de l’engagement de son personnel.
 2 L’al. 1 s’applique aux employeurs au sens de l’art. 3 de la loi fédérale du 24 mars
-2000 sur le personnel de la Confédération19.
 
+2000 sur le personnel de la Confédération19.
 Art. 14
 
 Mesures en faveur des personnes handicapées de la parole,
@@ -400,12 +398,10 @@ de l’ouïe ou de la vue
 1 Dans les rapports avec la population, les autorités prennent en considération les
 
 besoins particuliers des handicapés de la parole, de l’ouïe ou de la vue.
-
 2 Dans la mesure où les autorités offrent leurs prestations sur Internet, l’accès à ces
 
 prestations ne doit pas être rendu difficile aux handicapés de la vue. Le Conseil fédéral édicte les prescriptions techniques nécessaires. Il peut déclarer obligatoires des
 normes techniques établies par des organisations privées.
-
 3 En complément des prestations de l’assurance invalidité, la Confédération peut:
 
 a.
@@ -429,9 +425,9 @@ b.
 soutenir les organisations et les institutions à but non lucratif d’importance
 nationale qui s’occupent de problèmes de langage et de compréhension rencontrés par les handicapés de la parole, de l’ouïe ou de la vue.
 
-4 La Confédération peut soutenir les mesures prises pour rendre les émissions télévi-
+4 La Confédération peut soutenir les mesures prises pour rendre les émissions télé-
 
-sées accessibles aux handicapés de l’ouïe ou de la vue.
+visées accessibles aux handicapés de l’ouïe ou de la vue.
 Art. 15
 
 Prescriptions sur les normes techniques
@@ -456,11 +452,12 @@ des véhicules.
 
 personnes handicapées dans les constructions et installations que la Confédération
 fait édifier ou subventionne.
-
 3 Les prescriptions visées aux al. 1 et 2 sont adaptées régulièrement à l’état de la
+
 technique. Le Conseil fédéral peut déclarer obligatoires des normes techniques ou
 d’autres règles établies par des organisations privées.
 4 Le Conseil fédéral consulte les milieux concernés avant d’édicter les prescriptions
+
 visées aux al. 1 et 2.
 5 Des prescriptions différentes peuvent être édictées selon que des constructions, des
 
@@ -525,7 +522,6 @@ Information, conseil et évaluation
 
 biliser la population aux inégalités frappant les personnes handicapées et aux problèmes d’intégration qu’elles rencontrent et afin de présenter aux milieux concernés
 les différents moyens d’y remédier.
-
 2 Elle peut conseiller les particuliers et les autorités et leur adresser des recomman-
 
 dations.
@@ -541,7 +537,8 @@ Le Conseil fédéral institue un Bureau de l’égalité pour les personnes hand
 Celui-ci est chargé de promouvoir notamment:
 a.
 
-l’information sur les bases légales et les directives visant à prévenir, à réduire ou à éliminer les inégalités frappant les personnes handicapées;
+l’information sur les bases légales et les directives visant à prévenir, à
+réduire ou à éliminer les inégalités frappant les personnes handicapées;
 
 b.
 
@@ -565,12 +562,10 @@ Art. 20
 1 Les cantons veillent à ce que les enfants et les adolescents handicapés bénéficient
 
 d’un enseignement de base adapté à leurs besoins spécifiques.
-
 2 Ils encouragent l’intégration des enfants et adolescents handicapés dans l’école
 
 régulière par des formes de scolarisation adéquates pour autant que cela soit possible
 et serve le bien de l’enfant ou de l’adolescent handicapé.
-
 3 Ils veillent notamment à ce que les enfants et les adolescents qui ont des difficultés
 
 de perception ou d’articulation ainsi que leur proche entourage puissent apprendre
@@ -602,9 +597,10 @@ tard 20 ans après l’entrée en vigueur de la présente loi.
 
 adaptés aux besoins des personnes handicapées au plus tard dix ans après l’entrée en
 vigueur de la présente loi.
-3 Pendant les délais d’adaptation fixés aux al. 1 et 2, les entreprises de transports publics ont droit à ce que leurs plans d’exploitation et d’investissement fondés sur les
-modalités de l’octroi des aides financières (art. 23, al. 3) soient respectés.
+3 Pendant les délais d’adaptation fixés aux al. 1 et 2, les entreprises de transports
 
+publics ont droit à ce que leurs plans d’exploitation et d’investissement fondés sur
+les modalités de l’octroi des aides financières (art. 23, al. 3) soient respectés.
 Art. 23
 
 Aides financières
@@ -614,8 +610,9 @@ Aides financières
 respectives en matière de financement des transports publics, des aides financières
 pour les mesures prises en vertu de l’art. 22.
 2 La Confédération fixe un plafond de dépenses pour une période de 20 ans.
-3 Le Conseil fédéral fixe notamment les priorités, les conditions et les taux applicables aux aides fédérales.
+3 Le Conseil fédéral fixe notamment les priorités, les conditions et les taux applica-
 
+bles aux aides fédérales.
 Art. 24
 
 Référendum et entrée en vigueur
@@ -648,24 +645,18 @@ Art. 3, al. 2, let. d
 
 2. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct22
 Art. 33, al. 1, let. h et hbis
-1 Sont déduits du revenu:
-
-h.
-
-les frais provoqués par la maladie et les accidents du contribuable ou d’une
-personne à l’entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5 % des revenus imposables diminués des déductions prévues aux art. 26 à 33;
-
-hbis. les frais liés au handicap du contribuable ou d’une personne à l’entretien de
-laquelle il subvient lorsque le contribuable ou cette personne est handicapé
-au sens de la loi du 13 décembre 2002 sur l’égalité pour les handicapés23 et
-que le contribuable supporte lui-même les frais;
+...
 
 3. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes24
+directs des cantons et des communes23
 Art. 9, al. 2, let. h et hbis
-2 Les déductions générales sont:
+...
 
-h.
+4. Loi fédérale du 19 décembre 1958 sur la circulation routière24
+Art. 3, al. 4, 1re phrase
+...
+Art. 8, al. 2, 2e phrase
+...
 
 21
 22
@@ -674,41 +665,25 @@ h.
 
 10
 
-les frais provoqués par la maladie et les accidents du contribuable ou d’une
-personne à l’entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent une franchise déterminée
-par le droit cantonal;
-
 RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 642.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 151.3
 RS 642.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Egalité pour les handicapés - Loi
 
 151.3
 
-hbis. les frais liés au handicap du contribuable ou d’une personne à l’entretien de
-laquelle il subvient, lorsque le contribuable ou cette personne est handicapé
-au sens de la loi du 13 décembre 2002 sur l’égalité pour les handicapés25 et
-que le contribuable supporte lui-même les frais.
-
-4. Loi fédérale du 19 décembre 1958 sur la circulation routière26
-Art. 3, al. 4, 1re phrase
-...
-Art. 8, al. 2, 2e phrase
-...
-
-5. Loi fédérale du 30 avril 1997 sur les télécommunications27
+5. Loi fédérale du 30 avril 1997 sur les télécommunications25
 Art. 16, al. 1, let. e, et al. 1bis
-e. abrogée
+e.
+
+abrogée
+
 ...
 
 25
-26
-27
 
-RS 151.3
-RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 784.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 11

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -33,7 +33,6 @@ Zweck
 1 Das Gesetz hat zum Zweck, Benachteiligungen zu verhindern, zu verringern oder
 
 zu beseitigen, denen Menschen mit Behinderungen ausgesetzt sind.
-
 2 Es setzt Rahmenbedingungen, die es Menschen mit Behinderungen erleichtern, am
 
 gesellschaftlichen Leben teilzunehmen und insbesondere selbstständig soziale Kontakte zu pflegen, sich aus- und fortzubilden und eine Erwerbstätigkeit auszuüben.
@@ -52,7 +51,8 @@ tatsächlichen Gleichstellung Behinderter und nicht Behinderter notwendig ist.
 3 Eine Benachteiligung beim Zugang zu einer Baute, einer Anlage, einer Wohnung
 
 oder einer Einrichtung oder einem Fahrzeug des öffentlichen Verkehrs liegt vor,
-wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter erschwerenden Bedingungen möglich ist.
+wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter
+erschwerenden Bedingungen möglich ist.
 
 AS 2003 4487
 1
@@ -72,8 +72,8 @@ bei der Inanspruchnahme einer Dienstleistung liegt vor,
 wenn diese für Behinderte nicht oder nur unter erschwerenden Bedingungen möglich ist.
 
 5 Eine Benachteiligung bei der Inanspruchnahme von Aus- und Weiterbildung liegt
-
 insbesondere vor, wenn:
+
 a.
 
 die Verwendung behindertenspezifischer Hilfsmittel oder der Beizug
@@ -221,8 +221,8 @@ Rechtsansprüche bei Dienstleistungen
 
 im Sinne von Artikel 2 Absatz 4 benachteiligt wird, kann beim Gericht oder bei der
 Verwaltungsbehörde verlangen, dass der Anbieter der Dienstleistung die Benachteiligung beseitigt oder unterlässt.
-
 2 Wer durch das Gemeinwesen im Sinne von Artikel 2 Absatz 5 benachteiligt wird,
+
 kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass das Gemeinwesen die Benachteiligung beseitigt oder unterlässt.
 3 Wer im Sinne von Artikel 6 diskriminiert wird, kann bei einem Gericht eine Ent-
 
@@ -235,7 +235,6 @@ Beschwerde- und Klagelegitimation von Behindertenorganisationen
 
 zehn Jahren bestehen, können Rechtsansprüche auf Grund von Benachteiligungen,
 die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
-
 2 Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 3 Diesen Organisationen steht ein Beschwerderecht zu:
 
@@ -250,8 +249,7 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 
 a.
 
-bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von
-Artikel 6;
+bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von Artikel 6;
 
 b.
 
@@ -288,12 +286,12 @@ gegen Verfügungen der Bundesbehörden über die Erteilung von Konzessionen nach
 3. Artikel 10 des Bundesgesetzes vom 21. Juni 199117 über Radio und
 Fernsehen.
 
-4 Die Behörde eröffnet Verfügungen nach Absatz 3 Buchstaben c und d, die Gegens-
+4 Die Behörde eröffnet Verfügungen nach Absatz 3 Buchstaben c und d, die Gegen-
 
-tand einer Beschwerde von Behindertenorganisationen sein können, den Organisationen durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder
-im kantonalen Publikationsorgan. Eine Organisation, die kein Rechtsmittel ergreift,
-kann sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die Verfügung
-so geändert wird, dass Behinderte dadurch benachteiligt werden.
+stand einer Beschwerde von Behindertenorganisationen sein können, den Organisationen durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt
+oder im kantonalen Publikationsorgan. Eine Organisation, die kein Rechtsmittel
+ergreift, kann sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die
+Verfügung so geändert wird, dass Behinderte dadurch benachteiligt werden.
 5 Wird vor dem Erlass der Verfügung ein Einspracheverfahren durchgeführt, ist das
 
 Gesuch nach Absatz 4 mitzuteilen. Eine Organisation ist nur beschwerdebefugt,
@@ -306,7 +304,6 @@ Unentgeltlichkeit des Verfahrens
 2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, können Verfahrenskosten
 
 auferlegt werden.
-
 3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
 
 dem Bundesgesetz vom 16. Dezember 194318 über die Organisation der Bundesrechtspflege. Die Gerichtsgebühr beträgt 200–1000 Franken und wird nicht nach
@@ -359,14 +356,12 @@ Besondere Fälle
 Verwaltungsbehörde die Beseitigung der Benachteiligung beim Zugang zu Bauten,
 Anlagen und Wohnungen nach Artikel 3 Buchstaben a, c und d nicht an, wenn der
 Aufwand für die Anpassung 5 Prozent des Gebäudeversicherungswertes beziehungsweise des Neuwertes der Anlage oder 20 Prozent der Erneuerungskosten übersteigt.
-
 2 Das Gericht oder die Verwaltungsbehörde trägt bei der Interessenabwägung nach
 
 Artikel 11 Absatz 1 den Übergangsfristen für Anpassungen im öffentlichen Verkehr
 (Art. 22) Rechnung; dabei sind auch das Umsetzungskonzept des Bundes für die
 Ausrichtung der Finanzhilfen (Art. 23 Abs. 3) und die darauf gestützte Betriebs- und
 Investitionsplanung der Unternehmen des öffentlichen Verkehrs zu beachten.
-
 3 Das Gericht oder die Verwaltungsbehörde verpflichtet die SBB, das vom Bund
 
 konzessionierte Unternehmen oder das Gemeinwesen, eine angemessene Ersatzlösung anzubieten, wenn es nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.
@@ -381,11 +376,11 @@ Massnahmen im Personalbereich
 Behinderten anzubieten. Bei allen Arbeitsverhältnissen und auf allen Ebenen,
 namentlich jedoch bei den Anstellungen, trifft der Bund die zur Umsetzung des
 Gesetzes erforderlichen Massnahmen.
-
 2 Absatz 1
 
 gilt für Arbeitgeber nach Artikel 3 des Bundespersonalgesetzes vom
 24. März 200019.
+
 Art. 14
 
 Massnahmen für Sprach-, Hör- oder Sehbehinderte
@@ -393,7 +388,6 @@ Massnahmen für Sprach-, Hör- oder Sehbehinderte
 1 Im Verkehr mit der Bevölkerung nehmen die Behörden Rücksicht auf die besonde-
 
 ren Anliegen der Sprach-, Hör- oder Sehbehinderten.
-
 2 Soweit sie ihre Dienstleistungen auf Internet anbieten, müssen diese Sehbehinder-
 
 ten ohne erschwerende Bedingungen zugänglich sein. Der Bundesrat erlässt die
@@ -418,8 +412,9 @@ b.
 
 nicht gewinnorientierte Organisationen und Institutionen von gesamtschweizerischer Bedeutung unterstützen, die sich um sprach- und verständigungspolitische Anliegen Sprach-, Hör- oder Sehbehinderter bemühen.
 
-4 Der Bund kann Massnahmen fördern, die Fernsehsendungen Hör- und Sehbehinderten zugänglich machen.
+4 Der Bund kann Massnahmen fördern, die Fernsehsendungen Hör- und Sehbehin-
 
+derten zugänglich machen.
 Art. 15
 
 Vorschriften über technische Normen
@@ -442,16 +437,15 @@ der Fahrzeuge;
 2 Der Bundesrat erlässt für Bauten und Anlagen, die der Bund erstellt oder mitfinan-
 
 ziert, Vorschriften über Vorkehren zu Gunsten Behinderter.
-
 3 Die Vorschriften nach den Absätzen 1 und 2 werden periodisch dem Stand der
 
 Technik angepasst. Der Bundesrat kann technische Normen oder andere Festlegungen privater Organisationen für verbindlich erklären.
 4 Der Bundesrat hört die interessierten Kreise vor dem Erlass der Vorschriften nach
+
 den Absätzen 1 und 2 an.
+5 Für bestehende und für neue Bauten, Anlagen, Kommunikations- und Billettaus-
 
-5 Für bestehende und für neue Bauten, Anlagen, Kommunikations- und Billettausga-
-
-besysteme sowie Fahrzeuge können unterschiedliche Vorschriften erlassen werden.
+gabesysteme sowie Fahrzeuge können unterschiedliche Vorschriften erlassen werden.
 Art. 16
 
 Programme zur Integration Behinderter
@@ -459,7 +453,6 @@ Programme zur Integration Behinderter
 1 Der Bund kann Programme durchführen, die der besseren Integration Behinderter
 
 in die Gesellschaft dienen.
-
 2 Die Programme können insbesondere folgende Bereiche betreffen:
 
 a.
@@ -510,6 +503,7 @@ Information, Beratung und Überprüfung der Wirksamkeit
 Bund kann Informationskampagnen durchführen, um das Verständnis der
 Bevölkerung für die Probleme der Gleichstellung und für die Integration Behinderter
 zu erhöhen und um den betroffenen Kreisen die verschiedenen Handlungsmöglichkeiten aufzuzeigen.
+
 2 Er kann Private und Behörden beraten und ihnen Empfehlungen abgeben.
 3 Er untersucht regelmässig, wie sich seine Massnahmen auf die Integration auswir-
 
@@ -542,7 +536,6 @@ Art. 20
 1 Die Kantone sorgen dafür, dass behinderte Kinder und Jugendliche eine Grund-
 
 schulung erhalten, die ihren besonderen Bedürfnissen angepasst ist.
-
 2 Die Kantone fördern, soweit dies möglich ist und dem Wohl des behinderten
 
 Kindes oder Jugendlichen dient, mit entsprechenden Schulungsformen die Integration behinderter Kinder und Jugendlicher in die Regelschule.
@@ -574,9 +567,9 @@ müssen spätestens nach 20 Jahren nach dem Inkrafttreten dieses Gesetzes behind
 
 Inkrafttreten dieses Gesetzes behindertengerecht angeboten werden.
 3 Während der Anpassungsfristen nach Absatz 1 und 2 haben die Unternehmen des
+
 öffentlichen Verkehrs einen Anspruch darauf, dass ihre auf das Umsetzungskonzept
 des Bundes für die Ausrichtung der Finanzhilfen (Art. 23 Abs. 3) gestützte Betriebsund Investitionsplanung beachtet wird.
-
 Art. 23
 
 Finanzhilfen
@@ -585,7 +578,6 @@ Finanzhilfen
 
 rung des öffentlichen Verkehrs Finanzhilfen aus für die Massnahmen nach Artikel 22.
 2 Der Bund legt einen Zahlungsrahmen für eine Zeitspanne von 20 Jahren fest.
-
 3 Der Bundesrat legt insbesondere die Prioritäten, die Bedingungen und die anwend-
 
 baren Sätze für die Finanzhilfen fest.
@@ -623,23 +615,18 @@ Art. 3 Abs. 2 Bst. d
 2. Bundesgesetz vom 14. Dezember 199022 über die direkte
 Bundessteuer
 Art. 33 Abs. 1 Bst. h und hbis
-1 Von den Einkünften werden abgezogen:
+...
 
-h.
-
-die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und
-diese 5 Prozent der um die Aufwendungen (Art. 26–33) verminderten steuerbaren Einkünfte übersteigen;
-
-hbis. die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm
-unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 200223, soweit der Steuerpflichtige die
-Kosten selber trägt.
-
-3. Bundesgesetz vom 14. Dezember 199024 über die Harmonisierung
+3. Bundesgesetz vom 14. Dezember 199023 über die Harmonisierung
 der direkten Steuern der Kantone und Gemeinden
 Art. 9 Abs. 2 Bst. h und hbis
-2 Allgemeine Abzüge sind:
+...
 
-h.
+4. Strassenverkehrsgesetz vom 19. Dezember 195824
+Art. 3 Abs. 4, erster Satz
+...
+Art. 8 Abs. 2, zweiter Satz
+...
 
 21
 22
@@ -648,29 +635,16 @@ h.
 
 10
 
-die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt und
-diese einen vom kantonalen Recht bestimmten Selbstbehalt übersteigen;
-
 SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 642.11
-SR 151.3
-SR 642.14
+SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Behindertengleichstellungsgesetz
 
 151.3
 
-hbis. die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm
-unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgsetzes vom 13. Dezember 200225, soweit der Steuerpflichtige die
-Kosten selber trägt;
-
-4. Strassenverkehrsgesetz vom 19. Dezember 195826
-Art. 3 Abs. 4, erster Satz
-...
-Art. 8 Abs. 2, zweiter Satz
-...
-
-5. Fernmeldegesetz vom 30. April 199727
+5. Fernmeldegesetz vom 30. April 199725
 Art. 16 Abs. 1 Bst. e und Abs. 1bis
 e.
 
@@ -679,11 +653,7 @@ Aufgehoben
 ...
 
 25
-26
-27
 
-SR 151.3
-SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 784.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 11
