@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.121.10
 Verordnung
 über die Ein- und Ausfuhr von Gemüse,
 Obst und Gartenbauerzeugnissen
-
-916.121.10
-
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 23. November 2004)
+vom 7. Dezember 1998 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -45,8 +43,8 @@ Besondere Voraussetzung für die Zuteilung eines
 Zollkontingentsanteils
 
 Zollkontingentsanteile werden nur Personen zugeteilt, die in der betreffenden Branche gewerbsmässig Waren einführen. Ausgenommen sind Einfuhren im Rahmen des
-Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom 8.
-März 20025.
+Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom
+8. März 20025.
 
 AS 1998 3244
 1
@@ -379,23 +377,20 @@ Nummer 20 und 21
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 20 werden im Laufe des
 
 zweiten Semesters zugeteilt. Das Zollkontingent Nummer 21 wird zu gleichen Teilen auf die beiden Semester aufgeteilt.
-Art. 17
+Art. 1723
 
-Zuteilung der Zollkontingentsanteile an den Zollkontingenten
-Nummer 29 und 31
+Zuteilung der Zollkontingentsanteile am Zollkontingent Nummer 31
 
-1 Die Zollkontingentsanteile am Zollkontingent Nummer 29 werden vom Bundesamt
-
-in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
-Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres
-Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und
-können ein weiteres Mal zugeteilt werden.
-2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
+1 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
 
 nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
+2 Zollkontingentsanteile
+
+am Zollkontingent Nummer 31 werden nur jenen Gesuchstellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
 21
 22
+23
 
 6
 
@@ -403,26 +398,25 @@ Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
+Fassung gemäss Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
+Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
 
-3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuch-
-
-stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
-
 5. Abschnitt: Obstgehölze
-Art. 1823
-Art. 18a24
+Art. 1824
+Art. 18a25
 
 Einfuhren von Obstgehölzen im Rahmen des Zollkontingents
 Nummer 104
 
 1 Die Zollkontingentsanteile am Zollkontingent Nummer 104 nach Anhang 2 der
 
-Freihandelsverordnung vom 8. März 200225 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
-eine Frist, innerhalb derer die Zollkontingentsanteile ausgenützt werden müssen.26
+Freihandelsverordnung vom 8. März 200226 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
+eine Frist, innerhalb derer die Zollkontingentsanteile ausgenützt werden müssen.27
 2 Es werden Zollkontingentsanteile von höchstens 3000 Pflanzen zugeteilt.
 3 Zollkontingentsanteilsberechtigte können ein weiteres Gesuch stellen, sobald sie
 
@@ -430,7 +424,7 @@ die zugeteilte Menge eingeführt haben.
 4 Nicht ausgenützte Zollkontingentsanteile verfallen mit Ablauf der gewährten Frist.
 
 Die nicht ausgenützte Menge wird neu zugeteilt.
-5 ...27
+5 ...28
 
 3. Kapitel: Vollzugsbestimmungen
 1. Abschnitt: Aufgaben und Kompetenzen
@@ -440,14 +434,17 @@ Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
 Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
-nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.28 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
+nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.29 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
 Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
-23
+in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der
+Verordnungs-änderungen kann beim Bundesamt eingesehen oder bezogen werden.
+
 24
 25
 26
 27
 28
+29
 
 Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
@@ -463,18 +460,15 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
 7
 
 916.121.10
+Art. 20
 
 Landwirtschaft
-
-in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der
-Verordnungs-änderungen kann beim Bundesamt eingesehen oder bezogen werden.
-Art. 20
 
 Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.29
+formität mit den Normen der Europäischen Gemeinschaft.30
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -494,7 +488,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199830 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199831 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -504,16 +498,16 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
 
-Agrareinfuhrverordnung vom 7. Dezember 199831 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199832 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
 4 Das Bundesamt kann dafür Entschädigungen leisten.
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
-29
 30
 31
+32
 
 8
 
@@ -544,7 +538,7 @@ auf die zuviel eingeführte Ware den AKZA zu entrichten.
 
 Namen des GEB-Inhabers, der die Waren eingeführt hat, nicht angeben will oder
 kann, muss er sie nach Absatz 1 Buchstabe a selbst vom Markt fernhalten oder nach
-Buchstaben b den entsprechenden AKZA entrichten.32
+Buchstaben b den entsprechenden AKZA entrichten.33
 
 4. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -552,7 +546,7 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2533
+Art. 2534
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -563,8 +557,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-32
 33
+34
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4907).
@@ -577,7 +571,7 @@ Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 
 Landwirtschaft
 
-Anhang 134
+Anhang 135
 (Art. 1 und 2)
 Marktordnung
 Tarifnummer
@@ -606,8 +600,7 @@ Schnittblumen
 0603.1059
 0603.1061
 0603.1069
-
-34
+35
 
 10
 
@@ -655,8 +648,11 @@ anders behandelt:
 – – – – – andere
 
 Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330), Anhang Ziff. 16
-der V vom 3. Juli 2001 (AS 2001 2091) und Ziff. II der V vom 26. Juni 2002, in Kraft seit
-1. Okt. 2002 (AS 2002 2509).
+der V vom 3. Juli 2001 (AS 2001 2091), Ziff. II der V vom 26. Juni 2002 (AS 2002 2509)
+und Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
+Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen
+vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche
+Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -984,19 +980,6 @@ Mostobst und Obsterzeugnisse
 – – zu Most- und Brennzwecken
 – Birnen:
 ex 0808.2011/2019 – – zu Most- und Brennzwecken
-1302.
-Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate;
-Agar-Agar und andere Schleime und Verdickungsstoffe von Pflanzen,
-auch modifiziert:
-– Pektinstoffe, Pektinate und Pektate:
-– – Pektin fest:
-– – – zum Amidieren, Hydrolisieren, Verseifen, Standardisieren
-1302.2019
-– – – anderes
-– – Pektin flüssig:
-– – – zum Amidieren, Hydrolisieren, Verseifen, Standardisieren
-1302.2029
-– – – anderes
 2009.
 Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht
 gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder
@@ -1050,42 +1033,27 @@ Kohlensäure versetzt:
 nicht mehr als 2 Liter
 – – – andere, ausgenommen Gemüsesäfte:
 – – – – ohne Zusatz von Zucker oder anderen Süssstoffen:
+2202.9051/9059
+– – – – – Kernobstsaft und kernobstsafthaltige Mischungen
+– – – Gemüsesäfte:
+2202.9071/9079
+– – – – kernobstsafthaltige Mischungen
+2206.
+Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met);
+Mischungen von gegorenen Getränken sowie Mischungen von
+gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
+weder genannt noch inbegriffen:
+2206.0011/0019
+– Apfel und Birnenwein
 
 14
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Marktordnung
-Tarifnummer
-
-Warenbezeichnung
-
-2202.9051/9059
-
-– – – – – Kernobstsaft und kernobstsafthaltige Mischungen
-– – – Gemüsesäfte:
-– – – – kernobstsafthaltige Mischungen
-Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met);
-Mischungen von gegorenen Getränken sowie Mischungen von
-gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
-weder genannt noch inbegriffen:
-– Apfel und Birnenwein
-
-2202.9071/9079
-2206.
-
-2206.0011/0019
-
-15
-
-916.121.10
-
-Landwirtschaft
-
-Anhang 235
+Anhang 236
 (Art. 1 und 9)
+
 Marktordnung
 Tarifnummer
 
@@ -1140,18 +1108,18 @@ Zuletzt geändert durch die Verordnung Nr. 907/2004
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-35
-
-16
+36
 
 Fassung gemäss Ziff. I der V des BLW vom 6. Okt. 2004 (AS 2004 4379).
 
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+15
+
+916.121.10
 
 Marktordnung
 Tarifnummer
 
-916.121.10
+Landwirtschaft
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
 
@@ -1218,11 +1186,12 @@ Verordnung (EG) Nr. 2377/1999 der Kommission vom
 Spargel (ABl. L 287 10.11.99 S. 6).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
-17
+
+16
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1294,11 +1263,11 @@ für Tafeltrauben (ABl. L 336 29.12.99 S. 13).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-18
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+17
 
 916.121.10
+
+Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1370,11 +1339,11 @@ Pflaumen (ABl. L 141 04.06.99 S. 5).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-19
+18
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1401,4 +1370,10 @@ Nummern
 10. Januar 2003 mit Regeln für Mischungen von frischem
 Obst und Gemüse unterschiedlicher Arten in einer Verkaufsverpackung (ABl. L 7 11.01.03 S. 65)
 
+19
+
+916.121.10
+
 20
+
+Landwirtschaft

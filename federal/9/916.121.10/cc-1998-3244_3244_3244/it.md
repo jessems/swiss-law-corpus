@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 23 novembre 2004)
+del 7 dicembre 1998 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -404,34 +404,32 @@ d’asta.
 2 Esso attribuisce le quote del contingente doganale n. 20 nel corso del secondo
 
 semestre. Il contingente doganale n. 21 è suddiviso in parti uguali sui due semestri.
-Art. 17
+Art. 1723
 
-Attribuzione delle quote dei contingenti doganali n. 29 e 31
+Attribuzione delle quote del contingente doganale n. 31
 
-1 L’Ufficio
+1 L’ufficio federale attribuisce le quote del contingente doganale n. 31 secondo la
 
-federale attribuisce quote del contingente doganale n. 29 secondo
-l’ordine di arrivo delle domande sino a un quantitativo di 5 tonnellate per avente
-diritto e domanda. Il titolare di una quota può presentare una seconda domanda, non
-appena ha importato la prima quota, e così di seguito. Le quote o il saldo delle quote
-non utilizzate nel termine impartito non sono più valide e possono essere riassegnate.
-
+prestazione all’interno del Paese fornita nell’ambito dell’esportazione.
 21
 22
+23
 
 6
 
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
 (RU 2004 3443).
 Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
+Nuovo testo giusta il n. 7 dell'all. all'O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l'Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in
+vigore dal 1° feb. 2005 (RU 2005 503).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-2 Esso attribuisce quote del contingente doganale n. 31 secondo la prestazione
-all’interno del Paese fornita nell’ambito dell’esportazione.
-3 Le quote del contingente doganale n. 31 sono assegnate soltanto ai richiedenti, che
+2 Le quote del contingente doganale n. 31 sono assegnate soltanto ai richiedenti, che
 
 hanno effettuato preliminarmente e per proprio conto le esportazioni compensatorie
 richieste.
@@ -440,8 +438,8 @@ Sezione 5
 
 Piantimi di alberi da frutta
 
-Art. 1823
-Art. 18a24
+Art. 1824
+Art. 18a25
 
 Importazioni di pianticelle di alberi da frutto nel quadro
 del contingente doganale n. 104
@@ -449,9 +447,9 @@ del contingente doganale n. 104
 1 Le
 
 quote del contingente doganale n. 104 secondo l’allegato 2 dell’ordinanza
-dell’8 marzo 200225 sul libero scambio vengono assegnate dall’Ufficio federale sulla
+dell’8 marzo 200226 sul libero scambio vengono assegnate dall’Ufficio federale sulla
 base dell’ordine di entrata delle domande di autorizzazione. L’Ufficio federale fissa
-un termine entro il quale le quote di contingente doganale devono essere esaurite.26
+un termine entro il quale le quote di contingente doganale devono essere esaurite.27
 
 2 Sono assegnate quote del contingente doganale di 3000 pianticelle al massimo.
 3 Gli aventi diritto a quote del contingente doganale possono presentare un’ulteriore
@@ -460,7 +458,7 @@ domanda non appena abbiano importato la quota assegnata.
 4 Le quote di contingente doganale non esaurite scadono trascorso il termine fissato.
 
 Il quantitativo non utilizzato può essere nuovamente assegnato.
-5 ...27
+5 ...28
 
 Capitolo 3
 Sezione 1
@@ -474,16 +472,18 @@ Ufficio federale dell’agricoltura
 
 L’ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
 lettera b, 6 capoverso 1 lettera a e 14 capoverso 4 e le parti dei contingenti doganali
-previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3.28
+previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3.29
 Pubblica il contenuto della presente ordinanza e le relative modifiche presso gli
 uffici doganali. Può inoltre diffonderle mediante mezzi elettronici. Le modifiche
 dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali, ma
-23
+vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
+consultato o ottenuto presso l’Ufficio federale.
 24
 25
 26
 27
 28
+29
 
 Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
 Introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
@@ -497,22 +497,21 @@ Nuovo testo del per. giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1°
 7
 
 916.121.10
+Art. 20
 
 Agricoltura
-
-vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
-consultato o ottenuto presso l’Ufficio federale.
-Art. 20
 
 Servizio del controllo di conformità
 
 1 L’Ufficio federale affida ad un’organizzazione privata l’esecuzione del controllo di
 
-conformità alle norme della Comunità europea.29
-2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
+conformità alle norme della Comunità europea.30
+2 Tale
 
-simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
+mandato di prestazione è attribuito mediante contratto per un periodo
+massimo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
 controllo della conformità.
+
 3 I costi del controllo di conformità sono assunti dall’Ufficio federale e dall’or-
 
 ganizzazione.
@@ -531,7 +530,7 @@ Art. 21
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199830 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199831 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -541,7 +540,7 @@ Servizi di coordinazione
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
 
-all’articolo 28 dell’ordinanza del 7 dicembre 199831 sulle importazioni agricole.
+all’articolo 28 dell’ordinanza del 7 dicembre 199832 sulle importazioni agricole.
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -549,9 +548,9 @@ di prestazione.
 4 L’Ufficio federale può versare a tale scopo indennità.
 5 Esso sorveglia i servizi di cui al capoverso 1.
 
-29
 30
 31
+32
 
 8
 
@@ -586,7 +585,7 @@ versare sulla merce importata in eccesso l’ADFC.
 quantità di merci ancora disponibili di cui all’articolo 7 capoverso 2, il proprietario
 di dette quantità di merci è tenuto, giusta il capoverso 1 lettera a, ad allontanarle egli
 stesso dal mercato o, giusta la lettera b, a versare sulle stesse la corrispondente
-ADFC.32
+ADFC.33
 
 Sezione 4
 
@@ -597,7 +596,7 @@ Art. 24
 Esecuzione
 
 L’Ufficio federale è incaricato di eseguire la presente ordinanza.
-Art. 2533
+Art. 2534
 
 Disposizione transitoria della modifica del 23 giugno 2004
 
@@ -609,8 +608,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-32
 33
+34
 
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4907).
 Abrogato dal n. I dell’O del 26 nov. 2003 (RU 2003 4907). Nuovo testo giusta il n. I
@@ -622,7 +621,7 @@ dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 
 Agricoltura
 
-Allegato 134
+Allegato 135
 (art. 1 e 2)
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -676,7 +675,7 @@ Fiori recisi
 0603.1061
 0603.1069
 
-34
+35
 
 10
 
@@ -695,8 +694,11 @@ essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
 – – – – – altri
 
 Aggiornato giusta il n. II dell’O del 10 gen. 2001 (RU 2001 330), il n. 16 dell’all. all’O
-del 3 lug. 2001 (RU 2001 2091) e il n. II dell’O del 26 giu. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2509).
+del 3 lug. 2001 (RU 2001 2091), il n. II dell’O del 26 giu. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2509) ed il n. 4 dell'all. all'O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l'Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in
+vigore dal 1° feb. 2005 (RU 2005 503).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -1015,21 +1017,6 @@ Mele, pere e cotogne, fresche:
 – pere:
 ex 0808.2011/2019
 – – da sidro e da distillazione
-1302.
-Succhi e estratti vegetali; sostanze pectiche, pectinati e pectati;
-agar-agar e altre mucillagini e ispessenti derivati da vegetali,
-anche modificati:
-– sostanze pectiche, pectinati e pectati:
-– – pectina, solida:
-– – – per l’amidazione, l’idrolizzazione, la saponificazione,
-la standardizzazione
-1302.2019
-– – – altra
-– – pectina, liquida:
-– – – per l’amidazione, l’idrolizzazione, la saponificazione,
-la standardizzazione
-1302.2029
-– – – altra
 2009.
 Succhi di frutta (compresi i mosti di uva) o di ortaggi o legumi
 non fermentati, senza aggiunta di alcole, con o senza aggiunta
@@ -1078,6 +1065,18 @@ alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
 eccedente 2l
 – – – altri, esclusi i succhi di ortaggi o legumi:
 – – – – senza aggiunta di zuccheri o di altri dolcificanti:
+2202.9051/9059
+– – – – – succhi di frutta a granelli e miscugli contenenti succhi
+di frutta a granelli
+– – – succhi di ortaggi o legumi:
+2202.9071/9079
+– – – – miscugli contenenti succhi di frutta a granelli
+2206.
+Altre bevande fermentate (p. es. sidro, sidro di pere, idromele);
+miscugli di bevande fermentate e miscugli di bevande fermentate
+e di bevande non alcoliche, non nominati né compresi altrove:
+2206.0011/0019
+– sidro di mele o di pere
 
 14
 
@@ -1085,30 +1084,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Organizzazione del mercato Designazione della merce
-Voce di tariffa
-
-2202.9051/9059
-2202.9071/9079
-2206.
-2206.0011/0019
-
-– – – – – succhi di frutta a granelli e miscugli contenenti succhi
-di frutta a granelli
-– – – succhi di ortaggi o legumi:
-– – – – miscugli contenenti succhi di frutta a granelli
-Altre bevande fermentate (p. es. sidro, sidro di pere, idromele);
-miscugli di bevande fermentate e miscugli di bevande fermentate
-e di bevande non alcoliche, non nominati né compresi altrove:
-– sidro di mele o di pere
-
-15
-
-916.121.10
-
-Agricoltura
-
-Allegato 235
+Allegato 236
 (art. 1 e 9)
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1167,15 +1143,15 @@ gli spinaci (GU L 146 06.06.87 p. 36).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 p. 50)
 
-35
-
-16
+36
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 6 ott. 2004 (RU 2004 4379).
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+15
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1240,11 +1216,12 @@ Regolamento (CE) n. 2377/1999 della Commissione,
 del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 p. 6).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 p. 50)
-17
+
+16
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1302,11 +1279,11 @@ del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocad
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 p. 50)
 
-18
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+17
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1363,11 +1340,11 @@ del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile 
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 p. 50)
 
-19
+18
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1409,4 +1386,10 @@ miscugli di ortofrutticoli freschi di specie differenti contenuti
 in uno stesso imballaggio di vendita
 (GU L 7 11.01.03 p. 65)
 
+19
+
+916.121.10
+
 20
+
+Agricoltura
