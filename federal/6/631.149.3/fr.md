@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordonnance du DFF du 19 juin 1995 réglant l'octroi d'allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20000101-fr-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20001101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ de perfectionnement actif
 
 631.149.3
 
-du 19 juin 1995 (Etat le 14 décembre 1999)
+du 19 juin 1995 (Etat le 21 novembre 2000)
 
 Le Département fédéral des finances,
-vu l’article 39, 2e, 4e et 5e alinéas, de l'ordonnance du 10 juillet 1926 1 relative à la loi
+vu l’article 39, 2e, 4e et 5e alinéas, de l'ordonnance du 10 juillet 19261 relative à la loi
 sur les douanes (OLD);
 en accord avec le Département fédéral de l'économie2,
 arrête:
@@ -30,7 +30,7 @@ Marchandises de remplacement
 
 1 Les marchandises suisses de même qualité et de même nature que les marchandises
 
-d'importation au sens de l'article 39, 5 e alinéa, OLD sont:
+d'importation au sens de l'article 39, 5e alinéa, OLD sont:
 a.
 
 les huiles et graisses végétales comestibles du chapitre 15 entre elles;
@@ -78,7 +78,7 @@ Nouvelle teneur selon le ch. I de l'O du DFF du 18 déc. 1998 (RO 1999 1340).
 
 Bases de la perception des droits
 
-1bis Pour le beurre transformé, un droit de douane de 25 fr 60 par 100 kg net de
+1bis Pour le beurre transformé, un droit de douane de 25 fr. 60 par 100 kg net de
 graisse butyrique est remboursé.7
 2 Pour les huiles et graisses comestibles transformées, un droit de douane de 159 fr.
 
@@ -101,13 +101,13 @@ leur part proportionnelle, selon la recette de fabrication, pour le produit expo
 
 ration, le remboursement des droits est calculé selon la part proportionnelle de produits de base contenus dans le produit exporté.
 3 Aucun remboursement de droits n'est accordé pour les pertes de fabrication qui ne
-sont pas dues à l'évaporation.
 
+sont pas dues à l'évaporation.
 Art. 4
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er juillet 1995.
+La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 7
 8
@@ -124,12 +124,21 @@ Allégements douaniers dans le trafic de perfectionnement actif
 
 631.149.3
 
-Annexe
+Annexe10
 
 Liste
-des marchandises suisses au sens de l’article 39, 2e alinéa, OLD
+des marchandises suisses au sens de l’article 39, al. 2, OLD
 Désignation des marchandises
 Café brut
+Viande destinée aux cuisines du service de bord de compagnies aériennes
+Cuisses de boeuf (coin, tranche carrée, tranche ronde, fausse tranche [longe]) pour la
+fabrication de viande séchée
+Oeufs
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2000, en vigueur depuis le 1er
+nov. 2000 (RO 2000 2667).
 
 3
 

@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Verordnung des EFD vom 19. Juni 1995 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20000101-de-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20001101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Veredlungsverkehr
 
 631.149.3
 
-vom 19. Juni 1995 (Stand am 14. Dezember 1999)
+vom 19. Juni 1995 (Stand am 21. November 2000)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 1926 1
+gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19261
 zum Zollgesetz (ZV),
 im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
 verordnet:
@@ -61,17 +61,17 @@ AS 1995 3206
 1
 SR 631.01
 2
-Fassung gemäss Ziff. I der V vdes EFD vom 21. April 1997 (AS 1997 1034).
+Fassung gemäss Ziff. I der V des EFD vom 21. April 1997 (AS 1997 1034).
 3
 Eingefügt durch Ziff. I der V des EFD vom 18. Okt. 1995 (AS 1995 4664).
 4
-Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 3043).
+Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3043).
 5
 Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
 6
-Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 3043).
+Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3043).
 
 1
 
@@ -123,12 +123,21 @@ aktiven Veredlungsverkehr
 
 631.149.3
 
-Anhang
+Anhang9
 
 Verzeichnis
 der inländischen Waren im Sinne von Artikel 39 Absatz 2 ZV
 Warenbezeichnung
-Rohkaffee
+Rohkaffe
+Fleisch für die Belieferung der Borddienst-Küchen von Fluggesellschaften
+Stotzen vom Rind (Eckstück, Unterspälte, Fisch [runder Mocken], Nuss) zur
+Herstellung von Trockenfleisch
+Eier
+
+9
+
+Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000, in Kraft seit 1. Nov. 2000
+(AS 2000 2667).
 
 3
 
