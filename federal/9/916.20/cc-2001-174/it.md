@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20020501-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 14 maggio 2002)
+del 28 febbraio 2001 (Stato 25 marzo 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3
@@ -40,7 +40,8 @@ Oggetto
 a.
 
 proteggere le piante agricole coltivate, gli alberi e gli arbusti forestali, le
-piante ornamentali e le piante selvatiche minacciate contro gli organismi nocivi particolarmente pericolosi;
+piante ornamentali e le piante selvatiche minacciate contro gli organismi
+nocivi particolarmente pericolosi;
 
 b.
 
@@ -106,7 +107,8 @@ Definizioni
 
 a.
 
-organismi nocivi: i nemici dei vegetali o dei prodotti vegetali che appartengono al regno animale o vegetale o si presentano sotto forma di virus, di micoplasmi o di altri agenti patogeni;
+organismi nocivi: i nemici dei vegetali o dei prodotti vegetali che appartengono al regno animale o vegetale o si presentano sotto forma di virus, di
+micoplasmi o di altri agenti patogeni;
 
 b.
 
@@ -164,10 +166,12 @@ Protezione dei vegetali
 j.
 
 zona protetta: zona:
-1. nella quale uno o più organismi nocivi particolarmente pericolosi insediati in una o più parti del territorio non hanno carattere endemico né
-sono insediati, nonostante condizioni favorevoli al loro insediamento, o
-2. nella quale a causa di condizioni ecologiche favorevoli esiste per determinate colture il pericolo di insediamento di taluni organismi nocivi
-particolarmente pericolosi, nonostante tali organismi non abbiano carattere endemico né siano insediati in Svizzera;
+1. nella quale uno o più organismi nocivi particolarmente pericolosi
+insediati in una o più parti del territorio non hanno carattere endemico
+né sono insediati, nonostante condizioni favorevoli al loro insediamento, o
+2. nella quale a causa di condizioni ecologiche favorevoli esiste per
+determinate colture il pericolo di insediamento di taluni organismi nocivi particolarmente pericolosi, nonostante tali organismi non abbiano
+carattere endemico né siano insediati in Svizzera;
 
 k.
 
@@ -179,7 +183,8 @@ l.
 zona contaminata: zona nella quale la diffusione di un organismo nocivo
 particolarmente pericoloso è tale da non permetterne l’eradicazione;
 
-m. messa in commercio: il trasferimento o la cessione a titolo oneroso o gratuito.
+m. messa in commercio: il trasferimento o la cessione a titolo oneroso o
+gratuito.
 2 Le zone protette sono elencate negli allegati 1, parte B e 2, parte B.
 
 Capitolo 2: Importazione, esportazione e transito
@@ -218,7 +223,8 @@ non sono contaminate dagli organismi nocivi particolarmente pericolosi
 menzionati negli allegati 1, parte A, e 2, parte A.
 
 2 Le merci di cui al capoverso 1 che sono menzionate anche nell’allegato 5, parte A,
-possono essere importate unicamente dalle aziende omologate conformemente all’articolo 23.
+possono essere importate unicamente dalle aziende omologate conformemente
+all’articolo 23.
 3 Le merci menzionate nell’allegato 5, parte B, sezione II, che sono destinate a una
 zona protetta, possono essere importate se:
 
@@ -226,17 +232,18 @@ a.
 
 soddisfano le esigenze di cui al capoverso 1 e all’allegato 4, parte B;
 
-b.
-
-non sono contaminate dagli organismi nocivi particolarmente pericolosi
-menzionati negli allegati 1 e 2; e
 3
 
 916.20
 
-c.
-
 Agricoltura
+
+b.
+
+non sono contaminate dagli organismi nocivi particolarmente pericolosi
+menzionati negli allegati 1 e 2; e
+
+c.
 
 sono importati da un’azienda omologata conformemente all’articolo 23.
 
@@ -277,46 +284,47 @@ Deroghe
 
 1 L’ufficio competente può autorizzare l’importazione, a scopo scientifico, in vista
 
-della selezione o della riproduzione o a scopo diagnostico, di organismi nocivi particolarmente pericolosi e delle merci di cui all’articolo 4 nonché delle merci che non
-soddisfano le condizioni di cui all’articolo 5, se è esclusa la diffusione di organismi
-nocivi particolarmente pericolosi.
+della selezione o della riproduzione o a scopo diagnostico, di organismi nocivi
+particolarmente pericolosi e delle merci di cui all’articolo 4 nonché delle merci che
+non soddisfano le condizioni di cui all’articolo 5, se è esclusa la diffusione di organismi nocivi particolarmente pericolosi.
 2 Può vincolare la deroga a oneri e condizioni. In particolare può esigere la presen-
 
 tazione di un certificato fitosanitario e ordinare che la merce importata sia messa in
 quarantena.
-3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in virtù
-dell’ordinanza del 25 agosto 19996 sull’emissione deliberata nell’ambiente (OEDA),
-d’intesa con l’ufficio competente di cui al capoverso 1.
+3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a
 
+essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in
+virtù dell’ordinanza del 25 agosto 19996 sull’emissione deliberata nell’ambiente
+(OEDA), d’intesa con l’ufficio competente di cui al capoverso 1.
 Art. 7
 
 Importazione di organismi nocivi
 
 1 L’importazione di organismi nocivi diversi da quelli di cui all’articolo 4 lettera a,
 
-in qualsiasi forma e stadio, è soggetta ad autorizzazione. L’ufficio competente rilascia l’autorizzazione su domanda.
-2 Nei casi in cui sono applicabili le disposizioni dell’OEDA7, l’ufficio competente
-conformemente al capoverso 1, d’intesa con l’Ufficio federale dell’ambiente, delle
+in qualsiasi forma e stadio, è soggetta ad autorizzazione. L’ufficio competente
+rilascia l’autorizzazione su domanda.
 
 6
-7
 
 4
 
-RS 814.911
 RS 814.911
 
 Protezione dei vegetali
 
 916.20
 
+2 Nei casi in cui sono applicabili le disposizioni dell’OEDA7, l’ufficio competente
+conformemente al capoverso 1, d’intesa con l’Ufficio federale dell’ambiente, delle
 foreste e del paesaggio (UFAFP), accorda l’autorizzazione di importazione anche
 per l’utilizzazione nell’ambiente, sempreché siano soddisfatte anche le esigenze
 dell’OEDA. In tal caso, la documentazione relativa alla domanda contiene anche i
 dati di cui all’articolo 14 OEDA.
-3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in virtù
-dell’OEDA, d’intesa con l’ufficio competente di cui al capoverso 1.
+3 Trattandosi dell’importazione di organismi geneticamente modificati destinati a
 
+essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in
+virtù dell’OEDA, d’intesa con l’ufficio competente di cui al capoverso 1.
 Art. 8
 
 Certificato fitosanitario per l’importazione
@@ -332,17 +340,19 @@ di cui all’allegato 4, parte A, sezione I, e parte B, l’ufficio competente p
 che il certificato fitosanitario sia completato con una dichiarazione secondo cui la
 merce, il suo imballaggio nonché il suo luogo di origine e i dintorni di tale luogo
 sono liberi di organismi nocivi particolarmente pericolosi.
-3 Le merci per le quali è richiesto un certificato fitosanitario e che sono state sdoganate, suddivise in partite, depositate o fornite in nuovo imballaggio in un Paese terzo, sono accompagnate, all’atto dell’importazione, da un certificato fitosanitario di
-riesportazione che soddisfa le esigenze di cui all’allegato 7 nonché da un certificato
-fitosanitario del Paese d’origine o da una copia certificata conforme.
+3 Le merci per le quali è richiesto un certificato fitosanitario e che sono state sdoganate, suddivise in partite, depositate o fornite in nuovo imballaggio in un Paese
+terzo, sono accompagnate, all’atto dell’importazione, da un certificato fitosanitario
+di riesportazione che soddisfa le esigenze di cui all’allegato 7 nonché da un certificato fitosanitario del Paese d’origine o da una copia certificata conforme.
 
 Art. 9
 
 Notifica, luoghi e orari d’entrata
 
-1 Le persone soggette al controllo doganale notificano le merci menzionate nell’al-
+1 Le
 
-legato 5, parte B, all’ufficio competente al più tardi un giorno feriale prima dell’importazione.
+persone soggette al controllo doganale notificano le merci menzionate
+nell’allegato 5, parte B, all’ufficio competente al più tardi un giorno feriale prima
+dell’importazione.
 2 L’UFAG, d’intesa con l’Amministrazione federale delle dogane, pubblica nel
 Foglio ufficiale svizzero di commercio l’elenco degli uffici doganali e dei servizi di
 disinfezione aperti per il controllo fitosanitario e i relativi orari di apertura.
@@ -353,11 +363,13 @@ del 13 gennaio 19938 concernente la procedura doganale applicabile agli speditor
 ai destinatari autorizzati.
 4 L’ufficio competente può, d’intesa con l’ufficio doganale, eseguire il controllo al
 
-luogo di destinazione dell’invio o in un altro luogo idoneo se l’esecuzione del controllo al confine pone difficoltà tecniche legate alla composizione dell’invio o alle
-proprietà particolari della merce.
-
+luogo di destinazione dell’invio o in un altro luogo idoneo se l’esecuzione del
+controllo al confine pone difficoltà tecniche legate alla composizione dell’invio o
+alle proprietà particolari della merce.
+7
 8
 
+RS 814.911
 RS 631.242.04
 
 5
@@ -385,8 +397,9 @@ c.
 soddisfa le esigenze fitosanitarie di cui all’articolo 5 capoverso 1 lettere b e
 c e capoverso 3 lettere a e b.
 
-2 Le parti dell’invio sottoposte ad esame sono designate espressamente se il controllo avviene per sondaggi. Il controllo può essere esteso anche all’imballaggio e al
-mezzo di trasporto.
+2 Le parti dell’invio sottoposte ad esame sono designate espressamente se il
+controllo avviene per sondaggi. Il controllo può essere esteso anche all’imballaggio
+e al mezzo di trasporto.
 3 L’ufficio competente esegue un controllo approfondito se sospetta che la merce sia
 contaminata da un organismo nocivo particolarmente pericoloso. Può prelevare
 campioni e analizzarli o farli analizzare.
@@ -405,7 +418,8 @@ Disinfezione, scortecciamento
 1 Le merci menzionate nell’allegato 4, per le quali è prescritta una disinfezione, sono
 
 disinfettate unitamente al loro imballaggio.
-2 Gli importatori trasferiscono le merci, a loro spese e rischio, in una stazione di disinfezione dell’ufficio competente o le fanno disinfettare da un’azienda in grado di
+2 Gli importatori trasferiscono le merci, a loro spese e rischio, in una stazione di
+disinfezione dell’ufficio competente o le fanno disinfettare da un’azienda in grado di
 garantire una disinfezione a regola d’arte e una gestione irreprensibile. L’ufficio
 competente può stabilire esigenze in merito alla disinfezione.
 3 L’ufficio competente può durante taluni periodi dell’anno rinunciare alla disinfezione di singoli invii e vincolarne invece l’importazione a determinate condizioni se,
@@ -422,17 +436,21 @@ Art. 12
 Rinvio, distruzione
 
 1 L’invio è respinto se le condizioni di importazione non sono soddisfatte.
-2 Se il certificato fitosanitario manca, è riempito in modo incompleto nei punti es-
+2 Se il certificato fitosanitario manca, è riempito in modo incompleto nei punti
 
-senziali, è manifestamente inesatto o è stato corretto, un certificato fitosanitario regolamentare può essere presentato in un secondo tempo all’ufficio doganale unita6
+essenziali, è manifestamente inesatto o è stato corretto, un certificato fitosanitario
+regolamentare può essere presentato in un secondo tempo all’ufficio doganale
+6
 
 Protezione dei vegetali
 
 916.20
 
-mente alla domanda di sdoganamento, a condizione che non vi sia motivo per temere la diffusione di un organismo nocivo particolarmente pericoloso. Se la merce è
-deperibile, l’ufficio competente può, su domanda dell’importatore, autorizzarne
-l’introduzione se un controllo fitosanitario approfondito permette di escludere qualsiasi diffusione di organismi nocivi particolarmente pericolosi.
+unitamente alla domanda di sdoganamento, a condizione che non vi sia motivo per
+temere la diffusione di un organismo nocivo particolarmente pericoloso. Se la merce
+è deperibile, l’ufficio competente può, su domanda dell’importatore, autorizzarne
+l’introduzione se un controllo fitosanitario approfondito permette di escludere
+qualsiasi diffusione di organismi nocivi particolarmente pericolosi.
 3 Le merci di cui è vietata l’importazione sono distrutte a spese dell’importatore,
 sotto il controllo dell’ufficio competente, se:
 
@@ -458,11 +476,11 @@ e rilascia i corrispondenti certificati fitosanitari.
 di merci che sono state importate con un certificato fitosanitario e immagazzinate,
 ripartite o nuovamente imballate in Svizzera.
 3 L’ufficio competente rilascia il certificato fitosanitario o il certificato di riesportazione se la merce soddisfa le esigenze fitosanitarie del Paese di destinazione. Se la
-merce non è stata prodotta interamente dal richiedente, quest’ultimo fornisce i documenti necessari per stabilirne il luogo d’origine, segnatamente nel caso di merce
-importata.
-4 Incombe all’esportatore verificare se i certificati rilasciati corrispondono alle esi-
+merce non è stata prodotta interamente dal richiedente, quest’ultimo fornisce i
+documenti necessari per stabilirne il luogo d’origine, segnatamente nel caso di merce importata.
+4 Incombe all’esportatore verificare se i certificati rilasciati corrispondono alle
+esigenze del Paese di destinazione.
 
-genze del Paese di destinazione.
 Art. 14
 
 Controllo all’esportazione
@@ -503,7 +521,8 @@ e 2;
 
 b.
 
-le merci contaminate dagli organismi nocivi particolarmente pericolosi menzionati negli allegati 1, parte A, e 2, parte A.
+le merci contaminate dagli organismi nocivi particolarmente pericolosi
+menzionati negli allegati 1, parte A, e 2, parte A.
 
 Art. 17
 
@@ -514,7 +533,8 @@ Condizioni per la messa in commercio
 commercio o spostate se:
 a.
 
-sono accompagnate da un passaporto delle piante conformemente all’allegato 8;
+sono accompagnate da un passaporto delle piante conformemente
+all’allegato 8;
 
 b.
 
@@ -543,9 +563,10 @@ non sono contaminate dagli organismi nocivi particolarmente pericolosi
 menzionati negli allegati 1, parti A e B, e 2, parti A e B.
 
 3 L’ufficio competente può accordare a un’azienda situata al di fuori della zona
-protetta il diritto di mettere in commercio nella zona protetta le merci da essa prodotte, se l’azienda si trova in una zona di sicurezza che soddisfa le condizioni di cui
-all’allegato 4, parte B. L’ufficio competente determina le zone di sicurezza d’intesa
-con il servizio cantonale competente.
+protetta il diritto di mettere in commercio nella zona protetta le merci da essa
+prodotte, se l’azienda si trova in una zona di sicurezza che soddisfa le condizioni di
+cui all’allegato 4, parte B. L’ufficio competente determina le zone di sicurezza
+d’intesa con il servizio cantonale competente.
 
 Art. 18
 
@@ -555,7 +576,8 @@ Deroghe
 
 commercio e lo spostamento di organismi nocivi particolarmente pericolosi, delle
 merci di cui all’articolo 16 e delle merci che non soddisfano le condizioni di cui
-all’articolo 17, se è esclusa la diffusione di organismi nocivi particolarmente pericolosi.
+all’articolo 17, se è esclusa la diffusione di organismi nocivi particolarmente
+pericolosi.
 2 Non è chiesto un passaporto delle piante:
 
 a.
@@ -570,23 +592,27 @@ Protezione dei vegetali
 
 b.
 
-per lo spostamento di merci all’interno di un’azienda, segnatamente dal luogo di produzione al luogo di imballaggio o al luogo di lavorazione, sempreché non siano introdotte in una zona protetta;
+per lo spostamento di merci all’interno di un’azienda, segnatamente dal
+luogo di produzione al luogo di imballaggio o al luogo di lavorazione, sempreché non siano introdotte in una zona protetta;
 
 c.
 
 per la messa in commercio di merci da parte delle aziende di cui all’articolo
 23 capoverso 4 lettera a.
 
-3 Trattandosi della messa in commercio di organismi geneticamente modificati de-
+3 Trattandosi
 
-stinati a essere utilizzati nell’ambiente, la deroga è accordata dall’autorità competente in virtù dell’OEDA9, d’intesa con l’ufficio competente di cui al capoverso 1.
+della messa in commercio di organismi geneticamente modificati
+destinati a essere utilizzati nell’ambiente, la deroga è accordata dall’autorità
+competente in virtù dell’OEDA9, d’intesa con l’ufficio competente di cui al capoverso 1.
 Art. 19
 
 Misure in caso di mancato rispetto delle condizioni per la messa
 in commercio
 
 Se le condizioni per la messa in commercio di una merce non sono soddisfatte,
-l’ufficio competente ordina, a carico della persona che mette in commercio tale merce, le misure seguenti:
+l’ufficio competente ordina, a carico della persona che mette in commercio tale
+merce, le misure seguenti:
 a.
 
 sequestro della merce;
@@ -615,6 +641,8 @@ Passaporto delle piante per le merci prodotte in Svizzera
 
 1 Un passaporto delle piante è rilasciato se l’ufficio competente constata che:
 
+9
+
 a.
 
 le parcelle di produzione sono state previamente annunciate in quanto tali da
@@ -622,26 +650,19 @@ un’azienda omologata;
 
 b.
 
-le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1, parte A, sezione II;
+le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1, parte A,
+sezione II;
 
 c.
 
-le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 2, parte A, sezione II;
+le colture e le merci che ne sono ricavate non sono contaminate dagli organismi nocivi particolarmente pericolosi menzionati nell’allegato 2, parte A,
+sezione II;
 
 d.
 
 le merci o le condizioni in cui sono prodotte soddisfanno le esigenze di cui
 all’allegato 4, parte A, sezione II.
 
-2 Se la merce è destinata a essere messa in commercio in una zona protetta, il con-
-
-trollo di cui al capoverso 1 verte inoltre:
-a.
-
-9
-
-sugli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1,
-parte B;
 RS 814.911
 
 9
@@ -649,6 +670,14 @@ RS 814.911
 916.20
 
 Agricoltura
+
+2 Se la merce è destinata a essere messa in commercio in una zona protetta, il
+
+controllo di cui al capoverso 1 verte inoltre:
+a.
+
+sugli organismi nocivi particolarmente pericolosi menzionati nell’allegato 1,
+parte B;
 
 b.
 
@@ -667,7 +696,9 @@ organismi nocivi particolarmente pericolosi situati in prossimità delle colture
 
 b.
 
-prescrivere controlli speciali per le merci menzionate all’articolo 17 capoverso 2 per assicurare che sia esclusa la diffusione di organismi nocivi particolarmente pericolosi.
+prescrivere controlli speciali per le merci menzionate all’articolo 17
+capoverso 2 per assicurare che sia esclusa la diffusione di organismi nocivi
+particolarmente pericolosi.
 
 4 L’ufficio competente può stabilire disposizioni tecniche relative ai controlli di cui
 
@@ -680,19 +711,21 @@ Passaporto delle piante per le merci importate
 
 controllo di cui all’articolo 10 è constatato che le condizioni di importazione sono
 soddisfatte.
-2 Se la merce importata è destinata a essere messa in circolazione in una zona protetta, il passaporto delle piante speciale per le zone protette è rilasciato unicamente
-se sono soddisfatte le esigenze di cui all’articolo 17 capoverso 2.
+2 Se la merce importata è destinata a essere messa in circolazione in una zona
+protetta, il passaporto delle piante speciale per le zone protette è rilasciato unicamente se sono soddisfatte le esigenze di cui all’articolo 17 capoverso 2.
 
 Art. 22
 
 Rilascio di un passaporto sostitutivo
 
-1 Se un invio di merci è diviso in più lotti, se invii diversi o merci provenienti da in-
+1 Se un invio di merci è diviso in più lotti, se invii diversi o merci provenienti da
 
-vii diversi sono riuniti o se lo status fitosanitario di una merce deve essere modificato, il passaporto delle piante è sostituito con uno o più passaporti sostitutivi recanti l’indicazione «RP» conformemente all’allegato 8.
+invii diversi sono riuniti o se lo status fitosanitario di una merce deve essere modificato, il passaporto delle piante è sostituito con uno o più passaporti sostitutivi
+recanti l’indicazione «RP» conformemente all’allegato 8.
 2 Il passaporto sostitutivo è rilasciato unicamente se è garantita l’identità della merce
 
-e se non vi è rischio di contaminazione con gli organismi nocivi particolarmente pericolosi menzionati negli allegati 1 e 2.
+e se non vi è rischio di contaminazione con gli organismi nocivi particolarmente
+pericolosi menzionati negli allegati 1 e 2.
 
 Capitolo 4: Omologazione e obblighi delle aziende
 Art. 23
@@ -703,9 +736,6 @@ Omologazione
 
 gato 5, parte A, o che importano le merci menzionate nell’allegato 5, parte B, sono
 tenute all’omologazione.
-2 Un’azienda è omologata se è in grado di garantire che soddisfa gli obblighi di cui
-all’articolo 24 e che le sue merci soddisfano le condizioni di cui all’articolo 17.
-L’omologazione si riferisce a tutte le merci di cui al capoverso 1. L’ufficio competente attribuisce all’azienda un numero di omologazione.
 
 10
 
@@ -713,6 +743,9 @@ Protezione dei vegetali
 
 916.20
 
+2 Un’azienda è omologata se è in grado di garantire che soddisfa gli obblighi di cui
+all’articolo 24 e che le sue merci soddisfano le condizioni di cui all’articolo 17.
+L’omologazione si riferisce a tutte le merci di cui al capoverso 1. L’ufficio competente attribuisce all’azienda un numero di omologazione.
 3 Inoltrando la domanda di omologazione, il richiedente annuncia tutte le merci di
 
 cui al capoverso 1.
@@ -721,7 +754,8 @@ cui al capoverso 1.
 a.
 
 le aziende la cui produzione è interamente destinata alla vendita, sul mercato
-locale, a consumatori finali che non sono attivi professionalmente nella produzione di vegetali;
+locale, a consumatori finali che non sono attivi professionalmente nella
+produzione di vegetali;
 
 b.
 
@@ -745,8 +779,10 @@ negli allegati 1 e 2;
 
 b.
 
-tengono un registro degli acquisti, della produzione, delle vendite e delle rivendite delle merci che necessitano di un passaporto delle piante conformemente agli articoli 17 e 20-22, conservano durante almeno tre anni i
-passaporti delle piante ottenuti e li consegnano, su domanda, all’ufficio
+tengono un registro degli acquisti, della produzione, delle vendite e delle
+rivendite delle merci che necessitano di un passaporto delle piante
+conformemente agli articoli 17 e 20-22, conservano durante almeno tre anni
+i passaporti delle piante ottenuti e li consegnano, su domanda, all’ufficio
 competente unitamente alle informazioni registrate;
 
 c.
@@ -763,9 +799,18 @@ e.
 annunciano ogni modifica delle informazioni comunicate all’atto dell’omologazione, in particolare segnalano le merci nuove che intendono importare,
 produrre o mettere in commercio.
 
-2 I dipartimenti competenti emanano le prescrizioni di esecuzione concernenti l’obbligo di tenere il registro di cui al capoverso 1 lettera b.
+2I
+
+dipartimenti competenti emanano le prescrizioni di esecuzione concernenti
+l’obbligo di tenere il registro di cui al capoverso 1 lettera b.
+
+11
+
+916.20
 
 Art. 25
+
+Agricoltura
 
 Revoca e oneri
 
@@ -779,12 +824,6 @@ b.
 
 le condizioni per il rilascio di un passaporto delle piante non sono più soddisfatte.
 
-11
-
-916.20
-
-Agricoltura
-
 Capitolo 5: Misure di prevenzione e misure di lotta
 Sezione 1: Organismi nocivi particolarmente pericolosi
 Art. 26
@@ -793,13 +832,15 @@ Divieti
 
 1 Sono vietate la detenzione, la riproduzione e la diffusione degli organismi nocivi
 
-particolarmente pericolosi menzionati negli allegati 1, parte A, e 2, parte A, in qualsiasi forma e stadio.
+particolarmente pericolosi menzionati negli allegati 1, parte A, e 2, parte A, in
+qualsiasi forma e stadio.
 2 Nelle zone protette sono vietate la detenzione, la riproduzione e la diffusione degli
 organismi nocivi particolarmente pericolosi menzionati negli allegati 1, parte B, e 2,
 parte B, in qualsiasi forma e stadio.
 3 Sono vietate la detenzione, la riproduzione e la diffusione di vegetali o di parti di
-vegetali contaminate dagli organismi di cui al capoverso 1. Nelle zone protette questa disposizione si applica per analogia ai vegetali contaminati dagli organismi di cui
-al capoverso 2.
+vegetali contaminate dagli organismi di cui al capoverso 1. Nelle zone protette
+questa disposizione si applica per analogia ai vegetali contaminati dagli organismi di
+cui al capoverso 2.
 4 Il dipartimento competente può vietare la coltivazione e la messa in circolazione di
 
 vegetali o di parti di vegetali particolarmente sensibili a organismi nocivi particolarmente pericolosi o che manifestamente favoriscono la loro diffusione.
@@ -809,35 +850,36 @@ Art. 27
 
 Obbligo di notifica
 
-1 Chiunque produce, importa, mette in commercio o coltiva merci suscettibili di es-
+1 Chiunque produce, importa, mette in commercio o coltiva merci suscettibili di
 
-sere contaminate dagli organismi nocivi particolarmente pericolosi menzionati negli
-allegati 1 e 2 adotta tutte le misure necessarie per evitare una tale contaminazione;
-sorveglia la presenza di tali organismi sulle merci o nelle colture e nei loro dintorni
-e notifica senza indugio al servizio cantonale competente la loro presenza o il sospetto della loro presenza.
+essere contaminate dagli organismi nocivi particolarmente pericolosi menzionati
+negli allegati 1 e 2 adotta tutte le misure necessarie per evitare una tale contaminazione; sorveglia la presenza di tali organismi sulle merci o nelle colture e nei loro
+dintorni e notifica senza indugio al servizio cantonale competente la loro presenza o
+il sospetto della loro presenza.
 2 In una zona contaminata l’ufficio competente può abrogare l’obbligo di dichiarare
 la presenza di un organismo determinato nelle colture.
 
 Art. 28
+1I
 
 Sorveglianza del territorio
 
-1 I servizi cantonali sono incaricati di sorvegliare la situazione fitosanitaria del ter-
-
-ritorio; mediante controllo regolare dei vegetali ospiti constatano la presenza e la
-diffusione degli organismi nocivi particolarmente pericolosi menzionati negli allegati 1 e 2. A tale scopo seguono le istruzioni dell’ufficio competente, cui comunicano le loro osservazioni.
-2 L’ufficio competente può organizzare, d’intesa con i Cantoni, campagne di sorve-
-
-glianza volte a chiarire la situazione fitosanitaria relativa a determinati o potenziali
-organismi nocivi particolarmente pericolosi.
+servizi cantonali sono incaricati di sorvegliare la situazione fitosanitaria del
+territorio; mediante controllo regolare dei vegetali ospiti constatano la presenza e la
+diffusione degli organismi nocivi particolarmente pericolosi menzionati negli
 
 12
 
 Protezione dei vegetali
 
-Art. 29
-
 916.20
+
+allegati 1 e 2. A tale scopo seguono le istruzioni dell’ufficio competente, cui comunicano le loro osservazioni.
+2 L’ufficio competente può organizzare, d’intesa con i Cantoni, campagne di sorve-
+
+glianza volte a chiarire la situazione fitosanitaria relativa a determinati o potenziali
+organismi nocivi particolarmente pericolosi.
+Art. 29
 
 Misure di lotta
 
@@ -860,7 +902,8 @@ alla constatazione definitiva del loro status fitosanitario;
 
 b.
 
-ordinare un’utilizzazione appropriata delle merci contaminate o presunte tali, sempreché sia esclusa la diffusione di organismi nocivi particolarmente
+ordinare un’utilizzazione appropriata delle merci contaminate o presunte
+tali, sempreché sia esclusa la diffusione di organismi nocivi particolarmente
 pericolosi;
 
 c.
@@ -880,7 +923,8 @@ ordinare l’eliminazione di tali vegetali nei dintorni delle colture sensibili;
 
 f.
 
-ordinare misure contro i vettori degli organismi nocivi particolarmente pericolosi onde impedirne la diffusione;
+ordinare misure contro i vettori degli organismi nocivi particolarmente
+pericolosi onde impedirne la diffusione;
 
 g.
 
@@ -896,7 +940,13 @@ del servizio cantonale.
 organismi nocivi particolarmente pericolosi, l’ufficio competente emana direttive
 d’intesa con i servizi cantonali coinvolti.
 
+13
+
+916.20
+
 Art. 30
+
+Agricoltura
 
 Delimitazione delle zone contaminate
 
@@ -907,14 +957,7 @@ negli allegati 1 o 2.
 2 Le zone contaminate sono pubblicate nel Foglio ufficiale svizzero di commercio o
 
 in altro modo adeguato.
-
-13
-
-916.20
-
 Art. 31
-
-Agricoltura
 
 Sequestro
 
@@ -931,7 +974,8 @@ Art. 32
 Utilizzazione o distruzione sotto sorveglianza ufficiale
 
 Le merci contaminate da organismi nocivi particolarmente pericolosi o presunte tali
-sono utilizzate, sotto sorveglianza ufficiale, in maniera da impedire qualsiasi introduzione o diffusione. Sono distrutte se non ne è possibile l’utilizzazione adeguata.
+sono utilizzate, sotto sorveglianza ufficiale, in maniera da impedire qualsiasi
+introduzione o diffusione. Sono distrutte se non ne è possibile l’utilizzazione adeguata.
 
 Sezione 2: Altri organismi nocivi
 Art. 33
@@ -942,7 +986,8 @@ I servizi fitosanitari cantonali organizzano:
 a.
 
 un servizio di osservazione che permette di constatare l’apparizione e la
-diffusione di organismi nocivi nelle colture agricole e dell’orticoltura produttrice;
+diffusione di organismi nocivi nelle colture agricole e dell’orticoltura
+produttrice;
 
 b.
 
@@ -972,6 +1017,8 @@ c.
 
 ordinare la distruzione dei focolai d’infezione;
 
+Protezione dei vegetali
+
 d.
 
 vietare la coltivazione dei vegetali ospite;
@@ -979,8 +1026,6 @@ vietare la coltivazione dei vegetali ospite;
 e.
 
 ordinare l’estirpazione dei vegetali ospite.
-
-Protezione dei vegetali
 
 916.20
 
@@ -1000,24 +1045,30 @@ Indennità federali per danni causati da misure adottate alla frontiera
 
 1 Per i danni causati da misure adottate, in virtù della presente ordinanza, nell’am-
 
-bito della circolazione transfrontaliera delle merci, sono versate indennità unicamente nei casi particolarmente gravi. Sono salve le prescrizioni della legge federale
-del 14 marzo 195810 sulla responsabilità.
-2 Le domande di indennizzo, debitamente motivate, sono indirizzate all’UFAG im-
+bito della circolazione transfrontaliera delle merci, sono versate indennità
+unicamente nei casi particolarmente gravi. Sono salve le prescrizioni della legge
+federale del 14 marzo 195810 sulla responsabilità.
+2 Le
 
-mediatamente dopo l’accertamento del danno, ma al più tardi un anno dopo l’esecuzione della misura che lo ha causato.
+domande di indennizzo, debitamente motivate, sono indirizzate all’UFAG
+immediatamente dopo l’accertamento del danno, ma al più tardi un anno dopo
+l’esecuzione della misura che lo ha causato.
 Art. 37
 
 Contributi ai Cantoni
 
-1 La Confederazione rimborsa ai Cantoni il 50 per cento delle spese riconosciute so-
+1 La Confederazione rimborsa ai Cantoni il 50 per cento delle spese riconosciute
 
-stenute da questi ultimi o dai loro comuni per la lotta contro gli organismi nocivi
+sostenute da questi ultimi o dai loro comuni per la lotta contro gli organismi nocivi
 particolarmente pericolosi, incluse le misure preventive. La Confederazione non
 versa contributi diretti ai comuni per le spese da loro sostenute.
 2 Sono considerate spese riconosciute le spese, elencate di seguito, per le misure
 
 adottate in virtù degli articoli 28 e 29, incluse le misure contro gli organismi di cui
 all’articolo 41 capoverso 6:
+
+10
+
 a.
 
 stipendi, diarie, onorari e spese di viaggio del personale ausiliario assunto
@@ -1027,7 +1078,15 @@ b.
 
 altre spese causate dalle misure di prevenzione e di lotta;
 
+RS 170.32
+
+15
+
+916.20
+
 c.
+
+Agricoltura
 
 indennità versate ai proprietari di oggetti il cui valore è ridotto o annullato a
 seguito di misure di lotta ordinate conformemente all’articolo 29 capoverso 3.
@@ -1035,20 +1094,8 @@ seguito di misure di lotta ordinate conformemente all’articolo 29 capoverso 3.
 3 Le indennità del personale ausiliario sono stabilite nell’ordinanza del 6 dicembre
 
 199411 sulle indennità nell’agricoltura.
-10
-11
-
-RS 170.32
-RS 916.013
-
-15
-
-916.20
-
-Agricoltura
-
-4 Il Dipartimento federale dell’economia (DFE) può stabilire le aliquote dell’indennità per le colture o i vegetali interessati dalle misure di lotta. Può limitare il versamento di indennità alle perdite causate dalla distruzione di vegetali contaminati,
-segnatamente se sono possibili misure diverse dalla distruzione.
+4 Il Dipartimento federale dell’economia (DFE) può stabilire le aliquote dell’indennità per le colture o i vegetali interessati dalle misure di lotta. Può limitare il
+versamento di indennità alle perdite causate dalla distruzione di vegetali contaminati, segnatamente se sono possibili misure diverse dalla distruzione.
 5 La Confederazione non versa nessun’indennità ai Cantoni:
 
 a.
@@ -1066,7 +1113,8 @@ per le misure di lotta che vanno oltre quelle previste nelle direttive dell’uf
 
 d.
 
-per le spese causate da misure di lotta adottate dai Cantoni nelle zone contaminate, come la distruzione e l’eliminazione dei vegetali e delle parti di
+per le spese causate da misure di lotta adottate dai Cantoni nelle zone
+contaminate, come la distruzione e l’eliminazione dei vegetali e delle parti di
 vegetali contaminate; sono salve le misure di lotta riconosciute dall’UFAG,
 adottate per far fronte a un pericolo di diffusione particolarmente elevato,
 nonché le misure di cui all’articolo 17 capoverso 3;
@@ -1079,7 +1127,8 @@ f.
 
 se vegetali o altri oggetti hanno dovuto essere distrutti poiché la persona lesa
 o l’autore non si sono conformati alle prescrizioni della presente ordinanza o
-alle istruzioni dell’autorità competente, emanate in base alla presente ordinanza;
+alle istruzioni dell’autorità competente, emanate in base alla presente
+ordinanza;
 
 g.
 
@@ -1087,8 +1136,8 @@ se la domanda di indennizzo è depositata oltre un anno dopo l’esecuzione
 della misura che ha causato il danno.
 
 6 La Confederazione rimborsa il 75 per cento delle spese riconosciute se, alla prima
-apparizione di un organismo nocivo particolarmente pericoloso, il pericolo di diffusione di questo organismo è particolarmente elevato e la probabilità di eliminarlo è
-nel caso in questione ancora elevata.
+apparizione di un organismo nocivo particolarmente pericoloso, il pericolo di
+diffusione di questo organismo è particolarmente elevato e la probabilità di eliminarlo è nel caso in questione ancora elevata.
 
 Art. 38
 
@@ -1098,20 +1147,21 @@ Le quote doganali a destinazione vincolata stabilite nell’allegato 1 dell’or
 del 7 dicembre 199812 concernente l’importazione di prodotti agricoli sono destinate
 al fondo fitosanitario.
 
-Sezione 3: Disposizioni particolari applicabili alle foreste
-Art. 39
-Gli aiuti finanziari per le misure di protezione delle essenze forestali sono disciplinati dagli articoli 44 e 45 dell’ordinanza del 30 novembre 199213 sulle foreste.
+11
 12
-13
 
 16
 
+RS 916.013
 RS 916.01
-RS 921.01
 
 Protezione dei vegetali
 
 916.20
+
+Sezione 3: Disposizioni particolari applicabili alle foreste
+Art. 39
+Gli aiuti finanziari per le misure di protezione delle essenze forestali sono disciplinati dagli articoli 44 e 45 dell’ordinanza del 30 novembre 199213 sulle foreste.
 
 Capitolo 7: Organizzazione ed esecuzione
 Art. 40
@@ -1125,9 +1175,9 @@ produttrice.
 
 cazioni (DATEC) è competente per gli ambiti degli alberi e degli arbusti forestali
 all’interno e all’esterno delle foreste e delle piante selvatiche minacciate.
-3 Il DFE o il DATEC, a seconda delle competenze stabilite ai capoversi 1 e 2, ade-
+3 Il DFE o il DATEC, a seconda delle competenze stabilite ai capoversi 1 e 2,
 
-guano gli allegati 1-5 onde:
+adeguano gli allegati 1-5 onde:
 a.
 
 impedire l’introduzione o la diffusione in Svizzera di un nuovo organismo
@@ -1148,8 +1198,9 @@ tenere conto dell’evoluzione della situazione fitosanitaria in Svizzera.
 4 Nei casi in cui il DFE e il DATEC sono egualmente competenti per gli adegua-
 
 menti di cui al capoverso 3, il DFE modifica gli allegati 1-5 d’intesa con il DATEC.
-5 Il DFE e il DATEC coordinano le loro attività nell’applicazione della presente ordinanza.
+5 Il DFE e il DATEC coordinano le loro attività nell’applicazione della presente
 
+ordinanza.
 Art. 41
 
 Competenze degli uffici federali
@@ -1160,19 +1211,31 @@ zioni che ne derivano negli ambiti delle piante agricole coltivate e dell’orti
 produttrice.
 2 L’UFAFP è competente per l’applicazione della presente ordinanza e delle disposizioni che ne derivano negli ambiti degli alberi e degli arbusti forestali all’interno e
 all’esterno delle foreste nonché delle piante selvatiche minacciate.
-3 Nei casi in cui le decisioni di applicazione concernono ambedue gli ambiti di competenza menzionati ai capoversi 1 e 2, l’UFAG decide d’intesa con l’UFAFP.
+3 Nei casi in cui le decisioni di applicazione concernono ambedue gli ambiti di
+competenza menzionati ai capoversi 1 e 2, l’UFAG decide d’intesa con l’UFAFP.
 4 L’UFAG assicura la coordinazione e i contatti nelle questioni d’ordine fitosanitario
 a livello internazionale.
-5 L’UFAG e l’UFAFP collaborano per assicurare un’applicazione uniforme e coerente della presente ordinanza.
-6 L’ufficio competente può prescrivere l’adozione di misure preventive come quelle
-previste agli articoli 4, 5, 16 o 25-28, se nuovi organismi nocivi particolarmente pericolosi non menzionati negli allegati 1 o 2 appaiono per la prima volta o se, in seguito a un inasprimento della situazione fitosanitaria in un Paese dovuto alla presenza di un organismo nocivo particolarmente pericoloso, l’importazione di determinate
-merci originarie di tale Paese comporta un pericolo fitosanitario per la Svizzera intera o per una parte della Svizzera. La proposta di adeguamento degli allegati interessati è sottoposta il più presto possibile al dipartimento competente.
+
+13
+
+RS 921.01
 
 17
 
 916.20
 
 Agricoltura
+
+5 L’UFAG e l’UFAFP collaborano per assicurare un’applicazione uniforme e
+coerente della presente ordinanza.
+6 L’ufficio competente può prescrivere l’adozione di misure preventive come quelle
+previste agli articoli 4, 5, 16 o 25-28, se nuovi organismi nocivi particolarmente
+pericolosi non menzionati negli allegati 1 o 2 appaiono per la prima volta o se, in
+seguito a un inasprimento della situazione fitosanitaria in un Paese dovuto alla
+presenza di un organismo nocivo particolarmente pericoloso, l’importazione di
+determinate merci originarie di tale Paese comporta un pericolo fitosanitario per la
+Svizzera intera o per una parte della Svizzera. La proposta di adeguamento degli
+allegati interessati è sottoposta il più presto possibile al dipartimento competente.
 
 Art. 42
 
@@ -1183,7 +1246,8 @@ Compiti degli uffici federali
 a.
 
 determinano le misure di protezione da adottare contro l’apparizione e la
-diffusione di organismi nocivi particolarmente pericolosi all’interno del Paese e sorvegliano l’esecuzione di tali misure;
+diffusione di organismi nocivi particolarmente pericolosi all’interno del
+Paese e sorvegliano l’esecuzione di tali misure;
 
 b.
 
@@ -1202,11 +1266,14 @@ delle organizzazioni professionali interessate;
 
 e.
 
-trasmettono ai Cantoni e alle organizzazioni professionali informazioni concernenti l’apparizione di organismi nocivi particolarmente pericolosi, mettono a disposizione il relativo materiale di informazione e formano i responsabili;
+trasmettono ai Cantoni e alle organizzazioni professionali informazioni
+concernenti l’apparizione di organismi nocivi particolarmente pericolosi,
+mettono a disposizione il relativo materiale di informazione e formano i responsabili;
 
 f.
 
-esercitano l’alta vigilanza sulle attività dei servizi cantonali e dei servizi incaricati nell’ambito della presente ordinanza.
+esercitano l’alta vigilanza sulle attività dei servizi cantonali e dei servizi
+incaricati nell’ambito della presente ordinanza.
 
 2 Se un’azienda produce sia piante agricole o ornamentali che piante forestali, gli
 uffici evitano la duplicazione dei controlli.
@@ -1226,10 +1293,18 @@ b.
 
 le attività che gli sono delegate.
 
-2 Il Servizio fitosanitario federale si compone di collaboratori dell’UFAG e del-
+2 Il
 
-l’UFAFP.
+Servizio fitosanitario federale si compone di collaboratori dell’UFAG e
+dell’UFAFP.
+
+18
+
+Protezione dei vegetali
+
 Art. 44
+
+916.20
 
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
 
@@ -1245,13 +1320,6 @@ nella presente ordinanza contro gli organismi nocivi particolarmente pericolosi
 all’interno del Paese, nella misura in cui tali misure non rientrano nella competenza
 diretta degli uffici competenti. Coordinano le loro attività con gli altri Cantoni e con
 gli uffici competenti.
-
-18
-
-Protezione dei vegetali
-
-916.20
-
 2 I servizi cantonali:
 
 a.
@@ -1264,7 +1332,8 @@ collaborano all’esecuzione delle misure volte a stabilire la situazione fitosa
 
 c.
 
-collaborano all’esecuzione delle misure preventive di cui all’articolo 41 capoverso 6;
+collaborano all’esecuzione delle misure preventive di cui all’articolo 41
+capoverso 6;
 
 d.
 
@@ -1273,15 +1342,16 @@ particolarmente pericolosi di cui è obbligatoria la notifica.
 
 3 I servizi cantonali informano regolarmente i produttori e gli altri ambienti interes-
 
-sati in merito all’apparizione e agli effetti concreti degli organismi nocivi particolarmente pericolosi. Danno informazioni, svolgono dimostrazioni e organizzano corsi affinché le misure di lotta in questione siano eseguite per tempo e correttamente.
-A tale scopo seguono le istruzioni dell’ufficio competente.
+sati in merito all’apparizione e agli effetti concreti degli organismi nocivi particolarmente pericolosi. Danno informazioni, svolgono dimostrazioni e organizzano
+corsi affinché le misure di lotta in questione siano eseguite per tempo e correttamente. A tale scopo seguono le istruzioni dell’ufficio competente.
 Art. 46
 
 Rilevamenti e controlli
 
 1 Gli organi incaricati dell’esecuzione delle misure fitosanitarie possono prescrivere
 
-i rilevamenti e i controlli richiesti per l’esecuzione della presente ordinanza, sempreché quest’ultima non disponga altrimenti.
+i rilevamenti e i controlli richiesti per l’esecuzione della presente ordinanza,
+sempreché quest’ultima non disponga altrimenti.
 2 A tale scopo tali organi e i loro incaricati possono chiedere le informazioni neces-
 
 sarie. Hanno accesso alle colture, alle aziende, ai fondi, ai locali amministrativi e ai
@@ -1300,7 +1370,13 @@ b.
 
 utilizzano a titolo professionale merci suscettibili di contenere tali organismi.
 
+19
+
+916.20
+
 Art. 47
+
+Agricoltura
 
 Altri organi
 
@@ -1315,23 +1391,19 @@ all’articolo 10 capoverso 1;
 b.
 
 organizzazioni di controllo indipendenti di cui all’articolo 180 della legge
-sull’agricoltura o all’articolo 32 della legge sulle foreste: controllo delle parcelle di produzione e rilascio dei passaporti delle piante di cui all’articolo 20;
-
-19
-
-916.20
+sull’agricoltura o all’articolo 32 della legge sulle foreste: controllo delle
+parcelle di produzione e rilascio dei passaporti delle piante di cui all’articolo 20;
 
 c.
-
-Agricoltura
 
 servizi cantonali competenti: controlli all’esportazione e rilascio dei passaporti delle piante di cui all’articolo 13.
 
 2 Le organizzazioni di controllo possono riscuotere tasse per coprire le loro spese.
 3 Gli organi di polizia competenti in virtù del diritto cantonale, nonché gli agenti
 
-doganali, della posta, delle ferrovie, delle compagnie di navigazione e degli aeroporti assistono gli organi incaricati dell’esecuzione delle misure fitosanitarie, nello
-svolgimento dei loro compiti.
+doganali, della posta, delle ferrovie, delle compagnie di navigazione e degli
+aeroporti assistono gli organi incaricati dell’esecuzione delle misure fitosanitarie,
+nello svolgimento dei loro compiti.
 Art. 48
 
 Tasse
@@ -1346,7 +1418,8 @@ degli orari di apertura previsti per il controllo fitosanitario;
 
 b.
 
-se la merce è oggetto del controllo approfondito di cui all’articolo 10 capoverso 3;
+se la merce è oggetto del controllo approfondito di cui all’articolo 10
+capoverso 3;
 
 c.
 
@@ -1362,11 +1435,11 @@ per il rilascio del passaporto sostitutivo di cui all’articolo 22;
 
 f.
 
-per i controlli approfonditi di cui all’articolo 20 capoversi 2 e 3, se vi è il sospetto che la merce sia contaminata.
+per i controlli approfonditi di cui all’articolo 20 capoversi 2 e 3, se vi è il
+sospetto che la merce sia contaminata.
 
-2 Se deve essere svolta un’analisi conformemente all’articolo 10 capoverso 3, le spe-
-
-se complessive sono a carico dell’importatore.
+2 Se deve essere svolta un’analisi conformemente all’articolo 10 capoverso 3, le
+spese complessive sono a carico dell’importatore.
 3 Per il rilascio di certificati fitosanitari per l’esportazione è riscossa una tassa di
 
 20 franchi e una tassa di 50 centesimi per chilometro per le spese di trasporto. Se la
@@ -1374,23 +1447,19 @@ durata del lavoro supera un ora, è fatturato conformemente al capoverso 1.
 4 Per le attività svolte nell’ambito dell’importazione, l’ufficio doganale può riscuote-
 
 re le tasse di cui al capoverso 1.
-5 Una tassa di 20 franchi è riscossa, con riserva di disposizioni che prescrivono con-
-
-trolli supplementari, per la concessione dell’autorizzazione di importazione di cui
-all’articolo 5.
-6 Del rimanente, all’ambito agricolo si applica l’ordinanza del 18 ottobre 200014
-
-sulle tasse UFAG.
-
-14
+5 Una tassa di 20 franchi è riscossa, con riserva di disposizioni che prescrivono
+controlli supplementari, per la concessione dell’autorizzazione di importazione di
+cui all’articolo 5.
 
 20
-
-RS 910.11
 
 Protezione dei vegetali
 
 916.20
+
+6 Del rimanente, all’ambito agricolo si applica l’ordinanza del 18 ottobre 200014
+
+sulle tasse UFAG.
 
 Capitolo 8: Procedura di opposizione
 Art. 49
@@ -1409,7 +1478,8 @@ l’ordinanza del 5 marzo 196215 sulla protezione dei vegetali;
 
 2.
 
-l’ordinanza del DFE del 25 gennaio 198216 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale;
+l’ordinanza del DFE del 25 gennaio 198216 concernente l’obbligo di
+segnalare i fitofagi e le malattie di pericolo generale;
 
 3.
 
@@ -1437,10 +1507,8 @@ Art. 51
 Diritto vigente: modifiche
 
 Gli atti normativi seguenti sono modificati come segue:
-1. Ordinanza del 19 agosto 1981 21 sulla conservazione delle specie
-Art. 2 cpv. 1
-...
 
+14
 15
 
 16
@@ -1448,8 +1516,8 @@ Art. 2 cpv. 1
 18
 19
 20
-21
 
+RS 910.11
 [RU 1962 202 801, 1968 1453 n. II cpv. 2 n. 9, 1972 2700, 1974 1227, 1977 931,
 1979 750, 1982 1508, 1984 298, 1985 670 n. I 9, 1986 1420, 1989 86 300, 1990 770,
 1993 104 art. 43 n. 1, 1995 2006 4932 art. 3 n. 16 5627, 1997 1219, 1999 303 n. I 15,
@@ -1459,7 +1527,6 @@ Art. 2 cpv. 1
 [RU 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 n. I 17]
 [RU 1987 918, 1996 102]
 [RU 1993 104 706, 1995 4932 art. 3 n. 19, 2000 703 n. II 18]
-RS 453. La modificazione qui appresso è inserita nell’O menzionata.
 
 21
 
@@ -1467,6 +1534,9 @@ RS 453. La modificazione qui appresso è inserita nell’O menzionata.
 
 Agricoltura
 
+1. Ordinanza del 19 agosto 1981 21 sulla conservazione delle specie
+Art. 2 cpv. 1
+...
 2. Ordinanza del 25 agosto 1999 22 sull’emissione deliberata nell’ambiente
 Art. 2 cpv. 5
 ...
@@ -1484,28 +1554,28 @@ Art. 1 lett. d
 ...
 Art. 13 cpv. 1 bis
 ...
+
+21
+22
+23
+24
+
+22
+
+RS 453. La modificazione qui appresso è inserita nell’O menzionata.
+RS 814.911. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+Protezione dei vegetali
+
+916.20
+
 5. Ordinanza del 18 ottobre 2000 25 concernente le tasse dell’Ufficio federale
 dell’agricoltura
 Art. 2 cpv. 2 bis
 ...
-
-22
-23
-24
-25
-
-22
-
-RS 814.911. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 921.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 916.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
-
-Protezione dei vegetali
-
 Art. 52
-
-916.20
 
 Disposizioni transitorie
 
@@ -1519,12 +1589,18 @@ so 1 possono essere messe in commercio senza tale passaporto fino al 31 marzo
 3 Se una merce, importata o prodotta al di fuori di una zona protetta in Svizzera e
 
 che necessita di un passaporto delle piante conformemente all’articolo 17 capoverso 2, è destinata a essere messa in commercio in una zona protetta, può essere messa
-in commercio senza tale passaporto sino al 15 settembre 2001. Le aziende che mettono in commercio tali merci inoltrano la domanda di omologazione entro il 15 luglio 2001.
+in commercio senza tale passaporto sino al 15 settembre 2001. Le aziende che
+mettono in commercio tali merci inoltrano la domanda di omologazione entro il
+15 luglio 2001.
 Art. 53
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
+
+25
+
+RS 910.11. La modificazione qui appresso è inserita nell’O menzionata.
 
 23
 
@@ -2086,7 +2162,8 @@ Nuova Zelanda e Uruguay
 
 30
 
-Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945).
+Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945) e giusta il n. I
+dell’O del DFE del 13 mar. 2003 (RU 2003 548).
 
 916.20
 
@@ -2645,16 +2722,19 @@ Specie
 
 36
 
-Cantoni di GE, VD,
 Erwinia amylovora (Burr.) Parti di vegetali, ad eccezione dei
-Winsl. et al.
-frutti, delle sementi e dei vegetali de- VS, FR, JU, BE (ad
-stinati alla piantagione, ma compreso eccezione dei Distretti
-il polline vivo per l’impollinazione di di Signau e TrachselChaenomeles Lindl., Crataegus L., wald), TI e GR
-Cydonia Mill., Eriobotrya Lindl.,
-Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. e Sorbus L. tranne
-Sorbus intermedia (Ehrh.) Pers.
+Cantoni di VD, VS,
+Winsl. et al
+frutti, delle sementi e dei vegetali de- FR, BE (ad eccezione
+stinati alla piantagione, ma
+dei distretti di Signau
+compreso il polline vivo per
+e Trachselwald), TI e
+l’impollinazione di Chaenomeles
+GR
+Lindl., Crataegus L., Cydonia Mill.,
+Eriobotrya Lindl., Malus Mill.,
+Mespilus L., Pyracantha Roem., Pyrus L. e Sorbus L. tranne Sorbus intermedia (Ehrh.) Pers.
 
 916.20
 
@@ -2730,7 +2810,8 @@ membri dell’Unione europea
 Tutti i Paesi, ad eccezione degli stati
 membri dell’Unione europea
 
-Aggiornato giusta il n. I dell'O del DFE del 15 apr. 2002 (RU 2002 945).
+Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945) e giusta il n. I
+dell’O del DFE del 13 mar. 2003 (RU 2003 548).
 
 37
 
@@ -2815,21 +2896,24 @@ Descrizione
 Zone protette
 
 Fermi restando i divieti applicabili, a seconda
-Cantoni di GE, VD, VS, FR, JU, BE
-dei casi, ai vegetali di cui ai punti 9, 9.1, 9.2 e
-(ad eccezione dei Distretti di Signau e
-18 parte A allegato 3, vegetali e polline vivo per Trachselwald), TI e GR
+Cantoni di VD, VS, FR, BE (ad eccedei casi, ai vegetali di cui ai punti 9, 9.1, 9.2 e
+zione dei distretti di Signau e Tra18 parte A allegato 3, vegetali e polline vivo per chselwald), TI e GR
 l’impollinazione di: Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem., Pyrus L.
 e Sorbus L. ad eccezione di Sorbus intermedia
 (Ehrh.) Pers., ad eccezione dei frutti e delle sementi, originari di Paesi terzi non riconosciuti indenni da Erwinia amylovora (Burr.) Winsl. et al.
 o di zone degli stati membri dell’Unione europea
 diversi da quelli dichiarati ufficialmente come zona protetta per quanto riguarda Erwinia amylovora (Burr.) Winsl. et al. o che sono stati prodotti
-oppure, in caso di trasferimento, mantenuti in un
-campo diverso da uno situato in una zona assoggettata a un sistema di lotta ufficialmente approvato e controllato finalizzato a minimizzare il rischio di diffusione di Erwinia amylovora (Burr.)
-Winsl. et al. a partire dalla quale i vegetali citati
-possono essere introdotti nelle zone protette degli
-stati membri dell’Unione europea per quanto riguarda Erwinia amylovora (Burr.) Winsl. et al.
+oppure, in caso di trasferimento,
+mantenuti in un campo diverso da uno situato in
+una zona assoggettata a un sistema di lotta
+ufficialmente approvato e controllato finalizzato a
+minimizzare il rischio di diffusione di Erwinia
+amylovora (Burr.) Winsl. et al. a partire dalla
+quale i vegetali citati possono essere introdotti
+nelle zone protette degli stati membri dell’Unione
+europea per quanto riguarda Erwinia amylovora
+(Burr.) Winsl. et al
 
 39
 
@@ -2912,7 +2996,8 @@ e presenta un tenore di umidità inferiore al
 20 %, espresso in percentuale di materia secca,
 raggiunto al momento della lavorazione.
 
-Aggiornato giusta il n. I dell'O del DFE del 15 apr. 2002 (RU 2002 945).
+Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), e giusta il n. I
+dell’O del DFE del 13 mar. 2003 (RU 2003 548).
 
 916.20
 
@@ -5260,16 +5345,17 @@ Esigenze particolari
 Zona(e) protetta(e)
 
 Vegetali e polline vivo per
-Cantoni di GE,
+Cantoni di VD,
 l’impollinazione di:
-VD, VS, FR,
-JU, BE (ad ecChaenomeles Lindl., Crataegus
-cezione dei DiL., Cydonia Mill., Eriobotrya
-stretti di SiLindl., Malus Mill.,
-gnau e TraMespilus L., Pyracantha
+VS, FR, BE (ad
+eccezione dei
+Chaenomeles Lindl., Crataegus
+distretti di SiL., Cydonia Mill., Eriobotrya
+gnau e TraLindl., Malus Mill.,
 chselwald), TI
-Roem., Pyrus L. e
+Mespilus L., Pyracantha
 e GR
+Roem., Pyrus L. e
 Sorbus L. tranne Sorbus intermedia (Ehrh.) Pers.,
 ad eccezione dei frutti e
 delle semenze
