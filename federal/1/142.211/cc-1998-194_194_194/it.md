@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS)"
 short: "OEnS"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20011001-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’entrata e la notificazione degli stranieri
 (OEnS)
-del 14 gennaio 1998 (Stato 2 ottobre 2001)
+del 14 gennaio 1998 (Stato 29 gennaio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 3 capoverso 1 e 25 capoverso 1 della legge federale
@@ -139,10 +139,10 @@ e.
 
 i passeggeri del traffico di linea aereo concessionato che si trovano in transito giusta l’articolo 5 capoversi 1 e 3.
 
-2 Se sono adempite le condizioni d’entrata giusta l’articolo 1 e segnatamente se è ga-
+2 Se sono adempite le condizioni d’entrata giusta l’articolo 1 e segnatamente se è
+garantita la partenza dal Paese entro i termini previsti, per l’entrata in vista di un
+soggiorno che non superi tre mesi e il cui scopo è conforme all’articolo 11 capoverso 1, non necessitano inoltre di un visto:4
 
-rantita la partenza dal Paese entro i termini previsti, per l’entrata in vista di un soggiorno che non superi tre mesi e il cui scopo è conforme all’articolo 11 capoverso 1,
-non necessitano inoltre di un visto:4
 a.5 i cittadini di Stati con i quali esistono relativi accordi bilaterali o multilaterali nonché i cittadini di Argentina, Australia, Brasile, Canada, El Salvador,
 Guatemala, Guyana, Messico, Nicaragua, Stati Uniti d’America, Sudafrica,
 Uruguay e Venezuela;
@@ -326,9 +326,9 @@ Visto
 1 Un visto può essere rilasciato agli stranieri che adempiono le condizioni d’entrata
 
 di cui all’articolo 1.
-2 Il visto è apposto sul documento di viaggio dello straniero, con contrassegno di si-
+2 Il visto è apposto sul documento di viaggio dello straniero, con contrassegno di
 
-curezza, quale attestazione di controllo. Esso contiene informazioni sullo scopo del
+sicurezza, quale attestazione di controllo. Esso contiene informazioni sullo scopo del
 viaggio e del soggiorno, il termine di utilizzo, il numero di passaggi del confine e la
 durata del soggiorno, nonché, se del caso, ulteriori condizioni.
 3 Per gruppi compatti può essere rilasciato un visto collettivo a condizione che i
@@ -338,17 +338,22 @@ Art. 9a14
 
 Impronte digitali
 
-1 Le rappresentanze svizzere all’estero e i posti di confine sono autorizzati a pren-
+1 Le rappresentanze svizzere all’estero e i posti di confine sono autorizzati, nel qua-
 
-dere le impronte digitali di stranieri che depositano una domanda di visto e la cui
-identità è incerta.
-2 Le impronte digitali non possono essere registrate in una banca dati elettronica. Es-
+dro delle direttive dell’Ufficio, a rilevare le impronte digitali di stranieri:
+a.
 
-se sono confrontate con le impronte digitali nel sistema AFIS (Sistema automatico
-d’identificazione delle impronte digitali) e possono essere conservate al massimo per
-sei mesi. L’Ufficio designa il servizio incaricato di distruggerle.
-3 L’Ufficio disciplina i dettagli in una direttiva.
+di cui non è certa l’identità, e
 
+b.
+
+se è necessario per un procedimento della polizia degli stranieri, in particolare per controllare le condizioni d’entrata e per evitare abusi.
+
+2 La trasmissione e la registrazione delle impronte digitali nonché il trattamento dei
+
+dati personali corrispondenti sono effettuati secondo gli articoli 4 lettere c, e, f, 8
+lettera e, 12, 13 capoverso 1 e 17 capoverso 2 dell’ordinanza del 21 novembre
+200115 sul trattamento dei dati segnaletici.
 Art. 10
 
 Richiesta del visto
@@ -356,14 +361,15 @@ Richiesta del visto
 1 Lo straniero deve presentare la richiesta del visto, mediante l’apposito modulo,
 
 presso la rappresentanza svizzera competente nel luogo di domicilio. L’Ufficio determina le eccezioni.
-2 Alla richiesta del visto vanno allegati il documento di viaggio nonché, su do-
-
-manda, altri documenti atti a comprovare lo scopo e le circostanze del soggiorno
-previsto o del transito previsto.
 
 14
 
-Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661).
+15
+
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661). Nuovo testo giusta l’art. 19
+dell’O del 21 nov. 2001 sul trattamento dei dati segnaletici, in vigore dal 1° gen. 2002
+(RS 361.3).
+RS 361.3
 
 5
 
@@ -371,6 +377,10 @@ Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661).
 
 Cittadinanza. Domicilio. Dimora
 
+2 Alla richiesta del visto vanno allegati il documento di viaggio nonché, su do-
+
+manda, altri documenti atti a comprovare lo scopo e le circostanze del soggiorno
+previsto o del transito previsto.
 3 Per l’ottenimento di un visto di transito, lo straniero deve adempiere le condizioni
 d’entrata di cui all’articolo 1 nonché:
 
@@ -399,29 +409,21 @@ b.
 
 visita;
 
-c.15 formazione teorica;
-d.16 colloqui d’affari;
-e.17 cure mediche o soggiorno di cura;
-f.18 partecipazione a manifestazioni di carattere scientifico, economico, culturale, religioso o sportivo;
-g.19 attività di autista al servizio di un’impresa con sede all’estero, in occasione
+c.16 formazione teorica;
+d.17 colloqui d’affari;
+e.18 cure mediche o soggiorno di cura;
+f.19 partecipazione a manifestazioni di carattere scientifico, economico, culturale, religioso o sportivo;
+g.20 attività di autista al servizio di un’impresa con sede all’estero, in occasione
 di trasporti di persone o merci in Svizzera o attraverso la Svizzera (transito);
-h.20 attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’ordinanza d’esecuzione del 1° marzo 194921 della legge federale concernente
+h.21 attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’ordinanza d’esecuzione del 1° marzo 194922 della legge federale concernente
 la dimora e il domicilio degli stranieri, ODDS);
-i.22 attività lucrativa senza assunzione d’impiego, nella misura in cui essa non
+i.23 attività lucrativa senza assunzione d’impiego, nella misura in cui essa non
 superi gli otto giorni in un periodo di 90 giorni (art. 2 cpv. 4 e 6 ODDS).
 2 Per un soggiorno più lungo o con altri scopi, la rappresentanza all’estero può rila-
 
 sciare il visto solo se autorizzata dall’autorità competente (art. 16-18).
 3 Lo straniero è vincolato dallo scopo del viaggio e del soggiorno stabiliti nel visto.
 
-Art. 12
-
-Termine di utilizzo
-
-Per il visto è stabilito un termine di utilizzo, secondo i bisogni del richiedente e previo esame della validità del documento di viaggio. Esso è di tre anni al massimo, ma
-non supera sei mesi se viene rilasciato per la prima volta.
-
-15
 16
 17
 18
@@ -429,6 +431,7 @@ non supera sei mesi se viene rilasciato per la prima volta.
 20
 21
 22
+23
 
 6
 
@@ -443,9 +446,15 @@ Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325).
 
 Entrata e notificazione degli stranieri
 
-Art. 13
+Art. 12
 
 142.211
+
+Termine di utilizzo
+
+Per il visto è stabilito un termine di utilizzo, secondo i bisogni del richiedente e previo esame della validità del documento di viaggio. Esso è di tre anni al massimo, ma
+non supera sei mesi se viene rilasciato per la prima volta.
+Art. 13
 
 Visto di ritorno
 
@@ -527,8 +536,8 @@ transitano in Svizzera in veste ufficiale;
 c.
 
 le persone che godono di privilegi e immunità, in virtù delle Convenzioni di
-Vienna del 18 aprile 196123 sulle relazioni diplomatiche e del 24 aprile
-196324 sulle relazioni consolari o in virtù di accordi di sede con la Svizzera.
+Vienna del 18 aprile 196124 sulle relazioni diplomatiche e del 24 aprile
+196325 sulle relazioni consolari o in virtù di accordi di sede con la Svizzera.
 
 2 Il DFAE può, in casi particolari e d’intesa con l’Ufficio, autorizzare altri servizi,
 
@@ -553,7 +562,7 @@ Competenze dell’Ufficio
 1 Il rilascio del visto compete all’Ufficio. Sono salve le competenze del DFAE di cui
 
 all’articolo 16, dell’Ufficio federale dei rifugiati di cui agli articoli 13b, 13c e 13d
-della legge sull’asilo del 5 ottobre 197925 e delle autorità cantonali di polizia degli
+della legge sull’asilo del 5 ottobre 197926 e delle autorità cantonali di polizia degli
 stranieri se il soggiorno previsto necessita di un permesso di dimora.
 2 L’Ufficio è competente per tutti i compiti non assegnati a un’altra autorità federale,
 e in particolare per il disciplinamento dell’obbligo di consultazione nel caso singolo,
@@ -567,9 +576,9 @@ di controllo alla frontiera
 
 1 Fatti salvi gli articoli 16 e 18, le rappresentanze all’estero rilasciano autonomamente il visto su incarico dell’Ufficio:
 
-23
 24
 25
+26
 
 8
 
@@ -594,9 +603,9 @@ b.
 per una o più entrate relative a un soggiorno che non superi i tre mesi giusta
 l’articolo 11 capoverso 1 (visto d’entrata).
 
-2 Eccezionalmente gli organi di controllo alla frontiera possono rilasciare il visto se-
+2 Eccezionalmente gli organi di controllo alla frontiera possono rilasciare il visto
 
-condo le istruzioni dell’Ufficio.
+secondo le istruzioni dell’Ufficio.
 Art. 20
 
 Sorveglianza
@@ -641,8 +650,8 @@ mazione non verrà prolungato o rinnovato, oppure non sarà più valido, deve fa
 immediata e spontanea comunicazione all’autorità cantonale competente.
 3 Rimangono salve le più severe disposizioni in materia di notificazione della LDDS
 
-e della relativa ordinanza d’esecuzione del 1° marzo 194926.
-26
+e della relativa ordinanza d’esecuzione del 1° marzo 194927.
+27
 
 RS 142.201
 
@@ -677,7 +686,7 @@ Svizzera, segnatamente alle autorità seguenti:
 
 a.
 
-...27;
+...28;
 
 b.
 
@@ -685,7 +694,7 @@ Ufficio federale di polizia;
 
 c.
 
-Segretariato di Stato dell’economia (Seco)28;
+Segretariato di Stato dell’economia (Seco)29;
 
 d.
 
@@ -707,8 +716,8 @@ Collaborazione con imprese di trasporto di persone
 
 cessionato transfrontaliero, segnatamente:
 
-27
 28
+29
 
 10
 
@@ -755,12 +764,12 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 10 aprile 194629 concernente l’entrata e la notificazione degli stranieri è abrogata.
+L’ordinanza del 10 aprile 194630 concernente l’entrata e la notificazione degli stranieri è abrogata.
 Art. 30
 
 Modifica del diritto vigente
 
-L’ordinanza sulle tasse LDDS del 20 maggio 198730 è modificata come segue:
+L’ordinanza sulle tasse LDDS del 20 maggio 198731 è modificata come segue:
 Art. 15 cpv. 1 lett. a e 5
 ...
 Art. 31
@@ -769,8 +778,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 1998.
 
-29
 30
+31
 
 [CS 1 135 ; RU 1988 126, 1992 1266, 1993 2024, 1994 1453 art. 12 cpv. 2, 1996 894,
 1997 2442]
