@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 20 novembre 2001)
+du 12 décembre 1995 (Etat le 24 décembre 2002)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -50,11 +50,6 @@ a.
 
 b.
 
-1
-2
-3
-4
-
 états-majors de bataillon, de groupe, de groupe d’exploitation,
 du corps des pilotes de pointage, du service des avalanches de
 l’armée, pour chaque unité subordonnée pendant le service.
@@ -65,11 +60,16 @@ unités et détachements de toutes les armes
 
 75.—
 
+RO 1996 388
+1
 Nouvelle dénomination selon l’ACF du 19 nov. 1997 (non publié). Il a été tenu compte
 de cette modification dans tout le présent texte.
+2
 RS 510.301
+3
 Nouvelle teneur selon le ch. I de l’O du DDPS du 2 oct. 1996, en vigueur depuis
 le 1er janv. 1997 (RO 1997 2756).
+4
 Abrogées par le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
 
 1
@@ -315,15 +315,8 @@ par coup:
 Section 410 ...
 Art. 13
 
-Chapitre 5
+Chapitre 511 ...
 Art. 14
-
-Voyages et transports
-Prix des billets pour les parcours à l’étranger
-(art. 117, al. 2, OAA)
-
-Le prix des billets (aller et retour) pour les parcours à l’étranger des militaires qui
-accomplissent un service d’instruction autre que l’école de recrues peuvent être remboursés par l’Office fédéral des exploitations des Forces terrestres jusqu’à concurrence de 800 francs.
 
 Chapitre 6
 Art. 15
@@ -351,14 +344,16 @@ le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en é
 linge d’hôpital, les autres frais accessoires, ainsi que, en général, l’assurance-responsabilité civile.
 
 10
+11
 
 Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
+Abrogé par le ch. I de l'O du DDPS du 21 nov. 2002 (RO 2002 4203).
 
 5
 
 510.301.1
 
-Art. 1611
+Art. 1612
 
 Organisation et administration
 
@@ -411,7 +406,7 @@ Subsistance
 La subsistance en nature ou en espèces pour les chiens militaires est de 5 francs par
 chien et par jour.
 
-11
+12
 
 6
 
@@ -432,21 +427,24 @@ de l’Etat-major général, pour les activités hors du service avec un chien m
 de 200 francs.
 
 Chapitre 8
-Art. 23
 
 Véhicules
+
+Art. 2313
+
 Indemnité kilométrique
 (art. 145 OAA)
 
-Les indemnités d’utilisation de véhicules à moteur privés sont, par kilomètre de
+Les indemnités pour l’usage de véhicules à moteur privés sont, par kilomètre de
 voyage de service et indépendamment de la cylindrée, de:
 a.
 
-50 centimes pour les voitures;
+60 centimes pour les voitures;
 
 b.
 
-15 centimes pour les motocycles et les scooters (motocycles légers et cyclomoteurs compris).
+25 centimes pour les motocycles et les scooters (y compris les motocycles
+légers et les cyclomoteurs).
 
 Art. 24
 
@@ -506,10 +504,13 @@ Fr.
 
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pression ni des installations de jets de vapeur.
 
-Art. 2512
+Art. 2514
 
-12
+13
+14
 
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4203).
 Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
 
 7
@@ -526,7 +527,7 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS13 du 15 août 198614 sur l’administration de l’armée est
+L’ordonnance du DDPS15 du 15 août 198616 sur l’administration de l’armée est
 abrogée.
 Art. 27
 
@@ -534,8 +535,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-13
-14
+15
+16
 
 8
 
