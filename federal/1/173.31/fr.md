@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des commissions fédérales de recours et d’arbitrage
 
 173.31
 
-du 3 février 1993 (Etat le 28 décembre 2001)
+du 3 février 1993 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 71a à 71c de la loi fédérale du 20 décembre 1968
@@ -25,11 +25,17 @@ du 4 octobre 19912 de la loi fédérale d’organisation judiciaire du 16 décem
 (OJ),
 arrête:
 
-Section 1: Champ d’application
+Section 1
+
+Champ d’application
+
 Art. 1
 La présente ordonnance règle l’organisation et la procédure des commissions fédérales de recours et d’arbitrage (ci-après: commissions), dont la liste figure à l’annexe 1.
 
-Section 2: Organisation
+Section 2
+
+Organisation
+
 Art. 2
 
 Composition
@@ -87,7 +93,8 @@ vice régis par le droit fédéral.
 2 Les juges suppléants et le personnel administratif du Tribunal fédéral et du Tribu-
 
 nal fédéral des assurances ne peuvent faire partie d’une commission qui statue
-comme autorité inférieure. Pour faire partie d’une autre commission, ils doivent obtenir l’autorisation du tribunal dont ils relèvent.
+comme autorité inférieure. Pour faire partie d’une autre commission, ils doivent
+obtenir l’autorisation du tribunal dont ils relèvent.
 3 Les personnes au service d’une autorité cantonale ne peuvent faire partie d’une
 commission dont la compétence s’étend au domaine d’activité de cette autorité.
 4 Les juges ne peuvent exercer aucune activité susceptible de compromettre l’ac-
@@ -220,7 +227,8 @@ montant de 5000 francs;
 
 b.
 
-le refus d’entrer en matière sur des recours ou des actions manifestement irrecevables;
+le refus d’entrer en matière sur des recours ou des actions manifestement
+irrecevables;
 
 c.
 
@@ -265,7 +273,7 @@ et d’arbitrage
 cielle en l’espace d’une année ne justifie pas l’engagement de personnel pour une
 fraction déterminée de la durée de travail hebdomadaire, le département peut, pour la
 langue concernée, indemniser selon les besoins un secrétaire-juriste ou d’autres personnes du secrétariat, dans la mesure où il n’est pas possible d’instaurer avec une
-autre commission un secrétariat commun10.
+autre commission un secrétariat commun.10
 Art. 12
 
 Secrétaires-juristes
@@ -285,9 +293,9 @@ c.
 
 gestion de la documentation, information des juges et mise à jour rédactionnelle des décisions destinées à la publication.
 
-2 Les juges chargés de l’instruction peuvent demander le concours de secrétaires-ju-
+2 Les juges chargés de l’instruction peuvent demander le concours de secrétaires-
 
-ristes.
+juristes.
 3 Les secrétaires-juristes ont voix consultative lors des débats dont ils tiennent le
 
 procès-verbal.
@@ -301,10 +309,10 @@ Information
 1 La commission informe le public de sa jurisprudence. Elle publie notamment des
 
 décisions de principe dans la «Jurisprudence des autorités administratives de la Confédération» ou, d’entente avec la Chancellerie fédérale, dans d’autres organes officiels ou non officiels qui diffusent des informations relatives à la juridiction administrative.
-2 Les noms des personnes intervenues en qualité de parties ou ayant représenté ex-
-
-clusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
+2 Les noms des personnes intervenues en qualité de parties ou ayant représenté
+exclusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
 personnes ne peuvent être divulgués qu’avec le consentement de ces dernières.
+
 Art. 14
 
 Coordination
@@ -388,12 +396,15 @@ RS 311.0
 Organisation et procédure des commissions fédérales de recours
 et d’arbitrage
 
-173.31
+Section 3
 
-Section 3: Procédure
+Procédure
+
 Art. 19
 
 Prescriptions particulières aux commissions d’arbitrage
+
+173.31
 
 1 Lorsque les commissions statuent en première instance en qualité de commissions
 
@@ -554,7 +565,10 @@ nes de dernière instance des établissements ou des entreprises autonomes de la
 commission de recours ou qu’ils ont participé à une procédure devant une commission d’arbitrage.
 2 Au demeurant, l’art. 103 OJ est applicable.
 
-Section 4: Entrée en vigueur
+Section 4
+
+Entrée en vigueur
+
 Art. 29
 1 Les dispositions d’organisation de la présente ordonnance entrent en vigueur le
 
@@ -604,8 +618,11 @@ Commission de recours EPF
 Commission de recours en matière d’encouragement de la recherche
 Commission de recours concernant la Fondation Pro Helvetia
 Commission de recours en matière d’assurance-vieillesse, survivants et invalidité
-pour personnes à l’étranger
-Commission de recours en matière de prévoyance professionnelle vieillesse, survivants et invalidité
+pour les personnes résidant à l’étranger
+Commission de recours en matière de prestations collectives de l’assurance-vieillesse
+et invalidité
+Commission de recours en matière de prévoyance professionnelle vieillesse,
+survi-vants et invalidité
 Commission de recours en matière de liste des spécialités de l’assurance-maladie
 Commission de recours en matière d’assurance-accidents
 Commission de recours en matière de produits thérapeutiques
@@ -613,6 +630,7 @@ Département fédéral de justice et police
 Commission de recours en matière de propriété intellectuelle
 Commission de recours en matière de surveillance des assurances privées
 Commission de recours en matière de maisons de jeu
+Commission de recours en matière d'intermédiaires en vue de l'adoption
 Département fédéral de la défense, de la protection de la population et des sports
 Commission de recours DDPS
 Commission de recours en matière de protection civile
@@ -624,8 +642,9 @@ Mise à jour selon l’art. 72 ch. 1 de l’O du 11 déc. 1995 sur les marchés 
 (RO 1997 2823), du 19 déc. 1997 (RO 1998 665), l’art. 28 ch. 2 de l’O du 25 nov. 1998
 sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 1999
 (RO 1999 3497), le ch. II de l’O du 22 nov. 2000 (RO 2000 2847), le ch. I de l’O du
-24 oct. 2001 (RO 2001 2747) et le ch. II 1 de l'O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
+24 oct. 2001 (RO 2001 2747), le ch. II 1 de l’O du 17 oct. 2001 (RO 2001 3294), le
+ch. I de l’O du 11 sept. 2002 (RO 2002 3635) et l'art. 25 de l'O du 29 nov. 2002 sur l'activité d'intermédiaire en vue de l'adoption, en vigueur depuis le 1er janv. 2003
+(RS 211.221.36).
 
 11
 
@@ -660,58 +679,24 @@ et d’arbitrage
 Annexe 2
 
 Abrogation d’autres actes législatifs
-1.
-
-Ordonnance du 1er avril 198721 concernant la Commission fédérale de
-recours en matière d’affermage
-
-2.
-
-Ordonnance du 1er octobre 198422 concernant la Commission fédérale de
+1. Ordonnance du 1er avril 198721 concernant la Commission fédérale de recours
+en matière d’affermage
+2. Ordonnance du 1er octobre 198422 concernant la Commission fédérale de
 recours en matière d’encouragement de la recherche
-
-3.
-
-Ordonnance du 15 juin 198123 concernant la Commission fédérale de recours
+3. Ordonnance du 15 juin 198123 concernant la Commission fédérale de recours
 pour la fondation Pro Helvetia
-
-4.
-
-Ordonnance du 26 janvier 197224 concernant la Commission de recours de
+4. Ordonnance du 26 janvier 197224 concernant la Commission de recours de
 l’Administration militaire fédérale
-
-5.
-
-Ordonnance du 12 novembre 198025 concernant la Commission de recours
-en matière de protection civile
-
-6.
-
-Ordonnance du 6 juillet 198326 sur l’organisation et la procédure de la
-Commission pour les réserves obligatoires
-
-7.
-
-Règlement du 11 janvier 195527 de la Commission de recours en matière de
+5. Ordonnance du 12 novembre 198025 concernant la Commission de recours en
+matière de protection civile
+6. Ordonnance du 6 juillet 198326 sur l’organisation et la procédure
+de la Commission pour les réserves obligatoires
+7. Règlement du 11 janvier 195527 de la Commission de recours en matière de
 réserves de crise
-
-8.
-
-Ordonnance du 3 septembre 197528 concernant diverses commissions de
+8. Ordonnance du 3 septembre 197528 concernant diverses commissions de
 recours (ODCR); Commission fédérale de recours en matière d’assurancevieillesse et survivants et invalidité pour les personnes résidant à l’étranger,
-Commission fédérale de recours de l’alcool, Commission fédérale de recours
-des blés et Commission fédérale de recours en matière de douane)
-
-9.
-
-Ordonnance du 12 novembre 198429 concernant la Commission fédérale de
-recours en matière de prévoyance professionnelle vieillesse, survivants et
-invalidité
-
-10. Ordonnance du 20 septembre 198230 concernant la Commission fédérale de
-recours pour la délimitation des zones
-11. Ordonnance du 17 mars 198031 concernant la Commission supérieure de
-recours en matière de contingentement laitier.
+Commission fédérale de recours de l’alcool, Commission fédérale de recours des
+blés et Commission fédérale de recours en matière de douane)
 
 21
 22
@@ -721,9 +706,6 @@ recours en matière de contingentement laitier.
 26
 27
 28
-29
-30
-31
 
 [RO 1987 614]
 [RO 1984 1097]
@@ -734,15 +716,35 @@ recours en matière de contingentement laitier.
 [RO 1955 52]
 [RO 1975 1642, 1976 991, 1978 447 2053 ch. II, 1983 1055 art. 13, 1992 2351,
 1993 208]
-[RO 1984 1444, 1990 604]
-[RO 1982 1729, 1991 1116 art. 12 ch. 2]
-[RO 1980 263]
 
 13
 
 173.31
 
 Autorités judiciaires fédérales
+
+9. Ordonnance du 12 novembre 198429 concernant la Commission fédérale de
+recours en matière de prévoyance professionnelle vieillesse, survivants et
+invalidité
+10. Ordonnance du 20 septembre 198230 concernant la Commission fédérale de
+recours pour la délimitation des zones
+11. Ordonnance du 17 mars 198031 concernant la Commission supérieure de
+recours en matière de contingentement laitier.
+
+29
+30
+31
+
+14
+
+[RO 1984 1444, 1990 604]
+[RO 1982 1729, 1991 1116 art. 12 ch. 2]
+[RO 1980 263]
+
+Organisation et procédure des commissions fédérales de recours
+et d’arbitrage
+
+173.31
 
 Annexe 3
 
@@ -771,18 +773,17 @@ Abrogés
 34
 35
 
-14
-
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 172.041.0. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 173.110.1. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
 RS 232.141. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-Organisation et procédure des commissions fédérales de recours
-et d’arbitrage
+15
 
 173.31
+
+Autorités judiciaires fédérales
 
 5. Ordonnance du 11 mai 197736 sur la protection des variétés
 Art. 47, al. 1
@@ -795,7 +796,8 @@ Art. 18, al. 2
 …
 Art. 19, al. 2
 …
-7. Ordonnance du 5 mai 198738 concernant les examens externes pour économistes d’entreprise
+7. Ordonnance du 5 mai 198738 concernant les examens externes pour
+économistes d’entreprise
 Art. 26, al. 1
 …
 8. Loi du 4 octobre 199139 sur les EPF
@@ -804,11 +806,14 @@ Abrogé
 9. Loi du 7 octobre 198340 sur la recherche (LR)
 Art. 14, al. 3
 Abrogé
+
 36
 37
 38
 39
 40
+
+16
 
 RS 232.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -818,11 +823,10 @@ RS 412.105.7. La modification mentionnée ci-dessous est insérée dans ladite o
 RS 414.110
 RS 420.1
 
-15
+Organisation et procédure des commissions fédérales de recours
+et d’arbitrage
 
 173.31
-
-Autorités judiciaires fédérales
 
 10. Loi fédérale du 17 décembre 196541 concernant la fondation Pro Helvetia
 Art. 11a, al. 4
@@ -852,18 +856,17 @@ Abrogé
 44
 45
 
-16
-
 RS 447.1
 RS 453. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 510.30. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
 RS 641.101
 RS 642.211
 
-Organisation et procédure des commissions fédérales de recours
-et d’arbitrage
+17
 
 173.31
+
+Autorités judiciaires fédérales
 
 15. Ordonnance du 11 septembre 196846 sur les installations de transport
 par conduites
@@ -891,6 +894,8 @@ Art. 33, al. 2, première phrase
 49
 50
 
+18
+
 [RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
 1993 879 annexe 3 ch. 15 2609, 1996 2418. RO 2000 746 art. 37]
 RS 823.331
@@ -899,11 +904,10 @@ RS 832.202
 1996 770, 1998 690. RO 1999 295 art. 4 let. a]
 [RO 1990 24, 1991 1063, 1992 478, 1993 1598 annexe 2 ch. 1. RO 1994 772 art. 25]
 
-17
+Organisation et procédure des commissions fédérales de recours
+et d’arbitrage
 
 173.31
-
-Autorités judiciaires fédérales
 
 20. Ordonnance du 1er novembre 198951 sur la terminologie agricole
 Art. 10, al. 2
@@ -932,8 +936,6 @@ Art. 8, première phrase
 54
 55
 
-18
-
 [RO 1989 2240. RO 1993 1598 art. 29]
 [RO 1991 1116. RO 1999 295 art. 1 let. c]
 [RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1,
@@ -943,10 +945,11 @@ let. b]
 1995 1978 art. 17 al. 2, 1996 2556, 1997 430 779. RO 1999 295 art. 4 let. d]
 [RO 1973 895, 1987 2495. RO 1995 2017 art. 20 let. b]
 
-Organisation et procédure des commissions fédérales de recours
-et d’arbitrage
+19
 
 173.31
+
+Autorités judiciaires fédérales
 
 25. Arrêté du Conseil fédéral du 17 mai 195756 sur l’importation de pommes et
 de poires de table
@@ -972,6 +975,8 @@ Art. 15, al. 2, deuxième phrase
 58
 59
 
+20
+
 [RO 1957 447, 1972 592, 1983 765, 1987 2495. RO 1995 2017 art. 20 let. c]
 [RO 1972 56 219, 1976 2042, 1980 355 ch. I 2, 1981 362, 1987 2498, 1993 1462,
 1995 2002, 1996 3087, 1997 1182 art. 15. RO 1999 295 art. 5 let. a]
@@ -979,11 +984,10 @@ Art. 15, al. 2, deuxième phrase
 1992 1547, 1993 2950, 1995 139. RO 1999 295 art. 3 let. a]
 [RO 1988 662, 1989 2240 art. 16, 1991 429 ch. I, II, 1992 483]
 
-19
+Organisation et procédure des commissions fédérales de recours
+et d’arbitrage
 
 173.31
-
-Autorités judiciaires fédérales
 
 29. Ordonnance du 20 avril 198360 instituant une contribution aux frais
 des détenteurs de bétail de la région de montagne et de la région préalpine
@@ -1012,8 +1016,6 @@ Art. 41, al. 1, deuxième phrase, al. 3, 4 et 5, première phrase
 63
 64
 
-20
-
 [RO 1983 490, 1987 637, 1991 1067, 1993 1598 annexe 2 ch. 2, 1994 379 1688 annexe
 ch. 3. RO 1999 295 art. 6 let. e]
 [RO 1980 1981, 1983 1545, 1985 685 ch. I 4, 1986 1568 art. 15, 1991 370 annexe ch. 21
@@ -1023,10 +1025,11 @@ RO 1999 295 art. 3 let. i]
 [RO 1989 461, 1990 799, 1995 2047 4926 5639. RO 1995 5246 art. 16]
 [RO 1990 286 1059, 1991 1125, 1992 946 2049. RO 1993 1631 art. 47]
 
-Organisation et procédure des commissions fédérales de recours
-et d’arbitrage
+21
 
 173.31
+
+Autorités judiciaires fédérales
 
 34. Ordonnance du 20 décembre 198965 sur le contingentement laitier dans
 les zones de montagne (OCLM)
@@ -1056,6 +1059,8 @@ Art. 7, première phrase
 68
 69
 
+22
+
 [RO 1990 303 1061, 1991 1128, 1992 949 2051. RO 1993 1649 art. 44]
 [RO 1990 46, 1991 434, 1993 1667, 1994 2064, 1996 777, 1998 6. RO 1999 295 art. 6
 let. d]
@@ -1063,11 +1068,10 @@ let. d]
 [RO 1972 2837. RO 1995 4656 art. 24 al. 2]
 [RO 1988 734. RO 1999 295 art. 2 let. o]
 
-21
+Organisation et procédure des commissions fédérales de recours
+et d’arbitrage
 
 173.31
-
-Autorités judiciaires fédérales
 
 39. Ordonnance du 20 avril 198870 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux (OITE)
@@ -1099,8 +1103,6 @@ Art. 9, al. 2
 73
 74
 
-22
-
 RS 916.443.11. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 [RO 1974 915, 1988 800 art. 89 ch. 5. RO 1995 3805 art. 32]
@@ -1109,10 +1111,11 @@ RS 916.472. La modification mentionnée ci-dessous est insérée dans ladite ord
 1996 1743 2446. RO 1998 1624 art. 34]
 [RO 1983 2763, 1987 2542, 1989 1922, 1992 1312. RO 1993 2763 art. 5 al. 1]
 
-Organisation et procédure des commissions fédérales de recours
-et d’arbitrage
+23
 
 173.31
+
+Autorités judiciaires fédérales
 
 44. Ordonnance du 15 décembre 198675 concernant l’exécution de l’Accord
 international de 1986 sur le cacao
@@ -1140,14 +1143,8 @@ Art. 22
 75
 76
 
+24
+
 [RO 1987 270 2551, 1990 1169. RO 1994 424 art. 5 al. 1]
 RS 981.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-
-23
-
-173.31
-
-24
-
-Autorités judiciaires fédérales
