@@ -4,8 +4,8 @@ sr: "832.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/254"
 title: "Legge federale del 21 giugno 2002 sull'adeguamento dei contributi cantonali per le cure stazionarie all'interno dei Cantoni in base alla legge federale sull'assicurazione malattie"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20020101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,42 +16,33 @@ alla legge federale sull’assicurazione malattie
 
 832.14
 
-del 21 giugno 2002 (Stato 9 luglio 2002)
+del 21 giugno 2002 (Stato 19 ottobre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 117 capoverso 1 della Costituzione federale1;
 visto il rapporto del 13 febbraio 20022 della Commissione della sicurezza sociale e
 della sanità del Consiglio degli Stati;
-visto il parere del Consiglio federale del 15 marzo 2002
+visto il parere del Consiglio federale del 15 marzo 20023
 decreta:
-
 Art. 1
-1 In deroga all’articolo 49 capoversi 1 e 2 della legge federale del 18 marzo 19943
+1 In deroga all’articolo 49 capoversi 1 e 2 della legge federale del 18 marzo 19944
 
-sull’assicurazione malattie i Cantoni partecipano nella seguente misura alla copertura dei costi delle cure stazionarie prestate sul loro territorio nei reparti semiprivati o
-privati di ospedali pubblici o sussidiati dall’ente pubblico:
-a.
-
-a partire dal 1° gennaio 2002, 60 per cento delle tariffe richieste dal singolo
-ospedale agli assicuratori per la degenza nel reparto comune di persone residenti nel Cantone;
-
-b.
-
-a partire dal 1° gennaio 2003, 80 per cento delle tariffe richieste dal singolo
-ospedale agli assicuratori per la degenza nel reparto comune di persone residenti nel Cantone;
-
-c.
-
-a partire dal 1° gennaio 2004, 100 per cento delle tariffe richieste dal singolo
-ospedale agli assicuratori per la degenza nel reparto comune di persone residenti nel Cantone.
-
+sull’assicurazione malattie, i Cantoni partecipano alla copertura dei costi delle cure
+stazionarie prestate sul loro territorio nei reparti semiprivati e privati di ospedali
+pubblici o sussidiati dall’ente pubblico per l’ammontare delle tariffe richieste dal
+singolo ospedale agli assicuratori per la degenza nel reparto comune di persone
+residenti nel Cantone.5
 2 Per il calcolo della partecipazione cantonale fa stato il giorno d’entrata in ospedale.
 
-Art. 2
-1 Gli ospedali inoltrano le fatture agli assicuratori dopo aver dedotto la partecipazio-
+Art. 26
+1 Sono dapprima fatturati all’assicuratore i costi secondo la tariffa dell’assicurazione
 
-ne cantonale.
-2 Le modalità del conteggio fra Cantoni e assicuratori sono di competenza cantonale.
+obbligatoria delle cure medico-sanitarie; in seguito è dedotto il contributo dovuto dal
+Cantone. L’importo residuo è fatturato all’assicurato.
+2 Gli ospedali inoltrano le fatture agli assicuratori dopo aver dedotto la partecipazione
+
+cantonale.
+3 Le modalità del conteggio fra Cantone e assicuratori sono di competenza cantonale.
 
 RU 2002 1643
 1
@@ -59,7 +50,15 @@ RS 101
 2
 FF 2002 3888
 3
+FF 2002 5231
+4
 RS 832.10
+5
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4373; FF 2004 3803).
+6
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4373; FF 2004 3803).
 
 1
 
@@ -76,4 +75,16 @@ della Costituzione federale e sottostà al referendum facoltativo in virtù dell
 entra retroattivamente in vigore il 1° gennaio 2002 con effetto sino al
 31 dicembre 2004.
 
+3 La durata di validità della presente legge è prorogata fino all’entrata in vigore di una
+
+modifica della legge federale del 18 marzo 1994 7 sull’assicurazione malattie nel
+settore del finanziamento ospedaliero, ma al più tardi fino al 31 dicembre 2006.8
+
+7
+8
+
 2
+
+RS 832.10
+Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4373; FF 2004 3803).
