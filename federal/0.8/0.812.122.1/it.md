@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,18 +20,16 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 9 marzo 2004)
+(Stato 15 febbraio 2005)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
 culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
 considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
-tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che
-costituiscono il loro patrimonio comune e di favorire il loro progresso economico e
+tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che costituiscono il loro patrimonio comune e di favorire il loro progresso economico e
 sociale;
 consapevoli dell’importanza del ruolo dello sport nella tutela della salute,
-nell’educazione morale e fisica e nel promovimento della mutua comprensione
-internazionale;
+nell’educazione morale e fisica e nel promovimento della mutua comprensione internazionale;
 preoccupati dall’impiego viepiù diffuso di prodotti e di metodi di doping tra gli
 sportivi in ogni tipo di sport e dalle sue conseguenze per la salute degli sportivi e per
 il futuro dello sport;
@@ -62,8 +60,7 @@ RS 0.440.1
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
 ricordando che il Comitato dei ministri del Consiglio d’Europa ha già adottato la
-Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta
-europea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
+Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta europea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
 l’istituzione di controlli antidoping senza preavviso al di fuori delle competizioni;
 ricordando la Raccomandazione n. 5 sul doping adottata dalla 2a Conferenza internazionale dei ministri e alti funzionari responsabili dell’educazione fisica e dello
 sport, organizzata dall’UNESCO a Mosca (1988);
@@ -104,19 +101,19 @@ per «sportivi» si intendono le persone che partecipano abitualmente ad attivit
 metodi di doping non sarà stata approvata dal gruppo permanente di vigilanza giusta
 l’articolo 11 capoverso 1 lettera b, la lista di referenza figurante nell’allegato alla
 presente Convenzione è applicabile.
-Art. 3
-
-Coordinazione interna
-
-(1) Le Parti coordinano le politiche e le azioni dei loro servizi governativi e degli
-altri organi pubblici interessati dalla lotta contro il doping nello sport.
 
 2
 
 Convenzione contro il doping
 
+Art. 3
+
 0.812.122.1
 
+Coordinazione interna
+
+(1) Le Parti coordinano le politiche e le azioni dei loro servizi governativi e degli
+altri organi pubblici interessati dalla lotta contro il doping nello sport.
 (2) Esse provvedono all’applicazione pratica della presente Convenzione e, in particolare, a soddisfare le esigenze dell’articolo 7 affidando, se del caso, l’esecuzione di
 alcune disposizioni della Convenzione ad un’autorità sportiva del governo o ad una
 non governativa designata a tal fine, oppure ad un’organizzazione sportiva.
@@ -160,7 +157,13 @@ sottoporre i loro membri a test in altri Paesi.
 (4) Le Parti si riservano il diritto di adottare regolamenti antidoping e di organizzare
 controlli antidoping di propria iniziativa e sotto la propria responsabilità, sempre che
 siano compatibili con i pertinenti principi della presente Convenzione.
+
+3
+
+0.812.122.1
 Art. 5
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Laboratori
 
@@ -168,15 +171,10 @@ Laboratori
 a)
 
 a creare o facilitare la creazione sul proprio territorio di uno o più laboratori
-di controllo antidoping suscettibili d’ottenere l’autorizzazione conformemente ai criteri adottati dalle competenti organizzazioni sportive internazionali e approvate dal gruppo permanente giusta l’articolo 11 capoverso
-1 lettera b;
+di controllo antidoping suscettibili d’ottenere l’autorizzazione conformemente ai criteri adottati dalle competenti organizzazioni sportive internazionali e approvate dal gruppo permanente giusta l’articolo 11 capoverso 1
+lettera b;
 
-3
-
-0.812.122.1
 b)
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
 
 oppure ad aiutare le proprie organizzazioni sportive ad avere accesso ad un
 tale laboratorio situato sul territorio di un’altra Parte.
@@ -226,6 +224,10 @@ loro diritti, obblighi e rispettivi doveri, in particolare mediante l’armonizz
 
 4
 
+Convenzione contro il doping
+
+0.812.122.1
+
 a)
 
 dei loro regolamenti antidoping in base ai regolamenti adottati dalle competenti organizzazioni sportive internazionali;
@@ -239,10 +241,6 @@ sportive internazionali;
 c)
 
 dei loro metodi di controllo antidoping;
-
-Convenzione contro il doping
-
-0.812.122.1
 
 d)
 
@@ -297,7 +295,12 @@ f)
 
 ricercare metodi scientifici di allenamento ed elaborare linee direttrici destinate a tutelare gli sportivi di ogni età e adatte ad ogni sport.
 
+5
+
+0.812.122.1
 Art. 8
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Cooperazione internazionale
 
@@ -307,15 +310,10 @@ sportive.
 (2) Le Parti s’impegnano a:
 a)
 
-incoraggiare le loro organizzazioni sportive ad operare a favore dell’applicazione delle disposizioni della presente Convenzione in seno a tutte le orga5
-
-0.812.122.1
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-nizzazioni sportive internazionali a cui esse sono affiliate, segnatamente
+incoraggiare le loro organizzazioni sportive ad operare a favore dell’applicazione delle disposizioni della presente Convenzione in seno a tutte le organizzazioni sportive internazionali a cui esse sono affiliate, segnatamente
 rifiutando di omologare i primati mondiali o regionali che non sono corredati
 di risultati negativi di un test antidoping autentificato;
+
 b)
 
 promuovere la cooperazione tra il personale dei loro laboratori di controllo
@@ -352,18 +350,17 @@ riunioni.
 quanto prima e, in ogni caso, entro un anno a partire dall’entrata in vigore della
 Convenzione. In seguito, si riunisce ogni qual volta ciò sia necessario, su iniziativa
 del Segretario generale o di una Parte.
-(6) La maggioranza delle Parti costituisce il quorum necessario per la tenuta di una
-seduta del gruppo.
-(7) Il gruppo tiene le sue sedute a porte chiuse.
-(8) Fatte salve le disposizioni della presente Convenzione, il gruppo stabilisce il suo
-regolamento interno e lo adotta mettendolo ai voti.
-
 6
 
 Convenzione contro il doping
 
 0.812.122.1
 
+(6) La maggioranza delle Parti costituisce il quorum necessario per la tenuta di una
+seduta del gruppo.
+(7) Il gruppo tiene le sue sedute a porte chiuse.
+(8) Fatte salve le disposizioni della presente Convenzione, il gruppo stabilisce il suo
+regolamento interno e lo adotta mettendolo ai voti.
 Art. 11
 (1) Il gruppo permanente di vigilanza è incaricato di sorvegliare l’applicazione della
 presente Convenzione. Può in particolare:
@@ -415,12 +412,6 @@ Emendamenti agli articoli della Convenzione
 
 (1) Emendamenti ad articoli della presente Convenzione possono essere proposti da
 una Parte, dal Comitato dei Ministri del Consiglio d’Europa o dal gruppo permanente di vigilanza.
-(2) Ogni proposta d’emendamento è comunicata dal Segretario generale del Consiglio d’Europa agli Stati menzionati all’articolo 14 e ad ogni Stato che ha aderito o
-che è stato invitato ad aderire alla presente Convenzione giusta le disposizioni
-dell’articolo 16.
-(3) Ogni emendamento proposto da una Parte o dal Comitato dei Ministri è comunicato al gruppo permanente di vigilanza almeno due mesi prima della riunione in
-cui l’emendamento deve essere esaminato. Se del caso, il gruppo permanente sottopone al Comitato dei ministri il suo parere concernente l’emendamento proposto
-dopo aver consultato le competenti organizzazioni sportive.
 
 7
 
@@ -428,6 +419,12 @@ dopo aver consultato le competenti organizzazioni sportive.
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
+(2) Ogni proposta d’emendamento è comunicata dal Segretario generale del Consiglio d’Europa agli Stati menzionati all’articolo 14 e ad ogni Stato che ha aderito o
+che è stato invitato ad aderire alla presente Convenzione giusta le disposizioni
+dell’articolo 16.
+(3) Ogni emendamento proposto da una Parte o dal Comitato dei Ministri è comunicato al gruppo permanente di vigilanza almeno due mesi prima della riunione in
+cui l’emendamento deve essere esaminato. Se del caso, il gruppo permanente sottopone al Comitato dei ministri il suo parere concernente l’emendamento proposto
+dopo aver consultato le competenti organizzazioni sportive.
 (4) Il comitato dei ministri esamina l’emendamento proposto come pure i pareri del
 gruppo di vigilanza e può adottare l’emendamento.
 (5) Il testo di ogni emendamento adottato dal Comitato dei Ministri giusta il capoverso 4 del presente articolo è trasmesso alle Parti per approvazione.
@@ -438,7 +435,7 @@ data in cui tutte le Parti hanno dichiarato al Segretario Generale di accettare 
 Disposizioni finali
 Art. 14
 (1) La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
-d’Europa, degli altri Stati Parte alla Convenzione culturale europea4 e degli Stati non
+d’Europa, degli altri Stati Parte alla Convenzione culturale europea e degli Stati non
 membri che hanno partecipato all’elaborazione della presente Convenzione, i quali
 possono esprimere il loro accordo ad essere vincolati mediante:
 a)
@@ -458,26 +455,20 @@ del periodo di un mese dopo la data in cui cinque Stati, di cui almeno quattro m
 Convenzione giusta le disposizioni dell’articolo 14.
 (2) Per ogni Stato firmatario che esprimerà ulteriormente il proprio accordo ad
 essere vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del
-mese che segue lo scadere del periodo di un mese dopo la data della firma o del
-deposito dello strumento di ratifica, d’accettazione o d’approvazione.
-Art. 16
-(1) Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del
-Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non
-membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza
-prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa5 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel
-Comitato.
-4
-5
+mese che segue lo scadere del periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, d’accettazione o d’approvazione.
 
 8
-
-RS 0.440.1
-RS 0.192.030
 
 Convenzione contro il doping
 
 0.812.122.1
 
+Art. 16
+(1) Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del
+Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non
+membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza
+prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa4 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel
+Comitato.
 (2) Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del
 mese che segue lo scadere del periodo di un mese dopo la data di deposito dello
 strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
@@ -499,9 +490,17 @@ di sei mesi dopo la data di ricezione della notifica da parte del Segretario Gen
 Art. 19
 Il Segretario Generale del Consiglio d’Europa notifica alle Parti e agli altri Stati
 membri del Consiglio d’Europa, agli altri Stati Parte alla Convenzione culturale
-europea6, agli Stati che hanno partecipato all’elaborazione della presente Convenzione e ad ogni Stato che vi ha aderito o che è stato invitato ad aderire:
+europea, agli Stati che hanno partecipato all’elaborazione della presente Convenzione e ad ogni Stato che vi ha aderito o che è stato invitato ad aderire:
 
-6
+4
+
+RS 0.192.030
+
+9
+
+0.812.122.1
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 a)
 
@@ -525,14 +524,7 @@ e)
 
 ogni rapporto stabilito in applicazione delle disposizioni dell’articolo 12;
 
-RS 0.440.1
-
-9
-
-0.812.122.1
 f)
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
 
 ogni proposta di emendamento e ogni emendamento adottato giusta l’articolo 13 e la data d’entrata in vigore di questo emendamento;
 
@@ -554,44 +546,34 @@ In fede di che, i sottoscritti plenipotenziari hanno firmato la presente Convenz
 Fatto a Strasburgo il 16 novembre 1989 in francese e in inglese, i due testi fanno
 ugualmente stato, in un solo esemplare che sarà depositato nell’archivio del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa trasmetterà una copia,
 certificata conforme, ad ognuno degli Stati membri del Consiglio d’Europa, agli altri
-Stati Parte alla Convenzione culturale europea7, agli Stati non membri che hanno
+Stati Parte alla Convenzione culturale europea, agli Stati non membri che hanno
 partecipato all’elaborazione della presente Convenzione e ad ogni Stato invitato ad
 aderirvi.
 (Seguono le firme)
 
-7
-
 10
 
-RS 0.440.1
+0.812.122.1
 
 Convenzione contro il doping
 
-0.812.122.1
-Allegato8
+Allegato5
 
-Elenco delle classi farmacologiche di agenti dopanti e di metodi
-di doping vietati
+Elenco dei divieti 2005: agenti dopanti e metodi di doping vietati
+in permanenza (in e fuori competizione)
 
-8
-
-Non pubblicato nella RU, questo allegato non figura nella presente Raccolta. Può essere
-chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 2004 1307).
-
-11
-
-0.812.122.1
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-Campo di applicazione della convenzione il 6 gennaio 2004
+Campo di applicazione della convenzione il 14 gennaio 2005
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Albania
+15 novembre
+Armenia
+23 marzo
 Australia
 5 ottobre
 Austria
@@ -616,9 +598,10 @@ Estonia
 20 novembre
 Finlandia
 26 aprile
-Francia
+Francia*
 21 gennaio
-Dipartimenti europei e d’oltremare e territori d’oltremare
+Dipartimenti europei e
+d'oltremare e territori d'oltremare*
 21 gennaio
 Georgia
 22 maggio
@@ -642,38 +625,16 @@ Lussemburgo
 21 giugno
 Macedonia
 30 marzo
+Monaco
+28 novembre
 Norvegia
 16 novembre
-Paesi Bassi*
-11 aprile
-Polonia
-7 settembre
-Portogallo
-17 marzo
-Regno Unito
-16 novembre
-Isola di Man
-1° ottobre
-Repubblica Ceca
-28 aprile
-Romania
-7 dicembre
-Russia
-12 febbraio
-San Marino
-31 gennaio
-Serbia e Montenegro
-28 febbraio
-Slovacchia
-6 maggio
-Slovenia
-2 luglio
-Spagna
-20 maggio
-12
+5
 
 Entrata in vigore
 
+2004
+2004
 1994 A
 1991
 2003
@@ -688,6 +649,8 @@ Entrata in vigore
 1990
 1991
 
+1° gennaio
+1° maggio
 1° dicembre
 1° settembre
 1° gennaio
@@ -702,6 +665,8 @@ Entrata in vigore
 1° giugno
 1° marzo
 
+2005
+2004
 1994
 1991
 2004
@@ -728,7 +693,99 @@ Entrata in vigore
 1996
 1996
 1994 A
+2003
 1989 F
+
+1° marzo
+1° luglio
+1° giugno
+1° maggio
+1° marzo
+1° maggio
+1° aprile
+1° marzo
+1° luglio
+1° luglio
+1° agosto
+1° maggio
+1° gennaio
+1° marzo
+
+1991
+0200
+1994
+1996
+2003
+1991
+1996
+1997
+2000
+1996
+1996
+1994
+2004
+1990
+
+Non pubblicato nella RU, questo allegato non figura nella presente Raccolta. Può essere
+chiesto all’Ufficio federale dello sport, 2532 Macolin (vedi RU 2005 1007).
+
+11
+
+0.812.122.1
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
+
+Paesi Bassi*
+Polonia
+Portogallo
+Regno Unito
+Isola di Man
+Repubblica Ceca
+Romania
+Russia
+San Marino
+Serbia e Montenegro
+Slovacchia
+Slovenia
+Spagna
+Svezia
+Svizzera
+Tunisia
+Turchia
+Ucraina
+Ungheria
+
+11 aprile
+7 settembre
+17 marzo
+16 novembre
+1° ottobre
+28 aprile
+7 dicembre
+12 febbraio
+31 gennaio
+28 febbraio
+6 maggio
+2 luglio
+20 maggio
+29 giugno
+5 novembre
+26 febbraio
+22 novembre
+29 novembre
+29 gennaio
+
+*
+
+Entrata in vigore
+
 1995
 1990
 1994
@@ -742,20 +799,13 @@ Entrata in vigore
 1993 F
 1992 A
 1992
+1990
+1992
+2004 A
+1993
+2001
+1990 F
 
-1° marzo
-1° luglio
-1° giugno
-1° maggio
-1° marzo
-1° maggio
-1° aprile
-1° marzo
-1° luglio
-1° luglio
-1° agosto
-1° maggio
-1° marzo
 1° giugno
 1° novembre
 1° maggio
@@ -769,20 +819,23 @@ Entrata in vigore
 1° luglio
 1° settembre
 1° luglio
+1° agosto
+1° gennaio
+1° aprile
+1° gennaio
+1° gennaio
+1° marzo
 
-1991
-200
-1994
-1996
-2003
-1991
-1996
-1997
-2000
-1996
-1996
-1994
-1990
+Riserve e dichiarazioni vedi qui appresso
+
+Dichiarazioni
+Danimarca
+La convenzione non si applica alla Groenlandia e alle Isole Feroe.
+Paesi Bassi
+La convenzione è applicabile al Regno in Europa.
+
+12
+
 1995
 1990
 1994
@@ -796,64 +849,9 @@ Entrata in vigore
 1993
 1992
 1992
-
-0.812.122.1
-
-Convenzione contro il doping
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
-
-Svezia
-Svizzera
-Turchia
-Ucraina
-Ungheria
-
-29 giugno
-5 novembre
-22 novembre
-29 novembre
-29 gennaio
-
-*
-
-Entrata in vigore
-
-1990
-1992
-1993
-2001
-1990 F
-
-1° agosto
-1° gennaio
-1° gennaio
-1° gennaio
-1° marzo
-
 1990
 1993
+2004
 1994
 2002
 1990
-
-Dichiarazioni vedi qui appresso
-
-Dichiarazioni
-Danimarca
-La convenzione non si applica alla Groenlandia e alle Isole Feroe.
-Paesi Bassi
-La convenzione è applicabile al Regno in Europa.
-
-13
-
-0.812.122.1
-
-14
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
