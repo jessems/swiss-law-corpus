@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020401-fr-pdf-a.pdf"
+version: "2002-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 2 avril 2002)
+du 7 décembre 1998 (Etat le 14 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3,
@@ -6658,8 +6658,8 @@ beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch.
 l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du 6 nov.
 2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299), le ch. I de
 l’O du DFE du 18 mai 2001 (RO 2001 1474), le le ch. 14 de l’annexe à l’O du 3 juillet
-2001 (RO 2001 2091) et le ch. II al. 1 de l'O du 21 sept. 2001, en vigueur depuis le 1er
-janv. 2002 (RO 2001 2583).
+2001 (RO 2001 2091), le ch. II al. 1 de l'O du 21 sept. 2001 (RO 2001 2583) et le ch. I de
+l'O du DFE du 1er mai 2002 (RO 2002 934).
 
 916.01
 
@@ -7394,43 +7394,38 @@ tarifaire
 
 Agriculture
 
-7. Organisation de marché: pommes de terre, y compris
-plants de pommes et produits à base de pommes de terre
-Numéro du
-contingent
+7. Organisation de marché: pommes de terre, y compris plants
+de pommes de terre et produits à base de pommes de terre
+Numéro
+du contingent
 tarifaire
-[1]
-
-14
-14.1
-14.1.1
-14.2
 
 Désignation de la marchandise
 
 Numéro(s)
 du tarif
 
+Contingent
+tarifaire
+(tonnes)
+
 [1]
 
 [1]
+
+[1]
+
+[1]
+
+14
 
 Pommes de terre, y compris plants de pommes
 de terre et produits à base de pommes de terre,
 dont:
-Pommes de terre y compris
-plants de pommes de terre
+Pommes de terre, y compris plants de pommes
+de terre
 Augmentation temporaire du contingent tarifaire
-pour 2001a
-Produits à base de pommes de terre
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-a
-
-48
-
-Valable à partir du 28 mai 2001
+pour 200220
 
 0701. 1010
 9010
@@ -7453,13 +7448,26 @@ Valable à partir du 28 mai 2001
 9021
 9051
 
-Contingent
-tarifaire
-(tonnes)
+18 250
+
+14.1
+14.1.1
+14.2
+
+Produits à base de pommes de terre
+
 [1]
 
-18 250
-7 500
+Les indications qui s’écartent du tarif général sont imprimées en caractères
+italiques gras
+
+20
+
+Valable à partir du 3 mai 2002
+
+48
+
+2 500
 4 000
 
 916.01
@@ -8155,7 +8163,7 @@ Caséine
 
 Agriculture
 
-Annexe 520
+Annexe 521
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -8197,7 +8205,7 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-20
+21
 
 56
 
@@ -8230,7 +8238,7 @@ en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Importations agricoles
 
-Annexe 621
+Annexe 622
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -8266,7 +8274,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-21
+22
 
 au total
 
@@ -8306,7 +8314,7 @@ voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Agriculture
 
-Annexe 722
+Annexe 723
 (art. 31)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -8344,7 +8352,7 @@ k. Céréales panifiables
 
 On entend par décharge chaque lot de marchandise dédouané.
 
-22
+23
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 21 sept. 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2583).
