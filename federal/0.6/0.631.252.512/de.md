@@ -4,25 +4,24 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2002-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20020512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20020512-de-pdf-a.pdf"
+version: "2003-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20031107/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20031107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung 1
 
-Zollabkommen über den internationalen
-Warentransport mit Carnets TIR
-
 0.631.252.512
 
+Zollabkommen über den internationalen
+Warentransport mit Carnets TIR
 (TIR-Abkommen)
 Abgeschlossen in Genf am 14. November 1975
 Von der Bundesversammlung genehmigt am 27. September 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978
 In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 29. April 2003)
+(Stand am 11. Mai 2004)
 
 Die Vertragsparteien,
 in dem Wunsch, den internationalen Warentransport mit Strassenfahrzeugen zu
@@ -38,8 +37,9 @@ Art. 1
 Im Sinne dieses Abkommens bedeutet der Begriff
 a)
 
-«TIR-Transport» die Beförderung von Waren von einem Abgangszollamt bis
-zu einem Bestimmungszollamt im Rahmen des in diesem Abkommen festgelegten sogenannten TIR-Verfahrens3;
+«TIR-Transport» die Beförderung von Waren von einem Abgangszollamt
+bis zu einem Bestimmungszollamt im Rahmen des in diesem Abkommen
+festgelegten sogenannten TIR-Verfahrens3;
 
 b)4 «TIR-Versand» den Streckenteil eines TIR-Transports, der in einer Vertragspartei von einem Abgangszollamt oder Eingangszollamt (Durchgangszollamt) bis zu einem Bestimmungszollamt oder Ausgangszollamt (Durchgangszollamt) erfolgt;
 
@@ -113,8 +113,7 @@ TIR-Abkommen von 1975
 iv) so gebaut ist, dass sie leicht gehandhabt werden kann, insbesondere bei
 der Umladung von einem Verkehrsmittel auf ein anderes;
 v) so gebaut ist, dass sie leicht beladen und entladen werden kann, und
-vi) einen Rauminhalt von mindestens einem Kubikmeter hat; «Abnehmbare
-Karosserien» gelten als Behälter;
+vi) einen Rauminhalt von mindestens einem Kubikmeter hat; «Abnehmbare Karosserien» gelten als Behälter;
 k)12 «Abgangszollamt» dasjenige Zollamt einer Vertragspartei, bei welchem der
 TIR-Transport einer Gesamtladung oder einer Teilladung beginnt;
 l)13 «Bestimmungszollamt» dasjenige Zollamt einer Vertragspartei, bei welchem
@@ -125,9 +124,10 @@ n)15 «Personen» sowohl natürliche als auch juristische Personen;
 o)16 «Inhaber» eines Carnet TIR diejenige Person, für die ein Carnet TIR gemäss
 den einschlägigen Bestimmungen des Abkommens ausgestellt und in deren
 Namen eine Zollanmeldung in Form eines Carnet TIR vorgenommen worden ist, wodurch die Absicht zum Ausdruck gebracht wurde, Waren an dem
-Abgangszollamt dem TIR-Verfahren zuzuführen. Der Inhaber ist verantwortlich für die Vorführung des Strassenfahrzeugs, des Lastzugs oder des Behälters zusammen mit der Ladung und dem zugehörigen Carnet TIR bei dem
-Abgangszollamt, dem Durchgangszollamt und dem Bestimmungszollamt
-sowie für die ordnungsgemässe Einhaltung der anderen einschlägigen Bestimmungen des Abkommens;
+Abgangszollamt dem TIR-Verfahren zuzuführen. Der Inhaber ist verantwortlich für die Vorführung des Strassenfahrzeugs, des Lastzugs oder des
+Behälters zusammen mit der Ladung und dem zugehörigen Carnet TIR bei
+dem Abgangszollamt, dem Durchgangszollamt und dem Bestimmungszollamt sowie für die ordnungsgemässe Einhaltung der anderen einschlägigen
+Bestimmungen des Abkommens;
 p)17 «aussergewöhnlich schwere oder sperrige Waren» alle schweren oder sperrigen Waren, die wegen ihres Gewichts, ihrer Ausmasse oder ihrer Beschaffenheit gewöhnlich nicht in einem geschlossenen Strassenfahrzeug oder Behälter befördert werden;
 q)18 «bürgender Verband» einen Verband, der von den Zollbehörden einer Vertragspartei zugelassen ist, um für die Benutzer des TIR-Verfahrens die Bürgschaft zu übernehmen.
 
@@ -233,8 +233,8 @@ Teil II festgelegten Mindestvoraussetzungen und -erfordernisse erfüllen. Die Zu
 22
 23
 
-Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft
-seit 17. Febr. 1999 (AS 2003 664).
+Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft seit
+17. Febr. 1999 (AS 2003 664).
 Eingefügt durch die vom BR am 8. März 2002 genehmigte Änderung, in Kraft seit
 12. Mai 2002 (AS 2003 915).
 Eingefügt durch die von der BVers am 27. Juni 1997 genehmigte Änderung, in Kraft seit
@@ -270,7 +270,8 @@ dem sich das Abgangszollamt befindet, beginnt, wenn das Carnet TIR von dem
 Zollamt angenommen worden ist. In den weiteren Ländern, durch die die Waren im
 TIR-Verfahren noch befördert werden, beginnt die Haftung mit dem Verbringen der
 Waren in diese Länder oder mit der Annahme des Carnet TIR durch das Zollamt, bei
-dem der TIR-Transport wiederaufgenommen wird, wenn er gemäss Artikel 26 Absätze 1 und 2 ausgesetzt worden ist.26
+dem der TIR-Transport wiederaufgenommen wird, wenn er gemäss Artikel 26
+Absätze 1 und 2 ausgesetzt worden ist.26
 5. Die Haftung des bürgenden Verbandes erstreckt sich nicht nur auf die im Carnet
 TIR angeführten Waren, sondern auch auf Waren, die zwar im Carnet TIR nicht angeführt sind, sich aber unter Zollverschluss in einem Teil des Fahrzeugs oder einem
 Behälter befinden; sie erstreckt sich nicht auf andere Waren.
@@ -312,14 +313,16 @@ Art. 11
 vom bürgenden Verband die Entrichtung der in Artikel 8 Absätze 1 und 2 genannten
 Beträge nur verlangen, wenn sie dem bürgenden Verband innerhalb eines Jahres
 nach der Annahme des Carnet TIR durch die Zollbehörden die Nichterledigung
-schriftlich mitgeteilt haben. Das gleiche gilt, wenn die Bescheinigung über die Beendigung des TIR-Versands missbräuchlich oder betrügerisch erwirkt worden ist,
+schriftlich mitgeteilt haben. Das gleiche gilt, wenn die Bescheinigung über die
+Beendigung des TIR-Versands missbräuchlich oder betrügerisch erwirkt worden ist,
 jedoch beträgt in diesen Fällen die Frist zwei Jahre.28
 2. Die Aufforderung zur Entrichtung der in Artikel 8 Absätze 1 und 2 genannten
 Beträge ist an den bürgenden Verband frühestens drei Monate und spätestens zwei
 Jahre nach dem Tage der Mitteilung an den Verband zu richten, dass der TIR-Versand nicht erledigt oder die Bescheinigung über die Beendigung des TIR-Versands
-missbräuchlich oder betrügerisch erwirkt worden ist.29 Ist jedoch innerhalb der genannten Frist von zwei Jahren die Sache zum Gegenstand eines gerichtlichen Verfahrens gemacht worden, so muss die Zahlungsaufforderung binnen einem Jahr nach
-dem Tage ergehen, an dem die gerichtliche Entscheidung rechtskräftig geworden ist.
-
+missbräuchlich oder betrügerisch erwirkt worden ist.29 Ist jedoch innerhalb der
+genannten Frist von zwei Jahren die Sache zum Gegenstand eines gerichtlichen
+Verfahrens gemacht worden, so muss die Zahlungsaufforderung binnen einem Jahr
+nach dem Tage ergehen, an dem die gerichtliche Entscheidung rechtskräftig geworden ist.
 27
 28
 29
@@ -337,11 +340,11 @@ Fassung gemäss der vom BR am 8. März 2002 genehmigten Änderung, in Kraft seit
 
 Zollordnung im allgemeinen
 
-3. Der bürgende Verband hat die geforderten Beträge binnen drei Monaten nach
-dem Tage der Zahlungsaufforderung zu entrichten. Die entrichteten Beträge werden
-dem bürgenden Verband erstattet, wenn innerhalb von zwei Jahren nach dem Tage
-der Zahlungsaufforderung ein die Zollbehörden zufriedenstellender Nachweis erbracht worden ist, dass bei dem betreffenden Transport eine Unregelmässigkeit nicht
-begangen wurde.
+3. Der bürgende Verband hat die geforderten Beträge binnen drei Monaten nach dem
+Tage der Zahlungsaufforderung zu entrichten. Die entrichteten Beträge werden dem
+bürgenden Verband erstattet, wenn innerhalb von zwei Jahren nach dem Tage der
+Zahlungsaufforderung ein die Zollbehörden zufriedenstellender Nachweis erbracht
+worden ist, dass bei dem betreffenden Transport eine Unregelmässigkeit nicht begangen wurde.
 
 Kapitel III
 Warentransport mit Carnets TIR
@@ -356,14 +359,14 @@ den in Anlage 7 Teil I festgelegten Bedingungen gebaut und nach dem in Teil II d
 genannten Anlage festgelegten Verfahren zugelassen worden sind.
 2. Bei Behältern, die zum Warentransport unter Zollverschluss zugelassen worden
 sind in Übereinstimmung mit dem Zollabkommen über Behälter 1956, den im Zusammenhang damit im Rahmen der Vereinten Nationen getroffenen Übereinkünften,
-dem Zollabkommen über Behälter von 197230 oder den gegebenenfalls dieses Abkommen ersetzenden oder ändernden internationalen Vertragswerken, ist davon auszugehen, dass sie den Vorschriften des Absatzes 1 entsprechen; sie sind ohne
+dem Zollabkommen über Behälter von 197230 oder den gegebenenfalls dieses Abkommen ersetzenden oder ändernden internationalen Vertragswerken, ist davon
+auszugehen, dass sie den Vorschriften des Absatzes 1 entsprechen; sie sind ohne
 erneute Zulassung für den Transport im TIR-Verfahren anzuerkennen.
 Art. 14
 1. Jede Vertragspartei behält sich das Recht vor, die Zulassung von Strassenfahrzeugen oder Behältern, die den Vorschriften der Artikel 12 und 13 nicht entsprechen, nicht als gültig anzuerkennen. Die Vertragsparteien werden jedoch eine Verzögerung der Beförderung vermeiden, wenn die festgestellten Mängel von geringer
 Bedeutung sind und keine Schmuggelgefahr besteht.
 2. Strassenfahrzeuge oder Behälter, die den für ihre Zulassung massgebenden Bedingungen nicht mehr entsprechen, dürfen erst dann wieder zum Warentransport
 unter Zollverschluss verwendet werden, wenn ihr ursprünglicher Zustand wiederhergestellt oder das Fahrzeug bzw. der Behälter erneut zugelassen worden ist.
-
 30
 
 8
@@ -385,14 +388,13 @@ Strassenfahrzeuge oder Lastzüge, die einen TIR-Transport durchführen, müssen
 vorn und hinten eine rechteckige, den Merkmalen der Anlage 5 entsprechende Tafel
 mit der Aufschrift «TIR» tragen. Diese Tafeln müssen so angebracht sein, dass sie
 gut sichtbar sind. Sie müssen abnehmbar sein oder so angebracht oder gestaltet sein,
-dass sie umgedreht, abgedeckt oder zusammengeklappt werden können oder auf andere Weise erkennen lassen , dass kein TIR-Transport durchgeführt wird.31
+dass sie umgedreht, abgedeckt oder zusammengeklappt werden können oder auf
+andere Weise erkennen lassen , dass kein TIR-Transport durchgeführt wird.31
 Art. 17
 1. Für jedes Strassenfahrzeug oder jeden Behälter ist ein gesondertes Carnet TIR
 auszufertigen. Ein einzelnes Carnet kann aber für einen Lastzug oder für mehrere
 Behälter ausgefertigt werden, die auf einem einzigen Strassenfahrzeug oder einem
-Lastzug verladen sind. In einem solchen Fall muss in dem Warenmanifest des Carnet
-TIR der Inhalt jedes zu einem Lastzug gehörenden Fahrzeugs oder jedes Behälters
-gesondert aufgeführt sein.
+Lastzug verladen sind. In einem solchen Fall muss in dem Warenmanifest des Carnet TIR der Inhalt jedes zu einem Lastzug gehörenden Fahrzeugs oder jedes Behälters gesondert aufgeführt sein.
 2. Das Carnet TIR gilt nur für eine Fahrt. Es muss mindestens so viele abtrennbare
 Annahme- und Erledigungsabschnitte enthalten, wie für den betreffenden Transport
 erforderlich sind.
@@ -420,13 +422,14 @@ Die Waren und das Strassenfahrzeug, der Lastzug oder der Behälter sind dem Abga
 ihrer Verantwortung von hierzu ermächtigten Personen angelegten Zollverschlüsse
 zu prüfen.
 Art. 20
-Die Zollbehörden können für die Fahrt durch ihr Land eine Frist festsetzen und verlangen, dass das Strassenfahrzeug, der Lastzug oder der Behälter eine vorgeschriebene Fahrtstrecke einhält.
+Die Zollbehörden können für die Fahrt durch ihr Land eine Frist festsetzen und
+verlangen, dass das Strassenfahrzeug, der Lastzug oder der Behälter eine vorgeschriebene Fahrtstrecke einhält.
 Art. 21
 Das Strassenfahrzeug, der Lastzug oder der Behälter sind mit der Warenladung und
 dem zugehörigen Carnet TIR jedem Durchgangszollamt und den Bestimmungszollämtern zur Kontrolle vorzuführen.
 Art. 22
 1. Die Durchgangszollämter jeder Vertragspartei anerkennen in der Regel die von
-den zollbehörden der anderen Vertragsparteien angelegten unverletzten Zollverschlüsse, es sei denn, dass eine Revision der Waren nach Artikel 5 Absatz 2 vorgenommen wird. Die Zollbehörden können jedoch, wenn dies für die Kontrolle erforderlich ist, zusätzlich ihre eigenen Zollverschlüsse anlegen.
+den Zollbehörden der anderen Vertragsparteien angelegten unverletzten Zollverschlüsse, es sei denn, dass eine Revision der Waren nach Artikel 5 Absatz 2 vorgenommen wird. Die Zollbehörden können jedoch, wenn dies für die Kontrolle erforderlich ist, zusätzlich ihre eigenen Zollverschlüsse anlegen.
 2. Die von einer Vertragspartei so anerkannten Zollverschlüsse geniessen in ihrem
 Gebiet den gleichen Rechtsschutz wie die nationalen Zollverschlüsse.
 Art. 23
@@ -458,10 +461,11 @@ fällen unterwegs verletzt oder werden Waren ohne Verletzung der Zollverschlüss
 vernichtet oder beschädigt, so wird nach der in Anlage 1 enthaltenen Anleitung für
 die Verwendung des Carnet TIR verfahren und das im Carnet TIR enthaltene Protokoll aufgenommen; die innerstaatlichen Rechtsvorschriften bleiben unberührt.
 Art. 26
-1. Berührt ein Transport mit Carnet TIR auf einer Teilstrecke das Gebiet eines Staates, der nicht Vertragspartei dieses Abkommens ist, so wird der TIR-Transport während der Durchfahrt durch dieses Gebiet ausgesetzt. In einem solchen Fall erkennen
-die Zollbehörden der Vertragsparteien, durch deren Gebiet die Waren anschliessend
-befördert werden, für die Fortsetzung des TIR-Transports das Carnet TIR an, sofern
-die Zollverschlüsse und/oder die Nämlichkeitszeichen unversehrt geblieben sind.
+1. Berührt ein Transport mit Carnet TIR auf einer Teilstrecke das Gebiet eines
+Staates, der nicht Vertragspartei dieses Abkommens ist, so wird der TIR-Transport
+während der Durchfahrt durch dieses Gebiet ausgesetzt. In einem solchen Fall erkennen die Zollbehörden der Vertragsparteien, durch deren Gebiet die Waren anschliessend befördert werden, für die Fortsetzung des TIR-Transports das Carnet
+TIR an, sofern die Zollverschlüsse und/oder die Nämlichkeitszeichen unversehrt
+geblieben sind.
 2. Das gleiche gilt für den Teil der Strecke, auf dem der Inhaber des Carnet TIR im
 Gebiet einer Vertragspartei das Carnet nicht verwendet, weil sich einfachere Verfahren für die Transitabfertigung anbieten oder die Inanspruchnahme eines solchen
 Verfahrens nicht erforderlich ist.
@@ -509,8 +513,8 @@ Alle Bestimmungen dieses Abkommens, von denen die besonderen Vorschriften
 dieses Abschnitts nicht abweichen, gelten auch für den Transport aussergewöhnlich
 schwerer oder sperriger Waren im TIR-Verfahren.
 Art. 31
-Die Haftung des bürgenden Verbandes erstreckt sich nicht nur auf die im Carnet
-TIR angeführten Waren, sondern auch auf Waren, die zwar im Carnet TIR nicht angeführt sind, sich aber auf der Ladefläche oder zwischen den im Carnet TIR angeführten Waren befinden.
+Die Haftung des bürgenden Verbandes erstreckt sich nicht nur auf die im Carnet TIR
+angeführten Waren, sondern auch auf Waren, die zwar im Carnet TIR nicht angeführt sind, sich aber auf der Ladefläche oder zwischen den im Carnet TIR angeführten Waren befinden.
 Art. 32
 Das verwendete Carnet TIR muss auf dem Umschlag und auf allen Abschnitten in
 englischer oder französischer Sprache in hervorgehobenen Buchstaben den Vermerk
@@ -558,13 +562,13 @@ Art. 38
 1. Jede Vertragspartei ist berechtigt, eine Person, die sich einer schweren Zuwiderhandlung gegen die für den internationalen Warentransport geltenden Zollgesetze
 oder sonstigen Zollvorschriften schuldig gemacht hat, vorübergehend oder dauernd
 von den Erleichterungen dieses Abkommens auszuschliessen.
-2. Dieser Ausschluss ist innerhalb einer Woche den zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet die betreffende Person ihren Wohnsitz oder Geschäftssitz hat, dem (den) Verband (Verbänden) des Landes oder des Zollgebietes,
-in dem die Zuwiderhandlung begangen worden ist, und der TIR-Kontrollkommission mitzuteilen.35
-
+2. Dieser Ausschluss ist innerhalb einer Woche den zuständigen Behörden der
+Vertragspartei, in deren Hoheitsgebiet die betreffende Person ihren Wohnsitz oder
+Geschäftssitz hat, dem (den) Verband (Verbänden) des Landes oder des Zollgebietes, in dem die Zuwiderhandlung begangen worden ist, und der TIR-Kontrollkommission mitzuteilen.35
 35
 
-Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft
-seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft seit
+17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 
 13
 
@@ -573,21 +577,26 @@ seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 Zollordnung im allgemeinen
 
 Art. 39
-Wird die Durchführung der Versandverfahren mit Carnets TIR36 im übrigen als vorschriftsmässig anerkannt, so gilt folgendes:
+Wird die Durchführung der Versandverfahren mit Carnets TIR36 im übrigen als
+vorschriftsmässig anerkannt, so gilt folgendes:
 1. Die Vertragsparteien lassen geringfügige Abweichungen bei der Erfüllung der mit
 der Frist und der Fahrtstrecke zusammenhängenden Verpflichtungen unberücksichtigt.
 2. Auch Abweichungen zwischen den im Warenmanifest des Carnet TIR enthaltenen
 Angaben und dem Inhalt des Strassenfahrzeugs, des Lastzugs oder des Behälters
-werden nicht als Zuwiderhandlungen des Carnet TIR-Inhabers im Sinne dieses Abkommens betrachtet, wenn ein die zuständigen Behörden zufriedenstellender Nachweis erbracht wird, dass diese Abweichungen nicht auf Fehlern beruhen, die beim
-Verladen oder Versand der Waren oder beim Ausfüllen des Warenmanifests wissentlich oder fahrlässig begangen worden sind.
+werden nicht als Zuwiderhandlungen des Carnet TIR-Inhabers im Sinne dieses
+Abkommens betrachtet, wenn ein die zuständigen Behörden zufriedenstellender
+Nachweis erbracht wird, dass diese Abweichungen nicht auf Fehlern beruhen, die
+beim Verladen oder Versand der Waren oder beim Ausfüllen des Warenmanifests
+wissentlich oder fahrlässig begangen worden sind.
 Art. 40
 Die Zollverwaltungen der Abgangs- und Bestimmungsländer lasten gegebenenfalls
-dort festgestellte Abweichungen dem Carnet TIR-Inhaber nicht an, wenn diese Abweichungen Zollverfahren betreffen, die vor oder nach einem TIR-Transport37 stattgefunden haben und an denen der Inhaber des Carnet nicht beteiligt war.
+dort festgestellte Abweichungen dem Carnet TIR-Inhaber nicht an, wenn diese Abweichungen Zollverfahren betreffen, die vor oder nach einem TIR-Transport37
+stattgefunden haben und an denen der Inhaber des Carnet nicht beteiligt war.
 Art. 41
 Ist ein die Zollbehörden zufriedenstellender Nachweis erbracht worden, dass die im
-Warenmanifest eines Carnet TIR aufgeführten Waren durch Unfall oder höhere Gewalt untergegangen oder unwiederbringlich verlorengegangen sind oder dass sie auf
-Grund ihrer Beschaffenheit durch natürlichen Schwund fehlen, so wird Befreiung
-von den üblicherweise zu erhebenden Zöllen und Abgaben gewährt.
+Warenmanifest eines Carnet TIR aufgeführten Waren durch Unfall oder höhere
+Gewalt untergegangen oder unwiederbringlich verlorengegangen sind oder dass sie
+auf Grund ihrer Beschaffenheit durch natürlichen Schwund fehlen, so wird Befreiung von den üblicherweise zu erhebenden Zöllen und Abgaben gewährt.
 Art. 42
 Auf begründeten Antrag einer Vertragspartei hin erteilen ihr die zuständigen Behörden der Vertragsparteien, die durch einen TIR-Transport berührt sind, alle verfügbaren, für die Anwendung der Artikel 39, 40 und 41 erforderlichen Auskünfte.
 Art. 42a38
@@ -632,18 +641,18 @@ zur Entrichtung der Beträge, die von Behörden der Vertragsparteien aufgrund vo
 
 b)
 
-zur Bezahlung der Carnet TIR-Formulare, die den bürgenden Verbänden
-von den mit ihnen in Verbindung stehenden ausländischen Verbänden oder
-von internationalen Organisationen zugesandt werden.
+zur Bezahlung der Carnet TIR-Formulare, die den bürgenden Verbänden von
+den mit ihnen in Verbindung stehenden ausländischen Verbänden oder von
+internationalen Organisationen zugesandt werden.
 
 Art. 45
-Jede Vertragspartei veröffentlicht ein Verzeichnis der zur Durchführung von Versandverfahren mit Carnets TIR zugelassenen Abgangszollämter, Durchgangszollämter und Bestimmungszollämter. Benachbarte Vertragsparteien verständigen sich
-im gegenseitigen Einvernehmen über die entsprechenden Grenzzollämter und deren
+Jede Vertragspartei veröffentlicht ein Verzeichnis der zur Durchführung von Versandverfahren mit Carnets TIR zugelassenen Abgangszollämter, Durchgangszollämter und Bestimmungszollämter. Benachbarte Vertragsparteien verständigen sich im
+gegenseitigen Einvernehmen über die entsprechenden Grenzzollämter und deren
 Öffnungszeiten.
 Art. 46
 1. Für die in diesem Abkommen vorgesehenen Amtshandlungen der Zollbehörden
 werden keine Gebühren erhoben, es sei denn, dass die Amtshandlungen ausserhalb
-der normalerweise hierführ vorgesehenen Tage, Stunden oder Plätze stattfinden.
+der normalerweise hierfür vorgesehenen Tage, Stunden oder Plätze stattfinden.
 2. Die Vertragsparteien werden soweit wie möglich die Zollabfertigung von leicht
 verderblichen Waren bei den Zollämtern erleichtern.
 
@@ -663,14 +672,15 @@ Erhebung von Gebühren aus, die nach diesen Vorschriften zu erheben sind.
 oder internationaler Abkommen über den Transport nicht entgegen.
 Art. 48
 Dieses Abkommen schliesst nicht aus, dass Vertragsparteien, die eine Zoll- oder
-Wirtschaftsunion bilden, besondere Vorschriften für Warentransporte erlassen, die
-in ihren Gebieten beginnen, enden oder durch diese hindurchführen, vorausgesetzt,
+Wirtschaftsunion bilden, besondere Vorschriften für Warentransporte erlassen, die in
+ihren Gebieten beginnen, enden oder durch diese hindurchführen, vorausgesetzt,
 dass diese Vorschriften die in diesem Abkommen vorgesehenen Erleichterungen
 nicht einschränken.
 Art. 49
 Dieses Abkommen steht der Anwendung weitergehender Erleichterungen, die die
 Vertragsparteien entweder durch einseitige Vorschriften oder im Rahmen zwei- oder
-mehrseitiger Abkommen gegenwärtig oder künftig gewähren, nicht entgegen, vorausgesetzt, dass die auf diese Weise gewährten Erleichterungen die Anwendung dieses Abkommens und insbesondere die Durchführung von Versandverfahren mit
+mehrseitiger Abkommen gegenwärtig oder künftig gewähren, nicht entgegen, vorausgesetzt, dass die auf diese Weise gewährten Erleichterungen die Anwendung
+dieses Abkommens und insbesondere die Durchführung von Versandverfahren mit
 Carnets TIR nicht behindern.
 Art. 50
 Auf Antrag erteilen sich die Vertragsparteien gegenseitig die für die Anwendung
@@ -685,7 +695,8 @@ Art. 52
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-1. Alle Staaten, die Mitglieder der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergieorganisation oder Parteien des Statuts des Internationalen Gerichtshofes sind, sowie alle anderen von der Generalversammlung der Vereinten Nationen eingeladenen Staaten können Vertragsparteien
+1. Alle Staaten, die Mitglieder der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergieorganisation oder Parteien des
+Statuts des Internationalen Gerichtshofes sind, sowie alle anderen von der Generalversammlung der Vereinten Nationen eingeladenen Staaten können Vertragsparteien
 dieses Abkommens werden
 
 16
@@ -779,10 +790,13 @@ die Auslegung oder Anwendung dieses Abkommens werden möglichst durch Verhandlun
 die Auslegung oder Anwendung dieses Abkommens, die nicht auf die in Absatz 1
 vorgesehene Weise beigelegt werden können, werden auf Antrag einer von ihnen
 einem wie folgt zusammengesetzten Schiedsgericht vorgelegt: jede der am Streitfall
-beteiligten Parteien ernennt einen Schiedsrichter; die beiden Schiedsrichter ernennen einen dritten Schiedsrichter als Schiedsgerichtsvorsitzenden. Hat eine der Parteien drei Monate nach Erhalt des Antrags noch keinen Schiedsrichter ernannt oder
-haben die Schiedsrichter noch keinen Vorsitzenden gewählt, so kann jede der Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen Schiedsrichter
-oder den Schiedsgerichtsvorsitzenden zu ernennen.
-3. Die Entscheidung des nach Absatz2 gebildeten Schiedsgerichts ist für die am
+beteiligten Parteien ernennt einen Schiedsrichter; die beiden Schiedsrichter ernennen
+einen dritten Schiedsrichter als Schiedsgerichtsvorsitzenden. Hat eine der Parteien
+drei Monate nach Erhalt des Antrags noch keinen Schiedsrichter ernannt oder haben
+die Schiedsrichter noch keinen Vorsitzenden gewählt, so kann jede der Parteien den
+Generalsekretär der Vereinten Nationen ersuchen, einen Schiedsrichter oder den
+Schiedsgerichtsvorsitzenden zu ernennen.
+3. Die Entscheidung des nach Absatz 2 gebildeten Schiedsgerichts ist für die am
 Streitfall beteiligten Parteien bindend.
 4. Das Schiedsgericht beschliesst seine eigene Geschäftsordnung.
 5. Das Schiedsgericht entscheidet mit Stimmenmehrheit.
@@ -812,13 +826,13 @@ jeder Vertragspartei, die einen solchen Vorbehalt macht, an diese Absätze nicht
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 macht, kann ihn durch die
 Notifikation an den Generalsekretär der Vereinten Nationen jederzeit zurücknehmen.
 3. Von den in Absatz 1 vorgesehenen Vorbehalten abgesehen ist gegenüber diesem
-Abkommen kein Vorbehalt zulässig.$
+Abkommen kein Vorbehalt zulässig.
 Art. 58a40
 
 Verwaltungsausschuss
 
-Es wird ein aus allen Vertragsparteien bestehender Verwaltungsausschuss eingerichtet. Seine Zusammensetzung, seine Aufgaben und seine Geschäftsordnung sind
-in Anlage 8 aufgeführt.»
+Es wird ein aus allen Vertragsparteien bestehender Verwaltungsausschuss eingerichtet. Seine Zusammensetzung, seine Aufgaben und seine Geschäftsordnung sind in
+Anlage 8 aufgeführt.»
 Art. 58b41
 
 TIR-Kontrollkommission
@@ -841,8 +855,8 @@ Eingefügt durch die von der BVers am 27. Juni 1997 genehmigte Änderung, in Kra
 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 Eingefügt durch die von der BVers am 27. Juni 1997 genehmigte Änderung, in Kraft seit
 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft
-seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft seit
+17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 
 19
 
@@ -850,10 +864,12 @@ seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 
 Zollordnung im allgemeinen
 
-Änderungsvorschlag wird den Vertragsparteien durch den Generalsekretär der Vereinten Nationen zur Annahme mitgeteilt.
+Änderungsvorschlag wird den Vertragsparteien durch den Generalsekretär der
+Vereinten Nationen zur Annahme mitgeteilt.
 3. Jeder nach den vorstehenden Absatz mitgeteilte Änderungsvorschlag tritt vorbehaltlich der Bestimmungen von Artikel 60 für alle Vertragsparteien drei Monate
-nach Ablauf einer Frist von zwölf Monaten nach dem Datum der Mitteilung in
-Kraft, wenn während dieser Frist kein Staat, der Vertragspartei ist, beim Generalsekretär der Vereinten Nationen Einwendungen gegen den Änderungsvorschlag erhoben hat.
+nach Ablauf einer Frist von zwölf Monaten nach dem Datum der Mitteilung in Kraft,
+wenn während dieser Frist kein Staat, der Vertragspartei ist, beim Generalsekretär der Vereinten Nationen Einwendungen gegen den Änderungsvorschlag
+erhoben hat.
 4. Sind gemäss Absatz 3 Einwendungen gegen einen Änderungsvorschlag notifiziert
 worden, so gilt die Änderung als nicht angenommen und bleibt ohne jede Wirkung.
 Art. 60
@@ -863,8 +879,10 @@ Sonderverfahren zur Änderung der Anlagen 1, 2, 3, 4, 5, 6, 7,
 
 1. Jeder nach Artikel 59 Absätze 1 und 2 geprüfte Vorschlag einer Änderung der
 Anlagen 1, 2, 3, 4, 5, 6, 7, 8 und 9 tritt an dem Tag in Kraft, den der Verwaltungsausschuss bei Annahme des Vorschlages festsetzt, es sei denn, dass zu einem früheren Zeitpunkt, den der Verwaltungsausschuss bei gleicher Gelegenheit festsetzt, ein
-Fünftel der Staaten, die Vertragsparteien sind, oder fünf dieser Staaten – je nachdem, welche Zahl geringer ist – dem Generalsekretär der Vereinten Nationen notifizieren, dass sie Einwendungen gegen die Änderung erheben.44 Die in diesem Absatz erwähnten Daten setzt der Verwaltungsausschuss mit einer Zweidrittelmehrheit
-seiner anwesenden und abstimmenden Mitglieder fest.
+Fünftel der Staaten, die Vertragsparteien sind, oder fünf dieser Staaten – je nachdem,
+welche Zahl geringer ist – dem Generalsekretär der Vereinten Nationen notifizieren,
+dass sie Einwendungen gegen die Änderung erheben.44 Die in diesem Absatz erwähnten Daten setzt der Verwaltungsausschuss mit einer Zweidrittelmehrheit seiner
+anwesenden und abstimmenden Mitglieder fest.
 2. Die gemäss Absatz 1 angenommene Änderung tritt bei ihrem Inkrafttreten für alle
 Vertragsparteien an die Stelle aller bisherigen Bestimmungen, auf die sie sich bezieht.
 Art. 61
@@ -886,10 +904,10 @@ der Vereinten Nationen die Einberufung einer Konferenz zur Revision dieses Abkom
 
 20
 
-Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft
-seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft
-seit 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft seit
+17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+Fassung gemäss der von der BVers am 27. Juni 1997 genehmigten Änderung, in Kraft seit
+17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
 
 TIR-Abkommen von 1975
 
@@ -980,15 +998,14 @@ Seite 2 des Carnet-TIR-Umschlagblatts einzufügen ist, zu den Tabak- und Branntw
 
 Fassung gemäss der vom BR am 16. Juni 1986 genehmigten Änderung (AS 1986 1395).
 Bereinigt gemäss der Änd., genehmigt vom BR am 20. Juni 1988 (AS 1988 1304),
-29. Juni 1994 (AS 1994 1921), am 12. Mai 1995 (AS 1997 881) und am 8. März 2002,
-in Kraft seit 12. Mai 2002 (AS 2003 915).
+29. Juni 1994 (AS 1994 1921), am 12. Mai 1995 (AS 1997 881) und am 8. März 2002, in
+Kraft seit 12. Mai 2002 (AS 2003 915).
 Das Muster kann bezogen werden bei der Oberzolldirektion, Sektion Zollbefreiung und
 Transite, 3003 Bern.
 
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Anlage 2 47
 
 Vorschriften
@@ -1049,13 +1066,12 @@ zulässig;
 
 Bereinigt gemäss der am 1. Aug. 1979 in Kraft getretenen Änderung (AS 1979 1258),
 der Änd. genehmigt vom BR am 16. Juni 1986 (AS 1986 1395), 23. Mai 1990
-(AS 1990 1160), 1. Juli 1992 (AS 1992 1408), 29. Juni 1994 (AS 1994 1921) und
-2. Mai 2001, in Kraft seit 12. Juni 2001 (AS 2002 2646).
+(AS 1990 1160), 1. Juli 1992 (AS 1992 1408), 29. Juni 1994 (AS 1994 1921) und 2. Mai
+2001, in Kraft seit 12. Juni 2001 (AS 2002 2646).
 
 23
 
 0.631.252.512
-
 c)
 
 Zollordnung im allgemeinen
@@ -1084,7 +1100,7 @@ können, ohne sichtbare Spuren zu hinterlassen. Glas kann zugelassen werden; wir
 jedoch anderes Glas als Sicherheitsglas verwendet, so müssen die Lichtöffnungen
 mit einem festen Metallgitter versehen sein, das von aussen nicht entfernt werden
 kann; die Maschenweite des Gitters darf höchstens 10 mm betragen.
-4. Öffnungen im Boden zu technischen Zwecken, z. B. zum Schmieren, zur Wagenpflege, zum Füllen des Sandstreuers, sind nur zugelassen, wenn sie mit einem Dekkel versehen sind, der so befestigt werden kann, dass ein Zugang von aussen zum
+4. Öffnungen im Boden zu technischen Zwecken, z. B. zum Schmieren, zur Wagenpflege, zum Füllen des Sandstreuers, sind nur zugelassen, wenn sie mit einem Deckel versehen sind, der so befestigt werden kann, dass ein Zugang von aussen zum
 Laderaum nicht möglich ist.
 Art. 3
 
@@ -1093,9 +1109,9 @@ Fahrzeuge mit Schutzdecken
 1. Die Artikel 1 und 2 dieser Vorschriften gelten auch für Fahrzeuge mit Schutzdecken, soweit sie darauf anwendbar sind. Ausserdem müssen diese Fahrzeuge den
 Bestimmungen dieses Artikels entsprechen.
 2. Die Schutzdecke muss entweder aus starkem Segeltuch oder aus nicht dehnbarem,
-genügend widerstandsfähigem kunststoff- oder kautschukbeschichtetem Gewebe bestehen. Sie muss in gutem Zustand und so hergerichtet sein, dass nach Anlegen der
-Verschlussvorrichtung ein Zugang zum Laderaum nicht möglich ist, ohne sichtbare
-Spuren zu hinterlassen.
+genügend widerstandsfähigem kunststoff- oder kautschukbeschichtetem Gewebe
+bestehen. Sie muss in gutem Zustand und so hergerichtet sein, dass nach Anlegen
+der Verschlussvorrichtung ein Zugang zum Laderaum nicht möglich ist, ohne sichtbare Spuren zu hinterlassen.
 3. Ist die Schutzdecke aus mehreren Stücken zusammengesetzt, so müssen die Ränder der Stücke ineinandergefaltet und durch zwei mindestens 15 mm voneinander
 entfernte Nähte miteinander verbunden sein. Die Nähte müssen entsprechend der
 diesen Vorschriften beigefügten Zeichnung 1 ausgeführt sein; wenn es jedoch bei
@@ -1111,11 +1127,11 @@ nur der Rand des oberen Teiles umgefaltet und entsprechend der diesen Vorschrift
 beigefügten Zeichnung 2 oder 2a) angenäht ist. Die eine Naht, deren Faden sich in
 der Farbe vom Faden der anderen Naht und von der Schutzdecke deutlich unterscheiden muss, darf nur an der Innenseite sichtbar sein. Alle Nähte müssen mit der
 Maschine genäht sein.
-4. Besteht die Schutzdecke aus kunststoffbeschichtetem Gewebe und ist sie aus mehreren Stücken zusammengesetzt, so können diese Stücke auch durch Verschweissen
-entsprechend der diesen Vorschriften beigefügten Zeichnung 3 aneinandergefügt
-werden. Dabei müssen sich die Ränder der Stücke um mindestens 15 mm überlappen. Sie müssen in der vollen Breite der 15 mm miteinander verschmolzen sein. Auf
-der Aussenseite ist die Überklappkante mit einem mindestens 7 mm breiten Kunststoffband im selben Schweissvorgang zu überdecken. Das Kunststoffband und ein
-Streifen von mindestens 3 mm zu beiden Seiten dieses Bandes sind mit einer
+4. Besteht die Schutzdecke aus kunststoffbeschichtetem Gewebe und ist sie aus
+mehreren Stücken zusammengesetzt, so können diese Stücke auch durch Verschweissen entsprechend der diesen Vorschriften beigefügten Zeichnung 3 aneinandergefügt werden. Dabei müssen sich die Ränder der Stücke um mindestens 15 mm
+überlappen. Sie müssen in der vollen Breite der 15 mm miteinander verschmolzen
+sein. Auf der Aussenseite ist die Überklappkante mit einem mindestens 7 mm breiten Kunststoffband im selben Schweissvorgang zu überdecken. Das Kunststoffband
+und ein Streifen von mindestens 3 mm zu beiden Seiten dieses Bandes sind mit einer
 gleichförmigen und deutlich sichtbaren Narbung zu versehen. Das Verschweissen
 muss so ausgeführt sein, dass die Stücke nicht getrennt und danach wieder zusammengefügt werden können, ohne sichtbare Spuren zu hinterlassen.
 5. Ausbesserungen sind nach dem in der diesen Vorschriften beigefügten Zeichnung 4 dargestellten Verfahren auszuführen; die Ränder müssen ineinandergefaltet
@@ -1129,8 +1145,8 @@ Gewebe können auch nach dem in Absatz 4 beschriebenen Verfahren ausgeführt
 werden, doch ist in diesem Falle der Flicken auf der Innenseite einzusetzen und das
 Band auf beiden Seiten der Schutzdecke anzubringen.
 6. Die Schutzdecke muss an dem Fahrzeug so befestigt sein, dass die Bedingungen
-des Artikels 1 Buchstaben a und b dieser Vorschriften in vollem Umfang erfüllt
-sind. Folgende Befestigungsmethoden sind möglich:
+des Artikels 1 Buchstaben a und b dieser Vorschriften in vollem Umfang erfüllt sind.
+Folgende Befestigungsmethoden sind möglich:
 a)
 
 Die Schutzdecke kann befestigt werden durch
@@ -1197,13 +1213,13 @@ i) einen Überfall, der nach Absatz 3 oder 4 angenäht oder angeschweisst
 ist;
 ii) Ringe und Ösen, die den Bedingungen des Absatzes 8 entsprechen; die
 Ringe müssen aus Metall gefertigt sein und
-iii) einen Riemen aus geeignetem Material, der aus einem einzigen Stück
-besteht, nicht dehnbar, mindestens 20 mm breit und 3 mm dick ist und
 
 TIR-Abkommen von 1975
 
 0.631.252.512
 
+iii) einen Riemen aus geeignetem Material, der aus einem einzigen Stück
+besteht, nicht dehnbar, mindestens 20 mm breit und 3 mm dick ist und
 der durch die Ringe geführt wird und die beiden Ränder der Schutzdecke und den Überfall zusammenhält; der Riemen muss an der Innenseite der Schutzdecke befestigt und entweder
 – mit einer Öse zur Aufnahme des in Absatz 9 angeführten Seiles
 versehen sein oder
@@ -1241,29 +1257,28 @@ b)
 Die Schutzdecke muss den festen Teil am Fahrzeugdach um mindestens ¼
 des tatsächlichen Abstands zwischen den Spanngurten überdecken. Die
 Schutzdecke muss den festen Teil am Fahrzeugboden um mindestens 50 mm
-überdecken. Die horizontale Öffnung zwischen der Schutzdecke und dem festen Teil des Laderaums darf 10 mm, senkrecht an einer beliebigen Stelle der
-Längsachse des Fahrzeugs gemessen, nicht überschreiten, wenn der Laderaum zollamtlich verschlossen ist.
+überdecken. Die horizontale Öffnung zwischen der Schutzdecke und dem
+festen Teil des Laderaums darf 10 mm, senkrecht an einer beliebigen Stelle
+der Längsachse des Fahrzeugs gemessen, nicht überschreiten, wenn der Laderaum zollamtlich verschlossen ist.
 
 c)
 
 Die Führung der Schiebeplane und andere bewegliche Teile müssen so
 zusammengefügt sein, dass zollamtlich verschlossene Türen und andere bewegliche Teile nicht ohne Hinterlassung sichtbarer Spuren von aussen geöffnet oder geschlossen werden können. Die Führung der Schiebeplane und
 andere bewegliche Teile müssen so zusammengefügt sein, dass zollamtlich
-verschlossene Türen und andere bewegliche Teile nicht ohne Hinterlassung
-sichtbarer Spuren von aussen geöffnet oder geschlossen werden können. Die
-
 27
 
 0.631.252.512
 
 Zollordnung im allgemeinen
 
+verschlossene Türen und andere bewegliche Teile nicht ohne Hinterlassung
+sichtbarer Spuren von aussen geöffnet oder geschlossen werden können. Die
 Führung der Schiebeplane und andere bewegliche Teile müssen so zusammengefügt sein, dass der Zugang zum Laderaum ohne Hinterlassung sichtbarer Spuren nicht möglich ist. Das System ist in Zeichnung 9 im Anhang zu
 diesen Bestimmungen dargestellt.
+d)
 
 28
-
-d)
 
 Der waagerechte Abstand zwischen den Ringen für den Zollverschluss darf
 an den festen Bestandteilen des Fahrzeugs 200 mm nicht übersteigen. Der
@@ -1284,7 +1299,6 @@ entsprechen.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Zeichnung 1
 
 Schutzdecke aus mehreren Stücken zusammengenäht
@@ -1354,9 +1368,10 @@ TIR-Abkommen von 1975
 Zollordnung im allgemeinen
 
 Beschreibung
-Diese Befestigung der Schutzdecke an den Fahrzeugen ist annehmbar unter der Voraussetzung, dass die Ringe im Rahmenprofil eingelassen sind und der äussere Teil
-die Rahmenprofiltiefe nicht übersteigt. Die Breite des Rahmenprofils sollte so gering
-wie möglich sein.
+Diese Befestigung der Schutzdecke an den Fahrzeugen ist annehmbar unter der
+Voraussetzung, dass die Ringe im Rahmenprofil eingelassen sind und der äussere
+Teil die Rahmenprofiltiefe nicht übersteigt. Die Breite des Rahmenprofils sollte so
+gering wie möglich sein.
 
 38
 
@@ -1376,7 +1391,8 @@ Schutzdecke, die zum Beladen und Entladen dienen, mit einer Verschlussstange aus
 Aluminium verbunden. Die Öffnungen der Schutzdecke sind über ihre ganze Länge
 mit einem durch einen Saum geführten Seil versehen (Zeichnung 8.1), so dass die
 Schutzdecke nicht aus dem Verschlussprofil gezogen werden kann. Der Saum ist an
-der Aussenseite angebracht und entsprechend Anlage 2 Artikel 3 Absatz 4 verschweisst. Die Ränder werden in die offenen Profile der Verschlussstange aus Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander verbunden. Die Verschlussstange wird am oberen Ende der Öffnung durch
+der Aussenseite angebracht und entsprechend Anlage 2 Artikel 3 Absatz 4 verschweisst. Die Ränder werden in die offenen Profile der Verschlussstange aus Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die
+Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander verbunden. Die Verschlussstange wird am oberen Ende der Öffnung durch
 eine an die Schutzdecke genietete durchsichtige Kunststoffkappe gesichert (Zeichnung 8.2). Die Verschlussstange besteht aus zwei Teilen, die durch ein vernietetes
 Scharnier verbunden sind, so dass sie durch Zusammenklappen einfacher angebracht
 oder entfernt werden kann. Dieses Scharnier muss so beschaffen sein, dass der
@@ -1390,7 +1406,6 @@ diesen Ring gezogen, um die Verschlussstange zu sichern.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Zeichnung 9
 
 Beispiel einer Konstruktion eines Fahrzeugs mit Schiebeplanen
@@ -1430,7 +1445,8 @@ Sitz hat, zur Überprüfung und etwaigen Erneuerung der Zulassung vorzuführen.
 mit Carnets TIR verwendet werden kann, wieder in den Zustand versetzt werden, der
 für seine Zulassung massgebend war, damit es den technischen Bedingungen wieder
 entspricht.
-6. Werden wesentliche Merkmale eines Strassenfahrzeuges geändert, so erlischt seine Zulassung; es muss, bevor es zum Warentransport mit Carnets TIR verwendet
+6. Werden wesentliche Merkmale eines Strassenfahrzeuges geändert, so erlischt
+seine Zulassung; es muss, bevor es zum Warentransport mit Carnets TIR verwendet
 werden kann, von der zuständigen Behörde erneut zugelassen werden.
 7. Die zuständigen Behörden des Landes, in dem das Fahrzeug zum Verkehr zugelassen ist, oder – bei nicht zulassungspflichtigen Fahrzeugen – des Landes, in dem
 der Eigentümer oder der Benutzer des Fahrzeuges seinen Sitz hat, können gegebenenfalls unter den in Artikel 14 des Abkommens und in den Absätzen 4, 5 und 6
@@ -1439,7 +1455,6 @@ dieser Anlage genannten Bedingungen die Zulassungsbescheinigung (Verschlussanerk
 Verfahren für die Einzelzulassung
 8. Die Einzelzulassung ist von dem Eigentümer, dem Halter oder dem Vertreter des
 einen oder des anderen bei der zuständigen Behörde zu beantragen. Die zuständige
-
 42
 
 TIR-Abkommen von 1975
@@ -1485,9 +1500,12 @@ führen.
 vorgeschlagenen Bauart vorgenommen werden müssen, damit sie zugelassen werden
 kann.
 14. Es wird keine Zulassung nach dem Konstruktionstyp erteilt, ohne dass sich die
-zuständige Behörde durch Prüfung eines oder mehrerer hergestellter Fahrzeuge dieses Konstruktionstyps davon überzeugt hat, dass die Fahrzeuge den technischen Bedingungen der Anlage 2 entsprechen.
-15. Die zuständige Behörde teilt dem Hersteller ihre Entscheidung über die Erteilung der Zulassung nach dem Konstruktionstyp schriftlich mit. Die Entscheidung ist
-mit Datum und Nummer zu versehen und muss die genaue Bezeichnung der Behörde enthalten, die sie getroffen hat.
+zuständige Behörde durch Prüfung eines oder mehrerer hergestellter Fahrzeuge dieses Konstruktionstyps davon überzeugt hat, dass die Fahrzeuge den technischen
+Bedingungen der Anlage 2 entsprechen.
+15. Die zuständige Behörde teilt dem Hersteller ihre Entscheidung über die Erteilung
+der Zulassung nach dem Konstruktionstyp schriftlich mit. Die Entscheidung ist mit
+Datum und Nummer zu versehen und muss die genaue Bezeichnung der Behörde
+enthalten, die sie getroffen hat.
 16. Die zuständige Behörde trifft die erforderlichen Massnahmen, damit für jedes
 hergestellte Fahrzeug der zugelassenen Bauart eine von ihr ordnungsgemäss bestätigte Zulassungsbescheinigung (Verschlussanerkenntnis) ausgegeben wird.
 
@@ -1522,10 +1540,11 @@ werden.
 20. In beiden Fällen bringen die zuständigen Behörden in Feld 10 der Zulassungsbescheinigung (Verschlussanerkenntnis) des Fahrzeugs einen entsprechenden Vermerk
 an. Nach Wiederherstellung eines mit der Zulassung zu vereinbarenden Zustandes
 ist das Fahrzeug den zuständigen Behörden einer Vertragspartei vorzuführen, die die
-Zulassungsbescheinigung (Verschlussanerkenntnis) durch einen Vermerk in
-Feld 11, mit dem die bisherigen Vermerke aufgehoben werden, wieder für gültig erklären. Fahrzeuge, deren Zulassungsbescheinigung (Verschlussanerkenntnis) auf
-Grund der vorstehenden Bestimmungen in Feld 10 einen Vermerk trägt, können erst
-dann wieder für den Warentransport mit Carnets TIR benutzt werden, wenn sie instandgesetzt und die Vermerke in Feld 10 nach dem vorstehend beschriebenen Verfahren aufgehoben worden sind.
+Zulassungsbescheinigung (Verschlussanerkenntnis) durch einen Vermerk in Feld 11,
+mit dem die bisherigen Vermerke aufgehoben werden, wieder für gültig erklären.
+Fahrzeuge, deren Zulassungsbescheinigung (Verschlussanerkenntnis) auf Grund der
+vorstehenden Bestimmungen in Feld 10 einen Vermerk trägt, können erst dann
+wieder für den Warentransport mit Carnets TIR benutzt werden, wenn sie instandgesetzt und die Vermerke in Feld 10 nach dem vorstehend beschriebenen Verfahren aufgehoben worden sind.
 21. Alle auf der Zulassungsbescheinigung (Verschlussanerkenntnis) angebrachten
 Vermerke werden von den zuständigen Behörden mit Datum versehen und beglaubigt.
 22. Sind die Zollbehörden der Ansicht, dass ein Fahrzeug Mängel geringer Bedeutung aufweist, die kein Schmuggelrisiko mit sich bringen, so kann die Weiterverwendung des Fahrzeugs für den Warentransport mit Carnets TIR gestattet werden.
@@ -1538,7 +1557,6 @@ instandsetzen lassen.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Anlage 4
 
 Muster der Zulassungsbescheinigung (Verschlussanerkenntnis)
@@ -1568,7 +1586,6 @@ sein.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Anlage 649
 
 Erläuterungen
@@ -1600,9 +1617,12 @@ Artikel 1
 0.1 f)
 
 Als ausgenommen im Sinne von Artikel 1 Buchstabe f) (Gebühren
-und Belastungen) gelten alle Beträge, bei denen es sich nicht um Abgaben und Steuern handelt, die anlässlich oder im Zusammenhang
-mit der Einfuhr oder Ausfuhr von den Vertragsparteien erhoben werden. Diese Beträge bleiben ungefähr auf die Kosten der erbrachten
-Dienstleistungen beschränkt und dürfen nicht eine indirekte Schutzmassnahme für inländische Waren oder eine Finanzabgabe auf Einfuhren oder Ausfuhren darstellen. Zu solchen Gebühren und Belastungen gehören unter anderem Zahlungen für
+und Belastungen) gelten alle Beträge, bei denen es sich nicht um
+Abgaben und Steuern handelt, die anlässlich oder im Zusammenhang
+mit der Einfuhr oder Ausfuhr von den Vertragsparteien erhoben
+werden. Diese Beträge bleiben ungefähr auf die Kosten der erbrachten Dienstleistungen beschränkt und dürfen nicht eine indirekte
+Schutzmassnahme für inländische Waren oder eine Finanzabgabe auf
+Einfuhren oder Ausfuhren darstellen. Zu solchen Gebühren und Belastungen gehören unter anderem Zahlungen für
 –
 
 49
@@ -1615,8 +1635,8 @@ der Änd. genehmigt vom BR am 2. Juni 1980 (AS 1980 1017), 8. Juli 1981
 14. Aug. 1985 (AS 1985 1254), 16. Juni 1986 (AS 1986 1395), 4. Nov. 1987
 (AS 1988 216), 23. Mai 1990 (AS 1990 1163), 18. Dez. 1991 (AS 1992 86), 29. Juni
 1994 (AS 1994 1921), 12. Mai 1995 (AS 1997 881), von der BVers am 27. Juni 1997
-(AS 2003 664 663; BBl 1998 3770) und vom BR genehmigt am 8. März 2002, in Kraft
-seit 12. Mai 2002 (AS 2003 915).
+(AS 2003 664 663; BBl 1998 3770), vom BR am 8. März 2002 (AS 2003 915) und
+26. Sept. 2003, in Kraft seit 7. Nov. 2003 (AS 2004 2421).
 
 47
 
@@ -1660,7 +1680,8 @@ Artikel 2
 Nach Artikel 2 kann ein Warentransport mit Carnets TIR in demselben Land beginnen und enden, wenn auf einem Teil der Strecke ausländisches Gebiet berührt wird. In einem solchen Fall steht es den
 Zollbehörden des Ausgangslandes völlig frei, neben dem Carnet TIR
 noch ein eigenes Zolldokument für die abgabenfreie Wiedereinfuhr
-der Waren zu verlangen. Die Zollbehörden sollten jedoch auf ein solches Dokument verzichten und stattdessen einen besonderen Vermerk auf dem Carnet TIR anbringen.
+der Waren zu verlangen. Die Zollbehörden sollten jedoch auf ein solches Dokument verzichten und stattdessen einen besonderen Vermerk
+auf dem Carnet TIR anbringen.
 
 0.2–2
 
@@ -1688,9 +1709,9 @@ Kontrollen sehr beschränkt bleiben muss. In diesem Zusammenhang
 bietet das internationale Carnet TIR-Verfahren verglichen mit den
 innerstaatlichen Verfahren zusätzliche Sicherheiten; einerseits müssen die Angaben über die Waren im Carnet TIR mit den Angaben
 übereinstimmen, die in den im Ausgangsland gegebenenfalls ausgestellten Zolldokumenten enthalten sind; andererseits geben auch die
-Kontrollen, die beim Abgang der Waren durchgeführt werden und
-die durch den Vermerk des Abgangszollamtes nachgewiesen werden,
-den Durchfuhr- und Bestimmungsländern Garantien (vgl. die nachstehenden Ausführungen zu Artikel 19).
+Kontrollen, die beim Abgang der Waren durchgeführt werden und die
+durch den Vermerk des Abgangszollamtes nachgewiesen werden, den
+Durchfuhr- und Bestimmungsländern Garantien (vgl. die nachstehenden Ausführungen zu Artikel 19).
 
 0.6
 
@@ -1743,9 +1764,8 @@ Zollordnung im allgemeinen
 2.
 
 Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von
-weniger als 80 % Vol; Branntwein, Likör und andere Spirituosen; zusammengesetzte alkoholische Zubereitungen der
-zum Herstellen von Getränken verwendeten Art (HS-Code:
-2208).
+weniger als 80 % Vol; Branntwein, Likör und andere Spirituosen; zusammengesetzte alkoholische Zubereitungen der zum
+Herstellen von Getränken verwendeten Art (HS-Code: 2208).
 
 3.
 
@@ -1760,7 +1780,8 @@ Zigaretten, Tabak enthaltend (HS-Code: 2402.20).
 Rauchtabak, auch mit beliebigem Gehalt an Tabakersatzstoffen (HS-Code: 2403.10).
 
 Es wird empfohlen, den Höchstbetrag der Sicherheitsleistung durch
-den bürgenden Verband auf den Gegenwert von 50 000 US $ zu begrenzen, wenn die folgenden Mengen für die oben angegebenen
+den bürgenden Verband auf den Gegenwert von 50 000 US $ zu
+begrenzen, wenn die folgenden Mengen für die oben angegebenen
 Tabak- und Alkoholerzeugnisse nicht überschritten werden
 1. 300 Liter,
 2. 500 Liter,
@@ -1792,10 +1813,11 @@ pauschal ohne Rücksicht auf ihre Beschaffenheit, sondern
 zum höchsten Satz verzollt, der für die Kategorie von Waren
 gilt, die den Angaben des Carnet TIR entspricht.
 
-Die Massnahmen, welche die zuständigen Behörden zu treffen haben, um die Entrichtung von Beträgen von der Person oder den Personen, die sie unmittelbar schulden, zu verlangen, müssen zumindest
-die Anzeige der Nichterledigung eines TIR-Versands und/oder die
-Übersendung der Zahlungsaufforderung an den Inhaber des Carnet
-TIR umfassen.
+Die Massnahmen, welche die zuständigen Behörden zu treffen haben,
+um die Entrichtung von Beträgen von der Person oder den Personen,
+die sie unmittelbar schulden, zu verlangen, müssen zumindest die
+Anzeige der Nichterledigung eines TIR-Versands und/oder die Übersendung der Zahlungsaufforderung an den Inhaber des Carnet TIR
+umfassen.
 
 TIR-Abkommen von 1975
 
@@ -1804,8 +1826,9 @@ TIR-Abkommen von 1975
 0.631.252.512
 
 Artikel 10
-Die Bescheinigung über die Beendigung des TIR-Versands des Carnet TIR gilt als missbräuchlich oder betrügerisch erwirkt, wenn der
-TIR-Versand unter Verwendung von Laderäumen oder Behältern
+Die Bescheinigung über die Beendigung des TIR-Versands des
+Carnet TIR gilt als missbräuchlich oder betrügerisch erwirkt, wenn
+der TIR-Versand unter Verwendung von Laderäumen oder Behältern
 durchgeführt worden ist, die auf betrügerische Weise geändert worden sind, oder wenn widerrechtliche Handlungen wie etwa die Verwendung falscher oder unzutreffender Dokumente, die Vertauschung
 von Waren oder die Manipulation der Zollverschlüsse festgestellt
 worden sind, oder wenn sonstige illegale Mittel zur Erlangung der
@@ -1823,11 +1846,12 @@ gleichzeitig mit der Mitteilung an den bürgenden Verband geschehen.
 
 0.11–2
 
-Bei der Entscheidung darüber, ob die Waren oder das Fahrzeug freizugeben sind, sollten sich die Zollbehörden nicht von der Erwägung
-beeinflussen lassen, dass der bürgende Verband für die Zahlung von
-Zöllen, Steuern und Verzugszinsen haftet, die der Carnet-Inhaber für
-die Freigabe der Waren oder Fahrzeuge zu entrichten hat, wenn sie
-auf Grund ihrer Rechtsvorschriften die Möglichkeiten haben, die ihnen anvertrauten Belange auf andere Weise zu sichern.
+Bei der Entscheidung darüber, ob die Waren oder das Fahrzeug
+freizugeben sind, sollten sich die Zollbehörden nicht von der Erwägung beeinflussen lassen, dass der bürgende Verband für die Zahlung
+von Zöllen, Steuern und Verzugszinsen haftet, die der Carnet-Inhaber
+für die Freigabe der Waren oder Fahrzeuge zu entrichten hat, wenn
+sie auf Grund ihrer Rechtsvorschriften die Möglichkeiten haben, die
+ihnen anvertrauten Belange auf andere Weise zu sichern.
 
 0.11–3
 
@@ -1847,8 +1871,8 @@ Der Verzicht auf ein Zolldokument für die vorübergehende Einfuhr
 kann bei nicht zulassungspflichtigen Fahrzeugen, wie z. B. Anhängern oder Sattelanhängern, in bestimmten Ländern zu gewissen
 Schwierigkeiten führen. In solchen Fällen können die Bestimmungen
 von Artikel 15 bei ausreichender Sicherheit für die Zollbehörden eingehalten werden, wenn auf den in dem betreffenden Land benutzten
-Trennabschnitten 1 und 2 des Carnet TIR und auf den entsprechenden Stammblättern die Merkmale (Zeichen und Nummern) dieser
-Fahrzeuge vermerkt werden.
+Trennabschnitten 1 und 2 des Carnet TIR und auf den entsprechenden
+Stammblättern die Merkmale (Zeichen und Nummern) dieser Fahrzeuge vermerkt werden.
 
 51
 
@@ -1898,10 +1922,9 @@ Landes als Bestimmungszollamt benannt wird, es sei denn, dass besondere Gründe 
 1.
 
 Die Waren sind so zu verladen, dass die Waren, die am ersten
-Entladungsort entladen werden sollen, aus dem Fahrzeug
-oder dem Behälter entnommen werden können, ohne dass die
-übrigen Waren, die weiterbefördert werden sollen, entladen
-zu werden brauchen.
+Entladungsort entladen werden sollen, aus dem Fahrzeug oder
+dem Behälter entnommen werden können, ohne dass die übrigen Waren, die weiterbefördert werden sollen, entladen zu
+werden brauchen.
 
 2.
 
@@ -1922,16 +1945,18 @@ TIR-Abkommen von 1975
 0.631.252.512
 
 erforderlich, ob die im Warenmanifest über die Waren enthaltenen
-Angaben mit den Angaben in den Ausfuhrpapieren, Beförderungsdokumenten und sonstigen Handelspapieren für diese Waren übereinstimmen; das Abgangszollamt kann auch – soweit erforderlich –
-eine Revision der Waren vornehmen. Vor Anbringung der Zollverschlüsse hat es auch den Zustand des Strassenfahrzeuges oder des
-Behälters und bei Fahrzeugen oder Behältern mit Schutzdecken den
-Zustand der Schutzdecken und der Befestigungsmittel zu prüfen, da
-diese in der Zulassungsbescheinigung (Verschlussanerkenntnis) nicht
-erfasst sind.
+Angaben mit den Angaben in den Ausfuhrpapieren, Beförderungsdokumenten und sonstigen Handelspapieren für diese Waren übereinstimmen; das Abgangszollamt kann auch – soweit erforderlich – eine
+Revision der Waren vornehmen. Vor Anbringung der Zollverschlüsse
+hat es auch den Zustand des Strassenfahrzeuges oder des Behälters
+und bei Fahrzeugen oder Behältern mit Schutzdecken den Zustand
+der Schutzdecken und der Befestigungsmittel zu prüfen, da diese in
+der Zulassungsbescheinigung (Verschlussanerkenntnis) nicht erfasst
+sind.
 0.20
 
 Artikel 20
-Wenn die Zollbehörden für den Transport von Waren auf ihrem Gebiet eine Frist festsetzen, haben sie unter anderem auch die besonderen Regelungen für Transportunternehmer, insbesondere die Regelungen über die Arbeitsstunden und die für Fahrer von Strassenfahrzeugen vorgeschriebenen Ruhepausen zu berücksichtigen. Es wird
+Wenn die Zollbehörden für den Transport von Waren auf ihrem
+Gebiet eine Frist festsetzen, haben sie unter anderem auch die besonderen Regelungen für Transportunternehmer, insbesondere die Regelungen über die Arbeitsstunden und die für Fahrer von Strassenfahrzeugen vorgeschriebenen Ruhepausen zu berücksichtigen. Es wird
 empfohlen, dass die Zollbehörden von ihrem Recht, die Fahrtstrecke
 vorzuschreiben, nur dann Gebrauch machen, wenn sie dies für unbedingt erforderlich halten.
 
@@ -1968,7 +1993,6 @@ nicht für die Aufbewahrung des Zollguts am Bestimmungsort verwendet werden.
 Artikel 29
 Für Strassenfahrzeuge oder Behälter, mit denen aussergewöhnlich
 schwere oder sperrige Waren befördert werden, ist keine Zulassungsbescheinigung (Verschlussanerkenntnis) erforderlich. Es ist jedoch
-
 53
 
 0.631.252.512
@@ -1979,13 +2003,6 @@ Aufgabe des Abgangszollamtes nachzuprüfen, ob die anderen in diesem Artikel fes
 Art erfüllt sind.
 Die Zollämter der anderen Vertragsparteien erkennen die Entscheidung des Abgangszollamtes an, sofern sie ihnen nicht in krassem
 Widerspruch zu Artikel 29 zu stehen scheint.
-0.38.1
-
-Artikel 38 Absatz 1
-Ein Unternehmen sollte nicht wegen Zuwiderhandlungen, die von
-einem seiner Fahrer ohne Wissen der Unternehmensleitung begangen
-worden sind, vom TIR-Verfahren ausgeschlossen werden.
-
 0.39
 
 Artikel 39
@@ -2033,14 +2050,15 @@ Sind Verbindungsteile (Nieten, Schrauben, Bolzen, Muttern
 usw.) verwendet, so müssen sie in ausreichender Zahl von
 aussen angebracht sein, ins Innere durchgehen und dort gut
 gesichert sein (z. B. vernietet, verschweisst, mit Schliessring
+versehen, verschraubt und die Muttern vernietet oder verschweisst). Dagegen dürfen herkömmliche Nieten (d. h.
+Nieten, bei deren Anbringung beide Seiten der verbundenen
+Teile zugänglich sein müssen) auch von innen angebracht
+sein. Dessenungeachtet kann der Boden des Laderaums durch
 
 TIR-Abkommen von 1975
 
 0.631.252.512
 
-versehen, verschraubt und die Muttern vernietet oder verschweisst). Dagegen dürfen herkömmliche Nieten (d. h. Nieten, bei deren Anbringung beide Seiten der verbundenen
-Teile zugänglich sein müssen) auch von innen angebracht
-sein. Dessenungeachtet kann der Boden des Laderaums durch
 Gewindeschneidschrauben oder mittels Treibladungen oder
 Druckluft eingeschossene Nieten oder Bolzen, die von innen
 angebracht sind und im rechten Winkel durch den Boden und
@@ -2057,8 +2075,7 @@ Die zuständige Behörde bestimmt, welche und wie viele Verbindungsteile den Erf
 Erläuterung entsprechen müssen, wobei sie sich davon zu
 überzeugen hat, dass die verbundenen Teile nicht verschoben
 und wieder in die Ausgangslage gebracht werden können,
-ohne sichtbare Spuren zu hinterlassen. Die Wahl und das
-Anbringen anderer Verbindungsteile sind freigestellt.
+ohne sichtbare Spuren zu hinterlassen. Die Wahl und das Anbringen anderer Verbindungsteile sind freigestellt.
 
 c)
 
@@ -2070,11 +2087,13 @@ dergleichen.
 
 d)
 
-Die vorstehend beschriebenen Zusammenbaumethoden gelten für Spezialfahrzeuge, z. B. Isolierfahrzeuge, Kühlfahrzeuge und Tankfahrzeuge, soweit sie mit den technischen
-Erfordernissen, die sich aus der Zweckbestimmung dieser
-Fahrzeuge ergeben, nicht unvereinbar sind. Können die Bestandteile aus technischen Gründen nicht nach der unter
-Buchstabe a) beschriebenen Methode verbunden werden, so
-können sie mit den unter Buchstabe c) genannten Verbindungsteilen zusammengebaut werden, sofern die an der Innenwand verwendeten Verbindungsteile von aussen nicht zugänglich sind.
+Die vorstehend beschriebenen Zusammenbaumethoden gelten
+für Spezialfahrzeuge, z. B. Isolierfahrzeuge, Kühlfahrzeuge
+und Tankfahrzeuge, soweit sie mit den technischen Erfordernissen, die sich aus der Zweckbestimmung dieser Fahrzeuge
+ergeben, nicht unvereinbar sind. Können die Bestandteile aus
+technischen Gründen nicht nach der unter Buchstabe a) beschriebenen Methode verbunden werden, so können sie mit
+den unter Buchstabe c) genannten Verbindungsteilen zusammengebaut werden, sofern die an der Innenwand verwendeten
+Verbindungsteile von aussen nicht zugänglich sind.
 
 Absatz 1 Buchstabe b) – Türen und andere Abschlusseinrichtungen
 a)
@@ -2082,23 +2101,18 @@ a)
 Die Vorrichtung, die das Anbringen eines Zollverschlusses
 ermöglicht, muss
 i) angeschweisst oder mit mindestens zwei unter Buchstabe a) der Erläuterung 2.2.1 a) beschriebenen Verbindungsteilen befestigt sein oder
-
+ii) so beschaffen sein, dass sie, nachdem der Laderaum
+geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt werden kann, ohne sichtbare Spuren zu hinterlassen.
+Sie muss ferner
+iii) Öffnungen von mindestens 11 mm Durchmesser oder
+Schlitze von mindestens 11 mm Länge und 3 mm Breite
+besitzen und
 55
 
 0.631.252.512
 
 Zollordnung im allgemeinen
 
-ii)
-
-so beschaffen sein, dass sie, nachdem der Laderaum
-geschlossen und mit einem Zollverschluss versehen
-worden ist, nicht entfernt werden kann, ohne sichtbare
-Spuren zu hinterlassen.
-Sie muss ferner
-iii) Öffnungen von mindestens 11 mm Durchmesser oder
-Schlitze von mindestens 11 mm Länge und 3 mm Breite
-besitzen und
 iv) bei jeder Art Zollverschluss, die verwendet wird, gleichermassen sicher sein.
 
 50
@@ -2111,24 +2125,29 @@ Scharniere, Türbänder, Angeln und andere Vorrichtungen
 zum Anschlagen von Türen usw. müssen nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung angebracht sein. Ausserdem müssen die Beschlagteile
 (z. B. Platten, Stifte, Angeln) so gesichert sein, dass sie,
 nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt oder ausgebaut
-werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem müssen die Beschlagteile (z. B. Platten, Stifte, Angeln), falls sie zur Sicherung des Laderaums erforderlich
-sind, so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist,
-nicht entfernt oder ausgebaut werden können, ohne sichtbare
-Spuren zu hinterlassen.50 Besitzt eine Tür oder Abschlusseinrichtung mehr als zwei Angeln, so müssen nur die beiden
+werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem müssen die Beschlagteile (z. B. Platten, Stifte, Angeln), falls sie zur Sicherung des Laderaums erforderlich sind,
+so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht
+entfernt oder ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen.50 Besitzt eine Tür oder Abschlusseinrichtung mehr als zwei Angeln, so müssen nur die beiden
 Angeln, die den Türenden am nächsten sind, nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung befestigt sein.
 
 c)
 
 Bei Fahrzeugen mit wärmeisoliertem Laderaum können ausnahmsweise das Zollverschlusssystem, die Scharniere und die
-anderen Teile, deren Entfernung den Zugang zum Inneren
-des Laderaums oder zu etwaigen Verstecken gestatten würde,
-an den Türen des Laderaums mit nachstehenden Einrichtungen befestigt sein:
+anderen Teile, deren Entfernung den Zugang zum Inneren des
+Laderaums oder zu etwaigen Verstecken gestatten würde, an
+den Türen des Laderaums mit nachstehenden Einrichtungen
+befestigt sein:
 i) mit Bolzen oder Schrauben, die von aussen angebracht
 werden, aber sonst den Bedingungen das Buchstabens a)
 der Erläuterung 2.2.1 a) nicht entsprechen, vorausgesetzt, dass das Ende des Bolzens oder Schrauben in
 einer mit Gewinden versehenen Platte oder einer ähnlichen hinter der Aussenwand der Tür befestigten Vorrichtung verankert ist und die Köpfe dieser Bolzen oder
 Schrauben in ausreichender Zahl mit dem Zollverschlusssystem, den Scharnieren usw. so verschweisst
 sind, dass sie vollständig verformt sind und die Bolzen
+oder Schrauben nicht entfernt werden können, ohne
+sichtbare Spuren zu hinterlassen (siehe Zeichnung 1 dieser Anlage).
+ii) mit einer Befestigungsvorrichtung, die von der Innenseite der isolierten Tür angebracht wird, vorausgesetzt,
+dass der Befestigungsstift und der Sicherungsring der
+Vorrichtung mit einem pneumatischen oder hydraulischen Werkzeug verbunden und hinter einer Platte oder
 
 Siehe Zeichnung 1 dieser Anlage.
 
@@ -2136,20 +2155,12 @@ Siehe Zeichnung 1 dieser Anlage.
 
 TIR-Abkommen von 1975
 
-ii)
-
-oder Schrauben nicht entfernt werden können, ohne
-sichtbare Spuren zu hinterlassen (siehe Zeichnung 1 dieser Anlage).
-mit einer Befestigungsvorrichtung, die von der Innenseite der isolierten Tür angebracht wird, vorausgesetzt,
-dass der Befestigungsstift und der Sicherungsring der
-Vorrichtung mit einem pneumatischen oder hydraulischen Werkzeug verbunden und hinter einer Platte oder
 einer ähnlichen zwischen der Aussenwand der Tür und
 der Isoliermasse befestigten Vorrichtung angebracht
 werden; und der Kopf des Befestigungsstiftes vom Innern des Laderaums nicht zugänglich ist; und
 die Sicherungsringe und Befestigungsstifte in ausreichender Zahl miteinander verschweisst sind und die
-Vorrichtungen nicht entfernt werden können, ohne
-sichtbare Spuren zu hinterlassen (siehe Zeichnung 5 dieser Anlage).
-
+Vorrichtungen nicht entfernt werden können, ohne sichtbare Spuren zu hinterlassen (siehe Zeichnung 5 dieser
+Anlage).
 Der Ausdruck «wärmeisolierter Laderaum» umfasst Laderäume mit Kühl- oder Wärmeanlage.
 
 2.2.1 c)–1
@@ -2159,12 +2170,22 @@ d)
 Fahrzeuge mit zahlreichen Verschlüssen, wie Ventilen, Hähnen, Mannlochdeckeln, Flanschen usw., müssen so beschaffen sein, dass die Zahl der erforderlichen Zollverschlüsse
 möglichst gering ist. Zu diesem Zweck müssen benachbarte
 Verschlüsse an eine gemeinsame Vorrichtung angeschlossen
-sein, für die ein einziger Zollverschluss genügt, oder mit einer Abdeckung versehen sein, die dem gleichen Zweck dient.
+sein, für die ein einziger Zollverschluss genügt, oder mit einer
+Abdeckung versehen sein, die dem gleichen Zweck dient.
 
 e)
 
 Fahrzeuge mit Schiebedach müssen so gebaut sein, dass die
 Zahl der erforderlichen Zollverschlüsse möglichst gering ist.
+
+f)
+
+Falls mehrere Zollverschlüsse notwendig sind, um die Sicherheit des Zollverschlusses zu gewährleisten, ist die Anzahl
+dieser Verschlüsse in der Zulassungsbescheinigung (Anlage 4
+zum TIR-Abkommen 1975) unter Ziffer 5 anzugeben. Der
+Zulassungsbescheinigung sind eine Zeichnung oder Fotos des
+Strassenfahrzeugs beizufügen, aus denen die genaue Lage der
+Zollverschlüsse ersichtlich ist.
 
 Absatz 1 Buchstabe c) – Lüftungsöffnungen
 a)
@@ -2180,8 +2201,7 @@ Weite der Maschen oder Löcher 3 mm) versperrt und
 durch ein geschweisstes Metallgitter (grösste Weite der
 Maschen 10 mm) geschützt oder
 ii) mit einem ausreichend starken, durchlochten Blech
-(grösste Weite der Löcher 3 mm; Stärke des Blechs
-mindestens 1 mm) versperrt sein.
+(grösste Weite der Löcher 3 mm; Stärke des Blechs mindestens 1 mm) versperrt sein.
 
 c)
 
@@ -2220,10 +2240,9 @@ aus Zugang besteht.
 
 f)
 
-Die Lüftungsöffnung kann mit einer Schutzvorrichtung versehen sein. Diese Vorrichtung muss an der Schutzdecke in
-der Weise befestigt sein, dass die Zollkontrolle der Öffnung
-möglich ist. Die Schutzvorrichtung muss an der Schutzdecke
-im Abstand von mindestens 5 cm von der vor der Lüftungsöffnung angebrachten Sperre befestigt sein.
+Die Lüftungsöffnung kann mit einer Schutzvorrichtung versehen sein. Diese Vorrichtung muss an der Schutzdecke in der
+Weise befestigt sein, dass die Zollkontrolle der Öffnung möglich ist. Die Schutzvorrichtung muss an der Schutzdecke im
+Abstand von mindestens 5 cm von der vor der Lüftungsöffnung angebrachten Sperre befestigt sein.
 
 Absatz 1 Buchstabe c) – Abflussöffnungen
 a)
@@ -2319,7 +2338,6 @@ die Druckfeder jedes Bügels vollständig mit einer glockenförmigen Abdeckkappe
 59
 
 0.631.252.512
-
 2.3.6 b)
 
 Zollordnung im allgemeinen
@@ -2355,7 +2373,8 @@ beträgt.
 Absatz 11 Buchstabe a) – Spannüberfall bei Schutzdecken
 Bei vielen Fahrzeugen hat die Schutzdecke an der Aussenseite einen
 horizontalen Überfall mit Ösen, der sich entlang der Seitenwand des
-Fahrzeugs erstreckt. Dieser Überfall, der als Spannüberfall bezeichnet wird, ermöglicht es, die Schutzdecke mit Seilen oder ähnlichen
+Fahrzeugs erstreckt. Dieser Überfall, der als Spannüberfall bezeichnet
+wird, ermöglicht es, die Schutzdecke mit Seilen oder ähnlichen
 Vorrichtungen zu spannen. Diese Überfälle sind dazu benutzt worden, um horizontale Einschnitte in die Schutzdecke zu verbergen,
 durch die man sich widerrechtlich Zugang zu den im Fahrzeug beförderten Waren verschafft hat. Es wird deshalb empfohlen, die Verwendung von Überfällen dieser Art nicht zuzulassen. Statt dessen
 lassen sich insbesondere folgende Vorrichtungen verwenden:
@@ -2388,8 +2407,7 @@ Leder,
 
 b)
 
-nichtdehnbare Spinnstoffwaren, einschliesslich kunststoff
-oder kautschukbeschichteter Gewebe, sofern sie nach Durchtrennung nicht wieder zusammengeschweisst oder zusammengefügt werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem muss der Kunststoffüberzug der Riemen
+nichtdehnbare Spinnstoffwaren, einschliesslich kunststoffoder kautschukbeschichteter Gewebe, sofern sie nach Durchtrennung nicht wieder zusammengeschweisst oder zusammengefügt werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem muss der Kunststoffüberzug der Riemen
 durchsichtig und an der Oberfläche glatt sein.
 
 2.3.11 a)–32 Die in Zeichnung 3 dieser Anlage abgebildete Vorrichtung entspricht
@@ -2440,9 +2458,8 @@ Anlage 8
 
 Finanzielle Regelungen
 Nach einem Anfangszeitraum von zwei Jahren streben die Vertragsparteien des Abkommens die Finanzierung der TIR-Kontrollkommission und des TIR-Sekretariats durch den ordentlichen Haushalt der
-Vereinten Nationen an. Dies schliesst eine Verlängerung der anfänglichen Finanzierungsregelung nicht aus, falls eine Finanzierung
-durch die Vereinten Nationen oder aus anderen Quellen nicht zur
-Verfügung steht.
+Vereinten Nationen an. Dies schliesst eine Verlängerung der anfänglichen Finanzierungsregelung nicht aus, falls eine Finanzierung durch
+die Vereinten Nationen oder aus anderen Quellen nicht zur Verfügung steht.
 
 8.13.1–2
 
@@ -2495,7 +2512,6 @@ sichtbare Spuren zu hinterlassen.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Zeichnung 2
 
 Fahrzeuge mit Schutzdecken und Gleitringen
@@ -2515,7 +2531,6 @@ Beispiel eines drehbaren Befestigungsringes (Modell «D»)
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Zeichnung 3
 
 Beispiel einer Vorrichtung zur Befestigung von Schutzdecken
@@ -2539,7 +2554,6 @@ Absatz 6 Buchstabe a.
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Zeichnung 5
 
 Befestigungsvorrichtung, die von der Innenseite der isolierten
@@ -2603,8 +2617,8 @@ muss so beschaffen sein, dass sie von aussen nicht entfernt und wieder angebrach
 Abschlusseinrichtung nicht geöffnet werden kann, ohne den Zollverschluss
 
 Bereinigt gemäss der Änd. genehmigt vom BR am 4. Nov. 1987 (AS 1988 216), 23. Mai
-1990 (AS 1990 1163), 1. Juli 1992 (AS 1992 1408), 29. Juni 1994 (AS 1994 1921) und
-2. Mai 2001, in Kraft seit 12. Juni 2001 (AS 2002 2646).
+1990 (AS 1990 1163), 1. Juli 1992 (AS 1992 1408), 29. Juni 1994 (AS 1994 1921) und 2.
+Mai 2001, in Kraft seit 12. Juni 2001 (AS 2002 2646).
 
 TIR-Abkommen von 1975
 
@@ -2657,8 +2671,9 @@ soweit sie darauf anwendbar sind. Ausserdem müssen diese Behälter den Bestimmu
 Zollordnung im allgemeinen
 
 2. Die Schutzdecke muss entweder aus starkem Segeltuch oder aus nicht dehnbarem,
-genügend widerstandsfähigem kunststoff- oder kautschukbeschichtetem Gewebe bestehen. Sie muss in gutem Zustand und so hergerichtet sein, dass nach Anlegen der
-Verschlussvorrichtung ein Zugang zur Ladung nicht möglich ist, ohne sichtbare
+genügend widerstandsfähigem kunststoff- oder kautschukbeschichtetem Gewebe
+bestehen. Sie muss in gutem Zustand und so hergerichtet sein, dass nach Anlegen
+der Verschlussvorrichtung ein Zugang zur Ladung nicht möglich ist, ohne sichtbare
 Spuren zu hinterlassen.
 3. Ist die Schutzdecke aus mehreren Stücken zusammengesetzt, so müssen die Ränder der Stücke ineinandergefaltet und durch zwei mindestens 15 mm voneinander
 entfernte Nähte miteinander verbunden sein. Die Nähte müssen entsprechend der
@@ -2669,11 +2684,12 @@ es, dass nur der Rand des oberen Teiles umgefaltet und entsprechend der diesen
 Vorschriften beigefügten Zeichnung 2 angenäht ist. Die eine Naht, deren Faden sich
 in der Farbe vom Faden der anderen Naht und von der Schutzdecke deutlich unterscheiden muss, darf nur an der Innenseite sichtbar sein. Alle Nähte müssen mit der
 Maschine genäht sein.
-4. Besteht die Schutzdecke aus kunststoffbeschichtetem Gewebe und ist sie aus mehreren Stücken zusammengesetzt, so können diese Stücke auch durch Verschweissen
-entsprechend der diesen Vorschriften beigefügten Zeichnung 3 aneinandergefügt
-werden. Dabei müssen sich die Ränder der Stücke um mindestens 15 mm überlappen. Sie müssen in der vollen Breite der 15 mm miteinander verschmolzen sein. Auf
-der Aussenseite ist die Überlappkante mit einem mindestens 7 mm breiten Kunststoffband im selben Schweissvorgang zu überdecken. Das Kunststoffband und ein
-Streifen von mindestens 3 mm zu beiden Seiten dieses Bandes sind mit einer
+4. Besteht die Schutzdecke aus kunststoffbeschichtetem Gewebe und ist sie aus
+mehreren Stücken zusammengesetzt, so können diese Stücke auch durch Verschweissen entsprechend der diesen Vorschriften beigefügten Zeichnung 3 aneinandergefügt werden. Dabei müssen sich die Ränder der Stücke um mindestens 15 mm
+überlappen. Sie müssen in der vollen Breite der 15 mm miteinander verschmolzen
+sein. Auf der Aussenseite ist die Überlappkante mit einem mindestens 7 mm breiten
+Kunststoffband im selben Schweissvorgang zu überdecken. Das Kunststoffband und
+ein Streifen von mindestens 3 mm zu beiden Seiten dieses Bandes sind mit einer
 gleichförmigen und deutlich sichtbaren Narbung zu versehen. Das Verschweissen
 muss so ausgeführt sein, dass die Stücke nicht getrennt und danach wieder zusammengefügt werden können, ohne sichtbare Spuren zu hinterlassen.
 5. Ausbesserungen sind nach dem in der diesen Vorschriften beigefügten Zeichnung 4 dargestellten Verfahren auszuführen; die Ränder müssen ineinandergefaltet
@@ -2687,8 +2703,8 @@ Gewebe können auch nach dem in Absatz 4 beschriebenen Verfahren ausgeführt
 werden, doch ist in diesem Fall der Flicken auf der Innenseite einzusetzen und das
 Kunststoffband auf beiden Seiten der Schutzdecke anzubringen.
 6. Die Schutzdecke muss an dem Behälter so befestigt sein, dass die Bedingungen
-des Artikels 1 Buchstaben a und b dieser Vorschriften in vollem Umfang erfüllt
-sind. Folgende Befestigungsmethoden sind möglich:
+des Artikels 1 Buchstaben a und b dieser Vorschriften in vollem Umfang erfüllt sind.
+Folgende Befestigungsmethoden sind möglich:
 
 72
 
@@ -2703,10 +2719,10 @@ i) am Behälter befestigte Metallringe,
 ii) in den Rand der Schutzdecke eingelassene Ösen,
 iii) ein Befestigungsmittel, das über der Schutzdecke durch die Ringe führt
 und in seiner ganzen Länge von aussen sichtbar ist.
-Die Schutzdecke muss den festen Teil des Behälters um mindestens 250 mm,
-von der Mitte der Befestigungsringe an gemessen, überdecken, sofern nicht
-schon die Art der Konstruktion des Behälters als solche jeden Zugang zu
-den Waren verhindert.
+Die Schutzdecke muss den festen Teil des Behälters um mindestens 250
+mm, von der Mitte der Befestigungsringe an gemessen, überdecken, sofern
+nicht schon die Art der Konstruktion des Behälters als solche jeden Zugang
+zu den Waren verhindert.
 
 b)
 
@@ -2808,9 +2824,9 @@ b)
 Die Schutzdecke muss den festen Teil am Behälterdach um mindestens ¼
 des tatsächlichen Abstands zwischen den Spanngurten überdecken. Die
 Schutzdecke muss den festen Teil am Behälterboden um mindestens 50 mm
-überdecken. Die horizontale Öffnung zwischen der Schutzdecke und dem festen Teil des Behälters darf 10 mm, senkrecht an einer beliebigen Stelle der
-Längsachse des Behälters gemessen, nicht überschreiten, wenn der Behälter
-zollamtlich verschlossen ist.
+überdecken. Die horizontale Öffnung zwischen der Schutzdecke und dem
+festen Teil des Behälters darf 10 mm, senkrecht an einer beliebigen Stelle
+der Längsachse des Behälters gemessen, nicht überschreiten, wenn der Behälter zollamtlich verschlossen ist.
 
 c)
 
@@ -2853,7 +2869,6 @@ Schutzdecke aus mehreren Stücken
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Teil I – Zeichnung 2
 
 Schutzdecke aus mehreren Stücken
@@ -2874,7 +2889,6 @@ Schutzdecke aus mehreren Stücken
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Teil I – Zeichnung 4
 
 Ausbesserung der Schutzdecke
@@ -2913,9 +2927,10 @@ TIR-Abkommen von 1975
 0.631.252.512
 
 Beschreibung
-Diese Befestigung der Schutzdecke an den Fahrzeugen ist annehmbar unter der Voraussetzung, dass die Ringe im Rahmenprofil eingelassen sind und der äussere Teil
-die Rahmenprofiltiefe nicht übersteigt. Die Breite des Rahmenprofils sollte so gering
-wie möglich sein.
+Diese Befestigung der Schutzdecke an den Fahrzeugen ist annehmbar unter der
+Voraussetzung, dass die Ringe im Rahmenprofil eingelassen sind und der äussere
+Teil die Rahmenprofiltiefe nicht übersteigt. Die Breite des Rahmenprofils sollte so
+gering wie möglich sein.
 
 83
 
@@ -2942,12 +2957,15 @@ mit einem durch einen Saum geführten Seil versehen (Zeichnung 8.1), so dass die
 Schutzdecke nicht aus dem Verschlussprofil gezogen werden kann. Der Saum ist an
 der Aussenseite angebracht und entsprechend Anlage 2 Artikel 3 Absatz 4
 verschweisst. Die Ränder werden in die offenen Profile der Verschlussstange aus
-Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander verbunden. Die Verschlussstange wird am oberen Ende der Öffnung durch eine an die
-Schutzdecke genietete durchsichtige Kunststoffkappe gesichert (Zeichnung 8.2). Die
-Verschlussstange besteht aus zwei Teilen, die durch ein vernietetes Scharnier verbunden sind, so dass sie durch Zusammenklappen einfacher angebracht oder entfernt
-werden kann. Dieses Scharnier muss so beschaffen sein, dass der Scharnierbolzen
-bei angelegtem Zollverschluss nicht entfernt werden kann (Zeichnung 8.3). Am unteren Ende der Verschlussstange befindet sich eine Öffnung, durch die der Ring geführt wird. Die Öffnung ist oval und so klein, dass der Ring gerade durchgesteckt
-werden kann (Zeichnung 8.4). Das TIR-Verschlussseil wird durch diesen Ring gezogen, um die Verschlussstange zu sichern.
+Aluminium eingeführt und in zwei über die ganze Länge parallellaufende Kanäle
+geschoben, die an ihren unteren Enden geschlossen sind. Befindet sich die Verschlussstange in senkrechter Stellung, sind die Ränder der Schutzdecke miteinander
+verbunden. Die Verschlussstange wird am oberen Ende der Öffnung durch eine an
+die Schutzdecke genietete durchsichtige Kunststoffkappe gesichert (Zeichnung 8.2).
+Die Verschlussstange besteht aus zwei Teilen, die durch ein vernietetes Scharnier
+verbunden sind, so dass sie durch Zusammenklappen einfacher angebracht oder entfernt werden kann. Dieses Scharnier muss so beschaffen sein, dass der Scharnierbolzen bei angelegtem Zollverschluss nicht entfernt werden kann (Zeichnung 8.3).
+Am unteren Ende der Verschlussstange befindet sich eine Öffnung, durch die der
+Ring geführt wird. Die Öffnung ist oval und so klein, dass der Ring gerade durchgesteckt werden kann (Zeichnung 8.4). Das TIR-Verschlussseil wird durch diesen
+Ring gezogen, um die Verschlussstange zu sichern.
 
 85
 
@@ -2977,8 +2995,7 @@ auf der Herstellungsstufe nach dem Konstruktionstyp (Verfahren für die Zulassun
 b)
 
 auf einer späteren Stufe als der der Herstellung entweder einzeln oder für
-eine bestimmte Zahl von Behältern des gleichen Typs (Verfahren für die
-Zulassung auf einer späteren Stufe als der der Herstellung).
+eine bestimmte Zahl von Behältern des gleichen Typs (Verfahren für die Zulassung auf einer späteren Stufe als der der Herstellung).
 
 Gemeinsame Bestimmungen für beide Zulassungsverfahren
 2. Die für die Zulassung zuständige Behörde stellt dem Antragsteller nach der Zulassung eine Zulassungsbescheinigung (Verschlussanerkenntnis) aus, die entweder
@@ -3026,7 +3043,8 @@ Zollordnung im allgemeinen
 kann, von der zuständigen Behörde erneut zugelassen werden.
 Sonderbestimmungen für die Zulassung nach dem Konstruktionstyp
 auf der Herstellungsstufe
-8. Werden Behälter eines Typs in Serie hergestellt, so kann der Hersteller bei der zuständigen Behörde des Herstellungslandes die Zulassung nach dem Konstruktionstyp beantragen.
+8. Werden Behälter eines Typs in Serie hergestellt, so kann der Hersteller bei der
+zuständigen Behörde des Herstellungslandes die Zulassung nach dem Konstruktionstyp beantragen.
 9. Der Hersteller muss in seinem Antrag die Erkennungsnummern oder -buchstaben
 angeben, die er dem Behältertyp, dessen Zulassung er beantragt, gibt.
 10. Dem Antrag sind Zeichnungen und eine detaillierte Konstruktionsbeschreibung
@@ -3111,18 +3129,18 @@ Muster II
 Zollabkommen über den internationalen Warentransport
 mit Carnets TIR von 1975
 Bescheinigung über die Zulassung nach dem Konstruktionstyp
-1. Bescheinigung Nummer52 ___________________________________________
+1. Bescheinigung Nummer52 __________________________________________
 2. Es wird bescheinigt, dass der nachstehend beschriebene Behältertyp zugelassen
 worden ist und dass die nach diesem Typ hergestellten Behälter zum Warentransport unter Zollverschluss zugelassen werden können.
 3. Art des Behälters _________________________________________________
-4. Erkennungsnummer oder -buchstaben des Konstruktionstyps _______________
+4. Erkennungsnummer oder -buchstaben des Konstruktionstyps ______________
 5. Kennummer der Konstruktionszeichnungen ____________________________
-6. Kennummer der Konstruktionsbeschreibung ____________________________
+6. Kennummer der Konstruktionsbeschreibung ___________________________
 7. Eigengewicht ____________________________________________________
-8. Abmessungen aussen in Zentimetern __________________________________
+8. Abmessungen aussen in Zentimetern _________________________________
 9. Wesentliche Merkmale der Bauart (Werkstoffart, Konstruktionsart usw.)
-________________________________________________________________
-________________________________________________________________
+_______________________________________________________________
+_______________________________________________________________
 10. Diese Bescheinigung gilt für alle nach den o. a. Zeichnungen und der o. a.
 Beschreibung hergestellten Behälter.
 11. Erteilt dem ______________________________________________________
@@ -3130,9 +3148,7 @@ Beschreibung hergestellten Behälter.
 
 der berechtigt ist, an jedem von ihm nach dem zugelassenen Typ hergestellten
 Behälter eine Zulassungstafel anzubringen.
-___________________________
-In
-am _______________________ 19______
+In ___________________________ am ________________________ 19 ____
 (Ort)
 
 (Datum)
@@ -3147,8 +3163,8 @@ von ________________________________________________________________
 92
 
 Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel
-anzubringen sind (siehe Anlage 7 Teil II Absatz 5 Buchstabe b zum Zollabkommen über
-den internationalen Warentransport mit Carnets TIR von 1975).
+anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den
+internationalen Warentransport mit Carnets TIR von 1975).
 
 TIR-Abkommen von 1975
 
@@ -3158,7 +3174,8 @@ Wichtiger Hinweis
 (Anlage 7 Teil II Absätze 6 und 7 zum Zollabkommen über den internationalen
 Warentransport mit Carnets TIR von 1975)
 
-6. Entspricht ein Behälter nicht mehr den für seine Zulassung vorgeschriebenen technischen Bedingungen, so muss er, bevor er zum Warentransport unter Zollverschluss verwendet werden kann, wieder in den Zustand
+6. Entspricht ein Behälter nicht mehr den für seine Zulassung vorgeschriebenen technischen Bedingungen, so muss er, bevor er zum Warentransport
+unter Zollverschluss verwendet werden kann, wieder in den Zustand
 versetzt werden, der für seine Zulassung massgebend war, damit er den
 technischen Bedingungen wieder entspricht.
 7. Werden wesentliche Merkmale eines Behälters geändert, so erlischt seine
@@ -3178,23 +3195,24 @@ Muster III
 Zollabkommen über den internationalen Warentransport
 mit Carnets TIR von 1975
 Bescheinigung über die Zulassung auf einer späteren Stufe als der der Herstellung
-1. Bescheinigung Nummer53 ___________________________________________
+1. Bescheinigung Nummer53 __________________________________________
 2.
 3.
 
 Es wird bescheinigt, dass der (die) nachstehend bezeichnete(n) Behälter zum
 Warentransport unter Zollverschluss zugelassen worden ist (sind).
-Art des (der) Behälter(s) ____________________________________________
-
-4.
-
-Laufende Fabrikationsnummer(n) des (der) Behälter(s) ____________________
+Art des (der) Behälter(s) ___________________________________________
 
 5.
+
+Laufende Fabrikationsnummer(n) des (der) Behälter(s) ___________________
+Eigengewicht ____________________________________________________
+
 6.
 
-Eigengewicht ____________________________________________________
-Abmessungen aussen in Zentimetern __________________________________
+Abmessungen aussen in Zentimetern _________________________________
+
+4.
 
 7.
 
@@ -3208,7 +3226,9 @@ Erteilt dem ______________________________________________________
 (Name und Adresse des Herstellers)
 
 der berechtigt ist, an dem (den) o. a. Behälter(n) eine Zulassungstafel anzubringen.
-In ___________________________ am _______________________ 19______
+___________________________
+In
+am ________________________ 19 ____
 (Ort)
 
 (Datum)
@@ -3223,8 +3243,8 @@ von ________________________________________________________________
 94
 
 Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel
-anzubringen sind (siehe Anlage 7 Teil II Absatz 5 Buchstabe b zum Zollabkommen
-über den internationalen Warentransport mit Carnets TIR von 1975).
+anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den
+internationalen Warentransport mit Carnets TIR von 1975).
 
 TIR-Abkommen von 1975
 
@@ -3233,7 +3253,8 @@ TIR-Abkommen von 1975
 Wichtiger Hinweis
 (Anlage 7 Teil II Absätze 6 und 7 zum Zollabkommen über den internationalen
 Warentransport mit Carnets TIR von 1975)
-6. Entspricht ein Behälter nicht mehr den für seine Zulassung vorgeschriebenen technischen Bedingungen, so muss er, bevor er zum Warentransport unter Zollverschluss verwendet werden kann, wieder in den Zustand
+6. Entspricht ein Behälter nicht mehr den für seine Zulassung vorgeschriebenen technischen Bedingungen, so muss er, bevor er zum Warentransport
+unter Zollverschluss verwendet werden kann, wieder in den Zustand
 versetzt werden, der für seine Zulassung massgebend war, damit er den
 technischen Bedingungen wieder entspricht.
 7. Werden wesentliche Merkmale eines Behälters geändert, so erlischt seine
@@ -3274,12 +3295,12 @@ Zollordnung im allgemeinen
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Anlage 854
 
 Zusammensetzung, Aufgaben und Geschäftsordnungen
 des Verwaltungsausschusses und der TIR-Kontrollkommission
-Zusammensetzung, Aufgaben und Geschäftsordnung des Verwaltungsausschusses
+Zusammensetzung, Aufgaben und Geschäftsordnung des
+Verwaltungsausschusses
 Art. 1
 i)
 
@@ -3308,8 +3329,8 @@ stellvertretenden Vorsitzenden.
 54
 
 Bereinigt gemäss der Änd. genehmigt vom BR am 14. März 1994 (AS 1994 1161),
-und von der BVers am 27. Juni 1997, in Kraft seit 17. Febr. 1999 (AS 2003 664 663;
-BBl 1998 3770).
+und von der BVers am 27. Juni 1997, in Kraft seit 17. Febr. 1999 (AS 2003 664 663; BBl
+1998 3770).
 
 97
 
@@ -3376,14 +3397,12 @@ unbeschadet des Artikels 57 über die Beilegung von Streitigkeiten;
 
 f)
 
-unterstützt die Aus- und Fortbildung des Personals der Zollbehörden und
-anderer interessierter Beteiligter, die vom TIR-Verfahren betroffen sind;
+unterstützt die Aus- und Fortbildung des Personals der Zollbehörden und anderer interessierter Beteiligter, die vom TIR-Verfahren betroffen sind;
 
 g)
 
-unterhält ein zentrales Register zur Verteilung der Informationen an die
-Vertragsparteien, die von den in Artikel 6 genannten internationalen Organisationen über alle für die Ausgabe von Carnets TIR durch die Verbände vorgeschriebenen Bestimmungen und Verfahren vorzulegen sind, soweit sie
-sich auf die in Anlage 9 festgelegten Mindestvoraussetzungen und -erfordernisse beziehen;
+unterhält ein zentrales Register zur Verteilung der Informationen an die Vertragsparteien, die von den in Artikel 6 genannten internationalen Organisationen über alle für die Ausgabe von Carnets TIR durch die Verbände vorgeschriebenen Bestimmungen und Verfahren vorzulegen sind, soweit sie sich
+auf die in Anlage 9 festgelegten Mindestvoraussetzungen und -erfordernisse beziehen;
 
 h)
 
@@ -3397,8 +3416,10 @@ Einstimmigkeit nicht zustande, werden die Beschlüsse zur Abstimmung gestellt un
 mit der Mehrheit der anwesenden und abstimmenden Mitglieder angenommen. Die
 Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.
 Der TIR-Sekretär hat kein Stimmrecht.
-(3) Die Kommission wählt einen Vorsitzenden und beschliesst etwaige weitere Bestimmungen der Geschäftsordnung.
-(4) Die Kommission erstattet dem Verwaltungsausschuss mindestens einmal jährlich oder, auf Ersuchen des Verwaltungsausschusses Bericht über ihre Tätigkeit, einschliesslich der Vorlage der geprüften Abrechnungen. Die Kommission wird im
+(3) Die Kommission wählt einen Vorsitzenden und beschliesst etwaige weitere
+Bestimmungen der Geschäftsordnung.
+(4) Die Kommission erstattet dem Verwaltungsausschuss mindestens einmal jährlich oder, auf Ersuchen des Verwaltungsausschusses Bericht über ihre Tätigkeit,
+einschliesslich der Vorlage der geprüften Abrechnungen. Die Kommission wird im
 Verwallungsausschuss durch ihren Vorsitzenden vertreten.
 99
 
@@ -3425,7 +3446,6 @@ Organisationen festgelegt. Vorgeschlagene Änderungen der Abgabe sind vom Verwal
 TIR-Abkommen von 1975
 
 0.631.252.512
-
 Anlage 955
 
 Zulassung zum TIR-Verfahren
@@ -3490,12 +3510,12 @@ Zollordnung im allgemeinen
 v)
 
 bei einer Versicherungsgesellschaft, einem Versicherungspool oder
-einem Finanzinstitut seine Verbindlichkeiten zur Zufriedenheit der zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet er
-seinen Geschäftssitz hat, zu decken. Die Versicherungs- oder Finanzbürgschaftsverträge müssen seine gesamten Verbindlichkeiten aus Warentransporten mit Carnets TIR decken, die von ihm selbst oder von
+einem Finanzinstitut seine Verbindlichkeiten zur Zufriedenheit der zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet er seinen Geschäftssitz hat, zu decken. Die Versicherungs- oder Finanzbürgschaftsverträge müssen seine gesamten Verbindlichkeiten aus
+Warentransporten mit Carnets TIR decken, die von ihm selbst oder von
 ausländischen Verbänden ausgegeben worden sind, die derselben internationalen Organisation wie er angehören.
 Die Kündigungsfrist für Versicherungs- oder Finanzbürgschaftsverträge
-darf nicht kürzer sein als die Kündigungsfrist für die schriftliche Vereinbarung oder den anderen Rechtsakt nach Buchstabe e. Bei der TIRKontrollkommission ist eine beglaubigte Kopie der Versicherungsoder Finanzbürgschaftsverträge sowie aller nachträglichen Änderungen,
-soweit erforderlich mit einer beglaubigten Übersetzung ins Englische,
+darf nicht kürzer sein als die Kündigungsfrist für die schriftliche Vereinbarung oder den anderen Rechtsakt nach Buchstabe e. Bei der TIRKontrollkommission ist eine beglaubigte Kopie der Versicherungs- oder
+Finanzbürgschaftsverträge sowie aller nachträglichen Änderungen, soweit erforderlich mit einer beglaubigten Übersetzung ins Englische,
 Französische oder Russische, zu hinterlegen;
 vi) den zuständigen Behörden zu gestatten, alle Aufzeichnungen und Abrechnungen im Zusammenhang mit der Verwaltung des TIR-Verfahrens
 zu prüfen;
@@ -3509,8 +3529,8 @@ Hoheitsgebiet er seinen Geschäftssitz hat, getroffenen Entscheidungen
 über den Ausschluss von Personen nach Artikel 38 des Abkommens
 und Teil II dieser Anlage strikt Folge zu leisten;
 x) alle vom Verwaltungsausschuss und der TIR-Kontrollkommission getroffenen Entscheidungen gewissenhaft umzusetzen, soweit die zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet der Verband seinen Geschäftssitz hat, ihnen zugestimmt haben.
-
-(2) Bei schwerwiegender oder wiederholter Nichterfüllung dieser Mindestvoraussetzungen und -erfordernisse widerrufen die Vertragsparteien, in deren Hoheitsgebiet der Verband seinen Geschäftssitz hat, die Bewilligung zur Ausgabe von Carnets TIR.
+(2) Bei schwerwiegender oder wiederholter Nichterfüllung dieser Mindestvoraussetzungen und -erfordernisse widerrufen die Vertragsparteien, in deren Hoheitsgebiet der Verband seinen Geschäftssitz hat, die Bewilligung zur Ausgabe von
+Carnets TIR.
 (3) Die einem Verband nach Massgabe der vorstehenden Bestimmungen erteilte
 Bewilligung lässt die Verantwortlichkeiten und Verpflichtungen dieses Verbands
 nach dem Abkommen unberührt.
@@ -3553,12 +3573,9 @@ e)
 eine schriftliche Erklärung, in der sich die Person gegenüber dem Verband
 verpflichtet,
 i) alle nach dem Abkommen bei Abgangs-, Durchgangs- und Bestimmungszollämter erforderlichen Zollförmlichkeiten zu erfüllen;
-ii) die in Artikel 8 Absätze l und 2 des Abkommens genannten fälligen
-Beträge zu entrichten, wenn sie von den zuständigen Behörden nach
-Artikel 8 Absatz 7 des Abkommens hierzu aufgefordert wird;
+ii) die in Artikel 8 Absätze l und 2 des Abkommens genannten fälligen Beträge zu entrichten, wenn sie von den zuständigen Behörden nach Artikel 8 Absatz 7 des Abkommens hierzu aufgefordert wird;
 iii) den Verbänden im Rahmen der innerstaatlichen Rechtsvorschriften zu
-gestatten, die Angaben zu den genannten Mindestvoraussetzungen und
--erfordernissen zu prüfen.
+gestatten, die Angaben zu den genannten Mindestvoraussetzungen und erfordernissen zu prüfen.
 
 (2) Sofern die zuständigen Behörden der Vertragsparteien nicht anders entscheiden,
 können diese und die Verbände selbst zusätzliche und weiter einschränkende Voraussetzungen und Erfordernisse für die Zulassung zum TIR-Verfahren vorschreiben.
@@ -3569,10 +3586,10 @@ auf der Grundlage der in den Absätzen 1 und 2 aufgeführten Mindestvoraussetzun
 einer Woche nach der Zulassung oder dem Widerruf der Zulassung zur Verwendung
 von Carnets TIR die näheren Angaben zu jeder Person in Form der anliegenden
 Musterzulassung (MZ).
-(5) Der Verband übermittelt jährlich eine aktualisierte Liste aller zugelassenen Personen sowie der Personen, deren Zulassung widerrufen worden ist, mit Stand vom
-31. Dezember. Diese Liste ist den zuständigen Behörden innerhalb einer Woche
-nach dem 31. Dezember zu übermitteln. Die zuständigen Behörden übersenden eine
-Kopie dieser Liste der TIR-Kontrollkommission.
+(5) Der Verband übermittelt jährlich eine aktualisierte Liste aller zugelassenen
+Personen sowie der Personen, deren Zulassung widerrufen worden ist, mit Stand
+vom 31. Dezember. Diese Liste ist den zuständigen Behörden innerhalb einer Woche nach dem 31. Dezember zu übermitteln. Die zuständigen Behörden übersenden
+eine Kopie dieser Liste der TIR-Kontrollkommission.
 (6) Die Zulassung zum TIR-Verfahren begründet selbst noch keinen Anspruch, von
 den Verbänden Carnets TIR zu erhalten.
 103
@@ -3671,7 +3688,9 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
 
 In-Kraft-Treten
 
@@ -3715,7 +3734,6 @@ Malta
 Marokko
 Mazedonien
 Moldau
-Mongolei
 
 23. September
 4. Januar
@@ -3802,7 +3820,6 @@ Mongolei
 31. März
 2. Dezember
 26. Mai
-1. Oktober
 
 1982
 1978
@@ -3829,7 +3846,6 @@ Mongolei
 1983
 1993 N
 1993 B
-2002 B
 
 20. Juni
 27. August
@@ -3856,7 +3872,6 @@ Mongolei
 30. September
 17. September
 26. November
-1. April
 
 1983
 1978
@@ -3883,7 +3898,6 @@ Mongolei
 1983
 1991
 1993
-2003
 105
 
 0.631.252.512
@@ -3895,8 +3909,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
 
+Mongolei
 Niederlande* **
 Niederländische Antillen
 Norwegen
@@ -3929,6 +3946,7 @@ Insel Man
 Jersey
 Zypern
 
+1. Oktober
 20. Dezember
 20. Dezember
 11. Januar
@@ -3965,6 +3983,7 @@ Zypern
 
 In-Kraft-Treten
 
+2002 B
 1982
 1982
 1980 B
@@ -3997,6 +4016,7 @@ In-Kraft-Treten
 1982
 1981 B
 
+1. April
 20. Juni
 20. Juni
 11. Juli
@@ -4029,6 +4049,7 @@ In-Kraft-Treten
 8. April
 7. Februar
 
+2003
 1983
 1983
 1980
@@ -4069,7 +4090,6 @@ Vorbehalte und Erklärungen
 Afghanistan
 Afghanistan betrachtet sich durch die Bestimmungen von Artikel 57 Absätze 2–6
 nicht als gebunden.
-
 106
 
 TIR-Abkommen von 1975
@@ -4096,9 +4116,11 @@ Polen
 Gleicher Vorbehalt wie Afghanistan und Bulgarien.
 Rumänien
 Gleicher Vorbehalt wie Afghanistan.
-Die Sozialistische Republik Rumänien ist der Ansicht, dass jede Meinungsverschiedenheit zwischen zwei oder mehreren Vertragsstaaten über die Auslegung oder Anwendung des Abkommens, die nicht auf dem Verhandlungsweg oder anders beigelegt werden kann, nur einem Schiedsgericht unterbreitet werden kann, wenn alle am
-Streit beteiligten Parteien ihr jedesmal notwendiges Einverständnis dazu abgegeben
-haben.
+Die Sozialistische Republik Rumänien ist der Ansicht, dass jede Meinungsverschiedenheit zwischen zwei oder mehreren Vertragsstaaten über die Auslegung oder
+Anwendung des Abkommens, die nicht auf dem Verhandlungsweg oder anders
+beigelegt werden kann, nur einem Schiedsgericht unterbreitet werden kann, wenn
+alle am Streit beteiligten Parteien ihr jedesmal notwendiges Einverständnis dazu
+abgegeben haben.
 Russland
 Gleicher Vorbehalte wie Bulgarien.
 Die Union der Sozialistischen Sowjetrepubliken betrachtet sich als nicht gebunden
@@ -4128,8 +4150,7 @@ Ungarn
 Ungarn betrachtet sich durch die Bestimmungen von Artikel 57 nicht als gebunden.
 
 Einwendungen
-Bundesrepublik Deutschland, Belgien, Dänemark, Frankreich, Grossbritannien,
-Irland, Italien, Luxemburg, Niederlande und Europäische Wirtschaftsgemeinschaft
+Bundesrepublik Deutschland, Belgien, Dänemark, Frankreich, Grossbritannien, Irland, Italien, Luxemburg, Niederlande und Europäische Wirtschaftsgemeinschaft
 Einwendungen gegen die Erklärung Bulgariens:
 Es sei daran erinnert, dass durch Beschluss der Konferenz, die vom 8. bis zum
 14. November 1975 in Genf unter der Leitung der Wirtschaftskommission der Vereinten Nationen für Europa getagt hat, die Zoll- oder Wirtschaftsgemeinschaften,
