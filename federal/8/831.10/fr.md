@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20020601-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.10
 
 (LAVS)1
-du 20 décembre 1946 (Etat le 7 mai 2002)
+du 20 décembre 1946 (Etat le 5 novembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution fédérale2;3
@@ -24,26 +24,15 @@ vu les messages du Conseil fédéral des 24 mai, 29 mai et 24 septembre 19464,
 arrête:
 
 Première partie: L’assurance
-Chapitre premier: Les personnes assurées
+Chapitre 1:5 Applicabilité de la LPGA
 Art. 1
 
 Assurance obligatoire
 
-1 Sont assurés conformément à la présente loi:
+1 Les dispositions de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
 
-a.5 Les personnes physiques domiciliées en Suisse;
-b.
-
-Les personnes physiques qui exercent en Suisse une activité lucrative;
-
-c.6 Les ressortissants suisses qui travaillent à l’étranger:
-1. au service de la Confédération,
-2. au service d’organisations internationales avec lesquelles le Conseil
-fédéral a conclu un accord de siège et qui sont considérées comme
-employeurs au sens de l’art. 12,
-3. au service d’organisations d’entraide privées soutenues de manière
-substantielle par la Confédération en vertu de l’art. 11 de la loi fédérale
-du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales7.
+des assurances sociales (LPGA)6 s’appliquent à l’AVS réglée dans la première partie, à moins que la présente loi ne déroge expressément à la LPGA.
+2 A l’exception de ses art. 32 et 33, la LPGA n’est pas applicable à l’octroi de subventions pour l’aide à la vieillesse (art. 101bis).7
 
 RS 8 451
 1
@@ -51,22 +40,20 @@ Abréviation introduite par le ch. I de la LF du 24 juin 1977 (9e révision de l
 en vigueur depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 2
 [RS 1 3; RO 1973 429]. A la disposition mentionnée correspondent actuellement les
-art. 111 à 113 de la Constitution du 18 avril 1999 (RS 101).
+art. 111 et 112 de la Constitution du 18 avril 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 4
 FF 1946 II 353 579, III 565
 5
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Selon la même disposition,
-les titres marginaux ont été remplacés par des titres médians.
+Introduit par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 6
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+RS 830.1
 7
-RS 974.0
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 
 1
 
@@ -74,11 +61,46 @@ RS 974.0
 
 Assurance-vieillesse et survivants
 
-1bis Le Conseil fédéral règle les modalités en ce qui concerne l’al. 1, let. c.8
+Chapitre 1a8 Les personnes assurées
+Art. 1a9
+
+Assurance obligatoire
+
+1 Sont assurés conformément à la présente loi:
+
+a.10 Les personnes physiques domiciliées en Suisse;
+b.
+
+Les personnes physiques qui exercent en Suisse une activité lucrative;
+
+c.11
+
+Les ressortissants suisses qui travaillent à l’étranger:
+1. au service de la Confédération,
+2. au service d’organisations internationales avec lesquelles le Conseil
+fédéral a conclu un accord de siège et qui sont considérées comme
+employeurs au sens de l’art. 12,
+3. au service d’organisations d’entraide privées soutenues de manière
+substantielle par la Confédération en vertu de l’art. 11 de la loi fédérale
+du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales12.
+
+1bis Le Conseil fédéral règle les modalités en ce qui concerne l’al. 1, let. c.13
 2 Ne sont pas assurés:
 
-a.9 Les ressortissants étrangers qui bénéficient de privilèges et d’immunités,
+a.14 Les ressortissants étrangers qui bénéficient de privilèges et d’immunités,
 conformément aux règles du droit international public;
+
+8
+9
+10
+
+11
+12
+13
+14
+
+2
+
 b.
 
 Les personnes affiliées à une institution officielle étrangère d’assurancevieillesse et survivants si l’assujettissement à la présente loi constituait pour
@@ -88,6 +110,23 @@ c.
 
 Les personnes qui ne remplissent les conditions énumérées au premier alinéa
 que pour une période relativement courte.
+
+Anciennement chap. 1.
+Anciennement art. 1.
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Selon la même disposition,
+les titres marginaux ont été remplacés par des titres médians.
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+RS 974.0
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2677 2681; FF 1999 4601).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+831.10
+
+LAVS
 
 3 Peuvent rester assurés:
 
@@ -101,7 +140,7 @@ b.
 
 les étudiants sans activité lucrative qui quittent leur domicile en Suisse pour
 effectuer leur formation à l’étranger, jusqu’au 31 décembre de l’année où ils
-ont 30 ans.10
+ont 30 ans.15
 
 4 Peuvent adhérer à l’assurance:
 
@@ -113,49 +152,19 @@ convention internationale;
 b.
 
 les personnes qui ne sont pas assurées en raison d’un échange de lettres conclu avec une organisation internationale concernant le statut des fonctionnaires internationaux de nationalité suisse à l’égard des assurances sociales
-suisses11;
+suisses;
 
 c.
 
 les conjoints sans activité lucrative, domiciliés à l’étranger, de personnes qui
-exercent une activité lucrative et qui sont assurées en vertu de l’art. 1, al. 1,
-let. c, ou al. 3, let. a, ou en vertu d’une convention internationale.12
+exercent une activité lucrative et qui sont assurées en vertu de l’al. 1, let. c,
+ou al. 3, let. a, ou en vertu d’une convention internationale.16
 
 5 Le Conseil fédéral précise les conditions permettant de rester assuré en vertu de
 
 l’al. 3 et d’y adhérer en vertu de l’al. 4; il fixe les modalités de résiliation et
-d’exclusion.13
-
-8
-9
-10
-
-11
-12
-
-13
-
-2
-
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2677 2681; FF 1999 4601).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
-FF 1990 II 1). Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis
-le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-RO 1997 609
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
-FF 1990 II 1). Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis
-le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2677 2681; FF 1999 4601).
-
-831.10
-
-LAVS
-
-Art. 214
+d’exclusion.17
+Art. 218
 
 Assurance facultative
 
@@ -164,18 +173,46 @@ Assurance facultative
 nauté européenne ou de l’Association européenne de libre-échange (AELE) vivant
 dans un Etat non membre de la Communauté européenne ou de l’AELE qui cessent
 d’être soumis à l’assurance obligatoire après une période d’assurance ininterrompue
-d’au moins cinq ans, peuvent adhérer à l’assurance facultative.15
+d’au moins cinq ans, peuvent adhérer à l’assurance facultative.19
 2 Les assurés peuvent résilier l’assurance facultative.
 3 Les assurés sont exclus de l’assurance facultative s’ils ne fournissent pas les ren-
 
 seignements requis ou s’ils ne paient pas leurs cotisations dans le délai imparti.
-4 Les cotisations des assurés exerçant une activité lucrative sont égales à 8,4 % du
 
+15
+
+16
+
+17
+18
+19
+
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1). Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002,
+en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2677 2681; FF 1999 4601).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2001 relative aux dispositions
+concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant
+l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+
+3
+
+831.10
+
+Assurance-vieillesse et survivants
+
+4 Les cotisations des assurés exerçant une activité lucrative sont égales à 8,4 % du
 revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
-648 francs par an.
+648 francs20 par an.
 5 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
 
-entre 648 et 8400 francs par an, selon leur condition sociale.
+entre 64821 et 8400 francs par an, selon leur condition sociale.
 6 Le Conseil fédéral édicte les dispositions complémentaires sur l’assurance faculta-
 
 tive; il fixe notamment le délai et les modalités d’adhésion, de résiliation et
@@ -195,41 +232,45 @@ Personnes tenues de payer des cotisations
 
 lucrative. Les personnes sans activité lucrative sont tenues de payer des cotisations à
 compter du 1er janvier de l’année qui suit la date à laquelle elles ont eu 20 ans; cette
-obligation cesse à la fin du mois où les femmes atteignent l’âge de 64 ans, les hommes l’âge de 65 ans.16
+obligation cesse à la fin du mois où les femmes atteignent l’âge de 64 ans, les hommes l’âge de 65 ans.22
 2 Ne sont pas tenus de payer des cotisations:
 
-a.17 Les enfants qui exercent une activité lucrative, jusqu’au 31 décembre de
+a.23 Les enfants qui exercent une activité lucrative, jusqu’au 31 décembre de
 l’année où ils ont accompli leur 17e année;
-14
-15
+b.
 
-16
-17
+et c....24
 
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2001 relative aux dispositions
-concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant
-l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+d.25 Les membres de la famille travaillant dans l’entreprise familiale, s’ils ne touchent aucun salaire en espèces, jusqu’au 31 décembre de l’année au cours de
+laquelle ils ont accompli leur 20e année;
+e.
+
+20
+21
+22
+23
+24
+25
+26
+
+4
+
+...26
+
+Actuellement 706 francs (art. 2 al. 2 de l’O 03 du 20 sept. 2002 – RS 831.108).
+Actuellement 706 francs (art. 2 al. 2 de l’O 03 du 20 sept. 2002 – RS 831.108).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461).
-
-3
+Abrogées par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1).
+Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
+depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+Abrogé par le ch. I de la LF du 30 sept. 1953 (RO 1954 217; FF 1953 II 73).
 
 831.10
 
-b.
-
-Assurance-vieillesse et survivants
-
-et c....18
-
-d.19 Les membres de la famille travaillant dans l’entreprise familiale, s’ils ne touchent aucun salaire en espèces, jusqu’au 31 décembre de l’année au cours de
-laquelle ils ont accompli leur 20e année;
-...20
-
-e.
+LAVS
 
 3 Sont réputés avoir payé eux-mêmes des cotisations, pour autant que leur conjoint
 ait versé des cotisations équivalant au moins au double de la cotisation minimale:
@@ -241,10 +282,10 @@ Les conjoints sans activité lucrative d’assurés exerçant une activité lucr
 b.
 
 Les personnes qui travaillent dans l’entreprise de leur conjoint si elles ne
-touchent aucun salaire en espèces.21
+touchent aucun salaire en espèces.27
 
 II. Les cotisations des assurés exerçant une activité lucrative
-Art. 422
+Art. 428
 
 Calcul des cotisations
 
@@ -257,7 +298,7 @@ a.
 
 Les revenus provenant d’une activité lucrative exercée à l’étranger;
 
-b.23 Le revenu de l’activité lucrative obtenu par les femmes dès 64 ans révolus,
+b.29 Le revenu de l’activité lucrative obtenu par les femmes dès 64 ans révolus,
 par les hommes dès 65 ans révolus, jusqu’à concurrence d’une fois et demie
 le montant minimum de la rente de vieillesse prévu à l’art. 34, al. 5.
 Art. 5
@@ -266,23 +307,17 @@ Cotisations perçues sur le revenu provenant d’une activité
 dépendante
 1. Principe
 
-1 Une cotisation de 4,2 % est perçue sur le revenu provenant d’une activité dépendante, appelé ci-après salaire déterminant.24
+1 Une cotisation de 4,2 % est perçue sur le revenu provenant d’une activité dépendante, appelé ci-après salaire déterminant.30
+2 Le salaire déterminant comprend toute rémunération pour un travail dépendant,
+fourni pour un temps déterminé ou indéterminé. Il englobe les allocations de renchérissement et autres suppléments de salaire, les commissions, les gratifications, les
+prestations en nature, les indemnités de vacances ou pour jours fériés et autres prestations analogues, ainsi que les pourboires, s’ils représentent un élément important
+de la rémunération du travail.
 
-18
-19
-20
-21
-22
-23
-24
+27
+28
+29
+30
 
-4
-
-Abrogées par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
-FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Abrogé par le ch. I de la LF du 30 sept. 1953 (RO 1954 217; FF 1953 II 73).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
 1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
@@ -292,14 +327,12 @@ depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 
+5
+
 831.10
 
-LAVS
+Assurance-vieillesse et survivants
 
-2 Le salaire déterminant comprend toute rémunération pour un travail dépendant,
-fourni pour un temps déterminé ou indéterminé. Il englobe les allocations de renchérissement et autres suppléments de salaire, les commissions, les gratifications, les
-prestations en nature, les indemnités de vacances ou pour jours fériés et autres prestations analogues, ainsi que les pourboires, s’ils représentent un élément important
-de la rémunération du travail.
 3 Pour les membres de la famille travaillant dans l’entreprise familiale, seul le salaire
 en espèces est considéré comme salaire déterminant:
 
@@ -310,10 +343,8 @@ Jusqu’au 31 décembre de l’année où ils ont 20e ans révolus;
 b.
 
 Après le dernier jour du mois où les femmes atteignent l’âge de 64 ans, les
-hommes l’âge de 65 ans.25
+hommes l’âge de 65 ans.31
 
-Il en est de même des épouses travaillant dans l’exploitation de leur mari, quel que
-soit leur âge.26
 4 Le Conseil fédéral peut excepter du salaire déterminant les prestations sociales,
 
 ainsi que les prestations d’un employeur à ses employés ou ouvriers lors d’événements particuliers.
@@ -321,7 +352,7 @@ ainsi que les prestations d’un employeur à ses employés ou ouvriers lors d�
 
 de minime importance pour des activités accessoires peuvent, d’un commun accord
 entre employeurs et employés, ne pas être comprises dans le salaire déterminant. Les
-bourses et autres prestations semblables peuvent aussi en être exclues.27
+bourses et autres prestations semblables peuvent aussi en être exclues.32
 Art. 6
 
 2. Cotisations des assurés dont l’employeur n’est pas tenu de payer
@@ -330,39 +361,13 @@ des cotisations
 1 Les cotisations des assurés dont l’employeur n’est pas tenu de payer des cotisa-
 
 tions sont égales à 7,8 % du salaire déterminant. Pour calculer la cotisation, celui-ci
-est arrondi au multiple de 100 francs immédiatement inférieur. Si le salaire déterminant est inférieur à 48 300 francs par an, le taux de cotisation est ramené jusqu’à
-4,2 %, selon un barème dégressif qu’établira le Conseil fédéral.28
+est arrondi au multiple de 100 francs immédiatement inférieur. Si le salaire déterminant est inférieur à 48 300 francs33 par an, le taux de cotisation est ramené jusqu’à
+4,2 %, selon un barème dégressif qu’établira le Conseil fédéral.34
 2 Les cotisations des assurés dont l’employeur n’est pas tenu de payer des cotisa-
 
 tions peuvent être perçues conformément à l’art. 14, al. 1, si l’employeur y consent.
 Le taux de cotisation s’élève alors à 4,2 % du salaire déterminant pour chacune des
-parties.29
-
-25
-26
-27
-
-28
-29
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Introduit par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
-teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
-1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-5
-
-831.10
-
-Assurance-vieillesse et survivants
-
+parties.35
 Art. 7
 
 3. Salaires globaux
@@ -371,19 +376,44 @@ Pour le calcul des cotisations de personnes appartenant à des groupes professio
 dont le salaire déterminant ne peut, en règle générale, être établi ou ne peut l’être
 que trop difficilement, le Conseil fédéral est autorisé, après avoir consulté les cantons et les associations professionnelles, à fixer des salaires globaux et à les déclarer
 obligatoires pour tous les membres de la profession ou pour certains d’entre eux.
-Art. 830
+
+31
+32
+
+33
+34
+35
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Introduit par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
+teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
+1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+Actuellement 50 700 francs (art. 1 let. a de l’O 03 du 20 sept. 2002 - RS 831.108).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+831.10
+
+LAVS
+
+Art. 836
 
 Cotisations perçues sur le revenu provenant d’une activité
 indépendante
 1. Principe
 
 1 Une cotisation de 7,8 % est perçue sur le revenu provenant d’une activité indépendante. Pour calculer la cotisation, le revenu est arrondi au multiple de 100 francs
-immédiatement inférieur. S’il est inférieur à 48 300 francs, mais s’élève au moins à
-7800 francs par an, le taux de cotisation est ramené jusqu’à 4,2 %, selon un barème
-dégressif qu’établira le Conseil fédéral.31
-2 Si le revenu annuel de l’activité indépendante est égal ou inférieur à 7700 francs,
+immédiatement inférieur. S’il est inférieur à 48 300 francs37, mais s’élève au moins
+à 7800 francs38 par an, le taux de cotisation est ramené jusqu’à 4,2 %, selon un
+barème dégressif qu’établira le Conseil fédéral.39
+2 Si le revenu annuel de l’activité indépendante est égal ou inférieur à 7700 francs40,
 
-la cotisation minimum est de 324 francs par an.32 Le Conseil fédéral peut prévoir
+la cotisation minimum est de 324 francs41 par an.42 Le Conseil fédéral peut prévoir
 que les cotisations dues sur les revenus de minime importance provenant d’une activité indépendante exercée à titre accessoire ne seront perçues qu’à la demande de
 l’assuré.
 Art. 9
@@ -409,39 +439,52 @@ c.
 
 Les pertes commerciales effectives qui ont été comptabilisées;
 
-d.33 Les sommes que l’exploitant verse, durant la période de calcul, à des fins de
+d.43 Les sommes que l’exploitant verse, durant la période de calcul, à des fins de
 bienfaisance en faveur de son personnel, s’il est établi que toute autre utilisation ultérieure est exclue, ou pour des buts de pure utilité publique. Sont
 exceptées les cotisations dues en vertu de l’art. 8 et celles qui sont prévues
-par la loi fédérale du 19 juin 1959 sur l’assurance invalidité34 (LAI) et par la
-30
-31
-32
-33
-34
+par la loi fédérale du 19 juin 1959 sur l’assurance invalidité44 (LAI) et par la
+loi fédérale du 25 septembre 195245 sur le régime des allocations pour perte
 
-6
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
 
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+Actuellement 50 700 francs (art. 1 let. a de l’O 03 du 20 sept. 2002 – RS 831.108).
+Actuellement 8500 francs (art. 1 let. b de l’O 03 du 20 sept. 2002 – RS 831.108).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+Actuellement 8400 francs (art. 2 al. 1 de l’O 03 du 20 sept. 2002 – RS 831.108).
+Actuellement 353 francs (art. 2 al. 2 de l’O 03 du 20 sept. 2002 – RS 831.108).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 RS 831.20
+RS 834.1. Actuellement «LF du 25 sept. 1952 sur le régime des allocations pour perte de
+gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la
+protection civile (LAPG)».
+
+7
 
 831.10
 
-LAVS
+Assurance-vieillesse et survivants
 
-loi fédérale du 25 septembre 195235 sur le régime des allocations pour perte
 de gain en faveur des personnes servant dans l’armée ou dans la protection
 civile;
-e.36 Les versements personnels à des institutions de prévoyance professionnelle
+e.46 Les versements personnels à des institutions de prévoyance professionnelle
 dans la mesure où ils correspondent à la part habituellement prise en charge
 par l’employeur;
-f.37 L’intérêt du capital propre engagé dans l’entreprise. Le Conseil fédéral en
+f.47 L’intérêt du capital propre engagé dans l’entreprise. Le Conseil fédéral en
 fixe le taux sur préavis de la Commission fédérale de l’assurance-vieillesse,
 survivants et invalidité.
 Le Conseil fédéral est autorisé à admettre, au besoin, d’autres déductions du revenu
@@ -449,10 +492,10 @@ brut, provenant de l’exercice d’une activité lucrative indépendante.
 3 Le revenu provenant d’une activité indépendante et le capital propre engagé dans
 
 l’entreprise sont déterminés par les autorités fiscales cantonales et communiqués aux
-caisses de compensation.38
-4 ...39
+caisses de compensation.48
+4 ...49
 
-Art. 9bis40
+Art. 9bis50
 
 Adaptation du barème dégressif
 
@@ -461,25 +504,26 @@ barème dégressif des cotisations qui sont fixées aux art. 6 et 8 ainsi que la
 minimum fixée aux art. 2 et 8.
 
 III. Les cotisations des assurés n’exerçant aucune activité lucrative
-Art. 1041
-1 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
+Art. 1051
+1 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise en-
 
-entre 324 et 8400 francs par an, selon leur condition sociale. Les assurés qui exercent une activité lucrative et, pendant une année civile, paient, y compris la part
-d’un éventuel employeur, moins de 324 francs, sont considérés comme des person-
+tre 32452 et 8400 francs par an, selon leur condition sociale. Les assurés qui exercent
+une activité lucrative et, pendant une année civile, paient, y compris la part d’un
+éventuel employeur, moins de 324 francs, sont considérés comme des personnes
+sans activité lucrative.53 Le Conseil fédéral peut, pour des personnes dont l’activité
 
-35
+46
+47
+48
+49
+50
 
-36
-37
-38
-39
-40
+51
+52
+53
 
-41
+8
 
-RS 834.1. Actuellement «LF du 25 sept. 1952 sur le régime des allocations pour perte de
-gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la
-protection civile (LAPG)».
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis
@@ -493,16 +537,16 @@ FF 1976 III 1). Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigu
 le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-
-7
+Actuellement 353 francs (art. 2 al. 2 de l’O 03 du 20 sept. 2002 - RS 831.108).
+Nouvelle teneur des 1re et 2e phrases selon le ch. I de la LF du 23 juin 2000, en vigueur
+depuis le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
 
 831.10
 
-Assurance-vieillesse et survivants
+LAVS
 
-nes sans activité lucrative.42 Le Conseil fédéral peut, pour des personnes dont
-l’activité lucrative n’est pas durablement exercée à plein temps, majorer ce montant
-selon la condition sociale de l’assuré. L’art. 9bis est applicable.
+lucrative n’est pas durablement exercée à plein temps, majorer ce montant selon la
+condition sociale de l’assuré. L’art. 9bis est applicable.
 2 Les étudiants sans activité lucrative et les assurés entretenus ou assistés au moyen
 de fonds publics ou par des tiers, paient la cotisation minimum. Le Conseil fédéral
 peut prévoir que d’autres assurés n’exerçant aucune activité lucrative paient la cotisation minimum, si une cotisation plus élevée ne saurait raisonnablement être exigée
@@ -518,35 +562,19 @@ sans activité lucrative.
 à la caisse de compensation compétente le nom des étudiants qui pourraient être
 soumis à l’obligation de verser des cotisations en tant que personnes sans activité
 lucrative. La caisse de compensation peut transmettre à l’établissement, si celui-ci y
-consent, la compétence de prélever les cotisations dues.43
+consent, la compétence de prélever les cotisations dues.54
 
 IV. La réduction et la remise des cotisations
-Art. 1144
+Art. 1155
 1 Les cotisations dues selon les art. 6, 8, al. 1 ou 10, al. 1, dont le paiement ne peut
 
 raisonnablement être exigé d’une personne obligatoirement assurée peuvent, sur
 demande motivée, être réduites équitablement pour une période déterminée ou
 indéterminée; ces cotisations ne seront toutefois pas inférieures à la cotisation minimum.
 2 Le paiement de la cotisation minimum qui mettrait une personne obligatoirement
+
 assurée dans une situation intolérable peut être remis, sur demande motivée, et après
 consultation d’une autorité désignée par le canton de domicile. Le canton de domicile versera la cotisation minimum pour ces assurés. Les cantons peuvent faire participer les communes de domicile au paiement de ces cotisations.
-
-42
-43
-44
-
-8
-
-Nouvelle teneur des 1re et 2e phrases selon le ch. I de la LF du 23 juin 2000, en vigueur
-depuis le 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-
-831.10
-
-LAVS
 
 B. Les cotisations d’employeurs
 Art. 12
@@ -556,13 +584,28 @@ Employeurs tenus de payer des cotisations
 1 Est considéré comme employeur quiconque verse à des personnes obligatoirement
 
 assurées une rémunération au sens de l’art. 5, al. 2.
+
+54
+55
+
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
+depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+
+9
+
+831.10
+
+Assurance-vieillesse et survivants
+
 2 Sont tenus de payer des cotisations tous les employeurs ayant un établissement sta-
 
-ble en Suisse ou occupant dans leur ménage des personnes obligatoirement assurées.45
+ble en Suisse ou occupant dans leur ménage des personnes obligatoirement assurées.56
 3 Est réservée l’exemption de l’obligation de payer des cotisations, en vertu d’une
 convention internationale ou de l’usage établi par le droit des gens.
 
-Art. 1346
+Art. 1357
 
 Taux des cotisations d’employeurs
 
@@ -580,14 +623,10 @@ dante sont retenues lors de chaque paie. Elles doivent être versées périodiqu
 par l’employeur en même temps que la cotisation d’employeur.
 2 Les cotisations perçues sur le revenu provenant de l’exercice d’une activité indépendante, les cotisations des assurés n’exerçant aucune activité lucrative et celles
 des assurés dont l’employeur n’est pas tenu de payer des cotisations sont déterminées et versées périodiquement. Le Conseil fédéral fixera les périodes de calcul et de
-cotisations.47
-3 Si une personne tenue de payer des cotisations néglige, après sommation, de donner toutes les indications nécessaires au calcul des cotisations, celles-ci seront fixées
-par une taxation d’office.
-4 Le Conseil fédéral édicte des prescriptions sur
-
-45
-46
-47
+cotisations.58
+3 Les cotisations dues par les employeurs sont en général encaissées selon la procédure simplifiée prévue à l’art. 51 LPGA59. En dérogation à l’art. 49, al.1, LPGA, il
+en va de même si les cotisations sont importantes.60
+4 Le Conseil fédéral édicte des dispositions sur:61
 
 a.
 
@@ -597,10 +636,17 @@ b.
 
 La procédure de sommation et de taxation d’office;
 
-c.
+c.62 Le paiement a posteriori de cotisations non versées;
 
-Le recouvrement des cotisations non versées et la restitution des cotisations
-versées en trop;
+56
+57
+58
+59
+60
+61
+62
+
+10
 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
@@ -608,21 +654,23 @@ Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 30 sept 1953, en vigueur depuis le
 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-
-9
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 831.10
 
-Assurance-vieillesse et survivants
+LAVS
 
-d.
-
-La remise du paiement de cotisations arriérées;
+d.63 La remise du paiement de cotisations arriérées, même en dérogation à l’art.
+24 LPGA;
+...64 .65
 
 e.
-
-La perception d’intérêts moratoires et le versement d’intérêts rémunératoires.48
-
 Art. 15
 
 Exécution forcée pour les créances résultant de cotisations dues
@@ -632,118 +680,58 @@ Exécution forcée pour les créances résultant de cotisations dues
 poursuite, à moins qu’elles ne puissent être compensées avec des rentes échues.
 2 Les cotisations seront, en règle générale, recouvrées par voie de saisie également
 
-contre un débiteur soumis à la poursuite par voie de faillite (art. 43 LP49).
-Art. 1650
+contre un débiteur soumis à la poursuite par voie de faillite (art. 43 LP66).
+Art. 1667
 
 Prescription
 
 1 Les cotisations dont le montant n’a pas été fixé par décision notifiée dans un délai
 
 de cinq ans à compter de la fin de l’année civile pour laquelle elles sont dues, ne
-peuvent plus être exigées ni payées. S’il s’agit de cotisations selon les art. 6, 8, al. 1,
-et 10, al. 1, le délai n’échoit toutefois qu’un an après la fin de l’année civile au cours
-de laquelle la taxation fiscale déterminante ou la taxation consécutive à une procédure pour soustraction d’impôts est entrée en force.51 Si le droit de réclamer des
-cotisations non versées naît d’un acte punissable pour lequel la loi pénale prévoit un
-délai de prescription plus long, ce délai est déterminant.
+peuvent plus être exigées ni payées. En dérogation à l’art. 24, al. 1, LPGA68, s’il
+s’agit de cotisations visées aux art. 6, 8, al. 1, et 10, al. 1, le délai n’échoit toutefois
+qu’un an après la fin de l’année civile au cours de laquelle la taxation fiscale déterminante ou la taxation consécutive à une procédure pour soustraction d’impôts est
+entrée en force.69 Si le droit de réclamer des cotisations non versées naît d’un acte
+punissable pour lequel la loi pénale prévoit un délai de prescription plus long, ce
+délai est déterminant.
 2 La
 
 créance de cotisations, fixée par décision notifiée conformément à l’al. 1,
 s’éteint cinq ans après la fin de l’année civile au cours de laquelle la décision est
-passée en force.52 Pendant la durée d’un inventaire après décès (art. 580 et s. CC53)
+passée en force.70 Pendant la durée d’un inventaire après décès (art. 580 et s. CC71)
 ou d’un sursis concordataire, le délai ne court pas. Si une poursuite pour dettes ou
 une faillite est en cours à l’échéance du délai, celui-ci prend fin avec la clôture de
-l’exécution forcée. L’art. 149, al. 5, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite54 n’est pas applicable. La créance non éteinte lors de
-l’ouverture du droit à la rente peut en tout cas être encore compensée conformément
-à l’art. 20, al. 355.
-3 Le droit à restitution de cotisations versées indûment se prescrit par un an dès que
+l’exécution forcée. L’art. 149, al. 5, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite72 n’est pas applicable. La créance non éteinte lors de
 
-la personne tenue de payer des cotisations a eu connaissance du fait et dans tous les
-cas par cinq ans à compter de la fin de l’année civile au cours de laquelle le paie48
-49
-50
-51
+63
+64
+65
+66
+67
+68
+69
+70
 
-52
+71
+72
 
-53
-54
-55
-
-10
-
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogée par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 RS 281.1
 Nouvelle teneur selon le ch. I de la LF du 30 sept 1953, en vigueur depuis le
 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Voir aussi la let. b des disp. fin. de cette modification à la fin du présent texte.
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
 l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Voir aussi la let. b des disp. fin. de cette modification à la fin du présent texte.
 RS 210
-RS 281.1
-A l’art. 20 al. 3, dans la teneur du 30 sept. 1953, correspond actuellement l’art. 20 al. 2,
-dans la teneur du 7 oct. 1994.
-
-831.10
-
-LAVS
-
-ment indu a eu lieu. Si des cotisations paritaires ont été versées sur des prestations
-soumises à l’impôt fédéral direct sur le bénéfice net des personnes morales, le droit à
-restitution se prescrit par un an à compter du moment où la taxation relative à l’impôt précité a passé en force.56 57
-Art. 1758
-
-Chapitre III. Les rentes
-A. Le droit à la rente
-I. Dispositions générales
-Art. 18
-
-Droit à la rente59
-
-1 Les ressortissants suisses, les étrangers et les apatrides ont droit à la rente de
-vieillesse et de survivants, conformément aux dispositions ci-après. Les rentes peuvent être refusées, réduites ou retirées, temporairement ou définitivement, au survivant qui a intentionnellement ou par négligence grave, ou en commettant un crime
-ou un délit, causé la mort de l’assuré.60
-2 Les étrangers et leurs survivants qui ne possèdent pas la nationalité suisse n’ont
-
-droit à une rente qu’aussi longtemps qu’ils ont leur domicile et leur résidence habituelle en Suisse.61 Toute personne qui se voit octroyer une rente doit personnellement satisfaire à cette exigence.62 Sont réservées les dispositions spéciales de droit
-fédéral relatives au statut des réfugiés et des apatrides ainsi que les conventions
-internationales contraires, conclues en particulier avec des Etats dont la législation
-accorde aux ressortissants suisses et à leurs survivants des avantages à peu près
-équivalents à ceux de la présente loi.63
-3 Les cotisations payées conformément aux art. 5, 6, 8, 10 ou 13 par des étrangers
-originaires d’un Etat avec lequel aucune convention n’a été conclue peuvent être, en
-
-56
-57
-58
-59
-60
-61
-
-62
-
-63
-
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
-1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Voir aussi la let. h des disp. fin. de cette modification à la fin du présent texte.
-Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. h des disp.
-fin. de cette modification à la fin du présent texte.
-Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
-1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+RS 281.1. Actuellement l’art. 149a al. 1.
 
 11
 
@@ -751,26 +739,105 @@ Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 
 Assurance-vieillesse et survivants
 
+l’ouverture du droit à la rente peut en tout cas être encore compensée conformément
+à l’art. 20, al. 373.
+3 Le droit à restitution de cotisations versées indûment se prescrit par un an dès que
+
+la personne tenue de payer des cotisations a eu connaissance du fait et dans tous les
+cas par cinq ans à compter de la fin de l’année civile au cours de laquelle le paiement indu a eu lieu. Si des cotisations paritaires ont été versées sur des prestations
+soumises à l’impôt fédéral direct sur le bénéfice net des personnes morales, le droit à
+restitution se prescrit, en dérogation à l’art. 25, al. 3, LPGA, par un an à compter du
+moment où la taxation relative à l’impôt précité est passée en force.74 75
+Art. 1776
+
+Chapitre III. Les rentes
+A. Le droit à la rente
+I. Dispositions générales
+Art. 18
+
+Droit à la rente77
+
+1 Les ressortissants suisses, les étrangers et les apatrides ont droit à la rente de
+
+vieillesse et de survivants, conformément aux dispositions ci-après. ...78 .79
+2 Les étrangers et leurs survivants qui ne possèdent pas la nationalité suisse n’ont
+
+droit à une rente qu’aussi longtemps qu’ils ont leur domicile et leur résidence habituelle (art. 13 LPGA80) en Suisse.81 Toute personne qui se voit octroyer une rente
+doit personnellement satisfaire à cette exigence.82 Sont réservées les dispositions
+spéciales de droit fédéral relatives au statut des réfugiés et des apatrides ainsi que les
+conventions internationales contraires, conclues en particulier avec des Etats dont la
+
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+
+12
+
+A l’art. 20 al. 3, dans la teneur du 30 sept. 1953, correspond actuellement l’art. 20 al. 2,
+dans la teneur du 7 oct. 1994.
+Nouvelle teneur de la phrase selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
+1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Phrase abrogée par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. h des disp.
+fin. de cette modification à la fin du présent texte.
+
+831.10
+
+LAVS
+
+législation accorde aux ressortissants suisses et à leurs survivants des avantages à
+peu près équivalents à ceux de la présente loi.83
+3 Les cotisations payées conformément aux art. 5, 6, 8, 10 ou 13 par des étrangers
+
+originaires d’un Etat avec lequel aucune convention n’a été conclue peuvent être, en
 cas de domicile à l’étranger, remboursées à eux-mêmes ou à leurs survivants. Le
-Conseil fédéral règle les détails, notamment l’étendue du remboursement.64
-Art. 1965
-Art. 2066
+Conseil fédéral règle les détails, notamment l’étendue du remboursement.84
+Art. 1985
+Art. 2086
 
-Insaisissabilité et compensation des rentes
+Exécution forcée et compensation des rentes87
 
-1 Le droit aux rentes est incessible et ne peut être donné en gage; il est soustrait à
-
-toute exécution forcée. Toute cession ou mise en gage est nulle et de nul effet.
-L’art. 45 est réservé.
+1 Le droit aux rentes est soustrait à toute exécution forcée.88
 2 Peuvent être compensées avec des prestations échues:
+
+83
+84
+
+85
+86
+87
+88
+89
+90
+
+91
+92
 
 a.
 
-Les créances découlant de la présente loi, de la LAI67, de la loi fédérale du
-25 septembre 195268 sur le régime des allocations pour perte de gain en
+Les créances découlant de la présente loi, de la LAI89, de la loi fédérale du
+25 septembre 195290 sur le régime des allocations pour perte de gain en
 faveur des personnes servant dans l’armée ou dans la protection civile, et de
-la loi fédérale du 20 juin 195269 sur les allocations familiales dans
-l’agriculture,
+la loi fédérale du 20 juin 195291 sur les allocations familiales dans l’agriculture,
 
 b.
 
@@ -779,28 +846,39 @@ Les créances en restitution des prestations complémentaires à l’assurancevi
 c.
 
 Les créances en restitution des rentes et indemnités journalières de l’assurance-accidents obligatoire, de l’assurance militaire, de l’assurance-chômage
-et de l’assurance-maladie.70
+et de l’assurance-maladie.92
+
+Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
+1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. h des disp.
+fin. de cette modification à la fin du présent texte.
+Abrogé par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 831.20
+RS 834.1. Actuellement «LF du 25 sept. 1952 sur le régime des allocations pour perte de
+gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la
+protection civile (LAPG)».
+RS 836.1
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+13
+
+831.10
+
+Assurance-vieillesse et survivants
 
 II. Le droit à la rente de vieillesse
-Art. 2171
+Art. 2193
 
-Rente de vieillesse72
+Rente de vieillesse94
 
 1 Ont droit à une rente de vieillesse:
-
-64
-
-65
-66
-67
-68
-
-69
-70
-71
-72
-
-12
 
 a.
 
@@ -810,31 +888,11 @@ b.
 
 Les femmes qui ont atteint 64 ans révolus.
 
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. h des disp.
-fin. de cette modification à la fin du présent texte.
-Abrogé par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
-RS 831.20
-RS 834.1. Actuellement «LF du 25 sept. 1952 sur le régime des allocations pour perte de
-gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la
-protection civile (LAPG)».
-RS 836.1
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-
-831.10
-
-LAVS
-
 2 Le droit à une rente de vieillesse prend naissance le premier jour du mois suivant
 
 celui où à été atteint l’âge prescrit à l’al. 1. Il s’éteint par le décès de l’ayant droit.
-Art. 2273
-Art. 22bis74
+Art. 2295
+Art. 22bis96
 
 Rente complémentaire
 
@@ -845,12 +903,55 @@ percevoir cette rente jusqu’au moment où leur conjoint peut prétendre à une
 vieillesse ou d’invalidité. Les personnes divorcées sont assimilées aux personnes
 mariées si elles pourvoient de façon prépondérante à l’entretien des enfants qui leur
 sont attribués et ne peuvent prétendre à une rente d’invalidité ou de vieillesse.
-2 Si le conjoint qui peut prétendre à une rente ne subvient pas à l’entretien de la
+2 En dérogation à l’art. 20 LPGA97, la rente complémentaire est versée au conjoint
 
-famille ou si les époux vivent séparés, la rente complémentaire doit être versée à
-l’autre conjoint, si celui-ci le demande. Si les époux sont divorcés, la rente complémentaire est versée d’office au conjoint qui n’a pas droit à la rente. Les décisions
-contraires du juge civil sont réservées.
-Art. 22ter75
+qui n’a pas droit à la rente principale:
+a.
+
+s’il le demande parce que son conjoint ne subvient pas à l’entretien de la
+famille;
+
+b.
+
+s’il le demande parce que les époux vivent séparés;
+
+c.
+
+d’office si les époux sont divorcés.98
+
+3 Les décisions du juge civil qui dérogent à l’al. 2 sont réservées.99
+
+93
+94
+95
+96
+
+97
+98
+99
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1).
+Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle
+teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Pour l’al. 1, voir aussi la let. e des
+disp. fin. de cette modification à la fin du présent texte.
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+831.10
+
+LAVS
+
+Art. 22ter100
 
 Rente pour enfant
 
@@ -862,34 +963,12 @@ rente de vieillesse ou d’une rente d’invalidité allouée antérieurement à
 donnent pas droit à la rente, sauf s’il s’agit des enfants de l’autre conjoint.
 2 La rente pour enfant est versée comme la rente à laquelle elle se rapporte. Les dis-
 
-positions relatives à un emploi de la rente conforme à son but (art. 45) ainsi que les
-décisions contraires du juge civil sont réservées. Le Conseil fédéral peut édicter des
-prescriptions complémentaires sur le versement de la rente, notamment pour les
-enfants de parents séparés ou divorcés.
+positions relatives à un emploi de la rente conforme à son but (art. 20 LPGA101) ainsi que les décisions contraires du juge civil sont réservées.102 Le Conseil fédéral peut
+édicter des dispositions spéciales sur le versement de la rente, en dérogation à
+l’art. 20 LPGA, notamment pour les enfants de parents séparés ou divorcés.103
 
-73
-74
-
-75
-
-Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
-FF 1990 II 1).
-Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle
-teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Pour l’al. 1, voir aussi la let. e des
-disp. fin. de cette modification à la fin du présent texte.
-Introduit par le ch. I de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-13
-
-831.10
-
-Assurance-vieillesse et survivants
-
-III.76 Le droit à la rente de veuve ou de veuf
-Art. 2377
+III.104 Le droit à la rente de veuve ou de veuf
+Art. 23105
 
 Rente de veuve et de veuf
 
@@ -913,6 +992,14 @@ suit le décès du conjoint et, lorsqu’un enfant recueilli est adopté conform
 l’al. 2, let. b, le premier jour du mois suivant l’adoption.
 4 Le droit s’éteint:
 
+100
+
+101
+102
+103
+104
+105
+
 a.
 
 Par le remariage;
@@ -921,10 +1008,28 @@ b.
 
 Par le décès de la veuve ou du veuf.
 
-5 Le droit renaît en cas d’annulation du mariage ou de divorce. Le Conseil fédéral
+Introduit par le ch. I de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur de la phrase selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
 
+15
+
+831.10
+
+Assurance-vieillesse et survivants
+
+5 Le droit renaît en cas d’annulation du mariage ou de divorce. Le Conseil fédéral
 règle les détails.
-Art. 2478
+
+Art. 24106
 
 Dispositions spéciales
 
@@ -936,18 +1041,11 @@ fois, il sera tenu compte, dans le calcul, de la durée totale des différents m
 2 Outre les causes d’extinction mentionnées à l’art. 23, al. 4, le droit à la rente de
 
 veuf s’éteint lorsque le dernier enfant atteint l’âge de 18 ans.
-Art. 24a79
+Art. 24a107
 
 Conjoints divorcés
 
 1 La personne divorcée est assimilée à une veuve ou à un veuf:
-
-76
-77
-78
-79
-
-14
 
 a.
 
@@ -957,16 +1055,6 @@ b.
 
 Si le mariage a duré au moins dix ans et si le divorce a eu lieu après que la
 personne divorcée a atteint 45 ans révolus;
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
-Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
-Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
-
-LAVS
-
-831.10
 
 c.
 
@@ -983,11 +1071,11 @@ Concours des rentes de veuves ou de veufs et des rentes de vieillesse
 ou d’invalidité
 
 Si une personne remplit simultanément les conditions d’octroi d’une rente de veuve
-ou de veuf et d’une rente de vieillesse ou d’une rente en vertu de la LAI80, seule la
+ou de veuf et d’une rente de vieillesse ou d’une rente en vertu de la LAI108, seule la
 rente la plus élevée sera versée.
 
 IV. Le droit à la rente d’orphelin
-Art. 2581
+Art. 25109
 
 Rente d’orphelin
 
@@ -996,46 +1084,41 @@ Rente d’orphelin
 cas de décès des deux parents, ils ont droit à deux rentes d’orphelin.
 2 Les enfants trouvés ont droit à une rente d’orphelin.
 3 Le Conseil fédéral règle le droit à la rente d’orphelin pour les enfants recueillis.
+
+106
+107
+108
+109
+
+16
+
+Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
+Voir la let. f des disp. fin. mod. 7 oct. 1994 à la fin du présent texte.
+RS 831.20
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+831.10
+
+LAVS
+
 4 Le droit à une rente d’orphelin prend naissance le premier jour du mois suivant le
 décès du père ou de la mère. Il s’éteint au 18e anniversaire ou au décès de l’orphelin.
 5 Pour les enfants qui accomplissent une formation, le droit à la rente s’étend jus-
 
 qu’au terme de cette formation, mais au plus jusqu’à l’âge de 25 ans révolus. Le
 Conseil fédéral peut définir ce que l’on entend par formation.
-Art. 26 à 2882
-Art. 28bis83
+Art. 26 à 28110
+Art. 28bis111
 
 Concours des rentes d’orphelin et d’autres rentes
 
 Si un orphelin remplit simultanément les conditions d’obtention d’une rente
-d’orphelin et d’une rente de veuve ou de veuf ou d’une rente en vertu de la LAI84,
+d’orphelin et d’une rente de veuve ou de veuf ou d’une rente en vertu de la LAI112,
 seule la rente la plus élevée sera versée. Si les deux parents sont décédés, la comparaison s’opère sur la base de la somme des deux rentes d’orphelin.
 
-80
-81
-82
-83
-
-84
-
-RS 831.20
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Abrogés par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS). (RO 1996 2466;
-FF 1990 II 1).
-Introduit par l’art. 82 de la LF du 19 juin 1959 sur l’assurance-invalidité (RS 831.20).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-RS 831.20
-
-15
-
-831.10
-
-Assurance-vieillesse et survivants
-
 B. Les rentes ordinaires
-Art. 2985
+Art. 29113
 
 Bénéficiaires: rentes complètes et rentes partielles
 
@@ -1054,8 +1137,25 @@ b.
 
 Rentes partielles aux assurés qui comptent une durée incomplète de cotisation.
 
+110
+
+Abrogés par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS). (RO 1996 2466;
+FF 1990 II 1).
+111 Introduit par l’art. 82 de la LF du 19 juin 1959 sur l’assurance-invalidité (RS 831.20).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+112 RS 831.20
+113 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+17
+
+831.10
+
+Assurance-vieillesse et survivants
+
 I. Principes à la base du calcul des rentes ordinaires
-Art. 29bis86
+Art. 29bis114
 
 Dispositions générales relatives au calcul de la rente
 
@@ -1069,7 +1169,7 @@ la retraite ou décès).
 
 l’année de l’ouverture du droit à la rente, des périodes de cotisation précédant le
 1er janvier qui suit la date des 20 ans révolus et des années complémentaires.
-Art. 29ter87
+Art. 29ter115
 
 Durée complète de cotisations
 
@@ -1077,13 +1177,6 @@ Durée complète de cotisations
 
 nombre d’années de cotisations que les assurés de sa classe d’âge.
 2 Sont considérées comme années de cotisations, les périodes:
-
-85
-86
-
-87
-
-16
 
 a.
 
@@ -1094,27 +1187,17 @@ b.
 Pendant lesquelles son conjoint au sens de l’art. 3, al. 3, a versé au moins le
 double de la cotisation minimale;
 
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. g des disp. fin. de
-cette modification à la fin du présent texte.
-Anciennement art. 29bis. Introduit par le ch. I de la LF du 21 déc. 1956 (RO 1957 264;
-FF 1956 I 1461). Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-LAVS
-
-831.10
-
 c.
 
 Pour lesquelles des bonifications pour tâches éducatives ou pour tâches
 d’assistance peuvent être prises en compte.
 
-Art. 29quater88 Revenu annuel moyen
+Art. 29quater116 Revenu annuel moyen
 1. Principe
 La rente est calculée sur la base du revenu annuel moyen. Celui-ci se compose:
+
+114
+
 a.
 
 Des revenus de l’activité lucrative;
@@ -1127,11 +1210,23 @@ c.
 
 Des bonifications pour tâches d’assistance.
 
-Art. 29quinquies89
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. g des disp. fin. de
+cette modification à la fin du présent texte.
+115 Anciennement art. 29bis. Introduit par le ch. I de la LF du 21 déc. 1956 (RO 1957 264;
+FF 1956 I 1461). Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de
+l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+116 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
 
-2. Revenus de l’activité lucrative
+18
+
+831.10
+
+LAVS
+
+Art. 29quinquies117 2. Revenus de l’activité lucrative
 Cotisations des personnes sans activité lucrative
-
 1 Sont pris en considération les revenus d’une activité lucrative sur lesquels des coti-
 
 sations ont été versées.
@@ -1170,29 +1265,13 @@ Durant les périodes où les deux conjoints ont été assurés auprès de l’as
 5 Le Conseil fédéral règle la procédure. Il désigne en particulier la caisse de com-
 
 pensation chargée de procéder au partage des revenus.
-
-88
-89
-
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Pour l’al. 3, voir aussi la let. c des
-disp. fin. de cette modification à la fin du présent texte).
-
-17
-
-831.10
-
-Assurance-vieillesse et survivants
-
-Art. 29sexies90 3. Bonifications pour tâches éducatives
+Art. 29sexies118 3. Bonifications pour tâches éducatives
 1 Les assurés peuvent prétendre à une bonification pour tâches éducatives pour les
+
 années durant lesquelles ils exercent l’autorité parentale sur un ou plusieurs enfants
 âgés de moins de 16 ans. Les père et mère détenant conjointement l’autorité parentale ne peuvent toutefois pas prétendre deux bonifications cumulées. Le Conseil
 fédéral règle les modalités, en particulier l’attribution de la bonification pour tâches
-éducatives lorsque:91
-
+éducatives lorsque:119
 a.
 
 Des parents ont la garde d’enfants, sans exercer l’autorité parentale;
@@ -1202,24 +1281,39 @@ b.
 Un seul des parents est assuré auprès de l’assurance-vieillesse et survivants
 suisse;
 
+117
+
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Pour l’al. 3, voir aussi la let. c des
+disp. fin. de cette modification à la fin du présent texte).
+118 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+119 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+19
+
+831.10
+
 c.
+
+Assurance-vieillesse et survivants
 
 Les conditions pour l’attribution d’une bonification pour tâches éducatives
 ne sont pas remplies pendant toute l’année civile;
 
-d.92 des parents divorcés ou non mariés exercent l’autorité parentale en commun.
+d.120 des parents divorcés ou non mariés exercent l’autorité parentale en commun.
 2 La bonification pour tâches éducatives correspond au triple du montant de la rente
-
 de vieillesse annuelle minimale prévu à l’art. 34, au moment de la naissance du droit
 à la rente.
-3 La bonification pour tâches éducatives attribuée pendant les années civiles de ma-
+3 La bonification pour tâches éducatives attribuée pendant les années civiles de
 
-riage est répartie par moitié entre les conjoints. La répartition ne porte cependant
+mariage est répartie par moitié entre les conjoints. La répartition ne porte cependant
 que sur les bonifications acquises au cours de la période comprise entre le 1er janvier
 de l’année suivant celle durant laquelle la personne a atteint 20 ans révolus et le
 31 décembre qui précède la réalisation de l’événement assuré pour le conjoint qui, le
 premier, a droit à la rente.
-Art. 29septies93 4. Bonifications pour tâches d’assistance
+Art. 29septies121 4. Bonifications pour tâches d’assistance
 1 Les assurés qui prennent en charge des parents de ligne ascendante ou descendante
 
 ainsi que des frères et sœurs au bénéfice d’une allocation de l’AVS ou de l’AI pour
@@ -1231,27 +1325,6 @@ même période, il existe un droit à une bonification pour tâches éducatives.
 3 Le Conseil fédéral peut définir plus précisément la condition du ménage commun.
 
 Il règle la procédure, ainsi que l’attribution de la bonification pour tâches d’assistance lorsque:
-
-90
-91
-92
-93
-
-18
-
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduite par le ch. 5 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-LAVS
-
-831.10
-
 a.
 
 Plusieurs personnes remplissent les conditions d’attribution d’une bonification pour tâches d’assistance;
@@ -1271,6 +1344,20 @@ du droit à la rente. Elle est inscrite au compte individuel.
 5 Si l’assuré n’a pas fait valoir son droit dans les cinq ans à compter de la fin de l’année civile pendant laquelle une personne énumérée à l’alinéa premier a été prise en
 charge, la bonification pour l’année correspondante n’est plus inscrite au compte
 individuel.
+
+120
+
+Introduite par le ch. 5 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+121 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+20
+
+831.10
+
+LAVS
+
 6 La bonification pour tâches d’assistance pendant les années civiles de mariage est
 répartie par moitié entre les conjoints. La répartition ne porte cependant que sur les
 bonifications acquises au cours de la période comprise entre le 1er janvier de l’année
@@ -1278,7 +1365,7 @@ suivant celle durant laquelle la personne a atteint 20 ans révolus et le 31 dé
 qui précède la réalisation de l’événement assuré pour le conjoint qui, le premier, a
 droit à la rente.
 
-Art. 3094
+Art. 30122
 
 5. Détermination du revenu annuel moyen
 
@@ -1289,36 +1376,14 @@ de revalorisation.
 2 La somme des revenus revalorisés provenant d’une activité lucrative et les bonifi-
 
 cations pour tâches éducatives ou pour tâches d’assistance sont divisées par le nombre d’années de cotisations.
-Art. 30bis95
+Art. 30bis123
 
 Tables et prescriptions spéciales
 
 Le Conseil fédéral établit, pour déterminer les rentes, des tables dont l’usage est
-obligatoire. Il peut arrondir le revenu déterminant et les rentes à un montant supérieur ou inférieur.96 Il peut régler la prise en compte des fractions d’années de cotisations et des revenus d’une activité lucrative y afférents et prévoir que la période de
+obligatoire. Il peut arrondir le revenu déterminant et les rentes à un montant supérieur ou inférieur.124 Il peut régler la prise en compte des fractions d’années de cotisations et des revenus d’une activité lucrative y afférents et prévoir que la période de
 cotisation durant laquelle l’assuré a touché une rente d’invalidité et les revenus obtenus durant cette période ne seront pas pris en compte.
-
-94
-
-95
-
-96
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). L’al. 3 a été biffé par la
-Commssion de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
-teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
-1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-19
-
-831.10
-
-Art. 30ter97
-
-Assurance-vieillesse et survivants
+Art. 30ter125
 
 Comptes individuels
 
@@ -1329,17 +1394,44 @@ Conseil fédéral règle les détails.
 2 Les revenus de l’activité lucrative obtenus par un salarié et sur lesquels
 l’employeur a retenu les cotisations légales sont inscrits au compte individuel de
 l’intéressé, même si l’employeur n’a pas versé les cotisations en question à la caisse
-de compensation.98
+de compensation.126
 
-Art. 3199
+122
+
+123
+
+124
+125
+126
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). L’al. 3 a été biffé par la
+Commssion de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
+teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
+1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
+l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Introduit par le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
+(RO 1969 120; FF 1968 I 627).
+Introduit par le ch. 13 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+
+21
+
+831.10
+
+Art. 31127
+
+Assurance-vieillesse et survivants
 
 Détermination d’une nouvelle rente
 
 Si le montant d’une rente doit être modifié suite à la naissance du droit à la rente du
 conjoint ou à la dissolution du mariage, les règles de calcul applicables au premier
 cas de rente sont déterminantes. La nouvelle rente calculée en vertu de ces dispositions devra être actualisée.
-Art. 32100
-Art. 33101
+Art. 32128
+Art. 33129
 
 Rentes de survivants
 
@@ -1352,33 +1444,9 @@ personne décédée. L’al. 2 est réservé.
 de la durée de cotisation de chacun des parents et de son revenu annuel moyen,
 déterminé selon les principes généraux (art. 29quater et s.).
 3 Lorsque l’assuré décède avant d’avoir atteint l’âge de 45 ans, son revenu moyen
-provenant d’une activité lucrative102 pour le calcul de la rente de survivants est augmenté d’un supplément exprimé en pour-cent. Le Conseil fédéral fixe les taux correspondants en fonction de l’âge de l’assuré au moment de son décès.
+provenant d’une activité lucrative130 pour le calcul de la rente de survivants est augmenté d’un supplément exprimé en pour-cent. Le Conseil fédéral fixe les taux correspondants en fonction de l’âge de l’assuré au moment de son décès.
 
-97
-
-Introduit par le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
-(RO 1969 120; FF 1968 I 627).
-98
-Introduit par le ch. 13 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-99
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. c des disp.
-fin. de cette modification à la fin du présent texte.
-100 Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
-FF 1990 II 1).
-101 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. f des disp.
-fin. de cette modification à la fin du présent texte.
-102 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-
-20
-
-831.10
-
-LAVS
-
-Art. 33bis103
+Art. 33bis131
 
 4. Rente de vieillesse succédant à une rente d’invalidité
 
@@ -1387,23 +1455,55 @@ Art. 33bis103
 ments que la rente d’invalidité à laquelle elles succèdent, s’il en résulte un avantage
 pour l’ayant droit.
 1bis Le calcul de rente des conjoints doit être adapté conformément au premier alinéa
-si les conditions du partage et de l’attribution réciproque sont remplies.104
+si les conditions du partage et de l’attribution réciproque sont remplies.132
 2 Lorsque la rente d’invalidité a été calculée conformément à l’art. 37, al. 2, de la
-LAI105, les dispositions contenues dans cet article sont applicables par analogie à la
+LAI133, les dispositions contenues dans cet article sont applicables par analogie à la
+
+127
+
+128
+129
+
+130
+131
+132
+133
+
+22
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. c des disp.
+fin. de cette modification à la fin du présent texte.
+Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. f des disp.
+fin. de cette modification à la fin du présent texte.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Introduit par l’art. 82 de la LF du 19 juin 1959 sur l’assurance- invalidité, en vigueur
+depuis le 1er janv. 1960 (RS 831.20).
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+RS 831.20
+
+831.10
+
+LAVS
+
 rente de vieillesse ou à la rente de survivants dont le calcul a lieu sur la base des
-mêmes éléments que celui de la rente d’invalidité.106
+mêmes éléments que celui de la rente d’invalidité.134
 3 Lorsque des rentes ordinaires de vieillesse ou de survivants succèdent à des rentes
 extraordinaires d’invalidité calculées conformément aux art. 39, al. 2, et 40, al. 3, de
 la LAI, ces rentes ordinaires s’élèvent, si la durée de cotisations est complète, au
-moins à 1331/3 % du montant minimum de la rente complète correspondante.107
+moins à 1331/3 % du montant minimum de la rente complète correspondante.135
 4 Pour le calcul de la rente de vieillesse d’une personne dont le conjoint bénéficie ou
 
 a bénéficié d’une rente d’invalidité, le revenu annuel moyen déterminant lors de la
 naissance de la rente d’invalidité est considéré comme un revenu en vertu de
 l’art. 29quinquies pendant la durée de l’octroi de la rente. Si le degré d’invalidité est
 inférieur à deux tiers, seule une fraction correspondante du revenu annuel moyen est
-prise en compte. Le Conseil fédéral règle les détails et la procédure.108
-Art. 33ter109
+prise en compte. Le Conseil fédéral règle les détails et la procédure.136
+Art. 33ter137
 
 Adaptation des rentes à l’évolution des salaires et des prix
 
@@ -1412,25 +1512,25 @@ Adaptation des rentes à l’évolution des salaires et des prix
 ans pour le début d’une année civile, à l’évolution des salaires et des prix, en fixant
 à nouveau l’indice des rentes sur proposition de la Commission fédérale de l’assurance-vieillesse, survivants et invalidité.
 2 L’indice des rentes équivaut à la moyenne arithmétique de l’indice des salaires
-déterminé par le Secrétariat d’Etat à l’économie110 et de l’indice suisse des prix à la
+déterminé par le Secrétariat d’Etat à l’économie138 et de l’indice suisse des prix à la
 consommation.
 3 Le Conseil fédéral propose selon la situation financière de l’assurance, de modifier
 
 la relation entre les deux indices mentionnés à l’al. 2.
-103
-104
-105
-106
-107
-108
-109
-110
+4 Le Conseil fédéral procède plus tôt à l’adaptation des rentes ordinaires lorsque
 
-Introduit par l’art. 82 de la LF du 19 juin 1959 sur l’assurance- invalidité, en vigueur
-depuis le 1er janv. 1960 (RS 831.20).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-RS 831.20
+l’indice suisse des prix à la consommation a augmenté de plus de 4 % au cours
+d’une année.139
+5 Le Conseil fédéral peut édicter des prescriptions complémentaires, arrondir
+l’indice des rentes en plus ou en moins et régler la procédure s’appliquant à l’adaptation des rentes.
+
+134
+135
+136
+137
+138
+139
+
 Introduit par le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2537; FF 1971 II 1057).
 Introduit par le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973
@@ -1440,22 +1540,17 @@ Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vi
 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
 le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1286 1287;
+FF 1991 I 193).
 
-21
+23
 
 831.10
 
 Assurance-vieillesse et survivants
 
-4 Le Conseil fédéral procède plus tôt à l’adaptation des rentes ordinaires lorsque
-
-l’indice suisse des prix à la consommation a augmenté de plus de 4 % au cours
-d’une année.111
-5 Le Conseil fédéral peut édicter des prescriptions complémentaires, arrondir
-l’indice des rentes en plus ou en moins et régler la procédure s’appliquant à l’adaptation des rentes.
-
 II. Les rentes complètes
-Art. 34112
+Art. 34140
 
 Calcul du montant de la rente complète
 1. La rente de vieillesse
@@ -1474,9 +1569,11 @@ D’une fraction du revenu annuel moyen déterminant (montant variable).
 
 a.
 
-Si le revenu annuel moyen déterminant est inférieur ou égal au montant minimum de la rente de vieillesse multiplié par 36, le montant fixe de la rente
-est égal au montant minimum de la rente de vieillesse multiplié par 74/100 et
-le montant variable au revenu annuel moyen déterminant multiplié par 13/600.
+Si le revenu annuel moyen déterminant est inférieur ou égal au montant
+minimum de la rente de vieillesse multiplié par 36, le montant fixe de la
+rente est égal au montant minimum de la rente de vieillesse multiplié par
+74/100 et le montant variable au revenu annuel moyen déterminant multiplié
+par 13/600.
 
 b.
 
@@ -1489,23 +1586,9 @@ au montant minimum de la rente de vieillesse multiplié par 104/100 et le montan
 dépasse pas douze fois son montant et la rente maximale lorsque le revenu annuel
 moyen déterminant correspond au moins à septante-deux fois le montant de la rente
 minimale.
-5 Le montant minimum de la rente de vieillesse complète de 550 francs113 correspond à un indice des rentes de 100 points.
+5 Le montant minimum de la rente de vieillesse complète de 550 francs141 correspond à un indice des rentes de 100 points.
 
-111
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1286 1287;
-FF 1991 I 193).
-112 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-113 Ce montant minimum est porté à 1030 francs (art. 1 al.1 de l’O 01 du 18 sept. 2000 RS 831.109).
-
-22
-
-831.10
-
-LAVS
-
-Art. 35114
+Art. 35142
 
 2. Somme des deux rentes pour couples
 
@@ -1525,9 +1608,24 @@ plus en ménage commun suite à une décision judiciaire.
 3 Les deux rentes doivent être réduites en proportion de leur quote-part à la somme
 
 des rentes non réduites. Le Conseil fédéral règle les détails concernant notamment la
+
+140
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+141 Actuellement 1055 francs (art. 3 al. 1 de l’O 03 du 20 sept. 2002 - RS 831.108).
+142 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+24
+
+831.10
+
+LAVS
+
 réduction des deux rentes allouées aux assurés dont la durée de cotisation est
 incomplète.
-Art. 35bis115
+Art. 35bis143
 
 3. Supplément pour les veuves et veufs au bénéfice d’une rente
 de vieillesse
@@ -1535,42 +1633,22 @@ de vieillesse
 Les veuves et veufs au bénéfice d’une rente de vieillesse ont droit à un supplément
 de 20 % sur leur rente. La rente et le supplément ne doivent pas dépasser le montant
 maximal de la rente de vieillesse.
-Art. 35ter116
+Art. 35ter144
 
 4. Rente pour enfant
 
 La rente pour enfant s’élève à 40 % de la rente de vieillesse correspondant au revenu
 moyen annuel déterminant. Si les deux parents ont droit à une rente pour enfant, les
 deux rentes pour enfants doivent être réduites dans la mesure où leur somme excède
-60 % de la rente de vieillesse maximale. L’ar. 35 s’applique par analogie pour
+60 % de la rente de vieillesse maximale. L’art. 35 s’applique par analogie pour
 déterminer les modalités de réduction.
-Art. 36117
+Art. 36145
 
 5. Rente de veuve ou de veuf
 
 La rente de veuve ou de veuf s’élève à 80 % de la rente de vieillesse correspondant
 au revenu annuel moyen déterminant.
-
-114
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-115 Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle
-teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. c des disp. fin. de
-cette modification à la fin du présent texte).
-116 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-117 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-23
-
-831.10
-
-Art. 37118
-
-Assurance-vieillesse et survivants
+Art. 37146
 
 6. Rente d’orphelin
 
@@ -1581,12 +1659,31 @@ rapport de filiation avec le parent décédé seulement, s’élève à 60 % de 
 vieillesse correspondant au revenu annuel moyen déterminant.
 2 Si les deux parents sont décédés, les rentes d’orphelin doivent être réduites dans la
 
-mesure où leur somme excède 60 % de la rente de vieillesse maximale. L’ar. 35 est
+mesure où leur somme excède 60 % de la rente de vieillesse maximale. L’art. 35 est
 applicable par analogie pour déterminer les modalités de réduction.
 3 Les enfants trouvés touchent une rente d’orphelin qui s’élève à 60 % de la rente de
 vieillesse maximale.
 
-Art. 37bis119
+143
+
+Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle
+teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Voir aussi la let. c des disp. fin. de
+cette modification à la fin du présent texte).
+144 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+145 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+146 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+25
+
+831.10
+
+Art. 37bis147
+
+Assurance-vieillesse et survivants
 
 7. Concours des rentes d’orphelin et des rentes pour enfant
 
@@ -1596,7 +1693,7 @@ plus de la rente de vieillesse maximale. L’art. 35 s’applique par analogie p
 déterminer les modalités de réduction.
 
 III. Les rentes partielles
-Art. 38120
+Art. 38148
 
 Calcul
 
@@ -1606,21 +1703,38 @@ aux art. 34 à 37.
 2 Lors du calcul de cette fraction, on tiendra compte du rapport existant entre les
 
 années entières de cotisations de l’assuré et celles de sa classe d’âge ainsi que des
-modifications apportées au taux des cotisations.121
+modifications apportées au taux des cotisations.149
 3 Le Conseil fédéral édicte des prescriptions plus détaillées sur l’échelonnement des
 
-rentes.122
+rentes.150
 
-118
-119
-120
-121
-122
+IV. L’âge flexible de la retraite151
+Art. 39152
 
-24
+Possibilité et effet de l’ajournement
 
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+1 Les personnes qui ont droit à une rente ordinaire de vieillesse peuvent ajourner
+
+d’une année au moins et de cinq ans au plus le début du versement de la rente; elles
+ont la faculté de révoquer l’ajournement à compter d’un mois déterminé durant ce
+délai.153
+2 La rente de vieillesse ajournée et, le cas échéant, la rente de survivant qui lui suc-
+
+cède sont augmentées de la contre-valeur actuarielle de la prestation non touchée.
+
+147
+148
+149
+150
+
+151
+
+152
+
+153
+
+26
+
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
 1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 19 juin 1959, en vigueur depuis le
@@ -1630,29 +1744,24 @@ Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 Introduit par le ch. I de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Abrogé par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
+teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Abrogé par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
+teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
+(RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 
 831.10
 
 LAVS
 
-IV. L’âge flexible de la retraite123
-Art. 39124
-
-Possibilité et effet de l’ajournement
-
-1 Les personnes qui ont droit à une rente ordinaire de vieillesse peuvent ajourner
-
-d’une année au moins et de cinq ans au plus le début du versement de la rente; elles
-ont la faculté de révoquer l’ajournement à compter d’un mois déterminé durant ce
-délai.125
-2 La rente de vieillesse ajournée et, le cas échéant, la rente de survivant qui lui suc-
-
-cède sont augmentées de la contre-valeur actuarielle de la prestation non touchée.
 3 Le Conseil fédéral fixe, d’une manière uniforme, les taux d’augmentation pour
 
 hommes et femmes et règle la procédure. Il peut exclure l’ajournement de certains
 genres de rentes.
-Art. 40126
+Art. 40154
 
 Possibilité et effet de l’anticipation
 
@@ -1667,32 +1776,29 @@ suivant 64 ou 63 ans révolus, pour les femmes le premier jour du mois suivant 6
 sont réduites.
 3 Le Conseil fédéral fixe le taux de réduction en se référant aux principes actuariels.
 
-V. La réduction des rentes ordinaires127
-Art. 41128
+V. La réduction des rentes ordinaires155
+Art. 41156
 
 Réduction en cas de surassurance
 
-1 Les rentes pour enfants et les rentes d’orphelins sont réduites dans la mesure où,
+1 En dérogation à l’art. 69, al. 2 et 3, LPGA157, les rentes pour enfants et les rentes
 
-ajouté à la rente du père ou à celle de la mère, leur montant dépasserait sensiblement
-123
+d’orphelins sont réduites dans la mesure où, ajoutées à la rente du père ou à celle de
+la mère, leur montant dépasserait sensiblement le revenu annuel moyen déterminant
+pour le calcul de la rente du père ou de la mère.158
+2 Le Conseil fédéral fixe toutefois un montant minimum.159
+3 Le Conseil fédéral peut édicter des prescriptions plus détaillées ainsi que des dis-
 
-124
+positions particulières concernant les rentes partielles.
 
-125
-126
+154
 
-127
-128
+155
+156
+157
+158
+159
 
-Abrogé par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
-teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Abrogé par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
-teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
-(RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Abrogé par le ch. I de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057). Nouvelle
 teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1). Pour l’al. 3, voir aussi les let. d et e
@@ -1700,31 +1806,29 @@ des disp. fin. de cette modification à la fin du présent texte.
 Anciennement, ch. IV avant l’art. 39, puis avant l’art. 40.
 Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
+depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er; FF 1976 III 1).
 
-25
+27
 
 831.10
 
 Assurance-vieillesse et survivants
 
-le revenu annuel moyen déterminant pour le calcul de la rente du père ou de la
-mère.129
-2 Le Conseil fédéral fixe toutefois un montant minimum.130
-3 Le Conseil fédéral peut édicter des prescriptions plus détaillées ainsi que des dis-
-
-positions particulières concernant les rentes partielles.
-
-C. Les rentes extraordinaires131
-Art. 42132
+C. Les rentes extraordinaires160
+Art. 42161
 
 Bénéficiaires
 
-1 Les ressortissants suisses qui ont leur domicile et leur résidence habituelle en
+1 Les ressortissants suisses qui ont leur domicile et leur résidence habituelle (art. 13
 
-Suisse ont droit à une rente extraordinaire s’ils ont le même nombre d’années
-d’assurance que les personnes de leur classe d’âge, mais ne peuvent pas prétendre à
+LPGA162) en Suisse ont droit à une rente extraordinaire s’ils ont le même nombre
+d’années d’assurance que les personnes de leur classe d’âge, mais n’ont pas droit à
 une rente ordinaire parce qu’ils n’ont pas été soumis à l’obligation de verser des
-cotisations pendant une année entière au moins. Ce droit revient également à leurs
+cotisations pendant une année entière au moins.163 Ce droit revient également à leurs
 survivants.
 2 Tout assuré pour lequel une rente est octroyée doit satisfaire personnellement à
 
@@ -1740,83 +1844,82 @@ Montant des rentes extraordinaires
 
 1 Les rentes extraordinaires sont égales au montant minimum des rentes ordinaires
 
-complètes qui leur correspondent. L’al. 3 est réservé.133
-2 ...134
-3 Les rentes extraordinaires pour enfants et les rentes extraordinaires d’orphelins
-sont réduites dans la mesure où, ajouté aux rentes du père et de la mère, leur montant dépasserait un maximum qui sera fixé par le Conseil fédéral.135
+complètes qui leur correspondent. L’al. 3 est réservé.164
+2 ...165
+3 En dérogation à l’art. 69, al. 2 et 3, LPGA166, les rentes extraordinaires pour
+enfants et les rentes extraordinaires d’orphelins sont réduites dans la mesure où,
+ajouté aux rentes du père et de la mère, leur montant dépasserait un maximum qui
+sera fixé par le Conseil fédéral.167
 
-129
-130
-131
-132
-133
-134
-135
+160
+161
+162
+163
+164
+165
+166
+167
 
-26
+28
 
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er; FF 1976 III 1).
 Nouvelle teneur du titre selon le ch. I de la LF du 19 juin 1959, en vigueur depuis le
 1er janv. 1960 (RO 1959 884 887; FF 1958 II 1161).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
 FF 1990 II 1).
+RS 830.1
 Abrogé par le ch. I de la LF du 21 déc. 1956 (RO 1957 264; FF 1956 I 1461). Nouvelle
-teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
-1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er; FF 1976 III 1).
+teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 831.10
 
 LAVS
 
-D. L’allocation pour impotent et les moyens auxiliaires136
-Art. 43bis137
+D. L’allocation pour impotent et les moyens auxiliaires168
+Art. 43bis169
 
 Allocation pour impotent
 
 1 Ont droit à l’allocation pour impotent les bénéficiaires de rentes de vieillesse ou de
 
-prestations complémentaires qui ont leur domicile et leur résidence habituelle en
-Suisse, qui présentent une impotence grave ou moyenne et ne peuvent pas prétendre
-à l’allocation pour impotent prévue par la loi fédérale du 20 mars 1981 sur l’assurance-accidents138 (LAA) ou par la loi fédérale du 19 juin 1992139 sur l’assurance
-militaire. La rente de vieillesse anticipée est assimilée à la perception d’une rente de
-vieillesse.140
+prestations complémentaires qui ont leur domicile et leur résidence habituelle
+(art. 13 LPGA170) en Suisse, qui présentent une impotence (art. 9 LPGA) grave ou
+moyenne.171 La rente de vieillesse anticipée est assimilée à la perception d’une rente
+de vieillesse.172
 2 Le droit à l’allocation pour impotent prend naissance le premier jour du mois au
 
 cours duquel toutes les conditions de ce droit sont réalisées, mais au plus tôt dès que
 l’assuré a présenté une impotence grave ou moyenne sans interruption durant une
 année au moins. Il s’éteint au terme du mois durant lequel les conditions énoncées à
-l’al. 1 ne sont plus remplies.141
+l’al. 1 ne sont plus remplies.173
 3 L’allocation pour impotence grave s’élève à 80 % et celle pour impotence
 moyenne à 50 % du montant minimum de la rente de vieillesse prévu à l’art. 34,
-al. 5.142
+al. 5.174
 4 L’impotent qui était au bénéfice d’une allocation pour impotent de l’assuranceinvalidité à la fin du mois où il a atteint l’âge de la retraite, touchera désormais une
-allocation de l’assurance-vieillesse au moins égale.143
+allocation de l’assurance-vieillesse au moins égale.175
 4bis Le Conseil fédéral peut prévoir une contribution proportionnelle à l’allocation
 
 pour impotent de l’assurance-accidents lorsque l’impotence n’est que partiellement
-imputable à un accident.144
-5 Les dispositions de la LAI145 sont applicables par analogie en ce qui concerne la
-notion et l’évaluation de l’impotence. Il incombe aux offices de l’assurance-invali-
+imputable à un accident.176
 
-136
+168
 
-137
+169
 
-138
-139
-140
-141
-142
-143
-144
-145
+170
+171
+172
+173
+174
+175
+176
 
 Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
 teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
@@ -1824,8 +1927,9 @@ teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vig
 Introduit par le ch. I de la LF du 22 déc. 1955 (RO 1956 703; FF 1955 II 1141). Nouvelle
 teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
 (RO 1969 120; FF 1968 I 627).
-RS 832.20
-RS 833.1
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
@@ -1836,139 +1940,6 @@ Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Introduit par le ch. 2 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents,
 en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
-RS 831.20
-
-27
-
-831.10
-
-Assurance-vieillesse et survivants
-
-dité146 de fixer le taux d’impotence à l’intention des caisses de compensation. Le
-Conseil fédéral peut édicter des prescriptions complémentaires.
-Art. 43ter147
-
-Moyens auxiliaires
-
-1 Le Conseil fédéral fixe les conditions auxquelles les bénéficiaires de rentes de
-
-vieillesse qui ont leur domicile et leur résidence habituelle en Suisse et qui ont
-besoin d’appareils coûteux pour se déplacer, pour établir des contacts avec leur
-entourage ou pour assurer leur indépendance ont droit à des moyens auxiliaires.148
-2 Il détermine les cas dans lesquels les bénéficiaires de rentes de vieillesse ont droit à
-des moyens auxiliaires pour exercer une activité lucrative ou accomplir les tâches
-relevant de leur champ d’activité.
-3 Il désigne les moyens auxiliaires que l’assurance remet et ceux pour lesquels elle
-
-alloue des contributions à titre de participation aux frais; il règle la remise de ces
-moyens auxiliaires ainsi que la procédure et détermine quelles dispositions de la
-LAI149 sont applicables.
-
-E.150 Dispositions diverses
-Art. 43quater151 Surveillance de l’équilibre financier
-Le Conseil fédéral fait vérifier périodiquement si le développement financier de l’assurance est équilibré et soumet le résultat de cet examen à l’appréciation de la Commission fédérale de l’assurance-vieillesse, survivants et invalidité. Il propose au
-besoin une modification de la loi.
-
-Art. 44
-
-Paiement des rentes et allocations pour impotents152
-
-1 Les rentes et allocations pour impotents153 sont payées, en règle générale, mensuel-
-
-lement et d’avance.
-146
-147
-
-148
-149
-150
-151
-152
-153
-
-28
-
-Nouveau terme selon le ch. II de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
-teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
-1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-RS 831.20
-Nouvelle numérotation selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418: FF 1976 III 1).
-Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-
-831.10
-
-LAVS
-
-2 Les rentes et allocations pour impotents sont payées entièrement pour les mois au
-cours desquels le droit à ces prestations s’éteint.154
-3 Elles sont, en règle générale, versées sur un compte en banque ou un compte de
-
-chèques postaux. A la demande du bénéficiaire, elles peuvent lui être versées directement. Le Conseil fédéral règle la procédure.155
-Art. 45
-
-Garantie d’un emploi des prestations conforme à leur but156
-
-Le Conseil fédéral peut, après avoir consulté les cantons, prendre les mesures propres à garantir que les rentes et allocations pour impotents157 servent, si cela est
-nécessaire, à l’entretien du bénéficiaire et des personnes à sa charge.
-Art. 46158
-
-Réclamation de rentes et allocations pour impotents non touchées
-
-1 Le droit à des rentes et allocations pour impotents arriérées s’éteint cinq ans après
-
-la fin du mois pour lequel la prestation était due.
-2 Si l’assuré fait valoir son droit à une allocation pour impotent plus de 12 mois
-après la naissance du droit, l’allocation ne lui est versée que pour les 12 mois qui
-ont précédé sa demande. Des arriérés sont alloués pour des périodes plus longues si
-l’assuré ne pouvait pas connaître les faits ayant établi son droit aux prestations et s’il
-présente sa demande dans un délai de 12 mois à compter du moment où il en a eu
-connaissance.159
-3 Le Conseil fédéral peut limiter ou exclure le paiement de rentes ordinaires de
-
-vieillesse arriérées pour lesquelles l’ajournement entre en considération.
-Art. 47
-
-Restitution de rentes et allocations pour impotents indûment
-touchées160
-
-1 Les rentes et allocations pour impotents161 indûment touchées doivent être restituées. La restitution peut ne pas être demandée lorsque l’intéressé était de bonne foi
-et serait mis dans une situation difficile.
-
-154
-155
-156
-157
-158
-159
-160
-161
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
-(RO 1969 120: FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
-(RO 1969 120: FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 
 29
 
@@ -1976,120 +1947,121 @@ Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueu
 
 Assurance-vieillesse et survivants
 
-2 Le droit de demander la restitution se prescrit par une année à compter du moment
+5 La loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)177 s’applique par
+analogie à l’évaluation de l’impotence.178 Il incombe aux offices de l’assuranceinvalidité179 de fixer le taux d’impotence à l’intention des caisses de compensation.
+Le Conseil fédéral peut édicter des prescriptions complémentaires.
 
-où la caisse de compensation a eu connaissance du fait, mais au plus tard par cinq
-ans après le paiement de la rente. Si le droit de demander restitution naît d’un acte
-punissable pour lequel la loi pénale prévoit un délai de prescription plus long, ce
-délai est déterminant.
-3 Le Conseil fédéral réglera la procédure.
+Art. 43ter180
 
-Art. 48162
-Art. 48bis163
+Moyens auxiliaires
 
-Rapports avec d’autres assurances
+1 Le Conseil fédéral fixe les conditions auxquelles les bénéficiaires de rentes de
 
-Le Conseil fédéral règle les rapports avec les autres branches des assurances sociales
-et édicte des dispositions complémentaires visant à empêcher qu’un cumul de prestations ne conduise à une surindemnisation.
-Art. 48ter164
+vieillesse qui ont leur domicile et leur résidence habituelle (art. 13 LPGA181) en
+Suisse et qui ont besoin d’appareils coûteux pour se déplacer, pour établir des contacts avec leur entourage ou pour assurer leur indépendance ont droit à des moyens
+auxiliaires.182
+2 Il détermine les cas dans lesquels les bénéficiaires de rentes de vieillesse ont droit à
+des moyens auxiliaires pour exercer une activité lucrative ou accomplir les tâches
+relevant de leur champ d’activité.
+3 Il désigne les moyens auxiliaires que l’assurance remet et ceux pour lesquels elle
 
-Recours contre le tiers responsable
-1. Principe
+alloue des contributions à titre de participation aux frais; il règle la remise de ces
+moyens auxiliaires ainsi que la procédure et détermine quelles dispositions de la
+LAI183 sont applicables.
 
-Dès la survenance du décès ou de l’atteinte à la santé d’un assuré, l’assurancevieillesse et survivants est subrogée aux droits de l’assuré et de ses survivants envers
-le tiers responsable jusqu’à concurrence des prestations qu’elle doit légalement fournir. L’art. 44 LAA165 est réservé.166
-Art. 48quater167 2. Etendue de la subrogation
-1 L’assurance n’est subrogée aux droits de l’assuré et de ses survivants que dans la
-mesure où les prestations qu’elle alloue, jointes à la réparation due par le tiers, excèdent le montant du dommage.
-2 Si toutefois l’assurance a réduit ses prestations parce que l’événement assuré a été
-provoqué intentionnellement ou par une négligence grave, les droits de l’assuré et de
-ses survivants passent à l’assurance dans la mesure correspondant au rapport qui
-existe entre les prestations de celle-ci et le montant du dommage.
+E.184 Dispositions diverses
+Art. 43quater185 Surveillance de l’équilibre financier
+Le Conseil fédéral fait vérifier périodiquement si le développement financier de l’assurance est équilibré et soumet le résultat de cet examen à l’appréciation de la Commission fédérale de l’assurance-vieillesse, survivants et invalidité. Il propose au
+besoin une modification de la loi.
 
-162
-163
+177
+178
+179
+180
 
-164
-
-165
-166
-167
+181
+182
+183
+184
+185
 
 30
 
-Abrogé par le ch. 2 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents
-(RS 832.20).
+RS 831.20
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouveau terme selon le ch. II de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
+Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
+teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis le
+1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 831.20
+Nouvelle numérotation selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le
+1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Pour les art. 48ter à 48sexies,
-voir aussi la let. e des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
-Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Pour les art. 48ter à 48sexies,
-voir aussi la let. e des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
-RS 832.20
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Pour les art. 48ter à 48sexies,
-voir aussi la let. e des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
+le 1er janv. 1979 (RO 1978 391 418: FF 1976 III 1).
 
 831.10
 
 LAVS
 
-3 Les droits qui ne passent pas à l’assurance restent acquis à l’assuré et à ses survivants. Si l’on ne peut obtenir du tiers responsable qu’une indemnité partielle,
-celle-ci couvrira d’abord les droits de l’assuré et de ses survivants.
+Art. 44186
 
-Art. 48quinquies168 Classification des droits
-1 Les droits passent à l’assurance séparément pour chaque catégorie de prestations
+Paiement de rentes partielles à l’étranger
 
-de même nature.
-2 Sont notamment des prestations de même nature:
+En dérogation à l’art. 19, al. 1 et 3, LPGA187, les rentes partielles dont le montant ne
+dépasse pas 10 % de la rente minimale complète sont versées une fois l’an au mois
+de décembre. L’ayant droit peut exiger le paiement mensuel.
+Art. 45188
+Art. 46189
 
-a.
+Réclamation de rentes et allocations pour impotents non touchées
 
-Les rentes de veuves et d’orphelins et l’indemnisation de la perte de soutien;
+1 Le droit aux rentes et allocations pour impotent non touchées est réglé à l’art. 24,
 
-b.
+al. 1, LPGA190.
+2 Si l’assuré fait valoir son droit à une allocation pour impotent plus de douze mois
 
-Les rentes de vieillesse accordées au lieu d’une rente d’invalidité, y compris
-les rentes complémentaires, et l’indemnisation de l’incapacité de gain;
+après la naissance du droit, l’allocation ne lui est versée, en dérogation à l’art. 24,
+al. 1, LPGA, que pour les douze mois qui ont précédé sa demande. Des arriérés sont
+alloués pour des périodes plus longues si l’assuré ne pouvait pas connaître les faits
+ayant établi son droit aux prestations et s’il présente sa demande dans un délai de
+douze mois à compter du moment où il en a eu connaissance.
+3 En dérogation à l’art. 24, al. 1, LPGA, le Conseil fédéral peut limiter ou exclure le
 
-c.
+paiement de rentes ordinaires de vieillesse arriérées pour lesquelles l’ajournement
+entre en considération.
+Art. 47191
+Art. 48192
+Art. 48bis à 48sexies193
 
-Les prestations fournies pour cause d’impotence, les remboursements des
-frais occasionnés par les soins et d’autres frais découlant de l’impotence.
+186
+187
+188
+189
+190
+191
+192
+193
 
-Art. 48sexies169 4. Exercice
-Le Conseil fédéral édicte des prescriptions plus détaillées sur l’exercice du droit à
-l’encontre du tiers responsable.
-
-Chapitre IV. L’organisation
-A. Dispositions générales
-Art. 49
-
-Principe
-
-L’assurance-vieillesse et survivants est appliquée, sous la surveillance de la Confédération, par les employeurs et les employés ou ouvriers, ...170, les caisses de com
-pensation professionnelles, les caisses de compensation cantonales, les caisses de
-compensation de la Confédération, et une Centrale de compensation.
-Art. 49a171
-
-Traitement de données personnelles
-
-Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
-
-168
-
-Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Pour les art. 48ter à 48sexies,
-voir aussi la let. e des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
-169 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Pour les art. 48ter à 48sexies,
-voir aussi la let. e des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
-170 Mots supprimés par le ch. 5 de l’annexe à la LF du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (RS 831.40).
-171 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2749; FF 2000 219).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Abrogé par le ch. 2 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents
+(RS 832.20).
+Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS) (RO 1978 391;
+FF 1976 III 1). Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales (RS 830.1).
 
 31
 
@@ -2097,8 +2069,21 @@ professionnelle vieillesse, survivants et invalidité (RS 831.40).
 
 Assurance-vieillesse et survivants
 
-données sensibles et les profils de la personnalité, qui leur sont nécessaires pour
-accomplir les tâches que leur assigne cette loi, notamment pour:
+Chapitre IV. L’organisation
+A. Dispositions générales
+Art. 49194
+
+Principe
+
+L’AVS est appliquée, sous la surveillance de la Confédération (art. 76 LPGA195),
+par les employeurs et les employés, les caisses de compensation professionnelles, les
+caisses de compensation cantonales, les caisses de compensation de la Confédération, et une Centrale de compensation.
+Art. 49a196
+
+Traitement de données personnelles
+
+Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
+données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne cette loi, notamment pour:
 a.
 
 calculer et percevoir les cotisations;
@@ -2125,124 +2110,83 @@ f.
 
 établir des statistiques.
 
-Art. 49b172
-
-Consultation du dossier
-
-1 Ont le droit de consulter le dossier, dans la mesure où les intérêts privés prépondé-
-
-rants sont sauvegardés:
-a.
-
-l’assuré, pour les données qui le concernent;
-
-b.
-
-les personnes ayant un droit ou une obligation découlant de la présente loi,
-pour les données qui leur sont nécessaires pour exercer ce droit ou remplir
-cette obligation;
-
-c.
-
-les personnes ou institutions habilitées à faire valoir un moyen de droit contre une décision fondée sur la présente loi, pour les données nécessaires à
-l’exercice de ce droit;
-
-d.
-
-les autorités habilitées à statuer sur les recours contre des décisions fondées
-sur la présente loi, pour les données nécessaires à l’accomplissement de cette
-tâche;
-
-e.
-
-le tiers responsable et son assureur, pour les données qui leur sont nécessaires pour se déterminer sur une prétention récursoire fondée sur la présente
-loi.
-
-2 S’il s’agit de données sur la santé dont la communication pourrait entraîner une
-atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
-tenue de désigner un médecin qui les lui communiquera.
-
-Art. 50173
-
-Obligation de garder le secret
-
-Les personnes qui participent à l’application de la présente loi, ainsi qu’au contrôle
-ou à la surveillance de son exécution, sont tenues de garder le secret à l’égard des
-tiers.
-
-172
-
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2749; FF 2000 219).
-173 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2749; FF 2000 219).
-
-32
-
-831.10
-
-LAVS
-
-Art. 50a174
+Art. 49b197
+Art. 50198
+Art. 50a199
 
 Communication de données
 
-1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
+1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes
 
-peuvent être communiquées, dans des cas d’espèce et sur demande écrite et motivée:
-a.
+chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA200:
+194
+195
+196
+197
+198
+199
+200
 
-aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont
-nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou
-prévenir des versements indus;
+32
 
-b.
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2749; FF 2000 219).
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2749; FF 2000 219). Abrogé par
+le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2749; FF 2000 219).
+RS 830.1; RO 2002 3371
 
-aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige
-relevant du droit de la famille ou des successions;
+LAVS
 
-c.
+831.10
 
-aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur
-sont nécessaires pour établir les faits en cas de crime ou de délit;
-
-d.
-
-aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite175;
-
-e.
-
-aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer les
-lois fiscales.
-
-2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
-
-peuvent être communiquées:
 a.
 
 à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
 surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des
-tâches que leur assigne cette loi;
+tâches que leur assigne la présente loi;
 
 b.
 
-aux organes d’une autre assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
+aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32,
+al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 
 c.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale176;
+1992 sur la statistique fédérale201;
 
 d.
 
-aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime.
+aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime;
 
-3 Les données d’intérêt général qui se rapportent à l’application de la présente loi
+e.
 
-peuvent être publiées. L’anonymat des assurés doit être garanti.
-4 Dans les autres cas, des données peuvent être communiquées à des tiers:
+dans des cas d’espèce et sur demande écrite et motivée:
+1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur
+sont nécessaires pour fixer ou modifier des prestations, en exiger la
+restitution ou prévenir des versements indus;
+2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un
+litige relevant du droit de la famille ou des successions;
+3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
+leur sont nécessaires pour établir les faits en cas de crime ou de délit;
+4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite202;
+5. aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer
+les lois fiscales.203
 
+2 ...204
+3 En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à
+l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
+être garanti.205
+4 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
+
+gation à l’art. 33 LPGA:206
 a.
 
 s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
@@ -2254,16 +2198,19 @@ s’agissant de données personnelles, lorsque la personne concernée y a, en
 l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de
 l’intérêt de l’assuré.
 
-5 Seules les données qui sont nécessaires au but en question peuvent être communi-
+201
+202
+203
 
-quées.
-
-174
-
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2749; FF 2000 219).
-175 RS 281.1
-176 RS 431.01
+RS 431.01
+RS 281.1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+204 Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+205 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+206 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 
 33
 
@@ -2271,6 +2218,9 @@ Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 
 
 Assurance-vieillesse et survivants
 
+5 Seules les données qui sont nécessaires au but en question peuvent être communi-
+
+quées.
 6 Le Conseil fédéral règle les modalités de la communication et l’information de la
 
 personne concernée.
@@ -2278,7 +2228,7 @@ personne concernée.
 
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-Art. 50b177
+Art. 50b207
 
 Procédure d’appel
 
@@ -2288,12 +2238,12 @@ tral des prestations en cours (art. 71, al. 4):
 a.
 
 la Centrale du 2e pilier, dans le cadre de l’art. 24d de la loi fédérale du
-17 décembre 1993 sur le libre passage178;
+17 décembre 1993 sur le libre passage208;
 
 b.
 
 les caisses de compensation, les offices AI et l’office fédéral compétent,
-pour les données nécessaires à l’accomplissement des tâches que leur assignent la présente loi et la LAI179.
+pour les données nécessaires à l’accomplissement des tâches que leur assignent la présente loi et la LAI209.
 
 2 Le Conseil fédéral règle la responsabilité de la protection des données, les données
 à saisir, leur durée de conservation, l’accès aux données, la collaboration entre les
@@ -2306,23 +2256,21 @@ Obligations
 
 1 Les employeurs doivent retenir la cotisation du salarié sur tout salaire au sens de
 
-l’art. 5, al. 2.180
-2 ...181
-3 Les employeurs doivent vérifier, sur la base des pièces d’identité officielles, les
-indications portées par les salariés dans la demande de certificat d’assurance. Ils sont
+l’art. 5, al. 2.210
+2 ...211
+3 Les employeurs doivent vérifier, sur la base des pièces d’identité officielles, les indications portées par les salariés dans la demande de certificat d’assurance. Ils sont
 tenus de régler périodiquement, avec les caisses de compensation, le compte des
 cotisations retenues sur les salaires, des cotisations dues par eux, ainsi que des rentes
 et allocations pour impotents servies, et d’établir les données nécessaires à la tenue
-des comptes individuels des salariés.182
-4 Le Conseil fédéral peut confier aux employeurs l’exécution d’autres tâches se rapportant à la perception des cotisations ou au service des rentes.
+des comptes individuels des salariés.212
 
-177
-178
-179
-180
-181
+207
+208
+209
+210
+211
 
-182
+212
 
 34
 
@@ -2342,31 +2290,72 @@ Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 
 LAVS
 
-Art. 52
+4 Le Conseil fédéral peut confier aux employeurs l’exécution d’autres tâches se rap-
 
-Réparation des dommages
+portant à la perception des cotisations ou au service des rentes.
+Art. 52213
 
-L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des
-prescriptions et cause ainsi un dommage à la caisse de compensation est tenu à réparation.
+Responsabililté
+
+1 L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des
+
+prescriptions et cause ainsi un dommage à l’assurance, est tenu à réparation.
+2 La caisse de compensation compétente fait valoir sa créance en réparation du
+
+dommage par décision.
+3 Le droit à réparation est prescrit deux ans après que la caisse de compensation
+
+compétente a eu connaissance du dommage et, dans tous les cas, cinq ans après la
+survenance du dommage. Ces délais peuvent être interrompus. L’employeur peut
+renoncer à invoquer la prescription.
+4 Lorsque le droit à réparation du dommage découle d’un acte punissable soumis par
+
+le droit pénal à un délai de prescription plus long, ce délai est applicable.
+5 En dérogation à l’art. 58, al. 1, LPGA214, le tribunal des assurances du canton dans
+
+lequel l’employeur est domicilié est compétent pour traiter le recours.
+6 La responsabilité au sens de l’art. 78 LPGA est exclue.
 
 C. Les caisses de compensation
 I. Les caisses de compensation professionnelles
-Art. 53183
+Art. 53215
 
 1. Conditions
-a. Création de caisses de compensation des employeurs184
+a. Création de caisses de compensation des employeurs216
 
 1 Sont autorisées à créer des caisses de compensation professionnelles une ou plu-
 
 sieurs associations professionnelles suisses, ainsi qu’une ou plusieurs associations
 interprofessionnelles suisses ou régionales, formées d’employeurs ou de personnes
-exerçant une activité lucrative indépendante, lorsque:185
-a.186 La caisse de compensation qu’elles se proposent de créer comptera, selon
+exerçant une activité lucrative indépendante, lorsque:217
+a.218 La caisse de compensation qu’elles se proposent de créer comptera, selon
 toutes prévisions et d’après l’effectif et la composition des associations,
 2000 employeurs ou personnes exerçant une activité lucrative indépendante,
 ou encaissera des cotisations s’élevant à 50 millions de francs par an au
 moins;
+213
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le
+1er janv. 1954 (RO 1954 217; FF 1953 II 73).
+216 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+217 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+218 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+214
+215
+
+35
+
+831.10
+
 b.
+
+Assurance-vieillesse et survivants
 
 Lorsque la décision relative à la création d’une caisse de compensation a été
 prise par l’organe de l’association compétent pour la modification des statuts, à une majorité des trois quarts des voix émises, et qu’il en a été dressé
@@ -2378,35 +2367,14 @@ compensation ou si une telle association veut participer à la gestion d’une c
 compensation existante, chacune des associations doit prendre une décision conforme à l’al. 1, let. b, quant à la gestion commune de la caisse.
 Art. 54
 
-b. Création de caisses de compensation paritaires187
+b. Création de caisses de compensation paritaires219
 
 1 Une association d’employés ou d’ouvriers ou plusieurs de ces associations en com-
 
 mun, groupant la moitié au moins des employés ou ouvriers englobés par une caisse
-de compensation à créer ou existant déjà, ont le droit d’exiger la participation paritaire à l’administration de cette caisse de compensation. Ce droit appartient égale-
-
-183
-
-Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le
-1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-185 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-186 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-187 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-184
-
-35
-
-831.10
-
-Assurance-vieillesse et survivants
-
-ment aux associations d’employés ou d’ouvriers groupant un tiers au moins des
-employés ou ouvriers englobés par la caisse de compensation, si toutes les autres associations d’employés ou d’ouvriers auxquelles appartiennent, à une seule ou
+de compensation à créer ou existant déjà, ont le droit d’exiger la participation paritaire à l’administration de cette caisse de compensation. Ce droit appartient également aux associations d’employés ou d’ouvriers groupant un tiers au moins des
+employés ou ouvriers englobés par la caisse de compensation, si toutes les autres
+associations d’employés ou d’ouvriers auxquelles appartiennent, à une seule ou
 ensemble avec d’autres, 10 % au moins des employés ou ouvriers englobés par la
 caisse de compensation, consentent expressément à l’administration paritaire de la
 caisse.
@@ -2415,24 +2383,48 @@ l’al. 1, les associations d’employeurs et les associations d’employés ou 
 intéressées doivent établir en commun un règlement de la caisse dans lequel toutes
 les questions importantes pour sa gestion sont entièrement réglées.
 3 Les différends qui s’élèveraient lors de l’établissement du règlement de la caisse
-sont tranchés par un tribunal arbitral que choisit dans son sein la Commission fédérale de l’assurance-vieillesse, survivants et invalidité188, et dans lequel les
+sont tranchés par un tribunal arbitral que choisit dans son sein la Commission fédérale de l’assurance-vieillesse, survivants et invalidité220, et dans lequel les
 employeurs et les employés ou ouvriers doivent être représentés en nombre égal. Ce
 tribunal est tenu, dans sa décision, de répartir à parts égales entre les associations
 d’employeurs et les associations d’employés ou d’ouvriers les droits et les devoirs
-résultant de la gestion de la caisse.189 Sa décision peut faire l’objet d’un recours de
-droit administratif devant le Tribunal fédéral des assurances.190 Le Conseil fédéral
-règle la procédure d’arbitrage.191
+résultant de la gestion de la caisse.221 Sa décision peut faire l’objet d’un recours de
+droit administratif devant le Tribunal fédéral des assurances.222 Le Conseil fédéral
+règle la procédure d’arbitrage.223
 4 Les associations d’employés ou d’ouvriers qui n’acceptent pas la décision du tribunal arbitral perdent le droit à la participation paritaire à l’administration de la caisse;
+
+219
+220
+221
+222
+223
+
+36
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le
+1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
+l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1)
+Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
+l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+831.10
+
+LAVS
+
 les associations d’employeurs qui n’acceptent pas la décision du tribunal arbitral
 perdent le droit de créer une caisse de compensation professionnelle.
-
 Art. 55
 
 2. Sûretés
 
-1 Les associations voulant créer une caisse de compensation doivent fournir les
+1 Les associations voulant créer une caisse de compensation doivent fournir des
 
-sûretés pour couvrir les dommages dont elles répondent conformément à l’art. 70.
+sûretés pour couvrir les dommages dont elles répondent conformément à l’art. 78
+LPGA224 et à l’art. 70 de la présente loi.225
 2 Ces sûretés seront constituées, au choix des associations, par:
 
 a.
@@ -2448,27 +2440,9 @@ c.
 Un acte de cautionnement.
 
 3 Les sûretés doivent s’élever à un douzième du total des cotisations que la caisse de
-compensation encaissera annuellement, selon toutes prévisions; elles doivent toutefois s’élever à 200 000 francs au minimum et ne pas dépasser 500 000 francs. Lors-
 
-188
-
-Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-189 Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-190 Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1)
-191 Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision de
-l’AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-36
-
-831.10
-
-LAVS
-
-que la différence entre le total effectif des cotisations et les prévisions dépasse 10 %,
-les sûretés devront être adaptées.192
+compensation encaissera annuellement, selon toutes prévisions; elles doivent toutefois s’élever à 200 000 francs au minimum et ne pas dépasser 500 000 francs. Lorsque la différence entre le total effectif des cotisations et les prévisions dépasse 10 %,
+les sûretés devront être adaptées.226
 4 Le Conseil fédéral édictera les prescriptions complémentaires relatives aux sûretés.
 
 Art. 56
@@ -2504,6 +2478,21 @@ b.
 
 La composition et le mode d’élection du comité de direction de la caisse;
 
+224
+225
+
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+226 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
+(RO 1969 120; FF 1968 I 627).
+
+37
+
+831.10
+
+Assurance-vieillesse et survivants
+
 c.
 
 Les tâches et les attributions du comité de direction de la caisse et du gérant;
@@ -2524,13 +2513,10 @@ g.
 
 La révision de la caisse et le contrôle des employeurs;
 
-h.
-
-Au cas où existeraient plusieurs associations fondatrices, leur participation
-aux sûretés, conformément à l’art. 55, de même que la manière selon
-laquelle s’exercera le droit de recours dans les cas où les dispositions de
-l’art. 70 seraient appliquées.
-
+h.227 La participation des associations fondatrices – s’il y en a plusieurs – aux
+sûretés prévues à l’art. 55, de même que la manière dont s’exerce le droit de
+recours dans les cas où l’art. 78 LPGA228 et l’art. 70 de la présente loi
+seraient appliqués.
 Art. 58
 
 Organisation
@@ -2538,18 +2524,6 @@ Organisation
 
 1 L’organe suprême de la caisse de compensation professionnelle est constitué par le
 comité de direction de la caisse.
-
-192
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
-(RO 1969 120; FF 1968 I 627).
-
-37
-
-831.10
-
-Assurance-vieillesse et survivants
-
 2 Le comité de direction de la caisse se compose de représentants des associations
 
 fondatrices et, le cas échéant, de représentants des associations d’employés ou d’ouvriers si, au total, 10 % au moins des employés ou ouvriers rattachés à la caisse de
@@ -2586,6 +2560,19 @@ Approuver les comptes et rapports annuels.
 
 D’autres attributions et d’autres tâches peuvent être confiées par le règlement au
 comité de direction.
+
+227
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+228 RS 830.1
+
+38
+
+831.10
+
+LAVS
+
 Art. 59
 
 2. Le gérant de la caisse
@@ -2610,15 +2597,7 @@ sans délai à la connaissance du Conseil fédéral, qui décidera du moment de 
 dant une longue durée ou que les organes d’une caisse de compensation se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le Conseil fédéral
 dissout la caisse de compensation. Les caisses de compensation créées avant le
 1er janvier 1973 qui ne remplissent plus la condition relative au montant minimal
-des cotisations ne seront dissoutes que si elles n’encaissent pas des cotisations atteignant un million de francs par an. Le montant limite applicable aux caisses de com-
-
-38
-
-831.10
-
-LAVS
-
-pensation créées entre le 1er janvier 1973 et la date de l’entrée en vigueur de la présente disposition est de dix millions de francs.193
+des cotisations ne seront dissoutes que si elles n’encaissent pas des cotisations atteignant un million de francs par an. Le montant limite applicable aux caisses de compensation créées entre le 1er janvier 1973 et la date de l’entrée en vigueur de la présente disposition est de dix millions de francs.229
 3 Le Conseil Fédéral édictera les prescriptions complémentaires relatives à la liqui-
 
 dation des caisses de compensation professionnelles.
@@ -2631,7 +2610,7 @@ Décrets cantonaux
 1 Chaque canton créera, par décret spécial, une caisse de compensation cantonale
 
 ayant le caractère d’un établissement autonome de droit public.
-2 Le décret cantonal devra être soumis à l’approbation de la Confédération194 et
+2 Le décret cantonal devra être soumis à l’approbation de la Confédération230 et
 
 contenir les dispositions concernant:
 a.
@@ -2654,8 +2633,22 @@ e.
 
 La révision de la caisse et le contrôle des employeurs.
 
+229
+
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+230 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+
+39
+
+831.10
+
+Assurance-vieillesse et survivants
+
 III. Les caisses de compensation de la Confédération
-Art. 62195
+Art. 62231
 
 Création et obligations
 
@@ -2665,25 +2658,7 @@ nistration fédérale et des établissements fédéraux.
 2 Il crée une caisse de compensation chargée de mettre en œuvre l’assurance faculta-
 
 tive, d’exécuter les tâches que lui attribuent les conventions internationales et de
-verser les prestations revenant aux personnes à l’étranger. La caisse de compensation affilie en outre les étudiants assurés en vertu de l’art. 1, al. 3, let. b.196
-
-193
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-194 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-195 Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le
-1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-196 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-
-39
-
-831.10
-
-Assurance-vieillesse et survivants
+verser les prestations revenant aux personnes à l’étranger. La caisse de compensation affilie en outre les étudiants assurés en vertu de l’art. 1a, al. 3, let. b.232 233
 
 IV. Dispositions communes
 Art. 63
@@ -2699,14 +2674,26 @@ Fixer les cotisations et décider leur réduction ou leur remise;
 
 b.
 
-Fixer les rentes et allocations pour impotents197;
+Fixer les rentes et allocations pour impotents234;
 
-c.198 percevoir les cotisations et servir les rentes et allocations pour impotents199,
+c.235 percevoir les cotisations et servir les rentes et allocations pour impotents236,
 dans la mesure où un employeur n’en est pas chargé;
+
+231
+232
+233
+234
+235
+236
+237
+238
+
+40
+
 d.
 
 Etablir le compte des cotisations perçues et des rentes et allocations pour
-impotents200 servies, d’une part avec leurs affilies (employeurs, personnes
+impotents237 servies, d’une part avec leurs affilies (employeurs, personnes
 exerçant une activité lucrative indépendante et personnes n’exerçant aucune
 activité lucrative), d’autre part avec la Centrale de compensation;
 
@@ -2717,38 +2704,18 @@ d’exécution forcée;
 
 f.
 
-Tenir les comptes individuels201;
+Tenir les comptes individuels238;
 
 g.
 
 Percevoir les contributions aux frais d’administration.
 
-2 Les caisses cantonales de compensation doivent en outre veiller à l’affiliation de
-
-toutes les personnes tenues de payer des cotisations.
-3 Le Conseil fédéral peut confier encore d’autres tâches aux caisses de compensa-
-
-tion, dans les limites de la présente loi. Il règle la collaboration entre les caisses de
-compensation et la centrale de compensation et veille à une utilisation rationnelle de
-moyens techniques.202
-4 La Confédération peut confier aux caisses de compensation des tâches ressortissant
-
-à d’autres domaines, en particulier en matière de soutien des militaires et de protection de la famille. Les cantons et les associations fondatrices peuvent faire de même
-avec l’approbation du Conseil fédéral.
-5 Les caisses de compensation peuvent, avec l’autorisation du Conseil fédéral et
-
-sous la responsabilité des associations fondatrices ou des cantons prévue à l’art. 70,
-confier l’exécution de certaines tâches à des tiers. Ceux-ci, et leur personnel, sont à
-
-197
-198
-199
-200
-201
-202
-
-40
-
+Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le
+1er janv. 1954 (RO 1954 217; FF 1953 II 73).
+Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
 Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
@@ -2759,16 +2726,32 @@ Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueu
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
 
 831.10
 
 LAVS
 
-cet égard soumis à l’obligation de garder le secret conformément à l’art. 50. L’autorisation peut être subordonnée à des conditions et à des charges.203
+2 Les caisses cantonales de compensation doivent en outre veiller à l’affiliation de
+
+toutes les personnes tenues de payer des cotisations.
+3 Le Conseil fédéral peut confier encore d’autres tâches aux caisses de compensa-
+
+tion, dans les limites de la présente loi. Il règle la collaboration entre les caisses de
+compensation et la centrale de compensation et veille à une utilisation rationnelle de
+moyens techniques.239
+4 La Confédération peut confier aux caisses de compensation des tâches ressortissant
+
+à d’autres domaines, en particulier en matière de soutien des militaires et de protection de la famille. Les cantons et les associations fondatrices peuvent faire de même
+avec l’approbation du Conseil fédéral.
+5 Les caisses de compensation peuvent confier l’exécution de certaines tâches à des
+tiers. A cet effet, elles ont besoin d’une autorisation du Conseil fédéral. L’autorisation peut être subordonnée à des conditions et à des charges. Les tiers et leur
+personnel sont soumis à l’obligation de garder le secret conformément à l’art. 33
+LPGA240 dans l’accomplissement des tâches incombant à la caisse. Ils sont également tenus de respecter les prescriptions de la présente loi sur le traitement et la
+communication des données. Les associations fondatrices et les cantons sont responsables, conformément à l’art. 78 LPGA et à l’art. 70 de la présente loi, de l’exécution par des tiers de tâches incombant aux caisses de compensation.241
+
 Art. 64
 
-Affiliation aux caisses et obligation de s’annoncer204
+Affiliation aux caisses et obligation de s’annoncer242
 
 1 Sont affiliés aux caisses de compensation créées par des associations profession-
 
@@ -2781,47 +2764,46 @@ celle des deux caisses à laquelle ils seront affiliés.
 sonnes exerçant une activité lucrative indépendante qui ne sont pas membres d’une
 association fondatrice d’une caisse de compensation, ainsi que les personnes n’exerçant aucune activité lucrative et les assurés qui sont employés ou ouvriers d’un
 employeur non soumis à l’obligation de payer des cotisations.
-3 L’affiliation d’un employeur à une caisse entraîne celle de tous les employés et ou-
+3 L’affiliation d’un employeur à une caisse entraîne celle de tous les employés et
+ouvriers pour lesquels l’employeur est tenu de payer des cotisations.
 
-vriers pour lesquels l’employeur est tenu de payer des cotisations.
-3bis Les personnes assurées en vertu de l’art. 1, al. 4, let. c, sont affiliées à la même
+239
+240
+241
 
-caisse de compensation que leur conjoint.205
-4 Le Conseil fédéral édictera les prescriptions nécessaires relatives à l’affiliation des
-employeurs et des personnes exerçant une activité lucrative indépendante qui sont
-membres de plus d’une association professionnelle ou dont l’activité s’étend à plus
-d’un canton. Il peut également déterminer à quelles conditions les assurés qui cessent d’exercer une activité lucrative avant d’atteindre la limite d’âge au sens de
-l’art. 21, al. 1, resteront affiliés en qualité de non-actifs auprès de la caisse de compensation professionnelle précédemment compétente.206
-5 Les employeurs, les personnes ayant une activité lucrative indépendante, les per-
-
-sonnes sans activité lucrative et les assurés salariés dont l’employeur n’est pas tenu
-de payer des cotisations doivent s’ils ne sont pas déjà affiliés, s’annoncer auprès de
-la caisse de compensation cantonale.207
-
-203
-204
-205
-206
-207
-
-Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS) en vigueur depuis le
-1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
+RS 830.1
+Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS) (RO 1978 391;
+FF 1976 III 1). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002,
+en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+242 Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2677 2681; FF 1999 4601).
-Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1)
-Introduit par le ch. I de la LF du 30 juin 1972. en vigueur depuis le 1er janv. 1973
-(RO 1972 2537: FF 1971 II 1057).
 
 41
 
 831.10
 
-Art. 64a208
-
 Assurance-vieillesse et survivants
+
+3bis Les personnes assurées en vertu de l’art. 1a, al. 4, let. c, sont affiliées à la même
+
+caisse de compensation que leur conjoint.243
+4 Le Conseil fédéral édictera les prescriptions nécessaires relatives à l’affiliation des
+employeurs et des personnes exerçant une activité lucrative indépendante qui sont
+membres de plus d’une association professionnelle ou dont l’activité s’étend à plus
+d’un canton. Il peut également déterminer à quelles conditions les assurés qui cessent d’exercer une activité lucrative avant d’atteindre la limite d’âge au sens de
+l’art. 21, al. 1, resteront affiliés en qualité de non-actifs auprès de la caisse de compensation professionnelle précédemment compétente.244
+5 Les employeurs, les personnes ayant une activité lucrative indépendante, les per-
+
+sonnes sans activité lucrative et les assurés salariés dont l’employeur n’est pas tenu
+de payer des cotisations doivent s’ils ne sont pas déjà affiliés, s’annoncer auprès de
+la caisse de compensation cantonale.245
+6 En dérogation à l’art. 35 LPGA246, les conflits relatifs à l’affiliation aux caisses
+sont tranchés par l’office compétent. Une décision de celui-ci peut être requise par
+les caisses de compensation en cause et par l’intéressé dans les trente jours dès la
+réception de l’avis relatif à l’affiliation.247
+
+Art. 64a248
 
 Compétence pour la détermination et le versement des rentes pour
 les personnes mariées
@@ -2840,6 +2822,34 @@ d’employeurs ou de personnes exerçant une activité lucrative indépendante q
 sont affiliés. Elles sont tenues d’en créer une si, dans une région linguistique ou
 dans un canton, un nombre important d’employeurs ou de personnes exerçant une
 activité lucrative indépendante qui leur sont affiliés le demandent.
+
+243
+
+244
+245
+246
+247
+248
+
+42
+
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601). Nouvelle
+teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv.
+2003 (RO 2002 3453 3470; FF 2002 763).
+Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1)
+Introduit par le ch. I de la LF du 30 juin 1972. en vigueur depuis le 1er janv. 1973
+(RO 1972 2537: FF 1971 II 1057).
+RS 830.1
+Introduit par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
+1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
+
+831.10
+
+LAVS
+
 2 Les
 
 caisses de compensation cantonales doivent, en règle générale, créer une
@@ -2855,13 +2865,10 @@ Art. 66
 Situation des organes des caisses et des organes de révision
 et de contrôle
 
-1 Les personnes qui remplissent les fonctions d’organe d’une caisse de compensation, d’organe d’un bureau de révision ou de contrôle ou exercent dans la caisse une
-autre fonction de quelque genre que ce soit ont la responsabilité pénale prévue pour
-les membres des autorités et les fonctionnaires par les art. 312 à 317 et 320 du code
-pénal suisse209.
+1 ...249
 2 Aucun lien de service ne doit rattacher le gérant d’une caisse de compensation
-
 professionnelle de même que son suppléant aux associations fondatrices.
+
 Art. 67
 
 Règlement des comptes et des paiements; comptabilité
@@ -2871,19 +2878,6 @@ comptes et des paiements des caisses de compensation avec les employeurs, les pe
 aucune activité lucrative et les bénéficiaires de rentes qui leur sont affiliés d’une
 part, et avec la Centrale de compensation d’autre part, ainsi qu’à la comptabilité des
 caisses de compensation.
-
-208
-
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-209 RS 311.0
-
-42
-
-831.10
-
-LAVS
-
 Art. 68
 
 Révision des caisses et contrôle des employeurs
@@ -2907,6 +2901,18 @@ trôles des employeurs conformément aux al. 1 et 2 ne doivent pas participer à
 gestion de la caisse ni effectuer pour le compte des associations fondatrices d’autres
 missions que les révisions des caisses et les contrôles des employeurs; ils ne doivent
 exercer que la fonction de réviseurs et offrir à tous points de vue une garantie absolue pour une exécution irréprochable et objective des révisions et des contrôles.
+
+249
+
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+
+43
+
+831.10
+
+Assurance-vieillesse et survivants
+
 4 Le Conseil fédéral édictera les prescriptions complémentaires relatives à l’auto-
 
 risation de bureaux de révision ainsi qu’à l’exécution des révisions des caisses et des
@@ -2920,7 +2926,7 @@ Couverture des frais d’administration
 de leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante,
 personnes n’exerçant aucune activité lucrative et personnes assurées facultativement
 en vertu de l’art. 2) des contributions aux frais d’administration différenciées selon
-leur capacité financière.210 L’art. 15 est applicable. Le Conseil fédéral pourra prendre les mesures nécessaires afin d’empêcher que les taux des contributions aux frais
+leur capacité financière.250 L’art. 15 est applicable. Le Conseil fédéral pourra prendre les mesures nécessaires afin d’empêcher que les taux des contributions aux frais
 d’administration ne diffèrent trop d’une caisse à l’autre.
 2 Des subsides, prélevés sur le fonds de compensation de l’assurance-vieillesse et
 survivants, peuvent être accordés aux caisses de compensation, pour leurs frais d’administration. Les montants de ces subsides seront fixés par le Conseil fédéral, qui
@@ -2929,49 +2935,65 @@ tiendra équitablement compte de la structure de chaque caisse de compensation, 
 d’administration des caisses de compensation et de leurs agences, ainsi que les frais
 résultant des révisions et des contrôles. Les caisses de compensation doivent en tenir
 un compte séparé.
+4 Les associations fondatrices peuvent passer des conventions particulières, qui doi-
 
-210
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
-
-43
-
-831.10
-
-Assurance-vieillesse et survivants
-
-4 Les
-
-associations fondatrices peuvent passer des conventions particulières, qui
-doivent être consignées dans le règlement de la caisse, pour la couverture des frais
+vent être consignées dans le règlement de la caisse, pour la couverture des frais
 d’administration des caisses de compensation professionnelles paritaires.
-Art. 70
+Art. 70251
 
 Responsabilité pour dommages
 
-1 Les associations fondatrices, la Confédération et les cantons répondent:
+1 Les associations fondatrices, la Confédération et les
+
+cantons répondent envers
+l’AVS des dommages causés par des actes punissables ou par une violation des
+prescriptions intentionnelle ou due à une négligence grave, commis par les organes
+ou par le personnel de leur caisse. L’office compétent fait valoir le droit à réparation
+par décision. La procédure est réglée par la loi fédérale du 20 décembre 1968 sur la
+procédure administrative252.
+
+2 Les
+
+assurés et les tiers font valoir leurs demandes en réparation fondées sur
+l’art. 78 LPGA253 auprès de la caisse de compensation compétente, qui statue par
+décision.
+
+250
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+251 Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+252 RS 172.021
+253 RS 830.1
+
+44
+
+831.10
+
+LAVS
+
+3 Le droit à réparation s’éteint:
 
 a.
 
-Des dommages causés par des actes illicites commis par les organes et tout
-fonctionnaire ou employé de leur caisse dans l’exercice de leurs fonctions;
+dans le cas prévu à l’al. 1, si l’office compétent ne notifie pas de décision
+dans le délai d’un an dès la connaissance du dommage, mais dans tous les
+cas, dix ans après l’acte dommageable;
 
 b.
 
-Des dommages causés par une violation, intentionnelle ou due à la négligence grave, des prescriptions par les organes et tout fonctionnaire ou
-employé de leur caisse.
+dans le cas prévu à l’al. 2, si le lésé ne fait pas valoir son droit dans le délai
+d’un an dès la connaissance du dommage, mais dans tous les cas, dix ans
+après l’acte dommageable.
 
-2 L’autorité fédérale compétente exerce les éventuelles actions en responsabilité et
+4 La couverture des dommages dont les associations fondatrices d’une caisse de
 
-rend au besoin une décision....211.212
-3 La couverture des dommages dont les associations fondatrices d’une caisse de
-
-compensation professionnelle sont responsables, doit être prélevée sur les sûretés.
-Celles-ci devront être complétées, dans le délai de trois mois, au montant fixé. Les
-associations fondatrices de la caisse de compensation répondent solidairement du
-montant des dommages dépassant les sûretés.
-4 Les dommages dont les cantons sont responsables peuvent être compensés avec
+compensation professionnelle sont responsables doit être prélevée sur les sûretés.
+Celles-ci doivent s’il y a lieu être complétées, dans le délai de trois mois, jusqu’au
+montant fixé. Les associations fondatrices de la caisse de compensation répondent
+solidairement du montant du dommage dépassant les sûretés.
+5 Les dommages dont les cantons sont responsables peuvent être compensés avec
 
 des prestations de la Confédération.
 
@@ -2983,7 +3005,7 @@ Création et tâches
 1 Le Conseil fédéral crée, dans l’administration fédérale, une centrale de compensa-
 
 tion.
-2 Les cotisations perçues et les rentes et allocations pour impotents213 servies font
+2 Les cotisations perçues et les rentes et allocations pour impotents254 servies font
 périodiquement l’objet d’un règlement de comptes entre la Centrale et les caisses de
 compensation. La Centrale surveille le règlement des comptes et peut, à cet effet,
 examiner sur place les comptes des caisses ou demander des pièces justificatives.
@@ -2991,23 +3013,6 @@ examiner sur place les comptes des caisses ou demander des pièces justificative
 par les caisses au fonds de compensation de l’assurance-vieillesse et survivants, ou
 bonifiés aux caisses par ce dernier. Elle peut, à cet effet, ou pour accorder des avances aux caisses de compensation, délivrer directement des ordres de paiement sur le
 Fonds de compensation de l’assurance-vieillesse et survivants.
-
-211
-
-Devenu sans objet; biffé par la Commission de rédaction de l’Ass. féd. (art. 33 LREC –
-RS 171.11).
-212 Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-213 Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-
-44
-
-831.10
-
-LAVS
-
 4 La Centrale tient:
 
 a.
@@ -3019,20 +3024,40 @@ b.
 
 un registre central des prestations en cours, qui recense les prestations en
 espèces et sert à prévenir les paiements indus, à faciliter l’adaptation des
-prestations et à informer les caisses de compensation des cas de décès.214
+prestations et à informer les caisses de compensation des cas de décès.255
 
-5 La Centrale veille à ce que, lors de l’ouverture du droit à une rente, tous les comptes individuels de l’assuré soient pris en considération.215
+254
+
+Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le
+1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+255 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2749; FF 2000 219).
+
+45
+
+831.10
+
+Assurance-vieillesse et survivants
+
+5 La Centrale veille à ce que, lors de l’ouverture du droit à une rente, tous les comptes individuels de l’assuré soient pris en considération.256
+
+Art. 71a257
+
+Responsabilité
+
+L’art. 70, al. 1 à 3, s’applique par analogie à la responsabilité.
 
 E. La surveillance par la Confédération
 Art. 72
 
 Autorité de surveillance
 
-1 Le Conseil fédéral surveille l’exécution de la présente loi. Il veille à l’application
+1 Pour exercer ses fonctions de surveillance au sens de l’art. 76 LPGA258, le Conseil
 
-uniforme des prescriptions légales sur l’ensemble du territoire de la Confédération.
-Il édicte à cet effet les ordonnances nécessaires et peut charger l’office fédéral compétent de donner aux organes d’exécution de l’assurance des instructions garantissant une pratique uniforme. Il peut en outre autoriser l’office fédéral à établir des
-tables de calcul des cotisations et des prestations dont l’usage est obligatoire.216
+fédéral peut charger l’office compétent de donner aux organes d’exécution de
+l’assurance des instructions garantissant une pratique uniforme. Il peut en outre
+autoriser l’office à établir des tables de calcul des cotisations et des prestations dont
+l’usage est obligatoire.259
 2 Les fonctionnaires ou employés des caisses, s’ils ne remplissent pas leur tâche
 conformément aux prescriptions, seront, dans les cas de grave violation de leurs
 devoirs, et sur demande du Conseil fédéral, relevés de leurs fonctions par le canton
@@ -3045,177 +3070,110 @@ tion, de la manière uniforme prescrite par ce dernier. Les bureaux de révision
 contrôle doivent, selon les instructions du Conseil fédéral, lui faire rapport sur les
 révisions des caisses et les contrôles des employeurs effectués par eux conformément à l’art. 68. Le Conseil fédéral fera remédier aux défauts relevés dans le rapport.
 5 Les organes d’exécution mettent chaque année à la disposition du Conseil fédéral
-les données statistiques nécessaires.217
+les données statistiques nécessaires.260
 
-214
+256
+257
+258
+259
+260
 
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2749; FF 2000 219).
-215 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+46
+
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2749; FF 2000 219).
-216 Nouvelle teneur selon le ch. II 1 de la LF du 9 oct. 1986 (2e révision de l’AI), en vigueur
-depuis le 1er juillet 1987 (RO 1987 447 455; FF 1985 I 21).
-217 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
+Introduit par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
 le 1er janv. 1979 (RO 1978 391 418; FF 1976 III I).
-
-45
 
 831.10
 
-Art. 73
+LAVS
 
-Assurance-vieillesse et survivants
+Art. 73
 
 Commission fédérale de l’assurance-vieillesse,
 survivants et invalidité
 
 1 Le Conseil fédéral nommera la Commission fédérale de l’assurance-vieillesse, sur-
 
-vivants et invalidité218 dans laquelle seront représentés, dans une proportion équitable, les assurés, les associations économiques suisses, les institutions d’assurance
-...219, la Confédération et les cantons. La commission pourra instituer des souscommissions pour traiter les affaires particulières.
+vivants et invalidité261 dans laquelle seront représentés, dans une proportion équitable, les assurés, les associations économiques suisses, les institutions d’assurance
+...262, la Confédération et les cantons. La commission pourra instituer des souscommissions pour traiter les affaires particulières.
 2 Outre les tâches prévues expressément dans la présente loi, la commission est char-
 
 gée de donner son préavis au Conseil fédéral sur l’exécution et le développement
 ultérieur de l’assurance-vieillesse et survivants. Le Conseil fédéral peut lui déléguer
 d’autres tâches. La commission a le droit de présenter, de sa propre initiative, des
-propositions au Conseil fédéral.220
+propositions au Conseil fédéral.263
 
 Chapitre V. Les institutions d’assurance
-Art. 74 à 83221
+Art. 74 à 83264
 
 Chapitre VI. Le contentieux
-Art. 84
+Art. 84265
 
 Principe
 
-1 Les intéressés peuvent, dans les trente jours dès la notification, interjeter recours
+En dérogation à l’art. 58, al. 1, LPGA266 les décisions et les décisions sur opposition
+prises par les caisses cantonales de compensation peuvent faire l’objet d’un recours
+devant le tribunal des assurances du canton où la caisse de compensation a son
+siège.
+Art. 85267
 
-contre les décisions des caisses de compensation prises en vertu de la présente loi.
-Le même droit appartient aux parents en ligne ascendante et descendante ainsi
-qu’aux frères et sœurs de celui qui prétend avoir droit à la rente.
-2 Les autorités cantonales de recours tranchent en matière de contentieux au sens de
-
-l’al. 1. L’autorité fédérale de recours tranche en matière de recours formés par des
-personnes à l’étranger. Le Conseil fédéral peut régler la compétence différemment.222
-Art. 85
-
-Autorité cantonale de recours
-
-1 Les cantons désignent une autorité cantonale de recours, indépendante de l’admi-
-
-nistration. Ils peuvent charger de cette tâche une autorité judiciaire existante. Les
-
-218
+261
+262
+263
+264
+265
+266
+267
 
 Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Mot supprimé par le ch. 5 de l’annexe à la LF du 25 juin 1982 sur la prévoyance
 professionnelle vieillesse, survivants et invalidité (RS 831.40).
-220 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969
 (RO 1969 120; FF 1968 I 627).
-221 Abrogés par le ch. 5 de l’annexe à la LF du 25 juin 1982 sur la prévoyance
+Abrogés par le ch. 5 de l’annexe à la LF du 25 juin 1982 sur la prévoyance
 professionnelle vieillesse, survivants et invalidité (RS 831.40).
-222 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-219
-
-46
-
-831.10
-
-LAVS
-
-personnes ayant une fonction dans l’exécution ou la surveillance de l’assurance ne
-peuvent être membres de l’autorité de recours ou de son secrétariat.223
-2 Les cantons règlent la procédure. Celle-ci doit satisfaire aux exigences ci-après:
-
-a.
-
-Elle doit être simple, rapide et, en principe, gratuite pour les parties; des
-émoluments de justice et les frais de procédure peuvent toutefois être mis à
-la charge du recourant en cas de recours téméraire ou interjeté à la légère.
-
-b.
-
-L’acte de recours doit contenir un exposé succinct des faits et des motifs
-invoqués, ainsi que les conclusions. Si l’acte de recours n’est pas conforme à
-ces règles, le juge impartit à son auteur un délai pour combler les lacunes, en
-l’avertissant qu’en cas d’inobservation le recours sera écarté.
-
-c.
-
-Le juge établit d’office les faits déterminants pour la solution du litige; il
-administre les preuves nécessaires et les apprécie librement.
-
-d.
-
-Le juge n’est pas lié par les conclusions des parties. Il peut réformer au
-détriment du recourant la décision attaquée ou accorder plus que le recourant n’avait demandé; il doit cependant donner aux parties l’occasion de se
-prononcer.
-
-e.
-
-Si les circonstances le justifient, le juge ordonne des débats. Les délibérations ont lieu en l’absence des parties.
-
-f.
-
-Le droit de se faire assister par un conseil est garanti. Lorsque les circonstances le justifient, une avance des frais ou l’assistance judiciaire gratuite
-sera accordée au recourant. En outre, le recourant qui obtient gain de cause a
-droit au remboursement de ses frais et dépens, ainsi que de ceux de son
-mandataire, dans la mesure fixée par le juge.
-
-g.
-
-Le jugement contiendra les motifs retenus et l’indication des voies de droit.
-Il sera communiqué par écrit aux parties dans les trente jours suivant le prononcé.
-
-h.
-
-La révision des jugements doit être garantie si des faits ou moyens de preuve
-nouveaux sont découverts après coup ou si un crime ou un délit a influencé
-le jugement.224
-
-3 ...225
-
-Art. 85bis226
-
-Autorité fédérale de recours
-
-1 Le Conseil fédéral institue l’autorité fédérale de recours. Celle-ci est indépendante
-
-de l’administration.
-
-223
-
-Dernière phrase introduite par l’art. 82 de la LF du 19 juin 1959 sur l’assurance
-invalidité, en vigueur depuis le 1er janv. 1960 (RS 831.20).
-224 Nouvelle teneur selon l’art. 82 de la LF du 19 juin 1959 sur l’assurance-invalidité,
-en vigueur depuis le 1er janv. 1960 (RS 831.20).
-225 Abrogé par le ch. II 409 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-226 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 
 47
 
 831.10
 
+Art. 85bis268
+
 Assurance-vieillesse et survivants
 
-2 Il règle son organisation et nomme les membres. Ceux-ci ne doivent pas faire partie de l’administration.
+Autorité fédérale de recours
+
+1 En dérogation à l’art. 58, al. 2, LPGA269, la commission de recours AVS/AI con-
+
+naît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral
+peut régler cette compétence différemment.270
+2 ...271
 3 Si un examen préalable, antérieur ou postérieur à l’échange des écritures, révèle
 que le recours est irrecevable ou manifestement mal fondé, un membre exerçant ses
 fonctions à plein temps peut, par procédure sommaire, refuser d’entrer en matière ou
 rejeter le recours. Au surplus, la loi fédérale du 20 décembre 1968 sur la procédure
-administrative227 est applicable.
+administrative272 est applicable.
 
-Art. 86228
+Art. 86273
 
-Autorité fédérale de recours
+Tribunal fédéral des assurances
 
-Un recours de droit administratif conforme à la loi fédérale d’organisation judiciaire
-du 16 décembre 1943229 peut être formé auprès du Tribunal fédéral des assurances
-contre toute décision des autorités cantonales de recours.
+Un recours de droit administratif, conformément à la loi fédérale du 16 décembre
+1943 d’organisation judiciaire274, peut être formé auprès du Tribunal fédéral des
+assurances contre toute décision de la commission fédérale de recours.
 
 Chapitre VII.
 Dispositions pénales relatives à la première partie
@@ -3231,36 +3189,40 @@ celui qui, en sa qualité d’employeur, aura déduit des cotisations du salaire
 employé ou ouvrier et les aura détournées de leur destination,
 celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe ou que fonctionnaire
 ou employé au détriment de tiers ou pour son propre profit,
-celui qui, en sa qualité de réviseur ou d’aide-réviseur aura gravement enfreint les
-obligations qui lui incombent lors d’une révision ou d’un contrôle, ou en rédigeant
-ou présentant le rapport de révision ou de contrôle,
-sera puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus
-élevée par le code pénal suisse230, de l’emprisonnement pour six mois au plus ou
-d’une amende de 30 000 francs231 au plus. Les deux peines peuvent être cumulées.232
-227
-228
-229
-230
-231
-232
+
+268
+269
+270
+271
+272
+273
+274
 
 48
 
+Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
+le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
-1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 173.110
-RS 311.0
-Nouveau montant selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 30 juin 1972, en vigueur
-depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
 
 831.10
 
 LAVS
 
-Art. 88233
+celui qui, en sa qualité de réviseur ou d’aide-réviseur aura gravement enfreint les
+obligations qui lui incombent lors d’une révision ou d’un contrôle, ou en rédigeant
+ou présentant le rapport de révision ou de contrôle,
+sera puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus
+élevée par le code pénal suisse275, de l’emprisonnement pour six mois au plus ou
+d’une amende de 30 000 francs276 au plus. Les deux peines peuvent être cumulées.277
+Art. 88278
 
 Contraventions
 
@@ -3282,27 +3244,15 @@ agir en son nom. En règle générale, la personne morale, la société de perso
 titulaire de la maison à raison commerciale individuelle sont toutefois tenus solidairement du paiement de l’amende et des frais.
 2 Les dispositions de l’al. 1 sont applicables aux infractions commises dans la gestion de l’entreprise d’une collectivité ou d’un établissement de droit public.
 
-Art. 90
+275
+276
 
-Poursuite et jugement
-
-1 La poursuite et le jugement des infractions incombent aux cantons.
-2 Tous les jugements, ainsi que les ordonnances de non-lieu, doivent être communi-
-
-qués immédiatement et gratuitement, en expédition intégrale:
-a.
-
-Au Ministère public de la Confédération;
-
-b.
-
-A la caisse de compensation qui a dénoncé l’infraction.234
-
-233
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-234 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+RS 311.0
+Nouveau montant selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS),
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+277 Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 30 juin 1972, en vigueur
+depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+278 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 
 49
@@ -3311,7 +3261,20 @@ depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 
 Assurance-vieillesse et survivants
 
-Art. 91235
+Art. 90279
+
+Notification des jugements et des ordonnances de non-lieu
+
+Les jugements et les ordonnances de non-lieu doivent être communiqués immédiatement et en expédition intégrale:
+a.
+
+au Ministère public de la Confédération;
+
+b.
+
+à la caisse de compensation qui a dénoncé l’infraction.
+
+Art. 91280
 
 Amendes d’ordre
 
@@ -3320,13 +3283,13 @@ Amendes d’ordre
 trôle sans que cette infraction soit punissable conformément aux art. 87 et 88, sera,
 après avertissement, puni par la caisse de compensation d’une amende d’ordre de
 1000 francs au plus. En cas de récidive dans les deux ans, une amende allant jusqu’à
-5000 francs pourra être prononcée.236
+5000 francs pourra être prononcée.281
 2 Le prononcé d’amende doit être motivé. Il peut faire l’objet d’un recours.
 
 Chapitre VIII.
 Dispositions diverses relatives à la première partie
-Art. 92237
-Art. 92a238
+Art. 92282
+Art. 92a283
 
 Numéro d’assuré
 
@@ -3335,39 +3298,19 @@ d’assuré. Le Conseil fédéral édicte les prescriptions de détail relatives
 et à l’utilisation du numéro d’assuré. Les administrations et autres institutions qui
 utilisent le numéro d’assuré à leurs propres fins doivent utiliser le numéro d’assuré
 sans le modifier.
-Art. 93239
+Art. 93 et 94284
 
-Entraide administrative
-
-Les autorités administratives et judiciaires de la Confédération, des cantons, des
-districts, des circonscriptions et des communes, ainsi que les organes des autres
-assurances sociales, fournissent gratuitement aux organes chargés d’appliquer la présente loi, dans des cas d’espèce et sur demande écrite et motivée, les données qui
-leur sont nécessaires pour:
-
-235
-236
-237
-238
-239
+279
+280
+281
+282
+283
+284
 
 50
 
-a.
-
-fixer ou modifier des prestations ou en exiger la restitution;
-
-b.
-
-prévenir des versements indus;
-
-c.
-
-fixer et percevoir les cotisations;
-
-d.
-
-faire valoir une prétention récursoire contre le tiers responsable.
-
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
@@ -3375,28 +3318,14 @@ depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Abrogé par le ch. I de la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
 1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2749; FF 2000 219).
+Abrogés par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 
 831.10
 
 LAVS
 
-Art. 94
-
-Exonération de l’impôt
-
-1 Les caisses de compensation sont exonérées des impôts directs sur le revenu et la
-
-fortune ainsi que des impôts sur les successions et donations.
-2 Les documents utilisés lors de l’application de l’assurance-vieillesse et survivants
-
-dans les relations avec les assurés ou entre les personnes et les organes désignés à
-l’art. 49 sont exonérés des droits cantonaux de timbre et d’enregistrement. La perception des cotisations dues en vertu de la présente loi n’est pas soumise au droit
-fédéral de timbre sur les quittances de primes d’assurances.
-3 ...240
-
-Art. 95241
+Art. 95285
 
 Prise en charge des frais et taxes postales
 
@@ -3416,13 +3345,13 @@ c.
 Les frais de la caisse de compensation désignée à l’art. 62, al. 2, en tant
 qu’ils résultent de l’application de l’assurance-vieillesse et survivants. Les
 frais résultant de la mise en œuvre de l’assurance facultative ne sont remboursés que jusqu’à concurrence du montant qui n’est pas couvert par les
-contributions aux frais d’administration.242 243
+contributions aux frais d’administration.286 287
 
 1bis Le Fonds de compensation rembourse à la Confédération les frais qui découle-
 
 raient pour elle de l’application de l’assurance-vieillesse et survivants et d’une information générale des assurés concernant les cotisations et les prestations. Après avoir
 entendu le conseil d’administration du Fonds de compensation, le Conseil fédéral
-fixe le montant qui peut être utilisé pour l’information de l’assuré.244
+fixe le montant qui peut être utilisé pour l’information de l’assuré.288
 2 Le Fonds de compensation de l’assurance-vieillesse et survivants prend à sa charge
 
 les taxes postales résultant de l’application de l’assurance-vieillesse et survivants.
@@ -3430,19 +3359,22 @@ Ces taxes seront remboursées à forfait à la poste. Le Conseil fédéral édic
 prescriptions délimitant l’affranchissement à forfait.
 3 Les frais de la centrale de compensation et les dépenses pour l’affranchissement à
 
-forfait, qui résultent de l’application de la loi fédérale du 20 juin 1952245 sur les
+forfait, qui résultent de l’application de la loi fédérale du 20 juin 1952289 sur les
+allocations familiales dans l’agriculture sont couverts selon les principes posés aux
+art. 18, al. 4, et 19 de ladite loi.290
+Art. 95a291
+Art. 96292
 
-240
+285
+286
+287
+288
+289
+290
+291
 
-241
-242
-243
-244
-245
+292
 
-Abrogé par le ch. 19 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
-(RS 173.51).
 Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le
 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
 Phrase introduite par le ch. I de la LF du 23 juin 2000, en vigueur depuis le
@@ -3452,6 +3384,13 @@ depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
 1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
 RS 836.1
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS) (RO 1996 2466;
+FF 1990 II 1). Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie
+générale du droit des assurances sociales (RS 830.1).
+Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
 
 51
 
@@ -3459,83 +3398,18 @@ RS 836.1
 
 Assurance-vieillesse et survivants
 
-allocations familiales dans l’agriculture sont couverts selon les principes posés aux
-art. 18, al. 4, et 19 de ladite loi.246
-Art. 95a247
+Art. 97293
 
-Définition du domicile
+Retrait de l’effet suspensif
 
-Le domicile au sens du code civil248 est déterminant.
-Art. 96249
-
-Délais
-
-Les art. 20 à 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative250 sont applicables.
-Art. 97251
-
-Force de chose jugée et exécution
-
-Les décisions des caisses de compensation passent en force de chose jugée lorsqu’elles n’ont pas fait l’objet d’un recours en temps utile.
-2 La caisse de compensation peut, dans sa décision, prévoir qu’un recours éventuel
-
+La caisse de compensation peut, dans sa décision, prévoir qu’un recours éventuel
 n’aura pas d’effet suspensif, même si la décision porte sur une prestation pécuniaire;
-au surplus, l’art. 55, al. 2 à 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative252 est applicable.
-3 Les jugements des autorités de recours passent en force de chose jugée s’ils n’ont
-pas fait l’objet d’un recours de droit administratif en temps utile.
-4 Sont assimilés aux jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-
-11 avril 1889 sur la poursuite pour dettes et la faillite253:
-
-246
-247
-248
-249
-250
-251
-252
-253
-254
-
-52
-
-a.
-
-Les décisions passées en force des caisses de compensation qui ont pour
-objet une prestation pécuniaire en faveur de l’assurance;
-
-b.
-
-Les décisions des caisses de compensation qui ont fait l’objet d’un recours
-auquel l’effet suspensif a été retiré;
-
-c.
-
-Les décisions des autorités de recours qui ont acquis force de chose jugée.254
-
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur depuis le
-1er janvier 1997 (RO 1996 2466 2490; FF 1990 II 1).
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
-1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-RS 172.021
-RS 281.1
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-831.10
-
-LAVS
-
-Art. 98255
-Art. 99256
-Art. 100257
-Art. 101258
-Art. 101bis 259 Subventions pour l’aide à la vieillesse
+au surplus, l’art. 55, al. 2 à 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative294 est applicable.
+Art. 98295
+Art. 99296
+Art. 100297
+Art. 101298
+Art. 101bis 299 Subventions pour l’aide à la vieillesse
 1 A titre de participation aux frais de personnel et d’organisation, l’assurance peut
 
 allouer des subventions aux institutions privées reconnues d’utilité publique pour
@@ -3565,15 +3439,19 @@ elles peuvent être allouées.
 vieillesse qui examine les demandes de subvention et les transmet avec son avis à
 l’autorité fédérale compétente. Les institutions qui demandent des subventions pour
 une activité s’étendant à toute la Suisse ou au-delà des frontières d’un canton adressent leurs requêtes à l’autorité fédérale compétente.
-4 L’assurance n’accordera pas de subventions dans la mesure où des subventions au
-sens de l’al. 1 sont accordées en vertu d’autres lois fédérales.
+293
+294
+295
+296
+297
+298
+299
 
-255
-256
-257
-258
-259
+52
 
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 172.021
 Abrogé par l’art. 18 de la LF du 19 mars 1965 sur les prestations complémentaires de
 l’assurance-vieillesse, survivants et invalidité (RS 831.30).
 Abrogé par le ch. 13 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
@@ -3583,17 +3461,30 @@ Abrogé par le ch. I 1 de la LF du 5 oct. 1984 (RO 1985 2002; FF 1981 III 705).
 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
 le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
 
-53
-
 831.10
 
-Assurance-vieillesse et survivants
+LAVS
+
+4 L’assurance n’accordera pas de subventions dans la mesure où des subventions au
+sens de l’al. 1 sont accordées en vertu d’autres lois fédérales.
+
+Art. 101ter300 Contentieux
+1 Les décisions prises par l’office fédéral compétent en vertu de l’art. 101bis peuvent
+
+faire l’objet d’un recours, dans les 30 jours qui suivent leur notification, auprès de la
+Commission fédérale de recours en matière de prestations collectives de l’assurancevieillesse et invalidité (commission fédérale de recours).
+2 Le Conseil fédéral institue la commission fédérale de recours. Il règle son organi-
+
+sation ainsi que la procédure.
+3 Les décisions de la commission fédérale de recours peuvent faire l’objet d’un
+
+recours de droit administratif auprès du Tribunal fédéral des assurances.
 
 Deuxième partie: La couverture financière
-Chapitre premier: Les ressources
-Art. 102260
+Chapitre 1: Les ressources
+Art. 102301
 
-Principe261
+Principe302
 
 1 Les prestations prévues par la première partie de la présente loi sont couvertes par:
 
@@ -3601,15 +3492,42 @@ a.
 
 Les cotisations des assurés et des employeurs;
 
-b.262 La contribution de la Confédération;
+b.303 La contribution de la Confédération;
 c.
 
 Les intérêts du fonds de compensation;
 
-d.263 Les recettes provenant des actions récursoires contre le tiers responsable.
-2 L’allocation pour impotent est financée exclusivement par les pouvoirs publics.264
+d.304 Les recettes provenant des actions récursoires contre le tiers responsable.
+2 L’allocation pour impotent est financée exclusivement par les pouvoirs publics.305
 
-Art. 103265
+300
+301
+302
+303
+304
+305
+
+Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3475 3478; FF 2002 763).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
+Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le
+1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1986 (RO 1985 2002 2005; FF 1981 III 705).
+Introduite par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
+(RO 1985 2002 2005; FF 1981 III 705).
+Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
+Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+
+53
+
+831.10
+
+Assurance-vieillesse et survivants
+
+Art. 103306
 
 Contribution des pouvoirs publics
 
@@ -3627,23 +3545,9 @@ taxe sur les maisons de jeux;
 b.
 
 les cantons couvrent 3,64 % des dépenses globales de l’assurance; la contribution à l’allocation pour impotent conformément à l’al. 1bis, let. b, en est
-déduite.266
+déduite.307
 
 1bis L’allocation pour impotent est financée:
-
-260
-261
-262
-263
-264
-
-265
-
-266
-
-267
-
-54
 
 a.
 
@@ -3651,40 +3555,15 @@ par la Confédération à raison de 96,36 %;
 
 b.
 
-par les cantons à raison de 3,64 %.267
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
-Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le
-1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1986 (RO 1985 2002 2005; FF 1981 III 705).
-Introduite par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
-(RO 1985 2002 2005; FF 1981 III 705).
-Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon le ch. I 9 de la LF du 19 mars 1999 sur le programme de
-stabilisation 1998, en vigueur depuis le 1er janv. 1999, à l’exception de l’al. 3 qui entre
-en vigueur le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
-Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Introduit par le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération
-suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
-en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-
-831.10
-
-LAVS
+par les cantons à raison de 3,64 %.308
 
 2 Le Conseil fédéral règle le mode de calcul de la contribution des cantons confor-
 
-mément aux al. 1 et 1bis de la même façon que pour l’assurance-invalidité.268
+mément aux al. 1 et 1bis de la même façon que pour l’assurance-invalidité.309
 3 Pour le financement de la retraite anticipée, la Confédération verse en outre, pour
 
 les années 2003 à 2013, une contribution spéciale de 170 millions de francs par an.
-Art. 104269
+Art. 104310
 
 Couverture de la Contribution fédérale
 
@@ -3694,7 +3573,40 @@ l’imposition du tabac et des boissons distillées. Elle la prélève sur la r�
 à l’art. 111.
 2 Le montant résiduel est couvert au moyen des ressources générales.
 
-Art. 105 et 106270
+Art. 105 et 106311
+
+306
+
+307
+
+308
+
+309
+
+310
+311
+
+54
+
+Nouvelle teneur selon le ch. I 9 de la LF du 19 mars 1999 sur le programme de
+stabilisation 1998, en vigueur depuis le 1er janv. 1999, à l’exception de l’al. 3 qui entre
+en vigueur le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
+Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Introduit par le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération
+suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
+en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1986 (RO 1985 2002 2005; FF 1981 III 705).
+Abrogés par le ch. I 1 de la LF du 5 oct. 1984 (RO 1985 2002; FF 1981 III 705).
+
+831.10
+
+LAVS
 
 Chapitre II.
 Le Fonds de compensation de l’assurance-vieillesse et survivants
@@ -3702,16 +3614,17 @@ Art. 107
 
 Formation
 
-1 Il
+1 Il est créé, sous la dénomination de Fonds de compensation de l’AVS, un fonds
 
-est créé, sous la dénomination de Fonds de compensation de l’assurancevieillesse et survivants, un fonds indépendant, au crédit duquel sont portées toutes
-les ressources prévues par l’article 102 et qui est débité de toutes les prestations
-effectuées conformément à la première partie, chap. III, ainsi que des subsides prévus à l’art. 69, al. 2.
+indépendant, au crédit duquel sont portées toutes les ressources prévues à l’art. 102
+et dont sont débités toutes les prestations effectuées conformément à la première
+partie, chapitre III, les dépenses nécessaires à l’exercice de l’action récursoire, au
+sens des art. 72 à 75 LPGA312, et les subsides prévus à l’art. 69, al. 2, de la présente
+loi.313
 2 La Confédération et les cantons versent chaque mois leurs contributions au Fonds
-
-de compensation.271
+de compensation.314
 3 Le Fonds de compensation ne doit pas, en règle générale, tomber au-dessous du
-montant des dépenses annuelles.272
+montant des dépenses annuelles.315
 
 Art. 108
 
@@ -3719,36 +3632,9 @@ Tenue des comptes et placements
 
 1 L’actif du Fonds de compensation doit être placé de manière à présenter toute
 
-sécurité et à rapporter un rendement conforme aux conditions du marché. Des
-liquidités suffisantes pour pouvoir verser aux caisses de compensation les soldes de
-
-268
-
-269
-270
-271
-272
-
-Nouvelle teneur selon le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1986 (RO 1985 2002 2005; FF 1981 III 705).
-Abrogés par le ch. I 1 de la LF du 5 oct. 1984 (RO 1985 2002; FF 1981 III 705).
-Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
-depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
-teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973
-(RO 1972 2537; FF 1971 II 1057).
-
-55
-
-831.10
-
-Assurance-vieillesse et survivants
-
+sécurité et à rapporter un rendement conforme aux conditions du marché. Des liquidités suffisantes pour pouvoir verser aux caisses de compensation les soldes de
 comptes en leur faveur et leur accorder des avances doivent être conservées en tout
-temps.273
+temps.316
 2 Les comptes annuels, le bilan et l’état de fortune détaillé seront publiés.
 
 Art. 109
@@ -3757,95 +3643,124 @@ Administration
 
 1 Le Conseil fédéral nommera, sur proposition de la Commission fédérale de l’assu-
 
-rance vieillesse, survivants et invalidité274, un conseil d’administration de 15 membres. Les assurés, les associations économiques suisses, les institutions d’assurance...275, la Confédération et les cantons seront équitablement représentés. Le conseil d’administration décide des placements du Fonds de compensation; il surveille
-l’exécution de ses décisions et rend les comptes. Il peut nommer des sous-commissions pour exécuter ou surveiller des opérations particulières, ou certains genres
-d’opérations.
-2 Le Conseil fédéral édictera un règlement relatif à l’activité du conseil d’administration et de ses sous-commissions, à l’organisation du secrétariat et à l’exécution de
-ses décisions.
+rance vieillesse, survivants et invalidité317, un conseil d’administration de 15 membres. Les assurés, les associations économiques suisses, les institutions d’assurance...318, la Confédération et les cantons seront équitablement représentés. Le conseil d’administration décide des placements du Fonds de compensation; il surveille
+l’exécution de ses décisions et rend les comptes. Il peut nommer des sous-commis-
 
-Art. 110
+312
+313
+314
+315
 
-Exonération de l’impôt
+316
+317
+318
 
-1 Le Fonds de compensation de l’assurance vieillesse et survivants est exonéré des
-
-impôts directs sur le revenu et la fortune, ainsi que des impôts sur les successions et
-donations; est réservée la perception d’impôts sur la fortune pour ce qui est des
-immeubles n’ayant aucun rapport nécessaire et direct avec l’activité administrative
-du Fonds de compensation.
-2 L’art. 94, al. 3, est applicable.
-
-Chapitre III. La réserve de la Confédération276
-Art. 111277
-Les recettes provenant de l’imposition du tabac et des boissons distillées sont créditées au fur et à mesure à la réserve de la Confédération pour l’assurance vieillesse,
-survivants et invalidité. La réserve ne porte pas intérêt.
-
-273
-274
-275
-276
-277
-
-56
-
+RS 830.1
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision de l’AVS), en vigueur
+depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
+teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973
+(RO 1972 2537; FF 1971 II 1057).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er fév. 2001
 (RO 2001 292 293; FF 2000 3655).
 Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Mot supprimé par le ch. 5 de l’annexe à la LF du 25 juin 1982 sur la prévoyance
 professionnelle vieillesse, survivants et invalidité (RS 831.40).
+
+55
+
+831.10
+
+Assurance-vieillesse et survivants
+
+sions pour exécuter ou surveiller des opérations particulières, ou certains genres
+d’opérations.
+2 Le Conseil fédéral édictera un règlement relatif à l’activité du conseil d’administration et de ses sous-commissions, à l’organisation du secrétariat et à l’exécution de
+ses décisions.
+
+Art. 110319
+
+Exonération de l’impôt
+
+Le Fonds de compensation de l’AVS est exonéré de l’impôt conformément à
+l’art. 80 LPGA320; la perception d’impôts sur la fortune pour ce qui est des immeubles n’ayant aucun rapport nécessaire et direct avec l’activité administrative du
+Fonds de compensation est réservée.
+
+Chapitre III. La réserve de la Confédération321
+Art. 111322
+Les recettes provenant de l’imposition du tabac et des boissons distillées sont créditées au fur et à mesure à la réserve de la Confédération pour l’assurance vieillesse,
+survivants et invalidité. La réserve ne porte pas intérêt.
+Art. 112323
+
+Chapitre IV. ...
+Art. 113 à 153324
+
+319
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
+322 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+323 Abrogé par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
+324 Abrogés par l’art. 46 let. a de la LF du 21 mars 1969 sur l’imposition du tabac
+(RS 641.31).
+320
+321
+
+56
 
 831.10
 
 LAVS
 
-Art. 112278
-
-Chapitre IV. L’imposition du tabac
-Art. 113 à 153279
-
-Troisième partie:280 Relation avec le droit européen
-Art. 153a281
+Troisième partie:325 Relation avec le droit européen
+Art. 153a326
 Sont également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/71282 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
+no 1408/71327 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-
-278
-279
-280
-
-281
-
-282
-
-283
-284
-
-285
-
-286
-287
-
 a.
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes283, son annexe II et les Règlements nos 1408/71 et
-574/72284 dans leur version adaptée285;
+circulation des personnes328, son annexe II et les Règlements nos 1408/71 et
+574/72329 dans leur version adaptée330;
 
 b.
 
 l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
-européenne de libre-échange286, son annexe O, l’appendice 2 de l’annexe O
-et les Règlements nos 1408/71 et 574/72 dans leur version adaptée287.
+européenne de libre-échange331, son annexe O, l’appendice 2 de l’annexe O
+et les Règlements nos 1408/71 et 574/72 dans leur version adaptée332.
 
-Abrogé par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497).
-Abrogés par l’art. 46 let. a de la LF du 21 mars 1969 sur l’imposition du tabac
-(RS 641.31).
+Quatrième partie:333 Dispositions finales
+Art. 154
+
+Entrée en vigueur et exécution
+
+1 La présente loi entre en vigueur le 1er janvier 1948. Le Conseil fédéral est autorisé,
+
+dès la publication de la présente loi dans le Recueil officiel des lois de la Confédération, à mettre en vigueur, déjà avant le 1er janvier 1948, certaines dispositions particulières se rapportant à l’organisation334.
+325
+
+326
+
+327
+
+328
+329
+
+330
+
+331
+332
+333
+334
+
 Introduit par le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération
 suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
 en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
@@ -3858,7 +3773,7 @@ l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971) (codifié par l
 (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
 modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
 (JO no L 38 du 12 fév. 1999).
-RS 0.142.112.681; FF 1999 6319
+RS 0.142.112.681
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
 Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
 Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du
@@ -3870,6 +3785,9 @@ no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurance
 3003 Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
 RS 0.632.31; FF 2001 4792
 RS 0.831.106.1/.11
+Anciennement Troisième partie.
+Voir l’art. 1er de l’ACF du 28 juillet 1947 concernant les mesures à prendre en vue de
+l’introduction de l’assurance-vieillesse et survivants [RO 63 901].
 
 57
 
@@ -3877,18 +3795,10 @@ RS 0.831.106.1/.11
 
 Assurance-vieillesse et survivants
 
-Quatrième partie:288 Dispositions finales
-Art. 154
-
-Entrée en vigueur et exécution
-
-1 La présente loi entre en vigueur le 1er janvier 1948. Le Conseil fédéral est autorisé,
-
-dès la publication de la présente loi dans le Recueil officiel des lois de la Confédération, à mettre en vigueur, déjà avant le 1er janvier 1948, certaines dispositions particulières se rapportant à l’organisation289.
 2 Le Conseil fédéral est chargé de l’exécution de la présente loi et édictera les dis-
 
 positions nécessaires à cet effet.
-Art. 155290
+Art. 155335
 
 Subvention pour la construction
 
@@ -3905,7 +3815,7 @@ que leur montant.
 
 prévues à l’al. 1 ne sont pas accordées en vertu d’autres lois fédérales.
 
-Dispositions finales de la modification du 28 juin 1974291
+Dispositions finales de la modification du 28 juin 1974336
 IV. Augmentation des rentes en cours au 1er janvier 1975
 1 Les rentes ordinaires de l’assurance-vieillesse, survivants et invalidité en cours au
 
@@ -3916,15 +3826,20 @@ jusqu’ici à l’aide du facteur 1,25 pour les rentes qui sont nées avant le 
 2 Le montant des nouvelles rentes ne peut en aucun cas être inférieur à celui des
 anciennes rentes. Sont réservées les réductions pour cause de surassurance.
 
-288
-289
+V. Dispositions transitoires
+1. Subventions pour la construction pendant la période transitoire
+Des subventions au sens de l’art. 101337 de la loi fédérale sur l’assurance-vieillesse
+et survivants peuvent être allouées aussi pour les constructions et les installations
+qui ont été mises en chantier après le 1er janvier 1973. Les constructions mises en
+chantier jusqu’à cette date peuvent également être subventionnées pour les parties et
+installations réalisées postérieurement.
 
-Anciennement Troisième partie.
-Voir l’art. 1er de l’ACF du 28 juillet 1947 concernant les mesures à prendre en vue de
-l’introduction de l’assurance-vieillesse et survivants [RO 63 901].
-290 Introduit par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
+335
+
+Introduit par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
 (RO 1985 2002 2005; FF 1981 III 705).
-291 RO 1974 1589; FF 1974 I 29
+336 RO 1974 1589; FF 1974 I 29
+337 Cette disposition est abrogée.
 
 58
 
@@ -3932,17 +3847,9 @@ LAVS
 
 831.10
 
-V. Dispositions transitoires
-1. Subventions pour la construction pendant la période transitoire
-Des subventions au sens de l’art. 101292 de la loi fédérale sur l’assurance-vieillesse
-et survivants peuvent être allouées aussi pour les constructions et les installations
-qui ont été mises en chantier après le 1er janvier 1973. Les constructions mises en
-chantier jusqu’à cette date peuvent également être subventionnées pour les parties et
-installations réalisées postérieurement.
-
-Dispositions finales de la modification du 24 juin 1977293
+Dispositions finales de la modification du 24 juin 1977338
 (9e révision de l’AVS)
-a. Première adaptation des rentes opérée par le Conseil fédéral294
+a. Première adaptation des rentes opérée par le Conseil fédéral339
 1 La première adaptation des rentes a lieu au moment où l’indice suisse des prix à la
 
 consommation atteint 175,5 points. A ce moment, l’indice des rentes au sens de
@@ -3950,12 +3857,13 @@ l’art. 33 , al. 2, LAVS est fixé à 100 points, de même que ses éléments, 
 l’indice des prix et celui des salaires.
 2 Le montant minimum de la rente simple complète de vieillesse au sens de l’art. 34,
 
-al. 2,295 LAVS sera alors, à une date aussi rapprochée que possible, porté à
-550 francs. Jusqu’à cette date, le Conseil fédéral fixe chaque année le facteur de revalorisation selon l’art. 30, al. 4,296 LAVS sur la base d’un indice de 167,5 points.
+al. 2,340 LAVS sera alors, à une date aussi rapprochée que possible, porté à
+550 francs. Jusqu’à cette date, le Conseil fédéral fixe chaque année le facteur de
+revalorisation selon l’art. 30, al. 4,341 LAVS sur la base d’un indice de 167,5 points.
 3 A la même date au plus tôt, le Conseil fédéral peut aussi adapter en conséquence
 
-les limites de revenu fixées aux art. 42, al. 1,297 LAVS et 2, al. 1,298 de la loi fédérale du 19 mars 1965 sur les prestations complémentaires de l’assurance-vieillesse,
-survivants et invalidité299 ainsi que le barème dégressif des cotisations au sens des
+les limites de revenu fixées aux art. 42, al. 1,342 LAVS et 2, al. 1,343 de la loi fédérale du 19 mars 1965 sur les prestations complémentaires de l’assurance-vieillesse,
+survivants et invalidité344 ainsi que le barème dégressif des cotisations au sens des
 art. 6 et 8 LAVS.
 b. Adaptation des rentes en cours opérée pour la première fois
 par le Conseil fédéral
@@ -3966,17 +3874,27 @@ dans lesquels le droit à la rente a pris naissance antérieurement.
 2 Les rentes ordinaires en cours sont converties en rentes complètes et partielles cal-
 
 culées selon le nouveau droit. A cet effet, on revalorise par le facteur
+1,10
+le revenu annuel moyen déterminant qui a été retenu jusqu’ici.
+1, 05
+3 Le montant des nouvelles rentes ordinaires ne peut être inférieur à celui des
+anciennes rentes. La réduction en cas de surassurance, prévue à l’art. 41 LAVS est
+réservée.
+4 Le supplément majorant le revenu annuel moyen selon l’art. 36, al. 3,345 LAI346
 
-292
-293
-294
-295
-296
-297
-298
-299
+reste acquis aux bénéficiaires de rentes en cours de l’AVS, dont la rente a succédé à
+une rente de l’AI, même si le genre de rente et les bases de calcul changent.
 
-Cette disposition est abrogée.
+338
+339
+340
+341
+342
+343
+344
+345
+346
+
 RO 1978 391 ch. III 1; FF 1976 III 1
 Cette adaptation a eu lieu le 1er janv. 1980 [art. 2 de l’O du 17 sept. 1979 sur l’entrée en
 vigueur intégrale de la 9e révision de l’AVS – RO 1979 1365].
@@ -3985,6 +3903,8 @@ Cette disposition a actuellement une nouvelle teneur.
 Cette disposition a actuellement une nouvelle teneur.
 Cette disposition a actuellement une nouvelle teneur.
 RS 831.30
+Cette disposition a actuellement une nouvelle teneur.
+RS 831.20
 
 59
 
@@ -3992,16 +3912,6 @@ RS 831.30
 
 Assurance-vieillesse et survivants
 
-1,10
-le revenu annuel moyen déterminant qui a été retenu jusqu’ici.
-1, 05
-3 Le montant des nouvelles rentes ordinaires ne peut être inférieur à celui des
-anciennes rentes. La réduction en cas de surassurance, prévue à l’art. 41 LAVS est
-réservée.
-4 Le supplément majorant le revenu annuel moyen selon l’art. 36, al. 3,300 LAI301
-
-reste acquis aux bénéficiaires de rentes en cours de l’AVS, dont la rente a succédé à
-une rente de l’AI, même si le genre de rente et les bases de calcul changent.
 5 Les rentes ordinaires de survivants en cours pour lesquelles les données nécessai-
 
 res font défaut ne sont adaptées que sur demande selon l’art. 33bis, al. 2, LAVS aux
@@ -4009,9 +3919,9 @@ nouveaux taux prévus à l’art. 37, al. 2, LAI.
 c. Age de l’épouse donnant droit à la rente de vieillesse pour couple
 et a la rente complétant la rente simple de vieillesse du mari
 1 L’âge minimum que doit avoir l’épouse pour donner droit à la rente de vieillesse
-pour couple est porté au niveau prévu à l’art. 22, al. 1,302 LAVS de la manière suivante: pour la première année civile à compter de l’entrée en vigueur de ladite disposition, l’ancienne limite de 60 ans est élevée d’un an, et pour la deuxième année,
+pour couple est porté au niveau prévu à l’art. 22, al. 1,347 LAVS de la manière suivante: pour la première année civile à compter de l’entrée en vigueur de ladite disposition, l’ancienne limite de 60 ans est élevée d’un an, et pour la deuxième année,
 elle est de nouveau élevée d’un an.
-2 L’âge minimum que doit avoir l’épouse pour donner droit à la rente complémentaire est porté au niveau prévu à l’art. 22, al. 1,303 LAVS de la manière suivante:
+2 L’âge minimum que doit avoir l’épouse pour donner droit à la rente complémentaire est porté au niveau prévu à l’art. 22, al. 1,348 LAVS de la manière suivante:
 pour chaque année civile à compter de l’entrée en vigueur de la présente disposition,
 l’ancienne limite de 45 ans est élevée d’un an.
 
@@ -4019,19 +3929,35 @@ d. Droits acquis au montant des rentes extraordinaires complémentaires
 et à celui des rentes extraordinaires de vieillesse sans limites de revenu
 qui sont dévolues aux femmes mariées ou divorcées
 1 Le nouveau montant de la rente pour l’épouse, complétant la rente extraordinaire
-simple de vieillesse de son mari, tel qu’il ressort des art. 35, al. 1,304 et 43305 LAVS,
+simple de vieillesse de son mari, tel qu’il ressort des art. 35, al. 1,349 et 43350 LAVS,
 vaut également pour les rentes complémentaires en cours. Le nouveau montant de la
 rente ne peut toutefois être inférieur à l’ancien, à moins qu’une rente extraordinaire
 dépassant les limites de revenu ne doive être réduite.
 2 Même après l’entrée en vigueur de la neuvième révision de l’AVS, une rente simple extraordinaire de vieillesse sans limite de revenu, déjà en cours au profit d’une
 femme mariée ou divorcée, continue d’être allouée aux mêmes conditions qu’antérieurement.
 
-300 Cette disposition a actuellement une nouvelle teneur.
-301 RS 831.20
-302 Cette disposition est actuellement abrogée.
-303 Cette disposition a actuellement une nouvelle teneur.
-304 Cette disposition a actuellement une nouvelle teneur.
-305 Cette disposition a actuellement une nouvelle teneur.
+e.351 Exercice du recours contre le tiers responsable
+Les art. 72 à 75 LPGA352 s’appliquent aux cas dans lesquels l’événement donnant
+lieu à réparation s’est produit après l’entrée en vigueur de ces dispositions.
+f. Application du nouvel art. 30, al. 2 et 2bis LAVS
+L’art. 30, al. 2 et 2bis353 LAVS s’applique aux rentes prenant naissance après
+l’entrée en vigueur de la présente disposition. Les dispositions actuelles continuent à
+faire règle pour les rentes en cours à cette date, même en cas de changement du
+genre de rente.
+347
+348
+349
+350
+351
+
+Cette disposition est actuellement abrogée.
+Cette disposition a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+352 RS 830.1
+353 Cette disposition a actuellement une nouvelle teneur.
 
 60
 
@@ -4039,38 +3965,22 @@ femme mariée ou divorcée, continue d’être allouée aux mêmes conditions qu
 
 LAVS
 
-e. Exercice du recours contre le tiers responsable
-Les art. 48ter à 48sexies s’appliquent aux cas dans lesquels l’événement donnant lieu à
-réparation s’est produit après l’entrée en vigueur de ces dispositions.
-f. Application du nouvel art. 30, al. 2 et 2bis LAVS
-L’art. 30, al. 2 et 2bis306 LAVS s’applique aux rentes prenant naissance après
-l’entrée en vigueur de la présente disposition. Les dispositions actuelles continuent à
-faire règle pour les rentes en cours à cette date, même en cas de changement du
-genre de rente.
 g. Abrogation d’anciennes dispositions transitoires
-Les dispositions transitoires concernant l’assurance-vieillesse et survivants, contenues dans la loi fédérale du 30 juin 1972307 sur la 8e révision de l’AVS (section
+Les dispositions transitoires concernant l’assurance-vieillesse et survivants, contenues dans la loi fédérale du 30 juin 1972354 sur la 8e révision de l’AVS (section
 VIII/1), sont abrogées.
 
-Dispositions finales de la modification du 20 mars 1981308
+Dispositions finales de la modification du 20 mars 1981355
 1 Si le père décédé avait été condamné par jugement ou s’était engagé par transaction extrajudiciaire à contribuer aux frais d’entretien d’un enfant naturel au sens du
-code civil suisse309 dans sa teneur valable avant le 1er janvier 1978, pour l’octroi des
-rentes d’orphelins au sens des articles 25310 et 26311 LAVS, cet enfant sera réputé
+code civil suisse356 dans sa teneur valable avant le 1er janvier 1978, pour l’octroi des
+rentes d’orphelins au sens des articles 25357 et 26358 LAVS, cet enfant sera réputé
 enfant de l’assuré décédé.
 2 Dès l’entrée en vigueur des dispositions modifiées de la LAVS, les rentes d’orphelins et les rentes pour enfants en cours continueront d’être allouées d’après les prescriptions valables jusqu’à ce jour.
 
-Disposition transitoire de la modification du 7 octobre 1983312
+Disposition transitoire de la modification du 7 octobre 1983359
 Adhésion tardive à l’assurance facultative des épouses de ressortissants suisses
 à l’étranger obligatoirement assurés
 1 Peuvent adhérer rétroactivement à l’assurance facultative, dans un délai de deux
 ans dès l’entrée en vigueur de la présente disposition, quel que soit leur âge:
-
-306
-307
-308
-309
-310
-311
-312
 
 a.
 
@@ -4081,7 +3991,25 @@ b.
 
 Les femmes qui, antérieurement, ont rempli cette condition.
 
-Cette disposition a actuellement une nouvelle teneur.
+2 Si elle adhère, la femme est réputée assurée pour le temps durant lequel elle était
+
+mariée à l’étranger à un ressortissant suisse obligatoirement assure. L’obligation de
+payer des cotisations commence au plus tôt le 1er janvier de l’année au cours de
+laquelle la demande d’adhésion a été déposée.
+3 Le
+
+rapport d’assurance rétroactivement créé couvre également les événements
+assurés survenus avant l’entrée en vigueur de la présente disposition. Toutefois, les
+prestations et augmentations de prestations ne sont accordées que dès la date de
+cette entrée en vigueur.
+
+354
+355
+356
+357
+358
+359
+
 RO 1972 2537
 RS 832.20 annexe ch. 2
 RS 2 3; RO 1972 2873
@@ -4096,27 +4024,25 @@ Introduite par le ch. I de la LF du 7 oct. 1983, en vigueur depuis le 1er janv. 
 
 Assurance-vieillesse et survivants
 
-2 Si elle adhère, la femme est réputée assurée pour le temps durant lequel elle était
-mariée à l’étranger à un ressortissant suisse obligatoirement assure. L’obligation de
-payer des cotisations commence au plus tôt le 1er janvier de l’année au cours de
-laquelle la demande d’adhésion a été déposée.
-3 Le
-
-rapport d’assurance rétroactivement créé couvre également les événements
-assurés survenus avant l’entrée en vigueur de la présente disposition. Toutefois, les
-prestations et augmentations de prestations ne sont accordées que dès la date de
-cette entrée en vigueur.
 4 Le Conseil fédéral règle les détails, notamment les effets du changement d’état
 civil des intéressées, ainsi que la procédure des intéressées. Il peut étendre cette possibilité d’adhésion aux Suissesses qui sont ou étaient mariées avec un étranger ou
-apatride obligatoirement assuré.313
+apatride obligatoirement assuré.360
 
-Dispositions finales de la modification du 7 octobre 1994314
+Dispositions finales de la modification du 7 octobre 1994361
 (10e révision de l’AVS)
 a. Assujettissement
-1 et 2 ...
+1 Les personnes assurées jusqu’à présent conformément à l’art. 1er, al. 1, let. c, res-
 
+tent soumises à l’ancien droit. Elles peuvent toutefois solliciter l’application du
+nouveau droit. Lors d’un changement d’employeur, le nouveau droit est appliqué.
+2 Les personnes au sens de l’art. 1, al. 3, qui n’ont pas été assurées pendant une
+
+période inférieure à trois ans peuvent, en accord avec l’employeur, demander leur
+adhésion dans un délai d’une année à compter de l’entrée en vigueur de cette
+modification de loi.
 b. Prescriptions des cotisations
 1 L’art. 16, al. 1, deuxième phrase, ne s’applique qu’aux cotisations qui n’étaient pas
+
 prescrites à l’entrée en vigueur de la présente révision. Pour les cotisations fixées en
 raison d’une taxation consécutive à une procédure pour soustraction d’impôts passée
 en force avant l’entrée en vigueur de la présente modification, le délai prend fin, au
@@ -4134,12 +4060,9 @@ après le 31 décembre 1996 ou dont le mariage est dissous après cette date.
 avant le 1er janvier 1953 et à qui on n’a pas pu attribuer pendant 16 ans au moins
 des bonifications pour tâches éducatives ou pour tâches d’assistance sont calculées
 en tenant compte d’une bonification transitoire.
-3 La bonification transitoire correspond au montant de la moitié de la bonification
 
-pour tâches éducatives. Elle sera échelonnée comme suit:
-
-313
-314
+360
+361
 
 62
 
@@ -4150,6 +4073,9 @@ RO 1996 2466 ch. II 1; FF 1990 II 1
 
 LAVS
 
+3 La bonification transitoire correspond au montant de la moitié de la bonification
+
+pour tâches éducatives. Elle sera échelonnée comme suit:
 Année de naissance
 
 Bonification transitoire
@@ -4206,6 +4132,8 @@ de l’échelle des rentes correspondant à sa propre durée de cotisation.
 de vieillesse en cours de veuves, veufs ou de personnes divorcées qui ont été déterminées sur la base des revenus du mari et de l’épouse seront remplacées par des
 rentes de vieillesse du nouveau droit selon les principes suivants:
 
+362
+
 a.
 
 L’ancienne échelle des rentes est maintenue;
@@ -4221,12 +4149,7 @@ Une bonification transitoire est octroyée aux ayants droit en vertu de l’al. 
 d.
 
 Le supplément selon l’art. 35bis est ajouté aux rentes des veuves et des
-veufs.315
-
-8 L’art. 31 s’applique également aux rentes de vieillesse des veuves, veufs et des
-personnes divorcées déterminées selon l’ancien droit, si cela entraîne des rentes plus
-élevées. Il s’applique par analogie aux rentes recalculées sous l’ancien droit suite à
-315
+veufs.362
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 
@@ -4236,6 +4159,10 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS
 
 Assurance-vieillesse et survivants
 
+8 L’art. 31 s’applique également aux rentes de vieillesse des veuves, veufs et des
+
+personnes divorcées déterminées selon l’ancien droit, si cela entraîne des rentes plus
+élevées. Il s’applique par analogie aux rentes recalculées sous l’ancien droit suite à
 un divorce ou à un remariage. Les rentes ainsi augmentées ne sont versées que sur
 demande et au plus tôt à compter de l’entrée en vigueur des nouvelles dispositions.
 9 Une bonification transitoire selon l’al. 3 est octroyée, quatre ans après l’entrée en
@@ -4265,7 +4192,7 @@ le 1er janvier 2001 et le 31 décembre 2009 seront réduites de la moitié du ta
 réduction selon l’art. 40, al. 3.
 
 e. Suppression de la rente complémentaire pour l’épouse dans l’AVS
-1 L’âge minimum que doit avoir l’épouse pour pouvoir prétendre à la rente complémentaire prévue à l’art. 22bis, al. 1,316 jusqu’ici en vigueur, est fixé comme il suit:
+1 L’âge minimum que doit avoir l’épouse pour pouvoir prétendre à la rente complémentaire prévue à l’art. 22bis, al. 1,363 jusqu’ici en vigueur, est fixé comme il suit:
 pour chaque année civile écoulée à compter de l’entrée en vigueur du nouvel
 art. 22bis, al. 1, l’ancienne limite d’âge de 55 ans est relevée d’un an.
 2 La rente complémentaire en faveur de l’épouse octroyée à un assuré au bénéfice
@@ -4279,9 +4206,8 @@ de la rente de veuf
 si aucun droit à la prestation ne résulte du nouvel art. 24a.
 2 Dans la mesure où un droit à une prestation prend naissance en vertu des nouvelles
 dispositions, les art. 23 à 24a, ainsi que 33 sont applicables aux événements assurés
-qui ont pris naissance avant le 1er janvier 1997. Les prestations sont octroyées uniquement sur demande et au plus tôt au moment de l’entrée en vigueur.
 
-316
+363
 
 64
 
@@ -4291,8 +4217,9 @@ LAVS
 
 831.10
 
+qui ont pris naissance avant le 1er janvier 1997. Les prestations sont octroyées uniquement sur demande et au plus tôt au moment de l’entrée en vigueur.
 g. Maintien du droit en vigueur
-1 L’art. 2 de l’arrêté fédéral du 19 juin 1992317 concernant l’amélioration des pres-
+1 L’art. 2 de l’arrêté fédéral du 19 juin 1992364 concernant l’amélioration des pres-
 
 tations de l’AVS et de l’AI ainsi que leur financement s’applique encore après le
 31 décembre 1995 aux rentes dont le droit a pris naissance avant le 1er janvier 1997.
@@ -4313,34 +4240,29 @@ l’assuré. Le droit à la rente ordinaire prend naissance au plus tôt à l’
 vigueur. L’art. 18, al. 3, s’applique aux personnes dont les cotisations AVS n’ont
 pas encore été remboursées et dont le droit au remboursement n’est pas encore prescrit.
 
-Dispositions finales de la modification du 19 mars 1999318
+Dispositions finales de la modification du 19 mars 1999365
 1 L’arrêté fédéral du 4 octobre 1985 fixant la contribution de la Confédération et des
 
-cantons au financement de l’assurance-vieillesse et survivants319 est abrogé.
+cantons au financement de l’assurance-vieillesse et survivants366 est abrogé.
 2 Le Conseil fédéral proposera à l’Assemblée fédérale une modification de l’art. 103
 
 qui puisse entrer en vigueur au plus tard le 1er janvier 2005. Elle devra si possible
 être intégrée à la nouvelle péréquation financière entre la Confédération et les cantons; à défaut, elle devra durablement alléger le budget de la Confédération.
 
-Dispositions finales de la modification du 23 juin 2000320
+Dispositions finales de la modification du 23 juin 2000367
 1 S’ils résident dans un Etat membre de la Communauté européenne, les ressortis-
 
 sants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester pendant six années consécutives au maximum à compter de l’entrée en vigueur de la présente loi. Ceux d’entre eux qui ont
-50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester
-assurés jusqu’à l’âge légal de la retraite.321
-
-317
-318
-319
-320
-321
+364
+365
+366
+367
 
 [RO 1992 1982, 1995 510 3517 ch. I 5].
 RO 1999 2374 ch. I 9 2385 al. 2 ch. 2 let. d; FF 1999 3
 [RO 1985 2006, 1996 3441]
 RO 2000 2677; FF 1999 4601
-En vigueur depuis le 1er avril 2001.
 
 65
 
@@ -4348,20 +4270,22 @@ En vigueur depuis le 1er avril 2001.
 
 Assurance-vieillesse et survivants
 
+50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester
+assurés jusqu’à l’âge légal de la retraite.368
 2 S’ils résident dans un Etat non membre de la Communauté européenne, les ressortissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester jusqu’à ce qu’ils ne remplissent plus les
-conditions d’assurance.322
+conditions d’assurance.369
 3 Les allocations de secours qui sont actuellement versées aux ressortissants suisses
 
 vivant à l’étranger continueront de l’être, après l’entrée en vigueur de la présente loi,
 à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils
 rempliront les conditions en matière de revenus.
 
-Dispositions finales de la modification du 14 décembre 2001323
+Dispositions finales de la modification du 14 décembre 2001370
 1 Si elles résident en Islande, au Liechtenstein ou en Norvège, les personnes qui sont
 
 soumises à l’assurance facultative au moment de l’entrée en vigueur de la loi fédérale relative aux dispositions concernant la libre circulation des personnes de
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange324 peuvent rester assurées pendant six années consécutives
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange371 peuvent rester assurées pendant six années consécutives
 au maximum à compter de l’entrée en vigueur de la modification du 14 décembre
 2001. Celles d’entre elles qui ont 50 ans révolus au moment de l’entrée en vigueur
 de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
@@ -4372,12 +4296,14 @@ l’entrée en vigueur de la modification du 14 décembre 2001, à concurrence d
 montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les
 conditions en matière de revenus.
 
-322
-323
-324
+368
+369
+370
+371
 
 66
 
+En vigueur depuis le 1er avril 2001.
 En vigueur depuis le 1er avril 2001.
 RO 2002 685; FF 2001 4729
 RS 0.632.31; FF 2001 4792
@@ -4388,9 +4314,9 @@ LAVS
 
 Annexe
 
-Tarif du droit sur le tabac325
+Tarif du droit sur le tabac372
 
-325
+372
 
 Abrogé par l’art. 46 let. a de la LF du 21 mars 1969 sur l’imposition du tabac
 (RS 641.31).
