@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20041018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20041018-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -84,9 +84,9 @@ master.
 4 Tout titulaire du diplôme de l’EPFL (art. 15, al. 1) est autorisé à se présenter com-
 
 me titulaire du master de l’EPFL (annexe I).
-5 La liste des titres et désignations correspondantes selon les domaines d’études fi-
+5 La liste des titres et désignations correspondantes selon les domaines d’études
 
-gure dans l’annexe I de la présente ordonnance.
+figure dans l’annexe I de la présente ordonnance.
 6 Les titres de master décernés par l’EPFL communément avec d’autres institutions
 
 sont régis par les accords spécifiques.
@@ -109,7 +109,8 @@ d’application du contrôle des études visés à l’art. 6, al. 1, de ladite 
 
 3 Les plans d’études visés à l’art. 6, al. 2, de l’ordonnance sur le contrôle des études
 
-à l’EPFL sont conçus de façon à permettre l’acquisition de 60 crédits ECTS par année académique.
+à l’EPFL sont conçus de façon à permettre l’acquisition de 60 crédits ECTS par
+année académique.
 Art. 5
 
 Nombre de crédits ECTS requis
@@ -518,23 +519,22 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 1. Ordonnance du 8 mai 1995 concernant l’admission
 à l’Ecole polytechnique fédérale de Lausanne5
 Aux art. 9, al. 1, 3 et 4, 10, al. 2, 16, al. 2, et. 26, al. 1, l’expression «vice-président
-pour la formation» est remplacée par «vice-président pour les affaires académiques».
+pour la formation» est remplacée par «...».
 
 2. Ordonnance du 26 janvier 1998 sur le doctorat délivré
 par l’Ecole polytechnique fédérale de Lausanne6
-A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «diplôme ou master».
-A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «master EPF».
-A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «diplôme ou master
-EPF».
+A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «...».
+A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «...».
+A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «...».
 Aux art. 1, al. 2, 5, al. 2, 6, al. 2, 3 et 4, 8, al. 2, 10, al. 1 et 2, 12, al. 1, 13, al. 2, 14,
 15, al. 4, 16, al. 1, 17, et 18, al. 3, l’expression «vice-président pour la formation»
-est remplacée par «vice-président pour les affaires académiques».
+est remplacée par «...».
 
 3. Ordonnance du 13 décembre 1999 sur la postformation
 à l’Ecole polytechnique fédérale de Lausanne7
 A l’art. 4, al. 1 et 2, l’expression «vice-président pour la formation» est remplacée
-par «vice-président pour les affaires académiques».
-A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «diplôme ou master EPF».
+par «...».
+A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «...».
 
 5
 6
@@ -542,6 +542,9 @@ A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «diplôme ou ma
 
 8
 
-RS 414.110.422.3
-RS 414.133.2
-RS 414.134.2
+RS 414.110.422.3. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
+RS 414.133.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 414.134.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
