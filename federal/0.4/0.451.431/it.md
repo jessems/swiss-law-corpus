@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2003-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20030911/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20030911-it-pdf-a.pdf"
+version: "2003-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 27 gennaio 2004)
+(Stato 17 agosto 2004)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -706,8 +706,9 @@ e)
 
 i rapporti presentati in virtù dell’articolo 33, compresi i rapporti sull’applicazione della procedura di accordo preliminare dato con cognizione di causa.
 
-4. Le modalità di funzionamento del Centro di scambio d’informazioni sulla biosicurezza, compresi i suoi rapporti di attività, sono esaminate e decise dalla Conferenza delle Parti operante come riunione delle Parti al Protocollo nel corso della sua
-prima riunione, ed eventualmente sottoposte a ulteriori revisioni.
+4. Le modalità di funzionamento del Centro di scambio d’informazioni sulla biosicurezza, compresi i suoi rapporti di attività, sono esaminate e decise dalla
+Conferenza delle Parti operante come riunione delle Parti al Protocollo nel corso
+della sua prima riunione, ed eventualmente sottoposte a ulteriori revisioni.
 Art. 21
 
 Informazioni riservate
@@ -999,8 +1000,9 @@ Segretariato
 Segretariato del presente Protocollo.
 2. Il comma 1 dell’articolo 24 della Convenzione relativo alle funzioni del Segretariato si applica, mutatis mutandis, al presente Protocollo.
 3. Purché siano riconoscibili in modo distinto, i costi dei servizi del Segretariato
-afferenti al presente Protocollo vengono assunti dalle Parti al Protocollo. La Conferenza delle Parti operante come riunione delle parti al Protocollo decide, nel corso
-della sua prima riunione, le disposizioni finanziarie necessarie a tal fine.
+afferenti al presente Protocollo vengono assunti dalle Parti al Protocollo. La
+Conferenza delle Parti operante come riunione delle parti al Protocollo decide, nel
+corso della sua prima riunione, le disposizioni finanziarie necessarie a tal fine.
 Art. 32
 
 Rapporti con la Convenzione
@@ -1359,7 +1361,7 @@ ambiente ricevente: informazione sull’ubicazione e le caratteristiche geografi
 l’informazione pertinente sulla diversità biologica ed i centri di origine
 all’interno dell’ambiente stesso.
 
-Campo d’applicazione l’11 settembre 2003
+Campo di applicazione del protocollo il 24 maggio 2004
 Stati partecipanti
 
 Ratifica
@@ -1367,86 +1369,121 @@ Adesione (A)
 
 Entrata in vigore
 
+Antigua e Barbuda
+Armenia
 Austria
+Bahamas
+Bangladesh
 Barbados
+Belarus
+Belgio
+Belize
 Bhutan
-Bielorussia
 Bolivia
 Botswana
+Brasile
 Bulgaria
 Burkina Faso
+Cambogia
 Camerun
+Cipro
 Colombia
 Comunità europea
 (CE/UE/CEE)*
-Corea del Nord
+Corea (Nord)
 Croazia
 Cuba
 Danimarcaa
 Ecuador
+Egitto
+El Salvador
+Estonia
+Etiopia
 Figi
 Francia
+Germania
 Ghana
+Giappone
 Gibuti
-India
-Kenia
-Lesotho
-Liberia
-Lussemburgo
-Malaysia
-Maldive
-Mali
-Marshall, Isole
-Mauritius
-Messico
-Moldavia
-Mongolia
-Mozambico
-Nauru
-Nicaragua
 
+10 settembre
+30 aprile
 27 agosto
+15 gennaio
+5 febbraio
 6 settembre
 26 agosto
+15 aprile
+12 febbraio
 26 agosto
 22 aprile
 11 giugno
+24 novembre
 13 ottobre
 4 agosto
+17 settembre
 20 febbraio
+5 dicembre
 20 maggio
 
+2003
+2004 A
 2002
+2004
+2004
 2002 A
 2002 A
+2004
+2004 A
 2002 A
 2002
 2002
+2003 A
 2000
 2003
+2003 A
 2003
+2003 A
 2003
 
+9 dicembre
+29 luglio
+11 settembre
+14 aprile
+5 maggio
+11 settembre
+11 settembre
+14 luglio
+12 maggio
 11 settembre
 11 settembre
 11 settembre
-11 settembre
-11 settembre
-11 settembre
+22 febbraio
 11 settembre
 2 novembre
+16 dicembre
 11 settembre
+4 marzo
 11 settembre
 
 2003
+2004
+2003
+2004
+2004
+2003
+2003
+2004
+2004
+2003
+2003
+2003
+2004
 2003
 2003
 2003
 2003
-2003
-2003
-2003
-2003
+2004
 2003
 
 27 agosto
@@ -1455,26 +1492,16 @@ Nicaragua
 17 settembre
 27 agosto
 30 gennaio
+23 dicembre
+26 settembre
+24 marzo
+9 ottobre
 5 giugno
 7 aprile
+20 novembre
 30 maggio
+21 novembre
 8 aprile
-17 gennaio
-24 gennaio
-20 settembre
-15 febbraio
-28 agosto
-9 settembre
-3 settembre
-28 agosto
-27 gennaio
-11 aprile
-27 agosto
-4 marzo
-22 luglio
-21 ottobre
-12 novembre
-28 agosto
 
 2002
 2003
@@ -1482,26 +1509,16 @@ Nicaragua
 2002
 2002
 2003
+2003
+2003
+2004
+2003
 2001
 2003
-2003 A
-2002 A
-2003
-2002
-2001 A
-2002 A
-2002
-2003
-2002 A
-2002
-2003 A
-2002 A
-2002
 2003
 2003 A
-2002
-2001 A
-2002
+2003 A
+2002 A
 
 11 settembre
 27 ottobre
@@ -1509,25 +1526,15 @@ Nicaragua
 11 settembre
 11 settembre
 11 settembre
+22 marzo
+25 dicembre
+22 giugno
+7 gennaio
 11 settembre
 11 settembre
+18 febbraio
 11 settembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-2 dicembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-11 settembre
-20 ottobre
-11 settembre
-11 settembre
+19 febbraio
 11 settembre
 
 2003
@@ -1536,25 +1543,15 @@ Nicaragua
 2003
 2003
 2003
+2004
+2003
+2004
+2004
 2003
 2003
+2004
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2004
 2003
 25
 
@@ -1567,29 +1564,77 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Giordania
+Grenada
+India
+Iran
+Irlanda
+Isole Marshall
+Italia
+Kenya
+Kiribati
+Lesotho
+Lettonia
+Liberia
+Lituania
+Lussemburgo
+Madagascar
+Malaysia
+Maldive
+Mali
+Maurizio
+Messico
+Moldova
+Mongolia
+Mozambico
+Nauru
+Nicaragua
 Nigeria
-Nioué
+Niue
 Norvegia
 Oman
 Paesi Bassi
-Palaos
+Palau
 Panama
+Paraguay
+Perù
+Polonia
+Regno Unito
 Repubblica Ceca
 Romania
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
-Slovenia
-Spagna
-Svezia
-Svizzera
-Tanzania
-Trinidad e Tobago
-Tunisia
-Ucraina
-Uganda
-Venezuela
+Seicelle
+Senegal
+Siria*
+Slovacchia
 
+11 novembre
+5 febbraio
+17 gennaio
+20 novembre
+14 novembre
+27 gennaio
+24 marzo
+24 gennaio
+20 aprile
+20 settembre
+13 febbraio
+15 febbraio
+7 novembre
+28 agosto
+24 novembre
+9 settembre
+3 settembre
+28 agosto
+11 aprile
+27 agosto
+4 marzo
+22 luglio
+21 ottobre
+12 novembre
+28 agosto
 15 luglio
 8 luglio
 10 maggio
@@ -1597,53 +1642,95 @@ Venezuela
 8 gennaio
 13 giugno
 1° maggio
+10 marzo
+14 aprile
+10 dicembre
+19 novembre
 8 ottobre
 30 giugno
 23 maggio
 27 agosto
 30 maggio
-20 novembre
-16 gennaio
-8 agosto
-26 marzo
-24 aprile
-5 ottobre
-22 gennaio
-6 dicembre
-30 novembre
 13 maggio
-
-*
-
-a
+8 ottobre
+1° aprile
+24 novembre
 
 26
 
 Entrata in vigore
 
 2003
+2004
+2003
+2003
+2003
+2003 A
+2004
+2002
+2004
+2001 A
+2004 A
+2002 A
+2003
+2002
+2003
+2003
+2002 A
+2002
+2002 A
+2002
+2003
+2003 A
+2002
+2001 A
+2002
+2003
 2002 A
 2001
 2003 A
 2002
 2003
 2002
+2004
+2004
+2003
+2003
 2001
 2003
 2001 A
 2003 A
 2002
-2002
-2002
-2002
-2002
-2003 A
-2000 A
+2004
 2003
-2002 A
-2001
-2002
+2004 A
+2003
 
+9 febbraio
+5 maggio
+11 settembre
+18 febbraio
+12 febbraio
+11 settembre
+22 giugno
+11 settembre
+19 luglio
+11 settembre
+13 maggio
+11 settembre
+5 febbraio
+11 settembre
+22 febbraio
+2 dicembre
+11 settembre
+11 settembre
+11 settembre
+11 settembre
+11 settembre
+20 ottobre
+11 settembre
+11 settembre
+11 settembre
 13 ottobre
 11 settembre
 11 settembre
@@ -1651,47 +1738,183 @@ Entrata in vigore
 11 settembre
 11 settembre
 11 settembre
+8 giugno
+13 luglio
+9 marzo
+17 febbraio
 11 settembre
 28 settembre
 11 settembre
 25 novembre
 11 settembre
+11 agosto
+6 gennaio
+30 giugno
+22 febbraio
+
+2004
+2004
+2003
+2004
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2004
+2004
+2004
+2004
+2003
+2003
+2003
+2003
+2003
+2004
+2004
+2004
+2004
+
+0.451.431
+
+Biosicurezza nella diversità biologica – Prot.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Slovenia
+Spagna
+Sri Lanka
+Svezia
+Svizzera
+Tagikistan
+Tanzania
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
+Venezuela
+Vietnam
+Zambia
+
+20 novembre
+16 gennaio
+28 aprile
+8 agosto
+26 marzo
+12 febbraio
+24 aprile
+18 settembre
+5 ottobre
+22 gennaio
+24 ottobre
+6 dicembre
+30 novembre
+13 gennaio
+13 maggio
+21 gennaio
+27 aprile
+
+a
+
+*
+
+Entrata in vigore
+
+2002
+2002
+2004
+2002
+2002
+2004 A
+2003 A
+2003 A
+2000 A
+2003
+2003
+2002 A
+2001
+2004
+2002
+2004 A
+2004 A
+
 11 settembre
 11 settembre
+26 luglio
 11 settembre
 11 settembre
+12 maggio
+11 settembre
+17 dicembre
 11 settembre
 11 settembre
+24 gennaio
 11 settembre
 11 settembre
+12 aprile
 11 settembre
-11 settembre
+20 aprile
+25 luglio
 
 2003
 2003
+2004
+2003
+2003
+2004
 2003
 2003
 2003
 2003
+2004
 2003
 2003
+2004
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2004
+2004
 
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattatati
-internazionali, 3003 Berna.
 Il Protocollo non si applica alle Isole Feroe e alla Groenlandia.
+Riserve e dichiarazioni
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. I testi francese e inglese possono essere consultati sul sito internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna
+
+27
+
+0.451.431
+
+28
+
+Protezione della natura e del paesaggio
