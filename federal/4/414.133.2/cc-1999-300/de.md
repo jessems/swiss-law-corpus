@@ -4,8 +4,8 @@ sr: "414.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/300"
 title: "Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL)"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-300-20020701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-300-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Doktorat an der
 Eidgenössischen Technischen Hochschule Lausanne
-vom 26. Januar 1998 (Stand am 13. August 2002)
+vom 26. Januar 1998 (Stand am 12. Oktober 2004)
 
 Die Direktion der Eidgenössischen Technischen Hochschule Lausanne,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -28,10 +28,11 @@ Geltungsbereich
 1 Diese Verordnung regelt die Voraussetzungen, das Verfahren und die Zuständig-
 
 keiten für die Erteilung des Doktordiploms durch die Eidgenössische Technische
-Hochschule Lausanne (EPFL).
-2 Die Aufgaben des Vizepräsidenten bzw. der Vizepräsidentin für Lehre können mit
+Hochschule Lausanne (ETHL).
+2 Die
 
-Ausnahme der in Artikel 16 und 18 erwähnten Aufgaben dem Dekan oder der Dekanin der Doktoratstudien übertragen werden.2
+Aufgaben des Vizepräsidenten bzw. der Vizepräsidentin für akademische
+Angelegenheiten2 können mit Ausnahme der in Artikel 16 und 18 erwähnten Aufgaben dem Dekan oder der Dekanin der Doktoratstudien übertragen werden.3
 Art. 2
 
 Doktorate
@@ -40,7 +41,8 @@ Doktorate
 
 a.
 
-als Ausweis über die Befähigung zur wissenschaftlichen Forschung von hoher Qualität auf Grund einer selbstständigen Originalarbeit (ordentliches
+als Ausweis über die Befähigung zur wissenschaftlichen Forschung von
+hoher Qualität auf Grund einer selbstständigen Originalarbeit (ordentliches
 Doktorat);
 
 b.
@@ -49,36 +51,33 @@ als Auszeichnung bestimmter Persönlichkeiten (Ehrendoktorat).
 
 2 Die ETHL gibt ihre Doktorpromotionen öffentlich bekannt.
 
-Art. 33
-1
-
-Doktortitel
-
-Die ETHL verleiht den Titel Doktor bzw. Doktorin der Wissenschaften (Dr. sc.)4.
-
-2 Der Doktortitel wird ausschliesslich von der ETHL verliehen.
-
 AS 1999 1837
-SR 414.110
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-3
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 22. April 2002, in Kraft seit
-1. Juli 2002 (AS 2002 2540).
-4
-AS 2003 5511
 1
+SR 414.110
 2
+Ausdruck gemäss Anhang II Ziff. 2 der Ausbildungsverordnung ETHL vom
+14. Juni 2004, in Kraft seit 1. Jan. 2005 (SR 414.132.3). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+3
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
 
 1
 
 414.133.2
+Art. 34
+1
 
 Hochschule
 
+Doktortitel
+
+Die ETHL verleiht den Titel Doktor bzw. Doktorin der Wissenschaften (Dr. sc.)5.
+
+2 Der Doktortitel wird ausschliesslich von der ETHL verliehen.
 3 Ehrendoktoren und Ehrendoktorinnen erhalten den in Absatz 1 erwähnten Doktor-
 
-titel der ETHL mit dem Zusatz «ehrenhalber» (h.c., honoris causa).
+titel der ETHL mit dem Zusatz «ehrenhalber» (h. c., honoris causa).
 
 2. Abschnitt:
 Einschreibung als Doktorand oder Doktorandin und Zulassung zum
@@ -87,12 +86,13 @@ Art. 4
 
 Voraussetzungen für die Einschreibung
 
-1 Um die Einschreibung als Doktorand oder Doktorandin könne sich bewerben
+1 Um
 
+die Einschreibung als Doktorand oder Doktorandin könne sich bewerben
 Inhaber und Inhaberinnen :
 a.
 
-eines ETH-Diploms;
+eines Diploms oder Master ETH6;
 
 b.
 
@@ -100,7 +100,7 @@ eines Abschlussdiploms in Physik oder Naturwissenschaften einer Schweizer Hochsc
 
 c.
 
-eines Hochschuldiploms, das einem ETH-Diplom gleichwertig ist;
+eines Hochschuldiploms, das einem Master ETH7 gleichwertig ist;
 
 d.
 
@@ -116,51 +116,61 @@ Einschreibeverfahren
 
 1 Die Bewerber und Bewerberinnen reichen beim akademischen Dienst eine schrift-
 
-liche Anmeldung ein.5
+liche Anmeldung ein.8
 2 Der Leiter bzw. die Leiterin des entsprechenden Doktoratsprogramms oder, wenn
 
 der Bewerber oder die Bewerberin nicht an einem Doktoratsprogramm teilnimmt,
 der Vorsteher bzw. die Vorsteherin der betreffenden Sektion (im Folgenden: der/die
 Doktoratsverantwortliche) prüft die Unterlagen und beantragt dem Vizepräsidenten
-bzw. der Vizepräsidentin für Lehre die Annahme oder Ablehnung der Anmeldung
-mit oder ohne Prüfung. Für Bewerber und Bewerberinnen nach Artikel 4 Absatz 1
-Buchstabe d beantragt er oder sie die Absolvierung einer Zulassungsprüfung, bevor
-der Forschungsplan erstellt wird, oder die Dispensation von der Prüfung.6
-3 Nach der Annahme der Bewerbung
+bzw. der Vizepräsidentin für akademische Angelegenheiten die Annahme oder
+Ablehnung der Anmeldung mit oder ohne Prüfung. Für Bewerber und Bewerberinnen nach Artikel 4 Absatz 1 Buchstabe d beantragt er oder sie die Absolvierung
+4
+5
+6
+7
+8
 
-werden die Betreffenden Personen als Doktoranden oder Doktorandinnen eingeschrieben.
+2
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 22. April 2002, in Kraft seit
+1. Juli 2002 (AS 2002 2540).
+AS 2003 5511
+Ausdruck gemäss Anhang II Ziff. 2 der Ausbildungsverordnung ETHL vom
+14. Juni 2004, in Kraft seit 1. Jan. 2005 (SR 414.132.3).
+Ausdruck gemäss Anhang II Ziff. 2 der Ausbildungsverordnung ETHL vom
+14. Juni 2004, in Kraft seit 1. Jan. 2005 (SR 414.132.3).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+
+Doktorat an der ETHL
+
+414.133.2
+
+einer Zulassungsprüfung, bevor der Forschungsplan erstellt wird, oder die Dispensation von der Prüfung.9
+3 Nach der Annahme der Bewerbung werden die Betreffenden Personen als Doktor-
+
+anden oder Doktorandinnen eingeschrieben.
 Art. 6
 
 Zulassungsprüfung
 
 1 Personen nach Artikel 4 Buchstabe d müssen in einer Zulassungsprüfung nachge-
 
-wiesen haben, dass ihr Bildungsstand einem ETH-Diplom entspricht.
-5
-6
+wiesen haben, dass ihr Bildungsstand einem Diplom oder Master ETH10 entspricht.
+2 Der Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten legt
 
-2
+auf Antrag des oder der Doktoratsverantwortlichen von Fall zu Fall den Umfang der
+Prüfungen und die Namen der Prüfenden fest. Er oder sie kann besonders gut ausgewiesenen Bewerbern und Bewerberinnen die Zulassungsprüfung ganz oder teilweise erlassen.11
+3 Der Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten legt
 
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
+von Fall zu Fall die Frist fest, innert der die Prüfung abzulegen ist. Diese Frist darf
+von der Einschreibung an höchstens ein Jahr betragen.12
+4 Der
 
-Doktorat an der ETHL
+Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten
+gestützt auf den Bericht der Prüfenden, ob die Kandidaten und Kandidatinnen die
+Zulassungsprüfung bestanden haben, und teilt ihnen das Ergebnis mit.13
 
-414.133.2
-
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre legt auf Antrag des oder der
-Doktoratsverantwortlichen von Fall zu Fall den Umfang der Prüfungen und die
-Namen der Prüfenden fest. Er oder sie kann besonders gut ausgewiesenen Bewerbern und Bewerberinnen die Zulassungsprüfung ganz oder teilweise erlassen.7
-3 Der Vizepräsident bzw. die Vizepräsidentin für Lehre legt von Fall zu Fall die Frist
-
-fest, innert der die Prüfung abzulegen ist. Diese Frist darf von der Einschreibung an
-höchstens ein Jahr betragen.8
-4 Der Vizepräsident bzw. die Vizepräsidentin für Lehre gestützt auf den Bericht der
-
-Prüfenden, ob die Kandidaten und Kandidatinnen die Zulassungsprüfung bestanden
-haben, und teilt ihnen das Ergebnis mit.9
 5 Die Zulassungsprüfung kann nur einmal wiederholt werden, und zwar innerhalb
 
 von sechs Monaten.
@@ -176,15 +186,35 @@ zeitlichen Rahmen der Doktorarbeit festlegen.
 
 Für Personen, die eine Zulassungsprüfung ablegen müssen, beginnt diese Frist erst
 zu laufen, wenn sie die Zulassungsprüfung bestanden haben.
-3 Der Leiter der Doktorarbeit muss den Forschungsplan genehmigen und sich
-
-bereit
+3 Der Leiter der Doktorarbeit muss den Forschungsplan genehmigen und sich bereit
 
 erklären, die Doktorarbeit zu begleiten.
 4 Der Forschungsplan ist in einer der drei Amtssprachen der Schweiz oder in Eng-
 
 lisch zu verfassen.
+9
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Ausdruck gemäss Anhang II Ziff. 2 der Ausbildungsverordnung ETHL vom
+14. Juni 2004, in Kraft seit 1. Jan. 2005 (SR 414.132.3).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+
+3
+
+414.133.2
 Art. 8
+
+Hochschule
 
 Zulassung zum Doktorat
 
@@ -198,30 +228,10 @@ b.
 
 einen vom Leiter der Doktorarbeit genehmigten Forschungsplan erstellt hat.
 
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre entscheidet über die Zulas-
+2 Der
 
-sung zum Doktorat und teilt den Doktoranden und Doktorandinnen die Entscheidung
-mit.10
-
-7
-8
-9
-10
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-
-3
-
-414.133.2
-
-Hochschule
+Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten
+entscheidet über die Zulassung zum Doktorat und teilt den Doktoranden und Doktorandinnen die Entscheidung mit.14
 
 3. Abschnitt: Doktorarbeit
 Art. 9
@@ -241,55 +251,57 @@ Leitung der Doktorarbeit
 1 Die Doktorarbeit wird von einem Leiter oder einer Leiterin begleitet. Der Leiter
 
 bzw. die Leiterin ist in der Regel ordentlicher oder ausserordentlicher Professor,
-Assistenz professor, Titularprofessor mit Arbeitsverhältnis oder ein Maître d’enseignement et de recherche (MER) der ETHL. Der Vizepräsident bzw. die Vizepräsidentin für Lehre kann Abweichungen von dieser Regel bewilligen (insbesondere für
-Privatdozenten und –dozentinnen und für höhere wissenschaftliche Mitarbeiter und
-Mitarbeiterinnen).11
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre kann ausnahmsweise bewil-
+Assistenzprofessor, Titularprofessor mit Arbeitsverhältnis oder ein Maître d’enseignement et de recherche (MER) der ETHL. Der Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten kann Abweichungen von dieser Regel
+bewilligen (insbesondere für Privatdozenten und –dozentinnen und für höhere
+wissenschaftliche Mitarbeiter und Mitarbeiterinnen).15
+2 Der
 
-ligen, dass eine Doktorarbeit von zwei Leitern oder Leiterinen begleitet wird, wobei
-eine der beiden Personen nicht der ETHL angehören darf.12
+Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten
+kann ausnahmsweise bewilligen, dass eine Doktorarbeit von zwei Leitern oder
+Leiterinnen begleitet wird, wobei eine der beiden Personen nicht der ETHL angehören darf.16
+
 3 Die Doktoranden und Doktorandinnen erstatten dem Leiter bzw. der Leiterin der
 
 Doktorarbeit über den Fortgang ihrer Arbeit jährlich einen schriftlichen Bericht. Der
 Leiter bzw. die Leiterin nimmt dazu umgehend schriftlich Stellung und erstattet dem
-oder der zuständigen Doktoratsverantwortlichen Bericht.13
+oder der zuständigen Doktoratsverantwortlichen Bericht.17
 4 Die Leiter der Doktorarbeit können ihr Doktoranden und Doktorandinnen zum
 
 Besuch geeigneter Lehrveranstaltungen anhalten.
+14
+15
+16
+17
+
+4
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+
+Doktorat an der ETHL
+
 Art. 11
+
+414.133.2
 
 Ausführung der Doktorarbeit
 
-1 Die Doktorarbeit ist an der ETHL oder an einer Forschungsanstalt des ETH-
+1 Die
 
-Bereichs auszuführen.
+Doktorarbeit ist an der ETHL oder an einer Forschungsanstalt des ETHBereichs auszuführen.
+
 2 Der bzw. die Doktoratsverantwortliche kann Doktoranden und Doktorandinnen
 
 gestatten, die Doktorarbeit ausserhalb des ETH-Bereichs durchzuführen, sofern der
 Leiter bzw. die Leiterin der Doktorarbeit einverstanden ist und der Kandidat bzw.
-die Kandidatin unbeschränkten Zutritt zu den benötigten Einrichtungen hat.14
-
-11
-12
-13
-14
-
-4
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-
-Doktorat an der ETHL
-
-Art. 1215
-
-414.133.2
+die Kandidatin unbeschränkten Zutritt zu den benötigten Einrichtungen hat.18
+Art. 1219
 
 Meinungsverschiedenheiten und Ausfall des Leiters
 der Doktorarbeit
@@ -298,7 +310,7 @@ der Doktorarbeit
 
 Leiterin der Doktorarbeit und dem Doktoranden oder der Doktorandin bemüht sich
 der bzw. die Doktoratsverantwortliche um eine Schlichtung. Kommt keine Einigung
-zu Stande, so entscheidet der Vizepräsident bzw. die Vizepräsidentin für Lehre.
+zu Stande, so entscheidet der Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten.
 2 Fällt der Leiter bzw. die Leiterin der Doktorarbeit aus, so sorgt der bzw. die Dokto-
 
 ratsverantwortliche im Rahmen des Möglichen dafür, dass die Doktorarbeit fortgesetzt werden kann.
@@ -311,7 +323,8 @@ Sprache
 Englisch verfasst.
 2 Auf schriftliches und begründetes Gesuch des Doktoranden oder der Doktorandin
 
-kann der Vizepräsident bzw. die Vizepräsidentin für den Bereich Lehre die Abfassung in einer anderen Sprache bewilligen.16
+kann der Vizepräsident bzw. die Vizepräsidentin für akademische Angelegenheiten
+die Abfassung in einer anderen Sprache bewilligen.20
 3 Eine Kurzfassung ist in einer Amtssprache und in Englisch zu verfassen.
 
 4. Abschnitt: Promotionsverfahren
@@ -319,8 +332,28 @@ Art. 14
 
 Prüfungskommission
 
-Der vom Vizepräsidenten und Direktor für den Bereich Lehre bestellten Prüfungskommission gehören an:
-a.17 der bzw. die Doktoratsverantwortliche oder der Stellvertreter bzw. die Stellvertreterin; er oder sie hat den Vorsitz;
+Der vom Vizepräsidenten bzw. von der Vizepräsidentin für akademische Angelegenheiten bestellten Prüfungskommission gehören an:
+a.21 der bzw. die Doktoratsverantwortliche oder der Stellvertreter bzw. die Stellvertreterin; er oder sie hat den Vorsitz;
+18
+19
+20
+21
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+
+5
+
+414.133.2
+
+Hochschule
+
 b.
 
 der Leiter der Doktorarbeit;
@@ -337,24 +370,6 @@ Beurteilung der Doktorarbeit und mündliche Prüfung
 1 Der Leiter der Doktorarbeit und die Referenten erstellen je ein Gutachten über die
 
 Doktorarbeit.
-
-15
-16
-17
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-
-5
-
-414.133.2
-
-Hochschule
-
 2 Wenn
 
 die Gutachten vorliegen, führt die Prüfungskommission die mündliche
@@ -362,7 +377,7 @@ Prüfung durch; diese erstreckt sich auf die Doktorarbeit und das ganze Sachgebi
 dem die Doktorarbeit gewidmet ist. Kandidatinnen und Kandidaten, welche vor der
 Anmeldung zur mündlichen Prüfung im Rahmen eines Doktoratsprogramms der
 ETHL mindestens zwölf Krediteinheiten erworben haben, können von dem Teil der
-mündlichen Prüfung dispensiert werden, der dem ganzen Sachgebiet der Doktorarbeit gewidmet ist.18
+mündlichen Prüfung dispensiert werden, der dem ganzen Sachgebiet der Doktorarbeit gewidmet ist.22
 
 3 Die Prüfungskommission bewertet die Doktorarbeit und die mündliche Prüfung als
 
@@ -371,15 +386,15 @@ mündlichen Prüfung dispensiert werden, der dem ganzen Sachgebiet der Doktorarb
 
 von vier Monaten nicht übersteigende zusätzliche Arbeiten sowohl inhaltlicher als
 auch formeller Art erforderlich sind. Der Vizepräsident bzw. die Vizepräsidentin für
-Lehre entscheidet über die Annahme der von der Prüfungskommission festgelegten
-Bedingungen.19
+akademische Angelegenheiten entscheidet über die Annahme der von der Prüfungskommission festgelegten Bedingungen.23
 Art. 16
 
 Erteilung des Doktortitels
 
 1 Gestützt auf den Antrag der Prüfungskommission entscheidet der Vizepräsident
 
-bzw. die Vizepräsidentin für Lehre über die Erteilung oder Verweigerung des Doktordiploms.20
+bzw. die Vizepräsidentin für akademische Angelegenheiten über die Erteilung oder
+Verweigerung des Doktordiploms.24
 2 Doktoranden und Doktorandinnen, die die mündliche Prüfung bestanden haben,
 
 vertreten ihre Doktorarbeit bei einem öffentlichen Gespräch.
@@ -389,36 +404,33 @@ fung stattzufinden.
 4 Der Doktortitel wird erst verliehen, wenn der Entscheid über die Erteilung des
 
 Diploms getroffen ist, der ETHL das Original der Doktorarbeit unter Berücksichtigung allfälliger Vorschläge der Prüfungskommission übergeben ist und das öffentliche Gespräch stattgefunden hat.
-Art. 1721
+
+22
+23
+24
+
+6
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+
+Doktorat an der ETHL
+
+Art. 1725
+
+414.133.2
 
 Wiederholung
 
 Doktoranden und Doktorandinnen, welche die mündliche Prüfung nicht bestanden
-haben, können innerhalb einer auf Antrag der Prüfungskommission vom Vizepräsidenten bzw. von der Vizepräsidentin für Lehre festgelegten Frist die mündliche
-Prüfung wiederholen, ihre Doktorarbeit überarbeiten oder eine neue Doktorarbeit
-vorlegen.
-
-18
-19
-20
-21
-
-6
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-
-Doktorat an der ETHL
-
-Art. 1822
-
-414.133.2
+haben, können innerhalb einer auf Antrag der Prüfungskommission vom Vizepräsidenten bzw. von der Vizepräsidentin für akademische Angelegenheiten festgelegten
+Frist die mündliche Prüfung wiederholen, ihre Doktorarbeit überarbeiten oder eine
+neue Doktorarbeit vorlegen.
+Art. 1826
 
 Doktordiplom
 
@@ -431,8 +443,8 @@ ratsprogramm.
 3 Es wird im Namen der ETHL ausgestellt und trägt die Unterschriften des Präsiden-
 
 ten bzw. der Präsidentin der ETHL, des Vizepräsidenten bzw. der Vizepräsidentin
-für Lehre und des Leiters bzw. der Leiterin der Doktorarbeit sowie das Siegel der
-ETHL.
+für akademische Angelegenheiten und des Leiters bzw. der Leiterin der Doktorarbeit
+sowie das Siegel der ETHL.
 Art. 19
 
 Veröffentlichung
@@ -443,7 +455,7 @@ Art. 20
 Gebühr
 
 Bewerber und Bewerberinnen für einen ordentlichen Doktortitel haben die in der
-Gebührenverordnung ETH-Bereich vom 31. Mai 199523 vorgesehenen zu bezahlen.
+Gebührenverordnung ETH-Bereich vom 31. Mai 199527 vorgesehenen zu bezahlen.
 Die Gebühr für das Zulassungsverfahren ist darin enthalten.
 
 5. Abschnitt: Urheberrechte und Erfindungen
@@ -459,28 +471,30 @@ von Absatz 2 stehen ihm sämtliche urheberrechtlichen Befugnisse ausschliesslich
 
 zugänglich zu machen, kann die ETHL anderen Unterrichtsanstalten, wissenschaftlichen Instituten sowie öffentlichen Bibliotheken und Verwaltungen Kurzfassungen
 (Art. 13 Abs. 3) oder Kopien der Doktorarbeit zustellen.
+25
+26
+27
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
+SR 414.131.7
+
+7
+
+414.133.2
 Art. 22
+
+Hochschule
 
 Erfindungen
 
 Für Doktoranden und Doktorandinnen, die an einer ETH oder einer Forschungsanstalt des ETH-Bereichs angestellt sind, richten sich die Rechte an Erfindungen im
 Rahmen der Doktorarbeit nach den Bestimmungen über das Anstellungsverhältnis.
 
-22
-23
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
-SR 414.131.7
-
-7
-
-414.133.2
-
-Hochschule
-
 6. Abschnitt: Ehrenpromotion
-Art. 2324
+Art. 2328
 Die Schulleitung der ETHL verleiht das Ehrendoktorat auf Antrag der Konferenz der
 Fakultätsdekane und –dekaninnen und nach Konsultation der Konferenz der Dozenten und Dozentinnen.
 
@@ -488,9 +502,9 @@ Fakultätsdekane und –dekaninnen und nach Konsultation der Konferenz der Dozen
 Art. 24
 Diese Verordnung tritt am 1. Februar 1998 in Kraft.
 
-24
+28
 
 8
 
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002 (AS 2002
-2541).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 1. April 2002
+(AS 2002 2541).
