@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 21 dicembre 2004)
+del 25 giugno 1997 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -39,8 +39,9 @@ utilizzabili a fini civili e militari e di beni militari speciali che sono ogget
 di controllo internazionali non obbligatorie dal profilo del diritto internazionale.
 2 I beni utilizzabili a fini civili e militari dell’elenco industriale del Regime Wassenaar
 
-(WA), del Regime di controllo della tecnologia relativa ai missili (MTCR), dell’elenco dei beni a duplice impiego del Gruppo di fornitori di articoli nucleari (NSG) e
-del Gruppo Australia (AG) sono elencati nell’allegato 2.
+(WA), del Regime di controllo della tecnologia relativa ai missili (MTCR),
+dell’elenco dei beni a duplice impiego del Gruppo di fornitori di articoli nucleari
+(NSG) e del Gruppo Australia (AG) sono elencati nell’allegato 2.
 3 I beni militari speciali dell’elenco delle munizioni del Regime Wassenaar sono
 
 elencati nell’allegato 3.
@@ -56,7 +57,7 @@ RS 514.54
 3
 RS 510.10
 4
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 1
@@ -92,7 +93,8 @@ d.
 
 tecnologia: informazioni specifiche, in genere non accessibili al pubblico o
 che non servono alla ricerca scientifica fondamentale, sotto forma di dati
-tecnici o di assistenza tecnica, necessarie allo sviluppo, alla produzione o all’utilizzazione;
+tecnici o di assistenza tecnica, necessarie allo sviluppo, alla produzione o
+all’utilizzazione;
 
 e.
 
@@ -107,7 +109,8 @@ materia d’esercizio, formazione, consulenza ecc.;
 
 g.
 
-valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del 5 dicembre 19885 sulla statistica del commercio esterno.
+valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del 5
+dicembre 19885 sulla statistica del commercio esterno.
 
 2 Nell’allegato 1 sono elencate altre definizioni.
 
@@ -132,7 +135,7 @@ degli elementi principali del bene o che costituiscono complessivamente oltre il
 2
 
 RS 632.14
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 O sul controllo dei beni a duplice impiego
@@ -210,7 +213,7 @@ Nuova denominazione giusta l’art. 21 n. 11 dell’O del 17 nov. 1999, in vigor
 1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente
 testo.
 RS 514.51
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 3
@@ -274,11 +277,11 @@ del diritto internazionale sostenute dalla Svizzera (elenco di Stati dell’alle
 
 4
 
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 O sul controllo dei beni a duplice impiego
@@ -331,6 +334,7 @@ Rifiuto del permesso generale d’esportazione
 16
 17
 18
+19
 
 a.
 
@@ -343,18 +347,20 @@ passata in giudicato, nei due anni precedenti la presentazione della domanda,
 per infrazioni:
 1. alla legge federale del 13 dicembre 1996 17 sul controllo dei beni a
 duplice impiego;
-2. alle disposizioni relative all’esportazione, importazione e transito della
-legge federale del 13 dicembre 199618 sul materiale bellico, della legge
+2.18 alle disposizioni relative all’esportazione, all’importazione e al transito
+della legge federale del 13 dicembre 199619 sul materiale bellico, della
 
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 RS 946.202
+Nouvo testo giusta il n. 4 dell'all. 7 all'O del 10 dic. 2004 sull'energia nucleare, in vigore dal
+1° feb. 2005 (RS 732.11).
 RS 514.51
 
 5
@@ -365,13 +371,13 @@ Commercio
 
 3.
 
-federale del 25 giugno 198219 sulle misure economiche esterne e della
-legge federale del 23 dicembre 195920 sull’energia nucleare; o
-...21
+legge federale del 25 giugno 198220 sulle misure economiche esterne o
+della legge federale del 21 marzo 200321 sull’energia nucleare; o
+...22
 
 2 Se del caso, il PGO o il PGS è rifiutato per un anno. In casi motivati tale durata può
 
-essere ridotta a sei mesi.22
+essere ridotta a sei mesi.23
 Art. 12
 
 Trasferibilità e validità
@@ -380,17 +386,17 @@ Trasferibilità e validità
 2 Sono validi due anni.
 
 Sezione 3: Disposizioni speciali
-Art. 1323
+Art. 1324
 
 Deroghe all’obbligo del permesso d’esportazione
 
 1 Non è necessario alcun permesso d’esportazione per:
 
-19
 20
 21
 22
 23
+24
 
 6
 
@@ -431,11 +437,11 @@ g.
 i beni di truppe estere e dei relativi membri, riesportati in seguito a un’istruzione in Svizzera;
 
 RS 946.201
-RS 732.0
-Abrogato dal n. I dell’O del 21 novembre 2001 (RU 2002 349).
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+RS 732.1
+Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 O sul controllo dei beni a duplice impiego
@@ -452,7 +458,8 @@ Svizzera;
 i.
 
 le armi da caccia, quelle per il tiro sportivo e le relative munizioni di persone
-che le hanno utilizzate verosimilmente in Svizzera per la caccia, il tiro sportivo o lo sport di combattimento, quando le stesse armi sono in seguito riesportate;
+che le hanno utilizzate verosimilmente in Svizzera per la caccia, il tiro sportivo o lo sport di combattimento, quando le stesse armi sono in seguito
+riesportate;
 
 j.
 
@@ -462,7 +469,7 @@ tecnologico.
 2 Le esportazioni ai sensi del capoverso 1 lettere b e c non possono essere frazionate al
 
 fine di eludere l’obbligo del permesso.
-Art. 13a24
+Art. 13a25
 
 Procedura semplificata nell’ambito dell’attività di scorta a trasporti di
 valori e a persone
@@ -471,29 +478,29 @@ Chiunque, nell’ambito dell’attività di scorta a trasporti di valori o a per
 reimporta armi da fuoco portatili e armi corte da fuoco nonché le relative munizioni,
 necessita soltanto di un’autorizzazione per ogni arma e la relativa munizione. Detta
 autorizzazione è valida un anno e consente di passare ripetutamente la frontiera.
-Art. 1425
+Art. 1426
 
 Forniture a rappresentanze diplomatiche o consolari
 
 È considerata esportazione anche la fornitura di beni a rappresentanze diplomatiche o
 consolari, nonché a organizzazioni internazionali in Svizzera o nel Principato del
 Liechtenstein.
-Art. 1526
+Art. 1527
 
 Forniture a depositi doganali
 
 La fornitura di beni degli allegati 2, 3 e 5 a depositi doganali necessita di un permesso
 individuale.
 
-24
 25
 26
+27
 
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 7
@@ -512,11 +519,11 @@ Domande di importanza fondamentale
 filo politico, e sulle domande di permessi generali di esportazione straordinari decide
 il Seco d’intesa con i servizi competenti del Dipartimento federale degli affari esteri,
 del Dipartimento federale della difesa, della protezione della popolazione e dello
-sport27 e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni28 e dopo aver sentito il Dipartimento federale di giustizia e polizia.
+sport28 e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni29 e dopo aver sentito il Dipartimento federale di giustizia e polizia.
 2 Se non è possibile giungere a un accordo, decide il Consiglio federale su proposta
 
-del Dipartimento federale dell’economia29.
+del Dipartimento federale dell’economia30.
 Art. 17
 
 Consulenza tecnica di periti
@@ -525,10 +532,10 @@ Consulenza tecnica di periti
 
 ciazione padronale svizzera dell’industria metalmeccanica (Swissmem), alla Società
 svizzera delle industrie chimiche (SSIC) o ad altre organizzazioni competenti nonché
-a periti.30
+a periti.31
 2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio
 
-in virtù dell’articolo 320 del Codice penale31.
+in virtù dell’articolo 320 del Codice penale32.
 
 Sezione 5: Obblighi dell’esportatore
 Art. 18
@@ -541,18 +548,18 @@ tenuto a menzionare sui documenti commerciali, quali conferme di ordini e fattur
 relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a controlli
 internazionali delle esportazioni», o un riferimento di contenuto equivalente.
 
-27
 28
 29
 30
 31
+32
 
 8
 
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 RS 311.0
 
@@ -573,13 +580,13 @@ Art. 20
 
 Prova dell’esportazione esente da permesso
 
-1 Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale32 28,
+1 Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale33 28,
 
 29, 30 (solo le voci 3002.1000/9000), 34, 36-40, 54-56, 59, 62, 65 (solo la voce
 6506.1000), 68-76, 79, 81-90 e 93, ma che non soggiacciono all’obbligo del permesso
 di esportazione conformemente all’articolo 3 o ne sono esentati conformemente
 all’articolo 13, deve menzionare nella dichiarazione di esportazione l’indicazione
-«esente da permesso».33
+«esente da permesso».34
 2 Su richiesta del Seco, si deve provare in ogni momento, esibendo i relativi docu-
 
 menti, che l’esportazione esente da permesso ha avuto luogo conformemente al
@@ -600,24 +607,24 @@ Certificato di importazione
 
 1 Il Seco rilascia per l’importazione di beni, su richiesta scritta dell’importatore, un
 
-certificato ufficiale di importazione, se:34
+certificato ufficiale di importazione, se:35
 a.
 
 lo Stato che fornisce i beni lo richiede espressamente, e
 
-b.35 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
+b.36 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 
-32
 33
 34
 35
+36
 
 RS 632.10 Allegato
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 9
@@ -660,29 +667,29 @@ per scritto al Seco prima della scadenza del termine per l’importazione dei be
 Sezione 2: Transito
 Art. 25
 
-...36
+...37
 
 1 Gli agenti doganali possono fermare i beni in transito degli allegati 2, 3 e 5 per
 
-accertamenti.37
+accertamenti.38
 2 Per quanto il Paese d’origine limiti l’esportazione di beni degli allegati 2, 3 e 5, il
 transito di tali beni è vietato se la persona autorizzata a disporne non è in grado di
 provare che la fornitura di beni verso il nuovo Paese destinatario avviene conformemente alle prescrizioni del Paese d’origine. La prova non deve essere esibita se i
-beni sono destinati a un Paese menzionato nell’allegato 4.38
+beni sono destinati a un Paese menzionato nell’allegato 4.39
 3 La prova della fornitura giuridicamente conforme verso il nuovo Paese destinatario
 
 deve essere addotta al momento dell’entrata dei beni nel territorio doganale svizzero.
 In casi fondati, può essere concessa una proroga del termine.
-36
 37
 38
+39
 
 10
 
-Abrogato dal n. I dell’O del 21 novembre 2001 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 O sul controllo dei beni a duplice impiego
@@ -698,11 +705,11 @@ intermedio in Svizzera e che, nei bagagli, portano con sé per uso personale arm
 fuoco portatili e armi corte da fuoco, relative parti e accessori, nonché munizioni o
 elementi di munizioni, sempreché queste merci non lascino la zona di transito
 dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli spediti
-in precedenza o in seguito.39
+in precedenza o in seguito.40
 7 I capoversi 1-3 non si applicano agli agenti di scorta incaricati da uno Stato, in
 
 transito in occasione di visite ufficiali annunciate e in possesso di armi e delle relative
-munizioni.40
+munizioni.41
 
 Capitolo 4: Controllo e misure amministrative
 Art. 26
@@ -711,7 +718,7 @@ Controllo
 
 1 Il Seco effettua i controlli.
 2 Il controllo al confine compete agli agenti doganali.
-3 L’Ufficio federale di polizia (UFP) assicura il servizio d’informazione.41
+3 L’Ufficio federale di polizia (UFP) assicura il servizio d’informazione.42
 
 Art. 27
 
@@ -725,27 +732,8 @@ tale che sono adempiute le condizioni per il rifiuto secondo gli articoli 6 o 11
 tificati di importazione rilasciati oppure rifiutare per un periodo determinato il rilascio
 di ulteriori permessi di esportazione e certificati di importazione a chiunque non
 rispetti le condizioni e gli oneri connessi con i permessi e i certificati di importazione
-o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 199642
+o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 1996
 sul controllo dei beni a duplice impiego.
-
-39
-40
-41
-42
-
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
-(RU 2002 349).
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
-(RU 2002 349).
-Introdotto dal n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
-(RU 2002 349).
-RS 946.202
-
-11
-
-946.202.1
-
-Commercio
 
 Capitolo 5: Disposizioni finali
 Art. 28
@@ -753,6 +741,23 @@ Art. 28
 Diritto previgente: abrogazione
 
 Sono abrogate:
+40
+41
+42
+
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
+
+11
+
+946.202.1
+
+Commercio
+
 a.
 
 l’ordinanza del 12 febbraio 199243 sull’esportazione e il transito di merci e
@@ -780,8 +785,7 @@ Art. 2948
 
 Modifica del diritto vigente
 
-L’ordinanza del 18 gennaio 198449 sull’energia nucleare è modificata
-come segue:
+L’ordinanza del 18 gennaio 198449 sull’energia nucleare è modificata come segue:
 Art. 12 e 15 cpv. 1 lett. b
 Abrogati
 Art. 16 cpv. 1 lett. c
@@ -809,9 +813,10 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 [RU 1983 361, 1994 1328 art. 13 n. 1, 1995 5650]
 [RU 1992 213, 1997 17 art. 38 n. 1]
 [RU 1993 2268]
-Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-RS 732.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1984 209, 1987 546 1484, 1991 1450, 1993 901 all. n. 10, 1994 140, 1995 4959, 1996
+2243 n. I 65, 1997 2128. RU 2005 601 art. 80 n. 3].
 
 O sul controllo dei beni a duplice impiego
 
@@ -860,7 +865,7 @@ Nuova Zelanda
 Paesi Bassi
 Polonia
 Portogallo
-Repùbblica ceca
+Repubblica ceca
 Spagna
 Svezia
 Turchia
@@ -874,9 +879,10 @@ Stati Uniti d’America
 Nuovo testo giusta il n. I dell’O del DFE del 1° dic. 2004, in vigore dal 1° gen. 2005
 (RU 2004 5109).
 
+946.202.1
+
 O sul controllo dei beni a duplice impiego
 
-946.202.1
 Allegato 552
 (art. 3 cpv. 1)
 
@@ -886,20 +892,19 @@ a livello internazionale
 52
 53
 54
-55
 
 1.
 
 Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di
-munizioni conformemente alla legge del 20 giugno 199753 sulle armi che non
+munizioni conformemente alla legge del 20 giugno 1997 sulle armi che non
 sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3
 della presente ordinanza. Fanno eccezione, nel commercio non professionale,
 pugnali e coltelli conformemente all’articolo 7 capoverso 2 dell’ordinanza del
-21 settembre 199854 sulle armi.
+21 settembre 199853 sulle armi.
 
 2.
 
-Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197755
+Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197754
 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e
 agli allegati 2 e 3 della presente ordinanza.
 
@@ -907,9 +912,8 @@ agli allegati 2 e 3 della presente ordinanza.
 
 Aeromobili appositamente progettati o modificati per l’addestramento militare, dotati al massimo di due punti di sospensione, e loro componenti appositamente progettati.
 
-Introdotto dal n. II cpv. 3 dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
+Introdotto dal n. II cpv. 3 dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-RS 514.54
 RS 514.541
 RS 941.41
 
