@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030101-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.0
 
 (LNA1)
-del 21 dicembre 1948 (Stato 5 novembre 2002)
+del 21 dicembre 1948 (Stato 28 gennaio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 36 e 37ter della Costituzione federale2; 3
@@ -2142,10 +2142,9 @@ aeronautici
 
 1 La navigabilità degli aeromobili iscritti nella matricola svizzera nonché l’emissione di rumori e di sostanze nocive degli aeromobili a
 motore sottostanno a controllo.131
-2 Il Dipartimento emana prescrizioni sulle condizioni di navigabilità.
+2 Il Dipartimento emana prescrizioni sulle condizioni di navigabilità
 
-D’intesa con il Dipartimento federale dell’interno, emana prescrizioni
-sui limiti ammessi per le emissioni di rumori e di sostanze nocive degli aeromobili a motore.132
+nonché sulla limitazione delle emissioni foniche e delle sostanze nocive prodotte dagli aeromobili a motore.132
 3 L’Ufficio federale emana un regolamento concernente l’esame degli
 aeromobili. Esso designa quegli apparecchi i quali, pur non essendo
 aeromobili, soggiacciono all’esame.
@@ -2184,8 +2183,9 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 197
 (RU 1973 1738 1750; FF 1971 I 197).
 131 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-132 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
+132 Nuovo testo giusta il n. II 8 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
 
 32
 
@@ -2372,10 +2372,11 @@ validità delle garanzie prestate.
 2 Esso può estendere la prestazione delle garanzie a determinate cate-
 
 gorie di aeromobili svizzeri che non sono iscritti nella matricola.
-3 In modo analogo alla legislazione sulla circolazione stradale, il Con-
+3 In
 
-siglio federale può emanare prescrizioni relative ai danni causati da
-aeromobili sconosciuti o non assicurati.
+modo analogo alla legislazione sulla circolazione stradale, il
+Consiglio federale può emanare prescrizioni relative ai danni causati
+da aeromobili sconosciuti o non assicurati.
 
 135
 
@@ -2736,8 +2737,10 @@ Art. 91150
 II. Contravvenzioni
 
 1. Chiunque, intenzionalmente o per negligenza, contravviene alla
-presente legge, a accordi internazionali sulla navigazione aerea, a prescrizioni d’esecuzione o a una decisione significatagli in virtù di dette
-disposizioni sotto comminatoria della pena prevista nel presente articolo,
+presente legge, a accordi internazionali sulla navigazione aerea, a
+prescrizioni d’esecuzione o a una decisione significatagli in virtù di
+dette disposizioni sotto comminatoria della pena prevista nel presente
+articolo,
 chiunque non ottempera un obbligo derivante da concessione o autorizzazione accordata in virtù della presente legge, delle sue prescrizioni d’esecuzione o di un accordo internazionale sulla navigazione
 aerea,
 è punito con l’arresto o con la multa fino a ventimila franchi.
