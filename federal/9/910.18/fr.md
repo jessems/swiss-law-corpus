@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordonnance du 22 septembre 1997 sur l'agriculture biologique et la désignation des produits et des denrées alimentaires biologiques (Ordonnance sur l'agriculture biologique)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010101-fr-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des produits et des denrées alimentaires biologiques1
 910.18
 
 (Ordonnance sur l’agriculture biologique)
-du 22 septembre 1997 (Etat le 15 mai 2001)
+du 22 septembre 1997 (Etat le 6 mars 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. a, 15 et 177 de la loi du 29 avril 1998 sur l’agriculture2;
@@ -520,7 +520,7 @@ spontanément dans la nature, dans les forêts et sur des surfaces agricoles, es
 35
 36
 
-Nouvelle expression selon le ch. 5 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
+Nouvelle expression selon le ch. 5 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 399).
@@ -1722,16 +1722,12 @@ Art 39a75
 Libération de l’obligation de respecter certaines exigences
 en matière de garde d’animaux
 
-1 Si l’on ne peut raisonnablement exiger d’une exploitation ou d’une entreprise de
+Si l’on ne peut raisonnablement exiger d’une exploitation ou d’une entreprise de
 transformation qu’elle respecte, à partir du 1er janvier 2001, toutes les prescriptions
 en matière de garde d’animaux ou de fabrication de produits d’origine animale,
 l’office peut, sur demande, libérer l’exploitation ou l’entreprise de l’obligation de
 respecter certaines de ces prescriptions jusqu’au 31 décembre 2001 au plus tard.
-2 Pour certaines catégories d’animaux de rente, les exploitations biologiques peuvent
-
-déroger aux dispositions de la présente ordonnance jusqu’au 31 décembre 2001. Les
-animaux de rente gardés de cette manière et les produits qui en proviennent ne peuvent être désignés comme produits biologiques.76
-Art. 39b77
+Art. 39b76
 
 Délais de reconversion
 
@@ -1740,6 +1736,14 @@ ont respecté les règles généralement admises de l’agriculture biologique d
 façon de garder les animaux est retranchée des délais de reconversion visés aux art.
 8 et 9 dès lors qu’ils sont en mesure de prouver à l’organisme de certification que
 leur système de garde était conforme aux règles pendant la période concernée.
+Art. 39c77
+
+Observation des règles généralement admises pour la garde
+d’animaux
+
+Les règles généralement admises de l’agriculture biologique seront respectées
+jusqu’à ce que les dispositions relatives à la garde d’animaux, selon l’art. 15, al. 3,
+aient été édictées.
 
 73
 74
@@ -1754,24 +1758,16 @@ Nouvelle teneur selon le ch. I de l’O du 23 août 2000, en vigueur depuis le 1
 (RO 2000 2491).
 Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
 2000 2491).
-Introduit par le ch. I de l'O du 4 avril 2001, en vigueur depuis le 1er janv. 2001 (RO 2001
-1321).
+Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
+2000 2491).
 Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
 2000 2491).
 
 Ordonnance sur l’agriculture biologique
 
-Art. 39c78
+Art. 39d78
 
 910.18
-
-Observation des règles généralement admises pour la garde
-d’animaux
-
-Les règles généralement admises de l’agriculture biologique seront respectées
-jusqu’à ce que les dispositions relatives à la garde d’animaux, selon l’art. 15, al. 3,
-aient été édictées.
-Art. 39d79
 
 Stabulation entravée
 
@@ -1786,7 +1782,7 @@ b.
 ceux-ci soient gardés sur des surfaces couvertes d’une litière abondante et
 qu’ils soient pris en charge individuellement.
 
-Art. 39e80
+Art. 39e79
 
 Observation des règles généralement admises en matière d’aliments
 pour animaux
@@ -1794,7 +1790,7 @@ pour animaux
 Les règles généralement admises seront observées dans ce domaine jusqu’à ce que
 celles qui sont prévues en matière de désignation et de contrôle selon l’art. 1, al. 1,
 let. c, soient édictées.
-Art. 39f81
+Art. 39f80
 
 Achat d’animaux de rente
 
@@ -1802,12 +1798,6 @@ Achat d’animaux de rente
 
 biologiques suivants pour constituer un nouveau cheptel si des animaux biologiques
 ne sont pas disponibles en nombre suffisant:
-
-78
-79
-80
-81
-
 a.
 
 des pondeuses jusqu’à l’âge de 18 semaines;
@@ -1838,8 +1828,22 @@ g.
 
 des porcelets de 25 kg au plus dès leur sevrage.
 
-Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2491).
+2 Jusqu’au 31 décembre 2003, la période pendant laquelle les animaux de rente
+achetés doivent être gardés dans l’exploitation pour être considérés comme étant
+issus de l’agriculture biologique est:
+
+78
+79
+80
+
+a.
+
+de quatre mois pour les porcs;
+
+b.
+
+de trois mois pour les animaux gardés pour la production de lait.
+
 Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
 2000 2491).
 Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
@@ -1853,19 +1857,7 @@ Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv.
 
 Agriculture
 
-2 Jusqu’au 31 décembre 2003, la période pendant laquelle les animaux de rente
-achetés doivent être gardés dans l’exploitation pour être considérés comme étant
-issus de l’agriculture biologique est:
-
-a.
-
-de quatre mois pour les porcs;
-
-b.
-
-de trois mois pour les animaux gardés pour la production de lait.
-
-Art. 39g82
+Art. 39g81
 
 Utilisation ultérieure de marques
 
@@ -1888,7 +1880,7 @@ Entrée en vigueur
 Art. 40
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-82
+81
 
 26
 
@@ -1899,7 +1891,7 @@ Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv.
 
 Ordonnance sur l’agriculture biologique
 
-Annexe 183
+Annexe 182
 (art. 9, al. 3, 25, al. 2, 26, al. 3,
 27, al. 2, 27a, al. 2 et 28, al. 2)
 
@@ -1907,7 +1899,7 @@ Dispositions relatives à la procédure de contrôle
 A.
 A.I
 
-83
+82
 
 Production agricole
 Production végétale et produits végétaux
@@ -2011,7 +2003,7 @@ Ordonnance sur l’agriculture biologique
 
 A.II
 
-84
+83
 
 910.18
 
@@ -2068,8 +2060,10 @@ les petits mammifères.
 7.
 
 En vertu de l’ordonnance du 18 août 1999 concernant la banque de données
-sur le trafic des animaux84 (état le 26 octobre 1999), tout détenteur
+sur le trafic des animaux83 (état le 26 octobre 1999), tout détenteur
 d’animaux doit tenir la liste des animaux à onglons gardés dans son exploitation. Pour les autres animaux, des carnets de garde doivent être établis sous
+la forme d’un registre et rester en tout temps accessibles au siège de
+l’exploitation à l’autorité de contrôle et à l’organisme de certification.
 
 RS 916.404
 
@@ -2079,8 +2073,6 @@ RS 916.404
 
 Agriculture
 
-la forme d’un registre et rester en tout temps accessibles au siège de
-l’exploitation à l’autorité de contrôle et à l’organisme de certification.
 Ces carnets, qui visent à donner une description complète du système de
 gestion de cheptel, doivent contenir les indications suivantes:
 a. par espèce, les entrées d’animaux: origine et date d’entrée, période de
@@ -2128,15 +2120,13 @@ b. les certificats de conformité;
 c. les indications concernant la nature, la quantité et l’acquéreur du lot;
 d. les indications concernant l’origine, la nature et la quantité des marchandises, des ingrédients et des auxiliaires technologiques qui ont été
 livrés;
+e. la composition et le procédé de fabrication des produits transformés.
 
 Ordonnance sur l’agriculture biologique
 
-e.
 3.
 
 910.18
-
-la composition et le procédé de fabrication des produits transformés.
 
 Le transport est régi par les dispositions de la partie A, ch. 5 et 6.
 En recevant les produits, l’entreprise contrôle si l’emballage ou le récipient
@@ -2163,6 +2153,9 @@ propre usage peuvent être contrôlés par le chimiste cantonal dans le cadre de
 la procédure de contrôle ordinaire. Ils doivent satisfaire aux exigences de
 contrôle pertinentes.
 
+C.
+
+Commercialisation
 1.
 
 L’entreprise:
@@ -2180,11 +2173,6 @@ b. les certificats de conformité.
 3.
 
 Le transport est régi par les dispositions de la partie A, ch. 5 et 6.
-
-C.
-
-Commercialisation
-
 En recevant les produits, l’entreprise contrôle si l’emballage ou le récipient
 est fermé et si les informations prévues dans la partie A, ch. 5, sont fournies.
 S’il n’est pas certain que les produits concernés proviennent d’une entreprise
@@ -2197,9 +2185,9 @@ les doutes levés, à moins que les produits ne soient commercialisés sans réf
 
 Agriculture
 
-Annexe 285
+Annexe 284
 
-85
+84
 
 32
 
