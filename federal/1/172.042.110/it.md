@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20030101-it-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20040301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 15 ottobre 2002)
+del 27 ottobre 1999 (Stato 17 febbraio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 del Codice civile1 (CC);
 visto l’articolo 4 della legge federale del 4 ottobre 19742 a sostegno
 di provvedimenti per migliorare le finanze federali,3
 ordina:
-
 Art. 1
 
 Principio e campo d’applicazione
@@ -35,8 +34,9 @@ all’estero nella misura in cui tali autorità svolgono operazioni di stato civ
 disciplina inoltre gli emolumenti riscossi dall’Ufficio federale dello stato civile
 nell’ambito del rilascio d’informazioni circa l’ascendenza di figli concepiti grazie a
 donazioni di sperma (art. 26 dell’O del 4 dic. 20004 sulla medicina della procreazione).5
-2 I disborsi sono conteggiati separatamente, ma riscossi di norma contemporaneamente all’emolumento.
+2 I disborsi sono conteggiati separatamente, ma riscossi di norma contemporanea-
 
+mente all’emolumento.
 Art. 2
 
 Assoggettamento
@@ -76,10 +76,9 @@ Per. introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della pro
 1
 
 172.042.110
-
 Art. 3
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 Esenzione dall’emolumento
 
@@ -89,8 +88,8 @@ esentate dal pagamento di qualsiasi emolumento, a meno che la prestazione richie
 non sia fornita nel diretto interesse di un privato. Sono fatti salvi altri casi
 d’esenzione previsti dal diritto federale.
 2 I Cantoni possono prevedere di rinunciare in tutto o in parte agli emolumenti per la
-preparazione e la celebrazione del matrimonio se almeno uno dei fidanzati è domiciliato nel circondario dello stato civile interessato.
 
+preparazione e la celebrazione del matrimonio se almeno uno dei fidanzati è domiciliato nel circondario dello stato civile interessato.
 Art. 4
 
 Tariffe applicabili
@@ -124,6 +123,7 @@ Calcolo degli emolumenti
 
 di mezz’ora conta come mezz’ora.
 2 Se gli emolumenti sono calcolati in base al numero di pagine, ogni pagina iniziata
+
 conta come pagina intera.
 3 Se l’ordinanza fissa un minimo e un massimo, l’emolumento è segnatamente cal-
 
@@ -179,10 +179,9 @@ e.
 
 le spese per la locazione di un locale dei matrimoni diverso da quello ordinario.
 
-2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’arti-
-
-colo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
+2 Le autorità e le istituzioni esentate dal pagamento degli emolumenti secondo l’articolo 3 pagano i disborsi. Sono fatti salvi gli importi minimi e le spese di cui al capoverso 1 lettera a causate da una comunicazione diretta tra il fornitore e il beneficiario
 della prestazione.
+
 Art. 8
 
 Preventivo e conteggio delle spese
@@ -205,12 +204,13 @@ Decisione sull’emolumento e rimedi giuridici
 
 1 L’emolumento è deciso non appena la prestazione è stata fornita.
 2 La decisione può essere impugnata presso l’unità amministrativa superiore. Sono
+
 applicabili gli articoli 19 e 20 dell’ordinanza del 1° giugno 19536 sullo stato civile
 (OSC).
 3 Le decisioni relative agli emolumenti riscossi per il rilascio di informazioni sul
 
 registro dei donatori di sperma sono impugnabili conformemente alla legge del
-18 dicembre 19987 sulla procreazione con assistenza medica.8
+18 dicembre 19987 sulla medicina della procreazione.8
 
 6
 7
@@ -224,10 +224,9 @@ Introdotto dall’art. 27 dell’O del 4 dic. 2000 sulla medicina della procreaz
 3
 
 172.042.110
-
 Art. 11
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 Termine di pagamento
 
@@ -241,8 +240,8 @@ Incasso
 
 sente o le circostanze lo giustificano.
 2 All’estero gli emolumenti devono essere pagati nella moneta locale. Il corso del
-cambio è fissato dalle rappresentanze in base alle istruzioni del Dipartimento federale degli affari esteri.
 
+cambio è fissato dalle rappresentanze in base alle istruzioni del Dipartimento federale degli affari esteri.
 Art. 13
 
 Riduzione o condono di emolumenti
@@ -267,7 +266,8 @@ Art. 14
 Esecuzione forzata
 
 Le decisioni sugli emolumenti sono assimilate in tutta la Svizzera alle sentenze ai
-sensi dell’articolo 80 della legge federale sull’esecuzione e sul fallimento9.
+sensi dell’articolo 80 della legge federale dell'11 aprile 18899 sull’esecuzione e sul
+fallimento.
 Art. 15
 
 Prescrizione
@@ -284,6 +284,7 @@ Adeguamento degli emolumenti all’evoluzione dei prezzi
 
 generale dei prezzi, di norma ogni quattro anni per l’inizio dell’anno civile.
 2 Il Dipartimento procede all’adeguamento degli emolumenti prima di tale termine
+
 allorché l’indice svizzero dei prezzi al consumo è variato di oltre il 5 per cento
 rispetto all’ultima indicizzazione.
 3 Gli emolumenti sono arrotondati ai 5 franchi superiori o inferiori.
@@ -330,14 +331,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 12
 
 RS 172.041.14
-RS 191.11. La modificazione qui appresso è stata inserita nel testo menzionato.
+[RU 1985 294, 1988 1910, 1989 220, 1996 2976, 2000 1480, 2001 1370,
+2002 3151 art. 60 n. 4. RU 2004 815 art. 16].
 RS 211.112.1
 
 5
 
 172.042.110
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 Allegato 113
 (art. 4 lett. a)
@@ -395,6 +397,9 @@ Atto di famiglia
 – Per ogni persona supplementare diversa dal titolare del foglio
 del registro delle famiglie, in aggiunta
 
+25
+5
+
 2
 
 Attestazioni e certificati
@@ -403,8 +408,6 @@ Attestazioni e certificati
 
 Attestazione della cittadinanza rilasciata in casi urgenti
 
-25
-5
 30
 
 2.2
@@ -431,7 +434,8 @@ Copia completa di un’iscrizione figurante in un registro speciale
 
 3.2
 
-Copia che riproduce le annotazioni marginali relative a un cambiamento di nome
+Copia che riproduce le annotazioni marginali relative a un
+cambiamento di nome
 
 40
 
@@ -439,14 +443,14 @@ Copia che riproduce le annotazioni marginali relative a un cambiamento di nome
 3.3.1
 3.3.2
 
+13
+
+6
+
 Copia completa di un foglio del registro delle famiglie
 – Emolumento di base
 – Per ogni persona supplementare diversa dal titolare del foglio
 del registro delle famiglie, in aggiunta
-
-13
-
-6
 
 40
 5
@@ -494,13 +498,13 @@ corrispondente alla differenza dei costi di produzione può essere
 richiesto agli interessati a titolo di disborso.
 5.2
 
+6
+
 Verifica ed eventuale aggiornamento del libretto di famiglia
 effettuati indipendentemente dalla corrispondente iscrizione nel
 registro
 
 25
-
-6
 
 Altri modi di divulgazione di dati dello stato civile
 
@@ -533,18 +537,20 @@ parte del padre
 
 60
 
+7.2
+
 Ricevimento e registrazione del riconoscimento di un figlio da
 parte della madre straniera
 
 60
+
+7.3
 
 Ricevimento del consenso dei rappresentanti legali se l’autore del
 riconoscimento è minore o interdetto
 
 20
 
-7.2
-7.3
 8
 
 Dichiarazioni concernenti il cognome
@@ -557,18 +563,18 @@ procedura preparatoria del matrimonio
 
 50
 
-8.2
-
 Ricevimento della dichiarazione concernente il cognome portato
 dopo lo scioglimento del matrimonio
 
 50
 
+8.2
+
 7
 
 172.042.110
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
@@ -582,8 +588,8 @@ preparatoria del matrimonio
 9
 
 Prove di dati non controversi, compresa, se del caso,
-la domanda d’autorizzazione indirizzata all’autorità cantonale
-di vigilanza
+la domanda d’autorizzazione indirizzata all’autorità cantonale di
+vigilanza
 
 9.1
 
@@ -640,26 +646,24 @@ chiusura della procedura preparatoria, per ogni domanda
 
 40
 
-11.3
-
 Esame dell’ammissibilità dell’esecuzione della procedura
 preparatoria integralmente in forma scritta
 
 20
-
-11.4
 
 Svolgimento della procedura preparatoria integralmente in forma
 scritta
 
 60
 
-11.5
-
 Ricevimento del consenso al matrimonio da parte di un
 rappresentante legale
 
 20
+
+11.3
+11.4
+11.5
 
 8
 
@@ -750,13 +754,14 @@ Spostamenti effettuati in relazione a una prestazione soggetta a
 un emolumento, per mezz’ora di spostamento
 
 14
+15
+
+30
 
 Esame di casi in cui il diritto estero è o potrebbe essere
 applicabile al cognome
 
 30–150
-
-15
 
 Esame di documenti esteri che provoca un dispendio di lavoro di
 parecchio superiore rispetto all’esame di documenti svizzeri
@@ -771,22 +776,21 @@ all’interprete o al traduttore)
 
 20
 
+17
+
 Legalizzazione di una firma (eseguita indipendentemente dalla
 fornitura di un documento soggetto a emolumento)
 
 15
+
+18
 
 Preparazione di fotocopie (non certificate conformi) indipendentemente dalla confezione di documenti dello stato civile o di
 copie di documenti giustificativi, per pagina
 
 2
 
-17
-18
-
 14
-
-30
 
 RS 291
 
@@ -794,7 +798,7 @@ RS 291
 
 172.042.110
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 Fr.
 
@@ -901,6 +905,8 @@ avvenuto all’estero (art. 177d cpv. 2 OSC)
 Esame di una domanda d’autorizzazione di ricevere una dichiarazione come prova di dati non controversi in applicazione
 dell’articolo 41 CC
 
+50–200
+
 3
 
 Libretto di famiglia
@@ -908,8 +914,6 @@ Esame della domanda d’autorizzazione relativa al rilascio o
 all’aggiornamento del libretto di famiglia di una persona straniera
 
 4
-
-50–200
 
 20–100
 
@@ -930,19 +934,18 @@ presentata da fidanzati stranieri non domiciliati in Svizzera
 
 50–300
 
-5.2
-
 Esame della domanda d’autorizzazione di celebrare il matrimonio
 conformemente al diritto nazionale di uno dei fidanzati
 
 50–300
 
+5.2
 5.3
+
+15
 
 Esame della domanda d’autorizzazione di restituire i documenti
 giustificativi dell’incartamento del matrimonio
-
-15
 
 50
 
@@ -952,7 +955,7 @@ RS 211.112.1
 
 172.042.110
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 6
 
@@ -976,17 +979,17 @@ estero
 – Per ordinazione supplementare, presso un altro servizio,
 in aggiunta
 
-50
-
 40
 10
 
 Ricorsi abusivi contro decisioni di uffici dello stato civile
 Esame dei ricorsi temerari o sconsiderati
 
-50–500
-
 8
+
+50
+
+50–500
 
 Altre prestazioni
 
@@ -1026,8 +1029,6 @@ Recupero degli emolumenti non pagati
 Diffida scritta all’assogettato alla scadenza del termine di
 pagamento, per diffida (invio di tre diffide al massimo)
 
-15
-
 8.6
 
 Perizie e informazioni giuridiche, per mezz’ora
@@ -1041,13 +1042,14 @@ civile
 
 12
 
+15
 50–70
-
-In materia di stato civile
 
 172.042.110
 
-Allegato 3
+In materia di stato civile
+
+Allegato 316
 (art. 4 lett. c)
 
 Emolumenti per le prestazioni delle rappresentanze
@@ -1075,18 +1077,19 @@ Certificato di conformità di traduzioni affidate a terzi
 1.2
 
 Misure intese all’ottenimento di documenti di stato civile se una
-semplice domanda inviata all’autorità estera non è sufficiente, per
-mezz’ora
+semplice domanda inviata all’autorità estera non è sufficiente,
+per mezz’ora
 
-60
+75
 
 1.3
 
-Perizie effettuate su istruzione di uffici dello stato civile, di autorità cantonali di vigilanza o dell’Ufficio federale dello stato civile
-(ricerca di documentazione, indagini condotte per chiarire un
-fatto in relazione con una perizia ecc.) per mezz’ora
+Perizie effettuate su istruzione di uffici dello stato civile, di
+autorità cantonali di vigilanza o dell’Ufficio federale dello stato
+civile (ricerca di documentazione, indagini condotte per chiarire
+un fatto in relazione con una perizia ecc.), per mezz’ora
 
-60
+75
 
 2
 
@@ -1111,10 +1114,14 @@ matrimonio (ricevute conformemente all’art. 98 cpv. 3 CC)
 
 50
 
+3.2
+
 Ricevimento della dichiarazione concernente il cognome portato
 dopo lo scioglimento del matrimonio
 
 50
+
+3.3
 
 Ricevimento della dichiarazione concernente l’assoggettamento
 del cognome al diritto nazionale, se non è effettuata con la
@@ -1123,14 +1130,16 @@ esecuzione della procedura preparatoria del matrimonio
 
 50
 
-3.2
-3.3
+16
+
+Aggiornato giusta l’art. 17 dell’O del 28 gen. 2004 sulle tasse delle rappresentanze
+diplomatiche e consolari svizzere, in vigore dal 1° mar. 2004 (RS 191.11).
 
 13
 
 172.042.110
 
-Tasse e spese riscosse dall’Amministrazione federale
+Tasse e spese riscosse dall'Amministrazione federale
 
 4
 
@@ -1147,8 +1156,6 @@ l’assoggettamento del cognome al diritto nazionale
 
 50
 
-4.2
-
 Matrimonio previsto all’estero
 Ordinazione di un certificato di capacità matrimoniale nella
 misura in cui la rappresentanza riceve dichiarazioni relative alle
@@ -1156,6 +1163,8 @@ condizioni di matrimonio (effettuate conformemente all’art. 98
 cpv. 3 CC)
 
 50
+
+4.2
 
 III.
 
@@ -1165,11 +1174,11 @@ sono state assegnate incombenze di ufficiali dello stato civile
 
 14
 
-In materia di stato civile
-
 172.042.110
 
-Allegato 416
+In materia di stato civile
+
+Allegato 417
 (art. 4 lett. d)
 
 Emolumenti per le prestazioni dell’Ufficio federale
@@ -1220,6 +1229,12 @@ di autenticità di documenti già disponibili, presso una rappresentanza diploma
 – Per ogni ulteriore domanda presso un’altra rappresentanza,
 supplemento
 
+40
+15
+
+40
+15
+
 3
 
 Trasmissione di documenti
@@ -1227,12 +1242,6 @@ Trasmissione di documenti
 3.1 3.1.2
 
 ...
-
-40
-15
-
-40
-15
 
 3.2
 
@@ -1253,7 +1262,7 @@ stato civile
 Questo emolumento può essere soppresso se la decisione da
 trasmettere è resa gratuitamente.
 
-16
+17
 
 15
 
@@ -1265,9 +1274,9 @@ dal 1° gen. 2003 (RS 143.11).
 
 172.042.110
 
-4
+Tasse e spese riscosse dall'Amministrazione federale
 
-Tasse e spese riscosse dall’Amministrazione federale
+4
 
 Estratti completi o abbreviati di registri tenuti da rappresentanze
 svizzere all’estero, o loro duplicati, rilasciati su modulo
@@ -1302,9 +1311,9 @@ Atto di riconoscimento
 Perizie e informazioni giuridiche
 per mezz’ora
 
-6
-
 50–70
+
+6
 
 Altre prestazioni
 
@@ -1330,13 +1339,13 @@ pagina
 
 10
 
-6.4
-
 Recupero di emolumenti non pagati
 Diffida scritta all’assoggettato alla scadenza del termine di
 pagamento, per diffida (invio di tre diffide al massimo)
 
 15
+
+6.4
 
 7.
 
