@@ -4,18 +4,16 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/517_517_517"
 title: "Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni"
 lang: "it"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20020401-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+784.106.12
 Ordinanza del DATEC
 sulle tasse amministrative nel settore
 delle telecomunicazioni
-
-784.106.12
-
-del 22 dicembre 1997 (Stato 5 febbraio 2002)
+del 22 dicembre 1997 (Stato 18 marzo 2003)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -25,11 +23,10 @@ ordina:
 
 Capitolo 1: Disposizioni generali
 Art. 12
-1 Se le tasse amministrative sono calcolate secondo il tempo impiegato, la tariffa ora-
+1 Se le tasse amministrative sono calcolate secondo il tempo impiegato, la tariffa
 
-ria indicata comprende la quota dei costi globali imputabile all’oggetto della tassa
-amministrativa; questi ultimi includono, se del caso, le spese della Commissione
-federale delle comunicazioni (Commissione) e le spese dell’Ufficio federale delle
+oraria indicata comprende la quota dei costi globali imputabile all’oggetto della
+tassa amministrativa; questi ultimi includono, se del caso, le spese della Commissione federale delle comunicazioni (Commissione) e le spese dell’Ufficio federale delle
 comunicazioni (Ufficio federale) legate alla gestione delle frequenze.
 2 Salvo disposizioni speciali, per l’esame delle offerte l’autorità competente riscuote
 
@@ -78,16 +75,17 @@ e del tempo impiegato in base a una tariffa oraria di 280 franchi. Una tassa amm
 una concessione per il servizio universale (art. 3).
 3 L’autorità concedente può ridurre la tassa amministrativa riscossa dal richiedente
 
-che si ritira dalla procedura prima della decisione finale d’attribuzione di una concessione.
+che si ritira dalla procedura prima della decisione finale d’attribuzione di una
+concessione.
 Art. 26
 
 Concessioni per servizi di telecomunicazione
 
 1 Per il rilascio di una concessione per servizi di telecomunicazione, l’autorità con-
 
-cedente riscuote dal richiedente una tassa amministrativa minima di 290 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 290 franchi.7
+cedente riscuote dal richiedente una tassa amministrativa minima di 290 franchi,
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 290 franchi.7
 2 Per la modifica e la revoca della concessione, l’autorità concedente riscuote dal
-
 concessionario una tassa amministrativa, calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 290 franchi.
 3 Per la sorveglianza della concessione per servizi di telecomunicazione, l’Ufficio
@@ -121,8 +119,10 @@ Concessione per il servizio universale
 
 riscuote una tassa amministrativa minima di 100 000 franchi, calcolata secondo il
 tempo impiegato in base a una tariffa oraria di 280 franchi.
-2 Per la sorveglianza della concessione, l’Ufficio federale riscuote una tassa amministrativa annua di 200 000 franchi. In caso di rilascio di più concessioni per il servizio universale, la tassa amministrativa annua ammonta a 100 000 franchi per concessionario, alla quale si aggiunge una tassa amministrativa calcolata secondo il tempo
-impiegato in base a una tariffa oraria di 270 franchi.
+2 Per la sorveglianza della concessione, l’Ufficio federale riscuote una tassa amministrativa annua di 200 000 franchi. In caso di rilascio di più concessioni per il
+servizio universale, la tassa amministrativa annua ammonta a 100 000 franchi per
+concessionario, alla quale si aggiunge una tassa amministrativa calcolata secondo il
+tempo impiegato in base a una tariffa oraria di 270 franchi.
 3 Per la modifica e la revoca della concessione, l’autorità concedente riscuote dal
 
 concessionario una tassa amministrativa, calcolata secondo il tempo impiegato in
@@ -193,7 +193,8 @@ tariffa oraria di 200 franchi.
 concessionario una tassa amministrativa, calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 230 franchi. Sono fatte salve le tasse amministrative di
 cui al capoverso 3.
-3 Per l’assegnazione o la modifica di un collegamento in ponte radio (duplex o simplex), l’Ufficio federale riscuote dal concessionario una tassa amministrativa di:
+3 Per l’assegnazione o la modifica di un collegamento in ponte radio (duplex o
+simplex), l’Ufficio federale riscuote dal concessionario una tassa amministrativa di:
 
 a.
 
@@ -207,9 +208,10 @@ c.
 
 50 franchi per collegamento appartenente alla classe di frequenze 3.
 
-4 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio fede-
+4 Per
 
-rale riscuote dal concessionario, per ogni collegamento in ponte radio (duplex o
+la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio
+federale riscuote dal concessionario, per ogni collegamento in ponte radio (duplex o
 simplex), le seguenti tasse amministrative mensili:
 a.
 
@@ -236,10 +238,9 @@ oraria di 240 franchi.
 
 concessionario una tassa amministrativa, calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 290 franchi.
-3 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio fede-
-
-rale riscuote dal concessionario una tassa amministrativa annua di 250 franchi per
-stazione di base ma un minimo di 2000 franchi.
+3 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio
+federale riscuote dal concessionario una tassa amministrativa annua di 250 franchi
+per stazione di base ma un minimo di 2000 franchi.
 
 12
 13
@@ -268,7 +269,8 @@ secondo il tempo impiegato in base a una tariffa oraria di 300 franchi.17
 3 Per la modifica e la revoca della concessione, l’autorità concedente riscuote dal
 concessionario una tassa amministrativa, calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 300 franchi.18
-4 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio federale riscuote annualmente dai concessionari:
+4 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio
+federale riscuote annualmente dai concessionari:
 
 a.
 
@@ -281,12 +283,15 @@ b.
 per un servizio regionale, una tassa amministrativa di 225 franchi per
 regione e canale attribuito con una larghezza di banda ad alta frequenza inferiore o uguale a 25 kHz.19
 
-5 Nel caso di un canale con una larghezza di banda ad alta frequenza pari a un multiplo di 25 kHz, le tasse amministrative secondo il capoverso 4 sono moltiplicate per
-lo stesso coefficiente.
-6 Per un servizio di telecomunicazione mediante un sistema Digital European Cor-
+5 Nel caso di un canale con una larghezza di banda ad alta frequenza pari a un
+multiplo di 25 kHz, le tasse amministrative secondo il capoverso 4 sono moltiplicate
+per lo stesso coefficiente.
+6 Per
 
-dless Telecommunications (DECT) che funziona nella gamma delle frequenze 18801900 MHz, la tassa amministrativa per l’amministrazione e il controllo tecnico dello
-spettro delle frequenze ammonta a 100 franchi l’anno per stazione di base.20
+un servizio di telecomunicazione mediante un sistema Digital European
+Cordless Telecommunications (DECT) che funziona nella gamma delle frequenze
+1880-1900 MHz, la tassa amministrativa per l’amministrazione e il controllo tecnico
+dello spettro delle frequenze ammonta a 100 franchi l’anno per stazione di base.20
 Art. 621
 
 Concessioni per servizi di telecomunicazione fissi via satellite
@@ -356,10 +361,10 @@ tariffa oraria di 290 franchi.
 
 concessionario una tassa amministrativa calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 280 franchi.
-3 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio fede-
+3 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’Ufficio
+federale riscuote dal concessionario una tassa amministrativa annua di 110 franchi
+per canale attribuito.
 
-rale riscuote dal concessionario una tassa amministrativa annua di 110 franchi per
-canale attribuito.
 Art. 7
 
 Concessioni rilasciate nell’ambito della procedura di vendita all’asta
@@ -399,9 +404,10 @@ Impianti delle radiocomunicazioni aeronautiche, marittime
 o renane nonché impianti di radiodeterminazione a bordo di battelli
 della navigazione interna
 
-1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
+1 La tassa amministrativa unica per
 
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.26
+il rilascio della concessione ammonta a 50
+franchi. La tassa per la modifica della concessione ammonta a 25 franchi.26
 2 La tassa amministrativa mensile ammonta a 6 franchi.
 3 Per il controllo e il controllo supplementare di un impianto del servizio radiotele-
 
@@ -410,9 +416,10 @@ Art. 11
 
 Impianti di ricerca persone
 
-1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
+1 La tassa amministrativa unica per
 
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.27
+il rilascio della concessione ammonta a 50
+franchi. La tassa per la modifica della concessione ammonta a 25 franchi.27
 2 La tassa amministrativa mensile ammonta a 3 franchi.28
 
 Art. 12
@@ -462,10 +469,13 @@ Telecomunicazioni
 metà della tassa amministrativa unica di cui al capoverso 1. Se la concessione
 riguarda un collegamento senza filo (duplex o simplex), l’importo dovuto è identico
 all’importo della tassa amministrativa unica di cui al capoverso 1.30
-2 Se un impianto di radiocomunicazione secondo il capoverso 1 è utilizzato su fre-
+2 Se un impianto di radiocomunicazione secondo il capoverso
 
-quenze di diverse classi, deve essere pagata la tassa più alta.
-3 La tassa mensile per un impianto di radiocomunicazione ricetrasmittente, fatte salve le tasse previste al capoverso 7, ammonta a:
+1 è utilizzato su
+
+frequenze di diverse classi, deve essere pagata la tassa più alta.
+3 La tassa mensile per un impianto di radiocomunicazione ricetrasmittente, fatte
+salve le tasse previste al capoverso 7, ammonta a:
 
 a.
 
@@ -485,7 +495,8 @@ c.
 tasse amministrative di cui al capoverso 3.32
 5 Le tasse amministrative di cui al capoverso 3 per il traffico limitrofo e il traffico
 
-discosto si distinguono nel modo seguente in funzione della potenza irradiata equivalente (ERP) del trasmettitore:
+discosto si distinguono nel modo seguente in funzione della potenza irradiata
+equivalente (ERP) del trasmettitore:
 a.
 
 area limitrofa: le frequenze fino a 400 MHz con una ERP superiore a
@@ -505,9 +516,9 @@ un impianto di radiocomunicazione con una ERP inferiore o uguale a
 0,25 Watt, il concessionario paga la metà delle tasse amministrative dovute per il
 traffico limitrofo.34
 
-7 La tassa amministrativa mensile per un collegamento in ponte radio (duplex o sim-
+7 La tassa amministrativa mensile per un collegamento in ponte radio (duplex o
 
-plex), ammonta a:
+simplex), ammonta a:
 
 30
 
@@ -580,7 +591,8 @@ chi. La tassa per la modifica della concessione ammonta a 75 franchi.38
 3 Per una concessione per prove di impianti di radiocomunicazione, rilasciata per
 valutare servizi di telecomunicazione potenziali secondo l’articolo 32 capoverso 3
 dell’ordinanza del 6 ottobre 199740 sulla gestione delle frequenze e sulle concessioni
-di radiocomunicazione (OGC), si applica il sistema di calcolo delle tasse della relativa concessione di servizi.
+di radiocomunicazione (OGC), si applica il sistema di calcolo delle tasse della
+relativa concessione di servizi.
 
 36
 37
@@ -640,7 +652,8 @@ degli elementi d’indirizzo sono restituiti volontariamente dal loro titolare.
 2 Le tasse amministrative annue riscosse anticipatamente non sono rimborsate in
 
 caso di revoca degli elementi di indirizzo giusta l’articolo 11 capoverso 1 lettere b, c
-e d dell’ordinanza del 6 ottobre 199744 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni.
+e d dell’ordinanza del 6 ottobre 199744 concernente gli elementi d’indirizzo nel
+settore delle telecomunicazioni.
 Art. 19b45
 
 Riattribuzione immediata di elementi d’indirizzo
@@ -648,7 +661,8 @@ Riattribuzione immediata di elementi d’indirizzo
 Per la riattribuzione immediata di elementi d’indirizzo in casi eccezionali in virtù
 dell’articolo 7 capoverso 2 dell’ordinanza del 6 ottobre 199746 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, l’Ufficio federale riscuote dal
 richiedente una tassa amministrativa calcolata secondo il tempo impiegato in base a
-una tariffa oraria di 260 franchi, se le tasse amministrative per l’attribuzione di elementi d’indirizzo calcolate conformemente alle disposizioni del presente capitolo
+una tariffa oraria di 260 franchi, se le tasse amministrative per l’attribuzione di
+elementi d’indirizzo calcolate conformemente alle disposizioni del presente capitolo
 risultano eccessive.
 
 41
@@ -718,11 +732,13 @@ Numeri individuali
 
 dente una tassa amministrativa pari a 60 franchi.
 2 Per la gestione di un numero individuale, l’Ufficio federale riscuote dal titolare una
-tassa amministrativa annua pari a 12 franchi.
+tassa amministrativa annua pari a 12 franchi. Se il titolare rinuncia all’attribuzione
+nel corso dell’anno civile, la tassa amministrativa non è rimborsata pro rata.50
 3 Per la revoca di un numero individuale , l’Ufficio federale riscuote dal titolare una
-tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
+tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa
+oraria di 260 franchi.
 
-Art. 2250
+Art. 2251
 
 Numeri brevi
 
@@ -730,18 +746,18 @@ Numeri brevi
 
 una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa
 oraria di 260 franchi.
-2 Per la gestione di un numero breve, esso riscuote dal titolare una tassa amministra-
-
-tiva annua pari a 1500 franchi.
 47
 48
 49
 50
+51
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Nuovo testo
 giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 24 feb. 2003, in vigore dal 1° apr. 2003
+(RU 2003 475).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 11
@@ -750,9 +766,10 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 Telecomunicazioni
 
+2 Per la gestione di un numero breve, esso riscuote dal titolare una tassa amministrativa annua pari a 1500 franchi.
 3 Per la revoca di un numero breve, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
 
-Art. 22a51
+Art. 22a52
 
 Codice CS
 
@@ -763,21 +780,21 @@ base a una tariffa oraria di 260 franchi.
 2 Per la gestione di un codice CS, esso riscuote dal titolare una tassa amministrativa
 annua pari a 750 franchi.
 3 Per la revoca di un codice CS, esso riscuote dal titolare una tassa amministrativa,
-calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.52
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.53
 
-Art. 2353
+Art. 2354
 
-DNIC54
+DNIC55
 
 1 Per l’attribuzione di un decimo di un DNIC, l’Ufficio federale riscuote dal richie-
 
 dente una tassa amministrativa, calcolata secondo il tempo impiegato in base a una
-tariffa oraria di 260 franchi.55
-2 Per la gestione di un decimo di un DNIC, esso riscuote dal titolare una tassa am-
+tariffa oraria di 260 franchi.56
+2 Per la gestione di un decimo di un DNIC, esso riscuote dal titolare una tassa
 
-ministrativa annua di 1000 franchi.
+amministrativa annua di 1000 franchi.
 3 Per la revoca di un decimo di un DNIC, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.56
+260 franchi.57
 
 Art. 24
 
@@ -785,16 +802,14 @@ Nomi ADMD
 
 1 Per l’attribuzione di un nome ADMD, l’Ufficio federale riscuote dal richiedente
 
-una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.57
+una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.58
 2 Per la gestione di un nome ADMD, esso riscuote dal titolare una tassa amministrativa annua di 500 franchi.
-3 Per la revoca di un nome ADMD, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.58
 
-51
 52
 53
 54
-
 55
+
 56
 57
 58
@@ -812,23 +827,27 @@ telecomunicazioni (RS 784.104).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 Tasse amministrative
 
-Art. 25
-
 784.106.12
+
+3 Per la revoca di un nome ADMD, esso riscuote dal titolare una tassa amministra-
+
+tiva, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260
+franchi.59
+Art. 25
 
 Nomi PRMD
 
 1 Per l’attribuzione di un nome PRMD, l’Ufficio federale riscuote dal richiedente
 
-una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.59
+una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.60
 2 Per la gestione di un nome PRMD, esso riscuote dal titolare una tassa amministrativa annua di 100 franchi.
 3 Per la revoca di un nome PRMD, esso riscuote dal titolare una tassa amministra-
 
-tiva, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.60
+tiva, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260
+franchi.61
 Art. 26
 
 Nomi RDN
@@ -836,36 +855,26 @@ Nomi RDN
 1 Per l’attribuzione di un nome RDN, l’Ufficio federale riscuote dal richiedente una
 
 tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in
-base a una tariffa oraria di 260 franchi.61
+base a una tariffa oraria di 260 franchi.62
 2 Per la gestione di un nome RDN, esso riscuote dal titolare una tassa amministrativa
 annua di 100 franchi.
 3 Per la revoca di un nome RDN, esso riscuote dal titolare una tassa amministrativa,
 
-calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.62
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.63
 Art. 27
 
 Indirizzi NSAP
 
 1 Per l’attribuzione di un indirizzo NSAP, l’Ufficio federale riscuote dal richiedente
 
-una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.63
+una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.64
 2 Per la gestione di un indirizzo NSAP, esso riscuote dal richiedente una tassa
 amministrativa annua di 100 franchi.
 3 Per la revoca di un indirizzo NSAP, esso riscuote dal titolare una tassa ammini-
 
 strativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.64
-Art. 2865
+260 franchi.65
 
-ICD
-
-1 Per l’attribuzione di un ICD, l’Ufficio federale riscuote dal richiedente una tassa
-
-amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.
-2 Per la revoca di un ICD, esso riscuote dal titolare una tassa amministrativa, calco-
-
-lata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
 59
 60
 61
@@ -886,23 +895,34 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 784.106.12
 
-Art. 29
+Art. 2866
 
 Telecomunicazioni
+
+ICD
+
+1 Per l’attribuzione di un ICD, l’Ufficio federale riscuote dal richiedente una tassa
+
+amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
+260 franchi.
+2 Per la revoca di un ICD, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
+
+Art. 29
 
 Object identifier
 
 1 Per l’attribuzione di un identificateur d’objet, l’Ufficio federale riscuote dal richie-
 
 dente una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo
-impiegato in base a una tariffa oraria di 260 franchi.66
+impiegato in base a una tariffa oraria di 260 franchi.67
 2 Per la gestione di un object identifier, esso riscuote dal titolare una tassa ammini-
 
 strativa annua di 100 franchi.
-3 Per la revoca di un identificateur d’objet, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.67
+3 Per la revoca di un identificateur d’objet, esso riscuote dal titolare una tassa
+amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
+260 franchi.68
 
-Art. 3068
+Art. 3069
 
 IIN
 
@@ -910,9 +930,10 @@ IIN
 
 amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base
 a una tariffa oraria di 260 franchi.
-2 Per la revoca di un IIN, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
+2 Per la revoca di un IIN, esso riscuote dal titolare una tassa amministrativa,
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
 
-Art. 3169
+Art. 3170
 
 ISPC
 
@@ -922,18 +943,8 @@ amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in ba
 a una tariffa oraria di 260 franchi.
 2 Per la gestione di un ISPC, esso riscuote dal titolare una tassa amministrativa
 annua di 750 franchi.
-3 Per la revoca di un ISPC, esso riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
-
-Art. 32
-
-NSPC
-
-1 Per l’attribuzione di un NSPC, l’Ufficio federale riscuote dal richiedente una tassa
-
-amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base
-a una tariffa oraria di 260 franchi.70
-2 Per la gestione di un NSPC, esso riscuote dal titolare una tassa amministrativa
-annua di 100 franchi.
+3 Per la revoca di un ISPC, esso riscuote dal titolare una tassa amministrativa,
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
 
 66
 67
@@ -951,50 +962,48 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 Tasse amministrative
 
+Art. 32
+
 784.106.12
 
-3 Per la revoca di un NSPC, esso riscuote dal titolare una tassa amministrativa, cal-
+NSPC
 
-colata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.71
-Art. 32a72
+1 Per l’attribuzione di un NSPC, l’Ufficio federale riscuote dal richiedente una tassa
+
+amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base
+a una tariffa oraria di 260 franchi.71
+2 Per la gestione di un NSPC, esso riscuote dal titolare una tassa amministrativa
+annua di 100 franchi.
+3 Per la revoca di un NSPC, esso riscuote dal titolare una tassa amministrativa,
+
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.72
+Art. 32a73
 
 MNC
 
 1 Per l’attribuzione di un MNC, l’Ufficio federale riscuote dal richiedente una tassa
 
 amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in base
-a una tariffa oraria di 260 franchi.73
+a una tariffa oraria di 260 franchi.74
 2 Per la gestione di un MNC, esso riscuote dal titolare una tassa amministrativa
 annua di 100 franchi.
-3 Per la revoca di un MNC, esso riscuote dal titolare una tassa amministrativa, cal-
+3 Per la revoca di un MNC, esso riscuote dal titolare una tassa amministrativa,
 
-colata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.74
-Art. 32b75
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.75
+Art. 32b76
 
 Codice Interlock CUG
 
 1 Per l’attribuzione di un sedicesimo del codice Interlock CUG, l’Ufficio federale
 
 riscuote dal richiedente una tassa amministrativa minima di 520 franchi, calcolata
-secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.76
-2 Per la gestione di un sedicesimo del codice Interlock CUG, esso riscuote dal titolare una tassa amministrativa annua di 100 franchi.
+secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.77
+2 Per la gestione di un sedicesimo del codice Interlock CUG, esso riscuote dal
+titolare una tassa amministrativa annua di 100 franchi.
 3 Per la revoca di un sedicesimo del codice Interlock CUG, esso riscuote dal titolare
 
 una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa
-oraria di 260 franchi.77
-Art. 32c78
-
-T-MNC
-
-1 Per l’attribuzione di un T-MNC, l’Ufficio federale riscuote dal richiedente una
-
-tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in
-base a una tariffa oraria di 260 franchi.
-2 Per la gestione di un T-MNC, esso riscuote dal titolare una tassa amministrativa
-annua di 100 franchi.
-3 Per la revoca di un T-MNC, esso riscuote dal titolare una tassa amministrativa, cal-
-
-colata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
+oraria di 260 franchi.78
 
 71
 72
@@ -1006,24 +1015,36 @@ colata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
 78
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 386).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
-(RU 2001 2885).
+Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 15
 
 784.106.12
 
-Art. 32d79
+Art. 32c79
 
 Telecomunicazioni
+
+T-MNC
+
+1 Per l’attribuzione di un T-MNC, l’Ufficio federale riscuote dal richiedente una
+
+tassa amministrativa minima di 520 franchi, calcolata secondo il tempo impiegato in
+base a una tariffa oraria di 260 franchi.
+2 Per la gestione di un T-MNC, esso riscuote dal titolare una tassa amministrativa
+annua di 100 franchi.
+3 Per la revoca di un T-MNC, esso riscuote dal titolare una tassa amministrativa,
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 260 franchi.
+
+Art. 32d80
 
 Atti in relazione alla delega di compiti in materia di gestione
 d’elementi d’indirizzo
@@ -1053,6 +1074,21 @@ calcolata secondo il tempo impiegato, in base a una tariffa oraria di 260 franch
 6 Per la sorveglianza dei compiti delegati, l’Ufficio federale riscuote dal delegato
 una tassa amministrativa annua minima di 520 franchi, calcolata secondo il tempo
 impiegato in base a una tariffa oraria di 260 franchi.
+
+79
+80
+
+16
+
+Nuovo testo giusta il n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
+(RU 2001 2885).
+Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° apr. 2002
+(RU 2002 211).
+
+Tasse amministrative
+
+784.106.12
+
 7 Per la revoca di un’autorizzazione o la disdetta di un contratto che permettono di
 
 assumere un compito delegato, l’Ufficio federale riscuote dal delegato una tassa
@@ -1066,44 +1102,30 @@ Codice del fabbricante
 
 l’attribuzione di un codice del fabbricante, l’Ufficio federale riscuote dal
 richiedente una tassa amministrativa minima di 520 franchi, calcolata secondo il
-tempo impiegato in base a una tariffa oraria di 260 franchi.80
+tempo impiegato in base a una tariffa oraria di 260 franchi.81
 2 Per la gestione di un codice del fabbricante, esso riscuote dal titolare una tassa
 
 amministrativa annua di 100 franchi.
-
-79
-80
-
-16
-
-Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 211).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-
-Tasse amministrative
-
-784.106.12
-
 3 Per la revoca di un codice del fabbricante, esso riscuote dal titolare una tassa
 
 amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.81
-Art. 3482
+260 franchi.82
+Art. 3483
 
 Codice di esercente
 
 1 Per l’attribuzione di un codice di esercente, l’Ufficio federale riscuote dal richie-
 
 dente una tassa amministrativa minima di 520 franchi, calcolata secondo il tempo
-impiegato in base a una tariffa oraria di 260 franchi.83
+impiegato in base a una tariffa oraria di 260 franchi.84
 2 Per la gestione di un codice di esercente, esso riscuote dal titolare una tassa amministrativa annua di 100 franchi.
 3 Per la revoca di un codice di esercente, esso riscuote dal titolare una tassa ammini-
 
 strativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-260 franchi.84
+260 franchi.85
 
 Capitolo 5: Impianti di telecomunicazione
-Art. 3585
+Art. 3586
 
 Omologazione di impianti di telecomunicazione
 
@@ -1117,12 +1139,33 @@ secondo il tempo impiegato in base a una tariffa oraria di 240 franchi.
 la modifica dell’omologazione di un impianto di telecomunicazione, esso
 riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato
 in base a una tariffa oraria di 240 franchi.
+
+81
+82
+83
+84
+85
+86
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+17
+
+784.106.12
+
+Telecomunicazioni
+
 3 Per
 
 la revoca dell’omologazione di un impianto di telecomunicazione, esso
 riscuote dal titolare una tassa amministrativa, calcolata secondo il tempo impiegato
 in base a una tariffa oraria di 240 franchi.
-Art. 3686
+Art. 3687
 
 Notifica degli impianti di radiocomunicazione
 
@@ -1136,34 +1179,14 @@ Modifica di un contrassegno
 Per la modifica di un contrassegno di impianti di telecomunicazione omologati,
 l’Ufficio federale riscuote dal titolare dell’omologazione una tassa amministrativa di
 250 franchi.
-81
-82
-83
-84
-85
-86
-
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-
-17
-
-784.106.12
-
-Art. 3887
-
-Telecomunicazioni
+Art. 3888
 
 Autorizzazione di prova
 
 Per l’autorizzazione di installazione e di esercizio di un impianto collegato per filo a
 scopo di prova tecnica, l’Ufficio federale riscuote dal richiedente una tassa amministrativa minima di 120 franchi, calcolata secondo il tempo impiegato in base a una
 tariffa oraria di 240 franchi.
-Art. 3988
+Art. 3989
 
 Annuncio di fiere specializzate
 
@@ -1172,40 +1195,28 @@ terminali di telecomunicazione collegati per filo sono oggetto di dimostrazioni,
 l’Ufficio federale riscuote dall’organizzatore della fiera una tassa amministrativa
 minima di 120 franchi, calcolata secondo il tempo impiegato in base a una tariffa
 oraria di 240 franchi.
-Art. 4089
+Art. 4090
 
 Perizia sulla conformità degli impianti di telecomunicazione
 
-Per una perizia sulla conformità degli impianti di telecomunicazione, l’Ufficio federale riscuote dal richiedente una tassa amministrativa minima di 480 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 240 franchi.
-Art. 4190
+Per una perizia sulla conformità degli impianti di telecomunicazione, l’Ufficio
+federale riscuote dal richiedente una tassa amministrativa minima di 480 franchi,
+calcolata secondo il tempo impiegato in base a una tariffa oraria di 240 franchi.
+Art. 4191
 
 Controllo ulteriore
 
-1 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è con-
+1 Se
 
-forme alle esigenze di cui agli articoli 3b, 5, 5a e 26 OIT, l’Ufficio federale riscuote
-dalla persona controllata una tassa amministrativa minima di 240 franchi, calcolata
-secondo il tempo impiegato in base a una tariffa oraria di 240 franchi.
-2 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è con-
-
-forme, esso riscuote dalla persona controllata una tassa amministrativa minima di
-480 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di
-240 franchi, per l’esame della conformità e la decisione di non conformità. È fatto
-salvo l’articolo 45b.
-Art. 4291
-
-Decisione in vista dell’eliminazione delle interferenze
-
-Per una decisione in vista dell’eliminazione delle interferenze nel traffico delle telecomunicazioni o nella radiodiffusione, l’Ufficio federale riscuote dall’esercente
-dell’impianto di telecomunicazione che è all’origine dell’interferenza una tassa
-amministrativa minima di 560 franchi, calcolata secondo il tempo impiegato in base
-a una tariffa oraria di 280 franchi.
-
+il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è
+conforme alle esigenze di cui agli articoli 3b, 5, 5a e 26 dell’O del 6 ott. 1997 sugli
+impianti di telecomunicazioni92, l’Ufficio federale riscuote dalla persona controllata
 87
 88
 89
 90
 91
+92
 
 18
 
@@ -1214,32 +1225,51 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+[RU 1997 2853, 1999 370, 2000 1058 3012, 2002 2086 art. 32]. Vedi ora l’O del
+14 giu. 2002 (RS 748.101.2).
 
 Tasse amministrative
 
-Art. 4392
-
 784.106.12
+
+una tassa amministrativa minima di 240 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 240 franchi.
+2 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è
+conforme, esso riscuote dalla persona controllata una tassa amministrativa minima di
+480 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di
+240 franchi, per l’esame della conformità e la decisione di non conformità. È fatto
+salvo l’articolo 45b.
+
+Art. 4293
+
+Decisione in vista dell’eliminazione delle interferenze
+
+Per una decisione in vista dell’eliminazione delle interferenze nel traffico delle
+telecomunicazioni o nella radiodiffusione, l’Ufficio federale riscuote dall’esercente
+dell’impianto di telecomunicazione che è all’origine dell’interferenza una tassa
+amministrativa minima di 560 franchi, calcolata secondo il tempo impiegato in base
+a una tariffa oraria di 280 franchi.
+Art. 4394
 
 Partecipazione alla valutazione di domande di accreditamento
 
 Per le perizie svolte nell’ambito della valutazione delle domande di accreditamento,
 l’Ufficio federale riscuote dal Servizio d’accreditamento svizzero una tassa amministrativa, calcolata secondo il tempo impiegato in base a una tariffa oraria di
 240 franchi.
-Art. 4493
+Art. 4495
 
 Determinazione delle serie di prove radio essenziali
 
-Per la determinazione delle serie di prove radio essenziali nell’ambito della procedura del controllo di fabbricazione interno, e per le prove specifiche, l’Ufficio federale riscuote dal richiedente una tassa amministrativa, calcolata secondo il tempo
-impiegato in base a una tariffa oraria di 240 franchi.
-Art. 44a94
+Per la determinazione delle serie di prove radio essenziali nell’ambito della procedura del controllo di fabbricazione interno, e per le prove specifiche, l’Ufficio
+federale riscuote dal richiedente una tassa amministrativa, calcolata secondo il
+tempo impiegato in base a una tariffa oraria di 240 franchi.
+Art. 44a96
 
 Esame del dossier tecnico di fabbricazione
 
 Per l’esame del dossier tecnico di fabbricazione, l’Ufficio federale riscuote dal
 richiedente una tassa amministrativa, calcolata secondo il tempo impiegato in base a
 una tariffa oraria di 240 franchi.
-Art. 4595
+Art. 4597
 
 Certificato di garanzia qualità totale
 
@@ -1247,22 +1277,33 @@ Per il rilascio di un certificato di garanzia qualità totale, l’Ufficio feder
 dal richiedente una tassa amministrativa, calcolata secondo il tempo impiegato in
 base a una tariffa oraria di 240 franchi.
 
-Capitolo 5a:96 Informazioni e altri compiti amministrativi
-Art. 45a97
-
-Informazioni e altre prestazioni dell’Ufficio federale
-
-1 L’Ufficio federale può riscuotere tasse amministrative, calcolate secondo il tempo
-
-impiegato in base a una tariffa oraria di 220 franchi, per:
-
-92
 93
 94
 95
 96
 97
 
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Nuovo testo
+giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+19
+
+784.106.12
+
+Telecomunicazioni
+
+Capitolo 5a:98 Informazioni e altri compiti amministrativi
+Art. 45a99
+
+Informazioni e altre prestazioni dell’Ufficio federale
+
+1 L’Ufficio federale può riscuotere tasse amministrative, calcolate secondo il tempo
+
+impiegato in base a una tariffa oraria di 220 franchi, per:
 a.
 
 la redazione di pareri legali e la fornitura d’informazioni giuridiche;
@@ -1280,20 +1321,6 @@ d.
 altri atti amministrativi, in particolare concernenti la consultazione di documenti, l’obbligo d’informazione giusta l’articolo 13 LTC e l’eventuale
 lavoro supplementare in relazione all’articolo 59 LTC.
 
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Nuovo testo
-giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-
-19
-
-784.106.12
-
-Telecomunicazioni
-
 2 Se le informazioni comportano un carico rilevante di lavoro, l’Ufficio federale
 
 informa anticipatamente il richiedente circa l’ammontare approssimativo della tassa.
@@ -1305,7 +1332,7 @@ mente.
 autorità della Confederazione e, in caso di reciprocità, dei Cantoni e dei
 Comuni sono esonerate dal pagamento della tassa amministrativa di cui al capoverso
 1 se la prestazione è destinata a un loro proprio uso.
-Art. 45b98
+Art. 45b100
 
 Provvedimenti e sanzioni amministrative
 
@@ -1324,12 +1351,29 @@ Esecuzione e delega
 
 a.
 
-la consultazione degli accordi e delle decisioni in materia di interconnessione (art. 42 cpv. 2 dell’ordinanza del 6 ottobre 199799 sui servizi di telecomunicazione);
+98
+99
+100
+101
+
+20
+
+la consultazione degli accordi e delle decisioni in materia di interconnessione (art. 42 cpv. 2 dell’ordinanza del 6 ottobre 1997101 sui servizi di telecomunicazione);
+
+Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+[RU 1997 2833, 2000 1044. RU 2001 2759 art. 83]. Vedi ora l’O del 31 ott. 2001
+(RS 784.101.1).
+
+Tasse amministrative
+
+784.106.12
 
 b.
 
 i costi derivanti dagli accertamenti necessari a stabilire la causa delle interferenze nel traffico delle telecomunicazioni e nella radiodiffusione (art. 16
-capoverso 2 OGC100);
+capoverso 2 OGC102);
 
 c.
 
@@ -1338,7 +1382,7 @@ gli esami per operatore delle radiocomunicazioni;
 d.
 
 i costi derivanti dal mancato invio da parte del concessionario delle indicazioni necessarie per il calcolo della tassa (art. 3 cpv. 2 dell’ordinanza del 6
-ottobre 1997101 sulle tasse nel settore delle telecomunicazioni);
+ottobre 1997103 sulle tasse nel settore delle telecomunicazioni);
 
 e.
 
@@ -1349,25 +1393,8 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFTCE del 17 settembre 1993102 sugli impianti d’utente è abrogata.
-
-98
-99
-
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-[RU 1997 2833, 2000 1044. RU 2001 2759 art. 83]. Vedi ora l’O del 31 ott. 2001
-(RS 784.101.1).
-100 RS 784.102.1
-101 RS 784.106
-102 [RU 1993 2796, 1995 5504]
-
-20
-
-Tasse amministrative
-
+L’ordinanza del DFTCE del 17 settembre 1993104 sugli impianti d’utente è abrogata.
 Art. 48
-
-784.106.12
 
 Disposizioni transitorie
 
@@ -1379,6 +1406,14 @@ Art. 49
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+102
+103
+104
+
+RS 784.102.1
+RS 784.106
+[RU 1993 2796, 1995 5504]
 
 21
 
