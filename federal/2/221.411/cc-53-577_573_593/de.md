@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/53/577_573_593"
 title: "Handelsregisterverordnung vom 7. Juni 1937 (HRegV)"
 short: "HRegV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Handelsregisterverordnung
 221.411
 
 (HRegV)1
-vom 7. Juni 1937 (Stand am 1. Juni 2004)
+vom 7. Juni 1937 (Stand am 14. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 929, 936 und 936a des Obligationenrechts (OR)2
@@ -101,8 +101,8 @@ Beschwerde erhoben werden (Art. 98a Abs. 1 des Bundesrechtspflegegesetzes vom 16
 5 Die
 
 kantonalen Aufsichtsbehörden teilen ihre Verfügungen und
-Entscheidungen dem Eidgenössischen Amt für das Handelsregister
-mit. Blosse Ermächtigungen sind ausgenommen.8
+Entscheidungen dem eidgenössischen Amt für das Handelsregister
+(eidgenössisches Amt) mit. Blosse Ermächtigungen sind ausgenommen.8
 
 Art. 4
 Oberaufsicht
@@ -110,14 +110,13 @@ Oberaufsicht
 1 Das Eidgenössische Justiz- und Polizeidepartement übt die Oberauf-
 
 sicht über die Handelsregisterführung in den Kantonen aus und lässt
-durch das ihm unterstellte Eidgenössische Amt für das Handelsregister
-Inspektionen vornehmen.
+durch das ihm unterstellte eidgenössische Amt Inspektionen vornehmen.
 2 Registerführer, die ihre Obliegenheiten nicht ordnungsgemäss erfül-
 
 len, sind auf Verlangen des Departements zur Verantwortung zu ziehen und in schweren Fällen ihres Amtes zu entheben.
-3 Das Eidgenössische Amt für das Handelsregister kann den kantona-
+3 Das eidgenössische Amt kann den kantonalen Behörden allgemeine
 
-len Behörden allgemeine Weisungen zwingender Natur in Handelsregistersachen erteilen.9
+Weisungen zwingender Natur in Handelsregistersachen erteilen.9
 
 6
 7
@@ -143,11 +142,9 @@ Rechtschutz
 
 1 Gegen Entscheide und Verfügungen letzter kantonaler Instanzen und
 
-gegen Verfügungen des Eidgenössischen Amtes für das Handelsregister kann Verwaltungsgerichtsbeschwerde erhoben werden (Art. 97 und
-98 Bst. g OG11). Vorbehalten bleibt die Beschwerde an die Eidgenössische Rekurskommission für geistiges Eigentum gegen Verfügungen
-des Eidgenössischen Amtes für das Handelsregister über die Unzulässigkeit einer Firmenbezeichnung oder des Namens von Vereinen und
-Stiftungen (Art. 36 Abs. 2 des Markenschutzgesetzes vom 28. August
-199212).
+gegen Verfügungen des eidgenössischen Amtes kann Verwaltungsgerichtsbeschwerde erhoben werden (Art. 97 und 98 Bst. g OG11).
+Vorbehalten bleibt die Beschwerde an die Eidgenössische Rekurskommission für geistiges Eigentum gegen Verfügungen des eidgenössischen Amtes über die Unzulässigkeit einer Firmenbezeichnung oder
+des Namens von Vereinen und Stiftungen (Art. 36 Abs. 2 des Markenschutzgesetzes vom 28. August 199212).
 2 Das Bundesamt für Justiz ist zur Verwaltungsgerichtsbeschwerde an
 
 das Bundesgericht und zu den kantonalen Rechtsmitteln gegen Entscheide der kantonalen Aufsichtsbehörden berechtigt (Art. 103 Bst. b
@@ -156,7 +153,8 @@ Art. 6
 Dienststunden
 
 Die Amtsräume des Handelsregisters sind an jedem Werktage während
-der durch die kantonalen Behörden zu bestimmenden Stunden offenzuhalten.
+der durch die kantonalen Behörden zu bestimmenden Stunden offen zu
+halten.
 Art. 7 14
 
 Sprache des
@@ -175,9 +173,9 @@ Art. 8
 Korrektheit der
 Eintragungen
 
-1 Die Eintragungen sind sorgfältig von Hand oder mit der Schreibma-
+1 Die Eintragungen sind sorgfältig von Hand oder mit der Schreib-
 
-schine vorzunehmen. Korrekturen auf chemischem oder mechanischem Wege oder durch Zwischenschriften sind untersagt.
+maschine vorzunehmen. Korrekturen auf chemischem oder mechanischem Wege oder durch Zwischenschriften sind untersagt.
 2 Schriftfehler können am Rande berichtigt werden; Berichtigungen
 
 sind zu beglaubigen.
@@ -377,7 +375,7 @@ Form des
 Tagebuches
 
 Die Tagebucheintragungen sind auf lose Blätter aufzunehmen, die
-fortlaufend zu numerieren, geordnet aufzubewahren und jahrgangweise einzubinden sind. Bei weniger als 200 Eintragungen im Jahr
+fortlaufend zu nummerieren, geordnet aufzubewahren und jahrgangweise einzubinden sind. Bei weniger als 200 Eintragungen im Jahr
 sind die Blätter mindestens alle fünf Jahre einzubinden.
 Art. 15a28
 
@@ -391,10 +389,8 @@ als Kartothek geführt.
 
 Verzeichnisse können als Aufzeichnungen auf elektronischen
 Datenträgern geführt werden, sofern die Eintragungen, einschliesslich
-die Änderungen und Löschungen, jederzeit lesbar gemacht und ausgedruckt werden können. Ausnahmsweise kann das Eidgenössische
-Amt für das Handelsregister unter den gleichen Voraussetzungen die
-Führung des Hauptregisters mittels elektronischer Datenverarbeitung
-gestatten.
+die Änderungen und Löschungen, jederzeit lesbar gemacht und ausgedruckt werden können. Ausnahmsweise kann das eidgenössische
+Amt unter den gleichen Voraussetzungen die Führung des Hauptregisters mittels elektronischer Datenverarbeitung gestatten.
 
 24
 25
@@ -429,10 +425,12 @@ Registerführer unterschriftlich zu beglaubigen.
 
 Kartenregister
 
-1 Die Führung von Kartenregistern bedarf der Genehmigung des Eid-
+1 Die
 
 Art. 17
-genössischen Amtes für das Handelsregister.
+Führung von Kartenregistern bedarf der Genehmigung des
+eidgenössischen Amtes.
+
 2 Wird ein Kartenregister nicht zuverlässig geführt, so kann das Eid-
 
 genössische Justiz- und Polizeidepartement die Ersetzung durch die
@@ -554,9 +552,10 @@ b. Geschäftslokal, Angaben
 persönlicher
 Natur
 
-Die Änderung des Geschäftslokals (der Adresse) bei gleichbleibendem
-Sitz kann durch einen im Handelsregister eingetragenen Unterschriftsberechtigten der Firma und die Änderung der Angaben über Namen,
-Heimatort (Staatsangehörigkeit) oder Wohnort einer im Handelsregister eingetragenen Person durch letztere selbst angemeldet werden.
+Die Änderung des Geschäftslokals (der Adresse) bei gleich bleibendem Sitz kann durch einen im Handelsregister eingetragenen Unterschriftsberechtigten der Firma und die Änderung der Angaben über
+Namen, Heimatort (Staatsangehörigkeit) oder Wohnort einer im Handelsregister eingetragenen Person durch letztere selbst angemeldet
+werden.
+Art. 25a31
 
 Ausscheiden
 einer eintragungspflichtigen
@@ -564,7 +563,6 @@ Person
 
 1 Meldet eine juristische Person das Ausscheiden einer eintragungs-
 
-Art. 25a31
 pflichtigen Person beim Handelsregister zur Eintragung nicht an, so
 kann der Betroffene 30 Tage nach dem Ausscheiden die Löschung
 selbst anmelden. Er muss dazu die erforderlichen Belege einreichen.
@@ -608,8 +606,7 @@ Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
 Art. 2832
-Anmeldungsbelege.
-Beglaubigung
+Anmeldungsbelege
 
 1 Am Schluss der Eintragung sind die Belege einzeln aufzuführen.
 2 Beruhen die einzutragenden Tatsachen auf Beschlüssen oder Wahlen
@@ -638,7 +635,9 @@ Handelsgesellschaften und
 juristische
 Personen
 
-Über Handelsgesellschaften und juristische Personen, die sich ausserhalb des Registerbezirks, in dem sie ihren Sitz haben, als Kommanditäre an Kommanditgesellschaften oder als Mitglieder von Gesellschaften mit beschränkter Haftung beteiligen, ist ein Auszug aus dem Handelsregister und, wenn ein solcher nicht erhältlich ist, ein ihm gleichwertiger Ausweis über ihren rechtlichen Bestand beizubringen.
+Über Handelsgesellschaften und juristische Personen, die sich ausserhalb des Registerbezirks, in dem sie ihren Sitz haben, als Kommanditäre an Kommanditgesellschaften oder als Mitglieder von Gesellschaften mit beschränkter Haftung beteiligen, ist ein Auszug aus dem
+Handelsregister und, wenn ein solcher nicht erhältlich ist, ein ihm
+gleichwertiger Ausweis über ihren rechtlichen Bestand beizubringen.
 Art. 3033
 
 Im Ausland
@@ -686,12 +685,15 @@ Art. 32
 führer Einspruch gegen eine vollzogene Eintragung, so sind sie an den
 Richter zu weisen, es sei denn, dass sie sich auf Vorschriften berufen,
 die von der Registerbehörde von Amtes wegen zu beobachten sind.
-2 Wird ein privatrechtlicher Einspruch gegen eine noch nicht vollzo-
+2 Wird
 
-gene Eintragung erhoben, so hat der Registerführer dem Einsprechenden eine nach dem kantonalen Prozessrecht genügende Frist zur Erwirkung einer vorsorglichen Verfügung des Richters einzuräumen. Wenn
-innert dieser Frist der Richter die Eintragung nicht untersagt, so ist sie
-vorzunehmen, sofern im übrigen ihre Voraussetzungen erfüllt sind.
+ein privatrechtlicher Einspruch gegen eine noch nicht vollzogene Eintragung erhoben, so hat der Registerführer dem Einsprechenden eine nach dem kantonalen Prozessrecht genügende Frist zur
+Erwirkung einer vorsorglichen Verfügung des Richters einzuräumen.
+Wenn innert dieser Frist der Richter die Eintragung nicht untersagt, so
+ist sie vorzunehmen, sofern im Übrigen ihre Voraussetzungen erfüllt
+sind.
 Art. 33
+
 Löschungen und
 Änderungen
 
@@ -749,7 +751,8 @@ dem Zeitpunkt der Löschung der betreffenden Firma gestattet. Die eingegangenen 
 3 Der
 
 Registerführer hat über die Bücher, Verzeichnisse und den
-Aktenbestand seines Amtes ein Archivverzeichnis zu führen. Das Eidgenössische Amt für das Handelsregister kann Ausnahmen bewilligen.
+Aktenbestand seines Amtes ein Archivverzeichnis zu führen. Das
+eidgenössische Amt kann Ausnahmen bewilligen.
 Art. 37
 
 Edition von
@@ -758,12 +761,12 @@ Akten
 1 Die Bücher und Verzeichnisse dürfen nicht herausgegeben werden,
 
 die zu einer Eintragung gehörenden Akten nur auf Befehl des Richters
-oder der Staatsanwaltschaft, auf Verlangen der kantonalen Aufsichtsbehörde oder des Eidgenössischen Amtes für das Handelsregister, in
-allen Fällen gegen Empfangsbescheinigung.
+oder der Staatsanwaltschaft, auf Verlangen der kantonalen Aufsichtsbehörde oder des eidgenössischen Amtes, in allen Fällen gegen Empfangsbescheinigung.
 2 Um einer Behörde oder Amtsstelle die verlangte Einsichtnahme in
 
 bestimmte Akten zu ermöglichen, kann der Registerführer diese einem
-andern Registeramt oder dem Eidgenössischen Amt für das Handelsregister für wenige Tage zustellen.
+andern Registeramt oder dem eidgenössischen Amt für wenige Tage
+zustellen.
 
 3. Besondere Bestimmungen über den Registerinhalt
 Art. 38
@@ -899,8 +902,8 @@ ausschliesslichen Gebrauch.
 Art. 4739
 Firmengebrauchspflicht
 
-Auf Briefen, Bestellscheinen und Rechnungen sowie in Bekanntmachungen ist die im Handelsregister eingetragene Firma vollständig und
-unverändert anzugeben. Zusätzlich können Kurzbezeichnungen,
+Auf Briefen, Bestellscheinen und Rechnungen sowie in Bekanntmachungen ist die im Handelsregister eingetragene Firma vollständig
+und unverändert anzugeben. Zusätzlich können Kurzbezeichnungen,
 Logos, Geschäftsbezeichnungen, Enseignes und ähnliche Angaben
 verwendet werden.
 Art. 4840
@@ -970,9 +973,6 @@ Rechtsform möglich ist (Art. 161 Abs. 1 des BG vom 18. Dez. 198743
 stellung unter das schweizerische Recht auch ohne Berücksichtigung
 des ausländischen Rechts zulassen, insbesondere wenn erhebliche
 schweizerische Interessen es erfordern (Art. 161 Abs. 1 IPRG).45
-3 Eine
-
-Gesellschaft, die nach schweizerischem Recht eintragungspflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
 
 41
 42
@@ -998,10 +998,13 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
+3 Eine
 
+Gesellschaft, die nach schweizerischem Recht eintragungspflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
 dass sie den Mittelpunkt der Geschäftstätigkeit in die Schweiz verlegt
 und sich dem schweizerischen Recht angepasst hat.
 Art. 50a46
+
 b. Besondere
 Belege
 
@@ -1280,8 +1283,8 @@ Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
 
-welche die Eintragung verlangt haben, sowie dem Eidgenössischen
-Amt für das Handelsregister mit.55 56
+welche die Eintragung verlangt haben, sowie dem eidgenössischen
+Amt mit.55 56
 2 ...57
 3 ...58
 
@@ -1319,7 +1322,7 @@ Die Aufsichtsbehörde büsst den Fehlbaren.59
 
 terführer die Angelegenheit der kantonalen Aufsichtsbehörde. Diese
 prüft die Verhältnisse und entscheidet unverzüglich. Sie teilt den Entscheid mit Begründung den Anmeldepflichtigen, den Dritten, welche
-die Änderung oder die Löschung verlangt haben, sowie dem Eidgenössischen Amt für das Handelsregister mit.60 61
+die Änderung oder die Löschung verlangt haben, sowie dem eidgenössischen Amt mit.60 61
 
 55
 56
@@ -1421,17 +1424,15 @@ Ergänzungs- und Ausführungserlasse zum OR
 
 IV. Konkurse und amtliche Löschungen
 Art. 64
-1. Konkurs und
+1 Fällt der Inhaber einer Einzelfirma in Konkurs oder wird eine Gesell1. Konkurs und
 Nachlassvertrag
-mit Vermögensabtretung
-a. Eintragung
-
-1 Fällt der Inhaber einer Einzelfirma in Konkurs oder wird eine Gesell-
-
 schaft durch Konkurs aufgelöst, so hat der Registerführer gestützt auf
-die Mitteilung des Konkursrichters hierüber eine Änderung einzutragen, unter Erwähnung des Datums des Konkurserkenntnisses. Wird
+mit Vermögensabtretung die Mitteilung des Konkursrichters hierüber eine Änderung einzutraa. Eintragung
+
+gen, unter Erwähnung des Datums des Konkurserkenntnisses. Wird
 eine besondere Konkursverwaltung eingesetzt, so ist sie gestützt auf
 die Mitteilung des Konkursamtes einzutragen.
+
 2 Der
 
 Abschluss eines gerichtlichen Nachlassvertrages mit Vermögensabtretung wird ebenfalls eingetragen. Die Liquidationskommission hat die Eintragung anzumelden und der Anmeldung einen beglaubigten Auszug aus dem Nachlassvertrag und das Dispositiv des Urteils
@@ -1769,10 +1770,13 @@ Hauptniederlassung
 Sitzverlegung innerhalb seines Registerbezirkes dem Registerführer
 der Hauptniederlassung von Amtes wegen unverzüglich einen Auszug
 zu übermitteln. Gestützt auf diesen hat der Registerführer am Hauptsitz die entsprechenden Tatsachen vorzumerken.80
-2 Von der Eintragung im Tagebuch sendet der Registerführer dem Eid-
+2 Von
 
-genössischen Amt für das Handelsregister eine Abschrift zur Kenntnisnahme; sie wird nicht veröffentlicht.
+der Eintragung im Tagebuch sendet der Registerführer dem
+eidgenössischen Amt eine Abschrift zur Kenntnisnahme; sie wird nicht
+veröffentlicht.
 Art. 77
+
 Löschung von
 Zweigniederlassungen
 
@@ -1936,7 +1940,7 @@ i.
 
 die Unterschrift der Gründer oder ihrer Vertreter.
 
-2 Er prüft im weiteren, ob die Nationalitäts- und Wohnsitzvorschriften
+2 Er prüft im Weiteren, ob die Nationalitäts- und Wohnsitzvorschriften
 
 für die Verwaltungsräte und die Wohnsitzvorschriften für die Revisoren erfüllt sind.
 Art. 8084
@@ -1963,7 +1967,8 @@ eine beglaubigte Ausfertigung der geänderten Statuten;
 
 d.
 
-eine Erklärung des Verwaltungsrates, dass keine anderen Sacheinlagen, Sachübernahmen, Verrechnungstatbestände oder besonderen Vorteile bestehen als die in der Anmeldung genannten;
+eine Erklärung des Verwaltungsrates, dass keine anderen Sacheinlagen, Sachübernahmen, Verrechnungstatbestände oder
+besonderen Vorteile bestehen als die in der Anmeldung genannten;
 
 e.
 
@@ -2184,7 +2189,7 @@ der vom Ermächtigungsbeschluss festgelegten Frist, spätestens aber
 innerhalb von zwei Jahren vollständig angemeldet wird und die
 Beschlüsse des Verwaltungsrates durch den Generalversammlungsbeschluss gedeckt sind.
 
-Art. 82 89
+Art. 8289
 Bedingte
 Kapitalerhöhung
 a. Statutarische
@@ -2324,7 +2329,7 @@ b.
 die Feststellung der Urkundsperson, dass der Bericht des
 besonders befähigten Revisors die verlangten Angaben enthält.
 
-Art. 83 92
+Art. 8392
 Nachträgliche
 Liberierung
 
@@ -2538,7 +2543,7 @@ Rechtsdomizil mehr, so fordert sie der Handelsregisterführer, sofern
 nicht Artikel 89 anwendbar ist, unter Androhung ihrer Auflösung
 durch eingeschriebenen Brief, amtliche Zustellung oder nötigenfalls
 öffentliche Bekanntmachung auf, innert einer angemessenen, wenigstens 30 Tage betragenden Frist den rechtmässigen Zustand wiederherzustellen.
-2 Im übrigen findet Artikel 86 Absätze 2 und 3 sinngemässe Anwen-
+2 Im Übrigen findet Artikel 86 Absätze 2 und 3 sinngemässe Anwen-
 
 dung.
 Art. 89107
@@ -2548,12 +2553,10 @@ Amtes wegen
 1 Erhält
 
 der Registerführer davon Kenntnis, dass eine Gesellschaft
-keine verwertbaren Aktiven mehr hat, so fordert er durch eine einmalige Publikation im Schweizerischen Handelsamtsblatt Dritte auf, ihm
-innert 30 Tagen ihr begründetes Interesse an der Aufrechterhaltung der
-Eintragung der Gesellschaft schriftlich mitzuteilen. Gleichzeitig ergeht
-eine entsprechende Aufforderung durch eingeschriebenen Brief an die
-Mitglieder des Verwaltungsrates. Bei fehlender Wohnadresse genügt
-die öffentliche Bekanntmachung im Schweizerischen Handelsamtsblatt.
+keine verwertbaren Aktiven mehr hat, so fordert er durch eine einmalige Publikation im Schweizerischen Handelsamtsblatt Dritte auf,
+ihm innert 30 Tagen ihr begründetes Interesse an der Aufrechterhaltung der Eintragung der Gesellschaft schriftlich mitzuteilen. Gleichzeitig ergeht eine entsprechende Aufforderung durch eingeschriebenen
+Brief an die Mitglieder des Verwaltungsrates. Bei fehlender Wohnadresse genügt die öffentliche Bekanntmachung im Schweizerischen
+Handelsamtsblatt.
 
 2 Wenn innerhalb der angesetzten Frist kein begründetes Interesse an
 
@@ -2671,7 +2674,7 @@ der Nachschusspflicht der Genossenschafter;
 
 f.
 
-die Form der von der Genossenschaft ausgehenden Bekanntmachungen gemäss Artikel 82 dieser Verordnung;
+die Form der von der Genossenschaft ausgehenden Bekanntmachungen gemäss Artikel 82110 dieser Verordnung;
 
 g.
 
@@ -2698,7 +2701,7 @@ den Heimatort und den Wohnort der Genossenschafter enthalten und
 auf die eingereichten Verzeichnisse und Nachträge hinweisen. Eine
 Mehrheit von Personen darf nur zusammengefasst werden, wenn es
 sich um Kollektiv- oder Kommanditgesellschaften oder juristische
-Personen handelt.110
+Personen handelt.111
 Art. 95
 b. Verzeichnisse, 1 Die Verzeichnisse und Nachträge der persönlich haftenden GenosNachträge
 
@@ -2717,7 +2720,9 @@ sehen und bei den Akten der Genossenschaft aufbewahrt.
 nicht statt, und im Hauptregister wird keine Vormerkung angebracht.
 
 110
+111
 
+Heute: Art. 85.
 Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2380).
 
@@ -2789,14 +2794,14 @@ Bezeichnung der zur Führung der Unterschrift befugten Personen und die Art der 
 
 b.
 
-ein Exemplar der Statuten (Art. 28 Abs. 4111).
+ein Exemplar der Statuten (Art. 28 Abs. 4112).
 
 Art. 99
 Persönlich
 haftende
 Mitglieder
 
-111
+112
 
 40
 
@@ -2865,9 +2870,9 @@ ebenso allfällige Reglemente, welche die Organisation und Vertretung
 der Stiftung ordnen.
 2 Jede spätere Änderung der Stiftungsurkunde und solcher Reglemente
 
-ist beim Handelsregisteramt ebenfalls anzumelden. Vorbehalten bleiben Änderungen, die auf Anweisung der zuständigen Aufsichtsbehörde unmittelbar einzutragen sind.112
+ist beim Handelsregisteramt ebenfalls anzumelden. Vorbehalten bleiben Änderungen, die auf Anweisung der zuständigen Aufsichtsbehörde unmittelbar einzutragen sind.113
 
-112
+113
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2380).
@@ -2888,7 +2893,7 @@ Zweifel darüber, welche Behörde zur Führung der Aufsicht zuständig
 ist, so hat der Registerführer die Abklärung der Frage herbeizuführen.
 2 Die
 
-Bezeichnung der Aufsichtsbehörde ist im Hauptregister vorzumerken und dem Eidgenössischen Amt für das Handelsregister mitzuteilen.
+Bezeichnung der Aufsichtsbehörde ist im Hauptregister vorzumerken und dem eidgenössischen Amt mitzuteilen.
 
 3 Dieses Amt führt ein nach Kantonen geordnetes Verzeichnis der Stif-
 
@@ -2899,9 +2904,9 @@ Löschung
 
 Eine Stiftung wird, nachdem sie aufgehoben worden ist, gestützt auf
 eine Mitteilung der zuständigen Behörde oder des Richters (Art. 88
-und 89 ZGB 113) von Amtes wegen gelöscht.
+und 89 ZGB 114) von Amtes wegen gelöscht.
 
-VII.114 Fusion, Spaltung, Umwandlung und
+VII.115 Fusion, Spaltung, Umwandlung und
 Vermögensübertragung
 1. Fusion von Gesellschaften
 Art. 105
@@ -2920,9 +2925,15 @@ Belege zuständig. Es informiert die Handelsregisterämter am Sitz der
 übertragenden Gesellschaften über die vorzunehmende Eintragung und
 übermittelt ihnen die sie betreffenden Anmeldungen. Die Löschung
 der übertragenden Gesellschaften ist ohne weitere Prüfung einzutragen.
+Art. 105a
+b. Belege
 
-113
+1 Mit der Anmeldung zur Eintragung der Fusion müssen die beteiligten
+
+Gesellschaften die folgenden Belege einreichen:
+
 114
+115
 
 42
 
@@ -2934,12 +2945,6 @@ Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
 
 Handelsregister
 
-Art. 105a
-b. Belege
-
-1 Mit der Anmeldung zur Eintragung der Fusion müssen die beteiligten
-
-Gesellschaften die folgenden Belege einreichen:
 a.
 
 den Fusionsvertrag (Art. 12 und 13 FusG);
@@ -2997,12 +3002,6 @@ Fusionsvertrages einreichen, sofern der Fusionsvertrag nicht von allen
 Mitgliedern dieser Organe unterzeichnet ist. Soweit dies nicht aus den
 anderen Belegen hervorgeht, müssen sie zudem nachweisen, dass die
 Gesellschaften die Voraussetzungen von Artikel 23 FusG erfüllen.
-
-43
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 105b
 c. Eintragung
 in das Handelsregister
@@ -3013,6 +3012,11 @@ a.
 
 die Firma oder der Name, der Sitz sowie die Identifikationsnummer der an der Fusion beteiligten Gesellschaften;
 
+43
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 b.
 
 das Datum des Fusionsvertrages und der Fusionsbilanz;
@@ -3059,19 +3063,9 @@ Art. 105d
 
 e. Meldepflichtige Fusionen
 
-115
-
-44
-
-SR 251
-
 Erfüllt eine Fusion die Anforderungen eines meldepflichtigen Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom 6. Oktober
-1995115, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt
+1995116, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt
 sind (Art. 22 Abs. 1 FusG).
-
-221.411
-
-Handelsregister
 
 2. Spaltung von Kapitalgesellschaften und
 Genossenschaften
@@ -3080,17 +3074,30 @@ a. Anmeldung.
 Zuständiges
 Handelsregisteramt
 
+116
+
+44
+
+SR 251
+
 1 Jede an der Spaltung beteiligte Gesellschaft muss die sie betreffen-
 
 den Tatsachen selber zur Eintragung in das Handelsregister anmelden
 (Art. 51 Abs. 1 FusG).
+
+221.411
+
+Handelsregister
+
 2 Befinden sich nicht alle an der Spaltung beteiligten Gesellschaften
 
 im selben Registerbezirk, so ist das Handelsregisteramt am Ort der
-übertragenden Gesellschaft für die Prüfung der Spaltung und sämtlicher Belege zuständig. Es informiert die Handelsregisterämter am Sitz
-der übernehmenden Gesellschaften über die vorzunehmenden Eintragungen und übermittelt ihnen die sie betreffenden Anmeldungen sowie
-beglaubigte Kopien der massgeblichen Belege. Die Spaltung wird bei
-den übernehmenden Gesellschaften ohne weitere Prüfung eingetragen.
+übertragenden Gesellschaft für die Prüfung der Spaltung und sämtlicher Belege zuständig. Es informiert die Handelsregisterämter am
+Sitz der übernehmenden Gesellschaften über die vorzunehmenden
+Eintragungen und übermittelt ihnen die sie betreffenden Anmeldungen
+sowie beglaubigte Kopien der massgeblichen Belege. Die Spaltung
+wird bei den übernehmenden Gesellschaften ohne weitere Prüfung
+eingetragen.
 Art. 106a
 b. Belege
 
@@ -3135,11 +3142,6 @@ verzichten und die Gesellschaft die Anforderungen nach Artikel 2
 Buchstabe e FusG erfüllt. In der Erklärung ist auf die massgeblichen
 Unterlagen wie Erfolgsrechnungen, Bilanzen, Jahresberichte, Verzichtserklärungen oder das Protokoll der Generalversammlung Bezug
 zu nehmen.
-45
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 Art. 106b
 c. Eintragung
 in das Handelsregister.
@@ -3152,6 +3154,11 @@ a.
 die Firma, der Sitz sowie die Identifikationsnummer der an der
 Spaltung beteiligten Gesellschaften;
 
+45
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 b.
 
 das Datum des Spaltungsvertrages bzw. des Spaltungsplans;
@@ -3208,22 +3215,26 @@ Art. 106d
 d. Zeitpunkt der
 Eintragungen
 
-46
-
 Die Spaltung muss bei allen beteiligten Gesellschaften am gleichen
 Tag ins Tagebuch eingetragen werden. Befinden sich nicht alle beteiligten Gesellschaften im selben Registerbezirk, so müssen die Handelsregisterämter ihre Eintragungen aufeinander abstimmen.
+Art. 106e
+
+e. Meldepflichtige
+Spaltungen
+
+117
+
+46
+
+SR 251
+
+Erfüllt eine Spaltung die Anforderungen eines meldepflichtigen
+Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom
+6. Oktober 1995117, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 52 FusG).
 
 221.411
 
 Handelsregister
-
-Art. 106e
-e. Meldepflichtige
-Spaltungen
-
-Erfüllt eine Spaltung die Anforderungen eines meldepflichtigen
-Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes vom
-6. Oktober 1995116, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 52 FusG).
 
 3. Umwandlung von Gesellschaften
 Art. 107
@@ -3268,8 +3279,6 @@ Art. 107a
 b. Eintragung
 in das Handelsregister
 
-116
-
 Die Eintragung der Umwandlung enthält Angaben über:
 a.
 
@@ -3284,13 +3293,6 @@ c.
 
 das Datum des Umwandlungsplans und der Umwandlungsbilanz;
 
-SR 251
-
-47
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-221.411
 d.
 
 den gesamten Wert der Aktiven und Passiven;
@@ -3302,6 +3304,12 @@ die den Gesellschafterinnen und Gesellschaftern zugesprochenen Anteils- oder Mit
 f.
 
 die erforderlichen weiteren Angaben bei der neuen Rechtsform.
+
+47
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+221.411
 
 4. Vermögensübertragung
 Art. 108
@@ -3348,29 +3356,31 @@ Art. 108b
 c. Meldepflichtige
 Vermögensübertragungen
 
-117
+Erfüllt eine Vermögensübertragung die Anforderungen eines meldepflichtigen Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes
+vom 6. Oktober 1995118, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 73 Abs. 2 FusG).
+
+5. Fusion und Vermögensübertragung von Stiftungen
+Art. 109
+Fusion.
+Anmeldung.
+Belege. Eintragung in das
+Handelsregister
+
+118
 
 48
 
 SR 251
 
-Erfüllt eine Vermögensübertragung die Anforderungen eines meldepflichtigen Zusammenschlusses gemäss Artikel 9 des Kartellgesetzes
-vom 6. Oktober 1995117, so darf sie erst zur Eintragung in das Handelsregister angemeldet werden, wenn die kartellrechtlichen Voraussetzungen erfüllt sind (Art. 73 Abs. 2 FusG).
+1 Mit der Anmeldung zur Eintragung der Fusion (Art. 83 Abs. 3 FusG)
+
+muss die Aufsichtsbehörde der übertragenden Stiftung dem Handelsregisteramt am Sitz der übernehmenden Stiftung folgende Belege
+einreichen:
 
 221.411
 
 Handelsregister
 
-5. Fusion und Vermögensübertragung von Stiftungen
-Art. 109
-Fusion. Anmeldung. Belege.
-Eintragung in
-das Handelsregister
-
-1 Mit der Anmeldung zur Eintragung der Fusion (Art. 83 Abs. 3 FusG)
-
-muss die Aufsichtsbehörde der übertragenden Stiftung dem Handelsregisteramt am Sitz der übernehmenden Stiftung folgende Belege
-einreichen:
 a.
 
 die Verfügung über die Genehmigung der Fusion (Art. 83
@@ -3426,10 +3436,8 @@ den Übertragungsvertrag.
 
 2 Bei
 
-Vermögensübertragungen von Familienstiftungen und kirchlichen Stiftungen muss die übertragende Stiftung anstelle der Verfügung
-der Aufsichtsbehörde die Auszüge aus den Protokollen der obersten
-Leitungs- oder Verwaltungsorgane der beteiligten Rechtsträger über
-den Abschluss des Übertragungsvertrages einreichen.
+Vermögensübertragungen von Familienstiftungen und kirchlichen Stiftungen muss die übertragende Stiftung anstelle der Verfügung der Aufsichtsbehörde die Auszüge aus den Protokollen der
+obersten Leitungs- oder Verwaltungsorgane der beteiligten Rechtsträger über den Abschluss des Übertragungsvertrages einreichen.
 
 3 Für die Eintragung der Vermögensübertragung in das Handelsregis-
 
@@ -3532,8 +3540,7 @@ in das Handelsregister
 
 1 Auf die Fusion von privatrechtlichen Rechtsträgern mit Instituten des
 
-öffentlichen Rechts, auf die Umwandlung solcher Institute in Rechtsträger des Privatrechts und auf die Vermögensübertragung unter Beteiligung eines Rechtsträgers des öffentlichen Rechts finden die
-Vorschriften dieser Verordnung sinngemäss Anwendung.
+öffentlichen Rechts, auf die Umwandlung solcher Institute in Rechtsträger des Privatrechts und auf die Vermögensübertragung unter Beteiligung eines Rechtsträgers des öffentlichen Rechts finden die Vorschriften dieser Verordnung sinngemäss Anwendung.
 2 Mit der Anmeldung zur Eintragung der Fusion, der Umwandlung und
 
 der Vermögensübertragung muss das Institut des öffentlichen Rechts
@@ -3563,11 +3570,11 @@ Belege.
 Eintragung
 in das Handelsregister
 
-118
+119
 
 1 Mit der Anmeldung zur Eintragung einer Fusion vom Ausland in die
 
-Schweiz (Art. 163a IPRG118) sind dem Handelsregisteramt zusätzlich
+Schweiz (Art. 163a IPRG119) sind dem Handelsregisteramt zusätzlich
 zu den Belegen nach Artikel 105a einzureichen:
 a.
 
@@ -3638,7 +3645,7 @@ Handelsregister
 
 221.411
 
-VIII.119 Identifikationsnummer
+VIII.120 Identifikationsnummer
 Art. 111a
 a. Grundsatz
 
@@ -3667,10 +3674,11 @@ die Identifikationsnummer unverändert.
 neu vergeben werden. Wird der gelöschte Rechtsträger wieder im
 Handelsregister eingetragen, so erhält er seine frühere Identifikationsnummer.
 
-IX.120 Nichtkaufmännische Prokuren
+IX.121 Nichtkaufmännische Prokuren
 und Vertreter von Gemeinderschaften
 Art. 112
-Nichtkaufmännische Prokura
+Nichtkaufmännische
+Prokura
 a. Eintragung
 
 1 Wer für ein nicht eintragungspflichtiges Geschäft einen Prokuristen
@@ -3680,12 +3688,12 @@ bestellen will (Art. 458 Abs. 3 OR), hat die Prokura beim Handelsregisteramt zur
 
 gen des Prokuristen enthalten (Art. 40). Sie ist durch den Vollmachtgeber zu unterzeichnen. Der Bevollmächtigte hat dem Namen des
 Vollmachtgebers seinen Namenszug mit einem die Prokura andeutenden Zusatz beizufügen.
-119
+120
 
 Ursprünglich vor Art. 110. Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970
 (AS 1970 733). Fassung gemäss Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
 (AS 2004 2669).
-120 Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+121 Eingefügt durch Ziff. I der V vom 21. April 2004, in Kraft seit 1. Juli 2004
 (AS 2004 2669).
 
 53
@@ -3722,7 +3730,7 @@ a. Eintragung
 
 1 Soll das Haupt einer Gemeinderschaft in das Handelsregister einge-
 
-tragen werden (Art. 341 Abs. 3 ZGB121), so hat es die Eintragung
+tragen werden (Art. 341 Abs. 3 ZGB122), so hat es die Eintragung
 anzumelden.
 2 Die
 
@@ -3750,7 +3758,7 @@ Art. 112d
 c. Löschung von
 Amtes wegen
 
-121
+122
 
 54
 
@@ -3763,14 +3771,15 @@ Handelsregister
 
 221.411
 
-X.122 Das Eidgenössische Amt für das Handelsregister
+X.123 Das Eidgenössische Amt für das Handelsregister
 Art. 113
 Publikation der
 Eintragungen
 
 1 Alle Eintragungen in das Handelsregister werden in dem von Gesetz
 
-oder Verordnung vorgeschriebenen Inhalt ohne Verzug durch das Eidgenössische Amt für das Handelsregister im Schweizerischen Handelsamtsblatt veröffentlicht (Art. 931 Abs. 1 OR).
+oder Verordnung vorgeschriebenen Inhalt ohne Verzug durch das
+eidgenössische Amt im Schweizerischen Handelsamtsblatt veröffentlicht (Art. 931 Abs. 1 OR).
 2 Ausgenommen
 
 sind die Eintragungen, die gemäss ausdrücklicher
@@ -3781,11 +3790,10 @@ Art. 114
 
 Übermittlung der 1 Spätestens am Tage nach der Eintragung hat der Registerführer eine
 Eintragungen an
-von ihm unterzeichnete Abschrift derselben dem Eidgenössischen Amt
-das eidgenössische Amt
-für das Handelsregister zu übermitteln; dieses kann die elektronische
+von ihm unterzeichnete Abschrift derselben dem eidgenössischen Amt
+das eidgenössische Amt zu übermitteln; dieses kann die elektronische Datenübermittlung
 
-Datenübermittlung bewilligen.123
+bewilligen.124
 2 Handelt es sich um Änderungen oder Löschungen, so ist in allen
 
 Fällen die Natur des Geschäftes, bei juristischen Personen der Zweck
@@ -3795,27 +3803,27 @@ Genehmigung
 einer Eintragung
 durch das eidgenössische Amt
 
-1 Das Eidgenössische Amt für das Handelsregister prüft die Eintragun-
+1 Das eidgenössische Amt prüft die Eintragungen und ordnet, nachdem
 
-gen und ordnet, nachdem es festgestellt hat, dass sie den Vorschriften
-entsprechen, ihre Bekanntmachung an, sofern alle Voraussetzungen
-für die Publikation erfüllt sind.
+es festgestellt hat, dass sie den Vorschriften entsprechen, ihre
+Bekanntmachung an, sofern alle Voraussetzungen für die Publikation
+erfüllt sind.
 2 Eine Eintragung, die dem eidgenössischen Amt mitzuteilen ist, wird
 
 unter der Voraussetzung der Genehmigung durch dieses Amt wirksam.
 Vor der Genehmigung dürfen keine Auszüge aus dem Handelsregister
 ausgestellt werden.
-Art. 116124
-Form der Veröffentlichung
+Art. 116125
+Form der
+Veröffentlichung
 
-122
 123
 124
+125
 
-Die Art und Weise der Veröffentlichung der Eintragungen im Schweizerischen Handelsamtsblatt wird vom Eidgenössischen Amt für das
-Handelsregister nach Verständigung mit der Leitung des Blattes
-bestimmt. Über Begehren, die eine Änderung zum Gegenstande haben,
-entscheidet das Eidgenössische Justiz- und Polizeidepartement.
+Die Art und Weise der Veröffentlichung der Eintragungen im Schweizerischen Handelsamtsblatt wird vom eidgenössischen Amt nach
+Verständigung mit der Leitung des Blattes bestimmt. Über Begehren,
+die eine Änderung zum Gegenstande haben, entscheidet das Eidgenössische Justiz- und Polizeidepartement.
 
 Ursprünglich Kapitel IX.
 Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1213).
@@ -3856,20 +3864,82 @@ Gebühren erhoben werden.
 
 Zentralregister
 
-1 Beim Eidgenössischen Amt für das Handelsregister wird ein Zentral-
+1 Das eidgenössische Amt führt ein Zentralregister sämtlicher recht-
 
-Art. 119
-register sämtlicher im schweizerischen Handelsregister eingetragenen
-Firmen von juristischen Personen geführt.
-2 Über die Stiftungen wird das Register gesondert geführt und nach
+Art. 119126
+licher Einheiten (Einzelunternehmen, Kollektivgesellschaften, Kommanditgesellschaften, Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung, Genossenschaften,
+Vereine, Stiftungen, Zweigniederlassungen, Institute des öffentlichen
+Rechts), die im Handelsregister eingetragen sind.
+2 Es kann unter separater Rubrik und ohne Rechtswirkung folgende
 
-Kantonen geordnet.
-3 Das Zentralregister kann im Falle des Bedürfnisses nach Weisung
+Einheiten zur Identifikation ins Zentralregister aufnehmen:
+a.
 
-des Eidgenössischen Justiz- und Polizeidepartements erweitert werden.
-4 Über die Eintragung im Zentralregister wird Behörden und Privaten
+nicht im Handelsregister eingetragene Einheiten, sofern diese
+die Aufnahme wünschen und der Veröffentlichung ihrer Daten
+zustimmen;
 
-auf Verlangen schriftlich, jedoch nicht mündlich oder telefonisch Auskunft erteilt. Die Auskunft an Private ist gebührenpflichtig.
+b.
+
+Einrichtungen des öffentlichen Rechts, sofern deren identifizierende Daten öffentlich sind.
+
+3 Das Zentralregister enthält die Daten, die zur Identifikation, Unter-
+
+scheidung und Lokalisation der aufgenommenen Einheiten notwendig
+sind.
+
+126
+
+56
+
+Fassung gemäss Anhang Ziff. II 1 der Publikationsverordnung vom
+17. Nov. 2004, in Kraft seit 1. Jan. 2005 (SR 170.512.1).
+
+221.411
+
+Handelsregister
+
+4 Die zur Veröffentlichung bestimmten Daten des Zentralregisters sind
+
+im elektronischen Abrufverfahren einzeln unentgeltlich zugänglich.
+Elektronisch abgerufene Daten des Zentralregisters entfalten keine
+Rechtswirkungen und begründen keine Haftung des Bundes.
+5 Das eidgenössische Amt erteilt auf Verlangen schriftlich Auskunft
+
+über die zur Veröffentlichung bestimmten Daten des Zentralregisters.
+Die schriftliche Auskunft an Private ist gebührenpflichtig. Telefonisch
+wird keine Auskunft erteilt.
+6 Das
+
+eidgenössische Amt kann die Daten, die im Zentralregister
+enthalten sind, in elektronischer Form Behörden von Bund, Kantonen
+und Gemeinden sowie Institutionen, die mit dem Vollzug der Sozialversicherungsgesetzgebung betraut sind, unentgeltlich zugänglich
+machen.
+
+7 Es kann gegen Gebühr den gesamten Bestand der zur Veröffent-
+
+lichung bestimmten Daten des Zentralregisters in elektronischer Form
+Privaten zugänglich machen, sofern die Verwendung der Daten mit
+dem Zweck des Zentralregisters nach Absatz 3 vereinbar ist.
+8 Das Eidgenössische Justiz- und Polizeidepartement bestimmt:
+
+a.
+
+die Daten, die ins Zentralregister aufgenommen werden;
+
+b.
+
+die Daten, die zur Veröffentlichung bestimmt sind;
+
+c.
+
+den Inhalt der gesamten Datenbestände, die Behörden und Privaten zugänglich gemacht werden können;
+
+d.
+
+die Bedingungen und die Modalitäten für die Zugänglichkeit
+der Datenbestände.
+
 Art. 120
 Handelsamtsblatt 1 Die
 
@@ -3878,46 +3948,39 @@ Handelsamtsblatt kostenfrei.
 
 2 Die Registerführer haben es sorgfältig zu sammeln und eingebunden
 
-aufzubewahren.125
+aufzubewahren.127
 
-125
-
-56
+127
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2380).
 
-Handelsregister
+57
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 221.411
 
-XI.126 Schlussbestimmungen
-Art. 121–125127
+XI.128 Schlussbestimmungen
+Art. 121–125129
 Art. 126
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Juli 1937 in Kraft.
-2 Mit diesem Tage werden die Verordnung vom 6. Mai 1890128 sowie
+2 Mit diesem Tage werden die Verordnung vom 6. Mai 1890130 sowie
+die Ergänzungsverordnungen I vom 27. Dezember 1910131 und II vom
+16. Dezember 1918132 aufgehoben.
 
-die Ergänzungsverordnungen I vom 27. Dezember 1910129 und II vom
-16. Dezember 1918130 aufgehoben.
-
-126
-127
 128
 129
 130
+131
+132
+
+58
 
 Ursprünglich Kapitel X.
 Aufgehoben durch Ziff. I des BRB vom 6. Mai 1970 (AS 1970 733).
 [AS 11 492]
 [AS 27 33]
 [AS 34 1226]
-
-57
-
-221.411
-
-58
-
-Ergänzungs- und Ausführungserlasse zum OR

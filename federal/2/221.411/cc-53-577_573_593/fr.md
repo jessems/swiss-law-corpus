@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/53/577_573_593"
 title: "Ordonnance du 7 juin 1937 sur le registre du commerce (ORC)"
 short: "ORC"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20040701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le registre du commerce
 221.411
 
 (ORC)1
-du 7 juin 1937 (Etat le 1er juin 2004)
+du 7 juin 1937 (Etat le 14 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 929, 936 et 936a du code des obligations (CO)2,
@@ -26,7 +26,8 @@ arrête:
 I. Dispositions générales
 Art. 1
 Organisation.
-Tenue du registre dans les
+Tenue du
+registre dans les
 cantons
 
 1 Il est tenu un registre du commerce par canton.
@@ -96,8 +97,8 @@ auprès du tribunal cantonal compétent (art. 98a, al. 1, de la LF
 d’organisation judiciaire du 16 déc. 19437, OJ)8
 5 Les autorités cantonales de surveillance communiquent leurs déci-
 
-sions et leurs jugements à l’Office fédéral du registre du commerce.
-Font exception les simples autorisations.9
+sions et leurs jugements à l’Office fédéral du registre du commerce
+(Office fédéral). Font exception les simples autorisations.9
 Art. 4
 Haute
 surveillance
@@ -105,17 +106,15 @@ surveillance
 1 Le Département fédéral de justice et police exerce la haute surveil-
 
 lance sur la tenue du registre du commerce dans les cantons. Il charge
-l’Office fédéral du registre du commerce, qui lui est subordonné, de
-procéder à des inspections.
+l’Office fédéral, qui lui est subordonné, de procéder à des inspections.
 2 Les
 
 préposés qui ne s’acquittent pas réglementairement de leurs
 obligations sont, sur demande du département, tenus pour responsables et, dans les cas graves, suspendus de leurs fonctions.
 
-3 L’Office fédéral du registre du commerce peut donner aux autorités
+3 L’Office fédéral peut donner aux autorités cantonales des instruc-
 
-cantonales des instructions générales à caractère obligatoire en matière
-de registre du commerce.10
+tions générales à caractère obligatoire en matière de registre du commerce.10
 
 6
 7
@@ -144,13 +143,13 @@ Voies de droit
 
 1 Les décisions et les jugements des autorités cantonales statuant en
 
-dernière instance, ainsi que les décisions de l’Office fédéral du registre
-du commerce, peuvent faire l’objet d’un recours de droit administratif
-(art. 97 et 98, let. g, OJ12). Demeure réservé le recours devant la
-Commission fédérale de recours en matière de propriété intellectuelle
-contre les décisions de l’Office fédéral du registre du commerce relatives à l’inadmissibilité d’une raison de commerce ou du nom d’une
-association ou d’une fondation (art. 36, al. 2, de la loi du 28 août
-199213 sur la protection des marques).
+dernière instance, ainsi que les décisions de l’Office fédéral, peuvent
+faire l’objet d’un recours de droit administratif (art. 97 et 98, let. g,
+OJ12). Demeure réservé le recours devant la Commission fédérale de
+recours en matière de propriété intellectuelle contre les décisions de
+l’Office fédéral relatives à l’inadmissibilité d’une raison de commerce
+ou du nom d’une association ou d’une fondation (art. 36, al. 2, de la
+loi du 28 août 199213 sur la protection des marques).
 2 L’Office fédéral de la justice a qualité pour recourir auprès des auto-
 
 rités cantonales compétentes et auprès du Tribunal fédéral (recours de
@@ -161,12 +160,12 @@ Heures de
 service
 
 Les offices du registre du commerce sont ouverts tous les jours ouvrables aux heures fixées par les autorités cantonales.
+Art. 714
 
 Langue
 
 1 Les inscriptions sur le registre du commerce doivent être rédigées
 
-Art. 714
 dans une des langues officielles de la Confédération dont l’usage est
 prescrit, selon le droit cantonal, dans l’arrondissement de registre.
 Dans le canton des Grisons, une seconde inscription peut, sur
@@ -187,7 +186,10 @@ chimique ou mécanique est interdite.
 2 Les fautes d’inattention peuvent être rectifiées en marge; ces rectifi-
 
 cations sont approuvées.
+3 Les inexactitudes découvertes une fois l’inscription opérée sont rec-
 
+tifiées au moyen d’une nouvelle inscription à laquelle renvoie une note
+marginale.
 11
 12
 13
@@ -206,10 +208,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1e
 
 Dispositions complémentaires et d’exécution du CO
 
-3 Les inexactitudes découvertes une fois l’inscription opérée sont rec-
-
-tifiées au moyen d’une nouvelle inscription à laquelle renvoie une note
-marginale.
 Art. 9
 Publicité
 
@@ -241,6 +239,7 @@ registre
 15
 16
 17
+18
 
 4
 
@@ -279,19 +278,24 @@ i.
 
 aux fondations (art. 80 et 81 CC);
 
+k.18
+
+aux instituts de droit public (art. 2, let. d, LFus);
+
+l.
+
+aux succursales (art. 935 CO);
+
 Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 2380).
 RS 210
-
-221.411
+Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
 
 Registre du commerce
 
-k.18 aux instituts de droit public (art. 2, let. d, LFus);
-l.
-
-aux succursales (art. 935 CO);
+221.411
 
 m.19 aux procurations non commerciales (art. 458, al. 3, CO);
 n.20 aux représentants d’indivisions (art. 341, al. 3, CC).
@@ -322,19 +326,32 @@ les observations.23
 ment à l’encre rouge et close par un trait horizontal à l’encre noire. En
 outre, le numéro d’ordre et la date de la radiation sont indiqués, ainsi
 que le motif de celle-ci. Le cas échéant, mention est faite du successeur et de la reprise de l’actif et du passif.
+Art. 13
+Registre principal sous forme
+de livre, utilisation des feuillets
+du registre,
+report24
 
-18
 19
 20
 21
 22
 23
+24
+25
 
-Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
+1 Lorsque le registre principal est tenu sous forme de livre, le feuillet
+
+peut, après la radiation d’une raison, être encore utilisé pour une autre
+raison, si l’espace disponible paraît devoir suffire à l’inscription.25
+
 Introduite par le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 2380).
 Anciennement let. m.
+Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
+le 1er juillet 1970 (RO 1970 733).
+Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
+le 1er juillet 1970 (RO 1970 733).
 Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
 le 1er juillet 1970 (RO 1970 733).
 Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
@@ -348,15 +365,6 @@ le 1er juillet 1970 (RO 1970 733).
 
 Dispositions complémentaires et d’exécution du CO
 
-Art. 13
-Registre principal sous forme
-de livre, utilisation des feuillets
-du registre,
-report24
-
-1 Lorsque le registre principal est tenu sous forme de livre, le feuillet
-peut, après la radiation d’une raison, être encore utilisé pour une autre
-raison, si l’espace disponible paraît devoir suffire à l’inscription.25
 2 Lorsqu’un feuillet est insuffisant pour l’inscription et les modifica-
 
 tions subséquentes d’une raison, la continuation s’opère par la transcription de la dernière situation tout entière sur un nouveau feuillet.
@@ -391,23 +399,22 @@ ou de fichier.
 
 tronique sur des supports de données pourvu que les inscriptions, y
 compris les modifications et les radiations, puissent être en tout temps
-rendues lisibles et imprimées. Exceptionnellement, l’Office fédéral du
-registre du commerce peut, aux mêmes conditions, autoriser la tenue
-du registre principal au moyen d’enregistrement électronique sur des
-supports de données.
+rendues lisibles et imprimées. Exceptionnellement, l’Office fédéral
+peut, aux mêmes conditions, autoriser la tenue du registre principal au
+moyen d’enregistrement électronique sur des supports de données.
+Art. 16
+Livres
 
-24
-25
 26
 27
 28
 
 6
 
-Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
-le 1er juillet 1970 (RO 1970 733).
-Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
-le 1er juillet 1970 (RO 1970 733).
+Les livres employés pour le registre du commerce doivent être reliés et
+paginés. Le nombre des pages est indiqué sur le premier feuillet de
+chaque livre et attesté par le préposé.
+
 Introduit par le ch. I de l’ACF du 6 mai 1970, en vigueur depuis le 1er juillet 1970
 (RO 1970 733).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
@@ -419,19 +426,12 @@ Registre du commerce
 
 221.411
 
-Art. 16
-Livres
-
-Les livres employés pour le registre du commerce doivent être reliés et
-paginés. Le nombre des pages est indiqué sur le premier feuillet de
-chaque livre et attesté par le préposé.
 Art. 17
-
 Fichier
 
 1 L’adoption du fichier est subordonnée à une autorisation de l’Office
 
-fédéral du registre du commerce.
+fédéral.
 2 Si le fichier n’est pas tenu de manière à offrir toutes les garanties
 
 voulues, le Département fédéral de justice et police peut ordonner
@@ -471,6 +471,16 @@ registre du commerce.
 2 Les faits dont l’inscription n’est pas prévue ne peuvent être inscrits
 
 que si l’intérêt public justifie de les rendre opposables aux tiers.
+Art. 21
+Devoir de contrôle du préposé
+
+1 Avant de procéder à une inscription, le préposé vérifie si les condi-
+
+tions prévues par la loi et l’ordonnance sont remplies.
+2 Pour les personnes morales, il examine en particulier si les statuts ne
+
+dérogent pas à des dispositions de droit impératif et s’ils contiennent
+les éléments exigés par la loi.
 
 29
 
@@ -482,16 +492,6 @@ Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
 
 Dispositions complémentaires et d’exécution du CO
 
-Art. 21
-Devoir de contrôle du préposé
-
-1 Avant de procéder à une inscription, le préposé vérifie si les condi-
-
-tions prévues par la loi et l’ordonnance sont remplies.
-2 Pour les personnes morales, il examine en particulier si les statuts ne
-
-dérogent pas à des dispositions de droit impératif et s’ils contiennent
-les éléments exigés par la loi.
 Art. 22
 Personnes auxquelles incombe
 la réquisition
@@ -535,10 +535,20 @@ cette formalité peut aussi être accomplie à leur place par les exécuteurs te
 2 Pour la radiation d’une maison dont le chef est décédé, le préposé
 
 peut se contenter de la réquisition d’un seul héritier lorsque l’exploitation a cessé.
+Art. 25
+b. Local de
+l’entreprise.
+Indications de
+nature
+personnelle
 
 30
 
 8
+
+L’inscription du changement de local (adresse), lorsque le siège reste
+le même, peut être requise par toute personne autorisée, d’après l’inscription sur le registre du commerce, à signer au nom de la raison,
+tandis que la modification se rapportant au nom, lieu d’origine (nationalité) ou domicile d’une personne inscrite sur le registre du commerce peut être requise par cette personne elle-même.
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 2380).
@@ -547,18 +557,7 @@ Registre du commerce
 
 221.411
 
-Art. 25
-b. Local de
-l’entreprise.
-Indications de
-nature
-personnelle
-
-L’inscription du changement de local (adresse), lorsque le siège reste
-le même, peut être requise par toute personne autorisée, d’après l’inscription sur le registre du commerce, à signer au nom de la raison,
-tandis que la modification se rapportant au nom, lieu d’origine (nationalité) ou domicile d’une personne inscrite sur le registre du commerce peut être requise par cette personne elle-même.
 Art. 25a31
-
 Radiation d’une
 personne tenue
 à l’inscription
@@ -594,23 +593,12 @@ Art. 27
 Raison en
 plusieurs langues
 
-31
-
 Lorsque la raison est exprimée en plusieurs langues, elle est apposée
 sur la réquisition d’inscription dans chacune des langues employées.
 Si cette condition est remplie, la personne autorisée à signer n’appose
 qu’une seule fois sa signature autographe.
-
-Introduit par le ch. I de l’O du 21 avril 1982 (RO 1982 558). Nouvelle teneur selon
-le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-9
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 2832
+
 Pièces
 justificatives
 
@@ -624,6 +612,21 @@ procès-verbal de cet organe doit être produit comme pièce justificative
 de la réquisition d’inscription, à moins que la loi ne prescrive un acte
 authentique. Le procès-verbal ou l’extrait du procès-verbal doit être
 signé par le président et par la personne qui a rédigé le procès-verbal.
+
+31
+32
+
+Introduit par le ch. I de l’O du 21 avril 1982 (RO 1982 558). Nouvelle teneur selon
+le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+
+9
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 Des copies certifiées conformes par un officier public peuvent être
 produites en lieu et place des originaux.
 3 L’office du registre du commerce peut certifier que l’extrait con-
@@ -657,18 +660,23 @@ Art. 3033
 Actes authentiques établis
 à l’étranger
 
-32
-33
-
-10
-
 Un acte authentique établi à l’étranger peut être accepté s’il est accompagné d’une attestation de l’autorité compétente du lieu où il a été
 dressé, certifiant qu’il a été dressé par un officier public compétent.
 Sous réserve de dispositions contraires des traités internationaux, la
 signature de l’autorité devra être légalisée par le gouvernement étranger et par l’agent diplomatique ou consulaire suisse compétent.
+Art. 31
 
-Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
+Réquisition
+d’inscription
+incomplète
+
+33
+
+10
+
+L’autorité cantonale de surveillance peut, si des circonstances particulières justifient une exception, autoriser une inscription qui n’est pas
+régulièrement signée ou à l’appui de laquelle toutes les pièces justificatives prescrites ne peuvent pas être produites.
+
 Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
 le 1er juillet 1970 (RO 1970 733).
 
@@ -676,15 +684,7 @@ Registre du commerce
 
 221.411
 
-Art. 31
-Réquisition
-d’inscription
-incomplète
-
-L’autorité cantonale de surveillance peut, si des circonstances particulières justifient une exception, autoriser une inscription qui n’est pas
-régulièrement signée ou à l’appui de laquelle toutes les pièces justificatives prescrites ne peuvent pas être produites.
 Art. 32
-
 Opposition de
 droit privé à une
 inscription
@@ -739,15 +739,16 @@ obligations
 
 Les documents relatifs aux décisions prises par l’assemblée des créanciers dans les emprunts par obligations sont déposés à l’office du
 registre du commerce. Leur dépôt fait l’objet d’une inscription du
+registre du commerce. Leur dépôt fait l’objet d’une inscription sur le
+journal et dans la colonne «Observations» du registre principal, sous la
+raison du débiteur; la date de réception est indiquée.
+
 11
 
 221.411
 
 Dispositions complémentaires et d’exécution du CO
 
-registre du commerce. Leur dépôt fait l’objet d’une inscription sur le
-journal et dans la colonne «Observations» du registre principal, sous la
-raison du débiteur; la date de réception est indiquée.
 Art. 3634
 Conservation des 1 Le journal et le registre principal et, lorsqu’il est obligatoire selon
 registres et
@@ -764,8 +765,7 @@ copies de la correspondance expédiée peuvent être détruites après dix
 ans à compter de la réception ou de l’expédition.
 3 Le préposé tient un inventaire des livres, répertoires et archives de
 
-son office. L’Office fédéral du registre du commerce peut autoriser
-des exceptions.
+son office. L’Office fédéral peut autoriser des exceptions.
 Art. 37
 Production de
 pièces
@@ -774,7 +774,7 @@ pièces
 
 se dessaisir des pièces relatives à une inscription que contre récépissé,
 sur ordre du juge ou du ministère public, à la requête de l’autorité
-cantonale de surveillance ou de l’Office fédéral du registre du commerce.
+cantonale de surveillance ou de l’Office fédéral.
 2 Pour permettre à une autorité ou à un office public de consulter des
 
 pièces déterminées, le préposé peut les confier pour quelques jours
@@ -792,28 +792,30 @@ ou contraire à un intérêt public.
 2 Les inscriptions opérées au mépris de ces conditions doivent être
 modifiées ou radiées; la procédure prévue à l’art. 60 est applicable.
 
-34
-
-12
-
-Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
-
-Registre du commerce
-
-221.411
-
 Art. 3935
 Art. 40
 Indications
 personnelles
+
+34
+35
+
+12
 
 Sous réserve des prescriptions sur la formulation des raisons, il faut,
 pour toutes les personnes mentionnées à un titre quelconque sur le
 registre du commerce, indiquer, à côté du nom de famille, au moins un
 prénom écrit en toutes lettres, la nationalité (pour les citoyens suisses
 le lieu d’origine) et le domicile.
-Art. 41
 
+Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
+Abrogé par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
+
+221.411
+
+Registre du commerce
+
+Art. 41
 Sociétés en tant
 que membres
 d’autres sociétés
@@ -851,7 +853,9 @@ l’inscription doit indiquer chez qui elle a son domicile à ce siège.
 personne morale prenne domicile chez lui.
 Art. 4436
 Examen de la
-raison de commerce et du nom
+raison de
+commerce et du
+nom
 
 1 Le préposé au registre du commerce examine si la raison de com-
 
@@ -860,23 +864,15 @@ exigences légales (art. 944 ss CO ou art. 38, al. 1, ORC).
 2 Il peut exceptionnellement demander l’avis de services administratifs
 
 ou d’organismes privés.
-35
-36
-
-Abrogé par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2230).
-
-13
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 4537
 Formulation
 déterminante de
-la raison de commerce et du nom
+la raison de
+commerce et du
+nom
+
+36
+37
 
 Pour l’inscription de la raison de commerce ou du nom dans ses différentes versions linguistiques, la formulation déterminante est celle
 contenue dans:
@@ -887,6 +883,17 @@ la réquisition d’inscription pour les entreprises individuelles;
 b.
 
 le contrat de société pour les sociétés de personnes;
+
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
+le 1er janv. 1998 (RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2230).
+
+13
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 c.
 
@@ -922,37 +929,18 @@ Art. 4840
 Nom commercial
 et enseigne
 
-37
-38
-39
-40
-
-14
-
 Les désignations spéciales de l’établissement commercial (nom commercial) ou du local affecté au commerce (enseigne) peuvent être inscrites au registre du commerce. L’inscription ne confère aucun droit à
 l’usage exclusif. Elle est soumise aux dispositions des art. 38, al. 1, 61
 et 67.
-
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2230).
-
-Registre du commerce
-
-221.411
-
 Art. 4941
+
 Transfert du
 siège
 1. A l’intérieur
 de la Suisse dans
-un autre arrondissement de
-registre
+un autre
+arrondissement
+de registre
 
 1 Lorsqu’une raison transfère son siège dans un autre arrondissement
 
@@ -962,6 +950,26 @@ pour une nouvelle inscription, mais aussi la mention de l’ancien siège.
 2 La réquisition d’inscription à présenter au nouveau siège doit être
 
 accompagnée d’un extrait du registre du siège précédent. Pour les personnes morales, outre les documents constatant les modifications
+38
+39
+40
+41
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+221.411
+
+Registre du commerce
+
 apportées aux statuts et toutes autres modifications, il y a lieu
 d’annexer un exemplaire des statuts légalisé par le préposé au registre
 de l’ancien siège de même qu’un exemplaire des nouveaux statuts.
@@ -985,37 +993,11 @@ a. Principe
 sans procéder à une liquidation ni à une nouvelle fondation, se soumettre au droit suisse. Elle doit satisfaire aux conditions prescrites par
 le droit étranger et pouvoir s’adapter à l’une des formes d’organisation
 du droit suisse (art. 161, al. 1, de la LF du 18 déc. 198743 sur le droit
-international privé; LDIP).44
+international privé, LDIP).44
 2 Le Département fédéral de justice et police peut autoriser le change-
 
 ment du statut juridique même si les conditions prescrites par le droit
 étranger ne sont pas réunies, notamment si des intérêts suisses importants sont en jeu (art. 161, al. 1, LDIP).45
-
-41
-42
-43
-44
-
-45
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-RS 291
-Nouvelle teneur selon le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis
-le 1er août 1996 (RO 1996 2243).
-Nouvelle teneur selon le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis
-le 1er août 1996 (RO 1996 2243).
-
-15
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 3 Une société tenue, en vertu du droit suisse, de se faire inscrire au
 
 registre du commerce, est régie par le droit suisse dès qu’elle a apporté
@@ -1029,8 +1011,34 @@ supplémentaires
 Les requérants doivent produire auprès de l’office du registre du commerce les pièces justificatives supplémentaires suivantes:
 a.
 
+42
+43
+44
+
+45
+
+46
+
 un document attestant l’existence légale à l’étranger de la
 société qui transfère son siège;
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+RS 291
+Nouvelle teneur selon le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis
+le 1er août 1996 (RO 1996 2243).
+Nouvelle teneur selon le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis
+le 1er août 1996 (RO 1996 2243).
+Introduit par le ch. I de l’O du 15 nov. 1989 (RO 1989 2380). Nouvelle teneur selon le
+ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004 (RO 2004 2669).
+
+15
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 b.
 
@@ -1066,12 +1074,6 @@ registre du commerce est soumise aux dispositions concernant les
 nouvelles inscriptions.
 2 Sont inscrits en outre:
 
-46
-47
-48
-
-16
-
 a.
 
 la date de la décision par laquelle la société se soumet au droit
@@ -1082,16 +1084,6 @@ b.
 la raison de commerce ou le nom, la forme de droit, le siège et
 l’organisme compétent pour l’inscription avant la soumission
 au droit suisse.
-
-Introduit par le ch. I de l’O du 15 nov. 1989 (RO 1989 2380). Nouvelle teneur selon le
-ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004 (RO 2004 2669).
-Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-RS 291
-
-221.411
-
-Registre du commerce
 
 Art. 5149
 3. De Suisse
@@ -1113,6 +1105,24 @@ analogie.
 culièrement qualifié atteste que les créanciers ont obtenu des sûretés
 ou ont été désintéressés conformément à l’art. 46 LFus ou encore
 qu’ils consentent à la radiation (art. 164 LDIP50).
+47
+48
+49
+50
+
+16
+
+Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+RS 291
+Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+RS 291
+
+221.411
+
+Registre du commerce
+
 Art. 51a51
 b. Inscription
 au registre du
@@ -1144,30 +1154,11 @@ Art. 52
 Assujettissement
 à l’inscription
 
-49
-50
-51
-52
-
 1 Celui qui fait le commerce, exploite une fabrique ou exerce en la
 
 forme commerciale quelque autre industrie est tenu de requérir son
 inscription sur le registre du commerce du lieu où il a son principal
 établissement (art. 934, al. 1, CO).
-
-Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-RS 291
-Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-RS 291
-
-17
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 2 L’assujettissement à l’inscription prend naissance à l’ouverture de
 
 l’exploitation.
@@ -1196,6 +1187,21 @@ la profession de commissionnaire, d’agent ou de courtier;
 
 les bureaux fiduciaires et de gérance;
 
+Le colportage ne rentre pas dans les entreprises commerciales;
+
+51
+52
+
+Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+RS 291
+
+17
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 5.
 
 le transport de personnes et de marchandises de n’importe
@@ -1205,8 +1211,6 @@ quelle nature et l’exploitation d’entrepôts;
 
 la transmission de nouvelles et la communication de renseignements de n’importe quelle nature et sous n’importe quelle
 forme;
-
-Le colportage ne rentre pas dans les entreprises commerciales;
 
 7.
 
@@ -1225,21 +1229,11 @@ Exceptions à
 l’assujettissement. Recette
 brute
 
-53
-
-18
-
 Les entreprises visées à l’art. précédent sous let. A, ch. 1, 5 et 8, ainsi
 que sous let. B et C ne sont pas tenues à l’inscription lorsqu’elles
 n’atteignent pas une recette brute annuelle de 100 000 francs.
-
-Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
-
-Registre du commerce
-
-221.411
-
 Art. 55
+
 Détermination de 1 Est déterminante la recette brute obtenue pendant les douze mois
 la recette brute
 immédiatement antérieurs au moment où se pose la question de l’insa. Dans le temps
@@ -1255,18 +1249,28 @@ b. S’il y a
 plusieurs
 entreprises
 
+53
+
+18
+
 Lorsqu’une entreprise soumise, de par sa nature, à l’inscription
 n’atteint pas le chiffre d’affaires prévu à l’art. 54 et que son titulaire
 exploite en outre une autre entreprise, la recette brute de cette dernière
 est comprise dans le calcul de la recette brute annuelle servant de base,
 même si l’entreprise accessoire n’est pas soumise comme telle à l’inscription.
 
+Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
+
+Registre du commerce
+
+221.411
+
+Art. 57
 Inscription par
 sommation
 
 1 Lorsqu’une personne ou une société tenue de requérir son inscription
 
-Art. 57
 en vertu des art. 934, al. 1, du code des obligations et 52 à 56 de la
 présente ordonnance n’a pas satisfait à cette obligation, le préposé, en
 se référant aux prescriptions en vigueur, l’invite par sommation
@@ -1292,23 +1296,11 @@ Décision de
 l’autorité de
 surveillance
 
-54
-
 1 En cas d’opposition motivée, le préposé transmet le cas à l’autorité
 
 cantonale de surveillance, qui examine la situation et prend une décision dans les meilleurs délais. Elle communique sa décision, dûment
-
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-
-19
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 motivée, aux personnes tenues de requérir l’inscription, aux tiers qui
-ont demandé l’inscription, ainsi qu’à l’Office fédéral du registre du
-commerce.55 56
+ont demandé l’inscription, ainsi qu’à l’Office fédéral.55 56
 2 ...57
 3 ...58
 
@@ -1316,9 +1308,29 @@ Art. 59
 Modifications
 a. En général
 
+54
+55
+56
+57
+58
+
 1 Toute modification de faits inscrits sur le registre du commerce doit
 
 également être inscrite (art. 937 CO).
+
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
+le 1er janv. 1998 (RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+Abrogé par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
+Abrogé par le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
+
+19
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 2 Les personnes tenues de requérir une inscription doivent aussi faire
 
 inscrire les restrictions et modifications décidées par les autorités
@@ -1345,33 +1357,7 @@ inflige une amende aux personnes en faute.59
 
 cantonale de surveillance, qui examine la situation et prend une décision dans les meilleurs délais. Elle communique sa décision dûment
 motivée aux personnes tenues de requérir l’inscription, aux tiers qui
-ont demandé la modification ou la radiation, ainsi qu’à l’Office fédéral
-du registre du commerce.60 61
-
-55
-56
-57
-58
-59
-60
-61
-
-20
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-Abrogé par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
-Abrogé par le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2230).
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-
-Registre du commerce
-
-221.411
-
+ont demandé la modification ou la radiation, ainsi qu’à l’Office fédéral.60 61
 Art. 6162
 Raisons non
 conformes aux
@@ -1389,10 +1375,28 @@ Art. 62
 Frais de la
 procédure
 
+59
+60
+61
+62
+
+20
+
 1 Pour les inscriptions opérées en application des art. 57 à 61, les per-
 
 sonnes tenues de les requérir supportent l’émolument de registre du
 commerce et, s’il y a lieu, les frais de la procédure.
+
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 29 sept. 1997, en vigueur depuis
+le 1er janv. 1998 (RO 1997 2230).
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+
+Registre du commerce
+
+221.411
+
 2 Lorsqu’un tiers requiert une inscription, une modification ou une
 
 radiation et que l’examen de la situation révèle que sa requête n’est
@@ -1423,19 +1427,6 @@ leur circonscription et les invite à lui signaler les entreprises nouvellement 
 cantonale de surveillance peut aussi ordonner, dans le même dessein,
 une autre procédure de recherche.63
 
-62
-63
-
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-
-21
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 IV. Faillites et radiations d’office
 Art. 64
 1. Faillite et
@@ -1455,6 +1446,18 @@ ment inscrits. La commission de liquidation est tenue de requérir
 l’inscription et de joindre à la réquisition un extrait légalisé du concordat et le dispositif du jugement. L’inscription énonce la date de
 l’homologation du concordat, la composition de la commission de
 liquidation, les noms des représentants et le mode de signature.
+
+63
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+21
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 Art. 65
 b. Révocation ou
 suspension de la
@@ -1463,12 +1466,12 @@ faillite
 Lorsque la faillite est révoquée ou que la procédure est suspendue
 faute d’actif, le préposé l’inscrit, sur communication officielle, en vue
 d’annuler l’inscription de la faillite.
+Art. 66
 
 c. Radiation
 
 1 L’entreprise individuelle est radiée lorsque l’exploitation a cessé,
 
-Art. 66
 mais au plus tard au moment de la clôture de la faillite.64
 2 Une société est radiée après clôture de la faillite dès que celle-ci est
 
@@ -1482,21 +1485,6 @@ l’adjonction des mots «en liquidation». Une fois la liquidation terminée, l
 
 sion de liquidation doit requérir la radiation une fois la liquidation
 terminée.
-
-64
-65
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-
-Registre du commerce
-
-221.411
-
 Art. 6766
 2. Ordonnance
 du juge
@@ -1511,7 +1499,9 @@ celle-ci est conforme aux prescriptions (art. 955 CO) est réservé.
 Art. 68
 3. Radiation
 d’office de
-raisons individuelles, sociétés en nom
+raisons
+individuelles,
+sociétés en nom
 collectif et en
 commandite
 
@@ -1525,6 +1515,23 @@ aient pu être astreints à requérir la radiation.
 lorsque l’exploitation a cessé ensuite du décès, du départ, de la faillite
 ou de la mise sous tutelle de tous les associés et que les personnes
 tenues de requérir la radiation n’ont pu y être astreintes.
+
+64
+65
+66
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
+
+221.411
+
+Registre du commerce
+
 3 Avec l’assentiment de l’autorité de surveillance, ces sociétés peuvent
 
 aussi être radiées lorsque tous les associés ne remplissent pas les
@@ -1551,17 +1558,6 @@ spéciale, si celle-ci ne s’applique qu’à la succursale.
 cursale indiquera en outre le siège de l’établissement principal, celui
 de la succursale et la désignation expresse de celle-ci avec sa qualité
 (art. 952 CO).
-
-66
-
-Nouvelle teneur selon le ch. I de l’O du 21 avril 1982 (RO 1982 558).
-
-23
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 71
 Succursale d’une
 entreprise suisse
@@ -1596,7 +1592,18 @@ f.67 les représentants de la succursale et la manière dont ils
 l’obligent par leur signature;
 g.
 
+67
+
 le local.
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+23
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 Art. 7268
 b. Réquisition
@@ -1625,34 +1632,18 @@ pal doit être remis à l’office du registre du commerce de même que,
 s’il s’agit de personnes morales, un exemplaire des statuts légalisé par
 le préposé au registre du siège principal et un extrait légalisé du procès-verbal de l’organe social compétent énonçant la décision de créer
 la succursale, les noms des représentants et le mode de signature.72
-67
+Art. 7373
+c. Réquisition
+lors de modifications
+
 68
 69
 70
 71
 72
+73
 
 24
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-
-221.411
-
-Registre du commerce
-
-Art. 7373
-c. Réquisition
-lors de modifications
 
 Si des modifications doivent être inscrites, la réquisition doit être
 signée:
@@ -1672,6 +1663,22 @@ par une personne autorisée à signer individuellement, soit par
 deux personnes ayant la signature collective à deux pour toute
 l’entreprise; est réservée la signature par tous les gérants de la
 société à responsabilité limitée (art. 782, al. 2, CO).
+
+Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+Registre du commerce
+
+221.411
 
 Art. 7474
 d. Modifications
@@ -1707,24 +1714,6 @@ que leur radiation ne soit pas requise.
 moine provoque des modifications touchant les succursales, l’inscription de ces modifications doit être requise sans délai auprès de l’office
 du registre du commerce. En cas de fusion ou de scission, le sujet
 reprenant procède à la réquisition d’inscription.
-
-73
-74
-75
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Abrogé par le ch. I de l’ACF du 6 mai 1970 (RO 1970 733). Nouvelle teneur selon le ch. I
-de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2380).
-Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-
-25
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 75
 Succursale
 d’une entreprise
@@ -1733,6 +1722,7 @@ a. Première
 succursale76
 
 1 L’inscription de la première succursale suisse d’une entreprise dont
+
 le siège principal se trouve à l’étranger est opérée, quant à la forme et
 au fond, de la même façon que l’inscription d’un établissement principal suisse, sous réserve des dérogations découlant de la législation
 étrangère.77
@@ -1740,6 +1730,27 @@ au fond, de la même façon que l’inscription d’un établissement principal 
 
 n’existe au lieu du principal établissement, l’extrait du registre du
 commerce est remplacé par une pièce officielle attestant que l’entreprise existe légalement au lieu du principal établissement, conformément aux dispositions qui y sont en vigueur.
+
+74
+75
+76
+77
+
+Abrogé par le ch. I de l’ACF du 6 mai 1970 (RO 1970 733). Nouvelle teneur selon le ch. I
+de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2380).
+Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+25
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 3 Pour la signature de la réquisition, les dispositions des art. 72 et 73
 
 sont applicables. Une fois l’inscription de la succursale opérée,
@@ -1765,38 +1776,14 @@ commerce de
 l’établissement
 principal
 
-76
-77
-78
-79
-80
-
-26
-
 1 Chaque fois que le préposé procède à une inscription, à une radiation
 
 ou à un transfert du siège dans le cadre de son arrondissement, il en
 transmet, d’office et sans délai, un extrait au préposé au registre du
 principal établissement. Au vu de l’extrait, le préposé au siège principal doit annoter les faits correspondants.80
+2 Le préposé communique à l’Office fédéral une copie de l’inscription
 
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Introduit par le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
-le 1er juillet 1970 (RO 1970 733).
-
-221.411
-
-Registre du commerce
-
-2 Le préposé communique à l’Office fédéral du registre du commerce
-
-une copie de l’inscription faite sur le journal; elle n’est pas publiée.
+faite sur le journal; elle n’est pas publiée.
 Art. 77
 Radiation de
 succursales
@@ -1809,9 +1796,26 @@ requérir les inscriptions concernant la succursale.
 
 a.
 
+78
+79
+80
+
+26
+
 lorsque le siège principal se trouve en Suisse, s’il ressort d’une
 communication du préposé au registre du siège principal que
 celui-ci a été radié;
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Introduit par le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’ACF du 6 mai 1970, en vigueur depuis
+le 1er juillet 1970 (RO 1970 733).
+
+221.411
+
+Registre du commerce
 
 b.81 lorsque le siège principal se trouve à l’étranger, s’il est établi
 que l’exploitation de la succursale a cessé et que l’établissement principal n’a pas obtempéré à la sommation du préposé
@@ -1823,9 +1827,6 @@ Art. 7882
 Fondation
 a. Pièces
 justificatives
-
-81
-82
 
 1 La réquisition d’inscription au registre du commerce d’une société
 
@@ -1859,16 +1860,6 @@ une déclaration des requérants selon laquelle la société dispose
 à l’adresse indiquée d’un bureau, ou à défaut, une déclaration
 du domiciliataire;
 
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-27
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 g.
 
 la déclaration des fondateurs, attestant qu’il n’y a pas
@@ -1879,6 +1870,10 @@ dans l’acte constitutif.
 2 En cas de fondations avec apports en nature, reprises de biens, com-
 
 pensations de créances ou avantages particuliers, les pièces justificatives suivantes doivent en outre être annexées à la réquisition:
+
+81
+82
+
 a.
 
 le rapport de fondation signé par tous les fondateurs ou leurs
@@ -1887,6 +1882,16 @@ représentants;
 b.
 
 l’attestation de vérification sans réserve du réviseur;
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+27
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 c.
 
@@ -1897,15 +1902,12 @@ contrats de reprise de biens et les annexes.
 
 gnées par leur nom de famille, au moins un prénom en toutes lettres,
 leur nationalité (pour les citoyens suisses, leur lieu d’origine) et leur
-domicile; les personnes morales et les sociétés commerciales sont désignées par l’indication de leur nom ou de leur raison sociale, de leur
-forme juridique et de leur siège.
+domicile; les personnes morales et les sociétés commerciales sont
+désignées par l’indication de leur nom ou de leur raison sociale, de
+leur forme juridique et de leur siège.
 Art. 7983
 b. Acte
 constitutif
-
-83
-
-28
 
 1 Le préposé vérifie si l’acte constitutif, revêtu de la forme authen-
 
@@ -1944,12 +1946,6 @@ la constatation des fondateurs établissant:
 d’émission;
 3. que les apports ont été effectués conformément aux exigences de la loi et des statuts;
 
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-Registre du commerce
-
-221.411
-
 h.
 
 la mention de chacune des pièces justificatives et l’attestation
@@ -1964,6 +1960,17 @@ la signature des fondateurs ou de leurs représentants.
 
 cile des membres du conseil d’administration et celles sur le domicile
 des réviseurs sont remplies.
+
+83
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+221.411
+
+Registre du commerce
+
 Art. 8084
 Augmentation
 ordinaire
@@ -2025,20 +2032,12 @@ le prospectus.
 à partir de la décision de l’assemblée générale. Les réquisitions qui
 parviennent après le délai de trois mois (art. 650, al. 3, CO) doivent
 être rejetées.
-
-84
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-29
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 80a85
 b. Actes
 authentiques
+
+84
+85
 
 1 Le
 
@@ -2058,6 +2057,15 @@ c.
 
 le prix d’émission ou l’autorisation donnée au conseil
 d’administration de le fixer;
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+29
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 d.
 
@@ -2111,30 +2119,23 @@ Augmentation
 autorisée
 a. Autorisation
 
-85
-86
-
-30
-
 1 La réquisition d’inscription au registre du commerce de la décision
 
 de l’assemblée générale relative à une augmentation autorisée du
 capital (art. 651 CO) doit être accompagnée de l’acte authentique
 relatif à la décision d’autorisation et d’un exemplaire des statuts certifié conforme.
-
-Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-221.411
-
-Registre du commerce
-
 2 Le préposé vérifie si les statuts modifiés par l’assemblée générale
 
 contiennent les indications suivantes:
+
+86
+
+30
+
 a.
 
-le montant nominal du capital autorisé, lequel ne peut être supérieur à la moitié du capital-actions et du capital- participation existant avant l’augmentation;
+le montant nominal du capital autorisé, lequel ne peut être
+supérieur à la moitié du capital-actions et du capital- participation existant avant l’augmentation;
 
 b.
 
@@ -2148,6 +2149,12 @@ d.
 
 les privilèges attachés à certaines catégories d’actions (actions
 à droit de vote privilégié, actions privilégiées) et les restrictions de la transmissibilité d’actions nominatives nouvelles;
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+Registre du commerce
+
+221.411
 
 e.
 
@@ -2197,6 +2204,17 @@ justificatives
 authentique relatif à la décision d’augmentation prise par le conseil
 d’administration.
 
+2 Le préposé vérifie si l’acte authentique relatif aux constatations du
+
+conseil d’administration et à la modification des statuts contient, outre
+les indications exigées à l’art. 80a, al. 2, la décision du conseil
+d’administration relative à la réduction du montant du capital autorisé
+ou à la suppression des clauses statutaires relatives au capital autorisé.
+3 Le préposé inscrit l’augmentation du capital si une réquisition com-
+
+plète lui parvient dans le délai fixé par la décision d’autorisation, mais
+au plus tard dans les deux ans, et si les décisions du conseil d’administration correspondent à l’autorisation.
+
 87
 88
 
@@ -2209,16 +2227,6 @@ Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
 
 Dispositions complémentaires et d’exécution du CO
 
-2 Le préposé vérifie si l’acte authentique relatif aux constatations du
-
-conseil d’administration et à la modification des statuts contient, outre
-les indications exigées à l’art. 80a, al. 2, la décision du conseil
-d’administration relative à la réduction du montant du capital autorisé
-ou à la suppression des clauses statutaires relatives au capital autorisé.
-3 Le préposé inscrit l’augmentation du capital si une réquisition com-
-
-plète lui parvient dans le délai fixé par la décision d’autorisation, mais
-au plus tard dans les deux ans, et si les décisions du conseil d’administration correspondent à l’autorisation.
 Art. 8289
 Augmentation
 conditionnelle
@@ -2265,11 +2273,6 @@ d’administration
 et modification
 des statuts
 
-89
-90
-
-32
-
 1 La réquisition d’inscription au registre du commerce de la décision
 
 de constatation et de la décision de modification des statuts par le
@@ -2286,24 +2289,29 @@ c.
 
 un exemplaire certifié conforme des statuts modifiés.
 
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-221.411
-
-Registre du commerce
-
 2 Le préposé vérifie si l’acte authentique relatif aux constatations du
 
 conseil d’administration et à la modification des statuts contient les
 indications suivantes:
 a.
 
+89
+90
+
+32
+
 les constatations du conseil d’administration relatives:
 1. au nombre, à la valeur nominale et à l’espèce des actions
 nouvelles, ainsi que, le cas échéant, aux privilèges attachés à certaines catégories d’actions;
 2. au montant du capital-actions à la fin de l’exercice annuel
 ou au moment de la vérification.
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+Registre du commerce
+
+221.411
 
 b.
 
@@ -2345,9 +2353,6 @@ un exemplaire certifié conforme des statuts modifiés.
 2 Le préposé vérifie si l’acte authentique contient les indications sui-
 
 vantes:
-
-91
-
 a.
 
 la décision du conseil d’administration d’abroger les clauses
@@ -2358,17 +2363,12 @@ b.
 la constatation de l’officier public établissant que le rapport du
 réviseur particulièrement qualifié contient les indications exigées par la loi.
 
-Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-33
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 8392
 Libération
 ultérieure
+
+91
+92
 
 1 La réquisition d’inscription au registre du commerce de la libération
 
@@ -2388,6 +2388,15 @@ en cas de libération en espèces, une attestation indiquant
 auprès de quelle banque les apports ont été déposés, pour
 autant que la banque ne soit pas mentionnée dans l’acte
 authentique;
+
+Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+33
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
 
 d.
 
@@ -2434,17 +2443,6 @@ outre les pièces justificatives exigibles en cas de revision de statuts
 
 pour produire leurs créances est expiré et que les créanciers annoncés
 ont été désintéressés ou garantis (art. 734 CO).
-
-92
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-Registre du commerce
-
-221.411
-
 3 Cette attestation n’est pas nécessaire lorsque la réduction du capital
 
 social a pour but de supprimer un excédent passif constaté au bilan et
@@ -2459,6 +2457,19 @@ Publication
 1 L’inscription mentionne les feuilles officielles dans lesquelles seront
 
 faites les publications de la société.
+
+93
+94
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Anciennement art. 82.
+
+Registre du commerce
+
+221.411
+
 2 Les statuts désignent les feuilles officielles ou au moins l’organe
 
 social autorisé à les indiquer. Demeure réservée la disposition d’après
@@ -2468,7 +2479,8 @@ Art. 86
 Nationalité et
 domicile des
 membres du
-conseil d’administration95
+conseil
+d’administration95
 
 1 Les dérogations aux dispositions sur la nationalité et sur le domicile
 
@@ -2488,29 +2500,6 @@ les administrateurs, à moins que la société ne nomme d’autres liquidateurs.
 3 Si, dans les trois mois qui suivent l’inscription de la dissolution, la
 situation légale est rétablie et inscrite, la dissolution peut être révoquée
 en même temps.
-
-93
-94
-95
-96
-
-97
-98
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-Anciennement art. 82.
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-Introduit par le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
-de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
-(RO 1996 2243).
-Anciennement al. 1.
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-35
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
 
 Art. 86a99
 Organe de
@@ -2534,6 +2523,28 @@ d’administrer
 
 commandite par actions est retiré à un administrateur (art. 767 CO), le
 préposé doit inscrire le retrait sur le registre du commerce et ajouter
+
+95
+96
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Introduit par le ch. I 36 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
+de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
+(RO 1996 2243).
+97
+Anciennement al. 1.
+98
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+99
+Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+100 RS 221.302
+
+35
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 que ce retrait met fin à la responsabilité illimitée de l’administrateur
 pour les engagements de la société nés postérieurement.
 2 Si la raison contient le nom de l’administrateur, elle doit être modi-
@@ -2549,13 +2560,13 @@ de requérir à l’office du registre du commerce l’inscription de sa dissolu
 art. 737 et 740, al. 2, du code des obligations, l’assemblée générale qui
 décide la dissolution doit désigner les personnes chargées de requérir
 l’inscription.
-Art. 88a101
 
 Absence du
 domicile légal
 
 1 Lorsqu’une personne morale n’a pas de domicile légal au siège statu-
 
+Art. 88a101
 taire, le préposé au registre du commerce, en tant que l’art. 89 n’est
 pas applicable, l’invite par sommation recommandée, par notification
 officielle ou, au besoin, par publication, sous menace de dissolution, à
@@ -2567,26 +2578,9 @@ Art. 89102
 Radiation
 d’office
 
-99
-100
-101
-
 1 Lorsque le préposé apprend qu’une société n’a plus d’actifs réalisa-
 
 bles, il somme les tiers, par une seule publication dans la Feuille officielle suisse du commerce, de lui communiquer par écrit, dans les
-
-Introduit par le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-RS 221.302
-Anciennement art. 88bis. Introduit par le ch. I de l’ACF du 6 mai 1970 (RO 1970 733).
-Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
-102 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-36
-
-221.411
-
-Registre du commerce
-
 30 jours, leur intérêt motivé au maintien de l’inscription de la société.
 Une sommation est adressée simultanément, par lettre recommandée,
 aux membres du conseil d’administration. S’il ne dispose pas de leur
@@ -2596,6 +2590,18 @@ adresse privée, la publication dans la Feuille officielle suisse du commerce es
 présentée, le préposé procède d’office à la radiation de la société.
 Sinon il transmet le dossier à l’autorité cantonale de surveillance pour
 décision.
+
+101
+
+Anciennement art. 88bis. Introduit par le ch. I de l’ACF du 6 mai 1970 (RO 1970 733).
+Nouvelle teneur selon le ch. I de l’ACF du 20 déc. 1971 (RO 1971 1844).
+102 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+
+36
+
+221.411
+
+Registre du commerce
 
 2. Sociétés à responsabilité limitée
 Art. 90103
@@ -2646,9 +2652,22 @@ d’un refus, de lui remettre la déclaration dans les dix jours. S’il n’est
 pas donné suite à la sommation, le préposé transmet l’affaire à son
 autorité de surveillance. Celle-ci impartit aux gérants un nouveau délai
 en leur infligeant une amende et, s’il y a lieu, renouvelle cette procédure jusqu’à ce que la déclaration ait été faite.
+3 Lorsque les modifications soumises à l’inscription sont intervenues,
+
+la procédure prévue à l’art. 60 de la présente ordonnance est applicable, à moins que la déclaration elle-même ne suffise pour l’inscription.
+
+3. Sociétés coopératives
+Art. 92
+Condition de
+l’inscription
 
 103
 104
+
+1 Ne peuvent être inscrits comme sociétés coopératives les groupe-
+
+ments corporatifs excluant toute responsabilité personnelle et n’ayant
+pas pour but principal de favoriser ou de garantir par une action commune non limitée à des prestations pécuniaires les intérêts économiques de leurs membres.
 
 Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
 Abrogée par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
@@ -2659,19 +2678,6 @@ Abrogée par le ch. I de l’O du 29 sept. 1997 (RO 1997 2230).
 
 Dispositions complémentaires et d’exécution du CO
 
-3 Lorsque les modifications soumises à l’inscription sont intervenues,
-
-la procédure prévue à l’art. 60 de la présente ordonnance est applicable, à moins que la déclaration elle-même ne suffise pour l’inscription.
-
-3. Sociétés coopératives
-Art. 92
-Condition de
-l’inscription
-
-1 Ne peuvent être inscrits comme sociétés coopératives les groupe-
-
-ments corporatifs excluant toute responsabilité personnelle et n’ayant
-pas pour but principal de favoriser ou de garantir par une action commune non limitée à des prestations pécuniaires les intérêts économiques de leurs membres.
 2 Par contre, les sociétés coopératives qui ont un but d’utilité publique
 
 peuvent être inscrites.
@@ -2706,7 +2712,7 @@ s’il y a lieu, de leur obligation d’opérer des versements supplémentaires;
 f.
 
 la forme des publications faites par la société conformément à
-l’art. 82 de la présente ordonnance;
+l’art. 82105 de la présente ordonnance;
 
 g.
 
@@ -2724,17 +2730,10 @@ responsables
 a. Répertoire des
 sociétés
 
-38
-
 1 Pour toutes les sociétés coopératives dont les associés sont person-
 
 nellement responsables ou tenus à des versements supplémentaires,
 sauf pour les sociétés d’assurance concessionnaires (art. 877 CO), le
-
-221.411
-
-Registre du commerce
-
 préposé établit un répertoire des associés au vu de la liste qui doit lui
 être remise conformément à l’art. 835, al. 4, du code des obligations.
 Ce répertoire est mis à jour par le préposé d’après les modifications de
@@ -2743,7 +2742,21 @@ l’état des associés qui lui sont annoncées.
 
 naissance, le lieu d’origine et le domicile des associés et renvoie aux
 listes et suppléments. Il est interdit de désigner une pluralité de personnes, à moins qu’il ne s’agisse d’une société en nom collectif, d’une
-société en commandite ou d’une personne morale.105
+société en commandite ou d’une personne morale.106
+
+105
+106
+
+38
+
+Actuellement «art. 85».
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+
+221.411
+
+Registre du commerce
+
 Art. 95
 b. Listes,
 suppléments
@@ -2788,8 +2801,6 @@ art. 89, relatif à la radiation d’office.
 Art. 97
 Inscription
 
-105
-
 L’inscription d’une association mentionne:
 a.
 
@@ -2798,15 +2809,6 @@ la date des statuts;
 b.
 
 le nom;
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-
-39
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
 
 c.
 
@@ -2824,6 +2826,12 @@ f.
 
 l’organisation, la représentation et le mode de signature.
 
+39
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 Art. 98
 Pièces à l’appui
 de l’inscription
@@ -2838,7 +2846,7 @@ qui a adopté les statuts et désigné les organes, ainsi que, le cas
 
 b.
 
-d’un exemplaire des statuts (art. 28, al. 4106).
+d’un exemplaire des statuts (art. 28, al. 4107).
 
 Art. 99
 Membres personnellement
@@ -2869,21 +2877,18 @@ radiées d’office sur communication du prononcé de la faillite.
 tonale de surveillance lorsqu’elle est dissoute et qu’aucun membre de
 la direction ne peut plus être astreint à requérir la radiation.
 
-106
-
-40
-
-RO 53 672
-
-221.411
-
-Registre du commerce
-
 5. Fondations
 Art. 101
 Inscription
 
+107
+
+40
+
 L’inscription d’une fondation mentionne:
+
+RO 53 672
+
 a.
 
 la date de la constitution;
@@ -2904,7 +2909,11 @@ e.
 
 l’organisation, la représentation et le mode de signature.
 
-Art. 102107
+Registre du commerce
+
+221.411
+
+Art. 102108
 Pièces à l’appui
 de la réquisition
 d’inscription
@@ -2929,29 +2938,17 @@ de la surveiller et se fait confirmer par elle qu’elle en assume la surveillan
 surveillance, le préposé s’emploie à élucider la question.
 2 L’autorité de surveillance désignée est mentionnée sur le registre
 
-principal et avis en est donné à l’Office fédéral du registre du commerce.
+principal et avis en est donné à l’Office fédéral.
 3 Cet office tient un répertoire des fondations, classées par cantons.
 
 Art. 104
 Radiation
 d’office
 
-Les fondations qui ont cessé d’exister sont radiées d’office sur communication de l’autorité compétente ou du juge (art. 88 et 89 CC108).
+Les fondations qui ont cessé d’exister sont radiées d’office sur communication de l’autorité compétente ou du juge (art. 88 et 89 CC109).
 
-107
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 2380).
-108 RS 210
-
-41
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
-VII.109 Fusion, scission, transformation et
-transfert de patrimoine
+VII.110
+Fusion, scission, transformation et transfert de patrimoine
 1. Fusion de sociétés
 Art. 105
 a. Réquisition
@@ -2972,6 +2969,20 @@ al. 1, LFus).
 dissement de registre, l’office du registre du commerce de la société
 reprenante est compétent pour examiner la fusion et l’ensemble des
 pièces justificatives. Il informe les offices du registre du commerce du
+108
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 2380).
+109 RS 210
+110 Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+
+41
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 siège des sociétés transférantes qu’il va procéder à l’inscription et leur
 transmet les réquisitions les concernant. La radiation des sociétés
 transférantes est inscrite sans nouvel examen.
@@ -3025,17 +3036,6 @@ les pièces justificatives requises pour la fondation de la nouvelle société e
 
 fusionnent peuvent produire, en lieu et place de la pièce justificative
 prévue à l’al. 1, let. d, une déclaration signée par un membre de
-109
-
-42
-
-Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-
-221.411
-
-Registre du commerce
-
 l’organe supérieur de direction ou d’administration au moins qui
 prouve que tous les associés renoncent à l’établissement d’un rapport
 de fusion ou à la vérification et que la société remplit les conditions
@@ -3050,6 +3050,13 @@ sur la conclusion du contrat de fusion, à moins que le contrat de fusion
 soit signé par tous les membres de ces organes. Ces derniers doivent
 en outre prouver que les sociétés remplissent les conditions fixées à
 l’art. 23 LFus, pour autant que cela ne ressorte pas des autres pièces.
+
+42
+
+221.411
+
+Registre du commerce
+
 Art. 105b
 c. Inscription
 au registre
@@ -3110,24 +3117,28 @@ La fusion est inscrite au journal le même jour pour l’ensemble des
 sociétés y participant. Si les sociétés participant à la fusion ne relèvent
 pas du même arrondissement de registre, les offices du registre du
 commerce doivent coordonner leurs inscriptions.
+Art. 105d
+
+e. Fusions
+soumises à
+l’obligation de
+notifier
+
+111
+
+Si la fusion remplit les conditions d’une concentration soumise à
+l’obligation de notifier selon l’art. 9 de la loi du 6 octobre 1995 sur les
+cartels111, son inscription au registre du commerce ne peut être requise
+que si les conditions posées par le droit des cartels sont remplies
+(art. 22, al. 1, LFus).
+
+RS 251
 
 43
 
 221.411
 
 Dispositions complémentaires et d’exécution du CO
-
-Art. 105d
-e. Fusions
-soumises à
-l’obligation de
-notifier
-
-Si la fusion remplit les conditions d’une concentration soumise à
-l’obligation de notifier selon l’art. 9 de la loi du 6 octobre 1995 sur les
-cartels110, son inscription au registre du commerce ne peut être requise
-que si les conditions posées par le droit des cartels sont remplies
-(art. 22, al. 1, LFus).
 
 2. Scission de sociétés de capitaux et de
 sociétés coopératives
@@ -3159,12 +3170,6 @@ Art. 106a
 b. Pièces
 justificatives
 
-110
-
-44
-
-RS 251
-
 1 Les sociétés participantes doivent joindre les pièces justificatives
 
 suivantes à la réquisition d’inscription de la scission:
@@ -3194,10 +3199,6 @@ e.
 si nécessaire, les pièces relatives à l’augmentation du capital
 de la société reprenante (art. 33 LFus);
 
-Registre du commerce
-
-221.411
-
 f.
 
 les pièces relatives à la fondation de la nouvelle société, devenue la société reprenante (art. 34 LFus).
@@ -3212,6 +3213,12 @@ de scission ou à la vérification et que la société remplit les conditions
 fixées à l’art. 2, let. e, LFus. La déclaration doit se référer expressément aux documents déterminants tels que les comptes de profits et
 pertes, les bilans, les rapports annuels, les déclarations de renonciation
 des associés et le procès-verbal de l’assemblée générale.
+44
+
+221.411
+
+Registre du commerce
+
 Art. 106b
 c. Inscription
 au registre du
@@ -3275,12 +3282,6 @@ b.
 
 le cas échéant, les indications relatives à la réduction du capital liée à la séparation.
 
-45
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 Art. 106d
 d. Moment des
 inscriptions
@@ -3288,13 +3289,22 @@ inscriptions
 La scission est inscrite au journal le même jour pour l’ensemble des
 sociétés y participant. Si les sociétés participant à la scission ne relèvent pas du même arrondissement de registre, les offices du registre du
 commerce doivent coordonner leurs inscriptions.
-Art. 106e
 
-e. Scissions soumises à l’obligation de notifier
+45
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
+Art. 106e
+e. Scissions
+soumises à
+l’obligation de
+notifier
 
 Si la scission remplit les conditions d’une concentration soumise à
 l’obligation de notifier selon l’art. 9 de la loi du 6 octobre 1995 sur les
-cartels111, son inscription au registre du commerce ne peut être requise
+cartels112, son inscription au registre du commerce ne peut être requise
 que si les conditions posées par le droit des cartels sont remplies
 (art. 52 LFus).
 
@@ -3302,7 +3312,8 @@ que si les conditions posées par le droit des cartels sont remplies
 Art. 107
 a. Réquisition
 d’inscription.
-Pièces justificatives
+Pièces
+justificatives
 
 La société doit joindre les pièces justificatives suivantes à la réquisition d’inscription de la transformation (art. 66 LFus) adressée à
 l’office du registre du commerce:
@@ -3339,21 +3350,17 @@ ou à la vérification et que la société remplit les conditions fixées à
 l’art. 2, let. e, LFus. La déclaration doit se référer expressément aux
 documents déterminants tels que les comptes de profits et pertes, les
 bilans, les rapports annuels, les déclarations de renonciation des associés et le procès-verbal de l’assemblée générale.
+Art. 107a
 
-111
+b. Inscription
+au registre
+du commerce
+
+112
 
 46
 
 RS 251
-
-221.411
-
-Registre du commerce
-
-Art. 107a
-b. Inscription
-au registre
-du commerce
 
 L’inscription de la transformation mentionne:
 a.
@@ -3364,6 +3371,10 @@ forme de droit avant et après la transformation;
 b.
 
 s’il s’agit d’une personne morale, la date des nouveaux statuts;
+
+Registre du commerce
+
+221.411
 
 c.
 
@@ -3386,7 +3397,8 @@ les autres indications requises pour la nouvelle forme de droit.
 Art. 108
 a. Réquisition
 d’inscription.
-Pièces justificatives
+Pièces
+justificatives
 
 Le sujet transférant doit joindre les pièces justificatives suivantes à la
 réquisition d’inscription du transfert de patrimoine (art. 73 LFus)
@@ -3426,26 +3438,35 @@ d.
 
 l’éventuelle contre-prestation.
 
+Art. 108b
+c. Transferts de
+patrimoine
+soumis
+à l’obligation de
+notifier
+
+113
+
+Si le transfert de patrimoine remplit les conditions d’une concentration
+soumise à l’obligation de notifier selon l’art. 9 de la loi du 6 octobre
+1995 sur les cartels113, son inscription au registre du commerce ne
+peut être requise que si les conditions posées par le droit des cartels
+sont remplies (art. 73, al. 2, LFus).
+
+RS 251
+
 47
 
 221.411
 
 Dispositions complémentaires et d’exécution du CO
 
-Art. 108b
-c. Transferts de
-patrimoine
-soumis à l’obligation de notifier
-
-Si le transfert de patrimoine remplit les conditions d’une concentration
-soumise à l’obligation de notifier selon l’art. 9 de la loi du 6 octobre
-1995 sur les cartels112, son inscription au registre du commerce ne
-peut être requise que si les conditions posées par le droit des cartels
-sont remplies (art. 73, al. 2, LFus).
-
 5. Fusion et transfert de patrimoine de fondations
 Art. 109
-Fusion. Réquisition d’inscription. Pièces
+Fusion.
+Réquisition
+d’inscription.
+Pièces
 justificatives.
 Inscription au
 registre du
@@ -3493,15 +3514,11 @@ Transfert de
 patrimoine.
 Réquisition
 d’inscription.
-Pièces justificatives. Inscription
-au registre du
+Pièces
+justificatives.
+Inscription au
+registre du
 commerce
-
-112
-
-48
-
-RS 251
 
 1 L’autorité de surveillance de la fondation transférante doit joindre les
 
@@ -3516,26 +3533,29 @@ b.
 
 le contrat de transfert.
 
-221.411
-
-Registre du commerce
-
 2 En cas de transfert de patrimoine de fondations de famille ou de fon-
 
 dations ecclésiastiques, la fondation transférante doit joindre, en lieu
 et place de la décision de l’autorité de surveillance, les extraits des
 procès-verbaux des organes supérieurs de direction ou d’administration des sujets participants portant sur la conclusion du contrat de
 transfert.
-3 L’art. 108a s’applique par analogie à l’inscription du transfert de pa-
+3 L’art. 108a s’applique par analogie à l’inscription du transfert de
 
-trimoine au registre du commerce. L’inscription mentionne en outre la
-date de la décision de l’autorité de surveillance approuvant le transfert
-de patrimoine.
+patrimoine au registre du commerce. L’inscription mentionne en outre
+la date de la décision de l’autorité de surveillance approuvant le transfert de patrimoine.
+48
+
+221.411
+
+Registre du commerce
 
 6. Fusion, transformation et transfert de patrimoine
 d’institutions de prévoyance
 Art. 109b
-Fusion. Réquisition d’inscription. Pièces
+Fusion.
+Réquisition
+d’inscription.
+Pièces
 justificatives.
 Inscription au
 registre du
@@ -3589,13 +3609,6 @@ commerce
 1 L’art. 107 s’applique par analogie à la réquisition d’inscription de la
 
 transformation d’une institution de prévoyance et aux pièces justificatives. La décision de l’autorité de surveillance approuvant la transformation doit également être jointe à la réquisition d’inscription.
-
-49
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 2 L’art. 107a s’applique par analogie à l’inscription de la transforma-
 
 tion au registre du commerce. L’inscription mentionne en outre la date
@@ -3616,18 +3629,26 @@ transfert de patrimoine d’une institution de prévoyance et aux pièces
 justificatives. La décision de l’autorité de surveillance approuvant le
 transfert de patrimoine doit également être jointe à la réquisition
 d’inscription.
-2 L’art. 108a s’applique par analogie à l’inscription du transfert de pa-
 
-trimoine au registre du commerce. L’inscription mentionne en outre la
-date de la décision d’approbation du transfert de patrimoine rendue par
-l’autorité de surveillance.
+49
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
+2 L’art. 108a s’applique par analogie à l’inscription du transfert de
+
+patrimoine au registre du commerce. L’inscription mentionne en outre
+la date de la décision d’approbation du transfert de patrimoine rendue
+par l’autorité de surveillance.
 
 7. Fusion, transformation et transfert de patrimoine
 d’instituts de droit public
 Art. 109e
 Réquisition
 d’inscription.
-Pièces justificatives.
+Pièces
+justificatives.
 Inscription au
 registre du
 commerce
@@ -3660,30 +3681,35 @@ patrimoine (art. 100, al. 3, LFus).
 
 ainsi que la décision ou les autres bases juridiques.
 
-50
-
-221.411
-
-Registre du commerce
-
 8. Fusion transfrontalière
 Art. 110
 Réquisition
 d’inscription.
-Pièces justificatives.
+Pièces
+justificatives.
 Inscription au
 registre du
 commerce
 
+114
+
+50
+
+RS 291
+
 1 Outre les pièces énumérées à l’art. 105a, les pièces justificatives sui-
 
 vantes doivent être jointes à la réquisition d’inscription d’une fusion
-de l’étranger vers la Suisse (art. 163a LDIP113) adressée à l’office du
+de l’étranger vers la Suisse (art. 163a LDIP114) adressée à l’office du
 registre du commerce:
 a.
 
 un document attestant l’existence légale à l’étranger de la
 société transférante;
+
+Registre du commerce
+
+221.411
 
 b.
 
@@ -3726,16 +3752,6 @@ Art. 110a
 Les art. 106 à 106e, 108 à 108b et 110 s’appliquent par analogie à la
 scission et au transfert de patrimoine transfrontaliers.
 
-113
-
-RS 291
-
-51
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 10. Examen par les autorités du registre du commerce
 Art. 111
 1 L’examen des autorités du registre du commerce en cas de fusions,
@@ -3747,7 +3763,13 @@ l’art. 21.
 du commerce refuse notamment l’inscription si les objets visés ne sont
 manifestement pas librement cessibles.
 
-VIII.114 Numéro d’identification
+51
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
+VIII.115 Numéro d’identification
 Art. 111a
 a. Principe
 
@@ -3778,19 +3800,7 @@ l’art. 579 CO, le numéro d’identification reste inchangé.
 attribués à d’autres sujets. Si le sujet radié est réinscrit au registre du
 commerce, il reprend son ancien numéro d’identification.
 
-114
-
-52
-
-Anciennement avant l’art. 110. Abrogé par le ch. I de l’ACF du 6 mai 1970
-(RO 1970 733). Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur
-depuis le 1er juillet 2004 (RO 2004 2669).
-
-221.411
-
-Registre du commerce
-
-IX.115 Procurations non commerciales et représentants
+IX.116 Procurations non commerciales et représentants
 d’indivision
 Art. 112
 Procuration non
@@ -3805,6 +3815,21 @@ l’inscription de la procuration à l’office du registre du commerce.
 
 procuration (art. 40). Elle est signée par le mandant. Le fondé de procuration ajoute au nom du mandant sa signature autographe avec une
 adjonction indiquant la procuration.
+
+115
+
+Anciennement avant l’art. 110. Abrogé par le ch. I de l’ACF du 6 mai 1970
+(RO 1970 733). Nouvelle teneur selon le ch. I de l’O du 21 avril 2004, en vigueur
+depuis le 1er juillet 2004 (RO 2004 2669).
+116 Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
+(RO 2004 2669).
+
+52
+
+221.411
+
+Registre du commerce
+
 Art. 112a
 b. Radiation
 d’office
@@ -3834,7 +3859,7 @@ a. Inscription
 
 1 Lorsque le chef d’une indivision doit être inscrit sur le registre du
 
-commerce (art. 341, al. 3, CC116), il est tenu de requérir l’inscription.
+commerce (art. 341, al. 3, CC117), il est tenu de requérir l’inscription.
 2 L’inscription comprend la désignation de l’indivision, la date de sa
 
 constitution, son siège ainsi que le nom, la profession, le lieu d’origine
@@ -3853,18 +3878,6 @@ b. Publication
 inscriptions relatives aux représentants d’indivisions sont
 publiées dans les organes de publicité que désignent les cantons.
 
-115
-
-Introduit par le ch. I de l’O du 21 avril 2004, en vigueur depuis le 1er juillet 2004
-(RO 2004 2669).
-116 RS 210
-
-53
-
-221.411
-
-Dispositions complémentaires et d’exécution du CO
-
 2 Si
 
 la Feuille officielle suisse du commerce est désignée comme
@@ -3877,29 +3890,39 @@ d’office
 L’inscription est radiée d’office en cas d’extinction du pouvoir de
 représentation du chef ou en cas de cessation de l’indivision.
 
-X.117 Office fédéral du registre du commerce
+X.118 Office fédéral du registre du commerce
 Art. 113
 Publication des
 inscriptions
 
+117
+118
+
 1 Toutes les inscriptions sur le registre du commerce sont publiées
 
 sans délai, dans la teneur prévue par la loi ou l’ordonnance, à la
+
+RS 210
+Anciennement ch. IX.
+
+53
+
+221.411
+
+Dispositions complémentaires et d’exécution du CO
+
 Feuille officielle suisse du commerce par les soins de l’Office fédéral
-du registre du commerce (art. 931, al. 1, CO).
+(art. 931, al. 1, CO).
 2 Font exception les inscriptions qui, d’après une disposition expresse,
 
 ne doivent pas être publiées, ainsi que les inscriptions relatives aux
 représentants d’indivisions qui sont publiées dans les organes de
 publicité désignés par les cantons.
 Art. 114
-Communication 1 Le préposé transmet à l’Office fédéral du registre du commerce, au
+Communication 1 Le préposé transmet à l’Office fédéral, au plus tard le jour qui suit
 des inscriptions
-à l’Office fédéral plus tard le jour qui suit l’inscription, une copie de celle-ci munie de
-
-sa signature; l’Office fédéral du registre du commerce peut autoriser la
-transmission électronique de ces données.118
-
+à l’Office fédéral l’inscription, une copie de celle-ci munie de sa signature; l’Office
+fédéral peut autoriser la transmission électronique de ces données.119
 2 S’il s’agit de modifications ou de radiations, il indique dans tous les
 
 cas brièvement l’objet de l’entreprise ou le but des personnes morales,
@@ -3918,20 +3941,8 @@ remplies toutes les conditions prescrites.
 qui doit être communiquée à l’Office fédéral n’est
 valable qu’à la condition d’être approuvée par cet office. Aucun
 extrait du registre du commerce ne peut être délivré avant cette approbation.
+Art. 116120
 
-117
-118
-
-54
-
-Anciennement ch. IX.
-Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
-
-Registre du commerce
-
-221.411
-
-Art. 116119
 Forme de la
 publication
 
@@ -3949,6 +3960,20 @@ sans délai le préposé intéressé et lui indique les motifs de son refus.
 2 Le préposé radie les inscriptions qui ne peuvent être approuvées
 
 parce qu’elles ne répondent pas aux conditions essentielles. La radiation est mentionnée dans le journal. Dès que les conditions sont remplies, l’inscription est effectuée sous la nouvelle date.
+
+119
+120
+
+54
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 1992 (RO 1992 1213).
+Dans le texte italien, cet article est divisé en deux alinéas; chacune des deux phrases forme
+un alinéa.
+
+221.411
+
+Registre du commerce
+
 3 Lorsque pour un motif quelconque une inscription n’a pas pu être
 
 publiée dans le délai de deux mois, elle ne peut conserver sa date primitive. Elle doit être radiée et opérée à nouveau sous la date du jour
@@ -3965,31 +3990,77 @@ dans la Feuille officielle suisse du commerce; toutefois, aucun émolument ne pe
 
 Registre central
 
-1 L’Office fédéral du registre du commerce tient un registre central de
+1 L’Office fédéral tient un registre central de l’ensemble des entités
 
-Art. 119
-toutes les raisons de personnes morales inscrites sur le registre suisse
-du commerce.
-2 Pour les fondations, il tient un registre spécial classé par cantons.
-3 Au besoin, le registre central peut être développé sur les instructions
+Art. 119121
+juridiques (entreprises individuelles, sociétés en nom collectif, sociétés en commandite, sociétés anonymes, sociétés en commandite par
+actions, sociétés à responsabilité limitée, sociétés coopératives, associations, fondations, succursales et instituts de droit public) inscrites
+au registre du commerce.
+2 Il peut saisir à des fins d’identification, sous une rubrique séparée et
 
-du Département fédéral de justice et police.
-4 Sur demande, les autorités et les particuliers peuvent obtenir sur les
+sans effets juridiques, les entités suivantes:
+a.
 
-inscriptions figurant dans le registre central des renseignements écrits,
-mais non oraux ou téléphoniques. Les renseignements fournis aux
-particuliers sont payants.
+les entités qui ne sont pas inscrites au registre du commerce,
+pour autant qu’elles le requièrent et qu’elles consentent à la
+publication des données les concernant;
 
-119
+b.
 
-Dans le texte italien, cet article est divisé en deux alinéas; chacune des deux phrases forme
-un alinéa.
+les entités de droit public, pour autant que les données d’identification les concernant soient publiques.
+
+3 Le registre central contient les données nécessaires à l’identification,
+
+à la distinction et à la localisation des entités saisies.
+4 Les données du registre central qui sont destinées à être publiées
+
+peuvent être consultées gratuitement et séparément par voie électronique. Les données du registre central qui sont consultées par voie
+électronique ne déploient aucun effet juridique et n’engagent pas la
+responsabilité de la Confédération.
+5 Sur demande, l’Office fédéral fournit des renseignements écrits sur
+
+les données du registre central qui sont destinées à être publiées. Les
+renseignements fournis par écrit aux particuliers sont payants. Aucun
+renseignement n’est fourni par téléphone.
+6 L’Office fédéral peut octroyer aux autorités fédérales, cantonales et
+
+communales ainsi qu’aux institutions chargées de la mise en œuvre du
+droit des assurances sociales un accès électronique gratuit aux données
+figurant dans le registre central.
+121
+
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 17 nov. 2004 sur les publications
+officielles, en vigueur depuis le 1er janv. 2005 (RS 170.512.1).
 
 55
 
 221.411
 
 Dispositions complémentaires et d’exécution du CO
+
+7 Il peut, contre émolument, octroyer aux particuliers un accès électro-
+
+nique à l’ensemble des données figurant dans le registre central qui
+sont destinées à être publiées, pour autant que les données soient
+utilisées conformément au but du registre central défini à l’al. 3.
+8 Le Département fédéral de justice et police détermine:
+
+a.
+
+les données qui doivent figurer dans le registre central;
+
+b.
+
+les données qui sont destinées à être publiées;
+
+c.
+
+les données auxquelles les autorités et les particuliers ont
+accès;
+
+d.
+
+les conditions et les modalités d’accès à l’ensemble des données.
 
 Art. 120
 Feuille officielle
@@ -4001,27 +4072,27 @@ commerce
 aux offices cantonaux du registre du commerce.
 2 Les préposés en conservent soigneusement la collection et la font
 
-relier.120
+relier.122
 
-XI.121 Dispositions finales
-Art. 121 à 125122
+XI.123 Dispositions finales
+Art. 121 à 125124
 Art. 126
 Entrée en
 vigueur
 
-120
-121
 122
 123
 124
 125
+126
+127
 
 56
 
 1 La présente ordonnance entre en vigueur le 1er juillet 1937.
-2 Sont abrogés dès cette date le règlement du 6 mai 1890123 et les
-ordonnances complémentaires I du 27 décembre 1910124 et II du
-16 décembre 1918125.
+2 Sont abrogés dès cette date le règlement du 6 mai 1890125 et les
+ordonnances complémentaires I du 27 décembre 1910126 et II du
+16 décembre 1918127.
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 1989, en vigueur depuis le 1er janv. 1990
 RO 1989 2380).
