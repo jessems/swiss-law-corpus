@@ -1,0 +1,406 @@
+---
+jurisdiction: "BL"
+number: "334.11"
+title: "Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer"
+lang: "de"
+version: "1994-04-12"
+source: "https://www.lexfind.ch/tolv/9849/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2740"
+format: "pdf"
+---
+
+334.11
+
+1
+
+Verordnung
+zum Gesetz über die Erbschafts- und
+die Schenkungssteuer1
+Vom 16. Juni 1981
+GS 27.729
+
+334.11
+
+2
+Versicherungssumme, ist der Zustandswert zu schätzen.
+
+§4
+Landwert
+1
+Als Landwert eines überbauten Grundstückes gilt der nach § 6 ermittelte und
+um 30% reduzierte Verkehrswert.
+2
+Lässt sich vom Umschwung weiteres überbaubares Areal abtrennen, ist dieses
+zum vollen Verkehrswert zu bewerten.
+§5
+Altersentwertung
+Die Altersentwertung wird je nach Alter des Gebäudes in Prozenten des Neuwertes errechnet und richtet sich nach der als Anhang aufgeführten Tabelle.
+2
+Bei schlecht oder besonders gut unterhaltenen Gebäuden können die Prozentsätze unter- oder überschritten werden. Die Abweichung ist zu begründen.
+3
+Für Gebäude, die durchgreifend erneuert und den modernen Erfordernissen
+angepasst worden sind, gilt nicht das Erstellungsjahr, sondern das mittlere Alter
+des Gebäudes als Basis für die Berechnung der Altersentwertung.
+1
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 17 des Gesetzes vom 7. Januar 1980 2 über die Erbschafts- und die Schenkungssteuer
+(ESchStG), beschliesst:
+A.
+
+Überbaute Grundstücke
+
+§1
+Grundsatz
+Als Verkehrswert eines überbauten Grundstückes gilt die Summe aus Zustandswert des Gebäudes, Baunebenkosten und Landwert.
+§2
+Zustandswert
+1
+Der Zustandswert des Gebäudes wird mit dem vom Regierungsrat festgelegten
+Indexstand auf der Grundlage des Gebäudeversicherungswertes 1939 berechnet.3
+2
+Entspricht die Versicherungssumme dem Neuwert des Gebäudes, so ist das
+Alter des Gebäudes gemäss § 5 als wertvermindernd zu berücksichtigen. Ist die
+Versicherungssumme mit dem Zeitwert identisch, so gilt dieser als Zustandswert.
+§3
+Baunebenkosten
+1
+Die Nebenkosten sind als wertvermehrend zu berücksichtigen.
+2
+Die Nebenkosten umfassen die Aufwendungen für die Umgebungsarbeiten inkl.
+Einfriedigungen und Zufahrten, für Werkleitungen und Kanalisationen sowie für
+Bauzinsen und Gebühren. Sie betragen je nach Ausstattung und Lage des
+Grundstückes zwischen 5 und 10% des Zustandswertes des Gebäudes.
+3
+Schwimmbäder sowie gedeckte, nicht mit dem Gebäude verbundene Sitzplätze
+und ähnliche bauliche Objekte sind nicht in die Nebenkosten einzubeziehen,
+sondern ihr Zustandswert ist separat zu bewerten. Fehlt für diese Bauten eine
+1
+2
+3
+
+Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
+GS 27.476, SGS 334
+Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
+
+53 - 1.9.1994
+
+B.
+
+Unüberbaute Grundstücke
+
+§6
+Grundsatz
+Der Verkehrswert von Grund und Boden richtet sich nach den durchschnittlichen
+Preisen, die in der betreffenden Gegend und in gleichartigen Zonen in den dem
+Bemessungszeitpunkt vorangegangenen 2 Jahren bezahlt worden sind.
+C.
+
+Besondere Fälle
+
+§7
+Handänderung von Grundstücken
+Ist ein Grundstück (Grund und Boden und Gebäude oder Grund und Boden allein) innert 2 Jahren vor dem Bewertungszeitpunkt entgeltlich erworben worden,
+gilt der Kaufpreis zuzüglich seither getätigter wertvermehrender Investitionen als
+Verkehrswert.
+2
+Dasselbe gilt für nach dem Erbfall oder der Schenkung, aber vor Veranlagung
+der Erbschafts- und Schenkungssteuer veräusserte Grundstücke.
+3
+Ausgenommen sind Verkäufe von Grundstücken, bei denen der Kaufpreis erheblich vom Marktwert abweicht. Für sie gelten die allgemeinen Bewertungsgrundsätze der §§ 1–6.
+
+1
+
+§8
+Neu erstellte Gebäude
+Ist ein Gebäude innert 2 Jahren vor dem Bewertungszeitpunkt erstellt worden, gilt
+anstelle der Bewertung gemäss § 2 der Erstellungspreis zuzüglich seither ge-
+
+334.11
+
+3
+
+tätigter wertvermehrender Investitionen als Zustandswert des Gebäudes.
+§9
+Vermietete Mehrfamilien- und Geschäftshäuser
+Als Verkehrswert für Grundstücke mit vermieteten Mehrfamilien- und Geschäftshäusern gilt das Mittel aus dem dreifachen kapitalisierten Bruttomietertrag und
+dem nach § 1 berechneten Verkehrswert.1
+2
+Der Kapitalisierungssatz liegt je nach Alter und Zustand
+a. bei Mehrfamilienhäusern zwischen 1½ und 2½%
+b. bei Geschäftshäusern zwischen 2 und 3½%
+
+1
+
+über dem Zinssatz für 1. Hypotheken der Basellandschaftlichen Kantonalbank.
+§ 10
+Landwirtschaftliche Grundstücke
+Der Ertragswert für landwirtschaftlich genutzte Grundstücke gemäss § 16 Absatz
+1 ESchStG wird nach dem Eidgenössischen Schätzungsreglement2 ermittelt.
+§ 11
+Wald
+Der Wald wird nach den Richtlinien gemäss § 10 zum Ertragswert bewertet.
+§ 12
+Ausserkantonale Grundstücke
+Für ausserhalb des Kantons gelegene Grundstücke sind die Verkehrs- und Ertragswerte bei den zuständigen Stellen des betreffenden Kantons oder bei den
+Erben zu erheben.
+D.
+
+Abzüge
+
+§ 13
+Grundstückgewinn- und Handänderungssteuer
+Der Abzug für die bei einer späteren Veräusserung in Rechnung zu stellende
+Grundstückgewinn- und Handänderungssteuer gemäss § 17 Satz 2 ESchStG
+beträgt bei unüberbauten Grundstücken bis 9% und bei überbauten Grundstücken (Boden und Gebäude) bis 5% der gemäss den §§ 1–12 ermittelten
+Werte.3
+2
+Bei veräusserten Grundstücken gemäss § 7 Absatz 2 sind die effektiv geschuldeten Grundstückgewinn- und Handänderungssteuern abzuziehen.
+
+1
+
+E.
+
+Schlussbestimmung
+
+§ 14
+
+Inkrafttreten
+
+1
+2
+3
+
+Fassung vom 12. April 1994 (GS 31.621), in Kraft seit 12. April 1994.
+SR 211.412.123
+Fassung vom 18. Dezember 1990 (GS 30.469), in Kraft seit 1. Januar 1991.
+
+53 - 1.9.1994
+
+4
+Diese Verordnung tritt am 1. Juli 1981 in Kraft.
+
+334.11
+
+334.11
+
+5
+
+Anhang:
+Altersentwertung von Gebäuden in Prozenten des Neuwertes
+G ebäude-
+
+A ltersent-
+
+G ebäude-
+
+A ltersent-
+
+G ebäude-
+
+A ltersent-
+
+alter
+
+w ertung
+
+alter
+
+w ertung
+
+alter
+
+w ertung
+
+Jahre
+
+in %
+
+Jahre
+
+in %
+
+Jahre
+
+in %
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+0,2
+0,4
+1,0
+1,5
+2,0
+2,4
+2,8
+3,2
+3,6
+4,0
+
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+
+14,8
+15,6
+16,4
+17,2
+18,0
+18,8
+19,6
+20,4
+21,2
+22,0
+
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+
+45,2
+46,4
+47,6
+48,8
+50,0
+51,2
+52,4
+53,6
+54,8
+56,0
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+4,4
+4,8
+5,2
+5,6
+6,0
+6,4
+6,8
+7,2
+7,6
+8,0
+
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+
+23,0
+24,0
+25,0
+26,0
+27,0
+28,0
+29,0
+30,0
+31,0
+32,0
+
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
+8,6
+9,2
+9,8
+10,4
+11,0
+11,6
+12,2
+12,8
+13,4
+14,0
+
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+57,4
+58,8
+60,2
+61,6
+63,0
+64,4
+65,8
+67,2
+68,6
+70,0
+und mehr
+33,2
+34,4
+35,6
+36,8
+38,0
+39,2
+40,4
+41,6
+42,8
+44,0
+
+53 - 1.9.1994
+
+6
+
+334.11
