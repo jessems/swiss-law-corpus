@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ sull’assicurazione dei veicoli
 741.31
 
 (OAV)1
-del 20 novembre 1959 (Stato 8 febbraio 2000)
+del 20 novembre 1959 (Stato 12 dicembre 2000)
 
 Il Consiglio federale svizzero,
-visti gli articoli 25, 64, 70 capoverso 3, 72 capoverso 1, 74 capoverso 5, 76
-capoverso 4, 76a capoverso 5, 79, 89 capoversi 1 e 2, 106 capoverso 1 e 108 della
-legge federale sulla circolazione stradale2 (LCStr) (detta di seguito «legge»),3
+visti gli articoli 25, 64, 70 capoverso 3, 72 capoverso 1, 74 capoverso 5, 76 capoverso 4, 76a capoverso 5, 79, 89 capoversi 1 e 2, 106 capoverso 1 e 108 della legge
+federale sulla circolazione stradale2 (LCStr) (detta di seguito «legge»),3
 ordina:
 
 Parte prima: Disposizioni generali
@@ -32,10 +31,12 @@ Veicoli a motore
 
 nono la responsabilità civile e l’assicurazione per i veicoli a motore si
 applicano a tutti i veicoli a motore, con riserva di quanto dispongono
-gli articoli 37 e 38. 4
-2 Restano riservate le prescrizioni speciali della legge federale del 29
+gli articoli 37 e 38.4
+2 Restano
 
-marzo 19505 sulle imprese filoviarie.
+riservate le prescrizioni speciali della legge federale del
+29 marzo 19505 sulle imprese filoviarie.
+
 Art. 2
 Rimorchi di
 veicoli a motore
@@ -55,7 +56,7 @@ numerali sono state sostituite le lettere minuscole.
 2
 RS 741.01
 3
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5465).
 4
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
@@ -71,7 +72,6 @@ Circolazione stradale
 spondono in solido verso la parte lesa per la prestazione dovuta; questa è suddivisa tra gli assicuratori in proporzione al numero dei veicoli
 trainanti assicurati presso ciascuno di essi.
 3 Se un danno è causato da un rimorchio che non è destinato ad essere
-
 trainato da veicoli a motore, l’articolo 69 della legge si applica soltanto se il rimorchio era attaccato a un veicolo a motore al momento
 dell’incidente o immediatamente prima.
 
@@ -83,12 +83,9 @@ Art. 37
 Assicurazione
 minima
 
-1 L’assicurazione
-
-deve coprire i diritti delle parti lese almeno fino
+1 L’assicurazione deve coprire i diritti delle parti lese almeno fino
 all’importo di 3 milioni di franchi per infortunio, complessivamente
 per i danni materiali e alle persone.
-
 2 Per gli autoveicoli e gli autotreni trasportanti persone, i minimi di
 
 assicurazione per infortunio si elevano a 4 milioni di franchi se il veicolo contiene posti per più di 40 persone.
@@ -99,9 +96,7 @@ Obbligatorietà
 
 presi i semirimorchi, ad eccezione dei veicoli della Confederazione e
 dei Cantoni, sono ammessi a circolare soltanto se un attestato d’assicurazione è stato consegnato all’autorità.
-2 Un nuovo attestato d’assicurazione deve essere presentato all’auto-
-
-rità se un veicolo è lasciato in circolazione o deve essere rimesso in
+2 Un nuovo attestato d’assicurazione deve essere presentato all’autorità se un veicolo è lasciato in circolazione o deve essere rimesso in
 circolazione:
 
 6
@@ -141,36 +136,33 @@ dopo sostituzione della targa con un’altra avente un numero
 differente.9
 
 3 Nei casi previsti nel capoverso 2 lettere a e b, l’assicuratore non può
-
 opporre alla parte lesa la mancanza del nuovo attestato d’assicurazione sino a che il veicolo è munito della vecchia licenza di circolazione.
 4 Le autorità di ammissione notificano al Controllo federale dei veicoli
-
 e all’assicuratore, che ha allestito l’attestato d’assicurazione, per
 scritto o per via elettronica secondo le disposizioni dell’allegato 1:
+
 a.
 
 l’ammissione del veicolo (notificazione del controllo);
 
 b.
 
-il ritiro dalla circolazione del veicolo. 10
+il ritiro dalla circolazione del veicolo.10
 
 Art. 4
 Contenuto e
 forma
 
 1 L’attestato d’assicurazione contiene le indicazioni necessarie relative
-
 al veicolo, al detentore e all’assicuratore come pure alle condizioni del
 contratto d’assicurazione essenziali per l’applicazione della presente
 ordinanza e indica il giorno a contare dal quale ha inizio la copertura
 assicurativa.
 2 Le condizioni dell’attestato d’assicurazione, comprese le restrizioni
-
 o le limitazioni di durata che non sono previste dalla presente ordinanza sono considerate come non esistenti.
 3 La forma dell’attestato d’assicurazione è quella indicata nell’allegato
-
 1.
+
 Art. 5
 Rilascio
 
@@ -184,10 +176,9 @@ motore in virtù della legislazione federale concernente la vigilanza delle impr
 b.11 dalla Posta Svizzera per i veicoli della Confederazione muniti
 di licenze di circolazione e di targhe di controllo cantonali e
 non assicurati presso un’impresa d’assicurazioni.
-2 L'Ufficio federale delle assicurazioni private rende noto alle autorità
-
-cantonali l'elenco delle imprese designate nel capoverso 1 lettera a e le
-informa delle modificazioni intervenute.12
+2 L’Ufficio federale delle assicurazioni private rende noto alle autorità
+cantonali l’elenco delle imprese designate nel capoverso 1 lettera a e
+le informa delle modificazioni intervenute.12
 3 Gli
 
 attestati d’assicurazione consegnati agli assicurati al principio
@@ -201,7 +192,7 @@ d’un mese sono redatti in modo che l’autorità cantonale possa mettere
 Nuovo testo giusta il n. I del DCF del 5 set. 1967, in vigore dal 1° gen. 1968 (RU 1967 1329).
 Introdotto dal n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Nuovo testo giusta il n. II 46 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 
 3
 
@@ -210,11 +201,9 @@ Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 
 Circolazione stradale
 
 il veicolo in circolazione gli ultimi due giorni feriali del mese precedente.
-4 Gli
-
-attestati internazionali d’assicurazione (carta verde) sono rilasciati dall’Ufficio nazionale di assicurazione o, con il consenso del
+4 Gli attestati internazionali d’assicurazione (carta verde) sono rilasciati dall’Ufficio nazionale di assicurazione o, con il consenso del
 medesimo, dagli assicuratori autorizzati ad operare in Svizzera nel
-campo dell'assicurazione di responsabilità civile per i veicoli a motore.13
+campo dell’assicurazione di responsabilità civile per i veicoli a motore.13
 
 Art. 6
 Controllo; conservazione
@@ -224,14 +213,10 @@ indicazioni in esso contenute sono incomplete o inesatte. Nei casi
 dubbi, essa ordina le indagini necessarie o informa l’assicuratore.
 Questo principio si applica per analogia se vi è motivo di ritenere che
 i fatti indicati nell’attestato hanno subito una modificazione.
-2 Gli
-
-attestati d'assicurazione originali oppure riproducibili con un
-altro sistema devono essere conservati dall'autorità finché sono validi
-e ancora per tre anni dopo la scadenza della loro validità. Gli attestati
-di assicurazione originali devono essere disponibili durante i primi tre
+2 Gli attestati d’assicurazione originali oppure riproducibili con un altro sistema devono essere conservati dall’autorità finché sono validi e
+ancora per tre anni dopo la scadenza della loro validità. Gli attestati di
+assicurazione originali devono essere disponibili durante i primi tre
 mesi dalla messa in circolazione.14
-
 3 ...15
 
 II. Sospensione e cessazione dell’assicurazione
@@ -239,12 +224,9 @@ Art. 7
 Notificazione
 dell’assicuratore
 
-1 L’assicuratore deve notificare la sospensione o
-
-la cessazione dell’assicurazione al più presto il giorno in cui scade la garanzia prevista
+1 L’assicuratore deve notificare la sospensione o la cessazione dell’assicurazione al più presto il giorno in cui scade la garanzia prevista
 dal contratto d’assicurazione. Se l’assicuratore stesso dispone di sospendere o di far cessare il contratto, egli deve avvisare lo stipulante
 sulle conseguenze della notificazione che s’appresta a fare all’autorità.
-
 2 Ricevuta la notificazione, l’autorità revoca immediatamente la licen-
 
 za di circolazione conformemente all’articolo 16 capoverso 1 della
@@ -252,10 +234,10 @@ legge e incarica la polizia di ritirare la licenza di circolazione e le targhe d
 3 La revoca della licenza di circolazione non viene disposta se il de-
 
 tentore consegna all’autorità un nuovo attestato d’assicurazione.
-4 Se non viene consegnato un nuovo attestato d'assicurazione e se le
+4 Se non viene consegnato un nuovo attestato d’assicurazione e se le
 
-targhe sono state restituite all'autorità entro 30 giorni dalla scadenza
-della garanzia prevista nel contratto d'assicurazione, ai fini del ritiro le
+targhe sono state restituite all’autorità entro 30 giorni dalla scadenza
+della garanzia prevista nel contratto d’assicurazione, ai fini del ritiro le
 
 13
 14
@@ -263,8 +245,8 @@ della garanzia prevista nel contratto d'assicurazione, ai fini del ritiro le
 
 4
 
-Introdotto dal n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 Abrogato dal n. I dell’O del 1 o lug. 1992 (RU 1992 1338).
 
 Assicurazione dei veicoli
@@ -276,31 +258,31 @@ Art. 7a17
 Fallimento di un
 assicuratore
 
-1 Se contro un assicuratore è dichiarato il fallimento, l'Ufficio federale
-
-delle assicurazioni private ne informa senza indugio le autorità cantonali d'ammissione.
-2 L'autorità cantonale chiede senza indugio ai detentori del veicolo di
-
-produrre un nuovo attestato d'assicurazione o di depositare le targhe
+1 Se contro un assicuratore è dichiarato il fallimento, l’Ufficio federale
+delle assicurazioni private ne informa senza indugio le autorità cantonali d’ammissione.
+2 L’autorità cantonale chiede senza indugio ai detentori del veicolo di
+produrre un nuovo attestato d’assicurazione o di depositare le targhe
 entro quattro settimane.
-3 Se nel termine di cui sopra un nuovo attestato d'assicurazione non è
-
-presentato o le targhe non sono pervenute all'autorità, quest'ultima
+3 Se nel termine di cui sopra un nuovo attestato d’assicurazione non è
+presentato o le targhe non sono pervenute all’autorità, quest’ultima
 ordina immediatamente la revoca della licenza di circolazione giusta
-l'articolo 16 capoverso 1 della legge, incarica la polizia di ritirare la
+l’articolo 16 capoverso 1 della legge, incarica la polizia di ritirare la
 licenza di circolazione e le targhe e, ai fini del ritiro, segnala le targhe
 nel sistema informatizzato per le indagini di polizia (RIPOL).
+
 Art. 8
-1 Il detentore che vuole sospendere temporaneamente gli effetti delDeposito della
-licenza di circol’assicurazione deve depositare le targhe presso la competente autorità
-lazione e delle
-targhe di control- (art. 68 cpv. 3 L). Se non rimette più in circolazione il veicolo, deve
-lo
+Deposito della
+licenza di circolazione e delle
+targhe di
+controllo
 
-depositare anche la licenza di circolazione affinché l'autorità possa
+1 Il detentore che vuole sospendere temporaneamente gli effetti del-
+
+l’assicurazione deve depositare le targhe presso la competente autorità
+(art. 68 cpv. 3 L). Se non rimette più in circolazione il veicolo, deve
+depositare anche la licenza di circolazione affinché l’autorità possa
 annullarla; in caso contrario, le targhe sono trattenute per una durata
-stabilita dall'Ufficio federale delle strade18.19 20
-
+stabilita dall’Ufficio federale delle strade18.19 20
 2 La licenza di circolazione e le targhe di controllo possono essere
 
 consegnate o rimesse all’autorità per mezzo della posta in qualsiasi
@@ -314,11 +296,11 @@ tengono un elenco delle licenze e delle targhe depositate, dal quale risulti da 
 19
 20
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
-Introdotto dal n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 Nuova espressione giusta l’art. 1 n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo del per. 2 giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996
+Nuovo testo del per. 2 giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5465).
 Nuovo testo giusta il n. I del DCF del 5 set. 1967, in vigore dal 1° gen. 1968 (RU 1967 1329).
 
@@ -338,11 +320,9 @@ dell’autorità
 rite su un veicolo di riserva solo dopo che l’autorità competente ha
 dato, in ogni singolo caso, un permesso scritto.
 2 Il permesso è concesso se un veicolo che circola con targhe svizzere
-
 non può essere adoperato a causa di danneggiamento, riparazione, revisione, trasformazione, ecc. e se il veicolo di riserva è in perfetto stato.21
-3 Per l'esame successivo dei veicoli di riserva si applica per analogia
-
-l'articolo 33 dell'ordinanza del 19 giugno 199522 concernente le esigenze tecniche per i veicoli stradali.23
+3 Per l’esame successivo dei veicoli di riserva si applica per analogia
+l’articolo 33 dell’ordinanza del 19 giugno 199522 concernente le esigenze tecniche per i veicoli stradali.23
 4 Come veicoli di riserva possono essere ammessi:
 
 21
@@ -353,7 +333,7 @@ l'articolo 33 dell'ordinanza del 19 giugno 199522 concernente le esigenze tecnic
 
 a.
 
-per un motoveicolo, un altro motoveicolo e per una motoleggera, soltanto un'altra motoleggera;
+per un motoveicolo, un altro motoveicolo e per una motoleggera, soltanto un’altra motoleggera;
 
 b.
 
@@ -375,7 +355,7 @@ per un autoveicolo leggero, soltanto un altro autoveicolo leggero;
 
 f.
 
-per un'automobile pesante, soltanto un'altra automobile pesante;
+per un’automobile pesante, soltanto un’altra automobile pesante;
 
 g.
 
@@ -383,8 +363,8 @@ per un autocarro, soltanto un altro autocarro;
 
 h.
 
-per un autobus, soltanto un altro autobus il cui numero di posti non richieda, conformemente all'articolo 3 capoverso 2, un
-minimo d'assicurazione più alto;
+per un autobus, soltanto un altro autobus il cui numero di posti non richieda, conformemente all’articolo 3 capoverso 2, un
+minimo d’assicurazione più alto;
 
 i.
 
@@ -397,11 +377,11 @@ motore agricolo;
 
 l.
 
-per una macchina semovente pesante o leggera, soltanto un'altra macchina semovente, per un carro di lavoro soltanto un altro carro di lavoro;
+per una macchina semovente pesante o leggera, soltanto un’altra macchina semovente, per un carro di lavoro soltanto un altro carro di lavoro;
 
 Nuovo testo giusta il n. I del DCF del 5 set. 1967, in vigore dal 1° gen. 1968 (RU 1967 1329).
 RS 741.41
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 
 Assicurazione dei veicoli
 
@@ -409,7 +389,7 @@ Assicurazione dei veicoli
 
 m. per un rimorchio, soltanto un altro rimorchio uguale o simile;
 per i rimorchi destinati al trasporto di persone, si applica per
-analogia quanto disposto alla lettera h. 24
+analogia quanto disposto alla lettera h.24
 5 L’autorità può, in casi motivati, ammettere deroghe al capoverso 4,
 
 purché per il veicolo di riserva sia presentato un attestato d’assicurazione; l’attestato d’assicurazione non è però necessario per i rimorchi
@@ -425,11 +405,8 @@ all’autorità.
 
 sere rilasciato o prorogato per un periodo più lungo se è presentato un
 attestato d’assicurazione per il veicolo di riserva.
-3 Il permesso scaduto deve essere restituito
-
-immediatamente all’autorità. Se il detentore non rispetta questo obbligo, l’autorità prende le
+3 Il permesso scaduto deve essere restituito immediatamente all’autorità. Se il detentore non rispetta questo obbligo, l’autorità prende le
 misure necessarie.
-
 4 L’autorità può rilasciare un permesso generale per l’uso dei veicoli
 
 di riserva alle aziende che dispongono di un certo numero di veicoli
@@ -441,18 +418,20 @@ I. Rischi maggiori
 Art. 11
 Categorie
 
+1 Un permesso speciale dell’autorità, che deve essere iscritto nella li-
+
+cenza di circolazione, è necessario al detentore che vuole usare un
+veicolo a motore o un rimorchio per trasportare merci pericolose che
+richiedono una garanzia maggiore da parte dell’assicuratore secondo
+l’articolo 12. Il permesso è rilasciato solo se il rischio maggiore è annotato nell’attestato d’assicurazione.27
+
 24
 25
 26
 27
 
-1 Un permesso speciale dell’autorità, che deve essere iscritto nella licenza di circolazione, è necessario al detentore che vuole usare un
-veicolo a motore o un rimorchio per trasportare merci pericolose che
-richiedono una garanzia maggiore da parte dell’assicuratore secondo
-l’articolo 12. Il permesso è rilasciato solo se il rischio maggiore è annotato nell’attestato d’assicurazione. 27
-
-Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuova espressione giusta l’art. 1 n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Introdotto dall’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di
@@ -468,16 +447,13 @@ Circolazione stradale
 
 2 Gli autoveicoli che hanno più di 9 posti compreso quello del con-
 
-ducente sono ammessi alla circolazione soltanto se nell’attestato d’assicurazione sono iscritti almeno tanti posti quanti ne ha il veicolo. 28
-3 L’assicuratore non può opporre alla parte lesa la mancanza della co-
+ducente sono ammessi alla circolazione soltanto se nell’attestato d’assicurazione sono iscritti almeno tanti posti quanti ne ha il veicolo.28
+3 L’assicuratore non può opporre alla parte lesa la mancanza della copertura contrattuale per i rischi maggiori menzionati nel presente articolo.
 
-pertura contrattuale per i rischi maggiori menzionati nel presente articolo.
 Art. 12
 Merci pericolose
 
-1 Il minimo d'assicurazione per i veicoli a motore e gli autotreni tra-
-
-sportanti merci pericolose è di 6 milioni di franchi per infortunio,
+1 Il minimo d’assicurazione per i veicoli a motore e gli autotreni trasportanti merci pericolose è di 6 milioni di franchi per infortunio,
 complessivamente per i danni materiali e alle persone.29 I danni alle
 persone devono essere risarciti per primi.30
 2 La copertura assicurativa disposta nel capoverso 1, si applica, salvo
@@ -518,8 +494,8 @@ una licenza di circolazione speciale.
 8
 
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla
 circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
@@ -563,7 +539,7 @@ Casi d’applicazione
 
 1 Sono immatricolati provvisoriamente i veicoli a motore la cui stanza
 
-in Svizzera è o sarà ancora soltanto di durata limitata. 33
+in Svizzera è o sarà ancora soltanto di durata limitata.33
 2 I veicoli a motore non sdoganati i cui detentori non beneficiano dei
 
 privilegi e delle immunità diplomatici possono essere immatricolati
@@ -602,15 +578,14 @@ dall’autorità competente se esistono motivi sufficienti. Quando la validità 
 all’estero, le autorità doganali, in caso di ritorno nel Paese, possono
 autorizzare l’uso del veicolo durante 48 ore al massimo, a condizione
 che sia stipulata un’assicurazione di confine ai sensi dell’articolo 45
-della presente ordinanza. 34
+della presente ordinanza.34
 4 Durante tutto il periodo d’immatricolazione provvisoria si reputa che
-
-il veicolo abbia avuto stanza nel luogo che era determinante per il rilascio della licenza. Tuttavia, la competenza di prorogare l’immatricolazione provvisoria spetta all’eventuale nuovo Cantone di stanza. 35
+il veicolo abbia avuto stanza nel luogo che era determinante per il rilascio della licenza. Tuttavia, la competenza di prorogare l’immatricolazione provvisoria spetta all’eventuale nuovo Cantone di stanza.35
 5 L’autorità può far dipendere il rilascio della licenza dal pagamento
-
 delle tasse e delle imposte dovute per tutta la durata della licenza o
 dalla prestazione di garanzie equivalenti. Altre cauzioni non possono
 essere chieste.
+
 Art. 18
 1 Per i veicoli a motore immatricolati provvisoriamente sono rilasciate
 
@@ -620,9 +595,8 @@ raneamente
 alla licenza di circolazione. Esse non devono essere restidi controllo
 tuite all’autorità che le ha rilasciate quando la durata dell’immatricolazione provvisoria stabilita nella licenza di circolazione è scaduta; in
 caso d’impiego abusivo devono essere confiscate d’ufficio.
-2 Ogni targa è munita di marche di controllo conformemente all’alle-
+2 Ogni targa è munita di marche di controllo conformemente all’allegato 2 lettera B: sulle marche di controllo sono indicati l’anno e il mese in cui scade l’immatricolazione provvisoria.37
 
-gato 2 lettera B: sulle marche di controllo sono indicati l’anno e il mese in cui scade l’immatricolazione provvisoria.37
 Art. 19
 1 Ai fini dell’immatricolazione provvisoria, il detentore deve conse-
 
@@ -630,15 +604,15 @@ gnare all’autorità un attestato di assicurazione contrassegnato in modo
 particolare e di validità limitata.
 Assicurazione
 
-2 Durante la validità dell’immatricolazione provvisoria indicata nella
-
-licenza di circolazione, la sospensione o la cessazione dell’assicurazione diventano efficaci verso le parti lese soltanto se la licenza e le
 34
 35
 36
 37
 
 10
+
+2 Durante la validità dell’immatricolazione provvisoria indicata nella
+licenza di circolazione, la sospensione o la cessazione dell’assicurazione diventano efficaci verso le parti lese soltanto se la licenza e le
 
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 2987 628).
@@ -654,9 +628,7 @@ presto dal giorno consecutivo a quello della spedizione, della restituzione o de
 3 Per il resto, la garanzia assicurativa nei riguardi delle parti lese si
 
 estingue al più presto 15 giorni dopo che l’immatricolazione provvisoria indicata nella licenza di circolazione ha cessato di essere valida.
-4 Se l’assicuratore annuncia la sospensione o la cessazione dell’assicu-
-
-razione durante la validità dell’immatricolazione provvisoria indicata
+4 Se l’assicuratore annuncia la sospensione o la cessazione dell’assicurazione durante la validità dell’immatricolazione provvisoria indicata
 nella licenza di circolazione, l’autorità prende le misure adeguate per
 confiscare la licenza e le targhe.
 5 ...38
@@ -681,6 +653,11 @@ della licenza.
 4 Può essere permesso usare licenze temporanee la domenica e altri
 
 giorni festivi soltanto nei casi di comprovata necessità.
+4bis Con le licenze temporanee non possono essere effettuati trasporti
+
+di cose per mezzo di veicoli a motore pesanti o rimorchi il cui peso
+totale superi 3500 kg. Fanno eccezione i trasporti giusta l’articolo 24
+capoverso 4 lettere a e b e capoverso 5.39
 5 La licenza temporanea e le targhe di controllo corrispondenti devono
 
 essere restituite o mandate per posta all’autorità competente al più
@@ -688,6 +665,19 @@ tardi alla scadenza della loro validità.
 6 Ai detentori che non rispettano le condizioni imposte dalla licenza
 
 temporanea può essere negato, ulteriormente, il rilascio di tali licenze.
+
+38
+39
+
+Abrogato dal n. I dell’O del 1° lug. 1992 (RU 1992 1338).
+Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2799).
+
+11
+
+741.31
+
+Circolazione stradale
+
 Art. 21
 Assicurazione
 
@@ -696,17 +686,7 @@ Assicurazione
 tratto collettivo d’assicurazione per la responsabilità civile, da stipularsi dai Cantoni. È riservato quanto dispone il capoverso 5.
 2 Il detentore deve pagare la sua parte di premio prima di ritirare la li-
 
-cenza. Se egli non restituisce per tempo all’autorità la licenza e le tar38
-
-Abrogato dal n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-
-11
-
-741.31
-
-Circolazione stradale
-
-ghe dopo la loro scadenza, deve versare un premio supplementare per
+cenza. Se egli non restituisce per tempo all’autorità la licenza e le targhe dopo la loro scadenza, deve versare un premio supplementare per
 ogni giorno di ritardo.
 3 Se la licenza e le targhe di controllo scadute non sono rimesse per
 
@@ -719,17 +699,18 @@ comunque 60 giorni dopo la scadenza della licenza.
 controllo ufficiale un veicolo da immatricolare, essa è redatta conformemente all’attestato d’assicurazione del veicolo.
 
 V. Licenze di circolazione collettive
-Art. 2239
-Categoria e genere delle licenze40
+Art. 2240
+Categoria e genere delle
+licenze41
 
 1 Licenze di circolazione collettive unitamente a targhe professionali
 
-sono rilasciate per:41
+sono rilasciate per:42
 a.
 
 autoveicoli;
 
-b.42 motoveicoli;
+b.43 motoveicoli;
 c.
 
 motoleggere;
@@ -748,14 +729,10 @@ rimorchi.
 
 2 Oltre che alle categorie di veicoli sopra menzionate, possono essere
 
-applicate:43
-a.44 targhe professionali per autoveicoli a tutti i veicoli a motore
+applicate:44
+a.45 targhe professionali per autoveicoli a tutti i veicoli a motore
 con ruote gemellate disposte simmetricamente che non sono
 motoveicoli;
-b.45 targhe professionali per motoleggere a tutti i veicoli a motore
-che non sono autoveicoli;
-
-39
 40
 41
 42
@@ -769,31 +746,31 @@ Nuovo testo giusta il n. I del DCF del 5 set. 1967, in vigore dal 1° gen. 1968 
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 
 Assicurazione dei veicoli
 
 741.31
 
-c.46 targhe professionali per motoleggere ai quadricicli leggeri a
+b.46 targhe professionali per motoleggere a tutti i veicoli a motore
+che non sono autoveicoli;
+c.47 targhe professionali per motoleggere ai quadricicli leggeri a
 motore e ai ciclomotori;
 d.
 
-tutte le targhe professionali a veicoli speciali della corrispondente categoria di veicoli.47
+tutte le targhe professionali a veicoli speciali della corrispondente categoria di veicoli.48
 
 2bis Se un rimorchio è trainato da un autoveicolo, la targa posteriore
-del veicolo trattore può essere utilizzata come targa del rimorchio.48
+del veicolo trattore può essere utilizzata come targa del rimorchio.49
 3 L’impiego di queste targhe non esime né dall’obbligo di rispettare le
-
 limitazioni concernenti l’uso e la circolazione dei veicoli di lavoro e
 dei veicoli a motore agricoli, né da quello di chiedere i permessi per
-veicoli speciali.49
-Art. 2350
+veicoli speciali.50
+
+Art. 2351
 Rilascio
 
 Le licenze di circolazione collettive sono rilasciate alle aziende che
@@ -812,10 +789,10 @@ trattandosi di imprese dell’industria automobilistica, hanno
 stipulato l’assicurazione prescritta nell’articolo 71 capoverso 2
 della legge.
 
-Art. 23a51
-1 La licenza di circolazione collettiva deve essere ritirata quando non
-
+Art. 23a52
 Ritiro
+
+1 La licenza di circolazione collettiva deve essere ritirata quando non
 
 sono più adempiute le premesse per il rilascio.
 2 Non è più data la garanzia per un uso irreprensibile della licenza di
@@ -823,13 +800,8 @@ sono più adempiute le premesse per il rilascio.
 circolazione collettiva segnatamente se il titolare ha provocato o tollerato reiteratamente l’uso illecito, omettendo ad esempio di esercitare
 la necessaria vigilanza; nei casi di lieve gravità, il ritiro può essere
 minacciato.
-Art. 2452
-Uso delle targhe
 
-1 La licenza di circolazione collettiva autorizza ad applicare le targhe
-
-professionali che vi sono menzionate a veicoli del genere indicato
-nella licenza esaminati o no, in perfetto stato di funzionamento e con46
+46
 47
 48
 49
@@ -837,15 +809,16 @@ nella licenza esaminati o no, in perfetto stato di funzionamento e con46
 51
 52
 
-Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-Introdotto n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli
+Introdotto n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli
 stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Introdotto dal n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 
 13
 
@@ -853,11 +826,16 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 
 Circolazione stradale
 
-formi alle prescrizioni. Il veicolo non deve essere conforme in tutte le
+Art. 2453
+Uso delle targhe
+
+1 La licenza di circolazione collettiva autorizza ad applicare le targhe
+
+professionali che vi sono menzionate a veicoli del genere indicato
+nella licenza esaminati o no, in perfetto stato di funzionamento e conformi alle prescrizioni. Il veicolo non deve essere conforme in tutte le
 sue parti alle prescrizioni in caso di corse effettuate per constatare un
 danno o controllare una riparazione.
 2 Il titolare della licenza di circolazione collettiva è responsabile, come
-
 il detentore, per il perfetto stato di funzionamento e la conformità alle
 prescrizioni del veicolo (art. 93 n. 2 della legge).
 3 Le targhe professionali possono essere adoperate per:
@@ -909,19 +887,17 @@ collettiva.
 5 Nei casi di cui al capoverso 3 lettere a e f, nonché al capoverso 4
 
 lettere a e c, le targhe professionali possono essere applicate soltanto a
-veicoli sdoganati e assoggettati all'imposta secondo la legge del 21
-giugno 199653 sull'imposizione degli autoveicoli. Nel caso di cui al
+veicoli sdoganati e assoggettati all’imposta secondo la legge del 21
+giugno 199654 sull’imposizione degli autoveicoli. Nel caso di cui al
 capoverso 4 lettera a le targhe professionali possono essere applicate
-anche a veicoli non sdoganati o non assoggettati all'imposta, nella misura in cui i pezzi trasportati siano destinati a lavori sul veicolo. 54
-6 Se sono applicate targhe professionali a veicoli a motore o a rimor-
-
-chi adibiti al trasporto di carichi, il conducente deve prendere seco,
-oltre alla licenza di circolazione collettiva, un documento indicante il
-peso totale autorizzato (ad es. il certificato di tipo, la garanzia di fab53
+anche a veicoli non sdoganati o non assoggettati all’imposta, nella misura in cui i pezzi trasportati siano destinati a lavori sul veicolo.55
+53
 54
+55
 
 14
 
+Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 RS 641.51
 Nuovo testo giusta il n. 4 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
 autoveicoli, in vigore dal 1° gen. 1997 (RS 641.511).
@@ -930,9 +906,13 @@ Assicurazione dei veicoli
 
 741.31
 
-brica o la licenza di circolazione rilasciata in occasione di una precedente immatricolazione) e inoltre, se sono applicate targhe professionali ad autotreni, un certificato relativo al carico rimorchiato autorizzato.55 Per il trasporto di merci pericolose sono necessari un permesso
+6 Se sono applicate targhe professionali a veicoli a motore o a rimor-
+
+chi adibiti al trasporto di carichi, il conducente deve prendere seco,
+oltre alla licenza di circolazione collettiva, un documento indicante il
+peso totale autorizzato (ad es. il certificato di tipo, la garanzia di fabbrica o la licenza di circolazione rilasciata in occasione di una precedente immatricolazione) e inoltre, se sono applicate targhe professionali ad autotreni, un certificato relativo al carico rimorchiato autorizzato.56 Per il trasporto di merci pericolose sono necessari un permesso
 rilasciato dall’autorità e l’assicurazione complementare di cui all’articolo 12.
-Art. 2556
+Art. 2557
 Persone autorizzate
 
 1 Un veicolo a motore munito di targhe professionali o trainante un
@@ -948,36 +928,26 @@ b.
 
 congiunti dei titolari o dirigenti dell’azienda (direttori, gerenti,
 capi dell’esercizio o delle vendite), se vivono in comunione
-domestica con essi.57
+domestica con essi.58
 
-2 Se
-
-il trasferimento di un veicolo è effettuato nell’interesse dell’azienda, altre persone incaricate dal titolare o dal dirigente dell’azienda possono far uso delle targhe professionali, ma devono guidare esse stesse il veicolo.58
-
+2 Se il trasferimento di un veicolo è effettuato nell’interesse dell’azienda, altre persone incaricate dal titolare o dal dirigente dell’azienda possono far uso delle targhe professionali, ma devono guidare esse stesse il veicolo.59
 3 Col permesso dell’autorità cantonale, i rimorchi, i veicoli a motore
-
 agricoli e gli autoveicoli di lavoro, muniti di una targa professionale,
 possono essere consegnati a chi intende comperarli affinché li provi.
 La durata massima del permesso è di trenta giorni per ogni singolo caso e non può essere prorogata.
 4 Eventuali acquirenti possono provare per una corsa di prova gratuita
 
 un motoveicolo o una motoleggera munita di targa professionale al
-massimo per un giorno. Il titolare tiene un registro in merito e lo conserva per un biennio. A richiesta degli organi di controllo deve consentire loro di consultare detto registro. 59
-Art. 26
-Assicurazione
+massimo per un giorno. Il titolare tiene un registro in merito e lo conserva per un biennio. A richiesta degli organi di controllo deve consentire loro di consultare detto registro.60
 
-1 Chi chiede una licenza di circolazione collettiva per veicoli a motore
-
-deve consegnare all’autorità un attestato d’assicurazione contrassegnato in modo speciale.
-
-55
 56
 57
 58
 59
+60
 
-Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
@@ -989,13 +959,15 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 
 Circolazione stradale
 
-2 L’assicurazione deve coprire, conformemente alla legge, i danni ca-
+Art. 26
+Assicurazione
 
-gionati dal veicolo munito della targa professionale rilasciata in base
-all’attestato d’assicurazione.60
-3 L’uso illecito delle targhe, in particolare da parte di chi non è auto-
+1 Chi chiede una licenza di circolazione collettiva per veicoli a motore
 
-rizzato, non può essere opposto al danneggiato. Sono riservate le disposizioni relative al risarcimento dei danni nei casi d’uso di veicoli
+deve consegnare all’autorità un attestato d’assicurazione contrassegnato in modo speciale.
+2 L’assicurazione deve coprire, conformemente alla legge, i danni cagionati dal veicolo munito della targa professionale rilasciata in base
+all’attestato d’assicurazione.61
+3 L’uso illecito delle targhe, in particolare da parte di chi non è autorizzato, non può essere opposto al danneggiato. Sono riservate le disposizioni relative al risarcimento dei danni nei casi d’uso di veicoli
 sottratti (art. 75 L).
 
 Capo terzo:
@@ -1007,12 +979,11 @@ Art. 27
 Obbligo
 dell’assicurazione
 
-1 L’assicurazione prevista dall’articolo 71 capoverso 2 della legge co-
-
-pre la responsabilità civile dei capi d’azienda dell’industria dei veicoli
+1 L’assicurazione prevista dall’articolo 71 capoverso 2 della legge copre la responsabilità civile dei capi d’azienda dell’industria dei veicoli
 a motore per i loro veicoli a motore sprovvisti di assicurazione del
 detentore e per i veicoli loro consegnati. Sono tenuti a stipulare una
-tale assicurazione:61
+tale assicurazione:62
+
 a.
 
 i capi delle aziende che fabbricano, montano, carrozzano, trasformano o riparano veicoli a motore o rimorchi per tali veicoli;
@@ -1039,10 +1010,6 @@ ma non muniti della licenza di circolazione.
 3 A domanda e con decisione dell’autorità cantonale competente, sono
 
 esonerati dall’obbligo dell’assicurazione i capi d’azienda in grado di
-provare che nella loro impresa si trovano soltanto veicoli a motore
-propri, immatricolati separatamente, o veicoli a motore completamente inutilizzabili.62
-
-60
 61
 62
 
@@ -1050,21 +1017,20 @@ propri, immatricolati separatamente, o veicoli a motore completamente inutilizza
 
 Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
-Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 
 Assicurazione dei veicoli
 
 741.31
 
+provare che nella loro impresa si trovano soltanto veicoli a motore
+propri, immatricolati separatamente, o veicoli a motore completamente inutilizzabili.63
 Art. 28
 Procedura
 
 1 Chi vuole aprire un’impresa sottoposta all’obbligo dell’assicurazione
-
 previsto dall’articolo 27 capoverso 1 deve informare l’autorità cantonale competente prima dell’apertura.
-2 L’autorità cantonale competente deve prendere una decisione quan-
+2 L’autorità cantonale competente deve prendere una decisione quando un capo d’azienda:
 
-do un capo d’azienda:
 a.
 
 omette d’informare l’autorità secondo il capoverso 1 o contesta l’obbligo di assicurarsi;
@@ -1082,7 +1048,7 @@ chiede di essere esonerato dall’obbligo di assicurarsi.
 possibilità di far conoscere il suo parere. La decisione deve essergli
 comunicata per iscritto, con indicazione dei motivi e della possibilità
 di ricorso prevista dall’articolo 89 capoverso 3 della legge.
-Art. 2963
+Art. 2964
 Attestato
 d’assicurazione
 
@@ -1092,9 +1058,7 @@ ve consegnare all’autorità competente un attestato d’assicurazione
 speciale. Ciò non lo dispensa dall’obbligo di consegnare gli attestati
 d’assicurazione prescritti giusta gli articoli 3, 11, 15, 19 e 26 della
 presente ordinanza.
-2 La sospensione o la cessazione dell’assicurazione secondo l’artico-
-
-lo 71 capoverso 2 della legge devono essere annunciate dall’assicurazione all’autorità cantonale e hanno effetto nei riguardi delle parti
+2 La sospensione o la cessazione dell’assicurazione secondo l’articolo 71 capoverso 2 della legge devono essere annunciate dall’assicurazione all’autorità cantonale e hanno effetto nei riguardi delle parti
 lese soltanto alla scadenza di sessanta giorni dopo che l’autorità avrà
 ricevuto questo avviso.
 3 Quando l’obbligo dell’assicurazione è stato stabilito con decisione
@@ -1103,11 +1067,13 @@ dell’autorità non impugnata mediante ricorso, al capo d’azienda che
 non presenta l’attestato d’assicurazione richiesto secondo l’articolo 71
 capoverso 2 della legge, l’autorità fissa un termine di trenta giorni,
 comminandogli la pena prevista nell’articolo 292 del Codice penale
-svizzero64. Lo stesso principio si applica quando l’assicuratore annuncia la sospensione o la cessazione dell’assicurazione secondo il capoverso 2.
+svizzero65. Lo stesso principio si applica quando l’assicuratore annuncia la sospensione o la cessazione dell’assicurazione secondo il capoverso 2.
 
 63
 64
+65
 
+Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 RS 311.0
 
@@ -1158,29 +1124,28 @@ d’assicurazione
 attestato d’assicurazione che può essere di durata limitata; in quest’ultimo caso l’assicuratore non può revocarlo.
 2 Chi organizza regolarmente manifestazioni su terreni appositamente
 attrezzati deve consegnare un attestato d’assicurazione di durata illimitata all’autorità cantonale competente. L’assicuratore deve notificare all’autorità la sospensione o la cessazione dell’assicurazione.
-L’articolo 29 capoverso 3 è applicabile per analogia. 65
+L’articolo 29 capoverso 3 è applicabile per analogia.66
+
+66
+
+18
+
+Nuovo testo del per. giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5465).
+
+Assicurazione dei veicoli
+
+741.31
 
 III. Casi speciali
 Art. 32
 Macchine per la
 costruzione di
 strade
-65
-
-18
 
 1 Le macchine operatrici semoventi per le quali non esistono né licen-
 
-za di circolazione né targhe di controllo possono essere usate per ef-
-
-Nuovo testo del per. giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
-1995 5465).
-
-Assicurazione dei veicoli
-
-741.31
-
-fettuare lavori sulle strade dove la circolazione non è completamente
+za di circolazione né targhe di controllo possono essere usate per effettuare lavori sulle strade dove la circolazione non è completamente
 sospesa soltanto se l’impresario prova che, quale detentore di tutte le
 macchine adoperate, è assicurato per la responsabilità civile conformemente alla legge.
 2 L’articolo 29 è applicabile per analogia.
@@ -1190,7 +1155,6 @@ Veicoli di fabbrica che circolano su strade
 pubbliche
 
 1 Se i veicoli d’una azienda devono circolare su brevi tratti di strada
-
 pubblica per passare da un punto all’altro della fabbrica o dell’officina, l’autorità cantonale competente può permettere al proprietario
 l’uso di veicoli a motore senza licenza di circolazione e senza targhe
 di controllo su tali tratti di strada, purché esso provi che, quale detentore di tutti questi veicoli, è assicurato per la responsabilità civile
@@ -1201,15 +1165,17 @@ Parte terza:
 Assicurazione di responsabilità civile dei velocipedi e dei
 veicoli ad essi equiparati
 Capo primo: Velocipedi
-Art. 3466
+Art. 3467
 Contrassegno per 1 Per la durata di validità, il contrassegno apposto sul velocipede comvelocipedi
 
 prova l’esistenza della prescritta assicurazione di responsabilità civile
 (art. 70 L).
-
 2 Quali contrassegni per i velocipedi sono rilasciati autocollanti (alle-
 
 gato 3, lett. A). Vi sono stampati, in cifre, i seguenti dati:
+
+67
+
 a.
 
 l’indicazione dell’assicurazione di responsabilità civile competente (numero d’assicurazione);
@@ -1226,18 +1192,8 @@ d.
 
 l’anno di validità.
 
-3 I contrassegni per i velocipedi sono validi dal 1° gennaio dell’anno
-
-stampato al 31 maggio dell’anno successivo. I contrassegni il cui millesimo o numero d’assicurazione è illeggibile non sono validi.
-4 Il contrassegno è trasferibile su un altro velocipede. 67
-
-66
-67
-
 Nuovo testo giusta il n. I dell’O del 24 mag. 1989, in vigore dal 1° gen. 1990 (RU 1989
 1189).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 
 19
 
@@ -1245,6 +1201,9 @@ i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 
 Circolazione stradale
 
+3 I contrassegni per i velocipedi sono validi dal 1° gennaio dell’anno
+stampato al 31 maggio dell’anno successivo. I contrassegni il cui millesimo o numero d’assicurazione è illeggibile non sono validi.
+4 Il contrassegno è trasferibile su un altro velocipede.68
 5 Anche i velocipedi dei Cantoni (art. 73 cpv. 2 L) sono muniti di
 
 contrassegni.
@@ -1258,23 +1217,20 @@ Assicurazione
 
 deve coprire i diritti delle parti lese almeno fino
 all’importo di franchi 500 000 per infortunio, complessivamente per i
-danni materiali e alle persone.68
+danni materiali e alle persone.69
 1a I Cantoni stipulano un’assicurazione collettiva di responsabilità civile per ciclisti. Le associazioni ciclistiche possono stipulare un’assicurazione di questo genere per i loro membri. Il ciclista è libero di
-concludere un’assicurazione individuale. 69
-2 L’assicurazione di responsabilità civile per i ciclisti deve essere sti-
-
-pulata presso compagnie d’assicurazione autorizzate ad esercitare in
+concludere un’assicurazione individuale.70
+2 L’assicurazione di responsabilità civile per i ciclisti deve essere stipulata presso compagnie d’assicurazione autorizzate ad esercitare in
 Svizzera l’assicurazione di responsabilità civile secondo la legislazione federale concernente la sorveglianza delle imprese private in
-materia d’assicurazione. L'Ufficio federale delle assicurazioni private
-comunica alle autorità cantonali l'elenco di queste compagnie e rende
-loro note le modificazioni intervenute. 70
-3 ...71
+materia d’assicurazione. L’Ufficio federale delle assicurazioni private
+comunica alle autorità cantonali l’elenco di queste compagnie e rende
+loro note le modificazioni intervenute.71
+3 ...72
 
-Art. 3672
+Art. 3673
 Acquisto e rilascio di contrassegni per velocipedi
 
 1 L’acquisto dei contrassegni incombe ai Cantoni. Le compagnie di
-
 assicurazione che concludono contratti individuali d’assicurazione o
 contratti d’assicurazione con associazioni ricevono, al prezzo di costo,
 i pertinenti contrassegni dai Cantoni.
@@ -1283,38 +1239,39 @@ i pertinenti contrassegni dai Cantoni.
 Cantoni vigilano affinché i contrassegni concernenti i contratti
 collettivi cantonali d’assicurazione di responsabilità civile possano
 essere ottenuti presso gli uffici di distribuzione da essi designati. Le
-compagnie d’assicurazione che concludono contratti individuali d’assicurazione o contratti d’assicurazione con associazioni vigilano affinché ai detentori di velocipedi siano consegnati i contrassegni adatti.
-
-3 Chi acquista un contrassegno per velocipedi riceve, insieme al con-
-
-trassegno, una cedola con nome e indirizzo della compagnia d’assicurazione competente. La cedola può recare altre indicazioni.
-
-68
+compagnie d’assicurazione che concludono contratti individuali d’as68
 69
 70
 71
 72
+73
 
 20
 
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975
 1857).
 Cpv. 1 originario.
-Nuovo testo del per. giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
-1995 5465).
-Abrogato dal n. I dell'O del 22 nov. 1995 (RU 1995 5465).
+Nuovo testo del per. giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5465).
+Abrogato dal n. I dell’O del 22 nov. 1995 (RU 1995 5465).
 Nuovo testo giusta il n. I dell’O del 24 mag. 1989, in vigore dal 1° gen. 1990 (RU 1989 1189).
 
 Assicurazione dei veicoli
 
 741.31
 
+sicurazione o contratti d’assicurazione con associazioni vigilano affinché ai detentori di velocipedi siano consegnati i contrassegni adatti.
+3 Chi acquista un contrassegno per velocipedi riceve, insieme al con-
+
+trassegno, una cedola con nome e indirizzo della compagnia d’assicurazione competente. La cedola può recare altre indicazioni.
 4 I Cantoni vigilano affinché presso la polizia sia accessibile a tutti un
 
 elenco dei codici che consentono di identificare le compagnie d’assicurazione di responsabilità civile.
 
 Capo secondo: Veicoli equiparati ai velocipedi
-Art. 3773
+Art. 3774
 Carri a mano
 e monoassi
 
@@ -1335,8 +1292,8 @@ trainare rimorchi.
 pedi (allegato 3, lett. A), i veicoli della Confederazione del contrassegno speciale (allegato 3, lett. B).
 3 Il contrassegno può essere trasferito liberamente tra detti veicoli e i
 
-velocipedi.74
-Art. 3875
+velocipedi.75
+Art. 3876
 Ciclomotori
 
 1 Fatte salve le disposizioni seguenti, i ciclomotori sono equiparati ai
@@ -1345,13 +1302,10 @@ velocipedi per quanto concerne la responsabilità civile e l’assicurazione.
 2I
 
 ciclomotori devono essere muniti di una targa (art. 175 cpv. 5
-OETV76).77 Questa è rilasciata quando il detentore presenta l’attestato
+OETV77).78 Questa è rilasciata quando il detentore presenta l’attestato
 di assicurazione (art. 94 dell’O del 27 ottobre 1976 sull’ammissione
-alla circolazione di persone e veicoli – OAC78). Inoltre deve consegnare all'autorità cantonale uno dei seguenti documenti, riempiti in
-buona e debita forma, la cui presentazione è stabilita dall'Ufficio federale delle strade:79
-a.
+alla circolazione di persone e veicoli – OAC79). Inoltre deve consegnare all’autorità cantonale uno dei seguenti documenti, riempiti in
 
-73
 74
 75
 76
@@ -1359,26 +1313,27 @@ a.
 78
 79
 
-la domanda d’adesione al contratto collettivo d’assicurazione
-di responsabilità civile concluso dal Cantone;
-
 Nuovo testo giusta il n. I dell’O del 24 mag. 1989, in vigore dal 1° gen. 1990 (RU 1989 1189).
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 Nuovo testo giusta il n. I dell’O del 24 mag. 1989, in vigore dal 1° gen. 1990 (RU 1989
 1189). Vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
 RS 741.41
-Nuovo testo giusta il n. II 6 dell'all. 1 all'O del 19 giu. 1995 conc. le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
+Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RS 741.41).
 RS 741.51
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5465).
 
 21
 
 741.31
 
 Circolazione stradale
+
+buona e debita forma, la cui presentazione è stabilita dall’Ufficio federale delle strade:80
+a.
+
+la domanda d’adesione al contratto collettivo d’assicurazione
+di responsabilità civile concluso dal Cantone;
 
 b.
 
@@ -1391,13 +1346,10 @@ l’attestato d’assicurazione allestito in funzione di un contratto
 d’assicurazione concluso da un’associazione.
 
 3 L’autorità iscrive nei documenti secondo l’articolo 2 il numero della
-
 targa consegnata al detentore e la data di consegna; essa conserva questi documenti ancora per cinque anni almeno dopo che la targa è scaduta.
-4 Alla persona che aderisce al contratto collettivo d’assicurazione con-
+4 Alla persona che aderisce al contratto collettivo d’assicurazione concluso dal Cantone è rilasciato, insieme con la targa, il testo delle disposizioni più importanti del contratto.
 
-cluso dal Cantone è rilasciato, insieme con la targa, il testo delle disposizioni più importanti del contratto.
-
-Parte quarta: 80
+Parte quarta:81
 Risarcimento dei danni cagionati da veicoli stranieri, non
 assicurati o sconosciuti
 Capo primo: Veicoli a motore stranieri e rimorchi
@@ -1408,36 +1360,38 @@ Art. 39
 territorio svizzero da veicoli a motore esteri.
 2 Esse si applicano per analogia se il detentore di un veicolo a motore
 
-estero o del rimorchio di tale veicolo deve rispondere, giusta l'articolo
-69 della legge e l'articolo 2 della presente ordinanza, dei danni cagionati sul territorio svizzero da un rimorchio o da un veicolo rimorchiato.
+estero o del rimorchio di tale veicolo deve rispondere, giusta l’articolo
+69 della legge e l’articolo 2 della presente ordinanza, dei danni cagionati sul territorio svizzero da un rimorchio o da un veicolo rimorchiato.
 3 Sono considerati esteri i veicoli che sono ammessi o erano ammessi
 
 alla circolazione in base a una licenza di circolazione straniera e a targhe straniere.
 
-II. Copertura dei danni
-Art. 40
-Pretese di
-risarcimento
-
 80
+81
 
 22
 
-1 Nei limiti delle pretese che spettano loro per legge nei confronti del
-
-detentore del veicolo a motore responsabile, le parti lese possono
-chiedere il risarcimento all'Ufficio nazionale di assicurazione.
-
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5465).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5465).
 
 Assicurazione dei veicoli
 
 741.31
 
+II. Copertura dei danni
+Art. 40
+Pretese di
+risarcimento
+
+1 Nei limiti delle pretese che spettano loro per legge nei confronti del
+
+detentore del veicolo a motore responsabile, le parti lese possono
+chiedere il risarcimento all’Ufficio nazionale di assicurazione.
 2 Il risarcimento può però essere preteso soltanto in misura uguale a
 
-quella prevista se l'incidente fosse stato cagionato da un veicolo svizzero. È fatto salvo l'articolo 42 capoverso 2.
+quella prevista se l’incidente fosse stato cagionato da un veicolo svizzero. È fatto salvo l’articolo 42 capoverso 2.
 3 Un credito che superi la garanzia minima svizzera è soddisfatto se:
 
 a.
@@ -1447,61 +1401,63 @@ prescrive una garanzia minima legale più elevata;
 
 b.
 
-per il veicolo che ha causato il danno esiste, in base alla polizza d'assicurazione, una garanzia più elevata e nel Paese
+per il veicolo che ha causato il danno esiste, in base alla polizza d’assicurazione, una garanzia più elevata e nel Paese
 estero è garantita una garanzia equivalente.
 
 4 Per il resto, le pretese della parte lesa sono soggette alle medesime
 
-regole dell'azione diretta contro l'assicuratore ai sensi dell'articolo 65
+regole dell’azione diretta contro l’assicuratore ai sensi dell’articolo 65
 capoverso 1 della legge.
 Art. 41
-Obbligo di risar- 1
-Per il risarcimento dei danni giusta l'articolo 39 è competente l'Ufficimento dell’Ufficio nazionale di cio nazionale di assicurazione. Quest'ultimo è rappresentato dall'assiassicurazione
+
+Obbligo di risarcimento dell’Uf- 1
+Per il risarcimento dei danni giusta l’articolo 39 è competente l’Uffificio nazionale di
+assicurazione
+cio nazionale di assicurazione. Quest’ultimo è rappresentato dall’assi-
 
 curatore gerente, designato dal Dipartimento federale dell’ambiente,
-dei trasporti, dell’energia e delle comunicazioni. L'assicuratore gerente liquida di norma anche le pratiche relative ai danni.
+dei trasporti, dell’energia e delle comunicazioni. L’assicuratore gerente liquida di norma anche le pratiche relative ai danni.
+2 L’assicuratore gerente designa, entro 30 giorni, quale rappresentante
+(assicuratore incaricato) dell’Ufficio nazionale di assicurazione, un
+altro assicuratore autorizzato ad operare in Svizzera nel campo
+dell’assicurazione di responsabilità civile per i veicoli a motore se:
 
-2 L'assicuratore gerente designa, entro 30 giorni, quale rappresentante
-
-(assicuratore incaricato) dell'Ufficio nazionale di assicurazione, un
-altro assicuratore autorizzato ad operare in Svizzera nel campo dell'assicurazione di responsabilità civile per i veicoli a motore se:
 a.
 
 è finanziariamente interessato al caso (collisione di interessi),
-tranne nel caso in cui l'assicuratore straniero acconsenta alla
-liquidazione da parte dell'assicuratore gerente;
+tranne nel caso in cui l’assicuratore straniero acconsenta alla
+liquidazione da parte dell’assicuratore gerente;
 
 b.
 
-con l'assicuratore del veicolo estero che ha causato il danno è
-stato concluso un contratto di corrispondenza approvato dall'Ufficio nazionale di assicurazione con l'intento di liquidare i
+con l’assicuratore del veicolo estero che ha causato il danno è
+stato concluso un contratto di corrispondenza approvato dall’Ufficio nazionale di assicurazione con l’intento di liquidare i
 danni dipendenti dalla responsabilità civile dei veicoli a motore;
 
 c.
 
 è indispensabile ai fini di un disbrigo regolamentare della liquidazione del danno.
 
-3 L'Ufficio nazionale di assicurazione approva un contratto di corri-
+3 L’Ufficio nazionale di assicurazione approva un contratto di corrispondenza giusta il capoverso 2 lettera b se:
 
-spondenza giusta il capoverso 2 lettera b se:
-a.
-
-ambedue gli stipulanti sono membri dei rispettivi uffici nazionali di assicurazione; e
-
-b.
-
-l'assicuratore incaricato garantisce una soddisfazione regolamentare delle richieste della parte lesa.
-
-4 Se le parti lese non ancora risarcite hanno domicilio o dimora abitua-
-
-le all'estero, l'Ufficio nazionale di assicurazione o, con il suo accordo,
-l'assicuratore incaricato, può incaricare un assicuratore estero o un
 23
 
 741.31
 
 Circolazione stradale
 
+a.
+
+ambedue gli stipulanti sono membri dei rispettivi uffici nazionali di assicurazione; e
+
+b.
+
+l’assicuratore incaricato garantisce una soddisfazione regolamentare delle richieste della parte lesa.
+
+4 Se le parti lese non ancora risarcite hanno domicilio o dimora abitua-
+
+le all’estero, l’Ufficio nazionale di assicurazione o, con il suo accordo,
+l’assicuratore incaricato, può incaricare un assicuratore estero o un
 Ufficio nazionale estero di assicurazione di liquidare il danno a nome
 dell’Ufficio nazionale di assicurazione, nella misura in cui gli interessati siano d’accordo.
 Art. 42
@@ -1527,19 +1483,21 @@ Stato di ammissione);
 
 d.
 
-indicazione relativa all'esistenza di un rapporto di polizia.
+indicazione relativa all’esistenza di un rapporto di polizia.
 
-2 Se la parte lesa viola in modo colpevole l'obbligo di dichiarazione, il
-
+2 Se la parte lesa viola in modo colpevole l’obbligo di dichiarazione, il
 risarcimento può essere ridotto nella misura equivalente agli esborsi
-supplementari a carico dell'Ufficio nazionale di assicurazione.
+supplementari a carico dell’Ufficio nazionale di assicurazione.
+
+Obblighi
+dell’assicuratore
+incaricato
+
 Art. 43
-Obblighi dell’assicuratore incaricato
+1 L’assicuratore incaricato deve notificare all’Ufficio nazionale di
+assicurazione i sinistri da lui trattati con le indicazioni che gli
+permettano di:
 
-1 L'assicuratore incaricato deve notificare all'Ufficio nazionale di assi-
-
-curazione i sinistri da lui trattati con le indicazioni che gli permettano
-di:
 a.
 
 informare la parte lesa sulla persona che si occupa del sinistro;
@@ -1553,9 +1511,10 @@ c.
 
 effettuare le statistiche decise dagli uffici nazionali di assicurazione e previste negli statuti.
 
-2 L'assicuratore incaricato deve restituire la pratica all'assicuratore ge-
+2 L’assicuratore incaricato deve restituire la pratica all’assicuratore gerente se:
 
-rente se:
+24
+
 a.
 
 vi è collisione di interessi;
@@ -1564,22 +1523,20 @@ b.
 
 un altro assicuratore estero è competente; oppure
 
-c.
-
-è indispensabile ai fini di un disbrigo regolamentare della liquidazione del danno.
-
-3 Se sono date tutte le condizioni di liquidazione del danno, l'assicura-
-
-tore incaricato soddisfa la pretesa al più tardi tre mesi dopo aver ricevuto la richiesta di risarcimento del danno, anche se non è ancora disponibile la conferma di garanzia dall'estero.
-4 Alle parti lese, che non hanno cittadinanza svizzera né domicilio in
-
-Svizzera al momento dell'incidente, sono riconosciute pretese nei
-24
-
 Assicurazione dei veicoli
+
+c.
 
 741.31
 
+è indispensabile ai fini di un disbrigo regolamentare della liquidazione del danno.
+
+3 Se sono date tutte le condizioni di liquidazione del danno, l’assicura-
+
+tore incaricato soddisfa la pretesa al più tardi tre mesi dopo aver ricevuto la richiesta di risarcimento del danno, anche se non è ancora disponibile la conferma di garanzia dall’estero.
+4 Alle parti lese, che non hanno cittadinanza svizzera né domicilio in
+
+Svizzera al momento dell’incidente, sono riconosciute pretese nei
 confronti dell’Ufficio nazionale di assicurazione soltanto se esiste una
 conferma di garanzia da parte di un assicuratore. Sono fatti salvi accordi e convenzioni giusta l’articolo 54 capoverso 2.
 
@@ -1592,26 +1549,27 @@ confine
 
 trare in Svizzera, stipulare un’assicurazione di confine nella misura in
 cui non siano soddisfatte le condizioni giusta l’articolo 45.
-2 L’assicurazione
-
-di confine garantisce al detentore del veicolo descritto nel documento e alle persone di cui è responsabile una protezione assicurativa, negli Stati elencati nell'attestato d'assicurazione,
-perlomeno corrispondente all'obbligo di garanzia minima previsto nel
+2 L’assicurazione di confine garantisce al detentore del veicolo descritto nel documento e alle persone di cui è responsabile una protezione assicurativa, negli Stati elencati nell’attestato d’assicurazione,
+perlomeno corrispondente all’obbligo di garanzia minima previsto nel
 rispettivo Stato.
-
-3 I premi sono fissati dall'Ufficio nazionale di assicurazione. Essi abbi-
-
-sognano dell'approvazione dell'Ufficio federale delle assicurazioni
-private.
-4 Attestati d'assicurazione di confine sono rilasciati dall'Ufficio nazio-
-
-nale di assicurazione o, con il consenso del medesimo, dagli assicuratori autorizzati ad operare in Svizzera nel campo dell'assicurazione di
+3 I premi sono fissati dall’Ufficio nazionale di assicurazione. Essi
+abbisognano
+dell’approvazione
+dell’Ufficio
+federale
+delle
+assicurazioni private.
+4 Attestati d’assicurazione di confine sono rilasciati dall’Ufficio nazionale di assicurazione o, con il consenso del medesimo, dagli assicuratori autorizzati ad operare in Svizzera nel campo dell’assicurazione di
 responsabilità civile per i veicoli a motore.
+
 Art. 45
-Attestati di assicurazione equivalenti
+Attestati di
+assicurazione
+equivalenti
 
-1 Il conducente di un veicolo a motore estero non necessita di un'assi-
+1 Il conducente di un veicolo a motore estero non necessita di un’assi-
 
-curazione di confine se il risarcimento dei danni in Svizzera è garantito in base a un accordo dell'Ufficio nazionale svizzero di assicurazione con l'Ufficio nazionale estero di assicurazione per tutti i veicoli
+curazione di confine se il risarcimento dei danni in Svizzera è garantito in base a un accordo dell’Ufficio nazionale svizzero di assicurazione con l’Ufficio nazionale estero di assicurazione per tutti i veicoli
 a motore:
 a.
 
@@ -1619,19 +1577,16 @@ che hanno le targhe ordinarie dello Stato interessato; o
 
 b.
 
-per i quali al momento dell'entrata nel territorio svizzero è esibita una carta d'assicurazione internazionale (carta verde) valida per la Svizzera o un altro attestato estero d'assicurazione
+per i quali al momento dell’entrata nel territorio svizzero è esibita una carta d’assicurazione internazionale (carta verde) valida per la Svizzera o un altro attestato estero d’assicurazione
 di confine sufficiente per la Svizzera.
-
-2 L'Ufficio
-
-nazionale di assicurazione comunica all'Ufficio federale
-delle strade la lista degli Stati giusta il capoverso 1.
-
 25
 
 741.31
 
 Circolazione stradale
+
+2 L’Ufficio nazionale di assicurazione comunica all’Ufficio federale
+delle strade la lista degli Stati giusta il capoverso 1.
 
 Art. 46
 Obblighi dei
@@ -1639,19 +1594,19 @@ conducenti esteri
 di veicoli
 
 1 I veicoli a motore esteri sono ammessi a circolare in Svizzera finché
-
 è garantito il risarcimento dei danni giusta gli articoli 44 o 45.
 2 Il conducente di un veicolo a motore estero deve portare con sé nel
 
-veicolo la carta internazionale di assicurazione (carta verde) o l'attestato d'assicurazione di confine e presentarla su richiesta agli organi di
-controllo, nella misura in cui la targa non valga quale attestato di assicurazione.
+veicolo la carta internazionale di assicurazione (carta verde) o l’attestato d’assicurazione di confine e presentarla su richiesta agli organi
+di controllo, nella misura in cui la targa non valga quale attestato di
+assicurazione.
 Art. 47
 Manifestazioni
 sportive con
 veicoli a motore
 
-Se una manifestazione sportiva straniera con veicoli a motore attraversa il territorio svizzero, il Cantone interessato può rilasciare la necessaria autorizzazione soltanto con il consenso dell'Ufficio federale
-delle strade. Quest'ultimo può negare il consenso fintantoché un assicuratore ammesso ad esercitare in Svizzera l'assicurazione di responsabilità civile per i veicoli a motore non garantisca un risarcimento
+Se una manifestazione sportiva straniera con veicoli a motore attraversa il territorio svizzero, il Cantone interessato può rilasciare la necessaria autorizzazione soltanto con il consenso dell’Ufficio federale
+delle strade. Quest’ultimo può negare il consenso fintantoché un assicuratore ammesso ad esercitare in Svizzera l’assicurazione di responsabilità civile per i veicoli a motore non garantisca un risarcimento
 sufficiente dei danni eventuali.
 
 IV. Disposizioni d’esecuzione
@@ -1664,29 +1619,30 @@ polizia
 la polizia stabilisce i dati necessari alla ricerca della persona responsabile e del suo assicuratore.
 2 I rapporti devono essere stilati senza indugio e una copia spedita al-
 
-l'assicuratore gerente o all'assicuratore incaricato con un duplicato o
-una copia della carta verde o dell'assicurazione di confine. Se non è
+l’assicuratore gerente o all’assicuratore incaricato con un duplicato o
+una copia della carta verde o dell’assicurazione di confine. Se non è
 possibile fotocopiare questi due ultimi documenti, il contenuto è annotato nel rapporto di polizia.
 3 Se il conducente del veicolo a motore estero non può presentare il
 
-documento richiesto (art. 44 e 45), nel rapporto deve essere menzionato questo fatto, con l'indicazione dei motivi addotti dal conducente,
-e stabilito se e presso quale impresa è stata stipulata un'assicurazione
+documento richiesto (art. 44 e 45), nel rapporto deve essere menzionato questo fatto, con l’indicazione dei motivi addotti dal conducente,
+e stabilito se e presso quale impresa è stata stipulata un’assicurazione
 di responsabilità civile per il veicolo.
-Art. 49
 Esclusione del
 sequestro
 
 26
 
+Art. 49
 Il sequestro e la confisca da parte della polizia o del giudice penale
-d'un veicolo a motore estero che abbia cagionato un danno oppure di
+d’un veicolo a motore estero che abbia cagionato un danno oppure di
 altri oggetti trasportati dalla persona estera civilmente responsabile è
-possibile, a titolo di garanzia per le pretese di risarcimento legali dei
-danni cagionati da tale veicolo, soltanto su proposta dell'Ufficio nazionale di assicurazione.
 
 Assicurazione dei veicoli
 
 741.31
+
+possibile, a titolo di garanzia per le pretese di risarcimento legali dei
+danni cagionati da tale veicolo, soltanto su proposta dell’Ufficio nazionale di assicurazione.
 
 Capo secondo: Velocipedi esteri
 Art. 50
@@ -1697,9 +1653,8 @@ velocipedi esteri abbisognano di un autocollante per velocipedi
 Per quanto riguarda l’assicurazione, ai ciclomotori esteri si applicano
 per analogia le prescrizioni sui veicoli a motore esteri (art. 39 segg.).
 
-2 Se l’utilizzatore di un velocipede straniero sprovvisto dell’autocol-
+2 Se l’utilizzatore di un velocipede straniero sprovvisto dell’autocollante causa un danno in Svizzera, si applicano le regole seguenti:
 
-lante causa un danno in Svizzera, si applicano le regole seguenti:
 a.
 
 la parte lesa può far valere il diritto al risarcimento che gli sarebbe spettato se il velocipede che ha causato il danno fosse
@@ -1711,10 +1666,10 @@ spetta al Fondo nazionale di garanzia risarcire i danni.
 
 3 Le presenti disposizioni si applicano per analogia agli autoveicoli
 
-esteri, equiparati ai velocipedi giusta l'articolo 37.
+esteri, equiparati ai velocipedi giusta l’articolo 37.
 4 Alle manifestazioni sportive estere con velocipedi, che attraversano
 
-il territorio svizzero, si applica per analogia l'articolo 47.
+il territorio svizzero, si applica per analogia l’articolo 47.
 
 Capo terzo: Veicoli non identificati o non assicurati
 Art. 51
@@ -1729,10 +1684,10 @@ franchigia
 
 1 Se la parte lesa intende chiedere il risarcimento del danno giusta
 
-l'articolo 76 della legge, deve:
+l’articolo 76 della legge, deve:
 a.
 
-annunciare immediatamente il sinistro all'assicuratore gerente
+annunciare immediatamente il sinistro all’assicuratore gerente
 e fornire tutte le indicazioni necessarie alla ricerca delle persone che hanno causato il danno e sono civilmente responsabili;
 
 b.
@@ -1742,30 +1697,26 @@ presentare la conferma che è stato allestito un rapporto di polizia.
 2 Se viola in modo colpevole tale obbligo di dichiarazione, il risarci-
 
 mento può essere ridotto in misura adeguata.
-3 In caso di danni materiali causati da veicoli a motore, rimorchi o
-
-velocipedi non identificati, la franchigia per ogni persona lesa di franchi 1000.
-
 27
 
 741.31
 
 Circolazione stradale
 
+3 In caso di danni materiali causati da veicoli a motore, rimorchi o
+
+velocipedi non identificati, la franchigia per ogni persona lesa di franchi 1000.
 Art. 53
 Obbligo di risarcimento del
 Fondo nazionale
 di garanzia
 
-1 Il risarcimento dei
+1 Il risarcimento dei danni giusta l’articolo 76 della legge spetta al
 
-danni giusta l’articolo 76 della legge spetta al
-Fondo nazionale di garanzia. Quest'ultimo è rappresentato dall'assicuratore gerente designato Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. L'assicuratore gerente liquida di norma i danni.
-
-2 L'assicuratore gerente designa, quale rappresentante del Fondo na-
-
-zionale di garanzia, un altro assicuratore di responsabilità civile dei
+Fondo nazionale di garanzia. Quest’ultimo è rappresentato dall’assicuratore gerente designato Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. L’assicuratore gerente liquida di norma i danni.
+2 L’assicuratore gerente designa, quale rappresentante del Fondo nazionale di garanzia, un altro assicuratore di responsabilità civile dei
 veicoli a motore ammesso a operare in Svizzera (assicuratore incaricato), se:
+
 a.
 
 è finanziariamente interessato al caso (collisione di interessi);
@@ -1774,9 +1725,8 @@ b.
 
 è necessario ai fini di un disbrigo regolamentare della liquidazione del danno.
 
-3 L'assicuratore incaricato deve comunicare al Fondo nazionale di ga-
+3 L’assicuratore incaricato deve comunicare al Fondo nazionale di garanzia le indicazioni necessarie per permettergli di:
 
-ranzia le indicazioni necessarie per permettergli di:
 a.
 
 informare la parte lesa sulla persona che tratta il sinistro;
@@ -1793,10 +1743,10 @@ danno.
 Art. 54
 Parti lese estere
 
-1 Sono escluse dal risarcimento previsto dall'articolo 76 della legge
+1 Sono escluse dal risarcimento previsto dall’articolo 76 della legge
 
-nonché dall'articolo 51 della presente ordinanza le pretese delle persone lese che non hanno la cittadinanza svizzera né erano domiciliate in
-Svizzera al momento dell'infortunio.
+nonché dall’articolo 51 della presente ordinanza le pretese delle persone lese che non hanno la cittadinanza svizzera né erano domiciliate in
+Svizzera al momento dell’infortunio.
 2 Sono salvi:
 
 28
@@ -1822,48 +1772,44 @@ Accordi, statuti,
 controversie
 
 1 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
-
 possono stipulare con altri uffici nazionali di assicurazione e fondi
 nazionali di garanzia accordi per agevolare il traffico transfrontaliero e
 proteggere le vittime della circolazione in questo ambito (tutela dei
 visitatori).
-2 Gli statuti dell’Ufficio nazionale di assicurazione e del Fondo nazio-
+2 Gli statuti dell’Ufficio nazionale di assicurazione e del Fondo nazionale di garanzia nonché le relative modificazioni devono essere approvate dall’Ufficio federale delle strade.
+3 In merito alle controversie tra l’Ufficio nazionale di assicurazione e
+il Fondo nazionale di garanzia o tra loro e i rispettivi membri decide
+l’Ufficio federale delle strade.
 
-nale di garanzia nonché le relative modificazioni devono essere approvate dall'Ufficio federale delle strade.
-3 In merito alle controversie tra l'Ufficio nazionale di assicurazione e il
-
-Fondo nazionale di garanzia o tra loro e i rispettivi membri decide
-l'Ufficio federale delle strade.
 Art. 56
 Relazioni tra i
-diversi enti interessati
+diversi enti
+interessati
 
 1 Qualora non sia stabilito se in definitiva il danno sia risarcito da un
 
 assicuratore estero, la liquidazione del danno è, nei limiti di quanto
-sarà presumibile, a carico dell'Ufficio nazionale di assicurazione o del
+sarà presumibile, a carico dell’Ufficio nazionale di assicurazione o del
 Fondo nazionale di garanzia. In caso di dubbio il danno è risarcito dal
 Fondo nazionale di garanzia. In ogni caso è trattenuta la franchigia
-giusta l'articolo 52 capoverso 3 fino alla liquidazione definitiva.
-2 Se risulta definitivamente che nessun assicuratore estero ha l'obbligo
-
-di risarcimento per il danno a carico dell'Ufficio nazionale di assicurazione giusta il capoverso 1, quest'ultimo ha diritto di regresso nei
+giusta l’articolo 52 capoverso 3 fino alla liquidazione definitiva.
+2 Se risulta definitivamente che nessun assicuratore estero ha l’obbligo
+di risarcimento per il danno a carico dell’Ufficio nazionale di assicurazione giusta il capoverso 1, quest’ultimo ha diritto di regresso nei
 confronti del Fondo nazionale di garanzia.
 3 Se gli esborsi sono stati provvisoriamente coperti dal Fondo nazio-
 
 nale di garanzia e risulta in seguito un obbligo di risarcimento da parte
-di un Ufficio nazionale estero di assicurazione, nei confronti di quest'ultimo il Fondo nazionale di garanzia ha diritto di regresso. L'Ufficio nazionale di assicurazione rifonde alla parte lesa la franchigia
-trattenuta non appena riceve dall'estero il pagamento in virtù del regresso.
-4 L'Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
-
+di un Ufficio nazionale estero di assicurazione, nei confronti di quest’ultimo il Fondo nazionale di garanzia ha diritto di regresso. L’Ufficio nazionale di assicurazione rifonde alla parte lesa la franchigia
+trattenuta non appena riceve dall’estero il pagamento in virtù del regresso.
+4 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 sono obbligati a comunicarsi a vicenda tutti i fatti che motivano un
 diritto di regresso giusta i capoversi 2 e 3.
+
 Art. 57
-Tutela dei visitatori
+Tutela dei
+visitatori
 
-1 In virtù degli accordi da esso conclusi, l'Ufficio nazionale di assicu-
-
-razione può agire su richiesta a favore delle:
+1 In virtù degli accordi da esso conclusi, l’Ufficio nazionale di assicurazione può agire su richiesta a favore delle:
 
 29
 
@@ -1883,28 +1829,29 @@ persone con domicilio in Svizzera danneggiate all’estero.
 
 a.
 
-per la parte lesa straniera delegare, su richiesta di quest'ultima,
-a un assicuratore domiciliato nel suo medesimo Stato e autorizzato ad operare, la liquidazione del danno, se l'assicuratore
-sottoposto all'obbligo di risarcimento acconsente;
+per la parte lesa straniera delegare, su richiesta di quest’ultima,
+a un assicuratore domiciliato nel suo medesimo Stato e autorizzato ad operare, la liquidazione del danno, se l’assicuratore
+sottoposto all’obbligo di risarcimento acconsente;
 
 b.
 
-per la parte lesa all'estero ma con domicilio in Svizzera, su richiesta di quest'ultima, incaricare un assicuratore autorizzato
-ad operare in Svizzera della liquidazione del danno, se l'assicuratore sottoposto all'obbligo di risarcimento è d'accordo.
+per la parte lesa all’estero ma con domicilio in Svizzera, su richiesta di quest’ultima, incaricare un assicuratore autorizzato
+ad operare in Svizzera della liquidazione del danno, se l’assicuratore sottoposto all’obbligo di risarcimento è d’accordo.
 
-II. Contributi dei detentori di veicoli a motore per il risarcimento degli esborsi dell’Ufficio nazionale di assicurazione
-e del Fondo nazionale di garanzia
+II. Contributi dei detentori di veicoli a motore per il
+risarcimento degli esborsi dell’Ufficio nazionale di
+assicurazione e del Fondo nazionale di garanzia
 Art. 58
-Calcolo dei contributi
+Calcolo dei
+contributi
 
-1 L'Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
-
+1 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 calcolano i rispettivi contributi in base al risarcimento totale dei danni
-e al rimanente esborso per un anno civile. Essi tengono conto dei pagamenti a titolo di risarcimenti dei danni e delle riserve per danni secondo il fabbisogno per sinistri in sospeso e della prevista modificazione dell'esborso per i danni.
+e al rimanente esborso per un anno civile. Essi tengono conto dei pagamenti a titolo di risarcimenti dei danni e delle riserve per danni secondo il fabbisogno per sinistri in sospeso e della prevista modificazione dell’esborso per i danni.
 2 Allo scopo di determinare il contributo di base per ogni veicolo assi-
 
-curato, l'importo calcolato giusta il capoverso 1 è diviso per il numero
-dei veicoli a motore in circolazione il 30 settembre dell'anno precedente.
+curato, l’importo calcolato giusta il capoverso 1 è diviso per il numero
+dei veicoli a motore in circolazione il 30 settembre dell’anno precedente.
 Art. 59
 Contributo dei
 detentori di veicoli a motore
@@ -1931,25 +1878,23 @@ veicolo pesante a motore, il doppio del contributo di base.
 2 Il contributo è dovuto per un anno oppure, se il veicolo è assicurato
 
 per una durata più breve, in misura proporzionale. È determinante il
-contributo di base dell'anno in cui comincia il periodo assicurativo.
+contributo di base dell’anno in cui comincia il periodo assicurativo.
 30
 
 Assicurazione dei veicoli
 
 741.31
 
-3 Gli interessi sui contributi rimangono all’Ufficio nazionale di assicu-
-
-razione, al Fondo nazionale di garanzia e agli assicuratori quale margine di sicurezza.
+3 Gli interessi sui contributi rimangono all’Ufficio nazionale di assicurazione, al Fondo nazionale di garanzia e agli assicuratori quale margine di sicurezza.
 4 Alla decisione di approvazione si applica per analogia l’articolo 46
+della legge sulla sorveglianza degli assicuratori82.
 
-della legge sulla sorveglianza degli assicuratori81.
 Art. 59a
 Obblighi del
 Controllo federale DDPS dei
 veicoli
 
-1 Ogni anno entro fine marzo il Controllo federale DDPS82 dei veicoli
+1 Ogni anno entro fine marzo il Controllo federale DDPS83 dei veicoli
 comunica all’Ufficio nazionale di assicurazione e al Fondo nazionale
 di garanzia il numero dei veicoli assicurati per ogni assicuratore, la
 categoria dei veicoli e il numero dei giorni durante i quali i singoli
@@ -1963,7 +1908,8 @@ Obblighi dell’assicuratore
 1 Ogni assicuratore di responsabilità civile per veicoli a motore am-
 
 messo a operare in Svizzera comunica annualmente, entro fine marzo,
-all'Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia:
+all’Ufficio nazionale di assicurazione e al Fondo nazionale di
+garanzia:
 a.
 
 il numero dei veicoli assicurati, che sono immatricolati con
@@ -1971,7 +1917,7 @@ targhe temporanee o provvisorie, per categoria di veicoli
 (motoveicoli esclusi i ciclomotori, veicoli a motore leggeri
 esclusi i motoveicoli, veicoli a motore pesanti) e il numero dei
 giorni durante i quali i singoli veicoli sono stati assicurati nel
-corso dell'anno precedente;
+corso dell’anno precedente;
 
 b.
 
@@ -1982,12 +1928,10 @@ il numero di targhe professionali di cui egli garantisce la copertura.
 assicuratori riscuotono i contributi contemporaneamente ai
 premi.
 
-3 Essi
+3 Essi trasferiscono tali contributi all’Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia entro 30 giorni dall’allestimento della fattura per il tramite dell’assicuratore gerente.
 
-trasferiscono tali contributi all'Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia entro 30 giorni dall'allestimento della fattura per il tramite dell'assicuratore gerente.
-
-81
 82
+83
 
 RS 961.01
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -1998,7 +1942,7 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Circolazione stradale
 
-Parte quinta83: Disposizioni penali
+Parte quinta84: Disposizioni penali
 Art. 60
 1. Chi non si munisce d’un permesso prescritto dalla presente ordinanza,
 chi non restituisce per tempo all’autorità una licenza temporanea e le
@@ -2010,11 +1954,11 @@ presente ordinanza, in particolare
 chi non rispetta quanto dispone l’articolo 14 capoverso 1 sull’uso dei
 veicoli con targhe trasferibili,
 chi fa uso di targhe professionali senza esserne autorizzato, non porta
-seco i documenti richiesti nell’articolo 24 capoverso 684 o fa uso di un
+seco i documenti richiesti nell’articolo 24 capoverso 685 o fa uso di un
 veicolo munito di targhe professionali per corse non ammesse dalla
-presente ordinanza,85
+presente ordinanza,86
 è punito con l’arresto o con la multa.
-3. Chi guida uno dei veicoli equiparati ai velocipedi, secondo l’articolo 37 lettere a e b, non munito di un contrassegno valido, 86
+3. Chi guida uno dei veicoli equiparati ai velocipedi, secondo l’articolo 37 lettere a e b, non munito di un contrassegno valido,87
 chi circola regolarmente in Svizzera con un velocipede estero non
 munito di un contrassegno valido,
 è punito con l’arresto o con la multa.
@@ -2022,26 +1966,24 @@ munito di un contrassegno valido,
 adoperarle eludendo le prescrizioni in vigore, è punito con l’arresto o
 con la multa.
 Le autorità doganali possono confiscare le targhe che ritengono destinate ad uso illecito, e trasmetterle all’Ufficio federale delle strade
-per l’ulteriore chiarimento dei fatti; questo procederà al ritiro definitivo se l’intenzione di usarle in tal modo è accertata. 87
+per l’ulteriore chiarimento dei fatti; questo procederà al ritiro definitivo se l’intenzione di usarle in tal modo è accertata.88
 5. La pena prevista per l’autore dell’infrazione è comminata anche al
 detentore del veicolo o al titolare d’una licenza di circolazione collettiva o alle persone che dispongono, in loro vece, del veicolo o della
 licenza se essi conoscono o, prestando tutta l’attenzione richiesta dalle
 circostanze, avrebbero dovuto conoscere l’infrazione.
 6. Le disposizioni penali che precedono non si applicano se la infrazione è punibile in conformità alla legge.
-
-83
 84
 85
 86
 87
+88
 
 32
 
 Originaria parte settima.
 Nuova espressione giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
 Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
-Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla
-circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
+Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975
 1857).
 
@@ -2049,12 +1991,12 @@ Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 197
 
 Assicurazione dei veicoli
 
-Parte sesta: 88 Disposizioni introduttive e transitorie 89
+Parte sesta:89 Disposizioni introduttive e transitorie90
 Capo 1: Disposizioni generali
 Art. 61
 Entrata in vigore
 
-1 Gli articoli 58 a 8990 della legge (responsabilità civile e assicurazione) e la presente ordinanza entrano in vigore il 1° gennaio 1960;
+1 Gli articoli 58 a 8991 della legge (responsabilità civile e assicurazione) e la presente ordinanza entrano in vigore il 1° gennaio 1960;
 così pure gli articoli 96, 97 e 99 numero 4 della legge (disposizioni
 penali). Sono riservate le eccezioni previste nel capoverso 2 e negli
 articoli 68 a 75.
@@ -2064,14 +2006,15 @@ in vigore il
 
 20 novembre 1959.
 3 Le disposizioni relative alla responsabilità civile e all’assicurazione,
-
 contenute nella legge e nella presente ordinanza, non si applicano ai
 danni cagionati prima che esse entrassero in vigore.
+
 Art. 62
 Contratti
 d’assicurazione
 in vigore finora.
-Avviso allo stipulante
+Avviso allo
+stipulante
 
 1 Le disposizioni che seguono si applicano ai contratti di assicurazione
 
@@ -2097,16 +2040,16 @@ disdire il contratto secondo l’art. 63 cpv. 1 e conseguenze
 dell’omissione).
 
 3 Spetta all’assicuratore provare in che giorno lo stipulante ha ricevuto
-
 questa comunicazione.
+
 Art. 63
 Disdetta
 dei contratti
 d’assicurazione
 in vigore
-88
 89
 90
+91
 
 1 Se un adattamento del contratto alla nuova legislazione sulla circola-
 
@@ -2114,7 +2057,7 @@ zione stradale, conformemente all’articolo 64 capoverso 2, richiede un
 premio lordo (art. 62 cpv. 2 lett. b) superiore al premio dovuto finora
 
 Originaria parte ottava.
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5465).
 Gli art. 78 e 85 sono abrogati.
 
@@ -2142,12 +2085,12 @@ l’avviso dell’assicuratore non diviene però efficace prima del 1° gennaio 
 nuovo attestato d’assicurazione entro il 5 gennaio, la licenza di circolazione e le targhe del veicolo sono ritirate dalla polizia.
 
 5 Se il contratto d’assicurazione scade solo dopo il 31 dicembre 1959,
-
 l’assicuratore deve accordare, per gli incidenti avvenuti dopo tale data
 e sino alla scadenza del contratto, la medesima garanzia che se il contratto fosse stato adattato secondo l’articolo 64. Lo stipulante deve pagare, per il periodo di durata del contratto successivo al 31 dicembre
 1959 e sino al 31 marzo 1960, al massimo (art. 65 cpv. 1), una parte
 proporzionata del premio previsto nel contratto. L’assicuratore deve
 restituire allo stipulante quanto ha pagato in più.
+
 Art. 64
 Adattamento
 dei contratti
@@ -2205,16 +2148,13 @@ dell’assicuratore
 
 zione dell’assicuratore conforme all’articolo 62 capoverso 2 egli non è
 più legato dal contratto dopo il 31 marzo 1960.
-2 L’assicuratore deve però, sino a che è valido l’attestato d’assicura-
-
-zione rilasciato sulla base del contratto, accordare allo stipulante la
+2 L’assicuratore deve però, sino a che è valido l’attestato d’assicurazione rilasciato sulla base del contratto, accordare allo stipulante la
 garanzia assicurativa come se il contratto fosse stato adattato, in conformità dell’articolo 64, alla nuova legislazione sulla circolazione
 stradale.
-3 L’assicuratore può liberarsi dall’obbligo previsto nel capoverso 2 in-
-
-formando l’autorità cantonale, 14 giorni almeno dopo aver avvisato lo
+3 L’assicuratore può liberarsi dall’obbligo previsto nel capoverso 2 informando l’autorità cantonale, 14 giorni almeno dopo aver avvisato lo
 stipulante, che l’attestato d’assicurazione è revocato. Il momento in
 cui cessa l’obbligo dell’assicuratore è determinato dall’articolo 66 capoverso 3.
+
 Art. 66
 Attestati
 d’assicurazione
@@ -2252,8 +2192,8 @@ Circolazione stradale
 
 sere impegnativo per lo stipulante secondo l’articolo 65 capoverso 1.
 3 La sospensione o la cessazione del contratto d’assicurazione possono
-
 essere opposte alle parti lese:
+
 a.
 
 14 giorni dopo il ricevimento della notificazione, se l’attestato
@@ -2266,9 +2206,9 @@ b.
 casi.
 
 4 L’autorità cantonale informa il precedente assicuratore d’un veicolo
-
 a motore se lo stipulante consegna un nuovo attestato d’assicurazione
 d’un altro assicuratore. Essa non è tenuta a farlo se l’assicuratore precedente annuncia la cessazione o la sospensione del contratto.
+
 Art. 67
 Contratti complementari
 d’assicurazione
@@ -2326,16 +2266,13 @@ Rischi speciali
 
 sposizioni seguenti.
 2 Il detentore d’un autoveicolo usato per il trasporto di persone a titolo
-
 professionale o noleggiato professionalmente a conducenti deve far
 iscrivere entro il 30 aprile 1960 nella licenza di circolazione il necessario permesso se la licenza è stata rilasciata secondo le vecchie
 norme. Il permesso è rilasciato solo se l’inclusione dei rischi maggiori
 nell’assicurazione della responsabilità civile risulta dall’attestato
 d’assicurazione precedente o da una dichiarazione dell’assicuratore da
 consegnare all’autorità.
-3 L’articolo 11 capoverso 2 si applica agli autoveicoli con più di 8 po-
-
-sti, compreso quello del conducente, e per i quali una licenza di circolazione è stata rilasciata secondo le vecchie norme, se un nuovo attestato d’assicurazione per il veicolo è presentato alle autorità dopo il
+3 L’articolo 11 capoverso 2 si applica agli autoveicoli con più di 8 posti, compreso quello del conducente, e per i quali una licenza di circolazione è stata rilasciata secondo le vecchie norme, se un nuovo attestato d’assicurazione per il veicolo è presentato alle autorità dopo il
 1° gennaio 1960.
 4 Le disposizioni della presente ordinanza concernenti il trasporto di
 
@@ -2350,7 +2287,8 @@ alle esigenze previste dall’articolo 11 capoverso 1 lettera c. Il Dipartimento
 regola.
 Art. 70
 Rimorchi per il
-trasporto di persone
+trasporto di
+persone
 
 1 Le licenze di circolazione per i rimorchi destinati al trasporto di per-
 
@@ -2380,12 +2318,11 @@ veicoli a motore
 disposizioni sull’obbligo dell’assicurazione per le aziende
 dell’industria dei veicoli a motore (art. 71 cpv. 2 L e art. 27, 28 e 29
 della presente O) entrano in vigore il 1° luglio 1960.
-
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 
 delle comunicazioni dà alle autorità cantonali le istruzioni necessarie
 per l’applicazione di queste disposizioni.
-Art. 7291
+Art. 7292
 Art. 73
 Velocipedi
 
@@ -2411,7 +2348,7 @@ vigore per i veicoli svizzeri dello stesso genere.
 Art. 74
 Ciclomotori
 
-91
+92
 
 38
 
@@ -2430,7 +2367,7 @@ Veicoli usati illecitamente, danneggiatori non
 identificati o non
 assicurati
 
-Le disposizioni secondo cui la Confederazione risarcisce i danni cagionati da veicoli usati illecitamente o i cui detentori non sono identificati o non sono assicurati (art. 75 cpv. 3 e 492, e art. 76 L; come pure
+Le disposizioni secondo cui la Confederazione risarcisce i danni cagionati da veicoli usati illecitamente o i cui detentori non sono identificati o non sono assicurati (art. 75 cpv. 3 e 493, e art. 76 L; come pure
 gli art. 52, 53 e 54 della presente O) non si applicano per i danni cagionati prima che le disposizioni della legislazione sulla circolazione
 stradale, relative all’assicurazione, siano entrate in vigore per i veicoli
 della categoria alla quale appartiene quello che ha causato il danno.
@@ -2445,33 +2382,32 @@ Con l’entrata in vigore di disposizioni della presente ordinanza sono
 abrogate le corrispondenti disposizioni precedenti, in particolare
 l’articolo 28 dell’ordinanza di esecuzione della legge federale del 15
 marzo 1932 sulla circolazione degli autoveicoli e dei velocipedi, del
-25 novembre 193293, il decreto del Consiglio federale del 29 gennaio
-195794 concernente il risarcimento dei danni causati da autoveicoli
-esteri e il decreto del Consiglio federale del 6 giugno 195895 concernente le licenze di circolazione collettive per gli autoveicoli e i rimorchi.
-Art. 76a96
+25 novembre 193294, il decreto del Consiglio federale del 29 gennaio
+195795 concernente il risarcimento dei danni causati da autoveicoli
+esteri e il decreto del Consiglio federale del 6 giugno 195896 concernente le licenze di circolazione collettive per gli autoveicoli e i rimorchi.
+Art. 76a97
 
-Eccezioni, istruzioni
+Eccezioni,
+istruzioni
 
-1 L'Ufficio federale delle strade97 può emanare istruzioni per
-l’esecuzione della presente ordinanza. In casi speciali può ammettere
-eccezioni a singole disposizioni se non ne conseguono pregiudizi per
-il risarcimento dei danni.
+1 L’Ufficio federale delle strade98 può emanare istruzioni per l’esecuzione della presente ordinanza. In casi speciali può ammettere eccezioni a singole disposizioni se non ne conseguono pregiudizi per il
+risarcimento dei danni.
 2 Esso prende decisioni di carattere generale, di norma dopo aver con-
 
 sultato i Cantoni e le cerchie interessate.
-Art. 76b98
+Art. 76b99
 Disposizione
 transitoria della
 revisione del
 1980
-92
 93
 94
 95
 96
 97
-
 98
+
+99
 
 1 Per il risarcimento dei sinistri ancora pendenti e avvenuti prima del
 
@@ -2484,8 +2420,8 @@ veicoli usati illecitamente.
 [RU 1958 298]
 Introdotto dal n. I del DCF del 5 set. 1967 (RU 1967 1329). Nuovo testo giusta il n. I
 dell’O del 1° lug. 1992 (RU 1992 1338).
-Nuova espressione giusta il n. 10 dell'all. dell'O del 6 dic. 1999 sull'organizzazione del
-Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni
+Nuova espressione giusta il n. 10 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
 (RS 172.217.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 6 ott. 1980, in vigore dal 1° gen. 1981 (RU 1980 1511).
 
@@ -2497,35 +2433,31 @@ Circolazione stradale
 
 mentare unico che deve essere approvato dall’Ufficio federale delle
 assicurazioni private.
-2 L’Ufficio
-
-federale delle assicurazioni private emana la decisione
+2 L’Ufficio federale delle assicurazioni private emana la decisione
 d’approvazione del contributo per il 1981 secondo gli articoli 54a e
 76b capoverso 1 il più tardi alla fine del mese di ottobre del 1980.
-Art. 7799
 
+Art. 77100
 Disposizioni
 transitorie relative alla revisione del 1995
 
-1 Se il periodo assicurativo per l'assicurazione di responsabilità civile
-
-dei veicoli a motore inizia prima del 1° gennaio 1997 e dura al massimo fino al 31 dicembre 1997, il contributo per gli esborsi dell'assicuratore in caso di danni cagionati da veicoli sconosciuti o non assicurati
+1 Se il periodo assicurativo per l’assicurazione di responsabilità civile
+dei veicoli a motore inizia prima del 1° gennaio 1997 e dura al massimo fino al 31 dicembre 1997, il contributo per gli esborsi dell’assicuratore in caso di danni cagionati da veicoli sconosciuti o non assicurati
 è riscosso giusta il diritto previgente (art. 54a).
-2 I contributi per l'Ufficio nazionale di assicurazione sono riscossi la
+2 I contributi per l’Ufficio nazionale di assicurazione sono riscossi la
 
-prima volta con il premio per i contratti d'assicurazione, il cui periodo
+prima volta con il premio per i contratti d’assicurazione, il cui periodo
 assicurativo inizia a decorrere dal 1° gennaio 1997 o più tardi.
-3 Gli assicuratori autorizzati a operare in Svizzera nel campo dell'assi-
+3 Gli assicuratori autorizzati a operare in Svizzera nel campo dell’assi-
 
 curazione di responsabilità civile per i veicoli a motore comunicano,
 al più tardi il 31 marzo 1996, al Controllo federale DDPS dei veicoli il
 loro effettivo al 1° gennaio 1996.
-4 In deroga all'articolo 59a capoverso 1, il Controllo federale DDPS
-
+4 In deroga all’articolo 59a capoverso 1, il Controllo federale DDPS
 dei veicoli deve notificare nel 1996 soltanto per fine aprile il numero
-dei veicoli assicurati per ogni assicuratore e categoria di veicoli nonché il numero dei giorni durante i quali i singoli veicoli sono stati assicurati nel corso dell'anno precedente.
+dei veicoli assicurati per ogni assicuratore e categoria di veicoli nonché il numero dei giorni durante i quali i singoli veicoli sono stati assicurati nel corso dell’anno precedente.
 
-Disposizioni finali della modificazione del 15 ottobre 1975 100
+Disposizioni finali della modificazione del 15 ottobre 1975101
 Eccezioni
 
 1 I contratti di assicurazione devono essere adattati – sotto riserva del
@@ -2533,8 +2465,8 @@ Eccezioni
 capoverso 3 – alle nuove disposizioni entro il 1° gennaio 1976. Per
 quel che concerne i contratti in vigore, l’assicuratore deve comunicare, per iscritto, allo stipulante, al più tardi 25 giorni avanti il 1° gennaio 1976:
 
-99
 100
+101
 
 40
 
@@ -2552,7 +2484,7 @@ i premi base approvati dall’Ufficio federale delle assicurazioni
 private, senza deduzione per anno esente da incidenti o senza
 supplemento a causa di incidenti. Questa indicazione può figurare nella fattura del premio.
 
-Introdotto dal n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 RU 1975 1857
 
 Assicurazione dei veicoli
@@ -2575,9 +2507,7 @@ curatore può notificare agli stipulanti le informazioni previste dal capoverso 
 in vigore a partire da questo momento, segnatamente per quel che
 concerne i minimi di assicurazione prescritti. Quanto alla disdetta del
 contratto d’assicurazione vale per analogia il capoverso 2.
-4 Se la comunicazione che l’assicuratore deve fare ai sensi dei capo-
-
-versi 1 e 3 non avviene entro i termini prescritti, lo stipulante non è
+4 Se la comunicazione che l’assicuratore deve fare ai sensi dei capoversi 1 e 3 non avviene entro i termini prescritti, lo stipulante non è
 più legato dal contratto per il periodo ulteriore al 31 dicembre 1975,
 rispettivamente dopo la scadenza del periodo d’assicurazione.
 L’assicuratore è tuttavia tenuto a fornire la sua garanzia fintanto che
@@ -2605,11 +2535,11 @@ alla presente ordinanza oppure alle nuove condizioni generali di assicurazione.
 Circolazione stradale
 
 Disposizione finale della modificazione del 24 maggio
-1989101
+1989102
 Le autorità cantonali conservano i documenti per velocipedi finora
 riempiti (finora art. 38 OAV) per ancora almeno due anni dalla scadenza del contrassegno.
 
-Disposizioni finali della modificazione del 1o luglio 1992 102
+Disposizioni finali della modificazione del 1o luglio 1992103
 1 I titolari delle licenze di circolazione collettive rilasciate secondo il
 
 diritto vigente devono soddisfare le nuove condizioni entro due anni
@@ -2619,15 +2549,13 @@ dall’entrata in vigore della presente modificazione.
 tre mesi dall’entrata in vigore della presente modificazione. Già prima
 di questa data possono accettare gli attestati di assicurazione allestiti
 secondo le nuove disposizioni.
-3 Dopo l’introduzione dei nuovi attestati d’assicurazione, gli assicura-
-
-tori potranno utilizzare ancora per tre anni i differenti attestati d’assicurazione allestiti secondo il vecchio diritto. Il Cantone può annunciare all’assicuratore le nuove entrate in circolazione e le messe fuori
+3 Dopo l’introduzione dei nuovi attestati d’assicurazione, gli assicuratori potranno utilizzare ancora per tre anni i differenti attestati d’assicurazione allestiti secondo il vecchio diritto. Il Cantone può annunciare all’assicuratore le nuove entrate in circolazione e le messe fuori
 circolazione secondo il nuovo diritto oppure mediante i tagliandi 2 e
-5103 (secondo il diritto vigente).
+5104 (secondo il diritto vigente).
 
-101
 102
 103
+104
 
 42
 
@@ -2639,7 +2567,7 @@ RU 1967 1329
 
 Assicurazione dei veicoli
 
-Allegato 1 104
+Allegato 1105
 
 Attestati d’assicurazione
 A. Attestati d’assicurazione per veicoli a motore
@@ -2660,7 +2588,10 @@ prof.
 
 V. nol. Mer. per.
 
-V. scuola V. sost. V. mass.Posti
+V. scuola V. sost. V.
+mass.
+
+Posti
 
 Osservazioni
 Valido dal
@@ -2675,14 +2606,14 @@ Stato d’origine
 Compagnia
 Polizza no
 Firma
-Controllo n o
+Controllo no
 Ritiro dalla circolazione
 Data
 Motivo del cambiamento
 3. Le indicazioni seguenti dell’attestato d’assicurazione devono essere compilate
 dall’assicuratore:
 
-104
+105
 
 –
 
@@ -2706,6 +2637,7 @@ Marca di fabbrica e tipo
 –
 
 Numero del telaio
+(il Cantone può rinunciarvi)
 
 –
 
@@ -2744,8 +2676,6 @@ Numero della polizza
 
 Firma dell’assicuratore
 
-(il Cantone può rinunciarvi)
-
 B. Attestato d’assicurazione per imprese e manifestazioni
 1. Gli attestati d’assicurazione sono alti 21 cm e larghi 14,8 cm (formato A5). La
 carta ha il fondo grigio.
@@ -2767,8 +2697,7 @@ C. Notificazioni agli assicuratori (art. 3a cpv. 4 lett. a e b)
 
 – Genere di veicolo
 
-– Dati relativi al detentore
-(cognome, nome, indirizzo, data di
+– Dati relativi al detentore (cognome, nome, indirizzo, data di
 nascita e Stato d’origine)
 
 – Marca di fabbrica e tipo
@@ -2796,25 +2725,25 @@ dalla circolazione)
 
 Circolazione stradale
 
-Allegato 2 105
+Allegato 2106
 
 Immatricolazione provvisoria
-A.106 Targhe
+A.107 Targhe
 1. La numerazione delle targhe dei veicoli a motore immatricolati provvisoriamente
 è indipendente da quella delle altre targhe. Questa numerazione può essere ripresa
 da capo purché sia garantito che due diversi autoveicoli o motoveicoli immatricolati
 provvisoriamente e con targhe valide aventi il medesimo numero non si trovino in
 circolazione contemporaneamente.
 2. Le targhe per l’immatricolazione provvisoria dei veicoli a motore sono di lamiera
-sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC107). L'Ufficio federale delle
+sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC108). L’Ufficio federale delle
 strade può permettere l’uso di altri materiali.
-3.108 Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il
+3.109 Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il
 numero di controllo, è apposta una striscia verticale rossa in rilievo. Le targhe dei
 veicoli non sdoganati sono inoltre muniti della lettera «Z». Sulla targa anteriore per
 gli autoveicoli e sulla targa per i motoveicoli e le motoleggere, la striscia rossa è
 larga 33 mm e alta 67 mm; sulla targa posteriore per gli autoveicoli, la striscia rossa
 è larga 36 mm e alta 75 mm.
-4. Sulla striscia rossa è inciso l'anno precedente quello di scadenza.
+4. Sulla striscia rossa è inciso l’anno precedente quello di scadenza.
 
 B. Marche di controllo
 1. Sulla striscia rossa deve essere applicata una marca di controllo che indica il numero del mese di scadenza e le due ultime cifre dell’anno di scadenza.
@@ -2825,16 +2754,16 @@ della marca di controllo con caratteri neri alti 3,3 cm e ha una larghezza di tr
 0,45 cm.
 3. Le marche di controllo sono rilasciate dei Cantoni.
 
-105
+106
 
 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 1987 628). Aggiornato giusta il n.
 I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5465).
-106 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 1987 628). Aggiornato giusta il n.
-I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5465).
-107 RS 741.51
-108 RU 1987 1388
+107 Nuovo testo giusta il n. II dell’O del 15 apr. 1987 (RU 1987 628). Aggiornato giusta il
+n. I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal 1° gen.
+1996 (RU 1995 5465).
+108 RS 741.51
+109 RU 1987 1388
 
 46
 
@@ -2848,9 +2777,9 @@ Assicurazione dei veicoli
 
 Circolazione stradale
 
-Allegato 3 109
+Allegato 3110
 
-A. Autocollanti per velocipedi 110
+A. Autocollanti per velocipedi111
 1. Gli autocollanti rilasciati quali contrassegni per velocipedi sono alti 2 cm e larghi
 4 cm. Gli angoli sono arrotondati con un raggio di 0,2 cm.
 2. I contrassegni hanno il fondo bianco. Sulla parte sinistra sono stampati tre gruppi di
@@ -2871,7 +2800,7 @@ d.
 
 l’anno di validità, i cui caratteri hanno una larghezza di tratto di 0,15 cm e
 un’altezza di 1,4 cm. Una superficie arabescata, il cui colore è stabilito ogni
-anno dall'Ufficio federale delle strade, protegge il millesimo.
+anno dall’Ufficio federale delle strade, protegge il millesimo.
 
 3. Il numero d’assicurazione a tre cifre si compone come segue:
 a.
@@ -2941,13 +2870,13 @@ Turgovia
 Giura
 26
 
-109
+110
 
 Aggiornato giusta il n. I dell’O del 24 mag. 1989 (RU 1989 1189), il n. II 6 dell’all. 1
-all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41), il n. II
-46 dell’O del 1° dic. 1997 (RU 1997 2779) e il n. 2 dell’all. 1 all’O del 2 set. 1998 (RU
-1998 2352).
-110 RU 1997 112
+all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41), il
+n. II 46 dell’O del 1° dic. 1997 (RU 1997 2779) e il n. 2 dell’all. 1 all’O del 2 set. 1998
+(RU 1998 2352).
+111 RU 1997 112
 
 48
 
@@ -2967,7 +2896,7 @@ a. Numero d’assicurazione
 b. Designazione del Cantone
 c. Numero della serie
 d. Anno di validità
-7. L'Ufficio federale delle strade può fissare altre esigenze nelle direttive, segnatamente
+7. L’Ufficio federale delle strade può fissare altre esigenze nelle direttive, segnatamente
 per quanto concerne il materiale usato per la fabbricazione del contrassegno.
 
 B. Contrassegni per i velocipedi della Confederazione
@@ -3006,9 +2935,9 @@ per i velocipedi dell’Amministrazione delle dogane (lettere ZD).
 
 Figura 2
 
-111
+112
 
-111
+112
 
 50
 
@@ -3018,7 +2947,7 @@ Assicurazione dei veicoli
 
 741.31
 
-Allegato 4 112
+Allegato 4113
 
 Esigenze minime per il rilascio di licenze
 di circolazione collettive
@@ -3081,12 +3010,12 @@ persona responsabile nell’azienda:
 complessivamente 5 anni d’attività nel ramo o in un’officina di
 riparazioni,
 
-112
+113
 
 Abrogato dal n. I dell’O del 24 mag. 1989 (RU 1989 1189). Nuovo testo giusta il n. I
-dell’O del 1° lug. 1992 (RU 1992 1338).Aggiornato giusta il n. II 6 dell'all. 1 all'O del 19
-giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41) e giusta l’art. 1 n. 6
-dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+dell’O del 1° lug. 1992 (RU 1992 1338).Aggiornato giusta il n. II 6 dell’all. 1 all’O del
+19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41) e giusta l’art. 1
+n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
 
 51
 
@@ -3105,16 +3034,19 @@ Portata dell’azienda per
 2.21
 
 una licenza di circolazione collettiva:
-importazione di almeno 20 veicoli nuovi all’anno;
 
 2.22
 
 licenze di circolazione collettive supplementari:
+
+importazione di almeno 20 veicoli nuovi all’anno;
 1 + 8y − 1
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre devono essere importati ulteriori 20 veicoli all’anno per ciascuna licenza di circolazione collettiva.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre devono essere importati ulteriori 20
+veicoli all’anno per ciascuna licenza di circolazione collettiva.
 
 2.3
 
@@ -3161,19 +3093,18 @@ vendita annua di almeno
 
 52
 
+741.31
+
 Assicurazione dei veicoli
 
 3.22
 
-741.31
-
 ulteriori licenze di circolazione collettive:
-numero di licenze di circolazione collettive ≤
-
 1 + 8y − 1
 2
 , dove y sta
 
+numero di licenze di circolazione collettive ≤
 per il numero di persone occupate come professione principale
 direttamente nel settore veicoli a motore. Inoltre devono essere venduti
 annualmente per ciascuna licenza di circolazione collettiva, ulteriori
@@ -3226,12 +3157,10 @@ una licenza di circolazione collettiva:
 lavori di riparazione rimunerati, che necessitano di corse di trasferimento
 di veicoli a motore o corse di prova, su almeno 50 veicoli all’anno;
 licenze di circolazione collettive supplementari:
-numero di licenze di circolazione collettive ≤
-
 1 + 8y − 1
 2
 , dove y sta
-
+numero di licenze di circolazione collettive ≤
 il numero delle persone occupate come professione principale direttamente
 nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
 collettiva devono essere effettuati annualmente lavori di riparazione
@@ -3338,11 +3267,14 @@ di veicoli a motore o corse di prova, su almeno 30 veicoli all’anno;
 licenze di circolazione collettive supplementari:
 1 + 8y − 1
 2
-, dove y sta per
+, dove y sta
 
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori di riparazione rimunerati, che necessitano di corse di trasferimento di veicoli a
-motore o di corse di prova, su 30 veicoli supplementari.
+per il numero delle persone occupate come professione principale
+direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di
+circolazione collettiva devono essere effettuati annualmente lavori di
+riparazione rimunerati, che necessitano di corse di trasferimento di veicoli
+a motore o di corse di prova, su 30 veicoli supplementari.
 6.3
 
 Locali dell’azienda:
@@ -3377,23 +3309,25 @@ una licenza di circolazione collettiva:
 lavori di riparazione rimunerati, che necessitano di corse di trasferimento
 di veicoli a motore o corse di prova, su almeno 30 veicoli all’anno;
 
-7.22
-
-licenze di circolazione collettive supplementari:
-
 55
 
 741.31
 
+7.22
+
 Circolazione stradale
 
+licenze di circolazione collettive supplementari:
 1 + 8y − 1
 2
-numero di licenze di circolazione collettive ≤
 , dove y sta per
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori di riparazione rimunerati, che necessitano di corse di trasferimento di veicoli a
-motore o di corse di prova, su 30 veicoli supplementari.
 
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori di riparazione
+rimunerati, che necessitano di corse di trasferimento di veicoli a motore o
+di corse di prova, su 30 veicoli supplementari.
 7.3
 
 Locali dell’azienda:
@@ -3437,27 +3371,30 @@ licenze di circolazione collettive supplementari:
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori di riparazione rimunerati, che necessitano di corse di trasferimento di veicoli a
-motore o di corse di prova, su 30 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori di riparazione
+rimunerati, che necessitano di corse di trasferimento di veicoli a motore o
+di corse di prova, su 30 veicoli supplementari.
 
 8.3
+
+56
 
 Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
 
+741.31
+
+Assicurazione dei veicoli
+
 8.4
 
 Installazioni aziendali:
 – installazioni e utensili per la riparazione di rimorchi,
 – impianto per saldare, cric.
-
-56
-
-741.31
-
-Assicurazione dei veicoli
 
 9
 
@@ -3487,8 +3424,11 @@ licenze di circolazione collettive supplementari:
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 30 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 30 veicoli supplementari.
 
 9.3
 
@@ -3523,24 +3463,25 @@ Portata dell’azienda per
 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a
 motore o corse di prova, su almeno 50 veicoli all’anno;
-
-10.22
-
-licenze di circolazione collettive supplementari:
-numero di licenze di circolazione collettive ≤
-
-1 + 8y − 1
-2
-, dove y sta per
-
 57
 
 741.31
 
+10.22
+
 Circolazione stradale
 
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
+licenze di circolazione collettive supplementari:
+1 + 8y − 1
+2
+, dove y sta per
+
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 10.3
 
 Locali dell’azienda:
@@ -3586,8 +3527,11 @@ licenze di circolazione collettive supplementari:
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 
 11.3
 
@@ -3599,14 +3543,18 @@ Locali dell’azienda:
 11.4
 
 Installazioni aziendali:
-– installazioni e utensili per officine per la verniciatura di carrozzerie,
-– cabina per verniciatura a spruzzo, impianto per miscelare i colori.
 
 58
 
 741.31
 
 Assicurazione dei veicoli
+
+–
+–
+
+installazioni e utensili per officine per la verniciatura di carrozzerie,
+cabina per verniciatura a spruzzo, impianto per miscelare i colori.
 
 12
 
@@ -3637,8 +3585,11 @@ licenze di circolazione collettive supplementari:
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 20 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 20 veicoli supplementari.
 
 12.3
 
@@ -3676,23 +3627,25 @@ una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a
 motore o corse di prova, su almeno 50 veicoli all’anno;
 
-13.22
-
-licenze di circolazione collettive supplementari:
-numero di licenze di circolazione collettive ≤
-
-1 + 8y − 1
-2
-, dove y sta per
-
 59
 
 741.31
 
+13.22
+
 Circolazione stradale
 
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
+licenze di circolazione collettive supplementari:
+1 + 8y − 1
+2
+, dove y sta per
+
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 13.3
 
 Locali dell’azienda:
@@ -3735,16 +3688,25 @@ licenze di circolazione collettive supplementari:
 1 + 8y − 1
 2
 , dove y sta per
-numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
 
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 14.3
+
+60
 
 Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
+
+741.31
+
+Assicurazione dei veicoli
 
 14.4
 
@@ -3752,12 +3714,6 @@ Installazioni aziendali:
 – installazioni e utensili per officina per il controllo della geometria,
 – apparecchio ottico per la misurazione assiale, elevatore o buca,
 apparecchio per controllare la geometria (piastra graduata).
-
-60
-
-741.31
-
-Assicurazione dei veicoli
 
 15
 
@@ -3791,8 +3747,11 @@ licenze di circolazione collettive supplementari:
 , dove y sta per
 
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 15.3
 
 Locali dell’azienda:
@@ -3826,24 +3785,25 @@ Portata dell’azienda per
 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a
 motore o corse di prova, su almeno 50 veicoli all’anno;
-
-16.22
-
-licenze di circolazione collettive supplementari:
-numero di licenze di circolazione collettive ≤
-
-1 + 8y − 1
-2
-, dove y sta per
-
 61
 
 741.31
 
+16.22
+
 Circolazione stradale
 
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
+licenze di circolazione collettive supplementari:
+1 + 8y − 1
+2
+, dove y sta per
+
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 16.3
 
 Locali dell’azienda:
@@ -3886,10 +3846,13 @@ licenze di circolazione collettive supplementari:
 1 + 8y − 1
 2
 , dove y sta per
-numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere effettuati annualmente lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o di
-corse di prova su 50 veicoli supplementari.
 
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere effettuati annualmente lavori rimunerati che
+necessitano di corse di trasferimento di veicoli a motore o di corse di prova
+su 50 veicoli supplementari.
 17.3
 
 Locali dell’azienda:
@@ -3937,8 +3900,10 @@ licenze di circolazione collettive supplementari:
 2
 , dove y sta per
 numero di licenze di circolazione collettive ≤
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva il parco di veicoli dell’azienda deve comprendere
-30 veicoli supplementari.
+il numero delle persone occupate come professione principale direttamente
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva il parco di veicoli dell’azienda deve comprendere 30 veicoli
+supplementari.
 
 18.3
 
@@ -3976,20 +3941,20 @@ collaudo di almeno 20 veicoli all’anno;
 19.22
 
 licenze di circolazione collettive supplementari:
-numero di licenze di circolazione collettive ≤
-
 1 + 8y − 1
 2
 , dove y sta per
 
+numero di licenze di circolazione collettive ≤
+il numero delle persone occupate come professione principale direttamente
 63
 
 741.31
 
 Circolazione stradale
 
-il numero delle persone occupate come professione principale direttamente nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione collettiva devono essere collaudati annualmente 20 veicoli
-supplementari.
+nel settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione
+collettiva devono essere collaudati annualmente 20 veicoli supplementari.
 19.3
 
 Locali dell’azienda:
@@ -4017,9 +3982,9 @@ Assicurazione dei veicoli
 
 741.31
 
-Allegato 5 113
+Allegato 5114
 
-113
+114
 
 Abrogato dal n. II del DCF del 5 set. 1967 (RU 1967 1329).
 
