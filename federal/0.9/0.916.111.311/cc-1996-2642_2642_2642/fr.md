@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20020701-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les céréales de 1995
 
 0.916.111.311
 
-(Etat le 11 février 2003)
+(Etat le 2 septembre 2003)
 
 Préambule
 Les signataires du présent Accord,
@@ -868,8 +868,8 @@ ont signé la présente Convention à la date qui figure en regard de leur signa
 
 6
 
-Prorogée par les D du Conseil international des céréales du 9 juin 1999 et du 13 juin
-2001 jusqu’au 30 juin 1999, 30 juin 2001 et 30 juin 2003 (voir RO 2002 458 4109).
+Prorogée jusqu'au 30 juin 2005 par la D du Conseil international des céréales du 25 juin
+2003 (voir RO 2003 3232).
 
 17
 
@@ -2256,7 +2256,8 @@ année en notifiant son retrait par écrit au dépositaire au moins quatre-vingt
 d’aucune des obligations résultant de la présente Convention et non exécutées avant la fin de ladite année. Ce membre avise simultanément le Comité
 de la décision qu’il a prise.
 
-Prorogée jusqu'au 30 juin 2003 par la D du Comité de l'aide alimentaire (RO 2003 290).
+Prorogée jusqu’au 30 juin 2005 par la D du Comité de l’aide alimentaire du 24 juin 2003
+(RO 2003 3232).
 
 Ac. international sur les céréales
 

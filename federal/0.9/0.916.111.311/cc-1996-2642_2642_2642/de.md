@@ -4,19 +4,18 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20020701-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Internationales Getreide-Abkommen
-von 1995
-
 0.916.111.311
 
-(Stand am 11. Februar 2003)
+Internationales Getreide-Abkommen
+von 1995
+(Stand am 2. September 2003)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -485,8 +484,6 @@ der Einfuhrmitglieder auf die Liste der Ausfuhrmitglieder übertragen wird.
 (6) Die Verteilung der Stimmen der Ausfuhr- und Einfuhrmitglieder wird vom Rat
 überprüft, sobald die Listen der Ausfuhr- und Einfuhrmitglieder nach Absatz 4 oder
 5 geändert werden. Eine Neuaufteilung der Stimmen aufgrund dieses Absatzes erfolgt unter den in Absatz 3 festgesetzten Bedingungen.
-(7) Wird eine Regierung Vertragspartei dieses Übereinkommens oder hört sie auf,
-Vertragspartei des Übereinkommens zu sein, so teilt der Rat die Stimmen der ande-
 
 9
 
@@ -494,7 +491,8 @@ Vertragspartei des Übereinkommens zu sein, so teilt der Rat die Stimmen der and
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-ren Ausfuhr- bzw. Einfuhrmitglieder im Verhältnis der jedem Mitglied zustehenden
+(7) Wird eine Regierung Vertragspartei dieses Übereinkommens oder hört sie auf,
+Vertragspartei des Übereinkommens zu sein, so teilt der Rat die Stimmen der anderen Ausfuhr- bzw. Einfuhrmitglieder im Verhältnis der jedem Mitglied zustehenden
 Stimmenzahl vorbehältlich der in Absatz 3 festgesetzten Bedingungen neu auf.
 (8) Ein Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und ein Einfuhrmitglied
 kann ein anderes Einfuhrmitglied ermächtigen, bei einer oder mehreren Sitzungen
@@ -526,19 +524,19 @@ der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen.
 (2) Ohne Präjudiz für die volle Handlungsfreiheit jedes Mitglieds bei der Festlegung
 und Durchführung seiner Agrar- und Preispolitik verpflichtet sich jedes Mitglied,
 sämtliche aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse als bindend anzuerkennen.
-Art. 15
-
-Der Exekutivausschuss
-
-(1) Der Rat setzt einen Exekutivausschuss ein, der aus höchstens sechs jährlich von
-den Ausfuhrmitgliedern zu wählenden Ausfuhrmitgliedern und höchstens acht jährlich von den Einfuhrmitgliedern zu wählenden Einfuhrmitgliedern besteht. Der Rat
 
 10
 
 Internationales Getreide-Abkommen
 
+Art. 15
+
 0.916.111.311
 
+Der Exekutivausschuss
+
+(1) Der Rat setzt einen Exekutivausschuss ein, der aus höchstens sechs jährlich von
+den Ausfuhrmitgliedern zu wählenden Ausfuhrmitgliedern und höchstens acht jährlich von den Einfuhrmitgliedern zu wählenden Einfuhrmitgliedern besteht. Der Rat
 ernennt den Vorsitzenden des Exekutivausschusses und kann einen stellvertretenden
 Vorsitzenden ernennen.
 (2) Der Exkutivausschuss ist dem Rat verantwortlich und arbeitet nach dessen allgemeinen Weisungen. Er hat die Befugnisse und nimmt die Aufgaben wahr, die ihm
@@ -568,17 +566,18 @@ Ausschusses dies für angemessen hält.
 (3) Der Ausschuss prüft ständig alle Umstände, welche die Weltgetreidewirtschaft
 beeinflussen, und berichtet den Mitgliedern darüber. Der Ausschuss berücksichtigt
 bei seiner Prüfung alle von einem Mitglied des Rates vorgelegten einschlägigen Angaben.
-(4) Der Ausschuss ergänzt die Anweisungen des Rates zur Unterstützung des Sekretariats bei der Ausführung der in Artikel 3 vorgesehenen Arbeiten.
-(5) Der Ausschuss nimmt nach Massgabe der einschlägigen Artikel dieses Übereinkommens sowie zu allen Fragen Stellung, die der Rat oder der Exekutivausschuss an
-ihn verweist.
+(4) Der Ausschuss ergänzt die Anweisungen des Rates zur Unterstützung des
+Sekretariats bei der Ausführung der in Artikel 3 vorgesehenen Arbeiten.
 
 11
 
 0.916.111.311
 
-Art. 17
-
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
+(5) Der Ausschuss nimmt nach Massgabe der einschlägigen Artikel dieses Übereinkommens sowie zu allen Fragen Stellung, die der Rat oder der Exekutivausschuss an
+ihn verweist.
+Art. 17
 
 Das Sekretariat
 
@@ -614,18 +613,19 @@ Sonderorganisationen in bezug auf zwischenstaatliche Rohstoff-Übereinkünfte ni
 vereinbar ist, so gilt diese Unvereinbarkeit als ein Umstand, der die Durchführung
 des Übereinkommens behindert; in diesem Fall findet das Verfahren nach Artikel 32
 Anwendung.
+
+12
+
+Internationales Getreide-Abkommen
+
 Art. 20
+
+0.916.111.311
 
 Vorrechte und Immunitäten
 
 (1) Der Rat besitzt Rechtspersönlichkeit. Er hat insbesondere die Fähigkeit, Verträge
 zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben und zu veräussern sowie gerichtliche Verfahren einzuleiten.
-12
-
-Internationales Getreide-Abkommen
-
-0.916.111.311
-
 (2) Die Rechtsstellung, Vorrechte und Immunitäten des Rates im Hoheitsgebiet des
 Vereinigten Königreichs bestimmen sich weiterhin nach dem am 28. November
 1968 in London unterzeichneten Abkommen über den Sitz zwischen der Regierung
@@ -666,17 +666,18 @@ jedem Mitglied für das betreffende Rechnungsjahr zu zahlenden Beitrag fest.
 (4) Der erste Beitrag eines Mitglieds, das diesem Übereinkommen nach Artikel 27
 Absatz 2 beitritt, wird auf der Grundlage der diesem Mitglied als Bedingung für seinen Beitritt vom Rat zugeteilten Stimmenzahl und dem zum Zeitpunkt des Beitritts
 für das laufende Rechnungsjahr verbleibenden Zeitabschnitt festgesetzt, ohne dass
-jedoch die für das laufende Rechnungsjahr für die anderen Mitglieder festgesetzten
-Beiträge geändert werden.
-(5) Die Beiträge sind sofort nach Festsetzung zu zahlen.
-(6) Hat ein Mitglied binnen sechs Monaten nach dem Tag, an dem sein Beitrag nach
-Absatz 5 fällig ist, seinen vollen Beitrag nicht bezahlt, so ersucht der Exekutiv13
+
+13
 
 0.916.111.311
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-direktor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied
+jedoch die für das laufende Rechnungsjahr für die anderen Mitglieder festgesetzten
+Beiträge geändert werden.
+(5) Die Beiträge sind sofort nach Festsetzung zu zahlen.
+(6) Hat ein Mitglied binnen sechs Monaten nach dem Tag, an dem sein Beitrag nach
+Absatz 5 fällig ist, seinen vollen Beitrag nicht bezahlt, so ersucht der Exekutivdirektor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied
 seinen Beitrag binnen sechs Monaten nach dem Ersuchen des Exekutivdirektors
 noch nicht bezahlt, so wird sein Stimmrecht im Rat und im Exekutivausschuss so
 lange entzogen, bis der volle Beitrag entrichtet ist.
@@ -709,20 +710,20 @@ Depositar
 (2) Der Depositar notifiziert allen Unterzeichnerregierungen und beitretenden Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung und vorläufige
 Anwendung dieses Übereinkommens und jeden Beitritt zu demselben sowie alle
 nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
-Art. 24
-
-Unterzeichnung
-
-Dieses Übereinkommen liegt für die im Anhang aufgeführten Regierungen vom
-1. Mai 1995 bis zum 30. Juni 1995 am Sitz der Vereinten Nationen zur Unterzeichnung auf.
 
 14
 
 Internationales Getreide-Abkommen
 
-Art. 25
+Art. 24
 
 0.916.111.311
+
+Unterzeichnung
+
+Dieses Übereinkommen liegt für die im Anhang aufgeführten Regierungen vom
+1. Mai 1995 bis zum 30. Juni 1995 am Sitz der Vereinten Nationen zur Unterzeichnung auf.
+Art. 25
 
 Ratifikation, Annahme, Genehmigung
 
@@ -756,10 +757,7 @@ Art. 28
 Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am 1. Juli 1995 in Kraft, wenn bis zum 30. Juni
-1995 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige Anwendung für in Teil A des Anhangs aufgeführte Regierungen hinterlegt worden sind, die über mindestens 88 v. H. aller in Teil A des
-Anhangs angegebenen Stimmen verfügen.
-(2) Tritt dieses Übereinkommen nicht nach Absatz 1 in Kraft, so können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder
-Erklärungen über die vorläufige Anwendung hinterlegt haben, in gegenseitigem
+1995 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige Anwendung für in Teil A des Anhangs aufgeführte
 
 15
 
@@ -767,6 +765,10 @@ Erklärungen über die vorläufige Anwendung hinterlegt haben, in gegenseitigem
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+Regierungen hinterlegt worden sind, die über mindestens 88 v. H. aller in Teil A des
+Anhangs angegebenen Stimmen verfügen.
+(2) Tritt dieses Übereinkommen nicht nach Absatz 1 in Kraft, so können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder
+Erklärungen über die vorläufige Anwendung hinterlegt haben, in gegenseitigem
 Einvernehmen beschliessen, dass es zwischen ihnen in Kraft treten soll, oder andere
 Massnahmen treffen, die sie aufgrund der Lage für erforderlich halten.
 Art. 29
@@ -805,14 +807,15 @@ Art. 32
 (1) Der Rat kann durch besondere Abstimmung den Mitgliedern eine Änderung dieses Übereinkommens empfehlen. Die Änderung wird einhundert Tage nach dem
 Zeitpunkt, zu dem die Annahmenotifikationen von Ausfuhrmitgliedern, die über
 zwei Drittel der Stimmen der Ausfuhrmitglieder verfügen, und von Einfuhrmitgliedern, die über zwei Drittel der Stimmen der Einfuhrmitglieder verfügen, beim Depositar eingegangen sind, oder von einem vom Rat durch besondere Abstimmung zu
-beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen, innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so
-gilt sie als zurückgenommen. Der Rat macht dem Depositar die notwendigen Mitteilungen zu der Feststellung, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung wirksam zu machen.
+beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen,
 16
 
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
+innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so
+gilt sie als zurückgenommen. Der Rat macht dem Depositar die notwendigen Mitteilungen zu der Feststellung, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung wirksam zu machen.
 (2) Ein Mitglied, für das bis zu dem Zeitpunkt, zu dem eine Änderung wirksam
 wird, deren Annahme nicht notifiziert worden ist, hört mit diesem Zeitpunkt auf,
 Vertragspartei dieses Übereinkommens zu sein, sofern es nicht dem Rat überzeugend dargelegt hat, dass die Annahme wegen Schwierigkeiten bei der Durchführung
@@ -841,9 +844,8 @@ Die Präambel des Internationalen Getreideabkommens von 1995 ist Bestandteil die
 
 9
 
-Verlängert bis zum 30. Juni 1999, 30. Juni 2001 sowie 30. Juni 2003 durch Beschlüsse
-des Internationalen Getreiderats vom 9. Juni 1999 und 13. Juni 2001 (siehe AS 2002
-4109).
+Verlängert bis zum 30. Juni 2005 durch Beschluss des Internationalen Getreiderats vom
+25. Juni 2003 (siehe AS 2003 3232).
 
 17
 
@@ -1740,7 +1742,8 @@ die mit diesem Übereinkommen im Einklang stehen.
 
 c)
 
-Die Mitglieder sollten die begünstigten Regierungen und die jeweilige Zivilbevölkerung darin unterstützen, ihre Möglichkeiten zur Planung und
+Die Mitglieder sollten die begünstigten Regierungen und die jeweilige
+Zivilbevölkerung darin unterstützen, ihre Möglichkeiten zur Planung und
 Verwirklichung von Ernährungssicherungsstrategien zu verbessern, um die
 Wirkung von Nahrungsmittelhilfeprogrammen zu steigern, und erforderlichenfalls einen Beitrag dazu leisten.
 
@@ -2133,8 +2136,8 @@ Ablauf des Jahres an den Verwahrer gerichtete schriftliche Rücktrittsanzeige
 von diesem Übereinkommen zurücktreten. Es wird dadurch nicht von den
 Verpflichtungen aus dem Übereinkommen befreit, die bis zum Ende des betreffenden Jahres noch nicht erfüllt sind. Das Mitglied unterrichtet den Ausschuss gleichzeitig von der von ihm getroffenen Massnahme.
 
-Verlängert bis zum 30. Juni 2003 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
-(AS 2003 290).
+Verlängert bis zum 30. Juni 2005 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
+vom 24. Juni 2003 (AS 2003 3232).
 
 Internationales Getreide-Abkommen
 
