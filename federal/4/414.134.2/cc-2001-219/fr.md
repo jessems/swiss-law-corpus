@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/219"
 title: "Ordonnance du 13 décembre 1999 sur la postformation à l'Ecole polytechnique fédérale de Lausanne"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20000101-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur la postformation à l’Ecole polytechnique fédérale
 de Lausanne
-de 13 décembre 1999 (Etat le 19 juin 2001)
+de 13 décembre 1999 (Etat le 10 septembre 2002)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne,
 vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF1,
@@ -135,18 +135,31 @@ c.
 le cours de formation continue:
 enseignement de courte durée à caractère spécialisé.
 
-Art. 4
+Art. 45
 
 Compétences et organisation
 
-1 La vice-présidence et direction de la formation est responsable de la postformation.
-2 En règle générale, les enseignements de postformation, habilités par la vice-prési-
+1 Le vice-président pour la formation est responsable de la postformation. Sur pré-
 
-dence et direction de la formation, sont conçus et réalisés sous la responsabilité
-d’une professeure ou d’un professeur.
-3 La direction des affaires académiques:
+avis du doyen de la postformation, le vice-président pour la formation approuve les
+règlements des programmes d’études postgrades. Il notifie les décisions d’admission
+aux cycles et cours postgrades.
+
+5
 
 2
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er juillet 2002
+(RO 2002 2764).
+
+Postformation à l'Ecole polytechnique fédérale de Lausanne
+
+414.134.2
+
+2 En règle générale, les enseignements de postformation, habilités par le vice-prési-
+
+dent pour la formation, sont conçus et réalisés sous la responsabilité d’un professeur.
+3 Le doyen de la postformation:
 
 a.
 
@@ -156,21 +169,17 @@ b.
 
 se prononce sur l’admissibilité des candidats;
 
-Postformation à l'Ecole polytechnique fédérale de Lausanne
-
-414.134.2
-
 c.
 
-approuve, conjointement avec la vice-présidence et direction de la formation, les règlements des études des programmes postgrades;
+se prononce sur la forme à donner aux diplômes, certificats et attestations;
 
 d.
 
-se prononce, conjointement avec la vice-présidence et direction de la formation, sur la forme à donner aux diplômes, certificats et attestations;
+se prononce sur l’affectation des finances de cours et autres taxes afférentes
+aux études postgrades.
 
-e.
-
-assure la perception des finances de cours et autres taxes afférentes aux études postgrades.
+4 Le service académique assure la perception des finances de cours et autres taxes
+afférentes aux études postgrades.
 
 Art. 5
 
@@ -182,15 +191,15 @@ taires existants ou ad hoc.
 2 Les programmes organisés en partenariat doivent faire l’objet de conventions spécifiques approuvées et signées par les directions des institutions partenaires.
 3 Sur proposition des responsables de programmes de postformation, des éléments
 
-de formation organisés par les institutions partenaires peuvent être validés par la
-vice-présidence et direction de la formation comme modules EPFL équivalents et
-intégrés dans les programmes concernés.
+de formation organisés par les institutions partenaires peuvent être validés par le
+doyen de la postformation comme modules EPFL équivalents et intégrés dans les
+programmes concernés.6
 Art. 6
 
 Finances de cours et autres taxes
 
 Les finances de cours et autres taxes, ainsi que d’éventuelles dispenses, sont réglées
-par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF5.
+par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF7.
 
 Section 2
 
@@ -207,6 +216,19 @@ satisfaisant pas à ces conditions d’admissibilité mais témoignant d’un ni
 qualification élevé peuvent, à titre exceptionnel, être déclarés admissibles.
 2 Accès des diplômés HES aux études postgrades EPFL:
 
+6
+7
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er juillet 2002
+(RO 2002 2764).
+RS 414.131.7
+
+3
+
+414.134.2
+
+Haute école
+
 a.
 
 les cycles postgrades sont accessibles aux diplômés HES sur dossier. Des
@@ -222,17 +244,7 @@ les cours postgrades sont ouverts aux diplômés HES.
 supplémentaires telles que des connaissances et qualifications particulières requises
 des candidats, à la disponibilité de l’encadrement ou à la capacité des installations,
 ainsi qu’à la composition de l’assistance en fonction des profils et parcours professionnels des candidats.
-5
-
-RS 414.131.7
-
-3
-
-414.134.2
-
 Art. 8
-
-Haute école
 
 Plans d’études, contrôle des connaissances acquises
 
@@ -272,6 +284,12 @@ travail postgrade. Ce diplôme précise le domaine étudié.
 2 L’EPFL délivre un certificat de spécialisation postgrade, précisant le domaine étudié, aux participants ayant été admis comme étudiants réguliers, ayant satisfait aux
 modalités fixées par le règlement du contrôle des études :
 
+4
+
+Postformation à l'Ecole polytechnique fédérale de Lausanne
+
+414.134.2
+
 a.
 
 d’un cycle postgrade complet, mais n’ayant pas réalisé de travail postgrade,
@@ -286,13 +304,7 @@ directeur du cycle ou du cours une attestation de participation mentionnant l’
 et la durée des modules suivis et, le cas échéant, les résultats obtenus dans le cadre
 du contrôle des connaissances acquises.
 
-4
-
-Postformation à l'Ecole polytechnique fédérale de Lausanne
-
 Section 3
-
-414.134.2
 
 Formation continue
 

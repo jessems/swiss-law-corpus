@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/219"
 title: "Ordinanza del 13 dicembre 1999 sulla postformazione presso il Politecnico di Losanna"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20000101-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di Losanna
 
 414.134.2
 
-del 13 dicembre 1999 (Stato 19 giugno 2001)
+del 13 dicembre 1999 (Stato 10 settembre 2001)
 
 La Direzione del Politecnico federale di Losanna,
 visto l’articolo 28 capoverso 4 lettera a della legge federale del 4 ottobre 19911
@@ -134,20 +134,34 @@ c.
 corsi di perfezionamento:
 offerte di insegnamenti specializzati di breve durata.
 
-Art. 4
+Art. 45
 
 Competenze ed organizzazione
 
-1 Il direttore per la formazione è responsabile della postformazione.
+1 Il vicepresidente dell’insegnamento è responsabile della postformazione. D’intesa
+
+con il decano della postformazione, il vicepresidente dell’insegnamento approva i
+regolamenti di studio dei programmi di postformazione. Egli notifica le decisioni
+concernenti l’ammissione ai cicli e ai corsi di postformazione.
 2 Di regola, un professore è responsabile della progettazione e dell’esecuzione delle
-postformazioni approvate dal direttore per la formazione.
-3 La direzione per gli affari accademici:
+postformazioni approvate dal vicepresidente dell’insegnamento.
+
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2764).
+
+Postformazione presso il Politecnico federale di Losanna
+
+414.134.2
+
+3 Il decano della postformazione:
+
 a.
 
-decide in merito al riconoscimento ed all’equiparazione dei diplomi universitari presentati dai candidati;
+decide in merito al riconoscimento e all’equiparazione dei diplomi universitari presentati dai candidati;
 
 b.
 
@@ -155,22 +169,15 @@ decide sull’ammissibilità dei candidati;
 
 c.
 
-approva insieme al direttore per la formazione i regolamenti di studio dei
-programmi di postformazione;
-
-Postformazione presso il Politecnico federale di Losanna
-
-414.134.2
+decide sulla forma di diplomi, certificati e attestati;
 
 d.
 
-decide insieme al direttore per la formazione sulla forma di titoli, certificati
-ed attestati;
+decide sulla destinazione delle quote d’iscrizione ai corsi e delle altre tasse
+per la postformazione.
 
-e.
-
-assicura che siano versate le quote di iscrizione al corso e le altre tasse per la
-postformazione.
+4 Il servizio accademico assicura che siano versate le quote d’iscrizione ai corsi e le
+altre tasse per la postformazione.
 
 Art. 5
 
@@ -182,17 +189,15 @@ universitarie già esistenti o create a tale scopo.
 2 I programmi organizzati in collaborazione devono essere trattati in convenzioni
 
 specifiche autorizzate e firmate dalla direzione degli istituti interessati.
-3 Dietro
+3 Dietro proposta dei responsabili dei programmi di postformazione, i blocchi
+d’insegnamento offerti dalle istituzioni partner possono essere riconosciuti dal decano della postformazione quali moduli PFL equivalenti ed integrati nei rispettivi programmi.6
 
-proposta dei responsabili dei programmi di postformazione, i blocchi
-d’insegnamento offerti dalle istituzioni partner possono essere riconosciuti dal direttore per la formazione quali moduli PFL equivalenti ed integrati nei rispettivi
-programmi.
 Art. 6
 
 Quote di iscrizione e altre tasse
 
 Le quote di iscrizione, le altre tasse ed eventuali dispense sono rette dall’ordinanza
-del 31 maggio 19955 sulle tasse riscosse nel settore dei Politecnici federali.
+del 31 maggio 19957 sulle tasse riscosse nel settore dei Politecnici federali.
 
 Sezione 2: Studi post lauream
 Art. 7
@@ -207,10 +212,23 @@ soddisfano questi requisiti, ma che possono dimostrare un alto livello di qualif
 
 a.
 
+6
+7
+
 i diplomati SUP possono essere ammessi ad uno studio post lauream in base
 ai dati del curriculum; tuttavia possono essere richieste conoscenze specifiche necessarie allo studio in questione;
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2764).
+RS 414.131.7
+
+3
+
+414.134.2
+
 b.
+
+Scuola universitaria
 
 i corsi post lauream sono aperti a diplomati SUP.
 
@@ -220,18 +238,7 @@ zione degli studi o del corso può far dipendere l’ammissione da condizioni su
 possibilità di assistenza a disposizione o dalla capacità dell’infrastruttura e dalla
 composizione dell’uditorio conformemente al profilo ed al curriculum professionali
 dei candidati.
-
-5
-
-RS 414.131.7
-
-3
-
-414.134.2
-
 Art. 8
-
-Scuola universitaria
 
 Piani di studio; riscontro delle conoscenze acquisite
 
@@ -269,6 +276,8 @@ lavoro post lauream. Il certificato precisa la materia di studio.
 studio ai partecipanti che sono stati ammessi quali studenti regolari e che hanno
 soddisfatto le condizioni del regolamento di controllo degli studi:
 
+4
+
 a.
 
 di un ciclo di studi post lauream completo senza lavoro post lauream;
@@ -277,22 +286,20 @@ b.
 
 di un corso post lauream completo.
 
+Postformazione presso il Politecnico federale di Losanna
+
+414.134.2
+
 3 Chi abbia frequentato un ciclo di studi o un corso intero o in parte può chiedere al
 
 responsabile del ciclo di studi o del corso un attestato di partecipazione in cui si
 menzionano il titolo e la durata dei moduli frequentati e, se del caso, i risultati ottenuti nell’ambito del controllo delle conoscenze acquisite.
 
-4
-
-Postformazione presso il Politecnico federale di Losanna
-
-414.134.2
-
 Sezione 3: Perfezionamento
 Art. 11
-1 I corsi di perfezionamento sono destinati ai titolari di un diploma universitario co-
+1 I corsi di perfezionamento sono destinati ai titolari di un diploma universitario
 
-me pure ad esperti qualificati.
+come pure ad esperti qualificati.
 2 I responsabili dei corsi di perfezionamento decidono in merito all’ammissione dei
 
 partecipanti il cui numero può essere limitato in base alla capienza.
