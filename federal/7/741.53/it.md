@@ -4,56 +4,86 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordinanza del 23 agosto 2000 concernente il registro delle autorizzazioni a condurre"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20001001-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.53
 Ordinanza
-concernente il registro provvisorio delle autorizzazioni
-a condurre
-del 23 agosto 2000 (Stato 26 settembre 2000)
+concernente il registro delle autorizzazioni a condurre1
+del 23 agosto 2000 (Stato 22 ottobre 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 25 capoverso 2 lettera d della legge federale del 19 dicembre 19581
-sulla circolazione stradale;
+visto l’articolo 104c della legge federale del 19 dicembre 19582 sulla circolazione
+stradale;
 visti gli articoli 7 capoverso 2, 16 capoverso 2 e 36 capoverso 1 della legge federale
-del 19 giugno 19922 sulla protezione dei dati (LPD),
+del 19 giugno 19923 sulla protezione dei dati (LPD),4
 ordina:
 
-Art. 1
+Art. 15
 
 Oggetto
 
-1 La presente ordinanza disciplina la creazione e l’esercizio a titolo sperimentale di
+1 L’Ufficio federale delle strade (Ufficio federale) tiene un registro automatizzato
 
-un registro automatizzato provvisorio delle autorizzazioni a condurre (registro), in
-vista dell’introduzione del registro definitivo delle autorizzazioni a condurre
-(FABER).
-2 Il registro serve al rilascio di licenze per allievo conducente, licenze di condurre e
+delle autorizzazioni a condurre (FABER) in collaborazione con i Cantoni e il Principato del Liechtenstein.
+2 FABER serve al rilascio di licenze per allievo conducente, licenze di condurre e
 
-licenze per maestri conducenti.
-Art. 2
-
-Introduzione del registro provvisorio
-
-1 L’Ufficio federale delle strade (Ufficio federale) crea il registro in collaborazione
-
-con i Cantoni.
-2 Esso testa il sistema con ogni Cantone e, una volta terminato con successo tale test,
-
-riprende i dati cantonali. A partire da questo momento, il Cantone interessato aggiorna i propri dati nel registro.
+licenze per maestri conducenti, al controllo delle autorizzazioni a condurre civili e
+militari nonché all’elaborazione di una statistica delle autorizzazioni a condurre.
+Art. 26
 Art. 3
 
-Contenuto del registro
+Contenuto di FABER7
 
-Nel registro sono raccolti i seguenti dati:
+In FABER sono raccolti i seguenti dati:8
 a.
 
 Dati per l’identificazione principale:
 1. numero di identificazione personale (NIP) assegnato dal sistema,
-2. identificazione del registro cantonale;
+2.9 identificazione del registro cantonale o del Principato del Liechtenstein;
+
+RU 2000 2300
+1
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+2
+RS 741.01
+3
+RS 235.1
+4
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+5
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+6
+Abrogato dal n. I dell’O del 3 lug. 2002 (RU 2002 3316).
+7
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+8
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+9
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+
+1
+
+741.53
+
+10
+11
+12
+13
+14
+15
+
+2
+
+Circolazione stradale
 
 b
 
@@ -61,38 +91,15 @@ Dati personali:
 1. cognome,
 2. cognome alla nascita,
 3. nome(i),
-
-RU 2000 2300
-1
-RS 741.01
-2
-RS 235.1
-
-1
-
-741.53
-
-Circolazione stradale
-
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
-sesso,
-data di nascita,
-lingua in cui è stata rilasciata la licenza di condurre,
-luogo di origine/di nascita,
-nazionalità,
-foto formato passaporto digitalizzata (specimen),
-data di inserimento della foto formato passaporto digitalizzata (specimen),
-firma digitalizzata (specimen),
-data di inserimento della firma digitalizzata (specimen);
+4. sesso,
+5. data di nascita,
+6. lingua in cui è stata rilasciata la licenza di condurre,
+7. luogo di origine/di nascita,
+8. nazionalità,
+9.10 foto formato passaporto digitalizzata,
+10.11 data di inserimento della foto formato passaporto digitalizzata,
+11.12 firma digitalizzata,
+12.13 data di inserimento della firma digitalizzata;
 
 c.
 
@@ -104,7 +111,7 @@ Indirizzo:
 d.
 
 Informazioni di controllo;
-1. data della prima registrazione dei dati nel registro,
+1.14 data della prima registrazione dei dati in FABER,
 2. data dell’ultima modifica;
 
 e.
@@ -116,12 +123,34 @@ Dati relativi alla licenza:
 4. numero della carta vergine, sulla licenza di condurre in formato carta di
 credito (specimen),
 5. data di rilascio,
-6. autorità di rilascio (Cantone),
+6.15 autorità di rilascio (Cantone o Principato del Liechtenstein),
 7. data di scadenza,
 8. dati supplementari,
-9. data dell’ultima visita medica di controllo,
-10. data della prossima visita medica di controllo;
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
 
+Registro delle autorizzazioni a condurre
+
+741.53
+
+9. data dell’ultima visita medica di controllo,
+10. data della prossima visita medica di controllo,
+11.16 attuali revoche di licenze, rifiuti, divieti di far uso e divieti di circolare
+disposti dalle autorità svizzere e del Principato del Liechtenstein,
+12.17 attuali revoche di licenze, rifiuti, divieti di far uso e divieti di circolare
+disposti da autorità estere nei confronti di persone titolari di licenze per
+allievo conducente o di licenze di condurre estere e aventi il domicilio
+in Svizzera o nel Principato del Liechtenstein;
 f.
 
 Dati relativi alla categoria:
@@ -129,44 +158,78 @@ Dati relativi alla categoria:
 2. data dell’esame,
 3. luogo dell’esame (Cantone o Stato),
 4. data di scadenza,
-5. limitazioni.
+5. limitazioni,
+6.18 attuali revoche, rifiuti e divieti di far uso di singole categorie disposti
+dalle autorità svizzere o del Principato del Liechtenstein,
+7.19 attuali revoche, rifiuti e divieti di far uso di singole categorie disposti
+da autorità estere nei confronti di persone titolari di licenze per allievo
+conducente o di licenze di condurre estere e aventi il domicilio in Svizzera o nel Principato del Liechtenstein.
 
 Art. 4
 
 Autorità partecipanti e competenze
 
-1 Le autorità cantonali competenti per il rilascio delle licenze per allievo conducente,
+1 Le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio
 
-delle licenze di condurre e delle licenze per maestro conducente raccolgono e modificano nei propri sistemi tutti i dati di cui all’articolo 3, e li trasmettono in seguito al
-registro.
-2
+delle licenze per allievo conducente, delle licenze di condurre e delle licenze per
+maestro conducente raccolgono e modificano nei propri sistemi tutti i dati di cui
+all’articolo 3 e li trasmettono in seguito a FABER.20
+1bis
 
-Registro provvisorio delle autorizzazioni a condurre
+Le polizie stradali della Svizzera e del Principato del Liechtenstein nonché gli
+organi doganali incaricati di compiti di polizia stradale registrano immediatamente
+in FABER il ritiro di una licenza di condurre e i divieti di circolare emanati sul
+posto (art. 3 lett. e n. 11 e 12 nonché lett. f n. 6 e 7).21
+1ter
 
-741.53
-
+La registrazione di cui al capoverso 1bis si cancella automaticamente dopo
+10 giorni, sempre che l’autorità competente per il ritiro non abbia apportato modifiche.22
 2 Il Controllo federale dei veicoli tratta i dati relativi alle autorizzazioni a condurre
 
 militari.
-3 L’Ufficio federale verifica la completezza e l’attendibilità dei dati e delle modifiche inseriti.
-4 In caso di iscrizioni incomplete o inesatte, esso incarica il servizio che le ha inse-
+16
+17
+18
+19
+20
+21
+22
 
-rite nel sistema di procedere alla loro correzione, completamento o cancellazione
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+
+3
+
+741.53
+
+Circolazione stradale
+
+3 L’Ufficio federale verifica la completezza e l’attendibilità dei dati e delle modifiche inseriti.
+4 In caso di iscrizioni incomplete o inesatte, esso incarica il servizio che le ha inserite nel sistema di procedere alla loro correzione, completamento o cancellazione
 oppure effettua esso stesso i necessari adattamenti, previa consultazione del servizio.
+
 Art. 5
 
 Autorizzazione di accesso e consultazione dei dati
 
-Solo l’Ufficio federale, il Controllo federale dei veicoli e le autorità cantonali competenti per il rilascio e la revoca delle licenze per allievo conducente, delle licenze
-di condurre e delle licenze per maestro conducente possono consultare i dati inserendo:
+1 Solo l’Ufficio federale, il Controllo federale dei veicoli, le autorità cantonali e del
+
+Principato del Liechtenstein competenti per il rilascio e le revoca delle licenze per
+allievo conducente, delle licenze di condurre e delle licenze per maestro conducente
+nonché le autorità preposte al perseguimento penale e le autorità giudiziarie penali
+nell’ambito di procedimenti relativi a infrazioni della legislazione sulla circolazione
+stradale possono consultare i dati completi inserendo:23
 a.
 
 il numero di identificazione personale (NIP);
 
-b.
-
-l’identificazione del registro cantonale;
-
+b.24 l’identificazione del registro cantonale o del Principato del Liechtenstein;
 c.
 
 il NIP e il numero di licenza progressivo;
@@ -199,6 +262,12 @@ j.
 
 il cognome e il luogo di domicilio.
 
+2
+
+In base agli stessi criteri di consultazione, le polizie stradali e gli organi doganali
+possono prendere visione dei dati necessari al controllo delle licenze di autorizzazione a condurre. Non sono necessari i dati relativi alle visite mediche di controllo
+(art. 3 lett. e n. 9 e 10).25
+
 Art. 6
 
 Diritto all’informazione e alla correzione dei dati
@@ -211,62 +280,96 @@ delle licenze per maestro conducente informazioni sui dati concernenti la propri
 persona. Se l’interessato è incapace di discernimento, il diritto all’informazione
 spetta anche al suo rappresentante legale, tuttavia esclusivamente in nome e
 nell’interesse della persona rappresentata. La persona che richiede informazioni o il
-suo rappresentante legale deve provare la sua identità e presentare la richiesta per
-scritto.
-2 L’autorità informa sui dati in modo completo, gratuitamente e per iscritto entro 30
+23
+24
+25
 
-giorni dalla ricezione della richiesta di informazioni.
-3 Le persone di cui al capoverso 1 possono chiedere che i dati che le riguardano
+4
 
-vengano corretti, completati o rimossi dal registro. Esse devono presentare la richiesta per iscritto all’autorità competente.
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
 
-3
+Registro delle autorizzazioni a condurre
 
 741.53
 
-Circolazione stradale
+suo rappresentante legale deve provare la sua identità e presentare la richiesta per
+scritto.
+2 L’autorità informa sui dati in modo completo, gratuitamente e per iscritto entro
 
+30 giorni dalla ricezione della richiesta di informazioni.
+3 Le persone di cui al capoverso 1 possono chiedere che i dati inesatti che le riguar-
+
+dano vengano corretti, completati o rimossi da FABER. Esse devono presentare la
+richiesta per iscritto all’autorità competente.26
 4 Le domande e le richieste di correzione inoltrate da privati domiciliati all’estero
-sono trasmesse dall’Ufficio federale all’autorità che ha inserito l’ultima modifica nel
-registro.
+sono trasmesse dall’Ufficio federale all’autorità che ha inserito l’ultima modifica in
+FABER.27
 
-Art. 7
+Art. 728
 
 Cambiamento di domicilio
 
-1 Dopo il trasferimento del proprio domicilio in un Cantone che è già collegato al
+Dopo il trasferimento del proprio domicilio in un altro Cantone o nel Principato del
+Liechtenstein, il nuovo Cantone di domicilio o il Principato del Liechtenstein procede alla modifica dell’indirizzo in FABER. Il Cantone di domicilio precedente o il
+Principato del Liechtenstein riceve una notifica del cambiamento.
+Art. 829
 
-registro, il nuovo Cantone di domicilio procede alla modifica dell’indirizzo nel registro. Il Cantone di domicilio precedente riceve una notifica del cambiamento.
-2 Dopo il trasferimento del proprio domicilio da un Cantone, che è già collegato al
+Rimozione di dati; archiviazione
 
-registro, in un Cantone che non lo è ancora, la notifica del cambiamento di indirizzo
-avviene tramite invio al precedente Cantone di domicilio della licenza di condurre
-sostituita. Quest’ultimo registra il cambiamento nei propri dati.
-Art. 8
-
-Rimozione di dati
+1
 
 Se una persona rinuncia volontariamente ad una licenza o se l’autorità competente
-notifica il decesso di una persona, l’autorità cantonale competente per il rilascio
-delle licenze per allievo conducente, delle licenze di condurre e delle licenze per
-maestro conducente rimuove i relativi dati dal registro.
+notifica il decesso di una persona, l’autorità cantonale o del Principato del Liechtenstein competente per il rilascio delle licenze per allievo conducente, delle licenze di
+condurre e delle licenze per maestro conducente rimuove i relativi dati da FABER.
+
+2
+
+L’Ufficio federale provvede affinché i dati rimossi siano disponibili offline per altri cinque anni.
 Art. 9
 
 Sicurezza dei dati e aggiornamento
 
-1 Per garantire la sicurezza dei dati, le autorità con accesso al registro osservano le
+1 Per garantire la sicurezza dei dati, le autorità con accesso al FABER osservano le
 
-disposizioni dell’ordinanza del 14 giugno 19933 sulla protezione dei dati e quelle
+disposizioni dell’ordinanza del 14 giugno 199330 sulla protezione dei dati e quelle
 della sezione riguardante la sicurezza informatica dell’ordinanza del 23 febbraio
-20004 concernente l’informatica e la telecomunicazione nell’Amministrazione federale.
+200031 concernente l’informatica e la telecomunicazione nell’Amministrazione federale.
 2 Nell’ambito del trattamento dei dati, il sistema stesso aggiorna i nomi degli utenti e
 la data delle operazioni da essi effettuate.
 
+26
+27
+28
+29
+30
+31
+
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+RS 235.11
+RS 172.010.58
+
+5
+
+741.53
+
 Art. 10
+
+Circolazione stradale
 
 Controllo interno dei dati
 
-Le autorità con accesso al registro adottano i provvedimenti organizzativi e tecnici
+Le autorità con accesso al FABER adottano i provvedimenti organizzativi e tecnici
 per salvaguardare i loro dati e per proteggerli contro qualsiasi trattamento, consultazione o sottrazione non autorizzati.
 Art. 11
 
@@ -277,30 +380,34 @@ Responsabilità e sorveglianza
 che inserisce i dati nel sistema.
 2 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile della
 
-manutenzione tecnica, dell’osservanza dei requisiti sulla sicurezza nonché della gestione delle autorizzazioni di accesso ai dati.
+manutenzione tecnica, dell’osservanza dei requisiti sulla sicurezza nonché della
+gestione delle autorizzazioni di accesso ai dati.
+Art. 11a32
 
-3
-4
+Statistica delle autorizzazioni a condurre
 
-4
+L’Ufficio federale pubblica annualmente una statistica delle autorizzazioni a condure.
+Art. 11b33
 
-RS 235.11
-RS 172.010.58
+Comunicazione di dati a fini statistici o di ricerca
 
-Registro provvisorio delle autorizzazioni a condurre
-
+La comunicazione dei dati raccolti in FABER a fini statistici o di ricerca si basa
+sulle disposizioni della LPD, dell’ordinanza del 14 giugno 199334 sulla protezione
+dei dati e della legge federale del 9 ottobre 199235 sulla statistica federale.
 Art. 12
-
-741.53
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
-5
-
-741.53
+32
+33
+34
+35
 
 6
 
-Circolazione stradale
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
+RS 235.11
+RS 431.01

@@ -4,55 +4,87 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20001001-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über das provisorische Fahrberechtigungsregister
+über das Fahrberechtigungsregister1
 
 741.53
 
-vom 23. August 2000 (Stand am 26. September 2000)
+vom 23. August 2000 (Stand am 22. Oktober 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 25 Absatz 2 Buchstabe d des Strassenverkehrsgesetzes vom
-19. Dezember 19581
+gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
 sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes vom
-19. Juni 19922 über den Datenschutz (DSG),
+19. Juni 19923 über den Datenschutz (DSG),4
 verordnet:
 
-Art. 1
+Art. 15
 
 Gegenstand
 
-1 Diese Verordnung regelt den Aufbau und den Betrieb eines provisorischen auto-
+1 Das Bundesamt für Strassen (Bundesamt) führt in Zusammenarbeit mit den Kanto-
 
-matisierten Fahrberechtigungsregisters (Register) zur Erprobung der Einführung des
-definitiven Fahrberechtigungsregisters (FABER).
-2 Das Register dient der Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen.
+nen und dem Fürstentum Liechtenstein ein automatisiertes Fahrberechtigungsregister (FABER).
+2 Das FABER dient der Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen,
 
-Art. 2
-
-Einführung des provisorischen Registers
-
-1 Das Bundesamt für Strassen (Bundesamt) baut das Register in Zusammenarbeit mit
-
-den Kantonen auf.
-2 Es führt mit jedem Kanton einen Systemtest durch und übernimmt nach dessen
-
-erfolgreichem Abschluss den kantonalen Datensatz. Ab diesem Zeitpunkt aktualisiert der betreffende Kanton seine Daten im Register.
+der Kontrolle der zivilen und militärischen Fahrberechtigungen sowie der Erstellung
+der Statistik der Fahrberechtigungen.
+Art. 26
 Art. 3
 
-Inhalt des Registers
+Inhalt von FABER7
 
-Im Register werden folgende Daten erfasst:
+Im FABER werden folgende Daten erfasst:8
 a.
 
 Daten zur Hauptidentifikation:
 1. vom System zugeteilte persönliche Identifikationsnummer (PIN),
-2. kantonale Registeridentifikation;
+2.9 kantonale oder liechtensteinische Registeridentifikation;
+
+AS 2000 2300
+1
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+2
+SR 741.01
+3
+SR 235.1
+4
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+5
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+6
+Aufgehoben durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316).
+7
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+8
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+9
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+
+1
+
+741.53
+
+10
+11
+12
+13
+14
+15
+
+2
+
+Strassenverkehr
 
 b.
 
@@ -62,34 +94,13 @@ Personenstammdaten:
 3. Vorname(n),
 4. Geschlecht,
 5. Geburtsdatum,
-
-AS 2000 2300
-1
-SR 741.01
-2
-SR 235.1
-
-1
-
-741.53
-
-Strassenverkehr
-
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
-Sprache, in welcher der Führerausweis hergestellt wurde,
-Heimatort/Geburtsort,
-Nationalität,
-digitalisiertes Passfoto (Muster),
-Datum der Erfassung des digitalisierten Passfotos (Muster),
-digitalisierte Unterschrift (Muster),
-Datum der Erfassung der digitalisierten Unterschrift (Muster);
+6. Sprache, in welcher der Führerausweis hergestellt wurde,
+7. Heimatort/Geburtsort,
+8. Nationalität,
+9.10 digitalisiertes Passfoto,
+10.11 Datum der Erfassung des digitalisierten Passfotos,
+11.12 digitalisierte Unterschrift,
+12.13 Datum der Erfassung der digitalisierten Unterschrift;
 
 c.
 
@@ -101,7 +112,7 @@ Wohnadresse:
 d.
 
 Kontrollinformationen:
-1. Datum der Ersterfassung im Register,
+1.14 Datum der Ersterfassung im FABER,
 2. Datum der letzten Mutation;
 
 e.
@@ -112,12 +123,32 @@ Ausweisdaten:
 3. fortlaufende Ausweisnummer,
 4. Rohkartennummer, auf Führerausweis im Kreditkartenformat (Muster),
 5. Ausstelldatum,
-6. Ausstellende Behörde (Kanton),
+6.15 Ausstellende Behörde (Kanton oder Fürstentum Liechtenstein),
 7. Ablaufdatum,
 8. Zusatzangaben,
 9. Datum der letzten medizinischen Kontrolluntersuchung,
-10. Datum der nächsten medizinischen Kontrolluntersuchung;
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
 
+Fahrberechtigungsregister
+
+741.53
+
+10. Datum der nächsten medizinischen Kontrolluntersuchung,
+11.16 von schweizerischen und liechtensteinischen Behörden verfügte aktuelle Ausweisentzüge, Verweigerungen, Aberkennungen und Fahrverbote,
+12.17 von ausländischen Behörden verfügte aktuelle Ausweisentzüge, Verweigerungen, Aberkennungen und Fahrverbote gegenüber Personen mit
+ausländischem Lernfahr- oder Führerausweis und Wohnsitz in der
+Schweiz oder im Fürstentum Liechtenstein;
 f.
 
 Kategoriendaten:
@@ -125,7 +156,11 @@ Kategoriendaten:
 2. Prüfungsdatum,
 3. Prüfungsort (Kanton oder Staat),
 4. Ablaufdatum,
-5. Beschränkungen.
+5. Beschränkungen,
+6.18 von schweizerischen oder liechtensteinischen Behörden verfügte aktuelle Entzüge, Verweigerungen und Aberkennungen einzelner Kategorien,
+7.19 von ausländischen Behörden verfügte aktuelle Entzüge, Verweigerungen und Aberkennungen einzelner Kategorien gegenüber Personen mit
+ausländischem Lernfahr- oder Führerausweis und Wohnsitz in der
+Schweiz oder im Fürstentum Liechtenstein.
 
 Art. 4
 
@@ -133,18 +168,49 @@ Beteiligte Behörden und Zuständigkeiten
 
 1 Die für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen
 
-kantonalen Behörden erfassen und mutieren alle Daten nach Artikel 3 in ihren eigenen Datensystemen und übermitteln sie anschliessend an das Register.
-2 Die Eidgenössische Fahrzeugkontrolle bearbeitet die Daten über die militärischen
+kantonalen und liechtensteinischen Behörden erfassen und mutieren alle Daten nach
+Artikel 3 in ihren eigenen Datensystemen und übermitteln sie an das FABER.20
+1bis Die Verkehrspolizeien der Schweiz und des Fürstentums Liechtenstein sowie die
 
-Fahrberechtigungen.
+mit verkehrspolizeilichen Aufgaben betrauten Zollorgane tragen die Abnahme eines
+Führerausweises sowie an Ort und Stelle ausgesprochene Fahrverbote (Art. 3 Bst. e
+Ziff. 11 und 12 sowie Bst. f Ziff. 6 und 7) unverzüglich im FABER ein.21
 
-2
+16
+17
+18
+19
+20
+21
 
-Provisorisches Fahrberechtigungsregister
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+
+3
 
 741.53
 
-3 Das Bundesamt kontrolliert die eingegebenen Daten und Mutationen auf Vollständigkeit und Plausibilität.
+Strassenverkehr
+
+1ter Der Eintrag nach Absatz 1bis erlischt automatisch nach 10 Tagen, sofern die für
+
+den Entzug zuständige Behörde keine Mutation vorgenommen hat.22
+2 Die Eidgenössische Fahrzeugkontrolle bearbeitet die Daten über die militärischen
+
+Fahrberechtigungen.
+3 Das Bundesamt kontrolliert die eingegebenen Daten und Mutationen auf Vollstän-
+
+digkeit und Plausibilität.
 4 Bei unvollständigen oder fehlerhaften Einträgen veranlasst das Bundesamt deren
 
 Berichtigung, Ergänzung oder Löschung durch die Amtsstelle, welche die Daten in
@@ -154,16 +220,18 @@ Art. 5
 
 Zugriffsberechtigung und Abrufverfahren
 
-Die Daten können nur vom Bundesamt, der Eidgenössischen Fahrzeugkontrolle und
-den für die Erteilung und den Entzug von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörden abgefragt werden, und zwar nach:
+1 Die vollständigen Daten können nur vom Bundesamt, der Eidgenössischen Fahr-
+
+zeugkontrolle, den für die Erteilung und den Entzug von Lernfahr-, Führer- und
+Fahrlehrerausweisen zuständigen kantonalen und liechtensteinischen Behörden
+sowie den Strafverfolgungs- und -gerichtsbehörden im Rahmen von Verfahren zur
+Beurteilung von Strassenverkehrswiderhandlungen abgefragt werden, und zwar
+nach:23
 a.
 
 persönlicher Identifikationsnummer (PIN);
 
-b.
-
-kantonaler Registeridentifikation;
-
+b.24 kantonaler oder liechtensteinischer Registeridentifikation;
 c.
 
 PIN und fortlaufender Ausweisnummer;
@@ -196,65 +264,103 @@ j.
 
 Name und Wohnort.
 
+2 Nach den selben Abfragekriterien erhalten die Verkehrspolizeien und Zollorgane
+
+Einsicht in die für die Kontrolle der Fahrberechtigungen erforderlichen Daten. Nicht
+erforderlich sind die Daten betreffend die medizinischen Kontrolluntersuchungen
+(Art. 3 Bst. e Ziff. 9 und 10).25
+
+22
+23
+24
+25
+
+4
+
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+
+Fahrberechtigungsregister
+
 Art. 6
+
+741.53
 
 Auskunfts- und Berichtigungsrecht der betroffenen Person
 
 1 Jede Person hat das Recht, bei der für die Erteilung von Lernfahr-, Führer- und
 
-Fahrlehrerausweisen zuständigen Behörde ihres Wohnortes Auskunft über ihre eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht auch dem
-gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich im
-Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person
-beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat sich
-auszuweisen und ein schriftliches Gesuch einzureichen.
-2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunfts-
-
-begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
-3
-
-Personen nach Absatz 1 können verlangen, dass Daten, die sie betreffen, berichtigt, ergänzt oder aus dem Register entfernt werden. Sie müssen das Begehren
-schriftlich bei der zuständigen Behörde einreichen.
-
+Fahrlehrerausweisen zuständigen Behörde ihres Wohnortes Auskunft über ihre
+eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht auch
+dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich
+im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat
+sich auszuweisen und ein schriftliches Gesuch einzureichen.
+2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunftsbegehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
+3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
+berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
+schriftlich bei der zuständigen Behörde einreichen.26
 4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
-land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im Register vorgenommen hat.
-
-3
-
-741.53
-
-Art. 7
-
-Strassenverkehr
+land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.27
+Art. 728
 
 Wohnsitzänderung
 
-1 Nach der Verlegung des Wohnsitzes in einen Kanton, der bereits an das Register
+Nach der Verlegung des Wohnsitzes in einen andern Kanton oder ins Fürstentum
+Liechtenstein erfolgt die Adressänderung im FABER durch den neuen Wohnsitzkanton oder das Fürstentum Liechtenstein. Der bisherige Wohnsitzkanton oder das
+Fürstentum Liechtenstein erhält eine Mutationsmeldung.
+Art. 829
 
-angeschlossen ist, erfolgt die Adressänderung im Register durch den neuen Wohnsitzkanton. Der bisherige Wohnsitzkanton erhält eine Mutationsmeldung.
-2 Nach der Verlegung des Wohnsitzes von einem Kanton, der bereits an das Register
+Entfernen von Daten; Archivierung
 
-angeschlossen ist, in einen Kanton, der noch nicht angeschlossen ist, erfolgt die
-Mutationsmeldung durch Zustellung des ersetzten Führerausweises an den bisherigen Wohnsitzkanton. Dieser nimmt die Adressänderung in seinem Datensatz vor.
-Art. 8
+1 Verzichtet eine Person freiwillig auf einen Ausweis oder wird das Ableben einer
 
-Entfernen von Daten
-
-Verzichtet eine Person freiwillig auf einen Ausweis oder wird das Ableben einer
 Person von der zuständigen Behörde gemeldet, werden die entsprechenden Daten
-von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörde aus dem Register entfernt.
+von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen oder liechtensteinischen Behörde aus dem FABER entfernt.
+2 Das Bundesamt sorgt dafür, dass die entfernten Daten noch während fünf Jahren
+
+offline verfügbar sind.
 Art. 9
 
 Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit haben die zugriffsberechtigten Behör-
 
-den die Verordnung vom 14. Juni 19933 zum Bundesgesetz über den Datenschutz
-und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
-vom 23. Februar 20004 zu beachten.
-2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
+den die Verordnung vom 14. Juni 199330 zum Bundesgesetz über den Datenschutz
 
+26
+27
+28
+29
+30
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+SR 235.11
+
+5
+
+741.53
+
+Strassenverkehr
+
+und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
+vom 23. Februar 200031 zu beachten.
+2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
 Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
+
 Art. 10
 
 Interne Datenschutzkontrolle
@@ -271,16 +377,35 @@ der Amtsstelle, welche die Daten in das System eingibt.
 2 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
+Art. 11a32
+
+Statistik über die Fahrberechtigungen
+
+Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigungen.
+Art. 11b33
+
+Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
+
+Die Bekanntgabe von im FABER erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
+14. Juni 199334 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199235.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-3
-4
+31
+32
+33
+34
+35
 
-4
+6
 
-SR 235.11
 SR 172.010.58
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+SR 235.11
+SR 431.01
