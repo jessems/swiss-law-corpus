@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20000101-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ de justice et police
 172.213.1
 
 (Org DFJP)
-du 17 novembre 1999 (Etat le 15 février 2000)
+du 17 novembre 1999 (Etat le 28 mars 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
 du gouvernement et de l’administration (LOGA)1,
-vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouverne ment et de l’administration (OLOGA)2,
+vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)2,
 arrête:
 
 Chapitre 1
@@ -59,10 +59,11 @@ d’accueil, des engagements de droit international public et de la tradition
 humanitaire de la Suisse.
 
 RO 2000 291
-1
 RS 172.010
-2
 RS 172.010.1
+
+1
+2
 
 1
 
@@ -145,14 +146,16 @@ b.
 172.213.1
 
 l’institution de la Commission consultative pour les questions relatives aux
-réfugiés (art. 114 de la loi du 26 juin 1998 sur l’asile 3).
+réfugiés (art. 114 de la loi du 26 juin 1998 sur l’asile3).
 
 Chapitre 2
 Offices et autres unités de l’administration fédérale centrale
 Section 1
 Secrétariat général
 Art. 4
-Outre les fonctions définies à l’art. 42 LOGA, le Secrétariat général exerce les fonctions centrales suivantes:
+1 Outre les fonctions définies à l’art. 42 LOGA, le Secrétariat général exerce les
+fonctions centrales suivantes:
+
 a.
 
 il apporte son soutien au chef du département dans son rôle de membre du
@@ -186,24 +189,32 @@ g.
 
 il instruit les recours interjetés contre les offices du département.
 
+2 La Commission fédérale des maisons de jeu et son secrétariat sont administrative-
+
+ment rattachés au Secrétariat général.4
+
 Section 2
 
 Dispositions communes aux offices
 
 Art. 5
 1 Les objectifs énoncés aux art. 6, 9, 12, 15, 17, 19 et 22 constituent une ligne directrice pour les unités administratives du département dans l’accomplissement des tâches et dans l’exercice des compétences que leur attribue la législation fédérale.
-2 Les offices préparent en principe les actes législatifs nationaux ou internationaux
-dans leur domaine d’activité propre; au niveau international, ils consultent au préalable le DFAE et le DFE (affaires économiques extérieures).
 
 3
+4
 
 RS 142.31
+Introduit par l'art. 125 ch. 2 de l'O du 23 fév. 2000 sur les maisons de jeu, en vigueur
+depuis le 1er avril 2000 (RS 935.521).
 
 3
 
 172.213.1
 
 Chancellerie fédérale et départements fédéraux
+
+2 Les offices préparent en principe les actes législatifs nationaux ou internationaux
+dans leur domaine d’activité propre; au niveau international, ils consultent au préalable le DFAE et le DFE (affaires économiques extérieures).
 
 3 Dans leur domaine, ils assument les tâches d’exécution qui leur sont dévolues par
 les actes législatifs nationaux et internationaux susmentionnés.
@@ -252,6 +263,8 @@ l’administration fédérale et promouvoir la compréhension du droit.
 
 2 Dans ce cadre, l’OFJ exerce les fonctions suivantes:
 
+4
+
 a.
 
 il veille à la légalité des actes législatifs, des arrêtés et des décisions de
@@ -264,19 +277,17 @@ b.
 il suit l’évolution du droit en Suisse et à l’étranger, conseille dûment les autorités compétentes en matière de droit fédéral et de politique juridique et
 leur présente, en temps utile, des solutions adéquates.
 
+Organisation du Département fédéral de justice et police
+
 Art. 7
+
+172.213.1
 
 Tâches
 
 1 En collaboration avec d’autres offices compétents, l’OFJ prépare les actes législa-
 
 tifs, participe à leur exécution et à l’élaboration des instruments internationaux requis dans les domaines suivants:
-4
-
-Organisation du Département fédéral de justice et police
-
-172.213.1
-
 a.
 
 droit constitutionnel, notamment les règles fondamentales du fédéralisme, de
@@ -312,16 +323,13 @@ la rédaction.
 de l’évaluation des mesures étatiques, notamment dans l’optique de leur efficacité et
 de leur rentabilité, et veille à ce qu’il existe des possibilités adéquates de perfectionnement.
 5 Il élabore les messages relatifs à la garantie des constitutions cantonales et prépare
+
 l’approbation des actes législatifs des cantons dans les domaines prévus à l’al. 1.
 6 Il établit les rapports du Conseil fédéral sur les grâces prévues aux art. 394 et 395
 
-du code pénal (CP) 4.
-7 Il est l’autorité centrale de la Confédération en matière d’enlèvement international
+du code pénal (CP)5.
 
-d’enfants, de protection internationale des mineurs, d’affaires successorales internationales et d’entraide judiciaire internationale en matière civile.
-8 Il instruit les recours sur lesquels le Conseil fédéral statue, à l’exception de ceux
-interjetés contre le département, de ceux portant sur les mesures locales touchant la
-4
+5
 
 RS 311.0
 
@@ -331,8 +339,13 @@ RS 311.0
 
 Chancellerie fédérale et départements fédéraux
 
-circulation (art. 3, al. 4, de la LF du 19 déc. 1958 sur la circulation routière5), de
-ceux touchant les votations (art. 81 de la LF du 17 déc. 1976 sur les droits politiques6) et de ceux présentés pour violation de traités internationaux touchant la libre
+7 Il est l’autorité centrale de la Confédération en matière d’enlèvement international
+d’enfants, de protection internationale des mineurs, d’affaires successorales internationales et d’entraide judiciaire internationale en matière civile.
+8 Il instruit les recours sur lesquels le Conseil fédéral statue, à l’exception de ceux
+
+interjetés contre le département, de ceux portant sur les mesures locales touchant la
+circulation (art. 3, al. 4, de la LF du 19 déc. 1958 sur la circulation routière6), de
+ceux touchant les votations (art. 81 de la LF du 17 déc. 1976 sur les droits politiques7) et de ceux présentés pour violation de traités internationaux touchant la libre
 circulation et l’établissement (art. 13, al. 1).
 9 Il représente la Suisse dans les procédures de recours devant la Cour européenne
 des droits de l’homme et le Comité des Nations Unies contre la torture. A cette fin, il
@@ -359,7 +372,7 @@ c.
 
 l’Office du registre du commerce.
 
-2 Leurs tâches et compétences sont régies par des actes législatifs particuliers7.
+2 Leurs tâches et compétences sont régies par des actes législatifs particuliers8.
 
 Section 4
 
@@ -373,6 +386,13 @@ Objectifs et fonctions
 
 tion pour les questions relevant de la police et de l’entraide judiciaire internationale.
 Il poursuit notamment les objectifs suivants:
+
+6
+7
+8
+
+6
+
 a.
 
 sauvegarder la sécurité intérieure de la Suisse;
@@ -386,27 +406,20 @@ c.
 
 protéger les autorités, les bâtiments et les informations tombant dans le domaine de responsabilité de la Confédération ainsi que les personnes et les
 bâtiments dont la protection relève d’engagements de droit international public;
-
-d.
-
-fournir rapidement une entraide judiciaire internationale en matière pénale,
-administrative, civile et commerciale.
-
-2 Dans ce cadre, l’OFP exerce les fonctions suivantes:
-
-5
-6
-7
-
-6
-
 RS 741.01
 RS 161.1
 RS 211.112.1, 211.432.1, 221.411
 
 Organisation du Département fédéral de justice et police
 
+d.
+
 172.213.1
+
+fournir rapidement une entraide judiciaire internationale en matière pénale,
+administrative, civile et commerciale.
+
+2 Dans ce cadre, l’OFP exerce les fonctions suivantes:
 
 a.
 
@@ -454,22 +467,22 @@ Tâches particulières
 1 Outre les actes législatifs concernant ses fonctions centrales, l’OFP élabore les
 
 textes nationaux et internationaux en matière d’assistance des personnes dans le besoin, de pensions alimentaires et de collaboration avec les tribunaux étrangers et internationaux.
-2 Outre les services que la loi lui attribue8, l’OFP gère l’office central prévu à l’art.
+2 Outre les services que la loi lui attribue9, l’OFP gère l’office central prévu à l’art.
 39 de la loi fédérale du 20 juin 1997 sur les armes, les accessoires d’armes et les
-munitions9.
-3 Il fournit des prestations au bénéfice des autorités fédérales et cantonales de sécurité, de police et de poursuite pénale et assure le développement de nouvelles prestations de ce genre.
+munitions10.
+3 Il fournit des prestations au bénéfice des autorités fédérales et cantonales de sécu-
+
+rité, de police et de poursuite pénale et assure le développement de nouvelles prestations de ce genre.
 4 Il collabore sur le plan technique, en matière de formation, d’organisation et de
 technologie, avec des autorités suisses ou étrangères responsables de la sécurité et de
 la police auxquelles il apporte son soutien.
 5 Après entente avec le DFAE, il organise et coordonne les engagements policiers à
-l’étranger dans le cadre des mesures de maintien de la paix et des bons offices.
-6 Il assure la statistique suisse en matière de criminalité et publie le Moniteur suisse
-de police.
-7 Il représente la Suisse auprès d’INTERPOL.
 
-8
+l’étranger dans le cadre des mesures de maintien de la paix et des bons offices.
 
 9
+
+10
 
 O du 18 août 1999 concernant le transfert de divers services du Ministère public de la
 Confédération à l’Office fédéral de la police (RS 172.213.2). L’attribution par une loi
@@ -482,6 +495,9 @@ RS 514.54
 
 Chancellerie fédérale et départements fédéraux
 
+6 Il assure la statistique suisse en matière de criminalité et publie le Moniteur suisse
+de police.
+7 Il représente la Suisse auprès d’INTERPOL.
 8 Il exerce des fonctions relevant de la police des étrangers en matière de sécurité
 intérieure.
 9 Il élabore, après entente avec le DFAE, des accords de transfèrement de personnes
@@ -494,9 +510,10 @@ Compétences particulières
 1 L’OFP a la compétence de prononcer l’interdiction d’entrée à l’encontre d'étran-
 
 gers qui mettent en danger la sécurité intérieure ou extérieure de la Suisse. Il transmet les cas d’importance politique et, après consultation du DFAE, les propositions
-d’expulsion de Suisse conformément à l’art. 121, al. 2, de la constitution fédérale10
+d’expulsion de Suisse conformément à l’art. 121, al. 2, de la constitution fédérale11
 au département, qui peut les soumettre au Conseil fédéral pour décision.
 2 Il a la compétence de traiter les questions et les demandes de renseignement portant
+
 sur des affaires policières, de gérer les relations policières internationales en matière
 d’entraide administrative et judiciaire et d’assurer la collaboration avec les tribunaux
 internationaux.
@@ -531,20 +548,20 @@ créer des conditions propices à l’intégration de la population étrangère 
 
 2 Dans ce cadre, l’OFE exerce les fonctions suivantes:
 
-a.
-
-10
+11
 
 8
-
-de concert avec le DFAE et l’Office fédéral des réfugiés, il analyse l'évolution des migrations aux niveaux national et international et élabore les bases
-de décision que nécessite la politique migratoire du Conseil fédéral;
 
 RS 101
 
 Organisation du Département fédéral de justice et police
 
 172.213.1
+
+a.
+
+de concert avec le DFAE et l’Office fédéral des réfugiés, il analyse l'évolution des migrations aux niveaux national et international et élabore les bases
+de décision que nécessite la politique migratoire du Conseil fédéral;
 
 b.
 
@@ -584,6 +601,7 @@ Compétences particulières
 
 1 L’OFE est habilité à régler toutes les affaires relevant de la nationalité suisse.
 2 L’OFE est habilité à former des recours de droit administratif, dans les domaines
+
 du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière instance.
 
 Section 6
@@ -606,17 +624,17 @@ b.
 veiller à ce que ces institutions observent les dispositions légales en vigueur
 et à ce qu’elles ne commettent pas d’abus à l’encontre de leurs assurés;
 
-c.
-
-promouvoir un développement favorable des assurances privées au plan national comme au plan international.
-
-2 Dans ce cadre, l’OFAP exerce les fonctions suivantes:
-
 9
 
 172.213.1
 
+c.
+
 Chancellerie fédérale et départements fédéraux
+
+promouvoir un développement favorable des assurances privées au plan national comme au plan international.
+
+2 Dans ce cadre, l’OFAP exerce les fonctions suivantes:
 
 a.
 
@@ -672,6 +690,9 @@ Objectifs et fonctions
 
 tence de la Confédération pour les questions relevant de l’organisation du territoire
 et du développement spatial. Il poursuit notamment les objectifs suivants:
+
+10
+
 a.
 
 mettre au point des stratégies visant à renforcer et développer l’espace économique et vital suisse, dans le respect du principe d’un développement durable;
@@ -685,6 +706,10 @@ c.
 
 renforcer le réseau urbain de la Suisse;
 
+Organisation du Département fédéral de justice et police
+
+172.213.1
+
 d.
 
 promouvoir l’espace rural;
@@ -695,12 +720,6 @@ assurer la participation de la Suisse à l’organisation européenne du territo
 
 2 Dans ce cadre, l’OFAT exerce les fonctions suivantes:
 
-10
-
-Organisation du Département fédéral de justice et police
-
-172.213.1
-
 a.
 
 il élabore des bases permettant de planifier et de coordonner les activités relevant de l’organisation du territoire et de soutenir l’exécution de la législation sur l’organisation du territoire aux niveaux fédéral, cantonal et communal;
@@ -708,7 +727,7 @@ il élabore des bases permettant de planifier et de coordonner les activités re
 b.
 
 il promeut, au sens de l’ordonnance du 22 octobre 1997 sur la coordination
-des tâches de la Confédération relevant de la politique d’organisation du territoire11, la coordination au sein de la Confédération, notamment dans le cadre de la Conférence de la Confédération pour l’organisation du territoire;
+des tâches de la Confédération relevant de la politique d’organisation du territoire12, la coordination au sein de la Confédération, notamment dans le cadre de la Conférence de la Confédération pour l’organisation du territoire;
 
 c.
 
@@ -761,13 +780,8 @@ Objectifs et fonctions
 
 dération pour les questions relevant de la métrologie et de l’accréditation. Il poursuit
 notamment les objectifs suivants:
-a.
 
-11
-
-garantir que les mesurages nécessaires à la protection des personnes et de
-l’environnement sont effectués de manière correcte et en conformité avec les
-dispositions légales;
+12
 
 RS 709.17
 
@@ -775,9 +789,15 @@ RS 709.17
 
 172.213.1
 
-b.
-
 Chancellerie fédérale et départements fédéraux
+
+a.
+
+garantir que les mesurages nécessaires à la protection des personnes et de
+l’environnement sont effectués de manière correcte et en conformité avec les
+dispositions légales;
+
+b.
 
 mettre à la disposition du secteur économique suisse l’infrastructure et la
 compétence requises en matière de métrologie ou d’évaluation de la conformité, ou s’entremettre pour les lui faire obtenir.
@@ -826,20 +846,12 @@ c.
 il assure le secrétariat de la Commission fédérale de métrologie et de la
 Commission fédérale d’accréditation.
 
-2 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un bureau international des poids et mesures12 (Convention du mètre), il représente la
+2 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un bureau international des poids et mesures13 (Convention du mètre), il représente la
 Suisse à la Conférence générale des poids et mesures.
-3 Conformément à la Convention du 12 octobre 1955 instituant une organisation internationale de métrologie légale13, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
+3 Conformément à la Convention du 12 octobre 1955 instituant une organisation internationale de métrologie légale14, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
 
-Art. 21
-
-Compétences particulières
-
-1 L’OFMET a la compétence de désigner les laboratoires d’essai et les organismes
-
-d’évaluation de la conformité des instruments et des procédures de mesurage, dans
-le cadre des accords internationaux.
-12
 13
+14
 
 12
 
@@ -848,8 +860,16 @@ RS 0.941.290
 
 Organisation du Département fédéral de justice et police
 
+Art. 21
+
 172.213.1
 
+Compétences particulières
+
+1 L’OFMET a la compétence de désigner les laboratoires d’essai et les organismes
+
+d’évaluation de la conformité des instruments et des procédures de mesurage, dans
+le cadre des accords internationaux.
 2 Il a la compétence de nommer des experts dans le domaine de l’accréditation.
 
 Section 9
@@ -914,17 +934,17 @@ b.
 
 il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et les apatrides.
 
-Art. 24
-
-Compétences particulières
-
-L’ODR est compétent en matière de reconnaissance de la qualité d’apatride.
-
 13
 
 172.213.1
 
+Art. 24
+
 Chancellerie fédérale et départements fédéraux
+
+Compétences particulières
+
+L’ODR est compétent en matière de reconnaissance de la qualité d’apatride.
 
 Chapitre 3
 Section 1
@@ -965,11 +985,11 @@ d.
 
 décider s’il y a lieu d’autoriser la poursuite pénale de fonctionnaires
 fédéraux dans la mesure où cette compétence lui est déléguée par l’art. 7,
-al. 1, de l’ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité14;
+al. 1, de l’ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité15;
 
 e.
 
-statuer sur les conflits de compétence entre cantons dans des causes concernant des enfants et des adolescents (art. 372 CP 15).
+statuer sur les conflits de compétence entre cantons dans des causes concernant des enfants et des adolescents (art. 372 CP16).
 
 Art. 27
 
@@ -978,18 +998,8 @@ Dispositions particulières
 Le département met à la disposition du MPC l’infrastructure dont il a besoin et assure la gestion des ressources. Les dispositions régissant l’administration fédérale
 centrale s’appliquent au MPC.
 
-Section 2
-
-Institut suisse de droit comparé
-
-Art. 28
-1 L’Institut suisse de droit comparé (ISDC), centre de documentation et de recherche
-en matière de droit comparé, de droit étranger et de droit international, donne aux
-autorités et aux particuliers accès à des informations concernant le droit étranger et
-donne des avis sur des questions de droit relevant de son domaine d’activité.
-
-14
 15
+16
 
 14
 
@@ -998,10 +1008,19 @@ RS 311.0
 
 Organisation du Département fédéral de justice et police
 
+Section 2
+
 172.213.1
 
+Institut suisse de droit comparé
+
+Art. 28
+1 L’Institut suisse de droit comparé (ISDC), centre de documentation et de recherche
+en matière de droit comparé, de droit étranger et de droit international, donne aux
+autorités et aux particuliers accès à des informations concernant le droit étranger et
+donne des avis sur des questions de droit relevant de son domaine d’activité.
 2 Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre
-1978 sur l’Institut suisse de droit comparé 16.
+1978 sur l’Institut suisse de droit comparé17.
 
 Section 3
 
@@ -1009,7 +1028,8 @@ Institut fédéral de la Propriété intellectuelle
 
 Art. 29
 1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle17, ce dernier est le centre de compétence de la Confédération pour les questions relevant des biens immatériels18. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la
+
+l’Institut fédéral de la Propriété intellectuelle18, ce dernier est le centre de compétence de la Confédération pour les questions relevant des biens immatériels19. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la
 matière.
 2 Il s’acquitte, sous la surveillance du département, de ses tâches d’intérêt général et
 des autres tâches que le Conseil fédéral lui confie.
@@ -1027,11 +1047,11 @@ Art. 31
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 2000.
+La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-16
 17
 18
+19
 
 RS 425.1
 RS 172.010.31
@@ -1051,25 +1071,25 @@ I
 L’acte législatif suivant est abrogé:
 Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la
 Commission européenne des droits de l’homme et la Cour européenne des droits de
-l’homme19
+l’homme20
 II
 Les actes législatifs suivants sont modifiés comme suit:
 1. Ordonnance du 11 août 1999 concernant la Commission suisse de recours en
-matière d’asile20
+matière d’asile21
 Art. 17, titre médian et al. 1
 ...
 2. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
-et des offices21
+et des offices22
 Art. 6 et 7
 Abrogés
-3. Ordonnance du 28 mars 1990 sur la délégation de compétences 22
+3. Ordonnance du 28 mars 1990 sur la délégation de compétences23
 Art. 9 à 14
 Abrogés
 
-19
 20
 21
 22
+23
 
 16
 
@@ -1083,22 +1103,22 @@ Organisation du Département fédéral de justice et police
 
 172.213.1
 
-4. Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité 23
+4. Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité24
 Art. 7, al. 1
 ...
 5. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration24
+de l’administration25
 Annexe
 ...
-6. Ordonnance du 25 février 1998 sur le matériel de guerre 25
+6. Ordonnance du 25 février 1998 sur le matériel de guerre26
 Remplacement d’un terme
 Aux art. 13, al. 2, 14, al. 1, et 20 ainsi que dans le titre médian de l’art. 20, le terme
 «Ministère public de la Confédération» est remplacé par celui de «Office fédéral de
 la police».
-7. Ordonnance du 14 novembre 1973 sur l’aviation 26
+7. Ordonnance du 14 novembre 1973 sur l’aviation27
 Art. 122c, al. 3
 ...
-8. Ordonnance du 26 mars 1980 sur les explosifs 27
+8. Ordonnance du 26 mars 1980 sur les explosifs28
 Art. 5, al. 2
 ...
 Art. 15, al. 2
@@ -1106,11 +1126,11 @@ Art. 15, al. 2
 Art. 89, al. 2 à 6
 Abrogés
 
-23
 24
 25
 26
 27
+28
 
 RS 170.321. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
