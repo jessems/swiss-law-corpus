@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Regolamento interno del Consiglio dei Politecnici federali del 25 gennaio 2001 (Regolamento interno del Consiglio dei PF)"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20010201-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Consiglio dei Politecnici federali
 414.110.2
 
 (Regolamento interno del Consiglio dei PF)
-del 25 gennaio 2001 (Stato 1° maggio 2001)
+del 25 gennaio 2001 (Stato 5 febbraio 2002)
 
 Il Consiglio dei PF,
 visto l’articolo 25 capoverso 1 lettera i della legge federale del 4 ottobre 19911 sui
@@ -160,26 +160,26 @@ d.
 trasferisce ai PF ed agli istituti di ricerca i crediti iscritti nelle rubriche del
 preventivo del Consiglio dei PF;
 
-e.
-
-nomina o elegge gli impiegati del Consiglio dei PF;
-
+e.2 è responsabile della costituzione, della modifica e della risoluzione dei rapporti di lavoro degli impiegati del Consiglio dei PF nonché di tutte le decisioni concernenti i suddetti rapporti di lavoro; egli può delegare questa competenza al vicepresidente;
 f.
+
+2
 
 decide su tutti gli affari che, la legge e l’ordinanza, non affidano a un altro
 organo.
-
-2 Informa il Consiglio dei PF sulle decisioni importanti al più tardi in occasione
-
-della seduta ad esse successiva.
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 15 nov. 2001, in vigore dal
+1° gen. 2002 (RU 2002 205).
 
 3
 
 414.110.2
 
-Art. 9
-
 Scuola universitaria
+
+2 Informa il Consiglio dei PF sulle decisioni importanti al più tardi in occasione
+
+della seduta ad esse successiva.
+Art. 9
 
 Delegato
 
@@ -240,7 +240,13 @@ ma almeno prima di ogni seduta del Consiglio dei PF.
 Consiglio dei PF o su proposta del presidente di un PF o del direttore di un istituto
 di ricerca.
 
+4
+
+Regolamento interno del Consiglio dei PF
+
 Art. 13
+
+414.110.2
 
 Altre riunioni
 
@@ -249,13 +255,6 @@ Altre riunioni
 regolari con i presidenti dei PF ed i direttori degli istituti di ricerca per scambi di
 vedute a carattere strategico.
 2 Le riunioni sono condotte dal presidente del Consiglio dei PF.
-
-4
-
-Regolamento interno del Consiglio dei PF
-
-414.110.2
-
 3 I partecipanti non sono accompagnati. È tenuto un breve processo verbale.
 4 Queste riunioni sono pianificate in anticipo insieme al calendario delle sedute.
 
@@ -288,12 +287,18 @@ formazioni circa le sedute.
 
 informati. In caso affermativo, definisce il contenuto dell’informazione.
 
+5
+
+414.110.2
+
+Scuola universitaria
+
 Sezione 8: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-Il Regolamento interno del Consiglio dei Politecnici federali del 26 gennaio 19942 è
+Il Regolamento interno del Consiglio dei Politecnici federali del 26 gennaio 19943 è
 abrogato.
 Art. 18
 
@@ -301,14 +306,8 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° febbraio 2001.
 
-2
-
-RU 1994 1421
-
-5
-
-414.110.2
+3
 
 6
 
-Scuola universitaria
+[RU 1994 1421]
