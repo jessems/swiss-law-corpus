@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2000-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000720-it-pdf-a.pdf"
+version: "2000-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20001106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20001106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 26 settembre 2000)
+del 15 febbraio 2000 (Stato 9 gennaio 2001)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -171,7 +171,7 @@ KM
 7
 2
 2
-4
+3
 5
 7
 
@@ -179,8 +179,8 @@ KM
 
 2
 
-Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887) e del
-30 ago. 2000, in vigore dal 20 lug. 2000 (RU 2000 2313).
+Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887), del 30 ago.
+2000 (RU 2000 2313) e del 30 nov. 2000 (RU 2001 22).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -288,7 +288,7 @@ IQ
 2
 7
 3
-5
+4
 7
 1
 7
@@ -445,7 +445,7 @@ NL
 3
 1
 7
-7
+6
 6
 7
 7
@@ -512,6 +512,7 @@ Repubblica Slovacca
 Riunione
 Romania
 Ruanda
+Russia, Federazione
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
@@ -539,7 +540,6 @@ Togo
 Trinidad e Tobago
 Tunisia
 Turchia
-Turkmenistan
 
 PK
 PA
@@ -558,6 +558,7 @@ SK
 RE
 RO
 RW
+RU
 KN
 VC
 WS
@@ -585,7 +586,6 @@ TG
 TT
 TN
 TR
-TM
 
 7
 4
@@ -600,10 +600,11 @@ TM
 2
 7
 5
-4
+3
 1
 6
 7
+6
 4
 7
 6
@@ -631,7 +632,6 @@ TM
 2
 3
 5
-7
 
 946.111.6
 
@@ -647,6 +647,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Turkmenistan
 Tuvalu
 Ucraina
 Uganda
@@ -660,6 +661,7 @@ Yemen
 Zambia
 Zimbabwea
 
+TM
 TV
 UA
 UG
@@ -673,6 +675,7 @@ YE
 ZM
 ZW
 
+7
 6
 7
 7
