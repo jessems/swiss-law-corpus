@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040401-it-pdf-a.pdf"
+version: "2004-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21724,31 +21724,27 @@ L’attuazione delle disposizioni degli articoli 9 e 22 è di competenza del Com
 misto veterinario.
 
 III. Norme per gli animali destinati al pascolo frontaliero
-1. Il veterinario ufficiale del paese di spedizione:
+1. Definizioni:
 –
 
-notifica la spedizione degli animali al veterinario ufficiale del paese di
-destinazione con 48 ore di anticipo;
+Pascolo: transumanza degli animali verso una zona frontaliera limitata a
+10 km al momento della spedizione di animali verso un altro Stato membro
+o verso la Svizzera. In circostanze eccezionali debitamente giustificate, le
+autorità competenti interessate possono autorizzare una fascia più larga a
+cavallo del confine tra la Svizzera e la Comunità.
 
 –
 
-procede all’esame degli animali entro le 48 ore che precedono la partenza;
-gli animali devono essere debitamente identificati;
+Pascolo giornaliero: pascolo effettuato in modo tale che, alla fine della giornata, gli animali vengano ricondotti nell’azienda di provenienza in uno Stato
+membro o in Svizzera.
 
-–
-
-rilascia un certificato conforme ad un modello definito dal Comitato misto
-veterinario.
-
-2. Il veterinario ufficiale del paese di destinazione procede al controllo degli animali
-al momento della loro introduzione nel territorio di detto paese, allo scopo di verificarne la conformità alle norme del presente allegato.
-3. Per tutta la durata del pascolo, gli animali devono rimanere sotto controllo
-doganale.
-
+2. Per il pascolo tra gli Stati membri e la Svizzera, si applicano mutatis mutandis le
+disposizioni della decisione 2001/672/CE della Commissione, del 20 agosto 2001,
 51
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
+(RU 2004 2255). Aggiornato dall'all. 1 alla Dec. n. 1/2004 del 28 apr. 2004 del Comitato
+(RU 2004 5239).
 
 305
 
@@ -21756,12 +21752,88 @@ Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
 
 Agricoltura
 
-4. Il detentore degli animali deve dichiarare per iscritto che:
+che stabilisce regole specifiche applicabili ai movimenti di bovini destinati al pascolo estivo in zone di montagna (GU L 235 del 4.9.2001, pag. 23).
+Tuttavia, ai fini del presente allegato, l’articolo 1 della decisione 2001/672/CE si
+applica con gli adattamenti seguenti:
+–
+
+l’espressione «il periodo compreso tra il 1° maggio e il 15 ottobre» è sostituita dai termini «l’anno civile»;
+
+–
+
+per la Svizzera, le parti di cui all’articolo 1 della decisione 2001/672/CE
+menzionate nell’allegato corrispondente sono:
+Svizzera
+Cantone di Zurigo
+Cantone di Berna
+Cantone di Lucerna
+Cantone di Uri
+Cantone di Svitto
+Cantone di Obvaldo
+Cantone di Nidvaldo
+Cantone di Glarona
+Cantone di Zugo
+Cantone di Friburgo
+Cantone di Soletta
+Cantone di Basilea Città
+Cantone di Basilea Campagna
+Cantone di Sciaffusa
+Cantone di Appenzello Esterno
+Cantone di Appenzello Interno
+Cantone di San Gallo
+Cantone dei Grigioni
+Cantone di Argovia
+Cantone di Turgovia
+Cantone del Ticino
+Cantone di Vaud
+Cantone del Vallese
+Cantone di Neuchâtel
+Cantone di Ginevra
+Cantone del Giura
+Principato del Liechtenstein
+
+In applicazione dell’ordinanza sulle epizoozie (OFE) del 27 giugno 1995, modificata
+da ultimo il 9 aprile 2003 (RS 916.401), in particolare l’articolo 7 (registrazione), e
+dell’ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali,
+modificata da ultimo il 20 novembre 2002 (RS 916.404), in particolare l’articolo 2
+(contenuto della banca dati), la Svizzera attribuisce ad ogni pascolo un codice di
+registrazione specifico che deve essere registrato nella banca dati nazionale relativa
+ai bovini.
+
+306
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+3. Per il pascolo tra gli Stati membri e la Svizzera, il veterinario ufficiale del paese
+di spedizione:
 a)
 
-accetta di conformarsi a tutte le misure adottate in virtù del presente allegato,
-come pure a qualsiasi altra misura adottata a livello locale, alla stessa stregua
-di un detentore originario della Comunità / della Svizzera;
+notifica la spedizione degli animali all’autorità competente del luogo di
+destinazione (unità veterinaria locale), alla data di rilascio del certificato ed
+entro le 24 ore che precedono la data prevista di arrivo degli animali,
+mediante il sistema informatizzato di collegamento tra autorità veterinarie
+previsto all’articolo 20 della direttiva 90/425/CEE;
+
+b)
+
+procede all’esame degli animali entro le 48 ore che precedono la partenza al
+pascolo; gli animali devono essere debitamente identificati;
+
+c)
+
+rilascia un certificato conforme al modello che figura al punto 11.
+
+4. Il veterinario ufficiale del paese di destinazione procede al controllo degli animali
+al momento della loro introduzione nel territorio di detto paese, allo scopo di verificarne la conformità alle norme del presente allegato.
+5. Per tutta la durata del pascolo, gli animali devono rimanere sotto controllo doganale.
+6. Il detentore degli animali:
+a)
+
+deve dichiarare per iscritto che accetta di conformarsi a tutte le misure adottate in virtù del presente allegato, come pure a qualsiasi altra misura adottata
+a livello locale, alla stessa stregua di un detentore originario di uno Stato
+membro o della Svizzera;
 
 b)
 
@@ -21773,12 +21845,516 @@ c)
 offre la propria piena collaborazione per l’espletamento dei controlli doganali o veterinari richiesti dalle autorità ufficiali del paese di spedizione o del
 paese di destinazione.
 
-5. Il pascolo dev’essere limitato ad una zona frontaliera di 10 km oppure, in circostanze eccezionali debitamente giustificate, ad una fascia più larga a cavallo del
-confine tra la Svizzera e la Comunità.
-6. In caso d’insorgenza di malattie, le competenti autorità veterinarie prendono di
+7. Al ritorno degli animali alla fine della stagione di pascolo o in caso di ritorno
+anticipato, il veterinario ufficiale del paese del luogo di pascolo:
+a)
+
+notifica la spedizione degli animali all’autorità competente del luogo di
+destinazione (unità veterinaria locale), alla data di rilascio del certificato ed
+entro le 24 ore che precedono la data prevista di arrivo degli animali,
+mediante il sistema informatizzato di collegamento tra autorità veterinarie
+previsto all’articolo 20 della direttiva 90/425/CEE ;
+
+b)
+
+procede all’esame degli animali entro le 48 ore che precedono la partenza al
+pascolo; gli animali devono essere debitamente identificati;
+
+c)
+
+rilascia un certificato conforme al modello che figura al punto 12.
+
+8. In caso d’insorgenza di malattie, le competenti autorità veterinarie prendono di
 comune accordo le misure che si rendono necessarie.
-Le suddette autorità esaminano altresì la questione delle eventuali spese da sostenere
-e, se del caso, consultano il Comitato misto veterinario.
+Le suddette autorità esaminano altresì la questione delle eventuali spese da sostenere. Se del caso, consultano il Comitato misto veterinario.
+9. In deroga alle disposizioni previste per il pascolo ai punti da 1 a 8, nel caso del
+pascolo giornaliero tra gli Stati membri e la Svizzera:
+307
+
+0.916.026.81
+
+Agricoltura
+
+a)
+
+gli animali non devono entrare in contatto con animali provenienti da altre
+aziende;
+
+b)
+
+il detentore degli animali s’impegna a segnalare all’autorità veterinaria
+competente ogni eventuale contatto degli animali con animali provenienti da
+altre aziende;
+
+c)
+
+il certificato sanitario di cui al punto 11 deve essere presentato alle autorità
+veterinarie competenti ogni anno civile, all’atto della prima introduzione
+degli animali in uno Stato membro o in Svizzera. Detto certificato sanitario
+deve poter essere presentato alle autorità veterinarie competenti su loro
+richiesta;
+
+d)
+
+le disposizioni di cui ai punti 2 e 3 si applicano soltanto all’atto della prima
+spedizione degli animali verso uno Stato membro o verso la Svizzera
+nell’anno civile in questione;
+
+e)
+
+le disposizioni del punto 7 non si applicano;
+
+f)
+
+il detentore degli animali s’impegna a comunicare all’autorità veterinaria
+competente la fine del periodo di pascolo.
+
+10. In deroga alle disposizioni previste per i canoni all’appendice 5 capitolo 3
+punto VI lettera D, per il pascolo giornaliero tra gli Stati membri e la Svizzera i
+canoni previsti sono riscossi una sola volta per anno civile.
+11. Modello di certificato sanitario per gli animali della specie bovina destinati al
+pascolo frontaliero.
+
+Certificato sanitario per il pascolo frontalieroa o per il pascolo
+giornalieroa degli animali delle specie bovine
+Stato di origine: Svizzeraa, d o Stato membro di originea
+.......................................................................................................................................
+Numero del certificatob
+Regione di origine:.........................................................................................................
+Nome e indirizzo dello speditore:..................................................................................
+.......................................................................................................................................
+Nome e indirizzo dell’azienda di origine:......................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+
+308
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+Informazioni sanitarie
+Certifico che ciascun animale della partita descritta in appresso:
+1. proviene da un’azienda d’origine e da un’area che, conformemente alla normativa comunitaria o alla legislazione nazionale, non sono soggette ad alcun divieto o
+restrizioni connessi con malattie degli animali che colpiscono i bovini;
+2. proviene da un allevamento d’origine, situato in Svizzera o in uno Stato membro
+o in una parte del suo territorio:
+a)
+
+che ha attuato una rete di sorveglianza approvata con la decisione .../.../CE
+della Commissione, per la Svizzera, dall’Accordo tra la Comunità europea e
+la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)a;
+
+b)
+
+riconosciuto come ufficialmente indenne da leucosi, tubercolosi e brucellosi;
+
+3. è un animale da allevamentoa o da produzionea che:
+–
+
+ha trascorso, per quanto è possibile verificare, gli ultimi 30 giorni o, se di età
+inferiore a 30 giorni, è vissuto sin dalla nascita nell’azienda d’origine e che
+nessun animale importato da un paese terzo è stato introdotto in detta azienda nel periodo in questione, a meno di non essere stato isolato da tutti gli
+altri animali dell’azienda;
+
+–
+
+non è stato in contatto negli ultimi trenta giorni con animali i cui allevamenti
+non soddisfano i requisiti di cui al punto 2.
+
+Descrizione della partita
+Data di partenza :...........................................................................................................
+Numero totale di animali: ..............................................................................................
+Identificazione dell’animale/degli animali:
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+6.
+
+........................................................................................................
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+309
+
+0.916.026.81
+
+Agricoltura
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+12.
+
+........................................................................................................
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
+ufficiale o riconosciutob.
+
+Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
+50 km):...........................................................................................................................
+Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
+Nome e indirizzo del destinatario (responsabile del luogo di pascolo): ........................
+.......................................................................................................................................
+Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionea (compilare in stampatello):
+Luogo/Luoghi di pascolo:..............................................................................................
+Codice di registrazione del pascolo: ..............................................................................
+310
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+Contea/Provincia: ..........................................................................................................
+Codice postale: .......................... Stato membro: ........................................o Svizzeraa
+Data di arrivo al pascolo:...............................................................................................
+Data prevista di partenza dal pascolo: ...........................................................................
+Previa indagine regolamentare certifico che:
+1. in data ……. (inserire la data) i suddetti animali sono, nelle 48 ore precedenti la
+partenza prevista, stati oggetto di un’ispezione e non hanno manifestato alcun segno
+di malattia infettiva o contagiosa;
+2. l’azienda di origine e, se del caso, il centro di raccolta riconosciuto e l’area in cui
+essi sono situati non sono soggetti, conformemente alla normativa comunitaria o alla
+legislazione nazionale, ad alcun divieto o restrizione connessi con malattie degli
+animali che colpiscono i bovini;
+3. sono soddisfatte tutte le pertinenti disposizioni della direttiva 64/432/CEE del
+Consiglio;
+4. gli animali di cui sopra soddisfano le garanzie addizionali per l’IBR/IPV,
+conformemente alla decisione 93/42/CEE della Commissione, le cui disposizioni si
+applicano, mutatis mutandis, conformemente all’accordo tra la Comunità europea e
+la Svizzera del 21 giugno 1999;
+5. al momento dell’ispezione, gli animali di cui sopra erano idonei ad essere
+trasportati secondo il percorso previsto, conformemente alle disposizioni della
+direttiva 91/628/CEE.c
+Certificazioneb
+Timbro ufficiale
+
+Luogo
+
+Data
+
+Firmab
+
+Nome e qualifica in lettere maiuscole: ..........................................................................
+.......................................................................................................................................
+Indirizzo del veterinario che firma il certificato:...........................................................
+.......................................................................................................................................
+Informazioni complementari
+1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
+stampa.
+2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine. Per il pascolo giornaliero
+il presente certificato è valido per l’intero periodo di pascolo.
+311
+
+0.916.026.81
+
+Agricoltura
+
+3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
+direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
+che precedono la data prevista di arrivo degli animali.
+a
+b
+
+Cancellare le diciture non pertinenti.
+Deve essere compilato dal veterinario ufficiale dello Stato membro di origine, per la
+Svizzera, dal veterinario preposto al controllo all’esportazione.
+La presente dichiarazione non esenta i trasportatori dagli obblighi che incombono loro in
+virtù delle disposizioni comunitarie vigenti, in particolare per quanto riguarda l’idoneità
+degli animali da trasportare.
+Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999.
+
+c
+
+d
+
+12. Modello di certificato sanitario per gli animali della specie bovina che ritornano
+dal pascolo frontaliero.
+
+Certificato sanitario per il ritorno dal pascolo frontaliero
+degli animali delle specie bovine (ritorno normale o anticipato)
+Numero del certificatoa
+Numero del
+certificato di riferimentob
+A) Descrizione della Partita
+Data di partenza: ...........................................................................................................
+Elenco degli animali al momento del ritorno anticipatoc
+o
+Elenco degli animali che figurano sul certificato sanitario di riferimentoc, d
+Numero totale di animali: ..............................................................................................
+Identificazione dell’animale/degli animali:
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+6.
+
+........................................................................................................
+
+312
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+12.
+
+........................................................................................................
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
+ufficiale o riconosciutoe.
+
+313
+
+0.916.026.81
+
+Agricoltura
+
+B) Destinazione degli animali
+Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionec (compilare in stampatello):
+Nome:.............................................................................................................................
+Via:.................................................................................................................................
+Contea/Provincia:...........................................................................................................
+Codice postale: ...........................Stato membro:.........................................o Svizzerac
+C) Mezzo di trasporto
+Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
+50 km):...........................................................................................................................
+Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
+D) Informazioni sanitarie
+Il sottoscritto, veterinario ufficiale, certifica che:
+1. in data ……. (inserire la data) i suddetti animali sono, al momento del carico o
+nelle 48 ore precedenti la partenza prevista, stati oggetto di un’ispezione e non
+hanno manifestato nessun segno di malattia infettiva o contagiosa;
+2. l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta ad
+alcun divieto o restrizione connessi con malattie degli animali che colpiscono i
+bovini, conformemente alla normativa comunitaria o nazionale e in particolare non è
+stato constatato alcun caso di tubercolosi, brucellosi o leucosi nel corso del periodo
+di pascolo.
+Certificazionee
+Timbro ufficiale
+
+Luogo
+
+Data
+
+Firma
+
+Nome e qualifica in lettere maiuscole: ..........................................................................
+.......................................................................................................................................
+Informazioni complementari
+1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
+stampa.
+2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine.
+3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
+314
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
+che precedono la data prevista di arrivo degli animali.
+a
+b
+c
+d
+
+e
+
+Numero attribuito dall’autorità competente.
+Numero del certificato sanitario utilizzato per il movimento di entrata nella zona di
+pascolo.
+Cancellare le diciture non pertinenti.
+Qualora uno o più animali siano ritornati nell’azienda di origine per motivi sanitari durante
+il periodo di pascolo, accompagnati da un certificato sanitario, occorre depennare i relativi
+dati identificativi dall’elenco iniziale, che deve quindi essere convalidato dal veterinario
+ufficiale.
+Deve essere compilato dal veterinario ufficiale.»
 
 IV. Norme specifiche
 A. Gli animali da macello destinati al mattatoio di Basilea saranno soggetti unicamente ad un controllo documentale ad uno dei punti di entrata in territorio svizzero.
@@ -21798,12 +22374,6 @@ del territorio della CE per essere scaricati in un altro punto del territorio de
 transitanti sul territorio della Svizzera, è richiesto unicamente un preavviso notificato alle autorità veterinarie svizzere. Questa norma si applica soltanto ai treni la cui
 composizione non è modificata durante il tragitto.
 
-306
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
 V. Norme per gli animali in transito sul territorio della Comunità o
 della Svizzera
 A. Gli animali vivi originari della Comunità che devono attraversare il territorio
@@ -21812,6 +22382,12 @@ necessari.
 B. Gli animali vivi originari della Svizzera che devono attraversare il territorio della
 Comunità sono soggetti unicamente ad un controllo documentale da parte delle
 autorità comunitarie. In caso di sospetto, queste ultime possono procedere a tutti i
+315
+
+0.916.026.81
+
+Agricoltura
+
 controlli necessari. Le autorità svizzere garantiscono che gli animali di cui trattasi
 sono scortati da un certificato di accettazione rilasciato dalle autorità del primo
 paese terzo destinatario.
@@ -21857,11 +22433,6 @@ Per l’Italia:
 ferrovia
 strada, ferrovia
 strada
-307
-
-0.916.026.81
-
-Agricoltura
 
 Per l’Austria:
 – Feldkirch-Tisis
@@ -21875,6 +22446,8 @@ ferrovia
 B. Per la Svizzera:
 con la Germania:
 
+316
+
 Thayngen
 Kreuzlingen
 Basilea
@@ -21882,6 +22455,10 @@ Basilea
 strada
 strada
 strada/ferrovia/aereo
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 con la Francia:
 
@@ -21932,12 +22509,6 @@ Comitato misto veterinario.
 B. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 19 della direttiva 91/496/CEE e all’articolo 57
 della legge sulle epizoozie.
 
-308
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Capitolo 3
 Disposizioni specifiche
 –
@@ -21949,6 +22520,12 @@ aeroporto di Basilea saranno oggetto di consultazioni nell’ambito del Comitato
 
 Per la Svizzera, i casi degli aeroporti di Ginevra-Cointrin e di BasileaMulhouse saranno oggetto di consultazioni nell’ambito del Comitato misto
 veterinario.
+
+317
+
+0.916.026.81
+
+Agricoltura
 
 I. Mutua assistenza
 A. Legislazione
@@ -21989,16 +22566,6 @@ epizoozie (OFE), modificata da ultimo il
 17 ottobre 2001 (RS 916.401), in particolare gli articoli 7–22 (registrazione e
 identificazione)
 
-309
-
-0.916.026.81
-
-Agricoltura
-
-Comunità europea
-
-Svizzera
-
 2. Regolamento (CE) n. 1760/2000 del
 Parlamento europeo e del Consiglio, del
 17 luglio 2000, che istituisce un sistema
@@ -22011,29 +22578,34 @@ dal regolamento (CE) n. 1825/2000
 della Commissione, del 25 agosto 2000,
 recante modalità di applicazione del
 regolamento (CE) n. 1760/2000 del
-Parlamento europeo e del Consiglio per
-quanto riguarda l’etichettatura delle
-carni bovine e dei prodotti a base di
-carni bovine (GU L 216 del 26.8.2000,
-pag. 8)
 
 2. Ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di
 animali, modificata da ultimo il
 20 novembre 2002 (RS 916.404)
 
-B. Modalità di applicazione particolari
-1. L’applicazione dell’articolo 3 paragrafo 2, dell’articolo 4 paragrafo 1 lettera a)
-quinto comma e dell’articolo 4 paragrafo 2 della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
-2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da prendere in considerazione ai sensi dell’articolo 5 paragrafo 3, è il 1° luglio 1999.
-3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
-l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
-Comitato misto veterinario.
-
-310
+318
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
+
+Comunità europea
+
+Svizzera
+
+Parlamento europeo e del Consiglio per
+quanto riguarda l’etichettatura delle
+carni bovine e dei prodotti a base di
+carni bovine (GU L 216 del 26.8.2000,
+pag. 8)
+B. Modalità di applicazione particolari
+1. L’applicazione dell’articolo 3 paragrafo 2, dell’articolo 4 paragrafo 1 lettera a)
+quinto comma e dell’articolo 4 paragrafo 2 della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
+2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da
+prendere in considerazione ai sensi dell’articolo 5 paragrafo 3, è il 1° luglio 1999.
+3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
+l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
+Comitato misto veterinario.
 
 III. Sistema shift
 A. Legislazione
@@ -22058,6 +22630,12 @@ epizoozie (OFE), modificata da ultimo il
 B. Modalità di applicazione particolari
 La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inserisce la
 Svizzera nel sistema SHIFT, come previsto dalla decisione 92/438/CEE del Consiglio.
+
+319
+
+0.916.026.81
+
+Agricoltura
 
 IV. Protezione degli animali
 A. Legislazione
@@ -22088,12 +22666,6 @@ l’esportazione di animali e prodotti
 animali, modificata da ultimo il
 16 ottobre 2002 (RS 916.443.11)
 
-311
-
-0.916.026.81
-
-Agricoltura
-
 B. Modalità di applicazione particolari
 1. Le autorità svizzere si impegnano a rispettare le disposizioni della direttiva
 91/628/CE per gli scambi tra la Svizzera e la Comunità europea e per le importazioni dai paesi terzi.
@@ -22108,6 +22680,12 @@ dell’ordinanza del 20 aprile 1988 concernente l’importazione, il transito e 
 V. Sperma, ovuli ed embrioni
 Le disposizioni del capitolo 1 punto VI e del capitolo 2 della presente appendice si
 applicano mutatis mutandis.
+
+320
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
 
 VI. Canoni
 A. Per i controlli degli animali vivi provenienti da paesi terzi diversi da quelli di cui
@@ -22149,27 +22727,22 @@ Comunità;
 
 per gli equidi.
 
-312
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
 D. Per gli animali destinati al pascolo frontaliero, vengono riscossi i seguenti
 canoni:
 –
 
-1 EUR/capo per il paese di spedizione e 1 EUR/capo per il paese di destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per partita.
-
-E. Ai fini del presente capitolo, s’intende per «partita» un quantitativo omogeneo
+1 EUR/capo per il paese di spedizione e 1 EUR/capo per il paese di
+destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per
+E. Aipartita.
+fini del presente capitolo, s’intende per «partita» un quantitativo omogeneo
 di animali dello stesso tipo, scortati dal medesimo certificato o documento
 sanitario, convogliati con lo stesso mezzo di trasporto, spediti da un unico
 speditore, provenienti dallo stesso paese o dalla stessa regione
 d’esportazione ed aventi la medesima destinazione.
 
-313
+321
 
-314
+322
 
 Ordinanza del 7 dicembre 1998
 sì
@@ -22326,7 +22899,7 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 Equivalenza
 
-315
+323
 
 0.916.026.81
 
@@ -22382,7 +22955,7 @@ sottoprodotti di
 origine animale
 non destinati al
 
-316
+324
 
 Norme svizzere
 
@@ -22556,7 +23129,7 @@ Condizioni commerciali
 Esportazioni dalla Svizzera verso la Comunità europea
 Equivalenza
 
-317
+325
 
 Condizioni speciali
 
@@ -22589,7 +23162,7 @@ quella comunitaria, la questione sarà sottoposta al Comitato misto veterinario.
 capitolo I della presente appendice verrà completato quanto prima possibile alla luce
 dei risultati dell’esame effettuato.
 
-318
+326
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -22633,7 +23206,7 @@ certificati sanitari attestanti il rispetto delle norme e delle condizioni veter
 la Commissione europea è competente per il coordinamento generale, le
 ispezioni e la supervisione dei sistemi d’ispezione, nonché l’azione legislativa finalizzata all’applicazione uniforme delle norme e delle condizioni veterinarie nell’ambito del mercato unico europeo.
 
-319
+327
 
 0.916.026.81
 
@@ -22644,7 +23217,7 @@ Appendice 8
 Adeguamento alle condizioni regionali
 Nessuno
 
-320
+328
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -22686,7 +23259,7 @@ di verifica di sistemi o programmi specializzati, occorrono periti qualificati;
 nomi degli stabilimenti o delle sedi da visitare;
 2.6 fatte salve le disposizioni in materia di libertà d’informazione, il verificatore
 è tenuto a rispettare la riservatezza delle informazioni commerciali e ad evitare conflitti d’interessi;
-321
+329
 
 0.916.026.81
 
@@ -22741,7 +23314,7 @@ di prodotti, i precedenti in materia di conformità con i requisiti prescritti
 dall’industria alimentare o dal paese esportatore, il volume della produzione,
 delle importazioni e delle esportazioni della merce in questione, i mutamenti
 
-322
+330
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -22787,20 +23360,20 @@ conciso, affinché le conclusioni della verifica siano comprensibili a tutti.
 Il verificato elabora un piano operativo per la correzione delle eventuali
 carenze riscontrate, possibilmente con un calendario di esecuzione indicativo.
 
-7
-
-Relazione
-Il verificatore trasmette quanto prima possibile al verificato la bozza di
-323
+331
 
 0.916.026.81
 
+7
+
 Agricoltura
 
+Relazione
+Il verificatore trasmette quanto prima possibile al verificato la bozza di
 relazione sulla verifica. Il verificato formula le proprie osservazioni entro un
 termine di un mese. Queste vengono inserite nella relazione definitiva.
 
-324
+332
 
 0.916.026.81
 
@@ -22866,7 +23439,7 @@ partita.
 Le disposizioni della presente rubrica saranno riesaminate nell’ambito del Comitato
 misto veterinario un anno dopo l’entrata in vigore del presente Allegato.
 
-325
+333
 
 0.916.026.81
 
@@ -22910,7 +23483,7 @@ Telefono: 41 (0)31 322 95 55
 Telefax: 41 (0)31 322 95 74
 53
 
-326
+334
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
 (RU 2004 2255).
@@ -22926,7 +23499,7 @@ Svizzera
 Telefono: 41 (0)31 323 81 03
 Telefax: 41 (0)31 323 82 27
 
-327
+335
 
 0.916.026.81
 
@@ -22967,7 +23540,7 @@ finale:
 Dichiarazione della Comunità concernente le preparazioni denominate «fondute»
 Dichiarazione della Svizzera concernente la grappa
 
-328
+336
 
 0.916.026.81
 
@@ -22987,7 +23560,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-329
+337
 
 0.916.026.81
 
@@ -23027,7 +23600,7 @@ prosciutto di Parma e San Daniele, 50 tonnellate/peso netto di prosciutto Serran
 170 tonnellate/peso netto di bresaola.
 Sono applicabili le regole di origine del regime non preferenziale.
 
-330
+338
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23069,7 +23642,7 @@ Per favorire l’adozione di normative aventi effetti equivalenti dal punto di v
 protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
 ai prodotti vegetali, le Parti si impegnano a svolgere consultazioni tecniche.
 
-331
+339
 
 0.916.026.81
 
@@ -23122,7 +23695,7 @@ Vitis L.
 
 54
 
-332
+340
 
 Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
 
@@ -23185,7 +23758,7 @@ Araceae
 Marantaceae
 Musaceae
 
-333
+341
 
 0.916.026.81
 
@@ -23246,7 +23819,7 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-334
+342
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23314,7 +23887,7 @@ Cydonia Mill.
 Diospyros L.
 Malus Mill.
 Mangifera L.
-335
+343
 
 0.916.026.81
 
@@ -23376,7 +23949,7 @@ Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
 conservazione
 – di Quercus L.
 
-336
+344
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23450,7 +24023,7 @@ in parte delle materie di cui alla lettera a), oppure costituito in tutto o in p
 di torba o di qualsiasi altro materiale inorganico solido destinato a mantenere
 in vita i vegetali.
 
-337
+345
 
 0.916.026.81
 
@@ -23520,7 +24093,7 @@ Decisione 93/359/CEE della Commissione, del 28 maggio 1993, che autorizza gli St
 del Consiglio per quanto riguarda il legname di Thuja L. originario degli
 Stati Uniti d’America
 
-338
+346
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23581,7 +24154,7 @@ modificata da ultimo dalla decisione 96/724/CE della Commissione del
 
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
 contro il marciume anulare della patata
-339
+347
 
 0.916.026.81
 
@@ -23629,7 +24202,7 @@ destinate alla piantagione, tranne le sementi, originarie dell’Argentina
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-340
+348
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23678,7 +24251,7 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-341
+349
 
 0.916.026.81
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
@@ -23723,7 +24296,7 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-342
+350
 
 Agricoltura
 
@@ -23745,7 +24318,7 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-343
+351
 
 0.916.026.81
 
@@ -23816,7 +24389,7 @@ vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 Direttiva 96/14/CE della Commissione, del 12 marzo 1996, che modifica
 alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 
-344
+352
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23872,7 +24445,7 @@ Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entr
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
 avvieranno le procedure relative all’inserimento nell’accordo agricolo di un allegato
 
-345
+353
 
 0.916.026.81
 
@@ -23914,7 +24487,7 @@ l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
-346
+354
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23958,7 +24531,7 @@ scientifica e tecnica (CREST);
 –
 
 Commissione amministrativa per la sicurezza sociale dei lavoratori migranti;
-347
+355
 
 0.916.026.81
 
@@ -23981,6 +24554,6 @@ conformità dell’articolo 100 dell’Accordo SEE55.
 
 55
 
-348
+356
 
 FF 1992 IV 481

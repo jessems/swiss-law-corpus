@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040401-de-pdf-a.pdf"
+version: "2004-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13139,12 +13139,6 @@ Bezeichnung
 
 (Traditionelle
 
-179
-
-0.916.026.81
-
-Landwirtschaft
-
 V. Weine mit Ursprung in der Italienischen Republik
 A. Geographische Angaben
 1
@@ -13207,6 +13201,7 @@ Asti
 Boca
 Bramaterra
 Caluso
+
 Canavese
 Cantavenna
 Carema
@@ -13215,12 +13210,12 @@ Casorzo d’Asti
 Castagnole Monferrato
 Castelnuovo Don Bosco
 Chieri
+179
+
+0.916.026.81
 Colli tortonesi
 Colline novaresi
 Colline saluzzesi
-
-180
-
 Coste della Sesia
 Diano d’Alba
 Dogliani
@@ -13229,29 +13224,9 @@ Gabiano
 Langhe monregalesi
 Langhe
 Lessona
-Loazzolo
-Monferrato
-Monferrato Casalese
-Ovada
-Piemonte
-Pinorelese
-Roero
-Sizzano
-Valsusa
-Verduno
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 1.2.2
 
-Aosta-Tal
-
-Arnad-Montjovet
-Chambave
-Nus
-Donnas
-La Salle
-1.2.3
+180
 
 Oltrepò Pavese
 Riviera del Garda Bresciano
@@ -13297,7 +13272,29 @@ Lugana
 Mantovano
 1.2.4
 
-0.916.026.81
+Loazzolo
+Monferrato
+Monferrato Casalese
+Ovada
+Piemonte
+Pinorelese
+Roero
+Sizzano
+Valsusa
+Verduno
+
+Aosta-Tal
+
+Arnad-Montjovet
+Chambave
+Nus
+Donnas
+La Salle
+1.2.3
+
+Landwirtschaft
+
+Venetien
 
 Meranese di collina
 Santa Maddalena
@@ -13315,7 +13312,7 @@ Valdadige
 Valle Isarco
 Vinschgau
 
-Venetien
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Bagnoli di Sopra
 Bagnoli
@@ -13328,11 +13325,30 @@ Colli Berici Barbarano
 Colli di Conegliano
 Colli di Conegliano Fregona
 Colli di Conegliano Refrontolo
-
 Colli Euganei
 Conegliano
 Conegliano Valdobbiadene
 Conegliano Valdobbiadene Cartizze
+1.2.6
+
+Friuli Annia
+Friuli Aquileia
+Friuli Grave
+Friuli Isonzo
+Friuli Latisana
+Isonzo del Friuli
+Lison Pramaggiore
+
+Ligurien
+
+Albenga
+Albenganese
+Cinque Terre
+Colli di Luni
+Colline di Levanto
+Dolceacqua
+1.2.8
+
 Custoza
 Etschtaler
 Gambellara
@@ -13340,40 +13356,27 @@ Garda
 Lessini Durello
 Lison Pramaggiore
 Lugana
-181
-
-0.916.026.81
 Montello
 Piave
 San Martino della Battaglia
 Soave
-1.2.6
+Valdadige
+Valdobbiadene
+Valpantena
+Valpolicella
 
-Colli di Parma
-Colli di Rimini
-Colli di Scandiano e Canossa
-Colli Piacentini
-Colli Piacentini Monterosso
-Colli Piacentini Val d’Arda
-Colli Piacentini Val Nure
-Colli Piacentini Val Trebbia
-Reggiano
-Reno
-Romagna
-Santa Croce
-Sorbara
+Friaul – Julisch Venetien
 
-Toskana
+Carso
+Colli Orientali del Friuli
+Colli Orientali del Friuli Cialla
+Colli Orientali del Friuli Ramandolo
+Colli Orientali del Friuli Rosazzo
+Collio
+Collio Goriziano
+1.2.7
 
-Barco Reale di Carmignano
-Bolgheri
-Bolgheri Sassicaia
-Candia dei Colli Apuani
-Carmignano
-Chianti
-Chianti classico
-Colli Apuani
-182
+0.916.026.81
 
 Finale
 Finalese
@@ -13395,45 +13398,39 @@ Colli Bolognesi Serravalle
 Colli Bolognesi Terre di Montebudello
 Colli Bolognesi Zola Predosa
 Colli d’Imola
+
 Colli di Faenza
-1.2.9
+Colli di Parma
+Colli di Rimini
+Colli di Scandiano e Canossa
+Colli Piacentini
+Colli Piacentini Monterosso
+Colli Piacentini Val d’Arda
+Colli Piacentini Val Nure
+Colli Piacentini Val Trebbia
+Reggiano
+Reno
+Romagna
+Santa Croce
+181
 
-Friuli Annia
-Friuli Aquileia
-Friuli Grave
-Friuli Isonzo
-Friuli Latisana
-Isonzo del Friuli
-Lison Pramaggiore
-
-Ligurien
-
-Albenga
-Albenganese
-Cinque Terre
-Colli di Luni
-Colline di Levanto
-Dolceacqua
-1.2.8
-
-Valdadige
-Valdobbiadene
-Valpantena
-Valpolicella
-
-Friaul – Julisch Venetien
-
-Carso
-Colli Orientali del Friuli
-Colli Orientali del Friuli Cialla
-Colli Orientali del Friuli Ramandolo
-Colli Orientali del Friuli Rosazzo
-Collio
-Collio Goriziano
-1.2.7
+0.916.026.81
 
 Landwirtschaft
 
+Sorbara
+1.2.9
+
+Toskana
+
+Barco Reale di Carmignano
+Bolgheri
+Bolgheri Sassicaia
+Candia dei Colli Apuani
+Carmignano
+Chianti
+Chianti classico
+Colli Apuani
 Colli dell’Etruria Centrale
 Colli di Luni
 Colline Lucchesi
@@ -13442,20 +13439,19 @@ Elba
 Empolese
 Montalcino
 Montecarlo
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Montecucco
 Montepulciano
-Montereggio di Massa Marittima
-Montescudaio
-Parrina
-Pisano di San Torpè
-Pitigliano
-Pomino
-San Gimignano
-San Torpè
 1.2.10
+
+Umbrien
+
+Assisi
+Colli Martani
+Colli Perugini
+Colli Amerini
+Colli Altotiberini
+Colli del Trasimeno
+1.2.11
 
 Matelica
 Metauro
@@ -13473,12 +13469,7 @@ Castelli Romani
 Cerveteri
 Circeo
 Colli albani
-Colli della Sabina
-Colli lanuvini
-Colli etruschi viterbesi
-Cori
-Frascati
-1.2.13
+182
 
 Lago di Corbara
 Montefalco
@@ -13498,6 +13489,14 @@ Esino
 Focara
 1.2.12
 
+Montereggio di Massa Marittima
+Montescudaio
+Parrina
+Pisano di San Torpè
+Pitigliano
+Pomino
+San Gimignano
+San Torpè
 Sant’Antimo
 Scansano
 Val d’Arbia
@@ -13509,25 +13508,25 @@ Val di Cornia Suvereto
 Valdichiana
 Valdinievole
 
-Umbrien
-
-Assisi
-Colli Martani
-Colli Perugini
-Colli Amerini
-Colli Altotiberini
-Colli del Trasimeno
-1.2.11
-
-0.916.026.81
-
+Colli della Sabina
+Colli lanuvini
+Colli etruschi viterbesi
+Cori
+Frascati
 Genazzano
 Gradoli
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Marino
 Montecompatri Colonna
 Montefiascone
 Olevano romano
 Orvieto
+1.2.13
+
+0.916.026.81
+
 Piglio
 Tarquinia
 Velletri
@@ -13540,12 +13539,7 @@ Abruzzo
 Abruzzo Colline teramane
 Controguerra
 Molise
-183
-
-0.916.026.81
 1.2.14
-
-Landwirtschaft
 
 Molise
 
@@ -13570,6 +13564,20 @@ Galluccio
 Guardiolo
 1.2.16
 
+Guardia Sanframondi
+Ischia
+Massico
+Penisola Sorrentina
+Penisola Sorrentina-Gragnano
+Penisola Sorrentina-Lettere
+Penisola Sorrentina-Sorrento
+Sannio
+Sant’Agata de’ Goti
+Solopaca
+Taburno
+Tufo
+Vesuvio
+
 Apulien
 
 Alezio
@@ -13585,21 +13593,7 @@ Gravina
 Leverano
 Lizzano
 Locorotondo
-1.2.17
 
-Guardia Sanframondi
-Ischia
-Massico
-Penisola Sorrentina
-Penisola Sorrentina-Gragnano
-Penisola Sorrentina-Lettere
-Penisola Sorrentina-Sorrento
-Sannio
-Sant’Agata de’ Goti
-Solopaca
-Taburno
-Tufo
-Vesuvio
 Lucera
 Manduria
 Martinafranca
@@ -13613,18 +13607,18 @@ San Severo
 Squinzano
 Trani
 
+183
+
+0.916.026.81
+
+1.2.17
+
+Landwirtschaft
+
 Basilikata
 
 Vulture
 1.2.18
-Bianco
-Bidegi
-Cirò
-Donnici
-Lamezia
-Melissa
-
-184
 
 Kalabrien
 Pollino
@@ -13634,8 +13628,12 @@ Savuto
 Scavigna
 Verbicaro
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+Bianco
+Bidegi
+Cirò
+Donnici
+Lamezia
+Melissa
 1.2.19
 
 Sizilien
@@ -13697,7 +13695,11 @@ Colli del sangro
 Colline Pescaresi
 2.2
 
-0.916.026.81
+Basilikata
+
+Basilicata
+
+184
 
 Colline Frentane
 Histonium
@@ -13705,10 +13707,11 @@ Terre di Chieti
 Valle Peligna
 Vastese
 
-Basilikata
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-Basilicata
 2.3
+
+0.916.026.81
 
 Autonome Provinz Bozen (Bolzano)
 
@@ -13726,18 +13729,17 @@ Calabria
 Condoleo
 Costa Viola
 Esaro
-
 Lipuda
 Locride
-Palizzi
-Pellaro
-Scilla
-185
-
-0.916.026.81
-Val di Neto
-Valdamato
 2.5
+
+Kampanien
+
+Colli di Salerno
+Dugenta
+Epomeo
+Irpinia
+2.6
 
 Paestum
 Pompeiano
@@ -13754,17 +13756,12 @@ Forli
 Modena
 2.7
 
+Palizzi
+Pellaro
+Scilla
+Val di Neto
+Valdamato
 Valle dei Crati
-
-Kampanien
-
-Colli di Salerno
-Dugenta
-Epomeo
-Irpinia
-2.6
-
-Landwirtschaft
 
 Ravenna
 Rubicone
@@ -13799,12 +13796,25 @@ Val Polcevera
 Lombardei
 
 Alto Mincio
+
 Benaco bresciano
+185
+
+0.916.026.81
 Bergamasca
 Collina del Milanese
 Montenetto di Brescia
 Mantova
+Pavia
 2.11
+
+Landwirtschaft
+
+Quistello
+Ronchi di Brescia
+Sabbioneta
+Sebino
+Terrazze Retiche di Sondrio
 
 Marken
 
@@ -13816,17 +13826,6 @@ Molise
 Osco
 Rotae
 Terre degli Osci
-186
-
-Pavia
-Quistello
-Ronchi di Brescia
-Sabbioneta
-Sebino
-Terrazze Retiche di Sondrio
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 2.13
 
 Apulien
@@ -13851,6 +13850,22 @@ Ogliastro
 Parteolla
 2.15
 
+Sizilien
+
+Camarro
+Colli Ericini
+Fontanarossa di Cerda
+Salemi
+2.16
+
+Autonome Provinz Trient
+
+Dolomiten
+Dolomiti
+Atesino
+Venezie
+186
+
 Salina
 Sicilia
 Valle Belice
@@ -13871,26 +13886,14 @@ Trexenta
 Valle dei Tirso
 Valli di Porto Pino
 
-Sizilien
-
-Camarro
-Colli Ericini
-Fontanarossa di Cerda
-Salemi
-2.16
-
-0.916.026.81
-
 Toscana
 Toscano
 Val di Magra
 
-Autonome Provinz Trient
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-Dolomiten
-Dolomiti
-Atesino
-Venezie
+0.916.026.81
+
 Vallagarina
 2.18
 
@@ -13919,9 +13922,6 @@ Veneto
 Veneto orientale
 Verona
 Veronese
-187
-
-0.916.026.81
 
 B. Traditionelle Begriffe
 Amarone
@@ -13953,13 +13953,11 @@ Vin Santo Occhio di Pernice
 Vin Santo
 Vino nobile
 
-188
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+187
 
 0.916.026.81
+
+Landwirtschaft
 
 VI. Weine mit Ursprung im Grossherzogtum Luxemburg
 A. Geographische Angaben
@@ -13990,6 +13988,18 @@ Machtum
 Mertert
 2
 
+Tafelweine mit geographischer Angabe
+
+–
+
+B. Traditionelle Begriffe
+Grand premier cru
+Marque nationale Appellation contrôlée / AC
+Premier cru
+Landwein
+
+188
+
 Moersdorf
 Mondorf
 Niederdonven
@@ -14008,21 +14018,9 @@ Wellenstein
 Wintringen
 Wormeldange
 
-Tafelweine mit geographischer Angabe
-
-–
-
-B. Traditionelle Begriffe
-Grand premier cru
-Marque nationale Appellation contrôlée / AC
-Premier cru
-Landwein
-
-189
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 VII. Weine mit Ursprung in der Portugiesischen Republik
 A. Geographische Angaben
@@ -14073,15 +14071,6 @@ Besteiros
 Castendo
 Serra da Estrela
 1.2.3
-Alijó
-Lamego
-Meda
-Sabrosa
-Vila Real
-
-190
-
-Bestimmtes Anbaugebiet Douro
 
 Lagos
 Madeira/Madère/Madera
@@ -14112,8 +14101,17 @@ Silgueiros
 Terras de Senhorim
 Terras de Azurara
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+Bestimmtes Anbaugebiet Douro
 
+Alijó
+Lamego
+Meda
+Sabrosa
+Vila Real
+
+189
+
+0.916.026.81
 1.2.4
 
 Bereich Favaios
@@ -14122,7 +14120,7 @@ Bereich Favaios
 
 Bestimmtes Anbaugebiet Varosa
 
-0.916.026.81
+Landwirtschaft
 
 Tarouca
 1.2.6
@@ -14182,7 +14180,9 @@ Ruby
 Tawny
 Vintage
 
-191
+190
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
@@ -14204,13 +14204,11 @@ Welsh Counties
 B. Traditionelle Angaben
 Regional wine
 
-192
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+191
 
 0.916.026.81
+
+Landwirtschaft
 
 IX. Weine mit Ursprung in der Republik Österreich
 A. Geographische Angaben
@@ -14282,17 +14280,17 @@ Bauernaussatz
 Bergäcker
 Edelgründe
 Gabarinza
+192
 
 Goldberg
 Hansagweg
 Heideboden
 Henneberg
 Herrnjoch
-193
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Herrnsee
 Hintenaussere Weingärten
@@ -14374,7 +14372,6 @@ Gaisrücken
 Goldberg
 Grossgebirge / Veliki vrh
 Hasenriegel
-194
 
 Haussatz
 Hochkramer
@@ -14385,10 +14382,11 @@ Katerstein
 Kirchberg
 Kleingebirge / Mali vrh
 Kleinhöfleiner Hügel
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+193
 
 0.916.026.81
+
+Landwirtschaft
 
 Klosterkeller Siegendorf
 Kogel
@@ -14478,13 +14476,14 @@ Goldbachtal
 Altes Weingebirge
 Deideckwald
 Dürrau
+194
 
 Gfanger
 Goldberg
 Himmelsthron
-195
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Hochäcker
 Hochberg
 Hochplateau
@@ -14511,7 +14510,7 @@ Kroatisch Minihof
 Lackenbach
 1.3.4
 
-Landwirtschaft
+0.916.026.81
 
 Raga
 Sandhoffeld
@@ -14558,7 +14557,6 @@ Deutschschützen-Eisenberg
 Deutsch Bieling
 Deutsch Ehrensdorf
 Deutsch Kaltenbrunn
-196
 
 Deutsch-Schützen
 Eberau
@@ -14569,9 +14567,9 @@ Gaas
 Gamischdorf
 Gerersdorf-Sulz
 Glasing
+195
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Grossmürbisch
 Güssing
 Güttenbach
@@ -14607,8 +14605,6 @@ Mühlgraben
 Neudauberg
 Neumarkt im Tauchental
 1.3.5
-
-0.916.026.81
 
 Neusiedl
 Neustift
@@ -14656,6 +14652,9 @@ Badener Berg
 Brunner Berg
 Dornfeld
 Goldeck
+196
+
+Landwirtschaft
 
 Tattendorfer Steinhölle (Stahölln)
 Schatzberg
@@ -14665,9 +14664,9 @@ Grossriede Les’hanl
 Hochleiten
 Holzspur
 In Brunnerberg
-197
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Jenibergen
 Kapellenweg
 Kirchenfeld
@@ -14715,9 +14714,8 @@ Lichtenwörth
 Lindabrunn
 Maria Enzersdorf
 Markt Piesting
-198
 
-Landwirtschaft
+0.916.026.81
 
 Pfaffstättner Kogel
 Prezessbühel
@@ -14765,14 +14763,14 @@ Wiener Neustadt
 Wiener Neudorf
 Wienersdorf
 Winzendorf
+197
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Winzendorf-Muthmannsdorf
 Wöllersdorf
 1.3.6
 
-0.916.026.81
+Landwirtschaft
 
 Wöllersdorf-Steinabrückl
 Zillingdorf
@@ -14860,13 +14858,13 @@ Unterrohrendorf
 Walkersdorf am Kamp
 Weinzierl bei Krems
 
-199
+198
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.3.7
 
-Landwirtschaft
+0.916.026.81
 
 Bestimmtes Anbaugebiet Kamptal
 
@@ -14947,15 +14945,14 @@ Altenberg
 Bromberg
 Erdpress
 Franzhauser
-200
 
 Fuchsberg
 Gänsacker
 Georgenberg
 Glockengiesser
+199
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Gmirk
 Goldberg
 Halterberg
@@ -15003,8 +15000,9 @@ Gugging
 Hasendorf
 Henzing
 Hintersdorf
+200
 
-0.916.026.81
+Landwirtschaft
 
 Satzen
 Schillingsberg
@@ -15052,9 +15050,9 @@ Saladorf
 Sieghartskirchen
 Sitzenberg-Reidling
 Spital
-201
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 St. Andrä-Wördern
 Staasdorf
 Stettenhof
@@ -15067,7 +15065,7 @@ Tulln
 Unterstockstall
 1.3.9
 
-Landwirtschaft
+0.916.026.81
 
 Wagram am Wagram
 Waltendorf
@@ -15148,11 +15146,9 @@ Neusiedl
 Neustift
 Nussdorf ob derTraisen
 Oberndorf am Gebirge
+201
 
-202
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Oberndorf in der Ebene
 Oberwinden
 Oberwölbing
@@ -15170,7 +15166,7 @@ St. Pölten
 Statzendorf
 1.3.10
 
-0.916.026.81
+Landwirtschaft
 
 Stollhofen
 Thallern
@@ -15246,9 +15242,11 @@ Maria Ellend
 Moosbrunn
 Pachfurth
 Petronell
-203
 
-0.916.026.81
+202
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Petronell-Carnuntum
 Prellenkirchen
 Regelsbrunn
@@ -15260,7 +15258,7 @@ Schönabrunn
 Schwadorf
 1.3.11
 
-Landwirtschaft
+0.916.026.81
 
 Sommerein
 Stixneusiedl
@@ -15340,13 +15338,12 @@ Willendorf
 Willendorf in der Wachau
 Wösendorf/Wachau
 
-204
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-1.3.12
+203
 
 0.916.026.81
+1.3.12
+
+Landwirtschaft
 
 Bestimmtes Anbaugebiet Weinviertel
 
@@ -15396,6 +15393,7 @@ Gollitschen
 Grossbergen
 Grundern
 Haad
+204
 
 Haidberg
 Haiden
@@ -15436,9 +15434,9 @@ Köhlberg
 Königsbergen
 Kreuten
 Lamstetten
-205
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Lange Ried
 Lange Vierteln
 Lange Weingärten
@@ -15486,9 +15484,8 @@ Alt Ruppersdorf
 Altenmarkt im Thale
 Altenmarkt
 Altlichtenwarth
-206
 
-Landwirtschaft
+0.916.026.81
 
 Saurüsseln
 Schachern
@@ -15536,9 +15533,9 @@ Amelsdorf
 Angern an der March
 Aschendorf
 Asparn an der Zaya
+205
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Aspersdorf
 Atzelsdorf
 Au
@@ -15586,8 +15583,9 @@ Engelhartstetten
 Engelsdorf
 Enzersdorf bei Staatz
 Enzersdorf im Thale
+206
 
-0.916.026.81
+Landwirtschaft
 
 Enzersfeld
 Erdberg
@@ -15636,9 +15634,9 @@ Grossharras
 Grosskadolz
 Grosskrut
 Grossmeiseldorf
-207
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Grossmugl
 Grossnondorf
 Grossreipersdorf
@@ -15686,9 +15684,8 @@ Hollabrunn
 Hollenstein
 Hörersdorf
 Horn
-208
 
-Landwirtschaft
+0.916.026.81
 
 Hornsburg
 Hüttendorf
@@ -15737,9 +15734,9 @@ Kronberg
 Kühnring
 Laa an der Thaya
 Ladendorf
+207
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Langenzersdorf
 Lanzendorf
 Leitzersdorf
@@ -15787,8 +15784,9 @@ Nexingin
 Niederabsdorf
 Niederfellabrunn
 Niederhollabrunn
+208
 
-0.916.026.81
+Landwirtschaft
 
 Niederkreuzstetten
 Niederleis
@@ -15837,9 +15835,9 @@ Peigarten
 Pellendorf
 Pernersdorf
 Pernhofen
-209
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Pettendorf
 Pfaffendorf
 Pfaffstetten
@@ -15887,9 +15885,8 @@ Rohrbach
 Rohrendorf/Pulkau
 Ronthal
 Röschitz
-210
 
-Landwirtschaft
+0.916.026.81
 
 Röschitzklein
 Roseldorf
@@ -15938,9 +15935,9 @@ Straning
 Stranzendorf
 Streifing
 Streitdorf
+209
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Stronsdorf
 Stützenhofen
 Sulz im Weinviertel
@@ -15975,7 +15972,7 @@ Wartberg
 Waschbach
 1.3.13
 
-0.916.026.81
+Landwirtschaft
 
 Watzelsdorf
 Weikendorf
@@ -16024,6 +16021,7 @@ Eichberg
 Einöd
 Gauitsch
 Grassnitzberg
+210
 
 Harrachegg
 Hochgrassnitzberg
@@ -16034,9 +16032,9 @@ Kranachberg
 Lubekogel
 Mitteregg
 Nussberg
-211
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Obegg
 Pässnitzerberger Römerstein
 Pfarrweingarten
@@ -16084,9 +16082,8 @@ Kitzeck im Sausal
 Kogelberg
 Kranach
 Kranachberg
-212
 
-Landwirtschaft
+0.916.026.81
 
 Urlkogel
 Wielitsch
@@ -16134,9 +16131,9 @@ Sausal-Kerschegg
 Schirka
 Schlossberg
 Schönberg
+211
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Schönegg
 Seggauberg
 Sernau
@@ -16153,7 +16150,7 @@ Steinriegel
 Sulz
 1.3.14
 
-0.916.026.81
+Landwirtschaft
 
 Sulztal an der Weinstrasse
 Tillmitsch
@@ -16200,6 +16197,8 @@ Marhof
 Mooskirchen
 Pitschgau
 
+212
+
 Preding
 Schwanberg
 Seiersberg
@@ -16218,12 +16217,11 @@ Weibling
 Wernersdorf
 Wies
 
-213
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 1.3.15
 
-Landwirtschaft
+0.916.026.81
 
 Bestimmtes Anbaugebiet Südoststeiermark
 
@@ -16315,11 +16313,9 @@ Giesselsdorf
 Gleichenberg-Dorf
 Gleisdorf
 Glojach
+213
 
-214
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Gnaning
 Gnas
 Gniebing
@@ -16366,8 +16362,9 @@ Ilz
 Ilztal
 Jagerberg
 Jahrbach
+214
 
-0.916.026.81
+Landwirtschaft
 
 Jamm
 Johnsdorf-Brunn
@@ -16416,9 +16413,9 @@ Mitterdorf an der Raab
 Mitterlabill
 Mortantsch
 Muggendorf
-215
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Mühldorf bei Feldbach
 Mureck
 Murfeld
@@ -16465,9 +16462,8 @@ Radkersburg Umgebung
 Radochen
 Ragnitz
 Raning
-216
 
-Landwirtschaft
+0.916.026.81
 
 Ratschendorf
 Reichendorf
@@ -16516,9 +16512,9 @@ Stadtbergen
 Stainz bei Straden
 Stang bei Hatzendorf
 Staudach
+215
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Stein
 Stocking
 Straden
@@ -16544,7 +16540,7 @@ Unterlassnitz
 Unterzirknitz
 1.3.16
 
-0.916.026.81
+Landwirtschaft
 
 Vockenberg
 Wagerberg
@@ -16592,6 +16588,7 @@ Hochfeld
 Jungenberg
 Jungherrn
 Kuchelviertel
+216
 
 Langteufel
 Magdalenenhof
@@ -16605,9 +16602,7 @@ Schenkenberg
 Steinberg
 Wiesthalen
 
-217
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 (c) Gemeinden oder Ortsteile:
 Dornbach
@@ -16621,6 +16616,19 @@ Kalksburg
 Liesing
 Mauer
 1.3.17
+
+0.916.026.81
+
+Neustift
+Nussdorf
+Ober Sievering
+Oberlaa-Stadt
+Ottakring
+Pötzleinsdorf
+Rodaun
+Stammersdorf
+Strebersdorf
+Unter Sievering
 
 Bestimmtes Anbaugebiet Vorarlberg
 
@@ -16658,24 +16666,11 @@ Auslese
 Auslesewein
 Beerenauslese
 Beerenauslesewein
-218
-
-Landwirtschaft
-
-Neustift
-Nussdorf
-Ober Sievering
-Oberlaa-Stadt
-Ottakring
-Pötzleinsdorf
-Rodaun
-Stammersdorf
-Strebersdorf
-Unter Sievering
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+217
 
 0.916.026.81
+
+Landwirtschaft
 
 Bergwein
 Eiswein
@@ -16723,9 +16718,10 @@ Neuchâtel
 Genève
 Jura
 
-219
+218
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 1.1
 
 Zürich
@@ -16748,7 +16744,7 @@ Kilchberg
 Männedorf
 1.1.2
 
-Landwirtschaft
+0.916.026.81
 
 Meilen
 – Appenhalde
@@ -16788,19 +16784,6 @@ Kloten
 Lufingen
 1.1.4
 
-Weinland
-
-Adlikon
-Andelfingen
-– Heiligberg
-Benken
-Berg am Irchel
-Buch am Irchel
-Dachsen
-Dättlikon
-Dinhard
-220
-
 Niederhasli
 Niederwenigen
 Nürensdorf
@@ -16814,6 +16797,19 @@ Wasterkingen
 Wil
 Winkel
 Weiach
+
+Weinland
+
+Adlikon
+Andelfingen
+– Heiligberg
+Benken
+Berg am Irchel
+Buch am Irchel
+Dachsen
+Dättlikon
+Dinhard
+
 Kleinandelfingen
 – Schiterberg
 Marthalen
@@ -16823,9 +16819,9 @@ Ossingen
 Pfungen
 Rheinau
 Rickenbach
+219
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Dorf
 – Goldenberg
 – Schloss Goldenberg
@@ -16841,6 +16837,22 @@ Hettlingen
 Humlikon
 – Klosterberg
 1.2
+
+Uri
+
+Bürglen
+Flüelen
+1.5
+
+Schwyz
+
+Altendorf
+Küssnacht am Rigi
+Leutschen
+Wangen
+Wollerau
+
+220
 
 Sigriswil
 Spiez
@@ -16889,7 +16901,7 @@ Ligerz/Gléresse
 Oberhofen
 1.3
 
-0.916.026.81
+Landwirtschaft
 
 Hitzkirch
 Hohenrain
@@ -16897,26 +16909,11 @@ Horw
 Meggen
 Weggis
 
-Uri
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-Bürglen
-Flüelen
-1.5
-
-Schwyz
-
-Altendorf
-Küssnacht am Rigi
-Leutschen
-Wangen
-Wollerau
-
-221
-
-0.916.026.81
 1.6
 
-Landwirtschaft
+0.916.026.81
 
 Nidwalden
 
@@ -16984,6 +16981,10 @@ Erlinsbach
 Flüh
 1.12
 
+Hofstetten
+Rodersdorf
+Witterswil
+
 Schaffhausen
 
 Altdorf
@@ -16994,11 +16995,6 @@ Dörflingen
 – Heerenberg
 Gächlingen
 Hallau
-222
-
-Hofstetten
-Rodersdorf
-Witterswil
 
 – Heerenberg
 – Munot
@@ -17008,9 +17004,9 @@ Siblingen
 – Eisenhalde
 Stein am Rhein
 – Blaurock
+221
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Löhningen
 Oberhallau
 Osterfingen
@@ -17018,7 +17014,7 @@ Rüdlingen
 Schaffhausen
 1.13
 
-0.916.026.81
+Landwirtschaft
 
 – Chäferstei
 Thayngen
@@ -17059,6 +17055,21 @@ Jona
 Marbach
 1.16
 
+Graubünden
+
+Bonaduz
+Cama
+Chur
+Domat/Ems
+Felsberg
+Fläsch
+Grono
+Igis
+Jenins
+Leggia
+
+222
+
 Mels
 Oberriet
 Pfäfers
@@ -17079,20 +17090,6 @@ Wartau
 Weesen
 Werdenberg
 Wil
-
-Graubünden
-
-Bonaduz
-Cama
-Chur
-Domat/Ems
-Felsberg
-Fläsch
-Grono
-Igis
-Jenins
-Leggia
-
 Maienfeld
 – St. Luzisteig
 Malans
@@ -17103,10 +17100,11 @@ San Vittore
 Verdabbio
 Zizers
 
-223
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+1.17
 
 0.916.026.81
-1.17
 
 Aargau
 
@@ -17160,9 +17158,6 @@ Produktionszone I
 
 Diessenhofen
 – St. Katharinental
-224
-
-Landwirtschaft
 
 Egliswil
 Elfingen
@@ -17206,9 +17201,9 @@ Zufikon
 
 Nussbaumen
 – St.Anna-Oelenberg
+223
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Frauenfeld
 – Guggenhürli
 – Holderberg
@@ -17223,36 +17218,6 @@ Niederneuenforn
 – Landvogt
 – Chrachenfels
 1.18.2
-
-– Chindsruet-Chardüsler
-Oberneuenforn
-– Farhof
-– Burghof
-Schlattingen
-– Herrenberg
-Stettfurt
-– Schloss Sonnenberg
-– Sonnenberg
-Uesslingen
-– Steigässli
-Warth
-– Karthause Ittingen
-
-Produktionszone II
-
-Amlikon
-Amriswil
-Buchackern
-Götighofen
-– Buchenhalde
-– Hohenfels
-Griesenberg
-Hessenreuti
-Märstetten
-– Ottenberg
-1.18.3
-
-0.916.026.81
 
 Sulgen
 – Schützenhalde
@@ -17290,6 +17255,38 @@ Gorduno
 Gudo
 Lumino
 
+224
+
+– Chindsruet-Chardüsler
+Oberneuenforn
+– Farhof
+– Burghof
+Schlattingen
+– Herrenberg
+Stettfurt
+– Schloss Sonnenberg
+– Sonnenberg
+Uesslingen
+– Steigässli
+Warth
+– Karthause Ittingen
+
+Produktionszone II
+
+Amlikon
+Amriswil
+Buchackern
+Götighofen
+– Buchenhalde
+– Hohenfels
+Griesenberg
+Hessenreuti
+Märstetten
+– Ottenberg
+1.18.3
+
+Landwirtschaft
+
 Mammern
 Mannenbach
 Salenstein
@@ -17305,12 +17302,11 @@ Robasacco
 Sanantonino
 Sementina
 
-225
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 1.19.2
 
-Landwirtschaft
+0.916.026.81
 
 Blenio
 
@@ -17351,22 +17347,6 @@ Lavertezzo
 Locarno
 1.19.5
 
-Lugano
-
-Agno
-Agra
-Aranno
-Arogno
-Astano
-Barbengo
-Bedano
-Bedigliora
-Bioggio
-Bironico
-Bissone
-Busco Luganese
-226
-
 Loco
 Losone
 Magadino
@@ -17384,6 +17364,22 @@ Tenero-Contra
 Verscio
 Vira Gambarogno
 Vogorno
+
+Lugano
+
+Agno
+Agra
+Aranno
+Arogno
+Astano
+Barbengo
+Bedano
+Bedigliora
+Bioggio
+Bironico
+Bissone
+Busco Luganese
+
 Cureggia
 Cureglia
 Curio
@@ -17396,9 +17392,9 @@ Lamone
 Lopagno
 Lugaggia
 Lugano
+225
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Breganzona
 Brusion Arsizio
 Cademario
@@ -17427,6 +17423,26 @@ Rovio
 Sala Capriasca
 Savosa
 1.19.6
+
+Mendrisio
+Meride
+Monte
+Morbio Inferiore
+Morbio Superiore
+Novazzano
+Rancate
+Riva San Vitale
+Salorino
+Stabio
+Tremona
+Vacallo
+
+Riviera
+
+Biasca
+Claro
+Cresciano
+226
 
 Magliaso
 Manno
@@ -17473,33 +17489,14 @@ Genestrerio
 Ligornetto
 1.19.7
 
-0.916.026.81
-
-Mendrisio
-Meride
-Monte
-Morbio Inferiore
-Morbio Superiore
-Novazzano
-Rancate
-Riva San Vitale
-Salorino
-Stabio
-Tremona
-Vacallo
-
-Riviera
-
-Biasca
-Claro
-Cresciano
+Landwirtschaft
 
 Iragna
 Lodrino
 Osogna
-227
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 1.19.8
 
 Valle Maggia
@@ -17538,6 +17535,8 @@ Montreux
 Ollon
 Paudex
 1.20.2
+
+0.916.026.81
 
 Gordevio
 Lodano
@@ -17583,9 +17582,6 @@ Bursinel
 Bursins
 Bussigny-près-Lausanne
 Bussy-Chardonney
-228
-
-Landwirtschaft
 
 Echichens
 Ecublens
@@ -17602,9 +17598,9 @@ Gland
 Grens
 Lavigny
 Lonay
+227
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Chigny
 Clarmont
 Coinsins
@@ -17631,6 +17627,28 @@ Tannay
 Tartegnin
 Tolochenaz
 1.20.3
+
+Mathod
+Montcherand
+Orbe
+Orny
+Pompaples
+Rances
+Suscévaz
+Treycovagnes
+Valeyres-sous-Rances
+Villars-sous-Champvent
+Yvonand
+
+Nord vaudois
+
+Bonvillars
+Concise
+Corcelles-près-Concise
+Fiez
+Fontaines-sur-Grandson
+
+228
 
 Luins
 – Château de Luins
@@ -17673,27 +17691,7 @@ Essert-sous-Champvent
 La Sarraz
 1.20.4
 
-0.916.026.81
-
-Mathod
-Montcherand
-Orbe
-Orny
-Pompaples
-Rances
-Suscévaz
-Treycovagnes
-Valeyres-sous-Rances
-Villars-sous-Champvent
-Yvonand
-
-Nord vaudois
-
-Bonvillars
-Concise
-Corcelles-près-Concise
-Fiez
-Fontaines-sur-Grandson
+Landwirtschaft
 
 Grandson
 Montagny-près-Yverdon
@@ -17701,9 +17699,8 @@ Novalles
 Onnens
 Valeyres-sous-Montagny
 
-229
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 1.20.5
 
 Vully
@@ -17713,6 +17710,8 @@ Chabrey
 Champmartin
 Constantine
 1.21
+
+0.916.026.81
 
 Montmagny
 Mur
@@ -17761,9 +17760,6 @@ Lens
 Leytron
 – Grand-Brûlé
 – Montagnon
-230
-
-Landwirtschaft
 
 Bratsch
 Brig/Brigue
@@ -17805,9 +17801,9 @@ Sion
 – La Folie
 – Lentine
 – Maragnenaz
+229
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 – Montibeux
 – Ravanay
 Leuk/Loèche
@@ -17832,6 +17828,30 @@ Veyras
 Muzot
 Ravyre
 1.22
+
+Gorgier
+Hauterive
+Le Landeron
+Neuchâtel
+– Champréveyres
+– La Coudre
+Peseux
+Saint-Aubin
+Saint-Blaise
+Vaumarcus
+
+Genève
+
+Aire-la-Ville
+Anières
+Avully
+Avusy
+Bardonnex
+– Charrot
+– Landecy
+Bellevue
+Bernex
+230
 
 – Molignon
 – Le Mont
@@ -17872,30 +17892,7 @@ Cressier
 Fresens
 1.23
 
-0.916.026.81
-
-Gorgier
-Hauterive
-Le Landeron
-Neuchâtel
-– Champréveyres
-– La Coudre
-Peseux
-Saint-Aubin
-Saint-Blaise
-Vaumarcus
-
-Genève
-
-Aire-la-Ville
-Anières
-Avully
-Avusy
-Bardonnex
-– Charrot
-– Landecy
-Bellevue
-Bernex
+Landwirtschaft
 
 Gy
 Hermance
@@ -17906,9 +17903,9 @@ Meinier
 Meyrin
 Perly-Certoux
 Plans-les-Ouates
-231
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Lully
 Cartigny
 Céligny ou Côte Céligny
@@ -17923,6 +17920,21 @@ Dardagny
 – Essertines
 Genthod
 1.24
+
+0.916.026.81
+
+Presinge
+Puplinges
+Russin
+Satigny
+– Bourdigny
+– Choully
+– Peissy
+Soral
+Troinex
+Vandoeuvres
+Vernier
+Veyrier
 
 Jura
 
@@ -17958,26 +17970,12 @@ Vin de pays
 Vinatura
 VITI
 Winzerwy
-232
+231
+
+0.916.026.81
 
 Landwirtschaft
 
-Presinge
-Puplinges
-Russin
-Satigny
-– Bourdigny
-– Choully
-– Peissy
-Soral
-Troinex
-Vandoeuvres
-Vernier
-Veyrier
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 Anlage 3
 
 Anlage betreffend Artikel 6 und 25
@@ -18075,11 +18073,11 @@ Vin doux naturel
 
 Weissherbst.
 
-233
+232
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Nach Anhang I der Verordnung (EWG) Nr. 3201/90 dürfen die Namen «Auslese»,
 «Beerliwein» und «Spätlese» jedoch bei der Vermarktung in der Gemeinschaft
@@ -18112,11 +18110,12 @@ f)
 
 die sich im Bordvorrat internationaler Transportmittel befinden.
 
-234
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+233
 
 0.916.026.81
+
+Landwirtschaft
+
 Anhang 8
 
 Über die gegenseitige Anerkennung und den Schutz
@@ -18153,17 +18152,17 @@ a)
 
 41
 
+234
+
 «Spirituose mit Ursprung in» gefolgt vom Namen einer der Parteien: eine in
 den Anlagen 1 und 2 aufgeführte Spirituose, die im Gebiet der genannten
 Partei hergestellt wurde;
 
 SR 0.632.11
 
-235
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 b)
 
@@ -18215,11 +18214,11 @@ Art. 5
 Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Gemeinschaft
 verwendet werden und
 
-236
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+235
 
 0.916.026.81
+
+Landwirtschaft
 
 sie sind ausschliesslich den Spirituosen und aromatisierten Getränken mit Ursprung
 in der Gemeinschaft vorbehalten, auf welche sie sich beziehen.
@@ -18250,13 +18249,13 @@ Handel ihren Namen oder den Namen ihres Geschäftsvorgängers zu verwenden,
 sofern der Name nicht so verwendet wird, dass die Verbraucher irregeführt werden.
 42
 
+236
+
 SR 0.632.20
 
-237
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Art. 9
 Dieser Anhang verpflichtet keine der Parteien, eine Bezeichnung der anderen Partei
@@ -18295,12 +18294,11 @@ dd) sie werden für wissenschaftliche oder technische Versuchszwecke bis
 höchstens 1 hl eingeführt;
 ee) sie sind für diplomatische, konsularische oder vergleichbare Einrichtungen bestimmt und werden als Teil der ihnen eingeräumten Freimengen eingeführt;
 ff) sie befinden sich im Bordvorrat internationaler Verkehrsmittel.
-
-238
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+237
 
 0.916.026.81
+
+Landwirtschaft
 
 Art. 14
 1. Jede Partei benennt die Stellen, die für die Überwachung der Einhaltung dieses
@@ -18353,11 +18351,11 @@ oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigt, so
 können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen
 getroffen werden, sofern unmittelbar nach Ergreifen der Massnahmen Konsultationen stattfinden.
 
-239
+238
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Haben die Parteien nach Abschluss der Konsultationen gemäss Absatz 1 keine
 Einigung erzielt, so kann die Partei, die die Konsultationen beantragt oder die in
@@ -18386,11 +18384,12 @@ bezeichnet oder aufgemacht sind, deren Bezeichnung oder Aufmachung jedoch nach
 einer Änderung dieses Abkommens dessen Bestimmungen nicht mehr entspricht, bis
 zur Erschöpfung der Bestände in den Verkehr gebracht werden.
 
-240
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+239
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 1
 
 Geschützte Bezeichnungen für Spirituosen mit Ursprung
@@ -18433,9 +18432,12 @@ Cognac
 – Bons Bois.)
 Fine Bordeaux
 Armagnac
-241
+240
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Bas-Armagnac
 Haut-Armagnac
 Ténarèse
@@ -18481,14 +18483,9 @@ Marc de Savoie
 Marc d’Auvergne
 Eau-de-vie de marc originaire des Coteaux de la Loire
 Eau-de-vie de marc des Côtes du Rhône
-242
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+241
 
 0.916.026.81
-
 Eau-de-vie de marc originaire de Provence
 Eau-de-vie de marc originaire du Languedoc
 Marc d’Alsace Gewürztraminer
@@ -18535,9 +18532,14 @@ Südtiroler Aprikot oder Südtiroler
 Marille/Aprikot dell’Alto Adige oder Marille dell’Alto Adige
 Südtiroler Kirsch/Kirsch dell’Alto Adige
 Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
-243
+242
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Südtiroler Obstler/Obstler dell’Alto Adige
 Südtiroler Gravensteiner/Gravensteiner dell’Alto Adige
 Südtiroler Golden Delicious/Golden Delicious dell’Alto Adige
@@ -18580,14 +18582,9 @@ Genziana trentina ou del Trentino
 Pacharán
 Pacharán navarro
 
-244
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+243
 
 0.916.026.81
-
 11. Spirituosen aus Wacholder
 Ostfriesischer Korngenever
 Genièvre Flandres Artois
@@ -18631,9 +18628,14 @@ Mariazeller Magenlikör
 Mariazeller Jagasaftl
 Puchheimer Bitter
 Puchheimer Schlossgeist
-245
+244
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Steinfelder Magenbitter
 Wachauer Marillenlikör
 Jägertee, Jagertee, Jagatee
@@ -18646,13 +18648,12 @@ Svensk Punsch/Swedish Punch
 Svensk Vodka/Swedish Vodka
 Suomalainen Vodka/Finsk Vodka/Vodka of Finland
 
-246
+245
+
+0.916.026.81
 
 Landwirtschaft
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 Anlage 2
 
 Geschützte Bezeichnungen für Spirituosen mit Ursprung
@@ -18697,9 +18698,12 @@ Kirsch suisse
 Luzerner Kirsch
 Luzerner Zwetschgenwasser
 Mirabelle d’Ajoie
-247
+246
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Mirabelle du Valais
 Poire d’Ajoie
 Poire d’Orange de la Baroche
@@ -18739,6 +18743,14 @@ Gotthard Kräuterbrand
 Luzerner Chrüter (Kräuterbrand)
 Walliser Chrüter (Kräuterbrand)
 
+247
+
+0.916.026.81
+Sonstige
+Lie du Mandement
+Lie de Dôle du Valais
+Lie du Valais
+
 248
 
 Landwirtschaft
@@ -18746,18 +18758,6 @@ Landwirtschaft
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Sonstige
-Lie du Mandement
-Lie de Dôle du Valais
-Lie du Valais
-
-249
-
-0.916.026.81
-
-Landwirtschaft
-
 Anlage 3
 
 Geschützte Bezeichnungen für aromatisierte Getränke
@@ -18769,23 +18769,23 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-250
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+249
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 4
 
 Geschützte Bezeichnungen für aromatisierte Getränke
 mit Ursprung in der Schweiz
 Keine
 
-251
+250
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anhang 9
 
 Landwirtschaftliche Erzeugnisse und Lebensmittel
@@ -18824,13 +18824,12 @@ Die Parteien treffen nach ihren einschlägigen internen Verfahren die erforderli
 Massnahmen, damit die Erzeugnisse gemäss Artikel 2, sofern sie den in Anlage 1
 genannten Rechts- und Verwaltungsvorschriften der jeweils anderen Partei entsprechen, eingeführt und in den Verkehr gebracht werden können.
 
-252
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 5
+251
 
 0.916.026.81
+Art. 5
+
+Landwirtschaft
 
 Etikettierung
 
@@ -18888,13 +18887,14 @@ fallenden Rechts- und Verwaltungsvorschriften der Parteien. Sie ist insbesondere
 dafür zuständig,
 –
 
+252
+
 die Gleichwertigkeit der Rechts- und Verwaltungsvorschriften der Parteien
 im Hinblick auf ihre Aufnahme in Anlage 1 zu prüfen;
-253
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -18919,11 +18919,12 @@ kann die Partei, die um die Konsultation ersucht oder die Massnahmen gemäss
 Absatz 1 erlassen hat, geeignete vorläufige Massnahmen treffen, um die Anwendung
 dieses Anhangs zu gewährleisten.
 
-254
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+253
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 1
 
 Geltende Gemeinschaftsvorschriften
@@ -18972,22 +18973,22 @@ am 7. Dezember 1998 (AS 1999 292).
 Von der Gleichwertigkeitsregelung ausgeschlossen sind:
 Schweizerische Erzeugnisse, deren Bestandteile im Zuge der Umstellung auf den
 ökologischen Landbau gewonnen wurden.
+254
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 2
+
+Durchführungsvorschriften
+Keine
+
 255
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 2
-
-Durchführungsvorschriften
-Keine
-
-256
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 Anhang 10
 
 Anerkennung der Kontrolle der Konformität
@@ -19037,14 +19038,14 @@ Kontrollbescheinigung
 (1) «Kontrollbescheinigung» im Sinne dieses Anhangs ist
 –
 
+256
+
 die vorgesehene Bescheinigung in Anhang I der Verordnung (EWG)
 Nr. 2251/92;
 
-257
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -19072,7 +19073,8 @@ Informationsaustausch
 
 (1) Gemäss Artikel 8 des Abkommens übermitteln die Parteien einander ein Verzeichnis der zuständigen Behörden und der für die Konformitätskontrolle zuständigen Stellen. Die Europäische Kommission unterrichtet das Bundesamt für Landwirtschaft über die Unregelmässigkeiten und Zuwiderhandlungen gegen die
 geltenden Normen, die sie hinsichtlich der Konformität der von Kontrollbescheinigungen begleiteten Partien von Obst und Gemüse mit Ursprung in der Schweiz oder
-– im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft – in der Gemeinschaft feststellt.
+– im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft – in der
+Gemeinschaft feststellt.
 (2) Damit beurteilt werden kann, ob die Bedingungen des Artikels 2 Absatz 2 dritter
 Gedankenstrich erfüllt sind, erlaubt das Bundesamt für Landwirtschaft auf Ersuchen
 der Europäischen Kommission, dass an Ort und Stelle eine gemeinsame Überprüfung der beauftragten Stellen durchgeführt wird.
@@ -19090,11 +19092,11 @@ Partei alle für eine eingehende Prüfung des betreffenden Falles erforderlichen
 Schweiz oder – im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft –
 mit Ursprung in der Gemeinschaft festgestellt, dass sie den geltenden Normen nicht
 entsprechen, und im Falle einer Verzögerung die Betrugsbekämpfungsmassnahmen
-258
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+257
 
 0.916.026.81
+
+Landwirtschaft
 
 unwirksam werden oder Wettbewerbsverzerrungen entstehen könnten, so können
 ohne vorherige Konsultationen vorläufige Schutzmassnahmen ergriffen werden,
@@ -19114,12 +19116,11 @@ Verwaltungsvorschriften der Parteien in den unter diesen Anhang fallenden Bereic
 (2) Insbesondere unterbreitet sie Vorschläge zur Anpassung und Überarbeitung der
 Anlage zu diesem Anhang und legt sie dem Unterausschuss vor.
 
-259
+258
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage43
 
 Schweizerische Kontrollstellen, die zur Ausstellung
@@ -19129,8 +19130,6 @@ zugelasssen sind
 
 43
 
-260
-
 Qualiservice
 Kapellenstrasse 5
 CH-3011 Bern
@@ -19138,9 +19137,12 @@ CH-3011 Bern
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Auschusses vom 18. März 2004
 (AS 2004 5235).
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+259
 
 0.916.026.81
+
+Landwirtschaft
+
 Anhang 11
 
 Veterinärhygienische und tierzüchterische Massnahmen
@@ -19176,11 +19178,11 @@ Durchführungsbestimmungen zu diesen Vorschriften sind in Anlage 3 aufgeführt.
 Die Anwendung dieser Rechtsvorschriften unterliegt den besonderen Bedingungen
 derselben Anlage.
 
-261
+260
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Art. 5
 Die Parteien kommen überein, dass der Tierzuchtbereich den Rechtsvorschriften
@@ -19217,15 +19219,14 @@ Futtermitteln und Arzneimittelvormischungen.
 
 44
 
-262
-
 SR 0.632.20 Anhang 1 A.4
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 10
+261
 
 0.916.026.81
+Art. 10
+
+Landwirtschaft
 
 Definitionen
 
@@ -19287,12 +19288,13 @@ Massnahmen in den Bereichen bzw. Teilbereichen der tierischen Erzeugung, auf
 Rechtsvorschriften, auf Überwachungs- und Kontrollregelungen bzw. -teilregelungen oder auf spezifische Rechtsvorschriften und Anforderungen auf dem Gebiet der
 Überwachung und/oder Hygiene.
 
-263
+262
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Art. 13
 
-Landwirtschaft
+0.916.026.81
 
 Feststellung der Gleichwertigkeit
 
@@ -19349,9 +19351,11 @@ b)
 
 im Falle der nicht als gleichwertig anerkannten Massnahmen: den Bedingungen gemäss Anlage 10 Teil B;
 
-264
+263
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
+
+Landwirtschaft
 
 c)
 
@@ -19362,8 +19366,6 @@ d)
 im Falle der Kontrollgebühren: Anlage 10 Teil D.
 
 Art. 16
-
-0.916.026.81
 
 Überprüfung
 
@@ -19421,11 +19423,11 @@ der Verbrauchergesundheit getroffen wurden, hinausgehen, sowie über jede
 Änderung ihrer Seuchenverhütungspolitik, einschliesslich ihrer Impfpolitik.
 
 3. Die Unterrichtung gemäss Absatz 2 erfolgt schriftlich an die in Anlage 11 genannten Verbindungsstellen.
-265
+264
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Besteht die Gefahr, dass die Gesundheit von Mensch und Tier ernsthaft und
 unmittelbar bedroht wird, kann die betroffene Partei die Verbindungsstelle gemäss
@@ -19465,11 +19467,11 @@ Daten, mit denen sie ihre Auffassung bzw. ihre Ansprüche begründen, den zustä
 4. Die Verbindungsstellen für diesen Informationsaustausch sind in Anlage 11
 angegeben.
 
-266
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+265
 
 0.916.026.81
+
+Landwirtschaft
 
 Titel III
 Allgemeine Bestimmungen
@@ -19509,11 +19511,11 @@ entsprechend unterrichtet.
 Behörden. Nach Prüfung der Lage übernimmt die Schweiz die beschlossenen
 Schutzmassnahmen, es sei denn, sie hält die Massnahmen für ungerechtfertigt. In
 
-267
+266
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 diesem Falle finden die Bestimmungen gemäss Absatz 1 dieses Artikels Anwendung.
 4. Beschliesst die Schweiz, hinsichtlich eines Drittlands Schutzmassnahmen zu
@@ -19522,11 +19524,12 @@ unverzüglich in Kraft zu setzen, treten die zuständigen Dienststellen der Komm
 finden. Gegebenenfalls kann auf Antrag einer der Parteien der Gemischte Ausschuss
 befasst werden.
 
-268
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+267
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 145
 
 Seuchenbekämpfung/Seuchenmeldung
@@ -19585,14 +19588,14 @@ B. Besondere Durchführungsbestimmungen
 1. Grundsätzlich teilen sich die EG-Kommission und das Bundesamt für Veterinärwesen gegenseitig mit, wenn sie eine Notimpfung durchzuführen beabsichtigen. In
 45
 
+268
+
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-269
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 äussersten Dringlichkeitsfällen werden der Beschluss über die Durchführung der
 Notimpfung und die einschlägigen Durchführungsvorschriften mitgeteilt. In jedem
@@ -19635,13 +19638,13 @@ Seuchen), 116 bis 121 (Feststellung der
 Schweinepest bei der Schlachtung,
 besondere Massnahmen zur Bekämpfung der Schweinepest)
 
-270
+269
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
 
 Europäische Gemeinschaft
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -19681,11 +19684,11 @@ dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
 Aufgaben dieses Laboratoriums sind in Anhang IV der Richtlinie 2001/89/EWG
 festgelegt.
 
-271
+270
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 III. Pferdepest
 A. Rechtsvorschriften
@@ -19733,11 +19736,11 @@ im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge angelastet werden
 können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang III der
 Richtlinie 92/35/EWG festgelegt.
 
-272
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+271
 
 0.916.026.81
+
+Landwirtschaft
 
 3. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 92/35/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
@@ -19783,11 +19786,11 @@ B. Besondere Durchführungsbestimmungen
 1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
 Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für Geflügelpest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser
 
-273
+272
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang V der Richtlinie 92/40/EWG festgelegt.
 2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
@@ -19833,13 +19836,13 @@ Volkswirtschaftsdepartement
 (SR 172.216.1), insbesondere Artikel 8
 (Referenzlaboratorium)
 
-274
+273
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
 
 Europäische Gemeinschaft
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -19866,11 +19869,11 @@ den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-275
+274
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 VI. Fischseuchen
 A. Rechtsvorschriften
@@ -19924,11 +19927,11 @@ Gemischten Veterinärausschuss mitgeteilt.
 8200 Aarhus, Dänemark, wird zum gemeinsamen Referenzlaboratorium für Fischseuchen ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
 dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
 
-276
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+275
 
 0.916.026.81
+
+Landwirtschaft
 
 Aufgaben dieses Laboratoriums sind in Anhang C der Richtlinie 93/53/EWG festgelegt.
 5. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
@@ -19986,13 +19989,14 @@ Artikel 40 (Lebensmittelkontrolle)
 1. März 1995 (FhyV), zuletzt geändert
 am 28. März 2001 (SR 817.190), insbesondere die Artikel 31, 32 und 33
 (Schlachttieruntersuchung), Artikel 48
-277
 
-0.916.026.81
+276
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Europäische Gemeinschaft
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -20028,11 +20032,11 @@ B. Besondere Durchführungsbestimmungen
 1. Die Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
 Surrey KT15 3NB, Vereinigtes Königreich, werden zum gemeinsamen Referenzlaboratorium für bovine spongiforme Enzephalopathie (BSE) ernannt. Die Schweiz
 trägt die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden
-278
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+277
 
 0.916.026.81
+
+Landwirtschaft
 
 Vorgänge angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang X Kapitel B der Verordnung (EG) Nr. 999/2001 festgelegt.
 2. Gemäss Artikel 57 des Tierseuchengesetzes verfügt die Schweiz über eine Notfalldokumentation zur Durchführung von BSE-Bekämpfungsmassnahmen.
@@ -20063,11 +20067,11 @@ Gemäss Artikel 175a der Tierseuchenverordnung führt die Schweiz obligatorisch 
 allen mehr als 30 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb
 verendet sind oder bei der Schlachttieruntersuchung für krank befunden wurden,
 sowie an einer Stichprobe von mehr als 30 Monate alten Rindern, die zum Verzehr
-geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteil279
+geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteil278
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 nehmer ein freiwilliges Programm zur Überwachung von mehr als 20 Monate alten
 Rindern, die zum Verzehr geschlachtet werden, durch.
@@ -20096,11 +20100,11 @@ Gemäss Artikel 4a der Verordnung über die Entsorgung tierischer Abfälle (VETA
 werden in der Schweiz Fleischabfälle, einschliesslich spezifizierten Risikomaterials
 und im Betrieb verendeter Tiere, verbrannt.
 
-280
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+279
 
 0.916.026.81
+
+Landwirtschaft
 
 VIII. Andere Tierseuchen
 A. Rechtsvorschriften
@@ -20157,11 +20161,11 @@ die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge
 angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in
 Anhang III der Richtlinie 92/119/EWG festgelegt.
 
-281
+280
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
 Notfalldokumentation. Zu dieser Notfalldokumentation hat das Bundesamt für
@@ -20202,11 +20206,12 @@ Artikel 291 (Meldepflicht, Berichterstattung) und die Artikel 292 bis 299 (Aufsi
 B. Besondere Durchführungsbestimmungen
 In Zusammenarbeit mit dem Bundesamt für Veterinärwesen beteiligt die Kommission die Schweiz nach Massgabe der Richtlinie 82/894/EWG am Tierseuchenmeldesystem.
 
-282
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+281
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 246
 
 Tiergesundheit: Handel und Vermarktung
@@ -20250,14 +20255,14 @@ werden dem Gemischten Veterinärausschuss mitgeteilt.
 3. Zum Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs A Teil II Nummer 7 der Richtlinie 64/432/EWG hinsichtlich der
 46
 
+282
+
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-283
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Rinderbrucellose erfüllt. Zur Aufrechterhaltung des Status der amtlich anerkannten
 Brucellosefreiheit des nationalen Rinderbestands verpflichtet sich die Schweiz,
@@ -20320,12 +20325,11 @@ g)
 
 der Status der amtlich anerkannten Tuberkulosefreiheit kann nur erlangt
 werden, sofern alle als infiziert geltenden Tiere des Bestands eliminiert und
-
-284
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+283
 
 0.916.026.81
+
+Landwirtschaft
 
 die Räumlichkeiten und Ausrüstungen des betreffenden Betriebs desinfiziert
 wurden und alle über sechs Wochen alten verbleibenden Tiere auf mindestens zwei amtliche intrakutane Tuberkulinproben im Sinne des Anhangs B
@@ -20369,12 +20373,13 @@ Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegen
 Status verpflichtet sich die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
+284
+
 Der nationale Rinderbestand wird im Rahmen von Stichprobenuntersuchungen überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit
-285
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 einer Nachweissicherheit von 99 % eine Befallsrate von 0,1 % der Bestände
 festgestellt werden kann;
@@ -20432,11 +20437,11 @@ Bestimmungen der Entscheidung 2001/618/EG (ABl. L 215 vom 9.8.2001, S. 48),
 zuletzt geändert durch die Entscheidung 2002/270/EG (ABl. L 93 vom 10.4.2002,
 S. 7), mutatis mutandis.
 
-286
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+285
 
 0.916.026.81
+
+Landwirtschaft
 
 Das Bundesamt für Veterinärwesen unterrichtet die Kommission unverzüglich über
 jede Änderung der Bedingungen, die zur Anerkennung des Status geführt haben. Der
@@ -20482,18 +20487,19 @@ Schweiz» eingefügt;
 «– in Bezug auf (Seuche): Infektiöse Bovine Rhinotracheitis
 – gemäss der Entscheidung 93/42/EWG der Kommission, welche
 mutatis mutandis anzuwenden ist;
-287
+
+286
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+–
+
+–
 
 0.916.026.81
 
-Landwirtschaft
-
-–
-
 gemäss dem Abkommen zwischen der Europäischen Gemeinschaft
 und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer I)»;
-
-–
 
 in der Fussnote 4 des Bescheinigungsmusters 1 werden nach dem Wort
 «Kommission» die Worte «, für die Schweiz mit dem Abkommen zwischen
@@ -20550,11 +20556,11 @@ Behörden handelt es sich in der Anmerkung (*) zur Unterschrift am Ende
 von Abschnitt C der Muster 1 und 2 um die Schweiz («in der Schweiz» oder
 «in die Schweiz»);
 
-288
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+287
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -20578,6 +20584,8 @@ vom 21. Juni 1999.».
 Veterinärbescheinigung begleitet sein, die folgende Erklärung enthält:
 –
 
+288
+
 «Es handelt sich um Rinder, die
 – mit Hilfe eines dauerhaften Kennzeichnungssystems identifiziert werden, mit dem das Muttertier oder der Herkunftsbestand ermittelt und
 festgestellt werden kann, dass die Tiere nicht von BSE-verdächtigen
@@ -20586,11 +20594,9 @@ der Diagnose geboren wurden;
 – nicht aus Beständen stammen, die wegen eines BSE-Verdachtfalls untersucht werden;
 – nach dem 1. Juni 2001 geboren wurden.»
 
-289
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 II. Schafe und Ziegen
 A. Rechtsvorschriften
@@ -20645,14 +20651,13 @@ geeignete Massnahmen getroffen werden können.
 Jahr, das auf den Tag des Inkrafttretens dieses Anhangs folgt, folgende Anforderungen erfüllen:
 –
 
-290
-
 Alle über sechs Monate alte Ziegen des Herkunftsbetriebs sind in den letzten
 drei Jahren in einem Abstand von jeweils 12 Monaten dreimal und mit
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+289
 
 0.916.026.81
+
+Landwirtschaft
 
 Negativbefund serologisch auf virale Arthritis/Enzephalitis der Ziegen
 untersucht worden;
@@ -20705,11 +20710,11 @@ es wird eine Fussnote 6 mit folgendem Wortlaut angefügt: «Für die Schweiz
 nach AS 2002 2147 und dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-291
+290
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 III. Equiden
 A. Rechtsvorschriften
@@ -20766,17 +20771,16 @@ b)
 Die Bestimmungen des Anhangs C der Richtlinie 90/426/EWG mit nachstehenden Anpassungen gelten mutatis mutandis für die Schweiz:
 – Im Titel werden die Worte «und der Schweiz (e)» angefügt;
 
-292
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-–
-–
-–
-–
-–
+291
 
 0.916.026.81
+–
+–
+–
+–
+–
+
+Landwirtschaft
 
 in Unterabsatz 2 werden vor dem Wort «Versandmitgliedstaat» die
 Worte «Versandland: Schweiz oder» eingefügt;
@@ -20826,11 +20830,11 @@ Gemischten Veterinärausschuss einen Plan, in dem die Massnahmen für die Zulass
 3. Die Haltungsbedingung gemäss Artikel 7 Absatz 1 erster Gedankenstrich der
 Richtlinie 90/539/EWG gilt mutatis mutandis für die Schweiz.
 
-293
+292
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Für den Versand von Bruteiern in die Gemeinschaft verpflichten sich die schweizerischen Behörden, die Kennzeichnungsvorschriften der Verordnung (EWG)
 Nr. 1868/77 der Kommission einzuhalten. Für die Schweiz wird das Kürzel «CH»
@@ -20876,15 +20880,14 @@ Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IV)» ersetzt;
 – in der Fussnote 3 der Muster 1, 3, 4 und 5 sowie in der Fussnote 4 von
 Muster 2 werden nach dem Wort «Schweden)» die Worte «oder bei
 Versendung in die Schweiz» eingefügt;
-294
+293
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 –
 
 b)
 
-0.916.026.81
+Landwirtschaft
 
 den Mustern 1, 3, 4 und 5 wird eine Fussnote 5 und dem Muster 2 wird
 eine Fussnote 6 mit folgendem Wortlaut angefügt: «Für die Schweiz
@@ -20920,11 +20923,11 @@ Muster 5:
 des Abkommens zwischen der Europäischen Gemeinschaft und der
 Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IV)»;
 
-295
+294
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Muster 6:
 «Das vorstehend bezeichnete Geflügel entspricht den Bestimmungen
@@ -20977,11 +20980,11 @@ Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusse
 4. Zur Anwendung des Artikels 15 der Richtlinie 91/67/EWG verpflichten sich die
 schweizerischen Behörden, die Probenahmepläne und die Diagnoseverfahren vorschriftsmässig festzulegen.
 
-296
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+295
 
 0.916.026.81
+
+Landwirtschaft
 
 5. Insbesondere auf der Grundlage des Artikels 17 der Richtlinie 91/67/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
@@ -21035,12 +21038,13 @@ Behörden unter Punkt V Buchstabe c) die Worte «im Anhang A Spalte 2 der
 Listen I und II der Richtlinie 91/67/EWG aufgeführten» durch die Worte «je
 nach Art für IHN, VHS, Bonamiose bzw. Marteilliose».
 
-297
+296
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 f)
 
-Landwirtschaft
+0.916.026.81
 
 Die Transportbescheinigung für die Vermarktung von frei lebenden Fischen,
 Weichtieren oder Krebstieren, ihren Eiern und Gameten ist in Anhang II der
@@ -21087,19 +21091,18 @@ des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 2. a)
 
-298
-
 Für Sendungen aus der Europäischen Gemeinschaft in die Schweiz gilt die
 Gesundheitsbescheinigung gemäss Anhang C der Richtlinie 89/556/EWG
 mit folgenden Anpassungen:
 – In Feld 9 wird das Wort «Bestimmungsmitgliedstaat» durch die Worte
 «Bestimmungsland: Schweiz (3)» ersetzt;
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-–
+297
 
 0.916.026.81
+–
+
+Landwirtschaft
 
 es wird eine Fussnote 3 mit folgendem Wortlaut angefügt: «Für die
 Schweiz nach AS 2002 2147 und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.».
@@ -21150,11 +21153,11 @@ B. Besondere Durchführungsbestimmungen
 wird zur Kenntnis genommen, dass sich in allen schweizerischen Besamungsstationen ausschliesslich Tiere befinden, die mit Negativbefund einem Serumneutralisationstest oder ELISA-Test unterzogen wurden.
 2. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 88/407/EWG werden
 dem Gemischten Veterinärausschuss mitgeteilt.
-299
+298
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 88/407/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
@@ -21212,11 +21215,11 @@ Ausfuhrbetriebe)
 B. Besondere Durchführungsbestimmungen
 1. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 90/429/EWG werden
 dem Gemischten Veterinärausschuss mitgeteilt.
-300
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+299
 
 0.916.026.81
+
+Landwirtschaft
 
 2. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 90/429/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
@@ -21247,11 +21250,11 @@ Gemeinschaft und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer VIII)�
 AS 2002 2147 und dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-301
+300
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 IX. Andere Tierarten
 A. Rechtsvorschriften
@@ -21307,11 +21310,11 @@ denen, die sich aus der Anwendung dieses Anhangs und insbesondere im Zuge der
 etwaigen Schutzmassnahmen gemäss Artikel 20 ergeben, verboten oder beschränkt
 wird.
 
-302
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+301
 
 0.916.026.81
+
+Landwirtschaft
 
 3. a)
 
@@ -21358,16 +21361,18 @@ mit folgenden Anpassungen:
 – unter Nummer 14.5 werden nach dem Wort «Richtlinie» die Worte
 «, für die Schweiz nach dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IX)» angefügt;
-303
 
-0.916.026.81
+302
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 –
 
 –
 
 b)
 
-Landwirtschaft
+0.916.026.81
 
 die Fussnote 8 erhält folgende Fassung: «Auszufüllen, wenn ein Mitgliedstaat oder die Schweiz nach geltendem Gemeinschaftsrecht bzw.
 nach dem Abkommen zwischen der Europäischen Gemeinschaft und
@@ -21416,12 +21421,11 @@ c)
 
 Sendungen von Hunden und Katzen aus der Schweiz in das Vereinigte
 Königreich, nach Irland und nach Schweden, unterliegen den Bestimmungen
-
-304
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+303
 
 0.916.026.81
+
+Landwirtschaft
 
 des Artikels 10 Absatz 3 der Richtlinie 92/65/EWG. Es gilt das Kennzeichnungssystem gemäss der Entscheidung 94/274/EWG der Kommission. Die
 Bescheinigung gemäss der Entscheidung 94/273/EG der Kommission ist mit
@@ -21467,12 +21471,14 @@ die Schweiz gilt die Bescheinigung gemäss der Entscheidung 95/307/EG der
 Kommission mit folgenden Anpassungen:
 – in Feld 9 wird das Wort «Bestimmungsmitgliedstaat» durch die Worte
 «Bestimmungsland: Schweiz (6)» ersetzt;
-305
 
-0.916.026.81
+304
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 –
 
-Landwirtschaft
+0.916.026.81
 
 es wird eine Fussnote 6 mit folgendem Wortlaut angefügt: «Für die
 Schweiz nach AS 2002 2147 und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.».
@@ -21515,15 +21521,14 @@ Entscheidung 95/483/EG der Kommission mit folgenden Anpassungen:
 – Im Titel der Bescheinigung werden nach dem Wort «Handel» die Worte «oder für den Handel mit der Schweiz (3)» eingefügt;
 – in Feld 9 wird das Wort «Bestimmungsmitgliedstaat» durch die Worte
 «Bestimmungsland: Schweiz» ersetzt;
-306
+305
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 –
 
 b)
 
-0.916.026.81
+Landwirtschaft
 
 es wird eine Fussnote 3 mit folgendem Wortlaut angefügt: «Für die
 Schweiz nach AS 2002 2147 und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.».
@@ -21575,12 +21580,13 @@ Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 Für die Bescheinigung in Teil 3 gilt Folgendes:
 –
 
+306
+
 in Feld 1 werden vor dem Wort «Herkunftsmitgliedstaat» die Worte «Herkunftsland: Schweiz (10) oder» eingefügt;
-307
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -21609,11 +21615,12 @@ Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom
 es wird eine Fussnote 10 mit folgendem Wortlaut angefügt: «Für die
 Schweiz nach AS 2002 2147 und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-308
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+307
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 347
 
 Einfuhr lebender Tiere und bestimmter tierischer Erzeugnisse
@@ -21641,14 +21648,14 @@ F. Rinderembryonen
 Richtlinie 89/556/EWG des Rates vom 25. September 1989 über viehseuchenrechtliche Fragen beim innergemeinschaftlichen Handel mit Embryonen von Hausrindern
 47
 
+308
+
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-309
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 und bei ihrer Einfuhr aus Drittländern (ABl. L 302 vom 19.10.1989, S. 1), zuletzt
 geändert durch die Entscheidung 94/113/EG der Kommission (ABl. L 53 vom
@@ -21686,11 +21693,12 @@ strenge Massnahmen durchzuführen beabsichtigt, unterrichtet es die zuständigen
 Kommissionsdienststellen entsprechend. In diesem Falle tritt der Gemischte Veterinärausschuss zusammen, um über geeignete Massnahmen zur Klärung der Lage zu
 beraten. Die schweizerischen Behörden führen die geplanten Massnahmen nicht
 durch, solange die Lage nicht geklärt ist.
-310
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+309
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 448
 
 Tierzucht, einschliesslich Einfuhr von Zuchtmaterial
@@ -21732,14 +21740,14 @@ Eizellen und Embryonen aus Drittländern und zur Änderung der Richtlinie
 
 48
 
+310
+
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-311
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 II. Schweiz – Rechtsvorschriften
 Verordnung vom 7. Dezember 1998 über die Tierzucht, zuletzt geändert am
@@ -21753,11 +21761,12 @@ dass bei der Versendung von Tieren, Sperma, Eizellen und Embryonen die einschlä
 Bei Handelskonflikten wird auf Antrag einer der beiden Parteien der Gemischte
 Veterinärausschuss befasst.
 
-312
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+311
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 549
 
 Kontrollen und Kontrollgebühren
@@ -21774,63 +21783,617 @@ Hinblick auf den Binnenmarkt (ABl. L 224 vom 18.8.1990, S. 29), zuletzt geänder
 durch die Richtlinie 2002/33/EWG des Rates (ABl. L 315 vom 19.11.2002, S. 14).
 Die Durchführung der Bestimmungen der Artikel 9 und 22 fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-III. Handelsvorschriften für Tiere, die zum Grenzweidegang bestimmt
-sind
-1. Der amtliche Tierarzt des Versandlandes:
+III. Handelsvorschriften für Tiere, die zum Grenzweidegang
+bestimmt sind
+1. Definitionen:
 –
 
-informiert den amtlichen Tierarzt des Bestimmungslandes 48 Stunden im
-Voraus über die geplante Versendung der Tiere;
+Weidegang: das Treiben von Tieren auf einen Gebietsstreifen von 10 km
+diesseits und jenseits der Grenze zwischen einem Mitgliedstaat und der
+Schweiz. In gerechtfertigten Sonderfällen können die jeweils zuständigen
+Behörden einen breiteren Gebietsstreifen diesseits und jenseits der Grenze
+zwischen der Schweiz und der Gemeinschaft festlegen.
 
 –
 
-untersucht die vorschriftsgemäss gekennzeichneten Tiere innerhalb von
-48 Stunden vor ihrer Verbringung auf das Grenzweideland;
+Tagesweidegang: Weidegang, bei dem die Tiere bei Tagesende wieder in
+ihren Herkunftsbetrieb im Mitgliedstaat oder in der Schweiz zurückgetrieben
+werden.
 
-–
-
-stellt eine Veterinärbescheinigung aus, deren Muster vom Gemischten Veterinärausschuss festzulegen ist.
-
-2. Der amtliche Tierarzt des Bestimmungslandes prüft unmittelbar nach der
-Ankunft der Tiere im Bestimmungsland, ob sie die Anforderungen dieses Anhangs
-erfüllen.
-3. Die Tiere stehen während der gesamten Weidezeit unter zollamtlicher Kontrolle.
-4. Der Tierhalter erklärt schriftlich,
-
+2. Für den Grenzweidegang zwischen Mitgliedstaaten und der Schweiz gelten
+sinngemäss die Bestimmungen der Entscheidung 2001/672/EG vom 20. August
+2001 mit besonderen Regeln für die Bewegungen von Rindern im Fall des Auftriebs
+auf die Sommerweide in Berggebieten (ABL. L 235 vom 4.9.2001, S. 23).
 49
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
-(AS 2004 2255).
+312
 
+Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
+(AS 2004 2255). Bereinigt durch Anhang I des Beschlusses Nr. 1/2004 des Auschusses
+vom 28. April 2004 (AS 2004 5239).
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Im Rahmen dieses Anhangs gilt Artikel 1 der Entscheidung 2001/672/EG jedoch
+vorbehaltlich folgender Anpassungen:
+–
+
+Der Zeitraum ‹1. Mai bis 15. Oktober› wird durch ‹Kalenderjahr› ersetzt;
+
+–
+
+für die Schweiz sind die in Artikel 1 der Entscheidung 2001/672/EG genannten und in dem entsprechenden Anhang festgelegten Teilgebiete Folgende:
+Schweiz
+Kanton Zürich
+Kanton Bern
+Kanton Luzern
+Kanton Uri
+Kanton Schwyz
+Kanton Obwald
+Kanton Nidwald
+Kanton Glarus
+Kanton Zug
+Kanton Fribourg
+Kanton Solothurn
+Kanton Basel-Stadt
+Kanton Basel-Land
+Kanton Schaffhausen
+Kanton Appenzell Ausserrhoden
+Kanton Appenzell Innerrhoden
+Kanton St. Gallen
+Kanton Graubünden
+Kanton Aargau
+Kanton Thurgau
+Kanton Tessin
+Kanton Waadt
+Kanton Valais
+Kanton Neuchâtel
+Kanton Genf
+Kanton Jura
+
+In Anwendung der Tierseuchenverordnung (Ordonnance sur les épizooties – OFE)
+vom 27. Juni 1995, zuletzt geändert am 9. April 2003 (RS 916.401), und insbesondere ihres Artikels 7 (Registrierung) sowie der Verordnung vom 18. August 1999
+über die Tierverkehr-Datenbank, zuletzt geändert am 20. November 2002
+(RS 916.404), und insbesondere ihres Artikels 2 (Inhalt der Datenbank) teilt die
+Schweiz jedem Weideplatz eine spezifische Registriernummer zu, die in der nationalen Datenbank für Rinder erfasst wird.
+3. Beim Grenzweidegang zwischen Mitgliedstaaten und der Schweiz trifft der
+amtliche Tierarzt des Versandlandes folgende Massnahmen:
+a)
+
+Er informiert die zuständige Behörde des Bestimmungsortes (örtliches Veterinäramt) am Tag der Ausstellung der Bescheinigung, spätestens jedoch
+innerhalb von 24 Stunden vor der geplanten Ankunft der Tiere, über das
 313
 
 0.916.026.81
 
 Landwirtschaft
 
-a)
-
-dass er ebenso wie jeder andere Tierhalter in der Gemeinschaft/Schweiz alle
-Massnahmen, die in Anwendung der Vorschriften dieses Anhangs getroffen
-werden, sowie alle anderen auf lokaler Ebene eingeführten Massnahmen anerkennt und berücksichtigt;
-
+informatisierte System zum Verbund der Veterinärbehörden gemäss Artikel 20 der Richtlinie 90/425/EWG über die Versendung der Tiere;
 b)
 
-dass er die in Anwendung dieses Anhangs anfallenden Kontrollkosten übernimmt;
+er untersucht die vorschriftsgemäss gekennzeichneten Tiere innerhalb von
+48 Stunden vor ihrer Verbringung auf das Grenzweideland;
 
 c)
 
-dass er die von den amtlichen Stellen des Versandlandes oder des Bestimmungslandes vorgeschriebenen zollamtlichen oder tierärztlichen Kontrollen
-in jeder erdenklichen Weise unterstützt.
+er stellt nach dem Muster gemäss Nummer 11 eine Bescheinigung aus.
 
-5. Die Weidehaltung ist auf einen 10 km breiten Grenzstreifen zu beschränken, der
-diesseits und jenseits der Grenze zwischen der Gemeinschaft und der Schweiz in
-gerechtfertigten Sonderfällen auch breiter sein kann.
-6. Bei Auftreten von Tierseuchen sind in Einvernehmen zwischen den zuständigen
-Veterinärbehörden geeignete Massnahmen zu treffen.
-Die Frage etwaiger Kosten wird von den genannten Behörden geprüft. Falls erforderlich wird der Gemischte Veterinärausschuss befasst.
+4. Der amtliche Tierarzt des Bestimmungslandes prüft unmittelbar nach der
+Ankunft der Tiere im Bestimmungsland, ob sie die Anforderungen dieses Anhangs
+erfüllen.
+5. Die Tiere stehen während der gesamten Weidezeit unter zollamtlicher Kontrolle.
+6. Der Tierhalter muss
+a)
+
+schriftlich erklären, dass er ebenso wie jeder andere Tierhalter in der
+Gemeinschaft/Schweiz alle Massnahmen, die in Anwendung der Vorschriften dieses Anhangs getroffen werden, sowie alle anderen auf lokaler Ebene
+eingeführten Massnahmen anerkennt und berücksichtigt;
+
+b)
+
+die in Anwendung dieses Anhangs anfallenden Kontrollkosten übernehmen;
+
+c)
+
+die von den amtlichen Stellen des Versandlandes oder des Bestimmungslandes vorgeschriebenen zollamtlichen oder tierärztlichen Kontrollen in jeder
+erdenklichen Weise unterstützen.
+
+7. Bei der Rückkehr der Tiere am Ende oder vor Ablauf der Weidesaison trifft der
+für den Weideplatz zuständige amtliche Tierarzt folgende Massnahmen:
+a)
+
+Er informiert die zuständige Behörde des Bestimmungsortes (örtliches Veterinäramt) am Tag der Ausstellung der Bescheinigung, spätestens jedoch
+innerhalb von 24 Stunden vor der geplanten Ankunft der Tiere, über das
+informatisierte System zum Verbund der Veterinärbehörden gemäss Artikel 20 der Richtlinie 90/425/EWG über die Versendung der Tiere;
+
+b)
+
+er untersucht die vorschriftsgemäss gekennzeichneten Tiere innerhalb von
+48 Stunden vor ihrer Verbringung vom Grenzweideland;
+
+c)
+
+er stellt nach dem Muster gemäss Nummer 12 eine Bescheinigung aus.
+
+8. Bei Auftreten von Krankheiten treffen die zuständigen Veterinärbehörden in
+gemeinsamem Einvernehmen die geeigneten Massnahmen.
+Die Behörden prüfen auch die Frage etwa anfallender Kosten. Erforderlichenfalls
+wird der Gemischte Veterinärausschuss befasst.
+9. Abweichend von den Bestimmungen gemäss Nummern 1 bis 8 gilt im Falle des
+Tagesweidegangs zwischen Mitgliedstaaten und der Schweiz Folgendes:
+a)
+
+Die Tiere kommen nicht mit Tieren eines anderen Betriebes in Berührung;
+
+b)
+
+der Halter der Tiere verpflichtet sich, die zuständige Veterinärbehörde über
+jeglichen Kontakt zu Tieren anderer Betriebe zu unterrichten;
+
+c)
+
+die unter Nummer 11 festgelegte Gesundheitsbescheinigung ist den zuständigen Veterinärbehörden jedes Kalenderjahr bei der ersten Verbringung der
+betreffenden Tiere in einen Mitgliedstaat oder in die Schweiz vorzulegen.
+
+314
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Sie ist den zuständigen Veterinärbehörden jederzeit auf Verlangen vorzulegen;
+d)
+
+die Bestimmungen gemäss Nummern 2 und 3 gelten nur für die erste
+Versendung der Tiere in einen Mitgliedstaat oder in die Schweiz in dem
+betreffenden Kalenderjahr;
+
+e)
+
+die Bestimmungen gemäss Nummer 7 finden keine Anwendung;
+
+f)
+
+der Halter der Tiere verpflichtet sich, die zuständige Veterinärbehörde über
+das Ende der Weidezeit zu unterrichten.
+
+10. Abweichend von der Gebührenregelung gemäss Anlage 5 Kapitel 3 Abschnitt
+VI Buchstabe D werden die für den Tagesweidegang zwischen den Mitgliedstaaten
+und der Schweiz vorgesehenen Gebühren nur einmal je Kalenderjahr erhoben.
+11. Muster einer Gesundheitsbescheinigung für zum Grenzweidegang bestimmte
+Rinder
+
+Gesundheitsbescheinigung für den Grenzweideganga
+bzw. den Tagesweidegang von Rindern
+Herkunftsland: Schweiza, d oder Herkunftsmitgliedstaata
+.......................................................................................................................................
+Bescheinigungs-Nr.b
+Herkunftsregion:............................................................................................................
+Name und Anschrift des Versenders: ............................................................................
+.......................................................................................................................................
+Name und Anschrift des Herkunftsbetriebs: .................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+Angaben zum Gesundheitszustand
+Der Unterzeichnete bestätigt, dass jedes einzelne Tier in der nachstehend bezeichneten Sendung folgende Anforderungen erfüllt:
+1. Es stammt aus einem Herkunftsbetrieb und einem Gebiet, die nach geltendem
+Gemeinschafts- bzw. nationalem Recht nicht wegen Vorliegen einer Rinderkrankheit gesperrt oder anderweitig beschränkt sind;
+2. sein Herkunftsbestand liegt in der Schweiz oder in einem Mitgliedstaat oder
+einem Teil seines Hoheitsgebiets,
+a)
+
+in dem ein mit der Entscheidung .../.../EG der Kommission und – im Falle
+der Schweiz – ein mit dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2
+Abschnitt I)a genehmigtes Überwachungsnetz eingerichtet wurde;
+
+315
+
+0.916.026.81
+b)
+
+Landwirtschaft
+
+der amtlich anerkannt leukose-, tuberkulose- und brucellosefrei ist;
+
+3. es handelt sich um ein Zuchttiera bzw. Nutztiera, das
+–
+
+nach vorliegenden Informationen in den letzten 30 Tagen bzw. – falls es
+weniger als 30 Tage alt ist – von Geburt an im Herkunftsbetrieb gehalten
+wurde, in den während dieser Zeit kein aus einem Drittland eingeführtes
+Tier eingestellt wurde, es sei denn, es ist von den anderen Tieren im Betrieb
+vollständig abgesondert worden;
+
+–
+
+in den letzten 30 Tagen nicht mit Tieren in Berührung gekommen ist, deren
+Herden die Anforderungen von Nummer 2 nicht erfüllen.
+
+Beschreibung der Tierpartie
+Datum des Abtransports: ...............................................................................................
+Gesamtzahl Tiere: ..........................................................................................................
+Kennzeichnung des (der) Tiere(s):
+Nummer
+
+Amtliche Kennzeichnung (Ohrmarke)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+6.
+
+........................................................................................................
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+12.
+
+........................................................................................................
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+316
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Nummer
+
+Amtliche Kennzeichnung (Ohrmarke)
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Erforderlichenfalls eine zusätzliche Liste beifügen, die ebenfalls vom amtlichen bzw.
+vom bevollmächtigten Tierarzt zu unterzeichnen und abzustempeln istb.
+
+Zulassungsnummer des Transportunternehmers (bei Transportstrecken von mehr als
+50 km):...........................................................................................................................
+Transportmittel: ................................... Amtliches Kennzeichen:................................
+Name und Anschrift des Empfängers (für den Weideplatz zuständige Person): ..........
+.......................................................................................................................................
+Anschrift des Bestimmungsbetriebs in der Schweiz bzw. im Bestimmungsmitgliedstaata (diese Rubrik bitte in Druckbuchstaben ausfüllen):
+Weideort(e):...................................................................................................................
+Registriernummer des Weideplatzes: ............................................................................
+Grafschaft/Provinz:........................................................................................................
+Postleitzahl: ............................... Mitgliedstaat:.................................... bzw. Schweiza
+Datum der Auftriebs: .....................................................................................................
+Voraussichtliches Datum des Abtriebs:.........................................................................
+Nach vorschriftsgemässer Untersuchung bestätigt der Unterzeichnete Folgendes:
+1. Die vorstehend bezeichneten Tiere wurden in den 48 Stunden vor ihrer geplanten
+Versendung, namentlich am ...................... (Datum), untersucht und für frei von
+Anzeichen einer Infektionskrankheit befunden.
+317
+
+0.916.026.81
+
+Landwirtschaft
+
+2. Der Herkunftsbetrieb und gegebenenfalls die zugelassene Sammelstelle sowie
+das Gebiet, in dem sie ansässig sind, sind nicht nach geltendem Gemeinschafts- bzw.
+nationalem Recht wegen Vorliegen einer Rinderkrankheit gesperrt oder anderweitig
+beschränkt.
+3. Alle Anforderungen der Richtlinie 64/432/CEE des Rates sind erfüllt.
+4. Die Tiere erfüllen die zusätzlichen Garantien in Bezug auf IBR/IPV gemäss der
+Entscheidung 93/42/EWG der Kommission, deren Bestimmungen gemäss dem
+Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz von 21. Juni
+1999 sinngemäss gelten.
+5. Zum Zeitpunkt der Untersuchung waren die vorstehend bezeichneten Tiere
+transportfähig im Sinne der Richtlinie 91/628/EWGc.
+Bescheinigungb
+Amtssiegel
+
+Ort
+
+Datum
+
+Unterschriftb
+
+Name in Grossbuchstaben und Amtsbezeichnung des Unterzeichneten:......................
+.......................................................................................................................................
+Anschrift des unterzeichneten Tierarztes:......................................................................
+.......................................................................................................................................
+Zusätzliche Informationen
+1. Amtssiegel und Unterschrift müssen sich farblich von der Druckfarbe der
+Bescheinigung absetzen.
+2. Diese Bescheinigung gilt ab dem Tag der in der Schweiz bzw. im Herkunftsmitgliedstaat durchgeführten Gesundheitskontrolle für die Dauer von 10 Tagen. Sie gilt
+im Falle des Tagesweidegangs für die gesamte Weidezeit.
+3. Die obligatorischen Angaben in dieser Bescheinigung sind am Tag der Ausstellung der Bescheinigung, spätestens jedoch innerhalb von 24 Stunden vor dem Tag
+der voraussichtlichen Ankunft der Tiere im informatisierten System zum Verbund
+der Veterinärbehörden gemäss Artikel 20 der Richtlinie 90/425/EWG zu erfassen.
+a
+b
+c
+d
+
+318
+
+Nicht Zutreffendes streichen.
+Vom amtlichen Tierarzt des Herkunftsmitgliedstaates bzw. für die Schweiz von dem für
+die Ausfuhrkontrolle zuständigen Tierarzt auszufüllen.
+Diese Erklärung entbindet Transportunternehmer nicht ihren gemeinschaftsrechtlichen
+Verpflichtungen, insbesondere hinsichtlich der Transportfähigkeit von Tieren.
+Für die Schweiz gemäss AS 2002 2147 sowie dem Abkommen zwischen der
+Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+12. Muster einer Gesundheitsbescheinigung für vom Grenzweidegang zurückkehrende Rinder
+
+Gesundheitsbescheinigung für vom Grenzweidegang
+zurückkehrende Rinder (normale bzw. verfrühte Rückkehr)
+Bescheinigungs-Nr.a
+Nummer der
+Bezugsbescheinigungb
+A) Beschreibung der Tierpartie
+Datum des Abtransports: ...............................................................................................
+Liste der Tiere bei verfrühter Rückkehrc
+bzw.
+Liste der in der Bezugsbescheinigung angegebenen Tierec, d
+Gesamtzahl Tiere:..........................................................................................................
+Kennzeichnung des (der) Tiere(s):
+Nummer
+
+Amtliche Kennzeichnung (Ohrmarke)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+6.
+
+........................................................................................................
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+12.
+
+........................................................................................................
+
+319
+
+0.916.026.81
+
+Landwirtschaft
+
+Nummer
+
+Amtliche Kennzeichnung (Ohrmarke)
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Erforderlichenfalls eine zusätzliche Liste beifügen, die ebenfalls vom amtlichen oder
+bevollmächtigten Tierarzt zu unterzeichnen und abzustempeln iste.
+
+B) Bestimmung der Tiere
+Anschrift des Bestimmungsbetriebs in der Schweiz bzw. im Bestimmungsmitgliedstaatc (diese Rubrik bitte in Druckbuchstaben ausfüllen):
+Name:.............................................................................................................................
+Strasse: ...........................................................................................................................
+Grafschaft/Provinz:........................................................................................................
+Postleitzahl: ................................Mitgliedstaat: .................................... bzw. Schweizc
+C) Transportmittel
+Zulassungsnummer des Transportunternehmers (bei Transportstrecken von mehr als
+50 km):...........................................................................................................................
+Transportmittel: ................................... Amtliches Kennzeichen: ................................
+D) Angaben zum Gesundheitszustand
+Der unterzeichnete amtliche Tierarzt bestätigt Folgendes:
+320
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+1. Die vorstehend bezeichneten Tiere wurden am ...................... (Tag des Verladens
+der Tiere bzw. 48 Stunden vor ihrem Abtransport), untersucht und für frei von
+Anzeichen einer Infektionskrankheit befunden.
+2. Das Weideland, auf dem sich die Tiere aufgehalten haben, ist nicht nach geltendem Gemeinschafts- bzw. nationalem Recht wegen Vorliegen einer Rinderkrankheit
+gesperrt oder anderweitig beschränkt, und während der Weidezeit ist kein Fall von
+Tuberkulose, Brucellose oder Leukose festgestellt worden.
+Bescheinigunge
+Amtssiegel
+
+Ort
+
+Datum
+
+Unterschrift
+
+Name in Grossbuchstaben und Amtsbezeichnung des Unterzeichneten:......................
+Zusätzliche Informationen
+1. Amtssiegel und Unterschrift müssen sich farblich von der Druckfarbe der
+Bescheinigung absetzen.
+2. Diese Bescheinigung gilt ab dem Tag der in der Schweiz oder im Herkunftsmitgliedstaat durchgeführten Gesundheitskontrolle für die Dauer von 10 Tagen. Sie gilt
+im Falle des Tagesweidegangs für die gesamte Weidezeit.
+3. Die obligatorischen Angaben in dieser Bescheinigung sind am Tag der Ausstellung der Bescheinigung, spätestens jedoch innerhalb von 24 Stunden vor dem Tag
+der voraussichtlichen Ankunft der Tiere im informatisierten System zum Verbund
+der Veterinärbehörden gemäss Artikel 20 der Richtlinie 90/425/EWG zu erfassen.
+a
+b
+c
+d
+
+e
 
 IV.
+
+Von der zuständigen Behörde zugeteilte Nummer.
+Nummer der für den Auftrieb erforderlichen Gesundheitsbescheinigung.
+Nicht Zutreffendes streichen.
+Falls Tiere noch während der Weidezeit aus gesundheitlichen Gründen in ihren Herkunftsbetrieb zurückbefördert werden und eine Gesundheitsbescheinigung mitführen, sind sie
+aus der ursprünglichen Liste zu streichen; die Liste ist in diesem Falle vom amtlichen
+Tierarzt abzuzeichnen.
+Vom amtlichen Tierarzt auszufüllen.»
 
 Sondervorschriften
 
@@ -21840,6 +22403,12 @@ vorgenommen. Diese Regelung gilt nur für Tiere aus dem Departement Haut-Rhin
 oder aus den Landkreisen Lörrach, Waldshut, Breisgau-Hochschwarzwald und aus
 der Stadt Freiburg i. Br. Sie kann auf andere Schlachthöfe im Grenzgebiet zwischen
 der Gemeinschaft und der Schweiz ausgedehnt werden.
+321
+
+0.916.026.81
+
+Landwirtschaft
+
 B. Bei Tieren, die für das Zollausschlussgebiet von Livigno bestimmt sind, wird
 lediglich in Ponte Gallo eine Dokumentenprüfung vorgenommen. Diese Regelung
 gilt nur für Tiere aus dem Kanton Graubünden. Sie kann auf andere Zollgrenzgebiete zwischen der Gemeinschaft und der Schweiz ausgedehnt werden.
@@ -21851,12 +22420,6 @@ oder indirekt auf einen Zug verladen werden, um nach Durchfuhr durch das
 Hoheitsgebiet der Schweiz an einem anderen Ort im Hoheitsgebiet der Gemeinschaft entladen zu werden, sind die schweizerischen Behörden lediglich im Voraus
 zu informieren. Diese Regelung gilt nur für Züge, deren Zusammenstellung während
 des Transports nicht geändert wird.
-
-314
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 
 V. Vorschriften für Tiere bei Durchfuhr durch das Hoheitsgebiet
 der Gemeinschaft oder der Schweiz
@@ -21883,7 +22446,13 @@ die Kontrollregelung der Richtlinie 91/496/EWG, zuletzt geändert durch die Rich
 Kontrollen durchgeführt:
 –
 
+322
+
 Dokumentenprüfungen.
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 VII. Grenzübergangsstellen – Handel zwischen der Europäischen
 Gemeinschaft und der Schweiz
@@ -21907,17 +22476,10 @@ Strasse/Flughafen
 Italien
 – Campocologno
 – Chiasso
+– Grand San Bernardo-Pollein
 
 Bahn
 Strasse/Bahn
-315
-
-0.916.026.81
-
-Landwirtschaft
-
-– Grand San Bernardo-Pollein
-
 Strasse
 
 Österreich
@@ -21970,6 +22532,12 @@ Strasse
 Strasse
 Bahn
 
+323
+
+0.916.026.81
+
+Landwirtschaft
+
 Kapitel 2
 Einfuhr aus Drittländern
 I. Rechtsvorschriften
@@ -21985,12 +22553,6 @@ des Gemischten Veterinärausschusses.
 B. Insbesondere auf der Grundlage des Artikels 19 der Richtlinie 91/496/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-
-316
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 
 Kapitel 3
 Besondere Vorschriften
@@ -22024,15 +22586,15 @@ Tierseuchengesetz (TSG) vom
 15. Dezember 2000 (SR 916.40),
 insbesondere Artikel 57
 
-B. Besondere Durchführungsbestimmungen
-Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG fällt in den
-Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+324
 
-317
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-Landwirtschaft
+B. Besondere Durchführungsbestimmungen
+Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG fällt in den
+Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
 II. Kennzeichnung von Tieren
 A. Rechtsvorschriften
@@ -22075,14 +22637,15 @@ B. Besondere Durchführungsbestimmungen
 Unterabsatz 5 und Absatz 2 der Richtlinie 92/102/EWG fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 2. Das für die Verbringung von Schweinen, Schafen und Ziegen innerhalb der
 Schweiz ausschlaggebende Datum gemäss Artikel 5 Absatz 3 ist der 1. Juli 1999.
-3. Die Koordinierung der etwaigen Einführung einer elektronischen Kennzeichnungsvorrichtung im Sinne des Artikels 10 der Richtlinie 92/102/EWG fällt in den
-Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-318
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+325
 
 0.916.026.81
+
+Landwirtschaft
+
+3. Die Koordinierung der etwaigen Einführung einer elektronischen Kennzeichnungsvorrichtung im Sinne des Artikels 10 der Richtlinie 92/102/EWG fällt in den
+Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
 III. Shift-System
 A. Rechtsvorschriften
@@ -22129,6 +22692,16 @@ S. 52)
 1981, zuletzt geändert am 27. Juni 2001
 (SR 455.1)
 
+326
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Europäische Gemeinschaft
+
+Schweiz
+
 2. Verordnung (EG) Nr. 1255/97 des
 Rates vom 25. Juni 1997 zur Festlegung
 gemeinschaftlicher Kriterien für Aufenthaltsorte und zur Anpassung des im
@@ -22141,12 +22714,6 @@ vorgesehenen Transportplans
 von Tieren und Tierprodukten (EDAV),
 zuletzt geändert am 16. Oktober 2002
 (SR 916.443.11)
-
-319
-
-0.916.026.81
-
-Landwirtschaft
 
 B. Besondere Durchführungsbestimmungen
 1. Die schweizerischen Behörden verpflichten sich, die Vorschriften der Richtlinie
@@ -22184,6 +22751,11 @@ Schlachttiere, die für den Baseler Schlachthof bestimmt sind;
 –
 
 Tiere, die für das Zollausschlussgebiet von Livigno bestimmt sind;
+327
+
+0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -22208,12 +22780,6 @@ durchgeführt werden;
 
 Equiden.
 
-320
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
 D. Für Tiere, die zum Grenzweidegang bestimmt sind, werden folgende Gebühren
 erhoben:
 –
@@ -22226,9 +22792,9 @@ gleichen Typs definiert, für die ein und dieselbe Veterinärbescheinigung gilt,
 ein und demselben Transportmittel befördert wurde, von ein und demselben Versender verschickt wurde, aus ein und demselben Ausfuhrland bzw. Ausfuhrgebiet
 stammt und ein und dieselbe Bestimmung hat.
 
-321
+328
 
-322
+329
 
 Verordnung vom 7. Dezember
 Ja
@@ -22306,7 +22872,7 @@ Sektoren, in denen die Gleichwertigkeit beiderseitig anerkannt wird
 
 Tierische Erzeugnisse
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
 
 Ja
 
@@ -22316,9 +22882,11 @@ Gleichwertigkeit
 
 Anlage 650
 
-Landwirtschaft
+0.916.026.81
 
-323
+330
+
+0.916.026.81
 
 EG-Normen
 
@@ -22373,13 +22941,11 @@ Schweizer Normen
 
 Gemeinschaftsausfuhren in die Schweiz
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
-
 Gleichwertigkeit
 
-0.916.026.81
+Landwirtschaft
 
-324
+331
 
 Verordnung vom
 Ja
@@ -22449,8 +23015,6 @@ Gemeinschaftsausfuhren in die Schweiz
 
 Erzeugnisse: Tierische Abfälle
 
-0.916.026.81
-
 Der Handel mit
 gefährlichen
 Stoffen ist verboten. Der Gemischte
@@ -22459,6 +23023,8 @@ wird die Frage
 erneut prüfen.
 
 Sonderbedingungen
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
 
 Verordnung vom
 3. Februar 1993 über
@@ -22533,9 +23099,9 @@ prüfen.
 
 Sonderbedingungen
 
-Landwirtschaft
+0.916.026.81
 
-325
+332
 
 Schweizer Normen
 
@@ -22567,11 +23133,11 @@ Handelsbedingungen
 
 Gemeinschaftsausfuhren in die Schweiz
 
+0.916.026.81
+
 Gleichwertigkeit
 
 Sonderbedingungen
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
 
 Rechtsvorschriften in
 diesem Bereich
@@ -22606,11 +23172,11 @@ Gleichwertigkeit
 
 Sonderbedingungen
 
-0.916.026.81
-
-0.916.026.81
-
 Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 Kapitel II
 Nicht unter Kapitel I fallende Sektoren
@@ -22635,11 +23201,12 @@ Kapitel II zu Kapitel I vom Gemischten Veterinärausschuss geprüft. Kapitel I d
 Anlage wird umgehend geändert, um den Ergebnissen dieser Prüfung Rechnung zu
 tragen.
 
-326
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+333
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 7
 
 Zuständige Behörden
@@ -22676,22 +23243,22 @@ der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich v
 die Europäische Kommission ist zuständig für die allgemeine Koordinierung, die Kontrollen/Prüfungen, die Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung
 der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
 
-327
+334
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 8
 
 Anpassung an regionale Bedingungen
 Keine
 
-328
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+335
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 9
 
 Leitlinien für die Prüfverfahren
@@ -22764,11 +23331,12 @@ Prüfer der Geheimhaltungspflicht; Interessenskonflikte sind zu vermeiden;
 2.7
 
 Einhaltung der Vorschriften für Hygiene und Sicherheit am Arbeitsplatz
-329
+
+336
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 sowie Wahrung der Rechte des Unternehmers.
 Dieser Plan sollte zuvor mit Vertretern der geprüften Stelle abgestimmt werden.
@@ -22817,11 +23385,11 @@ Rechnung zu tragen ist, die für die betreffenden Tiere oder Erzeugnisse von
 Belang sind. Diese Massnahme kann auch eine Prüfung der einschlägigen
 Kontroll- und Bescheinigungsregister und -unterlagen beinhalten.
 
-330
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+337
 
 0.916.026.81
+
+Landwirtschaft
 
 4.3
 
@@ -22871,24 +23439,26 @@ Prüfer die Prüfungsergebnisse vor. Die Informationen sollten möglichst klar
 und präzise formuliert sein, um Missverständisse zu vermeiden.
 Die geprüfte Stelle erstellt einen Aktionsplan, einschliesslich Zeitplan, zur
 Behebung der beanstandeten Mängel.
-331
 
-0.916.026.81
+338
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 7
 
-Landwirtschaft
+0.916.026.81
 
 Bericht
 Ein Entwurf des Prüfungsberichts wird der geprüften Stelle so bald wie
 möglich übermittelt. Diese wird gebeten, innerhalb eines Monats zu dem
 Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufgenommen.
 
-332
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+339
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 10
 
 Grenzkontrollen und Kontrollgebühren
@@ -22937,12 +23507,11 @@ anerkannt wird, werden folgende Gebühren erhoben:
 Die Bestimmungen dieses Abschnitts werden ein Jahr nach dem Inkrafttreten dieses
 Anhangs im Gemischten Veterinärausschuss geprüft.
 
-333
+340
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 1151
 
 Verbindungsstellen
@@ -22983,14 +23552,14 @@ Fax: 41 (0)31 322 95 74
 
 51
 
-334
-
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+341
 
 0.916.026.81
+
+Landwirtschaft
 
 Zentrale des Überwachungs- und Beratungsdienstes für die Milchwirtschaft
 Schwarzenburgstrasse 161
@@ -22999,11 +23568,11 @@ Schweiz
 Telefon: 41 (0)31 323 81 03
 Fax: 41 (0)31 323 82 27.
 
-335
+342
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Schlussakte
 
@@ -23038,11 +23607,11 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-336
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+343
 
 0.916.026.81
+
+Landwirtschaft
 
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
@@ -23058,11 +23627,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-337
+344
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Gemeinsame Erklärung
 zu den Bilateralen Abkommen zwischen den Mitgliedstaaten
@@ -23096,11 +23665,11 @@ Im Gegenzug wird die Schweiz im selben Zeitraum ihre Zugeständnisse von
 aufrechterhalten.
 Es gelten die Ursprungsregeln der nichtpräferentiellen Regelung.
 
-338
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+345
 
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinsame Erklärung zur Verwaltung der Zollkontingente
 für den Fleischsektor durch die Schweiz
@@ -23119,8 +23688,7 @@ Gegenstände im Zuge der Angleichung der schweizerischen Rechtsvorschriften an
 die in Anlage B dieser Erklärung aufgeführten Rechtsvorschriften der Europäischen
 Gemeinschaft nach einem Verfahren, das auf die Einbeziehung der Pflanzen, Pflanzenerzeugnisse und anderen Gegenstände in die Anlage 1 des Anhangs 4 bzw. der
 Rechtsvorschriften der beiden Parteien in die Anlage 2 des genannten Anhangs
-abzielt. Dieses Verfahren dient ferner der Ergänzung der Anlagen 3 und 4 des
-genannten Anhangs auf der Grundlage der Anlagen C und D dieser Erklärung für die
+abzielt. Dieses Verfahren dient ferner der Ergänzung der Anlagen 3 und 4 des genannten Anhangs auf der Grundlage der Anlagen C und D dieser Erklärung für die
 Gemeinschaft einerseits und auf der Grundlage der einschlägigen Bestimmungen für
 die Schweiz andererseits.
 Die Artikel 9 und 10 des Anhangs 4 werden zum Zeitpunkt des Inkrafttretens des
@@ -23139,12 +23707,11 @@ Erklärung aufgeführte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
-339
+346
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage A
 
 Pflanzen, Pflanzenerzeugnisse und andere Gegenstände,
@@ -23193,13 +23760,13 @@ Vitis L.
 
 52
 
-340
-
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+347
 
 0.916.026.81
+
+Landwirtschaft
 
 2
 
@@ -23250,12 +23817,13 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-341
+348
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 2.3
 
-Landwirtschaft
+0.916.026.81
 
 Pflanzen, bewurzelt oder mit anhaftendem oder beigefügtem
 Kultursubstrat
@@ -23314,12 +23882,11 @@ Citrus L.
 Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
-
-342
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+349
 
 0.916.026.81
+
+Landwirtschaft
 
 Palma
 Poncirus Raf.
@@ -23381,11 +23948,11 @@ Quercus L.
 Früchte (mit Ursprung in aussereuropäischen Ländern)
 
 Annona L.
-343
+350
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Cydonia Mill.
 Diospyros L.
@@ -23448,9 +24015,9 @@ ex 4430 20
 
 4403 91
 
-344
+351
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
 
 KN-Kode
 
@@ -23469,7 +24036,7 @@ ex 4415 10
 ex 4415 20
 ex 4416 00
 
-0.916.026.81
+Landwirtschaft
 
 Warenbezeichnung
 
@@ -23525,12 +24092,11 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-345
+352
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage B
 
 Rechtsvorschriften
@@ -23597,11 +24163,11 @@ Richtlinie 77/93/EWG des Rates vorzusehen
 
 Entscheidung 93/360/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in Kanada
 
-346
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+353
 
 0.916.026.81
+
+Landwirtschaft
 
 Ausnahmen von bestimmten Vorschriften der Richtlinie 77/93/EWG des Rates vorzusehen
 –
@@ -23656,11 +24222,12 @@ bakteriellen Ringfäule der Kartoffel
 –
 
 Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäss den Anhängen I bis V der Richtlinie 77/93/EWG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft
-347
+
+354
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 oder bestimmte Schutzgebiete derselben eingeführt oder darin verbracht
 werden dürfen, zuletzt geändert durch die Richtlinie 97/46/EG der Kommission vom 25. Juli 1997
@@ -23698,11 +24265,12 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-348
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+355
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage C
 
 Für die Ausstellung des Pflanzenpasses zuständige
@@ -23748,9 +24316,12 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-349
+356
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
 Direction générale de l’Alimentation
 Sous-direction de la Protection des végétaux
@@ -23793,14 +24364,9 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-350
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+357
 
 0.916.026.81
-
 Department of Agriculture, Food and Forestry
 Plant Protection Service
 Agriculture House (7 West), Kildare Street
@@ -23815,12 +24381,13 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-351
-
-0.916.026.81
+358
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 Anlage D
 
 Gebiete gemäss Artikel 4 und für sie geltende besondere
@@ -23876,12 +24443,11 @@ Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmte
 
 Richtlinie 96/14/Euratom, EGKS, EG der Kommission vom 12. März 1996
 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates
-
-352
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+359
 
 0.916.026.81
+
+Landwirtschaft
 
 über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung
 und Ausbreitung von Schadorganisen der Pflanzen und Pflanzenerzeugnisse
@@ -23927,11 +24493,11 @@ beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
 die Bezeichnung und die Aufmachung von Spirituosen und aromatisierten weinhaltigen Getränken entsprechend anzupassen.
-353
+360
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Sobald die Schweiz Rechtsvorschriften erlassen hat, die von beiden Parteien als den
 Rechtsvorschriften der Gemeinschaft gleichwertig angesehen werden, leiten die
@@ -23967,11 +24533,11 @@ mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
 diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandelsorganisation keine Verfahren gegen die Gemeinschaft oder ihre Mitgliedstaaten
 einzuleiten.
-354
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+361
 
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
@@ -24010,11 +24576,11 @@ solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander
 stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von
 falschen oder irreführenden Angaben für den Konsumenten hinsichtlich der Art der
 
-355
+362
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Erzeugnisse, der Art der Haltung und der Bezeichnung des in der Schweiz in den
 Verkehr gebrachten Geflügels verhindert wird.
@@ -24045,6 +24611,12 @@ Artikels 100 des EWR-Abkommens53 konsultieren.
 
 53
 
-356
-
 BBl 1992 IV 668
+
+363
+
+0.916.026.81
+
+364
+
+Landwirtschaft
