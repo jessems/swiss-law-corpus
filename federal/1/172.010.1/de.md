@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20010201-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 13. Februar 2001)
+vom 25. November 1998 (Stand am 11. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -806,14 +806,19 @@ Servetschs dal parlament
 14
 
 Bereinigt gemäss Art. 17 Abs. 4 der Organisationsverordnung für das Eidgenössische
-Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1), Anhang Ziff. 2 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
+Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1), Anhang Ziff. 2 der
+Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für
+Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
 Organisationsverordnung EJPD vom 17. Nov. 1999 (SR 172.213.1), Art. 18 Abs. 3 der
 Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1), Art. 19 der V vom
 23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11), Ziff II der V vom
 28. Juni 2000 (AS 2000 1849), Art. 19 Ziff. 3 der Organisationsverordnung für das EDI
-vom 28. Juni 2000 (SR 172.212.1), Art. 13 der V über die Pflege des schweizerischen Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11), Art. 12 Abs. 2 der Nachrichtendienstverordnung vom 4. Dez. 2000 (SR 510.291), Ziff. II der V vom 4. Dez. 2000
-(AS 2001 265) und Art. 33 Ziff. 1 der Organisationsverordnung für das Eidgenössische
-Finanzdepartement vom 11. Dez. 2000, in Kraft seit 1. Febr. 2001 (SR 172.215.1).
+vom 28. Juni 2000 (SR 172.212.1), Art. 13 der V über die Pflege des schweizerischen
+Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11), Art. 12 Abs. 2 der
+Nachrichtendienstverordnung vom 4. Dez. 2000 (SR 510.291), Ziff. II der V vom 4. Dez.
+2000 (AS 2001 265), Art. 33 Ziff. 1 der Organisationsverordnung für das Eidgenössische
+Finanzdepartement vom 11. Dez. 2000 (SR 172.215.1) und Art. 13 Ziff. 1 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001, in Kraft
+seit 1. Jan. 2002 (SR 812.216).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -873,7 +878,7 @@ Secretariat general
 Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 Bureau fédéral de l’égalité entre femmes et hommes
 Ufficio federale per l’uguaglianza fra donna e uomo
-Uffizi federal per l'egualitad tranter dunna ed um
+Uffizi federal per l’egualitad tranter dunna ed um
 Bundesamt für Kultur
 Office fédéral de la culture
 Ufficio federale della cultura
@@ -902,15 +907,14 @@ Bundesamt für Militärversicherung
 Office fédéral de l’assurance militaire
 Ufficio federale dell’assicurazione militare
 Uffizi federal d’assicuranza militara
-
+Gruppe für Wissenschaft und Forschung
+Groupement de la science et de la recherche
 16
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Gruppe für Wissenschaft und Forschung
-Groupement de la science et de la recherche
 Aggruppamento per la scienza e la ricerca
 Gruppa per scienza e perscrutaziun
 Bundesamt für Bildung und Wissenschaft
@@ -948,6 +952,11 @@ Institut fédéral pour l’aménagement, l’épuration et la protection des ea
 Istituto federale per l’approvvigionamento, la depurazione e la protezione delle
 acque
 Institut federal per provediment, serenaziun e protecziun da las auas
+Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+Swissmedic, Swiss Agency for Therapeutic Products
 
 17
 
@@ -981,7 +990,7 @@ Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
 Bundesamt für Metrologie und Akkreditierung
-Office fédéral de métrologie et d'accréditation
+Office fédéral de métrologie et d’accréditation
 Ufficio federale di metrologia e accreditamento
 Uffizi federal da metrologia e d’accreditaziun
 Bundesamt für Flüchtlinge
@@ -997,7 +1006,6 @@ Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
 Istituto svizzero di diritto comparato
 Institut svizzer da dretg cumparativ
-
 18
 
 Regierungs- und Verwaltungsorganisationsverordnung
@@ -1049,16 +1057,15 @@ Stab general
 Untergruppe Personelles der Armee des Generalstabes
 Groupe du personnel de l’armée de l’état-major général
 Gruppo del personale dell’esercito di stato maggiore generale
-Gruppa dal persunal da l'armada dal stab general
+Gruppa dal persunal da l’armada dal stab general
 Militärischer Nachrichtendienst des Generalstabes
 Renseignement militaire de l’état-major général
 Servizio informazioni militare di Stato maggiore generale
-Servetsch d'infurmaziun militar dal stab general
+Servetsch d’infurmaziun militar dal stab general
 Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
 Gruppo operazioni di Stato maggiore generale
-Gruppa d'operaziuns dal stab general
-
+Gruppa d’operaziuns dal stab general
 20
 
 Regierungs- und Verwaltungsorganisationsverordnung
@@ -1076,7 +1083,7 @@ Gruppa da planisaziun dal stab general
 Untergruppe Führungsunterstützung des Generalstabes
 Groupe de l’aide au commandement de l’état-major général
 Gruppo dell’aiuto alla condotta di Stato maggiore generale
-Gruppa d'agid al commando dal stab general
+Gruppa d’agid al commando dal stab general
 Untergruppe Sanität des Generalstabes
 Groupe des affaires sanitaires de l’état-major général
 Gruppo della sanità di Stato maggiore generale
@@ -1084,7 +1091,7 @@ Gruppa da sanitad dal stab general
 Untergruppe Doktrin und Operative Schulung
 Groupe de la doctrine et de l’instruction opérative
 Gruppo della dottrina e dell’istruzione operativa
-Gruppa da doctrina e d'instrucziun operativa
+Gruppa da doctrina e d’instrucziun operativa
 Untergruppe Friedensförderung und Sicherheitskooperation des
 Generalstabes
 Groupe de la promotion de la paix et de la coopération en matière de sécurité
@@ -1097,7 +1104,7 @@ Truppas terrestras
 Untergruppe Ausbildungsführung des Heeres
 Groupe de la direction de l’instruction des Forces terrestres
 Gruppo della condotta dell’istruzione delle Forze terrestri
-Gruppa da direcziun da l'instrucziun da truppas terrestras
+Gruppa da direcziun da l’instrucziun da truppas terrestras
 Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
 Ufficio federale delle intendenze delle Forze terrestri
@@ -1120,7 +1127,7 @@ Gruppa dal persunal d’instrucziun da truppas terrestras
 Kommando Armee-Ausbildungszentrum Luzern
 Commandement du Centre d’instruction de l’armée à Lucerne
 Comando del Centro d’istruzione dell’esercito di Lucerna
-Commando dal center d'instrucziun da l'armada a Lucerna
+Commando dal center d’instrucziun da l’armada a Lucerna
 Bundesamt für Kampftruppen
 Office fédéral des armes de combat
 Ufficio federale delle truppe da combattimento
@@ -1140,11 +1147,11 @@ Aviatica militara
 Untergruppe Operationen der Luftwaffe
 Groupe des opérations des Forces aériennes
 Gruppo operazioni delle Forze aeree
-Gruppa d‘operaziuns d’aviatica militara
+Gruppa d’operaziuns d’aviatica militara
 Bundesamt für Ausbildung der Luftwaffe
 Office fédéral de l’instruction des Forces aériennes
 Ufficio federale dell’istruzione delle Forze aeree
-Uffizi federal per l'instrucziun d’aviatica militara
+Uffizi federal per l’instrucziun d’aviatica militara
 Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
 Ufficio federale degli esercizi delle Forze aeree
@@ -1152,11 +1159,10 @@ Uffizi federal per manaschis d’aviatica militara
 Gruppe Rüstung
 Groupement de l’armement
 Aggruppamento dell’armamento
-Gruppa d'armament
+Gruppa d’armament
 Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
 Amministrazione centrale dell’aggruppamento dell’armamento
-Administraziun centrala da la gruppa d'armament
 
 22
 
@@ -1164,6 +1170,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+Administraziun centrala da la gruppa d’armament
 Bundesamt für Luftwaffen- und Führungssysteme
 Office fédéral des systèmes d’armes des Forces aériennes et des systèmes de
 commandement
@@ -1172,11 +1179,11 @@ Uffizi federal per sistems d’aviatica militara e da commando
 Bundesamt für Waffensysteme und Munition
 Office fédéral des systèmes d’armes et des munitions
 Ufficio federale dei sistemi d’arma e delle munizioni
-Uffizi federal per sistems d'armas e muniziun
+Uffizi federal per sistems d’armas e muniziun
 Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
 Ufficio federale del materiale dell’esercito e delle costruzioni
-Uffizi federal per material d'armada ed edifizis
+Uffizi federal per material d’armada ed edifizis
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
 
@@ -1206,7 +1213,7 @@ Uffizi federal dal persunal
 Eidgenössische Versicherungskasse
 Caisse fédérale d’assurance
 Cassa federale d’assicurazione
-Cassa federala d‘assicuranza
+Cassa federala d’assicuranza
 Eidgenössische Steuerverwaltung
 Administration fédérale des contributions
 Amministrazione federale delle contribuzioni
@@ -1218,7 +1225,7 @@ Administraziun federala da duana
 Bundesamt für Informatik und Telekommunikation
 Office fédéral de l’informatique et de la télécommunication
 Ufficio federale dell’informatica e della telecomunicazione
-Uffizi federal da l'informatica e dalla telecommunicaziun
+Uffizi federal da l’informatica e dalla telecommunicaziun
 Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
 Ufficio federale delle costruzioni e della logistica
@@ -1228,7 +1235,6 @@ Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
 Regia federale degli alcool
 Administraziun federala d’alcohol
-
 24
 
 Regierungs- und Verwaltungsorganisationsverordnung
@@ -1253,7 +1259,7 @@ Organisation der Bundesverwaltung
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
 Dipartimento federale dell’economia
-Departament federal d'economia
+Departament federal d’economia
 1. Verwaltungseinheiten der zentralen Bundesverwaltung:
 Generalsekretariat
 Secrétariat général
@@ -1264,9 +1270,9 @@ Surveillance des prix
 Sorveglianza dei prezzi
 Surveglianza da pretschs
 Staatssekretariat für Wirtschaft
-Secrétariat d'Etat à l'économie
+Secrétariat d’Etat à l’économie
 Segretariato di Stato dell’economia
-Secretariat da stadi per l'economia
+Secretariat da stadi per l’economia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
 Ufficio federale della formazione professionale e della tecnologia
@@ -1343,7 +1349,6 @@ Bundesamt für Raumentwicklung
 Office fédéral du développement territorial
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
-
 27
 
 172.010.1
@@ -1352,23 +1357,23 @@ Organisation der Bundesverwaltung
 
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Büro für Flugunfalluntersuchungen und Büro für Eisenbahnunfalluntersuchungen
-Bureau d'enquête sur les accidents d'aviation et Bureau d'enquête sur les accidents ferroviaires
+Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les accidents ferroviaires
 Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli infortuni ferroviari
-Biro per examinar accidents d'aviun e biro per examinar accidents da viafier
+Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
-Autorité indépendante d'examen des plaintes en matière de radio-télévision
+Autorité indépendante d’examen des plaintes en matière de radio-télévision
 Autorità indipendente di ricorso in materia radiotelevisiva
 Autoritad independenta da recurs en dumondas da radio e televisiun
 Eidgenössische Flugunfallkommission
-Commission fédérale sur les accidents d'avion
+Commission fédérale sur les accidents d’avion
 Commissione federale sugli infortuni aeronautici
-Cumissiun federala davart accidents d'aviun
+Cumissiun federala davart accidents d’aviun
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
 Commissione federale delle comunicazioni
 Cumissiun federala da communicaziun
 Schiedskommission im Eisenbahnverkehr
-Commission d'arbitrage dans le domaine des chemins de fer
+Commission d’arbitrage dans le domaine des chemins de fer
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
 
