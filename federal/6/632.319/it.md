@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20000401-it-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20010701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Ordinanza
 sulle aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di libero scambio
 (escluse l’AELS e la CE)
-del 27 giugno 1995 (Stato 25 aprile 2000)
+del 27 giugno 1995 (Stato 26 giugno 2001)
 
 Il Consiglio federale svizzero,
-visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
-esterne;
-visti gli articoli 4, 5 e 10 della legge sulla tariffa delle dogane
-del 9 ottobre 19862;
+visto l’articolo 3 della legge federale del 25 giugno 19821
+sulle misure economiche esterne;
+visti gli articoli 4, 5 e 10 della legge sulla tariffa delle dogane del 9 ottobre 19862;
 viste le disposizioni degli accordi, del protocollo d’intesa e delle convenzioni sotto
 forma di scambio di lettere, menzionate nell’allegato 1,
 ordina:
@@ -31,35 +30,33 @@ Dazi d’importazione
 
 Per le merci provenienti dalla Turchia, dalla Repubblica slovacca, dalla Repubblica
 ceca, dalle Isole Faeröer, da Israele, dall’Estonia, dalla Lettonia, dalla Lituania, dalla
-Romania, dalla Bulgaria, dall’Ungheria, dalla Polonia, dalla Slovenia, dal Marocco4,
-dalla Cisgiordania e dalla Striscia di Gaza, che fruiscono del trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’ingresso della presente ordinanza, fanno stato le aliquote di dazio fissate nell’allegato 2.
+Romania, dalla Bulgaria, dall’Ungheria, dalla Polonia, dalla Slovenia, dal Marocco,
+dalla Cisgiordania e dalla Striscia di Gaza nonché dal Messico che fruiscono del
+trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’ingresso della presente ordinanza, fanno stato le aliquote di dazio fissate nell’allegato 2.
 Art. 2
 
-Dazi d'esportazione
+Dazi d’esportazione
 
-Per le merci esportate negli Stati menzionati nell'articolo 1, nella Comunità economica europea o in uno Stato membro dell'AELS e quivi utilizzate, che fruiscono del
+Per le merci esportate negli Stati menzionati nell’articolo 1, nella Comunità economica europea o in uno Stato membro dell’AELS e quivi utilizzate, che fruiscono del
 trattamento preferenziale giusta gli accordi contenuti nel preambolo, fanno stato le
-aliquote di dazio fissate nell'allegato 3.
+aliquote di dazio fissate nell’allegato 3.
 Art. 3
 
-Misure protezionistiche all'esportazione
+Misure protezionistiche all’esportazione
 
-1 D'intesa con il Dipartimento federale delle finanze, il Dipartimento federale del-
+1 D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale del-
 
-l'economia5 può sospendere le aliquote preferenziali di cui all'allegato 3 o far dipendere l'esportazione delle merci da certe condizioni o oneri al fine di evitare che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
-
-RU 1995 2695
+l’economia4 può sospendere le aliquote preferenziali di cui all’allegato 3 o far dipendere l’esportazione delle merci da certe condizioni o oneri al fine di evitare che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
+all’Associazione europea di libero scambio o in Paesi con i quali non sono stati conRU 1995 2695
 1
 RS 946.201
 2
 RS 632.10
 3
-Nuovo testo giusta il n. I dell’O del 14 giu. 1999 (RU 1999 1662).
+Nuovo testo giusta il n. I dell’O del 15 giu. 2001 (RU 2001 1542).
 4
-L’accordo e le convenzioni con il Marocco entreranno in vigore in data successiva tramite decisione presidenziale.
-5
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -67,11 +64,11 @@ modificazione è stato tenuto conto in tutto il presente testo.
 
 Ordinamento tariffale AELS
 
-all’Associazione europea di libero scambio o in Paesi con i quali non sono stati conclusi accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione validi
+clusi accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione validi
 per questi Paesi.
 2 La sospensione delle aliquote preferenziali o le altre misure giusta il capoverso 1
-
 vengono soppresse non appena le circostanze lo permettono.
+
 Art. 4
 
 Disposizioni in materia d’origine
@@ -82,13 +79,14 @@ Art. 5
 
 Modificazioni di questa ordinanza
 
-Il Dipartimento federale dell'economia è abilitato a modificare gli allegati nella misura in cui tale competenza sia fissata da una legge o da un'ordinanza.
+Il Dipartimento federale dell’economia è abilitato a modificare gli allegati nella misura in cui tale competenza sia fissata da una legge o da un’ordinanza.
 Art. 6
 
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
 
+5
 6
 7
 8
@@ -96,45 +94,45 @@ Sono abrogate le seguenti ordinanze:
 10
 11
 12
-13
 
 2
 
 a.
 
-ordinanza del 25 marzo 19926 sulle aliquote di dazio per le merci nel traffico
+ordinanza del 25 marzo 19925 sulle aliquote di dazio per le merci nel traffico
 con la Turchia;
 
 b.
 
-ordinanza del 24 giugno 19927 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+ordinanza del 24 giugno 19926 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
 
 c.
 
-ordinanza del 14 dicembre 19928 sulle aliquote di dazio per le merci nel
+ordinanza del 14 dicembre 19927 sulle aliquote di dazio per le merci nel
 traffico con Israele;
 
 d.
 
-ordinanza del 31 marzo 19939 sulle aliquote di dazio per le merci nel traffico
+ordinanza del 31 marzo 19938 sulle aliquote di dazio per le merci nel traffico
 con gli Stati Baltici (Estonia, Lettonia, Lituania);
 
 e.
 
-ordinanza del 26 aprile 199310 sulle aliquote di dazio per le merci nel traffico con la Romania;
+ordinanza del 26 aprile 19939 sulle aliquote di dazio per le merci nel traffico
+con la Romania;
 
 f.
 
-ordinanza del 14 giugno 199311 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+ordinanza del 14 giugno 199310 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
 
 g.
 
-ordinanza del 30 settembre 199312 sulle aliquote di dazio per le merci nel
-traffico con l'Ungheria;
+ordinanza del 30 settembre 199311 sulle aliquote di dazio per le merci nel
+traffico con l’Ungheria;
 
 h.
 
-ordinanza del 12 novembre 199313 sulle aliquote di dazio per le merci nel
+ordinanza del 12 novembre 199312 sulle aliquote di dazio per le merci nel
 traffico con la Polonia;
 
 [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
@@ -151,7 +149,7 @@ accordi di libero scambio (escluse l’AELS e la CE)
 
 632.319
 
-ordinanza del 14 marzo 199414 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+ordinanza del 14 marzo 199413 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
 
 i.
 
@@ -160,8 +158,7 @@ Art. 7
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
-
-14
+13
 
 [RU 1994 670]
 
@@ -171,28 +168,26 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 
 Ordinamento tariffale AELS
 
-Allegato 115
+Allegato 114
 
 Elenco degli accordi e delle convenzioni in forma
 di scambi di lettere, citati nell’ingresso
-Articoli 3-6 dell’Accordo del 10 dicembre 199116 tra i Paesi dell’AELS e la Turchia,
-Accordo in forma di scambio di lettere del 10 dicembre 199117 tra la Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli,
-Articoli 3-7 dell’Accordo del 20 marzo 199218 tra gli Stati dell’AELS e le Repubbliche federative ceca e slovacca,
-Accordo sottoforma di scambio di lettere del 20 marzo 199219 tra la Confederazione
+Articoli 3-6 dell’Accordo del 10 dicembre 199115 tra i Paesi dell’AELS e la Turchia,
+Accordo in forma di scambio di lettere del 10 dicembre 199116 tra la Confederazione Svizzera e la Turchia relativo al commercio dei prodotti agricoli,
+Articoli 3-7 dell’Accordo del 20 marzo 199217 tra gli Stati dell’AELS e le Repubbliche federative ceca e slovacca,
+Accordo sotto forma di scambio di lettere del 20 marzo 199218 tra la Confederazione
 Svizzera e le Repubbliche federative ceca e slovacca relativo al commercio di prodotti agricoli,
-Articoli 3-6 dell’Accordo del 17 settembre 199220 tra gli Stati dell’AELS e Israele,
-Accordo in forma di scambio di lettere del 17 settembre 199221 tra la Svizzera e
-Israele relativo al commercio di prodotti agricoli,
-Articoli 3-6 dell’Accordo del 8 dicembre 199522 tra gli Stati dell’AELS e la Repubblica di Estonia,
-Accordo in forma di scambio di lettere del 10 maggio 199623 tra la Confederazione
+Articoli 3-6 dell’Accordo del 17 settembre 199219 tra gli Stati dell’AELS e Israele,
+Accordo in forma di scambio di lettere del 17 settembre 199220 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti agricoli,
+Articoli 3-6 dell’Accordo dell’8 dicembre 199521 tra gli Stati dell’AELS e la Repubblica di Estonia,
+Accordo in forma di scambio di lettere del 10 maggio 199622 tra la Confederazione
 Svizzera e la Repubblica di Estonia relativo al commercio di prodotti agricoli,
-Articoli 3-6 dell’Accordo del 8 dicembre 199524 tra gli Stati dell’AELS e la Repubblica di Lettonia,
-Accordo in forma di scambio di lettere del 10 maggio 199625 tra la Confederazione
+Articoli 3-6 dell’Accordo dell’8 dicembre 199523 tra gli Stati dell’AELS e la Repubblica di Lettonia,
+Accordo in forma di scambio di lettere del 10 maggio 199624 tra la Confederazione
 Svizzera e la Repubblica di Lettonia relativo al commercio di prodotti agricoli,
-Articoli 3-6 dell’Accordo del 8 dicembre 199526 tra gli Stati dell’AELS e la Repubblica di Lituania,
-Accordo in forma di scambio di lettere del 23 maggio 199627 tra la Confederazione
-Svizzera e la Repubblica di Lituania relativo al commercio di prodotti agricoli,
+Articoli 3-6 dell’Accordo dell’8 dicembre 199525 tra gli Stati dell’AELS e la Repubblica di Lituania,
 
+14
 15
 16
 17
@@ -204,53 +199,49 @@ Svizzera e la Repubblica di Lituania relativo al commercio di prodotti agricoli,
 23
 24
 25
-26
-27
 
 4
 
-Nuovo testo giusta il n. II dell’O del 14 giu. 1999 (RU 1999 1662).
+Nuovo testo giusta il n. II dell’O del 15 giu. 2001 (RU 2001 1542).
 RS 0.632.317.631
 RS 0.632.317.631
 RS 0.632.317.411
 RS 0.632.317.411
 RS 0.632.314.491
 RS 0.632.314.491
-FF 1997 II 111
-FF 1997 II 129
-FF 1997 II 138
-FF 1997 II 156
-FF 1997 II 158
-FF 1997 II 177
+(FF 1997 II 111)
+(FF 1997 II 129)
+(FF 1997 II 138)
+(FF 1997 II 156)
+(FF 1997 II 158)
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 
 632.319
 
-Articoli 3-7 dell’Accordo del 10 dicembre 199228 tra gli Stati dell’AELS e la Romania,
-Accordo in forma di scambio di lettere del 12 marzo 199329 tra la Confederazione
+Accordo in forma di scambio di lettere del 23 maggio 199626 tra la Confederazione
+Svizzera e la Repubblica di Lituania relativo al commercio di prodotti agricoli,
+Articoli 3-7 dell’Accordo del 10 dicembre 199227 tra gli Stati dell’AELS e la Romania,
+Accordo in forma di scambio di lettere del 12 marzo 199328 tra la Confederazione
 Svizzera e la Romania relativo al commercio di prodotti agricoli,
-Articoli 3-7 dell’Accordo del 29 marzo 199330 tra gli Stati dell’AELS e la Repubblica di Bulgaria,
-Accordo in forma di scambio di lettere del 29 marzo 199331 tra la Confederazione
+Articoli 3-7 dell’Accordo del 29 marzo 199329 tra gli Stati dell’AELS e la Repubblica di Bulgaria,
+Accordo in forma di scambio di lettere del 29 marzo 199330 tra la Confederazione
 Svizzera e la Repubblica di Bulgaria relativo al commercio di prodotti agricoli,
-Articoli 3-7 dell’Accordo del 29 marzo 199332 tra gli Stati dell’AELS e l’Ungheria,
-Accordo in forma di scambio di lettere del 29 marzo 199333 tra la Confederazione
-Svizzera e la Repubblica di Ungheria relativo al commercio di prodotti agricoli,
-Articoli 3-7 dell’Accordo del 10 dicembre 199234 tra gli Stati dell’AELS e la Repubblica di Polonia,
-Accordo in forma di scambio di lettere del 10 dicembre 199235 tra la Confederazione Svizzera e la Repubblica di Polonia relativo al commercio di prodotti agricoli,
-Articoli 3-4 dell’Accordo del 12 gennaio 199436 tra i governi della Svizzera, della
-Danimarca e delle Isole Faeröer,
-Articoli 3-7 dell’Accordo del 13 giugno 199537 tra i Paesi dell’AELS e la Repubblica di Slovenia,
-Accordo amministrativo in forma di scambio di lettere del 13 giugno 199538 tra la
+Articoli 3-7 dell’Accordo del 29 marzo 199331 tra gli Stati dell’AELS e l’Ungheria,
+Accordo in forma di scambio di lettere del 29 marzo 199332 tra la Confederazione
+Svizzera e l'Ungheria relativo al commercio di prodotti agricoli,
+Articoli 3-7 dell’Accordo del 10 dicembre 199233 tra gli Stati dell’AELS e la Repubblica di Polonia,
+Accordo in forma di scambio di lettere del 10 dicembre 199234 tra la Confederazione Svizzera e la Repubblica di Polonia relativo al commercio di prodotti agricoli,
+Articoli 3-4 dell’Accordo del 12 gennaio 199435 tra i governi della Svizzera, della
+Danimarca e delle Isole Faeröer, sul libero scambio tra la Svizzera e le Isole Färöer,
+Articoli 3-7 dell’Accordo del 13 giugno 199536 tra gli Stati dell’AELS e la Repubblica di Slovenia,
+Accordo amministrativo in forma di scambio di lettere del 13 giugno 199537 tra la
 Confederazione Svizzera e la Repubblica di Slovenia relativo al commercio di prodotti agricoli,
-Articoli 3-7 dell’Accordo del 19 giugno 199739 tra gli Stati dell’AELS e il Regno
+Articoli 3-7 dell’Accordo del 19 giugno 199738 tra gli Stati dell’AELS e il Regno
 del Marocco,
-Accordo in forma di scambio di lettere del 19 giugno 199740 tra la Confederazione
-Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli,
-Articoli 3-7 dell’Accordo interinale del 30 novembre 199841 tra gli Stati dell’AELS
-e l’OLP, per conto dell’Autorità palestinese,
-
+26
+27
 28
 29
 30
@@ -262,10 +253,8 @@ e l’OLP, per conto dell’Autorità palestinese,
 36
 37
 38
-39
-40
-41
 
+(FF 1997 II 177)
 RS 0.632.316.631
 RS 0.632.316.631
 RS 0.632.312.141
@@ -275,11 +264,9 @@ RS 0.632.314.181
 RS 0.632.316.491
 RS 0.632.316.491
 RS 0.632.313.141
-FF 1996 I 702
-FF 1996 I 720
-FF 1998 706
-FF 1998 723
-FF 1999 1085
+(FF 1996 I 702)
+(FF 1996 I 720)
+(FF 1998 706)
 
 5
 
@@ -287,26 +274,37 @@ FF 1999 1085
 
 Ordinamento tariffale AELS
 
-Accordo in forma di scambio di lettere del 30 novembre 199842 tra la Svizzera e
-l’OLP, per conto dell’Autorità palestinese, relativo al commercio dei prodotti agricoli.
-
+Accordo in forma di scambio di lettere del 19 giugno 199739 tra la Confederazione
+Svizzera e il Regno del Marocco relativo al commercio di prodotti agricoli,
+Articoli 3-7 dell’Accordo interinale del 30 novembre 199840 tra gli Stati dell’AELS
+e l’OLP, per conto dell’Autorità palestinese,
+Accordo in forma di scambio di lettere del 30 novembre 199841 tra la Confederazione Svizzera e l’Autorità palestinese, relativo al commercio di prodotti agricoli,
+Articoli 3-7 dell’Accordo del 27 novembre 200042 tra gli Stati dell’AELS e il Messico,
+Accordo in materia agricola del 27 novembre 200043 tra la Svizzera e il Messico.
+39
+40
+41
 42
+43
 
 6
 
-FF 1999 1120
+(FF 1998 723)
+(FF 1999 1085)
+(FF 1999 1120)
+(FF .2001 1634)
+(FF .2001 1695)
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 
 632.319
 
-Allegato 243
-(art. 1)
+Allegato 244
 Voce di tariffa
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
 0101. 11 10
 19 11
@@ -347,6 +345,11 @@ napplicanbile
 22 10
 22 91
 29 10
+29 81
+44
+*
+
+Paesi beneficianti (Codice ISO 2)
 
 aliquota
 normale
@@ -394,12 +397,7 @@ esente
 10.—
 esente
 5.—
-
-43
-
-*
-
-Paesi beneficianti (Codice ISO 2)
+10.—
 
 EE, LV, LT, RO, PL
 RO, PL
@@ -416,7 +414,7 @@ RO
 RO
 EE, LV, LT, BG, PL
 TR, IL
-(TR, IL)1*, RO, PL
+(TR, IL)1*, RO, PL, MX
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
@@ -443,10 +441,9 @@ CZ, SK
 EE, LV, LT, RO, BG, HU, PL
 EE, LV, LT, RO, BG, HU, PL
 CZ, SK
+EE, LV, LT, RO, BG, HU, PL
 
-Nuovo testo giusta il n. II dell’O del 14 giu. 1999 (RU 1999 1662). Aggiornato giusta
-l’art. 2 dell’O del 17 nov. 1999 (RU 1999 3582), dal n. I dell’O del 12 gen. 2000 (RU
-2000 270) e dal n. I dell’O del 29 marzo 2000 (RU 2000 1017).
+Nuovo testo giusta il n. II dell’O del 15 giu. 2001 (RU 2001 1542).
 Le note in calce si trovano alla fine dell’allegato
 
 7
@@ -458,9 +455,8 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
-29 81
 0204. 10 10
 21 10
 22 10
@@ -490,7 +486,6 @@ napplicanbile
 14 81
 14 91
 
-10.—
 10.—
 10.—
 10.—
@@ -550,6 +545,7 @@ esente
 11 91
 19 10
 19 91
+0301. 10 00/
 
 8
 
@@ -564,14 +560,13 @@ esente
 45.—
 15.—
 15.—
-15.—
+esente
 esente
 esente
 75.—
 esente
 75.—
 
-EE, LV, LT, RO, BG, HU, PL
 CZ, SK, RO, BG, HU, PL
 RO, BG, PL
 RO, BG, PL
@@ -617,7 +612,7 @@ TR2, EE, LV, LT, RO, BG, HU, PL
 RO, BG, HU, PL
 TR
 (CZ, SK, BG)3, PL4, SI5
-(CZ, SK, RO, BG, HU, PL, MA, XC)6
+(CZ, SK, RO, BG, HU, PL, MA, PS, MX)6
 PL
 PL
 PL
@@ -628,20 +623,9 @@ accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
 
 Aliquota preferenziale
-napplicanbile
-
-0301. 10 00/
-0307. 90 00
-
-esente
+applicabile
 
 0307. 99 00
-
-esente
-
-0402. 21 11
-91 10
-0403. 10 10
 
 25.—
 
@@ -649,36 +633,8 @@ esente
 
 100.—
 
-0501. 00 00
-0502. 10 00/90 00
-0503. 00 10/00 90
-0504. 00 10
-00 39/00 90
-0505. 10 10/10 90
-90 19/90 90
-0506. 10 00/90 00
-0507. 10 00/90 00
-0508. 00 10
-00 91
-00 99
-0509. 00 00
-0510. 00 00
-0511. 10 10, 91 90
-99 90
-0601. 10 10
-10 90
-20 20
-20 91
-20 99
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
 5.—
-em
+bT
 
 0406. 10 10
 10 20
@@ -688,11 +644,6 @@ em
 30 10
 30 90
 0407. 00 10
-0408. 91 10
-99 10
-0409. 00 00
-
-632.319
 
 6.—
 8.—
@@ -702,12 +653,59 @@ em
 16.—
 16.—
 3.—
+esente
+
+0408. 91 10
+99 10
+0409. 00 00
+
+0410. 00 00
+0501. 00 00
+0502. 10 00/90 00
+0503. 00 10/00 90
+0504. 00 10
+00 39/00 90
+0505. 10 10/10 90
+90 19/90 90
+0506. 10 00/90 00
+0507. 10 00
+90 00
+0508. 00 10
+00 91
+00 99
+0509. 00 00
+0510. 00 00
+0511. 10 10
+91 90
+99 90
+0601. 10 10
+10 90
+20 20
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+
+0402. 21 11
+91 10
+0403. 10 10
+
+632.319
+
 16.—
 8.—
 5.—
 12.—
 30.—
 38.—
+19.—
+esente
+esente
+esente
 esente
 esente
 esente
@@ -724,22 +722,19 @@ esente
 esente
 esente
 esente
+esente
 17.—
-40.—
+esente
 20.—
-80.—
-40.—
 
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
+FO, SI, MA, PS, MX
 PL
 PL
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
+SI, MA, PS
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
+SI, MA, PS
 PL
 PL
 EE, LV, LT, RO, BG, PL
@@ -747,33 +742,37 @@ PL
 PL
 PL
 PL
-CZ, SK, EE, LV, LT, PL, SI
-PL7
-PL7
+CZ, SK, EE, LV, LT, PL, SI, MX
+MX7
+(PL, MX)8
+(PL, MX)8
 TR, IL
 CZ, SK, EE, LV, LT, RO, BG, HU, PL, SI
-HU, PL, SI8
-XC9
+HU, PL, SI9
+PS10
+MX
+MX11
+MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+PL, MX
+TR, IL, PL, MX
+TR, IL, HU, PL, MX
+TR, IL, HU, PL, MX
+TR, IL, MX
 TR, IL
+TR, IL, MX
+TR, IL, MX
 TR, IL
+TR, IL, MX
+TR, IL, MX
+TR, IL, RO, MX
 TR, IL
-PL
-TR, IL, PL
-TR, IL, HU, PL
-TR, IL, HU, PL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, RO
-TR, IL
-TR, IL, PL, SI
+TR, IL, MX
+TR, IL, PL, SI, MX
 PL, EE, LV, LT
-TR, IL
-TR, IL
-TR, IL
+TR, IL, MX
 TR, IL
 
 9
@@ -785,13 +784,18 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
+20 91
+20 99
 0602. 10 00
 40 91
 40 99
 90 91
 
+esente
+esente
+esente
 –.04
 20.—
 20.—
@@ -804,32 +808,54 @@ napplicanbile
 0603. 10 31
 10 41
 10 51/10 59
-90 10
 
 esente
 esente
 20.—
-3.—
+
+10 71/10 72
+10 91/10 99
+90 10
+90 90
+
+esente
+esente
 esente
 
-90 90
-0604. 10 90
+5.—
+
+0604. 10 10
+10 90
+91 11/99 10
 99 90
 0701. 10 10
 
 50.—
-125.—
 esente
 esente
-50.—
+esente
+esente
+esente
 –.20
 esente
 
 90 10
 0702. 00 10
+
+esente
+
 00 20
+
+esente
+
 00 30
+
+esente
+
 00 90
+
+esente
+
 0703. 10 11/10 13
 10 20/10 21
 10 30/10 31
@@ -847,6 +873,95 @@ esente
 10 90/10 91
 20 10/20 11
 90 11/90 18
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+5.—
+5.—
+
+10
+
+3.—
+
+5.—
+esente
+esente
+esente
+5.—
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+MX
+TR, IL
+TR, IL, MX
+TR, IL
+PL, EE, LV, LT
+PL, EE, LV, LT
+(TR, IL)12
+TR, IL
+PL
+TR, IL
+TR, IL, RO, BG, PL, MA, PS, MX
+TR, IL, RO, BG, PL, MA, PS, MX
+TR, IL, RO, BG, PL, MA, PS
+MX
+MX
+MX
+TR, IL, RO, BG, PL, MA, MX
+TR
+IL, RO, PL, MA, MX
+MX
+PL, MX
+MX
+IL, PL, MA
+PL, EE, LV, LT
+MA, MX
+PL, EE, LV, LT, MA, PS
+(TR, IL, EE, LV, LT, RO, BG, PL)13, MA, PS,
+MX
+(TR, IL, EE, LV, LT, RO, BG, PL)13, MA, PS,
+MX
+(TR, IL, EE, LV, LT, RO, BG, PL)13, MA, PS,
+MX
+(TR, IL, EE, LV, LT, RO, BG, PL)13, MA, PS,
+MX
+PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+TR, IL, RO, PL, MA, MX
+BG, PL, MA, MX
+TR, PL, MA
+TR, PL, MA
+TR, PL, MA
+EE, LV, LT, RO, BG, PL, MA, MX
+EE, LV, LT, RO, BG, PL, MA, MX
+EE, LV, LT, RO, BG, PL, MA, PS, MX
+RO, BG, PL, MA
+EE, LV, LT, RO, BG, PL, MA, MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 90 20/90 21
 90 30/90 31
 90 40/90 41
@@ -855,107 +970,6 @@ esente
 90 60
 90 61
 90 63/90 64
-
-10
-
-3.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-5.—
-5.—
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-5.—
-esente
-5.—
-5.—
-5.—
-5.—
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-TR, IL
-PL, EE, LV, LT
-PL, EE, LV, LT
-(TR, IL)10
-TR, IL
-PL
-TR, IL
-TR, IL, RO, BG, PL, MA, XC
-TR, IL, RO, BG, PL, MA, XC
-TR, IL, RO, BG, PL, MA, XC
-TR
-IL, RO, BG, PL, MA
-TR
-IL, RO, PL
-MA
-PL
-IL, PL, MA
-PL, EE, LV, LT
-MA
-PL, EE, LV, LT, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-(TR, IL, EE, LV, LT, RO, BG, PL)11, MA, XC
-PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-TR, IL, RO, PL, MA
-BG, PL, MA
-TR, PL, MA
-TR, PL, MA
-TR, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA, XC
-RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-TR, IL, MA
-EE, LV, LT, RO, PL
-TR, IL12, MA
-EE, LV, LT, RO, PL
-IL, EE, LV, LT, RO, PL, MA, XC
-IL13, EE, LV, LT, RO, PL, MA, XC
-EE, LV, LT, RO, PL, MA
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
 90 70/90 71
 90 80/90 81
 90 90
@@ -982,112 +996,6 @@ napplicanbile
 90 60/90 61
 90 90
 0707. 00 10/00 11
-00 20/00 21
-00 30/00 31
-00 40/00 41
-00 50
-0708. 10 10
-10 11
-10 20
-10 21
-20 10
-
-20 28
-20 31
-20 38
-20 41
-20 48
-20 91
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-5.—
-5.—
-5.—
-3.50
-3.50
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-
-esente
-5.—
-esente
-5.—
-esente
-5.—
-esente
-5.—
-esente
-5.—
-
-EE, LV, LT, RO, PL, MA
-EE, LV, LT, RO, PL, MA
-EE, LV, LT, RO, PL, MA
-IL, PL, MA, XC
-IL14, PL, MA, XC
-IL, PL, MA
-IL14, PL, MA
-PL, MA, XC
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-PL, MA
-PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-EE, LV, LT, PL, MA
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA
-(TR, IL)11, MA
-RO, BG, PL
-RO, BG, PL, MA
-(TR, IL)11, MA
-RO, BG, PL
-RO, BG, PL, MA
-(TR, IL)11, MA, XC
-RO, BG, PL
-(TR, IL)15, MA, XC
-RO, BG, PL
-(TR, IL)16, MA, XC
-RO, BG, PL
-(TR, IL)15, MA, XC
-RO, BG, PL
-(TR, IL)16, MA, XC
-RO, BG, PL
-(TR, IL)15, MA, XC
-RO, BG, PL
-
-esente
-5.—
-esente
-
-(TR, IL)16, MA, XC
-RO, BG, PL
-(TR, IL)15, MA, XC
 
 2.10
 2.10
@@ -1101,21 +1009,120 @@ RO, BG, PL
 5.—
 5.—
 5.—
-5.—
-5.—
-5.—
-esente
-5.—
-5.—
-esente
-5.—
-5.—
-esente
+
+00 30/00 31
+
 5.—
 
-20 21
+00 40/00 41
+
+5.—
+
+00 50
+0708. 10 10
+10 11
+10 20
+10 21
+20 10
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+esente
+esente
+esente
+5.—
+esente
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+3.50
+3.50
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.50
+
+00 20/00 21
 
 632.319
+
+5.—
+esente
+5.—
+5.—
+esente
+5.—
+5.—
+esente
+5.—
+
+EE, LV, LT, RO, BG, PL, MA, MX
+EE, LV, LT, RO, BG, PL, MA, MX
+EE, LV, LT, RO, BG, PL, MA, MX
+TR, IL, MA, MX
+EE, LV, LT, RO, PL
+TR, IL14, MA, MX
+EE, LV, LT, RO, PL
+IL, EE, LV, LT, RO, PL, MA, PS
+IL15, EE, LV, LT, RO, PL, MA, PS
+EE, LV, LT, RO, PL, MA
+EE, LV, LT, RO, PL, MA
+EE, LV, LT, RO, PL, MA
+EE, LV, LT, RO, PL, MA
+IL, PL, MA, PS
+IL16, PL, MA, PS
+IL, PL, MA
+IL16, PL, MA
+PL, MA, PS
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+PL, MA
+PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+EE, LV, LT, PL, MA
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA
+(TR, IL)13, MA
+RO, BG, PL
+RO, BG, PL, MA
+(TR, IL)13, MA
+RO, BG, PL
+RO, BG, PL, MA
+(TR, IL)13, MA, PS
+RO, BG, PL
 
 11
 
@@ -1126,10 +1133,30 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
+20 21
+20 28
+20 31
+20 38
+20 41
+20 48
+20 91
 20 98
 
+esente
+5.—
+esente
+5.—
+esente
+5.—
+esente
+5.—
+esente
+5.—
+esente
+5.—
+esente
 5.—
 esente
 5.—
@@ -1150,13 +1177,6 @@ esente
 0709. 10 10
 10 11
 20 10/20 11
-
-esente
-5.—
-5.—
-3.50
-esente
-
 20 90
 30 10
 30 11
@@ -1180,10 +1200,13 @@ esente
 30 00
 40 00
 90 00
-0712. 20 00
-30 00
-90 21
 
+12
+
+esente
+5.—
+5.—
+esente
 3.50
 esente
 5.—
@@ -1203,15 +1226,84 @@ esente
 5.—
 5.—
 5.—
-em
-5.—
-5.—
-esente
-5.—
-5.—
-4.—
+bT
 esente
 esente
+esente
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+(TR, IL)17, MA, PS
+RO, BG, PL
+(TR, IL)18, MA, PS
+RO, BG, PL
+(TR, IL)17, MA, PS
+RO, BG, PL
+(TR, IL)18, MA, PS
+RO, BG, PL
+(TR, IL)17, MA, PS
+RO, BG, PL
+(TR, IL)18, MA, PS
+RO, BG, PL
+(TR, IL)17, MA, PS
+RO, BG, PL
+(TR, IL)18, MA, PS
+RO, BG, PL
+(TR, IL)13, MA
+RO, PL
+(TR, IL)13, MA
+RO, PL
+RO, PL, MA
+(TR, IL)13, MA
+RO, PL
+(TR, IL)13, MA
+RO
+RO, MA
+PL, MA, MX
+PL, MA
+(TR, IL)13, MA
+(TR, IL)19
+RO, BG, PS
+TR, IL, RO, BG, MA, PS
+IL, PL, MA, PS
+IL, PL, MA
+IL, PL, MA
+EE, LV, LT, RO, BG, HU, PL, SI, MA, MX
+RO, MA, MX
+TR, IL, RO, BG, HU, PL, MA, MX
+IL, BG, HU, PL, MA, MX
+TR, IL, PL, MA, MX
+PL, MA
+PL, MA
+IL, MA, PS
+TR, IL, MA
+IL20, MA
+(TR, MA)21, IL22, PS31
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+PL, MA, MX
+TR, IL, MA, PS
+TR, IL, MA, MX
+PL, MA, MX
+PL23, TR24, (IL, MA, PS)25
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+0712. 20 00
+30 00
+90 21
+
 10.—
 10.—
 15.—
@@ -1226,76 +1318,6 @@ esente
 esente
 
 10.—
-20.—
-15.—
-
-12
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-RO, BG, PL
-(TR, IL)16, MA, XC
-RO, BG, PL
-(TR, IL)11, MA
-RO, PL
-(TR, IL)11, MA
-RO, PL
-RO, PL, MA
-(TR, IL)11, MA
-RO, PL
-(TR, IL)11, MA
-RO
-RO, MA
-PL
-MA
-PL, MA
-(TR, IL) 11, MA
-(TR, IL)17
-RO, BG, XC
-TR, IL, RO, BG, MA, XC
-IL, PL, MA, XC
-IL, PL, MA
-IL, PL, MA
-EE, LV, LT, RO, BG, HU, PL, SI, MA
-RO, MA
-TR, IL, RO, BG, HU, PL, MA
-IL, BG, HU, PL, MA
-TR, IL, PL, MA
-PL, MA
-PL, MA
-IL, MA, XC
-TR, IL, MA
-IL18, MA
-(TR, MA)19, IL20, XC29
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL, MA
-TR, IL, MA, XC
-TR, IL, MA
-PL, MA
-PL21, TR22, (IL, MA, XC)23
-CZ, SK, RO
-TR, IL, BG, HU, PL, MA
-TR, IL, EE, LV, LT, RO, BG, HU24, PL, SI, MA
-EE, LV, LT, PL
-MA
-IL, MA
-(TR, IL, MA)25
-IL26, PL27, SI28
-(TR, IL, MA)25
-IL26, (RO, PL, SI)28
-IL29
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
 
 0713. 10 11
 10 12
@@ -1304,19 +1326,29 @@ napplicanbile
 10 91
 10 92
 10 99
-
-esente
-2.25
-2.25
-2.25
-esente
-2.25
-2.25
-2.25
-esente
-
+20 19
+20 91
+20 92
+20 99
+31 19
 31 91
 
+20.—
+15.—
+–.90
+–.90
+–.90
+esente
+2.25
+2.25
+2.25
+esente
+esente
+2.25
+2.25
+2.25
+esente
+esente
 4.50
 2.25
 4.50
@@ -1364,40 +1396,11 @@ esente
 39 12
 39 13
 39 19
-39 91
-39 92
-39 99
 
 –.90
 –.90
 –.90
 esente
-2.25
-2.25
-2.25
-esente
-
-40 91
-40 92
-40 99
-
-2.25
-2.25
-2.25
-esente
-
-50 91
-50 92
-50 99
-
-2.25
-2.25
-2.25
-esente
-
-90 91
-90 92
-90 99
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1405,42 +1408,48 @@ aliquota
 normale
 meno
 
-–.90
-–.90
-–.90
-
-20 91
-20 92
-20 99
+4.—
+esente
+esente
 
 632.319
 
-2.25
-2.25
-2.25
-
+CZ, SK, RO
+TR, IL, BG, HU, PL, MA, MX
+TR, IL, EE, LV, LT, RO, BG, HU26, PL, SI,
+MA, MX
+EE, LV, LT, PL
+MA
+IL, MA
+(TR, IL, MA)27
+IL28, PL29, SI30
+(TR, IL, MA)27
+IL28, (RO, PL, SI)30
+IL31
 RO, BG, HU, PL
 RO, BG, HU, PL
 RO, BG, HU, PL
-RO, BG, HU, PL, MA
+RO, BG, HU, PL, MA, MX
 CZ, SK, RO, HU, PL
 CZ, SK, RO, HU, PL
 CZ, SK, RO, HU, PL
 MA
+MX
 TR, IL, PL
 TR, IL, PL
 TR, IL, PL
 MA
+MX
 TR, IL, BG, HU
 PL
 TR, IL, BG, HU
 PL
-TR, IL, BG, HU, MA
+TR, IL, BG, HU, MA, MX
 PL
 BG, PL
 BG, PL
 BG, PL
-BG, PL, MA
+BG, PL, MA, MX
 PL
 PL
 PL
@@ -1448,7 +1457,7 @@ MA
 IL, RO, BG, HU, PL
 IL, RO, BG, HU, PL
 IL, RO, BG, HU, PL
-IL, RO, BG, HU, PL, MA
+IL, RO, BG, HU, PL, MA, MX
 PL
 PL
 PL
@@ -1456,22 +1465,7 @@ MA
 PL
 PL
 PL
-PL, MA
-PL
-PL
-PL
-MA
-TR, PL
-TR, PL
-TR, PL
-MA
-PL
-PL
-PL
-MA
-PL
-PL
-PL
+PL, MA, MX
 
 13
 
@@ -1482,9 +1476,41 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
+39 91
+39 92
+39 99
+
+2.25
+2.25
+2.25
 esente
+
+40 91
+40 92
+40 99
+50 91
+50 92
+50 99
+90 19
+90 91
+90 92
+90 99
+
+2.25
+2.25
+esente
+2.25
+2.25
+2.25
+esente
+esente
+2.25
+2.25
+2.25
+esente
+
 0714. 10 10
 10 90
 20 10
@@ -1520,8 +1546,14 @@ esente
 40 00
 50 00
 90 10
+90 90
+0803. 00 00
 0804. 10 00/20 10
 20 20
+30 00
+40 00
+50 00
+0805. 10 00/20 00
 
 esente
 esente
@@ -1542,17 +1574,87 @@ esente
 esente
 esente
 esente
-7.50
 esente
+esente
+esente
+esente
+esente
+esente
+5.—
+esente
+
+14
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+PL
+PL
+PL
+MA
+TR, PL
+TR, PL
+TR, PL, MA, MX
+PL
+PL
+PL
+MA
+MX
+PL
+PL
+PL
+MA
+TR, IL
+MA
+TR, IL
+MA
+RO, BG, PL, MA
+RO, BG, PL, MX
+MA, PS
+TR, IL
+MA
+TR, IL
+MA
+TR, IL, MX
+TR, IL, MA32, PS, MX
+TR, IL, MA32, PS, MX
+TR
+TR
+TR, MA32
+RO, BG
+RO, BG
+RO, BG, MA32, MX
+TR, RO, BG, HU
+TR, RO, BG, HU
+TR, RO, BG, HU, MA32, MX
+BG, MX
+TR, IL, MA32, MX
+TR, IL, MX
+MX
+MX
+TR, IL, MA, MX
+TR, MA, MX
+TR, IL, MX
+TR, IL, MA, MX
+TR, IL, MX
+TR, IL, MA, PS
+MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
 
 30 00
 40 00
-50 00
-0805. 10 00/20 00
-30 00
-40 00
-0806. 10 11
-10 12
+
+1.50
+
 20 00
 0807. 11 00/19 00
 20 00
@@ -1564,111 +1666,29 @@ esente
 20 31/20 32
 0809. 10 11/10 18
 10 91/10 98
-
-14
-
-6.—
-esente
-esente
-5.—
-esente
-1.50
-esente
-10.—
-15.—
-esente
-esente
-esente
-esente
-esente
-2.50
-esente
-esente
-2.50
-esente
-esente
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-MA
-TR, IL
-MA
-TR, IL
-MA
-RO, BG, PL, MA
-RO, BG, PL
-MA, XC
-TR, IL
-MA
-TR, IL
-MA
-TR, IL
-TR, IL, MA30, XC
-TR, IL, MA30, XC
-TR
-TR
-TR, MA30
-RO, BG
-RO, BG
-RO, BG, MA30
-TR, RO, BG, HU
-TR, RO, BG, HU
-TR, RO, BG, HU, MA30
-BG
-TR, IL, MA30
-TR, IL
-TR, IL, MA
-TR
-MA
-TR, IL
-TR, IL, MA
-TR, IL
-TR, IL, MA, XC
-TR, IL, MA
-TR, IL, XC
-MA
-XC
-XC
-TR, IL, RO, BG, MA, XC
-TR, IL, RO, BG, HU, MA
-TR, IL
-EE, LV, LT, HU, PL, SI, MA
-EE, LV, LT, HU, PL, SI, MA
-EE, LV, LT, HU, PL, SI, MA
-HU, SI, MA
-HU, SI, MA
-HU, SI, MA
-TR, CZ, SK, RO, BG, HU, PL, MA, XC
-TR, CZ, SK, RO, BG, HU, PL, MA, XC
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
 20 10/20 11
 40 12/40 13
 40 15
+
+esente
+
 40 92/40 93
+
+esente
+
 40 95
+
+esente
+
 0810. 10 10/10 11
+
+esente
+
 20 10/20 11
 20 20/20 21
 20 30
 30 10/30 11
 
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 esente
@@ -1690,12 +1710,124 @@ esente
 esente
 
 2.50
+2.50
 
+22.50
+9.—
+8.—
+22.50
+9.—
+
+20 10
+20 90
 90 10
 90 21/90 29
 90 90
 0812. 20 00
 90 10
+
+esente
+esente
+esente
+esente
+2.—
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+esente
+esente
+10.—
+15.—
+esente
+esente
+esente
+esente
+esente
+esente
+2.50
+esente
+esente
+2.50
+esente
+esente
+esente
+esente
+
+90 00
+0806. 10 11
+10 12
+
+632.319
+
+TR, IL, MA, MX
+TR, IL, PS
+MA, MX
+MX
+PS
+PS
+MX33
+TR, IL, RO, BG, MA, PS, MX
+TR, IL, RO, BG, HU, MA, MX
+TR, IL, MX
+EE, LV, LT, HU, PL, SI, MA
+EE, LV, LT, HU, PL, SI, MA
+EE, LV, LT, HU, PL, SI, MA
+HU, SI, MA
+HU, SI, MA
+HU, SI, MA
+TR, CZ, SK, RO, BG, HU, PL, MA, PS, MX
+TR, CZ, SK, RO, BG, HU, PL, MA, PS, MX
+BG, HU, PL, MA
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, PS,
+MX
+EE, LV, LT, RO, BG, HU, PL, MA, MX
+EE, LV, LT, RO, BG, HU, PL, MA, MX
+EE, LV, LT, RO, BG, HU, PL, MA, MX
+EE, LV, LT, RO, BG, PL, MA, MX
+CZ, SK, HU
+EE, LV, LT, RO, BG, PL, MA, MX
+CZ, SK, HU
+EE, LV, LT, RO, PL, MA, MX
+MA, MX
+TR, IL, MA, MX
+IL34, MA, MX
+(BG, PL, SI, MA, MX)35
+(PL, SI)36
+HU, PL, MA, MX
+(PL, SI, MA, MX)35
+HU, (PL, SI)36
+HU, PL, SI, MA
+TR, IL, MA, MX
+(PL, SI, MA) 35
+HU, (PL, SI) 36, MX
+RO, BG, PL, MA, MX
+TR, IL, MA, MX
+
+15
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 90 90
 0813. 10 00
 20 10
@@ -1709,26 +1841,15 @@ esente
 40 99
 50 12
 
-22.50
-9.—
-8.—
-22.50
-9.—
-20.—
-esente
-22.50
-9.—
-2.—
-esente
 5.—
 esente
 esente
-7.20
+esente
 9.—
 2.40
-9.—
+esente
 2.—
-2.—
+esente
 8.—
 8.—
 1.—
@@ -1744,96 +1865,32 @@ esente
 50 21
 50 29
 0814. 00 00
-0901. 12 00
-21 00
-22 00
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-2.50
-
-20 10
-20 90
-
-632.319
+0901. 11 00
+12 00
 
 esente
+esente
 21.—
-35.—
-35.—
+esente
 
-BG, HU, PL, MA
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-TR, IL, EE, LV, LT, RO, BG, HU, PL, MA, XC
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, HU, PL, MA
-EE, LV, LT, RO, BG, PL, MA
-CZ, SK, HU
-EE, LV, LT, RO, BG, PL, MA
-CZ, SK, HU
-EE, LV, LT, RO, PL, MA
-MA
-TR, IL, MA
-IL31, MA
-(BG, PL, SI, MA)32
-(PL, SI)33
-HU, PL, MA
-(PL, SI, MA)32
-HU, (PL, SI)33
-HU, PL, SI, MA
-TR, IL, MA
-(PL, SI, MA) 32
-HU, (PL, SI) 33
-RO, BG, PL, MA
-TR, IL, MA
-IL34, PL35, MA34 + 35
-TR, IL, RO, BG, PL, MA
-RO, BG, PL, MA
-RO, BG, PL, MA
-RO, BG, PL
-RO, BG, PL
-RO, BG, PL
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-(TR, IL)36
-PL
-TR, IL, MA
-TR, IL
-TR, IL
-TR, IL
-
-15
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-napplicanbile
-
+21 00
+22 00
+90 19
+0902. 10 00/40 00
+0903. 00 00
 0904. 11 00/12 00
 20 10
 20 90
-0905. 00 00/
-0908.30 90
+0905. 00 00
+0906. 10 00
+20 00
+0907. 00 00
+0908. 10 10
+10 90
+20 10
+20 90
+30 10
+30 90
 0909. 10 00
 20 00
 30 00
@@ -1843,6 +1900,101 @@ napplicanbile
 20 00
 30 00
 40 00
+
+16
+
+35.—
+35.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+IL37, PL38, MA37 + 38, MX
+TR, IL, RO, BG, PL, MA, MX
+RO, BG, PL, MA, MX
+RO, BG, PL, MA, MX
+RO, BG, PL
+RO, BG, PL
+RO, BG, PL, MX
+(TR, IL)39
+(TR, IL)39, MX
+(TR, IL)39
+(TR, IL)39
+(TR, IL)39
+PL
+(TR, IL)39
+PL
+(TR, IL)39
+PL
+(TR, IL)39
+PL
+TR, IL, MA, MX
+MX
+TR, IL
+MX
+TR, IL
+TR, IL
+MX
+MX
+MX
+TR, IL, MX
+TR, IL, BG, MA, MX
+CZ, SK, TR, IL, BG, HU, MA, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL
+TR, IL, MX
+TR, IL, MX
+TR, IL
+TR, IL, MX
+TR, IL
+TR, IL, MX
+TR, IL
+TR, IL
+TR, IL, EE, LV, LT, RO, BG, PL, MA, MX
+TR, IL, PL, MX
+TR, IL, EE, LV, LT, BG, PL, MX
+TR, IL, EE, LV, LT, RO, BG, PL, SI, MX
+TR, IL
+TR, IL, MA
+TR, IL
+TR, IL, RO, BG, PL, MA, MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 50 00/99 00
 1001. 10 40
 10 50
@@ -1879,8 +2031,21 @@ napplicanbile
 20 20
 20 90
 30 10
-
-16
+30 20
+30 90
+40 10
+40 20
+40 90
+1007. 00 10
+00 21
+00 30
+00 40
+00 90
+1008. 10 10
+10 21
+10 30
+10 40
+10 90
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1889,72 +2054,6 @@ normale
 meno
 
 esente
-esente
-esente
-
-TR, IL
-TR, IL, BG, MA
-CZ, SK, TR, IL, BG, HU, MA
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-TR, IL
-TR, IL
-TR, IL, EE, LV, LT, RO, BG, PL, MA
-TR, IL, PL
-TR, IL, EE, LV, LT, BG, PL
-TR, IL, EE, LV, LT, RO, BG, PL, SI
-TR, IL
-TR, IL, MA
-TR, IL
-TR, IL, RO, BG, PL, MA
-TR, IL
-PL
-PL
-PL
-HU, PL
-HU, PL
-HU, PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-PL
-HU
-HU
-HU
-HU
-HU
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-
 –.60
 –.60
 esente
@@ -1990,29 +2089,87 @@ esente
 –.60
 esente
 3.—
+3.—
+esente
+3.—
+3.—
+esente
+–.60
+–.60
+–.60
+–.60
+esente
+–.60
+–.60
+–.60
+–.60
+esente
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
+TR, IL
+PL
+PL
+PL
+HU, PL
+HU, PL
+HU, PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+PL
+HU
+HU
+HU
+HU
+HU
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+(TR, IL)40
+(TR, IL)40
+HU
+HU
+HU
+HU
+HU
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+HU, PL
+
+17
+
+632.319
+
 Voce di tariffa
 
-Aliquota preferenziale
-napplicanbile
+Ordinamento tariffale AELS
 
-30 20
-30 90
-40 10
-40 20
-40 90
-1007. 00 10
-00 21
-00 30
-00 40
-00 90
-1008. 10 10
-10 21
-10 30
-10 40
-10 90
+Aliquota preferenziale
+applicabile
+
 20 10
 20 21
 20 30
@@ -2049,6 +2206,75 @@ napplicanbile
 1106. 20 10
 20 90
 30 90
+1107. 10 92
+10 93
+10 99
+1108. 11 10
+11 20
+11 90
+12 10
+12 20
+12 90
+13 10
+13 20
+13 90
+14 10
+14 20
+14 90
+
+18
+
+–.60
+–.60
+–.60
+–.60
+esente
+–.60
+–.60
+–.60
+–.60
+esente
+–.60
+–.60
+esente
+–.60
+–.60
+–.60
+–.60
+esente
+–.50
+–.50
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+esente
+–.30
+–.30
+–.30
+1.—
+esente
+esente
+5.—
+5.—
+5.—
+5.—
+5.—
+esente
+5.—
+5.—
+esente
+3.—
+3.—
+esente
+6.—
+6.—
+esente
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2056,75 +2282,6 @@ aliquota
 normale
 meno
 
-3.—
-esente
-3.—
-3.—
-esente
-–.60
-–.60
-–.60
-–.60
-esente
-–.60
-–.60
-–.60
-–.60
-esente
-–.60
-–.60
-–.60
-–.60
-esente
-–.60
-–.60
-–.60
-–.60
-esente
-–.60
-–.60
-esente
-–.60
-–.60
-–.60
-–.60
-esente
-–.50
-–.50
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-esente
-–.30
-–.30
-–.30
-1.—
-1.—
-esente
-
-632.319
-
-TR, IL
-TR, IL
-TR, IL
-(TR, IL)37
-(TR, IL)37
-HU
-HU
-HU
-HU
-HU
-HU, PL
-HU, PL
-HU, PL
-HU, PL
-HU, PL
 PL
 PL
 PL
@@ -2160,128 +2317,7 @@ PL
 PL
 TR, IL
 TR, IL
-TR38, IL39
-
-17
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-napplicanbile
-
-1107. 10 92
-10 93
-10 99
-1108. 11 10
-11 20
-11 90
-12 10
-12 20
-12 90
-13 10
-13 20
-13 90
-14 10
-14 20
-14 90
-19 11
-19 12
-19 19
-19 91
-19 92
-19 99
-20 10
-
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.—
-3.—
-3.—
-6.—
-6.—
-6.—
-3.—
-3.—
-3.—
-5.—
-5.—
-5.—
-10.—
-5.—
-10.—
-5.—
-10.—
-5.—
-
-20 20
-20 90
-1202. 10 91/10 99
-20 91/20 99
-1203. 00 90
-1204. 00 99
-1205. 00 31/00 39
-00 61/00 69
-1206. 00 31/00 39
-00 61/00 69
-1207. 10 91/10 99
-30 91/30 99
-40 91
-50 91/50 99
-92 18/92 19
-99 18/99 19
-1208. 90 10
-90 90
-1209. 11 10
-11 90
-21 00/26 00
-29 19/29 90
-91 00
-99 11
-99 12
-
-18
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-esente
-esente
-–.08
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-–.50
-–.50
-–.50
-esente
-esente
-esente
-esente
-–.50
-–.50
-
+TR41, IL42
 CZ, SK, PL
 CZ, SK, PL
 CZ, SK, PL
@@ -2297,80 +2333,210 @@ CZ, SK, TR, IL, EE, LV, LT, PL
 TR, IL
 TR, IL
 TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-CZ, SK, HU
-TR, IL
-CZ, SK, HU
-TR, IL
-CZ, SK, HU
-TR, IL
-TR, IL
-TR, IL, BG
-TR, IL
-PL
-HU, PL
-HU, PL
-BG, HU, PL
-BG, HU, PL
-TR, IL
-TR, IL
-MA
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL
-PL
-TR, IL
-TR, IL
-PL, SI
-PL
-PL
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
+19 11
+19 12
+19 19
+19 91
+19 92
+19 99
+20 10
+
+20 90
+1202. 10 91
+10 99
+20 91
+20 99
+1203. 00 90
+1204. 00 91
+00 99
+1205. 00 31/00 39
+00 61/00 69
+1206. 00 31/00 39
+00 61/00 69
+1207. 10 91/10 99
+30 91/30 99
+40 91
+50 91/50 99
+92 18/92 19
+99 18/99 19
+1208. 90 10
+90 90
+1209. 11 10
+11 90
+19 90
+21 00/26 00
+29 19
+29 90
+30 00
+91 00
+99 11
+99 12
 99 19
 99 99
 1210. 10 00
 20 00
-1211. 10 90
+1211. 10 10
+10 90
+20 10
 20 90
 90 10
 90 90
+
+esente
+5.—
+5.—
+esente
+10.—
+5.—
+10.—
+5.—
+esente
+esente
+esente
+esente
+esente
+–.08
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+–.50
+–.50
+–.50
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+–.50
+–.50
+–.50
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+3.—
+3.—
+
+20 20
+
+632.319
+
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+CZ, SK, HU
+TR, IL
+CZ, SK, HU
+TR, IL
+CZ, SK, HU, TR, IL
+TR, IL, MX
+TR, IL
+TR, IL, BG, MX
+TR, IL, BG
+TR, IL
+MX
+PL
+HU, PL
+HU, PL
+BG, HU, PL
+BG, HU, PL
+TR, IL
+TR, IL
+MA, MX
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+PL
+PL, MX
+MX
+TR, IL
+TR, IL
+TR, IL, MX
+MX
+PL, SI, MX
+PL
+PL
+PL
+PL, MX
+CZ, SK, BG, PL, SI, MX
+PL, SI, MX
+MX
+TR, IL, MX
+MX
+TR, IL, MX
+BG, IL, MA, MX
+TR, IL, RO, BG, PL, SI, MA, MX
+
+19
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 1212. 10 10
 10 99
 20 10
 20 90
 30 00
 91 90
+92 00
+99 19
 99 99
-1214. 90 90
+1213. 00 10
+1214. 10 90
+90 90
 1301. 10 00
+20 00
 90 10/90 90
 1302. 11 00/14 00
 19 00
+20 11
+20 19
+20 21/20 29
 20 90
 31 00/32 90
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 esente
@@ -2380,21 +2546,23 @@ esente
 esente
 
 1401. 10 00/
-1402.99 00
+1402. 90 00
 1403. 10 00
 90 00
 1404. 10 00
 20 10/20 90
-90 90
-1501. 00 18
-00 19
-1504. 10 98
 
 esente
 esente
 esente
 esente
 esente
+
+90 90
+1501. 00 18
+00 19
+1504. 10 98
+
 esente
 esente
 esente
@@ -2422,13 +2590,11 @@ esente
 
 1505. 10 90
 90 90
-1506. 00 91
 
 esente
 esente
-esente
 
-632.319
+20
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2436,78 +2602,83 @@ aliquota
 normale
 meno
 
-–.50
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 –.50
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+26.—
 
-PL
-PL
-CZ, SK, BG, PL, SI
-PL, SI
-TR, IL
-TR, IL
-BG, IL, MA
-TR, IL, RO, BG, PL, SI, MA
-TR, MA
-TR, MA
+TR, MA, MX
+TR, MA, MX
 TR, IL, MA
-TR, IL, MA
-TR, BG, MA
-CZ, SK, HU, PL
-PL
-PL
-TR, IL
-TR, IL
-TR, IL, MA
-TR, IL40, PL
-TR, IL
-(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
-SI)41, MA
-(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)41
-TR, IL
-TR, IL, RO, MA
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL
-TR, IL
-PL42
-PL42
+TR, IL, MA, MX
+TR, BG, MA, MX
+CZ, SK, HU, PL, MX
+MX
+MX
+PL, MX
+MX
+MX
+PL, MX
+TR, IL, MX
+MX
+TR, IL, MX
+TR, IL, MA, MX
+TR, IL43, PL, MX
+MX
+MX
+MX
+TR, IL, MX
+(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)44, MX
+(TR, IL, CZ, SK, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)44, MX
+TR, IL, MX
+TR, IL, RO, MA, MX
+TR, IL, MX
+TR, IL, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+MA, PS, MX
+TR, IL, MX
+PL45
+PL45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 (TR, CZ, SK, IL, RO, BG, HU, PL, FO, MA,
-XC)42
+PS, MX)45
 TR, IL
 TR, IL
-(TR, IL)43, PL42
 
-19
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
 
-Ordinamento tariffale AELS
-
 Aliquota preferenziale
-napplicanbile
+applicabile
 
+1506. 00 91
 00 99
 1508. 10 90
 90 18
@@ -2523,20 +2694,16 @@ esente
 esente
 esente
 esente
+esente
 
 10 99
 
 esente
 
 5.50
-esente
 5.50
 5.50
 5.50
-
-90 10
-90 91
-
 esente
 
 90 99
@@ -2576,8 +2743,6 @@ esente
 29 91
 29 99
 30 91
-30 99
-40 91
 
 esente
 esente
@@ -2612,13 +2777,6 @@ esente
 esente
 esente
 esente
-esente
-esente
-
-5.50
-5.50
-
-20
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2626,65 +2784,80 @@ aliquota
 normale
 meno
 
-(TR, IL)43, PL42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-TR, IL, MA, XC
-(TR, IL, MA) 42
-(TR, IL, MA, XC)44
-(TR, IL, MA) 42
-(TR, IL, MA, XC) 44
-TR, IL, MA, XC
-(TR, IL, MA) 42
-(TR, IL, MA, XC) 44
-(TR, IL, MA) 42
-(TR, IL, MA, XC) 44
-(TR, IL, MA) 42
-(TR, IL, MA) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-PL42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL, PL) 42
-(TR, IL, PL) 42
-(TR, IL) 42
+esente
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+90 10
+90 91
+
+632.319
+
+5.50
+5.50
+
+(TR, IL)46, PL45
+(TR, IL)46, PL45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+TR, IL, MA, PS
+(TR, IL, MA)45
+(TR, IL, MA, PS)47
+(TR, IL, MA)45
+(TR, IL, MA, PS)47
+TR, IL, MA, PS
+(TR, IL, MA)45
+(TR, IL, MA, PS)47
+(TR, IL, MA)45
+(TR, IL, MA, PS)47
+(TR, IL, MA)45
+(TR, IL, MA)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+PL45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL, PL)45
+
+21
+
+632.319
+
 Voce di tariffa
 
-Aliquota preferenziale
-napplicanbile
+Ordinamento tariffale AELS
 
+Aliquota preferenziale
+applicabile
+
+30 99
+40 91
 40 99
 50 19
 50 91
@@ -2692,6 +2865,8 @@ napplicanbile
 60 10
 60 91
 
+esente
+esente
 esente
 esente
 esente
@@ -2719,20 +2894,24 @@ esente
 
 esente
 
-12.—
-12.—
-12.—
+20 10
+
+esente
 
 20 91
 
-35.—
 esente
-35.—
+esente
 
 20 99
 
 esente
-35.—
+esente
+
+12.—
+esente
+12.—
+12.—
 
 1518. 00 11
 00 19
@@ -2745,6 +2924,7 @@ esente
 5.—
 esente
 40.—
+esente
 
 00 99
 
@@ -2771,18 +2951,18 @@ esente
 esente
 esente
 
+31 10
+
+25.—
+
+15.—
+15.—
+15.—
 42.50
 esente
+26.—
 
-31 10
-39 10
-41 11
-1603. 00 00
-
-25.—
-25.—
-52.—
-esente
+22
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2790,79 +2970,66 @@ aliquota
 normale
 meno
 
-esente
-
-20 10
-
-632.319
-
-15.—
-15.—
-15.—
-26.—
-
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
+(TR, IL, PL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
 IL
-(TR, MA) 42
+(TR, MA)45
 IL
-(TR, MA) 42
+(TR, MA)45
 IL
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, IL) 42
-(TR, CZ, SK, IL, RO, BG, HU, PL, FO) 42, (MA,
-XC)45
-(TR, CZ, SK, IL, RO, BG, HU, PL, FO) 42 (MA,
-XC)45
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI)46
-(TR, IL) 42
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI) 46
-(TR, IL) 42
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI) 46
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, IL)45
+(TR, CZ, SK, IL, RO, BG, HU, PL, FO)45,
+(MA, PS, MX)48
+(TR, CZ, SK, IL, RO, BG, HU, PL, FO)45,
+(MA, PS, MX)48
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)49
+(TR, IL)45
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)49
+(TR, IL)45
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)49
 TR, IL
-(TR, IL, PL) 42
+(TR, IL, PL)45
 TR, IL, PL
 TR, IL, PL
-TR, IL, PL, (CZ, SK, EE, LV, LT, RO, BG, HU,
-SI)47
-TR, IL, PL, (CZ, SK, EE, LV, LT, RO, BG, HU,
-SI) 47
+TR, IL, PL
+(TR, IL, PL, CZ, SK, EE, LV, LT, RO, BG,
+HU, SI, MA, PS)50
+TR, IL, PL, (CZ, SK, EE, LV, LT, RO, BG,
+HU, SI, MA, PS, MX)50
 TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-(TR, IL)48
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+(TR, IL)51, MX
 EE, LV, LT, HU, PL, SI
 EE, LV, LT, HU, PL, SI
 EE, LV, LT, HU, PL, SI
 IL, BG, HU, PL
-CZ, SK, IL, RO, BG, HU, PL
+CZ, SK, IL, RO, BG, HU, PL, MX
 TR
 IL
-IL49
-EE, LV, LT, RO, PL, SI
-TR, IL, (CZ, SK, EE, LV, LT, RO, BG, HU, PL,
 
-21
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
 
-Ordinamento tariffale AELS
-
 Aliquota preferenziale
-napplicanbile
+applicabile
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2870,7 +3037,24 @@ aliquota
 normale
 meno
 
-FO, SI, MA, XC)50
+39 10
+41 11
+
+25.—
+52.—
+
+IL52
+EE, LV, LT, RO, PL, SI
+
+1603. 00 00
+
+esente
+
+TR, IL, (CZ, SK, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)53
+MX
+
+esente
 1604. 11 00/
 1605.90 00
 
@@ -2879,23 +3063,40 @@ esente
 1701. 11 00
 12 00
 99 99
-1702. 50 00
+1702. 20 20
+50 00
 
+22.—
+22.—
+22.—
+esente
 esente
 
 90 29
 
 esente
 
-1704. 10 10/90 31
+1704. 10 10
 
-em
+bT
+
+10 20
+
+bT
+
+10 30
+
+bT
+
+9010/90 31
+
+bT
 
 90 32
 90 41/90 93
 
 esente
-em
+bT
 
 1801. 00 00
 1802. 00 90
@@ -2908,125 +3109,122 @@ esente
 esente
 esente
 esente
+esente
+bT
 
 20 91/90 29
 
-em
+bT
 
 1901. 10 11/10 22
 
-em
+bT
 
 20 81/20 82
 
-em
+bT
 
 20 83
 
-em
+bT
 
 20 91/20 92
 
-em
+bT
 
 20 93/20 99
 
-em
+bT
+
+41.—
+41.—
+41.—
+
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, IL, MX
+TR, IL
+(TR, IL, MX)54
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS, MX)55
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, RO, PL, MX
+TR, IL, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)56
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)56
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+
+23
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
 
 90 21/90 22
 
-em
+bT
 
 90 41/90 47
 
-em
+bT
 
 90 81/90 82
 
-em
+bT
 
 90 89
 
-em
+bT
 
 90 91/90 92
 
-em
+bT
 
 90 93/90 96
 
-em
+bT
 
 90 99
 
-22
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-22.—
-22.—
-22.—
-
-21.—
-em
-
 esente
-
-TR, IL
-TR, IL
-(TR, IL)51
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA)52
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, IL
-TR, IL
-TR, IL, RO, PL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA) 53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA) 53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA) 53
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
 
 1902. 11 00/40 90
 
-em
+bT
 
 1903. 00 00
 
@@ -3034,11 +3232,19 @@ em
 
 1904. 10 10
 
-em
+bT
+
+10 90
+
+18.—
 
 20 00
 
-em
+bT
+
+9020
+
+esente
 
 90 91
 
@@ -3046,25 +3252,27 @@ em
 
 90 99
 
-em
+bT
 
 1905. 10 10/40 29
 
-em
+bT
 
 90 25/90 39
 
-em
+bT
 
-90 92/90 95
+90 40
+90 91/90 95
 
-em
+esente
+bT
 
 2001. 90 11
 90 20
 
 esente
-em
+bT
 
 90 90
 
@@ -3076,9 +3284,9 @@ esente
 90 21
 90 29
 2003. 10 00
-2004. 90 11
-90 12
-90 13
+20 00
+
+24
 
 25.—
 6.50
@@ -3087,33 +3295,6 @@ esente
 esente
 11.50
 esente
-8.40
-esente
-em
-10.—
-10.—
-
-90 41
-
-6.—
-4.—
-
-90 49
-90 69
-2005. 20 11/20 12
-40 90
-51 90
-60 90
-70 10/70 90
-
-esente
-em
-14.—
-14.—
-em
-14.—
-14.—
-6.—
 esente
 
 Paesi beneficianti (Codice ISO 2)
@@ -3122,76 +3303,98 @@ aliquota
 normale
 meno
 
-90 18
-90 39
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)56
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)56
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)57
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, IL, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, MA)58, (IL, PS)21, (EE, LV, LT, PL)26
+TR25 + 26, (MA, MX)25, (IL, PS)59
+TR, IL, BG, MA
+TR, IL, BG, MA
+TR, IL, RO, BG, HU, PL, MA
+TR, IL, BG, MA, MX
+TR, IL, RO, BG, HU, PL, MA, MX
+EE, LV, LT, PL, MA, MX
+MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+2004. 90 11
+90 12
+90 13
 
 90 42
 90 43
-
-632.319
-
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA, XC)54
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, MA)55, (IL, XC) 19, (EE, LV, LT, PL) 24
-TR23 + 24, MA23, (IL, XC)56
-TR, IL, BG, MA
-TR, IL, BG, MA
-TR, IL, RO, BG, HU, PL, MA
-TR, IL, BG, MA
-TR, IL, RO, BG, HU, PL, MA
-EE, LV, LT, PL, MA
-PL, HU, MA
-TR, IL, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(PL, MA)57
-(PL, MA) 57
-TR, IL, MA
-HU, PL
-TR, IL, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(PL, MA) 57
-(PL, MA) 57
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL, MA
-PL, MA
-TR, IL, MA
-TR, IL, MA, XC
-
-23
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-napplicanbile
-
+90 49
+90 69
+2005. 20 11/20 12
+40 90
+51 90
+60 90
+70 10/70 90
 80 00
+
+8.40
+
+10.—
+10.—
+6.—
+4.—
+esente
+bT
+14.—
+14.—
+bT
+14.—
+14.—
+6.—
+esente
+bT
+esente
+
 90 11
 90 39
 90 40
@@ -3199,7 +3402,6 @@ napplicanbile
 2006. 00 10
 00 90
 
-em
 25.—
 25.—
 35.—
@@ -3215,6 +3417,15 @@ esente
 99 21
 99 29
 2008. 11 10
+
+esente
+esente
+esente
+esente
+9.—
+bT
+44.—
+
 11 90
 19 10
 19 90
@@ -3222,13 +3433,118 @@ esente
 30 10
 80 00
 91 00
+
+esente
+esente
+7.50
+10.—
+12.50
+6.—
+esente
+
 92 11
 92 99
 99 11
 99 19
+
+esente
+
 99 96
+
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+bT
+
+90 18
+90 39
+90 41
+
+632.319
+
+esente
+20.—
+5.—
+6.—
+
+PL, HU, MA, MX
+TR, IL, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(PL, MA)60
+(PL, MA)60
+TR, IL, MA, MX
+HU, PL
+TR, IL, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(PL, MA)60
+(PL, MA)60
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+PL, MA
+PL, MA, MX
+TR, IL, MA, MX
+TR, IL, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+(TR, IL, PS)61, MA62, MX25
+(TR, IL)61, MA62
+(TR, IL, PS)61, MA62, MX25
+(TR, IL)61, MA62, MX25
+TR, IL, MA, MX
+(TR, IL)63
+IL37, PL64, MA65
+(TR, IL)63
+(TR, IL)39
+TR, IL
+TR66
+TR, IL
+(TR, IL)63
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, IL, MA, MX
+TR, IL, MA, MX
+(TR, IL, MA)67 , MX
+TR, IL, MA, MX
+IL, MA, MX
+PL, MA, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+TR, IL, MA68, MX
+TR, IL, MA68
+TR, IL, MA, MX
+PL, MA
+(TR, IL)69
+TR, IL, MA, MX
+
+25
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 99 97
+
+6.—
+
 99 98
+
+bT
+
 2009. 11 10
 11 20
 19 10
@@ -3238,162 +3554,84 @@ esente
 30 11
 30 19
 40 10
-40 20
-50 00
-60 31
-80 10
-80 81
 
 esente
-esente
-esente
-esente
-9.—
-em
-esente
-esente
-7.50
-10.—
-12.50
-6.—
-esente
-esente
-20.—
-esente
-5.—
-6.—
-esente
-6.—
-em
 14.—
-14.—
-14.—
+esente
 14.—
 esente
 14.—
 esente
 14.—
 11.—
-28.—
-10.—
-50.—
-4.—
 esente
-5.60
+
+40 20
+
+28.—
+esente
+
+50 00
+
+10.—
+esente
+50.—
+
+60 31
+80 10
+80 81
+
+esente
 
 80 89
 
 esente
 
 80 98
+80 99
 
 esente
+esente
 
+4.—
 5.60
-
-24
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, IL, XC)58, MA59
-(TR, IL) 58, MA59
-(TR, IL, XC) 58, MA59
-(TR, IL) 58 MA59
-TR, IL, MA
-(TR, IL)60
-IL34, PL61, MA62
-(TR, IL) 60
-(TR, IL) 36
-TR, IL
-TR63
-TR, IL
-(TR, IL) 60
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL, MA
-TR, IL, MA
-(TR, IL, MA)64
-TR, IL, MA
-IL, MA
-PL, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL, MA65
-TR, IL, MA65
-TR, IL, MA
-PL, MA
-(TR, IL)66
-TR, IL, MA
-PL, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-(TR, IL, MA, XC)67
-(IL, MA, XC) 67
-(TR, IL, MA, XC) 67
-(IL, MA, XC) 67
-TR, IL, MA
-(IL, MA) 67
-(TR, IL) 67, MA
-(TR, IL, MA) 67
-TR, IL, MA
-TR, IL, MA
-IL, BG, MA
-TR, IL, BG, HU, MA, XC
-EE, LV, LT, HU, PL, MA
-TR, IL, MA
-HU
-(TR, IL, MA)68
-EE, LV, LT, HU, PL
-TR, IL, HU, MA
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
-80 99
-90 11
-90 29
-90 61
-
+5.60
 14.—
 4.—
 4.—
+
+90 11
+90 29
+90 61
+90 69
+
 esente
-11.—
-5.60
+esente
 
 90 98
 90 99
 
+esente
 esente
 
 2101. 11 00/12 10
 12 90
 
 150.—
-em
+bT
 
 20 10
 20 90
 
 esente
-em
+bT
 
 30 00
 
 esente
 1.60
 
-28.—
+5.60
 14.—
 
 29.—
@@ -3407,6 +3645,81 @@ esente
 
 4.—
 
+30 00
+
+esente
+
+26
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+10.—
+6.—
+
+PL, MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+(TR, IL, MA, PS)70 , MX
+(IL, MA, PS)70, MX
+(TR, IL, MA, PS)70, MX
+(IL, MA, PS)70, MX
+TR, IL, MA, MX
+(IL, MA)70, MX
+(TR, IL)70, MA, MX
+(TR, IL, MA)70, MX
+TR, IL, MA
+MX
+TR, IL, MA
+MX
+IL, BG, MA
+MX
+TR, IL, BG, HU, MA, PS
+EE, LV, LT, HU, PL, MA, MX
+TR, IL, MA, MX
+HU
+(TR, IL, MA)71
+EE, LV, LT, HU, PL, MX
+TR, IL, HU, MA, MX
+(TR, IL, MA)71
+EE, LV, LT, HU, PL, MX
+PL, MA
+PL, MA, MX
+TR, IL, MX
+(TR, IL)72 , MX
+PL73, SI
+TR, IL, MX
+(TR, IL)72, MX
+PL73, SI
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, IL, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA,PS
+PL74
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)75
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)76
+TR, IL
+TR, IL, MX
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI)77
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)77
+MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 2103. 10 00/20 00
 
 esente
@@ -3417,14 +3730,6 @@ esente
 
 esente
 esente
-
-10.—
-6.—
-
-5.—
-
-2104. 10 00
-
 esente
 
 20 00
@@ -3435,7 +3740,7 @@ esente
 
 2106. 10 11
 
-em
+bT
 
 10 19
 
@@ -3443,7 +3748,7 @@ esente
 
 90 21/90 23
 
-em
+bT
 
 90 24
 
@@ -3455,7 +3760,52 @@ esente
 
 90 40
 
-em
+bT
+
+90 81/90 96
+
+esente
+bT
+
+90 99
+
+esente
+
+2201. 10 00
+90 00
+2202. 10 00
+
+esente
+esente
+2.—
+
+90 90
+
+esente
+2.—
+
+2203. 00 10
+
+6.—
+
+00 20
+
+esente
+3.50
+
+00 31
+
+esente
+6.—
+
+00 39
+
+esente
+8.—
+esente
+
+2204. 10 00
+21 50
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -3463,63 +3813,66 @@ aliquota
 normale
 meno
 
-esente
+5.—
 
-90 69
+2104. 10 00
 
 632.319
 
-(TR, IL, MA) 68
-EE, LV, LT, HU, PL
-PL, MA
-PL, MA
-TR, IL
-(TR, IL)69
-PL70, SI
-TR, IL
-(TR, IL) 69
-PL70, SI
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL71
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)72
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)73
-TR, IL
-TR, IL
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI)74
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA) 74
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-PL75
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)76
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+26.—
+17.50
 
-25
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+PL78, MX
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)79
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+TR, IL, EE, LV, LT, HU, FO, MA, MX
+TR, IL, FO, MA, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS
+MX
+TR, CZ, SK, IL, BG, HU, SI, MA
+IL, RO, BG, HU, MA
+
+27
 
 632.319
 
@@ -3528,42 +3881,10 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
-90 81/90 96
-
-em
-
-90 99
-
-esente
-
-2201. 10 00
-90 00
-2203. 00 10
-
-esente
-esente
-6.—
-
-00 20
-
-3.50
-
-00 31
-
-6.—
-
-00 39
-
-8.—
-
-2204. 10 00
-21 50
 29 50
 
-26.—
-17.50
 15.00
 17.50
 
@@ -3573,9 +3894,11 @@ esente
 
 2207. 10 00
 20 00
-2208. 60 10/60 20
+2208. 40 10/40 20
+60 10/60 20
 70 00
 
+esente
 esente
 esente
 esente
@@ -3583,12 +3906,19 @@ esente
 
 90 10
 90 21
-90 22
-90 99
 
 esente
+esente
 29.—
+esente
+
+90 22
+
 40.—
+esente
+
+90 99
+
 37.50
 45.—
 
@@ -3604,6 +3934,7 @@ esente
 50 90
 2303. 10 90
 20 90
+30 90
 2304. 00 90
 2305. 00 90
 2306. 10 90
@@ -3611,351 +3942,142 @@ esente
 30 90
 40 90
 50 90
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-26
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, IL, EE, LV, LT, HU, FO, MA
-TR, IL, FO, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-TR, CZ, SK, IL, BG, HU, SI, MA
-IL, RO, BG, HU, MA
-TR, IL, RO, BG, HU
-MA
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA
-IL, EE, LV, LT, HU, PL, MA
-IL, HU, PL, MA
-EE, LV, LT, PL
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)77
-PL
-PL
-PL
-TR78
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-SI, MA)79
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)6
-RO, BG, HU, PL, FO, MA, XC
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL
-PL
-TR, IL, PL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, PL
-TR, IL
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
 60 90
 70 90
+90 90
+2307. 00 00
+2308. 10 90
+90 19
 90 90
 2309. 10 21
 10 29
 90 11
 90 19
 90 20
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+28
+
+7.50
+7.50
+1.40
+1.40
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+TR, IL, RO, BG, HU
+MA
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+SI, MA, PS, MX
+IL, EE, LV, LT, HU, PL, MA, MX
+IL, HU, PL, MA, MX
+MX
+EE, LV, LT, PL
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)80
+MX
+PL, MX
+PL
+MX
+PL
+MX
+TR81
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, SI, MA, PS)82
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)6, MX
+RO, BG, HU, PL, FO, MA, PS
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+PL, MX
+PL, MX
+MX
+TR, IL, PL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, PL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+TR, IL, MX
+MX
+MX
+MX
+MX
+TR, IL
+TR, IL
+PL
+PL
+CZ, SK, IL, RO, BG, HU, PL, FO, MX
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 90 30
 90 49
+90 90
 2401. 10 10
 10 90
 20 10
 20 90
 30 10
 30 90
-2402. 20 10/90 00
+2402. 10 00
+20 10/90 00
 2501. 00 10/
-2621. 00 00
-
-esente
-esente
-esente
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-2701. 11 00/
-2706. 00 00
-
-esente
-
-2708. 10 00/20 00
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-2712. 10 00/
-2716. 00 00
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-2801. 10 00/
-2851. 00 00
-
-esente
-
-2901. 10 19
-
-esente
-
-10 99
-
-esente
-
-21 90
-
-esente
-
-22 90
-
-esente
-
-23 90
-
-esente
-
-24 19
-
-esente
-
-24 29
-
-esente
-
-29 12
-
-esente
-
-29 19
-
-esente
-
-29 99
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-
-7.50
-7.50
-1.40
-1.40
-esente
-2.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-PL
-PL
-CZ, SK, IL, RO, BG, HU, PL, FO
-PL
-PL, MA, XC
-TR, IL, BG, HU
-PL
-TR, IL, BG, HU
-PL
-TR, IL, BG, HU
-PL
-PL
-
-27
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-napplicanbile
-
-2902. 11 90
-
-esente
-
-19 91/19 99
-
-esente
-
-20 90
-
-esente
-
-30 90
-
-esente
-
-41 90
-
-esente
-
-42 90
-
-esente
-
-43 90
-
-esente
-
-44 90/50 00
-
-esente
-
-60 90
-
-esente
-
-70 90
-
-esente
-
-90 91/90 99
-
-esente
-
-2903. 11 00/
 2904. 90 90
 
 esente
 
-2905. 11 90
+2905. 11 10/42 00
 
 esente
 
-12 90
-
+290.—
 esente
 
-13 00
-
-esente
-
-14 90
-
-esente
-
-15 90
-
-esente
-
-16 90/17 00
-
-esente
-
-19 90
-
-esente
-
-22 91/22 99
-
-esente
-
-29 91/42 00
-
-esente
-
-28
-
-43 00
-
-em
+bT
 
 44 00
 
+esente
 esente
 
 45 00
@@ -3964,192 +4086,24 @@ esente
 esente
 esente
 
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
 2906. 11 10/
-2908. 90 99
-
-esente
-
-2909. 11 00
-
-esente
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-19 91/19 99
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-20 91/20 99
-
-esente
-
-30 91/30 99
-
-esente
-
-41 00
-
-esente
-
-42 90
-
-esente
-
-43 90
-
-esente
-
-44 90
-
-esente
-
-49 91/49 99
-
-esente
-
-50 91/50 99
-
-esente
-
-60 90
-
-esente
-
-2910. 10 00/
-2942. 00 90
-
-esente
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-3001. 10 00/
 3407. 00 00
 
 esente
 
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)80
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 80
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 80
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 80
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 80
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
+3501. 90 10
 
-3502. 11 10
+4.—
 
+90 90
+
+15.—
 80.—
 
 11 90
 
 80.—
-
-19 10
-
-80.—
+esente
 
 19 90
 
@@ -4170,15 +4124,81 @@ esente
 
 3505. 10 10
 
+PL, MX
+PL, MA, PS, MX
+MX
+TR, IL, BG, HU, MX
+PL
+TR, IL, BG, HU, MX
+PL
+TR, IL, BG, HU, MX
+PL
+MX
+PL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+
+3502. 11 10
+
+19 10
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+43 00
+
+632.319
+
 6.—
 1.20
 
 TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)81
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC)82
+FO, SI, MA, PS, MX
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)83
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)83
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)84
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)84
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)84
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)84
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)84
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)85
+(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU,
+PL, FO, SI, MA, PS)86
 
 29
 
@@ -4189,19 +4209,19 @@ Voce di tariffa
 Ordinamento tariffale AELS
 
 Aliquota preferenziale
-napplicanbile
+applicabile
 
 10 90
 
 esente
-1.20
 
 20 10
-20 90
 
 1.20
+
+20 90
+
 esente
-1.20
 
 3506. 10 00/91 90
 
@@ -4216,7 +4236,7 @@ esente
 esente
 
 3507. 10 10/
-3808.90 00
+3808. 90 00
 
 esente
 
@@ -4228,42 +4248,8 @@ esente
 
 esente
 
-3810. 10 00/90 00
-
-esente
-
-3811. 11 00/29 00
-
-esente
-
-90 90
-
-esente
-
-3812. 10 00/
-3813.00 00
-
-esente
-
-3814. 00 90
-
-esente
-
-3815. 11 00/
-3816.00 00
-
-esente
-
-3817. 10 90
-
-esente
-
-20 90
-
-esente
-
-3818. 00 00/
-3822.00 00
+3810. 10 00/
+3822. 00 00
 
 esente
 
@@ -4273,85 +4259,25 @@ esente
 12 90
 13 00
 19 10
-
-30
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 81
-(TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC) 82
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-
-1.—
-1.—
-–.50
-esente
-esente
-–.50
-
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, IL
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-napplicanbile
-
 19 90
 70 00
 3824. 10 10
 
+1.—
+1.—
+–.50
+esente
+esente
+–.50
+esente
+esente
 1.50
+
+10 90/90 19
+
 esente
 
-90 29
+90 29/90 30
 
 esente
 
@@ -4364,39 +4290,11 @@ esente
 esente
 
 3901. 10 00/
-9706.00 00
+9706. 00 00
 
 esente
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-21
-22
-23
-24
-25
-26
-27
-28
+30
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -4404,100 +4302,171 @@ aliquota
 normale
 meno
 
-esente
-esente
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, IL
+TR, IL
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, IL
+TR, IL
+TR, IL
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
+TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
+FO, SI, MA, PS, MX
 
-10 90/90 19
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 
 632.319
 
-TR, IL
-TR, IL
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
-TR, CZ, SK, IL, EE, LV, LT, RO, BG, HU, PL,
-FO, SI, MA, XC
+1
 
 animali di questa voce, esclusi i conigli
 fegati
+3
 di cervo
+4
 di capriolo
+5
 di cervo o di capriolo
+6
 di balena
+7
+uova, esenti da agenti patogeni specifici, per la fabbricazione di prodotti farmaceutici
+oppure per laboratori o per la ricerca
+8
 senza aggiunta di zucchero o di altri dolcificanti
+9
 miele d’acacia
-in recipienti di ceramica non eccedenti 1 kg: aliquota applicabile Fr. 19.–
+10
+in recipienti di ceramica non eccedenti 1 kg: aliquota applicabile Fr. 19.-11
+per la trasformazione industriale
+12
 piante da ornamento
-importati dal: 1. 11. - 31. 3
-importati dal: 1. 11. - 30. 11
-importati dal: 1.1. - 1.3. / 10.4. - 31.5
-importati dal 1.3. - 31.3. / 1.11 - 31.12
-importati dal 16.11. - 31.3
-importati dal 1.11. - 15.11
-importati dal 16.10 - 31.10. / 1.4. - 31.5
+13
+importati dall’1.11 - 31.3
+14
+importati dall’1.11 - 30.11
+15
+importati dall’1.1 - 1.3 / 10.4 – 31.5
+16
+importati dall’1.3 - 31.3 / 1.11 - 31.12
+17
+importati dal 16.11 - 31.3
+18
+importati dall’1.11 - 15.11
+19
+importati dal 16.10 - 31.10 / 1.4 - 31.5
+20
 crescione di fontana
+21
 olive
+22
 olive, aneto, maggiorana coltivata, acetosa, cerfoglio, coriandolo, satureia, levistico,
 rucola, dragoncello
+23
 fagioli-asparago, piselli; miscele di ortaggi o legumi non contenenti patate
+24
 funghi, pimenti del genere «Capsicum» o del genere «Pimenta»
-pimenti del genere «Capsicum» o del genere «Pimenta».
+25
+pimenti del genere «Capsicum» o del genere «Pimenta»
+26
 funghi
+27
 aglio e pomodori, non mescolati
+28
 cerfoglio, rucola, dragoncello, prezzemolo
+29
 carote, porri, prezzemolo; miscele di ortaggi e legumi non contenenti patate
+30
 miscele di ortaggi o legumi non contenenti patate
+31
+granoturco dolce
+32
+per l’alimentazione umana
+33
+importati dall’1.5 - 14.7
+34
+cachi, melagrane
+35
+senza aggiunta di zucchero o altri dolcificanti, non condizionati per la vendita al minuto,
+per la trasformazione industriale
+36
+diversi da quelli giusta la nota 35
+37
+agrumi
+38
+lamponi, ribes
+39
+frutta tropicali
+40
+prodotti non denaturati
+41
+farina di banane; di nocciole
+42
+farina di banane
+43
+per la preparazione di bevande
+44
+modificati chimicamente
+45
+per usi tecnici
+2
 
 31
 
 632.319
 
-29
-30
-31
-32
-
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
 46
 47
 48
 49
 50
-
 51
 52
 53
-54
 
+54
 55
 56
 57
+
 58
 59
-
 60
 61
 62
+
 63
 64
 65
@@ -4508,44 +4477,44 @@ miscele di ortaggi o legumi non contenenti patate
 70
 71
 72
+73
+74
+75
+76
+
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
 
 32
 
 Ordinamento tariffale AELS
 
-granoturco dolce
-per l’alimentazione umana
-cachi, melagrane
-senza aggiunta di zucchero o altri dolcificanti, non condizionati per la vendita al minuto,
-per la trasformazione a scopi industriali
-diversi da quelli giusta la nota 32
-agrumi
-lamponi, ribes
-frutta tropicali
-prodotti non denaturati
-farina di banane; di nocciole
-farina di banane
-per la preparazione di bevande
-modificati chimicamente
-per usi tecnici
 olio di piede di bue, grassi e oli di ossa, per usi tecnici
 non per usi tecnici
 per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
 olio di ricino idrogenato («opal-wax»)
 linossina
 olio dei conciatori (degras)
-petti d'oca affumicati
+petti d’oca affumicati
 estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati
 acquatici
 zucchero cristallizzato, non lavorato
 maltosio, chimicamente puro
 in recipienti non eccedenti 2 kg
-grani di cereali, frantumati e preparati per la fabbricazione di corn flakes e prodotti simili:
-aliquota applicabile Fr. 4.80
+grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti
+simili: aliquota applicabile fr. 4.80
 olive e capperi
 pimenti del genere «Capsicum»
 piselli, fagioli e cipolle
-pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi
+pimenti del genere «Capsicum», capperi e carciofi
 pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri
 ortaggi o legumi)
 ananassi
@@ -4561,24 +4530,6 @@ a base di ananassi
 non concentrati, non a base di uve
 cicoria torrefatta, suoi estratti, essenze e concentrati
 altri succedanei del caffé e loro estratti, essenze o concentrati, interi o spezzettati
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-
-73
-
-74
-75
-76
-77
-78
-79
-80
-81
-82
-
-632.319
-
 altri succedanei del caffé e loro estratti, essenze o concentrati, diversi da quelli interi o
 spezzettati
 lieviti naturali, morti
@@ -4587,24 +4538,71 @@ contenenti cacao
 zuccherati o contenenti uova
 raki
 bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
-non atte o rese inadatte all'alimentazione umana
+colle di caseina
+non atte o rese inadatte all’alimentazione umana
 amidi esterificati o eterificati
-diversi da quelli giusta la nota 81
+diversi da quelli giusta la nota 85
 
-33
+632.319
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 
+Allegato 3
+(art. 2)
+Voce della tariffa
+d’esportazione*
+
+Aliquota di dazio
+
+Voce della tariffa
+d’esportazione
+
+Fr. per
+100 kg lordi
+
+5
+6
+7
+8
+35
+36
+37
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Aliquota di dazio
+Fr. per
+100 kg lordi
+
+38
+41
+42
+43
+44
+45
+46
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+* RS 632.10 allegato 1
+
+33
+
 632.319
 
-Allegato 344
-(art. 2)
-
-44
-
-Il presente allegato non è pubblicato nella RS. Per il suo testo vedi RU 1995 2729. Le
-aliquote che vi sono menzionate figurano ugualmente nella Tariffa delle dogane svizzera,
-la quale può essere ottenuta presso la Direzione generale delle dogane, 3003 Berna.
-
 34
+
+Ordinamento tariffale AELS
