@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20020401-it-pdf-a.pdf"
+version: "2004-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20040213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20040213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 29 marzo 2005)
+(Stato 25 maggio 2004)
 
 Gli Stati contraenti,
 Desiderosi di contribuire allo sviluppo della scienza e della tecnica,
@@ -714,16 +714,15 @@ Copie, traduzioni e tasse per gli uffici designati
 1) Il depositante consegna a ciascun ufficio designato una copia della domanda
 internazionale (salvo che la comunicazione di cui all’articolo 20 sia già avvenuta) e
 una traduzione (come prescritta) di tale domanda e gli versa (ove sia il caso) la tassa
-nazionale al più tardi alla scadenza di un termine di trenta mesi a decorrere dalla
-data di priorità. Nel caso in cui il nome dell’inventore e le altre indicazioni ad esso
-relative, prescritte dalla legislazione dello Stato designato, non sono richieste all’atto
-del deposito di una domanda nazionale, il depositante deve, se esse non figurano già
+nazionale al più tardi alla scadenza di un termine di venti mesi a decorrere dalla data
+di priorità. Nel caso in cui il nome dell’inventore e le altre indicazioni ad esso relative, prescritte dalla legislazione dello Stato designato, non sono richieste all’atto del
+deposito di una domanda nazionale, il depositante deve, se esse non figurano già
 nella richiesta, comunicarle all’Ufficio nazionale di detto Stato o all’ufficio che
-agisce per esso al più tardi alla scadenza di un termine di trenta mesi a decorrere
-dalla data di priorità.22
+agisce per esso al più tardi alla scadenza di un termine di venti mesi a decorrere dalla
+data di priorità.
 2) Quando l’amministrazione incaricata della ricerca internazionale dichiari, conformemente all’articolo 17.2) a), che non verrà redatto alcun rapporto di ricerca
 internazionale, il termine per l’adempimento degli atti menzionati nel paragrafo 1)
-del presente articolo è il medesimo di quello previsto dal paragrafo 1).23
+del presente articolo è il medesimo di quello previsto dal paragrafo 1).22
 3) La legislazione di ogni Stato contraente può stabilire, per l’adempimento degli
 atti menzionati nei paragrafi 1) e 2), termini che scadono dopo quelli indicati in detti
 paragrafi.
@@ -736,10 +735,7 @@ scadenza del termine applicabile secondo l’articolo 22.
 2) Nonostante le disposizioni del paragrafo 1), ogni ufficio designato può, a richiesta esplicita del depositante, trattare o esaminare la domanda internazionale in qualsiasi momento.
 
 22
-23
 
-Nuovo testo giusta il n. I della mod. del 3 ott. 2001, in vigore dal 1° apr. 2002
-(RU 2005 1507).
 Modificato il 1° gen. 1985 (RU 1984 1538).
 
 13
@@ -797,7 +793,7 @@ Le richieste fatte in base ai commi a) o b) devono essere presentate nel termine
 Fatte salve le disposizioni del comma b), ogni ufficio designato, qualora la
 tassa nazionale (ove sia il caso) sia stata versata e la traduzione appropriata
 (come prescritta) sia stata consegnata nel termine prescritto, decide se il rifiuto, la dichiarazione o la costatazione menzionati nel paragrafo 1) erano
-giustificati ai sensi del presente trattato e dei regolamento d’esecuzione24; se
+giustificati ai sensi del presente trattato e dei regolamento d’esecuzione23; se
 l’ufficio designato costata che il rifiuto o la dichiarazione risultano da un errore o da una omissione dell’ufficio ricevente, o che la costatazione risulta
 da un errore o da una omissione dell’Ufficio internazionale, esso tratta la
 domanda internazionale, per quanto concerne i suoi effetti nello Stato
@@ -808,7 +804,7 @@ b)
 Se l’esemplare originale perviene all’Ufficio internazionale dopo la scadenza
 del termine prescritto dall’articolo 12.3) a causa di un errore o di una omis-
 
-24
+23
 
 14
 
@@ -825,14 +821,14 @@ Possibilità di correzione presso gli uffici designati
 
 Nessun ufficio designato può respingere una domanda internazionale per il motivo
 che essa non risponde alle condizioni del presente trattato e del regolamento
-d’esecuzione25 senza dare dapprima al depositante l’occasione di correggere detta
+d’esecuzione24 senza dare dapprima al depositante l’occasione di correggere detta
 domanda nella misura e secondo la procedura prevista dalla legislazione nazionale
 per situazioni identiche o comparabili relative a domande nazionali.
 Art. 27
 
 Esigenze nazionali
 
-1) Nessuna legislazione nazionale può esigere che la domanda internazionale soddisfi, nella forma e nel contenuto, requisiti diversi da quelli previsti dal presente trattato e dal regolamento d’esecuzione26 o a requisiti supplementari.
+1) Nessuna legislazione nazionale può esigere che la domanda internazionale soddisfi, nella forma e nel contenuto, requisiti diversi da quelli previsti dal presente trattato e dal regolamento d’esecuzione25 o a requisiti supplementari.
 2) Le disposizioni del paragrafo 1) non potranno ostacolare l’applicazione
 dell’articolo 7.2) né impedire ad alcuna legislazione nazionale, dopo che sia avviato
 presso l’ufficio designato il trattamento della domanda internazionale, di esigere:
@@ -861,8 +857,8 @@ d’esecuzione siano applicate alla sua domanda internazionale.
 5) Nulla nel presente trattato e nel regolamento d’esecuzione può essere inteso nel
 senso di una limitazione alla libertà di uno Stato contraente di prescrivere ogni
 condizione materiale di brevettabilità che esso desideri. In particolare, ogni disposizione del presente trattato e del regolamento d’esecuzione concernente la definizione
-dello stato della tecnica deve intendersi esclusivamente ai fini della procedura inter25
-26
+dello stato della tecnica deve intendersi esclusivamente ai fini della procedura inter24
+25
 
 RS 0.232.141.11
 RS 0.232.141.11
@@ -874,9 +870,10 @@ RS 0.232.141.11
 Proprietà industriale
 
 nazionale; pertanto, ogni Stato contraente è libero di applicare, per la determinazione
-della brevettabilità di un’invenzione che forma l’oggetto di una domanda internazionale, i criteri della sua legislazione nazionale relativi allo stato della tecnica e ad
-altre condizioni di brevettabilità che non costituiscono esigenze relative alla forma e
-al contenuto delle domande.
+della brevettabilità di un’invenzione che forma l’oggetto di una domanda
+internazionale, i criteri della sua legislazione nazionale relativi allo stato della
+tecnica e ad altre condizioni di brevettabilità che non costituiscono esigenze relative
+alla forma e al contenuto delle domande.
 6) La legislazione nazionale può esigere che il depositante fornisca prove in merito
 a ogni condizione materiale di brevettabilità che essa prescrive.
 7) Ogni ufficio ricevente, nonché ogni ufficio designato che abbia avviato il trattamento della domanda internazionale, può applicare le disposizioni della sua legislazione nazionale relative all’obbligo, per il depositante, di farsi rappresentare da un
@@ -895,7 +892,7 @@ di questo termine, salvo accordo esplicito del depositante.
 contenuta nella domanda internazionale così come depositata, a meno che la legislazione nazionale dello Stato designato non lo consenta esplicitamente.
 3) Le modificazioni devono essere conformi alla legislazione nazionale dello Stato
 designato per tutto ciò che non è stabilito dal presente trattato o dal regolamento
-d’esecuzione27.
+d’esecuzione26.
 4) Se l’ufficio designato esige una traduzione della domanda internazionale, le
 modificazioni devono essere fatte nella lingua della traduzione.
 Art. 29
@@ -906,7 +903,7 @@ Effetti della pubblicazione internazionale
 questo Stato, fatte salve le disposizioni dei paragrafi 2) a 4), sono identici a quelli
 che la legislazione nazionale di questo Stato attribuisce alla pubblicazione nazionale
 obbligatoria di domande nazionali non esaminate come tali.
-2) Se la lingua della pubblicazione internazionale è diversa da quella delle pubblicazioni richieste dalla legislazione nazionale dello Stato designato, questa legisla27
+2) Se la lingua della pubblicazione internazionale è diversa da quella delle pubblicazioni richieste dalla legislazione nazionale dello Stato designato, questa legisla26
 
 16
 
@@ -992,7 +989,7 @@ personali e la pubblicazione generale; tuttavia, nessun ufficio nazionale può p
 pubblicazione internazionale o prima della scadenza di un termine di venti mesi a
 decorrere dalla data di priorità qualora la pubblicazione internazionale non sia avvenuta alla scadenza di questo termine.
 
-Capitolo II28
+Capitolo II27
 Esame preliminare internazionale
 Art. 31
 
@@ -1000,7 +997,7 @@ Richiesta di esame preliminare internazionale
 
 1) A richiesta del depositante, la domanda internazionale viene sottoposta ad un
 esame preliminare internazionale in conformità alle disposizioni che seguono e al
-regolamento d’esecuzione29.
+regolamento d’esecuzione28.
 2) a)
 
 Ogni depositante che, ai sensi del regolamento d’esecuzione, è domiciliato in
@@ -1017,8 +1014,8 @@ dalla domanda internazionale. Essa deve contenere indicazioni prescritte ed esse
 redatta nella lingua e nella forma prescritte.
 4) a)
 
+27
 28
-29
 
 18
 
@@ -1074,13 +1071,13 @@ preliminare e non impegnativo circa le questioni se l’invenzione per la quale 
 protezione è richiesta sembra essere nuova, implicare un’attività inventiva (non
 essere evidente) ed essere atta ad avere applicazione industriale.
 2) Ai fini dell’esame preliminare internazionale, l’invenzione per la quale è richiesta la protezione è considerata come nuova se non si trovano anteriorità nello stato
-della tecnica, come definito nel regolamento d’esecuzione30.
+della tecnica, come definito nel regolamento d’esecuzione29.
 3) Ai fini dell’esame preliminare internazionale, si deve considerare che
 l’invenzione per la quale è richiesta la protezione implica un’attività inventiva se,
 considerato lo stato della tecnica come definito nel regolamento d’esecuzione, essa
 non è, alla data pertinente prescritta, evidente per una persona esperta della materia.
 4) Ai fini dell’esame preliminare internazionale, l’invenzione per la quale è richiesta la protezione è considerata come atta ad avere applicazione industriale se, conformemente alla sua natura, essa può essere prodotta o utilizzata (nel senso tecnologico) in un qualsiasi genere di industria. Il termine «industria» deve essere inteso nel
-30
+29
 
 RS 0.232.141.11
 
@@ -1091,7 +1088,7 @@ RS 0.232.141.11
 Proprietà industriale
 
 senso più largo, come nella Convenzione di Parigi per la protezione della proprietà
-industriale31.
+industriale30.
 5) I criteri sovraesposti servono solo ai fini dell’esame preliminare internazionale.
 Ogni Stato contraente può applicare criteri supplementari o differenti per decidere
 se, in questo Stato, l’invenzione è brevettabile o no.
@@ -1104,7 +1101,7 @@ Procedura in seno l’amministrazione incaricata
 dell’esame preliminare internazionale
 
 1) La procedura in seno all’amministrazione incaricata dell’esame preliminare
-internazionale è stabilita dal presente trattato, dal regolamento d’esecuzione32 e
+internazionale è stabilita dal presente trattato, dal regolamento d’esecuzione31 e
 dall’accordo che l’Ufficio internazionale conclude, con detta amministrazione.
 2) a)
 
@@ -1144,8 +1141,8 @@ La legislazione nazionale di ogni Stato eletto può prevedere che, qualora il
 depositante decida di limitare le rivendicazioni ai sensi del comma a), le parti della domanda internazionale che, in conseguenza della limitazione, non
 formano oggetto di un esame preliminare internazionale sono considerate
 
+30
 31
-32
 
 20
 
@@ -1207,7 +1204,7 @@ da tutte le spiegazioni che possono imporsi nella fattispecie. In questa dichiar
 Proprietà industriale
 
 devono essere ugualmente annesse le altre osservazioni previste dal regolamento
-d’esecuzione33.
+d’esecuzione32.
 3) a)
 
 Se l’amministrazione incaricata dell’esame preliminare internazionale stima,
@@ -1262,7 +1259,7 @@ Ritiro della domanda di esame preliminare internazionale o di elezioni
 3) a)
 b)
 
-33
+32
 
 22
 
@@ -1306,7 +1303,7 @@ Art. 39
 
 Copie, traduzioni e tasse per gli uffici eletti
 
-1) a)34 Se l’elezione di uno Stato contraente è stata effettuata prima della scadenza
+1) a)33 Se l’elezione di uno Stato contraente è stata effettuata prima della scadenza
 del diciannovesimo mese a decorrere dalla data di priorità, l’articolo 22 non
 è applicabile a questo Stato; il depositante rimette ad ogni ufficio eletto una
 copia della domanda internazionale (salvo che la comunicazione di cui
@@ -1322,7 +1319,7 @@ identiche a quelle che derivano dal ritiro di una domanda nazionale in questo St
 qualora il depositante non compia gli atti menzionati nel paragrafo 1)a) entro il
 termine applicabile secondo il paragrafo l)a) o b).
 
-34
+33
 
 Modificata il 1° gen. 1985 (RU 1984 1538).
 
@@ -1356,7 +1353,7 @@ termine, salvo accordo esplicito del depositante.
 contenuta nella domanda internazionale così come depositata, a meno che la legislazione nazionale dello Stato non lo consenta esplicitamente.
 3) Le modificazioni devono essere conformi alla legislazione nazionale dello Stato
 eletto per tutto ciò che non è stabilito dal presente trattato o dal regolamento
-d’esecuzione35.
+d’esecuzione34.
 4) Se l’ufficio eletto esige una traduzione della domanda internazionale, le modificazioni devono essere fatte nella lingua della traduzione.
 Art. 42
 
@@ -1367,7 +1364,7 @@ possono esigere che il depositante consegni loro copie di documenti relativi
 all’esame della medesima domanda internazionale fatto presso un altro ufficio eletto
 o fornisca loro informazioni circa il contenuto di tali documenti.
 
-35
+34
 
 24
 
@@ -1383,7 +1380,7 @@ Art. 43
 
 Richiesta di taluni titoli di protezione
 
-Il depositante può indicare, conformemente al regolamento d’esecuzione36, che la
+Il depositante può indicare, conformemente al regolamento d’esecuzione35, che la
 sua domanda internazionale mira al rilascio di un certificato di autore d’invenzione,
 di un certificato di utilità o di un modello di utilità e non a quello di un brevetto,
 oppure al rilascio di un brevetto o certificato completivo, di un certificato di autore
@@ -1400,7 +1397,7 @@ Richiesta di due titoli di protezione
 
 Per ogni Stato designato o eletto la cui legislazione consente che una domanda
 tendente al rilascio di un brevetto o di uno degli altri titoli di protezione menzionati
-nell’articolo 43 possa anche mirare al rilascio di un altro di questi titoli di protezione, il depositante può indicare, conformemente al regolamento d’esecuzione37, i due
+nell’articolo 43 possa anche mirare al rilascio di un altro di questi titoli di protezione, il depositante può indicare, conformemente al regolamento d’esecuzione36, i due
 titoli di protezione di cui desidera il rilascio; gli effetti che ne derivano sono determinati dalle indicazioni del depositante. Ai fini del presente articolo, l’articolo 2.ii)
 non è applicabile.
 Art. 45
@@ -1421,8 +1418,8 @@ Traduzione scorretta della domanda internazionale
 
 Se, a causa di una traduzione scorretta della domanda internazionale, la portata di un
 brevetto rilasciato in base a questa domanda è maggiore di quella della domanda
-internazionale nella sua lingua d’origine, le autorità competenti dello Stato contraen36
-37
+internazionale nella sua lingua d’origine, le autorità competenti dello Stato contraen35
+36
 
 RS 0.232.141.11
 RS 0.232.141.11
@@ -1441,7 +1438,7 @@ Art. 47
 Termini
 
 1) Le norme per il computo dei termini previsti nel presente trattato sono fissate dal
-regolamento d’esecuzione38.
+regolamento d’esecuzione37.
 2) a)
 
 Tutti i termini stabiliti nei capitoli 1 e Il del presente trattato possono essere
@@ -1460,7 +1457,7 @@ Art. 48
 
 Inosservanza di taluni termini
 
-1) Se un termine stabilito nel presente trattato o nel regolamento d’esecuzione39 non
+1) Se un termine stabilito nel presente trattato o nel regolamento d’esecuzione38 non
 è osservato a causa di interruzione dei servizi postali, di smarrimento o di ritardo
 inevitabili del corriere postale, questo termine è considerato come osservato nei casi
 previsti nel regolamento d’esecuzione purché siano fornite le dovute prove e soddisfatte le altre condizioni prescritte in detto regolamento.
@@ -1483,8 +1480,8 @@ hanno il diritto di esercitare, per quanto concerne questa domanda, presso l’U
 internazionale, l’amministrazione competente incaricata della ricerca internazionale
 e l’amministrazione competente incaricata dell’esame preliminare internazionale.
 
+37
 38
-39
 
 26
 
@@ -1632,7 +1629,7 @@ La metà degli Stati contraenti costituisce il quorum.
 
 b) Ancorché il quorum non sia raggiunto, l’Assemblea può deliberare; tuttavia, le
 deliberazioni, eccettuate quelle concementi la procedura, divengono esecutive solo
-se il quorum e la maggioranza richiesti sono ottenuti mediante il voto per corrispondenza previsto dal regolamento d’esecuzione40.
+se il quorum e la maggioranza richiesti sono ottenuti mediante il voto per corrispondenza previsto dal regolamento d’esecuzione39.
 6) a)
 b)
 
@@ -1650,7 +1647,7 @@ Comitato esecutivo. Ogni riferimento al Comitato esecutivo fatto nel presente tr
 10) Fino alla istituzione del Comitato esecutivo, l’Assemblea si pronuncia, nei limiti
 del programma e del bilancio preventivo triennale, sui programmi e sui bilanci
 preventivi annuali preparati dal Direttore generale.
-40
+39
 
 RS 0.232.141.11
 
@@ -1660,9 +1657,9 @@ RS 0.232.141.11
 
 Proprietà industriale
 
-11) a)41 L’Assemblea si riunisce una volta ogni due anni in sessione ordinaria su
+11) a)40 L’Assemblea si riunisce una volta ogni due anni in sessione ordinaria su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il medesimo periodo e nel medesimo luogo in cui si riunisce l’Assemblea generale dell’Organizzazione.
-b)42 L’Assemblea si riunisce in sessione straordinaria su convocazione fatta dal
+b)41 L’Assemblea si riunisce in sessione straordinaria su convocazione fatta dal
 Direttore generale a domanda del Comitato esecutivo o a domanda di un
 quarto degli Stati contraenti.
 12) L’Assemblea adotta il suo regolamento interno.
@@ -1707,15 +1704,15 @@ dei membri del Comitato esecutivo.
 Il Comitato esecutivo:
 i) prepara il progetto d’ordine del giorno dell’Assemblea;
 ii) sottopone all’Assemblea le proposte relative ai progetti del programma
-e del bilancio preventivo biennale43 dell’Unione preparati dal Direttore
+e del bilancio preventivo biennale42 dell’Unione preparati dal Direttore
 generale;
-iii) ...44
+iii) ...43
 iv) sottopone all’Assemblea, con gli opportuni commenti, le relazioni periodiche del Direttore generale e i rapporti annuali di verifica dei conti;
 
+40
 41
 42
 43
-44
 
 30
 
@@ -1784,11 +1781,11 @@ Ufficio internazionale
 2) L’Ufficio internazionale funge da segreteria dei diversi organi dell’Unione.
 3) Il Direttore generale è il più alto funzionario dell’Unione e la rappresenta.
 4) L’Ufficio internazionale pubblica una gazzetta e le altre pubblicazioni indicate
-dal regolamento d’esecuzione45 o dall’Assemblea.
+dal regolamento d’esecuzione44 o dall’Assemblea.
 5) Il regolamento d’esecuzione precisa i servizi che gli uffici nazionali devono
 prestare per aiutare l’Ufficio internazionale, le amministrazioni incaricate della
 ricerca internazionale e le amministrazioni incaricate dell’esame preliminare internazionale a svolgere i compiti previsti dal presente trattato.
-45
+44
 
 RS 0.232.141.11
 
@@ -2001,7 +1998,7 @@ Art. 58
 
 Regolamento d’esecuzione
 
-1) Il regolamento d’esecuzione46 annesso al presente trattato contiene regole concernenti:
+1) Il regolamento d’esecuzione45 annesso al presente trattato contiene regole concernenti:
 i)
 
 le questioni in merito alle quali il presente trattato rinvia esplicitamente al
@@ -2038,15 +2035,14 @@ comma a)i) o a)ii).
 
 c)
 
-Per poter includere, in avvenire, una qualsiasi regola nell’una o nell’altra
-categoria menzionata nel comma a) occorre l’unanime consenso.
+Per poter includere, in avvenire, una qualsiasi regola nell’una o nell’altra categoria menzionata nel comma a) occorre l’unanime consenso.
 
 4) Il regolamento d’esecuzione prevede che il Direttore generale stabilisca direttive
 amministrative sotto il controllo dell’Assemblea.
 5) In caso di divergenza tra il testo del trattato e quello del regolamento
 d’esecuzione, fa fede il primo testo.
 
-46
+45
 
 RS 0.232.141.11
 
@@ -2063,9 +2059,9 @@ Art. 59
 Controversie
 
 Fatto salvo l’articolo 64.5), ogni controversia tra due o più Stati contraenti relativa
-all’interpretazione o all’applicazione del presente trattato e del regolamento d’esecuzione47, che non sarà composta mediante negoziati, potrà venir deferita, da uno
+all’interpretazione o all’applicazione del presente trattato e del regolamento d’esecuzione46, che non sarà composta mediante negoziati, potrà venir deferita, da uno
 qualunque degli Stati interessati, alla Corte internazionale di Giustizia mediante una
-richiesta conforme allo Statuto della Corte48, a meno che gli Stati interessati non
+richiesta conforme allo Statuto della Corte47, a meno che gli Stati interessati non
 concordino un altro modo per dirimerla.
 L’Ufficio internazionale sarà informato dallo Stato contraente attore del deferimento
 della controversia alla Corte e ne darà notizia agli altri Stati contraenti.
@@ -2105,8 +2101,8 @@ dall’Assemblea.
 b)
 3) a)
 
+46
 47
-48
 
 36
 
@@ -2152,7 +2148,7 @@ con il deposito di uno strumento di adesione.
 
 2) Gli strumenti di ratifica o di adesione vanno depositati presso il Direttore generale.
 3) Sono applicabili al presente trattato le disposizioni dell’articolo 24 dell’ Atto di
-Stoccolma della Convenzione di Parigi per la protezione della proprietà industriale49.
+Stoccolma della Convenzione di Parigi per la protezione della proprietà industriale48.
 4) Il paragrafo 3) non potrà in alcun caso essere interpretato come implicante il
 riconoscimento o l’accettazione tacita da parte di un qualunque Stato contraente
 della situazione di fatto di qualsiasi territorio al quale il presente trattato è reso
@@ -2160,7 +2156,7 @@ applicabile da un altro Stato contraente in virtù del detto paragrafo.
 Art. 63
 1) a)
 
-49
+48
 
 Entrata in vigore del trattato
 Fatte salve le disposizioni del paragrafo 3), il presente trattato entra in vigore
@@ -2193,7 +2189,7 @@ trattato al momento dell’entrata in vigore secondo il paragrafo 1) è vincolat
 presente trattato tre mesi dopo la data in cui esso ha depositato il suo strumento di
 ratifica o di adesione.
 3) Le disposizioni del capitolo Il e le regole corrispondenti del regolamento
-d’esecuzione50 annesso al presente trattato saranno tuttavia applicabili soltanto dalla
+d’esecuzione49 annesso al presente trattato saranno tuttavia applicabili soltanto dalla
 data in cui tre Stati che soddisfano almeno una delle condizioni elencate nel paragrafo 1) sono divenuti parti del presente trattato senza dichiarare, secondo l’articolo
 64.1), che non intendono essere vincolati dalle disposizioni del capitolo 11. Questa
 data non può tuttavia essere anteriore a quella dell’ entrata in vigore iniziale secondo
@@ -2209,7 +2205,7 @@ II.
 
 b)
 
-Gli Stati che fanno una dichiarazione secondo il comma a) non sono vincolati dalle disposizioni del capitolo Il e dalle disposizioni corrispondenti del regolamento d’esecuzione51.
+Gli Stati che fanno una dichiarazione secondo il comma a) non sono vincolati dalle disposizioni del capitolo Il e dalle disposizioni corrispondenti del regolamento d’esecuzione50.
 
 2) a)
 
@@ -2232,8 +2228,8 @@ Gli Stati che fanno una tale dichiarazione non sono vincolati che in conseguenza
 Ogni Stato può dichiarare che, per quanto lo riguarda, la pubblicazione
 internazionale di domande internazionali non è richiesta.
 
+49
 50
-51
 
 38
 
@@ -2264,7 +2260,7 @@ che siano trascorsi 18 mesi dalla data di priorità.
 Ogni Stato la cui legislazione attribuisce ai suoi brevetti un effetto sullo stato
 della tecnica a contare da una data anteriore a quella della pubblicazione ma
 non assimila, ai fini dello stato della tecnica, la data di priorità rivendicata
-secondo la Convenzione di Parigi per la protezione della proprietà industriale52 alla data del deposito effettivo in questo Stato, può dichiarare che il deposito fuori del suo territorio di una domanda internazionale che lo designa
+secondo la Convenzione di Parigi per la protezione della proprietà industriale51 alla data del deposito effettivo in questo Stato, può dichiarare che il deposito fuori del suo territorio di una domanda internazionale che lo designa
 non è assimilato a un deposito effettivo sul suo territorio ai fini dello stato
 della tecnica.
 
@@ -2297,7 +2293,7 @@ b)
 Ogni dichiarazione fatta secondo il presente articolo può essere ritirata in
 qualunque momento mediante notificazione al Direttore generale. Il ritiro
 
-52
+51
 
 RS 0.232.01/.04
 
@@ -2315,7 +2311,7 @@ paragrafi 1 a 5.
 Art. 65 Applicazione progressiva
 1) Se l’accordo concluso con una amministrazione incaricata della ricerca internazionale o dell’esame preliminare internazionale prevede, a titolo transitorio, una
 limitazione del numero o del tipo delle domande internazionali che questa amministrazione s’impegna a trattare, l’Assemblea prende i provvedimenti necessari per
-l’applicazione progressiva del presente trattato e del regolamento d’esecuzione53 a
+l’applicazione progressiva del presente trattato e del regolamento d’esecuzione52 a
 determinate categorie di domande internazionali. Questa disposizione è parimenti
 applicabile alle domande di ricerca di tipo internazionale secondo l’articolo 15.5).
 2) L’Assemblea stabilisce le date a partire dalle quali, fatto salvo il paragrafo 1), le
@@ -2349,7 +2345,7 @@ Il Direttore generale cura la preparazione di testi ufficiali, previa consultazi
 2) Il presente trattato rimane aperto alla firma, a Washington, fino al 31 dicembre
 1970.
 
-53
+52
 
 40
 
@@ -2366,8 +2362,8 @@ Funzioni del depositario
 1) L’originale del presente trattato, quando non è più aperto alla firma è depositato
 presso il Direttore generale.
 2) Il Direttore generale certifica e trasmette due copie del presente trattato e del
-regolamento d’esecuzione54 ad esso allegato, ai governi di tutti gli Stati facenti parte
-della Convenzione di Parigi per la protezione della proprietà industriale55 e, al
+regolamento d’esecuzione53 ad esso allegato, ai governi di tutti gli Stati facenti parte
+della Convenzione di Parigi per la protezione della proprietà industriale54 e, al
 governo di qualsiasi altro Stato che ne faccia domanda.
 3) Il Direttore generale fa registrare il presente trattato presso la Segreteria
 dell’Organizzazione delle Nazioni Unite.
@@ -2377,7 +2373,7 @@ Art. 69
 
 Notificazioni
 
-Il Direttore generale notifica ai governi di tutti gli Stati facenti parte della Convenzione di Parigi per la protezione della proprietà industriale56:
+Il Direttore generale notifica ai governi di tutti gli Stati facenti parte della Convenzione di Parigi per la protezione della proprietà industriale55:
 i)
 
 le firme apposte secondo l’articolo 62;
@@ -2399,9 +2395,9 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presen
 Fatto a Washington il diciannove giugno millenovecentosettanta.
 (Seguono le firme)
 
+53
 54
 55
-56
 
 RS 0.232.141.11
 RS 0.232.01/.04
@@ -2413,7 +2409,7 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
-Campo d'applicazione il 27 gennaio 2005
+Campo di applicazione del trattato il 13 febbraio 2004
 Stati partecipanti
 
 Ratifica
@@ -2445,14 +2441,13 @@ Cina
 Hong Kong
 Cipro
 Colombia
-Comore
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
 Croazia
 Cuba*
-Côte d’Ivoire
+Côte d'Ivoire
 Danimarca
 Dominica
 Ecuador
@@ -2461,6 +2456,7 @@ Emirati Arabi Uniti
 Estonia
 Filippine
 Finlandia*
+Francia*
 
 4 luglio
 8 dicembre
@@ -2486,7 +2482,6 @@ Finlandia*
 6 giugno
 1° gennaio
 29 novembre
-3 gennaio
 8 agosto
 8 aprile
 10 maggio
@@ -2502,6 +2497,7 @@ Finlandia*
 24 maggio
 17 maggio
 1° luglio
+25 novembre
 
 42
 
@@ -2531,7 +2527,6 @@ Entrata in vigore
 1997
 1998 A
 2000 A
-2000 A
 1977 A
 1980 A
 1984 A
@@ -2547,6 +2542,7 @@ Entrata in vigore
 1994 A
 2001
 1980
+1977
 
 4 ottobre
 8 marzo
@@ -2572,7 +2568,6 @@ Entrata in vigore
 1° luglio
 1° aprile
 28 febbraio
-3 aprile
 24 gennaio
 8 luglio
 10 agosto
@@ -2588,6 +2583,7 @@ Entrata in vigore
 24 agosto
 17 agosto
 1° ottobre
+25 febbraio
 
 1995
 2000
@@ -2613,7 +2609,6 @@ Entrata in vigore
 1997
 1998
 2001
-2005
 1978
 1980
 1984
@@ -2629,6 +2624,7 @@ Entrata in vigore
 1994
 2001
 1980
+1978
 
 0.232.141.1
 
@@ -2641,103 +2637,95 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Francia*
-Dipartimenti e territori
-d’oltra mare*
+Dipartimenti e territori d'oltra
+25 novembre
+mare*
 Gabon
-Gambia
-Georgia*
-Germania
-Ghana
-Giappone
-Grecia*
-Grenada
-Guinea
-Guinea equatoriale
-Guinea-Bissau
-India*
-Indonesia*
-Irlanda
-Islanda
-Israele
-Italia
-Kazakstan*
-Kenya
-Kirghizistan*
-Lesotho
-Lettonia
-Liberia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Mali
-Marocco
-Mauritania
-Messico
-Moldova*
-Monaco
-Mongolia
-Mozambico*
-Namibia
-Nicaragua
-Niger
-Norvegia*
-
-25 novembre
-
-1977
-
-25 febbraio
-
-1978
-
-25 novembre
 6 marzo
+Gambia
 9 settembre
+Georgia*
 18 gennaio
+Germania
 19 luglio
+Ghana
 26 novembre
+Giappone
 1° luglio
+Grecia*
 9 luglio
+Grenada
 22 giugno
+Guinea
 27 febbraio
+Guinea equatoriale
 17 aprile
+Guinea-Bissau
 12 settembre
+India*
 7 settembre
+Indonesia*
 5 giugno
+Irlanda
 1° maggio
+Islanda
 23 dicembre
+Israele
 1° marzo
+Italia
 28 dicembre
+Kazakstan*
 16 febbraio
+Kenya
 8 marzo
+Kirghizistan*
 14 febbraio
+Lesotho
 21 luglio
+Lettonia
 7 giugno
+Liberia
 27 maggio
+Liechtenstein
 19 dicembre
+Lituania
 5 aprile
+Lussemburgo
 31 gennaio
+Macedonia
 10 maggio
+Madagascar
 27 marzo
+Malawi
 16 maggio
+Mali
 19 luglio
+Marocco
 8 luglio
+Mauritania
 13 gennaio
+Messico
 1° ottobre
+Moldova*
 14 febbraio
+Monaco
 22 marzo
+Mongolia
 27 febbraio
+Mozambico*
 18 febbraio
+Namibia
 1° ottobre
+Nicaragua
 6 dicembre
+Niger
 21 dicembre
+Norvegia*
 1° ottobre
+Nuova Zelanda
+1° settembre
+
+Entrata in vigore
 
 1977
 1975 A
@@ -2781,6 +2769,7 @@ Norvegia*
 2002 A
 1992 A
 1979
+1992 A
 
 25 febbraio
 24 gennaio
@@ -2824,6 +2813,7 @@ Norvegia*
 6 marzo
 21 marzo
 1° gennaio
+1° dicembre
 
 1978
 1978
@@ -2867,6 +2857,7 @@ Norvegia*
 2003
 1993
 1980
+1992
 43
 
 0.232.141.1
@@ -2880,7 +2871,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Nuova Zelanda
 Oman
 Paesi Bassi*
 Antille olandesi
@@ -2888,7 +2878,7 @@ Aruba
 Papua Nuova Guinea
 Polonia*
 Portogallo
-Regno Unito*
+Regno Unito
 Isola di Man
 Rep. Centrafricana
 Repubblica Ceca
@@ -2896,7 +2886,6 @@ Romania*
 Russia*
 Saint Lucia*
 Saint Vincent e Grenadine
-San Marino
 Seicelle
 Senegal
 Serbia e Montenegro
@@ -2905,9 +2894,9 @@ Singapore
 Siria
 Slovacchia
 Slovenia
-Spagna
+Spagna*
 Sri Lanka
-Stati Uniti* **
+Stati Uniti*
 Sudafrica*
 Sudan
 Svezia*
@@ -2924,13 +2913,13 @@ Ucraina*
 Uganda
 Ungheria*
 Uzbekistan*
+Vietnam
+Zambia
 
-1° settembre
 26 luglio
 10 aprile
 10 aprile
 
-1992 A
 2001 A
 1979
 1979
@@ -2946,7 +2935,6 @@ Uzbekistan*
 29 dicembre
 30 maggio
 6 maggio
-14 settembre
 7 agosto
 8 marzo
 1° novembre
@@ -2974,6 +2962,8 @@ Uzbekistan*
 9 novembre
 27 marzo
 18 agosto
+10 dicembre
+15 agosto
 
 2003 A
 1990 A
@@ -2986,7 +2976,6 @@ Uzbekistan*
 1977
 1996 A
 2002 A
-2004 A
 2002 A
 1972
 1996
@@ -3014,12 +3003,13 @@ Uzbekistan*
 1994 A
 1980
 1993 S
+1992 A
+2001 A
 
 44
 
 Entrata in vigore
 
-1° dicembre
 26 ottobre
 10 luglio
 10 luglio
@@ -3035,7 +3025,6 @@ Entrata in vigore
 29 marzo
 30 agosto
 6 agosto
-14 dicembre
 7 novembre
 24 gennaio
 1° febbraio
@@ -3063,8 +3052,9 @@ Entrata in vigore
 9 febbraio
 27 giugno
 25 dicembre
+10 marzo
+15 novembre
 
-1992
 2001
 1979
 1979
@@ -3080,7 +3070,6 @@ Entrata in vigore
 1978
 1996
 2002
-2004
 2002
 1978
 1997
@@ -3108,6 +3097,8 @@ Entrata in vigore
 1995
 1980
 1991
+1993
+2001
 
 0.232.141.1
 
@@ -3120,33 +3111,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Vietnam
-Zambia
 Zimbabwe
 
-10 dicembre
-15 agosto
 11 marzo
+
+*
 
 Entrata in vigore
 
-1992 A
-2001 A
 1997 A
 
-10 marzo
-15 novembre
 11 giugno
 
-1993
-2001
 1997
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-
-Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.ompi.org/treaties/index-fr.html od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
+www.ompi.org/treaties/index-fr.html od ottenere presso la Direzione del diritto interna
+zionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 45
 
