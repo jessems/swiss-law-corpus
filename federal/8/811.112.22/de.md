@@ -4,8 +4,8 @@ sr: "811.112.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369"
 title: "Verordnung vom 25. August 1995 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4369_4369_4369-20001101-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4369_4369_4369-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der medizinischen Fakultät der Universität Genf
 
 811.112.22
 
-vom 25. August 1995 (Stand am 12. Dezember 2000)
+vom 25. August 1995 (Stand am 26. November 2002)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -192,13 +192,10 @@ Art. 9
 
 Prüfungszulassung
 
-1 Zu den
+1 Zu den Prüfungsveranstaltungen wird zugelassen, wer die von der Fakultät als ob-
 
-Prüfungsveranstaltungen wird zugelassen, wer die von der Fakultät als
-obligatorisch erklärten Ausbildungsveranstaltungen und ausbildungsbegleitenden
-Tests der entsprechenden Ausbildungsperiode besucht beziehungsweise absolviert
-hat.12
-
+ligatorisch erklärten Ausbildungsveranstaltungen und ausbildungsbegleitenden Tests
+der entsprechenden Ausbildungsperiode besucht beziehungsweise absolviert hat.12
 2 Die Zulassung hängt nicht vom Ergebnis allfälliger ausbildungsbegleitender Tests
 
 ab.
@@ -250,37 +247,63 @@ bei Examen nach den Artikeln 7 und 8, insgesamt 450 Franken.
 2 Im Weiteren gelten die Bestimmungen der Verordnung vom 12. November 198414
 
 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen.
+Art. 10b15
+
+Entschädigung für Freipraktizierende
+
+Frei praktizierende Ärztinnen und Ärzte erhalten auf die Entschädigungsansätze, die
+in den Artikeln 7 und 11 der Verordnung vom 12. November 198416 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von 200 Prozent.
 Art. 11
 
 Prüfungswiederholung
 
 1 Die Anzahl der Prüfungsversuche richtet sich nach den Bestimmungen von Arti-
 
-kel 39 der Allgemeinen Medizinalprüfungsverordnung vom 19. November 198015.
+kel 39 der Allgemeinen Medizinalprüfungsverordnung vom 19. November 198017.
 2 Im zweiten und dritten Studienjahr kann die Prüfung entweder vor Abschluss des
 
 entsprechenden Studienjahres oder erst nach Wiederholung des ganzen Studienjahres wiederholt werden.
-Art. 1216
+Art. 1218
 
 Endgültiger Ausschluss
 
 Ein endgültiger Misserfolg in derselben Prüfung hat den endgültigen Ausschluss
 von sämtlichen weiteren vergleichbaren eidgenössischen Medizinalprüfungen zur
 Folge.
-Art. 1317
-Art. 14
-
-Prüfungsverfahren
-
-1 Es werden folgende Prüfungsverfahren angewendet:
+Art. 1319
 
 13
 14
 15
+
 16
+
 17
+18
+19
 
 4
+
+Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
+SR 811.112.11
+Eingefügt durch Anhang Ziff. 2 der V des EDI vom 20. Sept. 2002 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells am zahnärztlichen Institut der
+medizinischen Fakultät der Universität Genf (SR 811.112.31).
+SR 811.112.11
+SR 811.112.1
+Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
+Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+an der medizinischen Fakultät der Universität Genf
+
+Art. 14
+
+811.112.22
+
+Prüfungsverfahren
+
+1 Es werden folgende Prüfungsverfahren angewendet:
 
 a.
 
@@ -298,18 +321,7 @@ d.
 
 mündliche oder schriftliche Falldarstellungen;
 
-Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
-SR 811.112.11
-SR 811.112.1
-Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
-Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der medizinischen Fakultät der Universität Genf
-
 e.
-
-811.112.22
 
 Prüfung der ärztlichen Fertigkeiten gestützt auf einen vorgegebenen Kriterienkatalog.
 
@@ -327,21 +339,18 @@ Examinatoren, Bewertung
 
 an der Lehre der entsprechenden Ausbildungseinheiten mitgewirkt haben. Der Leitende Ausschuss bezeichnet die Examinatorinnen und Examinatoren auf Vorschlag
 der Fakultät.
-2 Für
+2 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein Ex-
 
-die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein
-Examinator allein verantwortlich. Mündliche und praktische Prüfungen werden von
-zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.18
-
+aminator allein verantwortlich. Mündliche und praktische Prüfungen werden von
+zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.20
 3 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
 
-fungsvorsitzender (Ortspräsident/in, Stellvertreter/in) anwesend. Praktische Prüfungen im klinischen Bereich werden von einer oder einem Prüfungsvorsitzenden
-beaufsichtigt.19
+fungsvorsitzender (Ortspräsident/in, Stellvertreter/in) anwesend. Praktische Prüfungen im klinischen Bereich werden von einer oder einem Prüfungsvorsitzenden beaufsichtigt.21
 Art. 16
 
 Bekanntgabe der Prüfungsergebnisse
 
-1 Das Ergebnis jeder Prüfung wird den Studierenden mittels Verfügung mitgeteilt.20
+1 Das Ergebnis jeder Prüfung wird den Studierenden mittels Verfügung mitgeteilt.22
 2 Die Fakultät teilt dem Leitenden Ausschuss und dem Vorsitzenden der Prüfungs-
 
 kommission für Humanmedizin von Genf die Prüfungsresultate mit.
@@ -352,21 +361,10 @@ Aufsichtsorgan
 1 Die Prüfungen im Rahmen des Modells stehen unter der Aufsicht des Leitenden
 
 Ausschusses.
-2 Die Mitglieder des Leitenden Ausschusses und der Prüfungskommission Human-
 
-medizin von Genf haben jederzeit Zutritt zu den Prüfungen nach dem Modell.
-Art. 18
-
-Beschwerdeverfahren
-
-1 Die Studierenden können innert 30 Tagen beim Leitenden Ausschuss Beschwerde
-
-einreichen gegen Verfügungen betreffend Prüfungszulassung, Ergebnisse von für die
-Promotion entscheidenden Prüfungen sowie gegen andere aufgrund dieser Verordnung erlassene Verfügungen. Gegen Entscheide des Leitenden Ausschusses kann
-
-18
-19
 20
+21
+22
 
 Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2000 (AS 2000 2808).
 Eingefügt durch Ziff. I der V des EDI vom 31. Okt. 2000 (AS 2000 2808).
@@ -378,9 +376,20 @@ Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 1999 (AS 1999 1434).
 
 Medizinalpersonen
 
+2 Die Mitglieder des Leitenden Ausschusses und der Prüfungskommission Human-
+
+medizin von Genf haben jederzeit Zutritt zu den Prüfungen nach dem Modell.
+Art. 18
+
+Beschwerdeverfahren
+
+1 Die Studierenden können innert 30 Tagen beim Leitenden Ausschuss Beschwerde
+
+einreichen gegen Verfügungen betreffend Prüfungszulassung, Ergebnisse von für die
+Promotion entscheidenden Prüfungen sowie gegen andere aufgrund dieser Verordnung erlassene Verfügungen. Gegen Entscheide des Leitenden Ausschusses kann
 Beschwerde beim Eidgenössischen Departement des Innern (Departement) geführt
 werden.
-2 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz21.
+2 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz23.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -390,8 +399,8 @@ Auswertung und Berichterstattung
 1 Das Modell wird fortlaufend ausgewertet. Dabei wird insbesondere im Vergleich
 
 mit den Ergebnissen gleicher oder vergleichbarer Prüfungen anderer Fakultäten, die
-nach dem ordentlichen medizinischen Studiengang ausbilden, evaluiert, ob das Ausbildungsziel von Artikel 1 der Verordnung vom 19. November 198022 über die
-Prüfungen für Ärzte besser erreicht wird.23
+nach dem ordentlichen medizinischen Studiengang ausbilden, evaluiert, ob das Ausbildungsziel von Artikel 1 der Verordnung vom 19. November 198024 über die
+Prüfungen für Ärzte besser erreicht wird.25
 2 Die Fakultät erstattet dem Leitenden Ausschuss jährlich zuhanden des Departementes Bericht über die Erfahrungen mit dem Modell.
 
 Art. 20
@@ -412,9 +421,9 @@ einer neuen Prüfungsordnung für Ärztinnen und Ärzte, längstens aber bis zum
 
 nommen werden.
 
-21
-22
 23
+24
+25
 
 6
 

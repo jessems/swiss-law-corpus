@@ -4,17 +4,16 @@ sr: "811.112.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369"
 title: "Ordinanza del 25 agosto 1995 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'Università di Ginevra"
 lang: "it"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4369_4369_4369-20001101-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4369_4369_4369/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4369_4369_4369-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 811.112.22
 Ordinanza
-concernente la sperimentazione di un modulo speciale di
-insegnamento e di esame presso la Facoltà di medicina
+concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina
 dell’Università di Ginevra
-del 25 agosto 1995 (Stato 12 dicembre 2000)
+del 25 agosto 1995 (Stato 26 novembre 2002)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami federali per le professioni mediche (OPMed),2
@@ -242,38 +241,60 @@ esami di cui agli articoli 7 e 8, complessivamente 450 franchi.
 2 Per il resto si applicano le disposizioni dell’ordinanza del 12 novembre 198414 che
 
 stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+Art. 10b15
+
+Indennità per medici liberi professionisti
+
+I medici liberi professionisti ricevono un supplemento del 200 per cento sulle indennità disciplinate negli articoli 7 e 11 dell’ordinanza del 12 novembre 198416 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
 Art. 11
 
 Ripetizione di esami
 
 1 Il numero massimo di tentativi permessi per il superamento di un esame è stabilito
 
-dall’articolo 39 dell’ordinanza generale del 19 novembre 198015 sugli esami federali
+dall’articolo 39 dell’ordinanza generale del 19 novembre 198017 sugli esami federali
 per le professioni mediche (OGPM).
 2 Durante il secondo o il terzo anno di corso, un esame non superato può essere ripe-
 
 tuto o prima della fine dell’anno di studi in corso o una volta ripetuto l’intero anno
 di studi.
-Art. 1216
+Art. 1218
 
 Esclusione definitiva
 
 La bocciatura definitiva a uno stesso esame comporta l’esclusione definitiva del
 candidato da ogni ulteriore esame federale per le professioni mediche comparabile.
-Art. 1317
+
+13
+14
+15
+
+16
+17
+18
+
+4
+
+Introdotto dal n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
+RS 811.112.11
+Introdotto dal n. 2 dell’all. all’O del DFI del 20 set. 2002 sulla sperimentazione di un
+modulo speciale di insegnamento e di esame presso l'Istituto di medicina dentaria
+della facoltà di medicina dell'Università di Ginevra (RS 811.112.31).
+RS 811.112.11
+RS 811.112.2
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
+
+Modulo speciale di insegnamento e di esame presso la Facoltà di medicina
+dell’Università di Ginevra
+
+811.112.22
+
+Art. 1319
 Art. 14
 
 Modalità d’esame
 
 1 Le prove d’esame possono svolgersi secondo le seguenti modalità:
-
-13
-14
-15
-16
-17
-
-4
 
 a.
 
@@ -291,23 +312,11 @@ d.
 
 esposizione scritta o orale di casi pratici;
 
-Introdotto dal n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
-RS 811.112.11
-RS 811.112.2
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
-Abrogato dal n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
-
-Modulo speciale di insegnamento e di esame presso la Facoltà di medicina
-dell’Università di Ginevra
-
 e.
-
-811.112.22
 
 test di capacità tecnica valutata sulla base di un elenco preimpostato di criteri.
 
-2 Diverse modalità d’esame possono essere utilizzate nell’ambito di una stessa
-prova. La Facoltà determina le modalità, il metro di valutazione ed i criteri di ponderazione dei contenuti delle singole unità di formazione che possono essere adottati
+2 Diverse modalità d’esame possono essere utilizzate nell’ambito di una stessa prova. La Facoltà determina le modalità, il metro di valutazione ed i criteri di ponderazione dei contenuti delle singole unità di formazione che possono essere adottati
 nell’ambito di uno stesso esame e li comunica agli studenti all’inizio del pertinente
 anno di studi.
 
@@ -319,19 +328,19 @@ Esaminatori e valutazione
 
 tra i docenti delle unità di formazione corrispondenti. Gli esaminatori sono nominati
 dalla Giunta direttiva su proposta della Facoltà.
-2 Gli esami scritti sono valutati da un unico esaminatore. Gli esami orali e pratici
+2 Gli esami scritti sono valutati da un unico esaminatore. Gli esami orali e pratici so-
 
-sono condotti e valutati da due esaminatori.18
+no condotti e valutati da due esaminatori.20
 3 Agli esami orali è inoltre presente un presidente d’esame (presidente locale o un
+suo rappresentante). Gli esami pratici del settore clinico sono sorvegliati da un presidente d’esame.21
 
-suo rappresentante). Gli esami pratici del settore clinico sono sorvegliati da un presidente d’esame.19
 Art. 16
 
 Comunicazione dei risultati degli esami
 
 1 Il risultato di ogni esame è comunicato agli studenti a mezzo di decisione for-
 
-male.20
+male.22
 2 La Facoltà comunica i risultati degli esami alla Giunta direttiva e al rappresentante
 
 della Commissione giudicatrice degli esami di medicina di Ginevra.
@@ -343,6 +352,22 @@ Organo di sorveglianza
 
 esami previsti dal modulo speciale sono sottoposti alla sorveglianza della
 Giunta direttiva.
+
+19
+20
+21
+22
+
+Abrogato dal n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
+Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2000 (RU 2000 2808).
+Introdotto dal n. I dell’O del DFI del 31 ott. 2000 (RU 2000 2808).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
+
+5
+
+811.112.22
+
+Professioni sanitarie
 
 2 I membri della Giunta direttiva e della Commissione giudicatrice degli esami di
 
@@ -357,24 +382,9 @@ concernenti l’ammissione agli esami, i risultati di esami decisivi ai fini del
 presso il Dipartimento federale dell’interno (qui di seguito detto «Dipartimento»)
 contro le decisioni della Giunta direttiva. Il termine di ricorso è di 30 giorni dalla
 notifica delle decisioni.
-
-18
-19
-20
-
-Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2000 (RU 2000 2808).
-Introdotto dal n. I dell’O del DFI del 31 ott. 2000 (RU 2000 2808).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 1999 (RU 1999 1434).
-
-5
-
-811.112.22
-
-Professioni sanitarie
-
 2 La procedura di ricorso è disciplinata dalla legge federale sulla procedura ammi-
 
-nistrativa21.
+nistrativa23.
 
 Sezione 4: Disposizioni finali
 Art. 19
@@ -383,8 +393,8 @@ Valutazione e rapporto
 
 1 Il modulo speciale è sottoposto a continua verifica. La valutazione è in particolare
 
-volta a confrontare i risultati di esami identici o comparabili di altre facoltà che offrono una formazione secondo il normale corso di studi, per determinare se gli obiettivi di apprendimento di cui all’articolo 1 dell’ordinanza del 19 novembre 198022
-sugli esami dei medici possono essere raggiunti in modo più efficace.23
+volta a confrontare i risultati di esami identici o comparabili di altre facoltà che offrono una formazione secondo il normale corso di studi, per determinare se gli obiettivi di apprendimento di cui all’articolo 1 dell’ordinanza del 19 novembre 198024
+sugli esami dei medici possono essere raggiunti in modo più efficace.25
 2 La Facoltà riferisce annualmente sulle esperienze risultate dalla sperimentazione
 
 del modulo speciale all’attenzione del Dipartimento, per il tramite della Giunta direttiva.
@@ -404,9 +414,9 @@ dei medici.
 2 Potranno essere ammessi per l’ultima volta al modulo speciale solo gli studenti che
 ne avranno fatto domanda entro il 1° ottobre 2005.
 
-21
-22
 23
+24
+25
 
 6
 
