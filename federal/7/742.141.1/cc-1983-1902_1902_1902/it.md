@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr)"
 short: "Oferr"
 lang: "it"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20000501-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla costruzione e l’esercizio delle ferrovie
 742.141.1
 
 (Ordinanza sulle ferrovie [Oferr])
-del 23 novembre 1983 (Stato 6 giugno 2000)
+del 23 novembre 1983 (Stato 29 agosto 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 2, e 97 della legge federale del 20 dicembre 19571
@@ -112,8 +112,8 @@ edilizie del 21 agosto 196211 fa stato per le costruzioni.
 L’ordinanza del 25 novembre 199813 concernente l’accesso alla rete ferroviaria
 (OAReF) è applicabile all’accesso alla rete.
 4 Gli emolumenti sono fissati in base all’ordinanza del 25 novembre 199814 sugli
-emolumenti dell’UFT.15
 
+emolumenti dell’UFT.15
 5
 6
 7
@@ -145,8 +145,8 @@ RS 742.141.3
 RS 742.122
 RS 742.102
 Introdotto dall'art. 52 lett. a dell'O del 1° lug. 1987 sugli emolumenti dell'UFT [RU 1987
-1052]. Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU
-1999 1083).
+1052]. Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999
+(RU 1999 1083).
 
 Costruzione ed esercizio
 
@@ -181,8 +181,7 @@ disporre l’esame da parte di periti o chiedere attestati al richiedente.
 4 Esso può, sulla base del rapporto di sicurezza nell’ambito della procedura d’approvazione dei piani, decidere per quali costruzioni, impianti o parti degli stessi sono
 da presentare ulteriori attestati di sicurezza conformemente all’articolo 8a.
 5 Esso emana direttive concernenti la consultazione di periti.
-6 L’approvazione dei piani di costruzioni e impianti riveste valore di licenza di
-costruzione.
+6 L’approvazione dei piani di costruzioni e impianti riveste valore di licenza di costruzione.
 
 Art. 6a18 Veicoli e impianti di sicurezza
 I capitolati d’oneri e gli schizzi del tipo sono presentati all’Ufficio federale prima
@@ -237,6 +236,7 @@ Attestato di sicurezza
 
 firma.
 2 L’Ufficio federale verifica la completezza dell’attestato di sicurezza. Sulla base
+
 dello stesso verifica inoltre se sono realizzate le misure indicate nel rapporto sulla
 sicurezza.
 3 L’Ufficio federale può controllare attestati di sicurezza mediante esame diretto
@@ -251,9 +251,9 @@ Vigilanza
 1 L’Ufficio federale sorveglia la costruzione, l’esercizio e la manutenzione delle co-
 
 struzioni, degli impianti e dei veicoli mediante sondaggi. Se del caso, ordina l’adeguamento alle prescrizioni.
-2 In caso di incidenti o di perturbazioni eccezionali dell’esercizio, l’Ufficio federale
-sorveglia l’inchiesta tecnica.
+2 Dopo incidenti rilevanti per la sicurezza, l’Ufficio federale può eseguire o ordinare
 
+un’inchiesta concernente gli aspetti tecnici e dell’esercizio per chiarire le cause e le
 20
 21
 
@@ -264,9 +264,11 @@ Introdotto dal n. I dell’O del 12 apr. 2000 (RU 2000 1386).
 
 Costruzione ed esercizio
 
-Art. 1022
-
 742.141.1
+
+circostanze. È fatta salva la competenza dell’Ufficio d’inchiesta di cui all’articolo 15
+Lferr.22
+Art. 1023
 
 Responsabilità delle imprese ferroviarie
 
@@ -279,7 +281,7 @@ Organizzazione dell’esercizio
 L’organizzazione dell’esercizio e l’effettivo del personale dell’impresa ferroviaria
 devono corrispondere alle caratteristiche della ferrovia, come pure allo stato tecnico
 degli impianti e dei veicoli e devono garantirne la manutenzione.
-Art. 11a23
+Art. 11a24
 
 Prescrizioni sulla circolazione dei treni
 
@@ -294,7 +296,7 @@ Prescrizioni d’esercizio
 
 1 Le imprese ferroviarie emanano le necessarie prescrizioni d’esercizio per l’uso e la
 
-manutenzione. Queste devono essere presentate tempestivamente all’Ufficio federale, di regola tre mesi prima della prevista entrata in vigore.24
+manutenzione. Queste devono essere presentate tempestivamente all’Ufficio federale, di regola tre mesi prima della prevista entrata in vigore.25
 2 Le descrizioni relative alla funzione, all’uso e alla manutenzione di una costruzione, un impianto o un veicolo devono costituire, nel loro insieme, un’istruzione
 d’esercizio appropriata.
 3 Per gli utenti della rete sono vincolanti le prescrizioni d’esercizio che contengono
@@ -304,6 +306,7 @@ norme specifiche alla tratta utilizzata che riguardano:
 22
 23
 24
+25
 
 a.
 
@@ -325,16 +328,10 @@ e.
 
 il peso per sala montata e quello per metro autorizzato;
 
-f.
-
-la circolazione di veicoli con interasse lungo e di treni di lunghezza eccessiva;
-
-g.
-
-il prelievo massimo di corrente elettrica dalla linea di contatto;
-
-Nuovo testo giusta il n. I dell’O del 12 apr. 2000 (RU 2000 1386).
-Introdotto dal n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
+Nuovo testo giusta il n. I dell'O del 12 apr. 2000 (RU 2000 1386).
+Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
 Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
 1083).
 
@@ -342,7 +339,15 @@ Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 
 
 742.141.1
 
+f.
+
 Ferrovie
+
+la circolazione di veicoli con interasse lungo e di treni di lunghezza eccessiva;
+
+g.
+
+il prelievo massimo di corrente elettrica dalla linea di contatto;
 
 h.
 
@@ -350,12 +355,12 @@ la lingua di servizio applicabile;
 
 i.
 
-la compatibilità elettromagnetica.25
+la compatibilità elettromagnetica.26
 
 4 L’Ufficio federale provvede affinché siano applicate prescrizioni d’esercizio per
+quanto possibile uniformi.27
 
-quanto possibile uniformi.26
-Art. 12a27
+Art. 12a28
 
 Raccomandazioni di natura tecnico-aziendale
 
@@ -407,13 +412,10 @@ Personale per l’esercizio e la manutenzione
 1 L’esercizio e la manutenzione possono essere affidati soltanto a personale formato
 
 all’uopo. Per quanto la sicurezza dell’esercizio imponga particolari esigenze, le conoscenze del servizio e le condizioni di salute devono essere esaminate periodicamente.
-2 Le imprese ferroviarie nominano almeno un responsabile come pure un sostituto
 
-per la direzione dell’esercizio e della manutenzione.
-
-25
 26
 27
+28
 
 6
 
@@ -424,18 +426,22 @@ Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 199
 
 Costruzione ed esercizio
 
-Art. 15
-
 742.141.1
+
+2 Le imprese ferroviarie nominano almeno un responsabile come pure un sostituto
+
+per la direzione dell’esercizio e della manutenzione.
+Art. 15
 
 Notifiche sull’esercizio e la manutenzione
 
 1 Le imprese ferroviarie informano l’Ufficio federale sullo stato delle loro costru-
 
 zioni, dei loro impianti e veicoli. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) stabilisce quali sono gli
-annunci da trasmettere periodicamente all’Ufficio federale.28
-2 Per il rimanente fa stato l’ordinanza dell’11 novembre 192529 concernente la procedura da seguire in casi di messa in pericolo della sicurezza delle ferrovie e della
-navigazione o d’infortuni accaduti durante l’esercizio.
+annunci da trasmettere periodicamente all’Ufficio federale.29
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200030 concernente le inchie-
+
+ste sugli infortuni.31
 
 Capitolo 2: Impianti fissi
 Sezione 1: Caratteristiche geometriche del tracciato
@@ -470,16 +476,16 @@ zone supplementari di sicurezza.
 2 La sagoma limite degli impianti fissi viene determinata a partire da una sagoma di
 
 riferimento, secondo l’appendice, da definire dall’Ufficio federale d’intesa con le
-imprese ferroviarie. Nessun oggetto solido deve penetrare all’interno della zona delimitata dalla sagoma limite degli impianti fissi.
-3 Le zone di sicurezza comprendono gli spazi all’altezza delle finestre, la pista di
 
-servizio e la pista di evacuazione, lo spazio per i viaggiatori nelle stazioni e le distanze di sicurezza elettrica. Ulteriori spazi, ad esempio per la manutenzione, per lo
-28
 29
+30
+31
 
 Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
 1083).
 RS 742.161
+Nuovo testo giusta il n. II 2 dell'all. all'O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
 
 7
 
@@ -487,6 +493,10 @@ RS 742.161
 
 Ferrovie
 
+imprese ferroviarie. Nessun oggetto solido deve penetrare all’interno della zona delimitata dalla sagoma limite degli impianti fissi.
+3 Le zone di sicurezza comprendono gli spazi all’altezza delle finestre, la pista di
+
+servizio e la pista di evacuazione, lo spazio per i viaggiatori nelle stazioni e le distanze di sicurezza elettrica. Ulteriori spazi, ad esempio per la manutenzione, per lo
 sgombero della neve, per i trasporti con sorpasso della sagoma di carico, per la visuale sui segnali e per altre esigenze d’esercizio devono essere fissati di volta in
 volta.
 4 Le imprese ferroviarie determinano la sagoma limite degli impianti fissi e la sago-
@@ -520,7 +530,7 @@ i binari.
 
 Art. 21
 
-Distanze sui marciapiedi30
+Distanze sui marciapiedi32
 
 1 Sui marciapiedi i supporti, i piloni e le costruzioni similari devono essere disposti
 
@@ -532,25 +542,25 @@ ostacoli di una certa lunghezza, uno spazio supplementare tra questi ultimi e la
 3 La distanza tra il bordo del marciapiede e la sagoma limite degli impianti fissi de-
 
 v’essere ridotta al minimo.
+
+32
+
+8
+
+Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
+1083).
+
+Costruzione ed esercizio
+
 Art. 22
+
+742.141.1
 
 Segni di sicurezza
 
 I punti limite della lunghezza utile dei binari di stazione devono essere contrassegnati da segni di sicurezza (ad es. picchetto). Sono esclusi le tramvie e gli impianti
 dotati di percorsi ad itinerario e comando automatico degli scambi.
-
-30
-
-8
-
-Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
-1083).
-
-Costruzione ed esercizio
-
 Art. 23
-
-742.141.1
 
 Distanze dalle strade
 
@@ -604,18 +614,17 @@ un’ulteriore seria messa in pericolo dell’esercizio ferroviario.
 2 I dispositivi di protezione devono impedire che veicoli stradali possano cadere su-
 
 gli impianti ferroviari.
-Art. 28
-
-Gallerie e gallerie di protezione
-
-Nelle gallerie e gallerie di protezione si devono installare, su ambedue i lati del binario e a distanze regolari, delle nicchie, le quali vanno contrassegnate in modo ben
-
 9
 
 742.141.1
 
+Art. 28
+
 Ferrovie
 
+Gallerie e gallerie di protezione
+
+Nelle gallerie e gallerie di protezione si devono installare, su ambedue i lati del binario e a distanze regolari, delle nicchie, le quali vanno contrassegnate in modo ben
 visibile. Con l’autorizzazione dell’Ufficio federale si può rinunciare alle stesse,
 qualora vi sia una pista di servizio e la velocità di tratta sia bassa.
 Art. 29
@@ -632,12 +641,12 @@ Passaggi a livello
 
 saggi a livello esistenti devono essere segnalati tenendo conto del volume di traffico
 e della situazione di pericolo o, in caso contrario, eliminati.
-2 Per la segnalazione fa stato l’ordinanza del 15 dicembre 197531 sulla segnalazione
+2 Per la segnalazione fa stato l’ordinanza del 15 dicembre 197533 sulla segnalazione
 
 dei passaggi a livello.
 
 Sezione 4: Sovrastruttura
-Art. 3132
+Art. 3134
 
 Costruzione del binario e materiale da impiegare
 
@@ -665,14 +674,13 @@ dalle condizioni di carico o dallo stato di usura della cremagliera.
 2 Le tratte a cremagliera saranno costruite in modo che sia sempre possibile entrare e
 
 uscire ed arrestarsi sulle stesse con tutta sicurezza.
-
-31
-32
+33
+34
 
 10
 
 RS 742.148.31
-Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
+Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
 1083).
 
 Costruzione ed esercizio
@@ -715,7 +723,7 @@ rovie con densa successione di treni si può rinunciare allo stesso.
 
 alla presenza delle linee di contatto.
 
-Sezione 6: 33
+Sezione 6: 35
 Art. 37
 
 Sezione 7: Impianti di sicurezza
@@ -728,7 +736,7 @@ Generalità
 pianti di sicurezza. Tali impianti devono poter escludere, sotto determinate condizioni, ogni prevedibile messa in pericolo.
 2 Il tipo e l’estensione degli impianti di sicurezza dovranno essere adattati alle condizioni particolari d’esercizio come pure alle caratteristiche tecniche e costruttive.
 
-33
+35
 
 Abrogata dal n. I dell’O del 25 nov. 1998 (RU 1999 1083).
 
@@ -770,7 +778,7 @@ Di regola si dovranno prevedere dispositivi per l’annuncio dell’occupazione 
 quando si può controllare visualmente se il percorso è libero.
 Art. 42
 
-Segnali, dispositivo di arresto automatico dei treni e sistemi di trasmissione34
+Segnali, dispositivo di arresto automatico dei treni e sistemi di trasmissione36
 
 1 I segnali dovranno essere concepiti e disposti in modo che essi siano ben ricono-
 
@@ -793,15 +801,15 @@ regolari e nelle corse speciali;
 
 d.
 
-la procedura in caso di guasti al sistema.35
+la procedura in caso di guasti al sistema.37
 
 3 I sistemi e gli equipaggiamenti minimi vanno fissati in modo da garantire uno stan-
 
-dard di sicurezza adeguato alla tratta e in modo da favorire l’interoperatività.36
+dard di sicurezza adeguato alla tratta e in modo da favorire l’interoperatività.38
 
-34
-35
 36
+37
+38
 
 12
 
@@ -857,7 +865,7 @@ Sagoma limite dei veicoli e dei carichi
 1 La sagoma limite dei veicoli e dei carichi si determina in base alla sagoma di riferi-
 
 mento prevista nell’allegato.
-2 Tenuto conto delle condizioni che figurano nelle disposizioni d’esecuzione37 rela-
+2 Tenuto conto delle condizioni che figurano nelle disposizioni d’esecuzione39 rela-
 
 tive al comportamento dei veicoli, questi ultimi e i carichi non devono, di regola,
 oltrepassare la sagoma di riferimento, con nessuna delle loro parti.
@@ -872,7 +880,7 @@ garantire una marcia sicura dei veicoli.
 
 del carico sulle ruote non deve pregiudicare la sicurezza contro il deragliamento, indipendentemente dalle condizioni di carico ammesse.
 
-37
+39
 
 RS 742.141.11
 
@@ -1054,7 +1062,7 @@ Art. 57
 Locomotori termici
 
 Le installazioni speciali dei locomotori termici saranno conformi alle esigenze che
-figurano nelle disposizioni d’esecuzione38.
+figurano nelle disposizioni d’esecuzione40.
 
 Sezione 3: Locomotori e convogli delle ferrovie a cremagliera
 Art. 58
@@ -1067,7 +1075,7 @@ disposizioni valide per le ferrovie ad aderenza, sempre che le prescrizioni dell
 2 La sicurezza contro il deragliamento dev’essere garantita in tutti i casi limiti prevedibili sull’intera tratta.
 3 Gli apparecchi di aggancio e di repulsione devono rispondere alle condizioni particolari delle ferrovie a cremagliera.
 
-38
+40
 
 16
 
@@ -1321,7 +1329,7 @@ Generalità
 1 Per le carrozze e i vagoni delle ferrovie a cremagliera si applicano le stesse dispo-
 
 sizioni valide per quelli delle ferrovie ad aderenza, a meno che gli articoli 68 e 69
-oppure le disposizioni d’esecuzione39 non dispongano altrimenti.
+oppure le disposizioni d’esecuzione41 non dispongano altrimenti.
 2 La sicurezza contro il deragliamento dev’essere garantita, per analogia, come per i
 locomotori delle ferrovie a cremagliera.
 
@@ -1353,7 +1361,7 @@ Art. 70
 al veicolo e necessari all’esercizio dello stesso, devono essere installati in modo da
 rendere agevole il loro controllo.
 
-39
+41
 
 20
 
@@ -1399,7 +1407,7 @@ di vista della sicurezza, come le cabine di guida, i posti di manovra degli appa
 centrali e i locali relé. Ogni deroga richiede un’autorizzazione esplicita dell’impresa.
 
 Sezione 2: Formazione e guida dei treni
-Art. 7540
+Art. 7542
 
 Formazione dei treni
 
@@ -1409,7 +1417,7 @@ piono le condizioni di un esercizio sicuro.
 2 Se vi sono dubbi in merito ai limiti fisici o alla sicurezza dell’esercizio dei treni da
 utilizzare, prima della messa in esercizio occorre effettuare corse di prova o di misurazione.
 
-40
+42
 
 Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
 1083).
@@ -1470,7 +1478,7 @@ di freni a cremagliera tale che il treno soddisfi almeno alle condizioni di cui 
 5 Sui tronchi di linea a aderenza senza piattaforma indipendente, il freno automatico
 
 deve agire su tutti veicoli del treno.
-Art. 7841
+Art. 7843
 
 Guida dei locomotori
 
@@ -1479,7 +1487,7 @@ Guida dei locomotori
 ed esaminata.
 2 I macchinisti devono inoltre:
 
-41
+43
 
 22
 
@@ -1511,12 +1519,11 @@ Costruzione ed esercizio
 742.141.1
 
 3 Se la cabina di guida da occupare non è equipaggiata per il servizio a un solo
-
 agente o se l’agente che conduce il veicolo non è esperto della tratta, deve essere assistito da una seconda persona che possiede la formazione richiesta e le conoscenze
 necessarie.
 4 In caso di condotta automatica dei treni, previa autorizzazione dell’Ufficio federale, si può rinunciare alla presenza del macchinista.
 
-Art. 78a42
+Art. 78a44
 
 Esame dei macchinisti
 
@@ -1529,13 +1536,13 @@ dell’Ufficio federale. A chi supera l’esame, l’Ufficio federale rilascia u
 caso, il certificato definisce la sezione della rete o l’utilizzazione per le quali l’esame
 è stato svolto.
 
-Art. 78b43
+Art. 78b45
 
 Obbligo di portare con sé il certificato
 
 I macchinisti sono tenuti a portare sempre con sé i certificati necessari.
 Scorta dei treni
-Art. 7944
+Art. 7946
 La scorta dei treni dipende dall’equipaggiamento tecnico dei veicoli, dalle caratteristiche della tratta e da eventuali bisogni supplementari del servizio. Essa è disciplinata dalle prescrizioni d’esercizio.
 Art. 80
 
@@ -1546,54 +1553,60 @@ Misure a favore dei viaggiatori
 anche di giorno al passaggio delle gallerie.
 2 I viaggiatori saranno informati tempestivamente su eventuali irregolarità del servizio.
 
-42
-43
+Capitolo 5: Disposizioni finali
+Art. 8147
+
+Disposizioni d’esecuzione
+
+Il Dipartimento emana le disposizioni d’esecuzione48.
+
 44
+45
+46
+47
+48
 
 Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
 Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
 Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
 1083).
+Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
+1083).
+RS 742.141.11
 
 23
 
 742.141.1
 
-Ferrovie
-
-Capitolo 5: Disposizioni finali
-Art. 8145
-
-Disposizioni d’esecuzione
-
-Il Dipartimento emana le disposizioni d’esecuzione46.
 Art. 82
+
+Ferrovie
 
 Diritto previgente: abrogazioni
 
 Sono abrogate:
 a.
 
-l’ordinanza del 19 marzo 192947 concernente la costruzione e l’esercizio
+l’ordinanza del 19 marzo 192949 concernente la costruzione e l’esercizio
 delle ferrovie secondarie svizzere;
 
 b.
 
-l’ordinanza del 12 novembre 192948 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
+l’ordinanza del 12 novembre 192950 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
 
 c.
 
-l’ordinanza del 14 luglio 191049 sulla manutenzione del materiale mobile
+l’ordinanza del 14 luglio 191051 sulla manutenzione del materiale mobile
 delle ferrovie svizzere principali;
 
 d.
 
-l’ordinanza del 19 febbraio 192950 che determina la velocità massima dei
+l’ordinanza del 19 febbraio 192952 che determina la velocità massima dei
 treni sulle ferrovie svizzere principali;
 
 e.
 
-l’ordinanza del 24 aprile 192951 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
+l’ordinanza del 24 aprile 192953 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
 
 Art. 83
 
@@ -1601,29 +1614,35 @@ Disposizioni transitorie
 
 1 Le costruzioni, gli impianti e i veicoli esistenti al momento dell’entrata in vigore
 
-della presente ordinanza dovranno essere adattati, per quanto necessario, alle prescrizioni della stessa o alle relative disposizioni d’esecuzione52, soltanto se motivi di
+della presente ordinanza dovranno essere adattati, per quanto necessario, alle prescrizioni della stessa o alle relative disposizioni d’esecuzione54, soltanto se motivi di
 sicurezza l’esigono in maniera perentoria.
 2 Gli adattamenti necessari vengono decisi dall’Ufficio federale entro un termine di
 due anni a decorrere dall’entrata in vigore della presente ordinanza, previa consultazione dell’impresa ferroviaria.
 
 3 I macchinisti che prima del 1° gennaio 1999 hanno sostenuto un esame che soddisfa i requisiti posti dalle FFS, ricevono un certificato secondo l’articolo 78a capoverso 2, gli altri macchinisti che prima del 1° gennaio 1999 hanno sostenuto un
-esame ne ricevono uno secondo il capoverso 3.53
+esame ne ricevono uno secondo il capoverso 3.55
+4 I veicoli che sono stati messi in esercizio in Svizzera prima del 1° gennaio 1999
 
-45
-46
-47
-48
-49
+sono considerati omologati e sono iscritti nel registro di cui all’articolo 8.56
+Art. 83a57
+
+Compiti in virtù della sovranità
+
+1 L’Ufficio federale può incaricare le Ferrovie federali svizzere di continuare ad as-
+
+solvere i compiti che queste hanno svolto secondo il diritto previgente, segnatamente
+nei settori della vigilanza tecnica, dell’approvazione dei piani per costruzioni e im49
 50
 51
 52
 53
+54
+55
+56
+57
 
 24
 
-Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999
-1083).
-RS 742.141.11
 [CS 7 121]
 [CS 7 43]
 [CS 7 84]
@@ -1631,22 +1650,14 @@ RS 742.141.11
 [CS 7 42]
 RS 742.141.11
 Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
+Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
+Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
 
 Costruzione ed esercizio
 
 742.141.1
 
-4 I veicoli che sono stati messi in esercizio in Svizzera prima del 1° gennaio 1999
-
-sono considerati omologati e sono iscritti nel registro di cui all’articolo 8.54
-Art. 83a55
-
-Compiti in virtù della sovranità
-
-1 L’Ufficio federale può incaricare le Ferrovie federali svizzere di continuare ad as-
-
-solvere i compiti che queste hanno svolto secondo il diritto previgente, segnatamente
-nei settori della vigilanza tecnica, dell’approvazione dei piani per costruzioni e impianti inclusi gli impianti elettrici, dell’ammissione di macchinisti e dei controlli degli impianti elettrici fino al 31 dicembre 1999. Per adempiere tali compiti, le FFS
+pianti inclusi gli impianti elettrici, dell’ammissione di macchinisti e dei controlli degli impianti elettrici fino al 31 dicembre 1999. Per adempiere tali compiti, le FFS
 non hanno diritto a un indennizzo della Confederazione.
 2 L’Ufficio federale può sottoporre i macchinisti di un’impresa ferroviaria a una for-
 
@@ -1661,26 +1672,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-54
-55
-
-Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
-Introdotto dal n. I dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
-
 25
 
 742.141.1
 
 Ferrovie
 
-Allegato 156
+Allegato 158
 (art. 18 e 47)
 
 Sagoma di spazio libero
 Sagoma di riferimento
 Definizioni
 
-56
+58
 
 26
 
@@ -1690,7 +1695,7 @@ Costruzione ed esercizio
 
 742.141.1
 
-Allegato 257
+Allegato 259
 (art. 8 cpv. 3)
 
 Segni che compongono la designazione del tipo
@@ -1742,7 +1747,7 @@ carri merci scoperti speciali, bagagliai scoperti
 carri merci coperti ordinari
 carri merci coperti speciali
 
-57
+59
 
 Introdotto dal n. II dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
 
