@@ -1,0 +1,74 @@
+---
+jurisdiction: "BE"
+number: "165.206"
+title: "Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental) und Xlll (Obersimmental - Saanen)"
+lang: "fr"
+version: "1997-01-01"
+source: "https://www.lexfind.ch/tolv/123488/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22223"
+format: "pdf"
+---
+
+165.206
+16 septembre 1996
+
+Règlement
+concernant les attributions des présidents et présidentes du tribunal
+des arrondissements judiciaires VI (Signau - Trachselwald), IX
+(Schwarzenburg - Seftigen), XI (Interlaken - Oberhasli), XII (Frutigen Niedersimmental) et XIII (Obersimmental - Gessenay)
+La Cour suprême du canton de Berne,
+en application de l'article 30, 2 e alinéa de la loi du 14 mars 1995 sur l'organisation des juridictions civile et
+pénale [RSB 161.1] (LOJ) et de l'article 14, 1 er alinéa du décret du 16 mars 1995 sur l'organisation des
+autorités judiciaires et du Ministère public [RSB 161.11] ,
+arrête:
+Article premier
+Les attributions des présidents et présidentes du tribunal des arrondissements judiciaires VI, IX, XI, XII et
+XIII sont réparties comme suit:
+A. Le président ou la présidente 1:
+1. préside le tribunal d'arrondissement;
+2. exerce les fonctions de juge unique en matière pénale pour la moitié des affaires;
+[Teneur du 29. 3. 1999]
+
+3. exerce les fonctions de juge unique en matière civile dans les litiges relevant de la
+compétence en dernier ressort du président du tribunal;
+4. traite les affaires de procédure sommaire ainsi que les affaires d'assistance judiciaire
+qui ne sont pas de la compétence du juge instructeur ou de la juge instructrice;
+5. exerce les fonctions d'autorité de première instance en matière de concordat.
+B. Le président ou la présidente 2:
+1. connaît des affaires civiles appelables y compris celles concernant le droit de la tutelle;
+2. dirige les tentatives de conciliation;
+3. exerce les fonctions de juge unique en matière pénale pour la moitié des affaires;
+[Teneur du 29. 3. 1999]
+
+4. traite les requêtes de preuve à futur à l'exception de celles qui sont de la compétence
+du juge instructeur ou de la juge instructrice;
+5. exécute les commissions rogatoires en matière civile;
+6. traite toutes les affaires qui ne sont pas expressément attribuées au président ou à la
+présidente 1.
+Art. 1a [Introduit le 29. 3. 1999]
+En cas de circonstances particulières, une réglementation différente est permise. Si cette dernière ne se
+limite pas à une période transitoire ou à certaines affaires, elle doit être approuvée par la Chambre de
+surveillance de la Cour suprême.
+Art. 2
+1 Le président ou la présidente responsable de la direction des affaires accomplit les tâches définies à
+
+l'article 15, 2 e alinéa du décret sur l'organisation des autorités judiciaires et du Ministère public [RSB
+161.11] .
+2 En cas de besoin, il ou elle sera déchargé(e) de certaines des tâches qui lui sont attribuées à l'article
+
+premier.
+3 Toute réglementation complémentaire est réservée. Celle-ci doit être approuvée par la Chambre de
+
+surveillance de la Cour suprême.
+Art. 3
+
+Le présent règlement entre en vigueur le 1 er janvier 1997.
+Berne, 16 septembre 1996
+Au nom de la Cour suprême
+du canton de Berne,
+le président: Naegeli
+le greffier: Scheurer
+Appendice
+16. 9. 1996 R ROB 96-77; en vigueur dès le 1. 1. 1997
+Modification
+29. 3. 1999 R ROB 99-33; en vigueur dès le 1. 6. 1999
