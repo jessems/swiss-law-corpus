@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2003-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20030911/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20030911-fr-pdf-a.pdf"
+version: "2003-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 27 janvier 2004)
+(Etat le 17 août 2004)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -30,7 +30,9 @@ rappelant aussi la décision II/5 du 17 novembre 1995 de la Conférence des Part
 la Convention demandant l’élaboration d’un protocole sur la prévention des risques
 biotechnologiques qui porterait expressément sur les mouvements transfrontières
 d’organismes vivants modifiés résultant de la biotechnologie moderne pouvant avoir
-des effets défavorables sur la conservation et l’utilisation durable de la diversité biologique, et qui envisagerait, en particulier, une procédure appropriée d’accord préalable en connaissance de cause,
+des effets défavorables sur la conservation et l’utilisation durable de la diversité
+biologique, et qui envisagerait, en particulier, une procédure appropriée d’accord
+préalable en connaissance de cause,
 réaffirmant l’approche de précaution consacrée par le Principe 15 de la Déclaration
 de Rio sur l’environnement et le développement,
 conscientes que la biotechnologie moderne se développe rapidement et que le grand
@@ -188,7 +190,8 @@ Art. 5
 Produits pharmaceutiques
 
 Nonobstant l’art. 4 et sans préjudice du droit des Parties de soumettre tout organisme
-vivant modifié à une évaluation des risques avant de prendre une décision concernant son importation, le présent Protocole ne s’applique pas aux mouvements transfrontières d’organismes vivants modifiés qui sont des produits pharmaceutiques destinés à l’homme relevant d’autres accords ou organismes internationaux pertinents.
+vivant modifié à une évaluation des risques avant de prendre une décision concernant son importation, le présent Protocole ne s’applique pas aux mouvements transfrontières d’organismes vivants modifiés qui sont des produits pharmaceutiques
+destinés à l’homme relevant d’autres accords ou organismes internationaux pertinents.
 Art. 6
 
 Transit et utilisations en milieu confiné
@@ -952,7 +955,9 @@ Art. 30
 Organes subsidiaires
 
 1. Tout organe subsidiaire créé par, ou en vertu de, la Convention peut, sur décision
-de la Conférence des Parties siégeant en tant que Réunion des Parties au présent Protocole, s’acquitter de fonctions au titre du Protocole, auquel cas la Réunion des Parties spécifie les fonctions exercées par cet organe.
+de la Conférence des Parties siégeant en tant que Réunion des Parties au présent
+Protocole, s’acquitter de fonctions au titre du Protocole, auquel cas la Réunion des
+Parties spécifie les fonctions exercées par cet organe.
 2. Les Parties à la Convention qui ne sont pas Parties au présent Protocole peuvent
 participer, en qualité d’observateur, aux travaux de toute réunion d’un organe subsidiaire du Protocole. Lorsqu’un organe subsidiaire de la Convention agit en tant
 qu’organe subsidiaire du Protocole, les décisions relevant du Protocole sont prises
@@ -1238,8 +1243,9 @@ consensus scientifiques la gravité d’un risque, l’absence de risque, ou l�
 d’un risque acceptable.
 5. Les risques associés aux organismes vivants modifiés ou aux produits qui en sont
 dérivés, à savoir le matériel transformé provenant d’organismes vivants modifiés qui
-contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne, devraient être considérés en regard
-des risques posés par les organismes récepteurs ou parents non modifiés dans le milieu récepteur potentiel probable.
+contient des combinaisons nouvelles décelables de matériel génétique réplicable
+obtenu par le recours à la biotechnologie moderne, devraient être considérés en regard des risques posés par les organismes récepteurs ou parents non modifiés dans le
+milieu récepteur potentiel probable.
 6. L’évaluation des risques devrait être effectuée au cas par cas. La nature et le degré de précision de l’information requise peuvent varier selon le cas, en fonction de
 l’organisme vivant modifié concerné, de son utilisation prévue et du milieu récepteur potentiel probable.
 Méthodes
@@ -1346,7 +1352,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d’application du protocole le 11 septembre 2003
+Champ d’application du protocole le 24 mai 2004
 Etats parties
 
 Ratification
@@ -1354,92 +1360,131 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Allemagne
+Antigua-et-Barbuda
+Arménie
 Autriche
+Bahamas
+Bangladesh
 Barbade
 Bélarus
+Belgique
+Belize
 Bhoutan
 Bolivie
 Botswana
+Brésil
 Bulgarie
 Burkina Faso
+Cambodge
 Cameroun
+Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
-Corée du Nord
+Corée (Nord)
 Croatie
 Cuba
 Danemarka
 Djibouti
+Egypte
+El Salvador
 Equateur
 Espagne
+Estonie
+Ethiopie
 Fidji
 France
 Ghana
+Grenade
+Hongrie
+Iles Marshall
 Inde
-Kenya
-Lesotho
-Libéria
-Luxembourg
-Malaisie
-Maldives
-Mali
-Marshall, Iles
-Maurice
-Mexique
-Moldova
-Mongolie
-Mozambique
-Nauru
-Nicaragua
-Nigéria
-Nioué
-Norvège
-Oman
-Ouganda
+Iran
+Irlande
 
+20 novembre
+10 septembre
+30 avril
 27 août
+15 janvier
+5 février
 6 septembre
 26 août
+15 avril
+12 février
 26 août
 22 avril
 11 juin
+24 novembre
 13 octobre
-8 août
+4 août
+17 septembre
 20 février
+5 décembre
 20 mai
 
+2003
+2003
+2004 A
 2002
+2004
+2004
 2002 A
 2002 A
+2004
+2004 A
 2002 A
 2002
 2002
+2003 A
 2000
 2003
+2003 A
 2003
+2003 A
 2003
 
+18 février
+9 décembre
+29 juillet
+11 septembre
+14 avril
+5 mai
+11 septembre
+11 septembre
+14 juillet
+12 mai
 11 septembre
 11 septembre
 11 septembre
-11 septembre
-11 septembre
-11 septembre
+22 février
 11 septembre
 2 novembre
+16 décembre
 11 septembre
+4 mars
 11 septembre
 
+2004
+2003
+2004
+2003
+2004
+2004
+2003
+2003
+2004
+2004
+2003
+2003
+2003
+2004
 2003
 2003
 2003
 2003
-2003
-2003
-2003
-2003
-2003
+2004
 2003
 
 27 août
@@ -1448,32 +1493,21 @@ Ouganda
 17 septembre
 27 août
 8 avril
+23 décembre
+26 septembre
 30 janvier
 16 janvier
+24 mars
+9 octobre
 5 juin
 7 avril
 30 mai
-17 janvier
-24 janvier
-20 septembre
-15 février
-28 août
-9 septembre
-3 septembre
-28 août
+5 février
+13 janvier
 27 janvier
-11 avril
-27 août
-4 mars
-22 juillet
-21 octobre
-12 novembre
-28 août
-15 juillet
-8 juillet
-10 mai
-11 avril
-30 novembre
+17 janvier
+20 novembre
+14 novembre
 
 2002
 2003
@@ -1482,31 +1516,20 @@ Ouganda
 2002
 2002 A
 2003
+2003
+2003
 2002
+2004
+2003
 2001
 2003
 2003 A
-2003
-2002
-2001 A
-2002 A
-2002
-2003
-2002 A
-2002
+2004
+2004
 2003 A
-2002 A
-2002
 2003
-2003 A
-2002
-2001 A
-2002
 2003
-2002 A
-2001
-2003 A
-2001
+2003
 
 11 septembre
 27 octobre
@@ -1514,18 +1537,206 @@ Ouganda
 11 septembre
 11 septembre
 11 septembre
+22 mars
+25 décembre
+11 septembre
+11 septembre
+22 juin
+7 janvier
 11 septembre
 11 septembre
 11 septembre
+5 mai
+12 avril
 11 septembre
 11 septembre
+18 février
+12 février
+
+2003
+2003
+2003
+2003
+2003
+2003
+2004
+2003
+2003
+2003
+2004
+2004
+2003
+2003
+2003
+2004
+2004
+2003
+2003
+2004
+2004
+
+27
+
+0.451.431
+
+Etats parties
+
+Protection de la nature et du paysage
+
+Ratification
+Adhésion (A)
+
+Italie
+24 mars
+Japon
+21 novembre
+Jordanie
+11 novembre
+Kenya
+24 janvier
+Kiribati
+20 avril
+Lesotho
+20 septembre
+Lettonie
+13 février
+Libéria
+15 février
+Lituanie
+7 novembre
+Luxembourg
+28 août
+Madagascar
+24 novembre
+Malaisie
+9 septembre
+Maldives
+3 septembre
+Mali
+28 août
+Maurice
+11 avril
+Mexique
+27 août
+Moldova
+4 mars
+Mongolie
+22 juillet
+Mozambique
+21 octobre
+Nauru
+12 novembre
+Nicaragua
+28 août
+Nigéria
+15 juillet
+Nioué
+8 juillet
+Norvège
+10 mai
+Oman
+11 avril
+Ouganda
+30 novembre
+Palaos
+13 juin
+Panama
+1er mai
+Paraguay
+10 mars
+Pays-Bas
+8 janvier
+Pérou
+14 avril
+Pologne
+10 décembre
+République tchèque
+8 octobre
+Roumanie
+30 juin
+Royaume-Uni
+19 novembre
+Saint-Kitts-et-Nevis
+23 mai
+Saint-Vincent-et-les Grenadines27 août
+Samoa
+30 mai
+Sénégal
+8 octobre
+Seychelles
+13 mai
+Slovaquie
+24 novembre
+Slovénie
+20 novembre
+Sri Lanka
+28 avril
+Suède
+8 août
+Suisse
+26 mars
+28
+
+Entrée en vigueur
+
+2004
+2003 A
+2003
+2002
+2004
+2001 A
+2004 A
+2002 A
+2003
+2002
+2003
+2003
+2002 A
+2002
+2002 A
+2002
+2003
+2003 A
+2002
+2001 A
+2002
+2003
+2002 A
+2001
+2003 A
+2001
+2003
+2002
+2004
+2002
+2004
+2003
+2001
+2003
+2003
+2001 A
+2003 A
+2002
+2003
+2004
+2003
+2002
+2004
+2002
+2002
+
+22 juin
+19 février
+9 février
 11 septembre
+19 juillet
 11 septembre
+13 mai
 11 septembre
+5 février
 11 septembre
-11 septembre
+22 février
 2 décembre
-11 septembre
 11 septembre
 11 septembre
 11 septembre
@@ -1540,7 +1751,37 @@ Ouganda
 11 septembre
 11 septembre
 11 septembre
+11 septembre
+11 septembre
+8 juin
+11 septembre
+13 juillet
+9 mars
+11 septembre
+28 septembre
+17 février
+11 septembre
+25 novembre
+11 septembre
+6 janvier
+11 août
+22 février
+11 septembre
+26 juillet
+11 septembre
+11 septembre
 
+2004
+2004
+2004
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2004
 2003
 2003
 2003
@@ -1558,129 +1799,110 @@ Ouganda
 2003
 2003
 2003
+2004
+2003
+2004
+2004
+2003
+2003
+2004
 2003
 2003
 2003
+2004
+2004
+2004
+2003
+2004
 2003
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-27
 
 0.451.431
 
-Protection de la nature et du paysage
+Prévention des risques biotechnologiques - Prot.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Palaos
-Panama
-Pays-Bas
-République tchèque
-Roumanie
-Saint-Kitts-et-Nevis
-Saint-Vincentet-les-Grenadines
-Samoa
-Slovénie
-Suède
-Suisse
+Syrie*
+Tadjikistan
 Tanzanie
+Tonga
 Trinité-et-Tobago
 Tunisie
+Turquie
 Ukraine
 Venezuela
+Vietnam
+Zambie
 
-13 juin
-1er mai
-8 janvier
-8 octobre
-30 juin
-23 mai
-
-2003
-2002
-2002
-2001
-2003
-2001 A
-
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-28 septembre
-11 septembre
-
-2003
-2003
-2003
-2003
-2003
-2003
-
-27 août
-30 mai
-20 novembre
-8 août
-26 mars
+1er avril
+12 février
 24 avril
+18 septembre
 5 octobre
 22 janvier
+24 octobre
 6 décembre
 13 mai
-
-2003 A
-2002
-2002
-2002
-2002
-2003 A
-2000 A
-2003
-2002 A
-2002
-
-25 novembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+21 janvier
+27 avril
 
 *
 
 a
 
-28
-
 Entrée en vigueur
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+2004 A
+2004 A
+2003 A
+2003 A
+2000 A
+2003
+2003
+2002 A
+2002
+2004 A
+2004 A
+
+30 juin
+12 mai
+11 septembre
+17 décembre
+11 septembre
+11 septembre
+24 janvier
+11 septembre
+11 septembre
+20 avril
+25 juillet
+
+2004
+2004
+2003
+2003
+2003
+2003
+2004
+2003
+2003
+2004
+2004
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
+Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
+Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux îles Féroé et au Groenland.
+
+29
+
+0.451.431
+
+30
+
+Protection de la nature et du paysage
