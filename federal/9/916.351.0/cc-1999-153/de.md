@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/153"
 title: "Verordnung vom 7. Dezember 1998 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft (Milchqualitätsverordnung, MQV)"
 short: "MQV"
 lang: "de"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20010415-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Qualitätskontrolle in der Milchwirtschaft
 916.351.0
 
 (Milchqualitätsverordnung, MQV)
-vom 7. Dezember 1998 (Stand am 15. Mai 2001)
+vom 7. Dezember 1998 (Stand am 18. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 11 Absätze 1 und 2, 44, 168 und 177
@@ -122,10 +122,17 @@ Qualitätssicherung genügt. Die Inspektionsstelle nach Artikel 9 führt die Zul
 4 Jeder Betrieb erhält mit der Betriebszulassung eine Zulassungsnummer, die auf den
 
 Produkten aufgeführt oder als Bescheinigung beigelegt sein muss.
-5 Das Bundesamt kann auch Betrieben eine Zulassungsnummer erteilen, die Ziegenoder Schafmilch verarbeiten oder Produkte aus solcher Milch bearbeiten, verarbeiten und an Wiederverkäuferinnen oder Wiederverkäufer veräussern, sofern die Anforderungen der Qualitätssicherung erfüllt sind und die Betriebe beabsichtigen,
-Milch dieser Tierarten oder daraus hergestellte Produkte zu exportieren.
+5 Das Bundesamt kann auch Betrieben eine Zulassungsnummer erteilen, die Büffel-,
+
+Ziegen- oder Schafmilch verarbeiten oder Produkte aus solcher Milch bearbeiten,
+verarbeiten oder an Wiederverkäuferinnen oder Wiederverkäufer veräussern, sofern
+die Anforderungen der Qualitätssicherung erfüllt sind und die Betriebe beabsichtigen, Milch dieser Tierarten oder daraus hergestellte Produkte zu exportieren.2
+2
 
 2
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1409).
 
 Milchqualitätsverordnung
 
@@ -208,7 +215,7 @@ ist.
 MIBD und den Behörden der Lebensmittelkontrolle sowie des Veterinärwesens,
 insbesondere die gegenseitige Information bei der Verfügung lebensmittelhygienischer Massnahmen.
 5 Die im Rahmen der Qualitätssicherung in den Milchproduktionsbetrieben notwendigen tierärztlichen Untersuchungen werden von den amtlichen Tierärztinnen und
-Tierärzten nach Artikel 302 der Tierseuchenverordnung vom 27. Juni 19952 durchgeführt. Das Bundesamt erlässt dazu Vorschriften technischer Art.3
+Tierärzten nach Artikel 302 der Tierseuchenverordnung vom 27. Juni 19953 durchgeführt. Das Bundesamt erlässt dazu Vorschriften technischer Art.4
 
 Art. 10
 
@@ -255,8 +262,8 @@ Rückstandsuntersuchungen
 
 Soweit es zur Sicherung der Ausfuhr von Milch und Milchprodukten erforderlich
 ist, führt das Bundesamt Untersuchungsprogramme für Rückstände durch.
-2
 3
+4
 
 4
 
@@ -306,7 +313,7 @@ Verhältnis zu anderen Erlassen
 
 1 Die Untersuchung der Milch und der Milchprodukte nach der Lebensmittelverord-
 
-nung vom 1. März 19954 wird von der in dieser Verordnung vorgesehenen Qualitätskontrolle nicht berührt.
+nung vom 1. März 19955 wird von der in dieser Verordnung vorgesehenen Qualitätskontrolle nicht berührt.
 2 Vorbehalten bleiben ferner die Anordnungen der kantonalen Veterinärbehörden.
 
 Art. 17
@@ -317,7 +324,7 @@ Verantwortung für die Durchführung der Qualitätskontrolle
 
 führen sie selber durch oder lassen sie durch eine andere Stelle durchführen.
 
-4
+5
 
 SR 817.02
 
@@ -339,13 +346,13 @@ beim Gefrierpunkt, die methodische Streuung in den Anforderungen berücksichtigt
 ist:
 Kriterium
 
-Methode
-
-Anforderung
-
 a.
 
+Methode
+
 Keimbelastung fluoreszenzoptische Zählung
+
+Anforderung
 
 < 200 000 Impulse/ml
 
@@ -373,7 +380,11 @@ Kryoskopie
 
 ≤ − 0,520 °C
 
+1bis Für rohe Büffel-, Ziegen- und Schafmilch für Betriebe, denen nach Artikel 5
+
+Absatz 5 eine Zulassungsnummer erteilt wurde, legt das Eidgenössische Volkswirtschaftsdepartement die Anforderungen fest.6
 2 Bei der Verwendung von indirekten Methoden zur Gefrierpunktsbestimmung ist
+
 die Kryoskopie die Referenzmethode.
 
 3. Abschnitt: Probenahme
@@ -391,18 +402,23 @@ reduziert sich diese Zahl entsprechend der Zahl der Monate ohne Verkehrsmilchpro
 nommen werden.
 3 Können für einen Beurteilungsmonat genommene Milchproben aus unabwendbaren technischen Gründen nicht untersucht oder Untersuchungen nicht oder nicht mit
 Sicherheit ausgewertet werden, so ist die Probenahme im betreffenden Monat zu
-wiederholen. Ist dies nicht mehr möglich, so können die Ersatzproben bis zum dritten Tag des nachfolgenden Monats genommen werden.
-4 Der MIBD sorgt dafür, dass die Sammlung und der Transport der Proben in die
-
-Untersuchungsstellen fachgerecht durchgeführt werden.
 
 6
 
+6
+
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1409).
+
 Milchqualitätsverordnung
 
-Art. 20
-
 916.351.0
+
+wiederholen. Ist dies nicht mehr möglich, so können die Ersatzproben bis zum dritten Tag des nachfolgenden Monats genommen werden.
+4 Der MIBD überwacht die Probenahme und sorgt für die fachgerechte Sammlung
+
+der Proben und deren Transport in die Untersuchungsstellen.7
+Art. 20
 
 Probenehmerinnen und Probenehmer
 
@@ -439,6 +455,9 @@ Weisungen der Zentralstelle
 
 Die Zentralstelle erlässt mit Genehmigung des Bundesamtes die Weisungen über die
 Durchführung der Qualitätskontrolle, insbesondere über:
+
+7
+
 a.
 
 die Durchführung der manuellen Probenahme;
@@ -456,6 +475,15 @@ d.
 
 die Ausbildung der Probenehmerinnen und Probenehmer;
 
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1409).
+
+7
+
+916.351.0
+
+Landwirtschaft
+
 e.
 
 die Probenlagerung und den Transport (Zeit, Temperatur);
@@ -471,12 +499,6 @@ die Mitteilung der Untersuchungsresultate;
 h.
 
 die Liefersperren und deren Aufhebung.
-
-7
-
-916.351.0
-
-Landwirtschaft
 
 5. Abschnitt: Versuche zur Weiterentwicklung der Qualitätskontrolle
 Art. 23
@@ -518,7 +540,14 @@ Art. 26
 Untersuchungs- und Beratungskosten
 
 Die Kosten für analytische Untersuchungen (Art. 6 Abs. 2 Bst. d) und für die Beratung auf Anfrage tragen die Auftraggeberinnen und Auftraggeber.
+
+8
+
+Milchqualitätsverordnung
+
 Art. 27
+
+916.351.0
 
 Beiträge an Personalkosten für die Beratung
 
@@ -527,15 +556,7 @@ Beiträge an Personalkosten für die Beratung
 Kosten des vom Bundesamt anerkannten minimalen Bedarfs der MIBD an Fachpersonal für Beratung und Weiterbildung (Art. 13) in den Bereichen der Verkehrsmilchproduktion, der Milchverarbeitung und der Käsereifung.
 2 Die Kosten, die nach dem Abzug des Bundesbeitrags und der Erträge aus Gebüh-
 
-ren für Beratungen verbleiben, tragen die Kantone und die Produzentinnen, Produ-
-
-8
-
-Milchqualitätsverordnung
-
-916.351.0
-
-zenten, Verarbeiterinnen, Verarbeiter sowie die Käsereifungsbetriebe oder ihre Organisationen. Die Kantone übernehmen mindestens die Hälfte.
+ren für Beratungen verbleiben, tragen die Kantone und die Produzentinnen, Produzenten, Verarbeiterinnen, Verarbeiter sowie die Käsereifungsbetriebe oder ihre Organisationen. Die Kantone übernehmen mindestens die Hälfte.
 Art. 28
 
 Festlegung der Bundesbeiträge
@@ -563,19 +584,12 @@ Verwaltungsmassnahmen
 
 1 Bei Verstössen gegen diese Verordnung oder ihre Ausführungsbestimmungen kann
 
-die Inspektionsstelle Verwaltungsmassnahmen nach Artikel 169 des Landwirtschaftsgesetzes5 verfügen.
+die Inspektionsstelle Verwaltungsmassnahmen nach Artikel 169 des Landwirtschaftsgesetzes8 verfügen.
 2 Die Inspektionsstelle kann Geräte, Hilfsstoffe und Arzneimittel, die nach dieser
 Verordnung oder ihren Ausführungsbestimmungen nicht verwendet werden dürfen,
 beschlagnahmen.
-3 Sofern die Bedingungen für die Betriebszulassung nicht eingehalten werden, jedoch eine Behebung der Mängel innert kurzer Frist möglich ist, kann die Inspektionsstelle die Zulassung nach Artikel 5 befristet entziehen.
-4 Sind die Bedingungen in anderer Weise nicht mehr erfüllt, so kann das Bundesamt
 
-die Zulassung entziehen.
-5 Die Untersuchungs-, die Kontroll- und die Verfahrenskosten werden den fehlbaren
-
-Betrieben ganz oder teilweise belastet.
-
-5
+8
 
 SR 910.1
 
@@ -583,9 +597,16 @@ SR 910.1
 
 916.351.0
 
-Art. 31
-
 Landwirtschaft
+
+3 Sofern die Bedingungen für die Betriebszulassung nicht eingehalten werden, jedoch eine Behebung der Mängel innert kurzer Frist möglich ist, kann die Inspektionsstelle die Zulassung nach Artikel 5 befristet entziehen.
+4 Sind die Bedingungen in anderer Weise nicht mehr erfüllt, so kann das Bundesamt
+
+die Zulassung entziehen.
+5 Die Untersuchungs-, die Kontroll- und die Verfahrenskosten werden den fehlbaren
+
+Betrieben ganz oder teilweise belastet.
+Art. 31
 
 Milchliefersperre
 
@@ -610,8 +631,10 @@ bei jedem Nachweis von Hemmstoffen.
 fersperre nach den Kriterien Keimbelastung und Zellzahl das schlechtere Resultat.
 3 Bei Produzentinnen und Produzenten, die vorübergehend keine Milch in Verkehr
 
-bringen, werden für die Verfügung der Milchliefersperre nur die Monate gewertet,
-für welche Untersuchungsresultate vorliegen. Es werden indessen nur Resultate berücksichtigt, die nicht länger als ein Jahr zurückliegen. Bei einem Bewirtschafterinnen- oder Bewirtschafterwechsel beginnt die Qualitätsbeurteilung neu.
+bringen oder bei denen die Verkehrsmilch trotz Ablieferung nicht untersucht wurde,
+werden für die Verfügung der Milchliefersperre nur die Monate gewertet, für welche
+Untersuchungsresultate vorliegen.9 Es werden indessen nur Resultate berücksichtigt,
+die nicht länger als ein Jahr zurückliegen. Bei einem Bewirtschafterinnen- oder Bewirtschafterwechsel beginnt die Qualitätsbeurteilung neu.
 4 Die Milchliefersperre wird auch verfügt, wenn eine Produzentin oder ein Produ-
 
 zent die Probenahme oder die Untersuchung der Milchprobe verunmöglicht.
@@ -627,6 +650,17 @@ Rechtsschutz
 
 halb von zehn Tagen bei der zuständigen Inspektionsstelle Einsprache erhoben werden.
 2 Gegen Einspracheentscheide kann innerhalb von 30 Tagen Beschwerde beim Bundesamt erhoben werden.
+
+9
+
+10
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1409).
+
+Milchqualitätsverordnung
+
+916.351.0
 
 7. Kapitel: Schlussbestimmungen
 Art. 33
@@ -647,4 +681,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
-10
+11
+
+916.351.0
+
+12
+
+Landwirtschaft
