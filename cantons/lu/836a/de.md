@@ -3,86 +3,74 @@ jurisdiction: "LU"
 number: "836a"
 title: "Verordnung über die Tuberkuloseschutzimpfung"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/58708/de"
+version: "1995-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/836a/versions/2222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11100"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung
-über die Tuberkuloseschutzimpfung
-vom 17. Dezember 1985 *
-Der Regierungsrat des Kantons Luzern,
-gestützt auf Art. 23 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember
-1970 1, Art. 1 der bundesrätlichen Verordnung über die kostenlosen Impfungen vom 22. Dezember 1976 2 und
+836a
 
-§ 60 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 3,
+Verordnung<br>über die Tuberkuloseschutzimpfung
+
+vom 17.12.1985 (Stand 01.07.1995)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf Art. 23 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970[^1], Art. 1 der bundesrätlichen Verordnung über die kostenlosen Impfungen vom 22. Dezember 1976[^2] und § 60 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^3],
+
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-§1
+###### § 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> In den Schulen werden Teste und Schutzimpfungen gegen die Tuberkulose auf der Grundlage der Freiwilligkeit durchgeführt.
 
-In den Schulen werden Teste und Schutzimpfungen gegen die Tuberkulose auf der Grundlage der Freiwilligkeit durchgeführt.
+###### § 2 Organisation
 
-§2
+<sup>1</sup> Der Kantonsarzt leitet die Teste und Impfungen gegen die Tuberkulose. Er erlässt die notwendigen Weisungen.
 
-Organisation
+<sup>2</sup> Die Teste und Impfungen in den Schulen werden von den Schulärzten durchgeführt.
 
-Der Kantonsarzt leitet die Teste und Impfungen gegen die Tuberkulose. Er erlässt die notwendigen
-Weisungen.
-1
+###### § 3 Impfung
 
-2
+<sup>1</sup> Getestet wird in den ersten Primar-, den zweiten Real-, Sekundar- und Gymnasialklassen.
 
-Die Teste und Impfungen in den Schulen werden von den Schulärzten durchgeführt.
+<sup>2</sup> Geimpft wird in den zweiten Real-, Sekundar- und Gymnasialklassen.
 
-§3
+###### § 4 Kosten
 
-Impfung
+<sup>1</sup> Die Kosten der Teste und Impfungen werden vom Kanton getragen.
 
-1
+###### § 5 Vollzug
 
-Getestet wird in den ersten Primar-, den zweiten Real-, Sekundar- und Gymnasialklassen.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement[^4] wird mit der Durchführung der Verordnung beauftragt.
 
-2
+###### § 6 Aufhebung bisherigen Rechts
 
-Geimpft wird in den zweiten Real-, Sekundar- und Gymnasialklassen.
+<sup>1</sup> Die Verordnung über die Tuberkuloseschutzimpfung vom 4. Juni 1973[^5] wird aufgehoben.
 
-§4
+###### § 7 Inkrafttreten
 
-Kosten
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1986 in Kraft. Sie ist zu veröffentlichen.
 
-Die Kosten der Teste und Impfungen werden vom Kanton getragen.
+G 1985 247
 
-§5
+# Änderungstabelle - nach Paragraf
 
-Vollzug
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.1985 | 01.01.1986 | Erstfassung | G 1985 247 |
 
-Das Sanitätsdepartement wird mit der Durchführung der Verordnung beauftragt.
+# Änderungstabelle - nach Beschlussdatum
 
-§6
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.1985 | 01.01.1986 | Erlass | Erstfassung | G 1985 247 |
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung über die Tuberkuloseschutzimpfung vom 4. Juni 1973 4 wird aufgehoben.
-
-§7
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1986 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 17. Dezember 1985
-
-Im Namen des Regierungsrates
-Der Schultheiss: Kennel
-Der Staatsschreiber: Schwegler
-
-* G 1985 247
-1 SR 818.101
-2 SR 818.138.1
-3 SRL Nr. 800
-4 V XVIII 672
+[^1]: SR 818.101
+[^2]: SR 818.138.1
+[^3]: SRL Nr. 800
+[^4]: Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+[^5]: V XVIII 672
