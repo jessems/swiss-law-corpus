@@ -1,0 +1,994 @@
+---
+jurisdiction: "CH"
+sr: "0.822.723.8"
+eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
+title: "Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi"
+lang: "fr"
+version: "2000-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20000817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20000817-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.822.723.8
+
+Convention no 138
+concernant l’âge minimum d’admission à l’emploi
+Conclue à Genève le 26 juin 1973
+Approuvée par l’Assemblée fédérale le 18 mars 19991
+Instrument de ratification déposé par la Suisse le 17 août 19992
+Entrée en vigueur pour la Suisse le 17 août 20003
+
+(Etat le 29 mai 2001)
+
+La Conférence générale de l’Organisation internationale du Travail,
+convoquée à Genève par le Conseil d’administration du Bureau international du
+Travail, et s’y étant réunie le 6 juin 1973, en sa cinquante-huitième session;
+après avoir décidé d’adopter diverses propositions relatives à l’âge minimum
+d’admission à l’emploi, question qui constitue le quatrième point à l’ordre du jour
+de la session;
+notant les termes de la convention sur l’âge minimum (industrie)4, 1919, de la convention sur l’âge minimum (travail maritime), 1920, de la convention sur l’âge minimum (agriculture), 1921, de la convention sur l’âge minimum (soutiers et chauffeurs)5, 1921, de la convention sur l’âge minimum (travaux non industriels), 1932,
+de la convention (révisée) sur l’âge minimum (travail maritime)6, 1936, de la convention (révisée) de l’âge minimum (industrie), 1937, de la convention (révisée) sur
+l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge minimum
+(pêcheurs), 1959, et de la convention sur l’âge minimum (travaux souterrains)7,
+1965;
+considérant que le moment est venu d’adopter un instrument général sur ce sujet, qui
+devrait graduellement remplacer les instruments existants applicables à des secteurs
+économiques limités, en vue de l’abolition totale du travail des enfants;
+après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
+adopte, ce vingt-sixième jour de juin mil neuf cent soixante-treize, la convention ciaprès, qui sera dénommée Convention sur l’âge minimum, 1973:
+RO 2001 1427; FF 1999 475
+1
+RO 2001 1426
+2
+Lors de la ratification, la Suisse a dénoncé les Conventions OIT suivantes, avec effet le
+17 août 2000:
+Conv. no 58 (révisée) sur l’âge minimum (travail maritime) du 24 oct. 1936
+[RO 1960 508, 1962 1403 1404 art. 1]
+Conv. no 123 sur l’âge minimum (travaux souterrains) du 22 juin 1965 [RO 1968 175]
+3
+L’entrée en vigueur entraîne la dénonciation immédiate des Conventions OIT suivantes:
+Conv. no 5 sur l’âge minimum (industrie) du 28 nov. 1919
+[RS 14 8; 1962 1403 1404 art. 1]
+Conv. no 15 sur l’âge minimum (soutiers et chauffeurs) du 11 nov. 1921
+[RO 1960 498, 1962 1403 1404 art. 1]
+4
+[RS 14 8; 1962 1403 1404 art. 1]
+5
+[RO 1960 498, 1962 1403 1404 art. 1]
+6
+[RO 1960 508, 1962 1403 1404 art. 1]
+7
+[RO 1968 175]
+
+1
+
+0.822.723.8
+
+Protection des travailleurs
+
+Art. 1
+Tout Membre pour lequel la présente Convention est en vigueur s’engage à poursuivre une politique nationale visant à assurer l’abolition effective du travail des enfants et à élever progressivement l’âge minimum d’admission à l’emploi ou au travail à un niveau permettant aux adolescents d’atteindre le plus complet développement physique et mental.
+Art. 2
+1. Tout Membre qui ratifie la présente Convention devra spécifier, dans une déclaration annexée à sa ratification, un âge minimum d’admission à l’emploi ou au travail sur son territoire et dans les moyens de transport immatriculés sur son territoire;
+sous réserve des dispositions des art. 4 à 8 de la présente Convention, aucune personne d’un âge inférieur à ce minimum ne devra être admis à l’emploi ou au travail
+dans une profession quelconque.
+2. Tout Membre ayant ratifié la présente Convention pourra, par la suite, informer le
+Directeur général du Bureau international du Travail, par de nouvelles déclarations,
+qu’il relève l’âge minimum spécifié précédemment.
+3. L’âge minimum spécifié conformément au par. 1 du présent article ne devra pas
+être inférieur à l’âge auquel cesse la scolarité obligatoire, ni en tout cas à quinze ans.
+4. Nonobstant les dispositions du par. 3 du présent article, tout Membre dont
+l’économie et les institutions scolaires ne sont pas suffisamment développées pourra,
+après consultation des organisations d’employeurs et de travailleurs intéressées, s’il
+en existe, spécifier, en une première étape, un âge minimum de quatorze ans.
+5. Tout Membre qui aura spécifié un âge minimum de quatorze ans en vertu du paragraphe précédent devra, dans le rapport qu’il est tenu de présenter au titre de l’art.
+22 de la Constitution de l’Organisation internationale du Travail8, déclarer:
+a)
+
+soit que le motif de sa décision persiste;
+
+b)
+
+soit qu’il renonce à se prévaloir du par. 4 ci-dessus à partir d’une date déterminée.
+
+Art. 3
+1. L’âge minimum d’admission à tout type d’emploi ou de travail qui, par sa nature
+ou les conditions dans lesquelles il s’exerce, est susceptible de compromettre la
+santé, la sécurité ou la moralité des adolescents ne devra pas être inférieur à dix-huit
+ans.
+2. Les types d’emploi ou de travail visés au par. 1 ci-dessus seront déterminés par la
+législation nationale ou l’autorité compétente, après consultation des organisations
+d’employeurs et de travailleurs intéressées, s’il en existe.
+3. Nonobstant les dispositions du par. 1 ci-dessus, la législation nationale ou
+l’autorité compétente pourra, après consultation des organisations d’employeurs et
+8
+
+2
+
+RS 0.820.1
+
+Age minimum d'admission à l'emploi - Convention no 138
+
+0.822.723.8
+
+de travailleurs intéressées, s’il en existe, autoriser l’emploi ou le travail d’adolescents dès l’âge de seize ans à condition que leur santé, leur sécurité et leur moralité
+soient pleinement garanties et qu’ils aient reçu, dans la branche d’activité correspondante, une instruction spécifique et adéquate ou une formation professionnelle.
+Art. 4
+1. Pour autant que cela soit nécessaire et après avoir consulté les organisations
+d’employeurs et de travailleurs intéressées, s’il en existe, l’autorité compétente pourra ne pas appliquer la présente Convention à des catégories limitées d’emploi ou de
+travail lorsque l’application de la présente Convention à ces catégories soulèverait
+des difficultés d’exécution spéciales et importantes.
+2. Tout Membre qui ratifie la présente Convention devra, dans le premier rapport sur
+l’application de celle-ci qu’il est tenu de présenter au titre de l’art. 22 de la Constitution de l’Organisation internationale du Travail9, indiquer, avec motifs à l’appui,
+les catégories d’emploi qui auraient été l’objet d’une exclusion au titre du par. 1 du
+présent article, et exposer, dans ses rapports ultérieurs, l’état de sa législation et de
+sa pratique quant à ces catégories, en précisant dans quelle mesure il a été donné
+effet ou il est proposé de donner effet à la présente Convention à l’égard desdites
+catégories.
+3. Le présent article n’autorise pas à exclure du champ d’application de la présente
+Convention les emplois ou travaux visés à l’art. 3.
+Art. 5
+1. Tout Membre dont l’économie et les services administratifs n’ont pas atteint un
+développement suffisant pourra, après consultation des organisations d’employeurs
+et de travailleurs intéressées, s’il en existe, limiter, en une première étape, le champ
+d’application de la présente Convention.
+2. Tout Membre qui se prévaut du par. 1 du présent article devra spécifier, dans une
+déclaration annexée à sa ratification, les branches d’activité économique ou les types
+d’entreprises auxquels s’appliqueront les dispositions de la présente Convention.
+3. Le champ d’application de la présente Convention devra comprendre au moins:
+les industries extractives; les industries manufacturières; le bâtiment et les travaux
+publics; l’électricité, le gaz et l’eau; les services sanitaires; les transports, entrepôts
+et communications; les plantations et autres entreprises agricoles exploitées principalement à des fins commerciales, à l’exclusion des entreprises familiales ou de petites dimensions produisant pour le marché local et n’employant pas régulièrement
+des travailleurs salariés.
+4. Tout Membre ayant limité le champ d’application de la convention en vertu du
+présent article:
+a)
+
+9
+10
+
+devra indiquer, dans les rapports qu’il est tenu de présenter au titre de l’art.
+22 de la Constitution de l’Organisation internationale du Travail10, la situa-
+
+RS 0.820.1
+RS 0.820.1
+
+3
+
+0.822.723.8
+
+Protection des travailleurs
+
+tion générale de l’emploi ou du travail des adolescents et des enfants dans
+les branches d’activité qui sont exclues du champ d’application de la présente Convention ainsi que tout progrès réalisé en vue d’une plus large application des dispositions de la convention;
+b)
+
+pourra, en tout temps, étendre le champ d’application de la convention par
+une déclaration adressée au Directeur général du Bureau international du
+Travail.
+
+Art. 6
+La présente Convention ne s’applique ni au travail effectué par des enfants ou des
+adolescents dans des établissements d’enseignement général, dans des écoles professionnelles ou techniques ou dans d’autres institutions de formation professionnelle,
+ni au travail effectué par des personnes d’au moins quatorze ans dans des entreprises, lorsque ce travail est accompli conformément aux conditions prescrites par
+l’autorité compétente après consultation des organisations d’employeurs et de travailleurs intéressées, s’il en existe, et qu’il fait partie intégrante:
+a)
+
+soit d’un enseignement ou d’une formation professionnelle dont la responsabilité incombe au premier chef à une école ou à une institution de formation professionnelle;
+
+b)
+
+soit d’un programme de formation professionnelle approuvé par l’autorité
+compétente et exécuté principalement ou entièrement dans une entreprise;
+
+c)
+
+soit d’un programme d’orientation destiné à faciliter le choix d’une profession ou d’un type de formation professionnelle.
+
+Art. 7
+1. La législation nationale pourra autoriser l’emploi à des travaux légers des personnes de treize à quinze ans ou l’exécution, par ces personnes, de tels travaux, à condition que ceux-ci:
+a)
+
+ne soient pas susceptibles de porter préjudice à leur santé ou à leur développement;
+
+b)
+
+ne soient pas de nature à porter préjudice à leur assiduité scolaire, à leur
+participation à des programmes d’orientation ou de formation professionnelles approuvés par l’autorité compétente ou à leur aptitude à bénéficier de
+l’instruction reçue.
+
+2. La législation nationale pourra aussi, sous réserve des conditions prévues aux al.
+a) et b) du par. 1 ci-dessus, autoriser l’emploi ou le travail des personnes d’au moins
+quinze ans qui n’ont pas encore terminé leur scolarité obligatoire.
+3. L’autorité compétente déterminera les activités dans lesquelles l’emploi ou le travail pourra être autorisé conformément au par. 1 et 2 du présent article et prescrira la
+durée, en heures, et les conditions de l’emploi ou du travail dont il s’agit.
+4. Nonobstant les dispositions des par. 1 et 2 du présent article, un Membre qui a
+fait usage des dispositions du par. 4 de l’art. 2 peut, tant qu’il s’en prévaut, substi-
+
+4
+
+Age minimum d'admission à l'emploi - Convention no 138
+
+0.822.723.8
+
+tuer les âges de douze et quatorze ans aux âges de treize et quinze ans indiqués au
+par. 1 et l’âge de quatorze ans à l’âge de quinze ans indiqué au par. 2 du présent article.
+Art. 8
+1. Après consultation des organisations d’employeurs et de travailleurs intéressées,
+s’il en existe, l’autorité compétente pourra, en dérogation à l’interdiction d’emploi
+ou de travail prévue à l’art. 2 de la présente Convention, autoriser, dans des cas individuels, la participation à des activités telles que des spectacles artistiques.
+2. Les autorisations ainsi accordées devront limiter la durée en heure de l’emploi ou
+du travail autorisés et en prescrire les conditions.
+Art. 9
+1. L’autorité compétente devra prendre toutes les mesures nécessaires, y compris des
+sanctions appropriées, en vue d’assurer l’application effective des dispositions de la
+présente Convention.
+2. La législation nationale ou l’autorité compétente devra déterminer les personnes
+tenues de respecter les dispositions donnant effet à la convention.
+3. La législation nationale ou l’autorité compétente devra prescrire les registres ou
+autres documents que l’employeur devra tenir et conserver à disposition; ces registres ou documents devront indiquer le nom et l’âge ou la date de naissance, dûment
+attestés dans la mesure du possible, des personnes occupées par lui ou travaillant
+pour lui et dont l’âge est inférieur à dix-huit ans.
+Art. 10
+1. La présente Convention porte révision de la convention sur l’âge minimum (industrie), 1919, de la convention sur l’âge minimum (travail maritime), 1920, de la
+convention sur l’âge minimum (agriculture), 1921, de la convention sur l’âge minimum (soutiers et chauffeurs), 1921, de la convention sur l’âge minimum (travaux
+non industriels), 1932, de la convention (révisée) sur l’âge minimum (travail maritime), 1936, de la convention (révisée) de l’âge minimum (industrie), 1937, de la
+convention (révisée) sur l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge minimum (pêcheurs), 1959, et de la convention sur l’âge minimum
+(travaux souterrains), 1965, dans les conditions fixées ci-après.
+2. L’entrée en vigueur de la présente Convention ne ferme pas à une ratification ultérieure la convention (révisée) sur l’âge minimum (travail maritime), 1936, la convention (révisée) de l’âge minimum (industrie), 1937, la convention (révisée) sur
+l’âge minimum (travaux non industriels), 1937, la convention sur l’âge minimum
+(pêcheurs), 1959, et la convention sur l’âge minimum (travaux souterrains), 1965.
+3. La convention sur l’âge minimum (industrie), 1919, la convention sur l’âge minimum (travail maritime), 1920, la convention sur l’âge minimum (agriculture),
+1921, et la convention sur l’âge minimum (soutiers et chauffeurs), 1921, seront fermées à toute ratification ultérieure lorsque tous les Etats Membres parties à ces con5
+
+0.822.723.8
+
+Protection des travailleurs
+
+ventions consentiront à cette fermeture, soit en ratifiant la présente Convention, soit
+par une déclaration communiquée au Directeur général du Bureau international du
+Travail.
+4. Dès l’entrée en vigueur de la présente Convention:
+
+6
+
+a)
+
+le fait qu’un Membre partie à la convention (révisée) de l’âge minimum (industrie), 1937, accepte les obligations de la présente Convention et fixe,
+conformément à l’art. 2 de la présente Convention, un âge minimum d’au
+moins quinze ans entraîne de plein droit la dénonciation immédiate de la
+convention (révisée) de l’âge minimum (industrie), 1937;
+
+b)
+
+le fait qu’un Membre partie à la convention sur l’âge minimum (travaux non
+industriels), 1932, accepte les obligations de la présente Convention pour les
+travaux non industriels au sens de ladite convention entraîne de plein droit la
+dénonciation immédiate de la convention sur l’âge minimum (travaux non
+industriels), 1932;
+
+c)
+
+le fait qu’un Membre partie à la convention (révisée) sur l’âge minimum
+(travaux non industriels), 1937, accepte les obligations de la présente Convention pour les travaux non industriels au sens de ladite convention et fixe,
+conformément à l’art. 2 de la présente Convention, un âge minimum d’au
+moins quinze ans entraîne de plein droit la dénonciation immédiate de la
+convention (révisée) sur l’âge minimum (travaux non industriels), 1937;
+
+d)
+
+le fait qu’un Membre partie à la convention (révisée) sur l’âge minimum
+(travail maritime), 1936, accepte les obligations de la présente Convention
+pour le travail maritime et, soit fixe, conformément à l’art. 2 de la présente
+Convention, un âge minimum d’au moins quinze ans, soit précise que l’art. 3
+de la présente Convention s’applique au travail maritime, entraîne de plein
+droit la dénonciation immédiate de la convention (révisée) sur l’âge minimum (travail maritime), 1936;
+
+e)
+
+le fait qu’un Membre partie à la convention sur l’âge minimum (pêcheurs),
+1959, accepte les obligations de la présente Convention pour la pêche maritime et, soit fixe, conformément à l’art. 2 de la présente Convention, un âge
+minimum d’au moins quinze ans, soit précise que l’art. 3 de la présente
+Convention s’applique à la pêche maritime, entraîne de plein droit la dénonciation immédiate de la convention sur l’âge minimum (pêcheurs), 1959;
+
+f)
+
+le fait qu’un Membre partie à la convention sur l’âge minimum (travaux
+souterrains), 1965, accepte les obligations de la présente Convention et, soit
+fixe, conformément à l’art. 2 de la présente Convention, un âge minimum au
+moins égal à celui qu’il avait spécifié en exécution de la convention de
+1965, soit précise qu’un tel âge s’applique, conformément à l’art. 3 de la
+présente Convention, aux travaux souterrains, entraîne de plein droit la dénonciation immédiate de la convention sur l’âge minimum (travaux souterrains), 1965.
+
+Age minimum d'admission à l'emploi - Convention no 138
+
+0.822.723.8
+
+5. Dès l’entrée en vigueur de la présente Convention:
+a)
+
+l’acceptation des obligations de la présente Convention entraîne la dénonciation de la convention sur l’âge minimum (industrie), 1919, en application
+de son art. 12;
+
+b)
+
+l’acceptation des obligations de la présente Convention pour l’agriculture
+entraîne la dénonciation de la convention sur l’âge minimum (agriculture),
+1921, en application de son art. 9;
+
+c)
+
+l’acceptation des obligations de la présente Convention pour le travail maritime entraîne la dénonciation de la convention sur l’âge minimum (travail
+maritime), 1920, en application de son art. 10, et de la convention sur l’âge
+minimum (soutiers et chauffeurs), 1921, en application de son art. 12.
+
+Art. 11
+Les ratifications formelles de la présente Convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
+Art. 12
+1. La présente Convention ne liera que les Membres de l’Organisation internationale
+du Travail dont la ratification aura été enregistrée par le Directeur général.
+2. Elle entrera en vigueur douze mois après que les ratifications de deux Membres
+auront été enregistrées par le Directeur général.
+3. Par la suite, cette convention entrera en vigueur pour chaque Membre douze mois
+après la date où sa ratification aura été enregistrée.
+Art. 13
+1. Tout Membre ayant ratifié la présente Convention peut la dénoncer à l’expiration
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+avoir été enregistrée.
+2. Tout Membre ayant ratifié la présente Convention qui, dans le délai d’une année
+après l’expiration de la période de dix années mentionnée au paragraphe précédent,
+ne fera pas usage de la faculté de dénonciation prévue par le présent article sera lié
+pour une nouvelle période de dix années et, par la suite, pourra dénoncer la présente
+Convention à l’expiration de chaque période de dix années dans les conditions prévues au présent article.
+Art. 14
+1. Le Directeur général du Bureau international du Travail notifiera à tous les Membres de l’Organisation internationale du Travail l’enregistrement de toutes les ratifications et dénonciations qui lui seront communiquées par les Membres de l’Organisation.
+7
+
+0.822.723.8
+
+Protection des travailleurs
+
+2. En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième ratification qui lui aura été communiquée, le Directeur général appellera l’attention des
+Membres de l’Organisation sur la date à laquelle la présente Convention entrera en
+vigueur.
+Art. 15
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’art.
+102 de la Charte des Nations Unies, des renseignements complets au sujet de toutes
+ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
+aux articles précédents.
+Art. 16
+Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
+de la présente Convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
+Conférence la question de sa révision totale ou partielle.
+Art. 17
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente Convention, et à moins que la nouvelle convention ne
+dispose autrement:
+a)
+
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 13 ci-dessus, dénonciation immédiate de la présente Convention, sous réserve que la nouvelle convention
+portant révision soit entrée en vigueur;
+
+b)
+
+à partir de la date de l’entrée en vigueur de la nouvelle convention portant
+révision, la présente Convention cesserait d’être ouverte à la ratification des
+Membres.
+
+2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
+portant révision.
+Art. 18
+Les versions française et anglaise du texte de la présente Convention font également
+foi.
+(Suivent les signatures)
+
+Champ d’application de la convention le 1er avril 2001
+
+8
+
+Age minimum d'admission à l'emploi - Convention no 138
+
+Etats parties
+
+Ratification
+Succession (S)
+
+Afrique du Sud1
+Albanie2
+Algérie2
+Allemagne1
+Antigua et Barbuda2
+Argentine3
+Azerbaïdjan2
+Barbade1
+Bélarus2
+Belgique1
+Belize3
+Bolivie3
+Bosnie et Herzégovine1
+Botswana3
+Bulgarie2
+Burkina Faso1
+Cambodge3
+Chili1
+Chine2
+Hong Kong1 4 *
+Macao2 5
+Chypre1
+Congo3
+Corée (Sud)1
+Costa Rica1
+Croatie1
+Cuba1
+Danemark1 6
+Dominique1
+Egypte3
+El Salvador3
+Emirats arabes unis1
+Erythrée3
+Espagne1
+Ethiopie3
+Finlande1
+
+30 mars
+16 février
+30 avril
+8 avril
+17 mars
+11 novembre
+19 mai
+4 janvier
+3 mai
+19 avril
+6 mars
+11 juin
+2 juin
+5 juin
+23 avril
+11 février
+23 août
+1er février
+28 avril
+28 avril
+6 octobre
+2 octobre
+26 novembre
+28 janvier
+11 juin
+8 octobre
+7 mars
+13 novembre
+27 septembre
+9 juin
+23 janvier
+2 octobre
+22 février
+16 mai
+27 mai
+13 janvier
+
+0.822.723.8
+
+Entrée en vigueur
+
+2000
+1998
+1984
+1976
+1983
+1996
+1992
+2000
+1979
+1988
+2000
+1997
+1993
+1997
+1980
+1999
+1999
+1999
+1999
+1999
+2000
+1997
+1999
+1999
+1976
+1991 S
+1975
+1997
+1983
+1999
+1996
+1998
+2000
+1977
+1999
+1976
+
+30 mars
+16 février
+30 avril
+8 avril
+17 mars
+11 novembre
+19 mai
+4 janvier
+3 mai
+19 avril
+6 mars
+11 juin
+2 juin
+5 juin
+23 avril
+11 février
+23 août
+1er février
+28 avril
+28 avril
+6 octobre
+2 octobre
+26 novembre
+28 janvier
+11 juin
+8 octobre
+19 juin
+13 novembre
+27 septembre
+9 juin
+23 janvier
+2 octobre
+22 février
+16 mai
+27 mai
+13 janvier
+
+2001
+1999
+1985
+1977
+1984
+1997
+1993
+2001
+1980
+1989
+2001
+1998
+1994
+1998
+1981
+2000
+2000
+2000
+2000
+2000
+2000
+1998
+2000
+2000
+1977
+1991
+1976
+1998
+1984
+2000
+1997
+1999
+2001
+1978
+2000
+1977
+
+1
+2
+3
+4
+5
+6
+
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
+Applicable avec modification.
+Applicable sans modification.
+Non applicable aux îles Féroé et à Groenland.
+* Réserves et déclaration, voir ci-après.
+
+France1
+
+13 juillet
+
+1990
+
+13 juillet
+
+1991
+
+9
+
+0.822.723.8
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Succession (S)
+
+Géorgie2
+Grèce2
+Guatemala3
+Guinée équatoriale3
+Guyane2
+Honduras3
+Hongrie1
+Indonésie2
+Iraq2
+Irlande1
+Islande2
+Israël2
+Italie2
+Jordanie1
+Kenya1
+Kirghizistan1
+Koweït2
+Libye2
+Lituanie1
+Luxembourg2
+Macédoine2
+Malaisie2
+Malawi3
+Malte1
+Maroc2
+Maurice2
+Moldova1
+Népal3
+Nicaragua3
+Niger3
+Norvège2
+Pays-Bas2
+Aruba3 4
+Philippines2
+Pologne2
+Portugal1
+République dominicaine3 *
+
+23 septembre
+14 mars
+27 avril
+12 juin
+15 avril
+9 juin
+28 mai
+7 juin
+13 février
+22 juin
+6 décembre
+21 juin
+28 juillet
+23 mars
+9 avril
+31 mars
+15 novembre
+19 juin
+22 juin
+24 mars
+17 novembre
+9 septembre
+19 novembre
+9 juin
+6 janvier
+30 juillet
+21 septembre
+30 mai
+2 novembre
+4 décembre
+8 juillet
+14 septembre
+24 mars
+4 juin
+22 mars
+20 mai
+15 juin
+
+Entrée en vigueur
+
+1996
+1986
+1990
+1985
+1998
+1980
+1998
+1999
+1985
+1978
+1999
+1979
+1981
+1998
+1979
+1992
+1999
+1975
+1998
+1977
+1991 S
+1997
+1999
+1988
+2000
+1990
+1999
+1997
+1981
+1978
+1980
+1976
+1987
+1998
+1978
+1998
+1999
+
+23 septembre
+14 mars
+27 avril
+12 juin
+15 avril
+9 juin
+28 mai
+7 juin
+13 février
+22 juin
+6 décembre
+21 juin
+28 juillet
+23 mars
+9 avril
+31 mars
+15 novembre
+19 juin
+22 juin
+24 mars
+17 novembre
+9 septembre
+19 novembre
+9 juin
+6 janvier
+30 juillet
+21 septembre
+30 mai
+2 novembre
+4 décembre
+8 juillet
+14 septembre
+28 mars
+4 juin
+22 mars
+20 mai
+15 juin
+
+1997
+1987
+1991
+1986
+1999
+1981
+1999
+2000
+1986
+1979
+2000
+1980
+1982
+1999
+1980
+1993
+2000
+1976
+1999
+1978
+1991
+1998
+2000
+1989
+2001
+1991
+2000
+1998
+1982
+1979
+1981
+1977
+1987
+1999
+1979
+1999
+2000
+
+1
+2
+3
+4
+
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
+Non applicable aux îles Féroé et à Groenland.
+* Réserves et déclaration, voir ci-après.
+
+Roumanie1
+10
+
+19 novembre
+
+1975
+
+19 novembre
+
+1976
+
+Age minimum d'admission à l'emploi - Convention no 138
+
+Etats parties
+
+Ratification
+Succession (S)
+
+Russie1
+Rwanda2
+Saint-Marin1
+Sénégal3
+Seychelles3
+Slovaquie3
+Slovénie3
+Sri Lanka2
+Suède3
+Suisse3 *
+Tadjikistan1
+Tanzanie2
+Togo2
+Tunisie1
+Turquie3
+Ukraine1
+Uruguay3
+Venezuela2
+Yougoslavie3
+Zambie3
+
+3 mai
+15 avril
+1er février
+15 décembre
+7 mars
+29 septembre
+29 mai
+11 février
+23 avril
+17 août
+26 novembre
+16 décembre
+16 mars
+19 octobre
+30 octobre
+3 mai
+2 juin
+15 juillet
+6 décembre
+9 février
+
+0.822.723.8
+
+Entrée en vigueur
+
+1979
+1981
+1995
+1999
+2000
+1997
+1992
+2000
+1990
+1999
+1993
+1998
+1984
+1995
+1998
+1979
+1977
+1987
+1983
+1976
+
+3 mai
+15 avril
+1er février
+15 décembre
+7 mars
+29 septembre
+29 mai
+11 février
+23 avril
+17 août
+26 novembre
+16 décembre
+16 mars
+19 octobre
+30 octobre
+3 mai
+2 juin
+15 juillet
+6 décembre
+9 février
+
+1980
+1982
+1996
+2000
+2001
+1998
+1993
+2001
+1991
+2000
+1994
+1999
+1985
+1996
+1999
+1980
+1978
+1988
+1984
+1977
+
+1
+2
+3
+
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
+* Réserves et déclaration, voir ci-après.
+
+11
+
+0.822.723.8
+
+Protection des travailleurs
+
+Réserves et déclarations
+Chine: Hong Kong
+Les modifications au titre de l’art. 3 de la convention sont les suivantes:
+1)
+
+Avec l’autorisation écrite du Commissaire au travail, les personnes ayant
+atteint l’âge de 15 ans, bien qu’âgées de moins de 16 ans, pourront exercer
+un métier dangereux, tel que défini par l’Ordonnance sur les fabriques et les
+entreprises industrielles, et pourront actionner les machines à travailler le
+bois.
+
+2)
+
+Avec l’autorisation écrite de la Commission des licences, les personnes
+ayant atteint l’âge de 15 ans, bien qu’âgées de moins de 16 ans, pourront
+être employées par, ou dans, les établissements dotés d’une licence de vente
+d’alcool pour consommation sur place entre 6 heures et 22 heures.
+
+République dominicaine
+Le champ d’application de la convention est limité à l’industrie ou aux activités
+économiques énumérées à l’art. 5, par. 3. L’emploi de personnes âgées de 12 à 14
+ans pour des travaux légers est autorisé dans les conditions prévues par l’art. 7,
+par. 4.
+Suisse
+L’âge minimum applicable aux travaux souterrains en vertu de l’art. 3 de la convention est de 19 ans révolus et de 20 ans révolus pour les apprentis.
+
+12
