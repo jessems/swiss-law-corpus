@@ -1,0 +1,96 @@
+---
+jurisdiction: "SZ"
+number: "362.313"
+title: "Regierungsratsbeschluss über die Errichtung der Regionalstelle Schwyz für die Eingliederung Invalider in das Erwerbsleben"
+lang: "de"
+version: "1988-01-01"
+source: "https://www.lexfind.ch/tolv/83796/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16969"
+format: "pdf"
+---
+
+362.313
+Regierungsratsbeschluss über die Errichtung der Regionalstelle Schwyz für die
+1
+Eingliederung Invalider in das Erwerbsleben
+(Vom 2. Juni 1987)
+
+Der Regierungsrat des Kantons Schwyz,
+2
+
+gestützt auf Artikel 61 des Bundesgesetzes über die Invalidenversicherung und
+§ 3 des Einführungsgesetzes zum Bundesgesetz über die Invalidenversiche3
+rung ,
+
+beschliesst:
+§1
+1
+
+Der Kanton Schwyz errichtet eine Regionalstelle für die Eingliederung Behinderter in das Erwerbsleben (im folgenden Regionalstelle genannt) mit Sitz in
+Schwyz. Sie ist ein Organ der Versicherung.
+2
+Ihre Aufgaben richten sich nach Artikel 63 des Bundesgesetzes (IVG) und
+Artikel 62 der Vollzugsverordnung (lVV).
+3
+Der örtliche Tätigkeitsbereich der Regionalstelle umfasst den ganzen Kanton
+Schwyz.
+§2
+1
+
+Die Regionalstelle erhält ihre Aufträge von der kantonalen IV-Kommission, den
+IV-Kommissionen des Bundes und vom kantonalen IV-Sekretariat.
+2
+Sie steht in direktem Verkehr mit den Organen und Durchführungsstellen der
+Versicherung sowie dem Bundesamt für Sozialversicherung.
+§3
+Das Dienstverhältnis der Mitarbeiter der Regionalstelle richtet sich nach dem
+kantonalen Beamtenrecht.
+§4
+1
+
+Die Aufsicht über die Regionalstelle gemäss Artikel 58 IVV wird durch die
+Verwaltungskommission der AHV ausgeübt.
+2
+Die Wahl des Personals der Regionalstelle sowie die Festlegung der Besoldung
+erfolgen auf Antrag der Verwaltungskommission durch den Regierungsrat.
+3
+Die Verwaltungskommission wird vom Präsidenten einberufen. Sie fasst ihre
+Beschlüsse mit einfacher Mehrheit. Der Präsident stimmt mit und hat den Stichentscheid.
+4
+Die Mitglieder der Verwaltungskommission beziehen für ihre Tätigkeit die
+gleiche Entschädigung wie die Mitglieder kantonaler Kommissionen.
+§5
+1
+
+Die Regionalstelle wird der kantonalen Ausgleichskasse angegliedert und dieser
+administrativ unterstellt.
+
+SRSZ 31.1.2000
+
+1
+
+362.313
+2
+
+Die Verwaltungskosten der Regionalstelle gehen zu Lasten der Invalidenversicherung.
+3
+Der gesamte Geldverkehr der Regionalstelle geht über die kantonale Ausgleichskasse.
+§6
+Die Übernahme der im Zeitpunkt des Inkrafttretens dieses Beschlusses hängigen
+Geschäfte der Regionalstelle wird zwischen der bisher und der neu zuständigen
+Stelle durch gegenseitige Absprache geregelt. Kommt kein Einvernehmen zustande, entscheidet das Bundesamt für Sozialversicherung.
+§7
+Dieser Beschluss tritt, vorbehältlich der Genehmigung durch das Eidg. Departe4
+ment des Innern, am 1. Januar 1988 in Kraft.
+
+1
+
+GS 17-672.
+SR 831.20.
+3
+GS 14-341.
+4
+Am 6. Juli 1987 genehmigt.
+2
+
+2
