@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/16"
 title: "Ordonnance du 7 décembre 1998 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-19990101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/16/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-16-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,30 +15,36 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 7 décembre 1998 (Etat le 12 janvier 1999)
+du 7 décembre 1998 (Etat le 21 mai 2002)
 
 Le Conseil fédéral suisse,
-vu les art. 21, al. 2, 60, al. 4, 63, 64, al. 2, 65, al. 2, et 177 de la loi sur l’agriculture 1,
+vu les art. 21, al. 2, 60, al. 4, 63, 64, al. 2, 65, al. 2, et 177 de la loi du 29 avril 1998
+sur l’agriculture1,
 arrête:
 
-Section 1: Culture de la vigne
+Section 1
+
+Culture de la vigne
+
 Art. 1
 
 Surface viticole
 
-1 Par surface viticole, on entend la surface plantée et cultivée uniformément en vigne.
-2 Par surface cultivée uniformément, on entend toute surface sur laquelle l’espace
+1 Par surface viticole, on entend la surface plantée et cultivée uniformément en vi-
 
+gne.
+2 Par surface cultivée uniformément, on entend toute surface sur laquelle l’espace
 occupé par cep n’excède pas 3 m2; dans des cas particuliers, comme par exemple les
-fortes pentes ou des formes de culture spéciales, le canton peut prévoir un espace plus
-grand.
+fortes pentes ou des formes de culture spéciales, le canton peut prévoir un espace
+plus grand.
+
 Art. 2
 
 Nouvelle plantation
 
-1 Par nouvelle plantation, on entend la plantation de vignes sur une surface où la vigne
+1 Par nouvelle plantation, on entend la plantation de vignes sur une surface où la vi-
 
-n’a pas été cultivée depuis plus de dix ans.
+gne n’a pas été cultivée depuis plus de dix ans.
 2 Les nouvelles plantations de vigne destinées à la production vinicole commerciale
 
 ne peuvent être autorisées que dans les endroits propices à la viticulture. On tiendra
@@ -67,13 +73,9 @@ f.
 
 de l’importance de la surface au regard de la protection de la nature.
 
-3 Pour les nouvelles plantations non destinées à la production vinicole, le canton peut
+3 Pour les nouvelles plantations non destinées à la production vinicole, le canton
 
-remplacer le régime de l’autorisation par la notification obligatoire.
-4 Une nouvelle plantation, seule et unique,
-
-d’une surface de 400 m2 au maximum et
-dont les produits sont exclusivement destinés aux besoins privés de l’exploitant, n’est
+peut remplacer le régime de l’autorisation par la notification obligatoire.
 
 RO 1999 86
 1
@@ -85,12 +87,12 @@ RS 910.1
 
 Agriculture
 
-pas soumise au régime de l’autorisation. Le canton peut toutefois prévoir en pareils
-cas la notification obligatoire.
-5 Le canton définit la procédure relative à l’autorisation et à la notification obligatoire.
+4 Une nouvelle plantation, seule et unique, d’une surface de 400 m2 au maximum et
+dont les produits sont exclusivement destinés aux besoins privés de l’exploitant,
+n’est pas soumise au régime de l’autorisation. Le canton peut toutefois prévoir en
+pareils cas la notification obligatoire.
+5 Le canton définit la procédure relative à l’autorisation et à la notification obligatoire. En ce qui concerne l’autorisation, il prévoit la consultation des services cantonaux de la protection de la nature et du paysage.
 
-En ce qui concerne l’autorisation, il prévoit la consultation des services cantonaux de
-la protection de la nature et du paysage.
 Art. 3
 
 Reconstitution des surfaces viticoles
@@ -110,15 +112,11 @@ c.
 
 des ceps isolés sont remplacés et que, de ce fait, les enregistrements du cadastre viticole ne sont plus exacts.
 
-2 La
-
-notification d’une reconstitution doit contenir les indications requises pour
+2 La notification d’une reconstitution doit contenir les indications requises pour
 l’enregistrement dans le cadastre viticole.
-3 La reconstitution de surfaces viticoles ne dépassant pas 400 m 2, dont les produits
-
+3 La reconstitution de surfaces viticoles ne dépassant pas 400 m2, dont les produits
 sont exclusivement destinés aux besoins privés de l’exploitant n’est pas soumise à la
-notification obligatoire. Le canton peut toutefois prévoir en pareils cas la notification
-obligatoire.
+notification obligatoire. Le canton peut toutefois prévoir en pareils cas la notification obligatoire.
 4 Le canton définit la procédure en matière de notification obligatoire.
 
 Art. 4
@@ -187,12 +185,11 @@ sur lesquelles la production vinicole professionnelle a été légalement pratiq
 
 c.
 
-pour lesquelles l’Office fédéral de l’agriculture (office) a délivré l’autorisation
-de planter avant 1999 et qui ont été plantées en vignes dans un délai de dix
-ans au maximum après l’octroi de ladite autorisation.
+pour lesquelles l’Office fédéral de l’agriculture (office) a délivré
+l’autorisation de planter avant 1999 et qui ont été plantées en vignes dans un
+délai de dix ans au maximum après l’octroi de ladite autorisation.
 
 2 Si l’exploitation d’une surface viticole est interrompue durant plus de dix ans,
-
 l’autorisation n’est plus valable.
 3 La vente de vin ainsi que de raisin ou de moût destinés à la vinification est interdite
 
@@ -206,9 +203,9 @@ Vignes plantées illicitement
 
 dispositions.
 2 L’exploitant ou le propriétaire de la parcelle concernée doit arracher la vigne dans
-
 les douze mois qui suivent la notification de la décision cantonale. Passé ce délai, le
 canton fait arracher la vigne aux frais du contrevenant.
+
 Art. 7
 
 Admission dans l’assortiment des cépages
@@ -237,7 +234,10 @@ la résistance aux maladies.
 priétés organoleptiques des vins issus de celles-ci.
 3 L’office édicte les dispositions d’exécution.
 
-Section 2: Contrôle de la vendange
+Section 2
+
+Contrôle de la vendange
+
 Art. 8
 
 Objet
@@ -288,15 +288,16 @@ Art. 9
 
 Annonce et rapport
 
-1 Les cantons communiquent à l’office, au plus tard à la fin de novembre, les données
+1 Les cantons communiquent à l’office, au plus tard à la fin de novembre, les don-
 
-statistiques selon l’ordonnance du 30 juin 1993 concernant l’exécution des relevés
-statistiques fédéraux2.
+nées statistiques selon l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux2.
 2 L’office publie un rapport annuel sur la quantité et la qualité de la vendange par
-
 canton, pour les principaux cépages.
 
-Section 3: Désignation et classement
+Section 3
+
+Désignation et classement
+
 Art. 10
 
 Appellation d’origine
@@ -305,25 +306,10 @@ Appellation d’origine
 
 venant d’une aire déterminée géographiquement telle que canton, région, commune,
 lieu-dit, château ou domaine.
-2 Les vins portant une appellation d’origine ne peuvent provenir que de raisins récoltés
-
-dans l’aire géographique concernée et qui remplissent les conditions prévues pour la
-catégorie 1 (art. 14).
-3 Les cantons réglementent l’utilisation des appellations d’origine des vignobles.
-
+2 Les vins portant une appellation d’origine ne peuvent provenir que de raisins récoltés dans l’aire géographique concernée et qui remplissent les conditions prévues
+pour la catégorie 1 (art. 14).
+3 Les cantons réglementent l’utilisation des appellations d’origine des vignobles. Ils
 déterminent les aires de production ainsi que les assemblages autorisés.
-
-2
-
-4
-
-RS 431.012.1
-
-Ils
-
-916.140
-
-Vin
 
 Art. 11
 
@@ -334,6 +320,17 @@ Appellation d’origine contrôlée
 connue, qui remplissent les conditions prévues pour l’appellation d’origine et qui
 satisfont en outre à des exigences supplémentaires prévues par le canton. Celles-ci
 portent au moins sur:
+
+2
+
+4
+
+RS 431.012.1
+
+916.140
+
+Vin
+
 a.
 
 la délimitation des zones de production;
@@ -371,27 +368,27 @@ Indication de provenance
 
 1 L’indication de provenance désigne les raisins, moûts et vins d’une aire déterminée
 
-géographiquement. Par indication de provenance, on entend le nom du pays, ou d’une
-partie de celui-ci, dont l’étendue dépasse celle d’un canton ou une désignation
+géographiquement. Par indication de provenance, on entend le nom du pays, ou
+d’une partie de celui-ci, dont l’étendue dépasse celle d’un canton ou une désignation
 traditionnelle qui se réfère à une aire géographique.
 2 Les produits comportant une indication de provenance ne peuvent provenir que de
-
 raisins récoltés dans l’aire géographique concernée et qui remplissent les conditions
 prévues pour la catégorie 2 (art. 14).
 3 Lorsque la désignation traditionnelle se réfère à une surface viticole comprise à
 
-l’intérieur d’un seul canton, ce dernier peut en fixer les conditions de production, dans
-les limites des conditions prévues pour la catégorie 2.
+l’intérieur d’un seul canton, ce dernier peut en fixer les conditions de production,
+dans les limites des conditions prévues pour la catégorie 2.
 Art. 13
 
 Enregistrement
 
 1 Les cantons tiennent une liste des aires de production relatives à leurs appellations
 
-d’origine et à leurs indications de provenance. Ils en donnent connaissance à l’office.
+d’origine et à leurs indications de provenance. Ils en donnent connaissance à
+l’office.
 2 L’office tient un répertoire des appellations suisses de vins protégées, qu’il publie à
-
 intervalles réguliers.
+
 Art. 14
 
 Classement
@@ -414,6 +411,7 @@ cépages rouges
 15,8% (65°Oe)
 15,2% (62°Oe)
 14,4% (58°Oe)
+
 5
 
 916.140
@@ -440,10 +438,8 @@ l/m2 (vin)
 3 Les cantons peuvent fixer des valeurs de rendement inférieures pour la catégorie 1
 
 et peuvent aussi limiter la production à l’unité de surface pour les catégories 2 et 3.
-4 Lorsque la limitation de la production s’effectue en fonction de la quantité de raisins
-
-en kilos, les cantons peuvent prévoir une marge de tolérance de 5 % au maximum. La
-quantité constituant le surplus toléré doit être déclassée, conformément à l’art. 16.
+4 Lorsque la limitation de la production s’effectue en fonction de la quantité de raisins en kilos, les cantons peuvent prévoir une marge de tolérance de 5 % au maximum. La quantité constituant le surplus toléré doit être déclassée, conformément à
+l’art. 16.
 5 Les cantons publient leur réglementation sur la classification avant les vendanges.
 
 Art. 15
@@ -453,9 +449,9 @@ Traitement différencié en fonction de la qualité
 1 Les raisins, les moûts et les vins classés en fonction des différentes désignations et
 
 catégories doivent être récoltés, traités et entreposés séparément.
-2 Les dispositions de l’ordonnance du 1er mars 1995 sur les denrées alimentaires3 sont
+2 Les dispositions de l’ordonnance du 1er mars 1995 sur les denrées alimentaires3
 
-réservées.
+sont réservées.
 Art. 16
 
 Déclassement
@@ -463,73 +459,78 @@ Déclassement
 Les lots de raisins, de moût et de vin qui ne répondent pas aux exigences relatives à
 une désignation ou à une catégorie sont exclus de la désignation ou classés en catégorie inférieure.
 
-Section 4: Certification de la qualité pour l’exportation
+Section 4
+
+Certification de la qualité pour l’exportation
+
 Art. 17
-1 L’office est compétent pour la certification de la qualité des jus de raisin, des moûts
-
-et des vins exportés.
+1 L’office est compétent pour la certification de la qualité des jus de raisin, des
+moûts et des vins exportés.
 2 Il réglemente la procédure et les méthodes d’analyse et de certification de la qualité
-
 des vins.
 
-Section 5: Importation
+Section 5
+
+Importation
+
 Art. 18
 
 Exceptions au régime du permis d’importation
 
 Un permis général d’importation (PGI) n’est pas nécessaire dans les cas suivants:
-a.
 
 3
-4
 
 6
 
-importations de vins naturels correspondant aux numéros du tarif douanier4
-2204.1000, 2150 et 2950 ainsi que de moûts figurant au numéro du tarif
-douanier 2204.3000;
 RS 817.02
-RS 632.10 annexe
-
-Vin
 
 916.140
 
+Vin
+
+a.4 importations de vins naturels correspondant aux numéros du tarif douanier5
+2204.1000 et 2950 ainsi que de moûts figurant au numéro du tarif douanier
+2204.3000;
 b.
 
 importations, dans le cadre du «contingent particulier», de vins naturels correspondant aux numéros du tarif douanier 2204.2921, 2922, 2931 et 2932;
 
 c.
 
-importations provenant de vignes en propre, effectuées en vertu de l’art. 22.
+importations provenant de vignes en propre, effectuées en vertu de l’art. 22;
+
+d.6
+
+importations de vins doux, de spécialités et de mistelles du numéro du tarif
+douanier 2204.2150, à l’exception du Porto.
 
 Art. 19
 
 Tolérances à l’importation pour les envois
 
-Les vins naturels rouges et blancs (numéros du tarif douanier 2204.2121, 2131, 2141,
-2921, 2922, 2931 et 2932), les jus de raisin rouge et blanc (numéros du tarif douanier
-2009.6018, 6021, 6031 et 2202.9018, 9041) et le raisin frais pour le pressurage
-(numéros du tarif douanier 0806.1021) peuvent être importés au taux du contingent
-(TC), pour l’usage personnel et une quantité n’excédant pas 20 kg bruts, sans PGI,
-dans tous les types de trafic, trafic d’entrepôt excepté.
+Les vins naturels rouges et blancs (numéros du tarif douanier 2204.2121, 2131,
+2141, 2921, 2922, 2931 et 2932), les jus de raisin rouge et blanc (numéros du tarif
+douanier 2009.6018, 6021, 6031 et 2202.9018, 9041) et le raisin frais pour le pressurage (numéros du tarif douanier 0806.1021) peuvent être importés au taux du
+contingent (TC), pour l’usage personnel et une quantité n’excédant pas 20 kg bruts,
+sans PGI, dans tous les types de trafic, trafic d’entrepôt excepté.
 Art. 20
 
 Conditions particulières pour l’attribution des parts de contingent
 tarifaire
 
-1 Les parts du contingent tarifaire de vin blanc et de vin rouge ainsi que du jus de raisin
+1 Les parts du contingent tarifaire de vin blanc et de vin rouge ainsi que du jus de
+raisin sont, exception faite de l’al. 2, attribuées uniquement aux personnes qui:
 
-sont, exception faite de l’al. 2, attribuées uniquement aux personnes qui:
 a.
 
 importent à titre commercial et
 
 b.
 
-remplissent les conditions de l’art. 68 de la loi sur l’agriculture5 ainsi que
+remplissent les conditions de l’art. 68 de la loi sur l’agriculture ainsi que
 celles de l’ordonnance du 28 mai 1997 concernant le contrôle du commerce
-des vins6.
+des vins7.
 
 2 Les parts du «contingent particulier» ne sont attribuées qu’aux personnes qui:
 
@@ -552,27 +553,30 @@ Attribution des parts de contingent tarifaire
 
 «contingent particulier» mentionné à l’al. 3) sont attribuées dans l’ordre de réception
 des déclarations d’importation.
-2 La répartition du contingent tarifaire de jus de raisin n’est pas réglementée.
-3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
-
-de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la gestion
-du contingent de vins français destinés à la clientèle particulière suisse7. Les
-importations ne sont pas imputées au contingent tarifaire.
-
+4
 5
 6
 7
 
-RS 910.1
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1097).
+RS 632.10 annexe
+Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1097).
 RS 817.421
-RS 0.946.293.492.1
 
 7
 
 916.140
-Art. 22
 
 Agriculture
+
+2 La répartition du contingent tarifaire de jus de raisin n’est pas réglementée.
+3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
+
+de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la gestion du contingent de vins français destinés à la clientèle particulière suisse8. Les
+importations ne sont pas imputées au contingent tarifaire.
+Art. 22
 
 Importations provenant de vignes en propre
 
@@ -591,20 +595,12 @@ compétente soit adressé à l’office avec la demande d’importation au TC.
 
 2 Les importations ne sont pas imputées au contingent tarifaire.
 
-Art. 23
+Art. 239
 
-Mesures en cas d’épuisement du contingent tarifaire
+Section 6
 
-1 Lorsque l’épuisement du contingent tarifaire est imminent, l’office charge l’Admi-
+Fonds vinicole
 
-nistration fédérale des douanes d’appliquer le taux hors contingent (THC).
-2 Le jour où le contingent tarifaire arrive à épuisement, la quantité restante est répartie
-
-proportionnellement entre les importations réalisées le même jour. L’office charge
-l’Administration fédérale des douanes de la restitution des droits de douane perçus ou
-de l’encaissement subséquent des droits de douane dus.
-
-Section 6: Fonds vinicole
 Art. 24
 1 Le fonds vinicole est géré par l’office.
 2 Dans le cadre des crédits approuvés, il sert à financer à titre complémentaire:
@@ -617,24 +613,31 @@ paiements directs en faveur des surfaces en forte pente et en terrasses;
 b.
 
 la promotion des ventes de produits viticoles conformément à l’ordonnance
-du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles8; la promotion du vin se limitant à l’exportation;
+du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles10; la promotion du vin se limitant à l’exportation;
 
 c.
 
-les dépenses non couvertes de l’office consacrées à la certification de la qualité
-selon l’art. 17.
+les dépenses non couvertes de l’office consacrées à la certification de la
+qualité selon l’art. 17.
 
-Section 7: Dispositions finales
+Section 7
+
+Dispositions finales
+
 Art. 25
 
 Exécution
 
-L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où celleci n’en dispose pas autrement.
+L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
+celle-ci n’en dispose pas autrement.
+8
+9
+10
 
 8
 
-8
-
+RS 0.946.293.492.1
+Abrogé par le ch. I de l'O du 8 mars 2002 (RO 2002 1097).
 RS 916.010
 
 916.140
@@ -647,12 +650,10 @@ Dispositions transitoires relatives à l’importation
 
 1 Le contingent tarifaire de vin blanc est réparti, jusqu’au 31 décembre 2000, con-
 
-formément au statut du vin du 23 décembre 19719. L’office publie un appel d’offres
-dans la Feuille officielle suisse du commerce. Il fixe le délai pour la remise des offres
-ainsi que la quantité maximale admise par enchérisseur.
-2 Les résultats des enchères sont publiés par le service compétent dans la Feuille of-
+formément au statut du vin du 23 décembre 197111. L’office publie un appel d’offres
+dans la Feuille officielle suisse du commerce. Il fixe le délai pour la remise des offres ainsi que la quantité maximale admise par enchérisseur.
+2 Les résultats des enchères sont publiés par le service compétent dans la Feuille officielle suisse du commerce. Sont publiés:
 
-ficielle suisse du commerce. Sont publiés:
 a.
 
 le nom ainsi que le siège ou le domicile de l’importateur;
@@ -661,29 +662,27 @@ b.
 
 la quantité attribuée.
 
-3 Le contingent tarifaire de vin rouge est réparti, jusqu’au 31 décembre 2000, con-
-
-formément au statut du vin. Compte tenu des données que lui communique
+3 Le contingent tarifaire de vin rouge est réparti, jusqu’au 31 décembre 2000, conformément au statut du vin. Compte tenu des données que lui communique
 l’administration des douanes, l’office peut, juste avant l’épuisement du contingent
-tarifaire, charger cette dernière de prélever le THC. L’office décide si une importation
-peut être assujettie au taux du contingent. Il charge l’administration des douanes de la
-restitution ou de l’encaissement subséquent de la différence.
+tarifaire, charger cette dernière de prélever le THC. L’office décide si une importation peut être assujettie au taux du contingent. Il charge l’administration des douanes
+de la restitution ou de l’encaissement subséquent de la différence.
+
 Art. 27
 
 Fonds vinicole actuel
 
-Le montant du fonds vinicole actuel est transféré dans le nouveau fonds au 1er janvier
-1999.
+Le montant du fonds vinicole actuel est transféré dans le nouveau fonds au
+1er janvier 1999.
 Art. 28
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-9
+11
 
 [RO 1972 56 219, 1976 2042, 1980 355 ch. I 2, 1981 362, 1987 2498, 1993 1462, 1995
-2002, 1996 3087; RS 817.421 art. 15]
+2002, 1996 3087, 1997 1182 art. 15]
 
 9
 
