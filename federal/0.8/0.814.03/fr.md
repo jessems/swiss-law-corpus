@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2004-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040517-fr-pdf-a.pdf"
+version: "2004-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20040803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20040803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 8 juin 2004)
+(Etat le 12 octobre 2004)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -985,26 +985,24 @@ quement par la suite à des intervalles dont elle décidera, la Conférence des 
 décide de la mise en place d’arrangements lui permettant de disposer de données de
 surveillance comparables sur la présence des substances chimiques inscrites aux annexes A, B et C, ainsi que sur leur propagation dans l’environnement aux niveaux
 régional et mondial. Ces arrangements:
-
 a.
 
 devraient être mis en œuvre par les Parties sur une base régionale, s’il y a
 lieu, selon leurs moyens techniques et financiers, en tirant parti dans la
-
-17
-
-0.814.03
-
-Protection de l'équilibre écologique
-
 mesure du possible des programmes et mécanismes de surveillance existants
 et en favorisant l’harmonisation des approches;
+
 b.
 
 peuvent être complétés si nécessaire, compte tenu des différences entre
 régions et de leurs capacités à réaliser des activités de surveillance;
 
+17
+
+0.814.03
 c.
+
+Protection de l'équilibre écologique
 
 prévoient l’établissement de rapports à la Conférence des Parties sur les
 résultats des activités de surveillance aux niveaux régional et mondial, à des
@@ -1061,22 +1059,22 @@ la soumission du différend à la Cour internationale de Justice.
 
 faire une déclaration analogue concernant l’arbitrage, conformément à la procédure
 visée à l’al. a) du par. 2.
-
 4 Toute déclaration faite en application du par. 2 ou 3 reste en vigueur jusqu’à
 
 l’expiration du délai stipulé dans cette déclaration ou jusqu’à l’expiration d’un délai
-18
-
-Polluants organiques persistants
-
-0.814.03
-
 de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
 dépositaire.
 5 L’expiration d’une déclaration, la notification de la révocation d’une déclaration ou
 
 le dépôt d’une nouvelle déclaration n’affecte en rien la procédure engagée devant un
 tribunal arbitral ou la Cour internationale de Justice, à moins que les parties au différend n’en conviennent autrement.
+
+18
+
+Polluants organiques persistants
+
+0.814.03
+
 6 Si les parties à un différend n’ont pas accepté le même moyen de règlement ou
 
 l’une des procédures prévues au par. 2, et si elles ne sont pas parvenues à régler leur
@@ -1126,12 +1124,6 @@ d.
 examine et prend toute autre mesure nécessaire à la réalisation des objectifs
 de la Convention.
 
-19
-
-0.814.03
-
-Protection de l'équilibre écologique
-
 6 La
 
 Conférence des Parties crée, à sa première réunion, un organe subsidiaire
@@ -1142,6 +1134,11 @@ les membres du Comité d’étude des polluants organiques persistants sont
 nommés par la Conférence des Parties. Le Comité est composé de spécialistes de l’évaluation ou de la gestion des substances chimiques désignés par
 les gouvernements. Les membres du Comité sont nommés sur la base d’une
 répartition géographique équitable;
+19
+
+0.814.03
+
+Protection de l'équilibre écologique
 
 b.
 
@@ -1194,10 +1191,6 @@ d.
 établir et transmettre aux Parties des rapports périodiques fondés sur les
 informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
 
-Polluants organiques persistants
-
-0.814.03
-
 e.
 
 conclure, sous la supervision de la Conférence des Parties, les arrangements
@@ -1209,6 +1202,10 @@ f.
 s’acquitter des autres tâches de secrétariat spécifiées dans la Convention et
 de toutes autres fonctions qui pourraient lui être confiées par la Conférence
 des Parties.
+
+Polluants organiques persistants
+
+0.814.03
 
 3 Les fonctions de secrétariat de la présente Convention sont assurées par le Direc-
 
@@ -1253,17 +1250,16 @@ questions à caractère scientifique, technique ou administratif.
 3 La proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la
 
 Convention sont régies par la procédure suivante:
+a.
+
+les annexes supplémentaires sont proposées et adoptées selon la procédure
+énoncée aux par. 1, 2 et 3 de l’art. 21;
 
 21
 
 0.814.03
 
 Protection de l'équilibre écologique
-
-a.
-
-les annexes supplémentaires sont proposées et adoptées selon la procédure
-énoncée aux par. 1, 2 et 3 de l’art. 21;
 
 b.
 
@@ -1312,14 +1308,7 @@ vigueur pour toutes les Parties à une date à préciser dans la décision.
 un amendement à la Convention, ladite annexe supplémentaire ou ledit amendement
 n’entre en vigueur que lorsque l’amendement à la Convention entre lui-même en
 vigueur.
-
-22
-
-Polluants organiques persistants
-
 Art. 23
-
-0.814.03
 
 Droit de vote
 
@@ -1332,7 +1321,14 @@ droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Elles
 n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le
 sien, et inversement.
+
+22
+
+Polluants organiques persistants
+
 Art. 24
+
+0.814.03
 
 Signature
 
@@ -1370,12 +1366,6 @@ Entrée en vigueur
 1 La présente Convention entre en vigueur le quatre-vingt-dixième jour suivant la
 
 date du dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-23
-
-0.814.03
-
-Protection de l'équilibre écologique
-
 2 A l’égard de chaque Etat ou organisation régionale d’intégration économique qui la
 
 ratifie, l’accepte, l’approuve ou y adhère après le dépôt du cinquantième instrument
@@ -1387,7 +1377,12 @@ d’adhésion.
 
 gration économique n’est pas considéré comme venant s’ajouter aux instruments
 déjà déposés par les Etats membres de ladite organisation.
+23
+
+0.814.03
 Art. 27
+
+Protection de l'équilibre écologique
 
 Réserves
 
@@ -2298,7 +2293,7 @@ informations sur les solutions de remplacement et autres informations pertinente
 
 Polluants organiques persistants
 
-Champ d’application de la convention le 17 mai 2004
+Champ d’application de la convention le 3 août 2004
 Etats parties
 
 Ratification
@@ -2308,89 +2303,89 @@ Afrique du Sud
 Allemagne
 Antigua-et-Barbuda
 Arménie
+Australie*
 Autriche*
 Azerbaïdjan
+Barbade
 Bélarus
 Bénin
 Bolivie
 Botswana*
+Brésil
 Canada*
 Corée (Nord)
 Côte d’Ivoire
 Danemarka
+Djibouti
 Dominique
 Egypte
 Emirats arabes unis
+Equateur
+Espagne
 Ethiopie
 Fidji
 Finlande
 France
 Ghana
+Iles Cook
+Iles Salomon
 Islande
 Japon
 Lesotho
 Liban
 Libéria
 Luxembourg
+Macédoine
 Mali
+Maroc
 Marshall, Iles
+Maurice*
 Mexique
-Nauru
-Norvège
-Panama
-Papouasie-Nouvelle-Guinée
-Pays-Bas
-République tchèque
-Rwanda
-Sainte-Lucie
-Samoa
-Sénégal
-Sierra Leone
-Slovaquie*
+Moldova*
 
 4 septembre
 25 avril
 10 septembre
 26 novembre
+20 mai
 27 août
 13 janvier
+7 juin
 3 février
 5 janvier
 3 juin
 28 octobre
+16 juin
 23 mai
 26 août
 20 janvier
 17 décembre
+11 mars
 8 août
 2 mai
 11 juillet
+7 juin
+28 mai
 9 janvier
 20 juin
 3 septembre
 17 février
 30 mai
+29 juin
+28 juillet
 29 mai
 30 août
 23 janvier
 3 janvier
 23 mai
 7 février
+27 mai
 5 septembre
+15 juin
 27 janvier
+13 juillet
 10 février
-9 mai
-11 juillet
-5 mars
-7 octobre
-28 janvier
-6 août
-5 juin
-4 octobre
-4 février
-8 octobre
-26 septembre
-5 août
+7 avril
 
 Entrée en vigueur
 
@@ -2398,89 +2393,89 @@ Entrée en vigueur
 2002
 2003
 2003
+2004
 2002
+2004 A
 2004 A
 2004 A
 2004
 2003
 2002 A
+2004
 2001
 2002 A
 2004
 2003
+2004
 2003 A
 2003
 2002
+2004
+2004
 2003
 2001
 2002
 2004
 2003
+2004 A
+2004 A
 2002
 2002 A
 2002
 2003
 2002 A
 2003
+2004
 2003
+2004
 2003 A
+2004
 2003
-2002
-2002
-2003
-2003
-2002
-2002
-2002 A
-2002 A
-2002
-2003
-2003 A
-2002
+2004
 
 17 mai
 17 mai
 17 mai
 17 mai
+18 août
+17 mai
+17 mai
+5 septembre
+17 mai
+17 mai
+17 mai
+17 mai
+14 septembre
+17 mai
+17 mai
+17 mai
+17 mai
+9 juin
+17 mai
+17 mai
+17 mai
+5 septembre
+26 août
+17 mai
+17 mai
+17 mai
+17 mai
+17 mai
+27 septembre
+26 octobre
 17 mai
 17 mai
 17 mai
 17 mai
 17 mai
 17 mai
+25 août
 17 mai
+13 septembre
 17 mai
+11 octobre
 17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
+6 juillet
 
 2004
 2004
@@ -2536,17 +2531,67 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie
+Myanmar
+Nauru
+Nigéria
+Norvège
+Ouganda
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Philippines
+Portugal
+République tchèque
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Samoa
+Sénégal
+Sierra Leone
+Slovaquie*
+Slovénie*
 Suède
 Suisse
+Tanzanie
+Tchad
+Togo
 Trinité-et-Tobago
+Tunisie
 Tuvalu
 Uruguay
 Vietnam
 Yémen
 
+30 avril
+19 avril
+9 mai
+24 mai
+11 juillet
+20 juillet
+5 mars
+7 octobre
+1er avril
+28 janvier
+27 février
+15 juillet
+6 août
+5 juin
+4 octobre
+21 mai
+4 février
+8 octobre
+26 septembre
+5 août
+4 mai
 8 mai
 30 juillet
+30 avril
+10 mars
+22 juillet
 13 décembre
+17 juin
 19 janvier
 9 février
 22 juillet
@@ -2560,22 +2605,97 @@ a
 
 Entrée en vigueur
 
+2004
+2004 A
+2002
+2004
+2002
+2004 A
+2003
+2003
+2004
+2002
+2004
+2004
+2002
+2002 A
+2002 A
+2004 A
 2002
 2003
+2003 A
+2002
+2004
+2002
+2003
+2004
+2004
+2004
 2002 A
+2004
 2004 A
 2004
 2002
 2004
 
+29 juillet
+18 juillet
+17 mai
+22 août
+17 mai
+18 octobre
+17 mai
+17 mai
+30 juin
+17 mai
+27 mai
+13 octobre
 17 mai
 17 mai
 17 mai
+19 août
+17 mai
+17 mai
+17 mai
+17 mai
+2 août
+17 mai
+17 mai
+29 juillet
+8 juin
+20 octobre
+17 mai
+15 septembre
 17 mai
 17 mai
 17 mai
 17 mai
 
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
 2004
 2004
 2004
