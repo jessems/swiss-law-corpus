@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 28 dicembre 2001)
+del 29 gennaio 1997 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -265,7 +265,6 @@ Europa
 Gibilterra
 Jugoslavia, Repubblica federale
 
-Macedonia
 Malta
 
 Stati della CSI
@@ -332,10 +331,10 @@ Sao Tomé e Principe
 Senegal
 Seychelles
 
-Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del
-14 giu. 1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998, in vigore dal 1° dic. 1999
-(RU 1999 3584), il n. II dell’O del 31 gen. 2001 (RU 2001 720) e il n. I dell’O del
-21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3380).
+Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del 14 giu.
+1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998 (RU 1999 3584), il n. II dell’O del 31
+gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380) e il n. III 2
+dell’O del 15 giugno 2001, in vigore dal 1° maggio 2002 (RU 2002 740).
 
 632.911
 
