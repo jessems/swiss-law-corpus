@@ -3,129 +3,89 @@ jurisdiction: "TG"
 number: "411.71"
 title: "Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau"
 lang: "de"
-version: "1987-09-01"
-source: "https://www.lexfind.ch/tolv/88598/de"
+version: "1988-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.71/versions/2468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17930"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.71
 
-Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum
-Kanton Thurgau
-vom 1. September 1987 1)
+Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau
 
-Der Regierungsrat des Kantons Thurgau und der Regierungsrat des
-Kantons St. Gallen
-vereinbaren:
-Art. 1
-Für die Belange der Volksschule werden zugeteilt:
-a. die Einwohner von Ernstel und Buomberg (politische Gemeinde
-Kirchberg) der thurgauischen Schulgemeinde Fischingen;
-b. die Einwohner von Unterschönau, Oberschönau und Gruebhalden
-(politische Gemeinde Kirchberg) der thurgauischen Schulgemeinde
-Dussnang-Oberwangen;
-c. die Einwohner von Enge, Ober- und Unterbraunberg, Fetzhof, Kohlberg, Rütihof, Sedelhof, Stelz und Sommerau (politische Gemeinde
-Kirchberg) der thurgauischen Schulgemeinde Rickenbach;
-d. die Einwohner des oberen Sorentals östlich der Bahnlinie HauptwilBischofszell (politische Gemeinden Waldkirch und Niederbüren) der
-thurgauischen Schulgemeinde Hauptwil;
-e. die Einwohner von Oberegg, Unteregg und Rotzenwil (politische
-Gemeinde Muolen) der thurgauischen Schulgemeinde Blidegg;
-f. die Einwohner von Pfin, Chatzensteig, Grüenholz, Blasenberg,
-Sibenhusen, Holzbifang, Hueb, Teilen von Sonnental (Häuser
-westlich der Staatsstrasse Hagenwil-Muolen) und Haspel (politische
-Gemeinde Muolen) der thurgauischen Schulgemeinde Amriswil;
-g. die Einwohner von Raach (politische Gemeinde Häggenschwil) der
-thurgauischen Schulgemeinde Hegi-Winden.
+vom 01.09.1987 (Stand 01.01.1988)
 
-Zuteilung
+Der Regierungsrat des Kantons Thurgau und der Regierungsrat des Kantons St. Gallen
 
-1) Vom RR des Kantons St. Gallen am 28. August 1987, vom RR des Kantons
+vereinbaren[^1]:
 
-Thurgau am 1. September 1987 beschlossen. In Vollzug für die in Art. 1 lit. b
-und g genannten Gebiete ab 1. Januar 1988, für die übrigen Gebiete ab Beginn
-des Schuljahres 1987/88.
+###### Art. 1 Zuteilung
 
-1/2003
+<sup>1</sup> Für die Belange der Volksschule werden zugeteilt:
 
-1
+- a. die Einwohner von Ernstel und Buomberg (politische Gemeinde Kirchberg) der thurgauischen Schulgemeinde Fischingen[^2];
+- b. die Einwohner von Unterschönau, Oberschönau und Gruebhalden (politische Gemeinde Kirchberg) der thurgauischen Schulgemeinde Dussnang-Oberwangen[^3];
+- c. die Einwohner von Enge, Ober- und Unterbraunberg, Fetzhof, Kohlberg, Rütihof, Sedelhof, Stelz und Sommerau (politische Gemeinde Kirchberg) der thurgauischen Schulgemeinde Rickenbach;
+- d. die Einwohner des oberen Sorentals östlich der Bahnlinie Hauptwil-Bischofszell (politische Gemeinden Waldkirch und Niederbüren) der thurgauischen Schulgemeinde Hauptwil;
+- e. die Einwohner von Oberegg, Unteregg und Rotzenwil (politische Gemeinde Muolen) der thurgauischen Schulgemeinde Blidegg;
+- f. die Einwohner von Pfin, Chatzensteig, Grüenholz, Blasenberg, Sibenhusen, Holzbifang, Hueb, Teilen von Sonnental (Häuser westlich der Staatsstrasse Hagenwil-Muolen) und Haspel (politische Gemeinde Muolen) der thurgauischen Schulgemeinde Amriswil;
+- g. die Einwohner von Raach (politische Gemeinde Häggenschwil) der thurgauischen Schulgemeinde Hegi-Winden.
 
-411.71
+###### Art. 2 Rechte und Pflichten a. Schulbereich
 
-Rechte und
-Pflichten
-a. Schulbereich
+<sup>1</sup> Die Einwohner der st. gallischen Gebiete nach Art. 1 dieser Vereinbarung (nachstehend st. gallische Gebiete genannt) haben in den Belangen der Volksschule die gleichen Rechte und Pflichten wie die Einwohner der thurgauischen Schulgemeinden.
 
-b. Steuerbereich
+<sup>2</sup> Die Schüler der st. gallischen Gebiete unterstehen dem thurgauischen Schulrecht.
 
-Schulaufsicht
+###### Art. 3 b. Steuerbereich
 
-2
+<sup>1</sup> Die st. gallischen Gebiete unterstehen der Steuerhoheit des Kantons St. Gallen.
 
-Schul- und Steuerverhältnisse in Grenzgebieten – Vereinbarung SG/TG
+Thurgauische Schulgemeinden, denen st. gallische Gebiete zugeteilt sind, erhalten:
 
-Art. 2
-Die Einwohner der st. gallischen Gebiete nach Artikel 1 dieser Vereinbarung (nachstehend st. gallische Gebiete genannt) haben in den Belangen
-der Volksschule die gleichen Rechte und Pflichten wie die Einwohner der
-thurgauischen Schulgemeinden.
-Die Schüler der st. gallischen Gebiete unterstehen dem thurgauischen
-Schulrecht.
-Art. 3
-Die st. gallischen Gebiete unterstehen der Steuerhoheit des Kantons
-St. Gallen.
-Thurgauische Schulgemeinden, denen st. gallische Gebiete zugeteilt sind,
-erhalten:
-a. von den st. gallischen politischen Gemeinden, denen die st. gallischen Gebiete zugehören, den Betrag, der sich bei Erhebung der
-Schulsteuern auf Einkommen und Vermögen von den in den st. gallischen Gebieten steuerpflichtigen natürlichen Personen nach thurgauischem Recht ergäbe;
-b. vom Kanton St. Gallen die Schulgemeindeanteile an den festen
-Zuschlägen zu den Grundstückgewinn- sowie den Reinertrags- und
-Eigenkapitalsteuern, die von natürlichen und juristischen Personen in
-den st. gallischen Gebieten nach st. gallischem Recht erhoben werden.
-Die thurgauische Schulgemeinde Rickenbach erhält vom Kanton St. Gallen 50 Prozent der Schulgemeindeanteile nach Absatz 2 litera b dieser
-Bestimmung.
-Die st. gallischen politischen Gemeinden erteilen den zuständigen
-thurgauischen Behörden die für die Berechnung der thurgauischen
-Schulsteuern nach Absatz 2 litera a dieser Bestimmung erforderlichen
-Auskünfte.
-Art. 4
-Die thurgauischen Schulbehörden beaufsichtigen die Schulen der thurgauischen Schulgemeinden.
-Die zuständigen st. gallischen Schulbehörden können die Schulen besuchen, denen Schüler der st. gallischen Gebiete zugeteilt sind.
+- a. von den st. gallischen politischen Gemeinden, denen die st. gallischen Gebiete zugehören, den Betrag, der sich bei Erhebung der Schulsteuern auf Einkommen und Vermögen von den in den st. gallischen Gebieten steuerpflichtigen natürlichen Personen nach thurgauischem Recht ergäbe;
+- b. vom Kanton St. Gallen die Schulgemeindeanteile an den festen Zuschlägen zu den Grundstückgewinn- sowie den Reinertrags- und Eigenkapitalsteuern, die von natürlichen und juristischen Personen in den st. gallischen Gebieten nach st. gallischem Recht erhoben werden.
 
-1/2003
+<sup>2</sup> Die thurgauische Schulgemeinde Rickenbach erhält vom Kanton St. Gallen 50 Prozent der Schulgemeindeanteile nach Abs. 2 lit. b dieser Bestimmung.
 
-Schul- und Steuerverhältnisse in Grenzgebieten – Vereinbarung SG/TG
+<sup>3</sup> Die st. gallischen politischen Gemeinden erteilen den zuständigen thurgauischen Behörden die für die Berechnung der thurgauischen Schulsteuern nach Abs. 2 lit. a dieser Bestimmung erforderlichen Auskünfte.
 
-Art. 5
-Streitigkeiten aus dieser Vereinbarung legen gemeinsam bei:
-a. in den Belangen der Volksschule die Erziehungsdepartemente der
-Kantone Thurgau und St. Gallen;
-b. in den Steuerbelangen die Finanzdepartemente der Kantone Thurgau
-und St. Gallen.
-Kommt keine Einigung zwischen den Departementen zustande, so entscheiden die Regierungen der Kantone Thurgau und St. Gallen gemeinsam.
-Streitigkeiten zwischen den Vereinbarungskantonen werden nach Artikel
-113 Absatz 1 Ziffer 2 der Bundesverfassung 1) dem Bundesgericht unterbreitet.
+###### Art. 4 Schulaufsicht
 
-411.71
+<sup>1</sup> Die thurgauischen Schulbehörden beaufsichtigen die Schulen der thurgauischen Schulgemeinden.
 
-Streitigkeiten
+<sup>2</sup> Die zuständigen st. gallischen Schulbehörden können die Schulen besuchen, denen Schüler der st. gallischen Gebiete zugeteilt sind.
 
-Art. 6
-Diese Vereinbarung kann unter Einhaltung einer Frist von fünf Jahren auf
-Ende eines Schuljahres gekündigt werden, erstmals auf Ende des Schuljahres 1995/96.
+###### Art. 5 Streitigkeiten
 
-Kündigung
+<sup>1</sup> Streitigkeiten aus dieser Vereinbarung legen gemeinsam bei:
 
-Art. 7
-Diese Vereinbarung wird mit ihrer Unterzeichnung rechtsgültig.
-Sie wird für die Gebiete Unterschönau, Oberschönau, Gruebhalden und
-Raach ab 1. Januar 1988, für die übrigen Gebiete rückwirkend ab Beginn
-des Schuljahres 1987/88 angewendet.
+- a. in den Belangen der Volksschule die Erziehungsdepartemente der Kantone Thurgau und St. Gallen;
+- b. in den Steuerbelangen die Finanzdepartemente der Kantone Thurgau und St. Gallen.
 
-Rechtsgültigkeit
-und Vollzugsbeginn
+<sup>2</sup> Kommt keine Einigung zwischen den Departementen zustande, so entscheiden die Regierungen der Kantone Thurgau und St. Gallen gemeinsam.
 
-1) Jetzt Art. 189 Abs. 1 lit. c BV; SR 101.
+<sup>3</sup> Streitigkeiten zwischen den Vereinbarungskantonen werden nach Art. 113 Abs. 1 Ziff. 2 der Bundesverfassung[^4] dem Bundesgericht unterbreitet.
 
-1/2003
+###### Art. 6 Kündigung
 
-3
+<sup>1</sup> Diese Vereinbarung kann unter Einhaltung einer Frist von fünf Jahren auf Ende eines Schuljahres gekündigt werden, erstmals auf Ende des Schuljahres 1995/96.
+
+###### Art. 7 Rechtsgültigkeit und Vollzugsbeginn
+
+<sup>1</sup> Diese Vereinbarung wird mit ihrer Unterzeichnung rechtsgültig.
+
+<sup>2</sup> Sie wird für die Gebiete Unterschönau, Oberschönau, Gruebhalden und Raach ab 1. Januar 1988, für die übrigen Gebiete rückwirkend ab Beginn des Schuljahres 1987/88 angewendet.
+
+35/1987
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 01.09.1987 | 01.01.1988 | Erstfassung | 35/1987 |
+
+[^1]: Vom RR des Kantons St. Gallen am 28. August 1987, vom RR des Kantons Thurgau am 1. September 1987 beschlossen. In Vollzug für die in Art. 1 lit. b und lit. g genannten Gebiete ab 1. Januar 1988, für die übrigen Gebiete ab Beginn des Schuljahres 1987/88.
+[^2]: Jetzt Volksschulgemeinde Fischingen.
+[^3]: Jetzt Volksschulgemeinde Fischingen.
+[^4]: Heute: Art. 189 Abs. 1 lit. c BV (SR 101)
