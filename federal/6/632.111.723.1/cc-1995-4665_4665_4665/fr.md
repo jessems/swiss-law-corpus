@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000401-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 28 mars 2000)
+du 26 octobre 1995 (Etat le 13 juin 2000)
 
 Le Département fédéral des finances,
 vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions
@@ -40,9 +40,9 @@ ex
 2010/2090
 3020
 
-016.70
-027.40b
-240.—b
+016.—
+027.30b
+239.—b
 
 ex 0402.1000
 ex
@@ -56,12 +56,12 @@ ex
 ex
 9110/9910
 
-307.—
-387.90
-375.90c
-596.60
-134.30
-130.10c
+286.60
+369.40
+352.30c
+644.70
+127.90
+122.—c
 
 ex 0405.1011/1019
 ex
@@ -95,17 +95,17 @@ Fr.
 
 1101.0029
 
-116.50
+112.70
 
 1102.1029
 
-116.50
+112.70
 
 1103.1199
 1919
 
-116.50
-116.50
+112.70
+112.70
 
 ex 1104.1919
 ex
@@ -115,10 +115,10 @@ ex
 ex
 3089
 
-116.50
-116.50
-93.50d
-058.50e
+112.70
+112.70
+96.60d
+065.80e
 
 1701.1100
 1200
@@ -142,8 +142,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l'O du DFF du 1er mars 2000, en vigueur depuis le 1er
-avril 2000 (RO 2000 760).
+Nouvelle teneur selon le ch. I de l'O du DFF du 24 mai 2000, en vigueur depuis le 1er
+juillet 2000 (RO 2000 1433).
 
 1
 
@@ -153,9 +153,9 @@ Numéro du tarif
 des douanesa
 
 1702.2020
-3029
 3032
 3038
+3029
 3042
 3048
 4019
@@ -179,9 +179,9 @@ Fr.
 
 —.—
 
-15.40
 40.40
 18.89
+15.40
 27.01
 11.—
 40.40
@@ -198,16 +198,16 @@ poids effectif
 Fr.
 
 1702.6028
-9019
 9029
 9031
+9019
 9032
 9039
 
 11.—
-40.40
 18.89
 53.55
+40.40
 27.01
 11.—
 
@@ -232,7 +232,7 @@ ex 0401.3020
 –.—
 L’intéressé renonce à son droit d’importer
 Pour les marchandises du no 1904.10 du tarif
-Pour les autres marchandises relevant des chapitres 15 à22
+Pour les autres marchandises relevant des chapitres 15 à 22
 A l'état de sirop
 
 Art. 2

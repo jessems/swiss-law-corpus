@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000401-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 28. März 2000)
+vom 26. Oktober 1995 (Stand am 13. Juni 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
@@ -37,9 +37,9 @@ ex
 2010/2090
 3020
 
-016.70
-027.40a
-240.—a
+016. —
+027.30a
+239.—a
 
 ex 0402.1000
 ex
@@ -53,12 +53,12 @@ ex
 ex
 9110/9910
 
-307.—
-387.90
-375.90b
-596.60
-134.30
-130.10b
+286.60
+369.40
+352.30b
+644.70
+127.90
+122.—b
 
 ex 0405.1011/1019
 ex
@@ -91,17 +91,17 @@ Fr.
 
 1101.0029
 
-116.50
+112.70
 
 1102.1029
 
-116.50
+112.70
 
 1103.1199
 1919
 
-116.50
-116.50
+112.70
+112.70
 
 ex 1104.1919
 ex
@@ -111,10 +111,10 @@ ex
 ex
 3089
 
-116.50
-116.50
-93.50c
-058.50d
+112.70
+112.70
+96.60c
+065.80d
 
 1701.1100
 1200
@@ -138,8 +138,8 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 1. März 2000, in Kraft seit 1. April 2000 (AS
-2000 760).
+Fassung gemäss Ziff. I der V des EFD vom 24. Mai 2000, in Kraft seit 1. Juli 2000 (AS
+2000 1433).
 
 1
 
