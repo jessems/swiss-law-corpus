@@ -4,8 +4,8 @@ sr: "531.215.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/985_985_985"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di caffé"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/985_985_985/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-985_985_985-20030801-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/985_985_985/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-985_985_985-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,22 +15,20 @@ obbligatorie di caffè
 
 531.215.14
 
-del 6 luglio 1983 (Stato 22 luglio 2003)
+del 6 luglio 1983 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
 sull’approvvigionamento del Paese (LAP),
 ordina:
-
 Art. 1
 
 Principio
 
 1 Al fine di assicurare la costituzione di scorte obbligatorie, le merci menzionate qui
 
-appresso possono essere importate o sdoganate con bolletta di cauzione per il
-deposito in magazzini privati giusta l’articolo 42 della legge sulle dogane2 soltanto
-con un permesso speciale.
+appresso possono essere importate o sdoganate con bolletta di cauzione per il deposito in magazzini privati giusta l’articolo 42 della legge federale del 1° ottobre 19252
+sulle dogane soltanto con un permesso speciale:
 Voce di tariffa3
 
 Designazione della merce
@@ -45,20 +43,22 @@ Caffè, anche torrefatto o decaffeinizzato:
 – – non decaffeinizzato
 – – decaffeinizzato
 Estratti, essenze e concentrati di caffè e preparazioni a base di questi
-estratti, essenze o concentrati.4
+estratti, essenze o concentrati. 4
 
 1100
 1200
 2100
 2200
 2101. 1100/
-1210
+1219
 
 2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
 
 dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).5
 3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
-4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.6
+4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso perso-
+
+nale sono esenti dal permesso.6
 
 RU 1983 985
 1
@@ -68,8 +68,10 @@ RS 631.0
 3
 RS 632.10 allegato
 4
-Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2331). Aggiornato giusta
-l’art. 3 n. 2 dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 4932).
+Nuovo testo giusta il n. 2 dell’all. all’O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l'Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in
+vigore dal 1° feb. 2005 (RU 2005 503).
 5
 Nuovo testo giusta il n. 6 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
@@ -79,7 +81,6 @@ Introdotto dal n. I 4 dell’O del 7 dic. 1998 (RU 1999 303).
 1
 
 531.215.14
-
 Art. 2
 
 Difesa economica
@@ -87,10 +88,11 @@ Difesa economica
 Procedura
 
 1 Sono rilasciati permessi individuali.
-2 Udito il Dipartimento federale delle finanze (DFF), il Dipartimento federale
+2 Udito
+
+il Dipartimento federale delle finanze (DFF), il Dipartimento federale
 dell’economia7 (DFE) può disporre che i permessi siano rilasciati giusta la procedura
 della licenza generale.
-
 Art. 3
 
 Condizioni per il rilascio del permesso
@@ -98,9 +100,10 @@ Condizioni per il rilascio del permesso
 1 Il
 
 rilascio dei permessi individuali o della licenza generale è subordinato alla
-conclusione e all’adempimento di un contratto in cui l’importatore si impegni a tenere, all’interno del territorio doganale svizzero e per la durata del contratto, una scorta
-obbligatoria di caffè e a partecipare al rinnovamento delle scorte obbligatorie della
-Confederazione.
+conclusione e all’adempimento di un contratto in cui l’importatore si impegni a
+tenere, all’interno del territorio doganale svizzero e per la durata del contratto, una
+scorta obbligatoria di caffè e a partecipare al rinnovamento delle scorte obbligatorie
+della Confederazione.
 
 2 Trattandosi di piccole importazioni oppure di merci per le quali non è richiesta la
 
@@ -141,8 +144,7 @@ contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
 
 2
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 6 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
 
