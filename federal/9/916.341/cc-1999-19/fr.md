@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/19"
 title: "Ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les marchés du bétail de boucherie et de la viande
 (Ordonnance sur le bétail de boucherie, OBB)
-du 7 décembre 1998 (Etat le 27 novembre 2001)
+du 7 décembre 1998 (Etat le 12 novembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, 23, al. 1, 48, al. 2 et 4, 49, 51, al. 1 et 3, et 177
@@ -106,8 +106,10 @@ qualité, conformément à l’art. 34, al. 1, let. a.
 2 Sont considérés comme une unité d’abattage une vache, une génisse, deux veaux,
 un cheval, un poulain, cinq porcs, dix moutons, dix chèvres, vingt porcelets, vingt
 agneaux et vingt cabris.
+3 Le résultat de la taxation neutre de la qualité doit être indiqué sur le bulletin de
 
-Art. 54
+pesée.4
+Art. 55
 
 Critères de taxation de la qualité
 
@@ -121,9 +123,12 @@ les critères scientifiques reconnus en matière de qualité de la viande et des
 gras.
 
 4
+5
 
 2
 
+Introduit par le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3495).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 401).
 
@@ -152,8 +157,8 @@ Désignation et surveillance des marchés publics et des abattoirs
 
 d’entente avec les cantons et les organisations paysannes, les marchés publics sur
 lesquels peuvent être attribués, à des fins de dégagement, les animaux de l’espèce
-bovine et les moutons (moutons et agneaux de boucherie et agneaux de pâturage).5
-2 Elle désigne, d’entente avec ses partenaires commerciaux, les abattoirs dans lesquels peuvent être attribués, à des fins de dégagement, les animaux de l’espèce bovine, les porcs, les chevaux (chevaux et poulains de boucherie) et les cabris.6
+bovine et les moutons (moutons et agneaux de boucherie et agneaux de pâturage).6
+2 Elle désigne, d’entente avec ses partenaires commerciaux, les abattoirs dans lesquels peuvent être attribués, à des fins de dégagement, les animaux de l’espèce bovine, les porcs, les chevaux (chevaux et poulains de boucherie) et les cabris.7
 3 Elle surveille régulièrement les marchés publics et les abattoirs.
 
 Art. 8
@@ -184,8 +189,8 @@ campagnes de ventes à prix réduits.
 
 volume des mesures d’allégement ainsi que le montant des contributions aux campagnes de stockage et de ventes à prix réduits.
 
-5
 6
+7
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
 (RO 2001 314).
@@ -246,8 +251,8 @@ Garantie du dégagement du marché
 toirs, le détenteur d’une part de contingent tarifaire peut être contraint par l’organisation mandatée à fournir des sûretés destinées au fonds «viande» s’il existe des
 doutes concernant sa solvabilité.
 2 Le montant des sûretés tient compte du volume de la part de contingent tarifaire en
-question; il ne peut pas dépasser 300 000 francs.
 
+question; il ne peut pas dépasser 300 000 francs.
 Art. 12
 
 Campagnes de stockage et de ventes à prix réduits
@@ -478,9 +483,9 @@ référence,
 d’animaux du pays de l’espèce bovine dans les abattoirs pendant la
 période de référence;
 
-b.7 morceaux parés de la cuisse de bœuf: en proportion de la quantité de morceaux de cuisses de boeuf du pays, parés et salés, pendant la période de référence;
+b.8 morceaux parés de la cuisse de bœuf: en proportion de la quantité de morceaux de cuisses de boeuf du pays, parés et salés, pendant la période de référence;
 
-7
+8
 
 c.
 
@@ -510,7 +515,7 @@ que l’abattage estampillé soit pris en compte dans le calcul de la prestation
 de la production suisse. Le requérant communique à l’organisation mandatée le
 nombre des abattages et les poids morts correspondants. Le nombre des abattages est
 attesté par l’inspecteur des viandes, les poids morts par l’abattoir ou une personne
-désignée par le canton ou la commune.8
+désignée par le canton ou la commune.9
 3 Seul le premier acheteur a le droit de demander que ses achats libres soient pris en
 
 compte dans le calcul de la prestation en faveur de la production suisse. N’est considérée comme telle que l’animal acheté librement et pour la première fois sur un marché public surveillé.
@@ -521,8 +526,8 @@ la prestation en faveur de la production suisse. Par morceaux parés et salés d
 cuisse de bœuf, on entend les coins, tranches carrées et pièces rondes parées. La
 quantité des salaisons est communiquée toutes les semaines à l’organisation mandatée, au plus tard le lundi de la semaine qui suit les salaisons.
 5 Seul le premier acheteur a le droit de demander que le volume de ses achats
-d’aloyaux selon l’al. 1, let. a, ch. 3, soit pris en compte dans le calcul de la prestation en faveur de la production suisse. N’est considérée comme telle que la marchandise achetée librement et pour la première fois dans un abattoir du pays.
 
+d’aloyaux selon l’al. 1, let. a, ch. 3, soit pris en compte dans le calcul de la prestation en faveur de la production suisse. N’est considérée comme telle que la marchandise achetée librement et pour la première fois dans un abattoir du pays.
 Art. 20
 
 Demandes de parts de contingent tarifaire
@@ -543,13 +548,13 @@ de viande et de produits carnés et libération des importations
 1 L’office fixe périodiquement par voie de décision, après consultation des milieux
 concernés, représentés par les organisations chargées des tâches prévues à l’art. 34,
 et compte tenu de la situation du marché, le volume à importer des catégories de
-viande et de préparations de viande ou des morceaux de viande qu’elles contiennent.9
+viande et de préparations de viande ou des morceaux de viande qu’elles contiennent.10
 2 Il fixe la durée pendant laquelle ces marchandises peuvent être importées par les
 
 détenteurs de parts de contingent tarifaire, conformément à l’art. 16 ou 19, al. 1.
 Celle-ci est de trois mois au maximum pour toutes les marchandises, à l’exception
-de la viande des animaux des espèces ovine, caprine et chevaline. A titre exception8
-9
+de la viande des animaux des espèces ovine, caprine et chevaline. A titre exception9
+10
 
 8
 
@@ -564,7 +569,7 @@ Bétail de boucherie
 
 nel, elle peut être raisonnablement prolongée si une demande dûment motivée a été
 déposée à l’office avant l’échéance.
-3 ...10
+3 ...11
 
 Section 3:
 Attribution des parts de contingent tarifaire de viande de volaille
@@ -580,7 +585,7 @@ d’une prestation en faveur de la production suisse.
 
 directs, réguliers et contrôlés (achats) de viande de volaille du pays dans les abattoirs
 suisses, abats compris, selon le poids à l’abattage, à l’exclusion des poules à bouillir.
-3 ...11
+3 ...12
 4 A la demande de l’office, les abattoirs attestent leur rendement à l’aide des documents mentionnant le poids vif.
 5 Par achats réguliers, on entend ceux qui ont lieu au moins une fois par mois.
 6 Les importateurs font parvenir à l’office, jusqu’au 10 de chaque mois, une attestation de la prestation en faveur de la production suisse fournie le mois précédent.
@@ -605,8 +610,8 @@ début de la période contingentaire en question.
 préparations de volaille sont converties, en vertu du coefficient 1,65, en volailles
 entières.
 
-10
 11
+12
 
 Abrogé par le ch. I de l’O du 10 janv. 2001 (RO 2001 314).
 Abrogé par le ch. I de l’O du 12 janv. 2000 (RO 2000 401).
@@ -637,11 +642,11 @@ kg net, lorsqu’il s’agit de spécialités introuvables sur le marché suisse
 3 Si la prestation en faveur de la production suisse est impossible parce que l’offre
 indigène fait défaut dans la période contingentaire 2001, les importateurs peuvent
 payer une taxe de remplacement. La taxe, d’un montant de 4 francs par kg net de
-volailles entières, est versée dans la caisse fédérale.12
+volailles entières, est versée dans la caisse fédérale.13
 
 Section 4:
 Attribution des parts de contingent tarifaire de viande kascher et halal
-Art. 2613
+Art. 2614
 
 Conditions particulières pour l’attribution des parts de contingent
 
@@ -669,8 +674,8 @@ espèces bovine et ovine sont attribuées par l’office dans l’ordre d’arri
 
 aux requérants ayant fait parvenir le jour même une demande.
 
-12
 13
+14
 
 10
 
@@ -689,7 +694,7 @@ Reconnaissance d’un point de vente
 L’office reconnaît un point de vente lorsque celui-ci ne vend que de la viande
 d’animaux abattus selon des prescriptions rituelles ainsi que des saucisses tirées de
 cette viande.
-Art. 2914
+Art. 2915
 
 Délai pour les importations
 
@@ -744,11 +749,10 @@ Paiement
 
 tard 60 jours après l’entrée en force de l’adjudication, pour le deuxième tiers
 90 jours et pour le troisième tiers 120 jours.
-2 Avant le paiement du premier tiers du prix de l’adjudication, la marchandise ne
+2 L’importation au TC ou, lorsqu’elle a lieu dans le cadre des contingents tarifaires
+101 et 102 prévus à l’annexe 2 de l’ordonnance du 8 mars 2002 sur le libre-
 
-peut être importée au TC.
-
-14
+15
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
 (RO 2001 314).
@@ -759,6 +763,8 @@ Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1
 
 Agriculture
 
+échange16 en franchise douanière, ne peut être effectuée avant le paiement du premier tiers du prix de l’adjudication.17
+
 Section 6:
 Renonciation à l’attribution de contingents tarifaires partiels
 Art. 33
@@ -766,12 +772,12 @@ Art. 33
 
 trielle de soupes et de sauces prêtes à l’emploi (ex 1602.2071, ex 1602.4191, ex
 1602.4210, ex 1602.4910, ex 1602.5091, ex 1602.9011, ex 0210.1991,
-ex 0210.2010, ex 0210.9911 et ex 0210.991215), de la viande et des abats comestibles séchés, de la farine et de la poudre de viande et d’abats de volaille comestibles
-(ex 0210.9931/998916) ainsi que des produits diététiques et des produits pour enfants (ex 1602.3110/3990) faisant partie des CTP nos 5.7 et 6.4 n’est pas réglementée.17
+ex 0210.2010, ex 0210.9911 et ex 0210.991218), de la viande et des abats comestibles séchés, de la farine et de la poudre de viande et d’abats de volaille comestibles
+(ex 0210.9931/998919) ainsi que des produits diététiques et des produits pour enfants (ex 1602.3110/3990) faisant partie des CTP nos 5.7 et 6.4 n’est pas réglementée.20
 2 La répartition des abats comestibles destinés à la fabrication de conserves pour
 
 animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie
-du CTP no 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi du 1er octobre 1925 sur les douanes18.
+du CTP no 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi du 1er octobre 1925 sur les douanes21.
 
 Chapitre 6: Transfert de tâches
 Art. 34
@@ -780,10 +786,12 @@ Appel d’offres
 
 1 L’office confie à une ou plusieurs organisations privées les tâches suivantes:
 
-15
 16
 17
 18
+19
+20
+21
 
 12
 
@@ -803,11 +811,9 @@ application de mesures d’allégement du marché comportant les éléments
 suivants:
 1. dégagement des marchés publics surveillés des animaux sur pied des
 espèces bovine et ovine,
-2. dégagement des abattoirs pour ce qui est des animaux des espèces
-bovine, porcine et chevaline et des cabris,
-3. campagnes de stockage de viande des animaux des espèces bovine et
-porcine,
-4. campagnes de ventes à prix réduits de cuisses de gros bétail, de jambons et de viande d’étal, et
+RS 632.421.0
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3495).
 Nouveaux numéros selon le ch. 18 de l’annexe à l’O du 3 juillet 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2091).
 Nouveaux numéros selon le ch. 18 de l’annexe à l’O du 3 juillet 2001, en vigueur depuis
@@ -817,11 +823,19 @@ RS 631.0
 
 Bétail de boucherie
 
+2.
+3.
+4.
 5.
 d.
 
 916.341
 
+dégagement des abattoirs pour ce qui est des animaux des espèces
+bovine, porcine et chevaline et des cabris,
+campagnes de stockage de viande des animaux des espèces bovine et
+porcine,
+campagnes de ventes à prix réduits de cuisses de gros bétail, de jambons et de viande d’étal, et
 collecte des documents nécessaires au versement des contributions par
 l’office;
 
@@ -852,7 +866,7 @@ Art. 36
 Attribution des mandats de prestations
 
 Les attributions se font par procédure ouverte. Elles sont régies par les dispositions
-prévues au chapitre 3 de l’ordonnance du 11 décembre 1995 sur les marchés publics19.
+prévues au chapitre 3 de l’ordonnance du 11 décembre 1995 sur les marchés publics22.
 
 Chapitre 7: Dispositions finales
 Art. 37
@@ -868,13 +882,8 @@ Fonds «viande»
 1 Les moyens financiers du fonds de réserve actuel sont transférés dans le fonds
 
 «viande».
-2 Le Département fédéral de l’économie conclut avec la Coopérative suisse pour
 
-l’approvisionnement en bétail de boucherie et en viande (CBV) un accord sur le
-transfert du fonds de réserve dans le fonds «viande» et sur le remboursement des
-prêts y relatifs.
-
-19
+22
 
 RS 172.056.1
 
@@ -882,9 +891,14 @@ RS 172.056.1
 
 916.341
 
-Art. 39
-
 Agriculture
+
+2 Le Département fédéral de l’économie conclut avec la Coopérative suisse pour
+
+l’approvisionnement en bétail de boucherie et en viande (CBV) un accord sur le
+transfert du fonds de réserve dans le fonds «viande» et sur le remboursement des
+prêts y relatifs.
+Art. 39
 
 Dispositions transitoires concernant les contingents tarifaires
 
@@ -901,11 +915,12 @@ l’année civile, la période contingentaire qui a cours en l’an 2000 prend f
 4 En ce qui concerne le CTP «viande de cheval», la quantité à attribuer pour la
 
 période contingentaire allant du 1er juillet 2000 au 30 juin 2001 est réduite en proportion.
-5 Entre le 1er novembre et le 31 décembre 2000, les ayants droit ne pourront importer, au taux du contingent, dans la catégorie de viande et de préparation de viande
+5 Entre le 1er novembre et le 31 décembre 2000, les ayants droit ne pourront impor-
+
+ter, au taux du contingent, dans la catégorie de viande et de préparation de viande
 intitulée «viande des animaux de l’espèce ovine», qu’une quantité correspondant à la
 moyenne de leurs importations durant les mois de novembre et décembre des années
-1997, 1998 et 1999.20
-
+1997, 1998 et 1999.23
 Art. 40
 
 Disposition transitoire concernant les mesures destinées à alléger
@@ -924,16 +939,12 @@ Disposition transitoire concernant les opérations d’échange
 
 1 Les opérations d’échange sont régies par l’ordonnance du 22 mars 1989 sur le
 
-bétail de boucherie21 jusqu’au 31 décembre 1999, sous réserve de l’al. 2. Pour ce
+bétail de boucherie24 jusqu’au 31 décembre 1999, sous réserve de l’al. 2. Pour ce
 qui est des importations, elles sont assujetties au TC en vertu de l’annexe 1 de
-l’ordonnance du 7 décembre 1998 sur les importations agricoles22.
-2 Les opérations d’échange destinées au perfectionnement ne sont autorisées que si
-
-la maison transforme, sèche ou cuit elle-même la marchandise destinée à l’exportation ou la fait sécher ou cuire à façon.
-
-20
-21
-22
+l’ordonnance du 7 décembre 1998 sur les importations agricoles25.
+23
+24
+25
 
 14
 
@@ -945,16 +956,19 @@ RS 916.01
 
 Bétail de boucherie
 
-Art. 42
-
 916.341
+
+2 Les opérations d’échange destinées au perfectionnement ne sont autorisées que si
+
+la maison transforme, sèche ou cuit elle-même la marchandise destinée à l’exportation ou la fait sécher ou cuire à façon.
+Art. 42
 
 Disposition transitoire concernant la CBV
 
 1 Les tâches de la CBV sont régies par le droit en vigueur jusqu’au 31 décembre
 
 2000, excepté celles prévues à l’art. 94, al. 1, let. b, c, g et h, de l’ordonnance du
-22 mars 1989 sur le bétail de boucherie23.
+22 mars 1989 sur le bétail de boucherie26.
 2 La CBV fixe les prix de prise en charge du gros bétail de boucherie, des veaux, des
 
 moutons et agneaux de boucherie, des agneaux de pâturage et des cabris selon les
@@ -969,7 +983,7 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 1999, sous réserve de l’al. 2.
 2 Le chapitre 2 entre en vigueur le 1er janvier 2000.
 
-23
+26
 
 [RO 1989 588, 1993 901 annexe ch. 27, 1995 1666 annexe 3 ch. 3 2050 5641,
 1998 1537. RO 1999 295 art. 3 let. k]
@@ -980,9 +994,9 @@ Entrée en vigueur
 
 Agriculture
 
-Annexe24
+Annexe27
 (art. 1)
-Numéro du tarif douanier25 Désignation de la marchandise
+Numéro du tarif douanier28 Désignation de la marchandise
 
 1.
 
@@ -1026,8 +1040,8 @@ viande des animaux de l’espèce bovine, congelée
 2199, 2291, 2299,
 2981, 2991, 2999
 
-24
-25
+27
+28
 
 16
 
