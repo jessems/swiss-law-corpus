@@ -4,15 +4,15 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20010201-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 818.141.11
 Ordinanza
 concernente le dichiarazioni di medici e laboratori
-del 13 gennaio 1999 (Stato 13 febbraio 2001)
+del 13 gennaio 1999 (Stato 28 dicembre 2001)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19991 sulla dichiarazione,
@@ -161,6 +161,7 @@ Allegato 23
 Prime dichiarazioni dei medici
 (Stato febbraio 2001)
 Elenco delle osservazioni che i medici devono dichiarare di propria iniziativa ai medici cantonali competenti.
+
 Oggetto
 
 N.a
@@ -181,8 +182,7 @@ Meningite batterica
 
 2
 
-triade: 1. febbre, 2. meningismo, 3. leucociti
-polinucleari nel liquor.
+triade: 1. febbre, 2. meningismo, 3. leucociti polinucleari nel liquor.
 
 Difterite
 
@@ -194,8 +194,7 @@ Epiglottite
 
 4
 
-triade: 1. febbre, 2. mal di gola, 3. stridore
-inspiratorio (non dichiarare lo pseudocrup).
+triade: 1. febbre, 2. mal di gola, 3. stridore inspiratorio (non dichiarare lo pseudocrup).
 
 Sospetto clinico
 
@@ -209,8 +208,7 @@ virali / febbre gialla
 8
 
 triade: 1. soggiorno in una zona endemica ≤ 3 settimane prima, 2. febbre senza paludismo, 3. petecchie
-e segni di gravità. Indicare la diagnosi e i Paesi
-visitati.
+e segni di gravità. Indicare la diagnosi e i Paesi visitati.
 
 Dichiarare entro una settimana
 AIDS
@@ -218,8 +216,7 @@ AIDS
 11
 
 test HIV positivo e prima malattia che definisce
-l’AIDS secondo i criteri europei nonché ogni
-decesso per AIDS.
+l’AIDS secondo i criteri europei nonché ogni decesso per AIDS.
 
 Malattia di
 Creutzfeldt-Jakob
@@ -235,10 +232,18 @@ Eritema migrante
 
 centrifugo; con o senza anamnesi di puntura di zecca.
 
+Paludismo
+
+12
+
+febbre e test pos. del paludismo (microscopico o test
+rapido).
+
 3
 
-Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° feb. 2001
-(RU 2001 285).
+Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000 (RU 2001 285). Aggiornato
+giusta il n. II 1 dell’O del DFI del 26 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3397).
 
 3
 
@@ -251,34 +256,6 @@ Oggetto
 N.a
 
 Criteri di dichiarazione e altre indicazioni necessarie
-
-Reazioni a vaccini
-
-17
-
-indipendentemente dalla valutazione di un nesso
-causale, devono essere dichiarati tutti gli eventi gravi
-che: 1. si manifestano in generale dalle 4 alle 8 settimane dopo la vaccinazione e che 2. costituiscono il
-motivo principale di una consultazione e che 3. non
-hanno altra causa evidente. Devono essere dichiarate
-in particolare:
-– notevole reazione locale
-– reazione sistemica (p. es. febbre
-≥ 39,5°C, orticaria)
-– infiammazione degli organi (p. es. neurite, artrite,
-trombopenia)
-– reazioni seguite da ospedalizzazione, danni
-irreversibili o decesso
-nonché tutti
-– gli eventi figuranti nel Compendio svizzero dei
-medicamenti (indicare i dettagli).
-
-Paludismo
-
-12
-
-febbre e test pos. del paludismo (microscopico o test
-rapido).
 
 Morbillo
 
@@ -305,9 +282,8 @@ Tubercolosi
 14
 
 inizio di terapia con ≥ 3 antitubercolotici diversi o la
-messa in evidenza in coltura di micobatteri del
-complesso m. tubercolosis (escluse la
-chemioprofilassi e la reazione pos. alla tubercolina).
+messa in evidenza in coltura di micobatteri del complesso m. tubercolosis (escluse la chemioprofilassi e
+la reazione pos. alla tubercolina).
 
 a
 
@@ -385,8 +361,7 @@ Virus della rabbia
 
 C
 
-Febbri
-emorragiche virali
+Febbri emorragiche virali
 
 8
 
@@ -432,13 +407,11 @@ C G A
 
 S Secondo il concetto di test (Boll UFSP
 1998; 27.4.: 7 e 1999; 29.11.: 890); tipo.
-Data del prelievo, specie, metodo
-(microscopico, test rapido).
+Data del prelievo, specie, metodo (microscopico, test rapido).
 
 C G A
 
-S Data del prelievo, metodo sierologico,
-titolo degli anticorpi.
+S Data del prelievo, metodo sierologico, titolo degli anticorpi.
 
 Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° feb. 2001
 (RU 2001 285).
@@ -578,8 +551,7 @@ Brucella
 
 C
 
-Data del prelievo, specie, materiale,
-risultato.
+Data del prelievo, specie, materiale, risultato.
 
 Encefalite virale
 da zecche
