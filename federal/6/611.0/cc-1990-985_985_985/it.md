@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 6 ottobre 1989 (Stato 6 aprile 2004)
+del 6 ottobre 1989 (Stato 27 aprile 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale1,2
+visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale1, 2,
 visto il messaggio del Consiglio federale del 24 agosto 19883,
 decreta:
 
@@ -62,8 +62,8 @@ Abrogato dal n. 5 dell’all. alla LF sulle ferrovie federali svizzere del 20 ma
 (RS 742.31).
 5
 Abrogato dall’art. 40 cpv. 2 n. 1 della LF del 4 ott. 1991 sui PF (RS 414.110), nel testo
-della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265 4276; FF 2002
-3125).
+della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265 4276;
+FF 2002 3125).
 
 1
 
@@ -203,7 +203,7 @@ nati.
 
 7
 
-Testo rettificato dalla Commissione di redazione dell'AF [art. 33 LRC - RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 3
 
@@ -247,15 +247,13 @@ Art. 16
 
 Valutazione dei crediti di pagamento
 
-1 I crediti di pagamento sono stabiliti sul fondamento di una stima diligente del
+1 I crediti di pagamento sono stabiliti sul fondamento di una stima diligente del fab-
 
-fabbisogno finanziario presumibile.
-2I
+bisogno finanziario presumibile.
+2 I crediti di pagamento riguardanti uscite presumibili, per le quali, allorché si com-
 
-crediti di pagamento riguardanti uscite presumibili, per le quali, allorché si
-compila il preventivo, manchi ancora il fondamento legale, sono stanziati sotto
-riserva dell’entrata in vigore di quest’ultimo e rimangono bloccati nel frattempo.
-
+pila il preventivo, manchi ancora il fondamento legale, sono stanziati sotto riserva
+dell’entrata in vigore di quest’ultimo e rimangono bloccati nel frattempo.
 3 Per i provvedimenti che durano oltre un anno, la domanda di credito deve menzio-
 
 nare, nei motivi, l’ammontare totale della spesa presunta.
@@ -289,7 +287,10 @@ del compimento di opere, lavori o provvedimenti.
 3 Non devono essere chiesti crediti aggiuntivi per le parti di terzi al ricavo di deter-
 
 minate entrate.
-Art. 18 Aggiunte urgenti
+Art. 18
+
+Aggiunte urgenti
+
 1 Il Consiglio federale può ordinare una spesa non o insufficientemente coperta da
 
 credito di pagamento ma indifferibile, anche prima che l’Assemblea federale abbia
@@ -382,8 +383,7 @@ Importo massimo delle spese totali
 
 1 L’importo massimo delle spese totali ai sensi dell’articolo 126 capoverso 2 della
 
-Costituzione federale equivale al prodotto delle entrate stimate e di un fattore
-congiunturale.
+Costituzione federale equivale al prodotto delle entrate stimate e di un fattore congiunturale.
 2 Per
 
 la determinazione delle entrate stimate non sono tenuti in considerazione
@@ -483,8 +483,7 @@ pagamento e d’impegno già stanziati. Sono fatte salve le pretese legali e le 
 3 Nel caso dell’articolo 24e capoverso 2, l’Assemblea federale decide in merito alle
 proposte del Consiglio federale in virtù del capoverso 1 lettera b durante la stessa
 sessione e pone in vigore la sua decisione conformemente all’articolo 165 della
-Costituzione federale; essa è vincolata dall’importo del risparmio fissato dal
-Consiglio federale.
+Costituzione federale; essa è vincolata dall’importo del risparmio fissato dal Consiglio federale.
 
 Capitolo 5: Crediti d’impegno e limite di spesa
 Art. 25
@@ -521,9 +520,9 @@ e.
 
 l’assunzione di fideiussioni e di altre garanzie.
 
-5 Il fabbisogno finanziario annuo per gli impegni va iscritto di volta in volta nel
+5 Il fabbisogno finanziario annuo per gli impegni va iscritto di volta in volta nel pre-
 
-preventivo.
+ventivo.
 Art. 26
 
 Valutazione dei crediti d’impegno
@@ -602,8 +601,8 @@ dall’Assemblea federale per determinati compiti e per un periodo pluriennale.
 
 15
 
-Nuovo testo giusta il n. II 7 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RS 171.10).
+Nuovo testo giusta il n. II 7 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore
+dal 1° dic. 2003 (RS 171.10).
 
 9
 
@@ -624,12 +623,10 @@ Servizi
 1 Ogni servizio è responsabile dell’impiego accurato, economico e parsimonioso dei
 
 valori patrimoniali e dei crediti che gli sono affidati.
-2I
+2 I servizi possono contrarre impegni e fare pagamenti soltanto nell’ambito dei cre-
 
-servizi possono contrarre impegni e fare pagamenti soltanto nell’ambito dei
-crediti stanziati. I crediti possono essere utilizzati unicamente per lo scopo assegnato
-e per bisogni indispensabili.
-
+diti stanziati. I crediti possono essere utilizzati unicamente per lo scopo assegnato e
+per bisogni indispensabili.
 3 Il servizio che amministra crediti per i bisogni di più servizi accerta la fondatezza
 
 delle loro domande. Del rimanente, ciascun servizio richiedente è responsabile della
@@ -657,20 +654,19 @@ Amministrazione federale delle finanze
 
 al servizio di cassa, di pagamento e di contabilità e amministra gli attivi e i passivi
 della Confederazione e dei fondi speciali.
-2 Essa gestisce la tesoreria centrale della Confederazione, delle Ferrovie federali,
+2 Essa gestisce la tesoreria centrale della Confederazione, delle Ferrovie federali e
 
-della Posta svizzera e del settore dei PF.16 Provvede per la continua solvibilità della
-Confederazione e delle aziende e istituti federali. I prestiti e gli anticipi concessi
-dalla tesoreria centrale della Confederazione alle aziende e agli istituti federali
-devono essere inclusi nel patrimonio finanziario.
+del settore dei PF.16 Provvede per la continua solvibilità della Confederazione e
+delle aziende e istituti federali. I prestiti e gli anticipi concessi dalla tesoreria centrale della Confederazione alle aziende e agli istituti federali devono essere inclusi nel
+patrimonio finanziario.
 
 16
 
 10
 
-Nuovo testo giusta l’art. 40 cpv. 2 n. 1 della LF del 4 ott. 1991 sui PF (RS 414.110), nel
-testo della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276; FF 2002
-3125).
+Nuovo testo giusta l’art. 40 cpv. 2 n. 1 della LF del 4 ott. 1991 sui PF (RS 414.110),
+nel testo della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276,
+2004 2143; FF 2002 3125).
 
 611.0
 
@@ -697,16 +693,13 @@ e fruttino un interesse alle condizioni di mercato. Il Consiglio federale emana 
 2 L’acquisto di fondi o di diritti di partecipazione a imprese con fine lucrativo non è
 
 permesso a scopo d’investimento.
-3 La
+3 Nelle questioni d’investimento l’Amministrazione federale delle finanze può farsi
 
-Banca nazionale svizzera custodisce e gestisce gratuitamente i titoli della
-Confederazione. Essa consiglia l’Amministrazione federale delle finanze nelle
-questioni d’investimento.
-
+consigliare dalla Banca nazionale svizzera.18
 4 Il denaro di fondi speciali, costituiti in virtù di un atto legislativo, può essere inve-
 
-stito conformemente alle disposizioni in materia di previdenza professionale.18
-Art. 36a19
+stito conformemente alle disposizioni in materia di previdenza professionale.19
+Art. 36a20
 
 Raccolta di fondi
 
@@ -720,12 +713,15 @@ concernente la tesoreria e la raccolta di fondi.
 
 17
 18
-
 19
+
+20
 
 Nuovo testo giusta il n. II della LF del 7 ott. 1994, in vigore dal 1° lug. 1995
 (RU 1995 836 840; FF 1994 II 645).
-Introdotto dal n. I della LF del 18 giu. 1999 (RU 1999 3131; FF 1999 698).Nuovo testo
+Nuovo testo giusta il n. II 3 dell’all. alla L sulla Banca nazionale del 3 ott. 2003, in vigore
+dal 1° mag. 2004 (RS 951.11).
+Introdotto dal n. I della LF del 18 giu. 1999 (RU 1999 3131; FF 1999 698). Nuovo testo
 giusta l’art. 31 n. 2 della LF del 23 giu. 2000 sulla Cassa pensioni della Confederazione,
 in vigore dal 1° mar. 2001 (RS 172.222.0).
 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
@@ -737,23 +733,24 @@ Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 
 Gestione finanziaria
 
-Capitolo 7: Compilazione dei conti in casi speciali20
-Art. 37 ...21
+Capitolo 7: Compilazione dei conti in casi speciali21
+Art. 37
+
+...22
+
 Le finanze e la contabilità delle aziende e degli istituti federali non autonomi devono
 essere conformi, salvi restando i principi generali (art. 2 e 3), alle esigenze dell’esercizio. I conti devono essere compilati in modo che sia possibile verificarne con sicurezza e compiutezza lo stato patrimoniale, i debiti, i crediti e il risultato d’esercizio.
-Art. 3822
-Art. 38a23
+Art. 3823
+Art. 38a24
 
 Unità amministrative che eseguono mandati di prestazioni
 
 1 Riguardo alle unità amministrative incaricate di un mandato di prestazioni in virtù
 
-dell’articolo 44 della legge del 21 marzo 199724 sull’organizzazione del Governo e
-dell’Amministrazione e disponenti di una contabilità d’esercizio adattata, il Consiglio federale può sottoporre la compilazione dei conti prevista dalla presente legge a
-norme speciali che assicurino l’efficienza dell’attività dell’Amministrazione. In tal
-caso, le norme speciali possono derogare ai principi contabili enumerati nell’articolo
-3 e all’obbligo di presentare le richieste di crediti supplementari secondo l’articolo
-17.
+dell’articolo 44 della legge del 21 marzo 199725 sull’organizzazione del Governo e
+dell’Amministrazione e disponenti di una contabilità d’esercizio adattata, il Consiglio federale può sottoporre la compilazione dei conti prevista dalla presente legge
+a norme speciali che assicurino l’efficienza dell’attività dell’Amministrazione. In tal
+caso, le norme speciali possono derogare ai principi contabili enumerati nell’articolo 3 e all’obbligo di presentare le richieste di crediti supplementari secondo l’articolo 17.
 2 La compilazione dei conti secondo le norme speciali è parte integrante del consun-
 
 tivo e del preventivo della Confederazione.
@@ -771,11 +768,11 @@ disposizioni esecutive.
 le aliquote d’ammortamento e definisce le sottocategorie di crediti di pagamento e
 d’impegno.
 
-20
 21
 22
 23
 24
+25
 
 12
 
@@ -797,9 +794,9 @@ Art. 40
 
 Diritto previgente: abrogazione
 
-La legge federale del 18 dicembre 196825 concernente la gestione finanziaria della
+La legge federale del 18 dicembre 196826 concernente la gestione finanziaria della
 Confederazione è abrogata.
-Art. 40a26
+Art. 40a27
 
 Disposizione transitoria
 
@@ -818,11 +815,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199027
+Data dell’entrata in vigore: 1° luglio 199028
 
-25
 26
 27
+28
 
 [RU 1969 299, 1979 1318 n. II]
 Introdotto dal n. I della LF del 19 dic. 2003, con effetto sino al 31 dic. 2007
