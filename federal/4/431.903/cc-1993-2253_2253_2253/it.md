@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20000401-it-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20000801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro delle imprese e degli stabilimenti
 
 431.903
 
-del 30 giugno 1993 (Stato 16 maggio 2000)
+del 30 giugno 1993 (Stato 11 luglio 2000)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19921 sulla statistica federale
@@ -144,7 +144,11 @@ la cifra d'affari;
 e.
 
 codici per rilevazioni statistiche e dati supplementari necessari alla gestione
-del registro.
+del registro;
+
+f.2
+
+partecipazioni finanziarie di maggioranza ad altre imprese in percentuale.
 
 Art. 4
 
@@ -153,8 +157,7 @@ Fonti
 I dati registrati nel RIS provengono dalle seguenti fonti:
 a.
 
-inchieste sulle nuove imprese giusta l'ordinanza del 30 giugno 19932
-sull'esecuzione di rilevazioni statistiche federali;
+inchieste sulle nuove imprese giusta l'ordinanza del 30 giugno 19933 sull'esecuzione di rilevazioni statistiche federali;
 
 b.
 
@@ -168,21 +171,24 @@ d.
 
 registri della Confederazione, dei Cantoni e dei Comuni;
 
-e.3 comunicazioni del personale di distribuzione della Posta Svizzera;
-f.
+e.4 comunicazioni del personale di distribuzione della Posta Svizzera;
 
 2
 3
+4
 
 2
 
-elenchi ufficiali di indirizzi;
-
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 RS 235.1
-Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU
-1997 2779).
+Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
 
 Registro delle imprese e degli stabilimenti
+
+f.
+
+elenchi ufficiali di indirizzi;
 
 g.
 
@@ -190,11 +196,28 @@ comunicazioni di imprese, di stabilimenti e di associazioni;
 
 h.
 
-comunicazioni di utenti di dati del registro.
+comunicazioni di utenti di dati del registro;
 
-Art. 5
+i.5
+
+Registri delle casse di compensazione cantonali (CCC);
+
+j.6
+
+Registri delle casse di compensazione professionali (CCP):
 
 431.903
+
+k.7 Banche dati d’imprese private;
+l.8
+
+Registro IVA dell’Amministrazione federale delle contribuzioni;
+
+m.9
+
+Banca dati STOLIS dell’Amministrazione federale delle contribuzioni.
+
+Art. 5
 
 Accesso ai dati
 
@@ -206,7 +229,7 @@ Registrazione e modificazione dei dati
 1 I dati sono registrati dall'Ufficio federale e modificati previa necessaria verifica-
 
 zione.
-2 ...4
+2 ...10
 
 Art. 7
 
@@ -229,6 +252,27 @@ ficio federale presso le imprese e gli stabilimenti.
 3 Il RIS serve in particolare all'Ufficio federale per studi statistici sulle imprese e
 
 sugli stabilimenti.
+
+5
+6
+7
+8
+9
+10
+
+Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Abrogato dal n. I dell'O del 29 giu. 1994 (RU 1994 1585).
+
+3
+
+431.903
+
+Statistica
+
 4 Per poter svolgere le sue attività statistiche, per un periodo di tempo limitato, l'Uf-
 
 ficio federale può completare informazioni statistiche con i dati contenuti nel RIS,
@@ -245,18 +289,7 @@ nel RIS, con l'eccezione della cifra d'affari.
 2 L'Ufficio federale può comunicare il nome, l'indirizzo, il numero RIS, il genere
 
 dell'attività economica, l'appartenenza a zone di produzione e di pianificazione, le
-
-4
-
-Abrogato dal n. I dell’O del 29 giu. 1994 (RU 1994 1585).
-
-3
-
-431.903
-
-Statistica
-
-coordinate degli edifici e la forma giuridica delle imprese e degli stabilimenti a servizi ufficiali e a privati, conformemente all’articolo 19 della legge.
+coordinate degli edifici e la forma giuridica delle imprese e degli stabilimenti a servizi ufficiali e a privati, conformemente all'articolo 19 della legge.
 Art. 10
 
 Comunicazione ad altri scopi
@@ -282,20 +315,24 @@ siano state prese le misure organizzative e tecniche atte a garantire la protezi
 sciplinate nell'allegato.
 3 Per il resto, l'elaborazione dei dati è disciplinata dalle disposizioni della legge fe-
 
-derale del 19 giugno 19925 sulla protezione dei dati.
+derale del 19 giugno 199211 sulla protezione dei dati.
 Art. 11
 
 Servizi ufficiali autorizzati a accedere ai dati
 
-1 I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:6
+1 I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:12
 
 a.
 
 l'Ufficio federale;
 
-b.
+b.13 Segretariato di Stato dell’economia (Seco);
 
-l'Ufficio federale dello sviluppo economico del lavoro7 (UFSEL);
+11
+12
+13
+
+4
 
 c.
 
@@ -309,6 +346,14 @@ e.
 
 l'Ufficio federale dell'energia (UFE);
 
+RS 235.1
+Nuovo testo giusta il n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
+2274).
+Nuovo testo giusta il n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
+1735).
+
+Registro delle imprese e degli stabilimenti
+
 f.
 
 gli uffici cantonali e comunali di statistica (UCS);
@@ -321,47 +366,18 @@ h.
 
 gli uffici regionali e comunali del lavoro (URCL);
 
-i.8
+431.903
 
-amministrazione federale delle contribuzioni (AFC);
-
+i.14 amministrazione federale delle contribuzioni (AFC);
 k.
 
 ...
 
-l.9
+l.15 Uffici cantonali dell’agricoltura (UCA);
+m.16 Regia federale degli alcool (RFA);
+2 I seguenti servizi sono collegati al sistema ad altri scopi:17
 
-Uffici cantonali dell'agricoltura (UCA)
-
-m.10 Regia federale degli alcool (RFA)
-
-5
-6
-7
-8
-9
-10
-
-4
-
-RS 235.1
-Nuovo testo giusta il n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
-2274).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Introdotta dal n. I dell'O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-
-Registro delle imprese e degli stabilimenti
-
-431.903
-
-2 I seguenti servizi sono collegati al sistema ad altri scopi:11
-
-a.
-
-UFSEL;
-
+a.18 Seco;
 b.
 
 UFDS;
@@ -388,23 +404,59 @@ UCL;
 
 h.
 
-URCL.
+URCL;
 
-i.12 Ufficio federale di veterinaria (UFV)
-k.13 Istituto di virologia e d’immunoprofilassi (IVI).
-l.14 UCA
-m.15 Uffici cantonali di veterinaria (UCV)
-n.16 RFA
-o.17 Amministrazione federale delle dogane (AFD)
+i.19 Ufficio federale di veterinaria (UFV);
+k.20 Istituto di virologia e d’immunoprofilassi (IVI);
+l.21 UCA;
+m.22 Uffici cantonali di veterinaria (UCV);
+n.23 RFA;
+o.24 Amministrazione federale delle dogane (AFD);
+
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+
+Introdotta dal n. I dell'O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Nuovo testo giusta il n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
+2274).
+Nuovo testo giusta il n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
+1735).
+Introdotto dal n. I dell'O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
+Introdotto dal n. I dell'O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+
+5
+
+431.903
+
+Statistica
+
+p.25 Casse di compensazione cantonali (CCC);
+q.26 Casse di compensazione professionali (CCP).
 3 Le modalità d'accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
 
 mente nell'allegato.
-Art. 12
+Art. 1227
 
 Pubblicazione dei dati
 
 I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate
-imprese o stabilimenti non possono essere pubblicati.
+imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice
+dell’attività economica.
 Art. 13
 
 Emolumenti
@@ -418,32 +470,8 @@ emolumento.
 
 servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono
 compiti della Confederazione è gratuita.
-
-11
-12
-13
-14
-15
-16
-17
-
-Nuovo testo giusta il n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
-2274).
-Introdotto dal n. I dell'O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
-Introdotto dal n. I dell'O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-
-5
-
-431.903
-
-Statistica
-
 3 Il calcolo degli emolumenti è effettuato conformemente all'ordinanza del 30 giugno
-199318 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+199328 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -453,17 +481,41 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199219 sulla protezione dei dati.
+del 19 giugno 199229 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 1520
+Art. 1530
 
 Sicurezza dei dati
 
 La sicurezza dei dati è disciplinata dalle disposizioni dell’ordinanza del 14 giugno
-199321 relativa alla legge sulla protezione dei dati e da quelle del capitolo 3
-dell’ordinanza del 23 febbraio 200022 sull’informatica nell’Amministrazione
-federale (OIAF).
+199331 relativa alla legge sulla protezione dei dati e da quelle del capitolo 3
+
+25
+26
+27
+28
+29
+30
+31
+
+6
+
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Nuovo testo giusta il n. I dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
+1735).
+RS 431.09
+RS 235.1
+Nuovo testo giusta il n. II 11 dell'all. dell'O del 23 feb. 2000 sull'informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+RS 235.11
+
+Registro delle imprese e degli stabilimenti
+
+431.903
+
+dell’ordinanza del 23 febbraio 200032 sull’informatica nell’Amministrazione federale (OIAF).
 Art. 16
 
 Disposizioni penali
@@ -476,7 +528,7 @@ Art. 17
 
 Abrogazione del diritto vigente
 
-L'ordinanza del 12 dicembre 198823 sulla tenuta di un registro delle imprese e degli
+L'ordinanza del 12 dicembre 198833 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -484,148 +536,695 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-18
-19
-20
-21
-22
-23
+32
+33
 
-6
-
-RS 431.09
-RS 235.1
-Nuovo testo giusta il n. II 11 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
-RS 235.11
 RS 172.010.58
 [RU 1988 2187, 1990 521]
-
-Registro delle imprese e degli stabilimenti
-
-431.903
-
-Allegato24
-(art. 5, 9 e 10)
-
-Contenuto e accesso al RIS
-Abbreviazioni e spiegazioni:
-RIS-AGR
-Registro delle imprese degli stabilimenti del settore economico
-primario
-RIS-UNT
-Registro delle imprese e degli stabilimenti dei settori economici
-secondario e terziario
-UST
-Ufficio federale di statistica
-AFC
-Amministrazione federale delle contribuzioni
-AFD
-Amministrazione federale delle dogane
-FFS
-Ferrovie federali svizzere
-INSAI
-Istituto nazionale svizzero di assicurazione contro gli infortuni
-UA
-Segreteria dell’ufficio dell’alimentazione
-RFA
-Regia federale degli alcool
-IVI
-Istituto di virologia e d’immunoprofilassi
-UA
-Segreteria dell’ufficio dell’alimentazione
-UFAFP
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
-UFAG
-Ufficio federale dell’agricoltura
-UFAS
-Ufficio federale delle assicurazioni sociali
-UFDS
-Ufficio federale degli stranieri
-UFE
-Ufficio federale dell’energia
-UFSEL
-Ufficio federale dello sviluppo economico e del lavoro
-UFV
-Ufficio federale di veterinaria
-UCA
-Uffici cantonali dell’agricoltura
-UCL
-Uffici cantonali del lavoro
-UCS
-Uffici cantonali e comunali di statistica
-UCV
-Uffici cantonali di veterinaria
-URCL
-Uffici regionali e comunali del lavoro
-1
-Sistema AGIS –Sistema d'informazione della politica agricola
-(UFAG)
-2
-Sistema SILAK –garanzia della manodopera agricola in periodi di
-crisi (UFAG)
-
-24
-
-Nuovo testo giusta il n. I dell'O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
-2274).
 
 7
 
 431.903
 
-3
-
 Statistica
 
-Sistema COLSTA –mediazione di posti di lavoro e statistica del
-mercato del lavoro (UFSEL )
-Sistema RCS –Registro centrale degli stranieri (UFDS)
-Sistema rifiuti speciali (UFAFP)
-Sistema del registro IVA (AFC)
-Contenuto obbligatorio
-Contenuto facoltativo
-Nessun contenuto
-Accesso diretto, con possibilità di visualizzazione e di notifica di
-modificazione
-Accesso diretto, con possibilità di visualizzazione e di registrazione di
-modificazione
-Accesso per il tramite di chiave comune (numeri RIS)
-Accesso sotto altre forme (liste, copie e supporti elettronici)
-FSEL
+Allegato34
+(art. 5, 9, 10)
 
-4
-5
-6
-X
-F
-A
-B
-C
-D
+Contenuto e accesso al RIS
+Abbreviazioni e spiegazioni:
+AFC
+
+Amministrazione federale delle contribuzioni
+
+AFD
+
+Amministrazione federale delle dogane
+
+CCC
+
+Casse di compensazione cantonali
+
+CCP
+
+Casse di compensazione professionali
+
+CD
+
+Casse di disoccupazione (riconosciute)
+
+INSAI
+
+Istituto nazionale svizzero di assicurazione contro gli infortuni
+
+IVI
+
+Istituto di virologia e d’immunoprofilassi
+
+RFA
+
+Regia federale degli alcool
+
+RIS-AGR
+
+Registro delle imprese e degli stabilimenti del settore economico
+primario
+
+RIS-UNT
+
+Registro delle imprese e degli stabilimenti dei settori economici
+secondario e terziario
+
+Seco
+
+Segretariato di Stato dell’economia
+
+UA
+
+Segreteria dell’ufficio dell’alimentazione
+
+UCA
+
+Uffici cantonali dell’agricoltura
+
+UCL
+
+Uffici cantonali del lavoro
+
+UCS
+
+Uffici cantonali e comunali di statistica
+
+UCV
+
+Uffici cantonali di veterinaria
+
+UFAFP
+
+Ufficio federale dell’ambiente, delle foreste e del paesaggio
+
+UFAG
+
+Ufficio federale dell’agricoltura
+
+UFAS
+
+Ufficio federale delle assicurazioni sociali
+
+UFDS
+
+Ufficio federale degli stranieri
+
+UFE
+
+Ufficio federale dell’energia
+
+UST
+
+Ufficio federale di statistica
+
+UFV
+
+Ufficio federale di veterinaria
+
+URCL
+
+Uffici regionali e comunali del lavoro
+
+1
+
+Sistema AGIS - Sistema d’informazione della politica agricola
+(UFAG)
+
+34
 
 8
 
+Nuovo testo giusta il n. II dell'O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
+1735).
+
 Registro delle imprese e degli stabilimenti
 
 431.903
+
+2
+
+Sistema SILAK - garanzia della manodopera agricola in periodi di
+crisi (UFAG)
+
+3
+
+Sistema COLSTA - mediazione di posti di lavoro e statistica del
+mercato del lavoro (Seco)
+
+4
+
+Sistema RCS - Registro centrale degli stranieri (UFDS)
+
+5
+
+Sistema rifiuti speciali (UFAFP)
+
+6
+
+Sistema del registro IVA (AFC)
+
+7
+
+Sistema STOLIS (AFC)
+
+8
+
+SPAD Sistemi di pagamento delle casse di disoccupazione (Seco)
+
+–
+
+Nessun contenuto
+
+A
+
+Accesso diretto, con possibilità di visualizzazione e di notifica di
+modificazione
+
+B
+
+Accesso diretto, con possibilità di visualizzazione e di registrazione
+di modificazione
+
+C
+
+Accesso per il tramite di chiave comune (numeri RIS)
+
+D
+
+Accesso sotto altre forme (liste, copie e supporti elettronici)
+
+F
+
+Contenuto facoltativo
+
+X
+
+Contenuto obbligatorio
 
 9
 
-431.903
+Contenuto
+RIS-AGR
 
 10
 
+Numero RIS
+X
+Nome e indirizzo dell’impresa
+X
+Numero del Comune
+X
+Numero delle persone addette
+X
+secondo il sesso e il grado di
+occupazione
+Genere dell’attività economica X
+Forma giuridica
+X
+Data dell’iscrizione nel RIS
+X
+Data dell’iscrizione o eventuale F
+radiazione dal registro di
+commercio
+Data alla quale è stata resa nota F
+la chiusura di un’impresa o di
+uno stabilimento
+Capitale sociale delle società
+F
+anonime
+Per le imprese agricole: numero X
+delle unità di bestiame grosso,
+dati sullo sfruttamento del suolo,
+la professione e l’età del capo
+azienda
+
+Tipo di accesso e contenuto
+
+1. RIS-AGR
+
 Statistica
 
-Registro delle imprese e degli stabilimenti
+B
+
+B
+
+A,D
+
+A,D
+
+A,D
+
+B
+
+IVI
+
+A,D
+
+A,D A,D A,D
+A,D A,D A,D
+A,D A,D A,D
+A,D
+
+AFD
+
+UCV AFC
+
+A,D A,D A,D A,D D
+A,D A,D A,D A,D D
+A,D A,D A,D A,D D
+
+A,C
+A,C
+A,C
+
+A,C
+A,C
+A,C
+
+INSAI CD
+
+A,D A,D A,D A,D D
+A,D A,D A,D A,D D
+A,D A,D A,D A,D D
+
+UFDS RFA
+
+A,D A,D A,D
+A,D A,D A,D
+A,D A,D A,D
+A,D
+
+URCL UFV
+
+4
+
+UCA URS
+
+A,D A,C A,C A,D A,D A,C
+A,D A,C A,C A,D A,D A,C
+A,D A,C A,C A,D A,D A,C
+A,D
+
+UCL
+
+A,D
+A,D
+A,D
+
+Seco
+
+1,2,3,4,6,8 B
+1,2,3,4,6,8 B
+1,2,3,4,6,8 B
+4
+B
+
+UFAG UA
+
+A,D A,C A,C A,D A,D A,C
+A,D A,C A,C A,D A,D A,C
+A,D A,C A,C A,D A,D A,C
+A,D
+
+UST
+
+Utente
+
+1,2,3,4,6,8 A,D A,D
+1,2,3,4,6,8 B
+A,D
+1,2,3,4,6,8 B
+A,D
+4
+B
+
+Scambio
+con altri
+sistemi
 
 431.903
+
+B
+B
+B
+
+1
+1
+1,2
+
+1,2,3,4,8
+
+F
+F
+F
+
+F
+F
 
 11
 
+B
+
+B
+B
+
+UST
+
+X
+
+Utente
+
+Per le imprese forestali
+pubbliche: dati sulla superficie
+boschiva e sulle forniture
+di legna
+Numero di telefono
+Coordinate degli edifici
+Appartenenza a zone di
+produzione e di pianificazione
+Cifra d’affari
+Codici per le rilevazioni
+statistiche e dati supplementari
+necessari alla gestione del
+registro
+
+Scambio
+con altri
+sistemi
+
+Contenuto
+RIS-AGR
+
+Tipo di accesso e contenuto
+
+Registro delle imprese e degli stabilimenti
+
+A,D
+
+A,D
+A,D
+A,D
+
+Seco
+
+UCA URS
+
+A,D A, D
+D
+A, D
+A,C A,D A, D
+
+UCL
+
+IVI
+
+AFD
+
+UCV AFC
+
+A,C
+
+INSAI CD
+
+A,D A,D A,D A, D D
+
+A,D A,D A,D A, D
+D
+D
+D
+D
+A,D A,D A,D A, D
+
+UFDS RFA
+
+A,D A,D A,D
+
+A,D
+D
+D
+A,D D
+
+URCL UFV
+
+A,D A,C A,C A,D A,D A,C
+
+A,D
+
+UFAG UA
+
 431.903
 
+Contenuto
+RIS-UNT
+
 12
+
+Numero RIS
+X
+Nome e indirizzo dell’impresa
+X
+Numero del Comune
+X
+Numero delle persone addette
+X
+secondo il sesso e il grado di
+occupazione
+Genere dell’attività economica
+X
+Forma giuridica
+X
+Data dell’iscrizione nel RIS
+X
+Data dell’iscrizione o eventuale
+X
+radiazione dal registro di
+commercio
+Data alla quale è stata resa nota la X
+chiusura di un’impresa o di uno
+stabilimento
+Capitale sociale delle società
+X
+anonime
+Per le imprese agricole: numero
+delle unità di bestiame grosso, dati
+sullo sfruttamento del suolo, la
+professione e l’età del capo azienda
+Per le imprese forestali pubbliche: dati sulla superficie boschiva e
+sulle forniture di legna
+
+Tipo di accesso e contenuto
+
+2. RIS-UNT
+
+Statistica
+
+4
+B
+
+B
+
+A,D
+
+A,C A,D
+A,C A,D
+A,C A,D
+A,D
+
+3,4,5,6,7,8 B
+3,4,5,6,7,8 B
+3,4,5,6,7,8 B
+4
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+Seco UFDS UFAS UFAFP UFE
+
+A,C A,D
+A,C A,D
+A,C A,D
+A,D
+
+UFS
+
+Utente
+
+3,4,5,6,7,8 A
+3,4,5,6,7,8 B
+3,4,5,6,7,8 B
+4
+B
+
+Scambio
+con altri
+sistemi
+
+D
+D
+D
+
+D
+D
+D
+
+UCS
+
+URCL
+
+A,D
+
+A,D
+
+A,C A,D A,C
+A,C A,D A,C
+A,C A,D A,C
+A,D
+
+A,C A,D A,C
+A,C A,D A,C
+A,C A,D A,C
+A,D
+
+INSAI UCL
+
+UFV
+
+IVI
+
+CCC
+
+CCP
+
+CD
+
+A,D A,D A,D A,D A,D A,C
+A,D A,D A,D A,D A,D A,C
+A,D A,D A,D A,D A,D A,C
+
+A,D A,D A,D A,D A,D A,C
+A,D A,D A,D A,D A,D A,C
+A,D A,D A,D A,D A,D A,C
+
+AFC
+
+431.903
+
+Contenuto
+RIS-UNT
+
+13
+
+Numero di telefono
+F
+Coordinate degli edifici
+F
+Appartenenza a zone di produzione F
+e di pianificazione
+Cifra d’affari
+F
+Partecipazioni finanziarie di
+F
+maggioranza ad altre imprese in
+percentuale
+Codici per le rilevazioni statistiche F
+e dati supplementari necessari alla
+gestione del registro
+
+Tipo di accesso e contenuto
+
+Registro delle imprese e degli stabilimenti
+
+B
+B
+
+B
+B
+B
+
+UFS
+
+Utente
+
+3,4,5,6,7,8 B
+
+Scambio
+con altri
+sistemi
+
+A,C A,D
+
+A
+
+A
+
+A
+
+Seco UFDS UFAS UFAFP UFE
+
+D
+
+A,D
+A,D
+A,D
+
+UCS
+
+URCL
+
+A,C A,D A,C
+
+INSAI UCL
+
+D
+
+UFV
+
+D
+
+IVI
+
+CCC
+
+CCP
+
+CD
+
+A,D A,D A,D A,D A,D A,C
+
+AFC
+
+431.903
+
+431.903
+
+14
 
 Statistica
