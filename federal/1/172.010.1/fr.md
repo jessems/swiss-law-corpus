@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-fr-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20001115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20001115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 25 juillet 2000)
+du 25 novembre 1998 (Etat le 14 novembre 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -894,8 +894,9 @@ l'organisation du Département fédéral de justice et police (RS 172.213.1), l'
 l'O du 13 déc. 1999 sur l'organisation du Département fédéral de la défense, de la
 protection de la population et des sports (RS 172.214.1), l'art. 19 de l'O du 23 fév. 2000
 sur la météorologie et la climatologie (RS 429.11), le ch. II de l'O du 28 juin 2000
-(RO 2000 1849) et l'art. 19 ch. 3 de l'O du 28 juin 2000 sur l’organisation du
-Département fédéral de l’intérieur, en vigueur depuis le 1er août 2000 (RS 172.212.1).
+(RO 2000 1849), l'art. 19 ch. 3 de l'O du 28 juin 2000 sur l’organisation du Département
+fédéral de l’intérieur (RS 172.212.1) et l'art. 13 de l'O du 25 oct. 2000 sur la promotion
+de l'image de la Suisse à l'étranger (RS 194.11).
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
@@ -931,7 +932,10 @@ Direction du développement et de la coopération
 Direzione dello sviluppo e della cooperazione
 Direcziun per svilup e cooperaziun
 2. Unités de l’administration fédérale décentralisée:
-Aucune
+Präsenz Schweiz
+Présence Suisse
+Presenza Svizzera
+Preschientscha Svizra
 
 15
 
