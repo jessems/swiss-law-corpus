@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 4. Mai 2004)
+vom 3. Februar 1993 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes vom
 20. Dezember 19681 (VwVG),
 und die Ziffern 1 Absatz 3 Buchstabe a und 2 Absatz 3 der Schlussbestimmungen
-zur Änderung vom 4. Oktober 19912 des Bundesrechtspflegegesetzes (OG)3,
+zur Änderung vom 4. Oktober 19912 des Bundesrechtspflegegesetzes vom
+16. Dezember 19433 (OG),
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -49,7 +50,6 @@ Amtsdauer wählen.
 5 Der Vizepräsident vertritt den Präsidenten in richterlichen und administrativen Prä-
 
 sidialgeschäften.
-
 AS 1993 879
 1
 SR 172.021
@@ -61,6 +61,7 @@ SR 173.110
 1
 
 173.31
+
 Art. 3
 
 Eidgenössische richterliche Behörden
@@ -246,7 +247,6 @@ Sekretariat.
 und den Ausführungsbestimmungen.9 Hat eine Kommission in einer Amtssprache so
 wenige Beschwerden pro Jahr zu behandeln, dass sich die Anstellung von Sekretariatspersonal für einen festen Teil der wöchentlichen Arbeitszeit nicht rechtfertigt, so
 kann das Departement für die betreffende Sprache einen juristischen Sekretär sowie
-das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine Möglich-
 
 8
 9
@@ -261,7 +261,7 @@ Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
-keit besteht, das Sekretariat mit demjenigen einer anderen Kommission zusammenzulegen.10
+das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine Möglichkeit besteht, das Sekretariat mit demjenigen einer anderen Kommission zusammenzulegen.10
 Art. 12
 
 Juristische Sekretäre
@@ -582,10 +582,11 @@ Rekurskommission für die Stiftung Pro Helvetia
 Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im
 Ausland wohnenden Personen
 Rekurskommission für kollektive Leistungen der Alters- und Invalidenversicherung
-Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
+Beschwerdekommission der beruflichen Alters-, Hinterlassenen und Invalidenvorsorge
 Rekurskommission für die Spezialitätenliste in der Krankenversicherung
 Rekurskommission für die Unfallversicherung
 Rekurskommission für Heilmittel
+Rekurskommission für medizinsche Aus- und Weiterbildung
 Eidgenössisches Justiz- und Polizeidepartement
 Rekurskommission für geistiges Eigentum
 Rekurskommission für Spielbanken
@@ -606,8 +607,8 @@ Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vo
 Ziff. I der V vom 24. Okt. 2001 (AS 2001 2747), Ziff. II 1 der V vom 17. Okt. 2001
 (AS 2001 3294), Ziff. I der V vom 11. Sept. 2002 (AS 2002 3635), Art. 25 der V vom
 29. Nov. 2002 über die Adoptionsvermittlung (SR 211.221.36), Ziff. II 3 der V vom
-25. Juni 2003 (AS 2003 2122) und Ziff. I der V vom 5. März 2004, in Kraft seit
-1. Juli 2004 (AS 2004 2155).
+25. Juni 2003 (AS 2003 2122), Ziff. I der V vom 5. März 2004 (AS 2004 2155) und vom
+3. Dez. 2004 (AS 2004 5267).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -686,7 +687,8 @@ Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 Anhang 3
 
 Änderung anderer Erlasse
-1. Bundesgesetz über das Verwaltungsverfahren32
+1. Bundesgesetz vom 20. Dezember 196832 über
+das Verwaltungsverfahren
 Art. 1 Abs. 2 Bst. b
 ...
 
