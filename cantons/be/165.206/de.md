@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "165.206"
 title: "Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental) und Xlll (Obersimmental - Saanen)"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/123488/de"
+version: "1999-06-01"
+source: "https://www.lexfind.ch/tolv/123491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22223"
 format: "pdf"
 ---
@@ -15,12 +15,15 @@ format: "pdf"
 Reglement
 über die Obliegenheiten und Verrichtungen der
 Gerichtspräsidentinnen und Gerichtspräsidenten in den
-Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental)
-und Xlll (Obersimmental - Saanen)
+Gerichtskreisen Vl (Signau – Trachselwald), IX (Schwarzenburg –
+Seftigen), Xl (Interlaken – Oberhasli), Xll (Frutigen – Niedersimmental)
+und Xlll (Obersimmental – Saanen)
 Das Obergericht des Kantons Bern,
 in Ausführung von Artikel 30 Absatz 2 des Gesetzes vom 14. März 1995 über die Organisation der
-Gerichtsbehörden in Zivil- und Strafsachen [BSG 161.1] und von Artikel 14 Absatz 1 des Dekretes vom 16.
-März 1995 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft [BSG 161.11] ,
+Gerichtsbehörden in Zivil- und Strafsachen [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der
+Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1] und von Artikel 14 Absatz 1 des Dekretes vom 16.
+März 1995 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft [Aufgehoben durch D
+vom 8. 9. 2009 über die Besetzung von Richter - und Staatsanwaltsstellen, BSG 161.11] ,
 beschliesst:
 Art. 1
 Die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den
@@ -54,12 +57,13 @@ oder nicht nur auf Einzelfälle beschränkt ist, hat die Aufsichtskammer sie zu 
 Art. 2
 1 Der Geschäftsleitung obliegen die Pflichten gemäss Artikel 15 Absatz 2 des Dekretes über die
 
-Organisation der Gerichtsbehörden und der Staatsanwaltschaft [BSG 161.11] .
+Organisation der Gerichtsbehörden und der Staatsanwaltschaft [Aufgehoben durch D vom 8. 9. 2009 über die
+
+Besetzung von Richter - und Staatsanwaltsstellen, BSG 161.11] .
 2 Sie ist bei Bedarf von den Obliegenheiten gemäss Artikel 1 zu entlasten.
 3 Weitergehende Regelungen bleiben vorbehalten. Diese sind von der Aufsichtskammer des Obergerichts
 
 zu genehmigen.
-
 Art. 3
 Dieses Reglement tritt am 1. Januar 1997 in Kraft.
 Bern, 16. September 1996
@@ -67,6 +71,8 @@ Namens des Obergerichts
 Der Obergerichtspräsident: Naegeli
 Der Obergerichtsschreiber: Scheurer
 Anhang
-16. 9. 1996 R BAG 96-77, in Kraft am 1. 1. 1997
+16.9.1996 R
+BAG 96–77, in Kraft am 1. 1. 1997
 Änderungen
-29. 3. 1999 R BAG 99-33, in Kraft am 1. 6. 1999
+29.3.1999 R
+BAG 99–33, in Kraft am 1. 6. 1999
