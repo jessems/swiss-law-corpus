@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordinanza del 18 dicembre 2002 concernente il fondo di soccorso del personale federale (OFSPers)"
 short: "OFSPers"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20030601-it-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20031101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente il fondo di soccorso del personale federale
 (OFSPers)
-del 18 dicembre 2002 (Stato 18 febbraio 2003)
+del 18 dicembre 2002 (Stato 14 ottobre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoverso 5 della legge federale del 23 giugno 20001 sulla Cassa
@@ -48,11 +48,6 @@ a.
 unità amministrative secondo l’articolo 6 dell’ordinanza del 25 novembre
 19984 sull’organizzazione del Governo e dell’Amministrazione (OLOGA);
 
-b.
-
-servizi del Parlamento secondo l’articolo 8novies della legge del 23 marzo
-19625 sui rapporti fra i Consigli;
-
 RU 2003 299
 1
 RS 172.222.0
@@ -62,24 +57,26 @@ RS 172.220.1
 RS 611.0
 4
 RS 172.010.1
-5
-RS 171.11
 
 1
 
 172.222.023
 
+b.
+
 Personale federale
 
-c.
+servizi del Parlamento secondo l’articolo 8novies della legge del 23 marzo
+19625 sui rapporti fra i Consigli;
 
-Commissioni federali di ricorso e di arbitrato secondo gli articoli 71a–71c
-della legge federale del 20 dicembre 19686 sulla procedura amministrativa;
-
+c.6 Tribunale penale federale secondo la legge del 4 ottobre 20027 sul Tribunale
+penale federale come anche Commissioni federali di ricorso e di arbitrato
+secondo gli articoli 71a– 71c della legge federale del 20 dicembre 19688
+sulla procedura amministrativa;
 d.
 
 Tribunale federale secondo l’organizzazione giudiziaria del 16 dicembre
-19437;
+19439;
 
 e.
 
@@ -116,7 +113,33 @@ esclusi i mutui ipotecari.
 
 4 Non sussiste alcun diritto a prestazioni del fondo di soccorso.
 
+5
+
+6
+7
+8
+9
+
+2
+
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
+1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
+2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
+sul Parlamento (RS 171.10).
+Nuovo testo giusta il n. 5 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RS 172.220.117).
+RS 173.71
+RS 172.021
+RS 173.110
+
+Fondo di soccorso
+
 Art. 5
+
+172.222.023
 
 Principi
 
@@ -140,19 +163,9 @@ valuta regolarmente la sua attività.
 
 2
 
-Le istituzioni di soccorso del personale federale che ricevono mezzi finanziari secondo l’articolo 4 capoverso 3 lettera c sono tenute a osservare per analogia i principi di cui al capoverso 1 e all’articolo 4 capoverso 2.
-
-6
-7
-
-2
-
-RS 172.021
-RS 173.110
-
-Fondo di soccorso
-
-172.222.023
+Le istituzioni di soccorso del personale federale che ricevono mezzi finanziari
+secondo l’articolo 4 capoverso 3 lettera c sono tenute a osservare per analogia i
+principi di cui al capoverso 1 e all’articolo 4 capoverso 2.
 
 Sezione 3: Mezzi finanziari e amministrazione
 Art. 6
@@ -181,7 +194,7 @@ interessi e utili di capitale derivanti dall’investimento del suo patrimonio;
 e.
 
 multe conformemente all’articolo 99 capoverso 3 lettera b dell’ordinanza del
-3 luglio 20018 sul personale federale;
+3 luglio 200110 sul personale federale;
 
 f.
 
@@ -197,9 +210,25 @@ Gestione del patrimonio
 
 1 Il patrimonio del fondo di soccorso conformemente all’articolo 6 è gestito separa-
 
-tamente dall’Amministrazione federale delle finanze (art. 35 cpv. 1 LFC9).
+tamente dall’Amministrazione federale delle finanze (art. 35 cpv. 1 LFC11).
 2 La rimunerazione del patrimonio del fondo di soccorso si basa sull’articolo 46
-capoverso 2 dell’ordinanza dell’11 giugno 199010 sulle finanze della Confederazione.
+
+capoverso 2 dell’ordinanza dell’11 giugno 199012 sulle finanze della Confederazione.
+
+10
+11
+12
+
+RS 172.220.111.3
+RS 611.0
+RS 611.01
+
+3
+
+172.222.023
+
+Personale federale
+
 3 Gli utili di capitale, gli interessi e gli altri ricavi sono accreditati annualmente al
 fondo di soccorso.
 
@@ -215,11 +244,6 @@ Art. 9
 Organi
 
 Gli organi del fondo di soccorso sono:
-
-8
-9
-10
-
 a.
 
 il consiglio del fondo;
@@ -228,25 +252,17 @@ b.
 
 la segreteria.
 
-RS 172.220.111.3
-RS 611.0
-RS 611.01
-
-3
-
-172.222.023
-
 Art. 10
-
-Personale federale
 
 Compiti e competenze del consiglio del fondo
 
 Il consiglio del fondo:
+
+4
+
 a.
 
-stabilisce in un regolamento (regolamento delle prestazioni) i criteri e la
-procedura per valutare e decidere in merito alle domande di prestazioni e lo
+stabilisce in un regolamento (regolamento delle prestazioni) i criteri e la procedura per valutare e decidere in merito alle domande di prestazioni e lo
 sottopone all’UFPER per approvazione;
 
 b.
@@ -296,7 +312,11 @@ l.
 
 propone all’UFPER il credito di cui all’articolo 6 capoverso 2.
 
+Fondo di soccorso
+
 Art. 11
+
+172.222.023
 
 Composizione e costituzione del consiglio del fondo
 
@@ -306,9 +326,9 @@ datori di lavoro e quattro i lavoratori. Le regioni linguistiche e i sessi devon
 adeguatamente rappresentati. Il responsabile del segretariato è membro d’ufficio del
 consiglio del fondo con voto consultivo.
 2 Il consiglio del fondo si autocostituisce. Nomina il presidente e il vicepresidente
+
 (presidenza), scegliendoli tra i suoi membri. La presidenza deve essere composta di
 un rappresentante dei datori di lavoro e di uno dei lavoratori. Questi ultimi assumono alternativamente la carica di presidente per due anni.
-
 Art. 12
 
 Nomine
@@ -320,13 +340,7 @@ nel consiglio del fondo.
 3 La durata del mandato è di quattro anni. I membri possono rimanere in carica per
 12 anni al massimo.
 
-4
-
-Fondo di soccorso
-
 Art. 13
-
-172.222.023
 
 Riunioni, numero legale
 
@@ -334,7 +348,8 @@ Riunioni, numero legale
 2 Nel consiglio del fondo il numero legale è raggiunto quando almeno tre rappre-
 
 sentanti dei datori di lavoro e tre rappresentanti dei lavoratori sono presenti. Le
-decisioni sono prese a maggioranza semplice. In caso di parità di voti decide il presidente della seduta.
+decisioni sono prese a maggioranza semplice. In caso di parità di voti decide il
+presidente della seduta.
 3 Le decisioni possono essere prese anche mediante circolare. Sono valide quando
 
 tre quarti dei membri approvano una proposta. Queste decisioni devono essere
@@ -370,6 +385,12 @@ Procedura di ricorso
 può essere interposto ricorso al consiglio del fondo.
 2 Il regolamento delle prestazioni disciplina la procedura di ricorso.
 
+5
+
+172.222.023
+
+Personale federale
+
 Sezione 5: Ufficio di revisione del fondo di soccorso
 Art. 16
 
@@ -395,12 +416,6 @@ c.
 
 riferisce annualmente al fondo di soccorso e all’autorità di sorveglianza sui
 risultati della verifica di cui alla lettera a.
-
-5
-
-172.222.023
-
-Personale federale
 
 Sezione 6: Autorità di sorveglianza del fondo di soccorso
 Art. 18
