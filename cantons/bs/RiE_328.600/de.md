@@ -1,0 +1,156 @@
+---
+jurisdiction: "BS"
+number: "RiE 328.600"
+title: "Ordnung betreffend die Zahnpflege bei Kindern"
+lang: "de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/21469/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4902"
+format: "pdf"
+---
+
+Zahnpflegeordnung
+
+RiE 328.600
+
+Ordnung betreffend die Zahnpflege bei Kindern
+(Zahpflegeordnung)
+Vom 26. Oktober 1994 (Stand 1. Januar 2002)
+Der Einwohnerrat der Einwohnergemeinde Riehen,
+gestützt auf § 25 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985 1) und gestützt auf § 3
+Abs. 2 des Gesetzes betreffend die öffentliche Zahnpflege vom 8. Dezember 1993 2), auf Antrag des Gemeinderates, beschliesst folgende
+Ordnung, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide Geschlechter einschliessen:
+§ 1.
+
+Grundsatz
+
+Für die Kinder im Kindergartenalter und im schulpflichtigen Alter
+mit Wohnsitz in Riehen gewährleistet die Gemeinde Riehen nach
+Massgabe dieser Ordnung eine angemessene Schulzahnpflege.
+1
+
+§ 2.
+
+Umfang der Schulzahnpflege
+
+Die Schulzahnpflege umfasst unentgeltliche prophylaktische Massnahmen und entgeltliche Behandlungen von Zahnerkrankungen.
+2
+Gemäss kantonalem Zahnpflegegesetz sind folgende minimale Leistungen zu erbringen:
+a)
+Die regelmässige unentgeltliche Durchführung von gruppenprophylaktischen Massnahmen sowie allfällig sich daraus ergebende einmalige individuelle Beratungen.
+b)
+In den Kindergärten mindestens einmal, höchstens dreimal
+jährlich Instruktionen über die Zahnreinigung und Informationen über die Kariesprophylaxe.
+c)
+Die regelmässige unentgeltliche Kontrolle der Gebisse und
+die entgeltliche Behandlung der erkrankten Zähne. Die Kontrollen sind für Kinder vom 1. bis 9. Schuljahr obligatorisch;
+sie sind jährlich einmal durchzuführen, auch in den Kindergärten.
+d)
+Die Untersuchung und die Behandlung von Stellungsanomalien der Zähne und des Kiefers, soweit eine erhebliche funktionelle Störung der Kaufunktion vorliegt.
+3
+Im Rahmen der öffentlichen Schulzahnpflege können auch Kleinkinder primärprophylaktisch und zahnärztlich betreut werden.
+4
+Die Behandlung darf nur im Einverständnis mit den gesetzlichen
+Vertretern des Kindes durchgeführt werden. Notfallmassnahmen im
+Interesse des Kindes dürfen auch ohne vorgängige Einwilligung vorgenommen werden.
+1
+
+Die Gemeindeordnung vom 23. 10. 1985 ist aufgehoben. Massgebend ist jetzt
+§ 21 Abs. 3 lit. b der Gemeindeordnung der Einwohnergemeinde Riehen
+vom 27. 2. 2002 (wirksam seit 1. 7. 2002, RiE 111.100).
+2)
+SG 328.200.
+1)
+
+1
+
+RiE 328.600
+
+Riehen: Einwohnergemeinde
+
+§ 3.
+Die Gemeinde übernimmt das Defizit der Schulzahnpflege für Kinder mit Wohnsitz in Riehen.
+1
+
+§ 4.
+
+Organisatorisches
+
+Die Gemeinde Riehen überträgt dem Sanitätsdepartement des
+Kantons Basel-Stadt die Durchführung der Schulzahnpflege für die
+Kinder mit Wohnsitz in Riehen.
+2
+Der Auftrag beinhaltet folgende Aufgabenbereiche:
+a)
+Durchführung der gesetzlich vorgeschriebenen ProphylaxeMassnahmen in den Schulklassen und Kindergärten von Riehen.
+b)
+Betrieb der Schulzahnklinik Riehen als Aussenstation der
+Schulzahnklinik Basel.
+1
+
+§ 5.
+Der Gemeinderat regelt das Nähere in einem Vertrag mit dem Sanitätsdepartement Basel-Stadt.
+1
+
+§ 6.
+Zur Behandlung von Fragen im Zusammenhang mit der Schulzahnpflege Riehen kann der Gemeinderat eine Kommission oder ein Beratungsgremium einsetzen.
+1
+
+§ 7.
+
+Tarifgestaltung
+
+Die Kosten für die unentgeltlichen Prophylaxemassnahmen werden
+von der Gemeinde getragen.
+1
+
+§ 8.
+Die Kosten für die entgeltlichen Behandlungen werden den gesetzlichen Vertretern der behandelten Kinder in Rechnung gestellt.
+1
+
+§ 9.
+
+3)
+
+Basistarif für Behandlungen in der Schulzahnklinik bilden der Zahnarzttarif sowie der Zahntechnikertarif gemäss dem eidgenössischen
+Unfallversicherungsgesetz.
+2
+Angehörigen von wirtschaftlich schwächer gestellten Bevölkerungsgruppen werden je nach den finanziellen Verhältnissen (unter Berücksichtigung von Einkommen und Vermögen) Reduktionen auf
+dem Basistarif gewährt.
+3
+Der Gemeinderat bestimmt die Höhe der zu gewährenden Tarifreduktion im Rahmen eines Reglements.
+1
+
+3)
+
+2
+
+§ 9 in der Fassung des ERB vom 24. 4. 2002 (wirksam seit 1. 1. 2002, publi ziert am 4. 5. 2002).
+
+Zahnpflegeordnung
+
+§ 10.
+
+RiE 328.600
+
+Vollzug
+
+Der Gemeinderat ordnet die zur Durchführung dieser Ordnung erforderlichen organisatorischen Massnahmen an.
+1
+
+§ 11.
+
+Inkrafttreten
+
+Diese Ordnung ist zu publizieren; sie unterliegt dem Referendum.
+Die Ordnung wird am 1. Januar 1995 wirksam.
+1
+
+Diese Ordnung wird nur wirksam, wenn auch der Beschluss betreffend die Bewilligung eines erstmaligen Kredites von Fr. 500 000.– zu
+Lasten der Rechnung 1994 in Rechtskraft erwächst. 4)
+
+4)
+
+Wirksam seit 6. 12. 1994.
+
+3
