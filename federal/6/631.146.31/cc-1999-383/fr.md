@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030301-fr-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 18 mars 2003)
+du 20 septembre 1999 (Etat le 17 juin 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -222,8 +222,9 @@ du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
 2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
-(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135) et du
-28 fév. 2003 (RO 2003 467).
+(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135), du
+28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194) et du 30 mai 2003
+(RO 2003 1559).
 
 3
 
@@ -831,7 +832,7 @@ pour l’affouragement
 pour la fabrication de
 corn-flakes
 
-13.20
+16.20
 
 pour usages techniques
 
@@ -879,7 +880,7 @@ pour l’alimentation humaine
 40.—
 
 10.—
-19.80
+20.40
 
 10.—
 10.—
@@ -960,7 +961,9 @@ humaine sans résidus
 pour l’affouragement
 pour l’alimentation humaine sans résidus pour
 l’affouragement
-pour l’alimentation humaine avec résidus pour
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
 l’affouragement
 pour la fabrication
 d’extraits de malt pour
@@ -1617,14 +1620,15 @@ confitures, de marmelades ou de matières
 premières à base de
 fruits pour mise en
 œuvre ultérieure
+Aloe vera
+pour la fabrication de
+substances de base
+pour la mise en œuvre
+ultérieure
 Jus de raisin, non concentré, non ferpour la préparation de
 menté, sans addition d’alcool, en récijus de raisins sans
 pients d’une contenance excédant 3 l
 alcool
-Suspensions de levures «Metiozim»
-pour l’extraction de la
-substance pharmaceutique de base «Sadenosil-L-metionina
-(SAMe)»
 
 *90 90
 2001.
@@ -1650,11 +1654,10 @@ substance pharmaceutique de base «Sadenosil-L-metionina
 70 10
 70 90
 80 00
+2008
+99 99
 2009.
 61 11
-2102.
-10 99
-
 *
 
 Taux du droit
@@ -1673,8 +1676,9 @@ exempt
 3.—
 10.—
 
+10.––
+
 15.—
-1.—
 
 Remarques
 
@@ -1703,15 +1707,26 @@ Désignation de la marchandise
 
 Emploi
 
+2102.
+
+Suspensions de levures «Metiozim»
+
+pour l’extraction de la
+substance pharmaceutique de base «Sadenosil-L-metionina
+(SAMe)»
+pour la mise en œuvre
+
+10 99
+
 2103.
 
 Sauce de soja
 
-pour la mise en œuvre
-
 Taux du droit
 Fr. par 100
 kg brut
+
+1.—
 
 10.—
 
@@ -2046,66 +2061,13 @@ Allégement douanier selon l'emploi
 
 No du tarif
 
-Désignation de la marchandise
-
 5208.
+
+Désignation de la marchandise
 
 Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids n’excédant pas 60
 g par m2
-5208.
-Batiste, calicot, cambric, mousseline,
-12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
-par m2
-5208.
-Tissus de coton, écrus ou crémés sur
-12 00/ écru, pesant plus de 120 g par m2
-19 00
-5209.
-11 00/
-19 00
-5210.
-11 00/
-19 00
-5211.
-11 00
-19 00
-5212.
-11 00
-21 00
-5402.
-Fils de multifilaments, écrus, blanchis,
-10 00 titrant de 940 à 1880 dtex
-5402.
-
-Fils de filaments synthétiques (autres
-10 00 que les fils à coudre), en polyamide,
-41 00 écrus, blanchis ou matés en blanc, non
-51 00 texturés, simples, de 16,7 décitex ou
-moins, non conditionnés pour la vente
-au détail
-5402.
-Fils de multifilaments, écrus, blanchis
-20 00 ou teints à la buse, d’un titre compris
-de 1100 à 5500 dtex
-5402.
-Cordura, fils texturés de polyamide,
-31 00 titrant de 180 à 370 dtex
-5402.
-Cordura, fils texturés de polyamide,
-32 00 titrant de 560 dtex
-5402.
-Fils de filaments de polyamide, texturés
-32 00 et retors ou câblés
-5402.
-Fils de filaments synthétiques
-49 00 (élastomères) en polyuréthane, écrus,
-59 00 blanchis ou matés en blanc, simples, non
-texturés, non conditionnés pour la vente
-au détail
-5404.
-Monofilaments (élastomères) en poly10 00 uréthane, écrus, blanchis ou matés en
-blanc
 
 Emploi
 
@@ -2130,7 +2092,63 @@ cordes, cordelettes, rubans et sangles
 pour le guipage
 
 40.—
-10.—
+
+5210.
+11 00/
+19 00
+5212.
+11 00
+5208.
+
+Batiste, calicot, cambric, mousseline,
+12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
+par m2
+
+5210.
+11 00/
+19 00
+5212.
+11 00
+5208.
+
+Tissus de coton, écrus ou crémés sur
+12 00/ écru, pesant plus de 120 g par m2
+19 00
+
+5209.
+11 00/
+19 00
+5210.
+11 00/
+19 00
+5211.
+11 00
+19 00
+5212.
+11 00
+21 00
+5402.
+5402.
+
+Fils de multifilaments, écrus, blanchis,
+10 00 titrant de 940 à 1880 dtex
+
+Fils de filaments synthétiques (autres
+10 00 que les fils à coudre), en polyamide,
+41 00 écrus, blanchis ou matés en blanc, non
+51 00 texturés, simples, de 16,7 décitex ou
+moins, non conditionnés pour la vente
+au détail
+5402.
+Fils de multifilaments, écrus, blanchis
+20 00 ou teints à la buse, d’un titre compris
+de 1100 à 5500 dtex
+5402.
+Cordura, fils texturés de polyamide,
+31 00 titrant de 180 à 370 dtex
+5402.
+Cordura, fils texturés de polyamide,
+32 00 titrant de 560 dtex
 
 pour la fabrication de
 cordes, cordelettes,
@@ -2139,21 +2157,12 @@ pour le retordage ou le
 tissage
 pour le retordage ou le
 tissage
-pour la fabrication de
-tapis
-pour le guipage
+
+10.—
 
 8.—
-
-10.—
-
-pour le guipage
-
-10.—
-
 55.—
 40.—
-70.—
 
 19
 
@@ -2161,23 +2170,27 @@ pour le guipage
 
 No du tarif
 
-5407.
-
 Bases de la perception des droits
 
 Désignation de la marchandise
 
-Emploi
+5402.
 
+Fils de filaments de polyamide, texturés
+32 00 et retors ou câblés
+5402.
+Fils de filaments synthétiques
+49 00 (élastomères) en polyuréthane, écrus,
+59 00 blanchis ou matés en blanc, simples, non
+texturés, non conditionnés pour la vente
+au détail
+5404.
+Monofilaments (élastomères) en poly10 00 uréthane, écrus, blanchis ou matés en
+blanc
 Monofilaments synthétiques, d’une
 longueur maximale de 1,5 m, même en
 bottes ou mélangés à d’autres fibres
-
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-plumeaux
-broderie industrielle
+5407.
 
 Tissus de fils de filaments synthétiques,
 41 00 écrus, blanchis, matés en blanc ou teints
@@ -2216,27 +2229,31 @@ Tissus de fibres synthétiques disconti11 00 nues, écrus, blanchis ou teints
 99 10
 Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
 poids par m2
-5513.
-– n’excédant pas 170 g
-11 00/
-29 00
-5514.
-– supérieur à 170 g
-11 00/
-29 00
-5515.
-Autres tissus de fibres synthétiques
-11 10 discontinues, écrus, blanchis ou teints
-11 20
-12 10
-12 20
-13 10
 
 20
+
+Emploi
 
 Taux du droit
 Fr. par 100
 kg brut
+
+pour la fabrication de
+tapis
+pour le guipage
+
+70.—
+10.—
+
+pour le guipage
+
+10.—
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+broderie industrielle
 
 30.—
 
@@ -2256,11 +2273,6 @@ broderie industrielle
 50.—
 
 broderie industrielle
-50.—
-50.—
-broderie industrielle
-
-50.—
 
 631.146.31
 
@@ -2276,6 +2288,29 @@ Taux du droit
 Fr. par 100
 kg brut
 
+5513.
+
+– n’excédant pas 170 g
+
+50.—
+
+– supérieur à 170 g
+
+50.—
+
+11 00/
+29 00
+5514.
+11 00/
+29 00
+5515.
+
+Autres tissus de fibres synthétiques
+11 10 discontinues, écrus, blanchis ou teints
+11 20
+12 10
+12 20
+13 10
 13 20
 19 10
 19 20
@@ -2292,7 +2327,6 @@ kg brut
 99 10
 99 20
 5516.
-
 Tissus de fibres artificielles dis11 00 continues, écrus
 21 00
 31 00
@@ -2300,6 +2334,23 @@ Tissus de fibres artificielles dis11 00 continues, écrus
 91 00
 5906.
 Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+5911.
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage
+et présentés en vrac ou en balles, sacs ou
+conditionnements similaires
+6403.
+Souliers
+19 00
+
+broderie industrielle
+
+50.—
 
 broderie industrielle
 
@@ -2324,59 +2375,63 @@ roulettes
 7019.
 Sacs-filtres en nontissé de polyester avec pour la fabrication de
 90 90 couches intermédiaires en fibres de verre filtres
-7204.
-Véhicules automobiles, usagés, en fer
-pour découpage au
-49 00 ou en acier
-shredder
-7225.
-Tôles magnétiques en acier au silicium, construction de parties
-11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
-19 90 largeur
-et d’appareils
-7226.
-11 11/
-19 90
-7601.
-Aluminium sous forme brute
-pour matriçage, lami20 00
-nage ou étirage
-7605.
-Fils en aluminium
-pour l’étirage et pour
-21 00
-la mise en oeuvre
-industrielle
-
-48.—
-
-5911.
-
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6309.
-Articles de friperie en matières textiles,
-00 00 portant des traces appréciables d’usage
-et présentés en vrac ou en balles, sacs ou
-conditionnements similaires
-6403.
-Souliers
-19 00
 
 5. —
 
+48.—
 27.—
-exempt
-—.20
-
-10.—
-—.60
 
 21
 
 631.146.31
 
-22
+No du tarif
+
+7204.
 
 Bases de la perception des droits
+
+Désignation de la marchandise
+
+Véhicules automobiles, usagés, en fer
+49 00 ou en acier
+7225.
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+7226.
+11 11/
+19 90
+7601.
+Aluminium sous forme brute
+20 00
+7605.
+Fils en aluminium
+21 00
+
+22
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+pour découpage au
+shredder
+construction de parties
+électriques de machines
+et d’appareils
+
+exempt
+
+pour matriçage, laminage ou étirage
+pour l’étirage et pour
+la mise en oeuvre
+industrielle
+
+10.—
+
+—.20
+
+—.60

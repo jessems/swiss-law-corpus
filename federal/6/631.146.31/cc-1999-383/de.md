@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030301-de-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 18. März 2003)
+vom 20. September 1999 (Stand am 17. Juni 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -218,8 +218,8 @@ Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 200
 (AS 2002 1472), vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002
 1768), vom 28. Juni 2002 (AS 2002 1927), vom 20. Aug. 2002 (AS 2002 2711), vom
 13. Sept. 2002 (AS 2002 3000), vom 30. Sept. 2002 (AS 2002 3173), vom 30. Okt. 2002
-(AS 2002 3479), vom 31. Dez. 2002 (AS 2003 135) und vom 28. Febr. 2003 (AS 2003
-467).
+(AS 2002 3479), vom 31. Dez. 2002 (AS 2003 135), vom 28. Febr. 2003 (AS 2003 467),
+vom 9. Mai 2003 (AS 2003 1194) und vom 30. Mai 2003 (AS 2003 1559).
 
 3
 
@@ -505,10 +505,13 @@ Maiskörner
 
 Körnersorghum
 00 29
-10 29 Buchweizen
 
 1008.
+
+Buchweizen
 10 29
+10 29
+
 1008.
 
 Hirse
@@ -783,7 +786,7 @@ brutto
 10.—
 10.—
 
-13.20
+16.20
 15.60
 —.60
 
@@ -820,13 +823,17 @@ Malz, auch geröstet
 – geröstet
 20 12 – – nicht zerkleinert
 20 93 – – anderes
-1107. 10 12 Malz
-20 12 – nicht geröstet
+1107.
+
+Malz
+10 12 – nicht geröstet
+20 12
 – geröstet
-1107. 10 12 Malz, auch geröstet
+1107.
+Malz, auch geröstet
+10 12
 20 12
 1108.
-
 Stärke
 11 90 – Weizenstärke
 11 90 – Weizenstärke
@@ -884,7 +891,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-19.80
+20.40
 10.—
 10.—
 10.—
@@ -1284,10 +1291,12 @@ modifiziert, mit einem Schmelzpunkt,
 der über demjenigen des Sonnenblumenoder Safloröls liegt
 *19 18 – halbraffiniert
 *19 19 – raffiniert
-1513. 11 90 Kokosöl (Kopraöl), Palmkernöl oder
-19 18 Babassuöl und ihre Fraktionen, auch
-19 19 raffiniert, aber nicht chemisch
-19 98 modifiziert
+1513.
+Kokosöl (Kopraöl), Palmkernöl oder
+11 90 Babassuöl und ihre Fraktionen, auch
+19 18 raffiniert, aber nicht chemisch
+19 19 modifiziert
+19 98
 19 99
 21 90
 29 18
@@ -1630,10 +1639,15 @@ Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
 
 10.—
 
+Aloe Vera
+
+zur Herstellung von
+Grundstoffen zur
+Weiterverarbeitung
 zur Herstellung von
 alkoholfreiem Traubensaft
 
-15.—
+10.––
 
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 zur Weiterverarbeitung
@@ -1645,6 +1659,8 @@ zur Weiterverarbeitung
 70 10
 70 90
 80 00
+2008.
+99 99
 2009.
 
 Traubensaft, nicht eingedickt, nicht
@@ -1660,6 +1676,8 @@ Sojasauce
 Zollansatz
 Fr. je 100 kg
 brutto
+
+15.—
 
 10.—
 
@@ -1694,11 +1712,6 @@ Ethylalkohol, nicht denaturiert, mit
 90 10 einem Alkoholgehalt von weniger als
 80 % Vol
 
-2302.
-
-Weizenkleie
-30 10
-
 *
 
 zur Herstellung von
@@ -1722,10 +1735,6 @@ Alkoholverwaltung
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
-zu diätetischen
-Zwecken für die
-menschliche
-Ernährung
 
 Bemerkungen
 
@@ -1744,8 +1753,6 @@ Bemerkungen
 
 15.—
 
-70.—
-
 631.146.31
 
 Zollbegünstigungsverordnung
@@ -1754,6 +1761,36 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
+2302.
+
+Weizenkleie
+
+zu diätetischen
+Zwecken für die
+menschliche
+Ernährung
+zur Verwendung als
+Brotbackhilfsmittel
+zur Verwendung als
+technischem Hilfsstoff
+für Tierfutter für Tiere
+der Rindvieh-, Schaf-,
+Ziegen-, Schweineund Pferdegattung
+sowie für Kaninchen
+und Hausgeflügel
+zur Verwendung als
+Lösungsmittel, zur
+Raffination und
+Synthese
+zur Herstellung von
+Textilhilfsmitteln und
+zum Beschichten von
+Durchschreibepapier
+zur Weiterverarbeitung
+
+30 10
 30 10 Weizenmalzkleie, aromatisiert
 2309.
 
@@ -1779,8 +1816,9 @@ Zubereitungen auf der Basis von Kaolin
 3906.
 Acrylnitril-Methacrylat-Pfropfcopolymer
 9090 auf Butadien/Acrylnitril-Elastomer
-3920. 10 00 Fasermasse aus Polyethylenfibrillen,
-in Form von rechteckigen, mit Wasser
+3920.
+Fasermasse aus Polyethylenfibrillen,
+10 00 in Form von rechteckigen, mit Wasser
 getränkten Platten
 3920.
 Andere Platten, Blätter und Folien aus
@@ -1795,30 +1833,11 @@ Nasse an- oder vorgegerbte Leder, mit
 11 00/ mehr als 50 Gewichtsprozent Wasser
 19 00
 
-Verwendung
-
-zur Verwendung als
-Brotbackhilfsmittel
-zur Verwendung als
-technischem Hilfsstoff
-für Tierfutter für Tiere
-der Rindvieh-, Schaf-,
-Ziegen-, Schweineund Pferdegattung
-sowie für Kaninchen
-und Hausgeflügel
-zur Verwendung als
-Lösungsmittel, zur
-Raffination und
-Synthese
-zur Herstellung von
-Textilhilfsmitteln und
-zum Beschichten von
-Durchschreibepapier
-zur Weiterverarbeitung
-
 Zollansatz
 Fr. je 100 kg
 brutto
+
+70.—
 
 frei
 
@@ -1850,7 +1869,6 @@ zum Gerben
 
 4105.
 10 00
-
 *
 
 2309.
@@ -1989,79 +2007,43 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
+5208.
+
 Warenbezeichnung
 
-5208.
-
-Batist-, Calicot-, Cambric-, Mousseline-,
-11 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
-5208.
-Batist-, Calicot-, Cambric-, Mousseline-,
-12 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
-5208.
-Gewebe aus Baumwolle, roh oder roh12 00/ cremiert, mit einem Quadratmeterge19 00 wicht von mehr als 120 g
-5209.
-11 00/
-19 00
-5210.
-11 00/
-19 00
-5211.
-11 00
-19 00
-5212.
-11 00
-21 00
-5402.
-Multifilament-Garne, rohweiss, im
-10 00 Titerbereich von 940 bis 1880 dtex
-5402.
-
-Synthetische Filamentgarne (andere als
-10 00 Nähgarne) aus Polyamid, roh, gebleicht
-41 00 oder weiss mattiert, nicht texturiert,
-51 00 ungezwirnt, von 16,7 Dezitex oder
-weniger, nicht in Aufmachung für den
-Einzelverkauf
-5402.
-Multifilament-Garne, rohweiss oder
-20 00 düsengefärbt, im Titerbereich von 1100
-bis 5500 dtex
-5402.
-Cordura, texturierte Garne aus
-31 00 Polyamid, mit einem Titer von 180
-bis 370 dtex
-5402.
-Cordura, texturierte Garne aus Polyamid,
-32 00 mit einem Titer von 560 dtex
-5402.
-Filamentgarne aus Polyamid, texturiert
-32 00 und gezwirnt
-5402.
-Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleicht
-59 00 oder weiss mattiert, ungezwirnt, nicht
-texturiert, nicht in Aufmachung für den
-Einzelverkauf
-5404.
-Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
-
 Verwendung
+
+Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
+11 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-gewerbsmässige
-Stickerei
-
 50.—
 
-gewerbsmässige
-Stickerei
+5210.
+11 00/
+19 00
+5212.
+11 00
+5208.
+
+Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
+12 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
 
 10.—
+
+5210.
+11 00/
+19 00
+5212.
+11 00
+5208.
+
+Gewebe aus Baumwolle, roh oder roh12 00/ cremiert, mit einem Quadratmeterge19 00 wicht von mehr als 120 g
 
 gewerbsmässige
 Stickerei
@@ -2084,26 +2066,42 @@ Weben
 
 8.—
 
+5209.
+11 00/
+19 00
+5210.
+11 00/
+19 00
+5211.
+11 00
+19 00
+5212.
+11 00
+21 00
+5402.
+5402.
+
+Multifilament-Garne, rohweiss, im
+10 00 Titerbereich von 940 bis 1880 dtex
+
+Synthetische Filamentgarne (andere als
+10 00 Nähgarne) aus Polyamid, roh, gebleicht
+41 00 oder weiss mattiert, nicht texturiert,
+51 00 ungezwirnt, von 16,7 Dezitex oder
+weniger, nicht in Aufmachung für den
+Einzelverkauf
+5402.
+Multifilament-Garne, rohweiss oder
+20 00 düsengefärbt, im Titerbereich von 1100
+bis 5500 dtex
+5402.
+Cordura, texturierte Garne aus
+31 00 Polyamid, mit einem Titer von 180
+bis 370 dtex
+
 10.—
 
 55.—
-
-zum Zwirnen oder
-Weben
-zur Herstellung von
-Teppichen
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
-zum Umspinnen oder
-Umzwirnen
-
-10.—
-
-70.—
-10.—
 
 19
 
@@ -2111,24 +2109,28 @@ Umzwirnen
 
 Tarifnummer
 
-5407.
-
 Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-Verwendung
+5402.
 
+Cordura, texturierte Garne aus Polyamid,
+32 00 mit einem Titer von 560 dtex
+5402.
+Filamentgarne aus Polyamid, texturiert
+32 00 und gezwirnt
+5402.
+Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleicht
+59 00 oder weiss mattiert, ungezwirnt, nicht
+texturiert, nicht in Aufmachung für den
+Einzelverkauf
+5404.
+Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
 Synthetische Monofile in Längen von
 höchstens 1,5 m, auch in Bündeln mit
 anderen Fasern gemischt
-
-zur Herstellung von
-Bürsten- und Pinsel
-waren, Besen und
-Staubwischern
-gewerbsmässige
-Stickerei
+5407.
 
 Gewebe aus synthetischen
 41 00 Filamentgarnen, roh, gebleicht, weiss
@@ -2166,23 +2168,37 @@ Gewebe aus synthetischen Kurzfasern,
 29 10
 91 00
 99 10
-Gewebe aus synthetischen Kurzfasern,
-roh, gebleicht oder gefärbt, mit einem
-Quadratmetergewicht von
-5513.
-– nicht mehr als 170 g
-11 00/
-29 00
-5514.
-– mehr als 170 g
-11 00/
-29 00
 
 20
+
+Verwendung
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+zum Zwirnen oder
+Weben
+zur Herstellung von
+Teppichen
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
+zum Umspinnen oder
+Umzwirnen
+zur Herstellung von
+Bürsten- und Pinsel
+waren, Besen und
+Staubwischern
+gewerbsmässige
+Stickerei
+
+10.—
+
+70.—
+10.—
 
 30.—
 
@@ -2203,11 +2219,6 @@ Stickerei
 
 50.—
 
-gewerbsmässige
-Stickerei
-50.—
-50.—
-
 631.146.31
 
 Zollbegünstigungsverordnung
@@ -2216,6 +2227,34 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
+gewerbsmässige
+Stickerei
+
+5513.
+
+Gewebe aus synthetischen Kurzfasern,
+roh, gebleicht oder gefärbt, mit einem
+Quadratmetergewicht von
+– nicht mehr als 170 g
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+50.—
+
+11 00/
+29 00
+5514.
+
+– mehr als 170 g
+
+50.—
+
+11 00/
+29 00
 5515.
 
 Andere Gewebe aus synthetischen
@@ -2265,22 +2304,6 @@ Schuhe
 Filtertaschen, sog. Filtersäcke aus
 90 90 Polyesterfaservliesen mit eingelegten
 Glasfasermatten
-7204.
-Gebrauchte Automobile aus Eisen
-49 00 oder Stahl
-7225.
-Elektrobleche aus Siliciumstahl, in
-11 11/ Tafeln oder Bändern, ohne Rücksicht
-19 90 auf die Breite
-7226.
-11 11/
-19 90
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 gewerbsmässige
 Stickerei
@@ -2314,46 +2337,56 @@ zur Herstellung von
 Filtern
 
 48.—
-
-zum Shreddern
-zum Bau des elektrischen Teiles von Maschinen und Apparaten
-
 27.—
-frei
-—.20
 
 21
 
 631.146.31
 
-Zollordnung im allgemeinen
-
 Tarifnummer
+
+7204.
+
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-Verwendung
-
+Gebrauchte Automobile aus Eisen
+49 00 oder Stahl
+7225.
+Elektrobleche aus Siliciumstahl, in
+11 11/ Tafeln oder Bändern, ohne Rücksicht
+19 90 auf die Breite
+7226.
+11 11/
+19 90
 7601.
-
 Aluminium in Rohform
-
-zum Pressen, Walzen
-oder Ziehen
-zum Ziehen und zur
-industriellen Weiterverarbeitung
-
 20 00
 7605.
-
 Draht aus Aluminium
 21 00
 
 22
 
+Verwendung
+
+zum Shreddern
+
 Zollansatz
 Fr. je 100 kg
 brutto
+
+frei
+
+zum Bau des elektrischen Teiles von Maschinen und Apparaten
+
+—.20
+
+zum Pressen, Walzen
+oder Ziehen
+zum Ziehen und zur
+industriellen Weiterverarbeitung
 
 10.—
 —.60
