@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20040501-de-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20041201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 4. Mai 2004)
+vom 28. Mai 1997 (Stand am 30. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
@@ -328,7 +328,8 @@ j.
 Interimsabkommen vom 30. November 199819 zwischen den EFTA-Staaten
 und der PLO, handelnd zu Gunsten der Palästinensischen Behörde; Protokoll B zum Abkommen;
 
-Fassung gemäss Ziff. I der V vom 28. April 2004 (AS 2004 2193).
+Fassung gemäss Ziff. I der V vom 28. April 2004, in Kraft seit 1. Dez. 2004
+(AS 2004 4703).
 SR 0.632.31
 SR 0.632.401
 SR 0.632.401.3
@@ -372,6 +373,7 @@ Staaten; Anhang III zum Abkommen;
 28
 29
 30
+31
 
 6
 
@@ -416,7 +418,12 @@ Republik Singapur; Anhang I zum Abkommen;
 u.
 
 Landwirtschaftsabkommen vom 26. Juni 200230 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur; Anhang III zum
-Abkommen.
+Abkommen;
+
+v.
+
+Abkommen vom 26. Juni 200331 zwischen den EFTA-Staaten und der
+Republik Chile; Anhang I zum Abkommen;
 
 BBl 1999 1331
 SR 0.632.315.631.1
@@ -429,3 +436,24 @@ SR 0.632.315.201.1
 SR 0.632.315.201.1
 SR 0.632.316.891.1
 SR 0.632.316.891.11
+BBl 2003 7139
+
+Ausstellung von Ursprungsnachweisen
+
+w.
+
+32
+
+632.411.3
+
+Zusatzabkommen vom 26. Juni 200332 zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile über den Handel mit landwirtschaftlichen Erzeugnissen; Anhang 3 zum Abkommen.
+
+BBl 2003 7221
+
+7
+
+632.411.3
+
+8
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
