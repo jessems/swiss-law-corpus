@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)"
 short: "LFE"
 lang: "fr"
-version: "2000-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20000721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20000721-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur les épizooties
 916.40
 
 (LFE)1
-du 1er juillet 1966 (Etat le 7 mai 2002)
+du 1er juillet 1966 (Etat le 27 novembre 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 64bis et 69 de la Constitution2;3
@@ -557,9 +557,9 @@ données
 1 Les frais liés à l’identification et à l’enregistrement des animaux sont
 
 à la charge de leurs détenteurs.
-2 Les frais liés à la mise sur pied de la banque de données centrale sont
-à la charge de la Confédération. Les frais d’exploitation sont en prin-
+2 La Confédération participe aux frais liés à la mise sur pied de la ban-
 
+que de données centrale. Les frais d’exploitation sont couverts par les
 25
 26
 27
@@ -577,9 +577,9 @@ Loi sur les épizooties
 
 916.40
 
-cipe couverts par les émoluments versés par les détenteurs d’animaux.
-Le Conseil fédéral fixe le montant des émoluments.28
-Art. 1629
+émoluments versés par les détenteurs d’animaux. Le montant des
+émoluments est soumis à l’approbation du Conseil fédéral.
+Art. 1628
 Extension du
 champ d’application des dispositions de
 contrôle
@@ -593,7 +593,7 @@ d’animaux
 et des produits
 qui en sont issus
 
-1 ...30
+1 ...29
 
 Contrôles sur les
 marchés, dans
@@ -618,21 +618,24 @@ malades ou suspects de l’être.
 
 l’art. 15 lorsqu’il s’agit de concours locaux et étendre la surveillance
 vétérinaire et de police concernant les marchés ou expositions aux
-animaux d’autres espèces si ceux-ci constituent un danger de transmission d’une épizootie.31
+animaux d’autres espèces si ceux-ci constituent un danger de transmission d’une épizootie.30
 Art. 19
 Estivage
 et hivernage
 
+Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour l’estivage, l’hivernage ou d’autres déplacements temporaires
+d’animaux.
+Art. 20
+
+Commerce
+du bétail
+
 28
 29
 30
-31
 
-Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour l’estivage, l’hivernage ou d’autres déplacements temporaires
-d’animaux.
+Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour éviter la propagation d’épizooties dans l’exercice de professions, notamment le commerce professionnel du bétail.
 
-Nouvelle teneur selon l’art. 1 de la LF du 24 mars 2000, en vigueur depuis le
-21 juillet 2000 (RO 2002 862).
 Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
 1er juillet 1999 (RO 1999 1347 1350; FF 1996 IV 1).
 Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1).
@@ -645,17 +648,12 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
 
 Agriculture
 
-Art. 20
-Commerce
-du bétail
-
-Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour éviter la propagation d’épizooties dans l’exercice de professions, notamment le commerce professionnel du bétail.
 Art. 21
-
 Colportage,
 transhumance
 
 1 Le colportage d’animaux des espèces équine, bovine, ovine, caprine
+
 et porcine ainsi que de volaille et de lapins est interdit.
 2 Le Conseil fédéral peut prendre des dispositions limitatives à l’égard
 de la circulation des troupeaux transhumants ou l’interdire.
@@ -700,30 +698,31 @@ de frontière
 un vétérinaire de frontière suisse lors de leur importation ou de leur
 transit.
 
+2 Les animaux atteints ou suspects d’être atteints d’une épizootie ou
+que les circonstances permettent de considérer comme étant les vecteurs de l’agent d’une épizootie sont refoulés.
+3 Par exception, l’Office vétérinaire fédéral peut ordonner l’abattage
+
+immédiat ou la destruction en lieu et place du refoulement.
+
 10
 
 Loi sur les épizooties
 
 916.40
 
-2 Les animaux atteints ou suspects d’être atteints d’une épizootie ou
-que les circonstances permettent de considérer comme étant les vecteurs de l’agent d’une épizootie sont refoulés.
-3 Par exception, l’Office vétérinaire fédéral peut ordonner l’abattage
-
-immédiat ou la destruction en lieu et place du refoulement.
-Art. 2632
+Art. 2631
 Art. 27
 Produits
 immunobiologiques
 
-1 ...33
+1 ...32
 2 Le Conseil fédéral fixe les conditions auxquelles des corps simples
 
 ou composés, des produits naturels ou combinés peuvent être mis en
 vente ou vendus pour prévenir ou traiter les maladies animales dont la
 prophylaxie fait l’objet de mesures officielles.
 3 Lorsqu’un contrôle des produits visés à l’al. 2 est prescrit, les frais
-sont à la charge du fabricant ou de l’importateur.34
+sont à la charge du fabricant ou de l’importateur.33
 4 Les instituts officiels ou privés ainsi que les personnes qui détiennent
 
 ou utilisent des microorganismes pathogènes pour leurs travaux prennent toutes mesures pour empêcher que ceux-ci ne soient la cause de
@@ -732,7 +731,7 @@ dommages pour les hommes et les animaux. Ils répondent des suites
 5 Les services cantonaux compétents peuvent procéder à des contrôles
 
 et prendre des dispositions.
-Art. 2835
+Art. 2834
 Art. 29
 Trafic de frontière. Transits
 par voie aérienne
@@ -745,10 +744,10 @@ Art. 30
 Contrôle
 des chiens
 
+31
 32
 33
 34
-35
 
 Les cantons exercent un contrôle sur les chiens. S’il existe un danger
 de propagation d’épizooties par des chiens, des chats et d’autres animaux, le Conseil fédéral doit ordonner les mesures préventives utiles.
@@ -766,19 +765,19 @@ Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1).
 
 Agriculture
 
-V. Frais de la lutte contre les épizooties36
+V. Frais de la lutte contre les épizooties35
 Art. 31
 Prise en charge
-des frais37
+des frais36
 
 1 Les cantons dans lesquels se trouvent les animaux atteints d’épizooties allouent les indemnités pour pertes d’animaux et couvrent tout ou
-partie des frais de la lutte.38
+partie des frais de la lutte.37
 2 Sont exceptés les frais pour les mesures spéciales prévues à l’art. 10,
 
-al. 3.39
+al. 3.38
 3 La Confédération verse les indemnités pour pertes d’animaux dues
 
-aux épizooties hautement contagieuses.40
+aux épizooties hautement contagieuses.39
 Art. 32
 Indemnités pour 1 Des indemnités pour pertes d’animaux sont allouées lorsque:
 pertes d’animaux
@@ -803,22 +802,23 @@ d.
 
 Des animaux sains périssent ou doivent être abattus ou tués et
 éliminés par suite d’une intervention ordonnée par l’organe
-compétent de la police des épizooties.41
+compétent de la police des épizooties.40
 
 1bis Le Conseil fédéral détermine pour quelles autres épizooties certai-
 
 nes pertes d’animaux ne donnent pas droit à une indemnité cantonale;
 il tient compte à cet effet de la diffusion de l’épizootie ainsi que du but
-et des possibilités de la lutte.42
+et des possibilités de la lutte.41
 2 Lorsqu’un canton verse des indemnités, conformément aux dispositions ci-dessus, pour la perte d’animaux dont les propriétaires sont
 domiciliés dans d’autres cantons, il a le droit de se faire rembourser la
+
+35
 36
 37
 38
 39
 40
 41
-42
 
 12
 
@@ -850,12 +850,12 @@ Conseil fédéral tranche en instance unique.
 ou suisse, ou sur un marché tenu dans un autre canton, le canton de
 domicile du propriétaire alloue l’indemnité prévue par sa législation.
 
-Art 3343
+Art 3342
 Indemnités dans
 des cas spéciaux
 
 1 Les cantons peuvent aussi allouer des indemnités non prescrites par
-la Confédération. L’art. 36 s’applique par analogie.44
+la Confédération. L’art. 36 s’applique par analogie.43
 2 Les
 
 cantons peuvent indemniser les propriétaires domiciliés en
@@ -875,8 +875,8 @@ n’a pas appliqué de façon complète les prescriptions et ordres émanant
 de la police des épizooties.
 2 En outre, aucune indemnité n’est notamment versée:
 
+42
 43
-44
 
 1.
 
@@ -919,7 +919,7 @@ preuve ne soit faite que l’infection est postérieure à l’importation.
 3 Le Conseil fédéral édicte des dispositions limitatives concernant les
 
 indemnités pour les pertes d’animaux prévues à l’art. 32 lorsqu’il
-s’agit d’animaux de rente exploités en grands troupeaux.45
+s’agit d’animaux de rente exploités en grands troupeaux.44
 Art. 35
 Primes
 pour gibier
@@ -951,9 +951,9 @@ tive aussi simple que possible et n’entraînant aucun frais pour le propriéta
 
 et les conditions sous lesquelles les parties utilisables d’animaux péris
 ou abattus doivent être mises en valeur.
-Art. 37 à 4046
-Art. 4147
-Art. 4248
+Art. 37 à 4045
+Art. 4146
+Art. 4247
 Recherche et
 diagnostic
 
@@ -961,10 +961,10 @@ diagnostic
 
 a.
 
+44
 45
 46
 47
-48
 
 14
 
@@ -1006,7 +1006,7 @@ Peut prescrire certaines méthodes d’examen pour l’établissement du diagnos
 
 2 Le Conseil fédéral peut aussi confier à l’IVI d’autres tâches en matière de lutte contre les épizooties.
 
-Art. 4349
+Art. 4348
 Art. 44
 Caisses
 d’assurance
@@ -1020,7 +1020,7 @@ Remboursement
 1 Le remboursement des indemnités indûment touchées peut être récla-
 
 Art. 45
-mé.50
+mé.49
 2 Le droit au remboursement se prescrit par cinq ans à compter du
 
 moment où les organes compétents ont appris qu’il existait et au plus
@@ -1029,8 +1029,8 @@ exigible en raison d’une infraction pour laquelle le droit pénal prévoit
 un délai de prescription plus long, ce dernier est valable.
 3 La prescription est interrompue à chaque réclamation; elle est suspendue aussi longtemps que la personne visée ne peut pas être poursuivie en Suisse.
 
+48
 49
-50
 
 Abrogé par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le
@@ -1043,13 +1043,13 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le
 Agriculture
 
 VI. Voies de droit et dispositions pénales
-Art. 4651
+Art. 4650
 Recours
 
 1 Les décisions de l’Office vétérinaire fédéral peuvent être déférées à
-la commission de recours DFE52; les décisions de cette dernière sont
+la commission de recours DFE51; les décisions de cette dernière sont
 définitives, dans la mesure où le recours de droit administratif devant
-le Tribunal fédéral n’est pas ouvert.53
+le Tribunal fédéral n’est pas ouvert.52
 2 Les dispositions générales de la procédure fédérale sont applicables.
 
 Art. 47
@@ -1060,9 +1060,9 @@ Délits et contraventions
 qui, intentionnellement, aura enfreint les dispositions des
 art. 10, 11, 12, 24, 25, 27 ou des prescriptions édictées pour l’exécution de ces dispositions par les autorités de la Confédération ou des
 cantons, ou d’une décision particulière se référant aux dispositions de
-cet article, sera puni par arrêts54 ou une amende jusqu’à 20 000 francs.
+cet article, sera puni par arrêts53 ou une amende jusqu’à 20 000 francs.
 Dans les cas graves, il pourra en outre être condamné à l’emprisonnement jusqu’à huit mois.
-2 Si l’auteur a agi par négligence, la peine sera les arrêts55 jusqu’à
+2 Si l’auteur a agi par négligence, la peine sera les arrêts54 jusqu’à
 deux mois ou une amende jusqu’à 6000 francs.
 
 Art. 48
@@ -1074,16 +1074,16 @@ dispositions des art. 13, al. 2, 14, al. 1 et 3, 15, al. 1, 15a, al. 2, 18,
 al. 1 et 2, 21 et 23 ou les prescriptions édictées par les autorités de la
 Confédération ou d’un canton en exécution de ces dispositions ou
 d’autres dispositions de la loi ou une décision particulière se référant
-aux dispositions de cet article.56
+aux dispositions de cet article.55
 2 Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à 1000
 francs.
 
+50
 51
 52
 53
 54
 55
-56
 
 16
 
@@ -1101,7 +1101,7 @@ Loi sur les épizooties
 
 916.40
 
-Art. 48a57
+Art. 48a56
 Infractions dans
 les entreprises
 commerciales
@@ -1142,7 +1142,7 @@ de dispositions
 pénales
 particulières
 
-Les dispositions pénales particulières du code pénal suisse58 sont réservées.
+Les dispositions pénales particulières du code pénal suisse57 sont réservées.
 Art. 52
 
 Poursuite
@@ -1151,11 +1151,11 @@ pénale
 1 La poursuite pénale est du ressort des cantons.
 2 L’Office vétérinaire fédéral poursuit et juge les infractions commises
 
-lors de l’importation, du transit et de l’exportation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les douanes59,
+lors de l’importation, du transit et de l’exportation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les douanes58,
 l’enquête est menée par l’Administration des douanes qui décerne aussi le mandat de répression. L’Administration des douanes est seule
+56
 57
 58
-59
 
 Introduit par le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juillet 1977
 (RO 1977 1187 1191; FF 1975 II 114).
@@ -1168,14 +1168,14 @@ RS 631.0
 
 Agriculture
 
-compétente lorsque l’objet de l’infraction est de la viande ou un produit à base de viande.60
+compétente lorsque l’objet de l’infraction est de la viande ou un produit à base de viande.59
 2bis Si un acte constitue à la fois une infraction selon l’al. 2, ainsi
-qu’une infraction à la loi fédérale du 9 mars 197861 sur la protection
-des animaux, à celle sur les douanes , à celle sur les denrées alimentaires62, à celle du 20 juin 198663 sur la chasse ou à celle du
-14 décembre 197364 sur la pêche, poursuivie par la même autorité
+qu’une infraction à la loi fédérale du 9 mars 197860 sur la protection
+des animaux, à celle sur les douanes , à celle sur les denrées alimentaires61, à celle du 20 juin 198662 sur la chasse ou à celle du
+14 décembre 197363 sur la pêche, poursuivie par la même autorité
 administrative de la Confédération, la peine encourue pour l’infraction
 la plus grave sera appliquée; cette peine pourra être augmentée de
-manière appropriée.65
+manière appropriée.64
 
 VII. Dispositions d’exécution, finales et transitoires
 Art. 53
@@ -1193,21 +1193,21 @@ Exécution
 
 1 A moins que la présente loi ou les dispositions que prend le Conseil
 
-fédéral ne prévoient d’exceptions, l’exécution est du ressort des cantons; à la frontière douanière suisse, elle relève de la Confédération.66
+fédéral ne prévoient d’exceptions, l’exécution est du ressort des cantons; à la frontière douanière suisse, elle relève de la Confédération.65
 2 Un canton ne peut prendre des mesures concernant le trafic avec
 
 d’autres cantons sans y avoir été autorisé par le Département fédéral de
-l’économie67.
+l’économie66.
+
+59
 
 60
-
 61
 62
 63
 64
 65
 66
-67
 
 18
 
@@ -1248,9 +1248,9 @@ et d’autres produits animaux à la frontière douanière ainsi que pour le
 contrôle des produits visés par l’art. 27, al. 3, est destiné à couvrir les
 dépenses résultant pour la Confédération de l’exécution des tâches que
 lui confie la présente loi.
-3 ...68
+3 ...67
 
-Art. 5769
+Art. 5768
 Compétences de
 l’Office vétérinaire fédéral
 
@@ -1279,8 +1279,8 @@ Art. 58
 Prescriptions
 militaires
 
+67
 68
-69
 
 Sont réservées les prescriptions fédérales concernant les animaux employés ou amenés dans des cours militaires, des exercices de troupes
 ou lors de la levée de troupes.
@@ -1308,7 +1308,7 @@ tenus de les édicter; ils peuvent le faire par voie d’ordonnance.
 
 bles, le Conseil fédéral édictera provisoirement en lieu et place de ce
 canton les ordonnances nécessaires.
-Art. 59a70
+Art. 59a69
 Substitution
 
 1 Le Département fédéral de l’économie édicte les dispositions de por-
@@ -1317,7 +1317,7 @@ tée générale nécessaires selon le droit fédéral à la lutte contre les ép
 2 L’Office vétérinaire fédéral arrête, s’il y a lieu, les mesures requises
 en lieu et place des organes d’exécution défaillants des cantons.
 
-Art. 6071
+Art. 6070
 Communication
 
 Les dispositions cantonales d’exécution sont communiquées au Département fédéral de l’économie.
@@ -1334,26 +1334,19 @@ antérieures
 loi.
 2 Sont abrogées à cette date toutes les dispositions contraires à cette
 
-loi, notamment la loi fédérale du 13 juin 191772 sur les mesures à
-prendre pour combattre les épizooties et la loi fédérale du 28 septembre 196273 sur la lutte contre la tuberculose bovine.
+loi, notamment la loi fédérale du 13 juin 191771 sur les mesures à
+prendre pour combattre les épizooties et la loi fédérale du 28 septembre 196272 sur la lutte contre la tuberculose bovine.
 3 Les dispositions abrogées restent applicables à tous les faits qui se
 
 sont produits durant leur validité.
-Art. 6274
-Disposition
-transitoire de la
-révision de 1980
 
+69
 70
-71
 
+71
 72
-73
-74
 
 20
-
-La Confédération participera, en vertu de l’ancien droit, aux frais supportés par les cantons avant le 1er janvier 1981.
 
 Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1776; FF 1980 I 477).
@@ -1363,20 +1356,28 @@ législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 
 [RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1,
 1956 138 art. 1 1285, 1959 642]
 [RO 1963 181]
-Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
-(RO 1980 1776; FF 1980 I 477).
 
 Loi sur les épizooties
 
 916.40
 
+Art. 6273
+Disposition
+transitoire de la
+révision de 1980
+
+La Confédération participera, en vertu de l’ancien droit, aux frais supportés par les cantons avant le 1er janvier 1981.
+
 Date de l’entrée en vigueur
-Art. 53, 1er al: 1er janvier 196775
-Les autres dispositions: 1er janvier 196876
+Art. 53, 1er al: 1er janvier 196774
+Les autres dispositions: 1er janvier 196875
 
+73
+74
 75
-76
 
+Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
+(RO 1980 1776; FF 1980 I 477).
 ACF du 16 déc. 1966 (RO 1966 1637)
 ACF du 15 déc. 1967 (RO 1967 2163).
 
