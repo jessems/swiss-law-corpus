@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000701-de-pdf-a.pdf"
+version: "2000-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 11. Juli 2000)
+vom 7. Dezember 1998 (Stand am 25. Juli 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 5, 24 Absatz 1, 177
-und 185 Absatz 3 des Landwirtschaftsgesetzes (LwG)1,
+und 185 Absatz 3 des Landwirtschaftsgesetzes (LwG) vom 29. April 19981,
 Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen zur
 Verbesserung des Bundeshaushaltes,
-Artikel 142 Absatz 2 des Zollgesetzes3
-und Artikel 10 Absatz 1 des Zolltarifgesetzes4,
+Artikel 142 Absatz 2 des Zollgesetzes vom 1. Oktober 19253
+und Artikel 10 Absatz 1 des Zolltarifgesetzes vom 9. Oktober 19864,
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -74,6 +74,7 @@ Elektronische Verzollung
 
 Verzollung der Einfuhr von landwirtschaftlichen Erzeugnissen hat mittels
 elektronischer Datenverarbeitung zu erfolgen.
+
 2 Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt
 
 Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Verzollung gestatten.
@@ -122,7 +123,9 @@ b.
 
 den Kosten für Fracht und Versicherung des landwirtschaftlichen Erzeugnisses franko Waggon Schweizer Grenze.
 
-2 Die Ermittlung der Preise landwirtschaftlicher Erzeugnisse franko Schweizer
+2 Die
+
+Ermittlung der Preise landwirtschaftlicher Erzeugnisse franko Schweizer
 Grenze, unverzollt, wird vom Bundesamt vorgenommen. Als Berechnungsgrundla-
 
 6
@@ -199,10 +202,13 @@ erfolgen und ist dem Bundesamt vor der Einfuhrabfertigung schriftlich zu melden.
 
 Landwirtschaft
 
-3 In der Zolldeklaration ist die GEB-Nummer derjenigen zollkontingentanteilsberechtigten Person anzugeben, welche das landwirtschaftliche Erzeugnis einführt.
-4 Bei der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren (Importvergleichszahlen) und bei der Zuteilung entsprechend der Reihenfolge des Eingangs der Bewilligungsgesuche (soweit Einschränkungen vorgesehen sind) wird die
-eingeführte Menge derjenigen Person angerechnet, über deren GEB das landwirtschaftliche Erzeugnis nach Absatz 3 einzuführen ist.
+3 In der Zolldeklaration ist die GEB-Nummer derjenigen zollkontingentanteilsbe-
 
+rechtigten Person anzugeben, welche das landwirtschaftliche Erzeugnis einführt.
+4 Bei der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren (Im-
+
+portvergleichszahlen) und bei der Zuteilung entsprechend der Reihenfolge des Eingangs der Bewilligungsgesuche (soweit Einschränkungen vorgesehen sind) wird die
+eingeführte Menge derjenigen Person angerechnet, über deren GEB das landwirtschaftliche Erzeugnis nach Absatz 3 einzuführen ist.
 Art. 15
 
 Veröffentlichung
@@ -355,6 +361,7 @@ Sendungen
 
 serhalb des Zollkontingents in Mengen bis 20 kg brutto oder 20 Liter ohne GEB eingeführt werden.
 2 Die Bewilligungsstelle kann einmalige Einfuhren in geringen Mengen und auf
+
 Grund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche Veranstaltungen sowie Einfuhren mit Freipassabfertigungen zu Versuchszwecken:
 
 7
@@ -6223,9 +6230,9 @@ Samen von Stieren
 
 17
 
-Bereinigt gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des
-BLW vom 17. Dez. 1999 (AS 2000 180), der V des EVD vom 14. Febr. 2000 (AS 2000
-620) und der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000 ( AS 2000 1488).
+Bereinigt gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), der V des EVD vom
+14. Febr. 2000 (AS 2000 620), Ziff. I der V vom 31. Mai 2000 ( AS 2000 1488) und der
+V des BLW vom 6. Juli 2000 (AS 2000 1885).
 
 39
 
@@ -6737,11 +6744,15 @@ Verschiedene Milchprodukte
 
 07.4
 07.41
+
 07.42
 07.5
 
 Butter
 frisch, nicht gesalzen
+andere
+Vorübergehende Erhöhung des
+Zollkontingentes für das Jahr 2000
 andere Fettstoffe aus der Milch
 «Fontalkontingent»
 
@@ -6753,19 +6764,19 @@ andere Fettstoffe aus der Milch
 [3]
 (Tonnen)
 
+07.41.1
+
 44
 
-0405.
-0405.
-ex 0406.
+0405. 1011
+1091
+0405. 1011
+1091
+0405. 9010
+ex 0406. 9051
 ex
-0401.
-
-1011
-9010
-9051
 9059
-3010
+0401. 3010
 3020
 0402. 1000
 2120
@@ -6774,16 +6785,13 @@ ex
 9120
 9910
 9920
-0403. 1020
-9031
-9039
-9061
 
 [4]
 200
 [5]
 
 1100
+2000
 10
 2 624
 [7]
@@ -6811,6 +6819,10 @@ Zollkontingentes
 (Tonnen)
 [1]
 
+0403. 1020
+9031
+9039
+9061
 9069
 9071
 0404. 1000
