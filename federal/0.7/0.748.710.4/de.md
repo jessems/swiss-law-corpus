@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "1998-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/19980621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-19980621-de-pdf-a.pdf"
+version: "2003-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20031021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20031021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 12. November 2002)
+(Stand am 2. März 2004)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
-mit dem Ausdruck tiefer Besorgnis über terroristische Handlungen, die auf die Zerstörung von Luftfahrzeugen, anderen Verkehrsmitteln und sonstigen Zielen gerichtet
-sind,
+mit dem Ausdruck tiefer Besorgnis über terroristische Handlungen, die auf die
+Zerstörung von Luftfahrzeugen, anderen Verkehrsmitteln und sonstigen Zielen
+gerichtet sind,
 besorgt darüber, dass Plastiksprengstoffe für solche terroristischen Handlungen verwendet worden sind,
 in der Erwägung, dass die Markierung solcher Sprengstoffe zum Zweck des Aufspürens entscheidend zur Verhinderung solcher widerrechtlichen Handlungen beitragen
 würde,
@@ -45,9 +46,8 @@ Foliensprengstoffen zum Zweck des Aufspürens mit höchstem Vorrang ausgearbeite
 
 AS 2002 3546; BBl 1993 IV 372
 1
-Gemeinsame Übersetzung der Schweiz, der Bundesrepublik Deutschland und
-Österreichs. Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Gemeinsame Übersetzung der Schweiz, der Bundesrepublik Deutschland und Österreichs.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2002 3545
 
@@ -60,7 +60,6 @@ Luftfahrt
 in Anerkennung der Rolle, die der Rat der Internationalen Zivilluftfahrt-Organisation bei der Ausarbeitung des Übereinkommens gespielt hat, sowie seiner Bereitschaft, Aufgaben im Zusammenhang mit der Durchführung des Übereinkommens zu
 übernehmen,
 sind wie folgt übereingekommen:
-
 Art. I
 Im Sinne dieses Übereinkommens
 1.
@@ -94,8 +93,9 @@ bedeutet «Herstellerstaat» jeden Staat, in dessen Hoheitsgebiet Sprengstoffe
 hergestellt werden.
 
 Art. II
-Jeder Vertragsstaat trifft die notwendigen und wirksamen Massnahmen, um die Herstellung nicht markierter Sprengstoffe in seinem Hoheitsgebiet zu verbieten und zu
-verhindern.
+Jeder Vertragsstaat trifft die notwendigen und wirksamen Massnahmen, um die
+Herstellung nicht markierter Sprengstoffe in seinem Hoheitsgebiet zu verbieten und
+zu verhindern.
 Art. III
 1. Jeder Vertragsstaat trifft die notwendigen und wirksamen Massnahmen, um die
 Verbringung nicht markierter Sprengstoffe in sein Hoheitsgebiet oder aus seinem
@@ -120,12 +120,12 @@ Zielen des Übereinkommens entgegenstehen.
 innerhalb von drei Jahren nach Inkrafttreten dieses Übereinkommens für diesen
 Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich nicht im
 Besitz seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden
-befinden, vernichtet oder für Zwecke verwendet werden, die den Zielen des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam
-gemacht werden.
+befinden, vernichtet oder für Zwecke verwendet werden, die den Zielen des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam gemacht werden.
 3. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
 innerhalb von fünfzehn Jahren nach Inkrafttreten dieses Übereinkommens für diesen
-Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich im Besitz seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden befinden und
-die nicht als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, vernichtet oder für Zwecke verwendet werden, die den Zielen
+Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich im Besitz
+seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden befinden
+und die nicht als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, vernichtet oder für Zwecke verwendet werden, die den Zielen
 des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam gemacht werden.
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
 in den Absätzen 1, 2 und 3 nicht bezeichnete nicht markierte Sprengstoffe, die in
@@ -137,7 +137,8 @@ die Übertragung des Besitzes der in Teil 1 Abschnitt II des Technischen Anhangs
 dieses Übereinkommens genannten Sprengstoffe eine strenge und wirksame Kontrolle auszuüben, um dadurch ihre Abzweigung oder Verwendung für Zwecke zu
 verhindern, die den Zielen des Übereinkommens entgegenstehen.
 6. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
-nicht markierte Sprengstoffe, die seit Inkrafttreten dieses Übereinkommens für diesen Staat hergestellt wurden und nicht Bestandteile im Sinne des Teiles 1 Abschnitt II Buchstabe d des Technischen Anhangs des Übereinkommens sind, sowie
+nicht markierte Sprengstoffe, die seit Inkrafttreten dieses Übereinkommens für
+diesen Staat hergestellt wurden und nicht Bestandteile im Sinne des Teiles 1 Abschnitt II Buchstabe d des Technischen Anhangs des Übereinkommens sind, sowie
 3
 
 0.748.710.4
@@ -153,7 +154,8 @@ einem Kreis von Personen bestellt werden, die von den Vertragsstaaten des Übere
 2. Die Mitglieder der Kommission müssen Sachverständige mit unmittelbaren und
 umfangreichen Erfahrungen auf dem Gebiet der Herstellung, des Aufspürens oder
 der Erforschung von Sprengstoffen sein.
-3. Die Amtszeit der Mitglieder der Kommission beträgt drei Jahre; sie können wiederernannt werden.
+3. Die Amtszeit der Mitglieder der Kommission beträgt drei Jahre; sie können
+wiederernannt werden.
 4. Die Tagungen der Kommission werden mindestens einmal jährlich am Sitz der
 Internationalen Zivilluftfahrt-Organisation oder an Orten und zu Zeiten einberufen,
 die vom Rat festgelegt oder genehmigt werden.
@@ -163,8 +165,9 @@ Art. VI
 1. Die Kommission bewertet technische Entwicklungen bei der Herstellung, der
 Markierung und dem Aufspüren von Sprengstoffen.
 2. Die Kommission erstattet den Vertragsstaaten und den betroffenen internationalen Organisationen über den Rat Bericht über ihre Erkenntnisse.
-3. Falls notwendig, empfiehlt die Kommission dem Rat Änderungen des Technischen Anhangs dieses Übereinkommens. Die Kommission bemüht sich, ihre
-Beschlüsse über solche Empfehlungen durch Konsens zu fassen. Kommt ein Konsens nicht zustande, so fasst die Kommission diese Beschlüsse mit Zweidrittelmehrheit der Stimmen ihrer Mitglieder.
+3. Falls notwendig, empfiehlt die Kommission dem Rat Änderungen des Technischen Anhangs dieses Übereinkommens. Die Kommission bemüht sich, ihre Beschlüsse über solche Empfehlungen durch Konsens zu fassen. Kommt ein Konsens
+nicht zustande, so fasst die Kommission diese Beschlüsse mit Zweidrittelmehrheit
+der Stimmen ihrer Mitglieder.
 4. Der Rat kann den Vertragsstaaten auf Empfehlung der Kommission Änderungen
 des Technischen Anhangs dieses Übereinkommens vorschlagen.
 Art. VII
@@ -182,10 +185,10 @@ Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
 Vertragsstaaten einschliesslich der Herstellerstaaten kann der Rat die Änderung
 allen Vertragsstaaten zur Annahme vorschlagen.
 3. Haben gegen einen Änderungsvorschlag innerhalb von neunzig Tagen nach der
-Notifikation der Änderung durch den Rat nicht fünf oder mehr Vertragsstaaten
-durch eine an den Rat gerichtete schriftliche Notifikation Einspruch erhoben, so gilt
-die Änderung als angenommen und tritt für die Vertragsstaaten, die nicht ausdrücklich Einspruch erhoben haben, nach einhundertachtzig Tagen oder nach der im
-Änderungsvorschlag festgelegten Frist in Kraft.
+Notifikation der Änderung durch den Rat nicht fünf oder mehr Vertragsstaaten durch
+eine an den Rat gerichtete schriftliche Notifikation Einspruch erhoben, so gilt die
+Änderung als angenommen und tritt für die Vertragsstaaten, die nicht ausdrücklich
+Einspruch erhoben haben, nach einhundertachtzig Tagen oder nach der im Änderungsvorschlag festgelegten Frist in Kraft.
 4. Die Vertragsstaaten, die ausdrücklich Einspruch gegen den Änderungsvorschlag
 erhoben haben, können später durch Hinterlegung einer Annahme- oder Genehmigungsurkunde ihre Zustimmung ausdrücken, durch die Änderung gebunden zu sein.
 5. Haben fünf oder mehr Vertragsstaaten Einspruch gegen den Änderungsvorschlag
@@ -200,7 +203,8 @@ nützen können.
 sie zur Durchführung dieses Übereinkommens getroffen haben. Der Rat übermittelt
 diese Auskünfte allen Vertragsstaaten und betroffenen internationalen Organisationen.
 Art. IX
-Der Rat trifft in Zusammenarbeit mit den Vertragsstaaten und den betroffenen internationalen Organisationen geeignete Massnahmen, um die Durchführung dieses
+Der Rat trifft in Zusammenarbeit mit den Vertragsstaaten und den betroffenen
+internationalen Organisationen geeignete Massnahmen, um die Durchführung dieses
 Übereinkommens zu erleichtern, einschliesslich der Gewährung technischer Unterstützung sowie Massnahmen zum Austausch von Informationen über technische
 Entwicklungen bei der Markierung und dem Aufspüren von Sprengstoffen.
 Art. X
@@ -208,7 +212,6 @@ Der Technische Anhang dieses Übereinkommens ist Bestandteil des Übereinkommens
 Art. XI
 1. Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
 oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen beigelegt
-
 5
 
 0.748.710.4
@@ -231,8 +234,8 @@ Art. XII
 Mit Ausnahme des in Artikel XI vorgesehenen Falles sind Vorbehalte zu diesem
 Übereinkommen nicht zulässig.
 Art. XIII
-1. Dieses Übereinkommen liegt am 1. März 1991 in Montreal für die Teilnehmerstaaten der vom 12. Februar bis 1. März 1991 in Montreal abgehaltenen Internationalen Luftrechtskonferenz zur Unterzeichnung auf. Nach dem 1. März 1991 liegt
-das Übereinkommen für alle Staaten am Sitz der Internationalen ZivilluftfahrtOrganisation in Montreal zur Unterzeichnung auf, bis es nach Absatz 3 in Kraft tritt.
+1. Dieses Übereinkommen liegt am 1. März 1991 in Montreal für die Teilnehmerstaaten der vom 12. Februar bis 1. März 1991 in Montreal abgehaltenen Internationalen Luftrechtskonferenz zur Unterzeichnung auf. Nach dem 1. März 1991 liegt das
+Übereinkommen für alle Staaten am Sitz der Internationalen ZivilluftfahrtOrganisation in Montreal zur Unterzeichnung auf, bis es nach Absatz 3 in Kraft tritt.
 Ein Staat, der das Übereinkommen nicht unterzeichnet, kann ihm jederzeit beitreten.
 2. Dieses Übereinkommen bedarf der Ratifikation, der Annahme, der Genehmigung
 oder des Beitritts durch die Staaten. Die Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunden werden bei der Internationalen Zivilluftfahrt-Organisation
@@ -256,8 +259,8 @@ Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
 0.748.710.4
 
 5. Der Depositar lässt dieses Übereinkommen sogleich nach seinem Inkrafttreten
-gemäss Artikel 102 der Charta der Vereinten Nationen und gemäss Artikel 83 des
-Abkommens über die Internationale Zivilluftfahrt (Chicago, 19443) registrieren.
+gemäss Artikel 102 der Charta der Vereinten Nationen3 und gemäss Artikel 83 des
+Abkommens über die Internationale Zivilluftfahrt (Chicago, 19444) registrieren.
 Art. XIV
 Der Depositar notifiziert allen Unterzeichnern und Vertragsstaaten umgehend
 1.
@@ -299,7 +302,9 @@ arabischer Sprache.
 (Es folgen die Unterschriften)
 
 3
+4
 
+SR 0.120
 SR 0.748.0
 
 7
@@ -348,11 +353,8 @@ oder in Besitz gehalten werden oder
 
 d)
 
-die im Hoheitsgebiet des Herstellerstaats innerhalb von drei Jahren nach
-Inkrafttreten dieses Übereinkommens für diesen Staat dazu bestimmt sind,
-Bestandteile ordnungsgemäss genehmigter militärischer Vorrichtungen zu
-sein, oder als solche darin enthalten sind. Solche innerhalb dieses Dreijahreszeitraums hergestellten Vorrichtungen gelten als ordnungsgemäss
-genehmigte militärische Vorrichtungen im Sinne des Artikels IV Absatz 4.
+die im Hoheitsgebiet des Herstellerstaats innerhalb von drei Jahren nach Inkrafttreten dieses Übereinkommens für diesen Staat dazu bestimmt sind, Bestandteile ordnungsgemäss genehmigter militärischer Vorrichtungen zu sein,
+oder als solche darin enthalten sind. Solche innerhalb dieses Dreijahreszeitraums hergestellten Vorrichtungen gelten als ordnungsgemäss genehmigte militärische Vorrichtungen im Sinne des Artikels IV Absatz 4.
 
 III. In diesem Teil
 –
@@ -433,7 +435,7 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich des Übereinkommens am 5. Juli 2002
+Geltungsbereich des Übereinkommens am 21. Oktober 2003
 Vertragsstaaten
 
 Ratifikation
@@ -443,44 +445,47 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
-Ägypten1
-Algerien*1
-Argentinien2
-Aserbaidschan1
-Bahrain1
-Belarus1
-Botswana1
-Brasilien*2
-Bulgarien2
-Chile1
-China-Hongkong1 3
-Dänemark*1
-Deutschland2
-Ecuador1
-El Salvador1
-Eritrea1
-Estland1
-Finnland2
-Frankreich2
-Gambia1
-Georgien1
-Ghana1
-Griechenland2
-Guatemala1
-Indien*2
-Japan2
-Jordanien1
-Kamerun1
-Kanada2
-Kasachstan1
-Katar1
-Kirgisistan1
-Kuba*1
-Kuwait1
-Lettland1
-Libanon1
-Litauen1
-Malediven1
+Ägyptena
+Algerien*a
+Argentinienb
+Aserbaidschana
+Bahraina
+Barbadosa
+Belarusa
+Boliviena
+Botswanaa
+Brasilien* b
+Bulgarienb
+Chilea
+China-Hongkong* a
+Dänemark* a
+Deutschlandb
+Ecuadora
+El Salvadora
+Eritreaa
+Estlanda
+Finnlandb
+Frankreichb
+Gambiaa
+Georgiena
+Ghanaa
+Grenadaa
+Griechenlandb
+Guatemalaa
+Indien* b
+Islanda
+Italiena
+Japanb
+Jordaniena
+Kameruna
+Kanadab
+Kap Verdea
+Kasachstana
+Katara
+Keniaa
+Kirgisistana
+Korea (Süd-)* b
+Kuba* a
 
 19. Juli
 1993
@@ -491,6 +496,9 @@ Malediven1
 2000 B
 30. Januar
 1996 B
+12. September 2002 B
+1. Februar
+2002
 1. Februar
 2002
 19. September 2000 B
@@ -519,30 +527,32 @@ Malediven1
 2000 B
 22. April
 1998
+15. Januar
+2002 B
 30. Oktober
 1995
 26. November 1997 B
 16. November 1999 B
+24. Mai
+2002 B
+26. September 2002 B
 26. September 1997 B
 23. Mai
 1996
 3. Juni
 1998 B
 29. November 1996
+4. November 2002 B
 18. Mai
 1995 B
 9. November 1998 B
+22. Oktober
+2002 B
 14. Juli
 2000 B
+2. Januar
+2002
 30. November 2001 B
-18. März
-1996
-17. August
-1999 B
-26. November 1997
-21. November 1996 B
-22. März
-1999 B
 
 21. Juni
 1998
@@ -553,12 +563,16 @@ Malediven1
 2. September 2000
 21. Juni
 1998
+11. November 2002
 7. April
+2002
+2. April
 2002
 18. November 2000
 3. Dezember 2001
 7. November 1999
-1. Oktober 2000
+1. Oktober
+2000
 1. Juli
 1997
 4. Dezember 1998
@@ -582,12 +596,16 @@ Malediven1
 2000
 21. Juni
 1998
+16. März
+2002
 21. Juni
 1998
 21. Juni
 1998
 15. Januar
 2000
+23. Juli
+25. November 2002
 21. Juni
 1998
 21. Juni
@@ -596,22 +614,18 @@ Malediven1
 1998
 21. Juni
 1998
+3. Januar
+2003
 21. Juni
 1998
 8. Januar
 1999
+21. Dezember 2002
 12. September 2000
+3. März
+2002
 29. Januar
 2002
-21. Juni
-1998
-16. Oktober 1999
-21. Juni
-1998
-21. Juni
-1998
-21. Mai
-1999
 
 10
 
@@ -628,51 +642,67 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
-Mali1
-Malta1
-Marokko1
-Mazedonien1
-Mexiko1
-Moldova1
-Monaco1
-Mongolei1
-Niederlande1
-Norwegen2
-Oman1
-Österreich2
-Palau1
-Panama1
-Peru*1
-Rumänien1
-Sambia1
-Samoa1
-Saudi-Arabien*1
-Schweiz2
-Slowakei2
-Slowenien1
-Spanien2
-Sri Lanka1
-Südafrika2
-Sudan1
-Trinidad und Tobago1
-Tschechische Republik2
-Tunesien1
-Türkei*1
-Ukraine1
-Ungarn1
-Uruguay1
-Usbekistan1
-Vereinigte Arabische Emirate1
-Vereinigte Staaten2
-Vereinigtes Königreich2
-Britische Jungferninseln
-Falklandinseln
-Guernsey
+Kuwaita
+Lettlanda
+Libanona
+Libyena
+Liechtensteina
+Litauena
+Maledivena
+Malia
+Maltaa
+Marokkoa
+Marshallinselna
+Mazedoniena
+Mexikoa
+Moldaua
+Monacoa
+Mongoleia
+Niederlandea
+Nigeriaa
+Norwegenb
+Omana
+Österreichb
+Palaua
+Panamaa
+Peru*a
+Portugala
+Rumäniena
+Sambiaa
+Samoaa
+Saudi-Arabien* a
+Schweizb
+Singapura
+Slowakeib
+Sloweniena
+Spanienb
+Sri Lankaa
+St. Kitts und Nevisa
+Südafrikab
+Sudana
+Surinamea
+Swasilanda
+Tansaniaa
+Tongaa
+Trinidad und Tobagoa
 
+18. März
+1996
+17. August
+1999 B
+26. November 1997
+10. Oktober
+2002 B
+4. Dezember 2002 B
+21. November 1996 B
+22. März
+1999 B
 28. September 2000
 15. November 1994 B
 26. Mai
 1999 B
+6. Februar
+2003 B
 21. September 1998 B
 9. April
 1992
@@ -682,6 +712,8 @@ Guernsey
 22. September 1999 B
 4. Mai
 1998
+10. Mai
+2002 B
 9. Juli
 1992
 13. Dezember 2001 B
@@ -692,6 +724,8 @@ Guernsey
 1996 B
 7. Februar
 1996
+9. Oktober
+2002 B
 21. September 1998 B
 31. Mai
 1995 B
@@ -701,6 +735,8 @@ Guernsey
 1996 B
 3. April
 1995
+20. Januar
+2003 B
 20. März
 1995 N
 5. Juni
@@ -709,11 +745,133 @@ Guernsey
 1994
 11. Oktober
 2001 B
+9. Mai
+2002 B
 1. Dezember 1999 B
 25. Mai
 2000 B
+27. März
+2003 B
+13. Mai
+2003 B
+11. Februar
+2003 B
+10. Dezember 2002 B
 3. April
 2001 B
+
+21. Juni
+1998
+16. Oktober
+1999
+21. Juni
+1998
+9. Dezember 2002
+2. Februar
+2003
+21. Juni
+1998
+21. Mai
+1999
+27. November 2000
+21. Juni
+1998
+25. Juli
+1999
+7. April
+2003
+20. November 1998
+21. Juni
+1998
+21. Juni
+1998
+13. Juli
+1998
+21. November 1999
+3. Juli
+1998
+9. Juli
+2002
+21. Juni
+1998
+11. Februar
+2002
+30. Juli
+1999
+29. Januar
+2002
+21. Juni
+1998
+21. Juni
+1998
+8. Dezember 2002
+20. November 1998
+21. Juni
+1998
+7. September 1998
+21. Juni
+1998
+21. Juni
+1998
+21. März
+2003
+21. Juni
+1998
+4. August
+2000
+21. Juni
+1998
+10. Dezember 2001
+8. Juli
+2002
+30. Januar
+2000
+24. Juli
+2000
+26. Mai
+2003
+12. Juli
+2003
+12. April
+2003
+8. Februar
+2003
+2. Juni
+2001
+11
+
+0.748.710.4
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Tschechische Republikb
+Tunesiena
+Türkei* a
+Ukrainea
+Ungarna
+Uruguaya
+Usbekistana
+Vereinigte Arabische Emiratea
+Vereinigte Staatenb
+Vereinigtes Königreichb
+Britische Jungferninseln
+Falklandinseln
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Zyperna
+
 25. März
 1993 N
 28. Mai
@@ -737,55 +895,16 @@ Guernsey
 1999
 31. August
 1999
+31. August
+1999
+31. August
+1999
+31. August
+1999
+31. August
+1999
+20. September 2002 B
 
-27. November 2000
-21. Juni
-1998
-25. Juli
-1999
-20. November 1998
-21. Juni
-1998
-21. Juni
-1998
-13. Juli
-1998
-21. November 1999
-3. Juli
-1998
-21. Juni
-1998
-11. Februar
-2002
-30. Juli
-1999
-29. Januar
-2002
-21. Juni
-1998
-21. Juni
-1998
-20. November 1998
-21. Juni
-1998
-7. September 1998
-21. Juni
-1998
-21. Juni
-1998
-21. Juni
-1998
-4. August
-2000
-21. Juni
-1998
-10. Dezember 2001
-30. Januar
-2000
-24. Juli
-2000
-2. Juni
-2001
 21. Juni
 1998
 21. Juni
@@ -808,70 +927,51 @@ Guernsey
 1998
 26. Januar
 2001
-30. Oktober 1999
-30. Oktober 1999
+30. Oktober
+1999
+30. Oktober
+1999
+30. Oktober
+1999
+30. Oktober
+1999
+30. Oktober
+1999
+30. Oktober
+1999
+19. November 2002
 
-11
-
-0.748.710.4
-
-Vertragsstaaten
-
-Insel Man
-Jersey
-Kaimaninseln
-Montserrat
 *
-1
-2
-3
-
-Luftfahrt
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-31. August
-31. August
-31. August
-31. August
-
-In-Kraft-Treten
-
-1999
-1999
-1999
-1999
-
-30. Oktober
-30. Oktober
-30. Oktober
-30. Oktober
-
-1999
-1999
-1999
-1999
+a
+b
 
 Vorbehalte und Erklärungen siehe hiernach.
-Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereinkommens,
+Dieser Vertragsstaat erklärt gemäss Art. XIII Abs. 2 des Übereinkommens,
 dass er nicht ein Herstellerstaat ist.
-Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereinkommens,
+Dieser Vertragsstaat erklärt gemäss Art. XIII Abs. 2 des Übereinkommens,
 dass er ein Herstellerstaat ist.
-Auf Grund einer Erklärung der Volksrepublik China vom 22. März 2001
-ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion
-(SAR) Hongkong anwendbar.
 
 Vorbehalte und Erklärungen
 Algerien
 Nicht an Artikel XI Absatz 1 des Übereinkommens gebunden.
 Brasilien
 Gleicher Vorbehalt wie Algerien.
+China
+Auf Grund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das
+Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR)
+Hongkong anwendbar.
 Dänemark
 Bis auf weiteres findet das Übereinkommen keine Anwendung auf die Färöer.
+
+12
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
 Indien
+Gleicher Vorbehalt wie Algerien.
+Korea (Süd)
 Gleicher Vorbehalt wie Algerien.
 Kuba
 Gleicher Vorbehalt wie Algerien.
@@ -883,4 +983,10 @@ ausdrücklichen Erklärung seinerseits und auf der Grundlage einer Einzelfallent
 Türkei
 Gleich Vorbehalt wie Algerien.
 
-12
+13
+
+0.748.710.4
+
+14
+
+Luftfahrt
