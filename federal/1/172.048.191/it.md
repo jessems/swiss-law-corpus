@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/290"
 title: "Ordinanza del 30 aprile 1999 sulle tasse per le installazioni e gli apparecchi tecnici (OT-LSIT)"
 short: "OT-LSIT"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-19990701-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ format: "pdf"
 Ordinanza
 sulle tasse per le installazioni e gli apparecchi tecnici
 (OT-LSIT)
-del 30 aprile 1999 (Stato 1° febbraio 2000)
+del 30 aprile 1999 (Stato 7 maggio 2002)
 
 Il Dipartimento federale dell’economia,
-visto l’articolo 7 della legge federale del 19 marzo 19761 sulla sicurezza delle installazioni e degli apparecchi tecnici (LSIT),
+visto l’articolo 7 della legge federale del 19 marzo 19761
+sulla sicurezza delle installazioni e degli apparecchi tecnici (LSIT),
 ordina:
 
 Art. 1
@@ -25,17 +26,17 @@ Art. 1
 Campo d’applicazione
 
 La presente ordinanza disciplina le tasse riscosse per i controlli successivi effettuati
-nell’ambito della LSIT dal Segretariato di Stato dell'economia (Seco)2 e dalle
-istituzioni incaricate dell’esecuzione (organi esecutivi) nella misura in cui non si
-applica un altro ordinamento delle tasse.
+nell’ambito della LSIT dal Segretariato di Stato dell’economia (Seco)2 e dalle istituzioni incaricate dell’esecuzione (organi esecutivi) nella misura in cui non si applica
+un altro ordinamento delle tasse.
 Art. 2
 
 Obbligo di pagare le tasse
 
-1 Chi è all’origine di un controllo successivo dal quale emerge che un’installazione o
+1
 
-un apparecchio tecnico (IAT) non è conforme alle prescrizioni deve pagare una
-tassa. Le spese sono calcolate addizionalmente.
+Se dal controllo ulteriore emerge che un’installazione o un apparecchio tecnico
+(IAT) non è conforme alle disposizioni della presente ordinanza, la persona che lo
+mette in circolazione è tenuta a versare una tassa. Le spese sono calcolate addizionalmente.3
 2 Se più persone sono tenute a pagare una tassa per lo stesso controllo successivo,
 esse ne rispondono solidalmente.
 
@@ -47,46 +48,36 @@ Calcolo delle tasse
 
 della IAT o l’insufficienza della dichiarazione o dell’attestazione di conformità,
 l’ammontare delle tasse percepite varia da 160 a 3000 franchi secondo il lavoro causato.
-2 Il controllo successivo di cui al capoverso 1 comprende:
-
-a.
-
-l’esame formale inteso a stabilire se:
-1. la dichiarazione di conformità (se richiesta) è in ordine, e
-2. i documenti tecnici sono completi;
-
-b.
-
-un controllo visivo e funzionale;
-
-c.
-
-un controllo supplementare per le IAT che non soddisfano un primo controllo successivo.
-
-RU 1999 1803
-RS 819.1
-Nuova denominazione giusta l'art. 22 cpv. 1 n. 1 dell'O del 17 nov. 1999, in vigore dal 1°
-lug. 1999 (RU 2000 187).
-
-1
-2
-
-1
-
-172.048.191
-
-Tasse e spese riscosse dall’Amministrazione federale
+2 ...4
 
 3 I controlli successivi supplementari delle IAT che non soddisfano le prescrizioni e
 
 l’esame tecnico effettuato dall’organo accreditato sono considerati spese ai sensi
 dell’articolo 5 e sono fatturati in funzione del lavoro causato.
+
+RU 1999 1803
+1
+RS 819.1
+2
+Nuova denominazione giusta l’art. 22 cpv. 1 n. 1 dell’O del 17 nov. 1999, in vigore dal
+1° lug. 1999 (RU 2000 187).
+3
+Nuovo testo giusta il n. II 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 853).
+4
+Abrogato dal n. II 3 dell’O del 27 mar. 2002 (RU 2002 853).
+
+1
+
+172.048.191
+
 Art. 4
+
+Tasse e spese riscosse dall’Amministrazione federale
 
 Supplemento di tassa
 
-Per i controlli successivi che devono essere effettuati con urgenza o fuori del normale orario di lavoro si può riscuotere un supplemento fino al 50 per cento della
-tassa ordinaria.
+Per i controlli successivi che devono essere effettuati con urgenza o fuori del normale orario di lavoro si può riscuotere un supplemento fino al 50 per cento della tassa ordinaria.
 Art. 5
 
 Spese
@@ -98,7 +89,8 @@ i costi causati dall’assunzione di prove, da perizie scientifiche, da esami sp
 
 b.
 
-i costi di trasmissione nel traffico internazionale, quali costi di porto, di telefono, di telegrafo, di telex e simili;
+i costi di trasmissione nel traffico internazionale, quali costi di porto, di
+telefono, di telegrafo, di telex e simili;
 
 c.
 
@@ -133,14 +125,7 @@ che l’ha emanata.
 3 La decisione sull’opposizione, presa dall’organo esecutivo, può essere impugnata
 
 secondo le disposizioni sull’amministrazione della giustizia federale.
-
-2
-
-Installazioni e gli apparecchi tecnici
-
 Art. 9
-
-172.048.191
 
 Esigibilità
 
@@ -156,7 +141,13 @@ in caso di impugnazione, a partire dal momento in cui la decisione su opposizion
 
 2 Il termine di pagamento è di 30 giorni dalla scadenza.
 
+2
+
+Installazioni e gli apparecchi tecnici
+
 Art. 10
+
+172.048.191
 
 Incasso
 
@@ -181,7 +172,7 @@ Art. 13
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1 o luglio 1999.
+La presente ordinanza entra in vigore il 1o luglio 1999.
 
 3
 
