@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 1997 über Frequenzmanagement und Funkkonzessionen"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. Dezember 1997 (Stand am 14. Dezember 2004)
+vom 9. Dezember 1997 (Stand am 1. Februar 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf die Artikel 3 Absatz 2, 8 Absatz 2, 11, 22, 25, 33, 36 Absatz 2 und 37
@@ -134,39 +134,42 @@ Feldstärke (Höchstwert)
 
 2400–2483.5 MHz
 5150–5350 MHz
+5470–5725 MHz
 17.1–17.3 GHz
 
 100 mW EIRP
 200 mW EIRP
+1 W EIRP
 100 mW EIRP
 
-Funkanlagen mit DECT (Digital European Cordless Telecommunication)Technologie im 1.88–1.9 GHz-Frequenzbereich.
+Funkanlagen mit DECT (Digital European Cordless Telecommunication)Technologie im 1.88–1.9 GHz-Frequenzbereich;
 
+g.7 Funkanlagen, die ausschliesslich in geschlossenen Tanks im Frequenzband
+24.05–27 GHz benützt werden.
 2 Frequenznutzungen nach Artikel 8 Absatz 1 Buchstabe d FKV sind Frequenznut-
 
-zungen mit:7
-
+zungen mit:8
+a.
 5
 6
 7
+8
 
 2
 
-a.
-
 Funkempfangsanlagen, die ausschliesslich für den Empfang von Navigationsfunkfeuern und Signalen von Navigationsfunksatelliten benützt werden;
-
-b.
-
-Funkempfangsanlagen, die ausschliesslich für den Empfang von Flugfunksendungen auf Frequenzen zwischen 108 und 137 MHz benützt werden;
-
-Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
+Fassung gemäss Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 687).
 Eingefügt durch Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
+Eingefügt durch Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 687).
 Fassung gemäss Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
 
 Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 784.102.11
+
+b.
+
+Funkempfangsanlagen, die ausschliesslich für den Empfang von Flugfunksendungen auf Frequenzen zwischen 108 und 137 MHz benützt werden;
 
 c.
 
@@ -204,7 +207,7 @@ c.
 
 d.
 
-1645.5–1646.5 MHz.8
+1645.5–1646.5 MHz.9
 
 Art. 3
 
@@ -218,30 +221,24 @@ für jede am Funkverkehr teilnehmende Sende- oder Empfangsstelle mit einer Numme
 send alle zehn Minuten aussenden.
 
 2. Abschnitt: Betriebsfunkkonzessionen
-Art. 49
+Art. 410
 
 Erforderliche Ausweise für die Benützung von Funkanlagen
 auf einem See- oder einem Rheinschiff oder in einem Flugzeug
 
 1 Wer eine Funkanlage auf einem Seeschiff benützen will, welches den Bestimmun-
 
-gen des Internationalen Übereinkommens vom 1. November 197410 zum Schutz des
+gen des Internationalen Übereinkommens vom 1. November 197411 zum Schutz des
 menschlichen Lebens auf See (SOLAS; Safety of Life at Sea) unterstellt ist, muss
 einen der folgenden nach dem Internationalen Radioreglement vom 21. Dezember
-195911 ausgestellten Fähigkeitsausweise besitzen:
-
-8
+195912 ausgestellten Fähigkeitsausweise besitzen:
+a.
 9
 10
 11
-
-a.
+12
 
 Funkelektronikzeugnis 1. Klasse;
-
-b.
-
-Funkelektronikzeugnis 2. Klasse;
 
 Eingefügt durch Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
 Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3021).
@@ -254,6 +251,10 @@ SR 0.784.403
 
 Fernmeldeverkehr
 
+b.
+
+Funkelektronikzeugnis 2. Klasse;
+
 c.
 
 Allgemeines Betriebszeugnis für Funkerinnen und Funker (General Operators Certficate);
@@ -261,7 +262,7 @@ Allgemeines Betriebszeugnis für Funkerinnen und Funker (General Operators Certf
 d.
 
 Beschränkt gültiges Betriebszeugnis für Funkerinnen und Funker (Restricted
-Operators Certificate).12
+Operators Certificate).13
 
 2 Wer
 
@@ -279,7 +280,7 @@ Allgemeines Betriebszeugnis für die Sportschifffahrt (Long Range Certificate);
 c.
 
 Beschränkt gültiges Betriebszeugnis für die Sportschifffahrt (Short Range
-Certificate).13
+Certificate).14
 
 3 Wer eine Funkanlage auf einem Wasserfahrzeug der Sportschifffahrt benützen
 
@@ -301,7 +302,7 @@ Allgemeines Sprechfunkzeugnis für Funker des beweglichen Seefunkdienstes;
 d.
 
 Eingeschränkter Radiotelefonistenausweis des beweglichen Seefunkdienstes
-(gültig auf Jachten).14
+(gültig auf Jachten).15
 
 4 Wer eine Sprechfunkanlage auf einem Rheinschiff benützen will, muss einen der
 
@@ -312,24 +313,23 @@ einen Fähigkeitsausweis nach Absatz 1, 2 oder 3;
 
 b.
 
-den nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk15
+den nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk16
 ausgestellten UKW-Sprechfunkausweis;
 
 c.
 
-den nach dem ehemaligen Regionalen Abkommen über den Rheinfunkdienst16 ausgestellten Sprechfunkausweis.
+den nach dem ehemaligen Regionalen Abkommen über den Rheinfunkdienst17 ausgestellten Sprechfunkausweis.
 
 5 Die Voraussetzungen für den Erwerb der Fähigkeitsausweise nach Absatz 2 Buch-
 
 staben b und c, Absatz 3 Buchstabe d sowie Absatz 4 Buchstabe b richten sich nach
-dem 3. Kapitel.17
-
-12
+dem 3. Kapitel.18
 13
 14
 15
 16
 17
+18
 
 4
 
@@ -348,19 +348,19 @@ Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 für die Benützung von Flugfunkanlagen erforderlich sind. Es ist zuständig für die
 Anerkennung von Flugfunkausweisen.
-Art. 518
+Art. 519
 
-Benützung der beweglichen Flug-, See und Rheinfunkanlagen19
+Benützung der beweglichen Flug-, See und Rheinfunkanlagen20
 
 1 Die Benützung von Funkanlagen auf einem Seeschiff richtet sich nach dem Inter-
 
-nationalen Radioreglement vom 21. Dezember 195920.
+nationalen Radioreglement vom 21. Dezember 195921.
 2 Die Benützung von Funkanlagen auf einem Rheinschiff richtet sich nach dem
 
-Internationalen Radioreglement, der Regionalen Vereinbarung über den Binnenschifffahrtsfunk21 und dem Handbuch Binnenschifffahrtsfunk22.
+Internationalen Radioreglement, der Regionalen Vereinbarung über den Binnenschifffahrtsfunk22 und dem Handbuch Binnenschifffahrtsfunk23.
 3 Für die Teilnahme am Flugfunk richtet sich die Benützung der Funkanlagen nach
 
-dem Internationalen Radioreglement, den Vorschriften der Internationalen Zivilluftfahrts-Organisation (ICAO)23 und dem Luftfahrthandbuch der Schweiz (AIP)24.
+dem Internationalen Radioreglement, den Vorschriften der Internationalen Zivilluftfahrts-Organisation (ICAO)24 und dem Luftfahrthandbuch der Schweiz (AIP)25.
 Art. 6
 
 Koordinationskanal
@@ -378,14 +378,13 @@ bindungskontrolle» beigefügt werden. Stört eine Organisation bei einer Übung
 Funkverkehr einer andern Organisation, die Hilfe leistet, so muss sie ihren Funkverkehr sofort einstellen.
 
 3. Abschnitt: Amateurfunkkonzession
-Art. 725
+Art. 726
 
 Frequenzbänder
 
 Für die Teilnahme am Amateurfunk stehen die folgenden Frequenzbänder zur Verfügung:
 a.
 
-18
 19
 20
 21
@@ -393,6 +392,7 @@ a.
 23
 24
 25
+26
 
 für terrestrische Verbindungen:
 1. Inhaberinnen und Inhabern einer Amateurfunkkonzession CEPT oder
@@ -405,7 +405,7 @@ Bei der Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg
 (Ruhrort) erhältlich.
 Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
 Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
+Fassung gemäss Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 687).
 
 5
 
@@ -413,12 +413,18 @@ Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 
 Fernmeldeverkehr
 
-135,7 – 137,8 kHza
+135,7 – 137,8 KHza
 1,810 – 1,850 MHz
 1,850 – 2,000 MHzb
 3,500 – 3,800 MHzb
 7,000 – 7,100 MHz
+7,100 – 7,200 MHzb, e
 10,100 – 10,150 MHzb
+14,000 – 14,350 MHz
+18,068 – 18,168 MHz
+21,000 – 21,450 MHz
+24,890 – 24,990 MHz
+28,000 – 29,700 MHz
 50,000 – 52,000 MHzc
 144,000 – 146,000 MHz
 430,000 – 435,000 MHzb
@@ -426,12 +432,6 @@ Fernmeldeverkehr
 438,000 – 440,000 MHzb
 1,240 – 1,260 GHzc
 1,260 – 1,300 GHzb
-2,300 – 2,308 GHzc
-2,308 – 2,312 GHzb
-2,312 – 2,450 GHzc
-5,650 – 5,725 GHzc
-5,725 – 5,850 GHzb
-10,000 – 10,500 GHzb
 2.
 
 Inhaberinnen und Inhabern einer Amateurfunkkonzession 3:
@@ -441,6 +441,7 @@ a
 b
 c
 d
+e
 
 b.
 
@@ -454,29 +455,31 @@ Verfügung steht, die in der Benützung Vorrang haben.
 Frequenzband, das nur mit Bewilligung der Konzessionsbehörde benützt
 werden darf.
 Zuteilung vorerst bis Ende 2006.
+In diesem Frequenzband beträgt die zulässige Leistung maximal 100 Watt
+ERP.
 
 für Verbindungen über Amateurfunk-Satelliten:
 1. Inhaberinnen und Inhabern einer Amateurfunkkonzession CEPT oder
 einer Amateurfunkkonzession 1 oder 2:
 7,000 – 7,100 MHz
+7,100 – 7,200 MHzb, e
 14,000 – 14,250 MHz
-18,068 – 18,168 MHz
-144,000 – 146,000 MHz
-435,000 – 438,000 MHza
-1,260 – 1,270 GHza, c
-2,400 – 2,450 GHzb
-5,650 – 5,670 GHzb, c
-10,450 – 10,500 GHza
-24,000 – 24,050 GHz
-47,000 – 47,200 GHz
-
-6
-
-14,000 – 14,350 MHz
 18,068 – 18,168 MHz
 21,000 – 21,450 MHz
 24,890 – 24,990 MHz
 28,000 – 29,700 MHz
+144,000 – 146,000 MHz
+435,000 – 438,000 MHzb
+1,260 – 1,270 GHzb, f
+
+6
+
+2,300 – 2,308 GHzc
+2,308 – 2,312 GHzb
+2,312 – 2,450 GHzc
+5,650 – 5,725 GHzc
+5,725 – 5,850 GHzb
+10,000 – 10,500 GHzb
 24,000 – 24,050 GHz
 24,050 – 24,250 GHzb
 47,000 – 47,200 GHz
@@ -490,23 +493,29 @@ einer Amateurfunkkonzession 1 oder 2:
 241,000 – 248,000 GHzb
 248,000 – 250,000 GHz
 
-21,000 – 21,450 MHz
-24,890 – 24,990 MHz
-28,000 – 29,700 MHz
+10,450 – 10,500 GHzb
+24,000 – 24,050 GHz
+47,000 – 47,200 GHz
 75,500 – 76,000 GHzd
-76,000 – 77,500 GHza
+76,000 – 77,500 GHzb
 77,500 – 78,000 GHz
-78,000 – 81,000 GHza
+78,000 – 81,000 GHzb
 134,000 – 136,000 GHz
-136,000 – 141,000 GHza
-241,000 – 248,000 GHza
-248,000 – 250,000 GHz
+136,000 – 141,000 GHzb
+241,000 – 248,000 GHzb
 
 784.102.11
 
 Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
+2,400 –
+5,650 –
 2.
+
+2,450 GHzc
+5,670 GHzc, f
+
+248,000 – 250,000 GHz
 
 Inhaberinnen und Inhabern einer Amateurfunkkonzession 3:
 144,000 – 146,000 MHz
@@ -514,17 +523,22 @@ a
 b
 c
 d
+e
+f
 
 Art. 8
 
-435,000 – 438,000 MHza
+435,000 – 438,000 MHzb
 
+In diesem Frequenzband beträgt die zulässige Leistung maximal 1 Watt ERP.
 Frequenzband, das auch anderen Funkanwenderinnen und -anwendern zur
 Verfügung steht, die in der Benützung Vorrang haben.
 Frequenzband, das nur mit Bewilligung der Konzessionsbehörde benützt
 werden darf.
-Nur für Verbindungen von der Erde zum Satelliten.
 Zuteilung vorerst bis Ende 2006.
+In diesem Frequenzband beträgt die zulässige Leistung maximal 100 Watt
+ERP.
+Nur für Verbindungen von der Erde zum Satelliten.
 
 Rufzeichenzusätze
 
@@ -562,7 +576,7 @@ Morsetelegrafie
 dig sind und vom Rufzeichen mit einem Binde- oder Schrägstrich getrennt werden.
 3 Betreibt die Konzessionärin ihre Funkanlage im Fürstentum Liechtenstein, so muss
 
-sie ihrem Rufzeichen den Zusatz «HB0/» (HB Null Schrägstrich) voranstellen.26
+sie ihrem Rufzeichen den Zusatz «HB0/» (HB Null Schrägstrich) voranstellen.27
 
 4. Abschnitt: Funkversuchskonzession
 Art. 9
@@ -577,10 +591,9 @@ technische Leiterin oder einen technischen Leiter verpflichten.
 
 a.
 
-26
+27
 
 diplomierte Ingenieurinnen und Ingenieure ETH, FH oder HTL der Ausbildungsrichtung Elektrotechnik;
-
 Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3021).
 
 7
@@ -592,15 +605,16 @@ Fernmeldeverkehr
 b.
 
 Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der
-Techniker27 eingetragen sind;
+Techniker28 eingetragen sind;
 
 c.
 
 diplomierte Physikerinnen und Physiker einer schweizerischen Hochschule.
 
-3 Das Bundesamt für Kommunikation (Bundesamt) kann Personen mit gleichwerti-
+3 Das Bundesamt für Kommunikation (Bundesamt) kann im Einzelfall Personen mit
 
-ger Ausbildung im Einzelfall als technische Leiterinnen und Leiter anerkennen.
+gleichwertiger Ausbildung oder geeigneten Qualifikationen für die Durchführung
+der Versuche als technische Leiterinnen und Leiter anerkennen.29
 
 5. Abschnitt: Jedermannsfunkkonzession
 Art. 10
@@ -610,7 +624,7 @@ Frequenzbänder
 1 Für die Teilnahme am Jedermannsfunk stehen Frequenzen im 27-MHz-Band zur
 
 Verfügung.
-2 ...28
+2 ...30
 
 Art. 11
 
@@ -618,26 +632,28 @@ Benützung der Funkanlagen
 
 1 Die Konzessionärin darf Funkanlagen im 27-Mhz-Bereich, die serienmässig mit
 
-einem Anschluss für externe Antennen ausgestattet sind, mit beliebigen für den Frequenzbereich geeigneten Antennen betreiben.29
-2 ...30
+einem Anschluss für externe Antennen ausgestattet sind, mit beliebigen für den Frequenzbereich geeigneten Antennen betreiben.31
+2 ...32
 3 Sie darf keine Geräte zur Erhöhung der Sendeleistung an der Antenne benützen.
 4 Sie darf die Funkanlagen nicht zur Übertragung von Musik oder von Radiopro-
 
 grammen benützen.
 5 Die Konzessionärin und die nach Artikel 19 FKV berechtigten Dritten müssen die
 
-Konzessionsurkunde oder eine von der Konzessionsbehörde ausgestellte Bescheinigung mitführen, wenn eine Funkanlage erstellt oder betrieben wird.31
+Konzessionsurkunde oder eine von der Konzessionsbehörde ausgestellte Bescheinigung mitführen, wenn eine Funkanlage erstellt oder betrieben wird.33
 
-27
 28
 29
 30
 31
+32
+33
 
 8
 
 Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
 Weinbergstrasse 47, 8006 Zürich
+Fassung gemäss Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 687).
 Aufgehoben durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 Fassung gemäss Ziff. I der V des BAKOM vom 17. April 2000 (AS 2000 1090).
 Aufgehoben durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
@@ -649,7 +665,7 @@ Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 3. Kapitel: Prüfungen der Funkerinnen und Funker
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1232
+Art. 1234
 
 Ausweiskategorien
 
@@ -688,7 +704,7 @@ Passfoto beizulegen.
 2 Dem Antrag auf teilweisen Erlass von Prüfungen sind die erforderlichen Ausweise
 
 beizulegen.
-Art. 1433
+Art. 1435
 
 Zulassungsvoraussetzungen
 
@@ -707,8 +723,8 @@ Durchführung der Prüfungen
 ten Amtssprache durchgeführt.
 2 Ort und Zeit der Prüfungen werden durch die Prüfungsinstanz festgelegt.
 
-32
-33
+34
+35
 
 Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 Fassung gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998, in Kraft seit 1. Febr. 1999
@@ -724,7 +740,7 @@ Fernmeldeverkehr
 
 Prüfungen für die Fähigkeitsausweise nach Artikel 12 Absatz 1 Buchstaben b und c
 werden von der Kandidatin oder vom Kandidaten gestellt. Die Geräte- oder die
-Simulatorentypen sind bei der Anmeldung genau zu bezeichnen.34
+Simulatorentypen sind bei der Anmeldung genau zu bezeichnen.36
 4 Die Prüfungen sind nicht öffentlich.
 
 Art. 16
@@ -759,7 +775,7 @@ Art. 19
 Fähigkeitsausweis
 
 Wer die Prüfung bestanden hat, erhält einen Fähigkeitsausweis.
-Art. 2035
+Art. 2037
 
 Gebührenerhebung
 
@@ -772,11 +788,11 @@ bühr bezahlen, wenn sie sich nicht mindestens acht Tage vor der Prüfung schrif
 abgemeldet haben.
 3 Kandidatinnen und Kandidaten, die von der Prüfung ausgeschlossen wurden oder
 
-diese vorzeitig verlassen, haben keinen Anspruch auf Erstattung von Gebühren.36
+diese vorzeitig verlassen, haben keinen Anspruch auf Erstattung von Gebühren.38
 
-34
-35
 36
+37
+38
 
 10
 
@@ -788,17 +804,17 @@ Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 784.102.11
 
-2. Abschnitt:37 ...
+2. Abschnitt:39 ...
 Art. 21
 
 3. Abschnitt:
 Beschränkt gültiges Betriebszeugnis für die Sportschifffahrt
-(Short Range Certificate)38
+(Short Range Certificate)40
 Art. 22
 
 Praktische Prüfung
 
-1 Die Prüfung dauert 30 Minuten.39 Die Kandidatinnen und Kandidaten müssen
+1 Die Prüfung dauert 30 Minuten.41 Die Kandidatinnen und Kandidaten müssen
 
 gründliche Kenntnisse nachweisen im Bedienen:
 a.
@@ -816,7 +832,7 @@ der folgenden GMDSS-Teilsysteme:
 2. Seenotfunkbaken EPIRBs (Emergency Position Identification Radio
 Beacons),
 3. Such- und Rettungsradartransponder SART (Search and Rescue Transponder),
-4.40 Satelliten-Funkanlagen.
+4.42 Satelliten-Funkanlagen.
 
 2 Sofern die Prüfung im Rahmen eines entsprechenden Ausbildungskurses erfolgt,
 
@@ -829,16 +845,16 @@ Theoretische Prüfung
 Die Prüfung umfasst schriftliche Arbeiten in den folgenden Fächern:
 a.
 
-37
-38
 39
 40
 41
 42
 43
+44
+45
 
-Reglemente und Bestimmungen (Dauer 30 Minuten): 41
-1.42 Grundbestimmungen des Internationalen Radioreglements vom 21. Dezember 195943 einschliesslich Anhänge und Entschliessungen, insbesondere die Vorschriften betreffend den Sprechfunkverkehr auf Seeschiffen und die neuen Bestimmungen über das weltweite Seenot- und
+Reglemente und Bestimmungen (Dauer 30 Minuten): 43
+1.44 Grundbestimmungen des Internationalen Radioreglements vom 21. Dezember 195945 einschliesslich Anhänge und Entschliessungen, insbesondere die Vorschriften betreffend den Sprechfunkverkehr auf Seeschiffen und die neuen Bestimmungen über das weltweite Seenot- und
 Sicherheitsfunksystem GMDSS,
 Aufgehoben durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 Fassung gemäss Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
@@ -857,7 +873,7 @@ Fernmeldeverkehr
 2.
 
 Bestimmungen des Internationalen Übereinkommens vom 1. November
-197444 zum Schutz des menschlichen Lebens auf See SOLAS, soweit
+197446 zum Schutz des menschlichen Lebens auf See SOLAS, soweit
 sie Funkangelegenheiten betreffen,
 Bestimmungen der FKV und der vorliegenden Verordnung,
 weitere Bestimmungen in Zusammenhang mit dem allgemeinen Nachrichtenaustausch.
@@ -872,7 +888,7 @@ GMDSS-Verfahren, Verbindungsaufnahme, Verkehrsabwicklung (Dauer
 bisherigem als auch nach dem Verfahren GMDSS,
 2. Such- und Rettungsarbeiten SAR (Search and Rescue),
 3. Anrufverfahren und Verkehrsabwicklung im Sprechfunk auf UKW mittels DSC-Controller,
-4. ...45;
+4. ...47;
 
 c.
 
@@ -892,8 +908,8 @@ beweglichen Seefunkdienstes (gültig auf Jachten) müssen die Prüfung im Fach
 
 4. Abschnitt:
 Allgemeines Betriebszeugnis für die Sportschifffahrt
-(Long Range Certificate) 46
-Art. 2547
+(Long Range Certificate) 48
+Art. 2549
 
 Praktische Prüfung
 
@@ -901,10 +917,10 @@ Praktische Prüfung
 
 liche Kenntnisse nachweisen im:
 
-44
-45
 46
 47
+48
+49
 
 12
 
@@ -939,23 +955,23 @@ Betriebsverfahren mit Satelliten-Funkanlagen.
 
 können die Ausbildnerinnen und Ausbildner zur Prüfung beigezogen werden. Sie
 können eine Beurteilung der Kandidatin oder des Kandidaten abgeben; bei unterschiedlicher Beurteilung ist ausschliesslich diejenige der Prüfungsinstanz massgeblich.
-Art. 2648
+Art. 2650
 
 Theoretische Prüfung
 
 Die Prüfung umfasst schriftliche Arbeiten in den folgenden Fächern:
 
-48
-49
 50
+51
+52
 
 a.
 
 Reglemente und Bestimmungen (Dauer 30 Minuten):
-1. Grundbestimmungen des Internationalen Radioreglements vom 21. Dezember 195949 einschliesslich Anhänge und Entschliessungen, insbesondere die Vorschriften betreffend den Sprechfunkverkehr auf Seeschiffen und die neuen Bestimmungen über das weltweite Seenot- und
+1. Grundbestimmungen des Internationalen Radioreglements vom 21. Dezember 195951 einschliesslich Anhänge und Entschliessungen, insbesondere die Vorschriften betreffend den Sprechfunkverkehr auf Seeschiffen und die neuen Bestimmungen über das weltweite Seenot- und
 Sicherheitsfunksystem GMDSS,
 2. Bestimmungen des Internationalen Übereinkommens vom 1. November
-197450 zum Schutz des menschlichen Lebens auf See (SOLAS; Safety
+197452 zum Schutz des menschlichen Lebens auf See (SOLAS; Safety
 of Life at Sea), soweit sie Funkangelegenheiten betreffen,
 3. Bestimmungen der FKV und der vorliegenden Verordnung,
 4. weitere Bestimmungen in Zusammenhang mit dem allgemeinen Nachrichtenaustausch;
@@ -999,7 +1015,7 @@ Befreiung von Prüfungsfächern
 Inhaberinnen und Inhaber des eingeschränkten Radiotelefonistenausweises des
 beweglichen Seefunkdienstes (gültig auf Jachten) müssen die Prüfung im Fach
 «Reglemente und Bestimmungen» nach Artikel 26 Buchstabe a nicht ablegen.
-Art. 2851
+Art. 2853
 
 Zusatzprüfung
 
@@ -1029,34 +1045,37 @@ beweglichen Seefunkdienst über Satelliten.
 2bis Inhaberinnen und Inhaber des beschränkt gültigen Betriebszeugnisses für die
 
 Sportschifffahrt (Short Range Certificate) haben lediglich eine Zusatzprüfung nach
-Absatz 2 und eine Prüfung nach Artikel 26 Buchstabe b abzulegen.52
+Absatz 2 und eine Prüfung nach Artikel 26 Buchstabe b abzulegen.54
 3 Sofern die Prüfung im Rahmen eines entsprechenden Ausbildungskurses erfolgt,
 
 können die Ausbildnerinnen und Ausbildner zur Prüfung beigezogen werden. Sie
 können eine Beurteilung der Kandidatin oder des Kandidaten abgeben; bei unterschiedlicher Beurteilung ist ausschliesslich diejenige der Prüfungsinstanz massgeblich.
 
-51
-52
+5. Abschnitt:
+UKW-Sprechfunkausweis für den Binnenschiffahrtsfunk
+Art. 2955
+
+Prüfung
+
+1 Die Prüfung ist schriftlich abzulegen und dauert 50 Minuten.
+
+53
+54
+55
 
 14
 
 Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3021).
 Eingefügt durch Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
+Fassung gemäss Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
 
 Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 784.102.11
 
-5. Abschnitt:
-UKW-Sprechfunkausweis für den Binnenschiffahrtsfunk
-Art. 2953
-
-Prüfung
-
-1 Die Prüfung ist schriftlich abzulegen und dauert 50 Minuten.
 2 Prüfungsstoff ist das von der Donaukommission und der Zentralkommission für
 
-die Rheinschifffahrt gemeinsam herausgegebene Handbuch Binnenschiffahrt (einschliesslich Anhänge)54; er umfasst im Wesentlichen folgende Gebiete:
+die Rheinschifffahrt gemeinsam herausgegebene Handbuch Binnenschiffahrt (einschliesslich Anhänge)56; er umfasst im Wesentlichen folgende Gebiete:
 a.
 
 Grundkenntnisse und wesentliche Merkmale des Binnenschifffahrtsfunks;
@@ -1069,29 +1088,28 @@ c.
 
 Abwicklung von Funkgesprächen, einschliesslich in Not-, Dringlichkeitsund Sicherheitsfällen.
 
-Art. 3055
+Art. 3057
 
 6. Abschnitt:
 Fähigkeitsausweis für den Amateurfunk und Einsteigerausweis
-für Funkamateurinnen und Funkamateure56
-Art. 3157
+für Funkamateurinnen und Funkamateure58
+Art. 3159
 
 Prüfung
 
 1 Die Prüfung umfasst schriftliche Arbeiten in den folgenden Fächern:
 
-53
-54
-55
 56
 57
 58
+59
+60
 
 a.
 
 Vorschriften betreffend den Amateurfunk in folgenden Bereichen (Dauer
 20 Minuten):
-1. Internationales Radioreglement vom 21. Dezember 195958,
+1. Internationales Radioreglement vom 21. Dezember 195960,
 2. FKV,
 3. vorliegende Verordnung;
 
@@ -1105,8 +1123,14 @@ Grundlagen der Elektro- und Funktechnik (Dauer 75 Minuten):
 – magnetisches Feld,
 – elektromagnetisches Feld
 – sinusförmige Signale,
+– nicht sinusförmige Signale,
+– modulierte Signale,
+– Senderleistungs- und Verhältnisrechnung;
+2. Bauelemente:
+– Widerstände,
+– Kondensatoren,
+– Spulen,
 
-Fassung gemäss Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
 Bei der Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg
 (Ruhrort) erhältlich.
 Aufgehoben durch Ziff. I der V des BAKOM vom 20. Juni 2002 (AS 2002 2122).
@@ -1120,17 +1144,15 @@ SR 0.784.403
 
 Fernmeldeverkehr
 
-– nicht sinusförmige Signale,
-– modulierte Signale,
-– Senderleistungs- und Verhältnisrechnung;
-2. Bauelemente:
-– Widerstände,
-– Kondensatoren,
-– Spulen,
-– Transformatoren,
-– Dioden,
-– Transistoren,
-– thermische Verluste, Elektronenröhren (Emission), einfache Digitalschaltung;
+–
+–
+–
+–
+
+Transformatoren,
+Dioden,
+Transistoren,
+thermische Verluste, Elektronenröhren (Emission), einfache Digitalschaltung;
 3. Schaltungen:
 – Kombination von Bauelementen,
 – Filter,
@@ -1165,20 +1187,21 @@ Fernmeldeverkehr
 2 Für den Einsteigerausweis wird im Fach Grundlagen der Elektro- und Funktechnik
 
 eine Auswahl der weniger komplexen Fragen aus den in Absatz 1 Buchstabe b
+aufgeführten Gebieten verwendet. Die Fragen sind so zu stellen, dass die Kandidatinnen und Kandidaten sie durch logisches Überlegen beantworten und nachweisen können, dass sie sich mit der Materie befasst haben. Dazu werden einfache
+Rechenaufgaben aus den Grundlagen der Elektro- und Funktechnik gestellt (Dauer
+75 Minuten).
+
 16
 
 Frequenzmanagement und Funkkonzessionen – V des BAKOM
 
 784.102.11
 
-aufgeführten Gebieten verwendet. Die Fragen sind so zu stellen, dass die Kandidatinnen und Kandidaten sie durch logisches Überlegen beantworten und nachweisen können, dass sie sich mit der Materie befasst haben. Dazu werden einfache
-Rechenaufgaben aus den Grundlagen der Elektro- und Funktechnik gestellt (Dauer
-75 Minuten).
 3 Inhaberinnen und Inhaber des Einsteigerausweises müssen für den Fähigkeitsaus-
 
 weis für den Amateurfunk nur die Prüfung im Fach Grundlagen der Elektro- und
 Funktechnik nach Absatz 1 Buchstabe b ablegen.
-Art. 32–3359
+Art. 32–3361
 Art. 34
 
 Teilweiser Erlass der Prüfung
@@ -1197,7 +1220,7 @@ diplomierte Physikerinnen und Physiker einer Schweizerischen Hochschule;
 c.
 
 Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der
-Techniker60 eingetragen sind;
+Techniker62 eingetragen sind;
 
 d.
 
@@ -1214,16 +1237,20 @@ f.
 diplomierte Audio-Video-Elektronikerinnen und -Elektroniker, welche die
 höhere Fachprüfung bestanden haben;
 
-g.61 Inhaberinnen und Inhaber des allgemeinen Zeugnisses für Funker des
+g.63 Inhaberinnen und Inhaber des allgemeinen Zeugnisses für Funker des
 beweglichen Seefunkdienstes;
-h.62 Inhaberinnen und Inhaber des Radiotelegrafistenausweises des Flugfunkdienstes.
-2–3 ...63
+h.64 Inhaberinnen und Inhaber des Radiotelegrafistenausweises des Flugfunkdienstes.
+2–3 ...65
 
-59
-60
+4. Kapitel: Inkrafttreten
+Art. 35
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
 61
 62
 63
+64
+65
 
 Aufgehoben durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
@@ -1236,36 +1263,21 @@ Aufgehoben durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5197).
 
 784.102.11
 
-4. Kapitel: Inkrafttreten
-Art. 35
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-18
-
 Fernmeldeverkehr
 
-Frequenzmanagement und Funkkonzessionen – V des BAKOM
-
-784.102.11
-Anhang64
+Anhang66
 (Art. 1)
 
-Nationaler Frequenzzuweisungsplan65
+Nationaler Frequenzzuweisungsplan67
 
-64
+66
 
-65
+67
+
+18
 
 Der nationale Frequenzzuweisungsplan (Anhang) ist in der AS nicht veröffentlicht.
 Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel,
 bezogen werden (siehe AS 2004 4973).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 16. Nov. 2004 und
 in Kraft seit 1. Jan. 2005.
-
-19
-
-784.102.11
-
-20
-
-Fernmeldeverkehr
