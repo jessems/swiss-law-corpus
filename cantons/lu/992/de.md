@@ -3,87 +3,21 @@ jurisdiction: "LU"
 number: "992"
 title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien"
 lang: "de"
-version: "1984-03-12"
-source: "https://www.lexfind.ch/tolv/57094/de"
+version: "1984-03-13"
+source: "https://www.lexfind.ch/tolv/57096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10809"
 format: "pdf"
 ---
 
-SRLNummer
-
-992
-
-Titel
-
-Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien
-
-Abkürzung
-Datum
-
-25. Juni 1937
-
-Inkrafttreten
-
-2. August 1937
-
-Fundstelle
-
-Diese Vereinbarung wurde weder im Kantonsblatt noch in der Gesetzessammlung
-publiziert
-
-Änderungen
-Rechtstext
-
-Tabelle (16KB)
-
-HTML PDF (77KB)
-
-Tabelle der Änderungen der Interkantonalen Vereinbarung betreffend die gemeinsame
-Durchführung von Lotterien vom 25. Juni 1937
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-3. 2. 84
-
-—
-
-—
-
-Art. 8
-
-geändert
-
-1
-
-SRL Nr. 992
+Nr. 992
 Interkantonale Vereinbarung
 betreffend die gemeinsame Durchführung
 von Lotterien
-vom 25. Juni 1937*
+vom 25. Juni 1937* (Stand 13. März 1984)
 
 Art. 1
 1
+
 Die dieser Vereinbarung beitretenden Kantone (im folgenden als «Kantone» bezeichnet) gründen unter der Bezeichnung «Interkantonale Landes-Lotterie» eine Genossenschaft zum Zwecke der gemeinsamen Durchführung von Lotterien.
 2
 Massgebend für die Gründung sind die in der Konferenz vom 26. Mai 1937 in Aarau
@@ -127,6 +61,7 @@ Bevölkerungszahl.
 
 Art. 6
 1
+
 Für die Ausgabe- und Durchführungsbewilligung im Sinne von Art. 2 lit. a, die Überwachung der Durchführung, des Losverkaufes, der Ziehung und die Prüfung der Abrechnung sowie für die Durchführungsbewilligungen im Sinne von Art. 2 lit. b wird vom
 Ausgabekanton eine Gebühr in der Höhe von 1% der Plansumme erhoben, die im gleichen Verhältnis wie der Reinertrag unter die Kantone verteilt wird.
 2
@@ -155,12 +90,13 @@ Art. 8
 
 Diese Vereinbarung bezieht sich nur auf Grosslotterien, d.h. auf Lotterieveranstaltungen mit einer Plansumme von mehr als einem Franken pro Kopf der Bevölkerung des
 Ausgabekantons.
+
 2
 
 Die Kantone sind befugt, für nicht unter die Grosslotterien fallende Lotterieveranstaltungen Bewilligungen zur Ausgabe und Durchführung im Sinne der Art. 5–13 des Bundesgesetzes zu erteilen, jedoch mit der Einschränkung, dass
 a. die Durchführung dieser Lotterien auf den Ausgabekanton beschränkt ist,
 b. dafür nur in Tageszeitungen, nicht dagegen in Zeitschriften und illustrierten Zeitungen allgemein schweizerischen Charakters Propaganda gemacht werden darf und
-c. die von einem Kanton im Laufe eines Jahres ausgegebenen Kleinlotterien Fr. 1.501
+c. die von einem Kanton im Laufe eines Jahres ausgegebenen Kleinlotterien Fr. 1.50 1
 pro Kopf der Bevölkerung nicht übersteigen dürfen.
 
 Art. 9
@@ -170,6 +106,7 @@ Für Lotterieveranstaltungen der welschen Schweiz kann die Propaganda in franzö
 oder italienisch redigierten, im Gebiet eines Vertragskantons verlegten oder gedruckten
 Zeitschriften gestattet werden.
 2
+
 Veranstaltungen, die über die Aufnahmefähigkeit des Gebietes hinausgehen, für welches der Losvertrieb bewilligt wurde, sind jedoch von der Bewilligung auszuschliessen.
 
 Art. 10
@@ -182,7 +119,9 @@ Kantone umfassen.
 
 Die Interkantonale Landes-Lotterie ist berechtigt, aus nicht eingelösten Treffern einen
 Fonds bis zu Fr. 100 000.– zu äufnen. Dieser Fonds ist für die Unterstützung gemeinnütziger Aktionen interkantonalen Charakters zu verwenden.
+
 3
+
 Für Lotterien, die vor dem Inkrafttreten dieser Vereinbarung bewilligt worden sind,
 können unter Bedingungen, die von der Konferenz der Gründerkantone festgesetzt werden, Bewilligungen zur Publikation in Zeitungen und Zeitschriften des Verbandsgebietes erteilt werden.
 
