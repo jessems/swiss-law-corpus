@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordonnance du 7 décembre 1998 sur la production et la mise en circulation du matériel végétal de multiplication (Ordonnance sur le matériel de multiplication)"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20000701-fr-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20010301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,24 @@ du matériel végétal de multiplication
 916.151
 
 (Ordonnance sur les semences)
-du 7 décembre 1998 (Etat le 27 juin 2000)
+du 7 décembre 1998 (Etat le 20 février 2001)
 
 Le Conseil fédéral suisse,
-vu les art. 160, al. 1 à 5, 161, 162, 164 et 177 de la loi sur l’agriculture1,
+vu les art. 160, al. 1 à 5, 161, 162, 164 et 177 de la loi du 29 avril 1998 sur
+l’agriculture1,
 arrête:
 
-Section 1: Dispositions générales
+Section 1
+
+Dispositions générales
+
 Art. 1
 
 Champ d’application
 
 1 Sauf disposition contraire, la présente ordonnance réglemente la production et la
 
-mise en circulation du matériel végétal de multiplication (matériel) destiné à l'utilisation agricole.
+mise en circulation du matériel végétal de multiplication (matériel) destiné à l’utilisation agricole.
 2 Elle ne s’applique pas au matériel destiné exclusivement à l’exportation vers les
 Etats avec lesquels la Suisse n’a pas conclu d’accord sur la reconnaissance réciproque des dispositions régissant la production et la mise en circulation.
 
@@ -128,7 +132,7 @@ procédure d’enregistrement,
 catalogue international ou qui fait l’objet d’une procédure
 d’enregistrement, pour autant qu’il existe avec ce pays ou l’organisation
 internationale un accord de reconnaissance réciproque des dispositions
-relatives à l'enregistrement des variétés en vue de leur mise en circulation ou des dispositions relatives à la protection des obtentions végétales,
+relatives à l’enregistrement des variétés en vue de leur mise en circulation ou des dispositions relatives à la protection des obtentions végétales,
 3. a figuré dans le catalogue des variétés ou dans un catalogue étranger ou
 international selon le ch. 2.
 
@@ -136,7 +140,10 @@ international selon le ch. 2.
 
 Semences
 
-Section 2: Catalogue des variétés et liste des variétés
+Section 2
+
+Catalogue des variétés et liste des variétés
+
 Art. 4
 
 Catalogue des variétés
@@ -147,8 +154,9 @@ lesquelles un catalogue des variétés est établi.
 2 Il règle la procédure d’examen des variétés et d’enregistrement dans le catalogue
 
 ainsi que le droit d’accès aux documents.
-3 L’Office fédéral de l’agriculture (office) est habilité à édicter par voie d'ordonnance les catalogues des variétés.
+3 L’Office fédéral de l’agriculture (office) est habilité à édicter par voie d’ordon-
 
+nance les catalogues des variétés.
 Art. 5
 
 Conditions d’enregistrement
@@ -195,7 +203,7 @@ d.
 
 les variétés composantes et les mélanges de lignées.
 
-3 Il peut fixer des exigences spécifiques déterminant la valeur culturale et d'utilisation; il peut, pour certaines espèces, fixer d’autres conditions en sus de celles fixées
+3 Il peut fixer des exigences spécifiques déterminant la valeur culturale et d’utilisation; il peut, pour certaines espèces, fixer d’autres conditions en sus de celles fixées
 à l’al. 1.
 4 A titre exceptionnel, l’office peut enregistrer une variété qui ne remplit pas les exigences mentionnées à l’al. 3, si elle présente des caractéristiques positives compensant largement certaines insuffisances.
 
@@ -229,7 +237,7 @@ Durée de l’enregistrement
 2 L’enregistrement d’une variété peut être renouvelé par périodes de dix ans, pour
 autant que les conditions requises quant à la distinction, la stabilité et l’homogénéité
 soient toujours remplies.
-3 La demande de prolongation doit être présentée à l’office deux ans avant l'expiration de l’enregistrement.
+3 La demande de prolongation doit être présentée à l’office deux ans avant l’expiration de l’enregistrement.
 
 Art. 8
 
@@ -279,15 +287,15 @@ sauf s’il est démontré qu’elles ne contiennent plus la modification géné
 
 4
 
-Introduit par le ch. 3 de l'annexe 5 à l'O du 25 août 1999 sur la dissémination dans
-l'environnement, en vigueur depuis le 1er nov. 1999 (RS 814.911).
-Nouvelle teneur selon le ch. I de l'O du 5 juin 2000 (RO 2000 1646).
+Introduit par le ch. 3 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er nov. 1999 (RS 814.911).
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2000 (RO 2000 1646).
 
 916.151
 
 Semences
 
-4 Le matériel de plantes génétiquement modifiées qui n'est pas mis en circulation en
+4 Le matériel de plantes génétiquement modifiées qui n’est pas mis en circulation en
 tant que variété doit également faire l’objet d’une autorisation.5
 
 Art. 9b6
@@ -315,7 +323,10 @@ b.
 le cas échéant, la mise dans le commerce de cette variété en tant que denrée
 alimentaire ou aliment pour animaux a été autorisée par les autorités compétentes.
 
-Section 3: Certification, production et mise en circulation
+Section 3
+
+Certification, production et mise en circulation
+
 Art. 10
 
 Catégories de matériel
@@ -357,8 +368,8 @@ circulation à certaines catégories.
 7
 
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2000 (RO 2000 1646).
-Introduit par le ch. 3 de l'annexe 5 à l'O du 25 août 1999 sur la dissémination dans
-l'environnement, en vigueur depuis le 1er nov. 1999 (RS 814.911).
+Introduit par le ch. 3 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er nov. 1999 (RS 814.911).
 RS 814.911
 
 5
@@ -409,7 +420,7 @@ Production de matériel certifié (s.l.)
 
 1 Quiconque entend produire du matériel certifié (s.l.) doit requérir un agrément au
 
-sens de l’art. 160, al. 2 de la loi sur l’agriculture8.
+sens de l’art. 160, al. 2 de la loi du 29 avril 1998 sur l’agriculture8.
 2 Peut produire du matériel certifié (s.l.) quiconque dispose du personnel et de
 l’équipement garantissant une qualité de travail satisfaisante à toutes les étapes de la
 production.
@@ -479,13 +490,13 @@ modifiés
 
 1 Quiconque met en circulation du matériel non génétiquement modifié prend toutes
 
-les dispositions possibles pour empêcher la présence d'impuretés constituées d’organismes génétiquement modifiés. Quiconque importe un tel matériel et le vend à des
+les dispositions possibles pour empêcher la présence d’impuretés constituées d’organismes génétiquement modifiés. Quiconque importe un tel matériel et le vend à des
 tiers doit disposer à cette fin d’un système d’assurance qualité adéquat. L’office doit
 pouvoir, à sa demande, examiner toutes les mesures prises en matière d’assurance
 qualité.
 2 Quiconque veut mettre en circulation du matériel génétiquement modifié autorisé
 
-prend toutes les mesures prévues à l’al. 1 pour empêcher la présence d'impuretés
+prend toutes les mesures prévues à l’al. 1 pour empêcher la présence d’impuretés
 constituées d’organismes génétiquement modifiés non autorisés.
 3 Un lot de matériel qui contient moins de 0,5 % de matériel provenant d’une variété
 
@@ -516,7 +527,7 @@ ou de produits qui servent à en fabriquer, ou
 b.
 
 les organismes génétiquement modifiés figurent sur la liste des aliments pour
-animaux OGM, prévue à l’art. 6, al. 1, de l'ordonnance du 26 mai 1999 sur
+animaux OGM, prévue à l’art. 6, al. 1, de l’ordonnance du 26 mai 1999 sur
 les aliments pour animaux12 lorsque la variété en question est destinée à la
 fabrication de matières premières ou d’aliments simples au sens de ladite ordonnance, ou
 
@@ -525,7 +536,7 @@ c.
 la variété en question n’est destinée qu’à la fabrication de matière première
 renouvelable ou n’est utilisée que dans l’horticulture productrice.
 
-4 Après consultation de l’Office fédéral de l'environnement, des forêts et du paysage
+4 Après consultation de l’Office fédéral de l’environnement, des forêts et du paysage
 (OFEFP) et de l’Office fédéral de la santé publique, l’office publie une liste des organismes génétiquement modifiés qui satisfont aux exigences figurant à l’al. 3.
 5 Lorsque, pour une espèce donnée, la norme de pureté variétale minimale est supérieure à 99,5 %, la tolérance est abaissée en conséquence.
 6 L’office peut définir les méthodes d’analyse visant à contrôler le pourcentage du
@@ -533,7 +544,7 @@ renouvelable ou n’est utilisée que dans l’horticulture productrice.
 matériel génétiquement modifié.
 7 S’il y a des raisons de penser qu’un organisme génétiquement modifié au sens de
 
-l’al. 3 présente un risque pour l'environnement et, partant, pour l'être humain,
+l’al. 3 présente un risque pour l’environnement et, partant, pour l’être humain,
 l’office, après approbation de l’OFEFP, annule la tolérance valable pour cet organisme.
 Art. 15
 
@@ -604,25 +615,35 @@ cette indication.16
 l’emballage et à leur fermeture. Il peut prévoir des exceptions relatives à l’emballage
 et à sa fermeture pour certaines espèces.
 
-Section 4: Aides financières pour la production de semences de maïs
+Section 4
+
+Aides financières pour la production de semences17
+
 Art. 18
-1 Afin de garantir une production suisse adéquate de semences de maïs, l’office accorde des aides financières à des organisations aptes à promouvoir cet objectif.
-2 Il décide sur requête de la répartition des aides financières entre les organisations
-intéressées et conclut avec celles-ci un contrat portant sur les prestations, les conditions et les charges liées à l’aide financière.
-3 Le plafond des aides financières est fixé à 1 million de francs par année.
+1 Afin de garantir une production indigène adéquate de semences de maïs et de
+
+plantes fourragères, l’office accorde des aides financières à des organisations aptes à
+promouvoir cet objectif.18
 
 13
 14
 15
 16
 
+17
+18
+
 RS 916.161
-Nouvelle teneur selon le ch. 7 de l'annexe 2 à l'O du 23 juin 1999 sur les produits
+Nouvelle teneur selon le ch. 7 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
 phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
 X = nom de l’organisme génétiquement modifié
-Introduit par le ch. 3 de l'annexe 5 à l'O du 25 août 1999 sur la dissémination dans
-l'environnement (RS 814.911). Nouvelle teneur selon le ch. I de l'O du 5 juin 2000 (RO
+Introduit par le ch. 3 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination dans
+l’environnement (RS 814.911). Nouvelle teneur selon le ch. I de l’O du 5 juin 2000 (RO
 2000 1646).
+Nouvelle teneur selon le ch. I de l'O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
+Nouvelle teneur selon le ch. I de l'O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
 
 9
 
@@ -630,7 +651,22 @@ l'environnement (RS 814.911). Nouvelle teneur selon le ch. I de l'O du 5 juin 20
 
 Agriculture
 
-Section 5: Statistique et procédure d’opposition
+2 Il décide sur requête de la répartition des aides financières entre les organisations
+intéressées et conclut avec celles-ci un contrat portant sur les prestations, les conditions et les charges liées à l’aide financière.
+3 Le plafond annuel des aides financières s’élève à:
+
+a.
+
+1 million de francs pour le maïs;
+
+b.
+
+300 000 francs pour les plantes fourragères.19
+
+Section 5
+
+Statistique et procédure d’opposition
+
 Art. 19
 
 Statistique de commercialisation
@@ -644,7 +680,10 @@ Procédure d’opposition
 Le département peut établir une procédure d’opposition contre les décisions de première instance prises lors des contrôles prévus par la présente ordonnance et par les
 dispositions qui en découlent.
 
-Section 6: Dispositions finales
+Section 6
+
+Dispositions finales
+
 Art. 21
 
 Compétences du département
@@ -667,6 +706,18 @@ tonales d’exécution.
 3 Il peut nommer des comités techniques composés de représentants des milieux in-
 
 téressés qui le conseillent dans l’exécution de la présente ordonnance et des dispositions qui en découlent.
+
+19
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
+
+916.151
+
+Semences
+
 4 Il peut prélever, faire prélever ou réclamer des échantillons et les analyser ou les
 faire analyser aux frais des entreprises qui font certifier, produisent ou mettent en
 circulation du matériel.
@@ -680,16 +731,9 @@ Dispositions transitoires
 1 Le département fixe, pour chaque espèce cultivée, la date jusqu’à laquelle la mise
 
 en circulation de matériel produit conformément à l’ancien droit est autorisée.
-
-10
-
-916.151
-
-Semences
-
 2 Il peut prévoir des dispositions transitoires pour les variétés mises en circulation
-avant l’entrée en vigueur de la présente ordonnance et qui ne satisfont pas aux exigences fixées pour l’enregistrement dans le catalogue des variétés.
 
+avant l’entrée en vigueur de la présente ordonnance et qui ne satisfont pas aux exigences fixées pour l’enregistrement dans le catalogue des variétés.
 Art. 24
 
 Entrée en vigueur
