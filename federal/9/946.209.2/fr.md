@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2002-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020320-fr-pdf-a.pdf"
+version: "2002-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 7 mai 2002)
+du 19 mars 2002 (Etat le 27 août 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -368,137 +368,240 @@ pentaérythritol tétranitrate (PETN),
 
 Commerce extérieur
 
-Annexe 2
+Annexe 29
 (art. 2, al. 1 et 2, et 4, al. 1)
 
 Liste des personnes soumises aux sanctions financières
 et à l’interdiction d’entrée et de transit
-1.
+1. Mugabe, Robert Gabriel
+2. Utete, Charles
+3. Mnangagwa, Emmerson
+4. Nkomo, John
+5. Goche, Nicholas
+6. Manyika, Elliot
+7. Moyo, Jonathan
+8. Charamba, George
+9. Chinamasa, Patrick
+10. Made, Joseph
+11. Chombo, Ignatius
+12. Mudenge, Stan
+13. Chiwewe, Willard
+14. Zvinavashe, Vitalis
+15. Chiwenga, Constantine
+16. Shiri, Perence
+17. Chihuri, Augustine
+18. Muzonzini, Elisha
+19. Zimonte, Paradzai
+20. Sekeramayi, Sidney
+21. Muzenda, Simon Vengesai
+22. Msika, Joseph
+23. Makoni, Simbarashe
+24. Murerwa, Herbert
 
-Mugabe Robert Gabriel
-
-Président, né le 21.2.1924, Kutama
-
-2.
-
-Utete Charles
-
-Chef de cabinet, né le 30.10.1938
-
-3.
-
-Mnangagwa Emmerson
-
-Président du Parlement, né le 15.9.1946
-
-4.
-
-Nkomo John
-
-Ministre de l’intérieur, né le 22.8.1934
-
-5.
-
-Goche Nicholas
-
-Ministre de la sécurité, né le 1.8.1946
-
-6.
-
-Manyika Elliot
-
-Ministre de la jeunesse, né le 30.7.1955
-
-7.
-
-Moyo Jonathan
-
-Ministre de l’information, né le 12.1.1957
-
-8.
-
-Charamba George
-
-Secrétaire permanent et porte-parole du ministre
-de l’information
-
-9.
-
-Chinamasa Patrick
-
-Ministre de la justice, né le 25.1.1947
-
-10.
-
-Made Joseph
-
-Ministre de l’agriculture, né le 21.11.1954
-
-11.
-
-Chombo Ignatius
-
-Ministre chargé des collectivités locales,
-né le 1.8.1952
-
-12.
-
-Mudenge Stan
-
-Ministre des affaires étrangères,
-né le 17.12.1941, Réserve de Zimutu
-
-13.
-
-Chiwewe Willard
-
-Secrétaire principal au ministère des affaires
-étrangères, né le 19.3.1949
-
-14.
-
-Zvinavashe Vitalis
-
-Général (chef d’état-major des armées),
-né en 1943
-
-15.
-
-Chiwenga Constantine
-
-Général de corps d’armée (armée de terre),
-né le 25.8.1956
-
-16.
-
-Shiri Perence
-
-Général de corps aérien (armée de l’air),
-né le 1.11.1955
-
-17.
-
-Chihuri Augustine
-
-Préfet de police, né le 10.3.1953
-
-18.
-
-Muzonzini Elisha
-
-Général de brigade (services de renseignement),
-né le 24.6.1957
-
-19.
-
-Zimonte Paradzai
-
-Directeur de l’administration pénitentiaire
-
-20.
-
-Sekeramayi Sidney
-
-Ministre de la défense, né le 30.3.1944
+9
 
 8
+
+Président, né le 21.2.1924, Kutama
+Chef de cabinet, né le 30.10.1938
+Président du Parlement, né le 15.9.1946
+Ministre de l’intérieur, né le 22.8.1934
+Ministre de la sécurité, né le 1.8.1946
+Ministre de la jeunesse, né le 30.7.1955
+Ministre de l’information, né le 12.1.1957
+Secrétaire permanent et porte-parole
+du ministre de l’information
+Ministre de la justice, né le 25.1.1947
+Ministre de l’agriculture, né le 21.11.1954
+Ministre des collectivités locales,
+né le 1.8.1952
+Ministre des affaires étrangères,
+né le 17.12.1941, Réserve de Zimutu
+Secrétaire principal au ministère des affaires
+étrangères, né le 19.3.1949
+Général (Chef d’état-major des armées),
+né en 1943
+Général de corps d’armée (Armée de terre),
+né le 25.8.1956
+Général de corps aérien (Armée de l’air),
+né le 1.11.1955
+Préfet de police, né le 10.3.1953
+Général de brigade
+(Services de renseignement), né le 24.6.1957
+Directeur de l’administration pénitentiaire
+Ministre de la défense, né le 30.3.1944
+Vice-président, né le 28.10.1922
+Vice-président, né le 6.12.1923
+Ministre des finances, né le 22.3.1950
+Ministre de l’industrie et du commerce
+international, né le 31.7.1941
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 7 août 2002 (RO 2002 2682).
+
+Mesures à l’encontre du Zimbabwe
+
+25. Mujuru, Joyce
+26. Moyo, July
+27. Chigwedere, Aeneas
+28. Stamps, Timothy
+29. Mobeshora, Swithun
+30. Chindori-Chininga, Edward
+31. Nhema, Francis
+32. Mumbengegwi, Samuel
+33. Nyoni, Sithembiso
+34. Muchena, Olivia
+35. Buka, Flora
+36. Dabengwa, Dumiso
+37. Mujuru, Solomon
+38. Nkomo, Stephen
+39. Mugabe, Sabina
+40. Muzenda, Tsitsi
+41. Karimanzira, David
+42. Mutasa, Didymus
+43. Shamuyarira, Nathan
+44. Tungamirai, Josiah
+45. Ndlovu, Naison
+46. Hove, Richard
+47. Muchinguri, Oppah
+48. Masuku, Angeline
+49. Sikhosana Absolom
+
+946.209.2
+
+Ministre des ressources rurales
+et de la politique de l’eau, née le 15.4.1955
+Ministre des services publics et sociaux,
+ministre du travail, né le 7.5.1950
+Ministre de l’éducation, des sports
+et de la culture, né le 25.11.1939
+Ministre de la santé et de l’enfance,
+né le 15.10.1936
+Ministre des transports
+et des communications, né le 20.8.1945
+Ministre des mines et de l’énergie,
+né le 14.3.1955
+Ministre de l’environnement et du tourisme,
+né le 17.4.1959
+Ministre de l’éducation supérieure
+et de la technologie, né le 23.10.1942
+Ministre d’État chargé du secteur informel,
+née le 20.9.1949
+Ministre d’État auprès du vice-président
+Msika, née le 18.8.1946
+Ministre d’État auprès du vice-président
+Muzenda, née le 25.2.1968
+Haut membre du Comité, né en 1939
+Haut membre du Comité, né en 1949
+Haut membre du Comité, né en 1925
+Haut membre du Comité, née le 14.10.1934
+Haut membre du Comité
+Secrétaire aux finances, né le 25.5.1947
+Secrétaire aux relations extérieures,
+né le 27.7.1935
+Secrétaire à l’information et à la publicité,
+né le 29.9.1928
+Secrétaire à l’emploi et à l’indigénisation,
+né le 8.10.1948
+Secrétaire à la production et au travail,
+né le 22.10.1930
+Secrétaire aux affaires économiques,
+né en 1935
+Secrétaire à l’égalité des chances
+et à la culture, née le 14.12.1958
+Secrétaire au bien-être des personnes
+handicapées et défavorisées
+Secrétaire à la jeunesse
+9
+
+946.209.2
+
+50. Lesabe, Thenjiwe
+51. Chikowore, Enos
+52. Kuruneri, Christopher
+
+53. Ncube, Abedinico
+54. Mohadi, Kembo
+
+55. Shumba, Isaiah
+56. Parirenyatwa, David
+57. Mangwana, Paul
+58. Mushohwe, Christopher
+59. Mahofa, Shuvai
+
+60. Gumbo, Rugare
+61. Mangwende, Witness
+62. Tawengwa, Solomon
+63. Ndlovu, Sikhanyiso
+64. Mpofu, Obert
+65. Moyo, Simon Khaya
+66. Malinga, Joshua
+67. Madzongwe, Edna
+68. Sakupwanya, Stanley
+69. Pote, S M
+
+10
+
+Commerce extérieur
+
+Secrétaire à la condition féminine,
+née en 1933
+Secrétaire aux questions foncières
+et à la réinstallation, né en 1936
+Vice-ministre des finances
+et du développement économique,
+né le 4.4.1949
+Vice-ministre des affaires étrangères,
+né le 13.10.1954
+Vice-ministre de la décentralisation,
+des travaux publics et du logement,
+né le 15.11.1949
+Vice-ministre de l’éducation, des sports
+et de la culture, né le 3.1.1949
+Vice-ministre de la santé et de l’enfance,
+né le 2.8.1950
+Vice-ministre de la justice et des affaires
+parlementaires, né le 10.8.1961
+Vice-ministre des transports
+et des communications, né le 6.2.1954
+Vice-ministre de la jeunesse, de l’égalité des
+chances et de la création d’emplois,
+née le 4.4.1941
+Vice-ministre de l’intérieur, né le 8.3.1940
+Secrétaire adjoint à l’administration,
+né en 1946
+Secrétaire adjoint aux finances
+Secrétaire adjoint au commissariat,
+né le 20.9.1949
+Secrétaire adjoint à la sécurité nationale,
+né le 12.10.1951
+Secrétaire adjoint aux affaires juridiques,
+né en 1945
+Secrétaire adjoint aux personnes handicapées
+et défavorisées
+Secrétaire adjoint à la production et au travail,
+née le 11.7.1943
+Secrétaire adjoint à la santé et à l’enfance
+Secrétaire adjoint à l’égalité des chances
+et à la culture
+
+Mesures à l’encontre du Zimbabwe
+
+70. Kasukuwere, Saviour
+71. Mathuthu T
+72. Mugabe, Grace
+
+946.209.2
+
+Secrétaire adjoint à la jeunesse,
+né le 23.10.1970
+Secrétaire adjoint aux transports
+et aux services sociaux
+Epouse de Robert Mugabe, née le 23.7.1965
+
+11
+
+946.209.2
+
+12
+
+Commerce extérieur
