@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2000-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20001003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20001003-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ Bundesgesetz
 
 641.31
 
-vom 21. März 1969 (Stand am 24. Oktober 2000)
+vom 21. März 1969 (Stand am 12. August 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 31bis , 32 und 41bis Absatz 1 Buchstabe c und Absätze 2
-und 3 der Bundesverfassung1,
-nach Einsicht in eine Botschaft des Bundesrates vom 28. August 19682,
+gestützt auf die Artikel 31bis, 32 und 41bis Absatz 1 Buchstabe c und Absätze 2 und 3
+der Bundesverfassung1,2
+nach Einsicht in eine Botschaft des Bundesrates vom 28. August 19683,
 beschliesst:
 
 Einleitung
-Art. 13
+Art. 14
 I. Fiskalische
 Belastung
 des Tabaks
@@ -35,7 +35,7 @@ pier sowie auf Erzeugnissen, die wie Tabak verwendet werden (Ersatzprodukte).
 2 Die in diesem Gesetz verwendeten Begriffe Tabakfabrikate, Zigaret-
 
 tenpapier und Ersatzprodukte werden in der Tabaksteuerverordnung
-vom 15. Dezember 19694 näher festgelegt.
+vom 15. Dezember 19695 näher festgelegt.
 Art. 2
 II. Behörden
 
@@ -43,24 +43,21 @@ Die Oberzolldirektion erlässt hinsichtlich der Abgaben auf Tabakfabrikaten und 
 den im Register der Hersteller, Importeure und Rohmaterialhändler
 eingetragenen Firmen Weisungen über die für die Abgabenerhebung
 und -rückerstattung sowie zu Kontrollzwecken erforderlichen Angaben, Nachweise und Vorkehren zu erteilen.
-Art. 3
-
-III. Anwendbares
-Recht
-
-Soweit dieses Gesetz und die gestützt darauf erlassenen Verordnungen
-nicht eigene Bestimmungen enthalten, finden auf die Tabaksteuer die
-für die Zölle geltenden Vorschriften entsprechend Anwendung, ein-
 
 AS 1969 645
 1
-[BS 1 3; AS 1958 362, 1973 429, 1980 380, 1996 2502]
+[BS 1 3; AS 1958 362, 1973 429, 1980 380, 1996 2502]. Diesen Bestimmungen
+entsprechen die Art. 95 Abs. 1, 131 Abs. 1 Bst. a, 134 und 164 Abs. 1 der
+Bundesverfassung vom 18. April 1999 (SR 101).
 2
-BBl 1968 II 345
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003 (AS 2003
+2460 2461; BBl 2002 2723).
 3
+BBl 1968 II 345
+4
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
-4
+5
 SR 641.311
 
 1
@@ -69,7 +66,13 @@ SR 641.311
 
 Steuern
 
-schliesslich jener über den Bezug besonderer Gebühren bei der Handhabung der Zollgesetzgebung.
+Art. 3
+III. Anwendbares
+Recht
+
+Soweit dieses Gesetz und die gestützt darauf erlassenen Verordnungen
+nicht eigene Bestimmungen enthalten, finden auf die Tabaksteuer die
+für die Zölle geltenden Vorschriften entsprechend Anwendung, einschliesslich jener über den Bezug besonderer Gebühren bei der Handhabung der Zollgesetzgebung.
 
 Erster Abschnitt: Gegenstand der Steuer und Steuerpflicht
 Art. 4
@@ -83,24 +86,26 @@ a.
 die im Inland gewerbsmässig hergestellten, verbrauchsfertigen
 Tabakfabrikate sowie die eingeführten Tabakfabrikate;
 
-b.5 die im Inland gewerbsmässig hergestellten, verbrauchsfertigen
+b.6 die im Inland gewerbsmässig hergestellten, verbrauchsfertigen
 sowie die eingeführten Zigarettenpapiere in Blättchen oder
 Hülsen in beliebiger Verkaufsaufmachung;
-c.6 Ersatzprodukte.
+c.7 Ersatzprodukte.
 2 Der Steuer unterliegen nicht:
 
 a.
 
-...7
+...8
 
-b.8
+b.9
 
 Zigarettenpapier, das nicht zur Herstellung von tabakhaltigen
 Erzeugnissen oder von Ersatzprodukten verwendet wird.
 
-3 Als verbrauchsfertig gelten Tabakfabrikate und Zigarettenpapiere, die
+3 Als
 
-bis zum Verbrauch keinem weiteren gewerbsmässigen Produktionsvorgang unterliegen.
+verbrauchsfertig gelten Tabakfabrikate und Zigarettenpapiere,
+die bis zum Verbrauch keinem weiteren gewerbsmässigen Produktionsvorgang unterliegen.
+
 4 Als
 
 Inland gilt das Zollinland. Dieses umfasst das Gebiet der
@@ -113,7 +118,6 @@ II. Steuerbefreiung
 Von der Steuer sind befreit:
 a.
 
-5
 6
 7
 8
@@ -123,7 +127,6 @@ a.
 
 eingeführte Tabakfabrikate und Zigarettenpapiere in kleinen
 Mengen, von unbedeutendem Wert oder mit geringfügigem
-Steuerbetrag, unter Vorbehalt der in der Tabaksteuerverordnung9 festzulegenden nähern Bestimmungen;
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
@@ -132,23 +135,23 @@ Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996 (
 Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1996 585; BBl 1995 I 89).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
-SR 641.311
 
 641.31
 
 Tabaksteuer – BG
 
+Steuerbetrag, unter Vorbehalt der in der Tabaksteuerverordnung10 festzulegenden nähern Bestimmungen;
 b.
 
 eingeführte Tabakfabrikate und Zigarettenpapiere, die gemäss
 Artikel 14 Ziffern 5 und 6 des Bundesgesetzes vom 1. Oktober
-192510 über das Zollwesen zollfrei zugelassen werden;
+192511 über das Zollwesen zollfrei zugelassen werden;
 
 c.
 
 Tabakfabrikate und Zigarettenpapiere, die nicht für den Verbrauch bestimmt sind;
 
-d.11 Tabakfabrikate zur Linderung von Asthmabeschwerden, wenn
+d.12 Tabakfabrikate zur Linderung von Asthmabeschwerden, wenn
 sie als Heilmittel registriert sind.
 Art. 6
 III. Steuerpflichtige
@@ -192,10 +195,11 @@ das Vermögen oder ein Geschäft mit Aktiven und Passiven
 die sich aus diesem Gesetz ergebenden Pflichten selbständig zu erfüllen und kann die sich aus diesem Gesetz ergebenden Rechte selbständig ausüben. Jeder Steuernachfolger befreit die andern nach Massgabe
 seiner Zahlung; seine Rückgriffsrechte richten sich nach dem unter
 den Steuernachfolgern bestehenden Rechtsverhältnis.
-
 10
 11
+12
 
+SR 641.311
 SR 631.0. Heute: Zollgesetz (ZG).
 Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
@@ -256,12 +260,12 @@ II. Bemessungsgrundlage
 
 1 Die Steuer wird bemessen:
 
-a.12 für Zigarren je 1000 Stück nach dem Durchschnittsgewicht
+a.13 für Zigarren je 1000 Stück nach dem Durchschnittsgewicht
 von 1000 Stück und dem Kleinhandelspreis eines Stücks; für
 Zigaretten je Stück und in Prozenten vom Kleinhandelspreis;
 b.
 
-12
+13
 
 4
 
@@ -279,38 +283,35 @@ c.
 
 bei Rollen-, Kau- und Schnupftabak sowie bei Zigarrenabschnitten für das Kilogramm Eigengewicht nach dem Eigengewicht;
 
-d.13 bei Zigarettenpapier je Stück.
+d.14 bei Zigarettenpapier je Stück.
 2 Wo
 
 der Kleinhandelspreis für den Steuersatz mitbestimmend ist,
 richtet sich dieser für Sortiments- und Spezialpackungen nach dem
-Preis der üblichsten Kleinhandelspackung. Die Begriffe Sortimentsund Spezialpackungen werden durch die Tabaksteuerverordnung14 näher festgelegt.
+Preis der üblichsten Kleinhandelspackung. Die Begriffe Sortimentsund Spezialpackungen werden durch die Tabaksteuerverordnung15
+näher festgelegt.
 3 Der vom Hersteller oder Importeur auf den Kleinhandelspackungen
 
-aufgedruckte Preis darf beim Verkauf nicht überschritten werden.15
+aufgedruckte Preis darf beim Verkauf nicht überschritten werden.16
 Art. 11
 III. Berechnung
 der Steuer (Steuertarife)
 
 1 Die Steuer auf den Tabakfabrikaten, auf den Ersatzprodukten und auf
 
-Zigarettenpapier wird nach den diesem Gesetz beigefügten Tarifen berechnet (Anhänge I–IV).16
+Zigarettenpapier wird nach den diesem Gesetz beigefügten Tarifen berechnet (Anhänge I–IV).17
 2 Der Bundesrat kann:
 
 a.
 
 Aufgehoben
 
-b.
-
-die am 1. März 1996 geltenden Steuersätze um höchstens
-50 Prozent zur Mitfinanzierung der Beiträge des Bundes an die
-Alters-, Hinterlassenen- und Invalidenversicherung sowie an
-die Ergänzungsleistungen erhöhen;
-
+b.18 die beim Inkrafttreten der Änderung vom 21. März 2003 dieses
+Gesetzes geltenden Steuersätze um höchstens 80 Prozent zur
+Mitfinanzierung der Beiträge des Bundes an die Alters-, Hinterlassenen- und Invalidenversicherung sowie an die Ergänzungsleistungen erhöhen;
 c.
 
-die Steuer auf Zigarettenpapier bis auf 2,5 Rappen je Stück erhöhen.17
+die Steuer auf Zigarettenpapier bis auf 2,5 Rappen je Stück erhöhen.19
 
 3 Bei Steuererhöhungen kann der Bundesrat Massnahmen treffen, um
 
@@ -318,14 +319,14 @@ zu verhindern, dass die Wirksamkeit der beschlossenen Mehrbelastung
 hinausgeschoben wird. Er kann insbesondere bis zum Inkrafttreten der
 Mehrbelastung die Hersteller und Importeure verpflichten, die Produktion und die Einfuhr auf die Verkäufe einer vergleichbaren Periode
 des Vorjahres unter Berücksichtigung der Nachfrageentwicklung zu
-beschränken.18
-
-13
+beschränken.20
 14
 15
 16
 17
 18
+19
+20
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
@@ -334,6 +335,8 @@ Eingefügt durch Ziff. I der V vom 24. März 1995, in Kraft seit 1. März 1996 (
 585 588; BBl 1995 I 89).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003 (AS 2003
+2460 2461; BBl 2002 2723).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
@@ -345,7 +348,7 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (
 
 Steuern
 
-Art. 1219
+Art. 1221
 
 Dritter Abschnitt:
 Steuererhebung und Steuerrückerstattung
@@ -378,10 +381,10 @@ oder im Inland gewerbsmässig Handel mit inländischem oder eingeführtem Rohmat
 
 a.
 
-für die Hersteller und Importeure von Tabakfabrikaten und Zigarettenpapier den Wohnsitz im Inland oder eine im Inland
+für die Hersteller und Importeure von Tabakfabrikaten und
+Zigarettenpapier den Wohnsitz im Inland oder eine im Inland
 eingetragene Hauptniederlassung, die Hinterlegung eines Reverses gemäss Artikel 14 und die Leistung einer Sicherheit
-gemäss
-Artikel 21;
+gemäss Artikel 21;
 
 b.
 
@@ -394,14 +397,27 @@ und die Hinterlegung eines Reverses gemäss Artikel 14.
 sung oder der geschäftlichen Betätigung ist der Oberzolldirektion zu
 melden. Firmen, die ihre Geschäftstätigkeit, ihren Wohnsitz oder die
 Geschäftsniederlassung im Inland aufgeben, werden im Register gelöscht.
-Begriff Rohmaterial wird durch die Tabaksteuerverordnung20
-näher festgelegt.
 5 Der
 
-19
-20
+Begriff Rohmaterial wird durch die Tabaksteuerverordnung22
+näher festgelegt.
+Art. 14
+2. Revers für
+Hersteller, Importeure
+und Rohmaterialhändler
+
+21
+22
 
 6
+
+1 Durch
+
+einen bei der Oberzolldirektion zu hinterlegenden Revers
+haben sich zu verpflichten:
+a.
+
+der Hersteller von Tabakfabrikaten und Zigarettenpapier:
 
 Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1996 585; BBl 1995 I 89).
 SR 641.311
@@ -410,21 +426,9 @@ SR 641.311
 
 Tabaksteuer – BG
 
-Art. 14
-2. Revers für
-Hersteller, Importeure
-und Rohmaterialhändler
-
-1 Durch einen bei der Oberzolldirektion zu hinterlegenden Revers ha-
-
-ben sich zu verpflichten:
-a.
-
-der Hersteller von Tabakfabrikaten und Zigarettenpapier:
 das von ihm eingeführte oder im Inland erworbene Rohmaterial sowie die von ihm hergestellten oder aus der inländischen
 Produktion erworbenen, nicht verbrauchsfertigen Tabakfabrikate im eigenen Betrieb weiterzuverarbeiten oder nur an im
 Register eingetragene Firmen abzugeben;
-
 b.
 
 der Importeur und Händler von Rohmaterial zur gewerbsmässigen Herstellung von Tabakfabrikaten und Zigarettenpapier in Blättchen oder Hülsen:
@@ -435,7 +439,7 @@ c.
 der Hersteller von Tabakfabrikaten und Zigarettenpapier, der
 Importeur von Tabakfabrikaten und Zigarettenpapier zum
 Weiterverkauf sowie der Importeur und Händler von Rohmaterial:
-die durch dieses Gesetz und die Tabaksteuerverordnung21 aufgestellten Handelsvorschriften zu befolgen.
+die durch dieses Gesetz und die Tabaksteuerverordnung23 aufgestellten Handelsvorschriften zu befolgen.
 
 2 Den durch Revers Verpflichteten werden Kontrollnummern zugeteilt.
 
@@ -456,8 +460,11 @@ Voranmeldung zu kontrollieren.
 ren Zwecken als zur Herstellung von Tabakfabrikaten abgegeben oder
 verwendet werden. Für zollfrei eingeführtes Rohmaterial ist zudem das
 Zollbetreffnis nachzuentrichten.
+3 Rohmaterial und noch nicht versteuerte Tabakfabrikate und Zigaret-
 
-21
+tenpapiere dürfen nur mit Bewilligung der Oberzolldirektion vernichtet werden.
+
+23
 
 SR 641.311
 
@@ -467,9 +474,6 @@ SR 641.311
 
 Steuern
 
-3 Rohmaterial und noch nicht versteuerte Tabakfabrikate und Zigaret-
-
-tenpapiere dürfen nur mit Bewilligung der Oberzolldirektion vernichtet werden.
 Art. 16
 4. Handelsvorschriften
 
@@ -513,22 +517,10 @@ anderer Schnittabak als Feinschnitt: höchstens 1000 g Inhalt.
 
 Form von Heftchen mit unmittelbar verwendbaren Blättchen oder von
 verpackten Hülsen den Herstellerbetrieb verlassen, eingeführtes Zigarettenpapier nur in dieser Form an Kleinhändler und Verbraucher abgegeben werden. Gestaltung und Inhalt der Heftchen und der Hülsenpackungen werden durch die Oberzolldirektion vorgeschrieben.
-4 Um
+4 Um die Durchführung dieses Gesetzes zu sichern, können in der
 
-die Durchführung dieses Gesetzes zu sichern, können in der
-Tabaksteuerverordnung22 den Herstellern und Wiederverkäufern von
+Tabaksteuerverordnung24 den Herstellern und Wiederverkäufern von
 Tabakfabrikaten und Zigarettenpapier weitere Verhaltenspflichten auferlegt werden.
-
-22
-
-8
-
-SR 641.311
-
-Tabaksteuer – BG
-
-641.31
-
 Art. 17
 II. Veranlagung
 und Entrichtung
@@ -538,18 +530,31 @@ a. Steuersatz
 für Zigarren
 und Zigaretten
 
+24
+25
+
+8
+
 1 Für die im Inland hergestellten Zigarren- und Zigarettensorten setzt
 
-b. Steuerbetrag
-
-1 Die Steuer auf den im Inland hergestellten Tabakfabrikaten wird auf
-
-die Oberzolldirektion den anwendbaren Steuersatz gestützt auf Anmeldungen, die vom Hersteller gemäss den Bestimmungen der Tabaksteuerverordnung23 einzureichen sind, zum voraus fest.
+die Oberzolldirektion den anwendbaren Steuersatz gestützt auf Anmeldungen, die vom Hersteller gemäss den Bestimmungen der Tabaksteuerverordnung25 einzureichen sind, zum voraus fest.
 2 Für Zigarren- und Zigarettensorten, die von einem Importeur regel-
 
 mässig eingeführt werden, wird der Steuersatz auf Antrag ebenfalls
 gemäss Absatz 1 festgesetzt.
+
+SR 641.311
+SR 641.311
+
+Tabaksteuer – BG
+
+641.31
+
 Art. 18
+b. Steuerbetrag
+
+1 Die Steuer auf den im Inland hergestellten Tabakfabrikaten wird auf
+
 Grund der vom Hersteller der Oberzolldirektion monatlich einzureichenden Steuerdeklaration festgesetzt.
 2 Die Steuerdeklaration ist für den Aussteller verbindlich und bildet,
 
@@ -567,29 +572,12 @@ c. Entrichtung
 1 Die Steuer ist mit dem Zeitpunkt der Festsetzung vollstreckbar. Fir-
 
 men, die eine Sicherheit nach Artikel 21 geleistet haben, ist gestattet,
-die Steuer innert 60 Tagen seit der Mitteilung ihrer Festsetzung zu entrichten.24 Ausnahmsweise können weitere Zahlungsfristen eingeräumt
-werden. In diesem Falle sowie bei verspäteter Zahlung ist der Steuerbetrag zu einem vom Eidgenössischen Finanzdepartement25 festgesetzten Satz zu verzinsen.
+die Steuer innert 60 Tagen seit der Mitteilung ihrer Festsetzung zu entrichten.26 Ausnahmsweise können weitere Zahlungsfristen eingeräumt
+werden. In diesem Falle sowie bei verspäteter Zahlung ist der Steuerbetrag zu einem vom Eidgenössischen Finanzdepartement27 festgesetzten Satz zu verzinsen.
 2 Bei den in Artikel 18 Absatz 3 vorbehaltenen Einfuhren im Post-,
 
 Reisenden- und Grenzverkehr ohne schriftliche Deklaration des Importeurs ist die Steuer nach den für die Zölle geltenden Vorschriften
 zu entrichten.
-
-23
-24
-25
-
-SR 641.311
-Fassung des Satzes gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996
-(AS 1996 585 588; BBl 1995 I 89).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-
-9
-
-641.31
-
-Steuern
-
 Art. 20
 2. Zigarettenpapier
 
@@ -601,32 +589,49 @@ zu beziehen sind. Für Zigarettenpapier, das nicht von im Register gemäss Artik
 werden die Banderolen gegen Bezahlung des entsprechenden Steuerbetrages von den Zollämtern abgegeben.
 2 Die Banderolen sind durch die Steuerpflichtigen nach den Vorschrif-
 
-ten der Tabaksteuerverordnung26 anzubringen.
+ten der Tabaksteuerverordnung28 anzubringen.
+
+26
+27
+28
+
+Fassung des Satzes gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996
+(AS 1996 585 588; BBl 1995 I 89).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+SR 641.311
+
+9
+
+641.31
+
+Steuern
+
 Art. 21
 III. Sicherheitsleistung und
 Steuerpfandrecht
 
 1 Die im Register gemäss Artikel 13 eingetragenen Hersteller und Im-
 
-porteure von Tabakfabrikaten und Zigarettenpapieren haben eine Sicherheit in den durch die Artikel 66–72 des Bundesgesetzes vom
-1. Oktober 192527 über das Zollwesen vorgesehenen Formen zu leisten. Die Sicherheit haftet für alle sich aus der Tabaksteuer-, Zoll- und
+porteure von Tabakfabrikaten und Zigarettenpapieren haben eine
+Sicherheit in den durch die Artikel 66–72 des Bundesgesetzes vom
+1. Oktober 192529 über das Zollwesen vorgesehenen Formen zu leisten. Die Sicherheit haftet für alle sich aus der Tabaksteuer-, Zoll- und
 Warenumsatzsteuerpflicht des Herstellers und des Importeurs ergebenden und damit im Zusammenhang stehenden Forderungen der
 Zollverwaltung. Sie darf erst freigegeben werden, wenn sämtliche
 Verpflichtungen erfüllt sind. Die Höhe der Sicherheit wird durch die
 Oberzolldirektion bestimmt.
-2 An
+2 An Tabakfabrikaten und Zigarettenpapieren, für die die Abgaben-
 
-Tabakfabrikaten und Zigarettenpapieren, für die die Abgabenschuld entstanden ist, besteht ein gesetzliches Pfandrecht des Bundes
+schuld entstanden ist, besteht ein gesetzliches Pfandrecht des Bundes
 (Tabaksteuerpfandrecht). Die für das Zollpfandrecht geltenden Vorschriften finden entsprechend Anwendung.
 Art. 22
+IV. Nachforderung; Rückerstattung von Amts
+wegen
 
 1 Ist infolge Irrtums der Zollverwaltung eine geschuldete Steuer gar
-IV. Nachforderung; Rückerstatnicht oder zu niedrig oder ein rückvergüteter Steuerbetrag zu hoch
-tung von Amts
-wegen
-festgesetzt worden, so wird der entgangene Betrag nachgefordert, so-
 
-lange nicht die Verjährung gemäss Artikel 23 eingetreten ist.
+nicht oder zu niedrig oder ein rückvergüteter Steuerbetrag zu hoch
+festgesetzt worden, so wird der entgangene Betrag nachgefordert, solange nicht die Verjährung gemäss Artikel 23 eingetreten ist.
 2 Wird bei der amtlichen Nachprüfung der Steuerveranlagung oder bei
 
 Betriebskontrollen festgestellt, dass eine Steuer zu Unrecht erhoben
@@ -638,18 +643,6 @@ V. Verjährung
 
 jahres, in dem sie entstanden ist. Eine hinterzogene Steuer verjährt
 nicht, bevor die Strafverfolgung verjährt ist.
-26
-27
-
-10
-
-SR 641.311
-SR 631.0. Heute: Zollgesetz (ZG).
-
-641.31
-
-Tabaksteuer – BG
-
 2 Die Verjährung beginnt nicht und steht still, falls sie begonnen hat,
 
 während der Dauer eines Einsprache-, Beschwerde- oder Revisionsverfahrens über die Steuerpflicht oder die Steuerforderung.
@@ -666,6 +659,17 @@ Unterbrechung beginnt die Verjährung von neuem.
 und Unterbrechung wirken gegenüber allen Zahlungs-
 
 pflichtigen.
+
+29
+
+10
+
+SR 631.0. Heute: Zollgesetz (ZG).
+
+641.31
+
+Tabaksteuer – BG
+
 Art. 24
 VI. Rückerstattung und
 Vergütung
@@ -692,7 +696,7 @@ Betriebe des Herstellers durch höhere Gewalt oder Zufall vernichtet worden oder
 
 2 Die Frist für die Einreichung von Rückerstattungsgesuchen und das
 
-Verfahren werden durch die Tabaksteuerverordnung28 bestimmt.
+Verfahren werden durch die Tabaksteuerverordnung30 bestimmt.
 3 Bei
 
 Wiedereinfuhr ausgeführter Tabakfabrikate und Zigarettenpapiere ist die zurückerstattete Steuer wieder zu entrichten.
@@ -701,10 +705,16 @@ Art. 25
 2. Eingeführte
 Waren
 
-28
-
 Die Rückerstattung bezahlter Steuern auf eingeführten Tabakfabrikaten und eingeführtem Zigarettenpapier richtet sich nach den für die
 Zölle geltenden Vorschriften.
+Art. 26
+
+3. Tabaklauge
+
+30
+
+Der Bundesrat ist ermächtigt, auf der bei der Herstellung von Zigarren
+im Inland anfallenden Tabaklauge Vergütungen zu gewähren.
 
 SR 641.311
 
@@ -714,14 +724,8 @@ SR 641.311
 
 Steuern
 
-Art. 26
-3. Tabaklauge
-
-Der Bundesrat ist ermächtigt, auf der bei der Herstellung von Zigarren
-im Inland anfallenden Tabaklauge Vergütungen zu gewähren.
-
 Vierter Abschnitt: Inlandtabak
-Art. 2729
+Art. 2731
 I. Festlegung
 der Produzentenpreise
 
@@ -731,11 +735,10 @@ Der Bundesrat setzt nach Anhören der beteiligten Kreise die Produzentenpreise n
 II. Uebernahme
 durch die Hersteller von Tabakfabrikaten
 
-1 Die
+1 Die Tabaksteuerverordnung32 regelt die Vermittlung des Inlandta-
 
 Art. 28
-Tabaksteuerverordnung30 regelt die Vermittlung des Inlandtabaks an die Hersteller von Tabakfabrikaten.
-
+baks an die Hersteller von Tabakfabrikaten.
 2 Der Bundesrat kann:
 
 a.
@@ -751,15 +754,20 @@ die Hersteller und Importeure von Zigaretten verpflichten, eine
 Abgabe von höchstens 0,13 Rappen je Zigaretten in den für
 die Mitfinanzierung des Inlandtabaks geschaffenen Finanzierungsfonds abzuliefern. Der von der Einkaufsgenossenschaft
 verwaltete Finanzierungsfonds steht unter der Aufsicht der
-Oberzolldirektion.31
+Oberzolldirektion;
 
+c.33 die Hersteller und Importeure von Zigaretten verpflichten, eine
+Abgabe in derselben Höhe in einen Tabakpräventionsfonds
+abzuliefern. Der Fonds wird von einer Präventionsorganisation
+unter Aufsicht des Bundesamtes für Gesundheit und in Zusammenarbeit mit dem Bundesamt für Sport verwaltet.34
 Art. 29
 III. Heranziehung der Kantone und von
 Organisationen
 
-29
-30
 31
+32
+33
+34
 
 12
 
@@ -768,6 +776,8 @@ Für die Durchführung der in diesem Abschnitt vorgesehenen Massnahmen kann der 
 Fassung gemäss Ziff. I 31 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen
 und Abgeltungen, in Kraft seit 1. Jan. 1993 (SR 616.61).
 SR 641.311
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003 (AS 2003
+2460 2461; BBl 2002 2723).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996 (AS 1996
 585 588; BBl 1995 I 89).
 
@@ -783,6 +793,7 @@ und Verfahren
 der Rückerstattung
 
 1 Beiträge und Vergütungen des Bundes sind zurückzuerstatten, wenn
+
 sie zu Unrecht ausbezahlt wurden oder wenn die an sie geknüpften
 Bedingungen oder Auflagen nicht erfüllt wurden.
 2 Der Rückforderungsanspruch kann von der Oberzolldirektion binnen
@@ -830,7 +841,7 @@ Zollkreisdirektionen können durch Beschwerde gemäss den Artikeln
 
 Steuern
 
-109ff. des Bundesgesetzes vom 1. Oktober 192532 über das Zollwesen
+109ff. des Bundesgesetzes vom 1. Oktober 192535 über das Zollwesen
 angefochten werden.
 Art. 33
 III. Verwaltungsgerichtliche
@@ -845,14 +856,13 @@ durch Beschwerde bei der Eidgenössischen Zollrekurskommission und
 in allen anderen Fällen durch Verwaltungsgerichtsbeschwerde beim
 Bundesgericht.
 
-2 Für das Verfahren
+2 Für das Verfahren vor der Eidgenössischen Zollrekurskommission
 
-vor der Eidgenössischen Zollrekurskommission
 finden die in bezug auf die Festsetzung eines Zollbetrages geltenden
 Bestimmungen, für jenes vor dem Bundesgericht die Vorschriften des
-Bundesrechtspflegegesetzes33 Anwendung.34 Richtet sich die Beschwerde an die Zollrekurskommission auch gegen eine gleichzeitig
+Bundesrechtspflegegesetzes36 Anwendung.37 Richtet sich die Beschwerde an die Zollrekurskommission auch gegen eine gleichzeitig
 mit der Steuerverwaltung erfolgte Zollfestsetzung, so beträgt die Frist
-für deren Anfechtung ebenfalls 30 Tage.35
+für deren Anfechtung ebenfalls 30 Tage.38
 
 Siebenter Abschnitt: Strafbestimmungen
 Art. 34
@@ -862,8 +872,8 @@ amtlicher
 Banderolen
 
 Die für die Entrichtung der Steuer auf Zigarettenpapier zu verwendenden amtlichen Banderolen (Art. 20) sind amtliche Wertzeichen im
-Sinne der Artikel 245, 247, 249 und 340 des Strafgesetzbuches36. Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
-Art. 3537
+Sinne der Artikel 245, 247, 249 und 340 des Strafgesetzbuches39. Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
+Art. 3540
 
 2. Hinterziehung
 
@@ -871,14 +881,14 @@ Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines
 andern,
 a.
 
-32
-33
-34
-
 35
-
 36
 37
+
+38
+
+39
+40
 
 14
 
@@ -914,7 +924,7 @@ d.
 
 eine ungerechtfertigte Rückerstattung oder Ermässigung von
 Steuern oder einen andern unrechtmässigen Steuervorteil erwirkt, wird, sofern nicht die Strafbestimmung von Artikel 14
-des Verwaltungsstrafrechtsgesetzes38 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Fünffachen der hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft.
+des Verwaltungsstrafrechtsgesetzes41 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Fünffachen der hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft.
 
 Art. 36
 3. Steuergefährdung
@@ -936,10 +946,10 @@ in einer Anmeldung, Deklaration oder Meldung oder in einem
 Antrag auf Ermässigung oder Rückerstattung von Steuern unwahre Angaben macht oder erhebliche Tatsachen verschweigt
 oder dabei unwahre Belege über erhebliche Tatsachen vorlegt,
 
-c.39 als Steuerpflichtiger oder als auskunftspflichtiger Dritter unrichtige Auskünfte erteilt,
+c.42 als Steuerpflichtiger oder als auskunftspflichtiger Dritter unrichtige Auskünfte erteilt,
 
-38
-39
+41
+42
 
 d.
 
@@ -958,8 +968,8 @@ abgibt,
 
 g.
 
-Rohmaterial zu anderen Zwecken als zur Herstellung von Tabakfabrikaten ohne Bewilligung der Oberzolldirektion abgibt
-oder verwendet,
+Rohmaterial zu anderen Zwecken als zur Herstellung von
+Tabakfabrikaten ohne Bewilligung der Oberzolldirektion abgibt oder verwendet,
 
 SR 313.0
 Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
@@ -970,14 +980,14 @@ Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 31
 
 Steuern
 
-h.40 Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft;
+h.43 Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft;
 wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des
-Verwaltungsstrafrechtsgesetzes41 zutrifft, mit Busse bis zu 20 000
-Franken bestraft.42
+Verwaltungsstrafrechtsgesetzes44 zutrifft, mit Busse bis zu 20 000
+Franken bestraft.45
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt
+die Strafverfolgung nach Artikel 285 des Strafgesetzbuches46 vorbehalten.
 
-die Strafverfolgung nach Artikel 285 des Strafgesetzbuches43 vorbehalten.
-Art. 3744
+Art. 3747
 4. Steuerhehlerei
 
 Wer Tabakfabrikate oder Zigarettenpapiere, von denen er weiss oder
@@ -996,22 +1006,21 @@ von Beiträgen
 gütung auf Grund der Tabaksteuergesetzgebung verschafft oder zu
 verschaffen sucht,
 wer den an einen Beitrag oder eine Vergütung geknüpften Bedingungen oder Auflagen zuwiderhandelt,
-wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes45 zutrifft, mit Busse bis zu 20 000 Franken
+wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes48 zutrifft, mit Busse bis zu 20 000 Franken
 oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen des
-unrechtmässigen Vorteils bestraft.46
+unrechtmässigen Vorteils bestraft.49
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000
-
 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Zweifachen des unrechtmässigen Vorteils.
-3 ...47
+3 ...50
 
-40
-41
-42
 43
 44
 45
 46
 47
+48
+49
+50
 
 16
 
@@ -1044,9 +1053,9 @@ einer unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einz
 wird mit Busse bis zu 5000 Franken bestraft.
 2 Strafbar ist auch die fahrlässige Begehung.
 
-Art. 40–4148
+Art. 40–4151
 Art. 42
-7.49 Zusammentreffen mehrerer
+7.52 Zusammentreffen mehrerer
 strafbarer Handlungen
 
 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Hinterziehung
@@ -1057,9 +1066,9 @@ Umstand.
 II. Anwendbares
 Recht
 
-1 Das Verwaltungsstrafrechtsgesetz51 findet Anwendung.
+1 Das Verwaltungsstrafrechtsgesetz54 findet Anwendung.
 
-Art. 4350
+Art. 4353
 2 Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Ge-
 
 setzes ist die Oberzolldirektion; das Eidgenössische Finanzdepartement kann ihre Befugnisse in Abstufungen den Zollkreisdirektionen
@@ -1072,12 +1081,12 @@ III. Massnahmen
 
 1 In schweren Fällen von Hinterziehung oder Gefährdung der Steuer
 
-oder eines Steuerbetruges kann die Oberzolldirektion den Geschäftsbetrieb, in dem die Widerhandlung begangen worden ist, bis zu fünf Jah-
+oder eines Steuerbetruges kann die Oberzolldirektion den Geschäftsbetrieb, in dem die Widerhandlung begangen worden ist, bis zu fünf
 
-48
-49
-50
 51
+52
+53
+54
 
 Aufgehoben durch Ziff. 9 des Anhangs zum VStrR (SR 313.0).
 Numerierung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR
@@ -1091,23 +1100,23 @@ SR 313.0
 
 Steuern
 
-ren im Register der Hersteller, Importeure oder Rohmaterialhändler
+Jahren im Register der Hersteller, Importeure oder Rohmaterialhändler
 streichen oder von der Aufnahme in dieses Register ausschliessen.
 2 In schweren Fällen der unrechtmässigen Erlangung eines Beitrages
+
 oder einer Vereitelung der Rückforderung kann die Oberzolldirektion
 den Täter und den von ihm vertretenen Geschäftsbetrieb auf die Dauer
 von höchstens fünf Jahren vom Bezug von Beiträgen ausschliessen.
-
-Art. 44bis 52
+Art. 44bis 55
 IV. Bussenertrag
 
 Der Bussenertrag fällt in die Bundeskasse.
 
 Achter Abschnitt: Schluss- und Übergangsbestimmungen
-Art. 4553
+Art. 4556
 I. Tarif der Tabakzölle
 
-Kapitel 24 des dem Zolltarifgesetz54 beigefügten Zolltarifs erhält die
+Kapitel 24 des dem Zolltarifgesetz57 beigefügten Zolltarifs erhält die
 im Anhang V zu diesem Gesetz enthaltene Fassung.
 Art. 46
 
@@ -1119,12 +1128,12 @@ Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 a.
 
 der vierte Abschnitt des zweiten Teils und der Anhang «Tarif
-der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung55;
+der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversicherung58;
 
 b.
 
 Ziffer IV Buchstabe b des Bundesgesetzes vom 19. Dezember
-196356 betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
+196359 betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
 Art. 47
 III. Uebergangsrecht
@@ -1137,11 +1146,11 @@ zu lagern und in ein besonderes Konto der Fabrikationsbuchhaltung
 einzutragen.
 2 Am Tage des Inkrafttretens dieses Gesetzes bereits entrichtete
 
-52
-53
-54
 55
 56
+57
+58
+59
 
 18
 
@@ -1157,12 +1166,13 @@ AS 1964 285
 
 Tabaksteuer – BG
 
-Eingangszölle auf eingeführtem Rohmaterial der Zolltarif-Nr.57
-2401.1010/309058 und Fabrikationsabgaben werden an die Hersteller
+Eingangszölle auf eingeführtem Rohmaterial der Zolltarif-Nr.60
+2401.1010/309061 und Fabrikationsabgaben werden an die Hersteller
 oder Importeure, bei denen sich die damit belastete Ware an diesem
 Tage befindet, vergütet. Für am Tage des Inkrafttretens auf Privatlager
-gemäss Artikel 42 des Bundesgesetzes vom 1. Oktober 192559 über
-das Zollwesen befindliches Rohmaterial ist der Zoll nicht mehr zu entrichten. Herstellern, die am Tage des Inkrafttretens Vorräte an unversteuertem Inlandtabak besitzen, werden für die aus diesem Vorrat monatlich in Verarbeitung genommenen Mengen folgende Steuergutschriften erteilt:
+gemäss Artikel 42 des Bundesgesetzes vom 1. Oktober 192562 über
+das Zollwesen befindliches Rohmaterial ist der Zoll nicht mehr zu entrichten. Herstellern, die am Tage des Inkrafttretens Vorräte an unversteuertem Inlandtabak besitzen, werden für die aus diesem Vorrat
+monatlich in Verarbeitung genommenen Mengen folgende Steuergutschriften erteilt:
 auf die Herstellung von
 Franken
 je 100 kg netto
@@ -1185,12 +1195,12 @@ und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens. Er erlässt
 die erforderlichen Ausführungsbestimmungen.
-Datum des Inkrafttretens: 1. Januar 197060
+Datum des Inkrafttretens: 1. Januar 197063
 
-57
-58
-59
 60
+61
+62
+63
 
 SR 632.10 Anhang
 Nummer gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
@@ -1200,16 +1210,31 @@ BRB vom 7. Aug. 1969 (AS 1969 665)
 
 19
 
-kg
-3,5
-
-kg
 3
 
-Tarifgrenze
+3,5
+
+2.75
 
 kg
+
+2.60
+
+Fr.
+
+Fr.
+
+kg
+
+bis
+15 Rp.
+
+bis
+12 Rp.
+
 4
+
+kg
 
 2.85
 
@@ -1218,8 +1243,9 @@ Fr.
 bis
 17 Rp.
 
-kg
 4,5
+
+kg
 
 2.95
 
@@ -1228,8 +1254,9 @@ Fr.
 bis
 19 Rp.
 
-kg
 5
+
+kg
 
 3.10
 
@@ -1238,8 +1265,9 @@ Fr.
 bis
 22 Rp.
 
-kg
 5,5
+
+kg
 
 3.35
 
@@ -1248,8 +1276,9 @@ Fr.
 bis
 27 Rp.
 
-kg
 6
+
+kg
 
 3.60
 
@@ -1258,8 +1287,9 @@ Fr.
 bis
 30 Rp.
 
-kg
 6,5
+
+kg
 
 4.10
 
@@ -1268,8 +1298,9 @@ Fr.
 bis
 40 Rp.
 
-kg
 7
+
+kg
 
 4.60
 
@@ -1278,8 +1309,9 @@ Fr.
 bis
 50 Rp.
 
-kg
 7,5
+
+kg
 
 5.10
 
@@ -1288,8 +1320,9 @@ Fr.
 bis
 60 Rp.
 
-kg
 8
+
+kg
 
 6.10
 
@@ -1298,8 +1331,9 @@ Fr.
 bis
 80 Rp.
 
-kg
 9
+
+kg
 
 7.10
 
@@ -1308,8 +1342,9 @@ Fr.
 bis
 100 Rp.
 
-kg
 10
+
+kg
 
 8.10
 
@@ -1318,8 +1353,9 @@ Fr.
 bis
 120 Rp.
 
-kg
 11
+
+kg
 
 9.60
 
@@ -1328,8 +1364,9 @@ Fr.
 bis
 150 Rp.
 
-kg
 12
+
+kg
 
 12.10
 
@@ -1357,19 +1394,7 @@ besonderes Stück. Für Zigarren mit einem Durchschnittsgewicht je 1000 Stück b
 
 Anmerkungen
 
-2.75
-
-Fr.
-
-Fr.
-
-2.60
-
-bis
-15 Rp.
-
-bis
-12 Rp.
+Tarifgrenze
 
 Bis 2 kg Durchschnittsgewicht je 1000 Stück ohne
 Mundstück und Filter
@@ -1410,24 +1435,28 @@ bis 7,5 kg
 über 7,5 kg
 
 Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
 5.70
 6.70
 7.70
 8.70
 
-Fr.
 7.—
 8.—
 9.—
 10.—
 
-Fr.
 8.30
 9.30
 10.30
 11.30
 
-Fr.
 9.60
 10.60
 11.60
@@ -1452,24 +1481,28 @@ bis 6,5 kg
 über 6,5 kg
 
 Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
 3.80
 4.80
 5.80
 6.80
 
-Fr.
 5.—
 6.—
 7.—
 8.—
 
-Fr.
 6.20
 7.20
 8.20
 9.20
 
-Fr.
 7.40
 8.40
 9.40
@@ -1484,7 +1517,7 @@ In begründeten Fällen kann die Oberzolldirektion Überschreitungen des Durchsc
 
 Steuern
 
-Anhang III61
+Anhang III64
 
 Steuertarif für Schnitt-, Rollen-, Kau- und Schnupftabak
 sowie Zigarrenabschnitte
@@ -1557,7 +1590,7 @@ Schnittabak, der dieser Anforderung nicht genügt, unterliegt dem Steuersatz der
 Preisklasse 4.
 Der Bundesrat ist ermächtigt, bei Mangel an Inlandtabak die vorstehenden Mindestmengen angemessen herabzusetzen.
 
-61
+64
 
 22
 
@@ -1568,30 +1601,30 @@ Tabaksteuer – BG
 
 641.31
 
-Anhang IV62
+Anhang IV65
 
 Steuertarif für Zigaretten und Zigarettenpapier
 Die Steuer beträgt:
 –
 
 für Zigaretten
-6,317 Rappen je Stück und 25 Prozent des Kleinhandelspreises, mindestens
-11,367 Rappen je Stück;
+7,2056 Rappen je Stück und 25 Prozent des Kleinhandelspreises, mindestens
+12,630 Rappen je Stück;
 
 –
 
 für Zigarettenpapier
-0,9 Rappen je Stück
+1,2 Rappen je Stück.
 
 Anmerkungen
 
-62
+65
 
 1.
 
-Die dem Bundesrat nach Artikel 11 Buchstabe b zustehende Befugnis, die
-Steuersätze um 50 Prozent zu erhöhen, bezieht sich auf die nach der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück, nicht aber auf
-den nach dem Kleinhandelspreis bemessenen Steueranteil.
+Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die nach
+der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück, nicht
+aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 
 2.
 
@@ -1599,8 +1632,9 @@ Der Gesamtsteuersatz je 1000 Stück, der sich aus dem nach der Stückzahl
 und dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf
 die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
 
-Fassung gemäss Ziff. I des BG vom 24. März 1995 (AS 1996 585; BBl 1995 I 89).
-Bereinigt gemäss Art. 1 der V vom 2. Okt. 2000 (AS 2000 2485).
+Fassung gemäss Ziff. II des BG vom 21. März 2003 (AS 2003 2460 2461;
+BBl 2002 2723). Bereinigt gemäss Art. 1 der V vom 2. Juli 2003 über die Änderung
+des Steuertarifs für Zigaretten und Zigarettenpapier (SR 641.310).
 
 23
 
@@ -1612,9 +1646,9 @@ Anhang V
 
 Tarif der Tabakzölle
 24. Tabak
-...63
+...66
 
-63
+66
 
 24
 
