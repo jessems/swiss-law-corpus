@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2002-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20021201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20021201-de-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20031201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 der eidgenössischen Räte und über die Beiträge an die
 Fraktionen
 (Parlamentsressourcengesetz, PRG)1
-vom 18. März 1988 (Stand am 26. November 2002)
+vom 18. März 1988 (Stand am 14. Oktober 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 79 und 83 der Bundesverfassung2,
@@ -24,7 +24,6 @@ nach Prüfung einer parlamentarischen Initiative,
 nach Einsicht in die Berichte des Büros des Ständerates vom 12. Februar 1988
 und des Büros des Nationalrates vom 26. Februar 19883,
 beschliesst:
-
 Art. 14
 
 Grundsatz
@@ -44,17 +43,18 @@ Art. 36
 
 Taggeld
 
-Für jeden Arbeitstag, an dem ein Ratsmitglied an Sitzungen seines Rates, einer
+1 Für jeden Arbeitstag, an dem ein Ratsmitglied an Sitzungen seines Rates, einer
+
 Kommission oder Delegation, seiner Fraktion oder deren Vorstand teilnimmt, sowie
 für jeden Arbeitstag, an dem es im Auftrag des Ratspräsidenten oder einer Kommission eine besondere Aufgabe erfüllt, wird ihm als Einkommen ein Taggeld von
 400 Franken ausbezahlt.
-
 AS 1988 1162
 1
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
 2
-[BS 1 3]
+[BS 1 3]. Diesen Bestimmungen entspricht Art. 164 Abs. 1 Bst. g der Bundesverfassung
+vom 18. April 1999 (SR 101).
 3
 BBl 1988 II 865
 4
@@ -71,9 +71,19 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 
 171.21
 
-Art. 3a7
-
 Bundesversammlung
+
+2 Kann ein Ratsmitglied wegen Krankheit oder Unfall an einer Sitzung nicht teil-
+
+nehmen, so hat es Anspruch auf einen angemessenen Ersatz für das entgangene
+Taggeld.7
+3 Während
+
+eines Mutterschaftsurlaubs wird der Parlamentarierin das entgangene
+Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs ist Artikel 35a
+des Arbeitsgesetzes vom 13. März 19648 sinngemäss anwendbar.9
+
+Art. 3a10
 
 Jahresentschädigung für Personal- und Sachausgaben
 
@@ -83,7 +93,7 @@ Art. 4
 Mahlzeiten- und Übernachtungsentschädigung
 
 Die Ratsmitglieder erhalten eine Mahlzeiten- und eine Übernachtungsentschädigung.
-Art. 58
+Art. 511
 
 Reiseentschädigung
 
@@ -94,16 +104,93 @@ Art. 6
 Distanzentschädigung
 
 Die Ratsmitglieder, die weit von Bern entfernt wohnen und lange Reisezeiten benötigen, erhalten eine Distanzentschädigung.
-Art. 79
+Art. 6a12
+
+Betreuungszulage
+
+Die Ratsmitglieder erhalten eine volle Betreuungszulage gemäss der Gesetzgebung
+über das Bundespersonal. Betreuungszulagen, die das Ratsmitglied oder der andere
+Elternteil aus einer anderen Tätigkeit erhalten, werden angerechnet.
+
+7
+8
+9
+10
+11
+12
+
+2
+
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102).
+SR 822.11
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3629 3631; BBl 2002 4001 4006).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3629 3631; BBl 2002 4001 4006).
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102).
+
+Parlamentsressourcengesetz
+
+Art. 713
+
+171.21
 
 Vorsorgeentschädigung
 
-Die Ratsmitglieder erhalten einen zweckgebundenen Beitrag an ihre private Vorsorge.
-Art. 8
+1 Die Ratsmitglieder erhalten bis zum vollendeten 65. Altersjahr:
 
-Unfall
+a.
 
-Die Ratsmitglieder sind während ihrer parlamentarischen Tätigkeit gegen Unfall versichert.
+einen Beitrag an die Vorsorge für das Alter;
+
+b.
+
+Leistungen im Invaliditäts- und Todesfall, sofern sie keine gleichwertigen
+Leistungen aus anderen Vorsorgeeinrichtungen der beruflichen Vorsorge
+oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle
+von Selbstständigerwerbenden beziehen können.
+
+2 Die Verordnung der Bundesversammlung14 regelt die Einzelheiten.
+
+Art. 815
+
+Kranken- und Unfallversicherung
+
+1 Die
+
+Versicherung gegen Krankheit und Unfall während der parlamentarischen
+Tätigkeit in der Schweiz ist Sache des Ratsmitgliedes.
+
+2 Bei Erkrankungen und Unfällen, die ein Ratsmitglied in amtlicher Funktion im
+
+Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von
+der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen
+werden. Die Verordnung der Bundesversammlung16 regelt die Einzelheiten.
+Art. 8a17
+
+Überbrückungshilfe
+
+1 Ein Ratsmitglied kann eine Überbrückungshilfe geltend machen, wenn es:
+
+a.
+
+beim Ausscheiden aus dem Rat das 65. Altersjahr noch nicht vollendet hat
+und keinen gleichwertigen Ersatz für das Einkommen als Ratsmitglied erzielen kann; oder
+
+b.
+
+bedürftig ist.
+
+2 Die Überbrückungshilfe, die als Ersatz für das Einkommen als Ratsmitglied ent-
+
+richtet wird, kann höchstens während zwei Jahren ausbezahlt werden.
+3 Zuständig für die Prüfung der Gesuche ist die Verwaltungsdelegation der Bundes-
+
+versammlung.
 Art. 9
 
 Entschädigungen für Kommissionspräsidenten und Berichterstatter
@@ -113,9 +200,32 @@ Entschädigungen für Kommissionspräsidenten und Berichterstatter
 Ratsmitglieder, die den Vorsitz einer Kommission, einer Delegation, einer
 Sektion, einer Unterkommission oder einer Arbeitsgruppe führen, erhalten das doppelte Taggeld. Ausgenommen sind kurze Beratungen während der Sessionen.
 
-2 Die Ratsmitglieder, die im Auftrag einer Kommission im Rat Bericht erstatten, er-
+13
 
-halten für jeden mündlichen Bericht ein halbes Taggeld.
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102). Siehe auch die SchlB dieser Änd. am Ende
+dieses Textes.
+SR 171.211
+Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102).
+SR 171.211
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
+(AS 2003 3661 3663; BBl 2002 7082 7102).
+
+3
+
+171.21
+
+Bundesversammlung
+
+2 Die Ratsmitglieder, die im Auftrag einer Kommission im Rat Bericht erstatten,
+
+erhalten für jeden mündlichen Bericht ein halbes Taggeld.
 Art. 10
 
 Sonderentschädigung
@@ -124,23 +234,6 @@ Sonderentschädigung
 
 Ratspräsidenten, des Büros oder einer Kommission eine Sonderaufgabe erfüllen
 (Untersuchung von Einzelfragen, Prüfung umfangreicher Akten usw.).
-7
-8
-9
-
-2
-
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. März 1997
-(AS 1997 539 540; BBl 1996 III 129 140).
-
-Parlamentsressourcengesetz
-
-171.21
-
 2 Über die Gewährung dieser Sonderentschädigung und deren Höhe entscheidet das
 
 Büro des Rates, dem das Mitglied angehört.
@@ -153,7 +246,8 @@ Art. 12
 
 Beiträge an die Fraktionen
 
-Die Fraktionen erhalten einen jährlichen Beitrag zur Deckung der Kosten ihrer Sekretariate, bestehend aus einem Grundbeitrag und einem Beitrag pro Fraktionsmitglied.
+Die Fraktionen erhalten einen jährlichen Beitrag zur Deckung der Kosten ihrer
+Sekretariate, bestehend aus einem Grundbeitrag und einem Beitrag pro Fraktionsmitglied.
 Art. 13
 
 Repräsentationsauslagen und Experten
@@ -162,7 +256,7 @@ Für Repräsentationsauslagen der Räte, der Ratspräsidenten und der Kommission
 für die Wahrung der Beziehungen zu den ausländischen Parlamenten, für die Tätigkeit in internationalen parlamentarischen Organisationen und für den Beizug von
 Experten und Auskunftspersonen werden die erforderlichen Kredite auf dem Weg
 des Voranschlages eingeräumt.
-Art. 1410
+Art. 1418
 
 Ausführung des Gesetzes
 
@@ -181,28 +275,44 @@ Art. 15
 
 Aufhebung des bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 197211 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197212 zum Taggeldergesetz
-werden aufgehoben.
+Das Bundesgesetz vom 17. März 197219 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197220 zum Taggeldergesetz werden aufgehoben.
+18
+
+4
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3629 3631; BBl 2002 4001 4006).
+
+Parlamentsressourcengesetz
+
 Art. 16
+
+171.21
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Juli 1988 in Kraft.
 
-10
-11
-12
+Schlussbestimmung der Änderung vom 13. Dezember 200221
+Ratsmitglieder, die gemäss Artikel 7 des Parlamentsressourcengesetzes vom
+18. März 1988 in der Fassung vom 4. Oktober 199622 Anspruch auf einen Beitrag an
+ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
+19
+20
+21
+22
+
 [AS 1972 1488, 1981 1602, 1983 1940]
 [AS 1972 1492, 1983 1442 1940 Ziff. II]
+AS 2003 3661 3663; BBl 2002 7082 7102
+AS 1997 539 540; BBl 1996 III 129 140
 
-3
+5
 
 171.21
 
-4
+6
 
 Bundesversammlung
