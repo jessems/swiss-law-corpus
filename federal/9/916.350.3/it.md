@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordinanza del 7 dicembre 1998 concernente la transizione al nuovo disciplinamento del mercato lattiero (Ordinanza di transizione nel settore del latte)"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20020501-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la transizione al nuovo disciplinamento
 del mercato lattiero
 (Ordinanza di transizione nel settore del latte)
-del 7 dicembre 1998 (Stato 5 febbraio 2002)
+del 7 dicembre 1998 (Stato 19 novembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 e 187 capoversi 2, 3, 5 e 14 della legge sull’agricoltura1,
@@ -127,8 +127,7 @@ dell’anticipazione;
 
 c.
 
-la rivalutazione degli attivi e dei passivi (incluse le perdite derivanti dalla
-rivalutazione delle giacenze di formaggio restanti);
+la rivalutazione degli attivi e dei passivi (incluse le perdite derivanti dalla rivalutazione delle giacenze di formaggio restanti);
 
 d.
 
@@ -169,9 +168,7 @@ commestibili;
 c.
 
 i contributi calmieristici e i contributi all’esportazione per il formaggio
-conformemente all’ordinanza del 26 aprile 19934 sullo statuto del latte, il
-disciplinamento del mercato caseario e il decreto sull’economia lattiera
-1988;
+conformemente all’ordinanza del 26 aprile 19934 sullo statuto del latte, il disciplinamento del mercato caseario e il decreto sull’economia lattiera 1988;
 
 d.
 
@@ -212,9 +209,8 @@ del 1° maggio 1999;
 
 b.
 
-la tassa sulla panna e sul latte destinati al consumo conformemente al
-decreto sullo statuto del latte7 per il periodo dal 1° novembre 1998 al
-30 aprile 1999;
+la tassa sulla panna e sul latte destinati al consumo conformemente al decreto sullo statuto del latte7 per il periodo dal 1° novembre 1998 al 30 aprile
+1999;
 
 [RU 1983 1424, 1993 2892, 1995 1122, 1996 783, 1997 1226, 1998 2311. RU 1999 295
 art. 2 lett. n]
@@ -225,7 +221,8 @@ RU 1999 295 art. 2 lett. f]
 [RU 1988 734, 1993 879 allegato 3 n. 38. RU 1999 295 art. 2 lett. o]
 [RU 1989 504, 1991 857 all. n. 31, 1992 288 all. n. 55, 1993 325 n. I 14,
 1994 1634 n. I 4, 1995 2077. RU 1998 3033 allegato lett. m]
-[RU 1953 1172, 1957 591 n. II cpv. 2, 1962 926, 1969 1074, 1971 1597, 1974 1857 allegato n. 29, 1979 1414, 1989 504 art. 33 lett. c, 1992 288 allegato n. 54, 1994 1648,
+[RU 1953 1172, 1957 591 n. II cpv. 2, 1962 926, 1969 1074, 1971 1597, 1974 1857
+allegato n. 29, 1979 1414, 1989 504 art. 33 lett. c, 1992 288 allegato n. 54, 1994 1648,
 1995 2075. RU 1998 3033 allegato lett. l]
 
 3
@@ -236,16 +233,14 @@ c.
 
 Agricoltura
 
-la tassa sul latte di consumo parzialmente scremato conformemente al
-decreto sull’economia lattiera 1988 per il periodo dal 1° novembre 1998 al
-30 aprile 1999.
+la tassa sul latte di consumo parzialmente scremato conformemente al decreto sull’economia lattiera 1988 per il periodo dal 1° novembre 1998 al 30
+aprile 1999.
 
 2
 
 Per la riscossione delle tasse a destinazione vincolata è versata l’indennità pro rata
 temporis secondo l’ordinanza del 26 novembre 19828 concernente l’indennità per la
-riscossione delle tasse sul latte e sulla panna destinati al consumo e l’indennità
-secondo l’ordinanza del 20 dicembre 19899 concernente il tenore di grasso del latte
+riscossione delle tasse sul latte e sulla panna destinati al consumo e l’indennità secondo l’ordinanza del 20 dicembre 19899 concernente il tenore di grasso del latte
 scremato e dei latticini scremati e la relativa tassa.
 Art. 7
 
@@ -254,13 +249,11 @@ Succedanei del latte da foraggio
 1 L’Ufficio federale dell’agricoltura (Ufficio federale), ove constati che i succedanei
 
 del latte da foraggio fabbricati durante il periodo di controllo dal 1° aprile 1998 al
-30 aprile 1999 contengono una proporzione insufficiente di latte scremato in polvere, può computare un’eventuale eccedenza che risultasse dalla produzione dei
-dodici mesi precedenti il periodo di controllo. Un computo è tuttavia autorizzato
-unicamente qualora la quota del latte scremato in polvere non sia inferiore al 53 per
-cento durante il periodo di controllo.
-2 Nella misura in cui un computo risulti impossibile, il fabbricante è tenuto ad
+30 aprile 1999 contengono una proporzione insufficiente di latte scremato in polvere, può computare un’eventuale eccedenza che risultasse dalla produzione dei dodici mesi precedenti il periodo di controllo. Un computo è tuttavia autorizzato unicamente qualora la quota del latte scremato in polvere non sia inferiore al 53 per cento
+durante il periodo di controllo.
+2 Nella misura in cui un computo risulti impossibile, il fabbricante è tenuto ad ag-
 
-aggiungere alla produzione corrente, entro il 31 dicembre 1999, le quantità mancanti
+giungere alla produzione corrente, entro il 31 dicembre 1999, le quantità mancanti
 di latte scremato in polvere.
 3 Nel caso in cui l’aggiunta non sia stata eseguita o lo sia stata solo parzialmente, il
 
@@ -485,9 +478,9 @@ Art. 16
 
 Aiuti
 
-1 Per la trasformazione del latte intero in polvere indigeno e del latte condensato
+1 Per la trasformazione del latte intero in polvere indigeno e del latte condensato in-
 
-indigeno nella propria azienda possono essere versati aiuti fino al 30 aprile 2002.
+digeno nella propria azienda possono essere versati aiuti fino al 30 aprile 2002.
 2 Il DFE determina l’aiuto per ogni chilogrammo netto di latte intero in polvere con
 
 un tenore di grasso del latte del 26 per cento. Per i destinatari che rinunciano al loro
@@ -579,9 +572,9 @@ Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 408).
 
 Transizione nel settore del latte
 
-3 Durante il semestre estivo, le domande di versamento dei contributi alle spese
+3 Durante il semestre estivo, le domande di versamento dei contributi alle spese de-
 
-devono essere presentate mensilmente al servizio d’amministrazione.
+vono essere presentate mensilmente al servizio d’amministrazione.
 Art. 20a24
 
 Conteggio e perenzione del diritto agli aiuti
@@ -604,10 +597,8 @@ Finanziamento delle scorte di formaggio
 
 cedere alle ditte commerciali mutui alle condizioni del mercato per l’immagazzinamento del formaggio che necessita di un periodo di stagionatura di cinque o più
 mesi.
-2 L’Ufficio federale determina i limiti superiori dei mutui, i quali sono ridotti
-annualmente del 20 per cento, in considerazione della futura diminuzione dei prezzi
-di costo. Il limite superiore dei mutui è calcolato in funzione degli averi dell’USF
-rimasti scoperti presso le ditte commerciali il 1° maggio 1999.
+2 L’Ufficio federale determina i limiti superiori dei mutui, i quali sono ridotti annualmente del 20 per cento, in considerazione della futura diminuzione dei prezzi di
+costo. Il limite superiore dei mutui è calcolato in funzione degli averi dell’USF rimasti scoperti presso le ditte commerciali il 1° maggio 1999.
 
 Si applicano le aliquote massime seguenti:
 a.
@@ -715,6 +706,17 @@ Transizione nel settore del latte
 
 916.350.3
 
+Capitolo 6a:25 Provvedimento in relazione a Swiss Dairy Food AG
+Art. 25a
+1 Ai fornitori contrattuali di latte, panna e formaggio fresco con rapporto obbligato-
+
+rio di durata indeterminata (produttori, centri di raccolta, casari e commercianti) che
+cedono i crediti nei confronti di Swiss Dairy Food AG inerenti alla retribuzione effettiva per il latte dal 1° agosto 2002 al 22 settembre 2002 è pagato l’85 per cento
+dell’ammontare del credito. Il versamento è effettuato soltanto se l’intero credito nei
+confronti di Swiss Dairy Food AG viene ceduto alla Confederazione.
+2 L’Ufficio federale verifica la cessione dei crediti e versa gli importi entro il 31 dicembre 2002. In casi eccezionali il versamento ha luogo dopo tale data.
+3 Swiss Dairy Food AG mette a disposizione dell’Ufficio federale i documenti necessari.
+
 Capitolo 7: Disposizioni finali
 Art. 26
 
@@ -727,7 +729,7 @@ Amministrazione degli aiuti, dei supplementi e dei
 contributi alle spese
 
 Salvo osservazione contraria, l’amministrazione degli aiuti, dei supplementi e dei
-contributi alle spese è retta dalla Sezione 5 OSL25.
+contributi alle spese è retta dalla Sezione 5 OSL26.
 Art. 28
 
 Entrata in vigore e durata di validità
@@ -736,7 +738,9 @@ Entrata in vigore e durata di validità
 2 Essa permane in vigore fino al 30 aprile 2004.
 
 25
+26
 
+Introdotto dal n. I dell’O del 30 set. 2002 (RU 2002 3575).
 RS 916.350.2
 
 11
@@ -868,8 +872,9 @@ Difettoso
 impuro, sapore di vecchio,
 sapore di cotto, odore e/o
 sapore di muffa e lievito,
-odore e/o sapore strano, troppo maturo, soffocato, sapore
-di muffa, leggermente
+odore e/o sapore strano,
+troppo maturo, soffocato,
+sapore di muffa, leggermente
 rancido, ossidato
 Molto difettoso
 impuro, leggermente rancido,
