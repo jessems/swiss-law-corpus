@@ -4,8 +4,8 @@ sr: "531.215.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/975_975_975"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di zucchero"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20020101-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di zucchero
 
 531.215.11
 
-del 6 luglio 1983 (Stato 4 settembre 2001)
+del 6 luglio 1983 (Stato 25 marzo 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
@@ -28,8 +28,9 @@ Principio
 
 1 Al fine di assicurare la costituzione di scorte obbligatorie, le merci menzionate qui
 
-appresso possono essere importate o sdoganate con bolletta di cauzione per il deposito in magazzini privati giusta l’articolo 42 della legge sulle dogane2 soltanto con
-un permesso speciale in virtù dell’articolo 2:
+appresso possono essere importate o sdoganate con bolletta di cauzione per il
+deposito in magazzini privati giusta l’articolo 42 della legge sulle dogane2 soltanto
+con un permesso speciale in virtù dell’articolo 2:
 Voce di tariffa3
 
 1701.
@@ -37,21 +38,10 @@ Voce di tariffa3
 1200
 9999
 1702.
-ex
-
-3032
-
-ex
-
-3042
-
-ex
-
-4019
-
-ex
-
-4029
+9019
+9022
+9032
+9033
 
 Designazione della merce
 
@@ -61,18 +51,18 @@ puro, allo stato solido:
 – di barbabietola, greggio
 – altri
 Altri zuccheri:
-– Glucosio, allo stato solido, contenente in peso, allo stato
-secco, 10 per cento o più di fruttosio, destinato alla
-trasformazione nell’industria alimentare
-– Sciroppo di glucosio contenente in peso, allo stato secco,
-10 per cento o più di fruttosio, destinato alla trasformazione
-nell’industria alimentare
-– Glucosio, allo stato solido, contenente, in peso, allo stato
-secco, da 20% incluso a 50% escluso di fruttosio, escluso lo
-zucchero invertito, destinato alla lavorazione industriale
-– Sciroppo di glucosio, contenente, in peso, allo stato secco,
-da 20% incluso a 50% escluso di fruttosio, escluso lo
-zucchero invertito, destinato alla lavorazione industriale
+– Zucchero invertito, allo stato solido
+– Zucchero di barbabietola o di canna, caramellato
+– Sciroppo di zucchero di barbabietola, di canna e di zucchero
+invertito, non caramellato
+– Sciroppo di zucchero di barbabietola e di canna, caramellato4
+
+2 L’Ufficio fiduciario degli
+
+importatori svizzeri di derrate alimentari (OFIDA) è
+competente per il rilascio del permesso. Esso decide su mandato dell’Ufficio federale
+per l’approvvigionamento economico del Paese (Ufficio federale).
+3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
 
 RU 1983 975
 1
@@ -81,35 +71,18 @@ RS 531
 RS 631.0
 3
 SR 632.10 allegato
+4
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3280). Aggiornato dal n. II
+dell’O del 19 gen. 1998 concernente la costituzione di scorte obbligatorie di tè
+(RU 1998 478), dal n. 2 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e dal n. 1 dell’all.
+all’O del 26 feb. 2003, in vigore dal 1°apr. 2003 (RU 2003 529).
 
 1
 
 531.215.11
 
-Voce di tariffa3
-
-9019
-9029
-9032
-
-ex
-
-ex 2101.2010
-
 Difesa economica
 
-Designazione della merce
-
-– Zucchero invertito, allo stato solido
-– Zucchero di canna o di barbabietola, caramellati
-– Sciroppo di zuccheri di canna o di barbabietola, sciroppo di
-zucchero invertito
-– .................................................................................................4
-
-2 L’Ufficio fiduciario degli importatori svizzeri di derrate alimentari (OFIDA) è
-competente per il rilascio del permesso. Esso decide su mandato dell’Ufficio federale
-per l’approvvigionamento economico del Paese (Ufficio federale).
-3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
 4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.5
 
 Art. 26
@@ -130,40 +103,16 @@ di zucchero e a partecipare al rinnovamento delle scorte obbligatorie della Conf
 
 costituzione di scorte obbligatorie (art. 5), possono essere rilasciati permessi
 d’importazione generali qualora l’importatore s’impegni per scritto ad assumere gli
-stessi oneri finanziari di quelli che gli deriverebbero dal contratto per scorte obbligatorie.
+stessi oneri finanziari di quelli che gli deriverebbero dal contratto per scorte
+obbligatorie.
 Art. 48
 
 Revoca e rifiuto dei permessi d’importazione generali
 
-L’Ufficio federale può, di moto proprio o su proposta dell’OFIDA, revocare o rifiutare permessi d’importazione generali qualora l’importatore violi o non adempia le
-
-4
-
-5
-6
-7
-8
-
-2
-
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3280). Aggiornato dal n. II
-dell’O del 19 gen. 1998 concernente la costituzione di scorte obbligatorie di tè
-(RU 1998 478) e dal n. 2 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2091).
-Introdotto dal n. I 1 dell’O del 7 dic. 1998 (RU 1999 303).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1797).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1797).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1797).
-
-Scorte obbligatorie di zucchero
-
-531.215.11
-
-condizioni connesse concernenti la costituzione di scorte obbligatorie o gli impegni
-assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
+L’Ufficio federale può, di moto proprio o su proposta dell’OFIDA, revocare o
+rifiutare permessi d’importazione generali qualora l’importatore violi o non adempia
+le condizioni connesse concernenti la costituzione di scorte obbligatorie o gli
+impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
 Art. 5
 
 Volume e qualità delle scorte obbligatorie
@@ -175,8 +124,9 @@ le merci che devono essere immagazzinate;
 
 b.
 
-il volume e la qualità delle scorte obbligatorie per la difesa nazionale economica e per le situazioni di grave penuria, come anche i criteri per determinare
-il volume delle scorte obbligatorie dei singoli depositari.
+il volume e la qualità delle scorte obbligatorie per la difesa nazionale
+economica e per le situazioni di grave penuria, come anche i criteri per
+determinare il volume delle scorte obbligatorie dei singoli depositari.
 
 Art. 6
 
@@ -184,7 +134,29 @@ Contratti per scorte obbligatorie
 
 I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
 contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
+5
+6
+7
+8
+9
+
+2
+
+Introdotto dal n. I 1 dell’O del 7 dic. 1998 (RU 1999 303).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1797).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1797).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1797).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+Scorte obbligatorie di zucchero
+
 Art. 7
+
+531.215.11
 
 Annuncio obbligatorio
 
@@ -201,11 +173,8 @@ Disposizioni finali
 scorte di zucchero è abrogato.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-9
 10
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
 [RU 1962 891, 1973 1760, 1975 402 I 13, 1977 2325 I 2]
 
 3
