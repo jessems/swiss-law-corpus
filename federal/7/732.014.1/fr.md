@@ -4,8 +4,8 @@ sr: "732.014.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/13"
 title: "Règlement du DETEC du 15 octobre 2001 sur le fonds de gestion des déchets radioactifs provenant des centrales nucléaires"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/13/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-13-20010101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/13/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-13-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provenant des centrales nucléaires
 
 732.014.1
 
-du 15 octobre 2001 (Etat le 15 janvier 2002)
+du 15 octobre 2001 (Etat le 3 février 2004)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication
@@ -47,9 +47,9 @@ tion d’une estimation des coûts présumés de gestion des déchets radioactif
 coûts sont calculés, selon des règles uniformes, sur la base des prix en vigueur au
 moment du calcul.
 3 Le calcul résulte d’un modèle actuariel.
-4 La commission administrative (commission) fixe les intérêts annuels présumés ain-
+4 La commission administrative (commission) fixe les intérêts annuels présumés
 
-si que le taux de renchérissement.
+ainsi que le taux de renchérissement.
 Art. 2
 
 Capital cumulé
@@ -69,6 +69,12 @@ c.
 
 la valeur nominale des contrats d’assurance et des garanties.
 
+2 Déductions du capital cumulé:
+
+a.
+
+les paiements versés par le fonds pour l’installation concernée;
+
 RO 2002 66
 1
 RS 732.014
@@ -76,16 +82,9 @@ RS 732.014
 1
 
 732.014.1
+b.
 
 Energie
-
-2 Déductions du capital cumulé:
-
-a.
-
-les paiements versés par le fonds pour l’installation concernée;
-
-b.
 
 la part aux coûts d’administration correspondant à l’installation concernée.
 
@@ -142,9 +141,10 @@ Détermination
 
 commission fixe les montants des contributions annuelles au début d’une
 période de taxation de cinq ans en s’appuyant sur les coûts présumés de gestion des
-déchets. Si, à la suite d’un nouveau calcul des coûts de gestion des déchets, ces derniers s’éloignent considérablement du calcul précédent, la commission fixe
-les contributions annuelles pour le reste de la période en procédant à une taxation
+déchets. Si, à la suite d’un nouveau calcul des coûts de gestion des déchets, ces derniers s’éloignent considérablement du calcul précédent, la commission fixe les
+contributions annuelles pour le reste de la période en procédant à une taxation
 intermédiaire.
+
 2 Si, en raison de l’évolution des marchés financiers, le capital cumulé ne respecte
 
 pas la marge de fluctuation fixée par la commission par rapport à une valeur de référence, les montants des contributions annuelles restent inchangés.
@@ -163,9 +163,9 @@ Part des contrats d’assurance et des garanties
 1 La part des contrats d’assurance et des garanties, pour chaque assujetti, ne doit pas
 
 dépasser le quart du capital cumulé.
-2 Les exploitants qui veulent
+2 Les
 
-fournir leurs contributions sous forme de contrats
+exploitants qui veulent fournir leurs contributions sous forme de contrats
 d’assurance ou de garanties doivent en faire la demande à la commission.
 Art. 6
 
@@ -217,9 +217,10 @@ les garanties fournies par des exploitants tenus de verser des contributions.
 3 Si les conditions relatives à la solvabilité de l’assureur ou du garant ne sont plus
 
 remplies, la commission retire sa reconnaissance. L’exploitant dispose alors de six
-mois pour offrir une nouvelle assurance ou garantie, qui bénéficient de l’approbation de la commission; ou d’un an pour s’acquitter par des versements du montant
-couvert par des contrats d’assurance et des garanties.
+mois pour offrir une nouvelle assurance ou garantie, qui bénéficient de l’approbation
+de la commission; ou d’un an pour s’acquitter par des versements du montant couvert par des contrats d’assurance et des garanties.
 4 En cas de résiliation du contrat d’assurance ou de la garantie, l’exploitant est tenu
+
 pour la fin du délai de résiliation de s’acquitter par des versements du montant couvert par des contrats d’assurance et des garanties, ou d’offrir une nouvelle assurance
 ou garantie qui bénéficie de l’approbation de la commission.
 5 L’art. 5, al. 1, est réservé.
@@ -249,18 +250,20 @@ leurs dépenses liées à la gestion des déchets.
 
 ment par le fonds dans les délais prescrits.
 3 L’exploitant peut choisir que le paiement soit porté au débit de ses versements ou
-de ses contrats d’assurance et de ses garanties.
 
+de ses contrats d’assurance et de ses garanties.
 Art. 9
 
 Remboursements à l’exploitant qui a rempli l’obligation
 d’évacuation
 
 1 La commission décide de rembourser le surplus pour autant que l’exploitant ait
+
 intégralement rempli son obligation d’évacuation. Un remboursement éventuel sera
 alors versé dans un délai raisonnable, compte tenu de la structure des investissements.
-2 Le remboursement fait suite à une déclaration de l’exploitant aux termes de
-laquelle il n’a plus aucune prétention vis-à-vis du fonds.
+2 Le remboursement fait suite à une déclaration de l’exploitant aux termes de la-
+
+quelle il n’a plus aucune prétention vis-à-vis du fonds.
 
 Section 4
 
@@ -270,9 +273,9 @@ Art. 10
 
 Tâches de la commission
 
-1 Dans le cadre de son mandat, tel que défini à l’art. 12 de l’ordonnance sur le fonds
+1 Dans le cadre de son mandat, tel que défini à l’art. 12 de l’ordonnance du 6 mars
 
-de gestion, la commission assume en particulier les tâches suivantes:
+2000 sur le fonds de gestion, la commission assume en particulier les tâches suivantes:
 a.
 
 elle établit le modèle actuariel destiné au calcul des contributions, le plan financier et le budget pour les coûts de gestion des déchets;
@@ -298,32 +301,51 @@ elle choisit l’office de dépôt et l’organe de révision et désigne les ge
 
 2 La commission supervise les activités du secrétariat et des experts qu’il emploie.
 
-Art. 11
-
-Restriction d’investissement
-
-Le placement de capitaux du fonds est exclu dans les entreprises relevant
-d’exploitants tenus de verser des contributions ainsi que dans les entreprises dont la
-majorité des actifs sont investis dans des installations nucléaires.
 4
 
 Fonds de gestion des déchets radioactifs provenant des centrales nucléaires
 
-Art. 12
+Art. 113
 
 732.014.1
+
+Restriction d’investissement
+
+1 Le placement de capitaux du fonds est exclu dans:
+
+a.
+
+les entreprises soumises à contribution;
+
+b.
+
+les entreprises détenant des participations supérieures à 20 % dans une
+entreprise soumise à contribution;
+
+c.
+
+les entreprises suisses qui, en vertu de droits de tirage, livrent, acquièrent ou
+revendent du courant issu de centrales nucléaires.
+
+2 Les restrictions prévues à l’al. 1 ne s’appliquent pas aux fonds de placements col-
+
+lectifs, tels par exemple les placements dans un fonds indiciel ou dans des produits
+de placement.
+Art. 12
 
 Comptabilité
 
 1 L’exercice comptable correspond à l’année civile.
 2 La comptabilité du fonds est tenue conformément aux dispositions des art. 957 à
 
-964 du code des obligations3. Le bilan et les comptes annuels renseignent sur la situation financière et le résultat d’exploitation annuel.
+964 du code des obligations4. Le bilan et les comptes annuels renseignent sur la situation financière et le résultat d’exploitation annuel.
 3 Les
 
 papiers-valeurs figurent au bilan à leur cours fiscal conformément à
 l’évaluation des dépôts par des banques.
+
 4 La commission établit le rapport d’activité annuel dans les six mois qui suivent la
+
 clôture des comptes.
 
 Section 4
@@ -334,7 +356,9 @@ Art. 13
 Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier 2001.
 
 3
+4
 
+Nouvelle teneur selon le ch. I de l'O du DETEC du 16 déc. 2003 (RO 2004 645).
 RS 220
 
 5
