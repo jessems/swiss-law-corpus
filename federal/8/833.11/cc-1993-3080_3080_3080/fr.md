@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20030101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 10 décembre 2002)
+du 10 novembre 1993 (Etat le 15 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -68,7 +68,7 @@ RS 520.1
 10
 RS 520.11
 11
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
 1
@@ -145,7 +145,7 @@ Art. 3
 
 Instruction technique prémilitaire
 
-Est réputé participant à l’instruction prémilitaire, au sens de l’art. 1a, al. 1, let. b,
+Est réputé participant à l’instruction prémilitaire, au sens de l’art. 1a, al. 1, let. g,
 ch. 1, de la loi, quiconque est autorisé à participer aux cours suivants ou quiconque
 prend part, en qualité de moniteur, d’aide ou de personne auxiliaire:14
 12
@@ -246,8 +246,7 @@ Activité militaire volontaire ou de sport militaire hors du service
 1 Est réputé participant à une activité militaire volontaire ou de sport militaire hors
 
 du service, au sens de l’art. 1a, al. 1, let. g, ch. 3, de la loi, notamment, quiconque
-est autorisé à participer, en vertu des prescriptions, ou prend part, en qualité de
-moniteur, d’aide ou de personne auxiliaire:17
+est autorisé à participer, en vertu des prescriptions, ou prend part, en qualité de moniteur, d’aide ou de personne auxiliaire:17
 
 15
 16
@@ -271,8 +270,7 @@ aux cours, concours et exercices organisés par la troupe hors du service;
 
 b.
 
-aux cours, exercices, examens et concours organisés à l’échelon national,
-régional, cantonal et local par les associations, sociétés et organisations militaires;
+aux cours, exercices, examens et concours organisés à l’échelon national, régional, cantonal et local par les associations, sociétés et organisations militaires;
 
 c.
 
@@ -325,7 +323,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2751).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 6 juin 1994 (RO 1994 1400).
 
@@ -339,7 +337,8 @@ Service civil
 
 1 Est réputée astreinte au service civil la personne qui accomplit du service civil au
 
-sens de la loi du 6 octobre 199524 sur le service civil et de l’ordonnance du 11 septembre 199625 sur le service civil.
+sens de la loi fédérale du 6 octobre 199524 sur le service civil et de l’ordonnance du
+11 septembre 199625 sur le service civil.
 2 L’assurance militaire déploie également ses effets durant un congé et durant
 l’interruption d’une période d’affectation.26
 
@@ -351,14 +350,12 @@ Assurance facultative
 
 pris sa retraite normalement ou de manière anticipée.
 2 La demande d’adhésion à l’assurance facultative se fait par écrit au cours de la dernière année de service, mais dans un délai de deux mois au plus tard après le départ
-à la retraite. L’admission est fixée sans aucune réserve à la date du départ à la
-retraite.
+à la retraite. L’admission est fixée sans aucune réserve à la date du départ à la retraite.
 3 Le montant annuel des cotisations des assurés équivaut à 2 % du montant maxi-
 
 mum du gain annuel assuré selon l’art. 15.27
 4 L’assurance ne couvre pas les lésions dentaires, à moins qu’il ne s’agisse des suites
-d’un accident ou d’une maladie, ou encore si elles résultent du traitement d’une
-maladie ou de ses suites.
+d’un accident ou d’une maladie, ou encore si elles résultent du traitement d’une maladie ou de ses suites.
 5 L’assuré a en tout temps le droit de résilier l’assurance facultative moyennant une
 déclaration écrite. La résiliation prend effet au plus tôt le mois suivant la déclaration.
 
@@ -487,7 +484,7 @@ Coordination des tarifs
 1 Les tarifs fixés à l’art. 26, al. 1, de la loi doivent être aménagés selon des principes
 
 qui peuvent être appliqués également dans d’autres branches des assurances sociales.
-Le Département peut édicter des directives.
+Le département peut édicter des directives.
 2 L’assurance militaire rembourse les médicaments, les spécialités pharmaceutiques
 
 et les analyses de laboratoire, d’après les listes qui ont été établies conformément à
@@ -511,13 +508,13 @@ en vigueur depuis le 1er janv. 1996 (RS 832.102).
 
 Assurance militaire
 
-3 Le Département peut établir un tarif pour le remboursement des moyens et appa-
+3 Le département peut établir un tarif pour le remboursement des moyens et appa-
 
 reils servant à la guérison.
 4 L’assuré qui se rend dans un établissement hospitalier, auquel l’accord tarifaire
+
 n’est pas applicable, a droit à une indemnisation équivalant au montant que l’assurance militaire aurait payé dans un établissement hospitalier comparable soumis à
 l’accord tarifaire. Les situations d’urgence sont réservées.
-
 Art. 15
 
 Gain annuel maximum assuré pris en compte pour le calcul
@@ -550,7 +547,6 @@ travail fourni dans l’exploitation qui est portée en compte comme gain assur�
 de risques, l’indemnité de résidence, les prestations familiales ou les allocations
 pour enfants, sont portées en compte. Les revenus en nature et les frais sont évalués
 selon les barèmes généralement admis en matière fiscale.
-
 5 Est réputé gain assuré, pour les femmes et les hommes au foyer, les filles et les fils
 
 accomplissant des tâches ménagères ou engagés dans l’exploitation familiale sans
@@ -564,7 +560,7 @@ région.
 
 Nouvelle teneur selon l’art. 7 de l’O AM sur l’adaptation du 23 oct. 2002, en vigueur
 depuis le 1er janv. 2003 (RS 833.2).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
 833.11
@@ -586,9 +582,8 @@ Art. 18
 Droit à l’indemnité journalière les dimanches, jours fériés
 et de vacances
 
-L’indemnité journalière est versée pour tous les jours de l’année, y compris les
-dimanches, jours fériés ou de vacances, aussi longtemps que l’incapacité de travail
-est établie.
+L’indemnité journalière est versée pour tous les jours de l’année, y compris les dimanches, jours fériés ou de vacances, aussi longtemps que l’incapacité de travail est
+établie.
 Art. 19
 
 Cotisations des salariés aux assurances sociales
@@ -614,9 +609,8 @@ Cotisations aux assurances sociales pour les personnes
 de condition indépendante et pour les personnes n’exerçant
 aucune activité lucrative
 
-1 L’assurance militaire déduit, de l’indemnité journalière versée par elle à une personne de condition indépendante ou à une personne n’exerçant aucune activité
-lucrative, les cotisations dues à l’AVS, à l’assurance-invalidité et au régime des
-APG au taux applicable aux salariés et prend à sa charge les cotisations patronales.
+1 L’assurance militaire déduit, de l’indemnité journalière versée par elle à une personne de condition indépendante ou à une personne n’exerçant aucune activité lucrative, les cotisations dues à l’AVS, à l’assurance-invalidité et au régime des APG
+au taux applicable aux salariés et prend à sa charge les cotisations patronales. Elle
 
 39
 40
@@ -631,8 +625,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1
 
 Assurance militaire
 
-Elle verse ces cotisations à la Caisse fédérale de compensation et procède au
-décompte avec cette dernière.
+verse ces cotisations à la Caisse fédérale de compensation et procède au décompte
+avec cette dernière.
 2 Les dispositions de l’art. 6quater et de l’art. 19 RAVS41 concernant les cotisations
 
 dues par les assurés actifs après l’âge de 63 ans ou de 65 ans ainsi que les rémunérations de minime importance provenant d’une activité accessoire ne sont pas applicables.42
@@ -657,8 +651,7 @@ b.
 au plus à 10 francs pour les assurés mariés et pour les célibataires qui ont des
 obligations d’entretien ou d’assistance.
 
-2 En cas de séjour prolongé dans un établissement hospitalier, une clinique psychiatrique, un home ou un établissement de soins ou une institution équivalente, la
-déduction s’élève par jour à:
+2 En cas de séjour prolongé dans un établissement hospitalier, une clinique psychiatrique, un home ou un établissement de soins ou une institution équivalente, la déduction s’élève par jour à:
 
 a.
 
@@ -748,9 +741,7 @@ fonction vitale comme l’ouïe ou la vue.
 de la loi. La rente pour atteinte à l’intégrité octroyée lors de l’atteinte d’une fonction
 vitale est fixée proportionnellement à la gravité de l’atteinte à l’intégrité échelonnée
 en graduations de 2,5 % entre 2,5 et 50 % du montant annuel qui sert de base au calcul des rentes.
-3 En cas d’atteintes multiples à l’intégrité, les pourcentages des différentes atteintes
 
-sont cumulés lors de la fixation de la rente pour atteinte à l’intégrité. La valeur
 44
 45
 
@@ -765,6 +756,9 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 
 Assurance militaire
 
+3 En cas d’atteintes multiples à l’intégrité, les pourcentages des différentes atteintes
+
+sont cumulés lors de la fixation de la rente pour atteinte à l’intégrité. La valeur
 maximale d’une rente pour atteinte à l’intégrité est fixée à 100 % du montant annuel
 qui sert de base au calcul des rentes.
 Art. 26
@@ -798,6 +792,26 @@ auprès du Groupe des affaires sanitaires.48
 3 Le Groupe des affaires sanitaires examine la demande et détermine le genre et
 l’étendue de l’examen médical.49
 
+46
+47
+48
+49
+
+12
+
+Nouvelle teneur selon l’art. 7 de l’O AM sur l’adaptation du 23 oct. 2002, en vigueur
+depuis le 1er janv. 2003 (RS 833.2).
+Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
+(RS 511.11).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+
+833.11
+
+Ordonnance
+
 Section 3
 
 Relations avec des tiers
@@ -811,29 +825,6 @@ Coordination en général
 taires résultant de l’événement assuré et les éventuelles diminutions de revenu subies
 par les proches de l’assuré sont pris en compte, pour autant que ces frais et que cette
 diminution ne soient pas couverts par d’autres prestations de l’assurance militaire.
-46
-47
-48
-49
-50
-
-12
-
-Nouvelle teneur selon l’art. 7 de l’O AM sur l’adaptation du 23 oct. 2002, en vigueur
-depuis le 1er janv. 2003 (RS 833.2).
-Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
-(RS 511.11).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-
-833.11
-
-Ordonnance
-
 2 L’assurance militaire peut subordonner l’étendue de ses prestations à l’annonce du
 cas auprès d’autres assurances sociales.
 
@@ -862,25 +853,26 @@ par l’assureur qui était tenu de verser les prestations pour l’accident ant
 time d’un nouvel accident qui modifie le taux d’invalidité, l’assureur tenu de lui verser les prestations pour le premier accident doit poursuivre le versement de la rente
 allouée jusqu’alors. Le deuxième assureur doit allouer une rente correspondant à la
 différence entre l’invalidité effective et celle qui existait avant le deuxième accident.
-Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, de la loi, une rente
-entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
+Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, de la loi, une rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
 une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente,
 sans allocations de renchérissement, calculée selon les dispositions légales applicables pour lui.
 4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assureur compétent au moment de cet accident n’est tenu de verser les prestations que
 pour les suites de celui-ci.
-5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
-l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
-6 ...51
 
-51
+50
 
-Abrogé par le ch. I de l'O du 11 sept. 2002 (RO 2002 3937).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
 
 13
 
 833.11
 
 Assurance militaire
+
+5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
+l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
+6 ...51
 
 Art. 3252
 
@@ -924,6 +916,26 @@ Préavis
 Avant de prendre une décision formelle, l’assurance militaire peut communiquer par
 écrit au requérant le résultat de l’instruction et lui impartir un délai pour faire des
 observations, consulter son dossier ou demander un complément d’instruction.
+
+51
+52
+53
+54
+
+14
+
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3937).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+
+833.11
+
+Ordonnance
+
 Art. 33
 
 Assistance juridique gratuite dans la procédure administrative
@@ -931,14 +943,6 @@ Assistance juridique gratuite dans la procédure administrative
 1 Le droit à l’assistance juridique gratuite dans la procédure administrative naît à
 
 condition que:55
-
-52
-53
-54
-55
-
-14
-
 a.
 
 le requérant soit dans le besoin et ne connaisse pas le droit;
@@ -946,19 +950,6 @@ le requérant soit dans le besoin et ne connaisse pas le droit;
 b.
 
 les requêtes ne paraissent pas vouées à l’échec et que
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en
-vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-
-833.11
-
-Ordonnance
 
 c.
 
@@ -993,33 +984,35 @@ procédure administrative59.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
+
+55
+56
+57
+58
+59
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Anciennement art. 35. Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3937).
+Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2919).
+RS 172.041.0
+
+15
+
+833.11
+
 Art. 34b
+
+Assurance militaire
 
 Litiges
 
 En cas de conflit relatif à la communication de données, l’assurance militaire tranche
 par une décision incidente.
 Art. 3560
-
-56
-57
-58
-59
-60
-
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Anciennement art. 35. Abrogé par le ch. I de l'O du 11 sept. 2002 (RO 2002 3937).
-Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2919).
-RS 172.041.0
-Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2919).
-
-15
-
-833.11
-
-Assurance militaire
 
 Section 561
 Tâches et organisation de l’Office fédéral de l’assurance militaire
@@ -1033,13 +1026,10 @@ militaire.
 2 Lorsque des demandes d’indemnité concernant des affections causées à des civils
 
 sont, conformément à la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire62, à la charge de la Confédération, l’office élucide les faits pour le Département fédéral de la défense, de la protection de la population et des sports et, le cas
+militaire62, à la charge de la Confédération, l’office élucide les faits pour le département fédéral de la défense, de la protection de la population et des sports et, le cas
 échéant, procède à l’appréciation médicale. Les dispositions de procédure du droit
 de l’assurance militaire sont applicables.63
-3 L’office gère une clinique à Novaggio, qui assure l’examen, le traitement et la
-réadaptation des assurés de l’assurance militaire et des patients civils.
-4 La clinique fournit en outre des prestations de service à l’armée dans les limites de
-ses attributions.
+3 et 4 ...64
 
 Art. 35b
 
@@ -1047,11 +1037,33 @@ Organisation
 
 1 L’office est décentralisé et gère des unités administratives sises à Berne, Genève,
 
-Saint-Gall et Bellinzone, ainsi que la Clinique fédérale de réadaptation de
-Novaggio.64
-2 ...65
+Saint-Gall et Bellinzone. 65
+2 ...66
 
-Section 666
+60
+61
+62
+63
+64
+65
+66
+
+16
+
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2919).
+Introduit par le ch. I de l’O du 6 juin 1994 (RO 1994 1400).
+RS 510.10
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
+Abrogés par le ch. I de l'O du 25 juin 2003 (RO 2003 1997).
+Nouvelle teneur selon le ch. I de l'O du 25 juin 2003 (RO 2003 1997).
+Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3937).
+
+833.11
+
+Ordonnance
+
+Section 667
 
 Dispositions finales
 
@@ -1059,58 +1071,35 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 196467 sur l’assurance militaire et l’arrêté du Conseil
-fédéral du 8 mai 196868 mettant les civils au bénéfice de l’assurance militaire sont
+L’ordonnance du 20 mars 196468 sur l’assurance militaire et l’arrêté du Conseil fédéral du 8 mai 196869 mettant les civils au bénéfice de l’assurance militaire sont
 abrogés.
-
-61
-62
-63
-64
-65
-66
-67
-68
-
-16
-
-Introduit par le ch. I de l’O du 6 juin 1994 (RO 1994 1400).
-RS 510.10
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2751).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2751).
-Abrogé par le ch. I de l'O du 11 sept. 2002 (RO 2002 3937).
-Anciennement section 5.
-[RO 1964 258, 1971 994, 1983 1826, 1992 2100]
-[RO 1968 630, 1979 14]
-
-833.11
-
-Ordonnance
-
 Art. 37
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 28 octobre 199269 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée comme il suit:
+1. L’ordonnance du 28 octobre 199270 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée comme il suit:
 Art. 5 et 7
 Abrogés
-2. L’ordonnance du 22 février 198970 sur l’engagement de personnel dans des
-actions de maintien de la paix et de bons offices est modifiée comme il suit:
+2. L’ordonnance du 22 février 198971 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices est modifiée comme il suit:
 Art. 8, al. 1 et 3
 ...
-Art. 3871
+Art. 3872
 Art. 39
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
+67
+68
 69
 70
 71
+72
 
+Anciennement section 5.
+[RO 1964 258, 1971 994, 1983 1826, 1992 2100]
+[RO 1968 630, 1979 14]
 [RO 1992 2101. RO 1994 2485 art. 6]
 [RO 1989 350. RO 1996 1343 art. 25 let. a]
 Abrogé par le ch. I de l’O du 19 nov. 1997 (RO 1997 2751).
