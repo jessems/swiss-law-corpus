@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2001-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20011201-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 4 dicembre 2001)
+del 7 dicembre 1998 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -197,9 +197,9 @@ Accordo sull’utilizzazione di quote di contingente doganale
 ritto a una quota di contingente doganale affinché l’importazione di prodotti agricoli
 da parte dell’avente diritto a una quota di contingente doganale sia addebitata alla
 quota di contingente doganale del titolare.
-2 L’accordo sull’utilizzazione deve avvenire prima dell’accettazione della dichiarazione doganale e deve essere annunciato per scritto all’Ufficio federale prima delle
-operazioni di sdoganamento.
+2 L’accordo sull’utilizzazione deve avvenire prima dell’accettazione della dichiarazione doganale e deve essere annunciato per scritto dal titolare di una quota di contingente doganale all’Ufficio federale prima delle operazioni di sdoganamento.7
 3 Nella dichiarazione doganale occorre riportare il numero di PGI della persona
+
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
 (cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere importato il prodotto agricolo, conformemente al capoverso 3.
@@ -212,6 +212,10 @@ Pubblicazione
 
 rapporto concernente i provvedimenti tariffali.
 2 Sono pubblicati:
+
+7
+
+4
 
 a.
 
@@ -235,20 +239,20 @@ e.
 il tipo e il quantitativo di prodotti agricoli effettivamente importati entro una
 quota di contingente doganale.
 
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2583).
+
+Importazione di prodotti agricoli
+
+916.01
+
 Sezione 2: Vendita all’asta
 Art. 16
 
 Bando
 
 L’Ufficio federale pubblica il bando della vendita all’asta sul Foglio ufficiale svizzero di commercio.
-
-4
-
-Importazione di prodotti agricoli
-
 Art. 17
-
-916.01
 
 Offerte
 
@@ -297,6 +301,12 @@ Pubblicazione dell’attribuzione
 L’attribuzione delle quote di contingente doganale è pubblicata sul Foglio ufficiale
 svizzero di commercio.
 
+5
+
+916.01
+
+Agricoltura
+
 Sezione 3: Prestazione all’interno del Paese
 Art. 21
 1 La prestazione all’interno del Paese è il ritiro di prodotti agricoli svizzeri dello
@@ -305,13 +315,6 @@ stesso tipo, di qualità commerciale, durante un periodo prestabilito.
 2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agricoli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
 presso il produttore sono disciplinate nelle ordinanze concernenti l’importazione di
 prodotti specifici.
-
-5
-
-916.01
-
-Agricoltura
-
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
 incaricato della vigilanza.
@@ -330,20 +333,14 @@ Capitolo 4:
 Eccezioni all’obbligo del permesso d’importazione,
 margini di tolleranza
 Sezione 1: Prodotti agricoli senza contingente doganale
-Art. 237
+Art. 238
 
 Spedizioni
 
 I prodotti agricoli per i quali non è previsto un contingente doganale possono essere
 importati senza PGI fino a concorrenza di 20 kg lordi o 20 l. L’eccezione non concerne le spedizioni di prodotti della voce doganale ex 1209.9100.
-Art. 24
 
-Traffico viaggiatori e di confine
-
-Nel traffico viaggiatori e di confine i prodotti agricoli destinati ad uso privato sono
-esenti da PGI.
-
-7
+8
 
 6
 
@@ -352,7 +349,14 @@ Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1o mar. 2000
 
 Importazione di prodotti agricoli
 
+Art. 24
+
 916.01
+
+Traffico viaggiatori e di confine
+
+Nel traffico viaggiatori e di confine i prodotti agricoli destinati ad uso privato sono
+esenti da PGI.
 
 Sezione 2: Prodotti agricoli con contingente doganale
 Art. 25
@@ -392,9 +396,9 @@ b.
 
 all’ADC senza computo nel contingente nelle quantità di cui all’allegato 6.
 
-2 L’articolo 9a capoverso 1 lettera a dell’ordinanza del 10 luglio 19268 sulle dogane
+2 L’articolo 9a capoverso 1 lettera a dell’ordinanza del 10 luglio 19269 sulle dogane
 
-e l’articolo 1 del decreto del Consiglio federale del 9 maggio 19679 concernente
+e l’articolo 1 del decreto del Consiglio federale del 9 maggio 196710 concernente
 agevolazioni tributarie nel traffico viaggiatori non si applicano alle merci soggette a
 dazio doganale secondo l’aliquota di dazio fuori contingente.
 Art. 27
@@ -405,15 +409,8 @@ D’intesa con il Dipartimento federale delle finanze (Amministrazione federale 
 dogane) il Dipartimento federale dell’economia (DFE) può modificare gli allegati 5
 e 6.
 
-Capitolo 5: Rilevazione dei dati, tasse e provvedimenti di salvaguardia
-Sezione 1: Rilevazione dei dati necessari
-Art. 28
-1 Nella misura in cui l’applicazione della normativa in materia di importazione di
-
-prodotti agricoli o il rispetto di impegni internazionali lo richiedano, produttori,
-spedizionieri, magazzinieri, addetti alla trasformazione, commercianti, grossisti,
-dettaglianti, importatori, mittenti della merce, le loro organizzazioni nonché gli uf8
 9
+10
 
 RS 631.01
 RS 631.251.1
@@ -424,12 +421,19 @@ RS 631.251.1
 
 Agricoltura
 
-fici centrali possono essere consultati per la rilevazione e la notifica di dati relativi
+Capitolo 5: Rilevazione dei dati, tasse e provvedimenti di salvaguardia
+Sezione 1: Rilevazione dei dati necessari
+Art. 28
+1 Nella misura in cui l’applicazione della normativa in materia di importazione di
+
+prodotti agricoli o il rispetto di impegni internazionali lo richiedano, produttori,
+spedizionieri, magazzinieri, addetti alla trasformazione, commercianti, grossisti,
+dettaglianti, importatori, mittenti della merce, le loro organizzazioni nonché gli uffici centrali possono essere consultati per la rilevazione e la notifica di dati relativi
 alla situazione del mercato.
 2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
 Sezione 2: Tasse
-Art. 2910
+Art. 2911
 Obbligo di versare le tasse
 Lo scarico di importazioni con PGI sottostà al versamento di una tassa; per scarico si
 intende ogni singolo lotto sdoganato.
@@ -437,31 +441,22 @@ Art. 30
 
 Disposizioni generali
 
-Sono applicabili per analogia le disposizioni generali dell’ordinanza sulle tasse dell’UFAG del 7 dicembre 199811.
+Sono applicabili per analogia le disposizioni generali dell’ordinanza sulle tasse dell’UFAG del 7 dicembre 199812.
 Art. 31
 
 Aliquote di tassa
 
 Le aliquote di tassa sono stabilite nell’allegato 7.
-Art. 3212
+Art. 3213
 
 Sezione 3: Provvedimenti di salvaguardia
 Art. 33
 1 D’intesa con il Dipartimento federale delle finanze (Amministrazione federale
 delle dogane) il DFE adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
-2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
-federale, il DFE decide dell’applicazione.
-3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile ri-
 
-correre alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni
-relative all’accesso al mercato effettivamente accordato e i dati statistici necessari
-non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche
-riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti agricoli
-analoghi.
-
-10
 11
 12
+13
 
 8
 
@@ -474,6 +469,15 @@ Importazione di prodotti agricoli
 
 916.01
 
+2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
+federale, il DFE decide dell’applicazione.
+3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile ri-
+
+correre alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni
+relative all’accesso al mercato effettivamente accordato e i dati statistici necessari
+non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche
+riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti agricoli
+analoghi.
 4 Per tenere conto delle particolarità di prodotti agricoli deperibili e di stagione, nei
 
 loro confronti possono essere applicati periodi di calcolo più corti.
@@ -511,7 +515,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 Agricoltura
 
-Allegato 113
+Allegato 114
 (art. 5)
 
 Elenco delle aliquote di dazio applicabili all’importazione
@@ -522,13 +526,10 @@ Entrata in vigore: 1o gennaio 2000
 1. Disciplinamento del mercato; animali vivi della specie equina
 Voce di tariffa
 
-0101 1993
-.
+0101. 1993
 1994
 
-Aliquota
-di dazio
-per capo
+Aliquota di dazio per capo
 [1]
 (Fr.)
 
@@ -552,9 +553,7 @@ Voce di tariffa
 0104. 1010
 2010
 
-Aliquota
-di dazio
-per capo
+Aliquota di dazio per capo
 [1]
 (Fr.)
 
@@ -571,13 +570,14 @@ Testo complementare
 [1] In corsivo e grassetto le aliquote di dazio
 che divergono dalla tariffa generale
 
-13
+14
 
 10
 
 Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato giusta il
 n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000
-(RU 2000 2838) e del 23 nov. 2001 (RU 2001 2888).
+(RU 2000 2838), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e il n. I dell’O
+dell’UFAG del 17 dic. 2001 (RU 2001 3548).
 
 916.01
 
@@ -1378,20 +1378,20 @@ lordi
 1999 935.00
 2010 375.00
 2090 1190.00
-9011 146.00
-9012 146.00
-9019 146.00
-9031
+9911 146.00
+9912 146.00
+9919 146.00
+9931
 30.00
-9041
+9941
 30.00
-9051
+9951
 30.00
-9061
+9961
 30.00
-9071
+9971
 30.00
-9081
+9981
 30.00
 0039
 0.50
@@ -1691,13 +1691,6 @@ per
 4. Disciplinamento del mercato: latticini
 Voce di tariffa
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
 0401. 3020
 0402. 2120
 2920
@@ -1718,6 +1711,11 @@ ex
 9091
 ex
 9091
+
+Aliquota di dazio per
+100 kg lordi
+[1]
+(Fr.)
 
 1340.00
 1340.00
@@ -1917,7 +1915,6 @@ lordi
 9091
 9099
 0603. 1091
-0604. 1010
 
 38.10
 39.00
@@ -1940,7 +1937,6 @@ lordi
 22.00
 19.60
 6.00
-0.00
 
 Quote doganali
 a destinazione
@@ -1987,8 +1983,6 @@ per
 7.00 31.8
 5.00 25.5
 5.00 83.3
-–
-–
 
 [2]
 [2]
@@ -2011,7 +2005,6 @@ per
 [2]
 [2]
 [2]
-–
 
 33.10
 34.00
@@ -2034,7 +2027,6 @@ per
 15.00
 14.60
 1.00
-–
 
 86.9
 87.2
@@ -2057,9 +2049,7 @@ per
 68.2
 74.5
 16.7
-–
 
-PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -2090,6 +2080,7 @@ Agricoltura
 
 Voce di tariffa
 
+0604. 1010
 9111
 9119
 9190
@@ -2126,11 +2117,15 @@ per
 (%)
 
 0.00
+0.00
 5.00
 0.00
 0.00
 0.00
 
+–
+–
+–
 –
 –
 –
@@ -2146,16 +2141,19 @@ per
 –
 
 –
+–
 0.00
 –
 –
 –
 
 –
+–
 0.0
 –
 –
 
+PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -2539,15 +2537,17 @@ PGI non necessario
 [1] In corsivo e grassetto le aliquote di dazio che divergono dalla tariffa generale
 [2] A favore del fondo fitosanitario (art. 157 LAgr)
 
-17
-
-916.01
-
-Agricoltura
-
 10. Disciplinamento del mercato: ortaggi e legumi freschi
 (sistema delle 2 fasi)
 Voce di tariffa
+
+Aliquota di dazio per
+100 kg lordi
+[1]
+
+Testo complementare
+
+(Fr.)
 
 ex 0702.
 ex
@@ -2556,6 +2556,47 @@ ex
 ex 0703.
 ex
 ex
+
+0019
+0029
+0039
+0099
+1029
+1039
+1059
+
+600.00
+150.00
+150.00
+150.00
+250.00
+200.00
+100.00
+
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+
+17
+
+916.01
+
+Agricoltura
+
+Voce di tariffa
+
+Aliquota di dazio per
+100 kg lordi
+[1]
+
+Testo complementare
+
+(Fr.)
+
 ex
 ex
 ex
@@ -2598,16 +2639,20 @@ ex
 ex 0708.
 ex
 ex
+ex
+ex 0709.
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
 
 18
 
-0019
-0029
-0039
-0099
-1029
-1039
-1059
 1069
 1079
 9019
@@ -2650,134 +2695,6 @@ ex
 1019
 1029
 2049
-
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
-600.00
-150.00
-150.00
-150.00
-250.00
-200.00
-100.00
-96.00
-96.00
-130.00
-130.00
-120.00
-100.00
-100.00
-100.00
-100.00
-120.00
-100.00
-150.00
-150.00
-150.00
-150.00
-100.00
-400.00
-400.00
-400.00
-400.00
-400.00
-200.00
-250.00
-250.00
-250.00
-350.00
-350.00
-100.00
-250.00
-120.00
-150.00
-100.00
-200.00
-350.00
-200.00
-150.00
-350.00
-100.00
-100.00
-250.00
-200.00
-250.00
-
-Testo complementare
-
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-
-Importazione di prodotti agricoli
-
-Voce di tariffa
-
-ex
-ex 0709.
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
 2099
 2019
 3019
@@ -2790,16 +2707,49 @@ ex
 9039
 9049
 9059
-9069
-9079
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
+96.00
+96.00
+130.00
+130.00
+120.00
+100.00
+100.00
+100.00
+100.00
+120.00
+100.00
+150.00
+150.00
+150.00
+150.00
+100.00
+400.00
+400.00
+400.00
+400.00
+400.00
+200.00
+250.00
+250.00
+250.00
+350.00
+350.00
+100.00
+250.00
+120.00
+150.00
+100.00
+200.00
+350.00
+200.00
+150.00
+350.00
+100.00
+100.00
+250.00
+200.00
+250.00
 200.00
 480.00
 150.00
@@ -2812,13 +2762,49 @@ lordi
 150.00
 300.00
 130.00
-150.00
-700.00
 
-916.01
-
-Testo complementare
-
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 dal 4 luglio al 9 settembre
@@ -2830,6 +2816,30 @@ periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
+
+916.01
+
+Importazione di prodotti agricoli
+
+Voce di tariffa
+
+Aliquota di dazio per
+100 kg lordi
+[1]
+
+Testo complementare
+
+(Fr.)
+
+ex
+ex
+
+9069
+9079
+
+150.00
+700.00
+
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 
@@ -2870,87 +2880,51 @@ ex
 3020
 0809. 4012
 4013
-
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
-2.00
-2.00
-140.00
-5.00
-5.00
-140.00
-2.00
-2.00
-120.00
-5.00
-5.00
-120.00
-3.00
-3.00
-200.00
-5.00
-5.00
-200.00
-3.00
-3.00
-200.00
-4.00
-4.00
-3.00
-3.00
-
-Testo complementare
-
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-periodo d’approvvigionamento completo
-
-19
-
-916.01
-
-Agricoltura
-
-Voce di tariffa
-
 ex
-0809.
-ex
-ex 0810.
-ex 0810.
-ex 0810.
-0810.
-0810.
-
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
 4014
 4015
-4092
+0809. 4092
 4093
+ex
 4094
 4095
-1019
-2019
-2029
-3010
+ex 0810. 1019
+ex 0810. 2019
+ex 0810. 2029
+0810. 3010
 3011
-3020
+0810. 3020
 
+Aliquota di dazio
+per 100 kg lordi
+[1]
+(Fr.)
+
+2.00
+2.00
+140.00
+5.00
+5.00
+140.00
+2.00
+2.00
+120.00
+5.00
+5.00
+120.00
+3.00
+3.00
+200.00
+5.00
+5.00
+200.00
+3.00
+3.00
+200.00
+4.00
+4.00
+3.00
+3.00
 102.00
 3.00
 10.00
@@ -2967,6 +2941,14 @@ lordi
 Testo complementare
 
 periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+periodo d’approvvigionamento completo
+
+periodo d’approvvigionamento completo
 
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
@@ -2975,13 +2957,17 @@ periodo d’approvvigionamento completo
 
 [1] In corsivo e grassetto le aliquote di dazio che divergono dalla tariffa generale
 
+19
+
+916.01
+
+Agricoltura
+
 12. Disciplinamento del mercato: frutta per sidro e prodotti di frutta
 Voce di tariffa
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+Aliquota di dazio
+per 100 kg lordi
 [1]
 (Fr.)
 
@@ -3008,31 +2994,6 @@ e semi oleosi
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -3042,86 +3003,6 @@ di dazio
 0713.3212
 0713.3311
 0713.3392
-
-16.00
-15.00
-15.00
-4.85
-15.00
-0.35
-1.40
-14.00
-4.85
-
-0508.0091
-0708.9010
-0713.1012
-0713.2011
-0713.2092
-0713.3191
-0713.3213
-0713.3312
-0713.3911
-
-14.00
-15.00
-1.50
-15.00
-4.85
-14.00
-1.25
-1.40
-14.00
-
-0511.9110
-0709.9091
-0713.1013
-0713.2012
-0713.3111
-0713.3192
-0713.3291
-0713.3313
-0713.3912
-
-0.00
-27.00
-1.25
-1.50
-14.00
-4.85
-14.00
-1.25
-1.40
-
-0511.9911
-0712.9070
-0713.1091
-0713.2013
-0713.3112
-0713.3211
-0713.3292
-0713.3391
-0713.3913
-
-15.00
-27.00
-15.00
-0.35
-1.40
-14.00
-4.85
-14.00
-1.25
-
-20
-
-916.01
-
-Importazione di prodotti agricoli
-
-Voce di
-tariffa
-
 0713.3991
 0713.4013
 0713.5013
@@ -3148,16 +3029,195 @@ tariffa
 1008.9061
 1102.1011
 1102.3012
+
+20
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+16.00 0508.0091
+15.00 0708.9010
+15.00 0713.1012
+4.85 0713.2011
+15.00 0713.2092
+0.35 0713.3191
+1.40 0713.3213
+14.00 0713.3312
+4.85 0713.3911
+14.00 0713.3992
+0.35 0713.4091
+1.40 0713.5014
+15.00 0713.9012
+4.85 0714.1010
+10.00 0802.2120
+10.00 0802.3120
+8.00 0813.4092
+8.00 0813.5092
+3.35 1001.1040
+28.35 1001.9040
+28.35 1002.0040
+0.95 1003.0030
+49.00 1003.0070
+0.95 1004.0031
+1.50 * 1005.1000
+43.90 1005.9030
+10.00 1006.2010
+13.00 1006.4010
+16.00 1007.0040
+0.35 1008.2010
+0.95 1008.3030
+28.35 1008.9031
+20.00 1008.9071
+23.00 * 1102.1031
+20.00 1102.3021
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+14.00 0511.9110
+15.00 0709.9091
+1.50 0713.1013
+15.00 0713.2012
+4.85 0713.3111
+14.00 0713.3192
+1.25 0713.3291
+1.40 0713.3313
+14.00 0713.3912
+4.85 0713.4011
+14.00 0713.4092
+0.35 0713.5091
+1.50 0713.9013
+23.00 0714.2010
+6.15 0802.2210
+4.40 0802.3210
+8.00 0813.5012
+15.00 0901.9011
+22.00 * 1001.1050
+22.00 * 1001.9050
+19.00 * 1002.0050
+11.50 1003.0040
+23.00 1003.0080
+3.00 * 1004.0039
+49.00 1005.9010
+25.00 * 1005.9040
+0.95 1006.2020
+3.35 1006.4020
+0.50 1008.1010
+0.95 1008.2030
+16.00 1008.3040
+20.00 * 1008.9032
+0.60 1101.0012
+20.00 * 1102.2012
+20.00 1102.9012
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+0.00 0511.9911
+25.00 * 0712.9070
+1.25 0713.1091
+1.50 0713.2013
+14.00 0713.3112
+4.85 0713.3211
+14.00 0713.3292
+1.25 0713.3391
+1.40 0713.3913
+14.00 0713.4012
+4.85 0713.5012
+14.00 0713.5092
+0.35 0713.9091
+20.00 0714.9010
+13.00 0802.2220
+13.00 0802.3220
+15.00 0813.5021
+1.00 1001.1011
+2.20 * 1001.9011
+2.20 * 1002.0011
+1.90 * 1003.0010
+0.70 1003.0061
+3.45 1004.0010
+43.90 1004.0040
+0.85 1005.9021
+2.50 * 1006.1010
+11.00 1006.3010
+17.00 1007.0010
+0.95 1008.1030
+3.00 1008.2040
+0.50 1008.9013
+2.00 * 1008.9041
+27.00 * 1101.0031
+28.00 * 1102.2021
+23.00 * 1102.9021
+
+Aliquota
+di dazio
+[1]
+
+15.00
+25.00 *
+15.00
+0.35
+1.40
+14.00
+4.85
+14.00
+1.25
+1.40
+14.00
+4.85
+15.00
+18.00
+6.15
+4.40
+15.00
+11.90
+46.00
+61.00
+56.50
+13.10
+48.00
+6.00 *
+11.25 *
+0.95
+3.35
+0.95
+12.00
+0.10
+62.00
+0.95
+24.00 *
+28.00 *
+25.00
+
+916.01
+
+Importazione di prodotti agricoli
+
+Voce di
+tariffa
+
 1102.9031
 1103.1192
-1103.1320
 1103.1912
-1103.2120
-1103.2992
-1104.1220
+1103.1932
+1103.2012
+1103.2092
+1104.1912
 1104.1993
-1104.2230
-1104.2912
+1104.2320
+1104.2923
 1104.2993
 1104.3039
 1104.3093
@@ -3175,8 +3235,34 @@ tariffa
 1203.0021
 1203.0027
 1204.0024
-1205.0021
-1205.0027
+1205.1021
+1205.1027
+1205.1054
+1205.9021
+1205.9027
+1205.9054
+1206.0021
+1206.0027
+1206.0054
+1207.1021
+1207.1027
+1207.2024
+1207.3021
+1207.3027
+1207.4024
+1207.5021
+1207.5027
+1207.6024
+1207.9113
+1207.9117
+1207.9924
+1207.9993
+1207.9997
+1209.2911
+1209.9991
+1212.9911
+1214.1010
+1501.0012
 
 Aliquota
 di dazio
@@ -3185,45 +3271,19 @@ di dazio
 Voce di
 tariffa
 
-14.00 0713.3992
-0.35 0713.4091
-1.40 0713.5014
-15.00 0713.9012
-4.85 0714.1010
-10.00 0802.2120
-10.00 0802.3120
-8.00 0813.4092
-8.00 0813.5092
-3.35 1001.1040
-28.35 1001.9040
-28.35 1002.0040
-0.95 1003.0030
-49.00 1003.0070
-0.95 1004.0031
-2.00 * 1005.1000
-43.90 1005.9030
-10.00 1006.2010
-13.00 1006.4010
-16.00 1007.0040
-0.35 1008.2010
-0.95 1008.3030
-28.35 1008.9031
-20.00 1008.9071
-25.00 1102.1031
-20.00 1102.3021
 25.00 1103.1111
-29.00 * 1103.1210
-32.00 1103.1410
-26.00 1103.1991
-29.00 * 1103.2911
-28.00 1104.1110
-19.00 * 1104.1911
-32.00 1104.2110
-15.00 * 1104.2310
-28.00 * 1104.2921
+27.00 * 1103.1310
+24.00 * 1103.1921
+21.00 1103.1991
+27.00 * 1103.2021
+28.00 1104.1210
+27.00 * 1104.1921
+32.00 1104.2210
+30.00 * 1104.2911
+8.00 1104.2931
 30.00 1104.3011
 92.60 1104.3070
-22.00 1105.1021
+22.50 * 1105.1021
 25.00 1106.3010
 10.35 1107.1094
 10.35 1107.2094
@@ -3238,8 +3298,34 @@ tariffa
 0.90 1203.0023
 0.90 1204.0010
 43.45 1204.0026
-0.10 1205.0023
-0.10 1205.0040
+0.10 1205.1023
+0.10 1205.1040
+53.60 1205.1056
+0.10 1205.9023
+0.10 1205.9040
+53.60 1205.9056
+1.10 1206.0023
+1.10 1206.0040
+60.20 1206.0056
+1.25 1207.1023
+1.25 1207.2010
+21.80 1207.2026
+0.10 1207.3023
+0.10 1207.4010
+65.15 1207.4026
+0.10 1207.5023
+0.10 1207.6010
+29.00 1207.6026
+0.10 1207.9114
+0.10 1207.9921
+43.45 1207.9925
+0.10 1207.9994
+0.10 1208.1010
+19.00 1209.2912
+24.00 1212.1091
+17.00 1212.9991
+11.00 1214.9011
+0.00 1501.0013
 
 Aliquota
 di dazio
@@ -3248,42 +3334,16 @@ di dazio
 Voce di
 tariffa
 
-4.85 0713.4011
-14.00 0713.4092
-0.35 0713.5091
-1.50 0713.9013
-23.00 0714.2010
-6.15 0802.2210
-4.40 0802.3210
-8.00 0813.5012
-15.00 0901.9011
-24.00 * 1001.1050
-24.00 * 1001.9050
-21.00 1002.0050
-11.50 1003.0040
-23.00 1003.0080
-4.00 * 1004.0039
-49.00 1005.9010
-27.00 1005.9040
-0.95 1006.2020
-3.35 1006.4020
-0.50 1008.1010
-0.95 1008.2030
-16.00 1008.3040
-22.00 1008.9032
-0.60 1101.0012
-22.00 1102.2012
-20.00 1102.9012
 4.85 1103.1112
-10.35 1103.1220
-4.85 1103.1420
+4.85 1103.1320
+10.35 1103.1922
 10.35 1103.1993
-38.00 1103.2912
-10.35 1104.1120
-37.00 1104.1912
-10.35 1104.2130
-10.35 1104.2320
-10.35 1104.2923
+38.00 1103.2022
+10.35 1104.1220
+10.35 1104.1922
+10.35 1104.2230
+37.00 1104.2912
+10.35 1104.2933
 80.25 1104.3012
 22.00 1104.3081
 17.00 1105.2021
@@ -3301,8 +3361,34 @@ tariffa
 84.70 1203.0024
 4.00 1204.0021
 0.10 1204.0027
-53.60 1205.0024
-8.00 1205.0051
+53.60 1205.1024
+6.00 * 1205.1051
+0.10 1205.1057
+53.60 1205.9024
+6.00 * 1205.9051
+0.10 1205.9057
+60.00 1206.0024
+1.50 1206.0041
+1.10 1206.0057
+62.20 1207.1024
+6.00 1207.2021
+0.10 1207.2027
+65.15 1207.3024
+15.00 1207.4021
+0.10 1207.4027
+29.00 1207.5024
+6.00 1207.6021
+0.10 1207.6027
+57.90 1207.9115
+13.00 1207.9922
+0.10 1207.9926
+72.80 1207.9995
+14.00 1208.9010
+1.90 1209.9911
+0.00 * 1212.2010
+19.00 1213.0091
+11.00 1214.9019
+21.00 1501.0022
 
 Aliquota
 di dazio
@@ -3311,42 +3397,16 @@ di dazio
 Voce di
 tariffa
 
-14.00 0713.4012
-4.85 0713.5012
-14.00 0713.5092
-0.35 0713.9091
-20.00 0714.9010
-13.00 0802.2220
-13.00 0802.3220
-15.00 0813.5021
-1.00 1001.1011
-2.40 * 1001.9011
-2.40 * 1002.0011
-2.10 1003.0010
-0.70 1003.0061
-3.45 1004.0010
-43.90 1004.0040
-0.85 1005.9021
-2.70 1006.1010
-11.00 1006.3010
-17.00 1007.0010
-0.95 1008.1030
-3.00 1008.2040
-0.50 1008.9013
-2.20 1008.9041
-29.00 * 1101.0031
-30.00 1102.2021
-25.00 1102.9021
-29.00 * 1103.1191
-15.00 * 1103.1310
-21.00 1103.1911
-28.00 1103.2110
-26.00 1103.2991
-28.00 1104.1210
-29.00 * 1104.1991
-24.00 1104.2210
-32.00 1104.2911
-8.00 1104.2991
+27.00 * 1103.1191
+30.00 * 1103.1911
+13.00 * 1103.1931
+28.00 1103.2011
+24.00 * 1103.2091
+17.00 * 1104.1911
+28.00 1104.1991
+13.00 * 1104.2310
+26.00 * 1104.2921
+24.00 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3363,49 +3423,49 @@ tariffa
 1.20 1203.0010
 78.95 1203.0026
 0.10 1204.0023
-0.10 1205.0010
-46.35 1205.0026
-0.10 1205.0053
+0.10 1205.1010
+46.35 1205.1026
+0.10 1205.1053
+0.10 1205.9010
+46.35 1205.9026
+0.10 1205.9053
+0.10 1206.0010
+51.25 1206.0026
+1.20 1206.0053
+1.20 1207.1010
+55.05 1207.1026
+0.10 1207.2023
+0.10 1207.3010
+57.90 1207.3026
+0.10 1207.4023
+0.10 1207.5010
+21.80 1207.5026
+0.10 1207.6023
+0.10 1207.9111
+50.70 1207.9116
+0.10 1207.9923
+0.10 1207.9991
+65.55 1207.9996
+16.00 1209.1010
+22.00 1209.9912
+8.00 1212.9110
+0.00 1213.0099
+9.00 1404.9010
+0.00 1501.0023
 
 Aliquota
 di dazio
 [1]
 
-1.40
-14.00
-4.85
-15.00
-18.00
-6.15
-4.40
-15.00
-11.90
-46.00
-61.00
-56.50
-13.10
-48.00
-8.00 *
-12.15
-0.95
-3.35
-0.95
-12.00
-0.10
-62.00
-0.95
-26.00 *
-30.00
-25.00
+38.00
 38.00
 4.85
-38.00
+37.00
+10.35
 37.00
 10.35
 10.35
 10.35
-10.35
-37.00
 10.35
 34.60
 10.35
@@ -3423,310 +3483,12 @@ di dazio
 15.00
 0.85
 50.70
-8.00
+6.00 *
 0.10
 60.80
-
-21
-
-916.01
-
-Voce di
-tariffa
-
-1205.0054
-1206.0021
-1206.0027
-1206.0054
-1207.1021
-1207.1027
-1207.2024
-1207.3021
-1207.3027
-1207.4024
-1207.5021
-1207.5027
-1207.6024
-1207.9113
-1207.9117
-1207.9215
-1207.9913
-1207.9917
-1209.2911
-1209.9991
-1212.9911
-1214.1010
-1501.0012
-1502.0011
-1504.1091
-1505.9010
-1507.1010
-1508.9011
-1510.0010
-1512.1110
-1512.2910
-1513.2110
-1514.9010
-1515.2910
-1515.5020
-1516.1010
-1518.0011
-1702.3033
-1703.9091
-2102.2011
-2301.1019
-2302.2019
-2302.4022
-2303.1018
-2305.0010
-2306.4010
-2306.9010
-2308.9022
-2309.9081
-3505.2010
-3823.1210
-3824.9091
-
-Agricoltura
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-53.60 1205.0056
-1.10 1206.0023
-1.10 1206.0040
-60.20 1206.0056
-1.25 1207.1023
-1.25 1207.2010
-21.80 1207.2026
-0.10 1207.3023
-0.10 1207.4010
-65.15 1207.4026
-0.10 1207.5023
-0.10 1207.6010
-29.00 1207.6026
-0.10 1207.9114
-0.10 1207.9211
-43.45 1207.9216
-0.10 1207.9914
-0.10 1208.1010
-19.00 1209.2912
-24.00 1212.1091
-17.00 1212.9991
-11.00 1214.9011
-0.00 1501.0013
-0.00 1502.0012
-0.00 1504.2010
-19.00 1506.0011
-0.00 1507.9011
-40.00 1508.9091
-0.00 1511.1010
-0.00 1512.1911
-16.00 1513.1110
-3.00 * 1513.2911
-16.00 1515.1110
-40.00 1515.3010
-40.00 1515.6010
-6.00 1516.2010
-20.00 1518.0081
-0.00 1702.4011
-0.00 1802.0010
-0.00 2102.2021
-27.00 2301.2010
-17.00 2302.3021
-13.00 2302.5010
-0.00 2303.2010
-10.00 2306.1010
-6.00 2306.5010
-2.00 2308.1010
-12.00 * 2308.9028
-162.00 2309.9082
-25.00 3506.9910
-17.00 3823.1910
-28.00
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-0.10 1205.0057
-60.00 1206.0024
-1.50 * 1206.0041
-1.10 1206.0057
-62.20 1207.1024
-6.00 1207.2021
-0.10 1207.2027
-65.15 1207.3024
-15.00 1207.4021
-0.10 1207.4027
-29.00 1207.5024
-6.00 1207.6021
-0.10 1207.6027
-57.90 1207.9115
-13.00 1207.9213
-0.10 1207.9217
-72.80 1207.9915
-14.00 1208.9010
-1.90 1209.9911
-4.00 1212.2010
-19.00 1213.0091
-11.00 1214.9019
-21.00 1501.0022
-0.00 1502.0019
-0.00 1504.3010
-0.00 1506.0012
-45.00 1507.9091
-16.00 1509.1010
-8.00 1511.9011
-26.00 1512.1991
-2.00 1513.1911
-28.00 1513.2991
-0.00 1515.1910
-0.00 1515.4010
-0.00 1515.9011
-29.00 1517.1010
-16.00 1518.0098
-0.00 1702.6022
-0.00 1905.9021
-0.00 2103.3011
-0.00 2302.1010
-13.00 2302.3022
-13.00 2303.1011
-12.00 * 2303.3010
-1.00 2306.2010
-11.00 2306.6010
-17.00 2308.9011
-10.00 2309.9011
-20.00 2309.9089
-25.00 3809.1010
-21.00 3824.1010
-
+6.00 *
 0.10
-51.25
-1.20
-1.20
-55.05
-0.10
-0.10
-57.90
-0.10
-0.10
-21.80
-0.10
-0.10
-50.70
-0.10
-0.10
-65.55
-16.00
-22.00
-8.00
-0.00
-9.00
-0.00
-21.00
-0.00
-13.00
-21.00
-0.00
-15.00
-2.00
-35.00
-16.00
-40.00
-0.00
-0.00
-9.00
-19.00
-0.00
-6.00
-18.00
-13.00
-13.00
-0.00
-26.00
-0.00
-15.00
-0.00
-20.00
-20.00
-31.00
-28.00
-
-1206.0010
-1206.0026
-1206.0053
-1207.1010
-1207.1026
-1207.2023
-1207.3010
-1207.3026
-1207.4023
-1207.5010
-1207.5026
-1207.6023
-1207.9111
-1207.9116
-1207.9214
-1207.9911
-1207.9916
-1209.1110
-1209.9912
-1212.9110
-1213.0099
-1404.9010
-1501.0023
-1503.0010
-1505.1010
-1506.0019
-1508.1010
-1509.9010
-1511.9091
-1512.2110
-1513.1991
-1514.1010
-1515.2110
-1515.5011
-1515.9091
-1517.9010
-1702.3021
-1702.9011
-2102.1091
-2301.1011
-2302.2011
-2302.4021
-2303.1012
-2304.0010
-2306.3010
-2306.7010
-2308.9021
-2309.9041
-3505.1010
-3823.1110
-3824.9021
-
-[1] Le nuove aliquote di dazio sono contrassegnate con «*»
-
-22
-
-Aliquota
-di dazio
-[1]
-
+60.80
 0.00
 1.00
 67.45
@@ -3750,6 +3512,161 @@ di dazio
 6.00
 8.00
 21.00
+
+21
+
+916.01
+
+Voce di
+tariffa
+
+Agricoltura
+
+Aliquota
+di dazio
+[1]
+
+1502.0011
+1504.1091
+1505.0091
+1507.1010
+1508.9011
+1510.0010
+1512.1110
+1512.2910
+1513.2110
+1514.1910
+1515.1910
+1515.4010
+1515.9021
+1517.1010
+1518.0098
+1702.6022
+1905.9021
+2103.3011
+2302.1010
+2302.3022
+2303.1011
+2303.3010
+2306.2010
+2306.5010
+2308.0020
+2308.0060
+2309.9082
+3506.9910
+3823.1910
+
+Voce di
+tariffa
+
+0.00 1502.0012
+0.00 1504.2010
+19.00 1506.0011
+0.00 1507.9011
+40.00 1508.9091
+0.00 1511.1010
+0.00 1512.1911
+16.00 1513.1110
+3.00 1513.2911
+16.00 1514.9110
+40.00 1515.2110
+0.00 1515.5011
+0.00 1515.9091
+9.00 1517.9010
+19.00 1702.3021
+0.00 1702.9011
+2.00 * 2102.1091
+18.00 2301.1011
+13.00 2302.2011
+13.00 2302.4021
+0.00 2303.1012
+26.00 2304.0010
+0.00 2306.3010
+11.00 2306.6010
+17.00 2308.0030
+10.00 2309.9011
+20.00 2309.9089
+25.00 3809.1010
+13.00 * 3824.1010
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+0.00 1502.0019
+0.00 1504.3010
+0.00 1506.0012
+45.00 1507.9091
+16.00 1509.1010
+0.00 * 1511.9011
+26.00 1512.1991
+0.00 * 1513.1911
+28.00 1513.2991
+0.00 1514.9910
+0.00 1515.2910
+0.00 1515.5020
+40.00 1516.1010
+9.00 1518.0011
+0.00 1702.3033
+0.00 1703.9091
+0.00 2102.2011
+27.00 2301.1019
+17.00 2302.2019
+13.00 2302.4022
+21.00 2303.1018
+7.00 2305.0010
+11.00 2306.4110
+15.00 2306.7010
+0.00 2308.0040
+20.00 2309.9041
+20.00 3505.1010
+31.00 3823.1110
+28.00 3824.9091
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+21.00 1503.0010
+0.00 1505.0011
+13.00 1506.0019
+21.00 1508.1010
+0.00 1509.9010
+15.00 1511.9091
+2.00 1512.2110
+33.00 * 1513.1991
+16.00 1514.1110
+16.00 1515.1110
+40.00 1515.3010
+40.00 1515.9011
+6.00 1516.2010
+26.00 * 1518.0081
+0.00 1702.4011
+0.00 1802.0010
+0.00 2102.2021
+27.00 2301.2010
+17.00 2302.3021
+13.00 2302.5010
+0.00 2303.2010
+10.00 2306.1010
+6.00 2306.4910
+16.00 2306.9010
+14.00 2308.0050
+0.00 2309.9081
+1.00 * 3505.2010
+17.00 3823.1210
+28.00 3825.9010
+
+Aliquota
+di dazio
+[1]
+
 20.00
 0.00
 34.00
@@ -3757,31 +3674,30 @@ di dazio
 16.00
 5.00
 0.00
-23.00
+21.00 *
 0.00
 0.00
 0.00
-40.00
-9.00
 0.00
-0.00
-0.00
-27.00
-17.00
-13.00
-21.00
-7.00
-11.00
+29.00
 16.00
-14.00
 0.00
-3.00 *
+0.00
+0.00
+0.00
+13.00
+13.00
+10.00 *
+1.00
+6.00
+2.00
+12.00
+162.00
+25.00
 17.00
 26.00
 
-Importazione di prodotti agricoli
-
-916.01
+[1] Le nuove aliquote di dazio sono contrassegnate con «*»
 
 14. Disciplinamento del mercato: cereali per l’alimentazione umana
 Voce di tariffa
@@ -3794,48 +3710,17 @@ Voce di tariffa
 2021
 9021
 9051
-1104. 2120
-2220
+1104. 2220
 2922
+2932
 3089
 1201. 0099
 1202. 1099
-1202. 2099
-1203. 0090
-1204. 0099
-1205. 0031
-1205. 0039
-1205. 0061
-1205. 0069
-1206. 0031
-1206. 0039
-1206. 0061
-1206. 0069
-1207. 1091
-1207. 1099
-1207. 2091
-1207. 2099
-1207. 3091
-1207. 3099
-1207. 4091
-1207. 4099
-1207. 5091
-1207. 5099
-1207. 6091
-1207. 6099
-1207. 9118
-1207. 9119
-1207. 9218
-1207. 9219
-1207. 9918
-1207. 9919
-1212. 9190
-1212. 9919
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+22
+
+Aliquota di dazio
+per 100 kg lordi
 [1]
 (Fr.)
 
@@ -3853,37 +3738,6 @@ lordi
 148.00
 –.10
 –.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-frei
-frei
 
 Testo complementare
 
@@ -3893,13 +3747,135 @@ PGI non necessario
 PGI non necessario
 PGI necessario solo per sementi
 PGI non necessario
+
+916.01
+
+Importazione di prodotti agricoli
+
+Voce di tariffa
+
+1202.
+1203.
+1204.
+1205.
+1205.
+1205.
+1205.
+1206.
+1206.
+1206.
+1206.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1207.
+1212.
+1212.
+
+2099
+0090
+0099
+1031,
+9031
+1039,
+9039
+1061,
+9061
+1069,
+9069
+0031
+0039
+0061
+0069
+1091
+1099
+2091
+2099
+3091
+3099
+4091
+4099
+5091
+5099
+6091
+6099
+9118
+9119
+99927
+9929
+9998
+9999
+9190
+9919
+
+Aliquota di dazio
+per 100 kg lordi
+[1]
+(Fr.)
+
+Testo complementare
+
+–.10
+–.10
+–.10
+–.10
+
 PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
+
+–.10
+
 PGI necessario solo per sementi
+
+–.10
+
 PGI non necessario
+
+–.10
+
 PGI necessario solo per sementi
+
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+frei
+frei
+
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -3936,6 +3912,14 @@ Agricoltura
 
 15. Disciplinamento del mercato: olii e grassi alimentari
 Voce di tariffa
+
+Aliquota di dazio
+per 100 kg lordi
+[1]
+
+Testo complementare
+
+(Fr.)
 
 1104. 3011
 3012
@@ -3986,14 +3970,11 @@ Voce di tariffa
 2190
 2991
 2999
+1513 1190
+1918
+1919
 
 24
-
-Aliquota
-di dazio
-per 100 kg lordi
-[1]
-(Fr.)
 
 83.00
 77.10
@@ -4044,8 +4025,9 @@ per 100 kg lordi
 133.70
 145.00
 155.20
-
-Testo complementare
+128.50
+168.00
+178.20
 
 916.01
 
@@ -4053,7 +4035,13 @@ Importazione di prodotti agricoli
 
 Voce di tariffa
 
-1513
+Aliquota di dazio
+per 100 kg lordi
+[1]
+
+Testo complementare
+
+(Fr.)
 
 1514
 1515
@@ -4062,9 +4050,6 @@ Voce di tariffa
 
 1517
 
-1190
-1918
-1919
 1998
 1999
 2190
@@ -4072,9 +4057,9 @@ Voce di tariffa
 2919
 2998
 2999
-1090
-9091
-9099
+1190, 9190
+1991, 9991
+1999, 9999
 1190
 1991
 1999
@@ -4088,11 +4073,11 @@ Voce di tariffa
 5019
 5091
 5099
-6091
-6099
 9013
 9018
 9019
+9028
+9029
 9098
 9099
 1091
@@ -4110,18 +4095,12 @@ Voce di tariffa
 9061
 9069
 9071
+9079
+9081
+9089
+9091
+9099
 
-Aliquota
-di dazio
-per 100 kg lordi
-[1]
-(Fr.)
-
-Testo complementare
-
-128.50
-168.00
-178.20
 163.00
 170.40
 128.50
@@ -4145,9 +4124,9 @@ Testo complementare
 133.70
 145.00
 155.20
+133.10
 145.00
 155.20
-133.10
 145.00
 155.20
 145.00
@@ -4167,29 +4146,6 @@ Testo complementare
 245.05
 244.40
 225.50
-
-25
-
-916.01
-
-Agricoltura
-
-Voce di tariffa
-
-9079
-9081
-9089
-9091
-9099
-
-Aliquota
-di dazio
-per 100 kg lordi
-[1]
-(Fr.)
-
-Testo complementare
-
 239.00
 204.20
 216.10
@@ -4198,13 +4154,18 @@ Testo complementare
 
 [1] In corsivo e grassetto le aliquote di dazio che divergono dalla tariffa generale
 
+25
+
+916.01
+
+Agricoltura
+
 16. Disciplinamento del mercato: sementi
 Voce di tariffa
 
 0713. 5015
 5018
-1209. 1190
-1910
+1209. 1090
 2100
 2200
 2300
@@ -4212,28 +4173,27 @@ Voce di tariffa
 2500
 2600
 2919
+2970
 2980
 ex
 9100
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+Aliquota di dazio per
+100 kg lordi
 [1]
 (Fr.)
 
 0.00
 0.00
 0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.50
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
 0.00
 0.00
 
@@ -4249,17 +4209,12 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
-PGI necessario per sementi di pomodoro nonché
-di cicoria del gruppo tipo radicchio rosso della specie
-Cichorium intybus L. Partim
+PGI necessario per sementi di pomodoro
+nonché
+di cicoria del gruppo tipo radicchio rosso
+della specie Cichorium intybus L. Partim
 
 [1] In corsivo e grassetto le aliquote di dazio che divergono dalla tariffa generale
-
-26
-
-916.01
-
-Importazione di prodotti agricoli
 
 17. Disciplinamento del mercato: zucchero
 Voce di tariffa
@@ -4280,10 +4235,8 @@ Voce di tariffa
 9032
 9039
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+Aliquota di dazio per
+100 kg lordi
 [1]
 (Fr.)
 
@@ -4313,10 +4266,16 @@ PGI non necessario
 [1] In corsivo e grassetto le aliquote di dazio
 che divergono dalla tariffa generale
 
+26
+
+916.01
+
+Importazione di prodotti agricoli
+
 18. Disciplinamento del mercato: vino, succo d’uva e mosto
 Voce di tariffa
 
-2009. 6018
+2009. 6111
 
 Aliquota
 di dazio
@@ -4415,81 +4374,6 @@ per
 
 90.0
 
-(per hl)
-
-6019
-
-347.00
-(per 100 kg
-lordi)
-
-6021
-
-50.00
-(per hl)
-
-6029
-
-394.00
-(per 100 kg
-lordi)
-
-6031
-6039
-9030
-
-100.00
-782.00
-782.00
-(per 100 kg
-lordi)
-
-2202. 9018
-
-50.00
-(per hl)
-
-9019
-
-430.00
-
-27
-
-916.01
-
-Agricoltura
-
-Voce di tariffa
-
-Aliquota
-di dazio
-per 100 kg
-lordi
-[1]
-(Fr.)
-
-Quote doganali
-a destinazione
-vincolata
-(per 100 kg lordi)
-(Fr.)
-
-(%)
-
-Mezzi restanti
-a favore
-della Cassa
-generale della
-Confederazione
-
-Testo complementare
-
-per
-
-(Fr.)
-
-(%)
-
 3.60
 
 10.0 [2]
@@ -4560,18 +4444,158 @@ per
 
 2.50
 4.60
-3.40
 
-10.0 [2]
 10.0 [2]
 10.0 [2]
 
 22.50
 41.40
-30.60
 
 90.0
 90.0
+
+(per hl)
+
+6119
+
+347.00
+(per 100 kg
+lordi)
+
+6122
+
+50.00
+(per hl)
+
+6129
+
+394.00
+(per 100 kg
+lordi)
+
+6910
+6990
+9030
+
+100.00
+782.00
+782.00
+(per 100 kg
+lordi)
+
+2202. 9018
+
+50.00
+(per hl)
+
+9019
+
+430.00
+(per 100 kg
+lordi)
+
+9041
+
+36.00
+(per hl)
+
+9049
+
+354.00
+(per 100 kg
+lordi)
+
+2204. 1000
+2121
+
+91.00
+50.00
+
+2129
+
+300.00
+
+(per hl)
+(per 100 kg
+lordi)
+
+2131
+
+34.00
+(per hl)
+
+2139
+
+242.00
+(per 100 kg
+lordi)
+
+2141
+
+50.00
+(per hl)
+
+2149
+
+245.00
+(per 100 kg
+lordi)
+
+2150
+2921
+
+25.00
+46.00
+
+27
+
+916.01
+
+Agricoltura
+
+Voce di tariffa
+
+2922
+
+Aliquota
+di dazio
+per 100 kg
+lordi
+[1]
+
+Quote doganali
+a destinazione
+vincolata
+(per 100 kg lordi)
+
+(Fr.)
+
+(Fr.)
+
+34.00
+
+(%)
+
+Mezzi restanti
+a favore
+della Cassa
+generale della
+Confederazione
+
+Testo complementare
+
+per
+
+(Fr.)
+
+(%)
+
+3.40
+
+10.0 [2]
+
+30.60
+
 90.0
 
 32.70
@@ -4627,69 +4651,11 @@ per
 90.0 PGI non
 necessario
 
-(per 100 kg
-lordi)
-
-9041
-
-36.00
 (per hl)
-
-9049
-
-354.00
-(per 100 kg
-lordi)
-
-2204. 1000
-2121
-
-91.00
-50.00
-
-2129
-
-300.00
-
-(per hl)
-(per 100 kg
-lordi)
-
-2131
-
-34.00
-(per hl)
-
-2139
-
-242.00
-(per 100 kg
-lordi)
-
-2141
-
-50.00
-(per hl)
-
-2149
-
-245.00
-(per 100 kg
-lordi)
-
-2150
-2921
-2922
-
-25.00
-46.00
-34.00
 
 2929
 
 327.00
-
-(per hl)
 (per 100 kg
 lordi)
 
@@ -4725,17 +4691,15 @@ lordi)
 
 28
 
-Importazione di prodotti agricoli
-
 916.01
+
+Importazione di prodotti agricoli
 
 19. Preparazioni dei tipi utilizzati per l’alimentazione degli animali
 Voce di tariffa
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+Aliquota di dazio
+per 100 kg lordi
 [1]
 (Fr.)
 
@@ -4762,10 +4726,8 @@ Voce di tariffa
 
 3501. 9090
 
-Aliquota
-di dazio
-per 100 kg
-lordi
+Aliquota di dazio
+per 100 kg lordi
 [1]
 (Fr.)
 
@@ -4782,12 +4744,11 @@ che divergono dalla tariffa generale
 
 Agricoltura
 
-Allegato 214
+Allegato 215
 (art. 6)
 
 Prezzi soglia per gruppo di prodotti
-Voce
-di tariffa15
+Voce di tariffa16
 
 Designazione della merce
 
@@ -4834,8 +4795,7 @@ stato solido, per l’alimentazione
 di animali
 Lieviti morti, per l’alimentazione
 di animali
-Proteine di patate, per
-l’alimentazione di animali
+Proteine di patate, per l’alimentazione di animali
 
 72.00
 
@@ -4852,9 +4812,9 @@ senza 0709.9091 e
 1201.0010-1208.9010
 e 2103.3011
 0901.9011 e
-1209.1110-1404.9010
+1209.1010-1404.9010
 nonché 1802.0010 e
-2308.1010-9028
+2308.0020-0060
 1501.0012-1518.0098
 3823.1110-1910
 
@@ -4868,8 +4828,9 @@ nonché 1802.0010 e
 2304. 0010
 3505. 1010
 
-14
 15
+
+16
 
 30
 
@@ -4904,22 +4865,23 @@ e 1703.9091
 1905.9021,
 2302.1010-5010,
 3505.1010-3809.1010,
-3824.1010-9091
+3824.1010, 9091 e
+3825.9010
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001
-(RU 2001 299).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 10 gen. 2001, in vigore dal 1° lug. 2001
+(RU 2001 299). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001, in vigore dal
+1° gen. 2002 (RU 2001 2091).
 RS 632.10 allegato
 
 Importazione di prodotti agricoli
 
 916.01
 
-Allegato 316
+Allegato 317
 (art. 7)
 
 Valori indicativi d’importazione per foraggi
-Voce di
-tariffa17
+Voce di tariffa18
 
 Designazione della merce
 
@@ -4984,7 +4946,7 @@ Granoturco dolce, essiccato
 4091
 5012
 
-49.00 18
+49.00 19
 49.00
 49.00
 49.00
@@ -5017,10 +4979,8 @@ Fagioli Vigna intieri
 Fagioli Vigna lavorati
 Lenticchie in grani intieri
 Lenticchie lavorate
-Fave (Vicia faba var. major) e favette (Vicia faba var. Equina e
-Vicia faba var. Minor) in grani intieri
-Fave (Vicia faba var. major) e favette (Vicia faba var. Equina e
-Vicia faba var. Minor) lavorate
+Fave (Vicia faba var. major) e favette (Vicia faba var. Equina e Vicia faba var. Minor) in grani intieri
+Fave (Vicia faba var. major) e favette (Vicia faba var. Equina e Vicia faba var. Minor) lavorate
 Altri legumi da granella in grani intieri
 Altri legumi da granella lavorati
 
@@ -5052,13 +5012,14 @@ Topinambur
 
 0714.
 
-16
-
 17
+
 18
+19
 
 Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
-1° lug. 2001 (RU 2001 1326).
+1° lug. 2001 (RU 2001 1326). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001,
+in vigore dal 1° gen. 2002 (RU 2001 2091).
 RS 632.10 allegato
 Nel contempo prezzo soglia.
 
@@ -5066,8 +5027,7 @@ Nel contempo prezzo soglia.
 
 916.01
 
-Voce di
-tariffa
+Voce di tariffa
 
 Agricoltura
 
@@ -5103,11 +5063,13 @@ Noci comuni senza guscio
 
 Frutta a nocciolo essiccata
 Frutta a nocciolo essiccata
-Miscugli di frutta secche contenenti nocciole e/o noci comuni
-per più del 50 %
-Miscugli di frutta secche contenenti nocciole e/o noci comuni
+Miscugli di frutta secche contenenti nocciole e/o noci
+comuni per più del 50 %
+Miscugli di frutta secche contenenti nocciole e/o noci
+comuni
 Miscugli aventi tenore, in peso, di prugne intiere eccedente
-40 % e, in totale, di albicocche e/o frutta a granella non eccedente 20%
+40 % e, in totale, di albicocche e/o frutta a granella non
+eccedente 20%
 Altri, contenenti frutta delle voci 0813.4081 a 0813.4099
 
 55.00
@@ -5148,8 +5110,8 @@ Segala
 Orzo da semina
 Orzo
 
-95.00 19
-46.00 20
+95.00 20
+46.00 21
 
 0010
 0040
@@ -5231,8 +5193,8 @@ Altri cereali
 1007.
 1008.
 
-19
 20
+21
 
 32
 
@@ -5241,8 +5203,7 @@ Nel contempo prezzo soglia.
 
 Importazione di prodotti agricoli
 
-Voce di
-tariffa
+Voce di tariffa
 
 Designazione della merce
 
@@ -5264,40 +5225,30 @@ Farine di frumento per l’alimentazione di animali
 1031
 2012
 
-51.00
-48.00
-50.00
-
-9031
-
 Farine gonfianti di segala
 Farine di segala per l’alimentazione di animali
-Farina di granoturco non denaturata per l’alimentazione di animali
-Farina di granoturco denaturata per l’alimentazione di animali
+Farina di granoturco non denaturata per l’alimentazione di
+animali
+Farina di granoturco denaturata per l’alimentazione di
+animali
 Farina di riso non denaturata per l’alimentazione di animali
 Farina di riso denaturata per l’alimentazione di animali
 Farina di triticale per l’alimentazione di animali
 Farina di altri cereali non denaturata per l’alimentazione di
 animali
-Farina di altri cereali denaturata per l’alimentazione di animali
+Farina di altri cereali denaturata per l’alimentazione di
+animali
 
-1112
-1192
-1220
-1320
-1420
-1912
-1993
-2120
-2912
-2992
+51.00
+48.00
+50.00
 
 Semole e semolini di frumento (grano)
 Semole e semolini di grano tenero
-Semole e semolini di avena
 Semole e semolini di granoturco
-Semole e semolini di riso
 Semole e semolini di segala, di frumento segalato e di triticale
+Semole e semolini di avena
+Semole e semolini di riso
 Semole e semolini di altri cereali
 Semole e semolini di cereali
 Semole e semolini di segala, di frumento segalato e di triticale
@@ -5305,39 +5256,8 @@ Semole e semolini di altri cereali
 
 53.00
 53.00
-55.00
-53.00
-54.00
-52.00
-55.00
 53.00
 52.00
-55.00
-
-1120
-1220
-1912
-
-Fiocchi di orzo
-Fiocchi di avena
-Fiocchi di frumento (grano), di segala, di frumento segalato o di
-triticale
-Fiocchi di altri cereali
-Altri cereali lavorati (per esempio mondati, perlati, tagliati o
-spezzati):
-di orzo
-di avena
-di granoturco
-di frumento (grano), di segala, di frumento segalato o di triticale
-di miglio
-di altri cereali
-Germi di cereali per la fabbricazione di oli
-Germi di cereali panificabili
-Germi di cereali
-
-54.00
-58.00
-53.00
 
 1102.
 
@@ -5346,6 +5266,7 @@ Germi di cereali
 3021
 9012
 9021
+9031
 
 50.00
 53.00
@@ -5355,11 +5276,30 @@ Germi di cereali
 53.00
 
 1103.
+1112
+1192
+1320
+1912
+1922
+1932
+1993
+2012
+2022
+2092
+
+55.00
+54.00
+55.00
+53.00
+52.00
+55.00
 
 1104.
-
+1922
+1220
+1912
 1993
-2130
+2933
 2230
 2320
 2912
@@ -5369,6 +5309,26 @@ Germi di cereali
 3081
 3093
 
+Fiocchi di orzo
+Fiocchi di avena
+Fiocchi di frumento (grano), di segala, di frumento segalato o di triticale
+Fiocchi di altri cereali
+Altri cereali lavorati (per esempio mondati, perlati, tagliati
+o spezzati):
+di orzo
+di avena
+di granoturco
+di frumento (grano), di segala, di frumento segalato o di
+triticale
+di miglio
+di altri cereali
+Germi di cereali per la fabbricazione di oli
+Germi di cereali panificabili
+Germi di cereali
+
+54.00
+58.00
+53.00
 59.00
 54.00
 58.00
@@ -5386,27 +5346,23 @@ Germi di cereali
 1106.
 1010
 2010
-3010
 
 Farina, semolino e polveri di patate
 Fiocchi di patate
 Farine, semolini e polveri di:
 legumi da granella secchi della voce 0713
 sago o di radici o tuberi della voce 0714
-farine e semolini dei prodotti del capitolo 8
 
 51.00
 52.00
 51.00
 48.00
-63.00
 
 33
 
 916.01
 
-Voce di
-tariffa
+Voce di tariffa
 
 Agricoltura
 
@@ -5414,7 +5370,12 @@ Designazione della merce
 
 fr. per 100 kg
 
-1107.
+3010
+
+farine e semolini dei prodotti del capitolo 8
+
+63.00
+
 1013
 1094
 2013
@@ -5460,7 +5421,7 @@ Inulina
 Fave di soia intiere
 Fave di soia per la fabbricazione dell’olio
 
-61.00 21
+61.00 22
 61.00
 
 1010
@@ -5496,10 +5457,10 @@ Semi di lino per la fabbricazione dell’olio
 59.00
 59.00
 
-0010
-0021
-0040
-0051
+1010, 9010
+1021, 9021
+1040, 9040
+1051, 9051
 
 Semi di ravizzone
 Semi di ravizzone per la fabbricazione dell’olio
@@ -5513,18 +5474,18 @@ Semi di colza per la fabbricazione dell’olio
 
 0010
 0021
+
+50.00
+50.00
+
 0040
 0041
 
 Semi di girasole non sgusciati
-Semi di girasole non sgusciati per la fabbricazione dell’olio
+Semi di girasole non sgusciati per la fabbricazione
+dell’olio
 Semi di girasole sgusciati
 Semi di girasole sgusciati per la fabbricazione dell’olio
-
-50.00
-50.00
-56.00
-56.00
 
 1010
 1021
@@ -5537,8 +5498,6 @@ Semi di girasole sgusciati per la fabbricazione dell’olio
 5010
 5021
 6010
-6021
-9111
 
 Noci e mandorle di palmisti
 Noci e mandorle di palmisti per la fabbricazione dell’olio
@@ -5551,8 +5510,6 @@ Semi di sesamo per la fabbricazione dell’olio
 Semi di senape
 Semi di senape per la fabbricazione dell’olio
 Semi di cartamo
-Semi di cartamo per la fabbricazione dell’olio
-Semi di papavero
 
 54.00
 54.00
@@ -5565,8 +5522,8 @@ Semi di papavero
 57.00
 57.00
 50.00
-50.00
-57.00
+
+1107.
 
 1108.
 
@@ -5579,9 +5536,12 @@ Semi di papavero
 
 1206.
 
+56.00
+56.00
+
 1207.
 
-21
+22
 
 34
 
@@ -5589,8 +5549,7 @@ Nel contempo prezzo soglia.
 
 Importazione di prodotti agricoli
 
-Voce di
-tariffa
+Voce di tariffa
 
 Designazione della merce
 
@@ -5598,18 +5557,24 @@ Designazione della merce
 
 fr. per 100 kg
 
+6021
+9111
 9113
-9211
-9213
-9911
-9913
+9921
+9922
+9991
+9993
 
+Semi di cartamo per la fabbricazione dell’olio
+Semi di papavero
 Semi di papavero per la fabbricazione dell’olio
 Semi di karité
 Semi di karité per la fabbricazione dell’olio
 Altri semi oleosi, eccetto faggiole
 Altri semi oleosi, per la fabbricazione dell’olio
 
+50.00
+57.00
 57.00
 57.00
 57.00
@@ -5625,7 +5590,7 @@ Altre farine di frutti oleosi, eccetto farina di senape
 63.00
 63.00
 
-1110
+1010
 2911
 9911
 9991
@@ -5673,9 +5638,10 @@ Paglia lavorata
 
 Farina di erba medica
 Fieno
-Navoni-rutabaga e barbabietole da foraggio (SS=90 %) ecc.
+Navoni-rutabaga e barbabietole da foraggio (SS=90 %)
+ecc.
 
-38.00 22
+38.00 23
 32.00
 41.00
 
@@ -5695,7 +5661,7 @@ Altri grassi di maiale
 Grassi di volatili, greggi
 Altri grassi di volatili
 
-72.00 23
+72.00 24
 93.00
 72.00
 93.00
@@ -5704,15 +5670,14 @@ Altri grassi di volatili
 
 45.00
 
-0012
 0019
 
-Grassi di animali della specie bovina, ovina o caprina, non fusi
-né altrimenti estratti
-Grassi di animali della specie bovina, ovina o caprina, greggi
+Grassi di animali della specie bovina, ovina o caprina, non
+fusi né altrimenti estratti
+Grassi di animali della specie bovina, ovina o caprina,
+greggi
 Altri
 
-72.00
 93.00
 
 0010
@@ -5733,15 +5698,6 @@ Grassi e oli di mammiferi marini
 72.00
 72.00
 
-1010
-9010
-
-Grasso di lana greggio
-Altre sostanze derivate dal grasso di lana, compresa la lanolina
-
-72.00
-93.00
-
 1208.
 1209.
 
@@ -5754,14 +5710,15 @@ Altre sostanze derivate dal grasso di lana, compresa la lanolina
 1501.
 
 1502.
+0012
+
+72.00
 
 1503.
 1504.
 
-1505.
-
-22
 23
+24
 
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
@@ -5770,8 +5727,7 @@ Nel contempo prezzo soglia.
 
 916.01
 
-Voce di
-tariffa
+Voce di tariffa
 
 Agricoltura
 
@@ -5779,7 +5735,16 @@ Designazione della merce
 
 fr. per 100 kg
 
-1506.
+1505.
+0011
+0091
+
+Grasso di lana greggio
+Altre sostanze derivate dal grasso di lana, compresa la lanolina
+
+72.00
+93.00
+
 0011
 0012
 0019
@@ -5794,7 +5759,6 @@ Altri
 
 1010
 9011
-9091
 
 Olio di soia, greggio
 Frazioni di olio di soia aventi un punto di fusione più elevato
@@ -5802,10 +5766,6 @@ Altri
 
 72.00
 117.00
-93.00
-
-1010
-9011
 
 72.00
 117.00
@@ -5813,7 +5773,8 @@ Altri
 9091
 
 Olio di arachide
-Frazioni di olio di arachide aventi un punto di fusione più elevato
+Frazioni di olio di arachide aventi un punto di fusione più
+elevato
 Altri
 
 1010
@@ -5833,21 +5794,18 @@ Altri oli di oliva, miscele
 
 1010
 9011
-9091
 
 Olio di palma, greggio
-Frazioni di olio di palma aventi un punto di fusione più elevato
+Frazioni di olio di palma aventi un punto di fusione più
+elevato
 Altri
 
 72.00
 105.00
-93.00
-
-1110
-1911
 
 Olio di girasole o di cartamo, greggio
-Frazioni di olio di girasole o di cartamo aventi un punto di fusione più elevato
+Frazioni di olio di girasole o di cartamo aventi un punto di
+fusione più elevato
 Altri (girasole, cartamo)
 Olio di semi di cotone, greggio
 Altri (semi di cotone)
@@ -5857,22 +5815,20 @@ Altri (semi di cotone)
 
 72.00
 105.00
-93.00
-72.00
-105.00
 
 2991
 
 Olio di cocco, greggio
-Frazioni di olio di cocco aventi un punto di fusione più elevato
+Frazioni di olio di cocco aventi un punto di fusione più
+elevato
 Altri
 Oli di palmisti o di babassù, greggi
-Altri, aventi un punto di fusione più elevato di quello degli oli
-di palmisti o di babassù
+Altri, aventi un punto di fusione più elevato di quello degli
+oli di palmisti o di babassù
 Altri
 
-1010
-9010
+1110, 9110
+1910, 9910
 
 Oli di ravizzone, di colza o di senape, greggi
 Altri
@@ -5884,41 +5840,28 @@ Altri
 1910
 2110
 2910
-3010
-4010
-5011
-5020
-6010
-9011
-9091
 
 Olio di lino, greggio
 Altri oli di lino, frazioni
 Olio di granoturco, greggio
 Altri oli di granoturco, frazioni
-Olio di ricino
-Olio di tung (di abrasin)
-Olio di sesamo, greggio
-Altri oli di sesamo, frazioni
-Olio di ioioba
-Olio di germi di cereali
-Altri oli di germi di cereali, frazioni
 
 72.00
 117.00
 72.00
 117.00
-72.00
-72.00
-72.00
-117.00
-72.00
-72.00
-117.00
+
+1506.
 
 1507.
 
+9091
+
+93.00
+
 1508.
+1010
+9011
 
 93.00
 
@@ -5926,8 +5869,13 @@ Altri oli di germi di cereali, frazioni
 1510.
 1511.
 
-1512.
+9091
 
+93.00
+
+1512.
+1110
+1911
 1991
 2110
 2910
@@ -5944,6 +5892,9 @@ Altri oli di germi di cereali, frazioni
 2911
 
 93.00
+72.00
+105.00
+93.00
 
 1514.
 1515.
@@ -5952,8 +5903,7 @@ Altri oli di germi di cereali, frazioni
 
 Importazione di prodotti agricoli
 
-Voce di
-tariffa
+Voce di tariffa
 
 Designazione della merce
 
@@ -5961,7 +5911,30 @@ Designazione della merce
 
 fr. per 100 kg
 
-1516.
+3010
+4010
+5011
+5020
+9011
+9021
+9091
+
+Olio di ricino
+Olio di tung (di abrasin)
+Olio di sesamo, greggio
+Altri oli di sesamo, frazioni
+Olio di germi di cereali
+Olio di ioioba
+Altri oli di germi di cereali, frazioni
+
+72.00
+72.00
+72.00
+117.00
+72.00
+72.00
+117.00
+
 1010
 2010
 
@@ -6004,7 +5977,7 @@ Glucosio, allo stato solido
 Sciroppo di fruttosio
 Zucchero invertito, allo stato solido
 
-49.00 24
+49.00 25
 49.00
 49.00
 34.00
@@ -6037,7 +6010,7 @@ Lieviti morti
 Altri microrganismi monocellulari morti
 
 58.00
-60.00 25
+60.00 26
 64.00
 
 3011
@@ -6085,16 +6058,7 @@ Residui di molitura di legumi
 38.00
 38.00
 
-1011
-1012
-
-Proteine di patate
-Residui della fabbricazione degli amidi e residui simili, il cui
-tenore proteico, calcolato rispetto alla materia essiccata, non supera il 30 % del peso
-
-76.00 26
-47.00
-
+1516.
 1517.
 1518.
 
@@ -6110,13 +6074,9 @@ tenore proteico, calcolato rispetto alla materia essiccata, non supera il 30 % d
 
 2302.
 
-2303.
-
-24
 25
 26
 
-Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
 
@@ -6124,32 +6084,35 @@ Nel contempo prezzo soglia.
 
 916.01
 
-Voce di
-tariffa
+Voce di tariffa
 
 Agricoltura
 
 Designazione della merce
 
+2303.
+
 fr. per 100 kg
+
+76.00 27
+47.00
 
 1018
 2010
 3010
 
+Proteine di patate
+Residui della fabbricazione degli amidi e residui simili, il
+cui tenore proteico, calcolato rispetto alla materia essiccata, non supera il 30 % del peso
 Altri
 Polpe di barbabietole
 Avanzi della fabbricazione della birra, essiccati
-
-65.00
-40.00
-41.00
 
 0010
 
 Pannelli di soia (44 %)
 
-53.00 27
+53.00 28
 
 0010
 
@@ -6160,7 +6123,7 @@ Pannelli di arachidi
 1010
 2010
 3010
-4010
+4110, 4910
 5010
 6010
 7010
@@ -6184,9 +6147,9 @@ Altri
 48.00
 48.00
 
-1010
-9011
-9021
+0020
+0030
+0040
 
 Ghiande di quercia e castagne d’India
 Vinacce di uva e trebbie di mele e di pere
@@ -6208,7 +6171,8 @@ Altri
 Foraggi melassati o zuccherati
 "Solubles" di pesci
 Altri miscugli contenenti polvere di latte o di siero di latte
-Preparazioni costituite da materie prime naturali, anche con aggiunta di oligoelementi, vitamine o agenti medicinali attivi
+Preparazioni costituite da materie prime naturali, anche
+con aggiunta di oligoelementi, vitamine o agenti medicinali attivi
 Altri miscugli
 
 1010
@@ -6217,7 +6181,7 @@ Altri miscugli
 Destrina e altri amidi e fecole modificati
 Colle
 
-50.00 28
+50.00 29
 63.00
 
 9910
@@ -6244,26 +6208,22 @@ Altri acidi grassi industriali
 93.00
 72.00
 
-1010
-9021
-9091
-
-Leganti preparati per forme o per anime da fonderia
-Prodotti residuali delle industrie chimiche
-Altri leganti
-
-63.00
-63.00
-63.00
+1011
+1012
 
 2304.
+
+65.00
+40.00
+41.00
+
 2305.
 2306.
 
 2308.
 
-9022
-9028
+0050
+0060
 
 40.00
 33.00
@@ -6273,6 +6233,7 @@ Altri leganti
 9041
 9081
 9082
+
 3505.
 
 88.00
@@ -6281,19 +6242,38 @@ Altri leganti
 3809.
 3823.
 
-3824.
-
 27
 28
+29
 
 38
 
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
+Nel contempo prezzo soglia.
 
 Importazione di prodotti agricoli
 
+Voce di tariffa
+
+Designazione della merce
+
 916.01
+
+fr. per 100 kg
+
+3824.
+1010
+9091
+3825. 9010
+
+Leganti preparati per forme o per anime da fonderia
+Altri leganti
+Prodotti residuali delle industrie chimiche
+
+63.00
+63.00
+69.00
 
 Fascia di fluttuazione
 La fascia di fluttuazione per i prezzi soglia e i valori indicativi di importazione elencati nel presente allegato ammonta a +/– 3 franchi per 100 chilogrammi.
@@ -6304,21 +6284,27 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi di importazi
 
 Agricoltura
 
-Allegato 429
+Allegato 430
 (art. 10)
 
 Elenco
 dei contingenti doganali e dei contingenti doganali parziali
 applicabili all’importazione di prodotti agricoli
 1. Disciplinamento del mercato: animali vivi della specie equina
-Numero del
-contingente
+Numero
+del contingente
 doganale
-[1]
 
 Prodotto
 
 Voce/i di tariffa
+
+Contingente
+doganale (pezzo)
+
+[1]
+
+[1]
 
 [1]
 
@@ -6326,38 +6312,28 @@ Voce/i di tariffa
 
 01
 01.1
-01.2
-01.3
-01.4
 
-Animali vivi della specie equina
-Animali vivi della specie equina
-Piccoli poney
+animali vivi della specie equina
+Animali vivi della specie equina, senza
+riproduttori, asini, muli e bardotti
 Asini, muli e bardotti
 Riproduttori
 
-0101.
-0101.
-0101.
-0101.
-
-1991
-1991
-2091
-1110
-
-Contingente
-doganale
-(pezzo)
-[1]
+0101.1991
 
 3322
-2472
-500
-150
+2922
+
+0101.2091
+0101.1110
+
+200
 200
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+01.2
+01.3
+
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale.
 
 2. Disciplinamento del mercato: animali da allevamento
 e da reddito, sperma di bovini
@@ -6426,16 +6402,17 @@ doganale
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-29
+30
 
 40
 
-Aggiornato giusta art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente l’importazione
-di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O
-dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del 17 ott. 2000
-(RU 2000 2580), il n. I dell’O dell’UFAG del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2
-dell’O del 10 gen. 2001 (RU 2001 299) e il n. I dell’O del DFE del 18 mag. 2001 (RU
-2001 1474).
+Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente
+l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
+il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del
+17 ott. 2000 (RU 2000 2580), il n. I dell’O dell’UFAG del 6 nov. 2000 (RU 2000 2926),
+il n. I cpv. 2 dell’O del 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del
+18 mag. 2001 (RU 2001 1474), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091)
+e il n. II cpv. 1 dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2583).
 
 916.01
 
@@ -6596,7 +6573,7 @@ Altre carni:
 4310
 0206. 8010
 9010
-0101. 1911
+0101. 9091
 0102. 9011
 0104. 1020
 2020
@@ -6662,7 +6639,7 @@ doganale
 
 [1]
 
-0210. 9011
+0210. 9911
 1602. 1010
 2071
 9011
@@ -6677,6 +6654,8 @@ doganale
 05.72
 
 05.73
+
+06
 
 di cui carne della specie bovina dei
 numeri 05.711, 05.712 e 05.713
@@ -6729,6 +6708,9 @@ di cui carne equina delle voci
 0205. 0010
 seguenti:
 [e] quantità minima
+Animali per la macellazione, carne
+prodotta prevalentemente sulla base
+di foraggio concentrato:
 
 2000
 [a]
@@ -6746,6 +6728,7 @@ seguenti:
 
 4000
 [e]
+54 500
 
 43
 
@@ -6773,22 +6756,16 @@ doganale
 
 [1]
 
-06
-
-Animali per la macellazione, carne
-prodotta prevalentemente sulla base
-di foraggio concentrato:
-
 06.1
 
 Prosciutto crudo essiccato all’aria
+
+583
 
 06.2
 
 Prosciutto in scatola e altre conserve
 di carne suina
-
-54 500
 
 0210. 1191
 1991
@@ -6835,12 +6812,12 @@ macello (zone franche)
 3511
 3591
 3691
-0210. 9031
-9041
-9051
-9061
-9071
-9081
+0210. 9931
+9941
+9951
+9961
+9971
+9981
 1602. 3110
 3210
 3910
@@ -6850,10 +6827,13 @@ macello (zone franche)
 1291
 1981
 2191
+0203. 2291
+2981
+0209. 0011
+0210. 1291
 
 44
 
-583
 71
 
 3148
@@ -6889,10 +6869,6 @@ doganale
 
 [1]
 
-0203. 2291
-2981
-0209. 0011
-0210. 1291
 9012
 1602. 4210
 4910
@@ -7008,6 +6984,8 @@ Altri latticini
 07.41.2
 07.41.3
 
+0402.
+
 1011
 1091
 1011
@@ -7021,6 +6999,11 @@ Altri latticini
 9059
 3010
 3020
+1000
+2120
+2920
+9110
+9120
 
 [4]
 200
@@ -7055,8 +7038,6 @@ tariffa
 
 [1]
 
-0402.
-
 0403.
 
 0404.
@@ -7068,11 +7049,6 @@ doganale
 (tonnellate)
 [1]
 
-1000
-2120
-2920
-9110
-9120
 9910
 9920
 1020
@@ -7128,68 +7104,69 @@ Importazione di prodotti agricoli
 Numero del
 contingente
 doganale
-[1]
 
-Prodotti
+Prodotto
 
 Voce/i di tariffa
 
+Contingente
+doganale
+(tonnellate lorde)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
 09
-09.1
-09.2
 
 Uova di volatili, in guscio
+
+0407. 0010
+
+33 735
+
+09.1
+
 Uova destinate al consumo
+
+0407. 0010
+
+19 428
+
+09.2
+
 Uova di trasformazione per l’industria
 alimentare
 
-0407.
-0407.
-0407.
+0407. 0010
 
-0010
-0010
-0010
-
-33 735
-21 928
-11 807
+14 307
 
 10
 
 Prodotti di uova, essiccati
 
-0408.
-
-1110
+0408. 1110
 9110
-1110
+3502. 1110
 
 977
 
-1910
-9910
-1910
-
-6 866
-
-[1]
-[1]
-
-3502.
 11
 
 Altri prodotti di uova
 
-0408.
-3502.
+0408. 1910
 
-Contingente
-doganale
-(tonnellate lorde)
-[1]
+6 866
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+9910
+3502. 1910
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale.
 
 6. Disciplinamento del mercato: fiori recisi
 Numero del
@@ -7252,7 +7229,7 @@ Patate, comprese patate da semina
 14.2
 
 Aumento temporaneo del contingente doganale
-per il 200130
+per il 200131
 Prodotti a base di patate
 
 0701. 1010
@@ -7278,7 +7255,7 @@ Prodotti a base di patate
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-30
+31
 
 48
 
@@ -7748,9 +7725,9 @@ Frutta da sidro e per la distillazione
 
 172
 
-2009. 7018
-7021
-7031
+2009. 7111
+7121
+7910
 8028
 8031
 8041
@@ -7796,9 +7773,9 @@ doganale
 (tonnellate)
 [1]
 
-2009. 7018 3100
-7021
-7031
+2009. 7111 3100
+7121
+7910
 8028
 8031
 8041
@@ -7943,9 +7920,9 @@ doganale
 [1]
 
 1021
-6018
-6021
-6031
+6111
+6122
+6910
 9018
 9041
 
@@ -8004,22 +7981,19 @@ Prodotto
 Voce/i
 di tariffa
 
+Contingente doganale
+(tonnellate)
+
 08
 
 Caseina
 
-3501.
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
-1010
+3501. 1010
+3501. 9010
 
 697 [1]
 
-[1] È possibile superare il quantitativo previsto dal contingente doganale
+[1] È possibile superare il quantitativo previsto dal contingente doganale.
 
 55
 
@@ -8161,12 +8135,12 @@ complessivi 20.0 l
 
 Agricoltura
 
-Allegato 731
+Allegato 732
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per importazioni con PGI sono riscosse le seguenti tasse di scaricoa:
+Per importazioni con PGI sono riscosse le seguenti tasse di scarico33:
 Gruppi di merci
 
 Tassa per scarico in franchi
@@ -8191,6 +8165,12 @@ delle specie equina, bovina, suina, ovina e caprina,
 come pure insaccati e prodotti simili, compresi carne
 secca, conserve di carne ecc.
 j. Vino bianco e rosso, vini dolci e succo d’uva
+k. Cereali panificabili
+
+32
+33
+
+58
 
 
 
@@ -8222,13 +8202,6 @@ unico
 
 12.–
 
-a
-
+Nuovo testo giusta il n. II cpv. 2 dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2583).
 Per scarico si intende ogni singolo lotto sdoganato.
-
-31
-
-Nuovo testo giusta il n. II cpv. 3 dell’O del 1o nov. 2000, in vigore dal 1o gen. 2001
-(RU 2000 2838).
-
-58
