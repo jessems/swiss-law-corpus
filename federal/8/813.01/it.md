@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387"
 title: "Ordinanza del 19 settembre 1983 sui veleni (OV)"
 short: "OV"
 lang: "it"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20010301-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sui veleni
 (OV)1
-del 19 settembre 1983 (Stato 6 marzo 2001)
+del 19 settembre 1983 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3a capoverso 4, 6 capoverso 3, 15a, 21 capoverso 2, 23 capoverso 3
@@ -173,8 +173,7 @@ a. Sostanze che sono state trasformate o composte
 per un impiego determinato;
 b. sostanze che vengono messe in commercio con un
 nome di fantasia, vale a dire non con il loro nome
-chimico o con la loro usuale designazione
-commerciale.
+chimico o con la loro usuale designazione commerciale.
 Prodotti destinati
 Veleni destinati all’artigianato e all’industria.
 all’artigianato
@@ -625,8 +624,9 @@ dell’Ufficio federale dell’agricoltura.16
 
 rifiuto oppure per il quale ci si debba attendere a impieghi o modi di eliminazione
 che mettono in pericolo l’ambiente, deve soddisfare le esigenze della legislazione
-sulla protezione delle acque e della protezione dell’ambiente. Se c’è motivo di ritenere che un veleno non soddisfi dette esigenze, l’Ufficio federale della protezione
-dell’ambiente può proporre che il dichiarante debba far compiere a sue spese una perizia del veleno.17
+sulla protezione delle acque e della protezione dell’ambiente. Se c’è motivo di ritenere che un veleno non soddisfi dette esigenze, l’Ufficio federale dell’ambiente delle
+foreste e del paesaggio17 può proporre che il dichiarante debba far compiere a sue
+spese una perizia del veleno.18
 Art. 12
 
 Preavviso
@@ -664,8 +664,13 @@ punti controversi sia pronunciata una decisione ricorribile.
 16
 17
 
+18
+
 Nuovo testo giusta il n. II 2 dell’O del 29 gen. 1997, in vigore dal 1° mar. 1997
 (RU 1997 697).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 Nuovo testo giusta l’art. 70 n. 1 dell’O del 9 giu. 1986 sulle sostanze, in vigore dal
 1° set. 1986 (RS 814.013).
 
@@ -743,28 +748,28 @@ dieci anni.
 
 nare questi veleni.
 
-Capitolo 2a:18
+Capitolo 2a:19
 Lista delle materie ausiliarie dell’agricoltura di cui all’articolo 3a LV
-Sezione 1: Lista dei prodotti fitosanitari di cui all’articolo 3a LV19
+Sezione 1: Lista dei prodotti fitosanitari di cui all’articolo 3a LV20
 Art. 17a
 
-Iscrizione di prodotti fitosanitari nella lista20
+Iscrizione di prodotti fitosanitari nella lista21
 
 1 L’Ufficio federale decide d’ufficio l’iscrizione di un prodotto fitosanitario nella
 
-lista dei prodotti fitosanitari se l’Ufficio federale dell’agricoltura ha deciso, in applicazione dell’articolo 160 capoverso 7 della legge federale del 29 aprile 199821 sull’agricoltura, che tale prodotto può essere importato e messo in commercio liberamente, e se:22
+lista dei prodotti fitosanitari se l’Ufficio federale dell’agricoltura ha deciso, in applicazione dell’articolo 160 capoverso 7 della legge federale del 29 aprile 199822 sull’agricoltura, che tale prodotto può essere importato e messo in commercio liberamente, e se:23
 
-18
 19
 20
 21
 22
 23
+24
 
 a.
 
 esso contiene sostanze attive identiche con uguale concentrazione nonché
-con lo stesso tipo di formulazione di un prodotto fitosanitario23 iscritto nella
+con lo stesso tipo di formulazione di un prodotto fitosanitario24 iscritto nella
 lista dei veleni;
 
 b.
@@ -811,7 +816,7 @@ f.
 Commercio dei veleni
 
 i diritti del primo dichiarante (art. 6) secondo l’allegato 1C dell’Accordo
-OMC del 15 aprile 199424 che istituisce l’Organizzazione mondiale del commercio, in particolare secondo il suo articolo 39, non siano violati dall’iscrizione del prodotto nella lista.
+OMC del 15 aprile 199425 che istituisce l’Organizzazione mondiale del commercio, in particolare secondo il suo articolo 39, non siano violati dall’iscrizione del prodotto nella lista.
 
 2 L’Ufficio federale, per verificare se un prodotto estero adempie i requisiti e risponde ai criteri di cui all’articolo 1 lettere a-e, si basa sulle indicazioni che si trovano
 sull’imballaggio o nell’elenco dei prodotti fitosanitari del paese di provenienza.
@@ -876,7 +881,7 @@ distruggerlo. Se gli importatori responsabili non ottemperano a questo obbligo s
 procede a loro spese al richiamo del prodotto, nonché alla sua confisca e distruzione
 senza indennizzo.
 
-24
+25
 
 12
 
@@ -892,9 +897,9 @@ Pubblicazione di un elenco aggiornato
 
 L’Ufficio federale pubblica periodicamente insieme all’Ufficio federale dell’agricoltura un elenco aggiornato dei prodotti fitosanitari che sono stati iscritti con decisione
 passata in giudicato nelle liste di cui all’articolo 17a nonché all’articolo 15
-dell’ordinanza del 23 giugno 199925 sui prodotti fitosanitari.
+dell’ordinanza del 23 giugno 199926 sui prodotti fitosanitari.
 
-Sezione 2:26 Lista dei concimi di cui all’articolo 3a LV
+Sezione 2:27 Lista dei concimi di cui all’articolo 3a LV
 Art. 17e
 
 Pubblicazione della lista
@@ -902,7 +907,7 @@ Pubblicazione della lista
 1 L’Ufficio pubblica in collaborazione con l’Ufficio federale dell’agricoltura una li-
 
 sta dei tipi di concime che possono essere importati conformemente all’articolo 3a
-LV e all’articolo 160 capoverso 7 della legge federale del 29 aprile 199827 sull’agricoltura (lista dei concimi comune UFAG-UFSP).
+LV e all’articolo 160 capoverso 7 della legge federale del 29 aprile 199828 sull’agricoltura (lista dei concimi comune UFAG-UFSP).
 2 La pubblicazione
 
 di tale lista dei concimi non pregiudica l’applicazione delle
@@ -927,9 +932,9 @@ Principio
 
 può:
 
-25
 26
 27
+28
 
 a.
 
@@ -944,8 +949,8 @@ c.
 acquistare veleni delle classi 4 e 5 senza autorizzazione, se è capace di discernimento.
 
 RS 916.161
-Introdotta dal n. 1 dell’all. all’O del 10 gen. 2001 sulla messa in commercio di concimi, in
-vigore dal 1° mar. 2001 (RS 916.171).
+Introdotta dal n. 1 dell’all. all’O del 10 gen. 2001 sulla messa in commercio di concimi,
+in vigore dal 1° mar. 2001 (RS 916.171).
 RS 910.1
 
 13
@@ -978,7 +983,7 @@ Svizzera.
 
 l’Istituto nazionale svizzero d’assicurazioni contro gli infortuni (INSAI), sono trasmesse all’INSAI dall’autorità cantonale competente o dall’Ufficio. L’INSAI esamina quali provvedimenti devono essere adottati nell’azienda per proteggere il dipendente contro gli infortuni e le malattie professionali e ne comunica il risultato
 all’autorità cantonale o all’Ufficio.
-4 Per le aziende non soggette alla legge sul lavoro28 e i cui dipendenti non sono assi-
+4 Per le aziende non soggette alla legge sul lavoro29 e i cui dipendenti non sono assi-
 
 curati obbligatoriamente presso l’INSAI, per esempio in caso di lavoro a domicilio,
 la domanda per ottenere un’autorizzazione generale o un libro dei veleni può essere
@@ -1009,19 +1014,20 @@ Esami e corsi
 
 capacità professionali, il Dipartimento federale dell’interno (Dipartimento) dopo
 aver udito le cerchie competenti interessate e l’INSAI stabilisce:
-a.
 
-28
+29
 
 14
-
-la materia e l’organizzazione dell’esame;
 
 RS 822.11
 
 813.01
 
 O sui veleni
+
+a.
+
+la materia e l’organizzazione dell’esame;
 
 b.
 
@@ -1136,7 +1142,7 @@ b.
 
 c.
 
-è apprendista giusta la legge federale del 19 aprile 197829 sulla formazione
+è apprendista giusta la legge federale del 19 aprile 197830 sulla formazione
 professionale e deve manipolare veleni a titolo professionale.
 
 2 L’ordinazione può essere fatta verbalmente, telefonicamente o per scritto.
@@ -1153,7 +1159,7 @@ bollettino di fornitura risulta il destinatario, il genere e la quantità di vel
 
 pera professionalmente:
 
-29
+30
 
 16
 
@@ -1526,7 +1532,7 @@ del destinatario sulla pericolosità del veleno.
 4 Egli può fornire veleni della classe 4 solamente alle persone che ritenga capaci di
 
 discernimento sufficiente per evitare abusi.
-Art. 36a30
+Art. 36a31
 
 Consegna di una scheda di dati di sicurezza
 
@@ -1542,7 +1548,7 @@ la scheda di dati di sicurezza può anche essere fornita in un’altra lingua.
 
 di sicurezza, i cui contenuti hanno subito modifiche importanti.
 
-30
+31
 
 Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 56 1362).
 
@@ -1573,7 +1579,7 @@ considerate spacci all’aperto.
 competente non è necessaria.
 3 I distributori di carburante possono anche essere automatici.
 
-Capitolo 3a:31
+Capitolo 3a:32
 Commercio con materie ausiliarie dell’agricoltura
 di cui all’articolo 3a LV
 Art. 38a
@@ -1594,13 +1600,13 @@ a.
 
 nome, indirizzo e numero di telefono dell’importatore;
 
-b.32 trattandosi di prodotti fitosanitari:
+b.33 trattandosi di prodotti fitosanitari:
 1.
 2.
 
-31
 32
 33
+34
 
 22
 
@@ -1608,7 +1614,7 @@ la marca del prodotto rispettivamente la sua designazione commerciale
 (art. 17b lett. a),
 il numero d’ordine (art. 17b lett. h);
 
-c.33
+c.34
 
 trattandosi di concimi: la designazione del tipo di concime e il suo numero
 conformemente all’elenco di cui all’articolo 17e;
@@ -1647,7 +1653,7 @@ Principi per il commercio
 fitosanitari di cui all’articolo 17a o che corrispondono a un tipo di concime iscritto
 nell’elenco di cui all’articolo 17e è consentito unicamente negli imballaggi originali,
 fatto salvo l’articolo 48c, in cui sono messi sul mercato dal fabbricante o dal responsabile della commercializzazione nel paese di provenienza e in osservanza degli
-oneri.34
+oneri.35
 2 L’Ufficio federale può prescrivere che la fornitura a titolo professionale sia permessa unicamente ai titolari di un’autorizzazione generale. In tal caso gli articoli 31
 a 35 si applicano per analogia.
 3 I prodotti possono essere forniti unicamente se sul loro imballaggio sono apposti il
@@ -1655,7 +1661,7 @@ a 35 si applicano per analogia.
 nome e l’indirizzo dell’importatore svizzero (art. 48c cpv. 2).
 4 Essi non possono essere messi in vendita servisol.
 
-Art. 38c35
+Art. 38c36
 
 Clausola di salvaguardia
 
@@ -1679,8 +1685,8 @@ Forme vietate
 I veleni non possono essere messi in commercio sotto forma di giocattoli, articoli di
 scherzo, di derrate alimentari o altre forme che possono dare adito a confusioni.
 
-34
 35
+36
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 10 gen. 2001 sulla messa in commercio di
 concimi, in vigore dal 1° mar. 2001 (RS 916.171).
@@ -1726,8 +1732,8 @@ devono corrispondere alle prescrizioni svizzere. Responsabile è l’immediato d
 prescrizioni della presente sezione, l’Ufficio può consentire eccezioni segnatamente
 per i veleni che sono oggetto di nuove designazioni e iscrizioni in Svizzera.
 6 Per le bombole aerosol si applica, oltre alla presente ordinanza, anche l’ordinanza
-del 26 giugno 199536 concernente le bombole aerosol.37
-7 Il Dipartimento38, dopo aver consultato le cerchie specializzate interessate e l’INSAI, stabilisce raccomandazioni per gli imballaggi e i recipienti.
+del 26 giugno 199537 concernente le bombole aerosol.38
+7 Il Dipartimento39, dopo aver consultato le cerchie specializzate interessate e l’INSAI, stabilisce raccomandazioni per gli imballaggi e i recipienti.
 
 Art. 43
 
@@ -1739,9 +1745,9 @@ sistenti alla corrosione. Essi devono chiudere in modo ermetico e, se il contenu
 non è destinato ad essere adoperato una sola volta, devono potersi ancora chiudere
 bene.
 
-36
 37
 38
+39
 
 24
 
@@ -1904,7 +1910,7 @@ in nero dentro lo spazio bianco della striscia.
 1 a 3 come pure indicazioni previste da altre prescrizioni, in modo particolare per i
 prodotti fitosanitari, per i disinfettanti come pure per i prodotti che per il loro impiego sono destinati a pervenire nelle acque o sono in grado di costituire un pericolo
 per l’ambiente. L’Ufficio può autorizzare altre indicazioni, in particolare scritte
-d’avvertimento come «infiammabile» o «esplosivo».39
+d’avvertimento come «infiammabile» o «esplosivo».40
 Art. 47
 
 Altre iscrizioni
@@ -1935,7 +1941,7 @@ per i prodotti destinati all’artigianato, eventualmente i simboli d’avvertim
 2 Le iscrizioni sui recipienti e sugli imballaggi non devono indurre né in errore né a
 
 un commercio inappropriato del veleno. In particolare non sono ammesse le iscrizioni come «poco velenoso», «praticamente non velenoso», «non velenoso».
-3 ...40
+3 ...41
 4 I provvedimenti di pronto soccorso indicati devono essere facilmente attuabili an-
 
 che da profani ad esempio «far vomitare», «non somministrare alcolici», «somministrare acqua acetata o succhi di frutta», «all’occorrenza, praticare la respirazione artificiale», «chiamare immediatamente un medico».
@@ -1950,8 +1956,8 @@ Per i veleni delle classi 1 e 2 gli imballaggi o i recipienti non devono recare 
 striscia gialla o rossa; per i veleni della classe 3, nessuna striscia rossa, che possa dar
 adito a confusione con veleni delle altre classi.
 
-39
 40
+41
 
 Nuovo testo giusta l’art. 70 n. 1 dell’O del 9 giu. 1986 sulle sostanze, in vigore dal
 1° set. 1986 (RS 814.013).
@@ -1963,7 +1969,7 @@ Abrogato dall’art. 70 n. 1 dell’O del 9 giu. 1986 sulle sostanze (RS 814.013
 
 Commercio dei veleni
 
-Sezione 2a: 41 Scheda di dati di sicurezza
+Sezione 2a: 42 Scheda di dati di sicurezza
 Art. 48a
 
 Redazione della scheda di dati di sicurezza
@@ -1983,29 +1989,29 @@ Requisiti della scheda di dati di sicurezza
 1 La scheda di dati di sicurezza deve contenere le indicazioni necessarie per l’utente
 
 a titolo professionale al fine di proteggere la vita e la salute. Contiene parimenti le
-indicazioni che, giusta l’articolo 38 dell’ordinanza del 9 giugno 198642 sulle sostanze, sono necessarie alla protezione dell’ambiente.
+indicazioni che, giusta l’articolo 38 dell’ordinanza del 9 giugno 198643 sulle sostanze, sono necessarie alla protezione dell’ambiente.
 2 Il Dipartimento, d’intesa con il DATEC, definisce le indicazioni necessarie e la
 
 forma della scheda di dati di sicurezza. Tiene conto delle prescrizioni armonizzate a
 livello internazionale.
 
-Sezione 2b: 43
+Sezione 2b: 44
 Caratterizzazione e imballaggio di materie ausiliarie dell’agricoltura
 di cui all’articolo 3a LV
 Art. 48c
 1 Le materie ausiliarie dell’agricoltura di cui all’articolo 3a LV possono essere im-
 
 portate unicamente nel loro imballaggio originale. Sono riservate modifiche all’imballaggio originale che concernono indicazioni o elementi destinati esclusivamente a
-contrassegnare i canali di distribuzione.44
+contrassegnare i canali di distribuzione.45
 2 L’importatore può fornire i prodotti da lui importati unicamente se ha apposto
 sull’imballaggio la designazione «Importatore svizzero ...», seguita dal suo nome e
 dal suo indirizzo. Queste indicazioni devono essere ben visibili e applicate in modo
 stabile all’imballaggio, e rimanere leggibili durante l’impiego normale del prodotto.
 
-41
 42
 43
 44
+45
 
 28
 
@@ -2189,7 +2195,7 @@ i provvedimenti di precauzione e di protezione che s’impongono per prevenire u
 
 Art. 58
 
-Aziende non soggette alla legge sul lavoro45 o all’assicurazione
+Aziende non soggette alla legge sul lavoro46 o all’assicurazione
 
 obbligatoria contro gli infortuni
 Per le aziende non soggette alla legge sul lavoro o all’assicurazione obbligatoria
@@ -2202,10 +2208,10 @@ Art. 59
 Agevolazioni per le aziende dell’industria chimica
 e del commercio di prodotti chimici all’ingrosso
 
-1 Non sono applicabili alle aziende dell’industria chimica e del commercio di prodotti chimici all’ingrosso, i cui lavoratori soggiacciono alla legge sul lavoro46 e all’assicurazione obbligatoria contro gli infortuni:
+1 Non sono applicabili alle aziende dell’industria chimica e del commercio di prodotti chimici all’ingrosso, i cui lavoratori soggiacciono alla legge sul lavoro47 e all’assicurazione obbligatoria contro gli infortuni:
 
-45
 46
+47
 
 RS 822.11
 RS 822.11
@@ -2235,8 +2241,8 @@ materia ausiliaria o prodotto intermedio in procedimenti chimici di produzione, 
 4 Le agevolazioni possono essere estese anche al deposito di veleni in depositi non
 
 appartenenti a dette aziende, ma soggette all’assicurazione obbligatoria contro gli infortuni. Il Dipartimento, dopo aver consultato il Segretariato di Stato dell’economia
-(Seco)47, l’INSAI e le cerchie interessate, emana le debite prescrizioni.
-5 Le prescrizioni dell’ordinanza del 28 settembre 198148 contro l’inquinamento delle
+(Seco)48, l’INSAI e le cerchie interessate, emana le debite prescrizioni.
+5 Le prescrizioni dell’ordinanza del 28 settembre 198149 contro l’inquinamento delle
 acque con liquidi nocivi sono riservate.
 
 Art. 60
@@ -2245,16 +2251,16 @@ Agevolazioni per le aziende del consumo all’ingrosso
 
 1 Alle aziende del consumo all’ingrosso i cui dipendenti sottostanno alla legge sul
 
-lavoro49 o all’assicurazione obbligatoria contro gli infortuni possono essere concesse
+lavoro50 o all’assicurazione obbligatoria contro gli infortuni possono essere concesse
 agevolazioni in materia di denaturazione, imballaggi e recipienti (art. 41 a 47). Queste agevolazioni possono essere estese al commercio tra le aziende dell’industria
 chimica e al commercio all’ingrosso di prodotti chimici come anche al traffico interno dell’azienda del commercio all’ingrosso.
 2 Il Dipartimento dopo aver consultato il Seco e l’INSAI emana le necessarie pre-
 
 scrizioni.
 
-47
 48
 49
+50
 
 32
 
@@ -2295,9 +2301,10 @@ cumentazione cui ha accesso.
 4 Esso può prendere i provvedimenti necessari per proteggere i dati da intromissioni
 
 abusive.
-5 Su richiesta mette a disposizione dell’Ufficio federale della protezione dell’am-
+5 Su richiesta mette a disposizione dell’Ufficio federale dell’ambiente delle foreste e
 
-biente i dati necessari all’esecuzione dell’ordinanza del 9 giugno 198650 sulle sostanze.51
+del paesaggio i dati necessari all’esecuzione dell’ordinanza del 9 giugno 198651 sulle
+sostanze.52
 
 Sezione 2: Centri d’informazione sui veleni
 Art. 63
@@ -2307,8 +2314,8 @@ Riconoscimento
 L’Ufficio riconosce quali centri d’informazione sui veleni giusta l’articolo 19 della
 legge sui veleni le istituzioni che adempiono le seguenti condizioni:
 
-50
 51
+52
 
 a.
 
@@ -2401,7 +2408,7 @@ Autorizzazioni
 
 1 Le autorizzazioni per l’Amministrazione federale vengono rilasciate, giusta l’arti-
 
-colo 58 della legge sull’organizzazione dell’amministrazione52 (LOA), alle unità
+colo 58 della legge sull’organizzazione dell’amministrazione53 (LOA), alle unità
 amministrative o alle unità a loro subordinate.
 2 Per il Servizio sanitario dell’esercito, l’autorizzazione generale A è rilasciata alla
 farmacia dell’esercito.
@@ -2422,7 +2429,7 @@ nell’azienda di un dichiarante.
 3bis A titolo di controllo, l’Ufficio può esigere dal dichiarante o dal fornitore di un
 
 veleno la scheda di dati di sicurezza; esso coordina questi controlli per quanto necessario con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio e con i
-Cantoni.53
+Cantoni.54
 4 L’Ufficio
 
 può chiedere all’Amministrazione delle dogane comunicazioni circa
@@ -2439,9 +2446,9 @@ Informazione sui provvedimenti intesi a rendere innocui i veleni
 L’Ufficio, su richiesta, comunica i metodi che consentono di rendere innocui i veleni
 o indica i centri incaricati di tale operazione.
 
-52
-
 53
+
+54
 
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 all. n. 2 510 581 all.
@@ -2464,17 +2471,17 @@ dall’Ufficio non ammessi al commercio in Svizzera come pure i veleni importati
 persone che non posseggono la necessaria autorizzazione.
 2 Le decisioni secondo il capoverso 1 sono impugnabili mediante ricorso all’Ufficio.
 Le decisioni concernenti l’importazione di concimi di cui all’articolo 3a LV sono
-impugnabili conformemente alla legislazione sull’agricoltura.54
+impugnabili conformemente alla legislazione sull’agricoltura.55
 
 Sezione 4:
 Altre autorità d’esecuzione per la protezione dei lavoratori
 Art. 75
-Nelle aziende soggette alla legge sul lavoro55 o all’assicurazione obbligatoria contro
+Nelle aziende soggette alla legge sul lavoro56 o all’assicurazione obbligatoria contro
 gli infortuni, le autorità incaricate dell’esecuzione delle leggi di cui si tratta vigilano
 parimente all’applicazione dei provvedimenti protettivi previsti nella presente ordinanza.
 
-Sezione 5:56 Attestato di «Buone norme di laboratorio»
-Art. 75a57
+Sezione 5:57 Attestato di «Buone norme di laboratorio»
+Art. 75a58
 
 Requisiti per le installazioni per le prove
 
@@ -2498,10 +2505,10 @@ prassi di laboratorio.
 3 Il Dipartimento, tenendo conto delle prescrizioni armonizzate a livello internazio-
 
 nale e d’intesa con il DATEC, disciplina:
-54
 55
 56
 57
+58
 
 36
 
@@ -2534,12 +2541,12 @@ nonché la consegna dell’attestato.
 richiesta di un’autorità competente, nazionale o estera.
 5 L’Ufficio coordina la sua attività nel settore delle buone prassi di laboratorio con le
 
-rispettive attività dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio.
-Informa l’Ufficio intercantonale di controllo dei medicamenti.
+rispettive attività dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio
+nonché dell’Istituto svizzero per gli agenti terapeutici.59
 
 Capitolo 7: Tasse
 Sezione 1: Tasse dell’Ufficio
-Art. 7658
+Art. 7660
 1 Le tasse dell’Ufficio ammontano a:
 
 a.
@@ -2547,42 +2554,42 @@ a.
 b.
 c.
 
-Fr.
-
 per l’esame di
 1. sostanze o prodotti semplici
 2. sostanze o miscele complicate
 3. nuove sostanze o prodotti contenenti sostanze sconosciute
-
-1500–10 000
-
 per le modificazioni della composizione di un veleno o
 dell’imballaggio
-
-100–540
-
 per l’analisi di un prodotto, con scelta casuale, al fine di
 controllarne la composizione:
 1. se l’analisi rivela che elementi determinanti per la
-classificazione presentano differenze rispetto alla dichiarazione
+classificazione presentano differenze rispetto alla
+dichiarazione
 2. se l’analisi rivela che elementi determinanti per la
 classificazione presentano differenze rispetto alla
-decisione
-oltre alle spese per le analisi fino a un ammontare
-massimo di 10 000 franchi.
+decisione oltre alle spese per le analisi fino a un
+ammontare massimo di 10 000 franchi.
+
+Fr.
 
 100–540
 360–1000
+1500–10 000
+100–540
 
 400–2400
 
 400–2400
 
-d.59 per il controllo dell’osservanza delle buone prassi di laboratorio:
+d.61 per il controllo dell’osservanza delle buone prassi di
+laboratorio:
 
-58
 59
+60
+61
 
+Nuovo testo giusta il n. II 5 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
 Nuovo testo giusta il n. I dell’O del 20 mag. 1992 (RU 1992 1175).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 56 1362).
 
@@ -2595,8 +2602,6 @@ Commercio dei veleni
 1.
 
 2.
-
-e.60
 
 per quanto concerne la preparazione e l’esecuzione
 delle ispezioni nonché per la stesura del rapporto,
@@ -2614,23 +2619,21 @@ controlli vengono messi in conto separatamente;
 
 1200–1800
 
-per la contestazione di una scheda di dati di sicurezza:
+e.62 per la contestazione di una scheda di dati di sicurezza:
 
 200–1000
 
-tassa concernente l’esame dei testi sugli imballaggi, nella
+2 La tassa concernente l’esame dei testi sugli imballaggi, nella
 propaganda e negli opuscoli, sottoposti separatamente, ammonta a
 
 100– 540
-
-2 La
 
 3 Per il riesame di divergenze nei preavvisi o di domande di riconsiderazione posso-
 
 no essere riscosse tasse fino a 10 000 franchi.
 
 Sezione 2: Tasse dei Cantoni
-Art. 7761
+Art. 7763
 
 Autorizzazioni
 
@@ -2682,7 +2685,7 @@ h.
 
 per una mutazione
 
-Art. 7862
+Art. 7864
 
 5
 
@@ -2693,9 +2696,9 @@ Controlli speciali
 Per controlli che devono essere eseguiti a cagione di un’infrazione alle disposizioni
 della legislazione sui veleni, o per controlli cagionati in altro modo dal titolare dell’autorizzazione, possono essere riscosse tasse di un importo di 105 a 600 franchi.
 
-60
-61
 62
+63
+64
 
 38
 
@@ -2715,16 +2718,16 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza d’esecuzione del 23 dicembre 197163 della legge federale sul
+l’ordinanza d’esecuzione del 23 dicembre 197165 della legge federale sul
 commercio dei veleni;
 
 2.
 
-l’ordinanza del 19 maggio 197264 concernente la vendita in servisol di prodotti della classe di tossicità 5;
+l’ordinanza del 19 maggio 197266 concernente la vendita in servisol di prodotti della classe di tossicità 5;
 
 3.
 
-la tariffa del 30 giugno 197665 delle tasse secondo la legge sui veleni.
+la tariffa del 30 giugno 197667 delle tasse secondo la legge sui veleni.
 
 Art. 80
 
@@ -2736,22 +2739,22 @@ tossicità giusta l’articolo 4, o quali non sono più da considerare veleni se
 legge sui veleni e prende le necessarie decisioni. Per queste non viene riscossa nessuna tassa.
 2 I veleni possono essere forniti agli utenti a titolo professionale senza la scheda di
 
-dati di sicurezza prescritta dagli articoli 48a e 48b solo fino al 30 novembre 1999.66
+dati di sicurezza prescritta dagli articoli 48a e 48b solo fino al 30 novembre 1999.68
 3 La prova ai sensi dell’articolo 9a capoverso 2 non deve essere fornita per i risultati
 
 degli esami iniziati prima dell’entrata in vigore dell’ordinanza del Dipartimento sulle
-buone prassi di laboratorio (art. 75a cpv. 3).67
+buone prassi di laboratorio (art. 75a cpv. 3).69
 Art. 81
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 1983.
 
-63
-64
 65
 66
 67
+68
+69
 
 [RU 1972 373, 1974 662, 1976 1531 art. 5 n. 1]
 [RU 1972 1923]
