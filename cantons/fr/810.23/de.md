@@ -1,0 +1,59 @@
+---
+jurisdiction: "FR"
+number: "810.23"
+title: "Beschluss über die Änderung der kantonalen Abfallplanung"
+lang: "de"
+version: "2003-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.23/versions/5447/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5446"
+format: "lexwork"
+---
+
+810.23
+
+Beschluss über die Änderung der kantonalen Abfallplanung
+
+vom 13.11.2001 (Fassung in Kraft getreten am 01.01.2003)
+
+Der Staatsrat des Kantons Freiburg
+
+gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (USG);
+
+gestützt auf die Technische Verordnung über Abfälle vom 10. Dezember 1990 (TVA);
+
+gestützt auf das Gesetz vom 13. November 1996 über die Abfallbewirtschaftung (ABG);
+
+gestützt auf das Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR);
+
+auf Antrag der Baudirektion,
+
+beschliesst:
+
+###### Art. 1 Anpassung der Abfallplanung
+
+<sup>1</sup> Das in der kantonalen Abfallplanung, die am 19. April 1994 vom Staatsrat genehmigt wurde, definierte Konzept für die Bewirtschaftung von Baustellenabfällen wird wie folgt geändert:
+
+- a) Die Anzahl der Sortieranlagen für Baustellenabfälle ist nicht begrenzt.
+- b) Die Inhaber und Betreiber der Sortieranlagen sind dazu verpflichtet, die Richtlinie des Amtes für Umwelt über die Verwaltungsverfahren und Bedingungen für die Errichtung und den Betrieb von Sortieranlagen für Baustellenabfälle anzuwenden.
+
+###### Art. 2 Inkrafttreten und Veröffentlichung
+
+<sup>1</sup> Dieser Beschluss tritt mit der Genehmigung durch den Staatsrat in Kraft.
+
+<sup>2</sup> Er wird im Amtsblatt veröffentlicht.
+
+BL/AGS 2001 f 564 / d 573
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.11.2001 | Erlass | Grunderlass | 13.11.2001 | BL/AGS 2001 f 564 / d 573 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.11.2001 | 13.11.2001 | BL/AGS 2001 f 564 / d 573 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
