@@ -1,0 +1,61 @@
+---
+jurisdiction: "CH"
+sr: "0.631.252.916.325"
+eli: "https://fedlex.data.admin.ch/eli/cc/1971/291_295_295"
+title: "Vereinbarung vom 2. Dezember 1970 zwischen dem Schweizerischen Bundesrat und der Österreichischen Bundesregierung über die schweizerische und die österreichische Grenzabfertigung in Reisezügen während der Fahrt auf der Strecke zwischen St. Margrethen und der österreichisch-deutschen Grenze bei Lochau"
+lang: "de"
+version: "1971-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/291_295_295/19710302/de/xml/fedlex-data-admin-ch-eli-cc-1971-291_295_295-19710302-de-xml-6.xml"
+format: "akn"
+---
+
+0.631.252.916.325
+
+<sup></sup>AS **1971** 291
+
+Originaltext
+
+Vereinbarung<br>zwischen dem Schweizerischen Bundesrat und der Österreichischen Bundesregierung über die schweizerische und die österreichische Grenzabfertigung in Reisezügen während der Fahrt auf der Strecke zwischen St. Margrethen und der österreichisch‑deutschen Grenze bei Lochau
+
+Abgeschlossen am 2. Dezember 1970<br>In Kraft getreten am 2. März 1971
+
+(Stand am 2. März 1971)
+
+Gestützt auf Artikel 1 Absatz 3 des Abkommens vom 2. September 1963[^1] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt wird folgende Vereinbarung abgeschlossen:
+
+###### Art. 1
+
+<sup>(1)</sup> Die schweizerische und die österreichische Grenzabfertigung wird nach Bedarf und Zweckmässigkeit in Reisezügen während der Fahrt auf der Strecke zwischen St. Margrethen und der österreichisch‑deutschen Grenze bei Lochau durchgeführt.
+
+<sup>(2)</sup> Diese Grenzabfertigung erstreckt sich auf Personen, welche die schweizerischösterreichische Zollgrenze überschreiten, ferner auf das Handgepäck und, soweit es praktisch durchführbar ist, auch auf die mitgeführten Tiere, das aufgegebene Reisegepäck und das Eil‑ und Expressgut, es sei denn, sie unterliegen der tierärztlichen Grenzkontrolle oder phytosanitären Beschau.
+
+###### Art. 2
+
+<sup>(1)</sup> Die Züge, in denen die Grenzabfertigung während der Fahrt stattfindet, bilden auf dem in der Schweiz gelegenen Teil der Strecke die Zone für die österreichischen Bediensteten, auf dem in Österreich gelegenen Teil der Strecke die Zone für die schweizerischen Bediensteten.
+
+<sup>(2)</sup> In der Schweiz oder in Österreich festgenommene Personen und sichergestellte Waren oder Beweismittel dürfen von den schweizerischen und den österreichischen Bediensteten auf der in Artikel 1 Absatz 1 genannten Strecke ohne unnötigen Aufschub mit einem der nächsten Züge in den Nachbarstaat zurückgebracht werden.
+
+<sup>(3)</sup> Die schweizerischen Bediensteten haben in Bregenz das Recht, im Zug festgenommene Personen und sichergestellte Waren oder Beweismittel auf dem Bahnsteig oder in den dafür zur Verfügung stehenden Räumen des Bahnhofes in Gewahrsam zu behalten. Für die Dauer der dafür erforderlichen Amtshandlungen ist dieser Bereich jeweils Zone.
+
+###### Art. 3
+
+Die für die Durchführung der schweizerischen Grenzabfertigung auf österreichischem Gebiet vorgesehenen Zonen sind der Gemeinde St. Margrethen, die für die Durchführung der österreichischen Grenzabfertigung auf schweizerischem Gebiet vorgesehene Zone ist der Gemeinde Höchst zugeordnet.
+
+###### Art. 4
+
+Bei welchen Reisezügen die in Artikel 1 Absatz 1 geforderten Voraussetzungen vorliegen, stellen die Zollkreisdirektion Chur und die Finanzlandesdirektion für Vorarlberg im Einvernehmen mit den zuständigen schweizerischen Polizeibehörden und den österreichischen Sicherheitsbehörden sowie den betroffenen Eisenbahnverwaltungen fest.
+
+###### Art. 5
+
+<sup>(1)</sup> Diese Vereinbarung tritt drei Monate nach der Unterzeichnung in Kraft.
+
+<sup>(2)</sup> Die Vereinbarung kann jederzeit unter Einhaltung einer Frist von sechs Monaten schriftlich gekündigt werden.
+
+*Zu Urkund dessen*haben die Bevollmächtigten diese Vereinbarung mit ihren Unterschriften und mit Siegeln versehen.
+
+Geschehen zu Bern, am 2. Dezember 1970, in zweifacher Urschrift in deutscher Sprache.
+
+| Für den<br>Schweizerischen Bundesrat: Graber | Für die<br>Österreichische Bundesregierung: Bielka |
+|---|---|
+
+[^1]: SR 0.631.252.916.320
