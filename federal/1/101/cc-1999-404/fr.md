@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Constitution fédérale de la Confédération suisse du 18 avril 1999"
 short: "Cst."
 lang: "fr"
-version: "2001-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20011202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20011202-fr-pdf-a.pdf"
+version: "2002-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20020303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20020303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Constitution fédérale de la Confédération suisse
 
 101
 
-du 18 avril 1999 (Etat le 19 février 2002)
+du 18 avril 1999 (Etat le 14 mai 2002)
 
 Préambule
 Au nom de Dieu Tout-Puissant!
@@ -2060,10 +2060,10 @@ pétrole, autres huiles minérales, gaz naturel, produits résultant de leur raf
 5
 
 avec disposition transitoire
-Le législateur a fait usage de cette compétence en édictant l’AF du 20 mars 1998 sur le
-relèvement des taux de la taxe sur la valeur ajoutée en faveur de l’AVS/AI (RO
-1998 1803), qui fixe avec effet au 1er janv. 1999, le taux ordinaire à 7,5%, le taux réduit
-à 2,3%, et le taux spécial grevant les prestations du secteur de l’hébergement, à 3,5%.
+Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 1 à 3 de la loi du
+2 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), qui fixe avec effet
+au 1er janv. 2001, le taux ordinaire à 7,6%, le taux réduit à 2,4%, et jusqu’au 31 déc.
+2003 le taux spécial grevant les prestations du secteur de l’hébergement, à 3,6%.
 
 33
 
@@ -2979,19 +2979,22 @@ Entrée en vigueur
 
 La Constitution révisée totalement ou partiellement entre en vigueur dès que le peuple et les cantons l’ont acceptée.
 
-Chapitre 2: Dispositions transitoires
-Art. 196
-1. Disposition transitoire ad art. 84 (Transit alpin)
-Le trafic de transit des marchandises doit avoir été transféré de la route au rail dans
-un délai de dix ans à compter de la date à laquelle a été adoptée l’initiative populaire
-pour la protection des régions alpines contre le trafic de transit.
-
 47
 
 101
 
 Constitution fédérale
 
+Chapitre 2: Dispositions transitoires
+Art. 196
+
+Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998
+relatif à une mise à jour de la Constitution fédérale10
+
+1. Disposition transitoire ad art. 84 (Transit alpin)
+Le trafic de transit des marchandises doit avoir été transféré de la route au rail dans
+un délai de dix ans à compter de la date à laquelle a été adoptée l’initiative populaire
+pour la protection des régions alpines contre le trafic de transit.
 2. Disposition transitoire ad art. 85 (Redevance forfaitaire sur la circulation des
 poids lourds)
 1 La Confédération perçoit une redevance annuelle sur les véhicules automobiles et
@@ -3040,27 +3043,30 @@ mesure où le coût du trafic routier le justifie.
 4 En outre, le Conseil fédéral peut, par voie d’ordonnance, adapter les montants de la
 
 redevance applicables au-dessus de 12 t, mentionnés au 2e alinéa, en fonction
-d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière10.
+d’éventuelles modifications des catégories de poids définies dans la loi du 19 décembre 1958 sur la circulation routière11.
 5 Pour les véhicules qui ne sont mis en circulation en Suisse qu’une partie de
 l’année, le Conseil fédéral fixe les montants de la redevance en fonction de cette durée; il prend en considération le coût de la perception.
 6 Le Conseil fédéral règle l’exécution. Il peut établir pour des catégories de véhicules
 
 spéciaux les montants prévus au 2e alinéa, exempter de la redevance certains véhicules et établir, notamment pour les déplacements dans les zones frontalières, une
-réglementation particulière. Celle-ci ne doit pas privilégier les véhicules immatriculés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir
-des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse.
-7 La perception de cette redevance peut être restreinte ou supprimée par une loi.
-8 Le présent article a effet jusqu’à l’entrée en vigueur de la loi du 19 décembre 1997
-relative à une redevance sur le trafic des poids lourds.
-
-10
+réglementation particulière. Celle-ci ne doit pas privilégier les véhicules immatricu10
+11
 
 48
 
+Accepté en votation populaire du 3 mars 2002 (ACF du 26 avril 2002 – RO 2002 885 –
+et AF du 5 oct. 2001 – FF 2001 5473, 2000 2346, 2001 1117, 2002 3452).
 RS 741.01
 
 De la Confédération suisse
 
 101
+
+lés à l’étranger au détriment des véhicules suisses. Le Conseil fédéral peut prévoir
+des amendes en cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse.
+7 La perception de cette redevance peut être restreinte ou supprimée par une loi.
+8 Le présent article a effet jusqu’à l’entrée en vigueur de la loi du 19 décembre 1997
+relative à une redevance sur le trafic des poids lourds.
 
 3. Disposition transitoire ad art. 87 (Transports)
 1 Les grands projets ferroviaires comprennent la nouvelle ligne ferroviaire à travers
@@ -3113,11 +3119,7 @@ fonds. L’Assemblée fédérale édicte le règlement du fonds sous la forme d�
 lois fédérales. La nécessité de chaque grand projet doit être globalement établie, de
 même que l’état d’avancement de sa planification. Dans le cadre du projet de la
 NLFA, les différentes phases de la construction doivent figurer dans la loi fédérale y
-relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engagement. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
-5 Le présent chiffre est applicable jusqu’à l’achèvement des travaux de construction
-
-et du financement (remboursement des avances) des grands projets ferroviaires
-mentionnés à l’al. 1.
+relative. L’Assemblée fédérale alloue les fonds nécessaires par des crédits d’engage-
 
 49
 
@@ -3125,6 +3127,11 @@ mentionnés à l’al. 1.
 
 Constitution fédérale
 
+ment. Le Conseil fédéral approuve les étapes de la construction et détermine le calendrier.
+5 Le présent chiffre est applicable jusqu’à l’achèvement des travaux de construction
+
+et du financement (remboursement des avances) des grands projets ferroviaires
+mentionnés à l’al. 1.
 4. Disposition transitoire ad art. 90 (Energie nucléaire)
 Jusqu’au 23 septembre 2000, aucune autorisation générale et aucune autorisation de
 construire, de mettre en service ou d’exploiter de nouvelles installations destinées à
@@ -3136,7 +3143,7 @@ Jusqu’à l’adoption d’une législation, les cantons sont tenus à la recon
 2 La présente disposition transitoire a effet jusqu’au 31 décembre 2003 au plus tard.
 
 7. Disposition transitoire ad art. 103 (Politique structurelle)
-Les cantons peuvent continuer pendant dix ans au moins,11 dès l’entrée en vigueur
+Les cantons peuvent continuer pendant dix ans au moins,12 dès l’entrée en vigueur
 de la Constitution, à subordonner à un besoin l’ouverture de nouveaux établissements dans un secteur déterminé de l’hôtellerie et de la restauration pour assurer
 l’existence de parties importantes de ce secteur.
 8. Disposition transitoire ad art. 106 (Jeux de hasard)
@@ -3145,7 +3152,7 @@ l’existence de parties importantes de ce secteur.
 jeux de hasard et les maisons de jeu.
 2 Jusqu’à cette date, les dispositions suivantes sont applicables:
 
-11
+12
 
 50
 
@@ -3164,6 +3171,14 @@ c.
 Une ordonnance du Conseil fédéral déterminera les conditions dictées par
 l’intérêt public. La mise ne devra pas dépasser 5 francs.
 
+Lire: " Les cantons peuvent continuer pendant dix ans au plus, dès l’entrée en vigueur
+...", conformément aux versions allemande et italienne, qui ont la teneur suivante: " Die
+Kantone können während längstens zehn Jahren ab Inkrafttreten ..."; " Per non oltre dieci anni dall’entrata in vigore ...".
+
+De la Confédération suisse
+
+101
+
 d.
 
 Les autorisations cantonales sont soumises à l’approbation du Conseil fédéral.
@@ -3177,19 +3192,12 @@ f.
 
 La Confédération peut aussi prendre les mesures nécessaires concernant les
 loteries.
-Lire: " Les cantons peuvent continuer pendant dix ans au plus, dès l’entrée en vigueur
-...", conformément aux versions allemande et italienne, qui ont la teneur suivante: " Die
-Kantone können während längstens zehn Jahren ab Inkrafttreten ..."; " Per non oltre dieci anni dall’entrata in vigore ...".
-
-De la Confédération suisse
-
-101
 
 9. Disposition transitoire ad art. 110, 3e al. (Jour de la fête nationale)
 1 Le Conseil fédéral règle les modalités jusqu’à l’entrée en vigueur de la nouvelle législation fédérale.
 2 Le jour de la fête nationale n’est pas compté au nombre des jours fériés fixés à
 
-l’article 18, 2e alinéa, de la loi du 13 mars 1964 sur le travail12.
+l’article 18, 2e alinéa, de la loi du 13 mars 1964 sur le travail13.
 10. Disposition transitoire ad art. 112 (Assurance-vieillesse, survivants et
 invalidité)
 Tant que l’assurance-vieillesse, survivants et invalidité fédérale ne couvre pas les
@@ -3199,7 +3207,7 @@ prestations complémentaires.
 Les assurés qui font partie de la génération d’entrée et qui, pour cette raison, ne disposent pas d’un temps de cotisation complet doivent recevoir, en fonction de leur
 revenu, la protection minimale accordée par la loi après une période dont la durée
 varie entre dix et vingt ans à compter de l’entrée en vigueur de la loi.
-12. ...13
+12. ...14
 13. Disposition transitoire ad art. 128 (Durée du prélèvement de l’impôt)
 L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
 14. Disposition transitoire ad art. 130 (Taxe sur la valeur ajoutée)
@@ -3207,8 +3215,8 @@ L’impôt fédéral direct peut être prélevé jusqu’à la fin de 2006.
 
 fédéral édicte des dispositions d’exécution. Les principes suivants sont applicables:
 
-12
 13
+14
 
 a.
 
@@ -3224,12 +3232,6 @@ Ne sont pas imposables et ne donnent pas droit à la déduction de l’impôt
 préalable:
 1. les prestations effectuées par la Poste Suisse dans le cadre des services
 réservés, à l’exception du transport de personnes;
-2. les prestations dans le domaine de la santé;
-3. les prestations dans le domaine de l’assistance sociale et de la sécurité
-sociale;
-4. les prestations de services dans le domaine de l’éducation, de l’enseignement, de la protection de l’enfance et de la jeunesse;
-5. les prestations de services culturels;
-6. les opérations d’assurances;
 
 RS 822.11
 La disposition transitoire ad art. 126 (Gestion des finances) est sans objet.
@@ -3240,9 +3242,16 @@ La disposition transitoire ad art. 126 (Gestion des finances) est sans objet.
 
 Constitution fédérale
 
-7.
+2.
+3.
 
-les opérations dans le domaine du marché monétaire et du marché des
+les prestations dans le domaine de la santé;
+les prestations dans le domaine de l’assistance sociale et de la sécurité
+sociale;
+4. les prestations de services dans le domaine de l’éducation, de l’enseignement, de la protection de l’enfance et de la jeunesse;
+5. les prestations de services culturels;
+6. les opérations d’assurances;
+7. les opérations dans le domaine du marché monétaire et du marché des
 capitaux, à l’exception de la gestion de fortune et du recouvrement de
 créances;
 8. le transfert, la location sur une certaine durée et l’affermage de biensfonds;
@@ -3273,9 +3282,13 @@ créées personnellement.
 En vue de sauvegarder la neutralité concurrentielle ou de simplifier la perception de l’impôt, l’assujettissement volontaire des entreprises et des personnes mentionnées ci-dessus peut être autorisé et le droit de déduire l’impôt
 préalable, accordé.
 
-e.
-
 52
+
+De la Confédération suisse
+
+101
+
+e.
 
 L’impôt s’élève:
 1. à 2 pour cent sur la livraison et l’importation des biens suivants, qui
@@ -3289,16 +3302,7 @@ sons alcooliques;
 bétail, volailles, poissons;
 –
 céréales;
-
-De la Confédération suisse
-
-101
-
 –
-
-2.
-3.
-
 semences, tubercules et oignons à planter, plantes vivantes,
 boutures, greffons, ainsi que fleurs coupées et rameaux,
 également en bouquets, couronnes et arrangements analogues;
@@ -3310,8 +3314,8 @@ préparations pour la protection des plantes;
 –
 journaux, revues et livres, ainsi que d’autres imprimés dans la
 mesure définie par le Conseil fédéral;
-à 2 pour cent sur les prestations des organismes de radio et de télévision, lorsqu’elles n’ont pas de caractère commercial;
-à 6,5 pour cent sur les livraisons et l’importation d’autres biens, ainsi
+2. à 2 pour cent sur les prestations des organismes de radio et de télévision, lorsqu’elles n’ont pas de caractère commercial;
+3. à 6,5 pour cent sur les livraisons et l’importation d’autres biens, ainsi
 que sur les autres prestations soumises à l’impôt.
 
 f.
@@ -3341,6 +3345,12 @@ l’impôt.
 Les dépenses n’ayant pas de caractère commercial ne donnent pas droit à la
 déduction de l’impôt préalable.
 
+53
+
+101
+
+Constitution fédérale
+
 i.
 
 La période de décompte de l’impôt et de la déduction de l’impôt préalable
@@ -3357,18 +3367,12 @@ l.
 Des simplifications peuvent être ordonnées si elles n’affectent de façon notable ni les recettes fiscales, ni les conditions de concurrence et si elles
 n’entraînent pas une complication excessive des décomptes d’autres contribuables.
 
-53
-
-101
-
-Constitution fédérale
-
 m. La soustraction d’impôt et la mise en péril de l’impôt sont punis par analogie
 avec les autres dispositions pénales fiscales de la Confédération.
 n.
 
 La réglementation spéciale relative à la punissabilité des entreprises, prévue
-à l’article 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif14, peut s’appliquer aussi au cas où une amende supérieure à 5000 francs
+à l’article 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif15, peut s’appliquer aussi au cas où une amende supérieure à 5000 francs
 entre en ligne de compte.
 
 2 Pour les cinq premières années consécutives à l’introduction de la taxe sur la valeur ajoutée, 5 pour cent annuels du produit de cette taxe sont affectés à la réduction
@@ -3379,7 +3383,7 @@ sur la valeur ajoutée.
 
 valeur ajoutée pour les prestations touristiques fournies sur le territoire suisse, pour
 autant qu’elles soient consommées dans une large mesure par des étrangers et pour
-autant que la situation concurrentielle l’exige15.
+autant que la situation concurrentielle l’exige16.
 4 La taxe sur la valeur ajoutée peut être perçue jusqu’à la fin de 2006.
 
 15. Disposition transitoire ad art. 131 (Impôt sur la bière)
@@ -3390,73 +3394,72 @@ aux cantons)
 Jusqu’à la nouvelle réglementation de la péréquation financière entre les cantons, la
 part du produit de l’impôt anticipé versée aux cantons est de 12 pour cent. Si le taux
 de l’impôt anticipé dépasse 30 pour cent, la part des cantons est de 10 pour cent.
-Date de l’entrée en vigueur: 1er janvier 200016
 
-14
 15
-
 16
 
 54
 
 RS 313.0
-Le législateur a fait usage de cette compétence en édictant l'art. 36 al. 2 de la loi du 2
+Le législateur a fait usage de cette compétence en édictant l’art. 36 al. 2 de la loi du 2
 sept. 1999 sur la TVA, dans la teneur du 23 déc. 1999 (RS 641.20), pour les prestations
 du secteur de l’hébergement, qui fixe ce taux spécial à 3,6% jusqu’au 31 déc. 2003.
-AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
 
 De la Confédération suisse
 
+Art. 19717
+
 101
+
+Dispositions transitoires après acceptation de la Constitution
+du 18 avril 1999
+
+1. Adhésion de la Suisse à l’ONU
+1 La Suisse adhère à l’Organisation des Nations Unies (ONU).
+2 Le Conseil fédéral est autorisé à adresser au Secrétaire général de l’ONU une
+
+demande d’admission de la Suisse et une déclaration d’acceptation des obligations
+de la Charte des Nations Unies.
+Date de l’entrée en vigueur: 1er janvier 200018
 
 Dispositions finales de l’arrêté fédéral du 18 décembre 1998
 II
-1 La Constitution fédérale de la Confédération suisse du 29 mai 187417 est abrogée.
+1 La Constitution fédérale de la Confédération suisse du 29 mai 187419 est abrogée.
 2 Les dispositions constitutionnelles suivantes, qui doivent être converties en normes
 légales, restent applicables jusqu’à l’entrée en vigueur de ces normes:
 
-a. Art. 32quater, 6e al.18
+a. Art. 32quater, 6e al.20
 Le colportage et les autres modes de vente ambulante des boissons spiritueuses sont
 interdits.
-b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase19
+b. Art. 36quinquies, al. 1, 1re phrase, al. 2, phrases 2 à 5 et al. 4, 2e phrase21
 1 La Confédération perçoit pour l’utilisation des routes nationales de première et de
 deuxième classe une redevance annuelle de 40 francs sur les véhicules automobiles
 et les remorques immatriculés en Suisse ou à l’étranger dont le poids total ne dépasse pas 3,5 t pour chacune de ces deux catégories de véhicules. . . .
 2 . . . Le Conseil fédéral peut exempter certains véhicules de la redevance et établir,
 
 notamment pour les déplacements dans les zones frontalières, une réglementation
-particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger
-au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en
-cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
-4 . . . La loi pourra aussi étendre la perception de la redevance à d’autres catégories
-
-de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
-c. Art. 121bis, 1er, 2e et 3e al., phrases 1 et 220
-1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront sou-
-
-mises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans
-réserve:
-
 17
-
 18
 19
-20
 
+20
+21
+
+Accepté en votation populaire du 3 mars 2002 (ACF du 26 avril 2002 – RO 2002 885 –
+et AF du 5 oct. 2001 – FF 2001 5473, 2000 2346, 2001 1117, 2002 3452).
+AF du 18 avril 1999 (RO 1999 2555; FF 1999 7145)
 [RS 1 3; RO 1949 1614 art. 2, 1951 603 art. 2, 1957 1041 art. 2, 1958 371 art. 2 798
 art. 2 800 art. 2, 1959 234 art. 2 942 art. 2, 1961 486 art. 2, 1962 783 art. 2 1695 art. 2
 1858, 1964 93 art. 2, 1966 1730 art. 2, 1969 1265 art. 2, 1970 1653 art. 2, 1971 329
 art. 2 905 art. 2 907 art. 2, 1972 1509 art. 2 1512 art. 2, 1973 429 art. 2 ch. I à IV 1051
 art. 2 1455, 1974 721 art. 2 ch. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2
-1849 2228 2230, 1978 212 484 1578 ch. I et II, 1979 678, 1980 380, 1981 1243 1244,
-1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 ch. I et II, 1026 ch. I et
-II 1648, 1987 282 art. 2 al. 2 1125, 1988 art. 1er, al. 2, 1991 246 247 art. 1er, al. 2 1122
-1578, 1992 1579 art. 2, al. 2, 1993 3040 3041 art. 1er, al. 2, 1994 258 ch. I et II 263 ch. I
-et II 265 267 ch. II 1096 1097 1099 1101 art. 1er, al. 2, 1995 1455, 1996 1490 à 1492
-2502, 1998 918 2031, 1999 741 743 1239 1341]
+1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138,
+1983 240 444, 1984 290, 1985 150 151 658 659 1025, 1026 1648, 1987 282 art. 2 al. 2
+1125, 1988 art. 1 al. 2, 1991 246 247 art. 1 al. 2 1122 1578, 1992 1579 art. 2 al. 2, 1993
+3040 3041 art. 1 al. 2, 1994 258 263 265 267 ch. II 1096 1097 1099 1101 art. 1 al. 2,
+1995 1455, 1996 1490 à 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
 Art. 105
 Art. 86 al. 2
-Art. 139 al. 6
 
 55
 
@@ -3464,6 +3467,17 @@ Art. 139 al. 6
 
 Constitution fédérale
 
+particulière. Celle-ci ne devra pas privilégier les véhicules immatriculés à l’étranger
+au détriment des véhicules suisses. Le Conseil fédéral peut prévoir des amendes en
+cas d’infraction. Les cantons perçoivent la redevance pour les véhicules immatriculés en Suisse et contrôlent le respect des prescriptions par tous les véhicules.
+4 . . . La loi pourra aussi étendre la perception de la redevance à d’autres catégories
+
+de véhicules qui ne sont pas soumises à la redevance sur le trafic des poids lourds.
+c. Art. 121bis, 1er, 2e et 3e al., phrases 1 et 222
+1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront sou-
+
+mises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans
+réserve:
 1.
 
 S’il préfère l’initiative populaire au régime en vigueur;
@@ -3493,7 +3507,11 @@ IV
 1 Le présent arrêté est soumis au vote du peuple et des cantons.
 2 L’Assemblée fédérale fixe la date de l’entrée en vigueur.
 
+22
+
 56
+
+Art. 139 al. 6
 
 De la Confédération suisse
 
@@ -4561,12 +4579,6 @@ Nidwald 1
 Niveau de vie, antérieur 113, 196 ch. 11
 NLFA 196 ch. 3
 
-Origine 8
-Orphelin 41
-Oui, double 139, ch. II
-Ouvrages de protection, construction d’ 86
-Ovules 119
-
 O
 Obligations des cantons, dispositions fondamentales relatives aux 164
 Obwald 1
@@ -4574,6 +4586,7 @@ Occupation du territoire 75, 104
 Œuvres d’utilité publique 196 ch. 8
 Officiers, nomination et promotion 60
 Oiseaux 79
+ONU Adhésion de la Suisse 197 ch. 1
 Opérations immobilières et hypothécaires,
 imposition 132
 Or 99
@@ -4610,7 +4623,13 @@ Organisations
 marché 96
 – œuvrant à la construction de logements
 d’utilité publique 108
+
 Organismes 118, 120
+Origine 8
+Orphelin 41
+Oui, double 139, ch. II
+Ouvrages de protection, construction d’ 86
+Ovules 119
 
 P
 Paiements directs 104
@@ -4652,12 +4671,12 @@ Paysages 78
 Pêche 79
 Peine
 – cruelle, inhumaine ou dégradante 10, 25
-– de mort 10
 
 67
 
 101
 
+– de mort 10
 Peines et mesures, exécution des 123
 Pénurie 102
 Péréquation financière intercantonale
@@ -4705,12 +4724,12 @@ Population
 – statistique 65
 Praticabilité des routes nationales 83
 Pratique du sport par les jeunes 68
-Précipitations 76
 
 68
 
 Constitution fédérale
 
+Précipitations 76
 Présidence du Conseil national et du Conseil des Etats 152
 Président du Conseil national 152, 157
 Président de la Confédération 176
@@ -4760,10 +4779,10 @@ Profession
 – choix de la 27
 – en général 95, 196 ch. 5,
 – promotion 103, 196 ch. 7
-Programmes
 
 De la Confédération suisse
 
+Programmes
 – conception des 93
 – plaintes relatives aux 93
 Progression, à froid 128
@@ -4812,10 +4831,10 @@ Rapports de bail 109
 Ratification 184
 Rationalisation de la construction 108
 Rayons ionisants 118
-Réalisation
 
 101
 
+Réalisation
 – de travaux publics 81
 – des droits fondamentaux, 35
 Recettes 126
@@ -4866,12 +4885,12 @@ Régime des finances 126–135, 196
 ch. 13–15
 Régions
 – alpines, protection contre le trafic de transit 84, 196 ch. 1
-– de montagne 50, 85, 135
 
 69
 
 101
 
+– de montagne 50, 85, 135
 – économiquement menacées 103, 196
 ch. 7
 – périphériques 85

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 lang: "de"
-version: "2001-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20011202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20011202-de-pdf-a.pdf"
+version: "2002-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20020303/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20020303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Schweizerischen Eidgenossenschaft
 
 101
 
-vom 18. April 1999 (Stand am 19. Februar 2002)
+vom 18. April 1999 (Stand am 14. Mai 2002)
 
 Präambel
 Im Namen Gottes des Allmächtigen!
@@ -34,8 +34,7 @@ Art. 1
 Schweizerische Eidgenossenschaft
 
 Das Schweizervolk und die Kantone Zürich, Bern, Luzern, Uri, Schwyz, Obwalden
-und Nidwalden, Glarus, Zug, Freiburg, Solothurn, Basel-Stadt und Basel-Landschaft, Schaffhausen, Appenzell Ausserrhoden und Appenzell Innerrhoden, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg, Genf und
-Jura bilden die Schweizerische Eidgenossenschaft.
+und Nidwalden, Glarus, Zug, Freiburg, Solothurn, Basel-Stadt und Basel-Landschaft, Schaffhausen, Appenzell Ausserrhoden und Appenzell Innerrhoden, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg, Genf und Jura bilden die Schweizerische Eidgenossenschaft.
 Art. 2
 
 Zweck
@@ -191,8 +190,7 @@ Bundesverfassung
 Meinungs- und Informationsfreiheit
 
 1 Die Meinungs- und Informationsfreiheit ist gewährleistet.
-2 Jede Person hat das Recht, ihre Meinung frei zu bilden und sie ungehindert zu
-äussern und zu verbreiten.
+2 Jede Person hat das Recht, ihre Meinung frei zu bilden und sie ungehindert zu äussern und zu verbreiten.
 3 Jede Person hat das Recht, Informationen frei zu empfangen, aus allgemein zugänglichen Quellen zu beschaffen und zu verbreiten.
 
 Art. 17
@@ -987,8 +985,7 @@ Restwassermengen, den Wasserbau, die Sicherheit der Stauanlagen und die Beeinflu
 4 Über die Wasservorkommen verfügen die Kantone. Sie können für die Wassernut-
 
 zung in den Schranken der Bundesgesetzgebung Abgaben erheben. Der Bund hat
-das Recht, die Gewässer für seine Verkehrsbetriebe zu nutzen; er entrichtet dafür
-eine Abgabe und eine Entschädigung.
+das Recht, die Gewässer für seine Verkehrsbetriebe zu nutzen; er entrichtet dafür eine Abgabe und eine Entschädigung.
 
 16
 
@@ -2007,8 +2004,8 @@ chen Massnahmen.
 4
 
 Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom
-4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000
-4653, 2001 2387 2878, 2002 1209).
+4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000
+4653, 2001 2387, 2002 1209).
 
 31
 
@@ -2074,10 +2071,10 @@ angehoben werden5.
 
 Mit Übergangsbestimmung
 Mit Übergangsbestimmung
-Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. den Bundesbeschluss
-vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV/IV
-(AS 1998 1803). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 1999
-7,5% (Normalsatz), 2,3% (ermässigter Satz) und 3,5% (Sondersatz für Beherbergungsleistungen).
+Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1-3 des
+BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR
+641.20). Danach betragen die Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6%
+(Normalsatz), 2,4% (ermässigter Satz) und 3,6% (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2003).
 
 Schweizerische Eidgenossenschaft
 
@@ -2194,8 +2191,7 @@ gen.
 ganz oder teilweise ungültig.
 4 Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anregung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und
 unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so
-unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der
-Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine
+unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine
 entsprechende Vorlage aus.
 
 34
@@ -2541,11 +2537,11 @@ Bundesgesetzes oder der Verordnung.
 7
 
 Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom
-4. Febr. 2002- AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000
-4653, 2001 2387 2878, 2002 1209).
+4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000
+4653, 2001 2387, 2002 1209).
 Angenommen in der Volksabstimmung vom 2. Dez. 2001 (Erwahrungsbeschluss vom
-4. Febr. 2002- AS 2002 241 242 - und BB vom 22. Juni 2001 - AS 2002 241; BBl 2000
-4653, 2001 2387 2878, 2002 1209).
+4. Febr. 2002 - AS 2002 241 242 - und BB vom 22. Juni 2001 - BBl 2001 2878, 2000
+4653, 2001 2387, 2002 1209).
 
 39
 
@@ -3050,6 +3046,10 @@ Schweizerische Eidgenossenschaft
 
 2. Kapitel: Übergangsbestimmungen
 Art. 196
+
+Übergangsbestimmungen gemäss Bundesbeschluss
+vom 18. Dezember 1998 über eine neue Bundesverfassung10
+
 1. Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
 Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach der
 Annahme der Volksinitiative zum Schutz des Alpengebietes vor dem Transitverkehr
@@ -3096,7 +3096,7 @@ c.
 fern die Strassenverkehrskosten dies rechtfertigen.
 4 Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem
 
-Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz10 anpassen.
+Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz11 anpassen.
 5 Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im
 
 Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
@@ -3106,9 +3106,13 @@ Ansätze im Sinne von Absatz 2 festlegen, bestimmte Fahrzeuge von der Abgabe bef
 Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden
 als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die
 Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein.
-
 10
 
+11
+
+Angenommen in der Volksabstimmung vom 3. März 2002 (Erwahrungsbeschluss des BR
+vom 26. April 2002 - AS 2002 885 - und BB vom 5. Okt. 2001 - BBl 2001 5731, 2000
+2453, 2001 1183, 2002 3690).
 SR 741.01
 
 47
@@ -3239,7 +3243,7 @@ Bundesverfassung
 9. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 1 Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die
 Einzelheiten.
-2 Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes11 nicht angerechnet.
+2 Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes12 nicht angerechnet.
 
 10. Übergangsbestimmung zu Art. 112 (Alters-, Hinterlassenen- und Invalidenversicherung)
 Solange die eidgenössische Alters-, Hinterlassenen- und Invalidenversicherung den
@@ -3248,7 +3252,7 @@ Existenzbedarf nicht deckt, richtet der Bund den Kantonen Beiträge an die Finan
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle
 Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis
 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
-12. ...12
+12. ...13
 13. Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2006 befristet.
 14. Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)
@@ -3256,8 +3260,8 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2006 befristet.
 
 stimmungen durch den Bundesrat erlassen. Für die Ausführungsbestimmungen gelten die folgenden Grundsätze:
 
-11
 12
+13
 
 50
 
@@ -3297,9 +3301,7 @@ Grundstücken;
 10. die Leistungen, die Einrichtungen ohne Gewinnstreben ihren Mitgliedern gegen einen statutarisch festgesetzten Beitrag erbringen;
 11. die Lieferungen von als solchen verwendeten inländischen amtlichen
 Wertzeichen.
-Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der
-Steuererhebung kann die freiwillige Versteuerung von in diesem Buchstaben
-genannten Umsätzen mit Anspruch auf Vorsteuerabzug zugelassen werden.
+Zur Wahrung der Wettbewerbsneutralität oder zur Vereinfachung der Steuererhebung kann die freiwillige Versteuerung von in diesem Buchstaben genannten Umsätzen mit Anspruch auf Vorsteuerabzug zugelassen werden.
 c.
 
 Von der Steuer sind, mit Anspruch auf Vorsteuerabzug, befreit:
@@ -3404,7 +3406,7 @@ n.
 
 101
 
-Die in Artikel 7 des Bundesgesetzes über das Verwaltungsstrafrecht13 für die
+Die in Artikel 7 des Bundesgesetzes über das Verwaltungsstrafrecht14 für die
 Strafbarkeit der Geschäftsbetriebe vorgesehene Sonderordnung kann auch
 auf Fälle angewendet werden, in denen eine Busse von mehr als 5000 Franken in Betracht kommt.
 
@@ -3415,7 +3417,7 @@ nach Ablauf dieser Frist weiterzuverwenden ist.
 3 Für bestimmte im Inland erbrachte Tourismusleistungen kann der Bund im Gesetz
 
 einen tieferen Satz der Mehrwertsteuer festlegen, sofern diese Dienstleistungen in
-erheblichem Ausmass durch Ausländer konsumiert werden und die Wettbewerbsfähigkeit es erfordert14.
+erheblichem Ausmass durch Ausländer konsumiert werden und die Wettbewerbsfähigkeit es erfordert15.
 4 Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2006 befristet.
 
 15. Übergangsbestimmung zu Art. 131 (Biersteuer)
@@ -3423,18 +3425,33 @@ Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Rech
 erhoben.
 16. Übergangsbestimmung zu Art. 132 (Kantonsanteil an der Verrechnungssteuer)
 Bis zur Neuordnung des Finanzausgleichs unter den Kantonen beträgt der Kantonsanteil am Ertrag der Verrechnungssteuer 12 Prozent. Liegt der Satz der Verrechnungssteuer über 30 Prozent, so beträgt der Kantonsanteil 10 Prozent.
-Datum des Inkrafttretens: 1. Januar 200015
+Art. 19716
 
-13
+Übergangsbestimmungen nach Annahme der Bundesverfassung
+vom 18. April 1999
+
+1. Beitritt der Schweiz zur UNO
+1 Die Schweiz tritt der Organisation der Vereinten Nationen bei.
+2 Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der
+Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta enthaltenen Verpflichtungen zu richten.
+
+Datum des Inkrafttretens: 1. Januar 200017
+
 14
-
 15
+
+16
+
+17
 
 SR 313.0
 Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des
-BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung des 23. Dez. 1999 (SR
+BG vom 2. Sept. 1999 über die Mehrwertsteuer, in der Fassung vom 23. Dez. 1999 (SR
 641.20). Danach beträgt der Sondersatz für Beherbergungsleistungen ab 1. Jan. 2001
 3,6% und gilt bis zum 31. Dez. 2003.
+Angenommen in der Volksabstimmung vom 3. März 2002 (Erwahrungsbeschluss des BR
+vom 26. April 2002 - AS 2002 885 - und BB vom 5. Okt. 2001 - BBl 2001 5731, 2000
+2453, 2001 1183, 2002 3690).
 BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
 
 53
@@ -3446,11 +3463,11 @@ Bundesverfassung
 Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 II
 1 Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai
-187416 wird aufgehoben.
+187418 wird aufgehoben.
 2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu über-
 
 führen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
-Art. 32quater Abs. 6 17
+Art. 32quater Abs. 6 19
 
 a.
 
@@ -3458,7 +3475,7 @@ Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen
 sind untersagt.
 b.
 
-Art. 36quinquies Abs. 1 erster Satz, 2 zweiter - letzter Satz und 4 zweiter Satz18
+Art. 36quinquies Abs. 1 erster Satz, 2 zweiter - letzter Satz und 4 zweiter Satz20
 1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter
 
 Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu
@@ -3474,17 +3491,17 @@ der Schwerverkehrsabgabe unterstehen, ausdehnen.
 
 c.
 
-Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz19
+Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz21
 1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den
 Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
 2. ob er den Gegenentwurf dem geltenden Recht vorziehe;
 
-16
-
-17
 18
+
 19
+20
+21
 
 54
 
@@ -3634,8 +3651,7 @@ Aufenthalt 121
 Aufgaben
 – staatliche 35
 – regionale 48
-Aufgabenteilung zwischen Bund und
-Kantonen 3, 54–135
+Aufgabenteilung zwischen Bund und Kantonen 3, 54–135
 Aufgebot der Armee 173, 185
 Aufhebung der Bundesverfassung vom
 29. Mai 1874 Ziff. II
@@ -3721,8 +3737,7 @@ Beistand von Bund und Kantonen 44
 
 Beitragszeit in der beruflichen Vorsorge 196
 Ziff. 11
-Beitritt zu Organisationen und
-Gemeinschaften 140
+Beitritt zu Organisationen und Gemeinschaften 140
 Bekleidung in der Armee 60
 Bemessung von Steuern 127, 129
 Benachrichtigung der Angehörigen 31
@@ -3835,8 +3850,7 @@ Bundessteuern
 – indirekte 85, 106, 130–132, 196 Ziff. 2,
 14, 15
 Bundesverfassung
-– Beschränkung der Souveränität der
-Kantone 3
+– Beschränkung der Souveränität der Kantone 3
 – Durchsetzung 173
 – Inkrafttreten 195
 – Revision 192–194
@@ -3977,8 +3991,7 @@ Errungenschaften (Präambel)
 
 Bundesverfassung
 
-Ersatzabgabe anstelle von Militär-und
-Ersatzdienst 59
+Ersatzabgabe anstelle von Militär-und Ersatzdienst 59
 Ersatzdienst, ziviler 40, 59
 – Erschliessung 108
 – Erstreckung von Mietverhältnissen 109
@@ -4068,8 +4081,7 @@ Gebietsveränderungen zwischen Kantonen
 Gebühren für die Strassenbenützung 82
 Gefährdung der Gesundheit 118
 Gegenentwurf 139, Ziff. II
-Geheimhaltungspflichten gegenüber
-Kommissionen 169
+Geheimhaltungspflichten gegenüber Kommissionen 169
 Gehör, rechtliches 29
 Geisteskrankheit 136
 Geistesschwäche 136
@@ -4099,8 +4111,7 @@ Gericht
 – des Wohnsitzes 30
 Gerichtsinstanzen 29
 Gerichtsstand 30
-Gerichtsverfahren betreffend
-Konsumentenschutz 97
+Gerichtsverfahren betreffend Konsumentenschutz 97
 Gerichtsverhandlung 30
 Gerichtsverwaltung 188
 Gesamtarbeitsverträge 110
@@ -4209,8 +4220,7 @@ Information
 – durch Bundesrat 180
 Informationsfreiheit 16
 Initiative
-– der Ratsmitglieder, Fraktionen,
-Kommissionen und Kantone 160
+– der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160
 – des Bundesrates 181
 – des Volkes 138, 139, 142
 – private 41
@@ -4313,8 +4323,7 @@ Koordination
 Korporationen 37
 Kosten
 – Nationalstrassen 83
-– Kostenanteil der Kantone an den
-Nationalstrassen 83
+– Kostenanteil der Kantone an den Nationalstrassen 83
 – Schwerverkehr 85
 – Strassen 86
 – Strassenverkehr 85, 86, 196 Ziff. 2
@@ -4425,8 +4434,7 @@ Mittel, verfügbare 41
 Mitwirkung
 – der Kantone an der Willensbildung des
 Bundes 45
-– der Kantone an aussenpolitischen
-Entscheiden 55
+– der Kantone an aussenpolitischen Entscheiden 55
 – Mitwirkungsrechte der Bundesversammlung 184
 Moore 78
 Moratorium in der Kernenergie 196 Ziff. 4
@@ -4453,8 +4461,7 @@ Nationalrat,
 – Wahlen 136
 – Zusammensetzung und Wahl 149
 – Zweikammersystem 148
-Nationalratspräsident,
-Nationalratspräsidentin 152, 157
+Nationalratspräsident, Nationalratspräsidentin 152, 157
 Nationalstrassen 83, Ziff. II
 Nationalstrassenabgabe 86, Ziff. II
 Natur 73
@@ -4499,8 +4506,7 @@ Ordnung
 Organe, staatliche 5, 9
 Organisation
 – der Armee 60
-– der Bundesbehörden, grundlegende
-Bestimmungen 164
+– der Bundesbehörden, grundlegende Bestimmungen 164
 – des Bundesgerichts 188
 – der Bundesversammlung 148–155
 – der Bundesverwaltung 178
@@ -4765,8 +4771,7 @@ Steuerveranlagung 128
 Stimmabgabe, unverfälschte 34
 Stimmberechtigte 51, 143
 Stimmrecht
-– in kantonalen und kommunalen
-Angelegenheiten 39
+– in kantonalen und kommunalen Angelegenheiten 39
 – in eidgenössischen Angelegenheiten 39
 Stipendien 66
 Störung der Ordnung in einem Kanton 52
@@ -4783,10 +4788,8 @@ Strassenverkehr
 – Verwendung der Abgaben 86
 Streik 28
 Streitigkeiten
-– zwischen Arbeitnehmern und
-Arbeitgebern 28
-– zwischen Bund und Kantonen oder
-zwischen Kantonen 44, 189
+– zwischen Arbeitnehmern und Arbeitgebern 28
+– zwischen Bund und Kantonen oder zwischen Kantonen 44, 189
 
 68
 
@@ -4847,10 +4850,6 @@ Schweizerische Eidgenossenschaft
 Truppen, Aufgebot in dringlichen Fällen
 185
 
-Urteilsfähigkeit der Kinder und
-Jugendlichen 11
-Urteilsverkündung 30
-
 U
 Übergangsbestimmung 196
 Übertragung
@@ -4876,6 +4875,7 @@ Unfall 41
 Unfallversicherung 117
 Unfruchtbarkeit 119
 Ungültigkeit einer Initiative 139
+UNO Beitritt der Schweiz 197 Ziff. 1
 Unschuldsvermutung 32
 Unterhaltung 93
 Unterhaltungsspiele 196 Ziff. 8
@@ -4892,7 +4892,10 @@ Untersuchungshaft 31
 Unvereinbarkeiten 144
 Unversehrtheit 10, 11, 124
 Uri 1
+
 Urteil 31
+Urteilsfähigkeit der Kinder und Jugendlichen 11
+Urteilsverkündung 30
 
 V
 Verantwortung
@@ -4938,13 +4941,13 @@ Verordnungen
 – des Bundesrats 182
 – befristete 184, 185
 – selbständige 184
-Verpflichtungen der Kantone, grundlegende
-Bestimmungen über 164
 
 69
 
 101
 
+Verpflichtungen der Kantone, grundlegende
+Bestimmungen über 164
 Verrechnungssteuer 132, 134, 196 Ziff. 16
 Versammlungsfreiheit 22
 Versicherungen 98
@@ -4991,13 +4994,13 @@ Volksinitiative
 – allgemein 136, 138–139, 142, 173
 – mit Gegenentwurf 139, Ziff. II
 Volksmehr 139, 142
-Vollzug
-– allgemein 46, 182
 
 70
 
 Bundesverfassung
 
+Vollzug
+– allgemein 46, 182
 – grundlegende Bestimmungen über den
 164
 Voranschlag 126 2, 167, 183
@@ -5043,12 +5046,12 @@ Wertpapiere 132
 Wettbewerb
 – Grundsatz 94
 – unlauterer 96, 97
-– Beschränkungen 96
 
 101
 
 Schweizerische Eidgenossenschaft
 
+– Beschränkungen 96
 Wettbewerbsneutralität 196 Ziff. 14
 Wettbewerbspolitik 96
 Wiedereinbürgerung 38
@@ -5103,8 +5106,7 @@ Zusammenarbeit
 Zusammenhalt des Landes 2
 Zusammenwirken von Bund und Kantonen
 44-49
-Zuschlag zur Verbrauchssteuer auf
-Treibstoffen 86, 131
+Zuschlag zur Verbrauchssteuer auf Treibstoffen 86, 131
 Zuständigkeiten
 – des Bundes 54-135
 – der Bundesversammlung 163-173
@@ -5118,4 +5120,8 @@ Zweikammersystem 148
 
 71
 
+101
+
 72
+
+Bundesverfassung
