@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans pour les installations ferroviaires (OPAPIF)"
 short: "OPAPIF"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20000301-fr-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20010401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des installations ferroviaires
 742.142.1
 
 (OPAPIF)
-du 2 février 2000 (Etat le 28 mars 2000)
+du 2 février 2000 (Etat le 1er mai 2001)
 
 Le Conseil fédéral suisse,
 vu l’art. 97 de la loi du 20 décembre 1957 sur les chemins de fer (LCdF)1,
@@ -34,8 +34,7 @@ La présente ordonnance régit la procédure d’approbation des plans des const
 qui servent de manière exclusive ou prépondérante à l’exploitation du chemin de fer
 (installation ferroviaire).
 
-2 Les exigences applicables aux plans des véhicules et la procédure d'approbation de
-
+2 Les exigences applicables aux plans des véhicules et la procédure d’approbation de
 ces plans sont régis par l’ordonnance du 23 novembre 1983 sur les chemins de fer
 (OCF)3, par les dispositions d’exécution de l’OCF du 15 décembre 1983 (DE OCF)
 et, subsidiairement, par la présente ordonnance.
@@ -45,9 +44,9 @@ analogie à la détermination des zones réservées et des alignements.
 Art. 2
 
 Coordination de la procédure d’approbation des plans et
-de la procédure d'octroi d'une concession d’infrastructure
+de la procédure d’octroi d’une concession d’infrastructure
 
-La procédure d’approbation des plans et la procédure d'octroi d'une concession
+La procédure d’approbation des plans et la procédure d’octroi d’une concession
 d’infrastructure peuvent être réunies en une seule. En pareil cas, les plans doivent
 satisfaire aux exigences de la présente ordonnance et à celles de l’ordonnance du
 25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires4.
@@ -158,14 +157,14 @@ portée, doivent être marqués par des profils;
 
 c.
 
-si un défrichement s'impose, les surfaces à défricher ou les arbres à enlever
+si un défrichement s’impose, les surfaces à défricher ou les arbres à enlever
 doivent être indiqués.
 
 Art. 5
 
 Modifications importantes du projet; procédure
 
-1 Si le projet initial subit des changements importants pendant la procédure d'appro-
+1 Si le projet initial subit des changements importants pendant la procédure d’appro-
 
 bation des plans, le projet modifié doit être de nouveau soumis aux intéressés pour
 avis ou, le cas échéant, mis à l’enquête publique.
@@ -179,22 +178,27 @@ Procédure d'approbation des plans pour les installations ferroviaires
 2 Si les plans sont modifiés après avoir été approuvés, les parties modifiées doivent
 
 faire l’objet d’une nouvelle procédure.
-3 Sauf ordre contraire de l’autorité chargée de l'approbation des plans, les travaux
+3 Sauf ordre contraire de l’autorité chargée de l’approbation des plans, les travaux
 
 concernant les parties inchangées peuvent se poursuivre si l’installation est déjà en
 construction.
 Art. 6
 
-Notification de l'approbation des plans et début de la construction
+Notification de l’approbation des plans et début de la construction
 
-1 La décision d'approbation des plans doit être notifiée au requérant, aux cantons et
+1 La décision d’approbation des plans doit être notifiée au requérant, aux cantons et
 
 communes ayant participé à la procédure, aux autorités fédérales concernées et aux
 opposants.
-2 Elle n'est pas notifiée aux opposants si leurs demandes ont déjà fait l’objet d’une
+2 Elle n’est pas notifiée aux opposants si leurs demandes ont déjà fait l’objet d’une
 décision distincte ayant force de chose jugée.
-3 La construction de l’installation ne peut commencer qu’une fois la décision d'approbation entrée en force.
+3 La construction de l’installation ne peut commencer qu’une fois la décision d’approbation entrée en force.
 
+Art. 6a5
+
+Emoluments
+
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT6.
 Art. 7
 
 Coûts des publications
@@ -227,36 +231,39 @@ Art. 9
 Abrogation du droit en vigueur
 
 L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de
-fer5 est abrogée.
-Art. 10
+fer7 est abrogée.
 
-Modification du droit en vigueur
-
-1. Ordonnance du 5 décembre 1994 sur les installations électriques des chemins de
-fer (OIEC)6:
-Art. 2, let. g
-...
 5
 6
+7
 
+Introduit par le ch. II de l’O du 16 mars 2001 (RO 2001 1081).
+RS 742.102
 [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
-RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 3
 
 742.142.1
 
+Art. 10
+
 Chemins de fer
 
+Modification du droit en vigueur
+
+1. Ordonnance du 5 décembre 1994 sur les installations électriques des chemins de
+fer (OIEC)8:
+Art. 2, let. g
+...
 2. Ordonnance du 25 novembre 1998 sur les émoluments relatifs aux tâches de
-l’Office fédéral des transports7:
+l’Office fédéral des transports9:
 Art. 23, al. 4
 ...
 Art. 25, al. 1
 ...
 Art. 25, al. 2
 Abrogé
-3. Ordonnance du 26 février 1992 sur les voies de raccordement (OVR)8
+3. Ordonnance du 26 février 1992 sur les voies de raccordement (OVR)10
 Art. 7
 ...
 Art. 11
@@ -271,11 +278,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
-7
 8
+9
+10
 
 4
 
+RS 734.42. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 742.102. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 RS 742.141.51. La modification mentionnée ci-dessous est insérée dans ladite
