@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulla parte generale del diritto delle assicurazioni sociali
 (LPGA)
-del 6 ottobre 2000 (Stato 3 maggio 2005)
+del 6 ottobre 2000 (Stato 4 novembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1
@@ -821,8 +821,9 @@ Procedura semplificata
 1 Le prestazioni, i crediti e le ingiunzioni che non sono contemplati nell’articolo 49
 
 capoverso 1 possono essere sbrigati con una procedura semplificata.
-2 L’interessato può esigere che sia emanata una decisione.20
+2 L’interessato può esigere entro un anno dall’insorgere del diritto alla prestazione
 
+che sia emanata una decisione.
 Art. 52
 
 Opposizione
@@ -843,14 +844,12 @@ Revisione e riconsiderazione
 
 essere sottoposte a revisione se l’assicurato o l’assicuratore scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non potevano essere
 prodotti in precedenza.
-2 L’assicuratore può tornare21 sulle decisioni o sulle decisioni su opposizione
+2 L’assicuratore può tornare20 sulle decisioni o sulle decisioni su opposizione
 formalmente passate in giudicato se è provato che erano manifestamente errate e se
 la loro rettifica ha una notevole importanza.
 
 20
-21
 
-RU 2005 1935
 Testo rettificato dalla Commissione di redazione dell’Assemblea federale
 [art. 33 LRC – RU 1974 1051].
 
@@ -877,23 +876,23 @@ non possono più essere impugnate mediante opposizione o ricorso;
 b.
 
 possono ancora essere impugnate, ma l’opposizione o il ricorso non ha
-effetto sospensivo;
+effeto sospensivo;
 
 c.
 
-l’effetto sospensivo di un’opposizione o di un ricorso22 è stato revocato.
+l’effetto sospensivo di un’opposizione o di un ricorso21 è stato revocato.
 
 2 Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento
 
 di una somma in contanti o a fornire una cauzione sono parificate alle sentenze
-esecutive giusta l’articolo 80 della legge federale dell’11 aprile 188923 sulla esecuzione e sul fallimento.
+esecutive giusta l’articolo 80 della legge federale dell’11 aprile 188922 sulla esecuzione e sul fallimento.
 Art. 55
 
 Regole particolari di procedura
 
 1 Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in
 
-modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196824 sulla procedura amministrativa.
+modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196823 sulla procedura amministrativa.
 2 La procedura dinanzi a un’autorità federale è retta dalla legge sulla procedura
 
 amministrativa, salvo se si tratta di prestazioni, crediti e disposizioni concernenti il
@@ -917,9 +916,9 @@ Tribunale cantonale delle assicurazioni
 Ogni Cantone istituisce un tribunale delle assicurazioni per giudicare come istanza
 unica i ricorsi in materia di assicurazioni sociali.
 
+21
 22
 23
-24
 
 14
 
@@ -967,12 +966,12 @@ Art. 61
 
 Regole di procedura
 
-1 Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 196825
+1 Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 196824
 
 sulla procedura amministrativa, la procedura dinanzi al tribunale cantonale delle
 assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
 
-25
+24
 
 a.
 
@@ -1004,7 +1003,7 @@ Assicurazione sociale
 d.
 
 il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può
-cambiare una decisione o una decisione su opposizione a sfavore26 del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle
+cambiare una decisione o una decisione su opposizione a sfavore25 del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle
 parti la possibilità di esprimersi e di ritirare il ricorso;
 
 e.
@@ -1041,7 +1040,7 @@ Tribunale federale delle assicurazioni
 1 Il ricorso di diritto amministrativo può essere interposto presso il Tribunale fede-
 
 rale delle assicurazioni contro le decisioni emanate dai tribunali cantonali delle
-assicurazioni giusta la legge federale del 16 dicembre 194327 sull’organizzazione
+assicurazioni giusta la legge federale del 16 dicembre 194326 sull’organizzazione
 giudiziaria.
 2 Per l’esecuzione delle decisioni su ricorso di prima istanza è applicabile per analo-
 
@@ -1062,8 +1061,8 @@ sono considerate insieme come un’unica assicurazione sociale.
 3 Il coordinamento delle prestazioni all’interno di un’assicurazione sociale è retto
 
 dalla singola legge interessata.
+25
 26
-27
 
 16
 
@@ -1139,7 +1138,7 @@ bili, salvo nei casi di sovraindennizzo.
 
 singola legge interessata e nel seguente ordine:
 
-28
+27
 
 a.
 
@@ -1153,7 +1152,7 @@ dall’assicurazione militare o dall’assicurazione contro gli infortuni;
 c.
 
 dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-secondo la legge federale del 25 giugno 198228 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
+secondo la legge federale del 25 giugno 198227 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
 
 RS 831.40
 
@@ -1258,7 +1257,7 @@ contro gli infortuni;
 d.
 
 per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità secondo la LPP29 è contestata: la
+per la vecchiaia, i superstiti e l’invalidità secondo la LPP28 è contestata: la
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo
 la LPP.
 
@@ -1267,7 +1266,7 @@ considerazione.
 
 Art. 71
 
-Rimborso degli anticipi30
+Diritto di ricorso reciproco
 
 L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni secondo le
 disposizioni che disciplinano la sua attività. Se il caso è assunto da un altro assicuratore, questi deve rimborsare gli anticipi entro i limiti del suo obbligo di versare
@@ -1287,14 +1286,12 @@ responsabili.
 dell’assicuratore.
 3 Ai diritti passati all’assicuratore sono applicabili i termini di prescrizione dei diritti
 
-del danneggiato; per il diritto di regresso dell’assicuratore, i termini decorrono tutta-
+del danneggiato; per il diritto di regresso dell’assicuratore, i termini decorrono tuttavia soltanto dal momento i cui questi è venuto a conoscenza delle prestazioni che è
+chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.
 
-29
-30
+28
 
 RS 831.40
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 58 cpv. 2 LParl – RS 171.10].
 
 19
 
@@ -1302,8 +1299,6 @@ Testo rettificato dalla Commissione di redazione dell’Assemblea federale
 
 Assicurazione sociale
 
-via soltanto dal momento i cui questi è venuto a conoscenza delle prestazioni che è
-chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.
 4 Se il danneggiato è titolare di un credito diretto nei confronti dell’assicuratore di
 
 responsabilità civile, l’assicuratore è surrogato anche nel diritto del danneggiato. Le
@@ -1424,14 +1419,14 @@ d’esecuzione o dei loro funzionari.
 
 responsabilità sussidiaria della Confederazione per organizzazioni esterne
 all’amministrazione ordinaria della Confederazione è disciplinata conformemente
-all’articolo 19 della legge del 14 marzo 195831 sulla responsabilità.
+all’articolo 19 della legge del 14 marzo 195829 sulla responsabilità.
 
 4 Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente
 
 legge. Non è svolta alcuna procedura d’opposizione. Gli articoli 3–9, 11, 12, 20
 capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono applicabili per analogia.
 
-31
+29
 
 RS 170.32
 
@@ -1445,15 +1440,15 @@ Assicurazione sociale
 
 un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito
 delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle
-autorità e dei funzionari secondo le disposizioni del Codice penale32.
+autorità e dei funzionari secondo le disposizioni del Codice penale30.
 Art. 79
 
 Disposizioni penali
 
-1 Sono applicabili le disposizioni generali del Codice penale33 nonché l’articolo 6
+1 Sono applicabili le disposizioni generali del Codice penale31 nonché l’articolo 6
 
-della legge del 22 marzo 197434 sul diritto penale amministrativo e l’articolo 258
-della legge federale del 15 giugno 193435 sulla procedura penale federale.
+della legge del 22 marzo 197432 sul diritto penale amministrativo e l’articolo 258
+della legge federale del 15 giugno 193433 sulla procedura penale federale.
 2 L’azione penale spetta ai Cantoni.
 
 Art. 80
@@ -1487,10 +1482,10 @@ correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta
 rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo
 l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
 
+30
+31
 32
 33
-34
-35
 
 22
 
@@ -1526,10 +1521,10 @@ Referendum ed entrata in vigore
 
 scadenza del termine inutilizzato di referendum o accettato che sia in votazione
 popolare.
-Data dell’entrata in vigore:36 1° gennaio 2003
+Data dell’entrata in vigore:34 1° gennaio 2003
 art. 83 cpv. 2: 1° marzo 2001
 
-36
+34
 
 DCF dell’11 set. 2002 (RU 2002 3393)
 
@@ -1539,18 +1534,18 @@ DCF dell’11 set. 2002 (RU 2002 3393)
 
 Assicurazione sociale
 
-Allegato37
+Allegato35
 
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge del 23 marzo 196238 sui rapporti fra i Consigli (LRC)
+1. Legge del 23 marzo 196236 sui rapporti fra i Consigli (LRC)
 Ingresso
 ...
 Art. 43 cpv. 3 lett. g
 ...
 
-2. Legge federale del 20 dicembre 196839 sulla procedura
+2. Legge federale del 20 dicembre 196837 sulla procedura
 amministrativa (PA)
 Ingresso
 ...
@@ -1559,10 +1554,10 @@ Art. 1 cpv. 3 secondo periodo
 Art. 3 lett. dbis
 ...
 
-37
-38
+35
+36
 
-39
+37
 
 24
 
@@ -1580,35 +1575,35 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-3. Legge del 18 marzo 198340 sulla responsabilità civile in materia
+3. Legge del 18 marzo 198338 sulla responsabilità civile in materia
 nucleare (LRCN)
 Ingresso
 Art. 9 cpv. 1
 ...
 
-4. Legge federale del 19 dicembre 195841 sulla circolazione stradale
+4. Legge federale del 19 dicembre 195839 sulla circolazione stradale
 (LCStr)
 Ingresso
 ...
 Art. 80
 ...
 
-5. Legge federale del 21 dicembre 194842 sulla navigazione aerea (LNA)
+5. Legge federale del 21 dicembre 194840 sulla navigazione aerea (LNA)
 Ingresso
 ...
 Art. 77 cpv. 1
 ...
 
-6. Legge del 6 ottobre 199543 sul servizio civile (LSC)
+6. Legge del 6 ottobre 199541 sul servizio civile (LSC)
 Ingresso
 ...
 Art. 53 cpv. 2 lett. b
 Abrogata
 
+38
+39
 40
 41
-42
-43
 
 RS 732.44. Le modificazioni qui appresso sono state inserite nella L menzionata.
 RS 741.01. Le modificazioni qui appresso sono state inserite nella LF menzionata.
@@ -1621,7 +1616,7 @@ RS 824.0. La modificazione qui appresso é stata inserita nella L menzionata.
 
 Assicurazione sociale
 
-7. Legge federale del 20 dicembre 194644 sull’assicurazione per la
+7. Legge federale del 20 dicembre 194642 sull’assicurazione per la
 vecchiaia e per i superstiti (LAVS)
 Ingresso
 ...
@@ -1658,7 +1653,7 @@ Art. 18 cpv. 1 secondo periodo e 2 primo periodo
 Art. 20 rubrica e cpv. 1
 ...
 
-44
+42
 
 26
 
@@ -1731,7 +1726,7 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-Art. 71a
+Art. 71a.
 ...
 Art. 72 cpv. 1
 ...
@@ -1768,7 +1763,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-8. Legge federale del 19 giugno 195945 sull’assicurazione per l’invalidità
+8. Legge federale del 19 giugno 195943 sull’assicurazione per l’invalidità
 (LAI)
 Ingresso
 ...
@@ -1789,7 +1784,7 @@ Art. 5
 Art. 6 cpv. 2
 ...
 
-45
+43
 
 30
 
@@ -1845,7 +1840,7 @@ Art. 42 cpv. 1 e 2
 1 ...
 2 abrogato
 
-Art. 44
+Art. 44.
 ...
 Art. 45bis e 46
 Abrogati
@@ -1905,7 +1900,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-9. Legge federale del 19 marzo 196546 sulle prestazioni complementari
+9. Legge federale del 19 marzo 196544 sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC)
 Ingresso
 ...
@@ -1922,7 +1917,7 @@ Art. 2 cpv. 1, 2 frase introduttiva e 4
 Art. 3 cpv. 2
 ...
 
-46
+44
 
 34
 
@@ -1961,7 +1956,7 @@ Art. 15a
 
 Assicurazione sociale
 
-10. Legge federale del 25 giugno 198247 sulla previdenza professionale
+10. Legge federale del 25 giugno 198245 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (LPP)
 Ingresso
 ...
@@ -1970,7 +1965,7 @@ Abrogato
 Art. 34a
 ...
 
-11. Legge federale del 18 marzo 199448 sull’assicurazione malattie
+11. Legge federale del 18 marzo 199446 sull’assicurazione malattie
 (LAMal)
 Ingresso
 ...
@@ -1986,8 +1981,8 @@ Art. 2
 Abrogato
 Art. 3 cpv. 3 e lett. a
 ...
-47
-48
+45
+46
 
 36
 
@@ -2082,12 +2077,12 @@ Art. 93a cpv. 2
 Art. 95
 Abrogato
 
-12. Legge federale del 20 marzo 198149 sull’assicurazione contro gli
+12. Legge federale del 20 marzo 198147 sull’assicurazione contro gli
 infortuni (LAINF)
 Ingresso
 ...
 
-49
+47
 
 RS 832.20. Le modificazioni qui appresso sono state inserite nella LF menzionata.
 
@@ -2275,12 +2270,12 @@ Art. 110
 Art. 114 e 115
 Abrogati
 
-13. Legge federale del 19 giugno 199250 sull’assicurazione militare
+13. Legge federale del 19 giugno 199248 sull’assicurazione militare
 (LAM)
 Ingresso
 ...
 
-50
+48
 
 RS 833.1 . Le modificazioni qui appresso sono state inserite nella LF menzionata.
 
@@ -2337,7 +2332,7 @@ Art. 28 cpv. 3 primo periodo e 4
 ...
 Art. 29 cpv. 2 primo periodo
 ...
-Art. 31
+Art. 31.
 ...
 Art. 33 cpv. 1 primo periodo e 3
 1 ...
@@ -2442,7 +2437,7 @@ Art. 107
 Art. 112 cpv. 1
 ...
 
-14. Legge federale del 25 settembre 195251 sulle indennità di perdita
+14. Legge federale del 25 settembre 195249 sulle indennità di perdita
 di guadagno in caso di servizio militare, servizio civile o servizio
 di protezione civile (LIPG)
 Ingresso
@@ -2451,7 +2446,7 @@ Titolo prima dell’art. 1
 ...
 Art. 1
 ...
-51
+49
 
 50
 
@@ -2507,7 +2502,7 @@ Art. 29
 Art. 29a
 ...
 
-15. Legge federale del 20 giugno 195252 sugli assegni familiari
+15. Legge federale del 20 giugno 195250 sugli assegni familiari
 nell’agricoltura (LAF)
 Ingresso
 ...
@@ -2526,7 +2521,7 @@ Art. 14 cpv. 2 e 3
 Art. 17
 Abrogato
 
-52
+50
 
 52
 
@@ -2543,7 +2538,7 @@ Art. 22
 Art. 25
 ...
 
-16. Legge del 25 giugno 198253 sull’assicurazione contro la
+16. Legge del 25 giugno 198251 sull’assicurazione contro la
 disoccupazione (LADI)
 Ingresso
 ...
@@ -2561,7 +2556,7 @@ Art. 6
 Art. 12
 ...
 
-53
+51
 
 RS 837.0. Le modificazioni qui appresso sono state inserite nella L menzionata.
 
