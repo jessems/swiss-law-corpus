@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/10_10_10"
 title: "Verordnung vom 2. Dezember 1991 über das Überwachungsgeschwader (UeGV)"
 short: "UeGV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/10_10_10/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-10_10_10-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/10_10_10/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-10_10_10-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verordnung
 510.102
 
 (UeGV)
-vom 2. Dezember 1991 (Stand am 7. Dezember 1999)
+vom 2. Dezember 1991 (Stand am 17. Oktober 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 101 Absatz 4 und 150 des Militärgesetzes 1
+gestützt auf die Artikel 101 Absatz 4 und 150 des Militärgesetzes1
 sowie auf das Beamtengesetz2,3
 verordnet:
 
@@ -72,9 +72,7 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 98).
 4
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 98).
 5
-Werden in dieser Verordnung Formen wie «der Angehörige des
-Überwachungsgeschwaders», «der Kommandant», «Berufsmilitärpiloten» usw.
-verwendet, so gelten diese Bezeichnungen für Personen beider Geschlechter.
+Werden in dieser Verordnung Formen wie «der Angehörige des Überwachungsgeschwaders», «der Kommandant», «Berufsmilitärpiloten» usw. verwendet, so gelten diese Bezeichnungen für Personen beider Geschlechter.
 
 1
 
@@ -153,15 +151,14 @@ Luftrettung.7
 
 3 Die Angehörigen können zu Dienstleistungen in den Stäben der Gruppen und in
 
-den Bundesämtern des Eidgenössischen Departementes für Verteidigung, Bevölkerungschutz und Sport 8 (VBS) eingesetzt werden.
+den Bundesämtern des Eidgenössischen Departementes für Verteidigung, Bevölkerungschutz und Sport8 (VBS) eingesetzt werden.
 Art. 59
 
 Unterstellung
 
 1
 
-Das Überwachungsgeschwader ist dem Kommandanten der Fliegerbrigade 31
-unterstellt.
+Das Überwachungsgeschwader ist dem Kommandanten der Fliegerbrigade 31 unterstellt.
 
 6
 7
@@ -274,7 +271,7 @@ Die Besoldung der Angehörigen wird im Rahmen der ihrer Funktion entsprechenden 
 2
 
 Die Vergütung für ausserordentliche Dienstleistungen sowie die Flugentschädigung
-richten sich nach der Militärflugdienstverordnung vom 5. Dezember 1994 14.
+richten sich nach der Militärflugdienstverordnung vom 5. Dezember 199414.
 
 Art. 13
 
@@ -291,10 +288,9 @@ Art. 15
 Wohnsitz
 
 1 Dem Dienstort ist ein Wohnkreis von 50 km Luftlinie zugeordnet.
-2 Wenn
+2 Wenn es der Dienst gestattet, können die Zentralen Dienste der Luftwaffe auf Ge-
 
-es der Dienst gestattet, können die Zentralen Dienste der Luftwaffe auf
-Gesuch hin einen Wohnsitz ausserhalb des Wohnkreises bewilligen.
+such hin einen Wohnsitz ausserhalb des Wohnkreises bewilligen.
 Art. 16
 
 Versetzung
@@ -368,13 +364,12 @@ kunft bzw. eingenommene Mahlzeiten ausgerichtet.
 
 ne Mahlzeitenvergütung nur Anspruch, wenn die Mahlzeit aus dienstlichen, vom
 Angehörigen nicht beeinflussbaren Gründen ausserhalb des eigenen Haushalts eingenommen werden muss.
-4 Wird eine Vergütung für Dienstreisen ausgerichtet, so fällt die Vergütung nach
+4 Wird eine Vergütung für Dienstreisen ausgerichtet, so fällt die Vergütung nach Ab-
 
-Absatz 1 für die gleiche Mahlzeit dahin.
+satz 1 für die gleiche Mahlzeit dahin.
 5 Hat der Angehörige am Dienstort oder in dessen unmittelbarer Nähe vertraglich ein
 
-Zimmer oder eine Wohnung gemietet, so erhält er bei Abwesenheit infolge von auswärtigem Einsatz, Ferien, Militärdienst, Krankheit oder Unfall an die Kosten der
-unbenützten Unterkunft eine Vergütung während höchstens drei Monaten. Bedingung
+Zimmer oder eine Wohnung gemietet, so erhält er bei Abwesenheit infolge von auswärtigem Einsatz, Ferien, Militärdienst, Krankheit oder Unfall an die Kosten der unbenützten Unterkunft eine Vergütung während höchstens drei Monaten. Bedingung
 ist, dass die Unterkunft reserviert bleibt und bezahlt werden muss.
 Art. 19
 
@@ -430,10 +425,8 @@ zwischen dem Ort der Dienstleistung und dem Übernachtungsort als Privatfahrten
 werden, wenn tatsächlich Unterkunft bezogen wird. Vorbehalten bleiben die Ausnahmen nach Artikel 23.
 5 Die Zentralen Dienste der Luftwaffe können dem Angehörigen, dem auf Dienstrei-
 
-sen bis zu einer Woche zusätzliche Auslagen erwachsen, auf Gesuch hin einen
-Zuschlag bis zu den Ansätzen nach Ziffer 3 des Anhangs 1 IKV-VBS gewähren. In
-begründeten Einzelfällen kann er, gegen Vorlage der entsprechenden Rechnungen,
-die Rückerstattung der tatsächlichen Auslagen bewilligen. Fallen die Mehrkosten bei
+sen bis zu einer Woche zusätzliche Auslagen erwachsen, auf Gesuch hin einen Zuschlag bis zu den Ansätzen nach Ziffer 3 des Anhangs 1 IKV-VBS gewähren. In begründeten Einzelfällen kann er, gegen Vorlage der entsprechenden Rechnungen, die
+Rückerstattung der tatsächlichen Auslagen bewilligen. Fallen die Mehrkosten bei
 Dienstreisen an, die ununterbrochen länger als eine Woche dauern, entscheidet das
 VBS.
 6 Der Angehörige, der aus dienstlichen, von ihm nicht beeinflussbaren Gründen am
@@ -459,14 +452,10 @@ SR 512.411
 
 510.102
 
-2 Bei
+2 Bei Abwesenheit infolge von Dienstreisen, Arbeiten am Dienstort, besoldetem Mi-
 
-Abwesenheit infolge von Dienstreisen, Arbeiten am Dienstort, besoldetem
-Militärdienst oder Urlaub während der Oster-, Weihnachts- und Neujahrstage wird
-die Vergütung für das Übernachten unter den Voraussetzungen nach Absatz 1 für
-höchstens acht Nächte bezahlt. Bei längerer Abwesenheit entscheidet das VBS auf
-Gesuch hin.
-
+litärdienst oder Urlaub während der Oster-, Weihnachts- und Neujahrstage wird die
+Vergütung für das Übernachten unter den Voraussetzungen nach Absatz 1 für höchstens acht Nächte bezahlt. Bei längerer Abwesenheit entscheidet das VBS auf Gesuch hin.
 3
 
 Den als Schüler an die Militärische Führungsschule (MFS) der Eidgenössischen
@@ -495,8 +484,7 @@ an den Einsatzort des Angehörigen;
 
 c.
 
-für den ledigen Angehörigen eine Besuchsreise an den Wohnort seiner
-Eltern.
+für den ledigen Angehörigen eine Besuchsreise an den Wohnort seiner Eltern.
 
 3 Der Angehörige hat Anspruch auf eine weitere Besuchsreise als Dienstfahrt:
 
@@ -557,7 +545,7 @@ November 195920 wegen besoldeten Militärdienstes unterbleibt.
 
 Soweit es der Dienst gestattet, sind die Ferien möglichst zusammenhängend zu gewähren. Bei der zeitlichen Festlegung ist den persönlichen Verhältnissen der Angehörigen nach Möglichkeit Rechnung zu tragen. Angehörige mit schulpflichtigen
 Kindern haben Anspruch auf jährlich mindestens zwei zusammenhängende Wochen
-Ferien während einer der Schulferienperioden. 21
+Ferien während einer der Schulferienperioden.21
 
 3
 
@@ -569,8 +557,7 @@ Weisungen.22
 
 4 Der Berufsmilitärpilot hat wegen der mit seiner Tätigkeit verbundenen besonderen
 
-physischen und psychischen Belastung zwecks Sicherstellung der Flugsicherheit
-Anspruch auf jährlich eine zusätzliche Ferienwoche.
+physischen und psychischen Belastung zwecks Sicherstellung der Flugsicherheit Anspruch auf jährlich eine zusätzliche Ferienwoche.
 
 5. Abschnitt: Verantwortlichkeiten
 Art. 29
@@ -601,11 +588,11 @@ SR 170.32
 SR 510.10
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 98).
 
+510.102
+
 Überwachungsgeschwader
 
 Art. 3026
-
-510.102
 
 Strafrechtliche Verantwortlichkeit
 
@@ -614,11 +601,11 @@ Art. 31
 
 Strassenverkehrsvorschriften
 
-1 Der
+1 Der Angehörige untersteht
 
-Angehörige untersteht auf Dienstfahrten den Vorschriften über den zivilen
+auf Dienstfahrten den Vorschriften über den zivilen
+
 Strassenverkehr.
-
 2 Steht er im besoldeten Militärdienst oder führt er ein Fahrzeug mit militärischen
 
 Kontrollschildern, so untersteht er zudem den Vorschriften über den militärischen
@@ -637,8 +624,7 @@ des Bundes über den Strassenverkehr verstösst.
 tersteht er der zivilen Gerichtsbarkeit, auch wenn er ein Dienstfahrzeug mit Militärkontrollschildern führt.
 3 Verletzt er auf Fahrten nach Absatz 2 Verkehrsvorschriften im Zusammenhang mit
 
-einer weiteren, nach Militärstrafgesetz strafbaren Handlung, so untersteht er der
-Militärgerichtsbarkeit.
+einer weiteren, nach Militärstrafgesetz strafbaren Handlung, so untersteht er der Militärgerichtsbarkeit.
 
 6. Abschnitt:
 Bestimmungen, die sich aus der militärischen Stellung ergeben
@@ -682,7 +668,7 @@ Organisation und Verwaltung
 2
 
 Im Übrigen gelten die Beförderungsbedingungen der Verordnung vom 20. September 199931 über die Dauer der Militärdienstpflicht, die Ausbildungsdienste sowie
-die Beförderungen und Mutationen in der Armee. 32
+die Beförderungen und Mutationen in der Armee.32
 
 3-6
 
@@ -710,26 +696,15 @@ ten Fällen das Dienstverhältnis jeweils für ein weiteres Kalenderjahr über d
 Kalenderjahres, in dem der Angehörige das 62. Altersjahr erfüllt.
 3 Das Dienstverhältnis der Angehörigen, die gemäss Feststellung der Wahlbehörde
 
-aus anderen Gründen als Invalidität und ohne eigenes Verschulden nicht mehr in ihrer beamtenrechtlichen Stellung verwendet werden, kann von der Wahlbehörde bereits nach dem vollendeten 50. Altersjahr aufgelöst werden. Ist der Bundesrat Wahlbehörde, so entscheidet das VBS.
+aus andern Gründen als Invalidität und ohne eigenes Verschulden nicht mehr in ihrer
+beamtenrechtlichen Stellung verwendet werden, kann von der Wahlbehörde bereits
+nach dem vollendeten 55. Altersjahr aufgelöst werden. Ist der Bundesrat Wahlbehörde, so entscheidet das VBS.35
 Art. 37
 
 Mithilfe bei Berufswechsel
 
 Dem Angehörigen kann eine finanzielle Mithilfe gewährt werden, wenn:
-a.
 
-ihm anlässlich eines Laufbahngesprächs ein Berufswechsel empfohlen wird;
-
-b.
-
-er nach Artikel 36 Absatz 3 aus dem Bundesdienst ausscheidet.
-
-Art. 38
-
-Freiwillige Auflösung des Dienstverhältnisses
-
-Löst der Angehörige sein Dienstverhältnis freiwillig auf, so unterbleibt die Rückforderung eines Besoldungsteils nach Artikel 56 Absatz 2 der Beamtenordnung (1) vom
-10. November 195935.
 31
 32
 33
@@ -738,21 +713,37 @@ Löst der Angehörige sein Dienstverhältnis freiwillig auf, so unterbleibt die 
 
 10
 
+a.
+
+ihm anlässlich eines Laufbahngesprächs ein Berufswechsel empfohlen wird;
+
+b.
+
+er nach Artikel 36 Absatz 3 aus dem Bundesdienst ausscheidet.
+
 SR 512.21
 Fassung gemäss Art. 121 Ziff. 3 der Ausbildungsdienstverordnung vom 20. Sept. 1999, in
 Kraft seit 1. Jan. 2000 (SR 512.21).
 Aufgehoben durch Art. 121 Ziff. 3 der Ausbildungsdienstverordnung vom 20. Sept. 1999
 (SR 512.21).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 98).
-SR 172.221.101
+Eingefügt durch Ziff. II 1 der V vom 28. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2429).
 
 Überwachungsgeschwader
 
+Art. 38
+
 510.102
 
+Freiwillige Auflösung des Dienstverhältnisses
+
+Löst der Angehörige sein Dienstverhältnis freiwillig auf, so unterbleibt die Rückforderung eines Besoldungsteils nach Artikel 56 Absatz 2 der Beamtenordnung (1) vom
+10. November 195936.
+
 8. Abschnitt: Rechtsschutz
-Art. 3936
-Für den Rechtsschutz des Angehörigen gelten das Militärgesetz37 und das Beamtenrecht.
+Art. 3937
+Für den Rechtsschutz des Angehörigen gelten das Militärgesetz38 und das Beamtenrecht.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 40
@@ -764,7 +755,7 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Dezember 197438 betreffend das Überwachungsgeschwader wird aufgehoben.
+Die Verordnung vom 18. Dezember 197439 betreffend das Überwachungsgeschwader wird aufgehoben.
 Art. 42
 
 Inkrafttreten
@@ -774,7 +765,9 @@ Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 36
 37
 38
+39
 
+SR 172.221.101
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 98).
 SR 510.10
 In der AS nicht veröffentlicht.
