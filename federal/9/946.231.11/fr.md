@@ -1,0 +1,277 @@
+---
+jurisdiction: "CH"
+sr: "946.231.11"
+eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
+title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
+lang: "fr"
+version: "2003-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030121-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+946.231.11
+Ordonnance
+sur le commerce international des diamants bruts
+(Ordonnance sur les diamants)
+du 29 novembre 2002 (Etat le 11 février 2003)
+
+Le Conseil fédéral suisse,
+vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
+vu la décision du 5 novembre 2002 de la Conférence du Processus de Kimberley,
+arrête:
+
+Art. 1
+
+Objet
+
+La présente ordonnance règle l’importation, l’exportation et le transit de diamants
+bruts ainsi que leur entrée et leur sortie d’entrepôts douaniers.
+Art. 2
+
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+a.
+
+«système de certification PK»: le système de certification du Processus de
+Kimberley;
+
+b.
+
+«participant»: les Etats et les organisations internationales participant au
+système de certification PK et mentionnés à l’annexe de la présente ordonnance;
+
+c.
+
+«certificat»: le document infalsifiable dûment délivré par une autorité compétente d’un participant, attestant qu’un chargement de diamants bruts satisfait aux exigences du système de certification PK;
+
+d.
+
+«diamant brut»: un diamant des positions tarifaires douanières2 7102.10,
+7102.21 et 7102.31.
+
+Art. 3
+
+Importation
+
+1 L’importation de diamants bruts n’est autorisée que:
+
+a.
+
+si l’envoi est accompagné du certificat d’un participant;
+
+b.
+
+si les diamants bruts sont logés dans des contenants inviolables et scellés; et
+
+c.
+
+s’il est clairement reconnaissable que le certificat appartient à l’envoi.
+
+2 Les autorités douanières informent le Secrétariat d’Etat à l’économie (seco) de
+
+toute irrégularité.
+
+RO 2002 4357
+1
+RS 946.231
+2
+RS 632.10 annexe
+
+1
+
+946.231.11
+
+Art. 4
+
+Commerce extérieur
+
+Exportation
+
+1 L’exportation de diamants bruts n’est autorisée que:
+
+a.
+
+si l’envoi est destiné à un participant;
+
+b.
+
+si l’envoi est accompagné d’un certificat suisse confirmé par les autorités
+douanières;
+
+c.
+
+si les diamants bruts sont logés dans des contenants inviolables et scellés; et
+
+d.
+
+s’il est clairement reconnaissable que le certificat appartient à l’envoi.
+
+2 Un certificat suisse est confirmé par les autorités douanières:
+
+a.
+
+si les données qu’il contient correspondent aux marchandises destinées à
+l’exportation; et
+
+b.
+
+si les diamants bruts ont été envoyés en Suisse par un participant.
+
+3 Les autorités douanières informent le seco de toute irrégularité.
+4 Les certificats suisses peuvent être retirés auprès du seco contre un émolument de
+50 francs.
+
+Art. 5
+
+Importation et exportation temporaires
+
+Les prescriptions relatives à l’importation et à l’exportation s’appliquent également
+à l’importation et à l’exportation temporaires de diamants bruts.
+Art. 6
+
+Transit
+
+Les prescriptions des art. 3 et 4 ne sont pas applicables aux envois de diamants bruts
+en transit sous contrôle douanier.
+Art. 7
+
+Entrée en entrepôt douanier et sortie d’entrepôt douanier
+
+Les prescriptions applicables à l’importation et à l’exportation s’appliquent également à l’entrée dans un entrepôt douanier et à la sortie d’un entrepôt douanier.
+Art. 8
+
+Bureaux de douane compétents
+
+1 Les diamants bruts ne peuvent être dédouanés qu’aux bureaux de douane des aéro-
+
+ports de Bâle, de Genève et de Zurich.
+2 La Direction générale des douanes peut, en accord avec le seco, déclarer des bu-
+
+reaux de douane supplémentaires compétents pour le dédouanement des diamants
+bruts.
+Art. 9
+
+Conservation des documents
+
+Tous les documents importants relatifs au commerce des diamants bruts doivent être
+conservés pendant cinq ans à compter de la date du dédouanement et être remis sur
+demande aux autorités compétentes.
+
+2
+
+946.231.11
+
+Diamants bruts
+
+Art. 10
+
+Contrôles
+
+1 Le seco effectue les contrôles. Il peut ordonner des séquestres et des confiscations.
+2 Les contrôles à la frontière incombent à l’Administration fédérale des douanes.
+
+Art. 11
+
+Dispositions pénales
+
+1 Quiconque aura violé les dispositions des art. 3 à 7 sera puni conformément à
+
+l’art. 9 de la loi sur les embargos.
+2 Quiconque aura violé les dispositions de l’art. 9 sera puni conformément à l’art. 10
+de la loi sur les embargos.
+3 Le seco poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les em-
+
+bargos.
+4 Les art. 11, al. 2, et 14, al. 2, de la loi sur les embargos sont réservés.
+
+Art. 12
+
+Modification du droit en vigueur
+
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+1. Ordonnance du 25 novembre 1998 instituant des mesures à l’encontre
+de l’UNITA3
+Art. 5
+...
+2. Ordonnance du 8 décembre 1997 instituant des mesures à l’encontre
+de la Sierra Leone4
+Art. 2a
+...
+Art. 13
+
+Disposition transitoire
+
+Un certificat suisse est également confirmé par les autorités douanières si les diamants bruts se trouvaient en Suisse avant le 1er janvier 2003.
+Art. 14
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2003.
+
+3
+4
+
+[RO 1999 151, 2000 187 art. 21 ch. 14, 2001 3583, 2002 1947 3957. RO 2003 133]
+RS 946.209. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+3
+
+946.231.11
+
+Commerce extérieur
+
+Annexe5
+(art. 2, let. b)
+
+Liste des participants
+Afrique du Sud
+Angola
+Arménie*
+Australie
+Botswana
+Brésil
+Burkina Faso
+Canada
+Chine
+Communauté européenne
+Corée du Sud
+Côte d’Ivoire
+Emirats arabes unis
+Etats-Unis d’Amérique
+Gabon
+Ghana
+Guinée
+Inde
+Israël
+Japon*
+
+Laos*
+Lesotho
+Maurice
+Mexique
+Namibie
+Norvège
+Philippines
+République centrafricaine*
+République démocratique du Congo
+Russie
+Sierra Leone
+Sri Lanka*
+Suisse
+Swaziland
+Tanzanie
+Thaïlande*
+Ukraine*
+Vietnam*
+Zimbabwe
+
+*
+
+Nouveaux participants depuis le 21 janvier 2003
+
+5
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 janv. 2003 (RO 2003 287).
+
+4
