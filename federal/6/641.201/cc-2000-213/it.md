@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA)"
 short: "OLIVA"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente l’imposta sul valore aggiunto
 641.201
 
 (OLIVA)
-del 29 marzo 2000 (Stato 30 maggio 2000)
+del 29 marzo 2000 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 2 settembre 19991 concernente l’imposta sul valore aggiunto (LIVA, legge),
@@ -550,9 +550,7 @@ d’esportazione nonché del luogo di effettuazione della prestazione);
 
 e.
 
-assicurare l’incasso delle imposte dovute dai contribuenti e dalle persone
-responsabili in solido (dati e informazioni sulle procedure di esecuzione,
-fallimento e sequestro, sulle situazioni patrimoniali come denaro contante,
+assicurare l’incasso delle imposte dovute dai contribuenti e dalle persone responsabili in solido (dati e informazioni sulle procedure di esecuzione, fallimento e sequestro, sulle situazioni patrimoniali come denaro contante,
 
 Ordinanza sull’IVA
 
@@ -905,8 +903,7 @@ Art. 30
 Periodo di rimborso
 
 Le richieste di rimborso vanno inoltrate entro sei mesi a contare dalla fine dell’anno
-civile in cui una fattura legittimante il diritto al rimborso è stata emessa per la
-prestazione eseguita.
+civile in cui una fattura legittimante il diritto al rimborso è stata emessa per la prestazione eseguita.
 Art. 31
 
 Procedura
@@ -966,17 +963,11 @@ Medicinali
 
 Sono considerati medicinali ai sensi dell’articolo 36 capoverso 1 lettera a numero 8
 della legge:
-a.
-
-le specialità farmaceutiche la cui consegna nel commercio al minuto è ammessa, secondo i criteri delimitativi dell’Ufficio intercantonale di controllo
-dei medicamenti (UICM), solo in farmacie e drogherie (medicamenti confezionati secondo la lista A-D nonché specialità della ditta);
-
-b.
-
-i medicinali omeopatici e antroposofici previamente confezionati in serie,
-reperibili in commercio già pronti per l’uso e corrispondenti alle direttive
-dell’UICM;
-
+a.14 i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso
+veterinario classificati nelle categorie di consegna A-D;
+abis.15 i medicamenti pronti per l’uso ai sensi dell’articolo 9 capoverso 2 lettere b
+e c della legge del 15 dicembre 200016 sugli agenti terapeutici;
+b.17 i medicamenti omeopatici e antroposofici pronti per l’uso per quanto conformi alla legislazione sugli agenti terapeutici;
 c.
 
 le preparazioni magistrali di ricette della medicina classica o complementare
@@ -991,9 +982,7 @@ sull’animale;
 
 e.
 
-i prodotti immunobiologici utilizzati nella prevenzione, diagnosi (in vivo) o
-cura delle malattie contagiose dell’uomo o dell’animale, registrati presso
-l’Ufficio federale della sanità pubblica o l’Ufficio federale di veterinaria;
+...18
 
 f.
 
@@ -1013,17 +1002,28 @@ Esenzione fiscale
 1 Sono esenti dall’imposta le operazioni e le importazioni di:
 
 14
+15
+16
+17
+18
+19
 
 a.
 
-monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale14
+monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale19
 7118.9010 e 9705.0000;
 
 b.
 
 oro bancario sotto forma di:
-1. lingotti d’un tenore d’oro fino di almeno 995 millesimi,
 
+Nuovo testo giusta il n. II 4 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
+Introdotta dal n. II 4 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3294).
+RS 812.21
+Nuovo testo giusta il n. II 4 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
+Abrogata dal n. II 4 dell’O del 17 ott. 2001 (RU 2001 3294).
 RS 632.10 Allegato
 
 15
@@ -1032,8 +1032,10 @@ RS 632.10 Allegato
 
 Imposte
 
+1.
 2.
 
+lingotti d’un tenore d’oro fino di almeno 995 millesimi,
 granuli d’un tenore d’oro fino di almeno 995 millesimi, imballati e sigillati da un fonditore-saggiatore riconosciuto;
 
 c.
@@ -1099,13 +1101,13 @@ d.
 
 Egli presenta nei suoi periodici rendiconti fiscali con l’Amministrazione federale delle contribuzioni, per le importazioni ed esportazioni di beni giusta
 la lettera b, eccedenti d’imposta precedente regolarmente superiori a 50 000
-franchi per anno, che provengono dal versamento dell’imposta sull’importazione all’Amministrazione federale delle dogane.
 
 Ordinanza sull’IVA
 
-e.
-
 641.201
+
+franchi per anno, che provengono dal versamento dell’imposta sull’importazione all’Amministrazione federale delle dogane.
+e.
 
 Egli offre le garanzie per un corretto decorso della procedura di riporto e
 non ha infranto le prescrizioni fiscali.
@@ -1125,8 +1127,7 @@ Revoca dell’autorizzazione
 1 L’autorizzazione è revocata, se il contribuente non offre più le garanzie per un cor-
 
 retto decorso della procedura di riporto o se ha infranto le prescrizioni fiscali. In casi
-di lieve entità, il mantenimento dell’autorizzazione può essere subordinato alla
-prestazione di garanzie per le presunte pretese.
+di lieve entità, il mantenimento dell’autorizzazione può essere subordinato alla prestazione di garanzie per le presunte pretese.
 2 Entro cinque anni dalla fine dell’anno in cui la revoca è passata in giudicato non
 può essere rilasciata alcuna nuova autorizzazione.
 
@@ -1166,17 +1167,15 @@ c.
 
 incontestabilità di spedizione e ricezione.
 
-2 Sono fatte salve speciali norme legali che prescrivono la trasmissione o la conser-
-
-vazione di dati e informazioni in una forma qualificata.
-
 17
 
 641.201
 
-Art. 44
-
 Imposte
+
+2 Sono fatte salve speciali norme legali che prescrivono la trasmissione o la conservazione di dati e informazioni in una forma qualificata.
+
+Art. 44
 
 Riproduzione
 
@@ -1184,11 +1183,11 @@ Riproduzione
 
 niera analoga dati e informazioni rilevanti per la deduzione dell’imposta precedente,
 la determinazione o la riscossione dell’imposta si assicurano che questi possano essere resi leggibili in ogni momento durante il termine legale di conservazione. Il
-contribuente mette a disposizione i mezzi necessari in proposito. Consente su
-richiesta all’Amministrazione federale delle contribuzioni l’accesso ai dati conservati per via elettronica o in maniera analoga.
+contribuente mette a disposizione i mezzi necessari in proposito. Consente su richiesta all’Amministrazione federale delle contribuzioni l’accesso ai dati conservati per
+via elettronica o in maniera analoga.
 2 Per i libri contabili, i documenti giustificativi e la corrispondenza commerciale,
 tenuti e conservati per via elettronica o in maniera analoga, sono applicabili per
-analogia le prescrizioni dell’articolo 957 del Codice delle obbligazioni (CO)15.
+analogia le prescrizioni dell’articolo 957 del Codice delle obbligazioni (CO)20.
 
 Art. 45
 
@@ -1206,59 +1205,60 @@ Diritto previgente. Abrogazione
 
 Sono abrogate:
 
-15
-16
-17
-18
-19
 20
+21
+22
+23
+24
 
 18
 
 a.
 
-l’ordinanza del 26 giugno 199516 concernente lo sgravio dall’imposta sul
+l’ordinanza del 26 giugno 199521 concernente lo sgravio dall’imposta sul
 valore aggiunto di missioni diplomatiche, missioni permanenti, sedi consolari e organizzazioni internazionali nonché di determinate categorie di persone;
 
 b.
 
-l’ordinanza del 14 dicembre 199417 concernente il rimborso dell’imposta sul
+l’ordinanza del 14 dicembre 199422 concernente il rimborso dell’imposta sul
 valore aggiunto a destinatari aventi domicilio o sede sociale all’estero;
 
 c.
 
-l’ordinanza del 14 dicembre 199418 concernente la definizione dei beni imponibili all’aliquota ridotta;
+l’ordinanza del 14 dicembre 199423 concernente la definizione dei beni imponibili all’aliquota ridotta;
 
 d.
 
-l’ordinanza del 14 dicembre 199419 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
-
-e.
-
-l’ordinanza del 14 dicembre 199420 concernente il trasferimento del pagamento dell’imposta.
+l’ordinanza del 14 dicembre 199424 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
 
 RS 220
 [RU 1995 2888]
 [RU 1994 3162]
 [RU 1994 3164]
 [RU 1994 3166]
-[RU 1994 3168]
 
 Ordinanza sull’IVA
 
-Art. 47
-
 641.201
+
+l’ordinanza del 14 dicembre 199425 concernente il trasferimento del pagamento dell’imposta.
+
+e.
+
+Art. 47
 
 Disposizione transitoria
 
-Fino all’entrata in vigore delle disposizioni d’esecuzione sulla trasmissione e conservazione per via elettronica di dati e informazioni, emanate dal Dipartimento federale delle finanze, i contribuenti non sono legittimati a trasmettere, ricevere o conservare esclusivamente per via elettronica o in maniera analoga i documenti giustificativi rilevanti per la deduzione dell’imposta precedente, la determinazione o la
-riscossione dell’imposta.
+Fino all’entrata in vigore delle disposizioni d’esecuzione sulla trasmissione e conservazione per via elettronica di dati e informazioni, emanate dal Dipartimento federale delle finanze, i contribuenti non sono legittimati a trasmettere, ricevere o conservare esclusivamente per via elettronica o in maniera analoga i documenti giustificativi rilevanti per la deduzione dell’imposta precedente, la determinazione o la riscossione dell’imposta.
 Art. 48
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
+
+25
+
+[RU 1994 3168]
 
 19
 
