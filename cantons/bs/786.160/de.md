@@ -1,0 +1,224 @@
+---
+jurisdiction: "BS"
+number: "786.160"
+title: "Verordnung über Abfallgebühren"
+lang: "de"
+version: "2004-08-22"
+source: "https://www.lexfind.ch/tolv/17839/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
+format: "pdf"
+---
+
+Abfallgebühren: V
+
+786.160
+
+Verordnung über Abfallgebühren
+Vom 11. Mai 1993
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Umweltschutzgesetz Basel-Stadt vom 13. März 19931) und das Gesetz über
+die Verwaltungsgebühren vom 9. März 19722), beschliesst:3)
+
+i. gebühren für die kehrichtabfuhr der stadt basel
+1. Sackgebühren
+§ 1.4) Für die Beseitigung nicht verwertbarer Siedlungsabfälle gelangen in der Stadt Basel gebührenpflichtige Abfallsäcke zum Einsatz.
+2
+Es werden folgende Gebühren erhoben (einschliesslich Herstellungs- und Vertriebskosten sowie Mehrwertsteuer):
+Sackinhalt
+Gebühr pro Sack
+17 Liter . . . . . . . . . . . . . . . . . . . . . . . . Fr. 1.––
+35 Liter . . . . . . . . . . . . . . . . . . . . . . . Fr. 1.90
+60 Liter . . . . . . . . . . . . . . . . . . . . . . . Fr. 2.80
+3
+Das Baudepartement legt die Wiederverkäuferrabatte fest.
+2. Container
+§ 2.5) Die Gebühren für die Beseitigung von Abfall in Containern
+sind in Form folgender Containerstreifen zu entrichten, soweit sie nicht
+nach Gewicht nach § 2 Abs. 3 und 4 entrichtet werden:
+Containerinhalt
+Wert der Containerstreifen
+350 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 17.50
+400 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 20.––
+600 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.––
+800 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.––
+2
+Die Gebühren für verdichtete oder zerkleinerte Abfälle werden vom
+Tiefbauamt nach dem Verdichtungsgrad festgelegt.
+3
+Die Gebühren für die Sammlung von Abfällen in Containern nach
+Gewicht werden in Form folgender Zuschläge zu den Gebühren der
+Abfallentsorgungsanlagen entrichtet:
+Containerinhalt
+Zuschlag der Sammlung
+140 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 5.––
+240 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6.––
+350 l/400 l . . . . . . . . . . . . . . . . . . . . . Fr. 9.––
+600 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 13.––
+800 l . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 15.––
+
+1)
+
+SG 780.100.
+SG 153.800.
+Ingress in der Fassung des RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
+4)
+§ 1 in der Fassung des RRB vom 10. 8. 2004 (wirksam seit 22. 8. 2004).
+5)
+§§ 2, 4 und 5 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999);
+durch denselben RRB wurde der bisherige § 5 zu § 6.
+2)
+3)
+
+1
+1. 10. 2004 68
+
+786.160
+
+Abfallbeseitigung
+
+4
+
+Die Gebühren für die Beseitigung von Abfällen in Containern mit
+deutlich geringerem Abfuhraufwand pro Behälter (z. B. mehrere Behälter zur Bereitstellung) können vom Tiefbauamt entsprechend dem
+Minderaufwand reduziert werden.
+3. Sperrgut und Eimer
+§ 3.6) Die Gebühren für brennbares Sperrgut und für Asche und
+Schlacke in Eimern sind in Form folgender Vignetten oder Streifen zu
+entrichten, soweit sie nicht nach Gewicht nach § 2 Abs. 3 und 4 entrichtet werden:
+a) Kleinsperrgut
+Masse und Gewichte . . . . . . . . Kleinsperrgutvignetten à Fr. 2.–
+bis 50×50×30 cm und 5 kg . . . . 1
+bis 100×30×30 cm und 10 kg . . 2
+bis 100×40×40 cm und 15 kg . . 3
+110 Liter Abfallsäcke bis 20 kg 3
+b) Grobsperrgut
+Masse und Gewicht
+Grobsperrgutvignetten à Fr. 15.–
+bis 200×50×50 und 25 kg . . . . . 1
+bis 200×100×50 cm und 50 kg . 2
+2
+Das Baudepartement kann auf die Gebührenerhebung bei der Sperrgutabfuhr verzichten. Der Umfang des Gebührenerlasses darf das Ausmass zweier Grobsperrgutvignetten pro Haushalt und Jahr nicht übersteigen.
+
+ii. gebühren für die grünabfuhr der stadt basel
+§ 4.7) Die Gebühren für die Abfuhr kompostierbarer Abfälle sind in
+Form folgender Grünabfuhrstreifen zu entrichten, soweit sie nicht nach
+Gewicht nach § 2 Abs. 3 und 4 eintrichtet werden:
+a) Bereitstellung in Bündeln oder offenen Behältern
+Masse oder Inhalt
+Grünabfuhrvignetten à Fr. 1.50
+bis 200×50 cm oder 60 l . . . . . . 1
+bis 200×100 cm oder 120 l . . . . 2
+b) Bereitstellung in Containern
+Containerinhalt
+Grünabfuhrvignetten à Fr. 7.–
+bis 350 l . . . . . . . . . . . . . . . . . . . 1
+bis 600 l . . . . . . . . . . . . . . . . . . . 2
+bis 800 l . . . . . . . . . . . . . . . . . . . 3
+§ 5.8) Das Tiefbauamt kann für die Bezahlung der Entsorgung in bar
+oder auf Rechnung eine Bearbeitungsgebühr von Fr. 5.– einfordern.
+Bei grösseren Aufwendungen kann diese Gebühr verdoppelt werden.
+6)
+
+§ 3: Abs. 1 Einleitung und lit. b sowie Abs. 2 in der Fassung des RRB vom 15. 12.
+1998 (wirksam seit 1. 1. 1999); Abs. 1 lit. a in der Fassung des RRB vom 10. 8.
+2004 (wirksam seit 22. 8. 2004).
+7)
+§ 4: Siehe Fussnote 5.
+8)
+§ 5: Siehe Fussnote 5.
+
+2
+
+Abfallgebühren: V
+
+786.160
+
+iii. gebühren der kehrichtverbrennungsanlagen
+§ 6.9) Die Gebühren für Abfälle, die der Kehrichtverwertungsanlage
+(KVA) übergeben werden, betragen (Gebühren ohne Mehrwertsteuer):
+Tarifstufe I10)
+Anlieferung per Bahn:
+– Siedlungsabfälle sowie ähnliche Abfälle aus dem Fr. 170.–/t
+Gewerbe und der Industrie, die keine besondere Behandlung in der KVA erfordern
+– Brennbare Fraktion aus Sortieranlagen ohne sperrige
+Komponenten und Wertstoffanteile
+Tarifstufe II
+Anlieferung per LKW:
+– Siedlungsabfälle sowie ähnliche Abfälle aus dem Ge- Fr. 190.–/t
+werbe und der Industrie, die keine besondere Behandlung in der KVA erfordern
+– Brennbare Fraktion aus Sortieranlagen ohne sperrige
+Komponenten und Wertstoffanteile
+Tarifstufe III
+– Sperrige Abfälle, die für eine einwandfreie Verbren- Fr. 255.–/t
+nung zerkleinert werden müssen
+– Einmalige Annahme von Abfällen mit übermässigem
+Wertstoffanteil10)
+– Sonderabfälle10) mit einem geringen Schadstoffanteil10)
+– Handablad (Minimaltarif Fr. 80.–/Lieferung)
+Tarifstufe IV
+– Sonderabfälle mit einem hohen Schadstoffanteil10)
+Fr. 510.–/t
+– Abfälle, die unter Begleitung des KVA-Personals direkt
+dem Ofen zugegeben werden müssen
+– Abfälle und Schlämme mit erhöhten Wasseranteilen
+(Trockensubstanz <30%)
+– Abfälle die im Verbrennungsprozess korrosive Verbrennungsgase bilden oder solche, die zu hohen Staubfrachten im Abgas führen10)
+2
+
+Unsortierte Abfälle mit hohen Wertstoffanteilen müssen den Sortieranlagen der Region zugewiesen werden.
+
+9)
+
+10)
+
+§ 6 (früher § 5, siehe Fussnote 5) samt Fussnote 10 in der Fassung des RRB vom
+4. 11. 2003 (wirksam seit 1. 1. 2004).
+Die Kriterien für die Einordnung in die Tarifstufe III oder IV werden zusammen mit den Umweltfachstellen beider Basel definiert und werden bereits in
+das Zulassungsverfahren einfliessen. (Fussnote ist Bestandteil des Erlasses.)
+
+3
+1. 10. 2004 68
+
+786.160
+
+Abfallbeseitigung
+
+§ 6a.11) Ist die KVA mit den Anlieferungen der Vertragspartner nicht
+ausgelastet, kann sie ihre Verbrennungspreise für vorsortierte, geschredderte Abfälle aus privaten Abfallsortieranlagen vorübergehend
+flexibel festlegen. Richtgrösse ist dabei die Tarifstufe I. Diese Preisgestaltung unterliegt der Genehmigung durch die Aufsichtsbehörde.
+§ 6b.12) Von Anfang Oktober bis Ende März kann die KVA heizwertreiche Abfälle als Brennstoffersatz zu Marktpreisen annehmen. Diese
+Preisgestaltung obliegt der Genehmigung der Aufsichtsbehörde.
+
+iv. gebühr bei widerhandlungen13)
+§ 7.14) Die Gebühr für die Ermittlung des Verursachers und die
+Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt
+Fr. 200.–.
+2
+Das Tiefbauamt kann in begründeten Fällen die Gebühr reduzieren.
+
+v. mahngebühren15)
+§ 8.15) Das Tiefbauamt ist berechtigt, für nicht rechtzeitig bezahlte
+Rechnungen Mahngebühren und Umtriebsgebühren für Inkassomassnahmen zu erheben.
+Diese betragen:
+a) Erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . . je Fr. 20.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . .
+Fr. 50.–
+2
+Vorbehalten bleibt die Einforderung von Verzugszinsen und weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
+
+11)
+
+§§ 6a und 6b eingefügt durch RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
+§ 6b: Siehe Fussnote 11.
+Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
+14)
+§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
+15)
+Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
+2003).
+12)
+13)
+
+4
