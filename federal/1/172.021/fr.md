@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)"
 short: "PA"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20010201-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sur la procédure administrative
 
 172.021
 
-du 20 décembre 1968 (Etat le 23 janvier 2001)
+du 20 décembre 1968 (Etat le 28 décembre 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’article 103 de la constitution1;2
+vu l’art. 103 de la constitution1;2
 vu le message du Conseil fédéral du 24 septembre 19653,
 arrête:
 
@@ -55,12 +55,11 @@ D’autres autorités ou organisations indépendantes de l’administration féd
 
 RO 1969 757
 1
-[RS 1 3]. A la disposition mentionnée correspondent actuellement les art. 177, al. 3 et
-187, al. 1, let. d de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3]. A la disposition mentionnée correspondent actuellement les art. 177 et 187,
+al. 1, let. d de la cst. du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. I 1 de la LF du 23 juin 2000 sur l'adaptation de la législation
-fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001
-118 120; FF 1999 7145).
+Nouvelle teneur selon l’art. 40 ch. 1 de la loi du 24 mars 2000 sur le personnel de la
+confédération, en vigueur depuis le 1er janv. 2001 (RS 172.220.1).
 3
 FF 1965 II 1383
 4
@@ -416,18 +415,28 @@ refuser le témoignage
 1 Le droit
 
 Art. 16
+
+16
+17
+18
+
+6
+
 de refuser le témoignage est régi par l’article 42, 1er et
 3e alinéas, de la loi fédérale de procédure civile fédérale du 4 décembre 194718 (Procédure civile fédérale).
 
-2 Le détenteur d’un secret professionnel ou d’affaires au sens de
-l’article 42, 2e alinéa, de la procédure civile fédérale19 peut refuser son
-
-6
+Introduite par le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis
+le 1er juillet 1996 (RS 251).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en
+vigueur depuis le 1er juillet 1996 (RS 251).
+RS 273
 
 172.021
 
 Loi fédérale
 
+2 Le détenteur d’un secret professionnel ou d’affaires au sens de
+l’article 42, 2e alinéa, de la procédure civile fédérale19 peut refuser son
 témoignage s’il n’est pas tenu de témoigner en vertu d’une autre loi
 fédérale.
 3...20
@@ -474,20 +483,13 @@ le lendemain de l’événement qui le déclenche.
 
 canton où la partie ou son représentant a son domicile ou son siège,
 son terme est reporté au premier jour utile qui suit.
-16
-17
-18
+
 19
 20
 21
 
-Introduite par le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis
-le 1er juillet 1996 (RS 251).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en
-vigueur depuis le 1er juillet 1996 (RS 251).
 RS 273
-RS 273
-Abrogé par le ch. I 1 de la LF du 23 juin 2000 sur l'adaptation de la législation fédérale à
+Abrogé par le ch. I 1 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à
 la garantie du secret de rédaction (RO 2001 118; FF 1999 7145).
 RS 273
 
@@ -555,7 +557,7 @@ requérant ou son mandataire a été empêché, sans sa faute, d’agir dans
 le délai fixé. La demande motivée de restitution indiquant l’empêchement doit être présentée dans les dix jours à compter de celui où
 l’empêchement a cessé: le requérant doit accomplir dans le même délai l’acte omis. L’article 32, 2e alinéa, est réservé.
 
-Actuellement "La Poste Suisse (Poste)".
+Actuellement «La Poste Suisse (Poste)».
 Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
@@ -651,8 +653,7 @@ Procédure administrative
 cès-verbaux relatifs aux déclarations qu’elle a faites ne peut lui être
 refusée que jusqu’à la clôture de l’enquête.
 Art. 28
-III. Prise en
-considération
+III. Prise en considération
 de pièces
 tenues
 secrètes
@@ -1016,6 +1017,18 @@ les décisions finales;
 f.35 Les décisions incidentes relatives à la fixation d’un délai pour
 choisir un ou plusieurs représentants et à la désignation d’un
 ou plusieurs représentants.
+
+35
+
+14
+
+Introduite par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 15 fév.
+1992 (RO 1992 288; RS 173.110.0 art. 2 al 1 let. b; FF 1991 II 461).
+
+172.021
+
+Loi fédérale
+
 Art. 47
 C. Autorité
 de recours
@@ -1024,18 +1037,7 @@ de recours
 
 a.
 
-35
-
-14
-
 Le Conseil fédéral, selon les articles 72 et suivants;
-
-Introduite par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 15 fév.
-1992 (RO 1992 288; RS 173.110.0 art. 2 al 1 let. b; FF 1991 II 461).
-
-172.021
-
-Loi fédérale
 
 b.
 
@@ -1086,18 +1088,14 @@ Art. 48
 D. Qualité
 pour recourir
 
-36
-37
-
 A qualité pour recourir:
 a.
 
+36
+37
+
 Quiconque est touché par la décision et a un intérêt digne de
 protection à ce qu’elle soit annulée ou modifiée;
-
-b.
-
-Toute autre personne, organisation ou autorité que le droit fédéral autorise à recourir.
 
 Nouvelle teneur selon l’art. 67 de la loi du 19 sept. 1978 sur l’organisation de
 l’administration, en vigueur depuis le 1er juin 1979 [RO 1979 114].
@@ -1109,6 +1107,10 @@ gouvernement et de l’administration, en vigueur depuis le 1er oct. 1997 (RS 17
 172.021
 
 Procédure administrative
+
+b.
+
+Toute autre personne, organisation ou autorité que le droit fédéral autorise à recourir.
 
 Art. 49
 E. Motifs
@@ -1160,9 +1162,8 @@ et forme
 preuve et porte la signature du recourant ou de son mandataire; celuici y joint l’expédition de la décision attaquée et les pièces invoquées
 comme moyens de preuve, lorsqu’elles se trouvent en ses mains.
 2 Si le recours ne satisfait pas à ces exigences, ou si les conclusions ou
-les motifs du recourant n’ont pas la clarté nécessaire, sans que e recours soit manifestement irrecevable, l’autorité de recours impartit au
+les motifs du recourant n’ont pas la clarté nécessaire, sans que le recours soit manifestement irrecevable, l’autorité de recours impartit au
 recourant un court délai supplémentaire pour régulariser le recours.
-3 Elle avise en même temps le recourant que si le délai n’est pas utilisé, elle statuera sur la base du dossier ou si les conclusions, les motifs ou la signature manquent, elle déclarera le recours irrecevable.
 
 38
 39
@@ -1176,6 +1177,8 @@ RS 631.0
 172.021
 
 Loi fédérale
+
+3 Elle avise en même temps le recourant que si le délai n’est pas utilisé, elle statuera sur la base du dossier ou si les conclusions, les motifs ou la signature manquent, elle déclarera le recours irrecevable.
 
 Art. 53
 III. Mémoire
@@ -1217,20 +1220,9 @@ Art. 56
 2. Autres
 mesures
 
-Après le dépôt du recours, l’autorité saisie peut prendre d’autres mesures provisionnelles, d’office ou sur requête d’une partie, pour maintenir provisoirement intact un état de fait ou de droit.
-
-III. Echange
-d’écritures
-
-1 Si le recours n’est pas d’emblée irrecevable, l’autorité de recours en
-
-Art. 57
-
 40
 
-donne connaissance sans délai à l’autorité qui a pris la décision attaquée et, le cas échéant, aux parties adverses du recourant ou à d’autres
-intéressés, en leur impartissant un délai pour présenter leur réponse;
-elle invite en même temps l’autorité inférieure à produire son dossier.
+Après le dépôt du recours, l’autorité saisie peut prendre d’autres mesures provisionnelles, d’office ou sur requête d’une partie, pour maintenir provisoirement intact un état de fait ou de droit.
 
 Introduit par le ch. 5 de l’annexe à la loi du 23 juin 1978 sur la surveillance des
 assurances, en vigueur depuis le 1er janv. 1979 (RS 961.01).
@@ -1241,13 +1233,21 @@ assurances, en vigueur depuis le 1er janv. 1979 (RS 961.01).
 
 Procédure administrative
 
+III. Echange
+d’écritures
+
+1 Si le recours n’est pas d’emblée irrecevable, l’autorité de recours en
+
+Art. 57
+donne connaissance sans délai à l’autorité qui a pris la décision attaquée et, le cas échéant, aux parties adverses du recourant ou à d’autres
+intéressés, en leur impartissant un délai pour présenter leur réponse;
+elle invite en même temps l’autorité inférieure à produire son dossier.
 2 L’autorité de recours peut, à n’importe quel stade de la procédure,
 inviter les parties à un échange ultérieur d’écritures ou procéder à un
 débat.
 
 Art. 58
-IV. Nouvelle
-décision
+IV. Nouvelle décision
 
 1 L’autorité inférieure peut, jusqu’à l’envoi de sa réponse, procéder à
 un nouvel examen de la décision attaquée.
@@ -1283,25 +1283,24 @@ et forme
 considérants et le dispositif.
 3 Il est communiqué aux parties et à l’autorité inférieure.
 
-Art. 62
+18
+
+Loi fédérale
+
+172.021
+
 II. Modification
 de la décision
 attaquée
 
 1 L’autorité de recours peut modifier la décision attaquée à l’avantage
+
+Art. 62
 d’une partie.
 2 Elle peut modifier au détriment d’une partie la décision attaquée,
 
 lorsque celle-ci viole le droit fédéral ou repose sur une constatation
-inexacte ou incomplète des faits: pour inopportunité, la décision atta-
-
-18
-
-172.021
-
-Loi fédérale
-
-quée ne peut être modifiée au détriment d’une partie, sauf si la modification profite à la partie adverse.
+inexacte ou incomplète des faits: pour inopportunité, la décision attaquée ne peut être modifiée au détriment d’une partie, sauf si la modification profite à la partie adverse.
 3 Si l’autorité de recours envisage de modifier, au détriment d’une
 partie, la décision attaquée, elle l’informe de son intention et lui donne
 l’occasion de s’exprimer.
@@ -1311,8 +1310,7 @@ motifs invoqués à l’appui du recours ne lient en aucun cas
 l’autorité de recours.
 Art. 63
 
-III. Frais de
-procédure
+III. Frais de procédure
 
 1 En règle générale, les frais de procédure comprenant l’émolument
 
@@ -1341,16 +1339,9 @@ IV. Dépens
 
 ayant entièrement ou partiellement gain de cause une indemnité pour
 les frais indispensables et relativement élevés qui lui ont été occasionnés.
-2 Le dispositif indique le montant des dépens alloués qui, lorsqu’ils ne
-peuvent pas être mis à la charge de la partie adverse déboutée, sont
-supportés par la collectivité ou par l’établissement autonome au nom
-de qui l’autorité inférieure a statué.
-
 41
 
-Nouvelle teneur selon le ch. I 8.2 de la LF du 18 mars 1994 sur les mesures
-d’assainissement 1993, en vigueur depuis le 1er août 1994 (RO 1994 1634 1639; FF 1993
-IV 301).
+Nouvelle teneur selon le ch. I 8.2 de la LF du 18 mars 1994 sur les mesures d’assainissement 1993, en vigueur depuis le 1er août 1994 (RO 1994 1634 1639; FF 1993 IV 301).
 
 19
 
@@ -1358,6 +1349,10 @@ IV 301).
 
 Procédure administrative
 
+2 Le dispositif indique le montant des dépens alloués qui, lorsqu’ils ne
+peuvent pas être mis à la charge de la partie adverse déboutée, sont
+supportés par la collectivité ou par l’établissement autonome au nom
+de qui l’autorité inférieure a statué.
 3 Lorsque la partie adverse déboutée avait pris des conclusions indépendantes, les dépens alloués peuvent être mis à sa charge, dans la
 mesure de ses moyens.
 4 La collectivité ou l’établissement autonome au nom de qui l’autorité
@@ -1386,6 +1381,11 @@ Art. 66
 K. Révision
 I. Motifs
 
+42
+43
+
+20
+
 1 L’autorité de recours procède, d’office ou à la demande d’une partie
 
 à la révision de sa décision:
@@ -1398,18 +1398,6 @@ b.
 Lorsque la Cour européenne des droits de l’homme ou le Comité des ministres du Conseil de l’Europe a admis le bienfondé d’une requête individuelle pour violation de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH), du 4 novembre 195042, ou de ses protocoles, et que réparation ne peut être obtenue que par la voie de
 la révision.43
 
-2 Elle procède en outre à la révision, à la demande d’une partie, lorsque celle-ci:
-
-a.
-
-42
-43
-
-20
-
-Allègue des faits nouveaux importants ou produit de nouveaux
-moyens de preuve, ou
-
 RS 0.101
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 15 fév. 1992 (RO 1992 288; RS 173.110.0 art. 2 al 1 let. b; FF 1991 II 461).
@@ -1417,6 +1405,13 @@ Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur
 172.021
 
 Loi fédérale
+
+2 Elle procède en outre à la révision, à la demande d’une partie, lorsque celle-ci:
+
+a.
+
+Allègue des faits nouveaux importants ou produit de nouveaux
+moyens de preuve, ou
 
 b.
 
@@ -1520,12 +1515,12 @@ II. Organisation
 1. Composition
 et nomination
 
-1 Les commissions se composent de sept juges à moins que le droit
+1 Les commissions se composent de sept juges à moins que le droit fé-
 
-fédéral n’en prescrive un plus grand nombre.46
+déral n’en prescrive un plus grand nombre.46
 2 Elles siègent à cinq juges lorsqu’elles sont appelées à statuer sur des
-
 causes qui soulèvent des questions de principe et à trois juges dans les
+
 44
 45
 
@@ -1552,12 +1547,10 @@ autres cas; le droit fédéral peut prévoir un juge unique, en particulier
 lorsqu’il s’agit de statuer sur des recours manifestement irrecevables,
 manifestement mal ou bien fondés ou sur des recours contre des décisions relatives à des prétentions pécuniaires dont la valeur litigieuse
 est minime.47
-3 Le Conseil fédéral nomme les présidents, les vice-présidents et
-
-les autres juges. Il veille à ce que les minorités linguistiques et les
-différentes régions du pays soient équitablement représentées. Il
-pourvoit à ce que les milieux intéressés soient équitablement représentés au sein des commissions compétentes pour une matière
-déterminée.48
+3 Le Conseil fédéral nomme les présidents, les vice-présidents et les
+autres juges. Il veille à ce que les minorités linguistiques et les différentes régions du pays soient équitablement représentées. Il pourvoit à
+ce que les milieux intéressés soient équitablement représentés au sein
+des commissions compétentes pour une matière déterminée.48
 4 Il peut désigner un président commun à plusieurs commissions et, si
 la charge de travail l’exige, nommer des juges exerçant leurs fonctions
 à plein temps.49
@@ -1574,10 +1567,10 @@ sont soumis qu’à la loi.
 3 Au surplus, le statut des juges exerçant leurs fonctions à temps par-
 
 tiel est régi par le droit fédéral applicable aux membres des commissions extraparlementaires.
-4 La législation fédérale sur le statut des fonctionnaires s’applique
+4 Les juges sont nommés pour quatre ans. Le Conseil fédéral régle-
 
-au statut des juges exerçant leurs fonctions à plein temps, dans la
-mesure où son application n’est pas de nature à compromettre
+mente le statut des juges exerçant leurs fonctions à plein temps dans le
+
 47
 
 48
@@ -1615,9 +1608,7 @@ Commission fédérale de la protection des données depuis le 1er juillet 1993
 
 Procédure administrative
 
-l’indépendance de ceux-ci; le Conseil fédéral édicte les dispositions nécessaires. Il peut en outre unifier la durée des fonctions et
-la limite d’âge fixées pour les juges exerçant leurs fonctions à
-plein temps et pour ceux qui exercent leurs fonctions à temps partiel.
+cadre défini par la loi du 24 mars 2000 sur le personnel de la Confédération52; il protège notamment leur indépendance.53
 5 Le
 
 personnel des secrétariats des commissions de recours est
@@ -1627,10 +1618,10 @@ subordonné, pour son activité, aux présidents des commissions.
 
 tion des commissions; celles-ci lui adressent chaque année un rapport
 sur leur gestion à l’attention de l’Assemblée fédérale.
-Art. 71d52
+Art. 71d54
 3. Exceptions
 
-Les articles 71b et 71c ne sont pas applicables aux commissions suivantes, dont l’organisation est déterminée uniquement par le droit fédéral applicable dans le cas d’espèce:53
+Les articles 71b et 71c ne sont pas applicables aux commissions suivantes, dont l’organisation est déterminée uniquement par le droit fédéral applicable dans le cas d’espèce:55
 a.
 
 La commission d’arbitrage en matière de perception de droits
@@ -1665,15 +1656,22 @@ g.
 L’autorité de recours en matière de frais d’administration de
 l’assurance-chômage;
 
-h.54 Les commissions régionales de recours en matière de contingentement laitier.
+h.56 Les commissions régionales de recours en matière de contingentement laitier.
 
 52
-
 53
+
 54
+
+55
+56
 
 24
 
+RS 172.220.1
+Nouvelle teneur selon l’art. 40 ch. 1 de la loi du 24 mars 2000 sur le personnel de la
+confédération, en vigueur depuis le 1er janv. 2001 pour les CFF et le 1er janv. 2002 pour
+l’administration fédérale et la Poste (RS 172.220.1).
 Introduit par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er mars
 1993 (RO 1992 288; RS 173.110.01 art. 2 al. 2; FF 1991 II 461). Le Conseil fédéral et les
 départements appliquent cette disposition avec effet au 1er janv. 1994 et la Commission
@@ -1695,7 +1693,7 @@ autorité
 de recours
 1. Recevabilité
 du recours
-a. En général55
+a. En général57
 
 Le recours au Conseil fédéral est recevable contre les décisions:
 a.
@@ -1710,13 +1708,13 @@ c.
 
 Des organes de dernière instance des établissements ou entreprises autonomes de la Confédération, si le droit fédéral prévoit le recours au Conseil fédéral;
 
-d.56 Prises en dernière instance cantonale.
-Art. 7357
+d.58 Prises en dernière instance cantonale.
+Art. 7359
 b. ...
 
 Art. 74
 2. Irrecevabilité du
-recours58
+recours60
 
 Le recours au Conseil fédéral n’est pas recevable contre:
 a.
@@ -1737,7 +1735,7 @@ Les décisions des commissions fédérales de recours et d’arbitrage;
 
 d.
 
-...59
+...61
 
 e.
 
@@ -1745,15 +1743,15 @@ Les décisions définitives en vertu d’autres lois fédérales.
 
 Art. 75
 3. Instruction
-du recours60
-
-55
-56
+du recours62
 
 57
 58
+
 59
 60
+61
+62
 
 1 Le Département fédéral de justice et police instruit l’affaire intro-
 
@@ -1768,8 +1766,8 @@ Abrogé par le ch. I 1 de la LF du 8 oct. 1999 sur les adaptations de lois de pr
 nouvelle Constitution fédérale (RO 2000 416; FF 1999 7145).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Abrogée par le ch. I de l’appendice à la LF du 22 juin 1990 (RO 1990 1882; FF 1989 II
-1078).
+Abrogée par le ch. I de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
+FF 1989 II 1078).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
 
@@ -1786,8 +1784,8 @@ police.
 3 Le département chargé de l’instruction soumet ses propositions au
 
 Conseil fédéral et exerce, jusqu’à droit connu sur le recours, les pouvoirs du Conseil fédéral en sa qualité d’autorité de recours.
-Art. 7661
-4. Récusation62
+Art. 7663
+4. Récusation64
 
 1 Le membre du Conseil fédéral dont le département a pris la décision
 
@@ -1795,7 +1793,7 @@ attaquée se récuse lorsque le Conseil fédéral statue.
 2 Son département peut participer au même titre qu’un recourant à la
 
 procédure devant le Conseil fédéral et peut en outre prendre part à la
-procédure de consultation prévue à l’article 54 de la loi sur l’organisation de l’administration63.
+procédure de consultation prévue à l’article 54 de la loi sur l’organisation de l’administration65.
 3 Si de nouveaux éléments de fait ou de droit sont invoqués lors de la
 procédure de consultation, le recourant, d’éventuelles parties adverses
 ou d’autres intéressés doivent être invités à se prononcer à leur sujet.
@@ -1803,14 +1801,14 @@ ou d’autres intéressés doivent être invités à se prononcer à leur sujet.
 Art. 77
 5. Dispositions
 complémentaires
-de procédure64
+de procédure66
 
 Au surplus, les articles 45 à 70 sont applicables.
 
 II. Comme
 juridiction
 unique ou
-de première instance65
+de première instance67
 
 1 Lorsque le Conseil fédéral statue en instance unique ou en première
 
@@ -1821,12 +1819,12 @@ de décision.
 fédéral.
 3 Au surplus, les articles 7 à 43 sont applicables.
 
-61
-62
 63
-
 64
 65
+
+66
+67
 
 26
 
@@ -1850,12 +1848,12 @@ Loi fédérale
 172.021
 
 C. Assemblée
-fédérale66
+fédérale68
 
 1 Le recours à l’Assemblée fédérale est recevable contre les décisions
 
 Art. 79
-sur recours et contre d’autres décisions lorsqu’une loi fédérale le prévoit.67
+sur recours et contre d’autres décisions lorsqu’une loi fédérale le prévoit.69
 2 Le
 
 recours doit être adressé à l’Assemblée fédérale dans les
@@ -1874,12 +1872,12 @@ de dispositions
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 a.
 
-L’article 23bis de la loi fédérale du 26 mars 191468 sur
+L’article 23bis de la loi fédérale du 26 mars 191470 sur
 l’organisation de l’administration fédérale;
 
 b.
 
-Les articles 124 à 134, 158 et 164 de la loi fédérale d’organisation judiciaire du 16 décembre 194369;
+Les articles 124 à 134, 158 et 164 de la loi fédérale d’organisation judiciaire du 16 décembre 194371;
 
 c.
 
@@ -1898,14 +1896,14 @@ en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
-Date de l’entrée en vigueur: 1er octobre 196970.
-
-66
-67
+Date de l’entrée en vigueur: 1er octobre 196972.
 
 68
 69
+
 70
+71
+72
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
@@ -1922,11 +1920,11 @@ ACF du 10 sept. 1969 (RO 1969 779)
 
 Procédure administrative
 
-Disposition finale de la modification du 18 mars 199471
+Disposition finale de la modification du 18 mars 199473
 Le nouveau droit s’applique à tous les recours adressés à l’autorité de
 recours après l’entrée en vigueur de la modification du 18 mars 1994.
 
-71
+73
 
 28
 
