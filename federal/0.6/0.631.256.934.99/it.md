@@ -4,8 +4,8 @@ sr: "0.631.256.934.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/207_207_204"
 title: "Convenzione del 31 gennaio 1938 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe (con Protocollo di firma e Scambio di note)"
 lang: "it"
-version: "1938-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19380601/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-207_207_204-19380601-it-pdf-a.pdf"
+version: "1963-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19630828/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-207_207_204-19630828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
