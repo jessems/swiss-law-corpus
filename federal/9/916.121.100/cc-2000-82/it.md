@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordinanza dell'UFAG del 12 gennaio 2000 concernente la determinazione di periodi e termini nonché la liberazione di quantitativi parziali dei contingenti doganali per l'importazione di verdura e frutta fresche nonché di fiori recisi freschi (Ordinanza sulla liberazione secondo l'OIEVFF)"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20000301-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ nonché la liberazione di quantitativi parziali
 dei contingenti doganali per l’importazione
 di verdura e frutta fresche nonché di fiori recisi freschi
 (Ordinanza sulla liberazione secondo l’OIEVFF)
-del 12 gennaio 2000 (Stato 22 febbraio 2000)
+del 12 gennaio 2000 (Stato 27 febbraio 2001)
 
 L’Ufficio federale dell’agricoltura,
-visto l’articolo 19 dell’ordinanza del 7 dicembre 1998 1 concernente l’importazione e
+visto l’articolo 19 dell’ordinanza del 7 dicembre 19981 concernente l’importazione e
 l’esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF),
 ordina:
 
@@ -29,7 +29,7 @@ Campo d’applicazione
 
 La presente ordinanza si applica alla verdura e frutta fresche nonché ai fiori recisi
 freschi dei contingenti doganali n. 13, 15, 17, 18 e 19 conformemente all’allegato 4
-dell’ordinanza del 7 dicembre 1998 2 concernente l’importazione di prodotti agricoli.
+dell’ordinanza del 7 dicembre 19982 concernente l’importazione di prodotti agricoli.
 Art. 2
 
 Periodi per le importazioni all’aliquota di dazio del contingente
@@ -42,14 +42,35 @@ Art. 3
 
 Liberazione di quantitativi parziali dei contingenti doganali
 
-La liberazione di quantitativi parziali dei contingenti doganali secondo l’articolo 5
+1 La liberazione di quantitativi parziali dei contingenti doganali secondo l’articolo 5
+
 capoversi 1 e 3 lettera b OIEVFF è fissata nell’allegato 2.
+2 La liberazione di quantitativi parziali dei contingenti doganali secondo l’artico-
+
+lo 12 capoverso 3 e la chiave di riparto secondo l’articolo 14 capoverso 4 OIEVFF
+sono fissate nell’allegato 3.3
 Art. 4
 
 Termini per la notifica delle prestazioni all’interno del Paese
 
 L’avente diritto notifica la sua prestazione all’interno del Paese secondo l’articolo 6
 capoverso 1 lettera a OIEVFF entro i seguenti termini:
+
+RU 2000 394
+1
+RS 916.121.10
+2
+RS 916.01
+3
+Introdotto dal n. I dell’O dell’UFAG del 22 gen. 2001, in vigore dal 1° mar. 2001 (RU
+2001 452).
+
+1
+
+916.121.100
+
+Agricoltura
+
 a.
 
 pomodori e cetrioli ritirati nel periodo dal 1o gennaio al 31 dicembre: entro il
@@ -60,19 +81,7 @@ b.
 mele ritirate nel periodo dal 1° settembre al 31 agosto: entro il 31 dicembre
 precedente l’inizio del periodo di contingente.
 
-RU 2000 394
-1
-RS 916.121.10
-2
-RS 916.01
-
-1
-
-916.121.100
-
 Art. 5
-
-Agricoltura
 
 Termine per l’inoltro di contratti di compra-vendita
 
@@ -82,14 +91,14 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAG del 7 dicembre 19983 concernente la determinazione di periodi e la liberazione di quantitativi parziali dei contingenti doganali per l’importazione di verdura e frutta fresche è abrogata.
+L’ordinanza dell’UFAG del 7 dicembre 19984 concernente la determinazione di periodi e la liberazione di quantitativi parziali dei contingenti doganali per l’importazione di verdura e frutta fresche è abrogata.
 Art. 7
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-3
+4
 
 2
 
@@ -100,7 +109,7 @@ Ordinanza sulla liberazione secondo l’OIEVFF
 
 916.121.100
 
-Allegato 1 4
+Allegato 15
 (art. 2)
 Voce di tariffa
 
@@ -186,11 +195,10 @@ parziali dei contingenti doganali
 15.03.–27.03.
 26.11.–15.12.
 
-4
+5
 
-Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono
-pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto
-presso l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
+Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
 
 3
 
@@ -392,13 +400,36 @@ parziali dei contingenti doganali
 
 Agricoltura
 
-Allegato 2 5
-(art. 3)
-
-5
+Allegato 26
+(art. 3 cpv. 1)
 
 6
 
-Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono
-pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto
-presso l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
+6
+
+Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
+
+Ordinanza sulla liberazione secondo l’OIEVFF
+
+916.121.100
+
+Allegato 378
+(art. 3 cpv. 2)
+
+7
+
+8
+
+Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione Importazioni e esportazioni, 3003 Berna.
+Introdotto dal n. II dell'O dell'UFAG del 22 gen. 2001, in vigore dal 1° mar. 2001 (RU
+2001 452).
+
+7
+
+916.121.100
+
+8
+
+Agricoltura
