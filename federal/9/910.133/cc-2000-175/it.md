@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Ordinanza del 29 marzo 2000 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst)"
 short: "OCEst"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20020501-it-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20030501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i contributi d’estivazione
 910.133
 
 (Ordinanza sui contributi d’estivazione, OCEst)1
-del 29 marzo 2000 (Stato 28 maggio 2002)
+del 29 marzo 2000 (Stato 6 maggio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 77 capoversi 2 e 3, 168 e 177 della legge del 29 aprile 19982
@@ -78,25 +78,30 @@ Aliquote dei contributi
 
 1 Le aliquote per il calcolo dei contributi di estivazione ammontano a:
 
-a.
-
-120 franchi per carico normale per gli ovini, eccettuate le pecore lattifere;
-
-b.3 300 franchi per unità di bestiame grosso che consuma foraggio grezzo
+a.3 a dipendenza del sistema di pascolo per carico normale per gli ovini, eccettuate le pecore lattifere:
+– gregge permanentemente sorvegliato
+300 franchi
+– pascolo da rotazione
+220 franchi
+– altri pascoli
+120 franchi
+b.4 300 franchi per unità di bestiame grosso che consuma foraggio grezzo
 (UBGFG) per vacche munte, pecore lattifere e capre lattifere se la durata
 dell’estivazione è di 56–100 giorni;
-c.4 300 franchi per carico normale per gli altri animali che consumano foraggio
+c.5 300 franchi per carico normale per gli altri animali che consumano foraggio
 grezzo.
 2 Se vacche munte, pecore lattifere e capre lattifere sono estivate per meno di 56 o
-più di 100 giorni, il contributo è calcolato secondo il capoverso 1 lettera c.5
-3 L’Ufficio federale dell’agricoltura (Ufficio federale) fissa le esigenze poste ai sistemi di pascolo.6
+più di 100 giorni, il contributo è calcolato secondo il capoverso 1 lettera c.6
+3 L’Ufficio federale dell’agricoltura (Ufficio federale) fissa le esigenze poste ai
+sistemi di pascolo.7
 
 Art. 5
 
 Riduzione dei contributi nel caso di divergenze rilevanti
 rispetto al carico usuale
 
-1 I contributi sono ridotti del 25 per cento se il carico supera il carico usuale del 1015 per cento, almeno però di due carichi normali.
+1 I contributi sono ridotti del 25 per cento se il carico supera il carico usuale del
+10–15 per cento, almeno però di due carichi normali.
 2 Non è versato alcun contributo se il carico supera il carico usuale di più del 15 per
 
 cento, almeno però di 3 carichi normali.
@@ -115,6 +120,14 @@ bile convertito in carichi normali
 3 Il Cantone stabilisce il carico usuale per ogni azienda d’estivazione, per ogni
 azienda pastorizia o azienda con pascoli comunitari per:
 
+3
+4
+5
+6
+7
+
+2
+
 a.
 
 ovini, eccetto le pecore lattifere;
@@ -123,17 +136,8 @@ b.
 
 gli altri animali.
 
-4 Sono determinanti le densità medie di animali negli anni 1996-1998. Se la densità
-
-di animali in un’azienda negli anni di base è stata influenzata da circostanze straordinarie o mancano i dati, decide il Cantone. Può in particolare prendere in considerazione le indicazioni del catasto dell’economia alpestre.
-
-3
-4
-5
-6
-
-2
-
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° mag. 2003
+(RU 2002 1140).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002 (RU 2002 1140).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002 (RU 2002 1140).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002 (RU 2002 1140).
@@ -143,6 +147,9 @@ Ordinanza sui contributi d’estivazione
 
 910.133
 
+4 Sono determinanti le densità medie di animali negli anni 1996-1998. Se la densità
+
+di animali in un’azienda negli anni di base è stata influenzata da circostanze straordinarie o mancano i dati, decide il Cantone. Può in particolare prendere in considerazione le indicazioni del catasto dell’economia alpestre.
 5 L’Ufficio federale stabilisce una densità massima di animali secondo l’ubicazione,
 l’organizzazione del pascolo e il sistema di pascolo per ovini, eccettuate le pecore
 lattifere, per ogni ettaro di superficie netta di pascolo.
@@ -208,7 +215,13 @@ b.
 gli oneri cantonali previsti nell’articolo 10 capoverso 2 non hanno permesso
 di eliminare i danni ecologici;
 
+3
+
+910.133
+
 c.
+
+Agricoltura
 
 se la superficie del pascolo si è sensibilmente ridotta segnatamente in seguito
 alla trasformazione naturale in bosco o sottobosco.
@@ -217,20 +230,14 @@ alla trasformazione naturale in bosco o sottobosco.
 usuale di cui nel capoverso 3 ed esigere un riesame della decisione presentando un
 piano di gestione entro 12 mesi.
 
-3
-
-910.133
-
 Art. 9
-
-Agricoltura
 
 Piano di gestione
 
-1 Il piano di gestione deve contenere i dati necessari per fissare il carico usuale cor-
+1 Il piano di gestione deve contenere i dati necessari per fissare il carico usuale
 
-rispondente a una gestione sostenibile. L’Ufficio federale fissa le esigenze alle quali
-un piano di gestione deve soddisfare.
+corrispondente a una gestione sostenibile. L’Ufficio federale fissa le esigenze alle
+quali un piano di gestione deve soddisfare.
 2 Il piano di gestione deve essere allestito da specialisti indipendenti dal gestore.
 
 Sezione 3: Esigenze poste alla gestione
@@ -239,6 +246,12 @@ Art. 10
 
 devono essere gestite in modo razionale e rispettoso dell’ambiente. In particolare
 devono essere adempiute le esigenze seguenti:
+
+8
+9
+
+4
+
 a.
 
 gli animali estivati devono essere tenuti in pascoli recintati o essere controllati una volta alla settimana;
@@ -257,15 +270,27 @@ d.
 
 all’atto della concimazione dei pascoli si mira a una composizione botanica
 equilibrata e ricca di specie nonché a un’utilizzazione moderata e graduata.
-Devono essere utilizzati in primo luogo i concimi prodotti sull’alpe. L’impiego di concimi minerali azotati, di fanghi di depurazione e di concimi liquidi non prodotti sull’alpe è vietato. I Cantoni possono rilasciare autorizzazioni speciali per l’utilizzazione di fanghi di depurazione secchi o disidratati
-provenienti da impianti della regione di montagna o della zona collinare
-quando non è possibile alcuna altra utilizzazione a costi ragionevoli;
+Devono essere utilizzati in primo luogo i concimi prodotti sull’alpe.
+L’impiego di concimi minerali azotati, di fanghi di depurazione e di concimi
+liquidi non prodotti sull’alpe è vietato. Per i residui provenienti da impianti
+di depurazione non agricoli delle acque di rifiuti con un massimo di 200
+abitanti-equivalenti e dai pozzi neri non agricoli senza scarico è fatto salvo il
+numero 323 dell’allegato 4.5 dell’ordinanza del 9 giugno 19868 sulle
+sostanze;9
 
 e.
 
-l’impiego di erbicidi è autorizzato per il trattamento pianta per pianta. Applicazioni su intere superfici sono ammesse soltanto nel quadro di un piano
-di risanamento. Esse necessitano un’autorizzazione dell’autorità cantonale
-competente;
+l’impiego di erbicidi è autorizzato per il trattamento pianta per pianta.
+Applicazioni su intere superfici sono ammesse soltanto nel quadro di un
+piano di risanamento. Esse necessitano un’autorizzazione dell’autorità cantonale competente;
+
+RS 814.013
+Nuovo testo del per. giusta il n. 2 dell’all. all’O del 9 giu. 1986, in vigore dal
+1° mag. 2003 (RU 2003 940).
+
+Ordinanza sui contributi d’estivazione
+
+910.133
 
 f.
 
@@ -289,20 +314,15 @@ i punti fissati in un eventuale piano di gestione devono essere rispettati.
 
 l’uso dei pascoli e la concimazione e domandare corrispondenti registrazioni.
 
-4
-
-Ordinanza sui contributi d’estivazione
-
-910.133
-
 Sezione 4: Procedura
 Art. 11
 
 Domanda
 
-1 I contributi d’estivazione sono pagati su domanda. La domanda deve essere inol-
+1I
 
-trata all’autorità designata dal Cantone di domicilio, ogni anno entro il 31 luglio.
+contributi d’estivazione sono pagati su domanda. La domanda deve essere
+inoltrata all’autorità designata dal Cantone di domicilio, ogni anno entro il 31 luglio.
 2 La domanda deve contenere i dati seguenti:
 
 a.
@@ -323,7 +343,8 @@ le modifiche eventuali della superficie di pascolo utilizzabile;
 
 e.
 
-la conferma dell’esattezza dei dati da parte del servizio comunale di controllo competente.
+la conferma dell’esattezza dei dati da parte del servizio comunale di
+controllo competente.
 
 3 Per le aziende d’estivazione e le aziende pastorizie sono determinanti le condizioni
 
@@ -337,9 +358,9 @@ Art. 13
 
 Pagamento dei contributi
 
-1 Il Cantone paga i contributi d’estivazione agli aventi diritto al più tardi entro il 31
+1 Il Cantone paga i contributi d’estivazione agli aventi diritto al più tardi entro il
 
-dicembre dell’anno di contribuzione.
+31 dicembre dell’anno di contribuzione.
 2 Se gli aventi diritto formano una corporazione alpestre o una cooperativa alpestre i
 
 contributi possono essere versati globalmente a queste organizzazioni, se:
@@ -351,13 +372,16 @@ b.
 
 in questo modo si ottiene un’essenziale agevolazione amministrativa.
 
-3 Se vengono versati contributi a enti di diritto pubblico (Comuni, patriziati), i de-
+5
 
-tentori di bestiame con diritti d’estivazione corrispondenti hanno diritto ad almeno
-l’80 per cento dei contributi.
-4 I contributi che non hanno potuto essere versati cadono in prescrizione dopo cin-
+910.133
 
-que anni. Il Cantone deve rimborsarli all’Ufficio federale.
+Agricoltura
+
+3 Se vengono versati contributi a enti di diritto pubblico (Comuni, patriziati), i
+detentori di bestiame con diritti d’estivazione corrispondenti hanno diritto ad almeno l’80 per cento dei contributi.
+4 I contributi che non hanno potuto essere versati cadono in prescrizione dopo cinque anni. Il Cantone deve rimborsarli all’Ufficio federale.
+
 Art. 14
 
 Dati richiesti per il versamento dei contributi
@@ -365,22 +389,17 @@ Dati richiesti per il versamento dei contributi
 1 Il Cantone invia ogni anno all’Ufficio federale i dati relativi alla densità di animali
 
 e al versamento su supporti elettronici di dati e le liste ricapitolative stampate su
-carta. L’Ufficio federale, in collaborazione con i Cantoni, stabilisce le modalità tecniche e organizzative della trasmissione dei dati.
+carta. L’Ufficio federale, in collaborazione con i Cantoni, stabilisce le modalità
+tecniche e organizzative della trasmissione dei dati.
 2 L’Ufficio federale accredita al Cantone l’importo totale in base alla lista ricapitolativa.
-
-5
-
-910.133
-
-Agricoltura
-
 3 Il Cantone allestisce un registro per Comune che indica l’ubicazione delle aziende,
 i gestori, o i carichi normali suddiviso secondo gli animali munti, gli altri animali,
 gli ovini nonché la durata di estivazione rispettiva.
 
 Sezione 5: Controlli
 Art. 15
-1 Per l’esecuzione dei controlli, il Cantone può ricorrere a organizzazioni che offrono la garanzia di competenza e d’indipendenza. Esamina per sondaggio la loro
+1 Per l’esecuzione dei controlli, il Cantone può ricorrere a organizzazioni che
+offrono la garanzia di competenza e d’indipendenza. Esamina per sondaggio la loro
 attività di controllo.
 2 Il Cantone o l’organizzazione controlla i dati forniti dal gestore, il diritto ai contri-
 
@@ -411,17 +430,15 @@ Riduzione o rifiuto dei contributi
 
 1 Il Cantone riduce o rifiuta il contributo se il richiedente:
 
-7
-8
-9
-10
-11
+a.
 
 6
 
-a.
-
 dà intenzionalmente o per negligenza indicazioni errate;
+
+Ordinanza sui contributi d’estivazione
+
+910.133
 
 b.
 
@@ -437,33 +454,27 @@ non rispetta o non rispetta interamente le disposizioni della presente ordinanza
 
 e.
 
-non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del 4
-ottobre 19917 sulle foreste, della legge federale del 24 gennaio 19918 sulla
-protezione delle acque, della legge federale del 7 ottobre 19839 sulla protezione dell’ambiente, della legge federale del 1° luglio 196610 sulla protezione della natura e del paesaggio o della legge federale del 9 marzo 197811
-RS 921.0
-RS 814.20
-RS 814.01
-RS 451
-RS 455
+non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del
+4 ottobre 199110 sulle foreste, della legge federale del 24 gennaio 199111
+sulla protezione delle acque, della legge federale del 7 ottobre 198312 sulla
+protezione dell’ambiente, della legge federale del 1° luglio 196613 sulla
+protezione della natura e del paesaggio o della legge federale del 9 marzo
+197814 sulla protezione degli animali; dette violazioni devono essere
+constatate con una decisione esecutiva;
 
-Ordinanza sui contributi d’estivazione
-
-910.133
-
-sulla protezione degli animali; dette violazioni devono essere constatate con
-una decisione esecutiva;
 f.
 
 viola prescrizioni comunali e cantonali sulla gestione sostenibile.
 
-2 In caso di violazione intenzionale o ripetuta delle prescrizioni, il Cantone può ri-
+2 In caso di violazione intenzionale o ripetuta delle prescrizioni, il Cantone può
 
-fiutare la concessione dei contributi per un massimo di cinque anni.
+rifiutare la concessione dei contributi per un massimo di cinque anni.
 Art. 17
 
 Notifica delle decisioni
 
-Il Cantone notifica le sue decisioni su ricorso all’Ufficio federale; le decisioni relative alla concessione dei contributi sono notificate unicamente su domanda.
+Il Cantone notifica le sue decisioni su ricorso all’Ufficio federale; le decisioni
+relative alla concessione dei contributi sono notificate unicamente su domanda.
 
 Sezione 7: Disposizioni finali
 Art. 18
@@ -479,46 +490,59 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199812 concernente i contributi d’estivazione nell’agricoltura è abrogata.
+L’ordinanza del 7 dicembre 199815 concernente i contributi d’estivazione nell’agricoltura è abrogata.
 Art. 20
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 29 febbraio 198813 sulla caccia e la protezione dei mammiferi e
+1. L’ordinanza del 29 febbraio 198816 sulla caccia e la protezione dei mammiferi e
 degli uccelli selvatici è modificata come segue:
-Art. 10 cpv. 1 e 3bis
-...
-2. L’ordinanza del 7 dicembre 199814 concernente i pagamenti diretti all’agricoltura
-è modificata come segue:
-Art. 30 cpv. 1 lett. g
-...
-Art. 49 cpv. 3
-Abrogato
+
+10
+11
 12
 13
 14
+15
+16
 
+RS 921.0
+RS 814.20
+RS 814.01
+RS 451
+RS 455
 [RU 1999 287]
 RS 922.01. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 910.13. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 
 7
 
 910.133
 
-Art. 21
-
 Agricoltura
+
+Art. 10 cpv. 1 e 3bis
+...
+2. L’ordinanza del 7 dicembre 199817 concernente i pagamenti diretti all’agricoltura
+è modificata come segue:
+Art. 30 cpv. 1 lett. g
+...
+Art. 49 cpv. 3
+Abrogato
+Art. 21
 
 Disposizioni transitorie
 
-1 Nelle aziende che detengono più di 100 ovini, il Cantone controlla fino al 30 set-
+1 Nelle
 
-tembre 2003 al più tardi l’uso dei pascoli e la classificazione delle superfici su cui
-non possono pascolare gli animali. Se occorre, corregge il carico usuale di cui nell’articolo 6.
-2 Nel 2000, non è effettuata alcuna riduzione dei contributi secondo l’articolo 5 capoversi 1 e 2.
+aziende che detengono più di 100 ovini, il Cantone controlla fino al
+30 settembre 2003 al più tardi l’uso dei pascoli e la classificazione delle superfici su
+cui non possono pascolare gli animali. Se occorre, corregge il carico usuale di cui
+nell’articolo 6.
+2 Nel 2000, non è effettuata alcuna riduzione dei contributi secondo l’articolo 5
+capoversi 1 e 2.
 3 Fino alla definitiva determinazione del carico usuale da parte dei Cantoni, l’importo versato corrisponde ai contributi d’estivazione concessi nel 1999. Eventuali
-differenze sono compensate all’atto del versamento che segue la determinazione definitiva.
+differenze sono compensate all’atto del versamento che segue la determinazione
+definitiva.
 4 Negli anni 2000 e 2001, il
 
 Cantone può decidere che nel caso delle aziende
@@ -531,4 +555,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2000.
 
+17
+
 8
+
+RS 910.13. Le modificazioni qui appresso sono state inserite nel testo menzionato.
