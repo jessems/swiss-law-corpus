@@ -1,0 +1,474 @@
+---
+jurisdiction: "AI"
+number: "963.110"
+title: "Verordnung zum Gesetz über den Feuerschutz"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/187874/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1400"
+format: "pdf"
+---
+
+Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+1
+
+511a
+
+Verordnung
+zum Gesetz über den Feuerschutz
+(Feuerschutzverordnung, FSV)
+vom 30. November 19991
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+gestützt auf Art. 3 des Gesetzes über den Feuerschutz vom 25. April 1999,
+beschliesst:
+I. Behörden und Organe
+Art. 1
+1
+
+Die Standeskommission wählt eine Kantonale Feuerwehrkommission. Sie wird unter dem Vorsitz des zuständigen Departementsvorstehers geführt. Die Kommission
+setzt sich paritätisch aus Vertretern der Bezirke und der Kommandanten zusammen
+und besteht aus maximal 9 Mitgliedern.
+
+Feuerwehrkommission und
+Feuerwehrinspektor
+
+2
+
+Die Standeskommission wählt einen Feuerwehrinspektor auf Antrag der Kantonalen
+Feuerwehrkommission.
+Art. 2
+1
+
+Der Vollzug der Feuerschutzgesetzgebung obliegt dem Bezirksrat.
+
+Bezirksrat
+
+2
+
+Er kann die Aufgaben ganz oder teilweise an eine von ihm gewählte Feuerschutzkommission mit mindestens 3 Mitgliedern übertragen.
+3
+
+Er ernennt einen Feuerschauer und dessen Stellvertreter.
+II. Feuerpolizei
+Art. 3
+
+Hinsichtlich des Feuerschutzes gelten die Brandverhütungsnormen der von der
+Standeskommission bezeichneten Fachorganisation und die Richtlinien für Tankanlagen der Schweizerischen Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe.
+
+Technische
+Richtlinien
+
+Art. 4
+Die Errichtung oder Abänderung von ortsfesten Feuerungsanlagen ist bewilligungspflichtig.
+1 Mit Revisionen vom 1. Oktober 2001 und 27. Juni 2005.
+
+Bewilligungspflicht
+
+Gesetzessammlung Appenzell I. Rh. –55. Nachtrag – Dezember 2005
+
+511a
+
+2
+
+Art. 5
+Bewilligungsverfahren
+
+1
+
+Den einzureichenden Projekten sind ausser dem Lageplan die Grundrisse aller Geschosse sowie die zur Darstellung des Bauvorhabens nötigen Schnitte beizufügen,
+aus denen die Anlage und Konstruktion der Feuerstätten, Kamine, Heizräume und
+Tankanlagen ersichtlich sind. Die Vorlage weiterer Pläne und Beschriebe kann verlangt werden, sofern dies zur Sicherung des Bauvorhabens notwendig ist.
+2
+
+Sämtliche Gesuchsunterlagen sind beim Bezirksrat einzureichen.
+
+3
+
+Der Feuerschauer prüft das eingereichte Bauvorhaben und stellt Antrag an die
+Baubewilligungsbehörde. Ein bewilligungspflichtiges Bauprojekt darf erst nach Zustimmung des Feuerschauers bewilligt werden. In einfachen Fällen kann der Feuerschauer unter Bekanntgabe an die Baubewilligungsbehörde die feuerpolizeiliche
+Baubewilligung direkt erteilen. Die meldepflichtigen und vom Feuerschauer zu kontrollierenden Baustadien sind in der Bewilligung festzulegen.
+Art. 6
+Bewilligungsgebühr
+
+Für die Prüfung, Begutachtung und Kontrolle der Gesuche und Anlagen sowie die
+Beanspruchung des Feuerschauers werden die feuerpolizeilichen Gebühren nach
+effektivem Aufwand erhoben.
+Art. 7
+
+Ausbildung Feuerschauer
+
+Das Departement sorgt zu Lasten des Kantons für die periodische und fachgerechte
+Ausbildung der Feuerschauer.
+
+Kaminfegerordnung
+
+1
+
+Art. 8
+Das Departement legt in Zusammenarbeit mit den Bezirken die Wahlvoraussetzungen und Pflichten der Kaminfeger sowie die Reinigungsintervalle fest.
+2
+
+Der Bezirksrat wählt den Kaminfeger und erlässt den Kaminfeger-Tarif.
+Art. 9
+
+Blitzschutz
+
+1
+
+Mit Blitzschutzanlagen müssen versehen sein:
+a) Gebäude, in denen regelmässig grössere Menschenansammlungen stattfinden;
+b) Neubauten mit vier und mehr Wohnungen;
+c) Gebäude, die geschützt sind oder einen schützenswerten Inhalt beherbergen;
+d) Jedes neu erstellte Wohngebäude mit angebauten oder nahegelegenen landwirtschaftlichen Ökonomiebauten;
+e) Herausragende und besonders hohe Bauwerke;
+f) Gebäude, in denen grössere Mengen feuer- oder explosionsgefährliche Stoffe
+hergestellt, gelagert oder verarbeitet werden.
+2
+
+Bei bestehenden Gebäuden mit vier und mehr Wohnungen (Abs. 1 lit. B) oder
+Wohngebäuden mit angebauten oder nahegelegenen landwirtschaftlichen Ökonomiebauten (Abs. 1 lit. d) kann die Baubewilligungsbehörde die Installation einer Blitz-
+
+Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+3
+
+511a
+
+schutzanlage verfügen, wenn das Gebäude umfassend saniert wird und der Blitzschutz technisch sinnvoll lösbar sowie wirtschaftlich verhältnismässig ist.
+3
+
+Die fachtechnisch einwandfreie Ausführung, die periodische Kontrolle nach der
+Ausführung sowie der Unterhalt obliegen dem Eigentümer der Anlage; er hat insbesondere sämtliche Kosten zu tragen. Die Bezirke können vom Eigentümer jederzeit
+den Nachweis der fachgerechten Ausführung sowie der periodischen Kontrolle der
+Anlage verlangen. Die Standeskommission kann auf Antrag des Departementes ein
+Verzeichnis der zur Kontrolle von Blitzschutzanlagen befähigten Fachleute erstellen.
+4
+
+Die Anforderungen an Blitzschutzeinrichtungen richten sich nach den Leitsätzen
+des Schweizerischen Elektrotechnischen Vereins (SEV).
+Art. 10
+1
+
+Der Bezirksrat bezeichnet die Plätze, auf denen das bewilligte Funken und Abbrennen von Feuerwerken im grösserem Umfang gestattet ist und legt in der Bewilligung
+nach Rücksprache mit dem Departement die Bedingungen fest.
+
+Feuern im Freien
+
+2
+
+Das Verbrennen von natürlichen Abfällen in grösserem Umfang ist meldepflichtig.
+III. Feuerwehr
+Art. 11
+
+1
+
+Die Einordnung der Feuerwehren in Kategorien richtet sich nach den Richtlinien des
+Schweizerischen Feuerwehrverbandes.
+
+Einordnung
+
+2
+
+Es wird insbesonders die Einwohnerzahl, die Anzahl Gebäude, das vorhandene
+Gefahrenpotential, die geographischen Gegebenheiten, die Bodenfläche und die Anzahl Betten in Hotels und Heimen berücksichtigt.
+3
+
+Über die Einordnung beschliesst die Standeskommission auf Antrag der Kantonalen
+Feuerwehrkommission.
+Art. 12
+1
+
+Der Samariterdienst in der Feuerwehr ist dem aktiven Feuerwehrdienst gleichgestellt.
+
+Andere Dienste
+
+2
+
+Die Kantonale Feuerwehrkommission regelt die Einzelheiten.
+Art. 13
+
+1
+
+Die Kantonale Feuerwehrkommission koordiniert und kontrolliert das Feuerwehrwesen und legt die Anforderungen an die Aus- und Weiterbildung des Kaders und der
+Spezialisten fest.
+2
+
+Dem Feuerwehrinspektor obliegt die Koordination und Kontrolle der fachtechnischen Ausbildung. Er führt periodisch Inspektionsübungen durch und rapportiert an
+die Kantonale Feuerwehrkommission. Er hat mit beratender Stimme Einsitz in der
+Kantonalen Feuerwehrkommission.
+
+Aufgaben der
+Organe
+
+Gesetzessammlung Appenzell I. Rh. –55. Nachtrag – Dezember 2005
+
+511a
+
+4
+
+3
+
+Der Bezirksrat genehmigt die Jahresübungspläne, übt die Aufsicht über die Dienstbereitschaft aus, genehmigt die Beförderungen und erstellt das Feuerwehrbudget.
+4
+
+Der Kommandant führt das Kommando über die gesamte Feuerwehr im Übungsund im Ernstfalldienst. Er trägt die Verantwortung für die personelle und materielle
+Bereitschaft der Feuerwehr.
+Art. 14
+Aufgaben der
+Feuerwehr
+
+Die Feuerwehr hat in erster Linie die Aufgabe, bei Feuer, Elementar- und anderen
+Schadenereignissen Hilfe zu leisten. Sie kann ferner zu weiteren Hilfeleistungen
+aufgeboten werden. Sie organisiert Kurse im vorbeugenden Brandschutz (z. B. in
+Schulen, Heimen, Spitälern etc.).
+Art. 15
+
+Stützpunktfeuerwehr
+
+Neben ihren Aufgaben als Ortsfeuerwehr sind den Stützpunktfeuerwehren übertragen:
+a) Ölwehr;
+b) Chemiewehr;
+c) Strassenrettungen und technische Hilfeleistungen;
+d) Unterstützung der Ortsfeuerwehren mit Einsatzmitteln.
+Art. 16
+
+Einsatzgebiet
+
+Die Einsatzgebiete der Feuerwehren entsprechen den festgelegten Löschkreisen.
+Die Feuerwehren sind zur Nachbarhilfe verpflichtet. Sie erfolgt in der Regel unentgeltlich.
+Art. 17
+
+Organisation
+
+1
+
+Die Rekrutierung, Organisation und Gliederung der Feuerwehr ist Sache des Bezirksrates.
+2
+
+Die Rekrutierung kann vom Bezirksrat an das Feuerwehrkommando delegiert werden.
+Art. 18
+Ausbildung
+
+1
+
+Die Feuerwehr hat jährlich mindestens durchzuführen:
+a) 2 Offiziersübungen;
+b) 4 Kaderübungen;
+c) 8 Mannschaftsübungen;
+d) 1 Hauptübung;
+e) 6 Atemschutzübungen;
+f) 1 Alarmübung;
+g) Spezialistenübungen nach Bedarf.
+
+Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+5
+
+511a
+
+Die Kantonale Feuerwehrkommission kann für die Feuerwehren der Kat. I und II abweichende Regelungen treffen.
+2
+
+Der Besuch der Übungen ist obligatorisch.
+
+3
+
+Periodisch sind gemeinsame Übungen mit Nachbarfeuerwehren und den Samaritervereinen zu organisieren.
+4
+
+In der Regel dauert eine Übung zwei Stunden.
+Art. 19
+
+1
+
+Die Ausbildung der Instruktoren, Kader und Spezialisten hat nach dem Ausbildungskonzept zu erfolgen und ist Sache des Kantons. Der Schweizerische Feuerwehrverband und der Kantonal-Appenzellische Feuerwehrverband werden mit der
+Durchführung der entsprechenden Kurse betraut. Die Kantonale Feuerwehrkommission hat die Ausbildungskonzepte und Kursinhalte zu genehmigen.
+
+Ausbildung Kader und Spezialisten
+
+2
+
+Der Besuch der Kurse ist obligatorisch.
+Art. 20
+
+Entschädigungen richten sich nach der Einsatzdauer und erfolgen durch den Bezirk.
+
+Entschädigungen
+
+Art. 21
+Die Feuerwehr führt von jeder eingeteilten Person eine Kontrolle über die Anzahl der
+besuchten Übungen, Kurse und Einsätze. Diese ist jeweils auf Ende des Jahres
+dem Bezirksrat vorzulegen.
+
+Präsenzkontrolle
+
+Art. 22
+1
+
+Als Entschuldigungsgründe gelten:
+a) Persönliche Krankheit oder Unfall sowie schwere Erkrankung von nächsten
+Familienangehörigen;
+b) Schwangerschaft und Stillzeit;
+c) Todesfälle aus dem nahen Verwandten- und Bekanntenkreis;
+d) unabwendbare Amtsgeschäfte oder Militär-, Zivil- und Zivilschutzdienst;
+e) mehrtägige Ortsabwesenheit;
+f) nachgewiesene berufliche Unabkömmlichkeit.
+
+Entschuldigungsgründe
+
+2
+
+Entschuldigungen haben vor der Übung und vor Kursbeginn zu erfolgen.
+Art. 23
+
+1
+
+Bleiben Angehörige der Feuerwehr in einem Kalenderjahr an zwei oder mehr Übungen oder an Kursen unentschuldigt fern, so werden sie vom Feuerwehrkommandanten verwarnt.
+2
+
+Im Wiederholungsfall werden sie vom Bezirksrat von der Feuerwehr ausgeschlossen.
+
+Disziplinarmassnahmen
+
+Gesetzessammlung Appenzell I. Rh. –55. Nachtrag – Dezember 2005
+
+511a
+
+6
+
+Art. 24
+Ausrüstung
+
+1
+
+Die Bezirke haben den Feuerwehren die für die Erfüllung ihrer Aufgaben notwendigen und zeitgemässen Gerätschaften und Fahrzeuge sowie die erforderlichen
+Räumlichkeiten zur Verfügung zu stellen.
+2
+
+Die Mannschaft ist einsatztauglich auszurüsten.
+Art. 25
+
+Mitwirkungspflicht Privater
+
+1
+
+Wer feststellt oder annehmen muss, dass ohne sein Eingreifen grösserer Schaden
+entsteht, hat das Ereignis unverzüglich der Feuerwehr zu melden und Betroffene
+oder Bedrohte zu alarmieren.
+2
+
+Die Feuerwehr kann in besonderen Fällen Privatpersonen zu angemessenen Hilfeleistungen verpflichten.
+3
+
+Die Feuerwehr kann im Schadenfall und zu Übungszwecken Grundstücke, Gebäude, Fahrzeuge und andere Sachen von Privaten benützen.
+4
+
+Im Übungsfall ist die Benützung mit den betroffenen Privaten zum Voraus abzusprechen; im Schadenfall sind diese so rasch wie möglich zu informieren.
+Art. 261
+Ersatzabgaben,
+Höhe, Promilleansatz
+
+Die Höhe der Ersatzabgabe pro ersatzpflichtige Person im Sinne von Art. 13 Abs. 1
+FSG beträgt mindestens 2 Promille und höchstens 4 Promille des für den Kanton
+steuerpflichtigen Einkommens.
+Art. 27
+
+Ersatzabgaben,
+Veranlagung und
+Bezug
+
+1
+
+Die Ersatzabgaben werden von den Bezirken jährlich in Zusammenarbeit mit dem
+Kanton in Rechnung gestellt.
+2
+
+Für den Wohnsitz gilt der 1. Januar als Stichtag. Später in den Kanton Zugezogene
+werden erst im kommenden Jahr erfasst. Wer nach Ablauf der Zahlungsfrist aus
+dem Kanton wegzieht kann keine Rückerstattung geltend machen.
+3
+
+Es wird auf die letzte definitive Steuerveranlagung abgestellt. Ändern sich die Veranlagungsgrundlagen nach der Rechnungstellung, kann der Pflichtige beim Bezirksrat schriftlich eine Anpassung beantragen. Fehlt eine definitive Steuerveranlagung
+zufolge Begründung der Steuerpflicht im Kanton, wird auf die provisorische Steuerveranlagung abgestellt.
+4
+
+Die in Rechnung gestellten Ersatzabgaben sind innert 30 Tagen zu bezahlen.
+
+1 Abgeändert durch GrRB vom 27. Juni 2005 (rückwirkend auf 1. Januar 2005 in Kraft gesetzt).
+
+Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+7
+
+511a
+
+Art. 281
+1
+
+Der Löschkostenbeitrag beträgt Fr. 100.-- pro überbaute Liegenschaft und Stockwerkeigentümergemeinschaft.
+2
+
+Die Löschkostenbeiträge werden von den Bezirken jährlich in Zusammenarbeit mit
+dem Kanton in Rechnung gestellt.
+
+Löschkostenbeitrag / Höhe,
+Veranlagung und
+Bezug
+
+3
+
+Zahlungspflichtig sind der Eigentümer oder Baurechtsnehmer im Zeitpunkt der
+Rechnungstellung.
+4
+
+Die in Rechnung gestellten Löschkostenbeiträge sind innert 30 Tagen zu bezahlen.
+Art. 292
+
+1
+
+Der Kanton übernimmt die Ausbildungskosten sowie die Entschädigungen an die
+Kursteilnehmer gemäss Art. 19 dieser Verordnung.
+
+Beiträge des
+Kantons
+
+2
+
+Für die Geltendmachung von Beiträgen aus dem Feuerwehrfonds zum Rechnungsausgleich gemäss Art. 19 Abs. 3 FSG reichen die Bezirke ihre Gesuche zusammen
+mit der abgeschlossenen Jahresrechung bis spätestens 30. April beim Departement
+ein. Weitere Einzelheiten werden im Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds geregelt.
+3
+
+Der Beitrag an die Stützpunktfeuerwehren wird von der Standeskommission festgelegt.
+4
+
+Die nach Abzug der Auslagen gemäss Abs. 1 bis 3 verbleibenden Einnahmen sind
+zweckgebunden zu fondieren. Sofern der Fondsbestand es zulässt, kann die Standeskommission daraus den Bezirken Beiträge an grössere Anschaffungen gewähren. Entsprechende Gesuche sind vor der Anschaffung an das Departement zu richten.
+5
+
+Die Kantonale Feuerwehrkommission prüft die Unterlagen und Gesuche gemäss
+Abs. 2 - 4 und stellt über das Departement Antrag an die Standeskommission.
+IV. Rechtsschutz / Schlussbestimmungen
+Art. 30
+Gegen Verfügungen, die gestützt auf das Gesetz oder die Verordnung erlassen
+werden, kann innert 30 Tagen schriftlich und begründet Rekurs an die Standeskommission erhoben werden.
+
+1 Abgeändert (Abs. 1) durch GrRB vom 1. Oktober 2001.
+2 Abgeändert (Abs. 2) durch GrRB vom 27. Juni 2005 (rückwirkend auf 1. Januar 2005 in Kraft gesetzt).
+
+Rechtsmittel
+
+Gesetzessammlung Appenzell I. Rh. –55. Nachtrag – Dezember 2005
+
+511a
+
+8
+
+Art. 31
+Änderung bisheriger Erlasse
+
+Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften und Erlasse aufgehoben, insbesondere:
+die Feuerpolizeiverordnung für den Kanton Appenzell I.Rh. vom 30. März 1909;
+Die Art. 26 und 26a der Verordnung zum Baugesetz werden ersatzlos gestrichen.
+Art. 32
+
+Inkrafttreten
+
+Die Verordnung tritt nach Annahme durch den Grossen Rat zusammen mit dem Gesetz über den Feuerschutz vom 25. April 1999 am 1. Januar 2000 in Kraft.
