@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040901-fr-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 14 septembre 2004)
+du 20 septembre 1999 (Etat le 12 octobre 2004)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -230,7 +230,8 @@ brut
 Nouvelle teneur selon le ch. I de l’O du DFF du 22 déc. 2003 (RO 2004 81). Mise à jour
 selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 (RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965), du
-30 juin 2004 (RO 2004 3381) et du 30 août 2004 (RO 2004 4127).
+30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127) et du 30 sept. 2004
+(RO 2004 4349.
 
 3
 
@@ -561,10 +562,6 @@ d’amidon
 
 28.––
 
-pour usages techniques
-
-40.—
-
 1002.
 1003.
 1005.
@@ -633,13 +630,15 @@ Farine de froment, non dénaturée
 
 6
 
+pour usages techniques
+
 Taux du droit
 Fr. par 100 kg
 brut
 
 1.85
 —.50
-8.––
+9.50
 
 —.60
 
@@ -655,6 +654,8 @@ brut
 12.50
 
 —.60
+
+40.—
 
 631.146.31
 
@@ -879,9 +880,10 @@ humaine
 10.—
 
 10.—
-10.—
 
 10.—
+10.—
+
 20.40
 
 —.60
@@ -1172,44 +1174,6 @@ graisses alimentaires
 
 15.—
 
-pour usages techniques
-
-1.—
-
-pour usages techniques
-
-1.—
-
-pour usages techniques
-
-1.—
-
-pour l’alimentation des
-animaux
-
-1.—
-
-pour usages techniques
-
-1.––
-
-pour usages techniques
-
-1.––
-
-pour raffinage
-subséquent et puis
-fabrication de graisses
-et huiles alimentaires
-(Par raffinage
-subséquent, on entend
-une ou plusieurs des
-étapes suivantes du
-raffinage: désacidification, décoloration,
-désodorisation)
-
-139.70
-
 1501.
 
 00 18
@@ -1217,6 +1181,10 @@ désodorisation)
 00 19
 
 1501.
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 Graisses de porc (y compris le saindoux)
 00 18 et graisses de volailles
@@ -1248,7 +1216,46 @@ Graisses et huiles et leurs fractions, de
 1504.
 Huile de foie de morue
 10 91
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour l’alimentation des
+animaux
+
+1.—
+
 1506.
+
+pour usages techniques
+
+1.––
+
+pour usages techniques
+
+1.––
+
+pour raffinage
+subséquent et puis
+fabrication de graisses
+et huiles alimentaires
+(Par raffinage
+subséquent, on entend
+une ou plusieurs des
+étapes suivantes du
+raffinage: désacidification, décoloration,
+désodorisation)
+
+139.70
 
 Autres graisses et huiles animales et
 00 91 leurs fractions, même raffinées, mais non
@@ -1264,10 +1271,6 @@ Huile de soja et ses fractions, même
 Huile de soja et ses fractions, même
 90 98 raffinées, mais non chimiquement
 modifiées
-
-Taux du droit
-Fr. par 100 kg
-brut
 
 1.––
 
@@ -1327,10 +1330,6 @@ de celui de l’huile d’arachide
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
 alimentaires
@@ -1342,7 +1341,13 @@ pour la fabrication de
 graisses et d’huiles
 alimentaires
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 142.70
+
+148.—
 
 pour la fabrication de
 produits du numéro de
@@ -1367,8 +1372,6 @@ suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 
 139.70
-
-148.—
 
 1.—
 
@@ -1661,11 +1664,11 @@ alimentaires
 
 pour usages techniques
 
-1.—
-
 142.70
 
 148.—
+
+1.—
 
 15
 
@@ -1878,9 +1881,9 @@ brut
 1.—
 
 1.—
-27.58
+29.58
 
-41.40
+43.—
 7.—
 6.—
 
@@ -2129,6 +2132,8 @@ Chloroforme (trichlorométhane),
 3824.
 3906.
 
+9
+
 11 90
 
 90 98
@@ -2139,10 +2144,6 @@ Préparations à base de kaolin (Slurry)
 
 Copolymère par greffage d’acrylonitrile90 90 méthacrylate sur un élastomère de
 butadiène-acrylonitrile
-3920.
-Masse fibreuse formée de fibrilles
-10 00 en polyéthylène, sous forme de plaques
-9
 
 Taux du droit
 Fr. par 100 kg
@@ -2180,19 +2181,14 @@ papiers dits «autocopiants»
 pour la mise en œuvre
 
 1.50
-1.—
-
-—.03
 
 pour la fabrication
 de feuilles d’emballage
 
+1.—
+
+—.03
 ––.10
-
-pour la fabrication de
-fibrociment
-
-3.80
 
 La désignation de l’unité administrative a été adaptée par l’art. 4a de l’O du 15 juin 1998
 sur les publications officielles (RS 170.512.1).
@@ -2203,17 +2199,16 @@ sur les publications officielles (RS 170.512.1).
 
 No du tarif
 
-3920.
-
-4104.
-4105.
-4106.
-
 Bases de la perception des droits
 
 Désignation de la marchandise
 
+3920.
+
+Masse fibreuse formée de fibrilles
+10 00 en polyéthylène, sous forme de plaques
 rectangulaires, imbibées d’eau
+3920.
 Autres plaques, feuilles et pellicules
 10 00/ en matières plastiques non alvéolaires,
 71 90 autres qu’en fibre vulcanisée, non
@@ -2221,11 +2216,20 @@ Autres plaques, feuilles et pellicules
 99 00 associées à d’autres matières, sans
 support
 
+4104.
+4105.
+4106.
+
 Cuirs prétannés humides, présentant
 11 00 une teneur en poids d’eau de plus
 19 00 de 50 %
 
 Emploi
+
+pour la fabrication de
+fibrociment
+
+3.80
 
 pour la fabrication de
 films photographiques,
@@ -2239,12 +2243,24 @@ l’impression ou
 l’écriture
 pour le tannage
 
+10.—
+
+21 00
+31 00
+40 00
+91 00
 Pâtes chimiques de bois, au sulfate,
 autres que la pâte à dissoudre
 
 pour la fabrication de
 papiers et cartons,
 couches et similaires
+
+11 00
+19 00
+29 00
+21 00
+
 —.35
 
 4705.
@@ -2257,25 +2273,11 @@ Thermo-Mecanical Pulp)
 Carton en cellulose, en rouleaux, d’un
 13 10 poids au m2 excédant 150 g
 
-5007.
+4810.
 
 20
 
 —.30
-
-21 00
-31 00
-40 00
-91 00
-
-11 00
-19 00
-29 00
-21 00
-
-4810.
-
-10.—
 
 10 00
 
@@ -2297,11 +2299,6 @@ d’un poids au m2 excédant 150 g
 
 Carton Kraft, couché sur une face
 
-Tissus de soie ou de déchets de soie,
-10 00 écrus, décreusés, blanchis ou teints
-20 10
-20 20
-
 pour la fabrication de
 papiers et cartons,
 couches et similaires
@@ -2319,7 +2316,6 @@ matériel de construction
 de stands pour foires
 pour la fabrication
 d’emballages
-broderie industrielle
 
 —.10
 —.10
@@ -2329,7 +2325,6 @@ broderie industrielle
 6.—
 
 exempt
-150.—
 
 631.146.31
 
@@ -2337,18 +2332,17 @@ Allégement douanier selon l'emploi
 
 No du tarif
 
+5007.
+
 Désignation de la marchandise
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
+Tissus de soie ou de déchets de soie,
+10 00 écrus, décreusés, blanchis ou teints
+20 10
+20 20
 90 10
 90 20
 5007.
-
 Tissus de Honan et autres tissus
 20 10 similaires de l’Asie orientale, entièrement en soie sauvage, écrus, décreusés
 ou blanchis
@@ -2396,7 +2390,16 @@ Tissus de coton, écrus ou crémés sur
 5210.
 11 00/
 19 00
-5211.
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+broderie industrielle
+
+150.—
 
 pour la teinture ou pour
 l’impression
@@ -2425,29 +2428,14 @@ broderie industrielle
 
 20.—
 
-11 00/
-19 00
-
-5212.
-
 21
 
 631.146.31
 
 No du tarif
 
-Bases de la perception des droits
-
-Désignation de la marchandise
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-11 00
-21 00
+5211.
+5212.
 5402.
 5402.
 
@@ -2466,6 +2454,20 @@ brut
 
 22
 
+Bases de la perception des droits
+
+Désignation de la marchandise
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+11 00/
+19 00
+11 00
+21 00
 Fils de multifilaments de polyamide,
 10 00 titrant de 220 à 5500 décitex
 10 00
@@ -2540,13 +2542,8 @@ Tissus de fils de filaments synthétiques, broderie industrielle
 écrus, blanchis, matés en blanc ou teints
 
 Tissus de fils de filaments en alcool de
-71 00 polyvinyle, écrus ou teints, d’un poids
-72 00 n’excédant pas 50 g par m2 (fonds pour
-81 00 broderies chimiques)
-82 00
 
 tissus de fond pour la
-broderie chimique
 
 –.50
 10.—
@@ -2572,16 +2569,13 @@ No du tarif
 
 Désignation de la marchandise
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
+71 00 polyvinyle, écrus ou teints, d’un poids
+72 00 n’excédant pas 50 g par m2 (fonds pour
+81 00 broderies chimiques)
+82 00
 91 00
 92 00
 5408.
-
 Tissus de fils de filaments artificiels, y
 21 00 compris les tissus obtenus à partir des
 31 00 produits du no 5405, écrus, blanchis ou
@@ -2625,15 +2619,14 @@ Autres tissus de fibres synthétiques
 92 20
 99 10
 99 20
-5516.
 
-Tissus de fibres artificielles dis11 00 continues, écrus
-21 00
-31 00
-41 00
-91 00
-5906.
-Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+broderie chimique
 
 broderie industrielle
 
@@ -2650,56 +2643,43 @@ broderie industrielle
 
 50.—
 
+23
+
+631.146.31
+
+No du tarif
+
+Bases de la perception des droits
+
+Désignation de la marchandise
+
+5516.
+
+Tissus de fibres artificielles dis11 00 continues, écrus
+21 00
+31 00
+41 00
+91 00
+5906.
+Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
 broderie industrielle
 
 30.—
 
 pour la fabrication
 d’antidérapants pour
-
-38.—
-
-23
-
-631.146.31
-
-Bases de la perception des droits
-
-No du tarif
-
-Désignation de la marchandise
-
-5911.
-
-Etoffes pour cardes, avec intercalation
-ou recouvrement de caoutchouc ou de
-matières similaires
-Vêtements en nontissés de
-polypropylène, à usage unique
-Autres articles confectionnés
-en nontissés de polypropylène,
-à usage unique
-Articles de friperie en matières textiles,
-portant des traces appréciables d’usage et
-présentés en vrac ou en balles, sacs ou
-conditionnements similaires
-Souliers
-
-6210
-
-10 00
-
-Emploi
-
 tapis
 pour la fabrication de
 garnitures de cardes
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-5. —
+38.—
 
 pour utilisation dans les
 hôpitaux et cliniques
@@ -2744,21 +2724,41 @@ pour l’étirage et pour
 21 00
 la mise en oeuvre
 industrielle
+8408
+Moteurs à piston, à allumage par
+pour le montage dans
+20 10 compression (moteur diesel)
+des chariots de transport
+à moteur pour l’agriculture de la position du
+tarif 8704
+.
 
 48.—
 
-6307
-6309.
+5911.
 
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6210
+Vêtements en nontissés de
+10 00 polypropylène, à usage unique
+6307
+Autres articles confectionnés
+90 99 en nontissés de polypropylène,
+à usage unique
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage et
+présentés en vrac ou en balles, sacs ou
+conditionnements similaires
 6403.
+Souliers
+19 00
 
 24
 
-10 00
-90 99
-00 00
-
-19 00
+5. —
 
 40.––
 
@@ -2768,3 +2768,4 @@ exempt
 
 10.—
 —.60
+21.––

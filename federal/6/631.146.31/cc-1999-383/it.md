@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040901-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 14 settembre 2004)
+del 20 settembre 1999 (Stato 12 ottobre 2004)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -236,7 +236,7 @@ peso lordo
 Nuovo testo giusta il n. I dell’O del DFF del 22 dic. 2003 (RU 2004 81). Aggiornato dal
 n. I delle O del DFF del 14 gen. 2004 (RU 2004 453), del 31 mar. 2004 (RU 2004 1841),
 del 30 apr. 2004 (RU 2004 2351), del 28 mag. 2004 (RU 2004 2965), del 30 giu. 2004
-(RU 2004 3381) e del 30 ago. 2004 (RU 2004 4127).
+(RU 2004 3381) del 30 ago. 2004 (RU 2004 4127) e del 30 set. 2004 (RU 2004 4349).
 
 3
 
@@ -634,7 +634,7 @@ peso lordo
 
 1.85
 —.50
-8.—
+9.50
 
 —.60
 
@@ -1864,13 +1864,13 @@ loro esteri e di acido
 gluconico
 per la raffinazione
 
-27.58
+29.58
 
 Glucosio, allo stato solido, chimicamente per usi tecnici
 30 29 puro o no
 30 38
 
-41.40
+43.—
 
 7.—
 
@@ -2745,6 +2745,7 @@ Voce di tariffa
 7226.
 7601.
 7605.
+8408.
 
 26
 
@@ -2773,6 +2774,10 @@ per la pressione, laminazione o trafilatura
 per la trafilatura e
 ulteriore lavorazione
 industriale
+per il montaggio nei
+carrelli a motore per
+l’agricoltura della voce
+di tariffa 8704
 
 10.—
 
@@ -2784,4 +2789,8 @@ industriale
 Alluminio greggio
 Fili di alluminio
 
+Motori a pistone, con accensione per
+20 10 compressione (motori diesel)
+
 —.60
+21.––
