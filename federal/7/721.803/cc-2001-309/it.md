@@ -4,8 +4,8 @@ sr: "721.803"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/309"
 title: "Ordinanza del 3 luglio 2001 sugli emolumenti dell'Ufficio federale delle acque e della geologia"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20020101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle acque e della geologia
 
 721.803
 
-del 3 luglio 2001 (Stato 4 settembre 2001)
+del 3 luglio 2001 (Stato 14 ottobre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52a della legge federale del 22 dicembre 19161
@@ -53,7 +53,6 @@ Calcolo degli emolumenti
 
 1 Gli emolumenti sono calcolati sulla base delle aliquote contenute nell’allegato.
 2 Qualora, per determinate prestazioni, non sia stata fissata nessuna aliquota, gli
-
 emolumenti sono calcolati in base al dispendio di tempo. Essi variano tra i 75 e i
 200 franchi all’ora, a seconda della funzione del personale che esegue il lavoro.
 
@@ -66,7 +65,6 @@ RS 611.010
 1
 
 721.803
-
 Art. 4
 
 Lavori pubblici
@@ -109,10 +107,12 @@ Centro di informazioni geologiche;
 
 f.
 
-Stati o organizzazioni internazionali che promuovono la collaborazione internazionale o regionale attraverso lo scambio di informazioni.
+Stati o organizzazioni internazionali che promuovono la collaborazione
+internazionale o regionale attraverso lo scambio di informazioni.
 
-2 L’Ufficio riduce o condona gli emolumenti soltanto se i dati non sono comunicati
-a terzi e se non sono utilizzati per scopi commerciali.
+2 L’Ufficio riduce o condona gli emolumenti soltanto se i dati non sono comunicati a
+
+terzi e se non sono utilizzati per scopi commerciali.
 3 L’Ufficio può inoltre rinunciare a riscuotere gli emolumenti, segnatamente se:
 
 a.
@@ -146,12 +146,14 @@ b.
 
 gli onorari per le perizie o per altri mandati conferiti a terzi;
 
+Emolumenti dell’Ufficio federale delle acque e della geologia
+
+721.803
+
 c.
 
 le spese per l’assunzione delle prove e per la raccolta della documentazione
 o di altro materiale;
-
-Emolumenti dell’Ufficio federale delle acque e della geologia
 
 d.
 
@@ -164,8 +166,6 @@ le spese di elettricità, di telecomunicazioni e di informatica;
 f.
 
 le spese per le fotocopie.
-
-721.803
 
 Sezione 2: Utilizzazione delle forze idriche
 Art. 8
@@ -220,9 +220,10 @@ e.
 
 dei regolamenti d’esercizio e di vigilanza degli sbarramenti.
 
-3 Gli emolumenti per la vigilanza sugli impianti internazionali sono calcolati in pro-
+3 Gli emolumenti per la vigilanza sugli impianti internazionali sono calcolati in
 
-porzione alle quote di forza idrica destinate alla Svizzera; rimangono salvi gli accordi internazionali contrari.
+proporzione alle quote di forza idrica destinate alla Svizzera; rimangono salvi gli
+accordi internazionali contrari.
 Art. 11
 
 Perizie e documenti statistici o tecnici
@@ -266,11 +267,15 @@ l’uso del canale di taratura.
 2 L’Ufficio può accordare uno sconto di quantità per le prestazioni menzionate al
 
 capoverso 1.
-Art. 13
+Art. 133
 
-Documenti geologici
+Prestazioni geologiche
 
-L’Ufficio riscuote emolumenti per la consultazione e la copia:
+1 L’Ufficio riscuote emolumenti per le prestazioni geologiche che fornisce su man-
+
+dato di terzi.
+2 L’Ufficio riscuote altresì emolumenti per la consultazione e la copia:
+
 a.
 
 di carte geologiche e materiale cartografico;
@@ -290,8 +295,13 @@ Decisione sugli emolumenti e rimedi giuridici
 
 1 L’Ufficio decide in merito agli emolumenti e alle spese non appena ha fornito la
 
-prestazione. Esso decide gli importi degli emolumenti di vigilanza una volta per anno civile entro il 31 marzo dell’anno seguente.
+prestazione. Esso decide gli importi degli emolumenti di vigilanza una volta per
+anno civile entro il 31 marzo dell’anno seguente.
 2 La decisione dell’Ufficio può essere impugnata entro 30 giorni mediante ricorso:
+
+3
+
+4
 
 a.
 
@@ -302,7 +312,14 @@ b.
 
 presso il Dipartimento, negli altri casi.
 
+Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3677).
+
+Emolumenti dell’Ufficio federale delle acque e della geologia
+
 Art. 15
+
+721.803
 
 Esigibilità
 
@@ -311,19 +328,14 @@ Esigibilità
 giudicato.
 2 Il termine di pagamento è di 30 giorni dall’esigibilità.
 
-4
-
-Emolumenti dell’Ufficio federale delle acque e della geologia
-
 Art. 16
-
-721.803
 
 Prescrizione
 
 1 Il termine di prescrizione è di cinque anni dall’esigibilità.
-2 Il termine di prescrizione è interrotto da qualsiasi atto amministrativo volto alla riscossione degli emolumenti dovuti.
+2 Il termine di prescrizione è interrotto da qualsiasi atto amministrativo volto alla
 
+riscossione degli emolumenti dovuti.
 Art. 17
 
 Abrogazione del diritto vigente
@@ -331,11 +343,12 @@ Abrogazione del diritto vigente
 Le seguenti ordinanze sono abrogate:
 1.
 
-l’ordinanza del 4 novembre 19983 sugli emolumenti riscossi dall’Ufficio federale dell’economia delle acque;
+l’ordinanza del 4 novembre 19984 sugli emolumenti riscossi dall’Ufficio
+federale dell’economia delle acque;
 
 2.
 
-l’ordinanza del 17 marzo 19864 sugli emolumenti del Servizio idrologico e
+l’ordinanza del 17 marzo 19865 sugli emolumenti del Servizio idrologico e
 geologico nazionale.
 
 Art. 18
@@ -350,8 +363,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-3
 4
+5
 
 [RU 1999 12]
 [RU 1986 546, 1992 469, 1994 398, 1996 967]
@@ -497,9 +510,6 @@ Supplemento per stazione, parametro di misura e mese
 Supplemento per statistiche dei valori estremi secondo
 la procedura standard
 – per ogni serie temporale
-
-15.–
-
 Supplemento per analisi, grafici e tabulati speciali
 
 3
@@ -510,6 +520,7 @@ Supplemento per analisi, grafici e tabulati speciali
 10.–
 3.–
 
+15.–
 in base al tempo
 impiegato
 (art. 3 cpv. 2)
@@ -546,7 +557,6 @@ cliente e fornitura del segnale di misura
 7
 
 721.803
-
 4
 
 Lavori pubblici
@@ -614,12 +624,6 @@ Genere di fissaggio del mulinello
 in fr., taratura fino alla velocità di
 1.0 m/s
 
-Micromulinello
-Asta profilata
-Ø 20 mm, 40/20 mm, 60/25 mm
-Ø 75/35 mm
-Ø 210/40 mm
-
 2.5 m/s
 
 5.0 m/s
@@ -627,6 +631,11 @@ Asta profilata
 8.0 m/s
 
 10.0 m/s
+
+Asta profilata
+Ø 20 mm, 40/20 mm, 60/25 mm
+Ø 75/35 mm
+Ø 210/40 mm
 
 175.–
 204.–
@@ -642,17 +651,15 @@ Asta profilata
 562.–
 602.–
 
-805.–
-
-915.–
-
-140.–
-
 Crociera al centro del profilo
 
 525.–
 
 726.–
+
+805.–
+
+915.–
 
 Sospeso a un cavo con peso salmone
 o galleggiante
@@ -661,7 +668,11 @@ o galleggiante
 
 726.–
 
+Micromulinello
+
 8
+
+140.–
 
 721.803
 
