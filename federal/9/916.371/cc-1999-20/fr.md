@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/20"
 title: "Ordonnance du 7 décembre 1998 sur le marché des oeufs (Ordonnance sur les oeufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/20/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-20-20000301-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/20/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-20-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,77 +15,29 @@ Ordonnance sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 7 décembre 1998 (Etat le 22
-
-février 2000)
+du 7 décembre 1998 (Etat le 30 octobre 2001)
 
 Le Conseil fédéral suisse,
-vu les art. 21, al. 2, et 177 de la loi sur l’agriculture 1;
-vu l’art. 21, al. 2, de la loi sur les denrées alimentaires 2,
+vu les art. 21, al. 2, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1;
+vu l’art. 21, al. 2, de la loi du 9 octobre 1992 sur les denrées alimentaires2,3
 arrête:
 
-Section 1: Champ d’application
+Section 1
+
+Champ d’application
+
 Art. 1
 La présente ordonnance concerne les œufs d’oiseaux en coquille (œufs de consommation et œufs destinés à l’industrie alimentaire) ainsi que les produits à base
 d’œufs séchés et autres que séchés figurant sous les numéros du tarif douanier indiqués en annexe.
 
-Section 2:
+Section 2
 Importation d’œufs de consommation de poules «gallus domesticus»
-Art. 2
+Art. 24
 
 Attribution des parts de contingent tarifaire
 
-1 Le
-
-contingent tarifaire partiel (CTP) «œufs de consommation» est subdivisé
-comme suit:
-a.
-
-36% pour une première période de quatre mois (janvier–avril);
-
-b.
-
-28% pour une deuxième période de quatre mois (mai–août);
-
-c.
-
-36% pour une troisième période de quatre mois (septembre–décembre).
-
-2 Pour chacune de ces périodes, la part du CTP «œufs de consommation» est attribuée au requérant compte tenu de la proportion que représente sa prestation en faveur de la production suisse par rapport à l’ensemble des prestations fournies.
-3 Une prestation en faveur de la production suisse inférieure à 100 000 œufs par période de quatre mois ne donne pas droit à une part de contingent tarifaire.
-
-Art. 3
-
-Prestation en faveur de la production suisse
-
-Par prestation en faveur de la production suisse, on entend le nombre d’œufs d’au
-moins 53 grammes que le requérant a achetés directement à des producteurs, ou en
-passant par un seul intermédiaire, durant la période correspondante de l’année préRO 1999 126
-1
-RS 910.1
-2
-RS 817.0
-
-1
-
-916.371
-
-Agriculture
-
-cédente. Les œufs vendus directement aux consommateurs par les producteurs peuvent aussi être pris en compte dans le calcul de la prestation en faveur de la production suisse.
-Art. 4
-
-Demandes de parts de contingent tarifaire
-
-1 Les ayants droit envoient leurs demandes, au plus tard le 20 du mois suivant la pé-
-
-riode de quatre mois concernée, au moyen du formulaire prévu à cet effet ou d’un
-support électronique autorisé par l’Office fédéral de l’agriculture (office), en y joignant une attestation de la prestation en faveur de la production suisse.
-2 Les documents accompagnant la demande doivent faire mention du producteur. En
-cas d’achat auprès d’un intermédiaire, on ajoute l’attestation du vendeur, selon
-laquelle il ne demandera pas que l’œuf soit pris en compte comme une prestation en
-faveur de la production suisse.
-
+Les parts de contingent tarifaire partiel (CTP) «œufs de consommation» sont attribuées dans l'ordre de réception des déclarations d'importation
+Art. 3 et 45
 Art. 5
 
 Marché et colportage
@@ -94,18 +46,42 @@ Marché et colportage
 
 (PGI) et sans être imputés à la part de contingent tarifaire concernée, au maximum
 50 kilos brut d’œufs de consommation par personne et par jour de marché, provenant des zones frontalières et importés par route pour le marché et le colportage.
+
+RO 1999 126
+1
+RS 910.1
+2
+RS 817.0
+3
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+4
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+5
+Abrogés par le ch. I de l'O du 21 sept. 2001 (RO 2001 2513).
+
+1
+
+916.371
+
+Agriculture
+
 2 Les œufs de consommation provenant des zones franches de Haute-Savoie et du
 Pays de Gex qui, dans le cadre du règlement relatif à l’arbitrage de Territet, sont importés en franchise, ne nécessitent pas de PGI et ne sont pas imputés au contingent
 tarifaire.
 
-Section 3:
+Section 3
 Importation d’œufs de consommation ne provenant pas de poules
 «gallus domesticus»
 Art. 6
 Les œufs de poules qui ne proviennent pas de poules «gallus domesticus» sont admis
 au TC sans être imputés au contingent tarifaire à répartir.
 
-Section 4: Importation d’œufs de fabrication
+Section 4
+
+Importation d’œufs de fabrication
+
 Art. 7
 
 Condition spéciale pour l’attribution des parts de contingent tarifaire
@@ -113,78 +89,63 @@ Condition spéciale pour l’attribution des parts de contingent tarifaire
 Les parts du CTP «œufs de fabrication» ne sont attribuées qu’aux personnes qui, à
 titre professionnel, transforment ou font transformer des œufs en produits à base
 d’œufs.
-
-2
-
-916.371
-
-O sur les oeufs
-
-Art. 8
+Art. 86
 
 Attribution des parts de contingent tarifaire
 
-1 Les parts du CTP «œufs de fabrication» sont attribués par l’office selon l’ordre de
-
-réception des demandes d’autorisation. Ni la quantité demandée par le requérant ni
-la somme des quantités figurant dans ses demandes, ne peuvent être supérieures au
-CTP.
-2 Le jour où le CTP arrive à épuisement, le solde est attribué proportionnellement
-aux requérants ayant fait parvenir le jour même une demande.
-3 Lorsqu’un requérant importe, durant la période contingentaire, moins de 95% de la
-quantité qui lui a été attribuée, il se voit attribuer, pour la période contingentaire
-suivante, au plus 50% de la quantité importée. Sont pris en compte dans le calcul de
-la quantité à importer les oeufs du pays que le requérant a transformés en produits à
-base d'oeufs, preuves à l'appui, durant la période contingentaire. 3
-
-Art. 9
-
-Demandes de parts de contingent tarifaire
-
-Les demandes ne peuvent être envoyées à l’office qu’à partir du premier jour ouvrable du mois de décembre qui précède la période contingentaire.
+Les parts du CTP «œufs de fabrication» sont attribuées dans l’ordre de réception des
+déclarations d'importation.
+Art. 97
 Art. 10
 
 Dispositions réversales
 
 Les œufs de fabrication importés doivent être transformés en produits à base d’œufs,
-preuves à l’appui. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi sur les douanes 4.
+preuves à l’appui. Les importations sont soumises aux dispositions réversales prévues à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les douanes8.
 
-Section 5: Importation de produits à base d’œufs
+6
+7
+8
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+Abrogé par le ch. I de l'O du 21 sept. 2001 (RO 2001 2513).
+RS 631.0
+
+916.371
+
+O sur les oeufs
+
+Section 5
+
+Importation de produits à base d’œufs
+
 Art. 11
 La répartition des contingents no 10 (produits à base d’œufs séchés) et 11 (produits à
 base d’œufs autres que séchés) n’est pas réglementée.
 
-Section 6: Marquage des œufs de poules «gallus domesticus»
+Section 6
+
+Marquage des œufs de poules «gallus domesticus»
+
 Art. 12
 1 Les œufs du pays doivent être estampillés avant leur commercialisation, les œufs
+
 étrangers avant leur importation. Une exception est admise pour les œufs que le producteur vend directement au consommateur.
 2 L’estampillage comprend le nom complet ou abrégé correctement du pays d’origine, inscrit en lettres latines d’au moins 2 mm de hauteur.
 
-3
-4
-
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
-(RO 2000 410).
-RS 631.0
-
-3
-
-916.371
-
-Agriculture
-
-Section 7:
+Section 7
 Caisse de compensation des prix des œufs et des produits à base d’œufs
 Art. 13
+
+Utilisation des moyens financiers9
+
 1 La caisse de compensation des prix des œufs et des produits à base d’œufs sert
 
-a.
-
-au financement complémentaire, à l’échéance de la disposition transitoire
-prévue à l’art. 15, de paiements directs en faveur des exploitations paysannes
-dont l’élevage de pondeuses est respectueux des animaux, conformément à
-l’art. 76 de la loi sur l’agriculture 5;
-
+a.10 au financement complémentaire de paiements directs en faveur des exploitations dont l’élevage de pondeuses est particulièrement respectueux des
+animaux, conformément à l’art. 76 LAgr;
 b.
 
 à la participation financière à des campagnes d’œufs cassés et à des mesures
@@ -193,13 +154,63 @@ de commercialisation, lorsque l’offre d’œufs suisses est excédentaire;
 c.
 
 à la participation financière à des essais sur la volaille axés sur la pratique et
-à la diffusion des résultats à travers la formation, la vulgarisation et l’information.
+à la diffusion des résultats à travers la formation, la vulgarisation et l’information;
 
-2 L’office gère la caisse de compensation des prix des œufs et des produits à base
-d’œufs, statue sur le droit à la contribution compte tenu des moyens disponibles et
-verse les contributions aux bénéficiaires.
+d.11 à l’octroi de contributions à l’investissement aux exploitations disposant de
+systèmes de stabulation particulièrement respectueux des animaux.
+2 L’Office fédéral de l’agriculture (office) gère la caisse de compensation des prix
 
-Section 8: Dispositions finales
+des œufs et des produits à base d’œufs, statue sur le droit à la contribution compte
+tenu des moyens disponibles et verse les contributions aux bénéficiaires.12
+9
+10
+11
+12
+
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+Introduite par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
+
+3
+
+916.371
+
+Art. 13a13
+
+Agriculture
+
+Contribution à l’investissement
+
+1 Sur demande, les producteurs ayant droit à des paiements directs conformément à
+
+l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)14 et
+satisfaisant aux exigences mentionnées au chap. 4 du titre 3 de ladite ordonnance
+touchent une contribution à l’investissement pour la transformation et la construction d’un poulailler. Cette contribution est allouée uniquement pour les poulaillers
+destinés aux poules pondeuses et poulettes ainsi qu’aux poules et coqs d’élevage
+(souches ponte et engraissement).
+2 Les producteurs ne touchent pas de contribution à l’investissement si le poulailler a
+
+une capacité inférieure à 1 unité de gros bétail (UGB) et si un crédit d’investissement a été accordé pour la transformation ou la construction, conformément à
+l’ordonnance du 7 décembre 1998 sur les améliorations structurelles15.
+3 La contribution à l’investissement s’élève à 600 francs par UGB, mais équivaut au
+maximum à la moitié des coûts de construction.
+4 La demande doit être présentée à l’office avant le début des travaux de construc-
+
+tion au moyen du formulaire prévu à cet effet et comporter des indications utiles. A
+partir du 1er octobre 2006, il ne sera plus possible de présenter des demandes.
+5 L’office verse 50 % de la contribution à l’investissement après le début des travaux
+de construction et 50 % après l’achèvement du projet. Le requérant doit prouver à
+l’office, par une attestation écrite de l’autorité communale compétente, que les travaux de construction ont commencé et que le projet est achevé.
+
+Section 8
+
+Dispositions finales
+
 Art. 14
 
 Exécution
@@ -210,70 +221,54 @@ Art. 15
 
 Disposition transitoire concernant la contribution de reconversion
 
-1
+1 Sur demande, les producteurs satisfaisant aux exigences figurant au chapitre 4 du
 
-Sur demande, les producteurs qui respectent les exigences prévues au chapitre 4 du
-titre 3 de l’ordonnance du 7 décembre 1998 sur les paiements directs6 reçoivent,
-pendant une période transitoire de trois ans s’achevant en 2001, une contribution de
-reconversion de 3 centimes au plus par œuf de consommation, provenant de la caisse
-de compensation des prix des œufs et destinée à réduire les coûts de production.
-2 Les effectifs inférieurs à 500 poules pondeuses ne donnent pas droit à une contribution.
-3 Les producteurs ont droit à une contribution pour un maximum de 2400 poules
-pondeuses.
-4 Les demandes de contribution, assorties du formulaire prévu à cet effet, sont envoyées à l’office jusqu’au 30 avril de l’exercice en question.
-5 L’office fixe le montant de la contribution par voie d’ordonnance. Il peut
-l’échelonner compte tenu de la grandeur de l’exploitation.
+titre 3 de l’OPD16 touchent, pendant trois ans au cours de la période de 1997 à 2003,
+une contribution de reconversion annuelle de 7 fr. 50 par poule pondeuse, prélevée
+sur la caisse de compensation des prix des œufs et des produits à base d’œufs. Ils n’y
+ont droit que s’ils ont bénéficié d’une contribution de reconversion une fois au
+moins avant 2002.17
 
-5
-6
+13
+14
+15
+16
+17
 
 4
 
-RS 910.1
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur du 1er janv. 2002
+au 31 déc. 2006 (RO 2001 2513).
 RS 910.13
+RS 913.1
+RS 910.13
+Nouvelle teneur selon le ch. I de l'O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2513).
 
 916.371
 
 O sur les oeufs
 
-Art. 16
+2 Les effectifs inférieurs à 500 poules pondeuses ne donnent pas droit à une contribution.
+3 Les producteurs ont droit à une contribution pour un maximum de 2400 poules
+pondeuses.
+4 Les demandes de contribution, assorties du formulaire prévu à cet effet, sont en-
 
-Disposition transitoire concernant la contribution aux frais de
-ramassage et de calibrage
+voyées à l’office jusqu’au 30 avril de l’exercice en question.
+5 ...18
 
-1 Sur demande, les ayants droit à une part de contingent tarifaire ou les entreprises
-de services qui les représentent reçoivent, pendant une période transitoire s’achevant
-en 2001, en cas d’achat d’œufs de consommation suisses aux producteurs protégés
-jusqu’ici, une contribution de 6 centimes au plus par œuf, provenant de la caisse de
-compensation des prix des œufs et des produits à base d’œufs et destinée à réduire
-les coûts plus élevés du ramassage et du calibrage.
-2 L’office fixe le montant de la contribution par voie d’ordonnance, compte tenu de
-la quantité établie par décision, conformément à l’ordonnance du 15 août 1990 sur
-les œufs7.
-
-Art. 17
-
-Disposition transitoire concernant la caisse de compensation des prix
-des œufs
-
-Les fonds de la caisse de compensation des prix des œufs sont transférés dans la
-caisse de compensation des prix des œufs et des produits à base d’œufs.
-Art. 18
-
-Disposition transitoire concernant les contingents tarifaires
-
-Les parts de contingent tarifaire sont attribuées, en 1999, conformément à l’ordonnance du 24 janvier 1996 sur les œufs 8.
+Art. 16 à 1819
 Art. 19
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 1999.
+La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-7
-8
+18
+19
 
-[RO 1990 1549, 1992 957, 1995 1491 art. 440 ch. 1, 2093. RO 1996 838 art. 20]
-[RO 1996 838 3484. RO 1999 295 art. 3 let. n]
+Abrogé par le ch. I de l'O du 21 sept. 2001 (RO 2001 2513).
+Abrogés par le ch. I de l'O du 21 sept. 2001 (RO 2001 2513).
 
 5
 
@@ -283,38 +278,46 @@ Agriculture
 
 Annexe
 (art. 1)
+
 Numéro du tarif
-douanier9
+douanier20
 
 Désignation de la marchandise
 
 0407.0010
+
+œufs d’oiseaux en coquille
+
 0407.0090
+
+autres (importés en dehors du contingent tarifaire)
+
 0408.1110
 0408.9110
 3502.1110
+
+produits à base d’œufs séchés
+
 0408.1190
 0408.9190
 3502.1190
+
+autres (importés en dehors du contingent tarifaire)
+
 0408.1910
 0408.9910
 3502.1910
+
+produits à base d’œufs autres que séchés
+
 0408.1990
 0408.9990
 3502.1990
 
-œufs d’oiseaux en coquille
 autres (importés en dehors du contingent tarifaire)
-produits à base d’œufs séchés
 
-9
+20
 
 6
-
-autres (importés en dehors du contingent tarifaire)
-
-produits à base d’œufs autres que séchés
-
-autres (importés en dehors du contingent tarifaire)
 
 RS 632.10 annexe
