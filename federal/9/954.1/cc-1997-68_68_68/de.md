@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20040501-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 13. April 2004)
+vom 24. März 1995 (Stand am 8. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -852,16 +852,19 @@ seine Tätigkeit. Bei Effektenhändlern, welche auch dem Bankengesetz vom
 8. November 193411 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
 verzichten, sofern die Bewilligung zur Geschäftstätigkeit als Bank nicht ebenfalls
 entzogen werden muss.
+Art. 36a12
 
-7. Abschnitt: Verhältnis zum Ausland
-Art. 37
+Anwendung der Bestimmungen über die Bankinsolvenz
 
-Zulassung ausländischer Börsen und Effektenhändler
+Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193413 kommen auch auf die Effektenhändler zur Anwendung.
 
-Einer ausländischen oder von ausländischen Personen beherrschten Börse kann die
-Erteilung der Bewilligung verweigert werden, wenn die Staaten, in denen die ausländische Börse ihren Sitz hat oder die beherrschenden Personen domiziliert sind,
 11
+12
+13
 
+SR 952.0
+Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004
+2767 2776; BBl 2002 8060).
 SR 952.0
 
 13
@@ -870,6 +873,13 @@ SR 952.0
 
 Kredit
 
+7. Abschnitt: Verhältnis zum Ausland
+Art. 37
+
+Zulassung ausländischer Börsen und Effektenhändler
+
+Einer ausländischen oder von ausländischen Personen beherrschten Börse kann die
+Erteilung der Bewilligung verweigert werden, wenn die Staaten, in denen die ausländische Börse ihren Sitz hat oder die beherrschenden Personen domiziliert sind,
 den schweizerischen Börsen keinen tatsächlichen Zugang zu ihren Märkten gewähren und nicht die gleichen Wettbewerbsmöglichkeiten bieten wie inländischen Börsen. Die gleiche Regelung gilt für die Erteilung von Bewilligungen an Effektenhändler.
 Art. 38
 
@@ -897,29 +907,24 @@ einem Staatsvertrag an zuständige Behörden und an Organe, die mit im
 weiterleiten. Die Weiterleitung von Informationen an Strafbehörden ist
 unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die
 Aufsichtsbehörde entscheidet im Einvernehmen mit dem Bundesamt für
-12.
+14.
 3 SoweitJustiz
 die von
 der Aufsichtsbehörde zu übermittelnden Informationen einzelne
 Kunden von Effektenhändlern betreffen, ist das Verwaltungsverfahrensgesetz vom
-20. Dezember 196813 anwendbar. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt sind,
+20. Dezember 196815 anwendbar. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt sind,
 ist unzulässig.
-Art. 38a14
+Art. 38a16
 
 Grenzüberschreitende Prüfungen
 
 1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes direkte Prüfungen
 
 bei ausländischen Niederlassungen von Börsen und Effektenhändlern, für deren
-konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
-selber vornehmen oder durch Revisionsstellen vornehmen lassen.
-2 Die Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und Ef-
 
-fektenhändler direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen Börsen und Effektenhändlern erlauben, sofern diese Behörden:
-
-12
-13
 14
+15
+16
 
 14
 
@@ -932,6 +937,11 @@ Börsengesetz
 
 954.1
 
+konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
+selber vornehmen oder durch Revisionsstellen vornehmen lassen.
+2 Die Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und Ef-
+
+fektenhändler direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen Börsen und Effektenhändlern erlauben, sofern diese Behörden:
 a.
 
 für die konsolidierte Aufsicht der geprüften Börsen und Effektenhändler im
@@ -982,7 +992,7 @@ nachkommt.
 4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
 
 direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
-Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196815. Die
+Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196817. Die
 Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
 zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
@@ -990,14 +1000,7 @@ zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 Effektenhändler bei ihren direkten Prüfungen in der Schweiz begleiten oder durch
 eine börsengesetzliche Revisionsstelle begleiten lassen. Die betroffenen Börsen und
 Effektenhändler können eine Begleitung verlangen.
-6 Als Niederlassungen im Sinne dieses Artikels gelten:
-
-a.
-
-15
-
-Tochtergesellschaften, Zweigniederlassungen und Vertretungen von Börsen
-und Effektenhändlern;
+17
 
 SR 172.021
 
@@ -1006,6 +1009,13 @@ SR 172.021
 954.1
 
 Kredit
+
+6 Als Niederlassungen im Sinne dieses Artikels gelten:
+
+a.
+
+Tochtergesellschaften, Zweigniederlassungen und Vertretungen von Börsen
+und Effektenhändlern;
 
 b.
 
@@ -1109,7 +1119,7 @@ Strafverfolgung
 
 1 Für Widerhandlungen im Sinne der Artikel 40, 41 und 42 sind die Bestimmungen
 
-des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197416 anwendbar.
+des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197418 anwendbar.
 2 Verfolgung
 
 und Beurteilung obliegen dem Eidgenössischen Finanzdepartement
@@ -1126,7 +1136,7 @@ Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-16
+18
 
 SR 313.0
 
@@ -1139,14 +1149,14 @@ Kredit
 
 Änderung des Strafgesetzbuches
 
-Das Strafgesetzbuch17 wird wie folgt geändert:
+Das Strafgesetzbuch19 wird wie folgt geändert:
 Art. 161bis
 ...
 Art. 47
 
 Änderung des Bankengesetzes
 
-Das Bankengesetz vom 8. November 193418 wird wie folgt geändert:
+Das Bankengesetz vom 8. November 193420 wird wie folgt geändert:
 Art. 23 Abs. 1, 2, 4, und 5
 ...
 Art. 48
@@ -1186,8 +1196,8 @@ vorliegen.
 
 Jahre nach Inkrafttreten des Gesetzes.
 
-17
-18
+19
+20
 
 18
 
@@ -1249,15 +1259,15 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-1. Februar 199719
+1. Februar 199721
 Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23
 Abs. 3–5, 24–27, 29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5
 und 7, 33, 35 Abs. 2 Bst. d und e, 41 Abs. 1 Bst. a und b sowie Abs. 2, 42
 und 51–54:
-1. Januar 199820
+1. Januar 199822
 
-19
-20
+21
+22
 
 20
 
