@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-de-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20011201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20011201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 19. Dezember 2000)
+vom 3. Februar 1993 (Stand am 27. November 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes (VwVG)1,
@@ -178,8 +178,7 @@ die sie in der Besetzung mit drei oder fünf Richtern erledigen, in Kammern mit 
 6
 
 SR 172.221.10
-[AS 1977 549, 1983 842. AS 1996 1651 Art. 21 Bst. a]. Siehe heute die
-Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
+[AS 1977 549, 1983 842. AS 1996 1651 Art. 21 Bst. a]. Siehe heute die Kommissionenverordnung vom 3. Juni 1996 (SR 172.31).
 [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe
 heute die V vom 12. Dez. 1996 über die Taggelder und Vergütungen der Mitglieder
 ausserparlamentarischer Kommissionen (SR 172.311).
@@ -229,28 +228,25 @@ Sekretariate
 1 Die Departemente bestellen die Sekretariate der Kommissionen im Einvernehmen
 
 mit den Präsidenten der Kommissionen. Vorbehalten bleiben die Fälle, in denen das
-Bundesrecht den Bundesrat als Wahlbehörde bezeichnet. Hat eine Kommission in
-einer Amtssprache so wenige Beschwerden pro Jahr zu behandeln, dass sich die Anstellung von Sekretariatspersonal für einen festen Teil der wöchentlichen Arbeitszeit
-nicht rechtfertigt, so kann das Departement für die betreffende Sprache einen juristischen Sekretär sowie das übrige Sekretariatspersonal nach Aufwand entschädigen,
-sofern keine Möglichkeit besteht, das Sekretariat mit demjenigen einer anderen
-Kommission zusammenzulegen.7
+Bundesrecht den Bundesrat als Wahlbehörde bezeichnet.
 2 Kommissionen mit einem gemeinsamen Präsidenten führen ein gemeinsames Se-
 
 kretariat.
 3 Die Sekretariate umfassen die juristischen Sekretäre und das übrige Personal.
 4 Das Dienstverhältnis des Personals der Sekretariate richtet sich nach dem Beam-
 
-tengesetz8 und den ergänzenden Erlassen.
+tengesetz7 und den ergänzenden Erlassen. Hat eine Kommission in einer Amtssprache so wenige Beschwerden pro Jahr zu behandeln, dass sich die Anstellung von Sekretariatspersonal für einen festen Teil der wöchentlichen Arbeitszeit nicht rechtfertigt, so kann das Departement für die betreffende Sprache einen juristischen Sekretär
+sowie das übrige Sekretariatspersonal nach Aufwand entschädigen, sofern keine
+Möglichkeit besteht, das Sekretariat mit demjenigen einer anderen Kommission zusammenzulegen.8
 
 7
-
 8
 
 4
 
+SR 172.221.10
 Zweiter Satz eingefügt durch Ziff. I der V vom 25. Aug. 1993, in Kraft seit 1. Jan. 1994,
 gemäss Ziff. II für die Eidgenössische Datenschutzkommission und die ETH-Rekurskommission rückwirkend auf den 1. Juli 1993 (AS 1993 2736).
-SR 172.221.10
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -468,9 +464,11 @@ Mündlichkeit und Öffentlichkeit
 1 Kollegialentscheide werden in der Regel auf dem Zirkulationsweg getroffen.
 2 Der Präsident der Kommission oder Kammer oder der Einzelrichter ordnet mündli-
 
-che und öffentliche Verhandlung an, soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Ziffer 1 der Konvention vom
-4. November 195014 zum Schutze der Menschenrechte und Grundfreiheiten zu beurteilen sind, und verkündet in diesem Fall den Entscheid öffentlich. Wenn eine Gefährdung der Staatssicherheit, der öffentlichen Ordnung oder der Sittlichkeit zu befürchten ist oder das Interesse eines Beteiligten es erfordert, kann der Präsident die
-Öffentlichkeit ganz oder teilweise ausschliessen.
+che und öffentliche Verhandlung an, soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Ziffer 1 der Konvention vom 4. November 195014 zum Schutze der Menschenrechte und Grundfreiheiten zu beurteilen sind,
+und verkündet in diesem Fall den Entscheid öffentlich. Wenn eine Gefährdung der
+Staatssicherheit, der öffentlichen Ordnung oder der Sittlichkeit zu befürchten ist oder
+das Interesse eines Beteiligten es erfordert, kann der Präsident die Öffentlichkeit
+ganz oder teilweise ausschliessen.
 3 Die Parteien können auf mündliche und öffentliche Verhandlung verzichten.
 
 Art. 24
@@ -568,6 +566,7 @@ Rekurskommission für die Unfallversicherung
 Eidgenössisches Justiz- und Polizeidepartement
 Rekurskommission für geistiges Eigentum
 Rekurskommission für die Aufsicht über die Privatversicherung
+Rekurskommission für Spielbanken
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 Rekurskommission VBS
 Rekurskommission für Zivilschutzangelegenheiten
@@ -578,9 +577,6 @@ Zollrekurskommission
 Alkoholrekurskommission
 Rekurskommission für das öffentliche Beschaffungswesen
 Rekurskommission für die Staatshaftung
-Eidgenössisches Volkswirtschaftsdepartement
-Rekurskommission EVD
-Rekurskommission für Wettbewerbsfragen
 
 18
 
@@ -589,13 +585,16 @@ Rekurskommission für Wettbewerbsfragen
 Bereinigt gemäss Art. 72 Ziff. 1 der V vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11), Ziff. I der V vom 17. Juni 1996 (AS 1996 1799), vom
 6. Okt. 1997 (AS 1997 2823), vom 19. Dez. 1997 (AS 1998 665), Art. 28 Ziff. 2 der
 Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vom
-31. Mai 1999 (AS 1999 3497) und Ziff. II der V vom 22. Nov. 2000, in Kraft seit 1. Jan.
-2001 (AS 2000 2847).
+31. Mai 1999 (AS 1999 3497), Ziff. II der V vom 22. Nov. 2000 (AS 2000 2847) und
+Ziff. I der V vom 24. Okt. 2001, in Kraft seit 1. Dez. 2001 (AS 2001 2747).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
+Eidgenössisches Volkswirtschaftsdepartement
+Rekurskommission EVD
+Rekurskommission für Wettbewerbsfragen
 Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
 Rekurskommission UVEK
 Schiedskommission Eisenbahngesetz
@@ -611,21 +610,19 @@ Eidgenössische richterliche Behörden
 Anhang 2
 
 Aufhebung anderer Erlasse
-Verordnung vom 1. April 198719 über die Eidgenössische Pachtrekurskommission
+1. Verordnung vom 1. April 198719 über die Eidgenössische Pachtrekurskommission
 2. Verordnung vom 1. Oktober 198420 über die Eidgenössische Rekurskommission für Forschungsförderung
-3. Verordnung vom 15. Juni 198121 über die Eidgenössische Rekurskommission für die Stiftung Pro Helvetia
+3. Verordnung vom 15. Juni 198121 über die Eidgenössische Rekurskommission
+für die Stiftung Pro Helvetia
 4. Verordnung vom 26. Januar 197222 über die Rekurskommission der Eidgenössischen Militärverwaltung
 5. Verordnung vom 12. November 198023 über die Rekurskommission für Zivilschutzangelegenheiten
 6. Verordnung vom 6. Juli 198324 über Organisation und Verfahren der
 Pflichtlagerkommission
 7. Reglement vom 11. Januar 195525 der Rekurskommission für Arbeitsbeschaffungsreserven
-8. Verordnung vom 3. September 197526 über verschiedene Rekurskommissionen (VVRK; Eidgenössische Rekurskommission der Alters-, Hinterlassenenund Invalidenversicherung für die im Ausland wohnenden Personen, Eidgenössische Alkoholrekurskommission, Eidgenössische Getreiderekurskommission, Eidgenössische Zollrekurskommission)
+8. Verordnung vom 3. September 197526 über verschiedene Rekurskommissionen (VVRK; Eidgenössische Rekurskommission der Alters-, Hinterlassenenund Invalidenversicherung für die im Ausland wohnenden Personen, Eidgenössische Alkoholrekurskommission, Eidgenössische Getreiderekurskommission,
+Eidgenössische Zollrekurskommission)
 9. Verordnung vom 12. November 198427 über die Eidgenössische Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 10. Verordnung vom 20. September 198228 über die Eidgenössische Rekurskommission für die Abgrenzung der Zonen
-11. Verordnung vom 17. März 198029 über die Oberrekurskommission Milchkontingentierung
-
-1.
-
 19
 20
 21
@@ -636,7 +633,6 @@ Pflichtlagerkommission
 26
 27
 28
-29
 
 12
 
@@ -650,11 +646,22 @@ Pflichtlagerkommission
 [AS 1975 1642, 1976 991, 1978 447 2053 Ziff. II, 1983 1055 Art. 13, 1992 2351]
 [AS 1984 1444]
 [AS 1982 1729; AS 1991 1116 Art. 12 Ziff. 2]
-[AS 1980 263]
+
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
 
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+11. Verordnung vom 17. März 198029 über die Oberrekurskommission Milchkontingentierung
+
+29
+
+[AS 1980 263]
+
+13
+
+173.31
+
+Eidgenössische richterliche Behörden
 
 Anhang 3
 
@@ -687,17 +694,17 @@ Art. 47 Abs. 1
 33
 34
 
+14
+
 SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 172.041.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 173.110.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-13
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
-
-Eidgenössische richterliche Behörden
 
 Art. 48
 Aufgehoben
@@ -710,7 +717,7 @@ Art. 19 Abs. 2
 7. Verordnung vom 5. Mai 198736 über die externe Prüfung
 für Betriebsökonomen
 Art. 26 Abs. 1
-...
+... 1
 8. ETH-Gesetz vom 4. Oktober 199137
 Art. 37 Abs. 4
 Aufgehoben
@@ -731,8 +738,6 @@ Art. 22 Abs. 1
 39
 40
 
-14
-
 SR 412.104.7. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 412.105.7. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 414.110
@@ -740,9 +745,11 @@ SR 420.1
 SR 447.1
 SR 453. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+15
 
 173.31
+
+Eidgenössische richterliche Behörden
 
 12. Bundesbeschluss vom 30. März 194941 über die Verwaltung
 der Armee (BVA)
@@ -773,6 +780,8 @@ Aufgehoben
 44
 45
 
+16
+
 SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 641.101
 SR 642.211
@@ -780,11 +789,9 @@ SR 642.211
 AS 2000 746 Art. 37]
 SR 823.331
 
-15
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
-
-Eidgenössische richterliche Behörden
 
 17. Verordnung vom 20. Dezember 198246 über die Unfallversicherung (UVV)
 Art. 133
@@ -814,8 +821,6 @@ Art. 68 Abs. 2
 50
 51
 
-16
-
 SR 832.202
 [AS 1991 2614, 1993 1591, 1994 682 1688 Anhang 2 Ziff. 5, 1995 920 5518 Art. 2
 Ziff. 2, 1996 770, 1998 690. AS 1999 295 Art. 4 Bst. a]
@@ -826,15 +831,16 @@ Ziff. 2, 1996 770, 1998 690. AS 1999 295 Art. 4 Bst. a]
 1985 685 Ziff. I 1, 1987 916, 1994 10 Ziff. I 2, 1997 2779 Ziff. II 60. AS 1999 295
 Art. 7 Bst. b]
 
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+17
 
 173.31
+
+Eidgenössische richterliche Behörden
 
 23. Bundesratsbeschluss vom 28. Dezember 195652 über die Produktion
 und die Einfuhr von Saatkartoffeln
 Art. 17
 ...
-
 Art. 18
 Aufgehoben
 24. Verordnung vom 2. Mai 197353 über die Einfuhr von Schnittblumen
@@ -857,6 +863,8 @@ Art. 44 Abs. 1
 54
 55
 
+18
+
 [AS 1956 1660, 1968 1485 Ziff. II Abs. 2 Ziff. 3, 1980 355 Ziff. I 1, 1993 323 Ziff. I 2,
 1995 1978 Art. 17 Abs. 2, 1996 2556, 1997 430 779. AS 1999 295 Art. 4 Bst. d]
 [AS 1973 896, 1987 2489. AS 1995 2017 Art. 20 Bst. b]
@@ -864,11 +872,9 @@ Art. 44 Abs. 1
 [AS 1972 54, 1976 2042, 1980 355 Ziff. I 2, 1981 362, 1987 2492, 1993 1462,
 1995 2002, 1996 3087; SR 817.421 Art. 15. AS 1999 295 Art. 5 Bst. a]
 
-17
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
-
-Eidgenössische richterliche Behörden
 
 27. Viehabsatzverordnung vom 18. Juni 197956
 Art. 33 Abs. 2
@@ -900,22 +906,21 @@ Art. 6 Abs. 1
 60
 61
 
-18
-
 [AS 1979 861, 1977 355, 1978 1710, 1983 738, 1984 759, 1987 741 883, 1992 1547,
 1993 2950, 1995 139. AS 1999 295 Art. 3 Bst. a]
 [AS 1988 662, 1989 2240 Art. 16 , 1991 429 Ziff. I, II, 1992 483]
-[AS 1983 490, 1987 637, 1991 1067, 1993 1598 Anhang 2 Ziff. 2, 1994 379 1688
-Anhang 2 Ziff. 3. AS 1999 295 Art. 6 Bst. e]
+[AS 1983 490, 1987 637, 1991 1067, 1993 1598 Anhang 2 Ziff. 2, 1994 379 1688 Anhang 2 Ziff. 3. AS 1999 295 Art. 6 Bst. e]
 [AS 1980 1981, 1983 1545, 1985 685 Ziff. I 4, 1986 1568 Art. 15, 1991 370 Anhang
 Ziff. 21 1069, 1994 418. AS 1996 3472 Art. 30]
 [AS 1962 1413, 1974 146 Art. 5 Ziff. 12, 1980 1998, 1985 685 Ziff. I 5, 1991.
 AS 1999 295 Art. 3 Bst. i]
 [AS 1989 464, 1995 2047 4926 5639. AS 1995 5246 Art. 16]
 
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+19
 
 173.31
+
+Eidgenössische richterliche Behörden
 
 33. Milchkontingentierung – Talverordnung, MKTV, vom 20. Dezember 198962
 Art. 41 Abs. 1 zweiter Satz, Abs. 3, 4 und 5 erster Satz
@@ -948,6 +953,8 @@ Art. 7 erster Satz
 66
 67
 
+20
+
 [AS 1990 286 1059, 1991 1125, 1992 946 2049. AS 1993 1631 Art. 47]
 [AS 1990 303 1061, 1991 1128, 1992 949 2051. AS 1993 1649 Art. 44]
 [AS 1990 46, 1991 434, 1993 1667, 1994 2064, 1996 777, 1998. AS 1999 295 Art. 6
@@ -956,11 +963,9 @@ Bst. d]
 [AS 1972 2780. AS 1995 4656 Art. 24 Abs. 2 ]
 [AS 1988 734. AS 1999 295 Art. 2 Bst. o]
 
-19
+Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
 173.31
-
-Eidgenössische richterliche Behörden
 
 39. Verordnung vom 20. April 198868 über die Ein-, Durch- und Ausfuhr
 von Tieren und Tierprodukten (EDAV)
@@ -987,14 +992,13 @@ Art. 9 Abs. 2
 des Internationalen Kakao-Übereinkommens von 1986
 Art. 9 Abs. 2
 ...
+
 68
 69
 70
 71
 72
 73
-
-20
 
 SR 916.443.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1974 914, 1988 800 Art. 89 Ziff. 5. AS 1995 3805 Art. 32]
@@ -1004,9 +1008,11 @@ SR 916.472. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1983 1278, 1987 2542, 1989 1922, 1992 1312. AS 1993 2763 Art. 5 Abs. 1]
 [AS 1987 270, 1990 1169. AS 1994 424 Art. 5 Abs. 1]
 
-Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
+21
 
 173.31
+
+Eidgenössische richterliche Behörden
 
 45. Verordnung vom 1. Dezember 198074 über Entschädigungsansprüche
 gegenüber dem Ausland
@@ -1029,12 +1035,6 @@ Art. 22
 
 74
 
-SR 981.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-21
-
-173.31
-
 22
 
-Eidgenössische richterliche Behörden
+SR 981.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
