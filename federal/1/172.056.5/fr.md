@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2004-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040224-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 24 février 2004)
+des 25 novembre 1994/15 mars 2001 (Etat le 13 juillet 2004)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -183,8 +183,8 @@ Délimitation9
 1 Il y a lieu de faire une distinction entre les marchés publics soumis aux traités in-
 
 ternationaux et les marchés publics non soumis aux traités internationaux.
-2 Les dispositions des marchés publics soumis aux traités internationaux transposent
 
+2 Les dispositions des marchés publics soumis aux traités internationaux transposent
 les accords internationaux dans le droit cantonal.
 3 Les dispositions des marchés publics non soumis aux traités internationaux harmo-
 
@@ -221,9 +221,11 @@ Seuils11
 1 Les seuils de marchés soumis aux traités internationaux sont mentionnés dans
 
 l’annexe 1.
+
 1bis Les seuils des marchés publics non soumis aux traités internationaux sont men-
 
 tionnés dans l’annexe 2.
+
 1ter La taxe sur la valeur ajoutée n’est pas prise en considération pour l’estimation de
 
 la valeur du marché.
@@ -244,20 +246,19 @@ Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 Règlements pour l'administration
 
-2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités in-
-
-ternationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
+2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités internationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
 traités internationaux qui n’atteignent pas séparément la valeur de deux millions de
 francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de
 l’ouvrage, sont passés selon les dispositions applicables aux marchés publics non
 soumis aux traités internationaux (clause de minimis).
+
 Art. 8
 
 Adjudicateur12
 
 1 Sont soumis aux dispositions des accords internationaux les pouvoirs adjudicateurs
-
 suivants:
+
 a.
 
 les cantons, les communes, de même que les autres collectivités de droit
@@ -291,13 +292,13 @@ les projets et prestations qui sont subventionnés à plus de 50 % du coût tota
 par des fonds publics.
 
 3 Les marchés auxquels participent plusieurs adjudicateurs visés aux al. 1 et 2 sont
+
 soumis au droit applicable au lieu du siège de l’adjudicateur principal. Les marchés
 lancés par une organisation commune sont soumis au droit applicable au lieu du
 siège de cette organisation. Si celle-ci n’a pas de siège, le droit applicable est celui
 du lieu où l’activité principale est déployée ou au lieu d’exécution. Une convention
 contraire reste réservée.
 4 Les marchés d’un adjudicateur visé aux al. 1 et 2, dont l’exécution n’a pas lieu au
-
 siège de l’adjudicateur, sont soumis au droit du lieu du siège de l’adjudicateur ou du
 lieu de l’activité principale.
 
@@ -341,8 +342,7 @@ bienfaisance ou des établissements pénitentiaires;
 
 b.
 
-aux marchés passés dans le cadre de programmes agricoles ou d’aide
-alimentaire;
+aux marchés passés dans le cadre de programmes agricoles ou d’aide alimentaire;
 
 c.
 
@@ -464,8 +464,8 @@ Choix de la procédure16
 
 la procédure ouverte ou la procédure sélective. Dans des cas particuliers déterminés
 par les traités eux-mêmes, ils peuvent être passés selon la procédure de gré à gré.
-2 Les marchés publics non soumis aux traités internationaux peuvent en outre être
 
+2 Les marchés publics non soumis aux traités internationaux peuvent en outre être
 passés selon la procédure sur invitation ou la procédure de gré à gré selon l’annexe 2.
 3 Les cantons ont la faculté d’abaisser les valeurs seuils non soumis aux traités inter-
 
@@ -591,6 +591,7 @@ l’adjudication, sa révocation ou l’interruption d’une procédure d’adju
 2 Le recours, dûment motivé, doit être déposé dans les dix jours dès la notification
 
 de la décision.
+
 2bis Les féries judiciaires ne s’appliquent pas.
 3 En l’absence de dispositions d’exécution cantonales, le Tribunal fédéral est com-
 
@@ -611,8 +612,8 @@ pour constatation inexacte ou incomplète de faits pertinents.
 
 2 Le grief d’inopportunité ne peut pas être invoqué.
 3 En l’absence de dispositions d’exécution cantonales, les dispositions du présent
-
 accord peuvent être invoquées directement par les soumissionnaires.
+
 Art. 17
 
 Effet suspensif
@@ -622,6 +623,7 @@ Effet suspensif
 
 pensif à un recours, pour autant que celui-ci paraisse suffisamment fondé et
 qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
+
 3 Si l’effet suspensif est ordonné sur demande du recourant et qu’il soit de nature à
 
 causer un préjudice important, le recourant peut être astreint à fournir, dans un délai
@@ -676,6 +678,7 @@ Adhésion et dénonciation
 1 Chaque canton peut adhérer à l’accord. Sa déclaration d’adhésion est remise à
 
 l’autorité intercantonale qui la communique à la Confédération.
+
 2 Le présent accord peut être dénoncé pour la fin d’une année civile moyennant un
 
 préavis de six mois adressé à l’autorité intercantonale. Celle-ci communique la dénonciation à la Confédération.
@@ -688,6 +691,7 @@ Entrée en vigueur19
 de sa publication dans le Recueil officiel des lois fédérales et, pour les cantons qui y
 adhèrent ultérieurement, lors de la publication de leur adhésion dans ledit Recueil.
 2 Il en est de même des compléments et modifications apportés à l’accord.
+
 3 L’accord du 25 novembre 199420 reste en vigueur dans sa version initiale pour tous
 
 les cantons qui n’auront pas adhéré à ses modifications du 15 mars 2001.
@@ -698,6 +702,7 @@ Droit transitoire
 1 Le présent accord s’applique à la passation de marchés qui sont mis en soumission
 
 ou adjugés après son entrée en vigueur.
+
 2 En cas de dénonciation, le présent accord continue à s’appliquer à la passation de
 
 marchés dont l’appel d’offres ou l’invitation à déposer une demande de participation
@@ -724,21 +729,29 @@ Zurich
 Berne
 Obwald
 Fribourg
+Soleure
 Bâle-Ville
 Schaffhouse
 Appenzell Rh.-Ext.
 Saint-Gall
+Grisons
+Thurgovie
 Valais
+Neuchâtel
 
 11 décembre
 1er janvier
 20 janvier
 1er janvier
+27 avril
 1er janvier
 15 avril
 13 novembre
 1er janvier
+10 février
+17 mars
 10 juillet
+4 novembre
 
 Entrée en vigueur
 
@@ -746,33 +759,45 @@ Entrée en vigueur
 2003
 2004
 2002
+2004
 2003
 2003
 2003
 2003
+2004
+2004
 2003
+200329
 
 24 février
 28 janvier
 24 février
 28 janvier
+1er juin
 28 janvier
 6 mai
 2 décembre
 28 janvier
+6 juillet
+1er juin
 5 août
+1er juin
 
 200421
 2003
 200422
 2003
+200423
 2003
-200323
 200324
-2003
 200325
+2003
+200426
+200427
+200328
+200430
 
-Annexes26
+Annexes31
 
 21
 22
@@ -780,6 +805,11 @@ Annexes26
 24
 25
 26
+27
+28
+29
+30
+31
 
 10
 
@@ -794,9 +824,14 @@ internationaux
 
 RO 2004 919
 RO 2004 919
+RO 2004 2613
 RO 2003 939
 RO 2003 4119
+RO 2004 3191
+RO 2004 2613
 RO 2003 2373
+RO 2004 3417
+RO 2004 2613
 Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 172.056.5
@@ -808,7 +843,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics27 (OMC)
+Accord relatif aux marchés publics32 (OMC)
 
 Adjudicateurs
 
@@ -850,7 +885,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération28,
+En vertu de l’accord entre la Communauté européenne et la Confédération33,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -893,8 +928,8 @@ du transport (y compris les téléphériques et les remonte-pentes)
 766 000
 (480 000)
 
-8 000 000
 Entreprises publiques ou privées
+8 000 000
 ayant des droits spéciaux ou exclusifs (5 000 000)
 dans le secteur du transport
 ferroviaire et dans le secteur énergétique (approvisionnement en gaz et
@@ -917,8 +952,8 @@ dans le secteur des télécommunications
 960 000
 (600 000)
 
-27
-28
+32
+33
 
 RS 0.632.231.422
 RS 0.172.052.68
