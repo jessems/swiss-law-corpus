@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20040101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.2
 
 (OIT)
-du 14 juin 2002 (Etat le 22 décembre 2003)
+du 14 juin 2002 (Etat le 1er février 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 31, al. 1, 33, al. 2, 62 et 64, al. 2, de la loi du 30 avril 1997
@@ -121,10 +121,10 @@ exploitation: l’utilisation d’installations de télécommunication, que l’
 2 La mise en service d’installations de télécommunication est assimilée à une mise
 
 sur le marché, si celle-ci n’a pas déjà eu lieu conformément à l’al. 1, let. f.
-3 Un composant ou un sous-ensemble destiné à être incorporé par l’usager dans une
+3 Un composant, un sous-ensemble ou un logiciel destiné à être intégré par l’usager
 
-installation de télécommunication et susceptible d’affecter la conformité de ladite
-installation aux exigences essentielles est assimilé à une installation de télécommunication.
+dans une installation de télécommunication et susceptible d’affecter la conformité de
+ladite installation aux exigences essentielles est assimilé à une installation de télécommunication.3
 4 Un kit de montage d’une installation de télécommunication contenant le matériel et
 
 les instructions nécessaire à son montage est assimilé à une installation de télécommunication.
@@ -138,8 +138,11 @@ ques applicables aux interfaces et en publie la liste sous forme d’ordonnance.
 2 Il détermine, en tenant compte de la pratique internationale, l’emplacement des
 
 interfaces.
+3
 
 2
+
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
 
 Installations de télécommunication - O
 
@@ -156,14 +159,14 @@ d’élaborer des normes techniques.
 
 2 Les normes techniques désignées selon l’art. 31, al. 2, let. a, LTC sont publiées
 
-dans la Feuille fédérale avec titres et références3.
+dans la Feuille fédérale avec titres et références4.
 Art. 5
 
 Catégories d’installations
 
 1 L’office détermine, en tenant compte de la pratique internationale, les catégories
 
-d’installations et les installations qui les composent; il en établit la liste4.
+d’installations et les installations qui les composent; il en établit la liste5.
 2 Une catégorie comprend des types d’installations considérées comme semblables
 
 et les interfaces auxquelles ces installations sont destinées. Une installation peut appartenir à plusieurs catégories d’installations.
@@ -187,19 +190,19 @@ moyen des procédures d’évaluation de la conformité prévues aux art. 13 et 
 3 Les installations de télécommunication qui ne doivent pas faire l’objet d’une pro-
 
 cédure d’évaluation de la conformité selon la présente ordonnance sont soumises à
-l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension5 et à
-l’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique6 en ce qui concerne les conditions de l’offre et de la mise sur le marché. Les art. 4 et 22 à 25 de la
+l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension6 et à
+l’ordonnance du 9 avril 1997 sur la compatibilité électromagnétique7 en ce qui concerne les conditions de l’offre et de la mise sur le marché. Les art. 4 et 22 à 25 de la
 présente ordonnance sont réservés.
 4 Les installations de télécommunication suivantes doivent remplir uniquement les
 
 exigences essentielles figurant à l’art. 7, al. 1, let. a:
 a.
 
-3
-
 4
+
 5
 6
+7
 
 les installations de télécommunication perturbatrices engagées dans l’intérêt
 de la sécurité publique ou de la poursuite pénale par des autorités de pour-
@@ -225,7 +228,7 @@ b.
 les systèmes de localisation et de surveillance engagés dans l’intérêt de la
 sécurité publique ou de la poursuite pénale par des autorités de poursuite
 pénale, par des autorités d’exécution de peines et de mesures ou par des
-autorités de police.7
+autorités de police.8
 
 Art. 7
 
@@ -234,21 +237,16 @@ Exigences essentielles
 1 Les installations de télécommunication doivent satisfaire aux exigences essentiel-
 
 les suivantes:
-a.
-
-la protection de la santé et la sécurité de l’utilisateur et de toute autre personne, y compris les exigences de sécurité, figurant à l’art. 2 et à l’annexe 1
-de la directive 73/23/CEE du 19 février 1973 concernant le rapprochement
-des législations des Etats membres relatives au matériel électrique destiné à
-être utilisé dans certaines limites de tension (directive 73/23/CEE)8, mais
-sans seuil inférieur de tension;
-
+a.9 la protection de la santé et la sécurité de l’utilisateur et de toute autre personne, y compris les exigences de sécurité, figurant à l’art. 2 et à l’annexe 1
+de la directive 73/23/CEE du Conseil du 19 février 1973 concernant le rapprochement des législations des Etats membres relatives au matériel électrique destiné à être utilisé dans certaines limites de tension10, mais sans limite
+de tension;
 b.
 
 les exigences en matière de protection, en ce qui concerne la compatibilité
 électromagnétique, figurant à l’art. 4 et à l’annexe 3 de la directive
 89/336/CEE du 3 mai 1989 concernant le rapprochement des législations des
 Etats membres relatives à la compatibilité électromagnétique (directive
-89/336/CEE)9.
+89/336/CEE)11.
 
 2 Les exigences mentionnées à l’al. 1, let. b, ne sont pas applicables aux installations
 émettrices pour radioamateurs, à moins qu’il ne s’agisse d’installations disponibles
@@ -264,10 +262,11 @@ tions de télécommunication ou catégories d’installations concernées, en te
 compte de la pratique internationale. Les exigences additionnelles sont les suivantes:
 a.
 
-7
 8
-
 9
+10
+
+11
 
 4
 
@@ -275,9 +274,10 @@ les installations doivent pouvoir interagir au travers des réseaux avec les aut
 l’ensemble de la Suisse;
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4771).
-JO no L77/29 du 26.3.1973, modifiée par la directive 93/68 du 14.6.1993 (JO no L 220/1
-du 30.8.1993). Le texte de cette directive peut être obtenu auprès de l’Office fédéral de
-l’énergie, Monbijoustrasse 74, 3003 Berne.
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
+JO L 77 du 26.3.1973, p. 29, modifiée par la directive 93/68/CEE du 22 juillet 1993
+(JO L 220 du 30.8.1993, p. 1). Le texte de cette directive peut être obtenu auprès de
+l’Office fédéral de l’énergie, Monbijoustrasse 74, 3003 Berne.
 JO no L139/19 du 23.5.1989, modifiée par la directive 91/263 du 29.4.1991 (JO no 128/1
 du 23.5.1991), la directive 92/31 du 28.4.1992 (JO no L 126/11 du 12.5.1992) et la directive 93/68 du 14.6.1993 (JO no L 220/1 du 30.8.1993). Le texte de cette directive peut être
 obtenu auprès de l’Office fédéral de la communication, 44, rue de l’Avenir,
@@ -331,7 +331,7 @@ Notification des installations de radiocommunication
 
 1 Toute personne qui veut offrir ou mettre sur le marché des installations de radio-
 
-communication utilisant des bandes de fréquences dont l’utilisation n’est pas harmonisée au niveau international doit notifier à l’office cette intention. L’office établit la liste des installations de radiocommunication qui ne doivent pas être notifiées10.
+communication utilisant des bandes de fréquences dont l’utilisation n’est pas harmonisée au niveau international doit notifier à l’office cette intention. L’office établit la liste des installations de radiocommunication qui ne doivent pas être notifiées12.
 2 La notification comprend notamment les informations sur les caractéristiques hert-
 
 ziennes des installations et, le cas échéant, le numéro d’identification de l’organisme
@@ -342,7 +342,7 @@ que l’installation de radiocommunication ne répond pas aux prescriptions, il 
 prendre les mesures prévues à l’art. 33, al. 3, LTC.
 4 L’office édicte les prescriptions administratives nécessaires.
 
-10
+12
 
 Cette liste peut être obtenue auprès de l’Office fédéral de la communication,
 44, rue de l’Avenir, case postale, 2501 Bienne.
@@ -514,7 +514,7 @@ Télécommunications
 5 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées à
 
 l’art. 7, al. 1, let. b, les installations de radiocommunication peuvent aussi être soumises à la procédure prévue aux art. 6 à 8 de l’ordonnance du 9 avril 1997 sur la
-compatibilité électromagnétique11. L’art. 10, al. 1, de la présente ordonnance est réservé.
+compatibilité électromagnétique13. L’art. 10, al. 1, de la présente ordonnance est réservé.
 Art. 14
 
 Installations terminales de télécommunication filaires
@@ -541,7 +541,7 @@ aussi être soumises à la procédure de contrôle interne de la fabrication (an
 3 En ce qui concerne la preuve de leur conformité aux exigences essentielles visées à
 
 l’art. 7, al. 1, let. b, les installations terminales de télécommunication filaires peuvent aussi être soumises à la procédure prévue aux art. 6 à 8 de l’ordonnance du
-9 avril 1997 sur la compatibilité électromagnétique12. L’art. 10, al. 1, de la présente
+9 avril 1997 sur la compatibilité électromagnétique14. L’art. 10, al. 1, de la présente
 ordonnance est réservé.
 
 Section 3
@@ -552,7 +552,7 @@ Art. 15
 sent des rapports ou des attestations doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation13,
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation15,
 
 b.
 
@@ -568,9 +568,9 @@ visés à l’al. 1 doit rendre vraisemblable que les procédures d’essai ou d
 les qualifications dudit organisme satisfont aux exigences suisses (art. 18, al. 2,
 LETC).
 
-11
-12
 13
+14
+15
 
 8
 
@@ -628,12 +628,12 @@ les installations de radiotéléphonie et de radionavigation qui sont mises en
 place et exploitées exclusivement et à demeure dans des aéronefs, qui servent à la coordination du trafic aérien ainsi qu’à la sécurité du pilotage, et
 qui sont reconnues à cet effet par l’Office fédéral de l’aviation civile; ce dernier informe l’office sur les installations reconnues;
 
-gbis.14 les installations réceptrices de radiocommunication utilisées exclusivement
+gbis.16 les installations réceptrices de radiocommunication utilisées exclusivement
 pour la réception de signaux émis par des stations de radiophare et par des
 satellites d’aide à la navigation;
 h.
 
-14
+16
 
 les installations servant uniquement à la réception de programmes de radio et
 de télévision;
@@ -646,7 +646,7 @@ Introduite par le ch. I de l’O du 5 déc. 2003 (RO 2003 4771).
 
 Télécommunications
 
-hbis.15 les installations réceptrices de radiocommunication utilisées exclusivement
+hbis.17 les installations réceptrices de radiocommunication utilisées exclusivement
 pour la réception des fréquences étalon et des signaux horaires;
 i.
 
@@ -661,16 +661,12 @@ place et exploitées exclusivement par des représentations diplomatiques, des
 missions permanentes, des postes consulaires et des organisations internationales gouvernementales à l’intérieur de leurs bâtiments ou sur un terrain
 contigu;
 
-k.
-
-les installations terminales de télécommunication filaires de mesure et de
-test, soit celles destinées à détecter et à diagnostiquer les problèmes lors de
-la mise en service, de la mise en place et de l’exploitation d’installations de
-télécommunication ou à établir leurs caractéristiques et vérifier leur bon
-fonctionnement, et qui sont mises en place et exploitées par des personnes
-spécialisées dans le domaine des télécommunications;
-
-l.16 les installations de télécommunication selon l’art. 6, al. 4.
+k. 18 les installations de télécommunication de mesure et de test, soit celles destinées à détecter et à diagnostiquer les problèmes lors de la mise en service, de
+la mise en place et de l’exploitation d’installations de télécommunication ou
+à établir leurs caractéristiques et vérifier leur bon fonctionnement, et qui sont
+mises en place et exploitées par des personnes spécialisées dans le domaine
+des télécommunications;
+l.19 les installations de télécommunication selon l’art. 6, al. 4.
 
 Section 5
 
@@ -687,7 +683,7 @@ peuvent être ni offertes, ni mises sur le marché.
 
 sions de radiocommunications publiques au sens de l’art. 8, al. 1, let. d, de
 l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de
-radiocommunication17 peuvent être offertes uniquement à cette fin.
+radiocommunication20 peuvent être offertes uniquement à cette fin.
 3 Les installations émettrices pour radioamateurs disponibles dans le commerce ne
 
 peuvent être offertes et mises sur le marché que si, dans la gamme de fréquences supérieure à 30 MHz, elles peuvent émettre exclusivement sur des fréquences assignées aux radioamateurs.
@@ -700,13 +696,15 @@ Exposition et démonstration
 pas aux conditions requises pour leur mise sur le marché doit clairement indiquer
 que lesdites installations ne sont pas conformes aux prescriptions et qu’elles ne peuvent pas être mises sur le marché.
 
-15
-16
 17
+18
+19
+20
 
 10
 
 Introduite par le ch. I de l’O du 5 déc. 2003 (RO 2003 4771).
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
 Introduite par le ch. I de l’O du 5 déc. 2003 (RO 2003 4771).
 RS 784.102.1
 
@@ -721,10 +719,10 @@ une installation terminale de télécommunication filaire ne satisfaisant pas au
 
 une installation de radiocommunication ne satisfaisant pas aux conditions requises
 pour sa mise sur le marché doit obtenir la concession nécessaire (art. 35 de l’O du
-6 oct. 1997 sur la gestion des fréquences et les concessions de radiocommunication18).
+6 oct. 1997 sur la gestion des fréquences et les concessions de radiocommunication21).
 4 L’art. 18 de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse ten-
 
-sion19 est réservé.
+sion22 est réservé.
 Art. 19
 
 Essais techniques d’installations terminales
@@ -759,8 +757,8 @@ première offre ou mise sur le marché.
 
 concernant leur fonctionnement ont été modifiées sont soumises aux mêmes dispositions que les installations neuves.
 
-18
-19
+21
+22
 
 RS 784.102.1
 RS 734.26
@@ -853,7 +851,7 @@ l’exploitant des installations.
 
 une période déterminée, des renseignements sur les importations d’installations de
 télécommunication.
-4 L’ordonnance du 2 mai 1990 sur la protection des ouvrages20 demeure réservée
+4 L’ordonnance du 2 mai 1990 sur la protection des ouvrages23 demeure réservée
 
 pour les installations de télécommunication militaires.
 Art. 23
@@ -900,7 +898,7 @@ s’il ressort des essais que les installations de télécommunication ne respec
 
 de la mise sur le marché.
 
-20
+23
 
 RS 510.518.1
 
@@ -936,33 +934,53 @@ Dispositions transitoires
 Installations de télécommunication
 
 Art. 26
-1 Sont réputés satisfaire aux dispositions de la présente ordonnance:
+1 Les installations de télécommunication suivantes peuvent encore être offertes et
 
+mises sur le marché jusqu’au 30 décembre 2005 sans être soumises à une nouvelle
+procédure d’évaluation de la conformité:
 a.
 
 les installations de télécommunication agréées en vertu de l’ordonnance du
-25 mars 1992 sur les installations d’usagers21;
+25 mars 1992 sur les installations d’usagers24;
 
 b.
 
-les équipements de transmission et de retransmission autorisés par l’Entreprise des PTT22 en vertu de l’ordonnance du 16 mars 1992 sur la radio et la
-télévision23;
+les équipements de transmission et de retransmission autorisés par l’Entreprise des PTT25 en vertu de l’ordonnance du 16 mars 1992 sur la radio et la
+télévision26;
 
 c.
 
-les installations de télécommunication homologuées en vertu de l’ordonnance du 6 octobre 1997 sur les installations de télécommunication24.
+les installations de télécommunication homologuées en vertu de l’ordonnance du 6 octobre 1997 sur les installations de télécommunication27.28
 
+1bis Les installations de télécommunication usagées mentionnées à l’al. 1, let. a à c,
+
+peuvent encore être offertes et mises sur le marché, sous réserve de modifications
+substantielles des normes techniques applicables.29
 2 Les installations de télécommunication qui répondent aux conditions suivantes
 
 peuvent encore être mises en place et exploitées sans être soumises à une procédure
 d’évaluation de la conformité:
 
-21
-22
-23
 24
+25
+26
+27
+28
+29
 
 14
+
+[RO 1992 901, 1993 2551, 1995 5241. RO 1997 2853 art. 34 al. 1]
+Actuellement «La Poste suisse».
+[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152.
+RO 1997 2903 art. 57]
+[RO 1997 2853, 1999 370, 2000 1058 3012]
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
+Introduit par le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
+
+Installations de télécommunication - O
+
+784.101.2
 
 a.
 
@@ -972,43 +990,32 @@ b.
 
 elles devaient faire l’objet d’une procédure d’évaluation de la conformité selon l’ordonnance du 6 octobre 1997 sur les installations de télécommunication, et
 
-[RO 1992 901, 1993 2551, 1995 5241. RO 1997 2853 art. 34 al. 1]
-Actuellement "La Poste suisse".
-[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152.
-RO 1997 2903 art. 57]
-[RO 1997 2853, 1999 370, 2000 1058 3012]
-
-Installations de télécommunication - O
-
-784.101.2
+c.
 
 elles ont été mises en place et exploitées avant le 1er janvier 1998 ou correspondent en tous points au modèle d’une série mis en place et exploité avant
 le 1er janvier 1998.
 
-c.
-
 3 Les installations visées à l’al. 2 ne peuvent pas être offertes et mises sur le marché
 
 sans faire l’objet d’une procédure d’évaluation de la conformité.
-4 Le remplacement des installations visées à l’al. 2 par des installations identiques
+4 Le remplacement des installations visées aux al. 1 et 2 par des installations identi-
 
-peut être autorisé par l’office lorsque des motifs économiques importants l’exigent.
+ques n’ayant pas fait l’objet d’une nouvelle procédure d’évaluation de la conformité
+peut être autorisé par l’office lorsque des motifs économiques importants
+l’exigent. 30
 5 Les installations de télécommunication conformes aux exigences essentielles figu-
 
-rant à l’art. 5 de la directive CE 98/13 du 12 février 1998 concernant les équipements terminaux de télécommunication et les équipements de stations terrestres de
-communication par satellite, incluant la reconnaissance mutuelle de leur conformité
-(directive 98/13/CE25) et ayant fait avant le 1er mai 2000 l’objet d’une procédure
-d’évaluation de la conformité peuvent, sous réserve de modifications substantielles
-des normes techniques applicables:
+rant à l’art. 5 de la directive 98/13/CE du Parlement européen et du Conseil du
+12 février 1998 concernant les équipements terminaux de télécommunication et les
+équipements de stations terrestres de communication par satellite, incluant la reconnaissance mutuelle de leur conformité31 et ayant fait avant le 1er mai 2000 l’objet
+d’une procédure d’évaluation de la conformité peuvent, sous réserve de modifications substantielles des normes techniques applicables:
 a.
 
-continuer d’être mises en place et exploitées sans nouvelle procédure
-d’évaluation de la conformité;
+continuer d’être mises en place et exploitées sans nouvelle procédure d’évaluation de la conformité;
 
 b.
 
-être offertes et mises sur le marché sans nouvelle procédure d’évaluation de
-la conformité.
+encore être offertes et mises sur le marché sans nouvelle procédure d’évaluation de la conformité jusqu’au 30 décembre 2005. 32
 
 6 En cas de modifications substantielles des normes techniques applicables, l’office
 
@@ -1027,10 +1034,14 @@ d’évaluation de la conformité avant le 1er mai 2001 peuvent continuer d’ê
 en place et exploitées sans faire l’objet d’une procédure d’évaluation de la conformité. Elles ne peuvent être offertes et mises sur le marché sans faire l’objet d’une
 procédure d’évaluation de la conformité.
 
-25
+30
+31
+32
 
-JO no L74/1 du 12.3.1998. Le texte de cette directive peut être obtenu auprès de l’Office
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
+JO L 74 du 12.3.1998, p. 1. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 677).
 
 15
 
@@ -1047,7 +1058,7 @@ Art. 27
 Déclaration de conformité et documentation technique
 
 Toute personne qui offre ou met sur le marché des installations de télécommunication homologuées en vertu de l’ordonnance du 25 mars 1992 sur les installations
-d’usagers26 ou de l’ordonnance du 6 octobre 1997 sur les installations de télécommunication27 n’est pas tenu d’y joindre une déclaration de conformité au sens de
+d’usagers33 ou de l’ordonnance du 6 octobre 1997 sur les installations de télécommunication34 n’est pas tenu d’y joindre une déclaration de conformité au sens de
 l’art. 10, ni de pouvoir présenter la documentation technique mentionnée à l’art. 12.
 Art. 28
 
@@ -1095,8 +1106,8 @@ la présente ordonnance ou les conditions liées à l’homologation.
 tions de télécommunication qui sont déjà offertes, mises sur le marché, mises en
 place ou exploitées.
 
-26
-27
+33
+34
 
 16
 
@@ -1147,7 +1158,7 @@ Art. 32
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les installations de télécommunication28 est
+L’ordonnance du 6 octobre 1997 sur les installations de télécommunication35 est
 abrogée.
 Art. 33
 
@@ -1155,7 +1166,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-28
+35
 
 [RO 1997 2853, 1999 370, 2000 1058 3012]
 
@@ -1316,7 +1327,7 @@ dernière date de fabrication de l’installation de télécommunication.
 
 Télécommunications
 
-Annexe V29
+Annexe V36
 (art. 13, 14 et 30)
 
 Procédure d’assurance qualité complète
@@ -1367,7 +1378,7 @@ appliquées et, lorsque les normes visées à l’art. 31, al. 2, let. a, LTC ne
 seront pas appliquées entièrement, les solutions adoptées pour satisfaire
 aux exigences essentielles,
 
-29
+36
 
 22
 
@@ -1401,7 +1412,7 @@ du système d’assurance qualité.
 L’organisme d’évaluation de la conformité évalue le système d’assurance
 qualité pour déterminer s’il répond aux exigences visées au point 3.2.
 Il présume la conformité à ces exigences pour les systèmes d’assurance
-qualité qui mettent en œuvre la norme correspondante30.
+qualité qui mettent en œuvre la norme correspondante37.
 L’organisme d’évaluation de la conformité examine en particulier si
 le système de contrôle de la qualité assure la conformité des installations de
 télécommunication aux exigences de l’ordonnance à la lumière de
@@ -1423,7 +1434,7 @@ Le fabricant, ou son mandataire établi en Suisse, informe l’organisme
 d’évaluation de la conformité qui a approuvé le système d’assurance qualité
 de tout projet d’adaptation dudit système.
 
-30
+37
 
 Cette norme (EN ISO 9001) sera complétée de façon à tenir compte de la spécificité des
 installations de télécommunication.
