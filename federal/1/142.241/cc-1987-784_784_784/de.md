@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/784_784_784"
 title: "Verordnung vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG, GebV-ANAG)"
 short: "GebV-ANAG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 142.241
 
 (Gebührenverordnung ANAG)
-vom 20. Mai 1987 (Stand am 17. Dezember 2002)
+vom 20. Mai 1987 (Stand am 16. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 Buchstabe c des Bundesgesetzes
@@ -29,7 +29,8 @@ Art. 12
 
 Geltungsbereich
 
-Diese Verordnung regelt die Gebühren für Dienstleistungen auf dem Gebiete des Gesetzes und des Abkommens vom 21. Juni 19993 zwischen der Europäischen
+Diese Verordnung regelt die Gebühren für Dienstleistungen auf dem Gebiete des
+Gesetzes und des Abkommens vom 21. Juni 19993 zwischen der Europäischen
 Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit sowie des Abkommens vom
 21. Juni 20014 zur Änderung des EFTA-Übereinkommens.
 Art. 2
@@ -63,7 +64,6 @@ Aufgehoben durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5266).
 1
 
 142.241
-
 Art. 36
 
 Bürgerrecht. Niederlassung. Aufenthalt
@@ -110,6 +110,7 @@ Vorschuss
 1 Vom Gebührenpflichtigen kann in begründeten Fällen (z. B. Wohnsitz im Ausland;
 
 Zahlungsrückstände) ein angemessener Vorschuss verlangt werden.
+
 2 Der erhobene Vorschuss wird mit dem Mehraufwand verrechnet, der durch falsche
 
 Angaben im Gesuchsverfahren entsteht, namentlich durch Verwendung von gefälschten Dokumenten.7
@@ -159,15 +160,12 @@ Art. 9
 
 Inkasso
 
-1 Gebühren
-
-und Auslagen können zum voraus oder per Nachnahme eingefordert
+1 Gebühren und Auslagen können zum voraus oder per Nachnahme eingefordert
 
 werden.
-2 Sie sind im Ausland in der Regel in der entsprechenden Landeswährung zu bezah-
-
-len. Den Umrechnungskurs bestimmen die diplomatischen und konsularischen Vertretungen der Schweiz nach den Weisungen des Eidgenössischen Departementes für
+2 Sie sind im Ausland in der Regel in der entsprechenden Landeswährung zu bezahlen. Den Umrechnungskurs bestimmen die diplomatischen und konsularischen Vertretungen der Schweiz nach den Weisungen des Eidgenössischen Departementes für
 auswärtige Angelegenheiten.
+
 Art. 10
 
 Erlass von Gebühren
@@ -180,7 +178,6 @@ Verjährung
 
 1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
-
 Gebührenforderung beim Pflichtigen geltend gemacht wird.
 
 2. Abschnitt: Kantonale Gebühren
@@ -189,9 +186,10 @@ Art. 128
 Höchstgebühren für Ausländer
 
 1 Die kantonalen Höchstgebühren für Ausländer betragen:
-Fr.
 
 8
+
+Fr.
 
 a.
 
@@ -237,6 +235,8 @@ Bürgerrecht. Niederlassung. Aufenthalt
 
 Fr.
 
+65
+
 f.
 
 für die Verlängerung der Kontrollfrist des Ausländerausweises über
@@ -278,29 +278,24 @@ für die Verlängerung der vorläufigen Aufnahme
 
 65
 
-m. für die Änderung oder den Ersatz des Ausländerausweises eines
-vorläufig aufgenommenen Ausländers
-
-65
+m. für die Änderung oder den Ersatz des Ausländerausweises eines vorläufig aufgenommenen Ausländers
 
 65.9
 
 1bis Für ledige Kinder unter 18 Jahren beträgt die Gebühr nach Absatz 1 Buchsta-
 
 ben i, j und k jeweils 12.50 Franken, in den übrigen Fällen höchstens 30 Franken.10
-2 Die Kantone können für andere fremdenpolizeiliche Verfügungen und Dienstlei-
+2 Die Kantone können für andere fremdenpolizeiliche Verfügungen und Dienstleistungen sowie für die in der Verordnung vom 6. Oktober 198611 über die Begrenzung
+der Zahl der Ausländer vorgesehenen Verfügungen der kantonalen Arbeitsmarktbehörden die Gebühren festlegen.
+3 Für ablehnende Entscheide können Gebühren erhoben werden. Deren Höhe bemisst
 
-stungen sowie für die in der Verordnung vom 6. Oktober 198611 über die Begrenzung der Zahl der Ausländer vorgesehenen Verfügungen der kantonalen Arbeitsmarktbehörden die Gebühren festlegen.
-3 Für ablehnende Entscheide können Gebühren erhoben werden. Deren Höhe be-
+sich nach dem effektiv verursachten Aufwand und darf die entsprechenden Höchstgebühren nach Absatz 1 in der Regel nicht überschreiten.
 
-misst sich nach dem effektiv verursachten Aufwand und darf die entsprechenden
-Höchstgebühren nach Absatz 1 in der Regel nicht überschreiten.
 4 Für die Verwaltung einer Kaution können die Kantone pro Jahr eine Gebühr von
 
 bis zu einem halben Prozent des eingezahlten Kautionsbetrags, höchstens aber
 26 Franken erheben. Für die Schlussabrechnung dürfen sie eine Gebühr von höchstens einer jährlichen Verwaltungsgebühr erheben.
 5 Für Dienstleistungen, die mehr als zwölf Personen gemeinsam veranlassen, wird
-
 eine einheitliche Gruppengebühr erhoben. Sie beträgt höchstens die Summe von
 zwölf Einzelgebühren.12
 6 Legen Ausländer, die sich auf das Abkommen vom 21. Juni 199913 zwischen der
@@ -308,7 +303,6 @@ zwölf Einzelgebühren.12
 Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit sowie das Abkommen
 vom 21. Juni 200114 zur Änderung des Übereinkommens vom 4. Januar 1960 zur
 Errichtung der Europäischen Freihandelsassoziation berufen können, eine Zusicherung der Bewilligung (Abs. 1 Bst. a) vor, so stellt ihnen die zuständige kantonale
-
 9
 10
 11
@@ -338,34 +332,34 @@ Art. 1316
 
 Bundesgebühren
 
-1 Die Gebühren des Bundesamtes für Ausländerfragen betragen:
+1 Die
+
+Gebühren des Bundesamtes für Zuwanderung, Integration und Auswanderung17 betragen:
 Fr.
 
 a.
 
-für die Zustimmung zu einer Jahresbewilligung und zu einer
-Kurzaufenthalterbewilligung nach Artikel 42 Absatz 5 der Verordnung vom 6. Oktober 198617 über die Begrenzung der Zahl der
-Ausländer
+b.19
+
+für die Zustimmung zu einer Jahresbewilligung und zu einer Kurzaufenthalterbewilligung nach Artikel 42 Absatz 5 der Verordnung
+vom 6. Oktober 198618 über die Begrenzung der Zahl der Ausländer
 
 80
-
-b.
 
 für die vorübergehende Einstellung einer Einreisesperre
 
-50
+100
 
-c.
+c.20 für die vorzeitige Aufhebung einer Einreisesperre
 
-für die vorzeitige Aufhebung einer Einreisesperre
-
-80
+100
 
 2 Die
 
 Gebühr für Datenbearbeitungen im Zentralen Ausländerregister ist in den
-Gebührensätzen nach Artikel 12 enthalten und wird vom Bundesamt für Ausländerfragen direkt bei den Kantonen erhoben. Sie beträgt höchstens 10 Franken pro Ausländer. Für die Berechnung der Gebühr durch das Bundesamt für Ausländerfragen
-sind massgebend:
+Gebührensätzen nach Artikel 12 enthalten und wird vom Bundesamt für Zuwanderung, Integration und Auswanderung direkt bei den Kantonen erhoben. Sie beträgt
+höchstens 10 Franken pro Ausländer. Für die Berechnung der Gebühr durch das
+Bundesamt für Zuwanderung, Integration und Auswanderung sind massgebend:
 a.
 
 die Bestände der ausländischen Wohnbevölkerung am 31. Dezember des
@@ -373,41 +367,37 @@ Vorjahres und am 31. August des laufenden Jahres; und
 
 b.
 
-die jährlichen Kosten des Bundesamtes für Ausländerfragen für den Aufbau,
-den Betrieb und die Amortisation des Zentralen Ausländerregisters und für
-den Vollzug der Vorschriften des ANAG, sofern dafür keine besondere
-Gebühr nach dieser Verordnung vorgesehen ist.
+die jährlichen Kosten des Bundesamtes für Zuwanderung, Integration und
+Auswanderung für den Aufbau, den Betrieb und die Amortisation des Zentralen Ausländerregisters und für den Vollzug der Vorschriften des ANAG,
+sofern dafür keine besondere Gebühr nach dieser Verordnung vorgesehen ist.
 
 Art. 14
 
 Gebühren für Arbeitgeber
 
-1 Die arbeitsmarktlichen Gebühren für Verfügungen des Bundesamtes für Auslän-
+1 Die arbeitsmarktlichen Gebühren für Verfügungen des Bundesamtes für Zuwande-
 
-derfragen richten sich nach Artikel 13 der Verordnung vom 10. September 196918
-über Kosten und Entschädigungen im Verwaltungsverfahren.19
-2 Gebühren
+rung, Integration und Auswanderung richten sich nach Artikel 13 der Verordnung
 
-für Verfügungen, die gestützt auf die Verordnung vom 6. Oktober
-198620 über die Begrenzung der Zahl der Ausländer ergehen und die sich an den Arbeitgeber richten, sind von diesem zu tragen.21
 15
 16
 17
+
 18
 19
 20
-21
 
 Eingefügt durch Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3985).
 Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3985).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
 SR 823.21
-SR 172.041.0
-Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 847).
-SR 823.21
-Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5266).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4331).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4331).
 
 5
 
@@ -415,44 +405,54 @@ Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+vom 10. September 196921 über Kosten und Entschädigungen im Verwaltungsverfahren.22
+2 Gebühren
+
+für Verfügungen, die gestützt auf die Verordnung vom 6. Oktober
+198623 über die Begrenzung der Zahl der Ausländer ergehen und die sich an den
+Arbeitgeber richten, sind von diesem zu tragen.24
+
 4. Abschnitt: Visumgebühren
-Art. 1522
+Art. 1525
 
 Gebühren
 
 1 Die Gebühr beträgt:
 
-a.23 für ein von einer diplomatischen oder konsularischen Vertretung
-der Schweiz erteiltes Visum
+a.
+
+für einen von einer diplomatischen oder konsularischen Vertretung bearbeiteten Visumantrag
 
 Fr.
-40
 
-wenn das Visum mit einer Benützungsfrist von mehr als sechs Monaten ausgestellt wird
-bis 120
+55
+
+wenn das Visum mit einer Benützungsfrist von mehr als sechs
+Monaten ausgestellt wird
+bis 165
 b.
 
-für ein von den schweizerischen Grenzposten erteiltes Ausnahmevisum
-bis 72
+für ein von den schweizerischen Grenzposten erteiltes Visum
 
 c.
 
-für ein vom Bundesamt für Ausländerfragen oder von der kantonalen Fremdenpolizei ausgestelltes Visum
+für ein vom Bundesamt für Zuwanderung, Integration und Auswanderung oder von der kantonalen Fremdenpolizei ausgestelltes
+Visum
 
 d.
 
 für die Abänderung eines gültigen Visums
 
-36
-bis 36
+bis 90
+
+45
+bis 45 26
 
 2 Bei einem Kollektivvisum wird die Gebühr herabgesetzt:
 
-a.
-
-um die Hälfte, wenn die Begünstigten mit einem Kollektivpass oder mit einem Familienpass gemeinsam reisen. Die Gebühr beträgt höchstens
-250 Franken;
-
+a.27 um die Hälfte, wenn die Begünstigten mit einem Kollektivpass oder mit
+einem Familienpass gemeinsam reisen. Die Gebühr beträgt höchstens
+350 Franken;
 b.
 
 um ein Viertel, wenn die Begünstigten mit individuellen Reisedokumenten
@@ -461,23 +461,50 @@ reisen und das Visum auf einem separaten Blatt ausgestellt wird.
 3 Bei erheblichem Mehraufwand kann die Gebühr nach Absatz 1 Buchstabe b um
 
 höchstens die Hälfte erhöht werden.
-4 Erteilt eine kantonale Behörde ein Ausnahmevisum, so überweist sie die Hälfte der
 
-Gebühr dem Bundesamt für Ausländerfragen.
-5 Für ablehnende, förmliche Visumentscheide kann das Bundesamt für Ausländer-
+4 Erteilt eine kantonale Behörde ein Visum, so überweist sie die Hälfte der Gebühr
 
-fragen eine Gebühr erheben. Deren Höhe bemisst sich nach dem effektiven Aufwand; die Höchstbeträge nach den Absätzen 1 und 2 dürfen in der Regel nicht überschritten werden.24
+dem Bundesamt für Zuwanderung, Integration und Auswanderung.28
+
+21
+22
+23
+24
+25
+26
+27
+28
+
+6
+
+SR 172.041.0
+Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 847).
+SR 823.21
+Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5266).
+Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5266).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4331).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4331).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4331).
+
+Gebührenverordnung ANAG
+
+142.241
+
+5 Für ablehnende, förmliche Visumentscheide kann das Bundesamt für Zuwande-
+
+rung, Integration und Auswanderung eine Gebühr erheben. Deren Höhe bemisst sich
+nach dem effektiven Aufwand; die Höchstbeträge nach den Absätzen 1 und 2 dürfen
+in der Regel nicht überschritten werden.29
 Art. 16
 
 Gebührenfreie Visumerteilung
 
 1 Folgenden Ausländern wird das Visum gebührenfrei erteilt:
-
-22
-23
-24
-
-6
 
 a.
 
@@ -487,17 +514,6 @@ b.
 
 Personen, die sich in offizieller Mission in die Schweiz begeben, Beamte der
 intergouvernementalen Organisationen eingeschlossen;
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5266).
-Fassung gemäss Art. 30 der V vom 14. Jan. 1998 über Einreise und Anmeldung von
-Ausländerinnen und Ausländer (SR 142.211).
-Eingefügt durch Art. 30 der V vom 14. Jan. 1998 über Einreise und Anmeldung von
-Ausländerinnen und Ausländer (SR 142.211).
-
-Gebührenverordnung ANAG
-
-142.241
 
 c.
 
@@ -526,30 +542,27 @@ Familienmitgliedern der unter den Buchstaben b–f genannten Personen;
 
 h.
 
-Besuchern der Schweizer Mustermesse, des Internationalen Automobil-Salons, des Comptoir Suisse, der Ostschweizerischen Land- und Milchwirtschaftlichen Ausstellung (Olma) sowie der Schweizer Messe für Land- und
+Besuchern der Schweizer Mustermesse, des Internationalen AutomobilSalons, des Comptoir Suisse, der Ostschweizerischen Land- und Milchwirtschaftlichen Ausstellung (Olma) sowie der Schweizer Messe für Land- und
 Milchwirtschaft;
 
-i.25 Mitgliedern des Olympischen Komitees;
-k.26 ausländischen Ehegatten von Schweizern oder Schweizerinnen.
-2 Das Bundesamt für Ausländerfragen kann in Einzelfällen die Visumgebühr herab-
+i.30 Mitgliedern des Olympischen Komitees;
+k.31 ausländischen Ehegatten von Schweizern oder Schweizerinnen.
+2 Das Bundesamt für Zuwanderung, Integration und Auswanderung kann in Einzel-
 
-setzen oder erlassen, wenn gesamtschweizerische Interessen oder Gründe des Gegenrechts dies rechtfertigen.
+fällen die Visumgebühr herabsetzen oder erlassen, wenn gesamtschweizerische
+Interessen oder Gründe des Gegenrechts dies rechtfertigen.
+
 3 Es kann im Einvernehmen mit dem Eidgenössischen Departement für auswärtige
 
 Angelegenheiten Inhaber eines offiziellen Reisepasses gebührenpflichtig erklären,
 wenn:
 
-25
-26
+29
+30
+31
 
-a.
-
-der offizielle Reisepass von einem Staat ausgestellt worden ist, der nicht Gegenrecht hält;
-
-b.
-
-der offizielle Reisepass zu Zwecken abgegeben wird, die nach schweizerischer Auffassung oder nach Völkerrecht seine Ausstellung nicht rechtfertigen.
-
+Eingefügt durch Art. 30 der V vom 14. Jan. 1998 über Einreise und Anmeldung von
+Ausländerinnen und Ausländer (SR 142.211).
 Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5266).
 Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
@@ -561,12 +574,20 @@ Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+a.
+
+der offizielle Reisepass von einem Staat ausgestellt worden ist, der nicht Gegenrecht hält;
+
+b.
+
+der offizielle Reisepass zu Zwecken abgegeben wird, die nach schweizerischer Auffassung oder nach Völkerrecht seine Ausstellung nicht rechtfertigen.
+
 5. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. April 198327 über die Gebühren zum Bundesgesetz über
+Die Verordnung vom 20. April 198332 über die Gebühren zum Bundesgesetz über
 Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
 Art. 18
 
@@ -574,7 +595,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1987 in Kraft.
 
-27
+32
 
 8
 
