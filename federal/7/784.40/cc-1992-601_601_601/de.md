@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/601_601_601"
 title: "Bundesgesetz vom 21. Juni 1991 über Radio und Fernsehen (RTVG)"
 short: "RTVG"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/601_601_601/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-601_601_601-20020801-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/601_601_601/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-601_601_601-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 784.40
 
 (RTVG)
-vom 21. Juni 1991 (Stand am 23. Juli 2002)
+vom 21. Juni 1991 (Stand am 20. Januar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36 und 55bis der Bundesverfassung1,2
@@ -33,8 +33,8 @@ Geltungsbereich
 von Radio- und Fernsehprogrammen (Programme), einschliesslich Darbietungen und
 Informationen, die in vergleichbarer Weise aufbereitet sind.
 2 Soweit dieses Gesetz nichts anderes bestimmt, gelten für die fernmeldetechnische
-Übertragung die Vorschriften des Fernmeldegesetzes vom 30. April 19974.5
 
+Übertragung die Vorschriften des Fernmeldegesetzes vom 30. April 19974.5
 Art. 2
 
 Begriffe
@@ -81,6 +81,7 @@ Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraf
 Fernmeldeverkehr
 
 3 Weiterverbreitung ist das zeitgleiche, vollständige und unveränderte Übernehmen
+
 und Verbreiten von Programmen, die von in- oder ausländischen Veranstaltern an
 die Allgemeinheit gerichtet sind und drahtlos ausgestrahlt werden.
 4 Ein Kabelnetz ist ein Leitungsnetz zur Versorgung der angeschlossenen Abonnen-
@@ -103,8 +104,7 @@ Unterhaltung beitragen und staatsbürgerliche Kenntnisse vermitteln;
 
 b.
 
-die Vielfalt des Landes und seiner Bevölkerung berücksichtigen und der
-Öffentlichkeit näherbringen sowie das Verständnis für andere Völker fördern;
+die Vielfalt des Landes und seiner Bevölkerung berücksichtigen und der Öffentlichkeit näher bringen sowie das Verständnis für andere Völker fördern;
 
 c.
 
@@ -145,18 +145,18 @@ Unabhängigkeit und Autonomie.
 1 Die Veranstalter sind in der Gestaltung ihrer Programme frei; sie tragen dafür die
 
 Verantwortung.
+2 Soweit das Bundesrecht nichts anderes bestimmt, sind die Veranstalter nicht an
 
+Weisungen von eidgenössischen, kantonalen oder kommunalen Behörden gebunden.
 2
 
 Radio und Fernsehen – BG
 
 784.40
 
-2 Soweit das Bundesrecht nichts anderes bestimmt, sind die Veranstalter nicht an
-Weisungen von eidgenössischen, kantonalen oder kommunalen Behörden gebunden.
 3 Dieses Gesetz verleiht niemandem einen Anspruch auf die Verbreitung bestimmter
-Darbietungen und Informationen durch einen Veranstalter.
 
+Darbietungen und Informationen durch einen Veranstalter.
 Art. 6
 
 Öffentliche Sicherheit; Verbreitungspflichten
@@ -208,10 +208,13 @@ anderen Veranstaltern die von ihnen gewünschten Teile der Wiedergabe zu
 angemessenen Bedingungen zur Verfügung stellen.
 
 2 Schliesst ein Veranstalter einen Exklusivvertrag für die Wiedergabe öffentlicher
+
 Ereignisse von gesamtschweizerischem Interesse, so muss er der Schweizerischen
 Radio- und Fernsehgesellschaft (SRG) die vollständige Wiedergabe zu angemessenen Bedingungen überlassen.
 3 Der Bundesrat kann weitere Arten von Exklusivverträgen oder Geschäftspraktiken
+
 einschränken oder untersagen, soweit sie bestimmte Veranstalter oder andere Kommunikationsmittel in ihrer Tätigkeit wesentlich beeinträchtigen.
+
 7
 
 SR 170.512
@@ -219,7 +222,6 @@ SR 170.512
 3
 
 784.40
-
 Art. 8
 
 Fernmeldeverkehr
@@ -230,6 +232,7 @@ Sendernetzpläne
 
 pläne erstellt. Diese zeigen technische Möglichkeiten für die nationale, sprachregionale und lokale Versorgung mit drahtlos übertragenen Radio- und Fernsehprogrammen auf.8
 2 Der Bundesrat genehmigt und veröffentlicht die Sendernetzpläne. Er kann diese
+
 Befugnis einer von ihm bezeichneten Behörde übertragen.9
 3 Die Pläne werden regelmässig den veränderten Verhältnissen angepasst.
 4 ...10
@@ -301,7 +304,7 @@ c.13 die Mehrheit der Mitglieder der Verwaltung des Bewerbers ihren Wohnsitz
 in der Schweiz haben;
 d.
 
-der Bewerber gegenüber der Konzessionsbehörde offenlegt, wer über die
+der Bewerber gegenüber der Konzessionsbehörde offen legt, wer über die
 wesentlichen Teile seines Kapitals verfügt oder wer ihm in wesentlichem
 Umfang finanzielle Mittel zur Verfügung stellt;
 
@@ -318,20 +321,18 @@ g.
 
 der Bewerber die Meinungs- und Angebotsvielfalt nicht gefährdet;
 
-h.14 das Vorhaben nach den Sendernetzplänen möglich ist oder der Bewerber
-sein Programm über eine Leitung verbreiten kann;
-i.15
-
-die Anforderungen nach den Artikeln 21–23, 25 beziehungsweise 31 oder 35
+h.14 das Vorhaben nach den Sendernetzplänen möglich ist oder der Bewerber sein
+Programm über eine Leitung verbreiten kann;
+i.15 die Anforderungen nach den Artikeln 21–23, 25 beziehungsweise 31 oder 35
 und 36 erfüllt sind;
-
 k.16 der Bewerber über die für die Verbreitung erforderlichen technischen Fähigkeiten verfügt.
 2 Werden für ein Versorgungsgebiet gleichzeitig mehr Bewerbungen eingereicht, als
 
 Sendefrequenzen vorhanden sind, so werden jene Bewerber bevorzugt, deren Programme den grössten Anteil an Eigenproduktionen aufweisen und am meisten zur
 Vielfalt der Information oder Kultur beitragen und den stärksten Bezug zum Versorgungsgebiet haben.
-3 Der Bundesrat kann vorsehen, dass die Konzession auch einer ausländischen
-natürlichen Person mit Wohnsitz in der Schweiz oder einer ausländisch beherrschten
+3 Der Bundesrat kann vorsehen, dass die Konzession auch einer ausländischen natür-
+
+lichen Person mit Wohnsitz in der Schweiz oder einer ausländisch beherrschten
 juristischen Person mit Sitz in der Schweiz erteilt werden kann. Er kann, soweit
 keine internationalen Verpflichtungen entgegenstehen, die Erteilung einer solchen
 Konzession davon abhängig machen, dass der entsprechende ausländische Staat
@@ -382,7 +383,9 @@ Art. 13
 
 übertragen, so muss er dies vorher von der Konzessionsbehörde genehmigen lassen.
 Dasselbe gilt für den wirtschaftlichen Übergang der Konzession.
-2 Als wirtschaftlicher Übergang gilt in der Regel der Übergang von mehr als 20 Prozent des Aktien-, Stamm- oder Genossenschafts- und gegebenenfalls des Partizipationsscheinkapitals, oder von Teilen davon sowie der Übergang von Stimmrechten
+2 Als wirtschaftlicher Übergang gilt in der Regel der Übergang von mehr als 20 Pro-
+
+zent des Aktien-, Stamm- oder Genossenschafts- und gegebenenfalls des Partizipationsscheinkapitals, oder von Teilen davon sowie der Übergang von Stimmrechten
 an andere oder neue Beteiligte.
 3 Der Bundesrat legt fest, welche Beteiligungsveränderungen der Veranstalter mel-
 
@@ -454,7 +457,9 @@ wichtige Landesinteressen es erfordern.
 2 Das Departement entzieht die Konzession, wenn wesentliche Voraussetzungen zu
 
 ihrer Erteilung dahingefallen sind.
-3 Bei Veranstaltungen von kurzer Dauer sind Einschränkung, Suspendierung, Widerruf und Entzug Sache der zuständigen Behörde.
+3 Bei Veranstaltungen von kurzer Dauer sind Einschränkung, Suspendierung, Wider-
+
+ruf und Entzug Sache der zuständigen Behörde.
 4 Der Veranstalter hat Anspruch auf Entschädigung, wenn das Departement:
 
 a.
@@ -468,9 +473,13 @@ die Konzession entzieht, weil wesentliche Voraussetzungen zu ihrer Erteilung dah
 3. Abschnitt: Organisation
 Art. 16
 1 Der Veranstalter erlässt eine Geschäftsordnung, aus der die Aufgabenverteilung
+
 und die Verantwortlichkeiten hervorgehen.
-2 Die Konzessionsbehörde kann verlangen, dass der Veranstalter seine Programmtätigkeit von den übrigen Aktivitäten trennt.
+2 Die Konzessionsbehörde kann verlangen, dass der Veranstalter seine Programm-
+
+tätigkeit von den übrigen Aktivitäten trennt.
 3 Wird in einem Versorgungsgebiet nur ein Veranstalter zugelassen, so kann die
+
 Konzessionsbehörde eine repräsentative Trägerschaft und eine beratende Programmkommission verlangen.
 
 7
@@ -513,7 +522,7 @@ Werbung
 
 1 Werbung muss vom übrigen Programm deutlich getrennt und als solche eindeutig
 
-erkennbar sein. Ständige Programmitarbeiter des Veranstalters dürfen in seinen
+erkennbar sein. Ständige Programmmitarbeiter des Veranstalters dürfen in seinen
 Werbesendungen nicht mitwirken; der Bundesrat kann für lokale und regionale Veranstalter Ausnahmen vorsehen.
 2 In sich geschlossene Sendungen dürfen nicht, solche von über 90 Minuten Dauer
 
@@ -526,7 +535,7 @@ die internationalen Werberegelungen.
 
 a.
 
-Bestimmungen über die Plazierung der Werbung im Programm erlassen;
+Bestimmungen über die Platzierung der Werbung im Programm erlassen;
 
 b.
 
@@ -566,18 +575,22 @@ Zuwendungen von Sponsoren
 
 erteilen.
 2 Werden Sendungen oder Sendereihen ganz oder teilweise gesponsert, so müssen
-die Sponsoren und allfällige Bedingungen, die sie in bezug auf den Inhalt der Sendungen gestellt haben, am Anfang und am Schluss der Sendung genannt werden.
+
+die Sponsoren und allfällige Bedingungen, die sie in Bezug auf den Inhalt der Sendungen gestellt haben, am Anfang und am Schluss der Sendung genannt werden.
 3 In solchen Sendungen darf nicht zum Abschluss von Rechtsgeschäften über Waren
 
 oder Dienstleistungen der Sponsoren oder von Dritten angeregt werden; insbesondere dürfen keine gezielten Aussagen werbenden Charakters über diese Waren oder
 Dienstleistungen gemacht werden.
-4 Nachrichtensendungen wie Tagesschau und Magazine sowie Sendungen und Sendereihen, die mit der Ausübung politischer Rechte in Bund, Kantonen und Gemeinden zusammenhängen, dürfen nicht gesponsert werden.
+4 Nachrichtensendungen wie Tagesschau und Magazine sowie Sendungen und Sen-
+
+dereihen, die mit der Ausübung politischer Rechte in Bund, Kantonen und Gemeinden zusammenhängen, dürfen nicht gesponsert werden.
 5 Sendungen dürfen nicht durch Sponsoren finanziert werden, die zur Hauptsache
+
 Produkte herstellen oder verkaufen oder Dienstleistungen erbringen, für die ein
 Werbeverbot besteht.
 6 Der Bundesrat kann weitere Bestimmungen über das Sponsern erlassen, soweit dies
-zum Vollzug dieses Gesetzes erforderlich ist.
 
+zum Vollzug dieses Gesetzes erforderlich ist.
 Art. 20
 
 Finanzhilfen
@@ -591,8 +604,7 @@ oder Sendungen auf internationaler Ebene besteht, und
 
 b.
 
-diese Leistung ohne Finanzhilfen nicht in befriedigender Weise erbracht
-werden kann.
+diese Leistung ohne Finanzhilfen nicht in befriedigender Weise erbracht werden kann.
 
 2 Die zuständige Behörde bestimmt im Rahmen der bewilligten Kredite die Höhe der
 
@@ -612,7 +624,6 @@ selbst oder lässt sie durch Dritte verbreiten.
 2 Die Konzessionsbehörde regelt die Einzelheiten der Verbreitung; ist der Bundesrat
 
 Konzessionsbehörde, legt das Departement die Einzelheiten fest.
-
 22
 
 Eingefügt durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
@@ -628,10 +639,10 @@ Art. 20b
 
 Mitbenützung von Rundfunk- oder Fernmeldeanlagen
 
-1 Die zuständige Behörde kann den Eigentümer oder den Betreiber einer bestehen-
+1 Die zuständige Behörde kann den Eigentümer oder den Betreiber einer bestehenden
 
-den Rundfunk- oder Fernmeldeanlage, welche für die drahtlose terrestrische Verbreitung bestimmt oder geeignet ist, verpflichten, Veranstaltern einen Senderplatz
-zur Verfügung zu stellen, wenn:
+Rundfunk- oder Fernmeldeanlage, welche für die drahtlose terrestrische Verbreitung
+bestimmt oder geeignet ist, verpflichten, Veranstaltern einen Senderplatz zur Verfügung zu stellen, wenn:
 a.
 
 die Anlage über ausreichende Kapazität verfügt;
@@ -707,8 +718,9 @@ Zusammenarbeit24
 
 1 Der Veranstalter kann Sendungen anderer Veranstalter verbreiten; der lokale oder
 
-regionale Charakter des Programmes muss gewahrt bleiben.
+regionale Charakter des Programms muss gewahrt bleiben.
 2 Zusammenarbeit, die auf eine nationale oder sprachregionale Programmversorgung
+
 gerichtet ist oder sie zur Folge hat, ist unzulässig.
 3 Der Bundesrat kann lokalen und regionalen Veranstaltern eine Konzession für die
 
@@ -737,8 +749,9 @@ b.
 zur freien Meinungsbildung, namentlich durch sachgerechte Information,
 wobei sie die nationale und die sprachregionale Ebene vorrangig berücksichtigt.
 
-3 In ihren Fernsehprogrammen berücksichtigt die SRG die schweizerische audiovisuelle Produktion.
+3 In ihren Fernsehprogrammen berücksichtigt die SRG die schweizerische audiovi-
 
+suelle Produktion.
 Art. 27
 
 Programmangebot
@@ -772,9 +785,9 @@ Schweiz in diesen Programmen zu berücksichtigen sind.
 4 Sie kann in ihren sprachregionalen Programmen auch regionale Programme veran-
 
 stalten.
-Verbreitung26
-
 Art. 28
+
+Verbreitung26
 
 1 Die Fernsehprogramme für die Sprachregionen werden in der ganzen Schweiz ver-
 
@@ -815,13 +828,6 @@ eine nationale Leitung und Koordination sichergestellt ist.
 3 Der Bundesrat legt fest, welche Mitglieder von leitenden Organen der SRG von
 
 ihm gewählt oder bestätigt werden.
-Art. 30
-
-Verzicht auf die Konzession
-
-Verzichtet die SRG auf die Konzession oder wird diese nicht erneuert, so übernimmt
-der Bund die Liegenschaften, Einrichtungen, Mobilien und weiteren Werte sowie die
-Forderungen und Verpflichtungen gegen angemessene Entschädigung.
 
 26
 27
@@ -839,6 +845,18 @@ Eingefügt durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kra
 Radio und Fernsehen – BG
 
 784.40
+
+4 Er sorgt dafür, dass für die Mitglieder der leitenden Organe der SRG, für die Ange-
+
+hörigen des geschäftsleitenden Kaders sowie für weiteres Personal, das in vergleichbarer Weise entlöhnt wird, Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
+24. März 200029 sinngemäss angewendet wird.30
+Art. 30
+
+Verzicht auf die Konzession
+
+Verzichtet die SRG auf die Konzession oder wird diese nicht erneuert, so übernimmt
+der Bund die Liegenschaften, Einrichtungen, Mobilien und weiteren Werte sowie die
+Forderungen und Verpflichtungen gegen angemessene Entschädigung.
 
 2. Abschnitt: Andere Veranstalter
 Art. 31
@@ -863,38 +881,32 @@ die Pflicht, die Programme zu verschlüsseln und nur gegen Entgelt anzubieten;
 
 b.
 
-Beschränkungen in bezug auf den Programminhalt;
+Beschränkungen in Bezug auf den Programminhalt;
 
 c.
 
 den Anteil an Eigenproduktionen und schweizerischen Produktionen, insbesondere an schweizerischen Filmen;
 
-d.29 den Anteil an Produktionen von veranstalterunabhängigen Unternehmen;
-e.30 die Pflicht, an Stelle der Programmleistungen nach den Buchstaben c und d
+d.31 den Anteil an Produktionen von veranstalterunabhängigen Unternehmen;
+e.32 die Pflicht, an Stelle der Programmleistungen nach den Buchstaben c und d
 eine Filmförderungsabgabe von höchstens 4 Prozent der Bruttoeinnahmen zu
 entrichten.
-3 Der Bundesrat kann andere Veranstalter ermächtigen, Fernsehprogramme in
-Zusammenarbeit mit SRG, lokalen und regionalen Veranstaltern zu gestalten und anzubieten. Für die Zusammenarbeit gilt Artikel 25 Absatz 3.31
-4 Die Übertragung herausragender Ereignisse ist ebenfalls Sache der Zusammen-
-
-arbeitsverträge.
-
-3. Abschnitt:32 ...
-Art. 32
 
 29
 30
+
 31
 32
 
-Eingefügt durch Art. 36 Ziff. 2 des Filmgesetztes vom 14. Dez. 2001, in Kraft seit
+SR 172.220.1
+Eingefügt durch Ziff. I 3 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
+Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
+BBl 2002 7496 7514).
+Eingefügt durch Art. 36 Ziff. 2 des Filmgesetzes vom 14. Dez. 2001, in Kraft seit
 1. Aug. 2002 (SR 443.1).
-Eingefügt durch Art. 36 Ziff. 2 des Filmgesetztes vom 14. Dez. 2001, in Kraft seit
+Eingefügt durch Art. 36 Ziff. 2 des Filmgesetzes vom 14. Dez. 2001, in Kraft seit
 1. Aug. 2002 (SR 443.1).
-Fassung des Satzes gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 784.10).
-Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
-(SR 784.10).
 
 13
 
@@ -902,11 +914,21 @@ Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
 
 Fernmeldeverkehr
 
+3 Der Bundesrat kann andere Veranstalter ermächtigen, Fernsehprogramme in Zu-
+
+sammenarbeit mit SRG, lokalen und regionalen Veranstaltern zu gestalten und anzubieten. Für die Zusammenarbeit gilt Artikel 25 Absatz 3.33
+4 Die Übertragung herausragender Ereignisse ist ebenfalls Sache der Zusammen-
+
+arbeitsverträge.
+
+3. Abschnitt:34 ...
+Art. 32
+
 4. Kapitel: Internationale Radio- und Fernsehprogramme
 1. Abschnitt: ...
-...33
-
 Art. 33
+
+...35
 
 1 Für die Veranstaltung eines Radioprogramms für das Ausland erhält die SRG eine
 
@@ -915,21 +937,46 @@ besondere Konzession.
 
 der Heimat ermöglichen, zur Völkerverständigung beitragen und im Ausland die
 Präsenz der Schweiz und das Verständnis für deren Anliegen fördern.
-Art. 3434
+Art. 3436
 
 2. Abschnitt: Andere internationale Radio- und Fernsehprogramme
 Art. 35
 
 Konzession und Auftrag
 
-1 Die Konzession für die Veranstaltung von anderen
+1 Die
 
-internationalen Radio- und
-
+Konzession für die Veranstaltung von anderen internationalen Radio- und
 Fernsehprogrammen kann erteilt werden:
-a.35 an Aktiengesellschaften nach den Artikeln 620 ff. des Obligationenrechtes36,
+a.37 an Aktiengesellschaften nach den Artikeln 620 ff. des Obligationenrechtes38,
 deren Aktien auf den Namen lauten und vinkuliert sind, sofern sie die Anforderungen nach Artikel 11 erfüllen.
+
+33
+34
+35
+36
+37
+38
+
+14
+
+Fassung des Satzes gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997,
+in Kraft seit 1. Jan. 1998 (SR 784.10).
+Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
+(SR 784.10).
+Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
+(SR 784.10).
+Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
+(SR 784.10).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3354 3356; BBl 1993 I 805).
+SR 220
+
+Radio und Fernsehen – BG
+
 b.
+
+784.40
 
 an die SRG für weitere Programme.
 
@@ -948,28 +995,9 @@ Inhalt der Konzession
 
 a.
 
-33
-34
-35
-36
-
-14
-
 die Pflichten des Veranstalters, die sich aus völkerrechtlichen Verpflichtungen der Schweiz ergeben;
 
-Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
-(SR 784.10).
-Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
-(SR 784.10).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3354 3356; BBl 1993 I 805).
-SR 220
-
-Radio und Fernsehen – BG
-
-784.40
-
-b.37 den Anteil an Eigenproduktionen sowie an schweizerischen und europäischen Produktionen.
+b.39 den Anteil an Eigenproduktionen sowie an schweizerischen und europäischen Produktionen.
 2 Die Konzessionsbehörde kann den Veranstalter verpflichten:
 
 a.
@@ -980,11 +1008,11 @@ b.
 
 Statutenänderungen dem Departement zur Genehmigung vorzulegen.
 
-Art. 37–3838
+Art. 37–3840
 
 3. Titel: Weiterverbreitung
-1. Kapitel: Weiterverbreitung über Leitungen39
-Art. 3940
+1. Kapitel: Weiterverbreitung über Leitungen41
+Art. 3942
 
 Konzessionspflicht und Rechte des Konzessionärs
 
@@ -999,35 +1027,13 @@ höchstens 100 Anschlüssen.
 
 a.
 
-Programme, die drahtlos verbreitet werden, direkt zu empfangen oder zu
-übernehmen und weiterzuverbreiten;
-
-b.
-
-Informationen, die publizistisch von geringer Tragweite sind, über Leitungen
-zu verbreiten; der Bundesrat regelt die Einzelheiten.
-
-4 Bei Informationen nach Absatz 3 Buchstabe b sind Werbung und Sponsoring verboten.
-
-Art. 4041
-
-Voraussetzungen der Konzessionserteilung
-
-1 Die Konzession wird erteilt, wenn der Bewerber:
-
-37
-38
 39
 40
 41
+42
 
-a.
-
-über die erforderlichen technischen Fähigkeiten verfügt;
-
-b.
-
-Gewähr bietet, dass er das anwendbare Recht, namentlich dieses Gesetz, seine Ausführungsbestimmungen und die Konzession, einhält.
+Programme, die drahtlos verbreitet werden, direkt zu empfangen oder zu
+übernehmen und weiterzuverbreiten;
 
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
@@ -1037,19 +1043,38 @@ Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraf
 1. Jan. 1998 (SR 784.10).
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
 
 15
 
 784.40
+b.
 
 Fernmeldeverkehr
+
+Informationen, die publizistisch von geringer Tragweite sind, über Leitungen
+zu verbreiten; der Bundesrat regelt die Einzelheiten.
+
+4 Bei Informationen nach Absatz 3 Buchstabe b sind Werbung und Sponsoring ver-
+
+boten.
+Art. 4043
+
+Voraussetzungen der Konzessionserteilung
+
+1 Die Konzession wird erteilt, wenn der Bewerber:
+
+a.
+
+über die erforderlichen technischen Fähigkeiten verfügt;
+
+b.
+
+Gewähr bietet, dass er das anwendbare Recht, namentlich dieses Gesetz, seine Ausführungsbestimmungen und die Konzession, einhält.
 
 2 Weiterverbreitungskonzessionäre sind berechtigt, für Bau und Betrieb von Leitun-
 
 gen den Boden im Gemeingebrauch wie Strassen, Fusswege, öffentliche Plätze,
-Flüsse und Seen sowie Ufer unentgeltlich in Anspruch zu nehmen. Artikel 35 Absätze 2–4 des Fernmeldegesetzes vom 30. April 199742 gelten sinngemäss.
+Flüsse und Seen sowie Ufer unentgeltlich in Anspruch zu nehmen. Artikel 35 Absätze 2–4 des Fernmeldegesetzes vom 30. April 199744 gelten sinngemäss.
 Art. 41
 
 Anschluss und Abonnement
@@ -1069,7 +1094,7 @@ a.
 ein Mieter oder Pächter einen Neuanschluss von Anfang an nicht benutzen
 will;
 
-b.43 der Anschluss gekündigt worden ist; der Konzessionär oder gegebenenfalls
+b.45 der Anschluss gekündigt worden ist; der Konzessionär oder gegebenenfalls
 der Vermieter sieht eine angemessene Kündigungsfrist vor.
 4 Der Konzessionär oder der Vermieter kann unbenützte Anschlüsse versiegeln und
 
@@ -1078,7 +1103,24 @@ die Versiegelung kontrollieren.
 
 Weiterverbreitung er nicht verpflichtet ist, den Abonnenten einzeln in Rechnung
 stellt.
-Art. 4244
+
+43
+44
+45
+
+16
+
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+SR 784.10
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+
+Radio und Fernsehen – BG
+
+Art. 4246
+
+784.40
 
 Programmangebot
 
@@ -1088,13 +1130,6 @@ unter Vorbehalt von Absatz 2 sowie der Artikel 47 und 48 frei.
 2 Der Konzessionär verbreitet mindestens folgende Programme weiter, sofern sie mit
 
 durchschnittlichem Antennenaufwand in durchschnittlicher Qualität empfangen werden können oder ihm in ausreichender Qualität zugeführt werden:
-
-42
-43
-44
-
-16
-
 a.
 
 Radioprogramme, die nach diesem Gesetz für das Bedienungsgebiet des
@@ -1105,16 +1140,6 @@ b.
 
 die anderen terrestrisch verbreiteten sprachregionalen Radioprogramme der
 SRG;
-
-SR 784.10
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-
-Radio und Fernsehen – BG
-
-784.40
 
 c.
 
@@ -1130,19 +1155,22 @@ die anderen Fernsehprogramme der SRG.
 
 breitungspflicht teilweise entbinden, soweit ihm die Weiterverbreitung der Programme nach Absatz 2 aus Kapazitätsgründen nicht zuzumuten ist.
 4 Für die Weiterverbreitung der Programme nach Absatz 2 darf der Konzessionär
+
 von den Veranstaltern kein Entgelt verlangen.
 5 Der Bundesrat kann vorsehen, dass der Konzessionär auch für die Weiterverbrei-
 
 tung nichtverschlüsselter Programme ausländischer Veranstalter kein Entgelt verlangen darf. Er kann dies, soweit keine internationalen Verpflichtungen entgegenstehen,
 davon abhängig machen, dass der entsprechende ausländische Staat Gegenrecht hält.
 6 Der Bundesrat kann vorsehen, dass Konzessionäre, welche die Kanalbelegung in
+
 den Endgeräten steuern, die Programme nach Absatz 2 sowie die Programme, die sie
 im Auftrag eines Veranstalters verbreiten, bevorzugten Kanalplätzen zuordnen.
 7 Der Bundesrat kann zum Zwecke einer diskriminierungsfreien Behandlung der
+
 Programme nach Absatz 2 Vorschriften erlassen über Vorkehren des Konzessionärs,
 die das Publikum bei der Programmauswahl unterstützen.
 
-2. Kapitel:45 Drahtlose terrestrische Weiterverbreitung
+2. Kapitel:47 Drahtlose terrestrische Weiterverbreitung
 Art. 43
 
 Konzessionspflicht und Rechte des Konzessionärs
@@ -1151,6 +1179,19 @@ Konzessionspflicht und Rechte des Konzessionärs
 
 Konzession erforderlich. Der Bundesrat bezeichnet die Konzessionsbehörde.
 2 Die Konzession berechtigt:
+46
+47
+
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+
+17
+
+784.40
+
+Fernmeldeverkehr
 
 a.
 
@@ -1167,9 +1208,6 @@ Art. 44
 Voraussetzungen der Konzessionserteilung
 
 Die Konzession wird erteilt, wenn:
-
-45
-
 a.
 
 der Bewerber über die erforderlichen technischen Fähigkeiten verfügt;
@@ -1181,14 +1219,6 @@ der Bewerber Gewähr bietet, dass er das anwendbare Recht, namentlich dieses Ges
 c.
 
 die vorgesehene Nutzung frequenztechnisch möglich ist.
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-
-17
-
-784.40
-
-Fernmeldeverkehr
 
 3. Kapitel: Gemeinsame Vorschriften
 Art. 45
@@ -1199,46 +1229,37 @@ Konzessionen
 
 när auf sie verzichtet, wenn sie widerrufen oder entzogen wird oder ihre Dauer
 abläuft.
-2 Die Artikel 13–15 gelten auch für Weiterverbreitungskonzessionen.46
+2 Die Artikel 13–15 gelten auch für Weiterverbreitungskonzessionen.48
 
-Art. 4647
+Art. 4649
 Art. 47
 
 Verbreitungspflicht
 
 1 Die zuständige Behörde kann den Weiterverbreiter verpflichten, das Programm
 
-eines Veranstalters, dem eine Konzession nach diesem Gesetz erteilt wurde, zu verbreiten, wenn:48
+eines Veranstalters, dem eine Konzession nach diesem Gesetz erteilt wurde, zu verbreiten, wenn:50
+
+48
+49
+50
+51
+
+18
+
 a.
 
 der Veranstalter ein Gesuch stellt;
 
-b.49 die Anlage des Weiterverbreiters freie Kapazität aufweist oder das Programm
-des Veranstalters in besonderer Weise dazu beiträgt, die Ziele nach Artikel 3
-zu erreichen;
+b.51
+
+die Anlage des Weiterverbreiters freie Kapazität aufweist oder das Programm des Veranstalters in besonderer Weise dazu beiträgt, die Ziele nach
+Artikel 3 zu erreichen;
+
 c.
 
 dem Veranstalter das Erstellen einer eigenen technischen Infrastruktur nicht
 zuzumuten ist, und
-
-d.
-
-der Veranstalter dem Betreiber die Aufwendungen abgilt.
-
-2 Die zuständige Behörde kann dem Weiterverbreiter ausnahmsweise erlauben, die
-
-Weiterverbreitung eines ausländischen Programms zu unterbrechen, um das Programm eines schweizerischen Veranstalters vollständig oder in wesentlichen Teilen
-zu verbreiten. Der Veranstalter, dem eine Konzession nach diesem Gesetz erteilt
-wurde, muss die notwendigen Vorkehren treffen, um eine Verwechslung der verschiedenen Programme auszuschliessen.50
-
-46
-47
-48
-49
-50
-
-18
-
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
 Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
@@ -1247,14 +1268,21 @@ Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraf
 1. Jan. 1998 (SR 784.10).
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
-Eingefügt durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
 
 Radio und Fernsehen – BG
 
-Art. 4851
+d.
 
 784.40
+
+der Veranstalter dem Betreiber die Aufwendungen abgilt.
+
+2 Die zuständige Behörde kann dem Weiterverbreiter ausnahmsweise erlauben, die
+
+Weiterverbreitung eines ausländischen Programms zu unterbrechen, um das Programm eines schweizerischen Veranstalters vollständig oder in wesentlichen Teilen
+zu verbreiten. Der Veranstalter, dem eine Konzession nach diesem Gesetz erteilt
+wurde, muss die notwendigen Vorkehren treffen, um eine Verwechslung der verschiedenen Programme auszuschliessen.52
+Art. 4853
 
 Einschränkungen der Weiterverbreitung
 
@@ -1266,7 +1294,7 @@ gestaltet worden sein.
 2 Die zuständige Behörde trifft die zur Durchsetzung dieser Bestimmungen notwen-
 
 digen Massnahmen.
-Art. 4952
+Art. 4954
 
 4. Titel:
 Gemeinsame Bestimmungen für Veranstalter und Weiterverbreiter
@@ -1277,9 +1305,12 @@ Konzessionsabgabe und Gebühren
 1 Der Bund erhebt eine Konzessionsabgabe. Der Ertrag wird vorab für die Aus- und
 
 Fortbildung von Programmschaffenden sowie für die Förderung der Medienforschung verwendet.
-2 Die Abgabe von Veranstaltern beträgt höchstens 1 Prozent der Brutto-Werbeeinnahmen (Preis der Werbeminute multipliziert mit der Anzahl gesendeter Minuten,
+2 Die Abgabe von Veranstaltern beträgt höchstens 1 Prozent der Brutto-Werbeein-
+
+nahmen (Preis der Werbeminute multipliziert mit der Anzahl gesendeter Minuten,
 unter Abzug der vereinbarten Rabatte). Der Bundesrat legt einen Freibetrag fest.
 3 Die Abgabe von Weiterverbreitern beträgt höchstens ein Prozent ihrer Einnahmen
+
 aus der Weiterverbreitung (Anschluss- und Abonnementsgebühren). Der Bundesrat
 kann Weiterverbreiter, die ein kleines und dünnbesiedeltes Gebiet bedienen, von der
 Abgabepflicht befreien.
@@ -1287,31 +1318,29 @@ Abgabepflicht befreien.
 
 waltungsaufwand. Der Bundesrat legt die Höhe, die Ausgestaltung und die Erhebung
 der Gebühren fest.
-Art. 5153
-
-Übertragungseinrichtungen
-
-Übertragungseinrichtungen müssen den technischen Vorschriften und den grundlegenden Anforderungen nach den Artikeln 31 und 32 des Fernmeldegesetzes vom
-30. April 199754 entsprechen.
-
-51
 52
 53
 54
 
+Eingefügt durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3354 3356; BBl 1993 I 805).
 Aufgehoben durch Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997
 (SR 784.10).
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-SR 784.10
 
 19
 
 784.40
 
 Fernmeldeverkehr
+
+Art. 5155
+
+Übertragungseinrichtungen
+
+Übertragungseinrichtungen müssen den technischen Vorschriften und den grundlegenden Anforderungen nach den Artikeln 31 und 32 des Fernmeldegesetzes vom
+30. April 199756 entsprechen.
 
 5. Titel: Empfang
 Art. 52
@@ -1335,9 +1364,9 @@ b.
 der Empfang von Programmen, wie er mit durchschnittlichem Antennenaufwand möglich wäre, unter zumutbaren Bedingungen gewährleistet bleibt.
 
 2 Das Errichten einer Aussenantenne, mit der weitere Programme empfangen werden
-
 können, muss ausnahmsweise bewilligt werden, wenn das Interesse am Empfang der
 Programme das Interesse am Orts- und Landschaftsschutz überwiegt.
+
 Art. 54
 
 Datenschutz
@@ -1346,7 +1375,7 @@ Veranstalter, Weiterverbreiter und deren Beauftragte, die das Verhalten von Zuh�
 müssen die erhaltenen Angaben gegen den Zugriff durch Dritte schützen. Sie dürfen
 sie Dritten nur in einer Form bekannt geben, die keine Rückschlüsse auf einzelne
 Personen zulässt.
-Art. 5555
+Art. 5557
 
 Empfangsgebühren
 
@@ -1354,6 +1383,22 @@ Empfangsgebühren
 
 Behörde vorgängig melden. Er hat eine Empfangsgebühr zu bezahlen.
 2 Der Bundesrat setzt die Empfangsgebühr fest. Er berücksichtigt dabei:
+
+55
+56
+57
+
+20
+
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+SR 784.10
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
+
+Radio und Fernsehen – BG
+
+784.40
 
 a.
 
@@ -1371,25 +1416,13 @@ den Aufwand für die Frequenzverwaltung und -überwachung und den Aufwand für d
 3 Der Bundesrat regelt die Einzelheiten. Er kann die Erhebung der Empfangsgebüh-
 
 ren einer unabhängigen Organisation übertragen.
-
-55
-
-20
-
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
-
-Radio und Fernsehen – BG
-
-784.40
-
 4 Die mit der Erhebung der Empfangsgebühren betraute Stelle kann Personendaten
 
 für die Abklärung der Melde- und Gebührenpflicht bearbeiten. Sie kann auch Daten
 über die Gesundheit, über administrative oder strafrechtliche Sanktionen sowie
 Daten über Massnahmen der sozialen Hilfe bearbeiten, soweit dies für die Abklärung
 eines Gesuches um Befreiung von der Melde- oder Gebührenpflicht erforderlich
-ist.56
+ist.58
 
 6. Titel: Aufsicht und Berichterstattung
 1. Kapitel: Allgemeine Aufsicht
@@ -1397,7 +1430,7 @@ Art. 56
 1 Die zuständige Behörde wacht darüber, dass die Konzessionäre die einschlägigen
 
 internationalen Übereinkommen, dieses Gesetz, die Ausführungsvorschriften und die
-Konzession einhalten.57 Überwachungsmassnahmen, die sich auf Produktion und
+Konzession einhalten.59 Überwachungsmassnahmen, die sich auf Produktion und
 Vorbereitung der Programme beziehen, sowie reine Zweckmässigkeitskontrollen
 sind nicht zulässig.
 2 Veranstalter, die Gebührenanteile oder Finanzhilfen erhalten, müssen der Aufsichtsbehörde jährlich den Voranschlag und die Rechnung zur Genehmigung vorlegen und die Finanzplanung zur Kenntnis bringen. Der Finanzplan der SRG ist von
@@ -1407,16 +1440,13 @@ der Aufsichtsbehörde zu genehmigen.
 wirtschaftlichen Betriebsführung geführt wird. Sie berücksichtigt dabei branchenübliche Vergleichswerte.
 4 Die Aufsichtsbehörde kann die Eidgenössische Finanzkontrolle mit der Überprü-
 
-fung der Rechnungsführung beauftragen. Das Bundesgesetz vom 28. Juni 196758
+fung der Rechnungsführung beauftragen. Das Bundesgesetz vom 28. Juni 196760
 über die Eidgenössische Finanzkontrolle ist nicht anwendbar.
-5 Die zuständige Behörde beaufsichtigt die Einhaltung der technischen Rundfunkvorschriften. Die Bestimmungen des Fernmelderechts über Kontrolle und Störungen
-von Anlagen sind anwendbar.59
 
-56
-
-57
 58
+
 59
+60
 
 Eingefügt durch Ziff. VIII 2 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
@@ -1424,14 +1454,17 @@ Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kra
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
 SR 614.0
-Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (SR 784.10).
 
 21
 
 784.40
 
 Fernmeldeverkehr
+
+5 Die zuständige Behörde beaufsichtigt die Einhaltung der technischen Rundfunk-
+
+vorschriften. Die Bestimmungen des Fernmelderechts über Kontrolle und Störungen
+von Anlagen sind anwendbar.61
 
 2. Kapitel: Programmaufsicht
 1. Abschnitt: Ombudsstelle des Veranstalters
@@ -1476,32 +1509,38 @@ Tätigkeitsbericht.
 
 Geschäftsreglement regelt. Das Sekretariatspersonal wird vom Präsidenten der
 Beschwerdeinstanz nach Anhörung der übrigen Mitglieder angestellt. Für Stellung,
-Rechte und Pflichten des Sekretariatspersonals gilt die Beamtengesetzgebung des
-Bundes.
+
+61
 
 22
+
+Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 784.10).
 
 Radio und Fernsehen – BG
 
 784.40
+
+Rechte und Pflichten des Sekretariatspersonals gilt die Beamtengesetzgebung des
+Bundes.
 
 3. Abschnitt: Verfahren
 Art. 60
 
 Beanstandung
 
-1 Innert
+1 Innert 20 Tagen seit der Ausstrahlung kann jedermann eine Sendung bei der Om-
 
-20 Tagen seit der Ausstrahlung kann jedermann eine Sendung bei der
-Ombudsstelle des Veranstalters beanstanden. Bezieht sich die Beanstandung auf
-mehrere Sendungen, beginnt die Frist mit der Ausstrahlung der letzten beanstandeten
-Sendung. Die erste der beanstandeten Sendungen darf jedoch nicht länger als drei
-Monate vor der letzten zurückliegen.
-2 Die Beanstandung ist schriftlich einzureichen. In einer kurzen Begründung ist
+budsstelle des Veranstalters beanstanden. Bezieht sich die Beanstandung auf mehrere
+Sendungen, beginnt die Frist mit der Ausstrahlung der letzten beanstandeten Sendung. Die erste der beanstandeten Sendungen darf jedoch nicht länger als drei Monate vor der letzten zurückliegen.
+2 Die
+
+Beanstandung ist schriftlich einzureichen. In einer kurzen Begründung ist
 anzugeben, in welcher Hinsicht die gerügte Sendung mangelhaft sein soll.
-3 Die Ombudsstelle verzeichnet den Eingang der Beanstandung und benachrichtigt
-gleichzeitig den Veranstalter.
 
+3 Die Ombudsstelle verzeichnet den Eingang der Beanstandung und benachrichtigt
+
+gleichzeitig den Veranstalter.
 Art. 61
 
 Erledigung
@@ -1511,8 +1550,7 @@ Erledigung
 ten. Dabei kann sie insbesondere:
 a.
 
-die Angelegenheit mit dem Veranstalter besprechen oder ihm in leichten
-Fällen zur direkten Erledigung überweisen;
+die Angelegenheit mit dem Veranstalter besprechen oder ihm in leichten Fällen zur direkten Erledigung überweisen;
 
 b.
 
@@ -1528,8 +1566,9 @@ die Beteiligten über die Zuständigkeiten, das massgebende Recht und den
 Rechtsweg orientieren.
 
 2 Die Ombudsstelle hat keine Entscheidungs- oder Weisungsbefugnis.
-3 Spätestens 40 Tage nach Einreichung der Beanstandung orientiert die Ombudsstelle die Beteiligten schriftlich über die Ergebnisse ihrer Abklärungen und die Art
-der Erledigung der Beanstandung.
+3 Spätestens 40 Tage nach Einreichung der Beanstandung orientiert die Ombudsstelle
+die Beteiligten schriftlich über die Ergebnisse ihrer Abklärungen und die Art der
+Erledigung der Beanstandung.
 4 Im beiderseitigen Einverständnis kann mündliche Erledigung erfolgen.
 
 Art. 62
@@ -1540,7 +1579,15 @@ Beschwerde
 
 gegen die beanstandete Sendung bei der Beschwerdeinstanz schriftlich Beschwerde
 erhoben werden. Der Bericht der Ombudsstelle ist beizulegen.
-2 Die Beschwerde muss mit kurzer Begründung angeben, wodurch Programmbestimmungen dieses Gesetzes, seiner Ausführungsbestimmungen oder der Konzession verletzt worden sind.
+2 Die
+
+Beschwerde muss mit kurzer Begründung angeben, wodurch Programmbestimmungen dieses Gesetzes, seiner Ausführungsbestimmungen oder der Konzession verletzt worden sind.
+
+23
+
+784.40
+
+Fernmeldeverkehr
 
 Art. 63
 
@@ -1551,13 +1598,6 @@ Beschwerdebefugnis
 ist, wer im Beanstandungsverfahren vor der Ombudsstelle
 beteiligt war, mindestens 18 Jahre alt ist, über das Schweizerbürgerrecht oder als
 Ausländer über eine Niederlassungs- oder Aufenthaltsbewilligung verfügt und
-
-23
-
-784.40
-
-Fernmeldeverkehr
-
 a.
 
 eine Beschwerde einreicht, die von mindestens weiteren 20 Personen unterzeichnet ist, die ebenfalls beschwerdebefugt wären, wenn sie selber an die
@@ -1582,12 +1622,12 @@ Schriftenwechsel; Feststellung des Sachverhalts
 1 Ist die Beschwerde nicht offensichtlich unzulässig oder unbegründet, so lädt der
 
 Präsident den Veranstalter zur Stellungnahme ein.
-2 Die Beschwerdeinstanz kann unter Hinweis auf Artikel 7160 den Beschwerdefüh-
+2 Die Beschwerdeinstanz kann unter Hinweis auf Artikel 7162 den Beschwerdefüh-
 
 rer, den Veranstalter, seine Mitarbeiter sowie Dritte vorladen, anhören und zur Herausgabe von Akten verpflichten.
 3 Die Beschwerdeinstanz kann die Behandlung einer Beschwerde ablehnen oder sis-
 
-tieren, soweit zivil- oder strafrechtliche Rechtsbehelfe offenstehen oder unbenützt
+tieren, soweit zivil- oder strafrechtliche Rechtsbehelfe offen stehen oder unbenützt
 geblieben sind.
 Art. 65
 
@@ -1595,7 +1635,7 @@ Entscheid, Weiterziehung
 
 1 Die Beschwerdeinstanz stellt in ihrem Entscheid fest, ob Programmbestimmungen
 
-einschlägiger internationaler Übereinkommen, dieses Gesetzes, seiner Ausführungsvorschriften oder der Konzession verletzt worden sind.61
+einschlägiger internationaler Übereinkommen, dieses Gesetzes, seiner Ausführungsvorschriften oder der Konzession verletzt worden sind.63
 2 Entscheide
 
 der Beschwerdeinstanz können mit Verwaltungsgerichtsbeschwerde
@@ -1608,13 +1648,12 @@ Verfahrenskosten
 2 Für mutwillige Beschwerden können Verfahrenskosten auferlegt werden. Sie rich-
 
 ten sich nach der Gesetzgebung über das Verwaltungsverfahren.
-
-60
-61
+62
+63
 
 24
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes [GVG] – SR 171.11)
+Berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes [GVG] – AS 1974 1051)
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
 
@@ -1645,11 +1684,13 @@ dem Departement beantragen, die Konzession durch Auflagen zu ergänzen,
 einzuschränken, zu suspendieren oder zu widerrufen.
 
 2 Stellt die Unabhängige Beschwerdeinstanz eine Rechtsverletzung fest, so teilt sie
+
 dies dem Veranstalter mit. Dieser trifft innert angemessener Frist die geeigneten
 Vorkehren, um die Rechtsverletzung zu beheben und in Zukunft gleiche oder ähnliche Rechtsverletzungen zu vermeiden. Er teilt der Unabhängigen Beschwerdeinstanz mit, welche Vorkehren er getroffen hat.
-3 Hat der Veranstalter innert angemessener Frist keine oder keine genügenden Vorkehren getroffen, dann kann die Unabhängige Beschwerdeinstanz dem Departement
-beantragen, geeignete Massnahmen nach Absatz 1 Buchstabe c zu verfügen.
+3 Hat der Veranstalter innert angemessener Frist keine oder keine genügenden Vor-
 
+kehren getroffen, dann kann die Unabhängige Beschwerdeinstanz dem Departement
+beantragen, geeignete Massnahmen nach Absatz 1 Buchstabe c zu verfügen.
 Art. 68
 
 Berichterstattung
@@ -1657,8 +1698,9 @@ Berichterstattung
 1 Der Veranstalter muss seine allgemeinen Geschäftsbedingungen, Reglemente für
 
 Werbung und Zuwendungen Dritter sowie seinen Geschäftsbericht, die Erfolgsrechnung und die Bilanz öffentlich zugänglich halten.
-2 Das Departement kann von den Konzessionären unentgeltlich weitere Informationen, Dokumentationen und Statistiken verlangen, soweit:
+2 Das Departement kann von den Konzessionären unentgeltlich weitere Informatio-
 
+nen, Dokumentationen und Statistiken verlangen, soweit:
 a.
 
 dies notwendig ist, um die Situation der Konzessionäre richtig beurteilen zu
@@ -1669,8 +1711,9 @@ b.
 deren systematische Zusammenfassung und allgemeine Zugänglichkeit im
 öffentlichen Interesse liegt.
 
-3 Das Departement kann eine nachgeordnete Behörde ermächtigen, weitere Vorschriften zu erlassen und Forschungsaufträge zu erteilen.
+3 Das Departement kann eine nachgeordnete Behörde ermächtigen, weitere Vor-
 
+schriften zu erlassen und Forschungsaufträge zu erteilen.
 Art. 69
 
 Auskunft und Aufzeichnungen
@@ -1680,6 +1723,7 @@ Auskunft und Aufzeichnungen
 men der allgemeinen Aufsicht oder Programmaufsicht ein Sachverhalt abgeklärt
 wird.
 2 Der Veranstalter muss alle Sendungen aufzeichnen und die Aufzeichnungen sowie
+
 die einschlägigen Materialien und Unterlagen während mindestens vier Monaten
 aufbewahren. Wird innert dieser Frist gegen eine oder mehrere Sendungen eine
 
@@ -1696,7 +1740,7 @@ zum Abschluss des Verfahrens.
 Bundesrat kann vorschreiben, dass Aufzeichnungen wertvoller Sendungen
 einer nationalen Institution unentgeltlich zur Aufbewahrung überlassen werden.
 
-4 Artikel 16 des Verwaltungsverfahrensgesetzes62 ist anwendbar.
+4 Artikel 16 des Verwaltungsverfahrensgesetzes64 ist anwendbar.
 
 7. Titel: Strafbestimmungen
 Art. 70
@@ -1720,19 +1764,18 @@ falsche Angaben macht;
 c.
 
 wiederholt oder in schwerer Weise Programmvorschriften, die in einschlägigen internationalen Übereinkommen, in diesem Gesetz, in den Ausführungsvorschriften oder in der Konzession enthalten sind, verletzt, und sofern die
-unabhängige Beschwerdeinstanz eine Bestrafung beantragt.63
+unabhängige Beschwerdeinstanz eine Bestrafung beantragt.65
 
 2 Mit Busse bis zu 50 000 Franken wird bestraft, wer:
 
-62
-63
+64
+65
 
 26
 
 a.
 
-wiederholt oder in schwerer Weise Vorschriften über die Werbung und
-Zuwendungen Dritter verletzt, die in einschlägigen internationalen Übereinkommen, in diesem Gesetz, in den Ausführungsvorschriften oder in der
+wiederholt oder in schwerer Weise Vorschriften über die Werbung und Zuwendungen Dritter verletzt, die in einschlägigen internationalen Übereinkommen, in diesem Gesetz, in den Ausführungsvorschriften oder in der
 Konzession enthalten sind;
 
 b.
@@ -1745,8 +1788,7 @@ ohne Konzession Programme veranstaltet;
 
 d.
 
-in anderen als den in Absatz 1 Buchstabe c oder Absatz 2 Buchstabe a
-erwähnten Fällen die Konzession zur Veranstaltung von Programmen wiederholt oder in schwerer Weise verletzt;
+in anderen als den in Absatz 1 Buchstabe c oder Absatz 2 Buchstabe a erwähnten Fällen die Konzession zur Veranstaltung von Programmen wiederholt oder in schwerer Weise verletzt;
 
 e.
 
@@ -1766,7 +1808,7 @@ Radio und Fernsehen – BG
 g.
 
 gegen die Pflicht zur Verbreitung (Art. 47 Abs. 1), zur Weiterverbreitung
-(Art. 42 Abs. 2), zur Programmplazierung (Art. 42 Abs. 6) oder die Pflicht
+(Art. 42 Abs. 2), zur Programmplatzierung (Art. 42 Abs. 6) oder die Pflicht
 verstösst, ausländische Programme nicht oder nur eingeschränkt weiterzuverbreiten (Art. 48);
 
 h.
@@ -1777,7 +1819,7 @@ anderes Programm vollständig oder in wesentlichen Teilen zu verbreiten
 
 i.
 
-gegen die Datenschutzbestimmungen (Art. 54) verstösst.64
+gegen die Datenschutzbestimmungen (Art. 54) verstösst.66
 
 3 Mit Busse bis zu 100 000 Franken wird bestraft, wer ein Konzessionsverfahren
 
@@ -1790,8 +1832,8 @@ Art. 71
 Ungehorsam
 
 Wer auf andere Weise trotz Mahnung und Hinweis auf die Strafdrohung dieses Artikels einer Vorschrift dieses Gesetzes, der Ausführungsvorschriften, der Konzession
-oder einer auf Grund einer solchen Vorschrift getroffenen amtlichen Verfügung
-nicht nachkommt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
+oder einer auf Grund einer solchen Vorschrift getroffenen amtlichen Verfügung nicht
+nachkommt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
 Art. 72
 
 Sendeeinrichtungen ausserhalb nationaler Hoheitsgebiete
@@ -1803,8 +1845,7 @@ bestraft, wenn seine Sendungen:
 a.
 
 in Vertragsstaaten des europäischen Übereinkommens vom 22. Januar
-196565 zur Verhütung von Rundfunksendungen von Stationen ausserhalb
-nationaler Hoheitsgebiete empfangen werden sollen oder können, oder
+196567 zur Verhütung von Rundfunksendungen von Stationen ausserhalb nationaler Hoheitsgebiete empfangen werden sollen oder können, oder
 
 b.
 
@@ -1819,14 +1860,14 @@ Verfolgende und urteilende Behörde
 
 1 Verfolgende und urteilende Verwaltungsbehörde im Sinne des Verwaltungsstraf-
 
-rechtsgesetzes vom 22. März 197466 ist das Departement.
+rechtsgesetzes vom 22. März 197468 ist das Departement.
 2 Es kann die Verfolgung und Beurteilung bestimmter Widerhandlungen nachgeord-
 
 neten Verwaltungseinheiten übertragen.
 
-64
-65
 66
+67
+68
 
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
@@ -1858,47 +1899,46 @@ die Konstituierung internationaler Veranstalter;
 
 c.
 
-die Grundlagen der Zusammenarbeit im Bereich der Programme.67
+die Grundlagen der Zusammenarbeit im Bereich der Programme.69
 
 2bis Er kann den Abschluss internationaler Verträge technischen oder administrativen
-
 Inhalts dem zuständigen Departement übertragen. Dieses kann seine Befugnis einer
-von ihm bezeichneten Behörde übertragen.68
-3 Zuständiges Departement ist das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation69.
+von ihm bezeichneten Behörde übertragen.70
+3 Zuständiges Departement ist das Eidgenössische Departement für Umwelt, Ver-
 
+kehr, Energie und Kommunikation71.
 Art. 75
 
 Aufhebung und Änderung bisherigen Rechts
 
 1. Es werden aufgehoben:
 
-67
-68
 69
 70
 71
 72
 73
+74
+75
 
 28
 
 a.
 
 die Artikel 41a und 41b des Telegrafen- und Telefonverkehrsgesetzes vom
-14. Oktober 192270;
+14. Oktober 192272;
 
 b.
 
-der Bundesbeschluss vom 21. Juni 198571 über das schweizerische Kurzwellenradio;
+der Bundesbeschluss vom 21. Juni 198573 über das schweizerische Kurzwellenradio;
 
 c.
 
-der Bundesbeschluss vom 7. Oktober 198372 über die unabhängige
-Beschwerdeinstanz für Radio und Fernsehen.
+der Bundesbeschluss vom 7. Oktober 198374 über die unabhängige Beschwerdeinstanz für Radio und Fernsehen.
 
 d.
 
-der Bundesbeschluss vom 18. Dezember 198773 über den Satellitenrundfunk.
+der Bundesbeschluss vom 18. Dezember 198775 über den Satellitenrundfunk.
 
 Fassung gemäss Anhang Ziff. 4 des Fernmeldegesetzes vom 30. April 1997, in Kraft seit
 1. Jan. 1998 (SR 784.10).
@@ -1915,18 +1955,18 @@ Radio und Fernsehen – BG
 
 784.40
 
-2. Das Telegrafen- und Telefonverkehrsgesetz vom 14. Oktober 192274 wird wie
+2. Das Telegrafen- und Telefonverkehrsgesetz vom 14. Oktober 192276 wird wie
 folgt geändert:
 Art. 44 Abs. 1
 ...
 Art. 45 Abs. 1
 ...
-3. Das Verwaltungsverfahrensgesetz75 wird wie folgt geändert:
+3. Das Verwaltungsverfahrensgesetz77 wird wie folgt geändert:
 Art. 3 Bst. ebis
 ...
-4. Das Bundesrechtspflegegesetz76 wird wie folgt geändert:
-Art. 99 Bst. k77
-Art. 105 Abs. 278
+4. Das Bundesrechtspflegegesetz78 wird wie folgt geändert:
+Art. 99 Bst. k79
+Art. 105 Abs. 280
 ...
 Art. 76
 
@@ -1936,27 +1976,30 @@ Art. 76
 
 oder bis zum nächstmöglichen Kündigungstermin weiter.
 2 Die Konzessionsbehörde kann bestehende Konzessionen und Erlaubnisse längstens
+
 bis fünf Jahre nach Inkrafttreten dieses Gesetzes verlängern.
 3 Direkt anwendbare Vorschriften, welche die Befugnisse der Konzessionäre und der
+
 Inhaber einer Erlaubnis erweitern, sind nach dem Inkrafttreten dieses Gesetzes sofort
 anwendbar.
-4 Artikel 41 Absatz 3 Buchstabe b tritt erst fünf Jahre nach Inkrafttreten dieses
-Gesetzes in Kraft.
+4 Artikel 41 Absatz 3 Buchstabe b tritt erst fünf Jahre nach Inkrafttreten dieses Ge-
+
+setzes in Kraft.
 5 Das Departement kann während fünf Jahren nach Inkrafttreten der Änderung vom
 
-30. April 199779 Weisungen erteilen über die Verbreitung der Programme der SRG:
-74
-75
+30. April 199781 Weisungen erteilen über die Verbreitung der Programme der SRG:
 76
 77
 78
 79
+80
+81
 
 [BS 7 867; AS 1970 706 Ziff. II 2, 1974 1857 Anhang Ziff. 18, 1976 1937,
 1979 1170 Ziff. V. AS 1992 581 Art. 62 Ziff. 1]
 SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 173.110
-Gestrichen von der Redaktionskommission der BVers (Art. 33 GVG – SR 171.11).
+Gestrichen von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
 Diese Bestimmung ist gegenstandslos. Anwendbar ist Art. 105 Abs. 2 in der Fassung vom
 4. Okt. 1991 (AS 1992 288).
 AS 1997 2207
@@ -1969,18 +2012,18 @@ Fernmeldeverkehr
 
 a.
 
-an die SRG, zum Schutz berechtigter Interessen der Telecom PTT80, sofern
+an die SRG, zum Schutz berechtigter Interessen der Telecom PTT82, sofern
 sie ihre eigene Entwicklung nicht bremsen;
 
 b.
 
-an die Telecom PTT81, zur Gewährleistung der Versorgung mit Programmen
-der SRG nach Artikel 27.82
+an die Telecom PTT83, zur Gewährleistung der Versorgung mit Programmen
+der SRG nach Artikel 27.84
 
-6 Der Bundesrat kann die Telecom PTT83 verpflichten, die Empfangsgebühren nach
+6 Der Bundesrat kann die Telecom PTT85 verpflichten, die Empfangsgebühren nach
 
 Artikel 55 nach Inkrafttreten der Änderung vom 30. April 1997 noch während fünf
-Jahren zu erheben.84
+Jahren zu erheben.86
 Art. 77
 
 Referendum und Inkrafttreten
@@ -1988,14 +2031,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 199285
+Datum des Inkrafttretens: 1. April 199287
 
-80
-81
 82
 83
 84
 85
+86
+87
 
 30
 
