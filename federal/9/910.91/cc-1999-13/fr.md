@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20020601-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,10 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 11 juin 2002)
+du 7 décembre 1998 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1;
-vu l’art. 68, al. 1, de la loi du 20 mars 1959 sur le blé2,
+vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
 arrête:
 
 Chapitre 1
@@ -29,8 +28,9 @@ Chapitre 1
 Champ d’application et objet
 
 Art. 1
-1 Les notions définies dans la présente ordonnance s’appliquent à la loi du 29 avril
-1998 sur l’agriculture et à la loi du 20 mars 1959 sur le blé ainsi qu’aux ordonnances qui en découlent.
+1 Les notions définies dans la présente ordonnance s’appliquent à la LAgr et aux or-
+
+donnances qui en découlent. 3
 2 L’ordonnance règle en outre la procédure à suivre en matière de:
 
 a.
@@ -55,36 +55,43 @@ Exploitant
 
 sonnes, qui gère une exploitation pour son compte et à ses risques et périls.
 2 Lorsqu’un exploitant gère plusieurs unités de production, celles-ci sont considérées
+
 comme une exploitation.
 3 Les conjoints et les concubins qui gèrent séparément plusieurs unités de production
+
 sont considérés comme un seul exploitant.
-4 Le producteur de denrées visées au titre 2 de la loi du 29 avril 1998 sur
-l’agriculture, est réputé exploitant.
+4 Le producteur de denrées visées au titre 2 de la LAgr, est réputé exploitant.
 
 RO 1999 62
 RS 910.1
-RS 916.111.0
-
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+3
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 1
 2
 
 1
 
 910.91
+Art. 34
 
 Agriculture
 
-Art. 3
+Unité de main-d’œuvre standard
 
-Unités de main-d’œuvre standard
+1 L’unité de main-d’œuvre standard (UMOS) sert à saisir les besoins en travail de
 
-Les unités de main-d’œuvre standard (UMOS) sont calculées selon les facteurs suivants:
+toute l’exploitation à l’aide de facteurs standardisés.
+2 Les unités de main-d’œuvre standard sont calculées selon les facteurs suivants:
+
 a.
 
 Surface agricole utile, SAU (art. 14)
 1. SAU sans les cultures spéciales (art. 15)
-0.035 UMOS par ha
-2. cultures spéciales sans les surfaces viticoles en 0.40 UMOS par ha
+0.028 UMOS par ha
+2. cultures spéciales sans les surfaces viticoles en 0.30 UMOS par ha
 forte pente et en terrasses
 3. surfaces viticoles en forte pente et en terrasses 1.00 UMOS par ha
 
@@ -93,43 +100,55 @@ b.
 Animaux de rente (art. 27)
 1. vaches laitières, brebis laitières et chèvres
 laitières
-2. porcs à l’engrais, porcs de renouvellement de
-plus de 25 kg et porcelets sevrés
+2. porcs à l’engrais, porcs de renouvellement
+de plus de 25 kg et porcelets sevrés
 3. porcs d’élevage
 4. autres animaux de rente
 
 c.
 
+0.043 UMOS par UGB
+0.007 UMOS par UGB
+0.04 UMOS par UGB
+0.03 UMOS par UGB
+
 Suppléments
-1. terrains en pente dans la région de
-montagne et des collines
-2. culture biologique
-3. arbres fruitiers haute-tige
+1. terrains en pente dans la région de montagne
+0.015 UMOS par ha
+et des collines (18 à 35 % de déclivité)
+2. terrains en forte pente dans la région de mon- 0.03 UMOS par ha
+tagne et des collines (plus de 35 % de déclivité)
+3. culture biologique
+facteurs let. a majorés
+de 20 %
+4. arbres fruitiers haute-tige
+0.001 UMOS par arbre
 
 Art. 4
-
-0.05 UMOS par UGB
-0.01 UMOS par UGB
-0.02 UMOS par UGB
-0.04 UMOS par UGB
-
-0.02 UMOS par ha
-facteurs let. a majorés de 20%
-0.01 UMOS par 10 arbres
 
 Utilisateur de lait
 
 1 Par utilisateur de lait, on entend une personne physique ou morale, ou une société
 
 de personnes, qui achète du lait aux producteurs, le revend à des tiers ou le transforme en produits laitiers.
-2 Sont également réputés utilisateurs de lait, le vendeur sans intermédiaire et l’utilisateur achetant du lait ou des composants de lait à d’autres utilisateurs pour fabriquer des produits laitiers.
+2 Sont également réputés utilisateurs de lait, le vendeur sans intermédiaire et l’utili-
 
+sateur achetant du lait ou des composants de lait à d’autres utilisateurs pour fabriquer des produits laitiers.
 Art. 5
 
 Vendeur sans intermédiaire
 
 Par vendeur sans intermédiaire, on entend un producteur qui vend directement ses
 produits à l’utilisateur dans l’exploitation.
+
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+Terminologie agricole
 
 Section 2
 
@@ -139,9 +158,9 @@ Art. 6
 
 Exploitation
 
-1 Par exploitation, on entend une entreprise agricole qui:
+910.91
 
-2
+1 Par exploitation, on entend une entreprise agricole qui:
 
 a.
 
@@ -152,12 +171,7 @@ b.
 
 comprend une ou plusieurs unités de production;
 
-Terminologie agricole
-
-c.
-
-est autonome sur le plan juridique;
-
+c.5 est autonome sur les plans juridique, économique, organisationnel et financier et est indépendante d’autres exploitations;
 d.
 
 dispose de son propre résultat d’exploitation, et
@@ -166,23 +180,43 @@ e.
 
 est exploitée toute l’année.
 
-910.91
+2 Par unité de production, on entend un ensemble de terres, de bâtiments et d’instal-
 
-2 Par
-
-unité de production, on entend un ensemble de terres, de bâtiments et
-d’installations que les limites désignent visiblement comme tel et dans lequel sont
-occupées une ou plusieurs personnes.
-
+lations que les limites désignent visiblement comme tel, qui est séparé d’autres unités de production et dans lequel sont occupées une ou plusieurs personnes.6
 3 On considère comme centre d’exploitation d’une entreprise comprenant plus d’une
+
 unité de production le lieu où se trouve le bâtiment principal ou celui où s’exercent
 les activités économiques principales.
+4 La condition stipulée à l’al. 1, let. c, n’est notamment pas remplie lorsque:
+
+a.
+
+l’exploitant ne peut prendre de décisions concernant la gestion de son
+exploitation, indépendamment des exploitants d’autres entreprises agricoles
+au sens de l’al. 1;
+
+b.
+
+l’exploitant d’une autre entreprise agricole au sens de l’al. 1, ou ses associés,
+sociétaires, actionnaires ou représentants, détiennent une part de 25 % ou
+plus du capital de l’exploitation, ou
+
+c.
+
+les travaux à effectuer dans l’exploitation sont exécutés en majeure partie par
+d’autres exploitations sans qu’une communauté au sens des art. 10 ou 12 soit
+reconnue.7
 
 Art. 7
 
 Exploitation de pâturage
 
 Par exploitation de pâturage, on entend une exploitation au sens de l’art. 6 qui:
+
+5
+6
+7
+
 a.
 
 comprend une surface agricole utile (art. 14) et une surface d’estivage
@@ -192,11 +226,27 @@ b.
 
 dans laquelle le berger:
 1. habite toute l’année;
-2. garde, durant toute l’année, ses propres animaux, et
-3. garde, durant l’estivage, principalement des animaux de tiers, moyennant rémunération.
+
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+3
+
+910.91
+
+Agriculture
+
+2.
+3.
 
 Art. 8
 
+garde, durant toute l’année, ses propres animaux, et
+garde, durant l’estivage, principalement des animaux de tiers, moyennant rémunération.
 Exploitation de pâturages communautaires
 
 Par exploitation de pâturages communautaires, on entend une entreprise agricole
@@ -240,19 +290,8 @@ d.
 
 comprend des bâtiments ou des installations nécessaires à l’estivage;
 
-e.3 est exploitée durant l’estivage, et
-3
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1378).
-
-3
-
-910.91
-
+e.8 est exploitée durant l’estivage, et
 f.
-
-Agriculture
 
 ne dépend pas d’autres exploitations d’estivage.
 
@@ -275,10 +314,24 @@ b.
 
 les exploitations ont été gérées de manière autonome pendant les trois années précédant le regroupement en communauté;
 
-c.
+c.9 au moment de constituer la communauté, chaque exploitation atteint au
+moins le besoin minimal en travail selon l’art. 18 de l’ordonnance du
+7 décembre 1998 sur les paiements directs10;
+8
+9
+10
 
-au moment de constituer la communauté, les exploitations ont chacune un
-besoin en travail de 0,3 UMOS au moins;
+4
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1378).
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 910.13
+
+Terminologie agricole
+
+910.91
 
 d.
 
@@ -305,68 +358,92 @@ la communauté tient une comptabilité indiquant le résultat d’exploitation e
 sa répartition entre les membres.
 
 2 Les personnes physiques ou les sociétés de personnes qui exploitent l’entreprise
+
 d’une société par actions, d’une société en commandite ou d’une société à responsabilité limitée sont admises comme membre d’une communauté d’exploitation si:
 a. elles ont une participation majoritaire à ladite société;
 b. l’entreprise exploitée constitue l’essentiel des actifs de la société, et
 c. la société, ses actionnaires ou ses associés ne participent pas à une autre exploitation ou à une autre communauté d’exploitation.
-3 En dérogation à l’al. 1, let. b, le délai de trois ans n’est pas valable pour les exploitations qui ont été affermées par parcelles en vertu d’une autorisation accordée
-selon l’art. 31, al. 2, let. e, de la loi fédérale du 4 octobre 1985 sur le bail à ferme
-agricole4 (LBFA) ou qui, avant le regroupement, faisaient déjà partie d’une communauté d’exploitation.
+3 En dérogation à l’al. 1, let. b, le délai de trois ans n’est pas valable pour les exploi-
+
+tations qui ont été affermées par parcelles en vertu d’une autorisation accordée selon
+l’art. 31, al. 2, let. e, de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole11 (LBFA) ou qui, avant le regroupement, faisaient déjà partie d’une communauté d’exploitation.
 4 La communauté d’exploitation est considérée comme une seule exploitation.
 
-4
+Art. 1112
 
-4
+Unité d’élevage
+
+1 Par unités d’élevage, on entend les exploitations selon l’art. 6, les exploitations de
+
+pâturage, les exploitations de pâturages communautaires et d’estivage, ainsi que les
+communautés d’exploitation et les communautés partielles d’exploitation qui gardent des animaux de rente.
+2 Une unité d’élevage comprend un ou plusieurs effectifs au sens de l’art. 6, let. p, de
+
+l’ordonnance du 27 juin 1995 sur les épizooties13.
+3 Pour les exploitations qui gardent des animaux dans le cadre d’une communauté
+
+partielle d’exploitation, il existe au moins une unité d’élevage par exploitation.
+4 Est réputé détenteur d’animaux l’exploitant au sens de l’art. 2.
+
+11
+12
+13
 
 RS 221.213.2
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 916.401
 
-Terminologie agricole
-
-Art. 11
+5
 
 910.91
 
-Communauté d’élevage
+Agriculture
 
-1 Par communauté d’élevage, on entend la collaboration entre deux ou plusieurs ex-
+Art. 1214
 
-ploitations répondant aux conditions suivantes:
+Communauté partielle d’exploitation
+
+1 Par communauté partielle d’exploitation, on entend la collaboration entre deux ou
+
+plusieurs exploitations répondant aux conditions suivantes:
 a.
 
-plusieurs exploitants gardent ensemble les animaux de rente;
+plusieurs exploitations gardent ensemble des animaux de rente ou gèrent en
+commun une partie de leurs branches d’exploitation;
 
 b.
+
+les exploitations ont été gérées de manière autonome pendant les trois
+années précédant le regroupement en communauté;
+
+c.
 
 les exploitations ou les centres d’exploitation sont éloignés, par la route, de
 15 km au maximum;
 
-c.
-
-les exploitations ont été gérées de manière autonome pendant les trois années précédant le regroupement en communauté;
-
 d.
 
-la collaboration et la répartition des animaux sont réglées par un contrat;
+les membres de la communauté travaillent dans leur exploitation et pour la
+communauté;
 
 e.
 
-les membres de la communauté travaillent dans leur exploitation, et
+la collaboration et la répartition des surfaces et/ou des animaux sont réglées
+dans un contrat fixé par écrit;
 
 f.
 
-la communauté a désigné le membre chargé de la représenter.
+un compte séparé est tenu pour les branches d’exploitation gérées en commun, et
 
-2 En dérogation à l’al. 1, let. c, le délai de trois ans n’est pas valable pour les ex-
+g.
+
+la communauté a désigné un membre chargé de la représenter.
+
+2 En dérogation à l’al. 1, let. b, le délai de trois ans n’est pas valable pour les ex-
 
 ploitations qui ont été affermées par parcelles en vertu d’une autorisation accordée
-selon l’art. 31, al. 2, let. e, de la loi fédérale du 4 octobre 1985 sur le bail à ferme
-agricole5 (LBFA) ou qui, avant la collaboration, faisaient déjà partie d’une communauté d’exploitation.
-Art. 12
-
-Reconnaissance
-
-Les exploitations, les exploitations de pâturages communautaires, de pâturage et
-d’estivage ainsi que les communautés d’exploitation et d’élevage doivent être reconnues par l’autorité cantonale compétente.
+selon l’art. 31, al. 2, let. e, LBFA15 ou qui, avant la collaboration, faisaient déjà partie d’une communauté d’exploitation.
 
 Section 3
 
@@ -378,7 +455,10 @@ Surface de l’exploitation (SE)
 
 La surface de l’exploitation comprend:
 
-5
+14
+15
+
+6
 
 a.
 
@@ -402,19 +482,20 @@ e.
 les surfaces non agricoles telles que les gravières et les carrières ainsi que les
 cours et les plans d’eau.
 
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 RS 221.213.2
 
-5
-
-910.91
-
-Agriculture
+Terminologie agricole
 
 Art. 14
 
+910.91
+
 Surface agricole utile (SAU)
 
-Par surface agricole utile, on entend la superficie d’une exploitation qui est affectée
+1 Par surface agricole utile, on entend la superficie d’une exploitation qui est affectée
+
 à la production végétale, à l’exclusion des surfaces d’estivage (art. 24), dont
 l’exploitant dispose pendant toute l’année. La SAU comprend:
 a.
@@ -435,13 +516,24 @@ les surfaces de cultures pérennes;
 
 e.
 
-les surfaces cultivées toute l’année sous abri (serres, tunnels, chassis);
+les surfaces cultivées toute l’année sous abri (serres, tunnels, châssis);
 
 f.
 
 les surfaces sur lesquelles se trouvent des haies, des bosquets et des berges
-boisées qui, conformément à la loi du 4 octobre 1991 sur les forêts6, ne font
+boisées qui, conformément à la loi du 4 octobre 1991 sur les forêts16, ne font
 pas partie de celle-ci.
+
+2 Ne font pas partie de la surface agricole utile les surfaces à litière qui:
+
+a.
+
+sont situées dans la région d’estivage, ou
+
+b.
+
+font partie d’exploitations d’estivage ou d’exploitations de pâturages
+communautaires. 17
 
 Art. 15
 
@@ -452,8 +544,8 @@ Cultures spéciales
 petits fruits, les légumes (hormis les légumes de conserve) et le tabac, ainsi que les
 plantes médicinales et aromatiques.
 2 Les cultures spéciales sont aménagées sur les surfaces mentionnées à l’art. 14, let.
-a, d et e.
 
+a, d et e.
 Art. 16
 
 Exclusion de surfaces de la SAU
@@ -462,6 +554,9 @@ Exclusion de surfaces de la SAU
 
 pas l’exploitation agricole.
 2 L’affectation principale d’une surface n’est pas l’exploitation agricole lorsque:
+
+16
+17
 
 a.
 
@@ -474,6 +569,16 @@ le rendement de l’utilisation agricole est plus faible que celui d’une utili
 c.
 
 la fonction d’entretien est prédominante.
+
+RS 921.0
+Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+7
+
+910.91
+
+Agriculture
 
 3 Les terrains à bâtir équipés et les surfaces comprises dans les terrains de golf et de
 
@@ -488,20 +593,10 @@ Surfaces à l’étranger
 1 Les surfaces exploitées à l’étranger sont comptées dans la surface agricole utile de
 
 l’exploitation si:
-6
-
-6
-
-RS 921.0
-
-Terminologie agricole
-
-910.91
-
 a.
 
 elles sont situées dans la zone limitrophe étrangère définie à l’art. 28 de la
-loi fédérale du 1er octobre sur les douanes7;
+loi fédérale du 1er octobre sur les douanes18;
 
 b.
 
@@ -514,8 +609,11 @@ le centre de l’exploitation est situé dans la zone limitrophe suisse.
 
 2 Par surfaces cultivées par tradition, on entend les surfaces exploitées sans interrup-
 
-tion au moins depuis le 1er mai 1984 par des producteurs domiciliés dans la zone limitrophe suisse.
-3 Lorsqu’une surface cultivée à l’étranger par tradition est cédée, elle peut être remplacée par une surface d’étendue égale, même si celle-ci n’y est pas cultivée par tradition, à condition que la première ne soit pas reprise par un producteur gérant une
+tion au moins depuis le 1er mai 1984 par des producteurs domiciliés dans la zone
+limitrophe suisse.
+3 Lorsqu’une surface cultivée à l’étranger par tradition est cédée, elle peut être rem-
+
+placée par une surface d’étendue égale, même si celle-ci n’y est pas cultivée par tradition, à condition que la première ne soit pas reprise par un producteur gérant une
 exploitation dans la zone limitrophe suisse.
 4 Les cantons tiennent un registre des surfaces exploitées par tradition à l’étranger.
 
@@ -528,10 +626,12 @@ Terres assolées
 ment). Elles se composent des terres ouvertes et des prairies artificielles.
 2 Par terres ouvertes, on entend les surfaces affectées à des cultures annuelles des
 
-champs, à la culture de légumes et de baies annuels ou à celle de plantes aromatiques et médicinales annuelles. Les jachères florales et tournantes font partie des terres ouvertes.
+champs, à la culture de légumes et de baies annuels ou à celle de plantes aromatiques
+et médicinales annuelles. Les jachères florales et tournantes font partie des terres
+ouvertes.
 3 Par prairies artificielles, on entend les prairies ensemencées qui sont exploitées
-pendant un cycle de végétation au moins dans le cadre de l’assolement.
 
+pendant un cycle de végétation au moins dans le cadre de l’assolement.
 Art. 19
 
 Surfaces herbagères permanentes
@@ -540,33 +640,33 @@ Surfaces herbagères permanentes
 
 nées et d’herbacées situées en dehors des surfaces d’estivage (art. 24). Elles existent
 sous la forme de prairies et de pâturages depuis plus de cinq ans.
-2 Par prairies permanentes, on entend les surfaces qui sont fauchées au moins une
-fois par an pour la production de fourrages.
-3 Par pâturages permanents, on entend les surfaces servant exclusivement au pacage
-du bétail. Les parties embroussaillées ou improductives ne sont pas imputables à ces
-surfaces. En revanche, les surfaces de pâturages boisés servant au pacage sont imputables s’il ne s’agit pas de surfaces d’estivage.
-4 Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements
-boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du
-30 novembre 1992 sur les forêts8.
-5 Les prairies de fauche situées dans la région d’estivage font partie des surfaces
-herbagères permanentes si:
-7
+
+18
+
 8
 
 RS 631.0
-RS 921.01
-
-7
 
 910.91
 
-Agriculture
+Terminologie agricole
 
-a.
+2 Par prairies permanentes, on entend les surfaces qui sont fauchées au moins une
 
-elles sont fauchées chaque année et que ce mode d’utilisation répond à une
-longue tradition, et
+fois par an pour la production de fourrages.
+3 Par pâturages permanents, on entend les surfaces servant exclusivement au pacage
 
+du bétail. Les parties embroussaillées ou improductives ne sont pas imputables à ces
+surfaces. En revanche, les surfaces de pâturages boisés servant au pacage sont imputables s’il ne s’agit pas de surfaces d’estivage.
+4 Les pâturages boisés sont des surfaces sur lesquelles alternent des peuplements
+
+boisés et des pâturages sans couvert au sens de l’art. 2 de l’ordonnance du
+30 novembre 1992 sur les forêts19.
+5 Les prairies de fauche situées dans la région d’estivage font partie des surfaces
+
+herbagères permanentes si:
+a.20 elles sont fauchées chaque année et que ce mode d’utilisation répond à une
+longue tradition ininterrompue, et
 b.
 
 le fourrage grossier récolté
@@ -582,10 +682,11 @@ l’exploitation
 
 pour
 
-6 Les surfaces qui ne sont pas fauchées chaque année, mais qui remplissent les conditions définies à l’al. 5 pour les prairies de fauche situées dans la région d’estivage,
+6 Les surfaces qui ne sont pas fauchées chaque année, mais qui remplissent les con-
+
+ditions définies à l’al. 5 pour les prairies de fauche situées dans la région d’estivage,
 font également partie des surfaces herbagères permanentes, pour autant qu’elles
 soient effectivement utilisées et si:
-
 a.
 
 elles forment un ensemble de 20 ares au moins;
@@ -608,12 +709,15 @@ Art. 21
 Surfaces à litière
 
 Par surfaces à litière, on entend les surfaces cultivées d’une manière extensive et situées dans des lieux humides et marécageux, qui sont fauchées une fois par an au
-plus et tous les trois ans au moins, et dont la récolte n’est utilisée qu'exceptionnellement comme fourrage dans l’exploitation.
+plus et tous les trois ans au moins, et dont la récolte n’est utilisée qu’exceptionnellement comme fourrage dans l’exploitation.
 Art. 22
 
 Surfaces de cultures pérennes
 
 1 Par cultures pérennes, on entend:
+
+19
+20
 
 a.
 
@@ -622,6 +726,16 @@ les vignes;
 b.
 
 les cultures fruitières;
+
+RS 921.01
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+
+9
+
+910.91
+
+Agriculture
 
 c.
 
@@ -651,16 +765,10 @@ par hectare;
 
 i.
 
-les cultures pluriannuelles, telles que les sapins de Noël et le roseau de
-Chine (Miscanthus).
+les cultures pluriannuelles, telles que les sapins de Noël et le roseau de Chine
+(Miscanthus).
 
 2 Par cultures fruitières, on entend les vergers de forme compacte comprenant:
-
-8
-
-Terminologie agricole
-
-910.91
 
 a.
 
@@ -683,6 +791,7 @@ Haies, bosquets champêtres et berges boisées
 ques mètres, qui sont composées principalement d’arbustes, de buissons et d’arbres
 isolés, autochtones et adaptés aux conditions locales.
 2 Par bosquets champêtres, on entend des groupes d’arbres et d’arbrisseaux de forme
+
 compacte, autochtones et adaptés aux conditions locales.
 3 Les haies, les bosquets champêtres et les berges boisées ne doivent pas avoir été
 
@@ -709,6 +818,8 @@ Surfaces d’estivage (SEst)
 
 1 Par surfaces d’estivage, on entend:
 
+10
+
 a.
 
 les pâturages communautaires;
@@ -722,27 +833,22 @@ c.
 les prairies de fauche dont l’herbe récoltée sert à l’affouragement durant
 l’estivage.
 
-2 Les surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de
-l’ordonnance agricole du 7 décembre 1998 sur les zones9 sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
+Terminologie agricole
 
+910.91
+
+2 Les
+
+surfaces situées dans la région d’estivage définie à l’art. 1, al. 2, de
+l’ordonnance du 7 décembre 1998 sur les zones agricoles21 sont également considérées comme surfaces d’estivage même si elles sont utilisées à d’autres fins.
 Art. 25
 
 Pâturages communautaires
 
 Par pâturages communautaires, on entend les surfaces appartenant à une collectivité
 de droit public ou de droit privé, exploitées traditionnellement en commun comme
-pâturages par des détenteurs de bétail, qui font partie d’une exploitation de pâturages communautaires (art. 8).
-
-9
-
-RS 912.1
-
-9
-
-910.91
-
-Agriculture
-
+pâturages par des détenteurs de bétail, qui font partie d’une exploitation de pâturages
+communautaires (art. 8).
 Art. 26
 
 Pâturages d’estivage
@@ -754,8 +860,12 @@ Section 4
 Animaux de rente
 
 Art. 27
-1 Les coefficients fixés à l’annexe servent à convertir les animaux de rente des diverses catégories en unités de gros bétail (UGB).
-2 Par animaux consommant des fourrages grossiers, on entend les bovins et les équidés, ainsi que les moutons, les chèvres, les bisons, les cerfs, les lamas et les alpagas.
+1 Les coefficients fixés à l’annexe servent à convertir les animaux de rente des diver-
+
+ses catégories en unités de gros bétail (UGB).
+2 Par animaux consommant des fourrages grossiers, on entend les bovins et les équi-
+
+dés, ainsi que les moutons, les chèvres, les bisons, les cerfs, les lamas et les alpagas.
 Les coefficients fixés à l’annexe servent à convertir les animaux en unités de gros
 bétail consommant des fourrages grossiers (UGBFG).
 3 Le jour de référence prévu pour le recensement est déterminant pour la répartition
@@ -771,6 +881,9 @@ Art. 28
 Lait commercialisé
 
 Par lait commercialisé, on entend le lait qui:
+
+21
+
 a.
 
 quitte l’exploitation ou l’exploitation d’estivage pour être consommé à l’état
@@ -779,6 +892,14 @@ frais, transformé ou utilisé comme aliment pour animaux;
 b.
 
 est transformé dans l’exploitation ou dans l’exploitation d’estivage en produits qui ne sont pas destinés à la consommation propre du producteur.
+
+RS 912.1
+
+11
+
+910.91
+
+Agriculture
 
 Art. 29
 
@@ -794,24 +915,13 @@ montagne, et
 b.
 
 a été fabriqué dans une entreprise de transformation de la région de montagne ou d’une région au sens de la loi fédérale du 21 mars 1997 sur l’aide aux
-investissements dans les régions de montagne10 (région LIM).
+investissements dans les régions de montagne22 (région LIM).
 
 2 Si le lait produit dans la région de montagne est transformé en fromage dans une
 
 entreprise de transformation située en dehors de la région visée à l’al. 1, let. b, le
-
-10
-
-10
-
-RS 901.1
-
-Terminologie agricole
-
-910.91
-
 produit est considéré comme fromage de montagne s’il existe un lien géographique
-avec la région de montagne ou la région LIM en question.11
+avec la région de montagne ou la région LIM en question.23
 3 Par fromage de montagne, on entend également le fromage d’alpage qui:
 
 a.
@@ -822,66 +932,132 @@ région d’estivage, et
 b.
 
 a été fabriqué dans une exploitation d’estivage de la région d’estivage ou
-dans une fromagerie située dans cette même région.12
+dans une fromagerie située dans cette même région.24
 
-Chapitre 3
+Chapitre 325
+Reconnaissance des formes d’exploitations et de communautés,
+vérification des surfaces
+Art. 29a26
 
-Procédure
+Reconnaissance des formes d’exploitations (art. 6 à 9),
+des communautés d’exploitation (art. 10) et des communautés
+partielles d’exploitation (art. 12)
+
+1 Les exploitations, les exploitations de pâturages, de pâturages communautaires et
+
+d’estivage, ainsi que les communautés d’exploitation et les communautés partielles
+d’exploitation doivent être reconnues par l’autorité cantonale compétente.
+2 Dans une entreprise agricole au sens de la loi fédérale du 4 octobre 1991 sur le
+
+droit foncier rural27 (LDFR), seule une exploitation peut être reconnue.
+
+22
+23
+24
+25
+26
+27
+
+12
+
+RS 901.1
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 381).
+Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 381). Nouvelle teneur selon le
+ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1378).
+Anciennement avant l'art. 30. Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en
+vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 211.412.11
+
+Terminologie agricole
+
+Art. 29b28
+
+910.91
+
+Reconnaissance des partages d’exploitation
+
+Les exploitations issues du partage d’une entreprise existante peuvent être reconnues
+dans les conditions suivantes:
+a.
+
+l’exploitation divisée
+1. englobait jusqu’à présent plusieurs entreprises au sens de la LDFR29 et
+le partage a été effectué en fonction de ces entreprises, ou
+2. comprenait une entreprise qui, avec l’accord de l’autorité compétente, a
+été définitivement partagée en plusieurs entreprises, et
+
+b.
+
+pendant cinq ans au moins,
+1. les exploitants ne sont pas les propriétaires, copropriétaires ou fermiers
+en commun de terres, de bâtiments ou d’installations de l’exploitation
+partagée, et
+2. chaque exploitant est le seul propriétaire de son capital fermier et gère
+l’exploitation à titre personnel.
 
 Art. 30
 
-Reconnaissance des types d’exploitations (art. 6 à 9), des
-communautés d’exploitation (art. 10) et des communautés d’élevage
-(art. 11)
+Procédure de reconnaissance30
 
 1 Les demandes de reconnaissance doivent être adressées au canton accompagnées
+
 des documents nécessaires. Le canton vérifie si les conditions fixées aux articles 6 à
 11 sont remplies.
-2 La décision de reconnaissance prend effet à la date du dépôt de la demande. Lorsqu’une date ultérieure a été convenue pour l’entrée en vigueur du contrat instituant
-une communauté, la décision de reconnaissance prend effet à la date convenue.
-3 Les cantons vérifient périodiquement si les exploitations et les communautés satisfont aux conditions requises. Si tel n’est pas le cas, ils révoquent la reconnaissance accordée formellement ou tacitement. Le canton fixe la date à laquelle la révocation prend effet.
+2 La décision de reconnaissance prend effet à la date du dépôt de la demande.
 
+Lorsqu’une date ultérieure a été convenue pour l’entrée en vigueur du contrat instituant une communauté, la décision de reconnaissance prend effet à la date convenue.
+3 Les cantons vérifient périodiquement si les exploitations et les communautés sa-
+
+tisfont aux conditions requises. Si tel n’est pas le cas, ils révoquent la reconnaissance
+accordée formellement ou tacitement. Le canton fixe la date à laquelle la révocation
+prend effet.
 Art. 31
 
 Vérification des données concernant les surfaces et de la
 délimitation des surfaces
 
-1 Le canton contrôle à l’aide des données de la mensuration officielle les déclara-
+1 Le canton contrôle à l’aide des données de la mensuration officielle les déclarations
 
-tions de surfaces et la délimitation des surfaces.
+de surfaces et la délimitation des surfaces.
 2 Lorsque les données de la mensuration officielle ne sont pas à jour, le canton déli-
 
 mite les surfaces en fonction de leur utilisation effective.
 3 A défaut de données d’une mensuration officielle, le canton procède à des relevés.
 
-Art. 32
+28
+29
+30
 
-Compétence
+Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+RS 211.412.11
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 
-1 Est compétent pour la reconnaissance des formes d’exploitation et de communauté
-
-et pour le contrôle des surfaces le canton dans lequel sont situées l’exploitation,
-l’exploitation de pâturages communautaires, de pâturage ou d’estivage, la communauté d’exploitation ou d’élevage ou la surface visée.
-11
-12
-
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
-(RO 2000 381).
-Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 381). Nouvelle teneur selon le
-ch. I de l'O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1378).
-
-11
+13
 
 910.91
+Art. 32
 
 Agriculture
 
+Compétence
+
+1 Est compétent pour la reconnaissance des formes d’exploitation et de communau-
+
+tés et pour le contrôle des surfaces le canton dans lequel sont situées l’exploitation,
+l’exploitation de pâturages communautaires, de pâturage ou d’estivage, la communauté d’exploitation ou la communauté partielle d’exploitation ou la surface visée. 31
 2 S’il existe un lien entre des exploitations se trouvant dans des cantons différents, la
+
 reconnaissance et le contrôle relèvent de la compétence du canton où est situé le
 centre d’exploitation de l’exploitation la plus grande.
 3 Lorsque des exploitations de différents cantons se regroupent pour former une
-communauté d’exploitation ou d’élevage, la reconnaissance relève du canton où est
-située l’exploitation du membre ayant été désigné pour représenter la communauté.
+
+communauté d’exploitation ou une communauté partielle d’exploitation, la reconnaissance relève du canton où est située l’exploitation du membre ayant été désigné
+pour représenter la communauté. 32
 
 Chapitre 4
 
@@ -894,33 +1070,43 @@ Exécution
 1 Les cantons sont chargés de l’exécution de la présente ordonnance.
 2 L’Office fédéral de l’agriculture surveille l’application de la présente ordonnance.
 
-Art. 34
+Art. 3433
+Art. 34a34
 
-Disposition transitoire
+Disposition transitoire concernant la modification
+du 26 novembre 2003
 
-En ce qui concerne l’organisation du marché laitier, les dispositions de l’ordonnance
-du 26 avril 1993 sur la terminologie agricole13 restent applicables jusqu’au 30 avril
-1999.
+Les communautés d’élevage reconnues jusqu’au 31 décembre 2003 sont assimilées
+aux communautés partielles d’exploitation selon l’art. 12.
 Art. 35
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-13
+31
+32
+33
+34
 
-12
+14
 
-[RO 1993 1598, 1994 407. RO 1999 295 art. 1 let. f]
-
-910.91
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
+Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4873).
+Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 
 Terminologie agricole
 
-Annexe
+910.91
+Annexe35
 (art. 27)
 
-Coefficients de conversion des animaux en unités de gros bétail
+Coefficients de conversion des animaux en unités
+de gros bétail
 Coefficient
 par animal
 
@@ -930,19 +1116,20 @@ Vaches (sans les vaches mères et nourrices)
 Taureaux et génisses de plus de deux ans
 Jeune bétail d’un an à deux ans
 Jeune bétail de moins d’un an
-Garde de vaches mères et nourrices
-Vaches mères et nourrices (sans les veaux)
-Veaux de vaches mères et nourrices destinés à l’engraissement,
-de moins d’un an
 
 1,0
 0,6
 0,4
 0,25
+
+Garde de vaches mères et nourrices
+Vaches mères et nourrices (sans les veaux), vaches à l’engrais
+Veaux de vaches mères et nourrices, de moins d’un an
+
 0,8
 0,17
 
-Engraissement de gros bétail
+Engraissement du gros bétail
 Génisses, taureaux et bœufs de plus de quatre mois
 Veaux destinés à l’engraissement, de moins de quatre mois
 
@@ -955,7 +1142,7 @@ Veaux à l’engrais (2,8 à 3 rotations par place)
 0,1
 
 Equidés
-Poulinières allaitantes
+Juments allaitantes et juments portantes
 Poulains sous la mère (compris dans le coefficient de la mère)
 Autres chevaux de plus de trois ans
 Autres poulains de moins de trois ans
@@ -973,29 +1160,20 @@ Moutons
 Brebis traites
 Autres moutons de plus d’un an
 Agneaux de moins d’un an (compris dans le coefficient des brebis)
+Agneaux de pâturage (engraissement) de moins de six mois, non
+imputables aux mères (engraissement à l’année d’agneaux sur pâturage)
+
+35
 
 0,25
 0,17
 0,0
+0,03
 
-Chèvres
-Chèvres traites
-Autres chèvres de plus d’un an
-Chevreaux de moins d’un an (compris dans le coefficient des chèvres)
+Nouvelle teneur selon le ch. II de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4873).
 
-0,2
-0,17
-0,0
-
-Autres animaux consommant des fourrages grossiers
-Bisons de plus de trois ans (adultes destinés à l’élevage)
-Bisons de moins de trois ans (élevage et engraissement)
-Daims de tout âge
-
-0,8
-0,4
-0,1
-13
+15
 
 910.91
 
@@ -1004,12 +1182,31 @@ Agriculture
 Coefficient
 par animal
 
+Chèvres
+Chèvres traites
+Autres chèvres de plus d’un an
+Chevreaux de moins d’un an (compris dans le coefficient des chèvres)
+Chèvres naines: garde d’animaux de rente (effectifs importants,
+à des fins lucratives)
+
+0,2
+0,17
+0,0
+0,085
+
+Autres animaux consommant des fourrages grossiers
+Bisons de plus de trois ans (adultes destinés à l’élevage)
+Bisons de moins de trois ans (élevage et engraissement)
+Daims de tout âge
 Cerfs rouges de tout âge
 Lamas de plus de deux ans
 Lamas de moins de deux ans
 Alpagas de plus de deux ans
 Alpagas de moins de deux ans
 
+0,8
+0,4
+0,1
 0,2
 0,17
 0,11
@@ -1017,25 +1214,19 @@ Alpagas de moins de deux ans
 0,07
 
 Lapins
-Lapines (lapin et jeunes à l’engrais compris dans le coefficient)
+Lapins de tout âge
 
-0,125
+0,009
 
 Porcs
-Truies allaitantes (durée de l’allaitement: 4 à 8 semaines; 5,7 à 10,4
-rotations par place)
-Porcelets allaités (compris dans le coefficient des truies)
+Truies allaitantes (durée de l’allaitement: 4 à 8 semaines;
+5,7 à 10,4 rotations par place)
+Porcelets allaités (inclus dans le coefficient des truies)
 Truies non allaitantes de plus de six mois (env. 3 rotations par place)
-Verrats d’élevage
-Porcelets sevrés (sortis de la porcherie dès env. 25 kg, 8 à 12 rotations
-ou sortis de la porcherie dès env. 35 kg, 6 à 8 rotations par place)
+Verrats
+Porcelets sevrés (sortis de la porcherie dès 25 kg env., 8 à 12 rotations par
+place ou sortis de la porcherie dès 35 kg env., 6 à 8 rotations par place)
 Porcs de renouvellement et porcs à l’engrais (env. 3 rotations par place)
-Volaille de rente
-Poules et coqs d’élevage, poules pondeuses
-Poulettes, jeunes coqs et poussins (sans les poulets de chair)
-Poulets de chair de tout âge (durée de l’engraissement env. 40 jours; 6,5
-à 7,5 rotations par place)
-Dindes de tout âge (env. 3 rotations par place)
 
 0,55
 0,0
@@ -1044,12 +1235,26 @@ Dindes de tout âge (env. 3 rotations par place)
 0,06
 0,17
 
+Volaille de rente
+Poules et coqs d’élevage, poules pondeuses
+Poulettes, jeunes coqs et poussins (sans les poulets de chair)
+Poulets de chair de tout âge (durée d’engraissement env. 40 jours;
+6,5 à 7,5 rotations par place)
+Dindes de tout âge (env. 3 rotations par place)
+Pré-engraissement de dindes (env. 6 rotations par an)
+Engraissement de dindes
+Autruches jusqu’à treize mois
+Autruches de plus de treize mois
+
 0,01
 0,004
 0,004
 0,015
+0,005
+0,028
+0,14
+0,26
 
-D’autres coefficients de conversion seront déterminés, s’il y a lieu, par le service désigné à cet effet par l’Office fédéral de l’agriculture, en fonction de la teneur des
-déjections en azote et en phosphore.
-
-14
+D’autres coefficients de conversion peuvent être fixés, le cas échéant, par l’Office
+fédéral de l’agriculture, en fonction de la teneur des déjections en azote et en phosphore.
+16

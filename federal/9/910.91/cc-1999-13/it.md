@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20020601-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,17 +17,18 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 11 giugno 2002)
+del 7 dicembre 1998 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
-visto l’articolo 177 capoverso 1 della legge sull’agricoltura1;
-visto l’articolo 68 capoverso 1 della legge del 20 marzo 19592 sui cereali,
+visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
+(legge sull’agricoltura),2
 ordina:
 
 Capitolo 1: Campo d’applicazione e oggetto
 Art. 1
-1 I termini definiti nella presente ordinanza si applicano alla legge sull’agricoltura,
-alla legge del 20 marzo 1959 sui cereali e alle ordinanze emanate in base a esse.
+1 I termini definiti nella presente ordinanza si applicano alla legge sull’agricoltura e
+
+alle ordinanze emanate in base a essa.3
 2 L’ordinanza disciplina inoltre la procedura in materia di:
 
 a.
@@ -48,17 +49,21 @@ Gestore
 
 gestisce un’azienda per proprio conto e a proprio rischio e pericolo.
 2 Se un gestore gestisce più unità di produzione, queste sono considerate come
+
 un’azienda.
 3 Se coniugi e conviventi gestiscono separatamente più unità di produzione, sono
 
 considerati insieme come un unico gestore.
 
 RU 1999 62
-RS 910.1
-RS 916.111.0
-
 1
+RS 910.1
 2
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+3
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
 
 1
 
@@ -66,69 +71,67 @@ RS 916.111.0
 
 Agricoltura
 
-4 Se un’azienda produce prodotti conformemente al titolo secondo della legge sull’agricoltura, il produttore è considerato gestore.
+4 Se
 
-Art. 3
+un’azienda produce prodotti conformemente al titolo secondo della legge
+sull’agricoltura, il produttore è considerato gestore.
+Art. 34
 
 Unità standard di manodopera
 
-Le unità standard di manodopera (USM) sono calcolate in base ai seguenti coefficienti:
+1 L’unità standard di manodopera (USM) è un’unità per calcolare con l’ausilio di
+
+coefficienti standardizzati il tempo di lavoro necessario in tutta l’azienda.
+2 Le USM sono calcolate in base ai seguenti coefficienti:
+
 a.
 
 b.
 
 c.
 
-Superficie agricola utile SAU (art. 14)
-1. SAU senza colture speciali (art. 15)
-2.
-
-colture speciali senza vigneti in zone in
-forte pendenza e terrazzate
-
-3.
-
-vigneti in zone in forte pendenza e terrazzate
-
-Animali da reddito (art. 27)
-1. vacche da latte, pecore da latte e capre da
-latte
-2. suini da ingrasso, rimonte di oltre 25 kg e
-suinetti svezzati
-3. suini riproduttori
-4. altri animali da reddito
-Supplementi
-1. terreni declivi nella regione di montagna
-e nella zona collinare
-2. agricoltura biologica
-3.
-
 Art. 4
 
-alberi da frutto d’alto fusto nei campi
+Superficie agricola utile SAU (art. 14)
+1. SAU senza colture speciali (art. 15)
+2. colture speciali senza vigneti in zone in forte
+pendenza e terrazzate
+3. vigneti in zone in forte pendenza e terrazzate
+Animali da reddito (art. 27)
+1. vacche da latte, pecore da latte e capre da latte
+2. suini da ingrasso, rimonte di oltre 25 kg e
+suinetti svezzati
+3. Suini d’allevamento
+4. Altri animali da reddito
 
-0,035 USM per ha
-0,40 USM per ha
-1,00 USM per ha
+0.028 USM per ha
+0.30 USM per ha
+1.00 USM per ha
+0.043 USM per UBG
+0.007 USM per UBG
+0.04 USM per UBG
+0.03 USM per UBG
 
-0,05 USM per UBG
-0,01 USM per UBG
-0,02 USM per UBG
-0,04 USM per UBG
-
-0,02 USM per ha
-coefficienti lett. a maggiorati del 20%
-0,01 USM per 10 alberi
-
+Supplementi
+1. terreni declivi nella regione di montagna e nella
+0.015 USM per ha
+zona collinare (declività 18–35 %)
+2. terreni in forte pendenza nella regione di monta0.03 USM per ha
+gna e nella zona collinare (declività superiore
+al 35 %)
+3. agricoltura biologica
+coefficienti lett. a maggiorati del 20 %
+4. alberi da frutto d’alto fusto nei campi
+0.001 USM per albero
 Valorizzatori del latte
 
-1 Per valorizzatori del latte s’intendono le persone fisiche o giuridiche nonché le so-
+1 Per valorizzatori del latte s’intendono le persone fisiche o giuridiche nonché le
 
-cietà di persone che acquistano latte dai produttori, lo trasformano in latticini o lo
+società di persone che acquistano latte dai produttori, lo trasformano in latticini o lo
 rivendono.
 2 Per valorizzatori del latte s’intendono anche i venditori diretti e i valorizzatori che
-acquistano latte o componenti del latte da altri valorizzatori per produrre latticini.
 
+acquistano latte o componenti del latte da altri valorizzatori per produrre latticini.
 Art. 5
 
 Venditori diretti
@@ -136,7 +139,12 @@ Venditori diretti
 Per venditori diretti s’intendono i produttori che vendono direttamente dalle loro
 aziende i loro prodotti ai consumatori.
 
+4
+
 2
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
 
 Terminologia agricola
 
@@ -151,16 +159,15 @@ Azienda
 
 a.
 
-si occupa della produzione vegetale o della tenuta di animali da reddito oppure delle due attività contemporaneamente;
+si occupa della produzione vegetale o della tenuta di animali da reddito
+oppure delle due attività contemporaneamente;
 
 b.
 
 comprende una o più unità di produzione;
 
-c.
-
-è autonoma dal profilo giuridico;
-
+c.5 è autonoma dal profilo giuridico, economico, organizzativo e finanziario ed
+è indipendente da altre aziende;
 d.
 
 ha un proprio risultato d’esercizio; e
@@ -171,9 +178,70 @@ e.
 
 2 Per unità di produzione s’intende un insieme di terre, edifici e installazioni, visi-
 
-bilmente riconoscibile come tale nel quale sono attive una o più persone.
+bilmente riconoscibile come tale e separato da altre unità di produzione, nel quale
+sono attive una o più persone.6
+2bis In deroga al capoverso 2, un locale di stabulazione che il gestore di un’azienda
+agricola riconosciuta prende in affitto o in locazione da un terzo è considerato
+un’unità di produzione di tale azienda, se:
+
+a.
+
+il locatore non detiene più animali della stessa categoria per la cui detenzione è utilizzato il locale di stabulazione;
+
+b.
+
+è fornita la prova che le esigenze ecologiche sono rispettate conformemente
+al titolo 1, capitolo 3 dell’ordinanza del 7 dicembre 19987 concernente i
+pagamenti diretti all’agricoltura (OPD); e
+
+c.
+
+le disposizioni dell’ordinanza del 26 novembre 20038 sugli effettivi massimi,
+dell’OPD, dell’ordinanza del 22 settembre 19979 sull’agricoltura biologica o
+di altri atti legislativi nel settore agricolo sono rispettate.10
+
 3 Se un’azienda comprende più di un’unità di produzione, per centro dell’azienda
+
 s’intende il luogo nel quale si trova l’edificio principale oppure si svolgono le attività economiche principali.
+4 I requisiti di cui al capoverso 1 lettera c non sono adempiuti in particolare se:
+
+a.
+
+5
+
+6
+7
+8
+9
+10
+
+il gestore non può prendere decisioni per la gestione dell’azienda indipendentemente da gestori di altre aziende;
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873). Vedi comunque l’eccezione di cui all’ art. 5 cpv. 2 dell’O
+sull’agricoltura biologica del 22 set. 1997 (RU 1997 2498).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+RS 910.13
+RS 916.344
+RS 910.18
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+
+3
+
+910.91
+
+Agricoltura
+
+b.
+
+il gestore di un’altra azienda o il suo socio, socio di società cooperativa,
+azionista o rappresentante partecipa con il 25 per cento o più al capitale
+dell’azienda; o
+
+c.
+
+i lavori dell’azienda sono svolti per lo più da altre aziende senza alcuna forma di comunità riconosciuta conformemente agli articoli 10 o 12.11
 
 Art. 7
 
@@ -190,8 +258,7 @@ b.
 nella quale il pastore:
 1. abita tutto l’anno;
 2. tiene durante tutto l’anno animali di sua proprietà; e
-3. durante l’estivazione, tiene prevalentemente animali di terzi dietro
-compenso.
+3. durante l’estivazione, tiene prevalentemente animali di terzi dietro compenso.
 
 Art. 8
 
@@ -210,9 +277,10 @@ c.
 
 dispone di edifici o di installazioni per la messa al pascolo; e
 
-d.
+d.12
 
-è gestita da un ente di diritto pubblico o da un’almenda.
+è gestita da un ente di diritto pubblico, da un’almenda o da una società di
+persone.
 
 Art. 9
 
@@ -227,11 +295,6 @@ serve all’estivazione di animali;
 b.
 
 è separata geograficamente dalle aziende del proprietario del bestiame estivato;
-3
-
-910.91
-
-Agricoltura
 
 c.
 
@@ -241,10 +304,26 @@ d.
 
 dispone di edifici o di installazioni necessari all’estivazione;
 
-e.3 è gestita durante l’estivazione; e
+e.13 è gestita durante l’estivazione; e
 f.
 
+11
+12
+13
+
+4
+
 è indipendente da altre aziende d’estivazione.
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3813).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1378).
+
+Terminologia agricola
+
+910.91
 
 2 Un’azienda d’estivazione comprendente più livelli è considerata come una sola
 
@@ -265,15 +344,12 @@ b.
 le aziende sono state gestite in modo autonomo almeno per tre anni prima
 del raggruppamento in comunità;
 
-c.
-
-le aziende, al momento del raggruppamento, hanno ognuna un fabbisogno
-lavorativo di almeno 0,3 USM;
-
+c.14 ciascuna delle aziende, al momento del raggruppamento, raggiunge il volume di lavoro minimo necessario conformemente all’articolo 18 OPD15 sui
+pagamenti diretti;
 d.
 
-le aziende mettono a disposizione della comunità aziendale le loro terre (art.
-14) e gli edifici rurali necessari;
+le aziende mettono a disposizione della comunità aziendale le loro terre
+(art. 14) e gli edifici rurali necessari;
 
 e.
 
@@ -295,9 +371,9 @@ la comunità tiene una contabilità che indica il risultato d’esercizio e la s
 ripartizione fra i membri.
 
 2 Una persona fisica o una società di persone che gestisce l’azienda di una società
+
 anonima, una società in accomandita o una società a garanzia limitata è ammessa
 come membro della comunità aziendale se:
-
 a.
 
 ha una partecipazione maggioritaria nella società;
@@ -312,69 +388,103 @@ la società, i suoi azionisti o i suoi soci non partecipano a un’altra azienda
 un’altra comunità aziendale.
 
 3 Il termine di tre anni di cui al capoverso 1 lettera b non si applica alle aziende che
+
 erano state affittate particella per particella in virtù di un’autorizzazione accordata
-giusta l’articolo 31 capoverso 2 lettera e della legge federale del 4 ottobre 19854
+giusta l’articolo 31 capoverso 2 lettera e della legge federale del 4 ottobre 198516
+sull’affitto agricolo (LAAgr) o che, prima del raggruppamento, facevano già parte di
+una comunità aziendale.
+4 La comunità aziendale è considerata un’azienda.
 
-3
-4
+14
+15
+16
 
-4
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+RS 910.13
+RS 221.213.2
 
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1378).
+5
+
+910.91
+
+Agricoltura
+
+Art. 1117
+
+Aziende detentrici di animali
+
+1 Per aziende detentrici di animali s’intendono le aziende, le aziende pastorizie, le
+
+aziende con pascoli comunitari, le aziende d’estivazione, le comunità aziendali e le
+comunità aziendali settoriali nelle quali sono tenuti animali da reddito.
+2 Un’azienda detentrice di animali comprende uno o più effettivi conformemente
+
+all’articolo 6 lettera p dell’ordinanza del 27 giugno 199518 sulle epizoozie.
+3 Per le aziende che tengono animali da reddito nell’ambito di una comunità azien-
+
+dale settoriale sussiste almeno un’azienda detentrice di animali per azienda.
+4 Il gestore di cui al capoverso 2 è considerato detentore di animali.
+
+Art. 1219
+
+Comunità aziendale settoriale
+
+1 Vi è una comunità aziendale settoriale se:
+
+a.
+
+più aziende tengono in comune animali da reddito o gestiscono congiuntamente una parte delle loro attività; e
+
+b.
+
+immediatamente prima della collaborazione, le aziende sono state gestite
+autonomamente per almeno tre anni;
+
+c.
+
+le aziende o i loro centri distano al massimo 15 km di strada;
+
+d.
+
+i membri della comunità sono occupati nelle loro aziende e per la comunità;
+
+e.
+
+la collaborazione e la ripartizione delle superfici e/o degli animali sono
+disciplinate in un contratto scritto;
+
+f.
+
+per i settori aziendali gestiti congiuntamente viene allestito un conto separato; e
+
+g.
+
+la comunità ha designato un membro incaricato di rappresentarla.
+
+2 Il termine di tre anni di cui al capoverso 1 lettera b non si applica alle aziende che
+
+erano state affittate particella per particella in virtù di un’autorizzazione accordata
+giusta l’articolo 31 capoverso 2 lettera e LAAgr20 o che, prima della collaborazione,
+facevano già parte di una comunità aziendale.
+
+17
+18
+19
+20
+
+6
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+RS 916.401
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
 RS 221.213.2
 
 Terminologia agricola
 
 910.91
-
-sull’affitto agricolo (LAA) o che, prima del raggruppamento, facevano già parte di
-una comunità aziendale.
-4 La comunità aziendale è considerata un’azienda.
-
-Art. 11
-
-Comunità per la tenuta di animali
-
-1 Vi è una comunità per la tenuta di animali se:
-
-a.
-
-varie aziende tengono in comune gli animali da reddito;
-
-b.
-
-le aziende o i loro centri sono situati entro una distanza di percorso di 15 km
-al massimo;
-
-c.
-
-le aziende sono state gestite in modo autonomo almeno per tre anni prima
-del raggruppamento in comunità;
-
-d.
-
-la collaborazione e la ripartizione degli animali sono disciplinate contrattualmente;
-
-e.
-
-i membri della comunità sono occupati nelle loro aziende; e
-
-f.
-
-la comunità ha designato il membro incaricato di rappresentarla.
-
-2 Il termine di tre anni di cui al capoverso 1 lettera c non si applica alle aziende che
-
-erano state affittate particella per particella in virtù di un’autorizzazione accordata
-giusta l’articolo 31 capoverso 2 lettera e LAA5 o che, prima della collaborazione, facevano già parte di una comunità aziendale.
-Art. 12
-
-Riconoscimento
-
-Aziende, aziende con pascoli comunitari, aziende pastorizie, aziende d’estivazione,
-comunità aziendali e comunità per la tenuta di animali devono essere riconosciute
-dal competente servizio cantonale.
 
 Sezione 3: Superfici
 Art. 13
@@ -382,9 +492,6 @@ Art. 13
 Superficie aziendale (SA)
 
 La superficie aziendale comprende:
-
-5
-
 a.
 
 la superficie agricola utile;
@@ -405,19 +512,15 @@ e.
 
 le superfici non agricole quali cave di ghiaia, cave di pietra o corsi d’acqua.
 
-RS 221.213.2
-
-5
-
-910.91
 Art. 14
-
-Agricoltura
 
 Superficie agricola utile (SAU)
 
-Per superficie agricola utile s’intende la superficie dipendente da un’azienda, utilizzata per la produzione vegetale, esclusa la superficie d’estivazione (art. 24) che è a
-disposizione del gestore tutto l’anno. La superficie agricola utile comprende:
+1 Per
+
+superficie agricola utile s’intende la superficie dipendente da un’azienda,
+utilizzata per la produzione vegetale, esclusa la superficie d’estivazione (art. 24) che
+è a disposizione del gestore tutto l’anno. La superficie agricola utile comprende:
 a.
 
 la superficie coltiva;
@@ -441,7 +544,44 @@ la superficie coltivata tutto l’anno al coperto (serre, tunnel, letti di forza
 f.
 
 la superficie con siepi e boschetti rivieraschi e campestri che non fa parte
-della foresta conformemente alla legge del 4 ottobre 19916 sulle foreste.
+della foresta conformemente alla legge del 4 ottobre 199121 sulle foreste;
+
+g.22 le superfici situate nella zona rivierasca di corsi d’acqua, il cui fondo
+dell’alveo ha una larghezza massima di 5 m, che sono sfruttate come prati
+gestiti in modo estensivo, terreni da strame, boschetti rivieraschi o pascoli,
+conformemente alle condizioni e agli oneri particolari di cui agli articoli 45,
+47 e 48 OPD23, e hanno una declività del 50 per cento al massimo (scarpata),
+e che:
+1. sono di proprietà del gestore; oppure
+2. indipendentemente dalle loro dimensioni, sono prese in affitto mediante
+un contratto scritto conformemente alle disposizioni determinanti della
+LAAgr24.
+
+21
+22
+23
+24
+
+RS 921.0
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+RS 910.13
+RS 221.213.2
+
+7
+
+910.91
+
+Agricoltura
+
+2 Non rientrano nella SAU i terreni da strame che:
+
+a.
+
+si trovano nella regione d’estivazione; o
+
+b.
+
+fanno parte di aziende d’estivazione o di aziende con pascoli comunitari.25
 
 Art. 15
 
@@ -456,9 +596,38 @@ Art. 16
 
 Esclusione di superfici dalla SAU
 
-1 Non sono considerate superficie agricola utile le superfici la cui destinazione prin-
+1 Non sono considerate superficie agricola utile:
 
-cipale non è l’utilizzazione agricola.
+a.
+
+le superfici la cui destinazione principale non è l’utilizzazione agricola;
+
+b.
+
+le superfici o parti di superfici con una presenza importante di piante problematiche (come romici, stoppioni o «cardi dei campi», avena selvatica,
+agropiro o «gramigna»);
+
+c.
+
+le fasce di superficie ai sensi dell’articolo 14 capoverso 1 lettera g, larghe
+meno di 2 m, che sono isolate da strade o da superfici che non fanno parte
+della superficie agricola utile;
+
+d.
+
+i terreni edificabili urbanizzati;
+
+e.
+
+le superfici inserite in terreni da golf e da campeggio, in aerodromi e piazze
+d’esercitazione militari oppure le zone delimitate di linee ferroviarie e di
+strade pubbliche;
+
+f.
+
+le superfici situate nella zona rivierasca e nella zona delimitata dei corsi
+d’acqua, se il fondo dell’alveo è largo più di 5 m.26
+
 2 Una superficie non ha quale destinazione principale l’utilizzazione agricola se:
 
 a.
@@ -474,33 +643,45 @@ c.
 
 la funzione di cura è predominante.
 
-3 I terreni edificabili urbanizzati nonché le superfici inserite in terreni da golf e da
+3 Le superfici ai sensi del capoverso 1 lettere d, e nonché f sono considerate super-
 
-campeggio, in aerodromi e piazze d’esercitazione militari oppure le zone delimitate
-di linee ferroviarie, strade pubbliche o corsi d’acqua, non fanno parte della superficie agricola utile, salvo se il gestore dimostra che si trovano al di fuori del settore di
-utilizzazione non agricola e che la loro destinazione principale è l’utilizzazione agricola.
-Art. 17
-
-Superfici all’estero
-
-1 Le superfici ubicate all’estero sono considerate superficie agricola utile di un’a-
-
-zienda se:
+ficie agricola utile, se:
 a.
 
-6
-7
+25
+26
 
-6
+8
 
-si trovano nella zona economica estera di cui all’articolo 28 della legge sulle
-dogane7;
-RS 921.0
-RS 631.0
+il gestore dimostra che si tratta di superfici ai sensi dell’articolo 14 capoverso 1 lettere a, b, d oppure e, situate al di fuori del settore di utilizzazione non
+agricola, e che la loro destinazione principale è l’utilizzazione agricola; e
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
 
 Terminologia agricola
 
+b.
+
 910.91
+
+per le superfici di cui al capoverso 1 lettere e nonché f, è stato concluso un
+contratto scritto di affitto conformemente alle disposizioni determinanti della
+LAAgr27, e se la particella gestita ha una superficie di almeno 25 are.28
+
+Art. 1729
+
+Superfici all’estero
+
+1 Le
+
+superfici ubicate all’estero sono considerate superficie agricola utile di
+un’azienda se:
+a.
+
+si trovano nella zona di confine estera di cui all’articolo 43 della legge del
+18 marzo 200530 sulle dogane;
 
 b.
 
@@ -509,17 +690,19 @@ superficie sono soddisfatti;
 
 c.
 
-il centro dell’azienda si trova nella zona economica limitrofa svizzera.
+il centro dell’azienda si trova nella zona di confine svizzera.
 
 2 Per superfici coltivate per tradizione famigliare si intendono le superfici coltivate
 
 ininterrottamente almeno dal 1° maggio 1984 da un produttore residente nella zona
-economica limitrofa svizzera.
+di confine svizzera.
 3 In caso di cessione di una superficie coltivata per tradizione famigliare, essa può
 
-essere sostituita da una superficie di misura equivalente, finora non coltivata per tradizione famigliare, a condizione che la superficie non sia ceduta a un altro produttore che gestisce un’azienda nella zona economica limitrofa svizzera.
-4 I Cantoni tengono un registro delle superfici all’estero coltivate per tradizione famigliare.
+essere sostituita da una superficie di misura equivalente, finora non coltivata per
+tradizione famigliare, a condizione che la superficie non sia ceduta a un altro produttore che gestisce un’azienda nella zona di confine svizzera.
+4 I Cantoni tengono un registro delle superfici all’estero coltivate per tradizione
 
+famigliare.
 Art. 18
 
 Superficie coltiva
@@ -528,52 +711,67 @@ Superficie coltiva
 
 dalla superficie coltiva aperta e dai prati artificiali.
 2 Per superficie coltiva aperta s’intende la superficie destinata alle colture campicole
-annuali, alle colture di ortaggi e di bacche annuali nonché a quelle delle piante aromatiche e medicinali annuali. Il maggese fiorito e il maggese da rotazione fanno
-parte della superficie coltiva aperta.
+
+annuali, alle colture di ortaggi e di bacche annuali nonché a quelle delle piante
+aromatiche e medicinali annuali. Il maggese fiorito, il maggese da rotazione e le
+strisce su superficie coltiva fanno parte della superficie coltiva aperta.31
 3 Per prato artificiale s’intende la superficie seminata a prato che nell’ambito di una
+
 rotazione viene sfruttata durante almeno un ciclo vegetativo.
 
+27
+28
+29
+30
+31
+
+RS 221.213.2
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
+Nuovo testo giusta il n. 50 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+RS 631.0
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3813).
+
+9
+
+910.91
 Art. 19
+
+Agricoltura
 
 Superficie permanentemente inerbita
 
 1 Per superficie permanentemente inerbita s’intende la superficie coperta di grami-
 
 nacee ed erbacee situata al di fuori delle superfici d’estivazione (art. 24). Essa esiste
-da oltre cinque anni come prato permanente o pascolo permanente.
+da oltre sei anni come prato permanente o pascolo permanente.32
 2 Per prato permanente s’intende la superficie che viene falciata almeno una volta
 
 all’anno per la produzione di foraggio.
 3 Per pascolo permanente s’intende la superficie destinata unicamente al pascolo. Le
 
-parti di pascolo ricoperte di cespugli o improduttive non sono computabili. Sono invece computabili le superfici di pascolo dei pascoli boschivi situati al di fuori della
+parti di pascolo ricoperte di cespugli o improduttive non sono computabili. Sono
+invece computabili le superfici di pascolo dei pascoli boschivi situati al di fuori della
 superficie d’estivazione.
-4 Per pascoli boschivi si intendono i pascoli alberati di cui all’articolo 2 dell’ordinanza del 30 novembre 19928 sulle foreste.
+4 Per pascoli boschivi si intendono i pascoli alberati di cui all’articolo 2 dell’ordi-
+
+nanza del 30 novembre 199233 sulle foreste.
 5 I prati da sfalcio nelle regioni d’estivazione fanno parte della superficie perma-
 
 nentemente inerbita se:
-a.
-
-8
-
-sono falciati annualmente e lo sfruttamento si fonda su una tradizione pluriennale;
-
-RS 921.01
-
-7
-
-910.91
+a.34 sono falciati annualmente e lo sfruttamento si fonda su una tradizione ininterrotta e pluriennale; e
 b.
-
-Agricoltura
 
 il foraggio grezzo raccolto viene utilizzato per il foraggiamento invernale
 all’interno dell’azienda.
 
 6 Le superfici che non vengono falciate ogni anno, ma che soddisfano le condizioni
-definite nel capoverso 5 per i prati da sfalcio nelle regioni d’estivazione, fanno a loro volta parte della superficie permanentemente inerbita purché siano effettivamente
-sfruttate e se:
 
+definite nel capoverso 5 per i prati da sfalcio nelle regioni d’estivazione, fanno a loro
+volta parte della superficie permanentemente inerbita purché siano effettivamente
+sfruttate e se:
 a.
 
 formano un insieme di almeno 20 are;
@@ -600,6 +798,23 @@ Per terreni da strame s’intendono le superfici sfruttate in modo estensivo in 
 paludosi e umidi che vengono falciate al massimo una volta all’anno e almeno ogni
 due o tre anni e il cui raccolto viene utilizzato solo eccezionalmente come foraggio
 all’interno dell’azienda.
+
+32
+33
+34
+
+10
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
+RS 921.01
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+
+Terminologia agricola
+
+910.91
+
 Art. 22
 Superficie con colture perenni
 1 Per colture perenni si intendono:
@@ -629,7 +844,8 @@ colture pluriennali di ortaggi quali asparagi e rabarbaro;
 
 g.
 
-colture floriorticole in pieno campo quali vivai e arboreti al di fuori delle superfici boschive;
+colture floriorticole in pieno campo quali vivai e arboreti al di fuori delle
+superfici boschive;
 
 h.
 
@@ -640,8 +856,6 @@ i.
 colture pluriennali quali alberi di Natale e canne (Miscanthus).
 
 2 Per frutteti s’intendono le colture compatte con una densità di:
-
-8
 
 a.
 
@@ -656,19 +870,16 @@ c.
 
 almeno 100 alberi per ettaro in caso di ciliegi e noci.
 
-Terminologia agricola
-
 Art. 23
-
-910.91
 
 Siepi, boschetti rivieraschi e campestri
 
-1 Per siepi e boschetti rivieraschi s’intendono le strisce boschive in gran parte chiu-
+1 Per siepi e boschetti rivieraschi s’intendono le strisce boschive in gran parte chiuse,
 
-se, generalmente aventi una larghezza di alcuni metri, composte prevalentemente di
+generalmente aventi una larghezza di alcuni metri, composte prevalentemente di
 arbusti, cespugli e singoli alberi indigeni e adatti alle caratteristiche locali.
 2 Per boschetti campestri s’intendono i gruppi di cespugli e alberi di forma compatta,
+
 indigeni e adatti alle caratteristiche locali.
 3 Siepi e boschetti rivieraschi e campestri non devono essere classificati dal Cantone
 
@@ -702,13 +913,19 @@ b.
 
 i pascoli d’estivazione;
 
+11
+
+910.91
 c.
+
+Agricoltura
 
 i prati da sfalcio il cui raccolto serve al foraggiamento degli animali durante
 l’estivazione.
 
-2 Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’ordinanza del 7 dicembre 19989 sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
+2 Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’or-
 
+dinanza del 7 dicembre 199835 sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
 Art. 25
 
 Pascoli comunitari
@@ -723,27 +940,15 @@ Pascoli d’estivazione
 Per pascoli d’estivazione s’intendono le superfici destinate esclusivamente al pascolo, che servono all’estivazione di animali e fanno parte di un’azienda pastorizia
 (art. 7) o di un’azienda d’estivazione (art. 9).
 
-9
-
-RS 912.1
-
-9
-
-910.91
-
-Agricoltura
-
 Sezione 4: Animali da reddito
 Art. 27
-1 Per la conversione degli animali da reddito delle diverse categorie in unità di be-
+1 Per la conversione degli animali da reddito delle diverse categorie in unità di
 
-stiame grosso (UBG) si applicano i coefficienti che figurano nell’allegato.
+bestiame grosso (UBG) si applicano i coefficienti che figurano nell’allegato.
 2 Per animali che consumano foraggio grezzo s’intendono gli animali delle specie
 
 bovina ed equina nonché pecore, capre, bisonti, cervi, lama e alpaca. Per la conversione in unità di bestiame grosso foraggio grezzo (UBGFG) si applicano i coefficienti che figurano nell’allegato.
-3 Per la ripartizione di un animale secondo la corrispondente classe d’età è determi-
-
-nante la sua età il giorno di riferimento fissato per la rilevazione.
+3 Per la ripartizione di un animale secondo la corrispondente classe d’età è determinante la sua età il giorno di riferimento fissato per la rilevazione.
 
 Sezione 5: Prodotti
 Art. 28
@@ -751,6 +956,11 @@ Art. 28
 Latte commercializzato
 
 Per latte commercializzato (latte commerciale) s’intende il latte che:
+
+35
+
+12
+
 a.
 
 lascia l’azienda o l’azienda d’estivazione per il consumo immediato, la trasformazione o l’uso a scopo foraggero;
@@ -760,71 +970,117 @@ b.
 nell’azienda o nell’azienda d’estivazione viene trasformato in prodotti che
 non sono destinati al consumo proprio del produttore.
 
-Art. 29
-
-Formaggio di montagna
-
-1 Per formaggio di montagna s’intende il formaggio:
-
-a.
-
-proveniente da latte che è stato prodotto in aziende della regione di montagna; e
-
-b.
-
-prodotto in un’azienda di trasformazione della regione di montagna o di una
-regione ai sensi della legge federale del 21 marzo 199710 sull’aiuto agli investimenti nelle regioni montane (regione LIM).
-
-2 Se
-
-il latte prodotto nella regione di montagna è trasformato in formaggio in
-un’azienda di trasformazione situata fuori della regione di cui al capoverso 1 lettera
-b, il prodotto è considerato formaggio di montagna se sussiste un legame geografico
-con la regione di montagna o con la regione LIM.11
-3 Per formaggio di montagna s’intende anche il formaggio alpestre:
-
-a.
-
-10
-11
-
-10
-
-prodotto con latte di aziende d’estivazione nella regione d’estivazione; e
-
-RS 901.1
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
-381).
+RS 912.1
 
 Terminologia agricola
 
+910.91
+
+Art. 2936
+
+Capitolo 3:
+Riconoscimento delle forme di azienda e di comunità aziendali,
+verifica delle superfici37
+Art. 29a38
+
+Riconoscimento di forme di azienda (art. 6–9), comunità aziendali
+(art. 10) e comunità aziendali settoriali (art. 12)
+
+1 Le aziende, le aziende pastorizie, le aziende con pascoli comunitari, le aziende
+d’estivazione, le comunità aziendali e le comunità aziendali settoriali devono essere
+riconosciute dal competente servizio cantonale.
+2 Su un’azienda agricola ai sensi della legge federale del 4 ottobre 199139 sul diritto
+
+fondiario rurale (LDFR) può essere riconosciuta una sola azienda.
+3 La locazione o l’affitto di un locale di stabulazione ai sensi dell’articolo 6 capover-
+
+so 2bis necessita del consenso del servizio competente secondo l’articolo 32.40
+Art. 29b41
+
+Riconoscimento di divisioni di aziende
+
+Le aziende che derivano dalla divisione di un’azienda esistente possono essere riconosciute qualora:
+
+36
+37
+38
+39
+40
+41
+42
+
+a.
+
+l’azienda divisa:
+1. comprendeva più aziende ai sensi della LDFR42 e la divisione è stata
+effettuata in funzione di queste aziende, o
+2. comprendeva un’azienda che viene divisa definitivamente in più aziende con l’approvazione del servizio competente; e
+
 b.
+
+per almeno cinque anni:
+1. i gestori non sono proprietari in comune, comproprietari o affittuari
+comuni di terre, edifici o installazioni dell’azienda divisa, e
+2. ogni gestore è proprietario unico della sua sostanza di affittuario e
+gestisce l’azienda come gestore indipendente.
+
+Abrogato dall’art. 14 dell’O del 8 nov. 2006 sulle designazioni «montagna» e «alpe»,
+con effetto dal 1° gen. 2007 (RU 2006 4833).
+Originario avanti l’art. 30. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal
+1° gen. 2004 (RU 2003 4873).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+RS 211.412.11
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+RS 211.412.11
+
+13
 
 910.91
 
-prodotto in un’azienda d’estivazione o in un caseificio situati nella regione
-d’estivazione.12
+Agricoltura
 
-Capitolo 3: Procedura
 Art. 30
 
-Riconoscimento di forme di azienda (art. 6-9), comunità aziendali
-(art. 10) e comunità per la tenuta di animali (art. 11)
+Procedura di riconoscimento43
 
 1 Le domande di riconoscimento vanno inoltrate al Cantone competente corredate
 
-dei necessari documenti. Il Cantone verifica se esse adempiono le condizioni di cui
-agli articoli 6-11.
+dei necessari documenti. Il Cantone verifica se le condizioni di cui agli articoli 6–12
+sono adempiute.44
 2 La decisione di riconoscimento ha effetto dalla data di inoltro della domanda. Se
 
 per l’entrata in vigore del contratto che istituisce una comunità è stata convenuta una
 data posteriore, la decisione di riconoscimento ha effetto dalla data d’inizio del contratto.
-3 I Cantoni verificano periodicamente se le aziende e le comunità adempiono ancora
+3 …45
 
-le condizioni. Se ciò non è il caso, revocano il riconoscimento, sia esso formale o tacito. Il Cantone stabilisce la data in cui la revoca prende effetto.
+Art. 30a46
+
+Verifica del riconoscimento
+
+1 I Cantoni verificano periodicamente se le aziende e le comunità adempiono ancora
+
+le condizioni. Se ciò non è il caso, revocano il riconoscimento, sia esso formale o
+tacito. Il Cantone stabilisce la data in cui la revoca prende effetto.
+2 I Cantoni verificano il riconoscimento delle comunità, in particolare in caso di
+
+cambiamento dei gestori coinvolti nonché di modifica dei rapporti di proprietà delle
+unità di produzione dopo il riconoscimento oppure in caso di modifica dei contratti
+di affitto delle aziende agricole esistenti al momento del riconoscimento. Il riconoscimento è revocato in particolare se:
+a.
+
+una o più aziende che fanno parte della comunità non adempiono più le condizioni previste all’articolo 6 capoverso 1 lettera b; oppure
+
+b.
+
+le unità di produzione sono essenzialmente:
+1. tenute in proprietà comune (comproprietà) dai gestori, oppure
+2. prese in affitto da essi in comune.
+
 Art. 31
 
-Verifica dei dati relativi alle superfici e della delimitazione delle superfici
+Verifica dei dati relativi alle superfici e della delimitazione
+delle superfici
 
 1 Il Cantone verifica in base ai dati della misurazione ufficiale le indicazioni relative
 
@@ -834,32 +1090,37 @@ alle superfici e la delimitazione delle superfici.
 effettiva delle superfici.
 3 Se la misurazione ufficiale manca, il Cantone rileva le superfici.
 
+43
+44
+45
+46
+
+14
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2493).
+Abrogato dal n. I dell’O del 9 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2493).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+
+Terminologia agricola
+
 Art. 32
+
+910.91
 
 Competenza
 
 1 È competente per il riconoscimento delle forme di azienda e di comunità aziendali
 
 e per la verifica delle superfici il Cantone nel quale è situata l’azienda, l’azienda con
-pascoli comunitari, l’azienda pastorizia, l’azienda d’estivazione, la comunità aziendale, la comunità per la tenuta di animali oppure la superficie interessata.
-2 Se tra aziende situate in Cantoni diversi sussiste un legame, per la verifica e il ricono-
+pascoli comunitari, l’azienda pastorizia, l’azienda d’estivazione, la comunità aziendale, la comunità aziendale settoriale oppure la superficie interessata.47
+2 Se tra aziende situate in Cantoni diversi sussiste un legame, per la verifica e il riconoscimento è competente il Cantone sul quale si trova il centro dell’azienda più grande.
+3 Se aziende di Cantoni diversi si uniscono in una comunità aziendale o in una
 
-scimento è competente il Cantone sul quale si trova il centro dell’azienda più grande.
-3 Se aziende di Cantoni diversi si uniscono in una comunità aziendale o in una co-
-
-munità per la tenuta di animali, per il riconoscimento è competente il Cantone nel
-quale si trova l’azienda del membro designato per rappresentare la comunità.
-
-12
-
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 381). Nuovo testo giusta il n. I
-dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1378).
-
-11
-
-910.91
-
-Agricoltura
+comunità aziendale settoriale, per il riconoscimento è competente il Cantone nel
+quale si trova l’azienda del membro designato per rappresentare la comunità.48
 
 Capitolo 4: Disposizioni finali
 Art. 33
@@ -869,114 +1130,117 @@ Esecuzione
 1 I Cantoni eseguono la presente ordinanza.
 2 L’Ufficio federale dell’agricoltura vigila sull’esecuzione.
 
-Art. 34
+Art. 3449
+Art. 34a50
 
-Disposizione transitoria
+Disposizione transitoria della modifica del 26 novembre 2003
 
-Per quanto riguarda il disciplinamento del mercato lattiero, le disposizioni dell’ordinanza del 26 aprile 199313 sulla terminologia agricola sono applicabili fino al 30
-aprile 1999.
+Le comunità per la tenuta di animali riconosciute fino al 31 dicembre 2003 sono
+equiparate alle comunità aziendali settoriali ai sensi dell’articolo 12.
 Art. 35
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-13
+47
+48
+49
+50
 
-12
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4873).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4873).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
 
-[RU 1993 1598, 1994 407. RU 1999 295 art. 1 lett. f]
-
-Terminologia agricola
+15
 
 910.91
-Allegato
+
+Agricoltura
+
+Allegato51
 (art. 27)
 
-Coefficienti per la conversione degli animali in unità
-di bestiame grosso
-Animali della specie bovina
+Coefficienti per la conversione degli animali in unità di
+bestiame grosso
+Coefficiente per
+animale
 
-Coefficiente
-per animale
+Animali della specie bovina (specie bos) e bufali (bubalus bubalis)
+Vacche:
+Vacche da latte
+Altre vacche
 
-Allevamento e reddito
-Vacche (senza le vacche madri e nutrici)
-Tori e giovenche di oltre 2 anni
-Bestiame giovane da 1 a 2 anni
-Bestiame giovane fino a 1 anno
+1,00
+0,80
 
-1,0
-0,6
-0,4
-0,25
+Altri animali della specie bovina:
+oltre 730 giorni di età
+oltre 365 fino a 730 giorni di età
+oltre 120 fino a 365 giorni di età
+fino a 120 giorni di età
 
-Tenuta di vacche madri e nutrici
-Vacche madri e nutrici (senza i vitelli)
-Vitelli di vacche madri e nutrici, per l’ingrasso, fino a 1 anno
-
-0,8
-0,17
-
-Ingrasso di bestiame grosso
-Giovenche, tori e buoi di oltre 4 mesi
-Vitelli per l’ingrasso di bestiame grosso fino a 4 mesi
-
-0,4
-0,08
-
-Ingrasso di vitelli
-Vitelli da ingrasso (2,8-3 cicli per posta)
-
-0,1
+0,60
+0,40
+0,30
+0,10
 
 Animali della specie equina
-Giumente in lattazione
+Giumente in lattazione e pregne
 Puledri accompagnati dalla giumenta (compresi nel coefficiente
 della madre)
-Altri cavalli di oltre 3 anni
-Altri puledri fino a 3 anni
+Altri cavalli oltre 30 mesi di età
+Altri puledri fino a 30 mesi di età
 Muli e bardotti di ogni età
 Pony, cavalli piccoli e asini di ogni età
 
-1,0
-0,0
-0,7
-0,5
-0,4
+1,00
+0,00
+0,70
+0,50
+0,40
 0,25
 
 Ovini
 Pecore munte
 Altri ovini di oltre 1 anno
-Agnelli fino a 1 anno (compresi nei coefficienti degli animali di sesso
+Capretti fino a 1 anno (compresi nei coefficienti degli animali di sesso
 femminile)
+Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere computati
+sulle madri (ingrasso di agnelli magri su tutto l’arco dell’anno)
 
 0,25
 0,17
 0,0
+0,03
 
 Caprini
 Capre munte
 Altri caprini di oltre 1 anno
 Capretti fino a 1 anno (compresi nel coefficiente dell’animale di sesso
 femminile)
+Capre nane: tenuta di animali da reddito (grandi effettivi, a scopo di lucro)
+51
+
+16
 
 0,2
 0,17
 0,0
+0,085
 
-13
+Nuovo testo giusta il n. II dell’O del 26 nov. 2003 (RU 2003 4873, 2010 1645). Aggiornato dal n. II dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
+
+Terminologia agricola
 
 910.91
-
-Agricoltura
+Coefficiente per
+animale
 
 Altri animali da reddito che consumano foraggio grezzo
-
-Coefficiente
-per animale
-
 Bisonti di oltre 3 anni (riproduttori adulti)
 Bisonti fino a 3 anni (allevamento e ingrasso)
 Daini di ogni età
@@ -996,27 +1260,19 @@ Alpaca fino a 2 anni
 0,07
 
 Conigli
-Fattrici (maschio e finissaggio dei giovani animali compresi
-nel coefficiente)
+Conigli di ogni età
 
-0,125
+0,009
 
 Suini
-Scrofe riproduttrici in lattazione (durata di lattazione 4-8 settimane;
-5,7-10,4 cicli per posta)
+Scrofe riproduttrici in lattazione (durata di lattazione 4–8 settimane,
+5,7–10,4 cicli per posta)
 Lattonzoli (compresi nel coefficiente della madre)
-Scrofe riproduttrici non in lattazione di più di 6 mesi (ca. 3 cicli
-per posta)
+Scrofe riproduttrici non in lattazione di più di 6 mesi (ca. 3 cicli per posta)
 Verri riproduttori
-Suinetti svezzati (trasferiti per l’ingrasso con ca. 25 kg, 8-12 cicli o
-trasferiti per l’ingrasso con ca. 35 kg, 6-8 cicli per posta)
+Suinetti svezzati (trasferiti per l’ingrasso con ca. 25 kg, 8–12 cicli o
+trasferiti per l’ingrasso con ca. 35 kg, 6–8 cicli per posta)
 Rimonte e suini da ingrasso (ca. 3 cicli per posta)
-Pollame da reddito
-Galline da allevamento, galli da allevamento e ovaiole
-Pollastrelle, galletti e pulcini (senza i polli da ingrasso)
-Polli da ingrasso di ogni età (durata d’ingrasso ca. 40 giorni; 6,5-7,5
-cicli per posta)
-Tacchini di ogni età (ca. 3 cicli per posta)
 
 0,55
 0,0
@@ -1024,13 +1280,34 @@ Tacchini di ogni età (ca. 3 cicli per posta)
 0,25
 0,06
 0,17
+
+Pollame da reddito
+Galline da allevamento, galli da allevamento e ovaiole
+Pollastrelle, galletti o pulcini (senza i polli da ingrasso)
+Polli da ingrasso di ogni età (durata d’ingrasso ca. 40 giorni; 6,5–7,5 cicli
+per posta)
+Tacchini di ogni età (ca. 3 cicli per posta)
+Ingrasso preparatorio di tacchini (ca. 6 cicli l’anno)
+Ingrasso di tacchini
+Struzzi fino a 13 mesi
+Struzzi di oltre 13 mesi
+
 0,01
 0,004
 0,004
 0,015
+0,005
+0,028
+0,14
+0,26
 
-Altri coefficienti di conversione sono calcolati, se necessario, dal servizio designato
-dall’Ufficio federale dell’agricoltura in funzione dell’escrezione di azoto e fosforo
-degli animali
+Altri coefficienti di conversione sono calcolati, se necessario dall’Ufficio federale
+dell’agricoltura in funzione dell’escrezione di azoto e fosforo degli animali.
 
-14
+17
+
+910.91
+
+18
+
+Agricoltura
