@@ -1,0 +1,320 @@
+---
+jurisdiction: "CH"
+sr: "531.711"
+eli: "https://fedlex.data.admin.ch/eli/cc/1986/812_812_812"
+title: "Ordonnance du 7 mai 1986 sur l'assurance fédérale des transports contre les risques de guerre (OARG)"
+short: "OARG"
+lang: "fr"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/812_812_812/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-812_812_812-20030801-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur l’assurance fédérale des transports
+contre les risques de guerre
+
+531.711
+
+(OARG)
+du 7 mai 1986 (Etat le 22 juillet 2003)
+
+Le Conseil fédéral suisse,
+vu l’art. 22, al. 2, de la loi du 8 octobre 19821 sur l’approvisionnement du pays
+(LAP),
+arrête:
+
+Section 1: Principe
+Art. 1
+La Confédération gère une assurance fédérale des transports contre les risques de
+guerre (ARG). Elle peut offrir l’assurance ou la réassurance (ci-après: couverture)
+selon les principes en usage dans les assurances privées, notamment contre paiement
+d’une prime en rapport avec le risque couru.
+
+Section 2: Couverture générale
+Art. 2
+
+Teneur
+
+Lorsque la Suisse est menacée directement ou indirectement d’une guerre ou d’une
+autre manifestation de force, ou lorsque règne une grave pénurie, la Confédération
+peut accorder la couverture pour les transports de guerre et risques semblables, notamment pour les attentats, les sabotages et la piraterie aérienne.
+Art. 3
+
+Evénement assuré
+
+Sont considérés comme événement assuré les dommages consécutifs à la perte, la
+destruction ou l’endommagement de l’objet assuré à la suite d’événements mentionnés à l’art. 2.
+
+RO 1986 812
+1
+RS 531
+
+1
+
+531.711
+
+Art. 4
+
+Défense économique
+
+Octroi de la couverture
+
+1 La couverture peut être accordée à condition que le requérant prouve, dans une
+
+demande motivée, que les transports ou la mise en sécurité des moyens de transport à
+titre préventif en un lieu adéquat sont effectués dans l’intérêt de l’approvisionnement
+du pays et que le risque ne peut être couvert autrement à des conditions raisonnables.
+2 Pour les contrats de transport conclus par la Confédération elle-même, la couver-
+
+ture peut être accordée sans qu’il soit nécessaire de prouver qu’il n’existe pas d’autre
+possibilité de couverture à des conditions raisonnables.
+Art. 5
+
+Champ d’application (objet)
+
+La couverture comprend notamment les biens et les valeurs énumérés ci-après ainsi
+que les moyens de transport suivants:
+a.
+
+Les marchandises à l’importation, destinées à être consommées ou transformées en Suisse, qui sont d’importance vitale au sens de l’art. 2 LAP;
+
+b.
+
+Les marchandises à l’exportation, produites ou travaillées en Suisse;
+
+c.
+
+Les valeurs appartenant à des personnes domiciliées en Suisse;
+
+d.2 les biens d’importance vitale considérés, au cas par cas, comme assurables
+par le domaine transports;
+e.
+
+Les moyens de transport affectés au transport de marchandises et de valeurs
+au sens des lettres a à d, ou à celui des personnes chargées d’assurer l’approvisionnement du pays;
+
+f.
+
+Les moyens de transport qui sont mis en sécurité à titre préventif, en un lieu
+adéquat, en vue de l’approvisionnement du pays.
+
+Art. 6
+
+Champ d’application (temps et lieu)
+
+1 Le Conseil fédéral détermine le moment à partir duquel la couverture peut être ac-
+
+cordée. Celle-ci débute dès que la décision a été rendue (art. 16).
+2 Les objets mentionnés à l’art. 5 peuvent être assurés pendant leur transport par mer,
+
+par air, par eaux continentales et par terre. La couverture ARG peut aussi être accordée pour les trajets effectués à vide, en relation avec un transport assuré, ainsi que
+pour l’entreposage préalable, intermédiaire et postérieur, lorsqu’il est en relation
+avec un transport couvert par la Confédération. Si le moyen de transport est mis en
+sécurité à titre préventif en un lieu adéquat, la couverture s’étend aussi à la durée
+nécessaire à ce transfert.
+3 En principe, la couverture n’englobe pas les transports effectués sur territoire
+suisse. Elle peut cependant être étendue à ce territoire:
+
+2
+
+2
+
+a.
+
+A titre exceptionnel, pour de justes motifs;
+
+b.
+
+Pour des dommages causés par des violations de la neutralité suisse.
+
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+
+Assurance fédérale des transports contre les risques de guerre
+
+Art. 73
+
+531.711
+
+Limitation du risque
+
+1 Le domaine transports est autorisé, selon la situation et pour chaque cas particulier,
+
+à refuser ou limiter la couverture pour certains biens, valeurs, territoires, routes ou
+moyens de transport.
+2 Il peut fixer des franchises adéquates.
+
+Art. 84
+
+Relations entre les assurés et le domaine transports
+
+Pour les demandes de couverture et le déroulement de l’assurance fédérale des transports contre les risques de guerre, les assurés doivent s’adresser aux compagnies
+d’assurance mandatées par la Confédération. Ces dernières examinent, selon les directives de l’Office fédéral pour l’approvisionnement économique du pays établissant les critères d’acceptation, dans quelle mesure l’opération en question présente
+un intérêt pour cet approvisionnement. Dans les cas non prévus par ces directives
+ainsi que dans les cas douteux, l’examen relève du domaine transports, qui sollicite
+préalablement l’avis du domaine compétent.
+
+Section 3: Couverture automatique intérimaire
+Art. 9
+
+Contenu
+
+La Confédération peut en tout temps accorder la couverture lorsqu’éclate une grande
+guerre, que des armes nucléaires ou radioactives sont engagées ou que la Suisse est
+entraînée dans un conflit armé.
+Art. 10
+
+Evénement assuré
+
+Est considérée comme événement assuré la survenance de dommages causés par la
+perte, la destruction ou l’endommagement de l’objet assuré lorsqu’ils sont consécutifs à des événements mentionnés aux art. 2 et 9.
+Art. 11
+
+Octroi de la couverture
+
+La couverture est accordée sur requête. L’opération étant considérée comme présentant un intérêt pour l’approvisionnement du pays, il n’est pas nécessaire d’en apporter la preuve.
+Art. 12
+
+Champ d’application (objet)
+
+La couverture s’étend aux biens et aux valeurs énumérés à l’art. 5 ainsi qu’aux
+moyens de transport.
+
+3
+4
+
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+
+3
+
+531.711
+
+Art. 13
+
+Défense économique
+
+Champ d’application (temps et lieu)
+
+1 La couverture débute dès que la décision a été rendue (art. 16).
+2 La couverture prend fin dès l’octroi de la couverture générale ou dès le rejet de la
+
+requête, mais au plus tard, à défaut d’une demande d’octroi de la couverture générale, dès l’échéance du délai fixé dans les conditions générales d’assurance.
+3 La couverture est valable dans le monde entier.
+
+Art. 14
+
+Relations entre les assurés et le domaine transports5
+
+L’art. 8 est applicable par analogie.
+Art. 156
+
+Réassurance
+
+Sur requête des assureurs directs, le domaine transports est habilité à les réassurer
+pour la totalité de la couverture automatique intermédiaire des biens et des valeurs.
+
+Section 4: Dispositions communes
+Art. 167
+
+Forme juridique de l’ARG
+
+Le domaine transports accorde la couverture par voie de décision; il fixe les conditions générales ainsi que le montant des primes.
+Art. 17
+
+Naissance de l’obligation de payer les primes
+
+L’obligation de payer les primes naît le jour où la décision a été rendue (art. 16).
+Art. 18
+
+Suspension de l’assurance
+
+La couverture est suspendue tant que la Confédération dispose par contrainte des
+moyens de transport assurés.
+Art. 198
+
+Exécution et organisation
+
+1 Le domaine transports est chargé de l’exécution de l’ARG.
+2 Il fait appel aux compagnies d’assurance suisses agréées. Les compagnies étrangères agréées en Suisse ne pourront collaborer qu’aussi longtemps que l’Etat où elles
+ont leur siège accordera la réciprocité aux compagnies suisses.
+
+5
+6
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+Nouvelle teneur selon le ch. 8 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+
+Assurance fédérale des transports contre les risques de guerre
+
+Art. 20
+
+531.711
+
+Subrogation
+
+Lorsque la Confédération a versé une indemnité, elle est subrogée aux droits que le
+bénéficiaire peut avoir envers des tiers, quelle que soit la nature juridique dont ces
+droits découlent. A la demande de la Confédération, le bénéficiaire est tenu de prendre les mesures nécessaires pour faire valoir ces droits.
+Art. 21
+
+Financement
+
+1 Le produit des primes et les autres recettes encaissées au titre de l’assurance des
+
+transports contre les risques de guerre seront affectés à la création d’une réserve spéciale.
+2 Les dépenses pour l’assurance des transports contre les risques de guerre devront
+être imputées à la réserve; si cette dernière est insuffisante, la Confédération versera
+une avance, prélevée sur les ressources générales de la Confédération, qui devra être
+amortie au moyen du produit futur des primes.
+
+Art. 22
+
+Autorisations délivrées par la Confédération
+
+L’octroi de la couverture par la Confédération ne donne aucun droit à des autorisations, telles que permis d’importation ou d’exportation.
+
+Section 5: Dispositions finales
+Art. 23
+
+Réserves existantes
+
+Les réserves existantes fondées sur la législation antérieure et provenant du produit
+des primes encaissées au titre de l’assurance des transports contre les risques de
+guerre seront transférées aux réserves créées en vertu de la nouvelle législation.
+Art. 24
+
+Abrogation du droit en vigueur
+
+L’arrêté du Conseil fédéral du 31 janvier 19569 sur l’assurance des transports contre
+les risques de guerre est abrogé.
+Art. 25
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juin 1986.
+
+9
+
+Non publié au RO.
+
+5
+
+531.711
+
+6
+
+Défense économique
