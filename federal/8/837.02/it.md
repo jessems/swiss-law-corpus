@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20020601-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione [OADI1])
-del 31 agosto 1983 (Stato 16 luglio 2002)
+del 31 agosto 1983 (Stato 29 ottobre 2002)
 
 II Consiglio federale svizzero,
 visto l’articolo 109 della legge federale del 25 giugno 19822 su l’assicurazione
@@ -670,7 +670,7 @@ ogni assicurato.
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 Introdotta dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Nuovo testo giusta il n. 4
-dell'art. 35 dell'O del 22 mag. 2002 sull’introduzione della libera circolazione delle persone
+dell’art. 35 dell’O del 22 mag. 2002 sull’introduzione della libera circolazione delle persone
 (RS 142.203).
 RS 0.831.109.268.1
 RS 0.831.109.268.11
@@ -1890,8 +1890,9 @@ anni (art. 35 cpv. 1 LADI).
 
 28
 
-Introdotto dal n. I dell’O del 25 giu. 1997, in vigore dal 1° ago. 1997 fino al 30 giu. 1998
-(RU 1997 1547).
+Introdotto dal n. I dell’O del 25 giu. 1997, in vigore dal 1° ago. 1997 fino al 30 giu. 1998 (RU
+1997 1547). Prorogato fino al 30 giu. 2003 dal n. I dell’O del 30 set. 2002 (RU 2002
+3352).
 
 837.02
 
@@ -3530,7 +3531,7 @@ degli URC. Esso provvede al coordinamento sul piano nazionale nonché all’adem
 202
 
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-Nuovo testo giusta il n. 4 dell'art. 35 dell'O del 22 mag. 2002 sull’introduzione della libera
+Nuovo testo giusta il n. 4 dell’art. 35 dell’O del 22 mag. 2002 sull’introduzione della libera
 circolazione delle persone (RS 142.203).
 Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° giu. 2002 (RU 2002 1094).
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
