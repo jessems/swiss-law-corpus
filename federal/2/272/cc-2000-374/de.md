@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
 title: "Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG)"
 short: "GestG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/374/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-374-20010101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/374/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-374-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 272
 
 (Gerichtsstandsgesetz, GestG)
-vom 24. März 2000 (Stand am 3. Oktober 2000)
+vom 24. März 2000 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 30 und 122 der Bundesverfassung1,
@@ -118,8 +118,8 @@ Widerklage
 
 klage mit der Hauptklage in einem sachlichen Zusammenhang steht.
 2 Der Gerichtsstand bleibt bestehen, auch wenn die Hauptklage aus irgendeinem
-Grund dahinfällt.
 
+Grund dahinfällt.
 Art. 7
 
 Klagenhäufung
@@ -228,7 +228,6 @@ SR 235.1
 3
 
 272
-
 Art. 14
 
 Zivilrechtspflege
@@ -305,7 +304,6 @@ Gerichtsstandsgesetz
 vom 4. Oktober 19916 über das bäuerliche Bodenrecht) können auch am Ort der
 gelegenen Sache erhoben werden.
 2 Für Massnahmen im Zusammenhang mit dem Erbgang ist die Behörde am letzten
-
 Wohnsitz des Erblassers oder der Erblasserin zuständig; ist der Tod nicht am Wohnsitz eingetreten, so macht die Behörde des Sterbeortes derjenigen des Wohnortes
 Mitteilung und trifft die nötigen Massnahmen zur Sicherung der Vermögenswerte
 am Sterbeort.
@@ -332,9 +330,8 @@ andere Klagen, die sich auf das Grundstück beziehen, wie solche auf Übertragun
 Rechte an Grundstücken; diese Klagen können auch beim Gericht am
 Wohnsitz oder Sitz der beklagten Partei erhoben werden.
 
-2 Bezieht
+2 Bezieht sich eine Klage auf mehrere Grundstücke, so ist das Gericht am Ort
 
-sich eine Klage auf mehrere Grundstücke, so ist das Gericht am Ort
 zuständig, an dem das flächenmässig grösste Grundstück liegt.
 Art. 20
 
@@ -364,10 +361,6 @@ b.
 
 die mietende oder pachtende Partei von Wohn- oder Geschäftsräumen;
 
-c.
-
-die pachtende Partei bei landwirtschaftlichen Pachtverhältnissen;
-
 SR 211.412.11
 
 5
@@ -375,6 +368,10 @@ SR 211.412.11
 272
 
 Zivilrechtspflege
+
+c.
+
+die pachtende Partei bei landwirtschaftlichen Pachtverhältnissen;
 
 d.
 
@@ -398,9 +395,10 @@ b
 für Klagen des Anbieters oder der Anbieterin das Gericht am Wohnsitz der
 beklagten Partei.
 
-2 Als Konsumentenverträge gelten Verträge über Leistungen des üblichen Verbrauchs, die für die persönlichen oder familiären Bedürfnisse des Konsumenten oder
-der Konsumentin bestimmt sind und von der anderen Partei im Rahmen ihrer beruflichen oder gewerblichen Tätigkeit angeboten werden.
+2 Als
 
+Konsumentenverträge gelten Verträge über Leistungen des üblichen Verbrauchs, die für die persönlichen oder familiären Bedürfnisse des Konsumenten oder
+der Konsumentin bestimmt sind und von der anderen Partei im Rahmen ihrer beruflichen oder gewerblichen Tätigkeit angeboten werden.
 Art. 23
 
 Miete und Pacht unbeweglicher Sachen
@@ -409,8 +407,8 @@ Miete und Pacht unbeweglicher Sachen
 
 hörde und das Gericht am Ort der Sache zuständig.
 2 Für Klagen aus landwirtschaftlicher Pacht ist das Gericht am Wohnsitz oder Sitz
-der beklagten Partei oder am Ort der gepachteten Sache zuständig.
 
+der beklagten Partei oder am Ort der gepachteten Sache zuständig.
 Art. 24
 
 Arbeitsrecht
@@ -419,7 +417,9 @@ Arbeitsrecht
 
 Partei oder am Ort, an dem der Arbeitnehmer oder die Arbeitnehmerin gewöhnlich
 die Arbeit verrichtet, zuständig.
-2 Für Klagen einer stellensuchenden Person, eines Arbeitnehmers oder einer Arbeitnehmerin, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 19897 stützen,
+2 Für Klagen einer stellensuchenden Person, eines Arbeitnehmers oder einer Arbeit-
+
+nehmerin, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 19897 stützen,
 ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
 3 Bei vorübergehend entsandten Arbeitnehmern und Arbeitnehmerinnen ist zusätz-
 
@@ -442,8 +442,7 @@ Art. 25
 Grundsatz
 
 Für Klagen aus unerlaubter Handlung ist das Gericht am Wohnsitz oder Sitz der
-geschädigten Person oder der beklagten Partei oder am Handlungs- oder am
-Erfolgsort zuständig.
+geschädigten Person oder der beklagten Partei oder am Handlungs- oder am Erfolgsort zuständig.
 Art. 26
 
 Motorfahrzeug- und Fahrradunfälle
@@ -453,8 +452,8 @@ Motorfahrzeug- und Fahrradunfälle
 oder am Wohnsitz oder Sitz der beklagten Partei zuständig.
 2 Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrs-
 
-gesetzes vom 19. Dez. 19588; SVG) oder gegen den nationalen Garantiefonds (Art.
-76 SVG) ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort einer
+gesetzes vom 19. Dez. 19588; SVG) oder gegen den nationalen Garantiefonds
+(Art. 76 SVG) ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort einer
 Zweigniederlassung dieser Einrichtungen zuständig.
 Art. 27
 
@@ -476,6 +475,29 @@ Gesellschaftsrecht
 
 Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am
 Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
+Art. 29a9
+
+Fusionen, Spaltungen, Umwandlungen
+und Vermögensübertragungen
+
+Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 200310 stützen, ist das
+Gericht am Sitz eines der beteiligten Rechtsträger zuständig.
+
+8
+9
+10
+
+SR 741.01
+Eingefügt durch Anhang Ziff. 3 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
+SR 221.301
+
+7
+
+272
+
+Zivilrechtspflege
+
 Art. 30
 
 Kraftloserklärung von Wertpapieren und Zahlungsverbot
@@ -486,17 +508,6 @@ schaft und für die Kraftloserklärung der übrigen Wertpapiere das Gericht am W
 2 Für Zahlungsverbote aus Wechsel und Check und für deren Kraftloserklärung ist
 
 das Gericht am Zahlungsort zuständig.
-
-8
-
-SR 741.01
-
-7
-
-272
-
-Zivilrechtspflege
-
 Art. 31
 
 Anleihensobligationen
@@ -507,7 +518,7 @@ Art. 32
 
 Anlagefonds
 
-Für Klagen der Anleger9 gegen die Fondsleitung, die Depotbank, den Vertriebsträger, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die
+Für Klagen der Anleger11 gegen die Fondsleitung, die Depotbank, den Vertriebsträger, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die
 Vertretung der Anlegergemeinschaft, den Beobachter sowie gegen den Sachwalter
 eines Anlagefonds ist das Gericht am Sitz der Fondsleitung zwingend zuständig.
 
@@ -524,6 +535,16 @@ Art. 34
 
 Klage binnen 30 Tagen beim zuständigen Gericht neu angebracht, so gilt als Zeitpunkt der Klageanhebung das Datum der ersten Einreichung.
 
+11
+
+8
+
+Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet.
+
+Gerichtsstandsgesetz
+
+272
+
 6. Kapitel:
 Identische und in Zusammenhang stehende Klagen
 Art. 35
@@ -534,19 +555,10 @@ Identische Klagen
 
 denselben Parteien rechtshängig gemacht, so setzt jedes später angerufene Gericht
 das Verfahren aus, bis das zuerst angerufene Gericht über seine Zuständigkeit entschieden hat.
-2 Ein später angerufenes Gericht tritt auf die Klage nicht ein, sobald die Zuständigkeit des zuerst angerufenen Gerichts feststeht.
+2 Ein später angerufenes Gericht tritt auf die Klage nicht ein, sobald die Zuständig-
 
-9
-
-8
-
-Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet.
-
-Gerichtsstandsgesetz
-
+keit des zuerst angerufenen Gerichts feststeht.
 Art. 36
-
-272
 
 In Zusammenhang stehende Klagen
 
@@ -575,18 +587,6 @@ Gerichtsstandsvereinbarung
 
 Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach bisherigem
 Recht, wenn sie vor dem Inkrafttreten dieses Gesetzes getroffen worden ist.
-Art. 40
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 200110
-
-10
-
-BRB vom 7. Sept. 2000 (AS 2000 2364)
 
 9
 
@@ -594,76 +594,54 @@ BRB vom 7. Sept. 2000 (AS 2000 2364)
 
 Zivilrechtspflege
 
+Art. 40
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 200112
+
+12
+
+10
+
+BRB vom 7. Sept. 2000 (AS 2000 2364)
+
+Gerichtsstandsgesetz
+
+272
 Anhang
 
 Änderung von Bundesgesetzen
-1. Bundesrechtspflegegesetz11
+1. Bundesrechtspflegegesetz13
 Ingress
 ...
 Art. 41 Abs. 2
 ...
 
-2. Zivilgesetzbuch12
+2. Zivilgesetzbuch14
 Ingress
 ...
 Art. 28b, 28f Abs. 2, 28l Abs. 2 und 35 Abs. 2
 Aufgehoben
 Art. 135 Abs. 1
 ...
-Art. 180, 186
+Art. 180 und 186
 Aufgehoben
 Art. 190 Randtitel und Abs. 2
 ...
 2 Aufgehoben
+
 Art. 194
 Aufgehoben
-Art. 220 Abs. 3
-...
-Art. 253
-Aufgehoben
-11
-12
-
-10
-
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Gerichtsstandsgesetz
-
-272
-
-Art. 279 Randtitel sowie Abs. 2 und 3
-...
-2 und 3
-Aufgehoben
-Art. 538 Randtitel und Abs. 2
-...
-2 Aufgehoben
-Art. 551 Abs. 1 und 3
-...
-3 Aufgehoben
-Art. 712l Abs. 2
-...
-
-3. Bundesgesetz vom 4. Oktober 199113 über das bäuerliche Bodenrecht
-Ingress
-...
-Art. 82
-Aufgehoben
-
-4. Bundesgesetz vom 16. Dezember 198314 über den Erwerb von Grundstücken
-durch Personen im Ausland
-Ingress
-...
-Art. 27 Abs. 1 Einleitungssatz
-...
 
 13
 14
 
-SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 11
 
@@ -671,7 +649,51 @@ SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erl
 
 Zivilrechtspflege
 
-5. Obligationenrecht15
+Art. 220 Abs. 3
+...
+Art. 253
+Aufgehoben
+Art. 279 Randtitel sowie Abs. 2 und 3
+...
+2 und 3 Aufgehoben
+
+Art. 538 Randtitel und Abs. 2
+...
+2 Aufgehoben
+
+Art. 551 Abs. 1 und 3
+...
+3 Aufgehoben
+
+Art. 712l Abs. 2
+...
+
+3. Bundesgesetz vom 4. Oktober 199115 über das bäuerliche Bodenrecht
+Ingress
+...
+Art. 82
+Aufgehoben
+
+4. Bundesgesetz vom 16. Dezember 198316 über den Erwerb
+von Grundstücken durch Personen im Ausland
+Ingress
+...
+15
+16
+
+12
+
+SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Gerichtsstandsgesetz
+
+272
+
+Art. 27 Abs. 1 Einleitungssatz
+...
+
+5. Obligationenrecht17
 Art. 40g
 Aufgehoben
 Art. 92 Abs. 2
@@ -691,54 +713,9 @@ Art. 1072 Abs. 1
 Art. 1165 Abs. 4
 Aufgehoben
 
-6. Bundesgesetz vom 28. März 190516 über die Haftpflicht der Eisenbahn- und
-Dampfschifffahrtsunternehmungen und der Schweizerischen Post
-Art. 19
-Aufgehoben
-
-15
-16
-
-12
+17
 
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 221.112.742
-
-Gerichtsstandsgesetz
-
-272
-
-7. Bundesgesetz vom 4. Oktober 198517 über die landwirtschaftliche Pacht
-Ingress
-...
-Art. 48 Sachüberschrift und Abs. 2
-...
-2 Aufgehoben
-
-8. Bundesgesetz vom 2. April 190818 über den Versicherungsvertrag
-Ingress
-...
-Art. 46a
-...
-
-9. Urheberrechtsgesetz vom 9. Oktober 199219
-Ingress
-...
-Art. 64 Sachüberschrift sowie Abs. 1 und 2
-...
-1 und 2
-
-Aufgehoben
-Art. 65 Abs. 3
-Aufgehoben
-
-17
-18
-19
-
-SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 231.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 13
 
@@ -746,84 +723,80 @@ SR 231.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Zivilrechtspflege
 
-10. Markenschutzgesetz vom 28. August 199220
-Ingress
-...
-Art. 58 Sachüberschrift sowie Abs. 1 und 2
-...
-1 und 2
-
-Aufgehoben
-Art. 59 Abs. 3
+6. Bundesgesetz vom 28. März 190518 über die Haftpflicht
+der Eisenbahn- und Dampfschifffahrtsunternehmungen und
+der Schweizerischen Post
+Art. 19
 Aufgehoben
 
-11. Patentgesetz vom 25. Juni 195421
+7. Bundesgesetz vom 4. Oktober 198519 über die landwirtschaftliche
+Pacht
 Ingress
 ...
-Art. 75, 78, 86 Abs. 3
-Aufgehoben
+Art. 48 Sachüberschrift und Abs. 2
+...
+2 Aufgehoben
 
-12. Sortenschutzgesetz vom 20. März 197522
+8. Bundesgesetz vom 2. April 190820 über den Versicherungsvertrag
 Ingress
 ...
-Art. 41 und 47
-Aufgehoben
-
-13. Bundesgesetz vom 19. Juni 199223 über den Datenschutz
-Ingress
+Art. 46a
 ...
 
+9. Urheberrechtsgesetz vom 9. Oktober 199221
+Ingress
+...
+Art. 64 Sachüberschrift sowie Abs. 1 und 2
+...
+1 und 2 Aufgehoben
+18
+19
 20
 21
-22
-23
 
 14
 
-SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 232.16. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 221.112.742
+SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 231.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Gerichtsstandsgesetz
 
 272
 
-Art. 15 Abs. 4
-...
-
-14. Bundesgesetz vom 19. Dezember 198624 gegen den unlauteren Wettbewerb
-Ingress
-...
-Art. 12 Sachüberschrift und Abs. 1
-...
-1 Aufgehoben
-
-15. Kartellgesetz vom 6. Oktober 199525
-Ingress
-...
-Art. 14 Abs. 2
+Art. 65 Abs. 3
 Aufgehoben
 
-16. Kernenergiehaftpflichtgesetz vom 18. März 198326
+10. Markenschutzgesetz vom 28. August 199222
 Ingress
 ...
-Art. 24
+Art. 58 Sachüberschrift sowie Abs. 1 und 2
+...
+1 und 2 Aufgehoben
+
+Art. 59 Abs. 3
 Aufgehoben
 
-17. Strassenverkehrsgesetz vom 19. Dezember 195827
+11. Patentgesetz vom 25. Juni 195423
 Ingress
 ...
+Art. 75, 78, 86 Abs. 3
+Aufgehoben
 
+12. Sortenschutzgesetz vom 20. März 197524
+Ingress
+...
+Art. 41 und 47
+Aufgehoben
+
+22
+23
 24
-25
-26
-27
 
-SR 241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 251. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 732.44. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 232.16. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 15
 
@@ -831,10 +804,54 @@ SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Zivilrechtspflege
 
+13. Bundesgesetz vom 19. Juni 199225 über den Datenschutz
+Ingress
+...
+Art. 15 Abs. 4
+...
+
+14. Bundesgesetz vom 19. Dezember 198626 gegen den
+unlauteren Wettbewerb
+Ingress
+...
+Art. 12 Sachüberschrift und Abs. 1
+...
+1 Aufgehoben
+
+15. Kartellgesetz vom 6. Oktober 199527
+Ingress
+...
+Art. 14 Abs. 2
+Aufgehoben
+
+16. Kernenergiehaftpflichtgesetz vom 18. März 198328
+Ingress
+...
+Art. 24
+Aufgehoben
+25
+26
+27
+28
+
+16
+
+SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 251. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 732.44. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+Gerichtsstandsgesetz
+
+272
+
+17. Strassenverkehrsgesetz vom 19. Dezember 195829
+Ingress
+...
 Art. 84
 Aufgehoben
 
-18. Eisenbahngesetz vom 20. Dezember 195728
+18. Eisenbahngesetz vom 20. Dezember 195730
 Ingress
 ...
 Art. 4
@@ -842,41 +859,40 @@ Aufgehoben
 Art. 95 Abs. 1 erster Satzteil
 ...
 
-19. Bundesgesetz vom 5. Oktober 199029 über die Anschlussgleise
+19. Bundesgesetz vom 5. Oktober 199031 über die Anschlussgleise
 Ingress
 ...
 Art. 21 Abs. 4
 ...
 
-20. Bundesgesetz vom 29. März 195030 über die Trolleybusunternehmungen
+29
+30
+31
+
+SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 742.141.5. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+17
+
+272
+
+Zivilrechtspflege
+
+20. Bundesgesetz vom 29. März 195032 über
+die Trolleybusunternehmungen
 Ingress
 ...
 Art. 15 Abs. 3
 Aufgehoben
 
-21. Rohrleitungsgesetz vom 4. Oktober 196331
+21. Rohrleitungsgesetz vom 4. Oktober 196333
 Ingress
 ...
-28
-29
-30
-31
-
-16
-
-SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 742.141.5. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 746.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Gerichtsstandsgesetz
-
-272
-
 Art. 40
 Aufgehoben
 
-22. Postorganisationsgesetz vom 30. April 199732
+22. Postorganisationsgesetz vom 30. April 199734
 Ingress
 ...
 Gliederungstitel vor Art. 16
@@ -886,71 +902,71 @@ Aufgehoben
 Art. 17
 Aufgehoben
 
-23. Postgesetz vom 30. April 199733
+32
+33
+34
+
+18
+
+SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 746.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 783.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Gerichtsstandsgesetz
+
+272
+
+23. Postgesetz vom 30. April 199735
 Ingress
 ...
 Art. 17 Abs. 2
 Aufgehoben
 
-24. Telekommunikationsunternehmungsgesetz vom 30. April 1997 34
+24. Telekommunikationsunternehmungsgesetz vom 30. April 199736
 Ingress
 ...
 Art. 19 Abs. 2 und 3
 Aufgehoben
 
-32
-33
-34
-
-SR 783.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 784.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-17
-
-272
-
-Zivilrechtspflege
-
-25. Arbeitsvermittlungsgesetz vom 6. Oktober 198935
+25. Arbeitsvermittlungsgesetz vom 6. Oktober 198937
 Ingress
 ...
 Gliederungstitel vor Art. 10
 ...
-Art. 10 Abs.1
+Art. 10 Abs. 1
 Aufgehoben
 Gliederungstitel vor Art. 23
 ...
 Art. 23 Abs. 1
 Aufgehoben
 
-26. Bundesgesetz vom 4. Oktober 193036 über die Handelsreisenden
+35
+36
+37
+
+SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 784.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 823.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+19
+
+272
+
+Zivilrechtspflege
+
+26. Bundesgesetz vom 4. Oktober 193038 über die Handelsreisenden
 Ingress
 ...
 Art. 11
 Aufgehoben
 
-27. Anlagefondsgesetz vom 18. März 199437
+27. Anlagefondsgesetz vom 18. März 199439
 Ingress
 ...
 9. Kapitel (Art. 68)
 Aufgehoben
 
-35
-36
-37
-
-18
-
-SR 823.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 943.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 951.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Gerichtsstandsgesetz
-
-272
-
-28. Versicherungsaufsichtsgesetz vom 23. Juni 197838
+28. Versicherungsaufsichtsgesetz vom 23. Juni 197840
 Ingress
 ...
 Gliederungstitel vor Art. 26
@@ -959,13 +975,12 @@ Art. 28 und 29
 Aufgehoben
 
 38
-
-SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-19
-
-272
+39
+40
 
 20
 
-Zivilrechtspflege
+[AS 10 219, 2000 2355 Anhang Ziff. 26. AS 2002 3080 Art. 20]. Siehe heute: das BG
+vom 23. März 2001 über das Gewerbe der Reisenden (SR 943.1).
+SR 951.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
