@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordonnance du 7 décembre 1998 concernant la réorganisation du marché laitier (Ordonnance de transition dans le domaine du lait)"
 lang: "fr"
-version: "2002-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021220-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernant la réorganisation du marché laitier
 
 916.350.3
 
-du 7 décembre 1998 (Etat le 21 janvier 2003)
+du 7 décembre 1998 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 177 et 187, al. 2, 3, 5 et 14, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -27,9 +27,8 @@ Art. 1
 Commercialisation des fromages de l’Union par l’Union suisse
 du commerce de fromage
 
-1 A partir du 1er mai 1999, l’Union suisse du commerce de fromage SA (USF) ac-
+1 A partir du 1er mai 1999, l’Union suisse du commerce de fromage SA (USF) accomplit les tâches suivantes conformément au droit en vigueur:
 
-complit les tâches suivantes conformément au droit en vigueur:
 a.
 
 elle prend en charge le fromage de l’Union fabriqué avec du lait commercialisé avant le 1er mai 1999;
@@ -40,8 +39,7 @@ elle affine et taxe le fromage pris en charge;
 
 c.
 
-elle entrepose ce fromage jusqu’au moment où les maisons membres le
-prennent en charge ou jusqu’au moment où elle le vend elle-même;
+elle entrepose ce fromage jusqu’au moment où les maisons membres le prennent en charge ou jusqu’au moment où elle le vend elle-même;
 
 d.
 
@@ -52,10 +50,11 @@ e.
 elle verse les subventions à l’exportation de fromage pris en charge et exporté.
 
 2 L’USF doit avoir cessé les activités visées à l’al. 1 et recouvré ses créances le
+
 31 décembre 1999.
 3 Le Département fédéral de l’économie (DFE) acquiert l’ensemble des droits liés
-aux marques développées par l’USF et aux quotas d’importation établis sur le marché. Il peut habiliter des tiers à les utiliser par voie de contrat de licence ou les vendre dans les conditions de concurrence.
 
+aux marques développées par l’USF et aux quotas d’importation établis sur le marché. Il peut habiliter des tiers à les utiliser par voie de contrat de licence ou les vendre dans les conditions de concurrence.
 Art. 2
 
 Commercialisation de beurre par la BUTYRA
@@ -65,7 +64,8 @@ Commercialisation de beurre par la BUTYRA
 accomplit les tâches suivantes conformément au droit en vigueur:
 a.
 
-elle prend en charge le beurre qui ne peut trouver librement preneur, fabriqué avec du lait commercialisé avant le 1er mai 1999;
+elle prend en charge le beurre qui ne peut trouver librement preneur, fabriqué
+avec du lait commercialisé avant le 1er mai 1999;
 
 RO 1999 1197
 1
@@ -87,8 +87,8 @@ elle entrepose le beurre pris en charge jusqu’à la vente;
 
 d.
 
-elle vend le beurre pris en charge ainsi que les stocks lui appartenant qui
-sont disponibles le 30 avril 1999.
+elle vend le beurre pris en charge ainsi que les stocks lui appartenant qui sont
+disponibles le 30 avril 1999.
 
 2 Elle verse les contributions destinées à réduire le prix jusqu’au 30 juin 1999.
 3 Le 31 décembre 1999, elle doit avoir cessé les activités visées à l’al. 1, recouvré
@@ -100,9 +100,10 @@ Art. 3
 Dissolution de la BUTYRA
 
 1 La coopérative BUTYRA doit être dissoute.
-2 Le DFE acquiert l’ensemble des droits découlant des marques développées et protégées par la BUTYRA. Il peut confier à des tiers l’utilisation et l’administration de
-celles-ci par contrat de licence.
+2 Le DFE acquiert l’ensemble des droits découlant des marques développées et pro-
 
+tégées par la BUTYRA. Il peut confier à des tiers l’utilisation et l’administration de
+celles-ci par contrat de licence.
 Art. 4
 
 Coûts et recettes provenant de la liquidation de l’USF et
@@ -190,6 +191,7 @@ Encaissement des taxes à affectation spéciale par l’UCPL
 ou par l’organisation qui lui succédera
 
 1 En principe, l’UCPL encaisse jusqu’au 31 août 1999 les taxes suivantes prévues
+
 par le droit en vigueur:
 
 2
@@ -218,8 +220,8 @@ sur l’économie laitière 1988, pour la période du 1er novembre 1998 au
 art. 2 let. n]
 [RO 1995 2079 4932 art. 3 ch. 17, 1996 1723, 1997 1452, 1998 12. RO 1999 295 art. 2
 let. k]
-[RO 1993 1669 3038, 1994 420 2716, 1995 3092, 1996 779, 1997 733 1224, 1998 9.
-RO 1999 295 art. 2 let. f]
+[RO 1993 1669 3038, 1994 420 2716, 1995 3092, 1996 779, 1997 733 1224, 1998 9. RO
+1999 295 art. 2 let. f]
 [RO 1988 734, 1993 879 annexe 3 ch. 38. RO 1999 295 art. 2 let. o]
 [RO 1989 504, 1991 857 appendice ch. 31, 1992 288 annexe ch. 55, 1993 325 ch. I 14,
 1994 1634 ch. I 4, 1995 2077. RO 1998 3033 annexe let. m]
@@ -248,15 +250,18 @@ briqués durant la période de contrôle allant du 1er avril 1998 au 30 avril 19
 s’il existe, l’excédent de production des douze derniers mois précédant ladite période. Cette prise en compte n’est autorisée que si la part de poudre de lait écrémé
 n’est pas inférieure à 53 % durant la période de contrôle.
 2 Si une prise en compte n’est pas possible, le fabricant doit ajouter, le 31 décembre
+
 1999 au plus tard, la part requise de poudre de lait écrémé à la production courante
 de succédanés du lait.
 3 Si le fabricant n’ajoute pas après coup la poudre de lait écrémé ou s’il en ajoute
+
 une quantité insuffisante, il doit verser à l’office une indemnité correspondant à la
 différence entre la composition prescrite et la composition effective.
-4 Les taux prévus à partir du 1er mai 1999 s’appliquent aux succédanés du lait produits en avril 1999, pour autant que ces succédanés répondent aux exigences fixées à
+4 Les taux prévus à partir du 1er mai 1999 s’appliquent aux succédanés du lait pro-
+
+duits en avril 1999, pour autant que ces succédanés répondent aux exigences fixées à
 l’art. 7 de l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait10 (OSL).
 La marchandise ne doit pas être livrée avant le 1er mai 1999.
-
 Art. 8
 
 Contributions demandées après le 31 juillet 1999
@@ -333,138 +338,30 @@ Le décompte des aides est établi pour la période du 1er novembre au 31 octobr
 Le droit aux aides s’éteint si la demande n’est pas déposée le 15 décembre au plus
 tard.
 
-Section 2 Aides pour le beurre
-Art. 12
-
-Aides pour le beurre de choix et pour les mélanges de beurre
-
-1 Des aides peuvent être versées jusqu’au 30 avril 2004 pour le beurre de choix et
-
-pour les mélanges de beurre.
-2 Le beurre de choix et les mélanges de beurre doivent être produits et vendus dans
-
-l’entreprise du bénéficiaire.
-3 Il n’est pas accordé d’aides pour le beurre de choix ni pour les mélanges de beurre
-transformés:
+Section 2 ...
+Art. 12 à 1514
+Art. 15a15
 
 11
 12
 13
+14
+15
 
-a.
-
-en produits laitiers fabriqués avec des composants du lait (recombinaisons);
-
-b.
-
-en beurre pauvre en calories;
-
-c.
-
-en margarine, en graisses comestibles et en graisses de cuisine contenant
-plus de 20 % de matière grasse du lait destinées aux consommateurs;
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er mai 2002
 (RO 2002 214).
 RS 916.350.2
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 843).
+Abrogés par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4941).
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 843). Abrogé par le ch. I de l’O du
+26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4941).
 
 5
 
 916.350.3
 
 Agriculture
-
-d.14 en beurre de petit-lait ou en beurre de fromagerie;
-e.15 en autres produits à tartiner.
-4 Le DFE fixe le montant des aides.
-5 Il n’est pas accordé d’aide pour le beurre importé au taux du contingent, à la faveur
-d’un permis général d’importation (PGI) pour beurre destiné à l’industrie alimentaire.16
-
-Art. 13
-
-Beurre de choix
-
-1 Par beurre de choix, on entend le beurre:
-
-a.
-
-fabriqué à partir de crème de lait suisse qui a subi un traitement thermique
-garantissant que le beurre présente une réaction négative au test de la phosphatase;
-
-b.
-
-obtenu par agglomération en baratte traditionnelle ou continue;
-
-c.
-
-contenant 25 ppb (25 µg/kg) de cuivre au plus;
-
-d.
-
-répondant aux exigences en matière de qualité fixées dans l’annexe 1;
-
-e.
-
-ayant obtenu plus de quatre points selon le schéma d’appréciation présenté
-dans l’annexe 2;
-
-f.
-
-n’ayant pas été stocké ni congelé.
-
-2 Le DFE peut confier le contrôle de la qualité et l’appréciation du beurre au sens de
-
-l’annexe 2 à une organisation privée.
-Art. 14
-
-Mélanges de beurre
-
-1 Par mélanges de beurre, on entend les mélanges:
-
-a.
-
-composés de beurre de choix et/ou de beurre importé avec du beurre de petit-lait; et
-
-b.
-
-répondant aux exigences en matière de qualité et aux dispositions relatives
-au dosage fixées dans l’annexe 1.
-
-2 Le DFE détermine le procédé de mélange.
-3 Les mélanges de beurre doivent être commercialisés sous la marque protégée «Le
-
-Beurre» et dans les emballages originaux autorisés par le DFE.
-4 Le DFE peut charger une organisation privée d’effectuer le contrôle de la qualité et
-
-d’administrer la marque «Le Beurre».
-Art. 15
-
-Demandes
-
-Les demandes de versement des aides pour le beurre doivent être adressées tous les
-mois au service administratif.
-14
-15
-16
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
-Introduite par le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
-Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
-
-Réorganisation du marché laitier
-
-Art. 15a17
-
-916.350.3
-
-Décompte et péremption du droit aux suppléments
-
-1 Le décompte des aides est établi pour la période du 1er novembre au 31 octobre.
-2 Le droit aux aides s’éteint si la demande n’est pas déposée le 15 décembre au plus
-tard.
 
 Section 3
 Aides pour la poudre de lait entier et pour le lait concentré
@@ -475,26 +372,28 @@ Aides
 1 La Confédération peut accorder jusqu’au 30 avril 2002 des aides pour la poudre de
 
 lait et pour le lait concentré suisses transformés dans l’établissement.
-2 Le DFE fixe le montant de l’aide par kg net de poudre de lait entier contenant
+2 Le DFE fixe le montant de l’aide par kg net de poudre de lait entier contenant 26 %
 
-26 % de matière grasse du lait. Il peut fixer une aide majorée bénéficiant aux utilisateurs qui renoncent à leur droit d’importation.
+de matière grasse du lait. Il peut fixer une aide majorée bénéficiant aux utilisateurs
+qui renoncent à leur droit d’importation.
 3 Il peut également verser une aide aux maisons qui fabriquent et transforment dans
 
 leur établissement de la poudre de lait entier et du lait concentré à base de lait suisse.
 4 S’il est transformé dans l’exploitation, le concentré obtenu à partir de lait suisse est
-assimilé à la poudre de lait entier.18
 
+assimilé à la poudre de lait entier.16
 Art. 17
 
 Demandes
 
 Les demandes de versement des aides pour la poudre de lait entier et pour le concentré de lait doivent être adressées tous les mois au service administratif.
-Art. 17a19
+Art. 17a17
 
 Décompte et péremption du droit aux suppléments
 
 1 Le décompte des aides est établi pour la période du 1er novembre au 31 octobre.
 2 Le droit aux aides s’éteint si la demande n’est pas déposée le 15 décembre au plus
+
 tard.
 
 Chapitre 3 Suppléments et contributions aux frais
@@ -504,60 +403,63 @@ Supplément de non-ensilage
 
 1 La Confédération verse, jusqu’au 30 avril 2000, le supplément de non-ensilage
 
-prévu par l’art. 3 OSL20, pour l’ensemble du lait donné par les vaches nourries sans
+prévu par l’art. 3 OSL18, pour l’ensemble du lait donné par les vaches nourries sans
 ensilage et transformé en fromages conformément à l’ordonnance du 19 octobre
+1983 sur le classement selon des zones et l’encouragement de la production de fromage19.
+2 Les demandes de supplément doivent être adressées tous les mois au service admi-
+
+nistratif.
+
+16
 17
 18
 19
-20
 
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 843).
+6
+
 Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 843).
 RS 916.350.2
+[RO 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. RO 1999 295
+art. 2 let. n]
 
-7
+Réorganisation du marché laitier
+
+Art. 19
 
 916.350.3
-
-Agriculture
-
-1983 sur le classement selon des zones et l’encouragement de la production de fromage21.
-2 Les demandes de supplément doivent être adressées tous les mois au service admi-
-
-nistratif.
-Art. 19
 
 Suppléments de prix pour regroupement de la production fromagère
 
 1 La Confédération peut verser, jusqu’au 30 avril 2000, les suppléments de prix pour
 
-regroupement de la production fromagère octroyés en vertu de l’art. 8 de l’ordonnance du 19 octobre 1983 sur le classement selon des zones et l’encouragement de
-la production de fromage22, bien que cet article ait été abrogé par la modification du
-12 avril 1995.
+regroupement de la production fromagère octroyés en vertu de l’art. 8 de l’ordonnance du 19 octobre 1983 sur le classement selon des zones et l’encouragement de la
+production de fromage20, bien que cet article ait été abrogé par la modification du 12
+avril 1995.
 2 Les demandes de versement des suppléments doivent être adressées en mai et no-
 
 vembre au service administratif.
-Art. 2023
+Art. 2021
 
 Contributions aux frais visant à garantir la production de fromage en
 zone d’ensilage
 
-1 La Confédération peut verser jusqu’au 30 avril 2002 des contributions aux frais
+1 La Confédération peut verser jusqu’au 30 avril 2002 des contributions aux frais des
 
-des fromagers et des propriétaires de fromagerie qui étaient assignés à la zone
-d’ensilage en vertu du droit en vigueur et qui, durant le semestre d’été, transforment
-du lait en fromages dont la livraison était obligatoire conformément audit droit.
+fromagers et des propriétaires de fromagerie qui étaient assignés à la zone d’ensilage
+en vertu du droit en vigueur et qui, durant le semestre d’été, transforment du lait en
+fromages dont la livraison était obligatoire conformément audit droit.
 2 La contribution aux frais s’élève à 6 centimes par kg de lait transformé en fromage
+
 durant le semestre d’été.
 3 Le propriétaire de la fromagerie reçoit 1 centime et le fromager 5 centimes de la
+
 contribution.
 4 Les demandes de versement des contributions aux frais doivent être adressées au
 
 service administratif en novembre.
-Art. 20a24
+Art. 20a22
 
 Décompte et péremption du droit aux suppléments
 
@@ -566,26 +468,8 @@ Décompte et péremption du droit aux suppléments
 riode du 1er novembre au 31 octobre.
 
 2 Le droit aux suppléments et aux contributions aux frais s’éteint si la demande n’est
+
 pas déposée le 15 décembre au plus tard.
-
-21
-22
-23
-24
-
-8
-
-[RO 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. RO 1999 295
-art. 2 let. n]
-[RO 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. RO 1999 295
-art. 2 let. n]
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 843).
-
-916.350.3
-
-Réorganisation du marché laitier
 
 Chapitre 4
 Acquisition du capital destiné à financer le stockage de fromage et de
@@ -596,7 +480,24 @@ Financement des stocks de fromage
 
 1 Du 1er août 1999 au 30 avril 2004 au plus tard, la Confédération peut consentir aux
 
-maisons de commerce, aux conditions du marché, un prêt leur permettant de financer le stockage de fromage devant être affiné pendant cinq mois au moins.
+maisons de commerce, aux conditions du marché, un prêt leur permettant de financer
+le stockage de fromage devant être affiné pendant cinq mois au moins.
+20
+21
+22
+
+[RO 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. RO 1999 295
+art. 2 let. n]
+Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 408).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 843).
+
+7
+
+916.350.3
+
+Agriculture
+
 2 L’office fixe, en considération de la baisse prévisible des prix de revient, les limi-
 
 tes supérieures du prêt, qui seront abaissées de 20 % par an. La limite supérieure du
@@ -625,8 +526,8 @@ pour le sbrinz:
 
 sorerie de la Confédération. Elles doivent notamment être accompagnées d’une garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
 4 Les maisons membres doivent rembourser jusqu’au 31 octobre 1999 l’ensemble de
-leurs dettes envers l’USF résultant des achats de fromage.
 
+leurs dettes envers l’USF résultant des achats de fromage.
 Art. 22
 
 Financement des stocks de beurre
@@ -640,7 +541,9 @@ compte des variations saisonnières futures de la production du beurre, de la ba
 prévisible des prix de revient du fromage et des délais de paiement à fixer au début
 de la période considérée. Pour ce faire, elle se fonde sur les indications fournies par
 l’office.
-3 Les demandes doivent être adressées à l’Administration fédérale des finances, Trésorerie de la Confédération. Elles doivent notamment être accompagnées d’une garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
+3 Les demandes doivent être adressées à l’Administration fédérale des finances, Tré-
+
+sorerie de la Confédération. Elles doivent notamment être accompagnées d’une garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
 
 Chapitre 5 Calcul du prix moyen du lait
 Art. 23
@@ -650,13 +553,6 @@ Perception
 1 Les prix payés aux producteurs doivent être relevés tous les mois par sondage au-
 
 près des utilisateurs de lait. La taille de l’échantillon est déterminée selon des méthodes statistiques.
-
-9
-
-916.350.3
-
-Agriculture
-
 2 Le prix du lait payé en moyenne doit être relevé selon:
 
 a.
@@ -677,7 +573,13 @@ la méthode de production (production biologique ou non).
 
 3 L’office peut charger le service administratif du relevé.
 
+8
+
+Réorganisation du marché laitier
+
 Art. 24
+
+916.350.3
 
 Calcul et publication
 
@@ -697,31 +599,35 @@ Les recettes et les dépenses de la Confédération intervenant à partir du 1er
 1998 en vertu de l’ancien droit sont comptabilisées dans un compte laitier à part au
 prorata du temps.
 
-Chapitre 6a25
+Chapitre 6a23
 
 Mesure en relation avec Swiss Dairy Food SA
 
 Art. 25a
 1 85 % du montant de la créance contre Swiss Dairy Food SA seront versés aux
+
 fournisseurs de lait, de crème et de fromage, avec contrat à durée indéterminée (producteurs, centres collecteurs, fromagers et commerçants) contre la cession de ladite
 créance, exigible uniquement au titre de la paie du lait due pour la période du
-1er août 2002 au 22 septembre 2002.26 Le versement est subordonné à la cession de
+1er août 2002 au 22 septembre 2002.24 Le versement est subordonné à la cession de
 l’intégralité de la créance contre Swiss Dairy Food SA à la Confédération.
-2 L’office examine la cession des créances et verse les montants dus d’ici au
+2 L’office
+
+examine la cession des créances et verse les montants dus d’ici au
 31 décembre 2002. Exceptionnellement, il procède au versement après cette date.
+
 3 Swiss Dairy Food SA met à la disposition de l’office les documents nécessaires.
 
-25
-26
-
-10
+23
+24
 
 Introduit par le ch. I de l’O du 30 sept. 2002 (RO 2002 3575).
-Nouvelle teneur selon le ch. I de l'O du 18 déc. 2002 (RO 2003 155).
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 2002 (RO 2003 155).
 
-Réorganisation du marché laitier
+9
 
 916.350.3
+
+Agriculture
 
 Chapitre 7 Dispositions finales
 Art. 26
@@ -734,7 +640,7 @@ Art. 27
 Administration des aides, des suppléments et des contributions
 aux frais
 
-Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL27.
+Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL25.
 Art. 28
 
 Entrée en vigueur et durée de validité
@@ -742,177 +648,27 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2004.
 
-27
+25
+
+10
 
 RS 916.350.2
-
-11
-
-916.350.3
-
-Agriculture
-
-Annexe 1
-(art. 13 et 14)
-
-Exigences qualitatives auxquelles doivent répondre le beurre de
-choix et les mélanges de beurre
-Critère
-
-Exigences relatives au
-beurre de choix
-
-Exigences relatives aux
-mélanges de beurre
-
-Teneur en matière grasse
-Part de beurre de crème
-de petit-lait (A)
-pH dans le sérum
-Beurre de crème douce
-Beurre acidifié
-Acidité de la graisse (B)
-
-min. 820 g par kg
-
-min. 820 g par kg
-
-0
-
-max. 50g/kg
-
-≥ 6.0
-≤ 5.0
-max. 12 mmol NaOH
-par kg de graisse
-10 à 20 g par kg
-pointage Wator max. 3
-min. 4 points
-
-max. 12 mmol NaOH
-par kg de graisse
-
-Sel de cuisine (beurre salé)
-Répartition de l’eau
-Résistance au découpage1
-Qualités organoleptiques:2
-beurre frais
-> 4 points
-après 14 jours de stockage à 15°C > 4 points
-Bactériologie:
-Germes aérobies
-25 000 UFC/g
-mésophiles3
-Escherichia coli
-nd/g
-Levures
-10 000 UFC/g
-Phosphatase
-négative
-1
-
-pointage Wator max. 3
-> 3 points
-
-100 000 UFC/g
-10 UFC/g
-50 000 UFC/g
-négative
-
-Méthode de mesure et notation de Janz, à 15°C
-Selon schéma officiel de taxation figurant à l’annexe 2
-S’agissant du beurre acidifié, il convient d’établir la teneur en germes étrangers
-(A) Part de beurre de petit-lait ou de beurre de fromagerie
-(B) ODA: – beurre de choix: max. 12 mmol NaOH par kg de graisse;
-– mélanges de beurre: max. 15 mmol NaOH par kg de graisse
-
-2
-3
-
-12
 
 916.350.3
 
 Réorganisation du marché laitier
 
-Annexe 2
-(art. 13)
+Annexes 1 et 226
 
-Schéma officiel de taxation du beurre
-Points Odeur et goût
+26
 
-5
+Abrogées par le ch. II de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
+(RO 2003 4941).
 
-4
-
-3
-
-2
-
-1
-
-0
-
-Consistance
-
-Aspect
-
-Qualité supérieure
-Pur, fin, goût fin de beurre de fromagerie Pointage WATOR 1 ou 2 Couleur natuou de petit-lait (seulement valable pour le
-relle, aspect unibeurre de fromagerie et de petit-lait)
-forme
-Qualité normale
-Légers écarts
-Pointage WATOR 3
-Légers écarts
-Pas tout à fait compact,
-surfaces pas tout à fait
-compactes, légèrement
-cassant
-Défectueux
-Impur, goût de vieux, goût de cuit, odeur Pointage WATOR 4
-Bicolore, rayé
-ou goût de moisi et de levure, odeur ou
-Trop travaillé, pâteux,
-goût étranger, trop mûr, étouffé, oxydé,
-grumeleux, cassant, surfatrès légèrement rance
-ces mal travaillées
-Très défectueux
-Impur, légèrement rance, goût de métal,
-Pointage WATOR 5
-Bicolore, rayé,
-étouffé, odeur ou goût étranger, odeur ou Laiteux, sablonneux
-avec des partigoût de moisi et de levure
-cules étrangères
-Beurre pour la fonte
-Rance, léger goût de poisson, légèrement Pointage WATOR 5
-Souillé
-suiffeux, huileux et gras
-Mal travaillé, graves défauts de consistance et de
-structure
-Avarié
-Moisi, très rance, goût de poisson, suifTrès souillé
-feux, huileux, goût d’huile de morue
-
-Remarques
-La rubrique la plus mal notée détermine le niveau de qualité.
-En vertu de la législation relative aux denrées alimentaires, le beurre de petit-lait est
-un produit semi-fini, qui ne doit pas être commercialisé.
-Qualités
-Beurre de choix
-1. Qualité
-Beurre pour la fonte
-Avarié
-
-> 4 points
-> 3 points
-> 0,5 point
-< 0,5 point
-
-13
+11
 
 916.350.3
 
-14
+12
 
 Agriculture
