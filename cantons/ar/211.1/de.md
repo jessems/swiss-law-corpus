@@ -3,71 +3,81 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/186915/de"
+version: "2003-10-01"
+source: "https://www.lexfind.ch/tolv/186916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
 
-780
+823
+843
 
 Ausserrhodische Gesetzessammlung
 
+212.34
 211.1
 
 Gesetz
-über die Einführung
-des Schweizerischen Zivilgesetzbuches
-(EG zum ZGB)
-Änderung vom 9. September 2002
+über die Einführung des Schweizerischen
+Zivilgesetzbuches (EG zum ZGB)
+Änderung vom 12. Mai 2003
 Der Kantonsrat des Kantons Appenzell A.Rh.
 beschliesst:
 
 I.
 Das Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
 Zivilgesetzbuches (EG zum ZGB) wird wie folgt geändert:
-Art. 18
+Art. 5
+
+IV. Justizdirektion
+
+Art. 5 Abs. 2, aufgehoben.
+
+Art. 6 Ziff. 4, aufgehoben.
+
+D. Stiftungen und Vorsorgeeinrichtungen
+Art. 35a
+
+Aufsicht über Stiftungen und Vorsorgeeinrichtungen
+
+Die kantonale Stiftungsaufsicht beaufsichtigt alle Vorsorgeeinrichtungen mit
+Sitz im Kanton und die Stiftungen, die ihrer Bestimmung nach dem Kanton oder
+mehreren Gemeinden angehören (Art. 84 Abs. 1 und Art. 89bis Abs. 6 ZGB1), Art.
+61 Abs. 1 BVG2). Die Gemeinden können der kantonalen Stiftungsaufsicht zudem
+die Aufsicht über die kommunalen Stiftungen übertragen.
 1
 
-Der Kanton ist unterteilt in die drei Zivilstandskreise:
-– Hinterland Appenzell A.Rh. (Urnäsch, Herisau, Schwellbrunn, Hundwil,
-Stein, Schönengrund, Waldstatt);
-– Mittelland Appenzell A.Rh. (Teufen, Bühler, Gais, Speicher, Trogen);
-– Vorderland Appenzell A.Rh. (Rehetobel, Wald, Grub, Heiden, Wolfhalden,
-Lutzenberg, Walzenhausen, Reute).
+Die kantonale Stiftungsaufsicht ist Umwandlungsbehörde für alle Stiftungen mit
+Sitz im Kanton (Art. 85, 86 und 89bis Abs. 6 ZGB1), Art. 62 Abs. 2 BVG2)).
+
 2
-Die Gemeinden eines Zivilstandskreises führen gemeinsam ein Zivilstandsamt. Sie schliessen zu diesem Zweck eine Vereinbarung ab, welche zu ihrer
-Verbindlichkeit der Genehmigung durch den Regierungsrat bedarf. Darin bestimmen sie namentlich den Amtssitz, und sie regeln die Zusammenarbeit
-und die Aufteilung der Kosten.
-3
-Aufsichtsbehörde im Zivilstandswesen ist die Direktion des Innern.1)
-4
-Der Regierungsrat regelt durch Verordnung die Grundzüge der Organisation
-der Zivilstandsämter und deren Beaufsichtigung. Er kann weitere Ausführungsbestimmungen im Rahmen des Bundesrechts erlassen.2)
+
 1)
 2)
 
-Art. 45 ZGB (SR 210)
-Art. 49 Abs. 2 und 3 sowie Art. 103 ZGB (SR 210)
+SR 210
+SR 831.40
 
 211.1
 
 EG zum ZGB
 
-780
+843
 
-5
-Die Gemeinden haben auf einen vom Regierungsrat festgelegten Zeitpunkt
-hin die Zivilstandsorganisation gemäss dieser Bestimmung zu schaffen.1)
+Die kantonale Stiftungsaufsicht steht unter der Aufsicht der Direktion des Innern. Die Direktion des Innern kann geeignete Dritte zur Aufgabenerfüllung beiziehen oder – mit Genehmigung des Regierungsrates – die Aufgabe geeigneten
+Dritten übertragen.
+
+3
+
+Der Regierungsrat ist befugt, ergänzende Vorschriften über die Stiftungsaufsicht zu erlassen.
+4
 
 II.
-Diese Änderung untersteht dem fakultativen Referendum.2)
-Der Regierungsrat bestimmt das Inkrafttreten.3)
+Diese Änderung untersteht dem fakultativen Referendum.1)
+Der Regierungsrat bestimmt das Inkrafttreten.2)
 
-1. Juli 2003 (RRB vom 17. Dezember 2002)
-Die Referendumsfrist ist am 12. November 2002 unbenützt abgelaufen (vgl. RRB vom
-19. November 2002).
-3)
-1. Januar 2003 (RRB vom 17. Dezember 2002)
 1)
 2)
+
+Die Referendumsfrist ist am 15. Juli 2003 unbenützt abgelaufen.
+1. Oktober 2003 (RRB vom 2. September 2003).
