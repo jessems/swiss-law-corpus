@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20000101-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse di bollo
 641.10
 
 (LTB)
-del 27 giugno 1973 (Stato 15 febbraio 2000)
+del 27 giugno 1973 (Stato 2 agosto 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoversi 1 lettera a, 2 e 3 della Costituzione federale1;2
@@ -42,11 +42,12 @@ b.6 la negoziazione dei seguenti titoli svizzeri e esteri:
 
 RU 1974 11
 1
-[ CS 1 3; RU 1985 1026]. A queste disp. corripondono ora gli art. 127 cpv. 1, 132 cpv. 1
-e 134 della Cost. federale del 18 apr. 1999 (RS 101).
+[ CS 1 3; RU 1985 1026]. Questa disposizione corrisponde ora agli art. 132 cpv. 1 e 134
+della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000
-322 323; FF 1999 6784).
+Nuovo testo giusta il n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
 3
 FF 1972 II 1068
 4
@@ -61,8 +62,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 222 227; FF 1991 IV 425 434).
 
 1
-
-641.10
 
 Imposte
 
@@ -115,8 +114,6 @@ Abrogato dal n. I della LF del 5 ott. 1984 (RU 1985 1963; FF 1981 III 677).
 RS 173.110
 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 322 323;
 FF 1999 6784).
-
-641.10
 
 LTB
 
@@ -185,8 +182,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
 
 3
-
-641.10
 
 Imposte
 
@@ -261,8 +256,6 @@ Abrogata dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222 227;
 FF 1991 IV 425 434).
 
-641.10
-
 LTB
 
 zioni a pigione moderata o concedono fideiussioni, purché, a norma degli
@@ -323,8 +316,6 @@ Introdotta dall'art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992
 (RS 220 in fine).
 
 5
-
-641.10
 
 Imposte
 
@@ -387,8 +378,6 @@ imprese (RU 1998 669; FF 1997 II 963).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222 227;
 FF 1991 IV 425 434).
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
-
-641.10
 
 LTB
 
@@ -471,8 +460,6 @@ FF 1991 IV 425 434).
 
 7
 
-641.10
-
 Imposte
 
 a.
@@ -534,8 +521,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 Adattato dalla Commissione di redazione dell'Assemblea federale alla modifica del 4
 ottobre 1991 del diritto della società anonima (art. 33 LRC).
 
-641.10
-
 LTB
 
 VI. Dilazione e condono del credito fiscale
@@ -594,7 +579,8 @@ a.
 52
 53
 
-le banche e le società finanziarie affini alle banche ai sensi della legge federale sulle banche e le casse di risparmio53, nonché la Banca nazionale svizzera;
+le banche e le società finanziarie affini alle banche ai sensi della legge federale dell'8 novembre 193453 sulle banche e le casse di risparmio, nonché la
+Banca nazionale svizzera;
 
 Nuovo testo giusta il n. I del DAF del 19 mar. 1999 concernente misure urgenti
 nell'ambito della tassa di negoziazione, con effetto al più tardi sino al 31 dicembre 2002
@@ -606,8 +592,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 RS 952.0
 
 9
-
-641.10
 
 Imposte
 
@@ -681,8 +665,6 @@ Nuovo testo giusta l'art. 7 n. 1 disp. fin. XXVI CO, in vigore dal 1° lug. 1992
 (RS 220 in fine).
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1933 222; FF 1991 IV 425 434).
 
-641.10
-
 LTB
 
 e.
@@ -738,8 +720,6 @@ Introdotto dal n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 19
 FF 1977 II 1303).
 
 11
-
-641.10
 
 Imposte
 
@@ -821,8 +801,6 @@ FF 1999 853).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222 227;
 FF 1991 IV 425 434).
 
-641.10
-
 LTB
 
 Art. 1971
@@ -878,8 +856,6 @@ imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 RS 831.40
 
 13
-
-641.10
 
 Imposte
 
@@ -954,8 +930,6 @@ delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669 677; FF 1997 II 963).
 
 LTB
 
-641.10
-
 IV. Obbligo fiscale
 Art. 25
 L'obbligo fiscale incombe all'assicuratore. Se l'assicurazione è stata conchiusa con
@@ -988,8 +962,6 @@ convertire in franchi svizzeri al momento in cui è sorto il credito fiscale (ar
 è fatta in base alla media fra i corsi delle divise e delle valute all'ultimo giorno feriale precedente quello in cui è sorto il credito fiscale.
 
 15
-
-641.10
 
 Imposte
 
@@ -1036,8 +1008,6 @@ Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 199
 (RU 1995 4259 4260; FF 1995 I 65).
 Rettificato dalla Commissione dell'Ass. fed. (art. 33 LRC - RS 171.11).
 
-641.10
-
 LTB
 
 compiti; esse devono farsi le notificazioni opportune, comunicarsi le informazioni
@@ -1057,14 +1027,49 @@ OG80).
 compiti, tenuti a fornire informazioni come le autorità. Il capoverso 3 è applicabile
 per analogia.
 
+IIa.81 Trattamento dei dati
+Art. 32a
+1 L’Amministrazione federale delle contribuzioni gestisce, per l’adempimento dei
+compiti in virtù della presente legge, un sistema d’informazione. Quest’ultimo può
+contenere dati personali degni di particolare protezione riguardanti sanzioni
+amministrative e penali rilevanti in materia fiscale.
+2 L’Amministrazione federale delle contribuzioni e le autorità di cui all’articolo 32
+capoverso 1 si trasmettono i dati che possono essere utili per l’adempimento dei loro
+compiti. Le autorità di cui all’articolo 32 capoversi 2 e 4 trasmettono all’Amministrazione federale delle contribuzioni i dati che possono essere importanti per
+l’esecuzione della presente legge.
+3 I dati sono trasmessi singolarmente, mediante liste o su supporti elettronici di dati.
+
+Possono essere resi accessibili anche mediante una procedura di richiamo. L’assistenza amministrativa è gratuita.
+4 I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di
+
+dati, i programmi informatici e la relativa documentazione devono essere protetti da
+qualsiasi manipolazione, modifica o distruzione non autorizzata nonché dal furto.
+
+80
+81
+
+RS 173.110
+Introdotto dal n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+
+17
+
+Imposte
+
+5 Il
+
+Consiglio federale può emanare disposizioni d’esecuzione, concernenti in
+particolare l’organizzazione e la gestione del sistema d’informazione, le categorie di
+dati da rilevare, il diritto d’accesso e di trattamento, la durata di conservazione,
+l’archiviazione e la distruzione dei dati.
+
 III. Obbligo del segreto
 Art. 33
 1 Chiunque è incaricato di applicare la presente legge, o è chiamato a concorrervi, è
 
 tenuto, nei confronti di altri servizi ufficiali e di persone private, a mantenere il segreto su quanto apprende nell'esercizio delle sue funzioni e a ricusare la consultazione di atti ufficiali.
 2 Non vi è obbligo di osservare il segreto d'ufficio:
-
-80
 
 a.
 
@@ -1076,37 +1081,38 @@ b.
 nei confronti degli organi giudiziari o amministrativi autorizzati dal Consiglio federale, in genere, o dal Dipartimento federale delle finanze, in casi
 particolari, a domandare informazioni ufficiali alle autorità incaricate di applicare la presente legge.
 
-RS 173.110
-
-17
-
-641.10
-
-Imposte
-
 B. Procedura
 I. Riscossione della tassa
 Art. 34
 
 Iscrizione come contribuente; autoaccertamento
 
-1 Chiunque diviene soggetto alla tassa di bollo in base alla presente legge ha l’ob-
+1 Chiunque diviene soggetto alla tassa di bollo in base alla presente legge ha l'ob-
 
-bligo di annunciarsi come contribuente presso l’Amministrazione federale delle contribuzioni, senza esservi sollecitato.
+bligo di annunciarsi come contribuente presso l'Amministrazione federale delle contribuzioni, senza esservi sollecitato.
 2 Il contribuente, alla scadenza della tassa (art. 11, 20 e 26), è tenuto a presentare
 all'Amministrazione federale delle contribuzioni, senza esservi sollecitato, il rendiconto prescritto, corredato dei documenti giustificativi, e a pagare in pari tempo la
 tassa.
 3 Nelle società cooperative, la tassa sulle quote e sui pagamenti suppletivi è accertata
 
-e riscossa dall'Amministrazione federale delle contribuzioni; l'ordinanza81 disciplina
+e riscossa dall'Amministrazione federale delle contribuzioni; l'ordinanza82 disciplina
 la procedura.
+
+82
+
+18
+
+RS 641.101
+
+LTB
+
 Art. 35
 
 Informazioni del contribuente
 
-1 Il contribuente deve indicare coscienziosamente all'Amministrazione federale delle
+1 Il contribuente deve indicare coscienziosamente all’Amministrazione federale delle
 
-contribuzioni tutti i fatti che possono essere rilevanti per l'accertamento dell'obbligo
+contribuzioni tutti i fatti che possono essere rilevanti per l’accertamento dell’obbligo
 fiscale e il calcolo della tassa; egli è tenuto in particolare a:
 a.
 
@@ -1135,22 +1141,11 @@ d'emissione.
 2 Se l'obbligo di fornire informazioni è contestato, l'articolo 35 capoverso 3 si ap-
 
 plica per analogia.
-
-81
-
-18
-
-RS 641.101
-
-641.10
-
-LTB
-
 Art. 37
 
 Verifica
 
-1 L’Amministrazione federale delle contribuzioni controlla se viene soddisfatto l’ob-
+1 L'Amministrazione federale delle contribuzioni controlla se viene soddisfatto l'ob-
 
 bligo di annunciarsi come contribuente e verifica i rendiconti e i versamenti della
 tassa.
@@ -1166,11 +1161,19 @@ tribuzioni prende una decisione.
 5 Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 pres-
 
 so una banca o una cassa di risparmio ai sensi della legge federale dell'8 novembre
-193482 su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d'emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l'applicazione delle tasse di bollo. Il segreto bancario va rispettato.
+193483 su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d'emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l'applicazione delle tasse di bollo. Il segreto bancario va rispettato.
+
+83
+
+RS 952.0
+
+19
+
+Imposte
 
 II. Decisioni dell’Amministrazione federale delle contribuzioni
 Art. 38
-L'Amministrazione federale delle contribuzioni prende tutte le decisioni necessarie
+L’Amministrazione federale delle contribuzioni prende tutte le decisioni necessarie
 per la riscossione della tassa, in particolare quando:
 a.
 
@@ -1199,32 +1202,34 @@ reclamo deve essere presentato per scritto all'Amministrazione federale delle
 contribuzioni; esso deve contenere conclusioni precise e indicare i fatti sui quali è
 fondato.
 
-82
-
-RS 952.0
-
-19
-
-641.10
-
-Imposte
-
 3 Se il reclamo è ammissibile, l'Amministrazione federale delle contribuzioni riesamina la decisione senza essere vincolata dalle conclusioni presentate.
 4 La procedura di reclamo è continuata, anche se il reclamo è ritirato, quando vi sono
 
 indizi che la decisione impugnata non è conforme alla legge.
 5 La decisione su reclamo deve essere motivata e indicare i rimedi giuridici.
 
-Art. 39a83 Commissione di ricorso
+Art. 39a84 Commissione di ricorso
 Le decisioni su reclamo dell'Amministrazione federale delle contribuzioni sono impugnabili conformemente agli articoli 44 segg. della legge federale sulla procedura
-amministrativa84 dinanzi alla commissione federale di ricorso in materia di contribuzioni, entro 30 giorni dalla notifica. Sono eccettuate le decisioni su reclamo concernenti la proroga della riscossione e il condono di tasse di bollo.
-Art. 4085
+amministrativa85 dinanzi alla commissione federale di ricorso in materia di contribuzioni, entro 30 giorni dalla notifica. Sono eccettuate le decisioni su reclamo concernenti la proroga della riscossione e il condono di tasse di bollo.
+
+84
+85
+
+20
+
+Introdotto dal n. 26 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+RS 172.021
+
+LTB
+
+Art. 4086
 
 Ricorso di diritto amministrativo al Tribunale federale
 
 1 Le decisioni della commissione di ricorso sono impugnabili, giusta gli articoli 97
 
-segg. della legge federale sull'organizzazione giudiziaria86, con ricorso di diritto
+segg. della legge federale sull’organizzazione giudiziaria87, con ricorso di diritto
 amministrativo al Tribunale federale, entro 30 giorni dalla notificazione.
 2 Anche l'Amministrazione federale delle contribuzione ha facoltà di ricorrere.
 
@@ -1247,24 +1252,6 @@ e le spese; è riservata l'insinuazione del credito nel fallimento.
 
 ed è contestato, la sua collocazione definitiva non si opera sino a quando non esista
 una decisione passata in giudicato.
-83
-84
-85
-86
-
-20
-
-Introdotto dal n. 26 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-RS 172.021
-Nuovo testo giusta il n. 26 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-RS 173.110
-
-641.10
-
-LTB
-
 Art. 43
 
 Garanzie
@@ -1289,27 +1276,49 @@ il debitore è in mora con il pagamento della tassa o lo è stato a più riprese
 
 e l'ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1
 lettere a o b, essa vale come decreto di sequestro, di cui all'articolo 274 della legge
-federale sulla esecuzione e sul fallimento87. L'opposizione al decreto di sequestro
-non è ammessa.88
+
+86
+87
+
+Nuovo testo giusta il n. 26 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+RS 173.110
+
+21
+
+Imposte
+
+federale sulla esecuzione e sul fallimento88. L’opposizione al decreto di sequestro
+non è ammessa.89
 3 Le richieste di garanzie dell'Amministrazione federale delle contribuzioni sono im-
 
-pugnabili, giusta gli articoli 44 segg. della legge federale sulla procedura amministrativa89, dinanzi alla commissione federale di ricorso in materia di contribuzioni,
-entro 30 giorni dalla notificazione. Il ricorso non sospende l'esecuzione.90
+pugnabili, giusta gli articoli 44 segg. della legge federale sulla procedura amministrativa90, dinanzi alla commissione federale di ricorso in materia di contribuzioni,
+entro 30 giorni dalla notificazione. Il ricorso non sospende l'esecuzione.91
 4 Le decisioni della commissione sono impugnabili, giusta gli articoli 97 segg. della
 
-legge federale sull'organizzazione giudiziaria91, con ricorso di diritto amministrativo
+legge federale sull'organizzazione giudiziaria92, con ricorso di diritto amministrativo
 al Tribunale federale, entro 30 giorni dalla notificazione. Il ricorso non sospende
-l'esecuzione.92
-5 Anche l'Amministrazione federale delle contribuzioni ha facoltà di ricorrere.93
+l'esecuzione.93
+5 Anche l'Amministrazione federale delle contribuzioni ha facoltà di ricorrere.94
 
 C. Revisione e interpretazione delle decisioni
 Art. 44
-1 Gli articoli 66 a 69 della legge federale del 20 dicembre 196894 sulla procedura
+1 Gli articoli 66 a 69 della legge federale del 20 dicembre 196895 sulla procedura
 
 amministrativa sono applicabili per analogia alla revisione e all'interpretazione delle
 decisioni dell'Amministrazione federale delle contribuzioni.
+2 La revisione e l'interpretazione delle decisioni del Tribunale federale sono disci-
 
-87
+plinate dalla legge federale del 16 dicembre 194396 sull'organizzazione giudiziaria
+(art. 136 e segg.)
+
+Capo sesto: Disposizioni penali
+A. Infrazioni
+I. Sottrazione d’imposta97
+Art. 45
+1 Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé
+
+o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo,
 88
 89
 90
@@ -1317,6 +1326,11 @@ decisioni dell'Amministrazione federale delle contribuzioni.
 92
 93
 94
+95
+96
+97
+
+22
 
 RS 281.1
 Nuovo testo giusta il n. 10 dell'all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -1330,27 +1344,15 @@ Introdotto dal n. 26 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1
 Introdotto dal n. 26 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
 RS 172.021
+RS 173.110
+Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 
-21
+LTB
 
-641.10
-
-Imposte
-
-2 La revisione e l’interpretazione delle decisioni del Tribunale federale sono disciplinate dalla legge federale del 16 dicembre 194395 sull’organizzazione giudiziaria
-(art. 136 e segg.)
-
-Capo sesto: Disposizioni penali
-A. Infrazioni
-I. Sottrazione d’imposta96
-Art. 45
-1 Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé
-
-o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo,
 per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l'articolo
-14 della legge federale sul diritto penale amministrativo97, punito a titolo di sottrazione d'imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta
-o del profitto illecito, se tale triplo supera 30 000 franchi.98
-2 a 4 ...99
+14 della legge federale sul diritto penale amministrativo98, punito a titolo di sottrazione d'imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta
+o del profitto illecito, se tale triplo supera 30 000 franchi.99
+2 a 4 ...100
 
 II. Messa in pericolo della tassa
 Art. 46
@@ -1367,36 +1369,16 @@ fornisce dati falsi o tace fatti rilevanti in una notifica, in una distinta o in
 rendiconto, in un'istanza di esenzione, di rimborso, di proroga della riscossione o di condono di tasse, o presenta a tale occasione documenti inesatti su
 fatti rilevanti;
 
-c.100 fornisce informazioni inesatte come contribuente o terza persona tenuta a
+c.101 fornisce informazioni inesatte come contribuente o terza persona tenuta a
 dare informazioni;
 d.
-
-95
-96
-97
-98
-99
-100
-
-22
 
 contravviene all'obbligo di tenere regolarmente e di conservate i libri di
 commercio, i registri e i documenti giustificativi;
 
-RS 173.110
-Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 313.0
-Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-Abrogati dal n. 8 dell'all. al DPA (RS 313.0).
-Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-
-LTB
-
-641.10
-
 e.
 
-intralcia, impedisce o rende impossibile l’esecuzione normale di una verifica
+intralcia, impedisce o rende impossibile l'esecuzione normale di una verifica
 contabile o di altri controlli ufficiali;
 
 f.
@@ -1405,51 +1387,75 @@ si dichiara, contrariamente alla verità, negoziatore di titoli o omette di revo
 titoli
 
 è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16
-della legge federale sul diritto penale amministrativo101, con la multa fino a 20 000
-franchi.102
-2 È riservata l'azione penale conformemente all'articolo 285 del Codice penale svizzero103, quando trattasi di un'infrazione nel senso del capoverso 1 lettera e.
+della legge federale sul diritto penale amministrativo102, con la multa fino a 20 000
+franchi.103
+2 È riservata l'azione penale conformemente all'articolo 285 del Codice penale svizzero104, quando trattasi di un'infrazione nel senso del capoverso 1 lettera e.
+
+98
+99
+100
+101
+102
+103
+
+RS 313.0
+Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+Abrogati dal n. 8 dell'all. al DPA (RS 313.0).
+Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+RS 313.0
+Nuovo testo dell'ultimo comma giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975
+(RS 313.0).
+104 RS 311.0
+
+23
+
+Imposte
 
 III. Inosservanza di prescrizioni d’ordine
 Art. 47
-1 Chiunque non adempie una condizione cui fu subordinata un'autorizzazione speciale,
+1 Chiunque non adempie una condizione cui fu subordinata un’autorizzazione speciale,
 
-chiunque contravviene a una prescrizione della presente legge o di un'ordinanza, alle
+chiunque contravviene a una prescrizione della presente legge o di un’ordinanza, alle
 istruzioni di carattere generale emanate in base a tali prescrizioni o a una decisione
 notificatagli con la comminatoria della pena contemplata nel presente articolo,
 è punito con una multa fino a 5000 franchi.
 2 È punito anche chi agisce per negligenza.
 
 IV. Disposizioni generali
-Art. 48 e 49104
+Art. 48 e 49105
 
-101
-102
-
-RS 313.0
-Nuovo testo dell'ultimo comma giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975
-(RS 313.0).
-103 RS 311.0
-104 Abrogati dal n. 8 dell'all. al DPA (RS 313.0).
-
-23
-
-641.10
-
-Imposte
-
-B. Rapporto con la legge federale sul diritto penale amministrativo105
+B. Rapporto con la legge federale sul diritto penale amministrativo106
 Art. 50
-1 La legge federale sul diritto penale amministrativo106 è applicabile; l'autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è
-l'Amministrazione federale delle contribuzioni.107
-2 ...108
+1 La legge federale sul diritto penale amministrativo107 è applicabile; l'autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è
+l'Amministrazione federale delle contribuzioni.108
+2 ...109
 
 Capo settimo: Disposizioni finali e transitorie
 I. Computo delle tasse d’emissione pagate
-Art. 51109
+Art. 51110
+
+105
+106
+107
+108
+109
+110
+
+24
+
+Abrogati dal n. 8 dell’all. al DPA (RS 313.0).
+Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+RS 313.0
+Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+Abrogato dal n. I della LF del 5 ott. 1984 (RU 1985 1963; FF 1981 III 677).
+Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+
+LTB
 
 II. Modificazione della legge federale su l’imposta preventiva
 Art. 52
-La legge federale del 13 ottobre 1965110 su l'imposta preventiva è modificata come
+La legge federale del 13 ottobre 1965111 su l'imposta preventiva è modificata come
 segue:
 Art. 59
 ...
@@ -1462,67 +1468,50 @@ Art. 53
 
 a.
 
-105
-106
-107
-108
-109
-
-la legge federale del 4 ottobre 1917111 sulle tasse di bollo;
-
-Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 313.0
-Nuovo testo giusta il n. 8 dell'all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-Abrogato dal n. I della LF del 5 ott. 1984 (RU 1985 1963; FF 1981 III 677).
-Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-110 RS 642.21. Le modif. qui appresso sono inserite nell’O menzionata.
-111 [CS 6 105; RU 1966 384 art. 68 n. I]
-
-24
-
-LTB
-
-641.10
+la legge federale del 4 ottobre 1917112 sulle tasse di bollo;
 
 b.
 
-la legge federale del 15 febbraio 1921112 concernente il condono della tassa
+la legge federale del 15 febbraio 1921113 concernente il condono della tassa
 di bollo e la proroga alla riscossione della tassa;
 
 c.
 
-la legge federale del 24 giugno 1937113 che completa e modifica la legislazione federale sulle tassa di bollo.
+la legge federale del 24 giugno 1937114 che completa e modifica la legislazione federale sulle tassa di bollo.
 
 2 Le
 
-disposizioni abrogate rimangono applicabili, anche dopo l’entrata in vigore
+disposizioni abrogate rimangono applicabili, anche dopo l'entrata in vigore
 della presente legge, ai crediti fiscali, fatti e rapporti giuridici insorti anteriormente.
 
 IV. Esecuzione
 Art. 54
 Il Consiglio federale emana le disposizioni di esecuzione.
 
-V. Entrata in vigore
-Art. 55
-Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
-Data dell'entrata in vigore: 1° luglio 1974114
-Art. 21 a 26: 1° gennaio 1975115
-
+111
 112
 113
 114
-115
 
+RS 642.21. Le modif. qui appresso sono inserite nell’O menzionata.
+[CS 6 105; RU 1966 384 art. 68 n. I]
 [CS 6 130]
 [CS 6 170; RU 1966 384 art. 68 n. II]
-DCF del 30 ott. 1973 (RU 1974 32).
-DCF del 30 ott. 1973 (RU 1974 32).
 
 25
 
-641.10
+Imposte
+
+V. Entrata in vigore
+Art. 55
+Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
+Data dell'entrata in vigore: 1° luglio 1974115
+Art. 21 a 26: 1° gennaio 1975116
+
+115
+116
 
 26
 
-Imposte
+DCF del 30 ott. 1973 (RU 1974 32).
+DCF del 30 ott. 1973 (RU 1974 32).
