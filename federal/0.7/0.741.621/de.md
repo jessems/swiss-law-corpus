@@ -5,19 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20010701-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
+0.741.621
+
 Europäisches Übereinkommen
 über die internationale Beförderung gefährlicher
 Güter auf der Strasse (ADR)
-
-0.741.621
-
 Abgeschlossen in Genf am 30. September 1957
 Von der Bundesversammlung genehmigt am 4. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972
@@ -25,7 +24,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 26. März 2002)
+(Stand am 24. Dezember 2002)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -50,19 +49,15 @@ c)
 unter «internationaler Beförderung» jede Beförderung auf dem Gebiet mindestens zweier Vertragsparteien mit den unter a) bezeichneten Fahrzeugen.
 
 Art. 2
-1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter, deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht befördert werden.
-2. Die internationale Beförderung anderer gefährlicher Güter ist gestattet, wenn
-a)
-
-die Bedingungen erfüllt sind, die in der Anlage A für die betreffenden Güter,
-vor allem für deren Verpackung und Bezettelung, vorgeschrieben werden,
-und
+1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter,
+deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht
+befördert werden.
 
 AS 1972 1073; BBl 1969 II 1
 1
-Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung. Der
-französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
-Ausgabe dieser Sammlung.
+Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1972 1069
 3
@@ -72,9 +67,16 @@ Diese Anlagen sind in der AS nicht veröffentlicht.
 
 0.741.621
 
-b)
-
 Strassenverkehr
+
+2. Die internationale Beförderung anderer gefährlicher Güter ist gestattet, wenn
+a)
+
+die Bedingungen erfüllt sind, die in der Anlage A für die betreffenden Güter,
+vor allem für deren Verpackung und Bezettelung, vorgeschrieben werden,
+und
+
+b)
 
 vorbehaltlich des Artikels 4 Absatz 2 die Bedingungen erfüllt sind, die in der
 Anlage B vor allem für den Bau, die Ausrüstung und den Verkehr des Fahrzeuges, das die betreffenden Güter befördert, vorgeschrieben werden.
@@ -83,7 +85,8 @@ Art. 3
 Die Anlagen dieses Übereinkommens sind wesentliche Bestandteile des Übereinkommens.
 Art. 4
 1. Jede Vertragspartei behält das Recht, das Einbringen (die Einfuhr) gefährlicher
-Güter in ihr Gebiet aus anderen Gründen als denen der Sicherheit während der Beförderung zu regeln oder zu verbieten.
+Güter in ihr Gebiet aus anderen Gründen als denen der Sicherheit während der
+Beförderung zu regeln oder zu verbieten.
 2. Fahrzeuge, die beim Inkrafttreten dieses Übereinkommens auf dem Gebiet einer
 Vertragspartei im Verkehr gewesen oder innerhalb von zwei Monaten seit diesem
 Zeitpunkt in den Verkehr gekommen sind, dürfen innerhalb von drei Jahren seit dem
@@ -100,9 +103,6 @@ Nationen mitgeteilt, der sie den Vertragsparteien bekanntgibt, die diese Abkomme
 nicht unterzeichnet haben.
 Art. 5
 Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nationalen oder internationalen Vorschriften über den Strassenverkehr, über die Beförderung im internationalen Strassenverkehr und über den internationalen Güteraustausch unterworfen.
-Art. 6
-1. Die Mitgliedstaaten der Wirtschaftskommission für Europa und die Staaten, die
-nach Absatz 8 des dieser Kommission erteilten Auftrags (der Statuten dieser Kommission) in beratender Eigenschaft zur Kommission zugelassen sind, können Vertragsparteien dieses Übereinkommens werden
 
 2
 
@@ -110,6 +110,9 @@ Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches �
 
 0.741.621
 
+Art. 6
+1. Die Mitgliedstaaten der Wirtschaftskommission für Europa und die Staaten, die
+nach Absatz 8 des dieser Kommission erteilten Auftrags (der Statuten dieser Kommission) in beratender Eigenschaft zur Kommission zugelassen sind, können Vertragsparteien dieses Übereinkommens werden
 a)
 
 durch Unterzeichnung;
@@ -123,7 +126,8 @@ c)
 
 durch Beitritt.
 
-2. Die Staaten, die nach Absatz 11 des der Wirtschaftskommission für Europa erteilten Auftrags (der Statuten der Wirtschaftskommission für Europa) berechtigt
+2. Die Staaten, die nach Absatz 11 des der Wirtschaftskommission für Europa
+erteilten Auftrags (der Statuten der Wirtschaftskommission für Europa) berechtigt
 sind, an gewissen Arbeiten der Kommission teilzunehmen, können nach Inkrafttreten des Übereinkommens durch Beitritt Vertragsparteien werden.
 3. Das Übereinkommen liegt bis zum 15. Dezember 1957 zur Unterzeichnung auf.
 Nach diesem Tage steht es zum Beitritt offen.
@@ -141,17 +145,18 @@ dem sie nach Absatz 1 wirksam werden.
 Art. 8
 1. Jede Vertragspartei kann dieses Übereinkommen durch Mitteilung an den Generalsekretär der Vereinten Nationen kündigen.
 2. Die Kündigung wird zwölf Monate nach dem Eingang der Mitteilung beim Generalsekretär wirksam.
-Art. 9
-1. Dieses Übereinkommen wird unwirksam, wenn nach seinem Inkrafttreten die
-Zahl der Vertragsparteien während zwölf aufeinanderfolgender Monate weniger als
-fünf beträgt.
-2. Sollte ein Weltabkommen über die Beförderung gefährlicher Güter abgeschlossen werden, so wird jede Vorschrift dieses Übereinkommens, die zu einer Bestimmung des Weltabkommens in Widerspruch steht, mit dem Inkrafttreten des Weltabkommens im Verhältnis zwischen den Vertragsparteien, die Vertragsstaaten des
+
 3
 
 0.741.621
 
 Strassenverkehr
 
+Art. 9
+1. Dieses Übereinkommen wird unwirksam, wenn nach seinem Inkrafttreten die
+Zahl der Vertragsparteien während zwölf aufeinanderfolgender Monate weniger als
+fünf beträgt.
+2. Sollte ein Weltabkommen über die Beförderung gefährlicher Güter abgeschlossen werden, so wird jede Vorschrift dieses Übereinkommens, die zu einer Bestimmung des Weltabkommens in Widerspruch steht, mit dem Inkrafttreten des Weltabkommens im Verhältnis zwischen den Vertragsparteien, die Vertragsstaaten des
 Weltabkommens geworden sind, unwirksam und durch die einschlägige Vorschrift
 des Weltabkommens ersetzt.
 Art. 10
@@ -168,23 +173,25 @@ durch Verhandlungen zwischen den streitenden Parteien geregelt.
 2. Jede Meinungsverschiedenheit, die nicht durch Verhandlungen geregelt werden
 kann, wird auf Antrag einer der streitenden Vertragsparteien einem Schiedsverfahren
 unterworfen und demgemäss einem Schiedsrichter oder mehreren Schiedsrichtern
-unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
-Schiedsrichters oder der Schiedsrichter, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu ernennen,
-dem der Streitfall zur Entscheidung überwiesen wird.
-3. Die Entscheidung des nach Absatz 2 bestellten Schiedsrichters oder der nach Absatz 2 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bindend.
+unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des
+Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
+Schiedsrichters oder der Schiedsrichter, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu ernennen, dem der Streitfall zur Entscheidung überwiesen wird.
+3. Die Entscheidung des nach Absatz 2 bestellten Schiedsrichters oder der nach
+Absatz 2 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bindend.
 Art. 12
 1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
-Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
-2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
-Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
-zurückziehen.
-
+Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden
 4
 
 Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
 0.741.621
 
+betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
+einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
+2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
+Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
+zurückziehen.
 Art. 13
 1. Ist dieses Übereinkommen Jahre lang in Kraft gewesen, so kann jede Vertragspartei durch Mitteilung an den Generalsekretär der Vereinten Nationen die Einberufung einer Konferenz zur Überprüfung (Revision) des Übereinkommens beantragen.
 Der Generalsekretär teilt diesen Antrag allen Vertragsparteien mit und beruft eine
@@ -193,7 +200,8 @@ mindestens ein Viertel der Vertragsparteien ihm ihre Zustimmung zu dem Antrag
 mitteilt.
 2. Wird eine Konferenz nach Absatz 1 einberufen, so setzt der Generalsekretär alle
 Vertragsparteien davon in Kenntnis und ersucht sie, innerhalb von drei Monaten die
-Vorschläge vorzulegen, deren Prüfung durch die Konferenz sie wünschen. Der Generalsekretär teilt mindestens drei Monate vor dem Tage der Eröffnung der Konferenz allen Vertragsparteien die vorläufige Tagesordnung der Konferenz sowie den
+Vorschläge vorzulegen, deren Prüfung durch die Konferenz sie wünschen. Der
+Generalsekretär teilt mindestens drei Monate vor dem Tage der Eröffnung der Konferenz allen Vertragsparteien die vorläufige Tagesordnung der Konferenz sowie den
 Wortlaut der Vorschläge mit.
 3. Der Generalsekretär lädt zu jeder nach diesem Artikel einberufenen Konferenz
 alle nach Artikel 6 Absatz 1 in Betracht kommenden Staaten sowie die Staaten ein,
@@ -209,16 +217,9 @@ kommenden Staaten zur Kenntnis.
 innerhalb von drei Monaten nach dem Tag der Übermittlung durch den Generalsekretär wenigstens ein Drittel der Vertragsparteien – oder fünf von ihnen, wenn das
 Drittel grösser ist als diese Zahl – dem Generalsekretär schriftlich die Ablehnung des
 Änderungsvorschlages mitteilt. Gilt die Änderung als angenommen, so tritt sie – mit
-Ausnahme der nachstehend aufgeführten Fälle – für alle Vertragsparteien nach Ablauf einer weiteren Frist von drei Monaten in Kraft:
-a)
-
+Ausnahme der nachstehend aufgeführten Fälle – für alle Vertragsparteien nach
+Ablauf einer weiteren Frist von drei Monaten in Kraft:
 4
-
-Wenn die in Absatz 1 erwähnten anderen internationalen Abkommen entsprechend geändert worden sind oder voraussichtlich geändert werden, tritt
-die Änderung nach Ablauf einer Frist in Kraft, die der Generalsekretär so
-festsetzt, dass die Änderung möglichst gleichzeitig mit den beschlossenen
-oder zu erwartenden Änderungen der anderen Übereinkommen in Kraft tritt;
-die Frist muss jedoch mindestens einen Monat betragen.
 
 Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 816).
 
@@ -226,12 +227,21 @@ Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 8
 
 0.741.621
 
-b)
-
 Strassenverkehr
 
-Die Vertragspartei, welche die vorgeschlagene Änderung vorlegt, kann in ihrem Vorschlag eine Frist von mehr als drei Monaten für das Inkrafttreten der
-Änderung vorsehen, falls diese angenommen wird.
+a)
+
+Wenn die in Absatz 1 erwähnten anderen internationalen Abkommen entsprechend geändert worden sind oder voraussichtlich geändert werden, tritt
+die Änderung nach Ablauf einer Frist in Kraft, die der Generalsekretär so
+festsetzt, dass die Änderung möglichst gleichzeitig mit den beschlossenen
+oder zu erwartenden Änderungen der anderen Übereinkommen in Kraft tritt;
+die Frist muss jedoch mindestens einen Monat betragen.
+
+b)
+
+Die Vertragspartei, welche die vorgeschlagene Änderung vorlegt, kann in
+ihrem Vorschlag eine Frist von mehr als drei Monaten für das Inkrafttreten
+der Änderung vorsehen, falls diese angenommen wird.
 
 4. Der Generalsekretär teilt so bald wie möglich allen Vertragsparteien und allen
 nach Artikel 6 Absatz 1 in Betracht kommenden Staaten jede Einwendung mit, die
@@ -245,7 +255,8 @@ gegen die Änderung vorzubringen sind. Der Generalsekretär kann zu dieser Tagun
 auch Vertreter
 a)
 
-staatlicher internationaler Organisationen, die für Beförderungsfragen zuständig sind;
+staatlicher internationaler Organisationen, die für Beförderungsfragen
+zuständig sind;
 
 b)
 
@@ -284,6 +295,10 @@ e)
 
 die Mitteilungen und Kündigungen nach Artikel 10;
 
+Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+
+0.741.621
+
 f)
 
 die Erklärungen und Mitteilungen nach Artikel 12 Absätze 1 und 2;
@@ -293,17 +308,15 @@ g)
 die Annahme und den Zeitpunkt des Inkrafttretens von Änderungen nach
 Artikel 14 Absätze 3 und 6.
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
-
-0.741.621
-
 Art. 16
 1. Das Unterzeichnungsprotokoll dieses Übereinkommens hat dieselbe Wirksamkeit
-und Geltungsdauer wie das Übereinkommen selbst und ist als ein wesentlicher Bestandteil des Übereinkommens anzusehen.
+und Geltungsdauer wie das Übereinkommen selbst und ist als ein wesentlicher
+Bestandteil des Übereinkommens anzusehen.
 2. Bei diesem Übereinkommen sind nur die Vorbehalte zulässig, die in das Unterzeichnungsprotokoll aufgenommen sind oder die nach Artikel 12 gemacht werden.
 Art. 17
-Nach dem 15. Dezember 1957 wird die Urschrift dieses Übereinkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen nach Artikel 6 Absatz 1 in
-Betracht kommenden Staaten beglaubigte Abschriften davon zustellt.
+Nach dem 15. Dezember 1957 wird die Urschrift dieses Übereinkommens beim
+Generalsekretär der Vereinten Nationen hinterlegt, der allen nach Artikel 6 Absatz 1
+in Betracht kommenden Staaten beglaubigte Abschriften davon zustellt.
 Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
 Geschehen zu Genf, am dreissigsten September neunzehnhundertsiebenundfünfzig,
 in einfacher Ausfertigung in englischer und französischer Sprache für das Übereinkommen selbst und in französischer Sprache für die Anlagen, wobei im Übereinkommen selbst der Wortlaut beider Sprachen massgebend (authentisch) ist.
@@ -323,8 +336,9 @@ Beförderung gefährlicher Güter auf der Strasse (ADR) haben die gehörig Bevol
 1.
 
 In der Erwägung, dass die Bedingungen für die Beförderung gefährlicher
-Güter zur See nach und von dem Vereinigten Königreich wesentlich von denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie in
-absehbarer Zeit dem ADR anzupassen,
+Güter zur See nach und von dem Vereinigten Königreich wesentlich von
+denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie
+in absehbarer Zeit dem ADR anzupassen,
 In Anbetracht dessen, dass das Vereinigte Königreich sich verpflichtet hat,
 zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der
 Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse
@@ -339,7 +353,8 @@ Kenntnis genommen von einer Erklärung des Vertreters Frankreichs, nach
 der die Regierung der Französischen Republik sich abweichend von Artikel
 4 Absatz 2 das Recht vorbehält, die im Gebiet einer anderen Vertragspartei
 im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B
-oder den französischen Vorschriften über die Beförderung gefährlicher Güter auf der Strasse entsprechen;
+oder den französischen Vorschriften über die Beförderung gefährlicher
+Güter auf der Strasse entsprechen;
 Empfohlen, dass die Änderungsvorschläge zu diesem Übereinkommen oder
 seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder
 Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
@@ -363,10 +378,10 @@ Vorschriften über die gefährlichen Stoffe und Gegenstände
 5
 
 Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen, 3003
-Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609, 1978
-1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191, 1994
-2856, 1997 422, 1999 751, 2002 455).
+sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen,
+3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
+1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
+1994 2856, 1997 422, 1999 751, 2002 455 4363).
 
 9
 
@@ -383,10 +398,10 @@ Vorschriften über die Beförderungsmittel und die Beförderung
 10
 
 Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen, 3003
-Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609, 1978
-1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191, 1994
-2856, 1997 422, 1999 751, 2002 455).
+sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen,
+3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
+1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
+1994 2856, 1997 422, 1999 751, 2002 455 4363).
 
 0.741.621
 
@@ -437,6 +452,8 @@ Ungarn*
 22. November
 17. Juli
 19. Juli
+
+*
 
 Inkrafttreten
 
@@ -500,7 +517,7 @@ Inkrafttreten
 1986
 1979
 
-* Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Frankreich
