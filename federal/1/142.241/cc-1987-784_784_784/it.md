@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/784_784_784"
 title: "Ordinanza del 20 maggio 1987 sulle tasse da riscuotere in applicazione della legge federale concernente la dimora e il domicilio degli stranieri (Ordinanza sulle tasse LDDS, Oem LDDS)"
 short: "Oem LDDS"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse da riscuotere in applicazione
 della legge federale concernente la dimora
 e il domicilio degli stranieri
 (Ordinanza sulle tasse LDDS)
-del 20 maggio 1987 (Stato 17 dicembre 2002)
+del 20 maggio 1987 (Stato 16 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 lettera c della legge federale del 26 marzo 19311
@@ -40,12 +40,15 @@ Assoggettamento
 1 È tenuto a pagare una tassa chi sollecita una prestazione ai sensi dell’articolo 1. Le
 
 spese sono calcolate a parte.
+
 2 Le persone che hanno inoltrato una domanda a favore di uno straniero rispondono
 
 solidalmente con quest’ultimo.
+
 3 Se parecchie persone richiedono insieme una medesima prestazione, esse rispon-
 
 dono solidalmente.
+
 4 ...5
 
 RU 1987 784
@@ -77,8 +80,8 @@ Art. 4
 
 Supplemento
 
-Per le prestazioni che, su domanda, sono fornite d’urgenza o fuori del normale orario di lavoro possono essere riscossi supplementi fino al 50 per cento della tassa di
-base.
+Per le prestazioni che, su domanda, sono fornite d’urgenza o fuori del normale orario
+di lavoro possono essere riscossi supplementi fino al 50 per cento della tassa di base.
 Art. 5
 
 Spese
@@ -112,8 +115,10 @@ Anticipazione
 1 L’assoggettato può essere tenuto, in casi giustificati (per es. domicilio all’estero,
 
 arretrati), a versare un’anticipazione adeguata.
-2 L’anticipazione prelevata compensa il maggiore dispendio causato dalle false indicazioni nella procedura di domanda, segnatamente dall’uso di documenti falsificati.7
 
+2 L’anticipazione prelevata compensa il maggiore dispendio causato dalle false indi-
+
+cazioni nella procedura di domanda, segnatamente dall’uso di documenti falsificati.7
 Art. 7
 
 Decisione e rimedi giuridici
@@ -121,16 +126,10 @@ Decisione e rimedi giuridici
 1 Di regola la tassa è decisa appena la prestazione è stata fornita. Il rimborso delle
 
 spese è richiesto contemporaneamente.
-2 Contro la decisione federale sulla tassa è ammissibile, entro 30 giorni, il ricorso
 
+2 Contro la decisione federale sulla tassa è ammissibile, entro 30 giorni, il ricorso
 all’autorità superiore. Sono applicabili le disposizioni della procedura amministrativa federale.
 3 Per le tasse cantonali, la procedura è retta dal diritto cantonale.
-
-Art. 8
-
-Esigibilità
-
-1 Le tasse e spese sono esigibili:
 
 6
 7
@@ -143,7 +142,13 @@ Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1
 
 Dimora e domicilio degli stranieri – Tasse
 
+Art. 8
+
 142.241
+
+Esigibilità
+
+1 Le tasse e spese sono esigibili:
 
 a.
 
@@ -160,9 +165,10 @@ Art. 9
 Incasso
 
 1 Le tasse e spese possono essere riscosse anticipatamente o contro rimborso.
-2 All’estero, di regola, sono pagabili nella valuta nazionale. Il corso del cambio è fissato dalle rappresentanze diplomatiche e consolari svizzere secondo le istruzioni del
-Dipartimento federale degli affari esteri.
+2 All’estero, di regola, sono pagabili nella valuta nazionale. Il corso del cambio è
 
+fissato dalle rappresentanze diplomatiche e consolari svizzere secondo le istruzioni
+del Dipartimento federale degli affari esteri.
 Art. 10
 
 Condono
@@ -182,55 +188,49 @@ Art. 128
 Tasse massime per gli stranieri
 
 1 Le tasse cantonali massime per gli stranieri ammontano a:
+
+8
+
 Fr.
 
 a.
+
+per l’autorizzazione relativa al rilascio del visto o per l’assicurazione
+del rilascio di un permesso
+
+65.–
+
 b.
+
+per i permessi di breve durata, di dimora o per frontalieri o per la
+loro proroga o il loro rinnovo
+
+65.–
+
 c.
-
-65
-
-per i permessi di breve durata, di dimora o per frontalieri o per la loro proroga o il loro rinnovo
-
-65
 
 per l’autorizzazione di assumere un impiego, di cambiare Cantone,
 posto o professione (decisioni interne)
 
-65
+65.–
 
 d.
 
 per il consenso ai sensi dell’articolo 8 capoverso 2 della legge
 
-65
+65.–
 
 e.
 
 per il permesso di domicilio
 
-65
+65.–
 
 f.
 
 per la proroga del termine di controllo del libretto per stranieri certificante il domicilio
 
-65
-
-per la proroga del termine durante il quale resta in vigore il permesso di domicilio di uno straniero che si trova all’estero
-
-65
-
-per la modifica o la sostituzione di un libretto per stranieri
-
-65
-
-g.
-h.
-8
-
-per l’autorizzazione relativa al rilascio del visto o per l’assicurazione
-del rilascio di un permesso
+65.–
 
 Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5266).
@@ -243,34 +243,47 @@ Cittadinanza. Domicilio. Dimora
 
 Fr.
 
+g.
+
+per la proroga del termine durante il quale resta in vigore il
+permesso di domicilio di uno straniero che si trova all’estero
+
+65.–
+
+h.
+
+per la modifica o la sostituzione di un libretto per stranieri
+
+65.–
+
 i.
 
 per la richiesta di un estratto del casellario giudiziale
 
-25
+25.–
 
 j.
 
 per il cambiamento di indirizzo nel Comune di domicilio
 
-25
+25.–
 
 k.
 
 per il cambiamento degli indirizzi di un frontaliero
 
-25
+25.–
 
 l.
 
 per la proroga dell’accettazione provvisoria
 
-65
+65.–
 
 m. per la modifica o la sostituzione di un libretto per stranieri di uno
 straniero ammesso provvisoriamente
 
-65.9
+65.–9
 
 1bis Per i figli non coniugati minori di 18 anni, la tassa giusta il capoverso 1 lettere i,
 
@@ -278,21 +291,27 @@ j e k ammonta a 12.50 franchi, negli altri casi al massimo a 30 franchi.10
 2 I Cantoni stessi possono fissare tasse per altre decisioni di polizia degli stranieri,
 
 per prestazione di servizi nonché per le decisioni degli uffici cantonali preposti al
-mercato del lavoro prese in applicazione dell’ordinanza del 6 ottobre 198611 che limita l’effettivo degli stranieri.
+mercato del lavoro prese in applicazione dell’ordinanza del 6 ottobre 198611 che
+limita l’effettivo degli stranieri.
 3 Possono essere prelevate tasse per decisioni di rifiuto. Il loro ammontare è deter-
 
 minato in funzione del dispendio che esse hanno effettivamente causato e non può,
 di norma, superare le rispettive tasse massime giusta il capoverso 1.
-4 Per l’amministrazione di una cauzione i Cantoni possono riscuotere una tassa annua pari a un mezzo per cento al massimo della somma versata, ma non superiore a
-26 franchi. La tassa per il conteggio di chiusura non deve essere superiore alla tassa
-d’amministrazione annuale.
 
-5 Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tas-
+4 Per l’amministrazione di una cauzione i Cantoni possono riscuotere una tassa
 
-sa di gruppo unitaria. Essa ammonta al massimo a dodici tasse singole.12
-6 Agli stranieri che possono appellarsi all’Accordo del 21 giugno 199913 tra la
-Comunità europea ed i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone nonché all’Accordo del 21
-giugno 200114 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
+annua pari a un mezzo per cento al massimo della somma versata, ma non superiore
+a 26 franchi. La tassa per il conteggio di chiusura non deve essere superiore alla
+tassa d’amministrazione annuale.
+5 Per le prestazioni sollecitate in comune da più di dodici persone si preleva una
+
+tassa di gruppo unitaria. Essa ammonta al massimo a dodici tasse singole.12
+
+6 Agli
+
+stranieri che possono appellarsi all’Accordo del 21 giugno 199913 tra la
+Comunità europea ed i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone nonché all’Accordo del
+21 giugno 200114 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
 dell’Associazione europea di libero scambio e che presentano un’assicurazione del
 rilascio di un permesso (cpv. 1 lett. a), la competente autorità cantonale rilascia
 gratuitamente il permesso di breve durata, di dimora o di domicilio.15
@@ -327,69 +346,75 @@ Art. 1316
 
 Tasse federali
 
-1 Le tasse dell’Ufficio federale degli stranieri ammontano a:
-Fr.
+1 Le tasse dell’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
 
+grazione17 ammontano a:
 a.
 
-per il consenso a un permesso annuale o a un permesso di breve durata secondo l’articolo 42 capoverso 5 dell’ordinanza del 6 ottobre
-198617 che limita l’effettivo degli stranieri
+per il consenso a un permesso annuale o a un permesso di breve
+durata secondo l’articolo 42 capoverso 5 dell’ordinanza del
+6 ottobre 198618 che limita l’effettivo degli stranieri
 
-80
+Fr.
 
-b.
+80.–
 
-per la sospensione provvisoria di un divieto d’entrata
+b.19 per la sospensione provvisoria di un divieto d’entrata
 
-50
+100.–
 
-c.
+c.20 per l’abrogazione anticipata di un divieto d’entrata
 
-per l’abrogazione anticipata di un divieto d’entrata
-
-80
+100.–
 
 2 La tassa per il trattamento dei dati nel Registro centrale degli stranieri è compresa
 
 nell’ammontare della tassa secondo l’articolo 12 ed è prelevata dall’Ufficio federale
-degli stranieri direttamente presso i Cantoni. Essa ammonta al massimo a 10 franchi
-per straniero. Per il calcolo della tassa da parte dell’Ufficio federale degli stranieri
-sono determinanti:
+dell’immigrazione, dell’integrazione e dell’emigrazione direttamente presso i
+Cantoni. Essa ammonta al massimo a 10 franchi per straniero. Per il calcolo della
+tassa da parte dell’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione sono determinanti:
 a.
 
 gli effettivi della popolazione residente straniera al 31 dicembre dell’anno
 precedente e al 31 agosto dell’anno corrente; e
 
 b.
-le spese annue dell’Ufficio federale degli stranieri per la costituzione,
-l’esercizio e l’ammortamento del Registro centrale degli stranieri nonché per
-l’esecuzione delle prescrizioni della LDDS nella misura in cui non sia già prevista
-una tassa speciale secondo la presente ordinanza.
+
+le spese annue dell’Ufficio federale dell’immigrazione, dell’integrazione e
+dell’emigrazione per la costituzione, l’esercizio e l’ammortamento del Registro centrale degli stranieri nonché per l’esecuzione delle prescrizioni della
+LDDS nella misura in cui non sia già prevista una tassa speciale secondo la
+presente ordinanza.
+
 Art. 14
 
 Tasse per i datori di lavoro
 
 1 Le tasse relative al mercato del lavoro riscosse per le decisioni dell’Ufficio federale
 
-degli stranieri sono rette dall’articolo 13 dell’ordinanza del 10 settembre 196918
-sulle tasse e spese nella procedura amministrativa.19
-2 Le tasse prelevate per le decisioni prese in applicazione dell’ordinanza del 6
-ottobre 198620 che limita l’effettivo degli stranieri e che sono dirette al datore di lavoro, sono a carico di quest’ultimo.21
+dell’immigrazione, dell’integrazione e dell’emigrazione sono rette dall’articolo 13
+dell’ordinanza del 10 settembre 196921 sulle tasse e spese nella procedura amministrativa.22
 
 16
 17
+
 18
 19
 20
 21
+22
 
 Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3985).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 RS 823.21
+Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4331).
+Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4331).
 RS 172.041.0
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 847).
-RS 823.21
-Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5266).
 
 5
 
@@ -397,42 +422,52 @@ Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1
 
 Cittadinanza. Domicilio. Dimora
 
+2 Le
+
+tasse prelevate per le decisioni prese in applicazione dell’ordinanza del
+6 ottobre 198623 che limita l’effettivo degli stranieri e che sono dirette al datore di
+lavoro, sono a carico di quest’ultimo.24
+
 Sezione 4: Tasse per il rilascio di visti
-Art. 1522
+Art. 1525
 
 Tasse
 
 1 La tassa ammonta a:
 
+a.
+
+per una domanda di visto trattata da una rappresentanza diplomatica o consolare
+
 Fr.
 
-a.23 per un visto rilasciato da una rappresentanza diplomatica o con40
-solare svizzera
-se il visto è rilasciato con un termine di utilizzo di oltre sei mesi fino a
-120
-b. per un visto eccezionale rilasciato da un posto di confine svizzero fino a
-72
+55.–
+
+se il visto è rilasciato con un termine di utilizzo di oltre sei
+mesi
+fino a 165.–
+b.
+
+per un visto rilasciato da un posto di confine svizzero
+
 c.
+
+per un visto rilasciato dall’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione o dalla polizia
+cantonale degli stranieri
 
 d.
 
-per un visto di ritorno o per la modificazione di un visto rilasciato
-dall’Ufficio federale degli stranieri dalla polizia cantonale degli
-stranieri
+per la modificazione di un visto valido
 
-36
+90.–
 
-per la modificazione di un visto valido fino a
-
-36
+45.–
+fino a 45.– 26
 
 2 La tassa per un visto collettivo è ridotta:
 
-a.
-
-della metà se i beneficiari viaggiano insieme con un passaporto collettivo o
-un passaporto di famiglia. La tassa ammonta a 250 franchi al massimo;
-
+a.27 della metà se i beneficiari viaggiano insieme con un passaporto collettivo o
+un passaporto di famiglia. La tassa ammonta a 350 franchi al massimo;
 b.
 
 di un quarto se i beneficiari viaggiano con un documento di viaggio individuale ed il visto è apposto su un foglio separato.
@@ -440,24 +475,46 @@ di un quarto se i beneficiari viaggiano con un documento di viaggio individuale 
 3 Se le spese supplementari sono rilevanti, la tassa prelevata giusta il capoverso 1
 
 lettera b può essere aumentata dalla metà al massimo.
-4 L’autorità cantonale che rilascia un visto eccezionale rimette la metà della tassa
 
-all’Ufficio federale degli stranieri.
-5 L’Ufficio federale degli stranieri può prelevare una tassa per le decisioni formali di
+4 L’autorità cantonale che rilascia un visto rimette la metà della tassa all’Ufficio
 
-rifiuto del visto. L’ammontare è determinato in funzione del dispendio effettivo; di
-regola, gli importi massimi giusta i capoversi 1 e 2 non possono essere superati.24
+federale dell’immigrazione, dell’integrazione e dell’emigrazione.28
+5 L’Ufficio
+
+federale dell’immigrazione, dell’integrazione e dell’emigrazione può
+prelevare una tassa per le decisioni formali di rifiuto del visto. L’ammontare è
+
+23
+24
+25
+26
+27
+28
+
+6
+
+RS 823.21
+Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5266).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5266).
+Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4331).
+Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4331).
+Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4331).
+
+Dimora e domicilio degli stranieri – Tasse
+
+142.241
+
+determinato in funzione del dispendio effettivo; di regola, gli importi massimi giusta
+i capoversi 1 e 2 non possono essere superati.29
 Art. 16
 
 Visti esenti da tassa
 
 1 I visti sono esenti da tassa per i seguenti stranieri:
-
-22
-23
-24
-
-6
 
 a.
 
@@ -472,16 +529,6 @@ delle organizzazioni intergovernative;
 c.
 
 titolari di passaporti ufficiali;
-Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5266).
-Nuovo testo giusta l’art. 30 dell’O del 14 gen. 1998 concernente l’entrata e la
-notificazione degli stranieri (RS 142.211).
-Introdotto dall’art. 30 dell’O del 14 gen. 1998 concernente l’entrata e la notificazione
-degli stranieri (RS 142.211).
-
-Dimora e domicilio degli stranieri – Tasse
-
-142.241
 
 d.
 
@@ -509,13 +556,19 @@ h.
 visitatori della Fiera campionaria svizzera, del Salone internazionale dell’automobile, del Comptoir svizzero, dell’OLMA o della Fiera svizzera
 dell’agricoltura e dell’industria lattiera;
 
-i.25 i membri del Comitato olimpico;
-k.26 il coniuge straniero di un cittadino svizzero.
-2 L’Ufficio federale degli stranieri può, in singoli casi, ridurre o condonare la tassa
+i.30 i membri del Comitato olimpico;
+k.31 il coniuge straniero di un cittadino svizzero.
+2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione può, in
 
-se interessi nazionali o la reciprocità lo giustificano.
+singoli casi, ridurre o condonare la tassa se interessi nazionali o la reciprocità lo giustificano.
+
 3 D’intesa con il Dipartimento federale degli affari esteri, può assoggettare alla tassa
+
 i titolari di passaporti ufficiali se questi ultimi sono stati rilasciati:
+
+29
+30
+31
 
 a.
 
@@ -525,12 +578,24 @@ b.
 
 per scopi che, secondo la prassi costante della Svizzera o il diritto internazionale pubblico, non giustificano siffatto rilascio.
 
+Introdotto dall’art. 30 dell’O del 14 gen. 1998 concernente l’entrata e la notificazione
+degli stranieri (RS 142.211).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5266).
+Introdotta dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5266).
+
+7
+
+142.241
+
+Cittadinanza. Domicilio. Dimora
+
 Sezione 5: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 aprile 198327 sulle tasse da riscuotere in applicazione della legge
+L’ordinanza del 20 aprile 198332 sulle tasse da riscuotere in applicazione della legge
 federale concernente la dimora e il domicilio degli stranieri è abrogata.
 Art. 18
 
@@ -538,19 +603,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1987
 
-25
-26
-27
-
-Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5266).
-Introdotta dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5266).
-[RU 1983 537, 1986 1791 art. 57 cpv. 3].
-
-7
-
-142.241
+32
 
 8
 
-Cittadinanza. Domicilio. Dimora
+[RU 1983 537, 1986 1791 art. 57 cpv. 3].
