@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-fr-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFE
 concernant le montant des aides pour les produits laitiers
 et les dispositions relatives au beurre et à l’importation
 de poudre de lait entier
-du 7 décembre 1998 (Etat le 16 juillet 2002)
+du 7 décembre 1998 (Etat le 18 février 2003)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 concernant le prix-cible,
@@ -52,7 +52,9 @@ b.
 
 selon le procédé direct.
 
-2 En ce qui concerne le mélange de beurre stocké, un traitement mécanique doit garantir l’homogénéité et une répartition suffisante de l’eau. Les procédés et les installations utilisés doivent permettre d’obtenir du beurre parfaitement sec (contrôle au
+2 En ce qui concerne le mélange de beurre stocké, un traitement mécanique doit
+
+garantir l’homogénéité et une répartition suffisante de l’eau. Les procédés et les installations utilisés doivent permettre d’obtenir du beurre parfaitement sec (contrôle au
 moyen de papier indicateur). Le beurre ne peut être moulé sans avoir été remalaxé.
 
 RO 1999 1220
@@ -100,13 +102,16 @@ Prestation en faveur de la production suisse pour l’importation
 de poudre de lait entier
 
 1 La proportion de prise en charge visée à l’art. 4, al. 2, OILHGC est fixée à quatre
+
 parts de marchandise suisse pour une part de marchandise importée; la comparaison
 se fait en fonction de la teneur en matière grasse.
 2 Si la teneur en matière grasse du lait de la poudre de lait entier ou du lait concentré
 
 suisses diffère de plus de 1 % par rapport à celle de la poudre de lait importée, la
 différence doit être intégralement compensée.
-3 La prise en charge de poudre de lait suisse destinée à être utilisée dans des distributeurs automatiques de boissons n’est considérée comme prestation en faveur de la
+3 La prise en charge de poudre de lait suisse destinée à être utilisée dans des distri-
+
+buteurs automatiques de boissons n’est considérée comme prestation en faveur de la
 production suisse que pour l’importation de poudre de lait spéciale.
 4 Sont également considérées comme prestation en faveur de la production suisse:
 
@@ -171,7 +176,7 @@ Dénomination du produit
 
 Aide
 en fr./kg
-à partir du 1er juillet 2002
+à partir du 1er mars 2003
 
 1
 
@@ -205,6 +210,12 @@ Matière grasse du lait contenue dans les glaces
 1.3
 1.4
 
+1.5
+
+5
+
+4
+
 Lait écrémé
 – affouragé à l’état frais
 – succédanés du lait
@@ -216,6 +227,11 @@ Lait écrémé
 – caséinates
 – Promilk ®
 – Miprotein ®
+Poudre de lait entier et lait concentré
+– PLE 26 % MG/ES, en cas de renonciation
+à l’importation
+(lait concentré art. 16, al. 4, de l’ordonnance
+concernant la réorganisation du marché laitier)
 
 0.08
 0.08
@@ -226,18 +242,10 @@ Lait écrémé
 0.115
 0.115
 
-1.5
+0.80
 
-Poudre de lait entier et lait concentré
-– PLE 26 % MG/ES, en cas de renonciation à l’impor- 0.90
-tation
-(lait concentré art. 16, al. 4, de l’ordonnance concernant la réorganisation du marché laitier)
-
-5
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 24 juin 2002 (RO 2002 1793).
-
-4
+Nouvelle teneur selon le ch. I de l’O du DFE du 17 déc. 2002, en vigueur depuis le
+1er mars 2003 (RO 2003 340).
 
 916.350.21
 
@@ -255,22 +263,20 @@ Fromages exportés vers l’UE
 
 Aide
 en fr./kg
-à partir du 1er juillet 2002
+à partir du 1er mars 2003
 
-Numéros du tarif6
+Numéros du tarif
 
 – emmental
 – sbrinz
 – fromage à pâte molle
 2.2
 
-6
-
 ex 0406.9099
 ex 0406.9099
 0406.4029, 9019
 
-0.90
+0.45
 1.00
 0.60
 
@@ -306,8 +312,6 @@ ex 0406.9099
 0.60
 0.60
 0.60
-
-RS 632.10 annexe
 
 5
 
