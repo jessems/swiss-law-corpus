@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (avec prot. I à IV)"
 lang: "fr"
-version: "1998-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/19980924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-19980924-fr-pdf-a.pdf"
+version: "2003-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,12 @@ Approuvée par l’Assemblée fédérale le 19 mars 19821
 Instrument de ratification déposé par la Suisse le 20 août 1982
 Entrée en vigueur pour la Suisse le 2 décembre 1983
 
-(Etat le 25 novembre 2003)
+(Etat le 16 décembre 2003)
 
 Les Hautes Parties contractantes,
 Rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2,
 de s’abstenir dans ses relations internationales de recourir à la menace ou à l’emploi
-de la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance
-politique de tout Etat, soit de toute autre manière incompatible avec les buts des
-Nations Unies,
+de la force, soit contre la souveraineté, l’intégrité territoriale ou l’indépendance politique de tout Etat, soit de toute autre manière incompatible avec les buts des Nations Unies,
 Rappelant en outre le principe général de la protection des personnes civiles contre
 les effets des hostilités,
 Se fondant sur le principe du droit international selon lequel le droit des parties à un
@@ -113,8 +111,8 @@ Ratification – Acceptation – Approbation – Adhésion
 
 1. La présente Convention est sujette à ratification, acceptation ou approbation par
 les Signataires. Tout Etat qui n’a pas signé la Convention pourra y adhérer.
-2. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
-seront déposés auprès du Dépositaire.
+2. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
+déposés auprès du Dépositaire.
 3. Chaque Etat pourra accepter d’être lié par l’un quelconque des Protocoles annexés à la présente Convention, à condition qu’au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente
 Convention, il notifie au dépositaire son consentement à être lié par deux au moins
 de ces Protocoles.
@@ -135,8 +133,8 @@ d’approbation ou d’adhésion après la date de dépôt du vingtième instrum
 mois après la date à laquelle vingt Etats auront notifié leur consentement à être liés
 par ce Protocole conformément aux dispositions du paragraphe 3 ou du paragraphe 4
 de l’article 4 de la présente Convention.
-4. Pour tout Etat qui notifie son consentement à être lié par un Protocole annexé à
-la présente Convention après la date à laquelle vingt Etats ont notifié leur consentement à être liés par ce Protocole, le Protocole entrera en vigueur six mois après la
+4. Pour tout Etat qui notifie son consentement à être lié par un Protocole annexé à la
+présente Convention après la date à laquelle vingt Etats ont notifié leur consentement à être liés par ce Protocole, le Protocole entrera en vigueur six mois après la
 date à laquelle ledit Etat aura notifié son consentement à être ainsi lié.
 Art. 6
 
@@ -159,14 +157,13 @@ Relations conventionnelles dès l’entrée en vigueur de la Convention
 
 1. Si l’une des parties à un conflit n’est pas liée par un Protocole annexé à la présente Convention, les parties liées par la Présente Convention et ledit Protocole y
 annexé restent liées par eux dans leurs relations mutuelles.
-2. Une Haute Partie contractante est liée par la présente Convention et par tout
-Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à
-l’article premier, vis-à-vis de tout Etat qui n’est pas partie à la présente Convention
-ou n’est pas lié par le protocole y annexé pertinent, si ce dernier Etat accepte et
-applique la présente Convention ou le Protocole pertinent et le notifie au Dépositaire.
+2. Une Haute Partie contractante est liée par la présente Convention et par tout Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à l’article
+premier, vis-à-vis de tout Etat qui n’est pas partie à la présente Convention ou n’est
+pas lié par le protocole y annexé pertinent, si ce dernier Etat accepte et applique la
+présente Convention ou le Protocole pertinent et le notifie au Dépositaire.
 3. Le Dépositaire informe immédiatement les Hautes Parties contractantes concernées de toute notification reçue au titre du paragraphe 2 du présent article.
-4. La présente Convention et les Protocoles y annexés par lesquels une Haute
-Partie contractante est liée s’appliquent à tout conflit armé contre ladite Haute Partie
+4. La présente Convention et les Protocoles y annexés par lesquels une Haute Partie
+contractante est liée s’appliquent à tout conflit armé contre ladite Haute Partie
 contractante du type visé au paragraphe 4 de l’article premier du Protocole additionnel I aux Conventions de Genève du 12 août 19495 relatif à la protection des victimes de la guerre:
 a)
 
@@ -277,18 +274,16 @@ Dénonciation
 
 1. Toute Haute Partie contractante peut dénoncer la présente Convention ou l’un
 quelconque des Protocoles y annexés en notifiant sa décision au Dépositaire.
-2. La dénonciation ainsi opérée ne prendra effet qu’une année après la réception
-par le Dépositaire de la notification de la dénonciation. Si, toutefois, à l’expiration
-de cette année, la Haute Partie contractante dénonçante se trouve dans une situation
-visée par l’article premier, elle demeure liée par les obligations de la Convention et
+2. La dénonciation ainsi opérée ne prendra effet qu’une année après la réception par
+le Dépositaire de la notification de la dénonciation. Si, toutefois, à l’expiration de
+cette année, la Haute Partie contractante dénonçante se trouve dans une situation visée par l’article premier, elle demeure liée par les obligations de la Convention et
 des Protocoles pertinents y annexés jusqu’à la fin du conflit armé ou de l’occupation
 et, en tout cas, jusqu’à l’achèvement des opérations de libération définitive, de rapatriement ou d’établissement des personnes protégées par les règles du droit international applicables en cas de conflit armé et, dans le cas de tout Protocole annexé à la
 présente Convention contenant des dispositions concernant des situations dans lesquelles des fonctions de maintien de la paix, d’observation ou des fonctions similaires sont exercées par des forces ou missions des Nations Unies dans la région
 concernée, jusqu’au terme desdites fonctions.
 3. Toute dénonciation de la présente Convention s’appliquera également à tous les
 Protocoles annexés dont la Haute Partie contractante dénonçante a accepté les obligations.
-4. Une dénonciation n’aura d’effets qu’à l’égard de la Haute Partie contractante
-dénonçante.
+4. Une dénonciation n’aura d’effets qu’à l’égard de la Haute Partie contractante dénonçante.
 5. Une dénonciation n’aura pas d’effet sur les obligations déjà contractées du fait
 d’un conflit armé au titre de la présente Convention et des Protocoles y annexés par
 la Haute Partie contractante dénonçante pour tout acte commis avant que ladite dénonciation devienne effective.
@@ -410,14 +405,13 @@ champs de mines, les mines et les pièges.
 
 0.515.091
 Art. 3
-1.
 
 Prévention de la guerre
 
 Restrictions générales à l’emploi de mines,
 pièges et autres dispositifs
 
-Le présent article s’applique:
+1. Le présent article s’applique:
 a)
 
 aux mines;
@@ -430,8 +424,8 @@ c)
 
 aux autres dispositifs.
 
-2. Il est interdit en toutes circonstances de diriger les armes auxquelles s’applique
-le présent article contre la population civile en général ou contre des civils individuellement, que ce soit à titre offensif, défensif ou de représailles.
+2. Il est interdit en toutes circonstances de diriger les armes auxquelles s’applique le
+présent article contre la population civile en général ou contre des civils individuellement, que ce soit à titre offensif, défensif ou de représailles.
 3. L’emploi sans discrimination des armes auxquelles s’applique le présent article
 est interdit. Par emploi sans discrimination, on entend une mise en place de ces armes:
 a)
@@ -455,12 +449,11 @@ direct attendu.
 des armes auxquelles s’applique le présent article. Par précautions possibles, on entend les précautions qui sont praticables ou qu’il est pratiquement possible de prendre eu égard à toutes les conditions du moment, notamment aux considérations
 d’ordre humanitaire et d’ordre militaire.
 Art. 4
-1.
 
 Restrictions à l’emploi de mines autres que les mines mises en place
 à distance, pièges et autres dispositifs dans les zones habitées
 
-Le présent article s’applique:
+1. Le présent article s’applique:
 a)
 
 aux mines autres que les mines mises en place à distance;
@@ -515,8 +508,8 @@ servira plus aux fins militaires pour lesquelles elle a été mise en place, ou 
 mécanisme télécommandé conçu pour la désactiver ou la détruire lorsque la
 mine ne sert plus aux fins militaires pour lesquelles elle a été mise en place.
 
-2. Préavis effectif sera donné du lancement ou du largage de mines mises en place
-à distance qui pourrait avoir des effets pour la population civile, à moins que les circonstances ne le permettent pas.
+2. Préavis effectif sera donné du lancement ou du largage de mines mises en place à
+distance qui pourrait avoir des effets pour la population civile, à moins que les circonstances ne le permettent pas.
 Art. 6
 
 Interdiction d’emploi de certains pièges
@@ -548,14 +541,13 @@ Prévention de la guerre
 ix) à des monuments historiques, des œuvres d’art ou des lieux de culte qui
 constituent le patrimoine culturel ou spirituel des peuples;
 x) à des animaux ou à des carcasses d’animaux.
-2. Il est interdit en toutes circonstances d’employer des pièges qui sont conçus
-pour causer des blessures inutiles ou des souffrances superflues.
+2. Il est interdit en toutes circonstances d’employer des pièges qui sont conçus pour
+causer des blessures inutiles ou des souffrances superflues.
 Art. 7
-1.
 
 Enregistrement et publication de l’emplacement des champs de mines, des mines et des pièges
 
-Les parties à un conflit enregistreront J’emplacement:
+1. Les parties à un conflit enregistreront J’emplacement:
 a)
 
 de tous les champs de mines préplanifiés qu’elles ont mis en place;
@@ -566,11 +558,10 @@ de toutes les zones dans lesquelles elles ont utilisé à grande échelle et de 
 
 2. Les parties s’efforceront de faire enregistrer l’emplacement de tous les autres
 champs de mines, mines et pièges qu’elles ont posés ou mis en place.
-3.
+3. Tous ces enregistrements seront conservés par les parties, qui devront:
 
 12
 
-Tous ces enregistrements seront conservés par les parties, qui devront:
 a)
 
 immédiatement après la cessation des hostilités actives
@@ -765,155 +756,203 @@ Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 0.515.091
 
 Champ d’application de la convention et des protocoles
-le 1er octobre 1990
+le 28 août 2003
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Afrique du Sud
+Albanie
 Allemagne
+Argentine*
 Australie
 Autriche
+Bangladesh
 Bélarus
-Bénin
+Belgique
+Bénin a
+Bolivie
+Bosnie et Herzégovine
+Brésil
 Bulgarie
-Chine
+Cambodge
+Canada*
+Cap-Vert
+Chine*
 Chypre*
+Colombie
+Corée (Sud)a b
+Costa Rica
+Croatie
 Cuba
 Danemark
+Djibouti
+El Salvador
 Equateur
+Espagne
+Estoniea
+Etats-Unis* b
 Finlande
-France
-Protocoles I et II
+France*
+Géorgie
+Grèce
 Guatemala
 Hongrie
+Irlande
+Israël* b
+Italie*
 Inde
-Japon
-Laos
-Liechtenstein
-Mexique
-Mongolie
-Norvège
-Pakistan
-Pays-Bas*
-Pologne
-Russie
-Suède
-Suisse
-Tchécoslovaquie
-Tunisie
-Ukraine
-Yougoslavie
 
-20 juillet
+13 septembre
+28 août
+25 novembre
+2 octobre
 29 septembre
 14 mars
+6 septembre
 23 juin
+7 février
 27 mars
+21 septembre
+1er septembre
+3 octobre
 15 octobre
+25 mars
+24 juin
+16 septembre
 7 avril
 12 décembre
+6 mars
+9 mai
+17 décembre
+2 décembre
 2 mars
 7 juillet
+29 juillet
+26 janvier
 4 mai
+29 décembre
+20 avril
+24 mars
 8 avril
+4 mars
+29 avril
+28 janvier
+21 juillet
+14 juin
+13 mars
+22 mars
+20 janvier
+1er mars
 
-1982
+Entrée en vigueur
+
+1995 A
+2002 A
+1992
+1995
 1983
 1983
+2000 A
 1982
+1995
 1989 A
+2001 A
+1993 S
+1995 A
 1982
+1997 A
+1994
+1997 A
 1982
 1988 A
+2000 A
+2001 A
+1998 A
+1993 S
 1987
 1982
+1996 A
+2000 A
 1982
+1993
+2000 A
+1995
 1982
+1988
+1996 A
+1992
+1983 A
+1982
+1995
+1995 A
+1995
+1984
 
-2 décembre 1983
+13 mars
+1996
+28 février
+2003
+25 mai
+1993
+2 avril
+1996
 29 mars
 1984
 2 décembre 1983
+6 mars
+2001
 2 décembre 1983
+7 août
+1995
 27 septembre 1989
+21 mars
+2002
+6 mars
+1992
+3 avril
+1996
 2 décembre 1983
+25 septembre 1997
+24 décembre 1994
+16 mars
+1998
 2 décembre 1983
 12 juin
 1989
+6 septembre 2000
+9 novembre 2001
+17 juin
+1999
+8 octobre
+1991
 2 septembre 1987
 2 décembre 1983
+29 janvier
+1997
+26 juillet
+2000
 2 décembre 1983
+29 juin
+1994
+20 octobre
+2000
+24 septembre 1995
 2 décembre 1983
-
-4 mars
-21 juillet
-14 juin
-1er mars
-9 juin
-3 janvier
-16 août
-11 février
-8 juin
-7 juin
-1er avril
-18 juin
-2 juin
-10 juin
-7 juillet
-20 août
-31 août
-15 mai
-23 juin
-24 mai
-
-1988
-1983 A
-1982
-1984
-1982
-1983 A
-1989
-1982
-1982
-1983
-1985
-1987
-1983
-1982
-1982
-1982
-1982
-1987 A
-1982
-1983
-
 4 septembre 1988
+29 octobre
+1996
+28 juillet
+1992
 21 janvier
 1984
 2 décembre 1983
-1er septembre1984
-2 décembre 1983
-2 décembre 1983
-16 février
-1990
-2 décembre 1983
-2 décembre 1983
-7 décembre 1983
-1er octobre 1985
-18 décembre 1987
-2 décembre 1983
-2 décembre 1983
-2 décembre 1983
-2 décembre 1983
-2 décembre 1983
-15 novembre 1987
-2 décembre 1983
-2 décembre 1983
-
-* Déclarations, voir ci-après.
+13 septembre 1995
+22 septembre 1995
+20 juillet
+1995
+1er septembre 1984
 
 17
 
@@ -921,38 +960,294 @@ Yougoslavie
 
 Prévention de la guerre
 
-Déclarations
-Chypre
-Les dispositions de l’article 7, paragraphe 3 b), et de l’article 8 du Protocole sur
-l’interdiction ou la limitation de l’emploi des mines, pièges et autres dispositifs
-(Protocole II) seront interprétées de telle manière que ni le statut des forces de maintien de la paix ni celui des missions des Nations Unies à Chypre ne s’en trouveront
-affectés et qu’aucun droit supplémentaire ne leur sera accordé ipso jure.
-Pays-Bas
-1.
+Etats parties
 
-En ce qui concerne l’article 2, paragraphe 4, du Protocole II:
+Ratification
+Adhésion (A)
 
-Selon l’interprétation du Gouvernement du Royaume des Pays-Bas, une zone terrestre donnée peut également être un objectif militaire si, du fait de son emplacement
-ou pour toute autre raison spécifiée au paragraphe 4, sa destruction totale ou partielle, sa capture ou sa neutralisation offre en l’occurrence un avantage militaire précis.
-2.
+Japon
+Jordaniea
+Laos
+Lesotho
+Lettonie
+Liechtenstein
+Lituaniea
+Luxembourg
+Macédoine
+Mali
+Malte
+Marocb c
+Maurice
+Mexique
+Moldova
+Monacoa b
+Mongolie c
+Nauru
+Nicaraguaa
+Niger
+Norvège
+Nouvelle-Zélande
+Ouganda
+Ouzbékistan
+Panama
+Pakistan
+Pays-Bas*
+Péroua
+Philippines
+Pologne
+Portugal
+République tchèque
+Roumanie*
+Royaume-Uni*
+Russie
+Saint-Siège*
+Sénégala c
+Serbie-et-Monténégro
+Seychelles
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
 
-En ce qui concerne l’article 3, paragraphe 3, alinéa c), du Protocole II:
-
-Selon l’interprétation du Gouvernement du Royaume des Pays-Bas, par avantage
-militaire on entend l’avantage attendu de l’attaque considérée dans son ensemble et
-non pas seulement de certains aspects isolés ou spécifiques de l’attaque.
-3.
-
-En ce qui concerne l’article 8, paragraphe 1, du Protocole II:
-
-Selon l’interprétation du Gouvernement du Royaume des Pays-Bas, on entend par
-les mots « dans la mesure où elle le peut », « dans la mesure où elle le peut techniquement».
-4.
-
-En ce qui concerne l’article 1, paragraphe 3, du Protocole III:
-
-Selon l’interprétation du Gouvernement du Royaume des Pays-Bas, une zone terrestre donnée peut également constituer un objectif militaire si, du fait de son emplacement ou pour toute autre raison spécifiée au paragraphe 3, sa destruction totale ou
-partielle, sa capture ou sa neutralisation offre en l’occurrence un avantage militaire
-précis.
+9 juin
+19 octobre
+3 janvier
+6 septembre
+4 janvier
+16 août
+3 juin
+21 mai
+30 décembre
+24 octobre
+26 juin
+19 mars
+6 mai
+11 février
+8 septembre
+12 août
+8 juin
+12 novembre
+5 décembre
+10 novembre
+7 juin
+18 octobre
+14 novembre
+29 septembre
+26 mars
+1er avril
+18 juin
+3 juillet
+15 juillet
+2 juin
+4 avril
+22 février
+26 juillet
+13 février
+10 juin
+22 juillet
+29 novembre
+12 mars
+8 juin
+28 mai
+6 juillet
+7 juillet
+20 août
+12 octobre
 
 18
+
+Entrée en vigueur
+
+1982
+1995 A
+1983 A
+2000 A
+1993 A
+1989
+1998 A
+1996
+1996 S
+2001 A
+1995 A
+2002
+1996 A
+1982
+2000 A
+1997 A
+1982
+2001 A
+2000
+1992 A
+1983
+1993
+1995 A
+1997 A
+1997 A
+1985
+1987
+1997 A
+1996
+1983
+1997
+1993 S
+1995
+1995
+1982
+1997 A
+1999 A
+2001 S
+2000 A
+1993 S
+1992 S
+1982
+1982
+1999 A
+
+2 décembre
+19 avril
+2 décembre
+6 mars
+4 juillet
+16 février
+3 décembre
+21 novembre
+17 novembre
+24 avril
+26 décembre
+19 septembre
+6 novembre
+2 décembre
+8 mars
+12 février
+2 décembre
+12 mai
+5 juin
+10 mai
+7 décembre
+18 avril
+14 mai
+29 mars
+26 septembre
+1er octobre
+18 décembre
+3 janvier
+15 janvier
+2 décembre
+4 octobre
+1er janvier
+26 janvier
+13 août
+2 décembre
+22 janvier
+29 mai
+27 avril
+8 décembre
+1er janvier
+25 juin
+2 décembre
+2 décembre
+12 avril
+
+1983
+1996
+1983
+2001
+1993
+1990
+1998
+1996
+1991
+2002
+1995
+2002
+1996
+1983
+2001
+1998
+1983
+2002
+2001
+1993
+1983
+1994
+1996
+1998
+1997
+1985
+1987
+1998
+1997
+1983
+1997
+1993
+1996
+1995
+1983
+1998
+2000
+1992
+2000
+1993
+1991
+1983
+1983
+2000
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Togo
+Tunisie
+Uruguay
+Ukraine
+
+4 décembre
+15 mai
+6 octobre
+23 juin
+
+*
+
+a
+b
+c
+
+0.515.091
+
+Entrée en vigueur
+
+1995
+1987 A
+1994 A
+1982
+
+4 juin
+15 novembre
+6 avril
+2 décembre
+
+1996
+1987
+1995
+1983
+
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Cet Etat n’a pas consenti à être lié par le Protocole II.
+Cet Etat n’a pas consenti à être lié par le Protocole III.
+Cet Etat n’a pas consenti à être lié par le Protocole I.
+
+19
+
+0.515.091
+
+20
+
+Prévention de la guerre

@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "1998-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/19980924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-19980924-it-pdf-a.pdf"
+version: "2003-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 marzo 19822
 Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982
 Entrata in vigore per la Svizzera il 2 dicembre 1983
 
-(Stato 25 novembre 2003)
+(Stato 16 dicembre 2003)
 
 Le Alte Parti contraenti,
 Ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni
@@ -38,9 +38,11 @@ nonché metodi di guerra capaci di provocare mali superflui,
 Ricordando anche che è vietato di utilizzare mezzi e metodi di guerra concepiti con
 lo scopo di provocare, o dai quali ci si può attendere che provochino, danni estesi,
 durevoli e gravi all’ambiente naturale,
-Confermando la loro determinazione, secondo cui, nei casi non previsti dalla presente Convenzione e dai Protocolli allegati o da altri accordi internazionali, le persone civili e i combattenti restano, in ogni momento, sotto la salvaguardia e l’impero
-dei principi del diritto delle genti, quali risultano dagli usi stabiliti, dai principi
-dell’umanità e dalle esigenze della coscienza pubblica,
+Confermando la loro determinazione, secondo cui, nei casi non previsti dalla
+presente Convenzione e dai Protocolli allegati o da altri accordi internazionali, le
+persone civili e i combattenti restano, in ogni momento, sotto la salvaguardia e
+l’impero dei principi del diritto delle genti, quali risultano dagli usi stabiliti, dai
+principi dell’umanità e dalle esigenze della coscienza pubblica,
 Desiderando contribuire alla distensione internazionale alla cessazione della corsa
 agli armamenti e alla instaurazione della fiducia fra gli Stati e, quindi, alla realizzazione dell’aspirazione di tutti i popoli a vivere in pace,
 Riconoscendo l’importanza di continuare a fare ogni sforzo sulla via del disarmo
@@ -65,7 +67,8 @@ Riaffermando la necessità di continuare la codificazione e lo sviluppo progress
 delle regole del diritto internazionale applicabili nei conflitti armati,
 Desiderando vietare o maggiormente limitare l’impiego di talune armi classiche, e
 ritenendo che i risultati positivi ottenuti in tale campo potrebbero facilitare i principali negoziati sul disarmo intesi a porre fine alla produzione, stoccaggio e proliferazione di tali armi,
-Sottolineando l’interesse a che tutti gli Stati, specialmente quelli militarmente importanti, divengano parti della presente Convenzione e dei Protocolli allegati,
+Sottolineando l’interesse a che tutti gli Stati, specialmente quelli militarmente
+importanti, divengano parti della presente Convenzione e dei Protocolli allegati,
 Tenuto presente che l’Assemblea generale delle Nazioni Unite e la Commissione
 delle Nazioni Unite per il disarmo possono decidere di esaminare la questione di un
 possibile ampliamento della portata dei divieti e delle limitazioni contenuti nella
@@ -100,7 +103,8 @@ Ratifica, accettazione, approvazione, adesione
 
 1. La presente Convenzione è soggetta a ratifica, accettazione o approvazione da
 parte dei Firmatari. Ogni Stato che non abbia firmato la Convenzione potrà aderirvi.
-2. Gli strumenti di ratifica, accettazione, approvazione o adesione saranno depositati presso il Depositario.
+2. Gli strumenti di ratifica, accettazione, approvazione o adesione saranno depositati
+presso il Depositario.
 4
 5
 
@@ -113,7 +117,8 @@ Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
 0.515.091
 
-3. Ogni Stato potrà accettare di essere legato da uno qualsiasi dei Protocolli allegati alla presente Convenzione, a condizione che al momento del deposito del proprio
+3. Ogni Stato potrà accettare di essere legato da uno qualsiasi dei Protocolli allegati
+alla presente Convenzione, a condizione che al momento del deposito del proprio
 strumento di ratifica, accettazione, approvazione o adesione della presente Convenzione, notifichi al Depositario il proprio consenso ad essere legato da due almeno di
 detti Protocolli.
 4. In qualsiasi momento dopo il deposito del proprio strumento di ratifica, accettazione, approvazione o adesione della presente Convenzione, uno Stato può notificare
@@ -130,8 +135,11 @@ ventesimo strumento di ratifica, accettazione, approvazione o adesione.
 2. Per ogni Stato che depositerà uno strumento di ratifica, accettazione, approvazione o adesione dopo la data di deposito del ventesimo strumento di ratifica, accettazione, approvazione o adesione, la Convenzione entrerà in vigore sei mesi dopo la
 data di deposito del proprio strumento da parte di quello Stato.
 3. Ciascuno dei Protocolli allegati alla presente Convenzione entrerà in vigore sei
-mesi dopo la data in cui venti Stati avranno notificato il loro consenso ad essere legati dal detto Protocollo conformemente alle disposizioni del paragrafo 3 o del paragrafo 4 dell’articolo 4 della presente Convenzione.
-4. Per ogni Stato che notifica il proprio consenso ad essere legato da uno dei Protocolli allegati alla presente Convenzione dopo la data in cui venti Stati avranno notificato il loro consenso ad essere legati dallo stesso Protocollo, il Protocollo in questione entrerà in vigore sei mesi dopo la data in cui il detto Stato avrà notificato il
+mesi dopo la data in cui venti Stati avranno notificato il loro consenso ad essere
+legati dal detto Protocollo conformemente alle disposizioni del paragrafo 3 o del
+paragrafo 4 dell’articolo 4 della presente Convenzione.
+4. Per ogni Stato che notifica il proprio consenso ad essere legato da uno dei Protocolli allegati alla presente Convenzione dopo la data in cui venti Stati avranno notificato il loro consenso ad essere legati dallo stesso Protocollo, il Protocollo in
+questione entrerà in vigore sei mesi dopo la data in cui il detto Stato avrà notificato il
 proprio consenso ad essere in tal modo legato.
 Art. 6
 
@@ -148,26 +156,29 @@ della Convenzione
 
 1. Se una delle parti di un conflitto non è legata da uno dei Protocolli allegati alla
 presente Convenzione, le parti legate dalla presente Convenzione e dal detto Protocollo allegato restano legate dai documenti in questione nei loro reciproci rapporti.
-2. Un’Alta Parte contraente è legata dalla presente Convenzione e da qualsiasi Protocollo allegato che sia in vigore per essa, in qualsiasi situazione contemplata
+2. Un’Alta Parte contraente è legata dalla presente Convenzione e da qualsiasi
+Protocollo allegato che sia in vigore per essa, in qualsiasi situazione contemplata
 3
 
 0.515.091
 
 Prevenzione della guerra
 
-nell’articolo 1, nei riguardi di qualsiasi Stato che non sia parte della presente Convenzione o che non sia legato dal Protocollo allegato pertinente, se quest’ultimo
+nell’articolo 1, nei riguardi di qualsiasi Stato che non sia parte della presente
+Convenzione o che non sia legato dal Protocollo allegato pertinente, se quest’ultimo
 Stato accetta e applica la presente Convenzione o il Protocollo pertinente e ne dà
 notifica al Depositario.
 3. Il Depositario informa immediatamente le Alte Parti contraenti interessate di
 qualsiasi notifica ricevuta ai sensi del paragrafo 2 del presente articolo.
-4. La presente Convenzione e i Protocolli allegati dai quali un’Alta Parte contraente è legata si applicano a qualsiasi conflitto armato contro la detta Parte contraente
-del tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle
-Convenzione di Ginevra del 12 agosto 19496 relativo alla protezione delle vittime
-della guerra:
+4. La presente Convenzione e i Protocolli allegati dai quali un’Alta Parte contraente
+è legata si applicano a qualsiasi conflitto armato contro la detta Parte contraente del
+tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle Convenzione di Ginevra del 12 agosto 19496 relativo alla protezione delle vittime della
+guerra:
 a)
 
 quando l’Alta Parte contraente è anche parte del I Protocollo aggiuntivo, e
-una autorità del tipo indicato nel paragrafo 3 dell’articolo 96 di detto Protocollo si sia impegnata ad applicare le Convenzioni di Ginevra e il I Protocollo aggiuntivo conformemente al paragrafo 3 dell’articolo 96 di detto Protocollo, e si impegni ad applicare, per ciò che riguarda il conflitto in questione, la presente Convenzione e i Protocolli allegati pertinenti, o
+una autorità del tipo indicato nel paragrafo 3 dell’articolo 96 di detto Protocollo si sia impegnata ad applicare le Convenzioni di Ginevra e il I Protocollo aggiuntivo conformemente al paragrafo 3 dell’articolo 96 di detto
+Protocollo, e si impegni ad applicare, per ciò che riguarda il conflitto in questione, la presente Convenzione e i Protocolli allegati pertinenti, o
 
 b)
 
@@ -180,7 +191,8 @@ pertinenti allegati prendono effetto immediato per le parti del conflitto;
 ii) la detta autorità esercita gli stessi diritti e assolve gli stessi obblighi di
 una Alta Parte contraente delle Convenzioni di Ginevra, della presente
 Convenzione e dei Protocolli pertinenti allegati;
-iii) le Convenzioni di Ginevra, la presente Convenzione e i Protocolli pertinenti allegati legano in modo eguale tutte le parti del conflitto.
+iii) le Convenzioni di Ginevra, la presente Convenzione e i Protocolli
+pertinenti allegati legano in modo eguale tutte le parti del conflitto.
 
 L’Alta Parte contraente e l’autorità possono anche concordare di accettare e applicare, su una base di reciprocità, gli obblighi stabiliti dal I Protocollo aggiuntivo alle
 Convenzioni di Ginevra.
@@ -192,9 +204,12 @@ Art. 8
 4
 
 Revisione ed emendamenti
-Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte contraente può, in qualsiasi momento, proporre degli emendamenti alla presente
-Convenzione o ad uno qualsiasi dei Protocolli allegati dal quale essa sia legata. Ogni proposta di emendamento è comunicata al Depositario, che la notifica a tutte le Alte Parti contraenti, chiedendo loro se sia il caso di convocare una conferenza per esaminarla. Se vi è l’accordo di una maggioranza di
-almeno 18 Alte Parti contraenti, il Depositario convocherà al più presto pos-
+Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte
+contraente può, in qualsiasi momento, proporre degli emendamenti alla
+presente Convenzione o ad uno qualsiasi dei Protocolli allegati dal quale
+essa sia legata. Ogni proposta di emendamento è comunicata al Depositario,
+che la notifica a tutte le Alte Parti contraenti, chiedendo loro se sia il caso di
+convocare una conferenza per esaminarla. Se vi è l’accordo di una maggioranza di almeno 18 Alte Parti contraenti, il Depositario convocherà al più
 
 RS 0.518.521
 
@@ -202,17 +217,25 @@ Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
 0.515.091
 
-sibile una conferenza, cui saranno invitate tutte le Alte Parti contraenti. Gli
-Stati che non siano parti della presente Convenzione saranno invitati alla
-conferenza in qualità di osservatori.
+presto possibile una conferenza, cui saranno invitate tutte le Alte Parti
+contraenti. Gli Stati che non siano parti della presente Convenzione saranno
+invitati alla conferenza in qualità di osservatori.
 b)
 
-Detta conferenza potrà concordare emendamenti, che saranno adottati ed entreranno in vigore nello stesso modo della presente Convenzione e dei Protocolli allegati, restando inteso che gli emendamenti alla presente Convenzione potranno essere adottati soltanto dalle Alte Parti contraenti e che
-gli emendamenti ad uno dei Protocolli allegati potranno essere adottati soltanto dalle Alte Parti contraenti che siano legate da detto Protocollo.
+Detta conferenza potrà concordare emendamenti, che saranno adottati ed
+entreranno in vigore nello stesso modo della presente Convenzione e dei
+Protocolli allegati, restando inteso che gli emendamenti alla presente
+Convenzione potranno essere adottati soltanto dalle Alte Parti contraenti e
+che gli emendamenti ad uno dei Protocolli allegati potranno essere adottati
+soltanto dalle Alte Parti contraenti che siano legate da detto Protocollo.
 
 2. a)
 
-Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte contraente potrà, in qualsiasi momento, proporre dei protocolli aggiuntivi concernenti altre categorie di armi convenzionali che non siano regolate dai Protocolli allegati esistenti. Ogni proposta di protocollo aggiuntivo sarà comunicata al Depositario, che la notificherà a tutte le Alte Parti contraenti
+Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte
+contraente potrà, in qualsiasi momento, proporre dei protocolli aggiuntivi
+concernenti altre categorie di armi convenzionali che non siano regolate dai
+Protocolli allegati esistenti. Ogni proposta di protocollo aggiuntivo sarà
+comunicata al Depositario, che la notificherà a tutte le Alte Parti contraenti
 conformemente al comma a) del paragrafo 1 del presente articolo. Se vi è
 l’accordo di una maggioranza di almeno 18 Alte Parti contraenti, il Depositario convocherà, al più presto possibile, una conferenza cui saranno invitati
 tutti gli Stati.
@@ -221,7 +244,8 @@ b)
 
 Detta conferenza potrà, con la piena partecipazione di tutti gli Stati rappresentati alla conferenza, approvare i protocolli aggiuntivi, che saranno adottati
 nello stesso modo della presente Convenzione, saranno allegati a
-quest’ultima ed entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4 dell’articolo 5 della presente Convenzione.
+quest’ultima ed entreranno in vigore conformemente alle disposizioni dei
+paragrafi 3 e 4 dell’articolo 5 della presente Convenzione.
 
 3. a)
 
@@ -234,25 +258,25 @@ comma b) del paragrafo 1 del presente articolo.
 
 b)
 
-La conferenza potrà anche esaminare proposte di protocolli aggiuntivi concernenti altre categorie di armi convenzionali che non siano regolate dai Protocolli allegati esistenti. Tutti gli Stati rappresentati alla conferenza potranno
-partecipare pienamente a tale esame. I Protocolli aggiuntivi saranno adottati
-nello stesso modo della presente Convenzione, saranno ad essa allegati ed
-entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4
-dell’articolo 5 della presente Convenzione.
+La conferenza potrà anche esaminare proposte di protocolli aggiuntivi
+concernenti altre categorie di armi convenzionali che non siano regolate dai
+Protocolli allegati esistenti. Tutti gli Stati rappresentati alla conferenza
+potranno partecipare pienamente a tale esame. I Protocolli aggiuntivi saranno adottati nello stesso modo della presente Convenzione, saranno ad essa
+allegati ed entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4 dell’articolo 5 della presente Convenzione.
 
 c)
 
 Detta conferenza potrà considerare se si debba o no convocare una nuova
 conferenza su richiesta di un’Alta Parte contraente, nel caso in cui, dopo un
 periodo similare a quello indicato nel comma a) del paragrafo 3 del presente
-
+articolo, nessuna conferenza fosse stata convocata conformemente al
 5
 
 0.515.091
 
 Prevenzione della guerra
 
-articolo, nessuna conferenza fosse stata convocata conformemente al comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
+comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
 Art. 9
 
 Denunzia
@@ -267,10 +291,12 @@ delle persone protette dalle regole del diritto internazionale applicabili in ca
 conflitto armato e, nel caso di uno qualsiasi dei Protocolli allegati alla presente Convenzione contenenti disposizioni relative a situazioni in cui forze o missioni delle
 Nazioni Unite svolgano nella zona interessata compiti per il mantenimento della
 pace, di osservazione o compiti similari, fino al termine dei detti compiti.
-3. Ogni denunzia della presente Convenzione si applicherà anche a tutti i Protocolli allegati di cui la Alta Parte denunziante abbia accettato gli obblighi.
+3. Ogni denunzia della presente Convenzione si applicherà anche a tutti i Protocolli
+allegati di cui la Alta Parte denunziante abbia accettato gli obblighi.
 4. Una denunzia avrà effetto soltanto nei riguardi dell’Alta Parte contraente denunziante.
 5. Una denunzia non produrrà effetti nei confronti degli obblighi già contratti, a
-causa del conflitto armato, in virtù della presente Convenzione e dei Protocolli allegati dall’Alta Parte contraente denunziante per ogni atto commesso prima che la denunzia stessa divenisse effettiva.
+causa del conflitto armato, in virtù della presente Convenzione e dei Protocolli allegati dall’Alta Parte contraente denunziante per ogni atto commesso prima che la
+denunzia stessa divenisse effettiva.
 Art. 10
 
 Depositario
@@ -293,11 +319,13 @@ Convenzione, conformemente all’articolo 4;
 
 c)
 
-le notifiche di accettazione degli obblighi derivanti dai Protocolli allegati alla presente Convenzione, conformemente all’articolo 4;
+le notifiche di accettazione degli obblighi derivanti dai Protocolli allegati
+alla presente Convenzione, conformemente all’articolo 4;
 
 d)
 
-le date di entrata in vigore della presente Convenzione e di ciascuno dei Protocolli allegati, conformemente all’articolo 5;
+le date di entrata in vigore della presente Convenzione e di ciascuno dei
+Protocolli allegati, conformemente all’articolo 5;
 
 e)
 
@@ -345,7 +373,8 @@ Campo di applicazione materiale
 
 Il presente Protocollo riguarda l’impiego terrestre di mine, trappole e altri dispositivi
 che saranno di seguito definiti, comprese le mine collocate per interdire l’accesso
-alle spiagge o l’attraversamento di vie navigabili o di corsi d’acqua, ma non si applica alle mine antinavi impiegate sul mare o nelle vie navigabili interne.
+alle spiagge o l’attraversamento di vie navigabili o di corsi d’acqua, ma non si
+applica alle mine antinavi impiegate sul mare o nelle vie navigabili interne.
 Art. 2
 
 Definizioni
@@ -353,7 +382,8 @@ Definizioni
 Ai fini del presente Protocollo, si intende:
 1.
 
-Per «mina», un ordigno qualsiasi collocato sotto o sopra il suolo o altra superficie, o in prossimità, e concepito per esplodere o scoppiare per effetto
+Per «mina», un ordigno qualsiasi collocato sotto o sopra il suolo o altra
+superficie, o in prossimità, e concepito per esplodere o scoppiare per effetto
 della presenza, della vicinanza o del contatto di una persona o di un veicolo;
 e per «mina collocata a distanza», qualsiasi mina in tal modo definita lanciata per mezzo di artiglierie, lanciarazzi, mortai o congegni similari, oppure
 sganciata da un aeromobile.
@@ -364,12 +394,17 @@ Per «trappola», qualsiasi dispositivo o materiale concepito, costruito o adatt
 
 3.
 
-Per «altri dispositivi», munizioni o dispositivi collocati manualmente e concepiti per uccidere, ferire o danneggiare, e che sono fatti esplodere su comando a distanza o automaticamente dopo un certo tempo.
+Per «altri dispositivi», munizioni o dispositivi collocati manualmente e
+concepiti per uccidere, ferire o danneggiare, e che sono fatti esplodere su
+comando a distanza o automaticamente dopo un certo tempo.
 
 4.
 
 Per «obiettivo militare», nel caso che dei beni siano presi di mira, qualsiasi
-bene che per sua natura, ubicazione, destinazione o impiego contribuisce effettivamente all’azione militare, e la cui distruzione totale o parziale, conquista o neutralizzazione offre, nel caso concreto, un vantaggio militare preciso.
+bene che per sua natura, ubicazione, destinazione o impiego contribuisce
+effettivamente all’azione militare, e la cui distruzione totale o parziale,
+conquista o neutralizzazione offre, nel caso concreto, un vantaggio militare
+preciso.
 
 5.
 
@@ -387,14 +422,13 @@ minati, le mine e le trappole.
 
 0.515.091
 Art. 3
-1.
 
 Prevenzione della guerra
 
 Restrizioni generali circa l’impiego di mine, trappole
 e altri dispositivi
 
-Il presente articolo si applica:
+1. Il presente articolo si applica:
 a)
 
 alle mine;
@@ -407,8 +441,8 @@ c)
 
 agli altri dispositivi.
 
-2. È vietato in ogni circostanza di rivolgere le armi cui si applica il presente articolo contro la popolazione civile in genere o contro civili isolati, a titolo offensivo,
-difensivo o di rappresaglia.
+2. È vietato in ogni circostanza di rivolgere le armi cui si applica il presente articolo
+contro la popolazione civile in genere o contro civili isolati, a titolo offensivo, difensivo o di rappresaglia.
 3. È vietato l’impiego indiscriminato delle armi cui si applica il presente articolo.
 Per impiego indiscriminato si intende una messa in opera di tali armi:
 a)
@@ -426,16 +460,16 @@ c)
 da cui ci si può attendere che esse provochino incidentalmente perdite di vite
 umane nella popolazione civile, ferite alle persone civili, danni ai beni di carattere civile, o una combinazione di dette perdite e danni, che sarebbe eccessivo rispetto al vantaggio militare concreto e diretto previsto.
 
-4. Tutte le precauzioni possibili saranno prese per proteggere i civili contro gli effetti delle armi cui si applica il presente articolo. Per precauzioni possibili si intendono le precauzioni che sono praticabili o che è praticamente possibile prendere,
+4. Tutte le precauzioni possibili saranno prese per proteggere i civili contro gli
+effetti delle armi cui si applica il presente articolo. Per precauzioni possibili si intendono le precauzioni che sono praticabili o che è praticamente possibile prendere,
 tenuto conto di tutte le condizioni del momento, in particolare delle considerazioni
 di ordine umanitario e di ordine militare.
 Art. 4
-1.
 
 Restrizioni circa l’impiego nelle zone abitate di mine che non siano
 messe in opera a distanza, trappole e altri dispositivi
 
-Il presente articolo si applica:
+1. Il presente articolo si applica:
 a)
 
 alle mine che non siano messe in opera a distanza;
@@ -473,8 +507,8 @@ Art. 5
 
 Restrizioni circa l’impiego di mine messe in opera a distanza
 
-1. È vietato l’impiego di mine messe in opera a distanza, salvo che dette mine
-siano impiegate unicamente in una zona che costituisce un obiettivo militare o che
+1. È vietato l’impiego di mine messe in opera a distanza, salvo che dette mine siano
+impiegate unicamente in una zona che costituisce un obiettivo militare o che
 contiene degli obiettivi militari, e che:
 a)
 
@@ -490,9 +524,9 @@ agli scopi militari per i quali è stata messa in opera, oppure un meccanismo
 telecomandato concepito per disattivarla o distruggerla quando la mina non
 serve più agli scopi militari per i quali è stata messa in opera.
 
-2. Dovrà essere dato un preavviso effettivo del lancio o dello sganciamento di
-mine messo in opera a distanza che potrebbero avere degli effetti sulla popolazione
-civile, a meno che le circostanze non lo consentano.
+2. Dovrà essere dato un preavviso effettivo del lancio o dello sganciamento di mine
+messo in opera a distanza che potrebbero avere degli effetti sulla popolazione civile,
+a meno che le circostanze non lo consentano.
 Art. 6
 
 Divieto d’impiego di certe trappole
@@ -529,24 +563,23 @@ Prevenzione della guerra
 2. È vietato in qualsiasi circostanza di impiegare trappole che siano concepite per
 provocare mali superflui o sofferenze inutili.
 Art. 7
-1.
 
 Registrazione e pubblicazione dell’ubicazione dei campi minati,
 delle mine e delle trappole
 
-Le parti di un conflitto registreranno l’ubicazione:
+1. Le parti di un conflitto registreranno l’ubicazione:
 a)
 
 di tutti i campi minati predisposti che esse hanno messo in opera;
 
 b)
 
-di tutte le zone in cui esse hanno impiegato trappole in grande scala e in modo pianificato.
+di tutte le zone in cui esse hanno impiegato trappole in grande scala e in
+modo pianificato.
 
-2. Le parti si sforzeranno di far registrare l’ubicazione di tutti gli altri campi minati, mine e trappole che esse hanno deposto o messo in opera.
-3.
-
-Tutte queste registrazioni saranno conservate dalle parti, che dovranno:
+2. Le parti si sforzeranno di far registrare l’ubicazione di tutti gli altri campi minati,
+mine e trappole che esse hanno deposto o messo in opera.
+3. Tutte queste registrazioni saranno conservate dalle parti, che dovranno:
 a)
 
 immediatamente dopo la cessazione delle ostilità attive:
@@ -554,8 +587,8 @@ i) prendere tutte le misure necessarie e appropriate, inclusa l’utilizzazione
 di dette registrazioni, per proteggere i civili contro gli effetti dei campi
 minati, mine e trappole, in modo da,
 ii) nel caso in cui le forze di nessuna delle parti non si trovino sul territorio
-della parte avversaria, scambiare fra di loro e fornire al Segretario generale dell’Organizzazione delle Nazioni Unite tutte le informazioni in loro possesso concernenti l’ubicazione dei campi minati, mine e trappole
-che si trovino sul territorio della parte avversaria, oppure da,
+della parte avversaria, scambiare fra di loro e fornire al Segretario generale dell’Organizzazione delle Nazioni Unite tutte le informazioni in
+loro possesso concernenti l’ubicazione dei campi minati, mine e trappole che si trovino sul territorio della parte avversaria, oppure da,
 iii) non appena le forze delle parti si saranno totalmente ritirate dal territorio della parte avversaria, fornire alla detta parte avversaria e al Segretario generale dell’Organizzazione delle Nazioni Unite tutte le informazioni in loro possesso concernenti l’ubicazione dei campi minati, mine e
 trappole che si trovino sul territorio della detta parte avversaria;
 
@@ -581,7 +614,8 @@ a)
 
 12
 
-rimuovere o rendere inoffensive tutte le trappole o mine nella zona in questione;
+rimuovere o rendere inoffensive tutte le trappole o mine nella zona in
+questione;
 
 Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
@@ -589,8 +623,9 @@ Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
 b)
 
-prendere le misure che risultino necessarie per proteggere la forza o la missione contro gli effetti dei campi minati, mine e trappole durante il tempo in
-cui esse svolgono i loro compiti; e
+prendere le misure che risultino necessarie per proteggere la forza o la
+missione contro gli effetti dei campi minati, mine e trappole durante il tempo
+in cui esse svolgono i loro compiti; e
 
 c)
 
@@ -599,8 +634,9 @@ Unite nella zona in questione tutte le informazioni in suo possesso concernenti 
 
 2. Quando una missione d’indagine delle Nazioni Unite svolge le sue funzioni in
 una zona, la Parte del conflitto interessata deve fornirle una protezione, salvo che, a
-causa delle dimensioni di tale missione, essa non sia in grado di farlo in modo soddisfacente. In tal caso, essa deve mettere a disposizione del capo della missione le
-informazioni in suo possesso concernenti l’ubicazione dei campi minati, mine e
+causa delle dimensioni di tale missione, essa non sia in grado di farlo in modo
+soddisfacente. In tal caso, essa deve mettere a disposizione del capo della missione
+le informazioni in suo possesso concernenti l’ubicazione dei campi minati, mine e
 trappole in detta zona.
 Art. 9
 
@@ -637,7 +673,8 @@ relazione a detto punto di riferimento unico.
 
 Per ciò che riguarda gli altri campi minati, mine e trappole deposte o messe
 in opera:
-Per quanto possibile, registrare le informazioni pertinenti specificate nel paragrafo 1 suddetto, in modo da permettere di localizzare le zone contenenti
+Per quanto possibile, registrare le informazioni pertinenti specificate nel
+paragrafo 1 suddetto, in modo da permettere di localizzare le zone contenenti
 campi minati, mine e trappole.
 
 14
@@ -664,7 +701,8 @@ bersaglio:
 a) le armi incendiarie possono prendere la forma, ad esempio, di lanciafiamme, fogate, obici, razzi, granate, mine, bombe e altri contenitori di
 sostanze incendiarie;
 b) le armi incendiarie non comprendono:
-i) le munizioni che possono produrre effetti incendiari fortuiti, ad esempio le munizioni illuminanti, traccianti, fumogene, o i sistemi
+i) le munizioni che possono produrre effetti incendiari fortuiti, ad
+esempio le munizioni illuminanti, traccianti, fumogene, o i sistemi
 di segnalamento;
 ii) le munizioni concepite per combinare effetti di penetrazione, spostamento d’aria o frammentazione con un effetto incendiario, ad
 esempio, proiettili perforanti, granate a frammentazione, bombe
@@ -683,7 +721,10 @@ profughi o evacuati, o da gruppi di nomadi.
 3.
 
 Si intende per «obiettivo militare», nel caso che dei beni siano presi di mira,
-qualsiasi bene che per sua natura, ubicazione, destinazione o impiego contribuisce effettivamente all’azione militare, e la cui distruzione totale o parziale, conquista o neutralizzazione offre, nel caso concreto, un vantaggio militare preciso.
+qualsiasi bene che per sua natura, ubicazione, destinazione o impiego
+contribuisce effettivamente all’azione militare, e la cui distruzione totale o
+parziale, conquista o neutralizzazione offre, nel caso concreto, un vantaggio
+militare preciso.
 
 4.
 
@@ -706,7 +747,8 @@ Prevenzione della guerra
 
 Protezione dei civili e dei beni di carattere civile
 
-1. È vietato in qualsiasi circostanza di attaccare con armi incendiarie la popolazione civile in quanto tale, i civili isolati o beni di carattere civile.
+1. È vietato in qualsiasi circostanza di attaccare con armi incendiarie la popolazione
+civile in quanto tale, i civili isolati o beni di carattere civile.
 2. È vietato in qualsiasi circostanza di attaccare con armi incendiarie lanciate da un
 aeromobile un obiettivo militare sito all’interno di una concentrazione di civili.
 3. È vietato inoltre di attaccare con armi incendiarie non lanciate da un aeromobile
@@ -739,204 +781,518 @@ Il protocollo IV è pubblicato nella presente Raccolta con il numero RS 0.515.09
 
 Prevenzione della guerra
 
-Campo d’applicazione della convenzione e dei protocolli
-il 1° ottobre 1990
+Campo d’applicazione della convenzione e dei protocolli il 28 agosto
+2003
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Albania
+Argentina*
 Australia
 Austria
-Benin
+Bangladesh
 Belarus
+Belgio
+Benina
+Bolivia
+Bosnia e Erzegovina
+Brasile
 Bulgaria
-Cecoslovacchia
-Cina
+Cambogia
+Canada*
+Capo Verde
+Cina*
 Cipro*
+Colombia
+Corea (Sud)a b
+Costa Rica
+Croazia
 Cuba
 Danimarca
 Ecuador
+El Salvador
+Estoniaa
+Filippine
 Finlandia
-Francia
-Prot. I e II
+Francia*
+Georgia
 Germania
 Giappone
+Gibuti
+Giordaniaa
+Grecia
 Guatemala
 India
-Jugoslavia
-Laos
-Liechtenstein
-Messico
-Mongolia
-Norvegia
-Paesi Bassi*
-Pakistan
-Polonia
-Russia
-Svezia
-Svizzera
-Tunisia
-Ucraina
-Ungheria
+Irlanda
+Israele* b
+Italia*
 
+28 agosto
+2 ottobre
 29 settembre
 14 marzo
-27 marzo
+6 settembre
 23 giugno
+7 febbraio
+27 marzo
+21 settembre
+1° settembre
+3 ottobre
 15 ottobre
-31 agosto
+25 marzo
+24 giugno
+16 settembre
 7 aprile
 12 dicembre
+6 marzo
+9 maggio
+17 dicembre
+2 dicembre
 2 marzo
 7 luglio
 4 maggio
+26 gennaio
+20 aprile
+15 luglio
 8 aprile
-
-1983
-1983
-1989 A
-1982
-1982
-1982
-1982
-1988 A
-1987
-1982
-1982
-1982
-
-29 marzo
-2 dicembre
-27 settembre
-2 dicembre
-2 dicembre
-2 dicembre
-2 dicembre
-12 giugno
-2 settembre
-2 dicembre
-2 dicembre
-2 dicembre
-
 4 marzo
-20 luglio
+29 aprile
+25 novembre
 9 giugno
+29 luglio
+19 ottobre
+28 gennaio
 21 luglio
 1° marzo
-24 maggio
-3 gennaio
-16 agosto
-11 febbraio
-8 giugno
-7 giugno
-18 giugno
-1° aprile
-2 giugno
-10 giugno
-7 luglio
-20 agosto
-15 maggio
-23 giugno
-14 giugno
-
-1988
-1982
-1982
-1983 A
-1984
-1983
-1983 A
-1989
-1982
-1982
-1983
-1987
-1985
-1983
-1982
-1982
-1982
-1987 A
-1982
-1982
-
-4 settembre 1988
-2 dicembre 1983
-2 dicembre 1983
-21 gennaio
-1984
-1° settembre 1984
-2 dicembre 1983
-2 dicembre 1983
-16 febbraio
-1990
-2 dicembre 1983
-2 dicembre 1983
-7 dicembre 1983
-18 dicembre 1987
-1° ottobre 1985
-2 novembre 1983
-2 dicembre 1983
-2 dicembre 1983
-2 dicembre 1983
-15 novembre 1987
-2 dicembre 1983
-2 dicembre 1983
-
-* Dichiarazioni, vedi qui di seguito.
+13 marzo
+22 marzo
+20 gennaio
 
 18
 
 Entrata in vigore
 
+2002 A
+1995
+1983
+1983
+2000 A
+1982
+1995
+1989 A
+2001 A
+1993 S
+1995 A
+1982
+1997 A
+1994
+1997 A
+1982
+1988 A
+2000 A
+2001 A
+1998 A
+1993 S
+1987
+1982
+1982
+2000 A
+2000 A
+1996
+1982
+1988
+1996 A
+1992
+1982
+1996 A
+1995 A
+1992
+1983 A
+1984
+1995
+1995 A
+1995
+
+28 febbraio
+2 aprile
+29 marzo
+2 dicembre
+6 marzo
+2 dicembre
+7 agosto
+27 settembre
+21 marzo
+6 marzo
+3 aprile
+2 dicembre
+25 settembre
+24 dicembre
+16 marzo
+2 dicembre
+12 giugno
+6 settembre
+9 novembre
+17 giugno
+8 ottobre
+2 settembre
+2 dicembre
+2 dicembre
+26 luglio
+20 ottobre
+15 gennaio
+2 dicembre
+4 settembre
+29 ottobre
+25 maggio
+2 dicembre
+29 gennaio
+19 aprile
+28 luglio
+21 gennaio
+1° settembre
+13 settembre
+22 settembre
+20 luglio
+
+2003
+1996
 1984
 1983
+2001
+1983
+1995
 1989
+2002
+1992
+1996
 1983
-1983
-1983
+1997
+1994
+1998
 1983
 1989
+2000
+2001
+1999
+1991
 1987
 1983
 1983
+2000
+2000
+1997
 1983
-
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+1988
+1996
+1993
+1983
+1997
+1996
+1992
+1984
+1984
+1995
+1995
+1995
 
 0.515.091
 
-Dichiarazioni
-Cipro
-Le disposizioni dell’articolo 7 paragrafo 3b) e dell’articolo 8 del Protocollo sul divieto o la limitazione dell’impiego di mine, trappole e altri dispositivi (Protocollo Il)
-sono interpretate nel senso che non vengano pregiudicati lo statuto delle forze di
-mantenimento della pace né quello delle missioni delle Nazioni Unite a Cipro e che
-nessun diritto supplementare sarà loro concesso ipso jure.
-Paesi Bassi
-1. Per quanto concerne l’articolo 2 paragrafo 4 del protocollo II:
-Secondo l’interpretazione del Governo del Regno dei Paesi Bassi, una determinata
-zona terrestre può essere parimenti considerata un obiettivo militare se, a causa della
-sua ubicazione o per qualsiasi altro motivo specificato nel paragrafo 4, la sua distruzione totale o parziale, conquista o neutralizzazione offre un vantaggio militare preciso.
-2. Per quanto concerne l’articolo 3 paragrafo 3 lettera c) del Protocollo II:
-Il Governo del Regno dei Paesi Bassi interpreta per vantaggio militare il vantaggio
-previsto dall’attacco considerato nel suo insieme e non soltanto nelle sue fasi isolate
-o specifiche.
-3. Per quanto concerne l’articolo 8 paragrafo 1 del Protocollo II:
-Secondo l’interpretazione del Governo del Regno dei Paesi Bassi, l’espressione «nei
-limiti delle sue possibilità» significa nei limiti delle sue possibilità tecniche.
-4.
+Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
-Per quanto concerne l’articolo 1 paragrafo 3 del Protocollo III:
+Stati partecipanti
 
-Secondo l’interpretazione del Governo del Regno dei Paesi Bassi, una determinata
-zona terrestre può parimenti costituire un obiettivo militare se, a causa della sua ubicazione o per qualsiasi altro motivo specificato nel paragrafo 3, la sua distruzione
-totale o parziale, conquista o neutralizzazione offre un vantaggio militare preciso.
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
 
+Laos
+Lesotho
+Lettonia
+Liechtenstein
+Lituaniaa
+Lussemburgo
+Macedonia
+Mali
+Malta
+Maroccob c
+Maurizio
+Messico
+Moldova
+Monacoa b
+Mongoliac
+Nauru
+Nicaraguaa
+Niger
+Norvegia
+Nuova Zelanda
+Paesi Bassi*
+Pakistan
+Panama
+Perùa
+Polonia
+Portogallo
+Regno Unito*
+Repubblica Ceca
+Romania*
+Russia
+Santa Sede*
+Seicelle
+Senegala c
+Serbia e Montenegro
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti* b
+Sudafrica
+Svezia
+Svizzera
+Tagikistan
+Togo
+Tunisia
+
+3 gennaio
+6 settembre
+4 gennaio
+16 agosto
+3 giugno
+21 maggio
+30 dicembre
+24 ottobre
+26 giugno
+19 marzo
+6 maggio
+11 febbraio
+8 settembre
+12 agosto
+8 giugno
+12 novembre
+5 dicembre
+10 novembre
+7 giugno
+18 ottobre
+18 giugno
+1° aprile
+26 marzo
+3 luglio
+2 giugno
+4 aprile
+13 febbraio
+22 febbraio
+26 luglio
+10 giugno
+22 luglio
+8 giugno
+29 novembre
+12 marzo
+28 maggio
+6 luglio
+29 dicembre
+24 marzo
+13 settembre
+7 luglio
+20 agosto
+12 ottobre
+4 dicembre
+15 maggio
+
+Entrata in vigore
+
+1983 A
+2000 A
+1993 A
+1989
+1998 A
+1996
+1996 S
+2001 A
+1995 A
+2002
+1996 A
+1982
+2000 A
+1997 A
+1982
+2001 A
+2000
+1992 A
+1983
+1993
+1987
+1985
+1997 A
+1997 A
+1983
+1997
+1995
+1993 S
+1995
+1982
+1997 A
+2000 A
+1999 A
+2001 S
+1993 S
+1992 S
+1993
+1995
+1995 A
+1982
+1982
+1999 A
+1995
+1987 A
+
+2 dicembre
+6 marzo
+4 luglio
+16 febbraio
+3 dicembre
+21 novembre
+17 novembre
+24 aprile
+26 dicembre
+19 settembre
+6 novembre
+2 dicembre
+8 marzo
+12 febbraio
+2 dicembre
+12 maggio
+5 giugno
+10 maggio
+7 dicembre
+18 aprile
+18 dicembre
+1° ottobre
+26 settembre
+3 gennaio
+2 dicembre
+4 ottobre
+13 agosto
+1° gennaio
+26 gennaio
+2 dicembre
+22 gennaio
+8 dicembre
+29 maggio
+27 aprile
+1° gennaio
+25 giugno
+29 giugno
+24 settembre
+13 marzo
+2 dicembre
+2 dicembre
+12 aprile
+4 giugno
+15 novembre
+
+1983
+2001
+1993
+1990
+1998
+1996
+1991
+2002
+1995
+2002
+1996
+1983
+2001
+1998
+1983
+2002
+2001
+1993
+1983
+1994
+1987
+1985
+1997
+1998
+1983
+1997
+1995
+1993
+1996
+1983
+1998
+2000
+2000
+1992
+1993
+1991
+1994
+1995
+1996
+1983
+1983
+2000
+1996
+1987
 19
 
 0.515.091
 
+Prevenzione della guerra
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+
+23 giugno
+14 novembre
+14 giugno
+6 ottobre
+29 settembre
+
+*
+
+a
+b
+c
+
 20
 
-Prevenzione della guerra
+Entrata in vigore
+
+1982
+1995 A
+1982
+1994 A
+1997 A
+
+2 dicembre
+14 maggio
+2 dicembre
+6 aprile
+29 marzo
+
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese
+possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Questo Stato non si ritiene legato dal Protocollo II.
+Questo Stato non si ritiene legato dal Protocollo III.
+Questo Stato non si ritiene legato dal Protocollo I.
+
+1983
+1996
+1983
+1995
+1998
