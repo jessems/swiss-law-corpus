@@ -1,0 +1,57 @@
+---
+jurisdiction: "OW"
+number: "851.717"
+title: "Regierungsratsbeschluss über den Vertrag und Tarif über die Chiropraktik"
+lang: "de"
+version: "1998-01-01"
+source: "https://www.lexfind.ch/tolv/66582/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12940"
+format: "pdf"
+---
+
+851.717
+Regierungsratsbeschluss
+über den Vertrag und Tarif über die Chiropraktik
+vom 2. Juni 1987 1
+Der Regierungsrat des Kantons Obwalden,
+gestützt auf Artikel 22quater Absatz 5 des Bundesgesetzes über die
+Krankenversicherung, Fassung gemäss Bundesgesetz vom 19. März
+1964 2,
+beschliesst:
+1. Es werden nachstehende Vereinbarungen zwischen der Schweizerischen Chiropraktoren-Gesellschaft und dem Konkordat der
+Schweizerischen Krankenkassen genehmigt:
+a. der Vertrag vom 19. November 1986,
+b. die Vereinbarung über den Taxpunktwert vom 21. Januar 1998
+zwischen der Schweizerischen Chiropraktoren-Gesellschaft (SCG),
+Sektion Zentralschweiz, und den Krankenversichererverbänden
+der Kantone Luzern, Uri, Schwyz, Obwalden und Nidwalden, 3
+c. die Richtlinien zum Vertrag vom 1. April 1987,
+d. der Tarif, Fassung vom 16. Januar 1992 4,
+e. die Vereinbarung über die Paritätische Vertrauenskommission vom
+15. Oktober 1991 5.
+2. Vertrag, Vereinbarung, Richtlinien und Tarif können bei den Vertragspartnern eingesehen und bezogen werden.
+3. Dieser Beschluss tritt rückwirkend auf den 1. April 1987 in Kraft.
+4. Der Regierungsratsbeschluss über den Vertrag und Tarif über die
+Chiropraktik vom 26. März 1985 6 wird aufgehoben.
+
+1
+
+2
+3
+4
+5
+6
+
+OGS 1989, 21; geändert durch Nachtrag vom 7. Mai 1990, in Kraft ab 1. Januar
+1990 (OGS 1991, 19), Nachtrag vom 20. November 1990, in Kraft ab 1. Oktober
+1990 (OGS 1991, 38), Nachtrag vom 21. April 1992, in Kraft ab 1. Januar 1992
+(OGS 1993, 21), Nachtrag vom 20. August 1996, in Kraft ab 1. Januar 1996 (OGS
+1997, 25), und Nachtrag vom 12. Mai 1998, in Kraft seit 1. Januar 1998 (OGS 1999,
+26)
+AS 1964, 965
+Geändert durch Nachtrag vom 12. Mai 1998
+Geändert durch Nachtrag vom 21. April 1992
+Eingefügt durch Nachtrag vom 21. April 1992
+OGS 1986, 56
+
+OGS 1989, 21
