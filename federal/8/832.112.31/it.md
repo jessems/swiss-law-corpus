@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 30 dicembre 2003)
+del 29 settembre 1995 (Stato 6 aprile 2004)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
@@ -348,12 +348,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 3 lug. 1997, in vigore dal 1° g
 5
 
 832.112.31
-c.
 
 Assicurazione contro le malattie
 
-in case di cura (art. 39 cpv. 3 della legge federale del 18 mar. 199415
-sull’assicurazione malattie, LAMal).
+in case di cura (art. 39 cpv. 3 della LF del 18 mar. 199415 sull’assicurazione
+malattie, LAMal).
+
+c.
 
 2 Sono prestazioni ai sensi del capoverso 1:
 
@@ -955,7 +956,7 @@ maligna
 
 Durante il primo anno
 Tra 0 e 6 settimane d’età, effettuato da
-un medico specialmente formato. Regolamento valido fino al 31 marzo 2004.
+un medico specialmente formato. Regolamento valido fino al 30 giugno 2004..
 Per persone che hanno presentato
 durante un’anestesia un episodio
 sospetto d’ipertermia maligna e per i
@@ -963,15 +964,14 @@ consanguinei di primo grado.
 In un centro riconosciuto dall’European
 Malignant Hyperthermia Group.
 
-Queste linee direttrici possono essere consultate presso l’UFAS, Effingerstrasse 33,
-3003 Berna.
+Queste linee direttrici possono essere consultate presso l’UFSP, 3003 Berna.
 Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2000 (RU 2001 295).
 RS 832.102.4
 Introdotta dal n. I dell’O del DFI del 13 dic. 1996 (RU 1997 564). Nuovo testo giusta il
 n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253).
 Nuovo testo giusta il n. I dell’O del DFI del 13 dic. 1996 (RU 1997 564).
 Introdotta dal n. I dell’O del DFI del 13 dic. 1996 (RU 1997 564). Nuovo testo giusta il
-n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253).
+n. I dell’O del DFI del 29 mar. 2004 (RU 2004 1713).
 Introdotta dal n. I dell’O del DFI del 10 lug. 2000 (RU 2000 2546).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
@@ -1568,10 +1568,10 @@ Art. 21
 
 Domanda
 
-La domanda d’ammissione nell’elenco di nuovi mezzi e apparecchi e della corrispettiva rimunerazione va presentata all’Ufficio federale delle assicurazioni sociali
-(UFAS). L’UFAS esamina la domanda e la sottopone alla Commissione delle
-prestazioni. L’UFAS esamina la domanda e la sottopone alla Commissione federale
-dei mezzi e degli apparecchi.73
+La domanda d’ammissione nell’elenco di nuovi mezzi e apparecchi e della corrispettiva rimunerazione va presentata all’Ufficio federale della sanità pubblica (UFSP)73.
+L’UFSP esamina la domanda e la sottopone alla Commissione delle
+prestazioni. L’UFSP esamina la domanda e la sottopone alla Commissione federale
+dei mezzi e degli apparecchi.74
 Art. 22
 
 Limitazioni
@@ -1608,10 +1608,15 @@ d’adeguamento e di manutenzione sono compresi nel prezzo di noleggio.
 72
 73
 
+74
+
 24
 
 Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
 (RU 1998 2923).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 Nuovo testo del per. giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore
 dal 1° gen. 1999 (RU 1998 2923).
 
@@ -1649,20 +1654,20 @@ Il contributo massimo è di 5000 franchi per anno civile.
 
 Capitolo 8: Analisi e medicamenti
 Sezione 1: Elenco delle analisi
-Art. 2874
-1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal75 è parte
+Art. 2875
+1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal76 è parte
 integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco
-delle analisi (abbreviato «EA»).76
+delle analisi (abbreviato «EA»).77
 2 L’elenco delle analisi non viene pubblicato né nella Raccolta ufficiale delle leggi
 
 federali (RU) né nella Raccolta sistematica del diritto federale (RS). È pubblicato
 ogni anno ed è ottenibile presso l’Ufficio federale delle costruzioni e della logistica,
-Distribuzione pubblicazioni, CH-3003 Berna.77
+Distribuzione pubblicazioni, CH-3003 Berna.78
 
-74
 75
 76
 77
+78
 
 Nuovo testo giusta il n. I dell’O del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996
 (RU 1996 2430).
@@ -1678,28 +1683,28 @@ Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
 Assicurazione contro le malattie
 
 Sezione 2: Elenco dei medicamenti con tariffa
-Art. 2978
-1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal79 è parte
+Art. 2979
+1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal80 è parte
 
 integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di
 Elenco dei medicamenti con tariffa (abbreviato «EMT»).
 2 L’elenco dei medicamenti con tariffa non viene pubblicato né nella RU né nella
 
 RS. Esso è diffuso di regola ogni anno ed è ottenibile presso l’Ufficio federale delle
-costruzioni e della logistica, Distribuzione pubblicazioni, CH-3003 Berna.80
+costruzioni e della logistica, Distribuzione pubblicazioni, CH-3003 Berna.81
 
 Sezione 3: Elenco delle specialità
 Art. 30
 
 Principio
 
-1 Un medicamento è ammesso nell’elenco delle specialità se:81
+1 Un medicamento è ammesso nell’elenco delle specialità se:82
 
-a.82 ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
-b.83 è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-2 ...84
+a.83 ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
+b.84 è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+2 ...85
 
-Art. 30a85
+Art. 30a86
 
 Domanda di ammissione
 
@@ -1707,7 +1712,6 @@ Domanda di ammissione
 
 lare:
 
-78
 79
 80
 81
@@ -1715,6 +1719,7 @@ lare:
 83
 84
 85
+86
 
 26
 
@@ -1769,11 +1774,11 @@ una dichiarazione in cui il richiedente si impegna a versare eventuali eccedenze
 
 tare in seguito l’informazione specializzata definitiva con l’indicazione di eventuali
 modifiche e il prezzo d’obiettivo definitivo per la Comunità europea.
-Art. 3186
+Art. 3187
 
 Procedura di ammissione
 
-1 L’UFAS
+1 L’UFSP
 
 sottopone le domande di ammissione nell’elenco delle specialità alla
 Commissione federale dei medicamenti (Commissione), di regola in occasione della
@@ -1811,7 +1816,7 @@ b.
 
 medicamenti per cui è stata presentata una domanda presso Swissmedic da
 un secondo richiedente giusta l’articolo 12 della legge del 15 dicembre
-200087 sugli agenti terapeutici, se il preparato originale figura già nell’elenco
+200088 sugli agenti terapeutici, se il preparato originale figura già nell’elenco
 delle specialità;
 
 c.
@@ -1821,17 +1826,17 @@ delle specialità.
 
 4 Se Swissmedic ha già approvato lo svolgimento di una procedura di omologazione
 
-accelerata giusta l’articolo 5 dell’ordinanza del 17 ottobre 200188 sui medicamenti,
-l’UFAS esegue una procedura di ammissione accelerata, che prevede la possibilità di
+accelerata giusta l’articolo 5 dell’ordinanza del 17 ottobre 200189 sui medicamenti,
+l’UFSP esegue una procedura di ammissione accelerata, che prevede la possibilità di
 presentare una domanda al più tardi 20 giorni prima della seduta della Commissione
 durante la quale verrà trattata.
 5 Se l’omologazione è stata attestata e la Commissione propone l’ammissione del
 
-medicamento, l’UFAS emana una decisione in tal senso di regola entro 30 giorni.
+medicamento, l’UFSP emana una decisione in tal senso di regola entro 30 giorni.
 
-86
 87
 88
+89
 
 Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
 RS 812.21
@@ -1840,13 +1845,13 @@ RS 812.212.21
 27
 
 832.112.31
-Art. 31a89
+Art. 31a90
 
 Assicurazione contro le malattie
 
 Ammissione
 
-L’UFAS può decidere di ammettere un medicamento in particolare a condizione che
+L’UFSP può decidere di ammettere un medicamento in particolare a condizione che
 al più tardi 18 mesi dopo l’ammissione gli vengano inoltrati:
 a.
 
@@ -1855,17 +1860,16 @@ i prezzi praticati in tutti gli Stati di riferimento ai sensi dell’articolo 35
 b.
 
 indicazioni concernenti la quantità di confezioni vendute dall’ammissione,
-attestate dall’organo di revisione dell’azienda responsabile della distribuzione scelto in virtù del Codice delle obbligazioni90 o da una società fiduciaria
-riconosciuta dall’UFAS.
+attestate dall’organo di revisione dell’azienda responsabile della distribuzione scelto in virtù del Codice delle obbligazioni91 o da una società fiduciaria
+riconosciuta dall’UFSP.
 
-Art. 3291
+Art. 3292
 
 Efficacia
 
-Per la valutazione dell’efficacia, l’UFAS si avvale dei documenti su cui si è fondato
-Swissmedic per procedere all’omologazione. L’Ufficio federale può esigere ulteriori
-documenti.
-Art. 3392
+Per la valutazione dell’efficacia, l’UFSP si avvale dei documenti su cui si è fondato
+Swissmedic per procedere all’omologazione. Swissmedic può esigere ulteriori documenti.
+Art. 3393
 
 Valore terapeutico
 
@@ -1873,9 +1877,9 @@ Valore terapeutico
 
 composizione è valutato dal profilo clinico-farmatologico e galenico, in rapporto agli
 effetti secondari e al pericolo di abuso.
-2 Per la valutazione del valore terapeutico, l’UFAS si avvale dei documenti su cui si
+2 Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è
 
-è fondato Swissmedic per procedere all’omologazione. L’Ufficio federale può esigere ulteriori documenti.93
+fondato Swissmedic per procedere all’omologazione. Swissmedic può esigere ulteriori documenti.94
 Art. 34
 
 Economicità
@@ -1885,12 +1889,12 @@ Economicità
 terapeutico desiderato.
 2 Per determinare se un medicamento è economico si terrà conto:
 
-89
 90
 91
 92
 93
 94
+95
 
 28
 
@@ -1911,7 +1915,7 @@ d.
 
 di un premio all’innovazione per una durata massima di 15 anni se si tratta di
 un medicamento ai sensi dell’articolo 31 capoverso 2 lettere a e b; in questo
-premio sono presi equamente in considerazione i costi di ricerca e di sviluppo. 94
+premio sono presi equamente in considerazione i costi di ricerca e di sviluppo. 95
 
 Introdotto dal n. I dell’O del 2 lug. 2002 (RU 2002 3013).
 RS 220
@@ -1923,7 +1927,7 @@ Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
-Art. 3595
+Art. 3596
 
 832.112.31
 
@@ -1934,7 +1938,7 @@ Paragone con il prezzo praticato all’estero
 regola, il prezzo di fabbrica per la consegna di un medicamento, dedotta
 l’imposta sul valore aggiunto, non può superare il relativo prezzo medio di fabbrica
 per la consegna praticato in Stati con strutture economiche comparabili nel settore
-farmaceutico. L’UFAS procede al paragone con Stati in cui il prezzo di fabbrica per
+farmaceutico. L’UFSP procede al paragone con Stati in cui il prezzo di fabbrica per
 la consegna può essere determinato inequivocabilmente da disposizioni di autorità o
 di federazioni.
 
@@ -1944,11 +1948,11 @@ A titolo sussidiario sono prese in considerazione Francia, Austria e Italia. I l
 prezzi possono essere considerati come indicatori generali. Si può effettuare il paragone con altri Stati.
 3 Il prezzo di fabbrica per la consegna praticato negli Stati menzionati è comunicato
 
-all’UFAS dall’azienda responsabile della distribuzione del medicamento, che lo
+all’UFSP dall’azienda responsabile della distribuzione del medicamento, che lo
 calcola in base ai regolamenti di autorità o di federazioni e lo fa attestare da
 un’autorità o da una federazione. Il prezzo è convertito in franchi svizzeri in base a
-un tasso di cambio medio calcolato dall’UFAS sull’arco di sei mesi.
-Art. 35a96
+un tasso di cambio medio calcolato dall’UFSP sull’arco di sei mesi.
+Art. 35a97
 
 Parte propria alla distribuzione
 
@@ -1956,7 +1960,7 @@ Parte propria alla distribuzione
 
 prescrizione medica, la parte propria alla distribuzione consta di un supplemento
 calcolato in rapporto al prezzo di fabbrica per la consegna (supplemento attinente al
-prezzo) e di un supplemento per confezione.97
+prezzo) e di un supplemento per confezione.98
 2 Il supplemento attinente al prezzo giusta il capoverso 1 considera segnatamente i
 costi del capitale per la gestione delle scorte e per gli averi da riscuotere.
 3 Il supplemento per imballaggio considera segnatamente i costi di trasporto, d’infra-
@@ -1966,45 +1970,44 @@ per la consegna.
 4 Per i medicamenti che, in base alla classificazione di Swissmedic, non sono sogget-
 
 ti a prescrizione medica, la parte propria alla distribuzione consiste in un supplemento calcolato in rapporto al prezzo di fabbrica per la consegna (supplemento attinente
-al prezzo). Lo stesso considera tutti i costi saldati con la parte propria alla distribuzione.98
-5 L’UFAS può calcolare differentemente la parte propria alla distribuzione secondo il
+al prezzo). Lo stesso considera tutti i costi saldati con la parte propria alla distribuzione.99
+5 L’UFSP può calcolare differentemente la parte propria alla distribuzione secondo il
 
 fornitore di prestazioni e la categoria di consegna. Può inoltre considerare particolari
 circostanze di distribuzione. Prima di fissare la parte propria alla distribuzione,
-l’UFAS consulta le federazioni interessate dalla distribuzione99
+l’UFSP consulta le federazioni interessate dalla distribuzione100
 
-95
 96
 97
-98
-99
 
 Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
 Introdotto dal n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
+98
 Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
+99
 Nuovo testo giusta il n. I dell’O del 2 lug. 2002 (RU 2002 3013).
-Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
+100 Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5283).
 
 29
 
 832.112.31
-Art. 35b100
+Art. 35b101
 
 Assicurazione contro le malattie
 
 Riesame entro 24 mesi dall’ammissione
 
-1 Al fine di verificare se soddisfano le condizioni di ammissione, l’UFAS riesamina
+1 Al fine di verificare se soddisfano le condizioni di ammissione, l’UFSP riesamina
 
 i medicamenti entro 24 mesi dalla loro ammissione.
 2 Nella valutazione dell’economicità, il paragone è di regola eseguito con i medica-
 
 menti già presi in considerazione per l’ammissione.
-3 Se il riesame rivela che il prezzo è troppo alto, l’UFAS ne decide la riduzione.
+3 Se il riesame rivela che il prezzo è troppo alto, l’UFSP ne decide la riduzione.
 
-L’UFAS esamina inoltre se sono state conseguite eccedenze ai sensi dell’articolo 67
+L’UFSP esamina inoltre se sono state conseguite eccedenze ai sensi dell’articolo 67
 capoverso 2ter OAMal.
 4 Per stabilire i limiti determinanti per una restituzione giusta l’articolo 67 capover-
 
@@ -2023,7 +2026,7 @@ b.
 si moltiplica in seguito questa differenza per il numero di confezioni vendute
 dall’ammissione del medicamento alla riduzione del prezzo.
 
-6 L’UFAS decide l’ammontare delle eccedenze e il termine entro cui queste devono
+6 L’UFSP decide l’ammontare delle eccedenze e il termine entro cui queste devono
 
 essere versate all’istituzione comune.
 Art. 36
@@ -2031,13 +2034,13 @@ Art. 36
 Riesame dei medicamenti durante i primi 15 anni successivi
 all’ammissione nell’elenco delle specialità
 
-1 L’UFAS riesamina i medicamenti oggetto di una domanda d’aumento di prezzo al
+1 L’UFSP riesamina i medicamenti oggetto di una domanda d’aumento di prezzo al
 
 fine di verificare se soddisfano ancora le condizioni di cui agli articoli 32 a 35.
-2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFAS rifiuta la
+2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
 
 domanda.
-3 La Commissione dei medicamenti può proporre all’UFAS di sopprimere in tutto o
+3 La Commissione dei medicamenti può proporre all’UFSP di sopprimere in tutto o
 
 in parte il premio all’innovazione se le condizioni che ne avevano determinato la
 concessione non sono più soddisfatte.
@@ -2047,15 +2050,15 @@ Riesame dopo 15 anni
 
 1 Al fine di verificare se soddisfano ancora le condizioni di cui agli articoli 32–35a,
 
-l’UFAS riesamina i medicamenti una volta scaduta la protezione del brevetto, ma al
+l’UFSP riesamina i medicamenti una volta scaduta la protezione del brevetto, ma al
 più tardi 15 anni dopo la loro ammissione nell’elenco delle specialità. I brevetti di
-procedimento non sono presi in considerazione nel riesame.101
-2 Se questo riesame rivela che il prezzo è troppo alto, l’UFAS ne decide la diminu-
+procedimento non sono presi in considerazione nel riesame.102
+2 Se questo riesame rivela che il prezzo è troppo alto, l’UFSP ne decide la diminu-
 
 zione.
 
-100
 101
+102
 
 30
 
@@ -2070,12 +2073,12 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 3I
 
 medicamenti ammessi contemporaneamente nell’elenco delle specialità sono
-anche riesaminati contemporaneamente.102
+anche riesaminati contemporaneamente.103
 
 4 Per valutare un medicamento è determinante la prima registrazione di una gran-
 
 dezza d’imballaggio, di un dosaggio o di una forma galenica. Se una forma è riesaminata, vengono riesaminate anche tutte le altre forme contenenti la stessa sostanza
-attiva.103
+attiva.104
 Art. 38
 
 Tasse
@@ -2083,11 +2086,11 @@ Tasse
 1 Per ogni domanda di nuova ammissione di un medicamento è riscossa una tassa di
 
 2000 franchi per ogni forma galenica. La tassa ammonta a 2400 franchi se la domanda concerne un medicamento omologato nel corso di una procedura accelerata e se la
-domanda dev’essere trattata anche dall’UFAS con una procedura accelerata.104
+domanda dev’essere trattata anche dall’UFSP con una procedura accelerata.105
 2 Per ogni domanda d’aumento di prezzo, di estensione della limitazione, di modifica
 
-della dose della sostanza attiva o della grandezza dell’imballaggio come pure di riesame è riscossa una tassa di 400 franchi per ogni forma galenica.105
-3 Per ogni altra decisione dell’UFAS è riscossa una tassa da 100 a 1600 franchi a
+della dose della sostanza attiva o della grandezza dell’imballaggio come pure di riesame è riscossa una tassa di 400 franchi per ogni forma galenica.106
+3 Per ogni altra decisione dell’UFSP è riscossa una tassa da 100 a 1600 franchi a
 
 seconda dell’entità delle spese.
 4 Spese straordinarie, segnatamente per ulteriori perizie, possono essere conteggiate
@@ -2098,7 +2101,7 @@ in più.
 ivi indicato va pagata una tassa annua di 20 franchi.
 
 Titolo 2: Condizioni per la fornitura di prestazioni
-Capitolo 1:106 ...
+Capitolo 1:107 ...
 Art. 39
 
 Capitolo 2: Scuole di chiropratica
@@ -2106,11 +2109,11 @@ Art. 40
 Gli istituti seguenti sono riconosciuti siccome scuole di chiropratica ai sensi
 dell’articolo 44 capoverso 1 lettera a OAMal:
 
-102
 103
 104
 105
 106
+107
 
 Introdotto dal n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
@@ -2182,13 +2185,13 @@ l.
 Western States Chiropractic College
 2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.
 
-Capitolo 3:107
+Capitolo 3:108
 
 ...
 
 Art. 41
 
-107
+108
 
 32
 
@@ -2222,7 +2225,7 @@ FAMH.
 
 zionamento non rispondente alle esigenze di cui al capoverso 3, ad effettuare talune
 analisi speciali. Esso definisce le analisi speciali.
-Art. 43108
+Art. 43109
 
 Esigenze supplementari in materia di genetica medica
 
@@ -2238,7 +2241,7 @@ dalla FAMH o riconosciuto equipollente dal Dipartimento federale dell’interno 
 comprendente la genetica medica. I requisiti posti al perfezionamento necessario per
 le singole analisi sono definiti nell’elenco delle analisi mediante un suffisso.
 
-108
+109
 
 Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5283). Vedi anche le disp. fin. di detta modificazione alla fine del presente
@@ -2257,7 +2260,6 @@ Abrogazione del diritto previgente
 
 Sono abrogate:
 
-109
 110
 111
 112
@@ -2267,61 +2269,62 @@ Sono abrogate:
 116
 117
 118
+119
 
 34
 
 a.
 
 l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio
-1965109 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
+1965110 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
 trattamento della tubercolosi;
 
 b.
 
 l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio
-1965110 concernente l’esercizio del diritto ai sussidi federali per la cura
+1965111 concernente l’esercizio del diritto ai sussidi federali per la cura
 medica e i medicamenti degli invalidi;
 
 c.
 
 l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio
-1965111 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
+1965112 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
 
 d.
 
 l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
-1965112 concernente gli istituti di chiropratica riconosciuti;
+1965113 concernente gli istituti di chiropratica riconosciuti;
 
 e.
 
 l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
-1965113 concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
+1965114 concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
 
 f.
 
 l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre
-1985114 concernente i trattamenti psicoterapeutici a carico delle casse malati
+1985115 concernente i trattamenti psicoterapeutici a carico delle casse malati
 riconosciute;
 
 g.
 
 l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre
-1990115 concernente determinati provvedimenti diagnostici e terapeutici a
+1990116 concernente determinati provvedimenti diagnostici e terapeutici a
 carico delle casse malati riconosciute;
 
 h.
 
 l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre
-1968116 concernente l’ammissione di medicamenti nell’elenco delle specialità;
+1968117 concernente l’ammissione di medicamenti nell’elenco delle specialità;
 
 i.
 
-l’ordinanza del DFI del 28 dicembre 1989117 concernente i medicamenti
+l’ordinanza del DFI del 28 dicembre 1989118 concernente i medicamenti
 obbligatoriamente a carico delle casse malati riconosciute;
 
 k.
 
-l’ordinanza del DFI del 23 dicembre 1988118 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
+l’ordinanza del DFI del 23 dicembre 1988119 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
 
 [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
 [RU 1965 423, 1968 968, 1974 688, 1986 891]
@@ -2338,30 +2341,30 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Art. 45119
+Art. 45120
 Art. 46
 
-Entrata in vigore120
+Entrata in vigore121
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1996.
-2 ...121
-3 ...122
+2 ...122
+3 ...123
 
-Disposizione finale della modificazione del 17 novembre 2003123
+Disposizione finale della modificazione del 17 novembre 2003124
 I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non
 comprendente la genetica medica e che, prima dell’entrata in vigore della presente
 modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
 della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
 punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
-(complemento «diagnostica DNA/RNA»)124.
+(complemento «diagnostica DNA/RNA»)125.
 
-119
 120
 121
 122
 123
 124
+125
 
 Abrogato dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
@@ -2379,15 +2382,15 @@ consultato presso l’Ufficio federale della sanità pubblica, Schwarzenburgstra
 
 Assicurazione contro le malattie
 
-Allegato 1125
+Allegato 1126
 (art. 1)
 
 Rimunerazione da parte dell’assicurazione obbligatoria
 delle cure medico-sanitarie di determinate prestazioni mediche
 Premessa
-Il presente allegato si basa sull’articolo 1 dell’ordinanza del 29 settembre 1995126
-sulle prestazioni (OPre). Non contiene quindi un’enumerazione esaustiva delle
-prestazioni mediche a carico o meno dell’assicurazione. Nello stesso sono registrate:
+Il presente allegato si basa sull’articolo 1 dell’ OPre127. Non contiene quindi
+un’enumerazione esaustiva delle prestazioni mediche a carico o meno
+dell’assicurazione. Nello stesso sono registrate:
 –
 
 prestazioni la cui efficacia, valore terapeutico o economicità sono stati esaminati dalla Commissione delle prestazioni e i cui costi sono rimunerati, se
@@ -2465,11 +2468,11 @@ Dermatologia
 
 Oftalmologia
 
-125
+126
 
 Nuovo testo giusta il n. III cpv. 1 dell’O del DFI del 17 nov. 2003, in vigore dal
 1° gen. 2004 (RU 2003 5283).
-126 RS 832.112.31
+127 RS 832.112.31
 
 36
 
@@ -5074,6 +5077,13 @@ b. in oncologia:
 – in caso di linfomi maligni:
 staging, diagnostica di tumore
 residuo, diagnostica di recidiva;
+– staging di carcinomi polmonari
+non a piccole cellule e del
+melanoma maligno;
+– in caso di tumore alle cellule
+germinative dell’uomo:
+staging, tumore residuo dopo
+terapia;
 
 1.1.1999
 1.1.1994/
@@ -5101,13 +5111,6 @@ No
 
 Condizioni
 
-– staging di carcinomi polmonari
-non a piccole cellule e del
-melanoma maligno;
-– in caso di tumore alle cellule
-germinative dell’uomo:
-staging, tumore residuo dopo
-terapia;
 – in caso di carcinoma colorettale: restaging in caso di recidiva locale, metastasi linfonodali
 o metastasi a distanza in presenza di fondato sospetto (p. es.
 aumento di un marker tumorale); diagnosi di differenziazione
@@ -5175,16 +5178,6 @@ Irradiazione terapeutica con protoni
 
 Sì
 
-1.1.2002/
-1.7.2002
-fino al
-31.12.2006
-
-Radiochirurgia
-(LINAC, GammaKnife)
-
-Sì
-
 In valutazione
 Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
@@ -5220,24 +5213,19 @@ sufficiente esperienza in materia di
 terapia con i protoni.
 Piano di valutazione unitario con
 statistiche delle quantità e dei costi.
-Indicazioni:
-– neurinomi del nervo acustico
-– recidive di adenomi ipofisari o di
-craniofaringiomi
-– adenomi ipofisari o craniofaringiomi
-non operabili in modo radicale
-– malformazioni arteriovenose
-– meningiomi
 
-1.1.1996
+1.1.2002/
+1.7.2002
+fino al
+31.12.2006
 
 63
 
 832.112.31
 
-Provvedimento
-
 Assicurazione contro le malattie
+
+Provvedimento
 
 Rimunerazione obbligatoria
 
@@ -5247,8 +5235,19 @@ Decisione
 valida
 a partire dal
 
-No
+Radiochirurgia
+(LINAC, GammaKnife)
 
+Sì
+
+Indicazioni:
+– neurinomi del nervo acustico
+– recidive di adenomi ipofisari o di
+craniofaringiomi
+– adenomi ipofisari o craniofaringiomi
+non operabili in modo radicale
+– malformazioni arteriovenose
+– meningiomi
 In valutazione
 – in caso di turbe funzionali
 – in caso di metastasi cerebrali del
@@ -5274,6 +5273,7 @@ tumore non permette di operarlo.
 
 1.1.1996
 
+No
 Radiochirurgia con
 LINAC
 
@@ -5304,21 +5304,10 @@ In valutazione
 Praticata da medici la cui formazione in
 questa disciplina è riconosciuta dalla
 Federazione dei medici svizzeri (FMH).
-Omeopatia
-Sì
-In valutazione
-Praticata da medici la cui formazione in
-questa disciplina è riconosciuta dalla
-Federazione dei medici svizzeri (FMH).
-Terapia neurale
-Sì
-In valutazione
-Praticata da medici la cui formazione in
-questa disciplina è riconosciuta dalla
-Federazione dei medici svizzeri (FMH).
 
 64
 
+1.1.1996
 1.1.1999/
 1.1.2000/
 1.1.2003
@@ -5328,12 +5317,6 @@ Federazione dei medici svizzeri (FMH).
 1.4.2003
 
 1.7.1999
-1.7.1999
-sino al
-30.6.2005
-1.7.1999
-sino al
-30.6.2005
 1.7.1999
 sino al
 30.6.2005
@@ -5355,6 +5338,18 @@ Decisione
 valida
 a partire dal
 
+Omeopatia
+
+Sì
+
+1.7.1999
+sino al
+30.6.2005
+
+Terapia neurale
+
+Sì
+
 Fitoterapia
 
 Sì
@@ -5363,10 +5358,24 @@ In valutazione
 Praticata da medici la cui formazione in
 questa disciplina è riconosciuta dalla
 Federazione dei medici svizzeri (FMH).
+In valutazione
+Praticata da medici la cui formazione in
+questa disciplina è riconosciuta dalla
+Federazione dei medici svizzeri (FMH).
+In valutazione
+Praticata da medici la cui formazione in
+questa disciplina è riconosciuta dalla
+Federazione dei medici svizzeri (FMH).
 
-1.7.1999
-sino al
-30.6.2005
+11
+Riabilitazione
+Riabilitazione ospedaSi
+liera
+Riabilitazione di
+pazienti affetti da
+malattie cardiovascolari
+
+Si
 
 Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
@@ -5400,24 +5409,15 @@ La riabilitazione ospedaliera è segnatamente indicata in caso di:
 miocardio
 – comorbidità (diabetes mellitus,
 COPD, ecc.)
-La durata del programma di riabilitazione ambulatoriale è di 2 a 6 mesi a
-seconda dell’intensità del trattamento
-richiesto.
-La durata della riabilitazione ospedaliera è di regola di 4 settimane; può essere
-ridotta a 2 o 3 settimane in casi meno
-complessi.
+
+1.7.1999
+sino al
+30.6.2005
+1.7.1999
+sino al
+30.6.2005
 
 1.1.2003
-
-11
-Riabilitazione
-Riabilitazione ospedaSi
-liera
-Riabilitazione di
-pazienti affetti da
-malattie cardiovascolari
-
-Si
 
 12.5.1977/
 1.1.1997/
@@ -5428,30 +5428,58 @@ Si
 
 832.112.31
 
+Provvedimento
+
 Assicurazione contro le malattie
 
-Allegato 2127
+Rimunerazione obbligatoria
+
+Condizioni
+
+La durata del programma di riabilitazione ambulatoriale è di 2 a 6 mesi a
+seconda dell’intensità del trattamento
+richiesto.
+La durata della riabilitazione ospedaliera è di regola di 4 settimane; può essere
+ridotta a 2 o 3 settimane in casi meno
+complessi.
+
+66
+
+Decisione
+valida
+a partire dal
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+Allegato 2128
 (art. 20)
 
 Elenco dei mezzi e degli apparecchi (EMAp)
 
-Allegato 3128
+Allegato 3129
 (art. 28)
 
 Elenco delle analisi
 
-Allegato 4129
+Allegato 4130
 (art. 29)
 
 Elenco dei medicamenti con tariffa
 
-127
+128
 
 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2004
 (vedi RU 2003 5283 n. III cpv. 2).
-128 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2004
+129 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2004
 (vedi RU 2003 4235 n. III cpv. 3).
-129 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 2 lug. 2002
+130 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 2 lug. 2002
 (vedi RU 2002 3013).
 
-66
+67
+
+832.112.31
+
+68
+
+Assicurazione contro le malattie
