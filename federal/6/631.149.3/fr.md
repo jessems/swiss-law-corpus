@@ -4,26 +4,26 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordonnance du DFF du 19 juin 1995 réglant l'octroi d'allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 réglant l’octroi d’allégements douaniers pour
 des produits agricoles de base dans le trafic
-de perfectionnement actif
+de perfectionnement actif1
 
 631.149.3
 
-du 19 juin 1995 (Etat le 21 décembre 2004)
+du 19 juin 1995 (Etat le 22 février 2005)
 
 Le Département fédéral des finances,
-vu l’art. 39, al. 2, 4 et 5, de l’ordonnance du 10 juillet 19261 relative à la loi
+vu l’art. 39, al. 2, 4 et 5, de l’ordonnance du 10 juillet 19262 relative à la loi
 sur les douanes (OLD);
-en accord avec le Département fédéral de l’économie2,
+en accord avec le Département fédéral de l’économie3,
 arrête:
-Art. 1
+Art. 14
 
 Marchandises de remplacement
 
@@ -38,39 +38,50 @@ b.
 
 les huiles et graisses animales comestibles du chap. 15 entre elles;
 
-c.3 le saccharose, excepté le sucre de canne brut;
-d.4 le froment dur;
-e.5 le beurre.
-2 Les
+c.
+
+le saccharose, excepté le sucre de canne brut;
+
+d.
+
+les autres sucres et mélasses des numéros 1702 et 1703 du tarif des douanes
+sauf les sucres, sirops et mélasses aromatisés ou colorés ainsi que le fructose
+et le maltose chimiquement purs;
+
+e.
+
+le froment dur;
+
+f.
+
+le beurre.
+
+2 Pour les marchandises selon l’al. 1, let. d, le remboursement des droits de douane
+
+n’est octroyé que si elles sont exportées sous forme de denrées alimentaires transformées des chap. 15 à 22 du tarif des douanes.
+3 Les
 
 marchandises suisses au sens de l’art. 39, al. 2, OLD sont énumérées à
 l’annexe.
-Art. 2
+Art. 25
 
-Remboursement des droits6
+Remboursement des droits
 
 1 Le montant du remboursement des droits est calculé selon le taux de droit valable
 
 pour l’importation au moment de la dernière exportation. Si les taux de droit ont
 changé durant la période de demande, le remboursement des droits est calculé sur le
-taux le plus bas. La période de demande de remboursement oscille entre un et douze
-mois, ou est fixée dans le cas particulier par la Direction générale des douanes dans
-les limites de cette durée.
-
 RO 1995 3206
 1
-RS 631.01
+Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
 2
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+RS 631.01
 3
-Nouvelle teneur selon le ch. I de l’O du DFF du 21 avril 1997 (RO 1997 1034).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 4
-Introduite par le ch. I de l’O du DFF du 18 oct. 1995 (RO 1995 4664).
+Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
 5
-Introduite par le ch. I de l’O du DFF du 20 oct. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3043).
-6
-Nouvelle teneur selon le ch. I de l’O du DFF du 18 déc. 1998 (RO 1999 1340).
+Nouvelle teneur selon le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
 
 1
 
@@ -78,15 +89,26 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 18 déc. 1998 (RO 1999 1340).
 
 Bases de la perception des droits
 
-1bis Pour le beurre transformé, un droit de douane de 25 fr. 60 par 100 kg net de
-graisse butyrique est remboursé.7
-2 Pour
+taux le plus bas. La période de demande de remboursement oscille entre un et douze
+mois, ou est fixée dans le cas particulier par la Direction générale des douanes dans
+les limites de cette durée.
+2 Pour le beurre transformé, un droit de douane de 25 fr. 60 par 100 kg de masse
 
-les huiles et graisses comestibles transformées, un droit de douane de
-159 fr. 50 par 100 kg net (base raffinat) est remboursé.8
+nette de graisse butyrique est remboursé.
+3 Pour les huiles et graisses comestibles transformées, hormis l’huile d’olives, un
 
-2bis Les demandes de remboursement doivent être présentées dans les deux ans suivant l’exportation des marchandises.9
-3 Le remboursement des droits n’est accordé que sur présentation de quittances de
+droit de douane de 159 fr. 50 par 100 kg de masse nette (base raffinat) est remboursé.
+4 Pour les marchandises visées par le Protocole n° 2 de l’Accord entre la Confédéra-
+
+tion suisse et la Communauté économique européenne du 22 juillet 19726, les dispositions spéciales qui y sont énoncées sont applicables.
+Art. 2a7
+
+Demandes de remboursement
+
+1 Les demandes de remboursement doivent être présentées dans les deux ans suivant
+
+l’exportation des marchandises.
+2 Le remboursement des droits n’est accordé que sur présentation de quittances de
 
 douane établies durant la période de demande.
 Art. 3
@@ -109,21 +131,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
+6
 7
-8
-9
 
 2
 
-Introduit par le ch. I de l’O du DFF du 20 oct. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3043).
-Nouvelle teneur selon le ch. I de l’O du DFF du 18 déc. 1998 (RO 1999 1340).
-Introduit par le ch. I de l’O du DFF du 18 déc. 1998 (RO 1999 1340).
+RS 0.632.401.2
+Introduit par le ch. I de l'O du DFF du 27 janv. 2005 (RO 2005 1043).
 
 Allégements douaniers dans le trafic de perfectionnement actif
 
 631.149.3
-Annexe10
+Annexe8
 
 Liste
 des marchandises suisses au sens de l’article 39, al. 2, OLD
@@ -137,7 +156,7 @@ Blé tendre
 Graines et fruits oléagineux
 Crème de lait, fraîche, pour la fabrication de glaces de consommation
 
-10
+8
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2000 (RO 2000 2667). Mise à
 jour selon le ch. I des O du DFF du 12 mars 2002 (RO 2002 411) et du 8 déc. 2004

@@ -4,26 +4,26 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordinanza del DFF del 19 giugno 1995 concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
+Ordinanza del DFF
 concernente la concessione di agevolazioni
 doganali sui prodotti agricoli di base nel traffico
-di perfezionamento attivo
+di perfezionamento attivo1
 
 631.149.3
 
-del 19 giugno 1995 (Stato 21 dicembre 2004)
+del 19 giugno 1995 (Stato 22 febbraio 2005)
 
 Il Dipartimento federale delle finanze,
-visto l’articolo 39 capoversi 2, 4 e 5 dell’ordinanza del 10 luglio 19261 della legge
+visto l’articolo 39 capoversi 2, 4 e 5 dell’ordinanza del 10 luglio 19262 della legge
 sulle dogane (OLD);
-d’intesa con il Dipartimento federale dell’economia2,
+d’intesa con il Dipartimento federale dell’economia3,
 ordina:
-Art. 1
+Art. 14
 
 Merci equivalenti
 
@@ -38,38 +38,49 @@ b.
 
 gli oli e i grassi animali alimentari del capitolo 15;
 
-c.3 il saccarosio, eccettuato lo zucchero di canna greggio;
-d.4 il frumento (grano) duro;
-e.5 il burro.
-2 Le merci svizzere a tenore dell’articolo 39 capoverso 2 OLD sono elencate nell’ap-
+c.
 
-pendice.
-Art. 2
+il saccarosio, eccettuato lo zucchero di canna greggio;
 
-Restituzione del dazio6
+d.
+
+gli altri zuccheri e le melasse delle voci 1702 e 1703 della tariffa doganale
+(eccettuati zuccheri, sciroppi e melasse, aromatizzati o colorati, nonché fruttosio e maltosio chimicamente puri);
+
+e.
+
+il frumento (grano) duro;
+
+f.
+
+il burro.
+
+2 Per le merci di cui al capoverso 1 lettera d la restituzione del dazio viene concessa
+
+solo se esse sono esportate sotto forma di derrate alimentari trasformate dei capitoli 15–22 della tariffa doganale.
+3 Le
+
+merci svizzere a tenore dell’articolo 39 capoverso 2 OLD sono elencate
+nell’appendice.
+Art. 25
+
+Ammontare della restituzione del dazio
 
 1 L’ammontare della restituzione del dazio viene calcolato in base all’aliquota di
 
 dazio applicata all’importazione al momento dell’ultima esportazione. Se le aliquote
 di dazio sono state modificate durante il periodo di domanda, la restituzione del
-dazio viene calcolata fondandosi sull’aliquota inferiore. Il periodo di domanda
-oscilla tra uno e dodici mesi o, nel singolo caso, viene determinato dalla Direzione
-generale delle dogane in tale lasso di tempo.
-
 RU 1995 3206
 1
-RS 631.01
+Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
 2
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+RS 631.01
 3
-Nuovo testo giusta il n. I dell’O del DFF del 21 apr. 1997 (RU 1997 1034).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 4
-Introdotta dal n. I dell’O del 18 ott. 1995 (RU 1995 4664).
+Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
 5
-Introdotta dal n. I dell’O del DFF del 20 ott. 1999, in vigore dal 1° gen. 2000
-(RU 1999 3043).
-6
-Nuovo testo giusta il n. I dell’O del DFF del 18 dic. 1998 (RU 1999 1340).
+Nuovo testo giusta il n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
 
 1
 
@@ -77,15 +88,26 @@ Nuovo testo giusta il n. I dell’O del DFF del 18 dic. 1998 (RU 1999 1340).
 
 Fondamenti per la riscossione del dazio
 
-1bis Per il burro trasformato è restituito un dazio di franchi 25.60 per 100 kg peso
-netto di grasso butirrico.7
-2 Per gli oli e i grassi alimentari trasformati è restituito un dazio di 159.50 franchi
+dazio viene calcolata fondandosi sull’aliquota inferiore. Il periodo di domanda
+oscilla tra uno e dodici mesi o, nel singolo caso, viene determinato dalla Direzione
+generale delle dogane in tale lasso di tempo.
+2 Per il burro trasformato è restituito un dazio di franchi 25.60 per 100 kg massa
 
-per 100 kg peso netto (base prodotto raffinato).8
-2bis Le domande di restituzione vanno presentate entro 2 anni dall’esportazione della
+netta di grasso butirrico.
+3 Per gli oli e i grassi alimentari trasformati, ad eccezione dell’olio d’oliva, è restitui-
 
-merce.9
-3 La restituzione del dazio è accordata solo verso presentazione delle quietanze
+to un dazio di franchi 159.50 per 100 kg massa netta (base prodotto raffinato).
+4 Per le merci figuranti nel protocollo n. 2 dell’accordo di libero scambio concluso il
+
+22 luglio 19726 tra la Svizzera e la CE fanno stato le disposizioni speciali ivi contenute.
+Art. 2a7
+
+Domande di restituzione del dazio
+
+1 Le domande di restituzione vanno presentate entro 2 anni dall’esportazione della
+
+merce.
+2 La restituzione del dazio è accordata solo verso presentazione delle quietanze
 
 doganali stese durante il periodo di domanda.
 Art. 3
@@ -109,23 +131,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
+6
 7
-8
-9
 
 2
 
-Introdotto dal n. I dell’O del DFF del 20 ott. 1999, in vigore dal 1° gen. 2000
-(RU 1999 3043).
-Nuovo testo giusta il n. I dell’O del DFF del 18 dic. 1998 (RU 1999 1340).
-Introdotto dal n. I dell’O del DFF del 18 dic. 1998 (RU 1999 1340).
+RS 0.632.401.2
+Introdotto dal n. I dell'O del DFF del 27 gen. 2005 (RU 2005 1043).
 
 Concessione di agevolazioni doganali su prodotti agricoli di base
 nel traffico di perfezionamento attivo
 
 631.149.3
 
-Appendice10
+Appendice8
 
 Elenco
 delle merci svizzere nel senso dell’articolo 39 capoverso 2 OLD
@@ -133,13 +152,14 @@ Designazione della merce
 Caffè greggio
 Carne per l’approvvigionamento delle cucine dei servizi di bordo delle compagnie
 aeree
-Coscia di manzo (anca, sottofesa, girello [magatello], noce) per la produzione di carne secca
+Coscia di manzo (anca, sottofesa, girello [magatello], noce) per la produzione di
+carne secca
 Crema di latte, fresca, per la fabbricazione di gelati
 Grano tenero
 Semi e frutti oleosi
 Uova
 
-10
+8
 
 Nuovo testo giusta il n. I dell’O del DFF del 22 set. 2000 (RU 2000 2667). Aggiornato dal
 n. I dell’O del DFF del 12 mar. 2002 (RU 2002 411) e dell’8 dic. 2004 (RU 2004 5049).
