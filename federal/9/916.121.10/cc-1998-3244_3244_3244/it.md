@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20040101-it-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20041101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 19 ottobre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -43,15 +43,15 @@ Permesso generale d’importazione
 
 Un permesso generale d’importazione (PGI) è necessario soltanto per l’importazione
 delle merci enumerate nell’allegato 1.
-Art. 3
+Art. 34
 
-Condizione particolare per l’attribuzione di una quota del
-contingente doganale
+Condizione particolare per l’attribuzione di una
+quota del contingente doganale
 
 È attribuita una quota del contingente doganale soltanto a persone che importano
 merci a titolo professionale nel settore considerato. Fanno eccezione le importazioni
-nel quadro del contingente doganale n. 104 secondo l’allegato 3 dell’ordinanza
-dell’8 marzo 20024 sul libero scambio.5
+nel quadro del contingente doganale n. 104 secondo l’allegato 2 dell’ordinanza
+dell’8 marzo 20025 sul libero scambio.
 
 RU 1998 3244
 1
@@ -62,10 +62,10 @@ RS 946.201
 Per. introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
 4
-RS 632.421.0
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
 5
-Per. introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
+RS 632.421.0
 
 1
 
@@ -99,10 +99,10 @@ stabilite dall’Ufficio federale e sino alle stesse. Queste ultime sono determi
 qualità commerciale. Sono considerate merci dello stesso genere, indipendentemente dal tipo d’imballaggio, i prodotti che figurano nello stesso
 numero di tariffa e, all’occorrenza, nella stessa chiave statistica.
 
-2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta
+2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta fre-
 
-fresche possono essere importate all’ADC, sempre che l’Ufficio federale abbia
-liberato parti del contingente doganale per l’importazione.
+sche possono essere importate all’ADC, sempre che l’Ufficio federale abbia liberato
+parti del contingente doganale per l’importazione.
 Art. 5
 
 Liberazione di parti del contingente doganale per l’importazione
@@ -127,8 +127,7 @@ può essere modificata dal Dipartimento federale dell’economia (Dipartimento).
 a.
 
 parti del contingente doganale, se l’offerta di frutta o verdura indigene non è
-in grado di coprire il fabbisogno dell’industria di trasformazione in vista
-della fabbricazione dei prodotti delle voci di tariffa 0710/0713, 0811/0813,
+in grado di coprire il fabbisogno dell’industria di trasformazione in vista della fabbricazione dei prodotti delle voci di tariffa 0710/0713, 0811/0813,
 2001/2009 e 2202;
 
 b.
@@ -153,25 +152,20 @@ Ripartizione delle parti del contingente doganale
 1 L’Ufficio federale ripartisce le parti del contingente doganale, liberate per l’impor-
 
 tazione secondo l’articolo 5 capoverso 1, per:
-a.9 i pomodori, i cetrioli per insalata e le mele: in funzione delle quote di mercato degli aventi diritto. Per quota di mercato di un avente diritto s’intende la
-proporzione della merce importata da quest’ultimo all’ADC e all’ADFC
-nell’anno precedente e della prestazione all’interno del Paese fornita l’anno
-precedente rispetto alle importazioni all’ADC e all’ADFC e alle prestazioni
-all’interno del Paese dell’insieme degli aventi diritto. L’avente diritto può
-annunciare la sua prestazione all’interno del Paese entro i termini stabiliti
-dall’Ufficio;
+a.
+
+i pomodori, i cetrioli per insalata, le cipolline da semina, la cicoria Witloof e
+le mele: in funzione delle quote di mercato degli aventi diritto; per quota di
+mercato di un avente diritto s’intende la proporzione della merce importata
+da quest’ultimo all’ADC e all’ADFC nell’anno precedente e della prestazione all’interno del Paese fornita l’anno precedente rispetto alle importazioni
+all’ADC e all’ADFC e alle prestazioni all’interno del Paese dell’insieme
+degli aventi diritto; l’avente diritto può annunciare la sua prestazione
+all’interno del Paese entro i termini stabiliti dall’Ufficio federale;
+
 b.
 
-merci non enumerate nelle lettere a e c: in funzione delle importazioni
-all’ADC e all’ADFC effettuate dagli aventi diritto nell’anno precedente;
-
-c.
-
-cipolline da semina, i cavoletti di Bruxelles, la cicoria Witloof, gli asparagi
-verdi e le melanzane: in funzione del criterio di cui alla lettera b, combinato
-con la prestazione all’interno del Paese. L’Ufficio federale fissa una chiave
-di riparto delle quote del contingente doganale in funzione della prestazione
-all’interno del Paese durante il periodo in cui la parte del contingente doganale è stata liberata per l’importazione.
+le altre merci: in funzione delle importazioni all’ADC e all’ADFC effettuate
+dagli aventi diritto nell’anno precedente.9
 
 2 Le parti di contingente doganale liberate per l’importazione secondo l’articolo 5
 
@@ -187,11 +181,6 @@ Oneri
 1 Il titolare di un PGI è tenuto ad organizzare le proprie importazioni al fine di evi-
 
 tare che partite di merce importata siano ancora disponibili:
-
-9
-10
-11
-
 a.
 
 all’inizio del periodo amministrato;
@@ -201,19 +190,6 @@ b.
 il giorno seguente la data stabilita giusta l’articolo 4 capoverso 1 lettera b,
 oppure
 
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 392).
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 392).
-
-3
-
-916.121.10
-
-Agricoltura
-
 c.12 il giorno seguente la fine del periodo, di durata limitata, durante il quale
 l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 12 gen. 200013 sulla liberazione secondo
 l’OIEVFF).
@@ -222,6 +198,28 @@ l’OIEVFF).
 considerato; non sono considerate le quantità di merce situate nei locali di vendita
 per il consumo finale dei commerci al dettaglio e le scorte che coprono il fabbisogno
 di due giorni al massimo. Tali scorte devono tuttavia essere esaurite in due giorni. Il
+
+9
+10
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
+(RU 2000 392).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 330).
+RS 916.121.100
+
+3
+
+916.121.10
+
+Agricoltura
+
 fabbisogno è calcolato in base alle importazioni effettuate nel periodo di un mese al
 massimo precedente il momento considerato.
 Art. 8
@@ -254,13 +252,6 @@ Art. 10
 Aumento del contingente doganale
 
 L’Ufficio federale può aumentare temporaneamente il contingente doganale numero 16 :
-
-12
-13
-14
-
-4
-
 a.
 
 per speciali varietà o qualità di piselli, fagioli, carote e spinaci in funzione
@@ -276,21 +267,17 @@ c.
 
 per garantire l’assegnazione di un quantitativo minimo a nuovi richiedenti.
 
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 330).
-RS 916.121.100
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
 Art. 11
-
-916.121.10
 
 Attribuzione di quote del contingente doganale
 
 L’Ufficio federale attribuisce le quote del contingente doganale in base ai seguenti
 criteri:
+
+14
+
+4
+
 a.
 
 35 per cento conformemente alle importazioni all’ADFC e all’ADC effettuate nei tre anni precedenti;
@@ -299,6 +286,14 @@ b.
 
 65 per cento conformemente ai quantitativi di verdure indigene fresche
 destinate alla trasformazione, che sono stati ritirati nei tre anni precedenti
+
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
 conformemente a un giustificativo o in virtù di un mandato di trasformazione.
 
 Sezione 3
@@ -310,8 +305,10 @@ Art. 12
 Contingente doganale
 
 1 Il periodo di contingente va dal 1° maggio al 25 ottobre.
-1bis Per lo scaglionamento temporale (art. 13) e per la ripartizione (art. 14) i contingenti doganali n. 13 e n. 105 sono computati assieme (parte di contingente doganale
-aggregata) secondo l’allegato 3 dell’ordinanza dell’8 marzo 200215 sul libero scambio.16
+1bis Per lo scaglionamento temporale (art. 13) e per la ripartizione (art. 14), i contin-
+
+genti doganali n. 13 e n. 105 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200215
+sul libero scambio sono computati assieme (parte di contingente doganale aggregata).16
 2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
 
 rale liberi parti del contingente doganale per l’importazione.
@@ -335,17 +332,28 @@ Ripartizione delle quote del contingente doganale
 1 L’Ufficio federale assegna la parte di contingente doganale aggregata agli aventi
 
 diritto a quote di contingente doganale in base alle importazioni all’ADC e
+all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.19
+2 Esso attribuisce le quote del contingente doganale n. 13 nel corso del mese di
 
+aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
+queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
+3 ...20
 15
 16
 17
 18
+19
+20
 
 RS 632.421.0
-Introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
+dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 Introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
 Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+Abrogato n. I dell’O del 23 giu. 2004, con effetto dal 1° nov. 2004 (RU 2004 3443).
 
 5
 
@@ -353,20 +361,23 @@ Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu.
 
 Agricoltura
 
-all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.19
-2 Esso attribuisce le quote del contingente doganale n. 13 nel corso del mese di
+4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in
 
-aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
-queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
-3 L’Ufficio federale assegna una quota di 450 kg lordi all’avente diritto che, per la
+funzione:
+a.
 
-prima volta, intende importare merci durante il periodo dal 1° maggio al 25 ottobre.
-4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in fun-
+della procedura di aggiudicazione per 200 tonnellate lorde;
 
-zione della prestazione all’interno del Paese. L’Ufficio federale stabilisce una chiave
-di riparto delle quote del contingente doganale per il periodo in cui l’aumento del
-contingente doganale è stato liberato per l’importazione e per contratti di compravendita di merci svizzere. I contratti di compra-vendita devono pervenire all’Ufficio
-federale entro un termine fissato dallo stesso.
+b.
+
+della prestazione all’interno del Paese; l’Ufficio federale stabilisce una chiave di riparto delle quote del contingente doganale per contratti di compravendita di merci svizzere relativi al periodo di contingentamento in questione; i contratti di compra-vendita devono pervenire all’Ufficio federale entro
+un termine fissato dallo stesso.21
+
+5 Se la somma delle quote di contingente doganale assegnate ai sensi dei capoversi 1
+
+e 4 lettera b, addizionata di 200 tonnellate lorde, è inferiore alla media delle importazioni all’ADC e all’ADFC dei tre periodi di contingentamento precedenti, la
+differenza viene compensata con un aumento del quantitativo fissato nel capoverso 4
+lettera a. Il quantitativo supplementare è assegnato secondo la procedura d’aggiudicazione.22
 
 Sezione 4
 
@@ -407,12 +418,14 @@ diritto e domanda. Il titolare di una quota può presentare una seconda domanda,
 appena ha importato la prima quota, e così di seguito. Le quote o il saldo delle quote
 non utilizzate nel termine impartito non sono più valide e possono essere riassegnate.
 
-19
+21
+22
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -429,17 +442,19 @@ Sezione 5
 
 Piantimi di alberi da frutta
 
-Art. 1820
-Art. 18a21
+Art. 1823
+Art. 18a24
 
 Importazioni di pianticelle di alberi da frutto nel quadro
 del contingente doganale n. 104
 
-1 Le quote del contingente doganale n. 104 secondo l’allegato 3 dell’ordinanza del
+1 Le
 
-24 aprile 200222 sul libero scambio vengono assegnate dall’Ufficio federale sulla
+quote del contingente doganale n. 104 secondo l’allegato 2 dell’ordinanza
+dell’8 marzo 200225 sul libero scambio vengono assegnate dall’Ufficio federale sulla
 base dell’ordine di entrata delle domande di autorizzazione. L’Ufficio federale fissa
-un termine entro il quale le quote di contingente doganale devono essere esaurite.
+un termine entro il quale le quote di contingente doganale devono essere esaurite.26
+
 2 Sono assegnate quote del contingente doganale di 3000 pianticelle al massimo.
 3 Gli aventi diritto a quote del contingente doganale possono presentare un’ulteriore
 
@@ -447,7 +462,7 @@ domanda non appena abbiano importato la quota assegnata.
 4 Le quote di contingente doganale non esaurite scadono trascorso il termine fissato.
 
 Il quantitativo non utilizzato può essere nuovamente assegnato.
-5 ...23
+5 ...27
 
 Capitolo 3
 Sezione 1
@@ -461,22 +476,23 @@ Ufficio federale dell’agricoltura
 
 L’ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
 lettera b, 6 capoverso 1 lettera a e 14 capoverso 4 e le parti dei contingenti doganali
-previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3.24
+previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3.28
 Pubblica il contenuto della presente ordinanza e le relative modifiche presso gli
 uffici doganali. Può inoltre diffonderle mediante mezzi elettronici. Le modifiche
 dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali, ma
-vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
-consultato o ottenuto presso l’Ufficio federale.
-20
-21
-22
 23
 24
+25
+26
+27
+28
 
 Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
 Introdotto dal n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
 RS 632.421.0
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4907).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4907).
 Nuovo testo del per. giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001
 (RU 2001 330).
 
@@ -486,13 +502,15 @@ Nuovo testo del per. giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1°
 
 Agricoltura
 
+vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
+consultato o ottenuto presso l’Ufficio federale.
 Art. 20
 
 Servizio del controllo di conformità
 
 1 L’Ufficio federale affida ad un’organizzazione privata l’esecuzione del controllo di
 
-conformità alle norme della Comunità europea.25
+conformità alle norme della Comunità europea.29
 2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
@@ -503,11 +521,9 @@ ganizzazione.
 4 Per coprire i costi del controllo di conformità, l’organizzazione è autorizzata a
 
 riscuotere tasse. Il loro importo dev’essere uguale per tutti gli assoggettati.
-5 L’Ufficio
+5 L’Ufficio federale sorveglia l’organizzazione incaricata dell’esecuzione dei con-
 
-federale sorveglia l’organizzazione incaricata dell’esecuzione dei
-
-controlli.
+trolli.
 
 Sezione 2
 
@@ -517,7 +533,7 @@ Art. 21
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199826 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199830 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -527,18 +543,17 @@ Servizi di coordinazione
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
 
-all’articolo 28 dell’ordinanza del 7 dicembre 199827 sulle importazioni agricole.
-3 Tale
+all’articolo 28 dell’ordinanza del 7 dicembre 199831 sulle importazioni agricole.
+3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
-mandato di prestazione è attribuito mediante contratto per un periodo
-massimo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato di prestazione.
-
+simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
+di prestazione.
 4 L’Ufficio federale può versare a tale scopo indennità.
 5 Esso sorveglia i servizi di cui al capoverso 1.
 
-25
-26
-27
+29
+30
+31
 
 8
 
@@ -561,7 +576,8 @@ Art. 23
 agli articoli 6 capoverso 2 e 7, può essere tenuto a:
 a.
 
-riprendere la merce importata in eccesso e ad allontanarla dal mercato mediante adeguati provvedimenti, o
+riprendere la merce importata in eccesso e ad allontanarla dal mercato
+mediante adeguati provvedimenti, o
 
 b.
 
@@ -572,7 +588,7 @@ versare sulla merce importata in eccesso l’ADFC.
 quantità di merci ancora disponibili di cui all’articolo 7 capoverso 2, il proprietario
 di dette quantità di merci è tenuto, giusta il capoverso 1 lettera a, ad allontanarle egli
 stesso dal mercato o, giusta la lettera b, a versare sulle stesse la corrispondente
-ADFC.28
+ADFC.32
 
 Sezione 4
 
@@ -583,18 +599,24 @@ Art. 24
 Esecuzione
 
 L’Ufficio federale è incaricato di eseguire la presente ordinanza.
-Art. 2529
+Art. 2533
+
+Disposizione transitoria della modifica del 23 giugno 2004
+
+Per il 2004, l’Ufficio federale ripartisce le quote di contingente doganale per le
+cipolline da semina secondo il diritto anteriore.
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-28
-29
+32
+33
 
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4907).
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4907).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4907).
+Abrogato dal n. I dell’O del 26 nov. 2003 (RU 2003 4907). Nuovo testo giusta il n. I
+dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 
 9
 
@@ -602,7 +624,7 @@ Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 200
 
 Agricoltura
 
-Allegato 130
+Allegato 134
 (art. 1 e 2)
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -656,7 +678,7 @@ Fiori recisi
 0603.1061
 0603.1069
 
-30
+34
 
 10
 
@@ -1088,7 +1110,7 @@ e di bevande non alcoliche, non nominati né compresi altrove:
 
 Agricoltura
 
-Allegato 231
+Allegato 235
 (art. 1 e 9)
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
@@ -1099,8 +1121,8 @@ Legumi freschi e frutti freschi
 Regolamento (CE) n. 790/2000 della Commissione,
 del 14 aprile 2000, che fissa la norma di commercializzazione
 per i pomodori (GU L 95 15.04.00 p. 24).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0703.1020/1079
 
@@ -1108,32 +1130,32 @@ Regolamento (CE) n. 1508/2001 della Commissione,
 del 24 luglio 2001, che fissa la norma di commercializzazione
 applicabile alle cipolle e che modifica il regolamento (CEE)
 n. 2213/83 (GU L 200 25.07.01 p. 14).
-Modificato l’ultima volta dal regolamento n. 1465/2003
-(GU L 210 20.08.03 p. 4)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0703.2000
 
 Regolamento (CE) n. 2288/97 della Commissione,
 del 18 novembre 1997, recante norme di commercializzazione
 per gli agli (GU L 315 19.11.97 p. 3).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0703.9010/9029
 
 Regolamento (CE) n. 2396/2001 della Commissione,
 del 7 dicembre 2001, che stabilisce le norme di qualità per i
 porri (GU L 325 08.12.01 p. 11).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0704.1010/1099
 
 Regolamento (CE) n. 963/98 della Commissione,
 del 7 maggio 1998, recante norme di commercializzazione per
 i cavolfiori (GU L 135 08.05.98 p. 18).
-Modificato l’ultima volta dal regolamento n. 1466/2003
-(GU L 210 20.08.03 p. 6)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0704.9011/9049 e
 0704.2010/2019 e
@@ -1144,15 +1166,14 @@ Regolamento (CEE) n. 1591/87 della Commissione,
 del 5 giugno 1987, che stabilisce norme di qualità per i cavoli
 cappucci e verzotti, i cavoli di Bruxelles, i sedani da coste e
 gli spinaci (GU L 146 06.06.87 p. 36).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
-31
+35
 
 16
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4393).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 6 ott. 2004 (RU 2004 4379).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -1167,59 +1188,60 @@ Voce di tariffa
 Regolamento (CE) n. 1543/2001 della Commissione,
 del 27 luglio 2001, che stabilisce la norma di commercializzazione applicabile alle lattughe, alle indivie ricce e alle scarole
 (GU L 203 28.07.01 p. 9).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0705.2110/2119
 
 Regolamento (CEE) n. 2213/83 della Commissione,
 del 28 luglio 1983, che stabilisce norme di qualità per la
 cicoria (GU L 213 04.08.83 p. 13).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0706.1010/1029
 
 Regolamento (CE) n. 730/1999 della Commissione,
 del 7 aprile 1999, che stabilisce la norma di commercializzazione applicabile alle carote (GU L 93 08. 4.99 p. 14).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0707.0010/0049
 
 Regolamento (CEE) n. 1677/88 della Commissione,
 del 15 giugno 1988, che stabilisce norme di qualità per i
 cetrioli (GU L 150 16.06.88 p. 21).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0708.1010/1029
 
 Regolamento (CE) n. 2561/1999 della Commissione,
 del 3 dicembre 1999, che stabilisce la norma di commercializzazione per i piselli (GU L 310 04.12.99 p. 7).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0708.2021/2099
 
 Regolamento (CE) n. 912/2001 della Commissione,
 del 10 maggio 2001, che fissa la norma di commercializzazione per i fagiolini (GU L 129 11.05.01 p. 4).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0709.1010/1019
 
 Regolamento (CE) n. 1466/2003 della Commissione,
 del 19 agosto 2003, che stabilisce la norma di commercializzazione applicabile ai carciofi e modifica il regolamento (CE)
-n. 963/98 (GU L 210 20.08.03 p. 6)
+n. 963/98 (GU L 210 20.08.03 p. 6).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0709.2010/2090
 
 Regolamento (CE) n. 2377/1999 della Commissione,
 del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 p. 6).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
-
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 17
 
 916.121.10
@@ -1233,53 +1255,54 @@ Voce di tariffa
 
 Regolamento (CEE) n. 1292/81 della Commissione,
 del 12 maggio 1981, che stabilisce la norma di commercializzazione applicabile alle zucchine (GU L 129 15.05.81 p. 38).
-Modificato l’ultima volta dal regolamento n. 1757/2003
-(GU L 252 04.10.03 p. 11)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0709.5100
 
 Regolamento (CE) n. 982/2002 della Commissione,
 del 7 giugno 2002, che stabilisce la norma di commercializzazione applicabile ai funghi di coltivazione
 (GU L 150 08.06.02 p. 45).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0709.6011/6012
 
 Regolamento (CE) n. 1455/1999 della Commissione,
 del 1o luglio 1999, che stabilisce la norma di commercializzazione applicabile ai peperoni (dolci)
 (GU L 167 02.07.99 p. 22).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0709.9050/9059
 
 Regolamento (CE) n. 1757/2003 della Commissione,
-del 3 ottobre 2003, che stabilisce la norma di commercializzazione applicabile alle zucchine e che modifica il regolamento (CEE) n. 1292/81
-(GU L 252 04.10.03 p. 11)
+del 3 ottobre 2003, che stabilisce la norma di commercializzazione applicabile alle zucchine e che modifica il regolamento (CEE) n. 1292/81 (GU L 252 04.10.03 p. 11).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0802.2190
 
 Regolamento (CE) n. 1284/2002 della Commissione,
 del 15 luglio 2002, che stabilisce la norma di commercializzazione applicabile alle nocciole in guscio
 (GU L 187 16.07.02 p. 14).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0802.3190
 
 Regolamento (CE) n. 175/2001 della Commissione,
 del 26 gennaio 2001, che stabilisce la norma di commercializzazione applicabile alle noci comuni con guscio
 (GU L 26 27.01.01 p. 24).
-Modificato l’ultima volta dal regolamento n. 80/2003
-(GU L 13 18.01.03 p. 5)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0804.4000
 
 Regolamento (CE) n. 831/97 della Commissione,
 del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 p. 13).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 18
 
@@ -1295,56 +1318,52 @@ Voce di tariffa
 Regolamento (CE) n. 2789/1999 della Commissione,
 del 22 dicembre 1999, che stabilisce la norma di commercializzazione applicabile all’uva da tavola
 (GU L 336 29.12.99 p. 13).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0807.1100
 
 Regolamento (CE) n. 1093/97 della Commissione,
 del 16 giugno 1997, recante norme di commercializzazione
 per i cocomeri (GU L 158 17.06.97 p. 21).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0807.1900
 
 Regolamento (CE) n. 1615/2001 della Commissione,
 del 7 agosto 2001, che stabilisce la norma di commercializzazione applicabile ai meloni e che modifica il regolamento
 (CE) n. 1093/97 (GU L 214 08.08.01 p. 21).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
-0808.1021/1039 e
+0808.1021/1039
+
+Regolamento (CE) n. 85/2004 della Commissione,
+del 15 gennaio 2004, che stabilisce la norma di commercializzazione applicabile alle mele (GU L 13 20.01.04 p. 3).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
+
 0808.2021/2039
 
-Regolamento (CE) n. 1619/2001 della Commissione,
-del 6 agosto 2001, che stabilisce la norma di commercializzazione applicabile alle mele e alle pere e che modifica il
-regolamento (CEE) n. 920/89 (GU L 215 09.08.01 p. 3).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Regolamento (CE) n. 86/2004 della Commissione,
+del 15 gennaio 2004, che stabilisce la norma di commercializzazione applicabile alle pere (GU L 13 20.01.04 p. 19).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0809.1011/1099
 
 Regolamento (CE) n. 851/2000 della Commissione,
 del 27 aprile 2000, che stabilisce la norma di commercializzazione applicabile alle albicocche (GU L 103 28.04.00 p. 22).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0809.2010/2019
 
-Regolamento (CEE) n. 899/87 della Commissione,
-del 30 marzo 1987, che fissa la norma di qualità per ciliegie
-(GU L 88 31.03.87 p. 17).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
-
-0809.3010/3020
-
-Regolamento (CE) n. 2335/1999 della Commissione,
-del 3 novembre 1999, che stabilisce la norma di commercializzazione applicabile alle pesche e alle nettarine
-(GU L 281 04.11.99 p. 11).
-Modificato l’ultima volta dal regolamento n. 582/2003
-(GU L 83 01.04.03 p. 37)
+Regolamento (CE) n. 214/2004 della Commissione,
+del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile alle ciliegie (GU L 36 07.02.04 p. 6).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 19
 
@@ -1355,28 +1374,33 @@ Agricoltura
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
 
+0809.3010/3020
+
+Regolamento (CE) n. 2335/1999 della Commissione,
+del 3 novembre 1999, che stabilisce la norma di commercializzazione applicabile alle pesche e alle nettarine
+(GU L 281 04.11.99 p. 11).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
+
 0809.4012/4094
 
 Regolamento (CE) n. 1168/1999 della Commissione,
 del 3 giugno 1999, che stabilisce la norma di commercializzazione applicabile alle prugne (GU L 141 04.06.99 p. 5).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0810.1010/1019
 
 Regolamento (CE) n. 843/2002 della Commissione,
 del 21 maggio 2002, che stabilisce la norma di commercializzazione applicabile alle fragole e che modifica il regolamento
 (CEE) n. 899/87 (GU L 134 22.05.02 p. 24).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 p. 50)
 
 0810.5000
 
-Regolamento (CEE) n. 410/90 della Commissione,
-del 16 febbraio 1990, che stabilisce norme di qualità per i kiwi
-(GU L 43 17.02.90 p. 22).
-Modificato l’ultima volta dal regolamento n. 46/2003
-(GU L 7 11.01.03 p. 61)
+Regolamento (CE) n. 1673/2004 della Commissione,
+del 24 settembre 2004, che stabilisce la norma di commercializzazione applicabile ai kiwi (GU L 300 25.09.04 p. 5)
 
 Tutti i precedenti
 numeri
