@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2004-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20040624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20040624-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 8. März 2005)
+(Stand am 21. Dezember 2004)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -405,209 +405,128 @@ sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikati
 
 Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 24. Juni 2004
+Geltungsbereich des Übereinkommens am 1. April 1993
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
 
-Aserbaidschan
-Belarus
 Belgien
-Bosnien und Herzegowina
-Bulgarien
 Dänemark
-Deutschland*
-Estland
+Deutschland
 Finnland
 Frankreich*
-Griechenland
+Grossbritannien*
 Italien
-Kasachstan
-Kroatien
-Lettland
-Liechtenstein
-Litauen
+Jugoslawien
 Luxemburg
-Marokko
-Mazedonien
-Moldau
 Niederlande*
 Norwegen
 Österreich
 Polen
 Portugal
-Rumänien
-Russland
 Schweden
 Schweiz
-Serbien und Montenegro
-Slowakei*
-Slowenien
 Spanien
-Tschechische Republik*
-Ukraine
+Tschechoslowakei*
 Ungarn*
-Vereinigtes Königreich*
 
-28. September
-5. April
 25. August
-1. September
-12. Mai
 1. Juli
 1. Dezember
-25. Juni
 28. Februar
 2. Februar
-27. Mai
+29. Juni
 3. Juni
-26. Juli
-23. November
-11. April
-12. Dezember
-7. Dezember
+28. Mai
 21. Juli
-11. Mai
-18. April
-14. Juli
 1. November
 5. Februar
 20. September
 6. Mai
 29. Dezember
-8. Juni
-28. April
 1. März
 20. Juni
-12. März
-28. Mai
-6. Juli
 22. November
-2. Juni
-1. Mai
+17. Juli
 19. Juli
-29. Juni
 
-In-Kraft-Treten
+*
 
-2000 B
-1993 B
+Inkrafttreten
+
 1960
-1993 N
-1995 B
 1981 B
 1969
-1996 B
 1979 B
 1960
-1988 B
+1968
 1963
-2001 B
-1992 N
-1996 B
-1994 B
-1995 B
+1971 B
 1970
-2001 B
-1997 N
-1998 B
 1963
 1976 B
 1973
 1975 B
 1967 B
-1994 B
-1994 B
 1974 B
 1972
-2001 N
-1993 N
-1992 N
 1972 B
-1993 N
-2000 B
+1986 B
 1979 B
-1968
 
-28. Oktober
-5. Mai
 29. Januar
-6. März
-12. Juni
 1. August
 1. Januar
-25. Juli
 28. März
 29. Januar
-27. Juni
+29. Juli
 29. Januar
-26. August
-8. Oktober
-11. Mai
-12. Januar
-7. Januar
+28. Juni
 21. August
-11. Juni
-17. September
-14. August
 29. Januar
 5. März
 20. Oktober
 6. Juni
 29. Januar
-8. Juli
-28. Mai
 1. April
 20. Juli
-27. April
-1. Januar
-25. Juni
 22. Dezember
-1. Januar
-1. Juni
+17. August
 19. August
-29. Juli
 
-2000
-1993
 1968
-1992
-1995
 1981
 1970
-1996
 1979
 1968
-1988
 1968
-2001
-1991
-1996
-1995
-1996
+1968
+1971
 1970
-2001
-1991
-1998
 1968
 1976
 1973
 1975
 1968
-1994
-1994
 1974
 1972
-1992
-1993
-1991
 1972
-1993
-2000
+1986
 1979
-1968
+
+Vorbehalte und Erklärungen siehe hiernach.
+
+Vorbehalte und Erklärungen
+Frankreich
+Siehe Unterzeichnungsprotokoll vom 30. September 1957 hievor.
+Grossbritannien
+Siehe Unterzeichnungsprotokoll vom 30. September 1957 hievor.
+Niederlande
+Das Übereinkommen gilt nur für das Königreich in Europa.
+Tschechoslowakei
+Gemäss Artikel 12 Absatz 1 erklärt die Tschechoslowakische Sozialistische Republik, dass sie sich durch Artikel 11 Absätze 2 und 3 des Übereinkommens nicht als
+gebunden betrachtet.
 
 11
 
@@ -615,29 +534,7 @@ In-Kraft-Treten
 
 Strassenverkehr
 
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Zypern
-
-19. April
-
-*
+Ungarn
+Ungarn betrachtet sich durch die Bestimmungen von Artikel 11 des Übereinkommens betreffend das obligatorische Schiedsverfahren als nicht gebunden.
 
 12
-
-In-Kraft-Treten
-
-2004 B
-
-19. Mai
-
-2004
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
