@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20010101-fr-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20010801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,42 +16,40 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 19 décembre 2000)
+du 20 décembre 1982 (Etat le 24 juillet 2001)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 mars 19811 sur l’assurance-accidents (loi, LAA);
-vu les articles 5, 3e alinéa, et 44 de la loi sur la surveillance des assurances2,
+vu les art. 5, al. 3, et 44 de la loi du 23 juin 1978 sur la surveillance des assurances2,
 arrête:
 
-Titre premier: Personnes assurées
+Titre 1
+
+Personnes assurées
+
 Art. 13
 
 Notion de travailleur
 
-Est réputé travailleur selon l’article premier, 1er alinéa, de la loi quiconque exerce
-une activité lucrative dépendante au sens de la législation fédérale sur l’assurancevieillesse et survivants (AVS).
+Est réputé travailleur selon l’art. 1, al. 1, de la loi quiconque exerce une activité lucrative dépendante au sens de la législation fédérale sur l’assurance-vieillesse et survivants (AVS).
 Art. 1a4
 
 Assurance obligatoire dans des cas spéciaux
 
-1
+1 Les personnes exerçant une activité chez un employeur aux fins de se préparer au
 
-Les personnes exerçant une activité chez un employeur aux fins de se préparer au
 choix d’une profession sont également assurées à titre obligatoire.
-
-2
-Les personnes détenues dans un établissement pénitentiaire, ou un établissement
+2 Les personnes détenues dans un établissement pénitentiaire, ou un établissement
 d’internement ou d’éducation au travail, ou encore dans une maison d’éducation ne
 sont assurées à titre obligatoire que pour le temps durant lequel elles sont occupées
 contre rémunération par des tiers, hors de l’établissement ou de la maison d’éducation.
-3
+3 Les personnes appartenant à une communauté religieuse ne sont assurées à titre
 
-Les personnes appartenant à une communauté religieuse ne sont assurées à titre
 obligatoire que pour le temps durant lequel elles sont occupées contre rémunération
 par des tiers, hors de la communauté.
-4
-Pour les personnes assurées visées aux 2e et 3e alinéas, les accidents qui se produisent sur le trajet qu’elles doivent emprunter pour se rendre au travail ou en revenir
-sont réputés accidents professionnels.
+4 Pour les personnes assurées visées aux al. 2 et 3, les accidents qui se produisent sur
+
+le trajet qu’elles doivent emprunter pour se rendre au travail ou en revenir sont réputés accidents professionnels.
 
 RO 1983 38
 1
@@ -77,23 +75,21 @@ Exceptions à l’obligation d’être assuré
 
 a.5 Les membres de la famille de l’employeur travaillant dans l’entreprise qui ne
 touchent pas de salaire en espèces et ne payent de cotisations à l’AVS) ou
-qui sont réputés de condition indépendante au sens de l’article premier, 2e
-alinéa, lettres a et b, de la loi fédérale du 20 juin 19526 sur les allocations
-familiales dans l’agriculture;
-b. à d....7
+qui sont réputés de condition indépendante au sens de l’art. 1, al. 2, let. a et
+b, de la loi fédérale du 20 juin 19526 sur les allocations familiales dans
+l’agriculture;
+b. à d. ...7
 e.8 Les agents de la Confédération soumis à l’assurance militaire conformément
-à l’article premier, 1er alinéa, lettre b, de la loi fédérale du 19 juin 19929 sur
-l’assurance militaire (LAM);
+à l’art. 1, al. 1, let. b, de la loi fédérale du 19 juin 19929 sur l’assurance militaire (LAM);
 f.10 Les membres de conseils d’administration qui ne sont pas occupés dans l’entreprise, pour cette activité;
 g.11 Les personnes qui vivent en concubinage et qui sont tenues à ce titre de
 payer des cotisations à l’AVS;
 h.12 Les personnes, telles que les membres de parlements, d’autorités ou de commissions, qui exercent sans contrat de service une activité dans l’intérêt public, pour cette activité.
-2
+2 Les personnes qui exercent une activité accessoire ou qui assument une charge ac-
 
-Les personnes qui exercent une activité accessoire ou qui assument une charge accessoire peuvent renoncer à être assurées spécialement pour cette activité, à condition que la rémunération qu’elles perçoivent n’excède pas le montant visé à l’article
-8bis du règlement du 31 octobre 194713 sur l’assurance-vieillesse et survivants. Une
-déclaration écrite dans ce sens, comprenant l’accord de l’employeur, doit être déposée par elles auprès de l’assureur compétent avant que l’assurance ne commence à
-produire ses effets.14
+cessoire peuvent renoncer à être assurées spécialement pour cette activité, à condition que la rémunération qu’elles perçoivent n’excède pas le montant visé à l’art. 8bis
+du règlement du 31 octobre 194713 sur l’assurance-vieillesse et survivants. Une déclaration écrite dans ce sens, comprenant l’accord de l’employeur, doit être déposée
+par elles auprès de l’assureur compétent avant que l’assurance ne commence à produire ses effets.14
 Art. 3
 
 Personnes bénéficiant de privilèges en vertu du droit international
@@ -149,13 +145,11 @@ obligations que la loi impose aux employeurs. La demande doit être présentée 
 tous les cas lorsque ces personnes sont des ressortissants suisses ou ont leur résidence permanente en Suisse. La demande peut aussi être présentée par un membre
 de mission diplomatique ou permanente ou de poste consulaire pour les personnes
 qui sont à son service privé et ne sont pas déjà assurées conformément à la loi.
-4 Lorsqu’une personne citée au 3e alinéa exerce en Suisse une activité salariée en vue
-
+4 Lorsqu’une personne citée à l’al. 3 exerce en Suisse une activité salariée en vue
 d’un gain personnel, elle est assurée conformément à la loi pour cette activité.
-5 Les fonctionnaires d’organisations internationales relevant du droit des gens et éta-
-
-blies en Suisse ne sont pas assurés. Sont assurées les personnes qui sont occupées
+5 Les fonctionnaires d’organisations internationales relevant du droit des gens et établies en Suisse ne sont pas assurés. Sont assurées les personnes qui sont occupées
 par une telle organisation dans la mesure où celle-ci ne leur accorde pas une protection équivalente contre les suites d’accidents et de maladies professionnelles.
+
 Art. 4
 
 Travailleurs détachés
@@ -211,7 +205,7 @@ Art. 7
 
 Fin de l’assurance à l’extinction du droit au salaire
 
-1 Sont réputés salaire, au sens de l’article 3, 2e alinéa, de la loi:
+1 Sont réputés salaire, au sens de l’art. 3, al. 2, de la loi:
 
 a.
 
@@ -234,16 +228,21 @@ a.19 Les indemnités versées en cas de résiliation des rapports de travail, lo
 fermeture ou de la fusion d’entreprise, ou dans des circonstances analogues;
 b.
 
-Art. 8
-
 Les rémunérations telles que gratifications, primes de Noël, participations au
 résultat de l’exploitation, actions distribuées au personnel, tantièmes et primes de fidélité ou d’ancienneté.
+
+Art. 8
+
 Prolongation de l’assurance par convention
 
 Les conventions individuelles ou collectives sur la prolongation de l’assurance contre les accidents non professionnels doivent être conclues avant l’expiration du rapport d’assurance.
 
-Titre deuxième: Objet de l’assurance
-Chapitre premier: Généralités
+Titre 2
+Chapitre 1
+
+Objet de l’assurance
+Généralités
+
 Art. 9
 
 Accidents et lésions corporelles assimilées
@@ -265,11 +264,10 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-2
-Pour autant qu’elles ne soient pas manifestement imputables à une maladie ou à
+2 Pour autant qu’elles ne soient pas manifestement imputables à une maladie ou à
+
 des phénomènes dégénératifs, les lésions corporelles suivantes, dont la liste est exhaustive, sont assimilées à un accident, même si elles ne sont pas causées par un
 facteur extérieur de caractère extraordinaire:20
-
 a.21 Les fractures;
 b.
 
@@ -296,11 +294,10 @@ h.
 
 Les lésions du tympan.
 
-3
+3 Les dommages non imputables à un accident qui sont causés aux structures posées
 
-Les dommages non imputables à un accident qui sont causés aux structures posées
-à la suite d’une maladie et qui remplacent, morphologiquement ou fonctionnellement, une partie du corps ne constituent pas des lésions corporelles au sens du 2e
-alinéa.23
+à la suite d’une maladie et qui remplacent, morphologiquement ou fonctionnellement, une partie du corps ne constituent pas des lésions corporelles au sens de
+l’al. 2.23
 Art. 10
 
 Autres lésions corporelles
@@ -313,16 +310,19 @@ Art. 1124
 Rechutes et séquelles tardives
 
 Les prestations d’assurance sont également versées en cas de rechutes et de séquelles
-tardives; les bénéficiaires de rentes d’invalidité doivent toutefois remplir les conditions posées à l’article 21 de la loi.
+tardives; les bénéficiaires de rentes d’invalidité doivent toutefois remplir les conditions posées à l’art. 21 de la loi.
 
-Chapitre 2: Accidents et maladies professionnelles
+Chapitre 2
+
+Accidents et maladies professionnelles
+
 Art. 12
 
 Accidents professionnels
 
-1 Sont notamment réputés professionnels au sens de l’article 7, 1er alinéa, de la loi
+1 Sont notamment réputés professionnels au sens de l’art. 7, al. 1, de la loi les acci-
 
-les accidents subis:
+dents subis:
 a.
 
 20
@@ -359,11 +359,9 @@ durant les loisirs;
 d.25 Pendant les trajets effectués par les assurés dans des véhicules de l’entreprise
 pour se rendre au travail ou en revenir, si le transport est organisé et financé
 par l’employeur.
-2 Le lieu de travail au sens de l’article 7, 1er alinéa, lettre b, de la loi, comprend, pour
+2 Le lieu de travail au sens de l’art. 7, al. 1, let. b, de la loi, comprend, pour les travailleurs agricoles, le domaine et tous les fonds qui s’y rattachent et, pour les travailleurs faisant ménage commun avec l’employeur, également les locaux servant au
+logement et à l’entretien.
 
-les travailleurs agricoles, le domaine et tous les fonds qui s’y rattachent et, pour les
-travailleurs faisant ménage commun avec l’employeur, également les locaux servant
-au logement et à l’entretien.
 Art. 13
 
 Travailleurs à temps partiel
@@ -372,30 +370,35 @@ Travailleurs à temps partiel
 
 par semaine sont également assurés contre les accidents non professionnels.26
 2 Pour les travailleurs à temps partiel dont la durée hebdomadaire de travail n’atteint
-
 pas le minimum susdit, les accidents subis pendant le trajet entre leur domicile et
 leur lieu de travail sont réputés accidents professionnels.27
+
 Art. 14
 
 Maladies professionnelles
 
-Les substances nocives et les maladies dues à certains travaux au sens de l’article 9,
-1er alinéa, de la loi, sont énumérées à l’annexe 1.
+Les substances nocives et les maladies dues à certains travaux au sens de l’art. 9,
+al. 1, de la loi, sont énumérées à l’annexe 1.
 
-Titre troisième: Prestations d’assurance
-Chapitre premier: Prestations pour soins et remboursement de frais
+Titre 3
+Chapitre1
+
+Prestations d’assurance
+Prestations pour soins et remboursement de frais
+
 Art. 15
 
 Traitement hospitalier
 
 1 L’assuré a droit au traitement, à la nourriture et au logement dans la division com-
 
-mune d’un établissement hospitalier (art. 68, 1er al.) avec lequel une convention sur
-la collaboration et les tarifs a été conclue.
+mune d’un établissement hospitalier (art. 68, al. 1) avec lequel une convention sur la
+collaboration et les tarifs a été conclue.
 2 Lorsque l’assuré entre dans une autre division que la division commune ou dans un
+
 autre établissement hospitalier, l’assureur prend à sa charge les frais qu’il aurait dû
-rembourser conformément au 1er alinéa pour le traitement dans la division commune
-ou dans l’établissement hospitalier le plus proche qui soit approprié.
+rembourser conformément à l’al. 1 pour le traitement dans la division commune ou
+dans l’établissement hospitalier le plus proche qui soit approprié.
 3 L’établissement hospitalier ne peut demander à l’assuré aucune avance pour le traitement en division commune.
 
 25
@@ -429,11 +432,10 @@ Art. 18
 
 Soins à domicile
 
-1
+1 L’assuré a droit aux soins à domicile prescrits par un médecin, à condition qu’ils
 
-L’assuré a droit aux soins à domicile prescrits par un médecin, à condition qu’ils
 soient donnés par une personne ou une organisation autorisées, conformément aux
-articles 49 et 51 de l’ordonnance du 27 juin 199528 sur l’assurance-maladie.29
+art. 49 et 51 de l’ordonnance du 27 juin 199528 sur l’assurance-maladie.29
 2 L’assureur peut, à titre exceptionnel, participer aux frais qui résultent des soins à
 domicile donnés par une personne non autorisée.
 
@@ -477,8 +479,12 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
-Chapitre 2: Prestations en espèces
-Section 1: Gain assuré
+Chapitre 2
+Section 1
+
+Prestations en espèces
+Gain assuré
+
 Art. 22
 
 En général
@@ -487,8 +493,8 @@ En général
 
 par jour.30
 2 Est réputé gain assuré le salaire déterminant au sens de la législation sur l’AVS,
-
 compte tenu des dérogations suivantes:
+
 a.
 
 Sont également assurés les salaires non soumis aux cotisations de l’AVS en
@@ -513,15 +519,13 @@ e.
 
 ...32
 
-3
+3 L’indemnité journalière est calculée sur la base du salaire que l’assuré a reçu en
 
-L’indemnité journalière est calculée sur la base du salaire que l’assuré a reçu en
 dernier lieu avant l’accident, y compris les éléments de salaire non encore perçus et
 auxquels il a droit.33
-3bis
-
-Si un assuré avait droit avant l’accident à une indemnité journalière conformément à la loi sur l’assurance-invalidité34, l’indemnité journalière correspond au
-moins au montant total de l’indemnité journalière allouée par l’assurance-invalidité.35
+3bis Si un assuré avait droit avant l’accident à une indemnité journalière conformément à la loi du 19 juin 1959 sur l’assurance-invalidité34, l’indemnité journalière
+correspond au moins au montant total de l’indemnité journalière allouée par
+l’assurance-invalidité.35
 4 Les rentes sont calculées sur la base du salaire que l’assuré a reçu d’un ou plusieurs employeurs durant l’année qui a précédé l’accident, y compris les éléments de
 salaire non encore perçus et auxquels il a droit. Si les rapports de travail ont duré
 moins d’une année, le salaire reçu au cours de cette période est converti en gain annuel. En cas d’activité de durée déterminée, la conversion se limite à la durée prévue.36
@@ -536,8 +540,8 @@ moins d’une année, le salaire reçu au cours de cette période est converti e
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 28 septembre 1998, en vigueur depuis le 1er janv.
-2000 (RO 1998 2588).
+Nouvelle teneur selon le ch. I de l’O du 28 septembre 1998, en vigueur depuis
+le 1er janv. 2000 (RO 1998 2588).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Abrogée par le ch. I de l’O du 21 oct. 1987 (RO 1987 1498).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -556,34 +560,34 @@ spéciaux
 
 1 Si, par suite de service militaire, de service civil, de service dans la protection ci-
 
-vile ou par suite d’accident, de maladie, de maternité ou de chômage partiel, l’assuré
-n’a reçu aucun salaire ou n’a touché qu’un salaire réduit, le gain pris en considération est celui qu’il aurait obtenu sans la survenance de ces éventualités.37
+vile ou par suite d’accident, de maladie, de maternité ou de réduction de l’horaire de
+travail, l’assuré n’a reçu aucun salaire ou n’a touché qu’un salaire réduit, le gain pris
+en considération est celui qu’il aurait obtenu sans la survenance de ces éventualités.37
 2 ...38
 3 Lorsque l’assuré n’exerce pas d’activité lucrative régulière ou lorsqu’il reçoit un
 salaire soumis à de fortes variations, il y a lieu de se fonder sur un salaire moyen
 équitable par jour.
-4 L’article 22, 3e alinéa, est applicable à l’assuré qui est victime d’un accident pendant son activité saisonnière. Si l’accident survient pendant la période où il ne travaille pas, le salaire qu’il a effectivement reçu au cours de l’année précédente doit
-être divisé par 365.
+4 L’art. 22, al. 3, est applicable à l’assuré qui est victime d’un accident pendant son
+activité saisonnière. Si l’accident survient pendant la période où il ne travaille pas, le
+salaire qu’il a effectivement reçu au cours de l’année précédente doit être divisé par
+365.
 5 Si l’assuré était au service de plus d’un employeur avant l’accident, il y a lieu de se
 fonder sur le total des salaires.
-6
+6 Pour les stagiaires, les volontaires et les personnes exerçant une activité aux fins de
 
-Pour les stagiaires, les volontaires et les personnes exerçant une activité aux fins de
 se préparer au choix d’une profession et pour les assurés exerçant une activité aux
 fins d’acquérir une formation dans des centres de réadaptation professionnelle pour
 personnes handicapées, il y a lieu de prendre en considération, si ces personnes ont
-20 ans révolus, un gain journalier d’au moins 20 pour cent du montant maximum du
-gain journalier assuré, et, d’au moins 10 pour cent, si elles n’ont pas 20 ans révolus.39
-7
+20 ans révolus, un gain journalier d’au moins 20 % du montant maximum du gain
+journalier assuré, et, d’au moins 10 %, si elles n’ont pas 20 ans révolus.39
+7 Le salaire déterminant doit être à nouveau fixé pour l’avenir au cas où le traitement
 
-Le salaire déterminant doit être à nouveau fixé pour l’avenir au cas où le traitement
 médical a duré au moins trois mois et où le salaire de l’assuré aurait été augmenté
-d’au moins 10 pour cent au cours de cette période.40
+d’au moins 10 % au cours de cette période.40
 8 Le salaire déterminant en cas de rechute est celui que l’assuré a reçu juste avant
-celle-ci; il ne saurait toutefois être inférieur à 10 pour cent du montant maximum du
-gain journalier assuré, sauf pour les bénéficiaires de rentes de l’assurance sociale.
-9
-Si les suites d’un événement assuré occasionnent un retard d’au moins six mois
+celle-ci; il ne saurait toutefois être inférieur à 10 % du montant maximum du gain
+journalier assuré, sauf pour les bénéficiaires de rentes de l’assurance sociale.
+9 Si les suites d’un événement assuré occasionnent un retard d’au moins six mois
 dans la formation professionnelle, une indemnité journalière partielle correspondant
 à la différence entre le gain alloué durant la formation et le gain minimum d’un travailleur spécialisé de la même branche sera accordée pour la durée du retard dans la
 formation, mais au plus pendant un an.41
@@ -594,8 +598,8 @@ formation, mais au plus pendant un an.41
 40
 41
 
-Nouvelle teneur selon l’appendice 3 ch. 7 de l’O du 11 sept. 1996 sur le service civil (RS
-824.01).
+Nouvelle teneur selon l’appendice 3 ch. 7 de l’O du 11 sept. 1996 sur le service civil
+(RS 824.01; RO 2001 1663).
 Abrogé par l’art. 11 de l’O du 24 janv. 1996 sur l’assurance-accidents des personnes au
 chômage (RS 837.171).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -615,8 +619,9 @@ Salaire déterminant pour les rentes dans les cas spéciaux
 1 Si, au cours de l’année qui précède l’accident, le salaire de l’assuré a été réduit par
 
 suite de service militaire, de service civil, de service de protection civile, ou par suite
-d’accident, de maladie, de maternité ou de chômage partiel, le gain assuré est celui
-que l’assuré aurait reçu sans la survenance de ces éventualités.42
+d’accident, de maladie, de maternité, de chômage ou de réduction de l’horaire de
+travail, le gain assuré est celui que l’assuré aurait reçu sans la survenance de ces
+éventualités.42
 2 Lorsque le droit à la rente naît plus de cinq ans après l’accident ou l’apparition de
 la maladie professionnelle, le salaire déterminant est celui que l’assuré aurait reçu,
 pendant l’année qui précède l’ouverture du droit à la rente, s’il n’avait pas été victime de l’accident ou de la maladie professionnelle, à condition toutefois que ce salaire soit plus élevé que celui qu’il touchait juste avant la survenance de l’accident
@@ -624,15 +629,18 @@ ou l’apparition de la maladie professionnelle.
 3 Si l’assuré suivait des cours de formation le jour de l’accident et touchait de ce fait
 un salaire inférieur au plein salaire de la même catégorie professionnelle, le gain assuré est déterminé, à partir du moment où il aurait terminé sa formation, d’après le
 plein salaire qu’il aurait reçu pendant l’année qui précède l’accident.
-4
-Lorsque le bénéficiaire d’une rente d’invalidité est victime d’un nouvel accident
+4 Lorsque le bénéficiaire d’une rente d’invalidité est victime d’un nouvel accident
+
 couvert par l’assurance qui aggrave son invalidité, le salaire déterminant pour le calcul de la nouvelle rente allouée pour les deux accidents est celui qu’il aurait reçu
 pendant l’année qui a précédé le dernier accident s’il n’avait pas subi auparavant un
 accident couvert par l’assurance. Si ce salaire est inférieur à celui qu’il touchait
 avant le premier accident couvert par l’assurance, le salaire supérieur est déterminant.43
 5 ...44
 
-Section 2: Indemnité journalière
+Section 2
+
+Indemnité journalière
+
 Art. 25
 
 Montant
@@ -640,10 +648,10 @@ Montant
 1 L’indemnité journalière est calculée conformément à l’annexe 2 et versée pour tous
 
 les jours, y compris les dimanches et jours fériés.45
-2...46
+2 ...46
 3 L’assurance-accidents verse l’intégralité de la prestation lorsque l’incapacité de
-travail d’un assuré au chômage est supérieure à 50 pour cent; elle verse la moitié de
-la prestation lorsque l’incapacité de travail est supérieure à 25 pour cent, mais infé-
+travail d’un assuré au chômage est supérieure à 50 %; elle verse la moitié de la
+prestation lorsque l’incapacité de travail est supérieure à 25 %, mais inférieure ou
 
 42
 43
@@ -653,8 +661,8 @@ la prestation lorsque l’incapacité de travail est supérieure à 25 pour cent
 
 10
 
-Nouvelle teneur selon l’appendice 3 ch. 7 de l’O du 11 sept. 1996 sur le service civil (RS
-824.01).
+Nouvelle teneur selon l’appendice 3 ch. 7 de l’O du 11 sept. 1996 sur le service civil
+(RS 824.01; RO 2001 1663).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -665,8 +673,8 @@ chômage (RS 837.171).
 
 Ordonnance
 
-rieure à 50 pour cent. Une incapacité de travail inférieure ou égale à 25 pour cent ne
-donne pas droit à l’indemnité journalière.47
+égale à 50 %. Une incapacité de travail inférieure ou égale à 25 % ne donne pas
+droit à l’indemnité journalière.47
 Art. 26
 
 Indemnité journalière et rentes de survivants
@@ -678,24 +686,27 @@ Art. 2748
 
 Déduction en cas de séjour hospitalier
 
-1
+1 L’indemnité journalière subit les déductions suivantes au titre de la participation
 
-L’indemnité journalière subit les déductions suivantes au titre de la participation
 aux frais d’entretien dans un établissement hospitalier:
 a.
 
-20 pour cent, mais au plus 20 francs, pour les personnes seules sans obligation d’entretien ou d’assistance;
+20 %, mais au plus 20 francs, pour les personnes seules sans obligation
+d’entretien ou d’assistance;
 
 b.
 
-10 pour cent, mais au plus 10 francs, pour les assurés mariés et pour les personnes seules qui ont des obligations d’entretien ou d’assistance, sous réserve du 2e alinéa.
+10 %, mais au plus 10 francs, pour les assurés mariés et pour les personnes
+seules qui ont des obligations d’entretien ou d’assistance, sous réserve de
+l’al. 2.
 
-2
-
-L’indemnité journalière ne subit aucune déduction pour les assurés mariés ou les
+2 L’indemnité journalière ne subit aucune déduction pour les assurés mariés ou les
 personnes seules ayant à leur charge des enfants mineurs ou qui font un apprentissage ou des études.
 
-Section 3: Rentes d’invalidité
+Section 3
+
+Rentes d’invalidité
+
 Art. 28
 
 Evaluation du degré de l’invalidité dans les cas spéciaux
@@ -706,11 +717,10 @@ suré soit d’entreprendre une formation professionnelle dont il prouve qu’el
 envisagée et conforme à ses aptitudes, soit d’achever une formation en cours, le revenu déterminant pour l’évaluation de l’invalidité est celui que l’assuré aurait pu
 réaliser dans la profession considérée s’il n’était pas invalide.
 2 Chez les assurés qui exercent simultanément plusieurs activités salariées, le degré
+
 d’invalidité est déterminé en fonction de l’incapacité subie dans l’ensemble de ces
 activités. Si en plus d’une activité salariée, l’assuré exerce une activité lucrative indépendante non assurée en vertu de la loi ou une activité non rémunérée, l’incapacité subie dans cette activité n’est pas prise en considération.
-3
-
-Si la capacité de travail de l’assuré était déjà réduite de manière durable avant l’accident par suite d’une atteinte à la santé non assurée, il y a lieu, pour évaluer
+3 Si la capacité de travail de l’assuré était déjà réduite de manière durable avant l’accident par suite d’une atteinte à la santé non assurée, il y a lieu, pour évaluer
 l’invalidité, de comparer le revenu que l’assuré aurait pu réaliser compte tenu de la
 
 47
@@ -718,8 +728,8 @@ l’invalidité, de comparer le revenu que l’assuré aurait pu réaliser compt
 48
 
 Abrogé par l’art. 11 de l’O du 24 janv. 1996 sur l’assurance-accidents des personnes au
-chômage (RS 837.171). Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998
-151).
+chômage (RS 837.171). Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997
+(RO 1998 151, 2001 1664).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 11
@@ -744,20 +754,20 @@ Invalidité due à la perte d’organes pairs
 y a lieu de déterminer le degré d’invalidité sans tenir compte du risque de perte de
 l’autre organe.
 3 Lorsque seule la perte du premier ou du second organe pair est couverte en vertu
-
 de la loi, le degré d’invalidité en cas de perte du deuxième organe est déterminé
 d’après le dommage total; l’assureur est tenu de verser des prestations pour celui-ci.
 Les prestations dues au titre d’une assurance-accidents, d’une assurance-maladie, ou
 par un tiers responsable pour la perte non assurée d’un organe pair, sont imputées
 sur la rente. Si de telles prestations sont encore à recouvrer, l’assuré doit céder ses
 droits à l’assureur tenu à verser des prestations. La réglementation spéciale en matière d’assurance militaire (art. 103 LAA) est réservée.
+
 Art. 3050
 
 Rente transitoire
 
-1
+1 Lorsqu’on ne peut plus attendre de la continuation du traitement médical une sen-
 
-Lorsqu’on ne peut plus attendre de la continuation du traitement médical une sensible amélioration de l’état de santé de l’assuré, mais que la décision de l’AI concernant la réadaptation professionnelle n’interviendra que plus tard, une rente sera provisoirement allouée dès la fin du traitement médical; cette rente est calculée sur la
+sible amélioration de l’état de santé de l’assuré, mais que la décision de l’AI concernant la réadaptation professionnelle n’interviendra que plus tard, une rente sera provisoirement allouée dès la fin du traitement médical; cette rente est calculée sur la
 base de l’incapacité de gain existant à ce moment-là. Le droit s’éteint:
 a.
 
@@ -771,9 +781,8 @@ c.
 
 Avec la fixation de la rente définitive.
 
-2
-Pour les assurés qui sont réadaptés professionnellement à l’étranger, la rente transitoire sera allouée jusqu’à l’achèvement de la réadaptation. Les prestations en espèces des assurances sociales étrangères sont prises en compte conformément à
-l’article 40 de la loi.
+2 Pour les assurés qui sont réadaptés professionnellement à l’étranger, la rente transitoire sera allouée jusqu’à l’achèvement de la réadaptation. Les prestations en espèces des assurances sociales étrangères sont prises en compte conformément à
+l’art. 40 de la loi.
 
 49
 50
@@ -795,16 +804,14 @@ Calcul des rentes complémentaires en général
 
 complémentaires et rentes pour enfants de l’AI sont aussi entièrement prises en
 compte pour le calcul de la rente complémentaire de l’assurance-accidents.
-2 Lors de la fixation de la base de calcul au sens de l’article 20, 2e alinéa, de la loi, le
-gain assuré est majoré d’un montant égal au pourcentage de l’allocation de renchérissement visée à l’article 34 de la loi applicable au moment où les rentes concourent
+2 Lors de la fixation de la base de calcul au sens de l’art. 20, al. 2, de la loi, le gain
+assuré est majoré d’un montant égal au pourcentage de l’allocation de renchérissement visée à l’art. 34 de la loi applicable au moment où les rentes concourent
 pour la première fois.
 3 Les allocations de renchérissement ne sont pas prises en compte pour le calcul des
-
 rentes complémentaires.
-4 Les rentes complémentaires sont soumises aux réductions selon les articles 36 à 39
+4 Les rentes complémentaires sont soumises aux réductions selon les art. 36 à 39 de
 
-de la loi. Les allocations de renchérissement sont calculées sur la base des rentes
-complémentaires réduites.
+la loi. Les allocations de renchérissement sont calculées sur la base des rentes complémentaires réduites.
 Art. 3252
 
 Calcul des rentes complémentaires dans des cas spéciaux
@@ -817,12 +824,11 @@ de l’AI qui correspond à l’activité obligatoirement assurée.
 
 de survivant de l’AVS, seule la différence entre la rente allouée avant l’accident et la
 nouvelle prestation est prise en compte pour le calcul de la rente complémentaire.
-Dans les cas prévus à l’article 24, 4e alinéa, la rente de l’AI est entièrement prise en
-compte.
+Dans les cas prévus à l’art. 24, al. 4, la rente de l’AI est entièrement prise en compte.
 3 Si, avant la survenance de l’invalidité, l’assuré était au bénéfice d’une rente de
-vieillesse de l’AVS, il y a lieu de prendre en compte pour la détermination de la limite de 90 pour cent au sens de l’article 20, 2e alinéa, de la loi, non seulement le
-gain assuré, mais également la rente de vieillesse jusqu’à concurrence du montant
-maximum du gain assuré.
+vieillesse de l’AVS, il y a lieu de prendre en compte pour la détermination de la limite de 90 % au sens de l’art. 20, al. 2, de la loi, non seulement le gain assuré, mais
+également la rente de vieillesse jusqu’à concurrence du montant maximum du gain
+assuré.
 
 Art. 3353
 
@@ -850,6 +856,10 @@ c.
 
 Le degré d’invalidité est modifié de manière importante (art. 22 LAA);
 
+d.
+
+Le gain assuré visé à l’art. 24, 3e alinéa, est modifié.
+
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3456).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3456).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3456).
@@ -858,20 +868,16 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3456).
 
 832.202
 
-d.
+Art. 34
 
 Assurance-accidents
-
-Le gain assuré visé à l’article 24, 3e alinéa, est modifié.
-
-Art. 34
 
 Revision de la rente d’invalidité
 
 1 Si la rente de l’AI est modifiée par suite de revision, la rente ou la rente complé-
 
 mentaire sera également revisée.
-2 Les articles 54 à 59 sont applicables par analogie.
+2 Les art. 54 à 59 sont applicables par analogie.
 
 Art. 35
 
@@ -883,11 +889,12 @@ rente dont le montant et la durée sont déterminés en fonction de la gravité 
 l’évolution du dommage ainsi que de l’état de santé de l’assuré au moment où l’indemnité est allouée, et en prévision du rétablissement de sa capacité de gain.
 2 L’indemnité en capital peut aussi être allouée lors d’une révision de rente.
 
-Section 4: Indemnité pour atteinte à l’intégrité
-Art. 36
-1 Une atteinte à l’intégrité est réputée durable lorsqu’il est prévisible qu’elle subsis-
+Section 4
 
-tera avec au moins la même gravité, pendant toute la vie. Elle est réputée importante
+Indemnité pour atteinte à l’intégrité
+
+Art. 36
+1 Une atteinte à l’intégrité est réputée durable lorsqu’il est prévisible qu’elle subsistera avec au moins la même gravité, pendant toute la vie. Elle est réputée importante
 lorsque l’intégrité physique ou mentale subit, indépendamment de la diminution de
 la capacité de gain, une altération évidente ou grave.
 2 L’indemnité pour atteinte à l’intégrité est calculée selon les directives figurant à
@@ -898,17 +905,24 @@ l’annexe 3.
 un ou plusieurs accidents, l’indemnité pour atteinte à l’intégrité est fixée d’après
 l’ensemble du dommage. L’indemnité totale ne peut dépasser le montant maximum
 du gain annuel assuré. Il est tenu compte, dans le taux d’indemnisation, des indemnités déjà reçues en vertu de la loi.
-4
+4 Il
 
-Il sera équitablement tenu compte des aggravations prévisibles de l’atteinte à l’intégrité. Une révision n’est possible qu’en cas exceptionnel, si l’aggravation est importante et n’était pas prévisible.54
+sera équitablement tenu compte des aggravations prévisibles de l’atteinte à
+l’intégrité. Une révision n’est possible qu’en cas exceptionnel, si l’aggravation est
+importante et n’était pas prévisible.54
 
-Section 5: Allocation pour impotent
+Section 5
+
+Allocation pour impotent
+
 Art. 37
 
 Naissance et extinction du droit à l’allocation
 
 Le droit à l’allocation pour impotent prend naissance le premier jour du mois durant
 lequel le bénéficiaire commence à remplir les conditions, mais au plus tôt lorsque
+s’ouvre le droit à la rente. Il s’éteint à la fin du mois pendant lequel le bénéficiaire
+cesse de remplir les conditions ou décède.
 
 54
 
@@ -920,15 +934,12 @@ Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-s’ouvre le droit à la rente. Il s’éteint à la fin du mois pendant lequel le bénéficiaire
-cesse de remplir les conditions ou décède.
 Art. 38
 
 Montant
 
-1 L’allocation pour impotent, qui est versée mensuellement,
+1 L’allocation pour impotent, qui est versée mensuellement, s’élève à six fois le
 
-s’élève à six fois le
 montant maximum du gain journalier assuré en cas d’impotence grave, à quatre fois
 si elle est moyenne et à deux fois si elle est de faible degré.
 2 L’impotence est grave lorsque l’assuré est entièrement impotent. Tel est le cas s’il
@@ -938,7 +949,8 @@ la vie et si son état nécessite, en outre, des soins permanents ou une surveil
 
 a.
 
-D’une aide régulière et importante d’autrui pour accomplir la plupart des actes ordinaires de la vie, ou
+D’une aide régulière et importante d’autrui pour accomplir la plupart des
+actes ordinaires de la vie, ou
 
 b.
 
@@ -971,31 +983,37 @@ tiers.
 
 5 Si l’impotence n’est que partiellement imputable à un accident, l’assureur peut réclamer à l’AVS ou à l’AI le montant de l’allocation pour impotent que ces assurances auraient dû verser à l’assuré si celui-ci n’avait pas subi un accident.
 
-Section 6: Rentes de survivants
+Section 6
+
+Rentes de survivants
+
 Art. 39
 
 Conjoint divorcé
 
-L’obligation de verser une pension alimentaire au conjoint divorcé, au sens de l’article 29, 4e alinéa, de la loi, doit résulter d’un jugement passé en force ou d’une convention de divorce approuvée par le juge.
-
-15
-
-832.202
-
+L’obligation de verser une pension alimentaire au conjoint divorcé, au sens de
+l’art. 29, al. 4, de la loi, doit résulter d’un jugement passé en force ou d’une convention de divorce approuvée par le juge.
 Art. 40
-
-Assurance-accidents
 
 Enfants recueillis
 
 1 Les enfants, dont les parents nourriciers assumaient gratuitement et de manière du-
 
 rable les frais d’entretien et d’éducation au moment de l’accident, sont assimilés aux
-enfants au sens de l’article 30, 1er alinéa, de la loi.
-2 Le droit à la rente s’éteint lorsque l’enfant recueilli retourne chez ses parents ou
-lorsque ceux-ci pourvoient à son entretien.
-3 Les enfants recueillis qui reçoivent déjà une rente n’ont pas droit à la rente découlant du décès ultérieur de leur père ou de leur mère.
+enfants au sens de l’art. 30, al. 1, de la loi.
 
+15
+
+832.202
+
+Assurance-accidents
+
+2 Le droit à la rente s’éteint lorsque l’enfant recueilli retourne chez ses parents ou
+
+lorsque ceux-ci pourvoient à son entretien.
+3 Les enfants recueillis qui reçoivent déjà une rente n’ont pas droit à la rente décou-
+
+lant du décès ultérieur de leur père ou de leur mère.
 Art. 4155
 
 Obligation alimentaire découlant du droit étranger
@@ -1015,9 +1033,9 @@ Calcul des rentes complémentaires
 1 Les rentes de veuves ou de veufs ainsi que les rentes d’orphelins de l’AVS sont en-
 
 tièrement prises en compte pour le calcul des rentes complémentaires.
-2 Si une rente supplémentaire d’orphelin de l’AVS est versée par suite d’un accident,
-seule la différence entre la rente allouée avant l’accident et la nouvelle prestation est
-prise en compte pour le calcul de la rente complémentaire.
+2 Si une rente supplémentaire d’orphelin de l’AVS est versée par suite d’un acci-
+
+dent, seule la différence entre la rente allouée avant l’accident et la nouvelle prestation est prise en compte pour le calcul de la rente complémentaire.
 3 Pour le calcul des rentes complémentaires d’orphelins de père et de mère, la
 somme des gains assurés des deux parents est prise en compte jusqu’à concurrence
 du montant maximum du gain assuré.
@@ -1026,9 +1044,11 @@ est augmentée ou si une rente de survivant de l’AVS succède à une rente de 
 seule la différence avec la rente antérieure est prise en compte pour le calcul de la
 rente complémentaire.
 5 Si l’assuré exerçait avant son décès une activité lucrative indépendante en plus de
-son activité salariée, il y a lieu de prendre en compte pour la détermination de la limite de 90 pour cent au sens de l’article 20, 2e alinéa, de la loi, non seulement le
-gain assuré, mais également le revenu de l’activité indépendante jusqu’à concurrence du montant maximum du gain assuré.
-6 Les articles 31, 3e et 4e alinéas, et 33, 2e alinéa, sont applicables.
+
+son activité salariée, il y a lieu de prendre en compte pour la détermination de la limite de 90 % au sens de l’art. 20, al. 2, de la loi, non seulement le gain assuré, mais
+également le revenu de l’activité indépendante jusqu’à concurrence du montant
+maximum du gain assuré.
+6 Les art. 31, al. 3 et 4, et 33, al. 2, sont applicables.
 
 55
 56
@@ -1042,7 +1062,10 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3456).
 
 Ordonnance
 
-Section 7: Adaptation des rentes au renchérissement
+Section 7
+
+Adaptation des rentes au renchérissement
+
 Art. 44
 
 Bases de calcul
@@ -1052,8 +1075,8 @@ Bases de calcul
 calcul des allocations de renchérissement.57
 2 Pour la première adaptation au renchérissement d’une rente née depuis l’entrée en
 vigueur de la loi ou depuis la dernière adaptation des rentes au renchérissement, la
-base de calcul est l’indice du mois de septembre de l’année où s’est produit l’accident, et dans les cas prévus à l’article 24, 2e alinéa, celui de l’année qui précède
-l’ouverture du droit à la rente.
+base de calcul est l’indice du mois de septembre de l’année où s’est produit l’accident, et dans les cas prévus à l’art. 24, al. 2, celui de l’année qui précède l’ouverture
+du droit à la rente.
 
 Art. 45
 
@@ -1061,18 +1084,27 @@ Renaissance du droit à la rente
 
 En cas de renaissance du droit à une rente, les allocations de renchérissement correspondent à celles qui devraient être versées si la rente avait été allouée sans interruption.
 
-Section 8: Rachat des rentes
+Section 8
+
+Rachat des rentes
+
 Art. 46
 1 Les rentes complémentaires ne peuvent être rachetées qu’avec le consentement de
+
 l’ayant droit et s’il est patent que ses intérêts sont sauvegardés à long terme.
-2 La valeur de rachat est calculée sur la base des normes comptables prescrites à l’article 89, 1er alinéa, de la loi.58 Il est tenu compte de la transformation de la rente en
-une rente complémentaire lorsque l’assuré atteindra l’âge donnant droit à la rente de
+2 La valeur de rachat est calculée sur la base des normes comptables prescrites à
+
+l’art. 89, al. 1, de la loi.58 Il est tenu compte de la transformation de la rente en une
+rente complémentaire lorsque l’assuré atteindra l’âge donnant droit à la rente de
 l’AVS.
 3 Pour la fixation d’une rente complémentaire en cas d’accident ultérieur, la rente ra-
 
 chetée est considérée comme maintenue.
 
-Chapitre 3: Réduction et refus des prestations d’assurance
+Chapitre 3
+
+Réduction et refus des prestations d’assurance
+
 Art. 47
 
 Concours de diverses causes de dommage
@@ -1098,8 +1130,8 @@ Assurance-accidents
 
 Accident causé par une faute
 
-Même s’il est prouvé que l’assuré entendait se mutiler ou se donner la mort, l’article
-37, 1er alinéa, de la loi n’est pas applicable si, au moment où il a agi, l’assuré était,
+Même s’il est prouvé que l’assuré entendait se mutiler ou se donner la mort,
+l’art. 37, al. 1, de la loi n’est pas applicable si, au moment où il a agi, l’assuré était,
 sans faute de sa part, totalement incapable de se comporter raisonnablement, ou si le
 suicide, la tentative de suicide ou l’automutilation est la conséquence évidente d’un
 accident couvert par l’assurance.
@@ -1119,8 +1151,8 @@ b.
 Participation à des actes de guerre ou à des actes de terrorisme ou de banditisme.
 
 2 Les prestations en espèces sont réduites au moins de moitié en cas d’accident non
-professionnel survenu dans les circonstances suivantes:
 
+professionnel survenu dans les circonstances suivantes:
 a.
 
 Participation à une rixe ou à une bagarre, à moins que l’assuré ait été blessé
@@ -1171,17 +1203,23 @@ Ordonnance
 pourrait réaliser s’il n’avait pas subi de dommage. Le revenu effectivement réalisé
 est pris en compte.61
 4 L’assureur peut renoncer totalement ou partiellement à la réduction dans les cas
-
 pénibles.
 
-Chapitre 4: Subrogation
+Chapitre 4
+
+Subrogation
+
 Art. 52
 En cas de concours d’actions récursoires, les différentes assurances sociales sont
 créancières solidaires et sont astreintes à compensation mutuelle au prorata des
 prestations qu’elles doivent allouer.
 
-Chapitre 5: Fixation et allocation des prestations
-Section 1: Constatation de l’accident
+Chapitre 5
+Section 1
+
+Fixation et allocation des prestations
+Constatation de l’accident
+
 Art. 53
 
 Déclaration d’accident
@@ -1322,19 +1360,22 @@ de mieux établir les faits déterminant le droit aux prestations. Est notamment
 mesure analogue le prélèvement musculaire destiné à déterminer le taux d’alcoolémie.
 2 L’autopsie ne peut être pratiquée si les proches parents s’y opposent ou si elle est
 contraire à une volonté qu’avait exprimée le défunt. Sont réputés proches parents,
-pour les personnes mariées, le conjoint et, pour les personnes non mariées ou veuves, les parents ou les enfants majeurs.65 Le moment de l’autopsie doit être choisi de
-telle sorte que les proches parents aient, dans des conditions normales, la possibilité
-de faire opposition, sans que le résultat de l’autopsie soit mis en cause.
+pour les personnes mariées, le conjoint et, pour les personnes non mariées ou
+veuves, les parents ou les enfants majeurs.65 Le moment de l’autopsie doit être choisi de telle sorte que les proches parents aient, dans des conditions normales, la possibilité de faire opposition, sans que le résultat de l’autopsie soit mis en cause.
 
-Section 2: Allocation des prestations
+Section 2
+
+Allocation des prestations
+
 Art. 61
 
 Traitement et mesure de réadaptation exigibles
 
-1 Si l’assuré se soustrait à un traitement ou à une mesure de réadaptation auxquels on
+1 Si l’assuré se soustrait à un traitement ou à une mesure de réadaptation auxquels
 
-peut raisonnablement exiger qu’il se soumette, il doit être informé par écrit des conséquences juridiques de son refus et un délai raisonnable de réflexion doit lui être
-imparti.
+on peut raisonnablement exiger qu’il se soumette, il doit être informé par écrit des
+conséquences juridiques de son refus et un délai raisonnable de réflexion doit lui
+être imparti.
 2 Si l’assuré refuse, sans motifs suffisants, de se soumettre à une mesure médicale ou
 de réadaptation raisonnablement exigible, il n’a droit qu’aux prestations qui auraient
 probablement dû être allouées si ladite mesure avait produit le résultat escompté.
@@ -1358,11 +1399,9 @@ Assurance-accidents
 
 Versement des rentes
 
-1
+1 Les ordres de paiement des rentes et des allocations pour impotent sont donnés au
 
-Les ordres de paiement des rentes et des allocations pour impotent sont donnés au
 plus tard le premier jour ouvrable du mois pour lequel la prestation est due.66
-
 2 Si le montant d’une rente de survivant ne peut être fixé dans le mois qui suit le dé-
 
 cès de l’assuré, l’assureur verse, au besoin, des prestations provisoires, qui seront
@@ -1419,7 +1458,10 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-Section 3: Arriérés et répétition de prestations
+Section 3
+
+Arriérés et répétition de prestations
+
 Art. 66
 
 Arriérés
@@ -1433,26 +1475,26 @@ Art. 67
 
 Répétition de prestations
 
-1 Sont astreints à restitution le bénéficiaire de prestations indûment touchées, ses
+1 Sont astreints à restitution le bénéficiaire de prestations indûment touchées, ses hé-
 
-héritiers, ainsi que les tiers ou autorités auxquels elles ont été versées en vertu de
-l’article 63.
+ritiers, ainsi que les tiers ou autorités auxquels elles ont été versées en vertu de
+l’art. 63.
 2 L’assuré n’est pas astreint à restitution lorsqu’un autre assureur doit allouer les
 prestations. Dans ce cas, la créance en restitution est adressée à cet autre assureur.68
 3 Lorsque l’assuré astreint à restitution ou son représentant légal pouvait supposer en
 toute bonne foi qu’il avait reçu les prestations à bon droit, l’assureur doit renoncer à
 tout ou partie de la restitution si elle met l’intéressé dans une situation difficile.69
-Les autorités qui ont reçu les prestations en vertu de l’article 63 ne peuvent se prévaloir d’une telle situation.
+Les autorités qui ont reçu les prestations en vertu de l’art. 63 ne peuvent se prévaloir
+d’une telle situation.
 4 Dans la décision de restitution, l’assureur signale la possibilité d’une remise. Celleci est accordée à la demande écrite de la personne astreinte à restitution. La demande
-dûment motivée doit être accompagnée des pièces nécessaires et déposée dans les 30
-jours à compter de la notification de la décision de restitution.
+dûment motivée doit être accompagnée des pièces nécessaires et déposée dans les
+30 jours à compter de la notification de la décision de restitution.
 5 L’assureur peut renoncer de lui-même à tout ou partie de la restitution, lorsque les
-conditions prévues au 3e alinéa sont manifestement remplies.
+conditions prévues à l’al. 3 sont manifestement remplies.
 
-Titre quatrième:
-Droit régissant les activités dans le domaine médical
-et les tarifs
-Chapitre premier:
+Titre 4
+Droit régissant les activités dans le domaine médical et les tarifs
+Chapitre 1
 Personnes exerçant une activité dans le domaine médical
 et établissements hospitaliers
 Art. 68
@@ -1463,6 +1505,7 @@ Etablissements hospitaliers et de cure
 
 de ceux-ci qui, placés sous direction médicale permanente et disposant d’un personnel soignant spécialement formé et d’installations médicales appropriées, servent au
 traitement hospitalier de maladies et de suites d’accidents.
+
 68
 69
 
@@ -1477,19 +1520,23 @@ Assurance-accidents
 
 2 Sont réputées établissements de cure les institutions qui, placées sous direction
 médicale et disposant d’un personnel spécialement formé et d’installations appropriées, servent au traitement complémentaire et à la réadaptation médicale.
-3 L’assuré peut, dans les limites des articles 48 et 54 de la loi, choisir librement l’un
-des établissements hospitaliers et de cure avec lesquels une convention sur la collaboration et les tarifs a été passée.
+3 L’assuré peut, dans les limites des art. 48 et 54 de la loi, choisir librement l’un des
+établissements hospitaliers et de cure avec lesquels une convention sur la collaboration et les tarifs a été passée.
 
 Art. 6970
 
 Chiropraticiens, personnel paramédical et laboratoires
 
-Les articles 44, et 46 à 54 de l’ordonnance du 27 juin 199571 sur l’assurance-maladie s’appliquent également au droit des chiropraticiens, des personnes prodiguant
-des soins sur prescription médicale et des organisations qui les emploient (personnel
-paramédical) et des laboratoires de pratiquer à la charge de l’assurance-accidents.72
-Le département peut désigner d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale, peuvent être exercées à la charge de l’assurance-accidents.
+Les art. 44, et 46 à 54 de l’ordonnance du 27 juin 199571 sur l’assurance-maladie
+s’appliquent également au droit des chiropraticiens, des personnes prodiguant des
+soins sur prescription médicale et des organisations qui les emploient (personnel paramédical) et des laboratoires de pratiquer à la charge de l’assurance-accidents.72 Le
+département peut désigner d’autres professions paramédicales qui, dans les limites
+d’une autorisation cantonale, peuvent être exercées à la charge de l’assurance-accidents.
 
-Chapitre 1a:73 Facturation
+Chapitre 1a73
+
+Facturation
+
 Art. 69a
 1 Les fournisseurs de prestations doivent indiquer dans leurs factures:
 
@@ -1509,7 +1556,10 @@ le diagnostic.
 
 distinguées des autres prestations dans la facture.
 
-Chapitre 2: Collaboration et tarifs
+Chapitre 2
+
+Collaboration et tarifs
+
 Art. 70
 
 Conventions
@@ -1518,7 +1568,6 @@ Conventions
 
 assureurs et les médecins, dentistes, chiropraticiens et membres du personnel paramédical, doivent avoir une portée nationale.
 2 ...74
-
 70
 71
 72
@@ -1531,7 +1580,7 @@ Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’as
 en vigueur depuis le 1er janv. 1996 (RS 832.102).
 RS 832.102
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Introduit par le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2913).
 Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
@@ -1546,30 +1595,39 @@ Art. 71
 
 Coordination des tarifs
 
-1 Les tarifs prévus à l’article 70, 1er alinéa, doivent être aménagés selon des principes
+1 Les tarifs prévus à l’art. 70, al. 1, doivent être aménagés selon des principes qui
 
-qui peuvent être appliqués également dans d’autres branches des assurances sociales. Le département peut édicter des directives.
+peuvent être appliqués également dans d’autres branches des assurances sociales. Le
+département peut édicter des directives.
 2 Les assureurs remboursent les médicaments, les spécialités pharmaceutiques et les
-analyses de laboratoire d’après les listes qui ont été établies conformément à l’article
-52, 1er alinéa, de la loi fédérale sur l’assurance-maladie76 (LAMal).77
+analyses de laboratoire d’après les listes qui ont été établies conformément à
+l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie76 (LAMal).77
 3 Le département peut établir un tarif pour le remboursement des moyens et appa-
 
 reils servant à la guérison.
 
-Titre cinquième: Organisation
-Chapitre premier: Assureurs
-Section 1: Devoir d’information
+Titre 5
+Chapitre 1
+Section 1
+
+Organisation
+Assureurs
+Devoir d’information
+
 Art. 72
 Les assureurs veillent à ce que les employeurs soient suffisamment informés sur la
 pratique de l’assurance-accidents. Les employeurs doivent transmettre ces informations à leur personnel.
 
-Section 2: Caisse nationale suisse d’assurance en cas d’accidents
+Section 2
+
+Caisse nationale suisse d’assurance en cas d’accidents
+
 Art. 73
 
 Entreprises du bâtiment, d’installations et de pose de conduites
 
 Sont réputées entreprises de l’industrie du bâtiment, d’installations et de pose de
-conduites au sens de l’article 66, 1er alinéa, lettre b, de la loi, celles qui ont pour objet:
+conduites au sens de l’art. 66, al. 1, let. b, de la loi, celles qui ont pour objet:
 
 75
 76
@@ -1617,8 +1675,8 @@ Entreprises exploitant des composantes de l’écorce terrestre
 
 1 Sont également réputées entreprises ayant pour activité l’exploitation de compo-
 
-santes de l’écorce terrestre au sens de l’article 66, 1er alinéa, lettre c, de la loi, celles
-qui ont pour objet la prospection ou l’étude de l’écorce terrestre.
+santes de l’écorce terrestre au sens de l’art. 66, al. 1, let. c, de la loi, celles qui ont
+pour objet la prospection ou l’étude de l’écorce terrestre.
 2 Sont réputés composantes de l’écorce terrestre tous les éléments présents dans des
 dépôts naturels, en particulier la roche, le gravier, le sable, le minerai, les minéraux,
 la glaise, le pétrole, le gaz naturel, l’eau, le sel, le charbon et la tourbe.
@@ -1627,29 +1685,29 @@ Art. 75
 
 Exploitations forestières
 
-1 Ne sont pas réputées exploitations forestières au sens de l’article 66, 1er alinéa, let-
+1 Ne sont pas réputées exploitations forestières au sens de l’art. 66, al. 1, let. d, de la
 
-tre d, de la loi, les entreprises agricoles qui exécutent des travaux forestiers en utilisant la main-d’oeuvre et les moyens de l’exploitation agricole.
-2 Sont réputés travaux forestiers tous ceux qui ont trait à l’aménagement, à l’entretien et à l’exploitation de forêts publiques ou privées, en particulier la construction
+loi, les entreprises agricoles qui exécutent des travaux forestiers en utilisant la maind’oeuvre et les moyens de l’exploitation agricole.
+2 Sont réputés travaux forestiers tous ceux qui ont trait à l’aménagement, à l’entre-
+
+tien et à l’exploitation de forêts publiques ou privées, en particulier la construction
 et l’entretien de routes, chemins et ouvrages forestiers, les travaux d’irrigation ou
 d’assèchement, ainsi que la surveillance des forêts.
-
 Art. 76
 
 Entreprises travaillant des matériaux
 
-1 Sont également réputées entreprises travaillant des matériaux au sens de l’article
+1 Sont également réputées entreprises travaillant des matériaux au sens de l’art. 66,
 
-66, 1er alinéa, lettre e, de la loi, celles qui transforment des granulés, des poudres ou
-des liquides en produits synthétiques.
+al. 1, let. e, de la loi, celles qui transforment des granulés, des poudres ou des liquides en produits synthétiques.
 2 La récupération et la transformation d’un matériau sont assimilées à son traitement.
 
 Art. 77
 
 Production, utilisation ou dépôt de matières dangereuses
 
-Sont réputés entreprises qui produisent, emploient en grande quantité ou ont en dépôt en grande quantité des matières dangereuses au sens de l’article 66, 1er alinéa,
-lettre f, de la loi:
+Sont réputés entreprises qui produisent, emploient en grande quantité ou ont en dépôt en grande quantité des matières dangereuses au sens de l’art. 66, al. 1, let. f, de
+la loi:
 
 26
 
@@ -1661,7 +1719,7 @@ les entreposent ou les transportent en grande quantité;
 
 b.
 
-Les entreprises qui produisent des substances nocives mentionnées à l’annexe 1, conformément à l’article 14, et celles qui les utilisent, les entreposent
+Les entreprises qui produisent des substances nocives mentionnées à l’annexe 1, conformément à l’art. 14, et celles qui les utilisent, les entreposent
 ou les transportent en grande quantité;
 
 c.
@@ -1708,10 +1766,10 @@ Les cinémas et ateliers de prises de vues cinématographiques.
 
 Art. 78
 
-Entreprises de communications, de transports et entreprises rattachées
+Entreprises de communications, de transports et entreprises
+rattachées
 
-Sont réputés entreprises de communications et de transports et entreprises en relation directe avec l’industrie des transports au sens de l’article 66, 1er alinéa, lettre g,
-de la loi:
+Sont réputés entreprises de communications et de transports et entreprises en relation directe avec l’industrie des transports au sens de l’art. 66, al. 1, let. g, de la loi:
 a.
 
 Les entreprises de transports par terre, par eau ou par air;
@@ -1747,14 +1805,15 @@ Art. 79
 
 Entreprises commerciales
 
-1 Sont réputées pondéreuses au sens de l’article 66, 1er alinéa, lettre h, de la loi, les
+1 Sont réputées pondéreuses au sens de l’art. 66, al. 1, let. h, de la loi, les marchandi-
 
-marchandises qui, en pièces détachées ou en emballage, pèsent au moins 50 kilogrammes ainsi que les marchandises en vrac; les liquides sont réputés pondéreux
-lorsqu’ils sont stockés dans des récipients qui, une fois remplis, pèsent au moins 50
-kilogrammes.
+ses qui, en pièces détachées ou en emballage, pèsent au moins 50 kilogrammes ainsi
+que les marchandises en vrac; les liquides sont réputés pondéreux lorsqu’ils sont
+stockés dans des récipients qui, une fois remplis, pèsent au moins 50 kilogrammes.
 2 Est réputé grande quantité, le dépôt permanent de marchandises pondéreuses pour
 un poids total d’au moins 20 tonnes.
 3 Sont notamment réputés machines les monte-charge, les élévateurs, les grues, les
+
 treuils et les installations de transport.
 
 27
@@ -1767,9 +1826,9 @@ Assurance-accidents
 
 Abattoirs employant des machines
 
-1 Sont réputés abattoirs au sens de l’article 66, 1er alinéa, lettre i, de la loi, les abat-
+1 Sont réputés abattoirs au sens de l’art. 66, al. 1, let. i, de la loi, les abattoirs publics
 
-toirs publics et privés ainsi que les abattoirs de boucheries sans magasin de vente.
+et privés ainsi que les abattoirs de boucheries sans magasin de vente.
 2 L’activité de la CNA ne s’étend aux boucheries avec magasin de vente et abattoir
 que si l’abattage du bétail se répartit sur plus de trois jours par semaine et nécessite
 plus de 27 heures au total.78
@@ -1781,9 +1840,9 @@ Art. 81
 
 Fabrication de boissons
 
-Sont également réputés entreprises qui fabriquent des boissons au sens de l’article
-66, 1er alinéa, lettre k, de la loi, les entreprises pratiquant le commerce de boissons
-en gros, ainsi que les dépôts de boissons liés à des entreprises de transports.
+Sont également réputés entreprises qui fabriquent des boissons au sens de l’art. 66,
+al. 1, let. k, de la loi, les entreprises pratiquant le commerce de boissons en gros,
+ainsi que les dépôts de boissons liés à des entreprises de transports.
 Art. 82
 
 Distribution d’électricité, de gaz ou d’eau, enlèvement des ordures
@@ -1792,24 +1851,23 @@ et épuration des eaux
 1 La distribution d’électricité comprend la production, la transformation et la fourniture de l’énergie électrique.
 2 La distribution de gaz comprend la production, le stockage et la fourniture du gaz.
 3 La distribution d’eau comprend le captage, le traitement et la fourniture de l’eau.
-4 Sont également réputées entreprises d’enlèvement des ordures au sens de l’article
-66, 1er alinéa, lettre l, de la loi, les entreprises qui éliminent ou traitent les ordures
-ainsi que les entreprises de chauffage à distance qui leur sont rattachées.
+4 Sont également réputées entreprises d’enlèvement des ordures au sens de l’art. 66,
 
+al. 1, let. l, de la loi, les entreprises qui éliminent ou traitent les ordures ainsi que les
+entreprises de chauffage à distance qui leur sont rattachées.
 Art. 83
 
 Organisations chargées de tâches de surveillance
 
-Sont également réputées entreprises de surveillance des travaux au sens de l’article
-66, 1er alinéa, lettre m, de la loi, les organisations auxquelles la CNA a confié par
-contrat des tâches spéciales en matière de prévention des accidents ou des maladies
-professionnels.
+Sont également réputées entreprises de surveillance des travaux au sens de l’art. 66,
+al. 1, lettre m, de la loi, les organisations auxquelles la CNA a confié par contrat des
+tâches spéciales en matière de prévention des accidents ou des maladies professionnels.
 Art. 84
 
 Ecoles de métiers et ateliers protégés
 
-Sont réputés écoles de métiers et ateliers protégés au sens de l’article 66, 1er alinéa,
-lettre n, de la loi:79
+Sont réputés écoles de métiers et ateliers protégés au sens de l’art. 66, al. 1, lettre n,
+de la loi:79
 a.
 
 78
@@ -1817,7 +1875,8 @@ a.
 
 28
 
-Les écoles de métiers pour l’apprentissage des professions désignées à l’article 66, 1er alinéa, lettres b à m, de la loi; l’assurance couvre non seulement
+Les écoles de métiers pour l’apprentissage des professions désignées à
+l’art. 66, al. 1, let. b à m, de la loi; l’assurance couvre non seulement les ap-
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -1826,8 +1885,8 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-les apprentis et les participants aux cours, mais également les enseignants et
-les autres membres du personnel;
+prentis et les participants aux cours, mais également les enseignants et les
+autres membres du personnel;
 b.
 
 Les ateliers pour invalides et les ateliers de réadaptation; l’assurance couvre
@@ -1837,43 +1896,53 @@ Art. 85
 
 Entreprises de travail temporaire
 
-Les entreprises de travail temporaire au sens de l’article 66, 1er alinéa, lettre o, de la
-loi, comprennent leur propre personnel ainsi que celui dont elles louent les services
-à autrui.
+Les entreprises de travail temporaire au sens de l’art. 66, al. 1, let. o, de la loi, comprennent leur propre personnel ainsi que celui dont elles louent les services à autrui.
 Art. 8680
 
 Entreprises et établissements de la Confédération
 
-Sont également visés par l’article 66, 1er alinéa, lettre p, de la loi, les tribunaux fédéraux et les institutions affiliées à la Caisse fédérale d’assurance.
+Sont également visés par l’art. 66, al. 1, let. p, de la loi, les tribunaux fédéraux et les
+institutions affiliées à la Caisse fédérale d’assurance.
 Art. 87
 
 Services des administrations publiques
 
-Sont également réputées administrations publiques au sens de l’article 66, 1er alinéa,
-lettre q, de la loi, les administrations des districts et cercles.
+Sont également réputées administrations publiques au sens de l’art. 66, al. 1, let. q,
+de la loi, les administrations des districts et cercles.
 Art. 88
 
 Entreprises auxiliaires, accessoires et mixtes
 
 1 L’activité de la CNA s’étend également aux entreprises auxiliaires ou accessoires
 
-qui sont techniquement liées à une des entreprises principales visées à l’article 66,
-1er alinéa, de la loi. Si l’entreprise principale n’entre pas dans le domaine d’activité
-de la CNA, les travailleurs des entreprises auxiliaires ou accessoires doivent également être assurés auprès d’un assureur désigné à l’article 68 de la loi.
+qui sont techniquement liées à une des entreprises principales visées à l’art. 66, al. 1,
+de la loi. Si l’entreprise principale n’entre pas dans le domaine d’activité de la CNA,
+les travailleurs des entreprises auxiliaires ou accessoires doivent également être assurés auprès d’un assureur désigné à l’art. 68 de la loi.
 2 Il y a entreprise mixte lorsque plusieurs unités d’entreprises appartenant au même
 
 employeur n’ont aucun lien technique entre elles. Les unités de telles entreprises qui
-remplissent les conditions de l’article 66, 1er alinéa, de la loi, doivent être assurées
-par la CNA.
+remplissent les conditions de l’art. 66, al. 1, de la loi, doivent être assurées par la
+CNA.
 Art. 89
 
 Travail à son propre compte
 
-Sont réputés travaux à son propre compte au sens de l’article 66, 2e alinéa, lettre d,
-de la loi, les travaux effectués pour ses propres besoins et dont l’exécution, compte
-non tenu de la collaboration de l’employeur, exigera probablement au moins 500
-heures de travail. Celui qui exécute de tels travaux doit déclarer ses travailleurs à la CNA.
+Sont réputés travaux à son propre compte au sens de l’art. 66, al. 2, let. d, de la loi,
+les travaux effectués pour ses propres besoins et dont l’exécution, compte non tenu
+de la collaboration de l’employeur, exigera probablement au moins 500 heures de
+travail. Celui qui exécute de tels travaux doit déclarer ses travailleurs à la CNA.
 
+Section 3
+
+Autres assureurs
+
+Art. 90
+
+Enregistrement
+
+1 Les assureurs désignés à l’art. 68 de la loi ne peuvent participer à la gestion de
+
+l’assurance-accidents qu’à partir du début d’une année civile. A cette fin, ils doivent,
 80
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -1884,14 +1953,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
-Section 3: Autres assureurs
-Art. 90
-
-Enregistrement
-
-1 Les assureurs désignés à l’article 68 de la loi ne peuvent participer à la gestion de
-
-l’assurance-accidents qu’à partir du début d’une année civile. A cette fin, ils doivent,
 jusqu’au 30 juin de l’année précédente, présenter une demande d’enregistrement à
 l’office fédéral.
 2 La demande d’enregistrement doit être déposée par écrit et en trois exemplaires.
@@ -1907,29 +1968,35 @@ b.
 Pour les caisses publiques d’assurance-accidents: les textes légaux et les règlements, avec indication des modifications projetées en vue de la gestion de
 l’assurance conformément à la loi;
 
-c.81 pour les caisses-maladie au sens de la loi sur l’assurance-maladie82: les dispositions statutaires et réglementaires qui concernent l’assurance-accidents,
-avec indication des modifications projetées en vue de la gestion de l’assurance conformément à la loi ainsi qu’un original de l’accord réglant leur collaboration avec un autre assureur au sens de l’article 70, 2e alinéa, de la loi.
+c.81 pour les caisses-maladie au sens de la loi du 18 mars 1994 sur l’assurancemaladie82: les dispositions statutaires et réglementaires qui concernent
+l’assurance-accidents, avec indication des modifications projetées en vue de
+la gestion de l’assurance conformément à la loi ainsi qu’un original de
+l’accord réglant leur collaboration avec un autre assureur au sens de l’art.
+70, al. 2, de la loi.
 3 L’office fédéral examine si les conditions fixées sont remplies et si le requérant est
 
 en mesure de gérer l’assurance conformément à la loi. Il notifie au requérant, par
 une décision, l’inscription au registre ou le rejet de la demande.
 4 L’office fédéral publie la liste des assureurs inscrits au registre.83 Celle-ci mentionne également les assureurs avec lesquels les caisses-maladie ont passé un accord
-réglant leur collaboration (art. 70, 2e al., LAA).
-5 Par l’enregistrement, les assureurs s’engagent à gérer l’assurance-accidents conformément à la loi. Tout changement de structure qui remet en cause l’accomplissement
-de cette tâche doit être communiqué sans retard à l’office fédéral.
+réglant leur collaboration (art. 70, al. 2, LAA).
+5 Par l’enregistrement, les assureurs s’engagent à gérer l’assurance-accidents confor-
 
+mément à la loi. Tout changement de structure qui remet en cause l’accomplissement
+de cette tâche doit être communiqué sans retard à l’office fédéral.
 Art. 91
 
 Rapport
 
-Pour chaque année, les assureurs inscrits au registre doivent remettre à l’office fédéral jusqu’au 30 juin de l’année suivante le rapport et les comptes prévus à l’article
-109. Les institutions privées d’assurance adressent en outre un double de ces documents à l’Office fédéral des assurances privées.
+Pour chaque année, les assureurs inscrits au registre doivent remettre à l’office fédéral jusqu’au 30 juin de l’année suivante le rapport et les comptes prévus à l’art. 109.
+Les institutions privées d’assurance adressent en outre un double de ces documents à
+l’Office fédéral des assurances privées.
 Art. 92
 
 Choix de l’assureur
 
 Le choix d’une caisse-maladie implique celui de l’assureur avec lequel celle-ci a
-passé un accord au sens de l’article 70, 2e alinéa, de la loi.
+passé un accord au sens de l’art. 70, al. 2, de la loi.
+
 81
 82
 83
@@ -1949,12 +2016,15 @@ Art. 93
 
 Contrat-type
 
-1 Les assureurs désignés à l’article 68 de la loi établissent en commun un contrat-
+1 Les assureurs désignés à l’art. 68 de la loi établissent en commun un contrat-type
 
-type contenant les clauses qui doivent obligatoirement figurer dans tout contrat d’assurance. Ils soumettent le contrat-type à l’approbation du département.
+contenant les clauses qui doivent obligatoirement figurer dans tout contrat d’assurance. Ils soumettent le contrat-type à l’approbation du département.
 2 En l’absence d’un contrat-type suffisant, le département édicte les prescriptions nécessaires.
 
-Section 4: Caisse supplétive
+Section 4
+
+Caisse supplétive
+
 Art. 94
 
 Couverture des frais
@@ -1962,7 +2032,7 @@ Couverture des frais
 La Caisse supplétive détermine dans un règlement l’obligation faite aux différents
 assureurs de verser des contributions. Elle fixe annuellement le montant de celles-ci.
 Si un assureur conteste le montant exigé de lui, la caisse supplétive statue par une
-décision au sens de l’article 99 de la loi.
+décision au sens de l’art. 99 de la loi.
 Art. 95
 
 Attribution à un assureur
@@ -1971,21 +2041,23 @@ Attribution à un assureur
 
 ce que les risques soient équitablement répartis et prend en considération les intérêts
 de l’employeur et des travailleurs intéressés.
-2 La caisse supplétive notifie l’affiliation d’office à l’assureur et à l’employeur inté-
+2 La caisse supplétive notifie l’affiliation d’office à l’assureur et à l’employeur intéressés par une décision au sens de l’art. 99 de la loi. L’art. 105, al. 1 et 2, de la loi,
+est applicable.84
 
-ressés par une décision au sens de l’article 99 de la loi. L’article 105, 1er et 2e alinéas, de la loi, est applicable.84
 Art. 96
 
 Autres tâches et rapport
 
-1
+1 La caisse supplétive est chargée de répartir entre les assureurs désignés à l’art. 68
 
-La caisse supplétive est chargée de répartir entre les assureurs désignés à l’article
-68 de la loi les frais occasionnés par l’entraide en matière de prestations conformément à l’article 103a, 2e alinéa.85
+de la loi les frais occasionnés par l’entraide en matière de prestations conformément
+à l’art. 103a, al. 2.85
+2 L’art. 91 est applicable par analogie.
 
-2 L’article 91 est applicable par analogie.
+Section 5
 
-Section 5: Dispositions communes
+Dispositions communes
+
 Art. 97
 
 Cession d’entreprise
@@ -2008,18 +2080,19 @@ Assurance-accidents
 
 Droit des administrations publiques de choisir leur assureur
 
-1
+1 Les services de l’administration publique et les entreprises publiques forment cha-
 
-Les services de l’administration publique et les entreprises publiques forment chacun une unité en soi lorsqu’ils sont indépendants du point de vue de l’organisation.
+cun une unité en soi lorsqu’ils sont indépendants du point de vue de l’organisation.
 De telles unités doivent être assurées auprès du même assureur.86
-2
-Les unités administratives et les unités d’entreprises nouvellement créées doivent
+2 Les unités administratives et les unités d’entreprises nouvellement créées doivent
+
 choisir leur assureur au plus tard un mois avant de commencer à fonctionner.87 Un
 droit de participation à ce choix doit être accordé aux représentants des travailleurs.
 3 Les travailleurs d’une administration publique qui n’a pas opéré son choix à temps
 sont assurés par la CNA.
-4 Les administrations publiques exercent leur droit d’option en présentant à l’assureur choisi une proposition écrite d’assurance indiquant les unités à affilier.
+4 Les administrations publiques exercent leur droit d’option en présentant à l’assu-
 
+reur choisi une proposition écrite d’assurance indiquant les unités à affilier.
 Art. 99
 
 Allocation des prestations en cas de pluralité d’employeurs
@@ -2028,14 +2101,13 @@ Allocation des prestations en cas de pluralité d’employeurs
 
 fessionnel, les prestations sont allouées par l’assureur de l’employeur pour lequel il
 travaillait au moment de l’accident.
-2
-
-En cas d’accident non professionnel, les prestations sont allouées par l’assureur de
+2 En cas d’accident non professionnel, les prestations sont allouées par l’assureur de
 l’employeur pour lequel l’assuré a travaillé en dernier lieu en étant couvert pour les
 accidents non professionnels. Si l’accident implique le versement d’une rente ou
 d’une indemnité pour atteinte à l’intégrité, les autres assureurs intéressés doivent lui
 rembourser une partie des prestations. Leur part est calculée d’après le rapport qui
 existe entre le gain assuré chez chaque assureur et le gain total assuré.88
+
 Art. 100
 
 Allocation des prestations en cas d’accidents successifs
@@ -2049,9 +2121,10 @@ les prestations pour le nouvel accident.
 prestations, sans allocations de renchérissement, selon le dommage leur incombant;
 ils se libèrent ainsi de leur obligation d’allouer des prestations. Les assureurs intéressés peuvent déroger par convention à cette règle, notamment si le nouvel accident
 a des conséquences considérablement moins graves que le précédent.
-3 Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est victime d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui
-verser les prestations pour le deuxième accident doit allouer toutes les prestations.
+3 Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est vic-
 
+time d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui
+verser les prestations pour le deuxième accident doit allouer toutes les prestations.
 86
 87
 88
@@ -2074,8 +2147,7 @@ Art. 101
 
 Allocation des prestations en cas de décès des deux parents
 
-Si le père et la mère décèdent des suites d’accidents couverts par l’assurance, l’orphelin de père et de mère reçoit la rente prévue à l’article 42 de l’assureur tenu de
-verser les prestations pour le second accident ou, en cas de décès simultanés, pour le
+Si le père et la mère décèdent des suites d’accidents couverts par l’assurance, l’orphelin de père et de mère reçoit la rente prévue à l’art. 42 de l’assureur tenu de verser les prestations pour le second accident ou, en cas de décès simultanés, pour le
 décès du père. L’assureur qui verse la rente reçoit de l’autre assureur un montant
 correspondant à la valeur capitalisée de la rente, sans allocations de renchérissement,
 qui est due pour le décès de l’autre parent. L’autre assureur se libère ainsi de son
@@ -2089,10 +2161,10 @@ Allocation des prestations en cas de maladie professionnelle
 surées auprès de divers assureurs, les prestations sont allouées par l’assureur dont
 relevait l’entreprise où la santé de l’assuré a été mise en danger pour la dernière fois.
 2 Si les prestations sont allouées pour une pneumoconiose ou pour une lésion de
-
 l’ouïe due au bruit, les autres assureurs intéressés doivent restituer à l’assureur tenu
 de verser les prestations une partie de celles-ci. Leur part est calculée d’après le rapport qui existe entre la durée d’exposition au danger chez les différents employeurs
 et la durée totale d’exposition.
+
 Art. 103
 
 Collaboration des assureurs
@@ -2103,17 +2175,15 @@ Art. 103a89
 
 Exécution d’engagements internationaux
 
-1
+1 La CNA est chargée de l’exécution de l’entraide en matière de prestations dans
 
-La CNA est chargée de l’exécution de l’entraide en matière de prestations dans
 l’assurance-accidents, conformément aux engagements internationaux de la Suisse.
-2
+2 Les frais occasionnés par l’entraide en matière de prestations sont pris en charge à
+raison de deux-tiers par la CNA et d’un tiers par les assureurs désignés à l’art. 68 de
+la loi.
+3 La Confédération prend en charge les intérêts sur les avances de prestations accor-
 
-Les frais occasionnés par l’entraide en matière de prestations sont pris en charge à
-raison de deux-tiers par la CNA et d’un tiers par les assureurs désignés à l’article 68
-de la loi.
-3
-La Confédération prend en charge les intérêts sur les avances de prestations accordées au titre de l’entraide.
+dées au titre de l’entraide.
 
 89
 
@@ -2125,8 +2195,12 @@ Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
-Chapitre 2: Surveillance
-Section 1: Tâches de la Confédération
+Chapitre 2
+Section 1
+
+Surveillance
+Tâches de la Confédération
+
 Art. 104
 
 Autorités de surveillance
@@ -2145,9 +2219,9 @@ Art. 105
 
 Statistiques uniformes
 
-1
+1 Le département édicte, d’entente avec les assureurs, des règles concernant l’établis-
 
-Le département édicte, d’entente avec les assureurs, des règles concernant l’établissement de statistiques uniformes, conformément à l’article 79, 1er alinéa, de la loi.92
+sement de statistiques uniformes, conformément à l’art. 79, al. 1, de la loi.92
 2 Les statistiques permettant d’établir les bases actuarielles doivent porter en particulier sur:
 
 a.
@@ -2168,17 +2242,15 @@ d.
 L’âge des orphelins à l’expiration du droit à la rente et l’éventualité d’une
 rente pour orphelin de père et de mère.
 
-3
-
-Aux fins d’obtenir des données concernant le calcul des primes, les assureurs tiennent une statistique annuelle des risques par entreprises ou genres d’entreprises, par
-classes du tarif des primes et par branches d’assurance, conformément à l’article 89,
-2e alinéa, de la loi.93
+3 Aux fins d’obtenir des données concernant le calcul des primes, les assureurs tiennent une statistique annuelle des risques par entreprises ou genres d’entreprises, par
+classes du tarif des primes et par branches d’assurance, conformément à l’art. 89,
+al. 2, de la loi.93
 4 Aux fins de réunir les données nécessaires à la prévention des accidents et des maladies professionnelles, les assureurs doivent établir des statistiques sur les causes
 des accidents et maladies professionnels et sur celles des accidents non professionnels.
-5
+5 Les assureurs mettent à la disposition de l’Office fédéral de la statistique toutes les
 
-Les assureurs mettent à la disposition de l’Office fédéral de la statistique, à des fins
-statistiques et sur la base des pièces relatives aux accidents, des données concernant
+données qui sont disponibles auprès du Service de centralisation des statistiques de
+l’assurance-accidents, conformément à l’ordonnance du 15 août 1994 sur les statis-
 
 90
 91
@@ -2197,10 +2269,15 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-les salaires et leurs modalités, la durée du travail et d’autres données importantes
-quant aux victimes d’accidents.94
+tiques de l’assurance-accidents94, et qui concernent les salaires et leurs modalités, la
+durée du travail et d’autres données importantes relatives aux victimes d’accidents.
+Les détails sont réglés dans l’annexe de l’ordonnance du 30 juin 1993 concernant
+l’exécution des relevés statistiques fédéraux95.96
 
-Section 2: Tâches des cantons
+Section 2
+
+Tâches des cantons
+
 Art. 106
 
 Information sur l’obligation d’assurance
@@ -2220,8 +2297,12 @@ tenir dans les limites prévues pour l’assujettissement des personnes tenues a
 2 Les cantons ou les caisses de compensation annoncent à la caisse supplétive ou à la
 CNA les employeurs dont le personnel n’est pas encore assuré.
 
-Titre sixième: Financement
-Chapitre premier: Normes comptables et système financier
+Titre 6
+Chapitre 1
+
+Financement
+Normes comptables et système financier
+
 Art. 108
 
 Normes comptables
@@ -2233,13 +2314,26 @@ fois approuvées, ces normes sont obligatoires pour tous les assureurs. Si les a
 police, édicte des directives.
 2 Les normes comptables doivent être réexaminées périodiquement.
 
+94
+95
+96
+
+RS 431.835
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1740).
+
+35
+
+832.202
+
 Art. 109
+
+Assurance-accidents
 
 Comptabilité
 
 1 Pour chaque exercice comptable, les assureurs doivent établir:
-
-94
 
 a.
 
@@ -2253,19 +2347,12 @@ c.
 
 Un rapport annuel.
 
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+2 Seront portés sur le compte d’exploitation de chaque branche d’assurance le pro-
 
-35
+duit de l’encaissement des primes et les prestations d’assurance, y compris les modifications des réserves mathématiques.
+3 Les autres recettes doivent être réparties entre les comptes d’exploitation selon leur
 
-832.202
-
-Assurance-accidents
-
-2 Seront portés sur le compte d’exploitation de chaque branche d’assurance le produit de l’encaissement des primes et les prestations d’assurance, y compris les modifications des réserves mathématiques.
-3
-
-Les autres recettes doivent être réparties entre les comptes d’exploitation selon leur
-provenance, et les autres dépenses selon leurs causes.95
+provenance, et les autres dépenses selon leurs causes.97
 Art. 110
 
 Réserves
@@ -2273,7 +2360,7 @@ Réserves
 Des réserves doivent être constituées aux fins de couvrir les dépenses découlant de
 prestations de courte durée pour des accidents déjà survenus. L’office fédéral peut
 établir des directives sur l’ampleur des ré serves; pour les assureurs désignés à
-l’article 68, 1er alinéa, lettre a, de la loi, cette compétence appartient à l’Office fédéral des assurances privées.
+l’art. 68, al. 1, let. a, de la loi, cette compétence appartient à l’Office fédéral des assurances privées.
 Art. 111
 
 Fonds de réserve
@@ -2281,9 +2368,9 @@ Fonds de réserve
 1 Tout assureur doit, par des versements annuels d’au moins un pour cent des ren-
 
 trées de primes, constituer pour chaque branche d’assurance une réserve jusqu’à ce
-que celle-ci ait atteint au moins 30 pour cent de la moyenne annuelle des rentrées de
-primes des cinq dernières années. Le revenu du capital des réserves doit être crédité
-au compte des branches d’assurance proportionnellement à leurs parts respectives.
+que celle-ci ait atteint au moins 30 % de la moyenne annuelle des rentrées de primes
+des cinq dernières années. Le revenu du capital des réserves doit être crédité au
+compte des branches d’assurance proportionnellement à leurs parts respectives.
 2 Les sommes prélevées sur la réserve pour couvrir des dépenses supplémentaires
 
 doivent être restituées. Les prélèvements opérés par une branche d’assurance sur les
@@ -2291,31 +2378,21 @@ réserves d’une autre doivent porter intérêt au taux technique.
 3 L’assureur peut en outre constituer pour chaque branche d’assurance un fonds de
 compensation.
 
-Art. 11296
+Art. 11298
 
 Changement d’assureur
 
-1
+1 Pour les accidents antérieurs au changement d’assureur, l’assureur compétent jus-
 
-Pour les accidents antérieurs au changement d’assureur, l’assureur compétent jusque-là le reste.
-2
+que-là le reste.
+2 Pour les rentes se rapportant à des accidents antérieurs au changement d’assureur,
 
-Pour les rentes se rapportant à des accidents antérieurs au changement d’assureur,
 l’assureur compétent jusque-là possède une créance contre la Caisse supplétive ou la
 CNA pour la part des allocations de renchérissement qui ne peut être financée par
 les excédents d’intérêt sur les capitaux de couverture.
 
-Chapitre 2: Primes
-Art. 113
-
-Classes et degrés
-
-1 Les entreprises ou parties d’entreprises doivent être classées dans les classes et de-
-
-grés du tarif des primes de telle manière que les primes nettes suffisent selon toute
-
-95
-96
+97
+98
 
 36
 
@@ -2326,19 +2403,31 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
+Chapitre 2
+
+Primes
+
+Art. 113
+
+Classes et degrés
+
+1 Les entreprises ou parties d’entreprises doivent être classées dans les classes et de-
+
+grés du tarif des primes de telle manière que les primes nettes suffisent selon toute
 probabilité à couvrir les frais d’accidents et de maladies professionnels d’une communauté de risque.
 2 En cas d’infraction aux prescriptions relatives à la prévention des accidents et des
 
 maladies professionnels, le classement de l’entreprise dans un degré supérieur
 s’opère conformément à l’ordonnance sur la prévention des accidents. En règle générale, l’entreprise sera classée dans un degré dont le taux de prime est supérieur
-d’au moins 20 pour cent à celui du degré précédent. Si le tarif ne le permet pas, le
-taux de prime du degré le plus élevé de la classe correspondante sera également
-augmenté dans une mesure identique.97
-3
-Les changements apportés au tarif des primes ainsi que les modifications opérées
-en vertu de l’article 92, 5e alinéa, de la loi et portant sur l’attribution des entreprises
-aux classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des exploitants qui requièrent la modification de l’attribution pour le prochain
-exercice comptable doivent être déposées dans les mêmes délais.98
+d’au moins 20 % à celui du degré précédent. Si le tarif ne le permet pas, le taux de
+prime du degré le plus élevé de la classe correspondante sera également augmenté
+dans une mesure identique.99
+3 Les changements apportés au tarif des primes ainsi que les modifications opérées
+en vertu de l’art. 92, al. 5, de la loi et portant sur l’attribution des entreprises aux
+classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées
+au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des
+exploitants qui requièrent la modification de l’attribution pour le prochain exercice
+comptable doivent être déposées dans les mêmes délais.100
 
 Art. 114
 
@@ -2347,34 +2436,24 @@ Suppléments de primes pour frais administratifs
 1 Le supplément pour les frais administratifs est destiné à couvrir les dépenses ordi-
 
 naires occasionnées aux assureurs par la pratique de l’assurance-accidents, y compris les dépenses pour des prestations de tiers qui ne servent pas au traitement médical telles que les frais de justice, de conseils et d’expertise.
-2
+2 Les suppléments pour les frais administratifs des assureurs désignés à l’art. 68 de
+la loi sont destinés à couvrir les dépenses visées à l’al. 1 et ne peuvent dépasser de
+plus de 15 points ceux de la CNA.101
+3 L’office fédéral peut demander aux assureurs des renseignements sur le prélèvement des suppléments pour les frais administratifs.102
 
-Les suppléments pour les frais administratifs des assureurs désignés à l’article 68
-de la loi sont destinés à couvrir les dépenses visées au 1er alinéa et ne peuvent dépasser de plus de 15 points ceux de la CNA.99
-3
-
-L’office fédéral peut demander aux assureurs des renseignements sur le prélèvement des suppléments pour les frais administratifs.100
 Art. 115
 
-Gain soumis à une prime101
+Gain soumis à une prime103
 
-1 Les primes sont perçues sur le gain assuré au sens de l’article 22, 1er et 2e alinéas.
-Les exceptions suivantes sont réservées:
+1 Les primes sont perçues sur le gain assuré au sens de l’art. 22, al. 1 et 2. Les ex-
 
-a.
+ceptions suivantes sont réservées:
 
-Aucune prime n’est prélevée sur les allocations familiales qui, au titre d’allocation pour enfants, d’allocation de formation ou d’allocation de ménage,
-sont versées conformément aux usages locaux ou professionnels;
-
-b.102 Pour les stagiaires, les volontaires et les personnes se préparant au choix
-d’une profession ou occupées dans des écoles de métiers, les primes sont
-calculées sur un montant s’élevant à au moins 20 pour cent du maximum du
-
-97
-98
 99
 100
 101
+102
+103
 
 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -2382,32 +2461,37 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 21 oct. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1498).
-102 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 37
 
 832.202
 
+a.
+
 Assurance-accidents
 
-gain journalier assuré, si ces personnes ont 20 ans révolus, et à au moins 10
-pour cent de ce maximum, si elles n’ont pas 20 ans révolus;
-c.103 Pour les personnes occupées dans des centres de réadaptation professionnelle ou dans des ateliers d’occupation permanente pour personnes handicapées, les primes sont calculées sur un montant s’élevant au moins à douze
-fois le montant maximum du gain journalier assuré;
-d.104 Aucune prime n’est prélevée sur les indemnités journalières de l’assuranceinvalidité, les indemnités journalières de l’assurance militaire et les indemnités du régime des allocations pour perte de gain.
-2
+Aucune prime n’est prélevée sur les allocations familiales qui, au titre d’allocation pour enfants, d’allocation de formation ou d’allocation de ménage,
+sont versées conformément aux usages locaux ou professionnels;
 
-Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte
+b.104 Pour les stagiaires, les volontaires et les personnes se préparant au choix
+d’une profession ou occupées dans des écoles de métiers, les primes sont
+calculées sur un montant s’élevant à au moins 20 % du maximum du gain
+journalier assuré, si ces personnes ont 20 ans révolus, et à au moins 10 % de
+ce maximum, si elles n’ont pas 20 ans révolus;
+c.105 Pour les personnes occupées dans des centres de réadaptation professionnelle ou dans des ateliers d’occupation permanente pour personnes handicapées, les primes sont calculées sur un montant s’élevant au moins à douze
+fois le montant maximum du gain journalier assuré;
+d.106 Aucune prime n’est prélevée sur les indemnités journalières de l’assuranceinvalidité, les indemnités journalières de l’assurance militaire et les indemnités du régime des allocations pour perte de gain.
+2 Pour les assurés au service de plusieurs employeurs, le salaire est pris en compte
+
 dans chaque rapport de travail, au total jusqu’à concurrence du montant maximum
 du gain assuré. Si la somme des salaires dépasse ce montant maximum, il doit être
-réparti, au prorata des revenus, sur les divers rapports de travail.105
-3
-Si la durée de l’occupation est inférieure à une année, le montant maximum du gain
-assuré est calculé en proportion des mois d’occupation.106
-4
-Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries,
-des indemnités d’initiation au travail ou de formation sont allouées par l’assurancechômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.107
+réparti, au prorata des revenus, sur les divers rapports de travail.107
+3 Si la durée de l’occupation est inférieure à une année, le montant maximum du
 
+gain assuré est calculé en proportion des mois d’occupation.108
+4 Si des indemnités en cas de réduction de l’horaire de travail, en cas d’intempéries,
+
+des indemnités d’initiation au travail ou de formation sont allouées par l’assurancechômage, l’employeur doit l’entier de la prime de l’assurance-accidents correspondant à la durée normale du travail.109
 Art. 116
 
 Relevés de salaires et comptes
@@ -2420,26 +2504,18 @@ salaires. Le salaire des travailleurs qui ne sont assurés que contre les accide
 maladie ne règlent de comptes qu’avec celle-ci.
 3 Les employeurs doivent conserver pendant au moins cinq ans les relevés de salai-
 
-res ainsi que les pièces comptables et autres documents permettant de reviser les relevés. Ce délai commence à courir à la fin de l’ année civile pour laquelle les dernières données ont été consignées.108
-Art. 117
-
-Majoration pour paiement échelonné des primes
-et intérêts moratoires
-
-1
-
-La majoration pour paiement échelonné des primes s’élève à 1,250 pour cent de la
-prime annuelle pour le paiement par semestre et à 1,875 pour cent pour le paiement
-
-103
+res ainsi que les pièces comptables et autres documents permettant de reviser les relevés. Ce délai commence à courir à la fin de l’ année civile pour laquelle les dernières données ont été consignées.110
 104
 105
 106
 107
 108
+109
+110
 
 38
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Introduite par le ch. I de l’O du 21 oct. 1987 (RO 1987 1498). Nouvelle teneur selon le
 ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Introduite par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -2452,10 +2528,16 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 1
 
 Ordonnance
 
-par trimestre. L’assureur peut appliquer une majoration minimale de 10 francs par
-tranche.109
-2
-Le délai de paiement des primes est d’un mois à compter de l’échéance. A l’expiration de ce délai, l’assureur prélève un intérêt moratoire de 0,5 pour cent par mois.110
+Art. 117
+
+Majoration pour paiement échelonné des primes
+et intérêts moratoires
+
+1 La majoration pour paiement échelonné des primes s’élève à 1,250 % de la prime
+
+annuelle pour le paiement par semestre et à 1,875 % le paiement par trimestre.
+L’assureur peut appliquer une majoration minimale de 10 francs par tranche.111
+2 Le délai de paiement des primes est d’un mois à compter de l’échéance. A l’expiration de ce délai, l’assureur prélève un intérêt moratoire de 0,5 % par mois.112
 3 Les majorations et les intérêts moratoires ne doivent pas être imputés sur le salaire
 des travailleurs.
 
@@ -2466,10 +2548,14 @@ Agriculture, petites entreprises et ménages
 1 Pour les travailleurs de l’agriculture, des petites entreprises et du service de mai-
 
 son, les employeurs peuvent convenir avec les assureurs inscrits au registre de régler
-leurs comptes aux mêmes intervalles, selon les mêmes règles et au moyen des mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement échelonné des primes.
+leurs comptes aux mêmes intervalles, selon les mêmes règles et au moyen des
+mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement
+échelonné des primes.
 2 Les caisses cantonales de compensation peuvent convenir avec les employeurs qui
 
-leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les articles 131 et 132 du règlement du 31 octobre 1947111 sur l’AVS sont applicables pour les caisses de compensation professionnelles.
+leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du règlement
+du 31 octobre 1947113 sur l’AVS sont applicables pour les caisses de compensation
+professionnelles.
 Art. 119
 
 Prime annuelle forfaitaire
@@ -2489,16 +2575,9 @@ délai fixé par celui-ci, les salaires déterminants pour le calcul du montant 
 des primes.
 3 Si l’employeur n’a pas fourni les données requises pour la détermination des primes, l’assureur fixe par décision les montants dus.
 
-Art. 121
-
-Intérêts moratoires pour les primes spéciales
-
-Lorsque le montant des primes spéciales s’élève au montant simple des primes dues,
-un intérêt moratoire d’un pour cent par mois sera perçu.
-
-109
-110
 111
+112
+113
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -2508,11 +2587,22 @@ RS 831.101
 
 832.202
 
+Art. 121
+
 Assurance-accidents
 
-Titre septième: Dispositions diverses
-Chapitre premier: Procédure
-Art. 122112
+Intérêts moratoires pour les primes spéciales
+
+Lorsque le montant des primes spéciales s’élève au montant simple des primes dues,
+un intérêt moratoire d’un pour cent par mois sera perçu.
+
+Titre 7
+Chapitre 1
+
+Dispositions diverses
+Procédure
+
+Art. 122114
 Art. 123
 
 Procédure de consultation des pièces
@@ -2520,10 +2610,12 @@ Procédure de consultation des pièces
 1 Les pièces peuvent être consultées, en règle générale, au siège de l’assureur ou de
 
 la représentation régionale qui a traité le cas.
-2 Le droit de consulter les pièces peut être limité si l’établissement des faits ou l’examen médical en est considérablement entravé.
+2 Le droit de consulter les pièces peut être limité si l’établissement des faits ou l’exa-
+
+men médical en est considérablement entravé.
 3 La consultation des pièces est gratuite.
 
-Art. 123a113
+Art. 123a115
 
 Droit d’accès
 
@@ -2533,6 +2625,12 @@ Art. 124
 Décisions
 
 Les assureurs doivent communiquer par écrit aux intéressés leurs décisions concernant notamment:
+
+114
+115
+
+40
+
 a.
 
 L’octroi d’une rente d’invalidité, d’une indemnité en capital, d’une indemnité pour atteinte à l’intégrité, d’une allocation pour impotent, d’une rente de
@@ -2559,7 +2657,14 @@ f.
 
 La fixation des primes lorsque l’employeur n’a pas fourni les données requises.
 
-Art. 125114
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2913).
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+832.202
+
+Ordonnance
+
+Art. 125116
 
 Frais de communication et de publication de données
 
@@ -2567,63 +2672,53 @@ Frais de communication et de publication de données
 
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
-112
-113
-114
-
-40
-
-Abrogé par le ch. I de l'O du 22 nov. 2000 (RO 2000 2913).
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2913).
-
-832.202
-
-Ordonnance
-
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative115.
-2 Un émolument couvrant les frais est perçu pour les publications au sens de l’art.
-102a, al. 5, de la loi.
-3 L'émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
+procédure administrative117.
+2 Un
 
-pour d'autres justes motifs.
+émolument couvrant les frais est perçu pour les publications au sens de
+l’art. 102a, al. 5, de la loi.
+3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
+pour d’autres justes motifs.
 
-Chapitre 2: Relations avec d’autres branches des assurances sociales
+Chapitre 2
+
+Relations avec d’autres branches des assurances sociales
+
 Art. 126
 
 Relations avec l’assurance militaire
 
-1
+1 Est réputé directement tenu de verser les prestations, en vertu de l’art. 103, al. 1, de
 
-Est réputé directement tenu de verser les prestations, en vertu de l’article 103,
-1er alinéa, de la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation actuelle de l’atteinte à la santé.116
-2
-Tant qu’il est tenu de verser les prestations pour l’aggravation actuelle de l’atteinte
+la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation actuelle
+de l’atteinte à la santé.118
+2 Tant qu’il est tenu de verser les prestations pour l’aggravation actuelle de l’atteinte
 à la santé, l’assureur doit également allouer des prestations pour les séquelles et les
-rechutes résultant d’un accident antérieur.117 Les prestations seront ensuite allouées
+rechutes résultant d’un accident antérieur.119 Les prestations seront ensuite allouées
 par l’assureur qui était tenu de verser les prestations pour l’accident antérieur.
-3
-Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est victime d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui
+3 Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est vic-
+
+time d’un nouvel accident qui modifie le degré d’invalidité, l’assureur tenu de lui
 verser les prestations pour le premier accident doit poursuivre le versement de la
 rente allouée jusque-là. Le deuxième assureur doit allouer une rente correspondant à
-la différence entre l’invalidité effective et celle qui existait avant le deuxième accident. Lorsque l’assurance militaire verse, en vertu de l’article 4, 3e alinéa, LAM une
-rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait
-allouer une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette
-rente, sans allocation de renchérissement, calculée selon les dispositions légales applicables pour lui.118
+la différence entre l’invalidité effective et celle qui existait avant le deuxième accident. Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, LAM une rente
+entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
+une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente,
+sans allocation de renchérissement, calculée selon les dispositions légales applicables pour lui.120
 4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assureur compétent au moment de cet accident n’est tenu de verser les prestations que
 pour les suites de celui-ci.
 5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
-l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
-6 L’entraide judiciaire, la restitution de prestations allouées à tort ainsi que la communication et l’information réciproque entre les assureurs-accidents et l’assurance
-militaire seront réglementées par le département.
+l’assureur-accidents communique le montant de la rente ou de la rente complémen-
 
-115
 116
 117
 118
+119
+120
 
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2913).
 RS 172.041.0
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -2633,9 +2728,13 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 832.202
 
-Art. 127
-
 Assurance-accidents
+
+taire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
+6 L’entraide judiciaire, la restitution de prestations allouées à tort ainsi que la communication et l’information réciproque entre les assureurs-accidents et l’assurance
+militaire seront réglementées par le département.
+
+Art. 127
 
 Relations avec l’AVS et l’AI
 
@@ -2657,7 +2756,7 @@ journalières pour l’ensemble de l’atteinte à la santé. L’assureur-malad
 l’assureur-maladie alloue, tant que dure le traitement hospitalier pour la maladie, les
 prestations assurées pour l’ensemble de l’atteinte à la santé. L’assureur-accidents est
 libéré de son obligation d’allouer des prestations jusqu’à concurrence des prestations de l’assureur-maladie.
-Art. 129119
+Art. 129121
 
 Droit de recours des assureurs
 
@@ -2671,17 +2770,7 @@ droit que l’assuré.
 sion, l’opposition doit être notifiée à l’assuré par l’assureur qui a rendu la décision
 et le recours notifié à l’assuré par l’autorité de recours pour qu’il puisse se déterminer à ce sujet. L’assuré peut intervenir comme partie. Les jugements rendus déploient leurs effets également envers lui.
 
-Titre huitième: Voies de droit
-Art. 130
-
-Opposition
-
-1 L’opposition prévue à l’article 105, 1er alinéa, de la loi peut être formée par écrit
-
-ou lors d’un entretien personnel; elle doit être motivée. L’assureur consigne les oppositions présentées oralement dans un procès-verbal que l’opposant doit signer.
-2 La procédure d’opposition est gratuite. Il n’est alloué aucuns dépens.
-
-119
+121
 
 42
 
@@ -2692,20 +2781,39 @@ en vigueur depuis le 1er janv. 1996 (RS 832.102).
 
 Ordonnance
 
-Art. 131120
-Art. 132121 Recours de droit administratif formé par l’office fédéral
-1 Les tribunaux arbitraux cantonaux prévus à l’article 57 de la loi, les tribunaux
+Titre 8
 
-cantonaux des assurances prévus à l’article 106 de la loi et la commission fédérale
-de recours en matière d’assurance-accidents prévue à l’article 109 de la loi doivent
-également communiquer leurs décisions à l’office fédéral.
-2 L’office fédéral peut former recours de droit administratif auprès du Tribunal fé-
+Voies de droit
 
-déral des assurances contre les décisions des tribunaux arbitraux cantonaux, des tribunaux cantonaux des assurances et de la commission fédérale de recours en matière
+Art. 130
+
+Opposition
+
+1 L’opposition prévue à l’art. 105, al. 1, de la loi peut être formée par écrit ou lors
+
+d’un entretien personnel; elle doit être motivée. L’assureur consigne les oppositions
+présentées oralement dans un procès-verbal que l’opposant doit signer.
+2 La procédure d’opposition est gratuite. Il n’est alloué aucuns dépens.
+
+Art. 131122
+Art. 132123
+
+Recours de droit administratif formé par l’office fédéral
+
+1 Les tribunaux arbitraux cantonaux prévus à l’art. 57 de la loi, les tribunaux canto-
+
+naux des assurances prévus à l’art. 106 de la loi et la commission fédérale de recours
+en matière d’assurance-accidents prévue à l’art. 109 de la loi doivent également
+communiquer leurs décisions à l’office fédéral.
+2 L’office fédéral peut former recours de droit administratif auprès du Tribunal fédéral des assurances contre les décisions des tribunaux arbitraux cantonaux, des tribunaux cantonaux des assurances et de la commission fédérale de recours en matière
 d’assurance-accidents.
-Art. 133122
 
-Titre neuvième: Assurance facultative
+Art. 133124
+
+Titre 9
+
+Assurance facultative
+
 Art. 134
 
 Faculté de s’assurer
@@ -2715,12 +2823,28 @@ Faculté de s’assurer
 cupé comme travailleur.
 2 Les personnes qui atteignent l’âge de l’AVS ne peuvent contracter une assurance
 facultative que si elles ont été assurées à titre obligatoire pendant toute l’année précédente.
-3
-
-L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé
+3 L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé
 préexistantes importantes et durables ainsi qu’en présence d’une menace sérieuse au
-sens de l’article 78, 2e alinéa, de l’ordonnance du 19 décembre 1983123 sur la prévention des accidents et des maladies professionnelles, refuser de conclure une assurance facultative.124
+sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983125 sur la prévention
+des accidents et des maladies professionnelles, refuser de conclure une assurance facultative.126
+122
+123
+
+Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2483).
+124 Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+125 RS 832.30
+126 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+
+43
+
+832.202
+
 Art. 135
+
+Assurance-accidents
 
 Assureurs
 
@@ -2728,31 +2852,13 @@ Assureurs
 
 charge également d’assurer à titre facultatif ledit employeur ainsi que les membres
 de sa famille qui collaborent à son entreprise.
-2 La CNA se charge en outre d’assurer à titre facultatif les personnes qui, sans employer de travailleurs, exercent une activité lucrative indépendante dans les secteurs
+2 La CNA se charge en outre d’assurer à titre facultatif les personnes qui, sans em-
 
-120
-121
+ployer de travailleurs, exercent une activité lucrative indépendante dans les secteurs
+professionnels désignés à l’art. 66, al. 1, de la loi, ainsi que les membres de leur famille qui collaborent à cette activité.
+3 Les assureurs désignés à l’art. 68 de la loi se chargent d’assurer à titre facultatif les
 
-Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2483).
-122 Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
-123 RS 832.30
-124 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-43
-
-832.202
-
-Assurance-accidents
-
-professionnels désignés à l’article 66, 1er alinéa, de la loi, ainsi que les membres de
-leur famille qui collaborent à cette activité.
-3 Les assureurs désignés à l’article 68 de la loi se chargent d’assurer à titre facultatif
-
-les personnes qui, sans employer de travailleurs, exercent une autre activité lucrative
-indépendante, ainsi que les membres de leur famille qui collaborent à cette activité.
+personnes qui, sans employer de travailleurs, exercent une autre activité lucrative indépendante, ainsi que les membres de leur famille qui collaborent à cette activité.
 Art. 136
 
 Fondement du rapport d’assurance
@@ -2777,12 +2883,10 @@ Par suite de résiliation ou d’exclusion.
 2 Le contrat peut prévoir que l’assurance continuera à produire ses effets pendant
 
 trois mois au plus après la cessation de l’activité lucrative.
-3
-
-L’assuré peut, une fois la durée minimale du contrat écoulée, résilier celui-ci pour
+3 L’assuré peut, une fois la durée minimale du contrat écoulée, résilier celui-ci pour
 la fin d’une année d’assurance, à condition d’observer un délai de préavis qui sera
 fixé dans le contrat, mais ne dépassera pas trois mois. L’assureur dispose du même
-droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.125
+droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.127
 4 L’assureur peut exclure l’assuré qui, malgré sommation écrite, ne paie pas ses primes ou qui a fait de fausses déclarations lors de la conclusion du contrat ou lors
 d’un accident.
 
@@ -2790,20 +2894,14 @@ Art. 138
 
 Base de calcul des primes et des prestations en espèces
 
-Les primes et les prestations en espèces sont calculées dans les limites de l’article
-22, 1er alinéa, d’après le gain assuré; le montant de celui-ci sera convenu entre l’assureur et l’assuré à la conclusion du contrat et pourra être modifié au début de chaque année civile. Pour les personnes exerçant une activité lucrative indépendante, ce
-montant ne peut être inférieur à la moitié du montant maximum du gain assuré; pour
-les membres de la famille collaborant à cette activité, il ne peut être inférieur au tiers
-de ce même montant.
-Art. 139
-
-Primes
-
-1 Les assureurs peuvent prévoir dans l’assurance facultative une prime nette globale
-
-pour l’assurance contre les accidents professionnels et non professionnels. La prime
-doit être calculée de telle sorte que l’assurance facultative puisse pourvoir à son propre financement.
-125
+Les primes et les prestations en espèces sont calculées dans les limites de l’art. 22,
+al. 1, d’après le gain assuré; le montant de celui-ci sera convenu entre l’assureur et
+l’assuré à la conclusion du contrat et pourra être modifié au début de chaque année
+civile. Pour les personnes exerçant une activité lucrative indépendante, ce montant
+ne peut être inférieur à la moitié du montant maximum du gain assuré; pour les
+membres de la famille collaborant à cette activité, il ne peut être inférieur au tiers de
+ce même montant.
+127
 
 44
 
@@ -2813,6 +2911,14 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
+Art. 139
+
+Primes
+
+1 Les assureurs peuvent prévoir dans l’assurance facultative une prime nette globale
+
+pour l’assurance contre les accidents professionnels et non professionnels. La prime
+doit être calculée de telle sorte que l’assurance facultative puisse pourvoir à son propre financement.
 2 Dans l’assurance facultative, il n’est prélevé aucun supplément de primes pour les
 allocations de renchérissement ou pour la prévention des accidents et maladies professionnels et des accidents non professionnels.
 
@@ -2823,110 +2929,116 @@ Allocations de renchérissement
 Dans l’assurance facultative, des allocations de renchérissement ne sont versées que
 si elles sont couvertes par des excédents d’intérêts.
 
-Titre dixième: Dispositions finales
-Chapitre premier: Abrogation d’ordonnances
+Titre 10
+Chapitre 1
+
+Dispositions finales
+Abrogation d’ordonnances
+
 Art. 141
 Sont abrogées:
-a.
 
-L’ordonnance I du 25 mars 1916126 sur l’assurance-accidents;
-
-b.
-
-L’ordonnance II du 3 décembre 1917127 sur l’assurance-accidents;
-
-c.
-
-L’ordonnance du 17 décembre 1973128 sur les maladies professionnelles;
-
-d.
-
-L’ordonnance du 9 mars 1954129 concernant l’assurance contre les accidents
-professionnels et la prévention des accidents dans l’agriculture;
-
-e.
-
-L’ordonnance du 23 décembre 1966130 supprimant des restrictions relatives
-à la liberté des conventions en matière d’assurances cantonales obligatoires
-contre les accidents.
-
-Chapitre 2: Modifications d’ordonnances
-Art. 142131
-Art. 143
-
-Règlement sur l’assurance-vieillesse et survivants
-
-Le règlement du 31 octobre 1947132 sur l’assurance-vieillesse et survivants est modifié comme il suit:
-
-126
-127
 128
 129
 130
 131
+132
+
+a.
+
+L’ordonnance I du 25 mars 1916128 sur l’assurance-accidents;
+
+b.
+
+L’ordonnance II du 3 décembre 1917129 sur l’assurance-accidents;
+
+c.
+
+L’ordonnance du 17 décembre 1973130 sur les maladies professionnelles;
+
+d.
+
+L’ordonnance du 9 mars 1954131 concernant l’assurance contre les accidents
+professionnels et la prévention des accidents dans l’agriculture;
+
+e.
+
+L’ordonnance du 23 décembre 1966132 supprimant des restrictions relatives
+à la liberté des conventions en matière d’assurances cantonales obligatoires
+contre les accidents.
 
 [RS 8 352; RO 1952 920 art. 3, 1953 1343, 1957 1013, 1960 1720 art. 29 al. 1]
 [RS 8 368; RO 1972 623 art. 36 al. 2, 1974 273, 1975 1456]
 [RO 1974 47]
 [RO 1954 480, 1970 342]
 [RO 1966 1742]
-Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie (RS
-832.102).
-132 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit
-règlement.
 
 45
 
 832.202
 
+Chapitre 2
+
 Assurance-accidents
 
-Art. 6, 2e al., let. f
+Modifications d’ordonnances
+
+Art. 142133
+Art. 143
+
+Règlement sur l’assurance-vieillesse et survivants
+
+Le règlement du 31 octobre 1947134 sur l’assurance-vieillesse et survivants est modifié comme il suit:
+Art. 6, al. 2, let. f
 ...
-Art. 49, 1er à 3e al.
+Art. 49, al. 1 à 3
 ...
 E. Le rapport avec l’allocation pour impotent de l’assurance-accidents
-Art. 66quater
+Art. 66 quater
 ...
-Art. 67, 1er al.
+Art. 67, al. 1
 ...
-Art. 68, 3e al., let. c
+Art. 68, al. 3, let. c
 ...
-Art. 79quater, 2e al., 1re phrase
+Art. 79quater, al. 2, 1re phrase
 ...
 Art. 144
 
 Règlement sur l’assurance-invalidité
 
-Le règlement du 17 janvier 1961133 sur l’assurance-invalidité est modifié comme il suit:
+Le règlement du 17 janvier 1961135 sur l’assurance-invalidité est modifié comme il suit:
 F. Le rapport avec l’assurance-accidents et l’assurance militaire
-Art. 39bis
-...
-Art. 66134
-...
-Art. 76, 1er al., let. e 135
-...
 
 133
-134
-135
+
+Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
+(RS 832.102).
+134 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit
+règlement.
+135 RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
 
 46
-
-RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
 
 832.202
 
 Ordonnance
 
-Chapitre 3: Dispositions transitoires
+Art. 39 bis
+...
+Art. 66136
+...
+Art. 76, al. 1, let. e137
+...
+
+Chapitre 3
+
+Dispositions transitoires
+
 Art. 145
 
 Prestations pour maladies professionnelles
 
-Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973136 sur les
+Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973138 sur les
 maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
 Art. 146
 
@@ -2949,7 +3061,21 @@ doivent attirer de manière appropriée l’attention des assurés sur leur droi
 3 S’agissant des contrats d’assurance multirisques couvrant entre autres le risque
 d’accidents, il est possible d’en dénoncer, suivant le deuxième alinéa, la clause concernant les accidents, sauf s’il s’agit d’assurances sur la vie.
 
-Art. 147a137
+136
+137
+138
+
+Cet art. a actuellement une nouvelle teneur.
+Cet art. a actuellement une nouvelle teneur.
+[RO 1974 47]
+
+47
+
+832.202
+
+Art. 147a139
+
+Assurance-accidents
 
 Disposition transitoire relative à la modification
 du 15 décembre 1997
@@ -2957,36 +3083,31 @@ du 15 décembre 1997
 Les prestations d’assurance allouées pour les accidents qui sont survenus avant l’entrée en vigueur de la présente modification et pour les maladies professionnelles qui
 se sont déclarées avant cette date sont régies par l’ancien droit.
 
-Chapitre 4: Entrée en vigueur
+Chapitre 4
+
+Entrée en vigueur
+
 Art. 148
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-136
-137
+Dispositions transitoires de la modification du 9 décembre 1996140
+1 Les rentes complémentaires visées aux art. 20, al. 2, et 31, al. 4, de la loi qui ont
 
-[RO 1974 47]
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-
-47
-
-832.202
-
-Assurance-accidents
-
-Dispositions transitoires de la modification du 9 décembre 1996138
-1 Les rentes complémentaires visées aux articles 20, 2e alinéa, et 31, 4e alinéa, de la
-loi qui ont été fixées avant l’entrée en vigueur de la présente modification sont régies par l’ancien droit.
+été fixées avant l’entrée en vigueur de la présente modification sont régies par
+l’ancien droit.
 2 Si les rentes en cours de l’AVS et de l’AI sont remplacées, conformément aux dis-
 
-positions transitoires de la 10e révision de l’AVS139, par des rentes de vieillesse ou
+positions transitoires de la 10e révision de l’AVS141, par des rentes de vieillesse ou
 d’invalidité du nouveau droit, il n’est pas procédé à un nouveau calcul des rentes
 complémentaires.
 
-138
 139
+140
+141
 
 48
 
+Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 RO 1996 3456
 RS 831.10
 
@@ -2994,14 +3115,14 @@ RS 831.10
 
 Ordonnance
 
-Annexe 1140
+Annexe 1142
 (art. 14 et 77, let. b)
 
 Maladies professionnelles
 Liste des substances nocives et des affections dues à certains travaux selon
-l’article 14 de l’ordonnance
-1. Sont réputées substances nocives au sens de l’article 9, 1er alinéa, de la loi, les
-substances suivantes:
+l’art. 14 de l’ordonnance
+1. Sont réputées substances nocives au sens de l’art. 9, al. 1, de la loi, les substances
+suivantes:
 Acétates, seulement acétate de
 méthyle, d’éthyle, de butyle,
 d’amyle, de vinyle
@@ -3032,11 +3153,10 @@ Ammoniaque
 Anhydride acétique
 Anhydride maléique
 Anhydride phtalique
-
-140
-
 Anhydride sulfureux (bioxyde de
 soufre)
+142
+
 Anhydride sulfurique (trioxyde de
 soufre)
 Anhydride trimellitique
@@ -3064,6 +3184,9 @@ Chlore
 Chlorure d’aluminium
 Chlorure de chaux
 Chlorure de soufre
+Chlorure de sulfuryle
+Chlorure de thionyle
+Chrome, composés du
 
 Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997 (RO 1998 151).
 
@@ -3071,9 +3194,6 @@ Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997 (RO 1998 151).
 
 832.202
 
-Chlorure de sulfuryle
-Chlorure de thionyle
-Chrome, composés du
 Ciment
 Cobalt et ses composés
 Colophane
@@ -3106,7 +3226,6 @@ Isocyanates
 
 Assurance-accidents
 
-Méthyléthylcétone
 Naphtalène et ses composés
 Nickel
 Nickel carbonyle
@@ -3135,201 +3254,230 @@ Sulfure de sodium
 Thallium, composés du
 Thiocyanates (sulfocyanures)
 Toluène
-2,4,6-trichloro-1,3,5-triazine
-(chlorure d’acide cyanurique)
+2,4,6-trichloro-1,3,5-triazine (chlorure d’acide cyanurique)
 
 Latex
-
 Vanadium et ses composés
-
 Manganèse et ses composés
 Mercure, ses composés et amalgames
 Méthanol
-
-Xylènes
+Méthyléthylcétone
 
 50
 
+Xylènes
 Zinc et ses composés
 
 832.202
 
 Ordonnance
 
-2. Sont réputées affections dues à certains travaux au sens de l’article 9, 1er alinéa,
-de la loi, les affections suivantes:
+2. Sont réputées affections dues à certains travaux au sens de l’art. 9, al. 1, de la loi,
+les affections suivantes:
 Affections
+
+Travaux
 
 a. Affections dues à des agents physiques
 Ampoules et cassins, crevasses, excoriations, éraflures,
 durillons
+
+tous travaux
+
 Bursites chroniques par pression constante
+
+tous travaux
+
 Paralysies nerveuses périphériques par pression
+
+tous travaux
+
 «Tendovaginites» (Peritendinitis crepitans)
+
+tous travaux
+
 Lésions importantes de l’ouïe
+
+travaux exposant au bruit
+
 Maladies dues au travail dans l’air comprimé
+
+tous travaux
+
 Gelures, à l’exception des engelures
+
+tous travaux
+
 Coup de soleil, insolation, coup de chaleur
+
+tous travaux
+
 Maladies dues aux ultra- et infrasons
+
+tous travaux
+
 Maladies dues aux vibrations (seulement les actions
+tous travaux
 démontrables au point de vue radiologique sur les os et
 les articulations, actions sur la circulation périphérique)
 Maladies dues aux radiations ionisantes
+
+tous travaux
+
 Maladies dues à des radiations non ionisantes (laser,
 ondes micro, rayons ultra-violets, rayons infrarouges,
 etc.)
+
+tous travaux
+
 b. Autres affections:
 Pneumoconioses
 
+travaux dans les poussières d’aluminium, de silicates, de graphite, de
+silice (quartz), de métaux
+durs
+
 Affections de l’appareil respiratoire
+
+travaux dans les poussières de coton, de chanvre,
+de lin, de céréales, de
+farine de froment et de
+seigle, d’enzymes, de
+moisissures
 
 Epithéliomas de la peau et précancéroses
 
-Maladies infectieuses
-
-Travaux
-
-tous travaux
-tous travaux
-tous travaux
-tous travaux
-travaux exposant au bruit
-tous travaux
-tous travaux
-tous travaux
-tous travaux
-tous travaux
-
-tous travaux
-tous travaux
-
-travaux dans les poussières d’aluminium, de silicates, de graphite, de silice
-(quartz), de métaux durs
-travaux dans les poussières de coton, de chanvre,
-de lin, de céréales, de farine de froment et de seigle, d’enzymes, de moisissures
 tous travaux avec des
-composés, produits et résidus de goudron, brai,
+composés, produits et
+résidus de goudron, brai,
 bitume, huiles minérales,
 paraffine
-travaux dans des hôpitaux,
-des laboratoires, des instituts de recherches et éta51
+
+51
 
 832.202
 
+Assurance-accidents
+
 Affections
+
+Travaux
+
+Maladies infectieuses
+
+travaux dans des hôpitaux, des laboratoires, des
+instituts de recherches et
+établissements analogues
 
 Maladies causées par contact avec les animaux
 
+garde et soin des animaux; activités exposant
+au risque de maladie par
+contact avec des animaux,
+des parties et des déchets
+d’animaux et des produits
+d’origine animale; chargement, déchargement ou
+transport de marchandises
+
 Amibiase, fièvre jaune, hépatite A, hépatite E, malaria
+
+contractées pendant un
+séjour professionnel hors
+de l’Europe
 
 Anguillulose, ankylostomiase, bilharziose, choléra,
 clonorchiase, fièvre hémorragique, filariose, leishmaniose, lèpre, onchocercose, salmonellose, shigellose,
 trachome, trypanosomiase
 
-52
-
-Assurance-accidents
-
-Travaux
-
-blissements analogues
-garde et soin des animaux;
-activités exposant au risque de maladie par contact
-avec des animaux, des
-parties et des déchets
-d’animaux et des produits
-d’origine animale; chargement, déchargement ou
-transport de marchandises
-contractées pendant un
-séjour professionnel hors
-de l’Europe
 contractées pendant un
 séjour professionnel dans
 des régions tropicales et
 subtropicales
 
+52
+
 832.202
 
 Ordonnance
 
-Annexe 2141
-(art. 25, 1er al.)
+Annexe 2143
+(art. 25, al. 1)
 
 Calcul de l’indemnité journalière
 L’indemnité journalière est calculée conformément à la formule suivante:
 gain annuel assuré
-
-× 80%
-
+——————— × 80%
 365
 Exemples
 a.
 
 Salaire mensuel
 Salaire de base par mois
-Fr. 3650.––
-Fr. 3650.—
 13e salaire mensuel
 Allocations familiales par mois
+
+Fr. 3650.––
+Fr. 3650.—
 Fr. 365.—
+
 Salaire annuel: Fr. 3650.– × 12
 13e salaire mensuel
 Allocations familiales: Fr. 365.– × 12
-Gain annuel
-Indemnité journalière:
-
-Fr.
 
 43 800.—
 3 650.—
 4 380.—
+
+Gain annuel
+Indemnité journalière:
+
 51 830.—
-
 51 830. —
-
-× 80% =
-
-113.60
-
+————— × 80% =
 365
+
 Nombre de jours indemnisés: 13
 Total: 13 × 113.60 = Fr. 1476.80 arrondis à
 b.
 
-Salaire horaire
-Salaire de base par heure
-Fr.
-Allocations familiales par mois
-Fr.
-13e salaire mensuel 8,33%
-Horaire de travail: 45 heures par
-semaine
-Salaire annuel: Fr. 18.25 × 45 × 52
-13e salaire mensuel
-Allocations familiales Fr. 365.– × 12
-Gain annuel
-Indemnité journalière:
+113.60
 
 1 477.—
 
-18.25
-365.—
+Salaire horaire
+Salaire de base par heure
+Allocations familiales par mois
+13e salaire mensuel 8,33%
+Horaire de travail: 45 heures par
+semaine
+
+Fr. 18.25
+Fr. 365.—
+
+Salaire annuel: Fr. 18.25 × 45 × 52
+13e salaire mensuel
+Allocations familiales Fr. 365.– × 12
 
 42 705.—
 3 557.30
 4 380.—
-50 642.30
+
+Gain annuel
+Indemnité journalière:
 
 50 642.30
-
-× 80% =
-
-111.—
-
+50 642.30
+————— × 80% =
 365
+
 Nombre de jours indemnisés: 22
 Total: 22 × 111.– =
-141
+
+143
+
+Fr.
+
+111.—
 
 2 442.—
 
@@ -3341,30 +3489,31 @@ Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
-Annexe 3142
-(art. 36, 2e al.)
+Annexe 3144
+(art. 36, al. 2)
 
 Evaluation des indemnités pour atteinte à l’intégrité
 1.
-
-2.
-
-142
-
-54
 
 Pour les atteintes à l’intégrité désignées ci-après, l’indemnité s’élève en règle générale au pourcentage indiqué du montant maximum du gain assuré.
 Pour les atteintes à l’intégrité qui sont spéciales ou qui ne figurent pas dans
 la liste, on appliquera le barème par analogie en tenant compte de la gravité
 de l’atteinte. On procédera de même lorsque l’assuré présente simultanément
 plusieurs atteintes à l’intégrité physique ou mentale.
-Les atteintes à l’intégrité pour lesquelles un taux inférieur à 5 pour cent serait appliqué selon le barème ci-après ne donnent droit à aucune indemnité.
+Les atteintes à l’intégrité pour lesquelles un taux inférieur à 5 % serait appliqué selon le barème ci-après ne donnent droit à aucune indemnité.
 Les atteintes à l’intégrité sont évaluées sans les moyens auxiliaires – à l’exception des moyens servant à la vision.
+
+2.
+
+144
+
+54
+
 La perte totale de l’usage d’un organe est assimilée à la perte de celui-ci. En
 cas de perte partielle d’un organe ou de son usage, l’indemnité pour atteinte
 à l’intégrité est réduite en conséquence; toutefois aucune indemnité ne sera
-versée dans les cas où un taux inférieur à 5 pour cent du montant maximum
-du gain assuré serait appliqué.
+versée dans les cas où un taux inférieur à 5 % du montant maximum du gain
+assuré serait appliqué.
 
 Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997 (RO 1998 151).
 
@@ -3375,27 +3524,11 @@ Ordonnance
 Barèmes des indemnités pour atteinte à l’intégrité
 Pour-cent
 
+Pour-cent
+
 Perte d’une phalange du pouce
 ou d’au moins deux phalanges
 d’un autre doigt
-Perte d’une main
-Perte d’un gros orteil
-Perte d’une jambe au niveau
-du genou
-Perte du pavillon d’une oreille
-Scalp
-Perte d’un rein
-Perte des organes génitaux ou de
-la capacité de reproduction
-Perte de l’ouïe d’un côté
-Surdité totale
-Luxation récidivante de l’épaule
-Atteinte très grave et
-douloureuse au fonctionnement
-de la colonne vertébrale
-Tétraplégie
-
-Pour-cent
 
 5
 
@@ -3403,73 +3536,125 @@ Perte totale d’un pouce
 
 20
 
+Perte d’une main
+
 40
 
 Perte d’un bras au niveau du
 coude ou en dessus
-Perte d’un pied
-Perte d’une jambe au dessus
-du genou
-Perte du nez
-Très grave défiguration
-Perte de la rate
-Perte de l’odorat ou du goût
 
 50
+
+Perte d’un gros orteil
 
 5
-40
-10
+
+Perte d’un pied
+
 30
-20
+
+Perte d’une jambe au niveau
+du genou
+
 40
-15
-85
-10
+
+Perte d’une jambe au dessus
+du genou
+
 50
 
+Perte du pavillon d’une oreille
+
+10
+
+Perte du nez
+
+30
+
+Scalp
+
+30
+
+Très grave défiguration
+
+50
+
+Perte d’un rein
+
+20
+
+Perte de la rate
+
+10
+
+Perte des organes génitaux ou
+de la capacité de reproduction
+
+40
+
+Perte de l’odorat ou du goût
+
+15
+
+Perte de l’ouïe d’un côté
+
+15
+
+Perte de la vue d’un côté
+
+30
+
+Surdité totale
+
+85
+
+Cécité totale
+
 100
+
+Luxation récidivante de l’épaule
+
+10
+
+Grave atteinte à la capacité de
+mastiquer
+
+25
+
+Atteinte très grave et douloureuse au fonctionnement de la
+colonne vertébrale
+
+50
+
+Paraplégie
+
+90
+
+Tétraplégie
+
+100
+
+Atteinte très grave à la fonction pulmonaire
+
+80
 
 Atteinte très grave à la fonction
 rénale
 
 80
 
-Epilepsie post-traumatique avec
-crises ou sous médicamentation
-permanente sans crise
+Atteinte à des fonctions psychi- 20
+ques partielles, comme la
+mémoire et la capacité de
+concentration
+
+Epilepsie post-traumatique
+avec crises ou sous médicamentation permanente sans crise
 
 30
 
-30
-50
-30
-50
-10
-15
-
-Perte de la vue d’un côté
-Cécité totale
-Grave atteinte à la capacité de
-mastiquer
-Paraplégie
-
-30
-100
-25
-
-Atteinte très grave à la fonction
-pulmonaire
-Atteinte à des fonctions psychiques partielles, comme la mémoire et la capacité de concentration
-Très grave trouble organique de
-la parole, très grave syndrome
-moteur ou psychoorganique
-
-80
-
-90
-
-20
+Très grave trouble organique
+de la parole, très grave syndrome moteur ou psychoorganique
 
 80
 
