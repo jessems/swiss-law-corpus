@@ -4,8 +4,8 @@ sr: "0.961.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/43"
 title: "Abkommen vom 19. Dezember 1996 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Direktversicherung sowie die Versicherungsvermittlung (mit Anhang)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20020101-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 19971
 Ratifikationsurkunden ausgetauscht am 9. Juli 1998
 In Kraft getreten am 9. Juli 1998
 
-(Stand am 4. Mai 2004)
+(Stand am 11. Mai 2004)
 
 Der Schweizerische Bundesrat
 und
@@ -129,9 +129,8 @@ Art. 6
 Anwendung innerstaatlichen Rechts
 
 Das innerstaatliche Recht der Vertragsparteien wird angewandt auf Sachverhalte, die
-nicht unter dieses Abkommen fallen, sowie auf Fragen, die zu den unter dieses
-Abkommen fallenden Sachverhalten gehören, sofern sie von diesem Abkommen
-nicht geregelt werden.
+nicht unter dieses Abkommen fallen, sowie auf Fragen, die zu den unter dieses Abkommen fallenden Sachverhalten gehören, sofern sie von diesem Abkommen nicht
+geregelt werden.
 
 C. Vollzug des Abkommens
 Art. 7
@@ -335,19 +334,16 @@ Versicherungsunternehmen im Sinne dieses Abkommens sind
 Versicherungsunternehmen mit Sitz in der Schweiz.
 Art. 3
 
-Alleinige Zuständigkeit der Aufsichtsbehörde des Sitzlandes
+Zuständigkeit der Aufsichtsbehörden
 
-1 Die Finanzaufsicht über ein Versicherungsunternehmen, einschliesslich der Tätig-
-
-keiten, die es über Niederlassungen und im Dienstleistungsverkehr ausübt, liegt in
+1. Die Finanzaufsicht über ein Versicherungsunternehmen, einschliesslich der Tätigkeiten, die es über Niederlassungen und im Dienstleistungsverkehr ausübt, liegt in
 der alleinigen Zuständigkeit der Aufsichtsbehörde des Sitzlandes.
-2 Die Finanzaufsicht umfasst, bezogen auf die gesamte Geschäftstätigkeit des Ver-
-
-sicherungsunternehmens, insbesondere die Prüfung seiner Solvabilität und die
 
 2
 
-Bereinigt durch Art. 2 des Beschlusses 2/2001 der Gemischten Kommission SchweizLiechtenstein vom 19. Dez. 2001 (AS 2004 2327).
+Bereinigt durch Art. 2 des Beschlusses 2/2001 der Gemischten Kommission SchweizLiechtenstein vom 19. Dez. 2001 (AS 2004 2327) und Art. 1 des Beschlusses 5/2003 der
+Gemischten Kommission Liechtenstein-Schweiz vom 19. Dez. 2003, in Kraft seit 1. Febr.
+2004 (AS 2004 2447).
 
 7
 
@@ -355,7 +351,10 @@ Bereinigt durch Art. 2 des Beschlusses 2/2001 der Gemischten Kommission SchweizL
 
 Versicherungen
 
+2. Die Finanzaufsicht umfasst, bezogen auf die gesamte Geschäftstätigkeit des
+Versicherungsunternehmens, insbesondere die Prüfung seiner Solvabilität und die
 Prüfung der Bildung versicherungstechnischer Rückstellungen und der Vermögenswerte zu deren Bedeckung.
+3. Die Geldwäschereiaufsicht richtet sich nach Abschnitt IV.
 Art. 4
 
 Inspektionen vor Ort
@@ -399,19 +398,19 @@ Missachtung der Rechtsvorschriften des Tätigkeitslandes
 1 Falls ein Versicherungsunternehmen die Rechtsvorschriften des Tätigkeitslandes
 
 nicht einhält, fordert die Aufsichtsbehörde des Sitzlandes auf Verlangen der Aufsichtsbehörde des Tätigkeitslandes das Versicherungsunternehmen mit allen geeigneten Massnahmen auf, die Unregelmässigkeiten einzustellen.
-2 Bei anhaltenden Verstössen kann die Aufsichtsbehörde des Tätigkeitslandes nach
-
-Unterrichtung der Aufsichtsbehörde des Sitzlandes dem Versicherungsunternehmen
-im Tätigkeitsland die weitere Geschäftstätigkeit untersagen sowie alle erforderlichen
-Massnahmen anordnen.
 
 8
 
 Direktversicherung - Abk. mit Liechtenstein
 
-Art. 9
-
 0.961.514
+
+2 Bei anhaltenden Verstössen kann die Aufsichtsbehörde des Tätigkeitslandes nach
+
+Unterrichtung der Aufsichtsbehörde des Sitzlandes dem Versicherungsunternehmen
+im Tätigkeitsland die weitere Geschäftstätigkeit untersagen sowie alle erforderlichen
+Massnahmen anordnen.
+Art. 9
 
 Berichterstattung
 
@@ -456,7 +455,12 @@ Darlegungen für die ersten drei Geschäftsjahre betreffend die finanziellen
 Mittel, die zur Deckung der Verpflichtungen und der Solvabilitätsspanne zur
 Verfügung stehen;
 
+9
+
+0.961.514
 d)
+
+Versicherungen
 
 voraussichtliche Kosten für den Aufbau der Verwaltung und des Vertreternetzes sowie die dafür bereitstehenden Mittel (Organisationsfonds);
 
@@ -468,11 +472,6 @@ f)
 
 Name des Generalbevollmächtigten. Dieser muss mit ausreichender Vollmacht versehen sein, über persönliche Integrität verfügen und im Stande
 sein, die Niederlassung tatsächlich und fachkundig zu leiten;
-9
-
-0.961.514
-
-Versicherungen
 
 g)
 
@@ -517,19 +516,20 @@ der erforderlichen Angaben die rechtliche Zulässigkeit des Vorhabens.
 3 Bei Unbedenklichkeit teilt sie der liechtensteinischen Aufsichtsbehörde unter den
 
 gleichen Bedingungen die gleichen Angaben und Bestätigungen mit wie die Aufsichtsbehörden der EWR-Länder.
+
+10
+
+Direktversicherung - Abk. mit Liechtenstein
+
 Art. 15
+
+0.961.514
 
 Änderung der Angaben
 
 Änderungen der in Artikel 14 erwähnten Angaben sind vom Versicherungsunternehmen der schweizerischen Aufsichtsbehörde spätestens einen Monat vor deren
 Durchführung schriftlich mitzuteilen. Letztere teilt diese der liechtensteinischen
 Aufsichtsbehörde unverzüglich mit.
-
-10
-
-Direktversicherung - Abk. mit Liechtenstein
-
-0.961.514
 
 III. Geschäftstätigkeit der liechtensteinischen
 Versicherungsunternehmen in der Schweiz
@@ -576,6 +576,12 @@ d)
 
 Name und Anschrift der Niederlassung;
 
+11
+
+0.961.514
+
+Versicherungen
+
 e)
 
 Name des Generalbevollmächtigten. Dieser muss mit ausreichender Vollmacht versehen sein, über persönliche Integrität verfügen und im Stande
@@ -590,18 +596,10 @@ g)
 Vorlage einer Erklärung, dass das Versicherungsunternehmen
 – in der Schweiz Mitglied des nationalen Versicherungsbüros und des
 nationalen Garantiefonds geworden ist,
-11
-
-0.961.514
-
-Versicherungen
-
-–
-
-vom Versicherungsnehmer den Unfallverhütungsbeitrag nach Artikel 1
+– vom Versicherungsnehmer den Unfallverhütungsbeitrag nach Artikel 1
 Absatz 3 des Unfallverhütungsbeitragsgesetzes vom 25. Juni 19763 erhebt und ihn dem Schweizerischen Fonds für Unfallverhütung im Strassenverkehr überweist,
-
 sofern es die Motorfahrzeug-Haftpflichtversicherung zu tätigen beabsichtigt.
+
 Art. 20
 
 Allgemeininteresse
@@ -632,10 +630,15 @@ Voraussetzungen und Verfahren
 
 der Schweiz abschliessen, so ist die Aufnahme und Ausübung einer solchen Tätigkeit nur zulässig, wenn die liechtensteinische Aufsichtsbehörde der schweizerischen
 Aufsichtsbehörde folgende Angaben und Bestätigungen macht:
-
 3
 
 12
+
+SR 741.81
+
+Direktversicherung - Abk. mit Liechtenstein
+
+0.961.514
 
 a)
 
@@ -650,12 +653,6 @@ eine Bescheinigung über die Versicherungszweige, die das Versicherungsunternehm
 c)
 
 eine Aufstellung über Art und Natur der Risiken, die das Versicherungsunternehmen in der Schweiz decken will.
-
-SR 741.81
-
-Direktversicherung - Abk. mit Liechtenstein
-
-0.961.514
 
 2 Das
 
@@ -689,6 +686,9 @@ Art. 25
 Aufgaben des Vertreters für die Abwicklung von Schadenfällen
 
 Dem in Artikel 24 genannten Vertreter obliegen folgende Aufgaben:
+
+4
+
 a)
 
 Sammlung aller erforderlichen Informationen über Schadenfälle;
@@ -710,21 +710,36 @@ Vertretung des Versicherungsunternehmens unter Einschluss des Rechts auf
 Substituierung vor den schweizerischen Gerichten und Behörden hinsichtlich des Bestehens und der Gültigkeit einer Versicherungspolice über die
 Motorfahrzeug-Haftpflichtversicherung.
 
+SR 741.81
+
+13
+
+0.961.514
 Art. 26
+
+Versicherungen
 
 Änderung der Angaben
 
 Änderungen der in den Artikeln 23 und 24 erwähnten Angaben sind vom Versicherungsunternehmen der liechtensteinischen Aufsichtsbehörde spätestens einen Monat
 vor deren Durchführung schriftlich mitzuteilen. Letztere teilt diese der schweizerischen Aufsichtsbehörde unverzüglich mit.
 
-4
+IV. Geldwäschereiaufsicht
+Art. 27
 
-SR 741.81
+Zuständigkeit der Aufsichtsbehörden
 
-13
+1. Die Aufsicht über die Massnahmen zur Bekämpfung der Geldwäscherei obliegt
+bei Niederlassungsgeschäften der Aufsichtsbehörde des Tätigkeitslandes, bei Dienstleistungsgeschäften derjenigen des Sitzlandes.
+2. Als Niederlassungsgeschäfte gelten die durch eine Niederlassung im Tätigkeitsland, als Dienstleistungsgeschäfte die vom Sitzland aus abgeschlossenen Versicherungsverträge.
+Art. 28
 
-0.961.514
+Anwendbares Recht
+
+1. Im Hinblick auf die Massnahmen zur Bekämpfung der Geldwäscherei unterliegen
+
+Niederlassungsgeschäfte der Gesetzgebung des Tätigkeitslandes, Dienstleistungsgeschäfte derjenigen des Sitzlandes; Absatz 2 bleibt vorbehalten.
+2. Die Beträge nach Artikel 4 Absatz 2 Buchstaben b und c des liechtensteinischen
+Gesetzes vom 22. Mai 1996 über die beruflichen Sorgfaltspflichten bei Finanzgeschäften gelten auch für Dienstleistungsgeschäfte schweizerischer Versicherungsunternehmen.
 
 14
-
-Versicherungen
