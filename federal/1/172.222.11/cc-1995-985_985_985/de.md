@@ -4,8 +4,8 @@ sr: "172.222.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/985_985_985"
 title: "Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung)"
 lang: "de"
-version: "2000-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/985_985_985/20000601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-985_985_985-20000601-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/985_985_985/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-985_985_985-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Pensionskasse des Bundes
 172.222.11
 
 (PKB-Verordnung)
-vom 21. Dezember 1994 (Stand am 13. Juni 2000)
+vom 21. Dezember 1994 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 5 Absatz 5 Buchstaben a–d, 20 Absatz 4, 27
@@ -33,17 +33,14 @@ Arbeitgeber mit weniger als 20 Arbeitnehmerinnen und Arbeitnehmern werden in
 der Regel nicht in die Pensionskasse des Bundes (PKB) aufgenommen.
 Art. 2
 
-Mitgliedschaft von Arbeitnehmerinnen und Arbeitnehmern in
-besonderen Verhältnissen
+Mitgliedschaft von Arbeitnehmerinnen und Arbeitnehmern in besonderen Verhältnissen
 (Art. 5 Abs. 5 Bst. a–d)
 
 1 Arbeitnehmerinnen und Arbeitnehmer, deren Beschäftigungsgrad nicht festgelegt
 
-werden kann oder Schwankungen unterworfen ist oder deren Dienstverhältnis
-Unterbrüche aufweist, werden nur in die PKB aufgenommen, wenn ihr Arbeitspensum innerhalb eines Kalenderjahres umgerechnet mindestens einen Drittel eines
-vollen Tagewerkes beträgt oder der erzielte Verdienst dem Mindestlohn nach dem
-Bundesgesetz vom 25. Juni 19824 über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVG) entspricht.
+werden kann oder Schwankungen unterworfen ist oder deren Dienstverhältnis Unterbrüche aufweist, werden nur in die PKB aufgenommen, wenn ihr Arbeitspensum
+innerhalb eines Kalenderjahres umgerechnet mindestens einen Drittel eines vollen
+Tagewerkes beträgt oder der erzielte Verdienst dem Mindestlohn nach dem Bundesgesetz vom 25. Juni 19824 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) entspricht.
 2 Arbeitnehmerinnen und Arbeitnehmer, die von einem Arbeitgeber vorübergehend
 
 angestellt und bei der zuständigen Ausgleichskasse als selbständig Erwerbende gemeldet sind, werden nicht in die Pensionskasse aufgenommen. Für unselbständig
@@ -72,8 +69,9 @@ Bundespersonal
 
 4 Arbeitnehmerinnen und Arbeitnehmer mit Anspruch auf eine volle Invalidenlei-
 
-stung nach dem IV-Gesetz5, deren berufliche Eingliederung erfolgreich abgeschlossen ist, werden in die Pensionskasse aufgenommen, wenn die Anstellung für mehr
-als ein Jahr vorgesehen ist und sie:
+stung nach dem Bundesgesetz vom 19. Juni 19595 über die Invalidenversicherung,
+deren berufliche Eingliederung erfolgreich abgeschlossen ist, werden in die Pensionskasse aufgenommen, wenn die Anstellung für mehr als ein Jahr vorgesehen ist
+und sie:
 a.
 
 pro Arbeitswoche mindestens 14 Arbeitsstunden leisten; oder
@@ -99,10 +97,9 @@ Art. 2b7
 Verrechnung geschuldeter Einkaufssummen
 (Art. 18 Abs. 1)
 
-Hat sich das Mitglied verpflichtet, einen Teil der Einkaufssumme ratenweise zu
-bezahlen, und tritt ein Vorsorgefall ein, so kann das Mitglied oder seine Hinterlassenen die noch offene Summe durch eine einmalige Zahlung oder durch ratenweise
-Amortisation begleichen. Die ratenweise Amortisation erfolgt durch einen Abzug
-bei der monatlichen Rente; dieser wird nach Anhang 2 berechnet.
+Hat sich das Mitglied verpflichtet, einen Teil der Einkaufssumme ratenweise zu bezahlen, und tritt ein Vorsorgefall ein, so kann das Mitglied oder seine Hinterlassenen
+die noch offene Summe durch eine einmalige Zahlung oder durch ratenweise Amortisation begleichen. Die ratenweise Amortisation erfolgt durch einen Abzug bei der
+monatlichen Rente; dieser wird nach Anhang 2 berechnet.
 Art. 2c8
 
 Verrechnung und Anrechnung
@@ -158,8 +155,7 @@ Artikel 30 der PKB-Statuten das letzte Jahr vor dem Altersrücktritt, in den
 
 c.
 
-ordentliche Besoldungs- oder Gehaltserhöhungen, nach Beginn des
-Anspruchs auf Leistungen der Pensionskasse bis zum Höchstbetrag der beim
+ordentliche Besoldungs- oder Gehaltserhöhungen, nach Beginn des Anspruchs auf Leistungen der Pensionskasse bis zum Höchstbetrag der beim
 Austritt massgebenden Besoldungs- bzw. Gehaltsklasse;
 
 d.
@@ -171,8 +167,8 @@ Sinne der Beförderungsvorschriften hätte erwarten können;
 
 e.
 
-Leistungen nach dem Bundesgesetz vom 19. Juni 19929 über die Militärversicherung und nach dem Unfallversicherungsgesetz10 (UVG) sowie Fürsorgeleistungen des Bundes bei Berufsunfällen nach dem Beamtengesetz11,
-soweit sie nicht in der Besoldung oder im Gehalt enthalten sind.
+Leistungen nach dem Bundesgesetz vom 19. Juni 19929 über die Militärversicherung und nach dem Bundesgesetz vom 20. März 198110 über die Unfallversicherung (UVG) sowie Fürsorgeleistungen des Bundes bei Berufsunfällen nach dem Beamtengesetz vom 30. Juni 192711, soweit sie nicht
+in der Besoldung oder im Gehalt enthalten sind.
 
 2 Für
 
@@ -190,10 +186,9 @@ Lohn Schwankungen unterworfen war, wird der mutmasslich entgangene Lohn gestütz
 
 2 Wurde die Besoldung oder das Gehalt vor Beginn des Anspruchs auf Leistungen
 
-der Pensionskasse wegen Unfall, Krankheit, unbezahltem Urlaub, Mutterschaft,
-Arbeitslosigkeit, Kurzarbeit, Militär- oder Zivilschutzdienst herabgesetzt, so stützt
-sich die Ermittlung des mutmasslich entgangenen Lohnes der versicherten Person
-auf die Verhältnisse, wie sie ohne Eintritt des Ereignisses bestanden hätten.
+der Pensionskasse wegen Unfall, Krankheit, unbezahltem Urlaub, Mutterschaft, Arbeitslosigkeit, Kurzarbeit, Militär- oder Zivilschutzdienst herabgesetzt, so stützt sich
+die Ermittlung des mutmasslich entgangenen Lohnes der versicherten Person auf die
+Verhältnisse, wie sie ohne Eintritt des Ereignisses bestanden hätten.
 Art. 5
 
 Veränderung des mutmasslich entgangenen Lohnes
@@ -213,7 +208,7 @@ derzulage entfällt.
 11
 
 SR 833.1
-SR 832.20
+SR 832.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 172.221.10
 
 3
@@ -230,8 +225,7 @@ Bundespersonal
 1 Anrechenbar
 
 sind Leistungen gleicher Art und Zweckbestimmung, die der anspruchsberechtigten Person aufgrund des schädigenden Ereignisses ausgerichtet
-werden. Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte
-Erwerbs-einkommen angerechnet.12
+werden. Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte Erwerbseinkommen angerechnet.12
 
 2 Die Einkünfte von Witwen oder Witwern und Waisen werden zusammengerechnet.
 3 Hat eine Leistung, die bei der Feststellung der Überentschädigung berücksichtigt
@@ -247,12 +241,15 @@ Art. 7
 
 a.
 
-50 Prozent der Ehepaarrente nach AHV-Gesetz13 oder IV-Gesetz14;
+50 Prozent der Ehepaarrente nach Bundesgesetz vom 20. Dezember
+194613 über die Alters- und Hinterlassenenversicherung oder Bundesgesetz
+vom 19. Juni 195914 über die Invalidenversicherung;
 
 b.
 
 Hilflosen- und Integritätsentschädigungen sowie Eingliederungszuschläge
-nach IVG und Integritätsentschädigung nach UVG15.
+nach IVG und Integritätsentschädigung nach Bundesgesetz vom 20. März
+198115 über die Unfallversicherung.
 
 2 Bei Teilzeitbeschäftigten mit vollem Anspruch auf anrechenbare Sozialversiche-
 
@@ -285,9 +282,6 @@ der einmaligen Zahlung anlässlich des Eintritts bzw. der monatlichen
 Amortisationen können Mitglieder einmal pro Kalenderjahr eine zusätzliche direkte
 Einkaufszahlung erbringen.
 
-4 Bei Erhöhung des Beschäftigungsgrades wird die Eintrittsleistung für den erhöhten
-
-versicherten Verdienst auf der Differenz zwischen dem bisherigen und dem neuen
 12
 13
 14
@@ -304,6 +298,9 @@ PKB-Verordnung
 
 172.222.11
 
+4 Bei Erhöhung des Beschäftigungsgrades wird die Eintrittsleistung für den erhöhten
+
+versicherten Verdienst auf der Differenz zwischen dem bisherigen und dem neuen
 versicherten Verdienst sowie dem Alter im Zeitpunkt der Veränderung des Beschäftigungsgrades nach Anhang 1 berechnet.
 5 Der Zins auf der noch nicht bezahlten Einkaufssumme beträgt 4 Prozent.
 
@@ -329,8 +326,7 @@ Austrittsleistung
 
 1 Die Austrittsleistung wird nach Anhang 1 berechnet.
 2 Die Austrittsleistung wird am ersten Tag nach Beendigung des Dienstverhältnisses
-fällig und ab diesem Zeitpunkt verzinst. Der Zinssatz entspricht demjenigen von
-Artikel 7 der Freizügigkeitsverordnung vom 3. Oktober 199416.17
+fällig und ab diesem Zeitpunkt verzinst. Der Zinssatz entspricht demjenigen von Artikel 7 der Freizügigkeitsverordnung vom 3. Oktober 199416.17
 
 Art. 11
 
@@ -349,8 +345,8 @@ der Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, aber höchstens
 Prozent, gewährleistet.
 3 Bei Verminderung des versicherten Verdienstes wegen Herabsetzung des Beschäf-
 
-tigungsgrades oder veränderter dienstlicher Beanspruchung wird die Austrittsleistung auf der Differenz zwischen dem bisherigen und dem neuen versicherten
-Verdienst sowie nach dem Alter im Zeitpunkt der Veränderung nach Anhang 1 berechnet. Vorbehalten bleiben Leistungen nach den Artikeln 30 und 38 der PKBStatuten.
+tigungsgrades oder veränderter dienstlicher Beanspruchung wird die Austrittsleistung auf der Differenz zwischen dem bisherigen und dem neuen versicherten Ver-
+
 16
 17
 
@@ -361,21 +357,19 @@ Fassung des Satzes gemäss Ziff. I der V vom 3. Mai 2000 (AS 2000 1421).
 
 172.222.11
 
-Art. 12
-
 Bundespersonal
+
+dienst sowie nach dem Alter im Zeitpunkt der Veränderung nach Anhang 1 berechnet. Vorbehalten bleiben Leistungen nach den Artikeln 30 und 38 der PKB-Statuten.
+Art. 12
 
 Wegfall der Invalidenleistung wegen Aufnahme einer neuen
 Erwerbstätigkeit
 (Art. 38 Abs. 5 Bst. c und 45 Abs. 2 Bst. e)
 
 1 Der mutmasslich entgangene Lohn richtet sich nach Artikel 4.
-2 Ein
+2 Ein ausreichender beruflicher Vorsorgeschutz besteht, wenn im Einzelfall die neu-
 
-ausreichender beruflicher Vorsorgeschutz besteht, wenn im Einzelfall die
-neuen Versicherungsleistungen insgesamt den Leistungen der PKB gleichwertig
-sind.
-
+en Versicherungsleistungen insgesamt den Leistungen der PKB gleichwertig sind.
 3 Die Versicherten erhalten eine Austrittsleistung, wenn der Anspruch auf eine Inva-
 
 lidenrente wegfällt, weil:
@@ -397,8 +391,7 @@ Art. 13
 Aufnahme in die Einlegerkasse
 (Art. 47 Abs. 3)
 
-In die Einlegerkasse wird aufgenommen, wer während mehr als einem Jahr
-wöchentlich Dienst- oder Arbeitseinsätze leistet und dabei voraussichtlich:
+In die Einlegerkasse wird aufgenommen, wer während mehr als einem Jahr wöchentlich Dienst- oder Arbeitseinsätze leistet und dabei voraussichtlich:
 a.
 
 einen Monatslohn von höchstens einem Zwölftel der maximalen einfachen
@@ -437,19 +430,22 @@ d.
 die Kürzung der Altersrente, der Ehegattenrente und der Waisenrente sowie
 der Invalidenrente und der Kinderrente, wenn bis zur Vollendung des 65.
 Altersjahres oder im Zeitpunkt des Altersrücktritts 40 Versicherungsjahre
-nicht erreicht werden (Art. 31 Abs. 3 Bst. a, 35 Abs. 1, 37 Abs. 1, 39 PKBStatuten) nach Anhang 4;
 
 PKB-Verordnung
 
-e.
-
 172.222.11
+
+nicht erreicht werden (Art. 31 Abs. 3 Bst. a, 35 Abs. 1, 37 Abs. 1, 39 PKBStatuten) nach Anhang 4;
+e.
 
 die Kürzungen der Altersrente und der Ehegattenrente wegen Bezugs der
 Überbrückungsrente (Art. 33 Abs. 2 PKB-Statuten) nach Anhang 5.
 
-Art. 14a18 Verwaltungsgebühren
+Art. 14a18
+
+Verwaltungsgebühren
 (Art. 62 Abs. 1 Bst. b)
+
 1 Verursachen Mitglieder bei der Geltendmachung von Vorbezügen oder Verpfän-
 
 dungen zur Finanzierung von Wohneigentum zum eigenen Bedarf besondere Aufwendungen, die über diejenigen der Bearbeitung eines normalen Gesuchs hinausgehen, kann die PKB diese Kosten auf die Gesuchsteller überwälzen.
@@ -470,10 +466,10 @@ den, werden erst auf den 1. Januar 1996 im Sinne der Artikel 6 und 7 angepasst.
 2 Die Artikel 6 und 7 finden nur Anwendung, wenn der Anspruch auf anrechenbare
 
 Leistungen nach dem 1. Januar 1994 beginnt.
-3 Kinder- und Waisenrenten nach AHV-Gesetz20 oder IV-Gesetz21, die wegen eines
+3 Kinder- und Waisenrenten nach Bundesgesetz vom 20. Dezember 194620 über die
 
-Unterbruchs der Anspruchsberechtigung vor dem 1. Januar 1994 sistiert wurden und
-nach diesem Datum wieder aufleben, werden weiterhin nur zu 50 Prozent angerechnet.
+Alters- und Hinterlassenenversicherung oder Bundesgesetz vom 19. Juni 195921
+über die Invalidenversicherung, die wegen eines Unterbruchs der Anspruchsberechtigung vor dem 1. Januar 1994 sistiert wurden und nach diesem Datum wieder aufleben, werden weiterhin nur zu 50 Prozent angerechnet.
 4 Für Versicherte, die vor dem 1. Januar 1995 eingetreten sind und einen Versiche-
 
 rungsbeginn zwischen 20 Jahren und 20 Jahren und elf Monaten haben und zwischen 61 Jahren und 61 Jahren und elf Monaten in den Ruhestand gehen, wird der
@@ -1530,9 +1526,8 @@ Jahre
 Bundespersonal
 
 Alter bei
-Amortisationsbeginn
-
-Monate
+Amortisations- Monate
+beginn
 
 Jahre
 
@@ -1821,9 +1816,8 @@ Jahre
 PKB-Verordnung
 
 Alter bei
-Amortisationsbeginn
-
-Monate
+Amortisations- Monate
+beginn
 
 Jahre
 
@@ -2611,18 +2605,15 @@ Versicherungsbeginn
 
 Bundespersonal
 
-Anhang 5
+Anhang 523
 (Art. 14 Bst. e)
 
 Monatliche Rentenkürzung pro 1000 Franken bezogener
 monatlicher Überbrückungsrente
-Ueberbrükkungsrente ab
-Jahr
+Männer
+Überbrückungsrente ab
 
-Mann
-Frau
-Frau
-Ueberbrükunverheiratet verheiratet unverheiratet kungsrente ab
+Jahr
 
 Monate
 
@@ -2660,13 +2651,143 @@ Monate
 7
 8
 9
+10
+23
 
 24
 
-Mann
+Überbrückungsrentenzahlung bis Alter (AHV-Rentenbeginn)
+63
+
+63
+
+64
+
+64
+
+65
+
+65
+
 verheiratet
 
-Jahr
+unverheiratet
+
+verheiratet
+
+unverheiratet
+
+verheiratet
+
+unverheiratet
+
+114.40
+111.05
+107.75
+104.40
+101.05
+97.75
+94.40
+91.05
+87.75
+84.40
+81.05
+77.75
+74.40
+71.20
+68.05
+64.85
+61.65
+58.50
+55.30
+52.10
+48.95
+45.75
+42.55
+39.40
+36.20
+33.20
+30.15
+27.15
+24.15
+21.10
+18.10
+15.10
+12.05
+9.05
+6.05
+
+132.50
+128.65
+124.75
+120.90
+117.05
+113.15
+109.30
+105.45
+101.55
+97.70
+93.85
+89.95
+86.10
+82.45
+78.75
+75.10
+71.40
+67.75
+64.05
+60.40
+56.70
+53.05
+49.35
+45.70
+42.00
+38.50
+35.00
+31.50
+28.00
+24.50
+21.00
+17.50
+14.00
+10.50
+7.00
+
+187.20
+183.00
+178.80
+174.60
+170.40
+166.20
+162.00
+157.80
+153.60
+149.40
+145.20
+141.00
+136.80
+132.80
+128.80
+124.85
+120.85
+116.85
+112.85
+108.85
+104.85
+100.90
+96.90
+92.90
+88.90
+85.10
+81.30
+77.50
+73.70
+69.90
+66.10
+62.30
+58.50
+54.70
+50.90
 
 212.10
 208.20
@@ -2702,6 +2823,7 @@ Jahr
 96.05
 92.50
 89.00
+85.45
 
 248.70
 244.15
@@ -2737,6 +2859,264 @@ Jahr
 112.50
 108.35
 104.25
+100.10
+
+160.80
+157.20
+153.60
+150.00
+146.35
+142.75
+139.15
+135.55
+131.95
+128.35
+124.70
+121.10
+117.50
+114.05
+110.65
+107.20
+103.75
+100.35
+96.90
+93.45
+90.05
+86.60
+83.15
+79.75
+76.30
+73.05
+69.75
+66.50
+63.25
+59.95
+56.70
+53.45
+50.15
+46.90
+43.65
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2849).
+
+172.222.11
+
+PKB-Verordnung
+
+Männer
+Überbrückungsrente ab
+
+Jahr
+
+Überbrückungsrentenzahlung bis Alter (AHV-Rentenbeginn)
+63
+
+63
+
+64
+
+64
+
+65
+
+65
+
+Monate
+
+verheiratet
+
+unverheiratet
+
+verheiratet
+
+unverheiratet
+
+verheiratet
+
+unverheiratet
+
+11
+
+3.00
+
+3.50
+
+47.10
+43.30
+39.70
+36.10
+32.50
+28.85
+25.25
+21.65
+18.05
+14.45
+10.85
+7.20
+3.60
+
+81.95
+78.40
+75.05
+71.70
+68.35
+64.95
+61.60
+58.25
+54.90
+51.55
+48.20
+44.80
+41.45
+38.10
+34.95
+31.75
+28.60
+25.40
+22.25
+19.05
+15.90
+12.70
+9.55
+6.35
+3.20
+
+95.95
+91.80
+87.90
+83.95
+80.05
+76.10
+72.20
+68.25
+64.35
+60.40
+56.50
+52.55
+48.65
+44.70
+41.00
+37.25
+33.55
+29.80
+26.10
+22.35
+18.65
+14.90
+11.20
+7.45
+3.75
+
+63
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+64
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+
+40.35
+37.10
+34.00
+30.90
+27.85
+24.75
+21.65
+18.55
+15.45
+12.35
+9.30
+6.20
+3.10
+
+25
+
+172.222.11
+
+Bundespersonal
+
+Monatliche Rentenkürzung pro 1000 Franken bezogener
+monatlicher Überbrückungsrente
+Frauen
+Überbrückungsrente ab
+
+Jahr
+
+Monate
+
+60
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+61
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+62
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+
+26
+
+Überbrückungsrentenzahlung bis Alter (AHV-Rentenbeginn)
+62
+
+62
+
+63
+
+63
+
+verheiratet
+
+unverheiratet
+
+verheiratet
+
+unverheiratet
 
 70.60
 67.60
@@ -2788,128 +3168,85 @@ Jahr
 5.80
 2.90
 
-Mann
-Mann
-verheiratet unverheiratet
-
-Monate
-
-63
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-64
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-78.40
-75.05
-71.70
-68.35
-64.95
-61.60
-58.25
-54.90
-51.55
-48.20
-44.80
+111.00
+107.80
+104.55
+101.35
+98.10
+94.90
+91.65
+88.45
+85.20
+82.00
+78.75
+75.55
+72.30
+69.20
+66.15
+63.05
+59.95
+56.90
+53.80
+50.70
+47.65
+44.55
 41.45
-38.10
-34.95
-31.75
-28.60
-25.40
-22.25
-19.05
-15.90
-12.70
-9.55
-6.35
-3.20
+38.40
+35.30
+32.35
+29.40
+26.50
+23.55
+20.60
+17.65
+14.70
+11.75
+8.85
+5.90
+2.95
 
-91.80
-87.90
-83.95
-80.05
-76.10
-72.20
-68.25
-64.35
-60.40
-56.50
-52.55
-48.65
-44.70
-41.00
-37.25
-33.55
-29.80
-26.10
-22.35
-18.65
-14.90
-11.20
-7.45
-3.75
+111.70
+108.45
+105.20
+101.95
+98.70
+95.45
+92.20
+88.95
+85.70
+82.45
+79.20
+75.95
+72.70
+69.60
+66.50
+63.40
+60.30
+57.20
+54.10
+51.00
+47.90
+44.80
+41.70
+38.60
+35.50
+32.55
+29.60
+26.65
+23.65
+20.70
+17.75
+14.80
+11.85
+8.90
+5.90
+2.95
 
 172.222.11
 
 PKB-Verordnung
 
-Ueberbrükkungsrente ab
-Jahr
-
-Mann
-verheiratet
-
-Mann
-Frau
-Frau
-Ueberbrükunverheiratet verheiratet unverheiratet kungsrente ab
-
-Monate
-
-10
-11
-
-Jahr
-
-85.45
-81.95
-
-Mann
-Mann
-verheiratet unverheiratet
-
-Monate
-
-100.10
-95.95
-
-25
-
-172.222.11
-
-Bundespersonal
-
-Anhang 623
+Anhang 624
 (Art. 2a)
 
 Kapitalabfindung
@@ -3114,15 +3451,15 @@ Witwenrente
 16.600
 16.304
 
-23
-
-26
+24
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 3. Mai 2000 (AS 2000 1421).
 
+27
+
 172.222.11
 
-PKB-Verordnung
+Bundespersonal
 
 Alter
 
@@ -3368,11 +3705,12 @@ Witwenrente
 2.213
 2.080
 1.895
-27
+
+28
 
 172.222.11
 
-Bundespersonal
+PKB-Verordnung
 
 Alter
 
@@ -3473,4 +3811,10 @@ Waisenrente
 0.982
 0.000
 
-28
+29
+
+172.222.11
+
+30
+
+Bundespersonal
