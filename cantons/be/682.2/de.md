@@ -1,0 +1,51 @@
+---
+jurisdiction: "BE"
+number: "682.2"
+title: "Gesetz über den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz"
+lang: "de"
+version: "1974-12-25"
+source: "https://www.lexfind.ch/tolv/242551/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20474"
+format: "pdf-tagged"
+---
+
+Gesetz über den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz
+
+vom 09.09.1974 (Stand 25.12.1974)
+
+Der Grosse Rat des Kantons Bern,
+
+auf Antrag des Regierungsrates,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Der Kanton Bern tritt der unter der BSG-Nummer 682.2-1 veröffentlichten Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz bei.
+
+###### Art. 2
+
+<sup>1</sup> Der Grosse Rat ist ermächtigt, Änderungen der Vereinbarung zu genehmigen oder über den Austritt des Kantons Bern aus der Vereinbarung zu beschliessen.
+
+<sup>2</sup> Das Gesetz vom 18. Februar 1968 über das Salzregal[^1] wird wie folgt geändert:
+
+###### Art. 3
+
+<sup>1</sup> Dieses Gesetz tritt mit dem Ablauf der Referendumsfrist oder mit der Annahme durch das Volk sofort in Kraft[^2].
+
+Bern, 9. September 1974 Im Namen des Grossen Rates Der Präsident: Meyer Der Staatsschreiber: Josi
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 09.09.1974 | 25.12.1974 | Erlass | Erstfassung | - |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.09.1974 | 25.12.1974 | Erstfassung | - |
+
+[^1]: BSG 682.1
+[^2]: 25. 12. 1974
