@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/290"
 title: "Verordnung vom 30. April 1999 über die Gebühren für technische Einrichtungen und Geräte (GebV-STEG)"
 short: "GebV-STEG"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-19990701-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Geräte
 172.048.191
 
 (GebV-STEG)
-vom 30. April 1999 (Stand am 1. Februar 2000)
+vom 30. April 1999 (Stand am 7. Mai 2002)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 7 des Bundesgesetzes vom 19. März 19761 über die Sicherheit
@@ -34,13 +34,12 @@ Art. 2
 
 Gebührenpflicht
 
-1 Eine Gebühr muss bezahlen, wer eine nachträgliche Kontrolle veranlasst, bei der
+1 Für die nachträgliche Kontrolle, bei der sich herausstellt, dass eine technische Ein-
 
-sich herausstellt, dass eine technische Einrichtung oder ein technisches Gerät (TEG)
-nicht den Vorschriften entspricht. Auslagen werden zusätzlich berechnet.
-2 Sind für eine nachträgliche Kontrolle mehrere Personen gebührenpflichtig, so haf-
+richtung oder ein technisches Gerät (TEG) nicht den Vorschriften entspricht, wird
+dem Inverkehrbringer eine Gebühr auferlegt. Die Auslagen werden zusätzlich berechnet.3
+2 Sind für eine nachträgliche Kontrolle mehrere Personen gebührenpflichtig, so haften sie solidarisch.
 
-ten sie solidarisch.
 Art. 3
 
 Gebührenbemessung
@@ -50,21 +49,12 @@ Gebührenbemessung
 tragen je nach Aufwand 160 bis 3000 Franken, wenn das TEG als nicht konform
 oder die Konformitätserklärung oder -bescheinigung als nicht genügend befunden
 wird.
-2 Die nachträgliche Kontrolle nach Absatz 1 umfasst:
+2 ... 4
+3
 
-a.
-
-die formelle Überprüfung, ob:
-1. die Konformitätserklärung (sofern gefordert) in Ordnung ist, und
-2. die technischen Unterlagen vollständig sind;
-
-b.
-
-eine Sicht- und Funktionskontrolle;
-
-c.
-
-eine weitere nachträgliche Kontrolle des beanstandeten TEG.
+Zusätzliche nachträgliche Kontrollen des beanstandeten TEG sowie die technische
+Prüfung durch eine akkreditierte Stelle gelten als Auslagen im Sinne von Artikel 5
+und werden nach Aufwand verrechnet.
 
 AS 1999 1803
 1
@@ -72,19 +62,19 @@ SR 819.1
 2
 Ausdruck gemäss Art. 22 Abs. 1 Ziff. 1 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 1999 (AS 2000 187).
+3
+Fassung gemäss Ziff. II 3 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
+853).
+4
+Augehoben durch Ziff. II 3 der V vom 27. März 2002 (AS 2002 853).
 
 1
 
 172.048.191
 
-Von der Bundesverwaltung erhobene Gebühren und Kosten
-
-3
-
-Zusätzliche nachträgliche Kontrollen des beanstandeten TEG sowie die technische
-Prüfung durch eine akkreditierte Stelle gelten als Auslagen im Sinne von Artikel 5
-und werden nach Aufwand verrechnet.
 Art. 4
+
+Von der Bundesverwaltung erhobene Gebühren und Kosten
 
 Gebührenzuschlag
 
@@ -138,7 +128,6 @@ nachträglichen Kontrollen durchgeführt haben.
 
 organ Einsprache erhoben werden.
 3 Gegen den Einspracheentscheid des Vollzugsorgans kann nach den Bestimmungen
-
 über die Bundesrechtspflege Beschwerde erhoben werden.
 Art. 9
 
@@ -147,21 +136,22 @@ Fälligkeit
 1 Die Gebühr wird fällig:
 
 a.
-2
 
 mit der Mitteilung an die gebührenpflichtige Person;
 
-Technische Einrichtungen und Geräte
-
 b.
-
-172.048.191
 
 im Falle der Anfechtung mit der Rechtskraft des Einsprache- beziehungsweise des Beschwerdeentscheides.
 
 2 Die Zahlungsfrist beträgt 30 Tage von der Fälligkeit an.
 
+2
+
+Technische Einrichtungen und Geräte
+
 Art. 10
+
+172.048.191
 
 Inkasso
 

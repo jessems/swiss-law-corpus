@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/290"
 title: "Ordonnance du 30 avril 1999 relative aux émoluments perçus en matière d'installations et d'appareils techniques (OE-LSIT)"
 short: "OE-LSIT"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-19990701-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/290/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-290-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 relative aux émoluments perçus
 en matière d’installations et d’appareils techniques
 (OE-LSIT)
-du 30 avril 1999 (Etat le 1er février 2000)
+du 30 avril 1999 (Etat le 7 mai 2002)
 
 Le Département fédéral de l’économie,
 vu l’art. 7 de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et
@@ -27,17 +27,17 @@ Art. 1
 Champ d’application
 
 La présente ordonnance régit les émoluments perçus pour les contrôles ultérieurs
-effectués au titre de la LSIT par le Secrétariat d'Etat à l'économie (seco)2 et les
-institutions chargées de l’exécution (organes d’exécution) pour autant qu’aucun
-autre régime d’émoluments ne s’applique.
+effectués au titre de la LSIT par le Secrétariat d’Etat à l’économie (seco)2 et les institutions chargées de l’exécution (organes d’exécution) pour autant qu’aucun autre
+régime d’émoluments ne s’applique.
 Art. 2
 
 Assujettissement
 
-1 Quiconque est à l’origine d’un contrôle ultérieur qui fait apparaître qu’une instal-
+1 Si le contrôle ultérieur met en évidence la non-conformité d’une installation ou
 
-lation ou un appareil technique (IAT) n’est pas conforme aux prescriptions est tenu
-de s’acquitter d’un émolument. Les débours sont calculés en sus.
+d’un appareil technique (IAT) avec les prescriptions de la présente ordonnance, le
+responsable de sa mise en circulation est tenu d’acquitter un émolument. Les
+débours sont calculés en sus.3
 2 Lorsque plusieurs personnes doivent acquitter un émolument pour le même contrôle ultérieur, elles en répondent solidairement.
 
 Art. 3
@@ -48,40 +48,29 @@ Calcul des émoluments
 
 l’IAT ou l’insuffisance de la déclaration ou de l’attestation de conformité, le montant des émoluments perçus est compris entre 160 et 3000 francs, selon le travail
 requis.
-2 Le contrôle ultérieur selon l’al. 1 comprend:
-
-a.
-
-l’examen formel visant à établir si:
-1. la déclaration de conformité (lorsqu’elle est exigée) est en ordre, et
-2. les documents techniques sont complets;
-
-b.
-
-un contrôle visuel et fonctionnel;
+2 ...4
+3 Les contrôles ultérieurs supplémentaires des IAT qui ne satisfont pas aux prescriptions et l’examen technique réalisé par l’organe accrédité sont réputés débours au
+sens de l’art. 5 et sont facturés en fonction du travail occasionné par le contrôle.
 
 RO 1999 1803
 RS 819.1
-Nouvelle dénomination selon l'art. 22 al. 1 ch. 1 de l'O du 17 nov. 1999, en vigueur
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 1 de l’O du 17 nov. 1999, en vigueur
 depuis le 1er juillet 1999 (RO 2000 187).
-
+3
+Nouvelle teneur selon le ch. II 3 de l'O du 27 mars 2002, en vigueur depuis le
+1er mai 2002 (RO 2002 853).
+4
+Abrogé par le ch. II 3 de l'O du 27 mars 2002 (RO 2002 853).
 1
 2
 
 1
 
 172.048.191
-c.
-
-Emoluments et frais perçus par l'administration fédérale
-
-un contrôle supplémentaire pour les IAT qui ne satisfont pas au contrôle
-ultérieur.
-
-3 Les contrôles ultérieurs supplémentaires des IAT qui ne satisfont pas aux prescriptions et l’examen technique réalisé par l’organe accrédité sont réputés débours au
-sens de l’art. 5 et sont facturés en fonction du travail occasionné par le contrôle.
 
 Art. 4
+
+Emoluments et frais perçus par l'administration fédérale
 
 Supplément d’émoluments
 
@@ -142,21 +131,21 @@ Exigibilité
 
 a.
 
-2
-
 dès la notification de la décision à la personne assujettie;
 
-Installations et appareils techniques
-
 b.
-
-172.048.191
 
 si la décision est attaquée, dès l’entrée en force de chose jugée de la réclamation ou de la décision sur recours.
 
 2 Le délai de paiement est de 30 jours à compter de la date d’exigibilité.
 
+2
+
+Installations et appareils techniques
+
 Art. 10
+
+172.048.191
 
 Encaissement
 
@@ -172,7 +161,7 @@ Art. 12
 
 Prescription
 
-1 La créance se prescrit par cinq ans à compter de la date d’exigibilité de l'émolu-
+1 La créance se prescrit par cinq ans à compter de la date d’exigibilité de l’émolu-
 
 ment.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
@@ -182,7 +171,7 @@ Art. 13
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er juillet 1999.
+La présente ordonnance entre en vigueur le 1er juillet 1999.
 
 3
 
