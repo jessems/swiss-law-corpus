@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-19990101-fr-pdf-a.pdf"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-19990701-fr-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Loi fédérale sur l'alcool
 
 680
 
-du 21 juin 1932 (Etat le 24 décembre 1998)
+du 21 juin 1932 (Etat le 6 juillet 1999)
 
 L'Assemblée fédérale de la Confédération suisse,
 vu l'article 32bis de la constitution fédérale1;
@@ -38,10 +38,11 @@ II. Définition
 1 Est réputé «boisson distillée» aux termes de la présente loi l'alcool
 
 éthylique sous toutes ses formes, quel qu'en soit le mode de fabrication.
-2 Sous réserve de la restriction prévue à l'alinéa 3, les produits alcoo-
+2 Sous réserve de la restriction prévue au 3e alinéa, les produits alcoo-
 
-liques obtenus uniquement par fermentation ne sont pas soumis aux
-dispositions de la présente loi.
+liques obtenus uniquement par fermentation dont la teneur en alcool ne
+dépasse pas 15 pour cent du volume ne sont pas soumis aux dispositions
+de la présente loi.3
 3 Les produits additionnés d'alcool tombent sous le coup de la présente
 
 loi.
@@ -55,17 +56,18 @@ Art. 3
 I. Droit de la
 Confédération
 
+1
+2
+3
+
 1 Le droit de fabriquer et de rectifier des boissons distillées appartient
 
 exclusivement à la Confédération.
-2 En règle générale, l'exercice de ce droit est concédé à des sociétés
 
-coopératives ou à d'autres entreprises privées.
-RO 48 437 et RS 6 853
-1
 RS 101
-2
 FF 1931 I 729
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
 
 1
 
@@ -73,6 +75,9 @@ FF 1931 I 729
 
 Monopole de l'alcool
 
+2 En règle générale, l'exercice de ce droit est concédé à des sociétés
+
+coopératives ou à d'autres entreprises privées.
 3 La production non industrielle des eaux-de-vie de fruits et déchets de
 
 fruits, de cidre, de poiré, de raisins, de vin, de marcs de raisins, de lies
@@ -81,17 +86,17 @@ est autorisée si ces matières proviennent exclusivement de la récolte
 indigène du producteur (produits du cru) ou ont été récoltées par ses
 soins à l'état sauvage dans le pays. Toutefois, ces matières ne peuvent
 être distillées que dans des distilleries domestiques au bénéfice d'une
-concession ou pour le compte de commettants.3
+concession ou pour le compte de commettants.4
 4 Ne sont considérées comme produits du cru que les matières prove-
 
 nant du sol exploité par le distillateur ou par le commettant.
 5 Une ordonnance du Conseil fédéral précisera ce qu'il faut entendre par
 
 production non industrielle et désignera les matières premières qui
-peuvent être distillées par les bouilleurs de cru.4
+peuvent être distillées par les bouilleurs de cru.5
 Art. 4
 II. Distilleries
-professionnelles5
+professionnelles6
 1. Formes des
 concessions
 
@@ -99,14 +104,14 @@ concessions
 
 fication des boissons distillées prévoyant un droit de prise en charge de
 la Régie fédérale des alcools et des concessions de fabrication des eauxde-vie de spécialités et de distillation à façon ne prévoyant pas de droit
-de prise en charge.6
-2 Les concessions prévoyant un droit de prise en charge sont accordées:7
+de prise en charge.7
+2 Les concessions prévoyant un droit de prise en charge sont accordées:8
 
-3
 4
 5
 6
 7
+8
 
 2
 
@@ -123,12 +128,6 @@ fixes ou ambulantes qui mettent en œuvre, pour leur propre
 compte, des matières premières indigènes telles que pommes et
 poires, leurs dérivés, cidres et poirés et les déchets de ces matières;
 
-c.
-
-Aux distilleries industrielles, c'est-à-dire aux exploitations qui
-mettent en œuvre des résidus de la fabrication de la levure pressée et du sucre ou d'autres matières premières de provenance
-indigène ou étrangère;
-
 Nouvelle teneur selon l'art. 12 al. 2 de la LF du 23 juin 1944 sur la concession des distilleries
 domestiques, en vigueur depuis le 6 avril 1945 (RS 680.1).
 Nouvelle teneur selon l'art. 12 al. 2 de la LF du 23 juin 1944 sur la concession des distilleries
@@ -144,6 +143,12 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er
 
 Loi sur l'alcool
 
+c.
+
+Aux distilleries industrielles, c'est-à-dire aux exploitations qui
+mettent en œuvre des résidus de la fabrication de la levure pressée et du sucre ou d'autres matières premières de provenance
+indigène ou étrangère;
+
 d.
 
 Aux usines de rectification, c'est-à-dire aux exploitations qui
@@ -155,7 +160,7 @@ Aux fabriques d'alcool, c'est-à-dire aux exploitations qui produisent de l'alco
 
 3 Les concessions ne prévoyant pas de droit de prise en charge sont
 
-accordées:8
+accordées:9
 a.
 
 Aux distilleries de spécialités, c'est-à-dire aux distilleries fixes
@@ -196,10 +201,7 @@ l'affouragement.
 peut être accordée que si la personne du requérant, ainsi que la
 construction et les installations techniques, assurent une exploitation
 rationnelle. Le Conseil fédéral édicte les prescriptions nécessaires. Il
-peut, entre autres, déclarer incompatibles l'exploitation d'une distillerie
-et l'exercice simultané d'une autre profession qui entraverait la surveillance de la distillerie ou du commerce des boissons distillées.
-
-8
+9
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
@@ -210,6 +212,8 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 e
 
 Monopole de l'alcool
 
+peut, entre autres, déclarer incompatibles l'exploitation d'une distillerie
+et l'exercice simultané d'une autre profession qui entraverait la surveillance de la distillerie ou du commerce des boissons distillées.
 5 Le transfert d'une concession à une autre personne ou à une autre dis-
 
 tillerie est subordonné à une autorisation de la Régie fédérale des
@@ -227,7 +231,7 @@ des alcools, sur demande et sans frais.
 motifs ayant justifié l'octroi ou le renouvellement vient à disparaître, la
 Régie peut, après avoir entendu l'intéressé, retirer la concession avant
 son échéance.
-4 ...9
+4 ...10
 
 Art. 7
 3. Contrôle
@@ -246,15 +250,15 @@ l'application de la présente loi, les autoriser à consulter sa comptabilité
 et leur fournir tous renseignements nécessaires.
 3 Une autorisation de la Régie est nécessaire pour acquérir, installer,
 
-déplacer, remplacer ou transformer des appareils à distiller et leurs accessoires.10
+déplacer, remplacer ou transformer des appareils à distiller et leurs accessoires.11
 4 Le Conseil fédéral est autorisé à soumettre aussi au contrôle de la
 
 Régie les installations qui peuvent servir à produire des boissons distillées et qui ne font pas l'objet d'une concession. Le 3e alinéa peut être
-déclaré applicable à ces installations.11
+déclaré applicable à ces installations.12
 
-9
 10
 11
+12
 
 4
 
@@ -269,13 +273,13 @@ Nouvelle teneur selon l'art. 1er de la LF du 25 oct. 1949, en vigueur depuis le 
 
 Loi sur l'alcool
 
-Art. 812
+Art. 813
 Art. 9
 4 Concessions
 prévoyant un
 droit de prise en
 charge
-a. Droit de distiller13
+a. Droit de distiller14
 
 1 Le régime des distilleries qui mettent en œuvre des résidus de la fa-
 
@@ -289,7 +293,7 @@ fruits.
 3 Le contingent des distilleries industrielles, des usines de rectification
 
 et des fabriques d'alcool est fixé dans l'acte de concession.
-Art. 1014
+Art. 1015
 b. Droit de prise
 en charge
 aa. Principes
@@ -316,7 +320,7 @@ fruits à pépins sont soumises à l'imposition conformément aux articles
 20 à 23.
 Art. 11
 bb. Prix de prise
-en charge15
+en charge16
 
 1 Les prix des boissons distillées prises en charge par la Régie fédérale
 
@@ -324,17 +328,17 @@ des alcools sont fixés par le Conseil fédéral.
 2 Les prix des boissons distillées que la Régie fédérale des alcools prend
 
 en charge pour couvrir ses besoins sont fixés compte tenu de l'utilisation
-12
 13
 14
 15
+16
 
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 
 5
@@ -346,15 +350,15 @@ Monopole de l'alcool
 des excédents et des déchets des matières premières ainsi que du coût
 de revient d'une production rationnelle. Les prix peuvent être différents
 selon que l'eau-de-vie est produite en alambic ou en colonne de
-distillation.16
+distillation.17
 3 Pour les boissons distillées que la Régie fédérale des alcools prend en
 
 charge pour absorber les excédents du marché, des prix échelonnés sont
 fixés selon les quantités. Ils doivent être inférieurs à ceux fixés selon le
-2e alinéa.17
+2e alinéa.18
 4
 
-et 5 ...18
+et 5 ...19
 
 6 Le prix payé aux distilleries industrielles et aux fabriques d'alcool doit,
 
@@ -374,38 +378,36 @@ ne prévoyant pas
 de prise en
 charge
 a. Distilleries
-de spécialités19
+de spécialités20
 
 1 Le droit de distiller des spécialités n'est limité ni quant à la quantité de
 
 la production, ni quant à la provenance des matières premières.
 2 La Régie fédérale des alcools ne prend pas en charge les produits des
 
-distilleries de spécialités.20
+distilleries de spécialités.21
 3 Les
 
-eaux-de-vie de spécialités21 tirées de matières indigènes sont
+eaux-de-vie de spécialités22 tirées de matières indigènes sont
 imposées conformément aux dispositions des articles 20 à 23.
-4 ...22
-5 La fabrication des eaux-de-vie de spécialités au moyen de matières
+4 ...23
+5 ...24
 
-premières importées ou de déchets de ces matières est soumise à un
-droit de monopole calculé sur la quantité d'eau-de-vie officiellement
-constatée ou sur la quantité de matières premières et leur rendement
-16
 17
 18
 19
 20
 21
-
 22
+
+23
+24
 
 6
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 Abrogés par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
@@ -416,14 +418,12 @@ Nouvelle expression selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le
 1997 (RO 1997 379 389; FF 1996 I 341). Il a été tenu compte de cette modification dans
 tout le présent texte.
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 680
 
 Loi sur l'alcool
 
-présumé en alcool. Si ce droit n'a pas été acquitté à la frontière, la distillation n'est permise que moyennant autorisation spéciale de la Régie
-et paiement du droit. L'autorisation doit être demandée au plus tard au
-moment où la marchandise est remise au distillateur.
 Art. 13
 b. Distilleries
 à façon
@@ -439,8 +439,8 @@ prévues à l'article 4, les distilleries à façon ne doivent pas travailler po
 leur propre compte, mais seulement pour le compte de commettants.
 Elles ne distilleront, pour le compte de ces derniers, que des matières
 désignées à l'article 14.
-3 L'eau-de-vie ainsi obtenue doit être remise au commettant.23
-4 ...24
+3 L'eau-de-vie ainsi obtenue doit être remise au commettant.25
+4 ...26
 
 Art. 14
 III. Distilleries
@@ -453,7 +453,7 @@ de fruits, de cidre, de poiré, de raisins, de vin, de marcs de raisin, de lies
 de vin, de racines de gentiane, de baies et d'autres matières analogues,
 provenant exclusivement de la récolte indigène du producteur (bouilleur
 de cru) ou récoltées par ses soins à l'état sauvage dans le pays, n'est
-autorisée que dans les distilleries domestiques concessionnaires.25
+autorisée que dans les distilleries domestiques concessionnaires.27
 2 Une concession peut être accordée par la Régie fédérale des alcools,
 
 pour la durée d'une année, au bouilleur de cru dont la récolte a été
@@ -461,14 +461,18 @@ fortement diminuée par la grêle ou un autre phénomène naturel, pour
 lui permettre de distiller ses propres produits et des matières premières
 fournies par des tiers, sans perdre le droit à l'allocation en franchise
 prévue à l'article 16.
-3 ...26
-4 ...27
+3 ...28
+4 ...29
+5 Ils ne peuvent, en règle générale, être transférés à des tiers qu'avec
 
-23
-24
+l'exploitation agricole à laquelle ils appartiennent (domaine de la distillerie). Si le domaine vient à être morcelé, la distillerie ne peut plus
+être exploitée que sur la parcelle où elle se trouvait avant le morcellement.
+
 25
 26
 27
+28
+29
 
 Nouvelle teneur selon l'art. 1er de la LF du 25 oct. 1949, en vigueur depuis le 1er mars 1950
 (RO 1950 I 72 79; FF 1949 I 681).
@@ -485,10 +489,6 @@ Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 Monopole de l'alcool
 
-5 Ils ne peuvent, en règle générale, être transférés à des tiers qu'avec
-
-l'exploitation agricole à laquelle ils appartiennent (domaine de la distillerie). Si le domaine vient à être morcelé, la distillerie ne peut plus
-être exploitée que sur la parcelle où elle se trouvait avant le morcellement.
 6 Le remplacement d'appareils à distiller et d'accessoires, les transfor-
 
 mations susceptibles d'augmenter leur capacité de production, ainsi que
@@ -496,7 +496,7 @@ le transfert à des tiers, si ce transfert n'est pas en rapport avec celui du
 domaine de la distillerie, ne peuvent être opérés qu'avec l'autorisation
 de la Régie. Cette autorisation peut prescrire de quelle façon le
 remplacement ou la transformation doit être opérée.
-7 ...28
+7 ...30
 
 Art. 15
 2. Surveillance
@@ -508,7 +508,7 @@ locaux de surveillance et recourir à la collaboration des autorités cantonales
 2 Le distillateur ne peut faire aucune transformation avant d'avoir fourni
 
 à l'office local de surveillance tous les renseignements prescrits.
-3 et 4 ...29
+3 et 4 ...31
 
 Art. 16
 3. Emploi
@@ -521,7 +521,7 @@ ou à l'état sauvage dans le pays qui est nécessaire à son ménage et à son
 exploitation agricole. Le Conseil fédéral édictera des prescriptions
 destinées à assurer l'efficacité de cette disposition et à prévenir les abus
 dans l'usage de l'eau-de-vie affranchie.
-Art. 1730
+Art. 1732
 
 b. Droit de prise
 en charge de
@@ -536,9 +536,10 @@ analogie.
 2 L'eau-de-vie de fruits à pépins remise à des tiers gratuitement ou
 
 contre rémunération est soumise à l'imposition conformément aux articles 20 à 23.
-28
-29
+
 30
+31
+32
 
 8
 
@@ -552,7 +553,7 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 e
 
 Loi sur l'alcool
 
-Art. 1831
+Art. 1833
 c. Spécialités
 
 1 La Régie fédérale des alcools ne prend pas en charge les eaux-de-vie
@@ -562,7 +563,7 @@ de spécialités produites par les bouilleurs de cru.
 
 contre rémunération sont soumises à l'imposition conformément aux
 articles 20 à 23.
-Art. 1932
+Art. 1934
 IV. Distillation
 à façon
 
@@ -601,8 +602,8 @@ de faire distiller incompatible avec l'exercice d'autres professions si le
 contrôle des matières premières, de la production et de l'utilisation de
 l'eau-de-vie en est entravé.
 
-31
-32
+33
+34
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
@@ -643,7 +644,7 @@ Par le bouilleur de cru (art. 18, 2e al.) ou par le commettant
 3 Le Conseil fédéral peut prévoir que les entreprises qui offrent les
 
 garanties nécessaires soient autorisées à exercer leurs activités touchant
-les boissons distillées en suspension de droit dans un entrepôt fiscal.33
+les boissons distillées en suspension de droit dans un entrepôt fiscal.35
 Art. 21
 2. Base
 de l'imposition
@@ -660,34 +661,43 @@ matières premières et leur rendement moyen présumé, ou à forfait.
 obtenue dans les distilleries domestiques ou pour le
 compte de commettants est imposée pour la quantité vendue ou remise
 à des tiers. Cette imposition peut aussi faire l'objet d'un forfait.
-Art. 22
+Art. 2236
 3. Taux
 de l'impôt
 
-Le Conseil fédéral fixe le taux de l'impôt pour chaque sorte d'eau-devie, les intéressés entendus. Ce taux sera fixé de telle manière que le
-producteur ou le récoltant puissent tirer un prix équitable de leurs matières premières. Le montant de l'impôt ne pourra dépasser en aucun cas
-la différence entre le prix d'achat et le prix de vente de l'eau-de-vie de
-fruits à pépins pratiqués par la Régie.
-Art. 23
+1 Le Conseil fédéral, après avoir entendu les intéressés, fixe le taux de
 
-4. Procédure.
-Exigibilité
+l'impôt. Il tient compte en particulier des taux d'imposition appliqués
+dans les pays voisins.
+2 Il favorise les petits producteurs pour une quantité déterminée de
 
-33
+production, à la condition que les matières premières distillées, au sens
+de l'article 14, 1er alinéa, proviennent exclusivement de leur propre
+production ou aient été récoltées par leur soin à l'état sauvage dans le
+pays.
+3 L'impôt est fixé par hectolitre d'alcool pur à la température de 20 C.
+
+35
+36
 
 10
 
-1 La taxation incombe à la Régie fédérale des alcools. Une ordonnance
-
-du Conseil fédéral en arrêtera la procédure.
-
 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1997 (RO 1997
 379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
 
 680
 
 Loi sur l'alcool
 
+Art. 23
+4. Procédure.
+Exigibilité
+
+1 La taxation incombe à la Régie fédérale des alcools. Une ordonnance
+
+du Conseil fédéral en arrêtera la procédure.
 2 Toute personne assujettie à l'impôt doit tenir les registres, remplir les
 
 formulaires et faire les déclarations nécessaires à la taxation.
@@ -698,59 +708,64 @@ renseignements nécessaires. Ils peuvent consulter la comptabilité des
 distilleries concessionnaires.
 4 La Régie fixe la date à laquelle l'impôt est exigible.
 
-Art. 2434
+Art. 23bis37
+Va. Imposition
+des produits
+alcooliques
+destinés à la
+consommation
+
+1 Sont imposés de la même manière que les eaux-de-vie de spécialités:
+
+a.
+
+Les produits additionnés de boissons distillées;
+
+b.
+
+Les vins naturels, les vins de fruits et de baies et les vins faits à
+partir d'autres matières premières, dont la teneur en alcool
+dépasse 15 pour cent du volume, les spécialités de vin, les vins
+doux et les mistelles;
+
+c.
+
+Les vermouths et autres vins de raisins frais préparés avec des
+plantes ou des substances aromatiques.
+
+2 L'impôt est réduit de 50 pour cent pour:
+
+a.
+
+Les vins naturels, les vins de fruits et de baies et les vins faits à
+partir d'autres matières premières, dont la teneur en alcool est
+de plus de 15 pour cent mais au plus de 22 pour cent du volume;
+
+b.
+
+Les spécialités de vin, les vins doux et les mistelles, dont la
+teneur en alcool est au plus de 22 pour cent du volume;
+
+c.
+
+Les vermouths et autres vins de raisins frais préparés avec des
+plantes ou des substances aromatiques, dont la teneur en alcool
+est au plus de 22 pour cent du volume.
+
+3 Le
+
+Conseil fédéral règle l'assujettissement à l'impôt ainsi que le
+remboursement ou l'imputation de la charge fiscale perçue,
+conformément à la présente loi, sur les matières employées.
+Art. 2438
 VI. ...
 
-Art. 2535
-VII. Appareils
-à distiller sans
-concession
+37
+38
 
-La Régie fédérale des alcools peut ordonner que les appareils à distiller
-qui ne donnent plus droit à une concession soient modifiés de manière
-à exclure tout usage abusif.
-Art. 2636
-
-Chapitre III. Importation, exportation et transit
-Art. 27
-I. Monopole
-d'importation de
-la Confédération
-
-Le droit d'importer les boissons distillées appartient exclusivement à la
-Confédération.
-Art. 28
-
-II. Importation
-par les particuliers
-1. Objet
-a. Eaux-de-vie,
-liqueurs, etc.
-
-1 Les boissons distillées n'entrant pas dans la catégorie des trois-six et
-
-alcools et ne contenant pas plus de 75 pour cent d'alcool pur peuvent
-être importées par des particuliers aux conditions que détermine le
-Conseil fédéral et moyennant paiement d'un droit de monopole fixé sans
-égard à leur richesse en alcool.
-2 L'importation des spécialités de trois-six ou d'alcools, ainsi que des
-
-boissons distillées contenant plus de 75 pour cent d'alcool pur, n'est
-permise qu'au vu d'une autorisation spéciale de la Régie fédérale des
-alcools. Une taxe supplémentaire peut être perçue pour chaque degré en
-sus.
-3 Le droit de monopole peut être augmenté d'un quart pour les impor-
-
-tations d'un poids brut inférieur à 50 kg. Ces importations ne sont dans
-
-34
-35
-36
-
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999 (RO 1997
+379, 1999 1730; FF 1996 I 341).
 Abrogé par le ch. 4 de l'annexe à la loi du 29 avril 1998 sur l'agriculture (RS 910.1).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 11
 
@@ -758,70 +773,83 @@ Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 Monopole de l'alcool
 
-ce cas pas soumises aux dispositions de l'article 41 concernant l'imposition du commerce de détail des boissons distillées.
-4 Le droit de monopole peut être augmenté à concurrence de la moitié
+Art. 2539
+VII. Appareils
+à distiller sans
+concession
 
-pour certaines sortes d'eaux-de-vie qui seront désignées dans une ordonnance d'exécution.
-5 Le droit de monopole peut être abaissé jusqu'au cinquième pour les
+La Régie fédérale des alcools peut ordonner que les appareils à distiller
+qui ne donnent plus droit à une concession soient modifiés de manière
+à exclure tout usage abusif.
+Art. 2640
 
-produits contenant moins de 20 pour cent d'alcool pur.
-Art. 29
-b. Vins riches
-en alcool
+Chapitre III. Importation, exportation et transit
+Art. 2741
+I. Monopole
+d'importation de
+la Confédération
 
-Les vins contenant plus de 12 pour cent d'alcool pur peuvent être soumis
-à un droit de monopole pour l'excédent.
-Art. 30
+1 Le droit d'importer des boissons distillées dont la teneur en alcool est
 
-c. Matières premières
+au moins de 80 pour cent du volume appartient exclusivement à la
+Confédération.
+2 La Régie fédérale des alcools peut autoriser des tiers à importer des
 
-1 L'importation des matières destinées à la distillation est soumise à un
+alcools qu'elle ne commercialise pas elle-même.
+Art. 2842
+II. Importation
+par les particuliers
+1. Objet
+a. Boissons
+distillées
+destinées à la
+consommation,
+b. Produits
+alcooliques
 
-droit de monopole proportionné à leur rendement présumé en alcool. Le
-droit sera remboursé s'il est prouvé que les matières imposées ont été
-utilisées de manière à en rendre toute distillation impossible.
-2 L'article 12, 5e alinéa, est applicable aux matières importées qui n'ont
+Les boissons distillées destinées à la consommation peuvent être importées moyennant le paiement d'un droit de monopole égal à l'impôt
+grevant les eaux-de-vie de spécialités.
+Art. 2943
+Les produits alimentaires solides contenant de l'alcool sont imposés au
+taux du produit alcoolique qu'ils contiennent. Au surplus, les droits de
+monopole perçus à l'importation de produits alcooliques destinés à la
+consommation sont réglés conformément à l'article 23bis.
+Art. 3044
+Art. 3145
 
-pas payé le droit de monopole à la frontière.
-Art. 3137
 d. Produits alcooliques impropres
 à la boisson
 
 Les alcools et les produits contenant de l'alcool qui sont impropres à la
 consommation sont exemptés du droit de monopole. Les articles 37 et
 38 sont applicables par analogie.
-Art. 32 et 3338
+Art. 32 et 3346
 Art. 34
 
-2.39 Perception
+2.47 Perception
 des droits
-
-1 Les droits de monopole et de compensation et taxes supplémentaires
-
-payables à la frontière sont perçus par les agents de la douane pour le
-compte de la Régie fédérale des alcools.
-2 Le calcul, la perception et la garantie de ces droits et taxes sont régis
-
-par la législation douanière.
-3 ...40
-
-37
-38
-39
-40
+47
 
 12
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Abrogés par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 Anciennement ch. 4.
-Abrogé par le ch. I de la LF du 19 déc. 1969 (RO 1970 529; FF 1969 I 1006).
 
 680
 
 Loi sur l'alcool
 
+1 Les droits de monopole payables à la frontière sont perçus par les
+
+organes douaniers pour le compte de la Régie fédérale des alcools.48
+2 Le calcul, la perception et la garantie de ces droits et taxes sont régis
+
+par la législation douanière.
+3 Le
+
+Conseil fédéral peut autoriser les entreprises qui offrent les
+garanties nécessaires à exercer leurs activités touchant les boissons
+distillées en suspension de droit dans un entrepôt fiscal. La taxation
+incombe à la Régie fédérale des alcools.49
 Art. 35
 III. Droits
 de douane
@@ -835,7 +863,7 @@ par la législation douanière.
 
 dérale des alcools paie les droits ordinaires à l'Administration des
 douanes. Le Conseil fédéral peut les remplacer par un taux forfaitaire
-par quintal métrique, poids brut, fixé tous les cinq ans.41
+par quintal métrique, poids brut, fixé tous les cinq ans.50
 Art. 36
 IV. Exportation
 et transit
@@ -847,20 +875,60 @@ ayant acquitté les taxes fiscales a droit à un remboursement proportionné à 
 
 prévues dans la présente loi et grevant les produits exportés. S'il n'est
 pas possible de déterminer le montant exact de ces taxes, le remboursement se fera au taux le plus bas.
+
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+
+50
+
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Abrogés par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Anciennement ch. 4.
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
+Abrogé par le ch. I de la LF du 19 déc. 1969 (RO 1970 529; FF 1969 I 1006). Nouvelle
+teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juillet 1999 (RO 1997
+379, 1999 1730; FF 1996 I 341).
+Nouvelle teneur selon l'art. 1er de la LF du 25 oct. 1949, en vigueur depuis le 1er mars 1950
+(RO 1950 I 72 79; FF 1949 I 681).
+
+13
+
+680
+
+Monopole de l'alcool
+
 3 Le remboursement s'effectue à la fin de l'exercice. Au cours de celui-
 
 ci, la Régie fédérale des alcools peut verser des acomptes.
 4 Aucun remboursement ne sera opéré sur les exportations de quantités
 
 inférieures à 5 kg poids brut.
-5 Le transit de l'alcool, des produits contenant de l'alcool et des matières
+5 Le transit de l'alcool et des produits contenant de l'alcool est exonéré
 
-distillables est exonéré de toute taxe fiscale. Les dispositions de la
+de toute taxe fiscale prévue par la présente loi. Les prescriptions de la
 législation douanière sont applicables à la garantie des droits prévus par
-la présente loi.
+la présente loi.51
 
 Chapitre IV. Vente par la Régie
-Art. 3742
+Art. 3752
 I. Conditions
 
 1 La Régie fédérale des alcools vend les boissons distillées. Elle fixe les
@@ -872,21 +940,6 @@ licence de la Régie fédérale des alcools pour le commerce de gros et qui
 offrent les garanties nécessaires à exercer leurs activités touchant les
 boissons distillées propres à la consommation en suspension de droit
 dans un entrepôt fiscal.
-41
-42
-
-Nouvelle teneur selon l'art. 1er de la LF du 25 oct. 1949, en vigueur depuis le 1er mars 1950
-(RO 1950 I 72 79; FF 1949 I 681).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 à
-l'exception de l'al. 2 qui entre en vigueur le 1er juillet 1997 (RO 1997 379 389; FF 1996 I
-341).
-
-13
-
-680
-
-Monopole de l'alcool
-
 3 Quiconque veut employer de l'alcool exempt de charge fiscale
 
 pour fabriquer des produits impropres à la consommation doit, pour
@@ -896,7 +949,7 @@ dénaturé.
 4 La Régie fédérale des alcools détermine quelle est la dénaturation
 
 appropriée.
-Art. 3843
+Art. 3853
 II. Prix et conditions de vente
 
 1 Le Département fédéral des finances fixe les prix de revient et les
@@ -907,6 +960,26 @@ distillées. Les prix de vente n'incluent pas les frais d'approvisionnement
 2 La charge fiscale grevant les boissons distillées propres à la con-
 
 sommation correspond à l'impôt sur l'eau-de-vie de spécialités.
+
+51
+52
+
+53
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er juillet 1999
+(RO 1997 379, 1999 1730; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 à
+l'exception de l'al. 2 qui entre en vigueur le 1er juillet 1997 (RO 1997 379 389; FF 1996 I
+341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+
+680
+
+Loi sur l'alcool
+
 3 La Régie fédérale des alcools surveille l'utilisation des boissons dis-
 
 tillées qu'elle vend aux détenteurs de licence. L'acheteur doit accorder
@@ -917,8 +990,8 @@ et les pièces justificatives.
 
 Chapitre V.
 Commerce des boissons distillées destinées
-à la consommation44
-Art. 3945
+à la consommation54
+Art. 3955
 I. Définitions
 
 1 Quiconque vend des boissons distillées destinées à la consommation,
@@ -934,27 +1007,10 @@ qui sont remis à un nombre déterminé de personnes.
 
 deurs ou à des entreprises qui emploient des boissons distillées dans
 l'élaboration de leurs produits.
-43
-44
-45
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-
-680
-
-Loi sur l'alcool
-
 4 Toute autre forme de commerce, y compris le débit pour la consom-
 
 mation sur place, est considérée comme commerce de détail.
-Art. 39a46
+Art. 39a56
 II. Régime
 de l'autorisation
 
@@ -966,52 +1022,22 @@ soumis à autorisation.
 ses produits de son cru ou de matières récoltées par ses soins à l'état
 sauvage dans le pays, qui ne débite pas d'eau-de-vie à consommer sur
 place et qui n'en achète pas pour en faire le commerce, n'est pas tenu de
-requérir une autorisation:47
+requérir une autorisation:57
 a.
+
+54
+55
+56
+57
 
 Pour les ventes à des détenteurs d'une autorisation de commerce;
 
-b.48 Pour d'autres ventes, il n'écoule pas plus de 400 litres d'eau-devie par an.
-3 Le Conseil fédéral peut libérer du régime de l'autorisation et ne pas
-soumettre à d'autres dispositions du présent chapitre le commerce de
-denrées alimentaires qui ne contiennent que de minimes quantités de
-boissons distillées, ainsi que celui d'autres produits alcooliques dont la
-vente est réglementée par des dispositions spéciales.
-Art. 4049
-III. Commerce
-de gros
-1. Conditions
-
-1 L'exercice du commerce de gros est subordonné à une licence délivrée
-
-par la Régie fédérale des alcools lorsque la quantité de boissons
-distillées écoulée dépasse 400 litres par an.50
-2 ...51
-3 L'octroi de la licence est subordonné à la condition que le chef de
-
-l'entreprise ou la personne désignée comme responsable du commerce
-de boissons distillées ait l'exercice des droits civils et jouisse d'une
-bonne réputation.52
-
-46
-47
-48
-49
-50
-51
-52
-
-Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1 er janv. 1983 (RO 1982
-694 700; FF 1979 I 57).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
 (RO 1982 694 700; FF 1979 I 57).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982
+694 700; FF 1979 I 57).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 
@@ -1021,20 +1047,70 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 e
 
 Monopole de l'alcool
 
+b.58 Pour d'autres ventes, il n'écoule pas plus de 400 litres d'eau-devie par an.
+3 Le Conseil fédéral peut libérer du régime de l'autorisation et ne pas
+soumettre à d'autres dispositions du présent chapitre le commerce de
+denrées alimentaires qui ne contiennent que de minimes quantités de
+boissons distillées, ainsi que celui d'autres produits alcooliques dont la
+vente est réglementée par des dispositions spéciales.
+Art. 4059
+III. Commerce
+de gros
+1. Conditions
+
+1 L'exercice du commerce de gros est subordonné à une licence délivrée
+
+par la Régie fédérale des alcools lorsque la quantité de boissons
+distillées écoulée dépasse 400 litres par an.60
+2 ...61
+3 L'octroi de la licence est subordonné à la condition que le chef de
+
+l'entreprise ou la personne désignée comme responsable du commerce
+de boissons distillées ait l'exercice des droits civils et jouisse d'une
+bonne réputation.62
 3bis L'octroi de la licence peut en outre être subordonné à la condition
 
-que le requérant offre les garanties financières nécessaires.53
+que le requérant offre les garanties financières nécessaires.63
 4 La Régie fédérale des alcools peut refuser la licence pour le commerce
 
 de gros lorsque le requérant ou la personne désignée comme
 responsable a été, au cours des cinq dernières années, punie pour infraction grave ou à plusieurs reprises pour des infractions à la législation
 sur l'alcool, l'absinthe ou sur le commerce des denrées alimentaires, aux
 prescriptions cantonales sur le commerce de détail des boissons
-alcooliques ou à des prescriptions étrangères similaires.54
+alcooliques ou à des prescriptions étrangères similaires.64
 5 La Régie retire la licence pour le commerce de gros lorsque l'une des
 
 conditions d'octroi n'est plus remplie. Elle peut la retirer lorsque intervient un motif de refus.
-Art. 40a55
+
+58
+59
+60
+61
+62
+63
+64
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
+379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+
+680
+
+Loi sur l'alcool
+
+Art. 40a65
 2. Taxe
 
 1 La licence est octroyée pour une année civile, contre paiement pré-
@@ -1047,19 +1123,12 @@ d'eux.
 3 Le Conseil fédéral peut, en cas de notable modification des circons-
 
 tances, augmenter ou réduire proportionnellement la taxe.
-Art. 4156
+Art. 4166
 IV. Commerce
 de détail
 1. Interdiction
 de faire
 le commerce
-
-53
-54
-55
-56
-
-16
 
 1 Il est interdit d'exercer le commerce de détail de boissons distillées
 
@@ -1085,19 +1154,6 @@ e.
 
 Visites aux consommateurs, sans qu'ils l'aient demandé, aux
 fins de prendre des commandes;
-
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
-379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982
-694 700; FF 1979 I 57).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-
-680
-
-Loi sur l'alcool
 
 f.
 
@@ -1128,7 +1184,21 @@ un nombre indéterminé de personnes, notamment sous les formes de la distributi
 compétente peut accorder des dérogations pour la délivrance de boissons distillées sous les formes suivantes:
 a.
 
+65
+66
+
 Vente sur les voies et places accessibles au public lors de manifestations;
+
+Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1 er janv. 1983 (RO 1982
+694 700; FF 1979 I 57).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+
+17
+
+680
+
+Monopole de l'alcool
 
 b.
 
@@ -1140,7 +1210,7 @@ c.
 Remise gratuite, à des fins publicitaires, à un nombre indéterminé de personnes, lors de foires ou d'expositions auxquelles
 participe le commerce des denrées alimentaires.
 
-Art. 41a57
+Art. 41a67
 1 L'exercice du commerce de détail dans les limites du canton est sub2. Commerce
 de détail dans les
 limites du canton ordonné à une patente délivrée par l'autorité cantonale compétente.
@@ -1155,36 +1225,21 @@ aéronefs et les trains ainsi que sur les bateaux, les commerces de vins et
 de spiritueux, les boutiques hors-taxe, les pharmacies et les drogueries,
 de même que les commerces offrant un large assortiment de denrées
 alimentaires qui comprend également des boissons sans alcool.
-4 ...58
+4 ...68
 5 Est réservée la compétence des cantons de soumettre le commerce de détail
 
 à des restrictions supplémentaires exigées par le bien-être public.
-
-57
-58
-
-Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983 (RO 1982
-694 700; FF 1979 I 57).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
-
-17
-
-680
-
-Monopole de l'alcool
-
 6 Les cantons perçoivent pour la patente de commerce de détail une
 
 redevance dont le montant est déterminé d'après le genre et l'importance
 de l'exploitation.
-Art. 4259
+Art. 4269
 3. Commerce de 1 Celui qui entend exercer le commerce de détail hors des limites du
 détail hors des
 limites du canton canton où le commerce a son siège doit, en sus de la patente pour le
 
 commerce de détail délivrée par le canton, requérir de la Régie une
 autorisation fédérale pour le commerce de détail.
-
 2 Lorsque des boissons distillées sont livrées d'un point de vente ou de
 
 livraison sis en dehors du canton où le commerce a son siège, il est
@@ -1193,6 +1248,23 @@ patente pour le commerce de détail.
 3 L'autorisation fédérale pour le commerce de détail est délivrée pour
 
 une année civile, contre paiement préalable d'une taxe de 2000 francs.
+
+67
+68
+69
+
+18
+
+Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1 er janv. 1983 (RO 1982
+694 700; FF 1979 I 57).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+
+680
+
+Loi sur l'alcool
+
 Le Conseil fédéral peut, en cas de notable modification des circonstances, augmenter ou réduire proportionnellement la taxe.
 4 La Régie retire l'autorisation lorsque le détenteur ne possède plus de
 
@@ -1200,7 +1272,7 @@ patente cantonale pour le commerce de détail. Elle peut en outre la refuser ou 
 5 Une autorisation fédérale pour le commerce de détail n'est pas néces-
 
 saire lorsque la patente cantonale pour le commerce de détail a été délivrée dans chaque canton où des boissons distillées sont livrées.
-Art. 42a60
+Art. 42a70
 V. Prescriptions
 de contrôle
 
@@ -1208,39 +1280,24 @@ Quiconque exerce le commerce des boissons distillées doit accorder aux
 organes de contrôle compétents libre accès aux locaux de vente et
 d'entreposage, leur fournir tous renseignements utiles, leur montrer les
 réserves et leur présenter les livres de commerce et les pièces justificatives.
-Art. 42b61
+Art. 42b71
 
 VI. Limitation
 de la publicité
 
-59
-60
-
-61
-
-18
-
 1 La publicité pour les boissons distillées, qu'elle soit faite par le texte,
 
 l'image ou le son, ne doit contenir que des indications ou des représentations ayant directement trait au produit et à ses propriétés.
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-Introduit par le ch. I de LF du 19 déc. 1980 (RO 1982 694; FF 1979 I 57). Nouvelle teneur
-selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389;
-FF 1996 I 341).
-Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1 er janv. 1983, à
-l'exception de l'al. 3 let. b, c, d et g, en vigueur depuis le 1er janv. 1985 (RO 1982 694 700;
-FF 1979 I 57).
-
-680
-
-Loi sur l'alcool
-
 2 Il est interdit de procéder à des comparaisons de prix et de promettre
 
-des cadeaux ou d'autres avantages.62
+des cadeaux ou d'autres avantages.72
 3 La publicité pour les boissons distillées est interdite:
+
+70
+
+71
+
+72
 
 a.
 
@@ -1264,6 +1321,21 @@ e.
 Lors de manifestations auxquelles participent surtout des enfants et des adolescents ou qui sont organisées principalement
 pour eux;
 
+Introduit par le ch. I de LF du 19 déc. 1980 (RO 1982 694; FF 1979 I 57). Nouvelle teneur
+selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379 389;
+FF 1996 I 341).
+Introduit par le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1 er janv. 1983, à
+l'exception de l'al. 3 let. b, c, d et g, en vigueur depuis le 1er janv. 1985 (RO 1982 694 700;
+FF 1979 I 57).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+
+19
+
+680
+
+Monopole de l'alcool
+
 f.
 
 Dans les commerces ou établissements qui vendent des médicaments ou dont l'activité consiste principalement à sauvegarder la santé;
@@ -1277,7 +1349,7 @@ boissons distillées ou n'ont aucun rapport avec elles.
 
 des boissons distillées ou qui impliquent l'acquisition ou la distribution
 de telles boissons.
-Art. 4363
+Art. 4373
 VII. Coordination
 
 La Régie encourage la coordination entre les cantons en matière de
@@ -1285,32 +1357,12 @@ réglementation du commerce de détail.
 
 Chapitre Va.
 Autres mesures pour diminuer la consommation
-des eaux-de-vie64
-Art. 43a65
+des eaux-de-vie74
+Art. 43a75
 1 Afin de diminuer la consommation des eaux-de-vie, la Confédération
 
 soutien par des subsides les efforts des organisations et institutions qui,
 sur le plan suisse ou intercantonal, luttent contre l'alcoolisme par des
-62
-63
-64
-65
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968 (RO 1968
-83 84; FF 1967 I 361).
-Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1 er janv. 1968 (RO 1968
-83 84; FF 1967 I 361).
-
-19
-
-680
-
-Monopole de l'alcool
-
 mesures préventives. De tels subsides peuvent être affectés notamment
 à l'information et à la recherche.
 2 Les subsides sont versés par la Régie; à cet effet, un montant global
@@ -1321,8 +1373,25 @@ compétent de répartir tout ou partie des subsides.
 
 cantons en vertu de la dîme de l'alcool, est réservé.
 
+73
+74
+75
+
+20
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1 er janv. 1968 (RO 1968
+83 84; FF 1967 I 361).
+Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1 er janv. 1968 (RO 1968
+83 84; FF 1967 I 361).
+
+680
+
+Loi sur l'alcool
+
 Chapitre VI. Répartition des recettes
-Art. 4466
+Art. 4476
 I. Recettes nettes
 de la Régie fédérale
 des alcools
@@ -1331,7 +1400,7 @@ des alcools
 1 Les recettes nettes de la Régie fédérale des alcools sont égales au
 
 produit de la vente des boissons distillées, de leur imposition, des
-amendes, des droits et des autres recettes, diminué des dépenses nécessaires à l'exploitation et des dépenses résultant de la présente loi.67
+amendes, des droits et des autres recettes, diminué des dépenses nécessaires à l'exploitation et des dépenses résultant de la présente loi.77
 2 Les recettes nettes de la Régie reviennent à raison de 90 pour cent à la
 
 Confédération et de 10 pour cent aux cantons.
@@ -1340,9 +1409,9 @@ Confédération et de 10 pour cent aux cantons.
 de résidence, telle qu'elle ressort du dernier recensement fédéral. Entre
 deux recensements fédéraux, on peut se fonder sur les données de la
 statistique progressive.
-4 ...68
+4 ...78
 
-Art. 4569
+Art. 4579
 2. Emploi
 
 1 La Confédération affecte sa part des recettes nettes à l'assurance-
@@ -1357,13 +1426,23 @@ cet emploi.
 3 Tous les trois ans, le Conseil fédéral présente à l'Assemblée fédérale
 
 un rapport sur l'emploi que les cantons ont fait de leur part.
+Art. 4680
+II. Recettes provenant
+des autorisations
+fédérales pour
+le commerce
+de détail
 
-66
-67
-68
-69
+76
+77
+78
+79
+80
 
-20
+Les recettes provenant des taxes perçues annuellement au titre des
+autorisations fédérales pour le commerce de détail sont réparties entre
+les cantons. Elles le sont de la même manière que la part revenant aux
+cantons des recettes nettes de l'imposition des boissons distillées.
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 1 er janv. 1986
 (RO 1985 1965 1966; FF 1981 III 705).
@@ -1372,25 +1451,17 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 e
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1984, en vigueur depuis le 1 er janv. 1986
 (RO 1985 1965 1966; FF 1981 III 705).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+
+21
 
 680
 
-Loi sur l'alcool
-
-Art. 4670
-II. Recettes provenant
-des autorisations
-fédérales pour
-le commerce
-de détail
-
-Les recettes provenant des taxes perçues annuellement au titre des
-autorisations fédérales pour le commerce de détail sont réparties entre
-les cantons. Elles le sont de la même manière que la part revenant aux
-cantons des recettes nettes de l'imposition des boissons distillées.
+Monopole de l'alcool
 
 Chapitre VII. Recours
-Art. 4771
+Art. 4781
 I. Recours
 à la Commission
 de recours
@@ -1401,36 +1472,37 @@ de l'alcool
 recours à la Commission de recours de l'alcool, qui est indépendante de
 l'administration. Font exception les décisions qui, en raison de leur
 objet, ne peuvent pas être attaquées par la voie du recours de droit
-administratif (art. 99 OJ72), ainsi que les décisions relevant de la procédure pénale administrative.
+administratif (art. 99 OJ82), ainsi que les décisions relevant de la procédure pénale administrative.
 2 Le Conseil fédéral règle l'organisation de la Commission de recours
 
 de l'alcool et en nomme les membres. Ceux-ci ne doivent pas faire partie
 de l'administration fédérale.
-Art. 4873
-Art. 4974
+Art. 4883
+Art. 4984
 II. Recours administratif
 
 1 Les décisions de la Régie fédérale des alcools, qui ne sont pas sus-
 
 ceptibles de recours de droit administratif, peuvent faire l'objet d'un
-recours au Département fédéral des finances.75
+recours au Département fédéral des finances.85
 2 Les prononcés pénaux rendus par l'Administration des douanes en
 
 vertu de l'article 59, 3e alinéa, sont soumises à la procédure de recours
-prévue par la loi fédérale sur les douanes76 (art. 109). Au surplus, les
+prévue par la loi fédérale sur les douanes86 (art. 109). Au surplus, les
 décisions que prennent les organes douaniers en vertu de la loi fédérale
 sur l'alcool sont susceptibles de recours à la Régie des alcools.
+Art. 50 et 5187
 
-70
-71
-72
-73
-74
-75
-76
+81
+82
+83
+84
+85
+86
+87
 
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
+22
+
 Nouvelle teneur selon le ch. II 4 de la LF du 24 juin 1977 (9e revision de l'AVS), en vigueur
 depuis le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
 RS 173.110
@@ -1441,17 +1513,15 @@ depuis le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 RS 631.0
-
-21
+Abrogé(s) par le ch. II 4 de la LF du 24 juin 1977 (9e revision de l'AVS) (RO 1978 391; FF
+1976 III 1).
 
 680
 
-Monopole de l'alcool
+Loi sur l'alcool
 
-Art. 50 et 5177
-
-Chapitre VIII. Dispositions pénales78
-Art. 5279
+Chapitre VIII. Dispositions pénales88
+Art. 5289
 A. Infractions
 I. Atteinte aux
 prérogatives de
@@ -1481,7 +1551,7 @@ Enfreint de toute autre façon les prérogatives de la Confédération,
 sera puni de l'emprisonnement jusqu'à six mois ou de l'amende jusqu'à
 concurrence de 20 000 francs, ou s'il en résulte un montant supérieur,
 jusqu'à cinq fois le montant de la perte fiscale occasionnée, à moins que
-l'article 14 de la loi fédérale sur le droit pénal administratif80 ne soit
+l'article 14 de la loi fédérale sur le droit pénal administratif90 ne soit
 applicable.
 2 Lorsque
 
@@ -1491,27 +1561,7 @@ peine d'emprisonnement pourra être prononcée.
 3 Si l'auteur a agi par négligence, la peine sera l'amende jusqu'à con-
 
 currence de 10 000 francs, ou s'il en résulte un montant supérieur, jusqu'à trois fois le montant de la perte fiscale occasionnée.
-
-77
-78
-79
-80
-
-22
-
-Abrogé(s) par le ch. II 4 de la LF du 24 juin 1977 (9e revision de l'AVS) (RO 1978 391; FF
-1976 III 1).
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
-313.0).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-RS 313.0
-
-680
-
-Loi sur l'alcool
-
-Art. 5381
+Art. 5391
 2. Mise en péril
 
 Celui qui, intentionnellement ou par négligence,
@@ -1529,55 +1579,18 @@ c.
 De toute autre manière, compromet les prérogatives de la Confédération,
 
 est passible d'une amende jusqu'à concurrence de 10 000 francs.
-Art. 5482
+Art. 5492
 II. Charges fisca- 1 Celui qui, intentionnellement ou par négligence, soustrait une charge
 les soustraites ou
 fiscale prévue par la législation sur l'alcool ou fait octroyer à lui-même
-compromises83
+compromises93
 
 ou à un tiers un autre avantage fiscal auquel il n'a pas droit (remise,
-restitution de charges fiscales ou autres mesures du même genre) est
-passible d'une amende jusqu'à concurrence de cinq fois le montant des
-charges fiscales soustraites ou de l'avantage fiscal obtenu.84
-1bis Lorsque l'infraction est commise
 
-par métier ou par habitude, le
-maximum de l'amende prévue est augmenté de moitié. En même temps,
-une peine d'emprisonnement pourra être prononcée.85
-2 Celui qui, intentionnellement ou par négligence, compromet le pré-
+93
 
-lèvement d'une charge fiscale ou tente de faire octroyer à lui-même ou
-à un tiers un autre avantage fiscal auquel il n'a pas droit, notamment en
-passant des écritures inexactes ou incomplètes dans la comptabilité
-prescrite, en omettant des communications requises ou en donnant de
-faux renseignements, est passible d'une amende jusqu'à trois fois le
-montant des charges fiscales compromises.86
-3 Les 1er et 2e alinéas ne sont applicables que dans la mesure où l'article
-
-14 de la loi fédérale sur le droit pénal administratif87 ne trouve pas
-application.
-
-81
-82
-83
-84
-85
-86
-87
-
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
-379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-RS 313.0
 
 23
 
@@ -1585,19 +1598,76 @@ RS 313.0
 
 Monopole de l'alcool
 
-Art. 5588
-Art. 5689
+restitution de charges fiscales ou autres mesures du même genre) est
+passible d'une amende jusqu'à concurrence de cinq fois le montant des
+charges fiscales soustraites ou de l'avantage fiscal obtenu.94
+1bis Lorsque l'infraction est commise
+
+par métier ou par habitude, le
+maximum de l'amende prévue est augmenté de moitié. En même temps,
+une peine d'emprisonnement pourra être prononcée.95
+2 Celui qui, intentionnellement ou par négligence, compromet le pré-
+
+lèvement d'une charge fiscale ou tente de faire octroyer à lui-même ou
+à un tiers un autre avantage fiscal auquel il n'a pas droit, notamment en
+passant des écritures inexactes ou incomplètes dans la comptabilité
+prescrite, en omettant des communications requises ou en donnant de
+faux renseignements, est passible d'une amende jusqu'à trois fois le
+montant des charges fiscales compromises.96
+3 Les 1er et 2e alinéas ne sont applicables que dans la mesure où l'article
+
+14 de la loi fédérale sur le droit pénal administratif97 ne trouve pas
+application.
+Art. 5598
+Art. 5699
 IV. Recel
+
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+
+24
 
 Celui qui acquiert, reçoit en don, prend en gage ou en garde à quelque
 titre que ce soit, dissimule, aide à écouler ou met dans le commerce des
 boissons distillées dont il sait ou doit présumer
-a.90 Qu'elles ont été fabriquées, rectifiées ou importées illicitement,
-ou
-b.91 Que les charges fiscales afférentes ont été soustraites,
-est passible des mêmes peines que l'auteur de l'infraction.
-Art. 5792
 
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+RS 313.0
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+313.0).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
+379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+RS 313.0
+Abrogé par le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions (RS 616.1).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+
+680
+
+Loi sur l'alcool
+
+a.100 Qu'elles ont été fabriquées, rectifiées ou importées illicitement, ou
+b.101 Que les charges fiscales afférentes ont été soustraites,
+est passible des mêmes peines que l'auteur de l'infraction.
+Art. 57102
 V. Inobservation
 des prescriptions
 concernant
@@ -1637,30 +1707,7 @@ d'infractions aux prescriptions de l'article 41a, 1er et 2e alinéas, ainsi que
 de poursuivre et de juger de telles infractions, de même que la violation,
 dans le commerce de détail cantonal, des interdictions prévues à l'article
 41.
-
-88
-89
-90
-91
-92
-
-24
-
-Abrogé par le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions (RS 616.1).
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
-(RO 1982 694 700; FF 1979 I 57).
-
-680
-
-Loi sur l'alcool
-
-Art. 5893
+Art. 58103
 VI. Autres infractions
 
 1 Celui qui, intentionnellement ou par négligence, aura contrevenu à une
@@ -1671,54 +1718,17 @@ sous la menace de la peine prévue au présent article, sera puni d'une
 amende jusqu'à concurrence de 5000 francs. Les infractions de peu de
 gravité sont passibles d'un avertissement, le cas échéant sous suite des
 frais.
-2 Le renvoi du contrevenant devant le juge pour infraction à l'article 285
 
-ou 286 du code pénal suisse94 est réservé.
-Art. 5995
-B. Relation avec
-la loi sur le droit
-pénal administratif
-I. Applicabilité
+100
 
-1 La loi fédérale sur le droit pénal administratif96 est applicable, sauf
-
-dispositions contraires des articles 60 à 63.
-2 Sous réserve de l'article 57, 3e alinéa, la Régie est l'autorité adminis-
-
-trative compétente pour poursuivre et juger; à ce titre, elle agit comme
-service de l'administration fédérale.97
-3 Le Conseil fédéral peut charger l'Administration des douanes de
-poursuivre et de juger les infractions de peu de gravité découvertes
-par les organes des douanes, ainsi que de faire exécuter les peines.
-Art. 6098
-
-II. Prescription
-de l'action pénale
-
-La prescription de l'action pénale selon l'article 11, 2e alinéa, de la loi
-fédérale sur le droit pénal administratif99 est aussi applicable aux infractions visées aux articles 52, 53, 55 et 56.
-Art. 61100
-
-93
-
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-94
-RS 311.0
-95
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-96
-RS 313.0
-97
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+101 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+102 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
 (RO 1982 694 700; FF 1979 I 57).
-98
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+103 Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
 313.0).
-99
-RS 313.0
-100 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 
 25
 
@@ -1726,12 +1736,40 @@ RS 313.0
 
 Monopole de l'alcool
 
-Art. 62101
+2 Le renvoi du contrevenant devant le juge pour infraction à l'article 285
+
+ou 286 du code pénal suisse104 est réservé.
+Art. 59105
+B. Relation avec
+la loi sur le droit
+pénal administratif
+I. Applicabilité
+
+1 La loi fédérale sur le droit pénal administratif106 est applicable, sauf
+
+dispositions contraires des articles 60 à 63.
+2 Sous réserve de l'article 57, 3e alinéa, la Régie est l'autorité adminis-
+
+trative compétente pour poursuivre et juger; à ce titre, elle agit comme
+service de l'administration fédérale.107
+3 Le Conseil fédéral peut charger l'Administration des douanes de
+poursuivre et de juger les infractions de peu de gravité découvertes
+par les organes des douanes, ainsi que de faire exécuter les peines.
+Art. 60108
+
+II. Prescription
+de l'action pénale
+
+La prescription de l'action pénale selon l'article 11, 2e alinéa, de la loi
+fédérale sur le droit pénal administratif109 est aussi applicable aux infractions visées aux articles 52, 53, 55 et 56.
+Art. 61110
+Art. 62111
+
 C. Perte fiscale,
 exclusion du
-droit aux contributions102
+droit aux contributions112
 
-1 Les prescriptions de la loi fédérale sur le droit pénal administratif103
+1 Les prescriptions de la loi fédérale sur le droit pénal administratif 113
 
 concernant l'assujettissement à une prestation ou à une restitution
 (art. 12, 13 et 63) sont applicables par analogie au paiement de prestations en compensation de la perte fiscale causée à la Régie fédérale
@@ -1739,14 +1777,50 @@ des alcools du fait d'une infraction.
 2 La perte fiscale est réclamée par la Régie des alcools par une décision
 
 de procédure administrative. Si elle ne peut être déterminée avec
-précision, elle sera fixée par estimation.104
+précision, elle sera fixée par estimation.114
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+
+26
+
+RS 311.0
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1980, en vigueur depuis le 1er janv. 1983
+(RO 1982 694 700; FF 1979 I 57).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+RS 313.0
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en
+vigueur depuis le 1er avril 1991 (RS 616.1).
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+
+680
+
+Loi sur l'alcool
+
 3 Celui qui aura obtenu ou tenté d'obtenir indûment, pour lui-même ou
 
 pour un tiers, une contribution (subside) ou tout autre avantage prévu
 par la législation sur l'alcool, de même que l'exploitation commerciale
 qu'il représente, pourra être privé du droit aux contributions pour une
-durée de trois ans au plus.105
-Art. 63106
+durée de trois ans au plus.115
+Art. 63116
 D. Dommagesintérêts
 
 Celui qui, sans se soustraire au paiement de droits ou impôts dus, sans
@@ -1754,34 +1828,7 @@ causer de perte fiscale ou sans obtenir indûment une contribution
 (subside), occasionne de toute autre manière, par une infraction, un
 dommage pécuniaire à la Régie fédérale des alcools est tenu de la dédommager équitablement, sans préjudice de la poursuite pénale. Le
 montant des dommages-intérêts est fixé par la Régie fédérale des alcools.
-Art. 64107
-
-101
-102
-103
-104
-105
-106
-107
-
-26
-
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en
-vigueur depuis le 1er avril 1991 (RS 616.1).
-RS 313.0
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en
-vigueur depuis le 1er avril 1991 (RS 616.1).
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
-
-680
-
-Loi sur l'alcool
+Art. 64117
 
 Chapitre IX. Recouvrement
 Art. 65
@@ -1794,11 +1841,11 @@ droits prévus dans la présente loi sont recouvrables dès leur
 fixation. Les héritiers sont solidairement responsables de leur paiement,
 même si les droits ne sont pas fixés, jusqu'à concurrence du montant de
 la succession. Pour les recours, ils se substituent au défunt.
-2 ...108
+2 ...118
 
 Art. 66
 II. Poursuites
-pour dettes109
+pour dettes119
 
 1 Les créances prévues dans la présente loi sont recouvrables par voie
 
@@ -1808,8 +1855,31 @@ faillite, à moins que la faillite n'ait déjà été prononcée.
 
 l'existence d'une créance sont assimilés, une fois entrés en force, à des
 jugements exécutoires dans le sens de l'article 80 de la loi fédérale du
-11 avril 1889110 sur la poursuite pour dettes et la faillite.
-3 ...111
+11 avril 1889120 sur la poursuite pour dettes et la faillite.
+115
+116
+117
+118
+119
+120
+
+Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en
+vigueur depuis le 1er avril 1991 (RS 616.1).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+313.0).
+Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
+Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
+Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+313.0).
+RS 281.1
+
+27
+
+680
+
+Monopole de l'alcool
+
+3 ...121
 
 Art. 67
 III. Réquisition
@@ -1822,42 +1892,19 @@ peut en tout temps exiger de lui des sûretés.
 2 La sûreté peut être fournie sous forme de consignation d'espèces ou de
 
 papiers-valeurs ou sous forme de cautionnement. Les articles 66 à 72
-de la loi fédérale du 1er octobre 1925112 sur les douanes sont applicables
+de la loi fédérale du 1er octobre 1925122 sur les douanes sont applicables
 par analogie en ce qui concerne la nature des sûretés et leur constitution.
 La Régie décide de l'acceptation et de la valeur des sûretés.
 3 La réquisition de sûretés est notifiée au redevable par lettre recom-
 
-mandée...113
-
-108
-109
-110
-111
-112
-113
-
-Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
-Nouvelle teneur selon le ch. 11 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-RS 281.1
-Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
-RS 631.0
-Dernière phrase abrogée par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l'OJ (RS
-173.110 in fine, disp. fin. mod. 20 déc. 1968).
-
-27
-
-680
-
-Monopole de l'alcool
-
+mandée...123
 4 La décision de la Régie concernant les sûretés est immédiatement
 
 exécutoire: elle est assimilée à un jugement dans le sens de l'article 80
 et à la réquisition de séquestre dans le sens de l'article 271 de la loi
-fédérale du Il avril 1889114 sur la poursuite pour dettes et la faillite.
+fédérale du Il avril 1889124 sur la poursuite pour dettes et la faillite.
 L'action en mainlevée du séquestre prévue par l'article 279 de cette dernière loi n'est pas recevable.
-Art. 68115
+Art. 68125
 IV. ...
 
 Art. 69
@@ -1879,6 +1926,24 @@ une somme remboursée à tort.
 
 ou partiellement, le droit ou l'amende au cas où, en raison de circonstances spéciales, le recouvrement constituerait un acte de rigueur à
 l'égard du redevable.
+
+121
+122
+123
+
+Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
+RS 631.0
+Dernière phrase abrogée par le ch. II al. 1 ch. 8 de la LF du 20 déc. 1968 modifiant l'OJ (RS
+173.110 in fine, disp. fin. mod. 20 déc. 1968).
+124 RS 281.1
+125 Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
+
+28
+
+680
+
+Loi sur l'alcool
+
 4 Elle peut notamment accorder un sursis pour le paiement de l'impôt
 
 sur les eaux-de-vie de spécialités, afin de tenir compte des conditions
@@ -1887,43 +1952,26 @@ de vente de ces produits.
 
 a l'obligation selon la loi sur l'alcool de tenir une comptabilité n'a lieu
 que s'il apporte la preuve que la marchandise grevée de ladite charge
-fiscale a disparu.116
+fiscale a disparu.126
 6 La remise ou le remboursement d'une charge fiscale au redevable n'a
 
 lieu que si la marchandise est détruite sous contrôle de la Régie dans un
 délai de cinq ans à partir du moment où ladite charge fiscale est devenue
-exigible.117
-
-114
-115
-116
-
-RS 281.1
-Abrogé par le ch. 11 de l'annexe au DPA (RS 313.0).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997
-379 389; FF 1996 I 341).
-117 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
-379 389; FF 1996 I 341).
-
-28
-
-680
-
-Loi sur l'alcool
+exigible.127
 
 Chapitre X. Organisation
 Art. 70
 I. Autorités administratives
 1. Conseil fédéral
 et Département
-des finances118
+des finances128
 
 1 Le Conseil fédéral veille à l'exécution de la présente loi. Il édicte
 
 toutes les dispositions et instructions nécessaires, en tant que cette attribution n'est pas déléguée à d'autres autorités.
 2 Le Département fédéral des finances lui soumet à cet effet des pro-
 
-positions et exécute les décisions prises.119 Il surveille la gestion de la
+positions et exécute les décisions prises.129 Il surveille la gestion de la
 Régie fédérale des alcools et prend les mesures et décisions qui lui sont
 réservées par la présente loi.
 Art. 71
@@ -1935,44 +1983,31 @@ des alcools
 sont gérées par la Régie fédérale des alcools. Celle-ci possède la personnalité civile.
 1bis Les affaires en rapport avec l'utilisation sans distillation des matières
 
-premières relèvent de l'Office fédéral de l'agriculture.120
+premières relèvent de l'Office fédéral de l'agriculture.130
 2 Les fonctionnaires et les employés de la Régie fédérale des alcools
 
-sont soumis au statut des fonctionnaires121.122
-3 La Régie fédérale des alcools tient une comptabilité indépendante;
+sont soumis au statut des fonctionnaires131.132
+126
+127
+128
+129
+130
+131
+132
 
-l'année comptable commence le 1er juillet. La Confédération doit
-avancer à la Régie fédérale des alcools les sommes nécessaires à l'exécution de la présente loi.123
-4 La Régie est exonérée de tout impôt fédéral, cantonal et communal, à
-
-moins qu'il ne s'agisse d'impôt sur des immeubles n'ayant aucun rapport
-direct avec l'exploitation.
-5 ...124
-6 La Régie crée des offices locaux de surveillance qui contrôlent les
-
-distilleries soumises à concession et surveillent la distillerie domestique, prennent livraison ou collaborent à la livraison des boissons
-distillées, déterminent et perçoivent les impôts sur les eaux-de-vie de
-118
-119
-120
-121
-122
-123
-124
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
+379 389; FF 1996 I 341).
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
+379 389; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
 379 389; FF 1996 I 341).
 RS 172.221.10
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
-(RO 1997 379 389; FF 1996 I 341).
-Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des
-postes (RS 783.0 in fine, disp. fin. mod. 21 déc. 1966).
 
 29
 
@@ -1980,11 +2015,24 @@ postes (RS 783.0 in fine, disp. fin. mod. 21 déc. 1966).
 
 Monopole de l'alcool
 
+3 La Régie fédérale des alcools tient une comptabilité indépendante;
+
+l'année comptable commence le 1er juillet. La Confédération doit
+avancer à la Régie fédérale des alcools les sommes nécessaires à l'exécution de la présente loi.133
+4 La Régie est exonérée de tout impôt fédéral, cantonal et communal, à
+
+moins qu'il ne s'agisse d'impôt sur des immeubles n'ayant aucun rapport
+direct avec l'exploitation.
+5 ...134
+6 La Régie crée des offices locaux de surveillance qui contrôlent les
+
+distilleries soumises à concession et surveillent la distillerie domestique, prennent livraison ou collaborent à la livraison des boissons
+distillées, déterminent et perçoivent les impôts sur les eaux-de-vie de
 spécialités. Le Conseil fédéral délimite les compétences et la responsabilité de ces offices et fixe l'indemnité à laquelle ils ont droit pour
 l'exercice de leurs fonctions. Ces frais sont à la charge de la Régie.
-7 ...125
+7 ...135
 
-Art. 72126
+Art. 72136
 Art. 73
 4. Concours
 d'autres autorités
@@ -1994,15 +2042,39 @@ d'autres autorités
 d'autres services de l'administration fédérale, ainsi qu'aux autorités cantonales et communales. Il fixe les contributions aux frais qui doivent
 être versées par la Régie fédérale des alcools. Si la collaboration des
 autorités cantonales et communales est requise, les contributions
-peuvent être mesurées selon la capacité financière des cantons.127
+peuvent être mesurées selon la capacité financière des cantons.137
 2 En outre, les offices de la Confédération, des cantons, des districts, des
 
 cercles et des communes doivent, dans les limites de leurs attributions,
 prêter leur concours à la Régie. Ils doivent entre autres lui dénoncer
 toute contravention dont ils auraient officiellement connaissance et
 l'aider à constater les faits et à poursuivre les coupables.
-Art. 74128
+Art. 74138
 II. ...
+
+133
+134
+135
+136
+137
+138
+
+30
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997
+(RO 1997 379 389; FF 1996 I 341).
+Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des
+postes (RO 1967 1533).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le 1 er avril 1970
+(RO 1970 529 530; FF 1969 I 1006).
+Abrogé par le ch. II 4 de la LF du 24 juin 1977 (9e revision de l'AVS) (RO 1978 391; FF
+1976 III 1).
+
+680
+
+Loi sur l'alcool
 
 Art. 75
 III. Secret de
@@ -2012,7 +2084,7 @@ Les fonctionnaires et employés fédéraux, de même que toutes les autres
 personnes chargées de l'exécution de la présente loi, sont tenus, à l'égard
 des tiers, de garder secrètes les constatations qu'ils font dans l'exercice
 de leurs fonctions.
-Art. 76a129
+Art. 76a139
 
 Ia. Dispositions
 transitoires de la
@@ -2026,25 +2098,6 @@ fédéral peut fixer pour l'eau-de-vie de fruits à pépins un taux d'imposition
 2 D'ici à la date de l'entrée en vigueur d'un taux unique d'imposition
 
 applicable aux boissons distillées indigènes et étrangères, le Conseil
-125
-126
-127
-
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
-Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le 1 er avril 1970
-(RO 1970 529 530; FF 1969 I 1006).
-128 Abrogé par le ch. II 4 de la LF du 24 juin 1977 (9 e revision de l'AVS) (RO 1978 391; FF
-1976 III 1).
-129 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
-379 389; FF 1996 I 341).
-
-30
-
-680
-
-Loi sur l'alcool
-
 fédéral peut fixer pour les boissons distillées propres à la consommation
 vendues par la Régie fédérale des alcools un taux d'imposition supérieur
 à celui appliqué à l'eau-de-vie de spécialités.
@@ -2056,55 +2109,58 @@ transitoires
 
 1 Tous les droits et obligations dérivant de la législation sur l'alcool sont
 
-régis par les dispositions de la présente loi...130
+régis par les dispositions de la présente loi...140
 2 Les rapports de droit découlant de l'application de l'article 18 de la loi
 
-fédérale du 23 décembre 1886131 concernant les spiritueux et de
+fédérale du 23 décembre 1886141 concernant les spiritueux et de
 l'allocation d'indemnités forfaitaires à des distilleries concessionnaires
 demeurent en vigueur.
 3 L'activité des autorités est réglée par les prescriptions de la présente
 
-loi, dès son entrée en vigueur...132
+loi, dès son entrée en vigueur...142
 4 Lors de l'entrée en vigueur de la présente loi, les réserves disponibles
 
 de la Régie, dont le montant sera fixé par arrêté fédéral, devront être
 réparties entre les cantons conformément à l'article 22 de la loi fédérale
-du 29 juin 1900133 sur l'alcool. Le solde sera converti en un fonds
+du 29 juin 1900143 sur l'alcool. Le solde sera converti en un fonds
 d'exploitation de la Régie.
 Art. 77
 II. Clause abrogatoire
+139
+140
+141
+142
+143
+
+Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1 er fév. 1997 (RO 1997
+379 389; FF 1996 I 341).
+Disp. trans. sans objet.
+[RO 10 60. RO 18 273 art. 31]
+Disp. trans. sans objet.
+[RO 18 273, 23 588. RS 680 art. 77]
+
+31
+
+680
+
+Monopole de l'alcool
 
 Sont abrogées, dès l'entrée en vigueur de la présente loi, la loi fédérale
-du 29 juin 1900134 sur l'alcool ainsi que toutes les autres prescriptions
+du 29 juin 1900144 sur l'alcool ainsi que toutes les autres prescriptions
 qui lui sont contraires.
 Art. 78
-
 III. Mise
 en vigueur
 et exécution
 
 Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
 Il édicte les prescriptions nécessaires à son exécution.
-Date de l'entrée en vigueur: 1er janvier 1933135
+Date de l'entrée en vigueur: 1er janvier 1933145
 
-130
-131
-132
-133
-134
-135
-
-Disp. trans. sans objet.
-[RO 10 60. RO 18 273 art. 31]
-Disp. trans. sans objet.
-[RO 18 273, 23 588. RS 680 art. 77]
-[RO 18 273, 23 588]
-Art. 160 du R d'ex. du 19 déc. 1932 [RS 6 881]
-
-31
-
-680
+144
+145
 
 32
 
-Monopole de l'alcool
+[RO 18 273, 23 588]
+Art. 160 du R d'ex. du 19 déc. 1932 [RS 6 881]
