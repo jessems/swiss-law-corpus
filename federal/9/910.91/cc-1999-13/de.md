@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20000301-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 22. Februar 2000)
+vom 7. Dezember 1998 (Stand am 11. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes1
@@ -26,14 +26,13 @@ verordnet:
 Art. 1
 1 Die in dieser Verordnung umschriebenen Begriffe gelten für das Landwirtschafts-
 
-gesetz, das Getreidegesetz vom 20. März 19593 und die gestützt darauf erlassenen
+gesetz, das Getreidegesetz vom 20. März 1959 und die gestützt darauf erlassenen
 Verordnungen.
 2 Die Verordnung regelt zudem das Verfahren für:
 
 a.
 
-die Anerkennung von Betrieben und von Formen der überbetrieblichen
-Zusammenarbeit;
+die Anerkennung von Betrieben und von Formen der überbetrieblichen Zusammenarbeit;
 
 b.
 
@@ -61,8 +60,6 @@ AS 1999 62
 SR 910.1
 2
 SR 916.111.0
-3
-SR 916.111.0
 
 1
 
@@ -70,9 +67,9 @@ SR 916.111.0
 
 Landwirtschaft
 
-4 Werden auf einem Betrieb Produkte nach dem 2. Titel des Landwirtschaftsge-
+4 Werden auf einem Betrieb Produkte nach dem 2. Titel des Landwirtschaftsgesetzes
+hergestellt, so gilt der Produzent als Bewirtschafter.
 
-setzes4 hergestellt, so gilt der Produzent als Bewirtschafter.
 Art. 3
 
 Standardarbeitskraft
@@ -80,25 +77,28 @@ Standardarbeitskraft
 Die Standardarbeitskräfte (SAK) werden nach den folgenden Faktoren berechnet:
 a. Landwirtschaftliche Nutzfläche LN (Art. 14)
 1. LN ohne Spezialkulturen (Art. 15)
-0.035 SAK pro ha
-2. Spezialkulturen ohne Rebflächen in Steil- und Ter0.40 SAK pro ha
-rassenlagen
+2. Spezialkulturen ohne Rebflächen in Steil- und Terrassenlagen
 3. Rebflächen in Steil- und Terrassenlagen
-1.00 SAK pro ha
 b. Nutztiere (Art. 27)
 1. Milchkühe, Milchschafe und Milchziegen
-0.05 SAK pro GVE
-2. Mastschweine, Remonten über 25 kg und abgesetzte 0.01 SAK pro GVE
+2. Mastschweine, Remonten über 25 kg und abgesetzte
 Ferkel
 3. Zuchtschweine
-0.02 SAK pro GVE
 4. andere Nutztiere
+
+0.035 SAK pro ha
+0.40 SAK pro ha
+1.00 SAK pro ha
+0.05 SAK pro GVE
+0.01 SAK pro GVE
+0.02 SAK pro GVE
 0.04 SAK pro GVE
+
 c. Zuschläge
 1. für Hanglagen im Berggebiet und in der Hügelzone
 0.02 SAK pro ha
-2. für den biologischen Landbau
 Faktoren nach Bst. a plus 20%
+2. für den biologischen Landbau
 3. für Hochstamm-Feldobstbäume
 0.01 SAK pro 10 Bäume
 Art. 4
@@ -110,8 +110,8 @@ Milchverwerter
 sellschaften, die Milch bei Produzenten und Produzentinnen kaufen und diese zu
 Milchprodukten verarbeiten oder weiterverkaufen.
 2 Als Milchverwerter gelten auch Direktvermarkter und Verwerter, welche Milch
-
 oder Milchbestandteile zur Herstellung von Milchprodukten von andern Milchverwertern zukaufen.
+
 Art. 5
 
 Direktvermarkter
@@ -126,8 +126,6 @@ Betrieb
 
 1 Als Betrieb gilt ein landwirtschaftliches Unternehmen, das:
 
-4
-
 2
 
 a.
@@ -137,10 +135,6 @@ Pflanzenbau oder Nutztierhaltung oder beide Betriebszweige betreibt;
 b.
 
 eine oder mehrere Produktionsstätten umfasst;
-
-SR
-
-910.1
 
 Landwirtschaftliche Begriffsverordnung
 
@@ -169,12 +163,18 @@ Art. 7
 Hirtenbetrieb
 
 Als Hirtenbetrieb gilt ein Betrieb nach Artikel 6:
-a. der sowohl landwirtschaftliche Nutzfläche (Art. 14) als auch Sömmerungsfläche (Art. 24) aufweist;
-b. auf dem der Hirt:
+a.
+
+der sowohl landwirtschaftliche Nutzfläche (Art. 14) als auch Sömmerungsfläche (Art. 24) aufweist;
+
+b.
+
+auf dem der Hirt:
 1. ganzjährig wohnt,
 2. während des ganzen Jahres eigene Tiere hält, und
 3. während der Sömmerungszeit überwiegend Tiere von Dritten im Lohn
 hält.
+
 Art. 8
 
 Gemeinschaftsweidebetrieb
@@ -194,8 +194,7 @@ c.
 
 d.
 
-von einer öffentlich-rechtlichen Körperschaft oder Allmendkorporation
-bewirtschaftet wird.
+von einer öffentlich-rechtlichen Körperschaft oder Allmendkorporation bewirtschaftet wird.
 
 Art. 9
 
@@ -220,30 +219,31 @@ d.
 über Gebäude oder Einrichtungen verfügt, die für die Sömmerung nötig
 sind;
 
-e.
+e.3 während der Sömmerung bewirtschaftet wird; und
 
-nur während der Sömmerung bewirtschaftet werden kann und in dieser Zeit
-bewirtschaftet wird; und
+3
 
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1378).
+
+3
+
+910.91
 f.
+
+Landwirtschaft
 
 von andern Sömmerungsbetrieben unabhängig ist.
 
 2 Ein Sömmerungsbetrieb mit mehreren Stufen gilt als nur ein Sömmerungsbetrieb.
 
-3
-
-910.91
 Art. 10
-
-Landwirtschaft
 
 Betriebsgemeinschaft
 
-1 Als
+1 Als Betriebsgemeinschaft gilt der Zusammenschluss von zwei oder mehreren Be-
 
-Betriebsgemeinschaft gilt der Zusammenschluss von zwei oder mehreren
-Betrieben, wenn:
+trieben, wenn:
 a.
 
 die Betriebe oder Betriebszentren innerhalb einer Fahrdistanz von höchstens
@@ -266,8 +266,7 @@ der Betriebsgemeinschaft das Land (Art. 14) und die betriebsnotwendigen
 
 e.
 
-der Betriebsgemeinschaft alle Nutztiere und die übrige Fahrhabe der
-Betriebe zu Eigentum übertragen werden;
+der Betriebsgemeinschaft alle Nutztiere und die übrige Fahrhabe der Betriebe zu Eigentum übertragen werden;
 
 f.
 
@@ -284,18 +283,16 @@ h.
 die Betriebsgemeinschaft eine Buchhaltung führt, aus der das Betriebsergebnis sowie dessen Aufteilung auf die Mitglieder der Gemeinschaft ersichtlich
 sind.
 
-2 Eine natürliche Person oder eine Personengesellschaft, die den Betrieb einer Akti-
-
-engesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter
+2 Eine natürliche Person oder eine Personengesellschaft, die den Betrieb einer Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter
 Haftung bewirtschaftet, ist als Mitglied der Betriebsgemeinschaft zugelassen, wenn:
+
 a.
 
 sie an der Gesellschaft über eine Mehrheitsbeteiligung verfügt;
 
 b.
 
-die Aktiven der Gesellschaft zur Hauptsache aus dem bewirtschafteten
-Betrieb bestehen; und
+die Aktiven der Gesellschaft zur Hauptsache aus dem bewirtschafteten Betrieb bestehen; und
 
 c.
 
@@ -303,20 +300,11 @@ die Gesellschaft oder deren Aktionäre beziehungsweise Gesellschafter an
 keinem anderen Betrieb und an keiner anderen Betriebsgemeinschaft beteiligt sind.
 
 3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
-
-Buchstabe e des Bundesgesetzes vom 4. Oktober 19855 über die landwirtschaftliche
-Pacht (LPG) parzellenweise verpachtet waren oder vor dem Zusammenschluss
-bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
-Absatz 1 Buchstabe b nicht.
+Buchstabe e des Bundesgesetzes vom 4. Oktober 19854 über die landwirtschaftliche
+Pacht (LPG) parzellenweise verpachtet waren oder vor dem Zusammenschluss bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach Absatz 1 Buchstabe b nicht.
 4 Die Betriebsgemeinschaft gilt als ein Betrieb.
 
-Art. 11
-
-Tierhaltungsgemeinschaft
-
-1 Eine Tierhaltungsgemeinschaft besteht, wenn:
-
-5
+4
 
 4
 
@@ -324,7 +312,13 @@ SR 221.213.2
 
 Landwirtschaftliche Begriffsverordnung
 
+Art. 11
+
 910.91
+
+Tierhaltungsgemeinschaft
+
+1 Eine Tierhaltungsgemeinschaft besteht, wenn:
 
 a.
 
@@ -355,7 +349,7 @@ die Gemeinschaft das Mitglied bezeichnet hat, das sie vertritt.
 
 2 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
 
-Buchstabe e des LPG6 parzellenweise verpachtet waren oder vor der Zusammenarbeit bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren
+Buchstabe e des LPG5 parzellenweise verpachtet waren oder vor der Zusammenarbeit bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren
 nach Absatz 1 Buchstabe c nicht.
 Art. 12
 
@@ -398,16 +392,7 @@ Landwirtschaftliche Nutzfläche (LN)
 
 Als landwirtschaftliche Nutzfläche gilt die einem Betrieb zugeordnete, für den
 Pflanzenbau genutzte Fläche ohne die Sömmerungsfläche (Art. 24), die dem Bewirtschafter ganzjährig zur Verfügung steht. Dazu gehören:
-
-6
-
-a.
-
-die Ackerfläche;
-
-b.
-
-die Dauergrünfläche;
+5
 
 SR 221.213.2
 
@@ -416,6 +401,14 @@ SR 221.213.2
 910.91
 
 Landwirtschaft
+
+a.
+
+die Ackerfläche;
+
+b.
+
+die Dauergrünfläche;
 
 c.
 
@@ -433,7 +426,7 @@ Hochtunnel, Treibbeet);
 f.
 
 die Fläche mit Hecken, Ufer- und Feldgehölzen, die nicht zum Wald nach
-dem Waldgesetz vom 4. Oktober 19917 gehört.
+dem Waldgesetz vom 4. Oktober 19916 gehört.
 
 Art. 15
 
@@ -471,25 +464,23 @@ der Pflegecharakter überwiegt.
 
 militärischen Übungsplätzen oder im ausgemarchten Bereich von Eisenbahnen und
 öffentlichen Strassen zählen nicht zur landwirtschaftlichen Nutzfläche, ausser wenn
-die Bewirtschafterin oder der Bewirtschafter nachweist, dass sie ausserhalb des
-Bereichs der nichtlandwirtschaftlichen Nutzung liegen und die Hauptzweckbestimmung die landwirtschaftliche Nutzung ist.
+die Bewirtschafterin oder der Bewirtschafter nachweist, dass sie ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung liegen und die Hauptzweckbestimmung die landwirtschaftliche Nutzung ist.
 Art. 17
 
 Flächen im Ausland
 
-1 Im
+1 Im Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines Be-
 
-Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines
-Betriebes, wenn:
+triebes, wenn:
 
+6
 7
-8
 
 6
 
 a.
 
-sie in der ausländischen Wirtschaftszone nach Artikel 28 des Zollgesetzes8
+sie in der ausländischen Wirtschaftszone nach Artikel 28 des Zollgesetzes7
 liegen;
 
 b.
@@ -500,7 +491,6 @@ Produkte erfüllt sind; und
 c.
 
 das Betriebszentrum in der schweizerischen Wirtschaftszone liegt.
-
 SR 921.0
 SR 631.0
 
@@ -508,9 +498,9 @@ Landwirtschaftliche Begriffsverordnung
 
 910.91
 
-2 Als angestammte Flächen gelten Flächen, die mindestens seit dem 1. Mai 1984
+2 Als angestammte Flächen gelten Flächen, die mindestens seit dem 1. Mai 1984 un-
 
-ununterbrochen von einem in der schweizerischen Wirtschaftszone wohnenden Produzenten bewirtschaftet werden.
+unterbrochen von einem in der schweizerischen Wirtschaftszone wohnenden Produzenten bewirtschaftet werden.
 3 Bei Abtretung einer angestammten Fläche kann diese durch eine gleich grosse,
 
 bisher nicht angestammt gewesene Fläche ersetzt werden, sofern die abgetretene
@@ -529,8 +519,8 @@ setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
 Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden.
 Buntbrachen und Rotationsbrachen zählen zur offenen Ackerfläche.
 3 Als Kunstwiese gilt die als Wiese angesäte Fläche, die innerhalb einer Fruchtfolge
-
 während mindestens einer Vegetationsperiode bewirtschaftet wird.
+
 Art. 19
 
 Dauergrünfläche
@@ -547,13 +537,12 @@ nung gemäht wird.
 oder unproduktive Teile einer Weide sind nicht anrechenbar. Anrechenbar sind hingegen die Weideflächen von Waldweiden ausserhalb der Sömmerungsfläche.
 4 Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der
 
-Waldverordnung vom 30. November 19929.
+Waldverordnung vom 30. November 19928.
 5 Heuwiesen im Sömmerungsgebiet gehören zur Dauergrünfläche, wenn:
 
 a.
 
-sie jährlich gemäht werden und die Nutzung auf langjähriger Tradition
-beruht; und
+sie jährlich gemäht werden und die Nutzung auf langjähriger Tradition beruht; und
 
 b.
 
@@ -562,25 +551,25 @@ das geerntete Raufutter zur Winterfütterung auf dem Betrieb verwendet wird.
 6 Flächen, die nicht jährlich gemäht werden, sonst aber die Voraussetzungen für
 
 Heuwiesen im Sömmerungsgebiet nach Absatz 5 erfüllen, gehören, soweit sie tatsächlich genutzt werden, ebenfalls zur Dauergrünfläche, wenn:
-
-9
-
 a.
 
+8
+
 sie zusammenhängend mindestens 20 Aren aufweisen;
-
-b.
-
-ihre Nutzung nicht gefährlich ist; und
 
 SR 921.01
 
 7
 
 910.91
-c.
 
 Landwirtschaft
+
+b.
+
+ihre Nutzung nicht gefährlich ist; und
+
+c.
 
 es sich um eigene oder gepachtete Flächen handelt.
 
@@ -714,7 +703,7 @@ verwendet wird.
 
 2 Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaft-
 
-lichen Zonen-Verordnung vom 7. Dezember 199810 gelten als Sömmerungsflächen,
+lichen Zonen-Verordnung vom 7. Dezember 19989 gelten als Sömmerungsflächen,
 auch wenn sie anders genutzt werden.
 Art. 25
 
@@ -722,8 +711,7 @@ Gemeinschaftsweiden
 
 Gemeinschaftsweiden sind Flächen im Eigentum von öffentlich-rechtlichen oder
 privat-rechtlichen Körperschaften, die traditionell von verschiedenen Tierhaltern
-oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem
-Gemeinschaftsweidebetrieb (Art. 8) gehören.
+oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem Gemeinschaftsweidebetrieb (Art. 8) gehören.
 Art. 26
 
 Sömmerungsweiden
@@ -742,7 +730,7 @@ rien in Grossvieheinheiten (GVE) gelten die Faktoren im Anhang.
 sowie Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas. Für die Umrechnung in
 Raufutter verzehrende Grossvieheinheiten (RGVE) gelten die Faktoren im Anhang.
 
-10
+9
 
 SR 912.1
 
@@ -785,35 +773,33 @@ aus Milch stammt, die auf Betrieben des Berggebietes produziert wurde; und
 b.
 
 in einem Verarbeitungsbetrieb des Berggebietes oder einer Region im Sinne
-des Bundesgesetzes vom 21. März 199711 über Investitionshilfe für Berggebiete (IHG-Region) hergestellt wurde.
+des Bundesgesetzes vom 21. März 199710 über Investitionshilfe für Berggebiete (IHG-Region) hergestellt wurde.
 
-2 Wird die im Berggebiet produzierte Milch in einem Verarbeitungsbetrieb ausser-
-
-halb des Gebietes nach Absatz 1 Buchstabe b zu Käse verarbeitet, so gilt der Käse
+2 Wird die im Berggebiet produzierte Milch in einem Verarbeitungsbetrieb ausserhalb des Gebietes nach Absatz 1 Buchstabe b zu Käse verarbeitet, so gilt der Käse
 als Bergkäse, wenn ein geographischer Zusammenhang mit dem Berggebiet oder der
-IHG-Region besteht.12
+IHG-Region besteht.11
 3 Als Bergkäse gilt auch Alpkäse, der:
 
+10
 11
 12
-13
 
 10
 
 a.
 
-aus Milch stammt, die auf Sömmerungsbetrieben in der Sömmerungszone
+aus Milch stammt, die auf Sömmerungsbetrieben im Sömmerungsgebiet
 produziert wurde; und
 
 b.
 
-in einem Sömmerungsbetrieb oder in einer in der Sömmerungszone liegenden Käserei hergestellt wurde.13
+in einem Sömmerungsbetrieb im Sömmerungsgebiet oder in einer im Sömmerungsgebiet liegenden Käserei hergestellt wurde.12
 
 SR 901.1
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
 381).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-381).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 381). Fassung gemäss Ziff. I
+der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1378).
 
 Landwirtschaftliche Begriffsverordnung
 
@@ -860,8 +846,7 @@ Zuständigkeit
 Tierhaltungsgemeinschaft oder die Fläche liegt.
 2 Besteht zwischen Betrieben in verschiedenen Kantonen eine Abhängigkeit, so ist
 
-für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das
-Betriebszentrum des grösseren Betriebes befindet.
+für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das Betriebszentrum des grösseren Betriebes befindet.
 3 Schliessen sich Betriebe aus verschiedenen Kantonen zu einer Betriebsgemein-
 
 schaft oder einer Tierhaltungsgemeinschaft zusammen, so ist für die Anerkennung
@@ -886,14 +871,14 @@ Art. 34
 
 Übergangsbestimmung
 
-Für die Milchmarktordnung sind die Begriffe der Landwirtschaftlichen Begriffsverordnung vom 26. April 1993 14 bis zum 30. April 1999 anwendbar.
+Für die Milchmarktordnung sind die Begriffe der Landwirtschaftlichen Begriffsverordnung vom 26. April 199313 bis zum 30. April 1999 anwendbar.
 Art. 35
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-14
+13
 
 12
 
@@ -908,9 +893,10 @@ Anhang
 Faktoren für die Umrechnung des Tierbestandes
 in Grossvieheinheiten
 Tiere der Rindergattung
+Zucht und Nutzung
+
 Faktor je Tier
 
-Zucht und Nutzung
 Kühe (ohne Mutter- und Ammenkühe)
 Stiere und Rinder über 2-jährig
 Jungvieh 1- bis 2-jährig
@@ -977,7 +963,6 @@ Bisons unter 3-jährig (Aufzucht und Mast)
 
 0,8
 0,4
-
 13
 
 910.91
@@ -1006,19 +991,13 @@ Zibben (Bock und Ausmast der Jungtiere im Faktor eingerechnet)
 0,125
 
 Schweine
-Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer; 5,7 bis 10,4 Um triebe pro Platz)
+Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer; 5,7 bis 10,4 Umtriebe pro Platz)
 Saugferkel (im Faktor der Mutter eingerechnet)
 Nicht säugende Zuchtsauen über 6 Monate alt (ca. 3 Umtriebe pro Platz)
 Zuchteber
 Abgesetzte Ferkel (ausgestallt mit ca. 25 kg, 8 bis 12 Umtriebe pro Platz
 oder ausgestallt mit ca. 35 kg, 6 bis 8 Umtriebe pro Platz)
 Remonten und Mastschweine (ca. 3 Umtriebe pro Platz)
-Nutzgeflügel
-Zuchthennen, Zuchthähne und Legehennen
-Junghennen, Junghähne und Küken (ohne Mastpoulets)
-Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis 7,5 Umtriebe
-pro Platz)
-Truten jeden Alters (ca. 3 Umtriebe pro Platz)
 
 0,55
 0,0
@@ -1026,6 +1005,13 @@ Truten jeden Alters (ca. 3 Umtriebe pro Platz)
 0,25
 0,06
 0,17
+
+Nutzgeflügel
+Zuchthennen, Zuchthähne und Legehennen
+Junghennen, Junghähne und Küken (ohne Mastpoulets)
+Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis 7,5 Umtriebe
+pro Platz)
+Truten jeden Alters (ca. 3 Umtriebe pro Platz)
 
 0,01
 0,004
