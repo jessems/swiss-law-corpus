@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Verordnung vom 21. Oktober 1987 über die Förderung von Turnen und Sport (Sportförderungsverordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung)1
-vom 21. Oktober 1987 (Stand am 23. November 2004)
+vom 21. Oktober 1987 (Stand am 25. Januar 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 17. März 19722 über die
-Förderung von Turnen und Sport,
+gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 17. März 19722
+über die Förderung von Turnen und Sport,
 verordnet:
 
 1. Kapitel: Turnen und Sport in der Schule
@@ -322,8 +322,7 @@ der NG 4 werden vom Bund, von Kantonen, Gemeinden oder
 Sportverbänden angeboten. Die Arbeit mit den Jugendlichen besteht aus dem Erleben von Sport unter Anleitung und der Pflege der sozialen Aspekte während des
 Lagerlebens.
 
-6 J+S-Angebote der NG 5 werden von Schulen angeboten. Ausserhalb des Pflichtpensums der Schüler und Schülerinnen können J+S-Kurse und J+S-Lager durchgeführt werden. J+S-Lager können auch während der Schulzeit durchgeführt werden.
-Die Bundesbeiträge werden jedoch reduziert.
+6 J+S-Angebote der NG 5 werden von Schulen angeboten. Ausserhalb des Pflichtpensums der Schüler und Schülerinnen können J+S-Kurse und J+S-Lager durchgeführt werden. J+S-Lager können auch während der Schulzeit durchgeführt werden. Die Bundesbeiträge werden jedoch reduziert.
 7 J+S-Angebote der NG 6 werden von Sportverbänden angeboten, deren Sportart
 
 nicht vollumfänglich dem J+S-Sportverständnis entspricht. Sie erhalten nur Beiträge
@@ -898,6 +897,11 @@ oder Defizitgarantien für Sportanlässe von weltweiter oder gesamteuropäischer
 Bedeutung in der Schweiz.32
 2 Das Departement entscheidet auf Antrag der ESK über Bundesbeiträge für:33
 
+32
+33
+
+14
+
 a.
 
 die zivilen Turn- und Sportverbände sowie die weiteren Sportorganisationen;
@@ -914,22 +918,17 @@ d.
 
 sportwissenschaftliche Forschungsvorhaben.
 
-3 Die ESK überwacht die vorschriftsgemässe Verwendung der Bundesbeiträge.34
-
-32
-33
-
-14
-
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 
 Sportförderungsverordnung
 
-Art. 32
-
 415.01
+
+3 Die ESK überwacht die vorschriftsgemässe Verwendung der Bundesbeiträge.34
+
+Art. 32
 
 Auszahlung
 
@@ -981,19 +980,16 @@ unterstützt es Sport im Dienst der Erziehung, der Gesundheit und der Freizeitge
 
 gaben. Es leitet insbesondere J + S. Es wirkt in Zusammenarbeit mit der UG Pers A
 bei der Prüfung der körperlichen Leistungsfähigkeit bei der Rekrutierung mit.36
-2bis Es bietet in Zusammenarbeit mit der Berner Fachhochschule einen eidgenössischen Fachhochschul-Studiengang für Sport an. Der Bund und der Kanton Bern
-regeln die Zusammenarbeit in einem Vertrag.37
+
 34
 35
 36
-37
 
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 10. April 2002 über die Rekrutierung
 (SR 511.11).
-Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
 
 15
 
@@ -1001,6 +997,8 @@ Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
 
 Turnen und Sport
 
+2bis Es bietet in Zusammenarbeit mit der Berner Fachhochschule einen eidgenössischen Fachhochschul-Studiengang für Sport an. Der Bund und der Kanton Bern
+regeln die Zusammenarbeit in einem Vertrag.37
 3 Es erfüllt Verwaltungsaufgaben der ESK und bezeichnet Delegierte, welche in den
 
 Arbeits- und Projektgruppen mitarbeiten.38
@@ -1052,66 +1050,105 @@ für höhere Leiterausbildung sowie für National- und Nachwuchsmannschaften zur
 Verfügung.
 4 Das BASPO bearbeitet allgemeine Entwicklungsfragen im Bereich von Turnen
 
-und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trainerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
-fachlich zusammenarbeiten.42
+und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trai-
 
+37
 38
 39
 40
 41
-42
 
 16
 
+Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
 
 Sportförderungsverordnung
 
-Art. 37
-
 415.01
 
-Diplomstudium Sport43
+nerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
+fachlich zusammenarbeiten.42
+Art. 3743
 
-1
+Fachhochschulstudiengänge Sport
 
-Das BASPO (Abt. ESSM) führt im Rahmen des eidgenössischen FachhochschulStudiengangs ein dreijähriges Diplomstudium für Sport-Fachleute durch.44
+1 Das BASPO bietet durch die Organisationseinheit Eidgenössische Hochschule für
 
-2 Das BASPO (Abt. ESSM) kann ein Fachbrevet für eine bestimmte Sportart Perso-
+Sport Magglingen (EHSM) auf Fachhochschulstufe Bachelor- und Masterstudiengänge Sport an. Es kann dazu mit anderen Hochschulen zusammenarbeiten.
+2 In jedem Studiengang werden verschiedene Module angeboten. Für jedes Modul
 
-nen erteilen, die:
+wird die Anzahl Kreditpunkte nach dem European Credit Transfer System (ECTS)
+festgelegt, die für das Bestehen des Moduls vergeben werden. Ein ECTS-Kreditpunkt entspricht 25–30 Stunden Arbeitsaufwand der Studierenden. In dieser Richtzeit enthalten sind insbesondere Vorbereitungsarbeiten, Kontaktstunden im Rahmen
+von Lehrveranstaltungen, Nachbearbeitung des vermittelten Stoffes und Prüfungsvorbereitungen.
+3 Das Departement regelt die Zulassung zu den Studiengängen, deren Inhalte, die
+
+Anforderungen an die Abschlüsse, die Studiendauer und die erleichterten Zulassungs- und Studienbedingungen für ausgewiesene Eliteathletinnen und -athleten. Es
+ist zuständig für die Akkreditierung und kann Richtlinien dazu erlassen.
+4 Die Absolventinnen und Absolventen können folgende geschützte Titel führen:
+
 a.
 
-über ein Diplom eines privaten Sportverbandes verfügen, das sie zu einer
-Ausbildungstätigkeit in dieser Sportart ermächtigt; und
-
-b.45 mindestens das erste Studienjahr nach Absatz 1 absolviert und die erste Vordiplomprüfung bestanden haben.
-3
-
-Das Departement regelt die Zulassung zum Diplomstudium sowie dessen Inhalt
-und die Prüfungen.46
-
-4
-
-Im Diplomstudium Sport werden den Absolventinnen und Absolventen der Fachhochschule (FH) folgende geschützte Titel vergeben:
-a.
-
-Sportlehrerin FH/Sportlehrer FH;
+«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen»;
 
 b.
 
-Sportmanagerin FH/Sportmanager FH.47
+«Master of Science Eidgenössische Hochschule für Sport Magglingen».
 
-5
+5 Der Titel wird durch die Angabe folgender Spezialisierungen ergänzt:
 
-Dem geschützten Titel kann der Zusatz «diplomierte»/«diplomierter» vorangestellt
-werden. Der Titel kann durch die Angabe der Spezialisierung ergänzt werden.48
+a.
+
+«in Sport und Bildung» («in Sport and Education»);
+
+b.
+
+«in Sport und Gesundheitsförderung» («in Sport and Health Promotion»);
+
+c.
+
+«in Leistungssport» («in Competitive Sports»);
+
+d.
+
+«in Sportmanagement» («in Sports Management»).
+
+6 Der bisherige Titel «Sportlehrerin FH»/«Sportlehrer FH» bleibt geschützt. «Sport-
+
+lehrerinnen FH» und «Sportlehrer FH» sind gleichzeitig berechtigt, den Titel
+«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen» zu führen.
+Art. 37a44
+
+Fachbrevet
+
+Das BASPO kann ein Fachbrevet für eine bestimmte Sportart an eine Person vergeben, die:
+
+42
+43
+44
+
+a.
+
+über ein Diplom eines privaten Sportverbandes verfügt, das sie zu einer Ausbildungstätigkeit in dieser Sportart ermächtigt; und
+
+b.
+
+mindestens 60 Kreditpunkte im Bachelorstudiengang erworben hat.
+
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
+
+17
+
+415.01
+
+Turnen und Sport
 
 Art. 38
 
@@ -1127,7 +1164,7 @@ Das Departement erlässt eine Gebührenordnung für die Dienstleistungen des
 BASPO.
 
 8. Kapitel: Eidgenössische Sportkommission
-Art. 4049
+Art. 4045
 
 Zusammensetzung, Wahl und Unterstellung
 
@@ -1135,29 +1172,6 @@ Zusammensetzung, Wahl und Unterstellung
 
 Gemeinden, des Bereichs Schule und Bildung, der Forschung, des SOV und der
 Sportverbände, der Armee sowie aus weiteren sachkundigen Persönlichkeiten.
-43
-44
-45
-46
-47
-48
-49
-
-Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
-
-17
-
-415.01
-
-Turnen und Sport
-
 2 Das Departement wählt den Präsidenten oder die Präsidentin und die Mitglieder
 
 der ESK.
@@ -1168,7 +1182,7 @@ Art. 41
 
 Aufgaben als Fachorgan
 
-1 Als Fachorgan des Bundes hat die ESK50 insbesondere folgende Aufgaben:
+1 Als Fachorgan des Bundes hat die ESK46 insbesondere folgende Aufgaben:
 
 a.
 
@@ -1178,32 +1192,69 @@ Sport;
 b.
 
 sie informiert sich über die Entwicklung von Turnen und Sport im In- und
-Ausland, arbeitet in nationalen und internationalen Fachorganen mit und unterstützt nationale und internationale Fachtagungen in der Schweiz.
+Ausland, arbeitet in nationalen und internationalen Fachorganen mit und
+unterstützt nationale und internationale Fachtagungen in der Schweiz.
 
 2 Die ESK übt ihre beratende Funktion im Auftrag des Departementes oder nach
 
 eigenem Ermessen aus. Ihre Stellungnahme ist vom Departement vor wichtigen Entscheiden einzuholen.
-Art. 4251
+
+45
+46
+
+18
+
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
+Bezeichnung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Sportförderungsverordnung
+
+Art. 4247
+
+415.01
 
 Aufgaben der ESK als Aufsichtsorgan der Abteilung ESSM und
-der Fachhochschule Sport 52
+der Fachhochschule Sport 48
 
 1 Die ESK übt die Aufsicht über die Abteilung ESSM, insbesondere über den Fach-
 
-hochschulbereich Sport, aus.53 Sie besucht diese periodisch und lässt sich von ihr
+hochschulbereich Sport, aus.49 Sie besucht diese periodisch und lässt sich von ihr
 über wichtige Geschäfte informieren.
 2 Die ESK ist in grundsätzlichen Fragen der Organisation und der Aufgaben anzu-
 
-hören und erstattet zuhanden des Departementes Bericht.54
-Art. 4355
+hören und erstattet zuhanden des Departementes Bericht.50
+Art. 4351
 
 Aufsicht über J+S
 
 1 Die ESK überwacht die Durchführung von J+S.
 2 Sie bezeichnet einen Delegierten oder eine Delegierte, welcher oder welche der
 
-Kommission regelmässig Bericht erstattet.56
+Kommission regelmässig Bericht erstattet.52
+Art. 4453
 
+Oberaufsicht über die Ausbildung von eidgenössisch diplomierten
+Turn- und Sportlehrern und -lehrerinnen
+
+Die ESK koordiniert und überwacht die Ausbildung der eidgenössisch diplomierten
+Turn- und Sportlehrer und -lehrerinnen nach der Verordnung vom 21. Oktober
+198754 über die Turn- und Sportlehrerausbildung an Hochschulen.
+Art. 4555
+
+Oberaufsicht für Turnen und Sport an Berufsschulen
+
+1 Die ESK übt zusammen mit dem Bundesamt für Berufsbildung und Technologie
+
+die Oberaufsicht über Turnen und Sport an Berufsschulen aus.
+2 Sie kann dazu einen Delegierten oder eine Delegierte bezeichnen, der oder die ihr
+
+regelmässig Bericht erstattet.56
+
+47
+48
+49
 50
 51
 52
@@ -1212,10 +1263,6 @@ Kommission regelmässig Bericht erstattet.56
 55
 56
 
-18
-
-Bezeichnung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
@@ -1225,35 +1272,25 @@ Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
+SR 415.023
+Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966). Fassung gemäss Ziff. I
+der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
-Sportförderungsverordnung
-
-Art. 4457
+19
 
 415.01
 
-Oberaufsicht über die Ausbildung von eidgenössisch diplomierten
-Turn- und Sportlehrern und -lehrerinnen
+Turnen und Sport
 
-Die ESK koordiniert und überwacht die Ausbildung der eidgenössisch diplomierten
-Turn- und Sportlehrer und -lehrerinnen nach der Verordnung vom 21. Oktober
-198758 über die Turn- und Sportlehrerausbildung an Hochschulen.
-Art. 4559
-
-Oberaufsicht für Turnen und Sport an Berufsschulen
-
-1 Die ESK übt zusammen mit dem Bundesamt für Berufsbildung und Technologie
-
-die Oberaufsicht über Turnen und Sport an Berufsschulen aus.
-2 Sie kann dazu einen Delegierten oder eine Delegierte bezeichnen, der oder die ihr
-
-regelmässig Bericht erstattet.60
 Art. 46
 
 Aufgaben im Bereich Turn- und Sportunterricht an
 Volks und Mittelschulen
 
-1 Die ESK gibt Lehrmittel heraus und führt periodisch die KVS durch.61
+1 Die ESK gibt Lehrmittel heraus und führt periodisch die KVS durch.57
 2 Sie koordiniert die Ausbildung der mit dem Turn- und Sportunterricht der Volks-
 
 schule betrauten Lehrkräfte.
@@ -1267,7 +1304,7 @@ Koordination der sportwissenschaftlichen Forschung
 
 Die ESK koordiniert die sportwissenschaftliche Forschung und arbeitet insbesondere
 mit der Schweizerischen Hochschulkonferenz zusammen.
-Art. 4862
+Art. 4858
 
 Organisation
 
@@ -1284,30 +1321,7 @@ für besondere Aufgaben Delegierte und Projektgruppen bestimmen.
 
 2 Sie führt das Generalsekretariat und bestimmt den Generalsekretär oder die Gene-
 
-ralsekretärin. Das Generalsekretariat ist administrativ dem BASPO unterstellt.63
-
-57
-58
-59
-60
-61
-62
-
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
-SR 415.023
-Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966). Fassung gemäss Ziff. I
-der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
-Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
-
-19
-
-415.01
-
-Turnen und Sport
+ralsekretärin. Das Generalsekretariat ist administrativ dem BASPO unterstellt.59
 
 9. Kapitel: Rechtspflege
 Art. 49
@@ -1318,6 +1332,22 @@ nung beim Departement durch Beschwerde angefochten werden.
 
 des Departements sowie gegen letztinstanzliche kantonale Entscheide gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
+57
+58
+59
+
+20
+
+Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
+
+Sportförderungsverordnung
+
+415.01
+
 10. Kapitel: Schlussbestimmungen
 Art. 50
 
@@ -1326,22 +1356,22 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-die Verordnung vom 26. Juni 197264 zum Bundesgesetz über die Förderung
+die Verordnung vom 26. Juni 197260 zum Bundesgesetz über die Förderung
 von Turnen und Sport;
 
 2.
 
-die Verordnung des EMD vom 21. Dezember 197265 über Turnen und Sport
+die Verordnung des EMD vom 21. Dezember 197261 über Turnen und Sport
 in der Schule;
 
 3.
 
-die Verordnung vom 20. Dezember 197266 über Beiträge an Anlagen für
+die Verordnung vom 20. Dezember 197262 über Beiträge an Anlagen für
 sportliche Ausbildung;
 
 4.
 
-die Verordnung des EMD vom 27. Februar 197367 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
+die Verordnung des EMD vom 27. Februar 197363 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
 
 Art. 51
 
@@ -1349,22 +1379,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1988 in Kraft.
 
+60
+61
+62
 63
-64
-65
-66
-67
 
-20
-
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
 [AS 1972 1009, 1976 1403 Art. 18, 1977 2273 I 51, 1983 1055 Art. 3 Bst. a, 10]
 [AS 1973 323, 1978 38, 1983 1055 Art. 15 Abs. 2 Bst. a]
 [AS 1973 183, 1977 2273 I 52, 1983 1055 Art. 3 Bst. b]
 [AS 1976 505, 1978 39, 1983 1055 Art. 15 Abs. 2 Bst. f]
 
 21
+
+22
 
 70.00
 
@@ -1485,7 +1512,7 @@ JK/SK
 
 JK/SK
 
-Anhang 168
+Anhang 164
 (Art. 23b–23e)
 
 Eingefügt durch V vom 6. Nov. 2002 (AS 2002 4003). Fassung gemäss Ziff. II der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4593).
@@ -1494,7 +1521,7 @@ maximal
 
 Lagertag
 
-68
+64
 
 Kategorie
 maximal
@@ -1543,7 +1570,7 @@ Nutzergruppe 1
 
 Ansätze für die Beitragsleistungen in der Jugendausbildung
 
-Sportförderungsverordnung
+Turnen und Sport
 
 maximal
 maximal
@@ -1571,7 +1598,7 @@ maximal
 
 Gruppengrösse
 
-22
+23
 
 Pro Tag und Teilnehmer/in
 
@@ -1608,7 +1635,7 @@ Kursart
 
 Nutzergruppe 2 (ohne Bergsteigen, Skitouren, Sportklettern)
 
-Turnen und Sport
+Sportförderungsverordnung
 
 outdoor
 maximal
@@ -1681,7 +1708,7 @@ JK / SK
 
 maximal
 
-23
+24
 
 Sockelbetrag
 1. Training
@@ -1767,7 +1794,7 @@ Pro Tag und Teilnehmer/in
 
 Nutzergruppe 4 (ohne Bergsteigen, Skitouren)
 
-Sportförderungsverordnung
+Turnen und Sport
 
 × 0.5
 × 0.5
@@ -1844,7 +1871,7 @@ Lager
 
 415.01
 
-24
+25
 
 Sockelbetrag
 50 Stunden
@@ -1862,7 +1889,7 @@ Kursart
 
 Nutzergruppe 7 (Nachwuchsförderung)
 
-Turnen und Sport
+Sportförderungsverordnung
 
 550.00
 650.00
@@ -1967,15 +1994,17 @@ JK
 
 415.01
 
-Sportförderungsverordnung
+Turnen und Sport
 
-Anhang 269
+Anhang 265
 (Art. 23f)
 
 Entschädigung für patentierte Bergführer und Bergführerinnen
 mit J+S-Anerkennung
 
-69
+65
+
+26
 
 1.
 
@@ -1990,13 +2019,11 @@ ausgerichtet.
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
-25
-
 415.01
 
-Turnen und Sport
+Sportförderungsverordnung
 
-Anhang 370
+Anhang 366
 (Art. 23h)
 
 Entschädigung für die Kaderbildung
@@ -2048,20 +2075,9 @@ Der Bund leistet folgende Entschädigungen an die Organisatoren:
 – 40 Franken pro Tag für jeden Teilnehmer und jede Teilnehmerin von
 Weiterbildungsmodulen für J+S-Leiter und -Leiterinnen und J+SCoachs;
 
-70
-
-26
+66
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
-
-Sportförderungsverordnung
-
-–
-
-415.01
-
-Halbtax-Gutscheine für die Fahrten mit öffentlichen Verkehrsmitteln
-der Teilnehmer und Teilnehmerinnen, die Kursleitung und das Kurspersonal.
 
 27
 
@@ -2069,14 +2085,23 @@ der Teilnehmer und Teilnehmerinnen, die Kursleitung und das Kurspersonal.
 
 Turnen und Sport
 
-Anhang 471
+–
+
+28
+
+Halbtax-Gutscheine für die Fahrten mit öffentlichen Verkehrsmitteln
+der Teilnehmer und Teilnehmerinnen, die Kursleitung und das Kurspersonal.
+
+415.01
+
+Sportförderungsverordnung
+
+Anhang 467
 (Art. 23i)
 
 Entschädigung der beratenden Kommissionen
 
-71
-
-28
+67
 
 1.
 
@@ -2097,11 +2122,13 @@ An die Mitarbeiter und Mitarbeiterinnen der Kantone werden keine finanziellen En
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
+29
+
 415.01
 
-Sportförderungsverordnung
+Turnen und Sport
 
-Anhang 572
+Anhang 568
 (Art. 23j)
 
 Pauschalentschädigung an die Verbände
@@ -2116,7 +2143,9 @@ b.
 c.
 2.
 
-72
+68
+
+30
 
 bei bis zu 250 Teilnehmerausbildungstagen
 bei 251 bis 350 Teilnehmerausbildungstagen
@@ -2130,11 +2159,3 @@ Verbände von Sportarten, die sich nach Artikel 23j Absatz 2 in der Projektphase
 Dienstleistungen des BASPO, erhalten.
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
-
-29
-
-415.01
-
-30
-
-Turnen und Sport
