@@ -4,8 +4,8 @@ sr: "172.221.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/52"
 title: "Ordonnance du 30 novembre 2001 relative à la conversion du système de traitement fondé sur le statut des fonctionnaires en système salarial fondé sur l'ordonnance sur le personnel de la Confédération et à l'assurance du salaire (Ordonnance de conversion du système salarial)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20020101-fr-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20030601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ relative à la conversion du système de traitement fondé sur le statut
 des fonctionnaires en système salarial fondé sur l’ordonnance
 sur le personnel de la Confédération et à l’assurance du salaire
 (Ordonnance de conversion du système salarial)
-du 30 novembre 2001 (Etat le 19 février 2002)
+du 30 novembre 2001 (Etat le 4 février 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 3, du statut des fonctionnaires du 30 juin 1927 (StF)1,
@@ -63,8 +63,8 @@ de la loi fédérale du 20 décembre 1968 sur la procédure administrative6;
 
 d.
 
-de la Commission suisse de recours en matière d’asile visée à l’art. 104, al.
-1, de la loi du 26 juin 1998 sur l’asile7 et l’ordonnance du 11 août 1999
+de la Commission suisse de recours en matière d’asile visée à l’art. 104,
+al. 1, de la loi du 26 juin 1998 sur l’asile7 et l’ordonnance du 11 août 1999
 concernant la Commission suisse de recours en matière d’asile (OCRA)8;
 
 RO 2002 243
@@ -109,31 +109,7 @@ salarial fondé sur l’OPers10.
 
 sont pas mentionnés dans l’annexe 1 seront supprimés au 1er janvier 2002, à moins
 que le nouveau droit n’en dispose autrement.
-Art. 3
-
-Salaires et suppléments sur le salaire assurés
-
-Sont assurés:
-a.
-
-les salaires et les suppléments sur le salaire définis dans l’annexe 2;
-
-b.
-
-les traitements et les indemnités périodiques qui étaient déjà assurés avant le
-1er janvier 2002;
-
-c.
-
-les éléments du salaire et les suppléments sur le salaire qui ont été déclarés
-assurés par les départements en vertu des art. 114 à 116 OPers11 ou d’autres
-dispositions juridiques;
-
-d.
-
-les allocations spéciales qui sont versées après le 1er janvier 2002 en application de l’art. 48 OPers et que les départements, en accord avec le DFF, on
-déclaré assurées.
-
+Art. 311
 Art. 4
 
 Entrée en vigueur
@@ -148,7 +124,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 RS 173.110
 RS 172.220.111.3
-RS 172.220.111.3
+Abrogé par l’art. 8 de l’O du 18 déc. 2002 relative à l’assurance des employés de
+l’administration fédérale dans la Caisse fédérale de pensions PUBLICA
+(RS 172.222.020).
 
 172.221.110
 
@@ -238,9 +216,6 @@ extraordinaires
 
 Allocation spéciale
 (art. 48)
-Allocation liée au marché de
-l’emploi
-(art. 50)
 
 i.
 
@@ -253,12 +228,17 @@ Prime de fonction (art. 46)
 
 12
 13
-14
 
 RS 172.220.111.3
 Les articles cités se réfèrent au StF (RS 172.221.10), à moins qu’une autre base juridique
 ne soit mentionnée.
 [RO 1992 7. RO 2001 3198 art. 64 ch. 8]
+
+14
+
+Allocation liée au marché de
+l’emploi
+(art. 50)
 
 3
 
@@ -301,9 +281,7 @@ Rémunération aux pièces ou à la tâche
 Prime de prestations
 (art. 47)
 
-m.
-
-Primes et récompenses
+m. Primes et récompenses
 (art. 44, al. 2)
 
 Prime en nature
@@ -356,13 +334,6 @@ supplémentaires
 
 15
 
-16
-
-4
-
-Plan social
-(art. 104, al 5)
-
 [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320,
 1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285,
 1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
@@ -371,107 +342,24 @@ Plan social
 RO 2001 2197 annexe ch. I 2]
 [RO 1995 5111, 1998 1866, 1999 704. RO 2001 2197 annexe ch. I 5]
 
-172.221.110
+16
+
+4
+
+Plan social
+(art. 104, al 5)
 
 Conversion du système salarial
 
-Annexe 2
-(art. 3)
+172.221.110
 
-Salaires et suppléments sur le salaire assurés
-Système de traitement fondé sur le statut des fonctionnaires
-
-Nouveau système salarial selon l’OPers17
-
-a.
-
-Traitement
-(art. 36)18
-
-Salaire
-(art. 36)
-
-b.
-
-Allocations périodiques de recrutement et de Allocation spéciale
-fidélisation décidées avant le 1er janvier
-(art. 48)
-2002
-(art. 36, al. 3)
-
-c.
-
-Indemnité de résidence
-(art. 37)
-
-Indemnité de résidence
-(art. 43)
-
-d.
-
-Augmentation ordinaire de traitement
-(art. 40)
-
-Evolution du salaire
-(art. 39)
-
-e.
-
-Augmentation extraordinaire de traitement
-(art. 41)
-
-Evolution du salaire
-(art. 39)
-
-f.
-
-Indemnité périodique assurée pour
-prestations extraordinaires décidée avant
-le 1er janvier 2002
-(art. 44, al. 1, let. f)
-
-Allocation spéciale
-(art. 48)
-
-g.
-
-Compensation du renchérissement
-(art. 44, al. 3)
-
-Compensation du
-renchérissement
-(art. 44)
-
-h.
-
-Garantie de traitement
-(art. 45, al. 4)
-
-Salaire
-(art. 36)
-
-i.
-
-Garantie du traitement
-(art. 10 de l’O du 18 oct. 1995 sur les
-mesures à prendre en faveur du personnel en
-cas de restructurations dans l’administration
-générale de la Confédération19)
-
-Evaluation de la fonction
-(art. 52, al. 7)
+Annexe 217
 
 17
-18
-19
 
-Plan social
-(art. 104, al. 5)
-
-RS 172.220.111.3
-Les articles cités se réfèrent au StF (RS 172.221.10), à moins qu’une autre base juridique
-ne soit mentionnée.
-[RO 1995 5111, 1998 1866, 1999 704. RO 2001 2197 annexe ch. I 5]
+Abrogée par l’art. 8 de l’O du 18 déc. 2002 relative à l’assurance des employés de
+l’administration fédérale dans la Caisse fédérale de pensions PUBLICA
+(RS 172.222.020).
 
 5
 
