@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20041101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 19 octobre 2004)
+du 7 décembre 1998 (Etat le 23 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3,
@@ -315,10 +315,8 @@ l’importation des parties du contingent tarifaire.
 3 Selon les besoins du marché et l’offre suisse, l’office peut augmenter le contingent
 
 tarifaire no 13.
-4 Concernant les importations de la Communauté européenne, le taux du contingent
+4 ...17
 
-tarifaire no 105 est octroyé dans le cadre de l’attribution des parts de contingents
-tarifaires selon l’ordre de réception des déclarations d’importation lors du dédouanement électronique, jusqu’à épuisement du contingent tarifaire no 105.17
 Art. 1318
 
 Echelonnement dans le temps du contingent tarifaire
@@ -336,6 +334,9 @@ l’année précédente fixées selon l’art. 13.19
 2 L’attribution intervient au cours du mois d’avril.20 Lorsque le poids total des parts
 d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être utilisées librement pendant la période allant du 1er mai au 25 octobre.
 3 ...21
+4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties en fonction
+
+de:
 
 15
 16
@@ -348,8 +349,8 @@ d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être util
 RS 632.421.0
 Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I
 de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
-Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
+Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Abrogé par le ch. III 2 de l’O
+du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4599).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
@@ -364,9 +365,6 @@ Abrogé par le ch. I de l’O du 23 juin 2004, avec effet au 1er nov. 2004 (RO 2
 
 Agriculture
 
-4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties en fonction
-
-de:
 a.
 
 la procédure d’adjudication pour 200 tonnes brutes;
@@ -421,6 +419,8 @@ Attribution des parts des contingents tarifaires nos 29 et 31
 des demandes, jusqu’à concurrence de 5 tonnes par ayant droit et demande. Le titulaire d’une part peut déposer une deuxième demande dès qu’il a importé la première
 part et ainsi de suite. Les parts ou le solde des parts non utilisés dans le délai imparti
 sont périmés et peuvent être attribués une nouvelle fois.
+2 Il attribue les parts du contingent tarifaire no 31 selon la prestation fournie en
+faveur des marchandises suisses dans le domaine de l’exportation.
 
 22
 23
@@ -436,8 +436,6 @@ Importation et exportation de légumes, de fruits et de plantes horticoles
 
 916.121.10
 
-2 Il attribue les parts du contingent tarifaire no 31 selon la prestation fournie en
-faveur des marchandises suisses dans le domaine de l’exportation.
 3 Les parts du contingent tarifaire no 31 ne sont attribuées qu’aux requérants qui ont
 effectué au préalable et à compte propre les exportations compensatoires requises.
 
@@ -478,6 +476,8 @@ al. 1, let. a, et à l’art. 14, al. 4, ainsi que les parties des contingents t
 à l’art. 5, al. 1 et 3, let. b, et à l’art. 12, al. 3.29 Il publie le contenu de la présente
 ordonnance et ses modifications dans les bureaux de douane. Il peut, de plus, les
 diffuser par des moyens électroniques. Les modifications de l’ordonnance ne sont
+pas publiées dans le Recueil officiel des lois fédérales; elles y sont mentionnées chaque mois. Le texte complet des modifications peut être consulté ou obtenu à l’office.
+
 24
 25
 26
@@ -499,11 +499,9 @@ Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1
 7
 
 916.121.10
+Art. 20
 
 Agriculture
-
-pas publiées dans le Recueil officiel des lois fédérales; elles y sont mentionnées chaque mois. Le texte complet des modifications peut être consulté ou obtenu à l’office.
-Art. 20
 
 Service du contrôle de conformité
 
@@ -548,6 +546,15 @@ quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestati
 4 L’office peut verser des indemnités à cet effet.
 5 Il surveille les services mentionnés à l’al. 1.
 
+Section 3
+
+Mesures administratives
+
+Art. 23
+1 Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2 et à
+
+l’art. 7 peut, sous réserves d’autres mesures, être tenu:
+
 30
 31
 32
@@ -561,16 +568,8 @@ RS 916.01
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
-Section 3
-
 916.121.10
 
-Mesures administratives
-
-Art. 23
-1 Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2 et à
-
-l’art. 7 peut, sous réserves d’autres mesures, être tenu:
 a.
 
 de reprendre la marchandise importée en trop et de l’écarter du marché en

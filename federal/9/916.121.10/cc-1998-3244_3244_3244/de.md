@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20041101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 19. Oktober 2004)
+vom 7. Dezember 1998 (Stand am 23. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -45,8 +45,8 @@ Besondere Voraussetzung für die Zuteilung eines
 Zollkontingentsanteils
 
 Zollkontingentsanteile werden nur Personen zugeteilt, die in der betreffenden Branche gewerbsmässig Waren einführen. Ausgenommen sind Einfuhren im Rahmen des
-Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom
-8. März 20025.
+Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom 8.
+März 20025.
 
 AS 1998 3244
 1
@@ -292,10 +292,8 @@ Zollkontingentsteilmengen für die Einfuhr freigibt.
 3 Je nach Marktbedarf und Schweizer Angebot kann das Bundesamt das Zollkontin-
 
 gent Nummer 13 erhöhen.
-4 Für Einfuhren aus der Europäischen Gemeinschaft wird im Rahmen der zugeteilten
+4 ...17
 
-Zollkontingentsanteile in der Reihenfolge der Annahme der Deklarationen bei der
-elektronischen Verzollung der Kontingentszollansatz für das Zollkontingent Nummer 105 gewährt, bis dieses ausgeschöpft ist.17
 Art. 1318
 
 Zeitliche Aufteilung des Zollkontingentes
@@ -317,8 +315,6 @@ der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
 3 ...20
 4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
 
-a.
-
 15
 16
 17
@@ -326,13 +322,21 @@ a.
 19
 20
 
+a.
+
 durch Versteigerung für 200 Tonnen brutto;
+
+b.
+
+nach Massgabe der Inlandleistung; das Bundesamt legt einen Schlüssel zur
+Verteilung der Zollkontingentsanteile auf Grund der Kaufverträge für
+Schweizer Ware fest, die sich auf die entsprechende Kontingentsperiode
 
 SR 632.421.0
 Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
 der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Aufgehoben durch
+Ziff. III 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4599).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
@@ -343,15 +347,10 @@ Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
 5
 
 916.121.10
-b.
 
 Landwirtschaft
 
-nach Massgabe der Inlandleistung; das Bundesamt legt einen Schlüssel zur
-Verteilung der Zollkontingentsanteile auf Grund der Kaufverträge für
-Schweizer Ware fest, die sich auf die entsprechende Kontingentsperiode
 beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.21
-
 5 Ist die Summe der nach Absatz 1 und Absatz 4 Buchstabe b zugeteilten Kontin-
 
 gentsanteile zuzüglich 200 Tonnen brutto kleiner als die durchschnittliche Importmenge zum KZA und AKZA der drei vorangehenden Kontingentsperioden, wird die
@@ -391,6 +390,9 @@ in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
 Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres
 Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und
 können ein weiteres Mal zugeteilt werden.
+2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
+
+nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 
 21
 22
@@ -406,9 +408,6 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
 
-2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
-
-nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuch-
 
 stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
@@ -441,7 +440,9 @@ Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
 Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
-nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.28 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderun23
+nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.28 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
+Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
+23
 24
 25
 26
@@ -465,8 +466,6 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
 
 Landwirtschaft
 
-gen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
-Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
 in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der
 Verordnungs-änderungen kann beim Bundesamt eingesehen oder bezogen werden.
 Art. 20
