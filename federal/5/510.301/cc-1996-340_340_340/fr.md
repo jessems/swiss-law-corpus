@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordonnance du 29 novembre 1995 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,21 @@ sur l’administration de l’armée
 510.301
 
 (OAA)
-du 29 novembre 1995 (Etat le 28 décembre 2000)
+du 29 novembre 1995 (Etat le 20 novembre 2001)
 
 Le Conseil fédéral suisse,
-vu l’article 167, 3e alinéa, de l’arrêté fédéral du 30 mars 19491 concernant l’administration de l’armée;
-vu l’article 142 de la loi fédérale sur l’armée et l’administration militaire2 (LAAM),
+vu l’art. 167, al. 3, de l’arrêté fédéral du 30 mars 19491 concernant l’administration
+de l’armée;
+vu l’art. 142 de la loi fédérale du 3 février 1995 sur l’armée et l’administration
+militaire2 (LAAM),
 arrête:
 
-Titre premier Service du commissariat
-Chapitre 1 Organes administratifs et de contrôle
+Titre 1
+Chapitre 1
+
+Service du commissariat
+Organes administratifs et de contrôle
+
 Art. 1
 
 Compétence
@@ -35,9 +41,8 @@ ordres concernant le service du commissariat. Lorsque d’autres offices fédér
 édictent des ordres et des directives qui contiennent des prescriptions concernant le
 service du commissariat, ils doivent les soumettre à l’approbation du Groupe de la
 logistique.3
-2 Les chefs du service du commissariat et les quartiers-maîtres édictent des instruc-
+2 Les chefs du service du commissariat et les quartiers-maîtres édictent des instructions techniques à l’intention de leur corps de troupe, dans les limites des prescriptions concernant le service du commissariat.
 
-tions techniques à l’intention de leur corps de troupe, dans les limites des prescriptions concernant le service du commissariat.
 Art. 24
 
 Comptables
@@ -53,10 +58,6 @@ l’état-major du bataillon d’état-major;
 b.
 
 lorsqu’un quartier-maître y est incorporé, à défaut de fourrier: le quartiermaître ou le comptable de l’unité d’état-major;
-
-c.
-
-lorsqu’un fourrier y est incorporé: le fourrier;
 
 RO 1996 340
 1
@@ -74,15 +75,18 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1e
 
 510.301
 
-d.
-
 Organisation et administration
+
+c.
+
+lorsqu’un fourrier y est incorporé: le fourrier;
+
+d.
 
 lorsqu’un aide-fourrier y est incorporé: l’aide-fourrier.
 
-2 Dans les cas particuliers, l’Office fédéral des exploitations des Forces terrestres
+2 Dans les cas particuliers, l’Office fédéral des exploitations des Forces terrestres désigne le comptable.
 
-désigne le comptable.
 Art. 3
 
 Changement de comptable
@@ -94,7 +98,6 @@ d’un procès-verbal dont l’exactitude doit être certifiée par les deux com
 commandant en prend connaissance et le contresigne. Le procès-verbal est joint à la
 comptabilité.
 2 Le comptable sortant reste entièrement responsable des actes de service dont il est
-
 l’auteur; il peut être tenu d’apporter son concours aux affaires en suspens.
 3 Si la remise des comptes ne peut se faire en présence des deux comptables, c’est
 
@@ -113,9 +116,10 @@ b.
 comptabilité de la troupe et caisses
 permanentes
 1. pour l’état-major de l’armée,
-les états-majors des corps d’armée, l’état-major des Forces
-aériennes:
-2. pour tous les autres états-majors et unités:
+les états-majors des corps
+d’armée, l’état-major des
+Forces aériennes:
+2. pour tous les autres étatsmajors et unités:
 comptabilité du service technique
 Pour les unités des troupes de
 soutien:
@@ -123,8 +127,8 @@ soutien:
 l’Office fédéral des exploitations des
 Forces terrestres;
 
-le quartier-maître ou le chef du service du commissariat de l’état-major
-supérieur;
+le quartier-maître ou le chef du
+service du commissariat de l’étatmajor supérieur;
 le chef de service du régiment de
 soutien, voire l’officier du service
 technique du bataillon de soutien.
@@ -158,8 +162,7 @@ Art. 7
 
 Contrôles dans les unités qui ne font pas service chaque année
 
-Dans les unités (états-majors) qui ne font pas service chaque année, les caisses et
-inventaires permanents doivent être contrôlés au moins tous les trois ans.
+Dans les unités (états-majors) qui ne font pas service chaque année, les caisses et inventaires permanents doivent être contrôlés au moins tous les trois ans.
 Art. 8
 
 Résultat des contrôles
@@ -184,11 +187,10 @@ Renseignements, pièces
 1 La comptabilité de la troupe et la comptabilité du service technique doivent fournir
 
 en permanence des informations sur tous les faits qui concernent le service du commissariat et le service technique.
-2 Les dépenses et les recettes de toutes les caisses doivent être justifiées par des piè-
-
-ces (formules ou factures originales). Les pièces doivent porter toutes les indications
-nécessaires à la révision, notamment le lieu, la date, le fournisseur, la nature ou le
-genre de marchandise, le contenu, la justification, la destination et l’emploi de la livraison, l’indication du numéro du compte. La tenue sommaire de la comptabilité
+2 Les dépenses et les recettes de toutes les caisses doivent être justifiées par des
+pièces (formules ou factures originales). Les pièces doivent porter toutes les indications nécessaires à la révision, notamment le lieu, la date, le fournisseur, la nature ou
+le genre de marchandise, le contenu, la justification, la destination et l’emploi de la
+livraison, l’indication du numéro du compte. La tenue sommaire de la comptabilité
 n’est pas admise.
 3 Les cas particuliers ainsi que les différences entre l’état effectif et l’état comptable
 doivent être justifiés.
@@ -232,7 +234,8 @@ de faire signer la pièce par le commandant ou l’officier du service technique
 concerné par la dépense ou la recette, ou qui a traité l’affaire.
 
 2 L’exactitude des pièces de la comptabilité du service technique est attestée par le
-comptable. L’officier du service technique ou le commandant attestent par leur signature qu’ils ont pris connaissance de la comptabilité.6
+comptable. L’officier du service technique ou le commandant attestent par leur
+signature qu’ils ont pris connaissance de la comptabilité.6
 3 Le chef de l’Etat Major Général édicte des directives sur la manière de signer les
 
 documents de la comptabilité de la troupe pour les services militaires effectués tant
@@ -246,8 +249,9 @@ Période comptable
 
 mum.8
 2 La comptabilité du service technique est arrêtée à la fin de la période de service
-technique au service d’instruction et au service d’appui, tous les mois au service actif.
 
+technique au service d’instruction et au service d’appui, tous les mois au service
+actif.
 Art. 13
 
 Insuffisance de la comptabilité militaire
@@ -267,8 +271,8 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 (RO 2000 2976).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2976).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
 Administration de l’armée - O
@@ -284,8 +288,8 @@ Art. 14
 
 adresse par la voie hiérarchique une demande de crédit à l’Office fédéral des exploitations des Forces terrestres.
 2 L’Office fédéral des exploitations des Forces terrestres décide des demandes de
-crédit d’un montant ne dépassant pas 20 000 francs; le Secrétariat général du Département fédéral de la défense, de la protection de la population et des sports décide
-des demandes dépassant ce montant.9
+crédit d’un montant ne dépassant pas 20 000 francs; le Secrétariat général du
+Département fédéral de la défense, de la protection de la population et des sports décide des demandes dépassant ce montant.9
 3 L’Office fédéral des exploitations des Forces terrestres tient le contrôle de ces dé-
 
 penses spéciales et, au besoin, règle leur mise en compte.
@@ -420,26 +424,25 @@ Utilisation de la caisse d’unité
 
 l’unité (état-major) faites dans l’intérêt du service.
 2 Il est interdit de faire des retenues de solde à d’autres fins que celles de couvrir les
+
 frais occasionnés par le matériel perdu ou endommagé dont l’unité (état-major) est
 responsable. Les excédents doivent en principe être ristournés à la troupe.
 3 Les dons liés à des charges précises sont utilisés conformément à leur destination.
-4 A moins qu’un don n’ait été fait spécialement à cette intention, il est interdit de
-mettre à contribution la caisse d’unité pour les festivités, les journées militaires, ou
-autres réunions destinées à cultiver l’esprit de camaraderie ainsi que pour payer des
-objets souvenirs.
+4 ...14
 
-Art. 2214
+Art. 2215
 
 Particularités dans les services d’instruction de base
 
 1 Les retenues de solde ne peuvent être utilisées que pour couvrir les dépenses con-
 
 sécutives aux pertes et aux dommages de matériel et dont l’unité (état-major) est
-responsable. Les recettes et les dépenses sont comptabilisées dans la caisse de service (compte particulier). En règle générale, les excédents sont remboursés aux militaires.
+responsable. Les recettes et les dépenses sont comptabilisées dans la caisse de service (compte particulier). En règle générale, les excédents sont remboursés aux
+militaires.
 2 Les donations grevées de charges sont utilisées conformément à leur destination.
+
 Les recettes et les dépenses sont comptabilisées dans la caisse de service (compte
 particulier).
-
 Art. 23
 
 Caisse de secours
@@ -458,11 +461,19 @@ Caisse de souvenirs
 
 de tenir une caisse destinée à l’achat de souvenirs tels que des médailles, des autocollants, des T-shirts, etc. Cette caisse est alimentée par la vente des articles ainsi
 que par des contributions volontaires et des dons.
-2 L’ouverture d’une caisse de souvenirs, ainsi que son règlement doivent être approuvés par le directeur de l’office fédéral compétent.
+2 L’ouverture d’une caisse de souvenirs, ainsi que son règlement doivent être
+approuvés par le directeur de l’office fédéral compétent.
 3 La caisse est révisée par l’Office fédéral des exploitations des Forces terrestres.
+4 Lors de la suppression d’une telle caisse, les soldes sont versés à l’Office fédéral
 
+des exploitations des Forces terrestres.16
 14
+15
+16
 
+Abrogé par le ch. I de l’O du 24 oct. 2001 (RO 2001 2706).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
 
@@ -470,12 +481,9 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1e
 
 510.301
 
-Organisation et administration
-
-4 Lors de la suppression d’une telle caisse, les soldes sont versés à l’Office fédéral
-des exploitations des Forces terrestres.15
-
 Art. 25
+
+Organisation et administration
 
 Caisse des sports et caisse des officiers
 
@@ -489,14 +497,14 @@ Livres de caisse, pièces comptables et espèces
 
 caisse et les pièces comptables de toutes les caisses permanentes.
 2 Les fonds de ces caisses sont placés à intérêts, dans un établissement offrant toute
-
 garantie.
+
 Art. 27
 
 Transmission des caisses permanentes
 
-L’article 3 est applicable à la transmission des caisses permanentes.
-Art. 2816
+L’art. 3 est applicable à la transmission des caisses permanentes.
+Art. 2817
 
 Répartition des fonds en cas de dissolution, de restructuration ou de
 constitution de nouvelles formations de troupe
@@ -513,32 +521,30 @@ b.
 
 être distribué aux formations restructurées ou aux formations qui sont maintenues.
 
-2 Les formations qui vont être dissoutes peuvent utiliser un certain montant par mi-
+2 Les formations qui vont être dissoutes peuvent utiliser un certain montant par
 
-litaire provenant du fonds de leur caisse d’unité pour la célébration de leurs cérémonies d’adieux.
+militaire provenant du fonds de leur caisse d’unité pour la célébration de leurs cérémonies d’adieux.
 3 L’Office fédéral des exploitations des Forces terrestres émet les directives qui s’y
 rapportent en accord avec le Groupe de la logistique, et définit notamment l’utilisation des montants conformément aux al. 1 et 2.
 4 Les montants restants à la suite de la dissolution d’une formation sont transférés
 dans la caisse fédérale.
-5 La suppression des autres caisses permanentes est régie par les statuts et les règlements particuliers qui leur sont applicables (art. 23 et 25).
+5 La suppression des autres caisses permanentes est régie par les statuts et les règle-
+
+ments particuliers qui leur sont applicables (art. 23 et 25).
 6 Les fonds des autres caisses permanentes, dont les statuts ou les règlements ne
+
 contiennent aucune disposition relative à la répartition des fonds, ainsi que les objets
 d’inventaire des formations dissoutes ou restructurées sont répartis entre les nouvelles formations. L’Office fédéral des exploitations des Forces terrestres établit, en
-15
-16
+collaboration avec les organes de commandement responsables et les autorités militaires cantonales, un plan de répartition qu’il soumet, par l’intermédiaire du Groupe
+de la logistique, au Département fédéral de la défense, de la protection de la population et des sports pour approbation, avant de procéder à la répartition des fonds.
+
+17
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
 Administration de l’armée - O
-
-510.301
-
-collaboration avec les organes de commandement responsables et les autorités militaires cantonales, un plan de répartition qu’il soumet, par l’intermédiaire du Groupe
-de la logistique, au Département fédéral de la défense, de la protection de la population et des sports pour approbation, avant de procéder à la répartition des fonds.
 
 Chapitre 4
 
@@ -548,6 +554,8 @@ Art. 29
 
 Contrôles
 
+510.301
+
 1 Le comptable prend livraison des marchandises et fournitures destinées à l’unité
 
 (état-major); il en contrôle la qualité et la quantité et vérifie les factures. Lorsque des
@@ -555,8 +563,8 @@ livraisons ou des prestations sont ordonnées ou réceptionnées par des officie
 service technique (chefs de service), ils procèdent aux contrôles.
 2 Les factures ne sont payées qu’une fois certifiées exactes.
 3 Le présent article s’applique par analogie lorsque la troupe procède à des ventes ou
-fournit des prestations.
 
+fournit des prestations.
 Art. 30
 
 Décomptes
@@ -564,11 +572,11 @@ Décomptes
 1 La troupe établit le relevé des livraisons, acquisitions et prestations et verse les
 
 montants des factures ou les paie comptant.
-2 Il est interdit de payer les fournisseurs par avance, de leur accorder des prêts ou des
+2 Il est interdit de payer les fournisseurs par avance, de leur accorder des prêts ou
 
-acomptes.
-3 Les comptabilités annuelles doivent être tenues sans espèces.17
-4 L’Office fédéral des exploitations des forces terrestres statue sur les exceptions.18
+des acomptes.
+3 Les comptabilités annuelles doivent être tenues sans espèces.18
+4 L’Office fédéral des exploitations des forces terrestres statue sur les exceptions.19
 
 Chapitre 5
 
@@ -582,20 +590,6 @@ nentes doivent être conservés pendant cinq ans après leur clôture.
 
 service technique doivent être conservés pendant deux ans.
 
-17
-18
-
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2976).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2976).
-
-9
-
-510.301
-
-Organisation et administration
-
 Chapitre 6
 
 Remise de la comptabilité et révision
@@ -605,7 +599,22 @@ Art. 32
 Révision
 
 L’organe de contrôle est tenu de réviser la comptabilité avant qu’elle ne soit transmise. Chaque organe de contrôle est responsable, envers l’organe supérieur, des révisions qu’il fait.
+
+18
+19
+
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+
+9
+
+510.301
+
 Art. 33
+
+Organisation et administration
 
 Convocation de comptables
 
@@ -617,7 +626,7 @@ ou fournissent des explications. Ni la solde ni aucune indemnité ne sont alors 
 
 sports peut autoriser l’Office fédéral des exploitations des Forces terrestres à faire
 appel à des experts pour le contrôle de dépenses extraordinaires.
-Art. 3419
+Art. 3420
 
 Révision au service d’appui et au service actif
 
@@ -625,8 +634,12 @@ Lors de mises sur pied importantes pour le service d’appui et le service actif
 à mesure, de manière à ce qu’on puisse remédier sans retard aux erreurs et omissions. L’Office fédéral des exploitations des Forces terrestres prend toutes les mesures utiles à cet effet, en accord avec le Groupe de la logistique et le Contrôle fédéral
 des finances.
 
-Titre deuxième Solde
-Chapitre 1 Droit à la solde
+Titre 2
+Chapitre 1
+
+Solde
+Droit à la solde
+
 Art. 35
 
 Services prolongés
@@ -636,16 +649,21 @@ Services prolongés
 licenciés après elle (réception ou reddition des chevaux, véhicules et matériel) ont
 droit à la solde pour les jours de service supplémentaires.
 2 Les militaires qui entrent au service après la troupe ont droit à la solde dès le jour
+
 de leur arrivée; ceux qui sont licenciés prématurément y ont droit jusqu’au jour de
 leur licenciement y compris.
-
 Art. 36
 
 Jours de voyage
 
 Les militaires qui, pour arriver à temps sur la place de rassemblement, doivent se
 mettre en route la veille de l’entrée en service, n’ont pas droit à la solde ce jour-là.
-19
+Ceux qui ne peuvent regagner leur domicile le jour du licenciement n’ont pas droit à
+la solde le lendemain. Il en est de même pour les militaires convoqués avant l’heure
+normale d’entrée au service le jour du rassemblement (réception du matériel, visite
+sanitaire, etc.).
+
+20
 
 10
 
@@ -656,18 +674,14 @@ Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1
 
 Administration de l’armée - O
 
-Ceux qui ne peuvent regagner leur domicile le jour du licenciement n’ont pas droit à
-la solde le lendemain. Il en est de même pour les militaires convoqués avant l’heure
-normale d’entrée au service le jour du rassemblement (réception du matériel, visite
-sanitaire, etc.).
 Art. 37
 
 Changement de commandement ou remise de fonction
 
 1 La remise d’un commandement ou d’une fonction en dehors du service donne droit
 
-au transport de la caisse de bureau, au moyen d’un bulletin pour transports militaires
-ou par Cargo Domicile.
+au transport de la caisse de bureau. La lettre de voiture nécessaire peut être obtenue
+auprès de l’Office fédéral des exploitations des Forces terrestres.21
 2 Pour autant qu’une prise de contact personnelle entre l’ancien et le nouveau commandant soit nécessaire lors de la remise d’un commandement en dehors du service,
 elle donne droit:
 
@@ -679,13 +693,18 @@ b.
 
 à l’indemnité de subsistance en pension;
 
-c.20 au voyage avec l’ordre de marche.
-3 Le commandant supérieur certifie l’exactitude des pièces justificatives
+c.22
+
+au voyage avec l’ordre de marche.
+
+3 Le commandant supérieur certifie l’exactitude des pièces justificatives.
 
 Chapitre 2
 Taux de la solde selon le grade et taux de la solde de fonction
 Art. 38
+
 Solde selon le grade
+
 1 La solde journalière est la suivante:
 Fr.
 
@@ -704,7 +723,12 @@ Adjudant sous-officier
 Sergent-major
 Fourrier
 Sergent
-20
+Caporal
+Appointé
+Soldat
+Recrue
+21
+22
 
 30.––
 27.––
@@ -721,7 +745,13 @@ Sergent
 9.––
 9.––
 8.––
+7.––
+6.––
+5.––
+4.––
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2976).
 
@@ -731,25 +761,13 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 
 Organisation et administration
 
-Fr.
-
-Caporal
-Appointé
-Soldat
-Recrue
-
-7.––
-6.––
-5.––
-4.––
-
 2 Le grade acquis est conservé, même si la fonction n’est plus exercée.
 3 L’exercice d’une fonction correspondant à un grade supérieur ne donne pas droit à
 une solde plus élevée.
 4 Les indemnités d’entretien et de remplacement de l’uniforme d’officier, ainsi que
-de transport des bagages militaires, du domicile à la gare et vice versa, sont comprises dans la solde selon le grade.
 
-Art. 3921
+de transport des bagages militaires, du domicile à la gare et vice versa, sont comprises dans la solde selon le grade.
+Art. 3923
 
 Taux de la solde de fonction
 
@@ -764,10 +782,6 @@ Art. 40
 Montants
 
 1 Le supplément de solde s’élève, par jour, à:
-
-21
-
-12
 
 a.
 
@@ -798,21 +812,28 @@ f.
 50 francs pour les premiers-lieutenants accomplissant un stage de formation
 de commandement, d’état-major ou technique, et des cours de spécialistes,
 nécessaires pour l’obtention d’un grade supérieur et pendant le service pratique;
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-
-Administration de l’armée - O
 
 g.
 
-510.301
-
 15 francs pour les spécialistes recevant une formation technique particulière
-(art. 41).22
+(art. 41).24
 
 2 L’allocation de vol est de huit francs par jour.
 
+23
+24
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 19 mai 1999 (RO 1999 1705).
+
+Administration de l’armée - O
+
 Art. 41
+
+510.301
 
 Supplément de solde pour les spécialistes
 
@@ -821,7 +842,6 @@ Supplément de solde pour les spécialistes
 leur école de recrues, la solde de recrue pendant les jours de service qui correspondent à la durée de l’école de leur arme. Pour les jours de service supplémentaires, ils
 reçoivent la solde de soldat et le supplément de solde.
 2 Le supplément de solde n’est payé ni pour les jours qui ne sont pas imputés à la
-
 durée du service obligatoire, ni pour les services de perfectionnement de la troupe,
 ni pour les services en cas de réorganisation ou de rééquipement d’une formation
 (art. 43 LAAM).
@@ -848,56 +868,55 @@ Chapitre 5
 
 Cas particuliers
 
-Art. 4323
+Art. 4325
 
 Officiers généraux
 
-1 Les officiers généraux qui sont soumis à l’ordonnance du 2 décembre 199624 sur la
+1 Les officiers généraux qui sont soumis à l’ordonnance du 2 décembre 199626 sur la
 
 situation juridique n’ont pas droit aux compétences que leur accorde le grade.
-2 Les officiers généraux qui sont soumis au statut des fonctionnaires du
+2 Les officiers généraux qui sont soumis au statut des fonctionnaires du 30 juin
 
-30 juin
-192725 et à ses ordonnances d’exécution26 ont droit aux compétences que leur accorde le grade lors des cours de perfectionnement de la troupe.
-
-22
-23
-24
-25
-26
-
-Nouvelle teneur selon le ch. I de l’O du 19 mai 1999 (RO 1999 1705).
-Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 2 déc. 1996 sur la situation
-juridique (RS 510.22).
-RS 510.22
-RS 172.221.10
-RS 172.221.101/.104
-
-13
-
-510.301
-
+192727 et à ses ordonnances d’exécution ont droit aux compétences que leur accorde
+le grade lors des cours de perfectionnement de la troupe.
 Art. 44
-
-Organisation et administration
 
 Fonctionnaires et employés de l’administration militaire fédérale
 
 1 Les fonctionnaires et employés de l’administration militaire fédérale ne reçoivent
 
-la solde et les indemnités réglementaires que lorsqu’ils accomplissent un service militaire pour lequel ils ont été convoqués.
+la solde et les indemnités réglementaires que lorsqu’ils accomplissent un service
+militaire pour lequel ils ont été convoqués.
 2 Les membres de l’escadre de surveillance ne reçoivent la solde et les indemnités
 réglementaires que pour les services d’instruction de base et les services pratiques.
 
+25
+26
+27
+
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 2 déc. 1996 sur la situation
+juridique [RO 1997 171].
+[RO 1997 171, 2000 2858. RO 2001 2197 annexe ch. I 28]
+RS 172.221.10. Le statut et ses ordonnances d’exécution sont abrogés. Seuls les art. 6,
+al. 3, 14a et 36, al. 2 du statut restent en vigueur (art. 2 et 3 de l’O du 3 juillet 2001 de
+mise en vigueur de la LPers pour l’administration fédérale - RS 172.220.111.2).
+
+13
+
+510.301
+
 Art. 45
+
+Organisation et administration
 
 Visites à la troupe et inspections
 
 1 Les commandants de troupe et les officiers qui les accompagnent reçoivent, pour
 
 les visites à la troupe ou les inspections, la solde et les indemnités réglementaires.
-Les officiers des états-majors des Grandes Unités ont le même droit lorsque, sur ordre de leur commandant, ils visitent les cours des troupes subordonnées.
-2 Ils voyagent avec un ordre de marche.27
+Les officiers des états-majors des Grandes Unités ont le même droit lorsque, sur
+ordre de leur commandant, ils visitent les cours des troupes subordonnées.
+2 Ils voyagent avec un ordre de marche.28
 3 Le commandant supérieur certifie l’exactitude des pièces justificatives.
 
 Art. 46
@@ -918,7 +937,7 @@ c.
 
 à l’indemnité de nuitée;
 
-d.28 au voyage avec un ordre de marche.
+d.29 au voyage avec un ordre de marche.
 2 Le commandant supérieur ou le chef de l’arbitrage désigné par le directeur de
 
 l’exercice certifie l’exactitude des pièces justificatives.
@@ -940,9 +959,14 @@ l’intervalle.
 2 Le cours préparatoire de cadres et le cours tactique-technique qui le suit directe-
 
 ment sont des services distincts. Les participants reçoivent pour chacun un ordre de
+marche individuel. Pour les jours entre le cours de cadres et le cours tactique-technique, les participants n’ont pas droit à la solde.30
+3 Le personnel de service nécessaire à la sécurité des installations, du matériel et des
 
-27
+munitions pendant l’intervalle entre le cours de cadres et le cours tactique-technique
+
 28
+29
+30
 
 14
 
@@ -950,16 +974,14 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 (RO 2000 2976).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2976).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
 
 Administration de l’armée - O
 
 510.301
 
-marche individuel. Pour les jours entre le cours de cadres et le cours tactique-technique, les participants n’ont pas droit à la solde.29
-3 Le personnel de service nécessaire à la sécurité des installations, du matériel et des
-
-munitions pendant l’intervalle entre le cours de cadres et le cours tactique-technique
-qui le suit immédiatement a droit à la solde et aux allocations pour perte de gain durant cet intervalle.30
+qui le suit immédiatement a droit à la solde et aux allocations pour perte de gain durant cet intervalle.31
 Art. 49
 
 Promotion
@@ -981,8 +1003,8 @@ Congés
 la durée du congé.
 2 Les jours de voyage sont en principe des jours de service donnant droit à la solde.
 3 Les militaires licenciés au cours d’un congé ont droit à la solde jusqu’au jour du
-
 départ en congé y compris.
+
 Art. 52
 
 Congés particuliers
@@ -992,28 +1014,12 @@ Congés particuliers
 aux examens d’admission, aux examens intermédiaires ou aux examens finaux des
 universités et des écoles techniques supérieures ont droit à la solde pendant la durée
 des examens, même si le congé est de plus de deux jours effectifs.
-2 Les militaires des écoles de recrues et de cadres, ainsi que les médecins des com-
-
-missions de visite sanitaire du recrutement ont droit à la solde pour les fêtes de Pâques et de Pentecôte, même si le congé dépasse deux jours effectifs.
+2 Les militaires des écoles de recrues et de cadres, ainsi que les médecins des commissions de visite sanitaire du recrutement ont droit à la solde pour les fêtes de
+Pâques et de Pentecôte, même si le congé dépasse deux jours effectifs.
 3 Le Département fédéral de la défense, de la protection de la population et des
 
 sports peut autoriser des exceptions dans des cas particuliers.
-
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-Introduit par le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO
-1996 2752).
-
-15
-
-510.301
-
 Art. 53
-
-Organisation et administration
 
 Maladies
 
@@ -1022,10 +1028,21 @@ Maladies
 troupe (infirmerie, infirmerie centrale) ou pendant trois jours au maximum s’il se
 trouve dans un hôpital civil pour y subir des examens.
 2 Le militaire qui tombe malade au cours d’un congé a droit à la solde pendant les
-
 jours de maladie, s’il n’est pas annoncé à l’assurance militaire et qu’il retourne à la
 troupe.
+
+31
+
+Introduit par le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+
+15
+
+510.301
+
 Art. 54
+
+Organisation et administration
 
 Evacuation
 
@@ -1070,14 +1087,7 @@ Décès
 2 Le Département fédéral de la défense, de la protection de la population et des
 
 sports décide des frais d’inhumation que la Confédération prend à sa charge.
-
-16
-
-Administration de l’armée - O
-
 Art. 59
-
-510.301
 
 Collaborateurs ecclésiastiques
 
@@ -1090,13 +1100,20 @@ Personnel enseignant
 1 Les personnes n’accomplissant pas le service soldé, engagées pour compléter le
 
 personnel instructeur des écoles et des cours, le sont à titre civil.
+
+16
+
+Administration de l’armée - O
+
+510.301
+
 2 Le Département fédéral de la défense, de la protection de la population et des
 
 sports fixe les conditions d’engagement.
 3 En ce qui concerne l’assurance militaire, ce personnel enseignant peut être assimilé
 
 aux instructeurs extraordinaires conformément à l’ordonnance du 21 novembre
-199031 concernant le corps des instructeurs. Les demandes dans ce sens doivent être
+199032 concernant le corps des instructeurs. Les demandes dans ce sens doivent être
 adressées à temps au Secrétariat général du Département fédéral de la défense, de la
 protection de la population et des sports.
 
@@ -1110,10 +1127,14 @@ Art. 61
 
 service accomplis.
 
-Titre troisième Subsistance
-Chapitre 1 Subsistance en nature
+Titre 3
+Chapitre 1
 Section 1
+
+Subsistance
+Subsistance en nature
 Droit à la subsistance
+
 Art. 62
 
 Crédit de subsistance
@@ -1127,18 +1148,7 @@ Subsistances
 
 Le crédit de subsistance est destiné à l’acquisition de toutes les denrées nécessaires à
 l’ordinaire de la troupe.
-
-31
-
-RS 512.41
-
-17
-
-510.301
-
 Art. 64
-
-Organisation et administration
 
 Utilisation du crédit de subsistance
 
@@ -1147,12 +1157,26 @@ Utilisation du crédit de subsistance
 tableau des cours, est reportée au service suivant. Les factures payées après le service sont déduites de ce montant. En ce qui concerne les écoles et les cours figurant
 au tableau des écoles, le crédit de subsistance non utilisé revient à la Confédération.
 2 Si le crédit de subsistance est dépassé, le montant manquant est versé à la caisse de
-service. Un report au service suivant n’est pas autorisé. Si les circonstances le justifient, les commandants de corps de troupe peuvent ordonner une compensation au
+service. Un report au service suivant n’est pas autorisé. Si les circonstances le justi-
+
+32
+
+[RO 1990 1943, 1992 388 art. 14 al. 2 let. b, 1995 113, 1996 161, 1997 13, 1999 2903,
+art. 121 ch. 2, 2000 2429 ch. II 2, 2001 190 I art. 121 ch. 2. RO 2001 2197 annexe
+ch. I 29]
+
+17
+
+510.301
+
+Organisation et administration
+
+fient, les commandants de corps de troupe peuvent ordonner une compensation au
 sein de leur formation.
 3 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
-décide si d’éventuels dépassements du crédit de subsistance peuvent être pris en
-charge par la Confédération.32
 
+décide si d’éventuels dépassements du crédit de subsistance peuvent être pris en
+charge par la Confédération.33
 Art. 65
 
 Subsistance de secours et ration journalière
@@ -1160,7 +1184,7 @@ Subsistance de secours et ration journalière
 1 En collaboration avec le Groupe de la logistique, l’Office fédéral des exploitations
 
 des Forces terrestres détermine la composition des subsistances de secours (rations
-de secours, provisions d’ouvrages, etc.).33
+de secours, provisions d’ouvrages, etc.).34
 2 L’Office fédéral des exploitations des Forces terrestres fixe, en accord avec les organes de l’approvisionnement économique du pays, la ration journalière, valable
 pour le service actif.
 
@@ -1175,7 +1199,7 @@ Section 2
 
 Ordinaire de la troupe
 
-Art. 6734
+Art. 6735
 
 Exigences
 
@@ -1185,24 +1209,7 @@ Art. 68
 Ordinaire
 
 La subsistance est de la troupe est simple, bonne, saine et suffisante.
-
-32
-33
-34
-
-18
-
-Introduit par le ch. I de l’O du 12 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO
-1997 2622).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-
-Administration de l’armée - O
-
 Art. 69
-
-510.301
 
 Surveillance
 
@@ -1212,21 +1219,36 @@ la troupe soient prises en temps utile et que les militaires reçoivent une nour
 suffisante et de bonne qualité, dans les limites des crédits disponibles.
 2 Ils s’assurent que les vivres ne soient ni gaspillés ni utilisés de manière abusive.
 
+33
+34
+35
+
+18
+
+Introduit par le ch. I de l’O du 12 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2622).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+
+Administration de l’armée - O
+
 Art. 70
+
+510.301
 
 Indemnité de service de table
 
-1 Lorsque les officiers
+1 Lorsque les officiers et les sous-officiers supérieurs reçoivent l’ordinaire de la
 
-et les sous-officiers supérieurs reçoivent l’ordinaire de la
 troupe et qu’ils ont le couvert à la cantine militaire d’une place d’armes ou de ses
 annexes, la Confédération alloue une indemnité au cantinier, prélevée sur la caisse
 de service. Le Département fédéral de la défense, de la protection de la population et
 des sports fixe le montant de cette indemnité.
 2 Dans tous les autres cas, la Confédération n’assume aucuns frais pour le service de
-
 table. Les frais sont assumés exclusivement par les militaires. L’indemnité de vaisselle est comprise dans l’indemnité de cantonnement de la troupe (annexe, ch. 1.1.,
 1.2.4. et 1.3.2.).
+
 Art. 71
 
 Subsistance remise à des tiers
@@ -1251,14 +1273,17 @@ population et des sports;
 
 c.
 
-ordonnances civiles auxiliaires, employés des foyers du soldat, agents
-du corps des gardes-fortifications,
-participants à des cours
-d’instruction de la protection civile,
-à des cours de formation prémilitaire, à des cours hors du service ou
-organisés par «Jeunesse et sport»:
+ordonnances civiles auxiliaires,
+employés des foyers du soldat,
+agents du corps des gardesfortifications, participants à des
+cours d’instruction de la protection
+civile, à des cours de formation
+prémilitaire, à des cours hors du
+service ou organisés par «Jeunesse
+et sport»:
 
-part correspondante du crédit de subsistance;
+part correspondante du crédit de
+subsistance;
 
 d.
 
@@ -1266,7 +1291,8 @@ dans tous les autres cas autorisés par
 l’Office fédéral des exploitations
 des Forces terrestres:
 
-prix fixé par l’Office fédéral des exploitations des Forces terrestres.
+prix fixé par l’Office fédéral des
+exploitations des Forces terrestres.
 
 2 Toutes les recettes provenant de repas fournis par la troupe sont versées à la caisse
 
@@ -1275,23 +1301,24 @@ Art. 72
 
 Subsistance des patients
 
-Les patients qui sont soignés à la troupe, dans les infirmeries centrales et les hôpitaux militaires sont nourris selon les ordres des médecins de troupe compétents, dans
+Les patients qui sont soignés à la troupe, dans les infirmeries centrales et les hôpitaux militaires sont nourris selon les ordres des médecins de troupe compétents,
+dans les limites du crédit de subsistance. Le cas échéant, les frais supplémentaires
+dus à des prescriptions médicales doivent être justifiés.
+
 19
 
 510.301
 
-Organisation et administration
-
-les limites du crédit de subsistance. Le cas échéant, les frais supplémentaires dus à
-des prescriptions médicales doivent être justifiés.
-
 Section 3
+
+Organisation et administration
 
 Autres genres de subsistance en nature
 
 Art. 73
 Si des états-majors et des petits détachements ne peuvent bénéficier de l’ordinaire
-d’une troupe, il est possible de remettre les vivres à un restaurateur ou à un particulier, qui se charge de préparer les repas, moyennant une indemnité fixée par le Département fédéral de la défense, de la protection de la population et des sports.
+d’une troupe, il est possible de remettre les vivres à un restaurateur ou à un particulier, qui se charge de préparer les repas, moyennant une indemnité fixée par le
+Département fédéral de la défense, de la protection de la population et des sports.
 
 Chapitre 2
 Section 1
@@ -1300,20 +1327,23 @@ Subsistance en pension
 Dispositions générales
 
 Art. 74
-1 S’il n’est pas possible de servir la subsistance en nature et dans des cas particuliers,
-la subsistance en pension peut être ordonnée exceptionnellement.
-2 La subsistance en pension doit être conforme à la subsistance de la troupe.
-3 L’Office fédéral des exploitations des Forces terrestres fixe les indemnités de sub-
+1 S’il n’est pas possible de servir la subsistance en nature et dans des cas particuliers, la subsistance en pension peut être ordonnée exceptionnellement.
+2 La subsistance en pension doit être conforme à la subsistance de la troupe. Elle
 
-sistance en pension. Elles se montent au plus à 40 francs par personne et par jour.
-Seuls les repas effectivement pris sont payés.
+comprend aussi bien les repas que les boissons non alcoolisées.36
+3 L’Office fédéral des exploitations des Forces terrestres fixe les indemnités de subsistance en pension. Elles se montent au plus à 50 francs par personne et par jour.
+Seuls les repas effectivement pris sont payés.37
 4 Le droit à l’indemnité de subsistance en pension commence au premier repas pris
+
 en commun au stationnement de la troupe, le jour de l’entrée au service et cesse au
 dernier repas pris en commun au stationnement de la troupe, le jour du licenciement.
 Les mêmes dispositions s’appliquent par analogie au départ en congé et au retour
 d’un congé.
 5 Lors de services isolés, l’indemnité de subsistance en pension peut, pour le jour
 d’entrée au service ou celui du licenciement, être mise en compte comme suit:
+
+36
+37
 
 20
 
@@ -1330,6 +1360,11 @@ c.
 
 pour le souper, lorsque le domicile est quitté avant 19 h. ou s’il est regagné
 après 19 h. 30.
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
 
 Administration de l’armée - O
 
@@ -1375,9 +1410,10 @@ Section 3
 
 Autorisation de l’indemnité de subsistance en pension
 
-Art. 7935
+Art. 7938
 
-Subsistance des officiers et des sous-officiers supérieurs sur les places d’armes
+Subsistance des officiers et des sous-officiers supérieurs
+sur les places d’armes
 
 Le chef des Forces terrestres édicte des directives concernant la subsistance des officiers et des sous-officiers supérieurs sur les places d’armes. Ces directives peuvent
 être consultées au commandement de la place d’armes ou à l’intendance de la place
@@ -1387,7 +1423,7 @@ Art. 80
 Grandes Unités et offices fédéraux
 
 Si la subsistance en nature n’est pas possible, l’autorisation de payer l’indemnité de
-subsistance en pension aux états-majors est donnée par les commandants des Gran35
+subsistance en pension aux états-majors est donnée par les commandants des Gran38
 
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 2752).
@@ -1419,7 +1455,8 @@ Art. 82
 Genre d’approvisionnement
 
 Le genre d’approvisionnement en subsistances est fixé, au service d’instruction et au
-service d’appui, par l’Office fédéral des exploitations des Forces terrestres, au service actif par le commandement de l’armée après entente avec les organes de l’approvisionnement économique du pays.
+service d’appui, par l’Office fédéral des exploitations des Forces terrestres, au service actif par le commandement de l’armée après entente avec les organes de
+l’approvisionnement économique du pays.
 Art. 83
 
 Utilisation des subsistances
@@ -1453,9 +1490,10 @@ Principe
 sur la base de contrats de fourniture ou des prescriptions de l’Office fédéral des exploitations des Forces terrestres sur l’acquisition des subsistances par achats de gré à
 gré.
 2 Au service actif, le recours aux ressources est assuré selon les instructions du
-commandement de l’armée.36
 
-36
+commandement de l’armée.39
+
+39
 
 22
 
@@ -1531,8 +1569,12 @@ troupe au service actif, dans les limites des crédits de subsistance en nature.
 
 remettent à la troupe à cet effet.
 
-Titre quatrième Logement
-Chapitre 1 Casernement
+Titre 4
+Chapitre 1
+
+Logement
+Casernement
+
 Art. 91
 S’il existe des casernements qui appartiennent à la Confédération ou dont l’utilisation est réglée par un contrat, dans les régions d’exercices, les commandants doivent
 les requérir et les utiliser. Les attributions du Groupe de la direction de l’instruction
@@ -1577,8 +1619,9 @@ Administration de l’armée - O
 
 de plus de cinq nuits, les chambres doivent de toute façon être libérées. Les chambres des militaires en congé ne peuvent être payées par la Confédération que pour
 trois nuits au plus.
-3 L’Office fédéral des exploitations des Forces terrestres peut accorder des dérogations dans des cas particuliers.
+3 L’Office fédéral des exploitations des Forces terrestres peut accorder des déroga-
 
+tions dans des cas particuliers.
 Art. 95
 
 Chambres
@@ -1589,10 +1632,14 @@ sous-officiers supérieurs et militaires féminins dépasse l’indemnité fixé
 2 Si le logement en chambres n’est pas possible, il y a lieu d’installer des cantonnements particuliers pourvus de lits ou de matelas et du mobilier nécessaire. Dans ce
 cas, les communes reçoivent des indemnités de cantonnement et d’utilisation des lits
 ou matelas.
-3 Les militaires mentionnés au 1er alinéa, qui, avec l’autorisation du commandant,
-occupent d’autres chambres ou cantonnements que ceux qui leur ont été attribués,
-paient les frais supplémentaires.
+3 Les militaires mentionnés à al. 1, qui, avec l’autorisation du commandant, occu-
 
+pent d’autres chambres ou cantonnements que ceux qui leur ont été attribués, paient
+les frais supplémentaires.
+4 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
+
+peut augmenter le prix des chambres jusqu’au montant de 100 francs par personne et
+par nuit.40
 Art. 96
 
 Indemnités de cantonnement
@@ -1602,9 +1649,8 @@ Art. 97
 
 Indemnité forfaitaire
 
-1 L’Office
+1 L’Office fédéral des exploitations des Forces terrestres peut conclure avec les
 
-fédéral des exploitations des Forces terrestres peut conclure avec les
 communes ou des particuliers des conventions prévoyant une indemnisation forfaitaire pour l’utilisation de cantonnements aménagés en permanence. L’Office fédéral
 des exploitations des Forces terrestres peut allouer une indemnité supplémentaire
 jusqu’à concurrence de 25 pour cent par personne et par jour pour les cantonnements aménagés en permanence non subventionnés par la Confédération.
@@ -1612,7 +1658,18 @@ jusqu’à concurrence de 25 pour cent par personne et par jour pour les cantonn
 
 nes et des particuliers avec lesquels de telles conventions ont été conclues.
 
+40
+
+Introduit par le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+
+25
+
+510.301
+
 Chapitre 3
+
+Organisation et administration
 
 Bivouac
 
@@ -1622,12 +1679,6 @@ des Forces terrestres peut autoriser l’utilisation d’installations permanent
 terrains de camping et de sports. Les demandes doivent être présentées par la voie
 hiérarchique avant l’utilisation de telles installations.
 
-25
-
-510.301
-
-Organisation et administration
-
 Chapitre 4
 
 Indemnité de nuitée
@@ -1636,10 +1687,11 @@ Art. 99
 
 Paiement
 
-L’indemnité de nuitée est payée, s’il n’est pas possible d’utiliser des logements selon l’article 91 ni des cantonnements:
+L’indemnité de nuitée est payée, s’il n’est pas possible d’utiliser des logements
+selon l’art. 91 ni des cantonnements:
 a.
 
-lors de voyages de service (voyages selon l’article 36 compris);
+lors de voyages de service (voyages selon l’art. 36 compris);
 
 b.
 
@@ -1649,26 +1701,45 @@ les services isolés accomplis individuellement par des militaires;
 
 c.
 
-aux militaires soldés, chauffeurs de commandants des Grandes Unités, de directeurs des offices fédéraux ainsi que de sous-chefs d’état-major de l’Etatmajor général, des Forces terrestres et des Forces aériennes, si, lors de déplacements effectués à ce titre, ils doivent se loger par leurs propres moyens;
+aux militaires soldés, chauffeurs de commandants des Grandes Unités, de
+directeurs des offices fédéraux ainsi que de sous-chefs d’état-major de
+l’Etat-major général, des Forces terrestres et des Forces aériennes, si, lors de
+déplacements effectués à ce titre, ils doivent se loger par leurs propres
+moyens;
 
 d.
 
 dans les cas particuliers autorisés par l’Office fédéral des exploitations des
 Forces terrestres.
 
-Art. 10037
+Art. 10041
 
 Montants
 
-1 L’indemnité de nuitée correspond au prix local courant d’une chambre, jusqu’à
+1 L’indemnité de nuitée correspond au prix local courant d’une chambre jusqu’à
 
-concurrence de 46 francs par personne et par nuit.
+concurrence de 46 francs par personne et par nuit. Dans des cas particuliers, l’Office
+fédéral des exploitations des Forces terrestres peut augmenter le prix des chambres
+jusqu’au montant de 100 francs au plus par personne et par nuit.42
 2 Si la chambre n’est utilisée que pour une à quatre nuits, l’indemnité de nuitée est
-
-majorée de 25 pour cent.
+majorée de 25 %.
 3 Les frais de chauffage, d’éclairage, le service et la taxe sur la valeur ajoutée au taux
 
 normal sont compris dans l’indemnité de nuitée.
+
+41
+42
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+
+Administration de l’armée - O
+
+510.301
 
 Chapitre 5
 
@@ -1688,18 +1759,7 @@ Cabanes de montagne dans des régions isolées
 Lorsque la troupe loge dans des cabanes de montagne appartenant à des associations
 touristiques, elle paie au maximum la taxe de logement applicable aux membres de
 l’association.
-37
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-
-Administration de l’armée - O
-
 Art. 103
-
-510.301
 
 Eglises et lieux de culte
 
@@ -1731,6 +1791,12 @@ La Confédération paie une indemnité pour les installations de tir que les com
 doivent mettre à la disposition de la troupe. Le Département fédéral de la défense, de
 la protection de la population et des sports fixe le montant de cette indemnité.
 
+27
+
+510.301
+
+Organisation et administration
+
 Chapitre 6
 
 Entretien des logements et de l’équipement personnel
@@ -1749,25 +1815,14 @@ b.
 
 les soldats de la troupe.
 
-Art. 10838
+Art. 10843
 
 Personnel d’exploitation
 
-Pendant la durée du service en caserne des écoles de recrues et des cours
-d’instruction selon le tableau des écoles (à l’exception des cours qui comptent
-comme cours de répétition), l’Office fédéral des exploitations des Forces terrestres
-peut, à la demande du commandant, employer du personnel d’exploitation pour entretenir l’équipement personnel et le logement des officiers, des sous-officiers supérieurs, des sous-officiers, des aspirants officiers, des pilotes et des élèves pilotes militaires.
-38
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-
-27
-
-510.301
-
-Art. 10939
-
-Organisation et administration
+Pendant la durée du service en caserne des écoles de recrues et des cours d’instruction selon le tableau des écoles (à l’exception des cours qui comptent comme cours
+de répétition), l’Office fédéral des exploitations des Forces terrestres peut, à la demande du commandant, employer du personnel d’exploitation pour entretenir l’équipement personnel et le logement des officiers, des sous-officiers supérieurs, des
+sous-officiers, des aspirants officiers, des pilotes et des élèves pilotes militaires.
+Art. 10944
 
 Personnel supplémentaire
 
@@ -1778,10 +1833,14 @@ prestations prévues à l’art. 108, ou si ces prestations sont requises durant
 l’exception des cours qui comptent comme cours de répétition).
 2 L’engagement de personnel supplémentaire durant la phase de dislocation est ordonné par le commandant.
 
-Titre cinquième Voyages et transports
-Chapitre 1 Entreprises de transports publics
+Titre 5
+Chapitre 1
 Section 1
+
+Voyages et transports
+Entreprises de transports publics
 Dispositions générales
+
 Art. 110
 
 Dispositions d’exécution
@@ -1795,13 +1854,23 @@ Pièces de légitimation et titres de transport
 1 Le paiement des frais est différé pour les transports à la charge de la Confédération
 
 ordonnés par la troupe et les autorités militaires.
-2 L’Office fédéral des exploitations des Forces terrestres détermine, en accord avec
+43
+44
 
+28
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+
+Administration de l’armée - O
+
+510.301
+
+2 L’Office fédéral des exploitations des Forces terrestres détermine, en accord avec
 les entreprises de transports publics, les documents nécessaires à la mise en compte
 des frais de transport (prix des billets et des transports de bagages, de véhicules,
 d’animaux, de matériel et des marchandises nécessaires à l’armée).
 3 En cas de mise sur pied pour le service actif par voie d’affiche, les militaires qui
-
 entrent au service sont transportés sans titre de transport jusqu’au lieu de rassemblement. L’uniforme ou le livret de service remplacent le titre de transport.
 
 Section 2
@@ -1812,26 +1881,10 @@ Art. 112
 
 Parcours, droit
 
-1 ...40
+1 ...45
+2 Les officiers, les aspirants officiers, les sous-officiers supérieurs, les candidats sergents-majors et les candidats fourriers ont droit au transport en première classe lorsqu’ils voyagent aux frais de la Confédération; tous les autres militaires voyagent en
+deuxième classe.46
 
-2 Les officiers, les aspirants officiers, les sous-officiers supérieurs, les candidats ser-
-
-gents-majors et les candidats fourriers ont droit au transport en première classe lors-
-
-39
-40
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2976).
-
-Administration de l’armée - O
-
-510.301
-
-qu’ils voyagent aux frais de la Confédération; tous les autres militaires voyagent en
-deuxième classe.41
 Art. 113
 
 Voyages de fonctionnaires fédéraux
@@ -1843,7 +1896,7 @@ Art. 114
 
 Remboursement du prix du billet
 
-Les frais du transport, pris en charge par l’administration militaire peuvent être remboursés par le comptable:42
+Les frais du transport, pris en charge par l’administration militaire peuvent être remboursés par le comptable:47
 a.
 
 aux militaires qui, à défaut de pièce justificative valable, doivent payer leur
@@ -1851,36 +1904,23 @@ billet; le militaire doit fournir la preuve de l’achat du billet;
 
 b.
 
-dans des cas dûment motivés et autorisés à titre exceptionnel par l’Office fédéral des exploitations des Forces terrestres.
+dans des cas dûment motivés et autorisés à titre exceptionnel par l’Office
+fédéral des exploitations des Forces terrestres.
 
-Art. 11543
+Art. 11548
 
 Billet de congé
 
 1 Pendant la durée du service, les militaires ont droit au transport gratuit par les en-
 
 treprises de transport publics.
-2 Si le domicile d’un militaire ou de ses parents se trouve a l’étranger, le militaire
-concerné a droit pendant la durée du service au transport gratuit sur le territoire
-suisse par les entreprises de transports publics.
 
-Section 3
-Indemnité de voyage aux militaires entrant au service depuis l’étranger
-Art. 116
+45
+46
+47
+48
 
-Entrée à l’école de recrues
-
-1 Les frais de voyage des Suisses de l’étranger qui se rendent en Suisse pour y ac-
-
-complir l’école de recrues et, l’école de recrues terminée, regagnent leur domicile à
-l’étranger, sont payés par le Département fédéral des affaires étrangères, du domicile
-à l’étranger à la gare frontière ou à l’aéroport. Ces dispositions s’appliquent également au licenciement anticipé, s’il ne découle pas d’une faute de la part de la recrue.
-2 Les frais de voyage sur territoire suisse, le cas échéant dès l’aéroport, lors de l’entrée au service et du licenciement, sont à la charge du Département fédéral de la défense, de la protection de la population et des sports.
-
-41
-42
-43
-
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2976).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2976).
@@ -1893,6 +1933,25 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 
 Organisation et administration
 
+2 Si le domicile d’un militaire ou de ses parents se trouve a l’étranger, le militaire
+concerné a droit pendant la durée du service au transport gratuit sur le territoire
+suisse par les entreprises de transports publics.
+
+Section 3
+Indemnité de voyage aux militaires entrant au service depuis l’étranger
+Art. 116
+
+Entrée à l’école de recrues
+
+1 Les frais de voyage des Suisses de l’étranger qui se rendent en Suisse pour y
+
+accomplir l’école de recrues et, l’école de recrues terminée, regagnent leur domicile
+à l’étranger, sont payés par le Département fédéral des affaires étrangères, du domicile à l’étranger à la gare frontière ou à l’aéroport. Ces dispositions s’appliquent
+également au licenciement anticipé, s’il ne découle pas d’une faute de la part de la
+recrue.
+2 Les frais de voyage sur territoire suisse, le cas échéant dès l’aéroport, lors de l’en-
+
+trée au service et du licenciement, sont à la charge du Département fédéral de la défense, de la protection de la population et des sports.
 3 Le Département fédéral des affaires étrangères et le Département fédéral de la dé-
 
 fense, de la protection de la population et des sports règlent les détails.
@@ -1906,16 +1965,24 @@ vice d’instruction sont à leur charge, de leur domicile à l’étranger jusq
 frontière ou à l’aéroport. Il en est de même lors du licenciement.
 2 Lorsqu’un commandant considère que la mise sur pied d’un militaire au bénéfice
 d’un congé pour l’étranger est indispensable pour un service d’instruction qui souffre d’une carence de cadres, et que le militaire est prêt à faire du service volontaire,
-l’Office fédéral des exploitations des Forces terrestres peut, sur requête dûment motivée et présentée avant le service, autoriser dans la limite fixée le remboursement du
-billet pour le parcours aller et retour à l’étranger.
+l’Office fédéral des exploitations des Forces terrestres peut, sur requête dûment
+motivée et présentée avant le service, autoriser dans la limite fixée le remboursement
+du billet pour le parcours aller et retour à l’étranger.
 
 Art. 118
 
 Entrée au service actif
 
-Les Suisses de l’étranger mobilisés pour le service actif se font rembourser, par prélèvement sur la caisse de service, les frais de voyage (deuxième classe) de leur domicile jusqu’à la frontière suisse ou à l’aéroport. Ils ont droit au même dédommagement pour le voyage de retour après le licenciement.
+Les Suisses de l’étranger mobilisés pour le service actif se font rembourser, par prélèvement sur la caisse de service, les frais de voyage (deuxième classe) de leur
+domicile jusqu’à la frontière suisse ou à l’aéroport. Ils ont droit au même dédommagement pour le voyage de retour après le licenciement.
+
+30
+
+Administration de l’armée - O
 
 Chapitre 2
+
+510.301
 
 Transports par téléphériques et remonte-pentes
 
@@ -1936,26 +2003,20 @@ b.
 
 les commandants de division et de brigade jusqu’à concurrence d’un montant de 2000 francs.
 
-3 Les factures sont transmises à l’Office fédéral des exploitations des forces terrestres
-pour paiement. L’autorisation est jointe à la facture.44
+3 Les factures sont transmises à l’Office fédéral des exploitations des forces terres-
 
-44
+tres pour paiement. L’autorisation est jointe à la facture.49
 
-30
-
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
-
-Administration de l’armée - O
-
-510.301
-
-Chapitre 345 ...
+Chapitre 350 ...
 Art. 120
 ...
 
-Titre sixième Service sanitaire
-Chapitre 1 Prestations
+Titre 6
+Chapitre 1
+
+Service sanitaire
+Prestations
+
 Art. 121
 
 Manque de médecins et de dentistes de troupe
@@ -1980,6 +2041,19 @@ Epidémies
 1 Lors d’épidémies et dans d’autres cas spéciaux, le médecin en chef de l’armée
 
 peut, sur proposition du commandant, autoriser l’engagement temporaire de personnel infirmier civil qualifié.
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
+Abrogé par le ch. I de l’O du 24 nov. 1999 (RO 1999 3532).
+
+31
+
+510.301
+
+Organisation et administration
+
 2 Le personnel soignant civil engagé avec l’autorisation du médecin en chef de l’armée est indemnisé selon les directives du Groupe des affaires sanitaires.
 
 Art. 123
@@ -1995,16 +2069,6 @@ Convocations d’officiers sanitaires
 
 Les officiers sanitaires qui négligent ou n’accomplissent pas leurs devoirs en matière
 de rapports médicaux peuvent être convoqués au siège du Groupe des affaires sanitaires par le médecin en chef de l’armée, en vue d’établir ou de compléter ces rapports, de donner des renseignements ou d’effectuer d’autres travaux complémentaires. Ces convocations ne donnent droit ni à la solde ni à aucune autre indemnité.
-
-45
-
-Abrogé par le ch. I de l’O du 24 nov. 1999 (RO 1999 3532).
-
-31
-
-510.301
-
-Organisation et administration
 
 Chapitre 2
 
@@ -2030,22 +2094,33 @@ les médecins ou dentistes de troupe dans le cadre de leur activité militaire e
 Chapitre 3
 Engagement de formations sanitaires dans des hôpitaux civils
 Art. 127
-Lorsque des militaires des troupes sanitaires sont engagés pour servir dans des hôpitaux civils, une indemnité par militaire et par jour, fixée par le Département fédéral de la défense, de la protection de la population et des sports, est versée à la direction de l’hôpital pour les inconvénients subis.
+Lorsque des militaires des troupes sanitaires sont engagés pour servir dans des hôpitaux civils, une indemnité par militaire et par jour, fixée par le Département fédéral de la défense, de la protection de la population et des sports, est versée à la
+direction de l’hôpital pour les inconvénients subis.
+
+32
+
+Administration de l’armée - O
 
 Chapitre 4
 
+510.301
+
 Camps de l’armée pour handicapés
 
-Art. 128
+Art. 12851
 Dans les camps du service sanitaire de l’armée destinés aux handicapés, on tient la
-comptabilité des patients en plus de la comptabilité de la troupe. Le Département
-fédéral de la défense, de la protection de la population et des sports fixe la quotepart de la contribution des handicapés qui est versée à la caisse de service pour la
-subsistance et le logement. A la fin du service, le solde actif éventuel de la comptabilité des patients est versé au fonds des camps pour handicapés.
+comptabilité des hôtes en plus de la comptabilité de la troupe. Le Département fédéral de la défense, de la protection de la population et des sports fixe la quote-part de
+la contribution des handicapés qui est versée à la caisse de service pour la subsistance et le logement. A la fin du service, le solde actif éventuel de la comptabilité
+des hôtes est versé au fonds des camps pour handicapés.
 
-Titre septième Animaux de l’armée
-Chapitre 1 Chevaux et mulets
+Titre 7
+Chapitre 1
 Section 1
+
+Animaux de l’armée
+Chevaux et mulets
 Rations de fourrage
+
 Art. 129
 
 Ration journalière
@@ -2053,12 +2128,6 @@ Ration journalière
 1 La ration journalière normale pour chevaux et mulets est de 4 kg de fourrage en
 
 cubes et de 8 kg de foin.
-32
-
-Administration de l’armée - O
-
-510.301
-
 2 Les commandants peuvent autoriser une compensation entre le fourrage en cubes
 
 et le foin, 1 kg de fourrage en cubes équivalant à 2 kg de foin.
@@ -2067,8 +2136,8 @@ et le foin, 1 kg de fourrage en cubes équivalant à 2 kg de foin.
 tique de l’Etat-major général, remplacer la ration journalière normale par d’autres
 fourrages (p. ex: avoine, paille).
 4 Au service actif, si l’on ne dispose pas de fourrage en cubes, on distribue 4 kg
-d’avoine au lieu de 4 kg de fourrage en cubes.
 
+d’avoine au lieu de 4 kg de fourrage en cubes.
 Art. 130
 
 Rations supplémentaires
@@ -2084,16 +2153,29 @@ Art. 132
 Droit au fourrage
 
 1 Les rations non touchées à la fin du service sont acquises à la Confédération.
+
+51
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+
+33
+
+510.301
+
+Organisation et administration
+
 2 La contre-valeur des rations touchées en trop est versée à la caisse de service; la
 
-compensation entre les rations de fourrage touchées en trop et non touchées est cependant autorisée au sens de l’article 129, 2e alinéa.
+compensation entre les rations de fourrage touchées en trop et non touchées est cependant autorisée au sens de l’art. 129, al. 2.
 
 Section 2
 
 Approvisionnement en fourrages
 
 Art. 133
-Les articles 82 à 90 concernant l’approvisionnement en subsistances sont applicables par analogie à l’approvisionnement en fourrages.
+Les art. 82 à 90 concernant l’approvisionnement en subsistances sont applicables
+par analogie à l’approvisionnement en fourrages.
 
 Section 3
 
@@ -2101,14 +2183,8 @@ Indemnité de fourrage
 
 Art. 134
 Lorsque le militaire reçoit la subsistance sous forme de pension, et que son cheval
-de selle ne peut être nourri par la troupe, il a droit à une indemnité de fourrage de 5
-francs par jour (la paille d’écurie comprise).
-
-33
-
-510.301
-
-Organisation et administration
+de selle ne peut être nourri par la troupe, il a droit à une indemnité de fourrage de
+5 francs par jour (la paille d’écurie comprise).
 
 Chapitre 2
 
@@ -2122,9 +2198,9 @@ Louage
 
 loués par le Groupe de la logistique de l’Etat-major général.
 2 Une indemnité de louage, fixée par le Département fédéral de la défense, de la
+
 protection de la population et des sports, est allouée pour les chiens militaires par
 jour de service.
-
 Art. 136
 
 Nourriture et logement
@@ -2145,15 +2221,25 @@ Activités hors du service
 Le Groupe de la logistique de l’Etat-major général alloue une indemnité annuelle
 fixée par le Département fédéral de la défense, de la protection de la population et
 des sports pour les activités hors du service des conducteurs de chiens militaires.
-Art. 138a46
+34
+
+Administration de l’armée - O
+
+Art. 138a52
+
+510.301
 
 Médicaments
 
 En règle générale, les médicaments pour les animaux d’armée sont commandés auprès de l’Office fédéral des armes et des services de la logistique, service vétérinaire
 de l’armée; ils peuvent être acquis dans le commerce s’il s’agit de petites quantités.
 
-Titre huitième47 Disponibilité et emploi de véhicules civils
-Chapitre 1 Généralités
+Titre 853
+Chapitre 1
+
+Disponibilité et emploi de véhicules civils
+Généralités
+
 Art. 139
 
 Principes
@@ -2163,21 +2249,8 @@ Principes
 toute situation, demander des ressources civiles à condition:
 a.
 
-46
-47
-
-34
-
 que les moyens attribués ne suffisent pas pour l’exécution de la mission ou
 ne soient pas adaptés;
-Introduit par le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO
-1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
-
-Administration de l’armée - O
-
-510.301
 
 b.
 
@@ -2187,8 +2260,8 @@ le propre corps de troupe ou dans les réserves de la Confédération attribuée
 
 c.
 
-que la centrale de coordination des transports militaires du Département fédéral de la défense, de la protection de la population et des sports ne dispose
-d’aucune capacité;
+que la centrale de coordination des transports militaires du Département
+fédéral de la défense, de la protection de la population et des sports ne dispose d’aucune capacité;
 
 d.
 
@@ -2215,11 +2288,25 @@ Procédure
 1 En qualité de preneur, le Groupe de la logistique conclut, avec le détenteur civil du
 
 véhicule concerné, un contrat de bail régi par le droit civil.
-2 Les véhicules sont utilisés par des militaires.
-3 Les véhicules loués circulent avec leurs plaques de contrôle cantonales. Les véhi-
 
-cules exceptionnels qui ne peuvent circuler sur les routes publiques ne doivent pas
+52
+53
+
+Introduit par le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
+
+35
+
+510.301
+
+Organisation et administration
+
+2 Les véhicules sont utilisés par des militaires.
+3 Les véhicules loués circulent avec leurs plaques de contrôle cantonales. Les véhicules exceptionnels qui ne peuvent circuler sur les routes publiques ne doivent pas
 être immatriculés.
+
 Art. 142
 
 Utilisateurs de véhicules exceptionnels
@@ -2235,13 +2322,6 @@ Chapitre 3
 Mandat de transport ou travail confié à des entreprises civiles
 Art. 143
 1 Le Groupe de la logistique peut mandater des entreprises civiles pour des transports ou des travaux en faveur de la troupe.
-
-35
-
-510.301
-
-Organisation et administration
-
 2 Les véhicules civils sont utilisés par du personnel civil.
 
 Chapitre 4
@@ -2255,10 +2335,11 @@ Principe
 1 Dans des cas particuliers, l’utilisation temporaire de voitures civiles pour les be-
 
 soins du service peut être autorisée.
-2 Les voitures civiles utilisées pour les besoins du service sont conduites par les mi-
+2 Les voitures civiles utilisées pour les besoins du service sont conduites par les
 
-litaires qui en sont les détenteurs ou par leurs mandataires, et elles circulent avec les
-plaques de contrôle cantonales sous l’assurance responsabilité civile de leur détenteur.
+militaires qui en sont les détenteurs ou par leurs mandataires, et elles circulent avec
+les plaques de contrôle cantonales sous l’assurance responsabilité civile de leur
+détenteur.
 3 La mise à disposition de ces véhicules est volontaire et ne peut être ordonnée.
 4 Les détenteurs doivent être renseignés au préalable sur les conditions fixées aux
 
@@ -2272,6 +2353,13 @@ Autorisation
 dée pour huit jours au maximum si les moyens de transport publics ne permettent
 pas d’atteindre le même but dans un délai raisonnable et si aucun véhicule militaire
 adapté n’est disponible.
+
+36
+
+Administration de l’armée - O
+
+510.301
+
 2 Sont compétents pour accorder l’autorisation:
 
 a.
@@ -2287,7 +2375,8 @@ b.
 
 au service actif:
 1. le commandement de l’armée, pour l’état-major de l’armée et les troupes d’armée,
-2. la Division de la mobilisation, pour les états-majors des places de mobilisation,
+2. la Division de la mobilisation, pour les états-majors des places de
+mobilisation,
 3. les chefs du service des transports des Grandes Unités, pour les troupes
 qui leur sont techniquement subordonnées.
 
@@ -2298,13 +2387,7 @@ Indemnité
 Le Département fédéral de la défense, de la protection de la population et des sports
 fixe l’indemnité kilométrique pour l’utilisation des voitures civiles pour les besoins
 du service. Cette indemnité couvre les frais d’exploitation et de maintenance résultant de l’utilisation de celles-ci, taxes et assurances incluses.
-36
-
-Administration de l’armée - O
-
-Art. 14748
-
-510.301
+Art. 14754
 
 Responsabilité
 
@@ -2326,6 +2409,17 @@ Utilisation sans autorisation
 L’utilisation de voitures civiles sans autorisation ne donne droit à aucune indemnité.
 La Confédération ne répond pas des dommages.
 
+54
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+
+37
+
+510.301
+
+Organisation et administration
+
 Chapitre 5
 
 Transports ou travaux non planifiables
@@ -2343,23 +2437,17 @@ détenteur.
 cours, le commandant d’un bataillon ou le commandant d’un groupe mandate directement une entreprise civile pour effectuer un transport ou un travail.
 3 En règle générale, des mandats ne peuvent être confiés que pour un montant maxi-
 
-mum de 2000 francs par période comptable. Dans les situations d’urgence (vies humaines en danger, preuve que les frais occasionnés seront moins élevés que le montant d’un dommage éventuel), le mandant décide sous sa propre responsabilité d’une
-augmentation de ce montant.
+mum de 2000 francs par période comptable. Dans les situations d’urgence (vies
+humaines en danger, preuve que les frais occasionnés seront moins élevés que le
+montant d’un dommage éventuel), le mandant décide sous sa propre responsabilité
+d’une augmentation de ce montant.
 Art. 150 et 151
 Abrogés
 
-48
+Titre 9
 
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2976).
+Carburants et lubrifiants
 
-37
-
-510.301
-
-Organisation et administration
-
-Titre neuvième Carburants et lubrifiants
 Art. 152
 
 Consommation
@@ -2386,10 +2474,16 @@ Recours aux ressources
 
 fiants par le recours aux ressources ne peut être autorisée qu’exceptionnellement par
 l’Office fédéral des exploitations des Forces terrestres.
+38
+
+Administration de l’armée - O
+
+510.301
+
 2 Après la mobilisation, le commandement de l’armée peut, avec l’accord des organes de l’approvisionnement économique du pays, ordonner le recours aux ressources
 pour certaines troupes.
 
-Titre dixième
+Titre 10
 Service de la poste, du téléphone et du télégraphe
 Chapitre 1 Service postal à la troupe
 Art. 156
@@ -2399,10 +2493,6 @@ les directives concernant le service postal et après entente avec le sous-offic
 poste de campagne et des autres organes intéressés.
 2 Le comptable est responsable de l’organisation du service postal au sein de l’unité.
 
-38
-
-Administration de l’armée - O
-
 Chapitre 2
 
 Téléphone, téléfax
@@ -2411,17 +2501,14 @@ Art. 157
 
 Raccordements civils
 
-510.301
+1 Les conversations téléphoniques empruntant le réseau civil des fournisseurs de
 
-1
-
-Les conversations téléphoniques empruntant le réseau civil des fournisseurs de
 services de télécommunications et échangées par les troupes au service d’instruction
-et au service d’appui sont soumises à la taxe.49
+et au service d’appui sont soumises à la taxe.55
 2 Au service actif, les organes de commandements militaires bénéficient de la fran-
 
 chise de taxe pour les conversations téléphoniques de service.
-Art. 15850
+Art. 15856
 Art. 159
 
 Militarisation de raccordements civils
@@ -2430,27 +2517,38 @@ Militarisation de raccordements civils
 
 occasionnelle d’un téléphone privé ne suffit pas, elle peut, avec l’accord de
 l’abonné, militariser son raccordement civil.
-2
+2 L’organe compétent des fournisseurs de services de télécommunications relève le
+compteur avant la militarisation et communique l’état du compteur ainsi que le moment du relevé à l’abonné et à la troupe.57
 
-L’organe compétent des fournisseurs de services de télécommunications relève le
-compteur avant la militarisation et communique l’état du compteur ainsi que le moment du relevé à l’abonné et à la troupe.51
+55
+56
+57
 
-Art. 16052
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+
+39
+
+510.301
+
+Art. 16058
+
+Organisation et administration
 
 Raccordements militaires
 
-1
+1 Si la militarisation d’un raccordement civil ne suffit pas à ses besoins, tout organe
 
-Si la militarisation d’un raccordement civil ne suffit pas à ses besoins, tout organe
 de commandement peut demander que l’organe compétent des fournisseurs de services de télécommunications lui installe son propre raccordement.
-2
+2 Les troupes instruites pour le transfert de lignes de télécommunications sont habi-
 
-Les troupes instruites pour le transfert de lignes de télécommunications sont habilitées à raccorder des appareils militaires appropriés aux points désignés par l’organe
+litées à raccorder des appareils militaires appropriés aux points désignés par l’organe
 compétent des fournisseurs de services de télécommunications.
+3 Les fournisseurs de services de télécommunications fixent les prix des raccordements temporaires.
 
-3
-
-Les fournisseurs de services de télécommunications fixent les prix des raccordements temporaires.
 Art. 161
 
 Conversations téléphoniques
@@ -2459,44 +2557,21 @@ Les conversations téléphoniques militaires pendant le service ou hors de celui
 doivent être limitées au strict minimum. L’Office fédéral des exploitations des Forces terrestres peut demander que les frais de téléphone particulièrement élevés des
 unités et des états-majors soient justifiés; il peut facturer à la troupe les conversations inutiles.
 
-49
-50
-51
-52
-
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv.
-1998 (RO 1997 2779).
-Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv.
-1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv.
-1998 (RO 1997 2779).
-
-39
-
-510.301
-
-Organisation et administration
-
 Chapitre 3
 
 Télex et transmission de données
 
-Art. 16253
+Art. 16259
 
 Réseaux de transmission de la voix et des données des fournisseurs
 de services de télécommunications
 
-1
-
-Des raccordements aux réseaux de transmission de la voix et des données des fournisseurs de services de télécommunications peuvent être établis à des fins militaires.
+1 Des raccordements aux réseaux de transmission de la voix et des données des fournisseurs de services de télécommunications peuvent être établis à des fins militaires.
 Le secret d’affaires des fournisseurs doit être sauvegardé.
+2 Seuls les fournisseurs de services de télécommunications, la Brigade Télécom 40
 
-2
-
-Seuls les fournisseurs de services de télécommunications, la Brigade Télécom 40 et
-les troupes instruites à cet effet sont autorisés à établir des lignes de raccordement et
-à raccorder des terminaux appropriés. Le secret des affaires des fournisseurs concernés de services de télécommunications doit être sauvegardé.
+et les troupes instruites à cet effet sont autorisés à établir des lignes de raccordement
+et à raccorder des terminaux appropriés. Le secret des affaires des fournisseurs concernés de services de télécommunications doit être sauvegardé.
 Art. 163
 
 Raccordements télex civils
@@ -2508,45 +2583,52 @@ Art. 164
 Installations de transmission de données
 
 Les taxes d’abonnement, les frais entraînés par les lignes de service, les frais de location et de sélection pour la transmission de données par modem/téléphone, ainsi
+
+58
+59
+
+40
+
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+
+Administration de l’armée - O
+
+510.301
+
 que les frais d’installation éventuels sont à la charge de l’administration militaire fédérale.
 
-Titre onzième Matériel de bureau
-Art. 16554
+Titre 11
+
+Matériel de bureau
+
+Art. 16560
 
 Commande
 
 Les troupes mentionnées au tableau des cours (règlement 51.76/II) se procurent le
 matériel de bureau ordinaire auprès de leur arsenal de base.
-Art. 16655
+Art. 16661
 
 Achat
 
 Pour des besoins spéciaux ou supplémentaires, les états-majors et les unités achètent
 le matériel de bureau dans le commerce, à la charge de la caisse d’unité.
 
-53
-54
-55
+Titre 12
 
-40
+Dommages aux cultures et à la propriété
 
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv.
-1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-
-Administration de l’armée - O
-
-510.301
-
-Titre douzième Dommages aux cultures et à la propriété
 Art. 167
 Le commissaire de campagne en chef peut charger les unités administratives du Département fédéral de la défense, de la protection de la population et des sports et les
 commandants de troupe de traiter les dommages minimes.
 
-Titre treizième Procédure administrative militaire
+Titre 13
+
+Procédure administrative militaire
+
 Art. 168
 
 Compétence
@@ -2556,46 +2638,24 @@ Compétence
 pécuniaires:
 a.
 
+60
+61
+62
+63
+
 le Secrétariat général du Département fédéral de la défense, de la protection
-de la population et des sports pour: 56
-1.57 la répartition de dommages visée à l’art. 135 (LAAM), si aucun autre
+de la population et des sports pour:62
+1.63 la répartition de dommages visée à l’art. 135 (LAAM), si aucun autre
 service n’est compétent;
-2. le droit de recours selon l’article 138 (LAAM), si aucun autre service
-n’est compétent;
+2. le droit de recours selon l’art. 138 (LAAM), si aucun autre service n’est
+compétent;
 
-b.
-
-le commissaire de campagne en chef, pour la réparation de dommages causés
-aux terrains ainsi qu’aux choses, résultant d’une activité hors du service, selon l’article 136 de la loi sur l’armée et l’administration militaire (LAAM);
-
-c.
-
-l’Office fédéral de topographie, pour:
-La facturation des cartes remises en prêt et qui n’ont pas été rendues;
-
-c.bis58 le Groupe des opérations de l’Etat-major général pour les frais d’inspection
-complémentaire des chevaux;
-d.
-
-56
-57
-58
-59
-
-le Groupe de la logistique de l’Etat-major général, pour:
-1. à 7. ...59
-8. les prétentions financières résultant de la fourniture de véhicules à moteur;
-9. la réparation des dommages causés par des militaires aux véhicules de
-l’armée (véhicules à moteur et bicyclettes) lors d’accidents de la circulation et des dommages extraordinaires ainsi que pour les droits de recours selon l’article 138 (LAAM);
-10. la restitution des contributions pour véhicules à moteur conformes aux
-exigences du service;
-
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-Introduite par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
-services d’instruction (RS 514.43).
-Abrogés par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
-services d’instruction (RS 514.43).
 
 41
 
@@ -2603,11 +2663,35 @@ services d’instruction (RS 514.43).
 
 Organisation et administration
 
-11. la réparation des dommages causés par des militaires à des bateaux militaires lors d’accidents de la navigation et des dommages extraordinaires;
+b.
 
-60
+le commissaire de campagne en chef, pour la réparation de dommages causés
+aux terrains ainsi qu’aux choses, résultant d’une activité hors du service, selon l’art. 136 de la loi sur l’armée et l’administration militaire (LAAM);
+
+c.
+
+l’Office fédéral de topographie, pour:
+La facturation des cartes remises en prêt et qui n’ont pas été rendues;
+
+c.bis64 le Groupe des opérations de l’Etat-major général pour les frais d’inspection
+complémentaire des chevaux;
+
+64
+65
+66
 
 42
+
+d.
+
+le Groupe de la logistique de l’Etat-major général, pour:
+1. à 7. ...65
+8. les prétentions financières résultant de la fourniture de véhicules à moteur;
+9. la réparation des dommages causés par des militaires aux véhicules de
+l’armée (véhicules à moteur et bicyclettes) lors d’accidents de la circulation et des dommages extraordinaires ainsi que pour les droits de recours selon l’art. 138 (LAAM);
+10. la restitution des contributions pour véhicules à moteur conformes aux
+exigences du service;
+11. la réparation des dommages causés par des militaires à des bateaux militaires lors d’accidents de la navigation et des dommages extraordinaires;
 
 e.
 
@@ -2625,12 +2709,23 @@ détérioration de matériel sanitaire ou d’installations sanitaires;
 g.
 
 le Groupe de la direction de l’instruction des Forces terrestres, pour:
-1.60 les litiges concernant le tir hors du service, les activités hors du service
+1.66 les litiges concernant le tir hors du service, les activités hors du service
 de la troupe et l’indemnisation des organisations faîtières,
 2. les prétentions financières des cantons ou d’institutions privées découlant de cours d’instruction technique prémilitaire ou des subsides versés
 par la Confédération à des organisations privées, ainsi que les demandes de remboursement formulées par la Confédération;
 
+Introduite par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
+services d’instruction (RS 514.43).
+Abrogés par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
+services d’instruction (RS 514.43).
+Nouvelle teneur selon l’art. 33 de l’O du 28 fév. 1996 concernant les activités hors du
+service de la troupe (RS 512.38).
+
+Administration de l’armée - O
+
 h.
+
+510.301
 
 l’Office fédéral des exploitations des Forces terrestres, pour:
 1. la solde, retenues, indemnités de voyage et autres indemnités des militaires au service comprises;
@@ -2646,17 +2741,10 @@ des militaires;
 8. la réparation des dommages dus à la perte, à la détérioration ou au mauvais entretien de l’équipement personnel, ainsi que du reste de l’équipement d’armée, à l’exception du matériel mentionné aux lettres d, f, i, k
 et l;
 9. la rétrocession et l’achat d’objets de l’équipement personnel;
-
-Nouvelle teneur selon l’art. 33 de l’O du 28 fév. 1996 concernant les activités hors du
-service de la troupe (RS 512.38).
-
-Administration de l’armée - O
-
-510.301
-
 10. la réparation des dommages dus à la détérioration ou au manque d’entretien des bâtiments et des installations, ainsi qu’à la perte de matériel
 sur les places d’armes et de tir cantonales et fédérales;
-h.bis61 l’Office fédéral des armes et des services de la logistique, pour:
+
+h.bis67 l’Office fédéral des armes et des services de la logistique, pour:
 1. les prétentions financières résultant du traitement de chevaux et de
 chiens militaires malades ou accidentés;
 2. les prétentions financières résultant du louage de chevaux et de chiens
@@ -2671,10 +2759,24 @@ officiers;
 sport, les activités hors du service et les manifestations spéciales;
 i.
 
+67
+
 l’Office fédéral de l’instruction des Forces aériennes, pour:
 1. les primes, les indemnités et les suppléments alloués à des militaires
 pour le service de vol;
-2. la réparation des dommages causés à des aéronefs par des militaires du
+
+Introduite par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
+services d’instruction (RS 514.43).
+
+43
+
+510.301
+
+Organisation et administration
+
+2.
+
+la réparation des dommages causés à des aéronefs par des militaires du
 personnel navigant;
 
 k.
@@ -2698,19 +2800,7 @@ concertent pour déterminer la compétence.
 3 En cas de doute, le Département fédéral de la défense, de la protection de la popu-
 
 lation et des sports désigne l’organe compétent pour statuer en première instance.
-
-61
-
-Introduite par l’art. 45 de l’O du 10 juin 1996 concernant les chevaux loués pour les
-services d’instruction (RS 514.43).
-
-43
-
-510.301
-
 Art. 169
-
-Organisation et administration
 
 Notification de la décision
 
@@ -2723,44 +2813,58 @@ Procédure en cas de responsabilité de l’unité
 1 L’école, l’unité ou l’état-major peuvent, dans les 30 jours après réception de la fac-
 
 ture, contester par écrit les prétentions à des réparations de dommages dus à la perte
-ou à la détérioration de matériel (art. 140 LAAM) en s’adressant à l’organe compétent selon l’article 168.
-2 Le recours comprend une description précise des faits ainsi que la motivation invoquée pour rejeter totalement ou partiellement la responsabilité. Il fournit les
+ou à la détérioration de matériel (art. 140 LAAM) en s’adressant à l’organe compétent selon l’art. 168.
+2 Le recours comprend une description précise des faits ainsi que la motivation in-
+
+voquée pour rejeter totalement ou partiellement la responsabilité. Il fournit les
 moyens de preuve, pour autant que l’école, l’unité ou l’état-major les possède.
-3 L’organe compétent selon l’article 168 établit les faits et décide de la responsabilité.
+3 L’organe compétent selon l’art. 168 établit les faits et décide de la responsabilité.
 4 Le commandant de l’école, de l’unité ou de l’état-major est compétent pour ordonner des retenues de soldes destinées à couvrir la perte ou la détérioration de matériel.
 
-Titre quatorzième Détermination des indemnités
+44
+
+Administration de l’armée - O
+
+Titre 14
+
+510.301
+
+Détermination des indemnités
+
 Art. 171
 Le Département fédéral de la défense, de la protection de la population et des sports
 fixe les indemnités figurant dans la présente ordonnance en accord avec le Département fédéral des finances.
 
-Titre quinzième Dispositions finales
+Titre 15
+
+Dispositions finales
+
 Art. 172
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 août 198662 sur l’administration de l’armée est abrogée.
-Art. 17363
+L’ordonnance du 12 août 198668 sur l’administration de l’armée est abrogée.
+Art. 17369
 Art. 174
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-62
-63
+68
+69
 
-44
-
-[RO 1986 1724, 1989 2387, 1990 3 art. 5 1737 ch. I et II, 1991 2396 ch. I et II, 1992
-2200 ch. I et II, 1993 815, 1994 2434 ch. I et II]
+[RO 1986 1724, 1989 2387, 1990 3 art. 5 1737 ch. I et II, 1991 2396 ch. I et II,
+1992 2200 ch. I et II, 1993 815, 1994 2434 ch. I et II]
 Abrogé par le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+
+45
 
 510.301
 
-Administration de l’armée - O
+Organisation et administration
 
-Annexe64
+Annexe70
 (art. 96)
 
 Indemnités de cantonnement
@@ -2784,10 +2888,9 @@ Cantonnements
 1.2.4.
 1.2.5.
 
-1.3.
-1.3.1.
+70
 
-64
+46
 
 Cantonnements
 Indemnités forfaitaires
@@ -2803,21 +2906,26 @@ seules les indemnités prévues aux chiffres
 Local de cantonnement
 (châlits, matelas, installations de cantonnement, électricité pour l’éclairage et les
 petits appareils, utilisation des WC, papier
-hygiénique, lavabos, eau, produits de nettoyage, épuration des eaux usées compris)
+hygiénique, lavabos, eau, produits de
+nettoyage, épuration des eaux usées
+compris)
 Douches
-(électricité pour l’éclairage et les petits appareils, eau, eau chaude, produits de nettoyage, épuration des eaux usées compris)
+(électricité pour l’éclairage et les petits
+appareils, eau, eau chaude, produits de
+nettoyage, épuration des eaux usées
+compris)
 Réfectoire
 (mobilier, électricité pour l’éclairage et les
 petits appareils, utilisation des WC, papier
-hygiénique, lavabos, eau, produits de nettoyage, épuration des eaux usées compris)
+hygiénique, lavabos, eau, produits de
+nettoyage, épuration des eaux usées
+compris)
 Vaisselle
 Cuisine
 (appareils de cuisson, batterie de cuisine et
-autres équipements, électricité pour l’éclairage et les petits appareils, eau, épuration
-des eaux usées compris)
-Prestations spéciales
-Cantonnement de fortune
-(seulement local de cantonnement)
+autres équipements, électricité pour
+l’éclairage et les petits appareils, eau,
+épuration des eaux usées compris)
 
 Fr.
 
@@ -2850,32 +2958,27 @@ Fr.
 –.80
 
 ×
+
+–.10
+
+–.10
+
 ×
 
-–.10
 1.20
 
-–.10
 –.90
 
 ×
 
-2.10
-
-–.80
-
 ×
 
-×
-
-Mise à selon le ch. II de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO
-1996 2752).
-
-45
+Mise à selon le ch. II de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
 
 510.301
 
-Organisation et administration
+Administration de l’armée - O
 
 Par personne
 et par jour
@@ -2883,6 +2986,10 @@ et par jour
 Locaux dans
 Cantonnements
 
+1.3.
+Prestations spéciales
+1.3.1. Cantonnement de fortune
+(seulement local de cantonnement)
 1.3.2. Cantonnements pour officiers et sous-officiers supérieurs, si le logement en chambre
 n’est pas possible (prestations selon chiffres 1.2.1. à 1.2.5., lits avec literie, nettoyage de la literie à la charge de la caisse
 de service compris)
@@ -2903,8 +3010,6 @@ Cuisines
 1.8.1.
 1.8.2.
 
-46
-
 Fr.
 
 Constructions
@@ -2915,25 +3020,28 @@ Fr.
 
 ×
 
+2.10
+
+–.80
+
+×
+×
+×
+
 10.60
-
-6.70
-
-×
-×
-
 –.50
 1.50
 par jour
-40.––
 
+6.70
 –.30
 –.80
 par jour
-40.––
 
+40.––
 20.––
 
+40.––
 20.––
 
 Majoration pour utilisation de courte durée
@@ -2952,16 +3060,22 @@ Lorsque des appareils de mesure sont installés, les coûts effectifs d’énerg
 Lorsque les coûts effectifs d’énergie ne peuvent être déterminés, les indemnités de
 chauffage sont calculées selon les dispositions des chiffres 3.1 et 3.2.
 Evacuation des ordures
-Lorsqu’une taxe communale est prélevée pour l’évacuation des ordures (taxes par conteneur, par sac, selon le poids, etc.), les coûts effectifs d’évacuation des ordures peuvent être facturés au tarif local et être payés par la caisse de service.
-Lorsque les coûts effectifs d’évacuation des ordures ne peuvent être déterminés, les indemnités suivantes, par personne et par jour, peuvent être payées par la caisse de service.
+Lorsqu’une taxe communale est prélevée pour l’évacuation des ordures (taxes par
+conteneur, par sac, selon le poids, etc.), les coûts effectifs d’évacuation des ordures
+peuvent être facturés au tarif local et être payés par la caisse de service.
+Lorsque les coûts effectifs d’évacuation des ordures ne peuvent être déterminés,
+les indemnités suivantes, par personne et par jour, peuvent être payées par la caisse de
+service.
 a.
 10 centimes pour les ordures ménagères;
 b.
 10 centimes pour les déchets de cuisine.
 
+47
+
 510.301
 
-Administration de l’armée - O
+Organisation et administration
 
 Par
 personne
@@ -2978,6 +3092,11 @@ Fr.
 2.1
 
 2.2
+
+1)
+2)
+
+48
 
 Chambres
 Service des chambres et de l’équipement personnel par la troupe (voir art. 107 à 109)
@@ -3002,33 +3121,28 @@ Les prix locaux (chauffage compris), sont applicables, mais au
 maximum:
 
 ×
+×
 
 42.––1)
+46.––1)
 
 25.––
-
-×
-×
-
-46.––1)
-15.––1)
-
 27.––
-14.––
 
+×
+15.––1)
+14.––
 Les taux d’indemnités indiqués cidessus sont majorés de 25 pour
 cent lorsque l’utilisation est de
 quatre nuits ou moins.
-1) Taxe sur la valeur ajoutée, au taux normal, comprise
-2) Paiement directement au militaire qui s’acquitte lui-même de la note que lui présente le
 
-logeur
-
-47
+Taxe sur la valeur ajoutée, au taux normal, comprise
+Paiement directement au militaire qui s’acquitte lui-même de la note que lui présente
+le logeur
 
 510.301
 
-Organisation et administration
+Administration de l’armée - O
 
 Par
 
@@ -3043,7 +3157,9 @@ Par
 4.1.
 4.2.
 
-Bureaux, locaux de poste, de travail, salles de théorie, de consultation, infirmerie,
+Bureaux, locaux de poste, de
+travail, salles de théorie,
+de consultation, infirmerie,
 éclairage et installations compris
 Local jusqu’à 30 m2
 Majoration pour surface plus
@@ -3096,37 +3212,12 @@ Fr.
 
 jour
 15.––
-10 m2 en 3.––
+10 m2 en
 plus ou
 fraction de
 ce nombre/
 jour
-
-11.––
 3.––
-
-2.50
-–.50
-
-jour
-jour
-jour
-
-2.50
-1.50
-1.50
-
-2.50
-1.50
-1.50
-
-jour d’utili- 15.––
-sation effective
-10 m2 en 3.––
-plus ou
-fraction de
-ce nombre/
-jour d’utilisation effective
 
 11.––
 
@@ -3137,27 +3228,60 @@ jour d’utilisation effective
 –.50
 
 jour
-3.––
-10 m2 en 1.––
+jour
+jour
+
+2.50
+1.50
+1.50
+
+2.50
+1.50
+1.50
+
+jour d’utilisation
+effective 15.––
+10 m2 en
 plus ou
 fraction de
-ce nombre/jour
+ce nombre/
+jour d’utilisation
+effective
+3.––
+
+11.––
+
+2.50
 
 3.––
-1.––
+
+–.50
 
 5.
 
-48
+jour
+3.––
+10 m2 en
+plus ou
+fraction de
+ce nombre/jour
+1.––
+
+3.––
+
+1.––
+
+49
 
 510.301
 
-Administration de l’armée - O
+Organisation et administration
 
 Par
 
-Magasins installés, avec raccordement ferroviaire, rampe de chargement, monte-charge et autres
-installations
+Magasins installés, avec raccordement ferroviaire, rampe de
+chargement, monte-charge et
+autres installations
 5.2.1. Local jusqu’à 30 m2
 5.2.2. Majoration pour surface plus
 grande
@@ -3187,20 +3311,24 @@ Ecuries
 Indemnité forfaitaire
 Cette indemnité comprend toutes
 les prestations selon le chiffre 6.2.
-Lorsque les prestations sont partielles, les taux correspondant aux
-prestations non fournies sont déduits
+Lorsque les prestations sont
+partielles, les taux correspondant
+aux prestations non fournies sont
+déduits
 6.2.
 Prestations spécifiques
 6.2.1. Ecuries
 
 jour
 5.––
-10 m2 en 1.––
+10 m2 en
 plus ou
 fraction de
 ce nombre/jour
+1.––
 
 5.––
+
 1.––
 
 6.
@@ -3214,18 +3342,22 @@ ce nombre/jour
 7.2.
 7.3.
 
+50
+
 Ateliers
-y compris l’éclairage et le chauffage
-Ateliers installés et équipés, utilisés par les artisans de troupe
-Utilisation de machines et d’outillage
-Utilisation du courant pour les machines
+y compris l’éclairage et le
+chauffage
+Ateliers installés et équipés,
+utilisés par les artisans de troupe
+Utilisation de machines et
+d’outillage
+Utilisation du courant pour les
+machines
 
 cheval ou
 mulet et
 par jour
-
 3.––
-
 cheval ou
 mulet et
 par jour
@@ -3243,16 +3375,13 @@ par jour
 Par place de travail effective et
 par jour de travail effectif
 Selon les tarifs locaux
+Selon les tarifs locaux
 
 12 francs
 
-Selon les tarifs locaux
-
-49
-
 510.301
 
-Organisation et administration
+Administration de l’armée - O
 
 Motocycle
 ou remorque
@@ -3271,15 +3400,12 @@ utilisation de l’eau compris)
 nuits
 – dès la 11e nuit
 
-50
-
-par véhi- 1.50
-cule et
+par véhicule et
 par
 nuit
-par véhi- –.75
-cule et
-par nuit
+1.50
+par véhicule et
+par nuit –.75
 
 Véhicule
 à moteur d’un
@@ -3300,3 +3426,11 @@ Fr.
 2.50
 
 3.75
+
+51
+
+510.301
+
+52
+
+Organisation et administration
