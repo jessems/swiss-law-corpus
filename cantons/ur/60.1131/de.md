@@ -1,570 +1,304 @@
 ---
 jurisdiction: "UR"
 number: "60.1131"
-title: "KONKORDAT über das Schweizerische Landwirtschaftliche Technikum"
+title: "Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft"
 lang: "de"
-version: "1975-09-01"
-source: "https://www.lexfind.ch/tolv/89402/de"
+version: "2002-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1131/versions/1067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18054"
-format: "pdf"
+format: "lexwork"
 ---
 
-60. 1131
-(Mai 1994)
-
-KONKORDAT
-über das Schweizerische Landwirtschaftliche Technikum1)
-Abgeschlossen in Zürich am 30. Juni 1964
-Vom Bundesrat genehmigt am 1. September 1964
-
-In der Absicht, ein Landwirtschaftliches Technikum zur Aus- und Weiterbildung der landwirtschaftlichen Kader der höheren Mittelschulstufe zu gründen und zu betreiben, beschliessen die Kantone das folgende Konkordat:
-Artikel 1
-Verpflichtung der Kantone
-1 Die Kantone verpflichten sich, gestützt auf die nachstehenden Bestimmungen, zur Gründung eines Landwirtschaftlichen Technikums und zu dessen
-Unterhalt auf unbestimmte Zeit.
-2 Das Landwirtschaftliche Technikum hat seinen Sitz in Zollikofen/Bern.
-
-Artikel 2
-
-Zweck und allgemeine Grundsätze
-
-1 Das Landwirtschaftliche Technikum hat folgenden Zweck:
-
-a) die Ausbildung von Personen zur Ausübung von landwirtschaftlich-technischen sowie höheren landwirtschaftlich-technischen Berufen, die kein
-Hochschulstudium voraussetzen;
-b) die Fort- und Weiterbildung der Kader.2)
-2 Das Landwirtschaftliche Technikum wird für den allgemeinen und, soweit
-möglich, besonders bei genügender Teilnehmerzahl, auch für den speziellen
-Teil zweisprachig (deutsch und französisch) geführt.
-3 Die finanzielle Belastung der Schüler durch das Studium soll im Rahmen
-des Möglichen, insbesondere durch ein fakultatives Internat und durch Stipendien, gemildert werden.
-4 Die Plätze am Landwirtschaftlichen Technikum werden nach einem
-Schlüssel (Anhang I) auf Grund der landwirtschaftlichen Bevölkerung und
-der landwirtschaftlichen Nutzfläche ohne Wald und Alpweiden auf die Kantone verteilt. Die Schlüsselzahlen sind alle zehn Jahre auf der Basis der neuesten Zählungsergebnisse zu revidieren.2)
-5 Die Zahl der ausländischen Schüler soll normalerweise nicht über 10 Prozent der vorhandenen Plätze hinausgehen.
-
-1) Beitritt durch LRB vom 27.10.1966
-2) Fassung gemäss Beschluss des Konkordatsrates vom 14.12.1973, in Kraft seit 1.9.1975
-
-1
-
-60. 1131
-(Mai 1994)
-
-Artikel 3
-Sonderverpflichtung des Sitzkantons
-1 Unter Vorbehalt der Annahme durch das Volk verpflichtet sich der Kanton
-Bern als Sitzkanton des Landwirtschaftlichen Technikums:
-a) einen Grundbeitrag von 2,5 Millionen Franken an die Bau- und Einrichtungskosten zu leisten;
-b) eine Landparzelle von 400 a in der «Meielen», Gemeinde Zollikofen, unentgeltlich für die Einrichtung des Landwirtschaftlichen Technikums und
-seiner Nebengebäude zur Verfügung zu stellen. Die betreffende Parzelle,
-die Eigentum des Kantons Bern bleibt, wird auf 99 Jahre mit einem Baurecht zugunsten des Landwirtschaftlichen Technikums belastet;
-c) dem Landwirtschaftlichen Technikum eine Landparzelle von 83 a im «Pistolenacker», Gemeinde Zollikofen, als Übungsgelände für den Landmaschineneinsatz auf 99 Jahre zur Verfügung zu stellen;
-d) dem landwirtschaftlichen Technikum während 99 Jahren auf dem Gutsbetrieb der kantonalen landwirtschaftlichen Schule Rütti, Gemeinde Zollikofen, bis zu 400 a landwirtschaftliche Nutzfläche zur Verfügung zu halten, um darauf im Rahmen der normalen Fruchtfolge pflanzenbauliche
-Versuche durchzuführen. Nach der Feststellung der Versuchsresultate
-gehört die Ernte dem Gutsbetrieb der landwirtschaftlichen Schule Rütti;
-e) dem Landwirtschaftlichen Technikum gegen Entschädigung das Vieh, die
-Maschinen sowie die Laboratorien und weitere Lokalitäten der Molkereischule und der landwirtschaftlichen Schule Rütti zur Verfügung zu stellen,
-soweit dadurch der Unterrichtsablauf der Schulen nicht gestört wird.
-Die Benützung erfolgt im gegenseitigen Einvernehmen der Direktoren;
-f) befahrbare und geteerte Zufahrtswege bis an die Grenze des Geländes
-des Landwirtschaftlichen Technikums zu erstellen und für den Anschluss
-an die Wasserversorgung, an das Strom- und Telefonnetz sowie ab dieser Grenze für die Abwasserkanalisation besorgt zu sein;
-g) das Landwirtschaftliche Technikum von allen Kantons- und Gemeindesteuern zu befreien.
-2 Dagegen verfügt der Gutsbetrieb der landwirtschaftlichen Schule Rütti unentgeltlich (nach Vereinbarung mit dem Direktor der Institution) über die Ernte der unter b) und c) bezeichneten Parzellen oder über die Fläche, die vom
-Landwirtschaftlichen Technikum nicht benutzt wurde.
-3 In Zusammenarbeit mit der in Artikel 10 genannten Verwaltung übernimmt
-der Kanton Bern die Funktion und die Verantwortung als Bauherr auf Rechnung der Konkordatsmitglieder.
-
-Artikel 4
-
-Erstellungskosten und ihre Deckung
-
-1 Die Kosten für die Erstellung, den Ausbau und die Einrichtung des Land-
-
-wirtschaftlichen Technikums von insgesamt 8,5 Millionen Franken werden
-wie folgt verteilt:
-2
-
-60. 1131
-(Mai 1994)
-
-— Eidgenossenschaft
-— Kanton Bern (Grundbeitrag)
-— Kantone gemäss Verteilungsschlüssel
-
-3 Millionen
-2,5 Millionen
-3 Millionen
-Total 8,5 Millionen
-
-2 Der diesem Konkordat beigefügte Verteilungsschlüssel (Anhang II) richtet
-
-sich nach:
-a) der landwirtschaftlichen Bevölkerung von 1950;
-b) der landwirtschaftlich genutzten Fläche im Jahre 1955 (ohne Wald und
-Alpweiden);
-c) dem Index der Finanzkraft der Kantone im Jahre 1961.
-3 Eine allfällige Erhöhung der Erstellungskosten wird den Kantonen nach
-dem gleichen Schlüssel (Absatz 2) belastet. Ein allfälliger Überschuss wird
-gemäss Artikel 6 Absatz 1 a verwendet.
-4 Der Anteil der Kantone, die dem Konkordat nicht beitreten, wird von einer
-Bank als Darlehen in Form einer Hypothek auf die Liegenschaft des Landwirtschaftlichen Technikums aufgenommen. Dieses Darlehen wird beim Anschluss weiterer Kantone und nach den in Artikel 17 Absatz 1 vorgesehenen
-Modalitäten entsprechend zurückerstattet.
-
-Artikel 5
-Jährliche Kosten und ihre Deckung
-1 Die jährlichen Kosten umfassen die Aufwendungen für den Betrieb des
-Landwirtschaftlichen Technikums sowie die Rückstellungen gemäss Artikel 6.
-2 Die jährlichen Kosten werden wie folgt gedeckt:
-a) Schulgeld und Pension;
-b) Beiträge des Bundes und der Kantone;
-c) Einnahmen aus Spezialkursen, Konferenzen und weiteren Veranstaltungen;
-d) Aktivsaldo des Vorjahres;
-e) Allfällige weitere Mittel.
-3 Zur teilweisen Deckung der jährlichen Kosten des Landwirtschaftlichen
-Technikums verpflichten sich die Kantone zu einem Beitrag von 1 500 Franken je Platz und Jahr. Dieser Beitrag ist von der tatsächlichen Schülerzahl
-unabhängig.
-4 Die Nettojahreskosten, das heisst die Kosten nach Abzug der vorerwähnten Einnahmen, werden im Verhältnis zur Schülerzahl (ausgedrückt in
-Schülertagen der Kurse, welche eine Dauer von mehr als 6 Tagen aufweisen) auf die Kantone verteilt. Massgebend ist der Wohnsitzkanton der
-Schüler (Artikel 26 ZGB).
-5 Ausländische Schüler bezahlen eine zusätzliche Gebühr.
-3
-
-60. 1131
-(Mai 1994)
-
-Artikel 6
-Rückstellungen und Fonds
-Vom Zeitpunkt an, in welchem das Konkordat in Kraft tritt, werden folgende
-Rückstellungen vorgenommen:
-a) Rückstellung für den Unterhalt der Immobilien
-Sie wird durch eine jährliche Einlage von 1 Prozent des Grundwertes der
-gesamten Baukosten gespiesen, welche als Bestandteil der nach Artikel 5
-aufgeteilten jährlichen Kosten erhoben wird, sowie durch allfällige weitere
-Mittel.
-b) Rückstellung für die Erneuerung der Einrichtung
-Diese Rückstellung ist für die Erneuerung der Einrichtungen, besonders des
-Maschinenparkes, und die Verbesserung der Installationen bestimmt. Sie
-wird wie folgt gespiesen:
-— durch eine jährliche Einlage von 7 Prozent des Grundwertes des Maschinenkapitals und des Schulmaterials, welche als Bestandteil der nach Artikel 5 aufgeteilten jährlichen Kosten erhoben wird,
-— durch Schenkungen, Legate und andere Unterstützungsbeiträge, welche
-nicht an eine ausdrückliche Zweckbestimmung gebunden sind,
-— durch allfällige weitere Mittel.
-c) Stipendienfonds
-1 Dieser Fonds ist bestimmt für die Ausrichtung von Stipendien an das Studium, an Studienaufenthalte und an Reisen der Schüler. Er wird durch Zuwendungen und Unterstützungsbeiträge gespiesen.
-2 Der Rat (Artikel 9) kann weitere Rückstellungen und Fonds schaffen.
-3 Die unter 1a) und b) erwähnten jährlichen Beiträge richten sich nach dem
-Stand der Bau- und Maschinenkosten. Der Index des Jahres 1961 wird als
-Basis angenommen.
-4 Die Kapitalien werden in mündelsicheren schweizerischen Wertpapieren
-angelegt. Ihre Erträgnisse werden den entsprechenden Reserven zugewiesen.
-5 Der Konkordatsrat ist befugt, die Ansätze je nach der Höhe der Rückstellungen zu ändern.
-
-Artikel 7
-Besondere Fälle
-1 Die Schüler aus Kantonen, die nicht am Konkordat beteiligt sind, bezahlen
-folgende Entschädigung:
-a) den Ansatz an die Netto-Jahreskosten gemäss Artikel 5 Absatz 4;
-b) einen Grundbeitrag, dessen Höhe durch ein internes Reglement festgelegt wird.
-4
-
-60. 1131
-(Mai 1994)
-2 Die dem Konkordat nicht angeschlossenen Kantone werden eingeladen,
-
-den Kostenanteil zu übernehmen, der den auf ihrem Gebiete wohnhaften
-Schülern gemäss Absatz 1 auferlegt wird.
-Artikel 8
-
-Organe
-
-1 Die Organe des Konkordates sind:
-
-a) der Konkordatsrat,
-b) die Verwaltung,
-c) die Geschäftsprüfungskommission.
-2 Die Wahl erfolgt auf 4 Jahre. Eine Wiederwahl ist zulässig, ausgenommen
-wenn ein Vertreter das 68. Altersjahr im Zeitpunkt der Wahl überschritten
-hat.
-Artikel 9
-
-Der Konkordatsrat
-
-1 Der Rat setzt sich wie folgt zusammen:
-
-a) angeschlossene Kantone je 1 Mitglied
-b) Eidgenossenschaft 2 Mitglieder
-c) ETH Zürich, Abteilung Landwirtschaft 1 Mitglied
-d) Schweizerischer Verband der Ingenieur-Agronomen und der Lebensmittelingenieure 2 Mitglieder
-e) Schweizerischer Verband der Agro-Techniker 2 Mitglieder.
-Für jedes Mitglied ist ein Stellvertreter zu bezeichnen. Die Mitglieder und
-ihre Stellvertreter werden durch die Instanzen bestimmt, welche sie delegieren.1)
-2 Die Befugnisse des Rates sind:
-— Ernennung des Präsidenten, des Vizepräsidenten und des Sekretärs des
-Rates,
-— Ernennung der Mitglieder der Verwaltung,
-— Alle zwei Jahre Ernennung eines Mitgliedes der Geschäftsprüfungskommission und eines Stellvertreters, welche die Kantone vertreten,
-— Genehmigung der Lehrpläne sowie des Arbeitsprogrammes und des Voranschlages des Landwirtschaftlichen Technikums,
-— Genehmigung des Tätigkeitsberichtes und der Rechnung des Landwirtschaftlichen Technikums,
-— Erlass der internen Reglemente und der Besoldungsverordnung,
-— Behandlung der übrigen Geschäfte, die Gegenstand einer ordnungsgemässen Traktandenliste bilden.
-3 Der Rat vereinigt sich einmal im Jahr zu einer ordentlichen Sitzung und auf
-Verlangen von einem Viertel seiner Mitglieder oder auf Gesuch der Verwal1) Fassung gemäss Beschluss des Konkordatsrates vom 14.12.1973, in Kraft seit 1.9.1975
-
-5
-
-60. 1131
-(Mai 1994)
-
-tung hin zu ausserordentlichen Sitzungen. Beschlüsse werden nach einfachem Mehr der anwesenden Mitglieder gefasst.
-4 Die Einladungen sind mindestens 3 Wochen vor einer Sitzung zu verschicken. Der Rat kann nur Beschlüsse fassen, soweit es sich um Geschäfte
-handelt, die auf der Tagesordnung der Einladung stehen.
-
-Artikel 10
-
-Die Verwaltung des landwirtschaftlichen Technikums
-
-1 Die Verwaltung setzt sich wie folgt zusammen:
-
-a) Eidgenossenschaft
-1 Mitglied
-b) Sitzkanton
-1 Mitglied
-c) andere Kantone, wovon ein Westschweizer
-oder das Tessin
-2 Mitglieder
-d) Schweizerischer Verband der Ingenieur-Agronomen
-1 Mitglied
-Die Mitglieder der Verwaltung brauchen nicht dem Rat anzugehören. Die
-Verwaltung konstituiert sich selbst.1)
-1bis Der Direktor nimmt in der Regel an den Sitzungen der Verwaltung teil.
-Er hat beratende Stimme.1)
-1ter Für Fragen der Ausbildung und des Schulbetriebs können mit beratender Stimme zu den Sitzungen insbesondere eingeladen werden:
-a) ein Vertreter der Lehrerkonferenz;
-b) ein Vertreter des Schweizerischen Verbandes der Agro-Techniker.1)
-2 Die Befugnisse der Verwaltung sind:
-— Ernennung des Direktors, des Vizedirektors, der Professoren, der Assistenten und des Personals des Landwirtschaftlichen Technikums, Aufstellung der Pflichtenhefte und Festlegung der Besoldungen im Rahmen des
-Reglementes,
-— Vertretung der Anstalt gegen aussen,
-— Verwaltung der Spezialfonds,
-— Entscheidung über budgetierte Ausgaben, welche 5 000 Franken übersteigen,
-— Entscheidung über nichtbudgetierte Ausgaben bis zu 2 000 Franken unter Vorbehalt deren Deckung,
-— Überwachung der Kurse und des Betriebes der Institution,
-— Vorbereitung der Sitzungen des Rates,
-— letztinstanzliche Entscheidung bei Differenzen zwischen dem Personal
-des Landwirtschaftlichen Technikums,
-— Erledigung weiterer Aufgaben gemäss den internen Reglementen.
-
-1) Fassung gemäss Beschluss des Konkordatsrates vom 14.12.1973, in Kraft seit 1.9.1975
-
-6
-
-60. 1131
-(Mai 1994)
-
-Artikel 11
-
-Die Geschäftsprüfungskommission
-
-1 Die Kommission hat folgende Befugnisse:
-
-— Prüfung der Rechnung,
-— Prüfung, ob die Geschäftsführung im Sinne der Beschlüsse des Rates
-oder der Verwaltung vollzogen wird,
-— Berichterstattung an den Rat.
-2 Die Geschäftsprüfungskommission setzt sich wie folgt zusammen:
-
-— Eidgenossenschaft 1 Mitglied,
-— Kantone 2 Mitglieder und 2 Stellvertreter.
-3 Jedes zweite Jahr hat sich der am längsten im Amte stehende Vertreter
-der Kantone zurückzuziehen, und der amtsälteste Stellvertreter wird sein
-Nachfolger. Die in der Verwaltung vertretenen Kantone können nicht gleichzeitig in der Geschäftsprüfungskommission vertreten sein.
-Artikel 12
-
-Beziehungen der verschiedenen Organisationen zum
-Landwirtschaftlichen Technikum
-1 Die Beziehungen zwischen dem Landwirtschaftlichen Technikum und den
-verschiedenen Organisationen, welche dort Kurse und Konferenzen durchführen werden, bilden Gegenstand eines durch die Verwaltung und die verantwortlichen Organe der betreffenden Organisation genehmigten Reglementes.
-2 Die Leistungen des Landwirtschaftlichen Technikums sind nach zum voraus festzulegenden Bedingungen zu vergüten. Grundsätzlich ist das Landwirtschaftliche Technikum für seine Leistungen zu entschädigen.
-3 Die Verwaltung bestimmt, ob Kurse, Versammlungen und Veranstaltungen
-verschiedener Art am Landwirtschaftlichen Technikum stattfinden können
-und setzt die diesbezüglichen Bedingungen fest.
-Artikel 13
-
-Interkantonale Lehrmittelzentrale für den
-landwirtschaftlichen Unterricht
-Das Landwirtschaftliche Technikum stellt der Zentrale in seinen Gebäuden
-die notwendigen Räumlichkeiten kostenlos zur Verfügung. Sie wird durch
-den Schweizerischen Verband der Ingenieur-Agronomen verwaltet.
-Artikel 14
-
-Pädagogisches Seminar
-
-1 Das pädagogische Seminar für die Ausbildung der landwirtschaftlichen
-
-Lehrkräfte hat seinen Sitz am Landwirtschaftlichen Technikum. Es steht unter der verantwortlichen Leitung des Schweizerischen Verbandes der Ingenieur-Agronomen.
-2 Der Direktor oder Vizedirektor des Landwirtschaftlichen Technikums übernimmt soweit möglich die Leitung des Seminars.
-7
-
-60. 1131
-(Mai 1994)
-
-Artikel 15 Internationale Kurse
-Das Landwirtschaftliche Technikum kann für internationale Kurse herangezogen werden, welche der Bund durchführt oder deren Patronat er übernimmt.
-Artikel 16 Einzahlung der Kantonsbeiträge
-Die am Konkordat beteiligten Kantone verpflichten sich einzuzahlen:
-a) ihren Anteil an die Erstellungskosten (Artikel 4) nach rechtsgültigem Beitritt;
-b) den auf Grund der reservierten Plätze berechneten Beitrag (Artikel 5 Absatz 3) je zu Beginn des Jahres;
-c) den Anteil an die jährlichen Kosten (Artikel 5 Absatz 4) innert 30 Tagen
-nach Vorlage der Rechnung.
-Artikel 17 Beitritt und Kündigung
-1 Kantone, die nach dem Inkrafttreten des Konkordates aufgenommen werden wollen, müssen ihren Anteil laut Verteilungsschlüssel, nach Abzug der
-Hälfte ihrer Beiträge an die Erstellungskosten gemäss Artikel 7 Absatz 2 einzahlen.
-2 Die dem Konkordat angeschlossenen Kantone haben das Recht, ihre Mitgliedschaft unter Beachtung einer 2jährigen Frist und auf das Jahresende zu
-kündigen. Das einbezahlte Kapital wird nicht zurückerstattet.
-3 Aufnahmegesuche und Kündigungen sind an den Bundesrat zu richten,
-der sie an die Konferenz der kantonalen Landwirtschaftsdirektoren, an den
-Konkordatsrat und an die angeschlossenen Kantone weiterleitet.
-Artikel 18 Inkraftsetzung
-Das Konkordat tritt nach der Genehmigung durch den Bundesrat und der
-Veröffentlichung in der Eidgenössischen Gesetzessammlung in Kraft. Es
-wird als rechtsgültig betrachtet, sobald die Beiträge der Kantone an die Erstellungskosten die Summe von 4 Millionen Franken erreichen.
-
-8
-
-60. 1131
-(Mai 1994)
-
-Anhang I1)
-Verteilungsschlüssel für die reservierten Plätze
-am Schweizerischen Landwirtschaftlichen Technikum
-
-Kanton
-
-Landwirtschaftliche
-Bevölkerung 1970
-
-LandwirtVerteilung
-schaftliche
-der
-Nutzfläche 1969 Plätze 1973
-
-Jährliche
-Pauschalentschädigung
-
-ZH
-BE
-LU
-UR
-SZ
-OW
-NW
-GL
-ZG
-FR
-SO
-BS
-BL
-SH
-AR
-AI
-SG
-GR
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-
-30 323
-93 414
-41 424
-4 091
-11 617
-4 867
-3 577
-2 591
-4 558
-27 944
-10 108
-95
-6 201
-4 121
-5 105
-3 655
-33 325
-17 966
-25 565
-22 261
-7 132
-31 808
-21 606
-6 220
-2 973
-
-80 038
-228 539
-80 502
-5 851
-25 025
-8 160
-6 623
-7 189
-11 508
-78 952
-33 498
-381
-19 409
-13 062
-12 756
-7 558
-75 240
-55 737
-65 768
-65 484
-15 922
-110 155
-32 739
-31 124
-11 531
-
-9
-26
-10
-1
-3
-1
-1
-1
-1
-8
-3
-1
-2
-1
-1
-1
-9
-6
-7
-6
-2
-11
-5
-3
-1
-
-13 500
-39 000
-15 000
-1 500
-4 500
-1 500
-1 500
-1 500
-1 500
-12 000
-4 500
-1 500
-3 000
-1 500
-1 500
-1 500
-13 500
-9 000
-10 500
-9 000
-3 000
-16 500
-7 500
-4 500
-1 500
-
-Total
-
-422 547
-
-1 071 751
-
-120
-
-180 000
-
-1) Fassung gemäss Beschluss des Konkordatsrates vom 14.12.1973, in Kraft seit 1.9.1975
-
-9
-
-60. 1131
-(Mai 1994)
-
-Anhang II
-Verteilungsschlüssel (in 1000 Franken) für die Finanzierung des Landwirtschaftlichen Technikums im Kostenbetrag von 8,5 Millionen Franken
-A
-B
-
-3000
-2500
-
-ZH
-BE
-LU
-UR
-SZ
-OW
-
-435
-622
-174
-15
-38
-9
-
-NW
-GL
-ZG
-FR
-SO
-BS
-BL
-SH
-AR
-AI
-SG
-GR
-
-26
-27
-40
-127
-107
-10
-76
-40
-30
-7
-181
-90
-
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-
-229
-117
-52
-301
-84
-92
-70
-8499
-
-A Anteil des Bundes
-B Anteil des Sitzkantons (Bern)
-10
+60.1131
+
+Konkordat<br>betreffend die Schweizerische Hochschule für Landwirtschaft
+
+Vom 30.06.1964 (Stand 01.01.2002)
+
+Die Kantone und das Fürstentum Liechtenstein,
+
+in der Absicht, die Schweizerische Hochschule für Landwirtschaft (im Folgenden Hochschule genannt) als Fachhochschul-Institution gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen zu betreiben,
+
+vereinbaren:
+
+###### Artikel 1 Verpflichtung der Mitglieder
+
+<sup>1</sup> Die Kantone und das Fürstentum Liechtenstein verpflichten sich gestützt auf die nachstehenden Bestimmungen zur Führung der Hochschule auf unbestimmte Zeit.
+
+<sup>2</sup> Die Hochschule ist eine selbstständige und autonome öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Sie hat ihren Sitz in Zollikofen / Bern.
+
+<sup>3</sup> Die Hochschule ist der Berner Fachhochschule angegliedert. Ein Angliederungsvertrag mit der Berner Regierung regelt die gegenseitigen Rechte und Pflichten.
+
+###### Artikel 2 Zweck und allgemeine Grundsätze
+
+<sup>1</sup> Die Hochschule hat folgenden Zweck:
+
+- a) sie bereitet durch praxisorientierte Diplomstudien auf berufliche Tätigkeiten in der Urproduktion und Ernährungswirtschaft vor, welche die Anwendung wissenschaftlicher Erkenntnisse und Methoden erfordern
+- b) sie ergänzt die Diplomstudien durch ein Angebot an Weiterbildungsveranstaltungen
+- c) sie führt auf ihrem Tätigkeitsgebiet anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch und erbringt Dienstleistungen für Dritte
+- d) sie leistet massgebliche Beiträge an nationale und internationale Kompetenznetzwerke
+- e) sie arbeitet mit anderen in- und ausländischen Ausbildungs- und Forschungseinrichtungen zusammen
+
+<sup>2</sup> Die Hochschule ist eine mehrsprachige Institution. Der Unterricht wird im 1. Studienjahr in der Regel sowohl in Deutsch als auch in Französisch erteilt, in den oberen Semestern in Deutsch, Französisch oder Englisch.
+
+<sup>3</sup> Die finanzielle Belastung der Studierenden durch das Studium soll im Rahmen des Möglichen, insbesondere durch ein fakultatives Internat, gemildert werden.
+
+<sup>4</sup> Wer die gemäss Prüfungsreglement geforderten Leistungen erbracht hat, ist berechtigt, einen geschützten Titel gemäss Artikel 5 der Verordnung vom 11. September 1996 über den Aufbau und die Führung von Fachhochschulen zu tragen.
+
+###### Artikel 3 Verwaltungsführung
+
+<sup>1</sup> Die Hochschule wird nach den Grundsätzen der Kunden-, Leistungs- und Wirkungsorientierung geführt.
+
+<sup>2</sup> Die Hochschule wird mit einem Leistungsauftrag des Konkordatsrates an den Verwaltungsrat zuhanden der Direktion geführt. Der Konkordatsrat kann Leistungsaufträge mit mehrjähriger Verbindlichkeit erteilen.
+
+<sup>3</sup> Der Leistungsauftrag gliedert die Gesamtleistung der Hochschule in nicht mehr als sieben Teilbereiche, für die der Konkordatsrat bereichsbezogene Leistungs-, Wirkungs- und finanzielle Vorgaben macht.
+
+###### Artikel 4 Finanzielle Führung
+
+<sup>1</sup> Die Hochschule wird nach betriebswirtschaftlichen Verfahrensweisen geführt. Sie verfügt über die dafür erforderlichen Instrumente, neben der Finanzbuchhaltung und den dazu gehörenden Nebenbüchern insbesondere über eine Betriebsbuchhaltung.
+
+<sup>2</sup> Die Hochschule arbeitet mit einem Globalbudget, welches sich am Leistungsauftrag orientiert.
+
+<sup>3</sup> Die Direktion erstellt für den Verwaltungsrat zu Handen des Konkordatsrats einen jährlichen Voranschlag und einen rollenden Entwicklungs- und Finanzplan.
+
+<sup>4</sup> Die Hochschule trägt dem laufenden Wertverzehr der Gegenstände des Anlagevermögens durch angemessene Abschreibungen Rechnung.
+
+<sup>5</sup> Ein Hundertstel eines Jahresumsatzes wird den Reserven zugewiesen, bis diese ein Zehntel eines Jahresumsatzes betragen. Der Konkordatsrat kann die Bildung weiterer Reserven bewilligen.
+
+<sup>6</sup> Der Verwaltungsrat kann Mehrerträge aus Weiterbildungsangeboten, den Forschungsprojekten und den Dienstleistungen für Dritte zur Deckung von entsprechenden Verlusten und zur Entwicklung neuer Tätigkeiten zurückstellen.
+
+###### Artikel 5 Sonderleistungen des Sitzkantons
+
+<sup>1</sup> Die Sonderleistungen des Kantons Bern als Sitzkanton der Hochschule bestehen aus:
+
+- a) einem Grundbeitrag von 2'500'000 Franken, der an die Bau- und Einrichtungskosten geleistet wurde
+- b) der Überlassung einer Landparzelle von 400 a in der «Meielen», Gemeinde Zollikofen, die unentgeltlich für die Einrichtung der Hochschule und ihrer Nebengebäude zur Verfügung steht. Die betreffende Parzelle, die Eigentum des Kantons Bern ist, ist während 99 Jahren mit einem Baurecht zugunsten der Hochschule belastet
+- c) der Überlassung einer Landparzelle von 83 a im «Pistolenacker», Gemeinde Zollikofen, die der Hochschule als Übungsgelände auf 99 Jahre zur Verfügung steht
+- d) der Verpflichtung, der Hochschule während 99 Jahren auf dem Gutsbetrieb des Inforama Rütti, Gemeinde Zollikofen, bis zu 400 a landwirtschaftliche Nutzfläche zur Verfügung zu halten, um darauf im Rahmen der normalen Fruchtfolge pflanzenbauliche Versuche durchzuführen. Nach Feststellung der Versuchsresultate gehört die Ernte dem Gutsbetrieb des Inforama Rütti
+- e) der Verpflichtung, der Hochschule gegen Entschädigung das Vieh, die Maschinen sowie Laboratorien und weitere Lokalitäten des Milch- und Lebensmittelzentrums Rütti und des Inforama Rütti zur Verfügung zu stellen, soweit dadurch der Unterrichtsablauf der Schulen nicht gestört wird. Die Benützung erfolgt im gegenseitigen Einvernehmen der Direktionen
+- f) der Befreiung der Hochschule von allen Kantons- und Gemeindesteuern
+
+<sup>2</sup> Dagegen verfügt der Gutsbetrieb des Inforama Rütti unentgeltlich (nach Vereinbarung mit der Direktion der Institution) über die Ernte der unter den Buchstaben b und c bezeichneten Parzellen oder über die Fläche, die von der Hochschule nicht benutzt wurde.
+
+###### Artikel 6 Gebäudeinvestitionen und ihre Deckung
+
+<sup>1</sup> Die Nettokosten allfälliger Gebäudeinvestitionen werden den Kantonen und dem Fürstentum Liechtenstein nach Massgabe der durchschnittlichen Anzahl der Studierenden in den letzten zehn Jahren vor dem Investitionsbeschluss belastet.
+
+###### Artikel 7 Betriebskosten und ihre Deckung
+
+<sup>1</sup> Die Konkordatskantone und das Fürstentum Liechtenstein tragen die Betriebskosten sowie die darin eingeschlossenen Raumkosten und betrieblichen Investitionskosten mittels einer im Voraus festgelegten Leistungspauschale.
+
+<sup>2</sup> In die Leistungspauschale wird ein Risikozuschlag einberechnet, damit Eigenkapital gebildet werden kann, das dem Ausgleich von Fehlbeträgen dient.
+
+<sup>3</sup> Die Leistungspauschale wird durch den Konkordatsrat zusammen mit dem Budgetbeschluss festgelegt. Sie berücksichtigt den Entwicklungs- und Finanzplan der Hochschule sowie die Teuerung.
+
+<sup>4</sup> Die Leistungspauschale wird den Konkordatskantonen und dem Fürstentum Liechtenstein jährlich nach Massgabe der Anzahl Studierender (ausgedrückt in Studientagen der Kurse, welche eine Dauer von mehr als sechs Tagen aufweisen) in Rechnung gestellt. Massgebend ist der Wohnsitzkanton der Studierenden gemäss Artikel 5 der Interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998. Es können Teilzahlungen eingefordert werden.
+
+###### Artikel 8 Besondere Fälle
+
+<sup>1</sup> Tritt ein Kanton oder das Fürstentum Liechtenstein aus dem Konkordat aus, so bezahlen Studierende mit Wohnsitz im austretenden Kanton bzw. im Fürstentum Liechtenstein nebst dem Schulgeld und den üblichen Gebühren die Leistungspauschale.
+
+<sup>2</sup> Die dem Konkordat nicht angeschlossenen Kantone bzw. das Fürstentum Liechtenstein werden eingeladen, die den Studierenden gemäss Absatz 1 auferlegte Leistungspauschale zu übernehmen.
+
+###### Artikel 9 Organe
+
+<sup>1</sup> Die Organe des Konkordats sind:
+
+- a) der Konkordatsrat
+- b) der Verwaltungsrat
+- c) die Geschäftsprüfungskommission
+
+<sup>2</sup> Die Wahl der Mitglieder erfolgt auf vier Jahre. Eine Wiederwahl ist zulässig, ausgenommen wenn ein Vertreter bzw. eine Vertreterin das 68. Altersjahr im Zeitpunkt der Wahl überschritten hat.
+
+###### Artikel 10 Der Konkordatsrat
+
+<sup>1</sup> Der Konkordatsrat setzt sich wie folgt zusammen:
+
+- a) angeschlossene Kantone und Fürstentum Liechtenstein:
+- b) Eidgenossenschaft:
+- c) ETH Zürich, Departement Agrar- und Lebensmittelwissenschaften:
+- d) Schweizerischer Verband der Ingenieur-Agronomen und der Lebensmittelingenieure:
+- e) Schweizerischer Verband der Agro-Ingenieure HTL:
+
+<sup>2</sup> Die Aufgaben des Konkordatsrats sind:
+
+- a) Ernennung des Präsidenten bzw. der Präsidentin, des Vizepräsidenten bzw. der Vizepräsidentin und des Sekretärs bzw. der Sekretärin des Konkordatsrats
+- b) Ernennung der Mitglieder des Verwaltungsrats
+- c) alle zwei Jahre Ernennung eines Mitglieds der Geschäftsprüfungskommission und eines Stellvertreters bzw. einer Stellvertreterin, welche die Kantone und das Fürstentum Liechtenstein vertreten
+- d) Genehmigung des Leistungsauftrags, des Globalbudgets und des Entwicklungs- und Finanzplans der Hochschule
+- e) Festlegung der Leistungspauschale
+- f) Beschlussfassung über nicht budgetierte Investitionen von über 100'000 Franken
+- g) Genehmigung des Tätigkeitsberichts und der Rechnung der Hochschule
+- h) Erlass der Anstellungs- und Besoldungsordnung
+- i) Entscheidungen über die Einführung und Abschaffung von Studiengängen
+- j) Behandlung der übrigen Geschäfte, die Gegenstand einer ordnungsgemässen Traktandenliste bilden
+
+<sup>3</sup> Der Konkordatsrat vereinigt sich einmal im Jahr zu einer ordentlichen Sitzung und auf Verlangen von einem Viertel seiner Mitglieder oder auf Gesuch des Verwaltungsrats hin zu ausserordentlichen Sitzungen. Beschlüsse werden nach einfachem Mehr der anwesenden Mitglieder gefasst.
+
+<sup>4</sup> Die Einladungen sind mindestens drei Wochen vor einer Sitzung zu verschicken. Der Konkordatsrat kann nur Beschlüsse fassen, soweit es sich um Geschäfte handelt, die auf der Tagesordnung der Einladung stehen.
+
+###### Artikel 11 Der Verwaltungsrat
+
+<sup>1</sup> Der Verwaltungsrat setzt sich wie folgt zusammen::
+
+- a) Eidgenossenschaft:
+- b) Sitzkanton:
+- c) Andere Kantone und Fürstentum Liechtenstein wovon ein Mitglied aus einem Westschweizer Kanton oder dem Tessin:
+- d) Vertretung der Wirtschaft:
+- e) Schweizerischer Verband der Agro-Ingenieure HTL:
+
+<sup>2</sup> Die Aufgaben des Verwaltungsrats sind:
+
+- a) Ernennung des Direktors bzw. der Direktorin, der Vizedirektoren und Vizedirektorinnen und der Professoren und Professorinnen
+- b) Festlegung der Besoldungen im Rahmen der Reglemente
+- c) Vertretung der Hochschule gegen aussen
+- d) Entscheidungen über die finanzielle Führung gemäss Artikel 4 Absätze 3 und 6
+- e) Entscheide über nicht budgetierte Investitionen bis zu 100'000 Franken
+- f) Festlegung des Umfangs und Zeitpunkts der Teilzahlungen gemäss Artikel 7 Absatz 4 und Artikel 13
+- g) Controlling
+- h) Organisation und Überwachung der Qualitätssicherung
+- i) Vorbereitung der Sitzungen des Konkordatsrats
+- j) Erlass der internen Reglemente
+- k) Genehmigung der Studienpläne
+- l) Erledigung weiterer Aufgaben gemäss Konkordatstext und den internen Reglementen
+
+###### Artikel 12 Die Geschäftsprüfungskommission
+
+<sup>1</sup> Die Geschäftsprüfungskommission setzt sich wie folgt zusammen:
+
+- a) Eidgenossenschaft:
+- b) Kantone und Fürstentum Liechtenstein:
+
+<sup>2</sup> Jedes zweite Jahr hat sich das am längsten im Amt stehende Mitglied aus einem Kantone bzw. dem Fürstentum Liechtenstein zurückzuziehen und die amtsälteste stellvertretende Person übernimmt die Nachfolge. Die gleichzeitige Vertretung eines Kantons oder des Fürstentums Liechtenstein im Verwaltungsrat und in der Geschäftsprüfungskommission ist ausgeschlossen.
+
+<sup>3</sup> Die Kommission hat folgende Aufgaben:
+
+- a) Prüfung der Rechnung. Der Verwaltungsrat kann diese Aufgabe ganz oder teilweise einer externen Institution übertragen
+- b) Prüfung der Geschäftsführung nach Ermessen oder auf Antrag des Konkordatsrats oder des Verwaltungsrats
+- c) Berichterstattung an den Konkordatsrat
+
+###### Artikel 13 Interkantonale Lehrmittelzentrale für den landwirtschaftlichen Unterricht
+
+<sup>1</sup> Das Konkordat stellt der Lehrmittelzentrale in den Gebäuden der Hochschule die notwendigen Räumlichkeiten kostenlos zur Verfügung. Sie wird durch den Schweizerischen Verband der Ingenieur-Agronomen und der Lebensmittelingenieure betrieben.
+
+<sup>2</sup> Die von der Lehrmittelzentrale verursachten Gebäudekosten werden getrennt abgerechnet und den Kantonen im Verhältnis der ihnen belasteten Leistungspauschalen in Rechnung gestellt.
+
+###### Artikel 14 Beitritt und Kündigung
+
+<sup>1</sup> Die dem Konkordat angeschlossenen Kantone und das Fürstentum Liechtenstein haben das Recht, ihre Mitgliedschaft unter Beachtung einer dreijährigen Frist auf das Ende eines Schuljahres zu kündigen. Das einbezahlte Kapital wird nicht zurückerstattet.
+
+<sup>2</sup> Aufnahmegesuche und Kündigungen sind an den Konkordatsrat zu richten.
+
+###### Artikel 15 Inkraftsetzung
+
+<sup>1</sup> Änderungen des Konkordats treten in Kraft, sobald sämtliche Mitglieder der Änderung zugestimmt und ihren Beschluss dem Bundesrat mitgeteilt haben.
+
+<sup>2</sup> Das Konkordat ist heute für alle Kantone und das Fürstentum Liechtenstein verbindlich, nämlich:
+
+| Kanton | Datum des Beitritts |
+|---|---|
+| ZH | 24.09.1964 |
+| BE | 24.09.1964 |
+| LU | 24.09.1964 |
+| UR | 12.11.1966 |
+| SZ | 24.09.1964 |
+| OW | 24.09.1964 |
+| NW | 11.01.1973 |
+| GL | 22.11.1967 |
+| ZG | 24.09.1964 |
+| FR | 24.09.1964 |
+| SO | 24.09.1964 |
+| BS | 24.09.1964 |
+| BL | 24.09.1964 |
+| SH | 17.12.1965 |
+| AR | 02.12.1971 |
+| AI | 13.02.1981 |
+| SG | 24.09.1964 |
+| GR | 24.09.1964 |
+| AG | 24.09.1964 |
+| TG | 02.07.1965 |
+| TI | 02.07.1965 |
+| VD | 24.09.1964 |
+| VS | 02.07.1965 |
+| NE | 24.09.1964 |
+| GE | 02.07.1965 |
+| JU | 01.01.1980 |
+| FL | 28.04.1986 |
+
+<sup>3</sup> Der Änderung vom 4. Oktober 1990 sind beigetreten:
+
+| Kanton | Datum des Beitritts |
+|---|---|
+| ZH | 26.06.1991 |
+| BE | 06.03.1991 |
+| LU | 22.10.1991 |
+| UR | 13.02.1991 |
+| SZ | 25.06.1991 |
+| OW | 09.07.1991 |
+| NW | 17.04.1991 |
+| GL | 17.06.1991 |
+| ZG | 29.08.1991 |
+| FR | 21.02.1991 |
+| SO | 07.04.1992 |
+| BS | 08.01.1992 |
+| BL | 22.04.1991 |
+| SH | 12.08.1991 |
+| AR | 28.10.1991 |
+| AI | 23.10.1990 |
+| SG | 08.05.1991 |
+| GR | 29.05.91 |
+| AG | 18.06.1991 |
+| TG | 23.10.1991 |
+| TI | 29.04.1992 |
+| VD | 07.06.1991 |
+| VS | 20.03.1991 |
+| NE | 04.02.1991 |
+| GE | 15.10.1991 |
+| JU | 17.06.1992 |
+| FL | 15.01.1991 |
+
+<sup>4</sup> Der Änderung vom 22. Juni 2001 sind beigetreten:
+
+| Kanton | Datum des Beitritts |
+|---|---|
+| ZH | 23.09.2002 |
+| BE | 11.04.2002 |
+| LU | 20.01.2003 |
+| UR | 12.11.2001 |
+| SZ | 28.05.2002 |
+| OW | 12.08.2002 |
+| NW | 26.11.2003 |
+| GL | 09.10.2001 |
+| ZG | 15.01.2002 |
+| FR | 17.09.2002 |
+| SO | 11.03.2003 |
+| BS | 22.10.2002 |
+| BL | 05.09.2002 |
+| SH | 18.12.2001 |
+| AR | 18.02.2002 |
+| AI | 22.10.2001 |
+| SG | 07.05.2002 |
+| GR | 31.05.2002 |
+| AG | 30.04.2002 |
+| TG | 06.11.2001 |
+| TI | 11.10.2004 |
+| VD | 29.10.2001 |
+| VS | 07.11.2001 |
+| NE | 04.10.2001 |
+| GE |  |
+| JU | 25.05.2005 |
+| FL | 10.12.2002 |
+
+AB 08.12.1966
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 30.06.1964 | 12.11.1964 | Erlass | Erstfassung | AB 08.12.1966 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.06.1964 | 12.11.1964 | Erstfassung | AB 08.12.1966 |
