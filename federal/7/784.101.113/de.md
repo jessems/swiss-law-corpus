@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000701-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 20. Juni 2000)
+vom 9. Dezember 1997 (Stand am 22. August 2000)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -96,7 +96,7 @@ Nummerierungsplan E.164/1998 (Ausgabe 3)9
 
 2.
 
-Nummerierungsplan E.164/2002 (Ausgabe 3)10
+Nummerierungsplan E.164/2002 (Ausgabe 4)10
 
 3.
 
@@ -123,7 +123,7 @@ Vorschriften über die Verwaltung der Kommunikationsparameter (Ausgabe 2)
 8.
 
 Technische und administrative Vorschriften für die Aufteilung der E.164
-Nummern (Ausgabe 3)
+Nummern (Ausgabe 4)
 Technische und administrative Vorschriften betreffend die Verwendung von
 Rufnummern ohne formelle Zuteilung
 
@@ -139,12 +139,13 @@ Rufnummern ohne formelle Zuteilung
 12
 
 Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom 1.
-Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589) und vom 17. April 2000
-(AS 2000 1056).
-Der Text der nationalen Numerierungspläne, der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim BAKOM,
-Zukunftstrasse 44, Postfach, 2501 Biel.
+Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589), vom 17. April 2000 (AS
+2000 1056) und vom 4. Aug. 2000 (AS 2000 2066).
+Der Text der nationalen Nummerierungspläne und der technischen und administrativen
+Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
+Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
-Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
+Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Juni 2000
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
 
