@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2003-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-de-pdf-a.pdf"
+version: "2004-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. März 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 16. Dezember 2003)
+(Stand am 31. August 2004)
 
 Die Hohen Vertragsparteien,
 eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
@@ -58,7 +58,7 @@ SR 0.120
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 in der Erkenntnis, dass es wichtig ist, alle Anstrengungen zu unternehmen, die zum
 Fortschritt in Richtung auf allgemeine und vollständige Abrüstung unter strenger
@@ -80,14 +80,14 @@ sowie im Hinblick darauf, dass der Abrüstungsausschuss beschliessen könnte, di
 Frage der Annahme weiterer Massnahmen zum Verbot oder zur Beschränkung des
 Einsatzes bestimmter konventioneller Waffen zu prüfen,
 sind wie folgt übereingekommen:
-Art. 1
+Art. 14
 
 Anwendungsbereich
 
 Dieses Übereinkommen und die dazugehörigen Protokolle finden in den Situationen
-Anwendung, die in dem den Genfer Abkommen vom 12. August 19494 zum Schutz
+Anwendung, die in dem den Genfer Abkommen vom 12. August 19495 zum Schutz
 der Kriegsopfer gemeinsamen Artikel 2 bezeichnet sind, einschliesslich jeder in
-Artikel 1 Absatz 4 des Zusatzprotokolls I5 zu diesen Abkommen beschriebenen
+Artikel 1 Absatz 4 des Zusatzprotokolls I6 zu diesen Abkommen beschriebenen
 Situation.
 Art. 2
 
@@ -102,12 +102,13 @@ Unterzeichnung
 Dieses Übereinkommen liegt für alle Staaten während eines Zeitabschnitts von
 zwölf Monaten ab 10. April 1981 am Sitz der Vereinten Nationen in New York zur
 Unterzeichnung auf.
-
 4
 5
+6
 
 2
 
+Siehe jedoch die Fassung vom 21. Dez. 2001 (SR 0.515.091.3).
 SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
 SR 0.518.521
 
@@ -164,7 +165,7 @@ aufzunehmen, so dass diese Übereinkünfte ihren Streitkräften bekannt werden.
 0.515.091
 Art. 7
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsbeziehungen beim Inkrafttreten dieses Übereinkommens
 
@@ -178,7 +179,7 @@ notifiziert.
 3. Der Depositar unterrichtet die beteiligten Hohen Vertragsparteien sofort von
 jeder nach Absatz 2 eingegangenen Notifikation.
 4. Dieses Übereinkommen und die dazugehörigen Protokolle, durch die eine Hohe
-Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 19496 zum Schutz der Kriegsopfer erwähnten Art,
+Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 19497 zum Schutz der Kriegsopfer erwähnten Art,
 a)
 
 wenn die Hohe Vertragspartei auch Vertragspartei des Zusatzprotokolls I ist
@@ -202,7 +203,7 @@ dazugehörigen Protokolle binden alle am Konflikt beteiligten Parteien
 in gleicher Weise.
 
 Die Hohe Vertragspartei und das Organ können auch vereinbaren, die Verpflichtungen des Zusatzprotokolls I zu den Genfer Abkommen auf der Grundlage der Gegenseitigkeit anzunehmen und anzuwenden.
-6
+7
 
 4
 
@@ -265,7 +266,7 @@ Staaten, die auf der Konferenz vertreten sind, können voll an dieser Prüfung
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 teilnehmen. Jedes zusätzliche Protokoll wird in derselben Weise wie dieses
 Übereinkommen angenommen, wird ihm beigefügt und tritt nach Artikel 5
@@ -344,7 +345,7 @@ arabischer, chinesischer, englischer, französischer, russischer und spanischer 
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Protokoll
 über nichtentdeckbare Splitter
@@ -362,7 +363,7 @@ konventioneller Waffen – Übereink.
 
 Protokoll
 über das Verbot oder die Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen
+von Minen, Sprengfallen und anderen Vorrichtungen8
 Protokoll II
 Art. 1
 
@@ -377,6 +378,9 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Protokolls
+
+8
+
 1.
 
 bedeutet «Mine» ein unter, auf oder nahe dem Erdboden oder einer anderen
@@ -407,18 +411,21 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 
 bedeutet «zivile Objekte» alle Objekte, die keine militärischen Ziele im Sinne der Nummer 4 sind;
 
+Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
+
+9
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 6.
 
 bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
 den amtlichen Unterlagen alle verfügbaren Informationen zur Erleichterung
 der Auffindung von Minenfeldern, Minen und Sprengfallen zu erlangen.
 
-9
-
-0.515.091
 Art. 3
-
-Kriegsverhütung
 
 Allgemeine Beschränkungen des Einsatzes von Minen, Sprengfallen
 und anderen Vorrichtungen
@@ -466,6 +473,9 @@ Minen sind, von Sprengfallen und anderen Vorrichtungen
 in bevölkerten Gebieten
 
 1. Dieser Artikel findet Anwendung auf
+
+10
+
 a)
 
 Minen, die keine fernverlegten Minen sind,
@@ -478,16 +488,13 @@ c)
 
 andere Vorrichtungen.
 
-2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
-Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
-
-10
-
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Übereink.
 
 0.515.091
 
+2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
+Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
 a)
 
 sie werden an oder in unmittelbarer Nähe von militärischen Zielen, die einer
@@ -542,18 +549,15 @@ verbunden sind mit
 i) international anerkannten Schutz verleihenden Kennzeichen, Abzeichen
 oder Signalen;
 ii) Kranken, Verwundeten oder Toten;
-iii) Beerdigungsstätten, Krematorien oder Gräbern;
-iv) Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten;
-
 11
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-v)
-
-Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung
+iii) Beerdigungsstätten, Krematorien oder Gräbern;
+iv) Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten;
+v) Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung
 oder Erziehung von Kindern bestimmt sind;
 vi) Nahrungsmitteln oder Getränken;
 vii) Küchengeräten oder -zubehör ausser in militärischen Einrichtungen,
@@ -580,10 +584,9 @@ angebracht haben, aufzuzeichnen.
 
 2. Die Parteien bemühen sich, die Aufzeichnung der Lage aller übrigen Minenfelder, Minen und Sprengfallen, die sie verlegt oder angebracht haben, sicherzustellen.
 3. Alle diese Aufzeichnungen sind von den Parteien aufzubewahren; die Parteien
+a)
 
 12
-
-a)
 
 haben sofort nach Beendigung der aktiven Feindseligkeiten
 i) alle erforderlichen und angemessenen Massnahmen einschliesslich der
@@ -599,23 +602,24 @@ Besitz befindlichen Informationen über die Lage von Minenfeldern,
 Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur
 Verfügung zu stellen;
 
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen – Übereink.
+
+0.515.091
+
 b)
 
 haben, sobald eine Truppe oder Mission der Vereinten Nationen in einem
 Gebiet Aufgaben wahrnimmt, der in Artikel 8 genannten Stelle alle in jenem
 Artikel geforderten Informationen zur Verfügung zu stellen;
 
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
-
 c)
-
-Art. 8
-
-0.515.091
 
 haben, soweit irgend möglich, im gegenseitigen Einvernehmen für die Freigabe von Informationen über die Lage von Minenfeldern, Minen und
 Sprengfallen zu sorgen, insbesondere in Vereinbarungen über die Beendigung der Feindseligkeiten.
+
+Art. 8
+
 Schutz der Truppen und Missionen der Vereinten Nationen vor den
 Wirkungen von Minenfeldern, Minen und Sprengfallen
 
@@ -660,7 +664,7 @@ oder auf andere Weise unwirksam zu machen.
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Technische Anlage
 zu dem Protokoll über das Verbot oder die Beschränkung des
@@ -740,7 +744,7 @@ der Nummer 3 sind;
 
 Art. 2
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die
 unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
@@ -772,9 +776,9 @@ konventioneller Waffen – Übereink.
 0.515.091
 
 Protokoll über blindmachende Laserwaffen
-(Protokoll IV)7
+(Protokoll IV)9
 
-7
+9
 
 Siehe SR 0.515.091.1
 
@@ -782,7 +786,7 @@ Siehe SR 0.515.091.1
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Geltungsbereich des Übereinkommens und der Protokolle
 am 28. August 2003
@@ -1188,7 +1192,7 @@ Usbekistan
 
 0.515.091
 
-Kriegsverhütung
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
@@ -1221,6 +1225,7 @@ c
 
 20
 
+Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,

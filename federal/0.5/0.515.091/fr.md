@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (avec prot. I à IV)"
 lang: "fr"
-version: "2003-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-fr-pdf-a.pdf"
+version: "2004-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 mars 19821
 Instrument de ratification déposé par la Suisse le 20 août 1982
 Entrée en vigueur pour la Suisse le 2 décembre 1983
 
-(Etat le 16 décembre 2003)
+(Etat le 31 août 2004)
 
 Les Hautes Parties contractantes,
 Rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2,
@@ -56,7 +56,7 @@ RS 0.120
 
 0.515.091
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Réaffirmant la nécessité de poursuivre la codification et le développement progressif
 des règles du droit international applicables dans les conflits armés,
@@ -72,12 +72,12 @@ Considérant en outre que le Comité du désarmement peut décider d’examiner 
 question de l’adoption de nouvelles mesures pour interdire ou limiter l’emploi de
 certaines armes classiques,
 Sont convenus de ce qui suit:
-Art. 1
+Art. 13
 
 Champ d’application
 
 La présente Convention et les Protocoles y annexés s’appliquent dans les situations
-prévues par l’article 2 commun aux Conventions de Genève du 12 août 19493 relatives à la protection des victimes de guerre, y compris toute situation décrite au paragraphe 4 de l’article premier du Protocole additionnel I4 aux Conventions.
+prévues par l’article 2 commun aux Conventions de Genève du 12 août 19494 relatives à la protection des victimes de guerre, y compris toute situation décrite au paragraphe 4 de l’article premier du Protocole additionnel I5 aux Conventions.
 Art. 2
 
 Relations avec d’autres accords internationaux
@@ -92,25 +92,26 @@ Signature
 La présente Convention sera ouverte à la signature de tous les Etats, au Siège de
 l’Organisation des Nations Unies à New York, pendant une période de douze mois à
 compter du 10 avril 1981.
-
-3
-4
-
-2
-
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-RS 0.518.521
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
 Art. 4
-
-0.515.091
 
 Ratification – Acceptation – Approbation – Adhésion
 
 1. La présente Convention est sujette à ratification, acceptation ou approbation par
 les Signataires. Tout Etat qui n’a pas signé la Convention pourra y adhérer.
+3
+4
+5
+
+2
+
+Voir aussi RS 0.515.091.3
+RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+RS 0.518.521
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+0.515.091
+
 2. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
 déposés auprès du Dépositaire.
 3. Chaque Etat pourra accepter d’être lié par l’un quelconque des Protocoles annexés à la présente Convention, à condition qu’au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion de la présente
@@ -145,18 +146,19 @@ dans leur pays, en temps de paix comme en période de conflit armé, la présent
 Convention et les Protocoles y annexés auxquels elles sont Parties et en particulier à
 en incorporer l’étude dans leurs programmes d’instruction militaire, de telle manière
 que ces instruments soient connus de leurs forces armées.
-
-3
-
-0.515.091
 Art. 7
-
-Prévention de la guerre
 
 Relations conventionnelles dès l’entrée en vigueur de la Convention
 
 1. Si l’une des parties à un conflit n’est pas liée par un Protocole annexé à la présente Convention, les parties liées par la Présente Convention et ledit Protocole y
 annexé restent liées par eux dans leurs relations mutuelles.
+
+3
+
+0.515.091
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 2. Une Haute Partie contractante est liée par la présente Convention et par tout Protocole y annexé qui est en vigueur pour elle, dans toute situation prévue à l’article
 premier, vis-à-vis de tout Etat qui n’est pas partie à la présente Convention ou n’est
 pas lié par le protocole y annexé pertinent, si ce dernier Etat accepte et applique la
@@ -164,12 +166,12 @@ présente Convention ou le Protocole pertinent et le notifie au Dépositaire.
 3. Le Dépositaire informe immédiatement les Hautes Parties contractantes concernées de toute notification reçue au titre du paragraphe 2 du présent article.
 4. La présente Convention et les Protocoles y annexés par lesquels une Haute Partie
 contractante est liée s’appliquent à tout conflit armé contre ladite Haute Partie
-contractante du type visé au paragraphe 4 de l’article premier du Protocole additionnel I aux Conventions de Genève du 12 août 19495 relatif à la protection des victimes de la guerre:
+contractante du type visé au paragraphe 4 de l’article premier du Protocole additionnel I aux Conventions de Genève du 12 août 19496 relatif à la protection des victimes de la guerre:
 a)
 
 lorsque la Haute Partie contractante est aussi partie au Protocole additionnel
 1 et qu’une autorité visée au paragraphe 3 de l’article 96 dudit protocole
-s’est engagée à appliquer les Conventions de Genève et le Protocole additionnel 1 conformément au paragraphe 3 de J’article 96 dudit protocole et
+s’est engagée à appliquer les Conventions de Genève et le Protocole additionnel 1 conformément au paragraphe 3 de l’article 96 dudit protocole et
 s’engage à appliquer en ce qui concerne ledit conflit, la présente Convention
 et les Protocoles y annexés pertinents; ou
 
@@ -191,33 +193,30 @@ conflit.
 
 La Haute Partie contractante et l’autorité peuvent aussi convenir d’accepter et appliquer sur une base réciproque les obligations énoncées dans le Protocole additionnel I
 aux Conventions de Genève.
+Art. 8
+1. a)
 
-5
+6
 
 4
 
-RS 0.518.521
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-Art. 8
-
-0.515.091
-
 Révision et amendements
-
-1. a)
-
 Après l’entrée en vigueur de la présente Convention, toute Haute Partie
 contractante peut à tout moment proposer des amendements à la présente
 Convention ou à l’un quelconque des Protocoles y annexés par lequel elle est
 liée. Toute proposition d’amendement est communiquée au Dépositaire qui
 la notifie à toutes les Hautes Parties contractantes en leur demandant s’il y a
+
+RS 0.518.521
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+0.515.091
+
 lieu de convoquer une Conférence pour l’examiner. Si une majorité d’au
 moins 18 Hautes Parties contractantes en sont d’accord, le Dépositaire
 convoquera dans les meilleurs délais une conférence à laquelle toutes les
 Hautes Parties contractantes seront invitées. Les Etats non parties à la présente Convention seront invités à la conférence en qualité d’observateurs.
-
 b)
 
 Cette conférence pourra convenir d’amendements qui seront adoptés et entreront en vigueur de la même manière que la présente Convention et les protocoles y annexés; toutefois, les amendements à la présente Convention ne
@@ -255,16 +254,16 @@ b)
 
 La conférence pourra aussi examiner toute proposition de protocoles additionnels concernant d’autres catégories d’armes classiques non couvertes par
 les Protocoles annexés existants. Tous les Etats représentés à la conférence
+pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des paragraphes 3 et 4 de l’article 5 de la présente Convention.
+
 5
 
 0.515.091
-
-Prévention de la guerre
-
-pourront participer pleinement à cet examen. Les protocoles additionnels seront adoptés de la même manière que la présente Convention, y seront annexés et entreront en vigueur conformément aux dispositions des paragraphes 3 et 4 de l’article 5 de la présente Convention.
 c)
 
 Art. 9
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Ladite conférence pourra examiner la question de savoir s’il y a lieu de prévoir la convocation d’une nouvelle conférence à la demande d’une Haute
 Partie contractante au cas où, après une période similaire à celle qui est visée
@@ -295,15 +294,12 @@ Dépositaire
 présente Convention et des Protocoles y annexés.
 2. Outre l’exercice de ses fonctions habituelles, le Dépositaire notifiera à tous les
 Etats:
-a)
 
 6
 
+a)
+
 les signatures apposées à la présente Convention, conformément à l’article 3;
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-0.515.091
 
 b)
 
@@ -314,6 +310,10 @@ c)
 
 les notifications d’acceptation des obligations des Protocoles annexés à la
 présente Convention, conformément à l’article 4;
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+0.515.091
 
 d)
 
@@ -336,7 +336,7 @@ les Etats.
 
 0.515.091
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Protocole
 relatif aux éclats non localisables
@@ -344,15 +344,9 @@ Protocole I
 Il est interdit d’employer toute arme dont l’effet principal est de blesser par des
 éclats qui ne sont pas localisables par rayons X dans le corps humain.
 
-8
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-0.515.091
-
 Protocole
 sur l’interdiction ou la limitation de l’emploi
-des mines, pièges et autres dispositifs
+des mines, pièges et autres dispositifs7
 Protocole II
 Art. 1
 
@@ -366,6 +360,11 @@ Art. 2
 Définitions
 
 Aux fins du présent Protocole, on entend:
+
+7
+
+8
+
 1.
 
 Par «mine», un engin quelconque placé sous ou sur le sol ou une autre surface ou à proximité, et conçu pour exploser ou éclater du fait de la présence,
@@ -389,8 +388,14 @@ conçus pour tuer, blesser ou endommager et qui sont déclenchés par commande �
 
 Par «objectif militaire», dans la mesure ou des biens sont visés, tout bien qui
 par sa nature, son emplacement, sa destination ou son utilisation apporte une
-contribution effective à l’action militaire et dont la destruction totale ou partielle, la capture ou la neutralisation offre en l’occurrence un avantage militaire précis;
 
+Voir aussi RS 0.515.091.2
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+0.515.091
+
+contribution effective à l’action militaire et dont la destruction totale ou partielle, la capture ou la neutralisation offre en l’occurrence un avantage militaire précis;
 5.
 
 Par «biens de caractère civil», tous les biens qui ne sont pas des objectifs militaires au sens du paragraphe 4;
@@ -401,12 +406,7 @@ Par «enregistrement», une opération d’ordre matériel, administratif et tec
 les renseignements disponibles qui permettent de localiser facilement les
 champs de mines, les mines et les pièges.
 
-9
-
-0.515.091
 Art. 3
-
-Prévention de la guerre
 
 Restrictions générales à l’emploi de mines,
 pièges et autres dispositifs
@@ -448,7 +448,13 @@ direct attendu.
 4. Toutes les précautions possibles seront prises pour protéger les civils des effets
 des armes auxquelles s’applique le présent article. Par précautions possibles, on entend les précautions qui sont praticables ou qu’il est pratiquement possible de prendre eu égard à toutes les conditions du moment, notamment aux considérations
 d’ordre humanitaire et d’ordre militaire.
+
+9
+
+0.515.091
 Art. 4
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Restrictions à l’emploi de mines autres que les mines mises en place
 à distance, pièges et autres dispositifs dans les zones habitées
@@ -472,15 +478,9 @@ de personnes civiles et où les combats entre des forces terrestres ne sont pas 
 ou ne semblent pas imminents, à moins:
 a)
 
-10
-
 qu’elles ne soient placées sur un objectif militaire ou à proximité immédiate
 d’un objectif militaire appartenant à une partie adverse ou sous son contrôle,
 ou
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
-0.515.091
 
 b)
 
@@ -515,6 +515,9 @@ Art. 6
 Interdiction d’emploi de certains pièges
 
 1. Sans préjudice des règles du droit international applicable aux conflits armés relatives à la trahison et à la perfidie, il est interdit en toutes circonstances d’employer:
+
+10
+
 a)
 
 des pièges ayant l’apparence d’objets portatifs inoffensifs qui sont expressément conçus et construits pour contenir une charge explosive et qui produisent une détonation quand on les déplace ou qu’on s’en approche; ou
@@ -522,7 +525,14 @@ des pièges ayant l’apparence d’objets portatifs inoffensifs qui sont expres
 b)
 
 des pièges qui sont attachés ou associés d’une façon quelconque:
-i) à des emblèmes, signes ou signaux protecteurs internationalement reconnus;
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+
+0.515.091
+
+i)
+
+à des emblèmes, signes ou signaux protecteurs internationalement reconnus;
 ii) à des malades, des blessés ou des morts;
 iii) à des lieux d’inhumation ou d’incinération ou à des tombes;
 iv) à des installations, du matériel, des fournitures ou des transports sanitaires;
@@ -531,13 +541,6 @@ vi) à des aliments ou à des boissons;
 vii) à des ustensiles de cuisine ou à des appareils ménagers, sauf dans des
 établissements militaires, des sites militaires et des dépôts d’approvisionnement militaires;
 viii) à des objets de caractère indiscutablement religieux;
-
-11
-
-0.515.091
-
-Prévention de la guerre
-
 ix) à des monuments historiques, des œuvres d’art ou des lieux de culte qui
 constituent le patrimoine culturel ou spirituel des peuples;
 x) à des animaux ou à des carcasses d’animaux.
@@ -559,9 +562,6 @@ de toutes les zones dans lesquelles elles ont utilisé à grande échelle et de 
 2. Les parties s’efforceront de faire enregistrer l’emplacement de tous les autres
 champs de mines, mines et pièges qu’elles ont posés ou mis en place.
 3. Tous ces enregistrements seront conservés par les parties, qui devront:
-
-12
-
 a)
 
 immédiatement après la cessation des hostilités actives
@@ -574,9 +574,15 @@ leur possession concernant l’emplacement des champs de mines, mines
 et pièges se trouvant sur le territoire de la partie adverse, soit
 iii) dès que les forces des parties se seront totalement retirées du territoire
 de la partie adverse, fournir à ladite partie adverse et au Secrétaire général de l’Organisation des Nations Unies tous les renseignements en leur
+
+11
+
+0.515.091
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 possession concernant l’emplacement des champs de mines, mines et
 pièges se trouvant sur le territoire de cette partie adverse;
-
 b)
 
 lorsqu’une force ou mission des Nations Unies exerce ses fonctions dans une
@@ -589,11 +595,7 @@ dans toute la mesure du possible, par accord mutuel, assurer la publication
 de renseignements concernant l’emplacement des champs de mines, mines et
 pièges, particulièrement dans les accords concernant la cessation des hostilités.
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
-
 Art. 8
-
-0.515.091
 
 Protection des forces et missions des Nations Unies contre les effets
 des champs de mines, mines et pièges
@@ -630,11 +632,11 @@ internationales, sur la communication des renseignements et l’octroi d’une a
 technique et matérielle – y compris, si les circonstances s’y prêtent, l’organisation
 d’opérations conjointes – nécessaires pour enlever ou neutraliser d’une autre manière les champs de mines, les mines et les pièges installés pendant le conflit.
 
-13
+12
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
 0.515.091
-
-Prévention de la guerre
 
 Annexe technique
 au Protocole sur l’interdiction ou la limitation de l’emploi
@@ -659,11 +661,11 @@ en place:
 Dans la mesure du possible, enregistrer les renseignements pertinents spécifiés au paragraphe 1 ci-dessus de façon à permettre de localiser les zones
 contenant des champs de mines, des mines et des pièges.
 
-14
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+13
 
 0.515.091
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Protocole
 sur l’interdiction ou la limitation de l’emploi
@@ -674,6 +676,9 @@ Art. 1
 Définitions
 
 Aux fins du présent Protocole:
+
+14
+
 1.
 
 On entend par «arme incendiaire» toute arme ou munition essentiellement
@@ -711,14 +716,13 @@ un avantage militaire précis.
 On entend par «biens de caractère civil» tous les biens qui ne sont pas des
 objectifs militaires au sens du paragraphe 3.
 
-15
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
-0.515.091
 5.
 
 Art. 2
 
-Prévention de la guerre
+0.515.091
 
 On entend par «précautions possibles» les précautions qui sont praticables
 ou qu’il est pratiquement possible de prendre eu égard à toutes les conditions
@@ -743,17 +747,17 @@ attaques au moyen d’armes incendiaires sauf si ces éléments naturels sont ut
 pour couvrir, dissimuler ou camoufler des combattants ou d’autres objectifs militaires, ou constituent eux-mêmes des objectifs militaires.
 
 Protocole relatif aux armes à laser aveuglantes
-(Protocole IV)6
+(Protocole IV)8
 
-6
-
-16
+8
 
 Voir RS 0.515.091.1
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+15
 
 0.515.091
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Champ d’application de la convention et des protocoles
 le 28 août 2003
@@ -845,6 +849,8 @@ Inde
 22 mars
 20 janvier
 1er mars
+
+16
 
 Entrée en vigueur
 
@@ -954,11 +960,7 @@ Entrée en vigueur
 1995
 1er septembre 1984
 
-17
-
-0.515.091
-
-Prévention de la guerre
+Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
 
 Etats parties
 
@@ -1055,7 +1057,7 @@ Tadjikistan
 20 août
 12 octobre
 
-18
+0.515.091
 
 Entrée en vigueur
 
@@ -1194,7 +1196,11 @@ Entrée en vigueur
 1983
 2000
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Conv.
+17
+
+0.515.091
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -1217,7 +1223,7 @@ a
 b
 c
 
-0.515.091
+18
 
 Entrée en vigueur
 
@@ -1236,6 +1242,7 @@ Entrée en vigueur
 1995
 1983
 
+Réserves et déclarations, voir ci-après.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
@@ -1243,11 +1250,3 @@ Section des traités internationaux, 3003 Berne.
 Cet Etat n’a pas consenti à être lié par le Protocole II.
 Cet Etat n’a pas consenti à être lié par le Protocole III.
 Cet Etat n’a pas consenti à être lié par le Protocole I.
-
-19
-
-0.515.091
-
-20
-
-Prévention de la guerre
