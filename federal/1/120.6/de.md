@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20000101-de-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20010601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20010601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Wahrung der inneren Sicherheit
 
 120.6
 
-vom 1. Dezember 1999 (Stand am 18. Januar 2000)
+(BWIS-Abgeltungsverordnung)1
+vom 1. Dezember 1999 (Stand am 22. Mai 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 28 und 30 des Bundesgesetzes vom 21. März 1997 1 über
+gestützt auf die Artikel 28 und 30 des Bundesgesetzes vom 21. März 19972 über
 Massnahmen zur Wahrung der inneren Sicherheit (BWIS),
 verordnet:
 
@@ -27,15 +28,14 @@ Art. 1
 Gegenstand
 
 Diese Verordnung regelt die finanziellen Leistungen an die Kantone und die Städte
-Bern und Zürich 2 gestützt auf Artikel 28 BWIS.
+Bern und Zürich3 gestützt auf Artikel 28 BWIS.
 Art. 2
 
 Abgeltung für die Informationsbearbeitung
 
-1 Die
+1 Die Abgeltung der Leistungen der Kantone für die Informationsbearbeitung be-
 
-Abgeltung der Leistungen der Kantone für die Informationsbearbeitung
-berechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
+rechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
 schweizerischen Durchschnitt der entsprechenden Lohnkosten.
 2 Die Anzahl Stellen bestimmt sich nach der Summe der Stellenanteile derjenigen
 
@@ -52,21 +52,22 @@ ebenfalls für jeweils zwei Jahre festgesetzt.
 5 Können sich das Bundesamt und der Kanton über die Höhe der Abgeltung nicht
 
 einigen, entscheidet das Departement nach Anhören der kantonalen Polizeidirektion.
-
 AS 2000 61
-SR 120
-siehe Art. 6 Abs. 2 BWIS
-
-1
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1369).
 2
+SR 120
+3
+siehe Art. 6 Abs. 2 BWIS
+1
 
 1
 
 120.6
 
-Art. 3
-
 Sicherheit der Eidgenossenschaft
+
+Art. 3
 
 Abgeltung für Schutzaufgaben
 
@@ -80,9 +81,8 @@ Million Franken ausmachen.
 Berücksichtigung der besonderen Verhältnisse und allfälliger wirtschaftlicher und
 immaterieller Vorteile vertraglich geregelt, wobei der Anteil des Bundes an die für
 ihn getätigten Aufwendungen in der Regel 80 Prozent der Gesamtkosten nicht übersteigt.
-3 Eine Anpassung des Bundesbeitrags erfolgt alle drei Jahre aufgrund der durch-
+3 Eine Anpassung des Bundesbeitrags erfolgt alle drei Jahre aufgrund der durchschnittlichen Aufwendungen der letzten drei Jahre.
 
-schnittlichen Aufwendungen der letzten drei Jahre.
 Art. 4
 
 Abgeltung bei ausserordentlichen Ereignissen
@@ -111,15 +111,34 @@ d.
 Vergütungsansätze nach den Richtlinien für die interkantonale polizeiliche
 Hilfeleistung unter Teilnahme des Bundes.
 
-3 Die Abgeltung wird pauschal bestimmt oder es wird festgelegt, welche massgeben-
-
-den Kosten zu welchem Satz abgegolten werden. Die Entschädigung von mithelfenden Kantonen ist Sache des ersuchenden Kantons.
+3 Die Abgeltung wird pauschal bestimmt oder es wird festgelegt, welche massgebenden Kosten zu welchem Satz abgegolten werden. Die Entschädigung von mithelfenden Kantonen ist Sache des ersuchenden Kantons.
 4 Werden bestimmte Kosten abgegolten, schickt der Kanton dem Bundesamt nach
-
 Erfüllung des Auftrages die notwendigen Angaben. Können sich das Bundesamt und
 der Kanton über die Höhe der Abgeltung nicht einigen, entscheidet das Departement
 nach Anhören der kantonalen Polizeidirektion.
+
+Art. 4a4
+
+Interkantonale Polizeieinsätze zu Gunsten des Bundes
+
+1 Bei interkantonalen Polizeieinsätzen zu Gunsten des Bundes erhalten die Kantone,
+
+die Polizeikräfte zur Verfügung stellen, eine Tagespauschale von 400 Franken für
+jeden eingesetzten Polizeibeamten sowie den Ersatz der Spesen; angebrochene Tage
+werden voll berechnet.
+2 Diese Entschädigung wird automatisch der Teuerung angepasst, sobald der Landesindex der Konsumentenpreise eine Abweichung von fünf Punkten aufweist.
+4
+
+2
+
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1369).
+
+BWIS-Abgeltungsverordnung
+
 Art. 5
+
+120.6
 
 Finanzhilfe an das Schweizerische Polizeiinstitut
 
@@ -129,16 +148,10 @@ Finanzhilfen gewährt, gelten namentlich Aus- und Weiterbildungskurse, die Frage
 der inneren Sicherheit zum Inhalt haben und auch zu Gunsten des Bundes oder
 kantonaler Sicherheitsorgane durchgeführt werden. Die Finanzhilfe wird aufgrund
 des Jahresprogramms des SPI pauschal festgelegt.
-2 Die interessierten Stellen des Bundes und das SPI vereinbaren im Rahmen der
+2 Die interessierten Stellen des Bundes und das SPI vereinbaren im Rahmen der be-
 
-bewilligten Kredite Inhalt, Art und Umfang der Durchführung, Wahl der Referentinnen und Referenten sowie Adressatenkreis von Veranstaltungen, die mit finanzieller Beteiligung des Bundes im Rahmen des BWIS abgehalten werden.
-2
-
-Finanzielle Leistungen an die Kantone
-
+willigten Kredite Inhalt, Art und Umfang der Durchführung, Wahl der Referentinnen und Referenten sowie Adressatenkreis von Veranstaltungen, die mit finanzieller Beteiligung des Bundes im Rahmen des BWIS abgehalten werden.
 Art. 6
-
-120.6
 
 Inkrafttreten
 

@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20000101-it-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20010601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20010601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ per la salvaguardia della sicurezza interna
 
 120.6
 
-del 1° dicembre 1999 (Stato 18 gennaio 2000)
+(Ordinanza LMSI sulle prestazioni finanziarie)1
+del 1° dicembre 1999 (Stato 22 maggio 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 28 e 30 della legge federale del 21 marzo 19971 sulle misure per la
-salvaguardia della sicurezza interna (LMSI),
+visti gli articoli 28 e 30 della legge federale del 21 marzo 19972
+sulle misure per la salvaguardia della sicurezza interna (LMSI),
 ordina:
 
 Art. 1
@@ -27,7 +28,7 @@ Art. 1
 Oggetto
 
 La presente ordinanza disciplina le prestazioni finanziarie ai Cantoni e alle città di
-Berna e Zurigo2 conformemente all’articolo 28 LMSI.
+Berna e Zurigo3 conformemente all’articolo 28 LMSI.
 Art. 2
 
 Indennità per il trattamento delle informazioni
@@ -57,17 +58,19 @@ polizia.
 
 RU 2000 61
 1
-RS 120
+Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1369).
 2
+RS 120
+3
 Cfr. art. 6 cpv. 2 LMSI
 
 1
 
 120.6
 
-Art. 3
-
 Sicurezza della Confederazione
+
+Art. 3
 
 Indennità per i compiti di protezione
 
@@ -80,8 +83,8 @@ ammontano a più di un milione di franchi o a oltre il cinque per cento dei cost
 un contratto, tenendo conto delle condizioni particolari e degli eventuali vantaggi
 economici e immateriali; di principio la quota parte delle spese a carico della Confederazione non supera l’80 per cento del costo globale.
 3 Ogni tre anni si procede a un adeguamento del contributo della Confederazione in
-
 base alla media delle spese degli ultimi tre anni.
+
 Art. 4
 
 Indennità in caso di eventi straordinari
@@ -90,7 +93,7 @@ Indennità in caso di eventi straordinari
 
 un’indennità in caso di eventi straordinari, in particolare per compiti speciali ed
 estesi di sorveglianza, guardia e protezione di persone.
-2 Per il calcolo dell’indennità valgono in partico lare i seguenti criteri:
+2 Per il calcolo dell’indennità valgono in particolare i seguenti criteri:
 
 a.
 
@@ -117,7 +120,30 @@ del Cantone richiedente.
 indicazioni necessarie dopo l’adempimento del mandato. Qualora l’Ufficio federale
 e il Cantone non trovassero un accordo sull’importo dell’indennità, il Dipartimento
 decide dopo aver sentito la direzione cantonale della polizia.
+Art. 4a4
+
+Interventi intercantonali della polizia a favore della Confederazione
+
+1 I Cantoni che mettono a disposizione forze di polizia per interventi intercantonali a
+
+favore della Confederazione ricevono, per ogni funzionario di polizia impiegato,
+un’indennità forfettaria giornaliera di 400 franchi nonché il rimborso spese; le
+mezze giornate sono calcolate come intere.
+2 Tale compenso è adeguato automaticamente al rincaro appena l’indice nazionale
+
+dei prezzi al consumo subisce una variazione di 5 punti.
+
+4
+
+2
+
+Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1369).
+
+Ordinanza LMSI sulle prestazioni finanziarie
+
 Art. 5
+
+120.6
 
 Sovvenzioni all’Istituto svizzero di polizia
 
@@ -127,17 +153,10 @@ sovvenzioni all’Istituto svizzero di polizia (ISP) i corsi di formazione e di 
 favore della Confederazione o degli organi cantonali di sicurezza. La sovvenzione è
 stabilita in modo forfettario in base al programma annuale dell’ISP.
 2 Nei limiti dei crediti stanziati, gli uffici federali interessati e l’ISP si accordano su
-
 contenuto, modalità e portata dell’esecuzione, scelta dei conferenzieri e della cerchia
 di interessati alle riunioni organizzate con la partecipazione finanziaria della Confederazione nell’ambito della LMSI.
 
-2
-
-Prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna
-
 Art. 6
-
-120.6
 
 Entrata in vigore
 
