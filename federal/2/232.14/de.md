@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)"
 short: "PatG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20050101-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.14
 
 (Patentgesetz, PatG)1
-vom 25. Juni 1954 (Stand am 21. Dezember 2004)
+vom 25. Juni 1954 (Stand am 15. Februar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung2,3
@@ -39,12 +39,6 @@ patente erteilt.
 
 ergibt, ist keine patentfähige Erfindung.7
 3 Die Patente werden ohne Gewährleistung des Staates erteilt.8
-
-Art. 1a9
-II. Sonderfälle
-
-Für Pflanzensorten und Tierarten und für im wesentlichen biologische
-Verfahren zur Züchtung von Pflanzen oder Tieren werden keine Erfin-
 
 AS 1955 871
 1
@@ -69,9 +63,6 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 8
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1)
-9
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 
 1
 
@@ -79,20 +70,50 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 
 Gewerblicher Rechtsschutz
 
-dungspatente erteilt; jedoch sind mikrobiologische Verfahren und die
+Art. 1a9
+II. Sonderfälle
+
+Für Pflanzensorten und Tierarten und für im wesentlichen biologische
+Verfahren zur Züchtung von Pflanzen oder Tieren werden keine Erfindungspatente erteilt; jedoch sind mikrobiologische Verfahren und die
 damit gewonnenen Erzeugnisse patentfähig.
 Art. 210
+
 B. Ausschluss
 von der
 Patentierung
 
-Von der Patentierung sind ausgeschlossen:
-a.11 Erfindungen, deren Verwertung gegen die öffentliche Ordnung oder gegen die guten Sitten verstossen würde;
+1 Von der Patentierung ausgeschlossen sind Erfindungen, deren Ver-
+
+wertung gegen die öffentliche Ordnung oder die guten Sitten verstossen würde. Insbesondere werden keine Patente erteilt für:
+a.
+
+Verfahren zum Klonen menschlicher Lebewesen und die
+damit gewonnenen Klone;
+
 b.
 
-Verfahren der Chirurgie, Therapie und Diagnostik, die am
-menschlichen oder tierischen Körper angewendet werden.
+Verfahren zur Bildung von Chimären und Hybriden unter
+Verwendung menschlicher Keimzellen oder menschlicher
+totipotenter Zellen und die damit gewonnenen Wesen;
 
+c.
+
+Verfahren der Parthenogenese unter Verwendung menschlichen Keimguts und die damit erzeugten Parthenoten;
+
+d.
+
+Verfahren zur Veränderung der in der Keimbahn enthaltenen
+genetischen Identität des menschlichen Lebewesens und die
+damit gewonnenen Keimbahnzellen;
+
+e.
+
+unveränderte menschliche embryonale Stammzellen und
+Stammzelllinien.
+
+2 Von der Patentierung ebenfalls ausgeschlossen sind Verfahren der
+
+Chirurgie, Therapie und Diagnostik, die am menschlichen oder tierischen Körper angewendet werden.
 Art. 3
 C. Recht auf
 das Patent
@@ -109,10 +130,25 @@ dieses Recht gemeinsam zu.
 
 steht dieses Recht dem zu, der sich auf die frühere oder prioritätsältere
 Anmeldung berufen kann.
+
+9
+10
+
+2
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Art. 27 des Stammzellenforschungsgesetzes vom 19. Dez. 2003, in Kraft
+seit 1. März 2005 (SR 810.31).
+
+Erfindungspatente – BG
+
+232.14
+
 Art. 4
 II. Im Prüfungsverfahren
 
-Im Verfahren vor dem Eidgenössischen Institut für Geistiges Eigentum (Institut)12 gilt der Patentbewerber als berechtigt, die Erteilung
+Im Verfahren vor dem Eidgenössischen Institut für Geistiges Eigentum (Institut)11 gilt der Patentbewerber als berechtigt, die Erteilung
 des Patentes zu beantragen.
 
 D. Nennung
@@ -123,34 +159,11 @@ des Erfinders
 1 Der Patentbewerber hat dem Institut den Erfinder schriftlich zu nen-
 
 Art. 5
-nen.13
+nen.12
 2 Die vom Patentbewerber genannte Person wird im Patentregister, in
 
 der Veröffentlichung der Patenterteilung und in der Patentschrift als
 Erfinder aufgeführt.
-
-10
-11
-12
-
-13
-
-2
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1)
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 2606 2609; BBl 1994 IV 950).
-Ausdruck gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
-(AS 1999 1363 1366; BBl 1998 1529). Diese Änderung ist im ganzen Erlass
-berücksichtigt.
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-
-232.14
-
-Erfindungspatente – BG
-
 3 Absatz 2 ist entsprechend anwendbar, wenn ein Dritter ein voll-
 
 streckbares Urteil vorlegt, aus welchem hervorgeht, dass nicht die
@@ -166,7 +179,7 @@ unterbleiben die in Artikel 5 Absatz 2 vorgeschriebenen Massnahmen.
 2 Ein im voraus erklärter Verzicht des Erfinders auf Nennung ist ohne
 
 rechtliche Wirkung.
-Art. 714
+Art. 713
 E. Neuheit
 der Erfindung
 I. Stand der
@@ -180,25 +193,40 @@ gehört.
 Prioritätsdatum der Öffentlichkeit durch schriftlich oder mündliche
 Beschreibung, durch Benützung oder in sonstiger Weise zugänglich
 gemacht worden ist.
-Art. 7a15
+
+11
+
+12
+13
+
+Ausdruck gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
+(AS 1999 1363 1366; BBl 1998 1529). Diese Änderung ist im ganzen Erlass
+berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+
+3
+
+232.14
+
+Gewerblicher Rechtsschutz
+
+Art. 7a14
 II. Älteres Recht
 
 Eine Erfindung gilt nicht als neu, wenn sie, obwohl sie nicht zum
 Stand der Technik gehört, Gegenstand eines gültigen Patentes ist, das
 auf Grund einer früheren oder einer prioritätsälteren Anmeldung für
 die Schweiz erteilt wurde.
-Art. 7b16
+Art. 7b15
 
 III. Unschädliche
 Offenbarungen
 
-14
-15
-16
-17
-
 Ist die Erfindung innerhalb von sechs Monaten vor dem Anmeldeoder dem Prioritätsdatum der Öffentlichkeit zugänglich gemacht worden, so zählt diese Offenbarung nicht zum Stand der Technik, wenn
-sie unmittelbar oder mittelbar zurückgeht:17
+sie unmittelbar oder mittelbar zurückgeht:16
 a.
 
 auf einen offensichtlichen Missbrauch zum Nachteil des
@@ -207,26 +235,10 @@ Patentbewerbers oder seines Rechtsvorgängers oder
 b.
 
 auf die Tatsache, dass der Patentbewerber oder sein Rechtsvorgänger die Erfindung auf einer offiziellen oder offiziell
-anerkannten internationalen Ausstellung im Sinne des Über-
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 2879 2887; BBl 1993 III 706).
-
-3
-
-232.14
-
-Gewerblicher Rechtsschutz
-
-einkommens vom 22. November 192818 über die internationalen Ausstellungen zur Schau gestellt hat, und er dies bei der
+anerkannten internationalen Ausstellung im Sinne des Übereinkommens vom 22. November 192817 über die internationalen Ausstellungen zur Schau gestellt hat, und er dies bei der
 Einreichung des Patentgesuches erklärt und durch einen genügenden Ausweis rechtzeitig belegt hat.
-Art. 7c19
+
+Art. 7c18
 IV. Neue
 Verwendung
 bekannter Stoffe
@@ -240,20 +252,42 @@ Art. 8
 F. Wirkung
 des Patentes
 
+14
+15
+16
+17
+18
+
+4
+
 1 Das Patent verschafft seinem Inhaber das ausschliessliche Recht, die
 
 Erfindung gewerbsmässig zu benützen.
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 2879 2887; BBl 1993 III 706).
+SR 0.945.11
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+
+Erfindungspatente – BG
+
+232.14
+
 2 Als Benützung gelten neben dem Gebrauch und der Ausführung ins-
 
 besondere auch das Feilhalten, der Verkauf, das Inverkehrbringen
-sowie die Einfuhr zu diesen Zwecken.20
+sowie die Einfuhr zu diesen Zwecken.19
 3 Betrifft die Erfindung ein Verfahren, so erstreckt sich dieses Recht
 
 auch auf die unmittelbaren Erzeugnisse des Verfahrens.
-Art. 9–1021
-
 G. ...
 
+Art. 9–1020
 Art. 11
 H. Hinweise auf
 Patentschutz
@@ -262,7 +296,7 @@ I. Patentzeichen
 1 Erzeugnisse, welche durch ein Patent geschützt sind, oder ihre Ver-
 
 packung können mit dem Patentzeichen versehen werden, welches aus
-dem eidgenössischen Kreuz und der Patentnummer besteht. Der Bundesrat kann zusätzliche Angaben vorschreiben.22
+dem eidgenössischen Kreuz und der Patentnummer besteht. Der Bundesrat kann zusätzliche Angaben vorschreiben.21
 2 Der Patentinhaber kann von den Mitbenützern und Lizenzträgern
 
 verlangen, dass sie das Patentzeichen auf den von ihnen hergestellten
@@ -272,29 +306,8 @@ Erzeugnissen oder deren Verpackung anbringen.
 Mitbenützer oder Lizenzträger, welcher dem Verlangen des
 Patentinhabers nicht nachkommt, haftet diesem, unbeschadet des
 Anspruches auf Anbringen des Patentzeichens, für den aus der Unterlassung entstehenden Schaden.
-
-18
-19
-20
-21
-22
-
-4
-
-SR 0.945.11
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 2606 2609; BBl 1994 IV 950).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-
-232.14
-
-Erfindungspatente – BG
-
 Art. 12
+
 II. Andere
 Hinweise
 
@@ -308,13 +321,33 @@ welche sich die Bezeichnung stützt.
 
 cher Verletzung warnt, hat auf Anfrage hin die gleiche Auskunft zu
 geben.
-Art. 1323
+Art. 1322
 J. Auslandswohnsitz
+
+19
+20
+21
+22
 
 1 Wer in der Schweiz keinen Wohnsitz hat, muss einen in der Schweiz
 
 niedergelassenen Vertreter bestellen, der ihn in Verfahren nach diesem
 Gesetz vor den Verwaltungsbehörden und vor dem Richter vertritt.
+
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 2606 2609; BBl 1994 IV 950).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+
+5
+
+232.14
+
+Gewerblicher Rechtsschutz
+
 2 Vorbehalten bleiben die Bestimmungen über die berufsmässige Pro-
 
 zessvertretung.
@@ -325,8 +358,8 @@ I. Höchstdauer
 
 1 Das Patent kann längstens bis zum Ablauf von 20 Jahren seit dem
 
-Datum der Anmeldung dauern.24
-2 ...25
+Datum der Anmeldung dauern.23
+2 ...24
 
 Art. 15
 II. Vorzeitiges
@@ -341,35 +374,14 @@ wenn der Inhaber in schriftlicher Eingabe an das Institut darauf verzichtet;
 b.
 
 wenn eine fällig gewordene Jahresgebühr nicht rechtzeitig
-bezahlt wird.26
+bezahlt wird.25
 
-2 ...27
+2 ...26
 
-23
-24
-25
-26
-27
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-
-5
-
-232.14
-
-Gewerblicher Rechtsschutz
-
-Art. 1628
+Art. 1627
 L. Vorbehalt
 
-Patentbewerber und Patentinhaber schweizerischer Staatsangehörigkeit können sich auf die Bestimmungen des für die Schweiz verbindlichen Textes der Pariser Verbandsübereinkunft vom 20. März 188329
+Patentbewerber und Patentinhaber schweizerischer Staatsangehörigkeit können sich auf die Bestimmungen des für die Schweiz verbindlichen Textes der Pariser Verbandsübereinkunft vom 20. März 188328
 zum Schutz des gewerblichen Eigentums berufen, wenn jene günstiger
 sind als die Bestimmungen dieses Gesetzes.
 
@@ -377,45 +389,87 @@ sind als die Bestimmungen dieses Gesetzes.
 Art. 17
 A. Voraussetzungen und
 Wirkung
-der Priorität30
+der Priorität29
+
+23
+24
+25
+26
+27
+28
+29
+30
+
+6
 
 1 Ist eine Erfindung in einem anderen Land, für das die Pariser Ver-
 
-bandsübereinkunft vom 20. März 188331 zum Schutz des gewerblichen Eigentums gilt, oder mit Wirkung für ein solches Land vorschriftsgemäss zum Schutz durch Erfindungspatent, Gebrauchsmuster
+bandsübereinkunft vom 20. März 188330 zum Schutz des gewerblichen Eigentums gilt, oder mit Wirkung für ein solches Land vorschriftsgemäss zum Schutz durch Erfindungspatent, Gebrauchsmuster
 oder Erfinderschein angemeldet worden, so entsteht nach Massgabe
-von Artikel 4 der Übereinkunft ein Prioritätsrecht.32 Dieses kann für
+
+Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+SR 0.232.01/.04
+Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+SR 0.232.01/.04
+
+Erfindungspatente – BG
+
+232.14
+
+von Artikel 4 der Übereinkunft ein Prioritätsrecht.31 Dieses kann für
 das in der Schweiz für die gleiche Erfindung innerhalb von zwölf
 Monaten seit der Erstanmeldung eingereichte Patentgesuch beansprucht werden.
 1bis Die Erstanmeldung in einem Land, das der Schweiz Gegenrecht
 hält, hat die gleiche Wirkung wie die Erstanmeldung in einem Land
-der Pariser Verbandsübereinkunft.33
+der Pariser Verbandsübereinkunft.32
 1ter Absatz 1 und Artikel 4 der Pariser Verbandsübereinkunft gelten
 
 sinngemäss bezüglich einer schweizerischen Erstanmeldung, sofern
-sich aus diesem Gesetz oder der Verordnung nichts anderes ergibt.34
+sich aus diesem Gesetz oder der Verordnung nichts anderes ergibt.33
 2 Das Prioritätsrecht besteht darin, dass der Anmeldung keine Tat-
 
-sachen entgegengehalten werden können, die seit der ersten Anmeldung eingetreten sind.35
-3 ...36
+sachen entgegengehalten werden können, die seit der ersten Anmeldung eingetreten sind.34
+3 ...35
 
-28
-29
-30
+Art. 18
+B. Legitimation36
+
+1 ...37
+2 Das Prioritätsrecht kann vom Erstanmelder oder von demjenigen
+
+beansprucht werden, der das Recht des Erstanmelders erworben hat,
+die gleiche Erfindung in der Schweiz zur Patentierung anzumelden.38
+3 Sind die Erstanmeldung, die Anmeldung in der Schweiz oder beide
+
+von einer Person bewirkt worden, der kein Recht auf das Patent
+zustand, so kann der Berechtigte die Priorität aus der Erstanmeldung
+geltend machen.39
+Art. 1940
+C. Formvorschriften
+
 31
 32
 33
 34
 35
 36
+37
+38
+39
+40
 
-6
+1 Wer ein Prioritätsrecht beanspruchen will, hat dem Institut eine Prio-
 
-Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-SR 0.232.01/.04
-Fassung gemäss Ziff. I des BG vom 17. Dez 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-SR 0.232.01/.04
+ritätserklärung abzugeben und einen Prioritätsbeleg einzureichen.
+
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
@@ -425,30 +479,22 @@ Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
 
-Erfindungspatente – BG
+7
 
 232.14
 
-Art. 18
-B. Legitimation37
+Gewerblicher Rechtsschutz
 
-1 ...38
-2 Das Prioritätsrecht kann vom Erstanmelder oder von demjenigen
-
-beansprucht werden, der das Recht des Erstanmelders erworben hat,
-die gleiche Erfindung in der Schweiz zur Patentierung anzumelden.39
-3 Sind die Erstanmeldung, die Anmeldung in der Schweiz oder beide
-
-von einer Person bewirkt worden, der kein Recht auf das Patent
-zustand, so kann der Berechtigte die Priorität aus der Erstanmeldung
-geltend machen.40
-Art. 1941
-C. Formvorschriften
-
-1 Wer ein Prioritätsrecht beanspruchen will, hat dem Institut eine Prio-
-
-ritätserklärung abzugeben und einen Prioritätsbeleg einzureichen.
 2 Der Prioritätsanspruch ist verwirkt, wenn die Fristen und Formerfor-
 
 dernisse der Verordnung nicht beachtet werden.
@@ -462,50 +508,28 @@ fahren befreit den Patentinhaber im Prozessfall nicht davon, den
 Bestand des Prioritätsrechtes nachzuweisen.
 2 Es wird vermutet, dass die Anmeldung, deren Priorität beansprucht
 
-wird, eine Erstanmeldung (Art. 17 Abs. 1 und 1bis) ist.42
-Art. 20a43
+wird, eine Erstanmeldung (Art. 17 Abs. 1 und 1bis) ist.41
+Art. 20a42
 E. Verbot
 des Doppelschutzes
-
-37
-38
-39
-40
-41
-42
-43
 
 Hat der Erfinder oder sein Rechtsnachfolger für die gleiche Erfindung
 zwei gültige Patente mit gleichem Anmelde- oder Prioritätsdatum
 erhalten, so verliert das Patent aus der älteren Anmeldung seine Wirkung, soweit die sachlichen Geltungsbereiche der beiden Patente
 übereinstimmen.
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 2879 2887; BBl 1993 III 706).
-
-7
-
-232.14
-
-Gewerblicher Rechtsschutz
-
-Art. 21–2344
+Art. 21–2343
 
 3. Abschnitt: Änderungen im Bestand des Patentes
-Art. 2445
+Art. 2444
 A. Teilverzicht
 I. Voraussetzungen
+
+41
+42
+43
+44
+
+8
 
 1 Der Patentinhaber kann auf das Patent teilweise verzichten, indem er
 
@@ -525,10 +549,22 @@ einen unabhängigen Patentanspruch auf anderem Weg einzuschränken; in diesem Fa
 und in der für das Anmeldedatum massgebenden Fassung des
 Patentgesuches vorgesehen ist.
 
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 2879 2887; BBl 1993 III 706).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+
+Erfindungspatente – BG
+
+232.14
+
 2 Ein Antrag nach Buchstabe c ist für das gleiche Patent nur einmal
 
 zulässig und nach Ablauf von vier Jahren seit der Patenterteilung ausgeschlossen.
-Art. 2546
+Art. 2545
 II. Errichtung
 neuer Patente
 
@@ -544,46 +580,36 @@ Anmeldedatum des ursprünglichen Patentes erhalten.
 
 dem Patentinhaber eine Frist für den Antrag auf Errichtung neuer
 Patente nach Absatz 2; nachher erlischt das Antragsrecht.
-
-44
-45
-46
-
-8
-
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-
-Erfindungspatente – BG
-
-232.14
-
 Art. 26
 B. Nichtigkeitsklage
 I. Nichtigkeitsgründe
 
-1 Der Richter stellt auf Klage hin die Nichtigkeit des Patentes fest,47
+1 Der Richter stellt auf Klage hin die Nichtigkeit des Patentes fest,46
 
-1.48 wenn der Gegenstand des Patentes nach den Artikeln 1 und 1a
+1.47 wenn der Gegenstand des Patentes nach den Artikeln 1 und 1a
 nicht patentfähig ist;
-2.49 wenn die Erfindung nach Artikel 2 von der Patentierung ausgeschlossen ist:
-3.50 wenn die Erfindung in der Patentschrift nicht so dargelegt ist,
+2.48 wenn die Erfindung nach Artikel 2 von der Patentierung ausgeschlossen ist:
+3.49 wenn die Erfindung in der Patentschrift nicht so dargelegt ist,
 dass der Fachmann sie ausführen kann:
-3.bis51 wenn der Gegenstand des Patentes über den Inhalt des
+3.bis50 wenn der Gegenstand des Patentes über den Inhalt des
 Patentgesuches in der für das Anmeldedatum massgebenden
 Fassung hinausgeht:
-4.–5. ...52
-6.53 wenn der Patentinhaber weder der Erfinder noch dessen
+4.–5. ...51
+6.52 wenn der Patentinhaber weder der Erfinder noch dessen
 Rechtsnachfolger ist, noch aus einem andern Rechtsgrund ein
 Recht auf das Patent hatte.
+
+9
+
+232.14
+
+Gewerblicher Rechtsschutz
+
 2 Ist ein Patent unter Anerkennung einer Priorität erteilt worden und
 
 hat die Anmeldung, deren Priorität beansprucht ist, nicht zum Patent
 geführt, so kann der Richter vom Patentinhaber verlangen, die Gründe
-anzugeben und Beweismittel vorzulegen; wird die Auskunft verweigert, so würdigt dies der Richter nach freiem Ermessen.54
+anzugeben und Beweismittel vorzulegen; wird die Auskunft verweigert, so würdigt dies der Richter nach freiem Ermessen.53
 Art. 27
 II. Teilnichtigkeit
 
@@ -596,6 +622,11 @@ ihm in Aussicht genommenen Neufassung des Patentanspruches zu
 äussern; er kann überdies die Vernehmlassung des Institutes einholen.
 3 Artikel 25 ist entsprechend anwendbar.
 
+Art. 28
+III. Klagerecht
+
+45
+46
 47
 48
 49
@@ -603,8 +634,14 @@ ihm in Aussicht genommenen Neufassung des Patentanspruches zu
 51
 52
 53
-54
 
+10
+
+Die Nichtigkeitsklage steht jedermann zu, der ein Interesse nachweist;
+die Klage aus Artikel 26 Absatz 1 Ziffer 6 indessen nur dem Berechtigten.
+
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
@@ -621,17 +658,9 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-9
+Erfindungspatente – BG
 
 232.14
-
-Gewerblicher Rechtsschutz
-
-Art. 28
-III. Klagerecht
-
-Die Nichtigkeitsklage steht jedermann zu, der ein Interesse nachweist;
-die Klage aus Artikel 26 Absatz 1 Ziffer 6 indessen nur dem Berechtigten.
 
 4. Abschnitt:
 Änderungen im Recht auf das Patent und im Recht
@@ -646,15 +675,15 @@ Wirkung gegenüber Dritten
 gemäss Artikel 3 kein Recht auf das Patent hat, so kann der Berechtigte auf Abtretung des Patentgesuches oder, wenn das Patent bereits
 erteilt worden ist, entweder auf Abtretung oder auf Erklärung der
 Nichtigkeit des Patentes klagen.
-2 ...55
+2 ...54
 3 Wird die Abtretung verfügt, so fallen die inzwischen Dritten einge-
 
 räumten Lizenzen oder andern Rechte dahin; diese Dritten haben
 jedoch, wenn sie bereits in gutem Glauben die Erfindung im Inland
 gewerbsmässig benützt oder besondere Veranstaltungen dazu getroffen haben, Anspruch auf Erteilung einer nicht ausschliesslichen
-Lizenz.56
+Lizenz.55
 4 Vorbehalten bleiben alle Schadenersatzansprüche.
-5 Artikel 40b ist entsprechend anwendbar.57
+5 Artikel 40b ist entsprechend anwendbar.56
 
 Art. 30
 II. Teilabtretung
@@ -663,7 +692,7 @@ II. Teilabtretung
 
 che nachzuweisen, so ist die Abtretung des Patentgesuches oder des
 Patentes unter Streichung jener Patentansprüche zu verfügen, für die
-er sein Recht nicht nachgewiesen hat.58
+er sein Recht nicht nachgewiesen hat.57
 2 Artikel 25 ist entsprechend anwendbar.
 
 Art. 31
@@ -672,12 +701,14 @@ III. Klagefrist
 1 Die Abtretungsklage ist vor Ablauf von zwei Jahren seit dem amt-
 
 lichen Datum der Veröffentlichung der Patentschrift anzuheben.
+2 Die Klage gegen einen bösgläubigen Beklagten ist an keine Frist
+
+gebunden.
+
+54
 55
 56
 57
-58
-
-10
 
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
@@ -687,13 +718,12 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-Erfindungspatente – BG
+11
 
 232.14
 
-2 Die Klage gegen einen bösgläubigen Beklagten ist an keine Frist
+Gewerblicher Rechtsschutz
 
-gebunden.
 Art. 32
 B. Enteignung
 des Patentes
@@ -704,7 +734,7 @@ Patent ganz oder zum Teil enteignen.
 2 Der Enteignete hat Anspruch auf volle Entschädigung, welche im
 
 Streitfall vom Bundesgericht festgesetzt wird; die Bestimmungen des
-II. Abschnittes des Enteignungsgesetzes vom 20. Juni 193059 sind
+II. Abschnittes des Enteignungsgesetzes vom 20. Juni 193058 sind
 entsprechend anwendbar.
 Art. 33
 C. Übergang
@@ -721,7 +751,7 @@ tigte seine Befugnisse nur mit Zustimmung der andern ausüben; jeder
 kann aber selbständig über seinen Anteil verfügen und Klage wegen
 Patentverletzung anheben.
 2bis Die Übertragung des Patentgesuches und des Patentes durch
-Rechtsgeschäft bedarf zu ihrer Gültigkeit der schriftlichen Form.60
+Rechtsgeschäft bedarf zu ihrer Gültigkeit der schriftlichen Form.59
 3 Zur Übertragung des Patentes bedarf es der Eintragung im Patent-
 
 register nicht; bis zur Eintragung können jedoch die in diesem Gesetz
@@ -745,18 +775,18 @@ kann eine Lizenz nur mit Zustimmung aller Berechtigten erteilt werden.
 sind entgegenstehende Lizenzen unwirksam, die im Patentregister
 nicht eingetragen sind.
 
+58
 59
-60
+
+12
 
 SR 711
 Eingefügt durch Ziff. 1 des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1.)
 
-11
+Erfindungspatente – BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 5. Abschnitt:
 Gesetzliche Beschränkungen im Recht aus dem Patent
@@ -770,7 +800,7 @@ Verkehrsmittel
 Patent kann demjenigen nicht entgegengehalten werden, der
 bereits vor dem Anmelde- oder Prioritätsdatum die Erfindung im
 guten Glauben im Inland gewerbsmässig benützt oder besondere
-Anstalten dazu getroffen hat.61
+Anstalten dazu getroffen hat.60
 
 2 Wer sich auf Absatz 1 zu berufen vermag, darf die Erfindung zu sei-
 
@@ -780,7 +810,7 @@ mit dem Geschäft vererbt oder übertragen werden.
 
 gen, und auf Einrichtungen an solchen erstreckt sich die Wirkung des
 Patentes nicht.
-Art. 3662
+Art. 3661
 B. Abhängige
 Erfindung
 
@@ -805,18 +835,16 @@ im Inland
 I. Klage auf
 Lizenzerteilung
 
+60
 61
 62
-63
-
-12
 
 1 Nach
 
 Ablauf von drei Jahren seit der Patenterteilung, frühestens
 jedoch vier Jahre nach der Patentanmeldung, kann jeder, der ein Interesse nachweist, beim Richter auf Erteilung einer nicht ausschliesslichen Lizenz für die Benützung der Erfindung klagen, wenn der
 Patentinhaber sie bis zur Anhebung der Klage nicht in genügender
-Weise im Inland ausgeführt hat und diese Unterlassung nicht zu rechtfertigen vermag. Als Ausführung im Inland gilt auch die Einfuhr.63
+Weise im Inland ausgeführt hat und diese Unterlassung nicht zu rechtfertigen vermag. Als Ausführung im Inland gilt auch die Einfuhr.62
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -825,18 +853,20 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
 
-Erfindungspatente – BG
+13
 
 232.14
 
-2 ...64
+Gewerblicher Rechtsschutz
+
+2 ...63
 3 Der Richter kann dem Kläger auf dessen Antrag schon nach Klage-
 
 erhebung unter Vorbehalt des Endurteils die Lizenz einräumen, wenn
 der Kläger ausser den in Absatz 1 genannten Voraussetzungen ein
 Interesse an der sofortigen Benützung der Erfindung glaubhaft macht
 und dem Beklagten angemessene Sicherheit leistet; dem Beklagten ist
-vorher Gelegenheit zur Stellungnahme zu geben.65
+vorher Gelegenheit zur Stellungnahme zu geben.64
 Art. 38
 II. Klage auf
 Löschung
@@ -854,7 +884,7 @@ Patentes mangels Ausführung der Erfindung im Inland schon nach
 Ablauf von drei Jahren seit der Patenterteilung gestattet, so kann unter
 den in Artikel 37 für die Lizenzerteilung genannten Voraussetzungen
 statt auf Erteilung einer Lizenz auf Löschung des Patentes geklagt
-werden.66
+werden.65
 Art. 39
 III. Ausnahmen
 
@@ -869,14 +899,16 @@ Interesse
 
 Lizenzgesuch vom Patentinhaber ohne ausreichende Gründe abgelehnt
 worden ist, beim Richter auf Erteilung einer Lizenz für die Benützung
-der Erfindung klagen.67
-2 ...68
+der Erfindung klagen.66
+2 ...67
 
+63
 64
 65
 66
 67
-68
+
+14
 
 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 2606; BBl 1994 IV 950).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
@@ -887,13 +919,11 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 2606; BBl 1994 IV 950).
 
-13
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
-Art. 40a69
+Art. 40a68
 E. Zwangslizenzen auf dem
 Gebiet der
 Halbleitertechnik
@@ -901,7 +931,7 @@ Halbleitertechnik
 Für Erfindungen auf dem Gebiet der Halbleitertechnik darf eine nicht
 ausschliessliche Lizenz nur zur Behebung einer in einem Gerichtsoder Verwaltungsverfahren festgestellten wettbewerbswidrigen Praxis
 erteilt werden.
-Art. 40b70
+Art. 40b69
 
 F. Gemeinsame
 Bestimmungen
@@ -934,32 +964,32 @@ der wirtschaftliche Wert der Lizenz berücksichtigt.
 
 deren Umfang und Dauer sowie über die zu leistende Vergütung.
 
+68
 69
-70
-
-14
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
 
-Erfindungspatente – BG
+15
 
 232.14
 
-6. Abschnitt: Gebühren71
-Art. 4172
+Gewerblicher Rechtsschutz
+
+6. Abschnitt: Gebühren70
+Art. 4171
 Das Erlangen und Aufrechterhalten eines Patents sowie das Behandeln
 von besonderen Anträgen setzen die Bezahlung der in der Verordnung
 dafür vorgesehenen Gebühren voraus.
-Art. 42–4473
-Art. 45–4674
+Art. 42–4472
+Art. 45–4673
 
 7. Abschnitt:
 Weiterbehandlung und Wiedereinsetzung in den früheren
-Stand75
-Art. 46a76
+Stand74
+Art. 46a75
 A. Weiterbehandlung
 
 1 Hat der Patentbewerber oder der Patentinhaber eine gesetzliche oder
@@ -978,13 +1008,15 @@ die Gutheissung des Weiterbehandlungsantrags wird der
 Zustand hergestellt, der bei rechtzeitiger Handlung eingetreten wäre.
 Vorbehalten bleibt Artikel 48.
 
+70
 71
-72
 
+72
 73
 74
 75
-76
+
+16
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -999,11 +1031,9 @@ Ursprünglich vor Art. 47. Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in 
 Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
-15
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 4 Die Weiterbehandlung ist ausgeschlossen beim Versäumen:
 
@@ -1052,7 +1082,7 @@ bei deren Überschreitung die Weiterbehandlung ausgeschlossen ist.
 
 Art. 47
 B. Wiedereinsetzung in den
-früheren Stand77
+früheren Stand76
 
 1 Vermag
 
@@ -1074,34 +1104,34 @@ nachzuholen.
 
 stellt, welcher bei rechtzeitiger Handlung eingetreten wäre; vorbehalten bleibt Artikel 48.
 
-77
-
-16
+76
 
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
+17
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 Art. 48
 C. Vorbehalt von 1 Das Patent kann demjenigen nicht entgegengehalten werden, der die
 Rechten
 Erfindung im Inland gutgläubig während der folgenden Zeitabschnitte
-Dritter78
+Dritter77
 
 gewerbsmässig benützt oder dazu besondere Anstalten getroffen hat:
 a.
 
 zwischen dem letzten Tag der Frist für die Zahlung einer
-Patentjahresgebühr (...79) und dem Tag, an dem ein Weiterbehandlungsantrag (Art. 46a) oder ein Wiedereinsetzungsgesuch (Art. 47) eingereicht worden ist;
+Patentjahresgebühr (...78) und dem Tag, an dem ein Weiterbehandlungsantrag (Art. 46a) oder ein Wiedereinsetzungsgesuch (Art. 47) eingereicht worden ist;
 
 b.
 
 zwischen dem letzten Tag der Prioritätsfrist (Art. 17 Abs. 1)
 und dem Tag, an dem das Patentgesuch eingereicht worden
-ist.80
+ist.79
 
 2 Dieses Mitbenützungsrecht richtet sich nach Artikel 35 Absatz 2.
 3 Wer das Mitbenützungsrecht gemäss Absatz 1 Buchstabe a bean-
@@ -1124,9 +1154,12 @@ Anmeldung
 gesuch einzureichen.
 2 Das Patentgesuch muss enthalten:
 
+77
 78
 79
 80
+
+18
 
 a.
 
@@ -1145,35 +1178,35 @@ d.
 die Zeichnungen, auf die sich die Beschreibung oder die
 Patentansprüche beziehen;
 
+e.
+
+eine Zusammenfassung.80
+
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 Verweis gestrichen durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und
 Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (SR 172.010.31).
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
-
-17
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
-e.
-
-eine Zusammenfassung.81
-
-3 ...82
+3 ...81
 
 Art. 50
 B. Offenbarung
-der Erfindung83
+der Erfindung82
 
 1 Die Erfindung ist im Patentgesuch so darzulegen, dass der Fachmann
 
-sie ausführen kann.84
-2 ...85
+sie ausführen kann.83
+2 ...84
 
-Art. 5186
+Art. 5185
 C. Patentansprüche
 I. Tragweite
 
@@ -1187,7 +1220,7 @@ Patentes.
 
 Beschreibung und die Zeichnungen sind zur Auslegung der
 Patentansprüche heranzuziehen.
-Art. 5287
+Art. 5286
 
 II. Unabhängige
 Patentansprüche
@@ -1224,12 +1257,7 @@ verwirklichen.
 84
 85
 86
-87
 
-18
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 Aufgehoben durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum (SR 172.010.31).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
@@ -1242,18 +1270,20 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+19
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
-Art. 53–5488
-Art. 5589
+Art. 53–5487
+Art. 5588
 III. Abhängige
 Patentansprüche
 
 Besondere Ausführungsarten der in einem unabhängigen Patentanspruch definierten Erfindung können durch abhängige Patentansprüche umschrieben werden.
 Art. 55a
-Art. 55b90
+Art. 55b89
 
 D. Zusammenfassung
 
@@ -1266,13 +1296,22 @@ allgemeinen
 
 1 Als Anmeldedatum gilt der Tag, an dem das letzte der nach Arti-
 
-kel 49 Absatz 2 Buchstaben a–d erforderlichen Aktenstücke eingereicht wird.91
+kel 49 Absatz 2 Buchstaben a–d erforderlichen Aktenstücke eingereicht wird.90
 2 Für Postsendungen ist der Zeitpunkt massgebend, an welchem sie
 
-der Schweizerischen Post zuhanden des Instituts übergeben wurden.92
-Art. 5793
+der Schweizerischen Post zuhanden des Instituts übergeben wurden.91
+Art. 5792
 II. Bei Teilung
 des Patentgesuches
+
+87
+88
+89
+90
+91
+92
+
+20
 
 1 Ein Patentgesuch, das aus der Teilung eines früheren hervorgeht,
 
@@ -1291,18 +1330,6 @@ c.
 soweit sein Gegenstand nicht über den Inhalt des früheren
 Gesuches in der ursprünglich eingereichten Fassung hinausgeht.
 
-2 Geht
-
-der Gegenstand des Teilgesuches über den ursprünglichen
-Inhalt, aber nicht über denjenigen einer späteren Fassung des früheren
-
-88
-89
-90
-91
-92
-93
-
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -1315,90 +1342,89 @@ in Kraft seit 1. Jan. 1998 (SR 783.1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-19
+Erfindungspatente – BG
+
+232.14
+
+2 Geht
+
+der Gegenstand des Teilgesuches über den ursprünglichen
+Inhalt, aber nicht über denjenigen einer späteren Fassung des früheren
+Patentgesuches hinaus, so erhält das Teilgesuch als Anmeldedatum
+den Tag der Einreichung dieser späteren Fassung.
+Art. 58
+
+III. Bei
+Änderung der
+technischen
+Unterlagen93
+
+1 Der Patentbewerber kann bis zum Abschluss des Prüfungsverfahrens
+
+die technischen Unterlagen ändern.94
+2 Geht der Gegenstand des geänderten Patentgesuches über den Inhalt
+
+der ursprünglich eingereichten Unterlagen hinaus, so gilt als Anmeldedatum der Tag, an dem Unterlagen eingereicht werden, welche die
+beanspruchte Erfindung offenbaren; das ursprüngliche Anmeldedatum
+verliert in diesem Fall jede gesetzliche Wirkung.95
+3 ...96
+
+2. Abschnitt: Das Prüfungsverfahren
+Art. 59
+A. Prüfungsgegenstand97
+
+1 Entspricht der Gegenstand des Patentgesuches den Artikeln 1, 1a
+
+und 2 nicht oder bloss teilweise, so teilt das Institut dies dem Patentbewerber unter Angabe der Gründe mit und setzt ihm eine Frist zur
+Stellungnahme.98
+2 Genügt das Patentgesuch andern Vorschriften des Gesetzes oder der
+
+Verordnung nicht, so setzt das Institut dem Patentbewerber eine Frist
+zur Behebung der Mängel.99
+3 ...100
+4 Das Institut prüft nicht, ob die Erfindung neu ist und ob sie sich in
+
+naheliegender Weise aus dem Stand der Technik ergibt.101
+93
+
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+94
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+95
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+96
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+97
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+98
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+99
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+100 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+101 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+
+21
 
 232.14
 
 Gewerblicher Rechtsschutz
 
-Patentgesuches hinaus, so erhält das Teilgesuch als Anmeldedatum
-den Tag der Einreichung dieser späteren Fassung.
-Art. 58
-III. Bei
-Änderung der
-technischen
-Unterlagen94
+5–6 ...102
 
-1 Der Patentbewerber kann bis zum Abschluss des Prüfungsverfahrens
-
-die technischen Unterlagen ändern.95
-2 Geht der Gegenstand des geänderten Patentgesuches über den Inhalt
-
-der ursprünglich eingereichten Unterlagen hinaus, so gilt als Anmeldedatum der Tag, an dem Unterlagen eingereicht werden, welche die
-beanspruchte Erfindung offenbaren; das ursprüngliche Anmeldedatum
-verliert in diesem Fall jede gesetzliche Wirkung.96
-3 ...97
-
-2. Abschnitt: Das Prüfungsverfahren
-Art. 59
-A. Prüfungsgegenstand98
-
-1 Entspricht der Gegenstand des Patentgesuches den Artikeln 1, 1a
-
-und 2 nicht oder bloss teilweise, so teilt das Institut dies dem Patentbewerber unter Angabe der Gründe mit und setzt ihm eine Frist zur
-Stellungnahme.99
-2 Genügt das Patentgesuch andern Vorschriften des Gesetzes oder der
-
-Verordnung nicht, so setzt das Institut dem Patentbewerber eine Frist
-zur Behebung der Mängel.100
-3 ...101
-4 Das Institut prüft nicht, ob die Erfindung neu ist und ob sie sich in
-
-naheliegender Weise aus dem Stand der Technik ergibt.102
-5–6 ...103
-
-94
-95
-96
-97
-98
-99
-100
-101
-102
-103
-
-20
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Erfindungspatente – BG
-
-Art. 59a104
+Art. 59a103
 B. Prüfungsabschluss
 
 1 Sind die Voraussetzungen für die Erteilung des Patentes erfüllt, so
 
 teilt das Institut dem Patentbewerber den Abschluss des Prüfungsverfahrens mit.
-2 ...105
+2 ...104
 3 Das Institut weist das Patentgesuch zurück, wenn
 
 a.
@@ -1411,7 +1437,7 @@ b.
 die nach Artikel 59 Absatz 2 gerügten Mängel nicht behoben
 werden.
 
-Art. 59b106
+Art. 59b105
 C. Verschiebung
 der Patenterteilung
 
@@ -1425,25 +1451,29 @@ Prüfungsverfahrens (Art. 59a Abs. 1) verschoben werden.
 
 der Geheimhaltung der Erfindung ein öffentliches Interesse besteht.
 Der Bundesrat bestimmt die Voraussetzungen und regelt das Verfahren.
-Art. 59c107
+Art. 59c106
 D. Rechtsmittel
 
 Verfügungen des Institutes in Patentsachen unterliegen der Beschwerde an die Rekurskommission für geistiges Eigentum (Rekurskommission).
-Art. 59d108
+Art. 59d107
 
 E. Vorbehalt
 der Vorprüfung
 
+102
+103
 104
 105
 106
+
 107
 
-108
+22
 
 Die Artikel 59, 59a und 59b gelten nicht für Gesuche mit Vorprüfung
 (Art. 87ff.).
 
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 Aufgehoben durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und Aufgaben
@@ -1456,23 +1486,21 @@ Fassung gemäss Anhang Ziff. 10 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-21
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 3. Abschnitt:
 Patentregister; Veröffentlichungen des Institutes;
-elektronischer Behördenverkehr109
+elektronischer Behördenverkehr108
 Art. 60
 A. Patentregister
 
 1 Das Patent wird vom Institut durch Eintragung ins Patentregister
 
-erteilt.110
+erteilt.109
 1bis Ins Patentregister werden insbesondere folgende Angaben eingetragen: Nummer des Patentes, Klassifikationssymbole, Titel der Erfindung, Anmeldedatum, Name und Wohnsitz des Patentinhabers sowie
-gegebenenfalls Prioritätsangaben, Name und Geschäftssitz des Vertreters, Name des Erfinders.111
+gegebenenfalls Prioritätsangaben, Name und Geschäftssitz des Vertreters, Name des Erfinders.110
 2 Im Patentregister sind ferner alle Änderungen im Bestand des Paten-
 
 tes oder im Recht am Patent einzutragen.
@@ -1485,9 +1513,9 @@ I. Betr. Patentgesuche und
 eingetragene
 Patente
 
-1 Das Institut veröffentlicht:112
+1 Das Institut veröffentlicht:111
 
-1.113 die Eintragung des Patentes ins Patentregister, mit den in Artikel 60 Absatz 1bis aufgeführten Angaben;
+1.112 die Eintragung des Patentes ins Patentregister, mit den in Artikel 60 Absatz 1bis aufgeführten Angaben;
 2.
 
 die Löschung des Patentes im Patentregister;
@@ -1502,13 +1530,11 @@ Patentes und im Recht am Patent.
 liegen, werden ferner veröffentlicht:
 1.
 
+108
 109
 110
 111
 112
-113
-
-22
 
 die Bekanntmachung des Patentgesuches mit den in Artikel.
 99 Absatz 1 aufgeführten Angaben;
@@ -1524,16 +1550,18 @@ Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+23
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 2.
 
 die Zurückziehung oder die Zurückweisung des schon
-bekanntgemachten Patentgesuches.114
+bekanntgemachten Patentgesuches.113
 
-3 Das Institut bestimmt das Publikationsorgan.115
+3 Das Institut bestimmt das Publikationsorgan.114
 
 Art. 62
 II. Verschiebung
@@ -1541,7 +1569,7 @@ der Veröffentlichung
 
 Hat der Bund Rechte an einem Patent erworben, so kann die Veröffentlichung des Registereintrages auf den Antrag des zuständigen
 Departementes auf unbestimmte Zeit verschoben werden.
-Art. 63116
+Art. 63115
 
 III. Patentschrift
 a. Patente ohne
@@ -1553,7 +1581,7 @@ Vorprüfung
 2 Diese enthält die Beschreibung, die Patentansprüche, die Zusammen-
 
 fassung und gegebenenfalls die Zeichnungen sowie die Registerangaben (Art. 60 Abs. 1bis).
-Art. 63a117
+Art. 63a116
 b. Patente mit
 Vorprüfung
 
@@ -1578,30 +1606,30 @@ die Patenturkunde aus.
 
 gesetzlichen Bedingungen für die Erlangung des Patentes festgestellt
 wird, und aus einem Exemplar der Patentschrift.
-114
+113
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-115 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998 (AS 1999 1363; BBl 1998 1529).
+114 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998 (AS 1999 1363; BBl 1998 1529).
 Fassung gemäss Anhang Ziff. II 4 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
 1. Juli 2002 (SR 232.12).
-116 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+115 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-117 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+116 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-23
+24
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 Art. 65
 D. Aktenaufbewahrung
 
 Das Institut verwahrt die Patentakten im Original oder in Abschrift bis
 zum Ablauf von fünf Jahren nach dem Erlöschen des Patentes.
-Art. 65a118
+Art. 65a117
 
 E. Elektronischer 1
 Der
@@ -1629,9 +1657,7 @@ für den zivilrechtlichen und strafrechtlichen Schutz
 Art. 66
 A. Haftungstatbestände
 
-118
-
-24
+117
 
 Gemäss den nachfolgenden Bestimmungen kann zivil- und strafrechtlich zur Verantwortung gezogen werden:
 a.
@@ -1658,9 +1684,11 @@ Begehung begünstigt oder erleichtert.
 Eingefügt durch Anhang Ziff. 6 des BG vom 19. Dez. 2003 über die elektronische
 Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
-Erfindungspatente – BG
+25
 
 232.14
+
+Gewerblicher Rechtsschutz
 
 Art. 67
 B. Umkehrung
@@ -1689,14 +1717,14 @@ von Erzeugnissen oder Einrichtungen
 
 1 Im Falle der Verurteilung kann der Richter die Einziehung und die
 
-Verwertung oder Zerstörung der widerrechtlich hergestellten Erzeugnisse oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.119
+Verwertung oder Zerstörung der widerrechtlich hergestellten Erzeugnisse oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.118
 2 Der Verwertungsreinerlös wird zunächst zur Bezahlung der Busse,
 
 dann zur Bezahlung der Untersuchungs- und Gerichtskosten und endlich zur Bezahlung einer rechtskräftig festgestellten Schadenersatzund Prozesskostenforderung des Verletzten verwendet; ein Überschuss fällt dem bisherigen Eigentümer der verwerteten Gegenstände
 zu.
 3 Auch im Fall einer Klageabweisung oder eines Freispruchs kann der
 
-Richter die Zerstörung der vorwiegend zur Patentverletzung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.120
+Richter die Zerstörung der vorwiegend zur Patentverletzung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.119
 Art. 70
 E. Veröffentlichung des
 Urteils
@@ -1707,20 +1735,20 @@ Kosten der Gegenpartei zu veröffentlichen; er bestimmt dabei Art,
 Umfang und Zeitpunkt der Veröffentlichung.
 2 In Strafsachen (Art. 81 und 82) richtet sich die Veröffentlichung des
 
-Urteils nach Artikel 61 des Strafgesetzbuches121.
-119
+Urteils nach Artikel 61 des Strafgesetzbuches120.
+118
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
-120 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+119 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
-121 SR 311.0
+120 SR 311.0
 
-25
+26
+
+Erfindungspatente – BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 Art. 71
 F. Verbot der
@@ -1748,14 +1776,14 @@ Beseitigung des rechtswidrigen Zustandes klagen.
 2 Bei Patentgesuchen, die der amtlichen Vorprüfung (Art. 87ff.) unter-
 
 liegen, hat der Patentbewerber das Klagerecht von der Bekanntmachung des Patentgesuches an, wenn er dem Gegner angemessene
-Sicherheit leistet; Artikel 80 (Haftung) gilt sinngemäss.122
+Sicherheit leistet; Artikel 80 (Haftung) gilt sinngemäss.121
 Art. 73
 B. Klage auf
 Schadenersatz
 
 1 Wer eine der in Artikel 66 genannten Handlungen absichtlich oder
 
-fahrlässig begeht, wird dem Geschädigten nach Massgabe des Obligationenrechts123 zum Ersatz des Schadens verpflichtet.
+fahrlässig begeht, wird dem Geschädigten nach Massgabe des Obligationenrechts122 zum Ersatz des Schadens verpflichtet.
 2 Ist der Geschädigte nicht in der Lage, seine Schadenersatzforderung
 
 von vornherein zu beziffern, so kann er dem Richter beantragen, die
@@ -1768,20 +1796,20 @@ hoben werden; mit ihr kann aber der Schaden geltend gemacht werden, den der Bekl
 
 den, kann in jedem Fall Ersatz gefordert werden für den Schaden, den
 der Beklagte seit Bekanntmachung des Patentgesuches verursacht
-hat.124
-122
+hat.123
+121
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-123 SR 220
-124 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+122 SR 220
+123 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-26
+27
 
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 Art. 74
 C. Klage auf
@@ -1802,7 +1830,7 @@ dass der Beklagte eine der in Artikel 66 genannten Handlungen begangen hat;
 dass der Kläger keine der in Artikel 66 genannten Handlungen
 begangen hat;
 
-4.125 dass ein bestimmtes Patent gegenüber dem Kläger kraft Gesetzes unwirksam ist;
+4.124 dass ein bestimmtes Patent gegenüber dem Kläger kraft Gesetzes unwirksam ist;
 5.
 
 dass für zwei bestimmte Patente die Voraussetzungen von
@@ -1814,8 +1842,8 @@ vorliegen;
 dass der Kläger die Erfindung gemacht hat, die Gegenstand
 eines bestimmten Patentgesuches oder Patentes ist;
 
-7.126 dass ein bestimmtes Patent, das gegen das Verbot des Doppelschutzes verstösst, dahingefallen ist.
-Art. 75127
+7.125 dass ein bestimmtes Patent, das gegen das Verbot des Doppelschutzes verstösst, dahingefallen ist.
+Art. 75126
 D. ...
 
 Art. 76
@@ -1837,6 +1865,8 @@ F. Vorsorgliche
 Massnahmen
 I. Voraussetzungen
 
+124
+
 1 Zur
 
 Beweissicherung, zur Aufrechterhaltung des bestehenden
@@ -1844,20 +1874,18 @@ Zustandes oder zur vorläufigen Vollstreckung streitiger Unterlassungs- oder Bes
 auf Antrag eines Klageberechtigten vorsorgliche Massnahmen; sie
 kann insbesondere eine genaue Beschreibung der angeblich widerrechtlich angewendeten Verfahren oder hergestellten Erzeugnisse und
 
-125
-
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-126 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+125 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-127 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
+126 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
-27
+28
+
+Erfindungspatente – BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 der zur Herstellung dieser Erzeugnisse dienenden Einrichtungen,
 Geräte usw. oder die Beschlagnahme dieser Gegenstände anordnen.
@@ -1869,15 +1897,15 @@ abgewendet werden kann.
 3 Bevor eine vorsorgliche Massnahme verfügt wird, ist die Gegenpar-
 
 tei anzuhören. In Fällen dringender Gefahr kann schon vorher eine
-einstweilige Verfügung erlassen werden. In diesem Fall ist die Gegenpartei nach dem Erlass der Massnahme unverzüglich zu benachrichtigen.128
+einstweilige Verfügung erlassen werden. In diesem Fall ist die Gegenpartei nach dem Erlass der Massnahme unverzüglich zu benachrichtigen.127
 4 Wird dem Antrag entsprochen, so ist gleichzeitig dem Antragsteller
 
 eine Frist bis zu 30 Tagen für die Anhebung der Klage anzusetzen mit
 der Androhung, dass bei Fristversäumnis die verfügte Massnahme
-dahinfällt.129
+dahinfällt.128
 II. ...
 
-Art. 78130
+Art. 78129
 Art. 79
 
 III. Sicherheitsleistung
@@ -1893,30 +1921,30 @@ Art. 80
 IV. Haftung
 des Antragstellers
 
-1 Stellt sich heraus, dass dem Antrag auf Verfügung einer vorsorgli-
+1 Stellt sich heraus, dass dem Antrag auf Verfügung einer vorsorg-
 
-chen Massnahme kein materiellrechtlicher Anspruch zugrunde lag, so
-hat der Antragsteller der Gegenpartei für den ihr durch die Massnahme verursachten Schaden nach Ermessen des Richters Ersatz zu
+lichen Massnahme kein materiellrechtlicher Anspruch zugrunde lag,
+so hat der Antragsteller der Gegenpartei für den ihr durch die Massnahme verursachten Schaden nach Ermessen des Richters Ersatz zu
 leisten; Art und Grösse des Ersatzes bestimmt der Richter gemäss
-Artikel 43 des Obligationenrechts131.
+Artikel 43 des Obligationenrechts130.
 2 Der Schadenersatzanspruch verjährt in einem Jahr seit dem Dahin-
 
 fallen der vorsorglichen Massnahme.
-128
+127
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
-129 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+128 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 2606 2609; BBl 1994 IV 950).
-130 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
+129 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
-131 SR 220
+130 SR 220
 
-28
-
-Erfindungspatente – BG
+29
 
 232.14
+
+Gewerblicher Rechtsschutz
 
 3 Eine vom Antragsteller geleistete Sicherheit darf erst zurück gege-
 
@@ -1932,7 +1960,7 @@ I. Patentverletzung
 1 Wer vorsätzlich eine Handlung nach Artikel 66 begeht, wird auf
 
 Antrag des Verletzten mit Gefängnis bis zu einem Jahr oder mit Busse
-bis zu 100 000 Franken bestraft.132
+bis zu 100 000 Franken bestraft.131
 2 Das Antragsrecht erlischt nach Ablauf von sechs Monaten seit dem
 
 Tag, an welchem dem Verletzten der Täter bekannt wurde.
@@ -1953,9 +1981,7 @@ allgemeinen
 Bestimmungen
 des StGB
 
-Die allgemeinen Bestimmungen des Strafgesetzbuches133 sind
-anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften
-enthält.
+Die allgemeinen Bestimmungen des Strafgesetzbuches132 sind anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
 
 C. Gerichtsstand
 
@@ -1970,17 +1996,17 @@ zuständig, wo die Untersuchung zuerst angehoben wurde.
 
 Behörden zuständig, denen die Verfolgung und Beurteilung des Täters
 obliegt.
-132
+131
 
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
-133 SR 311.0
+132 SR 311.0
 
-29
+30
+
+Erfindungspatente – BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 Art. 85
 D. Zuständigkeit
@@ -2013,29 +2039,27 @@ unter geeigneter Androhung für den Säumnisfall, ansetzen.
 
 fahren bis zum endgültigen Entscheid über die Klage einzustellen;
 unterdessen ruht die Verjährung.
-3 ...134
+3 ...133
 
-Vierter Titel: Amtliche Vorprüfung135
-1. Abschnitt: Anwendungsbereich und Organe136
+Vierter Titel: Amtliche Vorprüfung134
+1. Abschnitt: Anwendungsbereich und Organe135
 Art. 87
 A. Anwendungsbereich der
-Vorprüfung137
+Vorprüfung136
 
-1 ...138
+1 ...137
 2 Der Vorprüfung sind Patentgesuche unterstellt, die bis einen Monat
 
-nach dem Inkrafttreten der Änderung vom 3. Februar 1995139 dieses
-Gesetzes eingereicht werden und die zum Gegenstand haben:140
+nach dem Inkrafttreten der Änderung vom 3. Februar 1995138 dieses
+Gesetzes eingereicht werden und die zum Gegenstand haben:139
 
+133
 134
 135
 136
 137
 138
 139
-140
-
-30
 
 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
@@ -2050,9 +2074,11 @@ AS 1995 2879
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
+31
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 a.
 
@@ -2065,32 +2091,33 @@ die Textilindustrie in Betracht kommen, und
 b.
 
 Erfindungen, die nach ihren Merkmalen ausgesprochen dem
-Gebiet der Zeitmessungstechnik angehören.141
+Gebiet der Zeitmessungstechnik angehören.140
 
-3–4 ...142
+3–4 ...141
 5 Gegen die Verfügung der Prüfungsstelle, mit der ein Patentgesuch
 
-der Vorprüfung unterstellt oder nicht unterstellt wird, kann der Patentbewerber bei der Prüfungsstelle Einsprache erheben; der Einspracheentscheid unterliegt der Beschwerde an die Rekurskommission.143
-Art. 88144
+der Vorprüfung unterstellt oder nicht unterstellt wird, kann der Patentbewerber bei der Prüfungsstelle Einsprache erheben; der Einspracheentscheid unterliegt der Beschwerde an die Rekurskommission.142
+Art. 88143
 B. Organe
 
 1 Zur Durchführung der amtlichen Vorprüfung werden innerhalb des
 
 Institutes Prüfungsstellen und Einspruchsabteilungen gebildet.
-2 ...145
+2 ...144
 
 Art. 89
-C. Prüfungsstellen146
+C. Prüfungsstellen145
 
 1 Die Prüfungsstellen prüfen die Patentgesuche, soweit deren Inhalt
 
 bestimmend ist; sie entscheiden über die Erteilung des Patentes in den
-Fällen ohne Einspruchsverfahren.147
+Fällen ohne Einspruchsverfahren.146
 2 Die Obliegenheiten einer Prüfungsstelle werden von einem technisch
 
 gebildeten Einzelprüfer besorgt.
-3 ...148
+3 ...147
 
+140
 141
 142
 143
@@ -2098,7 +2125,8 @@ gebildeten Einzelprüfer besorgt.
 145
 146
 147
-148
+
+32
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2116,19 +2144,17 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Aufgehoben durch Anhang Ziff. 10 des BG vom 4. Okt. 1991 (AS 1992 288;
 BBl 1991 II 465).
 
-31
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
 Art. 90
-D. Einspruchsabteilungen149
+D. Einspruchsabteilungen148
 
 1 Die
 
 Einspruchsabteilungen entscheiden über die Einsprüche; sie
-erlassen die Verfügung über die Erteilung des Patentes.150
+erlassen die Verfügung über die Erteilung des Patentes.149
 
 2 Sie setzen sich aus rechtskundigen und technisch gebildeten Mitglie-
 
@@ -2136,10 +2162,10 @@ dern zusammen.
 3 Sie entscheiden in der Besetzung mit drei Mitgliedern, darunter dem
 
 Einzelprüfer.
-4 ....151
+4 ....150
 
-Art. 91–94152
-Art. 95153
+Art. 91–94151
+Art. 95152
 
 2. Abschnitt: Das Prüfungsverfahren
 Art. 96
@@ -2151,23 +2177,21 @@ allgemeinen
 1 Das Patentgesuch wird durch die Prüfungsstelle geprüft.
 2 Findet die Prüfungsstelle, dass die Erfindung nach den Artikeln 1, 1a
 und 2 nicht patentierbar ist, so teilt sie dies dem Patentbewerber unter
-Angabe der Gründe mit und setzt ihm eine Frist zur Stellungnahme.154
+Angabe der Gründe mit und setzt ihm eine Frist zur Stellungnahme.153
 3 Findet die Prüfungsstelle, dass das Patentgesuch andern Vorschriften
 
 des Gesetzes oder der Vollziehungsverordnung nicht genügt, so setzt
 sie dem Patentbewerber eine Frist zur Behebung der Mängel an.
 4 Die Prüfungsstelle prüft nicht, ob die Erfindung auch nach Artikel 7a
-neu ist.155
+neu ist.154
 
+148
 149
 150
 151
 152
 153
 154
-155
-
-32
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2183,11 +2207,13 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+33
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
-Art. 97156
+Art. 97155
 II. Zurück
 weisung des
 Gesuches
@@ -2205,7 +2231,7 @@ werden, oder
 
 c.
 
-...157
+...156
 
 Art. 98
 B. Bekanntmachung
@@ -2215,12 +2241,12 @@ I. Voraussetzungen
 
 der Erteilung des Patentes kein Grund nach Artikel 96
 Absatz 2 entgegenzustehen und genügt das Patentgesuch auch sonst
-den Vorschriften des Gesetzes und der Verordnung, so teilt die Prüfungsstelle dem Patentbewerber mit, dass das Prüfungsverfahren abgeschlossen ist.158
+den Vorschriften des Gesetzes und der Verordnung, so teilt die Prüfungsstelle dem Patentbewerber mit, dass das Prüfungsverfahren abgeschlossen ist.157
 
-2 ...159
-3 ...160
+2 ...158
+3 ...159
 
-Art. 99161
+Art. 99160
 II. Form
 
 1 Das Patentgesuch wird durch Veröffentlichung insbesondere folgen-
@@ -2231,12 +2257,14 @@ Wohnsitz des Patentbewerbers sowie gegebenenfalls Prioritätsangaben, Name und G
 
 ausgelegt mit dem Bericht über den Stand der Technik und gegebenenfalls mit dem Prioritätsbeleg.
 
+155
 156
 157
 158
 159
 160
-161
+
+34
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2250,13 +2278,11 @@ Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-33
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
-Art. 100162
+Art. 100161
 III. Verschiebung
 
 1 Die Bekanntmachung kann auf Antrag des Patentbewerbers bis zu
@@ -2267,7 +2293,7 @@ sechs Monaten seit der Mitteilung über den Abschluss des Prüfungsverfahrens (A
 der Geheimhaltung der Erfindung ein öffentliches Interesse besteht.
 Der Bundesrat bestimmt die Voraussetzungen und regelt das Verfahren.
 Art. 101
-C. Einspruch163
+C. Einspruch162
 
 1 Innert drei Monaten seit der Bekanntmachung kann jedermann gegen
 
@@ -2277,29 +2303,27 @@ die Erteilung des Patentes Einspruch erheben.
 die Erfindung nicht patentfähig (Art. 1 und 1a) oder von der Patentierung ausgeschlossen sei (Art. 2). Der Einspruch auf Grund fehlender
 Neuheit wegen Bestehens eines ältern Rechts (Art. 7a) kann erhoben
 werden, auch wenn für die frühere oder die prioritätsältere Anmeldung
-das Patent noch nicht erteilt worden ist.164
+das Patent noch nicht erteilt worden ist.163
 3 Der
 
-Einspruch ist schriftlich einzureichen. Die angerufenen Tatsachen und die Beweismittel sind vollständig anzugeben. Auf Verlangen der Einspruchsabteilung sind die Beweismittel vorzulegen.165
+Einspruch ist schriftlich einzureichen. Die angerufenen Tatsachen und die Beweismittel sind vollständig anzugeben. Auf Verlangen der Einspruchsabteilung sind die Beweismittel vorzulegen.164
 
 4 Genügt der Einspruch diesem Artikel oder der Verordnung nicht, so
 
-kann der Einsprecher vom Verfahren ausgeschlossen werden.166
-Art. 102–103167
-Art. 104168
+kann der Einsprecher vom Verfahren ausgeschlossen werden.165
+Art. 102–103166
+Art. 104167
 D. Kosten für
 die Abklärung
 des Sachverhaltes
 
+161
 162
 163
 164
 165
 166
 167
-168
-
-34
 
 In der Verfügung über die Erteilung des Patentes sowie nach vollständiger oder teilweiser Zurückziehung des Patentgesuches oder des Einspruchs bestimmt die Prüfungsstelle oder die Einspruchsabteilung,
 inwieweit die Kosten für die Abklärung des Sachverhaltes von den
@@ -2319,24 +2343,26 @@ Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+35
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 Art. 105
 E. Änderung
 der technischen
-Unterlagen169
+Unterlagen168
 
 1 Nach Abschluss des Prüfungsverfahrens (Art. 98) sind Änderungen
 
-der technischen Unterlagen nur noch zulässig, wenn sie durch das Einspruchs- oder Beschwerdeverfahren gerechtfertigt werden.170
-2 ...171
+der technischen Unterlagen nur noch zulässig, wenn sie durch das Einspruchs- oder Beschwerdeverfahren gerechtfertigt werden.169
+2 ...170
 3 Vorbehalten
 
 bleibt die Verschiebung des Anmeldungsdatums
 gemäss Artikel 58.
-Art. 106172
+Art. 106171
 
 F. Rechtsmittel
 I. Beschwerdeinstanz
@@ -2347,10 +2373,10 @@ ist die Beschwerde an die Rekurskommission zulässig.
 2 Die Rekurskommission entscheidet im Rahmen der amtlichen Vor-
 
 prüfung endgültig.
-Art. 106a173
+Art. 106a172
 II. Beschwerdelegitimation
 
-1 Zur Beschwerde an die Rekurskommission ist berechtigt:174
+1 Zur Beschwerde an die Rekurskommission ist berechtigt:173
 
 a.
 
@@ -2363,15 +2389,17 @@ wer durch die angefochtene Verfügung vom Verfahren ausgeschlossen wird (Art. 10
 2 Der Einsprecher ist zur Beschwerde nur soweit berechtigt, wie er im
 
 Einspruchsverfahren als Partei zugelassen war.
-Art. 107–108175
+Art. 107–108174
 
+168
 169
 170
 171
 172
 173
 174
-175
+
+36
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2387,17 +2415,15 @@ Fassung gemäss Anhang Ziff. 10 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1
 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 
-35
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
 Fünfter Titel:
 Europäische Patentanmeldungen und europäische
-Patente176
-1. Abschnitt: Anwendbares Recht177
-Art. 109178
+Patente175
+1. Abschnitt: Anwendbares Recht176
+Art. 109177
 Geltungsbereich
 des Gesetzes;
 Verhältnis zum
@@ -2409,7 +2435,7 @@ Europäischen
 Patente, die für die Schweiz wirksam sind.
 2 Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus
 
-dem Übereinkommen vom 5. Oktober 1973179 über die Erteilung
+dem Übereinkommen vom 5. Oktober 1973178 über die Erteilung
 europäischer Patente (Europäisches Patentübereinkommen) und diesem Titel nichts anderes ergibt.
 3 Die für die Schweiz verbindliche Fassung des Europäischen Patent-
 
@@ -2417,15 +2443,15 @@ europäischer Patente (Europäisches Patentübereinkommen) und diesem Titel nich
 
 2. Abschnitt:
 Wirkungen der europäischen Patentanmeldung und des
-europäischen Patentes180
-Art. 110181
+europäischen Patentes179
+Art. 110180
 A. Grundsatz
 
 Die europäische Patentanmeldung, für die der Anmeldetag feststeht,
 und das europäische Patent haben in der Schweiz dieselbe Wirkung
 wie ein beim Institut vorschriftsmässig eingereichtes Patentgesuch und
 ein von diesem Institut erteiltes Erfindungspatent.
-Art. 111182
+Art. 111181
 
 1 Die veröffentlichte europäische Patentanmeldung verschafft dem
 B. Vorläufiger
@@ -2435,15 +2461,13 @@ Patentanmeldung übereinkommens.
 2 Mit der Schadenersatzklage kann aber der Schaden geltend gemacht
 
 werden, den der Beklagte verursacht hat, seitdem er vom Inhalt der
+175
 176
 177
 178
 179
 180
 181
-182
-
-36
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2459,16 +2483,20 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+37
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 europäischen Patentanmeldung Kenntnis erlangt hatte, spätestens
 jedoch seit der Veröffentlichung der Anmeldung durch das Europäische Patentamt.
-Art. 112183
+Art. 112182
 C. Vorbehalt von
 Übersetzungen
-I. Für veröffentlichte europäische Anmeldungen
+I. Für veröffentlichte
+europäische
+Anmeldungen
 
 Ist die europäische Patentanmeldung nicht in einer schweizerischen
 Amtssprache veröffentlicht worden, so ist für den Schadenersatzanspruch der Tag massgebend, an dem der Anmelder eine Übersetzung
@@ -2482,7 +2510,7 @@ b.
 der Öffentlichkeit durch Vermittlung des Institutes zugänglich
 gemacht hat.
 
-Art. 113184
+Art. 113183
 II. Für
 europäische
 Patente
@@ -2504,9 +2532,9 @@ b.
 
 des Hinweises auf die Entscheidung über den Einspruch, wenn
 im Einspruchsverfahren das Patent in geändertem Umfang
-aufrechterhalten worden ist.185
+aufrechterhalten worden ist.184
 
-Art. 114186
+Art. 114185
 III. Berichtigung
 von Übersetzungen
 
@@ -2518,30 +2546,30 @@ gen.
 lichkeit durch Vermittlung des Institutes zugänglich gemacht oder, im
 Falle des Artikels 112, dem Beklagten zugestellt worden ist.
 
-183
+182
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-184 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+183 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-185 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
+184 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
-186 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+185 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
-37
+38
+
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
-Art. 115187
+Art. 115186
 D. Verbindliche
 Sprachen
 I. Verfahrenssprache
 
 Für den sachlichen Geltungsbereich der europäischen Patentanmeldung und des europäischen Patentes ist die Fassung in der Verfahrenssprache des Europäischen Patentamtes verbindlich.
-Art. 116188
+Art. 116187
 
 II. Sprache der
 Übersetzung;
@@ -2557,25 +2585,23 @@ gegenüber demjenigen, der vorher die Erfindung in gutem Glauben im
 Inland gewerbsmässig benützt oder besondere Anstalten dazu getroffen hat.
 3 Das Mitbenützungsrecht richtet sich nach Artikel 35 Absatz 2.
 
-3. Abschnitt: Verwaltung des europäischen Patentes189
-Art. 117190
+3. Abschnitt: Verwaltung des europäischen Patentes188
+Art. 117189
 A. Register
 für europäische
 Patente
 
 Das Institut trägt das europäische Patent, sobald auf die Erteilung im
 Europäischen Patentblatt hingewiesen worden ist, mit den im europäischen Patentregister vermerkten Angaben in das schweizerische Register für europäische Patente ein.
-Art. 118191
+Art. 118190
 
 B. Veröffentlichungen
 
+186
 187
 188
 189
 190
-191
-
-38
 
 Die Eintragungen im schweizerischen Register für europäische Patente werden vom Institut veröffentlicht.
 
@@ -2590,12 +2616,14 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 
+39
+
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 Art. 119
-Art. 120192
+Art. 120191
 D. Vertretung
 
 Der Bundesrat kann in Verfahren über europäische Patente vor dem
@@ -2603,8 +2631,8 @@ Institut den im europäischen Patentregister eingetragenen Vertreter
 zulassen, wenn Gegenrecht besteht für die Vertretung vor den besonderen Organen des Europäischen Patentamts (Art. 143 des Europäischen Patentübereinkommens).
 
 4. Abschnitt:
-Umwandlung der europäischen Patentanmeldung193
-Art. 121194
+Umwandlung der europäischen Patentanmeldung192
+Art. 121193
 A. Umwandlungsgründe
 
 1 Die
@@ -2630,8 +2658,10 @@ Schweiz zurückgenommen oder zurückgewiesen worden ist.
 
 lich, wenn das europäische Patent aus dem in Absatz 1 Buchstabe c
 genannten Grund widerrufen wird.
-Art. 122195
+Art. 122194
 B. Rechtswirkungen
+
+191
 
 1 Ist
 
@@ -2639,22 +2669,20 @@ der Umwandlungsantrag vorschriftsgemäss gestellt und dem
 Institut rechtzeitig zugestellt worden, so gilt das Patentgesuch als am
 Anmeldetag der europäischen Patentanmeldung eingereicht.
 
-192
-
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+192 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 193 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 194 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-195 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 
-39
+40
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 2 Unterlagen
 
@@ -2664,13 +2692,13 @@ sind, gelten als gleichzeitig beim Institut eingereicht.
 3 Die mit der europäischen Patentanmeldung erworbenen Rechte blei-
 
 ben gewahrt.
-Art. 123196
+Art. 123195
 C. Übersetzung
 
 Ist die Sprache der ursprünglichen Fassung der europäischen Patentanmeldung nicht eine schweizerische Amtssprache, so setzt das Institut
 dem Patentbewerber eine Frist zur Einreichung einer Übersetzung in
 eine schweizerische Amtssprache.
-Art. 124197
+Art. 124196
 
 D. Vorbehalt des
 Europäischen
@@ -2686,8 +2714,8 @@ werden, dass der Schutzbereich erweitert wird.
 
 5. Abschnitt:
 Bestimmungen für den zivilrechtlichen und
-strafrechtlichen Schutz198
-Art. 125199
+strafrechtlichen Schutz197
+Art. 125198
 A. Verbot des
 Doppelschutzes
 I. Vorrang des
@@ -2701,25 +2729,25 @@ Schweiz wirksames europäisches Patent mit gleichem Anmelde- oder
 Prioritätsdatum erteilt worden sind, fällt die Wirkung des schweizerischen Patentes in dem Zeitpunkt dahin, in dem
 a.
 
-196
-
 die Einspruchsfrist gegen das europäische Patent unbenützt
 abgelaufen ist, oder
 
+195
+
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+196 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 197 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 198 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-199 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 
-40
+41
 
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 b.
 
@@ -2728,7 +2756,7 @@ aufrechterhalten worden ist.
 
 2 Artikel 27 gilt sinngemäss.
 
-Art. 126200
+Art. 126199
 II. Vorrang des
 aus der Umwandlung hervorgegangenen
 Patentes
@@ -2740,7 +2768,7 @@ mit gleichem Anmelde- oder Prioritätsdatum erteilt worden sind, fällt
 die Wirkung des ersten Patentes im Zeitpunkt der Erteilung des Patentes für die umgewandelte europäische Patentanmeldung dahin.
 2 Artikel 27 gilt sinngemäss.
 
-Art. 127201
+Art. 127200
 B. Verfahrensregeln
 I. Beschränkung
 des Teilverzichts
@@ -2748,7 +2776,7 @@ des Teilverzichts
 Ein teilweiser Verzicht auf das europäische Patent kann nicht beantragt werden, solange beim Europäischen Patentamt gegen dieses
 Patent ein Einspruch möglich oder über einen Einspruch noch nicht
 rechtskräftig entschieden ist.
-Art. 128202
+Art. 128201
 
 II. Aussetzen
 des Verfahrens
@@ -2758,7 +2786,7 @@ Der Richter kann das Verfahren, insbesondere das Urteil aussetzen,
 wenn die Gültigkeit des europäischen Patentes streitig ist, und eine
 Partei nachweist, dass beim Europäischen Patentamt ein Einspruch
 noch möglich oder über einen Einspruch noch nicht rechtskräftig entschieden ist.
-Art. 129203
+Art. 129202
 
 b. Strafverfahren
 
@@ -2770,33 +2798,33 @@ erhoben oder dem Einspruchsverfahren beigetreten werden kann, eine
 angemessene Frist ansetzen, um Einspruch zu erheben oder dem Einspruchsverfahren beizutreten.
 2 Artikel 86 Absatz 2 gilt sinngemäss.
 
-200
+199
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+200 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 201 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 202 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-203 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 
-41
+42
+
+Erfindungspatente – BG
 
 232.14
 
-Gewerblicher Rechtsschutz
-
 6. Abschnitt:
-Rechtshilfegesuche des Europäischen Patentamtes204
-Art. 130205
+Rechtshilfegesuche des Europäischen Patentamtes203
+Art. 130204
 Vermittlungsstelle
 
 Das Institut nimmt die Rechtshilfegesuche des Europäischen Patentamtes entgegen und leitet sie an die zuständige Behörde weiter.
 
-Sechster Titel: Internationale Patentanmeldungen206
-1. Abschnitt: Anwendbares Recht207
-Art. 131208
+Sechster Titel: Internationale Patentanmeldungen205
+1. Abschnitt: Anwendbares Recht206
+Art. 131207
 Geltungsbereich
 des Gesetzes;
 Verhältnis zum
@@ -2804,9 +2832,9 @@ Zusammenarbeitsvertrag
 
 1 Dieser Titel gilt für internationale Anmeldungen im Sinne des Ver-
 
-trages vom 19. Juni 1970209 über die internationale Zusammenarbeit
+trages vom 19. Juni 1970208 über die internationale Zusammenarbeit
 auf dem Gebiet des Patentwesens (Zusammenarbeitsvertrag), für die
-das Institut Anmelde-, Bestimmungs- oder ausgewähltes Amt ist.210
+das Institut Anmelde-, Bestimmungs- oder ausgewähltes Amt ist.209
 2 Die übrigen Bestimmungen dieses Gesetzes gelten soweit sich aus
 
 dem Zusammenarbeitsvertrag und diesem Titel nichts anderes ergibt.
@@ -2814,15 +2842,13 @@ dem Zusammenarbeitsvertrag und diesem Titel nichts anderes ergibt.
 
 trages geht diesem Gesetz vor.
 
+203
 204
 205
 206
 207
 208
 209
-210
-
-42
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
@@ -2838,18 +2864,20 @@ SR 0.232.141.1
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
-Erfindungspatente – BG
+43
 
 232.14
 
-2. Abschnitt: In der Schweiz eingereichte Anmeldungen211
-Art. 132212
+Gewerblicher Rechtsschutz
+
+2. Abschnitt: In der Schweiz eingereichte Anmeldungen210
+Art. 132211
 A. Anmeldeamt
 
 Das Institut ist Anmeldeamt im Sinne des Artikels 2 des Zusammenarbeitsvertrages für internationale Anmeldungen von Personen, die
 schweizerische Staatsangehörige sind oder in der Schweiz ihren Sitz
 oder Wohnsitz haben.
-Art. 133213
+Art. 133212
 
 B. Verfahren
 
@@ -2866,16 +2894,18 @@ Institut zu bezahlen.
 
 3. Abschnitt:
 Für die Schweiz bestimmte Anmeldungen;
-ausgewähltes Amt214
-Art. 134215
+ausgewähltes Amt213
+Art. 134214
 A. Bestimmungs- und ausgewähltes Amt
 
+210
 211
 212
 213
+
 214
 
-215
+44
 
 Das Institut ist Bestimmungs- und ausgewähltes Amt im Sinne von
 Artikel 2 des Zusammenarbeitsvertrages für internationale Anmeldungen, mit denen der Schutz von Erfindungen in der Schweiz beantragt
@@ -2895,13 +2925,11 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
-43
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
-Art. 135216
+Art. 135215
 B. Wirkungen
 der internationalen
 Anmeldung
@@ -2911,20 +2939,20 @@ Die internationale Anmeldung, für die das Institut Bestimmungsamt
 ist, hat, wenn das Anmeldedatum feststeht, in der Schweiz dieselbe
 Wirkung wie ein bei diesem Institut vorschriftsmässig eingereichtes
 schweizerisches Patentgesuch.
-Art. 136217
+Art. 136216
 
 II. Prioritätsrecht
 
 Das Prioritätsrecht nach Artikel 17 kann für die internationale Anmeldung auch beansprucht werden, wenn die Erstanmeldung in der
 Schweiz oder nur für die Schweiz bewirkt worden ist.
-Art. 137218
+Art. 137217
 
 III. Vorläufiger
 Schutz
 
 Die Artikel 111 und 112 dieses Gesetzes gelten sinngemäss für die
 nach Artikel 21 des Zusammenarbeitsvertrages veröffentlichte internationale Anmeldung, für die das Institut Bestimmungsamt ist.
-Art. 138219
+Art. 138218
 
 C. Formerfordernisse;
 Jahresgebühr
@@ -2952,25 +2980,25 @@ dem Prioritätsdatum. In diesem Falle wird die dritte Jahresgebühr am
 letzten Tag des Monats fällig, in welchem die Frist abläuft, sofern dieser Tag nach dem in Artikel 42 Absätze 1 und 2 genannten Zeitpunkt
 liegt.
 
-216
+215
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1977 2026, 1978 550; BBl 1976 II 1).
-217 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+216 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1977 2026, 1978 550; BBl 1976 II 1).
-218 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
+217 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026, 1978 550; BBl 1976 II 1).
-219 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
+218 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879 2887; BBl 1993 III 706).
 
-44
-
-Erfindungspatente – BG
+45
 
 232.14
 
-Art. 139220
+Gewerblicher Rechtsschutz
+
+Art. 139219
 D. Recherchenbericht
 
 1 Ist die internationale Anmeldung der Vorprüfung unterstellt, so tritt
@@ -2983,7 +3011,7 @@ dung nach Artikel 96 Absatz 2 nicht, so ist die Recherchengebühr für
 die Erstellung eines ergänzenden Berichtes über den Stand der Technik zu bezahlen; sie wird unter den in der Verordnung festgesetzten
 Bedingungen zurückerstattet oder erlassen, falls der Anmelder selbst
 einen solchen Bericht rechtzeitig vorgelegt hat.
-Art. 140221
+Art. 140220
 E. Verbot des
 Doppelschutzes
 
@@ -2995,11 +3023,11 @@ internationalen Anmeldung die Wirkung des Patentes aus der nationalen Anmeldung 
 aus der nationalen Anmeldung die Priorität der internationalen Anmeldung beansprucht ist.
 2 Artikel 27 ist entsprechend anwendbar.
 
-Siebenter Titel:222
-Ergänzende Schutzzertifikate223
+Siebenter Titel:221
+Ergänzende Schutzzertifikate222
 1. Abschnitt:
-Ergänzende Schutzzertifikate für Arzneimittel224
-Art. 140a225
+Ergänzende Schutzzertifikate für Arzneimittel223
+Art. 140a224
 A. Grundsatz
 
 1 Das Institut erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen
@@ -3007,12 +3035,14 @@ A. Grundsatz
 von Arzneimitteln auf Gesuch hin ein ergänzendes Schutzzertifikat
 (Zertifikat).
 
+219
 220
 221
 222
 223
 224
-225
+
+46
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997 2026, 1978 550; BBl 1976 II 1).
@@ -3027,11 +3057,9 @@ Titel eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 199
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363 1366; BBl 1998 1529).
 
-45
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 2 Wirkstoffe
 
@@ -3059,12 +3087,12 @@ Art. 140c
 C. Anspruch
 
 1 Anspruch auf das Zertifikat hat der Patentinhaber.
-2 Je Erzeugnis wird das Zertifikat nur einmal erteilt.226
+2 Je Erzeugnis wird das Zertifikat nur einmal erteilt.225
 3 Reichen jedoch aufgrund unterschiedlicher Patente für das gleiche
 
 Erzeugnis mehrere Patentinhaber ein Gesuch ein und ist noch kein
 Zertifikat erteilt worden, so kann das Zertifikat jedem Gesuchsteller
-erteilt werden.227
+erteilt werden.226
 Art. 140d
 D. Schutzgegenstand und
 Wirkungen
@@ -3090,18 +3118,18 @@ Bundesrat kann bestimmen, dass als erste Genehmigung im
 Sinne von Absatz 1 diejenige im Europäischen Wirtschaftsraum
 (EWR) gilt, falls sie dort früher erteilt wird als in der Schweiz.
 
-226
+225
 
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363 1366; BBl 1998 1529).
-227 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
+226 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363 1366; BBl 1998 1529).
 
-46
+47
 
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
 Art. 140f
 F. Frist für die
@@ -3180,18 +3208,18 @@ Sistierung unterbricht die Laufzeit des Zertifikats nicht.
 
 Sistierung der Genehmigung mit.
 
-47
+48
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 Art. 140k
 K. Nichtigkeit
 
 1 Das Zertifikat ist nichtig, wenn:
 
-a.228 es entgegen Artikel 140b, 140c Absatz 2, 146 Absatz 1 oder
+a.227 es entgegen Artikel 140b, 140c Absatz 2, 146 Absatz 1 oder
 147 Absatz 1 erteilt worden ist;
 b.
 
@@ -3233,7 +3261,7 @@ Recht
 Soweit die Bestimmungen über die Zertifikate keine Regelung enthalten, gelten die Bestimmungen des ersten, zweiten, dritten und fünften
 Titels dieses Gesetzes sinngemäss.
 
-2. Abschnitt:229
+2. Abschnitt:228
 Ergänzende Schutzzertifikate für Pflanzenschutzmittel
 Art. 140n
 1 Das Institut erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen
@@ -3241,21 +3269,21 @@ Art. 140n
 von Pflanzenschutzmitteln auf Gesuch hin ein ergänzendes Schutzzertifikat (Zertifikat).
 2 Die Artikel 140a Absatz 2–140m gelten sinngemäss.
 
-228
+227
 
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363 1366; BBl 1998 1529).
-229 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
+228 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363 1366; BBl 1998 1529).
 
-48
+49
 
 232.14
 
-Erfindungspatente – BG
+Gewerblicher Rechtsschutz
 
-Schlusstitel: Schluss- und Übergangsbestimmungen230
-Art. 141231
+Schlusstitel: Schluss- und Übergangsbestimmungen229
+Art. 141230
 A. Ausführungsmassnahmen
 
 1 Der
@@ -3267,7 +3295,7 @@ Massnahmen.
 
 Prüfungsstellen, der Einspruchsabteilungen und der Beschwerdekammern, über deren Geschäftskreis und Verfahren sowie über Fristen
 und Gebühren.
-Art. 142232
+Art. 142231
 B. Übergang
 vom alten zum
 neuen Recht
@@ -3300,13 +3328,15 @@ gewordenen Gebühren.
 aus der Umwandlung eines Zusatzpatentes hervorgegangene
 Hauptpatent kann längstens bis zum Ablauf von 20 Jahren seit dem
 Datum der Anmeldung des ersten Hauptpatentes dauern.
-Art. 143233
+Art. 143232
 
 II. Patentgesuche 1 Die beim Inkrafttreten dieses Gesetzes hängigen Patentgesuche
 a. Grundsatz
 unterstehen von diesem Zeitpunkt an dem neuen Recht.
 und Ausnahmen
 2 Jedoch richten sich weiterhin nach altem Recht:
+
+229
 
 a.
 
@@ -3321,22 +3351,20 @@ c.
 die Patentfähigkeit, wenn die Voraussetzungen dafür nach
 altem Recht günstiger sind;
 
-230
-
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
+(AS 1977 1997 2026; BBl 1976 II 1).
+230 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 231 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
 232 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997 2026; BBl 1976 II 1).
-233 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
-(AS 1977 1997 2026; BBl 1976 II 1).
 
-49
+50
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente – BG
 
 d.
 
@@ -3347,9 +3375,9 @@ Patentansprüche für Verfahren zur Herstellung von chemischen Stoffen und zur H
 werden die Recherchengebühr und die Prüfungsgebühr nicht erhoben.
 4 Das
 
-Prioritätsrecht nach Artikel 17 Absatz 1ter kann auch beansprucht werden, wenn die Erstanmeldung beim Inkrafttreten der Änderung vom 3. Februar 1995234 dieses Gesetzes nicht mehr hängig ist.235
+Prioritätsrecht nach Artikel 17 Absatz 1ter kann auch beansprucht werden, wenn die Erstanmeldung beim Inkrafttreten der Änderung vom 3. Februar 1995233 dieses Gesetzes nicht mehr hängig ist.234
 
-Art. 144236
+Art. 144235
 b. Bisher nicht
 patentierbare
 Erfindungen
@@ -3363,13 +3391,13 @@ des Anmeldedatums auf diesen Zeitpunkt aufrechterhalten werden.
 
 ursprüngliche Anmelde- oder Prioritätsdatum bleibt jedoch
 massgebend für die Bestimmung des Vorrangs im Sinne von Artikel 7a.
-Art. 145237
+Art. 145236
 
 III. Zivilrechtliche Verantwortlichkeit
 
 Die zivilrechtliche Verantwortlichkeit richtet sich nach den zur Zeit
 der Handlung geltenden Bestimmungen.
-Art. 146238
+Art. 146237
 
 C. Ergänzende
 Schutzzertifikate
@@ -3380,7 +3408,7 @@ vor dem Inkrafttreten
 1 Das
 
 ergänzende Schutzzertifikat kann für jedes Erzeugnis erteilt
-werden, das beim Inkrafttreten der Änderung vom 9. Oktober 1998239
+werden, das beim Inkrafttreten der Änderung vom 9. Oktober 1998238
 dieses Gesetzes durch ein Patent geschützt ist und für das die Genehmigung für das Inverkehrbringen gemäss Artikel 140b nach dem
 1. Januar 1985 erteilt wurde.
 2 Das Gesuch um Erteilung des Zertifikats ist innerhalb von sechs
@@ -3389,15 +3417,13 @@ Monaten nach dem Inkrafttreten der Änderung vom 9. Oktober 1998
 dieses Gesetzes einzureichen. Wird die Frist nicht eingehalten, so
 weist das Institut das Gesuch zurück.
 
+233
 234
 235
 236
 237
+
 238
-
-239
-
-50
 
 AS 1995 2879
 Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
@@ -3411,18 +3437,20 @@ BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft sei
 1. Mai 1999 (AS 1999 1363 1366; BBl 1998 1529).
 AS 1999 1363
 
-Erfindungspatente – BG
+51
 
 232.14
 
-Art. 147240
+Gewerblicher Rechtsschutz
+
+Art. 147239
 II. Erloschene
 Patente
 
 1 Zertifikate werden auch aufgrund von Patenten erteilt, die zwischen
 
 dem 8. Februar 1997 und dem Inkrafttreten der Änderung vom
-9. Oktober 1998241 dieses Gesetzes nach Ablauf der Höchstdauer erloschen sind.
+9. Oktober 1998240 dieses Gesetzes nach Ablauf der Höchstdauer erloschen sind.
 2 Die Schutzdauer des Zertifikats berechnet sich nach Artikel 140e;
 seine Wirkungen beginnen jedoch erst mit der Veröffentlichung des
 Gesuchs um Erteilung des Zertifikats.
@@ -3433,23 +3461,17 @@ die Frist nicht eingehalten, so weist das Institut das Gesuch zurück.
 
 zwischen dem Erlöschen des Patentes und der Veröffentlichung des
 Gesuchs.
-Datum des Inkrafttretens: 1. Januar 1956242
+Datum des Inkrafttretens: 1. Januar 1956241
 Art. 89 Abs. 2, 90 Abs. 2 und 3, 91 Abs. 2 und 3, 96 Abs. 1 und 3, 101 Abs. 1,
-105 Abs. 3: 1. Oktober 1959243
+105 Abs. 3: 1. Oktober 1959242
 
-240
+239
 
 Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 2879 2887;
 BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit
 1. Mai 1999 (AS 1999 1363 1366; BBl 1998 1529).
-241 AS 1999 1363; BBl 1998 1529
-242 BRB vom 18. Okt. 1955 (AS 1955 906)
-243 BRB vom 8. Sept. 1959 (AS 1959 861).
-
-51
-
-232.14
+240 AS 1999 1363; BBl 1998 1529
+241 BRB vom 18. Okt. 1955 (AS 1955 906)
+242 BRB vom 8. Sept. 1959 (AS 1959 861).
 
 52
-
-Gewerblicher Rechtsschutz
