@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "VIII A/214/2"
-title: "Reglement für die Assistenzärzte am Kantonsspital"
+title: "Personalreglement für die Assistenzärzte am Kantonsspital Glarus"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/33855/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/33856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6878"
 format: "pdf"
 ---
@@ -14,271 +14,214 @@ Kanton Glarus
 
 VIII A/214/2
 
-Reglement für die Assistenzärzte am Kantonsspital
-(Erlassen von der Spitalleitung am 25. April 2001)
-(Genehmigt vom Regierungsrat am 23. Oktober 2001)
+Personalreglement für die Assistenzärzte am Kantonsspital Glarus
+(Erlassen von der Spitalleitung am 6. Oktober 2004)
+(Genehmigt vom Regierungsrat am 14. Dezember 2004)
 
-I. Grundlagen
+I. Geltungsbereich
 Art. 1
-Soweit in diesem Reglement nicht ausdrücklich anderes festgehalten wird,
-gelten folgende Rechtserlasse:
-a. Es gilt das öffentliche Recht entsprechend der Anstellung in einem
-öffentlich-rechtlichen Arbeitsverhältnis zum Kanton (Verordnung über die
-Organisation des Kantonsspitals)1);
-b. Personalreglement für das nichtärztliche Personal des Kantonsspitals2);
-c. Verordnung über die Besoldungen der Staatsbediensteten3);
-d. Reglement über Pikettdienst am Kantonsspital;
-e. Weiterbildungsordnung der Vereinigung Schweizer Aerzte für das jeweilige Fachgebiet.
+Das Personalreglement für Assistenzärzte regelt das Anstellungsverhältnis
+der Assistenzärzte mit dem Kantonsspital Glarus. Gemeint sind Assistenzärzte männlichen und weiblichen Geschlechts, sofern nicht ausdrücklich nur
+ein Geschlecht erwähnt wird.
 
-II. Geltungsbereich
+II. Anstellungsverhältnis
 Art. 2
-Das vorliegende Reglement gilt für die ärztlichen Arbeitnehmer, die in einem
-Anstellungsverhältnis als Assistenzarzt oder Oberarzt iv (Assistenzarzt mit
-vermehrter Verantwortung) zum Kantonsspital (Arbeitgeber) stehen.
+Auf die Anstellung als Assistenzarzt am Kantonsspital Glarus ist öffentliches
+Recht anwendbar (Verordnung über die Organisation des Kantonsspitals)1).
 
-III. Definitionen
+III. Grundlagen
 Art. 3
-Zeiten/Tage
-Tagesarbeitszeit:
-Nachtarbeitszeit:
-Werktage:
-Wochenendtage:
-Feiertage:
+1 Das Personalreglement für Assistenzärzte beruht bei Erlass auf folgenden
+Grundlagen:
+– Arbeitsgesetz vom 13. März 1964 (aufgrund der Änderung vom 22. März
+2002), ArG;
+– Verordnung 1 zum Arbeitsgesetz vom 10. Mai 2000 (aufgrund der Änderung vom 7. April 2004), ArGV 1;
+– Verordnung 2 zum Arbeitsgesetz vom 10. Mai 2000, ArGV 2;
+– Verordnung 3 zum Arbeitsgesetz vom 18. August 1993, ArGV 3;
+– Verordnung über die Organisation des Kantonsspitals vom 25. September
+1996;
+– Personalreglement des Kantonsspitals Glarus vom 25. April 2001;2)
+– Weiterbildungsordnung der FMH für das betreffende Fachgebiet in ihrer
+neuesten Version (WBO).
+2
+Sofern die aufgeführten Erlasse abweichende Bestimmungen zulassen und
+das vorliegende Personalreglement davon Gebrauch macht, gehen diese
+abweichenden Bestimmungen vor. Wenn das vorliegende Reglement keine
+andere Bestimmung enthält, so kommen die obigen Erlasse zur Anwendung.
+Ebenso, wenn auf einen dieser Erlasse ausdrücklich verwiesen wird.
 
-6.00 – 20.00 Uhr,
-20.00 – 6.00 Uhr,
-von Montag 0.00 bis Freitag 24.00 Uhr,
-Samstag 0.00 bis Sonntag 24.00 Uhr,
-gesetzliche Feiertage von 0.00 bis 24.00 Uhr.
-
-Art. 4
-Arbeitszeiten
-1
-
-Reguläre Arbeitszeit: Arbeit im Rahmen der reglementierten Wochenarbeitszeit an regulären Wochentagen (Montag bis Freitag exkl. gesetzliche
-Feiertage).
 1) GS VIII A/211/1
 2)
 
-Personalreglement des Kantonsspitals, GS VIII A/214/3
+GS VIII A/214/3
 
-3) GS II C/2/1
-
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 1
 
 VIII A/214/2
 
-Assistenzärzte – R
+Assistenzärzte Kantonsspital – R
 
-2 Arbeitszeit nachts: im Rahmen des Nachtarztsystems gemäss der regle-
+IV. Definitionen
+Art. 4
+Die Arbeiten während der folgenden Zeiten gelten als:
+– Tagesarbeit:
+06.00 – 20.00 Uhr
+– Abendarbeit:
+20.00 – 23.00 Uhr
+– Nachtarbeit:
+23.00 – 06.00 Uhr
+– Sonntagsarbeit: von Samstag 23.00 bis Sonntag 23.00 Uhr
+– Feiertagsarbeit: an den gesetzlichen Feiertagen und den zusätzlichen
+dienstfreien Tagen gemäss der Regelung für das Staatspersonal des Kantons Glarus (ab 23.00 Uhr des Vortages
+bis 23.00 Uhr des Feiertages)
 
-mentierten Wochenarbeitszeit.
-3
-Präsenzzeit: Als Präsenzzeit gilt eine ungestörte, durchgehende Ruhezeit
-von vier Stunden während der Nachtarbeitszeit, die im Hause verbracht
-wird.
-4
-Pikettzeit: Als Pikettzeit gilt die Verfügbarkeit des Arbeitnehmers für den
-Arbeitgeber, welche zu Hause verbracht wird. Arbeitsleistungen während
-der Pikettdienstzeit gelten als Arbeitszeit. Die Pikettdienstleistungen sind
-entschädigungspflichtig. Der Arbeitgeber stellt die notwendigen Kommunikationsmittel zur Verfügung.
-5
-Der Klinikchef legt den Zeitrahmen für die Verfügbarkeit im Hause in einer
-internen Weisung fest.
-
-IV. Nachtarztsystem
+V. Arbeitszeit
 Art. 5
-Die Kliniken mit einem Notfalldienst wenden das Nachtarztsystem an. Beim
-Nachtarztsystem gilt die Nachtarbeitszeit als Normalarbeitszeit mit Dienstzulage gemäss Reglement über die Dienstzulagen des Kantonsspitals.
+Sollarbeitszeit:
 
-V. Arbeitszeiten
+Die Sollarbeitszeit beträgt für die Assistenzärzte 50
+Stunden je Woche.
+Höchstarbeitszeit: Die wöchentliche Höchstarbeitszeit beträgt 50 Stunden,
+verteilt auf 51⁄2 Arbeitstage. Im Einverständnis mit dem
+Assistenzarzt umfasst die Arbeitswoche sechs Arbeitstage, wobei die freien Halbtage aber nur für längstens vier
+Wochen zusammengelegt werden dürfen (Art. 16 ArGV 1).
+Überzeit:
+Überzeit ist die ausnahmsweise Überschreitung der
+wöchentlichen Höchstarbeitszeit von 50 Stunden, insbesondere wegen Dringlichkeit der Arbeit oder bei ausserordentlichem Arbeitsanfall (Art. 12 ArG).
 Art. 6
-Sollarbeitszeit
-1 Die Sollarbeitszeit beträgt für die Assistenzärzte 50 Stunden pro Woche
-inkl. einer Weiterbildungszeit von acht Stunden.
-2
-Die Sollarbeitszeit ist Grundlage für den Plus-/Minus-Saldo.
-3
-Der Saldo wird quartalsweise erstellt.
-4
-Bei Plussaldo sind folgende Abgeltungen nach Priorität festgelegt:
-a. Kompensation, wobei die Kompensation vom Klinikchef angeordnet werden muss. Die Aufrechterhaltung des betrieblichen Ablaufes hat dabei
-absolute Priorität. Ein Kompensationstag entspricht zehn Arbeitsstunden.
-b. Auszahlung des Plussaldos, falls die zeitliche Kompensation aus betrieblichen Gründen nicht möglich ist.
-5 Vortrag des Plussaldos auf das nächste Quartal bei Minussaldo: Der Klinikchef sorgt dafür, dass der Minussaldo im nächsten Quartal ausgeglichen
-wird. Bei Minussaldo ist deshalb ein Vortrag auf das nächste Quartal zulässig.
+Jeder Assistenzarzt erfasst seine Arbeitszeit gemäss Vorgabe der Verwaltung
+in einem Verzeichnis, welches den Anforderungen gemäss Artikel 73 ArGV 1
+entspricht.
 Art. 7
-Maximale Arbeitszeit
-Die maximale Arbeitszeit beträgt 55 Stunden pro Woche.
+Die Arbeitsstunden werden unter Berücksichtigung der arbeitsrechtlichen
+Vorschriften für Assistenzärzte monatlich überprüft. Bei Abweichungen wird
+der Arbeitnehmer informiert und die sich daraus ergebenden Massnahmen
+besprochen.
+Art. 8
+Die Kompensation der Überzeit mit Freizeit von gleicher Dauer kann vom
+vorgesetzten Klinikleiter in Absprache mit dem Assistenzarzt festgelegt
+werden. Ist dies aus betrieblichen Gründen nicht möglich, kann die finanzielle Kompensation vorgesehen werden. Dabei ist ein Lohnzuschlag von 25
+Prozent auszurichten.
 2
 
-Assistenzärzte – R
+Assistenzärzte Kantonsspital – R
 
 VIII A/214/2
 
-Art. 8
-Präsenzzeit
-Die Präsenzzeit darf zehn Stunden über die Sollarbeitszeit von 50 Stunden
-pro Woche nicht übersteigen. Die Präsenzzeit gilt nicht als Arbeitszeit, wenn
-folgende Kriterien erfüllt sind:
-a. ungestörte Ruhe von mindestens vier Stunden während der Nachtarbeitszeit;
-b. die Präsenzzeit bereits zehn Stunden über der Sollarbeitszeit von 50
-Stunden liegt.
 Art. 9
-Einsatzzeit
-1
-Die Einsatzzeit (= Schichtlänge) beträgt maximal 24 Stunden plus eine
-Stunde Uebergabe.
-2 Anschliessend ist eine Freizeit von mindestens 23 Stunden zu gewähren.
-
+Der Schwangerschaftsurlaub der Assistenzärztinnen dauert insgesamt 14
+Wochen analog der Bestimmung für das übrige Personal des Kantonsspitals
+(Art. 37 Personalreglement).
 Art. 10
-Pause
-Pro Arbeitstag gelten maximal 20 Minuten Pause als Arbeitszeit. Die
-Essenszeit von maximal 30 Minuten gilt nur für den Assistenzarzt, der den
-Dienstsucher auf sich trägt, als Arbeitszeit. Kann der Betrieb keine ungestörte Mittagspause gewährleisten, so ist sie als Arbeitszeit zu erfassen.
+Die Kliniken des Kantonsspitals Glarus mit einem Notfalldienst wenden unter
+Berücksichtigung der gesetzlichen Vorschriften das Nachtarztsystem an.
 
 VI. Arbeitspflicht
 Art. 11
-Grundsatz
-Der Assistenzarzt hat die ihm zugewiesene Arbeit gewissenhaft, speditiv
-und unter Beachtung der Wirtschaftlichkeit auszuführen.
+Der Assistenzarzt hat die ihm zugewiesene Arbeit gewissenhaft, speditiv und
+unter Beachtung der Wirtschaftlichkeit auszuführen.
 Art. 12
-Effizienz
-Der Klinikchef kann Leistungsstandards vorgeben, die auf die zeitliche und
-wirtschaftliche Effizienz der Arbeitsverrichtung ausgerichtet sind.
+Die Klinikleiter können Leistungsstandards vorgeben, die auf die zeitliche
+und wirtschaftliche Effizienz der Arbeitsverrichtung ausgerichtet sind.
 Art. 13
-Private Arbeiten
-Während der Arbeitszeit ist die Erledigung privater Arbeiten nicht gestattet
-(siehe Art. 8 Personalreglement des Kantonsspitals).
-1. 7. 2002 – 27
+Während der Arbeitszeit ist die Erledigung privater Arbeiten nicht gestattet.
+
+VII. Pausen, Ruhezeit und Ruhetage
+Art. 14
+Die Dauer der Pausen richtet sich nach Artikel 15 des ArG. Pausen gelten
+nicht als Arbeitszeit, ausser der Assistenzarzt muss sich für allfällige Arbeitseinsätze im Spital abrufbereit halten.
+Art. 15
+Die tägliche Ruhezeit beträgt mindestens elf aufeinanderfolgende Stunden
+(Art. 15 a ArG). Sie darf jedoch auf neun Stunden herabgesetzt werden, sofern
+sie im Durchschnitt von zwei Wochen zwölf Stunden beträgt (Art. 9 und 15
+ArGV 2).
+Art. 16
+Im Kalenderjahr sind mindestens zwölf freie Sonntage zu gewähren. Sie können unregelmässig auf das Jahr verteilt werden. In den Wochen ohne freien
+Sonntag ist jedoch im Anschluss an die tägliche Ruhezeit eine wöchentliche
+Ruhezeit von 36 aufeinanderfolgenden Stunden zu gewähren (Art. 12 Abs. 2
+und 15 ArGV 2).
+7. 5. 2006 – 30/31
 
 3
 
 VIII A/214/2
 
-Assistenzärzte – R
+Assistenzärzte Kantonsspital – R
 
-VII. Ruhetage
-Art. 14
-1
-
-Der Assistenzarzt hat grundsätzlich Anspruch auf 24 Ruhetage/Quartal,
-wovon möglichst sechs, mindestens aber vier auf Wochenendtage fallen
-müssen.
-2 Die Ruhetage müssen vom Klinikchef angeordnet werden.
-3 Die Saldierung der Ruhetage erfolgt quartalsweise.
-
-VIII. Ferientage
-Art. 15
-Der Assistenzarzt hat Anspruch auf 20 Arbeitstage Ferien. Der Arbeitgeber
-kann den Ferienbezug für maximal zehn Tage anordnen, falls es für die Aufrechterhaltung des Betriebes notwendig ist.
+VIII. Ferien
+Art. 17
+Der Assistenzarzt hat bei 100-prozentiger Anstellung Anspruch auf 20
+Arbeitstage Ferien. Der Arbeitgeber kann den Ferienbezug für maximal zehn
+Tage anordnen, falls es für die Aufrechterhaltung des Betriebes notwendig
+ist.
 
 IX. Weiterbildung
-Art. 16
-1 Der Assistenzarzt hat Anspruch auf Weiterbildung. Der Anspruch richtet
-
-sich dabei nach der Weiterbildungsordnung der Vereinigung Schweizer
-Aerzte für das jeweilige Fachgebiet.
-2
-Die Arbeitszeit und die Zulassungsgebühren gehen zu Lasten des Arbeitgebers. Reisespesen, Unterkunft und Verpflegung gehen zu Lasten des
-Assistenzarztes.
-3 Darüber hinaus besteht kein reglementierter Anspruch.
-
-X. Kompensation
-Art. 17
-Zeitkompensation
-1 Die Kompensationsberechtigung ergibt sich aus der quartalsweisen Sal-
-
-dierung der Soll-Arbeitszeit mit der Ist-Arbeitszeit.
-2 Die Zeitkompensation erfolgt im Verhältnis 1: 1.
-3 Die Zeitkompensation hat, sofern es die betrieblichen Umstände erlauben,
-im nachfolgenden Quartal zu erfolgen. Dabei wird der Plussaldo auf das
-nächste Quartal vorgetragen. Kann die Zeitkompensation nicht oder nur
-unvollständig nach sechs Monaten kompensiert werden, besteht der
-Anspruch auf finanzielle Entgeltung der Ueberstunden.
 Art. 18
-Finanzielle Abgeltung
-1 Die finanzielle Abgeltung von Ueberstunden erfolgt halbjährlich, das heisst
-frühestens nach sechs Monaten.
+Die Weiterbildungszeit gilt als Arbeitszeit (pro Tag Abwesenheit max. 9,09
+Std.), sofern die Weiterbildung durch die Weiterbildungsordnung (WBO) der
+FMH für die jeweilige Ausbildungsrichtung festgelegt ist. Das Kantonsspital
+übernimmt in diesem Falle auch die Kongress- und Kursgebühren. Spesen
+für Reise und Unterkunft gehen zu Lasten des Arbeitnehmers. Weiterbildungen, die über die Anforderungen der WBO hinausgehen, gelten nicht als
+Arbeitszeit. Kongress- und Kursgebühren werden in diesem Falle vom Kantonsspital nicht übernommen.
+Art. 19
+Ausserhalb der WBO kann der vorgesetzte Klinikleiter einem Assistenzarzt
+nach freiem Ermessen aus dem Klinikpool einen Beitrag an Kongress- und
+Kurskosten gewähren. Die Teilnahme an solchen Kongressen oder Kursen
+gilt nicht als Arbeitszeit.
 
+X. Besoldung
+Art. 20
+Die Besoldung richtet sich nach der Verordnung über die Besoldungen der
+Angestellten (Besoldungsverordnung). Auf weitere Entschädigungen als den
+reglementarischen Lohn besteht kein Anspruch.
+
+XI. Zulagen
+Art. 21
+Für Nacht-, Sonntags-, Feiertags- und Pikettdienste gelten ausschliesslich
+die arbeitsgesetzlichen Bestimmungen (Art. 38 Personalreglement kommt
+für die Assistenzärzte nicht zur Anwendung).
+
+XII. Leistungsprämie
+Art. 22
+Am Ende jedes Jahres nimmt der vorgesetzte Klinikleiter eine Gesamtbeurteilung jedes ihm unterstellten Assistenzarztes, insbesondere seiner
 4
 
-Assistenzärzte – R
+Assistenzärzte Kantonsspital – R
 
 VIII A/214/2
 
-2 Die Barvergütung entspricht dem bei einer wöchentlichen Arbeitszeit von
-
-50 Stunden auf eine Stunde umgerechneten Bruttogehalt ohne Sozialzulagen.
-Art. 19
-Pikettdienst
-Die Pikettdienstzulage richtet sich nach dem Reglement über die Dienstzulagen des Kantonsspitals. Bei Arbeitseinsatz während der Pikettdienstzeit
-wird eine halbe Stunde Wegzeit als Arbeitszeit gewertet.
-
-XI. Arbeitszeiterfassung
-Art. 20
-Weisungen
-Der Assistenzarzt erfasst seine Arbeitszeit nach den Weisungen des Kantonsspitals.
-Art. 21
-Kontrolle
-1
-
-Die Arbeitszeiterfassung ist monatlich durch den Klinikchef zu kontrollieren
-und zu visieren.
-2
-Wird die Arbeitszeiterfassung nicht korrekt durchgeführt, oder ist sie nicht
-durch den Klinikchef visiert, so wird sie als nichtig angesehen und es leiten
-sich daraus keine rechtlichen Ansprüche ab.
-
-XII. Besoldung
-Art. 22
-Besoldungsverordnung
-Die Besoldung richtet sich nach der Verordnung über die Besoldungen der
-Staatsbediensteten.
-Art. 23
-Zusätzliche Einkommen
-Es besteht kein reglementierter Anspruch auf zusätzliche Einnahmen.
+Leistung und Einsatzbereitschaft, vor. Er kann der Spitalleitung eine Leistungsprämie vorschlagen, die dem Assistenzarzt im darauf folgenden Januar
+ausbezahlt wird.
 
 XIII. Privatärztliche Tätigkeit
-Art. 24
-Es ist dem Assistenzarzt nicht gestattet, eine privatärztliche Tätigkeit am
-Kantonsspital auszuüben oder für ärztliche Leistungen Rechnung zu stellen.
-1. 7. 2002 – 27
-
-5
-
-VIII A/214/2
-
-Assistenzärzte – R
+Art. 23
+Es ist dem Assistenzarzt nicht gestattet, eine Nebentätigkeit auszuüben. Insbesondere ist es ihm nicht gestattet, am Kantonsspital Glarus oder
+anderswo eine privatärztliche Tätigkeit auszuüben. Auch ist es ihm nicht
+gestattet, für irgendwelche während der Dauer der Anstellung am Kantonsspital Glarus erbrachten ärztlichen Leistungen Rechnung zu stellen.
 
 XIV. Schutz persönlicher Daten
-Art. 25
-Der Assistenzarzt ist verpflichtet, die Bestimmungen des Datenschutzgesetzes1) einzuhalten.
+Art. 24
+Der Assistenzarzt des Kantonsspitals Glarus ist verpflichtet, die Bestimmungen des Datenschutzgesetzes einzuhalten.
 
 XV. Schweigepflicht
-Art. 26
-Jeder Assistenzarzt untersteht dem Amts- und Berufsgeheimnis unter
-Anwendung des Strafgesetzbuches (siehe Art. 12 Personalreglement des
-Kantonsspitals).
+Art. 25
+Der Assistenzarzt untersteht dem Amts- und Berufsgeheimnis.
 
 XVI. Dienstaustritt
-Art. 27
-Bezug von Guthaben
-Vor Dienstaustritt sind sämtliche Guthaben aus Ueberzeit und Ferien zu beziehen. Eventuelle finanzielle Kompensationen sind spätestens 30 Tage nach
-Dienstaustritt geltend zu machen.
-Art. 28
-Schlussabrechnung
-Mit der Schlussabrechnung der Verwaltung nach dem Dienstaustritt erlöschen sämtliche Kompensationsforderungen an das Kantonsspital.
+Art. 26
+Vor Dienstaustritt sind sämtliche Ferien zu beziehen und die Überzeit zu
+kompensieren. Ist dies nicht möglich, so sind die finanziellen Abgeltungen
+innerhalb von 30 Tagen nach Dienstaustritt geltend zu machen. Analoges
+gilt auch für allfällige andere Ansprüche aus dem Dienstverhältnis.
 
 XVII. Schlussbestimmungen
-Art. 29
-Dieses Reglement tritt auf den 1. Januar 2002 nach Genehmigung durch den
-Regierungsrat in Kraft.
+Art. 27
+Dieses Reglement ersetzt das Reglement vom 25. April 2001 und tritt nach
+Genehmigung durch den Regierungsrat des Kantons Glarus am 1. Januar
+2005 in Kraft.
 
-1)
+7. 5. 2006 – 30/31
 
-6
-
-GS I F/1
+5
