@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030501-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFE
 concernant le montant des aides pour les produits laitiers
 et les dispositions relatives au beurre et à l’importation
 de poudre de lait entier
-du 7 décembre 1998 (Etat le 20 mai 2003)
+du 7 décembre 1998 (Etat le 25 novembre 2003)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 concernant le prix-cible,
@@ -27,7 +27,6 @@ vu l’art. 4, al. 2, de l’ordonnance du 7 décembre 1998 sur l’importation 
 et de produits laitiers, d’huiles et de graisses comestibles, ainsi que de caséines
 et de caséinates3 (OILHGC),
 arrête:
-
 Art. 14
 
 Montant des aides
@@ -36,8 +35,8 @@ Montant des aides
 
 pays et celui des aides à l’exportation de fromage sont fixés dans l’annexe.
 2 L’aide à l’exportation de produits laitiers visés à l’art. 12, al. 1, let. b, OSL s’élève,
-à 31 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine (73 g).
 
+à 31 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine (73 g).
 Art. 2
 
 Procédés de fabrication des mélanges de beurre
@@ -57,14 +56,14 @@ selon le procédé direct.
 garantir l’homogénéité et une répartition suffisante de l’eau. Les procédés et les installations utilisés doivent permettre d’obtenir du beurre parfaitement sec (contrôle au
 moyen de papier indicateur). Le beurre ne peut être moulé sans avoir été remalaxé.
 
+RO 1999 1220
 1
-2
-3
-4
-
 RS 916.350.2
+2
 RS 916.350.3
+3
 RS 916.355.1
+4
 Nouvelle teneur selon le ch. I de l’O du DFE du 21 déc. 2001, en vigueur depuis le
 1er mai 2002 (RO 2002 1100).
 
@@ -124,7 +123,9 @@ b.
 la production, avec du lait suisse, de poudre de lait entier et de lait concentré
 destinés à être transformés dans l’entreprise de l’importateur.
 
-5 L’achat ou la production de poudre de lait entier et de lait concentré ne sont considérés comme prestation en faveur de la production suisse que s’ils ne sont pas antérieurs de plus de 18 mois à l’importation.
+5 L’achat ou la production de poudre de lait entier et de lait concentré ne sont consi-
+
+dérés comme prestation en faveur de la production suisse que s’ils ne sont pas antérieurs de plus de 18 mois à l’importation.
 6 Si l’importateur renonce expressément à importer de la poudre de lait entier, il ne
 
 peut pas faire valoir comme prestations en faveur de la production suisse les quantités de poudre de lait entier suisse achetées ou produites pendant la période où il a
@@ -212,6 +213,10 @@ Matière grasse du lait contenue dans les glaces
 
 1.5
 
+5
+
+4
+
 Lait écrémé
 – affouragé à l’état frais
 – succédanés du lait
@@ -229,14 +234,6 @@ Poudre de lait entier et lait concentré
 (lait concentré art. 16, al. 4, de l’ordonnance
 concernant la réorganisation du marché laitier)
 
-2
-
-Aides à l’exportation
-
-2.1
-
-Fromages exportés vers l’UE
-
 0.08
 0.08
 0.88
@@ -248,21 +245,7 @@ Fromages exportés vers l’UE
 
 0.80
 
-Numéros du tarif
-
-– emmental
-– emmental
-5
-
-4
-
-ex 0406.9099
-ex 0406.9099
-
-0.45
-–.–– dès 1.10.2003
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 9 mai 2003 (RO 2003 1144).
+Nouvelle teneur selon le ch. I de l’O du DFE du 17 nov. 2003 (RO 2003 4071).
 
 916.350.21
 
@@ -270,19 +253,32 @@ Montant des aides pour les produits laitiers
 
 Dénomination du produit
 
-– sbrinz
-– fromage à pâte molle
-2.2
+2
+
+Aides à l’exportation
+
+2.1
+
+Fromages exportés vers l’UE
 
 Aide
 en fr./kg
 à partir du 1er mai 2003
 
+Numéros du tarif6
+
+– emmental
+– emmental
+– sbrinz
+– fromage à pâte molle
+2.2
+
+6
+
+ex 0406.9099
+ex 0406.9099
 ex 0406.9099
 0406.4029, 9019
-
-1.00
-0.60
 
 Fromages exportés vers d’autres pays
 – emmental
@@ -306,6 +302,10 @@ ex 0406.9099
 – autres fromages
 0406.4089, 9099
 
+0.45
+–.–– dès 1.10.2003
+1.00
+0.60
 2.30
 2.30
 1.50
@@ -316,6 +316,8 @@ ex 0406.9099
 1.10
 1.10
 1.10
+
+RS 632.10 annexe
 
 5
 
