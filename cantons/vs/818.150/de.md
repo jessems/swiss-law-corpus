@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "818.150"
 title: "Ausführungsreglement zum Gesetz über die Schaffung eines kantonalen Fonds für die Tuberkulosebekämpfung"
 lang: "de"
-version: "1990-02-14"
-source: "https://www.lexfind.ch/tolv/93556/de"
+version: "1990-12-14"
+source: "https://www.lexfind.ch/tolv/93557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18600"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ausführungsreglement
 zum Gesetz über die Schaffung eines kantonalen
 Fonds für die Tuberkulosebekämpfung
 vom 15. März 1951
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 6, 8 und 11 des Gesetzes vom 18. November 1950 über
 die Schaffung eines kantonalen Fonds für die Tuberkulosebekämpfung;
@@ -61,13 +61,13 @@ von Fr. 1500.–.............................................
 
 818.150
 -2Bescheinigungen und Ausweise der Staatskanzlei:
-Beglaubigung von Zivilstandsakten......................................................
-Beglaubigung von Unterschriften .........................................................
+Beglaubigung von Zivilstandsakten.....................................................
+Beglaubigung von Unterschriften ........................................................
 Beglaubigung der Übereinstimmung von Schriftstücken
-pro Seite (max. Gebühr Fr. 5.—)..........................................................
+pro Seite (max. Gebühr Fr. 5.—) .........................................................
 Heimatscheine
 ....................................................................
-Bescheinigung der Zuständigkeit ..........................................................
+Bescheinigung der Zuständigkeit .........................................................
 Andere Bescheinigungen ....................................................................
 
 0,50
@@ -114,23 +114,23 @@ von Fr.
 4.—
 5.—
 
-Patente für den Verkauf geistiger Getränke ..........................................
+Patente für den Verkauf geistiger Getränke .........................................
 Hausierpatente
 ....................................................................
-Patente für Handelsreisende....................................................................
+Patente für Handelsreisende ...................................................................
 Patente für Viehhandel
 ....................................................................
 Jagd- und Fischereipatente ....................................................................
-Fahrbewilligung für Motorfahrzeuge ......................................................
-Verkehrsbewilligung für Velo mit Hilfsmotor.........................................
+Fahrbewilligung für Motorfahrzeuge .....................................................
+Verkehrsbewilligung für Velo mit Hilfsmotor .......................................
 Verkehrsbewilligung für Motorfahrzeuge:
 bis zu 6 HP.......................................................
 von 6 bis l2 HP.................................................
 von 12 bis 20 HP..............................................
 über 20 HP ......................................................
-Verkehrsbewilligung für Fahrräder..........................................................
-Reisepässe, Aufenthalts- und Niederlassungsbewilligungen...................
-Bewilligungen für Tombolen und Lotterien ............................................
+Verkehrsbewilligung für Fahrräder ........................................................
+Reisepässe, Aufenthalts- und Niederlassungsbewilligungen .................
+Bewilligungen für Tombolen und Lotterien ...........................................
 
 2.—
 2.—
@@ -173,41 +173,16 @@ bis Fr.
 
 818.150
 -3von Fr. 200 001.– bis Fr. 300 000.– .............................. 15.—
-von Fr. 300 001.– und mehr............................................ 20.—
+von Fr. 300 001.– und mehr ........................................... 20.—
 Alle der Einregistrierung unterworfenen Akten ohne bestimmten
 Vertragswert
 .............................................. 1.—
 Provisorische Einregistrierungen ........................................................... 0,50
 Gebührenpflichtige Amtshandlungen des Grundbuchamtes
-die nicht schon der Einregistrierung unterworfen sind............................ 0,50
-Sitzungen des Gemeinderichters ............................................................ 0,50
-Sitzungen anderer Gerichtsbehörden....................................................... 1.—
+die nicht schon der Einregistrierung unterworfen sind........................... 0,50
 Gebührenpflichtige Entscheide und Urteile der Gerichtsbehörden:
-Streitwert
-bis Fr. 5000–.................................................................. 2.—
-von Fr.
-5001.–
-bis Fr.
-20 000.–............ 3.—
-von Fr.
-20 001.–
-bis Fr.
-50 000.–............ 4.—
-von Fr.
-50 001.–
-bis Fr. 100 000.–............ 5.—
-von Fr.
-100 001.–
-bis Fr. 200 000.–............ 10.—
-von Fr.
-200 001.–
-bis Fr. 300 000.–............ 15.—
-von Fr.
-300 001.–
-und mehr
-............ 20.—
-Gebührenpflichtige Entscheide und Urteile der Gerichtsbehörden
-ohne bestimmten Streitwert .................................................................... 2.—
+(Aufgehoben durch Art. 43 Abs. 2 des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom
+14. Mai 1998)
 Art. 2
 Die Gemeinden können zur örtlichen Tuberkulosebekämpfung auf Gemeindekonzessionen aller Art (Wirtshäuser, Steinbrüche usw.), die nicht der Homologierung des Staatsrates unterworfen sind, eine Spezialgebühr auf Grund
 folgender Tabelle erheben:
@@ -219,7 +194,7 @@ von Fr. 201.– und darüber ........................................ 5.—
 Zum gleichen Zwecke können die Gemeinden noch eine Spezialgebühr erheben:
 Auf Lottobewilligungen
 .................................................................... 5.—
-Auf Bewilligungen für öffentliche Tanzkurse......................................... 5.—
+Auf Bewilligungen für öffentliche Tanzkurse........................................ 5.—
 Auf Tanzbewilligungen
 .................................................................... 5.—
 Art. 31
@@ -230,14 +205,14 @@ Art. 41
 Aufgehoben.
 Art. 5
 Dieses Reglement tritt am 1. April 1951 in Kraft.
-
-818.150
--4Das Gesundheitsdepartement ist mit der Überwachung dieses Reglementes
+Das Gesundheitsdepartement ist mit der Überwachung dieses Reglementes
 beauftragt.
 So beschlossen im Staatsrate zu Sitten am 15. März 1951.
 Der Präsident des Staatsrates: Cyr. Pitteloud
 Der Staatskanzler: N. Roten
-Titel und Änderungen
+
+818.150
+-4Titel und Änderungen
 
 Publikation
 
@@ -254,6 +229,6 @@ Art. 3
 
 1.4.1951
 
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 14.2.1990
