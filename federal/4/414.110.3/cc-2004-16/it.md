@@ -1,0 +1,524 @@
+---
+jurisdiction: "CH"
+sr: "414.110.3"
+eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
+title: "Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF)"
+lang: "it"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20040101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+sul settore dei politecnici federali
+
+414.110.3
+
+(Ordinanza sul settore dei PF)
+del 19 novembre 2003 (Stato 20 gennaio 2004)
+
+Il Consiglio federale svizzero,
+visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF,
+ordina:
+
+Sezione 1: Settore dei PF
+Art. 1
+(Art. 1 legge sui PF)
+
+Il settore dei politecnici federali (settore dei PF) è formato:
+a.
+
+dai politecnici federali (PF):
+1. il Politecnico federale di Zurigo (PFZ),
+2. il Politecnico federale di Losanna (PFL);
+
+b.
+
+dagli istituti di ricerca:
+1. l’Istituto Paul Scherrer (IPS),
+2. l’Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP),
+3. il Laboratorio federale di prova dei materiali e di ricerca (LPMR),
+4. l’Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (IFADPA);
+
+c.
+
+dall’organo direttivo strategico:
+il Consiglio dei PF e il suo stato maggiore;
+
+d.
+
+dall’organo di ricorso indipendente:
+la Commissione di ricorso dei PF.
+
+RU 2004 305
+1
+RS 414.110
+
+1
+
+414.110.3
+
+Scuola universitaria
+
+Sezione 2: Consiglio dei PF
+Art. 2
+
+Membri del Consiglio dei PF
+(Art. 24 cpv. 1 e 2 legge sui PF)
+
+1 Nella decisione di nomina, il Consiglio federale fissa la data di entrata in funzione.
+2 Chi non è membro a tempo pieno del Consiglio dei PF può esercitare la sua attività
+
+fino al termine dell’anno in cui compie 70 anni.
+3 Al momento della nomina, il Consiglio federale stabilisce la retribuzione di base,
+
+l’indennità giornaliera e il rimborso delle spese.
+4 Sono fatte salve le prescrizioni speciali per il presidente del settore dei PF, i presi-
+
+denti delle scuole e i direttori degli istituti di ricerca membri del Consiglio dei PF.
+Art. 3
+
+Presidente
+(Art. 17 cpv. 1 legge sui PF)
+
+1 La costituzione e la fine del rapporto di lavoro del presidente del Consiglio dei PF
+
+sono rette dall’articolo 2 capoversi 1 e 3 e dall’articolo 3 dell’ordinanza del
+17 ottobre 20012 sulla durata della funzione.
+2 Il rapporto di lavoro del presidente termina con il raggiungimento dei limiti d’età
+stabiliti nell’articolo 21 della legge federale del 20 dicembre 19463 su l’assicurazione
+per la vecchiaia e per i superstiti (LAVS). In casi eccezionali il Consiglio federale può,
+con il consenso del presidente, prolungare il rapporto di lavoro.
+3 Il presidente esercita la sua funzione a tempo pieno.
+4 Lo
+
+stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
+17 ottobre 2001 sulla durata della funzione.
+
+5 Per il resto si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo
+
+20014 sul personale del settore dei PF.
+Art. 4
+
+Pianificazione, gestione e supervisione strategica
+(Art. 25 cpv. 1 lett. a e c legge sui PF)
+
+1 Al Consiglio dei PF competono la pianificazione, la gestione e la supervisione a
+
+livello strategico (supervisione strategica).
+2 La supervisione strategica riguarda in particolare il mandato di prestazioni e gli
+
+accordi sugli obiettivi.
+Art. 5
+
+Proposte
+
+Il Consiglio dei PF presenta proposte al Dipartimento federale dell’interno (Dipartimento), a destinazione del Consiglio federale, segnatamente in merito:
+a.
+2
+3
+4
+
+2
+
+alla pianificazione della Confederazione, per quanto interessi il settore dei PF;
+RS 172.220.111.6
+RS 831.10
+RS 172.220.113
+
+Settore dei politecnici federali
+
+414.110.3
+
+b.
+
+il preventivo e il consuntivo;
+
+c.
+
+l’emanazione, la modifica o l’abrogazione di atti legislativi riguardanti il settore dei PF;
+
+d.
+
+la nomina, il licenziamento e le dimissioni dei presidenti delle scuole e dei
+direttori degli istituti di ricerca;
+
+e.
+
+la creazione e la soppressione di istituti di ricerca.
+
+Art. 6
+
+Consultazione
+
+Prima di decidere sugli affari di cui all’articolo 5 lettere a, c ed e, il Consiglio dei PF
+consulta i PF e gli istituti di ricerca interessati, i gruppi di membri dei PF e le
+assemblee universitarie.
+
+Sezione 3: Direttori delle scuole e degli istituti di ricerca
+Art. 7
+
+Rapporto di lavoro dei presidenti delle scuole e dei direttori degli
+istituti di ricerca
+(Art. 17 cpv. 1 legge sui PF)
+
+1 Nella decisione di nomina, il Consiglio federale fissa la data di entrata in funzione.
+2 La costituzione e la fine del rapporto di lavoro sono rette dall’articolo 2 capoversi 1 e
+3 e dall’articolo 3 dell’ordinanza del 17 ottobre 20015 sulla durata della funzione.
+3 Il
+
+rapporto di lavoro termina con il raggiungimento dei limiti d’età stabiliti
+nell’articolo 21 LAVS6. In casi eccezionali il Consiglio federale può, con il consenso della persona interessata, prolungare il rapporto di lavoro.
+4 Lo
+
+stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
+17 ottobre 2001 sulla durata della funzione.
+
+5 Per
+
+il resto, si applicano per analogia le prescrizioni dell’ordinanza del
+15 marzo 20017 sul personale del settore dei politecnici federali.
+
+6 In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al
+
+Codice delle obbligazioni8.
+Art. 8
+
+Diritto di presentare proposte
+
+I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono al Consiglio dei PF proposte per la nomina degli altri membri delle loro direzioni.
+
+5
+6
+7
+8
+
+RS 172.220.111.6
+RS 831.10
+RS 172.220.113
+RS 220
+
+3
+
+414.110.3
+Art. 9
+
+Scuola universitaria
+
+Motivo particolare di disdetta del rapporto di lavoro di altri membri
+delle direzioni delle scuole o degli istituti di ricerca
+
+1 Il contratto di lavoro stipulato con altri membri delle direzioni delle scuole o degli
+
+istituti di ricerca stabilisce che il venir meno di una collaborazione proficua con il
+presidente della scuola o il direttore dell’istituto di ricerca costituisce un motivo di
+disdetta ordinaria ai sensi dell’articolo 12 capoverso 6 lettera f della legge del
+24 marzo 20009 sul personale federale (LPers).
+2 Prima di decidere, il Consiglio dei PF sente la persona interessata.
+3 Se il rapporto di lavoro è stato disdetto per il motivo di cui al capoverso 1, può essere
+accordata un’indennità conformemente all’articolo 19 capoverso 5 LPers. L’indennità
+minima corrisponde a uno stipendio mensile, quella massima a due stipendi annui.
+
+Sezione 4: Mandato di prestazioni e attuazione
+Art. 10
+
+Preparazione del mandato di prestazioni
+(Art. 33 legge sui PF)
+
+1 Il Dipartimento elabora il mandato di prestazioni. Il presidente del Consiglio dei
+
+PF viene coinvolto nella preparazione del mandato di prestazioni.
+2 Dopo aver consultato i PF e gli istituti di ricerca, il Consiglio dei PF esprime il suo
+
+parere sul progetto di mandato di prestazione.
+Art. 11
+
+Modifica del mandato di prestazioni
+(Art. 33 cpv. 5 legge sui PF)
+
+1 Il Consiglio dei PF può proporre al Dipartimento modifiche al mandato di presta-
+
+zioni.
+2 Alle modifiche al mandato di prestazioni si applicano per analogia le disposizioni
+
+dell’articolo 10.
+Art. 12
+
+Accordi sugli obiettivi e ripartizione dei mezzi finanziari
+(Art. 33a legge sui PF)
+
+1 Sulla base di quanto stabilito nel mandato di prestazioni ed entro il limite di spesa,
+
+il Consiglio dei PF stipula con i PF e gli istituti di ricerca accordi quadriennali sugli
+obiettivi. Per la stipulazione degli accordi, il Consiglio dei PF si fonda sulla sua
+pianificazione strategica e sui piani di sviluppo approvati dei PF e degli istituti di
+ricerca. In caso di disaccordo, la decisione compete al Consiglio dei PF.
+2 Nell’ambito degli accordi sugli obiettivi si procede, entro il limite di spesa, alla
+
+ripartizione dei mezzi finanziari tra i PF e gli istituti di ricerca.
+3 Prima di ripartire i mezzi finanziari tra i PF e gli istituti di ricerca, il Consiglio dei
+
+PF destina una parte della somma alla copertura delle proprie spese amministrative e
+9
+
+4
+
+RS 172.220.1
+
+Settore dei politecnici federali
+
+414.110.3
+
+delle spese di gestione della Commissione di ricorso dei PF, nonché al versamento
+di incentivi finanziari e di finanziamenti iniziali.
+4 I mezzi finanziari ripartiti annualmente devono corrispondere ai crediti stanziati.
+5 In caso di sostanziale cambiamento della situazione, gli accordi sugli obiettivi e la
+
+ripartizione dei mezzi finanziari vengono adeguati alle nuove circostanze.
+Art. 13
+
+Adempimento del mandato
+(Art. 33a e 34 legge sui PF)
+
+Il Consiglio dei PF è responsabile dell’adempimento del mandato di prestazioni.
+Art. 14
+
+Rapporto intermedio
+(Art. 34a legge sui PF)
+
+1 Alla metà del periodo considerato dal mandato di prestazioni, il Dipartimento
+
+effettua una valutazione intermedia globale dell’adempimento del mandato in base a
+valutazioni e ai rapporti annuali. In questo quadro il Dipartimento commissiona una
+valutazione a un gruppo internazionale e indipendente di esperti.
+2 I risultati del rapporto intermedio sono presi in considerazione per la definizione
+
+del mandato di prestazioni del periodo successivo.
+
+Sezione 5: Finanze del settore dei PF
+Art. 15
+
+Preventivo e consuntivo
+(Art. 35 cpv. 1 legge sui PF)
+
+1 Il Consiglio dei PF allestisce, per il settore dei PF, il preventivo annuo consolidato
+
+e il consuntivo annuo consolidato.
+2 Il preventivo e il consuntivo del settore dei PF sono sottoposti per decisione alle
+
+Camere federali in allegato al preventivo e al consuntivo della Confederazione.
+Art. 16
+
+Struttura
+(Art. 35 cpv. 1 legge sui PF)
+
+1 Il consuntivo del settore dei PF si compone degli elementi seguenti:
+
+a.
+
+il bilancio;
+
+b.
+
+il conto economico;
+
+c.
+
+il conto d’investimento;
+
+d.
+
+il conto del flusso di fondi;
+
+e.
+
+l’allegato.
+
+2 Il bilancio indica tutti gli attivi (attivi circolanti, attivi fissi) e tutti i passivi (capita-
+
+le estraneo, fondi vincolati e capitale proprio). Il consuntivo deve essere pareggiato a
+medio termine.
+
+5
+
+414.110.3
+
+Scuola universitaria
+
+3 Il conto economico comprende le spese e i proventi dell’esercizio contabile.
+Quest’ultimo inizia il 1° gennaio e termina il 31 dicembre.
+4 Il conto d’investimento comprende le spese che costituiscono immobilizzazioni e
+
+gli introiti derivanti dall’alienazione di immobilizzazioni.
+5 Il conto del flusso di fondi mostra il flusso medio delle attività correnti (cash flow)
+
+e per le attività d’investimento e di finanziamento.
+6 Nell’allegato sono indicati i principi per la stesura del rendiconto, gli eventuali
+
+impegni e le partecipazioni a persone giuridiche di diritto privato o pubblico.
+Art. 17
+
+Prestazioni tra istituzioni del settore dei PF e servizi della Confederazione
+
+Le prestazioni fornite dai servizi della Confederazione al settore dei PF e le prestazioni fornite da istituzioni del settore dei PF ad altri servizi dell’Amministrazione
+federale sono fatturate reciprocamente.
+Art. 18
+
+Mezzi di terzi
+(Art. 34c legge sui PF)
+
+1 Tutti i mezzi che non rientrano tra quelli versati dalla Confederazione sono consi-
+
+derati mezzi di terzi.
+2 Nella convenzione di tesoreria tra l’Amministrazione federale delle finanze e il
+
+settore dei PF sono disciplinati gli interessi corrisposti sui mezzi di terzi.
+Art. 19
+
+Tesoreria e traffico dei pagamenti
+(Art. 40 cpv. 2 n. 1 legge sui PF)
+
+1
+
+L’Amministrazione federale delle finanze e il settore dei PF stipulano una convenzione di tesoreria.
+
+2 Il settore dei PF svolge i suoi pagamenti tramite conti gestiti da istituti finanziari di
+
+diritto pubblico o privato.
+
+Sezione 6: Disposizioni finali
+Art. 20
+
+Abrogazione e modifica del diritto vigente
+
+L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
+Art. 21
+
+Disposizioni transitorie
+
+1 Il 1° gennaio 2005 i beni mobili acquisiti prima del 1° gennaio 2000 saranno trasferiti
+
+gratuitamente al settore dei PF e diverranno proprietà dei PF e degli istituti di ricerca.
+
+6
+
+Settore dei politecnici federali
+
+414.110.3
+
+2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199910 sul settore
+
+dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni
+emanate in virtù della modifica del 21 marzo 200311 della legge sui PF o della
+presente ordinanza.
+3 Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si
+
+applicano sussidiariamente alla presente ordinanza le disposizioni della legislazione
+sulle finanze federali.
+Art. 22
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+10
+11
+
+[RU 2000 198]
+RU 2003 4265
+
+7
+
+414.110.3
+
+Scuola universitaria
+
+Allegato
+(art. 20)
+
+Abrogazione e modifica del diritto vigente
+I
+Le seguenti ordinanze sono abrogate:
+1.
+
+Ordinanza del 6 dicembre 199912 sul settore dei PF,
+
+2.
+
+Ordinanza del 13 gennaio 199313 sui PF,
+
+3.
+
+Ordinanza del 13 gennaio 199314 sull’IFADPA,
+
+4.
+
+Ordinanza IPS del 13 gennaio 199315,
+
+5.
+
+Ordinanza del 13 gennaio 199316 sul FNP,
+
+6.
+
+Ordinanza del 13 gennaio 199317 sul LPMR.
+
+II
+Le ordinanze qui appresso sono modificate come segue:
+
+12
+13
+14
+15
+16
+17
+
+8
+
+[RU 2000 198, 2001 2197 all. n. II 5]
+[RU 1993 832, 1995 3852]
+[RU 1993 842 1350]
+[RU 1993 845 1730, 1996 2129 n. II]
+[RU 1993 849]
+[RU 1993 853, 2002 1619]
+
+Settore dei politecnici federali
+
+414.110.3
+
+1. Ordinanza del 25 novembre 199818 sull’organizzazione del Governo e
+dell’Amministrazione
+Allegato
+...
+2. Ordinanza del 14 dicembre 199819 sulla gestione immobiliare e la logistica
+della Confederazione
+Art. 6 cpv. 1 lett. b
+...
+Art. 15 cpv. 1 frase introduttiva
+...
+Allegato
+...
+3. Ordinanza del 28 giugno 200020 sull’organizzazione del Dipartimento
+federale dell’interno
+Art. 13 cpv. 1
+...
+Art. 14 cpv. 2 lett. d e 3 lett. e
+...
+Art. 16
+...
+
+18
+19
+20
+
+RS 172.010.1. La modificazione qui appresso é stata inserite nell'O menzionata.
+RS 172.010.21. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 172.212.1. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+
+9
+
+414.110.3
+
+10
+
+Scuola universitaria
