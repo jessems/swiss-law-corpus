@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20040701-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 1. Juni 2004)
+vom 1. Oktober 1984 (Stand am 22. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -34,10 +34,10 @@ Erwerb von Grundstücken
 a.2 die Beteiligung an der Gründung und, sofern der Erwerber damit seine Stellung verstärkt, an der Kapitalerhöhung von juristischen Personen, deren tatsächlicher Zweck der Erwerb von Grundstücken ist (Art. 4 Abs. 1 Bst. e
 BewG), die nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden können;
 b.3 die Übernahme eines Grundstückes, das nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden kann, zusammen mit
-einem Vermögen oder Geschäft (Art. 181 OR4) oder durch Fusion, Spaltung,
-Umwandlung oder Vermögensübertragung nach dem Fusionsgesetz vom
-3. Oktober 20035 (FusG), sofern sich dadurch die Rechte des Erwerbers an
-diesem Grundstück vermehren;
+einem Vermögen oder Geschäft (Art. 181 Obligationenrecht, OR4) oder
+durch Fusion, Spaltung, Umwandlung oder Vermögensübertragung nach
+dem Fusionsgesetz vom 3. Oktober 20035 (FusG), sofern sich dadurch die
+Rechte des Erwerbers an diesem Grundstück vermehren;
 c.
 
 der Erwerb von Anteilen an einer Gesellschaft, der eine Wohnung gehört,
@@ -48,20 +48,20 @@ die dem Erwerber der Anteile als Haupt-, Zweit- oder Ferienwohnung dient.
 eines Grundstückes verschaffen (Art. 4 Abs. 1 Bst. g BewG), gelten insbesondere:
 a.
 
-die langfristige Miete oder Pacht eines Grundstückes, wenn die Abreden den
-Rahmen des gewöhnlichen oder kaufmännischen Geschäftsverkehrs spren-
-
-AS 1984 1164
 1
-SR 211.412.41
 2
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 3
+4
+5
+
+die langfristige Miete oder Pacht eines Grundstückes, wenn die Abreden den
+Rahmen des gewöhnlichen oder kaufmännischen Geschäftsverkehrs sprengen und den Vermieter oder Verpächter in eine besondere Abhängigkeit vom
+Mieter oder Pächter bringen;
+SR 211.412.41
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 Fassung gemäss Anhang Ziff. 3 der Handelsregisterverordnung vom 21. April 2004, in
 Kraft seit 1. Juli 2004 (AS 2004 2669).
-4
 SR 220
-5
 SR 221.301
 
 1
@@ -70,8 +70,6 @@ SR 221.301
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-gen und den Vermieter oder Verpächter in eine besondere Abhängigkeit vom
-Mieter oder Pächter bringen;
 b.
 
 die Finanzierung des Kaufes oder der Überbauung eines Grundstückes, wenn
@@ -301,11 +299,13 @@ Bedingungen und Auflagen
 1 Der Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c
 
 BewG, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel darf,
-wenn dem Erwerber, seinem Ehegatten oder einem Kind unter 20 Jahren bereits eine
-solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese Wohnung vorher veräussert wird (Art. 12 Bst. d BewG).26
+wenn dem Erwerber, seinem Ehegatten oder einem Kind unter 18 Jahren bereits eine
+solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese
+Wohnung vorher veräussert wird (Art. 12 Bst. d BewG).26
 2 An die Bewilligungen sind in der Regel mindestens die folgenden, im Grundbuch
 
 anzumerkenden Auflagen zu knüpfen (Art. 14 BewG):
+a.
 
 21
 22
@@ -314,6 +314,8 @@ anzumerkenden Auflagen zu knüpfen (Art. 14 BewG):
 25
 26
 
+die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
+für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2117).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
@@ -323,21 +325,14 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1635).
 Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1115).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1115).
+Fassung gemäss Ziff. I der V vom 4. März 2005 (AS 2005 1341).
 
 5
 
 211.412.411
+b.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
-
-a.
-
-die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
-für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
-
-b.
 
 bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen
 und für alle erheblichen Änderungen der Baupläne die Einwilligung der
@@ -393,6 +388,10 @@ erfolgt (Art. 14 Abs. 2 BewG).
 Bewilligungsbehörde kann diese Frist ausnahmsweise und aus wichtigen
 Gründen erstrecken, wenn der Erwerber vor Ablauf der Frist darum nachsucht.
 
+3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
+
+serer (Grundsatzbewilligungen).
+
 27
 28
 
@@ -406,9 +405,6 @@ Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
 211.412.411
 
-3 Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräus-
-
-serer (Grundsatzbewilligungen).
 4 Grundsatzbewilligungen,
 
 die nicht befristet worden sind, verfallen
@@ -463,6 +459,7 @@ Verordnung vorgeschriebenen Angaben in drei Exemplaren und mit den vollständige
 2 Das Eidgenössische Justiz- und Polizeidepartement kann für eine automatisierte
 
 statistische Auswertung ein ergänzendes Formular vorschreiben.
+
 29
 30
 31
@@ -665,20 +662,26 @@ schweizerischen Rückerwerb aus (Nettozuwachs).
 
 zulässig, soweit das Gesetz es vorsieht.
 
+41
+42
+43
+
+10
+
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+
+Erwerb von Grundstücken durch Personen im Ausland – Verordnung
+
+211.412.411
+
 4. Kapitel: Schlussbestimmungen
 Art. 21
 
 Aufhebung von Erlassen
 
 1 Es werden aufgehoben:
-
-41
-42
-43
-44
-45
-
-10
 
 a.
 
@@ -687,16 +690,6 @@ die Verordnung vom 21. Dezember 197344 über den Erwerb von Grundstücken durch 
 b.
 
 die Verfügung vom 25. März 196445 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[AS 1974 94 1010, 1976 607]
-[AS 1964 322]
-
-Erwerb von Grundstücken durch Personen im Ausland – Verordnung
-
-211.412.411
 
 2 Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom
 23. März 196146 über den Erwerb von Grundstücken durch Personen im Ausland,
@@ -713,6 +706,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
+44
+45
 46
 47
 48
@@ -721,6 +716,8 @@ Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 51
 52
 
+[AS 1974 94 1010, 1976 607]
+[AS 1964 322]
 [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
 AS 1984 1148 Art. 37 Abs. 1]
 [AS 1972 1062. AS 1974 94 Art. 26]
