@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258"
 title: "Verordnung vom 18. Oktober 1989 über die Zollansätze für Waren im Verkehr mit der EFTA und den EG (Freihandelsverordnung)"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2258_2258_2258-20000401-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2258_2258_2258-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,18 @@ im Verkehr mit der EFTA und den EG
 632.421.0
 
 (Freihandelsverordnung)
-vom 18. Oktober 1989 (Stand am 25. April 2000)
+vom 18. Oktober 1989 (Stand am 26. Juni 2001)
 
 Der Schweizerische Bundesrat,
-in Ausführung der Artikel 3–5, 7 und 11 des Abkommens vom 22. Juli 19721
-zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft,
-in Ausführung der Artikel 3–6 und 8 des Übereinkommens vom 4. Januar 19602
-zur Errichtung der Europäischen Freihandels-Assoziation,
-in Ausführung der Zusatzprotokolle3 zu den Abkommen vom 22. Juli 1972
-zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft sowie den Mitgliedstaaten der Europäischen Gemeinschaft für
-Kohle und Stahl,
+in Ausführung der Artikel 3–5, 7 und 11 des Abkommens vom 22. Juli 19721 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft,
+in Ausführung der Artikel 3–6 und 8 des Übereinkommens vom 4. Januar 19602 zur
+Errichtung der Europäischen Freihandels-Assoziation,
+in Ausführung der Zusatzprotokolle3 zu den Abkommen vom 22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft sowie den Mitgliedstaaten der Europäischen Gemeinschaft für Kohle und
+Stahl,
 in Ausführung des Briefwechsels vom 14. Juli 19864 zwischen der Schweiz und der
 EG-Kommission über die Anpassung der bestehenden Agrarvereinbarungen und die
 gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse,
-gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19825
-über aussenwirtschaftliche Massnahmen,
+gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19825 über aussenwirtschaftliche Massnahmen,
 gestützt auf die Artikel 4, 5 und 10 des Zolltarifgesetzes6,7
 verordnet:
 
@@ -44,7 +41,6 @@ Sinne von Artikel 3 Ziffer (2) des Abkommens vom 22. Juli 19728 zwischen der
 Schweiz und der Europäischen Wirtschaftsgemeinschaft und im Sinne von Artikel 2
 Ziffer (2) des Abkommens vom 22. Juli 19729 zwischen der Schweiz und den Mitgliedstaaten der Europäischen Gemeinschaft für Kohle und Stahl zusteht, gelten die
 im Anhang 1 dieser Verordnung in der Kolonne «Zollansatz EG» angegebenen Zollansätze.
-
 AS 1989 2258
 1
 SR 0.632.401
@@ -76,16 +72,16 @@ Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 nen die Präferenzbehandlung im Sinne von Artikel 4 des Übereinkommens vom
 4. Januar 196010 zur Errichtung der Europäischen Freihandels-Assoziation zusteht,
 gelten die im Anhang 1 dieser Verordnung in der Kolonne «Zollansatz EFTA» angegebenen Zollansätze.
-3 Für Waren zu Futterzwecken entsprechen die Zollansätze dem Normaltarif (Zollan-
+3 Für Waren zu Futterzwecken entsprechen die Zollansätze dem Normaltarif (Zoll-
 
-satz normal) abzüglich des Präferenzansatzes nach Anhang 3.11
+ansatz normal) abzüglich des Präferenzansatzes nach Anhang 3.11
 Art. 2
 
 Ausfuhrzölle
 
-1 Für
+1 Für in die Europäische Wirtschaftsgemeinschaft zur
 
-in die Europäische Wirtschaftsgemeinschaft zur Ausfuhr und dort, in den
+Ausfuhr und dort, in den
 EFTA-Mitgliedstaaten oder in anderen Ländern, mit welchen Freihandelsabkommen
 bestehen, zur Verwendung bestimmte Waren, denen Präferenzbehandlung im Sinne
 von Artikel 7 des Abkommens vom 22. Juli 197212 zwischen der Schweiz und der
@@ -120,16 +116,16 @@ werden aufgehoben, sobald es die Umstände erlauben.
 2
 
 SR 0.632.31
-Eingefügt durch Ziff. I der V vom 26. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1720).
+Eingefügt durch Ziff. I der V vom 26. Mai 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1720).
 SR 0.632.401
 Fassung gemäss Art. 5 Ziff. 2 der V vom 24. Juni 1992 über die Zollansätze für Waren
-im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik [AS 1992
-1315].
+im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik
+[AS 1992 1315].
 SR 0.632.31
 Fassung gemäss Art. 5 Ziff. 2 der V vom 24. Juni 1992 über die Zollansätze für Waren
-im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik [AS 1992
-1315].
+im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik
+[AS 1992 1315].
 
 Freihandelsverordnung
 
@@ -193,24 +189,101 @@ Anhang 122
 4
 
 Dieser Anhang wird in der SR nicht mehr veröffentlicht. Für seinen aktuellen Stand siehe
-AS 1995 2731 4322 4932 Art. 3 Ziff. 9 5215 Ziff. II Abs. 1 5453, 1996 1673 Ziff. II Abs.
-1 1974 2683, 1997 209 900 1545 2150, 1998 106 857 1592 Art. 3 1758 2630 2833,
-1999 314 Art. 6 592 687 749 1514 Art. 3 1720 Ziff. II Abs. 1 1770, 2000 1018;
-SR 641.511 Anhang Ziff. 3. Die darin enthaltenen Zollansätze kommen auch im Schweizerischen Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern, bezogen
-werden kann.
-
-Freihandelsverordnung
+AS 1995 2731 4322 4932 Art. 3 Ziff. 9 5215 Ziff. II Abs. 1 5453, 1996 1673 Ziff. II
+Abs. 1 1974 2683, 1997 209 900 1545 2150, 1998 106 857 1592 Art. 3 1758 2630 2833,
+1999 314 Art. 6 592 687 749 1514 Art. 3 1720 Ziff. II Abs. 1 1770, 2000 1018,
+2001 1577; SR 641.511 Anhang Ziff. 3. Die darin enthaltenen Zollansätze kommen auch
+im Schweizerischen Zolltarif vor, der bei der Eidgenössischen Zollverwaltung,
+3003 Bern, bezogen werden kann.
 
 632.421.0
 
+Freihandelsverordnung
+
 Anhang 223
+(Art. 2)
+Nr. des Ausfuhrtarifs*
+
+Zollansatz
+EG
+
+Nr. des Ausfuhrtarifs
+EFTA
+
+Fr. je 100 kg Fr. je 100 kg
+brutto
+brutto
+
+2
+3
+5
+6
+7
+8
+35
+36
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Zollansatz
+EG
+
+EFTA
+
+Fr. je 100 kg Fr. je 100 kg
+brutto
+brutto
+
+37
+38
+41
+42
+43
+44
+45
+46
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+*
+
+SR 632.10 Anhang
 
 23
 
-Dieser Anhang wird in der SR nicht mehr veröffentlicht. Für seinen aktuellen Stand siehe
-AS 1995 2731. Die darin enthaltenen Zollansätze kommen auch im Schweizerischen
-Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden
-kann.
+Fassung gemäss Ziff. II der V vom 27. Juni 1995 (AS 1995 2731).
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 5
 
@@ -298,5 +371,5 @@ ex 1516.2010 hydriertes Rizinusöl (sog. Opalwachs) = Fr. 35.–, andere = NT
 ex 1518.0098 Linoxyn = frei, andere = NT
 ex 3505.1010 veresterte oder veretherte Stärken = Fr. 6.–, andere = Fr. 1.20
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 26. Mai 1999, in Kraft seit 1. Juli 1999 (AS
-1999 1720).
+Eingefügt durch Ziff. II Abs. 2 der V vom 26. Mai 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1720).
