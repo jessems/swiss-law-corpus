@@ -1,0 +1,842 @@
+---
+jurisdiction: "CH"
+sr: "0.790"
+eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
+title: "Vertrag vom 27. Januar 1967 über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper"
+lang: "de"
+version: "2005-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20050316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20050316-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.790
+
+Vertrag
+über die Grundsätze zur Regelung der Tätigkeiten von
+Staaten bei der Erforschung und Nutzung des Weltraums
+einschliesslich des Mondes und anderer Himmelskörper
+Abgeschlossen in Washington, Moskau und London am 27. Januar 1967
+Unterzeichnet von der Schweiz am 27. Januar 1967
+Von der Bundesversammlung genehmigt am 2. Oktober 19692
+Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969
+In Kraft getreten für die Schweiz am 18. Dezember 1969
+
+(Stand am 12. April 2005)
+
+Die Vertragsstaaten,
+Angespornt durch die grossartigen Aussichten, die der Vorstoss des Menschen in
+den Weltraum der Menschheit eröffnet,
+In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der fortschreitenden Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
+In der Überzeugung, dass es wünschenswert ist, die Erforschung und Nutzung des
+Weltraums zum Wohle aller Völker ohne Ansehen ihres wirtschaftlichen und wissenschaftlichen Entwicklungsstandes fortzuführen,
+In dem Wunsch, sowohl in wissenschaftlicher wie in rechtlicher Hinsicht zu einer
+umfassenden internationalen Zusammenarbeit bei der Erforschung und Nutzung des
+Weltraums zu friedlichen Zwecken beizutragen,
+Im Vertrauen darauf, dass eine solche Zusammenarbeit das gegenseitige Verständnis
+zwischen den Staaten und Völkern fördern und die freundschaftlichen Beziehungen
+zwischen ihnen verstärken wird,
+Eingedenk der von der Generalversammlung der Vereinten Nationen am 13. Dezember 1963 einstimmig als Entschliessung Nr. 1962 (XVIII) angenommenen «Erklärung über die Rechtsgrundsätze zur Regelung der Tätigkeiten von Staaten bei der
+Erforschung und Nutzung des Weltraums»,
+Eingedenk der von der Generalversammlung der Vereinten Nationen am 17. Oktober 1963 einstimmig angenommenen Entschliessung Nr. 1884 (XVIII), in der die
+Staaten aufgefordert werden, weder Gegenstände mit Kernwaffen oder anderen
+Massenvernichtungswaffen in Erdumlaufbahnen zu bringen noch Himmelskörper
+mit derartigen Waffen zu bestücken,
+Unter Berücksichtigung der Entschliessung Nr. 110 (II) der Generalversammlung
+der Vereinten Nationen vom 3. November 1947, mit der jede Propaganda verurteilt
+wird, die dazu bestimmt oder geeignet ist, eine Bedrohung oder einen Bruch des
+AS 1970 87; BBl 1969 I 857
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+2
+AS 1970 85
+
+1
+
+0.790
+
+Weltraumrecht
+
+Friedens oder eine Aggression hervorzurufen oder zu unterstützen, und in der Erwägung, dass diese Entschliessung auch für den Weltraum gilt,
+In der Überzeugung, dass ein Vertrag über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich
+des Mondes und anderer Himmelskörper die Ziele und Grundsätze der Charta der
+Vereinten Nationen3 fördern wird,
+Sind wie folgt übereingekommen:
+Art. I
+Die Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper wird zum Vorteil und im Interesse aller Länder ohne Ansehen
+ihres wirtschaftlichen und wissenschaftlichen Entwicklungsstandes durchgeführt und
+ist Sache der gesamten Menschheit.
+Allen Staaten steht es frei, den Weltraum einschliesslich des Mondes und anderer
+Himmelskörper ohne jegliche Diskriminierung, gleichberechtigt und im Einklang
+mit dem Völkerrecht zu erforschen und zu nutzen; es besteht uneingeschränkter
+Zugang zu allen Gebieten auf Himmelskörpern.
+Die wissenschaftliche Forschung im Weltraum einschliesslich des Mondes und
+anderer Himmelskörper ist frei; die Staaten erleichtern und fördern die internationale
+Zusammenarbeit bei dieser Forschung.
+Art. II
+Der Weltraum einschliesslich des Mondes und anderer Himmelskörper unterliegt
+keiner nationalen Aneignung durch Beanspruchung der Hoheitsgewalt, durch Benutzung oder Okkupation oder durch andere Mittel.
+Art. III
+Bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und
+anderer Himmelskörper üben die Vertragsstaaten ihre Tätigkeit in Übereinstimmung
+mit dem Völkerrecht einschliesslich der Charta der Vereinten Nationen im Interesse
+der Erhaltung des Weltfriedens und der internationalen Sicherheit sowie der Förderung internationaler Zusammenarbeit und Verständigung aus.
+Art. IV
+Die Vertragsstaaten verpflichten sich, keine Gegenstände, die Kernwaffen oder
+andere Massenvernichtungswaffen tragen, in eine Erdumlaufbahn zu bringen und
+weder Himmelskörper mit derartigen Waffen zu bestücken noch solche Waffen im
+Weltraum zu stationieren.
+Der Mond und die anderen Himmelskörper werden von allen Vertragsstaaten ausschliesslich zu friedlichen Zwecken benutzt. Die Errichtung militärischer Stützpunk3
+
+2
+
+SR 0.120
+
+Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+
+0.790
+
+te, Anlagen und Befestigungen, das Erproben von Waffen jeglicher Art und die
+Durchführung militärischer Übungen auf Himmelskörpern sind verboten. Die Verwendung von Militärpersonal für die wissenschaftliche Forschung oder andere
+friedliche Zwecke ist nicht untersagt. Ebenso wenig ist die Benutzung jeglicher für
+die friedliche Erforschung des Mondes und anderer Himmelskörper notwendiger
+Ausrüstungen oder Anlagen untersagt.
+Art. V
+Die Vertragsstaaten betrachten Raumfahrer als Boten der Menschheit im Weltraum
+und gewähren ihnen bei Unfall oder wenn in Not oder bei einer Notlandung oder
+-wasserung im Hoheitsgebiet eines anderen Vertragsstaates oder auf hoher See jede
+mögliche Hilfe. Nehmen Raumfahrer eine Notlandung oder -wasserung vor, so
+werden sie rasch und unbehelligt in den Staat zurückgeführt, in dem ihr Raumfahrzeug registriert ist.
+Bei Tätigkeiten im Weltraum und auf Himmelskörpern gewähren die Raumfahrer
+eines Vertragsstaates den Raumfahrern anderer Vertragsstaaten jede mögliche Hilfe.
+Jeder Vertragsstaat unterrichtet sofort die anderen Vertragsstaaten oder den Generalsekretär der Vereinten Nationen über alle von ihm im Weltraum einschliesslich des
+Mondes und anderer Himmelskörper entdeckten Erscheinungen, die eine Gefahr für
+Leben oder Gesundheit von Raumfahrern darstellen könnten.
+Art. VI
+Die Vertragsstaaten sind völkerrechtlich verantwortlich für nationale Tätigkeiten im
+Weltraum einschliesslich des Mondes und anderer Himmelskörper, gleichviel ob
+staatliche Stellen oder nichtstaatliche Rechtsträger dort tätig werden, und sorgen
+dafür, dass nationale Tätigkeiten nach Massgabe dieses Vertrags durchgeführt werden. Tätigkeiten nichtstaatlicher Rechtsträger im Weltraum einschliesslich des
+Mondes und anderer Himmelskörper bedürfen der Genehmigung und ständigen
+Aufsicht durch den zuständigen Vertragsstaat. Wird eine internationale Organisation
+im Weltraum einschliesslich des Mondes und anderer Himmelskörper tätig, so sind
+sowohl die internationale Organisation als auch die dieser Organisation angehörenden Vertragsstaaten für die Befolgung dieses Vertrags verantwortlich.
+Art. VII
+Jeder Vertragsstaat, der einen Gegenstand in den Weltraum einschliesslich des
+Mondes und anderer Himmelskörper startet oder starten lässt, sowie jeder Vertragsstaat, von dessen Hoheitsgebiet oder Anlagen aus ein Gegenstand gestartet wird,
+haftet völkerrechtlich für jeden Schaden, den ein solcher Gegenstand oder dessen
+Bestandteile einem anderen Vertragsstaat oder dessen natürlichen oder juristischen
+Personen auf der Erde, im Luftraum oder im Weltraum einschliesslich des Mondes
+oder anderer Himmelskörper zufügen.
+
+3
+
+0.790
+
+Weltraumrecht
+
+Art. VIII
+Ein Vertragsstaat, in dem ein in den Weltraum gestarteter Gegenstand registriert ist,
+behält die Hoheitsgewalt und Kontrolle über diesen Gegenstand und dessen gesamte
+Besatzung, während sie sich im Weltraum oder auf einem Himmelskörper befinden.
+Das Eigentum an Gegenständen, die in den Weltraum gestartet werden, einschliesslich der auf einem Himmelskörper gelandeten oder zusammengebauten Gegenstände, und an ihren Bestandteilen wird durch ihren Aufenthalt im Weltraum oder auf
+einem Himmelskörper oder durch ihre Rückkehr zur Erde nicht berührt. Werden
+solche Gegenstände oder Bestandteile davon ausserhalb der Grenzen des Vertragsstaates aufgefunden, in dem sie registriert sind, so werden sie dem betreffenden Staat
+zurückgegeben; dieser teilt auf Ersuchen vor ihrer Rückgabe Erkennungsmerkmale
+mit.
+Art. IX
+Bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und
+anderer Himmelskörper lassen sich die Vertragsstaaten von dem Grundsatz der
+Zusammenarbeit und gegenseitigen Hilfe leiten und üben ihre gesamte Tätigkeit im
+Weltraum einschliesslich des Mondes und anderer Himmelskörper mit gebührender
+Rücksichtnahme auf die entsprechenden Interessen aller anderen Vertragsstaaten
+aus.
+Die Vertragsstaaten führen die Untersuchung und Erforschung des Weltraums
+einschliesslich des Mondes und anderer Himmelskörper so durch, dass deren Kontamination vermieden und in der irdischen Umwelt jede ungünstige Veränderung
+infolge des Einbringens ausserirdischer Stoffe verhindert wird; zu diesem Zweck
+treffen sie, soweit erforderlich, geeignete Massnahmen. Hat ein Vertragsstaat Grund
+zu der Annahme, dass ein von ihm oder seinen Staatsangehörigen geplantes Unternehmen oder Experiment im Weltraum einschliesslich des Mondes und anderer
+Himmelskörper eine möglicherweise schädliche Beeinträchtigung von Tätigkeiten
+anderer Vertragsstaaten bei der friedlichen Erforschung und Nutzung des Weltraums
+einschliesslich des Mondes und anderer Himmelskörper verursachen könnte, so
+leitet er geeignete internationale Konsultationen ein, bevor er das Unternehmen oder
+Experiment in Angriff nimmt. Hat ein Vertragsstaat Grund zu der Annahme, dass
+ein von einem anderen Vertragsstaat geplantes Unternehmen oder Experiment im
+Weltraum einschliesslich des Mondes und anderer Himmelskörper eine möglicherweise schädliche Beeinträchtigung von Tätigkeiten bei der friedlichen Erforschung
+und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper verursachen könnte, so kann er Konsultationen über das Unternehmen oder
+Experiment verlangen.
+Art. X
+Um die internationale Zusammenarbeit bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper im Einklang mit den
+Zielen dieses Vertrags zu fördern, prüfen die Vertragsstaaten auf der Grundlage der
+Gleichberechtigung jegliches Ersuchen anderer Vertragsstaaten, ihnen Gelegenheit
+
+4
+
+Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+
+0.790
+
+zur Beobachtung des Flugs von Weltraumgegenständen zu geben, die von jenen
+Staaten gestartet werden.
+Die Art dieser Beobachtungsgelegenheit und die Bedingungen, zu denen sie gegebenenfalls gewährt wird, bedürfen der Festlegung durch Übereinkunft zwischen den
+betreffenden Staaten.
+Art. XI
+Um die internationale Zusammenarbeit bei der friedlichen Erforschung und Nutzung
+des Weltraums zu fördern, unterrichten die Vertragsstaaten, die im Weltraum einschliesslich des Mondes und anderer Himmelskörper tätig sind, den Generalsekretär
+der Vereinten Nationen sowie die Öffentlichkeit und die wissenschaftliche Welt in
+grösstmöglichem Umfang, soweit irgend tunlich, von der Art, der Durchführung,
+den Orten und den Ergebnissen dieser Tätigkeiten. Der Generalsekretär der Vereinten Nationen ist gehalten, diese Informationen unmittelbar nach ihrem Eingang
+wirksam weiterzuverbreiten.
+Art. XII
+Alle Stationen, Einrichtungen, Geräte und Raumfahrzeuge auf dem Mond und
+anderen Himmelskörpern sind Vertretern anderer Vertragsstaaten auf der Grundlage
+der Gegenseitigkeit zugänglich. Die Vertreter melden einen geplanten Besuch so
+rechtzeitig an, dass geeignete Konsultationen stattfinden und grösstmögliche Vorsichtsmassnahmen getroffen werden können, um in der zu besuchenden Anlage die
+Sicherheit zu gewährleisten und eine Beeinträchtigung des normalen Betriebs zu
+vermeiden.
+Art. XIII
+Dieser Vertrag findet Anwendung auf alle Tätigkeiten der Vertragsstaaten bei der
+Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer
+Himmelskörper, gleichviel ob sie von einem Vertragsstaat allein oder gemeinsam
+mit anderen Staaten durchgeführt werden; hierunter fallen auch Tätigkeiten im
+Rahmen zwischenstaatlicher Organisationen.
+Treten in Verbindung mit Tätigkeiten zwischenstaatlicher Organisationen zur Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper in der Praxis Fragen auf, so werden sie von den Vertragsstaaten entweder mit der zuständigen zwischenstaatlichen Organisation oder mit einem oder
+mehreren Mitgliedstaaten dieser Organisation geregelt, die Vertragsstaaten sind.
+Art. XIV
+1. Dieser Vertrag liegt für alle Staaten zur Unterzeichnung auf. Jeder Staat, der ihn
+vor seinem Inkrafttreten nach Absatz 3 nicht unterzeichnet hat, kann ihm jederzeit
+beitreten.
+
+5
+
+0.790
+
+Weltraumrecht
+
+2. Dieser Vertrag bedarf der Ratifizierung durch die Unterzeichnerstaaten. Die
+Ratifikations- und Beitrittsurkunden sind bei den Regierungen der Union der Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritannien und
+Nordirland sowie der Vereinigten Staaten von Amerika zu hinterlegen, die hiermit
+zu Depositarregierungen bestimmt werden.
+3. Dieser Vertrag tritt in Kraft, sobald fünf Regierungen einschliesslich der darin zu
+Depositarregierungen bestimmten ihre Ratifikationsurkunden hinterlegt haben.
+4. Für Staaten, deren Ratifikations- oder Beitrittsurkunden nach dem Inkrafttreten
+dieses Vertrags hinterlegt werden, tritt er mit Hinterlegung ihrer Ratifikations- oder
+Beitrittsurkunden in Kraft.
+5. Die Depositarregierungen unterrichten alsbald alle Unterzeichnerstaaten und alle
+beitretenden Staaten über den Zeitpunkt jeder Unterzeichnung und jeder Hinterlegung einer Ratifikations- oder Beitrittsurkunde zu diesem Vertrag, den Zeitpunkt
+seines Inkrafttretens und über sonstige Mitteilungen.
+6. Dieser Vertrag wird von den Depositarregierungen nach Artikel 102 der Charta
+der Vereinten Nationen registriert.
+Art. XV
+Jeder Vertragsstaat kann Änderungen dieses Vertrags vorschlagen. Änderungen
+treten für jeden Vertragsstaat, der sie annimmt, in Kraft, sobald die Mehrheit der
+Vertragsstaaten sie angenommen hat; für jeden weiteren Vertragsstaat treten sie mit
+der Annahme durch diesen in Kraft.
+Art. XVI
+Jeder Vertragsstaat kann diesen Vertrag ein Jahr nach dessen Inkrafttreten durch
+eine schriftliche, an die Depositarregierungen gerichtete Notifikation für sich kündigen. Die Kündigung wird ein Jahr nach Eingang dieser Notifikation wirksam.
+Art. XVII
+Dieser Vertrag, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird in den Archiven der Depositarregierungen hinterlegt. Beglaubigte Abschriften dieses Vertrags werden den Regierungen der Staaten, die ihn unterzeichnen oder ihm beitreten, von den
+Depositarregierungen zugeleitet.
+
+6
+
+Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+
+0.790
+
+Zu Urkund dessen haben die Unterzeichneten, hierzu gehörig befugt, diesen Vertrag
+unterschrieben.
+Geschehen zu London, Moskau und Washington am 27. Januar 1967 in drei Urschriften.
+(Es folgen die Unterschriften)
+
+7
+
+0.790
+
+Weltraumrecht
+
+Geltungsbereich am 16. März 2005
+Vertragsstaaten
+
+Ratifikation4
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Afghanistan
+Ägypten
+Antigua und Barbuda
+Äquatorialguinea
+Argentinien
+Australien
+Bahamas
+Bangladesch
+Barbados
+Belarus
+Belgien
+Benin
+Brasilien*
+Bulgarien
+Burkina Faso
+Chile
+China
+Hongkonga
+Dänemark
+Deutschland
+Dominikanische Republik
+Ecuador
+El Salvador
+Fidschi
+Finnland
+Frankreich
+Gambia
+Griechenland
+Indien
+Irak
+Irland
+Island
+Israel
+Italien
+Jamaika
+
+17. März
+10. Oktober
+26. Dezember
+16. Januar
+26. März
+10. Oktober
+11. August
+14. Januar
+12. September
+31. Oktober
+30. März
+19. Juni
+5. März
+28. März
+18. Juni
+8. Oktober
+30. Dezember
+3. Juni
+10. Oktober
+10. Februar
+21. November
+7. März
+15. Januar
+18. Juli
+12. Juli
+5. August
+2. Juni
+19. Januar
+18. Januar
+4. Dezember
+17. Juli
+5. Februar
+18. Februar
+4. Mai
+6. August
+
+4
+
+8
+
+In-Kraft-Treten
+
+1988
+1967
+1988 N
+1989 B
+1969
+1967
+1976 N
+1986 B
+1968 B
+1967
+1973
+1986 B
+1969
+1967
+1968
+1981
+1983 B
+1997
+1967
+1971
+1968
+1969
+1969
+1972 N
+1967
+1970
+1968
+1971
+1982
+1968
+1968
+1968
+1977
+1972
+1970
+
+17. März
+10. Oktober
+1. November
+16. Januar
+26. März
+10. Oktober
+10. Juli
+14. Januar
+12. September
+31. Oktober
+30. März
+19. Juni
+5. März
+10. Oktober
+18. Juni
+8. Oktober
+30. Dezember
+1. Juli
+10. Oktober
+10. Februar
+21. November
+7. März
+15. Januar
+10. Oktober
+10. Oktober
+5. August
+2. Juni
+19. Januar
+18. Januar
+4. Dezember
+17. Juli
+5. Februar
+18. Februar
+4. Mai
+6. August
+
+1988
+1967
+1981
+1989
+1969
+1967
+1973
+1986
+1968
+1967
+1973
+1986
+1969
+1967
+1968
+1981
+1983
+1997
+1967
+1971
+1968
+1969
+1969
+1970
+1967
+1970
+1968
+1971
+1982
+1968
+1968
+1968
+1977
+1972
+1970
+
+Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den
+Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen
+Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder
+mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betreffen die
+zuerst stattgefundene Hinterlegung.
+
+Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Japan
+Jemen
+Kanada
+Kasachstan
+Kenia
+Korea (Süd-)
+Kuwait
+Laos
+Libanon
+Libyen
+Madagaskar*
+Mali
+Marokko
+Mauritius
+Mexiko
+Mongolei
+Myanmar
+Nepal
+Neuseeland
+Niederlande
+Arubab
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen
+Österreich
+Pakistan
+Papua-Neuguinea
+Peru
+Polen
+Portugal
+Rumänien
+Russland
+Sambia
+San Marino
+Saudi-Arabien
+Schweden
+Schweiz
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Spanien
+
+10. Oktober
+1. Juni
+10. Oktober
+11. Juli
+19. Januar
+13. Oktober
+7. Juni
+27. November
+31. März
+3. Juli
+22. August
+11. Juni
+21. Dezember
+7. April
+31. Januar
+10. Oktober
+18. März
+10. Oktober
+31. Mai
+10. Oktober
+20. Dezember
+10. Oktober
+17. April
+14. November
+1. Juli
+26. Februar
+8. April
+27. Oktober
+28. Februar
+30. Januar
+29. Mai
+9. April
+10. Oktober
+20. August
+29. Oktober
+17. Dezember
+11. Oktober
+18. Dezember
+5. Januar
+13. Juli
+10. September
+17. Mai
+27. November
+
+0.790
+
+In-Kraft-Treten
+
+1967
+1979 B
+1967
+1998 B
+1984 B
+1967
+1972 B
+1972
+1969
+1968 B
+1968 B
+1968 B
+1967 B
+1969 N
+1968
+1967
+1970
+1967
+1968
+1969
+1985
+1969
+1967
+1967 B
+1969
+1968
+1968
+1980 N
+1979
+1968
+1996 B
+1968
+1967
+1973 B
+1968
+1976 B
+1967
+1969
+1978 B
+1967
+1976 B
+1993 N
+1968 B
+
+10. Oktober
+1. Juni
+10. Oktober
+11. Juli
+19. Januar
+13. Oktober
+7. Juni
+27. November
+31. März
+3. Juli
+22. August
+11. Juni
+21. Dezember
+12. März
+31. Januar
+10. Oktober
+18. März
+10. Oktober
+31. Mai
+10. Oktober
+1. Januar
+10. Oktober
+10. Oktober
+14. November
+1. Juli
+26. Februar
+8. April
+16. September
+28. Februar
+30. Januar
+29. Mai
+9. April
+10. Oktober
+20. August
+29. Oktober
+17. Dezember
+11. Oktober
+18. Dezember
+5. Januar
+10. Oktober
+10. September
+1. Januar
+27. November
+
+1967
+1979
+1967
+1998
+1984
+1967
+1972
+1972
+1969
+1968
+1968
+1968
+1967
+1968
+1968
+1967
+1970
+1967
+1968
+1969
+1986
+1969
+1967
+1967
+1969
+1968
+1968
+1975
+1979
+1968
+1996
+1968
+1967
+1973
+1968
+1976
+1967
+1969
+1978
+1967
+1976
+1993
+1968
+9
+
+0.790
+
+Vertragsstaaten
+
+Weltraumrecht
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+In-Kraft-Treten
+
+Sri Lanka
+18. November
+1986
+18. November
+1986
+St. Vincent und die Grenadinen 13. Mai
+1999 N
+10. Oktober
+1967
+Südafrika
+30. September 1968
+30. September 1968
+Syrien
+19. November
+1968 B
+19. November
+1968
+Thailand
+5. September 1968
+5. September 1968
+Tonga
+22. Juni
+1971 N
+4. Juni
+1970
+Tschechische Republik
+15. September 1993 N
+1. Januar
+1993
+Tunesien
+28. März
+1968
+28. März
+1968
+Türkei
+27. März
+1968
+27. März
+1968
+Uganda
+24. April
+1968 B
+24. April
+1968
+Ukraine
+31. Oktober
+1967
+31. Oktober
+1967
+Ungarn
+26. Juni
+1967
+10. Oktober
+1967
+Uruguay
+31. August
+1970
+31. August
+1970
+Venezuela
+3. März
+1970
+3. März
+1970
+Vereinigte Staaten
+10. Oktober
+1967
+10. Oktober
+1967
+Vereinigtes Königreich
+10. Oktober
+1967
+10. Oktober
+1967
+Anguilla
+10. Oktober
+1967
+10. Oktober
+1967
+Gebiete unter territorialer
+Souveränität
+10. Oktober
+1967
+10. Oktober
+1967
+Vietnam
+20. Juni
+1980 B
+20. Juni
+1980
+Zypern
+5. Juli
+1972
+5. Juli
+1972
+*
+a
+
+b
+
+10
+
+Vorbehalte und Erklärungen siehe hiernach.
+Vom 30. Dez. 1983 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
+Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
+nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
+Niederlande.
+
+Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+
+0.790
+
+Vorbehalte und Erklärungen
+Brasilien
+Die brasilianische Regierung legt Artikel 10 des Vertrages als ausdrückliche Feststellung aus, dass die Gewährung von Beobachtungsgelegenheiten durch die Vertragsstaaten einer Übereinkunft zwischen den betreffenden Staaten bedarf.
+Madagaskar
+Die Regierung der Madagassischen Republik versteht, dass die Bestimmungen von
+Artikel 10 in keiner Weise den Grundsatz der nationalen Souveränität des Staates
+beeinträchtigen können, der in seinem Entscheid über die allfällige Einrichtung
+fremder Beobachtungsstationen auf seinem Boden frei bleibt und das Recht behält,
+von Fall zu Fall die Bedingungen für deren Einrichtung festzulegen.
+
+11
+
+0.790
+
+12
+
+Weltraumrecht
