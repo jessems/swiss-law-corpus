@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "977"
 title: "Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/57174/de"
+version: "2004-04-01"
+source: "https://www.lexfind.ch/tolv/57176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10824"
 format: "pdf"
 ---
@@ -61,9 +61,9 @@ g.
 §4
 
 administrative Massnahmen (Art. 35 Sprengstoffgesetz).
-Amt für Industrie, Gewerbe und Handel
+Die Dienststelle Wirtschaft und Arbeit 5a
 
-Dem Amt für Industrie, Gewerbe und Handel obliegt der Vollzug der Massnahmen zum Schutze der
+Der Dienststelle Wirtschaft und Arbeit 5a obliegt der Vollzug der Massnahmen zum Schutze der
 Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
 
 II. Verfahren
@@ -116,7 +116,6 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a.
 
 Verordnung über das Schiessen bei Hochzeiten und andern Festlichkeiten vom 10. April 1970 7 ;
-8
 
 b. Beschluss über den Verkauf und das Abbrennen von Knallfeuerwerk vom 30. Januar 1947 8 .
 §9
@@ -130,3 +129,55 @@ Luzern, 16. Februar 1981
 Im Namen des Regierungsrates
 Der Schultheiss: Kennel
 Der Staatsschreiber: Schwegler
+
+* G 1981 41. Vom Bundesrat am 30. März 1981 genehmigt.
+1 SR 941.41
+2 SRL Nr. 680
+3 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 2 und 3
+die Bezeichnung «Polizeidepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+4 SR 941.41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5 SR 941.411. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+5a Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie,
+Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+6 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 463).
+7 V XVII 846
+8 V XIV 18
+
+Tabelle der Änderungen der Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz vom 16.
+Februar 1981 (G 1981 41)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+16. 12. 03
+
+—
+
+G 2003 463
+
+§7
+
+geändert
+
+1
