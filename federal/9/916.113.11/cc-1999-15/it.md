@@ -4,23 +4,21 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate)"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20030701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.113.11
 Ordinanza
 concernente la valorizzazione, l’importazione
 e l’esportazione di patate
-
-916.113.11
-
 (Ordinanza sulle patate)
-del 7 dicembre 1998 (Stato 17 dicembre 2002)
+del 7 dicembre 1998 (Stato 30 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoversi 2 e 4, 24 capoverso 1, 177 capoverso 1 e 180
-capoverso 3 della legge sull’agricoltura1,
+capoverso 3 della legge federale del 29 aprile 19981 sull’agricoltura,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -46,16 +44,14 @@ patate.
 zioni per la certificazione di cui all’articolo 11 dell’ordinanza del 7 dicembre 19982
 sulle sementi.
 5 Per prodotti di patate s’intendono i prodotti destinati all’alimentazione umana che
-
 vengono fabbricati in tutto o in parte con patate destinate alla valorizzazione.
 6 Per patate declassate s’intendono le patate non cernite, le patate da tavola o le
-
 patate destinate alla valorizzazione che sono impiegate come foraggio fresco e, a tale
 scopo, marcate con un colorante alimentare autorizzato.
 7 Per patate indigene s’intendono le patate prodotte sul territorio doganale svizzero,
+
 sul territorio fuori della linea doganale, come pure su superfici gestite per tradizione
 familiare nella zona economica estera conformemente alla legislazione doganale.
-
 RU 1999 77
 1
 RS 910.1
@@ -65,18 +61,20 @@ RS 916.151
 1
 
 916.113.11
-
 Art. 3
 
 Agricoltura
 
 Domande
 
-1 Le domande trasmesse per telefax sono ammesse, sempre che l’originale o il sup-
+1 Le domande trasmesse per telefax sono ammesse, sempre che l’originale o il
 
-porto di dati autorizzato dalle autorità competenti sia inoltrato il giorno feriale successivo (determinante è il timbro postale o, se la domanda è consegnata direttamente, l’annotazione d’entrata). Per stabilire la tempestività delle domande inviate
-per telefax o per posta elettronica (e-mail) è determinante l’ora di trasmissione stampata sul fax o indicata nella comunicazione elettronica.
+supporto di dati autorizzato dalle autorità competenti sia inoltrato il giorno feriale
+successivo (determinante è il timbro postale o, se la domanda è consegnata direttamente, l’annotazione d’entrata). Per stabilire la tempestività delle domande inviate
+per telefax o per posta elettronica (e-mail) è determinante l’ora di trasmissione
+stampata sul fax o indicata nella comunicazione elettronica.
 2 Se una domanda è incompleta o compilata in modo scorretto, l’autorità competente
+
 accorda un termine suppletivo di tre giorni feriali per porre rimedio alle mancanze.
 
 Capitolo 2: Provvedimenti di valorizzazione
@@ -102,6 +100,7 @@ Mandati di valorizzazione
 
 federale dell’agricoltura (Ufficio federale) incarica organizzazioni di
 eseguire i provvedimenti nell’ambito della valorizzazione delle patate (organizzazioni incaricate).
+
 2 Il mandato è conferito mediante contratto scritto per al massimo quattro anni; può
 
 essere rinnovato. Non sussiste alcun diritto alla conclusione di un mandato di valorizzazione.
@@ -171,13 +170,17 @@ i detentori di scorte che impiegano come alimenti per animali nell’azienda le
 patate che hanno declassato a proprio rischio e pericolo o che le rivendono
 come tali.4
 
-2 I produttori devono, entro il 31 dicembre dell’anno corrente, inoltrare all’organizzazione incaricata le domande di contributo, unitamente all’indicazione dei
-quantitativi.
-3 I detentori di scorte che intendono richiedere contributi devono, entro il 30 no-
+2 I produttori devono, entro il 31 dicembre dell’anno corrente, inoltrare all’orga-
 
-vembre dell’anno corrente, notificare all’Ufficio federale le proprie scorte. Le
+nizzazione incaricata le domande di contributo, unitamente all’indicazione dei
+quantitativi.
+3I
+
+detentori di scorte che intendono richiedere contributi devono, entro il
+30 novembre dell’anno corrente, notificare all’Ufficio federale le proprie scorte. Le
 domande di contributo, unitamente all’indicazione dei quantitativi, devono essere
 inoltrate all’organizzazione incaricata entro il 31 maggio dell’anno seguente.5
+
 3
 4
 5
@@ -192,7 +195,6 @@ dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4062).
 3
 
 916.113.11
-
 Art. 10
 
 Agricoltura
@@ -202,13 +204,15 @@ Controllo delle patate declassate
 1 L’organizzazione incaricata controlla le patate declassate, unitamente all’indica-
 
 zione dei quantitativi.
-2 Se un produttore o un detentore di scorte contesta il quantitativo corretto dal controllore, le patate sono pesate sotto sorveglianza. Nel caso in cui risulti uno scarto
-del 10 per cento o più rispetto all’indicazione del quantitativo del controllore,
+2 Se un produttore o un detentore di scorte contesta il quantitativo corretto dal
+
+controllore, le patate sono pesate sotto sorveglianza. Nel caso in cui risulti uno
+scarto del 10 per cento o più rispetto all’indicazione del quantitativo del controllore,
 l’organizzazione incaricata sopporta i costi della pesatura. Negli altri casi, questi
 sono sostenuti dal produttore o dal detentore di scorte.6
 3 I costi della pesatura sono calcolati in base alla tariffa oraria abitualmente applicata
-per la manodopera agricola e agli altri costi comprovati.
 
+per la manodopera agricola e agli altri costi comprovati.
 Art. 11
 
 Contributi per le scorte e l’essiccazione
@@ -218,16 +222,20 @@ Contributi per le scorte e l’essiccazione
 tavola. Se questa merce è impiegata come foraggio o essiccata dopo il primo dell’anno, si versano contributi supplementari per compensare il minor valore.
 2 Le aziende d’essiccazione che trasformano in alimenti per animali le eccedenze di
 
-patate non cernite, di patate da tavola e di patate destinate alla valorizzazione ricevono contributi per l’essiccazione.
+patate non cernite, di patate da tavola e di patate destinate alla valorizzazione
+ricevono contributi per l’essiccazione.
 Art. 12
 
 Conferimento dei mandati d’immagazzinamento
 e di valorizzazione
 
 1 L’organizzazione incaricata affida l’immagazzinamento di scorte e l’essiccazione a
+
 gestori di depositi e ad aziende di trasformazione.
 2 Il conferimento deve aver luogo nell’ambito della procedura libera o selettiva. Gli
-articoli 8-23, 26 e 27 della legge federale del 16 dicembre 19947 sugli acquisti pubblici nonché le disposizioni esecutive della relativa ordinanza dell’11 dicembre
+
+articoli 8–23, 26 e 27 della legge federale del 16 dicembre 19947 sugli acquisti
+pubblici nonché le disposizioni esecutive della relativa ordinanza dell’11 dicembre
 19958 si applicano per analogia. Nelle offerte vanno inclusi i costi di trasporto.
 3 I mandati di valorizzazione possono essere conferiti soltanto se l’offerente si impe-
 
@@ -307,11 +315,10 @@ Contributi per l’esportazione
 
 1 I contributi per l’esportazione sono versati per le esportazioni di prodotti di patate,
 
-convertite in equivalenti di patate. Le esportazioni devono essere comprovate
-mediante un attestato doganale.
+convertite in equivalenti di patate. Le esportazioni devono essere comprovate mediante un attestato doganale.
 2 L’Ufficio federale assegna i contributi in funzione dei mezzi a sua disposizione
-secondo l’ordine d’entrata delle domande.
 
+secondo l’ordine d’entrata delle domande.
 9
 
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° lug. 2003
@@ -324,6 +331,7 @@ Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° lug. 200
 Agricoltura
 
 3 Nel giorno in cui i contributi limite o la limitazione quantitativa si esauriscono, i
+
 contributi vengono ridotti proporzionalmente in funzione delle domande giunte in
 quel giorno.
 
@@ -344,9 +352,9 @@ b.
 
 CP 14.2: prodotti di patate.
 
-2 Il contingente doganale parziale per le patate è suddiviso nelle seguenti categorie
+2 Il contingente doganale parziale per le patate è suddiviso nelle seguenti categorie di
+merci:
 
-di merci:
 a.
 
 patate da semina;
@@ -371,24 +379,27 @@ b.
 prodotti finiti.
 
 4 L’attribuzione delle voci di tariffa per le singole categorie di merci è disciplinata in
-allegato.
 
+allegato.
 Art. 19
 
 Ripartizione dei contingenti doganali parziali tra le categorie
 di merci
 
 1 Dopo aver sentito le cerchie interessate e tenuto conto della situazione del mercato,
+
 l’Ufficio federale fissa il quantitativo delle categorie di merci; può prevedere uno
 scaglionamento nel tempo.
-2 L’Ufficio federale stabilisce il periodo in cui le patate e i prodotti di patate assegnati possono essere importati.
+2 L’Ufficio federale stabilisce il periodo in cui le patate e i prodotti di patate
+assegnati possono essere importati.
 
 Art. 20
 
 Modifica dei contingenti doganali parziali
 
 Il Dipartimento federale dell’economia può, dopo aver sentito le cerchie interessate,
-incrementare temporaneamente i contingenti doganali parziali per le patate e i prodotti di patate in caso di insufficiente approvvigionamento del mercato indigeno.
+incrementare temporaneamente i contingenti doganali parziali per le patate e i
+prodotti di patate in caso di insufficiente approvvigionamento del mercato indigeno.
 
 6
 
@@ -465,11 +476,6 @@ Le quote del contingente doganale per prodotti di patate sono assegnate mediante
 asta.
 Art. 2610
 
-Quantitativo d’asta massimo
-
-Per offerente e per categoria di merce, la quota di contingente doganale non deve
-superare il quantitativo di 500 tonnellate di equivalenti di patate.
-
 Capitolo 4: Disposizioni finali
 Art. 27
 
@@ -477,17 +483,7 @@ Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, nella misura in cui altre autorità non
 siano state incaricate della sua esecuzione.
-Art. 28
-
-Disposizioni transitorie
-
-1 La valorizzazione del raccolto 1998 avviene conformemente alle disposizioni del-
-
-l’ordinanza dell’11 settembre 197411 concernente l’utilizzazione del raccolto delle
-patate.
-2 L’inoltro di domande riguardanti il contingente doganale parziale per le patate è
-
-possibile per il periodo di contingentamento 1999 fino all’8 gennaio 1999.
+Art. 2811
 Art. 29
 
 Entrata in vigore
@@ -499,8 +495,8 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 8
 
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 328).
-[RU 1974 1496, 1991 2090, 1994 1917, 1995 1986, 1996 2533, 1997 433 780 1212]
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
 
 916.113.11
 
@@ -545,9 +541,10 @@ Prodotti finiti
 
 Patate, anche cotte in acqua o al vapore, congelate, importate nei
 limiti del contingente doganale n. 14
-Miscele di ortaggi o legumi con < del 10% di piselli, fagiolini, spinaci, spinaci della Nuova Zelanda, carote, cavolfiore, cavoletti di
-Bruxelles, broccoli, cavolo rapa, scorzonera, bietole, lattuga, porro,
-rabarbaro, sedano, cipolle da tavola e zucchine, contenenti patate,
+Miscele di ortaggi o legumi con < del 10% di piselli, fagiolini, spinaci,
+spinaci della Nuova Zelanda, carote, cavolfiore, cavoletti di Bruxelles,
+broccoli, cavolo rapa, scorzonera, bietole, lattuga, porro, rabarbaro,
+sedano, cipolle da tavola e zucchine, contenenti patate,
 anche cotte in acqua o al vapore, congelate, importate nei limiti del
 contingente doganale n. 14
 Patate, essiccate e tagliate in pezzi o a fette, ma non altrimenti

@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordonnance du 7 décembre 1998 concernant la mise en valeur ainsi que l'importation et l'exportation de pommes de terre (Ordonnance sur les pommes de terre)"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20030701-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant la mise en valeur ainsi que l’importation
 et l’exportation de pommes de terre
 (Ordonnance sur les pommes de terre)
-du 7 décembre 1998 (Etat le 17 décembre 2002)
+du 7 décembre 1998 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2 et 4, 24, al. 1, 177, al. 1, et 180, al. 3, de la loi du 29 avril 1998
@@ -45,20 +45,20 @@ consommation et destinées à l’alimentation humaine.
 
 triées, se prêtant à la transformation et servant à la fabrication industrielle de produits à base de pommes de terre.
 4 Sont réputés plants de pommes de terre, les plants de pommes de terre reconnus en
+
 vertu de l’art. 11 de l’ordonnance du 7 décembre 1998 sur les semences2.3
 5 Sont réputés produits à base de pommes de terre, les produits destinés à l’alimen-
 
 tation humaine, fabriqués entièrement ou partiellement à partir de pommes de terre
 destinées à la transformation.
 6 Sont réputées pommes de terre déclassées, les pommes de terre de table ou les
+
 pommes de terre destinées à la transformation non triées que l’on entend affourager
 à l’état frais et qui sont à cette fin marquées à l’aide d’un colorant alimentaire autorisé.
-
 RO 1999 77
 RS 910.1
 RS 916.151
-Désignation dans la loi du 9 oct. 1986 sur le tarif des douanes (RS 632.10) sous la
-dénomination «pommes de terre de semence» (RO 2001 328).
+Désignation dans la loi du 9 oct. 1986 sur le tarif des douanes (RS 632.10) sous la dénomination «pommes de terre de semence» (RO 2001 328).
 
 1
 2
@@ -71,20 +71,20 @@ dénomination «pommes de terre de semence» (RO 2001 328).
 Agriculture
 
 7 Sont réputées suisses, les pommes de terre produites sur le territoire douanier
-suisse, dans les enclaves douanières suisses ou sur des surfaces exploitées traditionnellement dans la zone limitrophe étrangère conformément à la législation douanière.
 
+suisse, dans les enclaves douanières suisses ou sur des surfaces exploitées traditionnellement dans la zone limitrophe étrangère conformément à la législation douanière.
 Art. 3
 
 Demandes
 
-1 Les demandes envoyées par fax sont licites, à condition que l’original ou le sup-
+1 Les demandes envoyées par fax sont licites, à condition que l’original ou le support
 
-port électronique autorisé par l’autorité compétente parvienne à cette dernière le jour
-ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la
-date de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date
-et l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception
-figurant sur l’E-Mail font foi.
-2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requérant un délai supplémentaire de trois jours ouvrables pour la rectifier.
+électronique autorisé par l’autorité compétente parvienne à cette dernière le jour ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la date
+de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date et
+l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception figurant sur l’E-Mail font foi.
+2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requé-
+
+rant un délai supplémentaire de trois jours ouvrables pour la rectifier.
 
 Chapitre 2
 Section 1
@@ -114,10 +114,11 @@ Mandats de mise en valeur
 
 fédéral de l’agriculture (office) charge des organisations mandatées
 d’exécuter les mesures de mise en valeur des pommes de terre.
+
 2 Le mandat de mise en valeur est attribué par contrat écrit pour une période maxi-
 
-male de quatre ans et peut être renouvelé. Il n’existe aucun droit à la conclusion
-d’un mandat de mise en valeur.
+male de quatre ans et peut être renouvelé. Il n’existe aucun droit à la conclusion d’un
+mandat de mise en valeur.
 Art. 6
 
 Frais d’administration
@@ -192,6 +193,7 @@ qu’ils ont déclassées à leurs risques et périls et pour leur propre compte
 qui les vendent pour l’affouragement.5
 
 2 Les producteurs doivent adresser leur demande de contributions à l’organisation
+
 mandatée, le 31 décembre de l’année en cours au plus tard, en indiquant les quantités.
 3 Les entrepositaires qui souhaitent demander des contributions doivent annoncer
 
@@ -221,6 +223,7 @@ Contrôle des pommes de terre déclassées
 
 indiquées.
 2 Si le producteur ou l’entrepositaire conteste la quantité corrigée par le contrôleur,
+
 les pommes de terre sont pesées sous surveillance. Lorsque le résultat dépasse de
 10 % ou davantage l’estimation du contrôleur, l’organisation mandatée supporte les
 frais de pesage. Dans les autres cas, ceux-ci sont à la charge du producteur ou de
@@ -253,6 +256,7 @@ mation les mandats de stockage et de déshydratation.
 analogie les art. 8 à 23, 26 et 27 de la loi fédérale du 16 décembre 1994 sur les marchés publics8 ainsi que les dispositions d’exécution contenues dans l’ordonnance du
 11 décembre 1995 sur les marchés publics9. Les frais de transport doivent être compris dans les offres.
 3 Les mandats de transformation ne seront attribués que si l’offrant s’engage par
+
 écrit envers l’organisation mandatée à payer au producteur le prix minimum qu’elle
 a fixé pour les livraisons de pommes de terre après avoir consulté les milieux intéressés.
 
@@ -322,8 +326,8 @@ Contributions à l’exportation de produits à base de pommes de terre
 francs par an à l’exportation de produits à base de pommes de terre; seule une quantité maximale de 5400 t d’équivalents de pommes de terre peut être exportée au
 moyen de ces contributions.
 2 Ces contributions peuvent compenser au plus l’écart entre les prix suisses et les
-prix étrangers pour les pommes de terre destinées à la transformation.
 
+prix étrangers pour les pommes de terre destinées à la transformation.
 Art. 16
 
 Demandes
@@ -337,8 +341,7 @@ Contributions à l’exportation
 1 Les contributions à l’exportation sont versées pour les exportations de produits à
 
 base de pommes de terre, convertis en équivalents de pommes de terre. Les exportations doivent être attestées au moyen d’un acquit de douane.
-2 L’office accorde les contributions en fonction des moyens dont il dispose et dans
-l’ordre d’arrivée des demandes de contributions.
+
 10
 
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er juillet 2003
@@ -350,6 +353,9 @@ Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1e
 
 Agriculture
 
+2 L’office accorde les contributions en fonction des moyens dont il dispose et dans
+
+l’ordre d’arrivée des demandes de contributions.
 3 Le jour où le plafond des contributions ou les quantités maximales sont atteints, le
 
 solde des contributions est versé proportionnellement aux demandes parvenues le
@@ -403,14 +409,15 @@ b.
 produits finis.
 
 4 L’attribution des numéros du tarif douanier aux catégories de marchandises est
-réglementée dans l’annexe.
 
+réglementée dans l’annexe.
 Art. 19
 
 Répartition des contingents tarifaires partiels entre les catégories
 de marchandises et libération des importations
 
 1 L’office fixe la quantité des catégories de marchandises après avoir consulté les
+
 milieux concernés et en tenant compte de la situation du marché; il peut prévoir un
 échelonnement dans le temps.
 2 Il détermine la durée pendant laquelle les pommes de terre et les produits à base de
@@ -458,10 +465,10 @@ par les entreprises de conditionnement durant la période de référence;
 c.
 
 s’agissant des pommes de terre destinées à la transformation: la quantité de
-pommes de terre prises en charge par les entreprises de transformation
-durant la période de référence.
+pommes de terre prises en charge par les entreprises de transformation durant la période de référence.
 
 2 Est réputé période de référence, l’intervalle entre le 18e et le 7e mois précédant la
+
 période contingentaire concernée.
 3 Les pièces accompagnant la demande doivent apporter la preuve exacte des presta-
 
@@ -482,6 +489,7 @@ Parts de contingent tarifaire
 en fonction de la prestation en faveur de la production suisse par chaque organisation ou par chaque entreprise proportionnellement à l’ensemble des prestations que
 les requérants ont légalement fait valoir.
 2 Une part de contingent tarifaire n’est attribuée que si la prestation en faveur de la
+
 production suisse équivaut à plus de 100 t.
 
 7
@@ -499,11 +507,6 @@ Attribution
 Les parts de contingent tarifaire de produits à base de pommes de terre sont attribuées par adjudication.
 Art. 2611
 
-Part de contingent tarifaire maximale
-
-La part de contingent tarifaire maximale attribuée par enchérisseur et par catégorie
-de marchandise ne doit pas dépasser 500 t d’équivalents de pommes de terre.
-
 Chapitre 4
 
 Dispositions finales
@@ -514,16 +517,7 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
-Art. 28
-
-Dispositions transitoires
-
-1 La récolte de 1998 est mise en valeur conformément aux dispositions de l’ordon-
-
-nance du 11 septembre 1974 sur l’utilisation des récoltes de pommes de terre12.
-2 Les demandes portant sur le CTP de pommes de terre pour la période contingen-
-
-taire 1999 peuvent être présentées le 8 janvier 1999 au plus tard.
+Art. 2812
 Art. 29
 
 Entrée en vigueur
@@ -535,9 +529,8 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 328).
-[RO 1974 1496, 1991 2090, 1994 1917, 1995 1986, 1996 2533, 1997 433 780 1212]
+Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5419).
+Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5419).
 
 916.113.11
 
@@ -627,9 +620,9 @@ semoule ou flocons, les pommes de terre sous forme de rondelles minces
 ou de bâtonnets, frites dans la graisse ou l’huile, les produits extrudés et
 les produits confits au sucre
 Mélanges de légumes, préparés ou conservés autrement qu’au vinaigre,
-non congelés, contenant des pommes de terre importées dans les limites
-du contingent tarifaire no 14 (autres que les légumes homogénéisés du
-numéro 2005.1000 et que les produits confits au sucre)
+non congelés, contenant des pommes de terre importées dans les limites du
+contingent tarifaire no 14 (autres que les légumes homogénéisés du numéro
+2005.1000 et que les produits confits au sucre)
 
 2005.9021, 9051
 
