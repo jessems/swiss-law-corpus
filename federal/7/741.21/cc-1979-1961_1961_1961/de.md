@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Signalisationsverordnung vom 5. September 1979 (SSV)"
 short: "SSV"
 lang: "de"
-version: "2002-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20020923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20020923-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Signalisationsverordnung
 741.21
 
 (SSV)1
-vom 5. September 1979 (Stand am 15. Oktober 2002)
+vom 5. September 1979 (Stand am 22. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 6, 32, 57, 103 Absatz 1 und 106 Absatz 1
@@ -759,13 +759,16 @@ Art. 22
 
 Höchstgeschwindigkeit
 
-1 Das
+1 Die Signale «Höchstgeschwindigkeit» (2.30) und «Höchstgeschwindigkeit 50 ge-
 
-Signal «Begegnungszone» (2.59.5) kennzeichnet Strassen in Wohn- oder
-Geschäftsbereichen, auf denen die Fussgänger und Benützer von fahrzeugähnlichen
-Geräten die ganze Verkehrsfläche benützen dürfen. Sie sind gegenüber den Fahrzeugführern vortrittsberechtigt, dürfen jedoch die Fahrzeuge nicht unnötig behindern.45
+nerell» (2.30.1) nennen die Geschwindigkeit in Stundenkilometern (km/h), welche
+die Fahrzeuge auch bei günstigen Strassen-, Verkehrs- und Sichtverhältnissen nicht
+überschreiten dürfen. Die signalisierte Höchstgeschwindigkeit wird mit dem Signal
+«Ende der Höchstgeschwindigkeit» (2.53) oder «Ende der Höchstgeschwindigkeit
+50 generell» (2.53.1) aufgehoben.45
+2 Drängt sich auf Strassen mit schnellem Verkehr eine erhebliche Geschwindigkeits-
 
-2 Drängt sich auf Strassen mit schnellem Verkehr eine erhebliche Geschwindigkeitsherabsetzung auf (Art. 108), wird die Höchstgeschwindigkeit stufenweise gesenkt.
+herabsetzung auf (Art. 108), wird die Höchstgeschwindigkeit stufenweise gesenkt.
 3 Der Beginn der allgemeinen Höchstgeschwindigkeit von 50 km/h (Art. 4a Abs. 1
 
 Bst. a VRV) wird mit dem Signal «Höchstgeschwindigkeit 50 generell» (2.30.1)
@@ -789,8 +792,8 @@ steht dort, wo keine der beiden Strassenseiten mehr dicht bebaut ist.46
 Fassung gemäss Ziff. II der V vom 3. Dez. 1990 über die Änderung und Aufhebung von
 Erlassen des Strassenverkehrs infolge der Revision vom 6. Okt. 1989 des BG über den
 Strassenverkehr (V vom 3. Dez. 1990), in Kraft seit 1. Febr. 1991 (AS 1991 78).
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1935).
+Fassung gemäss Ziff. II der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984 (AS 1983
+1651).
 Fassung gemäss Ziff. II der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984
 (AS 1983 1651).
 
@@ -3736,9 +3739,8 @@ die Aufsicht führen.
 
 Entfernung und Änderung von Signalen und Markierungen auf
 Nationalstrassen 1. und 2. Klasse bedürfen der Bewilligung des Bundesamtes; ausgenommen sind Signale und Markierungen im Zusammenhang mit Bau und Unterhalt, die nicht länger als ein Jahr gelten und von der Behörde nach den vom UVEK
-erlassenen Richtlinien aufgestellt werden können. Für den Erlass von Verkehrsanordnungen gelten die Artikel 108 Absatz 1 und 110 Absatz 2.184
+erlassenen Richtlinien aufgestellt werden können. Für den Erlass von Verkehrsanordnungen gilt Artikel 110 Absatz 2.184
 4 Dem Bund obliegt die Signalisation auf seinen Strassen und Grundstücken, die
-
 Kennzeichnung der Zollhaltestellen (Art. 31 Abs. 1) sowie die Signalisation im Zusammenhang mit militärischen Verkehrsanordnungen.185
 5 Ferner dürfen nach den Weisungen der Behörde aufstellen:
 
@@ -3760,25 +3762,7 @@ Bauunternehmer die bei Baustellen erforderlichen Signale (Art. 80 und 81).
 6 Die Behörde hört die Eisenbahnaufsichtsbehörde und die Bahnverwaltung an, be-
 
 vor sie Signale zur Warnung vor Bahnübergängen, Strassenbahn- und Anschlussgeleisen anbringen oder entfernen lässt.
-
-182
-183
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-184 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
-(AS 1998 1440).
-185 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
-
-58
-
-Signalisationsverordnung
-
 Art. 105
-
-741.21
 
 Aufsicht
 
@@ -3786,6 +3770,22 @@ Aufsicht
 
 die von Gemeinden, Organisationen oder Privaten nach Artikel 104 Absätze 2 und 5
 sowie Artikel 115 Absatz 3 angebrachten Signale.
+182
+183
+
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+184 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+185 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
+(AS 1992 514).
+
+58
+
+Signalisationsverordnung
+
+741.21
+
 2 Die Behörde lässt unnötige Signale entfernen, beschädigte ersetzen und sorgt für
 
 rechtzeitiges Erneuern der Markierungen. Signale, die ohne Bewilligung angebracht
@@ -3811,8 +3811,9 @@ Die Einsprache ist ausgeschlossen gegen Signale und Markierungen, deren
 Anbringung vom Bund angeordnet oder bewilligt wird (Art. 104 Abs. 3 und
 4; Art. 23 Abs. 2 SDR in Verbindung mit Art. 19 Abs. 1 Bst. g und h).
 
-2 Soweit Entscheide über Einsprachen nicht durch die letzte kantonale Instanz getroffen werden, unterliegen sie der Beschwerde an eine vom Kanton zu bezeichnende Oberbehörde. Gegen letztinstanzliche kantonale Entscheide kann nach dem
-Verwaltungsverfahrensgesetz beim Bundesrat Beschwerde geführt werden.
+2 Gegen letztinstanzliche kantonale Entscheide kann nach Massgabe der allgemeinen
+
+Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.188
 
 15. Kapitel:
 Verkehrsanordnungen und Verkehrsbeschränkungen
@@ -3823,18 +3824,28 @@ Grundsätze
 1 Örtliche Verkehrsanordnungen (Art. 3 Abs. 3 und 4 SVG), die durch Vorschrifts-
 
 oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter angezeigt
-werden, sind von der Behörde zu verfügen und mit Rechtsmittelbelehrung zu
-veröffentlichen. Diese Signale dürfen erst angebracht werden, wenn die Verfügung
-vollstreckbar ist. Die Absätze 2, 3 und 4 sind vorbehalten.188
+werden, sind von der Behörde oder dem Bundesamt zu verfügen und mit Rechtsmittelbelehrung zu veröffentlichen.189 Diese Signale dürfen erst angebracht werden,
+wenn die Verfügung vollstreckbar ist. Die Absätze 2, 3 und 4 sind vorbehalten.190
+2 Die Behörde oder das Bundesamt kann Signale für örtliche Verkehrsanordnungen
+nach Absatz 1 vor der Veröffentlichung der Verfügung während höchstens 60 Tagen
+anbringen, wenn die Verkehrssicherheit dies erfordert.191
 
 186
 187
+188
+189
+190
+191
 
 Aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
-188 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3213).
+Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
 (AS 1992 514).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
 
 59
 
@@ -3842,17 +3853,13 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 
 Strassenverkehr
 
-2 Die Behörde kann Signale für örtliche Verkehrsanordnungen nach Absatz 1 vor
-
-der Veröffentlichung der Verfügung während höchstens 60 Tagen anbringen, wenn
-die Verkehrssicherheit dies erfordert.189
 2bis Versuche mit Verkehrsmassnahmen dürfen höchstens für ein Jahr angeordnet
 
-werden.190
+werden.192
 3 Die Anbringung der Markierungen und folgender Signale muss weder verfügt noch
-veröffentlicht werden:
 
-a.191 «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1);
+veröffentlicht werden:
+a.193 «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1);
 b.
 
 «Verbot für Fahrzeuge mit wassergefährdender Ladung» (2.11);
@@ -3892,34 +3899,36 @@ k.
 
 l.
 
-...192;
+...194;
 
 m. Lichtsignale;
 n.
 
 In Absatz 1 nicht genannte Signale;
 
-o.193 «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der
-Verordnung vom 6. Juni 1983194 über die Durchgangsstrassen.195
+o.195 «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der
+Verordnung vom 6. Juni 1983196 über die Durchgangsstrassen.197
 4 Vorübergehende Anordnungen der Polizei (Art. 3 Abs. 6 SVG), die länger als acht
 
 Tage gelten sollen, müssen von der Behörde genehmigt werden.
 5 Sind auf bestimmten Strassenstrecken örtliche Verkehrsanordnungen nötig, wird
 
 die Massnahme gewählt, die den Zweck mit den geringsten Einschränkungen erreicht. Ändern sich die Voraussetzungen, muss die Behörde die örtliche Verkehrsanordnung überprüfen und gegebenenfalls aufheben.
+6 Die Behörde sowie die kantonale Verkehrspolizei werden bei der Planung angehört, wenn Neubau oder Ausbau von Strassen den Erlass von Verkehrsanordnungen,
+die Errichtung von Verkehrsinseln und dergleichen erfordern.
+7 Haltestellen
 
-189
-190
-191
+für Fahrzeuge im öffentlichen Linienverkehr müssen den verkehrstechnischen und betrieblichen Anforderungen genügen. Sie werden für Bahnen
+
 192
 193
 194
 195
+196
+197
 
 60
 
-Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
 Eingefügt durch Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
 (AS 1992 514).
 Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
@@ -3935,11 +3944,6 @@ Signalisationsverordnung
 
 741.21
 
-6 Die Behörde sowie die kantonale Verkehrspolizei werden bei der Planung angehört, wenn Neubau oder Ausbau von Strassen den Erlass von Verkehrsanordnungen,
-die Errichtung von Verkehrsinseln und dergleichen erfordern.
-7 Haltestellen
-
-für Fahrzeuge im öffentlichen Linienverkehr müssen den verkehrstechnischen und betrieblichen Anforderungen genügen. Sie werden für Bahnen
 und Trolleybusse bei der Plangenehmigung unter Berücksichtigung der Anträge der
 kantonalen Verkehrspolizei, für Busse im Einvernehmen mit ihr festgelegt. Die
 kantonale Verkehrspolizei kann diese Befugnis an die örtliche Polizeibehörde delegieren.
@@ -3949,10 +3953,8 @@ Abweichungen von den allgemeinen Höchstgeschwindigkeiten
 
 1 Zur Vermeidung oder Verminderung besonderer Gefahren im Strassenverkehr, zur
 
-Reduktion einer übermässigen Umweltbelastung oder zur Verbesserung des Verkehrsablaufs kann die Behörde für bestimmte Strassenstrecken Abweichungen von
-den allgemeinen Höchstgeschwindigkeiten (Art. 4a VRV) anordnen. Auf Nationalstrassen 1. und 2. Klasse muss die Behörde vor dem Erlass der Verfügung die Bewilligung des UVEK196 einholen, ausgenommen für abweichende Höchstgeschwindigkeiten im Zusammenhang mit dem Bau oder Unterhalt, die nicht länger als ein
-Jahr dauern. Verweigert das UVEK die Bewilligung, so unterliegt dieser Entscheid
-der Beschwerde an den Bundesrat.197
+Reduktion einer übermässigen Umweltbelastung oder zur Verbesserung des Verkehrsablaufs kann die Behörde oder das Bundesamt für bestimmte Strassenstrecken
+Abweichungen von den allgemeinen Höchstgeschwindigkeiten (Art. 4a VRV) anordnen.198
 2 Die allgemeinen Höchstgeschwindigkeiten können herabgesetzt werden, wenn:
 
 a.
@@ -3960,37 +3962,42 @@ a.
 eine Gefahr nur schwer oder nicht rechtzeitig erkennbar und anders nicht zu
 beheben ist;
 
-b.198 bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden
+b.199 bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden
 Schutzes bedürfen;
 c.
 
 auf Strecken mit grosser Verkehrsbelastung der Verkehrsablauf verbessert
 werden kann;
 
-d.199 dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist der
-Grundsatz der Verhältnismässigkeit zu wahren.200
+d.200 dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist der
+Grundsatz der Verhältnismässigkeit zu wahren.201
 3 Die allgemeine Höchstgeschwindigkeit kann auf gut ausgebauten Strassen mit
 Vortrittsrecht innerorts hinaufgesetzt werden, wenn dadurch der Verkehrsablauf
-ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.201
+ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.202
+4 Vor der Festlegung von abweichenden Höchstgeschwindigkeiten wird durch ein
 
-196
+Gutachten (Art. 32 Abs. 4 SVG) abgeklärt, ob die Massnahme nötig (Abs. 2),
+zweck- und verhältnismässig ist oder ob andere Massnahmen vorzuziehen sind. Dabei ist insbesondere zu prüfen, ob die Massnahme auf die Hauptverkehrszeiten beschränkt werden kann.203
+5 Es sind folgende abweichende Höchstgeschwindigkeiten zulässig:
 
-197
 198
 199
 200
+201
+202
+203
 
-Ausdruck gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1).
-Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
 dieser Änd. am Ende der vorliegenden V.
 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
+Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
+dieser Änd. am Ende der vorliegenden V.
+Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
+(AS 1998 1440).
 
 61
 
@@ -3998,27 +4005,22 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 
 Strassenverkehr
 
-4 Vor der Festlegung von abweichenden Höchstgeschwindigkeiten wird durch ein
-Gutachten (Art. 32 Abs. 4 SVG) abgeklärt, ob die Massnahme nötig (Abs. 2),
-zweck- und verhältnismässig ist oder ob andere Massnahmen vorzuziehen sind. Dabei ist insbesondere zu prüfen, ob die Massnahme auf die Hauptverkehrszeiten beschränkt werden kann.202
-5 Es sind folgende abweichende Höchstgeschwindigkeiten zulässig:
-
-a.203 auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h
+a.204 auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h
 in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je
 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-b.204 auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h
+b.205 auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h
 in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je
 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-c.205 auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere
+c.206 auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere
 Höchstgeschwindigkeiten als 80 km/h in Abstufungen von je 10 km/h;
-d.206 auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als
+d.207 auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als
 50 km/h in Abstufungen von je 10 km/h;
-e.207 innerorts mit Zonensignalisation 30 km/h nach Artikel 22a bzw. 20 km/h
+e.208 innerorts mit Zonensignalisation 30 km/h nach Artikel 22a bzw. 20 km/h
 nach Artikel 22b.
 6 Das UVEK regelt die Einzelheiten für die Festlegung abweichender Höchstge-
 
 schwindigkeiten. Es legt für Tempo-30-Zonen und Begegnungszonen bezüglich
-Ausgestaltung, Signalisation und Markierung die Anforderungen fest.208
+Ausgestaltung, Signalisation und Markierung die Anforderungen fest.209
 Art. 109
 
 Bestimmung der Hauptstrassen; Regelung des Vortritts
@@ -4027,22 +4029,24 @@ Bestimmung der Hauptstrassen; Regelung des Vortritts
 
 sonderen Verordnung bezeichnet.«Nummerntafeln für Hauptstrassen» (4.57) werden
 nur auf den wichtigsten Hauptstrassenzügen nach Artikel 56 angebracht.
+2 Die Behörde bezeichnet die Führung der Hauptstrasse durch die Ortschaften, die
 
-201
-202
-203
+am Hauptstrassennetz nach der in Absatz 1 genannten Verordnung liegen; sie kann
+mit Zustimmung des Bundesamt in grösseren Ortschaften zusätzliche Hauptstrassen
+bestimmen oder aufheben. Die Aufstellung des Signals «Hauptstrasse» (3.03) muss
+weder verfügt noch veröffentlicht werden (Art. 107 Abs. 3).210
+3 Treffen zwei oder mehr Hauptstrassen zusammen, hebt die Behörde mit den Signalen «Stop» (3.01) oder «Kein Vortritt» (3.02) den Vortritt der einen Strasse zugun-
+
 204
 205
 206
 207
 208
+209
+210
 
 62
 
-Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
-dieser Änd. am Ende der vorliegenden V.
-Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
-(AS 1998 1440).
 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
 dieser Änd. am Ende der vorliegenden V.
 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
@@ -4055,21 +4059,15 @@ Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss 
 der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2719).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 2719).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
 
 Signalisationsverordnung
 
 741.21
 
-2 Die Behörde bezeichnet die Führung der Hauptstrasse durch die Ortschaften, die
-
-am Hauptstrassennetz nach der in Absatz 1 genannten Verordnung liegen; sie kann
-mit Zustimmung des Bundesamt in grösseren Ortschaften zusätzliche Hauptstrassen
-bestimmen oder aufheben. Die Aufstellung des Signals «Hauptstrasse» (3.03) muss
-weder verfügt noch veröffentlicht werden (Art. 107 Abs. 3).209
-3 Treffen zwei oder mehr Hauptstrassen zusammen, hebt die Behörde mit den Signa-
-
-len «Stop» (3.01) oder «Kein Vortritt» (3.02) den Vortritt der einen Strasse zugunsten der andern auf oder ordnet in besonderen Fällen mit dem Signal «Ende der
-Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.210
+sten der andern auf oder ordnet in besonderen Fällen mit dem Signal «Ende der
+Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.211
 4 Treffen Nebenstrassen zusammen, kann die Behörde mit den Signalen «Stop» oder
 
 «Kein Vortritt» eine vom gesetzlichen Rechtsvortritt abweichende Regelung verfügen, sofern die Strassen- und Verkehrsverhältnisse dies erfordern, namentlich wo
@@ -4086,12 +4084,11 @@ Verkehrsanordnungen auf Durchgangsstrassen
 1 Durchgangsstrassen (Art. 2 Abs. 1 Bst. a und Art. 3 Abs. 3 SVG) sind Autobah-
 
 nen, Autostrassen und Hauptstrassen.
-2 Örtliche Verkehrsanordnungen im Rahmen von Artikel 3 Absatz 4 SVG auf Natio-
+2 Das Bundesamt erlässt örtliche Verkehrsanordnungen im Rahmen von Artikel 3
 
-nalstrassen 1. und 2. Klasse, ausgenommen solche im Zusammenhang mit dem Bau
-oder Unterhalt, die nicht länger als ein Jahr dauern, bedürfen der Bewilligung des
-UVEK. Verweigert das UVEK die Bewilligung, so unterliegt dieser Entscheid der
-Beschwerde an den Bundesrat. Für Abweichungen von den allgemeinen Höchstgeschwindigkeiten gilt Artikel 108.211
+Absatz 4 SVG auf Nationalstrassen 1. und 2. Klasse (Art. 2 Abs. 3bis SVG). Die
+Kantone können solche Massnahmen treffen, soweit diese im Zusammenhang mit
+dem Bau oder Unterhalt stehen und nicht länger als ein Jahr dauern.212
 3 Der Bundesrat kann auf Gesuch hin örtliche Verkehrsanordnungen auf Durch-
 
 gangsstrassen überprüfen lassen und gegebenenfalls aufheben.
@@ -4101,33 +4098,37 @@ Kantone ermitteln die für Ausnahmefahrzeuge und Ausnahmetransporte
 (Art. 78–85 VRV) auf Durchgangsstrassen höchstzulässigen Masse und Gewichte
 der Fahrzeuge.
 
-209
+5 ...213
 
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-210 Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
+Art. 111
+
+Bergpoststrassen; Strassen im Eigentum des Bundes
+
+1 ...214
+2 Verfügungen, durch die der öffentliche Verkehr auf Strassen und Grundstücken
+des Bundes beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eidgenössische Departement, dem die mit der Verwaltung der Strasse und des Grundstückes betraute Amtsstelle oder Anstalt untersteht. Die Schweizerische Post und der
+ETH-Rat sind für ihre Grundstücke zuständig.215
+3 Die Verfügungen werden im Bundesblatt unter Hinweis auf die Beschwerdemöglichkeit an den Bundesrat nach dem Verwaltungsverfahrensgesetz veröffentlicht.
+
+211
+212
+213
+214
+215
+
+Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-211 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+Aufgehoben durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3213).
+Aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
+Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 704).
 
 63
 
 741.21
 
 Strassenverkehr
-
-5 Die für die Verkehrsinformation zuständige kantonale Behörde gibt die Verkehrsbedingungen, namentlich vorübergehende Einschränkungen auf Durchgangsstrassen
-sowie die Befahrbarkeit touristisch wichtiger Strassen im Winter, den Informationsmedien rechtzeitig bekannt; sie kann in gegenseitiger Absprache die Strassenbenützerverbände damit betrauen.212
-
-Art. 111
-
-Bergpoststrassen; Strassen im Eigentum des Bundes
-
-1 ...213
-2 Verfügungen, durch die der öffentliche Verkehr auf Strassen und Grundstücken
-des Bundes beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eidgenössische Departement, dem die mit der Verwaltung der Strasse und des Grundstückes betraute Amtsstelle oder Anstalt untersteht. Die Schweizerische Post und der
-ETH-Rat sind für ihre Grundstücke zuständig.214
-3 Die Verfügungen werden im Bundesblatt unter Hinweis auf die Beschwerdemöglichkeit an den Bundesrat nach dem Verwaltungsverfahrensgesetz veröffentlicht.
 
 Art. 112
 
@@ -4141,7 +4142,7 @@ Verkehrsflächen in privatem Eigentum
 
 1 Auf öffentlichen Verkehrsflächen privater Eigentümer kann die Behörde nach An-
 
-hören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.215
+hören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.216
 2 Zur Sicherung des Verkehrs auf öffentlichen Strassen können auch auf Einmün-
 
 dungen von Strassen und Wegen, die nur privater Benützung dienen, die erforderlichen Anordnungen getroffen werden.
@@ -4151,24 +4152,8 @@ Wegen oder Plätzen ein Verbot oder eine Beschränkung erwirkt, kann er das zutr
 
 sie sich nicht an die Benützer öffentlicher Strassen richten.
 
-212
-
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-213 Aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
-214 Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 704).
-215 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
-
-64
-
-Signalisationsverordnung
-
-741.21
-
 16. Kapitel: Straf- und Schlussbestimmungen
-Art. 114216
+Art. 114217
 
 Strafbestimmungen
 
@@ -4190,7 +4175,21 @@ unzulässige Parkscheiben herstellt, abgibt oder verwendet.
 2 Der Bauunternehmer oder der für die Baustellensignalisation Verantwortliche, der
 
 die Bestimmungen dieser Verordnung über die Kennzeichnung von Baustellen verletzt, wird mit Haft oder Busse bestraft.
-Art. 115217
+
+216
+
+Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
+(AS 1992 514).
+217 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+
+64
+
+Signalisationsverordnung
+
+Art. 115218
+
+741.21
 
 Anwendung der Verordnung, Ausnahmen
 
@@ -4210,29 +4209,11 @@ Art. 116
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Verordnung vom 31. Mai 1963218 über die Strassensignalisation wird aufgehoben.
-2. Der Bundesratsbeschluss vom 2. September 1970219 über die Durchgangsstrassen
+1. Die Verordnung vom 31. Mai 1963219 über die Strassensignalisation wird aufgehoben.
+2. Der Bundesratsbeschluss vom 2. September 1970220 über die Durchgangsstrassen
 wird wie folgt geändert:
 Art. 1
 ...
-
-216
-
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-217 Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1).
-218 [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876,
-1975 1216]
-219 [AS 1970 1095, 1978 1701. AS 1983 678 Art. 7]
-
-65
-
-741.21
-
-Strassenverkehr
-
 Art. 3 Abs. 1
 ...
 Anhang II, Haupttitel
@@ -4241,7 +4222,23 @@ Anhang II, A, Fussnote*
 ...
 Anhang II, C, Fussnote*
 ...
-3. Die Verordnung vom 24. Mai 1972220 über die Beförderung gefährlicher Güter
+
+218
+
+Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(SR 172.217.1).
+219 [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876,
+1975 1216]
+220 [AS 1970 1095, 1978 1701. AS 1983 678 Art. 7]
+
+65
+
+741.21
+
+Strassenverkehr
+
+3. Die Verordnung vom 24. Mai 1972221 über die Beförderung gefährlicher Güter
 auf der Strasse wird wie folgt geändert:
 Art. 16 Abs. 2 Bst. c
 ...
@@ -4263,35 +4260,46 @@ die Fahrbahn von Nebenverkehrsflächen abgrenzen, werden spätestens bis 1. Janu
 3 Strassenreklamen des bisherigen Rechts, die dieser Verordnung nicht entsprechen,
 werden möglichst bald, Fremdreklamen spätestens bis 1. Januar 1983, Eigenreklamen und Firmenanschriften spätestens bis 1. Januar 1985 entfernt oder angepasst.
 Reklamen am Ständer von Leuchtwegweisern nach bisherigem Recht werden spätestens bis 1. Januar 1993 entfernt.
-
-220
-
-66
-
-[AS 1972 1893, 1973 1279, 1974 799, 1975 1553 Ziff. I, II Abs. 2, 1976 2163, 1979
-1429, 1980 452 1132, 1981 150 476, 1982 206 1224 1640, 1983 478 1363. AS 1985
-620 Art. 36 Abs. 2]
-
-Signalisationsverordnung
-
-741.21
-
 4 Parkscheiben des bisherigen Rechts, die dieser Verordnung nicht entsprechen, dür-
 
 fen noch bis 1. Januar 1982 verwendet werden.
-Art. 117a221
+Art. 117a222
 
 Übergangsbestimmung zur Änderung vom 19. Juni 1995
 
 Signale, die dieser Änderung nicht entsprechen, sind möglichst bald, spätestens aber
 bis zum 31. Dezember 1998, zu ersetzen.
+Art. 117b223
+
+Übergangsbestimmung zur Änderung vom 3. Juli 2002
+
+Das Beschwerdeverfahren gegen einen letztinstanzlichen kantonalen Entscheid über
+Massnahmen der örtlichen Verkehrsregelung richtet sich nach dem bisherigen
+Recht, wenn der angefochtene Entscheid vor dem 1. Januar 2003 ergangen ist.
+
+221
+
+[AS 1972 1893, 1973 1279, 1974 799, 1975 1553 Ziff. I, II Abs. 2, 1976 2163, 1979
+1429, 1980 452 1132, 1981 150 476, 1982 206 1224 1640, 1983 478 1363. AS 1985
+620 Art. 36 Abs. 2]
+222 Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+223 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3213).
+
+66
+
+Signalisationsverordnung
+
 Art. 118
+
+741.21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-Schlussbestimmungen der Änderung vom 25. Januar 1989222
+Schlussbestimmungen der Änderung vom 25. Januar 1989224
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst
 bald, unter Vorbehalt der Absätze 2–4, spätestens aber bis zum 31. Dezember 1993
 zu ersetzen.
@@ -4305,26 +4313,13 @@ spätestens bis zum 31. Dezember 1990 durch Markierungen nach Artikel 74 Absätz
 
 (Art. 79 Abs. 5).
 
-Schlussbestimmungen der Änderung vom 20. Dezember 1989223
+Schlussbestimmungen der Änderung vom 20. Dezember 1989225
 Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und
 mehr auf Strassen ausserorts (ausgenommen Autostrassen), die vom 1. Januar 1985
 bis zum Inkrafttreten dieser Verordnung abgedeckt wurden, sind bis zum 1. Juni
 1990 zu entfernen.
 
-221
-
-Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-222 AS 1989 438
-223 AS 1990 66
-
-67
-
-741.21
-
-Strassenverkehr
-
-Schlussbestimmungen der Änderung vom 7. März 1994224
+Schlussbestimmungen der Änderung vom 7. März 1994226
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst
 
 bald, unter Vorbehalt von Absatz 2, spätestens aber bis zum 31. Dezember 1998 zu
@@ -4334,14 +4329,28 @@ ersetzen.
 Autobahnen und Autostrassen» (4.58) sind spätestens bis zum 31. Dezember 1996
 anzubringen.
 
-Schlussbestimmungen der Änderung vom 1. April 1998225
+224
+225
+226
+
+AS 1989 438
+AS 1990 66
+AS 1994 1103
+
+67
+
+741.21
+
+Strassenverkehr
+
+Schlussbestimmungen der Änderung vom 1. April 1998227
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind bis zum
 31. Dezember 2002 zu ersetzen.
 2 Parkscheiben nach bisherigem Recht dürfen noch bis 31. Dezember 2002 in blauen
 
 und roten Zonen verwendet werden.
 
-Schlussbestimmungen der Änderung vom 28. September 2001226
+Schlussbestimmungen der Änderung vom 28. September 2001228
 1 Die «Nummerntafel für Anschlüsse» (4.59) und die «Nummerntafel für Verzwei-
 
 gungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
@@ -4352,13 +4361,11 @@ gungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
 
 zum 31. Dezember 2003 die Signale «Begegnungszone» (2.59.5) und «Ende der Begegnungszone» (2.59.6) aufzustellen.
 
-224
-225
-226
+227
+228
 
 68
 
-AS 1994 1103
 AS 1998 1440
 AS 2001 2719
 
@@ -4366,9 +4373,9 @@ AS 2001 2719
 
 Signalisationsverordnung
 
-Anhang 1227
+Anhang 1229
 
-Grösse der Signale und Markierungen228
+Grösse der Signale und Markierungen230
 (Art. 102 Abs. 1)
 
 I. Gefahrensignale
@@ -4465,13 +4472,13 @@ Weisungen des UVEK.
 im Format 70/100 cm bzw. 100/70 cm
 aufgestellt werden.
 
-227
+229
 
 Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), 25. Jan. 1989
 (AS 1989 438), 12. Febr. 1992 (AS 1992 514), I der V vom 7. März 1994 (AS 1994
 1103), II der V vom 1. April 1998 (AS 1998 1440) und 28. Sept. 2001, in Kraft seit 1.
 Jan. 2002 (AS 2001 2719).
-228 In diesem Anhang sind nur die wichtigsten Masse aufgeführt; für Einzelheiten gelten die
+230 In diesem Anhang sind nur die wichtigsten Masse aufgeführt; für Einzelheiten gelten die
 Weisungen des EJPD.
 
 69
@@ -4581,9 +4588,9 @@ A. Verhaltens- und Informationshinweise
 90 cm
 – Breite des weissen Randes
 2 cm
-2. Rechteckige Signale (4.01–4.04229, 4.07, 4.08.1,
+2. Rechteckige Signale (4.01–4.04231, 4.07, 4.08.1,
 4.10–4.13, 4.15, 4.16, 4.18–4.20, 4.22, 4.23,
-4.25, 4.79–4.90230)
+4.25, 4.79–4.90232)
 – Breite
 90 cm
 – Höhe
@@ -4602,7 +4609,7 @@ a. Signal «Strassenzustand» (4.75)
 – Breite des weissen Randes
 2 cm
 
-229
+231
 
 70 cm
 1,5 cm
@@ -4643,7 +4650,7 @@ a. Signal «Strassenzustand» (4.75)
 Stehen die Signale «Ende der Autobahn» (4.02) oder «Ende der Autostrasse» (4.04) auf
 der Autobahn oder der Autostrasse selbst, kann die Breite 120 cm, die Höhe 170 cm
 messen.
-230 Das Signal 4.90 ist auf Autobahnen und Autostrassen im Grossformat, auf Hauptstrassen
+232 Das Signal 4.90 ist auf Autobahnen und Autostrassen im Grossformat, auf Hauptstrassen
 im Zwischenformat aufzustellen.
 
 70
@@ -4761,7 +4768,7 @@ Die Grösse richtet
 sich nach der
 Schrift; die Schrifthöhe beträgt
 17,5 cm, 21 cm oder
-28 cm.231
+28 cm.233
 
 –
 
@@ -4792,7 +4799,7 @@ Gefahrenstelle oder Verkehrsbeschränkung» (4.55)
 – Höhe
 –
 6. Nummerntafeln
-a. Nummerntafeln für Hauptstrassen (4.57)232
+a. Nummerntafeln für Hauptstrassen (4.57)234
 – Höhe
 29 cm
 – Schrifthöhe
@@ -4801,8 +4808,8 @@ a. Nummerntafeln für Hauptstrassen (4.57)232
 der Nummer 11
 – bei zweistelliger Zahl
 
-231
-232
+233
+234
 
 72
 
@@ -4897,7 +4904,7 @@ Weisungen des UVEK.
 
 Die Grösse der Tafel richtet sich nach der
 Schrift; die Schrifthöhe beträgt auf Autobahnen und Autostrassen 28 cm, 35 cm
-oder 42 cm.233
+oder 42 cm.235
 200 cm
 200 cm
 
@@ -4974,7 +4981,7 @@ VII. Markierungen (6.01–6.26)
 Für Masse und Ausgestaltung gelten die
 Weisungen des UVEK.
 
-233
+235
 
 Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
 
@@ -4984,7 +4991,7 @@ Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
 
 Strassenverkehr
 
-Anhang 2234
+Anhang 2236
 
 Abbildungen der Signale und Markierungen
 (Art. 1 Abs. 3)
@@ -5002,7 +5009,7 @@ a. Gefährliche Strassenanlage (Art. 4–10)
 
 1.04
 
-234
+236
 
 74
 
@@ -5143,8 +5150,7 @@ in beiden Richtungen
 (Art. 18)
 (Art. 18)
 
-2.03 Verbot für Motor
-wagen (Art. 19)
+2.03 Verbot für Motorwagen (Art. 19)
 
 2.04 Verbot für Motorräder
 (Art. 19)
@@ -5306,8 +5312,7 @@ verboten
 2.44 Überholen verboten
 (Art. 26)
 
-2.45 Überholen für Last
-wagen verboten
+2.45 Überholen für Lastwagen verboten
 (Art. 26)
 
 2.46 Wenden verboten
@@ -5349,8 +5354,7 @@ Strassenverkehr
 Ende der Mindestgeschwindigkeit
 (Art. 32)
 
-2.56.1
-Ende des Teilfahrverbotes (Beispiel)
+2.56.1Ende des Teilfahrverbotes (Beispiel)
 (Art. 32)
 
 2.59.1
@@ -5376,7 +5380,7 @@ Zonensignal
 2.59.2 Ende-Zonensignal
 (z. B. Tempo-30-Zone)
 (z. B. Ende Tempo(Art. 2a und 22a)
-30-Zone
+30-Zone)
 (Art. 2a)
 
 741.21
@@ -5389,8 +5393,7 @@ Signalisationsverordnung
 2.59.5 Begegnungszone
 (Art. 2a und 22b)
 
-2.59.4 Ende der Fussgänger
-zone
+2.59.4 Ende der Fussgängerzone
 (Art. 2a)
 
 2.59.6 Ende der Begegnungszone
@@ -5610,8 +5613,7 @@ eines Parkplatzes
 (Art. 48)
 
 4.23 Vorwegweiser für
-bestimmte Fahrzeu
-garten
+bestimmte Fahrzeugarten
 (Beispiel Lastwagen)
 (Art. 54)
 
@@ -5894,9 +5896,9 @@ Strassenverkehr
 
 4.77.1 Anzeige von
 Fahrstreifen mit
-eschränkungen
-Beispiel)
-Art. 59)235
+Beschränkungen
+(Beispiel)
+(Art. 59)237
 
 4.78 ...
 
@@ -5921,7 +5923,7 @@ Art. 59)235
 4.85 Hotel-Motel
 (Art. 62)
 
-235
+237
 
 100
 
@@ -5944,7 +5946,7 @@ Signalisationsverordnung
 (Art. 62)
 
 4.90 Radio-Verkehrsinformation
-Art. 62 und 89)
+(Art. 62 und 89)
 
 4.91 Gottesdienst
 (Art. 62)
@@ -5957,7 +5959,7 @@ Art. 62 und 89)
 5.02 Anzeige von Entfernung 5.03 Streckenlänge
 und Richtung
 (Art. 64)
-Art. 64)
+(Art. 64)
 
 101
 
@@ -5968,7 +5970,7 @@ Strassenverkehr
 5.04 Wiederholungs- 5.05 Anfangstafel
 tafel
 (Art. 64)
-Art. 64)
+(Art. 64)
 
 5.08 ...
 
@@ -5976,7 +5978,7 @@ Art. 64)
 (Art. 64)
 
 5.07 Richtungstafel
-Art. 64)
+(Art. 64)
 
 5.09 Richtung der
 Hauptstrasse
@@ -6040,7 +6042,7 @@ Anhänger
 5.27 Wohnanhänger
 (Art. 64)
 
-5.28 Wohnmotor- wagen
+5.28 Wohnmotorwagen
 (Art. 64)
 
 5.29 Motorrad
@@ -6067,7 +6069,7 @@ Anhänger
 
 Strassenverkehr
 
-5.35 Strassenbahn0
+5.35 Strassenbahn
 (Art. 64)
 
 5.36 Traktor
@@ -6103,11 +6105,10 @@ Fähre
 Gewerbegebiet
 (Art. 64)
 
-5.54 Industrie und
-Gewerbegebiet
-(Art. 64)
+5.54 Zollabfertigung mit
+Sichtdeklaration
+(Art. 65)
 
-S
 5.55 S-Verkehr
 (Art. 65)
 
