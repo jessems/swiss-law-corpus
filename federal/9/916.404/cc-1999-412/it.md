@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/412"
 title: "Ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali"
 lang: "it"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/412/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-412-20010415-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/412/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-412-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente la banca dati sul traffico di animali
 
 916.404
 
-del 18 agosto 1999 (Stato 15 maggio 2001)
+del 18 agosto 1999 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 2, 15a capoverso 4 e 15b capoverso 2 della legge del
@@ -166,22 +166,21 @@ f.
 
 la classificazione della qualità degli animali abbattuti.
 
-4 L’Ufficio federale di veterinaria (Ufficio federale) stabilisce in una direttiva tecnica
+4 L’Ufficio federale di veterinaria stabilisce in una direttiva tecnica i dati che devono
 
-i dati che devono essere annunciati obbligatoriamente.
+essere annunciati obbligatoriamente.7
 Art. 3
 
 Raccolta dei dati
 
 1 Il gestore della banca dati (gestore) raccoglie i dati presso le aziende di cui all’ar-
 
-ticolo 7 capoverso 1 dell’ordinanza del 27 giugno 19957 sulle epizoozie, presso il
+ticolo 7 capoverso 1 dell’ordinanza del 27 giugno 19958 sulle epizoozie, presso il
 Registro delle imprese e degli stabilimenti (RIS) dell’Ufficio federale di statistica e
-presso gli organi esecutivi della legislazione sulle epizoozie, sulle derrate alimentari
-e sull’agricoltura.
 5
 6
 7
+8
 
 2
 
@@ -189,32 +188,36 @@ Introdotta dall’art. 7 dell’O del 28 mar. 2001 sugli emolumenti per il traff
 (RS 916.404.2).
 Nuovo testo giusta l’art. 7 dell’O del 28 mar. 2001 sugli emolumenti per il traffico di
 animali (RS 916.404.2).
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
 RS 916.401
 
 Banca dati sul traffico di animali
 
 916.404
 
-2 L’Ufficio federale può obbligare il gestore a concludere contratti per la raccolta e il
+presso gli organi esecutivi della legislazione sulle epizoozie, sulle derrate alimentari
+e sull’agricoltura.
+2 Il gestore conclude dei contratti per la raccolta e il trattamento di ulteriori dati. Tali
 
-trattamento di ulteriori dati. Tali contratti devono essere approvati dall’Ufficio federale. Questo esamina in particolare che siano rispettati i principi della protezione dei
-dati.
+contratti devono essere approvati dall’Ufficio federale dell’agricoltura (Ufficio federale). Questo esamina in particolare che siano rispettati i principi della protezione
+dei dati.9
 3 Contratti possono essere conclusi con:
 
 a.
 
-servizi d’igiene veterinaria secondo l’ordinanza del 27 giugno 19848 sul sussidio al servizio consultivo e sanitario per l’allevamento porcino e
-l’ordinanza del 13 gennaio 19999 sull’aiuto al servizio consultivo e sanitario
-in materia di allevamento di piccoli ruminanti;
+servizi d’igiene veterinaria secondo l’ordinanza del 27 giugno 198410 sul
+sussidio al servizio consultivo e sanitario per l’allevamento porcino e
+l’ordinanza del 13 gennaio 199911 sull’aiuto al servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti;
 
 b.
 
-organizzazioni di allevamento riconosciute secondo l’articolo 144 della legge del 29 aprile 199810 sull’agricoltura;
+organizzazioni di allevamento riconosciute secondo l’articolo 144 della legge del 29 aprile 199812 sull’agricoltura;
 
 c.
 
 organizzazioni che eseguono compiti di cui all’articolo 34 dell’ordinanza del
-7 dicembre 199811 sul bestiame da macello;
+7 dicembre 199813 sul bestiame da macello;
 
 d.
 
@@ -237,40 +240,45 @@ delle prestazioni richieste.
 cizio.
 3 Dal profilo giuridico, organizzativo e finanziario, il gestore è indipendente dalle
 
-varie organizzazioni e imprese dell’economia animale e della carne.
+varie organizzazioni e imprese dell’economia animale e della carne nonché dai suoi
+principali fornitori.14
 4 Il gestore sottostà alla sorveglianza dell’Ufficio federale.
 
 Art. 5
 
 Controllo da parte del gestore
 
-1 Il gestore verifica i dati rilevati, ne esamina la completezza e, se necessario, li ret-
+1 Il gestore verifica i dati rilevati, ne esamina la completezza e, se necessario, li
 
-tifica.
-2 Chiarisce le incertezze informandosi presso le aziende. Inoltre invia loro periodi-
-
-camente, per verifica, il registro degli animali.
-3 In caso di sospetto di infrazioni alla legislatura sulle epizoozie, informa il veteri-
-
-nario cantonale competente.
-
-8
+rettifica.
 9
 10
 11
+12
+13
+14
 
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
 RS 916.314.1
 RS 916.405.4
 RS 910.1
 RS 916.341
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
 
 3
 
 916.404
 
-Art. 6
-
 Agricoltura
+
+2 Chiarisce le incertezze informandosi presso le aziende. Inoltre invia loro periodi-
+
+camente, per verifica, il registro degli animali.
+3 In caso di sospetto di infrazioni alla legislatura sulle epizoozie, informa il veterinario cantonale competente.
+
+Art. 6
 
 Servizi pubblici con accesso alla banca dati
 
@@ -278,14 +286,15 @@ Servizi pubblici con accesso alla banca dati
 
 RIS (art. 2 cpv. 1 lett. b). Esso può consultare, modificare, cancellare o archiviare i
 suoi dati.
-2 Gli Uffici federali dell’agricoltura, della statistica e della sanità pubblica possono
+2 Gli Uffici federali di veterinaria, di statistica, della sanità pubblica e per l’approv-
 
-richiamare elettronicamente, ricevere e utilizzare i dati di cui necessitano per svolgere i loro compiti.
+vigionamento economico del Paese nonché l’Ufficio del consumo possono consultare elettronicamente, ricevere e utilizzare i dati di cui necessitano per svolgere i loro
+compiti.15
 3 Gli organi cantonali competenti possono richiamare elettronicamente i dati di cui
+
 necessitano per l’esecuzione della legislazione sulle epizoozie, sulla protezione degli
 animali, sulle derrate alimentari e sull’agricoltura.
-
-Art. 712
+Art. 716
 
 Privati con accesso alla banca dati
 
@@ -322,32 +331,38 @@ della legge del 1° luglio 1966 sulle epizoozie hanno accesso, per gli animali i
 elencati, ai dati concernenti gli animali di cui al capoverso 2.
 4 I dati di cui al capoverso 2 sono resi accessibili a tutti purché la persona interessata
 
-non abbia vietato l’accesso per scritto. Per l’accesso a altri dati è necessario l’accordo scritto della persona interessata.
-5 Le parti che hanno concluso un contratto con il gestore possono concordare il
-trattamento di ulteriori dati se provano che la legislazione in materia di protezione
-dei dati è rispettata.
-6 L’Ufficio federale emana direttive tecniche concernenti le competenze di accesso
-ai dati; impedisce segnatamente l’accesso a grandi quantità di dati da parte di singole persone.
-
-12
+non abbia vietato l’accesso per scritto. Per l’accesso a altri dati è necessario
+l’accordo scritto della persona interessata.
+15
+16
 
 4
 
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
 Nuovo testo giusta l’art. 7 dell’O del 28 mar. 2001 sugli emolumenti per il traffico di
 animali (RS 916.404.2).
 
 Banca dati sul traffico di animali
 
-Art. 8
-
 916.404
+
+5 Le parti che hanno concluso un contratto con il gestore possono concordare il
+
+trattamento di ulteriori dati se provano che la legislazione in materia di protezione
+dei dati è rispettata.
+6 L’Ufficio federale emana direttive tecniche concernenti le competenze di accesso
+ai dati; impedisce segnatamente l’accesso a grandi quantità di dati da parte di singole persone.
+
+Art. 8
 
 Controllo ufficiale
 
 1 L’Ufficio federale può eseguire controlli presso il gestore senza preavviso.
-2 Stabilisce il tipo e la frequenza dei controlli presso le aziende da parte degli organi
+2 L’Ufficio federale di veterinaria stabilisce il tipo e la frequenza dei controlli presso
+le aziende da parte degli organi incaricati dell’esecuzione della legislazione sulle
+epizoozie e provvede a che questi controlli siano coordinati con gli altri.17
 
-incaricati dell’esecuzione della legislazione sulle epizoozie.
 Art. 9
 
 Priorità dei servizi pubblici
@@ -383,30 +398,31 @@ Art. 12
 Confidenzialità dei dati
 
 Tutte le persone incaricate di gestire la banca dati sono tenute a trattare confidenzialmente i dati relativi alle persone interessate, alle loro aziende e ai loro animali.
-Art. 13
 
-Pubblicazione dei dati
+17
 
-1 La pubblicazione dei dati raccolti in relazione con la legislazione sulle epizoozie
-
-compete all’Ufficio federale.
-2 La pubblicazione dei risultati che fanno parte della statistica ufficiale è disciplinata
-
-dall’articolo 11 dell’ordinanza del 30 giugno 199313 sull’organizzazione della statistica federale.
-3 Le parti contraenti di cui all’articolo 3 capoverso 3 possono disporre liberamente
-
-dei loro dati nei limiti fissati dalle disposizioni della legislazione sulla protezione dei
-dati.
-
-13
-
-RS 431.011
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
 
 5
 
 916.404
 
+Art. 13
+
 Agricoltura
+
+Pubblicazione dei dati
+
+1 La pubblicazione dei dati raccolti in conformità con la legislazione sulle epizoozie
+
+compete all’Ufficio federale di veterinaria.18
+2 La pubblicazione dei risultati che fanno parte della statistica ufficiale è disciplinata
+dall’articolo 11 dell’ordinanza del 30 giugno 199319 sull’organizzazione della statistica federale.
+3 Le parti contraenti di cui all’articolo 3 capoverso 3 possono disporre liberamente
+
+dei loro dati nei limiti fissati dalle disposizioni della legislazione sulla protezione dei
+dati.
 
 Sezione 4: Emolumenti
 Art. 14
@@ -416,7 +432,7 @@ Art. 14
 
 servizi pubblici con diritto di accesso per eseguire la legislazione sulle epizoozie e
 sull’agricoltura nonché per allestire la statistica federale.
-4 Le informazioni alle aziende sui dati da esse forniti sono esenti da emolumenti.
+4 ...20
 
 Sezione 5: Disposizioni finali
 Art. 15
@@ -428,11 +444,29 @@ Art. 16
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 199514 sulle epizoozie è modificata come segue:
+L’ordinanza del 27 giugno 199521 sulle epizoozie è modificata come segue:
 Art. 14
 ...
 Art. 15
 ...
+
+18
+19
+20
+21
+
+6
+
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4321).
+RS 431.011
+Abrogato dal n. I dell’O del 20 nov. 2002 (RU 2002 4321).
+RS 916.401. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+
+Banca dati sul traffico di animali
+
+916.404
+
 Art. 315a cpv. 2
 ...
 Art. 315b
@@ -441,16 +475,19 @@ Art. 17
 
 Disposizioni transitorie
 
-Fino all’entrata in vigore dell’ordinanza sugli emolumenti di cui all’articolo 14 capoverso 1, il gestore fattura alle aziende soltanto le spese per i marchi auricolari e le
-spese di spedizione.
+Fino all’entrata in vigore dell’ordinanza sugli emolumenti di cui all’articolo 14
+capoverso 1, il gestore fattura alle aziende soltanto le spese per i marchi auricolari e
+le spese di spedizione.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-14
+7
 
-6
+916.404
 
-RS 916.401. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+8
+
+Agricoltura

@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/412"
 title: "Verordnung vom 18. August 1999 über die Tierverkehr-Datenbank"
 lang: "de"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/412/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-412-20010415-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/412/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-412-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 916.404
 
-vom 18. August 1999 (Stand am 15. Mai 2001)
+vom 18. August 1999 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 2, 15a Absatz 4 und 15b Absatz 2
@@ -166,25 +166,22 @@ f.
 
 die Qualitätseinstufung des Schlachttierkörpers.
 
-4 Das
+4 Das Bundesamt für Veterinärwesen legt in einer Vorschrift technischer Art fest,
 
-Bundesamt für Veterinärwesen (Bundesamt) legt in einer Vorschrift technischer Art fest, welche Daten obligatorisch gemeldet werden müssen.
-
+welche Daten obligatorisch gemeldet werden müssen.7
 Art. 3
 
 Beschaffung der Daten
 
 1 Der Betreiber der Datenbank (Betreiber) beschafft die Daten bei den Betrieben
 
-nach Artikel 7 Absatz 1 der Tierseuchenverordnung vom 27. Juni 19957, dem BUR
+nach Artikel 7 Absatz 1 der Tierseuchenverordnung vom 27. Juni 19958, dem BUR
 des Bundesamtes für Statistik sowie den Vollzugsorganen der Tierseuchen-, Lebensmittel- und Landwirtschaftsgesetzgebung.
-2 Das Bundesamt kann den Betreiber verpflichten, über die Entgegennahme und das
-
-Bearbeiten weiterer Daten Verträge abzuschliessen. Die Verträge bedürfen der Ge-
 
 5
 6
 7
+8
 
 2
 
@@ -192,31 +189,35 @@ Eingefügt durch Art. 7 der V vom 28. März 2001 über die Gebühren für den Ti
 (SR 916.404.2).
 Fassung gemäss Art. 7 der V vom 28. März 2001 über die Gebühren für den Tierverkehr
 (SR 916.404.2).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
 SR 916.401
 
 Tierverkehr-Datenbank
 
 916.404
 
-nehmigung durch das Bundesamt. Es prüft insbesondere, ob die Grundsätze des
-Datenschutzes eingehalten werden.
+2 Der Betreiber schliesst für die Entgegennahme und die Bearbeitung weiterer Daten
+
+Verträge ab. Die Verträge bedürfen der Genehmigung durch das Bundesamt für
+Landwirtschaft (Bundesamt). Dieses prüft insbesondere, ob die Grundsätze des Datenschutzes eingehalten werden.9
 3 Verträge können abgeschlossen werden mit:
 
 a.
 
-Tiergesundheitsdiensten nach der Verordnung vom 27. Juni 19848 über die
-Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung und der Verordnung vom 13. Januar 19999; über die Unterstützung des
-Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer;
+Tiergesundheitsdiensten nach der Verordnung vom 27. Juni 198410 über die
+Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung und der Verordnung vom 13. Januar 199911; über die Unterstützung
+des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer;
 
 b.
 
 Tierzuchtorganisationen, die nach Artikel 144 des Landwirtschaftsgesetzes
-vom 29. April 199810 anerkannt sind;
+vom 29. April 199812 anerkannt sind;
 
 c.
 
 Organisationen mit Aufgaben nach Artikel 34 der Schlachtviehverordnung
-vom 7. Dezember 199811;
+vom 7. Dezember 199813;
 
 d.
 
@@ -236,9 +237,10 @@ Betreiber
 tungsauftrag. Umfang, Bedingungen und Abgeltung der verlangten Leistung sind im
 Vertrag geregelt.
 2 Die Vertragsdauer wird auf fünf Jahre nach Aufnahme des Betriebes festgelegt.
-3 Der Betreiber ist rechtlich, organisatorisch und finanziell unabhängig von den ein-
+3 Der Betreiber ist rechtlich, organisatorisch und finanziell unabhängig von einzel-
 
-zelnen Organisationen und Unternehmungen der Vieh- und Fleischwirtschaft.
+nen Organisationen und Unternehmungen der Vieh- und Fleischwirtschaft sowie
+von seinen Hauptlieferanten.14
 4 Der Betreiber untersteht der Aufsicht des Bundesamtes.
 
 Art. 5
@@ -254,36 +256,43 @@ periodisch das Tierverzeichnis zur Überprüfung zu.
 3 Bei Verdacht auf Widerhandlungen gegen die Tierseuchengesetzgebung erstattet er
 
 dem zuständigen Kantonstierarzt Meldung.
+9
+10
+11
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
+SR 916.314.1
+SR 916.405.4
+SR 910.1
+SR 916.341
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
+
+3
+
+916.404
+
 Art. 6
+
+Landwirtschaft
 
 Berechtigte Amtsstellen
 
 1 Das Bundesamt ist Inhaber der Datensammlung mit Ausnahme der Daten aus dem
 
 BUR (Art. 2 Abs. 1 Bst. b). Es kann seine Daten sichten, mutieren, löschen oder archivieren.
-8
-9
-10
-11
+2 Die Bundesämter für Veterinärwesen, für Statistik, für Gesundheit und für wirt-
 
-SR 916.314.1
-SR 916.405.4
-SR 910.1
-SR 916.341
-
-3
-
-916.404
-
-Landwirtschaft
-
-2 Die Bundesämter für Landwirtschaft, für Statistik und für Gesundheit können die
-
-Daten, die sie zur Erfüllung ihrer Aufgaben benötigen, elektronisch abrufen, empfangen und verwenden.
+schaftliche Landesversorgung sowie das Eidgenössische Büro für Konsumentenfragen können die Daten, die sie zur Erfüllung ihrer Aufgaben benötigen, elektronisch
+abrufen, empfangen und verwenden.15
 3 Die zuständigen kantonalen Organe können die Daten, die sie für den Vollzug der
-
 Tierseuchen-, Tierschutz-, Lebensmittel- und Landwirtschaftsgesetzgebung benötigen, elektronisch abrufen.
-Art. 712
+
+Art. 716
 
 Private Berechtigte
 
@@ -327,30 +336,36 @@ muss die betroffene Person schriftlich zustimmen.
 6 Das Bundesamt erlässt Vorschriften technischer Art über die Zugriffsberechtigung;
 
 es verhindert insbesondere Massenzugriffe durch einzelne.
-Art. 8
 
-Amtliche Kontrolle
-
-1 Das Bundesamt kann beim Betreiber ohne Voranmeldung Kontrollen durchführen.
-2 Es legt die Art und Häufigkeit der Kontrollen bei den Betrieben durch die Vollzugsorgane der Tierseuchengesetzgebung fest.
-
-Art. 9
-
-Vorrang der Amtsstellen
-
-Der Betreiber bearbeitet mit Vorrang die Daten für die zugriffsberechtigten Amtsstellen, welche die Tierseuchengesetzgebung vollziehen.
-12
+15
+16
 
 4
 
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
 Fassung gemäss Art. 7 der V vom 28. März 2001 über die Gebühren für den Tierverkehr
 (SR 916.404.2).
 
 Tierverkehr-Datenbank
 
-Art. 10
+Art. 8
 
 916.404
+
+Amtliche Kontrolle
+
+1 Das Bundesamt kann beim Betreiber ohne Voranmeldung Kontrollen durchführen.
+2 Das Bundesamt für Veterinärwesen legt die Art und Häufigkeit der Kontrollen bei
+
+den Betrieben durch die Vollzugsorgane der Tierseuchengesetzgebung fest und sorgt
+dafür, dass diese Kontrollen mit den übrigen Kontrollen koordiniert werden.17
+Art. 9
+
+Vorrang der Amtsstellen
+
+Der Betreiber bearbeitet mit Vorrang die Daten für die zugriffsberechtigten Amtsstellen, welche die Tierseuchengesetzgebung vollziehen.
+Art. 10
 
 Bereithaltung und Archivierung der Daten
 
@@ -386,12 +401,28 @@ Veröffentlichung der Daten
 
 1 Die Veröffentlichung der im Zusammenhang mit der Tierseuchengesetzgebung er-
 
-hobenen Daten ist Sache des Bundesamtes.
+hobenen Daten ist Sache des Bundesamtes für Veterinärwesen.18
 2 Die Veröffentlichung von Ergebnissen, die Teil der amtlichen Statistik sind, richtet
 
-sich nach Artikel 11 der Verordnung vom 30. Juni 199313 über die Organisation der
+sich nach Artikel 11 der Verordnung vom 30. Juni 199319 über die Organisation der
 Bundesstatistik.
 3 Die Vertragspartner nach Artikel 3 Absatz 3 können im Rahmen der Bestimmungen der Datenschutzgesetzgebung über ihre Daten frei verfügen.
+
+17
+18
+19
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4321).
+SR 431.011
+
+5
+
+916.404
+
+Landwirtschaft
 
 4. Abschnitt: Gebühren
 Art. 14
@@ -403,17 +434,7 @@ Lasten.
 
 welche die zugriffsberechtigten Amtsstellen für den Vollzug der Tierseuchen- und
 Landwirtschaftsgesetzgebung sowie für den Vollzug der Bundesstatistik benötigen.
-4 Die Auskunft an die Betriebe über die von ihnen gelieferten Daten ist gebührenfrei.
-
-13
-
-SR 431.011
-
-5
-
-916.404
-
-Landwirtschaft
+4 ...20
 
 5. Abschnitt: Schlussbestimmungen
 Art. 15
@@ -425,7 +446,7 @@ Art. 16
 
 Änderung bisherigen Rechts
 
-Die Tierseuchenverordnung vom 27. Juni 199514 wird wie folgt geändert:
+Die Tierseuchenverordnung vom 27. Juni 199521 wird wie folgt geändert:
 Art. 14
 ...
 Art. 15
@@ -441,14 +462,29 @@ Art. 17
 Bis zum Inkrafttreten der Gebührenverordnung nach Artikel 14 Absatz 1 stellt der
 Betreiber den Betrieben nur die Kosten der Ohrmarken und die Versandauslagen in
 Rechnung.
+
+20
+21
+
+6
+
+Aufgehoben durch Ziff. I der V vom 20. Nov. 2002 (AS 2002 4321).
+SR 916.401. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Tierverkehr-Datenbank
+
 Art. 18
+
+916.404
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-14
+7
 
-6
+916.404
 
-SR 916.401. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+8
+
+Landwirtschaft
