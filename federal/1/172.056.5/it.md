@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2003-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030506/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030506-it-pdf-a.pdf"
+version: "2003-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030805-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 6 maggio 2003)
+dei 25 novembre 1994/15 marzo 2001 (Stato 5 agosto 2003)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -73,13 +73,13 @@ concludere convenzioni con le regioni confinanti e gli Stati limitrofi.
 
 RU 2003 196
 1
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 2
 RS 0.632.231.422
 3
 RS 0.172.052.68
 4
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 1
 
@@ -94,7 +94,7 @@ Art. 3
 Le autorità competenti di ogni Cantone promulgano le disposizioni di esecuzione,
 che devono essere conformi al concordato.
 
-Sezione 2: (...)6
+Sezione 2: ...6
 Organo intercantonale7
 
 Art. 4
@@ -123,7 +123,7 @@ nella stessa area geografica essenzialmente alle stesse condizioni (clausola
 d’esclusione);
 d.
 
-(...)
+...
 
 e.
 
@@ -157,15 +157,15 @@ interessate e con la Confederazione.
 
 2
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Titolo stralciato dalla decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Titolo stralciato dalla decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
 172.056.5
 
-(...)8
+...8
 
 Art. 5
 
@@ -186,9 +186,10 @@ Tipi di commesse10
 
 Art. 6
 
-1 Nel settore dei trattati internazionali, il presente concordato è applicabile alle com-
+1 Nel settore dei
 
-messe definite nei trattati internazionali, in particolare:
+trattati internazionali, il presente concordato è applicabile alle
+commesse definite nei trattati internazionali, in particolare:
 a.
 
 commesse edili in merito all’esecuzione di opere di edilizia o di genio civile;
@@ -226,10 +227,10 @@ secondo le disposizioni applicabili al settore non contemplato dai trattati inte
 10
 11
 
-Abrogato dalla decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Abrogato dalla decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 3
 
@@ -249,7 +250,7 @@ i Cantoni, i Comuni nonché le istituzioni di diritto pubblico a livello cantona
 
 b.
 
-(...)
+...
 
 c.
 
@@ -262,9 +263,10 @@ d.
 
 altri committenti secondo i corrispondenti trattati internazionali.
 
-2 Nel settore non contemplato dai trattati internazionali sottostanno inoltre al pre-
+2 Nel
 
-sente concordato:
+settore non contemplato dai trattati internazionali sottostanno inoltre al
+presente concordato:
 a.
 
 altri enti preposti a compiti cantonali o comunali, sempre che non abbiano
@@ -305,10 +307,10 @@ un regime di appalti pubblici.
 
 c.
 
-(...)
+...
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -398,7 +400,7 @@ g.
 
 trattamento confidenziale delle informazioni.
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 5
 
@@ -426,12 +428,14 @@ presentare un’offerta. Il committente può limitare nell’avviso di gara il
 numero degli offerenti invitati a presentare un’offerta, nel caso in cui altrimenti l’aggiudicazione della commessa non potrebbe svolgersi in modo
 efficiente. Una concorrenza efficace deve essere garantita;
 
-bbis. la procedura mediante invito, nella quale il committente stabilisce quali offerenti sono direttamente invitati a presentare un’offerta, senza bando di concorso. Il committente deve richiedere se possibile almeno tre offerte.
+bbis. la procedura mediante invito, nella quale il committente stabilisce quali
+offerenti sono direttamente invitati a presentare un’offerta, senza bando di
+concorso. Il committente deve richiedere se possibile almeno tre offerte.
 c.
 
 l’incarico diretto, con cui il committente aggiudica una commessa direttamente, senza bando di concorso.
 
-2 (...)
+2 ...
 3 Chi indice un concorso di pianificazione o per prestazioni globali, stabilisce la
 procedura caso per caso conformemente ai principi del presente concordato. Al
 riguardo, il committente può rinviare in tutto o in parte alle disposizioni pertinenti di
@@ -457,8 +461,8 @@ valori soglia più bassi per le procedure. Questo fatto non implica il diritto a
 
 6
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -487,7 +491,8 @@ una procedura di verifica dell’idoneità degli offerenti secondo criteri ogget
 
 e.
 
-il reciproco riconoscimento della qualifica degli offerenti iscritti in liste permanenti dei Cantoni concordatari;
+il reciproco riconoscimento della qualifica degli offerenti iscritti in liste
+permanenti dei Cantoni concordatari;
 
 f.
 
@@ -548,8 +553,8 @@ c.
 
 la decisione sulla scelta dei partecipanti nella procedura selettiva;
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 7
 
@@ -597,9 +602,9 @@ Effetto sospensivo
 2 L’istanza di ricorso può, su richiesta o d’ufficio, accordare l’effetto sospensivo
 qualora il ricorso appaia sufficientemente motivato e non vi si oppongano interessi
 prevalenti, siano essi pubblici o privati.
-3 Se l’effetto sospensivo viene accordato su richiesta del ricorrente e se ciò può causare un notevole pregiudizio, il ricorrente può, entro un termine ragionevole, essere
-obbligato a prestare garanzie per le spese processuali e per eventuali ripetibili. Se la
-garanzia non viene prestata in termine utile, la decisione sull’effetto sospensivo
+3 Se l’effetto sospensivo viene accordato su richiesta del ricorrente e se ciò può
+causare un notevole pregiudizio, il ricorrente può, entro un termine ragionevole, essere obbligato a prestare garanzie per le spese processuali e per eventuali ripetibili.
+Se la garanzia non viene prestata in termine utile, la decisione sull’effetto sospensivo
 decade.
 4 Il ricorrente è tenuto a risarcire il danno derivante dalla concessione dell’effetto
 sospensivo, se ha agito intenzionalmente o con grave negligenza.
@@ -649,6 +654,7 @@ Art. 21
 Entrata in vigore19
 
 1 Il presente concordato entra in vigore non appena due Cantoni vi aderiscono,
+
 mediante pubblicazione nella Raccolta ufficiale delle leggi federali; per ulteriori
 membri, mediante pubblicazione della loro adesione nel medesimo organo.
 2 Lo stesso vale per complementi e modificazioni del presente concordato.
@@ -669,7 +675,7 @@ recesso acquista efficacia.
 19
 20
 
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 RS 172.056.4
 
 9
@@ -688,17 +694,20 @@ Friburgo
 Basilea Città
 Sciaffusa
 San Gallo
+Vallese
 
 1 gennaio
 1 gennaio
 1 gennaio
 15 aprile
 1 gennaio
+10 luglio
 
 Entrata in vigore
 
 2003
 2002
+2003
 2003
 2003
 2003
@@ -708,17 +717,20 @@ Entrata in vigore
 28 gennaio
 6 maggio
 28 gennaio
+5 agosto
 
 2003
 2003
 2003
 200321
 2003
+200322
 
-Allegati22
+Allegati23
 
 21
 22
+23
 
 10
 
@@ -731,7 +743,8 @@ Valori soglia per il settore dei trattati internazionali
 Valori soglia e procedura per il settore non contemplato dai trattati internazionali
 
 RU 2003 939
-Nuovo testo giusta la decisione dell’OIAP del 15 marzo 2001.
+RU 2003 2373
+Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
 
 172.056.5
 
@@ -743,7 +756,7 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)23
+relativo agli appalti pubblici)24
 
 Committente
 
@@ -782,7 +795,7 @@ Cantoni
 b.
 
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera24, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera25, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -847,8 +860,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-23
 24
+25
 
 RS 0.632.231.422
 RS 0.172.052.68
