@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20001001-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 631.146.31
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
-(Zollbegünstigungsverordnung)
-vom 20. September 1999 (Stand am 31. Oktober 2000)
+(Zollbegünstigungsverordnung, ZBV1)
+vom 20. September 1999 (Stand am 20. Februar 2001)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf den Bundesratsbeschluss vom 21. Juli 19421 betreffend Ermächtigung
+gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
 des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren,
 verordnet:
@@ -47,7 +47,7 @@ zwischen dem 1. Januar und dem 31. Dezember 1999 geschlachtet wurden;
 b.
 
 15 Prozent der mittleren Zollbelastung rückerstattet, sofern die Masttiere
-zwischen dem 1. Januar und dem 31. Dezember 2000 geschlachtet wurden.2
+zwischen dem 1. Januar und dem 31. Dezember 2000 geschlachtet wurden.3
 
 2 Die Rückerstattung berechnet sich nach der mittleren Zollbelastung der Bestand-
 
@@ -68,13 +68,14 @@ Masttier ein Futterverbrauch von 600 g angenommen wird.
 
 eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Gefügel
 (Lebendgewicht) erzeugen.
-
 AS 1999 2474
+Abkürzung eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2000 (AS 2001 129).
 SR 631.146.3
 Fassung gemäss Ziff. I der V des EFD vom 10. Dez. 1999 (AS 2000 209).
 
 1
 2
+3
 
 1
 
@@ -89,17 +90,17 @@ Art. 3
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a. die Revers-Verordnung vom 5. November 19873; und
-b. die Revers-Verordnung vom 17. November 19874 für Waren aus den Europäischen Gemeinschaften.
+a. die Revers-Verordnung vom 5. November 19874; und
+b. die Revers-Verordnung vom 17. November 19875 für Waren aus den Europäischen Gemeinschaften.
 Art. 4
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-3
-
 4
+
+5
 
 2
 
@@ -113,7 +114,7 @@ Art. 11 Ziff. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 10
 
 Zollbegünstigungsverordnung
 
-Anhang5
+Anhang6
 (Art. 1)
 
 Zollbegünstigungen
@@ -171,7 +172,7 @@ von Flüssigeigelb und
 Herstellung von Mayonnaise, Salatsaucen oder
 ähnlichen Produkten im
 Sinne der Art. 114-117
-der Lebensmittelverordnung6
+der Lebensmittelverordnung7
 zur Herstellung von
 Mayonnaise, Salatsaucen
 oder ähnlichen Produkten
@@ -203,9 +204,9 @@ Waren dieser Nummer
 Feigen, getrocknet
 20 20
 
-5
-
 6
+
+7
 
 zur Fabrikation von
 Kaffeesurrogaten
@@ -226,8 +227,9 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 30. Nov. 1999 (AS 1999 3550) , Ziff. II der V des EFD vom 10. Dez. 1999 (AS 2000
 209), Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000
 (AS 2000 1016), vom 7. April 2000 (AS 2000 1133), vom 24. Mai 2000 (AS 2000
-1432), vom 29. Juni 2000 (AS 2000 1752), vom 12. Sept. 2000 (AS 2000 2483) und vom
-29. Sept. 2000 (AS 2000 2533).
+1432), vom 29. Juni 2000 (AS 2000 1752), vom 12. Sept. 2000 (AS 2000 2483), vom
+29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129) und
+Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321).
 SR 817.02
 
 3
@@ -299,7 +301,7 @@ zu technischen Zwecken
 
 zu Grünschnittzwecken
 
-10.—
+frei
 
 zur Herstellung von
 Kaffeesurrogaten
@@ -516,6 +518,9 @@ geschnitten oder geschrotet), ausgenommen
 Reis der Nr. 1006; Getreidekeime, ganz,
 gequetscht, in Flocken oder gemahlen
 – Körner, gequetscht oder in Flocken
+– – von Gerste
+zur menschlichen
+Ernährung ohne Futter-
 
 40.—
 
@@ -532,6 +537,8 @@ Triticale
 29 99
 29 99
 1104.
+
+11 90
 
 6
 
@@ -583,29 +590,18 @@ Tarifnummer
 
 Warenbezeichnung
 
-11 90 – – von Gerste
 12 90 – – von Hafer
 – – von anderem Getreide
 19 99 – – – von anderem Getreide
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
+mittelanfall
 zur menschlichen
 Ernährung ohne Futtermittelanfall
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-
-10.—
-
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 zu technischen Zwecken
-
-10.—
 
 19 99 – – – Flocken von anderem Getreide
 – anders bearbeitete Körner (z.B. geschält,
@@ -618,44 +614,43 @@ zur menschlichen
 21 20 – – von Gerste
 Ernährung ohne Futtermittelanfall
 22 20 – – von Hafer
+22 20 – – von Hafer
+22 20 – – Mahlhafer, geschält, noch ca. 10%
+ungeschälte Körner enthaltend
+23 90 – – von Mais
+23 90 – – Maisgrütze, d.h. grob gebrochene
+(geschrotete) Maiskörner, entkeimt
+und geschliffen
+23 90 – – Maiskörner geschrotet
+– – von anderem Getreide
+29 19 – – – Dinkel entspelzt (gerollt)
+29 19 – – – Weizen, Roggen, Mengkorn oder
+Triticale, geschält oder gerollt
+29 22 – – – von Hirse
+29 22 – – – von Hirse
+29 99 – – – von anderem Getreide
+
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 zur Herstellung von
-22 20 – – von Hafer
 Nahrungsmitteln mit
 Futtermittelanfall
 zur Herstellung von
-22 20 – – Mahlhafer, geschält, noch ca. 10%
 fertigen Haferprodukten
-ungeschälte Körner enthaltend
 für die menschliche
 Ernährung
 zur menschlichen
-23 90 – – von Mais
 Ernährung ohne Futtermittelanfall
-zur Herstellung von Corn23 90 – – Maisgrütze, d.h. grob gebrochene
-Flakes
-(geschrotete) Maiskörner, entkeimt
-und geschliffen
-zu technischen Zwecken
-23 90 – – Maiskörner geschrotet
-– – von anderem Getreide
-zur menschlichen
-29 19 – – – Dinkel entspelzt (gerollt)
-Ernährung
-29 19 – – – Weizen, Roggen, Mengkorn oder
-zu technischen Zwecken
-Triticale, geschält oder gerollt
-29 22 – – – von Hirse
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-29 22 – – – von Hirse
-zur menschlichen
-Ernährung ohne Futtermittelanfall
+zur Herstellung von CornFlakes
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 10.—
+10.—
 
+10.—
 10.—
 
 15.—
@@ -666,10 +661,31 @@ Ernährung ohne Futtermittelanfall
 
 10.—
 4.50
+
+zu technischen Zwecken
+
 1.—
+
+zur menschlichen
+Ernährung
+zu technischen Zwecken
+
 110.—
-40.—
+
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+
 6.50
+
+40.—
+
+10.—
+
 10.—
 
 7
@@ -683,9 +699,19 @@ Grundlagen der Zollerhebung
 Warenbezeichnung
 
 29 99 – – – von anderem Getreide
-29 99 – – – von anderem Getreide
+
+zu technischen Zwecken
+
 30 89 – Weizenkeime, ganz, gequetscht,
 in Flocken oder gemahlen
+
+zur menschlichen
+Ernährung, jedoch nicht
+zur Teilentfettung
+zur Teilentfettung für die
+menschliche Ernährung
+zu technischen Zwecken
+
 30 89 – Weizenkeime
 30 89 – Getreidekeime, ganz, gequetscht,
 in Flocken oder gemahlen
@@ -718,27 +744,15 @@ Stärke
 11 90 – Weizenstärke
 12 90 – Maisstärke
 12 90 – Maisstärke
-13 90
-14 90
-19 99
+13 90 – Kartoffelstärke
+14 90 – Maniokstärke
+19 99 – andere Stärken
+1201.
+Sojabohnen
 
 8
 
-– Kartoffelstärke
-– Maniokstärke
-– andere Stärken
-
 Verwendung
-
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-zu technischen Zwecken
-zur menschlichen
-Ernährung, jedoch nicht
-zur Teilentfettung
-zur Teilentfettung für die
-menschliche Ernährung
-zu technischen Zwecken
 
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -766,12 +780,12 @@ Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
+zur Ölgewinnung und
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-10.—
 10.—
 26.13
 28.80
@@ -783,8 +797,8 @@ brutto
 1.50
 10.—
 
+7.40
 8.50
-9.55
 1.85
 
 1.—
@@ -794,6 +808,7 @@ brutto
 1.—
 1.—
 1.—
+—10
 
 631.146.31
 
@@ -801,29 +816,21 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
-Warenbezeichnung
-
-Verwendung
-
-1201.
-Sojabohnen
 00 23
 00 24
-
-—10
 
 1206.
 00 23
 00 24
 00 53
 00 54
-
-—.10
-
+1213.
+00 99
 1404.
 20 90
 
-zur Ölgewinnung und
+Warenbezeichnung
+
 Herstellung von Mayonnaise, Salatsaucen oder
 ähnlichen Produkten im
 Sinne von Art. 114–117
@@ -834,15 +841,17 @@ Herstellung von Mayonnaise, Salatsaucen oder
 ähnlichen Produkten im
 Sinne von Art. 114–117
 der Lebensmittelverordnung
+Stroh und Spreu von Getreide, andere
+als Einstreue für Ställe
+als zu technischen Zwecken und
+oder zur Herstellung von
+andere als unverarbeitetes Stroh
+Einstreue
 Baumwoll-Linters, gebleicht und entfettet für die Spinnerei oder Papierfabrikation, zur Herstellung von Explosivstoffen, Kollodiumwolle,
 Celluloid, Cellulose-Azetat und Viskose
 Schweineschmalz, ausgeschmolzen oder zur Herstellung von
-Speisefetten
 ausgepresst
-
-Zollansatz
-Fr. je 100 kg
-brutto
+Speisefetten
 
 1501.
 00 18
@@ -870,7 +879,17 @@ brutto
 1504.
 10 98
 10 99
+1506.
 
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+—.10
+
+3.—
 3.—
 
 20.—
@@ -906,6 +925,8 @@ zu veterinär-medizinischen Zwecken
 
 1.—
 
+Andere tierische Fette und Öle und ihre
+
 zu technischen Zwecken
 
 1.—
@@ -914,11 +935,6 @@ Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett
 Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder
 ausgeschmolzen, auch ausgepresst oder
 mit Lösungsmitteln ausgezogen
-
-1506.
-Andere tierische Fette und Öle und ihre
-00 91 Fraktionen, auch raffiniert, aber nicht
-00 99 chemisch modifiziert
 
 1.—
 
@@ -934,6 +950,8 @@ Tarifnummer
 
 Warenbezeichnung
 
+00 91
+00 99
 1507.
 90 98
 10 90
@@ -943,6 +961,8 @@ Warenbezeichnung
 90 99
 1507.
 
+Fraktionen, auch raffiniert, aber nicht
+chemisch modifiziert
 Sojaöl und seine Fraktionen, halbraffiniert, zur Herstellung von
 aber nicht chemisch modifiziert
 Speiseölen und -fetten
@@ -980,8 +1000,8 @@ im Sinne von Art. 114–
 117 der Lebensmittelverordnung
 zu technischen Zwecken
 
-Erdnussöl und seine Fraktionen, auch
 1508.
+Erdnussöl und seine Fraktionen, auch
 10 90 raffiniert, aber nicht chemisch modifiziert
 90 18
 90 19
@@ -990,8 +1010,8 @@ Erdnussöl und seine Fraktionen, auch
 90 98 – halbraffiniert
 zur Herstellung von
 Speiseölen und -fetten
-Fraktionen von Erdnussöl, nicht chemisch zur Herstellung von
 1508.
+Fraktionen von Erdnussöl, nicht chemisch zur Herstellung von
 modifiziert, mit einem Schmelzpunkt, der Speiseölen und -fetten
 über demjenigen des Erdnussöls liegt
 *90 18 – halbraffiniert
@@ -1443,10 +1463,10 @@ Bemerkungen
 9099
 
 Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten Ländern gemäss Verordnung vom 27.
-Juni 19957 über die Zollansätze für Waren im Verkehr mit Staaten, mit denen
+Juni 19958 über die Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen: Fr. 4.80.
 
-7
+8
 
 14
 
@@ -1466,7 +1486,7 @@ Gewürzsaucen
 
 2106.
 Eiweisshydrolysate und Hefeautolysate
-90 30
+*90 30
 2204.
 Verarbeitungsweine, weisse oder rote
 29 41
@@ -1509,11 +1529,9 @@ zur Weiterverarbeitung,
 andere als Herstellung
 von alkoholhaltigen
 Getränken
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung
-eingehend, für
-Pflichtlager
+zur Denaturierung durch
+alcosuisse, Profitcenter
+der Eidg. Alkoholverwaltung
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung
@@ -1539,10 +1557,10 @@ brutto
 
 10.—
 
-20.—8
+20.—
 4.—
 
-18.—
+—.70
 
 15.—
 
@@ -1557,15 +1575,12 @@ Tarif-Nr.
 
 Bemerkungen
 
+2106.90 30 Waren aus der Europäischen Gemeinschaft Fr. 5.–.
 2309.
 In der Einfuhrdeklaration ist der Produktename gemäss Bewilligung der Eidg.
 90 81 Forschungsanstalt für Nutztiere anzugeben.
 90 82
 90 89
-
-8
-
-2106.90 30 Waren aus der Europäischen Gemeinschaft Fr. 5.–.
 
 15
 
