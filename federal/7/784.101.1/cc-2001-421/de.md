@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/421"
 title: "Verordnung vom 31. Oktober 2001 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -93,7 +93,6 @@ Ausnahmen von der Konzessions- und Meldepflicht
 
 rinnen von internationalen Fernmeldediensten, die ihre Verbindungen in der
 Schweiz durch andere gemeldete oder konzessionierte Fernmeldedienstanbieterinnen beenden lassen.
-
 2 Nach Überprüfung kann die Konzessionsbehörde Anbieterinnen von Fernmelde-
 
 diensten von geringer wirtschaftlicher und technischer Bedeutung, die ausschliesslich für wissenschaftliche Anwendungen bestimmt sind, von der Konzessions- und
@@ -106,9 +105,9 @@ Anschlussrecht einer Fernmeldeendeinrichtung
 
 gen an die entsprechenden Schnittstellen nicht aus technischen Gründen verweigern,
 wenn diese Fernmeldeendeinrichtungen die Anforderungen nach Artikel 7 der Verordnung vom 14. Juni 20026 über Fernmeldeanlagen (FAV) erfüllen.7
-2 Das
+2 Das Bundesamt für Kommunikation (Bundesamt) kann einer Fernmeldedienst-
 
-Bundesamt für Kommunikation (Bundesamt) kann einer Fernmeldedienstanbieterin die Genehmigung erteilen, den Anschluss einer Fernmeldeeinrichtung, die
+anbieterin die Genehmigung erteilen, den Anschluss einer Fernmeldeeinrichtung, die
 den Anforderungen von Artikel 7 FAV entspricht, zu verweigern, aufzuheben oder
 den Dienst für diese Einrichtung einzustellen, wenn die Gefahr besteht, dass die Einrichtung ernsthaften Schaden an einem Netz verursacht, funktechnische Störungen
 
@@ -140,7 +139,6 @@ Schnittstellen von Fernmeldenetzen
 1 Die Fernmeldedienstanbieterin hat dem Bundesamt mitzuteilen, welche Arten von
 
 Schnittstellen sie für den Zugang zu Fernmeldenetzen bereitstellt.
-
 2 Sie ist verpflichtet, genaue und angemessene technische Spezifikationen dieser
 
 Schnittstellen zu veröffentlichen, bevor sie die über diese Schnittstellen erbrachten
@@ -172,7 +170,6 @@ Bearbeiten von Personendaten
 1 Das Bundesamt und die Eidgenössische Kommunikationskommission (Kommis-
 
 sion) dürfen Personendaten bearbeiten, um die ihnen durch die Fernmeldegesetzgebung auferlegten Aufgaben zu erfüllen.
-
 2 Das Bundesamt gibt auf Verlangen Auskunft über die Personendaten von Konzes-
 
 sionärinnen und anderen Fernmeldedienstanbieterinnen oder veröffentlicht solche
@@ -192,7 +189,8 @@ Fernmeldeverkehr
 
 3 Es kann die Personendaten der Fernmeldedienstanbieterinnen anhand eines Abruf-
 
-verfahrens zugänglich machen. Die Daten, die anhand eines Abrufverfahrens zugänglich gemacht werden können, werden nach den Grundsätzen von Artikel 13
+verfahrens zugänglich machen. Die Daten, die anhand eines Abrufverfahrens
+zugänglich gemacht werden können, werden nach den Grundsätzen von Artikel 13
 Absatz 2 FMG bestimmt.
 
 3. Abschnitt: Konzessionen für Fernmeldedienste
@@ -211,12 +209,10 @@ Konzessionsvoraussetzungen
 1 Die Gesuchstellerin hat dem Bundesamt ein Konzept über ihre technische Planung
 
 und ihre Dienste einzureichen.
-
 2 Der technische Teil enthält Angaben über die Sicherstellung gesetzlicher Ver-
 
 pflichtungen wie Nummernportabilität, freie Wahl der Dienstanbieterin für nationale
 und internationale Verbindungen, Notrufe, Zugang zu den Verzeichnissen, Überwachung des Fernmeldeverkehrs und Sicherstellung der End-zu-End-Kommunikationsfähigkeit (Art. 48).
-
 3 Die Gesuchstellerin bezeichnet eine technisch verantwortliche Person.
 4 Der Diensteteil enthält die Beschreibung der vorgesehenen Dienste.
 
@@ -325,6 +321,7 @@ richtet sich dabei nach der im Gebiet vorhandenen Infrastruktur und verpflichtet
 geeignetste Konzessionärin.15
 2 ...16
 3 Ist ein bestimmtes Gebiet durch keine Konzessionärin versorgt, so verpflichtet die
+
 Konzessionsbehörde die geeignetste Konzessionärin mit der nächstgelegenen Infrastruktur.
 4 Das Bundesamt legt die technischen Vorschriften für Schnittstellen und Dienste-
 
@@ -350,9 +347,9 @@ Art. 16
 
 Erteilung der Grundversorgungskonzession
 
-1 Grundversorgungskonzessionen werden
+1 Grundversorgungskonzessionen
 
-in jedem Fall als Kriterienwettbewerbe
+werden in jedem Fall als Kriterienwettbewerbe
 
 ausgeschrieben.
 2 Die
@@ -400,9 +397,10 @@ Investitionsbeitrag
 
 Investitionsbeitrag dient ausschliesslich zur Finanzierung der ungedeckten
 Kosten der Grundversorgung.
-2 Die
 
-ungedeckten Kosten entsprechen den Nettogesamtkosten der Grundversorgung. Die Nettogesamtkosten entsprechen der Differenz zwischen den Nettokosten
+2 Die ungedeckten Kosten entsprechen den Nettogesamtkosten der Grundversor-
+
+gung. Die Nettogesamtkosten entsprechen der Differenz zwischen den Nettokosten
 des Unternehmens, das die Grundversorgung erbringt, und den Kosten, die es zu
 tragen hätte, wenn es die Grundversorgung nicht erbringen würde.
 Art. 18
@@ -436,15 +434,15 @@ e.
 Die direkten und indirekten Einnahmen müssen von den Kosten abgezogen
 werden.
 
-Die Nettogesamtkosten der Grundversorgung entsprechen der Summe der Nettokosten, die für die einzelnen Dienste separat berechnet werden, nach Abzug der
+2 Die Nettogesamtkosten der Grundversorgung entsprechen der Summe der Netto-
+
+kosten, die für die einzelnen Dienste separat berechnet werden, nach Abzug der
 immatierellen Vorteile.
+3 Die für die Berechnung verwendeten Daten müssen abgestützt sein, d. h. sie müs-
 
-2
-
-3 Die für die Berechnung verwendeten Daten müssen abgestützt sein, d. h. sie müssen transparent sein und aus zuverlässigen Quellen stammen. Zu diesem Zweck
+sen transparent sein und aus zuverlässigen Quellen stammen. Zu diesem Zweck
 orientiert sich die Bewerberin insbesondere an den Fachempfehlungen zur Rechnungslegung (FER), an international anerkannten Accountingstandards (IAS) oder
 vergleichbaren international anerkannten Rechnungslegungsvorschriften.
-
 7
 
 784.101.1
@@ -482,7 +480,8 @@ Form oder über eine Sprachauskunft in den drei Amtssprachen;
 e.
 
 Öffentliche Sprechstellen: die Bereitstellung einer ausreichenden Anzahl
-öffentlicher Sprechstellen rund um die Uhr für das Führen von ein- und abgehenden nationalen Telefongesprächen in Echtzeit, das Führen von abgehenden internationalen Telefongesprächen in Echtzeit und den Zugang zu
+öffentlicher Sprechstellen rund um die Uhr für das Führen von ein- und
+abgehenden nationalen Telefongesprächen in Echtzeit, das Führen von abgehenden internationalen Telefongesprächen in Echtzeit und den Zugang zu
 den Notrufdiensten und Einträgen in den Teilnehmerverzeichnissen aller
 Anbieterinnen von Diensten der Grundversorgung in der Schweiz in den drei
 Amtssprachen;
@@ -498,7 +497,9 @@ Verzeichnis und Vermittlungsdienst für Sehbehinderte: Zugang zu den Teilnehmere
 der Grundversorgung in der Schweiz über eine Sprachauskunft in den drei
 Amtssprachen und Bereitstellen eines Vermittlungsdienstes für Sehbehinderte.
 
-2 Das Bundesamt bezeichnet die einzuhaltenden Spezifikationen am Netzabschlusspunkt. Diese richten sich nach international harmonisierten Normen.
+2 Das Bundesamt bezeichnet die einzuhaltenden Spezifikationen am Netzabschluss-
+
+punkt. Diese richten sich nach international harmonisierten Normen.
 
 8
 
@@ -513,13 +514,13 @@ Anschluss
 1 Die Grundversorgungskonzessionärin ist verpflichtet, im Innern der Wohn- und
 
 Geschäftsräume der Teilnehmerin oder des Teilnehmers alle Dienste der Grundversorgung über eine drahtgebundene Analogschnittstelle zu erbringen.
-2 Nach Wahl der Teilnehmerin oder des Teilnehmers ist die Grundversorgungskonzessionärin verpflichtet, im Innern der Wohn- und Geschäftsräume der Teilnehmerin
+2 Nach Wahl der Teilnehmerin oder des Teilnehmers ist die Grundversorgungskon-
+
+zessionärin verpflichtet, im Innern der Wohn- und Geschäftsräume der Teilnehmerin
 oder des Teilnehmers alle Dienste der Grundversorgung über eine drahtgebundene
 Digitalschnittstelle, zum Beispiel ISDN oder etwas Gleichwertiges, zu erbringen.
 Über diese Schnittstelle müssen mindestens zwei gleichzeitige Verbindungen, drei
-Telefonnummern sowie die Zusatzdienste CLIP (Anzeige der Rufnummer des
-anrufenden Teilnehmers) und COLP (Anzeige der Rufnummer des gerufenen Teilnehmers) angeboten werden.
-
+Telefonnummern sowie die Zusatzdienste CLIP (Anzeige der Rufnummer des anrufenden Teilnehmers) und COLP (Anzeige der Rufnummer des gerufenen Teilnehmers) angeboten werden.
 Art. 21
 
 Gebäudeeinführungspunkt
@@ -527,8 +528,8 @@ Gebäudeeinführungspunkt
 1 Die Grundversorgungskonzessionärin muss die für die Erbringung der Dienste der
 
 Grundversorgung erforderlichen Fernmeldeanlagen bis zum Gebäudeeinführungspunkt bereitstellen. Sie ist nicht verpflichtet, die Hausinstallationen bereitzustellen.
-
 2 Bei der ersten Bereitstellung dieser Fernmeldeanlagen kann die Eigentümerin oder
+
 der Eigentümer die Lage des Gebäudeeinführungspunkts selbst bestimmen.
 3 Bei bereits bereitgestellten Fernmeldeanlagen darf die Konzessionärin nicht die
 
@@ -580,7 +581,6 @@ den spezifischen Besonderheiten der politischen Gemeinden Rechnung.
 
 sorgungskonzessionärin und der Gemeindebehörde die genauen Standorte, die der
 Gemeinde zustehen.
-
 3 Können sich die Gemeindebehörde und die Grundversorgungskonzessionärin in
 
 der Standortfrage nicht einigen, so entscheidet die Konzessionsbehörde endgültig.
@@ -623,6 +623,7 @@ betreffend die übrigen Pflichten:
 3. Anzahl betriebsbereiter öffentlicher Sprechstellen.
 
 2 Das Bundesamt regelt die technischen Einzelheiten und setzt die Zielwerte der
+
 Qualitätskriterien fest. Es orientiert sich dabei an den Fortschritten im Bereich der
 Qualität und berücksichtigt die technologische Entwicklung.
 
@@ -635,7 +636,6 @@ Verordnung
 3 Die Grundversorgungskonzessionärin muss der Konzessionsbehörde den Zutritt zu
 
 den Anlagen gewähren, damit diese kontrollieren kann, ob die Zielwerte der Qualitätskriterien erreicht werden.
-
 4 Die Konzessionsbehörde kann eine unabhängige Fachperson damit beauftragen zu
 
 kontrollieren, ob die Zielwerte der Qualitätskriterien erreicht werden. Die Ergebnisse dieser Untersuchung können veröffentlicht werden.
@@ -665,13 +665,10 @@ sowie Samstag, Sonntag und an allgemeinen Feiertagen zwischen 6 und
 3. Montag bis Sonntag zwischen 22 und 6 Uhr (Nachttarif): 6 Rappen pro
 Minute;
 
-c.
-
-Zuschlag für die Benutzung einer öffentlichen Sprechstelle: 19 Rappen pro
-angebrochene Minute, ausschliesslich der Anrufe auf die Nummern 143 und
-147 sowie an den Transkriptionsdienst, für die nur ein einmaliger Zuschlag
-von 50 Rappen verlangt wird.
-
+c.17 Zuschlag für die Benutzung einer öffentlichen Sprechstelle: 19 Rappen pro
+angebrochene Minute, ausschliesslich der Anrufe auf die Nummer 143
+sowie an den Transkriptionsdienst, für die nur ein einmaliger Zuschlag von
+50 Rappen (inkl. Mehrwertsteuer) verlangt wird;
 d.
 
 Inanspruchnahme des Transkriptionsdienstes (Art. 19 Abs. 1 Bst. f): 3,4 Rappen
@@ -682,17 +679,16 @@ pro Minute.
 allgemeine Feiertage gelten der 1. und der 2. Januar, der Karfreitag, der
 Ostermontag, die Auffahrt, der Pfingstmontag, der 1. August, der 25. und der
 26. Dezember.
+
 3 Die Preise für die Verbindungen von öffentlichen Sprechstellen aus müssen die-
 
 selben sein wie für alle übrigen Teilnehmerinnen und Teilnehmer des öffentlichen
 Telefondienstes.
-3bis Ist die Einführung eines nach der Verbindungsdauer berechneten Zuschlags für
 
-die Benutzung einer öffentlichen Sprechstelle nicht mit vertretbarem Aufwand
-technisch realisierbar, so kann ein einmaliger Zuschlag von 50 Rappen (inkl. Mehrwertsteuer) verlangt werden.17
 17
 
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2004
+(AS 2003 544).
 
 11
 
@@ -700,6 +696,9 @@ Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
 
 Fernmeldeverkehr
 
+3bis Ist die Einführung eines nach der Verbindungsdauer berechneten Zuschlags für
+die Benutzung einer öffentlichen Sprechstelle nicht mit vertretbarem Aufwand
+technisch realisierbar, so kann ein einmaliger Zuschlag von 50 Rappen (inkl. Mehrwertsteuer) verlangt werden.18
 4 Die
 
 Grundversorgungskonzessionärin meldet dem Bundesamt alle Änderungen
@@ -712,12 +711,12 @@ Unbeglichene Rechnungen und Sicherheiten
 
 Grundversorgung, die im Rahmen der Grundversorgungskonzession erbracht werden, nicht fristgemäss, so ist die Grundversorgungskonzessionärin verpflichtet,
 ihnen eine Mahnung zuzustellen, in der auf die zu gewärtigenden Massnahmen hingewiesen wird.
-
 2 Wird
 
 die Rechnung begründet angefochten oder betrifft sie nicht Dienste der
 Grundversorgung, die im Rahmen der Grundversorgungskonzession erbracht werden, so ist die Grundversorgungskonzessionärin nicht berechtigt, die Anschlüsse zu
 sperren oder den Vertrag vor der Lösung des Streitfalles zu kündigen.
+
 3 Bei Zweifeln an der Zahlungsfähigkeit der Teilnehmerin oder des Teilnehmers
 
 kann die Grundversorgungskonzessionärin Sicherheiten verlangen, die zum Zinssatz
@@ -735,26 +734,34 @@ Notruf
 1 Der Zugang zu den Notrufdiensten (Nummern 112, 117, 118, 143, 144 und 147)
 
 muss von jedem Telefonanschluss, einschliesslich öffentlicher Sprechstellen,
-gewährleistet sein. Der Zugang zu den Nummern 112, 117, 118 und 144 muss
+gewährleistet sein. Der Zugang zu den Nummern 112, 117, 118, 144 und 147 muss
 unentgeltlich und ohne Benutzung eines Zahlungsmittels (Münzen oder Karten)
-möglich sein. Für die Nummern 143 und 147 kann eine Pauschalgebühr von
-20 Rappen sowie der Zuschlag nach Artikel 26 Absatz 1 Buchstabe c erhoben werden.
+möglich sein. Für die Nummer 143 können eine Pauschalgebühr von 20 Rappen
+sowie der Zuschlag nach Artikel 26 Absatz 1 Buchstabe c erhoben werden.19
 2 Die Anbieterinnen von Satellitenmobilfunkdiensten der Grundversorgung, denen
 
 die Internationale Fernmeldeunion Adressierungselemente zugewiesen hat, müssen
 nur den unentgeltlichen Zugang zur Nummer 112 gewährleisten.
+3 Soweit es die gewählte Technik zulässt, muss die Standortidentifikation der Anru-
 
-3 Soweit es die gewählte Technik zulässt, muss die Standortidentifikation der Anrufenden für die Nummern 112, 117, 118 und 144 online gewährleistet sein. Dies gilt
-auch für Teilnehmerinnen und Teilnehmer, die auf einen Eintrag im öffentlichen
-Verzeichnis verzichtet haben (Art. 21 Abs. 3 FMG). Auf Gesuch hin kann das Bundesamt weitere ausschliesslich für Notdienste (Polizei, Feuerwehr, Sanitäts- und
-Rettungsdienste) bestimmte Nummern bezeichnen, bei denen diese Standortidentifikation zu garantieren ist. Es publiziert die Liste dieser Nummern.
+fenden für die Nummern 112, 117, 118 und 144 online gewährleistet sein. Dies gilt
+18
+19
 
 12
+
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2004
+(AS 2003 544).
 
 784.101.1
 
 Verordnung
 
+auch für Teilnehmerinnen und Teilnehmer, die auf einen Eintrag im öffentlichen
+Verzeichnis verzichtet haben (Art. 21 Abs. 3 FMG). Auf Gesuch hin kann das
+Bundesamt weitere ausschliesslich für Notdienste (Polizei, Feuerwehr, Sanitäts- und
+Rettungsdienste) bestimmte Nummern bezeichnen, bei denen diese Standortidentifikation zu garantieren ist. Es publiziert die Liste dieser Nummern.
 4 Die Grundversorgungskonzessionärin betreibt, in Zusammenarbeit mit den übrigen
 
 Anbieterinnen von Diensten der Grundversorgung und zu Gunsten der Alarmzentralen, einen Dienst zur Standortidentifikation aller Teilnehmerinnen und Teilnehmer von Diensten der Grundversorgung. Dieser Dienst wird gegen Entgelt
@@ -778,6 +785,10 @@ ein Verzeichnis ihrer Teilnehmerinnen und Teilnehmer des öffentlichen Telefondi
 2 Der Eintrag einer Teilnehmerin oder eines Teilnehmers im Verzeichnis besteht
 
 mindestens aus:
+
+20
+21
+
 a.
 
 dem Namen und Vornamen oder dem Firmennamen;
@@ -803,19 +814,7 @@ Direktwerbung nicht weitergegeben werden dürfen (Art. 65 Abs. 1);
 f.
 
 bei einer Nummer eines entgeltlichen Mehrwertdienstes: der Preisbekanntgabe nach Artikel 13 Absatz 1bis der Preisbekanntgabeverordnung vom
-11. Dezember 197818.19
-
-3 Soweit keine Verwechslungsgefahr mit anderen im Verzeichnis aufgeführten Per-
-
-sonen entsteht, können die Teilnehmerinnen oder Teilnehmer verlangen, dass Vorname und Adresse in abgekürzter Form kostenfrei ins Verzeichnis aufgenommen
-werden.
-4 Die Fernmeldedienstanbieterinnen nach Absatz 1 sind für die Erhebung der Ver-
-
-zeichnisdaten bei ihren Teilnehmerinnen und Teilnehmern verantwortlich und allein
-berechtigt, diese Daten auf Verlangen der Teilnehmerin oder des Teilnehmers zu
-ändern. Sie sind nicht verpflichtet, die Daten auf ihre Richtigkeit zu prüfen, müssen
-18
-19
+11. Dezember 197820.21
 
 SR 942.211
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
@@ -826,21 +825,30 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
 
 Fernmeldeverkehr
 
+3 Soweit keine Verwechslungsgefahr mit anderen im Verzeichnis aufgeführten Per-
+
+sonen entsteht, können die Teilnehmerinnen oder Teilnehmer verlangen, dass Vorname und Adresse in abgekürzter Form kostenfrei ins Verzeichnis aufgenommen
+werden.
+4 Die Fernmeldedienstanbieterinnen nach Absatz 1 sind für die Erhebung der Ver-
+
+zeichnisdaten bei ihren Teilnehmerinnen und Teilnehmern verantwortlich und allein
+berechtigt, diese Daten auf Verlangen der Teilnehmerin oder des Teilnehmers zu
+ändern. Sie sind nicht verpflichtet, die Daten auf ihre Richtigkeit zu prüfen, müssen
 aber sicherstellen, dass sie den Angaben der Teilnehmerinnen und Teilnehmer entsprechen. Sie können es ablehnen, einen Eintrag in das Verzeichnis aufzunehmen,
 der offensichtlich unrichtig ist oder einem rechtswidrigen Zweck dient, und sie können einen solchen Eintrag aus dem Verzeichnis entfernen.
 5 Die Fernmeldedienstanbieterinnen nach Absatz 1 sind verpflichtet, jedermann auf
 
 Verlangen und gegen Bezahlung sowohl den Online-Zugang zu den Verzeichnisdaten ihrer Teilnehmerinnen und Teilnehmer als auch die blockweise Übertragung
 der Daten mit der Option von mindestens täglichen Aktualisierungen bereitzustellen.
-
 6 Für die Erfüllung ihrer Verpflichtungen im Sinne der Absätze 1–5 können die
+
 Fernmeldedienstanbieterinnen gemäss Absatz 1 im Rahmen eines Vertragsverhältnisses Dritte beiziehen.
 7 Wer Verzeichnisdaten nach Absatz 5 erhalten hat, muss deren Integrität wahren; er
 
 darf ihren Inhalt keinesfalls verändern.
+8 Das
 
-8 Das Bundesamt erlässt die notwendigen technischen und administrativen Vorschriften.
-
+Bundesamt erlässt die notwendigen technischen und administrativen Vorschriften.
 Art. 30
 
 Dienste für Hör- und Sehbehinderte
@@ -852,36 +860,34 @@ Dritter angeboten werden.
 2 Die Verbindungsgebühren, die Hör- und Sehbehinderten im Rahmen dieser Diens-
 
 te verrechnet werden, dürfen gegenüber den Tarifen, die bei den übrigen Teilnehmerinnen und Teilnehmern zur Anwendung gelangen, nicht diskriminierend sein.
-Art. 3120
+Art. 3122
 
 Sperrung abgehender Verbindungen zu kostenpflichtigen
 Mehrwertdiensten
 
-1 Die Anbieterinnen von Diensten der Grundversorgung müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit anbieten, unentgeltlich alle abgehenden
+1 Die Anbieterinnen von Diensten der Grundversorgung müssen ihren Teilnehme-
+
+rinnen und Teilnehmern die Möglichkeit anbieten, unentgeltlich alle abgehenden
 Verbindungen zu kostenpflichtigen Mehrwertdiensten (090x-Nummern) oder nur zu
 kostenpflichtigen Mehrwertdiensten mit erotischen oder pornografischen Inhalten
 (0906-Nummern) zu sperren.
-2 Einmal eingerichtete Sperrungen müssen durch die Teilnehmerinnen und Teilneh-
-
-mer auf einfache und unentgeltliche Weise aktiviert und deaktiviert werden können.21
-
-3 Die
-
-Fernmeldedienstanbieterinnen informieren ihre Teilnehmerinnen und Teilnehmer bei Vertragsabschluss sowie mindestens einmal jährlich über diese Sperrmöglichkeiten.
-
-20
-21
+22
 
 14
 
 Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. Dez. 2003
 (AS 2003 544).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
 
 784.101.1
 
 Verordnung
 
+2 Einmal eingerichtete Sperrungen müssen durch die Teilnehmerinnen und Teilneh-
+
+mer auf einfache und unentgeltliche Weise aktiviert und deaktiviert werden können.23
+3 Die
+
+Fernmeldedienstanbieterinnen informieren ihre Teilnehmerinnen und Teilnehmer bei Vertragsabschluss sowie mindestens einmal jährlich über diese Sperrmöglichkeiten.
 Art. 32
 
 Gebührennachweis
@@ -899,20 +905,22 @@ Festsetzung des Investitionsbeitrags
 1 Die Nettogesamtkosten werden jährlich auf Basis der Grundsätze nach Artikel 18
 
 berechnet.
-
 2 Die voraussichtlichen Kosten müssen der Konzessionsbehörde bis zum 31. Juli des
 
 Jahres zugestellt werden, das dem Jahr vorangeht, für welches das Budget erstellt
 wird. Während der ersten zwei Konzessionsjahre gehen die voraussichtlichen Kosten direkt aus der Ausschreibung hervor.
 3 Die effektiven Kosten müssen der Konzessionsbehörde spätestens zwei Monate
+
 nach Jahresende zugestellt werden. Die Grundversorgungskonzessionärin muss der
 Konzessionsbehörde alle für die Kontrolle der effektiven Kosten notwendigen Daten
 bereitstellen.
 4 Die Konzessionsbehörde legt den Beitrag auf Basis der effektiven Kosten fest. Die
+
 Differenzen zwischen den voraussichtlichen und den effektiven Kosten müssen
 stichhaltig begründet werden, um Gegenstand eines Entschädigungsanspruchs sein
 zu können.
 5 Die Konzessionärin schiesst den jährlichen Beitrag vor. Der Vorschuss wird zum
+
 Marktzinssatz verzinst.
 6 Die Konzessionsbehörde kann ein Audit der Buchhaltungsdaten und der Kosten-
 
@@ -924,7 +932,19 @@ Konzessionsgebühren für Fernmeldedienste
 1 Für die Gebührenberechnung massgebend ist der Umsatz der Dienste, die der
 
 Konzessionspflicht unterliegen. Das Bundesamt erlässt die administrativen Vorschriften für die Ermittlung des Umsatzes.
-2 Die Konzessionärinnen von Fernmeldediensten stellen dem Bundesamt die Angaben zum Umsatz des vorangegangenen Jahres bis spätestens am 31. Januar und
+23
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
+
+15
+
+784.101.1
+
+Fernmeldeverkehr
+
+2 Die Konzessionärinnen von Fernmeldediensten stellen dem Bundesamt die Anga-
+
+ben zum Umsatz des vorangegangenen Jahres bis spätestens am 31. Januar und
 erstmals im Jahr 2004 zu.
 3 Reicht eine Konzessionärin die für die Berechnung der Gebühren erforderlichen
 
@@ -932,24 +952,16 @@ Daten nicht ein, so legt das Bundesamt diese auf Basis des mehrwertsteuerpflicht
 4 Das Bundesamt kann ein externes Kontrollsystem vorsehen, um die von den Kon-
 
 zessionärinnen gelieferten Daten auf ihre Richtigkeit zu prüfen.
-
-15
-
-784.101.1
 Art. 35
-
-Fernmeldeverkehr
 
 Verwaltung des Finanzierungsmechanismus
 
 1 Das Bundesamt verwaltet den Finanzierungsmechanismus. Zu diesem Zweck kann
 
 es technische und administrative Vorschriften erlassen.
-
 2 Das Bundesamt veröffentlicht periodisch einen Bericht über die Finanzierung der
 
 Grundversorgung.
-
 3 Die Kosten für die Verwaltung des Finanzierungsmechanismus werden durch die
 
 Konzessionsgebühren für Fernmeldedienste gedeckt.
@@ -982,13 +994,16 @@ Angabe der Gründe schriftlich an. Diese hat sich zur Art und Weise der Verlegun
 zu deren Kosten sowie zur Kostentragung zu äussern. Sofern keine Einigung betreffend die Art und Weise der Verlegung zu Stande kommt, verfügt die Eigentümerin
 oder der Eigentümer die Verlegung unter Berücksichtigung der Angaben der Konzessionärin.
 
+16
+
+784.101.1
+
+Verordnung
+
 2 Die Kosten der Verlegung werden in der Regel von der Konzessionärin getragen.
 
 Eigentümerinnen und Eigentümer von Boden im Gemeingebrauch haben sich jedoch
 angemessen daran zu beteiligen, sofern:
-
-16
-
 a.
 
 die aktuelle Lage der Leitung oder öffentlichen Sprechstelle ihrem ausdrücklichen Anliegen entspricht;
@@ -1002,17 +1017,14 @@ c.
 die Verlegung der Leitung oder öffentlichen Sprechstelle innerhalb eines
 Jahres seit der Erstellung verlangt wird;
 
-784.101.1
-
-Verordnung
-
 d.
 
 die Kosten anderer zumutbarer Massnahmen tiefer wären als diejenigen der
 Verlegung.
 
-3 Erfolgt die Verlegung zu Gunsten Dritter, so sind diese in das Verfahren einzubeziehen. Sie haben sich angemessen an den Kosten der Verlegung zu beteiligen.
+3 Erfolgt die Verlegung zu Gunsten Dritter, so sind diese in das Verfahren einzube-
 
+ziehen. Sie haben sich angemessen an den Kosten der Verlegung zu beteiligen.
 Art. 38
 
 Eisenbahngrundstücke
@@ -1020,11 +1032,10 @@ Eisenbahngrundstücke
 1 Artikel 35 des FMG gilt sinngemäss auch für die kürzest mögliche Querung von
 
 Eisenbahngrundstücken mit Fernmeldeleitungen.
-
 2 Die Konzessionärin trägt den Schaden, der einer Bahngesellschaft durch den Bau
 
 oder Unterhalt von Leitungen erwächst.
-Art. 38a22
+Art. 38a24
 
 Nutzung von Strassenanlagen
 
@@ -1040,13 +1051,23 @@ sein als die geschätzten Kosten der Konzessionärin für die Verlegung eigener 
 
 von Grund und Boden bleiben vorbehalten.
 4 Artikel 37 Absatz 2 Buchstabe a kommt bei Strassenanlagen, unter Ausnahme von
-Erschliessungsstrassen, nicht zur Anwendung.
 
+Erschliessungsstrassen, nicht zur Anwendung.
 Art. 39
 
 Mitbenutzungsrecht
 
 Als angemessenes Entgelt für die Mitbenutzung von anderen Anlagen und Sendestandorten gilt der massgebende Anteil an den Vollkosten.
+
+24
+
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+
+17
+
+784.101.1
+
+Fernmeldeverkehr
 
 4. Kapitel: Interkonnektion
 1. Abschnitt: Dienste marktbeherrschender Anbieterinnen
@@ -1057,17 +1078,6 @@ Nichtdiskriminierung
 1 Die marktbeherrschende Anbieterin stellt einer anderen Anbieterin den Zugang zu
 
 den für die Interkonnektion notwendigen Einrichtungen, Diensten und Informationen nichtdiskriminierend zur Verfügung (Art. 11 Abs. 1 FMG).
-
-22
-
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
-
-17
-
-784.101.1
-
-Fernmeldeverkehr
-
 2 Insbesondere
 
 darf keine Bewerberin schlechter gestellt werden als andere
@@ -1098,15 +1108,31 @@ a.
 Erzeugung, Terminierung und Transit der Verbindungen aller Dienste der
 Grundversorgung (Originating, Terminating Access and Tandem Service);
 
-abis.23 Mietleitungen;
-ater.24 schnellen Bitstrom-Zugang (Bitstream-Access);
-aquater.25 gemeinsamen Zugang zum Teilnehmeranschluss (Shared Line Access);
-aquinquies.26 vollständig entbündelten Zugang zum Teilnehmeranschluss (Full
+abis.25 Mietleitungen;
+ater.26 schnellen Bitstrom-Zugang (Bitstream-Access);
+aquater.27 gemeinsamen Zugang zum Teilnehmeranschluss (Shared Line Access);
+aquinquies.28 vollständig entbündelten Zugang zum Teilnehmeranschluss (Full
 Access);
 b.
 
+25
+26
+27
+28
+
+18
+
 Zugang zu anderen Diensten, bei denen die Anbieterin marktbeherrschend
 ist;
+
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
+
+784.101.1
+
+Verordnung
 
 c.
 
@@ -1123,29 +1149,9 @@ e.
 
 die physische Verbindung von Fernmeldeanlagen verschiedener Anbieterinnen, die für die Verbindung von Diensten notwendig ist.
 
-2 Das
+2 Das Bundesamt kann technische Vorschriften betreffend die Identifikation des
 
-Bundesamt kann technische Vorschriften betreffend die Identifikation des
-anrufenden und des angerufenen Anschlusses erlassen.27
-
-23
-24
-25
-26
-27
-
-18
-
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
-Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
-Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
-
-784.101.1
-
-Verordnung
-
+anrufenden und des angerufenen Anschlusses erlassen.29
 Art. 44
 
 Transparenz
@@ -1168,9 +1174,10 @@ c.
 
 die vollständige Beschreibung der verwendeten Interkonnektionsschnittstellen und Signalisierungsprotokolle.
 
-2 Änderungen eines Angebots, die eine marktbeherrschende Anbieterin in den
-nächsten zwölf Monaten vorsehen will, sind frühzeitig bekannt zu geben.
+2 Änderungen
 
+eines Angebots, die eine marktbeherrschende Anbieterin in den
+nächsten zwölf Monaten vorsehen will, sind frühzeitig bekannt zu geben.
 Art. 45
 
 Kostenorientierte Preisgestaltung
@@ -1200,6 +1207,16 @@ einem branchenüblichen Kapitalertrag für die eingesetzten Investitionen.
 
 Anbieterin. Die Berechnung der Kosten beruht auf aktueller Basis (forward looking). Die Kosten des Netzes entsprechen den Wiederbeschaffungskosten (modern
 equivalent assets).
+29
+
+Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
+
+19
+
+784.101.1
+
+Fernmeldeverkehr
+
 3 Die Interkonnektionsdienstleistungen sind getrennt und entbündelt von den übrigen
 
 Diensten abzurechnen und in Rechnung zu stellen.
@@ -1210,20 +1227,13 @@ Interkonnektionsschnittstellen
 1 Das Bundesamt veröffentlicht einen Katalog der zur Interkonnektion empfohlenen
 
 Schnittstellen und ihre technischen Spezifikationen.
-
 2 Die Nachfragerin kann Schnittstellen verlangen, die nicht Bestandteil des Inter-
 
 konnektionskataloges sind, wenn sie der internationalen Harmonisierung entsprechen, technisch realisierbar sind und für die geplante Einführung von Diensten einen
 beachtlichen wirtschaftlichen Vorteil darstellen.
-
 3 International harmonisierte Schnittstellen sind zu bevorzugen.
 
-19
-
-784.101.1
 Art. 47
-
-Fernmeldeverkehr
 
 Anforderungen an die Rechnungslegung
 
@@ -1232,12 +1242,9 @@ Anforderungen an die Rechnungslegung
 Interkonnektion ein Rechnungswesen, das die Einhaltung der Prinzipien der Kostenorientierung, der Nichtdiskriminierung und der Transparenz garantiert und sich an
 den Fachempfehlungen zur Rechnungslegung (FER), an international anerkannten
 Accountingstandards (IAS) oder an vergleichbaren anerkannten Rechnungslegungsvorschriften orientiert.
-
 2 Über Interkonnektionsdienstleistungen ist getrennt Buch zu führen, wobei interne
-
 und externe Interkonnektionsdienstleistungen getrennt und ungebündelt auszuweisen
 sind. Die interne Verrechnung von Interkonnektionsdiensten ist auszuweisen.
-
 3 Die Kommission kann Weisungen erlassen.
 
 2. Abschnitt: Dienste nicht marktbeherrschender Anbieterinnen
@@ -1246,7 +1253,13 @@ Wer einen Dienst der Grundversorgung nach Artikel 16 FMG anbietet, hat die
 Kommunikationsfähigkeit dieses Dienstes sicherzustellen (Art. 11 Abs. 2 FMG).
 Die Anbieterin hat dabei direkt oder indirekt Interkonnektion zu gewähren. Es sind
 die folgenden Grundsätze zu beachten:
-a.28 Basisangebot (Art. 43, mit Ausnahme von Abs. 1 Bst. abis, ater, aquater, aquinquies und b);
+a.30 Basisangebot (Art. 43, mit Ausnahme von Abs. 1 Bst. abis, ater, aquater,
+aquinquies und b);
+
+30
+
+20
+
 b.
 
 Bekanntgabe der technischen und kommerziellen Bedingungen gegenüber
@@ -1256,6 +1269,12 @@ c.
 
 Schnittstellen (Art. 46).
 
+Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
+
+784.101.1
+
+Verordnung
+
 3. Abschnitt: Verfahren
 Art. 49
 
@@ -1263,11 +1282,6 @@ Interkonnektionsvereinbarungen
 
 Die Vereinbarungen über Interkonnektion bedürfen der Schriftform und umfassen
 mindestens folgende Punkte:
-
-28
-
-20
-
 a.
 
 allgemeine kommerzielle Bedingungen;
@@ -1284,12 +1298,6 @@ d.
 
 Bedingungen für die Inbetriebnahme und Umsetzung.
 
-Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
-
-784.101.1
-
-Verordnung
-
 Art. 50
 
 Vertraulichkeit der Informationen
@@ -1301,7 +1309,6 @@ andere weitergegeben werden.
 2 Informationen über Teilnehmerinnen und Teilnehmer dürfen nur im Rahmen der
 
 Interkonnektion verwendet werden.
-
 3 Die Vertraulichkeit nach Absatz 1 gilt nicht gegenüber der Kommission und dem
 
 Bundesamt.
@@ -1328,13 +1335,17 @@ Art. 53
 
 Einsichtsrecht
 
-1 Das Bundesamt gewährt auf Ersuchen Einsicht in die Vereinbarungen und Ver-
+1 Das Bundesamt gewährt auf Ersuchen Einsicht in die Vereinbarungen und Verfü-
 
-fügungen.
-
+gungen.
 2 Das Bundesamt kann eine Gebühr für die Einsichtnahme erheben.
 
+21
+
+784.101.1
 Art. 54
+
+Fernmeldeverkehr
 
 Gesuch um Erlass einer Verfügung auf Interkonnektion
 
@@ -1362,12 +1373,6 @@ Formular zur Frage der Marktbeherrschung der verpflichteten Anbieterin;
 e.
 
 ein Angebot für eine Einigung.
-
-21
-
-784.101.1
-
-Fernmeldeverkehr
 
 2 Das Bundesamt führt die Instruktion durch.
 
@@ -1397,7 +1402,6 @@ Interkonnektionsverfügung
 1 Scheitert die Schlichtungsverhandlung, so stellt das Bundesamt der Kommission
 
 Antrag zum Erlass der Interkonnektionsverfügung.
-
 2 Die Kommission verfügt die Bedingungen der Interkonnektion und legt die Preise
 
 fest. Bei mangelnder Kapazität trifft sie im Rahmen der Verfügung die notwendigen
@@ -1414,6 +1418,12 @@ Periodische Überprüfung
 Das Bundesamt prüft alle zwei Jahre, ob eine Anpassung der Interkonnektionsregeln
 angezeigt ist. Es stellt dem Bundesrat gegebenenfalls Antrag auf Änderung der Verordnung.
 
+22
+
+784.101.1
+
+Verordnung
+
 5. Kapitel: Fernmeldegeheimnis
 Art. 60
 
@@ -1421,20 +1431,9 @@ Verkehrs- und Rechnungsdaten
 
 1 Die Anbieterinnen von Fernmeldediensten dürfen die persönlichen Daten der Teil-
 
-nehmerinnen und Teilnehmer bearbeiten, soweit und solange dies für den Verbindungsaufbau, die Erteilung von Auskünften über den Post- und Fernmeldeverkehr gemäss Artikel 5 des Bundesgesetzes vom 6. Oktober 200029 betreffend die
-
-29
-
-22
-
-SR 780.1
-
-784.101.1
-
-Verordnung
-
-Überwachung des Post- und Fernmeldeverkehrs (BÜPF) und den Erhalt des für die
-entsprechenden Leistungen geschuldeten Entgelts notwendig ist.30
+nehmerinnen und Teilnehmer bearbeiten, soweit und solange dies für den Verbindungsaufbau, die Erteilung von Auskünften über den Post- und Fernmeldeverkehr
+gemäss Artikel 5 des Bundesgesetzes vom 6. Oktober 200031 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) und den Erhalt des für die
+entsprechenden Leistungen geschuldeten Entgelts notwendig ist.32
 2 Solange die Möglichkeit der Anfechtung ihrer Rechnung besteht, können die Teil-
 
 nehmerinnen und Teilnehmer von ihrer Fernmeldedienstanbieterin verlangen, ihnen
@@ -1454,18 +1453,16 @@ das für die einzelnen Verbindungen geschuldete Entgelt.
 
 2bis Nicht mitgeteilt werden dürfen die Daten nach Absatz 2 bei Anrufen auf die
 
-Nummer 147.31
-
+Nummer 147.33
 2ter Die Fernmeldedienstanbieterinnen haben die Teilnehmerinnen und Teilnehmer
 
 bei der Rechnungsstellung in geeigneter Weise darauf hinzuweisen, dass Informationen über die dem Öffentlichkeitsprinzip nach Artikel 9 der Verordnung vom
-6. Oktober 199732 über die Adressierungselemente im Fernmeldebereich (AEFV)
+6. Oktober 199734 über die Adressierungselemente im Fernmeldebereich (AEFV)
 unterstehenden Inhaberinnen und Inhaber von einzeln zugeteilten Nummern auf der
-Internetseite des Bundesamtes abrufbar sind.33
-
+Internetseite des Bundesamtes abrufbar sind.35
 3 Machen Teilnehmerinnen oder Teilnehmer schriftlich glaubhaft, ihr Anschluss sei
-missbräuchlich angerufen worden, so hat die Fernmeldedienstanbieterin ihnen folgende Daten, soweit vorhanden, mitzuteilen:
 
+missbräuchlich angerufen worden, so hat die Fernmeldedienstanbieterin ihnen folgende Daten, soweit vorhanden, mitzuteilen:
 a.
 
 Datum, Zeit und Dauer der Verbindungen;
@@ -1475,26 +1472,18 @@ b.
 die Adressierungselemente sowie Namen und Adresse derjenigen Teilnehmerinnen und Teilnehmer, von deren Anschlüssen aus die Verbindungen
 erfolgt sind.
 
-4 Wenn missbräuchliche Anrufe von Anschlüssen von Teilnehmerinnen und Teilnehmern einer anderen Fernmeldedienstanbieterin aus erfolgen, muss diese der
+4 Wenn missbräuchliche Anrufe von Anschlüssen von Teilnehmerinnen und Teil-
+
+nehmern einer anderen Fernmeldedienstanbieterin aus erfolgen, muss diese der
 Fernmeldedienstanbieterin der gesuchstellenden Teilnehmerinnen und Teilnehmer
 die in Absatz 3 erwähnten Daten mitteilen.
-5 Die Fernmeldedienstanbieterinnen dürfen keine Bedingungen festlegen, welche die
-Teilnehmerinnen und Teilnehmer in der Ausübung der in den Absätzen 2 und 3
-erwähnten Rechte einschränken.
-
-Art. 61
-
-Anzeige der Rufnummer der Anrufenden
-
-1 Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Fernmelde-
-
-dienstanbieterinnen ihren Teilnehmerinnen und Teilnehmern auf einfache und
-unentgeltliche Weise die Möglichkeit bieten, die Anzeige ihrer Rufnummer auf der
-30
 31
 32
 33
+34
+35
 
+SR 780.1
 AS 2002 158
 Eingefügt durch Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2004
 (AS 2003 544).
@@ -1507,9 +1496,22 @@ Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 544).
 
 Fernmeldeverkehr
 
+5 Die Fernmeldedienstanbieterinnen dürfen keine Bedingungen festlegen, welche die
+
+Teilnehmerinnen und Teilnehmer in der Ausübung der in den Absätzen 2 und 3
+erwähnten Rechte einschränken.
+Art. 61
+
+Anzeige der Rufnummer der Anrufenden
+
+1 Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Fernmelde-
+
+dienstanbieterinnen ihren Teilnehmerinnen und Teilnehmern auf einfache und
+unentgeltliche Weise die Möglichkeit bieten, die Anzeige ihrer Rufnummer auf der
 Anlage der oder des Angerufenen zu unterdrücken, und zwar für jeden Anruf einzeln
 oder als Dauerfunktion.
 2 Unter denselben Bedingungen müssen sie Angerufenen die Möglichkeit bieten,
+
 eingehende Anrufe, bei denen die Anzeige der Rufnummer unterdrückt ist, zurückzuweisen.
 3 Die Fernmeldedienstanbieterinnen müssen ihre Teilnehmerinnen und Teilnehmer
 
@@ -1549,33 +1551,32 @@ Dienstesicherheit
 über die Abhör- und Eingriffsrisiken informieren, welche die Benutzung ihrer Dienste
 mit sich bringt.
 
-2 Sie müssen ihnen geeignete Hilfsmittel zur Beseitigung dieser Risiken anbieten
-
-oder nennen.
-Art. 65
-
-1 Die
-
-Verzeichnisse
-
-in einem Verzeichnis aufgeführten Teilnehmerinnen und Teilnehmer sind
-berechtigt, eindeutig kennzeichnen zu lassen, dass sie keine Werbemitteilungen von
-Dritten erhalten möchten und dass ihre Daten zu Zwecken der Direktwerbung nicht
-weitergegeben werden dürfen.
-
 24
 
 784.101.1
 
 Verordnung
 
+2 Sie müssen ihnen geeignete Hilfsmittel zur Beseitigung dieser Risiken anbieten
+
+oder nennen.
+Art. 65
+
+Verzeichnisse
+
+1 Die
+
+in einem Verzeichnis aufgeführten Teilnehmerinnen und Teilnehmer sind
+berechtigt, eindeutig kennzeichnen zu lassen, dass sie keine Werbemitteilungen von
+Dritten erhalten möchten und dass ihre Daten zu Zwecken der Direktwerbung nicht
+weitergegeben werden dürfen.
+
 2 Die Anbieterin eines elektronischen Verzeichnisdienstes kann:
 
 a.
 
 den Teilnehmerinnen und Teilnehmern Mechanismen zur Informationssuche
-zur Verfügung stellen, die insbesondere die Anzeige einer nach Rubriken
-geordneten Liste von Berufsleuten ermöglichen;
+zur Verfügung stellen, die insbesondere die Anzeige einer nach Rubriken geordneten Liste von Berufsleuten ermöglichen;
 
 b.
 
@@ -1588,6 +1589,7 @@ Kopien elektronischer Online-Verzeichnisse müssen den internationalen
 Normen und den Vorschriften des Bundesamtes entsprechen; die Anbieterin eines
 solchen Verzeichnisses muss die notwendigen Massnahmen treffen, damit keine
 Kopien in Bestimmungsländer gelangen, die nicht über ein mit der Schweiz vergleichbares Niveau des Schutzes von Personendaten verfügen.
+
 4 Die Anbieterin eines elektronischen Online-Verzeichnisses muss die geeigneten
 
 technischen und organisatorischen Massnahmen treffen, um zu verhindern, dass der
@@ -1619,7 +1621,17 @@ Zurverfügungstellen von Mietleitungen.
 
 sem Zweck die notwendigen Vorbereitungsmassnahmen treffen und sicherstellen,
 dass die notwendige Infrastruktur im Inland und unabhängig betrieben werden
-kann.34
+kann.36
+36
+
+Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
+
+25
+
+784.101.1
+
+Fernmeldeverkehr
+
 3 Bei Bedarf müssen sie die Mitbenutzung ihrer Räumlichkeiten und Einrichtungen
 
 sowie das Abhalten von Übungen erlauben, soweit der ordentliche Betrieb ihrer
@@ -1630,17 +1642,6 @@ Berechtigte Organe
 
 Folgende Berechtigte können aus den in Artikel 66 erwähnten Leistungen Nutzen
 ziehen:
-
-34
-
-Fassung gemäss Ziff. I der V vom 7. März 2003 (AS 2003 544).
-
-25
-
-784.101.1
-
-Fernmeldeverkehr
-
 a.
 
 Armee, Zivilschutz, wirtschaftliche Landesversorgung und zivile Führungsstäbe;
@@ -1652,7 +1653,7 @@ Rettungs- und Sanitätsaufgaben betraut sind;
 
 c.
 
-die Organe, die nach Artikel 67 des Militärgesetzes vom 3. Februar 199535
+die Organe, die nach Artikel 67 des Militärgesetzes vom 3. Februar 199537
 zur Hilfeleistung zugunsten ziviler Behörden herangezogen werden können.
 
 Art. 68
@@ -1687,7 +1688,7 @@ vertraglich mit den Organen geregelt, die mit der Vorbereitung der Übermittlung
 ausserordentlichen Lagen betraut sind. Dabei werden folgende Kostenelemente
 berücksichtigt:
 
-35
+37
 
 26
 
@@ -1698,6 +1699,12 @@ die ordentlichen Preise für die Benutzung der öffentlichen Dienste;
 b.
 
 die ordentlichen Preise für die Betriebsnetze von Polizei, Rettungsorganisationen und Sanitätsdiensten;
+
+SR 510.10
+
+784.101.1
+
+Verordnung
 
 c.
 
@@ -1712,21 +1719,12 @@ e.
 
 im Rahmen von Übungen:
 1. die ordentlichen Preise für die Benutzung der öffentlichen Dienste,
-SR 510.10
-
-Verordnung
-
-784.101.1
-
-2.
-
-die Selbstkosten für Vorbereitung und Abbruch der genutzten Fernmeldeanlagen,
-die Selbstkosten für die Benutzung der Anlagen nach der effektiven
+2. die Selbstkosten für Vorbereitung und Abbruch der genutzten Fernmeldeanlagen,
+3. die Selbstkosten für die Benutzung der Anlagen nach der effektiven
 Dauer der Beanspruchung.
 
-3.
-
 2 Wird eine Fernmeldedienstanbieterin zur Erbringung der notwendigen Leistungen
+
 verpflichtet, so legt die Konzessionsbehörde die geschuldete Entschädigung nach
 den in Absatz 1 erwähnten Kostenelementen fest.
 
@@ -1743,10 +1741,10 @@ Aufgaben zu erfüllen haben.
 
 Lagen für höchstens 36 Stunden nach Absatz 1 einschränken lassen. Sie informiert
 das Bundesamt unverzüglich.
+3 Die
 
-3 Die Fernmeldedienstanbieterinnen können den Fernmeldeverkehr für höchstens
+Fernmeldedienstanbieterinnen können den Fernmeldeverkehr für höchstens
 36 Stunden teilweise einschränken, wenn sie eine Überlastung ihres Netzes feststellen.
-
 Art. 72
 
 Vorbereitungsmassnahmen
@@ -1754,8 +1752,18 @@ Vorbereitungsmassnahmen
 1 Die durch den Bundesrat bezeichneten Organe für die Koordination der Telematik
 
 bereiten zusammen mit den Fernmeldedienstanbieterinnen die Massnahmen nach
-Artikel 71 Absatz 1 vor.36
+Artikel 71 Absatz 1 vor.38
 2 Der Bund trägt die Kosten der Vorbereitungsmassnahmen.
+
+38
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
+
+27
+
+784.101.1
+
+Fernmeldeverkehr
 
 7. Kapitel: Amtliche Fernmeldestatistik
 Art. 73
@@ -1766,24 +1774,14 @@ Befugnisse des Bundesamtes
 
 luation der Fernmeldegesetzgebung vorzunehmen, die notwendigen regulatorischen
 Entscheide zu treffen und die Umsetzung der Grundversorgung sicherzustellen.
-
 2 Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen
 
 Arbeiten im Rahmen von Absatz 1 sicher.
-3 In Anwendung der Verordnung vom 30. Juni 199337 über die Organisation der
+3 In Anwendung der Verordnung vom 30. Juni 199339 über die Organisation der
 
 Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für
 Statistik und arbeitet mit diesem zusammen.
-36
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
-
-27
-
-784.101.1
 Art. 74
-
-Fernmeldeverkehr
 
 Durch das Bundesamt erhobene Daten
 
@@ -1818,6 +1816,11 @@ Dritte vermieteten Infrastruktur).
 3 Es erhebt mittels jährlichem Fragebogen über die Finanzdaten bezüglich der Fern-
 
 meldedienstanbieterinnen Daten, insbesondere über:
+
+39
+
+28
+
 a.
 
 die Unternehmen selbst (insbesondere Name oder Firmenname, Adresse und
@@ -1832,6 +1835,11 @@ c.
 den Betriebsaufwand, insbesondere Einkauf von Produkten, Einkauf von
 Dienstleistungen (von anderen Betreiberinnen erworbene Dienstleistungen
 pro Netzart und andere Dienstleistungen), Personalaufwand und Abschreibungen;
+SR 431.011
+
+784.101.1
+
+Verordnung
 
 d.
 
@@ -1850,17 +1858,6 @@ den Personalbestand.
 4 Es kann Daten mit Hilfe anderer Mittel erheben, insbesondere anhand einmalig
 
 verteilter Fragebögen.
-
-37
-
-28
-
-SR 431.011
-
-784.101.1
-
-Verordnung
-
 Art. 75
 
 Pflichten der Fernmeldedienstanbieterinnen
@@ -1868,8 +1865,9 @@ Pflichten der Fernmeldedienstanbieterinnen
 1 Die Fernmeldedienstanbieterinnen stellen dem Bundesamt die zur Erstellung der
 
 amtlichen Fernmeldestatistik erforderlichen Informationen unentgeltlich zur Verfügung.
-2 Sie müssen insbesondere die Fragebögen des Bundesamtes vollständig, wahrheitsgetreu und termingemäss ausfüllen.
+2 Sie müssen insbesondere die Fragebögen des Bundesamtes vollständig, wahrheits-
 
+getreu und termingemäss ausfüllen.
 Art. 76
 
 Verwendung der Daten
@@ -1912,7 +1910,13 @@ Massnahmen innerhalb des Bundesamtes
 
 Das Bundesamt trifft die notwendigen technischen und organisatorischen Massnahmen zum Schutz der erhobenen Daten vor missbräuchlicher Bearbeitung. Insbesondere vertraut es die statistischen Arbeiten einer unabhängigen Organisationseinheit
 an, welche keine Verwaltungs- oder Kontrollfunktion ausübt.
+
+29
+
+784.101.1
 Art. 78
+
+Fernmeldeverkehr
 
 Amtsgeheimnis
 
@@ -1926,19 +1930,11 @@ Verbreitung der statistischen Ergebnisse
 
 esse sind, oder macht sie durch ein Abrufverfahren zugänglich. Es kann die nicht
 publizierten oder nicht durch ein Abrufverfahren zugänglich gemachten Ergebnisse
-
-29
-
-784.101.1
-
-Fernmeldeverkehr
-
 auf Verlangen und gegen Entgelt bereitstellen, soweit keine öffentlichen oder privaten Interessen entgegenstehen.
 2 Die Ergebnisse nach Absatz 1 müssen eine Form aufweisen, welche keine Rück-
 
 schlüsse auf die Situation einer natürlichen oder juristischen Person zulässt, es sei
 denn, die bearbeiteten Daten seien von der betroffenen Person selbst der Öffentlichkeit zugänglich gemacht worden oder sie stimme der Veröffentlichung zu.
-
 3 Die
 
 Verwendung oder die Reproduktion von statistischen Ergebnissen nach
@@ -1960,6 +1956,7 @@ Vollzug
 1 Das
 
 Bundesamt erlässt die notwendigen administrativen und technischen Vorschriften.
+
 2 Es kann internationale Vereinbarungen technischen oder administrativen Inhalts
 
 abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.
@@ -1969,16 +1966,8 @@ Teilnahme an den Aktivitäten der ITU
 
 1 Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren
 
-Dienste schädliche Störungen verursachen könnten, gelten als «Recognized Operating Agencies» im Sinne der Internationalen Fernmeldeunion (Art. 19 ITU-Konvention vom 22. Dez. 199238).
-
-2 Andere Fernmeldedienstanbieterinnen sowie andere Organisationen und Institutio-
-
-nen mit Sitz oder Geschäftstätigkeit in der Schweiz können vom Bundesamt als
-«Members of the Sectors» (Art. 19 ITU-Konvention) anerkannt werden, wenn sie
-Gewähr bieten, dass sie die Anforderungen der Internationalen Fernmeldeunion
-erfüllen.
-
-38
+Dienste schädliche Störungen verursachen könnten, gelten als «Recognized Operating Agencies» im Sinne der Internationalen Fernmeldeunion (Art. 19 ITUKonvention vom 22. Dez. 199240).
+40
 
 30
 
@@ -1988,17 +1977,24 @@ SR 0.784.02
 
 Verordnung
 
+2 Andere Fernmeldedienstanbieterinnen sowie andere Organisationen und Institutio-
+
+nen mit Sitz oder Geschäftstätigkeit in der Schweiz können vom Bundesamt als
+«Members of the Sectors» (Art. 19 ITU-Konvention) anerkannt werden, wenn sie
+Gewähr bieten, dass sie die Anforderungen der Internationalen Fernmeldeunion
+erfüllen.
+
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 83
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199739 über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 6. Oktober 199741 über Fernmeldedienste wird aufgehoben.
 Art. 84
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199740 über Gebühren im Fernmeldebereich (GFV)
+Die Verordnung vom 6. Oktober 199742 über Gebühren im Fernmeldebereich (GFV)
 wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
@@ -2012,9 +2008,9 @@ Preisobergrenzen
 
 (einschliesslich Mehrwertsteuer):
 
-39
-40
 41
+42
+43
 
 a.
 
@@ -2022,8 +2018,8 @@ Anschluss (Art. 19 Abs. 1 Bst. a): 25.25 Franken pro Monat;
 
 b.
 
-Verbindungen innerhalb des Bereichs derselben Fernkennzahl gemäss Nummerierungsplan E.164/199841 (Lokalbereich): 10 Rappen für die folgenden
-vollen oder angebrochenen Zeitabschnitte:
+Verbindungen innerhalb des Bereichs derselben Fernkennzahl gemäss
+Nummerierungsplan E.164/199843 (Lokalbereich): 10 Rappen für die folgenden vollen oder angebrochenen Zeitabschnitte:
 1. Montag bis Freitag zwischen 8 und 17 Uhr (Normaltarif): 90 Sekunden,
 2. Montag bis Freitag zwischen 6 und 8 Uhr, zwischen 17 und 22 Uhr
 sowie Samstag, Sonntag und an allgemeinen Feiertagen zwischen 6 und
@@ -2034,16 +2030,6 @@ c.
 
 Verbindungen zu anderen Fernkennzahlbereichen gemäss Nummerierungsplan E.164/1998 (Nationalbereich): 10 Rappen für die folgenden vollen oder
 angebrochenen Zeitabschnitte:
-1. Montag bis Freitag zwischen 8 und 17 Uhr (Normaltarif): 24 Sekunden,
-2. Montag bis Freitag zwischen 6 und 8 Uhr, zwischen 17 und 22 Uhr
-sowie Samstag, Sonntag und an allgemeinen Feiertagen zwischen 6 und
-22 Uhr (Niedertarif): 48 Sekunden,
-3. Montag bis Sonntag zwischen 22 und 6 Uhr (Nachttarif): 96 Sekunden;
-
-d.
-
-Zuschlag für die Benutzung einer öffentlichen Sprechstelle: 50 Rappen;
-
 [AS 1997 2833, 2000 1044]
 SR 784.106. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 784.101.113, Anhang 2, Ziffer 1
@@ -2051,9 +2037,24 @@ SR 784.101.113, Anhang 2, Ziffer 1
 31
 
 784.101.1
-e.
 
 Fernmeldeverkehr
+
+1.
+2.
+
+Montag bis Freitag zwischen 8 und 17 Uhr (Normaltarif): 24 Sekunden,
+Montag bis Freitag zwischen 6 und 8 Uhr, zwischen 17 und 22 Uhr
+sowie Samstag, Sonntag und an allgemeinen Feiertagen zwischen 6 und
+22 Uhr (Niedertarif): 48 Sekunden,
+Montag bis Sonntag zwischen 22 und 6 Uhr (Nachttarif): 96 Sekunden;
+
+3.
+d.
+
+Zuschlag für die Benutzung einer öffentlichen Sprechstelle: 50 Rappen;
+
+e.
 
 Inanspruchnahme des Transkriptionsdienstes (Art. 19 Abs. 1 Bst. f): zum
 Tarif der günstigsten Tarifzone.
@@ -2089,7 +2090,7 @@ sowie Samstag, Sonntag und an allgemeinen Feiertagen zwischen 6 und
 22 Uhr (Niedertarif): 180 Sekunden,
 3.
 
-Art. 8642
+Art. 8644
 
 Montag bis Sonntag zwischen 22 und 6 Uhr (Nachttarif): 360 Sekunden.
 Bekanntgabe der Preise für Mehrwertdienste in den Verzeichnissen
@@ -2101,12 +2102,24 @@ Grundversorgungskonzession
 
 Die Grundversorgungskonzession nach altem Recht bleibt, gestützt auf die bisherigen Bestimmungen, bis zum 31. Dezember 2002 in Kraft. Artikel 85 dieser Verordnung ist anwendbar.
 
-4. Abschnitt: Inkrafttreten
-Art. 88
-Diese Verordnung tritt am 15. November 2001 in Kraft.
-
-42
+44
 
 32
 
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4767).
+
+Verordnung
+
+784.101.1
+
+4. Abschnitt: Inkrafttreten
+Art. 88
+Diese Verordnung tritt am 15. November 2001 in Kraft.
+
+33
+
+784.101.1
+
+34
+
+Fernmeldeverkehr
