@@ -1,0 +1,46 @@
+---
+jurisdiction: "SG"
+number: "331.512.5"
+title: "Regierungsbeschluss zum Vertrag zwischen der Stiftung Ostschweizer Kinderspital St.Gallen und santésuisse betreffend Taxpunktwert zum Tarifvertrag über die Abgeltung von nichtärztlichen Beratungs- und Pflegeleistungen in Spitälern"
+lang: "de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/76202/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15239"
+format: "pdf"
+---
+
+331.512.5
+
+Regierungsbeschluss
+zum Vertrag zwischen der Stiftung Ostschweizer Kinderspital
+St.Gallen und santésuisse betreffend Taxpunktwert zum Tarifvertrag
+über die Abgeltung von nichtärztlichen Beratungs- und
+Pflegeleistungen in Spitälern
+vom 30. August 2005 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19942
+als Beschluss:
+
+Art. 1.
+1 Der zwischen der Stiftung Ostschweizer Kinderspital St.Gallen und
+santésuisse – Die Schweizer Krankenversicherer am 7. Juli 2004
+abgeschlossene Vertrag über den Taxpunktwert zum Tarifvertrag über die
+Abgeltung von nichtärztlichen Beratungs- und Pflegeleistungen in Spitälern
+wird genehmigt.
+Art. 2.
+1 Dieser Beschluss wird ab 1. Januar 2004 angewendet.
+Art. 3.
+1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
+die Krankenversicherung vom 18. März 19943 Beschwerde an den Bundesrat
+erhoben werden.
+Der Präsident der Regierung:
+Willi Haag
+Der Staatssekretär:
+lic. iur. Martin Gehrer
+
+1 Im Amtsblatt veröffentlicht am 12. September 2005, ABl 2005, 1830; in
+Vollzug ab 1. Januar2004.
+2 SR 832.10.
+3 SR 832.10.
