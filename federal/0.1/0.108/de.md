@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "1997-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/19970426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-19970426-de-pdf-a.pdf"
+version: "2003-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 10. August 2004)
+(Stand am 1. Juni 2004)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -47,7 +47,7 @@ wirtschaftlichen und kulturellen Leben ihres Landes teilzunehmen, das Wachstum
 AS 1999 1579; BBl 1995 IV 901
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+entsprechen-den Ausgabe dieser Sammlung.
 2
 AS 1999 1577
 3
@@ -225,7 +225,7 @@ und Frau insbesondere folgendes sicherzustellen:
 a)
 
 gleiche Bedingungen bei der Berufsberatung, bei der Zulassung zum Unterricht und beim Erwerb von Zeugnissen an Bildungseinrichtungen jeder Art
-sowohl in ländlichen als auch in städtischen Gebieten; diese Gleichberechtigung gilt im Hinblick auf Vorschulen, allgemein bildende Schulen, Fachschulen, allgemeine und technische Bildungseinrichtungen im tertiären Bereich sowie für jede Art der Berufsausbildung;
+sowohl in ländlichen als auch in städtischen Gebieten; diese Gleichberechtigung gilt im Hinblick auf Vorschulen, allgemeinbildende Schulen, Fachschulen, allgemeine und technische Bildungseinrichtungen im tertiären Bereich sowie für jede Art der Berufsausbildung;
 
 b)
 
@@ -239,7 +239,7 @@ Menschenrechte und Grundfreiheiten
 
 c)
 
-Beseitigung jeder stereotypen Auffassung in Bezug auf die Rolle von Mann
+Beseitigung jeder stereotypen Auffassung in bezug auf die Rolle von Mann
 und Frau auf allen Bildungsebenen und in allen Unterrichtsformen durch
 Förderung der Koedukation und sonstiger Erziehungsformen, die zur Erreichung dieses Zieles beitragen, insbesondere auch durch Überarbeitung von
 Lehrbüchern und Lehrplänen und durch Anpassung der Lehrmethoden;
@@ -266,7 +266,7 @@ h)
 
 Zugang zu spezifischen Bildungsinformationen, die zur Gesunderhaltung
 und zum Wohlergehen der Familie beitragen, einschliesslich Aufklärung und
-Beratung in Bezug auf die Familienplanung.
+Beratung in bezug auf die Familienplanung.
 
 Art. 11
 (1) Die Vertragsstaaten treffen alle geeigneten Massnahmen zur Beseitigung der
@@ -412,7 +412,7 @@ Art. 15
 (1) Die Vertragsstaaten stellen die Frau dem Mann vor dem Gesetz gleich.
 (2) Die Vertragsstaaten gewähren der Frau in zivilrechtlichen Fragen dieselbe
 Rechtsfähigkeit wie dem Mann und dieselben Möglichkeiten zur Ausübung dieser
-Rechtsfähigkeit. Insbesondere räumen sie der Frau gleiche Rechte in Bezug auf den
+Rechtsfähigkeit. Insbesondere räumen sie der Frau gleiche Rechte in bezug auf den
 Abschluss von Verträgen und die Verwaltung von Vermögen ein und gewähren ihr
 Gleichbehandlung in allen Stadien gerichtlicher Verfahren.
 
@@ -642,7 +642,7 @@ Geschehen in New York am 18. Dezember 1979.
 
 Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 
-Geltungsbereich des Übereinkommens am 11. Mai 2004
+Geltungsbereich des Übereinkommens am 20. November 2003
 Vertragsstaaten
 
 Ratifikation
@@ -878,7 +878,7 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Eritrea
-Estland**
+Estland
 Fidschi
 Finnland**
 Frankreich* **
@@ -912,7 +912,6 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
-Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -921,6 +920,7 @@ Korea (Nord-)*
 Korea (Süd-)*
 Kroatien
 Kuba*
+Kuwait*
 
 5. September
 21. Oktober
@@ -957,7 +957,6 @@ Kuba*
 26. August
 9. März
 10. Februar
-17. März
 19. Januar
 31. Oktober
 26. Juli
@@ -966,6 +965,7 @@ Kuba*
 27. Dezember
 9. September
 17. Juli
+2. September
 
 16
 
@@ -1006,7 +1006,6 @@ In-Kraft-Treten
 1998 B
 1984 B
 1997 B
-2004 B
 1982
 1994 B
 1982
@@ -1015,6 +1014,7 @@ In-Kraft-Treten
 1984
 1992 N
 1980
+1994 B
 
 5. Oktober
 20. November
@@ -1051,7 +1051,6 @@ In-Kraft-Treten
 25. September
 8. April
 12. März
-16. April
 18. Februar
 30. November
 25. August
@@ -1060,6 +1059,7 @@ In-Kraft-Treten
 26. Januar
 8. Oktober
 3. September
+2. Oktober
 
 1995
 1991
@@ -1096,7 +1096,6 @@ In-Kraft-Treten
 1998
 1984
 1997
-2004
 1982
 1994
 1982
@@ -1105,6 +1104,7 @@ In-Kraft-Treten
 1985
 1991
 1981
+1994
 
 0.108
 
@@ -1116,7 +1116,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Kuwait*
 Laos
 Lesotho*
 Lettland
@@ -1137,13 +1136,13 @@ Mauretanien*
 Mauritius*
 Mazedonien
 Mexiko* **
-Moldau
+Moldova
 Mongolei
 Mosambik
 Myanmar*
 Namibia
 Nepal
-Neuseeland*
+Neuseeland* c
 Cook-Inseln*
 Niue*
 Nicaragua
@@ -1160,8 +1159,8 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
+Polen
 
-2. September
 14. August
 22. August
 14. April
@@ -1205,10 +1204,10 @@ Philippinen
 6. April
 13. September
 5. August
+30. Juli
 
 In-Kraft-Treten
 
-1994 B
 1981
 1995
 1992 B
@@ -1252,8 +1251,8 @@ In-Kraft-Treten
 1987 B
 1982
 1981
+1980
 
-2. Oktober
 13. September
 21. September
 14. Mai
@@ -1297,8 +1296,8 @@ In-Kraft-Treten
 6. Mai
 13. Oktober
 4. September
+3. September
 
-1994
 1981
 1995
 1992
@@ -1342,6 +1341,7 @@ In-Kraft-Treten
 1987
 1982
 1981
+1981
 17
 
 0.108
@@ -1354,8 +1354,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Polen
-30. Juli
 Portugal**
 30. Juli
 Ruanda
@@ -1370,14 +1368,19 @@ Sambia
 21. Juni
 Samoa
 25. September
+St. Kitts und Nevis
+25. April
+St. Lucia
+8. Oktober
+St. Vincent und die Grenadinen 4. August
 São Tomé und Príncipe
 3. Juni
 Saudi-Arabien*
 7. September
 Schweden**
 2. Juli
-27. März
 Schweiz*
+27. März
 Senegal
 5. Februar
 Serbien und Montenegro
@@ -1398,17 +1401,10 @@ Spanien* **
 5. Januar
 Sri Lanka
 5. Oktober
-St. Kitts und Nevis
-25. April
-St. Lucia
-8. Oktober
-St. Vincent und die Grenadinen 4. August
 Südafrika
 15. Dezember
 Suriname
 1. März
-Swasiland
-26. März
 Syrien*
 28. März
 Tadschikistan
@@ -1441,11 +1437,14 @@ Ukraine
 12. März
 Ungarn
 22. Dezember
+Uruguay
+9. Oktober
+Usbekistan
+19. Juli
 18
 
 In-Kraft-Treten
 
-1980
 1980
 1981
 1982
@@ -1453,6 +1452,9 @@ In-Kraft-Treten
 2002 B
 1985
 1992 B
+1985 B
+1982 B
+1981 B
 2003
 2000
 1980
@@ -1467,12 +1469,8 @@ In-Kraft-Treten
 1992 N
 1984
 1981
-1985 B
-1982 B
-1981 B
 1995
 1993 B
-2004 B
 2003 B
 1993 B
 1985
@@ -1489,8 +1487,9 @@ In-Kraft-Treten
 1985
 1981
 1980
+1981
+1995 B
 
-3. September
 3. September
 3. September
 6. Februar
@@ -1498,6 +1497,9 @@ In-Kraft-Treten
 5. Juni
 21. Juli
 25. Oktober
+25. Mai
+7. November
+3. September
 3. Juli
 7. Oktober
 3. September
@@ -1512,12 +1514,8 @@ In-Kraft-Treten
 25. Juni
 4. Februar
 4. November
-25. Mai
-7. November
-3. September
 14. Januar
 31. März
-25. April
 27. April
 25. November
 19. September
@@ -1534,8 +1532,9 @@ In-Kraft-Treten
 21. August
 3. September
 3. September
+8. November
+18. August
 
-1981
 1981
 1981
 1982
@@ -1543,6 +1542,9 @@ In-Kraft-Treten
 2002
 1985
 1992
+1985
+1982
+1981
 2003
 2000
 1981
@@ -1557,12 +1559,8 @@ In-Kraft-Treten
 1991
 1984
 1981
-1985
-1982
-1981
 1996
 1993
-2004
 2003
 1993
 1985
@@ -1579,6 +1577,8 @@ In-Kraft-Treten
 1985
 1981
 1981
+1981
+1995
 
 0.108
 
@@ -1590,8 +1590,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Uruguay
-Usbekistan
 Vanuatu
 Venezuela*
 Vereinigtes Königreich* **
@@ -1605,8 +1603,6 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
-9. Oktober
-19. Juli
 8. September
 2. Mai
 7. April
@@ -1614,8 +1610,6 @@ Zypern
 7. April
 7. April
 
-1981
-1995 B
 1995 B
 1983
 1986
@@ -1623,8 +1617,6 @@ Zypern
 1986
 1986
 
-8. November
-18. August
 8. Oktober
 1. Juni
 7. Mai
@@ -1632,8 +1624,6 @@ Zypern
 7. Mai
 7. Mai
 
-1981
-1995
 1995
 1983
 1986
@@ -1666,26 +1656,42 @@ Zypern
 1985
 
 *
+**
+
+a
+
+b
 
 In-Kraft-Treten
 
-Vorbehalte und Erklärungen.
-
-** Einwendungen.
-
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer Ausdehnungserklärung
+Vorbehalte und Erklärungen siehe hiernach.
+Einwendungen siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen, ausgenommen die Vorbehalte der
+Schweiz, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte
+können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
+Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
 Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine
-Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischbritischen Erklärung vom 19. Dezember 1984 bleiben diejenigen Abkommen, welche vor
-der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der
-SAR anwendbar.
-b Vom 27. April 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
-chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dezember 1984 bleiben diejenigen Abkommen,
+welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren,
+auch in der SAR anwendbar.
+Vom 27. April 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
+1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen
+seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+
+Vorbehalte
+Schweiz5
+a. Vorbehalt zu Artikel 7 Buchstabe b:
+Die schweizerische Militärgesetzgebung, die vorsieht, dass Frauen keine Funktionen
+ausüben können, die den persönlichen Waffeneinsatz über den Selbstschutz hinaus
+bedingen, bleibt vorbehalten.
+
+5
+
+Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
 
 19
 
@@ -1693,22 +1699,14 @@ chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen seit dem 20.
 
 Menschenrechte und Grundfreiheiten
 
-Vorbehalte
-Schweiz5
-a. Vorbehalt zu Artikel 7 Buchstabe b: 6
-...
 b. Vorbehalt zu Artikel 16 Absatz 1 Buchstabe g:
 Die Anwendung der Bestimmung erfolgt unter Vorbehalt der Regelung betreffend
-den Familiennamen (Art. 160 ZGB7 und Art. 8a SchlT ZGB).
+den Familiennamen (Art. 160 ZGB6 und Art. 8a SchlT ZGB).
 c. Vorbehalt zu Artikel 15 Absatz 2 und zu Artikel 16 Absatz 1 Buchstabe h:
 Die Anwendung der Bestimmungen erfolgt unter Vorbehalt gewisser Übergangsbestimmungen des Ehegüterrechts (Art. 9e und 10 SchlT ZGB).
 
-5
 6
-7
 
 20
 
-Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
-AS 2004 3651
 SR 210

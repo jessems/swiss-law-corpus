@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "1997-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/19970426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-19970426-fr-pdf-a.pdf"
+version: "2003-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20031120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20031120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 10 août 2004)
+(Etat le 1er juin 2004)
 
 Les Etats parties à la présente Convention,
 Notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -656,7 +656,7 @@ En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présen
 Fait à New York le 18 décembre 1979.
 (Suivent les signatures)
 
-Champ d’application de la convention le 11 mai 2004
+Champ d’application de la convention le 20 novembre 2003
 Etats parties
 
 Ratification
@@ -847,7 +847,7 @@ El Salvador*
 Equateur
 Erythrée
 Espagne* **
-Estonie**
+Estonie
 Ethiopie*
 Fidji
 Finlande**
@@ -1076,7 +1076,6 @@ Jordanie*
 Kazakhstan
 Kenya
 Kirghizistan
-Kiribati
 Koweït*
 Laos
 Lesotho*
@@ -1102,6 +1101,7 @@ Moldova
 Mongolie
 Mozambique
 Myanmar*
+Namibie
 
 23 août
 17 juillet
@@ -1121,7 +1121,6 @@ Myanmar*
 26 août
 9 mars
 10 février
-17 mars
 2 septembre
 14 août
 22 août
@@ -1147,6 +1146,7 @@ Myanmar*
 20 juillet
 21 avril
 22 juillet
+23 novembre
 
 16
 
@@ -1170,7 +1170,6 @@ Entrée en vigueur
 1998 A
 1984 A
 1997 A
-2004 A
 1994 A
 1981
 1995
@@ -1196,6 +1195,7 @@ Entrée en vigueur
 1981
 1997 A
 1997 A
+1992 A
 
 22 septembre
 3 septembre
@@ -1215,7 +1215,6 @@ Entrée en vigueur
 25 septembre
 8 avril
 12 mars
-16 avril
 2 octobre
 13 septembre
 21 septembre
@@ -1241,6 +1240,7 @@ Entrée en vigueur
 3 septembre
 16 mai
 21 août
+23 décembre
 
 1985
 1981
@@ -1260,7 +1260,6 @@ Entrée en vigueur
 1998
 1984
 1997
-2004
 1994
 1981
 1995
@@ -1286,6 +1285,7 @@ Entrée en vigueur
 1981
 1997
 1997
+1992
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
@@ -1296,8 +1296,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Namibie
-23 novembre
 Népal
 22 avril
 Nicaragua
@@ -1308,12 +1306,12 @@ Nigéria
 13 juin
 Norvège**
 21 mai
-Nouvelle-Zélande*
 10 janvier
+Nouvelle-Zélande*
 Iles Cook*
 10 janvier
-10 janvier
 Nioué*
+10 janvier
 Ouganda
 22 juillet
 Ouzbékistan
@@ -1382,12 +1380,13 @@ Serbie-et-Monténégro
 12 mars
 Seychelles
 5 mai
+Sierra Leone
+11 novembre
 
 0.108
 
 Entrée en vigueur
 
-1992 A
 1991
 1981
 1999 A
@@ -1416,7 +1415,6 @@ Entrée en vigueur
 1986
 1986
 
-23 décembre
 22 mai
 26 novembre
 7 novembre
@@ -1445,7 +1443,6 @@ Entrée en vigueur
 7 mai
 7 mai
 
-1992
 1991
 1981
 1999
@@ -1489,6 +1486,7 @@ Entrée en vigueur
 1985
 2001 S
 1992
+1988
 
 7 mai
 7 mai
@@ -1505,6 +1503,7 @@ Entrée en vigueur
 7 mars
 27 avril
 4 juin
+11 décembre
 
 1986
 1986
@@ -1521,6 +1520,7 @@ Entrée en vigueur
 1985
 1992
 1992
+1988
 17
 
 0.108
@@ -1534,7 +1534,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Sierra Leone
 Singapour*
 Slovaquie
 Slovénie
@@ -1542,7 +1541,6 @@ Sri Lanka
 Suède**
 Suisse*
 Suriname
-Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1564,7 +1562,6 @@ Yémen*
 Zambie
 Zimbabwe
 
-11 novembre
 5 octobre
 28 mai
 6 juillet
@@ -1572,7 +1569,6 @@ Zimbabwe
 2 juillet
 27 mars
 1er mars
-26 mars
 28 mars
 26 octobre
 20 août
@@ -1605,7 +1601,6 @@ b
 
 Entrée en vigueur
 
-1988
 1995 A
 1993 S
 1992 S
@@ -1613,7 +1608,6 @@ Entrée en vigueur
 1980
 1997
 1993 A
-2004 A
 2003 A
 1993 A
 1985
@@ -1635,7 +1629,6 @@ Entrée en vigueur
 1985
 1991 A
 
-11 décembre
 4 novembre
 1er janvier
 25 juin
@@ -1643,7 +1636,6 @@ Entrée en vigueur
 3 septembre
 26 avril
 31 mars
-25 avril
 27 avril
 25 novembre
 19 septembre
@@ -1665,7 +1657,6 @@ Entrée en vigueur
 21 juillet
 12 juin
 
-1988
 1995
 1993
 1991
@@ -1673,7 +1664,6 @@ Entrée en vigueur
 1981
 1997
 1993
-2004
 2003
 1993
 1985
@@ -1695,8 +1685,8 @@ Entrée en vigueur
 1985
 1991
 
-Réserves et déclarations.
-Objections.
+Réserves et déclarations, voir ci-après.
+Objections, voir ci-après.
 Les réserves, déclarations et objections, à l’exception des réserves de la Suisse, ne sont
 pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
 du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du
@@ -1719,21 +1709,20 @@ Elimination de toutes les formes de discrimination à l'égard des femmes - conv
 
 Réserves
 Suisse4
-Réserve portant sur l’art. 7, let.b5
-...
+Réserve portant sur l’art. 7, let. b
+Est réservée la législation militaire suisse, qui prescrit que les femmes ne peuvent
+exercer des fonctions impliquant un engagement armé allant au-delà de l’auto-défense.
 Réserve portant sur l’art. 16, par. 1, let. g
 Cette disposition est appliquée sous réserve de la réglementation relative au nom de
-famille (art. 160 CC6 et art. 8a, tit. fin., CC).
+famille (art. 160 CC5 et art. 8a, tit. fin., CC).
 Réserve portant sur l’art. 15, par. 2, et sur l’art. 16, par. 1, let. h
 Ces dispositions sont appliquées sous réserve de diverses dispositions transitoires du
 régime matrimonial (art. 9e et 10, tit. fin., CC).
 
 4
 5
-6
 
 Art. 1 al. 1 de l’AF du 4 oct. 1996 (RO 1999 1577).
-RO 2004 3651
 RS 210
 
 19
