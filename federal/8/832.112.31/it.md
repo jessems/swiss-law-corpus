@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20000101-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ obbligatoria delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)
-del 29 settembre 1995 (Stato 1° febbraio 2000)
+del 29 settembre 1995 (Stato 26 settembre 2000)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2-4,
 59a, 62, 65 capoverso 3, 71 capoverso 4, 75 e 77 capoverso 4 dell’ordinanza del 27
-giugno 1995 1 sull’assicurazione malattie (OAMal),2
+giugno 19951 sull’assicurazione malattie (OAMal),2
 ordina:
 
 Titolo 1: Prestazioni
@@ -212,7 +212,6 @@ massaggio sott’acqua,
 bagni ipertermici.
 
 2 L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di dodici
-
 sedute effettuate in un periodo di tre mesi dalla prescrizione.
 3 Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione me-
 
@@ -322,8 +321,8 @@ nutrirlo,
 Assicurazione contro le malattie
 
 3 Le spese generali d’infrastruttura e di gestione dei fornitori di prestazioni non sono
+calcolate nel costo delle prestazioni.6
 
-calcolate nel costo delle prestazioni. 6
 Art. 87
 
 Prescrizione o mandato medico, valutazione dei bisogni
@@ -333,7 +332,6 @@ Prescrizione o mandato medico, valutazione dei bisogni
 nizzazioni di cure e d’aiuto a domicilio vanno definiti in base alla valutazione dei
 bisogni e del piano comune dei provvedimenti necessari.
 2 La valutazione dei bisogni comprende l’analisi dello stato generale del paziente,
-
 dell’ambiente in cui vive, delle cure e dell’assistenza necessarie.
 3 La valutazione dei bisogni si basa su criteri uniformi. I risultati sono registrati in un
 
@@ -358,10 +356,9 @@ b.
 sei mesi in caso di malattia di lunga durata.
 
 6bis Per le persone che ricevono un assegno per grandi invalidi dell’assicurazione
-
 vecchiaia e superstiti, dell’assicurazione invalidità e dell’assicurazione infortuni a
 causa di una grande invalidità di grado medio o elevato, il mandato medico o la prescrizione medica è di durata illimitata per quanto concerne le prestazioni attinenti
-alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della revisione dell’assegno per grandi invalidi. Al termine di una siffatta revisione, il mandato medico o la prescrizione medica vanno rinnovati. 8
+alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della revisione dell’assegno per grandi invalidi. Al termine di una siffatta revisione, il mandato medico o la prescrizione medica vanno rinnovati.8
 7 La prescrizione o il mandato medico possono essere rinnovati.
 
 Art. 8a9
@@ -411,9 +408,9 @@ o forfettaria (art. 43 LAMal11).
 domicilio, le parti alla convenzione o le autorità competenti concordano rispettivamente
 stabiliscono tariffe scalate secondo la natura e la difficoltà delle prestazioni.12
 4 Per le prestazioni effettuate nelle case di cura, le parti alla convenzione o le autorità
-
 competenti concordano rispettivamente stabiliscono tariffe scalate secondo il livello
-dei bisogni di cure. Devono essere previsti almeno quattro livelli. 13
+dei bisogni di cure. Devono essere previsti almeno quattro livelli.13
+
 Art. 9a14
 
 Trasparenza dei costi e limiti tariffali
@@ -522,15 +519,12 @@ allergie alimentari o reazioni allergiche dovute all'alimentazione.
 dal medico curante. La prescrizione medica può essere rinnovata se sono necessarie
 ulteriori consultazioni.
 3 Affinché la cura continui ad essere rimunerata dopo 12 consultazioni, il medico
-
 curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il
 medico di fiducia propone all'assicuratore se e in quale misura la consulenza nutrizionale può essere continuata a carico dell'assicurazione.
 
 Sezione 3b:20 Consulenza ai diabetici
 Art. 9c
-1 L’assicurazione assume i costi della consulenza ai diabetici prestata previa prescri-
-
-zione medica o mandato medico da:
+1 L’assicurazione assume i costi della consulenza ai diabetici prestata previa prescrizione medica o mandato medico da:
 
 16
 17
@@ -652,7 +646,6 @@ f.23 Vaccinazione e richiami contro difteria, tetano, pertosse,
 poliomielite; vaccinazione
 (2 dosi) contro morbillo,
 orecchioni, rosolia
-
 21
 
 22
@@ -666,13 +659,12 @@ Società svizzera di pediatria (2a edizione, Berna 1993)
 – In tutto: 8 esami
 Per i neonati
 
-Intervallo di un anno tra il primo e il secondo esame (test compreso) quindi ogni 3
-anni se i risultati sono normali; altrimenti
-intervallo secondo valutazione clinica
+Intervallo di un anno tra il primo e il secondo esame (test compreso) quindi ogni
+3 anni se i risultati sono normali; altrimenti intervallo secondo valutazione clinica
 Per i neonati di madri sieropositive e le
 persone esposte a pericolo di contagio, seguito da un colloquio che dev'essere autenticato
-In caso di cancro del colon in famiglia (affetti almeno 3 parenti di primo grado o uno
-prima dell'età di 30 anni)
+In caso di cancro del colon in famiglia (affetti almeno 3 parenti di primo grado o
+uno prima dell'età di 30 anni)
 Per bambini e adolescenti fino a 16 anni.
 Vaccinazione contro morbillo, orecchioni
 e rosolia e immunizzazione di base contro
@@ -705,7 +697,8 @@ difteria, tetano
 Vaccinazione contro Haemophilus influenzae
 Vaccinazione contro l'influenza (grippe)
 
-Vaccinazione contro Epatite B
+Vaccinazione contro Epatite
+B
 
 Vaccinazione passiva con
 Epatite B-Immunglobuline
@@ -720,11 +713,13 @@ n. Esame della pelle
 Per gli adulti, ogni 10 anni
 Per i bambini fino all'età di 5 anni
 Per le persone con affezioni fondamentali,
-cui l’influenza potrebbe causare importanti
-complicazioni (secondo le raccomandazioni per la prevenzione dell’influenza
-stabilite dal Gruppo di periti per le questioni inerenti alla vaccinazione; Ufficio
-federale della sanità pubblica 1996) e per
-le persone di oltre 65 anni.
+cui l’influenza potrebbe causare
+importanti complicazioni (secondo le
+raccomandazioni per la prevenzione
+dell’influenza stabilite dal Gruppo di periti
+per le questioni inerenti alla vaccinazione;
+Ufficio federale della sanità pubblica
+1996) e per le persone di oltre 65 anni.
 1. Per i neonati di madri HBsAg-positive e le persone esposte a pericolo di contagio.
 2. Vaccinazione secondo le raccomandazioni del 1997 dell’Ufficio
 federale della sanità pubblica e
@@ -765,7 +760,7 @@ Assicurazione contro le malattie
 
 Profilassi alla vitamina K
 Profilassi del rachitismo mediante vitamina D
-Screening sonografico dell'anca dei neonati secondo
+Screening sonografico dell’anca dei neonati secondo
 Graf
 
 1.
@@ -779,12 +774,19 @@ l’anno. Un approfondito colloquio
 con spiegazioni e consulenza che
 va autenticato deve precedere la
 prima mammografia. La mammografia va effettuata da un medico
-specialista in radiologia medica. La
-sicurezza degli apparecchi deve
+specialista in radiologia medica.
+La sicurezza degli apparecchi deve
 corrispondere alle linee direttrici
-UE del 1996 (European Guidelines
-for quality in mammography
-screening, 2nd edition) 26.
+UE
+del
+1996
+(European
+Guidelines
+for
+quality
+in
+mammography screening, 2nd
+edition)26.
 2. Mammografia in diagnosi precoce:
 Dai 50 anni in poi, ogni due anni.
 Nell’ambito d’un programma di
@@ -792,8 +794,8 @@ diagnosi precoce del cancro del
 seno secondo l’ordinanza del 23
 giugno 199927 sulla garanzia della
 qualità dei programmi di diagnosi
-precoce del cancro del seno mediante mammografia. Il numero 2 è
-valido sino al 31 dicembre 2007.
+precoce del cancro del seno mediante mammografia. Il numero 2
+è valido sino al 31 dicembre 2007.
 Per i neonati
 Durante il primo anno
 Tra 0 e 6 settimane d'età, da parte di un
@@ -801,7 +803,7 @@ medico specialmente formato.
 Regolamento valido fino al 31 dicembre
 2001.
 
-Nuovo testo giusta il n. I dell’O del DFIdel 29 giu. 1999 (RU 1999 2517).
+Nuovo testo giusta il n. I dell’O del DFI del 29 giu. 1999 (RU 1999 2517).
 Queste linee direttrici possono essere consultate presso l’Ufficio federale delle
 assicurazioni sociali, Effingerstrasse 33, 3003 Berna.
 RU 1999 2168
@@ -835,12 +837,15 @@ a rischio
 b.29 Controlli agli ultrasuoni
 1. In caso di gravidanza
 normale: un controllo
-tra la 10a e la 12a settimana di gravidanza;
-un controllo tra la 20a
-e la 23a settimana di
-gravidanza
+tra la 10a e la 12a
+settimana di gravidanza; un controllo
+tra la 20a e la 23a
+settimana di gravidanza
 2. In caso di gravidanza
 a rischio
+
+28
+29
 
 c.
 
@@ -875,11 +880,6 @@ In caso di gravidanza a rischio
 Dopo approfondito colloquio con spiegazioni
 e consulenza che dev'essere autenticato nei
 casi seguenti:
-– donne a partire dai 35 anni d'età,
-– donne più giovani con rischio comparabile.
-
-28
-29
 
 RS 832.10
 Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 1996 (RU 1996 1496). Il n. 1 ha
@@ -902,18 +902,20 @@ un esame
 
 Art. 14
 
+– donne a partire dai 35 anni d'età,
+– donne più giovani con rischio comparabile.
 Tra la sesta e la decima settimana postpartum: anamnesi intermedia, esame clinico e
 ginecologico, consulenza compresa.
 
 Preparazione al parto
 
-L’assicurazione assume un contributo di 100 franchi per un corso di preparazione al
+L'assicurazione assume un contributo di 100 franchi per un corso di preparazione al
 parto, eseguito in gruppo e diretto dalla levatrice.
 Art. 15
 
-Consulenza per l’allattamento
+Consulenza per l'allattamento
 
-1 La consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal30) è assunta dall'assi-
+1 La consulenza per l'allattamento (art. 29 cpv. 2 lett. c LAMal30) è assunta dall'assi-
 
 curazione se dispensata da una levatrice o da un infermiere con relativa formazione
 speciale.
@@ -1114,7 +1116,7 @@ Infermità congenite
 
 1 L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità conge-
 
-nita di cui al capoverso 2, se: 39
+nita di cui al capoverso 2, se:39
 a.
 
 le cure sono necessarie dopo il 20° anno di età;
@@ -1270,7 +1272,7 @@ La loro rimunerazione e quella della corrispettiva cura sono stabilite nelle con
 3 L’elenco dei mezzi e degli apparecchi non è pubblicato nella Raccolta ufficiale
 delle leggi federali (RU) né nella Raccolta sistematica (RS). È diffuso di regola ogni
 anno ed è ottenibile presso l’Ufficio centrale federale degli stampati e del materiale,
-3000 Berna. 44
+3000 Berna.44
 
 Art. 21
 
@@ -1377,9 +1379,7 @@ Art. 2948
 
 integrante della presente ordinanza e ne costituisce l'allegato 4 sotto il titolo di
 Elenco dei medicamenti con tariffa (abbreviato «EMT»).
-2 L'elenco dei medicamenti con tariffa non viene pubblicato né nella Raccolta uffi-
-
-ciale delle leggi federali né nella Raccolta sistematica del diritto federale. Esso è
+2 L'elenco dei medicamenti con tariffa non viene pubblicato né nella Raccolta ufficiale delle leggi federali né nella Raccolta sistematica del diritto federale. Esso è
 diffuso di regola ogni anno ed è ottenibile presso l'Ufficio centrale federale degli
 stampati e del materiale, 3000 Berna.
 
@@ -1538,9 +1538,8 @@ Riesame dopo 15 anni
 
 anni, al fine di verificare se soddisfano ancora le condizioni di cui gli articoli 32 a
 35.
-2 Se questo riesame rivela che il prezzo è troppo alto, l'UFAS ne decide la diminu-
+2 Se questo riesame rivela che il prezzo è troppo alto, l'UFAS ne decide la diminuzione.
 
-zione.
 Art. 38
 
 Tasse
@@ -1552,9 +1551,8 @@ Tasse
 
 o della grandezza dell'imballaggio come pure di riesame, il richiedente deve pagare
 una tassa di 400 franchi per ogni forma galenica.
-3 Per ogni altra decisione dell'UFAS è riscossa una tassa da 100 a 1600 franchi a se-
+3 Per ogni altra decisione dell'UFAS è riscossa una tassa da 100 a 1600 franchi a seconda dell'entità delle spese.
 
-conda dell'entità delle spese.
 24
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
@@ -1600,10 +1598,12 @@ USA;
 e.
 
 National College of Chiropractic
+200 East Roosevelt Road, Lombard, Illinois 60148, USA;
 
 f.
 
 New York Chiropractic College
+POB 167, Glen Head, New York 11545, USA;
 
 g.
 
@@ -1613,14 +1613,11 @@ h.
 
 Palmer College of Chiropractic
 
+2501 West 84th Street, Bloomington, Minnesota 55431, USA;
+1000 Brady Street, Davenport, Iowa 52803, USA;
 i.
 
 Palmer College of Chiropractic West
-
-200 East Roosevelt Road, Lombard, Illinois 60148, USA;
-POB 167, Glen Head, New York 11545, USA;
-2501 West 84th Street, Bloomington, Minnesota 55431, USA;
-1000 Brady Street, Davenport, Iowa 52803, USA;
 1095 Dunford Way, Sunnyvale, California 94087, USA;
 25
 
@@ -1649,17 +1646,14 @@ Formazione e perfezionamento
 1 È ritenuto formazione universitaria ai sensi dell'articolo 54 capoversi 2 e 3 lettera a
 
 OAMal il conseguimento degli studi universitari in medicina dentaria, medicina veterinaria, chimica, biochimica, biologia o microbiologia.
-2 È ritenuto formazione superiore ai sensi dell'articolo 54 capoverso 2 OAMal il con-
-
-seguimento del diploma di assistente di laboratorio con formazione speciale superiore, rilasciato da un'istituzione di formazione riconosciuta dalla Croce Rossa svizzera, oppure di un diploma da quest'ultima riconosciuto equipollente.
-3 È ritenuta formazione di perfezionamento ai sensi dell'articolo 54 capoverso 3 let-
-
-tera b OAMal quella riconosciuta dall'Associazione svizzera dei direttori di laboratorio d'analisi mediche (FAMH) in ematologia, chimica clinica, immunologia clinica
+2 È ritenuto formazione superiore ai sensi dell'articolo 54 capoverso 2 OAMal il conseguimento del diploma di assistente di laboratorio con formazione speciale superiore, rilasciato da un'istituzione di formazione riconosciuta dalla Croce Rossa svizzera, oppure di un diploma da quest'ultima riconosciuto equipollente.
+3 È ritenuta formazione di perfezionamento ai sensi dell'articolo 54 capoverso 3 lettera b OAMal quella riconosciuta dall'Associazione svizzera dei direttori di laboratorio d'analisi mediche (FAMH) in ematologia, chimica clinica, immunologia clinica
 o microbiologia medica. Il Dipartimento federale dell'interno (dipartimento) decide
 l'equipollenza di un perfezionamento non rispondente alle norme della FAMH.
-4 Il dipartimento può autorizzare direttori di laboratorio, con formazione di perfezionamento non rispondente alle esigenze di cui al capoverso 3, ad effettuare talune
-analisi speciali. Esso definisce le analisi speciali.
+4 Il dipartimento può autorizzare direttori di laboratorio, con formazione di perfe-
 
+zionamento non rispondente alle esigenze di cui al capoverso 3, ad effettuare talune
+analisi speciali. Esso definisce le analisi speciali.
 Art. 43
 
 Esigenze supplementari ai sensi dell'articolo 54 capoverso 4 OAMal
@@ -1672,7 +1666,7 @@ come pure una formazione supplementare in genetica.
 
 26
 
-Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU1999 2517).
+Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU 1999 2517).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -1772,7 +1766,6 @@ Disposizioni transitorie
 
 prezzo e alla modifica della dose della sostanza attiva o della grandezza dell’imballaggio di medicamenti, presentate all’UFAS dopo il 31 dicembre 1995.
 2 Il riesame secondo l'articolo 37 di medicamenti iscritti nell'elenco delle specialità
-
 dal 1981 o prima deve concludersi al più tardi entro la fine del 1999.
 3 I medicamenti ammessi contemporaneamente nell'elenco delle analisi devono es-
 
@@ -1788,13 +1781,13 @@ Entrata in vigore61
 2 ...62
 3 ...63
 
-Disposizione finale della modificazione del 4 luglio 1997 64
+Disposizione finale della modificazione del 4 luglio 199764
 1 Eccettuati i capoversi 2 a 4, la presente modifica entra in vigore il 1° gennaio 1998.
 2 L’articolo 12 lettera o nella versione del 4 luglio 1997 entra in vigore il 1° gennaio
 
 1999 se fino a questa data sarà entrata in vigore una convenzione nazionale di garanzia della qualità ai sensi dell’articolo 77 OAMal. Se le parti alla convenzione non
 trasmettono la convenzione all’Ufficio federale delle assicurazioni sociali entro il 1°
-gennaio 1999, il Consiglio federale emana le necessarie prescrizioni. 65
+gennaio 1999, il Consiglio federale emana le necessarie prescrizioni.65
 3 L’articolo 12 lettera o nella versione del 4 luglio 1997 è applicabile già prima del
 1° luglio 1999 ai fornitori di prestazioni che hanno stipulato con uno o più assicuratori una convenzione di garanzia della qualità e soddisfano le relative esigenze. Il 1°
 luglio 1999, questa convenzione verrà sostituita dall’ordinamento nazionale di cui al
@@ -1823,7 +1816,7 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Allegato 1 67
+Allegato 167
 (art. 1)
 
 Rimunerazione da parte dell’assicurazione obbligatoria
@@ -1933,6 +1926,8 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Provvedimento
 
+1
+
 Rimunerazione obbligatoria
 
 Condizioni
@@ -1940,9 +1935,6 @@ Condizioni
 Decisione
 valida
 a partire dal
-
-Provvedimenti in caso
-d’operazione al cuore
 
 Sì
 
@@ -1956,6 +1948,12 @@ una valvola cardiaca artificiale, compresa la protesi; applicazione del «Pacema
 
 n1.n9.1967
 
+Chirurgia
+1.1 In generale
+
+Provvedimenti in caso
+d’operazione al cuore
+
 Endoprotesi
 
 Sì
@@ -1964,23 +1962,25 @@ Ricostruzione mammaria operatoria
 
 Sì
 
-Per ristabilire l’integrità fisica e psichica della paziente dopo
-un’amputazione indicata dal profilo
-medico.
-
-23. 8.1984/
-1. 3.1995
-
 Autotrasfusione
 
 Sì
 
 Terapia chirurgica
 dell’obesità (Gastric
-Roux-Y Bypass, Gastric Banding, Vertical
-Banded Gastroplasty)
+Roux-Y Bypass, Gastric Banding,
+Vertical Banded
+Gastroplasty)
 
 Sì
+
+27.n6.1968
+Per ristabilire l’integrità fisica e psichica della paziente dopo
+un’amputazione indicata dal profilo
+medico.
+
+23. 8.1984/
+1. 3.1995
 
 a. Previo colloquio con il medico di
 fiducia.
@@ -1989,34 +1989,22 @@ anni.
 c. Il paziente ha un Bodymass Index
 (BMI) di più di 40.
 d. Una terapia adeguata di due anni per
-ridurre il peso non ha avuto successo.
+ridurre il peso non ha avuto
+successo.
 e. Il paziente soffre di una delle seguenti affezioni: ipertensione arteriale misurata con un bracciale a
 pressione largo; diabete mellito; sindrome d’apnea del sonno; dislipidemia; affezioni degenerative invalidanti dell’apparato locomotore; coronaropatie; sterilità con iperandrogenismo; ovaie policistiche della
 donna in età feconda.
-f. L’operazione va eseguita in un centro
-ospedaliero che dispone di una
-équipe interdisciplinare e con la necessaria esperienza (chirurgia, psicoterapia, consulenza nutrizionale,
+f. L’operazione va eseguita in un
+centro ospedaliero che dispone di
+una équipe interdisciplinare e con la
+necessaria esperienza (chirurgia, psicoterapia, consulenza nutrizionale,
 medicina interna).
 g. L’ospedale deve tenere un registro di
 valutazione.
 
 1. 1.2000
 
-Terapia dell’obesità
-con palloncino intragastrico
-
-No
-
-1
-
-Chirurgia
-1.1 In generale
-
-27.n6.1968
-
 1. 1.1991
-
-25.n8.1988
 
 31
 
@@ -2030,12 +2018,17 @@ Rimunerazione obbligatoria
 
 Condizioni
 
+Terapia dell’obesità
+No
+con palloncino intragastrico
+1.2 Chirurgia di trapianto
+Trapianto renale
+
 Decisione
 valida
 a partire dal
 
-1.2 Chirurgia di trapianto
-Trapianto renale
+25.n8.1988
 
 Sì
 Sono incluse le spese d’operazione del
@@ -2063,11 +2056,12 @@ polmone
 Sì
 
 Stadio terminale di una malattia polmonare cronica.
-Nei seguenti centri: Universitätsspital di
-Zurigo, Hôpital cantonal universitaire di
-Ginevra in collaborazione con il Centre
-hospitalier universitaire vaudois; se
-viene tenuto un registro di valutazione.
+Nei seguenti centri: Universitätsspital
+di Zurigo, Hôpital cantonal
+universitaire di Ginevra in
+collaborazione con il Centre hospitalier
+universitaire vaudois; se viene tenuto
+un registro di valutazione.
 
 n1.n4.1994
 
@@ -2093,10 +2087,10 @@ del pancreas e del rene
 
 Sì
 
-Nei seguenti centri: Universitätsspital di
-Zurigo, Hôpital cantonal universitaire di
-Ginevra; se viene tenuto un registro di
-valutazione.
+Nei seguenti centri: Universitätsspital
+di Zurigo, Hôpital cantonal
+universitaire di Ginevra; se viene tenuto
+un registro di valutazione.
 
 n1.n4.1994
 
@@ -2113,11 +2107,33 @@ coltura (cheratinociti)
 
 Sì
 
+32
+
+31. 8.1989/
+n1. 4.1994
+
+31.n8.1989/
+n1.n4.1994
+
 Esecuzione nei centri ospedalieri universitari di Zurigo e al Centre hospitalier universitaire vaudois.
 
 n1.n1.1997
 fino al
 31.12.2000
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Rimunerazione obbligatoria
+
+Condizioni
+
+Decisione
+valida
+a partire dal
 
 Trapianto allogeno di
 un equivalente di pelle
@@ -2130,26 +2146,6 @@ In valutazione
 
 1. 1. 2000
 
-32
-
-31. 8.1989/
-n1. 4.1994
-
-31.n8.1989/
-n1.n4.1994
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Condizioni
-
-Decisione
-valida
-a partire dal
-
 Prestazione obbligatoria per provvedimenti unicamente terapeutici, ossia solo
 se risultano radiologicamente manifeste
 modifiche di struttura o malformazioni
@@ -2159,8 +2155,6 @@ scheletro, in particolare la ginnastica
 speciale per rafforzare una schiena debole, non sono a carico dell’assicurazione malattia.
 
 16.n1.1969
-
-Rimunerazione obbligatoria
 
 1.3 Ortopedia, Traumatologia
 Terapia di difetti di
@@ -2185,15 +2179,17 @@ No
 12.n5.1977
 
 Terapia dell’artrosi
-con iniezione di soluzione mista contenente
-olio allo iodoformio
+con iniezione di soluzione mista
+contenente olio allo
+iodoformio
 
 No
 
 n1.n1.1997
 
-Terapia mediante onde
-d’urto in ortopedia
+Terapia mediante
+onde d’urto in
+ortopedia
 
 No
 
@@ -2218,16 +2214,6 @@ No
 1. 1.2000
 
 1.4 Urologia
-Uroflowmetria
-(misurazione del
-flusso urinario mediante la registrazione
-di curve)
-
-Sì
-
-Limitata agli adulti.
-
-n3.12.1981
 
 33
 
@@ -2244,6 +2230,17 @@ Condizioni
 Decisione
 valida
 a partire dal
+
+Uroflowmetria
+(misurazione del
+flusso urinario mediante la registrazione
+di curve)
+
+Sì
+
+Limitata agli adulti.
+
+n3.12.1981
 
 Litotripsia renale extra-corporea mediante
 onde d’urto
@@ -2304,32 +2301,22 @@ No
 
 n1.n3.1995
 
-Prostatectomia transuretrale mediante laser
-agli ultrasuoni
-
 No
 
 n1.n1.1997
-
-Elettroneuromodulazione dei nervi spinali sacrali mediante
-apparecchio impiantato per la cura dell’incontinenza urinaria
-
-No
 
 Embolizzazione terapeutica della varicocele testicolare
 – mediante sclerotizzazione o applicazione di coils
 – mediante balloons
 o microcoils
+Prostatectomia transuretrale mediante laser
+agli ultrasuoni
 
 34
 
 Incontinenza grave.
 
-In valutazione
-
 31.n8.1989
-
-n1.n1.2000
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -2337,15 +2324,25 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Provvedimento
 
+Rimunerazione obbligatoria
+
+Condizioni
+
 Decisione
 valida
 a partire dal
 
+Elettroneuromodulazione dei nervi spinali sacrali mediante
+apparecchio impiantato per la cura dell’incontinenza
+urinaria
+
+No
+
+In valutazione
+
+n1.n1.2000
+
 2
-
-Rimunerazione obbligatoria
-
-Condizioni
 
 Medicina interna
 2.1 In generale
@@ -2365,9 +2362,13 @@ di cellule fresche
 
 No
 
+n1.n1.1976
+
 Sierocitoterapia
 
 No
+
+n3.12.1981
 
 Vaccinazione contro
 la rabbia
@@ -2404,34 +2405,24 @@ Sì
 
 n1.n9.1967
 
-Emodialisi a domicilio
+Emodialisi a
+domicilio
 Dialisi peritoneale
 
 Sì
-Sì
 
 27.11.1975
-n1.n9.1967
 
 Nutrizione enterica a
 domicilio
 Nutrizione parenterale
 a domicilio
 
-Sì
-Sì
-
 13.n5.1976
 In casi di:
 – lesioni attiniche croniche o tardive;
 – osteomielite della mascella;
 – osteomielite cronica.
-
-n
-1.n4.1994
-n1.n9.1988
-n1.n1.1976
-n3.12.1981
 
 In caso di terapia di un paziente morso
 da un animale affetto dalla rabbia o sospetto di avere questa malattia.
@@ -2440,11 +2431,20 @@ da un animale affetto dalla rabbia o sospetto di avere questa malattia.
 – Malattia concomitante che può essere proficuamente influenzata da
 una riduzione di peso.
 
-Se senza impiego di sonda è esclusa una
-sufficiente nutrizione per via orale.
+Sì
+Sì
+Sì
+
+n
+1.n4.1994
+n1.n9.1988
 
 19.n3.1970
 n7.n3.1974
+
+n1.n9.1967
+Se senza impiego di sonda è esclusa
+una sufficiente nutrizione per via orale.
 
 n1.n3.1995
 n1.n3.1995
@@ -2649,11 +2649,12 @@ All’Hôpital Cantonal Universitaire di
 Ginevra e Kantonspital di Basilea.
 I fornitori di prestazioni devono tenere
 un registro di valutazione.
-I costi dell’operazione del donatore sono
-a carico dell’assicuratore del trapiantato, compresa la terapia di eventuali
-complicazioni e un’adeguata indennità
-per la perdita di guadagno effettiva. È
-esclusa la responsabilità
+I costi dell’operazione del donatore
+sono a carico dell’assicuratore del
+trapiantato, compresa la terapia di
+eventuali complicazioni e un’adeguata
+indennità per la perdita di guadagno
+effettiva. È esclusa la responsabilità
 dell’assicuratore del trapiantato in caso
 di morte del donatore.
 In caso di:
@@ -2664,11 +2665,12 @@ biliari
 
 Sì
 
-Calcoli biliari intraepatici; calcoli biliari
-extraepatici nella regione del pancreas e
-del coledoco.
-Litotripsia dei calcoli della cistifellea, se
-il paziente non è operabile (esclusa anche la colecistectomia laparoscopica).
+Calcoli biliari intraepatici; calcoli
+biliari extraepatici nella regione del
+pancreas e del coledoco.
+Litotripsia dei calcoli della cistifellea,
+se il paziente non è operabile (esclusa
+anche la colecistectomia laparoscopica).
 
 Polisonnografia
 Poligrafia
@@ -2693,17 +2695,14 @@ In caso di forte sospetto di:
 se la diagnosi iniziale è incerta e solo
 se la terapia del comportamento o
 medicamentosa è senza successo;
-– turbe persistenti del ritmo circadiano,
-quando la diagnosi clinica è incerta.
+– turbe persistenti del ritmo
+circadiano, quando la diagnosi
+clinica è incerta.
 Indicazione e esecuzione in centri qualificati, secondo le direttive della Società
 svizzera di ricerca sul sonno, medicina
 del sonno e cronobiologia del 1999.
-Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chronic
-fatigue syndrome.
 
 Sì
-
-No
 
 38
 
@@ -2724,8 +2723,6 @@ n1.n1.1997
 sino al
 31.12.2001
 
-n1.n1.1997
-
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
@@ -2734,13 +2731,24 @@ Provvedimento
 
 Rimunerazione obbligatoria
 
+Condizioni
+
 Decisione
 valida
 a partire dal
 
+No
+
+Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chronic
+fatigue syndrome.
+
+n1.n1.1997
+
 Misura della melatonina nel siero
 
 No
+
+n1.n1.1997
 
 Multiple Sleep
 Latency test
@@ -2752,7 +2760,8 @@ Indicazione ed esecuzione in centri qualificati, secondo le direttive della Soci
 
 n1.n1.2000
 
-Maintenance of Wakefullness Test
+Maintenance of
+Wakefullness Test
 
 Sì
 
@@ -2780,10 +2789,6 @@ Rimunerazione dell’urea 13C secondo
 l’Elenco delle specialità (ES) e dell’analisi secondo l’Elenco delle analisi (EA).
 
 16. 9.1998
-
-Condizioni
-
-n1.n1.1997
 
 2.2 Malattie cardiovascolari, Medicina intensiva
 Insufflazione di ossigeno
@@ -2909,9 +2914,10 @@ n1.n1.2000
 
 2.3 Neurologia, inclusa la terapia del dolore
 Massaggi in caso di
-paralisi consecutiva ad
-affezioni del sistema
-nervoso centrale
+paralisi consecutiva
+ad affezioni del
+sistema nervoso
+centrale
 
 40
 
@@ -2939,6 +2945,10 @@ mediante applicazione
 di un sistema di neurostimolazione
 
 Sì
+
+Condizioni
+
+15.11.1979
 
 Sì
 
@@ -2999,8 +3009,8 @@ del TENS sul paziente e averlo
 istruito circa l’uso dello stimolatore;
 – il medico di fiducia deve aver confermato che l’autoterapia praticata
 dal paziente è indicata;
-– l’indicazione è data segnatamente nei
-casi seguenti:
+– l’indicazione è data segnatamente
+nei casi seguenti:
 – dolori derivanti da un neuroma; p.
 es. dolori localizzati che possono
 insorgere con pressione nel settore
@@ -3008,10 +3018,6 @@ delle membra amputate
 (monconi),
 
 23.n8.1984
-
-Condizioni
-
-15.11.1979
 
 41
 
@@ -3051,10 +3057,13 @@ Sì
 
 Condizioni
 
-– dolori che possono essere provocati o accresciuti con stimolazione
-(pressione, estensione o stimolazione elettrica) di un punto nevralgico: p. es. dolori sotto forma
-di sciatica o le sindromi della
-spalla e del braccio,
+– dolori che possono essere provocati o accresciuti con
+stimolazione (pressione,
+estensione o stimolazione
+elettrica) di un punto nevralgico:
+p. es. dolori sotto forma di
+sciatica o le sindromi della spalla
+e del braccio,
 – dolori provocati da compressione
 dei nervi; p. es. dolori irradianti
 persistenti dopo operazione
@@ -3071,22 +3080,24 @@ n1.n1.1996
 n1.n1.1991
 
 Diagnostica di malattie neurologiche.
-L’esaminatore responsabile è titolare del
-certificato di capacità risp. dell’attestato
-di formazione complementare in elettroencefalografia o in elettroneuromiografia della Società svizzera di neurofisiologia clinica.
+L’esaminatore responsabile è titolare
+del certificato di capacità risp. dell’attestato di formazione complementare in
+elettroencefalografia o in
+elettroneuromiografia della Società
+svizzera di neurofisiologia clinica.
 Indicazioni:
 – Prova dell’esistenza di un’epilessia
 focale.
 – Gravi menomazioni causate dall’epilessia.
 – Resistenza alla farmacoterapia.
 – Investigazioni ed esecuzioni in un
-centro per epilettici che dispone della
-necessaria infrastruttura diagnostica
-segnatamente in elettrofisiologia,
-MRI, PET, in neuropsicologia, di
-esperienza chirurgoterapeutica e di
-possibilità di adeguati trattamenti
-postoperativi.
+centro per epilettici che dispone
+della necessaria infrastruttura
+diagnostica segnatamente in
+elettrofisiologia, MRI, PET, in
+neuropsicologia, di esperienza
+chirurgoterapeutica e di possibilità di
+adeguati trattamenti postoperativi.
 
 1. 1.1999
 
@@ -3121,13 +3132,13 @@ la chirurgia curativa dell’epilessia
 focale non è indicata e che un metodo palliativo permette un miglior
 controllo delle crisi e un miglioramento della qualità della vita.
 – Investigazioni ed esecuzioni in un
-centro per epilettici che dispone della
-necessaria infrastruttura diagnostica
-segnatamente in elettrofisiologia,
-MRI, PET, in neuropsicologia, di
-esperienza chirurgoterapeutica e di
-possibilità di adeguati trattamenti
-postoperativi.
+centro per epilettici che dispone
+della necessaria infrastruttura
+diagnostica segnatamente in
+elettrofisiologia, MRI, PET, in
+neuropsicologia, di esperienza
+chirurgoterapeutica e di possibilità di
+adeguati trattamenti postoperativi.
 – Tenuta di un registro di valutazione.
 
 n1.n1.1996
@@ -3150,8 +3161,8 @@ gabbie intersomatiche
 
 Cura dei dolori delle articolazioni intervertebrali lombari
 Sì, in valu- – Instabilità degenerativa della colonna
-tazione
 vertebrale con ernia discale, recidiva
+tazione
 di ernia discale o stenosi per pazienti
 con sindrome vertebrale o radicolare
 invalidante, resistente al trattamento
@@ -3166,7 +3177,7 @@ posteriore con sistema di viti pedicolari.
 sino al
 31.12.2001
 
-2.4 Medicina fisica, Reumatol ogia
+2.4 Medicina fisica, Reumatologia
 Terapia dell’artrosi
 con iniezioni intraarticolari di un lubrificante artificiale
 
@@ -3204,8 +3215,9 @@ valida
 a partire dal
 
 2.5 Oncologia
-Terapia del cancro con
-pompa a perfusione
+Terapia del cancro
+con pompa a
+perfusione
 (chemioterapia)
 
 Sì
@@ -3222,7 +3234,8 @@ n1.n1.1993
 
 Perfusione isolata
 delle membra con
-ipertermia e TumorNecrosis-Factors alpha
+ipertermia e TumorNecrosis-Factors
+alpha
 
 Sì
 
@@ -3332,7 +3345,8 @@ deve assumere le spese della sterilizzazione del marito.
 N1.n1.1993
 
 Terapia al laser del
-cancro del collo in situ
+cancro del collo in
+situ
 
 Sì
 
@@ -3343,6 +3357,7 @@ Sì
 4
 
 n1.n1.1993
+
 In caso di menorragie funzionali resistenti alla terapia nella premenopausa
 
 n1.n1.1998
@@ -3561,22 +3576,26 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Provvedimento
 
-Rimunerazione obbligatoria
-
 Condizioni
 
 Decisione
 valida
 a partire dal
 
-Logopedia
-
-Sì
-
 Se eseguita dal medico o sotto la sua
 direzione e sorveglianza diretta (v. anche gli art. 10 e 11 OPre).
 
 23.n3.1972
+
+7
+
+Rimunerazione obbligatoria
+
+Otorinolaringoiatria
+
+Logopedia
+
+Sì
 
 Nebulizzatore a ultrasuoni
 
@@ -3625,13 +3644,10 @@ Palatoplastica al laser
 
 No
 
-7
-
-Otorinolaringoiatria
-
 Applicazione in caso di laringectomia
-totale o dopo una laringectomia totale. Il
-cambiamento di una protesi vocale applicata è compreso nella prestazione
+totale o dopo una laringectomia totale.
+Il cambiamento di una protesi vocale
+applicata è compreso nella prestazione
 obbligatoria.
 
 Per fanciulli affetti da sordità peri e
@@ -3783,8 +3799,10 @@ No
 
 Svezzamento ambulatoriale dagli oppiati
 secondo il metodo
-Endorphine Stimulated Clean & Addiction
-Personality Enhancement (ESCAPE)
+Endorphine Stimulated Clean &
+Addiction Personality
+Enhancement
+(ESCAPE)
 
 No
 
@@ -3797,7 +3815,8 @@ Secondo gli articoli 2 e 3 OPre.
 25.n3.1971/
 n1.n1.1996
 
-Terapia di rilassamento secondo Ajuriaguerra
+Terapia di rilassamento secondo
+Ajuria-guerra
 
 Sì
 
@@ -3924,8 +3943,9 @@ n1.n3.1995
 – Esami eseguiti nell’ambito dello studio multicentrico svizzero per la valutazione clinica ed economica comparativa del rischio di frattura osteoporotica e
 – esecuzione in centri che partecipano
 allo studio.
-– Per questa prestazione, i partner tariffali convengono una tariffa valevole
-a livello nazionale.
+– Per questa prestazione, i partner
+tariffali convengono una tariffa
+valevole a livello nazionale.
 
 N1.n1.1996
 sino al
@@ -3965,13 +3985,15 @@ valutazione
 – Esami eseguiti nell’ambito dello studio multicentrico svizzero per la valutazione clinica ed economica comparativa del rischio di frattura osteoporotica e
 – esecuzione in centri che partecipano
 allo studio.
-– Per questa prestazione, i partner tariffali convengono una tariffa valevole
-a livello nazionale.
+– Per questa prestazione, i partner
+tariffali convengono una tariffa
+valevole a livello nazionale.
 – Esami eseguiti nell’ambito dello studio multicentrico svizzero per la valutazione clinica ed economica comparativa del rischio di frattura osteoporotica e
 – esecuzione in centri che partecipano
 allo studio.
-– Per questa prestazione, i partner tariffali convengono una tariffa valevole
-a livello nazionale.
+– Per questa prestazione, i partner
+tariffali convengono una tariffa
+valevole a livello nazionale.
 
 Metodi di analisi
 dell’attività ossea
@@ -3990,13 +4012,15 @@ valutazione
 – Esami eseguiti nell’ambito dello studio multicentrico svizzero per la valutazione clinica ed economica comparativa del rischio di frattura osteoporotica e
 – esecuzione in centri che partecipano
 allo studio.
-– Per questa prestazione, i partner tariffali convengono una tariffa valevole
-a livello nazionale.
+– Per questa prestazione, i partner
+tariffali convengono una tariffa
+valevole a livello nazionale.
 – Esami eseguiti nell’ambito dello studio multicentrico svizzero per la valutazione clinica ed economica comparativa del rischio di frattura osteoporotica e
 – esecuzione in centri che partecipano
 allo studio.
-– Per questa prestazione, i partner tariffali convengono una tariffa valevole
-a livello nazionale.
+– Per questa prestazione, i partner
+tariffali convengono una tariffa
+valevole a livello nazionale.
 
 n1.n1.1996
 sino al
@@ -4060,7 +4084,8 @@ tumore residuo dopo terapia.
 restaging in caso di recidiva locale,
 metastasi linfonodali o metastasi a
 distanza in presenza di fondato
-sospetto (p. es. aumento di un marker
+sospetto (p. es. aumento di un
+marker
 tumorale); diagnosi di
 differenziazione tra cicatrice e
 tumore; tumore residuo dopo terapia.
@@ -4292,7 +4317,7 @@ Dolore, terapia del d.
 – elettrostimolazione del midollo spinale mediante applicazione di un sistema di neurostimolazione (2.3)
 – elettrostimolazione delle strutture cerebrali profonde mediante applicazione di un sistema di
 neurostimolazione (2.3)
-– terapia intratecale di dolori cronici somatici con applicazione di un dosatore di medic amenti
+– terapia intratecale di dolori cronici somatici con applicazione di un dosatore di medicamenti
 (2.3)
 – terapia neurale (10)
 E
@@ -4519,7 +4544,7 @@ Vocale, protesi v. (7)
 
 Assicurazione contro le malattie
 
-Allegato 2 68
+Allegato 268
 (art. 20)
 
 Elenco dei mezzi e degli apparecchi (EMAp)
@@ -4535,15 +4560,15 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Allegato 3 69
+Allegato 369
 (art. 28)
 
 Elenco delle analisi
 
 69
 
-Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° ott. 1999
-(RU 1999 2505).
+Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° ott. 2000
+(RU 2000 2312).
 
 61
 
@@ -4551,7 +4576,7 @@ Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° ott. 
 
 Assicurazione contro le malattie
 
-Allegato 4 70
+Allegato 470
 (art. 29)
 
 Elenco dei medicamenti con tariffa
