@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2002-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020415-fr-pdf-a.pdf"
+version: "2002-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 3 septembre 2002)
+(Etat le 20 août 2002)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -1466,12 +1466,12 @@ vigueur de toute Annexe ou de tout amendement à une Annexe.
 
 Non publiées au RO, ces annexes et leurs modifications ne figurent pas dans le présent
 recueil. La teneur de ces annexes ainsi que leurs modifications peuvent être consultées
-auprès de l’Office fédéral de l’aviation civile ou obtenues auprès de l’Organisation de
+après de l'Office fédéral de l'aviation civile ou obtenues auprès de l’Organisation de
 l’aviation civile internationale:
-Organisation de l’aviation civile internationale
+Organisation de l'aviation civile internationale
 Groupe de la vente des documents,
 999, rue de l’Université
-Montréal, Québec, Canada H3C 5H7 (voir RO 1999 2691 2692, 2002 2604 2726)
+Montréal, Québec, Canada H3C 5H7 (voir RO 1999 2691 2692, 2002 2604)
 
 25
 
@@ -1650,7 +1650,6 @@ Chypre
 Colombie
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -1658,6 +1657,7 @@ Côte-d’Ivoire
 Cuba
 Danemark
 Djibouti
+République dominicaine
 
 4 avril
 1er mars
@@ -1694,7 +1694,6 @@ Djibouti
 31 octobre
 15 janvier
 26 avril
-27 juillet
 16 août
 11 novembre
 1er mai
@@ -1702,6 +1701,7 @@ Djibouti
 11 mai
 28 février
 30 juin
+25 janvier
 
 28
 
@@ -1742,7 +1742,6 @@ Entrée en vigueur
 1947
 1985 A
 1962 A
-1961 A
 1977 A
 1952 A
 1958
@@ -1750,6 +1749,7 @@ Entrée en vigueur
 1949
 1947
 1978 A
+1946
 
 4 mai
 4 avril
@@ -1786,7 +1786,6 @@ Entrée en vigueur
 30 novembre
 14 février
 26 mai
-26 août
 15 septembre
 11 décembre
 31 mai
@@ -1794,6 +1793,7 @@ Entrée en vigueur
 10 juin
 4 avril
 30 juillet
+4 avril
 
 1947
 1947
@@ -1830,7 +1830,6 @@ Entrée en vigueur
 1947
 1985
 1962
-1961
 1977
 1952
 1958
@@ -1838,6 +1837,7 @@ Entrée en vigueur
 1949
 1947
 1978
+1947
 
 0.748.0
 
@@ -1848,7 +1848,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-République dominicaine
 Egypte
 El Salvador
 Emirats arabes unis
@@ -1862,6 +1861,7 @@ France
 Gabon
 Gambie
 Ghana
+Grande-Bretagne
 Grèce
 Grenade
 Guatemala
@@ -1894,7 +1894,6 @@ Libye
 Luxembourg
 Madagascar
 
-25 janvier
 13 mars
 11 juin
 25 avril
@@ -1908,6 +1907,7 @@ Madagascar
 18 janvier
 13 mai
 9 mai
+1er mars
 13 mars
 31 août
 28 avril
@@ -1942,7 +1942,6 @@ Madagascar
 
 Entrée en vigueur
 
-1946
 1947
 1947
 1972 A
@@ -1956,6 +1955,7 @@ Entrée en vigueur
 1962 A
 1977 A
 1957 A
+1947
 1947
 1981 A
 1947
@@ -1988,7 +1988,6 @@ Entrée en vigueur
 1948
 1962 A
 
-4 avril
 12 avril
 11 juillet
 25 mai
@@ -2002,6 +2001,7 @@ Entrée en vigueur
 17 février
 12 juin
 8 juin
+4 avril
 12 avril
 30 septembre
 28 mai
@@ -2036,7 +2036,6 @@ Entrée en vigueur
 
 1947
 1947
-1947
 1972
 1954
 1947
@@ -2048,6 +2047,7 @@ Entrée en vigueur
 1962
 1977
 1957
+1947
 1947
 1981
 1947
@@ -2127,13 +2127,13 @@ Pologne
 Portugal
 Qatar
 Roumanie
-Royaume-Uni
 Russie
 Rwanda
 Sainte-Lucie
 Saint-Marin
 Saint-Vincent-et-Grenadines
 Iles Salomon
+Sao Tomé-et-Principe
 
 7 avril
 11 septembre
@@ -2171,13 +2171,13 @@ Iles Salomon
 27 février
 5 septembre
 30 avril
-1er mars
 15 octobre
 3 février
 20 novembre
 13 mai
 15 novembre
 11 avril
+28 février
 
 *
 
@@ -2223,13 +2223,13 @@ Entrée en vigueur
 1947
 1971 A
 1965 A
-1947
 1970 A
 1964 A
 1979 A
 1988 A
 1983 A
 1985 A
+1977 A
 
 7 mai
 11 octobre
@@ -2267,13 +2267,13 @@ Entrée en vigueur
 4 avril
 5 octobre
 30 mai
-4 avril
 14 novembre
 4 mars
 20 décembre
 12 juin
 15 décembre
 11 mai
+30 mars
 
 1958
 1964
@@ -2311,13 +2311,13 @@ Entrée en vigueur
 1947
 1971
 1965
-1947
 1970
 1964
 1979
 1988
 1983
 1985
+1977
 
 0.748.0
 
@@ -2328,7 +2328,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Sao Tomé-et-Principe
 Sénégal
 Seychelles
 Sierra Leone
@@ -2354,12 +2353,13 @@ Uruguay
 Vanuatu
 Venezuela
 Vietnam
-Yémen
+Yémen (Sanaa)
+Yémen (Aden)
 Yougoslavie
+Zaïre
 Zambie
 Zimbabwe
 
-28 février
 11 novembre
 25 avril
 22 novembre
@@ -2386,13 +2386,14 @@ Zimbabwe
 1er avril
 13 mars
 17 avril
+28 janvier
 9 mars
+27 juillet
 30 octobre
 11 février
 
 Entrée en vigueur
 
-1977 A
 1960 A
 1977 A
 1961 A
@@ -2419,11 +2420,12 @@ Entrée en vigueur
 1947 A
 1980 A
 1964 A
+1970 A
 1960
+1961 A
 1964 A
 1981 A
 
-30 mars
 11 décembre
 25 mai
 22 décembre
@@ -2450,11 +2452,12 @@ Entrée en vigueur
 1er mai
 12 avril
 17 mai
+27 février
 8 avril
+26 août
 29 novembre
 13 mars
 
-1977
 1960
 1977
 1961
@@ -2481,7 +2484,9 @@ Entrée en vigueur
 1947
 1980
 1964
+1970
 1960
+1961
 1964
 1981
 
