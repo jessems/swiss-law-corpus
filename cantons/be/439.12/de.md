@@ -1,0 +1,50 @@
+---
+jurisdiction: "BE"
+number: "439.12"
+title: "Regierungsratsbeschluss betreffend Abschluss eines Vertrages mit dem Kanton Jura über die Sekundarschule La Courtine in Bellelay"
+lang: "de"
+version: "1996-01-01"
+source: "https://www.lexfind.ch/tolv/242471/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20919"
+format: "pdf-tagged"
+---
+
+Regierungsratsbeschluss betreffend Abschluss eines Vertrages mit dem Kanton Jura über die Sekundarschule La Courtine in Bellelay
+
+vom 05.07.1995 (Stand 01.01.1996)
+
+Der Regierungsrat des Kantons Bern,
+
+gestützt auf Artikel 57 des Volksschulgesetzes vom 19. März 1992[^1] (VSG),
+
+auf Antrag der Erziehungsdirektion,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Der neue Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay wird genehmigt.
+
+###### Art. 2
+
+<sup>1</sup> Der Grossratsbeschluss vom 3. November 1980 betreffend Abschluss eines Vertrages mit dem Kanton Jura über die Sekundarschule La Courtine in Bellelay wird aufgehoben.
+
+###### Art. 3
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 1996 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+
+Bern, 5. Juli 1995 Im Namen des Regierungsrates Die Präsidentin: Schaer Der Staatsschreiber: Nuspliger
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 05.07.1995 | 01.01.1996 | Erlass | Erstfassung | 95–107 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.07.1995 | 01.01.1996 | Erstfassung | 95–107 |
+
+[^1]: BSG 432.210
