@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "1997-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/19970620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-19970620-fr-pdf-a.pdf"
+version: "1998-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/19981001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-19981001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
