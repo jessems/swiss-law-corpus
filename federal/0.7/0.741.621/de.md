@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20030101-de-pdf-a.pdf"
+version: "2004-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20040624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20040624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,13 +24,12 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 24. Dezember 2002)
+(Stand am 8. März 2005)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
 haben die Vertragsparteien
 folgendes vereinbart:
-
 Art. 1
 Im Sinne dieses Übereinkommens sind zu verstehen
 a)
@@ -135,8 +134,9 @@ Nach diesem Tage steht es zum Beitritt offen.
 Generalsekretär der Vereinten Nationen.
 Art. 7
 1. Dieses Übereinkommen tritt einen Monat nach dem Tage in Kraft, an dem die
-Anzahl der in Artikel 6 Absatz 1 erwähnten Staaten, die es ohne Vorbehalt der Ratifikation unterzeichnet oder ihre Ratifikations- oder Beitrittsurkunde hinterlegt haben, sich auf fünf erhöht hat. Die Anlagen des Übereinkommens werden jedoch erst
-sechs Monate nach dessen Inkrafttreten wirksam.
+Anzahl der in Artikel 6 Absatz 1 erwähnten Staaten, die es ohne Vorbehalt der Ratifikation unterzeichnet oder ihre Ratifikations- oder Beitrittsurkunde hinterlegt
+haben, sich auf fünf erhöht hat. Die Anlagen des Übereinkommens werden jedoch
+erst sechs Monate nach dessen Inkrafttreten wirksam.
 2. Für jeden Staat, der dieses Übereinkommen ratifiziert oder ihm beitritt, nachdem
 fünf der in Artikel 6 Absatz 1 erwähnten Staaten es ohne den Vorbehalt der Ratifikation unterzeichnet oder ihre Ratifikations- oder Beitrittsurkunde hinterlegt haben,
 tritt das Übereinkommen einen Monat nach Hinterlegung der eigenen Ratifikationsoder Beitrittsurkunde in Kraft, und seine Anlagen werden für diesen Staat am selben
@@ -178,17 +178,17 @@ Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
 Schiedsrichters oder der Schiedsrichter, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu ernennen, dem der Streitfall zur Entscheidung überwiesen wird.
 3. Die Entscheidung des nach Absatz 2 bestellten Schiedsrichters oder der nach
 Absatz 2 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bindend.
-Art. 12
-1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
-Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden
+
 4
 
 Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
 0.741.621
 
-betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
-einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
+Art. 12
+1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
+Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die einen
+solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
 zurückziehen.
@@ -215,10 +215,6 @@ die Anlagen den anderen internationalen Abkommen über die Beförderung gefährl
 kommenden Staaten zur Kenntnis.
 3.4 Jede vorgeschlagene Änderung der Anlagen gilt als angenommen, wenn nicht
 innerhalb von drei Monaten nach dem Tag der Übermittlung durch den Generalsekretär wenigstens ein Drittel der Vertragsparteien – oder fünf von ihnen, wenn das
-Drittel grösser ist als diese Zahl – dem Generalsekretär schriftlich die Ablehnung des
-Änderungsvorschlages mitteilt. Gilt die Änderung als angenommen, so tritt sie – mit
-Ausnahme der nachstehend aufgeführten Fälle – für alle Vertragsparteien nach
-Ablauf einer weiteren Frist von drei Monaten in Kraft:
 4
 
 Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 816).
@@ -229,6 +225,10 @@ Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 8
 
 Strassenverkehr
 
+Drittel grösser ist als diese Zahl – dem Generalsekretär schriftlich die Ablehnung des
+Änderungsvorschlages mitteilt. Gilt die Änderung als angenommen, so tritt sie – mit
+Ausnahme der nachstehend aufgeführten Fälle – für alle Vertragsparteien nach
+Ablauf einer weiteren Frist von drei Monaten in Kraft:
 a)
 
 Wenn die in Absatz 1 erwähnten anderen internationalen Abkommen entsprechend geändert worden sind oder voraussichtlich geändert werden, tritt
@@ -249,10 +249,9 @@ er von den Vertragsparteien gegen eine vorgeschlagene Änderung erhalten hat.
 5. Gilt die vorgeschlagene Änderung der Anlagen nicht als angenommen, hat aber
 wenigstens eine der Vertragsparteien, die den Vorschlag nicht eingereicht haben,
 dem Generalsekretär schriftlich ihre Zustimmung zu dem Vorschlag mitgeteilt, so
-beruft der Generalsekretär eine Tagung aller Vertragsparteien und aller nach Artikel
-6 Absatz 1 in Betracht kommenden Staaten ein, und zwar innerhalb von drei Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendungen
-gegen die Änderung vorzubringen sind. Der Generalsekretär kann zu dieser Tagung
-auch Vertreter
+beruft der Generalsekretär eine Tagung aller Vertragsparteien und aller nach Artikel 6 Absatz 1 in Betracht kommenden Staaten ein, und zwar innerhalb von drei
+Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendungen gegen die Änderung vorzubringen sind. Der Generalsekretär kann zu dieser
+Tagung auch Vertreter
 a)
 
 staatlicher internationaler Organisationen, die für Beförderungsfragen
@@ -283,6 +282,8 @@ b)
 die Zeitpunkte, zu denen dieses Übereinkommen und seine Anlagen nach
 Artikel 7 in Kraft treten;
 
+Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+
 c)
 
 die Kündigungen nach Artikel 8;
@@ -291,13 +292,11 @@ d)
 
 das Ausserkrafttreten des Übereinkommens nach Artikel 9;
 
+0.741.621
+
 e)
 
 die Mitteilungen und Kündigungen nach Artikel 10;
-
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
-
-0.741.621
 
 f)
 
@@ -340,9 +339,8 @@ Güter zur See nach und von dem Vereinigten Königreich wesentlich von
 denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie
 in absehbarer Zeit dem ADR anzupassen,
 In Anbetracht dessen, dass das Vereinigte Königreich sich verpflichtet hat,
-zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der
-Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse
-und zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
+zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse und
+zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
 vereinbart, dass bis zum Inkrafttreten dieses besonderen Anhangs gefährliche Güter, die nach den Bestimmungen des ADR nach und von dem Vereinigten Königreich befördert werden, ausser den Bestimmungen der Anlage
 A des ADR auch denen des Vereinigten Königreichs über die Beförderung
 gefährlicher Güter zur See entsprechen müssen;
@@ -378,10 +376,10 @@ Vorschriften über die gefährlichen Stoffe und Gegenstände
 5
 
 Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen,
+sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
 3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363).
+1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201).
 
 9
 
@@ -398,137 +396,218 @@ Vorschriften über die Beförderungsmittel und die Beförderung
 10
 
 Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Vertrieb Publikationen,
+sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
 3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363).
+1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201).
 
 0.741.621
 
 Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 1. April 1993
+Geltungsbereich des Übereinkommens am 24. Juni 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
+Aserbaidschan
+Belarus
 Belgien
+Bosnien und Herzegowina
+Bulgarien
 Dänemark
-Deutschland
+Deutschland*
+Estland
 Finnland
 Frankreich*
-Grossbritannien*
+Griechenland
 Italien
-Jugoslawien
+Kasachstan
+Kroatien
+Lettland
+Liechtenstein
+Litauen
 Luxemburg
+Marokko
+Mazedonien
+Moldau
 Niederlande*
 Norwegen
 Österreich
 Polen
 Portugal
+Rumänien
+Russland
 Schweden
 Schweiz
+Serbien und Montenegro
+Slowakei*
+Slowenien
 Spanien
-Tschechoslowakei*
+Tschechische Republik*
+Ukraine
 Ungarn*
+Vereinigtes Königreich*
 
+28. September
+5. April
 25. August
+1. September
+12. Mai
 1. Juli
 1. Dezember
+25. Juni
 28. Februar
 2. Februar
-29. Juni
+27. Mai
 3. Juni
-28. Mai
+26. Juli
+23. November
+11. April
+12. Dezember
+7. Dezember
 21. Juli
+11. Mai
+18. April
+14. Juli
 1. November
 5. Februar
 20. September
 6. Mai
 29. Dezember
+8. Juni
+28. April
 1. März
 20. Juni
+12. März
+28. Mai
+6. Juli
 22. November
-17. Juli
+2. Juni
+1. Mai
 19. Juli
+29. Juni
 
-*
+In-Kraft-Treten
 
-Inkrafttreten
-
+2000 B
+1993 B
 1960
+1993 N
+1995 B
 1981 B
 1969
+1996 B
 1979 B
 1960
-1968
+1988 B
 1963
-1971 B
+2001 B
+1992 N
+1996 B
+1994 B
+1995 B
 1970
+2001 B
+1997 N
+1998 B
 1963
 1976 B
 1973
 1975 B
 1967 B
+1994 B
+1994 B
 1974 B
 1972
+2001 N
+1993 N
+1992 N
 1972 B
-1986 B
+1993 N
+2000 B
 1979 B
+1968
 
+28. Oktober
+5. Mai
 29. Januar
+6. März
+12. Juni
 1. August
 1. Januar
+25. Juli
 28. März
 29. Januar
-29. Juli
+27. Juni
 29. Januar
-28. Juni
+26. August
+8. Oktober
+11. Mai
+12. Januar
+7. Januar
 21. August
+11. Juni
+17. September
+14. August
 29. Januar
 5. März
 20. Oktober
 6. Juni
 29. Januar
+8. Juli
+28. Mai
 1. April
 20. Juli
+27. April
+1. Januar
+25. Juni
 22. Dezember
-17. August
+1. Januar
+1. Juni
 19. August
+29. Juli
 
+2000
+1993
 1968
+1992
+1995
 1981
 1970
+1996
 1979
 1968
+1988
 1968
-1968
-1971
+2001
+1991
+1996
+1995
+1996
 1970
+2001
+1991
+1998
 1968
 1976
 1973
 1975
 1968
+1994
+1994
 1974
 1972
+1992
+1993
+1991
 1972
-1986
+1993
+2000
 1979
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Frankreich
-Siehe Unterzeichnungsprotokoll vom 30. September 1957 hievor.
-Grossbritannien
-Siehe Unterzeichnungsprotokoll vom 30. September 1957 hievor.
-Niederlande
-Das Übereinkommen gilt nur für das Königreich in Europa.
-Tschechoslowakei
-Gemäss Artikel 12 Absatz 1 erklärt die Tschechoslowakische Sozialistische Republik, dass sie sich durch Artikel 11 Absätze 2 und 3 des Übereinkommens nicht als
-gebunden betrachtet.
+1968
 
 11
 
@@ -536,7 +615,29 @@ gebunden betrachtet.
 
 Strassenverkehr
 
-Ungarn
-Ungarn betrachtet sich durch die Bestimmungen von Artikel 11 des Übereinkommens betreffend das obligatorische Schiedsverfahren als nicht gebunden.
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern
+
+19. April
+
+*
 
 12
+
+In-Kraft-Treten
+
+2004 B
+
+19. Mai
+
+2004
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
