@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/480"
 title: "Ordinanza del 30 novembre 2001 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS)"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20040901-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ alla protezione dello Stato
 120.3
 
 (Ordinanza ISIS)
-del 30 novembre 2001 (Stato 27 luglio 2004)
+del 30 novembre 2001 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoversi 3 e 5, e 30 della legge federale del 21 marzo 19971
@@ -80,8 +80,6 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 (RU 2004 3495).
 4
 Introdotta dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
-5
-Introdotta dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
 
 1
 
@@ -129,11 +127,13 @@ registrata nell’ISIS;
 
 i.
 
-terzi: persone o organizzazioni che sono rilevanti ai fini della protezione dello Stato unicamente in virtù di un legame con un oggetto;
+terzi: persone o organizzazioni che sono rilevanti ai fini della protezione
+dello Stato unicamente in virtù di un legame con un oggetto;
 
 j.
 
-factsheet: valutazioni periodiche standardizzate dell’analisi strategica concernente un oggetto specifico.
+factsheet: valutazioni periodiche standardizzate dell’analisi strategica
+concernente un oggetto specifico.
 
 Art. 47
 
@@ -141,6 +141,7 @@ Sistemi e banche dati
 
 1 L’ISIS si compone dei sistemi e delle banche dati seguenti:
 
+5
 6
 7
 
@@ -179,12 +180,13 @@ g.
 «ISIS06 Controlli di sicurezza delle persone» con la banca dati «Controlli di
 sicurezza delle persone».
 
+Introdotta dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
 
-Ordinanza ISIS
+Trattamento dei dati relativi alla protezione dello Stato
 
 120.3
 
@@ -251,7 +253,8 @@ interna;
 
 l.
 
-«IPIS»: comunicati di agenzie di stampa rilevanti ai fini della protezione dello Stato;
+«IPIS»: comunicati di agenzie di stampa rilevanti ai fini della protezione
+dello Stato;
 
 m. «Infopress»: analisi della stampa allestite quotidianamente dal SAP;
 
@@ -274,14 +277,13 @@ RS 120.2
 
 Sicurezza della Confederazione
 
-Dati trattati
-
 Art. 59
+
+Dati trattati
 
 1 I dati memorizzati nelle banche dati dell’ISIS sono raggruppati in categorie secon-
 
 do le materie, nella misura in cui sia sensato per il dispositivo d’accesso.
-
 2 Le banche dati dell’ISIS sono strutturate in base alle comunicazioni, agli oggetti e
 
 alle relazioni. I singoli campi di dati sono disciplinati dal Dipartimento federale di
@@ -319,12 +321,10 @@ mediante una procedura di richiamo.
 2 Gli utenti dell’ISIS hanno accesso ai dati di cui necessitano per l’adempimento dei
 
 loro compiti legali.
-
 3 Gli organi cantonali incaricati di salvaguardare la sicurezza interna non hanno
 
 accesso ai dati classificati provenienti dai contatti diretti con le autorità di sicurezza
 estere.
-
 4 I diritti d’accesso sono disciplinati dal Dipartimento. Il capo del SAP o il suo
 
 sostituto decidono in merito alle richieste individuali.
@@ -346,11 +346,11 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
 
-120.3
-
-Ordinanza ISIS
+Trattamento dei dati relativi alla protezione dello Stato
 
 Art. 812
+
+120.3
 
 Collegamento dei Cantoni
 
@@ -367,11 +367,9 @@ Introduzione dei dati e controllo della qualità
 1 Nell’ISIS possono essere trattate soltanto informazioni corrispondenti agli scopi
 
 definiti nell’articolo 2.
-
 2 L’Analisi preventiva del SAP introduce i dati nell’ISIS e determina la categoria
 
 delle comunicazioni.14
-
 2bis Inoltre, le persone seguenti sono autorizzate a introdurre i dati e a determinare la
 categoria delle comunicazioni:
 
@@ -391,7 +389,8 @@ i collaboratori dell’Ufficio centrale esplosivi e pirotecnica del SAP per quan
 
 d.
 
-i collaboratori della divisione Analisi del SAP per quanto concerne i factsheet;
+i collaboratori della divisione Analisi del SAP per quanto concerne i
+factsheet;
 
 e.
 
@@ -444,7 +443,8 @@ Deposito dei documenti
 
 strati come dati OCR, salvo nelle banche dati ST, BARBARA e PSP, nelle quali la
 registrazione dei documenti avviene unicamente in forma di immagini.
-3 Si può rinunciare al deposito cartaceo dei documenti per quanto i documenti su cui
+3
+Si può rinunciare al deposito cartaceo dei documenti per quanto i documenti su cui
 si fondano gli oggetti e le comunicazioni siano memorizzati come immagini.
 
 Art. 12
@@ -467,11 +467,10 @@ Art. 13
 
 Comunicazione di dati personali
 
-Ad eccezione di quelli delle banche dati DEWA e DEBBWA nonché dei dati
+1 Ad eccezione di quelli delle banche dati DEWA e DEBBWA nonché dei dati
+
 rilevati nell’ambito dei controlli di sicurezza delle persone, in singoli casi il SAP
 può comunicare i dati personali trattati nell’ISIS:
-
-1
 
 17
 18
@@ -499,7 +498,7 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 (RU 2004 3495).
 Introdotto dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
 
-Ordinanza ISIS
+Trattamento dei dati relativi alla protezione dello Stato
 
 120.3
 
@@ -510,7 +509,8 @@ c.22 ad altre unità amministrative dell’Ufficio federale di polizia (fedpol):
 1. a sostegno di procedure d’indagine di polizia giudiziaria nonché per
 ricerche preliminari atte al rilevamento dei fatti nel settore della lotta
 contro la criminalità organizzata e il traffico illecito di stupefacenti;
-2. nel quadro dell’assistenza amministrativa internazionale in materia penale (INTERPOL);
+2. nel quadro dell’assistenza amministrativa internazionale in materia
+penale (INTERPOL);
 3. per iscrizioni nel sistema di ricerca informatizzata di polizia RIPOL;
 4. per la valutazione dei rischi per la sicurezza relativi alla protezione di
 persone ed edifici;
@@ -518,12 +518,11 @@ d.
 
 all’Ufficio federale di giustizia, per completare o eseguire una richiesta d’assistenza giudiziaria in materia penale;
 
-e.23 all’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
-(IMES) per i provvedimenti nei confronti degli stranieri, segnatamente per il
-loro allontanamento come anche per il trattamento delle domande di naturalizzazione;
+e.23 all’Ufficio federale della migrazione per i provvedimenti nei confronti degli
+stranieri, segnatamente per il loro allontanamento come anche per il trattamento delle domande di naturalizzazione e per valutare le domande d’asilo;
 f.
 
-all’Ufficio federale dei rifugiati, per valutare le domande d’asilo;
+...24
 
 g.
 
@@ -547,14 +546,16 @@ i.
 
 22
 23
+24
 
 al servizio informazioni del Dipartimento federale della difesa, della protezione della popolazione e dello sport, in relazione a informazioni rilevanti in
 materia di politica di sicurezza;
-
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
-(RU 2004 3495).
+Nuovo testo giusta in n. 2 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
+Abrogata dal n. 2 dell'all. all'O del 3 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4813).
 
 7
 
@@ -575,7 +576,7 @@ delle persone, operare controlli doganali ed effettuare procedimenti amministrat
 l.
 
 al Segretariato di Stato dell’economia, per l’esecuzione della legge federale
-del 13 dicembre 199624 sul materiale bellico e delle misure nel settore della
+del 13 dicembre 199625 sul materiale bellico e delle misure nel settore della
 legislazione sull’economia esterna;
 
 m. all’Ufficio federale della formazione professionale e della tecnologia, per la
@@ -586,12 +587,14 @@ all’Ufficio federale dell’aviazione civile e alla Posta Svizzera, per l’es
 
 o.
 
-all’Ufficio federale dell’energia, per l’esecuzione della legge del 23 dicembre 195925 sull’energia nucleare e per l’esercizio dei suoi diritti di cooperare
+all’Ufficio federale dell’energia, per l’esecuzione della legge del 23 dicembre 195926 sull’energia nucleare e per l’esercizio dei suoi diritti di cooperare
 nel settore della legislazione sull’economia esterna;
 
-p.26 ai servizi competenti della Confederazione e dei Cantoni per avviare i controlli di sicurezza delle persone (servizi richiedenti), oppure al servizio della
+p.27 ai servizi competenti della Confederazione e dei Cantoni per avviare i controlli di sicurezza delle persone (servizi richiedenti), oppure al servizio della
 Confederazione competente per l’esecuzione dei controlli di sicurezza delle
-persone (servizio specializzato per i controlli di sicurezza relativi alle persone in seno alla Divisione della protezione delle informazioni e delle opere), oppure ai servizi specializzati dei Cantoni;
+persone (servizio specializzato per i controlli di sicurezza relativi alle
+persone in seno alla Divisione della protezione delle informazioni e delle
+opere), oppure ai servizi specializzati dei Cantoni;
 q.
 
 all’ufficio interessato, se necessario per garantirne la sicurezza;
@@ -604,7 +607,7 @@ s.
 
 a privati, se ciò permette di prevenire un pericolo considerevole;
 
-t.27 alle autorità di sicurezza straniere nell’ambito di richieste di clearing (richieste di nullaosta); i dati che non sono nell’interesse della persona interessata
+t.28 alle autorità di sicurezza straniere nell’ambito di richieste di clearing (richieste di nullaosta); i dati che non sono nell’interesse della persona interessata
 possono essere comunicati unicamente con il suo esplicito consenso.
 2 Per la comunicazione dei dati all’estero si applica l’articolo 17 capoversi 3–5 e 7
 
@@ -618,10 +621,10 @@ dibilità e l’attualità dei dati (art. 10). Egli può utilizzare i dati solta
 per cui gli sono stati trasmessi. È reso attento sulle limitazioni d’utilizzazione e sul
 fatto che l’autorità che comunica i dati si riserva il diritto di esigere informazioni
 sull’utilizzazione che ne è stata fatta.
-24
 25
 26
 27
+28
 
 8
 
@@ -631,16 +634,16 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 (RU 2004 3495).
 Introdotta dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
 
-120.3
+Trattamento dei dati relativi alla protezione dello Stato
 
-Ordinanza ISIS
+120.3
 
 5 La comunicazione dei dati nonché i destinatari, l’oggetto e il motivo della stessa
 
 vanno registrati.
 6 La comunicazione di dati contenuti nelle banche dati DEWA e DEBBWA è retta
 
-dall’articolo 43 dell’ordinanza del 21 settembre 199828 sulle armi.
+dall’articolo 43 dell’ordinanza del 21 settembre 199829 sulle armi.
 Art. 14
 
 Copia di dati in altre collezioni di dati
@@ -659,7 +662,7 @@ Diritto d’essere informati delle persone interessate
 1 Il diritto d’essere informati è retto dall’articolo 18 LMSI.
 2 Il diritto d’essere informati concernente dati delle banche dati DEWA e DEBBWA
 
-è retto dagli articoli 8 e 9 della legge federale del 19 giugno 199229 sulla protezione
+è retto dagli articoli 8 e 9 della legge federale del 19 giugno 199230 sulla protezione
 dei dati.
 Art. 16
 
@@ -668,22 +671,22 @@ Valutazione globale periodica dei dati nella banca dati ST
 1 Il Controllo della qualità del SAP procede a una nuova valutazione globale di
 
 ciascun insieme di dati al più tardi cinque anni dopo la registrazione della prima
-comunicazione o tre anni dopo l’ultima valutazione globale.30
+comunicazione o tre anni dopo l’ultima valutazione globale.31
 2 Esso valuta, tenendo conto dei pericoli e rischi attuali, se, per quanto concerne il
 
 rischio per la sicurezza interna, le comunicazioni e gli oggetti registrati in un insieme di dati presentino un elevato grado di plausibilità e possano essere ulteriormente
-utilizzati per altre attività nel settore della protezione dello Stato.31
+utilizzati per altre attività nel settore della protezione dello Stato.32
 3 Le comunicazioni e le relazioni memorizzate come poco attendibili da più di tre
 
 anni (codice «u»), possono continuare a essere trattate come tali fino alla prossima
 valutazione globale soltanto se necessarie per l’adempimento dei compiti legali e se
-il capo del SAP o il suo sostituto ne hanno autorizzato il trattamento.32
+il capo del SAP o il suo sostituto ne hanno autorizzato il trattamento.33
 
-28
 29
 30
 31
 32
+33
 
 RS 514.541
 RS 235.1
@@ -702,7 +705,7 @@ Sicurezza della Confederazione
 
 4 Gli oggetti che da più di tre anni sono contrassegnati come dati concernenti terzi,
 
-sono cancellati in occasione della valutazione globale.33
+sono cancellati in occasione della valutazione globale.34
 5 Il Controllo della qualità cancella i dati che non sono più necessari. In caso di uti-
 
 lizzazione ulteriore di dati ancora necessari va annotata la valutazione globale.
@@ -735,10 +738,10 @@ per dati provenienti dalla corrispondenza con organi amministrativi e privati:
 
 3 I dati delle banche dati DO, BARBARA, IPOS, NEWS, IPIS, Infopress e ISIS-Info
 
-possono essere conservati per una durata illimitata.34
+possono essere conservati per una durata illimitata.35
 4 La conservazione dei dati contenuti nelle banche dati DEWA e DEBBWA è retta
 
-dall’articolo 45 dell’ordinanza del 21 settembre 199835 sulle armi.
+dall’articolo 45 dell’ordinanza del 21 settembre 199836 sulle armi.
 Art. 18
 
 Cancellazione dei dati
@@ -747,19 +750,19 @@ Cancellazione dei dati
 
 meno che, valutati i rischi e pericoli attuali, essi risultino indispensabili per
 l’adempimento dei compiti legali secondo la decisione del capo del SAP o del suo
-sostituto.36
+sostituto.37
 2 Nei casi di cui al capoverso 1 la durata di conservazione ulteriore è di 3 anni. È
 possibile una sola proroga.
 3 Con la cancellazione dell’ultima comunicazione (incluse le relazioni, le immagini e
 
 i mandati corrispondenti), è cancellato l’intero insieme di dati nonché un eventuale
-factsheet.37
+factsheet.38
 
-33
 34
 35
 36
 37
+38
 
 10
 
@@ -773,14 +776,14 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
 
-120.3
+Trattamento dei dati relativi alla protezione dello Stato
 
-Ordinanza ISIS
+120.3
 
 4 I dati destinati alla cancellazione, salvo le informazioni menzionate nell’articolo 20
 
-capoverso 2, sono trasferiti nel modulo di archiviazione.38
-Art. 1939
+capoverso 2, sono trasferiti nel modulo di archiviazione.39
+Art. 1940
 
 Dati e documenti dei servizi cantonali incaricati della protezione
 dello Stato
@@ -798,15 +801,14 @@ Obbligo di offrire i documenti all’Archivio federale
 
 1 I dati e i documenti non più utilizzati oppure quelli destinati alla cancellazione o
 
-alla distruzione sono offerti all’Archivio federale per l’archiviazione.40
-
+alla distruzione sono offerti all’Archivio federale per l’archiviazione.41
 2 I dati e i documenti classificati provenienti dai rapporti diretti con le autorità di
 
-sicurezza estere e dalla raccolta operativa, non sono offerti, ma conservati internamente d’intesa con l’Archivio federale.41
+sicurezza estere e dalla raccolta operativa, non sono offerti, ma conservati internamente d’intesa con l’Archivio federale.42
 3 I dati designati dall’Archivio federale come non degni di essere archiviati, sono
 cancellati dal modulo di archiviazione. I documenti designati come non degni di
 essere archiviati sono distrutti. Sono fatte salve le altre disposizioni legali in materia
-di distruzione dei dati.42
+di distruzione dei dati.43
 4 Prima della consegna dei documenti dei fascicoli personali all’Archivio federale, il
 
 SAP introduce nella banca dati relativa all’amministrazione la data di consegna, il
@@ -820,14 +822,14 @@ Sicurezza dei dati e verbalizzazione automatica
 
 1 La sicurezza dei dati è disciplinata dall’articolo 20 dell’ordinanza del 14 giugno
 
-199343 relativa alla legge federale sulla protezione dei dati, dall’ordinanza del
-26 settembre 200344 concernente l’informatica e la telecomunicazione nell’Ammini38
-39
+199344 relativa alla legge federale sulla protezione dei dati, dall’ordinanza del
+26 settembre 200345 concernente l’informatica e la telecomunicazione nell’Ammini39
 40
 41
 42
 43
 44
+45
 
 Introdotto dal n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004 (RU 2004 3495).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
@@ -849,7 +851,7 @@ Sicurezza della Confederazione
 
 strazione federale, nonché dalle condizioni stabilite dal Dipartimento in virtù
 dell’articolo 8 per il collegamento degli organi cantonali incaricati di salvaguardare
-la sicurezza interna.45
+la sicurezza interna.46
 2 Il SAP disciplina nel regolamento per il trattamento dei dati le misure organizza-
 
 tive e tecniche intese a evitare il trattamento non autorizzato dei dati e ad assicurare
@@ -864,15 +866,12 @@ Responsabilità e competenze
 1 Il SAP è responsabile dell’ISIS. Esso emana il regolamento per il trattamento dei
 
 dati.
-
 2 Il Controllo della qualità del SAP è responsabile della formazione e dell’assistenza
 
-degli utenti e vigila sull’applicazione del regolamento per il trattamento dei dati.46
-
+degli utenti e vigila sull’applicazione del regolamento per il trattamento dei dati.47
 3 Il Centro Servizi Informatici (ICS) del Dipartimento è responsabile della gestione e
 
 della sicurezza dell’ISIS.
-
 4 Nel singolo caso il consulente per la protezione dei dati del fedpol può verificare la
 
 conformità del trattamento dei dati nell’ISIS alle prescrizioni sulla protezione dei
@@ -903,8 +902,8 @@ Esigenze tecniche
 nali dei Cantoni.
 2 I particolari sono fissati nel regolamento per il trattamento dei dati.
 
-45
 46
+47
 
 12
 
@@ -913,26 +912,26 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 30 giu. 2004, in vigore dal 1° set. 2004
 (RU 2004 3495).
 
-120.3
+Trattamento dei dati relativi alla protezione dello Stato
 
-Ordinanza ISIS
+120.3
 
 Sezione 5: Disposizioni finali
 Art. 25
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° dicembre 199947 sul sistema per il trattamento dei dati relativi
+L’ordinanza del 1° dicembre 199948 sul sistema per il trattamento dei dati relativi
 alla protezione dello Stato è abrogata.
-Art. 2648
+Art. 2649
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-47
 48
+49
 
 [RU 1999 3461, 2000 1227 all. II 1 e 2027]
 Abrogato dal n. I dell’O del 30 giu. 2004, con effetto dal 1° set. 2004 (RU 2004 3495).
