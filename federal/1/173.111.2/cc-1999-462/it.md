@@ -4,8 +4,8 @@ sr: "173.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/462"
 title: "Regolamento del 16 novembre 1999 del Tribunale federale delle assicurazioni (Corte delle assicurazioni sociali del Tribunale federale)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20000101-it-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20010401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ del Tribunale federale delle assicurazioni
 173.111.2
 
 (Corte delle assicurazioni sociali del Tribunale federale)
-del 16 novembre 1999 (Stato 14 dicembre 1999)
+del 16 novembre 1999 (Stato 3 aprile 2001)
 
 Il Tribunale federale delle assicurazioni,
-visti gli articoli 122 segg. della legge federale del 16 dicembre 1943 1
+visti gli articoli 122 segg. della legge federale del 16 dicembre 19431
 sull’organizzazione giudiziaria (OG),
 adotta il seguente regolamento:
 
@@ -46,13 +46,10 @@ a.
 una Camera intende risolvere una questione di diritto diversamente da un
 precedente giudizio;
 
-b.
-
-lo ordina il presidente;
-
+b.3 la prima Camera le deferisce una questione giuridica di massima;
 c.
 
-un membro ne fa richiesta.
+...4
 
 2 Una decisione di cui al capoverso 1 vincola le Camere. Rimane salvo l’articolo 127
 
@@ -64,6 +61,10 @@ RS 173.110
 2
 Le funzioni designate al maschile nel presente regolamento si riferiscono a entrambi i
 sessi.
+3
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+4
+Abrogata dal n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
 
 1
 
@@ -83,18 +84,16 @@ dente e il giudice delegato. Se quest’ultimo è membro della quarta Camera, vi
 prende parte anche il giudice che presiede la medesima. Gli altri membri della Camera vengono designati di volta in volta dal Presidente del Tribunale, il quale veglia
 a una equa distribuzione delle cause.
 3 La prima Camera è presieduta dal presidente del Tribunale.
-4 La
-
-prima Camera statuisce su contestazioni che pongono questioni di diritto
+4 La prima Camera statuisce su contestazioni che pongono questioni di diritto
 d’importanza fondamentale o quando lo ordina il presidente.
+
 Art. 4
 
 Seconda, terza e quarta Camera
 
-1 La seconda, la terza e la quarta Camera, nella composizione di tre membri cia-
+1 La seconda, la terza e la quarta Camera, nella composizione di tre a quattro membri
 
-scuna, vengono costituite dalla Corte plenaria per la durata di due anni. La seconda,
-la terza e la quarta Camera sono presiedute rispettivamente:
+ciascuna, vengono costituite dalla Corte plenaria per la durata di due anni.5 La seconda, la terza e la quarta Camera sono presiedute rispettivamente:
 a.
 
 dal presidente del Tribunale;
@@ -109,7 +108,6 @@ dal giudice designato dalla Corte plenaria.
 
 2 In sede di costituzione delle Camere si avrà riguardo alle lingue ufficiali.
 3 La seconda, la terza e la quarta Camera statuiscono sulle contestazioni che non
-
 competono alla prima Camera.
 
 Sezione 3: Presidenti, giudici delegati
@@ -125,14 +123,15 @@ disciplina (art. 13 cpv. 5 OG).
 data facoltà di designare fra i cancellieri rispettivamente un segretario presidenziale,
 un segretario vicepresidenziale e un segretario di camera.
 3 I presidenti delle Camere provvedono alla supplenza dei membri della Camera che
-
 fossero impediti di esercitare le loro funzioni, designando a tal fine, quando una dilazione del giudizio non è possibile, un membro di un’altra Camera o, se del caso,
 un giudice supplente; essi vegliano a una equa distribuzione delle cause.
 4 Alla supplenza dei presidenti delle Camere è applicabile per analogia l’articolo 6
-
 capoverso 3 OG.
+5
 
 2
+
+Nuovo testo del per. giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
 
 R del Tribunale federale delle assicurazioni
 
@@ -181,9 +180,7 @@ degli atti (art. 36a, 36b OG), soltanto le parti possono assistere alla delibera
 alla votazione (art. 125 secondo periodo OG). Il principio della pubblicità (art. 17
 cpv. 1 OG) è invece applicabile alle altre controversie, tranne quelle trattate in procedura semplificata o in procedura per circolazione degli atti e fatto salvo pure il
 motivo di esclusione di cui all’articolo 17 capoverso 3 OG.
-2 I presidenti delle Camere possono, a richiesta di parte o d’ufficio, ordinare un di-
-
-battimento finale con arringhe. Alle parti è data facoltà di esaminare gli atti prima
+2 I presidenti delle Camere possono, a richiesta di parte o d’ufficio, ordinare un dibattimento finale con arringhe. Alle parti è data facoltà di esaminare gli atti prima
 del dibattimento. Nel caso esse rimangano assenti ingiustificatamente, si procede
 alla deliberazione in loro assenza.
 3 La pronuncia delle sentenze è pubblica.
@@ -234,10 +231,9 @@ hanno luogo nella lingua della decisione impugnata.
 
 scambio degli scritti o, se non si è proceduto allo scambio degli scritti, nella lingua
 della decisione impugnata.
-3 Nelle contestazioni sottoposte al Tribunale in istanza unica, la sentenza viene re-
-
-datta nella lingua ufficiale comune alle parti oppure, se esse provengono da regioni
+3 Nelle contestazioni sottoposte al Tribunale in istanza unica, la sentenza viene redatta nella lingua ufficiale comune alle parti oppure, se esse provengono da regioni
 linguistiche diverse, di regola nella lingua della parte convenuta.
+
 Art. 14
 
 Progetti di sentenza
@@ -245,9 +241,7 @@ Progetti di sentenza
 1 I progetti di sentenza vengono esaminati dal giudice delegato e poi sottoposti, di
 
 regola in via di circolazione, agli altri giudici della Camera.
-2 Se viene proposta una modifica del progetto, il presidente della Camera lo sotto-
-
-pone nuovamente alla Camera esprimendole il suo parere.
+2 Se viene proposta una modifica del progetto, il presidente della Camera lo sottopone nuovamente alla Camera esprimendole il suo parere.
 3 Trattandosi di modificazioni meramente redazionali, decide di regola il solo presi-
 
 dente della Camera.
@@ -298,19 +292,19 @@ h.
 
 l’emanazione di circolari destinate ad autorità cantonali e ad uffici amministrativi;
 
-i.
+i.6
 
 l’esercizio dei poteri disciplinari (art. 33 dell’ordinamento dei funzionari del
-30 giugno 1927 3);
+30 giugno 19277) sul personale di cui alla lettera b;
 
-j.
+j.8
 
-l’emanazione di direttive e norme uniformi per la redazione delle sentenze;
+la decisione su affari importanti che le vengono sottoposti dalla direzione del
+Tribunale;
 
 k.
 
-la decisione su affari importanti che le vengono sottoposti dalla direzione del
-Tribunale.
+...9
 
 2 La Corte plenaria prende di regola le sue decisioni in via di circolazione degli atti.
 
@@ -319,37 +313,41 @@ Ogni membro può tuttavia pretendere una discussione orale.
 
 ministrativi (incluse le nomine e le promozioni) avvengono per voto segreto.
 
+6
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+RS 172.221.10
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Abrogata dal n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+
+5
+
+173.111.2
+
+Giurisdizione del Tribunale federale
+
 Sezione 2: Direzione del Tribunale
 Art. 16
 
 Composizione
 
 La direzione del Tribunale si compone dei presidenti delle Camere.
-
-3
-
-RS 172.221.10
-
-5
-
-173.111.2
-
 Art. 17
-
-Giurisdizione del Tribunale federale
 
 Competenza
 
-1 Alla direzione del Tribunale incombono la responsabilità amministrativa generale e
+1 Alla direzione del Tribunale incombe la responsabilità amministrativa generale e il
 
-il disbrigo di tutte le questioni che non sono di competenza della Corte plenaria giusta l’articolo 15 o del presidente secondo l’articolo 19.
+disbrigo di tutte le questioni che non sono di competenza della Corte plenaria giusta
+l’articolo 15, del presidente secondo l’articolo 19 o del segretario generale conformemente all’articolo 20.10
 2 La direzione del Tribunale è segnatamente competente per:
 
-a.
-
-la nomina e la promozione degli impiegati (art. 126 OG) che non competono
-alla Corte plenaria giusta l’articolo 15 capoverso 1 lettera b;
-
+a.11 la nomina e la promozione degli impiegati (art. 126 OG) che non compete
+alla Corte plenaria giusta l’articolo 15 capoverso 1 lettera b o al segretario
+generale secondo l’articolo 20 capoverso 2 lettera;
 b.
 
 la pianificazione della gestione del volume delle cause;
@@ -384,10 +382,29 @@ h.
 la rappresentanza del Tribunale dinanzi al Tribunale federale in questioni
 amministrative e in quelle relative al servizio di informatica;
 
-i.
+i.12 il reclutamento, la formazione e la promozione del personale, laddove questa
+competenza non spetti al segretario generale;
+j.13 l’esercizio del potere disciplinare sugli impiegati dei servizi e dei loro capi,
+laddove questa competenza non spetti alla Corte plenaria giusta l’articolo 15
+capoverso l lettera i;
 
-il reclutamento, la formazione e la promozione del personale.
+10
+11
+12
+13
 
+6
+
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Introdotta dal n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+
+R del Tribunale federale delle assicurazioni
+
+173.111.2
+
+k.14 l’emanazione di direttive e norme uniformi per la redazione delle sentenze.
 Art. 18
 
 Procedura e informazione
@@ -402,21 +419,13 @@ vamente le sue proposte circa le trattande che devono essere decise dalla Corte 
 
 competono.
 4 In questioni relative all’amministrazione ogni giudice ha il diritto di essere sentito
-
 dalla direzione del Tribunale e di formulare delle proposte al riguardo; se del caso
 egli viene invitato a partecipare alla seduta della direzione del Tribunale con voto
 consultivo.
-
-6
-
-R del Tribunale federale delle assicurazioni
-
-173.111.2
-
 5 Quando le circostanze lo giustificano, segnatamente nelle questioni che concer-
 
 nono i rapporti di servizio o l’organizzazione della Corte, la direzione del Tribunale
-invita a partecipare alle sue sedute, con voto consultivo, una delegazione dei cancellieri, il direttore della cancelleria o un altro rappresentante del person ale.
+invita a partecipare alle sue sedute, con voto consultivo, una delegazione dei cancellieri, il direttore della cancelleria o un altro rappresentante del personale.
 
 Sezione 3: Presidenza
 Art. 19
@@ -434,7 +443,7 @@ designare i giudici delegati e i cancellieri (attribuzione degli inserti). In qu
 c.
 
 sottoporre alla direzione del Tribunale o alla Corte plenaria, nel contesto
-dell’articolo 15, le questioni di loro co mpetenza;
+dell’articolo 15, le questioni di loro competenza;
 
 d.
 
@@ -444,6 +453,16 @@ pertinenza della Corte plenaria come pure, d’intesa con la direzione del Tribu
 2 In caso di impedimento del presidente si applica per analogia l’articolo 1 capo-
 
 verso 3.
+
+14
+
+Introdotta dal n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+
+7
+
+173.111.2
+
+Giurisdizione del Tribunale federale
 
 Sezione 4: Segretario generale e servizi
 Art. 20
@@ -468,30 +487,24 @@ c.
 preparare i conti, il bilancio preventivo, il piano finanziario e controllare la
 gestione finanziaria;
 
-d.
-
-curare l’informazione e le relazioni pubbliche;
-
+d.15 curare l’informazione e le relazioni pubbliche, incluso l’accreditamento di
+giornalisti;
 e.
 
 preparare le decisioni della direzione del Tribunale e della Corte plenaria,
 come anche dare esecuzione alle medesime;
 
-7
-
-173.111.2
-
 f.
 
-Giurisdizione del Tribunale federale
-
 provvedere alla segreteria del presidente, della direzione del Tribunale e
-della Corte plenaria.
+della Corte plenaria;
 
+g.16 attendere alle nomine, alle promozioni, alla formazione e alla pianificazione
+della carriera professionale degli impiegati dei servizi, eccezione fatta dei
+loro capi.
 3 Assiste alle sedute della direzione del Tribunale e della Corte plenaria con voto
-
 consultivo.
-4 Il segretario generale può essere rappresentato dal segretario presidenziale.
+4 La direzione del Tribunale disciplina le supplenze.17
 
 Art. 21
 
@@ -513,9 +526,21 @@ Informatica
 Tribunale federale delle assicurazioni avviene
 
 d’intesa con il Tribunale federale.
-2 Il servizio di informatica garantisce l’impiego dei sistemi informatici a disposi-
+2 Il servizio di informatica garantisce l’impiego dei sistemi informatici a disposizione del Tribunale (in particolare la comunicazione elettronica interna e le applicazioni BRADO).
+15
+16
+17
 
-zione del Tribunale (in particolare la comunicazione elettronica interna e le applicazioni BRADO).
+8
+
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Introdotta dal n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+Nuovo testo giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
+
+R del Tribunale federale delle assicurazioni
+
+173.111.2
+
 3 Gli interessi del Tribunale federale delle assicurazioni sono adeguatamente rappre-
 
 sentati in seno al servizio informatico di entrambi i tribunali.
@@ -533,21 +558,15 @@ Tribunale, dalla presidenza o dal segretario generale.
 3 Alla testa della cancelleria viene nominato un direttore. Questi, nell’ambito delle
 
 competenze di cui ai capoversi 1 e 2, è sottoposto alla sorveglianza del presidente e,
-ove necessario, alla direzione del Tribunale. Il direttore della cancelleria propone,
-d’intesa con il segretario generale, la nomina e la promozione dei collaboratori.
-
-8
-
-R del Tribunale federale delle assicurazioni
-
-173.111.2
+ove necessario, alla direzione del Tribunale. Il direttore della cancelleria propone al
+segretario generale la nomina e la promozione dei collaboratori.18
 
 Capitolo 3: Disposizioni finali
 Art. 24
 
 Abrogazione del diritto in vigore
 
-Il regolamento del Tribunale federale delle assicurazioni del 1° ottobre 19694 è
+Il regolamento del Tribunale federale delle assicurazioni del 1° ottobre 196919 è
 abrogato.
 Art. 25
 
@@ -555,16 +574,18 @@ Disposizione transitoria
 
 Il presente regolamento è applicabile a tutte le controversie non ancora oggetto di
 decisione passata in giudicato al momento della sua entrata in vigore (art. 38 OG)
-come anche a tutte le pratiche amministrative del Tribunale non ancora evase al 1°
-gennaio 2000.
+come anche a tutte le pratiche amministrative del Tribunale non ancora evase al
+1° gennaio 2000.
 Art. 26
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2000.
 
-4
+18
+19
 
+Nuovo testo del per. giusta il n. I dell’O del TFA del 13 mar. 2001 (RU 2001 965).
 [RU 1969 958, 1977 311, 1992 448]
 
 9
