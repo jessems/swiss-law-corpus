@@ -1,0 +1,81 @@
+---
+jurisdiction: "GE"
+number: "I 2 18.02"
+title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions"
+lang: "fr"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/170936/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
+format: "pdf"
+---
+
+Règlement d'application de la loi fédérale sur les
+armes, les accessoires d'armes et les munitions
+
+I 2 18.02
+
+Tableau historique
+du 21 décembre 1998
+(Entrée en vigueur : 1 er janvier 1999)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale sur les armes, les accessoires d'armes et les munitions, du 20 juin 1997;
+vu l'ordonnance sur les armes, les accessoires d'armes et les munitions, du 21 septembre1998;
+vu le règlement d'examen pour la patente de commerce d'armes, du 21 septembre 1998;
+vu l'ordonnance sur les exigences minimales relatives aux locaux commerciaux servant au commerce d'armes, du 21 septembre 1998;
+vu le règlement d'examen pour le permis de port d'arme, du 21 septembre 1998,
+arrête :
+Art. 1 Conseil d'Etat
+1 Le Conseil d'Etat est l'autorité supérieure de surveillance.
+2 Il édicte les dispositions relatives aux tâches cantonales d'exécution et les communique aux autorités fédérales.
+Art. 2 Département
+1 Le département de justice, police et sécurité (ci-après : le département) est chargé de l'application du droit fédéral et cantonal en matière d'armes, d'accessoires d'armes et de
+munitions.
+2 Il peut organiser les examens pour la patente de commerce d'armes et ceux pour le permis de port d'arme ou les organiser en commun avec d'autres cantons. Le département
+désigne les experts officiels compétents pour l'organisation de ces examens.
+3 Il est chargé de statuer, par l'intermédiaire de son service des autorisations et patentes, en matière de patente de commerce d'armes.
+4 Il exerce ses tâches par l'intermédiaire de la police cantonale.
+Art. 3 Police cantonale
+1 La police cantonale est, sauf disposition contraire du présent règlement, l'autorité cantonale compétente au sens de la législation fédérale sur les armes, les accessoires d'armes et
+les munitions.
+2 Elle est notamment compétente pour :
+a) statuer en matière de permis d'acquisition d'armes, d'éléments essentiels d'armes, de munitions et d'éléments de munitions, ainsi que pour faire les annonces nécessaires à
+l'office fédéral;
+b) assumer la surveillance et le contrôle en matière de patentes de commerce d'armes, ainsi que pour recevoir l'inventaire comptable;
+c) statuer en matière d'autorisation d'importation, d'exportation et de transit, à titre non professionnel, d'armes, d'éléments essentiels d'armes, de munitions et d'éléments de
+munitions;
+d) statuer en matière de permis de port d'arme;
+e) statuer sur les autorisations cantonales exceptionnelles;
+f) statuer sur la révocation d'autorisations;
+g) ordonner la mise sous séquestre et statuer sur la procédure à suivre après mise sous séquestre;
+h) assurer la conservation, puis la destruction, des formulaires ainsi que des documents et des résultats des examens pour la patente de commerce d'armes et ceux des examens
+pour le permis de port d'arme;
+i) statuer sur les émoluments.
+Art. 4 Délégation de compétences
+Le chef de la police cantonale peut déléguer tout ou partie de ses compétences à l'un de ses subordonnés.
+Art. 5 Voies de recours
+Les décisions des résultats des examens pour la patente de commerce d'armes ou pour le permis de port d'arme, ainsi que les décisions prises par la police cantonale peuvent faire
+l'objet d'un recours auprès du département, puis contre les décisions de ce dernier au Tribunal administratif, conformément à l'article 8, alinéa 3, de la loi sur le Tribunal administratif et
+le Tribunal des conflits, du 29 mai 1970.
+Art. 6 Clause abrogatoire
+Le règlement d'exécution du concordat intercantonal sur le commerce des armes et des munitions, du 20 décembre 1972, est abrogé.
+Art. 7 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 1999.
+
+RSG
+
+Intitulé
+
+I 2 18.02
+
+R d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions
+
+Modification : néant
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+Date d'adoption
+21.12.1998
+
+Entrée en vigueur
+01.01.1999
