@@ -4,8 +4,8 @@ sr: "172.222.034.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/456"
 title: "Statuten vom 29. August 2001 der Pensionskasse des Bundes PUBLICA (PUBLICA-Statuten)"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/456/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-456-20011001-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/456/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-456-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Pensionskasse des Bundes PUBLICA
 172.222.034.3
 
 (PUBLICA-Statuten)
-vom 29. August 2001 (Stand am 18. Dezember 2001)
+vom 29. August 2001 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 27 des Bundesgesetzes vom 23. Juni 20001
@@ -41,8 +41,8 @@ Buchstaben a, c und d des PKB-Gesetzes.
 
 2 Sie finden sinngemäss Anwendung auf die freiwillig versicherten Personen im
 
-Sinne von Artikel 10 der Verordnung vom 25. April 20012 über die Versicherung
-im Kernplan der Pensionskasse des Bundes (PKBV 1).
+Sinne von Artikel 74a der Verordnung vom 25. April 20012 über die Versicherung
+im Kernplan der Pensionskasse des Bundes (PKBV 1).3
 
 2. Abschnitt: Verwaltungskosten
 Art. 2
@@ -71,6 +71,9 @@ AS 2001 3058
 SR 172.222.0
 2
 SR 172.222.034.1
+3
+Fassung gemäss Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5017).
 
 1
 
@@ -78,7 +81,9 @@ SR 172.222.034.1
 
 Bundespersonal
 
-3 Die Verwaltungskosten nach Absatz 2 Buchstaben a und b werden mit einer Pauschale abgegolten, die Sonderleistungen werden nach Aufwand verrechnet.
+3 Die Verwaltungskosten nach Absatz 2 Buchstaben a und b werden mit einer Pau-
+
+schale abgegolten, die Sonderleistungen werden nach Aufwand verrechnet.
 4 PUBLICA passt die Pauschalen für die Basisleistungen und die Stundenansätze für
 
 die Sonderleistungen jährlich dem Nominallohnindex des Bundesamtes für Statistik
@@ -89,7 +94,7 @@ Basisleistungen
 
 1 Als Basisleistungen gelten die folgenden Dienstleistungen:
 
-3
+4
 
 2
 
@@ -115,7 +120,7 @@ der Rentenzahlungen und der periodischen Überprüfung der Anspruchsvoraussetzun
 e.
 
 das Führen der Schattenrechnung gemäss dem Bundesgesetz vom 25. Juni
-19823 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+19824 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 (BVG) und das Abrechnen mit dem Sicherheitsfonds BVG;
 
 f.
@@ -146,18 +151,17 @@ Liegenschaften, einschliesslich der Korrespondenz mit der versicherten Person, d
 
 k.
 
-das Führen der erforderlichen Konti, einschliesslich des verzinslich geführten Beitragskontos, gegebenenfalls des Sondermassnahmenkontos, des
-Beitragsreservenkontos, sowie des Kontos für freies Kassenvermögen des
-Vorsorgewerks;
+das Führen der erforderlichen Konti, einschliesslich des verzinslich geführten Beitragskontos, gegebenenfalls des Sondermassnahmenkontos, des Beitragsreservenkontos, sowie des Kontos für freies Kassenvermögen des Vorsorgewerks;
 
-l.
-
-das Berechnen der Beiträge gemäss Vorsorgeplan;
 SR 831.40
 
 PUBLICA-Statuten
 
+l.
+
 172.222.034.3
+
+das Berechnen der Beiträge gemäss Vorsorgeplan;
 
 m. das Erstellen der jährlichen Spar- oder Deckungskapitalübersicht pro Arbeitgeber bzw. Dienststelle;
 n
@@ -189,9 +193,9 @@ c.
 150 Franken pro Rentnerin und Rentner, wenn nur die Rentnerinnen und
 Rentner bei PUBLICA versichert sind.
 
-3 Die Pauschale wird nur einmal erhoben, auch wenn die betreffende Person in meh-
+3 Die Pauschale wird nur einmal erhoben, auch wenn die betreffende Person in
 
-reren Vorsorgeplänen versichert ist.
+mehreren Vorsorgeplänen versichert ist.
 Art. 4
 
 Sonderleistungen
@@ -238,6 +242,12 @@ i.
 
 andere vom Arbeitgeber auf ausdrückliches Begehren verursachte Aufwendungen.
 
+3
+
+172.222.034.3
+
+Bundespersonal
+
 2 Die Stundenansätze betragen:
 
 a.
@@ -252,20 +262,16 @@ c.
 
 übrige Mitarbeitende: 100 Franken.
 
-3
-
-172.222.034.3
-
 Art. 5
-
-Bundespersonal
 
 Rechnungsstellung
 
 1 PUBLICA stellt den Arbeitgebern am Ende jedes Kalenderquartals die Verwal-
 
 tungskosten in Rechnung.
-2 Für die aktiven versicherten Personen werden auf der Grundlage des entsprechenden Versichertenbestandes am 1. Januar des laufenden Jahres Ende März, Ende Juni
+2 Für die aktiven versicherten Personen werden auf der Grundlage des entsprechen-
+
+den Versichertenbestandes am 1. Januar des laufenden Jahres Ende März, Ende Juni
 und Ende September Akontorechnungen gestellt. Per 31. Dezember erfolgt eine
 Schlussabrechnung auf der Grundlage des Bestandes an aktiven versicherten Personen am 1. Januar, zuzüglich aller Eintritte während des Jahres.
 3 Die Verwaltungskosten für die Rentnerinnen und Rentner werden auf der Grund-
@@ -302,26 +308,27 @@ gesetzt.
 4 Den freiwillig versicherten Personen werden die Beiträge am Ende jedes Kalender-
 
 quartals in Rechnung gestellt. Die Rechnungen sind innert zehn Tagen ab Valutadatum zu bezahlen.
-Art. 7
-
-Rückzahlung von Beiträgen auf Arbeitgeberkonten
-
-Die auf den Konten der Arbeitgeber geäufneten Beträge sind der Personalvorsorge
-gewidmet. Eine Rückzahlung aus einem Konto an den Arbeitgeber ist ausgeschlossen. Ausgenommen sind nicht geschuldete Beiträge und über das Datum des Ausscheidens versicherter Personen hinaus vorausbezahlte Beitragsanteile.
 
 4
 
 PUBLICA-Statuten
 
-Art. 8
+Art. 7
 
 172.222.034.3
+
+Rückzahlung von Beiträgen auf Arbeitgeberkonten
+
+Die auf den Konten der Arbeitgeber geäufneten Beträge sind der Personalvorsorge
+gewidmet. Eine Rückzahlung aus einem Konto an den Arbeitgeber ist ausgeschlossen. Ausgenommen sind nicht geschuldete Beiträge und über das Datum des Ausscheidens versicherter Personen hinaus vorausbezahlte Beitragsanteile.
+Art. 8
 
 Kontoauszüge
 
 1 Die Kontoauszüge von Arbeitgeberkonten nach Artikel 3 Absatz 1 Buchstabe o
 
-gelten als genehmigt, sofern sie nicht innert 30 Tagen nach Erhalt beanstandet werden.
+gelten als genehmigt, sofern sie nicht innert 30 Tagen nach Erhalt beanstandet
+werden.
 2 Die
 
 stillschweigende Genehmigung schliesst alle im Kontoauszug enthaltenen
@@ -347,8 +354,11 @@ Grundsatz
 aus, entscheidet die Aufsichtsbehörde auf Antrag der Kassenkommission, ob die
 Voraussetzungen für eine Teilliquidation erfüllt sind.
 2 Für die Durchführung des Teilliquidationsverfahrens ist die Kassenkommission
+
 zuständig. Die Aufsichtsbehörde genehmigt den Verteilungsplan.
-3 Das Verfahren findet sinngemäss auf Teilliquidationen innerhalb eines Arbeitgebers Anwendung, wenn dieser nicht aus PUBLICA austritt.
+3 Das Verfahren findet sinngemäss auf Teilliquidationen innerhalb eines Arbeitge-
+
+bers Anwendung, wenn dieser nicht aus PUBLICA austritt.
 4 Liegen die Voraussetzungen für eine Teilliquidation vor, werden zugunsten des
 
 austretenden Bestandes folgende Beträge überwiesen:
@@ -368,11 +378,9 @@ die ihm zustehenden Reserven und Rückstellungen gemäss letzter Bilanz;
 d.
 
 der auf ihn entfallende Anteil an den freien Mitteln von PUBLICA.
-
 5
 
 172.222.034.3
-
 Art. 11
 
 Bundespersonal
@@ -381,7 +389,7 @@ Berechnung der freien Mittel
 
 1 Die freien Mittel von PUBLICA entsprechen dem Betrag, der vom gesamten, nach
 
-den Grundsätzen von Artikel 9 der Freizügigkeitsverordnung vom 3. Oktober 19944
+den Grundsätzen von Artikel 9 der Freizügigkeitsverordnung vom 3. Oktober 19945
 ermittelten Vermögen nach Abzug der folgenden Beträge verbleibt:
 a.
 
@@ -405,9 +413,7 @@ die Hälfte der Rückstellungen für die Risiken Tod und Invalidität.
 
 2 Dem austretenden Arbeitgeber werden die freien Mittel im Verhältnis der Aus-
 
-trittsleistungen seiner aktiven versicherten Personen und der Deckungskapitalien
-seiner Rentnerinnen und Rentner zur Summe aller Austrittsleistungen und
-Deckungskapitalien von PUBLICA zugeordnet.
+trittsleistungen seiner aktiven versicherten Personen und der Deckungskapitalien seiner Rentnerinnen und Rentner zur Summe aller Austrittsleistungen und Deckungskapitalien von PUBLICA zugeordnet.
 Art. 12
 
 Anspruch auf freie Mittel
@@ -416,20 +422,22 @@ Anspruch auf freie Mittel
 
 besteht für die Austretenden bei einer Teilliquidation Anspruch auf den gesamten
 Anteil an den freien Mitteln entsprechend dem Schlüssel nach Artikel 11 Absatz 2.
-2 Bei einer Zugehörigkeitsdauer von weniger als zehn Jahren reduziert sich der An-
+2 Bei einer Zugehörigkeitsdauer von weniger als zehn Jahren reduziert sich der
 
-spruch gemäss Absatz 1 für jedes fehlende ganze oder angebrochene Jahr um einen
-Zehntel.
+Anspruch gemäss Absatz 1 für jedes fehlende ganze oder angebrochene Jahr um
+einen Zehntel.
 3 Die Aufsichtsbehörde entscheidet auf Antrag der Kassenkommission und nach
 
 Einsicht in den Bericht des Experten für berufliche Vorsorge darüber, ob infolge
 Geringfügigkeit der freien Mittel von PUBLICA auf die Ausrichtung eines Anteils
 daran verzichtet werden kann.
 4 Ein allenfalls auf den austretenden Arbeitgeber entfallender Fehlbetrag kann vom
-Anspruch im Umfang gemäss Artikel 23 Absatz 3 des Freizügigkeitsgesetzes vom
-17. Dezember 19935 abgezogen werden.
-5 Ohne anderslautenden Beschluss der Kassenkommission werden die Berechnungen auf Grund der letzten Jahresrechnung durchgeführt.
 
+Anspruch im Umfang gemäss Artikel 23 Absatz 3 des Freizügigkeitsgesetzes vom
+17. Dezember 19936 abgezogen werden.
+5 Ohne anderslautenden Beschluss der Kassenkommission werden die Berechnungen
+
+auf Grund der letzten Jahresrechnung durchgeführt.
 Art. 13
 
 Statuswechsel eines Arbeitgebers
@@ -439,9 +447,8 @@ Statuswechsel eines Arbeitgebers
 und wird er Arbeitgeber gemäss Artikel 3 Buchstaben c oder d des PKB-Gesetzes,
 werden auf das Datum des Statuswechsels die gebundenen Deckungskapitalien
 sowie ein proportionaler Anteil an allfälligen spezifischen Reserven und Rückstellungen des bisherigen Vorsorgewerks auf das neue Vorsorgewerk übertragen.
-
-4
 5
+6
 
 6
 
@@ -457,7 +464,8 @@ PUBLICA-Statuten
 haften Reserven oder den gesamthaften freien Mitteln von PUBLICA.
 3 Wechselt ein Arbeitgeber gemäss Artikel 3 Buchstaben c oder d des PKB-Gesetzes
 
-den Status und wird er Arbeitgeber gemäss Artikel 3 Buchstabe a des Gesetzes, werden die Folgen dieses Statuswechsels im gegenseitigen Einvernehmen zwischen
+den Status und wird er Arbeitgeber gemäss Artikel 3 Buchstabe a des Gesetzes,
+werden die Folgen dieses Statuswechsels im gegenseitigen Einvernehmen zwischen
 Kassenkommission und dem betreffenden Arbeitgeber geregelt; die Absätze 1 und 2
 werden sinngemäss angewendet.
 
@@ -497,16 +505,15 @@ Arbeitgebern gemäss technischer Beschreibung von PUBLICA geliefert werden.
 de Jahr geltenden Produktionsplan. Zur Sicherstellung eines reibungslosen Ablaufs
 der monatlichen Schnittstellenverarbeitung verpflichten sich PUBLICA und die
 Arbeitgeber, verantwortliche Ansprechpersonen zu bestimmen.
-3 PUBLICA und
+3 PUBLICA
 
-die Arbeitgeber sind verpflichtet, organisatorische Änderungen
-betreffend Schnittstellen drei Monate im voraus anzukündigen; für neue Schnittstellen gilt eine Ankündigungsfrist von sechs Monaten. Die technische Definition
-der Schnittstellen bleibt in jedem Fall PUBLICA vorbehalten.
+und die Arbeitgeber sind verpflichtet, organisatorische Änderungen
+betreffend Schnittstellen drei Monate im voraus anzukündigen; für neue Schnittstellen gilt eine Ankündigungsfrist von sechs Monaten. Die technische Definition der
+Schnittstellen bleibt in jedem Fall PUBLICA vorbehalten.
 
 7
 
 172.222.034.3
-
 Art. 16
 
 Bundespersonal
@@ -528,19 +535,19 @@ rückwirkendem Valutadatum.
 Art. 17
 
 Leistungen bei unverschuldeten Entlassungen
-(Art. 31 PKBV 16, Art. 25 PKBV 27)
+(Art. 31 PKBV 17, Art. 25 PKBV 28)
 
-Anträge des Arbeitgebers auf vorzeitige Altersleistungen bei unverschuldeter Entlassung (Art. 31 PKBV 1, Art. 25 PKBV 2) sind mindestens einen Monat vor Beginn
-des Leistungsanspruchs an PUBLICA zu stellen.
+Anträge des Arbeitgebers auf vorzeitige Altersleistungen bei unverschuldeter Entlassung (Art. 31 PKBV 1, Art. 25 PKBV 2) sind mindestens einen Monat vor
+Beginn des Leistungsanspruchs an PUBLICA zu stellen.
 Art. 18
 
 Rückforderungsverzicht
-(Art. 64 Abs. 2 PKBV 18, Art. 58 Abs. 2 PKBV 29)
+(Art. 64 Abs. 2 PKBV 19, Art. 58 Abs. 2 PKBV 210)
 
 1 PUBLICA verzichtet auf eine Rückforderung (Art. 64 Abs. 2 PKBV 1 und Art. 58
 
 Abs. 2 PKBV 2), wenn die anerkannten Ausgaben nach dem Bundesgesetz vom
-19. März 196510 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die anrechenbaren Einnahmen übersteigen. Bei Teilinvaliden wird
+19. März 196511 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die anrechenbaren Einnahmen übersteigen. Bei Teilinvaliden wird
 nur das tatsächlich erzielte Erwerbseinkommen angerechnet.
 2 Auf eine Rückforderung wird ausserdem verzichtet, wenn der Aufwand für die
 
@@ -557,16 +564,17 @@ Finanzierung arbeitgeberspezifischer Sonderleistungen zu äufnen. Über die Verw
 Einvernehmen mit PUBLICA die notwendigen Regelungen.
 2 Die Kassenkommission entscheidet über eine allfällige Verzinsung dieser Reserve.
 
-6
 7
 8
 9
 10
+11
 
 8
 
 SR 172.222.034.1
-Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes, PKBV 2 (SR 172.222.034.2).
+V vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des
+Bundes, PKBV 2 (SR 172.222.034.2).
 SR 172.222.034.1
 SR 172.222.034.2
 SR 831.30
