@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20000301-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 28. März 2000)
+vom 19. Oktober 1988 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 39 Absatz 1 und 46 des Umweltschutzgesetzes vom
@@ -106,11 +106,11 @@ der nachträglichen Genehmigung von Detailplänen ausnahmsweise über wesentlich
 Umweltauswirkungen einer der UVP-Pflicht unterliegenden Anlage entschieden, so
 wird auch bei diesem Verfahrensschritt eine Prüfung durchgeführt.2
 3 Soweit das massgebliche Verfahren im Anhang nicht bestimmt ist, wird es durch
-
 das kantonale Recht bezeichnet. Die Kantone wählen dasjenige Verfahren, das eine
 frühzeitige und umfassende Prüfung ermöglicht. Sehen die Kantone für bestimmte
 Anlagen eine Sondernutzungsplanung (Detailnutzungsplanung) vor, gilt diese als
 massgebliches Verfahren, wenn sie eine umfassende Prüfung ermöglicht.
+
 Art. 6
 
 Mehrstufige Prüfung
@@ -152,11 +152,9 @@ Ergebnisse der Voruntersuchung schriftlich festhalten.
 
 teller der zuständigen Behörde (Art. 14) ein Pflichtenheft für die Erstellung des Berichts vor. Diese leitet das Pflichtenheft an die Umweltschutzfachstelle (Art. 12)
 weiter, welche dazu Stellung nimmt und den Gesuchsteller berät.
-4 Das Pflichtenheft bezeichnet die Auswirkungen, die untersucht
+4 Das Pflichtenheft bezeichnet die Auswirkungen, die untersucht werden müssen,
 
-werden müssen,
 und legt den örtlichen und zeitlichen Rahmen für die Untersuchungen fest.
-
 5 Für Projekte, die von einer kantonalen Behörde geprüft werden, legt das kantonale
 
 Recht die Frist fest, innert der die kantonale Umweltschutzfachstelle zum Pflichtenheft Stellung nimmt.3
@@ -178,25 +176,23 @@ bewerten.
 4 Er muss auch die Abklärungen berücksichtigen, die im Rahmen der Raumplanung
 
 durchgeführt wurden und die den Schutz der Umwelt betreffen.
-Art. 10
-
-Richtlinien der Umweltschutzfachstellen
-
-1 Für den Bericht sind die Richtlinien des Bundesamtes massgebend, wenn:5
 
 3
 4
-5
 
 Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 
 3
 
 814.011
+Art. 10
 
 Schutz des ökologischen Gleichgewichts
+
+Richtlinien der Umweltschutzfachstellen
+
+1 Für den Bericht sind die Richtlinien des Bundesamtes massgebend, wenn:5
 
 a.
 
@@ -235,8 +231,7 @@ Beurteilung fest.6
 einer Bundesbehörde geprüft werden. Nach Eingang der kantonalen Stellungnahme
 (Art. 14 Abs. 2) verbleiben dem Bundesamt noch mindestens zwei Monate zur
 Beurteilung. Ist die zuständige Behörde mit der Beurteilung des Bundesamtes nicht
-einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19977.8 9
+einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19977.8 9
 3 ...10
 
 Art. 13
@@ -249,11 +244,8 @@ fung erforderlichen Angaben im Bericht vollständig und richtig sind.
 2 Stellt sie Mängel fest, so beantragt sie der zuständigen Behörde, vom Gesuchsteller
 
 ergänzende Abklärungen zu verlangen oder Experten beizuziehen.
-3 Sie beurteilt, ob die geplante Anlage den Vorschriften über den Schutz der Umwelt
 
-(Art. 3) entspricht. Sie teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde
-mit; wenn nötig beantragt sie Auflagen und Bedingungen.
-
+5
 6
 7
 8
@@ -262,6 +254,7 @@ mit; wenn nötig beantragt sie Auflagen und Bedingungen.
 
 4
 
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 SR 172.010
 Satz eingefügt durch Ziff. II 7 der V vom 2. Febr. 2000 zum Bundesgesetz über die
@@ -273,7 +266,14 @@ Umweltverträglichkeitsprüfung
 
 814.011
 
-Art. 13a11 Anhörung des Bundesamtes
+3 Sie beurteilt, ob die geplante Anlage den Vorschriften über den Schutz der Umwelt
+
+(Art. 3) entspricht. Sie teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde
+mit; wenn nötig beantragt sie Auflagen und Bedingungen.
+Art. 13a11
+
+Anhörung des Bundesamtes
+
 1 Bei Projekten, zu denen nach dem Anhang das Bundesamt anzuhören ist, sorgt die
 
 zuständige Behörde dafür, dass das Bundesamt über den Bericht sowie über die
@@ -303,9 +303,9 @@ Art. 15
 
 Zugänglichkeit des Berichts
 
-1 Die zuständige Behörde sorgt dafür, dass der Bericht
+1 Die
 
-öffentlich zugänglich ist.
+zuständige Behörde sorgt dafür, dass der Bericht öffentlich zugänglich ist.
 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
 2 Muss das Gesuch für die Anlage öffentlich aufgelegt werden, so wird in der Publi-
@@ -319,7 +319,6 @@ der Bericht eingesehen werden kann.
 4 Der Bericht kann während 30 Tagen eingesehen werden; vorbehalten bleiben ab-
 
 weichende Fristen über die Auflage im massgeblichen Verfahren.
-
 11
 12
 
@@ -329,7 +328,6 @@ Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 5
 
 814.011
-
 Art. 16
 
 Schutz des ökologischen Gleichgewichts
@@ -351,8 +349,7 @@ die Vornahme ergänzender Abklärungen und den Beizug von Experten;
 
 c.
 
-den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines
-Berichts.
+den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines Berichts.
 
 3 Sie eröffnet dem Gesuchsteller den Entscheid über die Geheimhaltung von Teilen
 
@@ -480,7 +477,6 @@ SR 814.20
 7
 
 814.011
-
 Art. 2223
 
 Schutz des ökologischen Gleichgewichts
@@ -492,12 +488,10 @@ Koordination mit Subventionsentscheiden
 mit einer Subvention des Bundes verwirklicht werden kann, so holt sie vor ihrem
 Entscheid die Stellungnahme der Subventionsbehörde ein. Die Subventionsbehörde
 hört das Bundesamt an und berücksichtigt dessen Meinungsäusserung in ihrer Stellungnahme. Das Bundesamt äussert sich innert drei Monaten.
-2 Behörden,
+2 Behörden, die für Entscheide über Subventionen des Bundes zuständig sind, ge-
 
-die für Entscheide über Subventionen des Bundes zuständig sind,
-gewähren bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen,
-die Subvention erst nach Abschluss der Prüfung (Art. 18).
-
+währen bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die
+Subvention erst nach Abschluss der Prüfung (Art. 18).
 3 Hat die Subventionsbehörde gegenüber der zuständigen kantonalen Behörde eine
 
 Stellungnahme abgegeben, so ist sie bei der Subventionierung daran gebunden,
@@ -557,48 +551,45 @@ Massgebliches Verfahren
 11.1
 
 Nationalstrassen
-(*) dritte Stufe)
 
 Mehrstufige UVP
 1. Stufe:
-Antragstellung durch den
-Bundesrat an die
-Bundesversammlung betreffend die
-Genehmigung der allgemeinen
-Linienführung und die Art der zu
-errichtenden Nationalstrassen (Art.
-11 BG vom 8. März 1960 über die
-Nationalstrassen; SR 725.11)
+Antragstellung durch den Bundesrat
+an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die Art
+der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März
+196026 über die Nationalstrassen)
 2. Stufe:
-Genehmigung des generellen Projektes durch den Bundesrat (Art. 20
-BG vom 8. März 1960 über die
-Nationalstrassen; SR 725.11)
+Genehmigung des generellen Projektes durch den Bundesrat
+(Art. 20 BG vom 8. März 1960 über
+die Nationalstrassen)
 3. Stufe:
-Plangenehmigung durch das
-Departement (Art. 26 Abs. 1 BG
-vom 8. März 1960 über die
-Nationalstrassen; SR 725.11; AS
-1999 3071)
+Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom
+8. März 1960 über die Nationalstrassen)
 
 11.2
 
 25
 
+26
+27
+
 *) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
-des Treibstoffzollgesetzes vom 22.
-März 1985 – SR 725.116.2)
+des Treibstoffzollgesetzes vom
+22. März 198527)
 
 Durch das kantonale Recht zu
 bestimmen
 
-Bereinigt gemäss Art. 47 Ziff. 3 der Technischen Verordnung über Abfälle vom 10. Dez.
-1990 (SR 814.600), Art. 74 der V vom 23. Nov. 1994 über die Infrastruktur der Luftfahrt
-(SR 748.131.1), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V vom 25.
-Sept. 1995 über das Bewilligungsverfahren für militärische Bauten und Anlagen (SR
-510.51), Ziff. II 28 der V vom 25. Nov. 1998 (AS 1999 704), Anhang 5 Ziff. 1 der
-Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912) und Ziff. II 7 der V vom
-2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von
-Entscheidverfahren (AS 2000 703).
+Bereinigt gemäss Art. 47 Ziff. 3 der Technischen Verordnung über Abfälle vom
+10. Dez. 1990 (SR 814.600), Art. 74 der V vom 23. Nov. 1994 über die Infrastruktur der
+Luftfahrt (SR 748.131.1), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V
+vom 25. Sept. 1995 über das Bewilligungsverfahren für militärische Bauten und Anlagen
+(AS 1995 4784), Ziff. II 28 der V vom 25. Nov. 1998 (AS 1999 704), Anhang 5 Ziff. 1
+der Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912), Ziff. II 7 der V vom 2.
+Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703) und Anhang 7 Ziff. 2 der Kernenergieverordnung vom 10. Dez.
+2004, in Kraft seit 1. Febr. 2005 (SR 732.11).
+SR 725.11
+SR 725.116.2
 
 9
 
@@ -615,8 +606,8 @@ Massgebliches Verfahren
 11.3
 
 Andere Hochleistungs- und
-Hauptverkehrsstrassen (HLS und
-HVS)
+Hauptverkehrsstrassen
+(HLS und HVS)
 
 Durch das kantonale Recht zu
 bestimmen
@@ -647,40 +638,41 @@ Massgebliches Verfahren
 12.1
 
 Neue Eisenbahnlinien (Art. 4 BG
-vom 20. März 1998 über die
+vom 20. März 199828 über die
 Schweizerischen Bundesbahnen
 und Art. 5 und 6 BG vom 20. Dez.
-1957 über die Eisenbahnen)
+195729 über die Eisenbahnen)
 
 Mehrstufige UVP
 1. Stufe:
 a. SBB
-Antragstellung durch den
-Bundesrat an die Bundesversammlung betreffend die
-Beschlussfassung über den
-Bau neuer Eisenbahnstrecken
-(Art. 4 Abs. 3 BG vom 20.
-März 1998 über die Schweizerischen Bundesbahnen – SR
-742.31)
+Antragstellung durch den Bundesrat an die Bundesversammlung betreffend die Beschlussfassung über den Bau
+neuer Eisenbahnstrecken
+(Art. 4 Abs. 3 BG vom 20. März
+1998 über die Schweizerischen
+Bundesbahnen)
 b. Konzessionierte
 Bahnunternehmungen
 Beschlussfassung durch den
-Bundesrat betreffend die
-Erteilung der Konzession (Art.
-6 BG vom 20. Dez. 1957 über
-die Eisenbahnen –
-SR 742.101)
+Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
+vom 20. Dez. 195730 über die
+Eisenbahnen)
 2. Stufe:
 Plangenehmigung durch die
-Genehmigungsbehörde26 (Art. 18
+Genehmigungsbehörde31 (Art. 18
 Abs. 1 des Eisenbahngesetzes vom
-20. Dez. 1957;
-SR 742.101; AS 1999 3071)
+20. Dez. 1957)
 
-26
+28
+29
+30
+31
 
 10
 
+SR 742.31
+SR 742.101
+SR 742.101
 Die massgeblichen Verfahren für neue Eisenbahnlinien, die dem Alpentransitbeschluss
 vom 4. Okt. 1991 (SR 742.104) unterstehen, richten sich nach diesem Erlass.
 
@@ -698,14 +690,12 @@ Massgebliches Verfahren
 
 Andere Anlagen, die ganz oder
 überwiegend dem Bahnbetrieb
-dienen (einschliesslich Ausbau
-von Eisenbahnlinien)
+dienen (einschliesslich Ausbau von
+Eisenbahnlinien)
 
-Plangenehmigung durch die
-Genehmigungsbehörde (Art. 18
-Abs. 1 des Eisenbahngesetzes vom
-20. Dez. 1957;
-SR 742.101; AS 1999 3071)
+Plangenehmigung durch die Genehmigungsbehörde (Art. 18 Abs. 1
+des Eisenbahngesetzes vom
+20. Dez. 1957)
 
 – im Kostenvoranschlag
 (exkl. Sicherungsanlagen) von
@@ -718,16 +708,15 @@ beschriebenen Anlagetyp entsprechen
 13
 
 Anschlussgleise (Art. 2 BG vom
-5. Okt. 1990 über die Anschlussgleise – SR 742.141.5) im
-Kostenvoranschlag
+5. Okt. 199032 über die Anschlussgleise) im Kostenvoranschlag
 (exkl. Sicherungsanlagen) von
 mehr als 40 Millionen Franken
 
-Nutzungsplan- oder Baubewilligungsverfahren (Art. 5 und 19 BG
-vom 5. Okt. 1990 über die
-Anschlussgleise – SR 742.141.5;
-Art. 5, 8 und 9 V vom
-26. Feb. 1992 über die Anschlussgleise – SR 742.141.51)
+Nutzungsplan- oder Baubewilligungsverfahren (Art. 5 und 19
+BG vom 5. Okt. 1990 über die
+Anschlussgleise; Art. 5, 8 und 9
+V vom 26. Feb. 199233 über die
+Anschlussgleise)
 
 Schiffahrt
 
@@ -739,15 +728,12 @@ Massgebliches Verfahren
 
 13.1
 
-Hafenanlagen für
-Schiffahrtsunternehmungen des
-öffentlichen Verkehrs
+Hafenanlagen für Schiffahrtsunternehmungen des öffentlichen
+Verkehrs
 
-Plangenehmigung durch das
-Bundesamt für Verkehr (Art. 8 Abs.
-1 BG vom 3. Okt. 1975 über die
-Binnenschifffahrt; SR 747.201; AS
-1999 3071)
+Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1
+BG vom 3. Okt. 197534 über die
+Binnenschifffahrt)
 
 13.2
 
@@ -776,13 +762,21 @@ Bundesrat
 2. Stufe:
 Detailprojektierung
 
+32
+33
+34
+
+SR 742.141.5
+SR 742.141.51
+SR 747.201
+
 11
 
 814.011
 
-14
-
 Schutz des ökologischen Gleichgewichts
+
+14
 
 Luftfahrt
 
@@ -797,26 +791,19 @@ Massgebliches Verfahren
 Flughäfen
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 des
-Luftfahrtgesetzes [LFG] vom 21.
-Dez. 1948; SR 748.0; AS 1999
-3071) und Genehmigung des
-Betriebsreglementes (Art. 36c Abs. 1
-und 36d Abs. 1 LFGa)
+(Art. 37 Abs. 1 des Luftfahrtgesetzes [LFG] vom 21. Dez. 194835)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
+36d Abs. 1 LFGa)
 
 14.2
 
 Flugfelder (ausgenommen Helikopterflugfelder) mit mehr als
-15 000 Flugbewegungenb) pro
-Jahr
+15 000 Flugbewegungenb) pro Jahr
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 des
-Luftfahrtgesetzes [LFG] vom 21.
-Dez. 1948; SR 748.0; AS 1999
-3071) und Genehmigung des
-Betriebsreglementes (Art. 36c Abs.
-1 und 36d Abs. 1 LFGa)
+(Art. 37 Abs. 1 LFG) und Genehmigung des Betriebsreglementes
+(Art. 36c Abs. 1 und 36d Abs. 1
+LFGa)
 
 14.3
 
@@ -824,12 +811,9 @@ Helikopterflugfelder mit mehr als
 1000 Flugbewegungenb) pro Jahr
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 des
-Luftfahrtgesetzes [LFG] vom 21.
-Dez. 1948; SR 748.0; AS 1999
-3071) und Genehmigung des
-Betriebsreglementes (Art. 36c Abs.
-1 und 36d Abs. 1 LFGa)
+(Art. 37 Abs. 1 LFG) und Genehmigung des Betriebsreglementes
+(Art. 36c Abs. 1 und 36d Abs. 1
+LFGa)
 
 a) Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung
 des Betriebsreglementes oder wird nur eines der beiden Verfahren durchgeführt, so gilt
@@ -850,18 +834,29 @@ Massgebliches Verfahren
 
 21.1
 
-Einrichtungen zur Erzeugung von
-Kernenergie sowie Anlagen zur
-Gewinnung von radioaktiven
-Kernbrennstoffen
+Einrichtungen zur Nutzung von
+Kernenergie, zur Gewinnung,
+Herstellung, Verwendung,
+Bearbeitung und Lagerung von
+Kernmaterialien
 
 Mehrstufige UVP
+1. Stufe:
+Rahmenbewilligungsverfahren
+(Art. 12 ff. Kernenergiegesetz vom
+21. März 200336)
+2. Stufe:
+Baubewilligungsverfahren
+(Art. 15 ff. Kernenergiegesetz vom
+21. März 2003)
+
+35
+36
 
 12
 
-1. Stufe:
-Rahmenbewilligungsverfahren (Art.
-1 BB vom 6. Okt. 1978 zum Atomgesetz – SR 732.01)
+SR 748.0
+SR 732.1
 
 814.011
 
@@ -873,32 +868,29 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-2. Stufe:
-Baubewilligungsverfahren (Art. 4
-Abs. 1 Bst. a BG vom 23. Dez.
-1959 über die friedliche Verwendung der Atomenergie und den
-Strahlenschutz [Atomgesetz] – SR
-732.0)
 21.2
+
+*) Thermische Anlagen zur Ener-
+
+Durch das kantonale Recht zu
+bestimmen
 
 21.3
 
-*) Thermische Anlagen zur Energieerzeugung mit einer Feuerleistung von mehr als 100 MWth
+gieerzeugung mit einer Feuerleistung von mehr als 100 MWth
 *) Speicher- und Laufkraftwerke
 sowie Pumpspeicherwerke mit
 mehr als 3 MW
 
-Durch das kantonale Recht zu
-bestimmen
 Mehrstufige UVP
 1. Stufe:
-Konzessionsverfahren27 (Art. 38
-BG vom 22. Dez. 1916 über die
+Konzessionsverfahren37 (Art. 38
+BG vom 22. Dez. 191638 über die
 Nutzbarmachung der Wasserkräfte
-[WRG] – SR 721.80)
+[WRG] )
 2. Stufe:
 Durch das kantonale Recht zu
-bestimmen28
+bestimmen39
 
 21.4
 
@@ -931,20 +923,7 @@ Erdöl, Erdgas oder Kohle
 Durch das kantonale Recht zu
 bestimmen
 
-27
-28
-
-Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren (Art. 62 Abs. 1
-WRG; SR 721.80; AS 1999 3071)
-Bei Anlagen an internationalen Gewässern: Bundesverfahren.
-
-13
-
-814.011
-
 22
-
-Schutz des ökologischen Gleichgewichts
 
 Übertragung und Lagerung von Energie
 
@@ -956,14 +935,30 @@ Massgebliches Verfahren
 
 22.1
 
-Rohrleitungen im Sinne von Artikel 1 des Rohrleitungsgesetzes
-vom 4. Okt. 1963 (RLG – SR
-746.1), für die eine Konzession
-erforderlich ist
+Rohrleitungen im Sinne von
+Artikel 1 des Rohrleitungsgesetzes
+vom 4. Okt. 196340 (RLG), für die
+eine Plangenehmigung erforderlich ist
 
-Plangenehmigung durch die
-Aufsichtsbehörde (Art. 2 Abs. 1
-RLG)
+Plangenehmigung durch die Aufsichtsbehörde (Art. 2 Abs. 1 RLG)
+
+37
+38
+39
+40
+
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren (Art. 62 Abs. 1
+WRG)
+SR 721.80
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren (Art. 62 Abs. 1
+WRG)
+SR 746.1
+
+13
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
 
 22.2
 
@@ -972,11 +967,9 @@ Hochspannungs-Freileitungen und
 und höhere Spannungen ausgelegt
 sind
 
-Plangenehmigung durch die
-Genehmigungsbehörde (Art. 16
-Abs. 1 des Elektrizitätsgesetzes
-vom 24. Juni 1902;
-SR 734.0; AS 1999 3071)
+Plangenehmigung durch die Genehmigungsbehörde (Art. 16 Abs. 1
+des Elektrizitätsgesetzes vom
+24. Juni 190241)
 
 22.3
 
@@ -1034,18 +1027,6 @@ Schüttungen in Seen von mehr als
 Durch das kantonale Recht zu
 bestimmen
 
-14
-
-814.011
-
-Umweltverträglichkeitsprüfung
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
-
 30.4
 
 Ausbeutung von Kies, Sand und
@@ -1056,6 +1037,16 @@ Gründen der Hochwassersicherheit)
 
 Durch das kantonale Recht zu
 bestimmen
+
+41
+
+14
+
+SR 734.0
+
+814.011
+
+Umweltverträglichkeitsprüfung
 
 4
 
@@ -1069,23 +1060,25 @@ Massgebliches Verfahren
 
 40.1
 
-Endlager für radioaktive Abfälle
+Geologische Tiefenlager für
+radioaktive Abfälle
 
 Mehrstufige UVP
 
 40.2
 
-Einrichtungen zur Unschädlichmachung oder Aufbereitung von
-Kernbrennstoffen und Rückständen
+Kernanlagen zur Zwischenlagerung von abgebrannten
+Brennelementen sowie zur Konditionierung oder Zwischenlagerung
+von radioaktiven Abfällen
 
 1. Stufe:
 Rahmenbewilligungsverfahren
-(Art. 1 BB vom 6. Okt. 1978 zum
-Atomgesetz – SR 732.01)
+(Art. 12 ff. Kernenergiegesetz vom
+21. März 2003)
 2. Stufe:
-Baubewilligungsverfahren (Art. 4
-Atom-gesetz vom 23. Dez. 1959 –
-SR 732.0)
+Baubewilligungsverfahren
+(Art. 15 ff. Kernenergiegesetz vom
+21. März 2003)
 
 40.3
 
@@ -1126,18 +1119,6 @@ t pro Jahr
 Durch das kantonale Recht zu
 bestimmen
 
-15
-
-814.011
-
-Schutz des ökologischen Gleichgewichts
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
-
 40.8
 
 Zwischenlager für mehr als 1000 t
@@ -1155,6 +1136,12 @@ eine Kapazität von mehr als
 
 Durch das kantonale Recht zu
 bestimmen
+
+15
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
 
 5
 
@@ -1174,8 +1161,7 @@ Plangenehmigung durch das
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes; SR 510.10; AS
-1999 3071)
+Militärgesetzes42)
 
 50.2
 
@@ -1185,8 +1171,7 @@ Plangenehmigung durch das
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes; SR 510.10; AS
-1999 3071)
+Militärgesetzes)
 
 50.3
 
@@ -1196,8 +1181,7 @@ Plangenehmigung durch das
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes; SR 510.10; AS
-1999 3071)
+Militärgesetzes)
 
 50.4
 
@@ -1208,21 +1192,15 @@ Plangenehmigung durch das
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes; SR 510.10; AS
-1999 3071)
+Militärgesetzes)
 
 50.5
 
 300-m-Schiessanlagen mit mehr als
 15 Scheiben
 
-Durch das kantonale Recht zu bestimmen
-
-16
-
-814.011
-
-Umweltverträglichkeitsprüfung
+Durch das kantonale Recht zu
+bestimmen
 
 6
 
@@ -1237,15 +1215,34 @@ Massgebliches Verfahren
 60.1
 
 Luftseilbahnen und Skilifte:
-– für die touristische Erschliessung neuer Skigebiete und
-neuer Geländekammern in
-bestehenden Skige-bieten
-– für den Zusammenschluss von
-Skigebieten
 
 a. Luftseilbahnen
 Konzessionsverfahren (Art. 2 Luftseilbahnkonzessionsverordnung
-vom 8. Nov. 1978 – SR 743.11)
+vom 8. Nov. 197843)
+
+– für die touristische Erschliessung neuer Skigebiete und
+neuer Geländekammern in bestehenden Skige-bieten
+– für den Zusammenschluss von
+Skigebieten
+
+42
+43
+44
+
+16
+
+SR 510.10
+SR 743.11
+SR 743.21
+
+b. Skilifte
+Bewilligungsverfahren (Art. 17
+Skiliftverordnung vom 22. März
+197244)
+
+814.011
+
+Umweltverträglichkeitsprüfung
 
 60.2
 
@@ -1267,25 +1264,26 @@ bestimmen
 60.4
 
 Beschneiungsanlagen, sofern die
-beschneite Fläche über 5 ha
-beträgt
+beschneite Fläche über 5 ha beträgt
 
 Durch das kantonale Recht zu
 bestimmen
 
 60.5
 
-Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20 000
-Zuschauer
+Sportstadien mit ortsfesten
+Tribünenanlagen für mehr als
+20 000 Zuschauer
 
 Durch das kantonale Recht zu
 bestimmen
 
 60.6
 
-Vergnügungsparks mit einer Fläche von mehr als 75 000 m2 oder
-für eine Kapazität von mehr als
-4000 Besucher pro Tag
+Vergnügungsparks mit einer
+Fläche von mehr als 75 000 m2
+oder für eine Kapazität von mehr
+als 4000 Besucher pro Tag
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1298,18 +1296,7 @@ Löchern
 Durch das kantonale Recht zu
 bestimmen
 
-b. Skilifte
-Bewilligungsverfahren (Art. 17
-Skiliftverordnung vom 22. März
-1972 –SR 743.21)
-
-17
-
-814.011
-
 7
-
-Schutz des ökologischen Gleichgewichts
 
 Industrielle Betriebe
 
@@ -1351,14 +1338,25 @@ bestimmen
 
 70.5
 
-Anlagen zur Synthese von
-chemischen Produkten mit mehr
-als 5000 m2 Betriebsfläche oder
-einer Produktionskapazität von
-mehr als 1000 t pro Jahr
+Anlagen zur Synthese von chemischen Produkten mit mehr als
+5000 m2 Betriebsfläche oder einer
+Produktionskapazität von mehr als
+1000 t pro Jahr
 
 Durch das kantonale Recht zu
 bestimmen
+
+17
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
+
+Nr.
+
+Anlagetyp
+
+Massgebliches Verfahren
 
 70.6
 
@@ -1387,10 +1385,8 @@ bestimmen
 
 70.9
 
-Schlächtereien und
-fleischverarbeitende Betriebe mit
-einer Produktionskapazität von
-mehr als 5000 t im Jahr
+Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als
+5000 t im Jahr
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1421,23 +1417,10 @@ bestimmen
 
 70.13
 
-Betriebe zur Gewinnung und Verarbeitung von Asbest und
-asbesthaltigen Materialien
+Betriebe zur Gewinnung und Verarbeitung von Asbest und asbesthaltigen Materialien
 
 Durch das kantonale Recht zu
 bestimmen
-
-18
-
-814.011
-
-Umweltverträglichkeitsprüfung
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
 
 70.14
 
@@ -1448,21 +1431,23 @@ bestimmen
 
 70.15
 
-Weitere Anlagen, deren
-Rohgasmassenstrom (bei Ausfall
-der Rauchgasreinigung) im
-Vollastbetrieb die
-Emissionbegrenzungen der
-Luftreinhalte-Verordnung
+Weitere Anlagen, deren Rohgasmassenstrom (bei Ausfall der
+Rauchgasreinigung) im Vollastbetrieb die Emissionbegrenzungen
+der Luftreinhalte-Verordnung
+a. für Stoffe nach Anhang 1
+Ziffer 5 um mehr als das
+20fache oder
+b. für andere Stoffe nach Anhang 1 um mehr als das
+100fache überschreitet
 
 Durch das kantonale Recht zu
 bestimmen
 
-a. für Stoffe nach Anhang 1 Ziffer 5 um mehr als das 20fache
-oder
-b. für andere Stoffe nach Anhang
-1 um mehr als das 100fache
-überschreitet
+18
+
+814.011
+
+Umweltverträglichkeitsprüfung
 
 8
 
@@ -1478,14 +1463,11 @@ Massgebliches Verfahren
 
 Gesamtmeliorationen, das heisst
 Güterzusammenlegungen von
-mehr als 400 ha oder mit
-kulturtechnischen Massnahmen,
-wie Bewässerungen und
-Entwässerungen von Kulturland
-von mehr als 20 ha oder mit
-Terrainveränderungen von mehr
-als 5 ha, sowie generelle
-landwirtschaftliche Gesamterschliessungsprojekte von
+mehr als 400 ha oder mit kulturtechnischen Massnahmen, wie
+Bewässerungen und Entwässerungen von Kulturland von mehr als
+20 ha oder mit Terrainveränderungen von mehr als 5 ha, sowie
+generelle landwirtschaftliche
+Gesamterschliessungsprojekte von
 mehr als 400 ha
 
 Durch das kantonale Recht zu
@@ -1493,10 +1475,46 @@ bestimmen
 
 80.2
 
-Generelle
-Waldzusammenlegungsprojekte
-und forstliche Erschliessungsprojekte von mehr als 400 ha (gemäss
-Perimeter der Vorstudie)
+Generelle Waldzusammenlegungsprojekte und forstliche
+Erschliessungsprojekte von mehr
+als 400 ha (gemäss Perimeter der
+Vorstudie)
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.3
+
+Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
+einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.4
+
+Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als
+– 125 Plätzen für Grossvieh
+(ausgenommen Alpställe)
+oder
+– 100 Plätzen für Mastkälber
+oder
+– 75 Plätzen für Mutterschweine oder
+– 500 Plätzen für Mastschweine
+oder
+– 6000 Plätzen für Legehennen
+oder
+– 6000 Plätzen für Mastpoulets
+oder
+– 1500 Masttruten
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.5
+
+Einkaufszentren mit mehr als
+5000 m2 Verkaufsfläche
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1513,63 +1531,22 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-80.3
-
-Kies- und Sandgruben,
-Steinbrüche und andere nicht der
-Energiegewinnung dienende
-Materialentnahmen aus dem
-Boden mit einem abbaubaren
-Gesamtvolumen von mehr als
-300 000 m3
-
-Durch das kantonale Recht zu
-bestimmen
-
-80.4
-
-Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als
-– 125 Plätzen für Grossvieh
-(ausgenommen Alpställe) oder
-– 100 Plätzen für Mastkälber oder
-– 75 Plätzen für Mutterschweine
-oder
-
-Durch das kantonale Recht zu
-bestimmen
-
-– 500 Plätzen für Mastschweine
-oder
-– 6000 Plätzen für Legehennen
-oder
-– 6000 Plätzen für Mastpoulets
-oder
-– 1500 Masttruten
-80.5
-
-Einkaufszentren mit mehr als
-5000 m2 Verkaufsfläche
-
-Durch das kantonale Recht zu
-bestimmen
-
 80.6
 
-Güterumschlagsplätze und
-Verteilzentren mit mehr als
-20 000 m2 Lager-fläche
+Güterumschlagsplätze und Verteilzentren mit mehr als 20 000 m2
+Lager-fläche
 
 Durch das kantonale Recht zu
 bestimmen
 
 80.7
 
-Ortsfeste Funkanlagen29 (nur
+Ortsfeste Funkanlagen45 (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Senderleistung
 Betriebe, in denen mit gentechnisch
 veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3
-oder 4 nach der Einschliessungsverordnung vom 25. August 199930
+oder 4 nach der Einschliessungsverordnung vom 25. August 199946
 durchgeführt werden soll
 
 Durch das kantonale Recht zu
@@ -1577,14 +1554,13 @@ bestimmen
 
 80.8
 
-29
-30
+45
+46
 
 20
 
 Durch das kantonale Recht zu
 bestimmen
 
-Für die Begriffsbestimmung vergleiche Art. 2 der V vom 6. Okt. 1997 über
-Frequenzmanagement und Funkkonzessionen (SR 784.102.1).
+Für die Begriffsbestimmung vergleiche Art. 2 der V vom 6. Okt. 1997 über Frequenzmanagement und Funkkonzessionen (SR 784.102.1).
 SR 814.912
