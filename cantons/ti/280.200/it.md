@@ -3,16 +3,19 @@ jurisdiction: "TI"
 number: "280.200"
 title: "Legge sulla procedura di ricorso in materia di esecuzione e fallimento"
 lang: "it"
-version: "1997-06-06"
-source: "https://www.lexfind.ch/tolv/101899/it"
+version: "2002-07-30"
+source: "https://www.lexfind.ch/tolv/101915/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19812"
 format: "pdf"
 ---
 
+3.5.1.2: L sulla procedura di ricorso in materia di esecuzione e fallimento - 27 aprile 1992
+
 3.5.1.2
 Legge
 sulla procedura di ricorso in materia di esecuzione
-e fallimento1)
+[1]
+e fallimento
 (del 27 aprile 1992)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -25,48 +28,58 @@ Campo di applicazione
 Art. 1
 provvedimento da parte di un organo di esecuzione e fallimento.
 2Con organi di esecuzione e fallimento si intendono segnatamente:
-a) l’ ufficio d’ esecuzione e l’ ufficio deI fallimenti; 2)
+[2]
+a) l’ ufficio d’ esecuzione e l’ ufficio deI fallimenti;
 b) l’ adunanza dei creditori nel fallimento e nel concordato;
 c) l’ amministrazione speciale del fallimento;
 d) il commissario del concordato;
 e) il liquidatore nel concordato con abbandono dell’ attivo;
-f) ...3)
+[3]
+f) ...
 Oggetto
+[4]
 Art. 2
-La legge regola il ricorso: 4)
+La legge regola il ricorso:
 a) contro ogni provvedimento contrario alla legge federale sull’ esecuzione e sul fallimento;
 b) contro ogni provvedimento inopportuno;
 c) per denegata o ritardata giustizia.
 Competenza
-Art. 35)
-La Camera di esecuzione e fallimenti del Tribunale d’ appello (CEF), quale autorità di vigilanza,
-è competente per l’ evasione del ricorso.
+[5]
+Art. 3
+La Camera di esecuzione e fallimenti del Tribunale d’ appello (CEF), quale autorità di
+vigilanza, è competente per l’ evasione del ricorso.
 Trasmissione d’ ufficio
 1L’ Autorità cantonale incompetente trasmette d’ uﬃcio gli atti a quella competente e ne dà
 Art. 4
-comunicazione al ricorrente.6)
+[6]
+comunicazione al ricorrente.
 2I termini si reputano osservati se lo erano quando l’ atto è stato insinuato all’ Autorità incompetente.
-Diritto suppletorio e ricusazione 7)
+[7]
+Diritto suppletorio e ricusazione
 1In tutti i casi per i quali la presente legge non contiene disposizioni speciali sul procedimento, si
 Art. 5
 applica la legge di procedura per le cause amministrative.
 2La ricusazione è disciplinata dall’ art. 10 della Legge federale sulla esecuzione e sul fallimento (LEF),
 richiamati sulla completazione dell’ autorità di vigilanza gli artt. 30 cpv. 2 del Codice di procedura civile, 1
-sexies e 1 septies della Legge organica giudiziaria civile e penale.8)
-Registro dei reclami9)
-Art. 610)
+[8]
+sexies e 1 septies della Legge organica giudiziaria civile e penale.
+[9]
+Registro dei reclami
+[10]
+Art. 6
 L’ uﬃcio di esecuzione e l’ uﬃcio del fallimento terranno aggiornato un apposito registro dei
 reclami con i fatti procedurali rilevanti.
 CAPITOLO II
 Norme generali di procedura
+
 Reclamo
-a) forma11)
-Art. 7
-
+[11]
+a) forma
 1L’ atto di ricorso deve essere presentato in forma scritta all’ organo di esecuzione e fallimento
-
+Art. 7
 che ha preso il provvedimento impugnato, in tante copie quante sono le parti interessate più due (per l’
-organo e per l’ autorità di vigilanza).12)
+[12]
+organo e per l’ autorità di vigilanza).
 2Va redatto in lingua italiana, ﬁrmato dalla parte o dal suo rappresentante: in questo caso va unita la
 procura.
 3L’ atto deve indicare:
@@ -80,12 +93,14 @@ c) i mezzi di prova già disponibili.
 5Se mancano la ﬁrma di una parte, di un patrocinatore legittimato o la relativa procura oppure le allegazioni
 e gli allegati prescritti o se gli atti sono carenti nella documentazione o non redatti in lingua italiana, è ﬁssato
 un termine perentorio, non superiore a quello di ricorso, per rimediarvi, con la comminatoria che altrimenti l’
-atto non sarà preso in considerazione e il ricorso sarà dichiarato irricevibile.13)
+[13]
+atto non sarà preso in considerazione e il ricorso sarà dichiarato irricevibile.
 6Gli atti illeggibili, sconvenienti o prolissi sono rimandati alla parte interessata, con l’ invito a rifarli e con la
 comminatoria di cui al cpv. 5.
 b) termini
+[14]
 1Il ricorso deve essere presentato entro dieci giorni da quello in cui il reclamante ha avuto
-Art. 814)
+Art. 8
 notizia del provvedimento.
 2Nelle esecuzioni cambiarie e quando il diritto federale lo prevede il termine è ridotto a cinque giorni.
 3Il ricorso, come ogni altro atto processuale, deve pervenire all’ autorità competente, o essere stato
@@ -93,8 +108,9 @@ consegnato alle PTT svizzere o a una rappresentanza diplomatica o consolare sviz
 giorno del termine al più tardi.
 4È ammesso in ogni tempo il ricorso per denegata o ritardata giustizia.
 c) istruttoria preliminare
+[15]
 1L’ organo di esecuzione e fallimento trasmette immediatamente all’ autorità di vigilanza una
-Art. 915)
+Art. 9
 copia del ricorso per conoscenza, anche se non rispettosa delle forme procedurali.
 2L’ Autorità di vigilanza, ricevuto un ricorso, può dichiararlo irricevibile senza ulteriori atti istruttori se lo
 stesso è infondato o temerario.
@@ -106,23 +122,28 @@ di esecuzione e fallimento.
 termine pari a quello di ricorso all’ autorità di vigilanza con le osservazioni dell’ organo di esecuzione e
 fallimento.
 d) effetto sospensivo
+[16]
 1Se con il ricorso viene chiesto l’ eﬀetto sospensivo, l’ organo di esecuzione e fallimento
-Art. 1016)
+Art. 10
 trasmette immediatamente all’ autorità di vigilanza il ricorso con l’ incarto completo e il suo preavviso sull’
 effetto sospensivo.
 2Deciso sull’ eﬀetto sospensivo con ordinanza presidenziale, l’ autorità di vigilanza retrocede l’ incarto all’
 organo di esecuzione e fallimento per l’ istruttoria preliminare.
 3È in facoltà del presidente dell’ autorità di vigilanza concedere l’ effetto sospensivo anche se non richiesto.
 e) effetto devolutivo
-Art. 1117) 1Il ricorso esplica effetto devolutivo.
+[17] 1
+Art. 11
+Il ricorso esplica effetto devolutivo.
 2Entro il termine dell’ art. 9 cpv. 5 per la trasmissione delle osservazioni, l’ organo di esecuzione e fallimento
 è ancora legittimato ad annullare o modiﬁcare il provvedimento, previa notiﬁca di un nuovo provvedimento
+
 alle parti interessate e all’ autorità di vigilanza: in tal caso dovrà essere espressamente menzionato il diritto
 di nuovo ricorso.
 Ulteriore scambio di allegati
-Art. 1218) Il presidente dell’ autorità di vigilanza può ordinare un ulteriore scambio di allegati scritti o citare
-le parti interessate e l’ organo di esecuzione e fallimento a un’ udienza.
-
+[18]
+Art. 12
+Il presidente dell’ autorità di vigilanza può ordinare un ulteriore scambio di allegati scritti o
+citare le parti interessate e l’ organo di esecuzione e fallimento a un’ udienza.
 Ferie
 Art. 13
 
@@ -134,7 +155,8 @@ Art. 14
 riservate le norme relative alla legge federale sull’ esecuzione e sul fallimento.
 2L’ invio per raccomandata è il mezzo di notifica usuale.
 3Iniziata la procedura, il reclamante e le altre parti interessate devono predisporsi a ricevere le notiﬁche
-degli atti connessi.19)
+[19]
+degli atti connessi.
 Rappresentanza processuale
 Art. 15
 La rappresentanza processuale è riconosciuta:
@@ -146,12 +168,15 @@ Art. 15a
 …2)
 
 Spese processuali
-Art. 1620) 1La procedura di ricorso come pure quella di revisione e di interpretazione sono gratuite.
+[20] 1
+Art. 16
+La procedura di ricorso come pure quella di revisione e di interpretazione sono gratuite.
 2La parte o il suo rappresentante che agisce in modo temerario o in mala fede può essere condannata a
 una multa sino a 1’500.-- franchi, nonché al pagamento di una tassa di giustizia secondo l’ art. 30 della
 Legge sulla tariffa giudiziaria e delle spese.
 Indennità alle parti
-Art. 1721)
+[21]
+Art. 17
 Nella procedura di ricorso come pure in quella di revisione e di interpretazione non è
 riconosciuta alcuna indennità alle parti.
 Indennità ai testi e ai periti
@@ -178,15 +203,18 @@ c) i testimoni;
 d) l’ ispezione;
 e) le perizie;
 f) l’ interrogatorio formale delle parti.
+
 2Sulle modalità dell’ assunzione delle prove si applicano le corrispondenti norme della procedura civile.
 3L’ Autorità di vigilanza, sotto sua responsabilità, può aﬃdare ogni atto istruttorio, compresa l’ audizione dei
+
 testimoni, al funzionario che funge da segretario, come pure all’ uﬃciale e al supplente dell’ uﬃcio d’
-esecuzione e dei fallimenti competente per territorio, purché essi non siano parte del procedimento.22)
+[22]
+esecuzione e dei fallimenti competente per territorio, purché essi non siano parte del procedimento.
 CAPITOLO IV
 Sentenze e ordinanze
 Sentenze
-
-a) formalità23)
+[23]
+a) formalità
 1Le sentenze dell’ Autorità di vigilanza sono pronunciate in nome della Repubblica e Cantone del
 Art. 21
 Ticino.
@@ -201,35 +229,50 @@ g) la firma del presidente e del segretario nonché il bollo d’ ufficio.
 3La sentenza deve espressamente indicare che è impugnabile, entro dieci giorni dalla notiﬁcazione
 rispettivamente cinque nelle esecuzioni cambiarie, con il rimedio di diritto ordinario del ricorso al Tribunale
 federale per violazione del diritto federale o dei trattati internazionali conclusi dalla Confederazione, come
-pure per eccesso o abuso nell’ apprezzamento.24)
+[24]
+pure per eccesso o abuso nell’ apprezzamento.
 4La sentenza che ammette il ricorso può riformare il provvedimento impugnato o annullarlo con rinvio all’
-organo di esecuzione e fallimento per nuovo giudizio come ai considerandi.25)
-b) divieto della reformatio in peius 26)
-Art. 2227) Il giudizio dell’ autorità di vigilanza non può andare oltre le conclusioni delle parti, salvo in caso
-di nullità del provvedimento oggetto di ricorso.
-c) notificazione28)
+[25]
+organo di esecuzione e fallimento per nuovo giudizio come ai considerandi.
+[26]
+b) divieto della reformatio in peius
+[27]
+Art. 22
+Il giudizio dell’ autorità di vigilanza non può andare oltre le conclusioni delle parti, salvo in
+caso di nullità del provvedimento oggetto di ricorso.
+[28]
+c) notificazione
 Art. 23
 La cancelleria procede entro dieci giorni, ridotti a cinque nell’ esecuzione cambiaria, alla
 notificazione delle copie alle parti interessate e all’ organo di esecuzione e fallimento.
-d) esecutività29)
+[29]
+d) esecutività
 1Le sentenze dell’ Autorità di vigilanza sono esecutive dal giorno successivo a quello della
 Art. 24
 notificazione.
 2È riservato l’ effetto sospensivo dell’ art. 36 della Legge federale sull’ esecuzione e sul fallimento.
 Ordinanze
-Art. 24a30) Le decisioni riferite agli artt. 7 cpv. 5 e 6, 10 cpv. 2 e 3, 12 della presente legge, come pure a
+[30]
+Art. 24a
+Le decisioni riferite agli artt. 7 cpv. 5 e 6, 10 cpv. 2 e 3, 12 della presente legge, come pure a
 ogni atto procedurale interlocutorio, sono rese con ordinanze.
-CAPITOLO IVA31)
+[31]
+CAPITOLO IVA
 Fine della procedura senza sentenza
 Controversia divenuta senza oggetto
-Art. 24b32) 1L’ autorità di vigilanza, udite le parti, stralcia il ricorso dai ruoli se una controversia è divenuta
+[32] 1
+Art. 24b
+L’ autorità di vigilanza, udite le parti, stralcia il ricorso dai ruoli se una controversia è divenuta
 senza oggetto o priva di interesse giuridico.
 2La mancanza di interesse è presunta se per un anno non vi è stato alcun atto processuale: in tal caso lo
 stralcio è ordinato d’ uﬃcio senza contraddittorio. Il termine non decorre quando le parti sono in attesa dell’
 emanazione della sentenza.
 3Resta riservata la restituzione del termine (art. 33 cpv. 4 LEF).
+
 Desistenza, acquiescenza e transazione
-Art. 24c33) 1La desistenza del ricorrente, l’ acquiescenza della controparte interessata e la transazione
+[33] 1
+Art. 24c
+La desistenza del ricorrente, l’ acquiescenza della controparte interessata e la transazione
 pongono fine alla controversia e hanno forza di cosa giudicata.
 2L’ autorità di vigilanza ne dà atto alle parti e stralcia il ricorso dai ruoli.
 CAPITOLO V
@@ -240,9 +283,10 @@ I rimedi di diritto sono:
 a) la revisione;
 b) l’ interpretazione.
 La revisione
-
 a) motivi
-Art. 2634) Contro le sentenze dell’ autorità di vigilanza è dato il rimedio della revisione:
+[34]
+Art. 26
+Contro le sentenze dell’ autorità di vigilanza è dato il rimedio della revisione:
 a) se l’ autorità non ha considerato, per inavvertenza, fatti rilevanti che risultano dagli atti o se la sentenza
 contiene disposizioni fra di loro contraddittorie;
 b) se una parte aﬀerma e prova fatti rilevanti che non risultano dagli atti e che determinano la nullità dell’
@@ -273,18 +317,21 @@ di vigilanza che ha giudicato.
 2La domanda è notiﬁcata alle parti che, entro il termine di dieci giorni, possono inoltrare le loro osservazioni.
 3Nelle esecuzioni cambiarie il termine è ridotto a cinque giorni.
 d) effetti
+[35]
 1La domanda di revisione ha eﬀetto sospensivo soltanto per ordinanza del presidente dell’
-Art. 2935)
+Art. 29
 autorità di vigilanza.
 2L’ Autorità di vigilanza che accoglie la domanda di revisione annulla in tutto o in parte la sentenza
 impugnata e pronuncia nuovamente sulla lite.
 3Non è motivo di ricusazione l’ aver deciso il ricorso.
 L’ interpretazione
 a) motivi
-Art. 3036)
+[36]
+Art. 30
 Se in una sentenza dell’ autorità di vigilanza vi sono dispositivi ambigui od oscuri, o se essi
 contengono errori di redazione o di calcolo, l’ autorità li interpreta o li rettifica.
 b) forma
+
 1La domanda di interpretazione deve essere presentata in forma scritta e in lingua italiana in
 Art. 31
 tante copie quante sono le parti interessate più due.
@@ -292,6 +339,7 @@ tante copie quante sono le parti interessate più due.
 a) l’ indicazione precisa dei punti della sentenza di cui si chiede l’ interpretazione;
 b) la motivazione;
 c) la firma di chi chiede l’ interpretazione o del suo rappresentante.
+
 c) termini
 1La domanda di interpretazione di una sentenza si propone entro dieci giorni dalla notiﬁca all’
 Art. 32
@@ -304,19 +352,24 @@ Art. 33
 
 1La domanda di interpretazione ha eﬀetto sospensivo soltanto per ordinanza del presidente dell’
 
-autorità di vigilanza.37)
+[37]
+autorità di vigilanza.
 2L’ autorità di vigilanza che trova giustiﬁcata la domanda di interpretazione toglie l’ ambiguità o l’ oscurità
 dei dispositivi della sentenza, senza cambiarne la sostanza, e corregge semplici errori di redazione o di
 calcolo.
 CAPITOLO VI
 Norme transitorie, disposizioni abrogative ed entrata in vigore
 Norme transitorie
-Art. 3438) 1Le disposizioni di questa legge si applicano ai reclami introdotti dopo la sua entrata in vigore.
+[38] 1
+Art. 34
+Le disposizioni di questa legge si applicano ai reclami introdotti dopo la sua entrata in vigore.
 2I rimedi di diritto di questa legge si applicano alle sentenze emanate dall’ autorità di vigilanza dopo la sua
 entrata in vigore.
 Disposizioni transitorie della modifica del 12 marzo 1997
-Art. 34a39) Le modiﬁche del 12 marzo 1997 delle disposizioni di procedura si applicano a partire dalla loro
-entrata in vigore ai procedimenti in corso, in quanto con essi compatibili.
+[39]
+Art. 34a
+Le modiﬁche del 12 marzo 1997 delle disposizioni di procedura si applicano a partire dalla
+loro entrata in vigore ai procedimenti in corso, in quanto con essi compatibili.
 Disposizioni abrogative
 1Riservato l’ art. 34, è abrogata l’ Ordinanza per la procedura di reclamo in tema di esecuzione e
 Art. 35
@@ -327,171 +380,93 @@ Entrata in vigore
 1Trascorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 36
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce l’ entrata in vigore 40).
+2Il Consiglio di Stato ne stabilisce l’ entrata in vigore [40] .
 
 Pubblicata nel BU 1992, 225.
 
 2) Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 221; introdotto dalla L 12.3.1997 - BU
 1997,
 
-Note:
-1)
+[1]
+[2]
 
 Titolo modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-2)
-
 Lett. modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
 
-3)
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
+[25]
+[26]
+[27]
+[28]
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
+[37]
+[38]
+[39]
+[40]
 
 Lett. abrogata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-4)
-
 Frase modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-5)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-6)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-7)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-8)
-
 Cpv. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-9)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-10)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-11)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-12)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-13)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-14)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-15)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-16)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-17)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-18)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-19)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-20)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-21)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-22)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-23)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-24)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-25)
-
 Cpv. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-26)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-27)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-28)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-29)
-
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-30)
-
 Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-31)
-
 Capitolo introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-32)
-
 Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-33)
-
 Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-34)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-35)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-36)
-
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-37)
-
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-38)
-1946, 104.
-
-Cfr. O per la procedura di reclamo in tema di esecuzione e fallimenti dell’ 11.10.1946 - BU
-
-39)
-
+Cfr. O per la procedura di reclamo in tema di esecuzione e fallimenti dell’ 11.10.1946 - BU 1946, 104.
 Art. introdotto dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 274.
-
-40)
-
 Entrata in vigore: 1° ottobre 1992 - BU 1992, 225.
