@@ -4,8 +4,8 @@ sr: "811.112.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/476"
 title: "Verordnung vom 31. Oktober 2000 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische Wissenschaften der Eidgenössischen Technischen Hochschule Zürich und des eidgenössischen Diploms für Apothekerinnen und Apotheker"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/476/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-476-20001101-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/476/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-476-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 Prüfungsmodells des Studienganges Pharmazeutische Wissenschaften
 der Eidgenössischen Technischen Hochschule Zürich und
 des eidgenössischen Diploms für Apothekerinnen und Apotheker
-vom 31. Oktober 2000 (Stand am 12. Dezember 2000)
+vom 31. Oktober 2000 (Stand am 23. September 2003)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -38,7 +38,9 @@ Geltungsbereich
 1 Diese Verordnung gilt für sämtliche Studierenden des Studienganges Pharmazie
 
 ETHZ und umfasst das gesamte fünfjährige Studium.
-2 Soweit diese Verordnung nicht davon abweicht, gelten die Bestimmungen der
+2 Soweit diese Verordnung nicht davon abweicht, gelten
+
+die Bestimmungen der
 
 AMV.
 
@@ -47,9 +49,9 @@ Art. 3
 
 Kern- und Mantelstudium
 
-1
+1 Der
 
-Der Studiengang Pharmazie ETHZ besteht aus dem Kern- und dem Mantelstudium.
+Studiengang Pharmazie ETHZ besteht aus dem Kern- und dem Mantelstudium.
 2 Das Kernstudium umfasst die für sämtliche Studierenden obligatorischen Ausbil-
 
 dungsveranstaltungen.
@@ -87,11 +89,13 @@ Lerninhalte
 Mathematik, Informatik, Physik, Biologie, analytische, anorganische, organische
 und physikalische Chemie) sowie die biomedizinischen Grundlagen (namentlich
 Einführung in die pharmazeutischen Wissenschaften und Anatomie/Physiologie).
-2 Das Fachstudium baut auf den Kenntnissen, Fähigkeiten und Fertigkeiten des
+2 Das
 
+Fachstudium baut auf den Kenntnissen, Fähigkeiten und Fertigkeiten des
 Grundstudiums auf und umfasst die Kenntnisse, Fähigkeiten und Fertigkeiten über
 das gesamte Netzwerk des Arzneimittels von der Herkunft der Stoffe bis zur
 Anwendung durch die Patientinnen und Patienten.
+
 3 Das fünfte Jahr umfasst eine zwölfmonatige Assistenz in einer öffentlichen Apo-
 
 theke, einer Spitalapotheke oder der pharmazeutischen Industrie. In diesem Jahr
@@ -153,9 +157,12 @@ Prüfungszulassung
 und Mantelstudium besucht und die darin veranstalteten ausbildungsbegleitenden
 Tests bestanden hat.
 2 Die ETHZ erteilt die Studientestate und meldet dem Leitenden Ausschuss für die
-
 eidgenössischen Medizinalprüfungen (Leitender Ausschuss) Studierende, die den
 Anforderungen nach Absatz 1 nicht genügen.
+3 Der Leitende Ausschuss entscheidet über die Zulassung eines Kandidaten oder
+
+einer Kandidatin zu den Prüfungen oder über den Widerruf einer bereits erteilten
+Genehmigung.2
 Art. 8
 
 Examinatorinnen und Examinatoren; Bewertung
@@ -164,7 +171,6 @@ Examinatorinnen und Examinatoren; Bewertung
 
 Lehre im Rahmen des Modells mitgewirkt haben. Der Leitende Ausschuss bezeichnet die Examinatorinnen und Examinatoren auf Vorschlag der ETHZ.
 2 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein
-
 Examinator allein verantwortlich. Mündliche und praktische Prüfungen werden von
 zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.
 3 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
@@ -183,29 +189,38 @@ Bekanntgabe der Prüfungsresultate
 
 mit.
 2 Die Ortspräsidentin oder der Ortspräsident teilt das Ergebnis jeder Prüfung den
-Studierenden mittels Verfügung mit.
 
+Studierenden mittels Verfügung mit.
 Art. 11
 
 Promotion
 
 Wer die Gesamtprüfung des jeweiligen Studienjahres oder des jeweiligen Studienabschnittes bestanden hat, wird zum nächsten Studienjahr zugelassen.
-Art. 12
 
-Endgültiger Ausschluss
+2
 
-Ein endgültiger Ausschluss vom Modell hat den endgültigen Ausschluss von sämtlichen weiteren vergleichbaren Medizinalprüfungen (Modellstudiengang oder herkömmlicher Studiengang anderer Fakultäten) zur Folge.
+Eingefügt durch Anhang Ziff. 4 der V des EDI vom 3. Sept. 2003 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang
+Pharmazeutische Wissenschaften der Abteilung Pharmazie der Universität Genf und
+für das eidgenössische Diplom für Apothekerinnen und Apotheker (SR 811.112.55).
 
 3
 
 811.112.52
 
+Art. 12
+
 Medizinalpersonen
+
+Endgültiger Ausschluss
+
+Ein endgültiger Ausschluss vom Modell hat den endgültigen Ausschluss von sämtlichen weiteren vergleichbaren Medizinalprüfungen (Modellstudiengang oder herkömmlicher Studiengang anderer Fakultäten) zur Folge.
 
 4. Abschnitt: Erste und zweite Vordiplomprüfung
 Art. 13
-1 Nach dem ersten Studienjahr wird die erste, nach dem zweiten Studienjahr die
-zweite Vordiplomprüfung durchgeführt.
+1 Die erste und die zweite Vorprüfung finden während und/oder am Ende des ent-
+
+sprechenden Studienjahres statt.3
 2 Zur zweiten Vordiplomprüfung wird zugelassen, wer:
 
 a.
@@ -222,7 +237,7 @@ einer oder mehreren Teilprüfungen bestehen.
 4 Für jede Einzelprüfung wird eine Hauptnote erteilt, berechnet aus dem gewichteten
 
 Mittel der Teilnoten für die darin enthaltenen Teilprüfungen und auf eine halbe Note
-gerundet.
+gerundet. Die Teilprüfungen können in Schritten von Zehntelsnoten bewertet werden.4
 5 Die erste und zweite Vordiplomprüfung ist nicht bestanden, wenn mehr als zwei
 
 Hauptnoten unter 4 oder eine Hauptnote unter 3 liegt.
@@ -237,7 +252,28 @@ Zeitpunkt, Zusammensetzung und Zulassung
 3 Die Zulassung zu einem Teil der Diplomprüfung erfolgt unabhängig vom Ergebnis
 
 des anderen Teils.
+
+3
+
+4
+
+4
+
+Fassung gemäss Anhang Ziff. 4 der V des EDI vom 3. Sept. 2003 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang
+Pharmazeutische Wissenschaften der Abteilung Pharmazie der Universität Genf und
+für das eidgenössische Diplom für Apothekerinnen und Apotheker (SR 811.112.55).
+Fassung gemäss Anhang Ziff. 4 der V des EDI vom 3. Sept. 2003 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang
+Pharmazeutische Wissenschaften der Abteilung Pharmazie der Universität Genf und
+für das eidgenössische Diplom für Apothekerinnen und Apotheker (SR 811.112.55).
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+des Studienganges Pharmazeutische Wissenschaften der ETHZ
+
 Art. 15
+
+811.112.52
 
 Diplomarbeit
 
@@ -260,13 +296,6 @@ werden und besteht aus fünf fächerübergreifenden Einzelprüfungen, zusammenge
 
 Mittel der Teilnoten für die darin enthaltenen Teilprüfungen und auf eine halbe Note
 gerundet.
-4
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-des Studienganges Pharmazeutische Wissenschaften der ETHZ
-
-811.112.52
-
 3 Die theoretische Fachprüfung ist nicht bestanden, wenn mehr als zwei Hauptnoten
 
 unter 4 oder eine Hauptnote unter 3 liegt.
@@ -277,8 +306,9 @@ Gesamtergebnis der Diplomprüfung
 1 Die Diplomprüfung ist bestanden, wenn sowohl die Diplomarbeit als auch die
 
 theoretische Fachprüfung erfolgreich abgelegt worden sind.
-2 Für die Berechnung der Gesamtnote der Diplomprüfung wird die theoretische
+2 Für die Berechnung der
 
+Gesamtnote der Diplomprüfung wird die theoretische
 Fachprüfung einfach, die Diplomarbeit doppelt gewichtet und auf eine halbe Note
 gerundet.
 Art. 18
@@ -300,7 +330,14 @@ Zeitpunkt
 
 Die zum eidgenössischen Apothekerdiplom führende Schlussprüfung wird nach dem
 fünften Studienjahr (Assistenzjahr) durchgeführt.
+
+5
+
+811.112.52
+
 Art. 20
+
+Medizinalpersonen
 
 Inhalt
 
@@ -313,12 +350,6 @@ Ergebnis und Wiederholung
 
 oder eine Note unter 3 liegt.
 2 Sie kann zweimal wiederholt werden.
-
-5
-
-811.112.52
-
-Medizinalpersonen
 
 7. Abschnitt: Gebühren und Entschädigungen
 Art. 22
@@ -354,7 +385,7 @@ Art. 23
 
 Entschädigung für Freipraktizierende
 
-Freipraktizierende Apothekerinnen und Apotheker erhalten auf den in der Verordnung vom 12. November 19842 über die Gebühren und Entschädigungen bei den
+Freipraktizierende Apothekerinnen und Apotheker erhalten auf den in der Verordnung vom 12. November 19845 über die Gebühren und Entschädigungen bei den
 eidgenössischen Medizinalprüfungen geregelten Entschädigungen einen Zuschlag
 von 200 Prozent.
 
@@ -370,11 +401,23 @@ Bekanntgabe von Änderungen
 
 Änderungen dieser Verordnung müssen den Studierenden spätestens auf den Beginn
 des entsprechenden Studienjahres schriftlich bekannt gegeben werden.
+
+5
+
+6
+
+SR 811.112.11
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+des Studienganges Pharmazeutische Wissenschaften der ETHZ
+
 Art. 26
+
+811.112.52
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. November 19993 über die Erprobung eines besonderen
+Die Verordnung vom 1. November 19996 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells des Studienganges Pharmazie an der Eidgenössischen Technischen Hochschule Zürich wird aufgehoben.
 Art. 27
 
@@ -384,20 +427,6 @@ Art. 27
 
 dritten Studienjahres ab 2002/2003, des vierten Studienjahres ab 2003/2004 und des
 fünften Studienjahres ab 2004/2005. Die Bestimmungen über die Diplomarbeit
-
-2
-3
-
-6
-
-SR 811.112.11
-[AS 1999 3594]
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-des Studienganges Pharmazeutische Wissenschaften der ETHZ
-
-811.112.52
-
 gelten ab sofort auch für Studierende nach bisherigem Recht; Artikel 15 dieser Verordnung ist sinngemäss anwendbar.
 2 Für Prüfungen nach bisherigem Recht wird jährlich nur noch eine Prüfungssession
 
@@ -437,6 +466,10 @@ Art. 28
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2000 in Kraft.
+
+6
+
+[AS 1999 3594]
 
 7
 
