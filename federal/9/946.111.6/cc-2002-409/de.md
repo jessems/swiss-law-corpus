@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/409"
 title: "Verordnung des EVD vom 19. August 2002 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2002-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20021102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20021102-de-pdf-a.pdf"
+version: "2003-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20030124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20030124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 19. August 2002 (Stand am 24. Dezember 2002)
+vom 19. August 2002 (Stand am 18. Februar 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981
@@ -88,7 +88,6 @@ Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 AF
 EG
@@ -131,7 +130,6 @@ DE
 DO
 DJ
 EC
-SV
 
 7
 4
@@ -174,13 +172,13 @@ SV
 5
 7
 7
-4
 
 3
 
 2
 
-Bereinigt durch Ziff. I der V des EVD vom 1. Nov. 2002 (AS 2002 4348).
+Bereinigt durch Ziff. I der V des EVD vom 1. Nov. 2002 (AS 2002 4348) und vom
+23. Jan. 2003 (AS 2003 359).
 
 946.111.6
 
@@ -193,6 +191,7 @@ Abkürzung:
 
 Länderkategorie:
 
+El Salvador
 Elfenbeinküste
 Eritrea
 Estland
@@ -237,8 +236,8 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
-Kiribati
 
+SV
 CI
 ER
 EE
@@ -283,8 +282,8 @@ KZ
 QA
 KE
 KG
-KI
 
+4
 7
 7
 3
@@ -329,7 +328,6 @@ KI
 3
 7
 7
-7
 3
 
 946.111.6
@@ -342,6 +340,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Kiribati
 Kolumbien
 Komoren
 Kongo
@@ -387,8 +386,8 @@ Norwegen
 Oman
 Österreich
 Pakistan
-Panama
 
+KI
 CO
 KM
 CG
@@ -434,8 +433,8 @@ NO
 OM
 AT
 PK
-PA
 
+7
 6
 7
 7
@@ -446,12 +445,12 @@ PA
 2
 7
 6
-4
+3
 7
 7
 7
 1
-4
+3
 1
 2
 7
@@ -481,7 +480,6 @@ PA
 3
 1
 7
-4
 
 4
 
@@ -496,6 +494,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Panama
 Papua-Neuguinea
 Paraguay
 Peru
@@ -540,8 +539,8 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenien
-Tuvalu
 
+PA
 PG
 PY
 PE
@@ -586,8 +585,8 @@ CZ
 TN
 TR
 TM
-TV
 
+4
 5
 6
 5
@@ -596,7 +595,7 @@ TV
 1
 2
 1
-6
+5
 5
 7
 6
@@ -632,7 +631,6 @@ TV
 3
 6
 7
-6
 5
 
 946.111.6
@@ -645,6 +643,7 @@ Abkürzung:
 
 Länderkategorie:
 
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -659,6 +658,7 @@ Zentralafrikanische Republik
 Zimbabwe
 Zypern
 
+TV
 UG
 UA
 HU
@@ -673,6 +673,7 @@ CF
 ZW
 CY
 
+6
 7
 7
 2
