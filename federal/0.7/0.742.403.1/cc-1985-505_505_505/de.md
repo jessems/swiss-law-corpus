@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF 1980) (mit Prot. und Anhängen)"
 short: "COTIF"
 lang: "de"
-version: "2004-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20040706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20040706-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 8. November 1983
 In Kraft getreten für die Schweiz am 1. Mai 1985
 
-(Stand am 8. März 2005)
+(Stand am 10. August 2004)
 
 Die Vertragsparteien
 sind in Anwendung des Artikels 69 § 1 des Internationalen Übereinkommens über
@@ -1067,7 +1067,8 @@ Bezüge einer Besteuerung zugunsten der Organisation unterliegen; die Mitgliedst
 Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen zu
 erhebenden Steuerbetrages zu berücksichtigen; die Mitgliedstaaten sind
 nicht verpflichtet, diese Steuerbefreiung für Entschädigungen und Ruhegehälter sowie Hinterbliebenenrenten zu gewähren, welche die Organisation
-den ehemaligen Mitgliedern ihres Personals oder den nach ihnen Anspruchsberechtigten zahlt;
+den ehemaligen Mitgliedern ihres Personals oder den nach ihnen
+Anspruchsberechtigten zahlt;
 
 e)
 
@@ -4884,172 +4885,149 @@ Eisenbahnen
 
 § 6. Wenn die vorstehenden Bestimmungen oder die Bestimmungen der internationalen Tarife dem nicht entgegenstehen, finden Expressgut die Einheitlichen Rechtsvorschriften Anwendung.
 
-Geltungsbereich des Übereinkommens am 6. Juli 2004
+Geltungsbereich des Übereinkommens am 1. April 1993
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Albanien*
-Algerien
 Belgien
-Bosnien und Herzegowina
-Bulgarien
-Dänemark
-Deutschland*
+Bulgarien*
+Dänemark*
+Deutschland
 Finnland*
 Frankreich
 Griechenland
+Grossbritannien
 Irak*
 Iran*
 Irland
 Italien
-Kroatien
-Lettland*
+Jugoslawien
 Libanon
 Liechtenstein
-Litauen
 Luxemburg
 Marokko
-Mazedonien
 Monaco
-Niederlande
+Niederlande*
 Norwegen
 Österreich*
-Polen
+Polen*
 Portugal*
 Rumänien*
 Schweden*
 Schweiz
-Serbien und Montenegro
-Slowakei*
-Slowenien
 Spanien
 Syrien
-Tschechische Republik*
+Tschechoslowakei*
+Tunesien
+Türkei
+Ungarn
 
 1. Juni
-28. November
+1984 B
 2. Juni
-5. August
+1983
 15. Juli
+1982
 18. Juni
+1981
 27. Februar
+1985
 15. August
-3. September
-23. September
-8. November
+1984
+3. September 1982
+23. September 1986
+10. Mai
+1983
+8. November 1984
 12. April
-9. September
+1985
+9. September 1986
 1. März
-30. September
-23. Februar
-1. Dezember
+1985
+2. August
+1982
+1. Dezember 1983
 30. Januar
-22. September
+1985
 27. Juli
+1983
 2. Juni
-27. Februar
-6. Dezember
+1987
+6. Dezember 1989 B
 15. Januar
-12. September
+1982
+12. September 1984
 8. März
+1983
 7. Januar
+1985
 7. Juli
+1986
 14. Juni
+1983
 25. März
-8. November
-24. Januar
-24. März
-15. Dezember
+1985
+8. November 1983
 15. Januar
+1982
 11. Oktober
-13. Dezember
+1985
+28. Januar
+1983
+2. Juli
+1984
+20. Juni
+1985
+14. Januar
+1982
+
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. November
+1. Mai
+1. Mai
+1. Oktober
+1. November
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. August
+1. Februar
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. November
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. Juni
+1. Mai
+1. Mai
+1. Oktober
+1. Mai
+
+*
 
 94
 
-In-Kraft-Treten
-
-1984 B
-1991
-1983
-1996 B
-1982
-1981
-1985
-1984
-1982
-1986
-1984
-1985
-1986
-1985
-1992 B
-2000 B
-1983
-1985
-1995 B
-1983
-1987
-1996 B
-1989 B
-1982
-1984
-1983
-1985
-1986
-1983
-1985
-1983
-2001 B
-1994 B
-1992 B
-1982
-1985
-1993 B
-
-1. Mai
-1. März
-1. Mai
-1. Oktober
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. November
-1. Mai
-1. Oktober
-1. November
-1. Mai
-1. Dezember
-1. September
-1. Mai
-1. Mai
-1. November
-1. Mai
-1. August
-1. Juni
-1. Februar
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. November
-1. Mai
-1. Mai
-1. Mai
-1. August
-1. Juni
-1. Februar
-1. Mai
-1. Juni
-1. Februar
+Vorbehalte und Erklärungen siehe hiernach.
 
 1985
-1992
 1985
-1996
 1985
 1985
 1985
@@ -5058,16 +5036,14 @@ In-Kraft-Treten
 1986
 1985
 1985
+1985
 1986
 1985
-1992
-2000
 1985
 1985
-1995
+1985
 1985
 1987
-1996
 1990
 1985
 1985
@@ -5077,66 +5053,77 @@ In-Kraft-Treten
 1985
 1985
 1985
-2001
-1994
-1993
 1985
 1986
-1994
-
-0.742.403.1
+1985
+1985
+1985
+1985
 
 Internationaler Eisenbahnverkehr – Übereink.
 
-Vertragsstaaten
+0.742.403.1
 
-Ratifikation
-Beitritt (B)
-
-Tunesien
-Türkei
-Ukraine*
-Ungarn
-Vereinigtes Königreich
-
-2. Juli
-20. Juni
-11. September
-14. Januar
-10. Mai
-
-*
-
-In-Kraft-Treten
-
-1984
-1985
-2003 B
-1982
-1983
-
-1. Mai
-1. Oktober
-1. Januar
-1. Mai
-1. Mai
-
-1985
-1985
-2004
-1985
-1985
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Zwischenstaatlichen Organisation
-für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen
+Albanien
+1. Die Sozialistische Volksrepublik Albanien erklärt, dass in jedem Einzelfall die
+Zustimmung aller am Streitfall beteiligten Parteien notwendig ist, um eine Streitigkeit dem Schiedsgericht zu unterbreiten.
+2. Die Eisenbahnlinien der Sozialistischen Volksrepublik Albanien sind nur für die
+internationale Beförderung von Gütern offen.
+3. Der Beitritt der Sozialistischen Volksrepublik Albanien vollzieht sich mit dem
+Anschluss der albanischen Eisenbahnen an das internationale Eisenbahnnetz.
+Bulgarien
+In Übereinstimmung mit Artikel 12 Absatz 3 des Übereinkommens wird die Volksrepublik Bulgarien die Bestimmungen von Artikel 12 Absatz 1 nicht anwenden.
+In Übereinstimmung mit Artikel 3 Absatz 1 des Anhangs A des Übereinkommens
+behält sich die Volksrepublik Bulgarien das Recht vor, sämtliche Bestimmungen
+über die Haftung der Eisenbahn bei Tötung oder Verletzung von Reisenden nicht
+anzuwenden, wenn sich der Unfall auf ihrem Gebiet ereignet hat und der Reisende
+bulgarischer Staatsangehöriger ist oder in der Volksrepublik Bulgarien seinen
+gewöhnlichen Aufenthalt hat.
+Dänemark
+Gemäss den Bestimmungen von Artikel 3 des Anhangs A des Übereinkommens
+behält sich Dänemark das Recht vor, das Übereinkommen nicht anzuwenden, wenn
+sich der Unfall auf seinem Gebiet ereignet hat und der Reisende dänischer Staatsangehöriger ist oder in Dänemark seinen gewöhnlichen Aufenthalt hat.
+Finnland
+Gleicher Vorbehalt wie Dänemark.
+Irak
+Gleiche Vorbehalte wie Bulgarien.
+Iran
+Gleicher Vorbehalt wie Dänemark.
+Niederlande
+Das Übereinkommen gilt für das Königreich in Europa.
+Österreich
+Gleicher Vorbehalt wie Dänemark.
 
 95
 
 0.742.403.1
 
-96
-
 Eisenbahnen
+
+Polen
+Gemäss Artikel 12 Absatz 3 des Übereinkommens erklärt die Volksrepublik Polen,
+dass sie die in den Absätzen 1 und 2 enthaltenen Bestimmungen nicht anwenden
+wird.
+Gemäss Artikel 3 Absatz 1 des Anhangs A des Übereinkommens erklärt die Volksrepublik Polen, dass sie sämtliche Bestimmungen über die Haftung der Eisenbahn
+bei Tötung und Verletzung von Reisenden nicht anwenden wird, wenn sich der
+Unfall auf ihrem Gebiet ereignet hat und der Reisende polnischer Staatsangehöriger
+ist oder in Polen seinen gewöhnlichen Aufenthalt hat.
+Portugal
+1. In Übereinstimmung mit Artikel 12 Absatz 3 des Übereinkommens wird es nicht
+zulässig sein, Streitigkeiten, die aus der Anwendung der Einheitlichen Rechtsvorschriften CIV und der Einheitlichen Rechtsvorschriften CIM hervorgehen, nach
+Absatz 2 desselben Artikels, einem Schiedsgericht zu unterbreiten.
+2. In Übereinstimmung mit Artikel 3 Absatz 1 der Einheitlichen Rechtsvorschriften
+CIV wird die Gesamtheit der Bestimmungen dieser Rechtsvorschriften über die
+Verantwortlichkeit der Eisenbahn bei Tötung oder Verletzung von Reisenden auf
+Unfällen, die sich auf portugiesischem Gebiet ereignen, nicht anwendbar sein, wenn
+die geschädigten Personen portugiesische Staatsangehörige oder Ausländer sind, die
+ihren gewöhnlichen Aufenthalt in Portugal haben.
+Rumänien
+Gleiche Vorbehalte wie Bulgarien.
+Schweden
+Gleicher Vorbehalt wie Dänemark.
+Tschechoslowakei
+Gleiche Vorbehalte wie Bulgarien.
+
+96
