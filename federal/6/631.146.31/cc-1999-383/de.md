@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040901-de-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 14. September 2004)
+vom 20. September 1999 (Stand am 12. Oktober 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -220,7 +220,8 @@ brutto
 Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
 Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
 1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
-30. Juni 2004 (AS 2004 3381) und vom 30. Aug. 2004 (AS 2004 4127).
+30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127) und vom 30. Sept.
+2004 (AS 2004 4349).
 
 3
 
@@ -600,7 +601,7 @@ brutto
 26.––
 1.85
 —.50
-8.—
+9.50
 —.60
 6.—
 1.50
@@ -662,23 +663,20 @@ Triticale
 
 Verwendung
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+
 20.—
-40.—
-20.—
-19.50
 
 zu Futterzwecken in
 Biobetrieben
@@ -686,6 +684,12 @@ zu Futterzwecken in
 Biobetrieben
 
 30.––
+
+40.—
+20.—
+19.50
+
+32.––
 
 zur Teigwarenfabrikation
 zu technischen Zwecken
@@ -725,8 +729,6 @@ zu technischen Zwecken
 
 40.—
 
-32.––
-
 4.50
 40.—
 4.50
@@ -756,32 +758,6 @@ Triticale
 
 1104.
 
-20 99 – – von anderem Getreide
-Getreidekörner, anders bearbeitet (z. B.
-geschält, gequetscht, in Flocken, gerollt,
-geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
-gemahlen
-– Körner, gequetscht oder in Flocken
-12 90 – – von Hafer
-– – von anderem Getreide
-19 29 – – – von Gerste
-19 99 – – – von anderem Getreide
-19 99 – – – Flocken von anderem Getreide
-– anders bearbeitete Körner
-(z.B.geschält, gerollt, geschnitten
-oder geschrotet)
-22 20 – – von Hafer
-22 20 – – von Hafer
-22 20 – – Mahlhafer, geschält, noch ca. 10 %
-ungeschälte Körner enthaltend
-23 90 – – von Mais
-23 90 – – Maisgrütze, d.h. grob gebrochene
-(geschrotete) Maiskörner, entkeimt
-und geschliffen
-23 90 – – Maiskörner geschrotet
-– – von anderem Getreide
-29 19 – – – Dinkel entspelzt (gerollt)
-
 8
 
 Verwendung
@@ -801,58 +777,73 @@ zu technischen Zwecken
 
 10.—
 
+20 99 – – von anderem Getreide
+Getreidekörner, anders bearbeitet (z. B.
+geschält, gequetscht, in Flocken, gerollt,
+geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
+gemahlen
+– Körner, gequetscht oder in Flocken
+12 90 – – von Hafer
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
-
-10.—
-
+– – von anderem Getreide
+19 29 – – – von Gerste
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+19 99 – – – von anderem Getreide
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+19 99 – – – Flocken von anderem Getreide
 zu technischen Zwecken
-
-10.—
-
+– anders bearbeitete Körner
+(z.B.geschält, gerollt, geschnitten
+oder geschrotet)
+22 20 – – von Hafer
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+22 20 – – von Hafer
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-zur Herstellung von
+22 20 – – Mahlhafer, geschält, noch ca. 10 % zur Herstellung von
+ungeschälte Körner enthaltend
 fertigen Haferprodukten
 für die menschliche
 Ernährung
+23 90 – – von Mais
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
+23 90 – – Maisgrütze, d.h. grob gebrochene
 zur Herstellung von
-Cornflakes
-
-10.—
-
+(geschrotete) Maiskörner, entkeimt Cornflakes
+und geschliffen
+23 90 – – Maiskörner geschrotet
 zu technischen Zwecken
-
-1.—
-
+– – von anderem Getreide
+29 19 – – – Dinkel entspelzt (gerollt)
 zur menschlichen
 Ernährung
 
 10.—
 
 10.—
+
+10.—
+10.—
 10.—
 
+10.—
 20.40
 —.60
 
 10.—
 4.50
-
+1.—
 110.—
 
 631.146.31
@@ -1195,8 +1186,8 @@ Zwecken
 1.—
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1204,8 +1195,8 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1254,8 +1245,8 @@ Zwecken
 1.—
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1263,8 +1254,8 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1403,8 +1394,8 @@ Zwecken
 1.—
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1483,8 +1474,8 @@ Fr. je 100 kg
 brutto
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1497,8 +1488,8 @@ Zwecken
 139.70
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1506,8 +1497,8 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1543,8 +1534,8 @@ Zwecken
 1513
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1552,8 +1543,8 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1707,8 +1698,8 @@ Fr. je 100 kg
 brutto
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1721,8 +1712,8 @@ Zwecken
 139.70
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1757,8 +1748,8 @@ oder elaidiniert, auch raffiniert, jedoch
 nicht anders zubereitet
 
 zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
+anschliessenden Herstellung von Speiseölen
+und –fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1834,11 +1825,11 @@ Mannit, Sorbit, deren
 Ester und Gluconsäure
 
 1.—
-27.58
+29.58
 
 zur Raffinierung
 
-41.40
+43.—
 
 zu technischen Zwecken
 
@@ -1937,8 +1928,7 @@ und zum Abfüllen in
 luftdicht verschlossene
 Behältnisse von nicht
 mehr als 5 kg sowie zur
-industriellen Herstellung
-von Tomatenpulver
+industriellen Herstellung von Tomatenpulver
 zur Herstellung von
 Fertigsaucen
 zur Herstellung von
@@ -1951,9 +1941,6 @@ zur industriellen
 Weiterverarbeitung
 zur Herstellung von
 Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
-
-3.—
-
 zur Herstellung von
 Grundstoffen zur
 Weiterverarbeitung
@@ -1968,6 +1955,7 @@ frei
 frei
 4.50
 
+3.—
 10.—
 
 10.––
@@ -2747,13 +2735,19 @@ oder Ziehen
 zum Ziehen und
 zur industriellen
 Weiterverarbeitung
+zum Einbau in Motortransportkarren für die
+Landwirtschaft der
+Tarifnummer 8704
 
 7605.
+8408.
 
 20 00
 21 00
 
 Draht aus Aluminium
+
+Kolbenmotoren mit Kompressions20 10 zündung (Dieselmotoren)
 
 Zollansatz
 Fr. je 100 kg
@@ -2761,6 +2755,7 @@ brutto
 
 10.—
 —.60
+21.––
 
 25
 
