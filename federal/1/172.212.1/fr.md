@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20020101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 11 décembre 2001)
+du 28 juin 2000 (Etat le 8 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -623,6 +623,7 @@ encourager la réadaptation des personnes couvertes par l’assurance militaire.
 3 Dans ce cadre, l’OFAM exerce les fonctions suivantes:
 
 4
+5
 
 8
 
@@ -633,13 +634,14 @@ déterminer et verser les prestations d’assurance;
 b.
 
 préparer la législation sur l’assurance militaire et analyser régulièrement les
-effets de celle-ci;
+effets de celle-ci.
 
 c.
 
-gérer la Clinique fédérale de réadaptation de Novaggio.
+...5
 
 RS 833.1
+Abrogée par le ch. I de l'O du 25 juin 2003 (RO 2003 1879).
 
 Organisation du Département fédéral de l’intérieur
 
@@ -817,9 +819,9 @@ de recherche.
 matière d’enseignement universitaire, de recherche et de technologie et la met en
 œuvre dans le domaine des EPF.
 4 La composition, la mission et les compétences du Conseil des EPF sont réglées
-dans la loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales5.
+dans la loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales6.
 
-Art. 16a6
+Art. 16a7
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
@@ -831,8 +833,8 @@ qualité ainsi que de la surveillance du marché des produits thérapeutiques. L
 est subordonné au département.
 2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
 
-de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques7 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
-suisse des produits thérapeutiques8.
+de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques8 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques9.
 
 Chapitre 4
 
@@ -848,13 +850,13 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes9 est abrogée.
+hommes10 est abrogée.
 
-5
 6
 7
 8
 9
+10
 
 RS 414.110
 Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
@@ -875,14 +877,14 @@ Modification du droit en vigueur
 
 Les actes législatifs ci-dessous sont modifiés comme suit:
 1. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
-et des offices10
+et des offices11
 Section 3 (art. 4 et 5)
 Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences11
+2. Ordonnance du 28 mars 1990 sur la délégation de compétences12
 Section 2 (art. 5 à 8)
 Abrogée
 3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration12
+l’administration13
 Annexe
 ...
 Art. 20
@@ -891,10 +893,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-10
-
 11
+
 12
+13
 
 12
 
