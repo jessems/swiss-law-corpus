@@ -1,0 +1,31 @@
+---
+jurisdiction: "CH"
+sr: "0.631.242.349.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/16/219_211_219"
+title: "Zusatzerklärung vom 30. Juli/18. August 1897 zur Übereinkunft vom 10. August 1877 betreffend die Kontrolle des Getränkeverkehrs zwischen der Schweiz und Frankreich"
+lang: "de"
+version: "1897-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/16/219_211_219/18970818/de/xml/fedlex-data-admin-ch-eli-cc-16-219_211_219-18970818-de-xml-2.xml"
+format: "akn"
+---
+
+0.631.242.349.1Nicht löschen bitte "[^1] " !! (Stand am 5. November 1999)
+
+0.631.242.349.1
+
+Übersetzung*[^2]*
+
+Zusatzerklärung<br>zur Übereinkunft vom 10. August 1877<br>betreffend die Kontrolle des Getränkeverkehrs<br>zwischen der Schweiz und Frankreich
+
+Unterzeichnet am 30. Juli/ 18. August 1897<br>In Kraft getreten am 18. August 1897
+
+Der Schweizerische Bundesrat und der Präsident der Französischen Republik erklären sich einverstanden mit nachstehender Zusatzbestimmung zur Übereinkunft vom 10. August 1877[^3], in Kraft getreten den 10. April 1878 zufolge Bundesratsbeschluss vom 20. November 1877 und Dekret der Regierung der Französischen Republik vom 23. März 1878:
+
+Das in Artikel 2 der Übereinkunft vom 10. August 1877 vorgesehene Visum ist inskünftig von den französischen Büros, welche mit der Kontrolle des Getränkeverkehrs zwischen der Schweiz und Frankreich betraut sind, nicht nur den schweizerischen Geleitscheinen beizusetzen, sondern gemäss den Bestimmungen von Artikel 1 des Dekrets des Präsidenten der Französischen Republik vom 23. September 1896 auch den Deklarationen für die Ausfuhr von in der Schweiz mit monopolisiertem Alkohol hergestellten künstlichen Getränken, wie Absinth, Wermut, Rum, Cognac, Kirschwasser usw.
+
+| Deucher | Faure |
+|---|---|
+
+[^1]: BS 12 821
+[^2]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^3]: SR 0.631.242.349
