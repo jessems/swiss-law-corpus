@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030901-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 23 septembre 2003)
+du 20 septembre 1999 (Etat le 7 octobre 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -81,7 +81,8 @@ b.
 Bases de la perception des droits
 
 pour les reproducteurs de volailles de chair, selon le nombre des volailles de
-chair abattues, la consommation d’aliments fourragers admise pour les reproducteurs étant de 600 g par pièce de volaille de chair abattue.
+chair abattues, la consommation d’aliments fourragers admise pour les
+reproducteurs étant de 600 g par pièce de volaille de chair abattue.
 
 4 Ont droit à un remboursement les agriculteurs indigènes engraisseurs de volailles
 
@@ -118,8 +119,8 @@ La présente ordonnance entre en vigueur le 1er octobre 1999.
 
 [RO 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
 1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
-1997 48 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999
-1063 1381 1448 2201]
+1997 48 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723,
+1999 1063 1381 1448 2201]
 [RO 1987 2592, 1989 1226]
 
 631.146.31
@@ -162,12 +163,6 @@ autres que de rentea
 
 —.10
 
-pour la fabrication de
-fourrages pour animaux
-autres que de rentea
-
-—.10
-
 10 90
 91 90
 0206.
@@ -180,7 +175,8 @@ Couennes de porc, fraîches, réfrigérées
 90 90
 0206.
 Abats comestibles des animaux des
-30 91 espèces bovine, porcine et ovine, con49 91 gelés
+30 91 espèces bovine, porcine et ovine,
+49 91 congelés
 0206. 41 91 Abats comestibles des animaux
 49 91 de l’espèce porcine, congelés
 0207.
@@ -189,10 +185,6 @@ Viandes et abats comestibles des
 14 99 volailles du no 0105, congelés
 27 99
 36 99
-0208.
-Viandes et abats comestibles de lapins
-10 00 ou de lièvres ou de gibier, congelés
-90 10
 
 Taux du droit
 Fr. par 100
@@ -209,71 +201,44 @@ porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
 
 7
 
-Mise à jour selon le ch. I des O du DFF du 29 sept. 1999 (RO 1999 2706), du 30 nov.
-1999 (RO 1999 3550), le ch. II de l’O du DFF du 10 déc. 1999 (RO 2000 209), le ch. I
-des O du DFF du 19 janv. 2000 (RO 2000 321), du 30 mars 2000 (RO 2000 1016), du
-7 avril 2000 (RO 2000 1133), du 24 mai 2000 (RO 2000 1432), du 29 juin 2000
-(RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000 (RO 2000 2533), le
-ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O du DFF du 8 janv.
-2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du 25 mai 2001
-(RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO 2001 1974), du
-28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29 oct. 2001 (RO
-2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001 (RO 2001 3077), du 20
-déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
-(RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473 1475),
-du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août 2002 (RO
-2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
-(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135), du 28
-fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194), du 30 mai 2003
-(RO 2003 1559), du 5 juin 2003 (RO 2003 1636), du 30 juin 2003 (RO 2003 2178),
-du 29 juillet 2003 (RO 2003 2573), du 31 juillet 2003 (RO 2003 2674) et du 29 août 2003
-(RO 2003 3367).
+Mise à jour selon le ch. I des O du DFF du 29 sept. 1999 (RO 1999 2706),
+du 30 nov. 1999 (RO 1999 3550), le ch. II de l’O du DFF du 10 déc. 1999
+(RO 2000 209), le ch. I des O du DFF du 19 janv. 2000 (RO 2000 321), du 30 mars 2000
+(RO 2000 1016), du 7 avril 2000 (RO 2000 1133), du 24 mai 2000 (RO 2000 1432),
+du 29 juin 2000 (RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000
+(RO 2000 2533), le ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O du
+DFF du 8 janv. 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070),
+du 25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001
+(RO 2001 1974), du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448),
+du 29 oct. 2001 (RO 2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001
+(RO 2001 3077), du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327),
+du 27 mars 2002 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002
+(RO 2002 1473 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002
+(RO 2002 1927), du 20 août 2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000),
+du 30 sept. 2002 (RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002
+(RO 2003 135), du 28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194),
+du 30 mai 2003 (RO 2003 1559), du 5 juin 2003 (RO 2003 1636), du 30 juin 2003
+(RO 2003 2178), du 29 juillet 2003 (RO 2003 2573), du 31 juillet 2003 (RO 2003 2674),
+du 27 août 2003 (RO 2003 3241), du 29 août 2003 (RO 2003 3367) et du 26 sept. 2003
+(RO 2003 3519).
 
 3
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
-Emploi
+0208.
 
+Viandes et abats comestibles de lapins
+10 00 ou de lièvres ou de gibier, congelés
+90 10
 0404.
-
 Lactosérum en poudre, déminéralisé
-
-pour la fabrication de
-denrées alimentaires ou
-comme aliment de
-complément pour les
-jeunes animaux
-pour la fabrication de
-produits pharmaceutiques
-œufs de transformation
-destinés à l’industrie
-alimentaire
-œufs de transformation
-destinés à l’industrie
-alimentaire, pour la production de jaunes
-d’œufs liquides entrant
-dans la fabrication de
-produits du numéro de
-tarif 2103.9000
-pour la fabrication de
-produits du numéro de
-tarif 2103.9000
-pour la fabrication de
-fourrages pour animaux
-autres que de rentea
-pour la fabrication de
-succédanés du café
-pour la fabrication de
-confitures
-pour la mise en œuvre
-
 10 00
 
 0405.
@@ -311,13 +276,50 @@ Figues sèches
 
 Oranges amères, non enveloppées, en
 10 00 chargements à découvert
-0811.
 Fruits, non cuits ou cuits à l’eau ou à la
+0811.
 *10 00 vapeur, congelés, non additionnés de
 *20 90 sucre ou d’autres édulcorants, en gros
 *90 10
 a
 
+pour la fabrication de
+fourrages pour animaux
+autres que de rentea
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
+pour la fabrication de
+produits pharmaceutiques
+œufs de transformation
+destinés à l’industrie
+alimentaire
+œufs de transformation
+destinés à l’industrie
+alimentaire, pour la production de jaunes
+d’œufs liquides entrant
+dans la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour la fabrication de
+fourrages pour animaux
+autres que de rentea
+pour la fabrication de
+succédanés du café
+pour la fabrication de
+confitures
+pour la mise en œuvre
+
+Taux du droit
+Fr. par 100
+kg brut
+
+—.10
 50.—
 
 20.––
@@ -339,9 +341,7 @@ porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
 
 4
 
-Taux du droit
-Fr. par 100
-kg brut
+Emploi
 
 Remarques
 
@@ -870,13 +870,14 @@ humaine, mais pas pour
 dégraissage partiel
 pour dégraissage partiel
 pour l’alimentation
+humaine
 
 4.00
 
 40.—
 
 10.—
-18.—
+15.60
 
 10.—
 10.—
@@ -935,8 +936,13 @@ Graines de tournesol
 
 Emploi
 
-humaine
+Taux du droit
+Fr. par 100
+kg brut
+
 pour usages techniques
+
+10.—
 
 pour l’alimentation
 humaine sans résidus
@@ -944,6 +950,9 @@ pour l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
+
+1.50
+
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
@@ -977,13 +986,6 @@ et la fabrication de
 produits du numéro de
 tarif 2103.9000
 
-Taux du droit
-Fr. par 100
-kg brut
-
-10.—
-
-1.50
 10.—
 
 1.50
@@ -2331,6 +2333,13 @@ Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pi
 Etoffes pour cardes, avec intercalation
 10 00 ou recouvrement de caoutchouc ou de
 matières similaires
+6210
+Vêtements en nontissés de
+10 00 polypropylène, à usage unique
+6307
+Autres articles confectionnés
+90 99 en nontissés de polypropylène,
+à usage unique
 6309.
 Articles de friperie en matières textiles,
 00 00 portant des traces appréciables d’usage
@@ -2356,6 +2365,17 @@ garnitures de cardes
 
 38.—
 
+pour utilisation dans les
+hôpitaux et cliniques
+pour utilisation dans les
+hôpitaux et cliniques
+
+40.––
+
+5. —
+
+40.––
+
 pour l’effilochage ou la
 fabrication de chiffons
 
@@ -2364,14 +2384,8 @@ fabrication de chiffons
 pour la fabrication de
 patins à glace ou à
 roulettes
-7019.
-Sacs-filtres en nontissé de polyester avec pour la fabrication de
-90 90 couches intermédiaires en fibres de verre filtres
-
-5. —
 
 48.—
-27.—
 
 21
 
@@ -2379,12 +2393,15 @@ Sacs-filtres en nontissé de polyester avec pour la fabrication de
 
 No du tarif
 
-7204.
+7019.
 
 Bases de la perception des droits
 
 Désignation de la marchandise
 
+Sacs-filtres en nontissé de polyester avec
+90 90 couches intermédiaires en fibres de verre
+7204.
 Véhicules automobiles, usagés, en fer
 49 00 ou en acier
 7225.
@@ -2405,25 +2422,26 @@ Fils en aluminium
 
 Emploi
 
-Taux du droit
-Fr. par 100
-kg brut
-
+pour la fabrication de
+filtres
 pour découpage au
 shredder
 construction de parties
 électriques de machines
 et d’appareils
 
-exempt
-
 pour matriçage, laminage ou étirage
 pour l’étirage et pour
 la mise en oeuvre
 industrielle
 
-10.—
+Taux du droit
+Fr. par 100
+kg brut
 
+27.—
+exempt
 —.20
 
+10.—
 —.60
