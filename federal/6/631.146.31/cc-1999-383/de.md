@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040501-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 11. Mai 2004)
+vom 20. September 1999 (Stand am 22. Juni 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -217,9 +217,9 @@ brutto
 
 —.10
 
-Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt
-durch Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004
-(AS 2004 1841) und vom 30. April 2004 (AS 2004 2351).
+Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
+Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
+1841), vom 30. April 2004 (AS 2004 2351) und vom 28. Mai 2004 (AS 2004 2965).
 
 3
 
@@ -450,7 +450,7 @@ Stärke
 
 20.—
 
-17.––
+19.––
 2.—
 –.10
 
@@ -462,7 +462,7 @@ zu Futterzwecken in
 Biobetrieben
 zu Grünschnittzwecken
 
-17.––
+19.––
 
 zur Herstellung von
 Kaffeesurrogaten
@@ -608,7 +608,7 @@ brutto
 —.60
 
 40.—
-19.––
+21.––
 
 10.—
 40.—
@@ -846,7 +846,7 @@ Ernährung
 10.—
 10.—
 
-19.20
+20.40
 —.60
 
 10.—
@@ -948,7 +948,7 @@ Nahrungsmitteln mit
 Futtermittelanfall
 
 10.—
-15.60
+18.00
 10.—
 10.—
 10.—
