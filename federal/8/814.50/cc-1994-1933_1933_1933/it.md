@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Legge del 22 marzo 1991 sulla radioprotezione (LRaP)"
 short: "LRaP"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20030201-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radioprotezione
 814.50
 
 (LRaP)
-del 22 marzo 1991 (Stato 28 gennaio 2003)
+del 22 marzo 1991 (Stato 22 luglio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24quinquies, 24septies, 27sexies, 64 e 64bis della Costituzione federale1,2
@@ -33,23 +33,26 @@ Art. 2
 
 Campo d’applicazione
 
-1 La presente legge è applicabile a tutte le attività, le installazioni, gli eventi e le si-
+1 La presente legge è applicabile a tutte le attività, le installazioni, gli eventi e le
 
-tuazioni che possono implicare un pericolo da radiazioni ionizzanti, in particolare:
+situazioni che possono implicare un pericolo da radiazioni ionizzanti, in particolare:
 a.
 
 alla manipolazione di sostanze radioattive, di impianti, apparecchi e oggetti
-che contengono sostanze radioattive o che possono emanare radiazioni ionizzanti;
+che contengono sostanze radioattive o che possono emanare radiazioni
+ionizzanti;
 
 b.
 
 agli eventi che possono provocare una aumento della radioattività dell’ambiente.
 
 2 Per manipolazione si intendono la produzione, la fabbricazione, la lavorazione, la
-commercializzazione, il montaggio, l’utilizzazione, il deposito, il trasporto, l’eliminazione, l’importazione, l’esportazione, il transito e qualsiasi altra forma di consegna.
-3 Gli articoli da 28 a 38 non sono applicabili alle attività sottoposte a licenza se-
 
-condo la legge federale del 23 dicembre 19594 sull’uso pacifico dell’energia nucleare (legge sull’energia nucleare).
+commercializzazione, il montaggio, l’utilizzazione, il deposito, il trasporto, l’eliminazione, l’importazione, l’esportazione, il transito e qualsiasi altra forma di consegna.
+3 Gli articoli da 28 a 38 non sono applicabili alle attività sottoposte a licenza secondo
+
+la legge federale del 23 dicembre 19594 sull’uso pacifico dell’energia nucleare
+(legge sull’energia nucleare).
 
 RU 1994 1933
 1
@@ -97,8 +100,8 @@ Art. 4
 
 Principio di causalità
 
-Le spese dei provvedimenti presi secondo la presente legge sono addossate a chi ne
-è la causa.
+Le spese dei provvedimenti presi secondo la presente legge sono addossate a chi ne è
+la causa.
 Art. 5
 
 Ricerca, sviluppo, formazione
@@ -124,22 +127,30 @@ Art. 6
 
 Qualificazione tecnica
 
-1 Le attività che possono implicare un pericolo da radiazioni ionizzanti devono es-
+1 Le
 
-sere affidate soltanto a persone tecnicamente qualificate.
+attività che possono implicare un pericolo da radiazioni ionizzanti devono
+essere affidate soltanto a persone tecnicamente qualificate.
+
 2 Il Consiglio federale stabilisce le esigenze inerenti alla qualificazione tecnica.
+
+5
+6
+
+2
+
+RS 732.01
+RS 732.44
+
+814.50
+
+LF
 
 Art. 7
 
 Commissioni
 
 1 Il Consiglio federale istituisce le commissioni consultive seguenti:
-
-5
-6
-7
-
-2
 
 a.
 
@@ -148,16 +159,6 @@ Commissione della radioprotezione e di sorveglianza della radioattività;
 b.
 
 Commissione di protezione nucleare e chimica.7
-
-RS 732.01
-RS 732.44
-Nuovo testo giusta il n. II 9 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
-
-814.50
-
-LF
 
 2 Esso ne determina i compiti.
 
@@ -181,7 +182,8 @@ Art. 10
 Valori limite di dose
 
 Secondo lo stato della scienza, il Consiglio federale stabilisce limiti all’esposizione
-alle radiazioni (valori limite di dose) per le persone che, professionalmente o per altre circostanze, possono essere esposte a una radiazione accresciuta e controllabile
+alle radiazioni (valori limite di dose) per le persone che, professionalmente o per
+altre circostanze, possono essere esposte a una radiazione accresciuta e controllabile
 rispetto al resto della popolazione (persone esposte a radiazioni).
 
 Sezione 2: Protezione delle persone esposte a radiazioni
@@ -198,6 +200,19 @@ Misurazione della dose di radiazione
 1 Per le persone esposte a radiazioni la dose di radiazione deve essere accertata con
 
 un metodo appropriato.
+
+7
+
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
+
+3
+
+814.50
+
+Radioprotezione
+
 2 Il Consiglio federale disciplina l’accertamento della dose di radiazione. Esso stabi-
 
 lisce in particolare:
@@ -217,15 +232,10 @@ individuale;
 d.
 
 il termine durante il quale devono essere conservati i risultati della dosimetria individuale.
-3
-
-814.50
-
-Radioprotezione
 
 3 Se è prescritta una dosimetria, le persone esposte a radiazioni devono sottoporvisi.
-Esse saranno informate dei risultati del controllo.
 
+Esse saranno informate dei risultati del controllo.
 Art. 13
 
 Provvedimenti medici applicabili alle persone professionalmente
@@ -233,15 +243,14 @@ esposte a radiazioni
 
 1 I lavoratori professionalmente esposti a radiazioni, che sono assicurati obbligato-
 
-riamente, sottostanno ai provvedimenti medici per la prevenzione delle malattie
-professionali giusta gli articoli da 81 a 87 della legge federale sull’assicurazione
-contro gli infortuni del 20 marzo 19818.
+riamente, sottostanno ai provvedimenti medici per la prevenzione delle malattie professionali giusta gli articoli da 81 a 87 della legge federale sull’assicurazione contro
+gli infortuni del 20 marzo 19818.
 2 Il Consiglio federale può prescrivere tali provvedimenti anche per altre persone
 
 professionalmente esposte a radiazioni.
-3 Se è stato ordinato un controllo medico, le persone professionalmente esposte a ra-
+3 Se è stato ordinato un controllo medico, le persone professionalmente esposte a
 
-diazioni devono sottoporvisi.
+radiazioni devono sottoporvisi.
 Art. 14
 
 Comunicazione di dati medici
@@ -259,21 +268,11 @@ Applicazioni mediche di radiazioni
 1 Non sono stabiliti limiti di dose per il paziente nel caso di applicazione di raggi a
 
 scopi diagnostici o terapeutici.
-2 L’esposizione del paziente a radiazioni è lasciata al libero apprezzamento del re-
+2 L’esposizione
 
-sponsabile. Questi è nondimeno tenuto ad osservare i principi della radioprotezione
-di cui agli articoli 8 e 9.
+del paziente a radiazioni è lasciata al libero apprezzamento del
+responsabile. Questi è nondimeno tenuto ad osservare i principi della radioprotezione di cui agli articoli 8 e 9.
 3 Il Consiglio federale emana disposizioni sulla protezione dei pazienti.
-
-Art. 16
-
-Responsabilità delle imprese
-
-1 Il titolare della licenza o le persone che dirigono un’impresa sono responsabili del-
-
-l’osservanza delle prescrizioni sulla radioprotezione. A tal fine assumono un numero
-adeguato di periti ai quali conferiscono le competenze e i mezzi necessari.
-2 Tutte le persone occupate nell’impresa sono tenute a coadiuvare la direzione e i periti nell’applicazione dei provvedimenti di radioprotezione.
 
 8
 
@@ -284,6 +283,18 @@ RS 832.20
 814.50
 
 LF
+
+Art. 16
+
+Responsabilità delle imprese
+
+1 Il titolare della licenza o le persone che dirigono un’impresa sono responsabili del-
+
+l’osservanza delle prescrizioni sulla radioprotezione. A tal fine assumono un numero
+adeguato di periti ai quali conferiscono le competenze e i mezzi necessari.
+2 Tutte le persone occupate nell’impresa sono tenute a coadiuvare la direzione e i
+
+periti nell’applicazione dei provvedimenti di radioprotezione.
 
 Sezione 3:
 Sorveglianza dell’ambiente e protezione della popolazione in caso di
@@ -311,15 +322,15 @@ clidi nelle derrate alimentari.
 2 In tale ambito persegue la medesima protezione della salute come per altre sostan-
 
 ze cancerogene.
-3 In caso di pericolo da radioattività accresciuta, il Consiglio federale stabilisce va-
+3 In caso di pericolo da radioattività accresciuta, il Consiglio federale stabilisce
 
-lori limite adeguati all’evento.
+valori limite adeguati all’evento.
 4 Qualora i valori limite o i valori di tolleranza siano oltrepassati, occorre adottare
 
 misure secondo la legge del 9 ottobre 19929 sulle derrate alimentari.
-5 Sempreché il Consiglio federale non disponga altrimenti, l’esecuzione del con-
+5 Sempreché il Consiglio federale non disponga altrimenti, l’esecuzione del controllo
 
-trollo è disciplinata dalla legge sulle derrate alimentari.
+è disciplinata dalla legge sulle derrate alimentari.
 Art. 19
 
 Organizzazione d’intervento
@@ -329,6 +340,16 @@ Organizzazione d’intervento
 che possono provocare, per la popolazione, un pericolo dovuto a un aumento della
 radioattività.
 2 L’organizzazione d’intervento ha in particolare i compiti seguenti:
+
+9
+
+RS 817.0
+
+5
+
+814.50
+
+Radioprotezione
 
 a.
 
@@ -343,22 +364,9 @@ c.
 in caso di pericolo immediato, ordina i necessari provvedimenti d’urgenza e
 ne sorveglia l’esecuzione.
 
-3 Il Consiglio federale disciplina le modalità.
-
-Provvede affinché l’organizzazione
+3 Il Consiglio federale disciplina le modalità. Provvede affinché l’organizzazione
 
 d’intervento:
-
-9
-
-RS 817.0
-
-5
-
-814.50
-
-Radioprotezione
-
 a.
 
 informi i servizi competenti della Confederazione e dei Cantoni sul grado
@@ -406,10 +414,11 @@ c.
 l’equipaggiamento, l’istruzione e la copertura assicurativa delle persone
 incaricate di compiti speciali.
 
-3 Se il Consiglio federale e l’organizzazione d’intervento non sono in grado di ordinare i provvedimenti necessari, i governi cantonali oppure, nel caso d’urgenza, i servizi cantonali competenti prendono le disposizioni che si impongono. Se anche le
+3 Se il Consiglio federale e l’organizzazione d’intervento non sono in grado di ordi-
+
+nare i provvedimenti necessari, i governi cantonali oppure, nel caso d’urgenza, i servizi cantonali competenti prendono le disposizioni che si impongono. Se anche le
 autorità cantonali non sono in grado di provvedervi, i provvedimenti necessari sono
 presi dalle autorità comunali.
-
 Art. 21
 
 Esecuzione dei provvedimenti
@@ -421,9 +430,15 @@ ai Cantoni e ai Comuni, sempreché il Consiglio federale non ne attribuisca l’
 
 Consiglio federale può subordinarli all’organizzazione d’intervento oppure ordinare
 ad altri Cantoni di fornire i mezzi ancora disponibili.
-3 Per l’esecuzione di determinati provvedimenti, Confederazione, Cantoni e Comuni
-possono parimente far capo ad organizzazioni private.
+6
 
+814.50
+
+LF
+
+3 Per l’esecuzione di determinati provvedimenti, Confederazione, Cantoni e Comuni
+
+possono parimente far capo ad organizzazioni private.
 Art. 22
 
 Protezione in caso di emergenza
@@ -431,13 +446,6 @@ Protezione in caso di emergenza
 1 Le imprese, per le quali l’emissione di quantità pericolose di sostanze radioattive
 
 nell’ambiente non può essere esclusa, possono essere obbligate, nel corso del procedimento di licenza:
-
-6
-
-814.50
-
-LF
-
 a.
 
 a installare, a loro spese, un sistema d’allarme per la popolazione esposta al
@@ -492,6 +500,13 @@ minima possibile di scorie radioattive.
 
 nate all’interno del Paese. Il Consiglio federale stabilisce le condizioni alle quali può
 eccezionalmente essere rilasciato un permesso di esportazione.
+
+7
+
+814.50
+
+Radioprotezione
+
 4 Le scorie radioattive che non provengono dalla Svizzera possono essere importate
 
 per l’eliminazione soltanto se la Svizzera si è impegnata con un accordo di diritto
@@ -502,17 +517,11 @@ Manipolazione di scorie radioattive nell’impresa e scarico
 nell’ambiente
 
 1 Nell’impresa, le scorie radioattive devono essere trattate e depositate in modo che
+
 nell’ambiente giunga la minima quantità possibile di sostanze radioattive.
+2 Il Consiglio federale fissa le condizioni alle quali le scorie radioattive di debole
 
-7
-
-814.50
-
-Radioprotezione
-
-2 Il Consiglio federale fissa le condizioni alle quali le scorie radioattive di debole at-
-
-tività possono essere scaricate nell’ambiente.
+attività possono essere scaricate nell’ambiente.
 3 Le scorie radioattive che non possono essere scaricate nell’ambiente devono essere
 
 trattenute adeguatamente oppure racchiuse in luogo sicuro o, se del caso, solidificate, raccolte e depositate in un luogo approvato dall’autorità di sorveglianza, sino
@@ -521,9 +530,9 @@ Art. 27
 
 Fornitura ed eliminazione
 
-1 Chiunque produce scorie radioattive che non provengono dall’uso dell’energia nu-
+1 Chiunque produce scorie radioattive che non provengono dall’uso dell’energia
 
-cleare deve fornirle in un luogo designato dall’autorità competente.
+nucleare deve fornirle in un luogo designato dall’autorità competente.
 2 Egli assume le spese d’eliminazione.
 3 Il Consiglio federale disciplina la raccolta, il deposito e l’eliminazione delle scorie.
 4 Se la loro fornitura od eliminazione non è possibile immediatamente oppure è ina-
@@ -543,8 +552,7 @@ manipola sostanze radioattive o apparecchi e oggetti contenenti tali sostanze;
 
 b.
 
-fabbrica, smercia, installa o utilizza impianti ed apparecchi che possono
-emettere radiazioni ionizzanti;
+fabbrica, smercia, installa o utilizza impianti ed apparecchi che possono emettere radiazioni ionizzanti;
 
 c.
 
@@ -555,6 +563,9 @@ Art. 29
 Competenze del Consiglio federale
 
 Il Consiglio federale può:
+
+8
+
 a.
 
 sottoporre all’obbligo della licenza qualsiasi altra attività implicante una
@@ -562,8 +573,12 @@ messa in pericolo da radiazioni ionizzanti;
 
 b.
 
-esonerare dall’obbligo della licenza le attività di cui all’articolo 28 lettera a
-o b, se può essere escluso qualsiasi pericolo da radiazioni ionizzanti;
+esonerare dall’obbligo della licenza le attività di cui all’articolo 28 lettera a o
+b, se può essere escluso qualsiasi pericolo da radiazioni ionizzanti;
+
+814.50
+
+LF
 
 c.
 
@@ -575,13 +590,7 @@ Art. 30
 Autorità che rilasciano le licenze
 
 Le autorità che rilasciano le licenze sono l’Ufficio federale della sanità pubblica e,
-per le attività esercitate negli impianti nucleari e gli esperimenti con sostanze radio8
-
-814.50
-
-LF
-
-attive nell’ambito dei provvedimenti preparatori secondo l’articolo 10 capoverso 2
+per le attività esercitate negli impianti nucleari e gli esperimenti con sostanze radioattive nell’ambito dei provvedimenti preparatori secondo l’articolo 10 capoverso 2
 del decreto federale del 6 ottobre 197810 concernente la legge sull’energia nucleare,
 l’Ufficio federale dell’energia.
 Art. 31
@@ -613,7 +622,8 @@ tecnica per quanto concerne la radioprotezione;
 
 f.
 
-la radioprotezione secondo la presente legge e le disposizioni esecutive è garantita.
+la radioprotezione secondo la presente legge e le disposizioni esecutive è
+garantita.
 
 Art. 32
 
@@ -630,6 +640,9 @@ Art. 33
 Modificazione
 
 La licenza è modificata:
+
+10
+
 a.
 
 su domanda del titolare, se la modificazione proposta soddisfa le condizioni
@@ -639,6 +652,14 @@ b.
 
 d’ufficio, se lo esigono le modificazioni delle condizioni di fatto o di diritto
 secondo l’articolo 31.
+
+RS 732.01
+
+9
+
+814.50
+
+Radioprotezione
 
 Art. 34
 
@@ -656,16 +677,6 @@ un onere vincolato alla licenza oppure un provvedimento ordinato non sono
 rispettati nonostante diffida.
 
 2 La licenza diventa caduca se:
-
-10
-
-RS 732.01
-
-9
-
-814.50
-
-Radioprotezione
 
 a.
 
@@ -703,33 +714,27 @@ b.
 
 utilizzare sostanze radioattive supplementari o aumentare l’attività di sostanze radioattive autorizzate.
 
-2 Il titolare della licenza e le persone occupate nell’impresa devono informare l’autorità di sorveglianza e le persone che questa ha incaricato e accordare loro il diritto di
+2 Il titolare della licenza e le persone occupate nell’impresa devono informare l’auto-
+
+rità di sorveglianza e le persone che questa ha incaricato e accordare loro il diritto di
 esame dei documenti e di accesso all’impresa, in quanto necessario per l’esecuzione
 della sorveglianza.
-3 Se un’esposizione inammissibile a radiazioni è possibile o certa, il titolare della li-
+3 Se un’esposizione inammissibile a radiazioni è possibile o certa, il titolare della
 
-cenza o il perito devono informare immediatamente le autorità competenti.
+licenza o il perito devono informare immediatamente le autorità competenti.
 Art. 36
 
 Obbligo di tenere un registro
 
-1 Chiunque manipola sostanze radioattive o apparecchi e oggetti contenenti tali so-
+1 Chiunque
 
-stanze deve tenerne un registro.
+manipola sostanze radioattive o apparecchi e oggetti contenenti tali
+sostanze deve tenerne un registro.
+
 2 Deve regolarmente presentare un rapporto all’autorità di sorveglianza.
 3 Il Consiglio federale può prevedere deroghe all’obbligo di tenere un registro per le
 
 sostanze di debole radioattività.
-Art. 37
-
-Sorveglianza
-
-1 Il Consiglio federale designa le autorità di sorveglianza.
-2 L’autorità di sorveglianza emana le disposizioni che s’impongono. Se necessario,
-può prendere provvedimenti protettivi a spese del responsabile. Può, in particolare,
-ordinare la sospensione dell’esercizio oppure il sequestro di sostanze, apparecchi o
-oggetti pericolosi.
-3 Per l’esecuzione dei suoi controlli può ricorrere a terzi. Alla loro responsabilità penale e patrimoniale di quest’ultimi è applicabile la legge sulla responsabilità del 14
 
 10
 
@@ -737,7 +742,21 @@ oggetti pericolosi.
 
 LF
 
-marzo 195811. Riguardo all’obbligo del segreto e all’obbligo di deporre, i terzi sottostanno alle prescrizioni applicabili ai funzionari federali.
+Art. 37
+
+Sorveglianza
+
+1 Il Consiglio federale designa le autorità di sorveglianza.
+2 L’autorità di sorveglianza emana le disposizioni che s’impongono. Se necessario,
+
+può prendere provvedimenti protettivi a spese del responsabile. Può, in particolare,
+ordinare la sospensione dell’esercizio oppure il sequestro di sostanze, apparecchi o
+oggetti pericolosi.
+3 Per l’esecuzione dei suoi controlli può ricorrere a terzi. Alla loro responsabilità
+
+penale e patrimoniale di quest’ultimi è applicabile la legge sulla responsabilità del
+14 marzo 195811. Riguardo all’obbligo del segreto e all’obbligo di deporre, i terzi
+sottostanno alle prescrizioni applicabili ai funzionari federali.
 Art. 38
 
 Eliminazione di fonti di pericolo
@@ -755,13 +774,14 @@ b.
 trasferire a un altro titolare di licenza gli impianti e gli apparecchi che possono emanare radiazioni ionizzanti oppure porli in uno stato tale da impedire
 una messa in servizio non autorizzata.
 
-2 Se necessario, la Confederazione ritira o confisca le sostanze, gli impianti, gli ap-
-
-parecchi o gli oggetti ed elimina le fonti di pericolo a spese del titolare.
+2 Se necessario, la Confederazione ritira o confisca le sostanze, gli impianti, gli
+apparecchi o gli oggetti ed elimina le fonti di pericolo a spese del titolare.
 3 L’autorità che ha rilasciato la licenza decide se i locali comprendenti zone conta-
 
 minate o attivate e i dintorni di tali locali possono essere utilizzati ad altri scopi.
-4 L’autorità che ha rilasciato la licenza accerta mediante decisione che le fonti di pericolo sono state eliminate correttamente.
+4 L’autorità che ha rilasciato la licenza accerta mediante decisione che le fonti di
+
+pericolo sono state eliminate correttamente.
 
 Capitolo 4: Responsabilità civile12
 Art. 39
@@ -773,26 +793,17 @@ Responsabilità civile
 zioni ionizzanti risponde dei danni che ne risultano, a meno che non provi di aver
 preso tutte le precauzioni per evitare il danno.
 2 Se vi sono più responsabili, essi rispondono solidalmente.
-3 Per i danni nucleari provocati da centrali nucleari o da trasporti di materiali nu-
+3 Per i danni nucleari provocati da centrali nucleari o da trasporti di materiali nuclea-
 
-cleari è fatta salva la legge del 18 marzo 198313 sulla responsabilità civile in materia
+ri è fatta salva la legge del 18 marzo 198313 sulla responsabilità civile in materia
 nucleare.
-Art. 40
-
-Prescrizione delle pretese di responsabilità civile
-
-Le pretese di responsabilità civile o di risarcimento di danni causati da radiazioni
-ionizzanti e non rientranti nell’ambito della legge del 18 marzo 198314 sulla responsabilità civile in materia nucleare si prescrivono in tre anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona civilmente responsabile, al
-più tardi però in 30 anni dalla fine dell’evento dannoso.
 
 11
 12
 13
-14
 
 RS 170.32
 Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-RS 732.44
 RS 732.44
 
 11
@@ -800,6 +811,14 @@ RS 732.44
 814.50
 
 Radioprotezione
+
+Art. 40
+
+Prescrizione delle pretese di responsabilità civile
+
+Le pretese di responsabilità civile o di risarcimento di danni causati da radiazioni
+ionizzanti e non rientranti nell’ambito della legge del 18 marzo 198314 sulla responsabilità civile in materia nucleare si prescrivono in tre anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona civilmente responsabile, al
+più tardi però in 30 anni dalla fine dell’evento dannoso.
 
 Capitolo 5: Procedura, protezione giuridica ed emolumenti
 Art. 41
@@ -824,7 +843,8 @@ l’esercizio della sorveglianza e l’esecuzione dei controlli;
 
 c.
 
-la raccolta, il condizionamento, il deposito e l’eliminazione delle scorie radioattive.
+la raccolta, il condizionamento, il deposito e l’eliminazione delle scorie
+radioattive.
 
 Capitolo 6: Disposizioni penali
 Art. 43
@@ -835,7 +855,8 @@ Delitti
 
 a.
 
-elimina o scarica nell’ambiente, in modo non conforme alle prescrizioni, sostanze radioattive;
+elimina o scarica nell’ambiente, in modo non conforme alle prescrizioni,
+sostanze radioattive;
 
 b.
 
@@ -845,16 +866,26 @@ espone altri a una radiazione manifestamente ingiustificata,
 2 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 
 della multa.
+
+14
+15
+16
+
+12
+
+RS 732.44
+RS 172.021
+RS 173.110
+
+814.50
+
+LF
+
 Art. 44
 
 Contravvenzioni
 
 1 Chiunque, intenzionalmente o per negligenza:
-
-15
-16
-
-12
 
 a.
 
@@ -878,17 +909,11 @@ e.
 non adempie il suo dovere di fornire scorie radioattive o di eliminare le fonti
 di pericolo;
 
-RS 172.021
-RS 173.110
-
-814.50
-
-LF
-
 f.
 
 contravviene a una prescrizione esecutiva la cui violazione è stata dichiarata
-punibile, oppure a una decisione notificatagli con la comminatoria della pena prevista nel presente articolo,
+punibile, oppure a una decisione notificatagli con la comminatoria della pena
+prevista nel presente articolo,
 
 è punito con l’arresto o con la multa.
 2 Il Consiglio federale può prevedere l’arresto o la multa sino a 20 000 franchi per le
@@ -899,9 +924,9 @@ Art. 45
 
 Applicazione del diritto penale amministrativo
 
-1 Sono applicabili le disposizioni speciali della legge federale sul diritto penale am-
+1 Sono applicabili le disposizioni speciali della legge federale sul diritto penale
 
-ministrativo del 22 marzo 197417 (art. 14–18).
+amministrativo del 22 marzo 197417 (art. 14–18).
 2 Alle infrazioni secondo l’articolo 43 sono applicabili gli articoli 6 e 7 della legge
 
 federale sul diritto penale amministrativo del 22 marzo 1974.
@@ -909,13 +934,28 @@ Art. 46
 
 Procedura e competenza
 
-1 I delitti di cui all’articolo 43 sono sottoposti alla giurisdizione del Tribunale fede-
+1 I delitti di cui all’articolo 43 sono sottoposti alla giurisdizione del Tribunale penale
 
-rale.
+federale.18
 2 Le infrazioni di cui agli articoli 44 e 45 capoverso 1 sono perseguite e giudicate
 
 dall’autorità che ha rilasciato la licenza o dall’autorità di sorveglianza. Alla procedura è applicabile la legge federale sul diritto penale amministrativo del 22 marzo
-197418 .
+197419.
+
+17
+18
+19
+
+RS 313.0
+Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+RS 313.0
+
+13
+
+814.50
+
+Radioprotezione
 
 Capitolo 7: Disposizioni finali
 Art. 47
@@ -931,52 +971,29 @@ Art. 48
 
 Modificazione del diritto vigente
 
-1. La legge del 23 dicembre 195919 sull’energia nucleare è modificata come
+1. La legge del 23 dicembre 195920 sull’energia nucleare è modificata come
 segue:
 Titolo
-...20
-
-17
-18
-19
-20
-
-RS 313.0
-RS 313.0
-RS 732.0
-Testo inserito nella L menzionata.
-
-13
-
-814.50
-
-Radioprotezione
-
-Art. 2 cpv. 1
 ...21
+Art. 2 cpv. 1
+...22
 Capo terzo (art. 10 e 11)
 Abrogato
 Art. 38
-...22
-2. La legge del 7 ottobre 198323 sulla protezione dell’ambiente è modificata come
-segue:
+...23
+2. La legge del 7 ottobre 198324 sulla protezione dell’ambiente è modificata
+come segue:
 Art. 3 cpv. 2
 (Concerne solo il testo francese)
 Art. 49
 
 Disposizione transitoria
 
-I termini di prescrizione secondo l’articolo 40 sono applicabili alle pretese in materia di responsabilità civile sorte prima, ma non ancora prescritte all’atto dell’entrata
-in vigore della presente legge.
-Art. 50
+I termini di prescrizione secondo l’articolo 40 sono applicabili alle pretese in materia
+di responsabilità civile sorte prima, ma non ancora prescritte all’atto dell’entrata in
+vigore della presente legge.
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° ottobre 199424
-
+20
 21
 22
 23
@@ -984,7 +1001,33 @@ Data dell’entrata in vigore: 1° ottobre 199424
 
 14
 
+RS 732.0
+Testo inserito nella L menzionata.
 Testo inserito nella L menzionata.
 Testo inserito nella L menzionata.
 RS 814.01
+
+814.50
+
+LF
+
+Art. 50
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° ottobre 199425
+
+25
+
 DCF del 22 giu. 1994 (RU 1994 1946).
+
+15
+
+814.50
+
+16
+
+Radioprotezione
