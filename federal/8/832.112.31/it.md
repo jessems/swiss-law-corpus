@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ obbligatoria delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)
-del 29 settembre 1995 (Stato 28 dicembre 2001)
+del 29 settembre 1995 (Stato 2 luglio 2002)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
@@ -90,9 +90,9 @@ c.
 
 in seguito, una seduta di un’ora ogni due settimane.
 
-2 Affinché, dopo una cura equivalente a 60 sedute di un’ora in un periodo di due
+2 Affinché, dopo una cura equivalente a 60 sedute di un’ora in un periodo di due an-
 
-anni, la cura continui ad essere rimunerata, il medico curante deve trasmettere al medico di fiducia dell’assicuratore una proposta debitamente motivata.
+ni, la cura continui ad essere rimunerata, il medico curante deve trasmettere al medico di fiducia dell’assicuratore una proposta debitamente motivata.
 3 Il medico di fiducia propone all’assicuratore se e in quale misura la psicoterapia
 può essere continuata a carico dell’assicurazione. Se la cura è continuata, il medico
 curante deve trasmettere al medico di fiducia, almeno una volta all’anno, un rapporto
@@ -372,8 +372,7 @@ Prescrizione o mandato medico, valutazione dei bisogni
 
 1 La prescrizione o il mandato medico delle prestazioni degli infermieri o delle orga-
 
-nizzazioni di cure e d’aiuto a domicilio vanno definiti in base alla valutazione dei
-bisogni e del piano comune dei provvedimenti necessari.
+nizzazioni di cure e d’aiuto a domicilio vanno definiti in base alla valutazione dei bisogni e del piano comune dei provvedimenti necessari.
 2 La valutazione dei bisogni comprende l’analisi dello stato generale del paziente,
 
 dell’ambiente in cui vive, delle cure e dell’assistenza necessarie.
@@ -579,8 +578,7 @@ allergie alimentari o reazioni allergiche dovute all’alimentazione.
 
 dal medico curante. La prescrizione medica può essere rinnovata se sono necessarie
 ulteriori consultazioni.
-3 Affinché la cura continui ad essere rimunerata dopo 12 consultazioni, il medico
-curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il
+3 Affinché la cura continui ad essere rimunerata dopo 12 consultazioni, il medico curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il
 medico di fiducia propone all’assicuratore se e in quale misura la consulenza nutrizionale può essere continuata a carico dell’assicurazione.
 
 Sezione 3b:24 Consulenza ai diabetici
@@ -602,8 +600,7 @@ infermieri (ASI).
 2 La consulenza ai diabetici comprende i consigli e l’istruzione attinenti all’ambito
 delle cure (Diabetes mellitus).
 3 L’assicurazione assume al massimo i costi di dieci sedute per prescrizione medica.
-La prescrizione medica può essere rinnovata se sono necessarie ulteriori sedute.
-Sono assunti al massimo i costi di venti sedute l’anno.
+La prescrizione medica può essere rinnovata se sono necessarie ulteriori sedute. Sono assunti al massimo i costi di venti sedute l’anno.
 4 I dietisti (art. 50a OAMal) che operano in centri di consulenza dell’Associazione
 svizzera per il diabete possono effettuare le prestazioni di cui all’articolo 9b capoverso 1 lettera a e capoversi 2 e 3.
 
@@ -742,8 +739,7 @@ routine», stato dicembre 1997, curato
 dall’Ufficio federale della sanità
 pubblica (UFSP) e la Commissione
 svizzera per le vaccinazioni
-Per i fanciulli fino a cinque anni, secondo il «Piano di vaccinazione di
-routine», stato dicembre 1997, curato
+Per i fanciulli fino a cinque anni, secondo il «Piano di vaccinazione di routine», stato dicembre 1997, curato
 dall’Ufficio federale della sanità pubblica (UFSP) e la Commissione svizzera
 per le vaccinazioni
 
@@ -809,13 +805,10 @@ pneumococchi
 1. Con il vaccino polisaccaridico:
 adulti e fanciulli di oltre due anni con
 una malattia cronica grave, stato di
-deficienza immunitaria, diabete
-mellito, fistola di liquido cefalorachidico, asplenia funzionale o
+deficienza immunitaria, diabete mellito, fistola di liquido cefalorachidico, asplenia funzionale o
 anatomica o prima di una splenectomia.
 2. Con vaccino coniugato:
-fanciulli di età inferiore ai cinque
-anni secondo le raccomandazioni
-stabilite nel 2001 dalla Commissione
+fanciulli di età inferiore ai cinque anni secondo le raccomandazioni stabilite nel 2001 dalla Commissione
 svizzera per le vaccinazioni (Bollettino dell’UFSP 29/2001).
 
 Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 2001 (RU 2001 2150).
@@ -840,8 +833,7 @@ Esame della pelle
 o.34 Mammografia
 
 1. Mammografia diagnostica:
-in caso di cancro del seno della
-madre, della figlia o della sorella.
+in caso di cancro del seno della madre, della figlia o della sorella.
 Secondo la valutazione clinica, fino
 ad un esame preventivo l’anno. Un
 approfondito colloquio con spiegazioni e consulenza che va autenticato
@@ -1076,9 +1068,7 @@ Art. 17
 
 Malattie dell’apparato masticatorio
 
-L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie
-gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal46). La
-condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
+L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal46). La condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
 
 46
 
@@ -1530,8 +1520,7 @@ Assicurazione contro le malattie
 Sezione 2: Elenco dei medicamenti con tariffa
 Art. 2965
 1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal66 è parte
-integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di
-Elenco dei medicamenti con tariffa (abbreviato «EMT»).
+integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di Elenco dei medicamenti con tariffa (abbreviato «EMT»).
 2 L’elenco dei medicamenti con tariffa non viene pubblicato né nella Raccolta ufficiale delle leggi federali né nella Raccolta sistematica del diritto federale. Esso è
 diffuso di regola ogni anno ed è ottenibile presso l’EDMZ, 3003 Berna.
 
@@ -2125,12 +2114,10 @@ sangue e sangue fresco; applicazione di
 una valvola cardiaca artificiale, compresa la protesi; applicazione del «Pacemaker», compreso l’apparecchio.
 Tutti i pazienti previsti per
 un’operazione di bypass.
-Particolari vantaggi possono essere
-ottenuti nei seguenti casi:
+Particolari vantaggi possono essere ottenuti nei seguenti casi:
 – aorta gravemente calcificata;
 – insufficienza renale;
-– sindrome respiratorie ostruttive
-croniche;
+– sindrome respiratorie ostruttive croniche;
 – età avanzata (oltre i 70–75 anni).
 Controindicazioni:
 – vasi sanguigni profondi intramiocardici e vasi gravemente calcificati o
@@ -2367,14 +2354,10 @@ No
 con iniezione intraarticolare di un lubrificante artificiale
 Terapia dell’artrosi
 No
-con iniezione intraarticolare di teflon o
-silicone come «lubrificante»
+con iniezione intraarticolare di teflon o silicone come «lubrificante»
 Terapia dell’artrosi
 No
-con iniezione di
-soluzione mista
-contenente olio allo
-iodoformio
+con iniezione di soluzione mista contenente olio allo iodoformio
 
 1.1.2001
 fino al
@@ -2406,8 +2389,7 @@ Viscosupplementazione con iniezione di
 ilanenina per la cura
 della gonartrosi
 Protezione delle anche
-per prevenire le fratture del collo del
-femore
+per prevenire le fratture del collo del femore
 Osteochondrale
 Mosaicplasty per
 coprire lesioni del
@@ -2415,9 +2397,7 @@ tessuto osseo e cartilagineo
 Trapianto autologo di
 chondrociti
 
-No, in
-corso di
-valutazione
+No, in corso di valutazione
 
 1.1.1997/
 1.1. 2000/
@@ -2519,8 +2499,7 @@ a partire dal
 Terapia al laser dei
 tumori vescicali o del
 pene
-Embolizzazione
-terapeutica della varicocele testicolare
+Embolizzazione terapeutica della varicocele testicolare
 – mediante sclerotizzazione o applicazione di coils
 – mediante balloons
 o microcoils
@@ -2646,12 +2625,9 @@ Provvedimento
 
 Rimunerazione obbligatoria
 
-– con iniezioni di
-coriogonadotropina
-Emodialisi («Rene
-artificiale»)
-Emodialisi a
-domicilio
+– con iniezioni di coriogonadotropina
+Emodialisi («Rene artificiale»)
+Emodialisi a domicilio
 Dialisi peritoneale
 Nutrizione enterica a
 domicilio
@@ -2709,11 +2685,8 @@ a partire dal
 1.3.1995
 1.3.1995
 
-Rimunerazione delle spese di
-noleggio della pompa alle seguenti
-condizioni:
-– il paziente soffre di diabete
-estremamente labile;
+Rimunerazione delle spese di noleggio della pompa alle seguenti condizioni:
+– il paziente soffre di diabete estremamente labile;
 – l’affezione non può essere stabilizzata in modo soddisfacente nemmeno mediante iniezioni multiple;
 – l’indicazione della terapia con la
 pompa e l’assistenza del paziente è
@@ -2738,8 +2711,7 @@ in particolare in caso di:
 – sindrome di Goodpasture
 – sindrome di Guillain-Barré
 – avvelenamenti acuti
-– ipercolesterolemia familiare
-omozigota.
+– ipercolesterolemia familiare omozigota.
 In caso di ipercolesterolemia familiare
 omozigota.
 In caso di ipercolesterolemia familiare
@@ -2805,15 +2777,13 @@ tazione
 – sarcoma dei tessuti molli e tumore di
 Wilms
 – rabdomiosarcoma
-– carcinoma bronchiale a piccole
-cellule
+– carcinoma bronchiale a piccole cellule
 – tumore solido raro del bambino
 No
 In caso di:
 – recidiva di leucemia mieloide acuta
 – recidiva di leucemia linfatica acuta
-– carcinoma del seno con metastasi
-ossee avanzate
+– carcinoma del seno con metastasi ossee avanzate
 – malattie congenite
 No, in va- In caso di malattie auto-immuni.
 lutazione
@@ -2824,8 +2794,7 @@ In caso di:
 – leucemia mieloide cronica
 – sindrome mielodisplastica
 – anemia aplastica
-– deficienze immunitarie e Inborn
-errors
+– deficienze immunitarie e Inborn errors
 – talassemia e anemia drepanocitica
 (donatore: fratello o sorella con
 identico HLA)
@@ -2882,9 +2851,7 @@ No, in va- In caso di:
 lutazione – malattie auto-immuni
 – carcinoma del seno.
 Sì
-Calcoli biliari intraepatici; calcoli
-biliari extraepatici nella regione del
-pancreas e del coledoco.
+Calcoli biliari intraepatici; calcoli biliari extraepatici nella regione del pancreas e del coledoco.
 Litotripsia dei calcoli della cistifellea,
 se il paziente non è operabile (esclusa
 anche la colecistectomia laparoscopica).
@@ -3004,8 +2971,7 @@ No
 ossigeno
 Pressomassaggio
 Sì
-sequenziale
-peristaltico
+sequenziale peristaltico
 Registrazione delSì
 Sono da prendere in considerazione,
 l’ECG per telemetria
@@ -3061,9 +3027,7 @@ Decisione
 valida
 a partire dal
 
-Riabilitazione di
-pazienti affetti da
-malattie cardiovascolari
+Riabilitazione di pazienti affetti da malattie cardiovascolari
 
 Sì
 
@@ -3088,8 +3052,7 @@ dal Gruppo di lavoro per la riabilitazione cardiaca, della Società svizzera di
 cardiologia.
 La riabilitazione stazionaria è segnatamente indicata in caso di:
 – accresciuto rischio cardiaco
-– diminuzione della funzione del
-miocardio
+– diminuzione della funzione del miocardio
 – comorbidità (diabetes mellitus,
 COPD, ecc.)
 La durata del programma di riabilitazione è di 2 a 6 mesi a seconda dell’intensità del trattamento richiesto.
@@ -3103,9 +3066,7 @@ complessi.
 
 Applicazione di un
 defibrillatore
-PTCA mediante
-pompa-pallone
-intraaortale
+PTCA mediante pompa-pallone intraaortale
 Rivascolarizzazione
 transmiocardica per
 laser
@@ -3127,12 +3088,9 @@ Neurologia, inclusa la terapia del dolore
 Massaggi in caso di
 Sì
 paralisi consecutiva
-ad affezioni del
-sistema nervoso
-centrale
-Potenziali evocati
-Sì
-visuali nell’ambito di
+ad affezioni del sistema nervoso centrale
+Potenziali evocati viSì
+suali nell’ambito di
 esami neurologici
 speciali
 
@@ -3170,8 +3128,7 @@ Sì
 1.3.1995
 
 Elettrostimolazione
-delle strutture
-cerebrali profonde
+delle strutture cerebrali profonde
 mediante applicazione
 di un sistema di
 neurostimolazione
@@ -3345,8 +3302,7 @@ valida
 a partire dal
 
 Chirurgia palliativa
-dell’epilessia
-mediante:
+dell’epilessia mediante:
 – commisurotomia
 – amigdaloippocampoectomia selettiva
 – operazione subappiale multipla
@@ -3388,8 +3344,7 @@ No
 Spondilodesi tramite
 gabbie intersomatiche
 
-Cura dei dolori delle articolazioni
-intervertebrali lombari
+Cura dei dolori delle articolazioni intervertebrali lombari
 Sì, in valu- – Instabilità degenerativa della colonna
 tazione
 vertebrale con ernia discale, recidiva
@@ -3582,8 +3537,7 @@ Test di Papanicolau
 per la diagnosi precoce del cancro del
 collo dell’utero
 (art. 12 lett. c Opre)
-Citologia in strati
-sottili per la diagnosi
+Citologia in strati sottili per la diagnosi
 precoce del cancro del
 collo dell’utero
 (art. 12 lett. c Opre)
@@ -3612,27 +3566,21 @@ sino al
 Pediatria, Psichiatria infantile
 Terapia del gioco e
 Sì
-Praticata dal medico o sotto la sua
-della pittura per
-sorveglianza diretta.
-fanciulli
+Praticata dal medico o sotto la sua sordella pittura per fanveglianza diretta.
+ciulli
 Terapia dell’enuresi
 Sì
 Dai 5 anni compiuti.
-con apparecchio
-avvertitore
+con apparecchio avvertitore
 Elettrostimolazione
 Sì
-In caso di disturbi organici della
-della vescica
-minzione.
+In caso di disturbi organici della mindella vescica
+zione.
 Ginnastica di gruppo
 No
 per fanciulli obesi
-Monitoraggio della
-Sì
-In caso di lattanti a rischio, previa prerespirazione; monitoscrizione di un medico di un centro
-raggio della respiraregionale di diagnosi della morte imzione e della freprovvisa (SIDS).
+Monitoraggio della reSì
+In caso di lattanti a rischio, previa prespirazione; monitoscrizione di un medico di un centro reraggio della respiragionale di diagnosi della morte imzione e della freprovvisa (SIDS).
 quenza cardiaca
 5
 Dermatologia
@@ -3641,9 +3589,7 @@ Sì
 (PUVA) delle affezioni cutanee
 Fototerapia selettiva
 Sì
-agli ultravioletti
-(abbreviazione in
-tedesco: SUP)
+agli ultravioletti (abbreviazione in tedesco: SUP)
 Embolizzazione degli
 Sì
 emangiomi del viso
@@ -3676,8 +3622,7 @@ Provvedimento
 Terapia al laser in
 caso di:
 – naevus teleangiectaticus
-– condylomata
-acuminata
+– condylomata acuminata
 Terapia climatica al
 Mare Morto
 
@@ -3690,8 +3635,7 @@ della cornea con
 membrane amniotiche
 Terapia fotodinamica
 della degenerazione
-maculare con
-Verteporfin
+maculare con Verteporfin
 
 48
 
@@ -3827,8 +3771,7 @@ Rimunerazione obbligatoria
 Otorinolaringoiatria
 Logopedia
 Sì
-Nebulizzatore a
-ultrasuoni
+Nebulizzatore a ultrasuoni
 Terapia mediante un
 «orecchio elettronico»
 secondo il metodo
@@ -3839,8 +3782,7 @@ Terapia al laser in
 caso di:
 – papillomatosi delle
 vie respiratorie
-– resezione della
-lingua
+– resezione della lingua
 Impianto della chiocciola per la terapia
 della sordità delle due
 orecchie con resti
@@ -3903,8 +3845,7 @@ corrette chirurgicamente;
 – unica alternativa a un intervento
 chirurgico a rischio sul solo orecchio
 funzionale;
-– intolleranza ad apparecchi a
-trasmissione aerea;
+– intolleranza ad apparecchi a trasmissione aerea;
 – sostituzione di un apparecchio
 convenzionale a trasmissione ossea,
 a seguito dell’insorgenza di turbe, di
@@ -4015,13 +3956,10 @@ Condizioni
 – richiesta d’informazioni supplementari (famiglia, convivente, servizi terapici precedenti);
 – determinazione della diagnosi
 e dell’indicazione;
-– approntamento del piano
-terapico;
+– approntamento del piano terapico;
 – procedura di domanda d’autorizzazione e approntamento di
-rapporti destinati agli
-assicuratori-malattie;
-– avvio ed esecuzione della
-terapia sostitutiva;
+rapporti destinati agli assicuratori-malattie;
+– avvio ed esecuzione della terapia sostitutiva;
 – garanzia della qualità;
 – terapia di turbe legate all’uso
 di altre sostanze psicotrope;
@@ -4086,8 +4024,7 @@ sino al
 31.12.2000
 
 Svezzamento ultracorto dagli oppiacei
-(UROD) sotto
-sedazione
+(UROD) sotto sedazione
 Svezzamento ambulatoriale dagli oppiacei secondo il metodo
 Endorphine Stimulated Clean & Addiction Personality
 Enhancement
@@ -4102,8 +4039,7 @@ No
 
 1.1.1999
 
-Terapia di rilassamento secondo
-Ajuria-guerra
+Terapia di rilassamento secondo Ajuria-guerra
 Terapia mediante il
 gioco e la pittura per
 fanciulli
@@ -4168,8 +4104,7 @@ Esclusi gli esami di routine (Screening)
 15.11.1979
 
 – In caso d’osteoporosi manifesta e
-dopo frattura ossea da trauma
-inadeguato.
+dopo frattura ossea da trauma inadeguato.
 – In caso di terapia a lungo termine al
 cortisone o in caso di ipogonadismo.
 
@@ -4349,8 +4284,7 @@ inerenti il PET.
 a. in cardiologia:
 – in caso d’infarto documentato
 mediante scintigrafia, ecografia o coronografia oppure di
-sospetto di «hibernating myocardium» prima di un intervento (PTCA/CABG) per
-confermare o escludere una
+sospetto di «hibernating myocardium» prima di un intervento (PTCA/CABG) per confermare o escludere una
 ischemia in caso di malattie
 coronariche dei tre vasi, documentate dal profilo angiografico, p. es. dopo bypass in caso
 di anatomia complessa delle
@@ -4386,8 +4320,7 @@ Condizioni
 b. in oncologia:
 – in caso di linfomi maligni:
 staging, diagnostica di tumore
-residuo, diagnostica di
-recidiva;
+residuo, diagnostica di recidiva;
 – staging di carcinomi polmonari
 non a piccole cellule e del
 melanoma maligno;
@@ -4395,8 +4328,7 @@ melanoma maligno;
 germinative dell’uomo:
 staging, tumore residuo dopo
 terapia;
-– in caso di carcinoma colorettale: restaging in caso di
-recidiva locale, metastasi
+– in caso di carcinoma colorettale: restaging in caso di recidiva locale, metastasi
 linfonodali o metastasi a
 distanza in presenza di fondato
 sospetto (p. es. aumento di un
@@ -4406,9 +4338,7 @@ tumore; tumore residuo dopo
 terapia;
 – in caso di cancro del seno:
 staging dei moduli linfatici;
-diagnosi di metastasi a
-distanza per pazienti ad alto
-rischio;
+diagnosi di metastasi a distanza per pazienti ad alto rischio;
 c. in neurologia:
 – valutazione preoperatoria di
 tumori al cervello;
@@ -4418,8 +4348,7 @@ d’ischemia cerebrale;
 – investigazione di demenze su
 persone d’età inferiore ai
 70 anni;
-– in caso di epilessia focale
-resistente alla terapia.
+– in caso di epilessia focale resistente alla terapia.
 3. Gli esami vanno effettuati nell’ambito dell’effetto PET-OutcomeStudie sui costi e i benefici per i
 pazienti.
 9.3
@@ -4473,14 +4402,12 @@ delle infrastrutture necessarie, in particolare:
 – applicazione moderna del fascio
 (ad esempio spot-scanning, IMPT)
 – acceleratore di protoni
-– dispositivi tecnici di sicurezza
-intensivi
+– dispositivi tecnici di sicurezza intensivi
 – radioprotezione, sorveglianza della
 radioattività
 – supporto tecnico
 – personale specificamente qualificato
-(medici, fisici, personale non
-accademico).
+(medici, fisici, personale non accademico).
 Il centro deve avere l’autorizzazione
 d’esercizio rilasciata dall’UFSP e
 possedere un’esperienza pluriennale nel
@@ -4665,8 +4592,7 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 E
 Elettrocardiogramma (ECG), registrazione per telemetria (2.2)
 Elettrocardiogramma, sistema impiantabile per la registrazione di un e. sottocutaneo (2.2)
-Elettroneuromodulazione dei nervi spinali sacrali mediante apparecchio impiantato per la
-terapia dell’incontinenza urinaria e delle turbe dello svuotamento della vescica (1.4)
+Elettroneuromodulazione dei nervi spinali sacrali mediante apparecchio impiantato per la terapia dell’incontinenza urinaria e delle turbe dello svuotamento della vescica (1.4)
 Elettroneurostimolazione transcutanea (TENS) (2.3)
 Elettrostimolazione
 – del midollo spinale mediante applicazione di un sistema di neurostimolazione (2.3)
@@ -4710,8 +4636,7 @@ Incontinenza urinaria (1.4)
 Inseminazione artificiale (3)
 Insufflazione di ossigeno (2.2)
 Insulinoterapia con pompa a perfusione continua (2.1)
-Intratecale, terapia i. con baclofene in caso di spasticità con applicazione di un dosatore di
-medicamenti (2.3)
+Intratecale, terapia i. con baclofene in caso di spasticità con applicazione di un dosatore di medicamenti (2.3)
 Intratecale, terapia i. di dolori cronici somatici con applicazione di un dosatore di medicamenti
 (2.3)
 Irradiazione terapeutica con pioni (9.3)
@@ -4857,9 +4782,7 @@ Sistemi di stabilizzazione per operazioni di bypass coronarico effettuate sul cu
 Sorveglianza telefonica dei pazienti con stimolatore cardiaco (2.2)
 Sostitutiva, terapia s. in caso di dipendenza dagli oppiacei (8)
 Spondilodesi tramite gabbie intersomatiche (2.3)
-Stereotassiche, operazioni s. per la terapia del morbo di Parkinson cronico e refrattario ai
-trattamenti non chirurgici (lesioni per cardiofrequenza e stimolazioni croniche nel pallidum,
-talamo e subtalamo (2.3)
+Stereotassiche, operazioni s. per la terapia del morbo di Parkinson cronico e refrattario ai trattamenti non chirurgici (lesioni per cardiofrequenza e stimolazioni croniche nel pallidum, talamo e subtalamo (2.3)
 Sterilizzazione
 – della donna (3)
 – del marito (3)
@@ -4916,7 +4839,7 @@ Elenco dei mezzi e degli apparecchi (EMAp)
 98
 
 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2002
-(RU 2001 2142).
+(vedi RU 2001 2142).
 
 63
 
@@ -4934,7 +4857,7 @@ Elenco delle analisi
 64
 
 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2002
-(RU 2001 2737).
+(vedi RU 2001 2737).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -4947,8 +4870,8 @@ Elenco dei medicamenti con tariffa
 
 100
 
-Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2001
-(RU 2000 2695).
+Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° mag. 2002
+(vedi RU 2002 1520).
 
 65
 
