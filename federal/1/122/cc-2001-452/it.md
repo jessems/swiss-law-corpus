@@ -4,21 +4,20 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 lang: "it"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20011108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20011108-it-pdf-a.pdf"
+version: "2002-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20020502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20020502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-concernente le misure contro il gruppo «Al-Qaïda»
-e organizzazioni associate
+Ordinanza che vieta il gruppo «Al-Qaïda»
+e le organizzazioni associate1
 
 122
 
-del 7 novembre 2001 (Stato 18 dicembre 2001)
+del 7 novembre 2001 (Stato 9 luglio 2002)
 
 Il Consiglio federale svizzero,
-in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale1,
+in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale2,
 ordina:
 
 Art. 1
@@ -26,9 +25,9 @@ Art. 1
 Divieto del gruppo
 
 1 Il gruppo «Al-Qaïda» è vietato.
-2 Il divieto si riferisce anche ai gruppi che gli succedono o che operano sotto un
+2 Il divieto si riferisce anche ai gruppi che gli succedono o che operano sotto un no-
 
-nome di copertura nonché alle organizzazioni o ai gruppi che, per quanto riguarda
+me di copertura nonché alle organizzazioni o ai gruppi che, per quanto riguarda
 condotta, obiettivi e mezzi, corrispondono ad «Al-Qaïda» od operano su suo mandato.
 Art. 2
 
@@ -37,16 +36,15 @@ Disposizioni penali
 1 Chiunque, sul territorio svizzero partecipa a uno dei gruppi vietati secondo l’arti-
 
 colo 1, lo sostiene personalmente o materialmente, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta o promuove in altro modo le sue attività, è
-punito con la detenzione o con la multa, nella misura in cui non siano applicabili
-disposizioni penali più severe.
+punito con la detenzione o con la multa, nella misura in cui non siano applicabili disposizioni penali più severe.
 2 È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è
-estradato. È applicabile l’articolo 6 comma 2 del Codice penale2.
+estradato. È applicabile l’articolo 6 comma 2 del Codice penale3.
 
 Art. 3
 
 Confisca di valori patrimoniali
 
-Sono applicabili le disposizioni generali del Codice penale3, segnatamente l’articolo 59 comma 3 e 4.
+Sono applicabili le disposizioni generali del Codice penale4, segnatamente l’articolo 59 comma 3 e 4.
 Art. 4
 
 Comunicazione delle decisioni
@@ -56,10 +54,12 @@ le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
 
 RU 2001 3040
 1
-RS 101
+Nuovo testo giusta il n. II dell'O del 1° mag. 2002 (RU 2002 1646).
 2
-RS 311.0
+RS 101
 3
+RS 311.0
+4
 RS 311.0
 
 1
