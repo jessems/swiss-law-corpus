@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/409"
 title: "Ordonnance du DFE du 19 août 2002 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2002-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20020705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20020705-fr-pdf-a.pdf"
+version: "2002-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20021102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20021102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 19 août 2002 (Etat le 10 septembre 2002)
+du 19 août 2002 (Etat le 24 décembre 2002)
 
 Le Département fédéral de l’économie,
 vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -42,7 +42,7 @@ RS 946.111
 
 Commerce extérieur
 
-Annexe
+Annexe3
 Pays importateur:
 
 Abréviation:
@@ -91,8 +91,6 @@ Chine
 Chypre
 Colombie
 Comores
-Congo
-Corée (Nord)
 
 AF
 AL
@@ -136,13 +134,11 @@ CN
 CY
 CO
 KM
-CG
-KP
 
 7
 7
 4
-5
+4
 1
 7
 7
@@ -175,16 +171,18 @@ KP
 7
 7
 1
-6
+7
 2
 2
 3
 6
-7
-7
 7
 
+3
+
 2
+
+Mise à jour selon le ch. I de l'O du DFE du 1er nov. 2002 (RO 2002 4348).
 
 Classement des pays importateurs en relation avec la garantie
 contre les risques à l'exportation
@@ -195,6 +193,8 @@ Abréviation:
 
 Catégorie de pays:
 
+Congo
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -238,9 +238,9 @@ Inde
 Indonésie
 Iran
 Irak
-Irlande
-Islande
 
+CG
+KP
 KR
 CR
 CI
@@ -284,9 +284,9 @@ IN
 ID
 IR
 IQ
-IE
-IS
 
+7
+7
 2
 3
 7
@@ -330,8 +330,6 @@ IS
 6
 4
 7
-1
-1
 
 946.111.6
 
@@ -347,6 +345,8 @@ Abréviation:
 
 Catégorie de pays:
 
+Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -391,9 +391,9 @@ Nigeria
 Norvège
 Nouvelle-Zélande
 Oman
-Ouganda
-Ouzbékistan
 
+IE
+IS
 IL
 IT
 JM
@@ -438,9 +438,9 @@ NG
 NO
 NZ
 OM
-UG
-UZ
 
+1
+1
 3
 1
 5
@@ -454,7 +454,7 @@ UZ
 7
 6
 4
-6
+7
 7
 7
 1
@@ -485,8 +485,6 @@ UZ
 1
 1
 3
-7
-7
 
 4
 
@@ -499,6 +497,8 @@ Abréviation:
 
 Catégorie de pays:
 
+Ouganda
+Ouzbékistan
 Pakistan
 Panama
 Papouasie-Nouvelle Guinée
@@ -542,9 +542,9 @@ Tchad
 Thaïlande
 Togo
 Trinité-et-Tobago
-Tunisie
-Turkménistan
 
+UG
+UZ
 PK
 PA
 PG
@@ -588,10 +588,10 @@ TD
 TH
 TG
 TT
-TN
-TM
 
 7
+7
+7
 4
 5
 6
@@ -634,8 +634,6 @@ TM
 3
 7
 2
-3
-7
 
 946.111.6
 
@@ -651,6 +649,8 @@ Abréviation:
 
 Catégorie de pays:
 
+Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
@@ -663,6 +663,8 @@ Yougoslavie
 Zambie
 Zimbabwe
 
+TN
+TM
 TR
 TV
 UA
@@ -675,12 +677,14 @@ YU
 ZM
 ZW
 
+3
+7
 6
 6
 7
-5
 6
-5
+6
+6
 5
 6
 7
