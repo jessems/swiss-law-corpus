@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20040601-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Code civil suisse
 
 210
 
-du 10 décembre 1907 (Etat le 4 mai 2004)
+du 10 décembre 1907 (Etat le 22 juin 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 64 de la constitution fédérale1;2
+vu l’art. 64 de la constitution1;2
 vu le message du Conseil fédéral du 28 mai 19043,
 décrète:
 
@@ -43,13 +43,13 @@ droits civils
 I. Devoirs
 généraux
 
-1 Chacun est tenu d’exercer ses droits et d’exécuter ses obligations se-
+1 Chacun est tenu d’exercer ses droits et d’exécuter ses obligations
 
 II. Bonne foi
 
 1 La bonne foi est présumée, lorsque la loi en fait dépendre la nais-
 
-lon les règles de la bonne foi.
+selon les règles de la bonne foi.
 2 L’abus manifeste d’un droit n’est pas protégé par la loi.
 
 Art. 3
@@ -60,8 +60,8 @@ tention que les circonstances permettaient d’exiger de lui.
 
 RO 24 245, 27 200 et RS 2 3
 1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la cst. du
-18 avril 1999 (RS 101)
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122 de la
+Constitution du 18 avril 1999 (RS 101)
 2
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RS 272).
@@ -354,7 +354,7 @@ ou par la loi.
 8
 
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le
 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le
@@ -373,15 +373,15 @@ Art. 28a9
 
 1.
 
-D’interdire une atteinte illicite, si elle est imminente;
+d’interdire une atteinte illicite, si elle est imminente;
 
 2.
 
-De la faire cesser, si elle dure encore;
+de la faire cesser, si elle dure encore;
 
 3.
 
-D’en constater le caractère illicite, si le trouble qu’elle a créé
+d’en constater le caractère illicite, si le trouble qu’elle a créé
 subsiste.
 
 2 Il peut en particulier demander qu’une rectification ou que le juge-
@@ -401,16 +401,17 @@ a. Conditions
 
 1 Celui qui rend vraisemblable qu’il est l’objet d’une atteinte illicite,
 
-imminente ou actuelle, et que cette atteinte risque de lui causer un préjudice difficilement réparable, peut requérir des mesures provisionnelles.
+imminente ou actuelle, et que cette atteinte risque de lui causer un
+préjudice difficilement réparable, peut requérir des mesures provisionnelles.
 2 Le juge peut notamment:
 
 1.
 
-Interdire l’atteinte ou la faire cesser à titre provisionnel;
+interdire l’atteinte ou la faire cesser à titre provisionnel;
 
 2.
 
-Prendre les mesures nécessaires pour assurer la conservation
+prendre les mesures nécessaires pour assurer la conservation
 des preuves.
 
 3 Toutefois, le juge ne peut interdire ou faire cesser à titre provisionnel
@@ -662,7 +663,7 @@ au décès.
 
 Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Nouvelle
 teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 9
@@ -709,10 +710,11 @@ I. Généralités
 
 24
 25
+26
 
 10
 
-1 L’état civil est constaté par des registres.
+1 L’état civil est constaté par des registres électroniques.26
 2 Par état civil, on entend notamment:
 
 1.
@@ -740,15 +742,15 @@ Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv
 (RO 1999 1118 1142; FF 1996 I 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de
+l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
 
 Code civil
 
 210
 
 II. Obligation
-de déclarer et
-protection des
-données
+de déclarer27
 
 1 Le Conseil fédéral détermine les personnes et les autorités qui sont
 
@@ -758,9 +760,8 @@ civil.
 2 Il peut prévoir que la violation de l’obligation de déclarer est passible
 
 de l’amende.
-3 Il assure, dans le domaine des actes de l’état civil, la protection de la
+3 ... 28
 
-personnalité et des droits fondamentaux des personnes au sujet desquelles des données sont traitées.
 Art. 41
 III. Preuves de
 données non
@@ -794,7 +795,67 @@ civil
 
 Les autorités de l’état civil rectifient d’office les inexactitudes résultant
 d’une inadvertance ou d’une erreur manifestes.
+Art. 43a29
 
+V. Protection et
+divulgation des
+données
+
+27
+28
+29
+
+1 Le Conseil fédéral assure, en ce qui concerne les actes de l’état civil,
+
+la protection de la personnalité et des droits fondamentaux des personnes dont les données sont traitées.
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de
+l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+Abrogé par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
+civil), avec effet au 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
+civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+
+11
+
+210
+
+Code civil
+
+2 Il règle la divulgation de données aux particuliers qui justifient d’un
+
+intérêt direct et digne de protection.
+3 Il détermine les autorités externes à l’état civil auxquelles sont divul-
+
+guées, régulièrement ou sur demande, les données indispensables à
+l’accomplissement de leurs tâches légales. Les dispositions de lois
+cantonales relatives à la divulgation de données sont réservées.
+4 Les autorités suivantes peuvent accéder en ligne aux données néces-
+
+saires à la vérification de l’identité d’une personne:
+1.
+
+les autorités d’établissement au sens de la loi fédérale du
+22 juin 2001 sur les documents d’identité des ressortissants
+suisses30;
+
+2.
+
+le service fédéral qui gère le système de recherche informatisé
+de police prévu à l’art. 351bis du code pénal31 et les services de
+filtrage des corps de police cantonaux et municipaux raccordés
+à ce système de recherche;
+
+3.
+
+le service fédéral qui tient le casier judiciaire informatisé prévu
+à l’art. 359 du code pénal;
+
+4.
+
+le service fédéral chargé de la recherche de personnes disparues32.
+
+Art. 44
 B. Organisation
 I. Autorités de
 l’état civil
@@ -803,7 +864,6 @@ l’état civil
 
 1 Les officiers de l’état civil ont notamment les attributions suivantes:
 
-Art. 44
 1.
 
 tenir les registres;
@@ -820,11 +880,6 @@ mariage;
 4.
 
 recevoir les déclarations relatives à l’état civil.
-11
-
-210
-
-Code civil
 
 2 A titre exceptionnel, le Conseil fédéral peut conférer certaines de ces
 
@@ -832,6 +887,12 @@ attributions à des représentants de la Suisse à l’étranger.
 Art. 45
 2. Autorités de
 surveillance
+
+30
+31
+32
+
+12
 
 1 Chaque canton institue une autorité de surveillance.
 2 Cette autorité a notamment les attributions suivantes:
@@ -843,6 +904,14 @@ exercer la surveillance sur les offices de l’état civil;
 2.
 
 assister et conseiller les officiers de l’état civil;
+
+RS 143.1
+RS 311.0
+Office fédéral de la police
+
+210
+
+Code civil
 
 3.
 
@@ -860,7 +929,39 @@ l’état civil prises par des autorités étrangères;
 assurer la formation et le perfectionnement des personnes qui
 travaillent dans le domaine de l’état civil.
 
-3 La Confédération exerce la haute surveillance.
+3 La Confédération exerce la haute surveillance. Elle peut saisir les
+
+voies de droit cantonales contre les décisions des officiers de l’état
+civil et celles des autorités de surveillance.33
+Art. 45a34
+Ia. Banque de
+données centrale
+
+1 La Confédération exploite une banque de données centrale pour les
+
+cantons.
+2 Le financement est assuré par les cantons. Les dépenses sont répar-
+
+ties en fonction du nombre d’habitants.
+3 Dans le cadre de la loi et avec le concours des cantons, le Conseil
+
+fédéral règle:
+1.
+
+le mode de collaboration;
+
+2.
+
+les droits d’accès des autorités de l’état civil;
+
+3.
+
+les mesures organisationnelles et techniques nécessaires pour
+assurer la protection et la sécurité des données;
+
+4.
+
+l’archivage.
 
 Art. 46
 II. Responsabilité
@@ -874,7 +975,23 @@ l’atteinte le justifie, à une somme d’argent à titre de réparation morale
 
 les auteurs d’un dommage causé intentionnellement ou par négligence
 grave.
-3 La loi du 14 mars 1958 sur la responsabilité26 s’applique aux personnes engagées par la Confédération.
+3 La loi du 14 mars 1958 sur la responsabilité35 s’applique aux personnes engagées par la Confédération.
+
+33
+34
+35
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de
+l’état civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
+civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+RS 170.32
+
+13
+
+210
+
+Code civil
 
 Art. 47
 III. Mesures
@@ -888,16 +1005,6 @@ intentionnellement ou par négligence, aux devoirs de leur charge.
 
 cas graves, la révocation.
 3 Les poursuites pénales sont réservées.
-
-26
-
-12
-
-RS 170.32
-
-210
-
-Code civil
 
 Art. 48
 C. Dispositions
@@ -924,6 +1031,20 @@ aux registres à tenir et aux données à enregistrer;
 peut fixer des exigences minimales quant à la formation et au perfectionnement des personnes qui travaillent dans le domaine de l’état civil
 et quant au degré d’occupation des officiers de l’état civil.
 4 Il fixe le tarif des émoluments en matière d’état civil.
+5 Il détermine à quelles conditions les opérations suivantes peuvent
+
+s’effectuer de manière informatisée:
+1.
+
+l’annonce des faits relevant de l’état civil;
+
+2.
+
+les déclarations concernant l’état civil;
+
+3.
+
+les communications et l’établissement d’extraits des registres.36
 
 Art. 49
 II. Droit cantonal 1 Les cantons définissent les arrondissements de l’état civil.
@@ -935,6 +1056,18 @@ fédéral.
 bation de la Confédération, à l’exclusion de celles qui concernent la
 rémunération des personnes qui travaillent dans le domaine de l’état
 civil.
+
+36
+
+14
+
+Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
+civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+
+210
+
+Code civil
+
 Art. 50 et 51
 Abrogés
 
@@ -946,25 +1079,20 @@ personnalité
 
 1 Les sociétés organisées corporativement, de même que les établis-
 
-sements ayant un but spécial et une existence propre, acquièrent la personnalité en se faisant inscrire au registre du commerce.
+sements ayant un but spécial et une existence propre, acquièrent la
+personnalité en se faisant inscrire au registre du commerce.
 2 Sont dispensés de cette formalité les corporations et les établisse-
 
 ments de droit public, les associations qui n’ont pas un but économique, les fondations ecclésiastiques et les fondations de famille.
 3 Les sociétés et les établissements qui ont un but illicite ou contraire
 
 aux mœurs ne peuvent acquérir la personnalité.
-
-13
-
-210
-
-Code civil
-
 Art. 53
 B. Jouissance
 des droits civils
 
-Les personnes morales peuvent acquérir tous les droits et assumer toutes les obligations qui ne sont pas inséparables des conditions naturelles de l’homme, telles que le sexe, l’âge ou la parenté.
+Les personnes morales peuvent acquérir tous les droits et assumer
+toutes les obligations qui ne sont pas inséparables des conditions naturelles de l’homme, telles que le sexe, l’âge ou la parenté.
 Art. 54
 
 C. Exercice des
@@ -972,11 +1100,12 @@ droits civils
 I. Conditions
 
 Les personnes morales ont l’exercice des droits civils dès qu’elles possèdent les organes que la loi et les statuts exigent à cet effet.
-Art. 55
 
 II. Mode
 
 1 La volonté d’une personne morale s’exprime par ses organes.
+
+Art. 55
 2 Ceux-ci obligent la personne morale par leurs actes juridiques et par
 
 tous autres faits.
@@ -989,6 +1118,13 @@ D. Siège
 Le domicile des personnes morales est, sauf disposition contraire des
 statuts, au siège de leur administration.
 
+15
+
+210
+
+Code civil
+
+Art. 57
 E. Suppression
 de la
 personnalité
@@ -997,7 +1133,6 @@ des biens
 
 1 Sauf disposition contraire de la loi, des statuts, des actes de fondation
 
-Art. 57
 ou des organes compétents, la fortune des personnes morales dissoutes
 est dévolue à la corporation publique (Confédération, canton, commune) dont elles relevaient par leur but.
 2 La destination primitive des biens sera maintenue dans la mesure du
@@ -1021,16 +1156,8 @@ sociétés
 1 Le droit public de la Confédération et des cantons demeure réservé
 
 Art. 59
-
-14
-
 pour les corporations ou les établissements qui lui sont soumis et pour
 ceux qui ont un caractère ecclésiastique.
-
-210
-
-Code civil
-
 2 Les organisations corporatives qui ont un but économique sont régies
 
 par les dispositions applicables aux sociétés.
@@ -1055,9 +1182,16 @@ cessaires sur le but, les ressources et l’organisation de l’association.
 Art. 61
 II. Inscription
 
-1 L’association dont les statuts ont été adoptés et qui a constitué sa di-
+1 L’association dont les statuts ont été adoptés et qui a constitué sa
 
-rection peut se faire inscrire au registre du commerce.
+direction peut se faire inscrire au registre du commerce.
+
+16
+
+210
+
+Code civil
+
 2 Est tenue de se faire inscrire toute association qui, pour atteindre son
 
 but, exerce une industrie en la forme commerciale.
@@ -1095,12 +1229,6 @@ et convocation
 3 La convocation a lieu dans les cas prévus par les statuts et en outre,
 
 de par la loi, lorsque le cinquième des sociétaires en fait la demande.
-15
-
-210
-
-Code civil
-
 Art. 65
 2. Compétences
 
@@ -1122,6 +1250,13 @@ a. Forme
 2 La proposition à laquelle tous les sociétaires ont adhéré par écrit
 
 équivaut à une décision de l’assemblée générale.
+
+17
+
+210
+
+Code civil
+
 Art. 67
 b. Droit
 de vote
@@ -1164,12 +1299,6 @@ ou, lorsqu’un exercice administratif est prévu, six mois avant la fin de
 celui-ci.
 3 La qualité de sociétaire est inaliénable et ne passe point aux héritiers.
 
-16
-
-210
-
-Code civil
-
 Art. 71
 II. Cotisations
 
@@ -1190,6 +1319,13 @@ peuvent donner lieu à une action en justice.
 3 Si les statuts ne disposent rien à cet égard, l’exclusion n’est pronon-
 
 cée que par décision de la société et pour de justes motifs.
+
+18
+
+210
+
+Code civil
+
 Art. 73
 IV. Effets de
 la sortie et de
@@ -1220,20 +1356,14 @@ I. Cas
 de l’association
 
 L’association peut décider sa dissolution en tout temps.
-
 Art. 77
+
 2. De par la loi
 
 L’association est dissoute de plein droit lorsqu’elle est insolvable ou
 lorsque la direction ne peut plus être constituée statutairement.
-
-17
-
-210
-
-Code civil
-
 Art. 78
+
 3. Par
 jugement
 
@@ -1254,8 +1384,14 @@ A. Constitution
 I. En général
 
 La fondation a pour objet l’affectation de biens en faveur d’un but spécial.
-Art. 81
 
+19
+
+210
+
+Code civil
+
+Art. 81
 II. Forme
 
 1 La fondation est constituée par acte authentique ou par testament.
@@ -1291,13 +1427,6 @@ C. Surveillance
 
 publique (Confédération, canton, commune) dont elles relèvent par
 leur but.
-
-18
-
-210
-
-Code civil
-
 2 L’autorité de surveillance pourvoit à ce que les biens des fondations
 
 soient employés conformément à leur destination.
@@ -1305,18 +1434,32 @@ Art. 85
 D. Modification
 I. De l’organisation
 
-L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral27 peut, sur la proposition de l’autorité de
+37
+
+20
+
+L’autorité cantonale compétente ou, si la fondation relève de la Confédération, le Conseil fédéral37 peut, sur la proposition de l’autorité de
 surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but du
 fondateur.
 
+Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit
+administratif au TF est recevable contre les décisions du dép. et contre celles des autorités
+cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+
+210
+
+Code civil
+
+Art. 86
 II. Du but
 
 1 L’autorité cantonale compétente ou, si la fondation relève de la Con-
 
-Art. 86
-fédération, le Conseil fédéral28 peut, sur la proposition de l’autorité de
+fédération, le Conseil fédéral38 peut, sur la proposition de l’autorité de
 surveillance et après avoir entendu le pouvoir supérieur de la fondation, modifier le but de celle-ci, lorsque le caractère ou la portée du but
-primitif a varié au point que la fondation a manifestement cessé de répondre aux intentions du fondateur.
+primitif a varié au point que la fondation a manifestement cessé de
+répondre aux intentions du fondateur.
 2 Peuvent être supprimées ou modifiées de la même manière et dans
 
 les mêmes circonstances les charges et conditions qui compromettent
@@ -1340,26 +1483,6 @@ réalisable.
 2 La dissolution a lieu par jugement lorsque le but de la fondation est
 
 devenu illicite ou contraire aux mœurs.
-
-27
-
-28
-
-Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit
-administratif au TF est recevable contre les décisions du dép. et contre celles des autorités
-cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
-Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit
-administratif au TF est recevable contre les décisions du dép. et contre celles des autorités
-cantonales de surveillance (art. 97 et s. OJ – RS 173.110).
-
-19
-
-210
-
-Code civil
-
 Art. 89
 II. Droit
 de la requérir
@@ -1370,45 +1493,61 @@ et radiation
 par tout intéressé.
 2 Elle est déclarée au préposé chargé de radier.
 
-Art. 89bis29
+Art. 89bis39
 G. Institutions
 de prévoyance
 en faveur du
-personnel30
+personnel40
+
+38
+
+39
+40
+41
+42
 
 1 Les institutions de prévoyance en faveur du personnel constituées
 
-sous forme de fondations en vertu de l’art. 331 du code des obligations31 sont en outre régies par les dispositions suivantes.32
+sous forme de fondations en vertu de l’art. 331 du code des obligations41 sont en outre régies par les dispositions suivantes.42
+
+Actuellement «le département compétent du CF» (art. 47 de la LF du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration – RS 172.010). Le recours de droit
+administratif au TF est recevable contre les décisions du dép. et contre celles des autorités
+cantonales de surveillance (art. 97 ss OJ – RS 173.110).
+Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958
+(RO 1958 389 392; FF 1956 II 845).
+Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
+1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
+RS 220
+Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
+1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
+
+21
+
+210
+
+Code civil
+
 2 Les organes de la fondation doivent donner aux bénéficiaires les ren-
 
-seignements nécessaires sur l’organisation, l’activité et la situation financière de la fondation.
+seignements nécessaires sur l’organisation, l’activité et la situation
+financière de la fondation.
 3 Si les travailleurs versent des contributions à la fondation, ils partici-
 
 pent à l’administration dans la mesure au moins de ces versements.
 Dans la mesure du possible, ils élisent eux-mêmes des représentants
-choisis dans le sein du personnel.33
-4 ...34
+choisis dans le sein du personnel.43
+4 ...44
 5 Les bénéficiaires peuvent exiger en justice des prestations de la fon-
 
 dation, lorsqu’ils lui ont versé des contributions ou que les dispositions
 régissant la fondation leur donnent un droit à des prestations.
 6 Les fondations de prévoyance en faveur du personnel dont l’activité
 
-s’étend au domaine de la prévoyance vieillesse, survivants et inva-lidité sont en outre régies par les dispositions suivantes de la loi fédérale
-du 25 juin 1982 régissant la prévoyance professionnelle, vieillesse,
-survivants et invalidité35 sur:
-
-29
-30
-31
-32
-33
-34
-35
-36
-
-20
-
+s’étend au domaine de la prévoyance vieillesse, survivants et invalidité
+sont en outre régies par les dispositions suivantes de la loi fédérale du
+25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et
+invalidité45 sur:
 1.
 
 la définition et les principes de la prévoyance professionnelle
@@ -1417,29 +1556,11 @@ et le salaire ou le revenu assuré (art. 1),
 2.
 
 les versements supplémentaires pour la retraite anticipée
-(art. 13a, al. 836),
+(art. 13a, al. 846),
 
 3.
 
 les bénéficiaires de prestations de survivants (art. 20a),
-
-Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juillet 1958
-(RO 1958 389 392; FF 1956 II 845).
-Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
-1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
-RS 220
-Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
-1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
-Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
-1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
-Abrogé par le ch. III de la LF du 21 juin 1996 (RO 1996 3067; FF 1996 I 516 533).
-RS 831.40
-L’art. 13a entre en vigueur en même temps que la modification de la LAVS du
-3 octobre 2003 (11e révision de l’AVS - FF 2003 6073).
-
-210
-
-Code civil
 
 4.
 
@@ -1472,34 +1593,37 @@ la liquidation partielle ou totale (art. 53b à 53d),
 13. les émoluments (art. 63a),
 14. la sécurité financière (art. 65, al. 1 et 3, art. 66, al. 4, art. 67 et
 69),
-15. la transparence (art. 65a),
-16. les réserves (art. 65b),
-17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
-18. l’administration de la fortune (art. 71),
-19. le contentieux (art. 73 et 74),
-20. les dispositions pénales (art. 75 à 79),
-21. le rachat (art. 79b),
-22. le salaire et le revenu assurable (art. 79c),
-23. l’information des assurés (art. 86b).37
+43
+44
+45
+46
 
-37
+22
 
-Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse,
-survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du
-3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17
-à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en
-vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis
-le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
-
-21
+Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le
+1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
+Abrogé par le ch. III de la LF du 21 juin 1996 (RO 1996 3067; FF 1996 I 516 533).
+RS 831.40
+L’art. 13a entrera en vigueur en même temps qu’une 11e révision de l’AVS.
 
 210
 
 Code civil
 
+15. la transparence (art. 65a),
+16. les réserves (art. 65b),
+17. les contrats d’assurance entre institutions de prévoyance et
+institutions d’assurance (art. 68, al. 3 et 4),
+18. l’administration de la fortune (art. 71),
+19. le contentieux (art. 73 et 74),
+20. les dispositions pénales (art. 75 à 79),
+21. le rachat (art. 79b),
+22. le salaire et le revenu assurable (art. 79c),
+23. l’information des assurés (art. 86b).47
+
 Livre deuxième: Droit de la famille
 Première partie: Des époux
-Titre troisième:38 Du mariage
+Titre troisième:48 Du mariage
 Chapitre premier: Des fiançailles
 Art. 90
 A. Contrat
@@ -1524,6 +1648,26 @@ soit pas causée par la mort de l’un d’eux.
 2 Si les présents n’existent plus en nature, la restitution est régie par les
 
 dispositions relatives à l’enrichissement illégitime.
+
+47
+
+48
+
+Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse,
+survivants et invalidité (RS 831.40). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du
+3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17
+à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en
+vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis
+le 1er janv. 2006 (RO 2004 1677 1700; FF 2000 2495).
+Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+23
+
+210
+
+Code civil
+
 Art. 92
 II. Participation
 financière
@@ -1547,17 +1691,6 @@ A. Capacité
 2 L’interdit ne peut contracter mariage sans le consentement de son
 
 représentant légal. Il peut recourir au juge contre le refus de son représentant légal.
-38
-
-22
-
-Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-
-210
-
-Code civil
-
 Art. 95
 B. Empêchements
 I. Lien de
@@ -1585,7 +1718,14 @@ Art. 96
 II. Mariage
 antérieur
 
-Toute personne qui veut se remarier doit établir que son précédent mariage a été annulé ou dissous.
+24
+
+Toute personne qui veut se remarier doit établir que son précédent
+mariage a été annulé ou dissous.
+
+210
+
+Code civil
 
 Chapitre III:
 De la procédure préparatoire et de la célébration
@@ -1619,13 +1759,6 @@ cela ne peut manifestement pas être exigé d’eux, l’exécution de la procé
 
 sonnellement auprès de l’office de l’état civil qu’ils remplissent les
 conditions du mariage; ils produisent les consentements nécessaires.
-
-23
-
-210
-
-Code civil
-
 Art. 99
 II. Exécution et
 clôture de la
@@ -1661,6 +1794,13 @@ III. Délais
 1 Le mariage peut être célébré au plus tôt dix jours et au plus tard trois
 
 mois après la communication de la clôture de la procédure préparatoire.
+
+25
+
+210
+
+Code civil
+
 2 Lorsque le respect du délai de dix jours risque d’empêcher la célé-
 
 bration du mariage parce que l’un des fiancés est en danger de mort,
@@ -1692,13 +1832,6 @@ s’ils veulent s’unir par les liens du mariage.
 3 Lorsque les fiancés ont répondu par l’affirmative, ils sont déclarés
 
 unis par les liens du mariage, en vertu de leur consentement mutuel.
-
-24
-
-210
-
-Code civil
-
 Art. 103
 D. Dispositions
 d’exécution
@@ -1718,11 +1851,17 @@ B. Causes
 absolues
 I. Cas
 
+26
+
 Le mariage doit être annulé:
 1.
 
 lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le
 divorce ou par le décès de son conjoint;
+
+210
+
+Code civil
 
 2.
 
@@ -1766,11 +1905,6 @@ qu’il n’ait pas voulu se marier, soit qu’il n’ait pas voulu épouser la 
 lorsqu’il a contracté mariage en ayant été à dessein induit en
 erreur au sujet de qualités personnelles essentielles de son
 conjoint;
-25
-
-210
-
-Code civil
 
 4.
 
@@ -1781,11 +1915,13 @@ l’un de ses proches.
 Art. 108
 II. Action
 
-1 Le demandeur doit intenter l’action dans le délai de six mois à comp-
+1 Le
 
-ter du jour où il a découvert la cause d’annulation ou de celui où la
-menace a été écartée, mais en tout cas dans les cinq ans qui suivent la
-célébration du mariage.
+demandeur doit intenter l’action dans le délai de six mois à
+compter du jour où il a découvert la cause d’annulation ou de celui où
+la menace a été écartée, mais en tout cas dans les cinq ans qui suivent
+la célébration du mariage.
+
 2 Les héritiers n’ont pas qualité pour agir; un héritier peut toutefois
 poursuivre la procédure déjà ouverte au moment du décès.
 
@@ -1797,6 +1933,12 @@ jugement
 
 clarée par le juge; jusqu’au jugement, le mariage a tous les effets d’un
 mariage valable, à l’exception des droits successoraux du conjoint survivant.
+27
+
+210
+
+Code civil
+
 2 Les dispositions relatives au divorce s’appliquent par analogie aux
 
 effets du jugement d’annulation en ce qui concerne les époux et les
@@ -1808,7 +1950,7 @@ et procédure
 Les dispositions qui régissent la compétence et la procédure en cas de
 divorce s’appliquent par analogie en matière d’annulation.
 
-Titre quatrième:39
+Titre quatrième:49
 Du divorce et de la séparation de corps
 Chapitre premier: Des conditions du divorce
 Art. 111
@@ -1817,23 +1959,11 @@ requête commune
 I. Accord
 complet
 
-39
-
-26
-
 1 Lorsque les époux demandent le divorce par une requête commune et
 
 produisent une convention complète sur les effets de leur divorce, accompagnée des documents nécessaires et de leurs conclusions communes relatives aux enfants, le juge les entend séparément et ensemble; il s’assure que c’est après mûre réflexion et de leur plein gré qu’ils
 ont déposé leur requête et conclu une convention susceptible d’être
 ratifiée.
-
-Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-
-210
-
-Code civil
-
 2 Le juge prononce le divorce et ratifie la convention lorsque, après
 
 l’expiration d’un délai de réflexion de deux mois à compter de l’audition, les époux confirment par écrit leur volonté de divorcer et les termes de leur convention.
@@ -1851,13 +1981,25 @@ leur décision de faire régler les autres effets par le juge.
 3 Chaque époux dépose des conclusions sur les effets du divorce qui
 
 n’ont pas fait l’objet d’un accord; le juge se prononce sur ces conclusions dans le jugement de divorce.
+
+49
+
+28
+
+Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+210
+
+Code civil
+
 Art. 113
 III. Remplacement par une
 demande unilatérale
 
 Lorsque le juge décide que les conditions du divorce sur requête commune ne sont pas remplies, il impartit à chaque époux un délai pour
 remplacer la requête par une demande unilatérale.
-Art. 11440
+Art. 11450
 
 B. Divorce sur
 demande unilatérale
@@ -1865,7 +2007,7 @@ I. Après suspension de la vie
 commune
 
 Un époux peut demander le divorce lorsque, au début de la litispendance ou au jour du remplacement de la requête par une demande unilatérale, les conjoints ont vécu séparés pendant deux ans au moins.
-Art. 11541
+Art. 11551
 
 II. Rupture du
 lien conjugal
@@ -1873,23 +2015,8 @@ lien conjugal
 Un époux peut demander le divorce avant l’expiration du délai de deux
 ans, lorsque des motifs sérieux qui ne lui sont pas imputables rendent
 la continuation du mariage insupportable.
-
-40
-
-41
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004
-(RO 2004 2161 2162; FF 2003 3490 5310).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004
-(RO 2004 2161 2162; FF 2003 3490 5310).
-
-27
-
-210
-
-Code civil
-
 Art. 116
+
 III. Consentement au divorce,
 demande reconventionnelle
 
@@ -1910,6 +2037,22 @@ gie.
 3 Le jugement prononçant la séparation de corps n’a pas d’incidences
 
 sur le droit de demander le divorce.
+
+50
+
+51
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004
+(RO 2004 2161 2162; FF 2003 3490 5310).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004
+(RO 2004 2161 2162; FF 2003 3490 5310).
+
+29
+
+210
+
+Code civil
+
 Art. 118
 B. Effets de la
 séparation
@@ -1924,11 +2067,12 @@ Art. 119
 A. Condition des
 époux divorcés
 
-1 L’époux qui a changé de nom conserve le nom de famille qu’il a ac-
+1 L’époux qui a changé de nom conserve le nom de famille qu’il a
 
-quis lors du mariage, à moins que, dans le délai d’une année à compter
-du jugement passé en force, il ne déclare à l’officier de l’état civil vouloir reprendre son nom de célibataire ou le nom qu’il portait avant le
-mariage.
+acquis lors du mariage, à moins que, dans le délai d’une année à
+compter du jugement passé en force, il ne déclare à l’officier de l’état
+civil vouloir reprendre son nom de célibataire ou le nom qu’il portait
+avant le mariage.
 2 Le divorce n’a pas d’effet sur le droit de cité cantonal et communal.
 
 Art. 120
@@ -1943,13 +2087,6 @@ sur le régime matrimonial.
 
 et perdent tous les avantages résultant de dispositions pour cause de
 mort faites avant la litispendance de la procédure de divorce.
-
-28
-
-210
-
-Code civil
-
 Art. 121
 C. Logement de
 la famille
@@ -1960,12 +2097,14 @@ fient, le juge peut attribuer à l’un des époux les droits et les obligations
 qui résultent du contrat de bail portant sur le logement de la famille,
 pour autant que cette décision puisse raisonnablement être imposée à
 l’autre conjoint.
-2 L’époux qui n’est plus locataire répond solidairement du loyer jus-
+2 L’époux
 
-qu’à l’expiration du bail ou jusqu’au terme de congé prévu par le
+qui n’est plus locataire répond solidairement du loyer
+jusqu’à l’expiration du bail ou jusqu’au terme de congé prévu par le
 contrat ou la loi, mais dans tous les cas pour deux ans au plus; lorsque
 sa responsabilité a été engagée pour le paiement du loyer, il peut compenser le montant versé avec la contribution d’entretien due à son
 conjoint, par acomptes limités au montant du loyer mensuel.
+
 3 Dans les mêmes conditions, le juge peut attribuer à l’un des époux un
 
 droit d’habitation de durée limitée sur le logement de la famille qui
@@ -1973,6 +2112,13 @@ appartient à l’autre conjoint, moyennant une indemnité équitable ou
 une déduction équitable de la contribution d’entretien. Lorsque des
 faits nouveaux importants l’exigent, le droit d’habitation est restreint
 ou supprimé.
+
+30
+
+210
+
+Code civil
+
 Art. 122
 1 Lorsque l’un des époux au moins est affilié à une institution de préD. Prévoyance
 professionnelle
@@ -1980,7 +2126,7 @@ voyance professionnelle et qu’aucun cas de prévoyance n’est survenu,
 I. Avant la survenance d’un cas chaque époux a droit à la moitié de la prestation de sortie de son conde prévoyance
 joint calculée pour la durée du mariage selon les dispositions de la loi
 1. Partage des
-du 17 décembre 199342 sur le libre passage.
+du 17 décembre 1993 sur le libre passage52.
 prestations de
 sortie
 2 Lorsque les conjoints ont des créances réciproques, seule la diffé-
@@ -1998,17 +2144,6 @@ prévoyance vieillesse et invalidité équivalente.
 
 s’avère manifestement inéquitable pour des motifs tenant à la liquidation du régime matrimonial ou à la situation économique des époux
 après le divorce.
-
-42
-
-RS 831.42
-
-29
-
-210
-
-Code civil
-
 Art. 124
 1 Une indemnité équitable est due lorsqu’un cas de prévoyance est déjà
 II. Après la survenance d’un cas
@@ -2035,6 +2170,9 @@ prévoyance vieillesse appropriée, son conjoint lui doit une contribution
 2 Pour décider si une contribution d’entretien est allouée et pour en
 
 fixer, le cas échéant, le montant et la durée, le juge retient en particulier les éléments suivants:
+
+52
+
 1.
 
 la répartition des tâches pendant le mariage;
@@ -2054,6 +2192,14 @@ l’âge et l’état de santé des époux;
 5.
 
 les revenus et la fortune des époux;
+
+RS 831.42
+
+31
+
+210
+
+Code civil
 
 6.
 
@@ -2077,9 +2223,6 @@ des prestations de sortie.
 
 en tout ou en partie lorsqu’elle s’avère manifestement inéquitable, en
 particulier parce que le créancier:
-
-30
-
 1.
 
 a gravement violé son obligation d’entretien de la famille;
@@ -2094,16 +2237,12 @@ il se trouve;
 a commis une infraction pénale grave contre le débiteur ou un
 de ses proches.
 
-Code civil
-
-210
-
+Art. 126
 II. Mode de
 règlement
 
 1 Le juge alloue la contribution d’entretien sous la forme d’une rente et
 
-Art. 126
 fixe le moment à partir duquel elle est due.
 2 Lorsque des circonstances particulières le justifient, il peut imposer
 
@@ -2131,9 +2270,17 @@ par le juge
 1 Si la situation du débiteur ou du créancier change notablement et du-
 
 Art. 129
+
+32
+
 rablement, la rente peut être diminuée, supprimée ou suspendue pour
 une durée déterminée; une amélioration de la situation du créancier
 n’est prise en compte que si une rente permettant d’assurer son entretien convenable a pu être fixée dans le jugement de divorce.
+
+210
+
+Code civil
+
 2 Le créancier peut demander l’adaptation de la rente au renchérisse-
 
 ment pour l’avenir, lorsque les revenus du débiteur ont augmenté de
@@ -2157,16 +2304,9 @@ IV. Exécution
 recouvrement
 et avances
 
-1 Lorsque le débiteur néglige son obligation d’entretien, l’autorité tuté-
+1 Lorsque le débiteur néglige son obligation d’entretien, l’autorité tu-
 
-laire ou un autre office désigné par le droit cantonal aide de manière
-
-31
-
-210
-
-Code civil
-
+télaire ou un autre office désigné par le droit cantonal aide de manière
 adéquate, et en règle générale gratuitement, le créancier qui le demande à obtenir le versement de la contribution d’entretien.
 2 Il appartient au droit public de régler le versement d’avances lorsque
 
@@ -2204,6 +2344,12 @@ fixée pour une période allant au-delà de l’accès à la majorité.
 2 Lorsqu’il attribue l’autorité parentale et règle les relations person-
 
 nelles, le juge tient compte de toutes les circonstances importantes
+33
+
+210
+
+Code civil
+
 pour le bien de l’enfant; il prend en considération une éventuelle requête commune des parents et, autant que possible, l’avis de l’enfant.
 3 Sur requête conjointe des père et mère, le juge maintient l’exercice
 
@@ -2222,13 +2368,7 @@ faits nouveaux importants l’exigent pour le bien de l’enfant.
 d’entretien ou aux relations personnelles sont définies par les dispositions relatives aux effets de la filiation.
 3 En cas d’accord entre les père et mère ou au décès de l’un d’eux,
 
-l’autorité tutélaire est compétente pour modifier l’attribution de l’auto32
-
-210
-
-Code civil
-
-rité parentale et pour ratifier la convention qui détermine la répartition
+l’autorité tutélaire est compétente pour modifier l’attribution de l’autorité parentale et pour ratifier la convention qui détermine la répartition
 des frais d’entretien de l’enfant. Dans les autres cas, la décision appartient au juge compétent pour modifier le jugement de divorce.
 4 Lorsqu’il statue sur l’autorité parentale ou la contribution d’entretien
 d’un enfant mineur, le juge modifie au besoin la manière dont les relations personnelles ont été réglées; dans les autres cas, c’est l’autorité
@@ -2243,10 +2383,25 @@ compétence
 
 ment de divorce, ainsi que de décider de l’avis aux débiteurs et de la
 fourniture des sûretés pour la contribution d’entretien est déterminée
-par la loi du 24 mars 2000 sur les fors43.44
+par la loi du 24 mars 2000 sur les fors53.54
 2 En cas de demande de modification de la contribution d’entretien
 
-pour un enfant majeur, la compétence est régie par les dispositions relatives à l’obligation d’entretien des père et mère.
+pour un enfant majeur, la compétence est régie par les dispositions
+relatives à l’obligation d’entretien des père et mère.
+
+53
+54
+
+34
+
+RS 272
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+
+210
+
+Code civil
+
 Art. 136
 B. Litispendance
 
@@ -2261,9 +2416,9 @@ C. Mesures
 provisoires
 pendant la procédure de divorce
 
-1 Chacun des époux a le droit, dès le début de la litispendance, de met-
+1 Chacun des époux a le droit, dès le début de la litispendance, de
 
-tre fin à la vie commune pendant la durée du procès.
+mettre fin à la vie commune pendant la durée du procès.
 2 Il peut demander au juge d’ordonner les mesures provisoires néces-
 
 saires. Des mesures provisoires peuvent également être ordonnées
@@ -2272,20 +2427,6 @@ du divorce n’est pas close. Les dispositions régissant la protection de
 l’union conjugale sont applicables par analogie. Une contribution
 d’entretien peut être demandée pour l’avenir et pour l’année précédant
 le dépôt de la requête.
-
-43
-44
-
-RS 272
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-
-33
-
-210
-
-Code civil
-
 Art. 138
 D. Conclusions
 nouvelles
@@ -2319,10 +2460,19 @@ fiée par le juge. Elle figure dans le dispositif du jugement.
 
 conclue après mûre réflexion et de leur plein gré, qu’elle est claire et
 complète et qu’elle n’est pas manifestement inéquitable.
+
+35
+
+210
+
+Code civil
+
 Art. 141
 G. Prévoyance
 professionnelle;
-partage des prestations de sortie
+partage des
+prestations de
+sortie
 I. Accord
 
 1 Lorsque les conjoints sont parvenus à un accord quant au partage des
@@ -2342,20 +2492,13 @@ Art. 142
 II. Absence de
 convention
 
-34
-
 1 En l’absence de convention, le juge fixe les proportions dans les-
 
 quelles les prestations de sortie doivent être partagées.
-
-210
-
-Code civil
-
 2 Aussitôt après l’entrée en force de la décision relative au partage, le
 
 juge transfère d’office l’affaire au juge compétent en vertu de la loi du
-17 décembre 199345 sur le libre passage.
+17 décembre 1993 sur le libre passage55.
 3 Il doit en particulier lui communiquer:
 
 1.
@@ -2378,6 +2521,12 @@ Art. 143
 H. Contributions
 d’entretien
 
+55
+
+36
+
+RS 831.42
+
 La convention ou le jugement qui fixent des contributions d’entretien
 doivent indiquer:
 1.
@@ -2398,6 +2547,10 @@ rente a été réservée;
 4.
 
 si et dans quelle mesure la rente doit être adaptée aux variations du coût de la vie.
+
+210
+
+Code civil
 
 Art. 144
 J. Sort des
@@ -2422,20 +2575,9 @@ Art. 146
 III. Représentation de l’enfant
 1. Conditions
 
-45
-
 1 Lorsque de justes motifs l’exigent, le juge ordonne que l’enfant soit
 
 représenté par un curateur dans la procédure.
-
-RS 831.42
-
-35
-
-210
-
-Code civil
-
 2 Il examine s’il doit instituer une curatelle, en particulier lorsque:
 
 1.
@@ -2472,6 +2614,13 @@ parentale, à des questions essentielles concernant les relations personnelles o
 3 Les frais de procédure et les dépens ne peuvent être mis à la charge
 
 de l’enfant.
+
+37
+
+210
+
+Code civil
+
 Art. 148
 K. Recours et
 révision
@@ -2498,18 +2647,11 @@ vices du consentement ou violation de dispositions fédérales de procédure rel
 2 Si un conjoint attaque par un recours ordinaire les effets du divorce
 
 réglés d’un commun accord, l’autre conjoint peut déclarer, dans un
-
-36
-
-210
-
-Code civil
-
 délai fixé par le juge, qu’il révoquerait son accord au divorce si la partie du jugement concernant ces effets était modifiée.
 Art. 150 à 158
 Abrogés
 
-Titre cinquième:46 Des effets généraux du mariage
+Titre cinquième:56 Des effets généraux du mariage
 Art. 159
 A. Union
 conjugale;
@@ -2522,6 +2664,18 @@ des époux
 commun accord et à pourvoir ensemble à l’entretien et à l’éducation
 des enfants.
 3 Ils se doivent l’un à l’autre fidélité et assistance.
+
+56
+
+38
+
+Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179). Voir aussi les art. 8 à 8b
+tit. fin., ci-après.
+
+210
+
+Code civil
 
 Art. 160
 B. Nom
@@ -2560,19 +2714,6 @@ convenable de la famille.
 2 Ils conviennent de la façon dont chacun apporte sa contribution, no-
 
 tamment par des prestations en argent, son travail au foyer, les soins
-
-46
-
-Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179). Voir aussi les art. 8 à 8b
-tit. fin., ci-après.
-
-37
-
-210
-
-Code civil
-
 qu’il voue aux enfants ou l’aide qu’il prête à son conjoint dans sa profession ou son entreprise.
 3 Ce faisant, ils tiennent compte des besoins de l’union conjugale et de
 
@@ -2599,9 +2740,17 @@ d’un époux
 
 conjoint dans une mesure notablement supérieure à ce qu’exige sa
 contribution à l’entretien de la famille, il a droit à une indemnité équitable.
+
+39
+
+210
+
+Code civil
+
 2 Il en va de même lorsqu’un époux, par ses revenus ou sa fortune, a
 
-contribué à l’entretien de la famille dans une mesure notablement supérieure à ce qu’il devait.
+contribué à l’entretien de la famille dans une mesure notablement
+supérieure à ce qu’il devait.
 3 Un époux ne peut élever ces prétentions lorsqu’il a fourni sa contri-
 
 bution extraordinaire en vertu d’un contrat de travail, de prêt ou de
@@ -2618,24 +2767,17 @@ de la famille pendant la vie commune.
 l’union conjugale que:
 1.
 
-Lorsqu’il y a été autorisé par son conjoint ou par le juge;
+lorsqu’il y a été autorisé par son conjoint ou par le juge;
 
 2.
 
-Lorsque l’affaire ne souffre aucun retard et que le conjoint est
+lorsque l’affaire ne souffre aucun retard et que le conjoint est
 empêché par la maladie, l’absence ou d’autres causes semblables de donner son consentement.
 
-3 Chaque époux s’oblige personnellement par ses actes et il oblige so-
+3 Chaque époux s’oblige personnellement par ses actes et il oblige
 
-lidairement son conjoint en tant qu’il n’excède pas ses pouvoirs d’une
-manière reconnaissable pour les tiers.
-
-38
-
-210
-
-Code civil
-
+solidairement son conjoint en tant qu’il n’excède pas ses pouvoirs
+d’une manière reconnaissable pour les tiers.
 Art. 167
 G. Profession
 et entreprise
@@ -2664,12 +2806,19 @@ résilier le bail, ni aliéner la maison ou l’appartement familial, ni restrei
 2 S’il n’est pas possible de recueillir ce consentement ou s’il est refusé
 
 sans motif légitime, l’époux intéressé peut en appeler au juge.
-Art. 170
+
+40
+
+Code civil
+
+210
+
 J. Devoir de
 renseigner
 
 1 Chaque époux peut demander à son conjoint qu’il le renseigne sur
 
+Art. 170
 ses revenus, ses biens et ses dettes.
 2 Le juge peut astreindre le conjoint du requérant ou des tiers à fournir
 
@@ -2706,12 +2855,6 @@ familiale.
 3 Au besoin, le juge prend, à la requête d’un époux, les mesures pré-
 
 vues par la loi.
-39
-
-210
-
-Code civil
-
 Art. 173
 2. Pendant la
 vie commune
@@ -2735,6 +2878,13 @@ pouvoir de repréou se montre incapable de l’exercer, le juge peut, à la requ
 senter l’union
 conjugale
 conjoint, lui retirer tout ou partie de ses pouvoirs.
+
+41
+
+210
+
+Code civil
+
 2 Le requérant ne peut porter ce retrait à la connaissance des tiers que
 
 par avis individuels.
@@ -2761,16 +2911,16 @@ Art. 176
 est fondée, le juge:
 1.
 
-Fixe la contribution pécuniaire à verser par l’une des parties à
+fixe la contribution pécuniaire à verser par l’une des parties à
 l’autre;
 
 2.
 
-Prend les mesures en ce qui concerne le logement et le mobilier de ménage;
+prend les mesures en ce qui concerne le logement et le mobilier de ménage;
 
 3.
 
-Ordonne la séparation de biens si les circonstances le justifient.
+ordonne la séparation de biens si les circonstances le justifient.
 
 2 La requête peut aussi être formée par un époux lorsque la vie com-
 
@@ -2778,13 +2928,6 @@ mune se révèle impossible, notamment parce que son conjoint la refuse sans y �
 3 Lorsqu’il y a des enfants mineurs, le juge ordonne les mesures néces-
 
 saires, d’après les dispositions sur les effets de la filiation.
-
-40
-
-210
-
-Code civil
-
 Art. 177
 4. Avis aux
 débiteurs
@@ -2807,7 +2950,14 @@ pouvoir de l’autre de disposer de certains de ses biens sans le consentement d
 3 Lorsque le juge interdit à un époux de disposer d’un immeuble, il en
 
 fait porter la mention au registre foncier.
-Art. 17947
+
+42
+
+210
+
+Code civil
+
+Art. 17957
 6. Faits
 nouveaux
 
@@ -2820,36 +2970,19 @@ l’enfant, la compétence des autorités de tutelle est réservée.
 2 Lorsque les époux reprennent la vie commune, les mesures ordon-
 
 nées en vue de la vie séparée sont caduques, à l’exception de la séparation de biens et des mesures de protection de l’enfant.
-Art. 18048
+Art. 18058
 
-Titre sixième:49 Du régime matrimonial
+Titre sixième:59 Du régime matrimonial
 Chapitre premier: Dispositions générales
 Art. 181
 A. Régime
 ordinaire
 
-47
-48
-49
-
 Les époux sont placés sous le régime de la participation aux acquêts, à
 moins qu’ils n’aient adopté un autre régime par contrat de mariage ou
 qu’ils ne soient soumis au régime matrimonial extraordinaire.
-
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179). Voir aussi les
-art. 9 à 11a tit. fin., ci-après.
-
-41
-
-210
-
-Code civil
-
 Art. 182
+
 B. Contrat
 de mariage
 I. Choix
@@ -2875,10 +3008,27 @@ Art. 184
 III. Forme
 du contrat
 de mariage
+57
+58
+59
 
 Le contrat de mariage est reçu en la forme authentique et il est signé
 par les parties et, le cas échéant, par le représentant légal.
 
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179). Voir aussi les
+art. 9 à 11a tit. fin., ci-après.
+
+43
+
+210
+
+Code civil
+
+Art. 185
 C. Régime
 extraordinaire
 I. A la demande
@@ -2887,50 +3037,41 @@ d’un époux
 
 1 A la demande d’un époux fondée sur de justes motifs, le juge pro-
 
-Art. 185
 nonce la séparation de biens.
 2 Il y a notamment justes motifs:
 
 1.
 
-Lorsque le conjoint est insolvable ou que sa part aux biens
-communs a été saisie;
+lorsque le conjoint est insolvable ou que sa part aux biens communs a été saisie;
 
 2.
 
-Lorsque le conjoint met en péril les intérêts du requérant ou
+lorsque le conjoint met en péril les intérêts du requérant ou
 ceux de la communauté;
 
 3.
 
-Lorsque le conjoint refuse indûment de donner le consentement requis à un acte de disposition sur des biens communs;
+lorsque le conjoint refuse indûment de donner le consentement
+requis à un acte de disposition sur des biens communs;
 
 4.
 
-Lorsque le conjoint refuse de renseigner le requérant sur ses
+lorsque le conjoint refuse de renseigner le requérant sur ses
 biens, ses revenus ou ses dettes ou sur l’état des biens communs;
 
 5.
 
-Lorsque le conjoint est incapable de discernement de manière
+lorsque le conjoint est incapable de discernement de manière
 durable.
 
 3 Lorsqu’un époux est incapable de discernement de manière durable,
 
 son représentant légal peut demander que la séparation de biens soit
 prononcée pour ce motif également.
-
-42
-
-210
-
-Code civil
-
-Art. 18650
+Art. 18660
 2. ...
 
 Art. 187
-
 3. Révocation
 
 1 Par contrat de mariage, les époux peuvent en tout temps adopter à
@@ -2954,16 +3095,25 @@ Art. 189
 2. Saisie
 a. Jugement
 
+60
+
+44
+
 Lorsqu’un époux vit sous un régime de communauté et que sa part est
 saisie pour une dette propre, l’autorité de surveillance de la poursuite
 peut requérir le juge d’ordonner la séparation de biens.
 
-b. Demande51
+Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-1 La demande est dirigée contre les deux époux.
+210
+
+Code civil
 
 Art. 190
-2 ...52
+b. Demande61
+
+1 La demande est dirigée contre les deux époux.
+2 ...62
 
 Art. 191
 3. Révocation
@@ -2979,30 +3129,15 @@ III. Liquidation
 du régime
 antérieur
 
-50
-51
-52
-
 Les époux procèdent à la liquidation consécutive à la séparation de
 biens conformément aux règles de leur régime antérieur, sauf dispositions légales contraires.
 
-Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-43
-
-210
-
-Code civil
-
-Art. 193
 D. Protection
 des créanciers
 
 1 L’adoption ou la modification d’un régime matrimonial ainsi que les
 
+Art. 193
 liquidations entre époux ne peuvent soustraire à l’action des créanciers
 d’un conjoint ou de la communauté les biens sur lesquels ils pouvaient
 exercer leurs droits.
@@ -3011,8 +3146,8 @@ exercer leurs droits.
 auquel ces biens ont passé est personnellement tenu de
 payer lesdits créanciers, mais il peut se libérer de sa responsabilité
 dans la mesure où il établit que les biens reçus ne suffisent pas.
+Art. 19463
 
-Art. 19453
 E. ...
 
 Art. 195
@@ -3027,6 +3162,22 @@ convention contraire.
 2 Les dispositions sur le règlement des dettes entre époux sont réser-
 
 vées.
+
+61
+62
+63
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+45
+
+210
+
+Code civil
+
 Art. 195a
 G. Inventaire
 
@@ -3053,62 +3204,58 @@ II. Acquêts
 1 Sont acquêts les biens acquis par un époux à titre onéreux pendant le
 
 régime.
-53
-
-44
-
-Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-210
-
-Code civil
-
 2 Les acquêts d’un époux comprennent notamment:
 
 1.
 
-Le produit de son travail;
+le produit de son travail;
 
 2.
 
-Les sommes versées par des institutions de prévoyance en
+les sommes versées par des institutions de prévoyance en
 faveur du personnel ou par des institutions d’assurance ou de
 prévoyance sociale;
 
 3.
 
-Les dommages-intérêts dus à raison d’une incapacité de travail;
+les dommages-intérêts dus à raison d’une incapacité de travail;
 
 4.
 
-Les revenus de ses biens propres;
+les revenus de ses biens propres;
 
 5.
 
-Les biens acquis en remploi de ses acquêts.
+les biens acquis en remploi de ses acquêts.
 
 Art. 198
 III. Biens
 propres
 1. Légaux
 
+46
+
 Sont biens propres de par la loi:
 1.
 
-Les effets d’un époux exclusivement affectés à son usage personnel;
+les effets d’un époux exclusivement affectés à son usage personnel;
 
 2.
 
-Les biens qui lui appartiennent au début du régime ou qui lui
+les biens qui lui appartiennent au début du régime ou qui lui
 échoient ensuite par succession ou à quelque autre titre gratuit;
 
 3.
 
-Les créances en réparation d’un tort moral;
+les créances en réparation d’un tort moral;
 
 4.
 
-Les biens acquis en remploi des biens propres.
+les biens acquis en remploi des biens propres.
+
+210
+
+Code civil
 
 Art. 199
 2. Conventionnels
@@ -3145,23 +3292,19 @@ ses acquêts et de ses biens propres, dans les limites de loi.
 bien appartient en copropriété aux deux époux, aucun
 d’eux ne peut, sauf convention contraire, disposer de sa part sans le
 consentement de l’autre.
-45
-
-210
-
-Code civil
-
 Art. 202
+
 C. Dettes envers
 les tiers
 
 Chaque époux répond de ses dettes sur tous ses biens.
-Art. 203
 
 D. Dettes
 entre époux
 
 1 Le régime n’a pas d’effet sur l’exigibilité des dettes entre les époux.
+
+Art. 203
 2 Cependant, lorsque le règlement d’une dette ou la restitution d’une
 
 chose exposent l’époux débiteur à des difficultés graves qui mettent en
@@ -3176,6 +3319,18 @@ la dissolution
 
 1 Le régime est dissous au jour du décès d’un époux ou au jour du
 
+contrat adoptant un autre régime.
+2 S’il y a divorce, séparation de corps, nullité de mariage ou séparation
+
+de biens judiciaire, la dissolution du régime rétroagit au jour de la demande.
+
+47
+
+210
+
+Code civil
+
+Art. 205
 II. Reprises
 de biens et
 règlement
@@ -3184,11 +3339,6 @@ des dettes
 
 1 Chaque époux reprend ceux de ses biens qui sont en possession de
 
-contrat adoptant un autre régime.
-2 S’il y a divorce, séparation de corps, nullité de mariage ou séparation
-
-de biens judiciaire, la dissolution du régime rétroagit au jour de la demande.
-Art. 205
 son conjoint.
 2 Lorsqu’un bien est en copropriété, un époux peut demander, en sus
 
@@ -3211,13 +3361,6 @@ du bien à l’époque de l’aliénation.
 3 Par convention écrite, les époux peuvent écarter ou modifier la part à
 
 la plus-value d’un bien.
-
-46
-
-210
-
-Code civil
-
 Art. 207
 III. Détermination du bénéfice
 de chaque époux
@@ -3239,19 +3382,28 @@ leur composition au jour de la dissolution du régime.
 raison de la perte de sa capacité de travail est compté dans les biens
 propres à concurrence de la valeur capitalisée de la rente qui eût appartenu à cet époux à la dissolution du régime.
 Art. 208
+
+48
+
 1.
 
-Les biens qui en faisaient partie et dont l’époux a disposé par
+les biens qui en faisaient partie et dont l’époux a disposé par
 libéralités entre vifs sans le consentement de son conjoint dans
 les cinq années antérieures à la dissolution du régime, à l’exception des présents d’usage;
 
 2.
 
-Les aliénations de biens d’acquêts qu’un époux a faites pendant le régime dans l’intention de compromettre la participation de son conjoint.
+les aliénations de biens d’acquêts qu’un époux a faites pendant
+le régime dans l’intention de compromettre la participation de
+son conjoint.
 
-2 S’il s’élève une contestation sur des libéralités ou des aliénations su-
+210
 
-jettes à réunion, le jugement est opposable au tiers bénéficiaire pour
+Code civil
+
+2 S’il s’élève une contestation sur des libéralités ou des aliénations
+
+sujettes à réunion, le jugement est opposable au tiers bénéficiaire pour
 autant que le litige lui a été dénoncé.
 Art. 209
 3. Récompenses
@@ -3285,19 +3437,14 @@ d’estimation
 
 A la liquidation du régime matrimonial, les biens sont estimés à leur
 valeur vénale.
-47
 
-210
-
-Code civil
-
-Art. 212
 2. Valeur
 de rendement
 a. En général
 
 1 Lorsque l’époux propriétaire d’une entreprise agricole continue de
 
+Art. 212
 l’exploiter personnellement ou lorsque le conjoint survivant ou un descendant est en droit d’exiger qu’elle lui soit attribuée entièrement, la
 part à la plus-value et la créance de participation se calculent sur la
 base de la valeur de rendement.
@@ -3316,6 +3463,12 @@ particulières
 1 La valeur d’attribution peut être équitablement augmentée en raison
 
 de circonstances particulières.
+49
+
+210
+
+Code civil
+
 2 Ces circonstances sont notamment les besoins d’entretien du conjoint
 
 survivant, le prix d’acquisition de l’entreprise agricole, y compris les
@@ -3350,13 +3503,6 @@ ticipation au bénéfice.
 2 Ces conventions ne peuvent porter atteinte à la réserve des enfants
 
 non communs et de leurs descendants.
-
-48
-
-210
-
-Code civil
-
 Art. 217
 b. En cas de
 divorce, de
@@ -3385,7 +3531,7 @@ paiement
 et mobilier
 de ménage
 
-1 Pour assurer le maintien de ses conditions de vie, le conjoint sur-
+1 Pour assurer le maintien de ses conditions de vie, le conjoint survi-
 
 Art. 218
 part à la plus-value expose l’époux débiteur à des difficultés graves,
@@ -3395,7 +3541,16 @@ celui-ci peut solliciter des délais de paiement.
 quidation et peut être tenu de fournir des sûretés si les circonstances le
 justifient.
 Art. 219
-vivant peut demander qu’un droit d’usufruit ou d’habitation sur la maison ou l’appartement conjugal qu’occupaient les époux et qui appartenait au défunt lui soit attribué en imputation sur sa créance de participation; les clauses contraires du contrat de mariage sont réservées.
+
+50
+
+vant peut demander qu’un droit d’usufruit ou d’habitation sur la maison ou l’appartement conjugal qu’occupaient les époux et qui appar-
+
+210
+
+Code civil
+
+tenait au défunt lui soit attribué en imputation sur sa créance de participation; les clauses contraires du contrat de mariage sont réservées.
 2 Aux mêmes conditions, il peut demander l’attribution du mobilier de
 
 ménage en propriété.
@@ -3419,16 +3574,9 @@ les tiers qui ont bénéficié d’aliénations sujettes à réunion.
 
 cier ou ses héritiers ont connu la lésion et, dans tous les cas, après dix
 ans dès la dissolution du régime.
-
-49
-
-210
-
-Code civil
-
 3 Pour le surplus, les dispositions sur l’action successorale en réduction
 
-sont applicables par analogie.54
+sont applicables par analogie.64
 
 Chapitre III: De la communauté de biens
 Art. 221
@@ -3449,6 +3597,17 @@ universelle
 des époux qui ne sont pas biens propres de par la loi.
 2 La communauté appartient indivisément aux deux époux.
 3 Aucun d’eux ne peut disposer de sa part aux biens communs.
+
+64
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+
+51
+
+210
+
+Code civil
 
 Art. 223
 2. Communautés
@@ -3477,26 +3636,16 @@ Art. 225
 III. Biens
 propres
 
-1 Les biens propres sont constitués par contrat de mariage, par des libé-
+1 Les biens propres sont constitués par contrat de mariage, par des
 
-ralités provenant de tiers ou par l’effet de la loi.
-2 Les biens propres de chaque époux comprennent de par la loi les ef-
+libéralités provenant de tiers ou par l’effet de la loi.
+2 Les biens propres de chaque époux comprennent de par la loi les
 
-fets exclusivement affectés à son usage personnel, ainsi que ses créances en réparation d’un tort moral.
+effets exclusivement affectés à son usage personnel, ainsi que ses
+créances en réparation d’un tort moral.
 3 La réserve héréditaire d’un époux ne peut être constituée en biens
 
 propres par des parents si, d’après le contrat de mariage, elle doit entrer dans les biens communs.
-54
-
-50
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-
-210
-
-Code civil
-
 Art. 226
 IV. Preuve
 
@@ -3517,12 +3666,20 @@ communs
 
 Art. 227
 gale.
-2 Dans les limites de l’administration ordinaire, chaque époux peut en-
+2 Dans les limites de l’administration ordinaire, chaque époux peut
 
-gager la communauté et disposer des biens communs.
+engager la communauté et disposer des biens communs.
 Art. 228
+
+52
+
 la communauté et disposer des biens communs que conjointement ou
 avec le consentement l’un de l’autre.
+
+210
+
+Code civil
+
 2 Ce consentement est présumé au profit des tiers, à moins que ceux-ci
 
 ne sachent ou ne doivent savoir qu’il n’a pas été donné.
@@ -3561,12 +3718,6 @@ régime.
 
 2 Les frais de gestion grèvent les biens communs.
 
-51
-
-210
-
-Code civil
-
 Art. 232
 II. Biens
 propres
@@ -3586,23 +3737,28 @@ générales
 Chaque époux répond sur ses biens propres et sur les biens communs:
 1.
 
-Des dettes qu’il a contractées dans les limites de son pouvoir
-de représenter l’union conjugale et d’administrer les biens
-communs;
+des dettes qu’il a contractées dans les limites de son pouvoir de
+représenter l’union conjugale et d’administrer les biens communs;
 
 2.
 
-Des dettes qu’il a faites dans l’exercice d’une profession ou
+des dettes qu’il a faites dans l’exercice d’une profession ou
 dans l’exploitation d’une entreprise si ces activités sont exercées au moyen de biens communs, ou si leurs revenus tombent
 dans ces biens;
 
+53
+
+210
+
+Code civil
+
 3.
 
-Des dettes qui obligent aussi personnellement le conjoint;
+des dettes qui obligent aussi personnellement le conjoint;
 
 4.
 
-Des dettes à l’égard desquelles les époux sont convenus avec
+des dettes à l’égard desquelles les époux sont convenus avec
 un tiers que le débiteur répondra aussi sur les biens communs.
 
 Art. 234
@@ -3641,12 +3797,6 @@ de biens judiciaire, la dissolution du régime rétroagit au jour de la demande.
 3 La composition des biens communs et des biens propres est arrêtée
 
 au jour de la dissolution.
-52
-
-210
-
-Code civil
-
 Art. 237
 II. Attribution
 aux biens
@@ -3669,6 +3819,13 @@ l’une des masses a été payée de deniers provenant de l’autre.
 2 Une dette grève la masse avec laquelle elle est en rapport de con-
 
 nexité ou, dans le doute, les biens communs.
+
+54
+
+210
+
+Code civil
+
 Art. 239
 IV. Part à
 la plus-value
@@ -3711,13 +3868,6 @@ séparation de biens légale ou judiciaire, chacun des époux reprend
 ceux des biens communs qui auraient formé ses biens propres sous le
 régime de la participation aux acquêts.
 2 Les biens communs restants sont partagés par moitié entre les époux.
-
-53
-
-210
-
-Code civil
-
 3 Les clauses qui modifient le partage légal ne s’appliquent pas, à
 
 moins que le contrat de mariage ne prévoie expressément le contraire.
@@ -3739,7 +3889,15 @@ de ménage
 1 Lorsque la maison ou l’appartement qu’occupaient les époux, ou du
 
 Art. 244
-mobilier de ménage, étaient compris dans les biens communs, le conjoint survivant peut demander que la propriété de ces biens lui soit attribuée en imputation sur sa part.
+mobilier de ménage, étaient compris dans les biens communs, le conjoint survivant peut demander que la propriété de ces biens lui soit
+attribuée en imputation sur sa part.
+
+55
+
+210
+
+Code civil
+
 2 A la demande du conjoint survivant ou des autres héritiers légaux de
 
 l’époux défunt, le conjoint survivant peut, si les circonstances le justifient, se voir attribuer, en lieu et place de la propriété, un usufruit ou
@@ -3775,16 +3933,10 @@ Art. 248
 
 II. Preuve
 
-54
-
 1 Quiconque
 
 allègue qu’un bien appartient à l’un ou à l’autre des
 époux est tenu d’en établir la preuve.
-
-210
-
-Code civil
 
 2 A défaut de cette preuve, le bien est présumé appartenir en copro-
 
@@ -3806,6 +3958,13 @@ Art. 250
 chose exposent l’époux débiteur à des difficultés graves qui mettent en
 péril l’union conjugale, celui-ci peut solliciter des délais de paiement,
 à charge de fournir des sûretés si les circonstances le justifient.
+
+56
+
+210
+
+Code civil
+
 Art. 251
 D. Attribution
 d’un bien en copropriété
@@ -3816,9 +3975,9 @@ bien lui soit attribué entièrement s’il justifie d’un intérêt prépondé
 à charge de désintéresser son conjoint.
 
 Deuxième partie: Des parents
-Titre septième: De l’établissement de la filiation55
-Chapitre premier: Dispositions générales56
-Art. 25257
+Titre septième: De l’établissement de la filiation65
+Chapitre premier: Dispositions générales66
+Art. 25267
 A. Etablissement
 de la filiation
 en général
@@ -3829,16 +3988,30 @@ en général
 reconnaissance ou par jugement.
 3 La filiation résulte en outre de l’adoption.
 
-Art. 25358
+Art. 25368
 B. Constatation
 et contestation
 de la filiation
 I. ...
+II. Procédure
 
-55
-56
-57
-58
+65
+66
+67
+68
+69
+
+Art. 25469
+La procédure de constatation ou de contestation de la filiation est réglée par le droit cantonal, sous les réserves suivantes:
+1.
+
+le juge examine d’office les faits et apprécie librement les
+preuves;
+
+2.
+
+les parties et les tiers sont tenus de prêter leur concours aux expertises qui sont nécessaires pour élucider la filiation et qui
+peuvent leur être imposées sans danger pour leur santé.
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
@@ -3847,30 +4020,17 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-55
+57
 
 210
 
 Code civil
 
-Art. 25459
-II. Procédure
-
-La procédure de constatation ou de contestation de la filiation est réglée par le droit cantonal, sous les réserves suivantes:
-1.
-
-Le juge examine d’office les faits et apprécie librement les
-preuves;
-
-2.
-
-Les parties et les tiers sont tenus de prêter leur concours aux
-expertises qui sont nécessaires pour élucider la filiation et qui
-peuvent leur être imposées sans danger pour leur santé.
-
-Chapitre II: De la paternité du mari60
-Art. 25561
+Chapitre II: De la paternité du mari70
+Art. 25571
 A. Présomption
 
 1 L’enfant né pendant le mariage a pour père le mari.
@@ -3882,7 +4042,7 @@ cents jours s’il est prouvé qu’il a été conçu avant le décès du mari.
 
 dans les trois cents jours qui suivent le danger de mort ou les dernières
 nouvelles.
-Art. 25662
+Art. 25672
 B. Désaveu
 I. Qualité
 pour agir
@@ -3891,11 +4051,11 @@ pour agir
 
 1.
 
-Par le mari;
+par le mari;
 
 2.
 
-Par l’enfant, si la vie commune des époux a pris fin pendant sa
+par l’enfant, si la vie commune des époux a pris fin pendant sa
 minorité.
 
 2 L’action du mari est intentée contre l’enfant et la mère, celle de l’en-
@@ -3903,34 +4063,9 @@ minorité.
 fant contre le mari et la mère.
 3 Le mari ne peut intenter l’action s’il a consenti à la conception par un
 
-tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée63 est réservée en ce qui concerne l’action en désaveu
-de l’enfant64
-59
-60
-61
-62
-63
-64
-
-56
-
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-RS 814.90
-Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement
-assistée, en vigueur depuis le 1er janv. 2001 (RS 814.90).
-
-210
-
-Code civil
-
-Art. 256a65
+tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée73 est réservée en ce qui concerne l’action en désaveu
+de l’enfant74
+Art. 256a75
 II. Moyen
 1. Enfant
 conçu pendant
@@ -3942,8 +4077,37 @@ le mariage
 2 L’enfant né cent quatre-vingts jours au moins après la célébration du
 
 mariage ou trois cents jours au plus après sa dissolution par suite de
-décès est présumé avoir été conçu pendant le mariage.66
-Art. 256b67
+décès est présumé avoir été conçu pendant le mariage.76
+
+70
+71
+72
+73
+74
+75
+76
+
+58
+
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+RS 814.90
+Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement
+assistée, en vigueur depuis le 1er janv. 2001 (RS 814.90).
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+210
+
+Code civil
+
+Art. 256b77
 2. Enfant
 conçu avant
 le mariage
@@ -3954,17 +4118,18 @@ commune
 
 1 Lorsque l’enfant a été conçu avant la célébration du mariage ou lors-
 
-III. Délai
-
-1 Le mari doit intenter action au plus tard un an après qu’il a connu la
-
 qu’au moment de la conception la vie commune était suspendue, le
 demandeur n’a pas à prouver d’autre fait à l’appui de l’action.
 2 Toutefois, dans ce cas également, la paternité du mari est présumée
 
 lorsqu’il est rendu vraisemblable qu’il a cohabité avec sa femme à
 l’époque de la conception.
-Art. 256c68
+Art. 256c78
+
+III. Délai
+
+1 Le mari doit intenter action au plus tard un an après qu’il a connu la
+
 naissance et le fait qu’il n’est pas le père ou qu’un tiers a cohabité avec
 la mère à l’époque de la conception, mais en tout cas dans les cinq ans
 depuis la naissance.
@@ -3974,45 +4139,18 @@ qu’il a atteint l’âge de la majorité.
 3 L’action peut être intentée après l’expiration du délai lorsque de jus-
 
 tes motifs rendent le retard excusable.
-Art. 25769
+Art. 25779
 C. Conflit de
 présomptions
 
 1 Lorsqu’un enfant est né dans les trois cents jours qui suivent la dis-
 
 solution du mariage par suite de décès et que sa mère a contracté un
-nouveau mariage, le second mari est réputé être le père.70
+nouveau mariage, le second mari est réputé être le père.80
 2 Si cette présomption est écartée, le premier mari est réputé être le
 
 père.
-
-65
-66
-67
-68
-69
-70
-
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-
-57
-
-210
-
-Code civil
-
-Art. 25871
+Art. 25881
 D. Action des
 père et mère
 
@@ -4023,63 +4161,91 @@ son père ou par sa mère.
 2 Les dispositions sur le désaveu par le mari sont applicables par ana-
 
 logie.
+
+77
+78
+79
+80
+81
+
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+59
+
+210
+
+Code civil
+
 3 Le délai d’une année pour intenter l’action commence à courir au
 
 plus tôt lorsque le père ou la mère a appris le décès ou l’incapacité de
 discernement du mari.
-Art. 25972
+Art. 25982
 E. Mariage des
 père et mère
 
 1 Lorsque les père et mère se marient, les dispositions concernant l’en-
 
 fant né pendant le mariage sont applicables par analogie à l’enfant né
-avant leur mariage, dès que la paternité du mari est établie par une reconnaissance ou un jugement.
+avant leur mariage, dès que la paternité du mari est établie par une
+reconnaissance ou un jugement.
 2 La reconnaissance peut être attaquée:
 
 1.
 
-Par la mère;
+par la mère;
 
 2.
 
-Par l’enfant ou, après sa mort, par ses descendants, si la vie
+par l’enfant ou, après sa mort, par ses descendants, si la vie
 commune des époux a pris fin pendant sa minorité ou si la
 reconnaissance a eu lieu après qu’il a atteint l’âge de 12 ans
 révolus;
 
 3.
 
-Par la commune d’origine ou de domicile du mari;
+par la commune d’origine ou de domicile du mari;
 
 4.
 
-Par le mari.
+par le mari.
 
 3 Les dispositions sur la contestation de la reconnaissance sont appli-
 
 cables par analogie.
 
 Chapitre III:
-De la reconnaissance et du jugement de paternité73
-Art. 26074
+De la reconnaissance et du jugement de paternité83
+Art. 26084
 A. Reconnaissance
 I. Conditions
 et forme
 
-71
-72
-73
-74
-
-58
-
 1 Lorsque le rapport de filiation existe seulement avec la mère, le père
 
 peut reconnaître l’enfant.
+2 Si l’auteur de la reconnaissance est mineur ou interdit, le consente-
 
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+ment de ses père et mère ou de son tuteur est nécessaire.
+3 La reconnaissance a lieu par déclaration devant l’officier de l’état
+
+civil ou par testament ou, lorsqu’une action en constatation de paternité est pendante, devant le juge.
+
+82
+83
+84
+
+60
+
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
@@ -4091,13 +4257,7 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 
 Code civil
 
-2 Si l’auteur de la reconnaissance est mineur ou interdit, le consente-
-
-ment de ses père et mère ou de son tuteur est nécessaire.
-3 La reconnaissance a lieu par déclaration devant l’officier de l’état
-
-civil ou par testament ou, lorsqu’une action en constatation de paternité est pendante, devant le juge.
-Art. 260a75
+Art. 260a85
 II. Action en
 contestation
 1. Qualité
@@ -4115,7 +4275,7 @@ s’il était dans l’erreur concernant sa paternité.
 3 L’action est intentée contre l’auteur de la reconnaissance et contre
 
 l’enfant lorsque ceux-ci ne l’intentent pas eux-mêmes.
-Art. 260b76
+Art. 260b86
 2. Moyen
 
 1 Le demandeur doit prouver que l’auteur de la reconnaissance n’est
@@ -4125,7 +4285,7 @@ pas le père de l’enfant.
 
 teur de la reconnaissance rend vraisemblable qu’il a cohabité avec la
 mère à l’époque de la conception.
-Art. 260c77
+Art. 260c87
 3. Délai
 
 1 Le demandeur doit intenter l’action dans le délai d’un an à compter
@@ -4133,39 +4293,44 @@ Art. 260c77
 du jour où il a appris que la reconnaissance a eu lieu et que son auteur
 n’est pas le père ou qu’un tiers a cohabité avec la mère à l’époque de la
 conception, ou à compter du jour où l’erreur a été découverte ou de
-celui où la menace a été écartée, mais en tout cas dans les cinq ans depuis la reconnaissance.
+celui où la menace a été écartée, mais en tout cas dans les cinq ans
+depuis la reconnaissance.
 2 Dans tous les cas, l’action de l’enfant peut encore être intentée dans
 
 l’année après qu’il a atteint l’âge de la majorité.
 3 L’action peut être intentée après l’expiration du délai lorsque de jus-
 
 tes motifs rendent le retard excusable.
-75
-76
-77
-
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-
-59
-
-210
-
-Code civil
-
-Art. 26178
+Art. 26188
 B. Action en
 paternité
 I. Qualité
 pour agir
 
+85
+86
+87
+88
+
 1 La mère et l’enfant peuvent intenter action pour que la filiation soit
 
 constatée à l’égard du père.
+
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+61
+
+210
+
+Code civil
+
 2 L’action est intentée contre le père ou, s’il est décédé, contre ses des-
 
 cendants ou à leur défaut, dans l’ordre, contre ses père et mère, contre
@@ -4173,7 +4338,7 @@ ses frères et sœurs ou contre l’autorité compétente de son dernier domicil
 3 Lorsque le père est décédé, le juge informe l’épouse que l’action a
 
 été intentée afin qu’elle puisse sauvegarder ses intérêts.
-Art. 26279
+Art. 26289
 II. Présomption
 
 1 La paternité est présumée lorsque, entre le trois centième et le cent
@@ -4187,7 +4352,7 @@ avant la naissance et que le défendeur a cohabité avec la mère à l’époque
 3 La présomption cesse lorsque le défendeur prouve que sa paternité
 
 est exclue ou moins vraisemblable que celle d’un tiers.
-Art. 26380
+Art. 26390
 III. Délai
 
 1 L’action peut être intentée avant ou après la naissance de l’enfant,
@@ -4195,11 +4360,11 @@ III. Délai
 mais au plus tard:
 1.
 
-Par la mère, une année après la naissance;
+par la mère, une année après la naissance;
 
 2.
 
-Par l’enfant, une année après qu’il a atteint l’âge de la majorité.
+par l’enfant, une année après qu’il a atteint l’âge de la majorité.
 
 2 S’il existe déjà un rapport de filiation avec un autre homme, l’action
 
@@ -4209,14 +4374,11 @@ rapport.
 
 tes motifs rendent le retard excusable.
 
-78
-79
-80
+89
+90
 
-60
+62
 
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
@@ -4226,8 +4388,8 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 
 Code civil
 
-Chapitre IV:81 De l’adoption
-Art. 26482
+Chapitre IV:91 De l’adoption
+Art. 26492
 A. Adoption
 de mineurs
 I. Conditions
@@ -4237,7 +4399,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni
 des soins et ont pourvu à son éducation pendant au moins un an et si
 toutes les circonstances permettent de prévoir que l’établissement d’un
 lien de filiation servira au bien de l’enfant sans porter une atteinte inéquitable à la situation d’autres enfants des parents adoptifs.
-Art. 264a83
+Art. 264a93
 
 II. Adoption
 conjointe
@@ -4250,8 +4412,8 @@ jointe n’est pas permise à d’autres personnes.
 révolus.
 3 Un époux peut adopter l’enfant de son conjoint s’il est marié avec ce
 
-dernier depuis cinq ans.84
-Art. 264b85
+dernier depuis cinq ans.94
+Art. 264b95
 III. Adoption
 par une
 personne seule
@@ -4262,184 +4424,31 @@ personne seule
 lorsqu’une adoption conjointe se révèle impossible parce que le conjoint est devenu incapable de discernement de manière durable, ou
 qu’il est absent depuis plus de deux ans sans résidence connue, ou
 lorsque la séparation de corps a été prononcée depuis plus de trois ans.
-Art. 26586
+Art. 26596
 IV. Age et
 consentement
 de l’enfant
 
+91
+92
+
+93
+94
+95
+96
+
 1 L’enfant doit être d’au moins seize ans plus jeune que les parents
 
 adoptifs.
-2 L’adoption ne peut avoir lieu que du consentement de l’enfant, si ce
-
-dernier est capable de discernement.
-
-81
-82
-
-83
-84
-85
-86
 
 Anciennement chap. III.
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de
-La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption
+La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption
 internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
-1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
-
-61
-
-210
-
-Code civil
-
-3 Lorsque l’enfant est sous tutelle, l’autorité tutélaire de surveillance
-
-devra consentir à l’adoption, même s’il est capable de discernement.
-Art. 265a87
-V. Consentement 1 L’adoption requiert le consentement du père et de la mère de l’endes parents
-fant.
-1. Forme
-2 Le consentement est déclaré, par écrit ou oralement, à l’autorité tuté-
-
-laire du domicile ou du lieu de séjour des parents ou de l’enfant et il
-doit être consigné au procès-verbal.
-3 Il est valable, même s’il ne nomme pas les futurs parents adoptifs ou
-
-si ces derniers ne sont pas encore désignés.
-Art. 265b88
-2. Moment
-
-1 Le consentement ne peut être donné avant six semaines à compter de
-
-la naissance de l’enfant.
-2 Il peut être révoqué dans les six semaines qui suivent sa réception.
-3 S’il est renouvelé après avoir été révoqué, il est définitif.
-
-Art. 265c89
-3. Disposition du
-consentement
-a. Conditions
-
-Il peut être fait abstraction du consentement d’un des parents,
-1.
-
-Lorsqu’il est inconnu, absent depuis longtemps sans résidence
-connue ou incapable de discernement de manière durable;
-
-2.
-
-Lorsqu’il ne s’est pas soucié sérieusement de l’enfant.
-
-Art. 265d90
-b. Décision
-
-1 Lorsque l’enfant est placé en vue d’une future adoption et que le con-
-
-sentement d’un des parents fait défaut, l’autorité tutélaire du domicile
-de l’enfant décide, sur requête d’un organisme de placement ou des parents adoptifs et en règle générale avant le début du placement, si l’on
-peut faire abstraction de ce consentement.
-2 Dans les autres cas, c’est au moment de l’adoption qu’une décision
-
-sera prise à ce sujet.
-
-87
-88
-89
-90
-
-62
-
-Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-
-210
-
-Code civil
-
-3 Lorsqu’il est fait abstraction du consentement d’un des parents, parce
-
-qu’il ne s’est pas soucié sérieusement de l’enfant, la décision doit lui
-être communiquée par écrit.
-Art. 26691
-B. Adoption
-de majeurs et
-d’interdits
-
-1 En l’absence de descendants, une personne majeure ou interdite peut
-
-être adoptée:
-1.
-
-Lorsqu’elle souffre d’une infirmité physique ou mentale nécessitant une aide permanente et que les parents adoptifs lui ont
-fourni des soins pendant au moins cinq ans;
-
-2.
-
-Lorsque, durant sa minorité, les parents adoptifs lui ont fourni
-des soins et ont pourvu à son éducation pendant au moins cinq
-ans;
-
-3.
-
-Lorsqu’il y a d’autres justes motifs et qu’elle a vécu pendant
-au moins cinq ans en communauté domestique avec les parents
-adoptifs.
-
-2 Un époux ne peut être adopté sans le consentement de son conjoint.
-3 Au surplus, les dispositions sur l’adoption de mineurs s’appliquent
-
-par analogie.
-Art. 26792
-C. Effets
-I. En général
-
-1 L’enfant acquiert le statut juridique d’un enfant de ses parents adop-
-
-tifs.
-2 Les liens de filiation antérieurs sont rompus, sauf à l’égard du con-
-
-joint de l’adoptant.
-3 Un nouveau prénom peut être donné à l’enfant lors de l’adoption.
-
-Art. 267a93
-II. Droit
-de cité
-
-L’enfant mineur acquiert, en lieu et place de son droit de cité cantonal
-et communal antérieur, celui des parents adoptifs.
-Art. 26894
-
-D. Procédure
-I. En général
-
-91
-92
-93
-94
-
-1 L’adoption est prononcée par l’autorité cantonale compétente du do-
-
-micile des parents adoptifs.
-
-Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
-1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
 Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
@@ -4451,6 +4460,154 @@ Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
 
 Code civil
 
+2 L’adoption ne peut avoir lieu que du consentement de l’enfant, si ce
+
+dernier est capable de discernement.
+3 Lorsque l’enfant est sous tutelle, l’autorité tutélaire de surveillance
+
+devra consentir à l’adoption, même s’il est capable de discernement.
+Art. 265a97
+V. Consentement 1 L’adoption requiert le consentement du père et de la mère de l’endes parents
+fant.
+1. Forme
+2 Le consentement est déclaré, par écrit ou oralement, à l’autorité tuté-
+
+laire du domicile ou du lieu de séjour des parents ou de l’enfant et il
+doit être consigné au procès-verbal.
+3 Il est valable, même s’il ne nomme pas les futurs parents adoptifs ou
+
+si ces derniers ne sont pas encore désignés.
+Art. 265b98
+2. Moment
+
+1 Le consentement ne peut être donné avant six semaines à compter de
+
+la naissance de l’enfant.
+2 Il peut être révoqué dans les six semaines qui suivent sa réception.
+3 S’il est renouvelé après avoir été révoqué, il est définitif.
+
+Art. 265c99
+3. Disposition du
+consentement
+a. Conditions
+
+Il peut être fait abstraction du consentement d’un des parents,
+1.
+
+lorsqu’il est inconnu, absent depuis longtemps sans résidence
+connue ou incapable de discernement de manière durable;
+
+2.
+
+lorsqu’il ne s’est pas soucié sérieusement de l’enfant.
+
+Art. 265d100
+b. Décision
+
+1 Lorsque l’enfant est placé en vue d’une future adoption et que le con-
+
+sentement d’un des parents fait défaut, l’autorité tutélaire du domicile
+de l’enfant décide, sur requête d’un organisme de placement ou des parents adoptifs et en règle générale avant le début du placement, si l’on
+peut faire abstraction de ce consentement.
+
+97
+
+Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+98
+Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+99
+Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+100 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+
+64
+
+210
+
+Code civil
+
+2 Dans les autres cas, c’est au moment de l’adoption qu’une décision
+
+sera prise à ce sujet.
+3 Lorsqu’il est fait abstraction du consentement d’un des parents, parce
+
+qu’il ne s’est pas soucié sérieusement de l’enfant, la décision doit lui
+être communiquée par écrit.
+Art. 266101
+B. Adoption
+de majeurs et
+d’interdits
+
+1 En l’absence de descendants, une personne majeure ou interdite peut
+
+être adoptée:
+1.
+
+lorsqu’elle souffre d’une infirmité physique ou mentale nécessitant une aide permanente et que les parents adoptifs lui ont
+fourni des soins pendant au moins cinq ans;
+
+2.
+
+lorsque, durant sa minorité, les parents adoptifs lui ont fourni
+des soins et ont pourvu à son éducation pendant au moins cinq
+ans;
+
+3.
+
+lorsqu’il y a d’autres justes motifs et qu’elle a vécu pendant au
+moins cinq ans en communauté domestique avec les parents
+adoptifs.
+
+2 Un époux ne peut être adopté sans le consentement de son conjoint.
+3 Au surplus, les dispositions sur l’adoption de mineurs s’appliquent
+
+par analogie.
+Art. 267102
+C. Effets
+I. En général
+
+1 L’enfant acquiert le statut juridique d’un enfant de ses parents adop-
+
+tifs.
+2 Les liens de filiation antérieurs sont rompus, sauf à l’égard du con-
+
+joint de l’adoptant.
+3 Un nouveau prénom peut être donné à l’enfant lors de l’adoption.
+
+Art. 267a103
+II. Droit
+de cité
+
+L’enfant mineur acquiert, en lieu et place de son droit de cité cantonal
+et communal antérieur, celui des parents adoptifs.
+
+101
+
+Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
+1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+102 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+103 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+
+65
+
+210
+
+Code civil
+
+Art. 268104
+D. Procédure
+I. En général
+
+1 L’adoption
+
+est prononcée par l’autorité cantonale compétente du
+domicile des parents adoptifs.
+
 2 Lorsqu’une requête d’adoption est déposée, la mort ou l’incapacité
 
 de discernement de l’adoptant ne fait pas obstacle à l’adoption, si la
@@ -4459,7 +4616,7 @@ réalisation des autres conditions ne s’en trouve pas compromise.
 
 positions sur l’adoption de mineurs restent applicables si les conditions
 étaient réalisées auparavant.
-Art. 268a95
+Art. 268a105
 II. Enquête
 
 1 L’adoption ne peut être prononcée avant qu’une enquête portant sur
@@ -4475,17 +4632,18 @@ du lien nourricier.
 3 Lorsque les parents adoptifs ont des descendants, leur opinion doit
 
 être prise en considération.
-Art. 268b96
+Art. 268b106
 Dbis. Secret
-de l’adoption97
+de l’adoption107
 
 L’identité des parents adoptifs ne sera révélée aux parents de l’enfant
 qu’avec leur consentement.
-Art. 268c98
+Art. 268c108
 
 Dter. Information
 sur l’identité
-des parents biologiques
+des parents
+biologiques
 
 1 A partir de 18 ans révolus, l’enfant peut obtenir les données relatives
 
@@ -4493,32 +4651,35 @@ des parents biologiques
 2 Avant de communiquer à l’enfant les données demandées, l’autorité
 
 ou l’office qui les détient en informe les parents biologiques dans la
-mesure du possible. Si ces derniers refusent de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la personnalité des parents biologiques.
-3 Les cantons désignent un office approprié, qui conseille l’enfant, à sa
+mesure du possible. Si ces derniers refusent de rencontrer l’enfant,
+104
+105
+106
+107
+108
 
-demande.
+66
 
-95
-96
-97
-98
-
-64
-
+Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
+1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
 (RO 1972 2873 2882; FF 1971 I 1222).
 Anciennement ch. III.
 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
-sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale,
+sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale,
 en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
 
 210
 
 Code civil
 
-Art. 26999
+celui-ci doit en être avisé et doit être informé des droits de la personnalité des parents biologiques.
+3 Les cantons désignent un office approprié, qui conseille l’enfant, à sa
+
+demande.
+Art. 269109
 E. Action en
 annulation
 I. Motifs
@@ -4532,7 +4693,7 @@ juge, si le bien de l’enfant ne s’en trouve pas sérieusement compromis.
 2 Ce droit n’appartient toutefois pas aux parents s’ils peuvent recourir
 
 au Tribunal fédéral contre la décision.
-Art. 269a100
+Art. 269a110
 2. Autres vices
 
 1 Lorsque l’adoption est entachée d’autres vices, d’un caractère grave,
@@ -4542,13 +4703,13 @@ l’attaquer.
 2 L’action est toutefois exclue, si le vice a entre-temps été écarté ou s’il
 
 ne concerne que des prescriptions de procédure.
-Art. 269b101
+Art. 269b111
 II. Délai
 
 L’action doit être intentée dans les six mois à compter du jour où le
 motif en a été découvert et, dans tous les cas, dans les deux ans depuis
 l’adoption.
-Art. 269c102
+Art. 269c112
 
 F. Activité
 d’intermédiaire
@@ -4562,44 +4723,48 @@ en vue d’adoption.
 
 relation avec sa profession est soumis à autorisation; le placement par
 les organes de tutelle est réservé.
-3 Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la
+3 Le Conseil fédéral édicte les dispositions d’exécution; il règle en
+
+outre, s’agissant des conditions d’autorisation et de la surveillance, la
+
+109
+
+Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
+1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+110 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+111 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+112 Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de
+La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption
+internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+
+67
+
+210
+
+Code civil
+
 collaboration avec les autorités cantonales compétentes en matière de
 placement d’enfants en vue d’adoption.
 4 Les décisions de l’autorité de surveillance peuvent faire l’objet d’un
 
 recours à la commission de recours en matière d’activité d’intermédiaire en vue d’adoption.
 
-99
-
-Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le
-1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
-100 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-101 Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-102 Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de
-La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adption
-internationale, en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
-
-65
-
-210
-
-Code civil
-
-Titre huitième: Des effets de la filiation103
+Titre huitième: Des effets de la filiation113
 Chapitre premier:
-De la communauté entre les père et mère et les enfants104
-Art. 270105
+De la communauté entre les père et mère et les enfants114
+Art. 270115
 A. Nom
 de famille
 
 1 L’enfant de conjoints porte leur nom de famille.
 2 L’enfant dont la mère n’est pas mariée avec le père acquiert le nom
 
-de la mère ou, lorsque celle-ci porte un double nom à la suite d’un mariage conclu antérieurement, le premier de ces deux noms.106
-Art. 271107
+de la mère ou, lorsque celle-ci porte un double nom à la suite d’un
+mariage conclu antérieurement, le premier de ces deux noms.116
+Art. 271117
 B. Droit de cité
 cantonal
 et communal
@@ -4614,34 +4779,21 @@ de cité cantonal et communal de la mère.
 l’autorité parentale du père et reçoit par conséquent l’autorisation de
 prendre son nom de famille, il en acquiert également le droit de cité
 cantonal et communal.
-Art. 272108
+Art. 272118
 C. Devoirs
 réciproques
 
+113
+114
+115
+116
+117
+118
+
+68
+
 Les père et mère et l’enfant se doivent mutuellement l’aide, les égards
 et le respect qu’exige l’intérêt de la famille.
-Art. 273109
-
-D. Relations
-personnelles
-I. Père, mère et
-enfant
-1. Principe
-
-103
-104
-105
-106
-107
-108
-109
-
-66
-
-1 Le père ou la mère qui ne détient pas l’autorité parentale ou la garde
-
-ainsi que l’enfant mineur ont réciproquement le droit d’entretenir les
-relations personnelles indiquées par les circonstances.
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
@@ -4650,26 +4802,36 @@ Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
 210
 
 Code civil
 
+Art. 273119
+D. Relations
+personnelles
+I. Père, mère et
+enfant
+1. Principe
+
+1 Le père ou la mère qui ne détient pas l’autorité parentale ou la garde
+
+ainsi que l’enfant mineur ont réciproquement le droit d’entretenir les
+relations personnelles indiquées par les circonstances.
 2 Lorsque l’exercice ou le défaut d’exercice de ce droit est préjudicia-
 
 ble à l’enfant, ou que d’autres motifs l’exigent, l’autorité tutélaire peut
-rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions.
+rappeler les père et mère, les parents nourriciers ou l’enfant à leurs
+devoirs et leur donner des instructions.
 3 Le père ou la mère peut exiger que son droit d’entretenir des relations
 
 personnelles avec l’enfant soit réglé.
-Art. 274110
+Art. 274120
 2. Limites
 
 1 Le père et la mère doivent veiller à ne pas perturber les relations de
@@ -4686,7 +4848,7 @@ refusé ou retiré.
 
 peut être fait abstraction de leur consentement, le droit aux relations
 personnelles cesse lorsque l’enfant est placé en vue d’une adoption.
-Art. 274a111
+Art. 274a121
 II. Tiers
 
 1 Dans des circonstances exceptionnelles, le droit d’entretenir des rela-
@@ -4695,7 +4857,7 @@ tions personnelles peut aussi être accordé à d’autres personnes, en particu
 2 Les limites du droit aux relations personnelles des père et mère sont
 
 applicables par analogie.
-Art. 275112
+Art. 275122
 III. For et
 compétence
 
@@ -4703,38 +4865,42 @@ compétence
 
 dre les mesures nécessaires concernant les relations personnelles; la
 même compétence appartient en outre à l’autorité tutélaire du lieu de
-séjour de l’enfant si celle-ci a pris des mesures de protection en sa faveur ou qu’elle se prépare à en prendre.
-2 Le juge est compétent pour régler les relations personnelles lorsqu’il
 
-attribue l’autorité parentale ou la garde selon les dispositions régissant
-le divorce et la protection de l’union conjugale, ou qu’il modifie cette
-attribution ou la contribution d’entretien.
-110
+119
 
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+120 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-111 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+121 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 237 264; FF 1974 II 1).
-112 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+122 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
-67
+69
 
 210
 
 Code civil
 
+séjour de l’enfant si celle-ci a pris des mesures de protection en sa
+faveur ou qu’elle se prépare à en prendre.
+2 Le juge est compétent pour régler les relations personnelles lorsqu’il
+
+attribue l’autorité parentale ou la garde selon les dispositions régissant
+le divorce et la protection de l’union conjugale, ou qu’il modifie cette
+attribution ou la contribution d’entretien.
 3 Si des mesures concernant le droit du père et de la mère n’ont pas
 
 encore été prises, les relations personnelles ne peuvent être entretenues
 contre la volonté de la personne qui a l’autorité parentale ou à qui la
 garde de l’enfant est confiée.
-Art. 275a113
+Art. 275a123
 E. Information et 1 Le père ou la mère qui ne détient pas l’autorité parentale sera informé
 renseignements
 
-des événements particuliers survenant dans la vie de l’enfant et entendu avant la prise de décisions importantes pour le développement de
-celui-ci.
+des événements particuliers survenant dans la vie de l’enfant et entendu avant la prise de décisions importantes pour le développement
+de celui-ci.
 
 2 Il peut, tout comme le détenteur de l’autorité parentale, recueillir au-
 
@@ -4746,8 +4912,8 @@ son état et son développement.
 dispositions limitant le droit aux relations personnelles avec
 l’enfant et la compétence en la matière s’appliquent par analogie.
 
-Chapitre II: De l’obligation d’entretien des père et mère114
-Art. 276115
+Chapitre II: De l’obligation d’entretien des père et mère124
+Art. 276125
 A. Objet
 et étendue
 
@@ -4760,36 +4926,34 @@ n’est pas sous la garde de ses père et mère, par des prestations pécuniaire
 
 sure où l’on peut attendre de l’enfant qu’il subvienne à son entretien
 par le produit de son travail ou par ses autres ressources.
-Art. 277116
-B. Durée
 
-113
-
-1 L’obligation d’entretien des père et mère dure jusqu’à la majorité de
-l’enfant.
+123
 
 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
 (RO 1999 1118 1142; FF 1996 I 1).
-114 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+124 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 237 264; FF 1974 II 1).
-115 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-116 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+125 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-68
+70
 
 210
 
 Code civil
 
+Art. 277126
+B. Durée
+
+1 L’obligation d’entretien des père et mère dure jusqu’à la majorité de
+l’enfant.
 2 Si, à sa majorité, l’enfant n’a pas encore de formation appropriée, les
 
 père et mère doivent, dans la mesure où les circonstances permettent
 de l’exiger d’eux, subvenir à son entretien jusqu’à ce qu’il ait acquis
 une telle formation, pour autant qu’elle soit achevée dans les délais
-normaux.117
-Art. 278118
+normaux.127
+Art. 278128
 C. Parents
 mariés
 
@@ -4800,18 +4964,18 @@ conformément aux dispositions du droit du mariage.
 
 dans l’accomplissement de son obligation d’entretien envers les
 enfants nés avant le mariage.
-Art. 279119
+Art. 279129
 D. Action
 I. Qualité pour
-agir120
+agir130
 
 1 L’enfant peut agir contre son père et sa mère, ou contre les deux en-
 
 semble, afin de leur réclamer l’entretien pour l’avenir et pour l’année
 qui précède l’ouverture de l’action.
-2 et 3 ...121
+2 et 3 ...131
 
-Art. 280122
+Art. 280132
 II. Procédure
 
 1 Les cantons sont tenus de soumettre à une procédure simple et rapide
@@ -4820,25 +4984,16 @@ les litiges relatifs à l’obligation d’entretien.
 2 Le juge examine d’office les faits et apprécie librement les preuves.
 3 La demande d’aliments peut être cumulée avec l’action en paternité.
 
-Art. 281123
-III. Mesure
-provisoires
-1. En général
+126
+127
+128
+129
+130
+131
+132
 
-1 Une fois l’action introduite, le juge prend, à la requête du demandeur,
-
-les mesures provisoires nécessaires pour la durée du procès.
-2 Si la filiation est établie, le défendeur peut être tenu de consigner ou
-
-d’avancer des contributions équitables.
-117
-118
-119
-120
-121
-122
-123
-
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
 (RO 1995 1126 1132; FF 1993 I 1093).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
@@ -4850,19 +5005,28 @@ depuis le 1er janv. 2001 (RS 272).
 Abrogés par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-69
+71
 
 210
 
 Code civil
 
+Art. 281133
+III. Mesure
+provisoires
+1. En général
+
+1 Une fois l’action introduite, le juge prend, à la requête du demandeur,
+
+les mesures provisoires nécessaires pour la durée du procès.
+2 Si la filiation est établie, le défendeur peut être tenu de consigner ou
+
+d’avancer des contributions équitables.
 3 La consignation s’opère par versement à un établissement financier
 
 désigné par le juge.
-Art. 282124
+Art. 282134
 2. Avant la
 constatation
 de la paternité
@@ -4873,7 +5037,7 @@ et que la paternité du défendeur est rendue vraisemblable, celui-ci doit,
 sur requête du demandeur, même avant le jugement, consigner les frais
 d’accouchement et des contributions équitables pour l’entretien de la
 mère et de l’enfant.
-Art. 283125
+Art. 283135
 
 b. Paiement
 provisoire
@@ -4881,37 +5045,33 @@ provisoire
 Lorsque la paternité est présumée et le reste après l’administration des
 preuves immédiatement disponibles, le défendeur doit, sur requête du
 demandeur, même avant le jugement, contribuer d’une manière équitable à l’entretien de l’enfant.
-Art. 284126
+Art. 284136
 Le juge compétent pour connaître de l’action statue sur la consignation, les paiements provisoires, le versement des montants consignés et
 le remboursement des paiements provisoires.
 
 3. For
 
-Art. 285127
+Art. 285137
 IV. Etendue
 de la contribution d’entretien
+
+133
+134
+135
+136
+137
+138
+
+72
 
 1 La contribution d’entretien doit correspondre aux besoins de l’enfant
 
 ainsi qu’à la situation et aux ressources des père et mère; il est tenu
 compte de la fortune et des revenus de l’enfant ainsi que de la participation de celui des parents qui n’a pas la garde de l’enfant à la prise en
-charge de ce dernier.128
-2 Sauf décision contraire du juge, les allocations pour enfants, les ren-
+charge de ce dernier.138
 
-tes d’assurances sociales et d’autres prestations destinées à l’entretien
-de l’enfant, qui reviennent à la personne tenue de pourvoir à son entretien, doivent être versées en sus de la contribution d’entretien.
-2bis Les rentes d’assurances sociales ou d’autres prestations destinées à
-l’entretien de l’enfant qui reviennent par la suite au père ou à la mère
-en raison de leur âge ou de leur invalidité et en remplacement du reve-
-
-124
-125
-126
-127
-128
-
-70
-
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
@@ -4927,12 +5087,18 @@ Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 
 Code civil
 
-nu d’une activité, doivent être versées à l’enfant; le montant de la
-contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.129
+2 Sauf décision contraire du juge, les allocations pour enfants, les ren-
+
+tes d’assurances sociales et d’autres prestations destinées à l’entretien
+de l’enfant, qui reviennent à la personne tenue de pourvoir à son entretien, doivent être versées en sus de la contribution d’entretien.
+2bis Les rentes d’assurances sociales ou d’autres prestations destinées à
+l’entretien de l’enfant qui reviennent par la suite au père ou à la mère
+en raison de leur âge ou de leur invalidité et en remplacement du revenu d’une activité, doivent être versées à l’enfant; le montant de la
+contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.139
 3 La contribution d’entretien doit être versée d’avance, aux époques
 
 fixées par le juge.
-Art. 286130
+Art. 286140
 V. Faits
 nouveaux
 
@@ -4945,8 +5111,8 @@ besoins de l’enfant, les ressources des père et mère ou le coût de la vie.
 contribution d’entretien à la demande du père, de la mère ou de l’enfant.
 3 Le juge peut contraindre les parents à verser une contribution spé-
 
-ciale lorsque des besoins extraordinaires imprévus de l’enfant le requièrent.131
-Art. 287132
+ciale lorsque des besoins extraordinaires imprévus de l’enfant le requièrent.141
+Art. 287142
 E. Convention
 concernant
 l’obligation
@@ -4966,90 +5132,80 @@ l’approbation de l’autorité tutélaire de surveillance.
 3 Si la convention est conclue dans une procédure judiciaire, le juge est
 
 compétent pour l’approbation.
-Art. 288133
-II. Indemnité
-unique
 
-129
-130
-131
-132
-133
-
-1 Si l’intérêt de l’enfant le justifie, les parties peuvent convenir que
-
-l’obligation d’entretien sera exécutée par le versement d’une indemnité
-unique.
+139
 
 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+140 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
+141 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+142 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-71
+73
 
 210
 
 Code civil
 
+Art. 288143
+II. Indemnité
+unique
+
+1 Si l’intérêt de l’enfant le justifie, les parties peuvent convenir que
+
+l’obligation d’entretien sera exécutée par le versement d’une indemnité
+unique.
 2 La convention ne lie l’enfant que:
 
 1.
 
-Lorsqu’elle a été approuvée par l’autorité tutélaire de surveillance ou, si elle a été conclue dans une procédure judiciaire, par le juge, et
+lorsqu’elle a été approuvée par l’autorité tutélaire de surveillance ou, si elle a été conclue dans une procédure judiciaire,
+par le juge, et
 
 2.
 
-Lorsque l’indemnité a été versée à l’office qu’ils ont désigné.
+lorsque l’indemnité a été versée à l’office qu’ils ont désigné.
 
-Art. 289134
+Art. 289144
 F. Paiement
 I. Créancier
 
 1 Les contributions d’entretien sont dues à l’enfant et sont versées du-
 
 rant sa minorité à son représentant légal ou au parent qui en assume la
-garde.135
+garde.145
 2 La prétention à la contribution d’entretien passe avec tous les droits
 
 qui lui sont rattachés à la collectivité publique lorsque celle-ci assume
 l’entretien de l’enfant.
-Art. 290136
+Art. 290146
 II. Exécution
 1. Aide
 appropriée
 
 Lorsque le père ou la mère néglige son obligation d’entretien, l’autorité tutélaire ou un autre office désigné par le droit cantonal aide de
 manière adéquate et gratuitement l’autre parent qui le demande à obtenir l’exécution des prestations d’entretien.
-Art. 291137
+Art. 291147
 
 2. Avis aux
 débiteurs
 
+143
+144
+145
+146
+147
+
+74
+
 Lorsque les père et mère négligent de prendre soin de l’enfant, le juge
 peut prescrire à leurs débiteurs d’opérer tout ou partie de leurs paiements entre les mains du représentant légal de l’enfant.
-Art. 292138
 
-III. Sûretés
-
-134
-135
-136
-137
-138
-
-72
-
-Lorsque les père et mère persistent à négliger leur obligation d’entretien ou qu’il y a lieu d’admettre qu’ils se préparent à fuir, dilapident
-leur fortune ou la font disparaître, le juge peut les astreindre à fournir
-des sûretés appropriées pour les contributions d’entretien futures.
-
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
@@ -5058,14 +5214,19 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
 210
 
 Code civil
 
-Art. 293139
+Art. 292148
+III. Sûretés
+
+Lorsque les père et mère persistent à négliger leur obligation d’entretien ou qu’il y a lieu d’admettre qu’ils se préparent à fuir, dilapident
+leur fortune ou la font disparaître, le juge peut les astreindre à fournir
+des sûretés appropriées pour les contributions d’entretien futures.
+Art. 293149
+
 G. Droit
 public
 
@@ -5077,7 +5238,7 @@ mère ni l’enfant ne peuvent les assumer.
 
 de l’enfant lorsque les père et mère ne satisfont pas à leur obligation
 d’entretien.
-Art. 294140
+Art. 294150
 H. Parents
 nourriciers
 
@@ -5088,7 +5249,7 @@ des circonstances, les parents nourriciers ont droit à une rémunération
 2 La gratuité est présumée lorsqu’il s’agit d’enfants de proches parents
 
 ou d’enfants accueillis en vue de leur adoption.
-Art. 295141
+Art. 295151
 J. Droits
 de la mère
 non mariée
@@ -5099,49 +5260,52 @@ demander au père ou à ses héritiers, au plus tard dans l’année qui suit
 la naissance, de l’indemniser:
 1.
 
-Des frais de couches;
+des frais de couches;
 
 2.
 
-Des frais d’entretien, au moins pour quatre semaines avant et
+des frais d’entretien, au moins pour quatre semaines avant et
 au moins pour huit semaines après la naissance;
 
 3.
 
-Des autres dépenses occasionnées par la grossesse et l’accouchement, y compris le premier trousseau de l’enfant.
+des autres dépenses occasionnées par la grossesse et l’accouchement, y compris le premier trousseau de l’enfant.
 
 2 Pour des raisons d’équité, le juge peut allouer tout ou partie de ces
 
 indemnités, même si la grossesse a pris fin prématurément.
-3 Dans la mesure où les circonstances le justifient, les prestations de
 
-tiers auxquelles la mère a droit en vertu de la loi ou d’un contrat sont
-imputées sur ces indemnités.
-
-139
+148
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-140 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+149 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-141 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+150 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+151 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-73
+75
 
 210
 
 Code civil
 
-Chapitre III: De l’autorité parentale142
-Art. 296143
+3 Dans la mesure où les circonstances le justifient, les prestations de
+
+tiers auxquelles la mère a droit en vertu de la loi ou d’un contrat sont
+imputées sur ces indemnités.
+
+Chapitre III: De l’autorité parentale152
+Art. 296153
 A. Conditions
 I. En général
 
 1 L’enfant est soumis, pendant sa minorité, à l’autorité parentale.
 2 Les mineurs et les interdits n’ont pas l’autorité parentale.
 
-Art. 297144
+Art. 297154
 II. Parents
 mariés
 
@@ -5153,8 +5317,8 @@ commun.
 de corps, le juge peut confier l’autorité parentale à un seul des époux.
 3 A la mort de l’un des époux, l’autorité parentale appartient au survi-
 
-vant; en cas de divorce, le juge l’attribue selon les dispositions applicables en la matière.145
-Art. 298146
+vant; en cas de divorce, le juge l’attribue selon les dispositions applicables en la matière.155
+Art. 298156
 III. Parents
 non mariés
 1. En général
@@ -5166,28 +5330,16 @@ tient à la mère.
 
 l’autorité parentale, l’autorité tutélaire transfère l’autorité parentale au
 père ou nomme un tuteur à l’enfant, selon ce que le bien de l’enfant
-commande.147
-Art. 298a148
-2. Autorité
-parentale
-conjointe
+commande.157
 
-142
-143
-144
-145
-146
-147
-148
+152
+153
+154
+155
+156
+157
 
-74
-
-1 Sur requête conjointe des père et mère, l’autorité tutélaire attribue
-
-l’autorité parentale conjointement aux deux parents, pour autant que
-cela soit compatible avec le bien de l’enfant et qu’ils soumettent à sa
-ratification une convention qui détermine leur participation à la prise
-en charge de l’enfant et la répartition des frais d’entretien de celui-ci.
+76
 
 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 237 264; FF 1974 II 1).
@@ -5201,25 +5353,34 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
-(RO 1999 1118 1142; FF 1996 I 1).
 
 210
 
 Code civil
 
+Art. 298a158
+2. Autorité
+parentale
+conjointe
+
+1 Sur requête conjointe des père et mère, l’autorité tutélaire attribue
+
+l’autorité parentale conjointement aux deux parents, pour autant que
+cela soit compatible avec le bien de l’enfant et qu’ils soumettent à sa
+ratification une convention qui détermine leur participation à la prise
+en charge de l’enfant et la répartition des frais d’entretien de celui-ci.
 2 A la requête du père ou de la mère, de l’enfant ou de l’autorité tuté-
 
 laire, l’autorité tutélaire de surveillance modifie l’attribution de
 l’autorité parentale lorsque des faits nouveaux importants l’exigent
 pour le bien de l’enfant.
-Art. 299149
+Art. 299159
 IV. Beauxparents
 
 Chaque époux est tenu d’assister son conjoint de façon appropriée
 dans l’exercice de l’autorité parentale à l’égard des enfants de l’autre
 et de le représenter lorsque les circonstances l’exigent.
-Art. 300150
+Art. 300160
 
 V. Parents
 nourriciers
@@ -5230,7 +5391,7 @@ d’autres mesures, représentent les père et mère dans l’exercice de l’au
 2 Les parents nourriciers seront entendus avant toute décision impor-
 
 tante.
-Art. 301151
+Art. 301161
 B. Contenu
 I. En général
 
@@ -5238,40 +5399,38 @@ I. En général
 
 son éducation en vue de son bien et prennent les décisions nécessaires,
 sous réserve de sa propre capacité.
-2 L’enfant doit obéissance à ses père et mère, qui lui accordent la liber-
+2 L’enfant doit obéissance à ses père et mère, qui lui accordent la li-
 
-té d’organiser sa vie selon son degré de maturité et tiennent compte
+berté d’organiser sa vie selon son degré de maturité et tiennent compte
 autant que possible de son avis pour les affaires importantes.
 3 L’enfant ne peut quitter la communauté domestique sans l’assenti-
 
 ment de ses père et mère; il ne peut pas non plus leur être enlevé sans
 cause légitime.
 4 Les père et mère choisissent le prénom de l’enfant.
+158
 
-Art. 302152
-II. Education
-
-1 Les père et mère sont tenus d’élever l’enfant selon leurs facultés et
-
-leurs moyens et ils ont le devoir de favoriser et de protéger son développement corporel, intellectuel et moral.
-
-149
-
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
+(RO 1999 1118 1142; FF 1996 I 1).
+159 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-150 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+160 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-151 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-152 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+161 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-75
+77
 
 210
 
 Code civil
 
+Art. 302162
+II. Education
+
+1 Les père et mère sont tenus d’élever l’enfant selon leurs facultés et
+
+leurs moyens et ils ont le devoir de favoriser et de protéger son développement corporel, intellectuel et moral.
 2 Ils doivent donner à l’enfant, en particulier à celui qui est atteint de
 
 déficiences physiques ou mentales, une formation générale et professionnelle appropriée, correspondant autant que possible à ses goûts et à
@@ -5280,7 +5439,7 @@ ses aptitudes.
 
 lorsque les circonstances l’exigent, avec les institutions publiques et
 d’utilité publique de protection de la jeunesse.
-Art. 303153
+Art. 303163
 III. Education
 religieuse
 
@@ -5293,7 +5452,7 @@ nulles toutes conventions qui limiteraient leur liberté à cet
 3 L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa con-
 
 fession.
-Art. 304154
+Art. 304164
 IV. Représentation
 1. A l’égard
 des tiers
@@ -5305,12 +5464,30 @@ représentants légaux de leurs enfants à l’égard des tiers.
 2 Lorsque les père et mère sont tous deux détenteurs de l’autorité pa-
 
 rentale, les tiers de bonne foi peuvent présumer que chaque parent agit
-avec le consentement de l’autre.155
-3 Les dispositions sur la représentation du pupille s’appliquent par ana-
+avec le consentement de l’autre.165
+3 Les
 
-logie, à l’exclusion de celles qui concernent le concours des autorités
-de tutelle.
-Art. 305156
+dispositions sur la représentation du pupille s’appliquent par
+analogie, à l’exclusion de celles qui concernent le concours des autorités de tutelle.
+
+162
+
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+163 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+164 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+165 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+78
+
+210
+
+Code civil
+
+Art. 305166
 b. Capacité
 de l’enfant
 
@@ -5320,25 +5497,7 @@ celle du mineur sous tutelle.
 2 L’enfant qui s’oblige est tenu sur ses propres biens, sans égard aux
 
 droits d’administration et de jouissance des père et mère.
-
-153
-
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-154 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-155 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-156 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-76
-
-210
-
-Code civil
-
-Art. 306157
+Art. 306167
 2. A l’égard
 de la famille
 
@@ -5348,7 +5507,7 @@ ce cas, il n’est pas tenu lui-même, mais il oblige ses père et mère.
 
 lorsque, dans une affaire, les intérêts des père et mère s’opposent à
 ceux de l’enfant.
-Art. 307158
+Art. 307168
 C. Protection
 de l’enfant
 I. Mesures
@@ -5365,7 +5524,7 @@ cas, hors de la communauté familiale de leur père et mère.
 
 riciers ou l’enfant à leurs devoirs, donner des indications ou instructions relatives au soin, à l’éducation et à la formation de l’enfant, et
 désigner une personne ou un office qualifiés qui aura un droit de regard et d’information.
-Art. 308159
+Art. 308169
 II. Curatelle
 1. En général
 
@@ -5378,8 +5537,24 @@ appui dans le soin de l’enfant.
 présenter l’enfant pour faire valoir sa créance alimentaire et d’autres
 droits, ainsi que la surveillance des relations personnelles.
 3 L’autorité parentale peut être limitée en conséquence.
+166
 
-Art. 309160
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+167 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+168 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+169 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+79
+
+210
+
+Code civil
+
+Art. 309170
 2. Constatation
 de la paternité
 
@@ -5388,24 +5563,6 @@ de la paternité
 rité tutélaire ou que celle-ci a été informée de l’accouchement, elle
 nomme un curateur chargé d’établir la filiation paternelle, de conseiller
 et d’assister la mère d’une façon appropriée.
-
-157
-
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-158 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-159 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-160 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-77
-
-210
-
-Code civil
-
 2 Elle prend la même mesure lorsque la filiation a été écartée à la suite
 
 d’une contestation.
@@ -5413,7 +5570,7 @@ d’une contestation.
 
 tée dans les deux ans qui suivent la naissance, l’autorité tutélaire décide, sur proposition du curateur, s’il y a lieu de lever la curatelle ou de
 prendre d’autres mesures pour protéger l’enfant.
-Art. 310161
+Art. 310171
 III. Retrait du
 droit de garde
 des père et mère
@@ -5432,12 +5589,14 @@ moyens seraient inefficaces.
 enfant a vécu longtemps chez des parents nourriciers,
 l’autorité tutélaire peut interdire aux père et mère de le reprendre s’il
 existe une menace sérieuse que son développement soit ainsi compromis.
-Art. 311162
+Art. 311172
 
 IV. Retrait de
 l’autorité parentale
 1. Par l’autorité
 tutélaire de surveillance
+
+170
 
 1 Lorsque d’autres mesures de protection de l’enfant sont demeurées
 
@@ -5445,15 +5604,28 @@ sans résultat ou paraissent d’emblée insuffisantes, l’autorité tutélaire
 de surveillance prononce le retrait de l’autorité parentale:
 1.
 
-Lorsque, pour cause d’inexpérience, de maladie, d’infirmité,
+lorsque, pour cause d’inexpérience, de maladie, d’infirmité,
 d’absence ou d’autres motifs analogues, les père et mère ne
 sont pas en mesure d’exercer correctement l’autorité parentale;
 
 2.
 
-Lorsque les père et mère ne se sont pas souciés sérieusement
-de l’enfant ou qu’ils ont manqué gravement à leurs devoirs
-envers lui.
+lorsque les père et mère ne se sont pas souciés sérieusement de
+l’enfant ou qu’ils ont manqué gravement à leurs devoirs envers
+lui.
+
+Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+171 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+172 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+80
+
+210
+
+Code civil
 
 2 Si le père et la mère sont déchus de l’autorité parentale, un tuteur est
 
@@ -5461,35 +5633,21 @@ nommé à l’enfant.
 3 Lorsque le contraire n’a pas été ordonné expressément, les effets du
 
 retrait s’étendent aux enfants nés après qu’il a été prononcé.
-
-161
-
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-162 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-78
-
-210
-
-Code civil
-
-Art. 312163
+Art. 312173
 2. Par l’autorité
 tutélaire
 
 L’autorité tutélaire prononce le retrait de l’autorité parentale:
 1.
 
-Lorsque les père et mère le demandent pour de justes motifs;
+lorsque les père et mère le demandent pour de justes motifs;
 
 2.
 
-Lorsqu’ils ont donné leur consentement à l’adoption future de
+lorsqu’ils ont donné leur consentement à l’adoption future de
 l’enfant par des tiers anonymes.
 
-Art. 313164
+Art. 313174
 V. Faits
 nouveaux
 
@@ -5499,38 +5657,25 @@ vent être adaptées à la nouvelle situation.
 2 L’autorité parentale ne peut pas être rétablie avant un an à compter
 
 du retrait.
-Art. 314165
+Art. 314175
 VI. Procédure
-1. En général166
+1. En général176
 
 La procédure est réglée par la législation cantonale, sous réserve des
 prescriptions suivantes:
-1.167 Avant d’ordonner une mesure de protection de l’enfant, l’autorité tutélaire ou le tiers nommé à cet effet entend l’enfant personnellement et de manière appropriée, pour autant que son
-âge ou d’autres motifs importants ne s’opposent pas à l’audition.
+1.177 avant d’ordonner une mesure de protection de l’enfant, l’autorité tutélaire ou le tiers nommé à cet effet entend l’enfant personnellement et de manière appropriée, pour autant que son
+âge ou d’autres motifs importants ne s’opposent pas à l’audition;
 2.
 
-Lorsqu’un recours contre une mesure de protection de l’enfant
-a un effet suspensif, l’autorité qui l’a ordonnée ou l’autorité de
+173
+174
+175
+176
+177
+
+lorsqu’un recours contre une mesure de protection de l’enfant a
+un effet suspensif, l’autorité qui l’a ordonnée ou l’autorité de
 recours peut le priver de cet effet.
-
-Art. 314a168
-2. Privation de
-liberté à des fins
-d’assistance
-
-1 Lorsque l’enfant est placé dans un établissement par une autorité, les
-
-dispositions relatives au contrôle judiciaire et à la procédure en cas de
-privation de liberté à des fins d’assistance à l’égard de personnes majeures ou interdites s’appliquent par analogie.
-2 Si l’enfant n’a pas encore atteint l’âge de 16 ans révolus, il ne peut
-
-lui-même en appeler au juge.
-163
-164
-165
-166
-167
-168
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
@@ -5542,23 +5687,33 @@ Nouvelle teneur selon le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1e
 (RO 1980 31 35; FF 1977 III 1).
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
 
-79
+81
 
 210
 
 Code civil
 
-3 Pour les cas de péril en la demeure ou de maladie psychique, les can-
+Art. 314a178
+2. Privation de
+liberté à des fins
+d’assistance
 
-tons peuvent attribuer la compétence de placer l’enfant dans un établissement non seulement à l’autorité tutélaire mais aussi à d’autres
+1 Lorsque l’enfant est placé dans un établissement par une autorité, les
+
+dispositions relatives au contrôle judiciaire et à la procédure en cas de
+privation de liberté à des fins d’assistance à l’égard de personnes majeures ou interdites s’appliquent par analogie.
+2 Si l’enfant n’a pas encore atteint l’âge de 16 ans révolus, il ne peut
+
+lui-même en appeler au juge.
+3 Pour les cas de péril en la demeure ou de maladie psychique, les
+
+cantons peuvent attribuer la compétence de placer l’enfant dans un établissement non seulement à l’autorité tutélaire mais aussi à d’autres
 offices appropriés.
-Art. 315169
+Art. 315179
 VII. For et
 compétence
-1. En général170
+1. En général180
 
 1 Les mesures de protection de l’enfant sont ordonnées par les autorités
 
@@ -5571,7 +5726,7 @@ a péril en la demeure, les autorités du lieu où se trouve l’enfant sont
 3 Lorsque cette autorité ordonne une mesure de protection de l’enfant,
 
 elle en avise l’autorité du domicile.
-Art. 315a171
+Art. 315a181
 2. Dans une
 procédure
 matrimoniale
@@ -5588,12 +5743,28 @@ de ce dernier et charge les autorités de tutelle de leur exécution.
 res de protection de l’enfant qui ont déjà été prises.
 3 Les autorités de tutelle demeurent toutefois compétentes pour:
 
-169
-
 1.
+
+178
 
 poursuivre une procédure de protection de l’enfant introduite
 avant la procédure judiciaire;
+
+Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+179 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+180 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+181 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237; FF 1974 II 1). Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998,
+en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+
+82
+
+210
+
+Code civil
 
 2.
 
@@ -5601,21 +5772,7 @@ prendre les mesures immédiatement nécessaires à la protection
 de l’enfant lorsqu’il est probable que le juge ne pourra pas les
 prendre à temps.
 
-Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-170 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-171 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237; FF 1974 II 1). Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998,
-en vigueur depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-
-80
-
-210
-
-Code civil
-
-Art. 315b172
+Art. 315b182
 b. Modification
 des mesures
 judiciaires
@@ -5640,7 +5797,7 @@ s’appliquent par analogie.
 
 2 Dans les autres cas, les autorités de tutelle sont compétentes.
 
-Art. 316173
+Art. 316183
 VIII. Surveillance des
 enfants placés
 chez des
@@ -5652,10 +5809,10 @@ nourriciers
 l’autorisation et à la surveillance de l’autorité tutélaire ou d’un autre
 office du domicile des parents nourriciers, désigné par le droit cantonal.
 1bis Lorsqu’un enfant est placé en vue de son adoption, une autorité
-cantonale unique est compétente.174
+cantonale unique est compétente.184
 2 Le Conseil fédéral édicte des prescriptions d’exécution.
 
-Art. 317175
+Art. 317185
 IX. Collaboration dans
 la protection
 de la jeunesse
@@ -5664,26 +5821,26 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 pour la protection de l’enfance, du droit pénal des mineurs et d’autres
 formes d’aide à la jeunesse.
 
-172
+182
 
 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
 (RO 1999 1118 1142; FF 1996 I 1).
-173 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+183 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-174 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
-sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale,
+184 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
+sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale,
 en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
-175 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+185 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-81
+83
 
 210
 
 Code civil
 
-Chapitre IV: Des biens des enfants176
-Art. 318177
+Chapitre IV: Des biens des enfants186
+Art. 318187
 A. Administration
 
 1 Les père et mère administrent les biens de l’enfant aussi longtemps
@@ -5696,7 +5853,7 @@ qu’ils ont l’autorité parentale.
 
 tance des biens de l’enfant et la situation personnelle des père et mère,
 elle ordonne la remise périodique de comptes et de rapports.
-Art. 319178
+Art. 319188
 B. Utilisation
 des revenus
 
@@ -5706,7 +5863,7 @@ pour son entretien, son éducation et sa formation et, dans la mesure où
 cela est équitable, pour les besoins du ménage.
 2 Le surplus passe dans les biens de l’enfant.
 
-Art. 320179
+Art. 320189
 C. Prélèvements
 sur les biens de
 l’enfant
@@ -5719,7 +5876,7 @@ semblables peuvent être utilisés par tranches pour l’entretien de l’enfant
 ou à la formation de l’enfant, l’autorité tutélaire peut permettre aux
 père et mère de prélever sur les autres biens de l’enfant la contribution
 qu’elle fixera.
-Art. 321180
+Art. 321190
 D. Biens
 libérés
 I. Biens remis
@@ -5732,13 +5889,13 @@ utiliseront pas.
 2 Ces libéralités ne sont soustraites à l’administration des père et mère
 
 que si le disposant l’a expressément ordonné lorsqu’il les a faites.
-176
-177
-178
-179
-180
+186
+187
+188
+189
+190
 
-82
+84
 
 Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 237 264; FF 1974 II 1).
@@ -5755,7 +5912,7 @@ Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 
 Code civil
 
-Art. 322181
+Art. 322191
 II. Réserve
 héréditaire
 
@@ -5766,7 +5923,7 @@ héréditaire
 
 peut astreindre celui-ci à présenter périodiquement un rapport et des
 comptes.
-Art. 323182
+Art. 323192
 III. Produit du
 travail, fonds
 professionnel
@@ -5778,7 +5935,7 @@ une profession ou une industrie.
 2 Lorsque l’enfant vit en ménage commun avec ses père et mère, ceux-
 
 ci peuvent exiger qu’il contribue équitablement à son entretien.
-Art. 324183
+Art. 324193
 E. Protection
 des biens
 de l’enfant
@@ -5793,10 +5950,10 @@ l’enfant.
 
 nistration et, lorsque les comptes et le rapport périodiques ne suffisent
 pas, exiger une consignation ou des sûretés.
-3 Pour la procédure, le for et la compétence, les dispositions sur la pro-
+3 Pour la procédure, le for et la compétence, les dispositions sur la
 
-tection de l’enfant sont applicables par analogie.
-Art. 325184
+protection de l’enfant sont applicables par analogie.
+Art. 325194
 II. Retrait de
 l’administration
 
@@ -5812,24 +5969,24 @@ sont pas administrés par les père et mère sont mis en péril.
 tants prélevés sur ces biens ne soient pas utilisés conformément à la
 loi, l’autorité tutélaire peut également en confier l’administration à un
 curateur.
-181
+191
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-182 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+192 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-183 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+193 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-184 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
+194 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
 
-83
+85
 
 210
 
 Code civil
 
-Art. 326185
+Art. 326195
 F. Fin de
 l’administration
 I. Restitution
@@ -5837,7 +5994,7 @@ I. Restitution
 Dès que l’autorité parentale ou l’administration des père et mère prend
 fin, les biens sont remis suivant compte à l’enfant majeur, à son tuteur
 ou à son curateur.
-Art. 327186
+Art. 327196
 
 II. Responsabilité
 
@@ -5851,7 +6008,7 @@ de la restitution des biens de l’enfant.
 
 Titre neuvième: De la famille
 Chapitre premier: De la dette alimentaire
-Art. 328187
+Art. 328197
 A. Débiteurs
 
 1 Chacun, pour autant qu’il vive dans l’aisance, est tenu de fournir des
@@ -5869,19 +6026,19 @@ leurs droits de succession; elle tend aux prestations nécessaires à l’entret
 2 Si en raison de circonstances particulières, il paraît inéquitable d’exi-
 
 ger d’un débiteur qu’il s’acquitte de ses obligations, le juge peut
-réduire ou supprimer la dette alimentaire.188
+réduire ou supprimer la dette alimentaire.198
 3 Les
 
 dispositions concernant l’action alimentaire de l’enfant et le
-transfert de son droit à l’entretien à la collectivité publique sont applicables par analogie.189
+transfert de son droit à l’entretien à la collectivité publique sont applicables par analogie.199
 
-185
-186
-187
-188
-189
+195
+196
+197
+198
+199
 
-84
+86
 
 Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
@@ -5921,11 +6078,11 @@ appartient à celui qui est le chef de la famille en vertu de la loi, d’un
 contrat ou de l’usage.
 2 Cette autorité s’étend sur tous ceux qui font ménage commun en qua-
 
-lité de parents ou d’alliés, ou aux termes d’un contrat individuel de travail en qualité de travailleurs ou dans une qualité analogue.190
+lité de parents ou d’alliés, ou aux termes d’un contrat individuel de travail en qualité de travailleurs ou dans une qualité analogue.200
 Art. 332
 B. Effets
 I. Ordre
-intérieur191
+intérieur201
 
 1 Les personnes vivant en ménage commun sont soumises à l’ordre de
 
@@ -5946,26 +6103,26 @@ neurs et interdits ou les personnes atteintes de maladies mentales et les
 faibles d’esprit placés sous son autorité, à moins qu’il ne justifie les
 avoir surveillés de la manière usitée et avec l’attention commandée par
 les circonstances.
-2 Il est tenu de pourvoir à ce que les personnes de la maison atteintes
 
-de maladies mentales ou faibles d’esprit ne s’exposent pas, ni n’exposent autrui à péril ou dommage.
-
-190
+200
 
 Nouvelle teneur selon le ch. II art. 2 ch. 2 de la LF du 25 juin 1971, en vigueur depuis le
 1er janv. 1972 (RS 220 in fine, disp. fin. et trans. tit. X).
-191 Dans les textes allemand «Hausordnung und Fürsorge» et italien «ordine interno et cura».
+201 Dans les textes allemand «Hausordnung und Fürsorge» et italien «ordine interno et cura».
 
-85
+87
 
 210
 
 Code civil
 
+2 Il est tenu de pourvoir à ce que les personnes de la maison atteintes
+
+de maladies mentales ou faibles d’esprit ne s’exposent pas, ni n’exposent autrui à péril ou dommage.
 3 Il s’adresse au besoin à l’autorité compétente pour provoquer les me-
 
 sures nécessaires.
-Art. 334192
+Art. 334202
 III. Créance
 des enfants et
 petits-enfants
@@ -5978,7 +6135,7 @@ leurs revenus ont droit de ce chef à une indemnité équitable.
 2 En cas de contestation, le juge décide du montant, de la garantie et
 
 des modalités du paiement de cette indemnité.
-Art. 334bis193
+Art. 334bis203
 2. Réclamation
 
 1 L’indemnité équitable due aux enfants ou aux petits-enfants peut être
@@ -5998,9 +6155,9 @@ Art. 335
 A. Fondations
 de famille
 
-1 Des fondations de famille peuvent être créées conformément aux rè-
+1 Des fondations de famille peuvent être créées conformément aux
 
-gles du droit des personnes ou des successions; elles seront destinées
+règles du droit des personnes ou des successions; elles seront destinées
 au paiement des frais d’éducation, d’établissement et d’assistance des
 membres de la famille ou à des buts analogues.
 2 La constitution de fidéicommis de famille est prohibée.
@@ -6010,17 +6167,17 @@ B. Indivision
 I. Constitution
 1. Conditions
 
-192
+202
 
 Des parents peuvent convenir de créer une indivision, soit en y laissant
 tout ou partie d’un héritage, soit en y mettant d’autres biens.
 
 Nouvelle teneur selon le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
 (RO 1973 93 101; FF 1970 I 813, 1971 I 753).
-193 Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
+203 Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
 (RO 1973 93 101; FF 1970 I 813, 1971 I 753).
 
-86
+88
 
 210
 
@@ -6092,7 +6249,7 @@ indivis.
 sion, à titre de succession ou à quelque autre titre gratuit, rentrent, sauf
 stipulation contraire, dans son patrimoine personnel.
 
-87
+89
 
 210
 
@@ -6105,24 +6262,24 @@ IV. Dissolution
 L’indivision cesse:
 1.
 
-Par convention ou dénonciation;
+par convention ou dénonciation;
 
 2.
 
-Par l’expiration du temps pour lequel elle a été constituée, sauf
+par l’expiration du temps pour lequel elle a été constituée, sauf
 le cas de prolongation tacite;
 
 3.
 
-Lorsque la part d’un indivis est réalisée après saisie;
+lorsque la part d’un indivis est réalisée après saisie;
 
 4.
 
-Par la faillite d’un indivis;
+par la faillite d’un indivis;
 
 5.
 
-A la demande d’un indivis fondée sur de justes motifs.
+à la demande d’un indivis fondée sur de justes motifs.
 
 Art. 344
 2. Dénonciation,
@@ -6171,7 +6328,7 @@ annuellement à chacun des autres une part du bénéfice net.
 d’après le rendement moyen des biens indivis au cours d’une période
 suffisamment longue et en tenant compte des prestations du gérant.
 
-88
+90
 
 Code civil
 
@@ -6190,8 +6347,8 @@ des dispositions relatives au partage successoral.
 3 Les règles concernant l’indivision avec exploitation commune sont
 
 d’ailleurs applicables à l’indivision en participation.
-Art. 349 à 358194
-Art. 359195
+Art. 349 à 358204
+Art. 359205
 
 Troisième partie: De la tutelle
 Titre dixième: De l’organisation de la tutelle
@@ -6225,14 +6382,14 @@ l’intérêt du pupille justifie cette mesure, notamment pour la continuation d
 
 sent alors à un conseil de famille.
 
-194
-195
+204
+205
 
 Abrogés par le ch. I 4 de la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1).
 Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 
-89
+91
 
 210
 
@@ -6242,13 +6399,13 @@ Art. 363
 2. Organisation
 
 L’autorité de surveillance peut permettre la tutelle privée, à la
-demande de deux proches parents ou alliés196 majeurs, ou de l’un
+demande de deux proches parents ou alliés206 majeurs, ou de l’un
 d’eux et du conjoint du pupille.
 
 3. Conseil
 de famille
 
-1 Le conseil de famille se compose d’au moins trois parents ou alliés197
+1 Le conseil de famille se compose d’au moins trois parents ou alliés207
 
 Art. 364
 du pupille éligibles comme tuteurs; il est constitué pour quatre ans, par
@@ -6284,29 +6441,25 @@ gestion de biens.
 
 des dispositions particulières de la loi.
 
+206
+207
+
+92
+
+Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
+Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
+
+210
+
+Code civil
+
 Chapitre II: Des cas de tutelle
 Art. 368
 A. Minorité
 
 1 Tout mineur qui n’est pas sous autorité parentale sera pourvu d’un
 
-tuteur.198
-
-196
-197
-198
-
-90
-
-Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
-Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
-Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-210
-
-Code civil
-
+tuteur.208
 2 Les officiers de l’état civil et les autorités administratives et judiciai-
 
 res sont tenus de signaler sans délai à l’autorité compétente tout cas de
@@ -6350,16 +6503,27 @@ Art. 372
 IV. Interdiction
 volontaire
 
+208
+
 Tout majeur peut demander sa mise sous tutelle, s’il établit qu’il est
 empêché de gérer convenablement ses affaires par suite de faiblesse
 sénile, de quelque infirmité ou de son inexpérience.
 
+Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+93
+
+210
+
+Code civil
+
+Art. 373
 C. Procédure
 I. En général
 
 1 Les cantons désignent les autorités compétentes pour prononcer l’in-
 
-Art. 373
 terdiction et déterminent la procédure à suivre.
 2 Le recours au Tribunal fédéral demeure réservé.
 
@@ -6371,11 +6535,6 @@ expertise
 
 ne peut être prononcée pour cause de prodigalité,
 d’ivrognerie, d’inconduite ou de mauvaise gestion qu’après que l’intéressé aura été entendu.
-91
-
-210
-
-Code civil
 
 2 L’interdiction pour cause de maladie mentale ou de faiblesse d’esprit
 
@@ -6392,7 +6551,7 @@ d’origine de l’interdit.
 
 cer à la publication lorsque l’incapacité de la personne apparaît à l’évidence pour les tiers ou qu’il s’agit d’un malade mental, d’un faible
 d’esprit ou d’un alcoolique soigné dans un établissement; l’interdiction
-doit cependant être communiquée à l’office des poursuites.199
+doit cependant être communiquée à l’office des poursuites.209
 3 L’interdiction n’est opposable aux tiers de bonne foi qu’à partir de la
 
 publication.
@@ -6407,6 +6566,18 @@ du domicile
 
 leur territoire seront soumis aux autorités de tutelle de la commune
 d’origine, lorsque celle-ci a en totalité ou en partie la charge de l’assistance publique.
+
+209
+
+94
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+
+210
+
+Code civil
+
 Art. 377
 B. Changement
 de domicile
@@ -6422,22 +6593,10 @@ C. Droits
 du canton
 d’origine
 
-199
-
-92
-
 1 L’autorité tutélaire du lieu d’origine peut demander à celle du domi-
 
 cile la mise sous tutelle d’un de ses ressortissants domicilié dans un
 autre canton.
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-
-210
-
-Code civil
-
 2 Elle peut recourir à l’autorité compétente pour sauvegarder les inté-
 
 rêts d’un de ses ressortissants qui est ou qui devrait être placé sous
@@ -6470,12 +6629,22 @@ de préférence
 des parents
 et du conjoint
 
+210
+
 L’autorité nomme de préférence tuteur de l’incapable, à moins que de
 justes motifs ne s’y opposent, soit l’un de ses proches parents ou
-alliés200 aptes à remplir ces fonctions, soit son conjoint; elle tient
+alliés210 aptes à remplir ces fonctions, soit son conjoint; elle tient
 compte des relations personnelles des intéressés et de la proximité du domicile.
-Art. 381
 
+Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
+
+95
+
+210
+
+Code civil
+
+Art. 381
 III. Vœux
 relatifs au choix
 du tuteur
@@ -6490,24 +6659,10 @@ la tutelle
 
 1 Les parents du mineur ou de l’interdit, son conjoint, ainsi que toute
 
-autre personne habitant l’arrondissement tutélaire, sont tenus d’accepter les fonctions de tuteur.201
+autre personne habitant l’arrondissement tutélaire, sont tenus d’accepter les fonctions de tuteur.211
 2 Cette obligation n’existe pas pour le tuteur désigné par le conseil de
 
 famille.
-
-200
-201
-
-Dans les textes allemand et italien, les alliés ne sont pas mentionnés.
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-
-93
-
-210
-
-Code civil
-
 Art. 383
 V. Causes
 de dispense
@@ -6515,25 +6670,38 @@ de dispense
 Peuvent se faire dispenser de la tutelle:
 1.
 
-Celui qui est âgé de 60 ans révolus;
+celui qui est âgé de 60 ans révolus;
 
 2.
 
-Celui qui, par suite d’infirmités corporelles, ne pourrait que
-difficilement l’exercer;
+celui qui, par suite d’infirmités corporelles, ne pourrait que difficilement l’exercer;
 
-3.202 Celui qui a l’autorité parentale sur plus de quatre enfants;
+3.212 celui qui a l’autorité parentale sur plus de quatre enfants;
+
+211
+
 4.
 
-Celui qui est chargé de deux tutelles ou d’une tutelle particulièrement absorbante;
+celui qui est chargé de deux tutelles ou d’une tutelle particulièrement absorbante;
 
 5.
 
-Les membres du Conseil fédéral, le chancelier de la Confédération, les membres du Tribunal fédéral;
+les membres du Conseil fédéral, le chancelier de la Confédération, les membres du Tribunal fédéral;
 
 6.
 
-Les fonctionnaires et les membres des autorités cantonales dispensés par les cantons.
+les fonctionnaires et les membres des autorités cantonales dispensés par les cantons.
+
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+212 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+96
+
+210
+
+Code civil
 
 Art. 384
 VI. Incapacités
@@ -6542,20 +6710,21 @@ et incompatibilités
 Ne peuvent être tuteurs:
 1.
 
-Celui qui est lui-même sous tutelle;
+celui qui est lui-même sous tutelle;
 
 2.
 
-Celui qui est privé de ses droits civiques203 ou qui se déshonore par son inconduite;
+celui qui est privé de ses droits civiques213 ou qui se déshonore
+par son inconduite;
 
 3.
 
-Celui qui a de sérieux conflits d’intérêts avec l’incapable ou
-qui vit en état d’inimitié personnelle avec lui;
+celui qui a de sérieux conflits d’intérêts avec l’incapable ou qui
+vit en état d’inimitié personnelle avec lui;
 
 4.
 
-Les membres des autorités de tutelle intéressées, s’il existe
+les membres des autorités de tutelle intéressées, s’il existe
 d’autres personnes capables de remplir la fonction de tuteur.
 
 Art. 385
@@ -6570,35 +6739,13 @@ du tuteur
 le pupille ait atteint sa majorité.
 3 Les enfants majeurs interdits sont, dans la règle, placés sous autorité
 
-parentale au lieu d’être mis sous tutelle.204
-202
-
-Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-203 La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171
-et 284 CP – RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 –
-RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57,
-dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation,
-prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971,
-ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine,
-disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle
-privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au
-1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
-204 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-94
-
-Code civil
-
-210
-
+parentale au lieu d’être mis sous tutelle.214
+Art. 386
 II. Mesures
 provisoires
 
 1 L’autorité tutélaire prend d’office les mesures nécessaires lorsqu’il y
 
-Art. 386
 a lieu de procéder à quelque acte de gestion avant la nomination du
 tuteur.
 2 En particulier, elle peut priver provisoirement de l’exercice des droits
@@ -6613,6 +6760,27 @@ III. Communication et publication
 2 La nomination du tuteur est publiée, en même temps que l’interdic-
 
 tion, dans une feuille officielle du domicile et du lieu d’origine.
+
+213
+
+La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171
+et 284 CP – RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 –
+RS 3 383 –, 29 al. 2, 2e phrase, dans la teneur du 13 juin 1941 – RS 3 383 –, 39 et 57,
+dans la teneur du 13 juin 1941, CPM – RS 321.0). Toutefois, les effets de cette privation,
+prononcée, selon le droit pénal ordinaire, dans des jugements antérieurs au 1er juillet 1971,
+ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publique (RS 311.0 in fine,
+disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle
+privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au
+1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
+214 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+97
+
+210
+
+Code civil
+
 Art. 388
 IV. Dispense
 et opposition
@@ -6653,32 +6821,32 @@ fonction
 
 Dès que la nomination est définitive, le tuteur est investi de ses fonctions par les soins de l’autorité tutélaire.
 
-95
-
-210
-
-Code civil
-
 Chapitre V: De la curatelle
 Art. 392
 A. Causes de la
 curatelle
 I. Représentation
 
+98
+
 L’autorité tutélaire institue une curatelle soit à la requête d’un intéressé, soit d’office, dans les cas prévus par la loi et, en outre:
 1.
 
-Lorsqu’un majeur ne peut, pour cause de maladie, d’absence
-ou d’autres causes semblables, agir dans une affaire urgente, ni
+lorsqu’un majeur ne peut, pour cause de maladie, d’absence ou
+d’autres causes semblables, agir dans une affaire urgente, ni
 désigner lui-même un représentant;
 
 2.
 
-Lorsque les intérêts du mineur ou de l’interdit sont en opposition avec ceux du représentant légal;
+lorsque les intérêts du mineur ou de l’interdit sont en opposition avec ceux du représentant légal;
 
 3.
 
-Lorsque le représentant légal est empêché.
+lorsque le représentant légal est empêché.
+
+210
+
+Code civil
 
 Art. 393
 II. Gestion de
@@ -6690,28 +6858,28 @@ L’autorité tutélaire est tenue de pourvoir à la gestion des biens dont le
 soin n’incombe à personne et d’instituer une curatelle, en particulier:
 1.
 
-Lorsqu’un individu est absent depuis longtemps et que sa résidence est inconnue;
+lorsqu’un individu est absent depuis longtemps et que sa résidence est inconnue;
 
 2.
 
-Lorsqu’un individu est incapable de gérer lui-même ses biens
+lorsqu’un individu est incapable de gérer lui-même ses biens
 ou de choisir un mandataire, sans qu’il y ait lieu cependant de
 lui nommer un tuteur;
 
 3.
 
-Lorsque des droits de succession sont incertains ou qu’il
+lorsque des droits de succession sont incertains ou qu’il
 importe de sauvegarder les intérêts d’un enfant conçu;
 
 4.
 
-Lorsque l’organisation d’une corporation ou d’une fondation
+lorsque l’organisation d’une corporation ou d’une fondation
 n’est pas complète et qu’il n’est pas pourvu d’une autre
 manière à son administration;
 
 5.
 
-Lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds
+lorsqu’il n’est pas pourvu à la gestion ou à l’emploi de fonds
 recueillis publiquement pour une œuvre de bienfaisance ou
 d’utilité générale.
 
@@ -6721,59 +6889,57 @@ volontaire
 
 Tout majeur peut être pourvu d’un curateur, s’il en fait la demande et
 s’il se trouve dans un cas d’interdiction volontaire.
-Art. 395
 
 III. Capacité
 restreinte
 
-96
+1 S’il n’existe pas de cause suffisante pour interdire des personnes
 
-1 S’il n’existe pas de cause suffisante pour interdire des personnes ma-
+Art. 395
+majeures et si néanmoins une privation partielle de l’exercice des
+droits civils est commandée par leur intérêt, elles sont pourvues d’un
+conseil légal, dont le concours est nécessaire:
+1.
 
-jeures et si néanmoins une privation partielle de l’exercice des droits
-civils est commandée par leur intérêt, elles sont pourvues d’un conseil
-légal, dont le concours est nécessaire:
+pour plaider et transiger;
+
+2.
+
+pour acheter ou vendre des immeubles et pour les grever de gages et autres droits réels;
+
+3.
+
+pour acheter, vendre ou mettre en gage des papiers-valeurs;
+
+4.
+
+pour construire au-delà des besoins de l’administration courante;
+
+5.
+
+pour prêter et emprunter;
+
+6.
+
+pour recevoir le capital de créances;
+
+7.
+
+pour faire des donations;
+
+8.
+
+pour souscrire des engagements de change;
+
+9.
+
+pour cautionner.
+
+99
 
 210
 
 Code civil
-
-1.
-
-Pour plaider et transiger;
-
-2.
-
-Pour acheter ou vendre des immeubles et pour les grever de
-gages et autres droits réels;
-
-3.
-
-Pour acheter, vendre ou mettre en gage des papiers-valeurs;
-
-4.
-
-Pour construire au-delà des besoins de l’administration courante;
-
-5.
-
-Pour prêter et emprunter;
-
-6.
-
-Pour recevoir le capital de créances;
-
-7.
-
-Pour faire des donations;
-
-8.
-
-Pour souscrire des engagements de change;
-
-9.
-
-Pour cautionner.
 
 2 Dans les mêmes circonstances, une personne peut être privée de
 
@@ -6800,22 +6966,11 @@ C. Nomination
 3 Si la nomination n’est pas publiée, elle est communiquée à l’office
 
 des poursuites du domicile de la personne concernée pour autant que
-cela ne semble pas inopportun.205
+cela ne semble pas inopportun.215
 
-205
-
-Introduit par le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-
-97
-
-210
-
-Code civil
-
-Chapitre VI206:
+Chapitre VI216:
 De la privation de liberté à des fins d’assistance
-Art. 397a207
+Art. 397a217
 A. Conditions
 
 1 Une personne majeure ou interdite peut être placée ou retenue dans
@@ -6829,7 +6984,22 @@ d’une autre manière.
 personne impose à son entourage.
 3 La personne en cause doit être libérée dès que son état le permet.
 
-Art. 397b208
+215
+
+Introduit par le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+216 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+217 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+100
+
+210
+
+Code civil
+
+Art. 397b218
 B. For et
 compétence
 
@@ -6837,49 +7007,33 @@ compétence
 
 a péril en la demeure, par une autorité de tutelle du lieu où se trouve la
 personne en cause.
-2 Pour les cas de péril en la demeure ou de maladie psychique, les can-
-
-tons peuvent en outre attribuer cette compétence à d’autres offices appropriés.
+2 Pour les cas de péril en la demeure ou de maladie psychique, les
+cantons peuvent en outre attribuer cette compétence à d’autres offices
+appropriés.
 3 Si le placement ou le maintien dans un établissement a été ordonné
 
 par une autorité de tutelle, celle-ci est aussi compétente pour en prononcer la mainlevée; dans les autres cas, la compétence appartient à
 l’établissement.
-Art. 397c209
+Art. 397c219
 C. Obligation
 d’informer
 
-206
-
 L’autorité de tutelle du lieu où se trouve la personne en cause et les
-autres offices désignés par le droit cantonal informent l’autorité de tutelle du domicile lorsqu’ils placent ou retiennent dans un établissement
-une personne interdite ou lorsque d’autres mesures tutélaires leur paraissent devoir être prises à l’égard d’une personne majeure.
+autres offices désignés par le droit cantonal informent l’autorité de
+tutelle du domicile lorsqu’ils placent ou retiennent dans un établissement une personne interdite ou lorsque d’autres mesures tutélaires
+leur paraissent devoir être prises à l’égard d’une personne majeure.
 
-Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-207 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-208 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-209 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-
-98
-
-210
-
-Code civil
-
-Art. 397d210
 D. Contrôle
 judiciaire
 
 1 La personne en cause ou une personne qui lui est proche peut en ap-
 
+Art. 397d220
 peler par écrit au juge, dans les dix jours à compter de la communication de la décision.
-2 Elle en a également le droit lorsqu’une demande de libération est re-
+2 Elle en a également le droit lorsqu’une demande de libération est
 
-jetée.
-Art. 397e211
+rejetée.
+Art. 397e221
 E. Procédure
 dans les cantons
 I. En général
@@ -6887,33 +7041,50 @@ I. En général
 La procédure est réglée par le droit cantonal, sous les réserves suivantes:
 1.
 
-Lors de toute décision, la personne en cause doit être informée
+lors de toute décision, la personne en cause doit être informée
 des motifs justifiant la mesure prise et être avertie, par écrit, de
-son droit d’en appeler au juge.
+son droit d’en appeler au juge;
 
 2.
 
-Toute personne qui entre dans un établissement doit être immédiatement informée, par écrit, de son droit d’en appeler au
-juge contre son maintien dans cet établissement ou le rejet
-d’une demande de libération.
+toute personne qui entre dans un établissement doit être immédiatement informée, par écrit, de son droit d’en appeler au juge
 
+218
+
+Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+219 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+220 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+221 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+101
+
+210
+
+Code civil
+
+contre son maintien dans cet établissement ou le rejet d’une
+demande de libération;
 3.
 
-La demande de décision judiciaire doit être transmise immédiatement au juge compétent.
+la demande de décision judiciaire doit être transmise immédiatement au juge compétent;
 
 4.
 
-L’autorité qui a ordonné le placement ou le juge peut accorder
-un effet suspensif à la demande de décision judiciaire.
+l’autorité qui a ordonné le placement ou le juge peut accorder
+un effet suspensif à la demande de décision judiciaire;
 
 5.
 
-Une décision touchant un malade psychique ne peut être prise
+une décision touchant un malade psychique ne peut être prise
 qu’avec le concours d’experts; si ce concours a déjà été
 demandé dans une première procédure judiciaire, les tribunaux
 supérieurs peuvent y renoncer.
 
-Art. 397f212
+Art. 397f222
 II. Devant le
 juge
 
@@ -6922,21 +7093,6 @@ juge
 3 Cette personne doit être entendue oralement par le juge de première
 
 instance.
-
-210
-
-Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-211 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-212 Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-
-99
-
-210
-
-Code civil
 
 Titre onzième: De l’administration de la tutelle
 Chapitre premier: Des fonctions du tuteur
@@ -6948,9 +7104,9 @@ I. Inventaire
 1 A son entrée en fonctions, le tuteur, assisté d’un représentant de l’au-
 
 torité tutélaire, dresse un inventaire des biens du pupille.
-2 Lorsque ce dernier est capable de discernement, il est si possible ap-
+2 Lorsque ce dernier est capable de discernement, il est si possible
 
-pelé à l’inventaire.
+appelé à l’inventaire.
 3 L’autorité de surveillance peut, lorsque cette mesure est justifiée par
 
 les circonstances et sur la proposition du tuteur et de l’autorité tutélaire, ordonner un inventaire public qui a envers les créanciers les mêmes effets que le bénéfice d’inventaire en matière de succession.
@@ -6959,9 +7115,20 @@ II. Garde des
 titres et objets
 de prix
 
+222
+
+102
+
 Les titres, objets de prix, documents importants et autres choses semblables sont déposés en lieu sûr sous le contrôle de l’autorité tutélaire,
 s’il n’en résulte pas d’inconvénients pour l’administration des biens du
 pupille.
+
+Introduit par le ch. I de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+Code civil
+
+210
 
 III. Vente du
 mobilier
@@ -6996,13 +7163,6 @@ en placements sûrs.
 2 La conversion doit être faite en temps opportun et de manière à sau-
 
 vegarder les intérêts du pupille.
-
-100
-
-210
-
-Code civil
-
 Art. 403
 V. Entreprises
 industrielles et
@@ -7017,17 +7177,24 @@ VI. Immeubles
 
 Art. 404
 celle-ci ne permet la vente que si l’intérêt du pupille l’exige.
-2 La vente a lieu aux enchères publiques et l’adjudication doit être ap-
+2 La vente a lieu aux enchères publiques et l’adjudication doit être
 
-prouvée par l’autorité tutélaire, qui prononcera sans retard.
+approuvée par l’autorité tutélaire, qui prononcera sans retard.
 3 La vente peut se faire exceptionnellement de gré à gré, avec l’appro-
 
 bation de l’autorité de surveillance.
+
+103
+
+210
+
+Code civil
+
 Art. 405
 B. Soins personnels et représentation
 I. Soins personnels
 1. Mineurs
-a. En général213
+a. En général223
 
 1 Le tuteur veille à l’entretien et à l’éducation du pupille mineur.
 
@@ -7040,7 +7207,7 @@ d’assistance
 2 Il exerce à cet effet les droits des père et mère, sous réserve du con-
 
 cours des autorités de tutelle.
-Art. 405a214
+Art. 405a224
 torité tutélaire sur proposition du tuteur ou, s’il y a péril en la demeure,
 par le tuteur lui-même.
 2 Pour le reste, les dispositions relatives à la compétence, au contrôle
@@ -7051,7 +7218,7 @@ par analogie.
 3 Si l’enfant n’a pas encore atteint l’âge de 16 ans révolus, il ne peut en
 
 appeler lui-même au juge.
-Art. 406215
+Art. 406225
 2. Interdits
 
 1 Le tuteur protège l’interdit et l’assiste dans toutes ses affaires person-
@@ -7061,22 +7228,6 @@ nelles.
 
 dans un établissement, selon les dispositions sur la privation de liberté
 à des fins d’assistance.
-
-213
-214
-
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-215 Nouvelle teneur selon le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-
-101
-
-210
-
-Code civil
-
 Art. 407
 II. Représentation
 1. En général
@@ -7088,22 +7239,38 @@ Art. 408
 2. Affaires
 prohibées
 
+223
+224
+
 Aucun cautionnement ne peut être souscrit, aucune donation de quelque valeur ne peut être faite ni aucune fondation créée aux dépens du
 pupille.
-Art. 409
+
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+225 Nouvelle teneur selon le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+104
+
+Code civil
+
+210
 
 3. Concours
 du pupille
 
 1 Le pupille sera si possible consulté pour tous les actes importants
 
+Art. 409
 d’administration, lorsqu’il est capable de discernement et âgé de
 16 ans au moins.
 2 L’assentiment du pupille ne décharge pas le tuteur de sa responsabi-
 
 lité.
 Art. 410
-4. Actes du pupille
+4. Actes du
+pupille
 a. Consentement
 du tuteur
 
@@ -7132,20 +7299,17 @@ Art. 412
 industrie du
 pupille
 
-102
+Le pupille auquel l’autorité tutélaire permet expressément ou tacitement d’exercer une profession ou une industrie, peut faire tous les
+actes rentrant dans l’exercice régulier de cette profession ou de cette
+industrie; il est, en raison de ces actes, tenu sur tous ses biens.
 
-Le pupille auquel l’autorité tutélaire permet expressément ou tacitement d’exercer une profession ou une industrie, peut faire tous les actes rentrant dans l’exercice régulier de cette profession ou de cette industrie; il est, en raison de ces actes, tenu sur tous ses biens.
-
-210
-
-Code civil
-
-Art. 413
 C. Administration des biens
 I. Devoirs du
 tuteur, comptes
 
 1 Le tuteur gère les biens du pupille en administrateur diligent.
+
+Art. 413
 2 Il doit tenir des comptes, qu’il soumet à l’autorité tutélaire aux épo-
 
 ques fixées par elle et tous les deux ans au moins.
@@ -7160,12 +7324,17 @@ pupille
 Le pupille gère les biens laissés à sa disposition ou ceux qu’il acquiert
 par son travail avec le consentement du tuteur.
 
+105
+
+210
+
+Code civil
+
+Art. 415
 D. Durée
 des fonctions
 
 1 La tutelle est dans la règle déférée pour deux ans.
-
-Art. 415
 2 Elle continue de deux ans en deux ans, par simple confirmation du
 
 tuteur.
@@ -7206,15 +7375,15 @@ de biens
 
 Art. 419
 qu’aux actes administratifs et conservatoires qui sont nécessaires.
-103
+2 Il ne prend d’autres mesures que du consentement spécial de la per-
+
+sonne représentée ou, si elle est incapable de le donner, que du consentement de l’autorité tutélaire.
+
+106
 
 210
 
 Code civil
-
-2 Il ne prend d’autres mesures que du consentement spécial de la per-
-
-sonne représentée ou, si elle est incapable de le donner, que du consentement de l’autorité tutélaire.
 
 Chapitre III: De l’office des autorités de tutelle
 Art. 420
@@ -7234,35 +7403,26 @@ I. Par l’autorité
 tutélaire
 
 Le consentement de l’autorité tutélaire est nécessaire:
-1. Pour acheter ou vendre des immeubles et pour les grever de
-gages et autres droits réels;
-2. Pour acheter, vendre et mettre en gage d’autres biens au-delà
+1. pour acheter ou vendre des immeubles et pour les grever de gages et autres droits réels;
+2. pour acheter, vendre et mettre en gage d’autres biens au-delà
 des besoins de l’administration ou de l’exploitation courantes;
-3. Pour construire au-delà des besoins de l’administration courante;
-4. Pour prêter et emprunter;
-5. Pour souscrire des engagements de change;
-6. Pour conclure des baux à ferme d’une année ou plus et des
+3. pour construire au-delà des besoins de l’administration courante;
+4. pour prêter et emprunter;
+5. pour souscrire des engagements de change;
+6. pour conclure des baux à ferme d’une année ou plus et des
 baux à loyer d’immeubles de trois ans ou plus;
-7. Pour autoriser le pupille à exercer une profession ou une industrie;
-8. Pour plaider, transiger, compromettre et conclure un concordat, le tout sous réserve des mesures provisoires prises d’urgence par le tuteur;
-9. Pour faire un contrat de mariage et partager une succession;
-10. Pour faire une déclaration d’insolvabilité;
-11. Pour contracter une assurance sur la vie du pupille;
-12. Pour passer un contrat d’apprentissage;
-13. ...216
-14. Pour constituer un nouveau domicile au pupille.
-
-216
-
-104
-
-Abrogé par le ch. II de la LF du 6 oct. 1978 (RO 1980 31; FF 1977 III 1).
-
-210
-
-Code civil
-
+7. pour autoriser le pupille à exercer une profession ou une industrie;
+8. pour plaider, transiger, compromettre et conclure un concordat,
+le tout sous réserve des mesures provisoires prises d’urgence
+par le tuteur;
+9. pour faire un contrat de mariage et partager une succession;
+10. pour faire une déclaration d’insolvabilité;
+11. pour contracter une assurance sur la vie du pupille;
+12. pour passer un contrat d’apprentissage;
+13. ...226
+14. pour constituer un nouveau domicile au pupille.
 Art. 422
+
 II. Par l’autorité
 de surveillance
 
@@ -7270,35 +7430,45 @@ Le consentement de l’autorité de surveillance, après décision préalable
 de l’autorité tutélaire, est nécessaire:
 1.
 
-Pour adopter, que le pupille soit l’adopté ou l’adoptant;
+226
+
+pour adopter, que le pupille soit l’adopté ou l’adoptant;
+
+Abrogé par le ch. II de la LF du 6 oct. 1978 (RO 1980 31; FF 1977 III 1).
+
+107
+
+210
+
+Code civil
 
 2.
 
-Pour acquérir un droit de cité ou pour y renoncer;
+pour acquérir un droit de cité ou pour y renoncer;
 
 3.
 
-Pour acquérir ou liquider une entreprise et pour entrer dans une
+pour acquérir ou liquider une entreprise et pour entrer dans une
 société engageant la responsabilité personnelle du pupille ou
 un capital important;
 
 4.
 
-Pour passer des contrats dont l’objet est une pension, une rente
+pour passer des contrats dont l’objet est une pension, une rente
 viagère ou l’entretien viager;
 
 5.
 
-Pour accepter ou répudier une hérédité et pour conclure un
+pour accepter ou répudier une hérédité et pour conclure un
 pacte successoral;
 
 6.
 
-...217
+...227
 
 7.
 
-Pour valider les contrats passés entre tuteur et pupille.
+pour valider les contrats passés entre tuteur et pupille.
 
 Art. 423
 C. Examen des
@@ -7329,23 +7499,25 @@ cantonales
 1 Les cantons peuvent, dans leurs ordonnances, compléter les disposi-
 
 Art. 425
-
-217
-
 tions de la présente loi relatives à la coopération des autorités de tutelle.
+2 Ils établiront des règles spéciales pour le placement et la garde des
+
+fonds, ainsi que pour la comptabilité, la forme des rapports et la reddition des comptes.
+3 Ces règles sont soumises à la sanction de la Confédération228.
+
+227
+228
+
+108
 
 Abrogé par le ch. I 4 de la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1).
-
-105
+Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
 
 210
 
 Code civil
-
-2 Ils établiront des règles spéciales pour le placement et la garde des
-
-fonds, ainsi que pour la comptabilité, la forme des rapports et la reddition des comptes.
-3 Ces règles sont soumises à la sanction de la Confédération218.
 
 Chapitre IV: De la responsabilité des organes de la tutelle
 Art. 426
@@ -7381,13 +7553,13 @@ autorité
 II. Entre les
 différents organes de la tutelle
 
-1 Lorsque le tuteur et les membres de l’autorité tutélaire sont tenus en-
+1 Lorsque le tuteur et les membres de l’autorité tutélaire sont tenus
 
 mage, à moins qu’il n’établisse qu’il n’a commis aucune faute.
 2 Les membres responsables sont tenus chacun pour sa quote-part.
 
 Art. 429
-semble du dommage, les membres de l’autorité tutélaire n’en répondent que dans la mesure où le tuteur n’a pu le réparer.
+ensemble du dommage, les membres de l’autorité tutélaire n’en répondent que dans la mesure où le tuteur n’a pu le réparer.
 2 Les membres de l’autorité de surveillance tenus du dommage avec
 
 ceux de l’autorité tutélaire n’en répondent que dans la mesure où ces
@@ -7395,20 +7567,7 @@ derniers n’ont pu le réparer.
 3 Les personnes responsables d’un dommage occasionné par fraude en
 
 sont tenues directement et solidairement.
-
-218
-
-106
-
-Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-
-210
-
-Code civil
-
-Art. 429a219
+Art. 429a229
 C. Privation de
 liberté à des fins
 d’assistance
@@ -7422,10 +7581,21 @@ particulière du préjudice subi.
 canton est responsable du dommage, sous réserve du recours
 contre les personnes qui ont causé le dommage intentionnellement ou
 par négligence grave.
-Art. 430
 
+229
+
+Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+109
+
+210
+
+Code civil
+
+Art. 430
 D. Action en
-responsabilité220
+responsabilité230
 
 1 Le juge prononce sur les responsabilités encourues par le tuteur, les
 
@@ -7442,16 +7612,15 @@ Art. 431
 A. Tutelle des
 mineurs
 
-1 La tutelle du mineur prend fin à la majorité221.222
+1 La tutelle du mineur prend fin à la majorité231.232
+2 ...233
 
+Art. 432
 B. Tutelle des
 condamnés
 
 1 La tutelle de l’individu condamné à une peine privative de la liberté
 
-2 ...223
-
-Art. 432
 prend fin en même temps que la détention.
 2 Le détenu libéré temporairement ou conditionnellement reste sous
 
@@ -7461,30 +7630,9 @@ C. Tutelle des
 autres interdits
 I. Mainlevée
 
-219
-220
-221
-222
-223
-
 1 Dans les autres cas, la tutelle prend fin lorsque l’autorité compétente
 
 le décide.
-
-Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-Anciennement let. C
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
-(RO 1995 1126 1132; FF 1993 I 1093).
-Abrogé par le ch. I 1de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093).
-
-107
-
-210
-
-Code civil
-
 2 L’autorité est tenue de donner mainlevée de l’interdiction dès que la
 
 tutelle n’est plus justifiée.
@@ -7495,21 +7643,35 @@ Art. 434
 II. Procédure
 1. En général
 
-1 La procédure de mainlevée est réglée par les cantons.
+230
+231
+232
 
+1 La procédure de mainlevée est réglée par les cantons.
+2 Le recours au Tribunal fédéral demeure réservé.
+
+Anciennement let. C
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
+(RO 1995 1126 1132; FF 1993 I 1093).
+233 Abrogé par le ch. I 1de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093).
+
+110
+
+210
+
+Code civil
+
+Art. 435
 2. Publication
 
 1 La mainlevée est publiée, si l’interdiction l’a été.
-
-2 Le recours au Tribunal fédéral demeure réservé.
-
-Art. 435
 2 La réintégration dans l’exercice des droits civils n’est pas subordon-
 
 née à cette publication.
 3 Si l’interdiction avait été communiquée à l’office des poursuites, sa
 
-mainlevée ou son transfert à un nouveau lieu doit être communiqué.224
+mainlevée ou son transfert à un nouveau lieu doit être communiqué.234
 Art. 436
 3. En cas de
 maladie mentale
@@ -7547,31 +7709,34 @@ tuée sont terminées.
 2 Lorsqu’elle a pour objet une gestion de biens, elle cesse avec la cause
 
 qui l’a motivée et dès que le curateur est relevé de ses fonctions.
-224
+3 La curatelle du conseil légal cesse lorsque l’autorité compétente le
 
-108
+décide; sont applicables les règles concernant la mainlevée de l’interdiction.
+Art. 440
+II. Publication et
+communication235
+
+1 La fin de la curatelle est publiée dans une feuille officielle, lorsque la
+
+nomination du curateur l’a été ou que l’autorité tutélaire juge la publication opportune.
+
+234
 
 Introduit par le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+235 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+
+111
 
 210
 
 Code civil
 
-3 La curatelle du conseil légal cesse lorsque l’autorité compétente le
-décide; sont applicables les règles concernant la mainlevée de l’interdiction.
-
-Art. 440
-II. Publication et
-communication225
-
-1 La fin de la curatelle est publiée dans une feuille officielle, lorsque la
-
-nomination du curateur l’a été ou que l’autorité tutélaire juge la publication opportune.
 2 La fin de la curatelle ou le changement de domicile de la personne
 
 sous curatelle doit être communiquée à l’office des poursuites lorsque
-la nomination du curateur a été communiquée.226
+la nomination du curateur a été communiquée.236
 
 Chapitre II: De l’expiration des fonctions du tuteur
 Art. 441
@@ -7616,20 +7781,6 @@ I. Cas
 
 Art. 445
 ses fonctions ou d’actes qui le rendent indigne est destitué par l’autorité tutélaire; il en est de même du tuteur qui devient insolvable.
-
-225
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-226 Introduit par le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-
-109
-
-210
-
-Code civil
-
 2 Si le tuteur ne remplit pas convenablement ses fonctions, l’autorité
 
 tutélaire peut, même en l’absence de toute faute, le relever de sa
@@ -7639,9 +7790,21 @@ II. Procédure
 1. Sur requête
 d’office
 
+236
+
+112
+
 1 La destitution peut être proposée par le pupille capable de discerne-
 
 ment et par tout intéressé.
+
+Introduit par le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+
+210
+
+Code civil
+
 2 Lorsqu’une cause de destitution parvient d’une autre manière à la
 
 connaissance de l’autorité tutélaire, celle-ci est tenue de procéder d’office.
@@ -7650,9 +7813,9 @@ Art. 447
 pouvoir
 disciplinaire
 
-1 L’autorité tutélaire ne prononce la destitution qu’à la suite d’une en-
+1 L’autorité tutélaire ne prononce la destitution qu’à la suite d’une
 
-quête et après avoir entendu le tuteur.
+enquête et après avoir entendu le tuteur.
 2 Dans les cas de peu de gravité, elle pourra simplement menacer le
 
 tuteur de la destitution et lui infliger une amende de 100 francs au plus.
@@ -7678,32 +7841,33 @@ Un recours peut être adressé à l’autorité de surveillance contre les déci
 Chapitre III: Des effets de la fin de la tutelle
 Art. 451
 A. Compte
-définitif et remise des biens
-
-110
+définitif et
+remise des biens
 
 Le tuteur dont les fonctions ont cessé doit faire à l’autorité tutélaire un
 rapport sur son administration, lui remettre un compte final et tenir les
 biens à la disposition du pupille ou de ses héritiers, ou à celle du nouveau tuteur.
-
-210
-
-Code civil
-
 Art. 452
+
 B. Examen des
 rapports et
 comptes
 
 Ce rapport et le compte final sont examinés et approuvés par les autorités de tutelle de la même manière que les rapports et comptes périodiques.
+Art. 453
 
 C. Tuteur relevé
 de ses fonctions
 
 1 Lorsque rapport et compte ont été approuvés et que les biens du pu-
 
-Art. 453
 pille se trouvent à la disposition de celui-ci, de ses héritiers ou du nouveau tuteur, l’autorité tutélaire relève le tuteur de ses fonctions.
+113
+
+210
+
+Code civil
+
 2 Le compte final est communiqué au pupille, à ses héritiers ou au
 
 nouveau tuteur, qui sont rendus attentifs aux règles concernant l’action
@@ -7723,8 +7887,9 @@ té directe des membres des autorités de tutelle se prescrit par un an à
 partir de la remise du compte final.
 2 L’action contre les membres des autorités de tutelle qui ne sont pas
 
-directement responsables, contre la commune ou l’arrondissement tutélaire et contre le canton se prescrit par un an à partir du jour où elle a
-pu être intentée.
+directement responsables, contre la commune ou l’arrondissement
+tutélaire et contre le canton se prescrit par un an à partir du jour où elle
+a pu être intentée.
 3 L’action contre les membres des autorités de tutelle, la commune,
 
 l’arrondissement tutélaire ou le canton ne se prescrit pas tant que la
@@ -7742,13 +7907,13 @@ dix ans après le début de la prescription ordinaire.
 
 prescrit par le même délai que l’action publique, lorsque ce délai est
 plus long que celui de l’action civile.
-Art. 456227
+Art. 456237
 
-227
+237
+
+114
 
 Abrogé par le ch. 4 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-
-111
 
 210
 
@@ -7777,9 +7942,9 @@ mère.
 3 Le père et la mère prédécédés sont représentés par leurs descendants,
 
 qui succèdent par souche à tous les degrés.
-4 A défaut d’héritiers dans l’une des lignes, toute la succession est dé-
+4 A défaut d’héritiers dans l’une des lignes, toute la succession est
 
-volue aux héritiers de l’autre.
+dévolue aux héritiers de l’autre.
 Art. 459
 III. La parentèle
 des grandsparents
@@ -7797,49 +7962,49 @@ nelle ou maternelle, sa part échoit aux héritiers de la même ligne.
 5 En cas de décès sans postérité des grands-parents d’une ligne, toute
 
 la succession est dévolue aux héritiers de l’autre.
-Art. 460228
+Art. 460238
 IV. Derniers
 héritiers
 
-228
-
-112
+238
 
 Parmi les parents, les derniers héritiers sont les grands-parents et leur
 postérité.
 
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+115
 
 210
 
 Code civil
 
-Art. 461229
+Art. 461239
+Art. 462240
 B. Le conjoint
 survivant
 
-Art. 462230
 Le conjoint survivant a droit:
 1.
 
-En concours avec les descendants, à la moitié de la succession;
+en concours avec les descendants, à la moitié de la succession;
 
 2.
 
-En concours avec le père, la mère ou leur postérité, aux trois
+en concours avec le père, la mère ou leur postérité, aux trois
 quarts;
 
 3.
 
-A défaut du père, de la mère ou de leur postérité, à la succession tout entière.
+à défaut du père, de la mère ou de leur postérité, à la succession tout entière.
 
-Art. 463 et 464231
-Art. 465232
+Art. 463 et 464241
+Art. 465242
 
 C. ...
 
-Art. 466233
+Art. 466243
 D. Canton et
 commune
 
@@ -7860,24 +8025,24 @@ Art. 468
 B. Dans un pacte
 successoral
 
-229
-230
-231
-232
-233
+239
+240
+241
+242
+243
+
+116
 
 Pour conclure un pacte successoral, le disposant doit être majeur.
 
 Abrogé par le ch. I 2 de la LF du 25 juin 1976 (RO 1977 237; FF 1974 II 1). Voir toutefois
 l’art. 12a du tit. fin.
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Abrogés par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
 Abrogé par le ch. I 3 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222).
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-
-113
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
 210
 
@@ -7907,10 +8072,10 @@ I. Son étendue
 1 Celui qui laisse des descendants, ses père et mère ou son conjoint, a
 
 la faculté de disposer pour cause de mort. de ce qui excède le montant
-de leur réserve.234
+de leur réserve.244
 2 En dehors de ces cas, il peut disposer de toute la succession.
 
-Art. 471235
+Art. 471245
 II. Réserve
 
 III. ...
@@ -7918,17 +8083,17 @@ III. ...
 La réserve est:
 1.
 
-Pour un descendant, des trois quarts de son droit de succession;
+pour un descendant, des trois quarts de son droit de succession;
 
 2.
 
-Pour le père ou la mère, de la moitié;
+pour le père ou la mère, de la moitié;
 
 3.
 
-Pour le conjoint survivant, de la moitié.
+pour le conjoint survivant, de la moitié.
 
-Art. 472236
+Art. 472246
 Art. 473
 
 IV. Libéralités
@@ -7936,21 +8101,21 @@ en faveur du
 conjoint
 survivant
 
-234
-
 1 L’un des conjoints peut, par disposition pour cause de mort, laisser
 
-au survivant l’usufruit de toute la part dévolue à leurs enfants communs.237
+au survivant l’usufruit de toute la part dévolue à leurs enfants communs.247
+
+244
 
 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-235 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-236 Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
-237 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+245 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+246 Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
+247 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 269 270; FF 2001 1057 1901 1999).
 
-114
+117
 
 210
 
@@ -7958,12 +8123,12 @@ Code civil
 
 2 Cet usufruit tient lieu du droit de succession attribué par la loi au
 
-conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d’un quart de la succession.238
+conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d’un quart de la succession.248
 3 Si le conjoint survivant se remarie, son usufruit cesse de grever pour
 
 l’avenir la partie de la succession qui, au décès du testateur, n’aurait
 pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les
-réserves des descendants.239
+réserves des descendants.249
 Art. 474
 V. Calcul de la
 quotité disponible
@@ -8000,23 +8165,23 @@ I. Causes
 
 L’héritier réservataire peut être déshérité par disposition pour cause de
 mort:
-1.240 Lorsqu’il a commis un infraction pénale grave contre le défunt
+1.250 lorsqu’il a commis un infraction pénale grave contre le défunt
 ou l’un de ses proches;
 2.
 
-Lorsqu’il a gravement failli aux devoirs que la loi lui impose
-envers le défunt ou sa famille.
+248
 
-238
+lorsqu’il a gravement failli aux devoirs que la loi lui impose
+envers le défunt ou sa famille.
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 269 270; FF 2001 1057 1901 1999).
-239 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-240 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+249 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+250 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
-115
+118
 
 210
 
@@ -8075,18 +8240,18 @@ prendre tout ou partie du patrimoine, dans les limites de la quotité disponible
 
 gaux.
 
-116
-
-Code civil
+119
 
 210
 
+Code civil
+
+Art. 482
 B. Charges et
 conditions
 
 1 Les dispositions peuvent être grevées de charges et de conditions,
 
-Art. 482
 dont tout intéressé a le droit de requérir l’exécution dès que les dispositions elles-mêmes ont déployé leurs effets.
 2 Est nulle toute disposition grevée de charges ou de conditions illicites
 
@@ -8096,7 +8261,7 @@ ou contraires aux mœurs.
 sens ou qui sont purement vexatoires pour des tiers.
 4 La libéralité pour cause de mort faite à un animal est réputée charge
 
-de prendre soin de l’animal de manière appropriée.241
+de prendre soin de l’animal de manière appropriée.251
 Art. 483
 C. Institution
 d’héritier
@@ -8133,12 +8298,12 @@ succession, avec ses détériorations et ses accroissements, libre ou grevée de
 
 res pour impenses et détériorations postérieures à l’ouverture de la succession.
 
-241
+251
+
+120
 
 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-
-117
 
 210
 
@@ -8204,7 +8369,7 @@ foncier de la charge de restitution.
 lorsque le grevé ne peut fournir des sûretés ou qu’il compromet les
 droits de l’appelé.
 
-118
+121
 
 210
 
@@ -8261,9 +8426,9 @@ renonciation
 
 renonciation à succession avec l’un de ses héritiers.
 2 Le renonçant perd sa qualité d’héritier.
-3 Le pacte est, sauf clause contraire, opposable aux descendants du re-
+3 Le pacte est, sauf clause contraire, opposable aux descendants du
 
-nonçant.
+renonçant.
 Art. 496
 2. Loyale échute
 
@@ -8272,7 +8437,7 @@ Art. 496
 les héritiers institués dans l’acte en lieu et place du renonçant ne
 recueillent pas la succession.
 
-119
+122
 
 210
 
@@ -8339,7 +8504,7 @@ paru capable de disposer.
 
 aux témoins.
 
-120
+123
 
 210
 
@@ -8366,7 +8531,7 @@ l’acte
 1 Ne peuvent concourir à la rédaction du testament en qualité d’officier
 
 public ou de témoins les personnes qui n’ont pas l’exercice des droits
-civils, qui sont privées de leurs droits civiques242 par un jugement pénal ou qui ne savent ni lire ni écrire; ne peuvent non plus y concourir
+civils, qui sont privées de leurs droits civiques252 par un jugement pénal ou qui ne savent ni lire ni écrire; ne peuvent non plus y concourir
 les descendants, ascendants, frères et sœurs du testateur, leurs conjoints et le conjoint du testateur même.
 2 L’officier public instrumentant et les témoins, de même que leurs
 
@@ -8385,12 +8550,12 @@ olographe
 
 Art. 505
 testateur; la date consiste dans la mention de l’année, du mois et du
-jour où l’acte a été dressé.243
+jour où l’acte a été dressé.253
 2 Les cantons pourvoient à ce que l’acte, ouvert ou clos, puisse être
 
 remis à une autorité chargée d’en recevoir le dépôt.
 
-242
+252
 
 La privation des droits civiques est actuellement abolie (abrogation des art. 52, 76, 171
 et 284 CP – RS 311.0 – et des art. 28 al. 2, 2e phrase, dans la teneur du 13 juin 1927 –
@@ -8401,10 +8566,10 @@ ne cessent pas lorsqu’ils concernent l’éligibilité à une fonction publiqu
 disp. fin. mod. 18 mars 1971 ch. III 3 al. 3); il en est de même pour les effets d’une telle
 privation, prononcée, selon le droit pénal militaire, dans des jugements antérieurs au
 1er fév. 1975 (RS 321.0 in fine, disp. fin. mod. 4 oct. 1974 ch. II 2).
-243 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+253 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 4882 4883; FF 1994 III 519, V 594).
 
-121
+124
 
 210
 
@@ -8477,7 +8642,7 @@ et qu’il n’est pas possible d’en rétablir exactement ni intégralement le
 contenu, le testament cesse d’être valable; tous dommages-intérêts
 demeurent réservés.
 
-122
+125
 
 210
 
@@ -8545,11 +8710,13 @@ légataire ne survit pas au disposant.
 répéter contre le disposant son enrichissement au jour du décès.
 Art. 516
 C. Quotité
-disponible réduite
+disponible
+réduite
 
-Les libéralités par testament ou pacte successoral ne sont point annulées si, dans la suite, la faculté de disposer de leur auteur subit une diminution; elles sont simplement réductibles.
+126
 
-123
+Les libéralités par testament ou pacte successoral ne sont point annulées si, dans la suite, la faculté de disposer de leur auteur subit une
+diminution; elles sont simplement réductibles.
 
 210
 
@@ -8588,22 +8755,22 @@ Art. 519
 A. De l’action en 1 Les dispositions pour cause de mort peuvent être annulées:
 nullité
 I. Incapacité de
-1. Lorsqu’elles sont faites par une personne incapable de disposer
+1. lorsqu’elles sont faites par une personne incapable de disposer
 disposer,
 au moment de l’acte;
 caractère illicite
 ou immoral de la
-2. Lorsqu’elles ne sont pas l’expression d’une volonté libre;
+2. lorsqu’elles ne sont pas l’expression d’une volonté libre;
 disposition
 
 3.
 
-Lorsqu’elles sont illicites ou contraires aux mœurs, soit par
+lorsqu’elles sont illicites ou contraires aux mœurs, soit par
 elles-mêmes, soit par les conditions dont elles sont grevées.
 
 2 L’action peut être intentée par tout héritier ou légataire intéressé.
 
-124
+127
 
 210
 
@@ -8612,7 +8779,7 @@ Code civil
 Art. 520
 II. Vices de
 forme
-1. En général244
+1. En général254
 
 1 Les dispositions entachées d’un vice de forme sont annulées.
 2 Si le vice de forme réside dans le concours à l’acte de personnes qui
@@ -8621,7 +8788,7 @@ ont reçu elles-mêmes ou dont les membres de la famille ont reçu quelque chose
 3 L’action en nullité est soumise aux règles applicables en matière
 
 d’incapacité de disposer.
-Art. 520a245
+Art. 520a255
 2. En cas de
 testament
 olographe
@@ -8630,13 +8797,14 @@ Lorsque l’indication de l’année, du mois ou du jour de l’établissement
 d’un testament olographe fait défaut ou est inexacte, le testament ne
 peut être annulé que s’il est impossible de déterminer d’une autre manière les données temporelles requises en l’espèce, et que la date est
 nécessaire pour juger de la capacité de tester de l’auteur de l’acte, de la
-priorité entre plusieurs dispositions successives ou de toute autre question relative à la validité du testament.
-Art. 521
+priorité entre plusieurs dispositions successives ou de toute autre
+question relative à la validité du testament.
 
 III. Prescription
 
 1 L’action se prescrit par un an à compter du jour où le demandeur a eu
 
+Art. 521
 connaissance de la disposition et de la cause de nullité; dans tous les
 cas, par dix ans dès la date de l’ouverture de l’acte.
 2 Elle ne se prescrit que par trente ans contre le défendeur de mauvaise
@@ -8653,20 +8821,21 @@ I. Conditions
 
 1 Les héritiers qui ne reçoivent pas le montant de leur réserve ont l’ac-
 
-tion en réduction jusqu’à due concurrence contre les libéralités qui excédent la quotité disponible.
+tion en réduction jusqu’à due concurrence contre les libéralités qui
+excédent la quotité disponible.
 2 Les clauses relatives aux lots des héritiers légaux sont tenues pour de
 
 simples règles de partage, si la disposition ne révèle pas une intention
 contraire de son auteur.
 
-244
+254
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 4882 4883; FF 1994 III 519, V 594).
-245 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+255 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 4882 4883; FF 1994 III 519, V 594).
 
-125
+128
 
 210
 
@@ -8680,7 +8849,6 @@ Les libéralités faites par disposition pour cause de mort à quelques-uns
 des héritiers réservataires, et qui dépassent la quotité disponible, sont
 réductibles entre cohéritiers proportionnellement au montant de ce qui
 excède leur réserve.
-Art. 524
 
 3. Droit des
 créanciers d’un
@@ -8688,10 +8856,12 @@ héritier
 
 1 L’action en réduction passe, jusqu’à concurrence de la perte subie, à
 
+Art. 524
 la masse en faillite de l’héritier lésé dans sa réserve ou aux créanciers
 possédant contre celui-ci, lors de l’ouverture de la succession, un acte
-de défaut de biens, si cet héritier ne l’intente pas après avoir été sommé de le faire; ils peuvent l’introduire de leur chef et dans le même
-délai que lui.
+de défaut de biens, si cet héritier ne l’intente pas après avoir été
+sommé de le faire; ils peuvent l’introduire de leur chef et dans le
+même délai que lui.
 2 Pareille faculté leur appartient à l’égard d’une exhérédation que l’ex-
 
 hérédé renonce à attaquer.
@@ -8722,33 +8892,33 @@ libéralités entre
 vifs
 a. Cas
 
-126
-
 Sont sujettes à réduction comme les libéralités pour cause de mort:
 1.
 
-Les libéralités entre vifs faites à titre d’avancement d’hoirie
+les libéralités entre vifs faites à titre d’avancement d’hoirie
 sous forme de dot, d’établissement ou d’abandon de biens,
 quand elles ne sont pas soumises au rapport;
 
 2.
 
-Celles qui sont faites à titre de liquidation anticipée de droits
+celles qui sont faites à titre de liquidation anticipée de droits
 héréditaires;
 
-3.
-
-Les donations que le disposant pouvait librement révoquer et
-celles qui sont exécutées dans les cinq années antérieures à son
-décès, les présents d’usage exceptés;
+129
 
 210
 
 Code civil
 
+3.
+
+les donations que le disposant pouvait librement révoquer et
+celles qui sont exécutées dans les cinq années antérieures à son
+décès, les présents d’usage exceptés;
+
 4.
 
-Les aliénations faites par le défunt dans l’intention manifeste
+les aliénations faites par le défunt dans l’intention manifeste
 d’éluder les règles concernant la réserve.
 
 Art. 528
@@ -8775,8 +8945,7 @@ Art. 530
 libéralités d’usufruit ou de rente
 
 Les héritiers de celui qui a grevé sa succession d’usufruits ou de rentes
-au point que, selon la durée présumable de ces droits, leur valeur capitalisée excéderait la quotité disponible, ont le choix de les faire réduire
-jusqu’à due concurrence ou de se libérer par l’abandon du disponible.
+au point que, selon la durée présumable de ces droits, leur valeur capitalisée excéderait la quotité disponible, ont le choix de les faire réduire jusqu’à due concurrence ou de se libérer par l’abandon du disponible.
 Art. 531
 
 6. En cas de
@@ -8800,16 +8969,17 @@ IV. Prescription
 Art. 533
 héritiers connaissent la lésion de leur réserve et, dans tous les cas, par
 dix ans, qui courent, à l’égard des dispositions testamentaires, dès
-l’ouverture de l’acte et, à l’égard d’autres dispositions, dès que la succession est ouverte.
-2 Lorsque l’annulation d’une disposition en a fait revivre une précé-
 
-dente, les délais ne courent que du moment où la nullité a été prononcée.
-127
+130
 
 210
 
 Code civil
 
+l’ouverture de l’acte et, à l’égard d’autres dispositions, dès que la succession est ouverte.
+2 Lorsque l’annulation d’une disposition en a fait revivre une précé-
+
+dente, les délais ne courent que du moment où la nullité a été prononcée.
 3 La réduction peut être opposée en tout temps par voie d’exception.
 
 Chapitre VII: Actions dérivant des pactes successoraux
@@ -8846,7 +9016,16 @@ bles en matière de rapport.
 Art. 536
 II. Restitution
 
-Le renonçant obligé par la réduction à restituer tout ou partie des prestations que le disposant lui a faites, a la faculté d’opter entre cette restitution et le rapport de tout ce qu’il a reçu; dans ce dernier cas, il intervient au partage comme s’il n’avait pas renoncé.
+Le renonçant obligé par la réduction à restituer tout ou partie des
+prestations que le disposant lui a faites, a la faculté d’opter entre cette
+restitution et le rapport de tout ce qu’il a reçu; dans ce dernier cas, il
+intervient au partage comme s’il n’avait pas renoncé.
+
+131
+
+210
+
+Code civil
 
 Deuxième partie: De la dévolution
 Titre quinzième: De l’ouverture de la succession
@@ -8858,21 +9037,14 @@ l’ouverture
 2 Les libéralités et les partages entre vifs sont appréciés, en tant qu’ils
 
 intéressent la succession, selon l’état de celle-ci au jour de son ouverture.
-
-128
-
-210
-
-Code civil
-
 Art. 538
 B. Lieu de
-l’ouverture 246
+l’ouverture 256
 
 1 La succession s’ouvre au dernier domicile du défunt, pour l’ensemble
 
 des biens.
-2 ...247
+2 ...257
 
 Art. 539
 1 Peuvent être héritiers et acquérir par testament ou pacte successoral
@@ -8898,26 +9070,38 @@ indignes d’être héritiers ou d’acquérir par disposition pour
 cause de mort:
 1.
 
-Celui qui, à dessein et sans droit, a donné ou tenté de donner la
+celui qui, à dessein et sans droit, a donné ou tenté de donner la
 mort au défunt;
 
 2.
 
-Celui qui, à dessein et sans droit, a mis le défunt dans un état
+celui qui, à dessein et sans droit, a mis le défunt dans un état
 d’incapacité permanente de tester;
 
 3.
 
-Celui qui, par dol, menace ou violence, a induit le défunt soit à
+celui qui, par dol, menace ou violence, a induit le défunt soit à
 faire, soit à révoquer une disposition de dernière volonté, ou
 qui l’en a empêché;
 
 4.
 
-Celui qui a dissimulé ou détruit à dessein et sans droit une dernière disposition du défunt, dans des circonstances telles que
+celui qui a dissimulé ou détruit à dessein et sans droit une dernière disposition du défunt, dans des circonstances telles que
 celui-ci n’a pu la refaire.
 
 2 Le pardon fait cesser l’indignité.
+
+256
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+257 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+132
+
+210
+
+Code civil
 
 Art. 541
 b. Effets
@@ -8936,19 +9120,6 @@ survie
 1 Ne peut être héritier que celui qui survit au défunt et qui a la capacité
 
 de succéder.
-
-246
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-247 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-129
-
-210
-
-Code civil
-
 2 Les droits de l’héritier décédé après l’ouverture de la succession pas-
 
 sent à ses héritiers.
@@ -9003,6 +9174,12 @@ l’âge de 100 ans.
 3 Les cinq ans courent dès l’envoi en possession, les quinze ans dès les
 
 dernières nouvelles.
+133
+
+210
+
+Code civil
+
 Art. 547
 2. Restitution
 
@@ -9015,12 +9192,6 @@ l’autre cas.
 
 ayant des droits préférables que pendant le délai de l’action en pétition
 d’hérédité.
-130
-
-210
-
-Code civil
-
 Art. 548
 II. Droit de
 succession d’un
@@ -9069,7 +9240,7 @@ canton d’origine.
 les tiers ayant des droits préférables, selon les mêmes règles que les
 envoyés en possession.
 
-131
+134
 
 210
 
@@ -9082,36 +9253,36 @@ A. En général
 
 1 L’autorité compétente est tenue de prendre d’office les mesures né-
 
-cessaires pour assurer la dévolution de l’hérédité.248
+cessaires pour assurer la dévolution de l’hérédité.258
 2 Ces mesures sont notamment, dans les cas prévus par la loi, l’apposi-
 
 tion des scellés, l’inventaire, l’administration d’office et l’ouverture
 des testaments.
-3 ...249
+3 ...259
 
 Art. 552
 B. Apposition
 des scellés
 
 Les scellés sont apposés dans les cas prévus par la législation cantonale.
-Art. 553
 
 C. Inventaire
 
 1 L’autorité fait dresser inventaire:
 
+Art. 553
 1.
 
-Lorsqu’un héritier est ou doit être placé sous tutelle;
+lorsqu’un héritier est ou doit être placé sous tutelle;
 
 2.
 
-En cas d’absence prolongée d’un héritier qui n’a pas laissé de
+en cas d’absence prolongée d’un héritier qui n’a pas laissé de
 fondé de pouvoirs;
 
 3.
 
-A la demande d’un héritier.
+à la demande d’un héritier.
 
 2 L’inventaire est dressé conformément à la législation cantonale et,
 
@@ -9123,35 +9294,35 @@ D. Administration d’office de
 la succession
 I. En général
 
-248
-
 1 L’autorité ordonne l’administration d’office de la succession:
 
 1.
 
-En cas d’absence prolongée d’un héritier qui n’a pas laissé de
+en cas d’absence prolongée d’un héritier qui n’a pas laissé de
 fondé de pouvoirs, si cette mesure est commandée par l’intérêt
 de l’absent;
 
 2.
 
-Lorsque aucun de ceux qui prétendent à la succession ne peut
+lorsque aucun de ceux qui prétendent à la succession ne peut
 apporter une preuve suffisante de ses droits ou s’il est incertain
 qu’il y ait un héritier;
 
 3.
 
-Lorsque tous les héritiers du défunt ne sont pas connus;
+lorsque tous les héritiers du défunt ne sont pas connus;
 
 4.
 
-Dans les autres cas prévus par la loi.
+dans les autres cas prévus par la loi.
+
+258
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RS 272).
-249 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+259 Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
-132
+135
 
 210
 
@@ -9217,16 +9388,19 @@ Art. 559
 IV. Délivrance
 des biens
 
+136
+
 1 Après l’expiration du mois qui suit la communication aux intéressés,
 
-les héritiers institués dont les droits n’ont pas été expressément contes133
+les héritiers institués dont les droits n’ont pas été expressément contes-
 
 210
 
 Code civil
 
-tés par les héritiers légaux ou par les personnes gratifiées dans une disposition plus ancienne peuvent réclamer de l’autorité une attestation de
-leur qualité d’héritiers; toutes actions en nullité et en pétition d’hérédité demeurent réservées.
+tés par les héritiers légaux ou par les personnes gratifiées dans une
+disposition plus ancienne peuvent réclamer de l’autorité une attestation
+de leur qualité d’héritiers; toutes actions en nullité et en pétition d’hérédité demeurent réservées.
 2 Le
 
 cas échéant, l’administrateur de la succession sera chargé en
@@ -9243,12 +9417,13 @@ dès que celle-ci est ouverte.
 2 Ils sont saisis des créances et actions, des droits de propriété et autres
 
 droits réels, ainsi que des biens qui se trouvaient en la possession du
-défunt, et ils sont personnellement tenus de ses dettes; le tout sous réserve des exceptions prévues par la loi.
+défunt, et ils sont personnellement tenus de ses dettes; le tout sous
+réserve des exceptions prévues par la loi.
 3 L’effet de l’acquisition par les héritiers institués remonte au jour du
 
 décès du disposant et les héritiers légaux sont tenus de leur rendre la
 succession selon les règles applicables au possesseur.
-Art. 561250
+Art. 561260
 
 II ...
 
@@ -9278,11 +9453,11 @@ Art. 563
 de rentes ou d’autres prestations périodiques, sont soumis aux règles
 concernant les droits réels et les obligations.
 
-250
-
-134
+260
 
 Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
+
+137
 
 210
 
@@ -9350,9 +9525,10 @@ répudier
 1 Le droit de répudier de celui qui meurt avant d’avoir opté passe à ses
 
 Art. 569
-héritiers.
 
-135
+138
+
+héritiers.
 
 210
 
@@ -9417,10 +9593,10 @@ Art. 574
 2. Droit du
 conjoint survivant
 
-136
-
 Lorsque la succession est répudiée par les descendants, le conjoint
 survivant en est avisé par l’autorité et il a un mois pour accepter.
+
+139
 
 210
 
@@ -9460,7 +9636,8 @@ de l’héritier
 1 Lorsqu’un héritier obéré répudie dans le but de porter préjudice à ses
 
 Art. 578
-créanciers, ceux-ci ou la masse en faillite ont le droit d’attaquer la répudiation dans les six mois, à moins que des sûretés ne leur soient
+créanciers, ceux-ci ou la masse en faillite ont le droit d’attaquer la
+répudiation dans les six mois, à moins que des sûretés ne leur soient
 fournies.
 2 Il y a lieu à liquidation officielle, si la nullité de la répudiation a été
 
@@ -9484,7 +9661,7 @@ usuelles d’établissement par mariage ou des frais d’éducation et d’instr
 
 enrichissement.
 
-137
+140
 
 210
 
@@ -9516,9 +9693,9 @@ passif de la succession, avec estimation de tous les biens.
 
 défunt doit sous sa responsabilité les donner à l’autorité, si elle l’en
 requiert.
-3 Les héritiers sont tenus, en particulier, de signaler à l’autorité les det-
+3 Les héritiers sont tenus, en particulier, de signaler à l’autorité les
 
-tes de la succession à eux connues.
+dettes de la succession à eux connues.
 Art. 582
 II. Sommation
 publique
@@ -9550,7 +9727,7 @@ pendant un mois au moins par les intéressés.
 
 celle-ci, par les héritiers qui ont requis l’inventaire.
 
-138
+141
 
 210
 
@@ -9618,7 +9795,7 @@ l’inventaire
 
 personnellement ni sur les biens de la succession.
 
-139
+142
 
 210
 
@@ -9634,8 +9811,8 @@ l’inventaire.
 tant que ceux-ci sont garantis par des gages grevant les biens de la
 succession.
 Art. 591
-E. Responsabilité en vertu
-de cautionnements
+E. Responsabilité en vertu de
+cautionnements
 
 Les cautionnements du défunt sont portés séparément à l’inventaire;
 les héritiers n’en répondent, même s’ils ont accepté purement et simplement, que jusqu’à concurrence du dividende qui serait échu aux
@@ -9664,9 +9841,9 @@ ventaire, requérir la liquidation officielle de la succession.
 2 Il n’est pas fait droit à cette demande, si l’un des héritiers accepte
 
 purement et simplement.
-3 En cas de liquidation officielle, les héritiers ne répondent pas des det-
+3 En cas de liquidation officielle, les héritiers ne répondent pas des
 
-tes de la succession.
+dettes de la succession.
 Art. 594
 II. A la requête
 des créanciers
@@ -9682,7 +9859,7 @@ sûretés.
 
 rir des mesures conservatoires pour la sauvegarde de leurs droits.
 
-140
+143
 
 210
 
@@ -9738,6 +9915,13 @@ possesseur.
 pour garantir ce dernier; ces mesures consisteront, entre autres, dans
 des sûretés ou dans l’autorisation de faire une annotation au registre
 foncier.
+
+144
+
+210
+
+Code civil
+
 Art. 599
 B. Effets
 
@@ -9745,12 +9929,6 @@ B. Effets
 
 deur qui obtient gain de cause, la succession ou les biens qui en
 dépendent.
-141
-
-210
-
-Code civil
-
 2 Le défendeur ne peut opposer la prescription acquisitive à l’action en
 
 pétition d’hérédité.
@@ -9791,6 +9969,13 @@ dépendent de la succession, sauf les droits de représentation et d’administr
 
 gner un représentant de la communauté héréditaire jusqu’au moment
 du partage.
+
+145
+
+210
+
+Code civil
+
 Art. 603
 II. Responsabilité des héritiers
 
@@ -9799,25 +9984,13 @@ II. Responsabilité des héritiers
 
 l’indemnité équitable due aux enfants ou aux petits-enfants à raison de
 prestations fournies au ménage commun qu’ils formaient avec le
-défunt, est comprise dans les dettes de celui-ci.251
-
-251
-
-142
-
-Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
-(RO 1973 93 101; FF 1970 I 813, 1971 I 753).
-
-Code civil
-
-210
-
+défunt, est comprise dans les dettes de celui-ci.261
+Art. 604
 B. Action en
 partage
 
 1 Chaque héritier a le droit de demander en tout temps le partage de la
 
-Art. 604
 succession, à moins qu’il ne soit conventionnellement ou légalement
 tenu de demeurer dans l’indivision.
 2 A la requête d’un héritier, le juge peut ordonner qu’il soit sursis pro-
@@ -9859,6 +10032,18 @@ avec les héritiers institués.
 2 Ils conviennent librement du mode de partage, à moins qu’il n’en soit
 
 ordonné autrement.
+
+261
+
+146
+
+Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973
+(RO 1973 93 101; FF 1970 I 813, 1971 I 753).
+
+210
+
+Code civil
+
 3 Les héritiers possesseurs de biens de la succession ou débiteurs du
 
 défunt sont tenus de fournir à cet égard des renseignements précis lors
@@ -9876,12 +10061,6 @@ héritiers certaines règles pour le partage et la formation des lots.
 
 blir, le cas échéant, l’égalité des lots à laquelle le disposant n’aurait
 pas eu l’intention de porter atteinte.
-143
-
-210
-
-Code civil
-
 3 L’attribution d’un objet de la succession à l’un des héritiers n’est pas
 
 réputée legs, mais simple règle de partage, si la disposition ne révèle
@@ -9929,6 +10108,13 @@ majorité.
 3 Les héritiers conviennent de l’attribution des lots; sinon, les lots sont
 
 tirés au sort.
+
+147
+
+210
+
+Code civil
+
 Art. 612
 III. Attribution et 1 Les biens de la succession qui ne peuvent être partagés sans subir une
 vente de certains
@@ -9942,14 +10128,7 @@ vent s’entendre sont vendus et le prix en est réparti.
 pareil cas, faute par ces derniers de s’entendre, l’autorité compétente
 ordonne que les enchères seront publiques ou qu’elles n’auront lieu
 qu’entre héritiers.
-
-144
-
-210
-
-Code civil
-
-Art. 612a252
+Art. 612a262
 IV. Attribution
 du logement et
 du mobilier de
@@ -9980,7 +10159,19 @@ sont pas vendus, si l’un des héritiers s’y oppose.
 
 de l’attribution de ces objets avec ou sans imputation, en tenant
 compte des usages locaux et, à défaut d’usages, de la situation personnelle des héritiers.
-Art. 613a253
+
+262
+
+148
+
+Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+210
+
+Code civil
+
+Art. 613a263
 Ibis. Inventaire
 
 Si, au décès du fermier d’une entreprise agricole, l’un de ses héritiers
@@ -10001,23 +10192,11 @@ III. Biens de la
 succession
 grevés de gages
 
-L’héritier auquel sont attribués des biens grevés de gages pour des dettes du défunt sera chargé de ces dettes.
+L’héritier auquel sont attribués des biens grevés de gages pour des
+dettes du défunt sera chargé de ces dettes.
+Art. 616264
+Art. 617265
 
-252
-
-Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-253 Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
-depuis le 1er janv. 1994 (RS 211.412.11).
-
-145
-
-210
-
-Code civil
-
-Art. 616254
-Art. 617255
 IV. Immeubles
 1. Reprise
 a. Valeur
@@ -10031,17 +10210,33 @@ b. Procédure
 1 Lorsque les héritiers ne peuvent se mettre d’accord sur le prix d’attri-
 
 bution, il est fixé définitivement par des experts officiels.
-2 ...256
+2 ...266
 
-Art. 619257
+263
+
+Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
+depuis le 1er janv. 1994 (RS 211.412.11).
+264 Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural
+(RS 211.412.11).
+265 Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
+en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
+266 Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
+
+149
+
+210
+
+Code civil
+
+Art. 619267
 V. Entreprises
 et immeubles
 agricoles
 
 La reprise et l’imputation des entreprises et des immeubles agricoles
-sont régies par la loi fédérale du 4 octobre 1991258 sur le droit foncier
-rural.
-Art. 620 à 625259
+sont régies par la loi fédérale du 4 octobre 1991 sur le droit foncier
+rural268.
+Art. 620 à 625269
 
 Chapitre III: Des rapports
 Art. 626
@@ -10056,31 +10251,6 @@ tes les libéralités entre vifs reçues à titre d’avancement d’hoirie.
 disposé le contraire, les constitutions de dot, frais d’établissement,
 abandons de biens, remises de dettes et autres avantages semblables
 faits en faveur de descendants.
-
-254
-255
-256
-257
-258
-259
-
-146
-
-Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural
-(RS 211.412.11).
-Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
-en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
-Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
-Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
-en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
-RS 211.412.11
-Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural
-(RS 211.412.11).
-
-210
-
-Code civil
-
 Art. 627
 B. Rapport en
 cas d’incapacité
@@ -10108,11 +10278,27 @@ réduction demeurent réservés.
 Art. 629
 II. Libéralités
 excédant la
-portion héréditaire
+portion
+héréditaire
+
+267
 
 1 Lorsque les libéralités excédent le montant de la part héréditaire,
 
 l’excédent, sous réserve de l’action en réduction, n’est pas sujet au rapport, si la preuve peut être faite que telle était la volonté du disposant.
+
+Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
+en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
+268 RS 211.412.11
+269 Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural
+(RS 211.412.11).
+
+150
+
+210
+
+Code civil
+
 2 La dispense de rapport est présumée à l’égard des frais d’établisse-
 
 ment faits, dans la mesure usitée, au profit de descendants, lors de leur
@@ -10141,14 +10327,7 @@ E. Présents
 d’usage
 
 Les présents d’usage ne sont pas sujets au rapport.
-
-147
-
-210
-
-Code civil
-
-Art. 633260
+Art. 633270
 
 Chapitre IV: De la clôture et des effets du partage
 Art. 634
@@ -10168,11 +10347,24 @@ reçus ou que l’acte de partage a été passé.
 2 Cet acte n’est valable que s’il est fait en la forme écrite.
 
 Art. 635
-entre cohéritiers.261
+entre cohéritiers.271
 2 Les conventions passées entre l’un des cohéritiers et un tiers ne don-
 
 nent à celui-ci aucun droit d’intervenir dans le partage; le tiers ne peut
 prétendre qu’à la part attribuée à son cédant.
+270
+271
+
+Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+151
+
+210
+
+Code civil
+
 Art. 636
 III. Pactes sur
 successions non
@@ -10201,37 +10393,22 @@ comptées au partage, à moins toutefois qu’il ne s’agisse de papiersvaleurs
 3 L’action en garantie se prescrit par un an; le délai court dès le partage
 
 ou dès l’exigibilité des créances, si elle est postérieure au partage.
-
-260
-261
-
-148
-
-Abrogé par le ch. I 1 de la LF du 6 oct. 1972 (RO 1973 93; FF 1970 I 813. 1971 I 753).
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-
-210
-
-Code civil
-
 Art. 638
 II. Rescision du
 partage
 
 Le partage peut être rescindé pour les mêmes causes que les autres
 contrats.
+Art. 639
 
-C. Responsabilité envers
-les tiers
+C. Responsabili- 1 Les héritiers sont tenus solidairement, même après le partage et sur
+té envers les tiers
+tous leurs biens, des dettes de la succession, à moins que les créanciers
 I. Solidarité
 
-1 Les héritiers sont tenus solidairement, même après le partage et sur
-
-Art. 639
-tous leurs biens, des dettes de la succession, à moins que les créanciers
 de celles-ci n’aient consenti expressément ou tacitement à la division
 ou à la délégation de ces dettes.
+
 2 La solidarité cesse toutefois après cinq ans; le délai court dès le par-
 
 tage ou dès l’exigibilité des créances, si elle est postérieure au partage.
@@ -10243,13 +10420,21 @@ héritiers
 
 de dette supérieure à celle pour laquelle il s’est obligé, a un droit de
 recours contre ses cohéritiers.
-2 Ce recours s’exerce en première ligne contre l’héritier qui s’est char-
+2 Ce
 
-gé de la dette lors du partage.
+recours s’exerce en première ligne contre l’héritier qui s’est
+chargé de la dette lors du partage.
+
 3 Les
 
 héritiers contribuent d’ailleurs, sauf stipulation contraire, au
 paiement des dettes en proportion de leur part héréditaire.
+
+152
+
+210
+
+Code civil
 
 Livre quatrième: Des droits réels
 Première partie: De la propriété
@@ -10259,30 +10444,18 @@ Art. 641
 A. Eléments du
 droit de propriété
 les limites de la loi.
-I. En général262
+272
+I. En général
 2 Il peut la revendiquer contre quiconque la détient sans droit et
 
 repousser toute usurpation.
-Art. 641a263
+Art. 641a273
 II. Animaux
 
 1 Les animaux ne sont pas des choses.
 2 Sauf disposition contraire, les dispositions s’appliquant aux choses
 
 sont également valables pour les animaux.
-262
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-263 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-
-149
-
-210
-
-Code civil
-
 Art. 642
 1 Le propriétaire d’une chose l’est de tout ce qui en fait partie intéB. Etendue du
 droit de propriété
@@ -10303,9 +10476,9 @@ celle-ci.
 2 Ces fruits sont les produits périodiques et tout ce que l’usage autorise
 
 à tirer de la chose suivant sa destination.
-3 Les fruits naturels font partie intégrante de la chose jusqu’à leur sé-
+3 Les fruits naturels font partie intégrante de la chose jusqu’à leur
 
-paration.
+séparation.
 Art. 644
 III. Les accessoires
 1. Définition
@@ -10317,6 +10490,19 @@ cessoires, si le contraire n’a été réservé.
 
 la volonté clairement manifestée du propriétaire de la chose principale,
 sont affectés d’une manière durable à l’exploitation, à la jouissance ou
+272
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+273 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
+153
+
+210
+
+Code civil
+
 à la garde de celle-ci et qu’il y a joints, adaptés ou rattachés pour le
 service de la chose.
 3 Les accessoires ne perdent pas leur qualité lorsqu’ils sont séparés
@@ -10338,21 +10524,13 @@ chose
 I. Copropriété
 copropriétaires.
 1. Rapports entre
-2
-Leurs quotes-parts sont présumées égales.
-les copropriétaires
-
-150
-
-210
-
-Code civil
-
+les copropriétai- 2 Leurs quotes-parts sont présumées égales.
+res
 3 Chacun des copropriétaires a les droits et les charges du propriétaire
 
 en raison de sa part, qu’il peut aliéner ou engager et que ses créanciers
 peuvent saisir.
-Art. 647264
+Art. 647274
 2. Règlement
 d’utilisation et
 d’administration
@@ -10362,18 +10540,31 @@ d’administration dérogeant aux dispositions légales et le faire mentionner a
 2 Le règlement ne peut supprimer ou limiter le droit de chaque copro-
 
 priétaire:
+
+274
+
+154
+
 1.
 
-De demander que les actes d’administration indispensables au
+de demander que les actes d’administration indispensables au
 maintien de la valeur et de l’utilité de la chose soient exécutés
 et, au besoin, ordonnés par le juge;
 
 2.
 
-De prendre lui-même, aux frais des copropriétaires, les mesures urgentes requises pour préserver la chose d’un dommage
+de prendre lui-même, aux frais des copropriétaires, les mesures
+urgentes requises pour préserver la chose d’un dommage
 imminent ou s’aggravant.
 
-Art. 647a265
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+210
+
+Code civil
+
+Art. 647a275
 3. Actes
 d’administration
 courante
@@ -10388,7 +10579,7 @@ l’ensemble des copropriétaires.
 
 compétence de faire les actes d’administration courante peut être réglée autrement, sous réserve des dispositions de la loi relatives aux
 mesures nécessaires et urgentes.
-Art. 647b266
+Art. 647b276
 4. Actes
 d’administration
 plus importants
@@ -10397,28 +10588,12 @@ plus importants
 
 tant en outre, leurs parts réunies, plus de la moitié de la chose, est nécessaire pour les actes d’administration plus importants, notamment
 les changements de culture ou d’utilisation, la conclusion ou la résiliation de baux à loyer et à ferme, la participation à des améliorations du
-
-264
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-265 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-266 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-151
-
-210
-
-Code civil
-
 sol et la désignation d’un administrateur dont les attributions ne seront
 pas limitées aux actes d’administration courante.
 2 Sont réservées les dispositions sur les travaux de construction néces-
 
 saires.
-Art. 647c267
+Art. 647c277
 5. Travaux de
 construction
 a. Nécessaires
@@ -10426,15 +10601,33 @@ a. Nécessaires
 Une décision prise à la majorité de tous les copropriétaires est nécessaire pour les travaux d’entretien, de réparation et de réfection
 qu’exige le maintien de la valeur et de l’utilité de la chose, sauf s’il
 s’agit d’actes d’administration courante que chacun d’eux peut faire.
+Art. 647d278
 
 b. Utiles
 
 1 Les travaux de réfection et de transformation destinés à augmenter la
 
-Art. 647d268
 valeur de la chose ou à améliorer son rendement ou son utilité sont
 décidés à la majorité de tous les copropriétaires représentant en outre,
 leurs parts réunies, plus de la moitié de la chose.
+
+275
+
+Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+276 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+277 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+278 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+155
+
+210
+
+Code civil
+
 2 Les modifications ayant pour effet de gêner notablement et durable-
 
 ment, pour un copropriétaire, l’usage ou la jouissance de la chose selon sa destination actuelle ou qui en compromettent le rendement ne
@@ -10444,7 +10637,7 @@ peuvent pas être exécutées sans son consentement.
 dépenses qui ne sauraient lui être imposées, notamment parce qu’elles
 sont disproportionnées à la valeur de sa part, elles ne peuvent être exécutées sans son consentement que si les autres copropriétaires se chargent de sa part des frais, en tant qu’elle dépasse le montant qui peut lui
 être demandé.
-Art. 647e269
+Art. 647e279
 c. Pour l’embellissement et la
 commodité
 
@@ -10460,22 +10653,7 @@ ils peuvent aussi être exécutés malgré l’opposition d’un copropriétaire
 dont le droit d’usage et de jouissance n’est pas entravé durablement de
 ce fait, pourvu que les autres copropriétaires l’indemnisent de l’atteinte
 temporaire portée à son droit et se chargent de sa part de frais.
-267
-
-Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-268 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-269 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-152
-
-210
-
-Code civil
-
-Art. 648270
+Art. 648280
 6. Actes de
 disposition
 
@@ -10489,7 +10667,21 @@ qu’ils n’aient unanimement établi d’autres règles à cet égard.
 3 Si des parts de copropriété sont grevées de droits de gage ou de char-
 
 ges foncières, les copropriétaires ne peuvent plus grever la chose ellemême de tels droits.
-Art. 649271
+
+279
+
+Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+280 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+156
+
+210
+
+Code civil
+
+Art. 649281
 7. Contribution
 aux frais et
 charges
@@ -10500,7 +10692,7 @@ copropriété ou grevant la chose commune sont supportés, sauf disposition cont
 2 Si l’un des copropriétaires paie au delà de sa part, il a recours contre
 
 les autres dans la même proportion.
-Art. 649a272
+Art. 649a282
 8. Subrogation
 de l’acquéreur
 d’une part
@@ -10509,7 +10701,7 @@ Le règlement d’utilisation et d’administration convenu par les copropriéta
 décisions et ordonnances judiciaires, sont aussi opposables à l’ayant
 cause d’un copropriétaire et à l’acquéreur d’un droit réel sur une part
 de copropriété.
-Art. 649b273
+Art. 649b283
 
 9. Exclusion de
 la communauté
@@ -10518,42 +10710,43 @@ a. Copropriétaire
 1 Le copropriétaire peut être exclu de la communauté par décision ju-
 
 diciaire lorsque, par son comportement ou celui de personnes auxquelles il a cédé l’usage de la chose ou dont il répond, des obligations
-envers tous les autres ou certains copropriétaires sont si gravement enfreintes que l’on ne peut exiger d’eux la continuation de la communauté.
+envers tous les autres ou certains copropriétaires sont si gravement
+enfreintes que l’on ne peut exiger d’eux la continuation de la communauté.
 2 Si la communauté ne comprend que deux copropriétaires, chacun
 
 d’eux peut intenter action; dans les autres cas et sauf convention contraire, une autorisation votée à la majorité de tous les copropriétaires,
 non compris le défendeur, est nécessaire.
-270
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-271 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-272 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-273 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-153
-
-210
-
-Code civil
-
 3 Le juge qui prononce l’exclusion condamne le défendeur à aliéner sa
 
 part de copropriété et, à défaut d’exécution dans le délai fixé, ordonne
 la vente aux enchères publiques de la part, les dispositions relatives à
 la réalisation forcée des immeubles étant applicables, à l’exclusion de
 celles qui régissent la fin de la copropriété.
-Art. 649c274
+Art. 649c284
 b. Titulaires
 d’autres droits
 
 Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquent par analogie à l’usufruitier et au titulaire d’autres droits de jouissance sur une part de copropriété s’il s’agit de droits réels ou de droits
 personnels annotés au registre foncier.
-Art. 650275
 
+281
+
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+282 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+283 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+284 Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+157
+
+210
+
+Code civil
+
+Art. 650285
 10. Fin de la
 copropriété
 a. Action en
@@ -10586,21 +10779,7 @@ sans diminution notable de sa valeur, la vente soit aux enchères publiques, soi
 3 Dans le cas de partage en nature, l’inégalité des parts peut être com-
 
 pensée par des soultes.
-
-274
-
-Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-275 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-154
-
-210
-
-Code civil
-
-Art. 651a276
+Art. 651a286
 c. Animaux
 vivant en milieu
 domestique
@@ -10621,20 +10800,33 @@ II. Propriété
 commune
 1. Cas
 
+285
+
 Lorsque plusieurs personnes formant une communauté en vertu de la
 loi ou d’un contrat sont propriétaires d’une chose, le droit de chacune
 s’étend à la chose entière.
 
-2. Effets
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+286 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
-1 Les droits et les devoirs des communistes sont déterminés par les rè-
+158
+
+210
+
+Code civil
 
 Art. 653
-gles de la communauté légale ou conventionnelle qui les unit.
-2 A défaut d’autre règle, les droits des communistes, en particulier ce-
+2. Effets
 
-lui de disposer de la chose, ne peuvent être exercés qu’en vertu d’une
-décision unanime.
+1 Les droits et les devoirs des communistes sont déterminés par les
+
+règles de la communauté légale ou conventionnelle qui les unit.
+2 A défaut d’autre règle, les droits des communistes, en particulier
+
+celui de disposer de la chose, ne peuvent être exercés qu’en vertu
+d’une décision unanime.
 3 Le partage et le droit de disposer d’une quote-part sont exclus aussi
 
 longtemps que dure la communauté.
@@ -10647,7 +10839,7 @@ de la communauté.
 2 Le partage s’opère, sauf disposition contraire, comme en matière de
 
 copropriété.
-Art. 654a277
+Art. 654a287
 III. Propriété de
 plusieurs sur les
 entreprises et les
@@ -10656,27 +10848,13 @@ agricoles
 
 La dissolution de la propriété de plusieurs sur les entreprises et les
 immeubles agricoles est en outre régie par la loi fédérale du 4 octobre
-1991278 sur le droit foncier rural.
-
-276
-
-Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-277 Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
-depuis le 1er janv. 1994 (RS 211.412.11).
-278 RS 211.412.11
-
-155
-
-210
-
-Code civil
+1991 sur le droit foncier rural288.
 
 Titre dix-neuvième: De la propriété foncière
 Chapitre premier:
 De l’objet, de l’acquisition et de la perte de la propriété
 foncière
-Art. 655279
+Art. 655289
 A. Objet de la
 propriété
 foncière
@@ -10686,20 +10864,33 @@ foncière
 
 1.
 
-Les biens-fonds;
+les biens-fonds;
 
 2.
 
-Les droits distincts et permanents, immatriculés au registre
-foncier;
+les droits distincts et permanents, immatriculés au registre foncier;
 
 3.
 
-Les mines;
+les mines;
 
 4.
 
-Les parts de copropriété d’un immeuble.
+les parts de copropriété d’un immeuble.
+
+287
+
+Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
+depuis le 1er janv. 1994 (RS 211.412.11).
+288 RS 211.412.11
+289 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+159
+
+210
+
+Code civil
 
 Art. 656
 B. Acquisition
@@ -10735,18 +10926,6 @@ maître.
 2 L’occupation des portions du sol qui ne sont pas immatriculées est
 
 soumise aux règles concernant les choses sans maître.
-
-279
-
-156
-
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-210
-
-Code civil
-
 Art. 659
 3. Formation de
 nouvelles terres
@@ -10764,7 +10943,7 @@ chées a le droit de les reprendre dans un délai convenable.
 Art. 660
 4. Glissements
 de terrain
-a. En général280
+a. En général290
 
 1 Les glissements de terrain ne modifient pas les limites des immeu-
 
@@ -10772,7 +10951,19 @@ bles.
 2 Les terres et les autres objets ainsi transportés d’un immeuble sur un
 
 autre sont soumis aux règles concernant les épaves ou l’accession.
-Art. 660a281
+
+290
+
+160
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+210
+
+Code civil
+
+Art. 660a291
 b. Permanents
 
 1 Le principe selon lequel les glissements de terrain ne modifient pas
@@ -10785,7 +10976,7 @@ concernés doit être prise en considération.
 
 communiquée de manière appropriée aux intéressés et mentionnée au
 registre foncier.
-Art. 660b282
+Art. 660b292
 c. Nouvelle
 fixation des
 limites
@@ -10796,33 +10987,18 @@ propriée, le propriétaire foncier touché peut demander qu’elle soit de
 nouveau fixée.
 2 La plus-value ou la moins-value qui en résulte doit être compensée.
 
-280
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-281 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-282 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-
-157
-
-210
-
-Code civil
-
 Art. 661
 5. Prescription
 a. Ordinaire
 
 Les droits de celui qui a été inscrit sans cause légitime au registre foncier comme propriétaire d’un immeuble ne peuvent plus être contestés
 lorsqu’il a possédé l’immeuble de bonne foi, sans interruption et paisiblement pendant dix ans.
-Art. 662
 
 b. Extraordinaire
 
 1 Celui qui a possédé pendant trente ans sans interruption, paisiblement
 
+Art. 662
 et comme propriétaire, un immeuble non immatriculé, peut en requérir
 l’inscription à titre de propriétaire.
 2 Le possesseur peut, sous les mêmes conditions, exercer le même
@@ -10832,11 +11008,26 @@ propriétaire ou dont le propriétaire était mort ou déclaré absent au début
 3 Toutefois, l’inscription n’a lieu que sur l’ordre du juge et si aucune
 
 opposition ne s’est produite pendant un délai fixé par sommation officielle, ou si les oppositions ont été écartées.
+
+291
+
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+292 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+161
+
+210
+
+Code civil
+
 Art. 663
 c. Délais
 
 Les règles admises pour la prescription des créances s’appliquent à la
 computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
+Art. 664
 
 6. Choses sans
 maître et biens
@@ -10845,7 +11036,6 @@ public
 
 1 Les choses sans maître et les biens du domaine public sont soumis à
 
-Art. 664
 la haute police de l’Etat sur le territoire duquel ils se trouvent.
 2 Sauf preuve contraire, les eaux publiques, de même que les régions
 
@@ -10862,19 +11052,14 @@ III. Droit
 
 propriétaire fasse opérer l’inscription; en cas de refus, il peut demander
 au juge l’attribution du droit de propriété.
-2 L’occupation, l’héritage, l’expropriation, l’exécution forcée et le ju-
+2 L’occupation,
 
-gement autorisent l’acquéreur à réclamer l’inscription de son chef.
-
-158
-
-210
-
-Code civil
+l’héritage, l’expropriation, l’exécution forcée et le
+jugement autorisent l’acquéreur à réclamer l’inscription de son chef.
 
 3 Les mutations qui résultent par l’effet de la loi d’une communauté de
 
-biens ou de sa dissolution sont inscrites au registre foncier à la réquisition d’un des époux.283
+biens ou de sa dissolution sont inscrites au registre foncier à la réquisition d’un des époux.293
 Art. 666
 C. Perte de la
 propriété
@@ -10886,6 +11071,17 @@ perte totale de l’immeuble.
 2 En cas d’expropriation pour cause d’utilité publique, le moment où la
 
 propriété s’éteint est déterminé par les lois spéciales de la Confédération et des cantons.
+
+293
+
+162
+
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+210
+
+Code civil
 
 Chapitre II: Des effets de la propriété foncière
 Art. 667
@@ -10913,7 +11109,7 @@ marcation sur le terrain.
 l’exactitude des premières est présumée.
 3 La présomption ne s’applique pas aux territoires en mouvement per-
 
-manent désignés comme tels par les cantons.284
+manent désignés comme tels par les cantons.294
 Art. 669
 2. Obligation
 de borner
@@ -10927,22 +11123,10 @@ Art. 670
 communes
 
 Les clôtures servant à la démarcation de deux immeubles, telles que
-murs, haies, barrières, qui se trouvent sur la limite, sont présumées appartenir en copropriété aux deux voisins.
-
-283
-
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-284 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-
-159
-
-210
-
-Code civil
-
+murs, haies, barrières, qui se trouvent sur la limite, sont présumées
+appartenir en copropriété aux deux voisins.
 Art. 671
+
 1 Lorsqu’un propriétaire emploie les matériaux d’autrui pour consIII. Constructions sur le fonds
 truire sur son propre fonds, ou qu’un tiers emploie ses propres maté1. Fonds et
 matériaux
@@ -10957,6 +11141,17 @@ dommage excessif.
 
 fonds, il peut exiger, sous la même réserve, que les matériaux soient
 enlevés aux frais du constructeur.
+294
+
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+163
+
+210
+
+Code civil
+
 Art. 672
 b. Indemnités
 
@@ -10985,7 +11180,8 @@ fonds d’autrui
 1 Les constructions et autres ouvrages qui empiètent sur le fonds voisin
 
 Art. 674
-restent partie intégrante de l’autre fonds, lorsque le propriétaire de celui-ci est au bénéfice d’un droit réel.
+restent partie intégrante de l’autre fonds, lorsque le propriétaire de
+celui-ci est au bénéfice d’un droit réel.
 2 Ces empiétements peuvent être inscrits comme servitudes au registre
 
 foncier.
@@ -10995,19 +11191,12 @@ tement, ne s’y est pas opposé en temps utile, l’auteur des constructions
 et autres ouvrages peut demander, s’il est de bonne foi et si les circonstances le permettent, que l’empiétement à titre de droit réel ou la
 surface usurpée lui soient attribués contre paiement d’une indemnité
 équitable.
-
-160
-
-Code civil
-
-210
-
+Art. 675
 3. Droit
 de superficie
 
 1 Les constructions et autres ouvrages établis au-dessus ou au-dessous
 
-Art. 675
 d’un fonds, ou unis avec lui de quelque autre manière durable, peuvent
 avoir un propriétaire distinct, à la condition d’être inscrits comme servitudes au registre foncier.
 2 Les divers étages d’une maison ne peuvent être l’objet d’un droit de
@@ -11017,11 +11206,18 @@ Art. 676
 4. Conduites
 et canaux
 
+164
+
 1 Les conduites d’eau, de gaz, de force électrique et autres, même si
 
 elles se trouvent hors du fonds pour lequel elles sont établies, sont,
 sauf disposition contraire, considérées comme accessoires de l’entreprise dont elles proviennent et réputées appartenir au propriétaire de
 celle-ci.
+
+210
+
+Code civil
+
 2 Lorsque le droit de les établir ne résulte pas des règles applicables
 
 aux rapports de voisinage, ces conduites ne grèvent de droits réels le
@@ -11050,25 +11246,12 @@ des matériaux étrangers ou de constructions mobilières.
 2 Une servitude correspondant au droit de superficie sur des plantes
 
 isolées ou des plantations peut être établie pour dix ans au moins et
-pour 100 ans au plus.285
+pour 100 ans au plus.295
 3 Le propriétaire grevé peut demander le rachat de la servitude avant
 
 l’expiration de la durée convenue s’il a conclu avec l’ayant droit un
-contrat de bail à ferme sur l’utilisation du sol et que ce contrat est rési-
-
-285
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4121 4122; FF 2002 4395).
-
-161
-
-210
-
-Code civil
-
-lié. Le juge décide des conséquences pécuniaires en tenant compte de
-toutes les circonstances.286
+contrat de bail à ferme sur l’utilisation du sol et que ce contrat est résilié. Le juge décide des conséquences pécuniaires en tenant compte de
+toutes les circonstances.296
 Art. 679
 V. Responsabilité du propriétaire
 
@@ -11076,6 +11259,20 @@ Celui qui est atteint ou menacé d’un dommage parce qu’un propriétaire exc�
 les choses en l’état ou prenne des mesures en vue d’écarter le danger,
 sans préjudice de tous dommages-intérêts.
 
+295
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4121 4122; FF 2002 4395).
+296 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4121 4122; FF 2002 4395).
+
+165
+
+210
+
+Code civil
+
+Art. 680
 B. Restriction
 de la propriété
 foncière
@@ -11083,7 +11280,6 @@ I. En général
 
 1 Les restrictions légales de la propriété existent sans qu’il y ait lieu de
 
-Art. 680
 les inscrire au registre foncier.
 2 Elles
 
@@ -11093,7 +11289,7 @@ authentique et une inscription.
 3 Les restrictions établies dans l’intérêt public ne peuvent être ni modi-
 
 fiées, ni supprimées.
-Art. 681287
+Art. 681297
 II. Quant au
 droit d’aliénation; droits
 de préemption
@@ -11113,7 +11309,7 @@ rang préférable.
 3 Les droits de préemption légaux ne sont ni transmissibles par suc-
 
 cession ni cessibles. Ils priment les droits de préemption conventionnels.
-Art. 681a288
+Art. 681a298
 2. Exercice
 
 1 Le vendeur doit informer les titulaires du droit de préemption de la
@@ -11122,27 +11318,25 @@ conclusion du contrat de vente et de son contenu.
 2 Si le titulaire entend exercer son droit, il doit l’invoquer dans les trois
 
 mois à compter du moment où il a eu connaissance de la conclusion du
+contrat et de son contenu, mais au plus tard deux ans après l’inscription du nouveau propriétaire au registre foncier.
+3 Dans ces délais, le titulaire peut invoquer son droit contre tout pro-
 
-286
+priétaire de l’immeuble.
 
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4121 4122; FF 2002 4395).
-287 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+297
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
-288 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+298 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
 
-162
+166
 
 210
 
 Code civil
 
-contrat et de son contenu, mais au plus tard deux ans après l’inscription du nouveau propriétaire au registre foncier.
-3 Dans ces délais, le titulaire peut invoquer son droit contre tout pro-
-
-priétaire de l’immeuble.
-Art. 681b289
+Art. 681b299
 3. Modification,
 renonciation
 
@@ -11156,35 +11350,48 @@ par écrit à exercer un droit de préemption légal.
 Art. 682
 4. En cas de
 copropriété et de
-droit de superficie290
+droit de superficie300
 
 1 Les copropriétaires ont un droit de préemption contre tout acquéreur
 
 d’une part qui n’est pas copropriétaire. Lorsque plusieurs copropriétaires font valoir leur droit de préemption, la part leur est attribuée en
-proportion de leur part de copropriété au moment de l’attribution.291
+proportion de leur part de copropriété au moment de l’attribution.301
 2 Le propriétaire d’un fonds grevé d’un droit de superficie distinct et
 
 permanent a également un droit de préemption légal contre tout acquéreur du droit de superficie; le superficiaire a le même droit de préemption contre tout acquéreur du fonds, dans la mesure où le fonds est mis
 à contribution par l’exercice du droit de superficie.
-3 ...292
+3 ...302
 
-Art. 682a293
+Art. 682a303
 5. Droits de
 préemption sur
 les entreprises et
 les immeubles
 agricoles
 
-289
-290
-291
-292
-293
-294
-
 Les droits de préemption sur les entreprises et les immeubles agricoles
-sont en outre régis par la loi fédérale du 4 octobre 1991294 sur le droit
-foncier rural.
+sont en outre régis par la loi fédérale du 4 octobre 1991 sur le droit
+foncier rural304.
+Art. 683305
+Art. 684
+
+III. Rapport de
+voisinage
+1. Exploitation
+du fonds
+
+299
+300
+301
+302
+303
+304
+305
+
+1 Le propriétaire est tenu, dans l’exercice de son droit, spécialement
+
+dans ses travaux d’exploitation industrielle, de s’abstenir de tout excès
+au détriment de la propriété du voisin.
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
@@ -11196,24 +11403,14 @@ Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
 Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
 depuis le 1er janv. 1994 (RS 211.412.11).
 RS 211.412.11
+Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
 
-163
+167
 
 210
 
 Code civil
 
-Art. 683295
-Art. 684
-III. Rapport de
-voisinage
-1. Exploitation
-du fonds
-
-1 Le propriétaire est tenu, dans l’exercice de son droit, spécialement
-
-dans ses travaux d’exploitation industrielle, de s’abstenir de tout excès
-au détriment de la propriété du voisin.
 2 Sont interdits en particulier les émissions de fumée ou de suie, les
 
 émanations incommodantes, les bruits, les trépidations qui ont un effet
@@ -11245,9 +11442,9 @@ Art. 687
 3. Plantes
 a. Règle
 
-1 Tout propriétaire a le droit de couper et de garder les branches et ra-
+1 Tout propriétaire a le droit de couper et de garder les branches et
 
-cines qui avancent sur son fonds, si elles lui portent préjudice et si,
+racines qui avancent sur son fonds, si elles lui portent préjudice et si,
 après réclamation, le voisin ne les enlève pas dans un délai convenable.
 2 Le propriétaire qui laisse des branches d’arbres avancer sur ses bâti-
 
@@ -11259,30 +11456,27 @@ b. Dispositions
 réservées au
 droit cantonal
 
-295
-
-164
-
 La législation cantonale peut déterminer la distance que les propriétaires sont tenus d’observer dans leurs plantations, selon les diverses espèces de plantes et d’immeubles; elle peut, d’autre part, obliger les
 voisins à souffrir que les branches et les racines d’arbres fruitiers
-
-Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
-
-210
-
-Code civil
-
 avancent sur leurs fonds, comme aussi régler ou supprimer le droit du
 propriétaire aux fruits pendant sur son terrain.
-Art. 689
+
 4. Ecoulement
 des eaux
 
 1 Le
 
+Art. 689
+
+168
+
 propriétaire est tenu de recevoir sur son fonds les eaux qui
 s’écoulent naturellement du fonds supérieur, notamment celles de
 pluie, de neige ou de sources non captées.
+
+210
+
+Code civil
 
 2 Aucun des voisins ne peut modifier cet écoulement naturel au détri-
 
@@ -11331,13 +11525,6 @@ blement en considération.
 en conduites aériennes, il peut demander qu’une portion convenable du
 terrain sur lequel ces conduites seront établies lui soit achetée à un prix
 qui le dédommage entièrement.
-
-165
-
-210
-
-Code civil
-
 Art. 693
 c. Faits
 nouveaux
@@ -11348,6 +11535,13 @@ lations soient déplacées conformément à ses intérêts.
 2 Les frais de ce déplacement sont, dans la règle, à la charge de l’autre
 
 partie.
+
+169
+
+210
+
+Code civil
+
 3 Toutefois, le propriétaire grevé peut être tenu, si cette obligation est
 
 justifiée par des circonstances spéciales, de payer une part équitable
@@ -11400,25 +11594,24 @@ Art. 698
 9. Entretien
 d’ouvrages
 
-166
-
 Les ouvrages nécessaires à l’exercice des droits de voisinage sont à la
 charge des propriétaires en raison de l’intérêt de chacun d’eux.
-
-210
-
-Code civil
-
 Art. 699
+
 IV. Droit d’accès 1 Chacun a libre accès aux forêts et pâturages d’autrui et peut s’approsur le fonds
 prier baies, champignons et autres menus fruits sauvages, conforméd’autrui
 1. Forêts et
 ment à l’usage local, à moins que l’autorité compétente n’ait édicté,
 pâturages
 
+170
+
+210
+
+Code civil
+
 dans l’intérêt des cultures, des défenses spéciales limitées à certains
 fonds.
-
 2 La législation cantonale peut déterminer la mesure en laquelle il est
 
 permis de pénétrer dans le fonds d’autrui pour la chasse ou la pêche.
@@ -11460,20 +11653,27 @@ bornage et les signaux trigonométriques, les améliorations du sol, le
 morcellement des fonds, les réunions parcellaires de fonds ruraux ou
 de terrains à bâtir, les mesures destinées à la conservation des antiquités et des curiosités naturelles ou à la protection des sites et des sources d’eaux minérales.
 
-167
-
-210
-
-Code civil
-
-Art. 703296
 2. Améliorations
 du sol
 
 1 Lorsque des améliorations du sol (corrections de cours d’eau, dessè-
 
+Art. 703306
+
+306
+
 chements, irrigations, reboisements, chemins, réunions parcellaires,
 etc.) ne peuvent être exécutées que par une communauté de propriétaires, et que les ouvrages nécessaires à cet effet sont décidés par la
+
+Nouvelle teneur selon l’art. 121 de la LF du 3 oct. 1951 sur l’agriculture, en vigueur
+depuis le 1er janv. 1954 [RO 1953 1095].
+
+171
+
+210
+
+Code civil
+
 majorité des intéressés possédant plus de la moitié du terrain, les autres
 sont tenus d’adhérer à cette décision. Les propriétaires intéressés qui
 ne prennent pas part à la décision seront réputés y adhérer. L’adhésion
@@ -11485,7 +11685,7 @@ réunions parcellaires, édicter des règles détaillées.
 
 sent code soumet l’exécution de ces travaux et appliquer par analogie
 les mêmes règles aux terrains à bâtir et aux territoires en mouvement
-permanent.297
+permanent.307
 Art. 704
 C. Sources
 I. Propriété et
@@ -11513,26 +11713,12 @@ III. Sources
 coupées
 1. Indemnité
 
-296
-
 1 Est passible de dommages-intérêts celui qui cause un préjudice au
 
 propriétaire ou à l’ayant droit, en coupant, même partiellement, ou en
 souillant, par des fouilles, constructions ou travaux quelconques, des
 sources déjà utilisées dans une mesure considérable ou captées en vue
 de leur utilisation.
-
-Nouvelle teneur selon l’art. 121 de la LF du 3 oct. 1951 sur l’agriculture, en vigueur
-depuis le 1er janv. 1954 [RO 1953 1095].
-297 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-
-168
-
-210
-
-Code civil
-
 2 Lorsque le dommage n’a été causé ni à dessein, ni par négligence, ou
 
 lorsqu’il est imputable à une faute de la partie lésée, le juge appréciera
@@ -11541,9 +11727,21 @@ nature.
 Art. 707
 2. Rétablissement des lieux
 
+307
+
+172
+
 1 Si des sources indispensables soit pour l’exploitation ou l’habitation
 
 d’un immeuble, soit pour un service d’alimentation, sont coupées ou
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+210
+
+Code civil
+
 souillées, le rétablissement de l’état antérieur peut être exigé dans la
 mesure du possible.
 2 Ce rétablissement ne peut être exigé, dans les autres cas, que s’il est
@@ -11590,13 +11788,6 @@ dération.
 3 La modification des dispositions prises peut être demandée, si des
 
 circonstances nouvelles se produisent.
-
-169
-
-210
-
-Code civil
-
 Art. 711
 VII. Expropriation
 1. Des sources
@@ -11610,15 +11801,21 @@ d’hydrantes ou autres entreprises d’intérêt général.
 
 pourra consister dans la distribution d’une partie de
 l’eau ainsi obtenue.
-Art. 712
 
+173
+
+210
+
+Code civil
+
+Art. 712
 2. Du sol
 
 L’expropriation du terrain situé autour de sources qui dépendent d’un
 service d’alimentation peut être demandée dans la mesure où elle est
 nécessaire pour empêcher que ces sources ne soient souillées.
 
-Chapitre III: De la propriété par étages298
+Chapitre III: De la propriété par étages308
 Art. 712a
 A. Eléments
 et objets
@@ -11648,48 +11845,51 @@ des locaux annexes distincts étant réservée.
 
 1.
 
-298
-
-170
-
-Le bien-fonds et, le cas échéant, le droit de superficie en vertu
+le bien-fonds et, le cas échéant, le droit de superficie en vertu
 duquel le bâtiment a été construit;
-
-Introduit par le ch. II de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-210
-
-Code civil
 
 2.
 
-Les parties importantes pour l’existence, la disposition et la solidité du bâtiment ou des locaux d’autres copropriétaires ou qui
-déterminent la forme extérieure et l’aspect du bâtiment;
+les parties importantes pour l’existence, la disposition et la
+solidité du bâtiment ou des locaux d’autres copropriétaires ou
+qui déterminent la forme extérieure et l’aspect du bâtiment;
 
 3.
 
-Les ouvrages et installations qui servent aussi aux autres
-copropriétaires pour l’usage de leurs locaux.
+les ouvrages et installations qui servent aussi aux autres copropriétaires pour l’usage de leurs locaux.
 
 3 Les copropriétaires peuvent, dans l’acte constitutif de la propriété par
 
 étages, ou dans une convention ultérieure soumise à la même forme,
 déclarer communes encore d’autres parties du bâtiment; à ce défaut
 elles sont présumées être l’objet du droit exclusif.
-Art. 712c
+
+308
+
+174
+
+Introduit par le ch. II de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+Code civil
+
+210
+
 III. Actes de
 disposition
 
 1 Le copropriétaire n’a pas le droit de préemption légal contre tout tiers
 
+Art. 712c
 acquéreur d’une part, mais un droit de préemption peut être créé dans
 l’acte constitutif de la propriété par étages ou par convention ultérieure
 et annoté au registre foncier.
 2 L’acte constitutif ou une convention ultérieure peut prévoir qu’un
 
 étage ne sera valablement aliéné, grevé d’un usufruit ou d’un droit
-d’habitation ou loué que si les autres copropriétaires n’ont pas, en vertu d’une décision prise à la majorité, formé opposition dans les quatorze jours après avoir reçu communication de l’opération.
+d’habitation ou loué que si les autres copropriétaires n’ont pas, en
+vertu d’une décision prise à la majorité, formé opposition dans les
+quatorze jours après avoir reçu communication de l’opération.
 3 L’opposition est sans effet si elle n’est pas fondée sur un juste motif;
 
 le juge en décide à la demande du défendeur dans une procédure sommaire.
@@ -11706,11 +11906,12 @@ cier.
 
 1.
 
-En vertu d’un contrat par lequel les copropriétaires conviennent de soumettre leurs parts au régime de la propriété par étages;
+en vertu d’un contrat par lequel les copropriétaires conviennent
+de soumettre leurs parts au régime de la propriété par étages;
 
 2.
 
-En vertu d’une déclaration du propriétaire du bien-fonds ou du
+en vertu d’une déclaration du propriétaire du bien-fonds ou du
 titulaire d’un droit de superficie distinct et permanent, relative
 à la création de parts de copropriété selon le régime de la propriété par étages.
 
@@ -11724,12 +11925,6 @@ II. Parts
 1 Outre la délimitation des étages ou parties d’étages, l’acte constitutif
 
 doit indiquer, en pour-cent ou en pour-mille de la valeur du bien-fonds
-171
-
-210
-
-Code civil
-
 ou du droit de superficie, la part que représente chaque étage ou partie
 d’étage.
 2 Les parts ne peuvent être modifiées qu’avec le consentement de tou-
@@ -11737,6 +11932,13 @@ d’étage.
 tes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut demander une rectification si sa part a été, par erreur, fixée inexactement ou
 devient inexacte par suite de modifications apportées au bâtiment ou à
 ses entours.
+
+175
+
+210
+
+Code civil
+
 Art. 712f
 III. Fin
 
@@ -11786,28 +11988,28 @@ de l’administration commune proportionnellement à la valeur de leurs
 parts.
 2 Constituent en particulier de tels charges et frais:
 
-172
+176
+
+1.
+
+les dépenses nécessitées par l’entretien courant, par les réparations et réfections des parties communes du bien-fonds et du
+bâtiment, ainsi que des ouvrages et installations communs;
+
+2.
+
+les frais d’administration, y compris l’indemnité versée à l’administrateur;
+
+3.
+
+les contributions de droit public et impôts incombant à l’ensemble des copropriétaires;
 
 210
 
 Code civil
 
-1.
-
-Les dépenses nécessitées par l’entretien courant, par les réparations et réfections des parties communes du bien-fonds et du
-bâtiment, ainsi que des ouvrages et installations communs;
-
-2.
-
-Les frais d’administration, y compris l’indemnité versée à l’administrateur;
-
-3.
-
-Les contributions de droit public et impôts incombant à l’ensemble des copropriétaires;
-
 4.
 
-Les intérêts et annuités à payer aux créanciers titulaires de
+les intérêts et annuités à payer aux créanciers titulaires de
 gages sur le bien-fonds ou envers lesquels les copropriétaires
 se sont engagés solidairement.
 
@@ -11848,49 +12050,50 @@ droits civils
 tion, notamment les contributions des copropriétaires et les disponibilités qui en sont tirées, comme le fonds de rénovation.
 2 Elle peut, en son nom, actionner ou être actionnée en justice, ainsi
 
-que poursuivre et être poursuivie.299
+que poursuivre et être poursuivie.309
+Art. 712m
+D. Organisation 1 Outre celles qui sont mentionnées dans d’autres dispositions, l’asI. Assemblée des semblée des copropriétaires a notamment les attributions suivantes:
+copropriétaires
+1. Compétence et
+1. régler les affaires administratives qui ne sont pas de la compéstatut juridique
 
-299
+tence de l’administrateur;
+
+309
+
+2.
+
+nommer l’administrateur et surveiller son activité;
+
+3.
+
+désigner un comité ou un délégué, auquel elle peut confier des
+tâches administratives, notamment celles de conseiller l’admi-
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RS 272).
 
-173
+177
 
 210
 
 Code civil
 
-Art. 712m
-D. Organisation 1 Outre celles qui sont mentionnées dans d’autres dispositions, l’asI. Assemblée des semblée des copropriétaires a notamment les attributions suivantes:
-copropriétaires
-1. Compétence et
-1. Régler les affaires administratives qui ne sont pas de la compéstatut juridique
-
-tence de l’administrateur;
-
-2.
-
-Nommer l’administrateur et surveiller son activité;
-
-3.
-
-Désigner un comité ou un délégué, auquel elle peut confier des
-tâches administratives, notamment celles de conseiller l’administrateur, contrôler sa gestion et soumettre à l’assemblée un
+nistrateur, contrôler sa gestion et soumettre à l’assemblée un
 rapport et des propositions à ce sujet;
-
 4.
 
-Approuver chaque année le devis des frais annuels, les comptes et la répartition des frais entre les copropriétaires;
+approuver chaque année le devis des frais annuels, les comptes
+et la répartition des frais entre les copropriétaires;
 
 5.
 
-Décider la création d’un fonds de rénovation pour les travaux
+décider la création d’un fonds de rénovation pour les travaux
 d’entretien et de réfection;
 
 6.
 
-Assurer le bâtiment contre l’incendie et d’autres risques et conclure les assurances responsabilité civile usuelles, en outre
+assurer le bâtiment contre l’incendie et d’autres risques et conclure les assurances responsabilité civile usuelles, en outre
 obliger le copropriétaire qui a fait des dépenses extraordinaires
 pour aménager ses locaux à payer une part de prime supplémentaire, sauf s’il a conclu une assurance complémentaire
 pour son propre compte.
@@ -11922,13 +12125,6 @@ plusieurs personnes sont propriétaires en commun d’un
 
 l’exercice du droit de vote sinon l’usufruitier vote sur toutes les questions d’administration, exception faite des travaux de constructions qui
 sont seulement utiles ou servent à l’embellissement ou à la commodité.
-
-174
-
-210
-
-Code civil
-
 Art. 712p
 4. Quorum
 
@@ -11942,6 +12138,13 @@ convoquée, qui peut se tenir au plus tôt dix jours après la première.
 3 La nouvelle assemblée peut délibérer valablement si le tiers de tous
 
 les copropriétaires, mais deux au moins, sont présents ou représentés.
+
+178
+
+210
+
+Code civil
+
 Art. 712q
 II. Administrateur
 1. Nomination
@@ -11986,27 +12189,28 @@ adresse facture, encaisse leurs contributions, gère et utilise correctement les
 
 sation des parties et installations communes du bien-fonds et du bâtiment, la loi, le règlement de la communauté et le règlement de maison
 soient observés.
-
-175
-
-210
-
-Code civil
-
 Art. 712t
 b. Représentation envers les
 tiers
 
-1 L’administrateur représente la communauté et les copropriétaires en-
+1 L’administrateur
 
-vers les tiers, pour toutes les affaires qui relèvent de l’administration
+représente la communauté et les copropriétaires
+envers les tiers, pour toutes les affaires qui relèvent de l’administration
 commune et entrent dans ses attributions légales.
+
 2 Sauf en procédure sommaire, l’administrateur ne peut agir en justice
 
 comme demandeur ou défendeur sans autorisation préalable de l’assemblée des copropriétaires, sous réserve des cas d’urgence pour lesquels l’autorisation peut être demandée ultérieurement.
 3 Les déclarations, sommations, jugements et décisions destinés à l’en-
 
 semble des copropriétaires peuvent être notifiés valablement à l’administrateur, à son domicile ou au lieu de situation de la chose.
+
+179
+
+210
+
+Code civil
 
 Titre vingtième: De la propriété mobilière
 Art. 713
@@ -12049,14 +12253,9 @@ Art. 716
 b. Ventes par
 acomptes
 
-176
-
-Ceux qui font des ventes par acomptes ne peuvent revendiquer les objets vendus sous réserve de propriété qu’à la condition de restituer les
-acomptes reçus, sous déduction d’un loyer équitable et d’une indemnité d’usure.
-
-Code civil
-
-210
+Ceux qui font des ventes par acomptes ne peuvent revendiquer les
+objets vendus sous réserve de propriété qu’à la condition de restituer
+les acomptes reçus, sous déduction d’un loyer équitable et d’une indemnité d’usure.
 
 3. Constitut
 possessoire
@@ -12073,16 +12272,22 @@ II. Occupation
 1. Choses sans
 maître
 
+180
+
 Celui qui prend possession d’une chose sans maître, avec la volonté
 d’en devenir propriétaire, en acquiert la propriété.
+
+Code civil
+
+210
 
 2. Animaux
 échappés
 
-1 Les animaux captifs n’ont plus de maître dès qu’ils recouvrent la li-
+1 Les animaux captifs n’ont plus de maître dès qu’ils recouvrent la
 
 Art. 719
-berté, si leur propriétaire ne fait, pour les reprendre, des recherches
+liberté, si leur propriétaire ne fait, pour les reprendre, des recherches
 immédiates et ininterrompues.
 2 Les animaux apprivoisés qui sont retournés définitivement à l’état
 
@@ -12095,11 +12300,12 @@ III. Choses
 trouvées
 1. Publicité et
 recherches
-a. En général300
+a. En général310
 
 1 Celui qui trouve une chose perdue est tenu d’en informer le proprié-
 
-taire et, s’il ne le connaît pas, d’aviser la police ou de prendre les mesures de publicité et de faire les recherches commandées par les circonstances.
+taire et, s’il ne le connaît pas, d’aviser la police ou de prendre les
+mesures de publicité et de faire les recherches commandées par les circonstances.
 2 Il est tenu d’aviser la police, lorsque la valeur de la chose est mani-
 
 festement supérieure à 10 francs.
@@ -12108,27 +12314,13 @@ festement supérieure à 10 francs.
 caux et installations affectés à un service public doit la déposer entre
 les mains du maître de la maison, du locataire ou du personnel chargé
 de la surveillance.
-Art. 720a301
+Art. 720a311
 b. Animaux
 
 1 Sous réserve de l’art. 720, al. 3, celui qui trouve un animal perdu est
 
 tenu d’en informer le propriétaire ou, à défaut, l’autorité compétente.
-2 Les cantons désignent l’autorité au sens de l’al. 1.302
-
-300
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-301 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-302 Cet alinéa entre en vigueur le 1er avril 2004.
-
-177
-
-210
-
-Code civil
+2 Les cantons désignent l’autorité au sens de l’al. 1.312
 
 Art. 721
 2. Garde de la
@@ -12144,22 +12336,35 @@ restée plus d’une année entre les mains de la police ou dans un dépôt
 public; les enchères sont précédées de publications.
 3 Le prix de vente remplace la chose.
 
+310
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+311 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+312 Cet alinéa entre en vigueur le 1er avril 2004.
+
+181
+
+210
+
+Code civil
+
 Art. 722
 3. Acquisition
 de la propriété,
 restitution
 
 1 La chose est acquise à celui qui l’a trouvée et qui a satisfait à ses
-
 obligations, si le propriétaire ne peut être découvert dans les cinq ans à
 compter de l’avis à la police ou des mesures de publicité.
 1bis Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne
 sont pas gardés dans un but patrimonial ou de gain, le délai est de deux
-mois. 303
+mois. 313
 1ter Lorsque la personne qui a trouvé l’animal le confie à un refuge
 
 avec la volonté d’en abandonner définitivement la possession, le refuge peut disposer librement de l’animal deux mois après que celui-ci
-lui a été confié. 304
+lui a été confié. 314
 2 Lorsqu’elle est restituée au propriétaire, celui qui l’a trouvée a droit
 
 au remboursement de tous ses frais et à une gratification équitable.
@@ -12179,23 +12384,10 @@ le meuble dans lequel il a été trouvé; demeurent réservées les dispositions
 3 Celui qui l’a découvert a droit à une gratification équitable, qui n’ex-
 
 cédera pas la moitié de la valeur du trésor.
-
-303
-
-Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-304 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-
-178
-
-210
-
-Code civil
-
 Art. 724
 5. Objets ayant
-une valeur scientifique
+une valeur
+scientifique
 
 1 Les curiosités naturelles ou les antiquités qui n’appartiennent à per-
 
@@ -12209,11 +12401,24 @@ qu’il soit indemnisé du préjudice causé par ces travaux.
 
 priétaire a droit à une indemnité équitable, qui n’excédera pas la valeur
 de la chose.
-Art. 725
+313
+
+Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+314 Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
+182
+
+Code civil
+
+210
+
 IV. Epaves
 
 1 Les règles concernant les choses trouvées sont applicables à celles
 
+Art. 725
 qui, par la violence de l’eau, du vent, des avalanches, de toute autre
 force naturelle ou par cas fortuit, sont amenées en la puissance d’autrui
 et aux animaux étrangers qui s’y transportent.
@@ -12251,12 +12456,6 @@ acquise au propriétaire de la partie principale.
 3 Demeurent réservées les actions en dommages-intérêts et celles qui
 dérivent de l’enrichissement.
 
-179
-
-210
-
-Code civil
-
 Art. 728
 VII. Prescription
 acquisitive
@@ -12267,7 +12466,19 @@ interruption, a possédé pendant cinq ans la chose d’autrui en devient
 propriétaire par prescription.
 1bis Lorsqu’il s’agit d’animaux qui vivent en milieu domestique et ne
 sont pas gardés dans un but patrimonial ou de gain, le délai est de deux
-mois. 305
+mois. 315
+
+315
+
+Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
+1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+
+183
+
+210
+
+Code civil
+
 2 La prescription n’est pas interrompue par la perte involontaire de la
 
 possession, pourvu que celle-ci soit recouvrée dans l’année ou par une
@@ -12307,24 +12518,12 @@ servitudes
 I. Constitution
 1. Inscription
 
-305
-
-180
-
 1 L’inscription au registre foncier est nécessaire pour la constitution
 
 des servitudes.
 2 Les règles de la propriété sont applicables, sauf disposition contraire,
 
 à l’acquisition et à l’inscription.
-
-Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
-1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
-
-210
-
-Code civil
-
 3 La prescription acquisitive des servitudes n’est possible qu’à l’égard
 
 des immeubles dont la propriété elle-même peut s’acquérir de cette
@@ -12332,10 +12531,16 @@ manière.
 Art. 732
 2. Contrat
 
+184
+
 Le contrat constitutif d’une servitude n’est valable que s’il a été fait en
 la forme écrite.
-Art. 733
 
+210
+
+Code civil
+
+Art. 733
 3. Servitude sur
 son propre fonds
 
@@ -12346,7 +12551,8 @@ Art. 734
 II. Extinction
 1. En général
 
-La servitude s’éteint par la radiation de l’inscription et par la perte totale du fonds servant ou du fonds dominant.
+La servitude s’éteint par la radiation de l’inscription et par la perte
+totale du fonds servant ou du fonds dominant.
 
 2. Réunion des
 fonds
@@ -12389,24 +12595,24 @@ l’inscription
 1 L’inscription fait règle, en tant qu’elle désigne clairement les droits
 
 et les obligations dérivant de la servitude.
+2 L’étendue de celle-ci peut être précisée, dans les limites de l’inscrip-
 
-181
-
-210
-
-Code civil
-
-2 L’étendue de celle-ci peut être précisée, dans les limites de l’inscription, soit par son origine, soit par la manière dont la servitude a été
+tion, soit par son origine, soit par la manière dont la servitude a été
 exercée pendant longtemps, paisiblement et de bonne foi.
-
 Art. 739
 3. Besoins
 nouveaux du
 fonds dominant
 
 Les besoins nouveaux du fonds dominant n’entraînent aucune aggravation de la servitude.
-Art. 740
 
+185
+
+210
+
+Code civil
+
+Art. 740
 4. Droit cantonal
 et usages locaux
 
@@ -12455,19 +12661,12 @@ propriétaire grevé peut demander qu’elle soit radiée quant aux autres.
 3 Le conservateur du registre foncier communique cette demande à
 
 l’ayant droit; il opère la radiation, faute par ce dernier de faire opposition dans le mois.
-
-182
-
-Code civil
-
-210
-
+Art. 744
 b. Du fonds
 servant
 
 1 Si le fonds servant est divisé, la servitude continue, dans la règle, à
 
-Art. 744
 en grever chaque parcelle.
 2 Toutefois, si la servitude ne s’exerce pas et ne peut s’exercer en fait
 
@@ -12476,6 +12675,11 @@ qu’elle soit radiée sur son fonds.
 3 Le conservateur du registre foncier communique cette demande à
 
 l’ayant droit; il opère la radiation, faute par ce dernier de faire opposition dans le mois.
+186
+
+210
+
+Code civil
 
 Chapitre II:
 Des autres servitudes, en particulier de l’usufruit
@@ -12491,7 +12695,7 @@ ou un patrimoine.
 sance complet sur la chose.
 3 L’usufruit d’un immeuble peut être limité à une partie définie d’un
 
-bâtiment ou de l’immeuble.306
+bâtiment ou de l’immeuble.316
 Art. 746
 II. Constitution
 de l’usufruit
@@ -12504,7 +12708,7 @@ transfert à l’usufruitier, celui des immeubles par l’inscription au registr
 
 contraires, à l’acquisition de l’usufruit tant mobilier qu’immobilier et à
 l’inscription.
-Art. 747307
+Art. 747317
 2. ...
 
 Art. 748
@@ -12516,23 +12720,12 @@ d’extinction
 1 L’usufruit s’éteint par la perte totale de la chose et en outre, s’il s’agit
 
 d’immeubles, par la radiation de l’inscription, lorsque celle-ci est nécessaire pour l’établir.
+2 D’autres
 
-306
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4121 4122; FF 2002 4395).
-307 Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
-
-183
-
-210
-
-Code civil
-
-2 D’autres causes d’extinction, telles que l’échéance du terme, la re-
-
-nonciation et la mort de l’usufruitier, ne confèrent au propriétaire, en
+causes d’extinction, telles que l’échéance du terme, la
+renonciation et la mort de l’usufruitier, ne confèrent au propriétaire, en
 matière d’usufruit immobilier, que le droit d’exiger la radiation.
+
 3 L’usufruit légal s’éteint avec la cause qui lui a donné naissance.
 
 Art. 749
@@ -12545,6 +12738,19 @@ une personne morale, par la dissolution de celle-ci.
 2 Toutefois, l’usufruit des personnes morales ne peut durer plus de cent
 
 ans.
+
+316
+
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4121 4122; FF 2002 4395).
+317 Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
+
+187
+
+210
+
+Code civil
+
 Art. 750
 3. Contre-valeur
 de la chose
@@ -12580,13 +12786,6 @@ selon les règles de la gestion d’affaires.
 2 S’il a fait des installations pour lesquelles le propriétaire refuse de
 
 l’indemniser, il a le droit de les enlever, à charge de rétablir l’état antérieur.
-
-184
-
-210
-
-Code civil
-
 Art. 754
 5. Prescription
 des indemnités
@@ -12607,6 +12806,13 @@ Art. 755
 3 Il observe, dans l’exercice de ses droits, les règles d’une bonne ad-
 
 ministration.
+
+188
+
+210
+
+Code civil
+
 Art. 756
 b. Fruits naturels
 
@@ -12650,12 +12856,6 @@ des sûretés
 
 Art. 760
 sûretés de l’usufruitier.
-185
-
-210
-
-Code civil
-
 2 Il peut en exiger, même sans faire cette preuve et avant la délivrance,
 
 si l’usufruit porte sur des choses consomptibles ou des papiers-valeurs.
@@ -12672,6 +12872,13 @@ l’usufruit de la chose donnée.
 2 En matière d’usufruits légaux, l’obligation de fournir des sûretés est
 
 soumise à des règles spéciales.
+
+189
+
+210
+
+Code civil
+
 Art. 762
 d. Suites du
 défaut de fournir
@@ -12687,6 +12894,7 @@ Art. 763
 
 Le propriétaire et l’usufruitier peuvent exiger en tout temps qu’un inventaire authentique des biens sujets à l’usufruit soit dressé à frais
 communs.
+Art. 764
 
 4. Obligations
 de l’usufruitier
@@ -12695,7 +12903,6 @@ de la chose
 
 1 L’usufruitier est tenu de conserver la substance de la chose et de faire
 
-Art. 764
 lui-même les réparations et réfections ordinaires d’entretien.
 2 Si des travaux plus importants ou d’autres mesures sont indispensa-
 
@@ -12722,12 +12929,6 @@ taire, l’usufruitier l’en indemnise dans la mesure indiquée.
 
 les payer, réaliser des biens sujets à l’usufruit, si les fonds nécessaires
 ne lui sont à sa demande avancés gratuitement par l’usufruitier.
-186
-
-210
-
-Code civil
-
 Art. 766
 c. Intérêts des
 dettes d’un
@@ -12742,6 +12943,13 @@ d. Assurances
 
 Art. 767
 taire, contre l’incendie et d’autres risques, en tant que cette mesure
+
+190
+
+210
+
+Code civil
+
 rentre d’après l’usage local dans celles que commande une bonne administration.
 2 Il paie les primes pour la durée de sa jouissance; cette obligation lui
 
@@ -12770,7 +12978,8 @@ changement qui puisse causer un préjudice notable au propriétaire.
 la chose soumise à l’usufruit.
 3 Il ne peut ouvrir des carrières, marnières ou tourbières, ni commencer
 
-l’exploitation d’autres choses semblables qu’après avis donné au propriétaire et que si la destination du fonds n’est pas essentiellement modifiée.
+l’exploitation d’autres choses semblables qu’après avis donné au propriétaire et que si la destination du fonds n’est pas essentiellement
+modifiée.
 Art. 770
 c. Forêts
 
@@ -12785,20 +12994,20 @@ réglée par un aménagement tenant compte de leurs droits.
 d’insectes, ou pour d’autres causes, il y a lieu de réaliser une quantité
 de bois notablement supérieure à la jouissance ordinaire, l’exploitation
 est réduite de manière à réparer graduellement le dommage ou l’aménagement est adapté aux circonstances nouvelles; le prix du bois réalisé au delà de la jouissance ordinaire est placé à intérêt et sert à compenser la diminution du rendement.
-187
-
-210
-
-Code civil
-
 Art. 771
 d. Mines
 
 L’usufruit des choses dont la jouissance consiste dans l’extraction de
 parties intégrantes du sol, notamment celui des mines, est soumis aux
 règles concernant l’usufruit des forêts.
-Art. 772
 
+191
+
+210
+
+Code civil
+
+Art. 772
 2. Choses
 consomptibles
 et choses
@@ -12845,16 +13054,9 @@ soient placés en titres sûrs et productifs d’intérêts.
 Art. 775
 c. Droit au transfert des créances
 
-188
-
 1 L’usufruitier peut exiger, dans les trois mois à compter du début de
 
 l’usufruit, la cession des créances et papiers-valeurs sujets à son droit.
-
-210
-
-Code civil
-
 2 Si la cession a lieu, il devient débiteur envers le propriétaire de la
 
 valeur des créances et papiers-valeurs au moment du transfert et il est
@@ -12863,13 +13065,20 @@ renoncé à en réclamer.
 3 Si le propriétaire n’a pas renoncé à exiger des sûretés, le transfert de
 
 la propriété n’a lieu qu’après qu’elles ont été fournies.
-Art. 776
+
+192
+
+Code civil
+
+210
+
 B. Droit
 d’habitation
 I. En général
 
 1 Le droit d’habitation est le droit de demeurer dans une maison ou
 
+Art. 776
 d’en occuper une partie.
 2 Il est incessible et ne passe point aux héritiers.
 3 Les règles de l’usufruit sont applicables, sauf dis position contraire
@@ -12905,37 +13114,38 @@ I. Objet et immatriculation au
 grevé, soit au-dessous.
 registre
 2 Sauf convention contraire, ce droit est cessible et passe aux héritiers.
-foncier308
+foncier318
 3 Si cette servitude a le caractère d’un droit distinct et permanent, elle
 
 peut être immatriculée comme immeuble au registre foncier.
+Art. 779a319
+II. Contrat
 
-308
+Le contrat constitutif d’un droit de superficie distinct et permanent
+n’est valable que s’il a été fait par acte authentique.
+
+318
 
 Nouveau titre marginal selon le ch. I de la LF du 19 mars 1965, en vigueur depuis le
 1er juillet 1965 (RO 1965 449 454; FF 1963 I 993).
+319 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
+(RO 1965 449 454; FF 1963 I 993).
 
-189
+193
 
 210
 
 Code civil
 
-Art. 779a309
-II. Contrat
-
-Le contrat constitutif d’un droit de superficie distinct et permanent
-n’est valable que s’il a été fait par acte authentique.
-Art. 779b310
-
+Art. 779b320
 III. Effets et
 étendue
 
 Les dispositions contractuelles sur les effets et l’étendue du droit de
-superficie, notamment sur la situation, la structure, le volume et la destination des constructions, ainsi que sur l’utilisation des surfaces non
-bâties mises à contribution par l’exercice du droit, sont obligatoires
-pour tout acquéreur du droit de superficie et de l’immeuble grevé.
-Art. 779c311
+superficie, notamment sur la situation, la structure, le volume et la
+destination des constructions, ainsi que sur l’utilisation des surfaces
+non bâties mises à contribution par l’exercice du droit, sont obligatoires pour tout acquéreur du droit de superficie et de l’immeuble grevé.
+Art. 779c321
 
 IV. Effets à
 l’expiration de la
@@ -12950,7 +13160,7 @@ propriétaire du fonds et deviennent partie intégrante de ce fonds.
 
 1 Pour
 
-Art. 779d312
+Art. 779d322
 les constructions lui faisant retour, le propriétaire du fonds
 verse au superficiaire une indemnité équitable qui constitue cependant,
 pour les créanciers en faveur desquels le droit de superficie était grevé
@@ -12967,37 +13177,32 @@ même rang soit inscrite en garantie de l’indemnité due.
 3 L’inscription doit se faire au plus tard trois mois après l’expiration du
 
 droit de superficie.
-Art. 779e313
+Art. 779e323
 3. Autres
 dispositions
 
-309
-310
-311
-312
-313
-
-190
+320
 
 Le montant de l’indemnité, la procédure à suivre pour le fixer, la suppression de l’indemnité et le rétablissement de l’état primitif du bienfonds peuvent être l’objet d’autres dispositions passées en la forme
-prescrite pour la constitution du droit de superficie et pouvant être annotées au registre foncier.
+prescrite pour la constitution du droit de superficie et pouvant être
+annotées au registre foncier.
 
 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
-Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
+321 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
-Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
+322 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
-Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
+323 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
-Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
-(RO 1965 449 454; FF 1963 I 993).
+
+194
 
 210
 
 Code civil
 
-Art. 779f314
+Art. 779f324
 V. Retour
 anticipé
 1. Conditions
@@ -13006,7 +13211,7 @@ Si le superficiaire excède gravement son droit réel ou viole gravement
 des obligations contractuelles, le propriétaire peut provoquer le retour
 anticipé en demandant le transfert à son nom du droit de superficie
 avec tous les droits et charges qui y sont attachés.
-Art. 779g315
+Art. 779g325
 
 2. Exercice du
 droit de retour
@@ -13018,14 +13223,14 @@ du superficiaire pouvant justifier la réduction de l’indemnité.
 2 Le droit de superficie n’est transféré au propriétaire que si l’indem-
 
 nité a été versée ou garantie.
-Art. 779h316
+Art. 779h326
 3. Autres cas
 d’application
 
 Les dispositions concernant l’exercice du droit de retour s’appliquent à
 tout moyen que le propriétaire s’est réservé de mettre fin prématurément au droit de superficie ou d’en demander la rétrocession en cas de
 violation de ses obligations par le superficiaire.
-Art. 779i317
+Art. 779i327
 
 VI. Garantie de
 la rente du droit
@@ -13042,7 +13247,7 @@ registre foncier.
 2 Si la rente ne consiste pas en annuités égales, l’inscription de l’hypo-
 
 thèque légale peut être requise pour le montant qui, la rente étant uniformément répartie, représente trois annuités.
-Art. 779k318
+Art. 779k328
 2. Inscription
 
 1 L’hypothèque peut être inscrite en tout temps pendant la durée du
@@ -13051,11 +13256,11 @@ droit de superficie et, en cas de réalisation forcée, elle n’est pas radiée
 2 Les dispositions relatives à la constitution de l’hypothèque des arti-
 
 sans et entrepreneurs s’appliquent par analogie.
-314
-315
-316
-317
-318
+324
+325
+326
+327
+328
 
 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
@@ -13068,13 +13273,13 @@ Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juille
 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
 
-191
+195
 
 210
 
 Code civil
 
-Art. 779l319
+Art. 779l329
 VII. Durée
 maximum
 
@@ -13123,14 +13328,14 @@ charge foncière
 d’un fonds à certaines prestations pour lesquelles il n’est tenu que sur
 son immeuble.
 2 La charge peut être due au propriétaire actuel d’un autre fonds.
-3 Sous réserve des lettres de rente et des charges foncières de droit pu-
+3 Sous réserve des lettres de rente et des charges foncières de droit
 
-blic, les prestations doivent être en corrélation avec l’économie du
+public, les prestations doivent être en corrélation avec l’économie du
 fonds grevé ou se rattacher aux besoins de l’exploitation du fonds dominant.
 
-319
+329
 
-192
+196
 
 Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juillet 1965
 (RO 1965 449 454; FF 1963 I 993).
@@ -13197,19 +13402,19 @@ Le créancier peut demander le rachat de la charge foncière, lorsqu’une
 convention l’y autorise et, en outre:
 1.
 
-Si l’immeuble grevé est divisé et si cette division compromet
+si l’immeuble grevé est divisé et si cette division compromet
 notablement les droits du créancier;
 
 2.
 
-Si le propriétaire diminue la valeur de l’immeuble sans offrir
+si le propriétaire diminue la valeur de l’immeuble sans offrir
 des sûretés en échange;
 
 3.
 
-S’il n’a pas acquitté ses prestations de trois années consécutives.
+s’il n’a pas acquitté ses prestations de trois années consécutives.
 
-193
+197
 
 210
 
@@ -13225,13 +13430,13 @@ l’opérer
 rise et, en outre:
 1.
 
-Si le contrat constitutif de la charge foncière n’est pas observé
+si le contrat constitutif de la charge foncière n’est pas observé
 par l’autre partie;
 
 2.
 
-Trente ans après l’établissement de la charge, même si elle
-avait été établie pour un temps plus long ou déclarée irrachetable.
+trente ans après l’établissement de la charge, même si elle avait
+été établie pour un temps plus long ou déclarée irrachetable.
 
 2 Lorsque le rachat a lieu après trente ans, le débiteur doit le dénoncer,
 
@@ -13243,7 +13448,8 @@ Art. 789
 c. Prix du rachat
 
 Le rachat s’opère pour la somme inscrite au registre foncier comme
-valeur de la charge, sauf le droit de prouver que la valeur réelle est inférieure à cette somme.
+valeur de la charge, sauf le droit de prouver que la valeur réelle est
+inférieure à cette somme.
 
 3. Imprescriptibilité
 
@@ -13276,7 +13482,7 @@ droit débiteur des prestations qui font l’objet de la charge foncière.
 
 effets que pour la lettre de rente.
 
-194
+198
 
 210
 
@@ -13343,7 +13549,7 @@ grevés
 
 créance, lorsqu’ils appartiennent au même propriétaire ou à des codébiteurs solidaires.
 
-195
+199
 
 210
 
@@ -13356,12 +13562,12 @@ une part déterminée de celle-ci.
 3 La répartition de la garantie se fait, sauf convention contraire, pro-
 
 portionnellement à la valeur des divers immeubles.
-Art. 798a320
+Art. 798a330
 3. Immeubles
 agricoles
 
-L’engagement des immeubles agricoles est en outre régie par la loi
-fédérale du 4 octobre 1991321 sur le droit foncier rural.
+L’engagement des immeubles agricoles est en outre régi par la loi
+fédérale du 4 octobre 1991 sur le droit foncier rural331.
 Art. 799
 
 B. Constitution
@@ -13413,13 +13619,13 @@ créances différentes ou qui ne sont pas tous grevés, les droits de gage
 transférés sur l’immeuble le frappent pour sa contenance nouvelle et
 conservent, si possible, leur rang primitif.
 
-320
+330
 
 Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur
 depuis le 1er janv. 1994 (RS 211.412.11).
-321 RS 211.412.11
+331 RS 211.412.11
 
-196
+200
 
 210
 
@@ -13482,7 +13688,7 @@ III. Imprescriptibilité
 
 L’inscription d’un gage immobilier rend la créance imprescriptible.
 
-197
+201
 
 210
 
@@ -13528,14 +13734,18 @@ confèrent au créancier le droit d’exiger des sûretés ou le remboursement p
 le dommage subi.
 2 Toutefois, le créancier est autorisé à prendre des mesures pour parer
 
-aux dépréciations ou pour les empêcher; les frais lui sont garantis, préférablement à toutes charges inscrites, par l’immeuble même, sans inscription au registre foncier, mais le propriétaire n’en est pas tenu personnellement.
+aux dépréciations ou pour les empêcher; les frais lui sont garantis,
+préférablement à toutes charges inscrites, par l’immeuble même, sans
+inscription au registre foncier, mais le propriétaire n’en est pas tenu
+personnellement.
 Art. 811
 3. Aliénation de
 petites parcelles
 
 Lorsque le propriétaire de l’immeuble grevé en aliène une parcelle
 d’une valeur inférieure au vingtième de la créance, le créancier ne peut
-refuser le dégrèvement de cette parcelle, pourvu qu’un acompte proportionnel lui soit payé ou que le reste de l’immeuble lui offre une garantie suffisante.
+refuser le dégrèvement de cette parcelle, pourvu qu’un acompte proportionnel lui soit payé ou que le reste de l’immeuble lui offre une
+garantie suffisante.
 
 V. Constitution
 ultérieure de
@@ -13545,7 +13755,7 @@ droits réels
 
 Art. 812
 
-198
+202
 
 valablement à la faculté de le grever d’autres droits réels.
 
@@ -13614,7 +13824,7 @@ créance, le créancier doit en poursuivre simultanément la réalisation;
 celle-ci n’aura toutefois lieu que dans la mesure jugée nécessaire par
 l’office des poursuites.
 
-199
+203
 
 210
 
@@ -13637,15 +13847,15 @@ garantie
 
 1.
 
-Le capital;
+le capital;
 
 2.
 
-Les frais de poursuite et les intérêts moratoires;
+les frais de poursuite et les intérêts moratoires;
 
 3.
 
-Les intérêts de trois années échus au moment de l’ouverture de
+les intérêts de trois années échus au moment de l’ouverture de
 la faillite ou de la réquisition de vente et ceux qui ont couru
 depuis la dernière échéance.
 
@@ -13685,12 +13895,12 @@ et du gage
 1 Dans les cas d’améliorations du sol exécutées sans subside de l’Etat,
 
 la dette inscrite sera amortie par des annuités qui ne peuvent être inférieures à 5 pour cent du capital.
-2 Le droit de gage s’éteint, tant pour la créance que pour chaque annui-
+2 Le droit de gage s’éteint, tant pour la créance que pour chaque an-
 
-té, trois ans après qu’elles sont devenues exigibles, et les créanciers
+nuité, trois ans après qu’elles sont devenues exigibles, et les créanciers
 postérieurs avancent selon leur rang.
 
-200
+204
 
 Code civil
 
@@ -13752,7 +13962,7 @@ II. Extinction
 Lorsque la créance est éteinte, le propriétaire de l’immeuble grevé a le
 droit d’exiger du créancier qu’il consente à la radiation.
 
-201
+205
 
 210
 
@@ -13793,7 +14003,7 @@ publiques
 
 purge, d’exiger la vente du gage aux enchères publiques contre
 l’avance des frais; les enchères ont lieu, après publication, dans le
-mois322 à compter du jour où elles ont été requises.
+mois332 à compter du jour où elles ont été requises.
 2 Si un prix supérieur au montant offert a été obtenu, ce prix est réparti
 
 entre les créanciers.
@@ -13811,9 +14021,9 @@ Art. 831
 
 4. Dénonciation
 
-322
+332
 
-202
+206
 
 Lorsque le propriétaire n’est pas personnellement tenu, la dénonciation
 du remboursement par le créancier ne lui est opposable que si elle a eu
@@ -13889,10 +14099,10 @@ II. Avec inscription
 Art. 837
 1.
 
-Le vendeur d’un immeuble, sur cet immeuble, en garantie de
-sa créance;
+le vendeur d’un immeuble, sur cet immeuble, en garantie de sa
+créance;
 
-203
+207
 
 210
 
@@ -13900,13 +14110,12 @@ Code civil
 
 2.
 
-Les cohéritiers et autres indivis, sur les immeubles ayant
-appartenu à la communauté, en garantie des créances résultant
-du partage;
+les cohéritiers et autres indivis, sur les immeubles ayant appartenu à la communauté, en garantie des créances résultant du
+partage;
 
 3.
 
-Les artisans et entrepreneurs employés à des bâtiments ou autres ouvrages, sur l’immeuble pour lequel ils ont fourni des
+les artisans et entrepreneurs employés à des bâtiments ou autres ouvrages, sur l’immeuble pour lequel ils ont fourni des
 matériaux et du travail ou du travail seulement, en garantie de
 leurs créances contre le propriétaire ou un entrepreneur.
 
@@ -13914,7 +14123,8 @@ leurs créances contre le propriétaire ou un entrepreneur.
 
 Art. 838
 2. Vendeur,
-cohéritiers, indivis
+cohéritiers,
+indivis
 
 L’hypothèque légale du vendeur, des cohéritiers ou des indivis sera
 inscrite au plus tard dans les trois mois qui suivent le transfert de la
@@ -13960,7 +14170,7 @@ dont ceux-ci se trouvent frustrés par la cession.
 
 l’avis d’un ayant droit, et jusqu’à la fin du délai d’inscription, aucun
 gage immobilier ne peut être inscrit, si ce n’est sous forme d’hypothèque.
-204
+208
 
 210
 
@@ -14028,13 +14238,13 @@ peuvent seuls en être grevés.
 
 n’exprime pas la cause de la créance.
 
-205
+209
 
 210
 
 Code civil
 
-Art. 848323
+Art. 848333
 II. Charge
 maximale
 
@@ -14044,8 +14254,9 @@ excéder la valeur de rendement.
 2 Le capital de la lettre de rente grevant un immeuble non agricole ne
 
 peut excéder les trois cinquièmes de la moyenne entre la valeur de
-rendement non agricole et la valeur du sol et des constructions; les valeurs déterminantes sont estimées selon une procédure officielle réglée
-par la législation cantonale.
+rendement non agricole et la valeur du sol et des constructions; les
+valeurs déterminantes sont estimées selon une procédure officielle
+réglée par la législation cantonale.
 Art. 849
 III. Responsabilité de l’Etat
 
@@ -14066,7 +14277,7 @@ pour un temps plus long.
 2 Abstraction faite des cas déterminés par la loi, le créancier ne peut
 
 exiger le remboursement qu’à la fin de chaque période de quinze ans et
-après avis donné une année à l’avance.324
+après avis donné une année à l’avance.334
 Art. 851
 V. Dette et
 propriété
@@ -14089,21 +14300,22 @@ les deviennent débiteurs de la lettre de rente.
 2 Les règles concernant la division des immeubles grevés d’hypothè-
 
 que sont applicables à l’assignation de la dette sur les diverses parcelles.
-323
+333
 
 Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural,
 en vigueur depuis le 1er janv. 1994 (RS 211.412.11).
-324 Nouvelle teneur selon l’art. 93 de la LF du 12 déc. 1940 sur le désendettement de
+334 Nouvelle teneur selon l’art. 93 de la LF du 12 déc. 1940 sur le désendettement de
 domaines agricoles, en vigueur depuis le 1er janv. 1947 [RS 9 79].
 
-206
+210
 
 210
 
 Code civil
 
 3 En cas de rachat, le créancier doit faire la dénonciation un mois au
-plus tard après que la nouvelle répartition des charges est devenue définitive, et pour le terme d’un an.
+plus tard après que la nouvelle répartition des charges est devenue
+définitive, et pour le terme d’un an.
 
 Art. 853
 VII. Lettres de
@@ -14155,7 +14367,7 @@ inscrite au registre foncier.
 
 Art. 857
 servateur du registre foncier.
-2 Elles ne sont valables qu’avec la signature de ce fonctionnaire.325
+2 Elles ne sont valables qu’avec la signature de ce fonctionnaire.335
 3 Ces titres ne peuvent être délivrés au créancier ou à son fondé de
 
 pouvoirs qu’avec le consentement exprès du débiteur et du propriétaire
@@ -14163,14 +14375,14 @@ de l’immeuble grevé.
 Art. 858
 c. Forme du titre
 
-325
+335
 
 Le Conseil fédéral arrête, par une ordonnance, le formulaire des cédules hypothécaires et des lettres de rente.
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
 
-207
+211
 
 210
 
@@ -14240,7 +14452,7 @@ créancier
 débiteur peut, à son choix, faire radier l’inscription ou la laisser subsister.
 2 Il peut négocier de nouveau le titre rentré en sa possession.
 
-208
+212
 
 210
 
@@ -14316,7 +14528,7 @@ perte
 sans intention d’éteindre la dette, le créancier peut en faire prononcer
 l’annulation par le juge et demander le paiement ou, si la créance n’est
 pas encore exigible, la délivrance d’un titre ou de coupons nouveaux.
-209
+213
 
 210
 
@@ -14373,7 +14585,7 @@ Art. 875
 A. Obligations
 foncières
 
-210
+214
 
 Des obligations nominatives ou au porteur peuvent être garanties par
 un gage immobilier:
@@ -14384,13 +14596,13 @@ Code civil
 
 1.
 
-En constituant une hypothèque ou une cédule hypothécaire
+en constituant une hypothèque ou une cédule hypothécaire
 pour la totalité de l’emprunt et en désignant un représentant
 des créanciers et du débiteur;
 
 2.
 
-En constituant un gage immobilier pour la totalité de l’emprunt
+en constituant un gage immobilier pour la totalité de l’emprunt
 au profit de l’établissement chargé de l’émission et en grevant
 la créance ainsi garantie d’un gage en faveur des obligataires.
 
@@ -14441,7 +14653,7 @@ d’émission
 
 L’établissement qui émet les titres ne peut, même lorsqu’il a été désigné comme représentant du créancier et du débiteur, modifier les engagements de ce dernier que si ce droit lui a été réservé lors de l’émission.
 
-211
+215
 
 210
 
@@ -14505,7 +14717,7 @@ Art. 885
 2. Engagement
 du bétail
 
-212
+216
 
 1 Des droits de gage sur le bétail peuvent être constitués, sans transfert
 
@@ -14520,10 +14732,10 @@ ments de crédit et de sociétés coopératives qui ont obtenu de l’autorité
 compétente du canton où ils ont leur siège le droit de faire de semblables opérations.
 2 La tenue du registre est réglée par une ordonnance du Conseil fédé-
 
-ral.326
+ral.336
 3 Les cantons peuvent percevoir des émoluments pour les inscriptions
 
-au registre et les opérations qui leur sont liées; ils désignent les arrondissements et les fonctionnaires chargés de la tenue du registre.327
+au registre et les opérations qui leur sont liées; ils désignent les arrondissements et les fonctionnaires chargés de la tenue du registre.337
 Art. 886
 3. Droit de gage
 subséquent
@@ -14568,14 +14780,14 @@ moins qu’il ne prouve que le dommage est survenu sans sa faute.
 2 Il doit la réparation intégrale du dommage, s’il a de son chef aliéné
 
 ou engagé la chose reçue en nantissement.
-326
+336
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
-327 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+337 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
 
-213
+217
 
 210
 
@@ -14639,11 +14851,11 @@ antérieure.
 Art. 896
 II. Exceptions
 
-1 Le droit de rétention ne peut s’exercer sur des choses qui, de leur na-
+1 Le droit de rétention ne peut s’exercer sur des choses qui, de leur
 
-ture, ne sont pas réalisables.
+nature, ne sont pas réalisables.
 
-214
+218
 
 210
 
@@ -14702,7 +14914,7 @@ au tiers débiteur.
 
 formes établies pour leur transfert.
 
-215
+219
 
 210
 
@@ -14766,7 +14978,7 @@ III. Administration et remboursement
 
 Art. 906
 
-216
+220
 
 le recouvrement et le créancier gagiste a le droit de l’y contraindre, si
 ces mesures sont commandées par l’intérêt d’une bonne gestion.
@@ -14828,14 +15040,14 @@ l’excédent
 1 L’excédent du prix de vente sur le montant de la créance appartient à
 
 l’emprunteur.
-2 Lorsque ce dernier a contracté plusieurs dettes, elles peuvent être ad-
+2 Lorsque ce dernier a contracté plusieurs dettes, elles peuvent être
 
-ditionnées pour le calcul de l’excédent.
+additionnées pour le calcul de l’excédent.
 3 Le droit à l’excédent se prescrit par cinq ans à compter de la vente de
 
 la chose.
 
-217
+221
 
 210
 
@@ -14867,7 +15079,8 @@ du prêteur
 mois courant.
 2 S’il s’est expressément réservé la faculté de rendre la chose à tout
 
-porteur du reçu, il peut le faire, à moins qu’il ne sache ou ne doive savoir que le porteur s’est procuré le reçu d’une manière illicite.
+porteur du reçu, il peut le faire, à moins qu’il ne sache ou ne doive
+savoir que le porteur s’est procuré le reçu d’une manière illicite.
 Art. 914
 C. Achats sous
 pacte de réméré
@@ -14882,19 +15095,19 @@ cantonal
 
 Art. 915
 la profession de prêteur sur gages.
-2 ...328
+2 ...338
 
 Chapitre IV: Des lettres de gages
-Art. 916 à 918329
+Art. 916 à 918339
 
-328
+338
 
 Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-329 Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage
+339 Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage
 (RS 211.423.4).
 
-218
+222
 
 210
 
@@ -14959,7 +15172,7 @@ que dès le moment où l’aliénateur l’en a informé.
 
 lui auraient permis de la refuser à l’aliénateur.
 
-219
+223
 
 210
 
@@ -15029,7 +15242,7 @@ fait et l’auteur de l’atteinte portée à son droit.
 pation ou du trouble, même si le possesseur n’a connu que plus tard
 l’atteinte subie et l’auteur de celle-ci.
 
-220
+224
 
 210
 
@@ -15077,27 +15290,29 @@ confiée, doit être maintenu dans son acquisition, même si l’auteur du
 transfert n’avait pas l’autorisation de l’opérer.
 
 b. Choses
-perdues ou volées
+perdues ou
+volées
 
 1 Le possesseur auquel une chose mobilière a été volée ou qui l’a per-
 
 Art. 934
-due, ou qui s’en trouve dessaisi de quelque autre manière sans sa volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.330
+due, ou qui s’en trouve dessaisi de quelque autre manière sans sa volonté, peut la revendiquer pendant cinq ans. L’art. 722 est réservé.340
 2 Lorsque la chose a été acquise dans des enchères publiques, dans un
 
 marché ou d’un marchand d’objets de même espèce, elle ne peut plus
-être revendiquée ni contre le premier acquéreur, ni contre un autre acquéreur de bonne foi, si ce n’est à la condition de lui rembourser le
+être revendiquée ni contre le premier acquéreur, ni contre un autre
+acquéreur de bonne foi, si ce n’est à la condition de lui rembourser le
 prix qu’il a payé.
 3 La restitution est soumise d’ailleurs aux règles concernant les droits
 
 du possesseur de bonne foi.
 
-330
+340
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le
 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
 
-221
+225
 
 210
 
@@ -15161,7 +15376,7 @@ Art. 940
 2. Possesseur de
 mauvaise foi
 
-222
+226
 
 1 Le possesseur de mauvaise foi doit restituer la chose et indemniser
 
@@ -15203,22 +15418,22 @@ immatriculés
 2 Il comprend le grand livre, les documents complémentaires (plan,
 
 rôle, pièces justificatives, état descriptif) et le journal.
-Art. 943331
+Art. 943341
 1.
 
-Les biens-fonds;
+les biens-fonds;
 
 2.
 
-Les droits distincts et permanents sur des immeubles;
+les droits distincts et permanents sur des immeubles;
 
 3.
 
-Les mines;
+les mines;
 
 4.
 
-Les parts de copropriété d’un immeuble.
+les parts de copropriété d’un immeuble.
 
 2 Les conditions et le mode d’immatriculation des droits distincts et
 
@@ -15236,15 +15451,15 @@ prévue par la législation cantonale.
 2 Lorsqu’un immeuble immatriculé se transforme en immeuble non
 
 soumis à l’immatriculation, il est éliminé du registre foncier.
-3 ...332
+3 ...342
 
-331
+341
 
 Nouvelle teneur selon le ch. III de la LF du 19 déc. 1963, en vigueur depuis le 1er janv.
 1965 (RO 1964 989 1001; FF 1962 II 1445).
-332 Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
+342 Abrogé par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889).
 
-223
+227
 
 210
 
@@ -15270,16 +15485,16 @@ registre foncier
 prennent:
 1.
 
-La propriété;
+la propriété;
 
 2.
 
-Les servitudes et les charges foncières établies en faveur de
+les servitudes et les charges foncières établies en faveur de
 l’immeuble ou sur l’immeuble;
 
 3.
 
-Les droits de gage dont l’immeuble est grevé.
+les droits de gage dont l’immeuble est grevé.
 
 2 A la demande du propriétaire, les accessoires de l’immeuble peuvent
 
@@ -15314,7 +15529,7 @@ servées.
 dresser des actes authentiques, les pièces justificatives peuvent être
 remplacées par un recueil des titres, dont les inscriptions ont un caractère d’authenticité.
 
-224
+228
 
 210
 
@@ -15326,9 +15541,9 @@ Art. 949
 1 Le Conseil fédéral arrête les formulaires du registre foncier, rend les
 
 ordonnances nécessaires et peut prescrire la tenue de registres accessoires.
-2 Les cantons ont le droit d’édicter les dispositions relatives à l’inscription des droits réels sur les immeubles régis par la législation cantonale: la sanction de la Confédération333 demeure réservée.
+2 Les cantons ont le droit d’édicter les dispositions relatives à l’inscription des droits réels sur les immeubles régis par la législation cantonale: la sanction de la Confédération343 demeure réservée.
 
-Art. 949a334
+Art. 949a344
 4bis. Moyens
 techniques
 auxiliaires
@@ -15378,15 +15593,15 @@ de l’immeuble.
 
 servateur aux bureaux des autres arrondissements.
 
-333
+343
 
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
-334 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+344 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
 
-225
+229
 
 210
 
@@ -15403,7 +15618,7 @@ que la surveillance, sont réglés par les cantons.
 2 Les dispositions prises par les cantons. à l’exclusion de celles qui
 
 concernent la nomination et le traitement des fonctionnaires, sont
-soumises à l’approbation de la Confédération.335
+soumises à l’approbation de la Confédération.345
 Art. 954
 3. Emoluments
 
@@ -15439,9 +15654,9 @@ ou à produire.
 
 ciales.
 
-335
+345
 
-226
+230
 
 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
@@ -15453,15 +15668,15 @@ Code civil
 
 Art. 957
 3. Mesures
-disciplinaires336
+disciplinaires346
 
 1 L’autorité cantonale de surveillance punit disciplinairement les fonc-
 
 tionnaires et employés qui contreviennent, intentionnellement ou par
-négligence, aux devoirs de leur charge.337
+négligence, aux devoirs de leur charge.347
 2 Ces peines sont le blâme, l’amende jusqu’à 1000 francs ou, dans les
 
-cas graves, la révocation.338
+cas graves, la révocation.348
 3 Les poursuites pénales demeurent réservées.
 
 Art. 958
@@ -15475,15 +15690,15 @@ Le registre foncier est destiné à l’inscription des droits immobiliers
 suivants:
 1.
 
-La propriété;
+la propriété;
 
 2.
 
-Les servitudes et les charges foncières;
+les servitudes et les charges foncières;
 
 3.
 
-Les droits de gage.
+les droits de gage.
 
 Art. 959
 2. Annotations
@@ -15503,36 +15718,30 @@ du droit d’aliéner
 vent être annotées, lorsqu’elles résultent:
 1.
 
-D’une décision officielle, rendue pour la conservation de droits
+d’une décision officielle, rendue pour la conservation de droits
 litigieux ou de prétentions exécutoires;
 
-2.339 D’une saisie;
-3.340 D’actes juridiques dont la loi autorise l’annotation, tels que la
-substitution fidéicommissaire.
+2.349 d’une saisie;
 
-336
-337
-338
-339
-340
+346
 
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+347 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+348 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
+349 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 
-227
+231
 
 210
 
 Code civil
 
+3.350 d’actes juridiques dont la loi autorise l’annotation, tels que la
+substitution fidéicommissaire.
 2 Ces restrictions deviennent, par l’effet de leur annotation, opposables
 
 à tout droit postérieurement acquis sur l’immeuble.
@@ -15544,11 +15753,11 @@ provisoires
 
 1.
 
-Par celui qui allègue un droit réel;
+par celui qui allègue un droit réel;
 
 2.
 
-Par celui que la loi autorise à compléter sa légitimation.
+par celui que la loi autorise à compléter sa légitimation.
 
 2 Elles ont lieu du consentement des intéressés ou en vertu d’une déci-
 
@@ -15558,7 +15767,7 @@ tard, devient opposable aux tiers dès la date de l’inscription provisoire.
 
 tion provisoire, si le droit allégué lui paraît exister; il détermine exactement la durée et les effets de l’inscription et il fixe, le cas échéant, un
 délai dans lequel le requérant fera valoir son droit en justice.
-Art. 961a341
+Art. 961a351
 d. Inscription
 de droits de
 rang postérieur
@@ -15573,7 +15782,7 @@ droit public
 Art. 962
 trictions de la propriété fondées sur le droit public, telles que celles
 résultant d’un plan d’alignement et autres semblables.
-2 La sanction de la Confédération342 demeure réservée.
+2 La sanction de la Confédération352 demeure réservée.
 
 Art. 963
 III. Conditions
@@ -15588,30 +15797,32 @@ l’immeuble auquel se rapporte leur objet.
 
 sur la loi, ou qu’il produit un jugement passé en force de chose jugée
 ou tout autre acte équivalent.
+
+350
+
+Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
+1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+351 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+352 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+
+232
+
+210
+
+Code civil
+
 3 Les cantons peuvent charger les officiers publics qui ont qualité pour
 
 dresser des actes authentiques, de requérir l’inscription des actes reçus
 par eux.
-
-341
-
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-342 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-
-228
-
-Code civil
-
-210
-
+Art. 964
 b. Pour radier
 
 1 Les radiations ou modifications ne peuvent être faites que sur la dé-
 
-Art. 964
 claration écrite de ceux auxquels l’inscription confère des droits.
 2 Cette déclaration peut être remplacée par la signature des ayants
 
@@ -15626,9 +15837,11 @@ diation) ne peut avoir lieu sans légitimation préalable du requérant
 quant à son droit de disposition et au titre sur lequel se fonde l’opération.
 2 Le requérant établit son droit de disposition en prouvant son identité
 
-avec la personne légitimée aux termes du registre, ou sa qualité de représentant de cette dernière.
-3 Il justifie de son titre en prouvant que les formes auxquelles la validité de celui-ci est subordonnée ont été observées.
+avec la personne légitimée aux termes du registre, ou sa qualité de
+représentant de cette dernière.
+3 Il justifie de son titre en prouvant que les formes auxquelles la vali-
 
+dité de celui-ci est subordonnée ont été observées.
 Art. 966
 b. Complément
 de légitimation
@@ -15659,40 +15872,39 @@ servitudes
 Les servitudes sont inscrites et radiées aux feuillets du fonds dominant
 et du fonds servant.
 
-V. Avis obligatoires
-
-1 Le conservateur est tenu de communiquer aux intéressés les opéra-
-
-Art. 969
-tions auxquelles il procède sans qu’ils aient été prévenus; il avise en
-particulier de l’acquisition de la propriété par un tiers les titulaires dont
-
-229
+233
 
 210
 
 Code civil
 
+Art. 969
+V. Avis obligatoires
+
+1 Le conservateur est tenu de communiquer aux intéressés les opéra-
+
+tions auxquelles il procède sans qu’ils aient été prévenus; il avise en
+particulier de l’acquisition de la propriété par un tiers les titulaires dont
 le droit de préemption est annoté au registre foncier ou existe en vertu
-de la loi et ressort du registre foncier.343
+de la loi et ressort du registre foncier.353
 2 Les délais pour attaquer ces opérations courent dès que les intéressés
 
 ont été avisés.
 Art. 970
 C. Publicité du
 registre foncier
-I. Communication de renseignements et consultation344
+I. Communication de renseignements et consultation354
 
 1 Chacun a le droit d’apprendre qui est inscrit comme propriétaire d’un
 
-immeuble au registre foncier.345
+immeuble au registre foncier.355
 2 Celui qui justifie de son intérêt a le droit de consulter le registre fon-
 
-cier ou de s’en faire délivrer des extraits.346
+cier ou de s’en faire délivrer des extraits.356
 3 Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription
 
 portée au registre foncier.
-Art. 970a347
+Art. 970a357
 II. Publications
 
 1 Les cantons publient dans un délai approprié les acquisitions de pro-
@@ -15701,39 +15913,32 @@ priété immobilière. Les acquisitions faites par voie de succession ne
 sont pas publiées.
 2 La publication porte sur:
 
+353
+354
+355
+356
+357
+
+234
+
 a.
 
-Le numéro de l’immeuble, sa surface, sa nature et son lieu de
+le numéro de l’immeuble, sa surface, sa nature et son lieu de
 situation ainsi que sur la nature des bâtiments mentionnés dans
 l’état descriptif;
 
 b.
 
-Les noms et le domicile ou le siège des personnes qui aliènent
+les noms et le domicile ou le siège des personnes qui aliènent
 la propriété et de celles qui l’acquièrent;
 
 c.
 
-La date de l’acquisition de la propriété par l’aliénateur;
+la date de l’acquisition de la propriété par l’aliénateur;
 
 d.
 
-Les parts de copropriété et de propriété par étages.
-
-3 Les cantons peuvent prévoir la publication d’autres données, notam-
-
-ment de la contre-prestation, et renoncer à publier les acquisitions de
-petites surfaces ou de parts de copropriété ou de propriété par étages
-d’importance minime. Seules les données mentionnées au deuxième
-alinéa peuvent être publiées en cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation de biens.
-
-343
-344
-345
-346
-347
-
-230
+les parts de copropriété et de propriété par étages.
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
 (RO 1993 1404 1409; FF 1988 III 889).
@@ -15750,6 +15955,12 @@ Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1
 
 Code civil
 
+3 Les cantons peuvent prévoir la publication d’autres données, notam-
+
+ment de la contre-prestation, et renoncer à publier les acquisitions de
+petites surfaces ou de parts de copropriété ou de propriété par étages
+d’importance minime. Seules les données mentionnées au deuxième
+alinéa peuvent être publiées en cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation de biens.
 Art. 971
 1 Tout droit dont la constitution est légalement subordonnée à une insD. Effets
 I. Effets du décription au registre foncier, n’existe comme droit réel que si cette insfaut d’inscription
@@ -15770,7 +15981,8 @@ l’inscription dans le grand livre.
 2 L’effet de l’inscription remonte à l’époque où elle a été faite dans le
 
 journal, moyennant que les pièces justificatives prévues par la loi aient
-été jointes à la demande ou, en cas d’inscription provisoire, que la légitimation complémentaire ait eu lieu en temps utile.
+été jointes à la demande ou, en cas d’inscription provisoire, que la
+légitimation complémentaire ait eu lieu en temps utile.
 3 Dans les cantons où l’acte authentique est dressé par le conservateur
 
 au moyen d’une inscription dans le recueil des titres, celle-ci remplace
@@ -15785,7 +15997,19 @@ son acquisition.
 2 Cette disposition ne s’applique pas aux limites des immeubles com-
 
 pris dans les territoires en mouvement permanent désignés comme tels
-par les cantons.348
+par les cantons.358
+
+358
+
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+235
+
+210
+
+Code civil
+
 Art. 974
 3. A l’égard des 1 Lorsqu’un droit réel a été inscrit indûment, l’inscription ne peut être
 tiers de mauvaise
@@ -15803,26 +16027,14 @@ modification
 I. Inscription
 irrégulière
 
-348
-
 1 Celui dont les droits réels ont été lésés par une inscription faite ou
 
 par des inscriptions modifiées ou radiées sans cause légitime, peut en
 exiger la radiation ou la modification.
-
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-
-231
-
-210
-
-Code civil
-
 2 Demeurent réservés les droits acquis aux tiers de bonne foi par l’ins-
 
 cription, ainsi que tous dommages-intérêts.
-Art. 976349
+Art. 976359
 II. Extinction
 du droit inscrit
 
@@ -15851,6 +16063,17 @@ inexacte et une inscription nouvelle.
 
 d’une ordonnance du Conseil fédéral.
 
+359
+
+236
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1993 1404 1409; FF 1988 III 889).
+
+210
+
+Code civil
+
 Titre final:
 De l’entrée en vigueur et de l’application du code civil
 Chapitre 1:
@@ -15862,24 +16085,14 @@ I. Non-rétroactivité des lois
 
 1 Les effets juridiques de faits antérieurs à l’entrée en vigueur du code
 
-civil continuent à être régis par les dispositions du droit fédéral ou cantonal sous l’empire duquel ces faits se sont passés.
+civil continuent à être régis par les dispositions du droit fédéral ou
+cantonal sous l’empire duquel ces faits se sont passés.
 2 En conséquence, la force obligatoire et les effets des actes accomplis
 
 avant le 1er janvier 1912 restent soumis, même après cette date, à la loi
 en vigueur à l’époque où ces actes ont eu lieu.
 3 Au contraire, les faits postérieurs au 1er janvier 1912 sont régis par le
 présent code, sous réserve des exceptions prévues par la loi.
-
-349
-
-232
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
-(RO 1993 1404 1409; FF 1988 III 889).
-
-210
-
-Code civil
 
 Art. 2
 II. Rétroactivité
@@ -15921,6 +16134,13 @@ droits civils
 
 Art. 5
 tions de la présente loi.
+
+237
+
+210
+
+Code civil
+
 2 Toutefois, les personnes qui, à teneur de l’ancienne loi, étaient ca-
 
 pables d’exercer leurs droits civils lors de l’entrée en vigueur de la loi
@@ -15942,13 +16162,18 @@ dissolution du mariage.
 
 l’entrée en vigueur du code civil, elle est reprise dès l’origine selon les
 règles de ce code, sauf à imputer le temps qui s’est écoulé dans l’intervalle; à la demande des intéressés, il est néanmoins loisible de la continuer suivant les formes et en observant les délais de la loi ancienne.
-233
+Art. 6a360
+IIa. Banque de
+données centrale
+de l’état civil
 
-210
+1 Le Conseil fédéral règle la transition de la tenue conventionnelle à la
 
-Code civil
+tenue informatisée des registres.
+2 La Confédération prend en charge les frais d’investissement, jusqu’à
 
-Art. 6a350
+concurrence de 5 millions de francs.
+Art. 6b361
 III. Personnes
 morales
 
@@ -15966,60 +16191,55 @@ leur qualité de personnes morales.
 3 L’étendue de la personnalité est déterminée dans tous les cas par la
 
 loi nouvelle, aussitôt après l’entrée en vigueur du présent code.
-Art. 7351
+360
+
+Introduit par le ch. I de la LF du 5 oct. 2001(Tenue informatisée des registres de l’état
+civil), en vigueur depuis le 1er juillet 2004 (RO 2004 2911 2914; FF 2001 1537).
+361 Anciennement art. 7, puis 6a.
+
+238
+
+210
+
+Code civil
+
+Art. 7362
 C. Droit de la
 famille
 I. Mariage
 
 1 Le mariage est régi par le nouveau droit dès l’entrée en vigueur de la
 
-loi fédérale du 26 juin 1998352.
+loi fédérale du 26 juin 1998363.
 2 Dès
 
 l’entrée en vigueur du nouveau droit, les mariages entachés
 d’une cause de nullité selon l’ancien droit ne peuvent être annulés
 qu’en vertu du nouveau droit, le temps qui s’est écoulé avant cette date
 étant pris en compte pour le calcul des délais.
-Art. 7a353
+Art. 7a364
 
 Ibis. Divorce
 1. Principe
 
 1 Le divorce est régi par le nouveau droit dès l’entrée en vigueur de la
 
-loi fédérale du 26 juin 1998354.
+loi fédérale du 26 juin 1998365.
 2 La loi ne rétroagit pas à l’égard des mariages valablement dissous en
 conformité avec l’ancien droit; les nouvelles dispositions sur l’exécution sont applicables aux rentes et aux indemnités en capital destinées
 à compenser la perte du droit à l’entretien ou versées à titre d’assistance.
 3 La modification du jugement de divorce rendu selon l’ancien droit est
 
-régie par l’ancien droit, sous réserve des dispositions relatives aux enfants et à la procédure.
-
-350
-351
-
-Anciennement art. 7.
-Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
-(RO 1999 1118 1142; FF 1996 I 1).
-352 RO 1999 1118; FF 1996 I 1
-353 Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
-(RO 1999 1118 1142; FF 1996 I 1).
-354 RO 1999 1118; FF 1996 I 1
-
-234
-
-210
-
-Code civil
-
-Art. 7b355
+régie par l’ancien droit, sous réserve des dispositions relatives aux
+enfants et à la procédure.
+Art. 7b366
 2. Procès en
 divorce pendants
 
 1 Les procès en divorce pendants qui doivent être jugés par une ins-
 
 tance cantonale sont soumis au nouveau droit dès l’entrée en vigueur
-de la loi fédérale du 26 juin 1998356.
+de la loi fédérale du 26 juin 1998367.
 2 Les parties peuvent présenter de nouvelles conclusions sur les ques-
 
 tions touchées par la modification du droit applicable; les points du
@@ -16028,20 +16248,46 @@ jugement qui ne font pas l’objet d’un recours sont définitifs, pour autant 
 
 quée a été prononcée avant l’entrée en vigueur de la loi fédérale du
 26 juin 1998; il en va de même en cas de renvoi à l’autorité cantonale.
-Art. 7c357
-3. Délai de séparation dans les
-procès en divorce pendants
+
+362
+363
+364
+365
+366
+367
+
+Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
+(RO 1999 1118 1142; FF 1996 I 1).
+RO 1999 1118; FF 1996 I 1
+Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
+(RO 1999 1118 1142; FF 1996 I 1).
+RO 1999 1118; FF 1996 I 1
+Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
+(RO 1999 1118 1142; FF 1996 I 1).
+RO 1999 1118; FF 1996 I 1
+
+239
+
+210
+
+Code civil
+
+Art. 7c368
+3. Délai de
+séparation dans
+les procès en
+divorce pendants
 
 Dans les procès en divorce pendants lors de l’entrée en vigueur de la
-modification du 19 décembre 2003358 dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
-Art. 8359
+modification du 19 décembre 2003369 dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
+Art. 8370
 
 Iter. Effets généraux du mariage
 1. Principe
 
 Les effets généraux du mariage, sont régis par le nouveau droit, dès
 l’entrée en vigueur de la loi fédérale du 5 octobre 1984.
-Art. 8a 360
+Art. 8a 371
 
 2. Nom
 
@@ -16049,59 +16295,57 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi
 nouvelle, la femme qui s’est mariée sous l’ancien droit peut déclarer à
 l’officier de l’état civil vouloir faire précéder le nom de famille du
 nom qu’elle portait avant le mariage.
-Art. 8b 361
+Art. 8b 372
 
 3. Droit de cité
 
-355
-356
-357
-358
-359
-360
-361
-
 Dans le délai d’une année à compter de l’entrée en vigueur de la loi
-nouvelle, la femme suisse qui s’est mariée sous l’ancien droit peut dé-
+nouvelle, la femme suisse qui s’est mariée sous l’ancien droit peut
+déclarer à l’autorité compétente de son ancien canton d’origine vouloir
+reprendre le droit de cité qu’elle possédait lorsqu’elle était célibataire.
+Art. 9 373
 
-Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000
-(RO 1999 1118 1142; FF 1996 I 1).
-RO 1999 1118; FF 1996 I 1
+II. Régime matrimonial des
+époux mariés
+avant le
+1er janvier 1912
+
+368
+369
+370
+371
+372
+373
+
+240
+
+Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912
+sont régis par les dispositions du code civil, entré en vigueur à cette
+date sur l’application du droit ancien et du droit nouveau.
+
 Introduit par le ch. I de la LF du 19 déc. 2003 (délai de séparation en droit du divorce),
 en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
 RO 2004 2161
 Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-
-235
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
 210
 
 Code civil
 
-clarer à l’autorité compétente de son ancien canton d’origine vouloir
-reprendre le droit de cité qu’elle possédait lorsqu’elle était célibataire.
-Art. 9 362
-II. Régime matrimonial des
-époux mariés
-avant le
-1er janvier 1912
-
-Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912
-sont régis par les dispositions du code civil, entré en vigueur à cette
-date sur l’application du droit ancien et du droit nouveau.
-Art. 9a 363
-
-IIbis. régime
+Art. 9a 374
+IIbis. Régime
 matrimonial des
 époux mariés
 après le
 1er janvier
-1912364
+1912375
 1. En général
 
 1 Le régime matrimonial des époux mariés à l’entrée en vigueur de la
@@ -16111,7 +16355,7 @@ au droit nouveau.
 2 Les effets pécuniaires des mariages qui ont été dissous avant l’entrée
 
 en vigueur de la loi fédérale du 5 octobre 1984 restent soumis à l’ancien droit.
-Art. 9b 365
+Art. 9b 376
 
 2. Passage de
 l’union des biens
@@ -16131,43 +16375,48 @@ nouvelle; les biens réservés constitués par contrat de mariage deviennent des
 3 La femme reprend la propriété de ses apports passés dans la propriété
 
 du mari ou, à défaut, exerce la récompense correspondante.
-Art. 9c366
+Art. 9c377
 b. Privilèges
-
-362
-363
-364
-365
-366
-
-236
 
 Les dispositions de l’ancienne loi sur la créance de la femme du chef
 de ses apports non représentés dans l’exécution forcée contre le mari
 demeurent applicables pendant dix ans dès l’entrée en vigueur de la loi
 nouvelle.
+Art. 9d378
 
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+c. Liquidation du 1 Après l’entrée en vigueur de la loi nouvelle, la liquidation se fait
+régime sous
+l’empire de la loi entre les époux pour toute la durée de l’ancien et du nouveau régime
+nouvelle
+ordinaire selon les dispositions sur la participation aux acquêts, à
+
+moins que les époux n’aient, au moment de cette entrée en vigueur,
+déjà liquidé leur ancien régime d’après les dispositions de l’union des
+biens.
+
+374
+375
+376
+377
+378
+
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Pour l’application du droit transitoire, voir aussi les anciennes dispositions du tit. 6e,
 à la fin du code civil.
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+241
 
 210
 
 Code civil
 
-Art. 9d367
-c. Liquidation du 1 Après l’entrée en vigueur de la loi nouvelle, la liquidation se fait enrégime sous
-l’empire de la loi tre les époux pour toute la durée de l’ancien et du nouveau régime ornouvelle
-dinaire selon les dispositions sur la participation aux acquêts, à moins
-
-que les époux n’aient, au moment de cette entrée en vigueur, déjà liquidé leur ancien régime d’après les dispositions de l’union des biens.
 2 Chaque époux peut, avant l’entrée en vigueur de la loi nouvelle, si-
 
 gnifier à son conjoint, par écrit, que leur ancien régime sera liquidé
@@ -16175,7 +16424,7 @@ conformément aux dispositions de l’ancienne loi.
 3 Si un régime matrimonial est dissous par suite de l’admission d’une
 
 demande formée avant l’entrée en vigueur de la loi nouvelle, la liquidation a aussi lieu conformément à la loi ancienne.
-Art. 9e368
+Art. 9e379
 3. Maintien de
 l’union des biens
 
@@ -16190,7 +16439,7 @@ avoir connaissance.
 3 Les biens réservés des époux sont désormais soumis aux dispositions
 
 sur la séparation de biens de la loi nouvelle.
-Art. 9f369
+Art. 9f380
 4. Maintien de la
 séparation de
 biens légale
@@ -16199,7 +16448,7 @@ ou judiciaire
 Les époux qui étaient placés sous le régime de la séparation de biens
 légale ou judiciaire sont désormais soumis aux dispositions nouvelles
 sur la séparation de biens.
-Art. 10370
+Art. 10381
 
 5. Contrats
 de mariage
@@ -16209,24 +16458,6 @@ a. En général
 
 code civil, ce contrat demeure en vigueur et leur régime matrimonial
 reste, sous réserve des dispositions sur les biens réservés, les effets à
-
-367
-
-Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-368 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-369 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-370 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-
-237
-
-210
-
-Code civil
-
 l’égard des tiers et sur la séparation de biens conventionnelle contenues dans ce titre final, soumis dans son ensemble aux dispositions de
 l’ancien droit.
 2 Les biens réservés des époux sont désormais soumis aux dispositions
@@ -16235,17 +16466,31 @@ sur la séparation de biens de la loi nouvelle.
 3 Les conventions modifiant la répartition du bénéfice ou du déficit
 
 dans le régime de l’union des biens ne peuvent porter atteinte à la réserve des enfants non communs et de leurs descendants.
-Art. 10a371
+379
+
+Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+380 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+381 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+
+242
+
+210
+
+Code civil
+
+Art. 10a382
 b. Effets à
 l’égard des tiers
 
 1 Ces régimes ne sont opposables aux tiers que s’ils en ont ou devaient
-
 en avoir connaissance.
 2 Si le contrat de mariage ne produisait pas d’effets à l’égard des tiers,
 
 les époux sont désormais soumis dans leurs rapports avec eux au régime de la participation aux acquêts.
-Art. 10b372
+Art. 10b383
 c. Soumission au
 droit nouveau
 
@@ -16258,41 +16503,45 @@ de la participation aux acquêts.
 
 désormais à la somme des bénéfices des deux époux, sauf convention
 contraire dans un contrat de mariage.
-Art. 10c373
+Art. 10c384
 d. Séparation de
 biens conventionnelle de
 l’ancien droit
 
-371
-
 Les époux qui avaient adopté par contrat de mariage le régime de la
 séparation de biens sont désormais soumis au régime de la séparation
 de la loi nouvelle.
+Art. 10d385
+
+e. Contrats de
+mariage conclus
+en vue de
+l’entrée en
+vigueur de la
+loi nouvelle
+
+Les contrats de mariage conclus avant l’entrée en vigueur de la loi
+fédérale du 5 octobre 1984 et qui ne doivent produire effet que sous le
+nouveau droit ne sont pas soumis à l’approbation de l’autorité tutélaire.
+
+382
 
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-372 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-373 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+383 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+384 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+385 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
 
-238
+243
 
 210
 
 Code civil
 
-Art. 10d374
-e. Contrats de
-mariage conclus
-en vue de
-l’entrée en vigueur de la
-loi nouvelle
-
-Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédérale du 5 octobre 1984 et qui ne doivent produire effet que sous le
-nouveau droit ne sont pas soumis à l’approbation de l’autorité tutélaire.
-Art. 10e375
-
+Art. 10e386
 f. Registre des
 régimes matrimoniaux
 
@@ -16301,7 +16550,7 @@ régimes matrimoniaux
 nouvelle inscription ne sera faite dans le registre des régimes matrimoniaux.
 2 Le droit de consulter le registre demeure garanti.
 
-Art. 11376
+Art. 11387
 6. Règlement des
 dettes en cas de
 liquidation
@@ -16312,7 +16561,7 @@ vigueur de la loi nouvelle, le règlement d’une dette ou la restitution
 d’une chose exposent l’époux débiteur à des difficultés graves, celui-ci
 peut solliciter des délais de paiement, à charge de fournir des sûretés si
 les circonstances le justifient.
-Art. 11a377
+Art. 11a388
 
 7. Protection des
 créanciers
@@ -16321,7 +16570,7 @@ Les dispositions relatives au changement de régime matrimonial sont
 applicables, pour la protection des créanciers, aux modifications
 déterminées par l’entrée en vigueur de la loi fédérale du 5 octobre
 1984.
-Art. 12378
+Art. 12389
 
 III. La filiation
 en général
@@ -16334,38 +16583,31 @@ acquis selon l’ancien droit sont conservés.
 
 qui sont soumis de par la loi à l’autorité parentale selon la nouvelle
 législation, passent sous l’autorité de leurs père et mère au plus tard à
-la fin de l’année qui suit cette entrée en vigueur, à moins que le con-
-
-374
-375
-376
-377
-378
-
-Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
-1er janv. 1988 (RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
-(RO 1986 122; RS 210.1 art. 1er; FF 1979 II 1179).
-Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-239
-
-210
-
-Code civil
-
-traire n’ait été ordonné en vertu des dispositions concernant le retrait
+la fin de l’année qui suit cette entrée en vigueur, à moins que le contraire n’ait été ordonné en vertu des dispositions concernant le retrait
 de l’autorité parentale.
 3 Le transfert ou le retrait de l’autorité parentale résultant d’une déci-
 
 sion prise par l’autorité selon le droit précédemment en vigueur
 demeure en force après l’entrée en vigueur de la présente loi.
-Art. 12a379
+
+386
+
+Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+387 Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le
+1er janv. 1988 (RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+388 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988
+(RO 1986 122; RS 210.1 art. 1; FF 1979 II 1179).
+389 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+
+244
+
+210
+
+Code civil
+
+Art. 12a390
 IIIbis. Adoption
 1. Maintien de
 l’ancien droit
@@ -16373,19 +16615,21 @@ l’ancien droit
 1 L’adoption prononcée avant l’entrée en vigueur des nouvelles dispo-
 
 sitions de la loi fédérale du 30 juin 1972 modifiant le code civil
-demeure soumise au droit entré en vigueur le 1er janvier 1912380; les
+demeure soumise au droit entré en vigueur le 1er janvier 1912391; les
 consentements qui, selon ce droit, ont été donnés valablement restent
 valables dans tous les cas.
 2 Les personnes âgées de moins de 20 ans au moment de l’entrée en
 vigueur de la loi fédérale du 7 octobre 1994 peuvent encore, même si
 elles ont accédé à la majorité, être adoptées selon les dispositions applicables aux adoptions de mineurs, pour autant que la demande soit
-déposée dans les deux ans qui suivent l’entrée en vigueur de la loi fédérale et avant leur vingtième anniversaire.381
+déposée dans les deux ans qui suivent l’entrée en vigueur de la loi
+fédérale et avant leur vingtième anniversaire.392
 
-Art. 12b382
+Art. 12b393
 2. Soumission au 1 L’adoption d’une personne mineure, prononcée en vertu de l’ancien
 nouveau droit
 
-droit, peut être soumise aux nouvelles dispositions, si les parents adoptifs et l’enfant le demandent conjointement dans les cinq ans dès
+droit, peut être soumise aux nouvelles dispositions, si les parents
+adoptifs et l’enfant le demandent conjointement dans les cinq ans dès
 l’entrée en vigueur de ces dispositions.
 
 2 Le fait que l’enfant adoptif atteint sa majorité n’est pas un obstacle à
@@ -16394,38 +16638,45 @@ cette demande.
 3 Les nouvelles dispositions s’appliquent à la procédure de demande;
 
 le consentement des parents n’est pas nécessaire.
-
-379
-
-Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-380 Art. 465 CC, dans la teneur du 1er janv. 1912:
-1 L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les
-descendants légitimes.
-2 L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de
-l’adopté.
-381 Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
-(RO 1995 1126 1132; FF 1993 I 1093).
-382 Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-
-240
-
-210
-
-Code civil
-
-Art. 12c383
+Art. 12c394
 3. Adoption de
 personnes
 majeures ou
 interdites
+
+390
+391
+
+392
+393
+394
 
 1 Une personne majeure ou interdite peut être adoptée selon les nou-
 
 velles dispositions sur l’adoption de mineurs, lorsqu’elle n’a pu, selon
 l’ancien droit, être adoptée durant sa minorité, mais que les conditions
 prévues par le nouveau droit étaient alors réalisées.
+
+Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+Art. 465 CC, dans la teneur du 1er janv. 1912:
+1 L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les
+descendants légitimes.
+2 L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de
+l’adopté.
+Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
+(RO 1995 1126 1132; FF 1993 I 1093).
+Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
+(RO 1972 2873 2882; FF 1971 I 1222).
+
+245
+
+210
+
+Code civil
+
 2 Les prescriptions de l’ancien et du nouveau droit relatives au consen-
 
 tement des père et mère à l’adoption de mineurs ne sont cependant pas
@@ -16434,7 +16685,7 @@ applicables.
 
 requête doit être présentée dans les cinq ans dès l’entrée en
 vigueur des nouvelles dispositions.
-Art. 12cbis384
+Art. 12cbis395
 
 4. Activité
 d’intermédiaire
@@ -16450,13 +16701,13 @@ jusqu’à leur expiration.
 cantonale de surveillance en matière d’activité d’intermédiaire en vue d’adoption transmet immédiatement à l’autorité fédérale de surveillance tous les dossiers concernant la surveillance et les
 procédures d’autorisation déposés dans les cinq années précédant
 l’entrée en vigueur de la modification du 22 juin 2001.
-Art. 12d385
+Art. 12d396
 
 IIIter. Contestation de la légitimation
 
 Les dispositions de la présente loi relatives à la contestation de la reconnaissance après mariage des père et mère s’appliquent par analogie
 à la contestation d’une légitimation intervenue selon le droit précédemment en vigueur.
-Art. 13386
+Art. 13397
 
 IV. Action en
 paternité
@@ -16468,28 +16719,11 @@ jugée d’après celle-ci.
 2 Les effets survenus jusqu’à l’entrée en vigueur de la loi nouvelle se
 
 déterminent d’après la loi ancienne.
-
-383
-
-Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973
-(RO 1972 2873 2882; FF 1971 I 1222).
-384 Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
-sur l’adoption et aux mesures de protection de l’enfant en cas d’adption internationale,
-en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
-385 Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-386 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
-
-241
-
-210
-
-Code civil
-
-Art. 13a387
+Art. 13a398
 2. Nouvelles
 actions
+
+395
 
 1 Si l’obligation du père de verser des prestations pécuniaires a pris
 
@@ -16498,11 +16732,28 @@ décision judiciaire ou d’une convention, l’enfant qui n’a pas 10 ans
 révolus lors de l’entrée en vigueur de la loi nouvelle peut, dans les
 deux ans, ouvrir l’action en paternité d’après les dispositions de la loi
 nouvelle.
+
+Introduit par le ch. 2 de l’annexe à la LF du 22 juin 2001 relative à la Conv. de La Haye
+sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale,
+en vigueur depuis le 1er janv. 2003 (RS 211.221.31).
+396 Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+397 Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+398 Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 237 264; FF 1974 II 1).
+
+246
+
+210
+
+Code civil
+
 2 Si le défendeur prouve que sa paternité est exclue ou moins vraisem-
 
 blable que celle d’un tiers, les prétentions futures de l’enfant à des
 contributions d’entretien s’éteignent.
-Art. 13b388
+Art. 13b399
 IVbis. Délai pour
 agir en constatation ou en contestation des
 rapports de filiation
@@ -16510,7 +16761,7 @@ rapports de filiation
 Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi
 fédérale du 7 octobre 1994 peut, dans tous les cas, intenter pendant une
 année encore une action en constatation ou en contestation des rapports de filiation.
-Art. 13c389
+Art. 13c400
 
 IVter. Aliments
 
@@ -16531,32 +16782,14 @@ modifiée par les autorités de tutelle selon les règles du droit nouveau.
 
 plus admissibles à teneur de la loi nouvelle doivent prendre fin; elles
 subsistent toutefois jusqu’à ce qu’elles aient été levées.
-Art. 14a390
+Art. 14a401
 VI. Privation de
 liberté à des fins
 d’assistance
 
-387
-
 1 Dès l’entrée en vigueur de la modification légale du 6 octobre 1978,
 
 la privation de liberté à des fins d’assistance est soumise au droit nouveau.
-
-Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 237 264; FF 1974 II 1).
-388 Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
-(RO 1995 1126 1132; FF 1993 I 1093).
-389 Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
-(RO 1995 1126 1132; FF 1993 I 1093).
-390 Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
-(RO 1980 31 35; FF 1977 III 1).
-
-242
-
-210
-
-Code civil
-
 2 Celui qui se trouve à ce moment-là dans un établissement doit être
 
 informé, dans le délai d’un mois, de son droit d’en appeler au juge.
@@ -16569,6 +16802,22 @@ dévolution
 
 présent code est régie, même postérieurement, par la loi ancienne; il en
 est ainsi des autres effets relatifs au patrimoine, lorsqu’en vertu du
+
+399
+
+Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
+(RO 1995 1126 1132; FF 1993 I 1093).
+400 Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
+(RO 1995 1126 1132; FF 1993 I 1093).
+401 Introduit par le ch. II de la LF du 6 oct. 1978, en vigueur depuis le 1er janv. 1981
+(RO 1980 31 35; FF 1977 III 1).
+
+247
+
+210
+
+Code civil
+
 droit cantonal ils sont légalement inséparables de l’hérédité et résultent
 du décès du père, de la mère ou du conjoint.
 2 Cette règle s’applique aux héritiers et à la dévolution de l’hérédité.
@@ -16617,13 +16866,6 @@ registre foncier
 1 Lorsqu’une obligation tendante à la constitution d’un droit réel est
 
 née avant l’entrée en vigueur du code civil, elle est valable si elle répond aux formes de la loi ancienne ou de la loi nouvelle.
-
-243
-
-210
-
-Code civil
-
 2 L’ordonnance sur la tenue du registre foncier réglera les pièces justi-
 
 ficatives à produire pour l’inscription de droits nés sous l’empire de la
@@ -16632,6 +16874,13 @@ loi ancienne.
 
 que antérieur à l’entrée en vigueur du présent code, elle ne subit aucun
 changement du fait de la loi nouvelle, à moins qu’elle ne soit incompatible avec celle-ci.
+
+248
+
+210
+
+Code civil
+
 Art. 19
 III. Prescription
 acquisitive
@@ -16643,7 +16892,7 @@ vigueur de celle-ci.
 
 sur le délai de la loi nouvelle, lorsqu’une prescription qu’elle admet
 aussi a commencé à courir sous l’empire de l’ancienne loi.
-Art. 20 391
+Art. 20 402
 IV. Droits de
 propriété
 spéciaux
@@ -16657,7 +16906,7 @@ d’autrui sont maintenus dans les termes de la législation cantonale.
 2 Les cantons ont la faculté de restreindre ces droits ou de les suppri-
 
 mer.
-Art. 20bis 392
+Art. 20bis 403
 
 2. Propriété par
 étages
@@ -16667,7 +16916,7 @@ La propriété par étages régie par l’ancien droit cantonal est soumise
 aux dispositions nouvelles, même si les étages ou parties d’étages ne
 constituent pas des appartements ou des locaux commerciaux formant
 un tout.
-Art. 20ter 393
+Art. 20ter 404
 
 b. Transformée
 
@@ -16678,37 +16927,40 @@ par la loi entrée en vigueur le 1er janvier 1912.
 2 Cette mesure aura effet dès que les inscriptions au registre foncier
 
 auront été modifiées en conséquence.
-
-391
-
-Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
-1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
-392 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-393 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-244
-
-210
-
-Code civil
-
-Art. 20quater 394
+Art. 20quater 405
 c. Epuration des
 registres fonciers
 
 En vue de soumettre à la loi nouvelle les propriétés par étages transformées et d’inscrire les propriétés par étages originaires, les cantons
 peuvent prescrire l’épuration des registres fonciers et édicter à cet effet
 des dispositions de procédure spéciales.
-Art. 21
 
+402
+
+Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
+1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
+403 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+404 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+405 Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
+(RO 1964 989 1001; FF 1962 II 1445).
+
+249
+
+210
+
+Code civil
+
+Art. 21
 V. Servitudes
 foncières
 
-Les servitudes foncières établies avant l’entrée en vigueur du code civil subsistent sans inscription après l’introduction du registre foncier,
+Les servitudes foncières établies avant l’entrée en vigueur du code
+civil subsistent sans inscription après l’introduction du registre foncier,
 mais ne peuvent être opposées aux tiers de bonne foi qu’à partir du
 moment où elles ont été inscrites.
+Art. 22
 
 VI. Gage immobilier
 1. Reconnaissance des titres
@@ -16717,7 +16969,6 @@ actuels
 
 1 Les titres hypothécaires existant avant l’entrée en vigueur du présent
 
-Art. 22
 code sont reconnus, sans qu’il soit nécessaire de les modifier dans le
 sens de la loi nouvelle.
 2 Les cantons ont néanmoins la faculté de prescrire que les titres hypo-
@@ -16751,30 +17002,27 @@ gage
 1 L’étendue de la charge hypothécaire se détermine, pour tous les ga-
 
 ges immobiliers, conformément à la loi nouvelle.
-2 Toutefois, lorsque certains objets ont été par convention spéciale va-
+2 Toutefois, lorsque certains objets ont été par convention spéciale
 
-lablement affectés de gage avec l’immeuble grevé, cette affectation
-394
-
-Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965
-(RO 1964 989 1001; FF 1962 II 1445).
-
-245
-
-210
-
-Code civil
-
+valablement affectés de gage avec l’immeuble grevé, cette affectation
 n’est pas modifiée par la loi nouvelle, même si lesdits objets ne pouvaient être engagés dans ces conditions à teneur du code civil.
 Art. 26
 5. Droits et obligations dérivant
 du gage immobilier
 a. En général
 
+250
+
 1 En tant qu’ils sont de nature contractuelle, les droits et obligations du
+
 créancier et du débiteur se règlent conformément à la loi ancienne pour
 les gages immobiliers existant lors de l’entrée en vigueur du présent
 code.
+
+210
+
+Code civil
+
 2 La loi nouvelle est au contraire applicable aux effets juridiques qui
 
 naissent de plein droit et qui ne peuvent être modifiés par convention.
@@ -16808,21 +17056,14 @@ conformité du présent code.
 Art. 30
 7. Case hypothécaire
 
-246
-
 1 Les règles du code civil sur la case fixe et sur le droit du créancier
 
 postérieur de profiter des cases libres sont applicables dès l’introduction du registre foncier et, dans tous les cas, cinq ans après l’entrée en
 vigueur du code; les droits particuliers garantis au créancier demeurent
 réservés.
-
-210
-
-Code civil
-
 2 Les
 
-cantons peuvent établir des dispositions transitoires complémentaires.395
+cantons peuvent établir des dispositions transitoires complémentaires.406
 
 Art. 31
 1 Les règles du code civil restreignant d’après la valeur estimative des
@@ -16830,6 +17071,19 @@ Art. 31
 dérivant de la
 valeur estimative immeubles la faculté de créer des gages immobiliers s’appliquent exa. En général
 clusivement à la constitution de gages futurs.
+
+406
+
+Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
+(RO 1991 362 369; FF 1988 II 1293).
+
+251
+
+210
+
+Code civil
+
 2 Les cases hypothécaires valablement constituées aux termes de la loi
 
 ancienne sont maintenues jusqu’à radiation et le renouvellement des
@@ -16860,7 +17114,7 @@ gage de la loi ancienne est assimilée à l’une des formes de la loi nouvelle.
 2 Le présent code s’applique dès son entrée en vigueur aux gages im-
 
 mobiliers pour lesquels l’assimilation a été prévue.
-3 ...396
+3 ...407
 
 Art. 34
 VII. Gage
@@ -16874,22 +17128,8 @@ du présent code est subordonnée aux formes prescrites par la loi nouvelle.
 
 gnent après l’expiration d’un délai de six mois; ce délai commence à
 courir, pour les créances exigibles, dès l’entrée en vigueur de la loi
-
-395
-
-Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
-(RO 1991 362 369; FF 1988 II 1293).
-396 Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-
-247
-
-210
-
-Code civil
-
-nouvelle et, pour les autres, dès leur exigibilité ou dès la date pour laquelle le remboursement peut être dénoncé.
+nouvelle et, pour les autres, dès leur exigibilité ou dès la date pour
+laquelle le remboursement peut être dénoncé.
 Art. 35
 2. Effets
 
@@ -16901,8 +17141,19 @@ même si le gage a pris naissance auparavant.
 
 pacte commissoire conclu antérieurement est sans effet dès
 l’entrée en vigueur du présent code.
-Art. 36
 
+407
+
+252
+
+Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
+
+210
+
+Code civil
+
+Art. 36
 VIII. Droits de
 rétention
 
@@ -16948,25 +17199,31 @@ tés depuis le 1er janvier 1907.
 3 La répartition des frais sera réglée définitivement par l’Assemblée
 
 fédérale.
-
-248
-
-210
-
-Code civil
-
 Art. 40
 b. Introduction
 du registre
 foncier avant la
 mensuration
 
-1 La mensuration du sol précédera, dans la règle, l’introduction du re-
+1 La mensuration du sol précédera, dans la règle, l’introduction du
 
-gistre foncier.
-2 Toutefois, et avec l’assentiment de la Confédération397, le registre
+registre foncier.
+2 Toutefois, et avec l’assentiment de la Confédération408, le registre
 
 foncier pourra être introduit auparavant, s’il existe un état des immeubles suffisamment exact.
+
+408
+
+Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+
+253
+
+210
+
+Code civil
+
 Art. 41
 c. Délais pour la
 mensuration et
@@ -17013,20 +17270,7 @@ bonne foi aux énonciations du registre foncier.
 
 plète, après sommation publique et à partir d’une date déterminée, de
 tous les droits réels non inscrits au registre foncier.
-
-397
-
-Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-
-249
-
-210
-
-Code civil
-
-Art. 45398
+Art. 45409
 4. Droits réels
 abolis
 
@@ -17037,6 +17281,17 @@ le fonds d’autrui, antichrèse, etc.) ne seront pas inscrits, mais simplement 
 2 Lorsque ces droits s’éteignent pour une cause quelconque, ils ne peu-
 
 vent plus être rétablis.
+409
+
+254
+
+Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
+1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
+
+210
+
+Code civil
+
 Art. 46
 5. Ajournement
 de l’introduction
@@ -17076,20 +17331,9 @@ avant l’introduction du registre foncier les effets attachés au registre
 relativement à la constitution, au transfert, à la modification et à l’extinction des droits réels.
 3 D’autre part, les effets du registre en faveur des tiers de bonne foi ne
 
-sont pas reconnus aussi longtemps que le registre foncier n’est pas introduit dans un canton ou qu’il n’y est pas suppléé par quelque autre
+sont pas reconnus aussi longtemps que le registre foncier n’est pas
+introduit dans un canton ou qu’il n’y est pas suppléé par quelque autre
 institution en tenant lieu.
-
-398
-
-250
-
-Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le
-1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
-
-210
-
-Code civil
-
 Art. 49
 F. Prescription
 
@@ -17106,6 +17350,13 @@ vigueur de la loi nouvelle.
 3 Au surplus, la prescription est régie dès cette époque par le présent
 
 code.
+
+255
+
+210
+
+Code civil
+
 Art. 50
 G. Forme des
 contrats
@@ -17127,7 +17378,8 @@ Art. 52
 B. Règles complémentaires des
 cantons
 I. Droits et
-devoirs des cantons
+devoirs des
+cantons
 
 1 Les cantons établissent les règles complémentaires prévues pour l’ap-
 
@@ -17137,29 +17389,32 @@ du registre foncier.
 2 Ils sont tenus de les établir, et ils peuvent le faire, à titre provisoire,
 
 dans des ordonnances d’exécution toutes les fois que les règles complémentaires du droit cantonal sont nécessaires pour l’application du
-code civil.399
+code civil.410
 3 Les règles cantonales portant sur le droit de la filiation, de la tutelle
 
-et des registres, ainsi que celles qui touchent à la rédaction d’actes authentiques sont soumises à l’approbation de la Confédération.400
+et des registres, ainsi que celles qui touchent à la rédaction d’actes authentiques sont soumises à l’approbation de la Confédération.411
+4 Les règles cantonales relatives aux autres dispositions du code civil
 
-399
+ne sont approuvées que si elles sont établies à la suite d’une modification du droit fédéral.412
+
+410
 
 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
-400 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+411 Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
+(RO 1991 362 369; FF 1988 II 1293).
+412 Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
 
-251
+256
 
 210
 
 Code civil
 
-4 Les règles cantonales relatives aux autres dispositions du code civil
-
-ne sont approuvées que si elles sont établies à la suite d’une modification du droit fédéral.401
 Art. 53
 II. Règles établies par le pouvoir fédéral à
 défaut
@@ -17193,10 +17448,10 @@ D. Forme authentique
 1 Les cantons déterminent pour leur territoire les modalités de la forme
 
 authentique.
-2 Ils établissent également les règles à suivre pour la rédaction des ac-
+2 Ils établissent également les règles à suivre pour la rédaction des
 
-tes authentiques dans une langue étrangère.
-Art. 56 402
+actes authentiques dans une langue étrangère.
+Art. 56 413
 E. Concessions
 hydrauliques
 
@@ -17205,15 +17460,12 @@ hydrauliques, jusqu’à ce que la Confédération ait légiféré dans ce domai
 Les concessions octroyées sur des eaux publiques pour trente ans au
 moins ou pour une durée indéterminée, sans être constituées en servitudes au profit d’un fonds, peuvent être immatriculées au registre foncier à titre de droits distincts et permanents.
 
-401
+413
 
-Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
-(RO 1991 362 369; FF 1988 II 1293).
-402 Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces
+Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces
 hydrauliques (RS 721.80).
 
-252
+257
 
 210
 
@@ -17221,53 +17473,43 @@ Code civil
 
 F. à H. ...
 
-Art. 57 403
-Art. 58 404
+Art. 57 414
+Art. 58 415
 
 J. Poursuite pour
 dettes et faillite
 
-La loi fédérale du 11 avril 1889 405 sur la poursuite pour dettes et la
-faillite est modifiée comme suit à partir de l’entrée en vigueur du présent code:
-... 406
-Art. 59 407
+La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite416 est modifiée comme suit à partir de l’entrée en vigueur du présent code:
+... 417
+Art. 59 418
 
 K. Application
 du droit suisse et
 du droit étranger
 
-1 La loi fédérale du 25 juin 1891408 sur les rapports de droit civil des
+1 La loi fédérale du 25 juin 1891419 sur les rapports de droit civil des
 
 citoyens établis ou en séjour continue à régir les Suisses à l’étranger et
 les étrangers en Suisse, ainsi que les conflits de lois cantonales.
-2 ... 409
-3 La loi fédérale du 25 juin 1891410 est complétée comme suit:
+2 ... 420
+3 La loi fédérale du 25 juin 1891421 est complétée comme suit:
 
 Art. 7a à 7i
 ...
-Art. 60 411 412
-L. Droit civil
-fédéral abrogé
 
-403
-404
+414
+415
 
-405
-406
-407
+416
+417
+418
 
-408
+419
 
-409
-410
+420
+421
 
-411
-
-412
-
-1 Sont abrogées, à partir de l’entrée en vigueur du présent code, toutes
-
-les dispositions contraires des lois civiles fédérales.
+258
 
 Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses
 d’épargne (RS 952.0).
@@ -17287,30 +17529,30 @@ Abrogé par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122; FF 1979 II 1179).
 [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776
 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé
 (RS 291).
-Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et
-59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
-(RS 220).
-Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
-(RS 220).
-
-253
 
 210
 
 Code civil
 
+Art. 60 422 423
+L. Droit civil
+fédéral abrogé
+
+1 Sont abrogées, à partir de l’entrée en vigueur du présent code, toutes
+
+les dispositions contraires des lois civiles fédérales.
 2 Sont notamment abrogés:
 
-La loi fédérale du 24 décembre 1874413 concernant l’état civil, la tenue
+La loi fédérale du 24 décembre 1874424 concernant l’état civil, la tenue
 des registres qui s’y rapportent et le mariage;
-La loi fédérale du 22 juin 1881414 sur la capacité civile;
-Le code fédéral des obligations du 14 juin 1881415.
+La loi fédérale du 22 juin 1881425 sur la capacité civile;
+Le code fédéral des obligations du 14 juin 1881426.
 3 Demeurent en vigueur les lois spéciales concernant les chemins de
 
 fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même
 que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code
-fédéral du 14 juin 1881416.
-Art. 61417
+fédéral du 14 juin 1881427.
+Art. 61428
 M. Dispositions
 finales
 
@@ -17320,7 +17562,35 @@ finales
 mettre en vigueur avant cette date l’une ou l’autre des dispositions du
 présent code.
 
-Teneur des anciennes dispositions du titre sixième418
+422
+
+423
+424
+425
+426
+427
+428
+
+Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et
+59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
+(RS 220).
+Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
+(RS 220).
+[RO 1 471]
+[RO 5 504]
+[RO 5 577, 11 449]
+[RO 5 577, 11 449]
+Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et
+59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
+(RS 220).
+
+259
+
+210
+
+Code civil
+
+Teneur des anciennes dispositions du titre sixième429
 Titre sixième: Du régime matrimonial
 Chapitre premier: Dispositions générales
 Art. 178
@@ -17342,28 +17612,6 @@ mariage.
 2 Les parties sont tenues d’adopter dans leur contrat l’un des régimes
 
 prévus par la présente loi.
-413
-414
-415
-416
-417
-
-[RO 1 471]
-[RO 5 504]
-[RO 5 577, 11 449]
-[RO 5 577, 11 449]
-Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et
-59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912
-(RS 220).
-418 RS 2 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9a et s. du
-tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
-
-254
-
-210
-
-Code civil
-
 3 Le contrat conclu pendant le mariage ne peut porter atteinte aux
 
 droits que les tiers avaient sur les biens des époux.
@@ -17398,6 +17646,18 @@ biens dès que les créanciers de l’un d’eux subissent une perte dans sa
 I. Séparation de
 biens légale
 faillite.
+
+429
+
+260
+
+RS 2 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9a et s. du
+tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
+
+210
+
+Code civil
+
 2 Lorsqu’une personne dont les créanciers sont porteurs d’actes de
 
 défaut de biens se marie, le régime des époux est celui de la séparation
@@ -17413,17 +17673,17 @@ La séparation de biens est prononcée par le juge, à la demande de la
 femme:
 1.
 
-Lorsque le mari néglige de pourvoir à l’entretien de sa femme
+lorsque le mari néglige de pourvoir à l’entretien de sa femme
 et de ses enfants;
 
 2.
 
-Lorsqu’il ne fournit pas les sûretés requises pour les apports de
+lorsqu’il ne fournit pas les sûretés requises pour les apports de
 la femme;
 
 3.
 
-En cas d’insolvabilité du mari ou de la communauté.
+en cas d’insolvabilité du mari ou de la communauté.
 
 Art. 184
 2. A la demande
@@ -17432,22 +17692,16 @@ du mari
 La séparation de biens est prononcée par le juge à la demande du mari:
 1.
 
-En cas d’insolvabilité de la femme;
-
-255
-
-210
-
-Code civil
+en cas d’insolvabilité de la femme;
 
 2.
 
-Lorsque la femme refuse indûment de donner à son mari l’autorisation dont il a besoin, en vertu de la loi ou du contrat, pour
+lorsque la femme refuse indûment de donner à son mari l’autorisation dont il a besoin, en vertu de la loi ou du contrat, pour
 disposer des biens matrimoniaux;
 
 3.
 
-Lorsque la femme a demandé des sûretés pour ses apports.
+lorsque la femme a demandé des sûretés pour ses apports.
 
 Art. 185
 3. A la demande
@@ -17456,7 +17710,6 @@ des créanciers
 La séparation de biens est prononcée par le juge, si elle est demandée
 par le créancier qui a subi une perte dans la saisie faite contre l’un des
 époux.
-Art. 186
 
 III. Date de la
 séparation de
@@ -17464,8 +17717,10 @@ biens
 
 1 La séparation de biens pour cause de faillite date de la délivrance des
 
+Art. 186
 actes de défaut de biens et rétroagit au jour de l’acquisition pour tout
-ce qui échoit aux époux à titre de succession ou autrement après la déclaration de faillite.
+ce qui échoit aux époux à titre de succession ou autrement après la
+déclaration de faillite.
 2 Le jugement qui prononce la séparation de biens rétroagit au jour de
 
 la demande.
@@ -17473,6 +17728,13 @@ la demande.
 
 muniquée d’office, en vue de son inscription, au fonctionnaire préposé
 à la tenue du registre des régimes matrimoniaux.
+
+261
+
+210
+
+Code civil
+
 Art. 187
 IV. Révocation
 de la séparation
@@ -17507,12 +17769,6 @@ dans la mesure où il établit que les biens reçus ne suffisent pas.
 3 Ce que la femme retire par son intervention dans la faillite du mari
 
 ou sa participation à la saisie demeure soustrait à l’action des créanciers du mari, à moins qu’ils ne soient aussi créanciers de la femme.
-256
-
-210
-
-Code civil
-
 Art. 189
 II. Liquidation
 en cas de
@@ -17531,8 +17787,9 @@ celui-ci n’établisse qu’il a été causé par la femme.
 
 tion du mari pendant la liquidation.
 Art. 190
-E. Biens réservés 1 Les biens réservés sont constitués par contrat de mariage, par des liI. Constitution
-béralités provenant de tiers ou par l’effet de la loi.
+E. Biens réservés 1 Les biens réservés sont constitués par contrat de mariage, par des
+I. Constitution
+libéralités provenant de tiers ou par l’effet de la loi.
 1. En général
 2 Ils ne peuvent comprendre la réserve héréditaire de l’un des époux.
 
@@ -17541,21 +17798,26 @@ Art. 191
 par l’effet de la
 loi
 
+262
+
 Sont biens réservés de par la loi:
 1.
 
-Les effets exclusivement destinés à l’usage personnel d’un des
+les effets exclusivement destinés à l’usage personnel d’un des
 époux;
+
+210
+
+Code civil
 
 2.
 
-Les biens de la femme qui servent à l’exercice de sa profession
+les biens de la femme qui servent à l’exercice de sa profession
 ou de son industrie;
 
 3.
 
-Le produit du travail de la femme en dehors de son activité
-domestique.
+le produit du travail de la femme en dehors de son activité domestique.
 
 Art. 192
 II. Effets
@@ -17579,12 +17841,6 @@ I. Biens matrimoniaux
 1 Les biens que les époux possédaient au moment de la célébration du
 
 mariage et ceux qu’ils acquièrent par la suite constituent les biens matrimoniaux.
-257
-
-210
-
-Code civil
-
 2 En sont exceptés les biens réservés de la femme.
 
 Art. 195
@@ -17597,9 +17853,9 @@ clusion du mariage ou qui lui échoient pendant le mariage par succession ou à 
 2 Le mari est propriétaire de ses apports et de tous les autres biens ma-
 
 trimoniaux qui ne sont pas des apports de la femme.
-3 Les revenus de la femme, à partir de leur exigibilité, et les fruits na-
+3 Les revenus de la femme, à partir de leur exigibilité, et les fruits
 
-turels de ses apports, après leur séparation, deviennent propriété du
+naturels de ses apports, après leur séparation, deviennent propriété du
 mari, sauf les règles concernant les biens réservés.
 Art. 196
 III. Preuve
@@ -17610,6 +17866,13 @@ femme, doit l’établir.
 2 Les acquisitions faites pendant le mariage en remploi des biens de la
 
 femme sont réputées apports de celle-ci.
+
+263
+
+210
+
+Code civil
+
 Art. 197
 1 Le mari et la femme peuvent demander en tout temps la confection
 IV. Inventaire
@@ -17635,19 +17898,13 @@ femme passant
 en propriété au
 mari
 
-258
-
 Dans les six mois à compter du jour où les biens de la femme ont été
 apportés, les époux ont la faculté de convenir, en observant les formes
 du contrat de mariage, que la propriété de ces apports passera au mari
 pour le prix d’estimation et que la créance acquise de ce chef à la
 femme demeurera invariable.
-
-210
-
-Code civil
-
 Art. 200
+
 1 Le mari administre les biens matrimoniaux.
 B. Administration, jouissance,
 droit
@@ -17672,14 +17929,21 @@ III. Droit de
 disposition
 1. Du mari
 
+264
+
 1 Le mari ne peut, en dehors des actes de simple administration, dispo-
 
 ser sans le consentement de la femme des apports de celle-ci qui n’ont
 point passé en sa propriété.
+
+210
+
+Code civil
+
 2 Ce consentement est toutefois présumé au profit des tiers, à moins
 
-que ces derniers ne sachent ou ne doivent savoir qu’il n’a pas été donné, ou à moins qu’il ne s’agisse de biens que chacun peut reconnaître
-comme appartenant à la femme.
+que ces derniers ne sachent ou ne doivent savoir qu’il n’a pas été
+donné, ou à moins qu’il ne s’agisse de biens que chacun peut reconnaître comme appartenant à la femme.
 Art. 203
 2. De la femme
 a. En général
@@ -17706,15 +17970,9 @@ femme
 
 temps sur l’état des biens par elle apportés.
 2 La femme peut en tout temps requérir des sûretés du mari.
+3 L’action révocatoire de la loi fédérale du 11 avril 1889 sur la pour-
 
-259
-
-210
-
-Code civil
-
-3 L’action révocatoire de la loi fédérale du 11 avril 1889419 sur la poursuite pour dettes et la faillite demeure réservée.
-
+suite pour dettes et la faillite430 demeure réservée.
 Art. 206
 D. Dettes
 I. Responsabilité
@@ -17723,44 +17981,54 @@ du mari
 Le mari est tenu:
 1.
 
-De ses dettes antérieures au mariage;
+de ses dettes antérieures au mariage;
 
 2.
 
-De ses dettes nées pendant le mariage;
+de ses dettes nées pendant le mariage;
 
 3.
 
-Des dettes contractées par la femme représentant l’union conjugale.
+des dettes contractées par la femme représentant l’union conjugale.
 
 Art. 207
 II. Responsabilité de la femme
 1. Sur tous ses
 biens
 
+430
+
 1 La femme est tenue sur tous ses biens, sans égard aux droits que le
 
 régime matrimonial confère au mari:
 1.
 
-De ses dettes antérieures au mariage;
+de ses dettes antérieures au mariage;
 
 2.
 
-Des dettes qu’elle a faites avec le consentement du mari, ou en
+des dettes qu’elle a faites avec le consentement du mari, ou en
 faveur de celui-ci avec l’approbation de l’autorité tutélaire;
 
 3.
 
-Des dettes qu’elle contracte dans l’exercice régulier d’une profession ou d’une industrie;
+des dettes qu’elle contracte dans l’exercice régulier d’une profession ou d’une industrie;
+
+RS 281.1
+
+265
+
+210
+
+Code civil
 
 4.
 
-Des dettes grevant les successions à elle échues;
+des dettes grevant les successions à elle échues;
 
 5.
 
-Des dettes résultant de ses actes illicites.
+des dettes résultant de ses actes illicites.
 
 2 La femme n’est tenue des dettes contractées par le mari ou par elle
 
@@ -17774,15 +18042,15 @@ réservés
 currence de la valeur de ses biens réservés:
 1.
 
-Des dettes qu’elle a contractées en restreignant sa responsabilité dans cette mesure;
+des dettes qu’elle a contractées en restreignant sa responsabilité dans cette mesure;
 
 2.
 
-De celles qu’elle a faites sans le consentement du mari;
+de celles qu’elle a faites sans le consentement du mari;
 
 3.
 
-De celles qu’elle a faites en outrepassant son droit de représenter l’union conjugale.
+de celles qu’elle a faites en outrepassant son droit de représenter l’union conjugale.
 
 2 L’action fondée sur l’enrichissement illégitime demeure réservée.
 
@@ -17790,20 +18058,9 @@ Art. 209
 E. Récompenses
 I. Exigibilité
 
-419
-
-260
-
-RS 281.1
-
 1 Il y a lieu à récompense, par chacun des époux, en raison de dettes
 
 grevant les apports de l’un et payées de deniers provenant des apports
-
-210
-
-Code civil
-
 de l’autre; sauf les exceptions prévues par la loi, la récompense n’est
 exigible qu’à la dissolution de l’union des biens.
 2 Les récompenses sont exigibles pendant le mariage, lorsque des det-
@@ -17832,8 +18089,18 @@ Art. 211
 
 moitié de ses apports par la reprise de ceux-ci ou garantie dans la
 même mesure par des sûretés, obtient un privilège conformément à la
-loi fédérale du 11 avril 1889420 sur la poursuite pour dettes et la faillite
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite431
 pour le reste de cette moitié.
+431
+
+266
+
+RS 281.1
+
+210
+
+Code civil
+
 2 Sont nulles la cession de ce privilège et la renonciation qui pourrait y
 être faite au profit de certains créanciers.
 
@@ -17859,20 +18126,8 @@ déficit
 1 Le bénéfice restant après le prélèvement des apports appartient pour
 
 Art. 214
-
-420
-
 un tiers à la femme ou à ses descendants et, pour le surplus, au mari ou
 à ses héritiers.
-
-RS 281.1
-
-261
-
-210
-
-Code civil
-
 2 Le déficit est à la charge du mari ou de ses héritiers, en tant que la
 
 preuve n’est pas faite qu’il a été causé par la femme.
@@ -17903,6 +18158,13 @@ II. Administration
 3 La femme n’a le pouvoir d’administrer que dans la mesure où elle a
 
 qualité pour représenter l’union conjugale.
+
+267
+
+210
+
+Code civil
+
 Art. 217
 2. Actes de
 disposition
@@ -17931,47 +18193,41 @@ III. Dettes
 1. Responsabilité
 du mari
 
-262
-
 Le mari est tenu personnellement et sur les biens communs:
 1.
 
-Des dettes des époux antérieures au mariage;
-
-210
-
-Code civil
+des dettes des époux antérieures au mariage;
 
 2.
 
-Des dettes contractées par la ferme représentant l’union conjugale;
+des dettes contractées par la ferme représentant l’union conjugale;
 
 3.
 
-De toutes les autres dettes faites pendant le mariage, soit par le
+de toutes les autres dettes faites pendant le mariage, soit par le
 mari, soit par la femme à la charge de la communauté.
 
 Art. 220
 2. Responsabilité 1 La femme et la communauté sont tenues:
 de la femme
 a. Sur ses biens
-1. Des dettes de la femme antérieures au mariage;
+1. des dettes de la femme antérieures au mariage;
 et sur les biens
 communs
-2. Des dettes qu’elle a faites avec le consentement du mari, ou en
+2. des dettes qu’elle a faites avec le consentement du mari, ou en
 
 faveur de celui-ci avec l’approbation de l’autorité tutélaire;
 3.
 
-Des dettes qu’elle contracte dans l’exercice régulier d’une profession ou d’une industrie;
+des dettes qu’elle contracte dans l’exercice régulier d’une profession ou d’une industrie;
 
 4.
 
-Des dettes grevant les successions à elle échues;
+des dettes grevant les successions à elle échues;
 
 5.
 
-Des dettes résultant de ses actes illicites.
+des dettes résultant de ses actes illicites.
 
 2 La femme n’est tenue des dettes contractées par le mari ou par elle
 
@@ -17979,6 +18235,13 @@ pour l’entretien du ménage commun, que si les biens de la communauté ne suff
 3 Elle n’est pas tenue personnellement des autres dettes de la commu-
 
 nauté.
+
+268
+
+210
+
+Code civil
+
 Art. 221
 b. Sur la valeur
 de ses biens
@@ -17989,15 +18252,15 @@ réservés
 currence de la valeur de ses biens réservés:
 1.
 
-Des dettes qu’elle a contractées en restreignant sa responsabilité dans cette mesure;
+des dettes qu’elle a contractées en restreignant sa responsabilité dans cette mesure;
 
 2.
 
-De celles qu’elle a faites sans le consentement du mari,
+de celles qu’elle a faites sans le consentement du mari,
 
 3.
 
-De celles qu’elle a faites en outrepassant son droit de représenter l’union conjugale.
+de celles qu’elle a faites en outrepassant son droit de représenter l’union conjugale.
 
 2 L’action fondée sur l’enrichissement illégitime demeure réservée.
 
@@ -18015,13 +18278,6 @@ IV. Récompenses
 
 Art. 223
 communauté ont été payées de deniers communs.
-
-263
-
-210
-
-Code civil
-
 2 Les récompenses en raison de dettes communes payées de deniers
 
 provenant des biens réservés, ou de dettes grevant ces biens et payées
@@ -18033,7 +18289,7 @@ de la femme
 1 La femme peut, dans la faillite du mari ou la saisie faite sur les biens
 
 de la communauté, réclamer le montant de ses apports; elle jouit, pour
-la moitié de cette créance, d’un privilège conformément à la loi fédérale du 11 avril 1889421 sur la poursuite pour dettes et la faillite.
+la moitié de cette créance, d’un privilège conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite432.
 2 Sont nulles la cession de ce privilège et la renonciation qui pourrait y
 être faite au profit de certains créanciers.
 
@@ -18052,6 +18308,17 @@ successoraux de l’autre époux.
 
 communauté plus de droits que ceux qui lui appartiendraient en cas de
 divorce.
+
+432
+
+RS 281.1
+
+269
+
+210
+
+Code civil
+
 Art. 226
 b. Conventionnel 1 Le contrat de mariage peut prévoir un mode de partage autre que le
 
@@ -18065,9 +18332,9 @@ du survivant
 
 la communauté.
 
-2 La femme survivante se libère, en répudiant la communauté, des det-
+2 La femme survivante se libère, en répudiant la communauté, des
 
-tes communes dont elle n’est pas personnellement tenue.
+dettes communes dont elle n’est pas personnellement tenue.
 3 En cas d’acceptation, la femme reste obligée, mais elle peut se libérer
 
 de sa responsabilité dans la mesure où elle établit que les biens reçus
@@ -18076,26 +18343,16 @@ Art. 228
 3. Attribution
 des apports
 
-421
-
-264
-
-RS 281.1
-
 Le conjoint survivant peut demander que les biens entrés de son chef
 dans la communauté lui soient attribués en imputation sur sa part.
 
-210
-
-Code civil
-
-Art. 229
 B. Communauté
 prolongée
 I. Cas
 
 1 Le conjoint survivant peut prolonger la communauté avec les enfants
 
+Art. 229
 issus du mariage.
 2 Si les enfants sont mineurs, la prolongation doit être approuvée par
 
@@ -18117,6 +18374,13 @@ enfants, à titre de succession ou à quelque autre titre gratuit.
 3 L’exécution forcée est exclue entre les membres de la communauté,
 
 de la même manière qu’entre époux.
+
+270
+
+210
+
+Code civil
+
 Art. 231
 III. Administration et représentation
 
@@ -18144,11 +18408,11 @@ Art. 233
 
 1.
 
-Par le décès ou par le mariage du conjoint survivant;
+par le décès ou par le mariage du conjoint survivant;
 
 2.
 
-Par la faillite de celui-ci ou des enfants.
+par la faillite de celui-ci ou des enfants.
 
 2 En cas de faillite d’un seul des enfants, les autres intéressés peuvent
 
@@ -18156,12 +18420,6 @@ demander son exclusion.
 3 En cas de faillite du père ou de saisie faite sur les biens communs, les
 
 enfants peuvent exercer les droits de leur mère décédée.
-265
-
-210
-
-Code civil
-
 Art. 234
 3. Par jugement
 
@@ -18183,6 +18441,13 @@ cendants.
 3 La part de l’enfant décédé sans postérité reste bien commun, sauf les
 
 droits des héritiers qui ne font point partie de la communauté.
+
+271
+
+210
+
+Code civil
+
 Art. 236
 5. Partage ou
 liquidation
@@ -18218,13 +18483,6 @@ règles de l’union des biens.
 2 Cette stipulation est présumée, lorsque la femme remet au mari, par
 
 contrat de mariage, l’administration et la jouissance de ses biens.
-
-266
-
-210
-
-Code civil
-
 Art. 239
 III. Communauté 1 Les époux peuvent stipuler par contrat de mariage que la commud’acquêts
 nauté sera réduite aux acquêts.
@@ -18247,6 +18505,12 @@ preuve n’est pas faite qu’il a été causé par la femme.
 3 Le contrat de mariage peut prévoir une autre répartition du bénéfice
 
 et du déficit.
+
+272
+
+210
+
+Code civil
 
 Chapitre IV: De la séparation de biens
 Art. 241
@@ -18283,13 +18547,6 @@ I. En général
 
 et des dettes contractées pendant le mariage, soit par lui-même, soit
 par la femme représentant l’union conjugale.
-
-267
-
-210
-
-Code civil
-
 2 La femme est tenue de ses dettes antérieures au mariage et de celles
 
 qui naissent à sa charge pendant le mariage.
@@ -18314,6 +18571,13 @@ et gains
 Chaque époux a droit aux revenus de ses biens et au produit de son
 travail.
 
+273
+
+210
+
+Code civil
+
+Art. 246
 E. Contribution
 des époux aux
 charges du
@@ -18321,7 +18585,6 @@ mariage
 
 1 Le mari peut exiger que la femme contribue dans une mesure équi-
 
-Art. 246
 table aux charges du mariage.
 2 En cas de dissentiment au sujet de cette contribution chacun des
 
@@ -18350,18 +18613,12 @@ gime matrimonial et les actes juridiques intervenus entre époux au sujet des ap
 matrimoniaux et leur publication.
 2 Les héritiers des époux ne sont pas considérés comme des tiers.
 
-268
-
-Code civil
-
-210
-
+Art. 249
 B. Inscription
 I. Objet
 
 1 Sont inscrites au registre les clauses que les époux entendent rendre
 
-Art. 249
 opposables aux tiers.
 2 A moins que la loi n’en dispose autrement ou que le contrat n’exclue
 
@@ -18377,6 +18634,13 @@ l’inscription doit y être aussi faite dans les trois mois.
 3 L’inscription précédente n’a plus d’effet trois mois après le change-
 
 ment de domicile.
+
+274
+
+210
+
+Code civil
+
 Art. 251
 C. Tenue
 du registre
@@ -18392,7 +18656,7 @@ demande.
 
 gime matrimonial adopté par les époux.
 
-269
+275
 
 210
 
@@ -18448,8 +18712,8 @@ III. Incapacité d’exercer les droits civils
 IV. Parenté et alliance
 1. Parenté
 2. Alliance
-
-270
+V. Droit de cité et domicile
+276
 
 Art. 11
 Art. 12
@@ -18467,7 +18731,6 @@ Art. 21
 
 Code civil
 
-V. Droit de cité et domicile
 1. Droit de cité
 2. Domicile
 a. Définition
@@ -18528,6 +18791,8 @@ b. Indices de mort
 III. Déclaration d’absence
 1. En général
 2. Procédure
+3. Requête devenue sans objet
+4. Effets
 
 Art. 31
 Art. 32
@@ -18535,43 +18800,42 @@ Art. 33
 Art. 34
 Art. 35
 Art. 36
-
-271
+Art. 37
+Art. 38
+277
 
 210
 
 Code civil
 
-3. Requête devenue sans objet
-4. Effets
-
-Art. 37
-Art. 38
-
 Chapitre II: Des actes de l’état civil
 A. Registres
 I. Généralités
-II. Obligation de déclarer et protection des données
+II. Obligation de déclarer
 III. Preuves de données non litigieuses
 IV. Modification
 1. Par le juge
 2. Par les autorités de l’état civil
+V. Protection et divulgation des données
 
 Art. 39
 Art. 40
 Art. 41
 Art. 42
 Art. 43
+Art. 43a
 
 B. Organisation
 I. Autorités de l’état civil
 1. Officiers de l’état civil
 2. Autorités de surveillance
+Ia. Banque de données centrale
 II. Responsabilité
 III. Mesures disciplinaires
 
 Art. 44
 Art. 45
+Art. 45a
 Art. 46
 Art. 47
 
@@ -18613,7 +18877,7 @@ Art. 59
 Chapitre II: Des associations
 A. Constitution
 I. Organisation corporative
-272
+278
 
 Art. 60
 
@@ -18699,7 +18963,7 @@ Art. 86
 
 Art. 87
 
-273
+279
 
 210
 
@@ -18765,7 +19029,7 @@ I. Cas
 II. Action
 
 C. Causes relatives
-274
+280
 
 Art. 101
 Art. 102
@@ -18843,6 +19107,7 @@ III. Rente
 2. Indexation
 3. Modification par le juge
 4. Extinction de par la loi
+IV. Exécution
 
 Art. 125
 Art. 126
@@ -18851,13 +19116,12 @@ Art. 128
 Art. 129
 Art. 130
 
-275
+281
 
 210
 
 Code civil
 
-IV. Exécution
 1. Aide au recouvrement et avances
 2. Avis aux débiteurs et fourniture de sûretés
 
@@ -18921,7 +19185,8 @@ C. Droit de cité cantonal et communal
 D. Demeure commune
 E. Entretien de la famille
 I. En général
-276
+II. Montant à libre disposition
+282
 
 Art. 148
 Art. 149
@@ -18932,12 +19197,12 @@ Art. 160
 Art. 161
 Art. 162
 Art. 163
+Art. 164
 
 210
 
 Code civil
 
-II. Montant à libre disposition
 III. Contribution extraordinaire d’un époux
 
 F. Représentation de l’union conjugale
@@ -18961,7 +19226,6 @@ b. Organisation de la vie séparée
 5. Restrictions du pouvoir de disposer
 6. Faits nouveaux
 
-Art. 164
 Art. 165
 
 Art. 166
@@ -18999,19 +19263,20 @@ I. A la demande d’un époux
 1. Jugement
 2. ...
 3. Révocation
+II. En cas d’exécution forcée
+1. Faillite
 
 Art. 185
 Art. 186
 Art. 187
+Art. 188
 
-277
+283
 
 210
 
 Code civil
 
-II. En cas d’exécution forcée
-1. Faillite
 2. Saisie
 a. Jugement
 b. Demande
@@ -19023,7 +19288,6 @@ E. ...
 F. Administration des biens d’un époux par l’autre
 G. Inventaire
 
-Art. 188
 Art. 189
 Art. 190
 Art. 191
@@ -19061,7 +19325,9 @@ IV. Valeur d’estimation
 1. Valeur vénale
 2. Valeur de rendement
 a. En général
-278
+b. Circonstances particulières
+3. Moment de l’estimation
+284
 
 Art. 196
 Art. 197
@@ -19081,13 +19347,13 @@ Art. 209
 Art. 210
 Art. 211
 Art. 212
+Art. 213
+Art. 214
 
 210
 
 Code civil
 
-b. Circonstances particulières
-3. Moment de l’estimation
 V. Participation au bénéfice
 1. Légale
 2. Conventionnelle
@@ -19100,8 +19366,6 @@ plus-value
 2. Logement et mobilier de ménage
 3. Action contre des tiers
 
-Art. 213
-Art. 214
 Art. 215
 Art. 216
 Art. 217
@@ -19152,6 +19416,8 @@ D. Dettes entre époux
 E. Dissolution et liquidation du régime
 I. Moment de la dissolution
 II. Attribution aux biens propres
+III. Récompenses entre biens communs et biens propres
+IV. Part à la plus-value
 
 Art. 233
 Art. 234
@@ -19159,14 +19425,14 @@ Art. 234
 Art. 235
 Art. 236
 Art. 237
-279
+Art. 238
+Art. 239
+285
 
 210
 
 Code civil
 
-III. Récompenses entre biens communs et biens propres
-IV. Part à la plus-value
 V. Valeur d’estimation
 VI. Partage
 1. En cas de décès ou d’adoption d’un autre régime
@@ -19177,8 +19443,6 @@ VII. Mode et procédure de partage
 3. Autres biens
 4. Autres règles de partage
 
-Art. 238
-Art. 239
 Art. 240
 Art. 241
 Art. 242
@@ -19222,7 +19486,9 @@ de la vie commune
 III. Délai
 
 C. Conflit de présomptions
-280
+D. Action des père et mère
+E. Mariage des père et mère
+286
 
 Art. 252
 Art. 253
@@ -19235,16 +19501,12 @@ Art. 256b
 Art. 256c
 
 Art. 257
+Art. 258
+Art. 259
 
 210
 
 Code civil
-
-D. Action des père et mère
-E. Mariage des père et mère
-
-Art. 258
-Art. 259
 
 Chapitre III: De la reconnaissance et du jugement de
 paternité
@@ -19307,6 +19569,9 @@ II. Enquête
 Dbis. Secret de l’adoption
 Dter. Information sur l’identité des parents biologiques
 E. Action en annulation
+I. Motifs
+1. Défaut de consentement
+2. Autres vices
 
 Art. 268
 Art. 268a
@@ -19314,21 +19579,18 @@ Art. 268a
 Art. 268b
 Art. 268c
 
-281
+Art. 269
+Art. 269a
+287
 
 210
 
 Code civil
 
-I. Motifs
-1. Défaut de consentement
-2. Autres vices
 II. Délai
 
 F. Activité d’intermédiaire en vue d’adoption
 
-Art. 269
-Art. 269a
 Art. 269b
 
 Art. 269c
@@ -19388,18 +19650,21 @@ Art. 286
 E. Convention concernant l’obligation d’entretien
 I. Contributions périodiques
 II. Indemnité unique
-282
 
 Art. 287
 Art. 288
+
+F. Paiement
+I. Créancier
+II. Exécution
+288
+
+Art. 289
 
 210
 
 Code civil
 
-F. Paiement
-I. Créancier
-II. Exécution
 1. Aide appropriée
 2. Avis aux débiteurs
 III. Sûretés
@@ -19408,7 +19673,6 @@ G. Droit public
 H. Parents nourriciers
 J. Droits de la mère non mariée
 
-Art. 289
 Art. 290
 Art. 291
 Art. 292
@@ -19424,7 +19688,7 @@ II. Parents mariés
 III. Parents non mariés
 1. En général
 2. Autorité parentale conjointe
-IV. Beaux-parents
+IV. Beaux- parents
 V. Parents nourriciers
 
 Art. 296
@@ -19462,6 +19726,9 @@ IV. Retrait de l’autorité parentale
 1. Par l’autorité tutélaire de surveillance
 2. Par l’autorité tutélaire
 V. Faits nouveaux
+VI. Procédure
+1. En général
+2. Privation de liberté à des fins d’assistance
 
 Art. 307
 Art. 308
@@ -19470,25 +19737,23 @@ Art. 310
 Art. 311
 Art. 312
 Art. 313
-283
+Art. 314
+Art. 314a
+289
 
 210
 
 Code civil
 
-VI. Procédure
-1. En général
-2. Privation de liberté à des fins d’assistance
 VII. For et compétence
 1. En général
 2. Dans une procédure matrimoniale
 a. Compétence du juge
 b. Modification des mesures judiciaires
-VIII. Surveillance des enfants placés chez des parents nourriciers
+VIII. Surveillance des enfants placés chez des parents
+nourriciers
 IX. Collaboration dans la protection de la jeunesse
 
-Art. 314
-Art. 314a
 Art. 315
 Art. 315a
 Art. 315b
@@ -19538,7 +19803,10 @@ B. Effets
 I. Ordre intérieur
 II. Responsabilité
 III. Créance des enfants et petits-enfants
-284
+1. Conditions
+2. Réclamation
+
+290
 
 Art. 328
 Art. 329
@@ -19546,13 +19814,12 @@ Art. 330
 Art. 331
 Art. 332
 Art. 333
+Art. 334
+Art. 334bis
 
 210
 
 Code civil
-
-1. Conditions
-2. Réclamation
 
 Chapitre III: Des biens de famille
 A. Fondations de famille
@@ -19575,9 +19842,6 @@ IV. Dissolution
 V. Indivision en participation
 1. Conditions
 2. Dissolution
-
-Art. 334
-Art. 334bis
 
 Art. 335
 
@@ -19608,6 +19872,9 @@ II. Tutelle privée
 2. Organisation
 3. Conseil de famille
 4. Sûretés
+5. Révocation
+
+C. Tuteur et curateur
 
 Art. 360
 Art. 361
@@ -19615,20 +19882,14 @@ Art. 362
 Art. 363
 Art. 364
 Art. 365
+Art. 366
 
-285
+Art. 367
+291
 
 210
 
 Code civil
-
-5. Révocation
-
-Art. 366
-
-C. Tuteur et curateur
-
-Art. 367
 
 Chapitre II: Des cas de tutelle
 A. Minorité
@@ -19688,10 +19949,6 @@ IV. Dispense et opposition
 3. Décision
 V. Entrée en fonction
 
-Chapitre V: De la curatelle
-A. Causes de la curatelle
-286
-
 Art. 385
 Art. 386
 Art. 387
@@ -19700,12 +19957,18 @@ Art. 389
 Art. 390
 Art. 391
 
+Chapitre V: De la curatelle
+A. Causes de la curatelle
+I. Représentation
+II. Gestion de biens
+292
+
+Art. 392
+
 210
 
 Code civil
 
-I. Représentation
-II. Gestion de biens
 1. Par l’effet de la loi
 2. Curatelle volontaire
 III. Capacité restreinte
@@ -19728,8 +19991,6 @@ D. Contrôle judiciaire
 E. Procédure dans les cantons
 I. En général
 II. Devant le juge
-
-Art. 392
 
 Art. 397a
 Art. 397b
@@ -19767,25 +20028,26 @@ b. Privation de liberté à des fins d’assistance
 II. Représentation
 1. En général
 2. Affaires prohibées
+3. Concours du pupille
+4. Actes du pupille
 
 Art. 405
 Art. 405a
 Art. 406
 Art. 407
 Art. 408
-287
+Art. 409
+
+293
 
 210
 
 Code civil
 
-3. Concours du pupille
-4. Actes du pupille
 a. Consentement du tuteur
 b. Défaut de consentement
 5. Profession ou industrie du pupille
 
-Art. 409
 Art. 410
 Art. 411
 Art. 412
@@ -19841,9 +20103,6 @@ Art. 426
 Art. 427
 
 B. Conditions de la responsabilité
-
-288
-
 I. Entre les membres d’une autorité
 II. Entre les différents organes de la tutelle
 
@@ -19856,14 +20115,18 @@ D. Action en responsabilité
 Art. 429a
 Art. 430
 
-210
-
-Code civil
-
 Titre douzième: De la fin de la tutelle
 Chapitre premier: De la fin de la minorité et de
 l’interdiction
 A. Tutelle des mineurs
+294
+
+Art. 431
+
+210
+
+Code civil
+
 B. Tutelle des condamnés
 C. Tutelle des autres interdits
 I. Mainlevée
@@ -19875,7 +20138,6 @@ II. Procédure
 mauvaise gestion
 5. En cas d’interdiction volontaire
 
-Art. 431
 Art. 432
 Art. 433
 Art. 434
@@ -19890,7 +20152,7 @@ II. Publication et communication
 
 Chapitre II: De l’expiration des fonctions du tuteur
 A. Perte de l’exercice des droits civils, décès
-B. Expiration des fonctions, non-réélection
+B. Expiration des fonctions, non- réélection
 I. Fin de la période de nomination
 II. Incapacité ou dispense
 III. Continuation de la gestion
@@ -19917,6 +20179,8 @@ A. Compte définitif et remise des biens
 B. Examen des rapports et comptes
 C. Tuteur relevé de ses fonctions
 D. Action en responsabilité
+I. Prescription ordinaire
+II. Prescription extraordinaire
 
 Art. 445
 Art. 446
@@ -19928,19 +20192,15 @@ Art. 450
 Art. 451
 Art. 452
 Art. 453
+Art. 454
+Art. 455
+Art. 456
 
-289
+295
 
 210
 
 Code civil
-
-I. Prescription ordinaire
-II. Prescription extraordinaire
-
-Art. 454
-Art. 455
-Art. 456
 
 Livre troisième: Des successions
 Première partie: Des héritiers
@@ -19948,7 +20208,7 @@ Titre treizième: Des héritiers légaux
 A. Les parents
 I. Les descendants
 II. La parentèle des père et mère
-III. La parentèle des grands-parents
+III. La parentèle des grands- parents
 IV. Derniers héritiers
 
 B. Le conjoint survivant
@@ -19998,31 +20258,32 @@ Art. 475
 Art. 476
 
 B. Exhérédation
+
+296
+
 I. Causes
 II. Effets
-
-290
-
-Art. 477
-Art. 478
-
-210
-
-Code civil
-
 III. Fardeau de la preuve
 IV. Exhérédation d’un insolvable
 
+Art. 477
+Art. 478
 Art. 479
 Art. 480
 
 Chapitre III: Des modes de disposer
 A. En général
+
+Art. 481
+
+210
+
+Code civil
+
 B. Charges et conditions
 C. Institution d’héritier
 D. Legs
 
-Art. 481
 Art. 482
 Art. 483
 
@@ -20077,6 +20338,11 @@ b. Concours de l’officier public
 c. Concours des témoins
 d. Testateur qui n’a ni lu ni signé
 e. Personnes concourant à l’acte
+f. Dépôt de l’acte
+3. Forme olographe
+4. Forme orale
+a. Les dernières dispositions
+b. Mesures subséquentes
 
 Art. 498
 Art. 499
@@ -20084,28 +20350,22 @@ Art. 500
 Art. 501
 Art. 502
 Art. 503
-
-291
+Art. 504
+Art. 505
+Art. 506
+Art. 507
+297
 
 210
 
 Code civil
 
-f. Dépôt de l’acte
-3. Forme olographe
-4. Forme orale
-a. Les dernières dispositions
-b. Mesures subséquentes
 c. Caducité
 II. Révocation et suppression
 1. Révocation
 2. Suppression de l’acte
 3. Acte postérieur
 
-Art. 504
-Art. 505
-Art. 506
-Art. 507
 Art. 508
 Art. 509
 Art. 510
@@ -20156,22 +20416,26 @@ I. Conditions
 3. Droit des créanciers d’un héritier
 II. Effets
 1. En général
-292
-
-Art. 522
-Art. 523
-Art. 524
-Art. 525
-
-210
-
-Code civil
-
 2. Legs d’une chose déterminée
 3. A l’égard des libéralités entre vifs
 a. Cas
 b. Restitution
 4. Assurances en cas de décès
+298
+
+Art. 522
+Art. 523
+Art. 524
+Art. 525
+Art. 526
+Art. 527
+Art. 528
+Art. 529
+
+210
+
+Code civil
+
 5. A l’égard des libéralités d’usufruit ou de rente
 6. En cas de substitution
 III. De l’ordre des réductions
@@ -20183,10 +20447,6 @@ B. Réduction et restitution
 I. Réduction
 II. Restitution
 
-Art. 526
-Art. 527
-Art. 528
-Art. 529
 Art. 530
 Art. 531
 Art. 532
@@ -20237,23 +20497,24 @@ Art. 548
 Art. 549
 Art. 550
 
-293
+Titre seizième: Des effets de la dévolution
+Chapitre premier: Des mesures de sûreté
+A. En général
+B. Apposition des scellés
+
+Art. 551
+Art. 552
+299
 
 210
 
 Code civil
 
-Titre seizième: Des effets de la dévolution
-Chapitre premier: Des mesures de sûreté
-A. En général
-B. Apposition des scellés
 C. Inventaire
 D. Administration d’office de la succession
 I. En général
 II. Quand les héritiers sont inconnus
 
-Art. 551
-Art. 552
 Art. 553
 Art. 554
 Art. 555
@@ -20301,7 +20562,11 @@ IV. Répudiation de tous les héritiers les plus proches
 2. Droit du conjoint survivant
 3. Répudiation au profit d’héritiers éloignés
 V. Prorogation des délais
-294
+VI. Répudiation du legs
+VII. Protection des droits des créanciers de l’héritier
+VIII. Responsabilité en cas de répudiation
+
+300
 
 Art. 566
 Art. 567
@@ -20314,18 +20579,13 @@ Art. 573
 Art. 574
 Art. 575
 Art. 576
+Art. 577
+Art. 578
+Art. 579
 
 210
 
 Code civil
-
-VI. Répudiation du legs
-VII. Protection des droits des créanciers de l’héritier
-VIII. Responsabilité en cas de répudiation
-
-Art. 577
-Art. 578
-Art. 579
 
 Chapitre III: Du bénéfice d’inventaire
 A. Conditions
@@ -20397,39 +20657,36 @@ Art. 599
 Art. 600
 Art. 601
 
-295
+Titre dix-septième: Du partage
+Chapitre premier: De la succession avant le partage
+A. Effets de l’ouverture de la succession
+I. Communauté héréditaire
+
+Art. 602
+301
 
 210
 
 Code civil
 
-Titre dix-septième: Du partage
-Chapitre premier: De la succession avant le partage
-A. Effets de l’ouverture de la succession
-I. Communauté héréditaire
 II. Responsabilité des héritiers
-
-Art. 602
-Art. 603
 
 B. Action en partage
 C. Ajournement du partage
 D. Droits de ceux qui faisaient ménage commun avec le
 défunt
+Chapitre II: Du mode de partage
+A. En général
+B. Règles de partage
+I. Dispositions du défunt
+II. Concours de l’autorité
+
+Art. 603
 
 Art. 604
 Art. 605
 Art. 606
-
-Chapitre II: Du mode de partage
-A. En général
-B. Règles de partage
-
 Art. 607
-
-I. Dispositions du défunt
-II. Concours de l’autorité
-
 Art. 608
 Art. 609
 
@@ -20437,7 +20694,8 @@ C. Mode du partage
 I. Egalité des droits des héritiers
 II. Composition des lots
 III. Attribution et vente de certains biens héréditaires
-IV. Attribution du logement et du mobilier de ménage au conjoint survivant
+IV. Attribution du logement et du mobilier de ménage au
+conjoint survivant
 
 Art. 610
 Art. 611
@@ -20459,7 +20717,12 @@ Chapitre III: Des rapports
 A. Obligation de rapporter
 B. Rapport en cas d’incapacité ou de répudiation
 C. Conditions
-296
+I. En nature ou en moins prenant
+II. Libéralités excédant la portion héréditaire
+III. Mode de calcul
+
+D. Frais d’éducation
+302
 
 Art. 613
 Art. 613a
@@ -20474,23 +20737,18 @@ Art. 620 à 625
 
 Art. 626
 Art. 627
-
-210
-
-Code civil
-
-I. En nature ou en moins prenant
-II. Libéralités excédant la portion héréditaire
-III. Mode de calcul
-
-D. Frais d’éducation
-E. Présents d’usage
-
 Art. 628
 Art. 629
 Art. 630
 
 Art. 631
+
+210
+
+Code civil
+
+E. Présents d’usage
+
 Art. 632
 Art. 633
 
@@ -20546,23 +20804,26 @@ I. Copropriété
 2. Règlement d’utilisation et d’administration
 3. Actes d’administration courante
 4. Actes d’administration plus importants
-
-Art. 646
-Art. 647
-Art. 647a
-Art. 647b
-
-297
-
-210
-
-Code civil
-
 5. Travaux de construction
 a. Nécessaires
 b. Utiles
 c. Pour l’embellissement et la commodité
 6. Actes de disposition
+
+Art. 646
+Art. 647
+Art. 647a
+Art. 647b
+Art. 647c
+Art. 647d
+Art. 647e
+Art. 648
+303
+
+210
+
+Code civil
+
 7. Contribution aux frais et charges
 8. Subrogation de l’acquéreur d’une part
 9. Exclusion de la communauté
@@ -20579,10 +20840,6 @@ II. Propriété commune
 III. Propriété de plusieurs sur les entreprises et les immeubles
 agricoles
 
-Art. 647c
-Art. 647d
-Art. 647e
-Art. 648
 Art. 649
 Art. 649a
 Art. 649b
@@ -20613,7 +20870,12 @@ c. Nouvelle fixation des limites
 a. Ordinaire
 b. Extraordinaire
 c. Délais
-298
+6. Choses sans maître et biens du domaine public
+III. Droit à l’inscription
+
+C. Perte de la propriété foncière
+
+304
 
 Art. 655
 Art. 656
@@ -20626,20 +20888,14 @@ Art. 660b
 Art. 661
 Art. 662
 Art. 663
-
-210
-
-Code civil
-
-6. Choses sans maître et biens du domaine public
-III. Droit à l’inscription
-
-C. Perte de la propriété foncière
-
 Art. 664
 Art. 665
 
 Art. 666
+
+210
+
+Code civil
 
 Chapitre II: Des effets de la propriété foncière
 A. Etendue de la propriété foncière
@@ -20691,6 +20947,9 @@ a. Règle
 b. Dispositions réservées au droit cantonal
 3. Plantes
 a. Règle
+b. Dispositions réservées au droit cantonal
+4. Ecoulement des eaux
+5. Drainage
 
 Art. 680
 Art. 681
@@ -20703,15 +20962,15 @@ Art. 684
 Art. 685
 Art. 686
 Art. 687
-299
+Art. 688
+Art. 689
+Art. 690
+305
 
 210
 
 Code civil
 
-b. Dispositions réservées au droit cantonal
-4. Ecoulement des eaux
-5. Drainage
 6. Aqueducs et autres conduites
 a. Obligation de les tolérer
 b. Sauvegarde des intérêts du propriétaire grevé
@@ -20730,9 +20989,6 @@ V. Restrictions de droit public
 1. En général
 2. Améliorations du sol
 
-Art. 688
-Art. 689
-Art. 690
 Art. 691
 Art. 692
 Art. 693
@@ -20776,24 +21032,23 @@ I. Eléments
 II. Objet
 III. Actes de disposition
 
-B. Constitution et fin
-300
-
 Art. 712a
 Art. 712b
 Art. 712c
 
-210
-
-Code civil
-
+B. Constitution et fin
 I. Acte constitutif
 II. Parts
 III. Fin
+306
 
 Art. 712d
 Art. 712e
 Art. 712f
+
+210
+
+Code civil
 
 C. Administration et utilisation
 I. Dispositions applicables
@@ -20838,6 +21093,9 @@ II. Occupation
 2. Animaux échappés
 III. Choses trouvées
 1. Publicité et recherches
+a. En général
+b. Animaux
+2. Garde de la chose et vente aux enchères
 
 Art. 712m
 Art. 712n
@@ -20858,15 +21116,15 @@ Art. 717
 Art. 718
 Art. 719
 
-301
+Art. 720
+Art. 720a
+Art. 721
+307
 
 210
 
 Code civil
 
-a. En général
-b. Animaux
-2. Garde de la chose et vente aux enchères
 3. Acquisition de la propriété, restitution
 4. Trésor
 5. Objets ayant une valeur scientifique
@@ -20877,9 +21135,6 @@ VII. Prescription acquisitive
 
 C. Perte de la propriété mobilière
 
-Art. 720
-Art. 720a
-Art. 721
 Art. 722
 Art. 723
 Art. 724
@@ -20925,7 +21180,8 @@ III. Modifications
 2. Division
 a. Du fonds dominant
 b. Du fonds servant
-302
+
+308
 
 Art. 737
 Art. 738
@@ -21008,7 +21264,7 @@ Art. 768
 Art. 769
 Art. 770
 
-303
+309
 
 210
 
@@ -21064,7 +21320,7 @@ I. Constitution
 3. Charges foncières à fin de garantie
 II. Extinction
 1. En général
-304
+310
 
 Art. 779
 Art. 779a
@@ -21162,7 +21418,7 @@ Art. 806
 Art. 807
 
 Art. 808
-305
+311
 
 210
 
@@ -21239,7 +21495,7 @@ Art. 835
 
 D. Hypothèques légales
 I. Sans inscription
-306
+312
 
 Art. 836
 
@@ -21318,7 +21574,7 @@ Art. 860
 Art. 861
 Art. 862
 
-307
+313
 
 210
 
@@ -21387,7 +21643,7 @@ I. Constitution
 1. Possession du créancier
 2. Engagement du bétail
 3. Droit de gage subséquent
-308
+314
 
 Art. 884
 Art. 885
@@ -21435,7 +21691,7 @@ B. Constitution
 Art. 899
 
 I. Créances ordinaires
-II. Papiers-valeurs
+II. Papiers- valeurs
 III. Titres représentatifs de marchandises et warrants
 IV. Engagement subséquent de la créance
 
@@ -21473,7 +21729,7 @@ Art. 909
 Art. 910
 Art. 911
 Art. 912
-309
+315
 
 210
 
@@ -21535,7 +21791,7 @@ III. Responsabilité
 1. Possesseur de bonne foi
 a. Jouissance
 
-310
+316
 
 Art. 926
 Art. 927
@@ -21627,7 +21883,7 @@ Art. 961
 Art. 961a
 Art. 962
 
-311
+317
 
 210
 
@@ -21682,8 +21938,8 @@ Art. 977
 
 Titre final: De l’entrée en vigueur et de l’application du
 code civil
-Chapitre premier: De l’application du droit ancien et
-du droit nouveau
+Chapitre 1: De l’application du droit ancien et du
+droit nouveau
 A. Principes généraux
 I. Non-rétroactivité des lois
 II. Rétroactivité
@@ -21700,7 +21956,7 @@ B. Droit des personnes
 I. Exercice des droits civils
 II. Déclaration d’absence
 
-312
+318
 
 Art. 5
 Art. 6
@@ -21709,23 +21965,29 @@ Art. 6
 
 Code civil
 
+IIa. Banque de données centrale de l’état civil
 III. Personnes morales
 
 Art. 6a
+Art. 6b
 
 C. Droit de la famille
 I. Mariage
 Ibis. Divorce
+
+Art. 7
+
 1. Principe
 2. Procès en divorce pendants
 3. Délai de séparation dans les procès en divorce pendants
-Iter. Effets généraux du mariage
+ter
+I . Effets généraux du mariage
 1. Principe
 2. Nom
 3. Droit de cité
 II. Régime matrimonial des époux mariés avant le 1er janvier
 1912
-IIbis. régime matrimonial des époux mariés après le 1er janvier
+IIbis. Régime matrimonial des époux mariés après le 1er janvier
 1912
 1. En général
 2. Passage de l’union des biens au régime de la participation
@@ -21750,9 +22012,7 @@ IIIbis. Adoption
 1. Maintien de l’ancien droit
 2. Soumission au nouveau droit
 3. Adoption de personnes majeures ou interdites
-4. Activité d’intermédiaire en vue d’adoption
 
-Art. 7
 Art. 7a
 Art. 7b
 Art. 7c
@@ -21780,13 +22040,13 @@ Art. 12
 Art. 12a
 Art. 12b
 Art. 12c
-Art. 12cbis
-313
+319
 
 210
 
 Code civil
 
+4. Activité d’intermédiaire en vue d’adoption
 IIIter. Contestation de la légitimation
 IV. Action en paternité
 1. Actions pendantes
@@ -21797,6 +22057,7 @@ IVter. Aliments
 V. Tutelle
 VI. Privation de liberté à des fins d’assistance
 
+Art. 12cbis
 Art. 12d
 Art. 13
 Art. 13a
@@ -21838,7 +22099,7 @@ c. Dénonciation, transfert
 a. En général
 b. Maintien de l’ancien droit
 
-314
+320
 
 Art. 17
 Art. 18
@@ -21935,7 +22196,7 @@ Art. 57
 Art. 58
 Art. 59
 Art. 60
-315
+321
 
 210
 
@@ -22004,7 +22265,7 @@ IV. Inventaire
 2. Effet de l’estimation
 V. Apports de la femme passant en propriété au mari
 
-316
+322
 
 Art. 194
 Art. 195
@@ -22086,7 +22347,7 @@ Art. 219
 Art. 220
 Art. 221
 Art. 222
-317
+323
 
 210
 
@@ -22158,7 +22419,7 @@ D. Revenus et gains
 E. Contribution des époux aux charges du mariage
 F. Dot
 
-318
+324
 
 Art. 237
 Art. 238
@@ -22185,10 +22446,10 @@ Art. 250
 
 Art. 251
 
-319
+325
 
 210
 
-320
+326
 
 Code civil
