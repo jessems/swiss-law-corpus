@@ -1,0 +1,384 @@
+---
+jurisdiction: "ZG"
+number: "845.5"
+title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
+lang: "de"
+version: "2002-12-21"
+source: "https://www.lexfind.ch/tolv/108753/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20465"
+format: "pdf"
+---
+
+845.5
+
+Einführungsgesetz zum Bundesgesetz
+über die obligatorische Arbeitslosenversicherung
+und die Insolvenzentschädigung
+vom 29. August 19961)
+Der Kantonsrat des Kantons Zug,
+in Ausführung der Art. 85 b und 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni
+1982 (AVIG)2) und gestützt auf Art. 41 Bst. b der Kantonsverfassung3),
+beschliesst:
+1. Abschnitt
+Organisation
+§1
+Zuständigkeiten4)
+Für den Vollzug des AVIG sind zuständig:
+a) Das Amt für Wirtschaft und Arbeit (KWA)5); ihm obliegt die öffentliche
+Arbeitsvermittlung und die Beratung sowie der Vollzug jener Bestimmungen des Bundesgesetzes, der nicht anderen Amtsstellen oder Organisationen übertragen ist;
+b) der Verein für Arbeitsmarktmassnahmen (VAM); er führt die Arbeitsmarktmassnahmen durch;
+c) die Arbeitslosenkasse; sie ist die öffentliche Arbeitslosenkasse und vollzieht auch die kantonale Arbeitslosenhilfe.
+GS 25, 405
+SR 837.0
+3)
+BGS 111.1
+4)
+Die Volkswirtschaftsdirektion unterzeichnet Vereinbarungen mit dem Staatssekretariat für Wirtschaft zum
+Vollzug der Arbeitslosenversicherungsgesetzgebung (vgl. § 6 Bst. t DelV; BGS 153.3).
+5)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+1)
+2)
+
+1
+2. A. – 1. 1. 2007 – 0
+
+845.5
+2. Abschnitt
+Kantonale Amtsstelle
+§2
+Kompetenzen
+1
+Das KWA1) ist kantonale Amtsstelle im Sinne des AVIG.
+2
+Das KWA1) übt die Aufsicht über die Gemeindearbeitsämter aus. Es
+erteilt ihnen die nötigen Weisungen.
+§3
+Gemeindearbeitsämter
+1
+Die Einwohnergemeinden führen für ihre Gemeinde ein Arbeitsamt.
+2
+Die Gemeindearbeitsämter vollziehen die ihnen vom KWA1) zugewiesenen Aufgaben.
+3
+Das KWA1) kann die Aufgaben der Gemeindearbeitsämter anderen geeigneten Behörden oder Organisationen übertragen.
+4
+Der Regierungsrat kann die Schliessung der Gemeindearbeitsämter anordnen, sofern die Bundesgesetzgebung dies bedingt.
+
+3. Abschnitt
+Öffentliche Arbeitsvermittlung und Beratung
+§4
+Kompetenzen
+1
+Das KWA1) ist zuständig für die öffentliche Arbeitsvermittlung im Sinne
+des AVIG.
+2
+Das KWA1) kann die öffentliche Arbeitsvermittlung und die Beratung im
+Einvernehmen mit der Volkswirtschaftsdirektion einer anderen geeigneten
+Behörde oder Organisation übertragen. In diesem Fall erhält das KWA1) das
+Weisungsrecht gegenüber der beauftragten Behörde oder Organisation.
+§5
+Regionales Arbeitsvermittlungszentrum (RAV)
+1
+Im Kanton Zug wird ein RAV geführt.
+2
+Die Volkswirtschaftsdirektion regelt die Einzelheiten. Sie kann die Errichtung von weiteren RAV anordnen.
+1)
+
+2
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+
+845.5
+4. Abschnitt
+Arbeitsmarktmassnahmen
+§6
+VAM
+1
+Kanton und Gemeinden beteiligen sich als Mitglieder am VAM. Ihnen
+ist im Vereinsvorstand eine angemessene Vertretung einzuräumen.
+2
+Der Kanton wird im VAM durch die Volkswirtschaftsdirektion vertreten.
+3
+Statuten und Budget des VAM sind vom Regierungsrat zu genehmigen;
+die Rechnung von der Volkswirtschaftsdirektion.1)
+§7
+Leistungsauftrag an den VAM
+1
+Der VAM führt im Auftrag des Kantons Arbeitsmarktmassnahmen, insbesondere Beschäftigungsprogramme und Berufspraktika, durch.
+2
+Die Volkswirtschaftsdirektion erteilt dem VAM einen jährlichen Leistungsauftrag. Dieser betrifft Art, Umfang und Dauer der Massnahmen, die
+persönlichen Voraussetzungen der Teilnehmerinnen und Teilnehmer sowie
+deren Weiterbildung.
+3
+Die einzelnen Projekte sind durch das KWA2) zu genehmigen.
+§8
+Arbeitsplätze
+1
+Kanton und Gemeinden stellen für die VAM-Beschäftigungsprogramme
+bei der Kantonsverwaltung bzw. den Gemeindeverwaltungen ausserhalb der
+Personalpläne mindestens je 35 Arbeitsplätze im Sinne von Vollzeitstellen zur
+Verfügung.
+2
+Die Mindestzahl der Stellen berechnet sich für die Gemeinden jeweils
+nach der Einwohnerzahl per 31. Dezember. Die Volkswirtschaftsdirektion3)
+kann die Zahl der Stellen der Arbeitsmarktsituation anpassen.
+3
+Kantonale Anstalten, Bürger-, Kirch- und Korporationsgemeinden, Gesellschaften, an denen der Kanton und/oder die Gemeinden massgeblich beteiligt sind sowie gemeinnützige Institutionen können ebenfalls Arbeitsplätze
+ausserhalb der Personalplanung zur Verfügung stellen.
+4
+Die Arbeitsplätze sind dem VAM zusammen mit einem Stellenbeschrieb, der Regelung der Zuständigkeit und der Bezeichnung des Betreuers
+bzw. der Betreuerin im Betrieb zu melden. Wegfallende Arbeitsplätze sind
+durch neue Arbeitsplätze zu kompensieren.
+Fassung gemäss § 6 Bst. e DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+3)
+Fassung gemäss § 6 Bst. s DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+1)
+2)
+
+3
+2. A. – 1. 1. 2007 – 0
+
+845.5
+§9
+Beiträge an Arbeitsmarktmassnahmen Dritter
+1
+Der Kanton kann Beiträge leisten an:
+a) Organisationen, welche im Bereich des AVIG Arbeitsmarktmassnahmen, Dienstleistungen oder Angebote erbringen, welche von allgemeinem Interesse sind;
+b) die Finanzierung von Weiterbildungsmassnahmen von vermittelbaren
+stellen- und arbeitslosen Personen, welche sich nicht bei der Arbeitslosenversicherung gemeldet haben.
+2
+Das KWA1) entscheidet über die Ausrichtung der Beiträge.
+
+5. Abschnitt
+Arbeitslosenversicherung
+§ 10
+Kantonale Arbeitslosenkasse
+Die Organisation der kantonalen Arbeitslosenkasse obliegt der Volkswirtschaftsdirektion. Das Kassenreglement ist vom Regierungsrat zu genehmigen.
+§ 11
+Entschädigungsanspruch an Feiertagen
+Neben den vom Bund bezeichneten Feiertagen gelten der Karfreitag,
+Fronleichnam, Maria Himmelfahrt, Allerheiligen und Maria Empfängnis als
+entschädigungsberechtigte Feiertage, soweit sie auf einen Arbeitstag fallen.
+
+6. Abschnitt
+Arbeitslosenhilfe
+§ 12
+Grundsatz
+Der Kanton gewährt den im Kantonsgebiet wohnhaften arbeitslosen Personen eine angemessene, zeitlich befristete Arbeitslosenhilfe, sofern sie ihren
+Anspruch auf Leistungen der bundesrechtlichen Arbeitslosenversicherung
+ausgeschöpft haben.
+1)
+
+4
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+
+845.5
+§ 13
+Umfang der Arbeitslosenhilfe
+1
+Das Taggeld der Arbeitslosenhilfe beträgt unter Vorbehalt von § 14
+Abs. 1 80 % des zuletzt bezogenen Taggeldes nach dem AVIG.
+2
+Die arbeitslose Person erhält zudem einen Zuschlag, der den auf den Tag
+umgerechneten gesetzlichen Kinder- und Ausbildungszulagen entspricht, auf
+die sie Anspruch hätte, wenn sie in einem Arbeitsverhältnis stünde. Dieser
+Zuschlag wird nur gewährt, soweit die Kinderzulagen während der Arbeitslosigkeit nicht ausgerichtet werden.
+3
+Ein Taggeld in der Höhe von 90 % des zuletzt bezogenen Taggeldes nach
+Art. 23 AVIG erhalten unter Vorbehalt von § 14 Abs. 1 arbeitslose Personen,
+die ein volles Taggeld erreichen, das weniger als 130 Franken beträgt. Der
+Regierungsrat kann diese Limite den veränderten Verhältnissen anpassen.
+4
+Führt die Anwendung des Taggeldansatzes von 90 % zu einem Taggeld
+von 130 Franken oder mehr, die Anwendung des Ansatzes von 80 % aber zu
+einem Taggeld von weniger als 130 Franken, so wird das Taggeld auf 130
+Franken festgelegt.
+5
+Die Arbeitslosenhilfe wird in Form von Taggeldern in der Regel monatlich ausgerichtet. Für eine Woche werden fünf Taggelder ausgerichtet.
+§ 14
+Bemessung der Leistungen
+1
+Die Arbeitslosenhilfe wird so bemessen, dass zusammen mit dem anrechenbaren anderweitigen Einkommen folgende monatliche Beträge nicht
+überschritten werden:
+a) Für alleinstehende arbeitslose Personen
+Fr. 4000.–;
+b) für verheiratete arbeitslose Personen ohne Kinder und
+übrige arbeitslose Personen mit Unterhalts- oder Unterstützungspflicht gegenüber einer Person
+Fr. 4800.–;
+c) für verheiratete arbeitslose Personen und übrige arbeitslose
+Personen mit Unterhalts- oder Unterstützungspflicht gegenüber zwei und mehr Personen
+Fr. 5200.–.
+2
+Als anderweitiges Einkommen werden angerechnet:
+a) Einkünfte aus unselbstständiger und selbstständiger Erwerbstätigkeit des
+in ungetrennter Ehe lebenden Ehegatten;
+b) Erwerbsausfallentschädigungen des Ehegatten;
+c) Leistungen der Arbeitslosenversicherung und der Arbeitslosenhilfe an den
+in ungetrennter Ehe lebenden Ehegatten;
+d) Ehegatten-Alimente, soweit sie tatsächlich bezogen werden;
+e) Renten und Pensionen;
+f) Vermögenserträge.
+5
+2. A. – 1. 1. 2007 – 0
+
+845.5
+3
+Die Ansätze in Abs. 1 werden bei einer Anpassung der Ergänzungsleistungen an die Teuerung mit dem gleichen Teuerungsindex angepasst.
+
+§ 15
+Dauer der Arbeitslosenhilfe
+1
+Die Arbeitslosenhilfe wird innerhalb einer Rahmenfrist für die Dauer
+von höchstens 90 Tagen gewährt. Der Regierungsrat kann bei erheblicher Arbeitslosigkeit im Kanton Zug die Höchstzahl der Taggelder für arbeitslose
+Personen über 50 Jahre auf maximal 150 erhöhen.
+2
+Die Rahmenfrist entspricht der um ein Jahr verlängerten Rahmenfrist für
+den Leistungsbezug nach dem AVIG.
+3
+Nicht bezogene Taggelder der Arbeitslosenhilfe können bei einer erneuten Anspruchsberechtigung auf Arbeitslosenhilfe nicht übertragen werden.
+§ 16
+Anspruchsvoraussetzungen
+Arbeitslosenhilfe wird nur an Personen gewährt, welche
+a) bereit waren, innerhalb ihrer AVIG-Rahmenfrist an einer arbeitsmarktlichen Massnahme teilzunehmen;
+b) ihren Wohnsitz ununterbrochen seit mindestens zwei Jahren im Kanton
+Zug haben. Die Karenzfrist entfällt gegenüber Zuzügerinnen und Zuzügern aus anderen Kantonen und aus Mitgliedstaaten der Europäischen
+Gemeinschaft (EG) oder der Europäischen Freihandelsassoziation
+(EFTA), die Gegenrecht halten und vergleichbare Lösungen gewähren;1)
+c) Schweizer Bürgerinnen und Bürger, Angehörige eines Mitgliedstaats der
+EG oder EFTA oder Ausländerinnen und Ausländer sind, die mit einer
+Schweizerin bzw. einem Schweizer verheiratet sind;1)
+d) als Angehörige eines Nicht-Mitgliedstaats der EG oder der EFTA im Besitz einer Niederlassungsbewilligung C oder der Aufenthaltsbewilligung
+B mit Bewilligung für die unselbstständige Tätigkeit als Jahresaufenthalterin oder Jahresaufenthalter seit mindestens fünf Jahren in der Schweiz
+wohnhaft sind;1)
+e) nicht über ein Vermögen verfügen, das zusammen mit jenem des in ungetrennter Ehe lebenden Ehegatten und der minderjährigen Kinder höher ist
+als die für die Kantonssteuer festgelegten steuerfreien Beträge, wobei das
+selbstbewohnte Eigenheim bei der Vermögensberechnung nicht berücksichtigt wird;
+f) die AHV-Altersgrenze noch nicht erreicht haben;
+g) nicht eine ganze Rente der Invalidenversicherung beziehen;
+h) volljährig sind;
+i) arbeits- und vermittlungsfähig sind und die Weisungen der Amtsstellen
+befolgen.
+1)
+
+6
+
+Fassung gemäss § 9 Bst. d EG Entsendegesetz (GS 27, 811); in Kraft am 1. Juni 2002.
+
+845.5
+§ 17
+Besondere Leistungen
+1
+Bezugsberechtigte Personen haben bei einer vorübergehenden Beschäftigung Anspruch auf die Differenz zwischen dem erzielten Einkommen und
+der Arbeitslosenhilfe, sofern sie die Höchstzahl der Taggelder noch nicht bezogen haben. Als erzieltes Einkommen werden 90 Prozent des Verdienstes angerechnet.
+2
+Leistet eine bezugsberechtigte Person schweizerischen Militär-, Zivilschutz- oder Zivildienst, ausgenommen Rekrutenschule und Beförderungsdienste, und ist ihre Erwerbsausfallentschädigung geringer als die Arbeitslosenhilfe, die sie ohne Dienstleistung beziehen könnte, so wird ihr die Differenz im Rahmen des Höchstanspruchs ausgerichtet.
+3
+Ist die bezugsberechtigte Person wegen Krankheit, Unfall oder Mutterschaft nicht oder nur vermindert leistungsfähig, können insgesamt höchstens
+25 Taggelder ausbezahlt werden. Entschädigungen, die Erwerbsersatz darstellen, werden von der Arbeitslosenhilfe abgezogen.
+4
+Bezugsberechtigte Personen, die einen von den zuständigen Stellen bewilligten Weiterbildungs- oder Umschulungskurs besuchen, haben Anspruch
+auf Taggelder und Kursauslagen.
+§ 18
+Verfall der Leistungen
+Der Anspruch auf Leistungen der Arbeitslosenhilfe verfällt, wenn er nicht
+innert sechs Monaten nach dem vollständigen Bezug der Taggelder nach dem
+AVIG geltend gemacht wird.
+§ 19
+Einstellung in der Anspruchsberechtigung
+Die Dauer der nach den Vorschriften des AVIG verfügten Einstellung in
+der Anspruchsberechtigung beträgt für die Arbeitslosenhilfe je nach dem
+Grad des Verschuldens bis zu 25 Tage.
+§ 20
+Organisation
+1
+Die Arbeitslosenkasse prüft die Voraussetzungen und zahlt die Entschädigung aus.
+2
+Sie stellt den Gemeinden jährlich Rechnung für deren Beiträge und Verwaltungskosten nach diesem Gesetz.
+3
+Die Gemeinden können zur Mitarbeit beigezogen werden.
+7
+2. A. – 1. 1. 2007 – 0
+
+845.5
+§ 21
+Verfahren
+1
+Wer Anspruch auf Arbeitslosenhilfe erhebt, hat ein Antragsformular
+wahrheitsgetreu auszufüllen und mit den verlangten Unterlagen bei der
+Arbeitslosenkasse einzureichen.
+2
+Die Bezügerinnen und Bezüger von Arbeitslosenhilfe, die Arbeitgeber
+und die Steuerbehörde haben der Arbeitslosenkasse die erforderlichen Auskünfte zu erteilen, soweit sie zur Festsetzung der Arbeitslosenhilfe notwendig
+sind.
+3
+Änderungen der persönlichen oder wirtschaftlichen Verhältnissen sind
+von den Bezügerinnen und Bezügern unaufgefordert und ohne Verzug zu
+melden.
+§ 22
+Rückforderung von Leistungen
+1
+Die Arbeitslosenkasse fordert Leistungen zurück, auf welche die Bezügerinnen und Bezüger keinen Anspruch hatten.
+2
+War die Leistungsempfängerin oder der Leistungsempfänger beim Bezug gutgläubig und würde die Rückerstattung eine grosse finanzielle Härte
+bedeuten, wird sie auf Gesuch hin ganz oder teilweise erlassen.
+3
+Die Strafbestimmungen des AVIG gelten auch für die Arbeitslosenhilfe.
+§ 23
+Anwendung von Bundesrecht
+Die Vorschriften der Arbeitslosenversicherungsgesetzgebung des Bundes
+werden sinngemäss als kantonales Recht angewendet, soweit ihnen die Bestimmungen dieses Gesetzes nicht entgegenstehen.
+7. Abschnitt
+Finanzierung
+§ 24
+Übernahme der Aufwendungen
+Soweit die aus dem Vollzug des AVIG und der Arbeitslosenhilfe anfallenden Kosten nicht durch den Bund oder andere Dritte übernommen werden,
+werden sie wie folgt getragen:
+a) Der Kanton übernimmt die gesamten Aufwendungen der kantonalen
+Amtsstelle, der öffentlichen Arbeitsvermittlung, der Arbeitslosenkasse sowie des VAM;
+b) die Gemeinden übernehmen nach Massgabe ihrer Einwohnerzahl (Stand:
+31. Dezember des Vorjahres) die gesamten Aufwendungen für die Arbeitslosenhilfe.
+8
+
+845.5
+8. Abschnitt
+Schlussbestimmungen
+§ 25
+Rechtsschutz
+Das Recht zu Einsprache und Beschwerde richtet sich nach dem ATSG1).
+§ 26
+Aufhebung bisherigen Rechts
+Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
+Erlasse aufgehoben, insbesondere:
+a) Das Gesetz über eine kantonale Arbeitslosenhilfe2);
+b) der Kantonsratsbeschluss betreffend Beschäftigungsprogramm für ältere
+Langzeitarbeitslose3);
+c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Verein für Arbeitsmarktmassnahmen (VAM)4);
+d) der Kantonsratsbeschluss betreffend Mitfinanzierung von Projekten des
+Vereins für Arbeitsmarktmassnahmen (VAM)5).
+§ 27
+Änderung bisherigen Rechts
+Mit dem Inkrafttreten dieses Gesetzes wird § 9 des Gesetzes über die Organisation der Staatsverwaltung6) wie folgt geändert:
+§ 28
+Inkrafttreten
+Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar 1997 in
+Kraft.
+Vom Bund genehmigt am 4. Oktober 1996; Änderung genehmigt am
+17. Dezember 2002.
+Fassung gemäss Änderung vom 29. Aug. 2002 (GS 27, 607); in Kraft am 21. Dez. 2002.
+GS 21, 153
+3)
+GS 24, 307
+4)
+GS 24, 313
+5)
+GS 24, 315
+6)
+Die Änderung betraf das Gesetz vom 10. April 1967. Dieses ist aufgehoben durch das Organisationsgesetz
+vom 29. Okt. 1998 (GS 26, 239).
+1)
+2)
+
+9
+2. A. – 1. 1. 2007 – 0
