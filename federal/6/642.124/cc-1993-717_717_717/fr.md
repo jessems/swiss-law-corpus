@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 24 avril 2001)
+du 10 décembre 1992 (Etat le 18 décembre 2001)
 
 Le Département fédéral des finances,
 vu les articles 161 à 164 et 168 de la loi fédérale du 14 décembre 19901 sur l’impôt
@@ -31,7 +31,7 @@ Termes d’échéance
 
 fiscale. Un bordereau définitif ou provisoire est établi pour ce terme d’échéance,
 conformément à l’article 162, 1er alinéa, LIFD. Le canton peut toutefois renoncer à
-l'établissement de bordereaux provisoires d'un montant inférieur à 300 francs.3
+l’établissement de bordereaux provisoires d’un montant inférieur à 300 francs.3
 2 Sont réservés les termes spéciaux d’échéance prévus à l’article 161, 3e et 4e alinéas,
 
 LIFD.
@@ -51,27 +51,27 @@ acomptes préalables.
 2 Un intérêt rémunératoire selon l’article 4 est accordé sur les paiements par acomptes.
 3 Un intérêt moratoire n’est pas dû en cas de perception par acomptes préalables.
 
-Art. 3
-
-Intérêt moratoire
-
-1 L’intérêt commence à courir 30 jours:
-
 RO 1993 717
 1
 RS 642.11
 2
 RS 642.118
 3
-Phrase introduite par le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le 1er
-janv. 2001 (RO 2001 1057). Elle s'applique pour la première fois aux impôts de l'année
-fiscale 2001 (ch. II de ladite modification).
+Phrase introduite par le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
+1er janv. 2001 (RO 2001 1057). Elle s’applique pour la première fois aux impôts de
+l’année fiscale 2001 (ch. II de ladite modification).
 
 1
 
 642.124
 
+Art. 3
+
 Impôts
+
+Intérêt moratoire
+
+1 L’intérêt commence à courir 30 jours:
 
 a.
 
@@ -140,7 +140,7 @@ Impôt fédéral direct. Echéance et intérêts
 
 Appendice4
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2001, les pourcentages applicables à l’intérêt moratoire (art. 3, al. 2), l’intérêt rémunératoire (art. 4, al. 3) et
+Le tableau5 ci-dessous indique, pour l’année civile 2002, les pourcentages applicables à l’intérêt moratoire (art. 3, al. 2), l’intérêt rémunératoire (art. 4, al. 3) et
 l’intérêt sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
 
@@ -151,14 +151,16 @@ Intérêt rémunératoire sur paiements
 préalables (en %)
 
 Année civile6
-2001
-20007
-19998
-19989
-199710
-199611
-199512
+2002
+20017
+20008
+19999
+199810
+199711
+199612
+199513
 
+4.0
 4,5
 4,0
 4,0
@@ -167,6 +169,7 @@ Année civile6
 5,0
 5,0
 
+1.5
 2.0
 1,5
 1,5
@@ -175,9 +178,9 @@ Année civile6
 2,5
 3,5
 
-Période de taxation13
-1993/9414
-1991/9215
+Période de taxation14
+1993/9415
+1991/9216
 
 6,0
 6,5
@@ -197,18 +200,20 @@ Période de taxation13
 11
 12
 13
-
 14
+
 15
+16
 
 Introduit par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO
-2000 2862).
+selon le ch. I de l’O du DFF du 28 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3088).
 Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement et
 auxquels on a encore souvent recours.
 Les taux d’intérêts sont dorénavant fixés par année civile, la première fois pour les impôts
 de l’année 1995. Jusqu’à et y compris la période de taxation 1993/94, ils étaient
 déterminés pour les impôts des périodes de taxation concernées.
+Modification du 27 nov. 2000 (RO 2000 2862).
 Modification du 26 nov. 1999 (RO 1999 3136).
 Modification du 3 nov. 1998 (RO 1998 2724)
 Modification du 8 déc. 1997 (RO 1997 3015)
