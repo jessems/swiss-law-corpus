@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires d'huiles et de graisses comestibles ainsi que de leurs matières premières et produits semi-fabriqués"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ Ordonnance
 sur la constitution de réserves obligatoires d’huiles
 et de graisses comestibles ainsi que de leurs matières
 premières et produits semi-fabriqués
-du 6 juillet 1983 (Etat le 22 juillet 2003)
+du 6 juillet 1983 (Etat le 1er février 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi sur l’approvisionnement du pays1;2
 arrête:
-
 Art. 1
 
 Principe
@@ -28,7 +27,7 @@ Principe
 1 Aux fins d’assurer la constitution de réserves obligatoires, les marchandises men-
 
 tionnées ci-après ne peuvent être importées qu’avec une autorisation spéciale selon
-l’article 2:
+l’art. 2:
 Numéro du tarif douanier3
 
 ex 1104.3011/3039
@@ -67,8 +66,8 @@ pressage ou extraction:
 décortiquées
 – coprah
 – graines de lin
-– graines de navette ou de colza, même à faible teneur
-en acide érucique
+– graines de navette ou de colza, même à faible teneur en
+acide érucique
 – graines de tournesol, même décortiquées
 – noix et amandes de palmiste
 – graines de coton
@@ -128,7 +127,7 @@ ex 1515. 1190, 1991, 1999, 2190,
 9018, 9019, 9028, 9029, 9098,
 9099
 ex 1516.1091, 1099,
-2091, 2099
+2093, 2098
 
 2
 
@@ -138,7 +137,7 @@ Désignation de la marchandise
 
 III
 Graisses et huiles animales pour l’alimentation humaine:
-graisses de porc ( y compris le saindoux) et graisses de
+graisses de porc (y compris le saindoux) et graisses de
 volaille, autres que celles du no 0209 ou du no 1503:
 – Graisses de porc (y compris le saindoux
 – graisses de volaille
@@ -152,8 +151,8 @@ Graisses et huiles et leurs fractions, de poissons ou de
 mammifères marins, même raffinées, mais non
 chimiquement modifiées, à l’exclusion de l’huile de foie
 de morue médicinale
-Autres graisses et huiles animales et leurs fractions,
-même raffinées, mais non chimiquement modifiées
+Autres graisses et huiles animales et leurs fractions, même
+raffinées, mais non chimiquement modifiées
 IV
 Huiles et graisses végétales, brutes, épurées ou raffinées,
 mais non chimiquement modifiées, pour l’alimentation
@@ -185,8 +184,8 @@ ainsi que de leurs matières premières et produits semi-fabriqués
 
 Numéro du tarif douanier3
 
-ex 1517.1061/1099,
-9061/9099
+ex 1517.1062/1098,
+9062/9099
 
 531.215.13
 
@@ -197,18 +196,21 @@ Margarine; mélanges ou préparations alimentaires de
 graisses ou d’huiles animales ou végétales ou de fractions
 de différentes graisses ou huiles du présent chapitre,
 autres que les graisses et huiles alimentaires et leurs
-fractions du no 1516, pour l’alimentation humaine4
+fractions du no 1516, pour l’alimentation humaine.4
 
 2 La réservesuisse est compétente pour octroyer des permis d’importation.5 Il agit
 sur mandat de l’Office fédéral pour l’approvisionnement économique du pays (Office fédéral).
-3 Le Département fédéral de l’économie6 (DFE7) désigne, après entente avec le Département fédéral des finances (DFF), les marchandises qui au sens de la présente
+3 Le Département fédéral de l’économie6 (DFE7) désigne, après entente avec le Dé-
+
+partement fédéral des finances (DFF), les marchandises qui au sens de la présente
 ordonnance sont considérées comme matières premières et produits semi-fabriqués
 pour la fabrication d’huiles et de graisses comestibles.
 4 Les quantités de marchandises n’excédant pas 20 kilos brut ou 20 litres peuvent
+
 être importées sans permis.8
 5 Dans le trafic des voyageurs et le trafic frontalier, les marchandises destinées à
-l’usage personnel sont exemptées du permis.9
 
+l’usage personnel sont exemptées du permis.9
 Art. 210
 
 Procédure d’autorisation
@@ -221,9 +223,7 @@ Conditions dont dépend l’octroi des permis
 1 L’octroi de permis d’importation généraux est subordonné à la conclusion et à
 
 l’exécution d’un contrat aux termes duquel l’importateur s’engage à constituer à
-l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obligatoire de ces marchandises et à participer au renouvellement des réserves obligatoires de la Confédération.
-
-4
+l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obli4
 
 5
 6
@@ -234,9 +234,13 @@ l’intérieur du territoire douanier suisse, pour la durée du contrat, une ré
 11
 
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995 (RO 1995 1801). Mis à jour selon
-l’art. 3 ch. 1 de l’O du 25 oct. 1995 (RO 1995 4932) et le le ch. 3 de l’annexe à l’O
-du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+l’art. 3 ch. 1 de l’O du 25 oct. 1995 (RO 1995 4932), le le ch. 3 de l’annexe à l’O
+du 3 juillet 2001 (RO 2001 2091) et le ch. 1 de l'annexe à l'O du 22 déc. 2004
+sur la modification du tarif des douanes annexé à la loi sur le tarif des douanes
+ainsi que d’autres actes législatifs en relation avec l’accord du 26 octobre 2004
+entre la Suisse et la CE sur les produits agricoles transformés, en vigueur depuis le
+1er fév. 2005 (RO 2005 503).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
@@ -254,6 +258,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er
 
 Défense économique
 
+gatoire de ces marchandises et à participer au renouvellement des réserves obligatoires de la Confédération.
 2 Des permis généraux pour l’importation de faibles quantités ou de marchandises
 
 non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur
@@ -272,11 +277,11 @@ Volume et qualité des réserves obligatoires
 Après avoir consulté les milieux intéressés de l’économie, le DFE détermine:
 a.
 
-Les marchandises qui doivent être stockées;
+les marchandises qui doivent être stockées;
 
 b.
 
-Le volume et la qualité des réserves obligatoires affectées à la défense nationale économique et de celles qui sont destinées à pallier de graves pénuries,
+le volume et la qualité des réserves obligatoires affectées à la défense nationale économique et de celles qui sont destinées à pallier de graves pénuries,
 ainsi que les éléments permettant de calculer le volume des réserves obligatoires de chaque propriétaire.
 
 Art. 6
@@ -293,14 +298,14 @@ Obligation de déclarer
 
 Le propriétaire de la réserve obligatoire est tenu, conformément aux instructions du
 DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
-stocks constitués sur une base volontaire) comprenant des marchandises mentionnées à l’article premier.
+stocks constitués sur une base volontaire) comprenant des marchandises mentionnées à l’art. 1.
 
 12
 13
 
 4
 
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 Abrogé par le ch. I de l’O du 17 mai 1995 (RO 1995 1801).
 
@@ -315,6 +320,7 @@ Dispositions finales
 
 1 Le DFE et le DFF sont chargés de l’exécution.
 2 L’arrêté du Conseil fédéral du 16 juillet 196214 sur la constitution de réserves
+
 d’huiles et de graisses comestibles ainsi que des matières premières et des produits
 semi-fabriqués destinés à leur fabrication est abrogé.
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.
