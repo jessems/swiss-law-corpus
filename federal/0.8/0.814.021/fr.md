@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d'ozone (avec annexe)"
 lang: "fr"
-version: "2001-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20011119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20011119-fr-pdf-a.pdf"
+version: "2002-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20020217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20020217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 6 décembre 19882
 Instrument de ratification déposé par la Suisse le 28 décembre 1988
 Entré en vigueur pour la Suisse le 1er janvier 1989
 
-(Etat le 20 août 2002)
+(Etat le 17 août 2004)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention de Vienne pour la protection de la couche d’ozone3,
@@ -36,8 +36,9 @@ Ayant conscience des effets climatiques possibles des émissions de ces substanc
 Conscientes que les mesures visant à protéger la couche d’ozone contre le risque
 d’appauvrissement devraient être fondées sur des connaissances scientifiques pertinentes, compte tenu de considérations techniques et économiques,
 Déterminées à protéger la couche d’ozone en prenant des mesures de précaution
-pour réglementer équitablement le volume mondial total des émissions de substances qui l’appauvrissent, l’objectif final étant de les éliminer en fonction de l’évolution des connaissances scientifiques et compte tenu de considérations techniques et
-économiques,
+pour réglementer équitablement le volume mondial total des émissions de substances
+qui l’appauvrissent, l’objectif final étant de les éliminer en fonction de l’évolution
+des connaissances scientifiques et compte tenu de considérations techniques et économiques,
 Reconnaissant qu’une disposition particulière s’impose pour répondre aux besoins
 des pays en développement en ce qui concerne ces substances,
 Constatant que des mesures de précaution ont déjà été prises à l’échelon national et
@@ -46,10 +47,11 @@ Considérant qu’il importe de promouvoir une coopération internationale en ma
 de recherche et développement en sciences et techniques pour la réglementation et la
 réduction des émissions de substances qui appauvrissent la couche d’ozone, en tenant compte notamment des besoins des pays en développement,
 sont convenues de ce qui suit:
-
 RO 1989 477; FF 1988 II 922
 1
-Voir aussi l’Amendement du 29 juin 1990 (RS 0.814.021.1).
+Voir aussi les Amendement du 29 juin 1990 (RS 0.814.021.1), du 25 nov. 1992
+(RS 0.814.021.2), du 17 sept. 1997 (RS 0.814.021.3) et du 3 déc. 1999 (RS 0.814.021.4),
+en vigueur pour les rapports entre les Etats ayant ratifié ces amendements.
 2
 RO 1989 476
 3
@@ -58,7 +60,6 @@ RS 0.814.02
 1
 
 0.814.021
-
 Art. 1
 
 Protection de l’équilibre écologique
@@ -90,9 +91,8 @@ au stockage de la substance figurant à l’annexe.
 
 5.
 
-Par «production», on entend la quantité de substances réglementées
-produites, déduction faite de la quantité détruite au moyen de techniques qui
-seront approuvées par les Parties.
+Par «production», on entend la quantité de substances réglementées produites, déduction faite de la quantité détruite au moyen de techniques qui seront
+approuvées par les Parties.
 
 6.
 
@@ -118,10 +118,11 @@ Art. 2
 3. et 4.7
 5. Toute Partie dont le niveau calculé de production de 1986 pour les substances
 réglementées du Groupe I de l’annexe A était inférieur à 25 kilotonnes peut, à des
-fins de rationalisation industrielle, transférer à toute autre Partie, ou recevoir de
-toute autre Partie, l’excédent de production par rapport aux limites fixées aux paragraphes 1, 3 et 4 à condition que le total combiné des niveaux calculés de production des Parties en cause n’excède pas les limites de production fixées dans le présent article. En pareil cas, le secrétariat est avisé, au plus tard à la date du transfert,
-de tout transfert de production.
-
+fins de rationalisation industrielle, transférer à toute autre Partie, ou recevoir de toute
+autre Partie, l’excédent de production par rapport aux limites fixées aux paragraphes
+1, 3 et 4 à condition que le total combiné des niveaux calculés de production des Parties en cause n’excède pas les limites de production fixées dans le présent article. En
+pareil cas, le secrétariat est avisé, au plus tard à la date du transfert, de tout transfert
+de production.
 4
 5
 6
@@ -191,7 +192,6 @@ pour cent de la consommation totale par les Parties des substances réglementée
 3
 
 0.814.021
-
 d)
 
 Protection de l’équilibre écologique
@@ -203,7 +203,8 @@ de leur communication par le dépositaire.
 10. a) Se fondant sur les évaluations faites en application de l’article 6 du présent
 Protocole et conformément à la procédure établie à l’article 9 de la Convention, les Parties peuvent décider:
 i) si certaines substances doivent être ajoutées à toute annexe du présent
-Protocole ou en être retranchées et, le cas échéant, de quelles substances il s’agit;
+Protocole ou en être retranchées et, le cas échéant, de quelles substances
+il s’agit;
 ii) du mécanisme, de la portée et du calendrier d’application des mesures
 de réglementation qui devraient toucher ces substances;
 b)
@@ -235,7 +236,6 @@ substances courra du 1er janvier au 31 décembre de chaque année.
 pendant chaque période de douze mois, chacune des Parties veille à ce que son niveau calculé de consommation des substances réglementées du Groupe I de l’annexe
 A n’excède pas annuellement vingt-cinq pour cent de son niveau calculé de consommation de 1986. Chaque Partie produisant une ou plusieurs de ces substances
 veille, pendant les mêmes périodes, à ce que son niveau calculé de production de ces
-substances n’excède pas annuellement vingt-cinq pour cent de son niveau calculé de
 8
 
 4
@@ -247,6 +247,7 @@ Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
 0.814.021
 
+substances n’excède pas annuellement vingt-cinq pour cent de son niveau calculé de
 production de 1986. Toutefois, pour répondre aux besoins intérieurs fondamentaux
 des Parties visées au paragraphe 1 de l’article 5, son niveau calculé de production
 peut excéder cette limite d’un maximum de dix pour cent de son niveau calculé de
@@ -271,8 +272,8 @@ pas son niveau de production de 1986. Toutefois, pour répondre aux besoins int�
 calculé de production peut excéder cette limite d’un maximum de 10 pour cent de
 son niveau calculé de production de 1986.
 2. Pendant la période de douze mois commençant le 1er janvier 1994 et, ensuite,
-pendant chaque période de douze mois, chacune des Parties veille à ce que son niveau calculé de consommation des substances réglementées du Groupe II de l’annexe A soit réduit à zéro. Chaque Partie produisant une ou plusieurs de ces substances veille, pendant ces mêmes périodes, à ce que son niveau calculé de production
-de ces substances soit réduit à zéro. Toutefois, pour répondre aux besoins intérieurs
+pendant chaque période de douze mois, chacune des Parties veille à ce que son niveau calculé de consommation des substances réglementées du Groupe II de l’annexe A soit réduit à zéro. Chaque Partie produisant une ou plusieurs de ces substances veille, pendant ces mêmes périodes, à ce que son niveau calculé de production de
+ces substances soit réduit à zéro. Toutefois, pour répondre aux besoins intérieurs
 fondamentaux des Parties visées au paragraphe 1 de l’article 5, son niveau calculé de
 production peut excéder cette limite d’un maximum de quinze pour cent de son niveau calculé de production de 1986. Le présent paragraphe s’appliquera sauf si les
 9
@@ -337,8 +338,8 @@ des substances réglementées, conformément aux procédures spécifiées à l�
 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur
 de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au
 présent Protocole.
-4. Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
-Protocole, les Parties décident de la possibilité d’interdire ou de limiter les importa13
+
+13
 14
 
 6
@@ -351,11 +352,13 @@ Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
 0.814.021
 
-tions, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à
+4. Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
+Protocole, les Parties décident de la possibilité d’interdire ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à
 l’aide de substances réglementées, mais qui ne contiennent pas de ces substances. Si
-cette possibilité est reconnue, les Parties établissent dans une annexe une liste desdits produits, en suivant les procédures de l’article 10 de la Convention. Les Parties
-qui ne s’y sont pas opposées, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe,
-l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
+cette possibilité est reconnue, les Parties établissent dans une annexe une liste desdits
+produits, en suivant les procédures de l’article 10 de la Convention. Les Parties qui
+ne s’y sont pas opposées, conformément à ces procédures, interdisent ou limitent,
+dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
 5. Chacune des Parties décourage l’exportation de techniques de production ou
 d’utilisation de substances réglementées vers tout Etat non Partie au présent Protocole.
 6. Chacune des Parties s’abstient de fournir subventions, aide, crédits, garanties ou
@@ -373,15 +376,13 @@ Situation particulière des pays en développement
 1. Pour pouvoir répondre à ses besoins intérieurs fondamentaux, toute Partie qui est
 un pays en développement et dont le niveau calculé annuel de consommation des
 substances réglementées est inférieur à 0,3 kg par habitant à la date d’entrée en vigueur du Protocole en ce qui la concerne, ou à toute date ultérieure dans les dix ans
-suivant la date d’entrée en vigueur du Protocole, est autorisée à surseoir de dix ans,
-à compter de l’année spécifiée dans les paragraphes 1 à 4 de l’article 2, à l’observation des mesures de réglementation qui y sont énoncées. Toutefois, son niveau
-annuel calculé de consommation ne doit pas excéder 0,3 kg par habitant. Ladite Partie est autorisée à utiliser soit la moyenne de son niveau calculé annuel de consommation pour la période de 1995 à 1997 inclusivement, soit un niveau calculé de consommation de 0,3 kg par habitant, si ce dernier chiffre est le moins élevé des deux,
-comme base pour l’observation des mesures de réglementation.
-2. Les Parties s’engagent à faciliter aux Parties qui sont des pays en développement
-l’accès à des substances et à des techniques de substitution non nuisibles à
-l’environnement, et à les aider à utiliser au plus vite ces substances et techniques.
-3. Les Parties s’engagent à faciliter, par voies bilatérales ou multilatérales, l’octroi
-de subventions, d’aide, de crédits, de garanties ou de programmes d’assurance aux
+suivant la date d’entrée en vigueur du Protocole, est autorisée à surseoir de dix ans, à
+compter de l’année spécifiée dans les paragraphes 1 à 4 de l’article 2, à l’observation
+des mesures de réglementation qui y sont énoncées. Toutefois, son niveau annuel
+calculé de consommation ne doit pas excéder 0,3 kg par habitant. Ladite Partie est
+autorisée à utiliser soit la moyenne de son niveau calculé annuel de consommation
+pour la période de 1995 à 1997 inclusivement, soit un niveau calculé de consommation de 0,3 kg par habitant, si ce dernier chiffre est le moins élevé des deux, comme
+base pour l’observation des mesures de réglementation.
 
 7
 
@@ -389,6 +390,10 @@ de subventions, d’aide, de crédits, de garanties ou de programmes d’assuran
 
 Protection de l’équilibre écologique
 
+2. Les Parties s’engagent à faciliter aux Parties qui sont des pays en développement
+l’accès à des substances et à des techniques de substitution non nuisibles à l’environnement, et à les aider à utiliser au plus vite ces substances et techniques.
+3. Les Parties s’engagent à faciliter, par voies bilatérales ou multilatérales, l’octroi
+de subventions, d’aide, de crédits, de garanties ou de programmes d’assurance aux
 Parties qui sont des pays en développement afin qu’elles puissent recourir à d’autres
 techniques et à des produits de substitution.
 Art. 6
@@ -408,12 +413,13 @@ Communication des données
 
 1. Chaque Partie communique au secrétariat, dans un délai de trois mois à compter
 de la date à laquelle elle a adhéré au Protocole, des données statistiques concernant
-sa production, ses importations et ses exportations de chacune des substances réglementées pour l’année 1986, ou les meilleures estimations possibles lorsque les
-données proprement dites font défaut.
-2. Chaque Partie communique au secrétariat des données statistiques sur sa production annuelle (les quantités détruites par des techniques qui seront approuvées par
-les Parties faisant l’objet de données distinctes), ses importations et ses exportations
-de ces substances à des destinations respectivement Parties et non Parties pour l’année au cours de laquelle elle est devenue Partie et pour chacune des années suivantes. Elle communique ces données dans un délai maximal de neuf mois suivant la fin
-de l’année à laquelle se rapportent les données.
+sa production, ses importations et ses exportations de chacune des substances réglementées pour l’année 1986, ou les meilleures estimations possibles lorsque les données proprement dites font défaut.
+2. Chaque Partie communique au secrétariat des données statistiques sur sa production annuelle (les quantités détruites par des techniques qui seront approuvées par les
+Parties faisant l’objet de données distinctes), ses importations et ses exportations de
+ces substances à des destinations respectivement Parties et non Parties pour l’année
+au cours de laquelle elle est devenue Partie et pour chacune des années suivantes.
+Elle communique ces données dans un délai maximal de neuf mois suivant la fin de
+l’année à laquelle se rapportent les données.
 Art. 8
 
 Non-conformité
@@ -430,17 +436,17 @@ de renseignements
 pratiques et compte tenu en particulier des besoins des pays en développement, pour
 promouvoir, directement et par l’intermédiaire des organismes internationaux compétents, des activités de recherche-développement et l’échange de renseignements
 sur:
-a)
-
 8
-
-les techniques les plus propres à améliorer le confinement, la récupération, le
-recyclage ou la destruction des substances réglementées ou à réduire par
-d’autres moyens les émissions de ces substances;
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
 0.814.021
+
+a)
+
+les techniques les plus propres à améliorer le confinement, la récupération, le
+recyclage ou la destruction des substances réglementées ou à réduire par
+d’autres moyens les émissions de ces substances;
 
 b)
 
@@ -484,16 +490,17 @@ Parties tiennent des réunions extraordinaires à tout autre moment où une réu
 Parties le juge nécessaire ou à la demande écrite de l’une quelconque d’entre elles,
 sous réserve que la demande reçoive l’appui d’un tiers au moins des Parties dans les
 six mois qui suivent la date à laquelle elle leur est communiquée par le secrétariat.
-3. A leur première réunion, les Parties:
-a)
-
-adoptent par consensus le règlement intérieur de leurs réunions;
 
 9
 
 0.814.021
 
 Protection de l’équilibre écologique
+
+3. A leur première réunion, les Parties:
+a)
+
+adoptent par consensus le règlement intérieur de leurs réunions;
 
 b)
 
@@ -539,8 +546,8 @@ examiner les demandes d’assistance technique présentées en vertu du paragrap
 
 f)
 
-examiner les rapports établis par le secrétariat en application de l’alinéa c)
-de l’article 12;
+examiner les rapports établis par le secrétariat en application de l’alinéa c) de
+l’article 12;
 
 g)
 
@@ -550,8 +557,8 @@ g)
 h)
 
 examiner et adopter, selon les besoins, des propositions d’amendement du
-présent Protocole ou de l’une quelconque de ses annexes ou d’addition
-d’une nouvelle annexe;
+présent Protocole ou de l’une quelconque de ses annexes ou d’addition d’une
+nouvelle annexe;
 
 i)
 
@@ -564,21 +571,19 @@ pour atteindre les objectifs du présent Protocole.
 
 5. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat qui n’est pas Partie au présent
 Protocole, peuvent se faire représenter par des observateurs aux réunions des Parties.
-Tout organisme ou institution national ou international, gouvernemental ou non
-gouvernemental, qualifié dans les domaines liés à la protection de la couche
-d’ozone, qui a informé le secrétariat de son désir de se faire représenter en qualité
-d’observateur à une réunion des Parties, peut être admis à y prendre part sauf si un
-tiers au moins des Parties présentes s’y oppose. L’admission et la participation des
-observateurs sont subordonnées au respect du règlement intérieur adopté par les
-Parties.
+Tout organisme ou institution national ou international, gouvernemental ou non gouvernemental, qualifié dans les domaines liés à la protection de la couche d’ozone,
+qui a informé le secrétariat de son désir de se faire représenter en qualité
 
 10
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
-Art. 12
-
 0.814.021
+
+d’observateur à une réunion des Parties, peut être admis à y prendre part sauf si un
+tiers au moins des Parties présentes s’y oppose. L’admission et la participation des
+observateurs sont subordonnées au respect du règlement intérieur adopté par les Parties.
+Art. 12
 
 Secrétariat
 
@@ -633,37 +638,36 @@ Art. 15
 Signature
 
 Le présent Protocole est ouvert à la signature des Etats et des organisations régionales d’intégration économique, à Montréal, le 16 septembre 1987, à Ottawa, du 17
-septembre 1987 au 16 janvier 1988 et au siège de l’Organisation des Nations Unies
-à New York, du 17 janvier 1988 au 15 septembre 1988.
+septembre 1987 au 16 janvier 1988 et au siège de l’Organisation des Nations Unies à
+New York, du 17 janvier 1988 au 15 septembre 1988.
+
+11
+
+0.814.021
 Art. 16
+
+Protection de l’équilibre écologique
 
 Entrée en vigueur
 
 1. Le présent Protocole entre en vigueur le 1er janvier 1989, sous réserve du dépôt à
 cette date d’au moins onze instruments de ratification, d’acceptation ou d’approbation du Protocole ou d’adhésion au Protocole par des Etats ou des organisations régionales d’intégration économique dont la consommation de substances réglementées représente au moins les deux tiers de la consommation mondiale estimée de
-1986 et à condition que les dispositions du paragraphe 1 de l’article 17 de la Con11
-
-0.814.021
-
-Protection de l’équilibre écologique
-
-vention aient été respectées. Si, à cette date, ces conditions n’ont pas été respectées,
+1986 et à condition que les dispositions du paragraphe 1 de l’article 17 de la Convention aient été respectées. Si, à cette date, ces conditions n’ont pas été respectées,
 le présent Protocole entre en vigueur le quatre-vingt-dixième jour suivant la date à
 laquelle ces conditions ont été respectées.
 2. Aux fins du paragraphe 1, aucun des instruments déposés par une organisation
 régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
-3. Postérieurement à l’entrée en vigueur du présent Protocole, tout Etat ou toute
-organisation régionale d’intégration économique devient Partie au présent Protocole
-le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+3. Postérieurement à l’entrée en vigueur du présent Protocole, tout Etat ou toute organisation régionale d’intégration économique devient Partie au présent Protocole le
+quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 Art. 17
 
 Parties adhérant après l’entrée en vigueur
 
 Sous réserve des dispositions de l’article 5, tout Etat ou organisation régionale d’intégration économique qui devient Partie au présent Protocole après la date de son
 entrée en vigueur assume immédiatement la totalité de ses obligations aux termes
-des dispositions de l’article 2 et de l’article 4 qui s’appliquent à ce moment aux
-Etats et aux organisations régionales d’intégration économique qui sont devenus
-Parties à la date d’entrée en vigueur du Protocole.
+des dispositions de l’article 2 et de l’article 4 qui s’appliquent à ce moment aux Etats
+et aux organisations régionales d’intégration économique qui sont devenus Parties à
+la date d’entrée en vigueur du Protocole.
 Art. 18
 
 Réserves
@@ -676,25 +680,23 @@ Dénonciation
 Aux fins du présent Protocole, les dispositions de l’article 19 de la Convention, qui
 vise sa dénonciation, s’appliquent à toutes les Parties, sauf à celles qui sont visées au
 paragraphe 1 de l’article 5. Ces dernières peuvent dénoncer le présent Protocole, par
-notification écrite donnée au dépositaire, à l’expiration d’un délai de quatre ans
-après avoir accepté les obligations spécifiées aux paragraphes 1 à 4 de l’article 2.
-Toute dénonciation prend effet à l’expiration d’un délai d’un an suivant la date de sa
-réception par le dépositaire ou à toute date ultérieure qui peut être spécifiée dans la
-notification de dénonciation.
-Art. 20
-
-Textes faisant foi
-
-L’original du présent Protocole, dont les textes en langues anglaise, arabe, chinoise,
-espagnole, française et russe font également foi, est déposé auprès du Secrétaire général de l’Organisation des Nations Unies.
+notification écrite donnée au dépositaire, à l’expiration d’un délai de quatre ans après
+avoir accepté les obligations spécifiées aux paragraphes 1 à 4 de l’article 2. Toute
+dénonciation prend effet à l’expiration d’un délai d’un an suivant la date de sa réception par le dépositaire ou à toute date ultérieure qui peut être spécifiée dans la notification de dénonciation.
 
 12
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
+Art. 20
+
 0.814.021
 
-En foi de quoi les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
+Textes faisant foi
+
+L’original du présent Protocole, dont les textes en langues anglaise, arabe, chinoise,
+espagnole, française et russe font également foi, est déposé auprès du Secrétaire général de l’Organisation des Nations Unies.
+En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
 Fait à Montréal, le seize septembre mil neuf cent quatre-vingt-sept.
 (Suivent les signatures)
 
@@ -758,7 +760,6 @@ Mise à jour, en vigueur depuis le 5 mai 1989 (RO 1989 2131).
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
 0.814.021
-
 Annexes B et C16
 
 16
@@ -791,7 +792,7 @@ l’équipement soit ou non incorporé au véhicule).
 
 2.
 
-Appareils de réfrigération et climatiseurs/pompes à chaleur à usage domestique et commercial19**:
+Appareils de réfrigération et climatiseurs/pompes à chaleur à usage domestique et commercial19:
 Réfrigérateurs
 Congélateurs
 Déshumidificateurs
@@ -825,12 +826,13 @@ comme réfrigérant et/ou isolant du produit.
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
-Champ d’application de l’accord le 19 novembre 2001
+Champ d’application du protocole le 24 mai 2004
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Albanie
@@ -1043,7 +1045,6 @@ Entrée en vigueur
 1995
 1989
 1995
-
 17
 
 0.814.021
@@ -1054,9 +1055,11 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Congo (Kinshasa)
+Cook, Iles
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -1085,6 +1088,7 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -1098,10 +1102,9 @@ Israël
 Italie
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
 
 30 novembre
+22 décembre
 24 janvier
 27 février
 30 juillet
@@ -1130,6 +1133,7 @@ Kazakhstan
 31 mars
 7 novembre
 25 juin
+12 novembre
 12 août
 29 mars
 14 octobre
@@ -1143,14 +1147,13 @@ Kazakhstan
 16 décembre
 31 mars
 30 septembre
-31 mai
-26 août
 
 18
 
 Entrée en vigueur
 
 1994 A
+2003 A
 1995 A
 1992 A
 1991 A
@@ -1179,6 +1182,7 @@ Entrée en vigueur
 1993 A
 1989 A
 1992 A
+2002 A
 1993 A
 2000 A
 1993 A
@@ -1192,10 +1196,9 @@ Entrée en vigueur
 1988
 1993 A
 1988
-1989 A
-1998 A
 
 28 février
+21 mars
 24 avril
 27 mai
 28 octobre
@@ -1224,6 +1227,7 @@ Entrée en vigueur
 29 juin
 5 février
 23 septembre
+10 février
 10 novembre
 27 juin
 12 janvier
@@ -1237,10 +1241,9 @@ Entrée en vigueur
 1er janvier
 29 juin
 1er janvier
-29 août
-24 novembre
 
 1995
+2004
 1995
 1992
 1991
@@ -1269,6 +1272,7 @@ Entrée en vigueur
 1993
 1990
 1992
+2003
 1993
 2000
 1994
@@ -1282,8 +1286,8 @@ Entrée en vigueur
 1989
 1993
 1989
-1989
-1998
+
+0.814.021
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
@@ -1291,8 +1295,11 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -1330,14 +1337,14 @@ Népal
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Oman
 Ouganda
-Ouzbékistan
-Pakistan
-Palaos
 
+31 mai
+26 août
 9 novembre
 31 mai
 7 janvier
@@ -1375,18 +1382,16 @@ Palaos
 5 mars
 9 octobre
 31 octobre
+22 décembre
 24 juin
 21 juillet
 30 juin
 15 septembre
-18 mai
-18 décembre
-29 mai
-
-0.814.021
 
 Entrée en vigueur
 
+1989 A
+1998 A
 1988
 2000 A
 1993 A
@@ -1424,14 +1429,14 @@ Entrée en vigueur
 1993 A
 1992 A
 1988 A
+2003 A
 1988
 1988
 1999 A
 1988
-1993 A
-1992 A
-2001 A
 
+29 août
+24 novembre
 7 février
 29 août
 7 avril
@@ -1469,14 +1474,14 @@ Entrée en vigueur
 3 juin
 7 janvier
 29 janvier
+21 mars
 1er janvier
 1er janvier
 28 septembre
 1er janvier
-16 août
-18 mars
-27 août
 
+1989
+1998
 1989
 2000
 1993
@@ -1514,107 +1519,95 @@ Entrée en vigueur
 1993
 1993
 1989
+2004
 1989
 1989
 1999
 1989
-1993
-1993
-2001
 19
 
 0.814.021
 
-Etats parties
-
 Protection de l’équilibre écologique
+
+Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Ouzbékistan
+Pakistan
+Palau
 Panama
-3 mars
 Papouasie-Nouvelle-Guinée
-27 octobre
 Paraguay
-3 décembre
-16 décembre
-Pays-Bas*
-16 décembre
-Antilles néerlandaises*
-16 décembre
-Aruba*
+Pays-Bas
+Antilles néerlandaises
+Aruba
 Pérou
-31 mars
 Philippines
-17 juillet
 Pologne
-13 juillet
 Portugal
-17 octobre
 Qatar
-22 janvier
 République centrafricaine
-29 mars
 République dominicaine
-18 mai
 République tchèque
-30 septembre
 Roumanie
-27 janvier
 Royaume Uni
-16 décembre
 Anguilla
-16 décembre
 Bermudes
-16 décembre
 Gibraltar
-16 décembre
 Guernesey
-30 août
 Géorgie du Sud et Iles
 Sandwich du Sud
-16 décembre
 Ile de Man
-16 décembre
 Iles Cayman
-16 décembre
 Iles Falkland
-16 décembre
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
-16 décembre
 Iles Turques et Caïques
-16 décembre
 Iles Vierges britanniques
-16 décembre
 Jersey
-16 décembre
 Montserrat
-16 décembre
 Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)
-16 décembre
-Territoire antarctique britannique
-16 décembre
+Territoire antarctique
+britannique
 Territoire britannique de
 l'Océan Indien
-16 décembre
 Russie
-10 novembre
 Rwanda
-11 octobre
 Saint-Kitts-et-Nevis
-10 août
-Sainte-Lucie
-28 juillet
-Saint-Vincent-et-les Grenadines
-2 décembre
-20
 
-Entrée en vigueur
+18 mai
+18 décembre
+29 mai
+3 mars
+27 octobre
+3 décembre
+16 décembre
+16 décembre
+16 décembre
+31 mars
+17 juillet
+13 juillet
+17 octobre
+22 janvier
+29 mars
+18 mai
+30 septembre
+27 janvier
+16 décembre
+16 décembre
+16 décembre
+16 décembre
+30 août
 
+1993 A
+1992 A
+2001 A
 1989
 1992 A
 1992 A
@@ -1636,6 +1629,9 @@ Entrée en vigueur
 1988
 1990
 
+16 août
+18 mars
+27 août
 1er juin
 25 janvier
 3 mars
@@ -1657,6 +1653,9 @@ Entrée en vigueur
 1er janvier
 30 août
 
+1993
+1993
+2001
 1989
 1993
 1993
@@ -1678,6 +1677,11 @@ Entrée en vigueur
 1989
 1990
 
+16 décembre
+16 décembre
+16 décembre
+16 décembre
+
 1988
 1988
 1988
@@ -1693,6 +1697,12 @@ Entrée en vigueur
 1989
 1989
 
+16 décembre
+16 décembre
+16 décembre
+16 décembre
+16 décembre
+
 1988
 1988
 1988
@@ -1711,41 +1721,47 @@ Entrée en vigueur
 1989
 1989
 
-1988
-
-1er janvier
-
-1989
+16 décembre
 
 1988
 
 1er janvier
 
 1989
+
+16 décembre
+
+1988
+
+1er janvier
+
+1989
+
+16 décembre
+10 novembre
+11 octobre
+10 août
 
 1988
 1988
 2001 A
 1992 A
-1993 A
 
 1er janvier
 1er janvier
 9 janvier
 8 novembre
-26 octobre
 
 1989
 1989
 2002
 1992
-1993
 
-1996 A
+20
 
-2 mars
+Entrée en vigueur
 
-1997
+0.814.021
 
 Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
 
@@ -1753,12 +1769,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Sainte-Lucie
+Saint-Vincent-et-les
+Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie et Monténégro
 Seychelles
 Sierra Leone
 Singapour
@@ -1788,14 +1809,23 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Yougoslavie
 Zambie
 Zimbabwe
 
+28 juillet
+
+1993 A
+
+26 octobre
+
+1993
+
+2 décembre
 17 juin
 21 décembre
 19 novembre
 6 mai
+12 mars
 6 janvier
 29 août
 5 janvier
@@ -1825,20 +1855,15 @@ Zimbabwe
 6 février
 26 janvier
 21 février
-12 mars
 24 janvier
 3 novembre
 
-*
-
-0.814.021
-
-Entrée en vigueur
-
+1996 A
 1993 A
 1992 A
 2001 A
 1993
+2001 S
 1993 A
 2001 A
 1989 A
@@ -1868,14 +1893,15 @@ Entrée en vigueur
 1989
 1994 A
 1996 A
-2001 S
 1990 A
 1992 A
 
+2 mars
 15 septembre
 21 mars
 17 février
 4 août
+27 avril
 6 avril
 27 novembre
 5 avril
@@ -1905,14 +1931,15 @@ Entrée en vigueur
 7 mai
 26 avril
 21 mai
-27 avril
 24 avril
 1er février
 
+1997
 1993
 1993
 2002
 1993
+1992
 1993
 2001
 1989
@@ -1942,9 +1969,12 @@ Entrée en vigueur
 1989
 1994
 1996
-1992
 1990
 1993
+
+*
+
+Entrée en vigueur
 
 Réserves et déclarations, voir ci-après.
 
@@ -1957,11 +1987,10 @@ Protection de l’équilibre écologique
 Déclarations
 Chine
 Du 15 mai 1987 au 30 juin 1997, le Protocole de Montréal était applicable à Hong
-Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A
-partir du 1er juillet 1997, Hong Kong est devenue une Région administrative
-spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration
-chinoise du 6 juin 1997, le Protocole est également applicable à la RAS Hong Kong
-à partir du 1er juillet 1997.
+Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
+(RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6
+juin 1997, le Protocole est également applicable à la RAS Hong Kong à partir du 1er
+juillet 1997.
 Les dispositions de l'art. 5 du Protocole de Montréal ne s'appliquent pas à la RAS
 Hong Kong.
 Du 15 février 1994 au 19 décembre 1999, le Protocole de Montréal était applicable à
@@ -1972,12 +2001,9 @@ la République populaire de Chine. En vertu de la déclaration chinoise du 19 oc
 1999.
 Les dispositions de l'art. 5 du Protocole de Montréal ne s'appliquent pas à la RAS
 Macao.
-Pays-Bas
-Le protocole est applicable au Royaume en Europe, aux Antilles néerlandaises et à
-Aruba.
 Communauté économique européenne
-Compte tenu des procédures habituelles de la Communauté européenne, la participation financière de la Communauté à la Convention de Vienne pour la protection
-de la couche d'ozone et au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone ne peut entraîner pour la Communauté des dépenses autres que celles relatives aux frais administratifs, ces dépenses ne pouvant dépasser
+Compte tenu des procédures habituelles de la Communauté européenne, la participation financière de la Communauté à la Convention de Vienne pour la protection de
+la couche d'ozone et au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone ne peut entraîner pour la Communauté des dépenses autres que celles relatives aux frais administratifs, ces dépenses ne pouvant dépasser
 2,5 pour cent du total des frais administratifs.
 
 22
