@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Ausführungsbestimmungen vom 7. Juni 1999 zur Eisenbahn-Netzzugangsverordnung (AB-NZV)"
 short: "AB-NZV"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/19990101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-19990101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Eisenbahn-Netzzugangsverordung
 742.122.4
 
 (AB-NZV)
-vom 7. Juni 1999 (Stand am 25. April 2000)
+vom 7. Juni 1999 (Stand am 29. Januar 2002)
 
 Das Bundesamt für Verkehr (Bundesamt),
 gestützt auf die Artikel 10 und 19 der Eisenbahn-Netzzugangsverordnung
@@ -32,50 +32,61 @@ Mindestpreis
 a.
 
 dem Anteil für den Energieverbrauch, berechnet wie folgt:
-1. 13 Rp./kWh für den Bezug ab Fahrdraht,
-2. 0,3 Rp./Btkm für Züge mit thermischer Traktion auf elektrifizierten
-Strecken, ausgenommen Versuchsfahrten, Fahrten mit historischen
-Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
+1. 11 Rp./kWh für den Bezug ab Fahrdraht zwischen 6 Uhr und 22 Uhr
+(Hochtarif),
+2. 7 Rp./kWh für den Bezug ab Fahrdraht zwischen 22 Uhr und 6 Uhr
+(Niedertarif),
+3. 0,3 Rp./Bruttotonnenkilometer (Btkm) für Züge mit thermischer Traktion auf elektrifizierten Strecken, ausgenommen Versuchsfahrten,
+Fahrten mit historischen Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
 
 b.
 
 dem Anteil für den leistungsabhängigen Unterhalt, berechnet wie folgt:
 1. 0,2 Rp./Btkm für Bahnen mit leichtem Oberbau,
-2. 0,3 Rp./Btkm für alle anderen Bahnen;
+2. 0,25 Rp./Btkm für alle anderen Bahnen;
 
 c.
 
-dem Anteil Personalkosten für den Fahrdienst, der 40 Rp./Zkm beträgt und
-für Strecken im Strassenbahnbetrieb (Fahrt auf Sicht) entfällt;
+dem Anteil Personalkosten für den Fahrdienst, der 40 Rp./Zugskilometer
+(Zkm) beträgt und für Strecken im Strassenbahnbetrieb (Fahrt auf Sicht)
+entfällt;
 
 d.
 
-dem Anteil Kosten je Ankunft und Abfahrt in Knotenbahnhöfen, berechnet
-wie folgt:
+dem Anteil Kosten für jede Ankunft und jede Abfahrt in Knotenbahnhöfen,
+berechnet wie folgt:
 1. Fr. 5.00 in grossen Knotenbahnhöfen,
-2. Fr. 3.00 in den übrigen Knotenbahnhöfen.
+2. Fr. 3.00 in den übrigen Knotenbahnhöfen.2
 
 2 Das Bundesamt bewilligt den Gleichstrombahnen einen abweichenden Energie-
 
 preis, wenn die abweichenden Kosten nachgewiesen werden.
-3 Der Energieverbrauch wird durch die Netzbenutzerin gemessen. Sie muss die
+3 Der
 
-Kalibrierung und Überwachung der Messeinrichtung auf ihren Fahrzeugen und die
-korrekte Messwertablesung und -aufzeichnung in nachweisbarer Form gewährleisten. Für Züge, die in gleicher Zusammensetzung zu gleichen Fahrzeiten wiederholt
-geführt werden, können Referenzmessungen im Normalbetrieb durchgeführt werden. Unterbleibt eine Messung, legt die Infrastrukturbetreiberin den Verbrauch fest.
+Energieverbrauch wird durch die Netzbenutzerin gemessen. Sie muss die
+Kalibrierung und Überwachung der Messeinrichtungen auf ihren Fahrzeugen, die
 
 AS 2000 1037
 SR 742.122
+Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
+Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
 
 1
+2
 
 1
 
 742.122.4
 
-Art. 2
-
 Eisenbahnen
+
+korrekte Messwertaufzeichnung und -ablesung sowie die Aufteilung der Messwerte
+auf Hoch- und Niedertarifzeiten in nachweisbarer Form gewährleisten. Für Züge, die
+in gleicher Zusammensetzung zu gleichen Fahrzeiten wiederholt geführt werden,
+können Referenzmessungen im Normalbetrieb durchgeführt werden. Unterbleibt
+eine Messung, so legt die Infrastrukturbetreiberin die Verbrauchssätze je Zugskategorie bezogen auf die Btkm fest. Sie kann einen einheitlichen Satz je Zugskategorie
+und Netzbenutzerin festlegen, der die Verteilung auf die Hoch- und Niedertarifzeiten berücksichtigt.3
+Art. 2
 
 Knotenbahnhöfe
 
@@ -111,6 +122,7 @@ angeboten werden, sind in Anhang 2 aufgeführt.
 
 Die Betriebszeit für die Zusatzleistung Rangieren in Rangierbahnhöfen ist
 12.00 bis 04.00 Uhr. In den Grenzrangierbahnhöfen wird die Zusatzleistung Rangieren im 24-Stunden-Betrieb angeboten.
+
 3 Als übliche Betriebszeit einer Strecke gilt die Zeitspanne zwischen dem ersten und
 
 dem letzten in der offiziellen Fahrplanpublikation verzeichneten Reisezug. Von
@@ -123,6 +135,10 @@ Publikation
 
 1 Die nach Artikel 10 Absatz 1 Buchstabe d NZV vorgeschriebenen Publikationen:
 
+3
+
+2
+
 a.
 
 können am Sitz der Unternehmung eingesehen werden;
@@ -131,16 +147,30 @@ b.
 
 liegen beim Bundesamt öffentlich auf; und
 
+Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
+Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
+
+Ausführungsbestimmungen zur Netzzugangsverordung
+
 c.
+
+742.122.4
 
 sind den Interessenten auf Verlangen von der Unternehmung zuzustellen
 oder auf einer Internet-Homepage zur Verfügung zu stellen.
 
 2 Die Homepage-Adressen sind dem Bundesamt mitzuteilen, welches sie als Links
+
 auf seiner Homepage aufführt.
 3 Für die von den Infrastrukturbetreiberinnen festzulegenden Preise sind die Berech-
 
 nungsgrundlagen bekanntzugeben.
+Art. 4a4
+
+Übergangsbestimmungen zur Änderung vom 9. Oktober 2001
+
+Die Änderungen vom 9. Oktober 2001 gelten ab 1. Januar 2002, für nach Artikel 6
+der Abgeltungsverordnung vom 18. Dezember 19955 bestellte Leistungen des Personenverkehrs ab 1. Januar 2003.
 Art. 5
 
 Inkrafttreten
@@ -148,11 +178,18 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 1999 in
 Kraft.
 
-2
+4
+5
 
-Ausführungsbestimmungen zur Netzzugangsverordung
+Eingefügt durch. Ziff. I der V des BAV vom 9. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS
+2002 196).
+SR 742.101.1
+
+3
 
 742.122.4
+
+Eisenbahnen
 
 Anhang 1
 (Art. 2 Abs.3)
@@ -222,6 +259,8 @@ Morges (N)
 Payerne
 Pfäffikon SZ
 
+4
+
 Pratteln
 Rapperswil
 Renens
@@ -253,11 +292,9 @@ Interlaken Ost (S)
 Luzern (S)
 Samedan (S)
 
-3
-
 742.122.4
 
-Eisenbahnen
+Ausführungsbestimmungen zur Netzzugangsverordung
 
 Anhang 2
 (Art. 3 Abs. 1)
@@ -271,26 +308,26 @@ RB Limmattal (einschliesslich Rangieranlage Zürich Mülligen)
 Olten RB (einschliesslich Rangieranlagen in Olten Hammer und Däniken)
 Rotkreuz
 
-4
-
-Ausführungsbestimmungen zur Netzzugangsverordung
-
-742.122.4
-
-Anhang 3
-(Art. 3 Abs. 3)
-Ein 24-Stunden-Betrieb gilt für die Strecken:
-La Plaine (Grenze)–Lausanne Triage–Biel/Bienne–Olten–Othmarsingen–Heitersberg–RB Limmattal
-Lausanne Triage–Bern
-Vallorbe (Grenze)–Lausanne–Brig–Iselle (Grenze)
-Basel (Grenze)–Olten–Bern–Thun–Brig
-Basel (Grenze)–Bözberg–Othmarsingen–Rotkreuz–Giubiasco–Chiasso (Grenze)
-Giubiasco–Pino (Grenze)
-
 5
 
 742.122.4
 
+Eisenbahnen
+
+Anhang 36
+(Art. 3 Abs. 3)
+Ein 24-Stunden-Betrieb gilt für die Strecken:
+La Plaine (Grenze) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
+Heitersberg – RB Limmattal – Winterthur – Frauenfeld – Rorschach – Chur
+Lausanne Triage – Bern
+Vallorbe (Grenze) – Lausanne – Brig – Iselle (Grenze)
+Basel (Grenze) – Olten – Bern – Thun – Brig
+Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (Grenze)
+Giubiasco – Pino (Grenze)
+
 6
 
-Eisenbahnen
+6
+
+Fassung gemäss Ziff. II der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
+Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).

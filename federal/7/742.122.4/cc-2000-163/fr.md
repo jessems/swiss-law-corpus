@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Dispositions d'exécution du 7 juin 1999 de l'ordonnance sur l'accès au réseau ferroviaire (DE-OARF)"
 short: "DE-OARF"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-19990101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,33 +16,34 @@ de l’ordonnance sur l’accès au réseau ferroviaire
 742.122.4
 
 (DE-OARF)
-du 7 juin 1999 (Etat le 25 avril 2000)
+du 7 juin 1999 (Etat le 29 janvier 2002)
 
-L’office fédéral des transports (office fédéral),
+L’Office fédéral des transports (office fédéral),
 vu les art. 10 et 19 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire (OARF)1,
 arrête:
 
 Art. 1
-1
 
 Prix minimal
 
-Le prix minimal se compose de:
+1 Le prix minimal se compose de:
+
 a.
 
 la part relative à la consommation d’énergie, calculée comme suit:
-1. 13 ct./kWh pour le prix de l’énergie au fil de contact,
-2. 0.3 ct. par tbkm pour les trains à traction thermique circulant sur des
-tronçons électrifiés, à l’exception des courses d’essai, des courses avec
-des véhicules historiques et des trains de service des gestionnaires de
-l’infrastructure ;
+1. 11 ct./kWh pour le prix de l’énergie au fil de contact entre 6 heures et
+22 heures (tarif diurne),
+2. 7 ct./kWh pour le prix de l’énergie au fil de contact entre 22 heures et
+6 heures (tarif nocturne),
+3. 0,3 ct. par tonne brute-kilomètre (tbkm) pour les trains à traction thermique circulant sur des tronçons électrifiés, à l’exception des courses
+d’essai, des courses avec des véhicules historiques et des trains de service des gestionnaires de l’infrastructure;
 
 b.
 
 la part relative à l’entretien proportionnel aux prestations, calculée comme
 suit:
-1. 0.2 ct./tbkm pour les chemins de fer ayant une superstructure légère,
-2. 0.3 ct./tbkm pour tous les autres chemins de fer;
+1. 0,2 ct./tbkm pour les chemins de fer ayant une superstructure légère,
+2. 0,25 ct./tbkm pour tous les autres chemins de fer;
 
 c.
 
@@ -52,21 +53,19 @@ qui est supprimée pour les tronçons exploités comme un service de tramway
 
 d.
 
-la part des coûts par arrivée et départ dans les gares de jonction, calculée
-comme suit:
-1. Fr. 5.00 dans les grandes gares de jonction,
-2. Fr. 3.00 dans les autres gares de jonction.
+la part des coûts pour chaque arrivée et chaque départ dans des gares de
+jonction, calculée de la manière suivante:
+1. 5 fr. dans les grandes gares de jonction,
+2. 3 fr. dans les autres gares de jonction.2
 
 2 L’office fédéral approuve un autre prix de l’énergie pour les chemins de fer à courant continu lorsque la différence des coûts est attestée.
-3 La consommation d’énergie est mesurée par l’utilisateur du réseau. Celui-ci doit
-garantir le calibrage et la surveillance du dispositif de mesurage installé dans ses
-véhicules et prouver que les valeurs sont relevées et enregistrées correctement.
-S’agissant de trains qui circulent plusieurs fois dans la même composition et avec
-les mêmes temps de parcours, il suffit de procéder aux mesurages de référence du-
 
 RO 2000 1037
 1
 RS 742.122
+2
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
 
 1
 
@@ -74,8 +73,14 @@ RS 742.122
 
 Chemins de fer
 
-rant le service normal. Faute de mesurages, le gestionnaire de l’infrastructure fixe
-lui-même la consommation.
+3 La consommation d’énergie est mesurée par l’utilisateur du réseau. Celui-ci doit
+garantir le calibrage et la surveillance des dispositifs de mesure installés sur ses véhicules, et prouver que les valeurs sont enregistrés et relevés correctement et que
+leur répartition entre les heures à haut et bas tarif est exacte. S’agissant de trains qui
+circulent plusieurs fois dans la même composition et avec les mêmes temps de parcours, il suffit de procéder aux mesurages de référence durant le service normal.
+Faute de mesurages, le gestionnaire de l’infrastructure fixe le taux de consommation
+par catégorie de train en fonction des tbkm. Il peut fixer un taux unitaire par catégorie de train et par utilisateur du réseau qui prenne en compte la répartition du trafic
+entre les tarifs diurne et nocturne.3
+
 Art. 2
 
 Gares de jonction
@@ -120,7 +125,18 @@ tronçons convenant au trafic marchandises doivent, en règle générale, être 
 dès 4 heures. Le service est assuré 24 heures sur 24 sur les tronçons figurant à
 l’annexe 3.
 
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
+
+Accès au réseau ferroviaire - Dispositions d'exécution de l'O
+
 Art. 4
+
+742.122.4
 
 Publication
 
@@ -144,19 +160,28 @@ comme liens sur son propre site.
 3 Les bases de calcul des prix à fixer par les gestionnaires d’infrastructure doivent
 
 être communiquées.
+Art. 4a4
 
-2
+Dispositions transitoires concernant la modification
+du 9 octobre 2001
 
-Accès au réseau ferroviaire - Dispositions d'exécution de l'O
-
+La modification du 9 octobre 2001 est applicable à compter du 1er janvier 2002;
+pour les prestations du trafic voyageurs commandées selon l’art. 6 de l’ordonnance
+du 18 décembre 1995 sur les indemnités5, elle est valable à partir du 1er janvier
+2003.
 Art. 5
-
-742.122.4
 
 Entrée en vigueur
 
 Les présentes dispositions d’exécution entrent en vigueur avec effet rétroactif au
 1er janvier 1999.
+
+4
+5
+
+Introduit par le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 196).
+RS 742.101.1
 
 3
 
@@ -287,16 +312,21 @@ Rotkreuz
 
 Chemins de fer
 
-Annexe 3
+Annexe 36
 (art. 3, al. 3)
 Les tronçons suivants sont exploités 24 heures sur 24:
-La Plaine (frontière) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
-Heitersberg – RB Limmattal
+La Plaine (frontière) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen – Heitersberg –
+RB Limmattal
+– Winterthur – Frauenfeld – Rorschach – Chur
 Lausanne Triage – Bern
 Vallorbe (frontière) – Lausanne – Brig – Iselle (frontière)
 Basel (frontière) – Olten – Bern – Thun – Brig
-Basel (frontière) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso
-(frontière)
+Basel (frontière) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (frontière)
 Giubiasco – Pino (frontière)
 
 6
+
+6
+
+Nouvelle teneur selon le ch. II de l'O de l'OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l'art. 4a (RO 2002 196).
