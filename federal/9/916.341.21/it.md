@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordinanza dell'UFAG del 23 settembre 1999 concernente la classificazione della qualità di animali macellati della specie suina"
 lang: "it"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20020201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20020201-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente la valutazione di animali da macello
 della specie suina e l’impiego di apparecchi tecnici
 di classificazione della qualità
-del 23 settembre 1999 (Stato 16 aprile 2002)
+del 23 settembre 1999 (Stato 18 febbraio 2003)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 6 dell’ordinanza del 7 dicembre 19981 sul bestiame da macello,
@@ -43,7 +43,8 @@ dell’ordinanza del 7 dicembre 1998 sul bestiame da macello.
 2 Gli apparecchi di classificazione menzionati nell’allegato 2 devono venir controllati periodicamente dagli esperti dell’organizzazione incaricata.
 3 La procedura per la prima omologazione e il controllo di un apparecchio denomi-
 
-nato «AUTOFOM» o di un altro degli apparecchi di classificazione menzionati nell’allegato 2 è descritta nell’allegato 3.2
+nato «AUTOFOM» o di un altro degli apparecchi di classificazione menzionati
+nell’allegato 2 è descritta nell’allegato 3.2
 4 La procedura per l’iscrizione di un nuovo apparecchio di classificazione nell’allegato 1 o 2 è descritta nell’allegato 4.3
 5 Gli
 
@@ -73,12 +74,12 @@ La presente ordinanza entra in vigore il 1o gennaio 2000.
 
 Agricoltura
 
+916.341.21
+
 Valutazione di animali da macello della specie suina
 e impiego di apparecchi tecnici di classificazione della qualità
 
-916.341.21
-
-Allegato 1
+Allegato 15
 (art. 1 cpv. 3)
 
 Fat-O-Meater
@@ -95,20 +96,23 @@ risultati di stima del tenore di carne magra da un’unità centrale di elaboraz
 3.
 
 Il tenore di carne magra della carcassa è calcolato secondo la seguente formula:
- 54,139 – 0,71062 x1 + 0,21842 x2
+= 58,6688 – 0,82809 x1 + 0,18306 x2
 laddove:
-  tenore stimato di carne magra (%) della carcassa,
+= tenore stimato di carne magra (%) della carcassa,
 x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
 lateralmente alla linea media della carcassa calda, appesa, al livello fra
 la penultima e la terzultima costola e
-x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso
-punto di x1.
+x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto
+di x1.
 
 4.
 
 La formula è valida per le carcasse di peso tra 50 e 120 kg.
 
 CSB-Ultra-Meater
+
+5
+
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
@@ -122,14 +126,17 @@ magra da un’unità centrale di elaborazione dei dati.
 3.
 
 Il tenore di carne magra della carcassa è calcolato secondo la seguente formula:
-  54,139 – 0,71062 x1 + 0,21842 x2
+= 58,6688 – 0,82809 x1 + 0,18306 x2
 laddove:
-  tenore stimato di carne magra (%) della carcassa,
+= tenore stimato di carne magra (%) della carcassa,
 x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
 lateralmente alla linea media della carcassa calda, appesa, al livello fra
 la penultima e la terzultima costola e
-x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso
-punto di x1.
+x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto
+di x1.
+
+Aggiornato giusta il n. I dell’O dell’UFAG del 21 gen. 2003 (RU 2003 338).
+
 3
 
 916.341.21
@@ -147,8 +154,9 @@ La formula è valida per le carcasse di peso tra 50 e 120 kg.
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
-dell’apparecchio «calibro a corsoio» o «calibro» secondo il metodo denominato «Zwei-Punkte-Messverfahren» (ZP), sempre che vengano macellate
-annualmente meno di 1000 unità di macellazione suine.
+dell’apparecchio «calibro a corsoio» o «calibro» secondo il metodo
+denominato «Zwei-Punkte-Messverfahren» (ZP), sempre che vengano
+macellate annualmente meno di 1000 unità di macellazione suine.
 
 2.
 
@@ -160,7 +168,8 @@ x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato sulla
 fenditura nella parte più stretta che ricopre il Musculus glutaeus medius
 della carcassa calda, appesa e
 x2 = spessore, in mm, del muscolo lombare, misurato sulla fenditura corrispondente alla distanza più piccola tra la parte anteriore (craniale) del
-Musculus glutaeus medius e il bordo superiore (dorsale) del canale vertebrale della carcassa calda, appesa.
+Musculus glutaeus medius e il bordo superiore (dorsale) del canale
+vertebrale della carcassa calda, appesa.
 
 3.
 
@@ -194,7 +203,8 @@ dati.
 
 4.
 
-Il tenore di carne magra della carcassa è calcolato secondo la seguente formula:
+Il tenore di carne magra della carcassa è calcolato secondo la seguente
+formula:
   57,5151291 + 0,8717916 T01 + 0,7625082 T02 + 1,3110994 T03
 laddove:
   tenore stimato di carne magra (%) della carcassa,
@@ -211,7 +221,7 @@ La formula è valida per le carcasse di peso da 50 a 120 kg.
 
 Agricoltura
 
-Allegato 35
+Allegato 36
 (art. 2 cpv. 3)
 
 Procedura per la prima omologazione e il controllo
@@ -229,7 +239,8 @@ Il collaudo tecnico consiste nella verifica dell’installazione (misurazione
 della distanza, distanza fra i trasportatori, velocità di trasporto) nonché in
 una verifica del sistema (hardware e software), procedendo come previsto
 dai documenti (CD di verifica, ecc.) della Stazione federale di ricerche sulla
-carne (BAFF) di Kulmbach, Germania. I risultati vanno elencati in un verbale, nel quale vanno anche descritti i documenti BAFF di riferimento.
+carne (BAFF) di Kulmbach, Germania. I risultati vanno elencati in un
+verbale, nel quale vanno anche descritti i documenti BAFF di riferimento.
 
 3.
 
@@ -292,16 +303,14 @@ macellazione
 Possibilmente per ogni campo dovrebbero essere presi in considerazioni castrati e femmine in ugual numero.
 4.
 
-La misurazione con l’ausilio dello scanner a ultrasuoni Logiq 200 Pro avviene al momento della consueta classificazione e pesatura circa un’ora dopo
-l’abbattimento dell’animale. Dopo la pesatura le mezzene vengono appese e
-misurate. Si misura:
-x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
-lateralmente alla linea media della carcassa calda, al livello fra la penultima
-e la terzultima costola.
-
-5
+6
 
 6
+
+La misurazione con l’ausilio dello scanner a ultrasuoni Logiq 200 Pro
+avviene al momento della consueta classificazione e pesatura circa un’ora
+dopo l’abbattimento dell’animale. Dopo la pesatura le mezzene vengono
+appese e misurate. Si misura:
 
 Introdotto dal n. II dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555).
 
@@ -310,6 +319,9 @@ e impiego di apparecchi tecnici di classificazione della qualità
 
 916.341.21
 
+x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
+lateralmente alla linea media della carcassa calda, al livello fra la penultima
+e la terzultima costola.
 x2 = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto
 di x1.
 Ogni mezzena viene misurata due volte. Nel caso di differenze tra i valori
@@ -341,13 +353,13 @@ relativa alla prima omologazione e legata a un determinato luogo dell’apparecc
 
 Agricoltura
 
-Allegato 46
+Allegato 47
 (art. 2 cpv. 4)
 
 Procedura per l’iscrizione di un nuovo apparecchio
 di classificazione nell’allegato 1 o 2
 
-6
+7
 
 8
 
@@ -364,6 +376,7 @@ tale apparecchio.
 
 3.
 
-L’organizzazione incaricata sottopone all’Ufficio federale tutta la documentazione necessaria (descrizione dell’apparecchio, istruzioni d’uso, omologazioni, se disponibili), nonché i risultati del collaudo tecnico e della comparazione dei valori di misurazione relativi ad un nuovo apparecchio di classificazione.
+L’organizzazione incaricata sottopone all’Ufficio federale tutta la documentazione necessaria (descrizione dell’apparecchio, istruzioni d’uso, omologazioni, se disponibili), nonché i risultati del collaudo tecnico e della comparazione dei valori di misurazione relativi ad un nuovo apparecchio di
+classificazione.
 
 Introdotto dal n. II dell’O dell’UFAG del 23 gen. 2002 (RU 2002 555).

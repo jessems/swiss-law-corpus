@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Verordnung des BLW vom 23. September 1999 über die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung"
 lang: "de"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20020201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20020201-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die Einschätzung von Tieren der Schweinegattung
 sowie die Verwendung von technischen Geräten
 zur Qualitätseinstufung
-vom 23. September 1999 (Stand am 16. April 2002)
+vom 23. September 1999 (Stand am 18. Februar 2003)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 6 der Schlachtviehverordnung vom 7. Dezember 19981,
@@ -22,29 +22,23 @@ verordnet:
 
 1. Abschnitt: Fleischigkeit
 Art. 1
-1
 
 Magerfleischanteil
 
-Die Fleischigkeit wird anhand des Magerfleischanteils (MFA) bestimmt.
-
-2
-Als MFA gilt das Verhältnis zwischen dem ermittelten Gewicht aller quergestreiften roten Muskeln, soweit diese mit dem Messer erfassbar sind, und dem Gewicht
+1 Die Fleischigkeit wird anhand des Magerfleischanteils (MFA) bestimmt.
+2 Als MFA gilt das Verhältnis zwischen dem ermittelten Gewicht aller quergestreiften roten Muskeln, soweit diese mit dem Messer erfassbar sind, und dem Gewicht
 des Schlachtkörpers.
-3
-
-Der MFA ist mit einem der Klassifizierungsgeräte nach den Anhängen 1 und 2 mit
+3 Der MFA ist mit einem der Klassifizierungsgeräte nach den Anhängen 1 und 2 mit
 den entsprechenden Schätzverfahren zu ermitteln.
+
 Art. 2
 
 Anwendung und Überwachung der Klassifizierungsgeräte
 
-1
+1 Die Klassifizierungsgeräte nach Anhang 1 sind von Sachverständigen der beauf-
 
-Die Klassifizierungsgeräte nach Anhang 1 sind von Sachverständigen der beauftragten Organisation nach Artikel 34 Absatz 1 Buchstabe a der Schlachtviehverordnung vom 7. Dezember 1998 anzuwenden.
-2
-Die Klassifizierungsgeräte nach Anhang 2 sind von Sachverständigen der beauftragten Organisation periodisch zu überwachen.
-
+tragten Organisation nach Artikel 34 Absatz 1 Buchstabe a der Schlachtviehverordnung vom 7. Dezember 1998 anzuwenden.
+2 Die Klassifizierungsgeräte nach Anhang 2 sind von Sachverständigen der beauftragten Organisation periodisch zu überwachen.
 3 Das Verfahren für die erstmalige Zulassung und die Überwachung eines AUTO-
 
 FOMs oder eines anderen in Anhang 2 aufgenommenen Klassifizierungsgeräts
@@ -81,12 +75,12 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
 
+916.341.21
+
 Einschätzung von Tieren der Schweinegattung sowie
 die Verwendung von technischen Geräten zur Qualitätseinstufung
 
-916.341.21
-
-Anhang 1
+Anhang 15
 (Art. 1 Abs. 3)
 
 Fat-O-Meater
@@ -103,18 +97,21 @@ liegt zwischen 5 und 105 mm. Die Messwerte werden über einen Zentralrechner in 
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
- 54,139 – 0,71062 x1 + 0,21842 x2
+= 58,6688 – 0,82809 x1 + 0,18306 x2
 dabei sind
- der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
-x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden,
-warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
-x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1 gemessen.
+= der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden, warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
+x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
+gemessen.
 
 4.
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 CSB-Ultra-Meater
+
+5
+
 1.
 
 Die Einstufung von Schweineschlachtkörpern erfolgt mit dem Gerät «CSBUltra-Meater» im Ultraschall-B-Scan-Verfahren.
@@ -128,16 +125,18 @@ Magerfleischanteil umgesetzt.
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
- 54,139 – 0,71062 x1 + 0,21842 x2
+= 58,6688 – 0,82809 x1 + 0,18306 x2
 dabei sind
- der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
-x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden,
-warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
-x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1 gemessen.
+= der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
+x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden, warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe und
+x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
+gemessen.
 
 4.
 
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
+
+Bereinigt durch Ziff. I der V des BLW vom 21. Jan. 2003 (AS 2003 338).
 
 3
 
@@ -166,7 +165,8 @@ x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, gemessen an der
 hängenden, warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers an der dünnsten Stelle über dem Musculus glutaeus medius
 x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden, warmen
 Schlachthälfte auf der Spaltfläche des Schlachtkörpers als kürzeste
-Verbindung des vorderen (cranialen) Endes des Musculus glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
+Verbindung des vorderen (cranialen) Endes des Musculus glutaeus
+medius zur oberen (dorsalen) Kante des Wirbelkanals.
 
 3.
 
@@ -218,14 +218,15 @@ Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 Landwirtschaft
 
-Anhang 35
+Anhang 36
 (Art. 2 Abs. 3)
 
 Verfahren für die erstmalige Zulassung und die Überwachung
 eines Klassifizierungsgeräts nach Anhang 2
 1.
 
-Die beauftragte Organisation führt vor der erstmaligen Inbetriebnahme sowie bei der periodischen Überwachung eines AUTOFOMs oder eines anderen in Anhang 2 aufgenommenen Klassifizierungsgeräts eine technische Abnahme sowie einen Messwertvergleich mit dem Referenzgerät «Ultraschallscanner Logiq 200 Pro» durch.
+Die beauftragte Organisation führt vor der erstmaligen Inbetriebnahme sowie bei der periodischen Überwachung eines AUTOFOMs oder eines anderen in Anhang 2 aufgenommenen Klassifizierungsgeräts eine technische Abnahme sowie einen Messwertvergleich mit dem Referenzgerät
+«Ultraschallscanner Logiq 200 Pro» durch.
 
 2.
 
@@ -274,7 +275,7 @@ Waage aus der Schlachtkette ausgeklinkt und gemessen. Gemessen werden:
 x1 = die Rückenspeckdicke (einschliesslich Schwarte) in mm, an der hängenden warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwischen der zweit- und drittletzten Rippe.
 x2 = die Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1.
 
-5
+6
 
 6
 
@@ -312,13 +313,13 @@ Am zugelassenen Klassifizierungsgerät dürfen keine technischen Änderungen und
 
 Landwirtschaft
 
-Anhang 46
+Anhang 47
 (Art. 2 Abs. 4)
 
 Verfahren für die Aufnahme eines neuen Klassifizierungsgeräts
 in den Anhang 1 oder 2
 
-6
+7
 
 8
 

@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordonnance de l'OFAG du 23 septembre 1999 sur la taxation de la qualité des procins abattus"
 lang: "fr"
-version: "2002-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20020201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20020201-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 sur l’estimation des animaux de l’espèce porcine
 ainsi que sur l’utilisation des appareils techniques
 destinés à la taxation de la qualité
-du 23 septembre 1999 (Etat le 16 avril 2002)
+du 23 septembre 1999 (Etat le 18 février 2003)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 6 de l’ordonnance du 7 décembre 1998 sur le bétail de boucherie1,
@@ -90,12 +90,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 2
 
+916.341.21
+
 Estimation des animaux de l’espèce porcine et utilisation
 des appareils techniques destinés à la taxation de la qualité
 
-916.341.21
-
-Annexe 1
+Annexe 15
 (art. 1, al. 3)
 
 Fat-O-Meater
@@ -110,18 +110,23 @@ comprise entre 5 et 105 mm. Les valeurs mesurées sont converties en résultats 
 
 3.
 
-Le pourcentage de viande maigre est calculé selon la formule suivante:
- 54,139 – 0,71062 x1 + 0,21842 x2
- pourcentage (%) évalué de la viande maigre de la carcasse,
+Le pourcentage de viande maigre de la carcasse est calculé selon la formule
+suivante:
+= 58,6688 – 0,82809 x1 + 0,18306 x2
+= pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
-x2 = épaisseur des muscles en mm, mesurée en même temps et au même endroit que x1.
+x2 = épaisseur des muscles en mm, mesurée en même temps et au même
+endroit que x1.
 
 4.
 
 La formule vaut pour les carcasses de 50 à 120 kg.
 
 CSB-Ultra-Meater
+
+5
+
 1.
 
 La classification des carcasses se fait à l’aide de l’appareil appelé «CSB-Ultra-Meater», équipé d’un dispositif à ultrasons B-Scan.
@@ -132,16 +137,20 @@ Les valeurs mesurées sont converties en résultats d’estimation du pourcentag
 
 3.
 
-Le pourcentage de viande maigre est calculé selon la formule suivante:
- 54,139 – 0,71062 x1 + 0,21842 x2
- pourcentage (%) évalué de la viande maigre de la carcasse,
+Le pourcentage de viande maigre de la carcasse est calculé selon la formule
+suivante:
+= 58,6688 – 0,82809 x1 + 0,18306 x2
+= pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
-x2 = épaisseur des muscles en mm, mesurée en même temps et au même endroit que x1.
+x2 = épaisseur des muscles en mm, mesurée en même temps et au même
+endroit que x1.
 
 4.
 
 La formule vaut pour les carcasses de 50 à 120 kg.
+
+Mise à jour selon le ch. I de l'O de l'OFAG du 21 janv. 2003 (RO 2003 338).
 
 3
 
@@ -220,7 +229,7 @@ La formule vaut pour les carcasses de 50 à 120 kg.
 
 Agriculture
 
-Annexe 35
+Annexe 36
 (art. 2, al. 3)
 
 Procédure pour la première homologation et la surveillance
@@ -289,7 +298,7 @@ mort
 
 On examinera si possible le même nombre d’animaux châtrés et d’animaux femelles par case.
 
-5
+6
 
 6
 
@@ -339,13 +348,13 @@ L’appareil de classification homologué ne pourra être ni modifié techniquem
 
 Agriculture
 
-Annexe 46
+Annexe 47
 (art. 2, al. 4)
 
 Procédure pour l’admission d’un nouvel appareil
 de classification aux annexes 1 ou 2
 
-6
+7
 
 8
 
