@@ -1,0 +1,135 @@
+---
+jurisdiction: "CH"
+sr: "0.946.292.941"
+eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
+title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
+lang: "de"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20000101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.946.292.941
+Handels-Abkommen
+zwischen der Schweizerischen Eidgenossenschaft
+und der Republik Kuba
+Abgeschlossen am 30. März 1954
+Datum des Inkrafttretens: 14. April 1954
+
+(Stand am 20. März 2001)
+
+Die Regierung der Schweizerischen Eidgenossenschaft
+und
+die Regierung der Republik Kuba,
+vom Wunsche geleitet, die bestehenden traditionellen Freundschaftsbande zwischen
+den beiden Ländern durch den Grundsatz der in unbedingter und uneingeschränkter
+Form zu gewährenden Gleichbehandlung enger zu gestalten,
+haben vereinbart, ihre Handelsbeziehungen auf folgende Grundlage zu stellen.
+
+Art. I
+1. Die hohen vertragschliessenden Parteien verpflichten sich, einander gegenseitig
+unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in bezug auf die Zölle, einschliesslich ihrer Zuschlagstaxen, Konsulargebühren und anderen Steuern und Abgaben jeder Art, die bei der Ein- und Ausfuhr von Waren, bei der
+Erhebungsart dieser Zölle sowie für das Verfahren und die Formalitäten bei der
+Verzollung angewendet werden oder angewendet werden könnten, zu gewähren.
+2. Die hohen vertragschliessenden Parteien vereinbaren, was die Zuteilung ausländischer Devisen für Handelsgeschäfte und die Verwaltung von Kontingenten für die
+mengenmässige Kontrolle der Einfuhren und des Devisenverkehrs anbelangen
+könnte, sich gegenseitig eine nicht weniger günstige Behandlung zu gewähren als
+diejenige, welche sie einem Drittland angedeihen lassen.
+Art. II
+In Anwendung der Bestimmungen des Artikels 1 dieses Abkommens gelten alle
+Vorteile, Vorrechte oder Befreiungen, die von einer der hohen vertragschliessenden
+Parteien für Waren aus Drittländern zugestanden werden, im Rahmen des genannten
+Artikels unverzüglich und bedingungslos auch für Waren, die ihren Ursprung im
+andern Vertragsland haben.
+
+AS 1954 521
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+
+1
+
+0.946.292.941
+
+Aussenhandel
+
+Art. III
+Die Behandlung der meistbegünstigten Nation findet ungeachtet der Bestimmungen
+der Artikel I und II dieses Abkommens keine Anwendung auf:
+a.
+
+Vorteile, die eine der hohen vertragschliessenden Parteien irgendeinem
+Nachbarland zur Erleichterung des Grenzverkehrs oder des Verkehrs zwischen Grenzzonen, die in entsprechenden Handelsverträgen festgesetzt und
+als solche bezeichnet worden sind, einräumt oder noch einräumen wird.
+
+b.
+
+Verpflichtungen, die auf Grund einer Zollunion oder einer Freihandelszone
+oder gestützt auf eine Vereinbarung über die Errichtung einer Zollunion
+oder einer Freihandelszone eingegangen worden sind oder noch eingegangen
+werden. Ausgenommen bleiben die Bestimmungen des nachfolgenden Artikels IV.
+
+c.
+
+Verzugszölle, Begünstigungen, besondere Vorteile usw., welche die Republik Kuba ausschliesslich den Vereinigten Staaten von Nordamerika auf allen Gebieten des vorliegenden Abkommens gewährt.
+
+Art. IV
+Die Bestimmungen dieses Abkommens sind auch auf das Fürstentum Liechtenstein
+anwendbar, solange letzteres durch einen Zollanschlussvertrag2 mit der Schweiz
+verbunden bleibt.
+Art. V
+In bezug auf alle den Transit betreffenden Abgaben oder Steuern, Regelungen und
+Formalitäten wird jede der hohen vertragschliessenden Parteien dem Transitverkehr
+für Waren, die aus dem andern Vertragsland stammen oder für dieses bestimmt sind,
+eine nicht weniger günstige Behandlung zugestehen als dem Transitverkehr für Waren, die aus Drittländern herrühren oder für diese bestimmt sind.
+Art. VI
+Jeder der hohen vertragschliessenden Parteien verpflichtet sich, soweit dies nicht im
+Widerspruch zu der am Tage der Unterzeichnung dieses Abkommens in Kraft stehenden Fiskalgesetzgebung steht, auf den aus dem andern Vertragsland eingeführten
+Waren keine Taxen oder irgendwelche andern internen Steuern, die höher wären als
+diejenigen, die direkt oder indirekt auf ähnlichen Inlandsprodukten lasten, zu erheben.
+Art. VII
+Die Regierung jeder der hohen vertragschliessenden Parteien prüft mit Wohlwollen
+jedes Gesuch, welches ihr unter Berufung auf die Klauseln des vorliegenden Abkommens von der Regierung der andern Partei unterbreitet werden könnte.
+
+2
+
+2
+
+SR 0.631.112.514
+
+0.946.292.941
+
+Abk. mit Kuba
+
+Art. VIII
+1. Dieses Abkommen tritt 15 Tage nach seiner Unterzeichnung in Kraft und behält
+seine Gültigkeit bis zum 31. Dezember 19563, sofern es nach den Bestimmungen des
+Paragraphen 3 dieses Artikels nicht vor diesem Datum aufgehoben wird.
+2. Das vorliegende Abkommen wird gemäss den verfassungsmässigen Gesetzen der
+hohen vertragschliessenden Parteien ratifiziert; die entsprechenden Urkunden werden in Havanna ausgetauscht.
+3. Einzig die Tatsache, dass eine der hohen vertragschliessenden Parteien die Klauseln dieses Abkommens nicht einhält, gestattet der anderen unter Voranzeige von 90
+Tagen die Auflösung zu verlangen.
+In Würdigung des Vorstehenden haben die Unterzeichneten mit der Ermächtigung
+ihrer Regierungen das vorliegende Abkommen gezeichnet und gesiegelt.
+Ausgefertigt in Havanna am 30. März 1954 in 4 Exemplaren, wovon zwei in französischer und zwei in spanischer Sprache. Beide Texte gelten als Originale.
+
+Für die Regierung der
+Für die Regierung der
+Schweizerischen Eidgenossenschaft: Republik Kuba
+Ernest Schlatter
+
+3
+
+Miguel Angel Campa
+
+Letzte Verlängerung - bis zum 31. Dez. 2000 - durch Prot. vom 15. Dez. 1999
+(AS 2001 890).
+
+3
+
+0.946.292.941
+
+4
+
+Aussenhandel
