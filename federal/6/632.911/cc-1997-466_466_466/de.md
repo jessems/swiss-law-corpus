@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20000101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Verordnung
 über die Präferenz-Zollansätze
 zugunsten der Entwicklungsländer
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 1. Februar 2000)
+vom 29. Januar 1997 (Stand am 13. März 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 1981 1,
+gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
 verordnet:
 
 Art. 1
@@ -26,16 +26,12 @@ Art. 1
 Gegenstand und Geltungsbereich
 
 Für Ursprungserzeugnisse aus Entwicklungsländern nach Anhang 2 gelten die Präferenz-Zollansätze nach Anhang 1.
-Art. 2
+Art. 22
 
-Ausschluss
+Befristete Gewährung von Zollpräferenzen
 
-1 Die in Anhang 2 Teil 3 aufgeführten Länder werden ab dem 1. März 1998 von der
-
-Gewährung der Zollpräferenzen für Entwicklungsländer ausgeschlossen.
-2 Das Staatssekretariat für Wirtschaft (seco)2 informiert diese Länder über den be-
-
-vorstehenden Ausschluss.
+Den in Anhang 2 Teil 3 aufgeführten Ländern werden vom 1. April 2001 bis
+31. März 2004 die gleichen Zollpräferenzen wie den in Anhang 2 Teil 2 aufgeführten Ländern gewährt.
 Art. 3
 
 Zollkontingente
@@ -57,7 +53,7 @@ Einschränkung
 
 Roh-Rohrzucker
 
-5000
+70004
 
 1201,1202,
 1203,1206
@@ -78,10 +74,13 @@ AS 1997 466
 1
 SR 632.91
 2
-Ausdruck gemäss Art. 21 Ziff. 6 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS
-2000 187).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
+(AS 2001 720).
 3
 SR 632.10 Anhang
+4
+Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
+(AS 2001 720).
 
 1
 
@@ -109,12 +108,11 @@ Einschränkung
 nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur zu
 Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 
-2 Wenn
-
-die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirtschaftsdepartement nach Anhören des Eidgenössischen Finanzdepartementes die
+2 Wenn die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirtschaftsdepartement nach Anhören des Eidgenössischen Finanzdepartementes die
 Kontingente für Waren der Zolltarifnummern 1201, 1202, 1203 und 1206 bzw.
 ex 1507, ex 1508, ex 1512 und ex 1513 ändern; die Kontingente dürfen insgesamt
 5000 Tonnen nicht überschreiten.
+
 Art. 4
 
 Zuteilung der Zollkontingentsanteile
@@ -123,7 +121,6 @@ Zuteilung der Zollkontingentsanteile
 
 partement festgesetzten Frist bei der Oberzolldirektion ein Gesuch um Zuteilung eines Zollkontingentsanteils einreichen. Die Zuteilung erfolgt in Form einer Generaleinfuhrbewilligung. Das Eidgenössische Volkswirtschaftsdepartement setzt im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Höchstmengen pro Importeur fest.
 2 Übersteigen die von den Importeuren beantragten Mengen die Jahresmenge eines
-
 Kontingents, so werden die Gesuche anteilsmässig berücksichtigt.
 3 Ist eine Jahresmenge nicht vollständig beansprucht worden und weist ein Impor-
 
@@ -141,16 +138,16 @@ Art. 6
 Ursprungsregeln, Amtshilfe und Verwaltungszusammenarbeit
 
 Für die Ursprungsregeln, die Amtshilfe und die Verwaltungszusammenarbeit gilt die
-Ursprungsregelnverordnung vom 17. April 19964.
+Ursprungsregelnverordnung vom 17. April 19965.
 Art. 7
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Verordnung vom 26. Mai 19825 über die Präferenz-Zollansätze zugunsten der
+1. Die Verordnung vom 26. Mai 19826 über die Präferenz-Zollansätze zugunsten der
 Entwicklungsländer wird aufgehoben.
 
-4
 5
+6
 
 2
 
@@ -162,20 +159,25 @@ Zollpräferenzenverordnung
 
 632.911
 
-2. Die Verordnung vom 18. Oktober 19956 über die Ausfuhrbeiträge für Erzeugnisse
+2. Die Verordnung vom 18. Oktober 19957 über die Ausfuhrbeiträge für Erzeugnisse
 aus Landwirtschaftsprodukten wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 8
 
-Inkrafttreten und Geltungsdauer
+Inkrafttreten8
 
 1 Diese Verordnung tritt am 1. März 1997 in Kraft.
-2 Anhang 2 Teil 3 gilt bis zum 28. Februar 1998.
+2 ...9
 
-6
+7
+8
+9
 
 SR 632.111.723. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
+(AS 2001 720).
+Aufgehoben durch Ziff. I der V vom 31. Jan. 2001 (AS 2001 720).
 
 3
 
@@ -183,9 +185,9 @@ SR 632.111.723. Die hiernach aufgeführte Änd. ist eingefügt in der genannten 
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 17
+Anhang 110
 
-7
+10
 
 4
 
@@ -196,16 +198,15 @@ Dieser in der AS publizierte Anhang und seine Änd. werden in der SR nicht mehr 
 
 Zollpräferenzenverordnung
 
-Anhang 2 8
+Anhang 211
 
 Teil 1: Liste der Entwicklungsländer und -gebiete,
 denen Zollpräferenzen gewährt werden
 Europa
-Albanien
-Bosnien-Herzegowina
 Gibraltar
-
+Jugoslawien, Bundesrepublik
 Kroatien
+
 Malta
 Mazedonien
 
@@ -262,11 +263,11 @@ Namibia
 Niger
 Nigeria
 
-8
+11
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom 14. Juni
-1999 (AS 1999 1694) und der V vom 5. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999
-3584).
+1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584) und Ziff. II der V vom
+31. Jan. 2001, in Kraft seit 1. April 2001 (AS 2001 720).
 
 5
 
@@ -313,7 +314,7 @@ Kambodscha
 Korea (Nord)b)
 Laos
 
-Macaoc)9
+Macaoc)12
 Malaysia
 Malediven
 Mongolei
@@ -343,11 +344,8 @@ Chile
 Costa Rica
 Dominica
 Dominikanische Republik
+
 Ecuador
-9
-
-6
-
 El Salvador
 Grenada
 Guatemala
@@ -360,9 +358,10 @@ Jungfern-Inseln, Britische
 Kolumbien
 Kuba
 Montserrat
-Nicaragua
-Panama
-Paraguay
+
+12
+
+6
 
 Fussnoten siehe am Schluss dieses Anhangs.
 
@@ -370,13 +369,14 @@ Fussnoten siehe am Schluss dieses Anhangs.
 
 Zollpräferenzenverordnung
 
+Nicaragua
+Panama
+Paraguay
 Peru
 St. Christopher und Nevis
 St. Lucia
 St. Pierre und Miquelon
 St. Vincent und Grenadinen
-Südgeorgien und
-Süd-Sandwich-Inseln
 Australien und Ozeanien
 Cook-Inseln
 Fidschi
@@ -389,6 +389,8 @@ Nauru
 Neukaledonien
 Niue-Inseln
 
+Südgeorgien und
+Süd-Sandwich-Inseln
 Surinam
 Trinidad und Tobago
 Turks- und Caicos-Inseln
@@ -448,19 +450,18 @@ Afghanistan
 Bangladesch
 Bhutan
 Jemen
-Kambodscha
 
 Laos
 Malediven
 Myanmar
 Nepal
-
 7
 
 632.911
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
+Kambodscha
 Amerika
 Haiti
 Australien und Ozeanien
@@ -471,10 +472,12 @@ Samoa
 Tuvalu
 Vanuatu
 
-Teil 3: Länder, die ab 1. März 1998 keine Zollpräferenzen für
-Entwicklungsländer mehr erhalten
+Teil 3: Länder, denen vom 1. April 2001 bis 31. März 2004
+die gleichen Zollpräferenzen wie den ärmsten
+Entwicklungsländern (PMA) gewährt werden
 Europa
-Zypern
+Albanien
+Bosnien-Herzegowina
 Asien
 Arabische Emirate
 Brunei
@@ -495,7 +498,7 @@ Mexiko
 
 Fussnoten
 a)
-Die Präferenzansätze der Kapitel 50-64 des schweizerischen Zolltarifs10 (Spinnstoffe,
+Die Präferenzansätze der Kapitel 50-64 des schweizerischen Zolltarifs13 (Spinnstoffe,
 Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind auf Waren
 mit Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der Nrn.
 5001.0000, 5002.0000, ex 5007.2010 (Pongée-, Habutai-, Honan-, Shantung- oder
@@ -506,12 +509,8 @@ b)
 Die Präferenzansätze der Kapitel 50-63 und der Nrn. 6401-6404 und 6405.9010 des
 schweizerischen Zolltarifs (Spinnstoffe, Waren daraus und Schuhe) sowie der Nr.
 9405.9912 (Lampenschirme) sind auf Waren mit Ursprung in diesem Land nicht anwendbar.
-c)
-Die Präferenzansätze der Kapitel 50-64 des schweizerischen Zolltarifs (Spinnstoffe,
-Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind auf Waren
-mit Ursprung in diesem Land nicht anwendbar.
 
-10
+13
 
 8
 
@@ -519,10 +518,15 @@ SR 632.10 Anhang
 
 Zollpräferenzenverordnung
 
+c)
+
 d)
 
 632.911
 
+Die Präferenzansätze der Kapitel 50-64 des schweizerischen Zolltarifs (Spinnstoffe,
+Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind auf Waren
+mit Ursprung in diesem Land nicht anwendbar.
 Die Präferenzansätze der Nrn. 0901.1200/2200 (Kaffee) des schweizerischen Zolltarifs
 sind auf Waren mit Ursprung in diesem Land bis auf weiteres nicht anwendbar.
 Der Präferenzansatz der Nr. 2101.1100/1210 (Auszüge, Essenzen und Konzentrate aus
