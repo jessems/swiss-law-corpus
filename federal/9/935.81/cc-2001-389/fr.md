@@ -4,17 +4,17 @@ sr: "935.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/389"
 title: "Concordat du 18 octobre 1996 sur les entreprises de sécurité"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/389/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-389-19990101-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/389/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-389-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Concordat
-sur les entreprises de sécurité
+sur les entreprises de sécurité1
 
 935.81
 
-du 18 octobre 1996 (Etat le 6 novembre 2001)
+du 18 octobre 1996 (Etat le 5 octobre 2004)
 Approuvé par le Département fédéral de justice et police le 17 décembre 1996
 
 I. Généralités
@@ -62,23 +62,24 @@ c.
 
 le transport de sécurité de biens ou de valeurs.
 
+RO 2001 2587
+1
+Certaines dispositions de ce concordat ont été modifiées à compter du 1er juillet 2004 par
+l’ac. du 3 juillet 2003, non publié (voir RO 2004 4303).
+
+1
+
+935.81
 Art. 5
+
+Industrie
 
 Exception
 
 Les tâches de protection et de surveillance exercées par le personnel d’entreprises
 commerciales ou industrielles au seul profit de celles-ci n’entrent pas dans le champ
 d’application du présent concordat.
-
-RO 2001 2587
-
-1
-
-935.81
-
 Art. 6
-
-Industrie
 
 Définitions
 
@@ -115,6 +116,7 @@ l’art. 4 du présent concordat.
 2 Elle est délivrée par l’autorité compétente du canton où l’entreprise a son siège ou,
 
 dans le cas de l’art. 10, par l’autorité compétente du canton où l’activité s’exerce.
+
 3 L’entreprise constituée en personne morale doit désigner un responsable auquel
 
 elle confère les pouvoirs pour la représenter et l’engager auprès des tiers.
@@ -125,13 +127,15 @@ a. Autorisation d’exploiter
 
 1 L’autorisation d’exploiter ne peut être accordée que si le responsable:
 
+2
+
 a.
 
 est de nationalité suisse ou titulaire d’un permis d’établissement;
 
 b.
 
-a l’exercice des droit civils;
+a l’exercice des droits civils;
 
 c.
 
@@ -151,16 +155,14 @@ f.
 
 a subi avec succès l’examen cantonal portant sur la connaissance de la profession et de la législation applicable en la matière.
 
-2 L’examen est organisé par le canton de siège de l’entreprise ou de sa succursale.
-Ses modalités sont réglées par la Commission concordataire.
-
-2
-
 Entreprises de sécurité - Concordat
 
-Art. 9
-
 935.81
+
+2 L’examen est organisé par le canton de siège de l’entreprise ou de sa succursale.
+
+Ses modalités sont réglées par la Commission concordataire.
+Art. 9
 
 b. Autorisation d’engager du personnel
 
@@ -181,8 +183,8 @@ n’a pas été condamné, dans les dix ans précédant la requête, pour des ac
 incompatibles avec la sphère d’activité professionnelle envisagée.
 
 2 Le chef de succursale ne doit pas en outre avoir fait l’objet d’actes de défaut de
-biens définitifs et doit avoir subi avec succès l’examen prévu à l’art. 8, al. 1, let. f cidessus.
 
+biens définitifs et doit avoir subi avec succès l’examen prévu à l’art. 8, al. 1, let. f cidessus.
 Art. 10
 
 c. Autorisation d’exercer
@@ -190,6 +192,7 @@ c. Autorisation d’exercer
 1 Les agents des entreprises de sécurité qui n’ont ni siège ni succursale dans l’un des
 
 cantons concordataires ne peuvent y exercer une activité qu’après autorisation délivrée aux conditions de l’art. 9 du présent concordat.
+
 2 La demande est présentée par l’entreprise de sécurité.
 3 L’autorité compétente reconnaît les autorisations délivrées par les cantons non
 
@@ -200,7 +203,8 @@ Communication à l’autorité
 
 1 Les entreprises de sécurité communiquent immédiatement aux autorités cantonales
 
-compétentes toute modification de l’état de leur personnel ainsi que tout fait pouvant justifier le retrait d’une autorisation.
+compétentes toute modification de l’état de leur personnel ainsi que tout fait pouvant
+justifier le retrait d’une autorisation.
 2 L’exploitation d’une succursale dans un canton concordataire doit être annoncée à
 l’autorité du canton où elle se situe.
 
@@ -220,31 +224,36 @@ Mesures administratives
 1 L’autorité qui a accordé l’autorisation doit la retirer lorsque le titulaire ne remplit
 
 plus les conditions prévues aux art. 8 et 9 ou lorsqu’il contrevient gravement ou à de
-réitérées reprises aux dispositions du présent concordat ou de la législation cantonale d’application.
-2 L’autorisation est en outre retirée lorsqu’elle cesse d’être utilisée ou lorsqu’il n’en
-est pas fait usage dans les six mois à compter de sa délivrance.
-
+réitérées reprises aux dispositions du présent concordat ou de la législation cantonale
+d’application.
 3
 
 935.81
 
 Industrie
 
-3 L’autorité peut également prononcer un avertissement ou une suspension de
+2 L’autorisation est en outre retirée lorsqu’elle cesse d’être utilisée ou lorsqu’il n’en
+
+est pas fait usage dans les six mois à compter de sa délivrance.
+
+3 L’autorité
+
+peut également prononcer un avertissement ou une suspension de
 l’autorisation d’un à six mois.
 4 Demeurent réservées les mesures urgentes que peut prendre l’autorité du canton où
+
 s’exerce l’activité lorsque l’entreprise ou l’un de ses agents viole gravement la loi ou
 le concordat.
-
 Art. 14
 
 Collaboration intercantonale
 
-1 Les cantons concordataires dans lesquels pratiquent des agents ou une entreprise
+1 Les cantons concordataires dans lesquels pratiquent des agents ou une entreprise de
 
-de sécurité se communiquent tout fait pouvant entraîner le retrait de l’autorisation
-ainsi que toute autre décision prise à leur égard.
+sécurité se communiquent tout fait pouvant entraîner le retrait de l’autorisation ainsi
+que toute autre décision prise à leur égard.
 2 Les dispositions cantonales relatives à la protection des données personnelles et à
+
 l’échange d’informations s’appliquent pour le surplus.
 
 IV. Obligations des entreprises et des agents de sécurité
@@ -256,20 +265,25 @@ Respect de la législation
 
 respect de la législation.
 2 En particulier, le recours à la force doit être limité à la légitime défense et à l’état
-de nécessité au sens du code pénal suisse.
 
+de nécessité au sens du code pénal suisse.
 Art. 16
 
 Rapport avec l’autorité
 a. Collaboration
 
-1 Les personnes soumises au présent concordat évitent d’entraver l’action des autorités et des organes de police.
+1 Les personnes soumises au présent concordat évitent d’entraver l’action des auto-
+
+rités et des organes de police.
+
 2 Elles prêtent assistance à la police spontanément ou sur requête, conformément aux
 
 prescriptions légales en la matière.
+
 3 La délégation de tâches d’intérêt public aux entreprises de sécurité demeure réser-
 
 vée.
+
 Art. 17
 
 b. Obligation de dénoncer
@@ -277,7 +291,14 @@ b. Obligation de dénoncer
 Les personnes soumises au présent concordat ont l’obligation de dénoncer sans délai
 à l’autorité pénale compétente tout fait pouvant constituer un crime ou un délit
 poursuivi d’office qui parviendrait à leur connaissance.
+
+4
+
+Entreprises de sécurité - Concordat
+
 Art. 18
+
+935.81
 
 Légitimation et publicité
 
@@ -286,12 +307,6 @@ Légitimation et publicité
 être munies d’une carte de légitimation avec photographie, mentionnant leurs nom,
 prénom, date de naissance, fonction et le nom ou la raison sociale de leur entreprise.
 2 Ils présentent ce document sur réquisition de la police ou de tout intéressé.
-
-4
-
-Entreprises de sécurité - Concordat
-
-935.81
 
 3 Les cartes de légitimation, le matériel de correspondance et la publicité com-
 
@@ -303,6 +318,7 @@ Uniformes et véhicules
 1 Les uniformes utilisés doivent être distincts de ceux de la Police cantonale et des
 
 polices locales.
+
 2 Les même règle vaut pour le marquage et l’équipement des véhicules.
 
 Art. 20
@@ -321,7 +337,9 @@ Armes
 1 L’achat et le port d’arme sont régis par la législation spéciale, sous réserve des
 
 dispositions qui suivent.
+
 2 A l’exception des armes longues utilisées pour assurer les transports de sécurité,
+
 lesquelles doivent rester dans le véhicule, les armes sont portées de manière non
 apparente sur la voie publique ou dans d’autres lieux ouverts au public.
 
@@ -349,17 +367,17 @@ Art. 23
 Procédure
 
 1 Les cantons poursuivent et jugent les infractions conformément à leur droit interne.
-2 Les dispositions du droit fédéral relatives au for et à l’entraide judiciaire sont
-
-applicables par analogie.
 
 5
 
 935.81
 
-Art. 24
-
 Industrie
+
+2 Les dispositions du droit fédéral relatives au for et à l’entraide judiciaire sont
+applicables par analogie.
+
+Art. 24
 
 Communications
 
@@ -398,12 +416,16 @@ Art. 27
 Commission concordataire
 a. Composition et organisation
 
-1 La Commission concordataire est composée d’un représentant par canton concordataire et elle est présidée par un membre de la Conférence nommé par celle-ci à cet
+1 La Commission concordataire est composée d’un représentant par canton concor-
+
+dataire et elle est présidée par un membre de la Conférence nommé par celle-ci à cet
 effet.
+
 2 La Commission concordataire se réunit au moins une fois par année et fixe elle-
 
 même sa procédure. Elle peut notamment constituer des sous-commissions chargées
 de tâches spéciales.
+
 3 Le secrétariat est assuré par le canton d’où provient le président.
 
 Art. 28
@@ -413,10 +435,13 @@ b. Tâches
 1 La Commission concordataire règle l’application du concordat par des directives.
 
 Elle accomplit en outre les tâches qui lui sont attribuées par le présent concordat.
-2 Elle peut proposer à la Conférence de nouvelles dispositions ou lui adresser des re-
 
-commandations concernant les améliorations à apporter au concordat.
+2 Elle peut proposer à la Conférence de nouvelles dispositions ou lui adresser des
+
+recommandations concernant les améliorations à apporter au concordat.
+
 3 La Conférence peut charger la Commission concordataire d’effectuer des tâches
+
 particulières en relation avec le concordat.
 
 6
@@ -443,10 +468,9 @@ Art. 31
 
 Dénonciation
 
-Un canton signataire peut dénoncer le concordat, moyennant préavis d’un an, pour
-la fin d’une année. Les autres cantons décident s’il y a lieu de le maintenir en
+Un canton signataire peut dénoncer le concordat, moyennant préavis d’un an, pour la
+fin d’une année. Les autres cantons décident s’il y a lieu de le maintenir en
 vigueur.
-
 Sont parties au concordat les cantons suivants:
 Cantons
 
