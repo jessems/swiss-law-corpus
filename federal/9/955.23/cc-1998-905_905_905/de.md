@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Verordnung vom 16. März 1998 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000401-de-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20000615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20000615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 16. März 1998 (Stand am 16. Mai 2000)
+vom 16. März 1998 (Stand am 6. Juni 2000)
 
 Der Schweizerische Bundesrat,
 in Ausführung von Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 19971
@@ -74,27 +74,23 @@ AS 1998 905
 1
 SR 955.0
 2
-SR 172.213.71
+SR 360
 
 1
 
 955.23
 
-Geldwäscherei
-
 c.
+
+Geldwäscherei
 
 zentraler Aktennachweis ZAN;
 
-d.
-
-Datenverarbeitungssystem zur Bekämpfung des organisierten Verbrechens
-ISOK;
-
+d.3 Datenverarbeitungssystem der kriminalpolizeilichen Zentralstellen des
+Bundes (JANUS);
 e.
 
-Datenverarbeitungssystem zur Bekämpfung des illegalen Drogenhandels
-DOSIS;
+...4
 
 f.
 
@@ -120,7 +116,7 @@ Massnahmen
 1
 
 Schöpft die Meldestelle aufgrund der Auswertung der gesammelten Informationen
-begründeten Verdacht, dass eine strafbare Handlung nach den Artikeln 260ter Ziffer 1, 305bis oder 305ter des Strafgesetzbuches3 (StGB) vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen
+begründeten Verdacht, dass eine strafbare Handlung nach den Artikeln 260ter Ziffer 1, 305bis oder 305ter des Strafgesetzbuches5 (StGB) vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen
 Strafverfolgungsbehörde an.
 2
 
@@ -138,6 +134,8 @@ Zweck
 Das GEWA dient der Meldestelle:
 
 3
+4
+5
 
 2
 
@@ -154,7 +152,8 @@ c.
 in der Zusammenarbeit mit den kantonalen und eidgenössischen Strafverfolgungsbehörden sowie den spezialgesetzlichen Aufsichtsbehörden und der
 Kontrollstelle für die Bekämpfung der Geldwäscherei nach Artikel 17 GwG
 (Kontrollstelle);
-
+Fassung gemäss Art. 30 Ziff. 2 der JANUS-Verordnung vom 17. Mai 2000 (SR 360.2).
+Aufgehoben durch Art. 30 Ziff. 2 der JANUS-Verordnung vom 17. Mai 2000 (SR 360.2).
 SR 311.0
 
 955.23
@@ -220,7 +219,7 @@ Vortaten zur Geldwäscherei;
 c.
 
 Personen, gegen die ein begründeter Verdacht besteht, dass sie an einer
-Organisation nach Artikel 260ter StGB4 beteiligt sind, von der vermutet wird,
+Organisation nach Artikel 260ter StGB6 beteiligt sind, von der vermutet wird,
 dass sie Geldwäscherei vorbereitet, begeht oder unterstützt, oder dass sie
 eine solche Organisation unterstützen.
 
@@ -239,7 +238,7 @@ Herkunft der Daten
 
 Die Meldestelle registriert im GEWA Daten aus:
 
-4
+6
 
 a.
 
@@ -491,16 +490,16 @@ Datensicherheit und automatische Protokollierung
 1
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-19935 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20006.7
+19937 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20008.9
 
 2
 
 Das Departement regelt in einem Bearbeitungsreglement die organisatorischen und
 technischen Massnahmen gegen unbefugtes Bearbeiten der Daten und die automatische Protokollierung der Datenbearbeitung.
 
-5
-6
 7
+8
+9
 
 6
 
