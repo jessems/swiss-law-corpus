@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2004-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20041115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20041115-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec l’AELE et la CE
 (Ordonnance sur le libre-échange)
-du 8 mars 2002 (Etat le 23 novembre 2004)
+du 8 mars 2002 (Etat le 14 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -24,38 +24,33 @@ arrête:
 
 Section 1
 
-Champ d’application
+Objet3
 
 Art. 1
 
-Champ d’application
+...4
 
-La présente ordonnance s’applique aux marchandises qui, lors de leur importation en
-Suisse, bénéficient d’un régime préférentiel au sens des échanges de lettres,
-accords et protocoles additionnels suivants (marchandises bénéficiant d’un régime
-préférentiel):
+La présente ordonnance règle le régime douanier des marchandises qui, lors de leur
+importation depuis les Etats de l’Association européenne de libre-échange (AELE)
+et de la Communauté européenne (CE), bénéficient d’un régime préférentiel,
+notamment au sens des échanges de lettres, accords et protocoles additionnels suivants (marchandises bénéficiant d’un régime préférentiel): 5
 a.
 
-Convention du 4 janvier 1960 instituant l’Association européenne de libreéchange3;
+Convention du 4 janvier 1960 instituant l’Association européenne de libreéchange6;
 
 b.
 
-Accord du 22 juillet 1972 entre la Confédération suisse et la CEE4;
+Accord du 22 juillet 1972 entre la Confédération suisse et la CEE7;
 
 c.
 
 Accord du 22 juillet 1972 entre la Confédération suisse et les Etats membres
-de la Communauté européenne du charbon et de l’acier5;
+de la Communauté européenne du charbon et de l’acier8;
 
 d.
 
 Protocoles additionnels aux accords du 22 juillet 1972 entre la Confédération suisse et la CEE et entre la Confédération suisse et les Etats membres de
-la Communauté européenne du charbon et de l’acier6;
-
-e.
-
-Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission des
-CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles7 (avec annexe);
+la Communauté européenne du charbon et de l’acier9;
 
 RO 2002 1158
 1
@@ -63,15 +58,21 @@ RS 946.201
 2
 RS 632.10
 3
-RS 0.632.31
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
 4
-RS 0.632.401
+Abrogé par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4599).
 5
-RS 0.632.402
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
 6
-RS 0.632.401.81 et s.
+RS 0.632.31
 7
-RS 0.632.401.813
+RS 0.632.401
+8
+RS 0.632.402
+9
+RS 0.632.401.81 et s.
 
 1
 
@@ -79,25 +80,28 @@ RS 0.632.401.813
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
+e.
+
+Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission des
+CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles10 (avec annexe);
+
 f.
 
 Echange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté
-européenne dans le cadre de l’OMC8 ;
+européenne dans le cadre de l’OMC11;
 
 g.
 
-Accord du 21 juin 1999 entre la Communauté européenne et la Confédération suisse relatif aux échanges de produits agricoles9 ;
+Accord du 21 juin 1999 entre la Communauté européenne et la Confédération suisse relatif aux échanges de produits agricoles12;
 
 h.
 
-Accord du 17 mars 2000 sous forme d’échange de lettres entre la Confédération suisse d’une part, et la Communauté européenne d’autre part,
-concernant le Protocole no 2 de l’Accord entre la Confédération suisse et la
-Communauté économique européenne10 ;
+Accord du 17 mars 2000 sous forme d’échange de lettres entre la Confédération suisse d’une part, et la Communauté européenne d’autre part, concernant le Protocole no 2 de l’Accord entre la Confédération suisse et la Communauté économique européenne13;
 
 i.
 
 Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant
-l’AELE11.
+l’AELE14.
 
 Section 2
 
@@ -117,76 +121,68 @@ l’annexe 1.
 l’AELE bénéficiant d’un régime préférentiel au sens des accords applicables cités à
 l’art. 1 de la présente ordonnance sont indiqués dans la colonne «Taux AELE» de
 l’annexe 1.
-Art. 3
+Art. 315
 
 Contingents tarifaires
 
-Les marchandises dont le volume d’importation annuel est limité (contingents tarifaires) et les autorités compétentes pour l’attribution des parts de contingents sont
-indiquées à l’annexe 2.
-Art. 4
+1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
 
-Attribution des parts de contingents tarifaires
+tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.
+2 Le dédouanement des marchandises relevant d’un contingent tarifaire au sens de
 
-1 Les parts des contingents tarifaires 101, 102, 106 à 112 ainsi que 115 et 116 sont
+l’annexe 2 doit se faire de manière électronique. Sont exceptées les marchandises
+relevant des contingents tarifaires 117 et 118.
 
-attribuées conformément aux dispositions des art. 12 à 14 de l’ordonnance du
-7 décembre 1998 sur les importations agricoles (OIAgr)12.
-
-8
-9
 10
 11
 12
+13
+14
+15
 
 2
 
+RS 0.632.401.813
 FF 1997 II 657
 FF 1999 5927
 FF 2000 4606
 FF 2001 4729
-RS 916.01
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
 
 Ordonnance sur le libre-échange
 
 632.421.0
 
-2 Les parts des contingents tarifaires 101 et 102 sont mises en adjudication confor-
+3 En accord avec l’Office fédéral de l’agriculture, l’Administration générale des
 
-mément aux dispositions des art. 11 à 20 de l’OIAgr et de l’ordonnance du
-7 décembre 1998 sur le bétail de boucherie13.
-3 Les parts du contingent tarifaire 201 sont attribuées dans l’ordre d’acceptation des
-déclarations lors du dédouanement électronique.
-4 Les parts du contingent tarifaire 103 sont attribuées dans l’ordre d’arrivée des
+douanes peut admettre des exceptions au dédouanement électronique, par exemple
+pour les petits envois et les importations occasionnelles.
+Art. 416
 
-requêtes.
-5 Les parts des contingents tarifaires 104 et 105 sont attribuées conformément aux
+Attribution des parts de contingents tarifaires
 
-dispositions de l’ordonnance du 7 décembre 1998 sur l’importation et l’exportation
-de légumes, de fruits et de plantes horticoles (OIELFP)14.
-6 Les parts des contingents tarifaires 106 à 112 sont attribuées dans l’ordre d’ac-
+1 Pour les marchandises relevant des contingents tarifaires cités à l’annexe 2, les
 
-ceptation des déclarations lors du dédouanement électronique.
-7 Les parts des contingents tarifaires 113 et 114 sont attribuées dans l’ordre d’arrivée
+taux préférentiels prévus par l’annexe 1 sont octroyés dans l’ordre d’acceptation des
+déclarations par l’Administration fédérale des douanes, jusqu’à épuisement du
+contingent. Sont exceptés les contingents tarifaires 117 et 118.
+2 Les parts des contingents tarifaires 101, 102, 104 à 112, 115, 116, 119 à 124, 126,
 
-des requêtes.
-8 Les parts du contingent tarifaire 115 et 116 sont attribuées dans l’ordre d’accepta-
+129, 132 à 135 et 140 à 142 ne sont attribuées que si une part de contingent tarifaire
+a été attribuée au préalable en vertu de l’ordonnance du 7 décembre 1998 sur les importations agricoles (OIAgr)17 et des organisations de marché au sens de la législation agricole.
+3 L’Office fédéral de l’agriculture peut, alors que le contingent tarifaire au sens de
 
-tion des déclarations lors du dédouanement électronique.
-9 Les
-
-parts du contingent tarifaire 32 sont attribuées dans l’ordre d’arrivée des
-requêtes.
-
-10 Les parts des contingents tarifaires 117 et 118 sont attribuées dans l’ordre d’acceptation des déclarations d’importation.
-
+l’annexe 4 de l’OIAgr est épuisé, autoriser l’importation au taux préférentiel prévu à
+l’annexe 1 d’une marchandise relevant d’un contingent tarifaire cité à l’annexe 2,
+jusqu’à épuisement de ce dernier.
 Art. 5
 
 Dédouanement avec remboursement
 
-1 A l’importation de marchandises relevant des contingents tarifaires 32, 103, 113 et
+1 A l’importation de marchandises relevant des contingents tarifaires 117 et 118, les
 
-114 ainsi que 117 et 118, les droits de douane sont perçus conformément à l’annexe
-1 de la loi fédérale sur le tarif des douanes.
+droits de douane sont perçus conformément à l’annexe 1 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes. 18
 2 L’Administration fédérale des douanes attribue les parts de contingents tarifaires
 
 sur demande après l’importation.
@@ -197,28 +193,44 @@ prorata de ce qu’elles représentent dans la demande totale du jour.
 
 certificats nécessaires doivent être déposées auprès de l’Administration fédérale des
 douanes au plus tard dans les trois mois suivant l’épuisement du contingent.
+L’Administration fédérale des douanes n’entre pas en matière sur les demandes qui
+ne lui sont pas parvenues dans les délais. 19
 5 L’Administration fédérale des douanes rembourse les droits de douane à l’importa-
 
 tion aux détenteurs de parts des contingents tarifaires.
 
-13
-14
+16
+17
+18
+19
 
-[RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495. RO 2003 5473
-art. 29]. Voir actuellement l'O du 26 nov. 2003 (RS 916.341)
-RS 916.121.10
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+RS 916.01
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
 
 3
 
 632.421.0
-Art. 6
+Art. 5a20
 
 Régime tarfaire selon les accords avec la CEE et la CECA
+
+Préférence douanière selon l’emploi
+
+Si l’octroi d’une préférence douanière dépend de l’emploi auquel les marchandises
+sont destinées, l’art. 40 de l’ordonnance du 10 juillet 1926 relative à la loi sur les
+douanes21 s’applique.
+Art. 622
 
 Publication de l’épuisement des contingents tarifaires
 
 La Direction générale des douanes publie pour information, par voie électronique, le
-solde des contingents tarifaires 201 et 105 à 112 le jour de la modification.
+solde des contingents tarifaires 101, 102, 105 à 112, 119 à 153 et 201 le jour de la
+modification.
 
 Section 3
 
@@ -232,13 +244,13 @@ Droits de douane à l’exportation
 
 être utilisées dans la Communauté même, dans les Etats membres de l’AELE ou
 dans d’autres Etats avec lesquels ont été conclus des accords de libre-échange, marchandises bénéficiant du régime préférentiel au sens de l’art. 7 de l’Accord du
-22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne15, sont passibles de droits de douane selon les taux indiqués dans la colonne
+22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne23, sont passibles de droits de douane selon les taux indiqués dans la colonne
 «Taux pour les produits CE» de l’annexe 3.
 2 Les marchandises exportées dans les Etats membres de l’AELE pour être utilisées
 
 dans ces Etats mêmes, marchandises bénéficiant du régime préférentiel au sens de
 l’art. 8 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange16, sont passibles de droits de douane selon les taux indiqués dans la
+libre-échange24, sont passibles de droits de douane selon les taux indiqués dans la
 colonne «Taux pour les produits AELE» de l’annexe 3 à la présente ordonnance.
 Art. 8
 Mesures de protection à l’exportation
@@ -249,7 +261,27 @@ afin d’empêcher que, par la réexportation vers des Etats non membres de la C
 de l’AELE ou avec lesquels aucun accord de libre-échange n’a été conclu, les droits
 de douane du tarif suisse d’exportation applicables à ces Etats soient éludés.
 
+20
+21
+22
+23
+24
+
+4
+
+Introduit par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+RS 631.01
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+RS 0.632.401
+RS 0.632.31
+
+Ordonnance sur le libre-échange
+
 Section 4
+
+632.421.0
 
 Règles d’origine
 
@@ -261,68 +293,72 @@ correspondant de la CE (AGREX), attestant que les céréales, les sucres, les m�
 viandes entrant dans leur composition ont été produits exclusivement dans la CE et
 que, pour les denrées concernées, la CE a accordé des subventions à l’exportation
 réduites ou n’en a pas accordé.
-15
-16
-
-4
-
-RS 0.632.401
-RS 0.632.31
-
-Ordonnance sur le libre-échange
-
-632.421.0
-
 2 Les marchandises relevant d’autres numéros tarifaires de l’annexe 1 bénéficient de
 taux préférentiels si elles remplissent les critères d’origine fixés dans le protocole
-numéro 317 de l’Accord entre la Confédération suisse et la Communauté économique européenne ou dans l’annexe B de la convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange18.
+numéro 325 de l’Accord entre la Confédération suisse et la Communauté économique européenne ou dans l’annexe B de la convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange26.
 
 Section 5
 
 Dispositions finales
 
-Art. 10
+Art. 1027
 
 Exécution
 
-L’Administration fédérale des douanes est chargée de l’exécution de la présente ordonnance, sous réserve des dispositions sur l’attribution des parts contingentaires
-figurant à l’art. 4, al. 2 et 5, et dans l’annexe 2.
+L’Administration fédérale des douanes est chargée de l’exécution de la présente ordonnance.
 Art. 11
 
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
+
+25
+26
+27
+28
+29
+30
+
 a.
 
 Ordonnance du 7 décembre 1998 sur la répartition du contingent tarifaire
-d’aliments pour chiens et chats provenant de la Communauté européenne19;
+d’aliments pour chiens et chats provenant de la Communauté européenne28;
 
 b.
 
-Ordonnance du 20 décembre 2000 sur les droits de douane applicables à
-certains produits dans le trafic avec la Communauté européenne20;
+Ordonnance du 20 décembre 2000 sur les droits de douane applicables à certains produits dans le trafic avec la Communauté européenne29;
 
 c.
 
 Ordonnance du 18 octobre 1989 sur les droits de douane applicables aux
-marchandises dans le trafic avec l’AELE et les CE (O sur le libreéchange)21.
+marchandises dans le trafic avec l’AELE et les CE (O sur le libreéchange)30.
 
+RS 0.632.401.3
+RS 0.632.31
+Nouvelle teneur selon le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+[RO 1999 75, 2000 389]
+[RO 2000 2989]
+[RO 1989 2258, 1990 372, 1992 1315 art. 5 ch. 2, 1995 2731 4322 4932 art. 3 ch. 9 5215
+ch. II 5453, 1996 1673 1974 2683 3058 annexe ch. 3, 1997 209 900 1545 2150,
+1998 106 857 1592 art. 3 1758 2630 2833, 1999 314 art. 6 592 687 749 1514 art. 3 1720
+1770, 2000 1018, 2001 1577 2091 annexe ch. 11]
+
+5
+
+632.421.0
 Art. 12
+
+Régime tarfaire selon les accords avec la CEE et la CECA
 
 Entrée en vigueur et dispositions transitoires
 
 1 La présente ordonnance entre en vigueur le 1er juin 2002, sous réserve de l’al. 2.
 2 Le DFE fixera l’entrée en vigueur des contingents tarifaires 101 et 102 à une date
 
-ultérieure.
+ultérieure.31
 3 Le DFE fixe les volumes contingentaires pro rata temporis:
-
-17
-18
-19
-20
-21
 
 a.
 
@@ -334,22 +370,7 @@ b.
 pour les autres contingents, au cas où cette ordonnance n’entrant pas en
 vigueur le 1er janvier.
 
-RS 0.632.401.3
-RS 0.632.31
-[RO 1999 75, 2000 389]
-[RO 2000 2989]
-[RO 1989 2258, 1990 372, 1992 1315 art. 5 ch. 2, 1995 2731 4322 4932 art. 3 ch. 9 5215
-ch. II 5453, 1996 1673 1974 2683 3058 annexe ch. 3, 1997 209 900 1545 2150, 1998 106
-857 1592 art. 3 1758 2630 2833, 1999 314 art. 6 592 687 749 1514 art. 3 1720 1770,
-2000 1018, 2001 1577 2091 annexe ch. 11]
-
-5
-
-632.421.0
-
-Régime tarfaire selon les accords avec la CEE et la CECA
-
-Dispositions finales de la modification du 18 août 200422
+Dispositions finales de la modification du 18 août 200432
 1 Les volumes des contingents tarifaires 119 à 153 pour la période allant du 1er mai
 
 au 31 décembre 2004 sont fixés à l’annexe 4.
@@ -360,7 +381,7 @@ douanes octroie les taux préférentiels dans l’ordre d’arrivée des demande
 forme de remboursement des droits de douane.
 3 Du 1er mai au 31 décembre 2004, les parts de contingents tarifaires 119 à 124, 126,
 129, 132 à 135 et 140 à 142 ne sont attribuées que si une part de contingent tarifaire
-a été attribuée au préalable en vertu de l’OIAgr23 et des organisations de marché au
+a été attribuée au préalable en vertu de l’OIAgr33 et des organisations de marché au
 sens de la législation agricole.
 4 Les demandes de remboursement des droits de douane acquittés sur des marchan-
 
@@ -372,11 +393,14 @@ ne lui sont pas parvenues dans les délais.
 5 Les demandes arrivées le jour de l’épuisement d’un contingent sont satisfaites au
 prorata de ce qu’elles représentent dans la demande totale du jour.
 
-22
-23
+31
+32
+33
 
 6
 
+Ces contingents mis en vigueur le 1er janv. 2005 par l'O du DFE du 18 nov. 2004
+(RO 2004 4971) ont actuellement une nouvelle teneur.
 RO 2004 4599
 RS 916.01
 
@@ -384,8 +408,8 @@ RS 916.01
 
 Ordonnance sur le libre-échange
 
-Annexe 124
-Numéro de tarif25
+Annexe 134
+Numéro de tarif35
 
 Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
@@ -429,7 +453,7 @@ Tarif normal moins
 applicable
 
 exempt
-ct26 119: exempt
+ct36 119: exempt
 
 ct 120: 15.–
 ct 121: 15.–
@@ -443,7 +467,7 @@ ct 128: exempt
 ct 101: exempt
 ct 101: exempt
 ct 102: exempt
-em27
+em37
 100.—
 ct 129: 47.–
 
@@ -485,9 +509,9 @@ séchées
 pas de mesures de gestion pour le moment
 œufs d’oiseaux de consommation, en coquilles, frais, conservés ou cuits
 
-24
+34
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 18 août 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. II al. 1 de l’O du 18 août 2004, en vigueur depuis le
 1er mai 2004 (RO 2004 4599).
 Textes relatifs aux numéros indiqués dans la colonne N° du tarif: v. RS 632.10 annexe ou
 dans le Tarif général suisse (publié sur Internet à l’adresse www.douane.admin.ch) ou
@@ -497,10 +521,10 @@ ct = contingent tarifaire: droit de douane préférentiel dans les limites d’u
 annuelle du contingent tarifaire indiqué par le numéro selon l’annexe 2 resp. l’annexe 4.
 em = élément mobile
 
-25
+35
 
-26
-27
+36
+37
 
 7
 
@@ -691,7 +715,7 @@ ex 9090[15]
 2011
 5000
 0811. ex 1000[16]
-ex 2090[16]
+ex 2090[17]
 9010
 9090
 [10]
@@ -700,6 +724,7 @@ ex 2090[16]
 [14]
 [15]
 [16]
+[17]
 
 Etats de l’AELE
 Tarif normal moins
@@ -773,6 +798,7 @@ noires
 maïs doux
 aulx non mélangés
 pignons
+sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre
 sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre
 
 9
@@ -1684,108 +1710,46 @@ Tarif normal moins
 1.50
 2.—
 
-632.421.0
-
 Ordonnance sur le libre-échange
 
-Annexe 2
+632.421.0
+Annexe 238
 (art. 2)
-Numéro
-du contingent
-tarifaire
 
-Désignation de la marchandise
+Numéro du
+contingent
+tarifaire
 
 Numéro
 du tarif
 
-Contingent tarifaire
+32
 
-Office
-compétent
+2309.1021/
+1029
 
-101
-
-Jambons et leurs morceaux, non
-désossés, de l’espèce porcine
-(autres que de sangliers), salés ou
-en saumure, séchés ou fumés
-Jambons et leurs morceaux, désossés, de l’espèce porcine (autres que
-de sangliers), salés ou en saumure,
-séchés ou fumés
-Viandes séchées de l’espèce bovine
-
-ex
-0210.1191
-
-1000 poids net
-en tonnes
-
-OFAG28
+Désignation de la marchandise
 
 102
-201
+
+Aliments pour chiens et chats, conditionnés
+pour la vente au détail, en récipients fermés
+hermétiquement
+ex 0210.1191 Jambons et leurs morceaux, non désossés,
+de l’espèce porcine (autres que de sangliers),
+salés ou en saumure, séchés ou fumés
+ex 0210.1991 Jambons et leurs morceaux, désossés, de l’espèce
+porcine (autres que de sangliers), salés ou en
+saumure, séchés ou fumés
+ex 0210.2010 Viandes séchées de l’espèce bovine
+
 103
-104
-
-28
-29
-
-Fromages et caillebottes, importés
-au titre du contingent exonéré de
-droits de douane de l’AELE
-Plumes des espèces utilisées pour
-le rembourrage et duvets, autres
-que bruts, lavés
-Plants sous forme de porte-greffe
-de fruits à pépins (issus de semis
-ou de multiplication végétative):
-– greffés, à racines nues
-– greffés, avec motte
-– non greffés, à racines nues
-– non greffés, avec motte
-Plants sous forme de porte-greffe
-de fruits à noyaux (issus de semis
-ou de multiplication végétative)
-– greffés, à racines nues
-– greffés, avec motte
-– non greffés, à racines nues
-– non greffés, avec motte
-Arbres, arbustes, arbrisseaux et
-buissons, à fruits comestibles, à
-racines nues:
-– de fruits à pépins
-– de fruits à noyaux
-Arbres, arbustes, arbrisseaux et
-buissons, à fruits comestibles, avec
-motte:
-– de fruits à pépins
-– de fruits à noyaux
-
-ex
-0210.1991
-0210.2010
-
-200 poids net
-en tonnes
-0406.1010/ 60 poids net
-0406.9099 en tonnes
-
-OFAG
 
 0505.1090
 
-13,2 poids net
-en tonnes
+101
 
-AFD
-
-60 000 unités
-
-OFAG
-
-AFD29
-
+104
 0602.2011
 0602.2019
 0602.2021
@@ -1795,258 +1759,574 @@ AFD29
 0602.2039
 0602.2041
 0602.2049
-
 0602.2071
 0602.2072
 
+105
+
 0602.2081
 0602.2082
+0603.1031
+0603.1041
 
-Office fédéral de l’agriculture
-Administration fédérale des douanes
+0603.1051
+0603.1059
+
+38
+
+Plumes des espèces utilisées pour le rembourrage
+et duvets, autres que bruts, lavés
+Plants sous forme de porte-greffe de fruits à
+pépins (issus de semis ou de multiplication
+végétative):
+– greffés, à racines nues
+– greffés, avec motte
+– non greffés, à racines nues
+– non greffés, avec motte
+Plants sous forme de porte-greffe de fruits à
+noyaux (issus de semis ou de multiplication
+végétative):
+– greffés, à racines nues
+– greffés, avec motte
+– non greffés, à racines nues
+– non greffés, avec motte
+Arbres, arbustes, arbrisseaux et buissons, à fruits
+comestibles, à racines nues:
+– de fruits à pépins
+– de fruits à noyaux
+Arbres, arbustes, arbrisseaux et buissons, à fruits
+comestibles, avec motte:
+– de fruits à pépins
+– de fruits à noyaux
+Oeillets, coupés, pour bouquets ou pour
+ornements, frais, du 1er mai au 25 octobre
+Roses, coupées, pour bouquets ou pour
+ornements, fraîches, du 1er mai au 25 octobre
+Fleurs et boutons de fleurs (autres que les œillets
+et les roses), coupés, pour bouquets ou pour
+ornements, frais, du 1er mai au 25 octobre:
+– ligneux
+– autres que ligneux
+
+Contingent
+tarifaire
+
+6000 poids brut
+en tonnes
+1000 poids net
+en tonnes
+
+200 poids net
+en tonnes
+13,2 poids net
+en tonnes
+60 000 unités
+
+1000 poids net
+en tonnes
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 18 août 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4599).
 
 17
 
 632.421.0
 
+Numéro du
+contingent
+tarifaire
+
 Régime tarfaire selon les accords avec la CEE et la CECA
 
 Numéro
-du contingent
-tarifaire
+du tarif
+
+106
+0702.0010
+0702.0020
+0702.0030
+0702.0090
+107
+
+0705.1111
+
+108
+
+0705.2110
+
+109
+
+0709.3010
+
+110
+
+0709.9050
+
+111
+0809.1011
+0809.1091
 
 Désignation de la marchandise
 
-105
+Contingent
+tarifaire
 
-Oeillets, coupés, pour bouquets ou 0603.1031
-pour ornements, frais, du 1er mai
-au 25 octobre
-0603.1041
-Roses, coupées, pour bouquets ou
-pour ornements, fraîches, du 1er mai
-au 25 octobre
-Fleurs et boutons de fleurs (autres
-que les œillets et les roses), coupés,
-pour bouquets ou pour ornements,
-frais, du 1er mai au 25 octobre:
-– ligneux
-0603.1051
-– autres que ligneux
-0603.1059
-Tomates, à l’état frais ou réfrigéré
+Tomates, à l’état frais ou réfrigéré:
 
-106
-
-111
+10 000 poids
+net en tonnes
 
 – tomates cerises (cherry):
 du 21 octobre au 30 avril
 – tomates Peretti (forme allongée):
 du 21 octobre au 30 avril
-– autres tomates d’un diamètre
-de 80 mm ou plus (tomates
-charnues):
+– autres tomates d’un diamètre de 80 mm ou
+plus (tomates charnues):
 du 21 octobre au 30 avril
-– autres:
-du 21 octobre au 30 avril
-– Salade iceberg sans feuille
-externe:
+– autres: du 21 octobre au 30 avril
+Salade iceberg sans feuille externe:
 du 1er janvier à la fin février
-– Chicorées Witloof, à l’état frais
-ou réfrigéré:
+Chicorées Witloof, à l’état frais ou réfrigéré:
 du 21 mars au 30 septembre
-– Aubergines, à l’état frais ou
-réfrigéré:
+Aubergines, à l’état frais ou réfrigéré:
 du 16 octobre au 31 mai
-– Courgettes (y compris les fleurs
-de courgettes), à l’état frais ou
-réfrigéré:
-du 31 octobre au 19 avril
+Courgettes (y compris les fleurs de courgettes), à
+l’état frais ou réfrigéré: du 31 octobre au 19 avril
 Abricots, frais
+– à découvert: du 1er septembre au 30 juin
+– autrement emballés:
+du 1er septembre au 30 juin
+Fraises, fraîches: du 1er septembre au 14 mai
 
 112
 
-– à découvert:
-du 1er septembre au 30 juin
-– autrement emballés:
-du 1er septembre au 30 juin
-– Fraises, fraîches:
-
-107
-108
-109
-110
+0810.1010
 
 113
 
-18
-
-Numéro
-du tarif
-
-Contingent tarifaire
-
-Office
-compétent
-
-1000 poids net
-en tonnes
-
-AFD
-
-10 000 poids net
-en tonnes
-
-AFD
-
-2000 poids net
-en tonnes
-
-AFD
-
-2000 poids net
-en tonnes
-
-AFD
-
-1000 poids net
-en tonnes
-
-AFD
-
-2000 poids net
-en tonnes
-
-AFD
-
-2000 poids net
-en tonnes
-
-AFD
-
-10 000 poids net
-en tonnes
-
-AFD
-
-38,5 millions
-de litres
-
-AFD
-
-0702.0010
-0702.0020
-
-0702.0030
-0702.0090
-0705.1111
-0705.2110
-0709.3010
-
-0709.9050
-
-0809.1011
-0809.1091
-
-0810.1010
-du 1er septembre au 14 mai
-Eaux, y compris les eaux minérales et 2202.1000
-les eaux gazéifiées, additionnées de
-sucre ou d’autres édulcorants ou
-aromatisées
-
-632.421.0
-
-Ordonnance sur le libre-échange
-
-Numéro
-du contingent
-tarifaire
-
-Désignation de la marchandise
-
-Numéro
-du tarif
-
-Contingent tarifaire
-
-Office
-compétent
+2202.1000
 
 114
 
-Autres boissons non alcooliques
-
 2202.9090
-
-AFD
 
 115
 
-Porto (selon description30), en réci- 2204.2150
-pients d’une contenance n’excédant
-pas 2 l.
-Retsina (selon description31), en
-récipients d’une contenance:
-– n’excédant pas 2 l
-ex
-2204.2121
+Porto (selon description[1]), en récipients d’une
+contenance n’excédant pas 2 l.
+Retsina (selon description[2]), en récipients d’une
+contenance:
+ex 2204.2121 – n’excédant pas 2 l
 – excédant 2 l
-– excédant 13% vol.
-ex
-2204.2921
-– n’excédant pas 13% vol.
-ex
-2204.2922
-Aliments pour chiens et chats, con- 2309.1021/
-ditionnés pour la vente au détail, en 1029
-récipients fermés hermétiquement
-Cigarettes contenant du tabac, d’un 2402.2020
-poids unitaire n’excédant pas 1,35 g
-Tabac à fumer, même contenant
+ex 2204.2921 – excédant 13 % vol.
+ex 2204.2922 – n’excédant pas 13 % vol.
+2402.2020
+Cigarettes contenant du tabac, d’un poids
+unitaire n’excédant pas 1,35 g
 2403.1000
-des succédanés de tabac en toute
-proportion
+Tabac à fumer, même contenant des succédanés
+de tabac en toute proportion
+0101.9095
+Chevaux vivants (à l’excl. des animaux
+reproducteurs de race pure et de boucherie)
+0207.1481
+Poitrines de coq et de poules, congelées
 
+116
+
+117
+118
+119
+120
+
+18
+
+2204.2150
+
+Eaux, y compris les eaux minérales et les eaux
+gazéifiées, additionnées de sucre ou d’autres
+édulcorants ou aromatisées
+Autres boissons non alcooliques
+
+2000 poids net
+en tonnes
+2000 poids net
+en tonnes
+1000 poids net
+en tonnes
+2000 poids net
+en tonnes
+2000 poids net
+en tonnes
+
+10 000 poids
+net en tonnes
+38,5 millions
+de litres
 14,3 millions
 de litres
 100 000 litres
 50 000 litres
 
-AFD
-
-6000 poids brut
-en tonnes
-
-AFD
-
 266,2 poids net
 en tonnes
 108,9 poids net
 en tonnes
+100 têtes
+2000 poids net
+en tonnes
 
-AFD
+Ordonnance sur le libre-échange
 
-116
+632.421.0
 
-32
-117
-118
+Numéro du
+contingent
+tarifaire
 
-30
-31
+Numéro
+du tarif
 
-AFD
+Désignation de la marchandise
 
-AFD
+Contingent
+tarifaire
+
+121
+
+0207.1491
+
+1200 poids net
+en tonnes
+
+122
+
+0207.2781
+
+Morceaux et abats comestibles de coqs et de
+poules, y compris les foies (à l’exclusion des
+poitrines), congelés
+Poitrines de dindons et de dindes, congelées
+
+123
+
+0207.2791
+
+124
+
+0207.3311
+
+125
+
+0207.3400
+
+Morceaux et abats comestibles de dindons et de
+dindes, y compris les foies (à l’exclusion des
+poitrines), congelés
+Canards, non découpés en morceaux, congelés
+
+130
+
+Foies gras de canards, oies ou pintades, frais ou
+réfrigérés
+0207.3691
+Morceaux et abats comestibles de canards, oies
+ou pintades, congelés (à l’exclusion des foies
+gras)
+0208.1000
+Viandes et abats comestibles de lapins ou de
+lièvres, frais, réfrigérés ou congelés
+0208.9010
+Viandes et abats comestibles de gibier, frais,
+réfrigérés ou congelés (à l’exclusion de ceux de
+lièvres et de sangliers)
+ex 0407.0010 Œufs d’oiseaux de consommation, en coquilles,
+frais, conservés ou cuits
+ex 0409.0000 Miel naturel d’acacia
+
+131
+
+ex 0409.0000 Miel naturel autre (sauf acacia)
+
+132
+
+0707.0030
+
+133
+
+0707.0031
+
+134
+
+0707.0050
+
+135
+
+0709.6012
+
+136
+
+0711.9000
+
+137
+
+0712.2000
+
+126
+127
+128
+129
+
+Concombres pour la conserve, d’une longueur
+excédant 6 cm mais n’excédant pas 12 cm, frais
+ou réfrigérés, du 21 octobre au 14 avril
+Concombres pour la conserve, d’une longueur
+excédant 6 cm mais n’excédant pas 12 cm, frais
+ou réfrigérés, du 15 avril au 20 octobre
+Cornichons frais ou réfrigérés
+Poivrons à l’état frais ou réfrigérés
+du 1er avril au 31 octobre
+Légumes et mélanges de légumes, conservés
+provisoirement (au moyen de gaz sulfureux
+ou dans de l’eau salée, soufrée ou additionnée
+d’autres substances servant à assurer
+provisoirement leur conservation),
+mais impropres à l’alimentation en l’état
+Oignons, séchés, même coupés en morceaux ou
+en tranches ou bien broyés ou pulvérisés, mais
+non autrement préparés
+
+800 poids net
+en tonnes
+600 poids net
+en tonnes
+700 poids net
+en tonnes
+20 poids net en
+tonnes
+100 poids net
+en tonnes
+1700 poids net
+en tonnes
+100 poids net
+en tonnes
+150 poids net
+en tonnes
+200 poids net
+en tonnes
+50 poids net en
+tonnes
+100 poids net
+en tonnes
+100 poids net
+en tonnes
+300 poids net
+en tonnes
+1300 poids net
+en tonnes
+150 poids net
+en tonnes
+
+100 poids net
+en tonnes
+
+19
+
+632.421.0
+
+Régime tarfaire selon les accords avec la CEE et la CECA
+
+Numéro du
+contingent
+tarifaire
+
+Numéro
+du tarif
+
+Désignation de la marchandise
+
+Contingent
+tarifaire
+
+138
+
+0713.1011
+
+1000 poids net
+en tonnes
+
+139
+
+0713.1019
+
+140
+
+0809.4013
+
+141
+
+0810.1011
+
+Pois (Pisum sativum), secs, écossés, en grains
+entiers, non travaillés, pour l’alimentation des
+animaux
+Pois (Pisum sativum), secs, écossés, en grains
+entiers, non travaillés (à l’exclusion de ceux pour
+l’alimentation des animaux, pour usages
+techniques ou pour la fabrication de la bière)
+Prunes, fraîches, à découvert,
+du 1er juillet au 30 septembre
+Fraises, fraîches, du 15 mai au 31 août
+
+142
+
+0810.2011
+
+Framboises, fraîches, du 1er juin au 14 septembre
+
+143
+
+149
+
+ex 0811.1000 Fraises, non cuites ou cuites à l’eau ou à la
+vapeur, congelées, sans addition de sucre ou
+d’autres édulcorants, en gros, pour la mise en
+œuvre
+ex 0811.2090 Framboises, mûres de ronce ou de mûrier,
+mûres-framboises et groseilles à grappes ou
+à maquereaux, non cuites ou cuites à l’eau ou
+à la vapeur, congelées, sans addition de sucre
+ou d’autres édulcorants, en gros, pour la mise
+en œuvre
+0811.9010
+Myrtilles, non cuites ou cuites à l’eau ou à la
+vapeur, congelées, même additionnées de sucre
+ou d’autres édulcorants, en gros, pour la mise en
+œuvre
+0811.9090
+Fruits comestibles, non cuits ou cuits à l’eau ou à
+la vapeur, congelés, même additionnés de sucre
+ou d’autres édulcorants (à l’exclusion des fraises,
+des framboises, des mûres de ronce ou de mûrier,
+des mûres-framboises, des groseilles à grappe ou
+à maquereaux, des myrtilles et des fruits
+tropicaux)
+0904.2090
+Piments du genre Capsicum ou du genre Pimenta, séchés ou broyés ou pulvérisés, travaillés
+1001.9040
+Froment (blé) et méteil (à l’exclusion du froment
+(blé) dur), dénaturés, pour l’alimentation des
+animaux
+1005.9030
+Maïs pour l’alimentation des animaux
+
+150
+
+2003.1000
+
+151
+
+2207.1000
+
+152
+
+2207.2000
+
+144
+
+145
+
+146
+
+147
+148
+
+20
+
+Champignons du genre Agaricus, préparés ou
+conservés autrement qu’au vinaigre ou à l’acide
+acétique
+Alcool éthylique non dénaturé d’un titre
+alcoométrique volumique de 80 % vol. ou plus
+Alcool éthylique et eaux-de-vie dénaturés de
+tous titres
+
+1000 poids net
+en tonnes
+600 poids net
+en tonnes
+200 poids net
+en tonnes
+250 poids net
+en tonnes
+1000 poids net
+en tonnes
+1000 poids net
+en tonnes
+
+200 poids net
+en tonnes
+1000 poids net
+en tonnes
+
+150 poids net
+en tonnes
+50 000 poids
+net en tonnes
+13 000 poids
+net en tonnes
+1700 poids net
+en tonnes
+5000 poids net
+en tonnes
+2000 poids net
+en tonnes
+
+Ordonnance sur le libre-échange
+
+632.421.0
+
+Numéro du
+contingent
+tarifaire
+
+Numéro
+du tarif
+
+Désignation de la marchandise
+
+Contingent
+tarifaire
+
+153
+
+2208.6020
+
+201
+
+0406.1010/
+0406.9099
+
+Vodka, en récipients d’une contenance
+n’excédant pas 2 l
+Fromages et caillebottes, importés au titre du
+contingent exonéré de droits de douane de
+l’AELE
+
+500 poids net
+en tonnes
+60 poids net en
+tonnes
+
+[1]
+[2]
 
 Description: par vin de «Porto», on entend un vin de qualité produit dans la région
 déterminée portugaise portant ce nom au sens du Règlement (CEE) no 823/87.
 Description: par vin de «Retsina», on entend un vin de table au sens des dispositions
 communautaires visées à l’art. 17 et l’annexe I du Règlement (CEE) no 822/87.
 
-19
+21
 
 632.421.0
 
@@ -2064,9 +2344,9 @@ No du tarif d’exportation*
 8
 35
 36
-* RS 632.10, annexe
+*
 
-20
+22
 
 No du tarif d’exportation
 
@@ -2130,6 +2410,8 @@ exempt
 exempt
 exempt
 
+RS 632.10 annexe
+
 37
 38
 41
@@ -2142,7 +2424,7 @@ exempt
 Ordonnance sur le libre-échange
 
 632.421.0
-Annexe 432
+Annexe 439
 
 Numéro du
 contingent
@@ -2243,7 +2525,7 @@ ex 0409.0000 Miel naturel autre (sauf acacia)
 128
 129
 
-32
+39
 
 Concombres pour la conserve, d’une longueur
 excédant 6 cm mais n’excédant pas 12 cm, frais
@@ -2252,8 +2534,8 @@ Concombres pour la conserve, d’une longueur
 excédant 6 cm mais n’excédant pas 12 cm, frais
 ou réfrigérés, du 15 avril au 20 octobre
 Cornichons frais ou réfrigérés
-Poivrons à l’état frais ou réfrigérés du 1er avril au
-31 octobre
+Poivrons à l’état frais ou réfrigérés
+du 1er avril au 31 octobre
 
 1333 poids net
 en tonnes
@@ -2288,11 +2570,11 @@ en tonnes
 1118 poids net
 en tonnes
 
-Introduite par le ch. II al. 2 de l'O du 18 août 2004, en vigueur du 1er mai 2004
+Introduite par le ch. II al. 2 de l’O du 18 août 2004, en vigueur du 1er mai 2004
 au 31 déc. 2004 (RO 2004 4599). Voir aussi les disp. fin. de cette modification avant les
 annexes.
 
-21
+23
 
 632.421.0
 
@@ -2352,8 +2634,8 @@ Pois (Pisum sativum), secs, écossés, en grains
 entiers, non travaillés (à l’exclusion de ceux pour
 l’alimentation des animaux, pour usages
 techniques ou pour la fabrication de la bière)
-Prunes, fraîches, à découvert, du 1er juillet au
-30 septembre
+Prunes, fraîches, à découvert,
+du 1er juillet au 30 septembre
 Fraises, fraîches, du 15 mai au 31 août
 
 142
@@ -2405,7 +2687,7 @@ animaux
 147
 148
 
-22
+24
 
 67 poids net en
 tonnes
@@ -2493,10 +2775,10 @@ en tonnes
 333 poids net
 en tonnes
 
-23
+25
 
 632.421.0
 
-24
+26
 
 Régime tarfaire selon les accords avec la CEE et la CECA
