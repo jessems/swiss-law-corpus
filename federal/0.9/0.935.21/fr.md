@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2001-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20010929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20010929-fr-pdf-a.pdf"
+version: "2004-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20041216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20041216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 19751
 Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 18 décembre 2015)
+(Etat le 10 mai 2005)
 
 Constitution
 Art. 1
@@ -41,8 +41,6 @@ tourisme en vue de contribuer à l’expansion économique, à la compréhension
 des droits et des libertés humaines fondamentales sans distinction de race, de sexe,
 de langue ou de religion. L’Organisation prendra toutes les mesures nécessaires en
 vue d’atteindre cet objectif.
-2. Dans la poursuite de cet objectif, l’Organisation prêtera une attention particulière
-aux intérêts des pays en voie de développement dans le domaine du tourisme.
 
 RO 1976 95; FF 1975 II 158
 1
@@ -52,8 +50,10 @@ RO 1976 94
 
 0.935.21
 
-Services
+Industrie
 
+2. Dans la poursuite de cet objectif, l’Organisation prêtera une attention particulière
+aux intérêts des pays en voie de développement dans le domaine du tourisme.
 3. Afin d’affirmer le rôle central qu’elle est appelée à jouer dans le domaine du
 tourisme, l’Organisation établira et maintiendra une coopération efficace avec les
 organes compétents des Nations Unies et ses institutions spécialisées.
@@ -93,20 +93,19 @@ extérieures.
 2. Les territoires ou groupes de territoires dont les organismes nationaux de tourisme sont Membres effectifs de l’UIOOT à la date de l’adoption des présents Statuts par l’Assemblée générale extraordinaire de l’UIOOT, ont le droit de devenir,
 sans nécessité de vote, Membres associés de l’Organisation, sous réserve de
 l’approbation de l’Etat qui assume la responsabilité de leurs relations extérieures,
-lequel doit également déclarer, en leur nom, que ces territoires ou groupes de territoires adoptent les Statuts de l’Organisation et acceptent les obligations inhérentes à
-la qualité de Membre.
-2
+lequel doit également déclarer, en leur nom, que ces territoires ou groupes de terri2
 
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
 0.935.21
 
+toires adoptent les Statuts de l’Organisation et acceptent les obligations inhérentes à
+la qualité de Membre.
 3. Des territoires ou groupes de territoires peuvent devenir Membres associés de
 l’Organisation si leur candidature obtient l’approbation préalable de l’Etat Membre
-qui assume la responsabilité de leurs relations extérieures, lequel doit également
-déclarer, en leur nom, que ces territoires ou groupes de territoires adoptent les Statuts de l’Organisation et acceptent les obligations inhérentes à la qualité de Membre.
-L’Assemblée doit approuver ces candidatures à la majorité des deux tiers des Membres effectifs présents et votants, sous réserve que ladite majorité comprenne la
-majorité des Membres effectifs de l’Organisation.
+qui assume la responsabilité de leurs relations extérieures, lequel doit également déclarer, en leur nom, que ces territoires ou groupes de territoires adoptent les Statuts
+de l’Organisation et acceptent les obligations inhérentes à la qualité de Membre.
+L’Assemblée doit approuver ces candidatures à la majorité des deux tiers des Membres effectifs présents et votants, sous réserve que ladite majorité comprenne la majorité des Membres effectifs de l’Organisation.
 4. Lorsqu’un Membre associé de l’Organisation devient responsable de la conduite
 de ses relations extérieures, il a le droit de devenir Membre effectif de l’Organisation
 au moyen d’une déclaration formelle écrite, par laquelle il notifie au Secrétaire général qu’il adopte les Statuts de l’Organisation et qu’il accepte les obligations inhérentes à la qualité de Membre effectif.
@@ -122,25 +121,24 @@ affiliés de l’Organisation sous réserve que leur candidature à la qualité 
 soit présentée par écrit au Secrétariat général et qu’elle soit approuvée par l’Assemblée à la majorité des deux tiers des Membres effectifs présents et votants, sous
 réserve que ladite majorité comprenne la majorité des Membres effectifs de
 l’Organisation.
-4. Des organisations commerciales ou des associations qui s’occupent d’intérêts
-définis dans le paragraphe 1 ci-dessus, peuvent devenir Membres affiliés de l’Organisation, sous réserve que leur candidature à la qualité de Membre soit soumise par
+4. Des organisations commerciales ou des associations qui s’occupent d’intérêts définis dans le paragraphe 1 ci-dessus, peuvent devenir Membres affiliés de l’Organisation, sous réserve que leur candidature à la qualité de Membre soit soumise par
 écrit au Secrétaire général et appuyé par l’Etat sous la juridiction duquel le siège du
 candidat se trouve situé. Lesdites candidatures doivent être approuvées par
 l’Assemblée à la majorité des deux tiers des Membres effectifs présents et votants,
 sous réserve que ladite majorité comprenne la majorité des Membres effectifs de
 l’Organisation.
-5. Il peut être constitué un Comité des Membres affiliés, qui établit son propre
-règlement, soumis à l’approbation de l’Assemblée. Le Comité peut être représenté
-aux réunions de l’Organisation. Il peut demander l’inscription de questions à l’ordre
-du jour de ces réunions. Il peut également formuler des recommandations à ces
-réunions.
 
 3
 
 0.935.21
 
-Services
+Industrie
 
+5. Il peut être constitué un Comité des Membres affiliés, qui établit son propre
+règlement, soumis à l’approbation de l’Assemblée. Le Comité peut être représenté
+aux réunions de l’Organisation. Il peut demander l’inscription de questions à l’ordre
+du jour de ces réunions. Il peut également formuler des recommandations à ces
+réunions.
 6. Les Membres affiliés peuvent participer, à titre individuel ou groupés au sein du
 Comité des Membres affiliés, aux activités de l’Organisation.
 
@@ -167,24 +165,25 @@ Art. 9
 1. L’Assemblée est l’organe suprême de l’Organisation; elle est composée de délégués représentant les Membres effectifs.
 2. Lors des sessions de l’Assemblée, les Membres effectifs et associés ne pourront
 se faire représenter par plus de cinq délégués, dont l’un sera nommé Chef de délégation par les Membres.
-3. Le Comité des Membres affiliés peut désigner jusqu’à concurrence de trois
-observateurs et chaque Membre affilié peut nommer un observateur pour participer
-aux travaux de l’Assemblée.
+3. Le Comité des Membres affiliés peut désigner jusqu’à concurrence de trois observateurs et chaque Membre affilié peut nommer un observateur pour participer aux
+travaux de l’Assemblée.
 Art. 10
 L’Assemblée se réunit en session ordinaire tous les deux ans et, également, en session extraordinaire lorsque les circonstances l’exigent. Les sessions extraordinaires
 peuvent être convoquées à la demande du Conseil ou de la majorité des Membres
 effectifs de l’Organisation.
 Art. 11
 L’Assemblée adopte son propre Règlement.
+
+4
+
+Organisation mondiale du tourisme – statuts
+
+0.935.21
+
 Art. 12
 L’Assemblée peut examiner toute question et formuler des recommandations sur
 tout sujet relevant de la compétence de l’Organisation. Outre celles qui lui sont
 conférées par ailleurs dans les présents Statuts, ses attributions sont les suivantes:
-
-4
-
-Organisation mondiale du tourisme. Statuts
-
 a)
 
 élire son Président et ses Vice-Présidents;
@@ -200,8 +199,6 @@ nommer le Secrétaire général sur la recommandation du Conseil;
 d)
 
 approuver le Règlement financier de l’Organisation;
-
-0.935.21
 
 e)
 
@@ -256,20 +253,17 @@ session.
 3. Le Président est responsable devant l’Assemblée au cours des sessions de celle-ci.
 4. Le Président représente l’Organisation pendant la durée de son mandat dans toutes les manifestations où cette représentation est nécessaire.
 
+5
+
+0.935.21
+
+Industrie
+
 Conseil exécutif
 Art. 14
 1. Le Conseil se compose de Membres effectifs élus par l’Assemblée à raison d’un
 Membre pour cinq Membres effectifs, conformément au Règlement arrêté par
 l’Assemblée, en vue d’atteindre une répartition géographique juste et équitable.
-5
-
-0.935.21
-
-Services
-
-1bis. L’Etat hôte du siège de l’Organisation dispose de façon permanente d’un siège
-supplémentaire au Conseil exécutif, doté du droit de vote, et qui n’est pas affecté par
-la procédure prévue au par. 1 précédent en ce qui concerne la répartition géographique des sièges de l’Organisation.2
 2. Un membre associé, désigné par les Membres associés de l’Organisation, peut
 participer aux travaux du Conseil, sans droit de vote.
 3. Un représentant du Comité des Membres affiliés peut participer aux travaux du
@@ -289,14 +283,13 @@ Le Conseil adopte son propre Règlement.
 Art. 19
 Les fonctions du Conseil, outre celles qui lui sont par ailleurs conférées dans les présents Statuts, sont les suivantes:
 
-2
-
 6
 
 a)
 
-prendre, en consultation avec le Secrétaire général, toutes les mesures nécessaires, en exécution des décisions et des recommandations de l’Assemblée,
-et faire rapport à celle-ci;
+prendre, en consultation avec le Secrétaire général, toutes les mesures
+nécessaires, en exécution des décisions et des recommandations de
+l’Assemblée, et faire rapport à celle-ci;
 
 b)
 
@@ -311,11 +304,7 @@ d)
 examiner le programme général de travail de l’Organisation élaboré par le
 Secrétaire général, avant sa présentation à l’Assemblée;
 
-Introduit par la D de l’Assemblée générale du 14 oct. 1983. Nouvelle teneur selon la mod.
-de l’Assemblée générale du 24 oct. 1997, appliquée provisoirement depuis le 24 oct. 1997
-(RO 2017 3803).
-
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
 0.935.21
 
@@ -353,8 +342,7 @@ du Conseil. Il soumet au Conseil des rapports sur les activités de l’Organisa
 comptes de gestion et le projet de programme général de travail ainsi que les propositions budgétaires de l’Organisation.
 3. Le Secrétaire général assure la représentation juridique de l’Organisation.
 Art. 24
-1. Le Secrétaire général nomme le personnel du Secrétariat, conformément au
-Règlement du personnel approuvé par l’Assemblée.
+1. Le Secrétaire général nomme le personnel du Secrétariat, conformément au Règlement du personnel approuvé par l’Assemblée.
 2. Le personnel de l’Organisation est responsable devant le Secrétaire général.
 3. La considération dominante dans le recrutement et la fixation des conditions
 d’emploi du personnel doit être la nécessité d’assurer à l’Organisation les services de
@@ -365,13 +353,11 @@ d’un recrutement effectuée sur une base géographique aussi large que possibl
 
 0.935.21
 
-Services
+Industrie
 
 4. Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
 sollicitent ni n’acceptent d’instructions d’aucun gouvernement ni d’aucune autorité
-extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur
-situation de fonctionnaires internationaux et ne sont responsables qu’envers
-l’Organisation.
+extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires internationaux et ne sont responsables qu’envers l’Organisation.
 
 Budget et dépenses
 Art. 25
@@ -394,23 +380,20 @@ quorum aux réunions de l’Assemblée.
 2. La présence de la majorité des Membres effectifs du Conseil est nécessaire pour
 qu’il y ait quorum aux réunions du Conseil.
 
-Vote
-Art. 28
-Chaque Membre effectif dispose d’une voix.
-
 8
 
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
 0.935.21
 
+Vote
+Art. 28
+Chaque Membre effectif dispose d’une voix.
 Art. 29
 1. Sous réserve de dispositions contraires des présents Statuts, les décisions en toutes matières sont prises à l’Assemblée, à la majorité simple des Membres effectifs
 présents et votants.
-2. Pour les décisions sur des questions entraînant des obligations budgétaires et
-financières pour les Membres, ainsi que sur le lieu du siège de l’Organisation, et
-pour toute autre question que la majorité simple des Membres effectifs estime d’une
-importance particulière, la majorité des deux tiers des Membres effectifs présents et
+2. Pour les décisions sur des questions entraînant des obligations budgétaires et financières pour les Membres, ainsi que sur le lieu du siège de l’Organisation, et pour
+toute autre question que la majorité simple des Membres effectifs estime d’une importance particulière, la majorité des deux tiers des Membres effectifs présents et
 votants est nécessaire à l’Assemblée.
 Art. 30
 Les décisions du Conseil sont prises à la majorité simple des membres présents et
@@ -421,9 +404,7 @@ Capacité juridique, privilèges et immunités
 Art. 31
 L’Organisation possède la personnalité juridique.
 Art. 32
-L’Organisation bénéficie, sur le territoire des Etats Membres, des privilèges et
-immunités nécessaires à l’exercice de ses fonctions. Ces privilèges et immunités
-peuvent être définis par des accords conclus par l’Organisation.
+L’Organisation bénéficie, sur le territoire des Etats Membres, des privilèges et immunités nécessaires à l’exercice de ses fonctions. Ces privilèges et immunités peuvent être définis par des accords conclus par l’Organisation.
 
 Amendements
 Art. 33
@@ -432,18 +413,20 @@ Secrétaire général, qui le communique aux Membres effectifs six mois au moins
 avant qu’il soit soumis à l’examen de l’Assemblée.
 2. Un amendement est adopté par l’Assemblée à la majorité des deux tiers des
 Membres effectifs présents et votants.
-3. Un amendement entre en vigueur pour tous les Membres lorsque les deux tiers
-des Etats Membres ont notifié leur approbation de celui-ci au Gouvernement dépositaire.
 
 9
 
 0.935.21
 
-Services
+Industrie
+
+3. Un amendement entre en vigueur pour tous les Membres lorsque les deux tiers
+des Etats Membres ont notifié leur approbation de celui-ci au Gouvernement dépositaire.
 
 Suspension
 Art. 34
-1. Si l’Assemblée estime qu’un Membre persiste à poursuivre une politique contraire à l’objectif fondamental de l’Organisation, tel qu’il est décrit à l’art. 3 des
+1. Si l’Assemblée estime qu’un Membre persiste à poursuivre une politique
+contraire à l’objectif fondamental de l’Organisation, tel qu’il est décrit à l’art. 3 des
 Statuts, l’Assemblée peut, par une résolution adoptée à la majorité des deux tiers des
 Membres effectifs présents et votants, suspendre ce Membre, le privant de l’exercice
 des droits et de la jouissance des privilèges inhérents à la qualité de Membre.
@@ -464,26 +447,25 @@ Entrée en vigueur
 Art. 36
 Les présents Statuts entreront en vigueur cent vingt jours après que cinquante et un
 Etats dont les organismes officiels de tourisme sont Membres effectifs de l’UIOOT
-au moment de l’adoption des présents Statuts auront officiellement notifié au dépositaire provisoire leur approbation des Statuts et leur acceptation des obligations
-inhérentes à la qualité de Membre.
+au moment de l’adoption des présents Statuts auront officiellement notifié au dépositaire provisoire leur approbation des Statuts et leur acceptation des obligations inhérentes à la qualité de Membre.
+
+10
+
+Organisation mondiale du tourisme – statuts
+
+0.935.21
 
 Dépositaire
 Art. 37
 1. Les présents Statuts ainsi que toutes les déclarations d’acceptation des obligations
 inhérentes à la qualité de Membre doivent être déposés à titre provisoire auprès du
 Gouvernement suisse.
-
-10
-
-Organisation mondiale du tourisme. Statuts
-
-0.935.21
-
 2. Le Gouvernement suisse informe tous les Etats habilités à recevoir cette notification, de la réception de telles déclarations et de la date d’entrée en vigueur des présents Statuts.
 
 Langues et interprétation
-Art. 383
-Les langues officielles de l’Organisation sont le français, l’anglais, l’arabe, l’espagnol et le russe.
+Art. 38
+Les langues officielles de l’Organisation sont le français, l’anglais, l’espagnol et le
+russe.
 Art. 39
 Les textes français, anglais, espagnol et russe des présents Statuts font également foi.
 
@@ -502,17 +484,11 @@ dont les organismes nationaux de tourisme étaient Membres effectifs de l’UIOO
 moment de l’adoption des présents Statuts et qui ont adopté les présents Statuts sous
 réserve d’approbation, sont admis à participer aux activités de l’Organisation avec
 tous les droits et obligations d’un Membre effectif.
-
-3
-
-Nouvelle teneur selon la mod. du 25 sept. 1979, en vigueur depuis le 18 juin 2008
-(RO 2017 3395).
-
 11
 
 0.935.21
 
-Services
+Industrie
 
 Art. 43
 Au cours de l’année qui suit l’entrée en vigueur des présents Statuts, les territoires
@@ -546,23 +522,19 @@ Robert C. Lonati
 
 12
 
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
 0.935.21
-Annexe4
+Annexe
 
 Règles de financement
 1. La période financière de l’Organisation est de deux ans.
 2. L’exercice financier correspond à la période comprise entre le 1er janvier et le
 31 décembre.
-3. Le budget est financé au moyen des contributions des Membres selon une
-méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de
-chaque pays, et au moyen d’autres recettes de l’Organisation.
-4. Le budget est formulé en euros. La monnaie de paiement des contributions des
-Membres est l’euro ou toute autre monnaie ou combinaison de monnaies stipulée par
-l’Assemblée. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour
-le paiement des contributions des Membres jusqu’à concurrence du montant autorisé
-par l’Assemblée.
+3. Le budget est financé au moyen des contributions des Membres selon une méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de chaque
+pays, et au moyen d’autres recettes de l’Organisation.
+4. Le budget sera formulé en dollars des Etats-Unis. La monnaie de paiement des
+contributions des Membres est le dollar des Etats-Unis. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour le paiement des contributions des Membres, jusqu’à concurrence du montant autorisé par l’Assemblée.
 5. Un Fonds général est établi. Toutes les contributions effectuées en qualité de
 Membre conformément au par. 3, les ressources diverses et toute avance sur le
 Fonds de roulement seront créditées au Fonds général. Les dépenses d’administration et les dépenses relatives au programme général seront effectuées par le débit
@@ -584,20 +556,16 @@ l’Assemblée. Les prévisions du Conseil sont communiquées au moins trois moi
 avant la date de la réunion correspondante de l’Assemblée.
 10. L’Assemblée approuve le budget par année pour la période de deux ans et sa
 répartition pour chaque année ainsi que les comptes de gestion pour chaque année.
-
-4
-
-Mise à jour selon la mod. de l’Assemblée générale du 29 sept. 2001, appliquée provisoirement depuis le 29 sept. 2001 (RO 2017 3803).
+11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
+compétent du Conseil.
+Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 
 13
 
 0.935.21
 
-Services
+Industrie
 
-11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
-compétent du Conseil.
-Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 12. Les Membres de l’Organisation effectuent le versement de leur contribution
 dans le premier mois de l’exercice financier pour lequel elle est due. Le montant de
 cette contribution, décidé par l’Assemblée, sera communiqué aux Membres six mois
@@ -608,11 +576,9 @@ l’Organisation se verra retirer le privilège dont bénéficient les Membres s
 forme de services et du droit de vote à l’Assemblée et au Conseil, si le montant de
 ses arriérés est égal ou supérieur à la contribution due par lui pour les deux années
 financières écoulées. A la demande du Conseil, l’Assemblée peut néanmoins autoriser ce Membre à participer au vote et à bénéficier des services de l’Organisation, si
-elle constate que le manquement est dû à des circonstances indépendantes de sa
-volonté.
+elle constate que le manquement est dû à des circonstances indépendantes de sa volonté.
 14. Un Membre qui se retire de l’Organisation aura l’obligation de payer la partie
-adéquate de sa contribution sur une base de prorata jusqu’à la date où son retrait
-devient effectif.
+adéquate de sa contribution sur une base de prorata jusqu’à la date où son retrait devient effectif.
 En calculant la répartition pour les Membres associés et affiliés, il sera tenu compte
 du caractère différent de leur qualité de Membre et des droits limités dont ils jouissent au sein de l’Organisation.
 Fait à Mexico le 27 septembre 1970.
@@ -635,33 +601,31 @@ Robert C. Lonati
 
 0.935.21
 
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
-Champ d’application le 18 décembre 20155
+Champ d’application 16 décembre 2004
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Afghanistan
 Afrique du Sud
 Albanie
 Algérie
-Allemagne*
+Allemagne
 Andorre
 Angola
 Arabie Saoudite
 Argentine
 Arménie
-Australie
 Autriche
 Azerbaïdjan
-Bahamas
 Bahreïn
 Bangladesh
-Barbade
-Bélarus
 Belgique
 Communauté flamandea
 Bénin
@@ -670,18 +634,26 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
-Brunéi
 Bulgarie
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
+Canada
 Cap-Vert
 Chili
 Chine
 Hong Konga b
 Macaoa c
 Chypre
+Colombie
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
 
 8 mai
 12 avril
@@ -693,14 +665,10 @@ Chypre
 17 juin
 13 juin
 24 septembre
-23 septembre
 22 décembre
 29 septembre
-24 mai
 29 septembre
 19 février
-17 septembre
-9 juin
 
 1973
 1994
@@ -712,14 +680,10 @@ Chypre
 2002
 1972
 1997
-2004
 1975
 2001
-2005
 2001
 1975
-2015
-2005
 
 2 janvier
 12 avril
@@ -731,14 +695,10 @@ Chypre
 17 juin
 2 janvier
 24 octobre
-23 septembre
 22 décembre
 29 septembre
-24 mai
 29 septembre
 19 février
-17 septembre
-14 juin
 
 1975
 1994
@@ -750,14 +710,10 @@ Chypre
 2002
 1975
 1997
-2004
 1975
 2001
-2005
 2001
 1975
-2015
-2005
 
 24 octobre
 31 décembre
@@ -766,18 +722,26 @@ Chypre
 5 juillet
 21 octobre
 11 juin
-29 novembre
 21 janvier
 16 mai
 30 octobre
 24 avril
 28 novembre
+28 janvier
 29 septembre
 9 avril
 22 septembre
 17 septembre
 8 avril
 4 septembre
+12 juin
+29 juillet
+20 janvier
+28 août
+15 janvier
+26 septembre
+5 juillet
+11 décembre
 
 1997
 1974
@@ -786,18 +750,26 @@ Chypre
 1993
 1995
 1974
-2007
 1976
 1975
 1974
 1972
 1973
+2000
 2001
 1974
 1983
 1999
 1980
 1974
+1971
+1977
+1972
+1987
+1973
+1995
+1993
+1975
 
 24 octobre
 2 janvier
@@ -806,18 +778,26 @@ Chypre
 8 octobre
 21 octobre
 2 janvier
-29 novembre
 21 janvier
 16 mai
 2 janvier
 2 janvier
 2 janvier
+28 janvier
 29 septembre
 2 janvier
 5 octobre
 1er octobre
 17 septembre
 12 janvier
+2 janvier
+20 septembre
+2 janvier
+1er octobre
+2 janvier
+26 septembre
+8 octobre
+11 décembre
 
 1997
 1975
@@ -826,33 +806,31 @@ Chypre
 1993
 1995
 1975
-2007
 1976
 1975
 1975
 1975
 1975
+2000
 2001
 1975
 1983
 1999
 1981
 1975
-
-5
-
-Entrée en vigueur
-
-RO 1976 95, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
-2005 2097, 2008 2385, 2016 469.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
+1975
+1979
+1975
+1987
+1975
+1995
+1993
+1975
 15
 
 0.935.21
 
-Services
+Industrie
 
 Etats parties
 
@@ -860,15 +838,7 @@ Ratification
 Déclaration de
 succession (S)
 
-Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
 Côte d'Ivoire
-Croatie
-Cuba
 Djibouti
 Egypte
 El Salvador
@@ -904,16 +874,16 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
+Libye
+Lituanie
+Macédoine
 
-12 juin
-29 juillet
-20 janvier
-28 août
-15 janvier
-26 septembre
 5 mars
-5 juillet
-11 décembre
 30 mai
 21 mai
 10 décembre
@@ -921,15 +891,7 @@ Kirghizistan
 14 mars
 4 juillet
 
-1971
-1977
-1972
-1987
 1973
-1995
-1973
-1993
-1975
 1997
 1971
 1992
@@ -938,14 +900,6 @@ Kirghizistan
 1974
 
 2 janvier
-20 septembre
-2 janvier
-1er octobre
-2 janvier
-26 septembre
-2 janvier
-8 octobre
-11 décembre
 24 octobre
 2 janvier
 8 octobre
@@ -953,14 +907,6 @@ Kirghizistan
 21 octobre
 2 janvier
 
-1975
-1979
-1975
-1987
-1975
-1995
-1975
-1993
 1975
 1997
 1975
@@ -997,6 +943,14 @@ Kirghizistan
 2 septembre
 24 septembre
 2 septembre
+3 mars
+27 septembre
+11 juillet
+1er janvier
+18 juin
+21 avril
+26 septembre
+21 octobre
 
 2002
 1975
@@ -1026,6 +980,14 @@ Kirghizistan
 1993
 1971
 1993
+2003
+1973
+1980
+2005
+1974
+1977
+2003
+1995
 
 20 mai
 22 mai
@@ -1055,6 +1017,14 @@ Kirghizistan
 8 octobre
 2 janvier
 8 octobre
+3 mars
+2 janvier
+17 septembre
+1er janvier
+2 janvier
+21 avril
+19 octobre
+21 octobre
 
 2002
 1975
@@ -1084,6 +1054,14 @@ Kirghizistan
 1993
 1975
 1993
+2003
+1975
+1981
+2005
+1975
+1977
+2003
+1995
 
 16
 
@@ -1091,7 +1069,7 @@ Entrée en vigueur
 
 0.935.21
 
-Organisation mondiale du tourisme. Statuts
+Organisation mondiale du tourisme – statuts
 
 Etats parties
 
@@ -1099,16 +1077,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Koweït
-Laos
-Lesotho
-Liban
-Libéria
-Libye
-Lituanie
-Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -1122,38 +1090,38 @@ Mexique
 Moldova
 Monaco
 Mongolie
-Monténégro
 Mozambique
-Myanmar
 Namibie
 Népal
 Nicaragua
 Niger
 Nigéria
-Oman
 Ouganda
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Aruba a
-Curaçao a
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba) a
-Sint Maarten a
+Antilles néerlandaisesa
+Arubaa
 Pérou
 Philippines
+Pologne
+Portugal
+Madèrea
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Russie
+Rwanda
+Saint-Marin
+Saint-Siège
+Sao Tomé-et-Principe
+Sénégal
+Serbie-et-Monténégro
 
-3 mars
-27 septembre
-11 juillet
-18 juin
-14 octobre
-21 avril
-26 septembre
-21 octobre
 22 mai
 19 septembre
 6 août
@@ -1167,33 +1135,40 @@ Philippines
 2 septembre
 5 mai
 27 mars
-29 novembre
 21 octobre
-1er juin
 24 septembre
 14 mars
 4 octobre
 13 juillet
 22 septembre
-20 janvier
 12 décembre
 2 septembre
 2 avril
 17 octobre
-2 décembre
 26 juin
 10 mai
-14 août
 19 février
+14 août
+30 mai
+23 octobre
+10 février
+11 novembre
+21 novembre
+1er janvier
+29 septembre
+29 avril
+8 février
+13 septembre
+29 décembre
+6 juin
+20 juillet
+25 septembre
+9 décembre
+5 avril
+29 septembre
 
-2003
-1973
-1980
-1974
-2011
-1977
-2003
-1995
+Entrée en vigueur
+
 1975
 1991
 1974
@@ -1207,33 +1182,38 @@ Philippines
 1993
 2000
 1990
-2007
 1995
-2012
 1997
 1972
 1991
 1978
 1971
-2004
 1974
 1993
 1971
 1996
-2005
 1992
 1976
-1987
 1979
+1987
+1974
+1991
+1976
+1976
+1994
+2002
+1995
+1975
+1993 S
+1974
+1975
+1975
+1971
+1973
+1983
+1972
+2001
 
-3 mars
-2 janvier
-17 septembre
-2 janvier
-14 octobre
-21 avril
-6 octobre
-21 octobre
 22 mai
 19 septembre
 2 janvier
@@ -1247,33 +1227,38 @@ Philippines
 8 octobre
 1er janvier
 27 mars
-29 novembre
 21 octobre
-1er juin
 24 octobre
 2 janvier
 4 octobre
 20 septembre
 2 janvier
-1er juillet
 2 janvier
 8 octobre
 2 janvier
 17 octobre
-2 décembre
 26 juin
 10 mai
-1er octobre
 5 septembre
+1er octobre
+2 janvier
+23 octobre
+10 février
+11 novembre
+21 octobre
+1er janvier
+21 octobre
+29 avril
+1er janvier
+2 janvier
+29 décembre
+6 juin
+2 janvier
+2 janvier
+26 septembre
+2 janvier
+29 septembre
 
-2003
-1975
-1981
-1975
-2011
-1977
-2003
-1995
 1975
 1991
 1975
@@ -1287,49 +1272,42 @@ Philippines
 1993
 2001
 1990
-2007
 1995
-2012
 1997
 1975
 1991
 1979
 1975
-2004
 1975
 1993
 1975
 1996
-2005
 1992
 1976
+1979
 1987
-1979
-
-19 février
-19 février
-30 mai
-23 octobre
-
-1979
-1979
-1974
-1991
-
-5 septembre
-5 septembre
-2 janvier
-23 octobre
-
-1979
-1979
 1975
 1991
+1976
+1976
+1995
+2002
+1995
+1975
+1993
+1975
+1975
+1975
+1975
+1975
+1985
+1975
+2001
 17
 
 0.935.21
 
-Services
+Industrie
 
 Etats parties
 
@@ -1337,22 +1315,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Pologne
-Portugal
-Madèrea
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Russie
-Rwanda
-Saint-Marin
-Saint-Sièged
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1362,39 +1324,21 @@ Sri Lanka
 Suisse
 Swaziland
 Syrie
-Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
-Timor-Leste
 Togo
-Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
 Ukraine
 Uruguay
-Vanuatu
 Venezuela
 Vietnam
 Yémen
+Zambie
+Zimbabwe
 
-10 février
-11 novembre
-21 novembre
-1er janvier
-29 septembre
-29 avril
-8 février
-13 septembre
-29 décembre
-6 juin
-20 juillet
-25 septembre
-17 septembre
-9 décembre
-5 avril
-29 septembre
 4 octobre
 6 mai
 22 janvier
@@ -1403,22 +1347,6 @@ Yémen
 5 décembre
 12 janvier
 
-1976
-1976
-1994
-2002
-1995
-1975
-1993 S
-1974
-1975
-1975
-1971
-1973
-2015
-1983
-1972
-2001
 1991
 1974
 1993 S
@@ -1428,61 +1356,42 @@ Yémen
 1976
 
 11 août
-29 novembre
 2 février
 10 septembre
 22 mai
-2 décembre
 16 avril
-22 avril
 29 mai
 24 septembre
 6 novembre
 24 octobre
 18 mai
-8 octobre
 20 juin
 26 mars
 9 mars
+31 août
+30 juin
 
 1971
-2007
 1972
 1985
 1996
-2005
 1975
-2013
 1972
 1993
 1973
 1997
 1977
-2009
 1974
 1981
 1971
+1973
+1981
 
-18
+a
+b
 
 Entrée en vigueur
 
-10 février
-11 novembre
-21 octobre
-1er janvier
-21 octobre
-29 avril
-1er janvier
-2 janvier
-29 décembre
-6 juin
-2 janvier
-2 janvier
-17 septembre
-26 septembre
-2 janvier
-29 septembre
 4 octobre
 2 janvier
 1er janvier
@@ -1492,39 +1401,21 @@ Entrée en vigueur
 12 janvier
 1er octobre
 2 janvier
-29 novembre
 2 janvier
 26 septembre
 1er juin
-2 décembre
 16 avril
-22 avril
 2 janvier
 8 octobre
 2 janvier
 24 octobre
 18 mai
-8 octobre
 2 janvier
 17 septembre
 2 janvier
+2 janvier
+17 septembre
 
-1976
-1976
-1995
-2002
-1995
-1975
-1993
-1975
-1975
-1975
-1975
-1975
-2015
-1985
-1975
-2001
 1991
 1975
 1993
@@ -1534,65 +1425,25 @@ Entrée en vigueur
 1976
 1999
 1975
-2007
 1975
 1985
 1996
-2005
 1975
-2013
 1975
 1993
 1975
 1997
 1977
-2009
 1975
 1981
 1975
-
-0.935.21
-
-Organisation mondiale du tourisme. Statuts
-
-Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
-Zambie
-Zimbabwe
-
-31 août
-30 juin
-
-a
-b
-c
-d
-
-Entrée en vigueur
-
-1973
+1975
 1981
 
-2 janvier
-1975
-17 septembre 1981
-
-Membre associé en application de l’art. 6, par. 2.
+Membre associé en application de l'art. 6, par. 2.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
 (RAS) de la République populaire de Chine.
-A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
+c A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
 de la République populaire de Chine.
-Membre observateur permanent et non pas un Etat partie au Statuts de l’Organisation
-mondiale du tourisme
 
-19
-
-0.935.21
-
-20
-
-Services
+18
