@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446"
 title: "Verordnung vom 17. August 1994 über die Aushebung der Stellungspflichtigen (VAS)"
 short: "VAS"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000201-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.11
 
 (VAS)
-vom 17. August 1994 (Stand am 7. Dezember 1999)
+vom 17. August 1994 (Stand am 16. Mai 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 120 Absatz 1, 148 und 150 Absatz 1 des Militärgesetzes1
@@ -37,7 +37,7 @@ Männer im Inland.
 wird durch den Bundesratsbeschluss vom 17. November 19713 über den Militärdienst der Auslandschweizer und der Doppelbürger geregelt.
 3 Die Dienststelle Rotkreuzchefarzt
 
-führt die Aushebung der Anwärterinnen Rotkreuzdienst (RKD) im Sinne der Verordnung vom 19. Oktober 1994 4 über den Rotkreuzdienst in Zusammenarbeit mit den Kantonen durch.
+führt die Aushebung der Anwärterinnen Rotkreuzdienst (RKD) im Sinne der Verordnung vom 19. Oktober 19944 über den Rotkreuzdienst in Zusammenarbeit mit den Kantonen durch.
 Art. 2
 
 Umfang der Aushebung
@@ -104,6 +104,7 @@ Eidgenössische Eidgenössischen Departementes für Verteidigung,
 Bevölkerungsschutz und Sport (VBS)8 ernennt alljährlich nach Anhörung der
 betreffenden Kantone für jede Aushebungszone einen Aushebungsoffizier und
 bestimmt die Stellvertreter der Aushebungsoffiziere.
+
 6 Die Kreiskommandanten leiten den Dienstbetrieb während der Aushebung.
 7 Die Untergruppe Sanität im Generalstab ernennt den Chefarzt der Aushebung und
 
@@ -191,9 +192,12 @@ Art. 7
 Prüfung der Leistungsfähigkeit
 
 1 Das VBS regelt das Verfahren und die Bedingungen der Prüfungen.
-2 Die Daten der Prüfung der körperlichen Leistungsfähigkeit werden jährlich stati-
+2 Die
 
-stisch ausgewertet, das Bundesamt für Informatik gewährt die erforderliche technische Unterstützung.
+Daten der Prüfung der körperlichen Leistungsfähigkeit werden jährlich
+statistisch ausgewertet; das Bundesamt für Informatik und Telekommunikation
+gewährt die erforderliche technische Unterstützung.13
+
 Art. 8
 
 Eignungs- und Fachprüfungen
@@ -212,10 +216,13 @@ persönliche Wünsche berücksichtigt.
 
 11
 12
+13
 
 Fassung gemäss Ziff. I der V vom 27. Okt. 1999, in Kraft seit 1. Febr. 2000 (AS 1999
 2893).
 SR 511.12
+Fassung gemäss Anhang Ziff. II 12 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 
 3
 
@@ -225,7 +232,7 @@ Wehrpflicht
 
 2 Die Zuteilung der Waffenlosen aus Gewissensgründen richtet sich nach der Ver-
 
-ordnung vom 16. September 199613 über den waffenlosen Militärdienst aus Gewissensgründen.14
+ordnung vom 16. September 199614 über den waffenlosen Militärdienst aus Gewissensgründen.15
 3 Die Zuteilung von Frauen zu Funktionen, mit denen eine Kampfaufgabe verbunden
 
 sein kann, ist nicht zulässig.
@@ -239,7 +246,7 @@ Art. 11
 Versicherungsschutz
 
 Die Versicherung der Stellungspflichtigen wird durch das Bundesgesetz vom
-19. Juni 1992 15 über die Militärversicherung geregelt.
+19. Juni 199216 über die Militärversicherung geregelt.
 Art. 12
 
 Sold und Entschädigungen
@@ -261,7 +268,7 @@ die weiblichen Informationsoffiziere.
 
 2 Die Entschädigungen für die Aushebungsfunktionäre, die weder in einem Dienst-
 
-verhältnis zum Bund noch zu einem Kanton stehen, richtet sich nach der Verordnung vom 1. Oktober 197316 über die Entschädigungen für Kommissionsmitglieder,
+verhältnis zum Bund noch zu einem Kanton stehen, richtet sich nach der Verordnung vom 1. Oktober 197317 über die Entschädigungen für Kommissionsmitglieder,
 Experten und Beauftragte.
 Art. 13
 
@@ -286,10 +293,10 @@ usw.
 
 2 Die Kantone übernehmen:
 
-13
 14
 15
 16
+17
 
 4
 
@@ -337,17 +344,19 @@ Aushebungszonen und Aushebungskreise
 
 Das Gebiet der Eidgenossenschaft wird für die Aushebung und die Zuständigkeit der
 Aushebungsfunktionäre in Aushebungszonen und Aushebungskreise nach dem Anhang eingeteilt.
-Art. 14a17
+Art. 14a18
 
 Informationssystem
 
 1 Das Informationssystem Aushebungszone (AUZO) dient der Durchführung der
 
 Aushebung.
-2 Im AUZO werden die für die Aushebung und die anlässlich der Aushebung erhobenen Daten über Stellungspflichtige erfasst und bearbeitet.
+2 Im AUZO werden die für die Aushebung und die anlässlich der Aushebung erho-
+
+benen Daten über Stellungspflichtige erfasst und bearbeitet.
 3 Es ist ein Teilsystem des Personal-Informations-Systems der Armee (PISA)
 
-Art. 14b18
+Art. 14b19
 
 Herkunft der Daten
 
@@ -368,15 +377,15 @@ d.
 
 von den Kreiskommandos.
 
-Art. 14c19
+Art. 14c20
 
 Bearbeitete Daten
 
 1 Die aus dem PISA bezogenen Daten umfassen:
 
-17
 18
 19
+20
 
 a.
 
@@ -421,14 +430,14 @@ d.
 
 ergänzende Daten über die Durchführung der Aushebung.
 
-Art. 14d20
+Art. 14d21
 
 Zugriffsberechtigung
 
 Nur die für die Aushebung zuständigen Stellen der Untergruppe Personelles der
 Armee im Generalstab haben Zugriff auf das AUZO und nur soweit sie dies für die
 Erfüllung ihrer Aufgaben benötigen.
-Art. 14e21
+Art. 14e22
 
 Bekanntgabe der Daten
 
@@ -469,8 +478,8 @@ der Diensttauglichkeit zur Übernahme in das System «MEDISA» folgende Daten
 abgegeben:
 a.
 
-20
 21
+22
 
 6
 
@@ -503,18 +512,20 @@ Prüfungsergebnisse betreffend die körperliche und geistige Leistungsfähigkeit
 Auszeichnungen, Sehtest, Tauglichkeit, Marschfähigkeit, Tragfähigkeit und
 Hebefähigkeit.
 
-4 Prüfungsergebnisse betreffend die körperlichen Leistungsfähigkeit können den
+4
+
+Prüfungsergebnisse betreffend die körperlichen Leistungsfähigkeit können den
 lokalen Medien bekannt gegeben werden.
 5 Anonymisierte Daten und Auswertungen können anderen Stellen für die Erfüllung
-ihrer Aufgaben bekannt gegeben werden.
 
-Art. 14f22
+ihrer Aufgaben bekannt gegeben werden.
+Art. 14f23
 
 Verbund mit dem PISA
 
 Das AUZO und das PISA können zum Zweck des Datenaustausches miteinander
 verbunden werden.
-Art. 14g23
+Art. 14g24
 
 Aufbewahrungsdauer
 
@@ -529,19 +540,19 @@ Schlussbestimmungen
 
 a.
 
-die Verordnung vom 13. Dezember 198224 über die Aushebung der Wehrpflichtigen;
+die Verordnung vom 13. Dezember 198225 über die Aushebung der Wehrpflichtigen;
 
 b.
 
-die Verordnung vom 5. März 196225 über die Aushebungszonen und die
+die Verordnung vom 5. März 196226 über die Aushebungszonen und die
 Aushebungskreise.
 
 3 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-22
 23
 24
 25
+26
 
 Eingefügt durch Ziff. I der V vom 27. Okt. 1999, in Kraft seit 1. Febr. 2000 (AS 1999
 2893).
@@ -556,7 +567,7 @@ In der AS nicht veröffentlicht.
 
 Wehrpflicht
 
-Anhang 26
+Anhang27
 (Art. 14)
 
 Aushebungszonen und Aushebungskreise
@@ -641,54 +652,82 @@ Grigioni
 
 8
 
-26
+27
 
 8
 
 Fassung gemäss Ziff. II der V vom 27. Okt. 1999, in Kraft seit 1. Febr. 2000 (AS 1999
 2893).
 
-Aushebung der Stellungspflichtigen - V
+2
 
-511.11
+2
 
-2. Aushebungskreise
-Kantone
+2
 
-Aushebungs-
+Jura
 
-umfassend die Bezirke
+Neuchâtel
 
-kantonale Infanterie
+Bern / Berne
 
-aus
+9
 
-3
+2
 
-canton
-
-1
-
-6
-
-partie francophone du canton
+Fribourg / Freiburg
 
 3
-1
 
 10
 2
 
-deutschsprachiger Kantonsteil
-Aubonne, Avenches, Cossonay, Echallens,
-Grandson, Lausanne-Ville (en partie),
-La Vallée, Morges, Nyon, Orbe, Payerne,
-Rolle, Yverdon
-Aigle, Lausanne (en partie Lausanne-Ville),
-Lavaux, Moudon, Oron, Pays d’Enhaut,
-Vevey
-partie francophone du canton
-deutschsprachiger Kantonsteil
+3
+1
+
+Vaud
+
+14
+
+13
+
+9a
+
+8
+
+9b
+
+7a
+7b
+
+5
+
+6
+
+1
+
+Valais / Wallis
+
+3
+
+1
+
+Kreise
+
+Aushebungs-
+
+Zonen
+
+Genève
+
+Kantone
+
+2. Aushebungskreise
+
+Aushebung der Stellungspflichtigen - V
+
+bat fus mont 6, 7 et 8
+bat fus 212
 
 bat fus 10, bat aérop 1
 bat car 13, bat fus 121
@@ -698,65 +737,7 @@ Geb Füs Bat 88 und 89
 bat car 1, bat fus 4 et 5
 bat fus 3 et 211
 
-rgt inf 3
-rgt ter 14
-rgt inf mont 6
-Ter Rgt 10 / rgt ter 10
-Ter Rgt 10 / rgt ter 10
-rgt inf 2
-rgt ter 15
-
-bat fus mont 6, 7 et 8
-bat fus 212
-
-rgt inf mont 5
-rgt ter 15
-
-Zonen
-
-Kreise
-
-Genève
-
-1
-
-Valais / Wallis
-
-Vaud
-
-5
-
-Fribourg / Freiburg
-
-2
-
-7a
-7b
-
-Jura
-
-2
-
-9b
-
-Neuchâtel
-
-2
-
-8
-
-Bern / Berne
-
-2
-
-9a
-13
-
-3
-
-9
-
-14
+kantonale Infanterie
 
 bat fus mont 14, 15 et 16
 Füs Bat 101
@@ -777,6 +758,23 @@ Bern, Fraubrunnen
 Füs Ber Bat 28, Füs Bat 29 und 30
 Füs Bat 195
 
+deutschsprachiger Kantonsteil
+Aubonne, Avenches, Cossonay, Echallens,
+Grandson, Lausanne-Ville (en partie),
+La Vallée, Morges, Nyon, Orbe, Payerne,
+Rolle, Yverdon
+Aigle, Lausanne (en partie Lausanne-Ville),
+Lavaux, Moudon, Oron, Pays d’Enhaut,
+Vevey
+partie francophone du canton
+deutschsprachiger Kantonsteil
+
+partie francophone du canton
+
+canton
+
+umfassend die Bezirke
+
 rgt inf mont 7
 rgt ter 17 / Ter Rgt 17
 br fort 10
@@ -791,29 +789,105 @@ Ter Rgt 18 / rgt ter 18
 Inf Rgt 14
 Ter Rgt 18 / rgt ter 18
 
+rgt inf mont 5
+rgt ter 15
+
+rgt inf 3
+rgt ter 14
+rgt inf mont 6
+Ter Rgt 10 / rgt ter 10
+Ter Rgt 10 / rgt ter 10
+rgt inf 2
+rgt ter 15
+
+aus
+
 511.11
+
+4
+
+4
+
+5
+
+5
+
+Basel-Landschaft
+
+Basel-Stadt
+
+Schaffhausen
+
+Zürich
+
+10
+
+Zürich
+
+Winterthur, Andelfingen
+
+26a
+
+Kanton
+
+Kanton
+
+Kanton
+
+Kanton
+
+4
+
+34c
+
+22
+
+21
+
+11
+
+23
+
+ab 1.1.2001: Füs Bat 37 und 38, Mech Füs Bat 39
+
+4
+
+Solothurn
+
+28
+
+4
+
+Aarwangen, Burgdorf, Wangen a.A., Trachselwald
+Frutigen, Interlaken, Niedersimmental,
+Obersimmental, Oberhasli, Saanen, Thun
+Kanton
+
+16
+
+17
+
+Konolfingen, Schwarzenburg, Seftigen, Signau
+
+umfassend die Bezirke
+
+15
+
+Kreise
+
+Aushebungs-
+
+Zonen
+
+Aargau
 
 Kantone
 
 Wehrpflicht
 
-AushebungsZonen
-
-umfassend die Bezirke
-
-kantonale Infanterie
-
-aus
-
-15
-
-Konolfingen, Schwarzenburg, Seftigen, Signau
-
-16
-
 Füs Bat 31 und 33, Mech Füs Bat 32
 Füs Bat 152 (teilweise)
-Füs Bat 37, 38 und 39 27
+Füs Bat 37, 38 und 3928
 Füs Bat 152 (teilweise)
 Geb Füs Bat 34, 35 und 36
 Geb S Bat 3
@@ -835,6 +909,11 @@ Füs Bat 63 und 107 (je teilweise),
 Mech Füs Bat 65 (teilweise)
 Füs Bat 62
 Geb S Bat 10 (teilweise)
+
+kantonale Infanterie
+
+Ter Rgt 41
+Geb Inf Rgt 37
 
 Inf Rgt 15
 Ter Rgt 18 / rgt ter 18
@@ -858,89 +937,73 @@ Ter Rgt 41
 Geb Inf Rgt 37
 Inf Rgt 26
 
-Kreise
-
-Aargau
-
-4
-
-23
-
-Aarwangen, Burgdorf, Wangen a.A., Trachselwald
-Frutigen, Interlaken, Niedersimmental,
-Obersimmental, Oberhasli, Saanen, Thun
-Kanton
-
-Solothurn
-
-4
-
-11
-
-Kanton
-
-Basel-Landschaft
-
-4
-
-21
-
-Kanton
-
-Basel-Stadt
-
-4
-
-22
-
-Kanton
-
-Schaffhausen
-
-5
-
-34c
-
-Kanton
-
-Zürich
-
-5
-
-4
-
-Zürich
-
-26a
-
-Winterthur, Andelfingen
-
-17
-
-27
-
-10
-
-ab 1.1.2001: Füs Bat 37 un d 38, Mech Füs Bat 39
-
-Ter Rgt 41
-Geb Inf Rgt 37
-
-Aushebung der Stellungspflichtigen - V
-
-Kantone
-
-AushebungsZonen
+aus
 
 511.11
 
-umfassend die Bezirke
+36i
 
-kantonale Infanterie
+8
 
-aus
+11
+
+36
+
+6
+
+Graubünden/Grigioni
+
+34b
+12
+
+6
+6
+
+Appenzell I. Rh.
+Glarus
+
+Meilen
+
+28b
+
+Bernina, Moesa
+
+Kanton (ohne italienischsprachige Bezirke)
+
+Kanton
+Kanton
+
+Kanton
+
+Hinwil, Uster, Pfäffikon
+
+28a
+
+34a
+
+Affoltern, Horgen, Dietikon
+
+27
+
+6
 
 Bülach, Dielsdorf
+
+umfassend die Bezirke
+
+26b
+
+Kreise
+
+Aushebungs-
+
+Zonen
+
+Appenzell A. Rh.
+
+Kantone
+
+Aushebung der Stellungspflichtigen - V
 
 Füs Bat 63 und 107 (je teilweise),
 Mech Füs Bat 65 (teilweise)
@@ -969,70 +1032,8 @@ Geb Füs Bat 148 (teilweise) und 236
 Geb Füs Bat 93 (in parte)
 Geb Füs Bat 148 (in parte)
 
-Inf Rgt 26
+kantonale Infanterie
 
-Kreise
-
-26b
-
-27
-
-Affoltern, Horgen, Dietikon
-
-28a
-
-Hinwil, Uster, Pfäffikon
-
-28b
-
-Meilen
-
-Appenzell A. Rh.
-
-6
-
-34a
-
-Kanton
-
-Appenzell I. Rh.
-Glarus
-
-6
-6
-
-34b
-12
-
-Kanton
-Kanton
-
-Graubünden/Grigioni
-
-6
-
-36
-
-Kanton (ohne italienischsprachige Bezirke)
-
-8
-
-36i
-
-Bernina, Moesa
-
-11
-
-Flhf Rgt 4
-Ter Rgt 41
-Geb Inf Rgt 37
-Inf Rgt 27
-Ter Rgt 41
-Geb Inf Rgt 37
-Inf Rgt 28
-Ter Rgt 41
-Fest Br 13
-Inf Rgt 28
 Ter Rgt 41
 Fest Br 13
 Inf Rgt 34
@@ -1046,45 +1047,118 @@ Ter Rgt 12
 Geb Inf Rgt 36
 Ter Rgt 12
 
-511.11
+Ter Rgt 41
+Fest Br 13
+Inf Rgt 28
 
-Kantone
+Flhf Rgt 4
+Ter Rgt 41
+Geb Inf Rgt 37
+Inf Rgt 27
+Ter Rgt 41
+Geb Inf Rgt 37
+Inf Rgt 28
 
-St. Gallen
-
-Wehrpflicht
-
-AushebungsZonen
-
-Kreise
-
-6
-
-33
-
-umfassend die Bezirke
-
-kantonale Infanterie
+Inf Rgt 26
 
 aus
 
+511.11
+
+7
+
+7
+
+7
+
+Luzern
+
+Nidwalden
+
+Obwalden
+
+12
+
+Sursee
+
+Hochdorf, Luzern
+
+19c
+
+20
+
+18b
+
+Kanton
+
+Kanton
+
+Willisau
+
+19b
+
+18c
+
+Entlebuch
+
+Alt-Toggenburg, Gossau, Ober-Rheintal,
+Rorschach, St. Gallen, Unter-Toggenburg,
+Unter-Rheintal, Wil
+Gaster, Neu-Toggenburg, Ober-Toggenburg,
+Sargans, See, Werdenberg
+Kanton
+
+umfassend die Bezirke
+
+19a
+
+31
+
+35
+
+33
+
+ab 1.1.2002: Mech Füs Bat 78
+ab 1.1.2001: Mech Füs Bat 42
+
+6
+
+Thurgau
+
+29
+30
+
+6
+
+Kreise
+
+Aushebungs-
+
+Zonen
+
+St. Gallen
+
+Kantone
+
+Wehrpflicht
+
 Füs Bat 80, 81 und 82
 Füs Bat 79
-Füs Bat 7828
+Füs Bat 7829
 Geb S Bat 8, Geb Füs Bat 77 und 112
 Füs Bat 134
 S Bat 7, Füs Bat 74, Mech Füs Bat 73
 Füs Bat 75
-Füs Bat 41 und Füs Bat 42 5 (je teilweise)
+Füs Bat 41 und Füs Bat 425 (je teilweise)
 Füs Bat 45 (teilweise)
 Geb Füs Bat 193 (teilweise)
-Füs Bat 4229 (teilweise)
+Füs Bat 4230 (teilweise)
 Füs Bat 104 (teilweise)
 Geb Füs Bat 193 (teilweise)
 Füs Bat 425 und 43 (je teilweise)
 Füs Bat 104 (teilweise)
 Geb Füs Bat 193 (teilweise)
-Füs Bat 41 und Füs Bat 42 5 (je teilweise)
+Füs Bat 41 und Füs Bat 425 (je teilweise)
 Füs Bat 44
 Füs Bat 45 und 104 (teilweise)
 Geb Füs Bat 193 (teilweise)
@@ -1092,6 +1166,8 @@ Geb S Bat 12
 Geb Füs Bat 145 (teilweise)
 Geb Füs Bat 47
 Geb Füs Bat 145 (teilweise)
+
+kantonale Infanterie
 
 Inf Rgt 33
 Ter Rgt 44
@@ -1118,104 +1194,55 @@ Ter Rgt 91
 Geb Inf Rgt 18
 Ter Rgt 91
 
-Thurgau
-
-6
-
-31
-
-Alt-Toggenburg, Gossau, Ober-Rheintal,
-Rorschach, St. Gallen, Unter-Toggenburg,
-Unter-Rheintal, Wil
-Gaster, Neu-Toggenburg, Ober-Toggenburg,
-Sargans, See, Werdenberg
-Kanton
-
-Luzern
-
-7
-
-19a
-
-Entlebuch
-
-19b
-
-Willisau
-
-19c
-
-Sursee
-
-20
-
-Hochdorf, Luzern
-
-35
-
-Nidwalden
-
-7
-
-18c
-
-Kanton
-
-Obwalden
-
-7
-
-18b
-
-Kanton
-
-28
-29
-
-12
-
-ab 1.1.2002: Mech Füs Bat 78
-ab 1.1.2001: Mech Füs Bat 42
-
-Aushebung der Stellungspflichtigen - V
-
-Kantone
-
-Aushebungs-
+aus
 
 511.11
 
-umfassend die Bezirke
-
-kantonale Infanterie
-
-aus
-
-29a
-
-Kanton
-
 7
 
-18a
-
-Kanton
-
-Zug
-
 7
-
-29b
-
-Kanton
-
-Ticino
 
 8
 
+Uri
+
+Zug
+
+Ticino
+
+13
+
+7
+
 30
 
+29b
+
+18a
+
+29a
+
+Kreise
+
+Aushebungs-
+
+Zonen
+
+Schwyz
+
+Kantone
+
+Aushebung der Stellungspflichtigen - V
+
 cantone
+
+Kanton
+
+Kanton
+
+Kanton
+
+umfassend die Bezirke
 
 Geb Füs Bat 72 und 86
 Geb Füs Bat 188
@@ -1227,6 +1254,8 @@ bat fuc mont 94, 95 e 96
 bat car mont 9
 bat fuc mont 293, 294 e 296
 
+kantonale Infanterie
+
 Geb Inf Rgt 29
 Ter Rgt 93
 Geb Inf Rgt 18
@@ -1237,17 +1266,9 @@ rgt fant mont 30
 Fest Br 23
 rgt ter 96
 
-Zonen
+aus
 
-Kreise
-
-Schwyz
-
-7
-
-Uri
-
-13
+511.11
 
 511.11
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446"
 title: "Ordinanza del 17 agosto 1994 concernente il reclutamento delle persone soggette all'obbligo di leva (ORL)"
 short: "ORL"
 lang: "it"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000201-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2446_2446_2446/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2446_2446_2446-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ soggette all’obbligo di leva
 511.11
 
 (ORL)
-del 17 agosto 1994 (Stato 7 dicembre 1999)
+del 17 agosto 1994 (Stato 16 maggio 2000)
 
 Il Consiglio federale svizzero,
-visti gli articoli 120 capoverso 1, 148 e 150 capoverso 1 della legge militare (LM) 1;2
+visti gli articoli 120 capoverso 1, 148 e 150 capoverso 1 della legge militare (LM)1;2
 ordina:
 
 Art. 1
@@ -36,7 +36,7 @@ plinato dal decreto del Consiglio federale del 17 novembre 19713 concernente il 
 3 L'Ufficio del medico capo della Croce Rossa, in collaborazione con i Cantoni, ese-
 
 gue il reclutamento delle candidate al Servizio della Croce Rossa (SCR), nel senso
-dell'ordinanza del 19 ottobre 1994 4 sul Servizio della Croce Rossa.
+dell'ordinanza del 19 ottobre 19944 sul Servizio della Croce Rossa.
 Art. 2
 
 Entità del reclutamento
@@ -61,7 +61,9 @@ c.
 
 nell'assegnare persone soggette all'obbligo di leva al servizio militare non armato.
 
-3 Un nuovo apprezzamento delle reclute non istruite può inoltre avere luogo in occasione di un giorno di reclutamento.
+3 Un nuovo apprezzamento delle reclute non istruite può inoltre avere luogo in oc-
+
+casione di un giorno di reclutamento.
 
 RU 1994 2446
 1
@@ -83,21 +85,20 @@ Obbligo militare
 
 Organi competenti
 
-1 Il reclutamento è subordinato al capo dello Stato maggiore generale. 5
+1 Il reclutamento è subordinato al capo dello Stato maggiore generale.5
 2 Il Gruppo del personale dell'esercito dello Stato maggiore generale determina il
 
 numero di reclute per le Armi e i servizi ausiliari.6
 3 Il capo del reclutamento nel Gruppo del personale dell'esercito dello Stato mag-
 
 giore generale è responsabile per il reclutamento. Dirige l'esecuzione del reclutamento a livello dell'esercito. Emana le istruzioni applicabili nelle zone di reclutamento ed esamina i profili delle esigenze richieste dalle Armi e dai servizi ausiliari,
-tenendo conto delle necessità dell'esercito. 7
+tenendo conto delle necessità dell'esercito.7
 4 Gli ufficiali di reclutamento sono subordinati al capo del reclutamento. Essi diri-
 
 gono il reclutamento nella loro zona.
 5 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-sport (DDPS)8 nomina ogni anno, dopo aver sentito i Cantoni interessati, un
-ufficiale di reclutamento per ogni zona e designa i loro sostituti.
+sport (DDPS)8 nomina ogni anno, dopo aver sentito i Cantoni interessati, un ufficiale di reclutamento per ogni zona e designa i loro sostituti.
 6 I comandanti di circondario dirigono l'andamento del servizio durante il recluta-
 
 mento.
@@ -113,7 +114,7 @@ per ogni zona di reclutamento. Il giorno del reclutamento, i periti sono subordi
 all'ufficiale di reclutamento.
 9 Il servizio Donne nell'esercito designa una persona per l'informazione delle donne
 
-soggette all'obbligo di leva il giorno del reclutamento. 10
+soggette all'obbligo di leva il giorno del reclutamento.10
 Art. 4
 
 Collaborazione dei Cantoni
@@ -187,9 +188,10 @@ Art. 7
 Esame delle attitudini
 
 1 l DDPS regola la procedura e le condizioni dell'esame.
-2 I dati dell'esame delle attitudini fisiche sono valutati ogni anno a fini statistici;
+2 I dati dell’esame delle attitudini fisiche sono valutati ogni anno a fini statistici;
 
-l'Ufficio federale dell'informatica assicura l'assistenza tecnica necessaria.
+l’Ufficio federale dell’informatica e della telecomunicazione assicura l’assistenza
+tecnica necessaria.13
 Art. 8
 
 Esame d'attitudine e esami speciali
@@ -204,19 +206,15 @@ Assegnazione delle persone soggette all'obbligo di leva
 
 ausiliario avviene secondo le necessità dell'esercito, nonché secondo l'attitudine e
 l'istruzione degli assoggettati. Nel limite del possibile si tiene conto dei desideri personali.
-2 L'assegnazione dei non armati per motivi di coscienza è disciplinata dall'ordinanza
 
-del 16 settembre 1996 13 sul servizio militare non armato per motivi di coscienza.14
 11
 12
 13
-14
 
 Nuovo testo giusta il n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
 RS 511.12
-RS 511.19
-Nuovo testo giusta l'art. 14 dell'O del 16 set. 1996 sul servizio militare armato per motivi
-di coscienza (RS 511.19).
+Nuovo testo giusta il n. II 12 dell'all. dell'O del 23 feb. 2000 sull'informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 
 3
 
@@ -224,7 +222,10 @@ di coscienza (RS 511.19).
 
 Obbligo militare
 
-3 L’assegnazione di donne a funzioni che potrebbero essere connesse con una mis-
+2 L'assegnazione dei non armati per motivi di coscienza è disciplinata dall'ordinanza
+
+del 16 settembre 199614 sul servizio militare non armato per motivi di coscienza.15
+3 L'assegnazione di donne a funzioni che potrebbero essere connesse con una mis-
 
 sione di combattimento non è ammessa.
 Art. 10
@@ -237,7 +238,7 @@ Art. 11
 
 Assicurazione
 
-L'assicurazione delle persone soggette all'obbligo di leva è regolata dalla legge federale del 19 giugno 1992 15 sull'assicurazione militare.
+L'assicurazione delle persone soggette all'obbligo di leva è regolata dalla legge federale del 19 giugno 199216 sull'assicurazione militare.
 Art. 12
 
 Soldo e indennità
@@ -259,7 +260,7 @@ gli ufficiali donne responsabili dell'informazione.
 
 2 Le indennità per i funzionari del reclutamento che non sono al servizio della Con-
 
-federazione o di un Cantone sono stabilite dall'ordinanza del 1° ottobre 197316 sulle
+federazione o di un Cantone sono stabilite dall'ordinanza del 1° ottobre 197317 sulle
 indennità ai membri delle commissioni, ai periti e agli incaricati.
 Art. 13
 
@@ -282,8 +283,10 @@ le spese che interessano più Cantoni causate da spostamenti, trasporti, rapport
 
 2 I Cantoni assumono:
 
+14
 15
 16
+17
 
 4
 
@@ -295,6 +298,17 @@ b.
 
 la sussistenza delle persone soggette all'obbligo di leva il giorno del reclutamento;
 
+RS 511.19
+Nuovo testo giusta l’art. 14 dell’O del 16 set. 1996 sul servizio militare armato per motivi
+di coscienza (RS 511.19).
+RS 833.1
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1773 1559 art. 21 lett. b].
+Vedi ora l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
+
+Reclutamento delle persone soggette all’obbligo di leva - O
+
+511.11
+
 c.
 
 le indennità al personale ausiliario per l'esame delle attitudini fisiche nonché
@@ -303,14 +317,6 @@ ai piantoni;
 d.
 
 le altre spese in rapporto con il giorno del reclutamento (docce, riscaldamento, ecc.).
-
-RS 833.1
-[RU 1973 1559, 1989 50; RS 172.056.11 art. 72 n. 2. RS 172.32 art. 21 lett. b]. Vedi ora
-l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
-
-Reclutamento delle persone soggette all’obbligo di leva - O
-
-511.11
 
 3 La contabilità del reclutamento è tenuta:
 
@@ -328,7 +334,7 @@ Zone di reclutamento e circondari di reclutamento
 
 In vista del reclutamento e per delimitare le competenze dei funzionari del reclutamento, il territorio della Confederazione è suddiviso in zone di reclutamento e in
 circondari di reclutamento conformemente all'appendice.
-Art. 14a17
+Art. 14a18
 
 Sistema di informazione
 
@@ -336,11 +342,12 @@ Sistema di informazione
 
 del reclutamento.
 2 Nell’AUZO sono registrati e trattati i dati sulle persone soggette all’obbligo di leva
+
 rilevati in vista del reclutamento e in occasione di quest’ultimo.
 3 L’AUZO è un sottosistema del sistema di gestione del personale dell’esercito
 (PISA).
 
-Art. 14b18
+Art. 14b19
 
 Provenienza dei dati
 
@@ -349,11 +356,15 @@ a. dal PISA;
 b. dal reclutamento;
 c. dal registro dei contingenti A dell’organizzazione dell’esercito;
 d. dai comandi di circondario.
-Art. 14c19
+Art. 14c20
 
 Dati trattati
 
 1 I dati provenienti dal PISA comprendono:
+
+18
+19
+20
 
 a.
 
@@ -367,13 +378,19 @@ c.
 
 la data di reclutamento, il circondario di reclutamento e il luogo di reclutamento.
 
+Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
+Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
+Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
+
+5
+
+511.11
+
+Obbligo militare
+
 2 In occasione del reclutamento vengono rilevati:
 
 a.
-
-17
-18
-19
 
 i dati concernenti le attitudini fisiche e intellettuali;
 
@@ -384,28 +401,18 @@ i dati sanitari in forma codificata;
 c.
 
 i dati concernenti l’assegnazione militare;
-Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
-Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
-Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
-
-5
-
-511.11
 
 d.
 
-Obbligo militare
-
 i dati complementari concernenti l’esecuzione del reclutamento.
 
-Art. 14d20
+Art. 14d21
 
 Diritto d'accesso ai dati
 
 Hanno accesso all’AUZO soltanto gli organi del Gruppo del personale dell’esercito
-dello Stato maggiore generale competenti per il reclutamento e unicamente nella
-misura in cui lo esiga l’adempimento dei loro compiti.
-Art. 14e21
+dello Stato maggiore generale competenti per il reclutamento e unicamente nella misura in cui lo esiga l’adempimento dei loro compiti.
+Art. 14e22
 
 Trasmissione dei dati
 
@@ -443,22 +450,14 @@ leva come osservazione concernente l’assegnazione.
 
 affinché siano immessi nel sistema «MEDISA» in vista dell’apprezzamento medico
 dell’idoneità al servizio:
+a.
 
-20
 21
+22
 
 6
 
-a.
-
 il cognome, i nomi, il numero AVS, la professione esercitata, la lingua materna, le categorie della licenza di condurre, la data di reclutamento, la zona
-di reclutamento, il circondario di reclutamento, la funzione e l’appartenenza
-all’Arma, al servizio ausiliario o al servizio;
-
-b.
-
-il Cantone al quale la persona reclutata è assegnata per essere chiamata alla
-scuola reclute, l’organo incaricato dell’amministrazione, i dati relativi ai desideri organizzativi delle persone soggette all’obbligo di leva come osservazione concernente l’assegnazione e, se del caso, l’esenzione dal reclutamento in virtù dell’articolo 8 LM;
 
 Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
 Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
@@ -466,6 +465,13 @@ Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 199
 Reclutamento delle persone soggette all’obbligo di leva - O
 
 511.11
+
+di reclutamento, il circondario di reclutamento, la funzione e l’appartenenza
+all’Arma, al servizio ausiliario o al servizio;
+b.
+
+il Cantone al quale la persona reclutata è assegnata per essere chiamata alla
+scuola reclute, l’organo incaricato dell’amministrazione, i dati relativi ai desideri organizzativi delle persone soggette all’obbligo di leva come osservazione concernente l’assegnazione e, se del caso, l’esenzione dal reclutamento in virtù dell’articolo 8 LM;
 
 c.
 
@@ -476,16 +482,18 @@ d.
 i risultati degli esami delle attitudini fisiche e intellettuali nonché dello stato
 di salute, compresi i dati concernenti le distinzioni, l’esame della vista, l’idoneità, l’idoneità alla marcia, l’idoneità a portare pesi e l’idoneità a sollevare pesi.
 
-4 I risultati degli esami delle attitudini fisiche possono essere resi noti ai media locali.
-5 I dati e le valutazioni resi anonimi possono essere comunicati ad altri organi per
-l’adempimento dei loro compiti.
+4 I risultati degli esami delle attitudini fisiche possono essere resi noti ai media lo-
 
-Art. 14f22
+cali.
+5 I dati e le valutazioni resi anonimi possono essere comunicati ad altri organi per
+
+l’adempimento dei loro compiti.
+Art. 14f23
 
 Collegamento con il PISA
 
 I sistemi AUZO e PISA possono essere collegati tra loro per lo scambio di dati.
-Art. 14g23
+Art. 14g24
 
 Durata della conservazione
 
@@ -500,18 +508,18 @@ Disposizioni finali
 
 a.
 
-l'ordinanza del 13 dicembre 1982 24 concernente il reclutamento;
+l'ordinanza del 13 dicembre 198225 concernente il reclutamento;
 
 b.
 
-l'ordinanza del 5 marzo 196225 concernente le zone di reclutamento e i circondari di reclutamento.
+l'ordinanza del 5 marzo 196226 concernente le zone di reclutamento e i circondari di reclutamento.
 
 3 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-22
 23
 24
 25
+26
 
 Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
 Introdotto dal n. I dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
@@ -524,7 +532,7 @@ Non pubblicata nella RU.
 
 Obbligo militare
 
-Appendice26
+Appendice27
 (art. 14)
 
 Zone di reclutamento e circondari di reclutamento
@@ -626,116 +634,88 @@ Zugo
 Ticino
 Grigioni
 
-26
+27
 
 8
 
 Nuovo testo giusta il n. II dell'O del 27 ott. 1999, in vigore dal 1° feb. 2000 (RU 1999 2893).
 
-511.11
+2
 
-Reclutamento delle persone soggette all’obbligo di leva - O
+2
 
-2. Circondari di reclutamento
-Cantoni
+2
 
-Reclutamento
+Giura
 
-Comprendenti i distretti
+Neuchâtel
 
-Fanteria cantonale
+Berna
 
-Del
+9
 
-3
+2
 
-Cantone
-
-1
-
-6
-
-parte di lingua francese del Cantone
+Friburgo
 
 3
-1
 
 10
 2
 
-bat fus 10, bat aérop 1
-bat car 13, bat fus 121
-bat fus mont 9, 11 e 12
-bat fus mont 202
-Geb Füs Bat 88 e 89
-bat car 1, bat fus 4 e 5
+3
+1
 
-rgt inf 3
-rgt ter 14
-rgt inf mont 6
-Ter Rgt 10 / rgt ter 10
-Ter Rgt 10 / rgt ter 10
-rgt inf 2
+Vaud
 
-bat fus 3 e 211
+14
 
-rgt ter 15
+13
 
-bat fus mont 6, 7 e 8
+9a
 
-rgt inf mont 5
+8
 
-bat fus 212
+9b
 
-rgt ter 15
+7a
+7b
 
-bat fus mont 14, 15 e 16
-Füs Bat 101
-Geb Füs Bat 17
-bat fus méc 22 (in parte), bat fus 24
-bat fus 233
-bat car 2, bat fus 18, bat fus méc 19
-bat fus 225
-bat fus 21, bat fus méc 22 (in pa rte)
+5
 
-rgt inf mont 7
-rgt ter 17 / Ter Rgt 17
-br fort 10
-rgt inf 9
-rgt ter 19
-rgt inf 8
-rgt ter 16
-rgt inf 9
-
-bat fus 223
-Füs Bat 25, 26 e 27
-
-Ter Rgt 18/ rgt ter 18
-Inf Rgt 13
-
-Füs Bat 168
-Füs Ber Bat 28, Füs Bat 29 e 30
-
-Ter Rgt 18 / rgt ter 18
-Inf Rgt 14
-
-zone
-
-circondari
-
-Ginevra
+6
 
 1
 
 Vallese
-Vaud
 
-Friburgo
+3
 
-2
+1
 
-7a
-7b
+circondari
+
+Reclutamento
+
+zone
+
+Ginevra
+
+Cantoni
+
+2. Circondari di reclutamento
+
+Bienne (parte di lingua francese),
+Courtelary,
+La Neuveville, Moutier
+Aarberg, Bienne (senza parte di lingua
+francese),
+Büren, Erlach, Laupen, Nidau
+Berna, Fraubrunnen
+
+Cantone
+
+Cantone
 
 parte di lingua tedesca del Cantone
 Aubonne, Avenches, Cossonay,
@@ -749,75 +729,161 @@ Vevey
 parte di lingua francese del Cantone
 parte di lingua tedesca del Cantone
 
-Giura
-
-2
-
-9b
+parte di lingua francese del Cantone
 
 Cantone
-
-Neuchâtel
-
-2
-
-8
-
-Cantone
-
-Berna
-
-2
-
-9a
-
-Bienne (parte di lingua francese),
-Courtelary,
-La Neuveville, Moutier
-Aarberg, Bienne (senza parte di lingua
-francese),
-Büren, Erlach, Laupen, Nidau
-Berna, Fraubrunnen
-
-5
-
-13
-3
-
-9
-
-14
-
-511.11
-
-Obbligo militare
-
-Cantoni
-
-Reclutamento
-zone
 
 Comprendenti i distretti
 
-Fanteria cantonale
+Reclutamento delle persone soggette all’obbligo di leva - O
+
+rgt inf mont 7
+rgt ter 17 / Ter Rgt 17
+br fort 10
+rgt inf 9
+rgt ter 19
+rgt inf 8
+rgt ter 16
+rgt inf 9
+Ter Rgt 18/ rgt ter 18
+Inf Rgt 13
+Ter Rgt 18 / rgt ter 18
+Inf Rgt 14
+
+bat fus 223
+Füs Bat 25, 26 e 27
+Füs Bat 168
+Füs Ber Bat 28, Füs Bat 29 e 30
+
+rgt ter 15
+
+bat fus 212
+bat fus mont 14, 15 e 16
+Füs Bat 101
+Geb Füs Bat 17
+bat fus méc 22 (in parte), bat fus 24
+bat fus 233
+bat car 2, bat fus 18, bat fus méc 19
+bat fus 225
+bat fus 21, bat fus méc 22 (in parte)
+
+rgt inf mont 5
+
+rgt ter 15
+
+bat fus 3 e 211
+bat fus mont 6, 7 e 8
+
+rgt inf 3
+rgt ter 14
+rgt inf mont 6
+Ter Rgt 10 / rgt ter 10
+Ter Rgt 10 / rgt ter 10
+rgt inf 2
 
 Del
 
-Füs Bat 195
-Füs Bat 31 e 33, Mech Füs Bat 32
-Füs Bat 152 (in parte)
-Füs Bat 37, 38 e 39 27
-Füs Bat 152 (in parte)
-Geb Füs Bat 34, 35 e 36
-Geb S Bat 3
+bat fus 10, bat aérop 1
+bat car 13, bat fus 121
+bat fus mont 9, 11 e 12
+bat fus mont 202
+Geb Füs Bat 88 e 89
+bat car 1, bat fus 4 e 5
 
-Ter Rgt 18 / rgt ter 18
-Inf Rgt 15
-Ter Rgt 18 / rgt ter 18
-Inf Rgt 16
-Ter Rgt 18 / rgt ter 18
-Geb Inf Rgt 17
-Ter Rgt 18 / rgt ter 18
+Fanteria cantonale
+
+511.11
+
+4
+
+4
+
+5
+
+5
+
+Basilea Campagna
+
+Basilea Città
+
+Sciaffusa
+
+Zurigo
+
+10
+
+Zurigo
+
+Winterthur, Andelfingen
+
+26a
+
+Cantone
+
+Cantone
+
+Cantone
+
+Cantone
+
+4
+
+34c
+
+22
+
+21
+
+11
+
+23
+
+Konolfingen, Schwarzenburg, Seftigen,
+Signau
+Aarwangen, Burgdorf, Wangen a.A.,
+Trachselwald
+Frutigen, Interlaken, Niedersimmental,
+Obersimmental, Oberhasli, Saanen,
+Thun
+Cantone
+
+Comprendenti i distretti
+
+dal 1° gennaio 2001: Füs Bat 37 e 38, Mech Füs Bat 39
+
+4
+
+Soletta
+
+28
+
+4
+
+17
+
+16
+
+15
+
+circondari
+
+Reclutamento
+
+zone
+
+Argovia
+
+Cantoni
+
+Reclutamento delle persone soggette all’obbligo di leva - O
+
+Füs Bat 63 e 107 (ciascuno in parte),
+Mech Füs Bat 65 (in parte)
+Füs Bat 62
+
+Flhf Bat 41 (in parte)
+Füs Bat 98 (in parte)
+Geb S Bat 6
 
 Füs Bat 55 e 57, Mech Füs Bat 56
 Füs Bat 59 e 60
@@ -831,6 +897,24 @@ Füs Bat 99
 Füs Bat 61
 Füs Bat 264
 
+Füs Bat 195
+Füs Bat 31 e 33, Mech Füs Bat 32
+Füs Bat 152 (in parte)
+Füs Bat 37, 38 e 3928
+Füs Bat 152 (in parte)
+Geb Füs Bat 34, 35 e 36
+Geb S Bat 3
+
+Fanteria cantonale
+
+Ter Rgt 41
+
+Inf Rgt 26
+
+Flhf Rgt 4
+Ter Rgt 41
+Geb Inf Rgt 37
+
 Inf Rgt 23
 Ter Rgt 23
 Inf Rgt 24
@@ -843,155 +927,128 @@ Stadtkdo 211
 Inf Rgt 34
 Ter Rgt 42
 
-circondari
+Ter Rgt 18 / rgt ter 18
+Inf Rgt 15
+Ter Rgt 18 / rgt ter 18
+Inf Rgt 16
+Ter Rgt 18 / rgt ter 18
+Geb Inf Rgt 17
+Ter Rgt 18 / rgt ter 18
 
-15
-
-Argovia
-
-4
-
-23
-
-Konolfingen, Schwarzenburg, Seftigen,
-Signau
-Aarwangen, Burgdorf, Wangen a.A.,
-Trachselwald
-Frutigen, Interlaken, Niedersimmental,
-Obersimmental, Oberhasli, Saanen,
-Thun
-Cantone
-
-Soletta
-
-4
-
-11
-
-Cantone
-
-Basilea Campagna
-
-4
-
-21
-
-Cantone
-
-Basilea Città
-
-4
-
-22
-
-Cantone
-
-Sciaffusa
-
-5
-
-34c
-
-Cantone
-
-Zurigo
-
-5
-
-4
-
-Zurigo
-
-Flhf Bat 41 (in parte)
-Füs Bat 98 (in parte)
-Geb S Bat 6
-
-Flhf Rgt 4
-Ter Rgt 41
-Geb Inf Rgt 37
-
-26a
-
-Winterthur, Andelfingen
-
-Füs Bat 63 e 107 (ciascuno in parte),
-Mech Füs Bat 65 (in parte)
-Füs Bat 62
-
-Inf Rgt 26
-
-16
-17
-
-27
-
-10
-
-dal 1° gennaio 2001: Füs Bat 37 e 38, Mech Füs Bat 39
-
-Ter Rgt 41
+Del
 
 511.11
 
-Reclutamento delle persone soggette all’obbligo di leva - O
+11
 
-Cantoni
+6
 
-Reclutamento
-zone
+36i
+
+8
+
+San Gallo
+
+36
+
+6
+
+Grigioni
+
+33
+
+34b
+12
+
+6
+6
+
+Appenzello Interno
+Glarona
+
+Meilen
+
+28b
+
+Alt-Toggenburg, Gossau,
+
+Bernina, Moesa
+
+Cantone (senza i distretti di lingua
+italiana)
+
+Cantone
+Cantone
+
+Cantone
+
+Hinwil, Uster, Pfäffikon
+
+28a
+
+34a
+
+Affoltern, Horgen, Dietikon
+
+27
+
+6
+
+Bülach, Dielsdorf
 
 Comprendenti i distretti
 
 26b
 
-Bülach, Dielsdorf
+circondari
 
-27
+Reclutamento
 
-Affoltern, Horgen, Dietikon
-
-28a
-
-Hinwil, Uster, Pfäffikon
-
-28b
-
-Meilen
+zone
 
 Appenzello Esterno
 
-6
+Cantoni
 
-34a
+Reclutamento delle persone soggette all’obbligo di leva - O
 
-Cantone
+Geb Füs Bat 93 (in parte)
+Geb Füs Bat 148 (in parte)
+Füs Bat 80, 81 e 82
 
-Appenzello Interno
-Glarona
+Geb Inf Rgt 12
+Ter Rgt 12
 
-6
-6
+Geb Füs Bat 111 e 114
+Geb Füs Bat 148 (in parte) e 236
 
-34b
-12
+Geb Inf Rgt 36
+Ter Rgt 12
+Inf Rgt 33
 
-Cantone
-Cantone
+Ter Rgt 41
+Fest Br 13
+Inf Rgt 28
 
-Grigioni
+Flhf Rgt 4
+Ter Rgt 41
+Geb Inf Rgt 37
+Inf Rgt 27
+Ter Rgt 41
+Geb Inf Rgt 37
+Inf Rgt 28
 
-6
+Ter Rgt 41
+Fest Br 13
+Inf Rgt 34
+Ter Rgt 45
+Ter Rgt 45
+Geb Inf Rgt 12
+Ter Rgt 94
+Geb Inf Rgt 36
 
-36
-
-Cantone (senza i distretti di lingua
-italiana)
-
-San Gallo
-
-11
-
-Fanteria cantonale
+Geb Inf Rgt 37
+Inf Rgt 26
 
 Del
 
@@ -1019,73 +1076,23 @@ Geb Füs Bat 85
 Geb Füs Bat 192
 Geb Füs Bat 91, 92 e 93 (in parte)
 
-Geb Inf Rgt 37
-Inf Rgt 26
-
-Ter Rgt 41
-Fest Br 13
-Inf Rgt 34
-Ter Rgt 45
-Ter Rgt 45
-Geb Inf Rgt 12
-Ter Rgt 94
-Geb Inf Rgt 36
-
-Geb Füs Bat 111 e 114
-Geb Füs Bat 148 (in parte) e 236
-
-Geb Inf Rgt 12
-Ter Rgt 12
-
-Geb Füs Bat 93 (in parte)
-Geb Füs Bat 148 (in parte)
-Füs Bat 80, 81 e 82
-
-Geb Inf Rgt 36
-Ter Rgt 12
-Inf Rgt 33
-
-circondari
-
-8
-
-36i
-
-Bernina, Moesa
-
-6
-
-33
-
-Alt-Toggenburg, Gossau,
-
-Flhf Rgt 4
-Ter Rgt 41
-Geb Inf Rgt 37
-Inf Rgt 27
-Ter Rgt 41
-Geb Inf Rgt 37
-Inf Rgt 28
-Ter Rgt 41
-Fest Br 13
-Inf Rgt 28
+Fanteria cantonale
 
 511.11
 
-Obbligo militare
+12
 
-Cantoni
+Entlebuch
 
-Reclutamento
-zone
+Willisau
+Sursee
+Hochdorf, Lucerna
 
-Comprendenti i distretti
+19b
 
-Turgovia
+19c
 
-6
-
-31
+20
 
 Ober-Rheintal,
 Rorschach, San Gallo,
@@ -1095,150 +1102,157 @@ Gaster, Neu-Toggenburg, OberToggenburg,
 Sargans, See, Werdenberg
 Cantone
 
-Lucerna
-
-7
+Comprendenti i distretti
 
 19a
 
-Entlebuch
+31
 
-35
+dal 1° gennaio 2002: Mech Füs Bat 78
+dal 1° gennaio 2002: Mech Füs Bat 78
+dal 1° gennaio 2002: Mech Füs Bat 78
+dal 1° gennaio 2002: Mech Füs Bat 78
+dal 1° gennaio 2002: Mech Füs Bat 78
 
-28
+7
+
+Lucerna
+
 29
 30
 31
 32
+33
 
-12
+6
 
-Fanteria cantonale
+35
 
-Del
+circondari
 
-Füs Bat 79
+Reclutamento
 
-Ter Rgt 44
+zone
 
-Füs Bat 7828
-Geb S Bat 8, Geb Füs Bat 77 e 112
+Turgovia
+
+Cantoni
+
+Reclutamento delle persone soggette all’obbligo di leva - O
 
 Inf Rgt 34
 Geb Inf Rgt 35
-
-Füs Bat 134
-S Bat 7, Füs Bat 74, Mech Füs Bat 73
-Füs Bat 75
-Füs Bat 41 e Füs Bat 42 29 (ciascuno in
-parte)
-Füs Bat 45 (in parte)
-Geb Füs Bat 193 (in parte)
-Füs Bat 4230 (in parte)
-Füs Bat 104 (in parte)
-Geb Füs Bat 193 (in parte)
-Füs Bat 4231 e 43 (ciascuno in parte)
-Füs Bat 104 (in parte)
-Geb Füs Bat 193 (in parte)
-Füs Bat 41 e Füs Bat 42 32
-(ciascuno in parte)
-Füs Bat 44
-Füs Bat 45 e 104 (in parte)
-Geb Füs Bat 193 (in parte)
-
 Ter Rgt 44
 Inf Rgt 31
 Ter Rgt 43
 Inf Rgt 19
 
-circondari
+Füs Bat 7829
+Geb S Bat 8, Geb Füs Bat 77 e 112
+Füs Bat 134
+S Bat 7, Füs Bat 74, Mech Füs Bat 73
+Füs Bat 75
+Füs Bat 41 e Füs Bat 4230 (ciascuno in
+parte)
+Füs Bat 45 (in parte)
+Geb Füs Bat 193 (in parte)
+Füs Bat 4231 (in parte)
+Füs Bat 104 (in parte)
+Geb Füs Bat 193 (in parte)
+Füs Bat 4232 e 43 (ciascuno in parte)
+Füs Bat 104 (in parte)
+Geb Füs Bat 193 (in parte)
+Füs Bat 41 e Füs Bat 4233
+(ciascuno in parte)
+Füs Bat 44
+Füs Bat 45 e 104 (in parte)
+Geb Füs Bat 193 (in parte)
 
-19b
-
-Willisau
-
-19c
-
-Sursee
-
-20
-
-Hochdorf, Lucerna
-
-dal 1° gennaio 2002: Mech Füs Bat 78
-dal 1° gennaio 2002: Mech Füs Bat 78
-dal 1° gennaio 2002: Mech Füs Bat 78
-dal 1° gennaio 2002: Mech Füs Bat 78
-dal 1° gennaio 2002: Mech Füs Bat 78
-
-Ter Rgt 20
-Fest Br 23
-Inf Rgt 19
-Ter Rgt 20
-Fest Br 23
-Inf Rgt 19
-Ter Rgt 20
-Fest Br 23
-Inf Rgt 19
 Inf Rgt 22
 Ter Rgt 20
 Fest Br 23
 
-511.11
+Ter Rgt 20
+Fest Br 23
+Inf Rgt 19
+Ter Rgt 20
+Fest Br 23
+Inf Rgt 19
+Ter Rgt 20
+Fest Br 23
+Inf Rgt 19
 
-Reclutamento delle persone soggette all’obbligo di leva - O
-
-Cantoni
-
-Reclutamento
-
-Comprendenti i distretti
-
-Fanteria cantonale
+Ter Rgt 44
 
 Del
 
-18c
+Füs Bat 79
 
-Cantone
+Fanteria cantonale
 
-7
-
-18b
-
-Cantone
-
-Svitto
+511.11
 
 7
 
-29a
-
-Cantone
-
-Uri
+7
 
 7
 
-18a
-
-Cantone
-
-Zugo
-
 7
-
-29b
-
-Cantone
-
-Ticino
 
 8
 
+Obvaldo
+
+Svitto
+
+Uri
+
+Zugo
+
+Ticino
+
+13
+
+7
+
 30
 
+29b
+
+18a
+
+29a
+
+18b
+
+18c
+
+circondari
+
+Reclutamento
+
+zone
+
+Nidvaldo
+
+Cantoni
+
 Cantone
+
+Cantone
+
+Cantone
+
+Cantone
+
+Cantone
+
+Cantone
+
+Comprendenti i distretti
+
+Reclutamento delle persone soggette all’obbligo di leva - O
 
 Geb S Bat 12
 Geb Füs Bat 145 (in parte)
@@ -1254,6 +1268,8 @@ bat fuc mont 94, 95 e 96
 bat car mont 9
 bat fuc mont 293, 294 e 296
 
+Fanteria cantonale
+
 Geb Inf Rgt 18
 Ter Rgt 91
 Geb Inf Rgt 18
@@ -1268,20 +1284,12 @@ rgt fant mont 30
 Fest Br 23
 rgt ter 96
 
-zone
+Del
 
-circondari
+511.11
 
-Nidvaldo
-
-7
-
-Obvaldo
-
-13
-
-Obbligo militare
+511.11
 
 14
 
-511.11
+Obbligo militare
