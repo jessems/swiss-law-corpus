@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Abkommen in Form eines Briefwechsels vom 17. März 2000 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr. 2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit vereinbarter Niederschrift)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20010101-de-pdf-a.pdf"
+version: "2002-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20021127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20021127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,15 @@ Abkommen
 
 in Form eines Briefwechsels zwischen der
 Schweizerischen Eidgenossenschaft einerseits und
-der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr. 2
-zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Wirtschaftsgemeinschaft
+der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr.
+2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
+und der Europäischen Wirtschaftsgemeinschaft
 Abgeschlossen in Brüssel am 17. März 2000
 Von der Bundesversammlung genehmigt am 15. Dezember 20001
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 2000
-In Kraft getreten für die Schweiz am 1. Januar 2001
+In Kraft getreten für die Schweiz am 20. Dezember 2000
 
-(Stand am 8. Mai 2001)
+(Stand am 28. Oktober 2003)
 
 Originaltext
 Schweizerischen Mission bei den
@@ -71,12 +71,13 @@ Einleitung
 Infolge eines beträchtlichen Anstiegs der schweizerischen Ausfuhren von Limonade
 in die Europäische Gemeinschaft fanden mehrere Treffen zwischen Beamten der
 Kommission der Europäischen Gemeinschaften und der Schweizerischen Eidgenossenschaft statt.
-Im Anschluss an diese Treffen wurde vereinbart, den jeweils zuständigen Stellen eine Reihe von Änderungen der von der Gemeinschaft beziehungsweise von der
+Im Anschluss an diese Treffen wurde vereinbart, den jeweils zuständigen Stellen
+eine Reihe von Änderungen der von der Gemeinschaft beziehungsweise von der
 Schweizerischen Eidgenossenschaft angewandten Einfuhrregelungen für landwirtschaftliche Verarbeitungserzeugnisse zur Genehmigung vorzulegen, von denen einige unter das Protokoll Nr. 24 zum Freihandelsabkommen von 19725 fallen.
 Diese Anpassungen treten am 1. April 2000 in Kraft. Was die Schweizerische Eidgenossenschaft betrifft, so wird das Abkommen bis zum Abschluss der internen Ratifizierungsverfahren provisorisch ab dem 1. April 2000 angewendet.
 Hinsichtlich der Erfrischungsgetränke können beide Parteien vor Ablauf des zweiten
 Jahres nach Inkrafttreten dieses Abkommens beschliessen, die darin vorgesehenen
-Massnahmen auf Grundlage der Bestimmungen des Freihandelsabkommens zu verlängern.
+Massnahmen auf Grundlage der Bestimmungen des Freihandelsabkommens zu verlängern.6
 II
 
 Einfuhrregelung der Schweizerischen Eidgenossenschaft
@@ -134,11 +135,14 @@ keiner
 
 4
 5
+6
 
 2
 
 SR 0.632.401.2
 SR 0.632.401
+Diese Massnahmen wurden durch Beschluss des Gemischten Ausschusses vom 27. Nov.
+2002 bis zum 31. Dez. 2003 verlängert (AS 2003 3793).
 
 0.632.401.22
 
@@ -198,7 +202,7 @@ keiner
 
 IV
 
-6
+7
 
 –
 
@@ -208,7 +212,8 @@ von Zucker, anderen Süssmitteln oder Aromastoffen) und ex 2202 90 10
 
 –
 
-Für die über das Kontingent hinausgehenden Mengen beträgt der Einfuhrzoll 9,1 %.
+Für die über das Kontingent hinausgehenden Mengen beträgt der Einfuhrzoll
+9,1 %.
 
 –
 
@@ -217,7 +222,7 @@ sich jährlich um 10 %. Wird das Kontingent nicht ausgeschöpft, so erfolgt
 für die im ersten Gedankenstrich genannten Erfrischungsgetränke die Rückkehr zum Freihandel.
 
 Hinsichtlich der Ursprungsregeln gelten die Bestimmungen
-des Protokolls Nr. 3 6 zum Freihandelsabkommen Schweiz–EG.
+des Protokolls Nr. 3 7 zum Freihandelsabkommen Schweiz–EG.
 
 SR 0.632.401.3
 

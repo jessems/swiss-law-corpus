@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Accord sous forme d'échange de lettres du 17 mars 2000 entre la Confédération suisse d'une part, et la Communauté européenne, d'autre part, concernant le Protocole n<sup>o</sup> 2 de l'Accord entre la Confédération suisse et la Communauté économique européenne (avec procès-verbal agréé)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20010101-fr-pdf-a.pdf"
+version: "2002-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20021127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20021127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ d’une part, et la Communauté européenne d’autre part,
 concernant le Protocole no 2 de l’Accord entre la Confédération suisse
 et la Communauté économique européenne
 Conclu à Bruxelles le 17 mars 2000
-Approuvé par l'Assemblée fédérale le 15 décembre 20001
+Approuvé par l’Assemblée fédérale le 15 décembre 20001
 Instrument de ratification déposé le 20 décembre 2000
-Entré en vigueur pour la Suisse le 1er janvier 2001
+Entré en vigueur pour la Suisse le 20 décembre 2000
 
-(Etat le 8 mai 2001)
+(Etat le 28 octobre 2003)
 
 Texte original
 Mission suisse auprès des
@@ -78,7 +78,7 @@ Ces adaptations entrent en vigueur le 1er avril 2000. Pour ce qui concerne la Su
 dans l’attente des procédures internes de ratification de cet accord, il sera appliqué
 provisoirement à la date du 1er avril 2000.
 En ce qui concerne les boissons rafraîchissantes, les deux parties peuvent décider,
-avant la fin de la deuxième année après l’entrée en vigueur de cet accord, de prolonger les mesures y prévues, sur la base des dispositions de l’accord de libre-échange.
+avant la fin de la deuxième année après l’entrée en vigueur de cet accord, de prolonger les mesures y prévues, sur la base des dispositions de l’accord de libre-échange.6
 II
 
 Régime d’importation suisse
@@ -127,18 +127,21 @@ Exemption
 2402.2020
 2403.1000
 
+Exemption
+Exemption
+
 2. L’année suivante, les contingents seront augmentés de 10 %.
 
 4
 5
+6
 
 2
 
 RS 0.632.401.2
 RS 0.632.401
-
-Exemption
-Exemption
+Ces mesures sont prolongées jusqu'au 31 déc. 2003 par la D du Comité mixte
+du 27 nov. 2002 (RO 2003 3793).
 
 Protocole no 2 - Ac. avec la CE
 
@@ -200,7 +203,7 @@ Exemption
 
 IV
 
-6
+7
 
 –
 
@@ -218,7 +221,8 @@ Au-delà du contingent, le droit à l’importation sera de 9,1 %.
 Les années suivantes, si le contingent est épuisé, il sera augmenté de 10 %
 sur une base annuelle. Si le contingent n’est pas épuisé, le libre-échange des
 boissons rafraîchissantes visées au premier tiret sera repris.
-En matière de règles d’origine, les dispositions du protocole no 3 6
+
+En matière de règles d’origine, les dispositions du protocole no 3 7
 de l’accord de libre-échange Suisse-CE sont applicables.
 
 RS 0.632.401.3
