@@ -1,0 +1,224 @@
+---
+jurisdiction: "BS"
+number: "162.410"
+title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/18560/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
+format: "pdf"
+---
+
+Ferien- und UrlaubsV
+
+162.410
+
+Verordnung betreffend Ferien und Urlaub
+der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
+(Ferien- und Urlaubsverordnung)
+Vom 6. Juli 2004
+Der Regierungsrat des Kantons Basel-Stadt beschliesst:
+
+i. gemeinsame bestimmungen
+Geltungsbereich
+§ 1. Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter
+der kantonalen Verwaltung Basel-Stadt. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle vom Regierungsrat genehmigte Erlasse bestehen.
+Besondere Ordnungen
+§ 2. Für besondere Berufsgruppen, namentlich für Mitarbeitende,
+deren Arbeitszeit von der Norm abweicht, kann der Regierungsrat besondere von dieser Verordnung abweichende Bestimmungen festlegen.
+
+ii. ferien
+Besondere Ferienregelungen
+§ 3. Bis zum vollendeten 20. Altersjahr haben Mitarbeiterinnen und
+Mitarbeiter fünf Wochen Ferien pro Jahr.
+2
+Lehrlinge, Schülerinnen und Schüler der Berufsschulen im Gesundheitswesen und der Rettungssanität haben fünf Wochen Ferien pro
+Jahr.
+Berechnung der Ferien
+§ 4. Eine Ferienwoche entspricht der Zahl der vereinbarten durchschnittlichen Arbeitstage pro Woche.
+2
+Ein einzelner Ferientag entspricht der vereinbarten durchschnittlichen täglichen Arbeitszeit.
+Ein- und Austritt im Laufe des Jahres
+§ 5. Bei Arbeitseintritt oder -austritt im Laufe des Kalenderjahres ist
+die Feriendauer im Verhältnis der Arbeitszeit zu bemessen. Die Feriendauer ist bei Arbeitsverhältnissen von wenigstens einem Monat auf
+halbe Tage aufzurunden.
+
+1
+1. 1. 2005 69
+
+162.410
+
+Staatspersonal: Dienstverhältnis
+
+Zeitpunkt und Aufteilung der Ferien
+§ 6. Die Ferien sind in der Regel im Verlauf des betreffenden Jahres
+zu beziehen; wenigstens zwei Wochen müssen zusammenhängen.
+Die vorgesetzte Stelle bestimmt den Zeitpunkt der Ferien und nimmt
+dabei auf die Wünsche der Mitarbeiterinnen und Mitarbeiter soweit
+Rücksicht, als dies mit den Interessen des Betriebes vereinbar ist.
+3
+Bezieht eine Mitarbeiterin oder ein Mitarbeiter die Ferien nicht bis
+spätestens Ende Juni des Folgejahres, hat die vorgesetzte Stelle mit der
+betroffenen Mitarbeiterin bzw. mit dem betroffenen Mitarbeiter eine
+Absprache über den Bezug der Ferien zu treffen. Kommt keine Einigung zustande, sind die Ferien zuzuteilen.
+2
+
+Verjährung von Ferien
+§ 7. Nicht bezogene Ferien verjähren nach fünf Jahren.
+Ersatz bei Krankheit oder Unfall in den Ferien
+§ 8. Bei Arbeitsunfähigkeit während der Ferien entsteht ein Anspruch auf Ersatz der ausfallenden Ferientage, sofern die Krankheit
+oder der Unfall ärztlich bescheinigt wird. Die Krankheit oder der Unfall während der Ferien ist umgehend zu melden.
+Lohnabzug wegen Ferienüberzug
+§ 9. Der Ferienüberzug führt zu einer Lohnkürzung, wenn die Mitarbeiterin bzw. der Mitarbeiter das Arbeitsverhältnis beendigt oder wenn
+die Anstellungsbehörde aus Gründen, die beim Mitarbeiter bzw. Mitarbeiterin liegen, eine ordentliche oder fristlose Auflösung des Arbeitsverhältnisses verfügt. In allen übrigen Fällen zieht ein Ferienüberzug
+keine Lohnkürzung nach sich.
+Kürzung des Ferienanspruches bei Krankheit und Unfall
+§ 10. Ist eine Mitarbeiterin bzw. ein Mitarbeiter insgesamt während
+mehr als drei Monaten innerhalb eines Jahres infolge Krankheit oder
+Unfall arbeitsunfähig, verkürzt sich die Feriendauer ab dem 4. Monat
+um jeweils 1/12 pro Abwesenheitsmonat.
+2
+Ist eine Mitarbeiterin bzw. ein Mitarbeiter über das Jahresende hinaus arbeitsunfähig, wird die für die Ferienkürzung massgebende Frist
+am 1. Januar nicht unterbrochen.
+
+2
+
+Ferien- und UrlaubsV
+
+162.410
+
+Kürzung der Ferien bei Urlaub
+§ 11. Die Gewährung von bezahltem Urlaub hat keine Kürzung der
+Ferien zur Folge.
+Unbezahlter Urlaub bis zu einem Monat hat keinen Einfluss auf den
+Ferienanspruch. Dauert der unbezahlte Urlaub länger als einen Monat,
+so werden die Ferien im Verhältnis des Urlaubes zum vollen Jahr gekürzt.
+2
+
+Finanzielle Abgeltung bei Beendigung des Arbeitsverhältnisses
+§ 12. Eine finanzielle Abgeltung von Ferien ist nur dann zulässig,
+wenn die Ferien bis zur Beendigung des Arbeitsverhältnisses nicht bezogen werden können.
+2
+Endet das Arbeitsverhältnis durch Invalidität oder Tod, werden die
+nicht bezogenen Ferientage ausbezahlt.
+3
+Bei Beendigung des Arbeitsverhältnisses durch Invalidität oder Tod
+erfolgt keine Lohnkürzung aufgrund zuviel bezogener Ferien.
+
+iii. bezahlter urlaub
+Bewilligungskompetenz
+§ 13. Zuständig zur Bewilligung von bezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
+Urlaubsgrund in den Ferien
+§ 14. Fällt ein Urlaubsgrund in die Ferien oder auf einen arbeitsfreien
+Tag, einschliesslich arbeitsfreien Samstag oder Sonntag, so wird der Urlaub nicht vor- oder nachgewährt.
+2
+Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
+Bezahlter Urlaub für obligatorische Dienstleistungen
+§ 15. Für Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienstleistungen im gesetzlich vorgeschriebenen Umfang wird bezahlter Urlaub gewährt.
+
+3
+1. 1. 2005 69
+
+162.410
+
+Staatspersonal: Dienstverhältnis
+
+Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
+§ 16. Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes
+gilt die:
+a) Mitgliedschaft in einem kantonalen Parlament,
+b) Mitgliedschaft im eidgenössischen Parlament,
+c) Mitgliedschaft in einer anderen eidgenössischen, kantonalen oder
+kommunalen Behörde oder Kommission,
+d) Mitgliedschaft in einer gesamtschweizerischen, kantonalen oder
+kommunalen kirchlichen Behörde,
+e) Funktion eines Examinators bzw. einer Examinatorin oder
+Experte bzw. Expertin an staatlichen oder staatlich anerkannten
+Prüfungen.
+2
+Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 lit. a können im erforderlichen Ausmass jedoch maximal
+20 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
+3
+Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 lit. b bis e können im erforderlichen Ausmass jedoch maximal 15 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
+Bezahlter Urlaub für die Mitwirkung in Personalverbänden
+§ 17. Soweit es die Ausübung der Funktion gestattet, kann Verbandsfunktionärinnen und -funktionären für die Mitwirkung in Personalverbänden, namentlich für die Teilnahme an Sitzungen von Personalverbänden und zur Beratung betrieblicher Fragen bezahlter Urlaub bewilligt werden.
+2
+Sofern Verbandsfunktionärinnen und -funktionäre von ihrem Personalverband ein entsprechendes Mandat haben, kann ihnen pro Jahr bezahlter Urlaub im folgenden Umfang bewilligt werden:
+– als Delegierte von Personalverbänden in Dachorganisationen oder
+zwischenstaatlichen Arbeitsgemeinschaften:
+die erforderliche Arbeitszeit, maximal 15 Arbeitstage
+– als Mitglied der von Personalverbänden gewählten Vorstände sowie
+als Mitglied von Personalverbänden zur Behandlung von Personalund Fachfragen gebildeten Kommissionen:
+die erforderliche Arbeitszeit, maximal 10 Arbeitstage
+– weitere mandatierte Verbandsfunktionäre:
+die erforderliche Arbeitszeit, maximal 5 Arbeitstage.
+3
+Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht kumuliert werden.
+
+4
+
+Ferien- und UrlaubsV
+
+162.410
+
+Bezahlter Urlaub für persönliche Angelegenheiten
+§ 18. Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen,
+haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub in folgendem Umfang:
+1. Heirat der Mitarbeiterin bzw. des Mitarbeiters . 2 Arbeitstage
+2. Heirat von nahen Angehörigen . . . . . . . . . . . . . . 1 Arbeitstag
+3. Geburt des Kindes der Partnerin sowie der Aufnahme eines Kindes im Hinblick auf eine spätere
+Adoption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 Arbeitstage
+Der Bezug dieser fünf Arbeitstage hat innert drei Monaten zu erfolgen.
+4. Grundsätzlich können Mitarbeitende bei Erkrankung des eigenen
+Kindes, sofern es an der notwendigen Betreuung fehlt, frei nehmen.
+Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal zwei
+Ereignissen à maximal drei Kalendertage gewährt.
+5. Bei Erkrankung von nahen Angehörigen, die im gleichen Haushalt
+wohnen und sofern es an der notwendigen Betreuung fehlt, wird bis
+zur Sicherstellung der Betreuung pro Jahr bezahlter Urlaub im Umfang von maximal zwei Ereignissen à maximal zwei Kalendertage gewährt.
+6. Todesfall von nahen Angehörigen . . . . . . . . . . . . bis 5 Arbeitstage
+7. Bestattung von anderen Verwandten oder nahe
+stehenden Personen:
+Bestattung in Basel und Umgebung . . . . . . . . . . . bis ½ Arbeitstag
+bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
+8. Wohnungswechsel . . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
+9. Im erforderlichen Umfang bei Vorladungen vor eine Behörde oder
+ein Gericht als Zeugin, Zeuge, Auskunftsperson oder Expertin,
+Experte
+2
+Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt wohnenden Personen sowie die Lebenspartnerin bzw.
+der Lebenspartner, die Kinder, die Eltern, die Geschwister, die Stiefkinder, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder
+der Lebenspartnerin bzw. des Lebenspartners.
+Objektive Arbeitsverhinderung
+§ 19. Kein bezahlter Urlaub wird gewährt, wenn eine Mitarbeiterin
+oder ein Mitarbeiter aus einem Grund, der nicht in den persönlichen
+Verhältnissen der Mitarbeiterin oder des Mitarbeiters liegt, oder
+wegen höherer Gewalt an der Arbeitsleistung verhindert ist.
+
+5
+1. 1. 2005 69
+
+162.410
+
+Staatspersonal: Dienstverhältnis
+
+iv. unbezahlter urlaub
+§ 20. Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
+2
+Beginn und Ende des unbezahlten Urlaubes müssen immer festgelegt werden.
+3
+Vor Gewährung eines unbezahlten Urlaubes, der länger als einen
+Monat dauert, ist die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtlichen und sozialversicherungsrechtlichen Folgen aufzuklären. Diese Aufklärung ist in die schriftliche
+Bewilligung aufzunehmen.
+
+v. schluss- und übergangsbestimmungen
+Übergangsbestimmung
+§ 21. Allfällige Ferienrestanzen aus den Jahren 2004 und früher sind
+innert fünf Jahren nach Wirksamwerden dieser Verordnung zu beziehen. In dieser Frist nicht bezogene Ferienrestanzen verfallen.
+Aufhebung von Erlassen
+§ 22. Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die
+Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September 1970 aufgehoben.
+§ 23. Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar
+2005 wirksam.
+
+6
