@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Regolamento del Tribunale federale del 14 dicembre 1978"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20040401-it-pdf-a.pdf"
+version: "2004-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20041125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20041125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del Tribunale federale
 
 173.111.1
 
-del 14 dicembre 1978 (Stato 11 maggio 2004)
+del 14 dicembre 1978 (Stato 1° febbraio 2005)
 
 Il Tribunale federale,
 fondandosi sulla legge federale del 6 dicembre 19431 sull’organizzazione giudiziaria
@@ -181,9 +181,9 @@ e la costruzione di impianti nonché l’espropriazione).
 11
 
 RS 173.71
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 741.01
 
 3
@@ -257,7 +257,7 @@ lavoratori in regime di diritto pubblico;
 le azioni di diritto amministrativo (riservata la competenza della Prima corte
 civile);
 
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 
 Regolamento del Tribunale federale
 
@@ -309,12 +309,12 @@ Seconda corte civile;
 
 le azioni di diritto amministrativo basate sulla responsabilità della Confederazione in materie simili a quelle menzionate nel numero 1 del presente articolo;
 
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
-Abrogato dal n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
+Abrogato dal n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 101
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 
 5
 
@@ -378,7 +378,7 @@ OG,
 6. RU 2004 1985 all. n. I 2]. Vedi ora: la LF del 3 ott. 2003 (SR 951.11).
 RS 742.211
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 101
 
 Regolamento del Tribunale federale
@@ -433,10 +433,10 @@ della legge federale del 4 dicembre 194729 sull’esecuzione per debiti contro i
 Comuni e altri enti di diritto pubblico cantonale.
 
 RS 291
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 742.211
-RS 952.831
+[CS 10 390, RU 52 108, 1971 1176, 1996 2929 3494. RU 2004 3403]
 RS 282.11
 
 7
@@ -512,12 +512,12 @@ RS 282.11
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 RS 742.211
 Introdotto dall’O del TF del 24 nov. 1992 (RU 1992 3165).
-RS 952.821
+[RU 1961 719, 1972 752. RU 2004 2779]
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 312.0
 RS 173.71
-Nuovo testo giusta il n. I dell'O del TF del 23 mar. 2004 (RU 2004 2343).
+Nuovo testo giusta il n. I dell’O del TF del 23 mar. 2004 (RU 2004 2343).
 RS 101
 
 Regolamento del Tribunale federale
@@ -778,11 +778,18 @@ alle sedute di tale commissione e a quelle delle commissioni tecniche.
 Capo sesto : Conferenza dei presidenti57
 Art. 2358
 
-Composizione
+Composizione, votazioni
 
-La Conferenza dei presidenti è composta dai presidenti delle due corti di diritto
-pubblico, delle due corti civili e della corte di cassazione penale.
+1 La Conferenza dei presidenti è composta dal presidente del Tribunale federale, dai
 
+presidenti delle due corti di diritto pubblico, delle due corti civili e della corte di
+cassazione penale.
+2 Quando il presidente del Tribunale federale non presiede una corte, per le votazioni
+
+vale la regolamentazione seguente: se il voto del presidente del Tribunale federale e
+quello del presidente della corte cui appartiene coincidono, i loro voti contano come
+un voto; se votano in maniera differente, in caso di parità di voti, decisivo è il voto
+del Presidente del Tribunale federale.
 53
 54
 55
@@ -797,7 +804,7 @@ Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 25 nov. 2004 (RU 2005 483).
 
 Regolamento del Tribunale federale
 
@@ -960,6 +967,10 @@ controllare l’amministrazione, i vari servizi e la sicurezza;
 
 provvedere alla gestione degli edifici (utilizzazione, costruzione, locazione);
 
+3.72
+
+emanare direttive e norme uniformi per l’allestimento degli incarti;
+
 Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
@@ -973,7 +984,6 @@ Regolamento del Tribunale federale
 
 173.111.1
 
-3.72 emanare direttive e norme uniformi per l’allestimento degli incarti;
 4.73 preparare il preventivo e controllare la gestione finanziaria;
 5.74 organizzare le pubblicazioni e le relazioni pubbliche e sociali;
 6.75 dare esecuzione alle decisioni della Corte plenaria, della Conferenza dei
@@ -991,10 +1001,10 @@ Firma
 
 fari amministrativi.79
 2 Egli firma a due: insieme con il Presidente del Tribunale federale, negli affari di
+
 competenza della Corte plenaria o della Conferenza dei presidenti o laddove il
 Presidente del Tribunale federale rappresenti quest’ultimo nei rapporti esterni (art. 22
 cpv. 2);
-
 –
 
 insieme con il Presidente del Tribunale federale, negli affari di competenza
@@ -1017,6 +1027,8 @@ che intendono adempiere la funzione di cronista giudiziario per i mass media pub
 2 I giornalisti accreditati hanno accesso alle informazioni esposte per loro nel tribu-
 
 nale e ricevono, a richiesta, le informazioni a loro destinate riguardanti procedimenti
+pendenti. Ai giornalisti che esercitano la professione a titolo principale nell’ambito
+della giurisdizione federale, il tribunale offre servizi supplementari.
 72
 73
 74
@@ -1047,8 +1059,6 @@ Nuovo testo giusta il n. I dell’O del TF del 14 gen. 1994, in vigore dal 1° m
 
 Giurisdizione del Tribunale federale
 
-pendenti. Ai giornalisti che esercitano la professione a titolo principale nell’ambito
-della giurisdizione federale, il tribunale offre servizi supplementari.
 3 Le direttive di accreditamento regolano i particolari.
 
 Capo nono:81 Sorveglianza
@@ -1081,6 +1091,7 @@ Competenza
 La Commissione di ricorso decide nelle controversie previste dall’articolo 16
 dell’ordinanza del Tribunale federale del 27 settembre 199987 relativa
 all’applicazione della legge sull’archiviazione, dall’articolo 19 delle direttive del
+24 agosto 199488 concernenti la cronaca giudiziaria presso il Tribunale federale e
 
 81
 
@@ -1090,6 +1101,7 @@ all’applicazione della legge sull’archiviazione, dall’articolo 19 delle di
 85
 86
 87
+88
 
 16
 
@@ -1105,12 +1117,12 @@ RS 172.220.114
 Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del TF, in vigore dal
 1° gen. 2002 (RS 172.220.114).
 RS 152.21
+RS 173.111.18
 
 Regolamento del Tribunale federale
 
 173.111.1
 
-24 agosto 199488 concernenti la cronaca giudiziaria presso il Tribunale federale e
 dall’articolo 81 dell’ordinanza del 27 agosto 200189 sul personale del Tribunale
 federale.
 Art. 36
@@ -1139,7 +1151,6 @@ regolamento del 6 luglio 193297 concernente la cancelleria del Tribunale federal
 sono abrogati.
 2 La presente modificazione entra in vigore il 1° gennaio 1991.
 
-88
 89
 90
 91
@@ -1150,7 +1161,6 @@ sono abrogati.
 96
 97
 
-RS 173.111.18
 RS 172.220.114
 RS 172.021
 Precedevano, originariamente, l’art. 26.
