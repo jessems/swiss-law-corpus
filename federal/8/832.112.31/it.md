@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 6 aprile 2004)
+del 29 settembre 1995 (Stato 20 aprile 2004)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
@@ -5471,8 +5471,8 @@ Elenco dei medicamenti con tariffa
 
 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2004
 (vedi RU 2003 5283 n. III cpv. 2).
-129 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° gen. 2004
-(vedi RU 2003 4235 n. III cpv. 3).
+129 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° mag. 2004
+(vedi RU 2004 2029).
 130 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 2 lug. 2002
 (vedi RU 2002 3013).
 
