@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20031001-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 30 septembre 2003)
+du 26 octobre 1995 (Etat le 2 décembre 2003)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
 réglant les contributions à l’exportation de produits agricoles transformés,
 arrête:
-
 Art. 12
 
 Taux des contributions à l’exportation
@@ -38,18 +37,18 @@ Fr.
 Numéro du tarif
 des douanes
 
-ex 0401.1010/1090
+ex 0401. 1010/1090
 ex
 2010/2090
 3020
 
-25.80
-25.30b
-221.10b
+23.60
+25.10b
+219.—b
 
 ex
 
-ex 0402.1000
+ex 0402. 1000
 ex
 2111/2119
 ex
@@ -61,55 +60,55 @@ ex
 ex
 9110/9910
 
-368.20
-419.50
-419.80c
-676.50
-145.20
-145.30c
+348.20
+398.40
+393.50c
+651.80
+137.90
+136.20c
 
-ex 0405.1011/1019
+ex 0405. 1011/1019
 ex
 1091/1099
 ex
 9010/9090
 
-1099.60
-749.60
-794.70
+1081.30
+734.30
+767.40
 
-0408.1110/1190
+0408. 1110/1190
 ex
 1910/1990
 
 215.15
 82.95d
 
+0408. 9110/9190
+9910/9990
+
 Taux par 100 kg
 poids effectif
 Fr.
 
-0408.9110/9190
-9910/9990
-
 156.73
 43.23
 
-1101.0029
+1101. 0029
 
-99.50
+95.60
 
-1102.1029
+1102. 1029
 
-99.50
+95.60
 
-1103.1199
+1103. 1199
 1919
 
-99.50
-99.50
+95.60
+95.60
 
-ex 1104.1919
+ex 1104. 1919
 ex
 2919
 ex
@@ -117,12 +116,12 @@ ex
 ex
 3089
 
-99.50
-99.50
-88.40e
+95.60
+95.60
+88.30e
 58.40f
 
-1701.1100
+1701. 1100
 1200
 9999
 
@@ -136,7 +135,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 17 sept. 2003 (RO 2003 3487).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4207).
 
 1
 
@@ -151,7 +151,7 @@ Taux par 100 kg
 poids effectif
 Fr.
 
-1702.1100/1900
+1702. 1100/1900
 1100/1900
 2010
 2020
@@ -197,7 +197,7 @@ Taux par 100 kg
 poids effectif
 Fr.
 
-1702.6021
+1702. 6021
 6028
 9019
 9022
@@ -221,7 +221,7 @@ Fr.
 11.—g
 11.—g
 
-1703.1010
+1703. 1010
 1090
 9010
 9099
@@ -235,19 +235,17 @@ RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-1.40
+1.20
 ex 0401.3020
-1.10
+-.—
 L’intéressé renonce à son droit d’importer
-Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
+Pour la fabrication de produits du numéro de tarif 2103.9000
 1.05
-des art. 114 à 117 de l’ordonnance sur les denrées alimentaires (RS 817.02)
-o
-Pour les marchandises du n 1904.10 du tarif.
+Pour les marchandises du no 1904.10 du tarif.
 Pour les autres marchandises relevant des chap. 15 à 22
-Pour les marchandises importées à un taux de droit réduit, c’est le taux réduit qui est
+Pour les marchandises importées à un taux de droit réduit, c'est le taux réduit qui est
 applicable
-A l’état de sirop
+A l'état de sirop
 
 Art. 2
 
