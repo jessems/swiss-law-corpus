@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 28. Dezember 2001)
+vom 29. September 1995 (Stand am 2. Juli 2002)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 33, 38 Absatz 2, 44 Absatz 1 Buchstabe a, 54 Absätze 2–4,
@@ -560,6 +560,12 @@ und Patientinnen mit folgenden Krankheiten:22
 a.23 Stoffwechselkrankheiten;
 b.
 
+19
+20
+21
+22
+23
+
 Adipositas (Body-mass-Index von über 30) und Folgeerkrankungen des
 Übergewichts oder in Kombination mit dem Übergewicht;
 
@@ -583,18 +589,6 @@ g.
 
 Nahrungsmittelallergien oder allergische Reaktionen auf Nahrungsbestandteile.
 
-2 Die
-
-Krankenversicherung übernimmt höchstens sechs vom behandelnden Arzt
-oder der behandelnden Ärztin angeordnete Sitzungen. Bedarf es weiterer Sitzungen,
-so kann die ärztliche Anordnung wiederholt werden.24
-
-19
-20
-21
-22
-23
-
 SR 832.10
 Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996, in Kraft seit 1. Juli 1997
 (AS 1997 564).
@@ -609,6 +603,12 @@ Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 1998, in Kraft seit 1. Jan. 1
 832.112.31
 
 Krankenversicherung
+
+2 Die
+
+Krankenversicherung übernimmt höchstens sechs vom behandelnden Arzt
+oder der behandelnden Ärztin angeordnete Sitzungen. Bedarf es weiterer Sitzungen,
+so kann die ärztliche Anordnung wiederholt werden.24
 
 3 Soll die Ernährungsberatung nach einer Behandlung, die zwölf Sitzungen umfasst
 
@@ -644,14 +644,6 @@ Jahr dürfen maximal 20 Sitzungen übernommen werden.
 nen Ernährungsberater und Ernährungsberaterinnen (Art. 50a KVV) die Leistung
 nach Artikel 9b Absätze 1 Buchstabe a sowie 2 und 3 erbringen.
 
-4. Abschnitt: Logopädie
-Art. 10
-
-Grundsatz
-
-Der Logopäde oder die Logopädin führt auf ärztliche Anordnung hin Behandlungen
-von Patienten und Patientinnen mit Störungen der Sprache, der Artikulation, der
-Stimme oder des Redeflusses durch, die zurückzuführen sind auf:
 24
 25
 26
@@ -669,6 +661,14 @@ Krankenpflege-Leistungsverordnung
 
 832.112.31
 
+4. Abschnitt: Logopädie
+Art. 10
+
+Grundsatz
+
+Der Logopäde oder die Logopädin führt auf ärztliche Anordnung hin Behandlungen
+von Patienten und Patientinnen mit Störungen der Sprache, der Artikulation, der
+Stimme oder des Redeflusses durch, die zurückzuführen sind auf:
 a.
 
 organische Hirnschädigungen mit infektiöser, traumatischer, chirurgischpostoperativer, toxischer, tumoraler oder vaskulärer Ursache;
@@ -708,20 +708,16 @@ Indikation der Therapie zu berichten.
 und 4 dürfen nur Angaben enthalten, welche zur Beurteilung der Leistungspflicht
 des Versicherers nötig sind.
 
-3. Kapitel: Massnahmen der Prävention
-Art. 12
-Die Versicherung übernimmt neben den Kosten für die Diagnose und die Behandlung auch die Kosten der folgenden Massnahmen der medizinischen Prävention
-(Art. 26 KVG27):
-
-27
-
-SR 832.10
-
 11
 
 832.112.31
 
 Krankenversicherung
+
+3. Kapitel: Massnahmen der Prävention
+Art. 12
+Die Versicherung übernimmt neben den Kosten für die Diagnose und die Behandlung auch die Kosten der folgenden Massnahmen der medizinischen Prävention
+(Art. 26 KVG27):
 
 Massnahme
 
@@ -769,16 +765,28 @@ Bei familiärem Kolonkarzinom
 mindestens drei Personen befallen oder
 eine Person vor dem 30. Altersjahr).
 
+27
+28
+29
+
+SR 832.10
+Fassung gemäss Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
+Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000 (AS 2000 2546).
+
+12
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahme
+
+Voraussetzung
+
 f.30 Impfung und Booster gegen
 Diphtherie, Tetanus, Pertussis,
 Poliomyelitis; Impfung gegen
 Masern, Mumps und Röteln
-
-28
-29
-30
-
-12
 
 Bei Kindern und Jugendlichen bis
 16 Jahre sowie bei nicht immunen
@@ -789,27 +797,14 @@ für Gesundheit (BAG) und der Schweizerischen Kommission für Impffragen
 (SKIF) und den Empfehlungen zur
 Poliomyelitis-Impfung 1999
 (Bulletin des BAG 43/1999).
-
-Fassung gemäss Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
-Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000 (AS 2000 2546).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahme
-
-Voraussetzung
-
-g.31 Booster-Impfung gegen Tetanus und
-Diphtherie
-
 Bei Personen über 16 Jahren gemäss
 «Impfplan für routinemässige Schutzimpfungen» Stand Dezember 1997 des
 Bundesamtes für Gesundheit (BAG)
 und der Schweizerischen Kommission
 für Impffragen (SKIF).
+
+g.31 Booster-Impfung gegen Tetanus und
+Diphtherie
 
 h.32 Haemophilus-Influenzae-Impfung
 
@@ -833,6 +828,26 @@ Stand August 2000; Supplementum
 XIII, BAG 2000), und bei über
 65jährigen Personen.
 
+30
+31
+32
+33
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+
+13
+
+832.112.31
+
+Krankenversicherung
+
+Massnahme
+
+Voraussetzung
+
 k.34 Hepatitis-B-Impfung
 
 1. Bei Neugeborenen HBs-Ag-positiver
@@ -851,32 +866,10 @@ Ziffer 2 gilt bis zum 31. Dezember
 l.
 
 Passive Impfung mit Hepatitis BImmunglobulin
+m.35 Pneumokokken-Impfung
 
 Bei Neugeborenen HBsAg-positiver
 Mütter.
-
-31
-32
-33
-34
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-
-13
-
-832.112.31
-
-Krankenversicherung
-
-Massnahme
-
-Voraussetzung
-
-m.35 Pneumokokken-Impfung
-
 1. Mit Polysacharid-Impfstoff:
 Erwachsene und Kinder ab zwei
 Jahren mit schweren chronischen
@@ -901,11 +894,9 @@ Untersuchung der Haut
 
 o.36 Mammographie
 
+34
 35
 36
-37
-38
-39
 
 14
 
@@ -919,6 +910,19 @@ Beratungsgespräch vor der ersten
 Mammographie, das dokumentiert
 werden muss. Die Mammographie
 muss von einem Arzt oder einer
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
+Fassung gemäss Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahme
+
+Voraussetzung
+
 Ärztin, der/die speziell in medizinischer Radiologie ausgebildet ist,
 durchgeführt werden. Die Sicherheit
 der Geräte muss den EU-Leitlinien
@@ -930,23 +934,7 @@ mammography screening.
 50. Altersjahr alle zwei Jahre. Im
 Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss
 der Verordnung vom 23. Juni 199939
-über die Qualitätssicherung bei Pro-
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001 (AS 2001 2150).
-Fassung gemäss Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
-Diese Leitlinien können beim BSV, Effingerstrasse 20, 3003 Bern, eingesehen werden.
-Fassung gemäss Ziff. I der V des EDI vom 19. Dez. 2000 (AS 2001 295).
-SR 832.102.4
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
-
-Massnahme
-
-Voraussetzung
-
-grammen zur Früherkennung von
+über die Qualitätssicherung bei Programmen zur Früherkennung von
 Brustkrebs durch Mammographie.
 Auf dieser Leistung wird keine
 Franchise erhoben.Ziffer 2 gilt bis
@@ -955,9 +943,11 @@ p.40 Vitamin-K-Prophylaxe
 
 Bei Neugeborenen.
 
-q.41 Vitamin-D-Gabe zur Rachitisprophylaxe
+q.41
 
 Während des ersten Lebensjahres.
+
+Vitamin-D-Gabe zur Rachitisprophylaxe
 
 r.42 Sonographisches Hüftscreening
 nach Graf bei Neugeborenen
@@ -977,6 +967,28 @@ In einem Zentrum, das von der
 European Malignant Hyperthermia
 Group anerkannt ist.
 
+37
+38
+39
+40
+41
+42
+43
+
+Diese Leitlinien können beim BSV, Effingerstrasse 20, 3003 Bern, eingesehen werden.
+Fassung gemäss Ziff. I der V des EDI vom 19. Dez. 2000 (AS 2001 295).
+SR 832.102.4
+Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
+Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
+Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
+Eingefügt durch Ziff. I der V des EDI vom 10. Juli 2000 (AS 2000 2546).
+
+15
+
+832.112.31
+
+Krankenversicherung
+
 4. Kapitel: Besondere Leistungen bei Mutterschaft
 Art. 13
 
@@ -988,39 +1000,13 @@ Massnahme
 
 a.
 
-40
-41
-42
-43
-44
+Voraussetzung
 
 Kontrollen
 1. In der normalen Schwangerschaft
 sieben Untersuchungen
 
-Voraussetzung
-
-– Erstkonsultation: Anamnese, klinische und vaginale Untersuchung und
-Beratung, Untersuchung auf Varizen
-und Beinödeme. Veranlassung der
-notwendigen Laboranalysen, für die
-Hebammen gemäss separatem Anhang zur Analysenliste.
-
-Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
-Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
-Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
-Eingefügt durch Ziff. I der V des EDI vom 10. Juli 2000 (AS 2000 2546).
-SR 832.10
-
-15
-
-832.112.31
-
-Massnahme
-
 2.
-
-Voraussetzung
 
 In der Risikoschwangerschaft
 
@@ -1029,12 +1015,17 @@ b.45 Ultraschallkontrollen
 10.–12. Schwangerschaftswoche; eine Kontrolle in der
 20.–23. Schwangerschaftswoche.
 
-2.
+44
+45
+46
 
-Krankenversicherung
+16
 
-In der Risikoschwangerschaft
-
+– Erstkonsultation: Anamnese, klinische und vaginale Untersuchung und
+Beratung, Untersuchung auf Varizen
+und Beinödeme. Veranlassung der
+notwendigen Laboranalysen, für die
+Hebammen gemäss separatem Anhang zur Analysenliste.
 – Weitere Konsultationen: Kontrolle
 von Gewicht, Blutdruck, Fundusstand, Urinstatus und Auskultation
 fötaler Herztöne. Veranlassung der
@@ -1047,6 +1038,24 @@ durchgeführt werden, die über eine
 Zusatzausbildung für diese Untersuchungsmethode, welche auch die kommunikative Kompetenz umfasst, und
 über die nötige Erfahrung verfügen.
 Ziffer 1 gilt bis zum 31. Dezember 2006
+
+SR 832.10
+Fassung gemäss Ziff. I der V des EDI vom 26. April 1996 (AS 1996 1496).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2150).
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
+Massnahme
+
+2.
+
+Voraussetzung
+
+In der Risikoschwangerschaft
+
 Untersuchungsintervall nach klinischem
 Ermessen. Die Kontrollen dürfen nur
 durch Ärzte oder Ärztinnen erbracht
@@ -1079,20 +1088,7 @@ Kontrolle post-partum eine Untersuchung
 Zwischen sechster und zehnter post-partum-Woche: Zwischenanamnese,
 klinische und gynäkologische Untersuchung inkl. Beratung.
 
-45
-46
-
-Fassung gemäss Ziff. I der V des EDI vom 26. April 1996 (AS 1996 1496).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2150).
-
-16
-
-Krankenpflege-Leistungsverordnung
-
 Art. 14
-
-832.112.31
 
 Geburtsvorbereitung
 
@@ -1115,10 +1111,23 @@ Leistungen der Hebammen
 bringen:
 a.
 
+47
+
 die Leistungen nach Artikel 13 Buchstabe a:
 1. In der normalen Schwangerschaft kann die Hebamme sechs Kontrolluntersuchungen durchführen. Sie weist die Versicherte darauf hin, dass
 vor der 16. Schwangerschaftswoche eine ärztliche Untersuchung angezeigt ist.
-2. Bei einer Risikoschwangerschaft ohne manifeste Pathologie arbeitet die
+
+SR 832.10
+
+17
+
+832.112.31
+
+2.
+
+Krankenversicherung
+
+Bei einer Risikoschwangerschaft ohne manifeste Pathologie arbeitet die
 Hebamme mit dem Arzt oder mit der Ärztin zusammen. Bei einer Risikoschwangerschaft mit manifester Pathologie erbringt sie ihre Leistungen nach ärztlicher Anordnung.
 
 b.
@@ -1139,22 +1148,13 @@ Art. 17
 Erkrankungen des Kausystems
 
 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
-durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG48). Voraussetzung ist, dass das Lei-
+durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG48). Voraussetzung ist, dass das Leiden Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung
+zu übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
 
-47
 48
 
-SR 832.10
-SR 832.10
+18
 
-17
-
-832.112.31
-
-Krankenversicherung
-
-den Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung
-zu übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
 a.
 
 Erkrankungen der Zähne:
@@ -1181,8 +1181,18 @@ d.
 
 Erkrankungen des Kiefergelenks und des Bewegungsapparates:
 1. Kiefergelenksarthrose,
-2. Ankylose,
-3. Kondylus- und Diskusluxation;
+
+SR 832.10
+
+Krankenpflege-Leistungsverordnung
+
+2.
+3.
+
+832.112.31
+
+Ankylose,
+Kondylus- und Diskusluxation;
 
 e.
 
@@ -1205,25 +1215,17 @@ Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die
 durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b
 KVG50):
 
-49
-50
-
-18
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-SR 832.10
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 a.51 Erkrankungen des Blutsystems:
 1. Neutropenie, Agranulozytose,
 2. Schwere aplastische Anämie,
 3. Leukämien,
 4. Myelodysplastische Syndrome (MDS),
 5. Hämorraghische Diathesen.
+
+49
+50
+51
+
 b.
 
 Stoffwechselerkrankungen:
@@ -1241,7 +1243,22 @@ Weitere Erkrankungen:
 4. Papillon-Lefèvre-Syndrom,
 5. Sklerodermie,
 6. AIDS,
-7. Schwere psychische Erkrankungen mit konsekutiver schwerer Beeinträchtigung der Kaufunktion;
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+SR 832.10
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+
+19
+
+832.112.31
+
+7.
+
+Krankenversicherung
+
+Schwere psychische Erkrankungen mit konsekutiver schwerer Beeinträchtigung der Kaufunktion;
 
 d.
 
@@ -1258,12 +1275,6 @@ Allgemeinerkrankungen; Zahnherdbehandlung
 Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die zur
 Unterstützung und Sicherstellung der ärztlichen Behandlungen notwendig sind
 (Art. 31 Abs. 1 Bst. c KVG54):
-
-51
-52
-53
-54
-
 a.
 
 bei Herzklappenersatz, Gefässprothesenimplantation, kraniellen Shuntoperationen;
@@ -1280,20 +1291,7 @@ d.
 
 bei Endokarditis.
 
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-SR 832.10
-
-19
-
-832.112.31
-
 Art. 19a55
-
-Krankenversicherung
 
 Geburtsgebrechen
 
@@ -1311,6 +1309,15 @@ aber bei der eidgenössischen Invalidenversicherung (IV) versicherten Person
 notwendig sind.
 
 2 Geburtsgebrechen im Sinne von Absatz 1 sind:
+
+52
+53
+54
+55
+56
+57
+
+20
 
 1.
 
@@ -1334,7 +1341,20 @@ Angeborene Dysostosen;
 
 Kartilaginäre Exostosen, sofern Operation notwendig ist;
 
+Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+SR 832.10
+Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
+Fassung gemäss Ziff. I der V des EDI vom 4. Juli 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2697).
+SR 832.10
+
+Krankenpflege-Leistungsverordnung
+
 6.
+
+832.112.31
 
 Angeborene Hemihypertrophien und andere Körperasymmetrien, sofern
 Operation notwendig ist;
@@ -1361,28 +1381,6 @@ wie Klippel-Feil, aplastische Wirbel und hochgradig dysplastische Wirbel);
 16.58 Proboscis lateralis;
 17.59 Angeborene Dysplasien der Zähne, sofern mindestens zwölf Zähne der
 zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei
-
-55
-56
-57
-58
-59
-
-20
-
-Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996 (AS 1997 564).
-Fassung gemäss Ziff. I der V des EDI vom 4. Juli 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2697).
-SR 832.10
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 2923).
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 2923).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar ist;
 18. Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen oder
 vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne;
@@ -1394,6 +1392,20 @@ Kieferbasenwinkel von mindestens 37 Grad) ergibt;
 Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt;
 21. Mordex apertus congenitus, sofern ein vertikal offener Biss nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische Beurteilung einen Kieferbasenwinkel von 40 Grad und mehr (beziehungsweise von
 mindestens 37 Grad bei Kombination mit einem Winkel ANB von mindestens 7 Grad) ergibt;
+58
+59
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 2923).
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 2923).
+
+21
+
+832.112.31
+
+Krankenversicherung
+
 Mordex clausus congenitus, sofern ein Tiefbiss nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische Beurteilung einen Kieferbasenwinkel von 12 Grad und weniger (beziehungsweise von 15 Grad
 und weniger bei Kombination mit einem Winkel ANB von mindestens
 7 Grad) ergibt;
@@ -1409,13 +1421,6 @@ Kieferbasenwinkel von mindestens 37 Grad und mehr respektive von
 26. Makro- und Microglossia congenita, sofern Operation der Zunge notwendig
 ist;
 27. Angeborene Zungenzysten und -tumoren;
-
-21
-
-832.112.31
-
-Krankenversicherung
-
 28.60 Angeborene Speicheldrüsen- und Speichelgangaffektionen (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien sämtlicher grossen
 Speicheldrüsen);
 28a.61 Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren oder mindestens zwei nebeneinander liegende Zähne im Bereich der
@@ -1430,6 +1435,20 @@ Knorpel);
 33. Histiozytosen (eosinophiles Granulom, Hand-Schüller-Christian und Letterer-Siwesche-Krankheit);
 34. Missbildungen des Zentralnervensystems und seiner Häute (Encephalocele,
 Arachnoidalzyste, Myelomeningozele, Hydromyelie, Meningocele, Megalencephalie, Porencephalie und Diastematomyelie);
+60
+61
+
+22
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001
+(AS 2001 2150).
+Eingefügt durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923). Fassung gemäss
+Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+
 35. Heredo-degenerative Erkrankungen des Nervensystems (wie Friedreich’sche
 Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen Substanz, spinale und neurale Muskelatrophien, familiäre Dysautonomie, Analgesia congenita);
 36. Angeborene Epilepsie;
@@ -1445,20 +1464,6 @@ Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen Substanz, spin
 46. Angeborene Störungen des Knochen-Stoffwechsels (wie Hypophosphatasie,
 progressive diaphysäre Dysplasie Camurati-Engelmann, Osteodystrophia
 Jaffé-Lichtenstein, Vitamin D-resistente Rachitisformen);
-60
-61
-
-22
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 2150).
-Eingefügt durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923). Fassung gemäss
-Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 47. Angeborene Störungen der Thyreoidea-Funktion (Athyreose, Hypothyreose
 und Kretinismus);
 48. Angeborene Störungen der hypothalamo- hypophysären Funktion (hypophysärer Zwergwuchs, Diabetes insipidus und Prader-Willi-Syndrom, Kallmann-Syndrom);
@@ -1469,6 +1474,12 @@ und Kretinismus);
 53. Teratome und andere Keimzellentumoren (wie Dysgerminom, embryonales
 Karzinom, gemischter Keimzellentumor, Dottersacktumor, Choriokarzinom,
 Gonadoblastom).
+
+23
+
+832.112.31
+
+Krankenversicherung
 
 6. Kapitel:
 Mittel und Gegenstände, die der Untersuchung oder Behandlung
@@ -1492,22 +1503,7 @@ Anmeldung
 
 Vorschläge für die Aufnahme von neuen Mitteln und Gegenständen in die Liste sowie für den Umfang der Vergütung sind beim Bundesamt für Sozialversicherung
 (BSV) einzureichen. Das BSV prüft den Vorschlag und unterbreitet ihn der Eidgenössischen Kommission für Mittel und Gegenstände.63
-
-62
-63
-
-Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2923).
-Fassung des Satzes gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit
-1. Jan. 1999 (AS 1998 2923).
-
-23
-
-832.112.31
-
 Art. 22
-
-Krankenversicherung
 
 Limitierungen
 
@@ -1527,6 +1523,21 @@ Vergütung
 1 Die Mittel und Gegenstände werden höchstens zu dem Betrag vergütet, der in der
 
 Liste für die entsprechende Art von Mitteln und Gegenständen angegeben ist.
+
+62
+63
+
+24
+
+Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2923).
+Fassung des Satzes gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit
+1. Jan. 1999 (AS 1998 2923).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+
 2 Liegt für ein Produkt der von der Abgabestelle in Rechnung gestellte Betrag über
 
 dem in der Liste angegebenen Betrag, so geht die Differenz zu Lasten der versicherten Person.
@@ -1555,12 +1566,6 @@ Beitrag an die Transportkosten
 Krankentransporten zu einem zugelassenen, für die Behandlung geeigneten und im
 Wahlrecht des Versicherten stehenden Leistungserbringer, wenn der Gesundheitszustand des Patienten oder der Patientin den Transport in einem anderen öffentlichen
 oder privaten Transportmittel nicht zulässt. Maximal wird pro Kalenderjahr ein Betrag von 500 Franken übernommen.
-24
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 2 Der Transport hat in einem den medizinischen Anforderungen des Falles entspre-
 
 chenden Transportmittel zu erfolgen.
@@ -1569,6 +1574,12 @@ Art. 27
 Beitrag an die Rettungskosten
 
 Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettungskosten. Maximal wird pro Kalenderjahr ein Betrag von 5000 Franken übernommen.
+
+25
+
+832.112.31
+
+Krankenversicherung
 
 8. Kapitel: Analysen und Arzneimittel
 1. Abschnitt: Analysenliste
@@ -1591,12 +1602,25 @@ Systematischen Sammlung des Bundesrechts nicht veröffentlicht. Sie wird in der
 Regel jährlich herausgegeben und kann bei der Eidgenössischen Drucksachen- und
 Materialzentrale, 3003 Bern, bestellt werden.
 
+3. Abschnitt: Spezialitätenliste
+Art. 30
+
+Grundsatz
+
+1 Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:70
+
+a.71 seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen
+sind;
 64
 65
 66
 67
 68
 69
+70
+71
+
+26
 
 SR 832.10
 Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001
@@ -1608,22 +1632,15 @@ Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 
 SR 832.10
 In der AS nicht veröffentlicht. Der Anhang 4 «Arzneimittelliste mit Tarif» zur
 Krankenpflege-Leistungsverordnung gilt in der Fassung vom 1. Juni 1996.
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
 
-25
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-Krankenversicherung
-
-3. Abschnitt: Spezialitätenliste
-Art. 30
-
-Grundsatz
-
-1 Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:70
-
-a.71 seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen
-sind;
 b.72 die Zulassung des Schweizerischen Heilmittelinstituts vorliegt.
 2 ... 73
 
@@ -1663,37 +1680,6 @@ Zweckmässigkeit
 1 Die Zweckmässigkeit eines Arzneimittels in Bezug auf seine Wirkung und Zu-
 
 sammensetzung wird nach klinisch-pharmakologischen und galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr missbräuchlicher Verwendung beurteilt.
-70
-71
-72
-73
-74
-75
-76
-77
-
-26
-
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. II 2 der V des EDI vom 26. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3397).
-Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001 (AS 2001 3397).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 2 Das BSV stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen,
 
 die für die Registrierung durch die zuständige schweizerische Prüfstelle massgebend
@@ -1708,6 +1694,31 @@ möglichst geringem finanziellen Aufwand gewährleistet.
 2 Für die Beurteilung der Wirtschaftlichkeit eines Arzneimittels werden berücksich-
 
 tigt:
+72
+73
+74
+75
+76
+77
+
+Fassung gemäss Ziff. II 2 der V des EDI vom 26. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3397).
+Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001 (AS 2001 3397).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+
+27
+
+832.112.31
+
+Krankenversicherung
+
 a.
 
 dessen Wirksamkeit im Verhältnis zu anderen Arzneimitteln gleicher Indikation oder ähnlicher Wirkungsweise;
@@ -1751,29 +1762,30 @@ Verhältnis zur Höhe des Fabrikabgabepreises bemessenen Zuschlag (preisbezogene
 Zuschlag) und einem Zuschlag je Packung.
 2 Der preisbezogene Zuschlag gemäss Absatz 1 berücksichtigt insbesondere die
 Kapitalkosten für Lagerhaltung und ausstehende Guthaben.
-
-78
-79
-
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-
-27
-
-832.112.31
-
-Krankenversicherung
-
 3 Der Zuschlag je Packung berücksichtigt insbesondere die Transport-, Infrastruktur-
 
 und Personalkosten. Er kann nach der Höhe des Fabrikabgabepreises abgestuft werden.
 4 Der Vertriebsanteil für Arzneimittel, die aufgrund der Einteilung der zuständigen
 schweizerischen Prüfstelle nicht rezeptpflichtig sind, besteht aus einem im Verhältnis zur Höhe des Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag). Dieser berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten
 werden.
-5 Das BSV kann den Vertriebsanteil je nach Leistungserbringer und Abgabekategorie unterschiedlich bemessen. Zudem kann es besondere Vertriebsverhältnisse berücksichtigen.
 
+78
+79
+
+28
+
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+
+5 Das BSV kann den Vertriebsanteil je nach Leistungserbringer und Abgabekatego-
+
+rie unterschiedlich bemessen. Zudem kann es besondere Vertriebsverhältnisse berücksichtigen.
 Art. 36
 
 Überprüfung der Arzneimittel in den ersten 15 Jahren
@@ -1808,24 +1820,7 @@ den gleichzeitig überprüft.81
 Dosierung oder galenischen Form massgebend. Wird eine Form überprüft, werden
 alle anderen Formen, die dieselbe Wirksubstanz enthalten, auch überprüft.82
 
-80
-81
-82
-
-28
-
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-
-Krankenpflege-Leistungsverordnung
-
 Art. 38
-
-832.112.31
 
 Gebühren
 
@@ -1833,6 +1828,27 @@ Gebühren
 
 Form eine Gebühr von 1600 Franken zu entrichten. Betrifft das Gesuch ein Arzneimittel, das in einem beschleunigten Verfahren registriert wurde und soll das Gesuch
 auch vom BSV beschleunigt behandelt werden, beträgt die Gebühr 2000 Franken.83
+
+80
+81
+82
+83
+
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+
+29
+
+832.112.31
+
+Krankenversicherung
+
 2 Mit jedem Gesuch um Preiserhöhung, um Erweiterung der Limitierung, um Änderung der Wirkstoffdosierung oder der Packungsgrösse sowie bei Wiedererwägungsgesuchen ist für jede galenische Form eine Gebühr von 400 Franken zu entrichten.84
 3 Für alle übrigen Verfügungen des BSV wird nach Massgabe des Aufwandes eine
 
@@ -1855,8 +1871,9 @@ Art. 40
 Folgende Einrichtungen sind als Schulen für Chiropraktik nach Artikel 44 Absatz 1
 Buchstabe a KVV anerkannt:
 
-83
 84
+
+30
 
 a.
 
@@ -1873,17 +1890,6 @@ c.
 Logan College of Chiropractic
 1851 Schoettler Road, Box 100, Chesterfield, Missouri 63017, USA;
 
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
-
-29
-
-832.112.31
-
-Krankenversicherung
-
 d.
 
 Los Angeles College of Chiropractic
@@ -1899,6 +1905,11 @@ f.
 
 New York Chiropractic College
 POB 167, Glen Head, New York 11545, USA;
+
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3088).
+
+Krankenpflege-Leistungsverordnung
 
 g.
 
@@ -1925,6 +1936,8 @@ l.
 Western States Chiropractic College
 2900 N. E. 132nd Avenue, Portland, Oregon 97230, USA.
 
+832.112.31
+
 3. Kapitel: ...
 Art. 4185
 
@@ -1941,26 +1954,27 @@ KVV gilt ein abgeschlossenes Hochschulstudium in Zahnmedizin, Veterinärmedizin,
 plom einer vom Schweizerischen Roten Kreuz anerkannten Ausbildungsstätte mit
 dem Titel «medizinische Laboranten oder Laborantinnen mit höherer Fachausbildung» oder ein vom Schweizerischen Roten Kreuz als gleichwertig anerkanntes Diplom.
 3 Als Weiterbildung im Sinne von Artikel 54 Absatz 3 Buchstabe b KVV gilt die
+
 vom Schweizerischen Verband der Leiter Medizinisch-Analytischer Laboratorien
 (FAMH) anerkannte Weiterbildung in Hämotologie, klinischer Chemie, klinischer
 Immunologie oder medizinischer Mikrobiologie. Das Eidgenössische Departement
-
-85
-
-30
-
-Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
 des Innern entscheidet über die Gleichwertigkeit einer Weiterbildung, die den Regelungen der FAMH nicht entspricht.
 4 Das Eidgenössische Departement des Innern kann Laborleiter oder Laborleiterin-
 
 nen, die über eine Weiterbildung verfügen, welche den Anforderungen von Absatz 3
 nicht entspricht, für bestimmte Spezialanalysen zulassen. Es bezeichnet die Spezialanalysen.
+
+85
+
+Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
+
+31
+
+832.112.31
+
 Art. 43
+
+Krankenversicherung
 
 Weitergehende Anforderungen nach Artikel 54 Absatz 4 KVV
 
@@ -1980,6 +1994,10 @@ Es werden aufgehoben:
 89
 90
 91
+92
+93
+
+32
 
 a.
 
@@ -2008,19 +2026,6 @@ die Verordnung 7 des EDI vom 13. Dezember 196590 über die Krankenversicherung b
 f.
 
 die Verordnung 8 des EDI vom 20. Dezember 198591 über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
-[AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
-[AS 1965 425, 1968 1012, 1974 688, 1986 891]
-[AS 1965 613, 1986 1487 Ziff. II]
-[AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
-[AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349,
-1995 890]
-[AS 1986 87]
-
-31
-
-832.112.31
-
-Krankenversicherung
 
 g.
 
@@ -2029,6 +2034,20 @@ die Verordnung 9 des EDI vom 18. Dezember 199092 über die Krankenversicherung �
 h.
 
 die Verordnung 10 des EDI vom 19. November 196893 über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
+
+[AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
+[AS 1965 425, 1968 1012, 1974 688, 1986 891]
+[AS 1965 613, 1986 1487 Ziff. II]
+[AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
+[AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349,
+1995 890]
+[AS 1986 87]
+[AS 1991 519, 1995 891]
+[AS 1968 1496, 1986 1487]
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
 
 i.
 
@@ -2047,8 +2066,6 @@ Inkrafttreten97
 2 ...98
 3 ...99
 
-92
-93
 94
 95
 96
@@ -2056,10 +2073,6 @@ Inkrafttreten97
 98
 99
 
-32
-
-[AS 1991 519, 1995 891]
-[AS 1968 1496, 1986 1487]
 [AS 1990 127, 1991 959, 1994 765]
 [AS 1989 374, 1995 750 3688]
 Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088).
@@ -2068,9 +2081,11 @@ Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 
 Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996 (AS 1996 909).
 Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996 (AS 1996 1232).
 
-Krankenpflege-Leistungsverordnung
+33
 
 832.112.31
+
+Krankenversicherung
 
 Anhang 1100
 (Art. 1)
@@ -2143,12 +2158,12 @@ Dermatologie
 
 100
 
+34
+
 Fassung gemäss Ziff. II der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2150).
 
-33
-
-832.112.31
+Krankenpflege-Leistungsverordnung
 
 6
 
@@ -2178,15 +2193,13 @@ Interventionelle Radiologie
 
 Komplementärmedizin
 
-Alphabetischer Index
-
-34
-
-Krankenversicherung
-
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Alphabetischer Index
+
+35
+
+832.112.31
 
 Massnahmen
 
@@ -2196,6 +2209,8 @@ Chirurgie
 Allgemein
 Massnahmen bei
 Herzoperationen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -2261,15 +2276,15 @@ Vertical Banded Gastroplasty)
 Ja
 Ja
 
-gültig ab
+36
 
-35
+gültig ab
 
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -2336,11 +2351,11 @@ creas Transplantation
 Alone, Pancreas After
 Kidney)
 
-36
+37
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -2358,8 +2373,6 @@ menschlichem lebendem Hautäquivalent
 (bestehend aus Dermis und Epidermis)
 
 Voraussetzungen
-
-gültig ab
 
 Bei Erwachsenen:
 1.1.1997/
@@ -2416,6 +2429,10 @@ mit Hylaninjektion
 zur Behandlung der
 Kniearthrose
 
+38
+
+gültig ab
+
 16.1.1969
 
 25.3.1971
@@ -2429,11 +2446,9 @@ Kniearthrose
 1.1.1998 /
 1.1.2000
 
-37
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -2473,6 +2488,8 @@ Behandlung bei
 Erektionsstörungen
 – Penisprothese
 
+Voraussetzungen
+
 gültig ab
 
 Ja
@@ -2510,10 +2527,6 @@ künstlichen Sphinkters
 Laser bei Tumoren der Ja
 Blase und des Penis
 
-38
-
-Voraussetzungen
-
 Bei schwerer Harninkontinenz
 
 3.12.1981
@@ -2525,9 +2538,9 @@ Bei schwerer Harninkontinenz
 31.8.1989
 1.1.1993
 
-832.112.31
+39
 
-Krankenpflege-Leistungsverordnung
+832.112.31
 
 Massnahmen
 
@@ -2542,6 +2555,8 @@ Spinalnerven mit einem implantierbaren
 Gerät zur Behandlung
 von Harninkontinenz
 oder Blasenentleerungsstörungen101
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -2634,17 +2649,17 @@ Nein
 
 101
 
+40
+
+In Kraft seit 1. Juli 2000.
+
 1.1.1976
 3.12.1981
 19.3.1970
 
-In Kraft seit 1. Juli 2000.
-
-39
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -2687,8 +2702,6 @@ Ja
 Ja
 
 Nein
-
-40
 
 Voraussetzungen
 
@@ -2734,11 +2747,13 @@ Bei heterozygoter familiärer Hypercholeste- 1.1.1993/
 rinämie.
 1.3.1995
 
+41
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -2764,8 +2779,6 @@ Ja, in
 Evaluation
 
 Voraussetzungen
-
-gültig ab
 
 In den durch die Zertifizierungsstelle der
 Swiss-Transplant-Arbeitsgruppe für Blood
@@ -2821,9 +2834,13 @@ Spender).
 31.12.2006
 Beim multiplen Myelom
 
-41
+42
+
+gültig ab
 
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -2831,8 +2848,6 @@ Gallensteinzertrümmerung
 
 Polysomnographie
 Polygraphie
-
-Krankenversicherung
 
 Leistungspflicht
 
@@ -2846,8 +2861,6 @@ Ja
 Ja
 
 Nein
-
-42
 
 Voraussetzungen
 
@@ -2885,8 +2898,8 @@ Verhalten im Schlaf), wenn die Diagnose unsicher ist und wenn daraus therapeutis
 Indikationsstellung und Durchführung in
 qualifizierten Zentren, gemäss den Richtlinien der Schweizerischen Gesellschaft für
 Schlafforschung, Schlafmedizin und Chronobiologie von 1999.
-1.1.1997 bis
 Bei dringender Verdachtsdiagnose auf:
+1.1.1997 bis
 – eine Ein- und Durchschlafstörung, wenn 31.12.2001
 die initiale Diagnose unsicher ist und
 nur wenn die Behandlung, ob verhaltensmässig oder medikamentös, nicht
@@ -2900,9 +2913,11 @@ Routineabklärung der vorübergehenden
 1.1.1997
 und der chronischen Insomnie, der Fibrositis und des Chronic fatigue syndrome.
 
+43
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -2973,11 +2988,11 @@ Telefonische ÜberNein
 wachung von
 Pacemaker-Patienten
 
-43
+44
 
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3037,6 +3052,8 @@ Ja
 
 Nein
 
+gültig ab
+
 1.1.1997
 
 In Evaluation
@@ -3049,19 +3066,17 @@ Lähmungen infolge
 Erkrankung des
 Zentralnervensystems
 
-44
-
-gültig ab
-
 1.1.2000
 
 23.3.1972
 
+45
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3091,7 +3106,11 @@ Transkutane elektrische Nervenstimulation (TENS)
 
 102
 
+46
+
 Ja
+
+In Kraft seit 1. Juli 2000.
 
 Voraussetzungen
 
@@ -3138,15 +3157,11 @@ in den Gebrauch des Stimulators eingewiesen haben;
 – der Vertrauensarzt muss die Selbstbehandlung durch den Patienten als
 indiziert bestätigt haben;
 
-In Kraft seit 1. Juli 2000.
-
-45
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -3163,8 +3178,6 @@ Spezialuntersuchungen
 Resektive kurative
 «Herdchirurgie» der
 Epilepsie
-
-46
 
 Ja
 
@@ -3207,9 +3220,11 @@ diagnostische Infrastruktur, insbesondere Elektrophysiologie, MRI, PET,
 chirurgisch-therapeutische Erfahrung
 und adäquate Nachbehandlungsmöglichkeiten verfügt.
 
+47
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -3295,6 +3310,8 @@ Laser bei palliativer
 Ja
 minimaler Chirurgie
 
+48
+
 gültig ab
 
 25.3.1971
@@ -3307,13 +3324,11 @@ gültig ab
 27.8.1987
 1.1.1993
 
-47
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -3391,11 +3406,11 @@ Schädigung der Patientin führen müsste,
 und andere Methoden der Schwangerschaftsverhütung aus medizinischen Gründen (im Sinne weitherziger Interpretation) nicht in Betracht
 kommen.
 
-48
+49
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -3436,6 +3451,10 @@ Ja, in
 Evaluation
 
 103
+
+50
+
+In Kraft seit 1. Juli 2000.
 
 1.1.1998
 1.1.1996
@@ -3502,13 +3521,9 @@ wie für eine operative Behandlung
 11.12.1980
 27.8.1987
 
-In Kraft seit 1. Juli 2000.
-
-49
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3635,15 +3650,15 @@ und Aufsicht durchgeführt wird (vgl. aber
 auch Art. 10 und 11 der KLV).
 104
 
-50
-
 In Kraft seit 1. Juli 2000.
+
+51
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3685,6 +3700,10 @@ Rauschgiftsüchtigen
 Ja
 – stationär
 
+52
+
+Ja
+
 Voraussetzungen
 
 gültig ab
@@ -3724,13 +3743,9 @@ In spezialisierten Zentren, die ein Evaluationsregister führen.
 
 Leistungskürzungen zulässig bei nachgewiesenem schweren Selbstverschulden.
 
-Ja
-
-51
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3738,13 +3753,15 @@ Leistungspflicht
 
 Voraussetzungen
 
+gültig ab
+
 Substitutionsbehandlung bei
 Opiatabhängigkeit
 
 Ja
 
-1. Einhaltung folgender Bestimmungen,
 1.1.2001
+1. Einhaltung folgender Bestimmungen,
 Richtlinien und Empfehlungen:
 a. Bei der methadongestützten
 Behandlung: Methadonbericht
@@ -3791,15 +3808,13 @@ an den Krankenversicherer.
 Substitutionsbehandlung.
 – Qualitätssicherung.
 
-52
-
-gültig ab
+53
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3849,6 +3864,8 @@ mit der Methode nach
 Ajuriaguerra
 Spiel- und Maltherapie bei Kindern
 
+54
+
 Nein
 Nein
 
@@ -3879,11 +3896,9 @@ direkter Aufsicht durchgeführt.
 22.3.1973
 7.3.1974
 
-53
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3933,8 +3948,6 @@ zur OsteoporosepräEvaluation
 vention mittels peripherem quantitativem
 CT (pQCT)
 
-54
-
 gültig ab
 
 Keine Routineuntersuchungen (Screening) 15.11.1979
@@ -3979,9 +3992,11 @@ teilnehmen.
 Leistung einen gesamtschweizerischen
 Tarif.
 
+55
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -4054,6 +4069,8 @@ Gesellschaft für Nuklearmedizin
 (SGNM) vom 1. Juni 2000 über die
 Qualitätsvoraussetzungen für PET erfüllen.
 
+56
+
 gültig ab
 
 1.1.1999
@@ -4061,17 +4078,17 @@ gültig ab
 bis
 31.12.2005
 
-55
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
 Voraussetzungen
+
+gültig ab
 
 2. Bei folgenden Indikationen:
 a. In der Kardiologie:
@@ -4113,15 +4130,13 @@ Rahmen der schweizerischen PETOutcome-Studie zur Erfassung der
 Kostenauswirkung und des Nutzens
 beim Patientenmanagement durchgeführt werden.
 
-56
-
-gültig ab
+57
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -4178,13 +4193,13 @@ oder Kraniopharyngeomen
 – arterio-venöse Missbildungen
 – Meningeome.
 
-57
+58
 
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -4219,8 +4234,6 @@ Phytotherapie
 
 Ja, in
 Evaluation
-
-58
 
 Voraussetzungen
 
@@ -4285,9 +4298,11 @@ bis
 bis
 30.6.2005
 
-Krankenpflege-Leistungsverordnung
+59
 
 832.112.31
+
+Krankenversicherung
 
 Alphabetischer Index
 A
@@ -4326,11 +4341,11 @@ Deckung von Cornea-Defekten mittels einer Amnionmembran (6)
 Defribillator-Implantation (2.2)
 Dünnschichtzytologie zur Früherkennung des Zervixkarzinoms (3)
 
-59
+60
+
+Krankenpflege-Leistungsverordnung
 
 832.112.31
-
-Krankenversicherung
 
 E
 Eigenbluttransfusion (1.1)
@@ -4374,11 +4389,11 @@ Hämatopoïetische Stammzell-Transplantation (2.1)
 Hämodialyse (künstliche Niere) (2.1)
 Hämodialyse in Heimbehandlung (2.1)
 
-60
-
-Krankenpflege-Leistungsverordnung
+61
 
 832.112.31
+
+Krankenversicherung
 
 Harninkontinenz (s. elektrische Neuromodulation der sakralen Spinalnerven) (1.4)
 Hautautograft mit gezüchteten Keratinozyten (1.2)
@@ -4423,11 +4438,11 @@ Krebsbehandlung mit Infusionspumpen (2.5)
 Kryoneurolyse (2.3)
 Künstliche Insemination (3)
 
-61
+62
+
+Krankenpflege-Leistungsverordnung
 
 832.112.31
-
-Krankenversicherung
 
 L
 Laser bei:
@@ -4470,11 +4485,11 @@ Nicht chirurgische Ablation des Endometriums (3)
 Nierensteinzertrümmerung (1.4)
 Nierentransplantation (1.2)
 
-62
-
-Krankenpflege-Leistungsverordnung
+63
 
 832.112.31
+
+Krankenversicherung
 
 O
 Operative Adipositasbehandlung (1.1)
@@ -4517,11 +4532,11 @@ Refraktive Chirurgie zur Behandlung der Anisometropie (6)
 Rehabilitation für Patienten mit Herz- und Kreislauferkrankungen (2.2)
 Resektive kurative «Herdchirurgie» der Epilepsie (2.3)
 
-63
+64
+
+Krankenpflege-Leistungsverordnung
 
 832.112.31
-
-Krankenversicherung
 
 S
 Sauerstoff-Insufflation (2.2)
@@ -4561,11 +4576,11 @@ Transkutane elektrische Nervenstimulation (TENS) (2.3)
 Transmyokardiale Laser-Revaskularisation (2.2)
 Transuretrale ultraschallgesteuerte laserinduzierte Prostatektomie (1.4)
 
-64
-
-Krankenpflege-Leistungsverordnung
+65
 
 832.112.31
+
+Krankenversicherung
 
 U
 Ultra Rapid Opiate Detoxification (UROD) (8)
@@ -4582,11 +4597,11 @@ Visuelle evozierte Potenziale (2.3, 6)
 W
 Weckapparate bei Enuresis (4)
 
-65
+66
+
+Krankenpflege-Leistungsverordnung
 
 832.112.31
-
-Krankenversicherung
 
 Anhang 2105
 (Art. 20)
@@ -4606,10 +4621,16 @@ Arzneimittelliste mit Tarif
 105
 
 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2002
-(AS 2001 2142).
+(siehe AS 2001 2142).
 106 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2002
-(AS 2001 2737).
-107 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Jan. 2001
-(AS 2000 2695).
+(siehe AS 2001 2737).
+107 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Mai 2002
+(siehe AS 2002 1520).
 
-66
+67
+
+832.112.31
+
+68
+
+Krankenversicherung

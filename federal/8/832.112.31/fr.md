@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)
-du 29 septembre 1995 (Etat le 28 décembre 2001)
+du 29 septembre 1995 (Etat le 2 juillet 2002)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75 et
@@ -1975,6 +1975,11 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
+84
+85
+86
+87
+
 30
 
 a.
@@ -1997,14 +2002,19 @@ d.
 
 l’ordonnance 6 du DFI du 10 décembre 196587 sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
 
-e.
-
-l’ordonnance 7 du DFI du 13 décembre 196588 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
-par les caisses-maladie reconnues;
+[RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
+[RO 1965 429, 1968 1052, 1974 688, 1986 891]
+[RO 1965 619, 1986 1487 ch. II]
+[RO 1965 1211, 1986 1487 ch. II, 1988 973]
 
 Prestations de l’assurance des soins
 
 832.112.31
+
+e.
+
+l’ordonnance 7 du DFI du 13 décembre 196588 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
+par les caisses-maladie reconnues;
 
 f.
 
@@ -2038,10 +2048,6 @@ Entrée en vigueur95
 2 ...96
 3 ...97
 
-84
-85
-86
-87
 88
 89
 90
@@ -2053,10 +2059,6 @@ Entrée en vigueur95
 96
 97
 
-[RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
-[RO 1965 429, 1968 1052, 1974 688, 1986 891]
-[RO 1965 619, 1986 1487 ch. II]
-[RO 1965 1211, 1986 1487 ch. II, 1988 973]
 [RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349,
 1995 890]
 [RO 1986 87]
@@ -4984,5 +4986,5 @@ Liste des médicaments avec tarif
 
 68
 
-Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janv. 2001
-(voir RO 2000 2695).
+Non publiée au RO, cette annexe est applicable dans sa teneur du 1er mai. 2002
+(voir RO 2002 1520).
