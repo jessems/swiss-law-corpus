@@ -4,19 +4,17 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Verordnung vom 7. Dezember 1998 über die Verwertung sowie die Ein- und Ausfuhr von Kartoffeln (Kartoffelverordnung)"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20030701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.113.11
 Verordnung
 über die Verwertung sowie die Ein- und Ausfuhr
 von Kartoffeln
-
-916.113.11
-
 (Kartoffelverordnung)
-vom 7. Dezember 1998 (Stand am 17. Dezember 2002)
+vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absätze 2 und 4, 24 Absatz 1, 177 Absatz 1 und 180
@@ -63,7 +61,6 @@ SR 916.151
 1
 
 916.113.11
-
 Art. 3
 
 Landwirtschaft
@@ -148,7 +145,6 @@ c.
 Verarbeitung von unerlesenen Kartoffeln sowie Speise- und Veredlungskartoffeln zu Futtermitteln durch Trocknung.
 
 2 In erster Linie ist die Frischverfütterung und in zweiter Linie die Lagerhaltung zu
-
 unterstützen.
 3 Die Beiträge an die Frischverfütterung dürfen höchstens 15 Franken je 100 kg
 
@@ -164,14 +160,11 @@ Beiträge für die Frischverfütterung
 
 a.
 
-Produzentinnen und Produzenten, die auf eigene Rechnung und Gefahr produzierte und deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur
-Verfütterung weiterverkaufen;
+Produzentinnen und Produzenten, die auf eigene Rechnung und Gefahr produzierte und deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur Verfütterung weiterverkaufen;
 
 b.
 
-Lagerhalterinnen und Lagerhalter, die auf eigene Rechnung und Gefahr
-deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur Verfütterung
-weiterverkaufen.4
+Lagerhalterinnen und Lagerhalter, die auf eigene Rechnung und Gefahr deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur Verfütterung weiterverkaufen.4
 
 2 Die Produzentinnen und Produzenten haben die Gesuche für Beiträge samt Men-
 
@@ -195,7 +188,6 @@ Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 3
 
 916.113.11
-
 Art. 10
 
 Landwirtschaft
@@ -206,6 +198,7 @@ Kontrolle der deklassierten Kartoffeln
 
 enangabe.
 2 Bestreitet eine Produzentin oder ein Produzent oder eine Lagerhalterin oder ein
+
 Lagerhalter die vom Kontrolleur korrigierte Menge, so werden die Kartoffeln unter
 Aufsicht gewogen. Liegt das Resultat um zehn Prozent oder mehr über der Mengenangabe des Kontrolleurs, so trägt die beauftragte Organisation die Kosten für die
 Wägung. In allen anderen Fällen trägt die Produzentin oder der Produzent oder die
@@ -223,8 +216,8 @@ Beiträge für die Lagerhaltung und Trocknung
 richtet. Werden diese Speisekartoffeln nach dem Neujahr verfüttert oder getrocknet,
 werden zusätzliche Beiträge zur Abgeltung des Minderwertes ausgerichtet.
 2 Beiträge für die Trocknung erhalten Trocknungsbetriebe, die Überschüsse von
-unerlesenen Kartoffeln, Speise- und Veredlungskartoffeln zu Futtermitteln verarbeiten.
 
+unerlesenen Kartoffeln, Speise- und Veredlungskartoffeln zu Futtermitteln verarbeiten.
 Art. 12
 
 Vergabe der Lagerungs- und Verarbeitungsaufträge
@@ -232,11 +225,12 @@ Vergabe der Lagerungs- und Verarbeitungsaufträge
 1 Die beauftragte Organisation überträgt die Durchführung der Lagerhaltung und
 
 Trocknung an Lagerhalter und Verarbeitungsbetriebe.
-2 Die Vergaben haben im offenen oder selektiven Verfahren zu erfolgen. Die Artikel 8–23, 26 und 27 des Bundesgesetzes vom 16. Dezember 19947 über das öffentliche Beschaffungswesen sowie die Ausführungsbestimmungen in der Verordnung
+2 Die Vergaben haben im offenen oder selektiven Verfahren zu erfolgen. Die Arti-
+
+kel 8–23, 26 und 27 des Bundesgesetzes vom 16. Dezember 19947 über das öffentliche Beschaffungswesen sowie die Ausführungsbestimmungen in der Verordnung
 vom 11. Dezember 19958 über das öffentliche Beschaffungswesen sind sinngemäss
 anzuwenden. Bei den Angeboten sind die Transportkosten mit einzuschliessen.
 3 Verarbeitungsaufträge dürfen nur vergeben werden, wenn der Anbieter oder die
-
 Anbieterin sich der beauftragten Organisation gegenüber schriftlich verpflichtet, den
 Produzentinnen und Produzenten den von der beauftragten Organisation nach Anhörung der interessierten Kreise festgelegten Mindestpreis für die gelieferten Kartoffeln zu bezahlen.
 
@@ -294,8 +288,9 @@ Beiträge für die Ausfuhr von Kartoffelprodukten
 1 Der Bund richtet für die Ausfuhr von Kartoffelprodukten Beiträge von jährlich
 
 höchstens 1,5 Millionen Franken aus; es werden Beiträge für höchstens 5400 t Kartoffeläquivalente gewährt.
-2 Der Beitrag darf höchstens die Differenz zwischen den inländischen und ausländischen Preisen für Veredlungskartoffeln abgelten.
+2 Der Beitrag darf höchstens die Differenz zwischen den inländischen und ausländi-
 
+schen Preisen für Veredlungskartoffeln abgelten.
 Art. 16
 
 Gesuche
@@ -327,8 +322,7 @@ Landwirtschaft
 
 3 Am Tag der Ausschöpfung der Beitragslimite oder der Mengenbeschränkung wer-
 
-den die Beiträge proportional auf die an diesem Tag eingegangenen Gesuche
-gekürzt.
+den die Beiträge proportional auf die an diesem Tag eingegangenen Gesuche gekürzt.
 
 3. Kapitel: Einfuhr
 1. Abschnitt: Grundsätze
@@ -372,8 +366,8 @@ b.
 Fertigprodukte.
 
 4 Die Zuordnung der Zolltarifnummern zu den einzelnen Warenkategorien ist im
-Anhang geregelt.
 
+Anhang geregelt.
 Art. 19
 
 Aufteilung der Teilzollkontingente auf die Warenkategorien sowie
@@ -383,8 +377,9 @@ Freigabe der Einfuhren
 
 sichtigung der Marktlage die Menge der Warenkategorien fest; es kann eine zeitliche
 Staffelung vornehmen.
-2 Das Bundesamt bestimmt die Dauer, in der die zugeteilten Kartoffeln und Kartoffelprodukte eingeführt werden können.
+2 Das Bundesamt bestimmt die Dauer, in der die zugeteilten Kartoffeln und Kartof-
 
+felprodukte eingeführt werden können.
 Art. 20
 
 Änderung von Teilzollkontingenten
@@ -426,8 +421,7 @@ Speisekartoffeln, welche die Abpackbetriebe während der Bemessungsperiode an de
 c.
 
 bei Veredlungskartoffeln: die Menge der Veredlungskartoffeln, welche die
-Veredlungsbetriebe während der Bemessungsperiode zur Verarbeitung
-übernommen haben.
+Veredlungsbetriebe während der Bemessungsperiode zur Verarbeitung übernommen haben.
 
 2 Als Bemessungsperiode gilt der Zeitraum zwischen dem 18. und dem 7. Monat vor
 
@@ -446,11 +440,10 @@ Art. 24
 
 Zollkontingentsanteile
 
-1 Zollkontingentsanteile
+1 Zollkontingentsanteile für die Kontingentsperiode werden entsprechend der Inland-
 
-für die Kontingentsperiode werden entsprechend der
-Inlandleistung der einzelnen Organisation beziehungsweise des einzelnen Betriebes
-im Verhältnis zu den gesamten rechtmässig geltend gemachten Inlandleistungen in
+leistung der einzelnen Organisation beziehungsweise des einzelnen Betriebes im
+Verhältnis zu den gesamten rechtmässig geltend gemachten Inlandleistungen in
 Prozenten zugeteilt.
 2 Ein Zollkontingentsanteil wird nur zugeteilt, wenn die Inlandleistung mehr als
 
@@ -467,13 +460,9 @@ Zollkontingentsanteile für Kartoffelprodukte werden durch Versteigerung zugetei
 
 916.113.11
 
-Art. 2610
-
 Landwirtschaft
 
-Maximaler Zollkontingentsanteil
-
-Der Zollkontingentsanteil darf pro Bieter oder Bieterin und Warenkategorie höchstens 500 t Kartoffeläquivalente betragen.
+Art. 2610
 
 4. Kapitel: Schlussbestimmungen
 Art. 27
@@ -482,16 +471,7 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 28
-
-Übergangsbestimmungen
-
-1 Die Verwertung der Ernte 1998 erfolgt nach den Bestimmungen der Verordnung
-
-vom 11. September 197411 über die Verwertung der Kartoffelernten.
-2 Die Einreichung von Gesuchen für das Teilzollkontingent Kartoffeln ist für die
-
-Kontingentsperiode 1999 bis zum 8. Januar 1999 möglich.
+Art. 2811
 Art. 29
 
 Inkrafttreten
@@ -503,16 +483,17 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 8
 
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
-(AS 2001 328).
-[AS 1974 1496, 1991 2090, 1994 1917, 1995 1986, 1996 2533, 1997 433 780 1212]
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5419).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5419).
 
 Kartoffelverordnung
 
 916.113.11
-
 Anhang
 (Art. 18 Abs. 4)
+
 Tarifnummer12
 
 Warenbezeichnung
@@ -551,7 +532,7 @@ Zollkontingents Nr. 14 eingeführt
 Gemüsemischungen mit < 10 % Erbsen, Bohnen, Gartenspinat, Neuseelandspinat, Karotten, Blumenkohl, Rosenkohl, Broccoli, Kohlrabi,
 Schwarzwurzeln, Mangold, Lattich, Lauch, Rhabarber, Sellerie, Speisezwiebeln und Zucchetti, Kartoffeln enthaltend, auch in Wasser oder
 Dampf gekocht, gefroren, innerhalb des Zollkontingents Nr. 14
-einge-führt
+eingeführt
 Kartoffeln, getrocknet auch in Stücke oder Scheiben geschnitten, jedoch
 nicht weiter zubereitet, innerhalb des Zollkontingents Nr. 14 eingeführt
 Mehl, Griess und Pulver von Kartoffeln, zur menschlichen Ernährung,
@@ -560,7 +541,8 @@ Flocken, Granulat und Pellets von Kartoffeln zur menschlichen
 Ernährung, innerhalb des Zollkontingents Nr. 14 eingeführt
 Kartoffelerzeugnisse, mit Essig zubereitet oder haltbar gemacht, innerhalb
 des Zollkontingents Nr. 14 eingeführt
-Kartoffeln, ohne Essig zubereitet oder haltbar gemacht, gefroren, innerhalb des Zollkontingents Nr. 14 eingeführt (ausg. mit Zucker haltbar
+Kartoffeln, ohne Essig zubereitet oder haltbar gemacht, gefroren, innerhalb
+des Zollkontingents Nr. 14 eingeführt (ausg. mit Zucker haltbar
 gemacht)
 Mischungen von Gemüsen, ohne Essig zubereitet oder haltbar gemacht,
 gefroren, Kartoffeln enthaltend, innerhalb des Zollkontingents Nr. 14
