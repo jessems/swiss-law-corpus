@@ -1,0 +1,111 @@
+---
+jurisdiction: "SZ"
+number: "623.100"
+title: "Gesetz über die Mittelschulen im Kanton Schwyz"
+lang: "de"
+version: "1996-01-01"
+source: "https://www.lexfind.ch/tolv/84579/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17136"
+format: "pdf"
+---
+
+623.100
+Gesetz über die Mittelschulen im Kanton Schwyz
+(Vom 23. März 1972)
+
+1
+
+2
+
+Der Kantonsrat des Kantons Schwyz,
+auf Antrag des Regierungsrates,
+
+beschliesst:
+§1
+
+3
+
+Der Kanton ist Träger der Mittelschulen in Rickenbach, in Schwyz, in Pfäffikon
+und in Nuolen.
+§2
+
+4
+
+Der Kantonsrat erlässt durch Verordnung weitere Vorschriften über die Mittelschulen, insbesondere über:
+a) den Schulbetrieb, die Schultypen, die Lehrer, die Schüler und die Leitung
+der kantonalen Mittelschulen sowie die Aufsicht über diese;
+b) die Anerkennung privater Mittelschulen und die an sie auszurichtenden
+Kantonsbeiträge.
+§3
+1
+
+Der Kantonsrat stellt im jährlichen Voranschlag die finanziellen Mittel für die
+Amortisation und Verzinsung der Anlagekosten sowie die Betriebskosten der
+kantonalen Mittelschulen zur Verfügung.
+2
+Der Kantonsrat sorgt für die finanzielle Deckung durch eventuelle Erhöhung
+der Kopf-, Einkommens- und Vermögenssteuern.
+§4
+Für Neubauten und wertvermehrende Umbauten sind, unter Vorbehalt von § 5
+dieses Gesetzes, Kreditbeschlüsse des Kantonsrates erforderlich. Diese sind
+gegebenenfalls gemäss § 30 Abs. 2 der Kantonsverfassung dem Volk zu unterbreiten.
+§5
+
+5
+
+1
+
+Dem Regierungsrat wird für den Bau einer Mittelschule in Pfäffikon ein Kredit
+von Fr. 12’500’000.- eingeräumt.
+2
+Der Regierungsrat ist ermächtigt, vom Verein Kollegium Maria Hilf, Schwyz,
+Aktiven und Passiven gemäss der Bilanz per 31. August 1971 mit sämtlichen
+seitherigen Bilanzänderungen zu übernehmen sowie nach Massgabe der vom
+Kantonsrat eingeräumten Kredite die bestehenden Räume und Anlagen für einen
+einwandfreien Schulbetrieb instandzustellen.
+SRSZ 31.1.2000
+
+1
+
+623.100
+3
+
+Der Regierungsrat ist ermächtigt, die Schulanlagen des Christkönig-Kollegs
+Nuolen samt Schulinventar auf den 1. August 1997 zu übernehmen und gleichzeitig das Grundstück durch Landzukauf zu arrondieren. Hierfür wird dem Regierungsrat ein Kredit von Fr. 7’850’000.- eingeräumt.
+§6
+
+6
+
+§7
+1
+
+An bestehende private Mittelschulen leistet der Kanton für Schüler mit zivilrechtlichem Wohnsitz im Kanton Schwyz jährliche Beiträge.
+2
+Die Höhe dieser Beiträge entspricht in angemessener Weise den Betriebskosten, welche die betreffende Schule für die kantonalen Schüler aufwendet.
+§8
+1
+
+Dieses Gesetz wird der Volksabstimmung unterbreitet.
+7
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+2
+
+1
+
+GS 16-130 mit Änderungen vom 29. Juni 1995 (Abl 1995 1495, 1496).
+Angenommen in der Volksabstimmung vom 4. Juni 1972 mit 9971 Ja gegen 4242 Nein (Abl
+1972 590).
+3
+Fassung vom 29. Juni 1995; in Kraft getreten am 1. Januar 1996 (Abl 1996 31).
+4
+Buchstabe b am 29. Juni 1995 aufgehoben; bisheriger Buchstabe c wird zu Buchstabe b.
+5
+Abs. 3 neu eingefügt am 29. Juni 1995; in Kraft getreten am 1. Januar 1996 (Abl 1996 31).
+6
+Aufgehoben am 29. Juni 1995.
+7
+24. Juli 1972 (GS 16-131).
+2
+
+2
