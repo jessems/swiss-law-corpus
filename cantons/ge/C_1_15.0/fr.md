@@ -1,0 +1,58 @@
+---
+jurisdiction: "GE"
+number: "C 1 15.0"
+title: "Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études"
+lang: "fr"
+version: "1995-01-01"
+source: "https://www.lexfind.ch/tolv/172005/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
+format: "pdf"
+---
+
+Loi autorisant le Conseil d'Etat à adhérer à
+l'accord intercantonal sur la reconnaissance des
+diplômes de fin d'études
+
+C 1 15.0
+
+Tableau historique
+du 24 juin 1994
+(Entrée en vigueur : 1 er janvier 1995)
+
+Le GRAND CONSEIL de la République et canton de Genève,
+vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+décrète ce qui suit :
+Art. 1 Adhésion
+Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l'accord intercantonal adopté par la conférence suisse des directeurs cantonaux de
+l'instruction publique en accord avec la conférence suisse des directeurs cantonaux des affaires sanitaires et la conférence suisse des directeurs cantonaux des affaires sociales, le 18
+février 1993.
+Art. 2 Exécution
+1 Le Conseil d'Etat ainsi que les départements dans l'exercice des compétences que leur confèrent les lois et règlements sont chargés de l'exécution de l'accord, dont le texte est
+annexé à la présente loi, des règlements de reconnaissance et des décisions qui en découlent.
+2 Le conseiller ou la conseillère d'Etat en charge du département de l'instruction publique, respectivement de l'action sociale et de la santé, exerce le droit que lui attribue l'article 4,
+respectivement 5, du présent accord, après approbation des autres départements concernés.
+Art. 3 (a)
+Art. 4 Entrée en vigueur
+La présente loi entre en vigueur conformément à l'article 14 de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993.
+
+RSG
+
+Intitulé
+
+C 1 15.0
+
+L autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des
+diplômes de fin d'études
+
+Date d'adoption
+24.06.1994
+
+Modification et commentaire :
+a. ad 3 : (modification à une autre loi)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+24.06.199401.01.1995
+
+Entrée en vigueur
+01.01.1995
