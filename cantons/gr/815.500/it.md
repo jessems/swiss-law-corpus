@@ -1,0 +1,262 @@
+---
+jurisdiction: "GR"
+number: "815.500"
+title: "Verordnung über den Schadendienst"
+lang: "it"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/263404/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7913"
+format: "pdf-tagged"
+---
+
+Ordinanza sul servizio avarie
+
+del 27 ottobre 1998 (stato 1 gennaio 2005)
+
+emanata dal Governo il 27 ottobre 1998
+
+visto l'articolo 49 capoverso 1 della legge federale del 24 gennaio 1991 sulla protezione delle acque (LPAc)[^1], l'articolo 59 della legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)[^2], l'articolo 29 capoverso 4 della legge d'introduzione della legge federale sulla protezione delle acque dell'8 giugno 1997 (legge cantonale sulla protezione della acque, LCPAc)[^3], nonché l'articolo 52 capoverso 2 dell'ordinanza sulla polizia del fuoco e i pompieri nel Cantone dei Grigioni del 30 settembre 1970[^4] \*
+
+# 1. Scopo e organizzazione
+
+###### Art. 1 \* Scopo
+
+<sup>1</sup> L'ordinanza disciplina i compiti, l'organizzazione e il finanziamento del servizio avarie (difesa dalla fuoriuscita di idrocarburi e di sostanze chimiche).
+
+###### Art. 2 \* Persone coinvolte, compiti
+
+<sup>1</sup> Il servizio avarie è gestito dalla Polizia cantonale, dal corpo pompieri, dagli ispettori dei pompieri, dai consulenti specialistici e dall'Ufficio dell'ambiente.
+
+<sup>2</sup> In caso di fuoriuscita di sostanze e organismi dannosi per l'ambiente le persone e le organizzazioni interessate devono adottare misure adeguate volte a proteggere le persone e l'ambiente dai pericoli, nonché ad accertare ed eliminare i danni.
+
+###### Art. 3 \* Organizzazione
+
+<sup>1</sup> L'Ufficio della polizia del fuoco provvede alla pianificazione e alla preparazione di misure precauzionali, nonché di misure volte a far fronte a incidenti con sostanze e organismi dannosi per l'ambiente. Deve essere sentito l'Ufficio dell'ambiente. È fatta salva l'applicazione dell'ordinanza sulla protezione contro gli incidenti rilevanti.
+
+<sup>2</sup> L'Ufficio dell'ambiente fornisce consulenza all'Ufficio della polizia del fuoco in questioni tecniche ed organizzative.
+
+<sup>3</sup> L'Ufficio dell'ambiente provvede ad un servizio di picchetto.
+
+###### Art. 4 \*…
+
+###### Art. 5 \* Punti di appoggio
+
+<sup>1</sup> I punti di appoggio cantonali del servizio avarie per la difesa dalla fuoriuscita di idrocarburi e di sostanze chimiche vengono allestiti in base ad un contratto stipulato tra l'Ufficio della polizia del fuoco e l'ente responsabile (ad es. comune, corporazione di comuni, azienda).
+
+<sup>2</sup> L'Ufficio della polizia del fuoco stabilisce le aree d'intervento, i compiti e l'equipaggiamento dei punti di appoggio.
+
+<sup>3</sup> L'intervento, l'equipaggiamento, l'istruzione e le indennità dei punti di appoggio vengono disciplinate tramite un contratto stipulato tra l'Ufficio della polizia del fuoco e l'ente responsabile dei punti d'appoggio.
+
+###### Art. 6 \*…
+
+# 2. Equipaggiamento e istruzione
+
+###### Art. 7 \* Direttive per l'equipaggiamento
+
+<sup>1</sup> L'Ufficio della polizia del fuoco emana le necessarie direttive per l'equipaggiamento.
+
+###### Art. 8 \* Equipaggiamento dei pompieri
+
+<sup>1</sup> I pompieri devono acquistare a spese del loro ente responsabile l'equipaggiamento necessario conformemente al loro incarico.
+
+<sup>2</sup> L'Ufficio della polizia del fuoco può ordinare l'acquisto dell'equipaggiamento necessario. \*
+
+###### Art. 9 Equipaggiamento dei punti d'appoggio
+
+<sup>1</sup> L'Ufficio della polizia del fuoco mette a disposizione l'equipaggiamento per i punti di appoggio (veicoli del servizio avarie e materiale tecnico). \*
+
+<sup>2</sup> Esso versa agli enti responsabili dei punti d'appoggio indennizzi per la manutenzione dell'equipaggiamento conformemente al contratto. \*
+
+<sup>3</sup> Gli enti responsabili dei punti d'appoggio mettono a disposizione, dietro adeguato compenso, gli edifici necessari per sistemarvi l'equipaggiamento in dotazione. \*
+
+<sup>4</sup> Essi sono responsabili per un'accurata conservazione dell'intero equipaggiamento.
+
+###### Art. 10 \* Istruzione dei pompieri
+
+<sup>1</sup> L'istruzione di base dei quadri e delle squadre impiegate nei punti d'appoggio avviene ad opera dell'Ufficio della polizia del fuoco in collaborazione con l'Ufficio dell'ambiente. L'Ufficio della polizia del fuoco si assume le spese.
+
+<sup>2</sup> L'istruzione delle squadre per il servizio generale di pompiere spetta al competente comando dei pompieri.
+
+<sup>3</sup> L'Ufficio della polizia del fuoco versa agli enti responsabili dei punti d'appoggio un indennizzo per il perfezionamento dei pompieri.
+
+<sup>4</sup> Il programma di aggiornamento deve essere presentato per approvazione all'Ufficio della polizia del fuoco contemporaneamente al programma globale.
+
+###### Art. 11 \*…
+
+# 3. Misure in caso di avarie
+
+###### Art. 12 Notifica, informazione
+
+<sup>1</sup> I sinistri devono essere immediatamente notificati alla Centrale per chiamate d'emergenza e di pronto intervento della Polizia cantonale. Essa trasmette l'informazione secondo l'apposito schema.
+
+<sup>2</sup> L'Ufficio dell'ambiente decide se trasmettere l'informazione agli enti pubblici interessati. \*
+
+<sup>3</sup> L'Ufficio dell'ambiente informa l'opinione pubblica sul sinistro e sulle misure adottate. Di regola le informazioni vengono fornite dalla Polizia cantonale tramite un comunicato stampa in forma scritta. \*
+
+###### Art. 13 Misure
+
+<sup>1</sup> In caso di sinistri il corpo pompieri adotta le necessarie misure di protezione nel proprio campo d'intervento e nei limiti delle proprie possibilità.
+
+<sup>2</sup> Se il corpo pompieri non riesce a far fronte immediatamente al sinistro con mezzi propri, il comandante operativo sul luogo del sinistro deve richiedere immediatamente il sostegno del competente punto di appoggio.
+
+<sup>3</sup> Il comandante operativo sul luogo del sinistro e l'Ufficio dell'ambiente possono avvalersi di altri esperti e ausiliari. \*
+
+###### Art. 14 \* Interventi in proprietà altrui
+
+<sup>1</sup> Le persone e le organizzazioni facenti parte del servizio avarie sono autorizzate ad intervenire, per quanto necessario, nella proprietà altrui per attuare le misure necessarie. Per quanto possibile devono essere rispettati gli interessi delle persone coinvolte.
+
+###### Art. 15 Rapporto
+
+<sup>1</sup> Il comandante operativo sul luogo del sinistro è tenuto a presentare rapporto sullo svolgimento dell'intervento del servizio avarie entro dieci giorni all'Ufficio della polizia del fuoco.
+
+<sup>2</sup> L'Ufficio della polizia del fuoco inoltra immediatamente il rapporto all'Ufficio dell'ambiente. \*
+
+###### Art. 16 Eliminazione dei danni
+
+<sup>1</sup> L'Ufficio dell'ambiente provvede ad accertare e ad eliminare i danni. Esso ordina le misure necessarie. \*
+
+<sup>2</sup> È tenuto a porre rimedio ai danni il titolare dell'infrastruttura o dell'impianto che ha portato al sinistro o chi ha causato il danno.
+
+<sup>3</sup> Se chi è tenuto all'eliminazione dei danni non è in grado o non è disposto ad adottare le misure disposte, l'Ufficio dell'ambiente ordina l'esecuzione delle misure a sue spese. \*
+
+# 4. Assunzione delle spese
+
+###### Art. 17 \* Risarcimento delle spese da parte del Cantone
+
+<sup>1</sup> Le spese risultanti ai pompieri o a terzi chiamati a consulto devono essere presentate con fattura dettagliata all'Ufficio dell'ambiente. Sulla base di questa fattura le spese vengono rimborsate dal Cantone in base alle aliquote contenute nell'appendice 1 rispettivamente in base al dispendio. Il pagamento avviene ad opera dell'Ufficio dell'ambiente.
+
+###### Art. 18 Assunzione delle spese da parte di chi è all'origine del sinistro
+
+<sup>1</sup> L'Ufficio dell'ambiente addebita, tramite decisione, a chi è all'origine del sinistro le spese complessive per le misure che le autorità hanno adottato per la protezione dell'ambiente e delle acque da un pericolo incombente, nonché per l'accertamento e l'eliminazione di un danno. \*
+
+<sup>2</sup> Si tratta segnatamente delle spese per:
+
+- a) l'intervento dei pompieri, del servizio di picchetto, del personale cantonale e comunale, nonché di terzi chiamati a consulto;
+- b) il materiale di consumo;
+- c) l'impiego, la messa a punto e la sostituzione di materiale;
+- d) l'indagine circa effetti verificatisi o che minacciano di verificarsi (misurazioni, prelievi di campioni, analisi, perizie);
+- e) la riparazione del difetto rispettivamente il ripristino dello stato conforme alle norme di polizia;
+- f) le pretese di risarcimento in caso di interventi necessari in proprietà altrui.
+
+###### Art. 19 Ammontare delle spese
+
+<sup>1</sup> Le spese si basano sulle aliquote contenute nell'appendice 2. Ulteriori spese vengono conteggiate in base al dispendio.
+
+<sup>2</sup> L'Ufficio dell'ambiente è autorizzato ad adeguare al rincaro le aliquote contenute nell'appendice 1 del 20 per cento al massimo. \*
+
+<sup>3</sup> Su tutte le prestazioni di terzi (fatture di terzi) viene riscosso un supplemento amministrativo del 5 per cento. \*
+
+# 5. Disposizioni finali
+
+###### Art. 20 Entrata in vigore, abrogazione del diritto previgente
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° dicembre 1998.
+
+<sup>2</sup> A tale data sono abrogate l'ordinanza sul servizio avarie del 6 luglio 1987[^5], nonché la tariffa del servizio avarie del 29 marzo 1993[^6].
+
+# A1 Appendice 1: Prestazioni del Cantone per l'intervento del servizio avarie
+
+###### Art. A1-1
+
+<sup>1</sup> Per le prestazioni lavorative dei pompieri in caso di sinistri vengono versati agli enti responsabili dei punti d'appoggio i seguenti indennizzi per persona, in base al dispendio di tempo (incluso il supplemento per lavori rischiosi e svolti sul terreno):
+
+- a) in caso di prestazione lavorativa nel comune: fr. 35.00 all'ora
+- b) in caso di prestazione lavorativa al di fuori del comune: 50 percento di supplemento sull'aliquota in base alla lettera a
+- c) in caso di prestazione lavorativa fra le ore 20.00 e le ore 6.00, nonché di sabato e di domenica: 50 percento di supplemento sull'aliquota in base alla lettera a
+
+<sup>2</sup> L'indennità di vitto si conforma alle aliquote secondo l'ordinanza cantonale sul personale e le relative disposizioni esecutive.
+
+# A2 Appendice 2: Assunzione delle spese da parte di chi è all'origine del sinistro
+
+###### Art. A2-1 Spese legate all'impiego di personale
+
+<sup>1</sup> Per le prestazioni lavorative e per il vitto dei pompieri si conteggiano almeno le spese secondo l'appendice 1, art. A1-1, cpv. 1 e 2.
+
+<sup>2</sup> Per le prestazioni lavorative del personale cantonale si applicano le aliquote secondo il vigente decreto governativo sulle spese al prezzo di costo del Cantone per prestazioni speciali. Per le spese si applicano le aliquote secondo l'ordinanza cantonale sul personale[^7] e le relative disposizioni esecutive[^8].
+
+###### Art. A2-2 Spese legate all'impiego di materiale
+
+<sup>1</sup> Per l'impiego di veicoli del servizio avarie, di equipaggiamento e di altro materiale vengono conteggiate le seguenti spese:
+
+- a) veicoli dei punti di appoggio per la difesa dalla fuoriuscita di sostanze chimiche (senza manovratore di veicoli):
+  - 1. tassa base: fr. 1'000.00
+  - 2. per ogni ora di lavoro: fr. 250.00
+- b) veicoli dei punti di appoggio per la difesa dalla fuoriuscita di idrocarburi (senza manovratore di veicoli):
+  - 1. tassa base: fr. 750.00
+  - 2. per ogni ora di lavoro: fr. 185.00
+- c) veicoli dei pompieri secondo tariffa dell'ente responsabile dei pompieri
+- d) Se l'equipaggiamento e altro materiale vengono messi a disposizione oltre l'orario di lavoro ordinario, può essere conteggiato un supplemento adeguato
+- e) La pulizia, la riparazione o l'impiego dell'equipaggiamento e di altro materiale, nonché di materiale di consumo vengono conteggiati secondo il dispendio
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 27.10.1998 | 01.12.1998 | atto normativo | prima versione | - |
+| 21.12.2004 | 01.01.2005 | ingresso | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 1 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 2 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 3 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 4 | abrogazione | - |
+| 21.12.2004 | 01.01.2005 | Art. 5 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 6 | abrogazione | - |
+| 21.12.2004 | 01.01.2005 | Art. 7 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 8 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 8 cpv. 2 | introduzione | - |
+| 21.12.2004 | 01.01.2005 | Art. 9 cpv. 1 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 9 cpv. 2 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 9 cpv. 3 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 10 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 11 | abrogazione | - |
+| 21.12.2004 | 01.01.2005 | Art. 12 cpv. 2 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 12 cpv. 3 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 13 cpv. 3 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 14 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 15 cpv. 2 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 16 cpv. 1 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 16 cpv. 3 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 17 | revisione totale | - |
+| 21.12.2004 | 01.01.2005 | Art. 18 cpv. 1 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 19 cpv. 2 | modifica | - |
+| 21.12.2004 | 01.01.2005 | Art. 19 cpv. 3 | introduzione | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 27.10.1998 | 01.12.1998 | prima versione | - |
+| ingresso | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 1 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 2 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 3 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 4 | 21.12.2004 | 01.01.2005 | abrogazione | - |
+| Art. 5 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 6 | 21.12.2004 | 01.01.2005 | abrogazione | - |
+| Art. 7 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 8 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 8 cpv. 2 | 21.12.2004 | 01.01.2005 | introduzione | - |
+| Art. 9 cpv. 1 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 9 cpv. 2 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 9 cpv. 3 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 10 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 11 | 21.12.2004 | 01.01.2005 | abrogazione | - |
+| Art. 12 cpv. 2 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 12 cpv. 3 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 13 cpv. 3 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 14 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 15 cpv. 2 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 16 cpv. 1 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 16 cpv. 3 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 17 | 21.12.2004 | 01.01.2005 | revisione totale | - |
+| Art. 18 cpv. 1 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 19 cpv. 2 | 21.12.2004 | 01.01.2005 | modifica | - |
+| Art. 19 cpv. 3 | 21.12.2004 | 01.01.2005 | introduzione | - |
+
+[^1]: RS 814.20
+[^2]: RS 814.01
+[^3]: CSC 815.100
+[^4]: Ora art. 52. cpv. 1, CSC 838.100
+[^5]: AGS 1987, 1819 e AGS 1996, 3571
+[^6]: AGS 1993, 2731
+[^7]: Ora secondo la legge cantonale sul personale, CSC 170.400.
+[^8]: CSC 170.410.
