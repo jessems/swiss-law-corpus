@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordonnance du 10 avril 2002 sur le recrutement (OREC)"
 short: "OREC"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20020501-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le recrutement
 511.11
 
 (OREC)
-du 10 avril 2002 (Etat le 7 mai 2002)
+du 10 avril 2002 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 8, al. 1 et 2, 16, al. 2, 41, al. 3, 120, al. 1, 144, al. 1, 148h et 150,
@@ -59,14 +59,18 @@ service militaire sans arme.
 2 Le recrutement des citoyennes et des citoyens suisses résidant à l’étranger est réglé
 par l’arrêté du Conseil fédéral du 17 novembre 1971 concernant le service militaire
 des Suisses de l’étranger et des doubles nationaux4.
-3 Le recrutement des candidates au Service de la Croix-Rouge est réglé par
+3 Le
+
+recrutement des candidates au Service de la Croix-Rouge est réglé par
 l’ordonnance du 19 octobre 1994 sur le Service de la Croix-Rouge5.
 
 RO 2002 723
 1
 RS 510.10
 2
-RS 520.1
+[RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art.
+76 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur
+la protection civile (RS 520.1).
 3
 RS 824.0
 4
@@ -103,8 +107,7 @@ du service de protection;
 
 d.
 
-évaluer l’aptitude des conscrits pour le service militaire ou le service de
-protection;
+évaluer l’aptitude des conscrits pour le service militaire ou le service de protection;
 
 e.
 
@@ -151,7 +154,9 @@ toyens et citoyennes suisses résidant à la Suisse reçoivent, de la part des c
 une information écrite préalable au sujet de l’obligation et des possibilités de servir
 dans l’armée, dans le service civil, dans la protection civile et dans le Service de la
 Croix-Rouge, ainsi que sur l’instruction préalable au service.
-2 Les communes fournissent gratuitement aux cantons les données personnelles nécessaires pour l’envoi de l’information écrite.
+2 Les communes fournissent gratuitement aux cantons les données personnelles né-
+
+cessaires pour l’envoi de l’information écrite.
 
 2
 
@@ -229,20 +234,18 @@ Art. 7
 
 de protection envoient une demande écrite au commandement d’arrondissement ou à
 l’office de la protection civile compétent de leur canton de domicile.
-
-3
-
-511.11
-
-Obligations militaires
-
 2 Les organes suivants décident d’accepter ou non la demande:
 
 a.
 
 le Groupe du personnel de l’armée (Grpa) pour le service militaire;
 
+3
+
+511.11
 b.
+
+Obligations militaires
 
 le canton pour le service de protection.
 
@@ -299,8 +302,9 @@ Déplacement de la participation aux journées de recrutement
 1 Les demandes de déplacement de la participation aux journées de recrutement doi-
 
 vent être adressées au commandement d’arrondissement du canton de domicile.
-2 La nouvelle date de la participation doit être fixée avec l’autorisation d’une demande de déplacement.
+2 La nouvelle date de la participation doit être fixée avec l’autorisation d’une de-
 
+mande de déplacement.
 Art. 10
 
 Durée et imputation
@@ -308,7 +312,9 @@ Durée et imputation
 1 Les journées de recrutement durent au maximum trois jours, en comptant le voyage
 
 aller et retour. Cette durée peut être prolongée de deux jours au maximum pour certains examens d’aptitude et examens spéciaux.
-2 Les journées de recrutement sont considérées comme service d’instruction ou service civil.
+2 Les journées de recrutement sont considérées comme service d’instruction ou ser-
+
+vice civil.
 3 Le Département fédéral de la défense, de la protection de la population et des
 
 sports (DDPS) règle:
@@ -412,11 +418,12 @@ de protection est inapte au service.
 
 Obligations militaires
 
-4 L’appréciation de l’aptitude médicale au service militaire ou au service de protection est effectuée sur la base de l’ordonnance du 9 septembre 1998 concernant
-l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service6, ainsi
-que de l’ordonnance du 19 octobre 1994 concernant l’appréciation médicale des
-personnes astreintes à servir dans la protection civile7.
+4 L’appréciation médicale de l’aptitude au service militaire ou au service de protec-
 
+tion civile est effectuée sur la base de l’ordonnance du 9 septembre 1998 concernant
+l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service6 ainsi
+que de l’ordonnance du 5 décembre 2003 concernant l’appréciation médicale des
+personnes astreintes à servir dans la protection civile7.8
 Art. 14
 
 Affectation des conscrits
@@ -451,8 +458,9 @@ les besoins de l’armée;
 
 d.
 
-les intérêts du conscrit, dans la mesure du possible.
+les intérêts du conscrit, dans la mesure du possible;
 
+e.9 les aptitudes que le conscrit a acquises dans les cours d’instruction prémilitaire, dans la mesure du possible.
 2 On procède à l’affectation sur la base d’un entretien qui a lieu entre le conscrit et
 
 un représentant du centre de recrutement, et au cours duquel les possibilités d’affectation sont discutées en fonction des critères déterminés.
@@ -460,8 +468,28 @@ un représentant du centre de recrutement, et au cours duquel les possibilités 
 
 après l’entretien de recrutement, on communique par écrit au
 conscrit son affectation, ainsi que le début et le lieu de l’instruction.
+
 4 L’affectation à une fonction de la protection civile est faite selon la loi du 17 juin
+
 1994 sur la protection civile et ses dispositions d’exécution.
+
+6
+7
+8
+9
+
+6
+
+RS 511.12
+RS 522.1
+Nouvelle teneur selon l’art. 24 de l’O du 5 déc. 2003 concernant l’appréciation médicale
+des personnes astreintes à servir dans la protection civile (RS 520.15).
+Introduite par l’art. 9 ch. 1 de l’O du 26 nov. 2003 concernant l’instruction prémilitaire,
+en vigueur depuis le 1er janv. 2004 (RS 512.15).
+
+511.11
+
+Recrutement
 
 Section 4
 
@@ -472,25 +500,12 @@ Art. 16
 2 Les demandes de déplacement de l’école de recrues doivent être adressées au
 
 commandement d’arrondissement du canton de domicile.
-
-6
-7
-
-6
-
-RS 511.12
-RS 522.5
-
-511.11
-
-Recrutement
-
 3 La décision d’accorder le déplacement est prise par le Grpa. Lorsqu’une demande
 
 est accordée, on fixera simultanément la nouvelle date de l’école de recrues.
 4 Au demeurant, le déplacement de l’école de recrues est soumis aux dispositions de
 
-l’ordonnance du 20 septembre 1999 sur les services d’instruction8.
+l’ordonnance du 20 septembre 1999 sur les services d’instruction10.
 
 Chapitre 3
 Section 1
@@ -506,9 +521,10 @@ Envoi de la demande
 
 de conscience, refusent d’accomplir le service militaire armé, envoient au commandement d’arrondissement du canton de domicile une demande écrite d’admission au
 service militaire sans arme.
-2 Les conscrits doivent envoyer leur demande au plus tard un mois avant les jour-
+2 Les conscrits doivent envoyer leur demande au plus tard un mois avant les journées
 
-nées de recrutement. Quant aux personnes astreintes au service militaire, elles doivent envoyer leur demande au plus tard trois mois avant le prochain service militaire.
+de recrutement. Quant aux personnes astreintes au service militaire, elles doivent
+envoyer leur demande au plus tard trois mois avant le prochain service militaire.
 Art. 18
 
 Contenu de la demande
@@ -518,6 +534,8 @@ Contenu de la demande
 service militaire sans arme. Il expose les motifs personnels, liés à sa conscience, qui
 l’ont amenés à se prononcer contre le service militaire armé.
 2 Les pièces suivantes doivent être jointes à la demande:
+
+10
 
 a.
 
@@ -537,7 +555,16 @@ des attestations émanant de représentantes ou de représentants des autorités
 étatiques ou ecclésiastiques, de communautés religieuses, ou d’autres personnes connaissant personnellement le requérant et confirmant le bien fondé
 de sa demande.
 
+[RO 1999 2903, 2001 190 2197 annexe ch. II 7, 2002 723 appendice 2 ch. 4.
+RO 2003 4609 art. 84 let. a]. Voir actuellement l’O du 19 nov. 2003 concernant
+les obligations militaires (RS 512.21).
+
+7
+
+511.11
 e.
+
+Obligations militaires
 
 un rapport de conduite du commandant sous les ordres duquel le requérant a
 accompli son dernier service militaire.
@@ -551,18 +578,9 @@ Effets de la demande
 sans arme. Il est en outre dispensé des tirs obligatoires hors service aussi longtemps
 qu’une décision exécutoire n’a pas été prise. Il est cependant tenu de participer aux
 inspections.
-8
-
-RS 512.21
-
-7
-
-511.11
-
-Obligations militaires
-
 2 L’autorité chargée des contrôles ordonne la dispense des tirs obligatoires.
 3 Le requérant qui envoie sa demande tardivement ou pendant un service militaire
+
 est tenu d’accomplir le service militaire avec son arme jusqu’à ce que sa demande
 soit acceptée.
 
@@ -597,10 +615,9 @@ Art. 21
 
 Procédure
 
-1 La procédure est établie en fonction de la loi du 20 décembre 1968 sur la procé-
+1 La procédure est établie en fonction de la loi du 20 décembre 1968 sur la procédure
 
-dure administrative9, dans la mesure où la présente ordonnance ne contient pas de
-dispositions particulières.
+administrative11, dans la mesure où la présente ordonnance ne contient pas de dispositions particulières.
 2 Les requérants sont entendus par l’autorité chargée d’accorder les autorisations.
 
 Elle peut demander des renseignements, des documents et des rapports supplémentaires.
@@ -609,20 +626,8 @@ Elle peut demander des renseignements, des documents et des rapports supplément
 der les autorisations. Si ils le désirent, ils peuvent se faire accompagner par un assistant.
 4 Les discussions et les consultations ne sont pas publics. L’assistant n’a pas le droit
 d’intervenir à la place du requérant.
-5 La procédure d’autorisation et la procédure de recours devant le DDPS sont gra-
 
-tuites. Aucune indemnité n’est versée aux parties.
-6 L’autorité chargée d’accorder les autorisations communique sa décision aux requérants oralement et par écrit, en l’accompagnant d’une brève justification.
-
-Art. 22
-
-Recours
-
-1 La décision peut être attaquée dans les 30 jours depuis sa notification écrite en
-
-adressant un recours au DDPS.
-2 Le DDPS constitue une commission spéciale pour l’instruction des recours.
-9
+11
 
 8
 
@@ -632,6 +637,18 @@ RS 172.021
 
 Recrutement
 
+5 La procédure d’autorisation et la procédure de recours devant le DDPS sont gratuites. Aucune indemnité n’est versée aux parties.
+6 L’autorité chargée d’accorder les autorisations communique sa décision aux requé-
+
+rants oralement et par écrit, en l’accompagnant d’une brève justification.
+Art. 22
+
+Recours
+
+1 La décision peut être attaquée dans les 30 jours depuis sa notification écrite en
+
+adressant un recours au DDPS.
+2 Le DDPS constitue une commission spéciale pour l’instruction des recours.
 3 Il nomme les membres de cette commission pour une durée de quatre ans, sur pro-
 
 position des autorités militaires cantonales.
@@ -669,24 +686,30 @@ Détermination de l’aptitude à assumer des fonctions de cadre et
 à s’engager dans le service de promotion de la paix
 Art. 26
 1 Les candidates et candidats désireux d’assumer une fonction de cadre dans l’armée
+
 ou de s’engager dans le service de promotion de la paix devront se soumettre à des
 examens portant sur:
-a. leur état de santé;
-b. leur aptitude physique;
-c. leur intelligence et leur personnalité;
-d. leur psychisme;
-e. leur compétence sociale.
+9
+
+511.11
+a.
+b.
+c.
+d.
+e.
+
+Obligations militaires
+
+leur état de santé;
+leur aptitude physique;
+leur intelligence et leur personnalité;
+leur psychisme;
+leur compétence sociale.
+
 2 Le contenu des examens et des tests est déterminé par le DDPS. Ce dernier peut
 
 prescrire d’autres examens nécessaires pour les missions spéciales dans le service de
 promotion de la paix.
-
-9
-
-511.11
-
-Obligations militaires
-
 3 Les cantons peuvent faire participer les candidats à des fonctions de cadres dans la
 
 protection civile aux examens mentionnés à l’al. 1.
@@ -696,6 +719,7 @@ cadre, qui nécessitent la présence personnelle des candidates et des candidats
 considérées comme service d’instruction, à l’exception de l’examen d’aptitude pour
 les cadres contractuels.
 5 Les journées nécessaires pour déterminer l’aptitude au service de promotion de la
+
 paix ne sont pas considérées comme service d’instruction ou service civil.
 
 Chapitre 5
@@ -704,26 +728,46 @@ Traitement des données
 
 Art. 27
 1 Le traitement des données pour le recrutement des conscrits et pour les fonctions
+
 de cadres dans l’armée est effectué sur la base du système de gestion du personnel
 de l’armée (PISA).
 2 Le traitement des données en détails est réglé par l’ordonnance du 7 décembre
-1998 sur les contrôles militaires10 et par l’ordonnance du 19 octobre 1994 sur les
-contrôles de la protection civile11.
+
+1998 sur les contrôles militaires12 et par l’ordonnance du 19 octobre 1994 sur les
+contrôles de la protection civile13.
 3 Le traitement des données concernant le recrutement pour le service de promotion
+
 de la paix est réglé dans les textes légaux suivants:
+
+12
+13
+14
+15
+
+10
 
 a.
 
 ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions
-de maintien de la paix et de bons offices12;
+de maintien de la paix et de bons offices14;
 
 b.
 
-ordonnance du 26 février 1997 sur le service de promotion de la paix13.
+ordonnance du 26 février 1997 sur le service de promotion de la paix15.
 
-4 Le traitement des données pour la protection civile est réglé dans l’ordonnance du
+RS 511.22
+[RO 1994 2688, 1998 2678. RO 2003 5147 art. 42 let. g]. Voir actuellement l’O du 5 déc.
+2003 sur la protection civile (RS 520.11).
+RS 172.221.104.4
+RS 172.221.104.41
 
-19 octobre 1994 sur les contrôles de la protection civile.
+511.11
+
+Recrutement
+
+4 Le traitement des données médicales des personnes astreintes à servir dans la pro-
+
+tection civile est réglé dans l’ordonnance du 9 septembre 1998 concernant l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service16.17
 
 Chapitre 6
 
@@ -741,23 +785,10 @@ ganes du recrutement d’émettre des directives.
 Il règle en particulier le passage de l’actuel système du recrutement au nouveau
 système selon la présente ordonnance jusqu’à ce que la disponibilité opérationnelle
 des centres de recrutement soit intégralement réalisée.
-3 En ce qui concerne le service civil, l’exécution doit se faire en accord avec le département compétent.
-10
-11
-12
-13
 
-10
+3 En ce qui concerne le service civil, l’exécution doit se faire en accord avec le dé-
 
-RS 511.22
-RS 521.5
-RS 172.221.104.4
-RS 172.221.104.41
-
-511.11
-
-Recrutement
-
+partement compétent.
 4 Les cantons se chargent de l’admission des conscrits dans les contrôles militaires.
 
 Ils procèdent à l’information préalable et à la journée d’information pour les conscrits et convoquent ces derniers aux journées de recrutement.
@@ -769,12 +800,12 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 17 août 1994 concernant le recrutement des conscrits14;
+l’ordonnance du 17 août 1994 concernant le recrutement des conscrits18;
 
 b.
 
 l’ordonnance du 16 septembre 1996 concernant le service militaire sans
-arme pour des raisons de conscience15.
+arme pour des raisons de conscience19.
 
 2 Les modifications du droit en vigueur figurent à l’appendice 2
 
@@ -784,9 +815,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
 
-14
-15
+16
+17
+18
+19
 
+RS 511.12
+Nouvelle teneur selon l’art. 24 de l’O du 5 déc. 2003 concernant l’appréciation médicale
+des personnes astreintes à servir dans la protection civile (RS 520.15).
 [RO 1994 2446, 1996 2676 art. 14 3270, 1999 2893, 2000 1227 annexe ch. II 12]
 [RO 1996 2676]
 
@@ -867,7 +903,7 @@ Mels SG
 Allemand
 
 Personnes de langue allemande des
-cantons de Glaris, Appenzell Rhodes-extérieures, Appenzell Rhodes intérieures,
+cantons de Glaris, Appenzell Rhodesextérieures, Appenzell Rhodes intérieures,
 Saint-Gall, Grisons
 
 12
@@ -886,30 +922,30 @@ Les ordonnances ci-après sont modifiées de la manière suivante:
 
 1. Ordonnance du 13 décembre 1999 sur l’organisation
 du Département fédéral de la défense, de la protection de la population
-et des sports (Org-DDPS) 16
+et des sports (Org-DDPS)20
 Art. 7, let. a, ch. 1
 ...
 
 2. Ordonnance du 21 octobre 1987 concernant l’encouragement
-de la gymnastique et des sports 17
+de la gymnastique et des sports21
 Art. 35, al. 2
 ...
 
 3. Ordonnance du 9 septembre 1998 concernant l’appréciation
-médicale de l’aptitude au service et de l’aptitude à faire service 18
+médicale de l’aptitude au service et de l’aptitude à faire service22
 Art. 9, al. 2 et 3
 ...
 Art. 14, al. 2, let. a
 ...
 Art. 16, al. 1, let. a et b, phrase introductive
 Ne concerne que le texte allemand.
-Art. 18, al. 1, 2e phrase
-...
-16
-17
-18
 
-RS 172.214.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+20
+21
+22
+
+[RO 2000 330, 2001 124 art. 12 ch. 1, 2002 723 appendice 2 ch. 1 1453, 2003 237.
+RO 2003 1808 art. 17 al. 1]
 RS 415.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 511.12. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -920,6 +956,8 @@ ordonnance.
 
 Obligations militaires
 
+Art. 18, al. 1, 2e phrase
+...
 Art. 22, let. a
 ...
 Art. 25, let. a
@@ -935,7 +973,7 @@ Abrogés
 
 4. Ordonnance du 20 septembre 1999 concernant la durée du service
 militaire, les services d’instruction ainsi que les promotions et
-les mutations dans l’armée 19
+les mutations dans l’armée23
 Art. 2, al. 1, let. b
 ...
 Art. 4, al. 2
@@ -944,13 +982,11 @@ Art. 45, al. 2, let. d
 ...
 Art. 60, al. 1 à 4
 ...
-
-19
+23
 
 14
 
-RS 512.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 1999 2903, 2001 190 2197 annexe ch. II 7. RO 2003 4609 art. 84 let. a]
 
 Recrutement
 
@@ -965,30 +1001,29 @@ ch. 1, colonnes 3, 4, 5 et 7
 ...
 
 5. Ordonnance du 16 novembre 1994 sur l’organisation de l’armée
-(OOA) 20
+(OOA) 24
 Art. 12, al. 3
 ...
 Art. 35, al. 2, let. f
 ...
 
-6. Ordonnance du 19 octobre 1994 sur la protection civile 21
+6. Ordonnance du 19 octobre 1994 sur la protection civile25
 Art. 19b
 ...
 Art. 19c
 ...
 
-7. Ordonnance du 10 novembre 1993 sur l’assurance militaire (OAM)22
+7. Ordonnance du 10 novembre 1993 sur l’assurance militaire (OAM)26
 Art. 28, al. 1
 ...
 
-20
-21
-22
+24
+25
+26
 
-RS 513.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 520.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 1995 706, 1996 163 ch. I à III, 2000 85 2860, 2001 3333. RO 2003 4731 art. 8 let. a]
+[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al. 1.
+RO 2003 5147 art. 42 let. a]
 RS 833.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 15
@@ -998,13 +1033,13 @@ RS 833.11. La modification mentionnée ci-dessous est insérée dans ladite ordo
 Obligations militaires
 
 8. Ordonnance du 24 décembre 1959 relative au règlement sur
-les allocations pour perte de gain (RAPG)23
+les allocations pour perte de gain (RAPG)27
 Titre précédant l’art. 12b
 ...
 Art. 12b
 ...
 
-23
+27
 
 16
 
