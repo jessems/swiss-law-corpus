@@ -1,0 +1,106 @@
+---
+jurisdiction: "SO"
+number: "123.425"
+title: "Verordnung über die Entschädigung und Zulagen an die Bezirksweibel sowie an ihre Stellvertreter und Stellvertreterinnen"
+lang: "de"
+version: "1997-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/123.425/versions/3628/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16137"
+format: "lexwork"
+---
+
+123.425
+
+Verordnung über die Entschädigung und Zulagen an die Bezirksweibel sowie an ihre Stellvertreter und Stellvertreterinnen
+
+Vom 12.09.1995 (Stand 01.01.1997)
+
+Der Regierungsrat des Kantons Solothurn
+
+gestützt auf die §§ 1 und 3 des Gesetzes über den Weibeldienst vom 5. Dezember 1976[^1]
+
+beschliesst:
+
+###### § 1 Grundentschädigung
+
+<sup>1</sup> Bezirksweibel erhalten zur Abgeltung aller in dieser Verordnung nicht speziell erwähnten Bemühungen eine jährliche Grundentschädigung von 1000 Franken. Für die Stellvertreter und Stellvertreterinnen beträgt die Grundentschädigung 130 Franken.
+
+<sup>2</sup> In den Bezirken 28, 34 und 42 beträgt die Grundentschädigung für die Bezirksweibel 210 Franken sowie für deren Stellvertreter und Stellvertreterinnen 30 Franken.
+
+###### § 2 Einzelne Weibelentschädigungen und Auslagenersatz
+
+<sup>1</sup> Die einzelnen Weibelverrichtungen werden unter Vorbehalt von Absatz 3 wie folgt entschädigt:
+
+- a)\* 5.50 Franken für Zustellungen und versuchte Zustellungen für die Gerichte, Amtschreibereien, Betreibungs- und Konkursämter (allfällige Zustellungsbescheinigungen und Rückporti inbegriffen). Für die Zustellung von Gerichtsurkunden wird zudem eine Wegentschädigung nach dem Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs vom 7. Juli 1971[^2] ausgerichtet.
+- b) Mitwirkung an einer freiwilligen Steigerung:
+  -  für einen halben Tag 86 Franken;
+  -  für einen ganzen Tag 173 Franken;
+  -  notwendige Übernachtungen und Reiseauslagen werden nach der Verordnung über die Vergütung der Auslagen auf Dienstreisen und bei andern Amtstätigkeiten vom 4. Dezember 1979[^3] entschädigt.
+- c) Verrichtungen, welche der Weibel zusammen mit einem Staatsbediensteten des Betreibungs- oder Konkursamtes vornimmt: Pro halbe Stunde 11.40 Franken für Pfändungen, Retentionen, Arrest, Schätzungen von Liegenschaften und Faustpfändern, Vorbereitung und Durchführung von Zwangsversteigerungen von Beweglichkeiten und Forderungen, zwangsweise Versteigerungen von Liegenschaften, Inventaraufnahmen im Konkurs- oder Nachlassverfahren, Aufnahme von Güterverzeichnissen, amtliche Verwahrungen, Kontrollen und Feststellungen. Dazu kommt die Wegentschädigung nach dem Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs vom 7. Juli 1971[^4].
+- d) Werden die Verrichtungen nach Buchstabe c vom Weibel allein vorgenommen, so entsprechen die Entschädigungen den nach dem Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs vom 7. Juli 1971[^5] zu erhebenden Gebühren. Die kantonalrechtlichen Ansätze gelten subsidiär.
+
+<sup>2</sup> Die nach Absatz 1 Buchstaben c und d auszurichtenden Entschädigungen sind in den Kostenrechnungen als Auslagen zu verrechnen.
+
+<sup>3</sup> Die nach Absatz 1 erzielten jährlichen Entschädigungen je Weibelbezirk, ausgenommen die Reise-, Weg- und Mahlzeitenentschädigungen, werden wie folgt gekürzt:
+
+- a) 15% bei einer Jahresentschädigung bis 30’000 Franken pro Weibelbezirk;
+- b) 20% bei einer Jahresentschädigung bis 60’000 Franken pro Weibelbezirk;
+- c) 25% bei einer Jahresentschädigung über 60’000 Franken pro Weibelbezirk.
+
+###### § 3 Entschädigungen für die Teilnahme an Instruktionen
+
+<sup>1</sup> Für die Teilnahme an Instruktionstagungen wird ein Taggeld von 86 Franken, zuzüglich die Reisespesen nach der Verordnung über die Vergütung der Auslagen auf Dienstreisen und bei andern Amtstätigkeiten vom 4. Dezember 1979[^6] ausgerichtet.
+
+<sup>2</sup> Die gleiche Entschädigung erhalten die zur Amtseinführung in die Betreibungs- und Konkursämter aufgebotenen Weibel und Stellvertreter beziehungsweise Stellvertreterinnen.
+
+###### § 4 Ferien- und Feiertagsentschädigungen
+
+<sup>1</sup> Die Ferien- und Feiertagsentschädigungen berechnen sich auf der Grundlage der ausgerichteten Jahresentschädigung eines Weibels. Sie betragen:
+
+- a) 8% Ferien- und 3% Feiertagsentschädigung bis zur Vollendung des 49. Altersjahres;
+- b) 10% Ferien- und 3% Feiertagsentschädigung ab Erreichen des 50. Altersjahres;
+- c) 13% Ferien- und 3% Feiertagsentschädigung ab Erreichen des 60. Altersjahres.
+
+###### § 5 Teuerungsausgleich
+
+<sup>1</sup> Auf den kantonalrechtlichen Entschädigungen nach §§ 2 und 3 (Basis: Index der Konsumentenpreise vom Mai 1993 = 100 Punkte), ausgenommen die Reise-, Weg- und Mahlzeitenentschädigungen, wird die gleiche Teuerungszulage wie auf den Besoldungen des Staatspersonals ausgerichtet.
+
+###### § 6 Dienstaltersgeschenke
+
+<sup>1</sup> Dienstaltersgeschenke werden nach der Verordnung über die Ausrichtung von Dienstaltersehrungen an die Sektions-Verordnung Sektionschefs und Bezirksweibel vom 13. Dezember 1983[^7] ausgerichtet.
+
+###### § 7 Änderung von Erlassen
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach der Publikation im Amtsblatt am 1. Januar 1996 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 30. November 1995 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 26. Januar 1996.
+
+GS 93, 639
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.09.1995 | 01.01.1996 | Erlass | Erstfassung | GS 93, 639 |
+| 09.09.1996 | 01.01.1997 | § 2 Abs. 1, a) | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.09.1995 | 01.01.1996 | Erstfassung | GS 93, 639 |
+| § 2 Abs. 1, a) | 09.09.1996 | 01.01.1997 | geändert | - |
+
+[^1]: BGS 123.41.
+[^2]: SR 281.35.
+[^3]: BGS 126.511.322.
+[^4]: SR 281.35.
+[^5]: SR 281.35.
+[^6]: BGS 126.511.322.
+[^7]: GS 89, 395.
