@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordinanza del 30 dicembre 1958 concernente la legge sulla responsabilità"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,33 +14,31 @@ concernente la legge sulla responsabilità1
 
 170.321
 
-del 30 dicembre 1958 (Stato 15 febbraio 2000)
+del 30 dicembre 1958 (Stato 19 dicembre 2000)
 
 Il Consiglio federale svizzero,
-visto l’articolo 24 della legge federale del 14 marzo 1958 2 su la responsabilità della
-Confederazione, dei membri delle autorità federali e dei funzionari federali (detta qui
-di seguito «legge»);
-visto l’articolo 4 della legge federale del 4 ottobre 1974 3 a sostegno di provvedimenti per migliorare le finanze federali,4
+visto l’articolo 24 della legge federale del 14 marzo 19582 su la responsabilità
+della Confederazione, dei membri delle autorità federali e dei funzionari federali
+(detta qui di seguito «legge»);
+visto l’articolo 4 della legge federale del 4 ottobre 19743 a sostegno di
+provvedimenti per migliorare le finanze federali,4
 ordina:
 
 I. Responsabilità per danni
 Art. 1
 1 Le domande di risarcimento per danni o di indennità a titolo di riparazione fatte
-
 alla Confederazione in virtù della legge sulla responsabilità, devono essere presentate, in due esemplari almeno, per iscritto e con indicazione dei motivi, al Dipartimento federale delle finanze5.
 2 Detto Dipartimento trattiene le domande che ha facoltà di trattare e smista le altre
-
 agli organi competenti.
 3 Ogni organo è tenuto a trasmettere senza indugio all’organo competente le do-
 
 mande che non ha facoltà di trattare.
 Art. 26
-1 Sono competenti a pronunciare le decisioni ai sensi dell’articolo 10 capoverso 1
+1 Il Dipartimento federale delle finanze è competente per pronunciare le decisioni ai
 
-della legge i servizi designati dalle direzioni della Posta Svizzera e dell’Azienda
-delle telecomunicazioni della Confederazione, la Direzione generale e le direzioni di
-circondario delle Ferrovie federali svizzere nonché il Consiglio dei PF, ciascuno per
-la loro sfera d’attività,7 e il Dipartimento federale delle finanze è competente per il
+sensi dell’articolo 10 capoverso 1 della legge. Consulta preventivamente l’organo
+interessato, le cui pratiche hanno dato luogo a contestazione.7
+
 RU 1958 1498
 1
 Nuovo testo giusta il n. I dell’O del 12 feb. 1986, in vigore dal 1° apr. 1986 (RU 1986
@@ -56,11 +54,11 @@ Nuovo testo giusta il n. I dell’O del 12 feb. 1986, in vigore dal 1° apr. 198
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 6
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
 7
-Nuovo testo giusta il n. II 1 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2779).
+Nuovo testo giusta il n. I dell'O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
+2847).
 
 1
 
@@ -68,36 +66,37 @@ Nuovo testo giusta il n. II 1 dell’O del 1° dic. 1997, in vigore dal 1° gen.
 
 Autorità federali
 
-resto8, dopo aver consultato l’organo interessato, le cui pratiche hanno dato luogo a
-contestazione.
 2 L’Amministrazione federale delle dogane è competente per le decisioni della sua
-
 sfera d’attività sulle pretese inferiori a 10 000 franchi.
+
+3 Le decisioni ai sensi degli articoli 10 capoverso 1 e 19 capoverso 3 della legge
+sono impugnabili presso la Commissione di ricorso in materia di responsabilità dello
+Stato.8
+
 Art. 3
 1 Il Consiglio federale si pronuncia per scritto entro il termine di tre mesi a contare
 
 dal giorno del deposito sulle domande di risarcimento e di indennità a titolo di riparazione risultanti dall’attività ufficiale delle persone ai sensi dell’articolo 1 capoverso 1 lettere a–c della legge (art. 10 cpv. 2 della legge); il Dipartimento federale
-delle finanze prepara la presa di posizione. 9
+delle finanze prepara la presa di posizione.9
 1 bis Il Consiglio federale deve indicare con precisione in quale misura accede a una
-domanda, nel caso in cui riconosca soltanto parzialmente una pretesa. 10.
-2 Il richiedente la cui domanda è respinta del tutto o in parte è informato che il ter-
-
-mine perentorio per promuovere un’azione davanti al Tribunale federale è di sei mesi
+domanda, nel caso in cui riconosca soltanto parzialmente una pretesa.10.
+2 Il richiedente la cui domanda è respinta del tutto o in parte è informato che il termine perentorio per promuovere un’azione davanti al Tribunale federale è di sei mesi
 a contare dal ricevimento della decisione (art. 20 cpv. 3 della legge).
+
 Art. 411
 L’autorità competente secondo gli articoli 2 o 3 capoverso 1 alla quale è stata rivolta
 una domanda di risarcimento o di indennità a titolo di riparazione, deve avvertire
 immediatamente il funzionario contro il quale può essere esercitato il diritto di regresso.
 Art. 512
 1 L’autorità competente secondo l’ordinamento dei funzionari13 e gli atti legislativi
+
 complementari statuisce sul regresso contro un funzionario (art. 7 della legge) e sulla
 responsabilità di un funzionario per il danno cagionato (art. 8 della legge).
 2 La decisione può essere impugnata presso la Commissione federale di ricorso in
 
 materia di personale federale.
-3 L'autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capoverso
 
-1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto ammini8
+8
 9
 
 10
@@ -110,42 +109,38 @@ materia di personale federale.
 
 2
 
-RU 1994 80
+Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2847).
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
 Introdotto dal n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
 dal 1° gen. 1994 (RS 173.51).
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
 RS 172.221.10
 
 O sulla responsabilità
 
 170.321
 
-strativo contro tali persone per le pretese di risarcimento della Confederazione ai
+3 L'autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capoverso
+1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto amministrativo contro tali persone per le pretese di risarcimento della Confederazione ai
 sensi dell’articolo 8 della legge e per le pretese di regresso contestate della Confederazione ai sensi dell’articolo 7 della legge.
-4 Il funzionario che dev’essere citato in giudizio è informato per iscritto con indica-
-
-zione dei motivi. Gli è accordato il diritto di visione degli atti. Gli è inoltre stabilito
+4 Il funzionario che dev’essere citato in giudizio è informato per iscritto con indicazione dei motivi. Gli è accordato il diritto di visione degli atti. Gli è inoltre stabilito
 un termine per presentare le sue osservazioni scritte.
+
 Art. 6
 1 Il Dipartimento federale delle finanze rappresenta la Confederazione nelle proce-
 
-dure d’innanzi al Tribunale federale giusta l’articolo 10 capoverso 2 della legge. 14
-2 In casi speciali e d’intesa con il Dipartimento federale delle finanze, la Confede-
+dure d’innanzi al Tribunale federale giusta l’articolo 10 capoverso 2 della legge.14
+2 In casi speciali e d’intesa con il Dipartimento federale delle finanze, la Confederazione può essere rappresentata da un’altra autorità.15
 
-razione può essere rappresentata da un’altra autorità. 15
-3 Per quanto concerne la Posta Svizzera e l’Azienda delle telecomunicazioni della
-
-Confederazione come anche le Ferrovie federali svizzere, spetta alla loro Direzione
-generale disciplinare la rappresentanza davanti al Tribunale federale.16
+3 ...16
 
 II. La responsabilità penale
 Art. 7
@@ -181,16 +176,15 @@ l’autorizzazione deve essere negata;
 
 e.
 
-l’importanza particolare del caso lo richiede. 18
+l’importanza particolare del caso lo richiede.18
 
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
 Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1º gen. 1994 (RS 173.51).
-Nuovo testo giusta il n. II 1 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997
-2779).
+possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
+in vigore dal 1º gen. 1994 (RS 173.51).
+Abrogato dal n. I dell'O del 22 nov. 2000 (RU 2000 2847).
 RS 172.221.10
 Nuovo testo giusta il n. II 4 dell'all. dell'O del 17 nov. 1999 sull'organizzazione del
 Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
@@ -250,7 +244,7 @@ della Confederazione (regolamento degli operai).
 RS 312.0
 Introdotto dal n. I dell’O del 12 feb. 1986, in vigore dal 1° apr. 1986 (RU 1986 354).
 RS 172.041.0
-[RU 1952 677 838, 1956 842, 1958 251. RS 172.221.101 art. 83 cpv. 1]
+[RU 1952 677 838, 1956 842, 1958 251. RU 1959 1137 art. 83 cpv. 1]
 [RU 1952 716 838, 1956 845, 1958 252, 1959 1183]
 [RU 1952 745 838, 1955 1029, 1956 848, 1958 253. RU 1959 1217 art. 84 cpv. 1]
 [RU 1950 II 1567, 1952 785, 1954 326, 1956 851. RU 1959 1265 art. 89 cpv. 1]
