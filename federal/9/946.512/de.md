@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20020601-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 und die Bezeichnung von Prüf-, Konformitätsbewertungs-,
 Anmelde- und Zulassungsstellen
 (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
-vom 17. Juni 1996 (Stand am 30. Juli 2002)
+vom 17. Juni 1996 (Stand am 9. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 19951
@@ -41,7 +41,8 @@ Gegenstand
 a.
 
 die Akkreditierung von Stellen, welche Produkte prüfen (Prüfstellen) oder
-deren Konformität bewerten (Konformitätsbewertungsstellen) oder gleichartige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren ausüben;
+deren Konformität bewerten (Konformitätsbewertungsstellen) oder gleichartige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren
+ausüben;
 
 b.
 
@@ -112,9 +113,10 @@ b.
 
 Prüf- und Konformitätsbewertungsstellen im Ausland.
 
-3 Nach Rücksprache mit dem seco und unter Berücksichtigung der gesamt- und au-
+3 Nach
 
-ssenwirtschaftlichen Interessen der Schweiz kann ausländischen Akkreditierungsstellen erlaubt werden, Akkreditierungen in der Schweiz vorzunehmen. Artikel 38
+Rücksprache mit dem seco und unter Berücksichtigung der gesamt- und
+aussenwirtschaftlichen Interessen der Schweiz kann ausländischen Akkreditierungsstellen erlaubt werden, Akkreditierungen in der Schweiz vorzunehmen. Artikel 38
 bleibt vorbehalten.
 
 7
@@ -139,7 +141,7 @@ insbesondere in den Normen und Grundsätzen nach Anhang 1 zum Ausdruck kommen.
 Art. 6
 1 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) bestellt im Einverneh-
 
-men mit dem Eidgenössischen Volkswirtschaftsdepartement (EVD) eine Akkreditierungskommission. Diese besteht aus höchstens neun Mitgliedern und soll die verschiedenen interessierten Kreise repräsentieren.
+men mit dem Eidgenössischen Volkswirtschaftsdepartement (EVD) eine Akkreditierungskommission. Diese besteht aus höchstens elf Mitgliedern und soll die verschiedenen interessierten Kreise repräsentieren.9
 2 Die Akkreditierungskommission berät die mit der Akkreditierung befassten Behör-
 
 den in allen Fragen der Akkreditierung.
@@ -158,14 +160,14 @@ kommen.
 muss er auch die entsprechenden Vorschriften anwenden können und gegebenenfalls
 die darin enthaltenen, zusätzlichen Anforderungen erfüllen.
 
-5. Abschnitt: Akkreditierungsgesuch
-Art. 8
-Akkreditierungsgesuche sind mit den zur Beurteilung notwendigen Unterlagen bei
-der SAS einzureichen.
 8
+
+9
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
 ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
 
 3
 
@@ -173,13 +175,19 @@ ganzen Text vorgenommen.
 
 Aussenhandel
 
+5. Abschnitt: Akkreditierungsgesuch
+Art. 8
+Akkreditierungsgesuche sind mit den zur Beurteilung notwendigen Unterlagen bei
+der SAS einzureichen.
+
 6. Abschnitt:
 Begutachtung und Beurteilung des Akkreditierungsgesuchs
-Art. 9
+Art. 910
 
 Regeln der Begutachtung
 
-Die Begutachtung des Akkreditierungsgesuchs hat nach den international massgebenden Anforderungen zu erfolgen, wie sie insbesondere in den Normen und Grundsätzen nach Anhang 3 zum Ausdruck kommen.
+Die Begutachtung des Akkreditierungsgesuchs hat nach den international massgebenden Anforderungen zu erfolgen, wie sie insbesondere in den Normen und
+Grundsätzen nach Anhang 1 zum Ausdruck kommen.
 Art. 10
 
 Begutachter
@@ -188,9 +196,11 @@ Begutachter
 2 Sie kann zur Begutachtung aussenstehende Experten beiziehen. Diese handeln im
 
 Namen der SAS.
-3 In begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit Be-
+3 In
 
-kanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Direktor des metas.
+begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit
+Bekanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Leiter der SAS.11
+
 Art. 11
 
 Beizug weiterer Stellen
@@ -215,6 +225,21 @@ Beizug von Vertretern der im betreffenden Staat zuständigen Stellen.
 4 Die SAS zieht die im betreffenden Sachbereich zuständigen Stellen nach Möglich-
 
 keit auch bei, wenn die Akkreditierung Auswirkungen auf den Vollzug anderer Erlasse hat.
+
+10
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+
+Akkreditierungs- und Bezeichnungsverordnung
+
+946.512
+
 5 In allen Fällen behält die SAS die Verantwortung für die Begutachtung und die
 
 Beurteilung des Gesuchs.
@@ -231,26 +256,19 @@ Beurteilung
 1 Die SAS gibt dem Gesuchsteller das Ergebnis der Begutachtung bekannt und gibt
 
 ihm Gelegenheit zur Stellungnahme.
+2 Auf dieser Grundlage fertigt der leitende Begutachter einen Antrag auf Akkreditie-
 
-4
+rung, auf Akkreditierung mit Auflagen oder Bedingungen oder auf Nichtakkreditierung aus. Die SAS stellt diesen der Akkreditierungskommission zur Stellungnahme
+zu.12
+3 Der Antrag und die Stellungnahme der Akkreditierungskommission werden dem
 
-Akkreditierungs- und Bezeichnungsverordnung
-
-946.512
-
-2 Auf dieser Grundlage fertigt die SAS einen Antrag auf Akkreditierung, auf Akkre-
-
-ditierung mit Auflagen oder Bedingungen oder auf Nichtakkreditierung aus und
-stellt diesen der Akkreditierungskommission zur Stellungnahme zu.
-3 Antrag der SAS und Stellungnahme der Akkreditierungskommission werden dem
-
-Direktor des metas zum Entscheid übermittelt.
+Leiter der SAS zum Entscheid übermittelt.13
 
 7. Abschnitt: Akkreditierungsentscheid
 Art. 14
-1 Auf der Grundlage des Antrags der SAS und der Stellungnahme der Akkreditie-
+1 Auf der Grundlage des Antrags und der Stellungnahme der Akkreditierungskom-
 
-rungskommission erteilt oder verweigert der Direktor des metas die Akkreditierung.
+mission verfügt der Leiter der SAS die Erteilung oder die Verweigerung der Akkreditierung.14
 2 Über die Akkreditierung von Bereichen des metas entscheidet das EJPD.
 3 Die Akkreditierung kann mit Auflagen verbunden oder unter Bedingungen erteilt
 
@@ -259,6 +277,23 @@ werden.
 
 ment ausgestellt, das insbesondere den Namen und die Adresse der akkreditierten
 Stelle, den Geltungsbereich und die Geltungsdauer der Akkreditierung enthält. Bezieht sich die Akkreditierung auch auf die Fähigkeit der Stelle, bestimmte Vorschriften anzuwenden, so werden diese im Akkreditierungsdokument bezeichnet.
+
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+
+5
+
+946.512
+
+Aussenhandel
 
 8. Abschnitt: Wirkung der Akkreditierung
 Art. 15
@@ -283,14 +318,7 @@ zungen erfüllt bleiben.
 2 Sie haben der SAS unaufgefordert und umgehend alle bezüglich ihrer Akkreditie-
 
 rung wesentlichen Änderungen zu melden, namentlich eine Veränderung des Tätigkeitsbereichs, der Organisation, des verantwortlichen Personals oder der Eigentumsverhältnisse.
-
-5
-
-946.512
-
 Art. 18
-
-Aussenhandel
 
 Unteraufträge
 
@@ -323,30 +351,32 @@ akkreditierte Stelle die Akkreditierungsvoraussetzungen nicht mehr erfüllt, hat
 SAS jederzeit das Recht, dies zu überprüfen.
 2 Die Artikel 11 und 12 sind entsprechend anwendbar.
 
-Art. 20
+6
+
+Akkreditierungs- und Bezeichnungsverordnung
+
+Art. 2015
+
+946.512
 
 Anpassung der Akkreditierungsdokumente
 
 Ändern sich die Rechtsform oder die Verhältnisse einer akkreditierten Stelle, ohne
 dass sich dies auf Personal, Einrichtungen und Organisation auswirkt, so kann der
-Direktor des metas auf Gesuch hin die Akkreditierungsdokumente anpassen.
+Leiter der SAS auf Gesuch hin die Akkreditierungsdokumente anpassen.
 Art. 21
 
 Suspendierung und Entzug der Akkreditierung
 
-Der Direktor des metas kann die Akkreditierung mit sofortiger Wirkung suspendieren oder entziehen, wenn die Akkreditierungsvoraussetzungen entfallen sind. In
-leichten Fällen kann die SAS bis zur Behebung der Akkreditierungsmängel zusätzliche Auflagen oder Bedingungen festlegen.
+Der Leiter der SAS kann, nach Anhörung der Akkreditierungskommission, die
+Akkreditierung mit sofortiger Wirkung suspendieren oder entziehen, wenn die
+Akkreditierungsvoraussetzungen entfallen sind.16 In leichten Fällen kann die SAS
+bis zur Behebung der Akkreditierungsmängel zusätzliche Auflagen oder Bedingungen festlegen.
 
 10. Abschnitt: Internationale Zusammenarbeit
 Art. 22
 Die SAS wahrt die schweizerischen Interessen gegenüber ausländischen und internationalen Stellen, die sich mit der Kompetenz von Akkreditierungs-, Prüf- oder
 Konformitätsbewertungsstellen befassen.
-
-6
-
-Akkreditierungs- und Bezeichnungsverordnung
-
-946.512
 
 11. Abschnitt: Information
 Art. 23
@@ -366,22 +396,34 @@ c.
 Adressen ausländischer Akkreditierungsstellen, mit welchen die SAS Vereinbarungen abgeschlossen hat.
 
 2 Sie führt ein Verzeichnis der in der Schweiz akkreditierten Stellen mit Namen,
-
 Adressen und verantwortlichen Personen sowie Angaben über Dauer und Geltungsbereich der Akkreditierungen.
 
+15
+16
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+
+7
+
+946.512
+
+Aussenhandel
+
 3. Kapitel:
-Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und
+Zulassungsstellen
 1. Abschnitt: Grundsatz
 Art. 24
 1 Die Bezeichnung und ihre Wirkungen richten sich nach dem jeweils anwendbaren
 
-internationalen Abkommen.2 Soweit im internationalen Abkommen nichts anderes
-bestimmt ist, gelten:
-a.
+internationalen Abkommen.
+2 Soweit im internationalen Abkommen nichts anderes bestimmt ist, gelten:
 
-für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 31, 33 Absätze 1 und 3,
-34–36 und 38;
-
+a.17 für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 29, 31 Absatz 2, 33
+Absätze 1 und 3, 34–36 und 38;
 b.
 
 für alle anderen Stellen die Artikel 25–38.
@@ -391,23 +433,35 @@ Art. 25
 1 Um bezeichnet werden zu können, muss der Gesuchsteller für den betreffenden
 
 Tätigkeitsbereich die Bedingungen erfüllen, die nach dem internationalen Abkommen verlangt sind.
-2 Soweit sich das Abkommen hinsichtlich der Befähigung einer Stelle auf die Akkreditierung bezieht, begründet eine Akkreditierung nach dieser Verordnung die
+2 Soweit sich das Abkommen hinsichtlich der Befähigung einer Stelle auf die Ak-
+
+kreditierung bezieht, begründet eine Akkreditierung nach dieser Verordnung die
 Vermutung, dass die diesbezüglichen Voraussetzungen für eine Bezeichnung im betreffenden Tätigkeitsbereich erfüllt sind.
+3 Enthält das Abkommen keine Regelung über die Voraussetzungen der Bezeich-
 
-7
-
-946.512
-
-Aussenhandel
-
-3 Enthält das Abkommen keine Regelung über die Voraussetzungen der Bezeichnung, muss der Gesuchsteller die in Anhang 5 aufgeführten Voraussetzungen erfüllen.9
-4 Es besteht kein Rechtsanspruch auf Bezeichnung.10
+nung, muss der Gesuchsteller die in Anhang 5 aufgeführten Voraussetzungen erfüllen.18
+4 Es besteht kein Rechtsanspruch auf Bezeichnung.19
 
 3. Abschnitt: Bezeichnungsgesuch
 Art. 26
 1 Gesuche um Bezeichnung sind bei der für den betreffenden Sachbereich zuständi-
 
 gen Behörde (Bezeichnungsbehörde) einzureichen.
+17
+18
+19
+
+8
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
+Eingefügt durch Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
+
+Akkreditierungs- und Bezeichnungsverordnung
+
+946.512
+
 2 Fällt das Gesuch in die Zuständigkeit mehrerer Bundesbehörden, sprechen sich
 
 diese untereinander ab und bestimmen die für das Gesuch hauptverantwortliche Behörde.
@@ -422,48 +476,66 @@ Art. 28
 
 Prüfung des Gesuches
 
-Die Bezeichnungsbehörde überprüft, ob der Gesuchsteller die im internationalen
+1 Die Bezeichnungsbehörde überprüft, ob der Gesuchsteller die im internationalen
+
 Abkommen festgelegten Anforderungen erfüllt.
-Art. 29
+2 Wird hinsichtlich der Befähigung der Stelle auf die Akkreditierung Bezug genom-
 
-Entscheid über das Gesuch
+men, handelt die Bezeichnungsbehörde in Absprache mit der SAS.20
+Art. 2921
 
-1 Aufgrund der Überprüfung erteilt oder verweigert die Behörde die Bezeichnung im
+Weiterleitung des Gesuches
 
-Einvernehmen mit dem seco.
-2 Der Entscheid kann mit Auflagen oder Bedingungen verbunden werden und wird
+1 Erfüllt der Gesuchsteller die Voraussetzungen nach Artikel 25, meldet das seco die
 
-dem Gesuchsteller, unter Beilage einer Zusammenstellung der mit der Bezeichnung
-verbundenen Rechte und Pflichten, unverzüglich eröffnet.
-Art. 30
+zu bezeichnende Stelle der nach dem internationalen Abkommen zuständigen
+Instanz.
+2 Werden zur Anerkennung der Stelle im internationalen Abkommen weitere Ent-
 
-Zusammenarbeit mit der SAS
+scheidverfahren vorausgesetzt, informiert das seco die betroffenen Behörden über
+das Ergebnis dieser Verfahren.
+Art. 3022
 
-Wird hinsichtlich der Befähigung der Stelle auf die Akkreditierung Bezug genommen, handelt die Bezeichnungsbehörde in Absprache mit der SAS.
+Ablehnung des Gesuchs
+
+Erfüllt der Gesuchsteller die Voraussetzungen nach Artikel 25 nicht, verfügt die
+Bezeichnungsbehörde die Ablehnung des entsprechenden Gesuches nach Rücksprache mit dem seco.
+
+5. Abschnitt:23 Entscheid
+Art. 31
+1 Wird die Anerkennung durch die nach dem internationalen Abkommen zuständige
+
+Instanz erteilt, verfügt die Bezeichnungsbehörde die Bezeichnung. Die Bezeichnung
+20
+21
+22
+23
+
+Eingefügt durch Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
 
 9
-10
-
-8
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
-Eingefügt durch Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
-
-Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
 
-5. Abschnitt: Bekanntgabe des Entscheids
-Art. 31
-1 Das seco gibt die bezeichnete Stelle der nach dem internationalen Abkommen zu-
+Aussenhandel
 
-ständigen Instanz bekannt.
-2 Werden
+kann mit Auflagen oder Bedingungen verbunden werden und wird dem Gesuchsteller, unter Beilage einer Zusammenstellung der mit der Bezeichnung verbundenen
+Rechte und Pflichten, unverzüglich eröffnet.
+2 Zusammen mit der Eröffnung der Verfügung leitet die Bezeichnungsbehörde die
 
-zur Anerkennung der bezeichneten Stelle im Abkommen weitere Entscheidverfahren vorausgesetzt, informiert das seco die betroffenen Behörden über
-das Ergebnis dieser Verfahren. Die Bezeichnungsbehörde leitet diese sowie weitere
-relevante Informationen, namentlich über die Zuteilung einer Kennummer, an die
-bezeichnete Stelle weiter.
+Information über die Anerkennung nach dem internationalen Abkommen sowie
+weitere relevante Informationen, namentlich über die Zuteilung einer Kennnummer,
+an den Gesuchsteller weiter.
+3 Wird die Anerkennung abgelehnt, verfügt die Bezeichnungsbehörde die Verweige-
+
+rung der Bezeichnung.
 
 6. Abschnitt:
 Nachkontrolle, Suspendierung und Widerruf der Bezeichnung
@@ -478,7 +550,9 @@ Stelle auf die Akkreditierung bezieht.
 2 Treten bei einer bezeichneten Stelle Veränderungen bezüglich der Bezeichnungs-
 
 voraussetzungen auf, hat die Stelle diese unaufgefordert und umgehend der Bezeichnungsbehörde mitzuteilen.
-3 Bestehen Anzeichen, dass eine bezeichnete Stelle die Bezeichnungsvoraussetzungen nicht mehr erfüllt, hat die Bezeichnungsbehörde jederzeit das Recht, Nachkontrollen vorzunehmen.
+3 Bestehen Anzeichen, dass eine bezeichnete Stelle die Bezeichnungsvoraussetzun-
+
+gen nicht mehr erfüllt, hat die Bezeichnungsbehörde jederzeit das Recht, Nachkontrollen vorzunehmen.
 4 Artikel 12 ist entsprechend anwendbar.
 
 Art. 33
@@ -494,15 +568,13 @@ oder der bezeichneten Stelle bis zur Behebung der Mängel ihre Tätigkeit unters
 
 mit der SAS ab, wenn die Bezeichnung sich hinsichtlich der Befähigung der Stelle
 auf die Akkreditierung bezieht.
-3 Das seco übermittelt den Entscheid der nach dem internationalen Abkommen zu-
+3 Das seco übermittelt den Entscheid der nach dem internationalen Abkommen zuständigen Instanz.
 
-ständigen Instanz.
+10
 
-9
+Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-
-Aussenhandel
 
 7. Abschnitt: Information
 Art. 34
@@ -534,10 +606,9 @@ Art. 36
 
 Verwendung von Dokumenten und Zeichen
 
-1 Akkreditierte Stellen
+1 Akkreditierte Stellen dürfen Akkreditierungsdokumente und Akkreditierungszei-
 
-dürfen Akkreditierungsdokumente und Akkreditierungszeichen nicht in einer Art oder in einem Zusammenhang verwenden, die zu Täuschungen Anlass geben können.
-
+chen nicht in einer Art oder in einem Zusammenhang verwenden, die zu Täuschungen Anlass geben können.
 2 Entsprechendes gilt für bezeichnete Stellen hinsichtlich der Bezeichnung.
 
 Art. 37
@@ -545,34 +616,42 @@ Art. 37
 Gebühren
 
 Die Stelle hat die Kosten zu tragen, die sie im Rahmen von Verfahren nach dieser
-Verordnung verursacht. Die Ansätze richten sich nach den jeweiligen Gebührenvorschriften, welche das zuständige Departement erlässt.
+Verordnung verursacht. Die Ansätze richten sich nach den jeweiligen Gebührenvorschriften der für das entsprechende Verfahren zuständigen Behörde.24
 Art. 38
 
 Begutachtungen durch ausländische Stellen in der Schweiz
 
-1 Das seco kann im Einvernehmen mit dem Direktor des metas ausländischen Ak-
+1 Das seco kann im Einvernehmen mit dem Leiter der SAS ausländischen Akkredi-
 
-kreditierungsstellen oder Stellen mit entsprechenden Aufgaben die Bewilligung im
-Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches11 erteilen, die SAS oder akkreditierte beziehungsweise zu akkreditierende schweizerische Stellen zu begutachten.
+tierungsstellen oder Stellen mit entsprechenden Aufgaben die Bewilligung im Sinne
+von Artikel 271 Absatz 1 des Strafgesetzbuches25 erteilen, die SAS oder akkreditierte beziehungsweise zu akkreditierende schweizerische Stellen zu begutachten.26
+
+24
+25
+26
+
+Fassung des Satzes gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4323).
+SR 311.0
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
 
 11
 
-10
-
-SR 311.0
-
-Akkreditierungs- und Bezeichnungsverordnung
-
 946.512
 
-2 Es kann im Einvernehmen mit der Bezeichnungsbehörde zuständigen ausländischen Stellen die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches erteilen, die Bezeichnungsbehörde selbst oder bezeichnete schweizerische
-Stellen zu begutachten.
+Aussenhandel
+
+2 Es kann im Einvernehmen mit der Bezeichnungsbehörde zuständigen ausländi-
+
+schen Stellen die Bewilligung im Sinne von Artikel 271 Absatz 1 des Strafgesetzbuches erteilen, die Bezeichnungsbehörde selbst oder bezeichnete beziehungsweise
+zu bezeichnende Stellen zu begutachten.27
 3 Die Bewilligung kann mit Auflagen oder Bedingungen verbunden werden und ist
 
 jederzeit widerrufbar.
 
 5. Kapitel: Schlussbestimmungen
-Art. 3912
+Art. 3928
 
 Internationale Abkommen über die gegenseitige Anerkennung
 von Konformitätsbewertungen
@@ -582,22 +661,22 @@ von Konformitätsbewertungen
 folgenden Abkommen:
 a.
 
-Abkommen vom 3. Dezember 199813 zwischen der der Schweizerischen
+Abkommen vom 3. Dezember 199829 zwischen der der Schweizerischen
 Eidgenossenschaft und Kanada über die gegenseitige Anerkennung von
 Konformitätsbewertungen.
 
 b.
 
-Abkommen vom 21. Juni 199914 zwischen der Europäischen Gemeinschaft
+Abkommen vom 21. Juni 199930 zwischen der Europäischen Gemeinschaft
 und der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung von Konformitätsbewertungen.
 
 c.
 
-Anhang I des Abkommens vom 21. Juni 200115 zur Ergänzung des Übereinkommens vom 4. Januar 196016 zur Errichtung der Europäischen Freihandels-Assoziation (EFTA).
+Anhang I des Abkommens vom 21. Juni 200131 zur Ergänzung des Übereinkommens vom 4. Januar 196032 zur Errichtung der Europäischen Freihandels-Assoziation (EFTA).
 
 2 Im Einvernehmen mit den zuständigen Behörden kann das seco Beschlüssen der
-Organe nach Absatz 1 zustimmen über:
 
+Organe nach Absatz 1 zustimmen über:
 a.
 
 Organisation und Verfahren dieser Organe;
@@ -613,77 +692,85 @@ Abkommensänderungen von beschränkter Tragweite.
 3 Kommt es zu keinem Einvernehmen unter den zuständigen Behörden, entscheidet
 
 der Bundesrat.
-Art. 4017
 
-Änderung der Anhänge
-
-Die Anhänge 1–4 können durch das EJPD und der Anhang 5 durch das EVD im
-Einvernehmen mit den anderen betroffenen Departementen der internationalen Entwicklung angepasst werden.
+27
+28
+29
+30
+31
+32
 
 12
-13
-14
-15
-16
-17
 
+Fassung gemäss Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
 Fassung gemäss Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
 SR 0.946.523.21
 SR 0.946.526.81
 BBl 2001 5028
 SR 0.632.31
-Fassung gemäss Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
 
-11
+Akkreditierungs- und Bezeichnungsverordnung
+
+Art. 4033
 
 946.512
 
-Art. 41
+Änderung der Anhänge
 
-Aussenhandel
+Die Anhänge 1–4 können durch das EJPD und der Anhang 5 durch das EVD im
+Einvernehmen mit den anderen betroffenen Departementen der internationalen
+Entwicklung angepasst werden.
+Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 199118 über das schweizerische Akkreditierungssystem wird aufgehoben.
+Die Verordnung vom 30. Oktober 199134 über das schweizerische Akkreditierungssystem wird aufgehoben.
 Art. 42
 
 Übergangsbestimmungen
 
-1 Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 199119
+1 Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 199135
 
 über das schweizerische Akkreditierungssystem erteilt worden sind, bleiben nach
 Massgabe der darin enthaltenen Vorschriften gültig. Vorbehalten sind die Artikel
 18–21.
-2 Neue Akkreditierungen und Verlängerungen von erteilten Akkreditierungen rich-
+2 Neue Akkreditierungen und Verlängerungen von erteilten Akkreditierungen richten
+sich nach der vorliegenden Verordnung. Gesuche, die vor deren Inkrafttreten eingereicht wurden, sind nötigenfalls zu ergänzen. Die SAS sorgt für die notwendigen
+Informationen und räumt eine angemessene Nachfrist zur Ergänzung des Gesuchs
+und zur Erfüllung der Akkreditierungsvoraussetzungen ein.
 
-ten sich nach der vorliegenden Verordnung. Gesuche, die vor deren Inkrafttreten
-eingereicht wurden, sind nötigenfalls zu ergänzen. Die SAS sorgt für die notwendigen Informationen und räumt eine angemessene Nachfrist zur Ergänzung des Gesuchs und zur Erfüllung der Akkreditierungsvoraussetzungen ein.
 Art. 43
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-18
-19
+33
+34
+35
 
-12
-
+Fassung gemäss Ziff. I der V vom 29. Mai 2002 (AS 2002 2140).
 [AS 1991 2317]
 [AS 1991 2317]
+
+13
 
 946.512
 
-Akkreditierungs- und Bezeichnungsverordnung
+Aussenhandel
 
-Anhang 120
-(Art. 5 Abs. 2)
+Anhang 136
+(Art. 5 Abs. 2 und Art. 9)37
 
 International massgebende Anforderungen,
-welche die Schweizerische Akkreditierungsstelle zu erfüllen hat21
+welche die Schweizerische Akkreditierungsstelle zu erfüllen hat38
 
-20
-21
+36
+37
+38
+
+14
 
 a.
 
@@ -701,24 +788,21 @@ Allgemeine Anforderungen an Stellen, die Inspektionsstellen akkreditieren:
 ISO/IEC TR 17 010.
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 29. Mai 2002 (AS 2002 2140).
+Fassung gemäss Ziff. II 1 der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4323).
 Die in diesem Anhang aufgeführten Normen können bezogen werden bei der
 Schweizerischen Normen-Vereinigung SNV, Bürglistrasse 29, 8400 Winterthur.
 
-13
+Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-
-Aussenhandel
-
-Anhang 222
+Anhang 239
 (Art. 7 Abs. 1)
 
-International massgebende Anforderungen an Prüfund Konformitätsbewertungsstellen23
+International massgebende Anforderungen an Prüfund Konformitätsbewertungsstellen40
 
-22
-23
-
-14
+39
+40
 
 a.
 
@@ -731,30 +815,21 @@ Inspektionen durchführen: EN 45 004 beziehungsweise ISO/IEC 17020;
 
 c.
 
-Allgemeine Anforderungen an Stellen, die Produktzertifizierungssysteme betreiben: EN 45 011 beziehungsweise ISO/IEC Guide 65;
+Allgemeine Anforderungen an Stellen, die Produktzertifizierungssysteme
+betreiben: EN 45 011 beziehungsweise ISO/IEC Guide 65;
 
 d.
 
-Allgemeine Anforderungen an Stellen, die Qualitätsmanagementsysteme
-begutachten und zertifizieren: EN 45 012 beziehungsweise ISO/IEC Guide 62;
+Allgemeine Anforderungen an Stellen, die Qualitätsmanagementsysteme begutachten und zertifizieren: EN 45 012 beziehungsweise ISO/IEC Guide 62;
 
 e.
 
-Allgemeine Kriterien für Stellen, die Personal zertifizieren: EN 45 013.
+Allgemeine Kriterien für Stellen, die Personal zertifizieren: ISO/IEC 17 024.
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 29. Mai 2002 (AS 2002 2140).
+Fassung gemäss Ziff. II Abs. 1 der V vom 29. Mai 2002 (AS 2002 2140). Bereinigt durch
+Ziff. II 2 der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4323).
 Die in diesem Anhang aufgeführten Normen können bezogen werden bei der
 Schweizerischen Normen-Vereinigung SNV, Bürglistrasse 29, 8400 Winterthur
-
-Akkreditierungs- und Bezeichnungsverordnung
-
-946.512
-
-Anhang 324
-
-24
-
-Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002 (AS 2002 2140).
 
 15
 
@@ -762,6 +837,17 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002 (AS 2002 2140).
 
 Aussenhandel
 
+Anhang 341
+
+41
+
+16
+
+Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002 (AS 2002 2140).
+
+Akkreditierungs- und Bezeichnungsverordnung
+
+946.512
 Anhang 4
 (Art. 16)
 
@@ -774,13 +860,13 @@ c. Zeichen der akkreditierten Zertifizierungsstelle
 
 d. Zeichen der akkreditierten Inspektionsstelle
 
-16
+17
 
 946.512
 
-Akkreditierungs- und Bezeichnungsverordnung
+Aussenhandel
 
-Anhang 525
+Anhang 542
 (Art. 25 Abs. 3)
 
 Voraussetzungen für die Bezeichnung
@@ -794,9 +880,9 @@ oder dem Installateur der Produkte, Bauteile und Teilsysteme, die sie
 prüfen, identisch noch Beauftragte oder Bevollmächtigte einer dieser
 Personen sein;
 – weder unmittelbar noch als Beauftragte oder Bevollmächtigte an der
-Planung und Entwicklung, an der Herstellung, am Bau, am Vertrieb,
-am Einbau, am Betrieb oder an der Wartung dieser Produkte, Bauteile
-oder Teilsysteme beteiligt sein.
+Planung und Entwicklung, an der Herstellung, am Bau, am Vertrieb, am
+Einbau, am Betrieb oder an der Wartung dieser Produkte, Bauteile oder
+Teilsysteme beteiligt sein.
 
 1.2
 
@@ -822,31 +908,30 @@ die Aufsichtsbehörden bereit.
 3
 
 Die bezeichnete Stelle muss:
-– in der Lage sein, alle im betreffenden Produkterecht genannten Aufgaben, die einer solchen Stelle zugewiesen werden und für die sie
-bezeichnet ist, wahrzunehmen, sei es, dass diese Aufgaben von der
+– in der Lage sein, alle im betreffenden Produkterecht genannten Aufgaben, die einer solchen Stelle zugewiesen werden und für die sie bezeichnet ist, wahrzunehmen, sei es, dass diese Aufgaben von der Stelle
+selbst sei es, dass sie unter ihrer Verantwortung ausgeführt werden;
 
-25
+42
+
+18
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 29. Mai 2002 (AS 2002 2140).
 
-17
+Akkreditierungs- und Bezeichnungsverordnung
+
+–
+
+–
 
 946.512
 
-–
-
-–
-
-Aussenhandel
-
-Stelle selbst sei es, dass sie unter ihrer Verantwortung ausgeführt werden;
 insbesondere über das Personal verfügen und die Mittel besitzen, die
 zur angemessenen Erfüllung der mit der Durchführung der Bewertungen und Prüfungen verbundenen technischen und verwaltungsmässigen
 Aufgaben erforderlich sind; dies schliesst ein, dass in der Organisation
 ausreichend wissenschaftliches Personal vorhanden ist, das die entsprechenden Erfahrungen und Kenntnisse besitzt, um die Funktion und die
-Leistung der Produkte, für die die Stelle bezeichnet worden ist, in
-bezug auf die Anforderungen des entsprechenden Produktrechts zu
-bewerten; und
+Leistung der Produkte, für die die Stelle bezeichnet worden ist, in bezug
+auf die Anforderungen des entsprechenden Produktrechts zu bewerten;
+und
 Zugang zu den für die Prüfungen erforderlichen Ausrüstungen, insbesondere zu den für aussergewöhnliche Prüfungen, haben.
 
 4
@@ -860,8 +945,7 @@ auf diesem Gebiet verfügen; und
 
 5
 
-Die Unabhängigkeit des mit der Prüfung beauftragten Personals ist zu
-gewährleisten. Die Höhe der Bezüge jedes Prüfers darf sich weder nach der
+Die Unabhängigkeit des mit der Prüfung beauftragten Personals ist zu gewährleisten. Die Höhe der Bezüge jedes Prüfers darf sich weder nach der
 Zahl der von ihm durchgeführten Prüfungen noch nach den Ergebnissen dieser Prüfungen richten.
 
 6
@@ -874,4 +958,10 @@ nicht unmittelbar von einer staatlichen Behörde durchgeführt werden.
 Das Personal der Stelle ist (ausser gegenüber den zuständigen Aufsichtsbehörden) durch das Berufsgeheimnis in bezug auf alle Informationen gebunden, von denen es bei der Durchführung seiner Aufgaben als bezeichnete
 Stelle Kenntnis erhält.
 
-18
+19
+
+946.512
+
+20
+
+Aussenhandel
