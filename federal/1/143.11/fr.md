@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20021001-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
