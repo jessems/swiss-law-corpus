@@ -5,22 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/281"
 title: "Ordinanza del 5 maggio 1999 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "1999-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/19990601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-19990601-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Error! Reference source not found.
-
 Ordinanza
 sull’organizzazione della Cancelleria federale
+
+172.210.10
+
 (OrgCaF)
-del 5 maggio 1999Error! Reference source not found.
+del 5 maggio 1999 (Stato 17 settembre 2002)
 
 Il Consiglio federale svizzero,
-visti gli articoli 31 capoverso 3 e 47 capoverso 2 della legge sull’organizzazione del
-Governo e dell’Amministrazione1 (LOGA);
-in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
+visti gli articoli 31 capoverso 3 e 47 capoverso 2 della legge del 21 marzo 19971
+sull’organizzazione del Governo e dell’Amministrazione (LOGA);
+in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 19982
+sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
 ordina:
 
 Sezione 1: Funzioni, obiettivi e principi
@@ -31,9 +33,10 @@ Funzioni e obiettivi della Cancelleria federale
 1 La Cancelleria federale è lo stato maggiore del Governo e svolge la funzione di
 
 cerniera tra il Governo, l’Amministrazione, l’Assemblea federale e il pubblico.
-2 Essa si adopera presso il Consiglio federale e i dipartimenti affinché la prassi
+2 Essa si adopera presso il Consiglio federale e i dipartimenti affinché la prassi deci-
 
-decisionale del Governo sia coerente e improntata a lungo termine e affinché il principio della collegialità sia rispettato.
+sionale del Governo sia coerente e improntata a lungo termine e affinché il principio
+della collegialità sia rispettato.
 Art. 2
 
 Compiti della Cancelleria federale
@@ -41,21 +44,16 @@ Compiti della Cancelleria federale
 1 Nella sua qualità di stato maggiore, la Cancelleria federale adempie in particolare i
 
 compiti definiti negli articoli 30 e 32 a 34 LOGA.
-2 Essa adempie inoltre i compiti d’esecuzione che le assegnano in particolare la
+2 Essa adempie inoltre i compiti d’esecuzione che le assegnano in particolare la legi-
 
-legislazione sui diritti politici, la legislazione sulla pubblicazione delle raccolte delle
-leggi e del Foglio federale e la legge sui rapporti fra i Consigli3.
+slazione sui diritti politici, la legislazione sulla pubblicazione delle raccolte delle
+leggi e del Foglio federale e la legge del 23 marzo 19623 sui rapporti fra i Consigli.
 Art. 3
 
 Principi operativi della Cancelleria federale
 
 Oltre ai principi generali dell’attività e direzione amministrativa (art. 11 e 12
 OLOGA), la Cancelleria federale rispetta segnatamente le linee direttrici seguenti:
-
-1
-2
-3
-
 a.
 
 garantisce parità di trattamento ai i destinatari delle sue attività;
@@ -65,23 +63,32 @@ b.
 provvede affinché le sue attività rispondano ai bisogni dei destinatari, siano
 eseguite tempestivamente e presentino un livello costante di qualità;
 
-c.
-
-provvede affinché le soluzioni siano amministrativamente semplici e le procedure concise.
+RU 1999 1757
+1
 RS 172.010
+2
 RS 172.010.1
+3
 RS 171.11
 
 1
 
-Error! Reference source not found.
+172.210.10
+
+c.
 
 Cancelleria federale e dipartimenti federali
 
+provvede affinché le soluzioni siano amministrativamente semplici e le procedure concise.
+
 Sezione 2: Campi centrali di attività
 Art. 4
-I compiti della Cancelleria federale secondo l’articolo 2 si estendono ai campi centrali
-seguenti:
+I compiti della Cancelleria federale secondo l’articolo 2 si estendono ai campi centrali seguenti:
+
+4
+
+2
+
 a.
 
 Sostegno del Consiglio federale e del presidente della Confederazione, organizzazione delle sedute del Consiglio federale:
@@ -99,9 +106,8 @@ c.
 
 Comunicazione e pianificazione dell’informazione, informazione interna ed
 esterna:
-La Cancelleria federale garantisce una politica d’informazione e di comunicazione a lungo termine e coordinata a livello governativo e provvede affinché
-le informazioni sulle decisioni del Consiglio federale siano comunicate il più
-rapidamente possibile.
+La Cancelleria federale garantisce una politica d’informazione e di comunicazione a lungo termine e coordinata a livello governativo e provvede affinché le informazioni sulle decisioni del Consiglio federale siano comunicate
+il più rapidamente possibile.
 
 d.
 
@@ -113,10 +119,8 @@ votazioni e elezioni federali si svolgano correttamente.
 e.
 
 Prestazioni dei servizi linguistici:
-1. La Cancelleria federale provvede affinché i testi destinati alla pubblicazione e gli altri documenti importanti concordino per quanto concerne il
-contenuto e la forma nelle diverse lingue ufficiali e siano comprensibili
-per il cittadino. Provvede affinché la parità di trattamento delle lingue sia
-garantita.
+1. La Cancelleria federale provvede affinché i testi destinati alla pubblicazione e gli altri documenti importanti concordino per quanto concerne
+il contenuto e la forma nelle diverse lingue ufficiali e siano comprensibili per il cittadino. Provvede affinché la parità di trattamento delle lingue sia garantita.
 2. La Cancelleria federale allestisce la versione italiana dei testi ufficiali
 dell’Assemblea federale e dell’Amministrazione federale.
 
@@ -124,20 +128,15 @@ f.
 
 Pubblicazioni:
 Dopo che le decisioni corrispondenti sono state adottate, la Cancelleria federale pubblica il più rapidamente possibile i testi giuridici, gli altri documenti
-
-4
-
-2
-
+da pubblicare in virtù della legislazione federale sulle pubblicazioni ufficiali,
 RS 101
 
 Organizzazione della Cancelleria federale
 
-Error! Reference source not found.
+172.210.10
 
-da pubblicare in virtù della legislazione federale sulle pubblicazioni ufficiali,
 nonché la giurisprudenza delle autorità amministrative della Confederazione;
-contribuisce ad assicurare la qualità richiesta in materia di tecnica di pubblicazione e di tecnica legislativa .
+contribuisce ad assicurare la qualità richiesta in materia di tecnica di pubblicazione e di tecnica legislativa.
 
 Sezione 3: Compiti e competenze particolari
 Art. 5
@@ -162,9 +161,9 @@ Pubblicazione di elenchi
 1 La Cancelleria federale pubblica l’Annuario federale e altri elenchi per facilitare la
 
 comunicazione fra i collaboratori dell’Amministrazione federale.
-2 Può rendere accessibili, per mezzo della procedura di richiamo, segnatamente per la
+2 Può rendere accessibili, per mezzo della procedura di richiamo, segnatamente per
+la pubblicazione elettronica di elenchi, dati personali come:
 
-pubblicazione elettronica di elenchi, dati personali come:
 a.
 
 il cognome e il nome;
@@ -206,15 +205,15 @@ fungono da interlocutori per i terzi.
 
 3
 
-Error! Reference source not found.
+172.210.10
+
 Art. 7
 
 Cancelleria federale e dipartimenti federali
 
 Legalizzazioni
 
-Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le operazioni
-seguenti:
+Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le operazioni seguenti:
 a.
 
 autenticazione della firma apposta in calce a un documento da unità amministrative dell’Amministrazione federale, comprese le ambasciate e i consolati
@@ -226,8 +225,8 @@ b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
 internazionale dell’Aia del 5 ottobre 19615 che sopprime la legalizzazione
-degli atti pubblici esteri e del decreto federale del 27 aprile 19726 che approva
-detta Convenzione.
+degli atti pubblici esteri e del decreto federale del 27 aprile 19726 che
+approva detta Convenzione.
 
 Art. 8
 
@@ -239,122 +238,50 @@ federale.
 Sezione 4:
 Unità amministrative dell’Amministrazione federale centrale
 subordinate alla Cancelleria federale
-Art. 9
-
-Servizio di controllo amministrativo del Consiglio federale
-
-1 Il Servizio di controllo amministrativo del Consiglio federale (CCF) è direttamente
-
-subordinato al cancelliere della Confederazione. Esercita in modo tecnicamente autonomo il mandato di controllo che gli è affidato.
-2 Il CCF analizza l’attività amministrativa e la direzione amministrativa basandosi sui
-
-principi fissati negli articoli 11 e 12 OLOGA. Il mandato di controllo del CCF si
-estende a tutte le unità amministrative subordinate alla sorveglianza del Consiglio
-federale.
-3 Per le inchieste del CCF valgono i principi seguenti, sempreché non sia disposto
-
-altrimenti nei singoli mandati conferiti dal Consiglio federale:
-
-5
-6
-
-4
-
-a.
-
-le unità amministrative sono svincolate dal segreto d’ufficio verso il CCF e
-verso gli esperti cui esso fa capo;
-
-b.
-
-nelle sue inchieste, il CCF tratta direttamente con le unità amministrative;
-
-c.
-
-il CCF informa immediatamente il dipartimento preposto nel caso in cui
-emerga un sospetto di violazioni del diritto che richieda un’inchiesta penale o
-disciplinare;
-
-RS 0.172.030.4
-RS 172.030.4
-
-Organizzazione della Cancelleria federale
-
-Error! Reference source not found.
-
-d.
-
-prima della procedura di consultazione degli uffici, il CCF sottopone per parere alle unità amministrative oggetto dell’inchiesta il suo progetto di rapporto; i pareri non considerati nel rapporto finale vanno allegati al rapporto
-medesimo;
-
-e.
-
-il CCF propone al Consiglio federale un programma annuale d’inchieste coordinato con i programmi di altri organi di controllo.
-
-4 La Cancelleria federale presenta annualmente al Consiglio federale un rapporto
-
-vertente in particolare su:
-a.
-
-le inchieste del CCF secondo il programma annuale;
-
-b.
-
-la pianificazione e i risultati del controllo dei compiti federali;
-
-c.
-
-gli altri mandati del CCF;
-
-d.
-
-l’esecuzione delle decisioni prese dal Consiglio federale nel campo d’attività
-del CCF.
-
-5 Le modalità della procedura e del rapporto sono disciplinate dal regolamento della
-
-Cancelleria federale.
+Art. 97
 Art. 10
 
 Biblioteca centrale del Parlamento e dell’Amministrazione federale
 
 1 I Compiti della Biblioteca centrale del Parlamento e dell’Amministrazione federale
 
-(BCPAF) sono retti dalle pertinenti disposizioni del diritto federale, segnatamente dal
-regolamento della Biblioteca centrale del Parlamento e dell’Amministrazione federale
-del 23 giugno 19697.
-2 Il capo della BCPAF dirige il Servizio di coordinazione delle biblioteche e dei centri
+(BCPAF) sono retti dalle pertinenti disposizioni del diritto federale, segnatamente
+dal regolamento della Biblioteca centrale del Parlamento e dell’Amministrazione
+federale del 23 giugno 19698.
+2 Il capo della BCPAF dirige il Servizio di coordinazione delle biblioteche e dei
 
-di documentazione dell’Amministrazione federale. I compiti di questo servizio sono
-retti dalle istruzioni del 30 maggio 19948 concernenti il coordinamento e la
-cooperazione delle biblioteche e dei servizi di documentazione dell’Amministrazione
-federale.
+centri di documentazione dell’Amministrazione federale. I compiti di questo servizio sono retti dalle istruzioni del 30 maggio 19949 concernenti il coordinamento e la
+cooperazione delle biblioteche e dei servizi di documentazione dell’Amministrazione federale.
 3 Inoltre, la BCPAF si occupa dello scambio internazionale di documenti ufficiali in
 
-applicazione della Convenzione del 15 marzo 18869 per lo scambio internazionale
+applicazione della Convenzione del 15 marzo 188610 per lo scambio internazionale
 degli atti officiali e di altre pubblicazioni.
+5
+6
+7
+8
+9
+10
+
+4
+
+RS 0.172.030.4
+RS 172.030.4
+Abrogato dal n. III dell’O del 21 ago. 2002 (RU 2002 2827).
+RS 432.22
+FF 1994 III 700
+RS 0.434.1
+
+Organizzazione della Cancelleria federale
+
+172.210.10
 
 Sezione 5:
 Unità amministrative dell’Amministrazione federale decentralizzata
 aggregate alla Cancelleria federale
 Art. 11
-1 L’Incaricato federale della protezione dei dati è aggregato amministrativamente alla
-
-Cancelleria federale.
-7
-8
-9
-
-RS 432.22
-FF 1994 III 700
-RS 0.434.1
-
-5
-
-Error! Reference source not found.
-
-Cancelleria federale e dipartimenti federali
-
+1 L’Incaricato federale della protezione dei dati è aggregato amministrativamente
+alla Cancelleria federale.
 2 La sua organizzazione e i suoi compiti sono retti dalla legislazione sulla protezione
 
 dei dati.
@@ -372,8 +299,8 @@ Art. 13
 
 Collaboratori personali
 
-Il Cancelliere della Confederazione può assumere collaboratori personali alle condizioni definite dall’ordinanza del 25 febbraio 198110 relativa ai rapporti d’impiego dei
-collaboratori personali dei capi di dipartimento.
+Il Cancelliere della Confederazione può assumere collaboratori personali alle condizioni definite dall’ordinanza del 25 febbraio 198111 relativa ai rapporti d’impiego
+dei collaboratori personali dei capi di dipartimento.
 
 Sezione 7: Disposizioni finali
 Art. 14
@@ -381,34 +308,43 @@ Art. 14
 Diritto previgente: abrogazione
 
 Sono abrogate:
+
+11
+12
+13
+
 a.
 
-l’ordinanza del 30 giugno 199311 sull’organizzazione e i compiti della Cancelleria federale;
+l’ordinanza del 30 giugno 199312 sull’organizzazione e i compiti della Cancelleria federale;
 
 b.
 
-l’ordinanza del 19 giugno 199512 concernente il Servizio di controllo amministrativo.
+l’ordinanza del 19 giugno 199513 concernente il Servizio di controllo amministrativo.
+
+[RU 1981 172 817, 1989 37, 1994 284, 1997 239, 1999 470 1408. RU 2001 2197
+allegato n. I 7]
+[RU 1993 2076, 1998 664 1492 art. 13 n. 2]
+[RU 1995 3637]
+
+5
+
+172.210.10
 
 Art. 15
 
+Cancelleria federale e dipartimenti federali
+
 Disposizione transitoria
 
-I Servizi del Parlamento sono aggregati amministrativamente alla Cancelleria federale
-fino all’entrata in vigore della nuova Costituzione federale13.
+I Servizi del Parlamento sono aggregati amministrativamente alla Cancelleria federale fino all’entrata in vigore della nuova Costituzione federale14.
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1999.
 
-10
-11
-12
-13
+14
 
 6
 
-RS 172.221.104.2
-[RU 1993 2076, 1998 664; RS 170.512.2 art. 13 n. 2]
-[RU 1995 3637]
 RS 101
