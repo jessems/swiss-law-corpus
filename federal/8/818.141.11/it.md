@@ -4,15 +4,15 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20020101-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 818.141.11
 Ordinanza
 concernente le dichiarazioni di medici e laboratori
-del 13 gennaio 1999 (Stato 28 dicembre 2001)
+del 13 gennaio 1999 (Stato 9 luglio 2002)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19991 sulla dichiarazione,
@@ -28,7 +28,7 @@ zione da parte di medici e laboratori relativamente alle malattie trasmissibili
 dell’uomo. Essa ne fissa pure i criteri e i termini e stabilisce quali dichiarazioni devono permettere l’identificazione delle persone (allegato 1).
 2 I termini di dichiarazione indicati negli allegati valgono anche per i medici canto-
 
-nali nonché per l’Ufficio federale della sanità pubblica.
+nali nonché per l’Ufficio federale della sanità pubblica (UFSP).
 Art. 2
 
 Prime dichiarazioni
@@ -65,231 +65,170 @@ Allegato 12
 (art. 1)
 
 Dichiarazioni che permettono l’identificazione delle persone
-(Stato febbraio 2001)
-
+(Stato luglio 2002)
 Elenco delle dichiarazioni che i medici e i laboratori devono sempre effettuare in
 modo da permettere l’identificazione delle persone (con cognome e nome della persona interessata).
 Prima dichiarazione del medico
 
-N.a
+Dichiarazione del laboratorio
 
-– Meningite batterica
+– Antrace
 – Difterite
 – Epiglottite
-
-2
-3
-4
-
-– Neisseria meningitidis
-– Corynebacterium diphtheriae
-– Haemophilus influenzae
-
-2
-3
-4
-
+– Febbri emorragiche virali /
+febbre gialla / vaiolo
+– Malattia di Creutzfeldt-Jakob
+– Malattia invasiva da meningococchi
 – Sospetto clinico di
 – botulismo
 – poliomielite
 – rabbia
+– Tubercolosi
 
-5
-6
-7
-
+– B. anthracis
+– Corynebacterium diphtheriae
+– Haemophilus influenzae
+– Virus delle febbri emorragiche
+– Prioni
+– Neisseria meningitidis
 – Clostridium botulinum
 – Virus della poliomielite
 – Virus della rabbia
-
-5
-6
-7
-
-– Febbri emorragiche virali /
-febbre gialla
-
-8
-
-– Virus delle febbri emorragiche
-
-8
-
-– Tubercolosi
-
-14
-
 – Complesso mycobacterium
 tuberculosis
-
-14
-
-– Malattia di CreuzfeldtJakob
-
-15
+– Salmonella
 – Virus dell’epatite A
 – Virus dell’epatite B
-– Virus dell’apatite C
-– Salmonella
-
-23
-24
-25
-30
-
-a
+– Virus dell’epatite C
 
 2
 
 2
 
-Dichiarazione del laboratorio
-
-Numero della dichiarazione.
-
-Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° feb. 2001
-(RU 2001 285).
-
-N.a
+Nuovo testo giusta il n. I dell’O del DFI del 19 giu. 2002 (RU 2002 1625).
 
 Dichiarazioni di medici e laboratori
 
 818.141.11
+
 Allegato 23
 (art. 2)
 
 Prime dichiarazioni dei medici
-(Stato febbraio 2001)
+(Stato luglio 2002)
 Elenco delle osservazioni che i medici devono dichiarare di propria iniziativa ai medici cantonali competenti.
-
 Oggetto
-
-N.a
 
 Criteri di dichiarazione e altre indicazioni necessarie
 
-Dichiarare entro un giorno
+Dichiarare entro
+un giorno
+Antrace
+
+sospetto clinico: sintomi (pelle, vie respiratorie, gastrointestinale), indicazioni relative a un’esposizione.
+
 Aumento dei casi
 
-1
+≥ 2 casi inattesi (per la stagione, le
+persone, ecc.) o minacciosi provenienti dallo stesso luogo anche quando
+provocati da agenti patogeni non soggetti all’obbligo di dichiarazione.
 
-≥ 2 casi inattesi (per la stagione, le persone ecc.) o
-minacciosi provenienti dallo stesso luogo anche
-quando provocati da agenti patogeni non soggetti
-all’obbligo di dichiarazione.
+Botulismo
 
-Meningite batterica
-
-2
-
-triade: 1. febbre, 2. meningismo, 3. leucociti polinucleari nel liquor.
+sospetto clinico.
 
 Difterite
-
-3
 
 somministrazione di antitossina.
 
 Epiglottite
 
-4
+triade: 1. febbre, 2. mal di gola,
+3. stridore inspiratorio (non dichiarare
+lo pseudocrup).
 
-triade: 1. febbre, 2. mal di gola, 3. stridore inspiratorio (non dichiarare lo pseudocrup).
+Febbri emorragiche virali / febbre gialla /
+vaiolo
 
-Sospetto clinico
+triade: 1. soggiorno in regioni endemiche ≤ 3 settimane prima o sospetto di
+attentato bioterroristico, 2. febbre senza paludismo, 3. petecchie o eruzioni
+cutanee o segni di un decorso grave.
+Indicare la diagnosi e i paesi visitati.
 
-5-7
+Poliomielite
 
-[5] botulismo, [6] poliomielite, [7] rabbia.
+sospetto clinico.
 
-Febbri emorragiche
-virali / febbre gialla
+Rabbia
 
-8
+sospetto clinico.
 
-triade: 1. soggiorno in una zona endemica ≤ 3 settimane prima, 2. febbre senza paludismo, 3. petecchie
-e segni di gravità. Indicare la diagnosi e i Paesi visitati.
+Sospetto di malattia
+invasiva da meningococchi
 
-Dichiarare entro una settimana
-AIDS
-
-11
-
-test HIV positivo e prima malattia che definisce
-l’AIDS secondo i criteri europei nonché ogni decesso per AIDS.
-
-Malattia di
-Creutzfeldt-Jakob
-
-15
-
-dopo indagine neurologica residenziale, secondo i
-criteri europei per CJD sporadica: 1. demenza progressiva, 2. reperto EEG e 3. ≥ 2 di 4 segni clinici.
-
-Eritema migrante
-
-16
-
-centrifugo; con o senza anamnesi di puntura di zecca.
-
-Paludismo
-
-12
-
-febbre e test pos. del paludismo (microscopico o test
-rapido).
+meningismo o disturbi della coagulazione (in particolare emorragie cutanee) o di altri sistemi organici (p. es.
+annebbiamento della coscienza, calo
+della pressione sanguigna).
 
 3
 
-Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000 (RU 2001 285). Aggiornato
-giusta il n. II 1 dell’O del DFI del 26 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3397).
+Nuovo testo giusta il n. I dell’O del DFI del 19 giu. 2002 (RU 2002 1625).
 
 3
 
 818.141.11
 
-Lotta contro le malattie
-
 Oggetto
 
-N.a
+Lotta contro le malattie
 
 Criteri di dichiarazione e altre indicazioni necessarie
 
+Dichiarare entro
+una settimana
+AIDS
+
+test HIV positivo e prima malattia che
+definisce l’AIDS secondo i criteri europei nonché ogni decesso per AIDS.
+
+Eritema migrante
+
+centrifugo; con o senza anamnesi di
+puntura di zecca.
+
+Malattia di
+Creutzfeldt-Jakob
+
+dopo indagine neurologica residenziale, secondo i criteri europei per
+CJD sporadica: 1. demenza progressiva, 2. reperto EEG, 3. ≥ 2 di 4 segni
+clinici.
+
 Morbillo
 
-13
+triade: 1. febbre, 2. esantema maculopapuloso, 3. tosse, rinite o congiuntivite.
 
-triade: 1. febbre, 2. esantema maculo-papuloso,
-3. tosse, rinite o congiuntivite.
+Paludismo
 
-Tetano
-
-18
-
-diagnosi clinica.
+febbre e test positivo del paludismo
+(microscopico o test rapido).
 
 Rosolia
 
-19
+infezione confermata in laboratorio su
+donna incinta o neonato.
 
-confermata in laboratorio su donna incinta o
-neonato.
+Tetano
+
+diagnosi clinica.
 
 Tubercolosi
 
-14
-
-inizio di terapia con ≥ 3 antitubercolotici diversi o la
-messa in evidenza in coltura di micobatteri del complesso m. tubercolosis (escluse la chemioprofilassi e
-la reazione pos. alla tubercolina).
-
-a
+inizio di terapia con ≥ 3 antitubercolotici diversi o la messa in evidenza in
+coltura di micobatteri del complesso
+m. tuberculosis (escluse la chemioprofilassi e la reazione positiva alla
+tubercolina).
 
 4
-
-Numero della dichiarazione.
 
 818.141.11
 
@@ -299,122 +238,109 @@ Allegato 34
 (art. 3)
 
 Dichiarazioni dei laboratori
-(Stato febbraio 2001)
+(Stato luglio 2002)
 Elenco delle osservazioni che i laboratori devono dichiarare di propria iniziativa ai
 medici cantonali competenti e all’UFSP.
-N.a
-
-Metodob
+Metodo a
 
 Commento e altri dati necessari
 
-Dichiarare quotidianamente
-Aumento dei casi c 1
-N. meningitidis
-
-2
+Dichiarare entro
+un giorno
+Aumento dei casib
 
 Dettagli: cosa, chi, quanto, da quando.
-C G
 
-Solo da luogo sterile, inviare gli isolati al
-Centro nazionale.
-Data del prelievo, materiale, sierogruppo.
-
-C. diphtheriae
-
-3
+B. anthracis
 
 C
 
-Data del prelievo, materiale, metodo, tipo,
-messa in evidenza della tossina.
-
-H. influenzae
-
-4
-
-C
-
-Solo da luogo sterile; data del prelievo,
-materiale, tipo.
+Data del prelievo, materiale, PCR.
 
 C. botulinum
-
-5
 
 C
 
 Data del prelievo, materiale, tipo, messa in
 evidenza della tossina.
 
-Virus della
-poliomielite
+C. diphtheriae
 
-6
+C
+
+Febbri emorragiche
+virali
+
+C G
+
+Data del prelievo, materiale, metodo, tipo,
+messa in evidenza della tossina.
+IgM o sieroconversione, agente, data del
+prelievo.
+
+H. influenzae
+
+C
+
+Solo da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
+
+N. meningitidis
+
+C G
+
+Solo da luogo normalmente sterile, inviare
+gli isolati al Centro nazionale.
+Data del prelievo, materiale, sierogruppo.
+
+V. cholerae
+
+C
+
+Virus della poliomielite
 
 C G
 
 Virus della rabbia
 
-7
-
-C
-
-Febbri emorragiche virali
-
-8
-
-C G
-
-V. cholerae
-
-9
-
 C
 
 Y. pestis
-
-10
-
-C
-
-B. anthracis
-
-34
 
 C
 
 S
 
-S Non dichiarare i casi in cui si ha solo un
-titolo AC alto; data del prelievo.
+S
 
-Dichiarare settimanalmente
-HIV
+Aumento del titolo ≥ 4×, sieroconversione,
+data del prelievo.
 
-11
+Dichiarare entro
+una settimana
+Brucella
 
-Plasmodium
+C
 
-12
+Data del prelievo, specie, materiale, risultato.
 
-Virus del morbillo 13
+Campylobacter
+
+C
+
+Data del prelievo, specie.
+
+Complesso m. tuberculosis
+
+C
+
+Data del prelievo, materiale, specie, messa
+in evidenza dei bacilli acidoresistenti nello
+sputum, esame della resistenza.
 
 4
 
-C G A
-
-S Secondo il concetto di test (Boll UFSP
-1998; 27.4.: 7 e 1999; 29.11.: 890); tipo.
-Data del prelievo, specie, metodo (microscopico, test rapido).
-
-C G A
-
-S Data del prelievo, metodo sierologico, titolo degli anticorpi.
-
-Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° feb. 2001
-(RU 2001 285).
+Nuovo testo giusta il n. I dell’O del DFI del 19 giu. 2002 (RU 2002 1625).
 
 5
 
@@ -422,91 +348,48 @@ Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° f
 
 Lotta contro le malattie
 
-N.a
-
-Metodob
+Metodo a
 
 Commento e altri dati necessari
 
-Complesso
-m. tuberculosis-
-
-14
-
-C
-
-Campylobacter
-
-20
-
-C
-
-Data del prelievo, materiale, specie, messa
-in evidenza dei bacilli acidoresistenti nello
-sputum, esame della resistenza.
-Data del prelievo, specie.
-
 C. trachomatis
-
-21
 
 C G A
 
-Solo del tratto genitale; data del prelievo,
+Solo del tratto genitale. Data del prelievo,
 materiale, metodo.
+
+EHEC verotossina
+pos.
 
 C G
 
 Data del prelievo, metodo, sierotipo, tipo
 di tossina.
 
-EHEC verotossina 22
-pos.
-Virus
-dell’epatite A
+Encefalite virale
+da zecche
 
-23
+S
 
-S Anti-HAV-IgM; data del prelievo.
+Data del prelievo, metodo, risultato, IgM,
+aumento del titolo ≥ 4×, sieroconversione.
 
-Virus
-dell’epatite B
+HIV
 
-24
+C G A S
 
-Virus
-dell’epatite C
-
-25
-
-Virus
-dell’influenza
-
-26
-
-C
-
-A
+Secondo il concetto di test (Boll. UFSP
+1998, n. 18: 7-11 e 1999, n. 48: 890-892);
+tipo.
 
 Legionella
 
-27
-
 C
 
-A
+Data del prelievo, materiale, metodo sierologico, titolo degli anticorpi, specie.
 
-A
-G
-
-S HBsAg o anti-HBcIgM; data del prelievo.
-S anti-HCV più test di conferma positivo.
-Data del prelievo, metodo.
-Data del prelievo, materiale, tipo.
-S Data del prelievo, materiale, metodo, titolo
-degli anticorpi, specie.
-
-L. monocytogenes 28
+L. monocytogenes
 
 C
 
@@ -514,15 +397,22 @@ Data del prelievo, materiale.
 
 N. gonorrhoeae
 
-29
-
 C G
 
 Data del prelievo.
 
-Salmonella
+A S
 
-30
+Plasmodium
+
+Data del prelievo, specie, metodo (microscopico, test rapido).
+
+Prioni
+
+Data del prelievo, materiale, istologia,
+messa in evidenza di PrPSc , 14-3-3 proteine nel liquor in caso di sospetto di CJD.
+
+Salmonella
 
 C
 
@@ -530,47 +420,60 @@ Data del prelievo, materiale, specie, tipo.
 
 Shigella
 
-31
-
 C
 
 Data del prelievo, specie.
 
 S. pneumoniae
 
-32
+C
+
+Solo da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
+
+Virus dell’epatite A
+
+S
+
+Virus dell’epatite B
+
+A S
+
+HBsAg e/o anti-HBc-IgM; data del prelievo.
+
+S
+
+anti-HCV più test di conferma positivo.
+Data del prelievo, metodo.
+
+Virus dell’epatite C
+
+G
+
+Virus dell’influenza
 
 C
 
-Solo da luogo sterile; data del prelievo,
-materiale, tipo.
+Virus del morbillo
 
-Brucella
-
-35
-
-C
-
-Data del prelievo, specie, materiale, risultato.
-
-Encefalite virale
-da zecche
-
-33
+C G A S
 
 a
 b
-c
 
 6
 
-S Data del prelievo, metodo, risultato.
+A
 
-Numero della dichiarazione.
-C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; S=sierologia
-(aumento del titolo ≥ 4×, sieroconversione o IgM).
-≥ 2 inattesi (per stagione, persone ecc.) o casi minacciosi provenienti dallo stesso luogo
-anche quando provocati da agenti patogeni non soggetti all’obbligo.
+Anti-HAV-IgM; data del prelievo.
+
+Data del prelievo, materiale, tipo.
+Data del prelievo, metodo sierologico,
+IgM, aumento del titolo ≥ 4×, sieroconversione.
+
+C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; S=sierologia.
+≥ 2 inattesi (per stagione, persone, ecc.) o casi minacciosi provenienti dallo stesso luogo
+anche quando provocati da agenti patogeni non soggetti all’obbligo di dichiarazione.
 
 818.141.11
 
@@ -580,139 +483,80 @@ Allegato 45
 (art. 4)
 
 Dichiarazioni complementari dei medici
-(Stato febbraio 2001)
-
+(Stato luglio 2002)
 Elenco delle dichiarazioni complementari che i medici cantonali devono richiedere
-ai medici curanti.
+ai medici curanti a.
 Dopo la prima dichiarazione del medico
 
-N.a
-
-Dopo la dichiarazione di laboratorio
-
-N.a
-
-in 1 giorno
-– Aumento dei casi
-(se necessità di indagini)
-– Meningite batterica
+Entro un giorno
+– Antrace
+– Aumento dei casi (se necessità di indagini)
 – Difterite
 – Epiglottite
+– Febbre emorragica virale /
+febbre gialla / vaiolo
+– Malattia invasiva da meningococchi
 – Sospetto clinico di
 – botulismo
 – poliomielite
 – rabbia
-– Febbre emorragica virale /
-febbre gialla
 
-1
-
-1
-
-2
-3
-4
-
-– Aumento dei casi
-(se necessità di indagini)
-– Neisseria meningitidis
-– Corynebacterium diphtheriae
-– Haemophilus influenzae
+Entro una settimana
+– AIDS
+– Malattia di CreutzfeldtJakob
+– Morbillo
+– Paludismo
+– Rosolia
+– Sindrome neurologica con
+sospetto di tetano
+– Tubercolosi
 
 5
-6
-7
-8
 
+Dopo la dichiarazione di laboratorio
+
+– B. anthracis
+– Aumento dei casi (se necessità di
+indagini)
+– Corynebacterium diphtheriae
+– Haemophilus influenzae
+– Virus della febbre emorragica
+– Neisseria meningitidis
 – Clostridium botulinum
 – Virus della poliomielite
 – Virus della rabbia
-– Virus della febbre emorragica
-
-5
-6
-7
-8
-
 – Vibrio cholerae
 – Yersinia pestis
-
-9
-10
-
 – Virus HI
-– Plasmodium
+– Prioni
 – Virus del morbillo
-– Complesso mycobacterium
-tuberculosis
+– Plasmodium
 
-11
-12
-13
-14
+– Complesso mycobacterium tuberculosis
+– Escherichia coli enteroemorragica
+– Legionella
+– Salmonella (para)typhi
+– S. pneumoniae
+– Virus dell’encefalite da zecche
+– Virus dell’epatite A
 
-2
-3
-4
-
-in 1 settimana
-– AIDS
-– Paludismo
-– Morbillo
-– Tubercolosi
-
-11
-12
-13
-14
-
-– Malattia di CreutzfeldtJakob
-– Reazioni vaccinali
-– Sindrome neurologica
-con sospetto di tetano
-– Rosolia
-
-15
-
-5
-
-17
-18
-19
-
-Nuovo testo giusta il n. I dell’O del DFI del 6 dic. 2000, in vigore dal 1° feb. 2001
-(RU 2001 285).
+Nuovo testo giusta il n. I dell’O del DFI del 19 giu. 2002 (RU 2002 1625).
 
 7
 
 818.141.11
+
 Dopo la prima dichiarazione del medico
 
 Lotta contro le malattie
 
-N.a
-
 Dopo la dichiarazione di laboratorio
 
-N.a
-
-– Escherichia coli enteroemorragica 22
-– Virus dell’epatite A
-23
 – Virus dell’epatite B
-24
 – Virus dell’epatite C
-25
-– Legionella
-27
-– Salmonella (para)typhi
-30
-– S. pneumoniae
-32
-– Virus dell’encefalite da zecche
-33
 a
 
 8
 
-Numero della dichiarazione
+In caso di HIV i laboratori incaricati della conferma inviano il modulo complementare al
+medico committente.
