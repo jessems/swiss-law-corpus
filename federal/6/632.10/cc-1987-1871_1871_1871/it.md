@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20010701-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 26 giugno 2001)
+del 9 ottobre 1986 (Stato 9 ottobre 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -94,7 +94,7 @@ b.
 ordinare di non riscuotere temporaneamente, totalmente o in parte, i dazi che
 gravano determinate merci;
 
-c.5 determinare i contingenti doganali. 6
+c.5 determinare i contingenti doganali.6
 Art. 5
 
 Tariffa d’esportazione
@@ -153,7 +153,8 @@ Art. 89 10
 Sull’importazione, l’esportazione e il transito delle merci attraverso la linea doganale svizzera è allestita una statistica (statistica del commercio esterno).
 
 Sezione 5:11
-Modifiche della tariffa generale delle dogane decise dal Consiglio federale sulla base di convenzioni internazionali12
+Modifiche della tariffa generale delle dogane decise dal Consiglio
+federale sulla base di convenzioni internazionali12
 Art. 913
 
 Modifiche nell’ambito del Sistema armonizzato14
@@ -184,8 +185,8 @@ Originaria sez. 6.
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2236 2237; FF 1997 II 1).
 Originario art. 11.
-Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU
-1997 2236 2237; FF 1997 II 1).
+Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
+(RU 1997 2236 2237; FF 1997 II 1).
 RS 0.632.11
 
 3
@@ -219,16 +220,6 @@ può delegare questa competenza al Dipartimento federale dell’economia.19
 4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli articoli
 20-22 della legge sull’agricoltura20 sono disciplinati i seguenti principi e competenze:
 
-16
-17
-
-18
-19
-20
-21
-
-4
-
 a.
 
 la determinazione di prezzi soglia;
@@ -242,6 +233,23 @@ c.
 
 la determinazione, la modifica e la ripartizione di contingenti doganali per
 prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.21
+
+Art. 11
+
+Clausole di salvaguardia
+
+1 Secondo le clausole di salvaguardia menzionate negli accordi internazionali rela-
+
+tivi al settore agricolo, il Consiglio federale può aumentare temporaneamente le aliquote della tariffa generale concernenti i prodotti agricoli.
+16
+17
+
+18
+19
+20
+21
+
+4
 
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2236 2237; FF 1997 II 1).
@@ -259,15 +267,8 @@ Nuovo testo giusta il n. 3 dell’all. della LF del 29 apr. 1998 sull’agricolt
 
 Tariffa delle dogane – LF
 
-Art. 11
-
 632.10
 
-Clausole di salvaguardia
-
-1 Secondo le clausole di salvaguardia menzionate negli accordi internazionali rela-
-
-tivi al settore agricolo, il Consiglio federale può aumentare temporaneamente le aliquote della tariffa generale concernenti i prodotti agricoli.
 2 In casi urgenti, la decisione è presa dal Dipartimento federale dell’economia22.
 3 Il Dipartimento federale dell’economia può istituire una commissione consultiva
 
@@ -401,15 +402,15 @@ Tariffa Doganale33
 La tariffa non è più pubblicata nella RS (art. 8 cpv. 2 dell’O del 15 apr. 1987 sulle
 pubblicazioni ufficiali – RS 170.512.1). Per lo stato attuale, vedi RU 1987 1876 2311,
 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
-1993 955 all. 2004 art. 1 3193 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829
-art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633
-art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727
-art. 1; RS 641.51 all. n. 1, 641.61 all. 2 n. 3. Queste modifiche saranno inserite
-nell’edizione speciale della tariffa generale, ottenibile presso l’EDMZ, Sezione gestione,
-3003 Berna. Le modifiche saranno parimenti inserite nel documento D.3 (tariffa d’uso
-delle dogane) pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La tariffa d’uso
-verrà pubblicata il 1° gennaio 2000 dalla Direzione delle dogane, 3003 Berna, dove potrà
-essere pure consultata e ordinata.
+1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932
+art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1,
+1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1
+2409 art. 1 cpv. 2; RS 641.51 all. n. 1, 641.61 all. 2 n. 3. Queste modifiche saranno
+inserite nell’edizione speciale della tariffa generale, ottenibile presso l’EDMZ, Sezione
+gestione, 3003 Berna. Le modifiche saranno parimenti inserite nel documento D.3 (tariffa
+d’uso delle dogane) pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La tariffa
+d’uso verrà pubblicata il 1° gen. 2000 dalla Direzione delle dogane, 3003 Berna,
+dove potrà essere pure consultata e ordinata.
 
 7
 

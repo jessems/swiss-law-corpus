@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20010701-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 26. Juni 2001)
+vom 9. Oktober 1986 (Stand am 9. Oktober 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -102,8 +102,7 @@ Zoll erhoben.
 
 Ausfuhrtarifs als ungenügend erweisen, um den Abfluss der darin aufgeführten Waren nach dem Ausland zu verhindern, kann der Bundesrat für solange, als es die Umstände erfordern, die Zollansätze erhöhen und dort, wo Waren ohne Zollansatz in
 den Zolltarif eingereiht sind, solche Ansätze festsetzen.
-3 Der Bundesrat hat die Zollansätze des Ausfuhrtarifs zu ermässigen oder aufzuheben, soweit sie für die Gewährleistung der Inlandsversorgung nicht mehr nötig
-sind.
+3 Der Bundesrat hat die Zollansätze des Ausfuhrtarifs zu ermässigen oder aufzuheben, soweit sie für die Gewährleistung der Inlandsversorgung nicht mehr nötig sind.
 4 Der Bundesrat kann die zollfreie Ausfuhr der im Ausfuhrtarif aufgeführten Waren
 
 von Bedingungen abhängig machen oder mit Auflagen versehen.
@@ -115,6 +114,7 @@ Notlage
 
 Der Bundesrat kann bei ausserordentlichen Umständen, namentlich bei verheerenden
 Elementarereignissen und bei Verknappung oder Verteuerung von Lebensmitteln
+
 4
 5
 6
@@ -379,13 +379,12 @@ Tarifs, siehe AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 1214 238
 Art. 1, 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430
 Art. 1 1634 Ziff. I 9 2785 Art. 1, 1995 1829 4932 Art. 1, 2 5366, 1996 3310 Art. 1,
 1997 2236 Ziff. II 2632 2633 2831, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709
-Art. 1 1727 Art. 1; SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3. Sonderdrucke
-können bei der EDMZ, Sektion Bewirtschaftung, 3003 Bern, bezogen werden. Ausserdem
-kann der aktuelle Stand des Generaltarifs bei der Oberzolldirektion, 3003 Bern,
-eingesehen und bezogen werden. Die Änderungen werden ebenfalls in den gestützt auf
-Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D. 3) übernommen,
-der auf den 1. Jan. 2000 von der Oberzolldirektion, 3003 Bern, neu publiziert wird und
-dort eingesehen und bezogen werden kann.
+Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2; SR 641.51 Anhang Ziff. 1,
+641.61 Anhang 2 Ziff. 3. Sonderdrucke können bei der EDMZ, Sektion Bewirtschaftung,
+3003 Bern, bezogen werden. Ausserdem kann der aktuelle Stand des Generaltarifs bei der
+Oberzolldirektion, 3003 Bern, eingesehen und bezogen werden. Die Änderungen werden
+ebenfalls in den gestützt auf Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D. 3) übernommen, der auf den 1. Jan. 2000 von der Oberzolldirektion,
+3003 Bern, neu publiziert wird und dort eingesehen und bezogen werden kann.
 
 7
 
