@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040401-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 6. April 2004)
+vom 7. Dezember 1998 (Stand am 4. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -717,8 +717,8 @@ Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vo
 Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506),
 Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt.
 2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1
-der V vom 26. Nov. 2003 (AS 2003 5397) und Ziff. I der V des BLW vom 23. März 2004
-(AS 2004 1717).
+der V vom 26. Nov. 2003 (AS 2003 5397) und Ziff. I der V des BLW vom 23. April 2004
+(AS 2004 2197).
 
 916.01
 
@@ -1948,10 +1948,10 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-3.50
+4.00 *
 45.90
 10.00
-11.00
+8.00 *
 16.00
 0.35
 0.95
@@ -2009,18 +2009,18 @@ Tarif-Nr. Zollansatz
 0.35
 1.30
 21.00
-1.75 *
-1.25 *
+1.75
+1.25
 8.00
 15.00
-14.00
-14.00
-17.00 *
-8.00
-16.00
-2.50
-49.00
 16.00 *
+16.00 *
+19.00 *
+9.00 *
+18.00 *
+2.90 *
+49.00
+16.00
 0.95
 3.35
 0.50
@@ -2067,7 +2067,7 @@ Tarif-Nr. Zollansatz
 1101.0012
 
 0.00
-16.00 *
+16.00
 1.25
 1.30
 12.00
@@ -2084,21 +2084,21 @@ Tarif-Nr. Zollansatz
 13.00
 15.00
 1.00
-1.40
-1.40
-1.70 *
-0.50
-2.40
+1.60 *
+1.60 *
+1.90 *
+0.55 *
+2.70 *
 45.90
 0.85
-1.60 *
-7.00 *
-11.00 *
+1.60
+7.00
+8.00 *
 0.95
 3.00
 0.50
 2.00
-19.00
+21.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2138,7 +2138,7 @@ Tarif-Nr. Zollansatz
 1101.0031
 
 15.00
-16.00 *
+16.00
 13.00
 0.35
 1.20
@@ -2151,17 +2151,17 @@ Tarif-Nr. Zollansatz
 4.85
 13.00
 18.00
-1.75 *
-1.25 *
+1.75
+1.25
 15.00
 11.90
 46.00
 61.00
 56.50
-3.70
+4.15 *
 48.00
-14.00
-4.00 *
+16.00 *
+4.00
 0.95
 3.35
 0.95
@@ -2169,7 +2169,7 @@ Tarif-Nr. Zollansatz
 0.10
 62.00
 0.95
-16.00
+18.00 *
 
 916.01
 
@@ -2235,17 +2235,17 @@ Tarif-Nr. Zollansatz
 1212.9911
 1214.1010
 
-22.00 *
-14.00 *
+24.00 *
+11.00 *
 30.00
-19.00
-23.00 *
-15.00 *
-19.00
-33.00
-19.00
-37.00
 21.00 *
+25.00 *
+12.00 *
+21.00 *
+33.00
+21.00 *
+37.00
+21.00
 8.00
 33.00
 92.60
@@ -2256,7 +2256,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-2.00 *
+2.00
 0.10
 0.10
 0.10
@@ -2290,7 +2290,7 @@ Tarif-Nr. Zollansatz
 14.00
 24.00
 17.00
-8.00
+11.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2352,8 +2352,8 @@ Tarif-Nr. Zollansatz
 1212.9991
 1214.9011
 
-19.00 *
-14.00 *
+21.00 *
+11.00 *
 4.85
 4.85
 10.35
@@ -2368,8 +2368,8 @@ Tarif-Nr. Zollansatz
 22.00
 17.00
 22.00
-13.00 *
-15.00 *
+13.00
+15.00
 0.00
 3.00
 5.00
@@ -2403,11 +2403,11 @@ Tarif-Nr. Zollansatz
 13.00
 0.10
 72.80
-4.00 *
+4.00
 1.40
 0.00
 19.00
-0.00
+6.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2469,18 +2469,18 @@ Tarif-Nr. Zollansatz
 1213.0091
 1214.9019
 
-18.00 *
-23.00
-19.00
-21.00 *
-27.00
-33.00
-23.00 *
-30.00
-24.00
-27.00
 18.00
-24.00
+23.00
+21.00 *
+21.00
+29.00 *
+33.00
+25.00 *
+32.00 *
+26.00 *
+32.00 *
+20.00 *
+26.00 *
 74.10
 22.00
 18.00
@@ -2491,7 +2491,7 @@ Tarif-Nr. Zollansatz
 6.35
 10.35
 24.70
-0.20 *
+0.20
 44.35
 0.10
 0.10
@@ -2520,7 +2520,7 @@ Tarif-Nr. Zollansatz
 0.10
 0.10
 65.55
-4.00 *
+4.00
 22.00
 8.00
 0.00
@@ -2586,7 +2586,7 @@ Tarif-Nr. Zollansatz
 1213.0099
 1404.9010
 
-18.00 *
+18.00
 30.00
 38.00
 38.00
@@ -2601,8 +2601,8 @@ Tarif-Nr. Zollansatz
 34.60
 10.35
 15.00
-12.00 *
-14.00 *
+12.00
+14.00
 0.00
 0.00
 5.00
@@ -2702,8 +2702,8 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 18.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 0.00
 26.00
 6.00
@@ -2768,9 +2768,9 @@ Tarif-Nr. Zollansatz
 0.00
 27.00
 17.00
-10.00 *
-17.00 *
-2.00 *
+12.00 *
+17.00
+2.00
 8.00
 10.00
 0.00
@@ -2819,7 +2819,7 @@ Tarif-Nr. Zollansatz
 13.00
 21.00
 0.00
-7.00 *
+7.00
 2.00
 28.50
 16.00
@@ -2833,7 +2833,7 @@ Tarif-Nr. Zollansatz
 0.00
 27.00
 17.00
-10.00 *
+12.00 *
 0.00
 10.00
 4.00
@@ -2891,20 +2891,20 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-15.00 *
+11.00 *
 16.00
 0.00
 0.00
 0.00
 0.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 10.00
 1.00
 4.00
 2.00
 11.00
-162.00
+172.00 *
 25.00
 17.00
 26.00
@@ -2931,7 +2931,6 @@ Tarif-Nr. Zollansatz
 1103.2021
 1104.1921
 1104.2911
-1104.3091
 
 24
 
@@ -2954,7 +2953,6 @@ Tarif-Nr. Zollansatz
 1103.2091
 1104.1991
 1104.2921
-1107.1011
 
 0713.1092
 0713.3112
@@ -2975,7 +2973,6 @@ Tarif-Nr. Zollansatz
 1104.1210
 1104.2210
 1104.2931
-1107.1091
 
 0713.2012
 0713.3113
@@ -2996,25 +2993,28 @@ Tarif-Nr. Zollansatz
 1104.1911
 1104.2310
 1104.2991
-1107.2011
 
 916.01
 
 Agrareinfuhrverordnung
 
+1104.3091
 1107.2091
 1108.1410
 1201.0091
 1214.9011
 
+1107.1011
 1108.1110
 1108.1911
 1209.2912
 
+1107.1091
 1108.1210
 1108.1991
 1209.9912
 
+1107.2011
 1108.1310
 1108.2010
 1213.0091
@@ -3065,7 +3065,6 @@ Tarifnummer
 1207. 6099
 1207. 9118
 1207. 9119
-1207. 9927
 
 Zollansatz
 je 100 kg
@@ -3135,9 +3134,7 @@ GEB nur für Saatgut erforderlich
 –.10
 –.10
 –.10
-–.10
 
-Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3168,6 +3165,7 @@ Tarifnummer
 1207.
 1207.
 1207.
+1207.
 1212.
 1212.
 
@@ -3177,6 +3175,7 @@ brutto
 [1]
 (Fr.)
 
+9927
 9929
 9998
 9999
@@ -3186,11 +3185,13 @@ brutto
 –.10
 –.10
 –.10
+–.10
 frei
 frei
 
 Ergänzender Text
 
+Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3235,7 +3236,6 @@ Tarifnummer
 9099
 1509 1091
 1099
-9091
 
 26
 
@@ -3277,7 +3277,6 @@ brutto
 155.20
 101.20
 144.00
-101.20
 
 Ergänzender Text
 
@@ -3298,14 +3297,13 @@ Tarifnummer
 
 1515
 
-1516
-
 Zollansatz
 je 100 kg
 brutto
 [1]
 (Fr.)
 
+9091
 9099
 0091
 0099
@@ -3358,10 +3356,10 @@ brutto
 9029
 9098
 9099
-1091
 
 Ergänzender Text
 
+101.20
 144.00
 134.70
 144.00
@@ -3411,7 +3409,6 @@ Ergänzender Text
 155.20
 145.00
 155.20
-168.00
 
 27
 
@@ -3421,6 +3418,8 @@ Landwirtschaft
 
 Tarifnummer
 
+1516
+
 1517
 
 Zollansatz
@@ -3429,6 +3428,7 @@ brutto
 [1]
 (Fr.)
 
+1091
 1099
 2091
 2099
@@ -3446,6 +3446,7 @@ brutto
 9079
 9081
 
+168.00
 178.20
 168.00
 178.20
