@@ -1,0 +1,469 @@
+---
+jurisdiction: "CH"
+sr: "0.103.22"
+eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
+title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
+lang: "fr"
+version: "2003-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20030821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20030821-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.103.22
+
+Deuxième Protocole facultatif
+se rapportant au Pacte international relatif
+aux droits civils et politiques,
+visant à abolir la peine de mort
+Conclu à New York le 15 décembre 1989
+Approuvé par l’Assemblée fédérale le 17 décembre 19931
+Instrument d’adhésion déposé par la Suisse le 16 juin 1994
+Entré en vigueur pour la Suisse le 16 septembre 1994
+
+(Etat le 11 novembre 2003)
+
+Les Etats parties au présent Protocole,
+Convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
+humaine et le développement progressif des droits de l’homme,
+Rappelant l’article 3 de la Déclaration universelle des droits de l’homme adoptée le
+10 décembre 1948,, ainsi que l’article 6 du Pacte international relatif aux droits civils et politiques adopté le 16 décembre 19662,
+Notant que l’article 6 du Pacte international relatif aux droits civils et politiques se
+réfère à l’abolition de la peine de mort en des termes qui suggèrent sans ambiguïté
+que l’abolition de cette peine est souhaitable,
+Convaincus que toutes les mesures prises touchant l’abolition de la peine de mort
+doivent être considérées comme un progrès quant à la jouissance du droit à la vie,
+Désireux de pendre, par le présent Protocole, l’engagement international d’abolir la
+peine de mort,
+Sont convenus de ce qui suit:
+Art. 1
+1. Aucune personne relevant de la juridiction d’un Etat partie au présent Protocole
+ne sera exécutée.
+2. Chaque Etat partie prendra toutes les mesures voulues pour abolir la peine de mort
+dans le ressort de sa juridiction.
+Art. 2
+1. Il ne sera admis aucune réserve au présent Protocole, en dehors de la réserve
+formulée lors de la ratification ou de l’adhésion et prévoyant l’application de la
+peine de mort en temps de guerre à la suite d’une condamnation pour un crime de
+caractère militaire, d’une gravité extrême, commis en temps de guerre.
+RO 1994 2202; FF 1993 I 943
+1
+RO 1994 2201
+2
+RS 0.103.2
+
+1
+
+0.103.22
+
+Droits de l’homme et libertés fondamentales
+
+2. L’Etat partie formulant une telle réserve communiquera au Secrétaire général de
+l’Organisation des Nations Unies, lors de la ratification ou de l’adhésion, les dispositions pertinentes de sa législation interne qui s’appliquent en temps de guerre.
+3. L’Etat partie ayant formulé une telle réserve notifiera au Secrétaire général de
+l’Organisation des Nations Unies la proclamation ou la levée de l’état de guerre sur
+son territoire.
+Art. 3
+Les Etats parties au présent Protocole feront état, dans les rapports qu’ils présentent
+au Comité des droits de l’homme en vertu de l’article 40 du Pacte, des mesures
+qu’ils auront adoptées pour donner effet au présent Protocole.
+Art. 4
+En ce qui concerne les Etats parties au Pacte qui ont fait la déclaration prévue à
+l’article 41, la compétence reconnue au Comité des droits de l’homme pour recevoir
+et examiner des communications dans lesquelles un Etat partie prétend qu’un autre
+Etat partie ne s’acquitte pas de ses obligations s’étend aux dispositions du présent
+Protocole, à moins que l’Etat partie en cause n’ait fait une déclaration en sens
+contraire lors de la ratification ou de l’adhésion.
+Art. 5
+En ce qui concerne les Etats parties au premier Protocole facultatif se rapportant au
+Pacte international relatif aux droits civils et politiques adopté le 16 décembre 1966,
+la compétence reconnue au Comité des droits de l’homme pour recevoir et examiner
+des communications émanant de particuliers relevant de leur juridiction s’étend aux
+dispositions du présent Protocole, à moins que l’Etat partie en cause n’ait fait une
+déclaration en sens contraire lors de la ratification ou de l’adhésion.
+Art. 6
+1. Les dispositions du présent Protocole s’appliquent en tant que dispositions additionnelles du Pacte.
+2. Sans préjudice de la possibilité de formuler la réserve prévue à l’article 2 du présent Protocole, le droit garanti au paragraphe 1 de l’article premier du présent Protocole ne peut faire l’objet d’aucune des dérogations visées à l’article 4 du Pacte.
+Art. 7
+1. Le présent Protocole est ouvert à la signature de tout Etat qui a signé le Pacte.
+2. Le présent Protocole est soumis à la ratification de tout Etat qui a ratifié le Pacte
+ou qui y a adhéré. Les instruments de ratification seront déposés auprès du Secrétaire
+général de l’Organisation des Nations Unies.
+3. Le présent Protocole sera ouvert à l’adhésion de tout Etat qui a ratifié le Pacte ou
+qui y a adhéré.
+2
+
+Droits civils et politiques visant à abolir la peine de mort
+
+0.103.22
+
+4. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
+général de l’Organisation des Nations Unies.
+5. Le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats
+qui ont signé le présent Protocole ou qui y ont adhéré du dépôt de chaque instrument
+de ratification ou d’adhésion.
+Art. 8
+1. Le présent Protocole entrera en vigueur trois mois après la date du dépôt auprès
+du Secrétaire général de l’Organisation des Nations Unies du dixième instrument de
+ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront le présent Protocole ou y adhéreront après
+le dépôt du dixième instrument de ratification ou d’adhésion, ledit Protocole entrera
+en vigueur trois mois après la date du dépôt par cet Etat de son instrument de
+ratification ou d’adhésion.
+Art. 9
+Les dispositions du présent Protocole s’appliquent, sans limitation ni exception aucune, à toutes les unités constitutives de Etats fédératifs.
+Art. 10
+Le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats
+visés au paragraphe 1 de l’article 48 du Pacte:
+a)
+
+Des réserves, communications et notifications reçues au titre de l’article 2 du
+présent Protocole;
+
+b)
+
+Des déclarations faites en vertu des articles 4 ou 5 du présent Protocole;
+
+c)
+
+Des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément à l’article 7 du présent Protocole;
+
+d)
+
+De la date à laquelle le présent Protocole entrera en vigueur conformément à
+l’article 8 de celui-ci.
+
+Art. 11
+1. Le présent Protocole, dont les textes anglais, arabe, chinois, espagnol, français et
+russe font également foi, sera déposé aux archives de l’Organisation des Nations
+Unies.
+2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
+certifiée conforme du présent Protocole à tous les Etats visés à l’article 48 du Pacte.
+
+3
+
+0.103.22
+
+Droits de l’homme et libertés fondamentales
+
+Champ d’application du protocole le 21 août 2003
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Afrique du Sud
+Allemagne*
+Australie
+Autriche
+Azerbaïdjan*
+Belgique
+Bosnie et Herzégovine
+Bulgarie
+Cap-Vert
+Chypre
+Colombie
+Costa Rica
+Croatie
+Danemark
+Djibouti
+Equateur
+Espagne
+Finlande*
+Géorgie
+Grèce*
+Hongrie
+Irlande
+Islande
+Italie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malte
+Monaco
+Mozambique
+Namibie
+Népal
+Norvège
+Nouvelle-Zélande
+Panama
+Paraguay
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Portugal
+Roumanie
+Royaume-Uni
+
+28 août
+18 août
+2 octobre
+2 mars
+22 janvier
+8 décembre
+16 mars
+10 août
+19 mai
+10 septembre
+5 août
+5 juin
+12 octobre
+24 février
+5 novembre
+23 février
+11 avril
+4 avril
+22 mars
+5 mai
+24 février
+18 juin
+2 avril
+14 février
+10 décembre
+27 mars
+12 février
+26 janvier
+29 décembre
+28 mars
+21 juillet
+28 novembre
+4 mars
+5 septembre
+22 février
+21 janvier
+18 août
+26 mars
+26 mars
+26 mars
+17 octobre
+27 février
+10 décembre
+
+4
+
+Entrée en vigueur
+
+2002 A
+1992
+1990 A
+1993
+1999 A
+1998
+2001
+1999
+2000 A
+1999 A
+1997 A
+1998
+1995 A
+1994
+2002 A
+1993 A
+1991
+1991
+1999 A
+1997 A
+1994 A
+1993 A
+1991
+1995
+1998 A
+2002
+1992
+1995 A
+1994
+2000 A
+1993 A
+1994 A
+1998 A
+1991
+1990
+1993 A
+2003 A
+1991
+1991
+1991
+1990
+1991
+1999
+
+28 novembre
+18 novembre
+11 juillet
+2 juin
+22 avril
+8 mars
+16 juin
+10 novembre
+19 août
+10 décembre
+5 novembre
+5 septembre
+12 janvier
+24 mai
+5 février
+23 mai
+11 juillet
+11 juillet
+22 juin
+5 août
+24 mai
+18 septembre
+11 juillet
+14 mai
+10 mars
+27 juin
+12 mai
+26 avril
+29 mars
+28 juin
+21 octobre
+28 février
+4 juin
+5 décembre
+11 juillet
+21 avril
+18 novembre
+11 juillet
+11 juillet
+11 juillet
+11 juillet
+11 juillet
+10 mars
+
+2002
+1992
+1991
+1993
+1999
+1999
+2001
+1999
+2000
+1999
+1997
+1998
+1996
+1994
+2003
+1993
+1991
+1991
+1999
+1997
+1994
+1993
+1991
+1995
+1999
+2002
+1992
+1995
+1995
+2000
+1993
+1995
+1998
+1991
+1991
+1993
+2003
+1991
+1991
+1991
+1991
+1991
+2000
+
+0.103.22
+
+Droits civils et politiques visant à abolir la peine de mort
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Guernesey
+Ile de Man
+Jersey
+Serbie-et-Monténégro
+Seychelles
+Slovaquie
+Slovénie
+Suède*
+Suisse
+Turkménistan
+Uruguay
+Venezuela
+
+10 décembre
+10 décembre
+10 décembre
+6 septembre
+15 décembre
+22 juin
+10 mars
+11 mai
+16 juin
+11 janvier
+21 janvier
+22 février
+
+*
+
+Entrée en vigueur
+
+1999
+1999
+1999
+2001 A
+1994 A
+1999
+1994
+1990
+1994 A
+2000 A
+1993
+1993
+
+10 mars
+10 mars
+10 mars
+6 décembre
+15 mars
+22 septembre
+10 juin
+11 juillet
+16 septembre
+11 avril
+21 avril
+22 mai
+
+2000
+2000
+2000
+2001
+1995
+1999
+1994
+1991
+1994
+2000
+1993
+1993
+
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+5
+
+0.103.22
+
+6
+
+Droits de l’homme et libertés fondamentales
