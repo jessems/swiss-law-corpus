@@ -4,16 +4,18 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/485_485_485"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre l997 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20010101-it-pdf-a.pdf"
+version: "2001-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20010415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-784.101.21
 Ordinanza
-dell’Ufficio federale delle comunicazioni sugli impianti
-di telecomunicazione
-del 9 dicembre 1997 (Stato 28 dicembre 2000)
+dell’Ufficio federale delle comunicazioni
+sugli impianti di telecomunicazione
+
+784.101.21
+
+del 9 dicembre 1997 (Stato 3 aprile 2001)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC),
@@ -157,9 +159,9 @@ sono destinati ad essere collegati.
 2
 
 Introdotto dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
-Introdotto dal n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
+Introdotto dal n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
 
 Impianti di telecomunicazione - O dell’UFCOM
 
@@ -202,10 +204,7 @@ e.16 B.:
 fornitore di servizi destinati al pubblico (cpv. 1 lett. a ), oppure
 2. P, se l’impianto può essere collegato solo indirettamente all’impianto di
 un fornitore di servizi destinati al pubblico (cpv. 1 lett. a).
-f.17 X.:
-1. III per la procedura del controllo di fabbricazione interno, più prove
-specifiche (cpv. 1 lett. b);
-2. IV per la procedura del dossier tecnico di fabbricazione (cpv. 1 lett. b);
+
 10
 11
 12
@@ -213,26 +212,26 @@ specifiche (cpv. 1 lett. b);
 14
 15
 16
-17
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
 Abrogata dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
 
 3
 
 784.101.21
-3.
 
 Telecomunicazioni
 
-V per la procedura della garanzia qualità totale (cpv. 1 lett. b).
-
+f.17 X.:
+1. III per la procedura del controllo di fabbricazione interno, più prove
+specifiche (cpv. 1 lett. b);
+2. IV per la procedura del dossier tecnico di fabbricazione (cpv. 1 lett. b);
+3. V per la procedura della garanzia qualità totale (cpv. 1 lett. b).
 Art. 2a18
 
 Indicatori di categorie
@@ -275,7 +274,24 @@ dev’essere firmata se la consegna degli impianti avviene per posta.
 4 Chiunque cede uno degli impianti di telecomunicazione elencati ai capoversi 1e 2,
 
 deve conservare la ricevuta per due anni.
+
+17
+18
+19
+20
+
+4
+
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
+Introdotto dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
+RS 784.102.1
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
+
+Impianti di telecomunicazione - O dell’UFCOM
+
 Art. 4
+
+784.101.21
 
 Disposizioni applicabili nel caso di modifica delle norme tecniche
 
@@ -284,20 +300,6 @@ Disposizioni applicabili nel caso di modifica delle norme tecniche
 caso di modifica delle norme tecniche, e salvo disposizione contraria di
 quest’ultime, un impianto di telecomunicazione può ancora essere offerto e immesso
 in commercio secondo le norme tecniche previgenti, se è stato oggetto di una procedura di valutazione della conformità entro un anno dall’entrata in vigore della modifica.
-18
-19
-20
-
-4
-
-Introdotto dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
-RS 784.102.1
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
-
-Impianti di telecomunicazione - O dell’UFCOM
-
-784.101.21
-
 2 Gli impianti basati sulle norme tecniche previgenti che, allo scadere del termine
 
 previsto al capoverso 1, sono oggetto di una valutazione della conformità, potranno
@@ -336,29 +338,55 @@ Introdotto dal n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
 
 Telecomunicazioni
 
-Allegato 1 23
-(art. 1)
+Allegato 1*23
+(art. 1 cpv. 1)
 
 Esigenze fondamentali applicabili giusta gli articoli 3
 capoverso 3 e 31a OIT e impianti di telecomunicazione
 o categorie in questione
-Impianti di telecomunicazione / categorie
-d’impianti in questione
+N.
 
-Esigenza(e) fondamentale(i) applicabile(i)
+Titolo del documento
 
-...
+PTA 01 Prescrizioni tecniche ed amministrative
+relative agli impianti di radiocomunicazione sottoposti all’accordo regionale concernente il servizio di radiotelefono nelle
+vie di navigazione interna.
+PTA 02 Prescrizioni tecniche ed amministrative
+relative agli impianti di radiocomunicazione marittimi destinati ad essere installati su navi marittime non-SOLAS al fine
+di partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) e non
+sottoposte alla direttiva 96/98/CE24 del
+Consiglio sull’equipaggiamento marittimo.
+
+*
 
 23
+24
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077).
+Impianti di telecomunicazione o categorie
+d’impianti in questione / Esigenza(e)
+fondamentale(i) applicabile(i)
+
+Impianti di radiocomunicazione per
+le vie di navigazione interna / Art. 3
+cpv. 3 lett. e OIT
+Impianti di radiocomunicazione marittimi destinati ad essere installati su
+navi marittime / Art. 3 cpv. 3 lett. e
+OIT
+
+Il testo delle prescrizioni tecniche non è pubblicato nella RU. È ottenibile presso il Centro
+svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008
+Zurigo, o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 20 mar. 2001(RU 2001 968).
+GU n. L46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
+delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
+
+784.101.21
 
 Impianti di telecomunicazione - O dell’UFCOM
 
-784.101.21
-Allegato 1a*24
+Allegato 1a*25
 (art. 1 cpv. 2)
 
 Interfacce prescritte giusta l’articolo 4a capoverso 1 OIT
@@ -370,20 +398,25 @@ Parola chiave
 
 R0001
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma delle frequenze di 27 MHz (FM / 4 W)
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
+gamma delle frequenze di 27 MHz (FM / 4 W)
 
 CB 27 MHz FM
 
 R0002
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma delle frequenze di 27 MHz (AM 1W / SSB 4W)
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
+gamma delle frequenze di 27 MHz (AM 1W / SSB
+4W)
 
 CB 27 MHz AM
 
 R0003
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con un raccordo alta frequenza interno o esterno, che operano nella gamma delle frequenze da 30
-MHz a 1000 MHz e principalmente destinati alla trasmissione analogica della parola
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con un raccordo alta frequenza interno o
+esterno, che operano nella gamma delle frequenze da
+30 MHz a 1000 MHz e principalmente destinati alla
+trasmissione analogica della parola
 
 PMR
 
@@ -426,13 +459,13 @@ PMR Data
 
 *
 
-24
+25
 
 Il testo delle prescrizioni tecniche non è pubblicato nella RU. Esso è ottenibile presso il
 Centro svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008
 Zurigo, o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
 Introdotto dal n. I dell’O dell’UFCOM del 17 apr. 2000 (RU 2000 1077). Aggiornato dal
-n. II dell'O dell'UFCOM del 6 dic. 2000 (RU 2000 3017).
+n. II dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3017).
 
 7
 
@@ -529,8 +562,10 @@ CT2
 
 R0029
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con antenna integrata, che operano nella gamma delle frequenze da 30 MHz a 1000 MHz e principalmente destinati alla trasmissione analogica della
-parola
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione del servizio mobile terrestre, con antenna integrata, che operano nella
+gamma delle frequenze da 30 MHz a 1000 MHz e
+principalmente destinati alla trasmissione analogica
+della parola
 
 PMR
 
@@ -543,9 +578,9 @@ banda
 
 8
 
-Impianti di telecomunicazione - O dell’UFCOM
-
 784.101.21
+
+Impianti di telecomunicazione - O dell’UFCOM
 
 Numero
 
@@ -653,11 +688,6 @@ Prescrizioni tecniche relative all’interfaccia dei ripetitori di televisione a
 
 TV analogica
 
-R0050
-
-Prescrizioni tecniche relative all’interfaccia delle sta-
-
-Pager satellite
 9
 
 784.101.21
@@ -666,13 +696,18 @@ Telecomunicazioni
 
 Numero
 
-Parola chiave
-
 Titolo del documento
 
-zioni mobili terrestri di comunicazione via satellite a
+Parola chiave
+
+R0050
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri di comunicazione via satellite a
 bassa velocità di trasmissione dati tramite i satelliti
 LEO, che operano su frequenze inferiori a 1 GHz
+
+Pager satellite
+
 R0051
 
 Prescrizioni tecniche relative all’interfaccia delle stazioni di base GSM, fase 2 e 2+
@@ -703,7 +738,8 @@ RLAN
 
 R0055
 
-Prescrizioni tecniche relative all’interfaccia di ripetitori per radiocomunicazioni professionali
+Prescrizioni tecniche relative all’interfaccia di
+ripetitori per radiocomunicazioni professionali
 
 PMR
 
@@ -740,7 +776,8 @@ R0061
 
 Prescrizioni tecniche concernenti l’interfaccia per le
 reti locali senza filo d’impresa (RLANs) che operano
-a 5 e 17 GHz in modulazione a largo spettro per i sistemi di dati a banda larga.
+a 5 e 17 GHz in modulazione a largo spettro per i
+sistemi di dati a banda larga.
 
 RLAN
 5 / 17 GHz
@@ -749,10 +786,24 @@ HIPERLAN
 R0062
 
 Prescrizioni tecniche concernenti l’interfaccia degli
-impianti con accesso TETRA che operano in una banda di frequenze superiore a 400 MHz per servizi pubblici e privati a scopo professionale.
+impianti con accesso TETRA che operano in una
+banda di frequenze superiore a 400 MHz per servizi
+pubblici e privati a scopo professionale.
 
 TETRA
 civile
+
+10
+
+784.101.21
+
+Impianti di telecomunicazione - O dell’UFCOM
+
+Numero
+
+Titolo del documento
+
+Parola chiave
 
 R0063
 
@@ -760,18 +811,6 @@ Prescrizioni tecniche concernenti l’interfaccia
 d’impianti per radioamatori disponibili in commercio.
 
 Radioamatore
-
-10
-
-Impianti di telecomunicazione - O dell’UFCOM
-
-784.101.21
-
-Numero
-
-Titolo del documento
-
-Parola chiave
 
 R0064
 
@@ -783,8 +822,8 @@ RTTT
 
 R0703
 
-Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella gamma delle frequenze di 406,025 MHz per «Emergency
-Position Indicating Radio Beacons (EPIRBs)»
+Prescrizioni tecniche relative all’interfaccia degli impianti di radiocomunicazione che operano nella
+gamma delle frequenze di 406,025 MHz per «Emergency Position Indicating Radio Beacons (EPIRBs)»
 
 EPIRB
 
@@ -848,8 +887,9 @@ OM/OC
 
 R0727
 
-Prescrizioni tecniche relative all’interfaccia dei «repeater» che operano sulle reti hertziane nella gamma
-delle frequenze di 1,5 GHz
+Prescrizioni tecniche relative all’interfaccia dei
+«repeater» che operano sulle reti hertziane nella
+gamma delle frequenze di 1,5 GHz
 
 Impianto a fasce
 hertziane a
@@ -870,12 +910,6 @@ Aeronautica
 NAV/COM
 (AM)
 
-R1006
-
-Prescrizioni tecniche relative all’interfaccia aerea degli impianti di telecomunicazione per il sistema digi-
-
-DECT
-
 11
 
 784.101.21
@@ -884,12 +918,17 @@ Telecomunicazioni
 
 Numero
 
-Parola chiave
-
 Titolo del documento
 
-tale europeo di telecomunicazioni senza filo (DECT)
+Parola chiave
+
+R1006
+
+Prescrizioni tecniche relative all’interfaccia aerea degli impianti di telecomunicazione per il sistema digitale europeo di telecomunicazioni senza filo (DECT)
 (2a edizione)
+
+DECT
+
 R1007
 
 Prescrizioni tecniche relative all’interfaccia dei ricevitori destinati al sistema pubblico paneuropeo di radioavviso terrestre ERMES (European Radio Message
@@ -907,8 +946,8 @@ fase 2
 
 R1023
 
-Prescrizioni tecniche relative all’interfaccia del sistema di telecomunicazione tra aeromobili e rete terrestre
-(TFTS)
+Prescrizioni tecniche relative all’interfaccia del
+sistema di telecomunicazione tra aeromobili e rete terrestre (TFTS)
 
 TFTS
 
@@ -965,27 +1004,28 @@ d’emergenza
 
 TETRA
 
-R1041
-
-Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri MES (Mobile Earth Stations) per
-
-S-PCN
-
 12
 
 Impianti di telecomunicazione - O dell’UFCOM
+
+784.101.21
 
 Numero
 
 Titolo del documento
 
-784.101.21
 Parola chiave
 
+R1041
+
+Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri MES (Mobile Earth Stations) per
 reti di comunicazione personali via satellite (S-PCN),
 comprese le stazioni terrestri portatili per S-PCN, che
 operano nelle gamme di frequenza 1,6/2,4 GHz
 nell’ambito dei servizi mobili via satellite (MSS)
+
+S-PCN
+
 R1042
 
 Prescrizioni tecniche relative all’interfaccia delle stazioni mobili terrestri MES (Mobile Earth Stations) per
@@ -1068,7 +1108,7 @@ Modem, carte modem
 Riserva (in precedenza: radiocomando per porte di garage)
 Impianti di radiocomunicazione vocali e di dati
 Impianti di radiocomunicazione induttivi
-Altre apparecchiaure ISDN (RNIS)
+Altre apparecchiature ISDN (RNIS)
 Apparecchiature per reti private
 Radiocomandi
 Impianti di radiocomunicazione a banda larga
